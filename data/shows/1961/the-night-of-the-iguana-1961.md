@@ -1,30 +1,223 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321413"
 title: "The Night of the Iguana"
 slug: "the-night-of-the-iguana-1961"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1961-12-28"
-closing_date: "1962-09-29"
-preview_date: null
-performances: 316
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1961-12-28"
+  closing: "1962-09-29"
+counts:
+  previews: null
+  performances: 316
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1961-12-28"
+      end: "1962-09-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Nonno"
+      performer: "Alan Webb"
+      person_id: "1955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maxine Faulk"
+      performer: "Bette Davis"
+      person_id: "10413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wolfgang"
+      performer: "Bruce Glover"
+      person_id: "13171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herr Fahrenkopf"
+      performer: "Heinz Honenwald"
+      person_id: "44952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pedro"
+      performer: "James Farentino"
+      person_id: "51502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte Goodall"
+      performer: "Lane Bradbury"
+      person_id: "64571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hilda"
+      performer: "Laryssa Lauret"
+      person_id: "64835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake Latta"
+      performer: "Louis Guss"
+      person_id: "69103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frau Fahrenkopf"
+      performer: "Lucy Landau"
+      person_id: "70028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hannah Jelkes"
+      performer: "Margaret Leighton"
+      person_id: "72521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Judith Fellowes"
+      performer: "Patricia Roe"
+      person_id: "87104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Reverend T. Lawrence Shannon"
+      performer: "Patrick O'Neal"
+      person_id: "87241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hank"
+      performer: "Theseus George"
+      person_id: "104293"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Frank Corsaro"
+      person_id: "35331"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "costume designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "scenic designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+  producers:
+    - role: "producer"
+      name: "Charles Bowden"
+      person_id: "15994"
+    - role: "producer (in association with)"
+      name: "Viola Rubber"
+      person_id: "107597"
+  crew:
+    - role: "production stage manager"
+      name: "Heinz Hohenwald"
+      person_id: "44951"
+    - role: "stage manager"
+      name: "John Maxtone Graham"
+      person_id: "58082"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Night of the Iguana"
+  url: "https://en.wikipedia.org/wiki/The_Night_of_the_Iguana"
+  pageid: 978784
+  match_score: 9
+  summary: "The Night of the Iguana is a stage play written by American author Tennessee Williams. It is based on his 1948 short story. In 1959, Williams staged it as a one-act play, and over the next two years he developed it into a full-length play, producing two different versions in 1959 and 1960, and then arriving at the three-act version that premiered on Broadway in 1961. Two film adaptations have been made: The Oscar-winning 1964 film directed by John Huston and starring Richard Burton, Ava Gardner, and Deborah Kerr, and a 2000 Croatian production."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Night of the Iguana
 
 *Original play · opened 28 December 1961 at the Royale Theatre, New York*
+
+## Summary
+
+The Night of the Iguana is a stage play written by American author Tennessee Williams. It is based on his 1948 short story. In 1959, Williams staged it as a one-act play, and over the next two years he developed it into a full-length play, producing two different versions in 1959 and 1960, and then arriving at the three-act version that premiered on Broadway in 1961. Two film adaptations have been made: The Oscar-winning 1964 film directed by John Huston and starring Richard Burton, Ava Gardner, and Deborah Kerr, and a 2000 Croatian production.
 
 ## Run
 
@@ -34,8 +227,14 @@ sources:
 | Previewed from | — |
 | Closed | 1962-09-29 |
 | Performances | 316 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -55,7 +254,15 @@ sources:
 | The Reverend T. Lawrence Shannon | Patrick O'Neal |
 | Wolfgang | Bruce Glover |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -88,23 +295,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Heinz Hohenwald |
 | stage manager | John Maxtone Graham |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Tennessee Williams |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Night of the Iguana](https://en.wikipedia.org/wiki/The_Night_of_the_Iguana) (CC BY-SA).

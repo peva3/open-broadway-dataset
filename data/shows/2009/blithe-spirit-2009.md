@@ -1,30 +1,335 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311893"
 title: "Blithe Spirit"
 slug: "blithe-spirit-2009"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2009-03-15"
-closing_date: "2009-07-19"
-preview_date: "2009-02-26"
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: "2009-02-26"
+  opening: "2009-03-15"
+  closing: "2009-07-19"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "2009-03-15"
+      end: "2009-07-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Madame Arcati"
+      performer: "Angela Lansbury"
+      person_id: "4963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elvira"
+      performer: "Christine Ebersole"
+      person_id: "17916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Bradman"
+      performer: "Deborah Rush"
+      person_id: "22709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith"
+      performer: "Elizabeth Norment"
+      person_id: "29697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth"
+      performer: "Jayne Atkinson"
+      person_id: "53380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles"
+      performer: "Mark Capri"
+      person_id: "74598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles"
+      performer: "Rupert Everett"
+      person_id: "96873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Arcati"
+      performer: "Sandra Shipley"
+      person_id: "98513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Bradman"
+      performer: "Simon Jones"
+      person_id: "100285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith"
+      performer: "Susan Louise O'Connor"
+      person_id: "102131"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "associate director"
+      name: "Kim Weild"
+      person_id: "63830"
+    - department: "direction"
+      role: "director"
+      name: "Michael Blakemore"
+      person_id: "78471"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Edmund A. Lefevre Jr."
+      person_id: "27272"
+    - department: "design"
+      role: "costume designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "associate costume designer"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Megan Henninger"
+      person_id: "77960"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "scenic designer"
+      name: "Peter J Davison"
+      person_id: "89239"
+  producers:
+    - role: "producer"
+      name: "Steve Traxler"
+      person_id: "101604"
+  crew:
+    - role: "production manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "production stage manager"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+    - role: "stage manager"
+      name: "Àra Marx"
+      person_id: "112673"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2009-03-01"
+  last_week: "2009-07-19"
+  weeks: 21
+  total_gross: 11603724
+  total_attendance: 162121
+  total_performances: 145
+  average_ticket: 71.57
+  average_capacity_pct: 66.4
+  best_week: "2009-07-19"
+  best_week_gross: 735939
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2009-03-01"
+      gross: 323955
+      attendance: 4857
+      capacity_pct: 65.68
+      performances: 0
+    - week: "2009-03-08"
+      gross: 438689
+      attendance: 6842
+      capacity_pct: 57.83
+      performances: 0
+    - week: "2009-03-15"
+      gross: 425268
+      attendance: 6490
+      capacity_pct: 54.85
+      performances: 1
+    - week: "2009-03-22"
+      gross: 640703
+      attendance: 9295
+      capacity_pct: 78.56
+      performances: 8
+    - week: "2009-03-29"
+      gross: 624769
+      attendance: 9147
+      capacity_pct: 77.31
+      performances: 8
+    - week: "2009-04-05"
+      gross: 575964
+      attendance: 8455
+      capacity_pct: 71.46
+      performances: 8
+    - week: "2009-04-12"
+      gross: 621770
+      attendance: 8856
+      capacity_pct: 74.85
+      performances: 8
+    - week: "2009-04-19"
+      gross: 603470
+      attendance: 8328
+      capacity_pct: 70.39
+      performances: 8
+    - week: "2009-04-26"
+      gross: 524435
+      attendance: 7039
+      capacity_pct: 59.49
+      performances: 8
+    - week: "2009-05-03"
+      gross: 495411
+      attendance: 6726
+      capacity_pct: 56.85
+      performances: 8
+    - week: "2009-05-10"
+      gross: 532528
+      attendance: 7144
+      capacity_pct: 60.38
+      performances: 8
+    - week: "2009-05-17"
+      gross: 559139
+      attendance: 7656
+      capacity_pct: 64.71
+      performances: 8
+    - week: "2009-05-24"
+      gross: 591570
+      attendance: 8103
+      capacity_pct: 68.48
+      performances: 8
+    - week: "2009-05-31"
+      gross: 481117
+      attendance: 6885
+      capacity_pct: 58.19
+      performances: 8
+    - week: "2009-06-07"
+      gross: 494842
+      attendance: 6741
+      capacity_pct: 56.97
+      performances: 8
+    - week: "2009-06-14"
+      gross: 578411
+      attendance: 7867
+      capacity_pct: 66.49
+      performances: 8
+    - week: "2009-06-21"
+      gross: 604487
+      attendance: 8037
+      capacity_pct: 67.93
+      performances: 8
+    - week: "2009-06-28"
+      gross: 597662
+      attendance: 8026
+      capacity_pct: 67.83
+      performances: 8
+    - week: "2009-07-05"
+      gross: 548311
+      attendance: 7995
+      capacity_pct: 67.57
+      performances: 8
+    - week: "2009-07-12"
+      gross: 605284
+      attendance: 8127
+      capacity_pct: 68.69
+      performances: 8
+    - week: "2009-07-19"
+      gross: 735939
+      attendance: 9505
+      capacity_pct: 80.33
+      performances: 8
+wikipedia:
+  title: "Blithe Spirit (play)"
+  url: "https://en.wikipedia.org/wiki/Blithe_Spirit_%28play%29"
+  pageid: 448898
+  match_score: 11
+  summary: "Blithe Spirit is a comic play by Noël Coward, described by the author as \"an improbable farce in three acts\". The play concerns the socialite and novelist Charles Condomine, who invites the eccentric medium and clairvoyant Madame Arcati to his house to conduct a séance, hoping to gather material for his next book. The scheme backfires when he is haunted by the ghost of his wilful and temperamental first wife, Elvira, after the séance. Elvira makes continual attempts to disrupt Charles's marriage to his second wife, Ruth, who cannot see or hear the ghost.\nThe play was first seen in the West End in 1941 and ran for 1,997 performances, a new record for a non-musical play in London. It also did well on Broadway later that year, running for 657 performances. The play was adapted for the cinema in 1945; a second film version followed in 2020. Coward directed a musical adaptation, High Spirits, seen on Broadway and in the West End in 1964. Radio and television presentations of the play have been broadcast in Britain and the US from 1944 onwards. It continues to be revived in the West End, on Broadway and elsewhere."
+  plot: "Charles Condomine is a successful novelist. At the start of the play, while dressing for dinner, he and his second wife, Ruth, discuss his first wife, Elvira, who died young, seven years earlier. He comments, \"I remember her physical attractiveness, which was tremendous, and her spiritual integrity, which was nil\". Among the Condomines' dinner guests is an eccentric medium, Madame Arcati, whom Charles has invited in the hope of learning about the occult for a story he is writing. He has arranged for her to conduct a séance after dinner. During the séance she plays a recording of Irving Berlin's song \"Always\" on the gramophone, inadvertently attracting the ghost of Elvira.\nThe medium leaves, unaware of what she has done. Only Charles can see or hear Elvira, and Ruth does not believe that Elvira exists, until a floating vase is handed to her out of thin air. The ghostly Elvira makes continued, and increasingly desperate, efforts to disrupt Charles's current marriage. Charles accuses her of being \"feckless and irresponsible and morally unstable\". She finally sabotages his car in the hope of killing him so that he will join her in the spirit world, but it is Ruth rather than Charles who drives off and is killed.\nRuth's ghost immediately comes back for revenge on Elvira, and though Charles cannot at first see Ruth, he can see that Elvira is being chased and tormented, and his house is in uproar. He calls Madame Arcati back to exorcise both the spirits, but instead of banishing them she unintentionally materialises Ruth. With both his dead wives now fully visible, and neither of them in the best of tempers, Charles, together with Madame Arcati, goes through séance after séance and spell after spell to try to exorcise them. It is not until Madame Arcati works out that the housemaid, Edith, is psychic and had unwittingly been the conduit through which Elvira was summoned that she succeeds in dematerialising both ghosts. Charles is left seemingly in peace, but Madame Arcati, hinting that the ghosts may still be around unseen, warns him that he should go far away as soon as possible. Coward repeats one of his signature theatrical devices at the end of the play, where the central character tiptoes out as the curtain falls – a device that he also used in Present Laughter, Private Lives and Hay Fever. Charles bids his vanished wives farewell and leaves at once; the unseen ghosts throw things and wreck the room as soon as he has gone."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Blithe Spirit
 
 *Revival play · opened 15 March 2009 at the Shubert Theatre (Broadway), New York*
+
+## Summary
+
+Blithe Spirit is a comic play by Noël Coward, described by the author as "an improbable farce in three acts". The play concerns the socialite and novelist Charles Condomine, who invites the eccentric medium and clairvoyant Madame Arcati to his house to conduct a séance, hoping to gather material for his next book. The scheme backfires when he is haunted by the ghost of his wilful and temperamental first wife, Elvira, after the séance. Elvira makes continual attempts to disrupt Charles's marriage to his second wife, Ruth, who cannot see or hear the ghost.
+The play was first seen in the West End in 1941 and ran for 1,997 performances, a new record for a non-musical play in London. It also did well on Broadway later that year, running for 657 performances. The play was adapted for the cinema in 1945; a second film version followed in 2020. Coward directed a musical adaptation, High Spirits, seen on Broadway and in the West End in 1964. Radio and television presentations of the play have been broadcast in Britain and the US from 1944 onwards. It continues to be revived in the West End, on Broadway and elsewhere.
 
 ## Run
 
@@ -34,22 +339,39 @@ sources:
 | Previewed from | 2009-02-26 |
 | Closed | 2009-07-19 |
 | Performances | unknown |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Charles | Mark Capri, Rupert Everett |
+| Charles | Mark Capri |
+| Charles | Rupert Everett |
 | Doctor Bradman | Simon Jones |
-| Edith | Elizabeth Norment, Susan Louise O'Connor |
+| Edith | Susan Louise O'Connor |
+| Edith | Elizabeth Norment |
 | Elvira | Christine Ebersole |
-| Madame Arcati | Angela Lansbury, Sandra Shipley |
+| Madame Arcati | Angela Lansbury |
+| Madame Arcati | Sandra Shipley |
 | Mrs. Bradman | Deborah Rush |
 | Ruth | Jayne Atkinson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -94,6 +416,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Steven Zweigbaum |
 | stage manager | Àra Marx |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -103,17 +429,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | psychic consultant | Paula Roberts |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 21 |
+| First report | 2009-03-01 |
+| Last report | 2009-07-19 |
+| Total gross | $11,603,724 |
+| Paid attendance | 162,121 |
+| Reported performances | 145 |
+| Average ticket | $71.57 |
+| Average capacity | 66.4% |
+| Best week | 2009-07-19 · $735,939 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Charles Condomine is a successful novelist. At the start of the play, while dressing for dinner, he and his second wife, Ruth, discuss his first wife, Elvira, who died young, seven years earlier. He comments, "I remember her physical attractiveness, which was tremendous, and her spiritual integrity, which was nil". Among the Condomines' dinner guests is an eccentric medium, Madame Arcati, whom Charles has invited in the hope of learning about the occult for a story he is writing. He has arranged for her to conduct a séance after dinner. During the séance she plays a recording of Irving Berlin's song "Always" on the gramophone, inadvertently attracting the ghost of Elvira.
+The medium leaves, unaware of what she has done. Only Charles can see or hear Elvira, and Ruth does not believe that Elvira exists, until a floating vase is handed to her out of thin air. The ghostly Elvira makes continued, and increasingly desperate, efforts to disrupt Charles's current marriage. Charles accuses her of being "feckless and irresponsible and morally unstable". She finally sabotages his car in the hope of killing him so that he will join her in the spirit world, but it is Ruth rather than Charles who drives off and is killed.
+Ruth's ghost immediately comes back for revenge on Elvira, and though Charles cannot at first see Ruth, he can see that Elvira is being chased and tormented, and his house is in uproar. He calls Madame Arcati back to exorcise both the spirits, but instead of banishing them she unintentionally materialises Ruth. With both his dead wives now fully visible, and neither of them in the best of tempers, Charles, together with Madame Arcati, goes through séance after séance and spell after spell to try to exorcise them. It is not until Madame Arcati works out that the housemaid, Edith, is psychic and had unwittingly been the conduit through which Elvira was summoned that she succeeds in dematerialising both ghosts. Charles is left seemingly in peace, but Madame Arcati, hinting that the ghosts may still be around unseen, warns him that he should go far away as soon as possible. Coward repeats one of his signature theatrical devices at the end of the play, where the central character tiptoes out as the curtain falls – a device that he also used in Present Laughter, Private Lives and Hay Fever. Charles bids his vanished wives farewell and leaves at once; the unseen ghosts throw things and wreck the room as soon as he has gone.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Blithe Spirit (play)](https://en.wikipedia.org/wiki/Blithe_Spirit_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

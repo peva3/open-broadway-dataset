@@ -1,30 +1,216 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322032"
 title: "Room Service"
 slug: "room-service-1953"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1953-04-06"
-closing_date: "1953-04-18"
-preview_date: null
-performances: 16
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Playhouse Theatre"
-  city: "New York"
-  id: "5301"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1953-04-06"
+  closing: "1953-04-18"
+counts:
+  previews: null
+  performances: 16
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Playhouse Theatre"
+      city: "New York"
+      start: "1953-04-06"
+      end: "1953-04-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sasha Smirnoff"
+      performer: "Alexander Asro"
+      person_id: "2575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph Gribble"
+      performer: "Bartlett Robinson"
+      person_id: "8629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon Jenkins"
+      performer: "Eric Brotherson"
+      person_id: "31120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Binion"
+      performer: "Everett Sloane"
+      person_id: "33076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christine Marlowe"
+      performer: "Georgann Johnson"
+      person_id: "38246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Glass"
+      performer: "Horace Cooper"
+      person_id: "47270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bank Messenger"
+      performer: "Irving Murray"
+      person_id: "48788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Blake"
+      performer: "Jack Bittner"
+      person_id: "50085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leo Davis"
+      performer: "Jack Lemmon"
+      person_id: "50414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hilda Manney"
+      performer: "Jeanne Russell"
+      person_id: "54027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gordon Miller"
+      performer: "John Randolph"
+      person_id: "58402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gregory Wagner"
+      performer: "Ralph Dunn"
+      person_id: "91048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Faker Englund"
+      performer: "Stanley Prager"
+      person_id: "100933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timonty Hogarth"
+      performer: "Woodrow Parfrey"
+      person_id: "112106"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Mortimer Offner"
+      person_id: "81919"
+    - department: "design"
+      role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+  producers:
+    - role: "producer"
+      name: "Don Hershey"
+      person_id: "23990"
+    - role: "producer (in association with)"
+      name: "John Murray"
+      person_id: "58215"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Room Service (play)"
+  url: "https://en.wikipedia.org/wiki/Room_Service_%28play%29"
+  pageid: 25525765
+  match_score: 6
+  summary: "Room Service is a farce written by Allen Boretz and John Murray."
+  plot: "The setting is in Gordon Miller's room in the White Way Hotel.\n\nA nimble-witted producer, living on credit with several actors in a Broadway hotel, is desperately in need of an angel with $15,000."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Room Service
 
 *Revival play · opened 06 April 1953 at the Playhouse Theatre, New York*
+
+## Summary
+
+Room Service is a farce written by Allen Boretz and John Murray.
 
 ## Run
 
@@ -34,8 +220,14 @@ sources:
 | Previewed from | — |
 | Closed | 1953-04-18 |
 | Performances | 16 |
-| Theatre | Playhouse Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Playhouse Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +248,15 @@ sources:
 | Simon Jenkins | Eric Brotherson |
 | Timonty Hogarth | Woodrow Parfrey |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -77,24 +277,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Don Hershey |
 | producer (in association with) | John Murray |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | John Murray |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The setting is in Gordon Miller's room in the White Way Hotel.
+
+A nimble-witted producer, living on credit with several actors in a Broadway hotel, is desperately in need of an angel with $15,000.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Room Service (play)](https://en.wikipedia.org/wiki/Room_Service_%28play%29) (CC BY-SA).

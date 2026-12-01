@@ -1,30 +1,190 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2591"
 title: "Maria Golovin"
 slug: "maria-golovin-1958"
+aliases: []
 show_type: "opera"
 production_type: "original"
-opening_date: "1958-11-05"
-closing_date: "1958-11-08"
-preview_date: null
-performances: 5
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1958-11-05"
+  closing: "1958-11-08"
+counts:
+  previews: null
+  performances: 5
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1958-11-05"
+      end: "1958-11-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Maria Golovin"
+      performer: "Franca Duval"
+      person_id: "34511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "John Kuhn"
+      person_id: "57914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trottolo"
+      performer: "Lorenzo Muti"
+      person_id: "68569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Zuckertanz"
+      performer: "Norman Kelley"
+      person_id: "85426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother"
+      performer: "Patricia Neway"
+      person_id: "87069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donato"
+      performer: "Richard Cross"
+      person_id: "92632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agata"
+      performer: "Ruth Kobart"
+      person_id: "97255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prisoner"
+      performer: "William Chapman"
+      person_id: "110381"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Herbert Grossman"
+      person_id: "46616"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
+    - department: "design"
+      role: "lighting designer"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "costume designer"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "scenic designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+  producers:
+    - role: "producer (in association with)"
+      name: "Byron Goldman"
+      person_id: "13634"
+    - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+  crew:
+    - role: "stage manager"
+      name: "Richard Evans"
+      person_id: "92697"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Maria Golovin"
+  url: "https://en.wikipedia.org/wiki/Maria_Golovin"
+  pageid: 2037468
+  match_score: 7
+  summary: "Maria Golovin is an English language opera in three acts by Gian Carlo Menotti. It is through-composed and centers on a romantic encounter between a blind recluse named Donato and the title character, a married woman living in a European country a few years after a war. The work was commissioned by Peter Herman Adler of the NBC Opera Theatre.\nIts first performance was at the International Exposition Pavilion Theater at Expo '58 in Brussels on 20 August 1958. Later that year, David Merrick and the NBC Opera mounted a Broadway production billed as a \"musical drama.\" It was staged by Menotti and ran for five performances at the Martin Beck Theatre. The cast included Patricia Neway, Ruth Kobart, Norman Kelley, William Chapman, and Richard Cross, who won the 1959 Theatre World Award for his performance. Maria Golovin is not part of the usual operatic repertory and rarely is performed today, although The Paley Center for Media (Museum of Television & Radio) in New York  scheduled a screening of the 1959 NBC Opera production of the work, starring Franca Duval, Richard Cross, and Patricia Neway, for May 21, 2011 at 2 p.m. followed by a discussion with Richard Cross."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Maria Golovin
 
 *Original opera · opened 05 November 1958 at the Martin Beck Theatre, New York*
+
+## Summary
+
+Maria Golovin is an English language opera in three acts by Gian Carlo Menotti. It is through-composed and centers on a romantic encounter between a blind recluse named Donato and the title character, a married woman living in a European country a few years after a war. The work was commissioned by Peter Herman Adler of the NBC Opera Theatre.
+Its first performance was at the International Exposition Pavilion Theater at Expo '58 in Brussels on 20 August 1958. Later that year, David Merrick and the NBC Opera mounted a Broadway production billed as a "musical drama." It was staged by Menotti and ran for five performances at the Martin Beck Theatre. The cast included Patricia Neway, Ruth Kobart, Norman Kelley, William Chapman, and Richard Cross, who won the 1959 Theatre World Award for his performance. Maria Golovin is not part of the usual operatic repertory and rarely is performed today, although The Paley Center for Media (Museum of Television & Radio) in New York  scheduled a screening of the 1959 NBC Opera production of the work, starring Franca Duval, Richard Cross, and Patricia Neway, for May 21, 2011 at 2 p.m. followed by a discussion with Richard Cross.
 
 ## Run
 
@@ -34,8 +194,14 @@ sources:
 | Previewed from | — |
 | Closed | 1958-11-08 |
 | Performances | 5 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +216,11 @@ sources:
 | Servant | John Kuhn |
 | Trottolo | Lorenzo Muti |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -88,6 +258,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Richard Evans |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +269,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Gian Carlo Menotti |
 | production coordinator | Louis B Ames |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Maria Golovin](https://en.wikipedia.org/wiki/Maria_Golovin) (CC BY-SA).

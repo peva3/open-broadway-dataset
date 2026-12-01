@@ -1,30 +1,234 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316053"
 title: "As You Desire Me"
 slug: "as-you-desire-me-1931"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1931-01-28"
-closing_date: null
-preview_date: null
-performances: 142
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Maxine Elliott's Theatre"
-  city: "New York"
-  id: "5622"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-01-28"
+  closing: null
+counts:
+  previews: null
+  performances: 142
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Maxine Elliott's Theatre"
+      city: "New York"
+      start: "1931-01-28"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Another Woman"
+      performer: "Amy Jonap"
+      person_id: "4383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bruno Pieri"
+      performer: "Brandon Peters"
+      person_id: "12669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Maid"
+      performer: "Charlotte Orr"
+      person_id: "17360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Man"
+      performer: "Cledge Roberts"
+      person_id: "18949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inez"
+      performer: "Dorothy Day"
+      person_id: "24997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl Salter"
+      performer: "Douglass Dumbrille"
+      person_id: "25769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moto"
+      performer: "Goo Chong"
+      person_id: "41219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Young Man"
+      performer: "Hugh Cairns"
+      person_id: "47643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Doctor"
+      performer: "John O'Meara"
+      person_id: "58260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boffi"
+      performer: "José Ruben"
+      person_id: "60423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Unknown One"
+      performer: "Judith Anderson"
+      person_id: "60668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mop"
+      performer: "Mary Miner"
+      person_id: "76120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Masperi"
+      performer: "Mortimer Weldon"
+      person_id: "81922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Salesio"
+      performer: "Philip Leigh"
+      person_id: "89771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lena"
+      performer: "Vera G Hurst"
+      person_id: "106863"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Marcel Varneli"
+      person_id: "72097"
+    - department: "direction"
+      role: "technical director"
+      name: "Peter Davis"
+      person_id: "89097"
+    - department: "design"
+      role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+  producers:
+    - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+  crew:
+    - role: "stage manager"
+      name: "Fred Kaufman"
+      person_id: "36490"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "As You Desire Me"
+  url: "https://en.wikipedia.org/wiki/As_You_Desire_Me"
+  pageid: 11159781
+  match_score: 4
+  summary: "\"As You Desire Me\" may refer to:\n\nAs You Desire Me (play) (Come tu mi vuoi), a 1930 play by Luigi Pirandello\nAs You Desire Me (film), a 1932 movie starring Greta Garbo based on the play\n\"As You Desire Me\" (song), a popular song recorded by Frank Sinatra, Jo Stafford, and others\nAs You Desire Me (Jo Stafford album), a 1952 Jo Stafford album featuring the song\nAs You Desire Me (Bill Doggett album), a 1956 album by Bill Doggett featuring the song"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # As You Desire Me
 
 *Original play · opened 28 January 1931 at the Maxine Elliott's Theatre, New York*
+
+## Summary
+
+"As You Desire Me" may refer to:
+
+As You Desire Me (play) (Come tu mi vuoi), a 1930 play by Luigi Pirandello
+As You Desire Me (film), a 1932 movie starring Greta Garbo based on the play
+"As You Desire Me" (song), a popular song recorded by Frank Sinatra, Jo Stafford, and others
+As You Desire Me (Jo Stafford album), a 1952 Jo Stafford album featuring the song
+As You Desire Me (Bill Doggett album), a 1956 album by Bill Doggett featuring the song
 
 ## Run
 
@@ -34,8 +238,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 142 |
-| Theatre | Maxine Elliott's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Maxine Elliott's Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +267,15 @@ sources:
 | Salesio | Philip Leigh |
 | The Unknown One | Judith Anderson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -84,6 +302,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Fred Kaufman |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -91,18 +313,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Luigi Pirandello |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [As You Desire Me](https://en.wikipedia.org/wiki/As_You_Desire_Me) (CC BY-SA).

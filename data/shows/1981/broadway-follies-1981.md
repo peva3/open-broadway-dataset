@@ -1,25 +1,333 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2872"
 title: "Broadway Follies"
 slug: "broadway-follies-1981"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1981-03-15"
-closing_date: "1981-03-15"
-preview_date: null
-performances: 1
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Nederlander Theatre"
-  city: "New York"
-  id: "7047"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1981-03-15"
+  closing: "1981-03-15"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Nederlander Theatre"
+      city: "New York"
+      start: "1981-03-15"
+      end: "1981-03-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "The Broadway Follies Chorus"
+      performer: "Alice Ann Oakes"
+      person_id: "3128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Alice Anne Oakes"
+      person_id: "3129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Broadway Follies Chorus"
+      performer: "Aurelio Padron"
+      person_id: "7764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Broadway Follies Chorus"
+      performer: "Brad Miskell"
+      person_id: "12577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bearpaw"
+      person_id: "17608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Broadway Follies Chorus"
+      performer: "D'arcy Phifer"
+      person_id: "20302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gaylord Maynard"
+      person_id: "37856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Karen Teti"
+      person_id: "61843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Kitty Kuhn"
+      person_id: "64019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lorene Yarnell"
+      person_id: "68555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Los Malambos"
+      person_id: "68780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Broadway Follies Chorus"
+      performer: "Mark Martino"
+      person_id: "74721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Broadway Follies Chorus"
+      performer: "Mark Ruhala"
+      person_id: "74781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael Davis"
+      person_id: "78590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Milo  Roger"
+      person_id: "80031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Nancy Meadows"
+      person_id: "83542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Broadway Follies Chorus"
+      performer: "R J Peters"
+      person_id: "90692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "RJ Peters"
+      person_id: "90792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Shields"
+      person_id: "94812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Scott's Royal Boxers"
+      person_id: "99095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Stephen Bourneuf"
+      person_id: "101208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Broadway Follies Chorus"
+      performer: "Suzanne Walker"
+      person_id: "102397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tessie O'Shea"
+      person_id: "103614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Amazing Carazini"
+      person_id: "103670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Dingbats"
+      person_id: "103736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Travis Hudson"
+      person_id: "106102"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Bill Byers"
+      person_id: "11063"
+    - department: "music"
+      role: "musical director"
+      name: "Joseph Stecko"
+      person_id: "60041"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Marvin Laird"
+      person_id: "75475"
+    - department: "music"
+      role: "composer"
+      name: "Walter Marks"
+      person_id: "109190"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Yolanda Segovia"
+      person_id: "112295"
+    - department: "direction"
+      role: "choreographer"
+      name: "Arthur Faria"
+      person_id: "6989"
+    - department: "direction"
+      role: "director"
+      name: "Donald Driver"
+      person_id: "24226"
+    - department: "design"
+      role: "sound designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "costume designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "hair designer"
+      name: "Joe Tubens"
+      person_id: "56528"
+    - department: "design"
+      role: "scenic designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "lighting designer"
+      name: "Roger Morgan"
+      person_id: "95434"
+  producers:
+    - role: "producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+  crew:
+    - role: "assistant stage manager"
+      name: "Joel Tropper"
+      person_id: "56625"
+    - role: "stage manager"
+      name: "John Actman"
+      person_id: "56735"
+    - role: "production stage manager"
+      name: "Robert V Straus"
+      person_id: "94920"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Broadway Follies
@@ -34,18 +342,51 @@ sources:
 | Previewed from | — |
 | Closed | 1981-03-15 |
 | Performances | 1 |
-| Theatre | Nederlander Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Nederlander Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Chorus | Alice Anne Oakes, Karen Teti, Kitty Kuhn, Nancy Meadows, RJ Peters, Stephen Bourneuf |
-| Performer | Bearpaw, Gaylord Maynard, Lorene Yarnell, Los Malambos, Michael Davis, Milo  Roger, Robert Shields, Scott's Royal Boxers, Tessie O'Shea, The Amazing Carazini, The Dingbats, Travis Hudson |
-| The Broadway Follies Chorus | Alice Ann Oakes, Aurelio Padron, Brad Miskell, D'arcy Phifer, Mark Martino, Mark Ruhala, R J Peters, Suzanne Walker |
+| Chorus | Stephen Bourneuf |
+| Chorus | Alice Anne Oakes |
+| Chorus | Karen Teti |
+| Chorus | Kitty Kuhn |
+| Chorus | Nancy Meadows |
+| Chorus | RJ Peters |
+| Performer | Tessie O'Shea |
+| Performer | The Amazing Carazini |
+| Performer | The Dingbats |
+| Performer | Travis Hudson |
+| Performer | Bearpaw |
+| Performer | Gaylord Maynard |
+| Performer | Lorene Yarnell |
+| Performer | Los Malambos |
+| Performer | Michael Davis |
+| Performer | Milo  Roger |
+| Performer | Robert Shields |
+| Performer | Scott's Royal Boxers |
+| The Broadway Follies Chorus | Suzanne Walker |
+| The Broadway Follies Chorus | Brad Miskell |
+| The Broadway Follies Chorus | D'arcy Phifer |
+| The Broadway Follies Chorus | Alice Ann Oakes |
+| The Broadway Follies Chorus | Mark Martino |
+| The Broadway Follies Chorus | Mark Ruhala |
+| The Broadway Follies Chorus | Aurelio Padron |
+| The Broadway Follies Chorus | R J Peters |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -92,6 +433,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Robert V Straus |
 | stage manager | John Actman |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -100,17 +445,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | dance captain | Debbie Bier Prouty |
 | theatre owner / operator | The Messrs Nederlander |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

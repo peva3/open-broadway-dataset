@@ -1,25 +1,645 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2096"
 title: "Good Boy"
 slug: "good-boy-1928"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1928-09-05"
-closing_date: null
-preview_date: null
-performances: 253
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Hammerstein's Theatre"
-  city: "New York"
-  id: "7274"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-09-05"
+  closing: null
+counts:
+  previews: null
+  performances: 253
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hammerstein's Theatre"
+      city: "New York"
+      start: "1928-09-05"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Chorus"
+      performer: "Aida Conkey"
+      person_id: "1416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Alice Akers"
+      person_id: "3120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Alice Raisen"
+      person_id: "3435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"New York\""
+      performer: "Ariel Millars"
+      person_id: "6539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Arthur Craig"
+      person_id: "6934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Bellboy"
+      performer: "Arthur Sullivan"
+      person_id: "7332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trevor"
+      performer: "Austin Clark"
+      person_id: "7777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty Summers"
+      performer: "Barbara Newberry"
+      person_id: "8340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Beryl Golden"
+      person_id: "10116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Betty Croke"
+      person_id: "10550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Betty Wright"
+      person_id: "10872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Billie Cortez"
+      person_id: "11358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Bob Abbott"
+      person_id: "11914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Bobby Gorman"
+      person_id: "12284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Boo Phelps"
+      person_id: "12460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmie"
+      performer: "Borrah Minevitch"
+      person_id: "12514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Buddie Haines"
+      person_id: "13401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Bunny Schum"
+      person_id: "13475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cicero Meakin"
+      performer: "Charles Butterworth"
+      person_id: "16030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby D'Arnell"
+      performer: "Dan Healy"
+      person_id: "20660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Dick Neely"
+      person_id: "23507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Dolores Nito"
+      person_id: "23823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Dorothy Jocelyn"
+      person_id: "25173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Dorothy Ward"
+      person_id: "25471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Meakin"
+      performer: "Eddie Buzzell"
+      person_id: "26700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Edwin Gaillard"
+      person_id: "28483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ma Meakin"
+      performer: "Effie Shannon"
+      person_id: "28691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Lady"
+      performer: "Elsie Percival"
+      person_id: "30411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elvira Hobbs"
+      performer: "Evelyn Bennett"
+      person_id: "32808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Flo White"
+      person_id: "33849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Georgette Caryl"
+      person_id: "39673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elevator Boy"
+      performer: "Gordon Merrit"
+      person_id: "41320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Grace La Rue"
+      person_id: "41591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Grafter"
+      performer: "Gus Quinlan"
+      person_id: "42205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pansy McManus"
+      performer: "Helen Kane"
+      person_id: "45318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Helene McGlynn"
+      person_id: "45812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gob"
+      performer: "Henry Corsell"
+      person_id: "46061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Howard Raymond"
+      person_id: "47516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Irene Carroll"
+      person_id: "48406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Jack Irwin"
+      person_id: "50352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Clerk"
+      performer: "Jack O'Hare"
+      person_id: "50544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Jean Unger"
+      person_id: "53785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Jeanne Fayal"
+      person_id: "53971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ticket Speculator"
+      performer: "Joseph Ames"
+      person_id: "59386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Kay Wolf"
+      person_id: "62901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A.A. Stone"
+      performer: "Lester Bernard"
+      person_id: "66808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Lillian Burke"
+      person_id: "67302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Loretta Flushing"
+      person_id: "68587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Louise Allen"
+      person_id: "69337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theatregoer's Girl Friend"
+      performer: "Louise Blakeley"
+      person_id: "69362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Lucille Mercier"
+      person_id: "69922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Mabel Olsen"
+      person_id: "71067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Madelyn Eubanks"
+      person_id: "71384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Margaret Callan"
+      person_id: "72329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Mary Bay"
+      person_id: "75587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Mildred Lorrain"
+      person_id: "79811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manhattan"
+      performer: "Milton Douglas"
+      person_id: "80068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pawnbroker"
+      performer: "Morris Tepper"
+      person_id: "81889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Landlady"
+      performer: "Muriel Greel"
+      person_id: "82935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Muriel Griswold"
+      person_id: "82938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Ned Lynn"
+      person_id: "84050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Neil Stone"
+      person_id: "84169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Olive Kenyon"
+      person_id: "85870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Peggy Driscoll"
+      person_id: "88538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theatregoer"
+      performer: "Phil Daly"
+      person_id: "89561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Rosemary Farmer"
+      person_id: "96275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Ruth Cunliffe"
+      person_id: "97113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Ruth Mason"
+      person_id: "97302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pa Meakin"
+      performer: "Sam Hearn"
+      person_id: "98107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brakeman"
+      performer: "Stan Rock"
+      person_id: "100805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Sylvia Collinson"
+      person_id: "102625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Bellboy"
+      performer: "Tom Martin"
+      person_id: "105502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Virginia Case"
+      person_id: "107826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dago"
+      performer: "Will Withe"
+      person_id: "110062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theatre Treasurer"
+      performer: "William Metz"
+      person_id: "111177"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Herbert P Stothart"
+      person_id: "46684"
+    - department: "music"
+      role: "musical director"
+      name: "Herbert P Stothart"
+      person_id: "46684"
+    - department: "direction"
+      role: "choreographer"
+      name: "Busby Berkeley"
+      person_id: "13591"
+    - department: "direction"
+      role: "director"
+      name: "Reginald Hammerstein"
+      person_id: "92043"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Wenger"
+      person_id: "58811"
+    - department: "design"
+      role: "costume designer"
+      name: "Mark Mooring"
+      person_id: "74735"
+  producers:
+    - role: "producer"
+      name: "Arthur Hammerstein"
+      person_id: "7048"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Good Boy
@@ -34,8 +654,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 253 |
-| Theatre | Hammerstein's Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Hammerstein's Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,7 +673,52 @@ sources:
 | Betty Summers | Barbara Newberry |
 | Bobby D'Arnell | Dan Healy |
 | Brakeman | Stan Rock |
-| Chorus | Aida Conkey, Alice Akers, Alice Raisen, Arthur Craig, Beryl Golden, Betty Croke, Betty Wright, Billie Cortez, Bob Abbott, Bobby Gorman, Boo Phelps, Buddie Haines, Bunny Schum, Dolores Nito, Dorothy Jocelyn, Dorothy Ward, Edwin Gaillard, Flo White, Georgette Caryl, Grace La Rue, Helene McGlynn, Howard Raymond, Irene Carroll, Jack Irwin, Jean Unger, Jeanne Fayal, Kay Wolf, Lillian Burke, Loretta Flushing, Louise Allen, Lucille Mercier, Mabel Olsen, Madelyn Eubanks, Margaret Callan, Mary Bay, Mildred Lorrain, Muriel Griswold, Ned Lynn, Neil Stone, Olive Kenyon, Peggy Driscoll, Rosemary Farmer, Ruth Cunliffe, Ruth Mason, Sylvia Collinson, Virginia Case |
+| Chorus | Beryl Golden |
+| Chorus | Sylvia Collinson |
+| Chorus | Betty Croke |
+| Chorus | Virginia Case |
+| Chorus | Betty Wright |
+| Chorus | Billie Cortez |
+| Chorus | Bob Abbott |
+| Chorus | Bobby Gorman |
+| Chorus | Boo Phelps |
+| Chorus | Buddie Haines |
+| Chorus | Bunny Schum |
+| Chorus | Aida Conkey |
+| Chorus | Dolores Nito |
+| Chorus | Dorothy Jocelyn |
+| Chorus | Dorothy Ward |
+| Chorus | Edwin Gaillard |
+| Chorus | Alice Akers |
+| Chorus | Flo White |
+| Chorus | Alice Raisen |
+| Chorus | Georgette Caryl |
+| Chorus | Grace La Rue |
+| Chorus | Helene McGlynn |
+| Chorus | Howard Raymond |
+| Chorus | Irene Carroll |
+| Chorus | Jack Irwin |
+| Chorus | Jean Unger |
+| Chorus | Jeanne Fayal |
+| Chorus | Kay Wolf |
+| Chorus | Lillian Burke |
+| Chorus | Loretta Flushing |
+| Chorus | Louise Allen |
+| Chorus | Arthur Craig |
+| Chorus | Lucille Mercier |
+| Chorus | Mabel Olsen |
+| Chorus | Madelyn Eubanks |
+| Chorus | Margaret Callan |
+| Chorus | Mary Bay |
+| Chorus | Mildred Lorrain |
+| Chorus | Muriel Griswold |
+| Chorus | Ned Lynn |
+| Chorus | Neil Stone |
+| Chorus | Olive Kenyon |
+| Chorus | Peggy Driscoll |
+| Chorus | Rosemary Farmer |
+| Chorus | Ruth Cunliffe |
+| Chorus | Ruth Mason |
 | Cicero Meakin | Charles Butterworth |
 | Dago | Will Withe |
 | Elevator Boy | Gordon Merrit |
@@ -72,7 +743,11 @@ sources:
 | Trevor | Austin Clark |
 | Walter Meakin | Eddie Buzzell |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -101,25 +776,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Arthur Hammerstein |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Henry Myers |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

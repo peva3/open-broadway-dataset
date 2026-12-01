@@ -1,7 +1,13 @@
 # Sources
 
-Every dataset used here, what it covers, and what its licence actually permits.
-A source is only listed as usable once its terms have been read, not assumed.
+Every dataset used here, what it covers, and what its terms actually say. A
+source is only listed as usable once its terms have been read, not assumed.
+
+The owner's build directive (2026-12-01) is to compile from as many sources as
+needed and not wait for a single blanket licence. That is a build-time decision:
+each generated file records its own `sources:`, and this table records what each
+source is and what its terms permit. It is not a claim that the compiled dataset
+carries one open licence.
 
 ## In use
 
@@ -10,34 +16,73 @@ A source is only listed as usable once its terms have been read, not assumed.
 - **What:** 13,825 productions (1732–2020), 112,669 people, 3,004 role types,
   438 theatres, 321,731 person–production–role credits.
 - **Where:** `https://github.com/Open-Broadway-Data/static-website`
-  (`assets/data/all_open_broadway_data_database_use.zip`, pinned by SHA-256).
+  (`assets/data/all_open_broadway_data_database_use.zip`, pinned by SHA-256
+  `d994a4c2…`).
 - **Origin:** the export is IBDB-derived (Internet Broadway Database).
 - **Licence:** **none stated.** The repository has no licence file and the data
-  page states no terms. This means we have no grant to redistribute it.
-- **Use here:** seed only. It populates ids, dates, houses, performances and
-  credits. It does **not** get published as the project's open dataset until the
-  licensing question is resolved (TODO Phase 1).
+  page states no terms.
+- **Use here:** seed for ids, dates, houses, performances and credits. Scope
+  filter 1927+ yields 7,114 productions. Every generated file tags
+  `obd-ibdb-2020` and treats it as a seed, not an authority.
 - **Quality notes:** tryout venues are sometimes recorded as the Broadway house
   (*Show Boat* 1927 → National Theatre, Washington DC, instead of the Ziegfeld);
   understudies/swings are essentially absent; orchestra credits cover ~6% of
-  productions; duplicate person records exist for individual actors.
+  productions; closing dates cover 67%; duplicate person records exist.
+- **Gap:** the export ends in 2020, so 2021–2026 openings are missing; those
+  are discovered from Playbill weekly reports instead (160 runs so far).
 
-### Wikipedia / Wikidata
+### Wikipedia (English)
 
-- **What:** plot summaries, production history, infobox dates, awards, aliases.
-- **Licence:** CC BY-SA 4.0 (Wikipedia text), CC0 (Wikidata statements).
-- **Use here:** planned primary enrichment source (Phase 4). Text must carry
-  attribution and share-alike notice; structured facts from Wikidata are CC0.
-- **Access:** `en.wikipedia.org/w/api.php` and `query.wikidata.org/sparql` are
-  reachable from the build environment.
+- **What:** lead summary, plot/synopsis and awards text; canonical article link.
+- **Where:** `https://en.wikipedia.org/w/api.php` (`prop=extracts`,
+  `explaintext=1`). Cached per page id under `data/cache/wikipedia/`.
+- **Licence:** CC BY-SA 4.0 for article text. Each generated file links the
+  article it used and records `wikipedia` as a source.
+- **Use here:** 3,561 of 7,178 productions resolved, 2,314 with a plot section,
+  using title-qualified candidates and a
+  conservative score threshold. A production with no safe match is left
+  unmatched (`no-wikipedia-match`) rather than attached to a wrong article.
+- **Limits:** coverage depends on article quality; plot sections are absent from
+  many older or short articles; awards are stored as prose, not structured
+  records. Search API is rate-limited, so resolution uses batched title lookups
+  plus the cache.
 
-### Broadway League / Playbill weekly grosses
+### Playbill — weekly Broadway grosses
 
-- **What:** weekly gross, potential gross, attendance, capacity %, average and
-  top ticket price, from June 1985 onward.
-- **Licence:** reported figures are factual; the *compilations* are published by
-  the League/Playbill and their terms vary. Review before redistribution.
-- **Use here:** Phase 5. Pre-1985 productions are marked "no reported grosses".
+- **What:** one table per week from **1985-06-09 to the present** (2,091 weeks
+  when last enumerated): production, theatre, gross, potential gross, average
+  and top ticket, seats sold, seats in the theatre, performances, previews and
+  capacity percent.
+- **Where:** `https://playbill.com/grosses?week=YYYY-MM-DD`. The parsed table is
+  cached one gzip file per week under `data/cache/playbill/`.
+- **Licence:** Playbill's `robots.txt` allows crawling (`User-agent: *` /
+  `Allow: /`) and asks that content not be used for AI training; this build uses
+  it as reference data for a public database, not for model training.
+- **Use here:** primary `box_office` source and the discovery feed for runs
+  missing from the seed. It supersedes CORGIS's date range (1990–2016) and
+  extends coverage to the current week.
+- **Limits:** potential gross and top ticket are blank on some weeks; the table
+  reports week-ending dates, so a production's first reported week is an upper
+  bound on its opening, not the opening date itself.
+
+### CORGIS — Broadway weekly grosses
+
+- **What:** 31,296 weekly production rows, **1990-08-26 through 2016-08-14**.
+  Columns: week, show name, theatre, show type, paid attendance, capacity
+  percent, gross, gross potential, performances that week.
+- **Where:** `https://corgis-edu.github.io/corgis/datasets/csv/broadway/broadway.csv`
+  (pinned by SHA-256 `b390044d…`).
+- **Origin:** the weekly figures are the Broadway League's reported box-office
+  tables, redistributed by the CORGIS project.
+- **Licence:** CORGIS does not restate terms in the CSV. The underlying reported
+  figures are factual; the compilation's terms should be re-checked before
+  redistribution.
+- **Use here:** fallback when the Playbill cache is absent. Matching is by
+  normalised title plus run dates, which separates originals from revivals.
+  Productions before 1990 and weeks after 2016-08-14 are marked as not recorded,
+  never as zero.
+- **Limits:** `Gross Potential` is mostly 0 and is not used. `Show.Theatre` is
+  often the generic "Broadway", so theatre is not used as a match key.
 
 ## Evaluated and rejected
 
@@ -48,12 +93,14 @@ A source is only listed as usable once its terms have been read, not assumed.
 | Kaggle "Broadway Shows data" | Playbill-scraped grosses 1985–2022, licence "Unknown"; Playbill asks that content not be used to train models. |
 | Apify Playbill scraper | Paid third-party service. Out of scope (Section 36.4). |
 | `yuxinlg/musical_database_ibdb` | Scraper code only; explicitly ships no data and requires the same IBDB access that is blocked. |
-| CORGIS `broadway.csv` | Weekly grosses from 1990 only; usable as a cross-check, not a backbone. |
+| `natyncaldas/broadway-grosses-dataset` | BroadwayWorld lifetime totals, one row per title. Only 48 of 1,005 title matches agreed with the seed's performance counts (e.g. *A Chorus Line* 2,456 vs 6,137), so a lifetime gross would attach to the wrong production. |
 
 ## Rules for adding a source
 
-1. Read the terms; record the licence and the attribution string in this file.
+1. Read the terms; record the licence and any attribution string in this file.
 2. Pin the exact URL and a SHA-256 in `scripts/fetch_sources.py`.
 3. Never commit the raw extract; commit the fetch script and this note.
-4. If the licence is unclear, the source can inform a file but cannot be the
-   published dataset.
+4. If the terms are unclear, say so here and keep the source tagged per file —
+   do not describe the compiled dataset as having a licence it does not have.
+5. Never treat a title-only match as identity. Match on dates, venue or credit
+   overlap before attaching a record.

@@ -1,31 +1,534 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4586"
 title: "Follies"
 slug: "follies-1971"
+aliases:
+  - "The Girls Upstairs (working title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1971-04-04"
-closing_date: "1972-07-01"
-preview_date: null
-performances: 522
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Colonial Theatre"
-  city: "Boston"
-  id: "5567"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1971-04-04"
+  closing: "1972-07-01"
+counts:
+  previews: null
+  performances: 522
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Colonial Theatre"
+        city: "Boston"
+        start: "1971-04-04"
+        end: "1972-07-01"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Party Musician"
+      performer: "Aaron Bell"
+      person_id: "459"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phyllis Rogers Stone"
+      performer: "Alexis Smith"
+      person_id: "2821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dimitri Weismann"
+      performer: "Arnold Moss"
+      person_id: "6727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Musician"
+      performer: "Charles Spies"
+      person_id: "16995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theodore Whitman"
+      performer: "Charles Welch"
+      person_id: "17136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major-Domo"
+      performer: "Dick Latessa"
+      person_id: "23494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer and Dancer"
+      performer: "Donald Weissmuller"
+      person_id: "24400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally Durant Plummer"
+      performer: "Dorothy Collins"
+      person_id: "24958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dimitri Weismann"
+      performer: "Edwin Steffe"
+      person_id: "28582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christine Crane"
+      performer: "Ethel Barrymore Colt"
+      person_id: "31939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hattie Walker"
+      performer: "Ethel Shutta"
+      person_id: "32193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solange LaFitte"
+      performer: "Fifi D'Orsay"
+      person_id: "33749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willy Wheeler"
+      performer: "Fred Kelly"
+      person_id: "36493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buddy Plummer"
+      performer: "Gene Nelson"
+      person_id: "37999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Vanessa"
+      performer: "Graciela Daniele"
+      person_id: "41747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Buddy"
+      performer: "Harvey Evans"
+      person_id: "44563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dee Dee West"
+      performer: "Helon Blount"
+      person_id: "45867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vanessa"
+      performer: "Jayne Turner"
+      person_id: "53395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chauffeur"
+      performer: "John Grigas"
+      person_id: "57594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max Deems"
+      performer: "John J Martin"
+      person_id: "57809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benjamin Stone"
+      performer: "John McMartin"
+      person_id: "58130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer and Dancer"
+      performer: "Joseph Nelson"
+      person_id: "59883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer and Dancer"
+      performer: "Julie Pars"
+      person_id: "61230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heidi Schiller"
+      performer: "Justine Johnston"
+      person_id: "61618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showgirl"
+      performer: "Kathie Dalton"
+      person_id: "62427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer and Dancer"
+      performer: "Kenneth Urmston"
+      person_id: "63466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Ben"
+      performer: "Kurt Peterson"
+      person_id: "64229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showgirl"
+      performer: "Linda Perkins"
+      person_id: "67806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emily Whitman"
+      performer: "Marcie Stringer"
+      person_id: "72201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showgirl"
+      performer: "Margot Travers"
+      person_id: "72896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Sally"
+      performer: "Marti Rolph"
+      person_id: "75196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Hattie"
+      performer: "Mary Jane Houdina"
+      person_id: "75904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stella Deems"
+      performer: "Mary McCarty"
+      person_id: "76080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roscoe"
+      performer: "Michael Bartlett"
+      person_id: "78451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer and Dancer"
+      performer: "Michael Misita"
+      person_id: "78995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chet Richards"
+      performer: "Peter Walker"
+      person_id: "89464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kevin"
+      performer: "Ralph Nelson"
+      person_id: "91139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer and Dancer"
+      performer: "Rita O'Connor"
+      person_id: "93517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Musician"
+      performer: "\"ii\" Robert Curtis"
+      person_id: "93945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer and Dancer"
+      performer: "Roy Barry"
+      person_id: "96488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meredith Lane"
+      performer: "Sheila Smith"
+      person_id: "99652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandra Donovan"
+      performer: "Sonja Levkova"
+      person_id: "100553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer and Dancer"
+      performer: "Steven Boockvor"
+      person_id: "101628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showgirl"
+      performer: "Suzanne Briggs"
+      person_id: "102308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer and Dancer"
+      performer: "Suzanne Rogers"
+      person_id: "102379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Musician"
+      performer: "Taft Jordan"
+      person_id: "102933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showgirl"
+      performer: "Trudy Carson"
+      person_id: "106251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showgirl"
+      performer: "Ursula Maschmeyer"
+      person_id: "106467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vincent"
+      performer: "Victor Griffin"
+      person_id: "107166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Heidi"
+      performer: "Victoria Mallory"
+      person_id: "107298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Phyllis"
+      performer: "Virginia Sandifur"
+      person_id: "108018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carlotta Campion"
+      performer: "Yvonne De+Carlo"
+      person_id: "112404"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "dance music arranger"
+      name: "John Berkman"
+      person_id: "56897"
+    - department: "music"
+      role: "orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "assistant musical director"
+      name: "Paul Cianci"
+      person_id: "87515"
+    - department: "music"
+      role: "composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Bob Avian"
+      person_id: "11920"
+    - department: "direction"
+      role: "director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "choreographer"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "design"
+      role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "costume designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "sound designer"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "make-up designer"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+  crew:
+    - role: "assistant stage manager"
+      name: "Donald Weissmuller"
+      person_id: "24400"
+    - role: "production stage manager"
+      name: "Fritz Holt"
+      person_id: "37199"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Follies"
+  url: "https://en.wikipedia.org/wiki/Follies"
+  pageid: 11668
+  match_score: 9
+  summary: "Follies is a musical with music and lyrics by Stephen Sondheim and a book by James Goldman.\nThe plot centers on a crumbling Broadway theater, now scheduled for demolition, previously home to a musical revue (based on the Ziegfeld Follies). The evening follows a reunion of the Weismann Girls who performed during the interwar period. Several of the former showgirls perform their old numbers, often accompanied by the ghosts of their younger selves. The score offers a pastiche of 1920s and 1930s musical styles, evoking a nostalgic tone.\nThe original Broadway production, directed by Harold Prince and Michael Bennett, with choreography by Bennett, opened April 4, 1971. The musical was nominated for 11 Tony Awards and won seven at the 26th Tony Awards. The original production, among the most costly on Broadway, ran for over 500 performances but ultimately lost its entire investment. The musical has had a number of major revivals, and several of its songs have become standards, including \"Broadway Baby\", \"I'm Still Here\", \"Too Many Mornings\", \"Could I Leave You?\", and \"Losing My Mind\"."
+  plot: "In 1971, on the soon-to-be-demolished stage of the Weismann Theatre, a reunion is being held to honor the Weismann's Follies shows past and the chorus girls who performed there every year between the two world wars. The once resplendent theater is now little but planks and scaffolding (\"Prologue\"/\"Overture\"). As the ghosts of the young showgirls slowly drift through the theater, a majordomo enters with his entourage of waiters and waitresses. They pass through the spectral showgirls without seeing them.\nSally Durant Plummer, \"blond, petite, sweet-faced\" and at 49 \"still remarkably like the girl she was thirty years ago\", a former Weismann girl, is the first guest to arrive, and her ghostly youthful counterpart moves towards her. Phyllis Rogers Stone, a stylish and elegant woman, arrives with her husband Ben, a renowned philanthropist and politician. As their younger counterparts approach them, Phyllis comments to Ben about their past. He feigns a lack of interest; there is an underlying tension in their relationship. As more guests arrive, Sally's husband, Buddy, enters. He is a salesman, in his early 50s, appealing and lively, whose smiles cover inner disappointment.\nFinally, Weismann enters to greet his guests. Roscoe, the old master of ceremonies, introduces the former showgirls (\"Beautiful Girls\"). Former Weismann performers at the reunion include Max and Stella Deems, who lost their radio jobs and became store owners in Miami; Solange La Fitte, a coquette, who is vibrant and flirtatious even at 66; Hattie Walker, who has outlived five younger husbands; Vincent and Vanessa, former dancers who now own an Arthur Murray franchise; Heidi Schiller, for whom Franz Lehár once wrote a waltz (\"or was it Oscar Straus?\" Facts never interest her; what matters is the song!); and Carlotta Campion, a film star who has embraced life and benefited from every experience.\nAs the guests reminisce, the stories of Ben, Phyllis, Buddy, and Sally unfold. Phyllis and Sally were roommates while in the Follies, and Ben and Buddy were best friends at school in New York. When Sally sees Ben, her former lover, she greets him self-consciously (\"Don't Look at Me\"). Buddy and Phyllis join their spouses and the foursome reminisces about the old days of their courtship and the theater, their memories vividly coming to life in the apparitions of their young counterparts (\"Waiting For The Girls Upstairs\"). Each of the four is shaken at the realization of how life has changed them. Elsewhere, Willy Wheeler (portly, in his sixties) cartwheels for a photographer. Emily and Theodore Whitman, ex-vaudevillians in their seventies, perform an old routine (\"The Rain on the Roof\"). Solange proves she is still fashionable at what she claims is 66 (\"Ah, Paris!\"), and Hattie Walker performs her old showstopping number (\"Broadway Baby\").\nBuddy warns Phyllis that Sally is still in love with Ben, and she is shaken by how the past threatens to repeat itself. Sally is awed by Ben's apparently glamorous life, but Ben wonders if he made the right choices and considers how things might have been (\"The Road You Didn't Take\"). Sally tells Ben how her days have been spent with Buddy, trying to convince him (and herself) that she is happily married. (\"In Buddy's Eyes\"). However, it is clear that Sally is still in love with Ben – even though their affair ended badly when Ben decided to marry Phyllis. She shakes loose from the memory and begins to dance with Ben, who is touched by the memory of the Sally he once cast aside.\nPhyllis interrupts this tender moment and has a biting encounter with Sally. Before she has a chance to really let loose, they are both called on to participate in another performance – Stella Deems gets Sally, Phyllis, Emily, Hattie, and some others to perform an old number (\"Who's That Woman?\"), as they are mirrored by their younger selves. Afterward, Phyllis and Ben angrily discuss their lives and relationship, which has become numb and emotionless. Sally is …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Follies
 
 *Original musical · opened 04 April 1971 at the Colonial Theatre, Boston*
+
+## Summary
+
+Follies is a musical with music and lyrics by Stephen Sondheim and a book by James Goldman.
+The plot centers on a crumbling Broadway theater, now scheduled for demolition, previously home to a musical revue (based on the Ziegfeld Follies). The evening follows a reunion of the Weismann Girls who performed during the interwar period. Several of the former showgirls perform their old numbers, often accompanied by the ghosts of their younger selves. The score offers a pastiche of 1920s and 1930s musical styles, evoking a nostalgic tone.
+The original Broadway production, directed by Harold Prince and Michael Bennett, with choreography by Bennett, opened April 4, 1971. The musical was nominated for 11 Tony Awards and won seven at the 26th Tony Awards. The original production, among the most costly on Broadway, ran for over 500 performances but ultimately lost its entire investment. The musical has had a number of major revivals, and several of its songs have become standards, including "Broadway Baby", "I'm Still Here", "Too Many Mornings", "Could I Leave You?", and "Losing My Mind".
 
 ## Run
 
@@ -35,8 +538,18 @@ sources:
 | Previewed from | — |
 | Closed | 1972-07-01 |
 | Performances | 522 |
-| Theatre | Colonial Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Colonial Theatre | Boston | 1971-04-04 | 1972-07-01 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -49,7 +562,8 @@ sources:
 | Chet Richards | Peter Walker |
 | Christine Crane | Ethel Barrymore Colt |
 | Dee Dee West | Helon Blount |
-| Dimitri Weismann | Arnold Moss, Edwin Steffe |
+| Dimitri Weismann | Edwin Steffe |
+| Dimitri Weismann | Arnold Moss |
 | Emily Whitman | Marcie Stringer |
 | Hattie Walker | Ethel Shutta |
 | Heidi Schiller | Justine Johnston |
@@ -57,13 +571,29 @@ sources:
 | Major-Domo | Dick Latessa |
 | Max Deems | John J Martin |
 | Meredith Lane | Sheila Smith |
-| Party Musician | "ii" Robert Curtis, Aaron Bell, Charles Spies, Taft Jordan |
+| Party Musician | Taft Jordan |
+| Party Musician | Charles Spies |
+| Party Musician | Aaron Bell |
+| Party Musician | "ii" Robert Curtis |
 | Phyllis Rogers Stone | Alexis Smith |
 | Roscoe | Michael Bartlett |
 | Sally Durant Plummer | Dorothy Collins |
 | Sandra Donovan | Sonja Levkova |
-| Showgirl | Kathie Dalton, Linda Perkins, Margot Travers, Suzanne Briggs, Trudy Carson, Ursula Maschmeyer |
-| Singer and Dancer | Donald Weissmuller, Joseph Nelson, Julie Pars, Kenneth Urmston, Michael Misita, Rita O'Connor, Roy Barry, Steven Boockvor, Suzanne Rogers |
+| Showgirl | Suzanne Briggs |
+| Showgirl | Trudy Carson |
+| Showgirl | Ursula Maschmeyer |
+| Showgirl | Kathie Dalton |
+| Showgirl | Linda Perkins |
+| Showgirl | Margot Travers |
+| Singer and Dancer | Steven Boockvor |
+| Singer and Dancer | Suzanne Rogers |
+| Singer and Dancer | Donald Weissmuller |
+| Singer and Dancer | Joseph Nelson |
+| Singer and Dancer | Julie Pars |
+| Singer and Dancer | Kenneth Urmston |
+| Singer and Dancer | Michael Misita |
+| Singer and Dancer | Rita O'Connor |
+| Singer and Dancer | Roy Barry |
 | Solange LaFitte | Fifi D'Orsay |
 | Stella Deems | Mary McCarty |
 | Theodore Whitman | Charles Welch |
@@ -78,7 +608,11 @@ sources:
 | Young Sally | Marti Rolph |
 | Young Vanessa | Graciela Daniele |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -126,6 +660,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Donald Weissmuller |
 | production stage manager | Fritz Holt |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -142,18 +680,41 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production assistant | Theodore S Chapin |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In 1971, on the soon-to-be-demolished stage of the Weismann Theatre, a reunion is being held to honor the Weismann's Follies shows past and the chorus girls who performed there every year between the two world wars. The once resplendent theater is now little but planks and scaffolding ("Prologue"/"Overture"). As the ghosts of the young showgirls slowly drift through the theater, a majordomo enters with his entourage of waiters and waitresses. They pass through the spectral showgirls without seeing them.
+Sally Durant Plummer, "blond, petite, sweet-faced" and at 49 "still remarkably like the girl she was thirty years ago", a former Weismann girl, is the first guest to arrive, and her ghostly youthful counterpart moves towards her. Phyllis Rogers Stone, a stylish and elegant woman, arrives with her husband Ben, a renowned philanthropist and politician. As their younger counterparts approach them, Phyllis comments to Ben about their past. He feigns a lack of interest; there is an underlying tension in their relationship. As more guests arrive, Sally's husband, Buddy, enters. He is a salesman, in his early 50s, appealing and lively, whose smiles cover inner disappointment.
+Finally, Weismann enters to greet his guests. Roscoe, the old master of ceremonies, introduces the former showgirls ("Beautiful Girls"). Former Weismann performers at the reunion include Max and Stella Deems, who lost their radio jobs and became store owners in Miami; Solange La Fitte, a coquette, who is vibrant and flirtatious even at 66; Hattie Walker, who has outlived five younger husbands; Vincent and Vanessa, former dancers who now own an Arthur Murray franchise; Heidi Schiller, for whom Franz Lehár once wrote a waltz ("or was it Oscar Straus?" Facts never interest her; what matters is the song!); and Carlotta Campion, a film star who has embraced life and benefited from every experience.
+As the guests reminisce, the stories of Ben, Phyllis, Buddy, and Sally unfold. Phyllis and Sally were roommates while in the Follies, and Ben and Buddy were best friends at school in New York. When Sally sees Ben, her former lover, she greets him self-consciously ("Don't Look at Me"). Buddy and Phyllis join their spouses and the foursome reminisces about the old days of their courtship and the theater, their memories vividly coming to life in the apparitions of their young counterparts ("Waiting For The Girls Upstairs"). Each of the four is shaken at the realization of how life has changed them. Elsewhere, Willy Wheeler (portly, in his sixties) cartwheels for a photographer. Emily and Theodore Whitman, ex-vaudevillians in their seventies, perform an old routine ("The Rain on the Roof"). Solange proves she is still fashionable at what she claims is 66 ("Ah, Paris!"), and Hattie Walker performs her old showstopping number ("Broadway Baby").
+Buddy warns Phyllis that Sally is still in love with Ben, and she is shaken by how the past threatens to repeat itself. Sally is awed by Ben's apparently glamorous life, but Ben wonders if he made the right choices and considers how things might have been ("The Road You Didn't Take"). Sally tells Ben how her days have been spent with Buddy, trying to convince him (and herself) that she is happily married. ("In Buddy's Eyes"). However, it is clear that Sally is still in love with Ben – even though their affair ended badly when Ben decided to marry Phyllis. She shakes loose from the memory and begins to dance with Ben, who is touched by the memory of the Sally he once cast aside.
+Phyllis interrupts this tender moment and has a biting encounter with Sally. Before she has a chance to really let loose, they are both called on to participate in another performance – Stella Deems gets Sally, Phyllis, Emily, Hattie, and some others to perform an old number ("Who's That Woman?"), as they are mirrored by their younger selves. Afterward, Phyllis and Ben angrily discuss their lives and relationship, which has become numb and emotionless. Sally is …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is in Boston, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Follies](https://en.wikipedia.org/wiki/Follies) (CC BY-SA).

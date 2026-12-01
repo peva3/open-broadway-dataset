@@ -1,25 +1,252 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324089"
 title: "Freak"
 slug: "freak-1998"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1998-02-12"
-closing_date: "1998-07-04"
-preview_date: null
-performances: 144
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1998-02-12"
+  closing: "1998-07-04"
+counts:
+  previews: null
+  performances: 144
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1998-02-12"
+      end: "1998-07-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "John Leguizamo"
+      person_id: "57967"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Ken Roberson"
+      person_id: "63223"
+    - department: "design"
+      role: "scenic designer"
+      name: "Douglas Stein"
+      person_id: "25750"
+    - department: "design"
+      role: "associate projection designer"
+      name: "Elaine McCarthy"
+      person_id: "28909"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jan Kroeze"
+      person_id: "52404"
+    - department: "design"
+      role: "sound designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "projection designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+  producers:
+    - role: "producer"
+      name: "Gregory Mosher"
+      person_id: "41996"
+  crew:
+    - role: "assistant stage manager"
+      name: "Maximo Torres"
+      person_id: "77462"
+    - role: "production stage manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1998-01-25"
+  last_week: "1998-07-05"
+  weeks: 24
+  total_gross: 5283095
+  total_attendance: 158015
+  total_performances: 144
+  average_ticket: 33.43
+  average_capacity_pct: 87.5
+  best_week: "1998-07-05"
+  best_week_gross: 283063
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1998-01-25"
+      gross: 123996
+      attendance: 5868
+      capacity_pct: 77.4
+      performances: 0
+    - week: "1998-02-01"
+      gross: 125197
+      attendance: 6243
+      capacity_pct: 82.35
+      performances: 0
+    - week: "1998-02-08"
+      gross: 133085
+      attendance: 6662
+      capacity_pct: 87.88
+      performances: 0
+    - week: "1998-02-15"
+      gross: 173632
+      attendance: 6268
+      capacity_pct: 82.68
+      performances: 5
+    - week: "1998-02-22"
+      gross: 213468
+      attendance: 7137
+      capacity_pct: 94.14
+      performances: 7
+    - week: "1998-03-01"
+      gross: 224583
+      attendance: 6966
+      capacity_pct: 91.89
+      performances: 7
+    - week: "1998-03-08"
+      gross: 258593
+      attendance: 7250
+      capacity_pct: 95.63
+      performances: 7
+    - week: "1998-03-15"
+      gross: 261351
+      attendance: 7308
+      capacity_pct: 96.4
+      performances: 7
+    - week: "1998-03-22"
+      gross: 259063
+      attendance: 7348
+      capacity_pct: 96.93
+      performances: 7
+    - week: "1998-03-29"
+      gross: 262469
+      attendance: 7352
+      capacity_pct: 96.98
+      performances: 7
+    - week: "1998-04-05"
+      gross: 239522
+      attendance: 6779
+      capacity_pct: 89.42
+      performances: 7
+    - week: "1998-04-12"
+      gross: 241400
+      attendance: 6825
+      capacity_pct: 90.03
+      performances: 7
+    - week: "1998-04-19"
+      gross: 245643
+      attendance: 6941
+      capacity_pct: 91.56
+      performances: 7
+    - week: "1998-04-26"
+      gross: 223189
+      attendance: 6390
+      capacity_pct: 84.29
+      performances: 7
+    - week: "1998-05-03"
+      gross: 206942
+      attendance: 3928
+      capacity_pct: 51.81
+      performances: 7
+    - week: "1998-05-10"
+      gross: 213813
+      attendance: 6127
+      capacity_pct: 80.82
+      performances: 7
+    - week: "1998-05-17"
+      gross: 209876
+      attendance: 6155
+      capacity_pct: 81.19
+      performances: 7
+    - week: "1998-05-24"
+      gross: 232625
+      attendance: 6518
+      capacity_pct: 85.98
+      performances: 7
+    - week: "1998-05-31"
+      gross: 202310
+      attendance: 5875
+      capacity_pct: 77.5
+      performances: 7
+    - week: "1998-06-07"
+      gross: 224318
+      attendance: 6351
+      capacity_pct: 83.78
+      performances: 7
+    - week: "1998-06-14"
+      gross: 252909
+      attendance: 7110
+      capacity_pct: 93.79
+      performances: 7
+    - week: "1998-06-21"
+      gross: 270841
+      attendance: 7436
+      capacity_pct: 98.09
+      performances: 7
+    - week: "1998-06-28"
+      gross: 201207
+      attendance: 5501
+      capacity_pct: 101.59
+      performances: 5
+    - week: "1998-07-05"
+      gross: 283063
+      attendance: 7677
+      capacity_pct: 88.61
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Freak
@@ -34,8 +261,14 @@ sources:
 | Previewed from | — |
 | Closed | 1998-07-04 |
 | Performances | 144 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +276,15 @@ sources:
 | --- | --- |
 | Performer | John Leguizamo |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,6 +320,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Maximo Torres |
 | production stage manager | Pat Sosnow |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -87,17 +332,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 24 |
+| First report | 1998-01-25 |
+| Last report | 1998-07-05 |
+| Total gross | $5,283,095 |
+| Paid attendance | 158,015 |
+| Reported performances | 144 |
+| Average ticket | $33.43 |
+| Average capacity | 87.5% |
+| Best week | 1998-07-05 · $283,063 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

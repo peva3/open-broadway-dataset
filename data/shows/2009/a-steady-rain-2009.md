@@ -1,30 +1,262 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324688"
 title: "A Steady Rain"
 slug: "a-steady-rain-2009"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2009-09-29"
-closing_date: "2009-12-06"
-preview_date: "2009-09-10"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Gerald Schoenfeld Theatre"
-  city: "New York"
-  id: "5933"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2009-09-10"
+  opening: "2009-09-29"
+  closing: "2009-12-06"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Gerald Schoenfeld Theatre"
+      city: "New York"
+      start: "2009-09-29"
+      end: "2009-12-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Joey"
+      performer: "C J Wilson"
+      person_id: "13770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joey"
+      performer: "Daniel Craig"
+      person_id: "20885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denny"
+      performer: "Danny Mastrogiorgio"
+      person_id: "21191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denny"
+      performer: "Hugh Jackman"
+      person_id: "47684"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "direction"
+      role: "director"
+      name: "John Crowley"
+      person_id: "57191"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Daryl A Stone"
+      person_id: "21358"
+    - department: "design"
+      role: "hair designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "lighting designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "make-up designer"
+      name: "Naomi Donne"
+      person_id: "83666"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "scenic designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+  producers:
+    - role: "producer (subsequent production)"
+      name: "Chicago Dramatists"
+      person_id: "17594"
+    - role: "producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "producer (original)"
+      name: "Powerhouse Theatre"
+      person_id: "90369"
+  crew:
+    - role: "production manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "production stage manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "stage manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+  orchestra:
+    - instrument: "guitar"
+      performer: "Brien Brannigan"
+      person_id: "12995"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2009-09-13"
+  last_week: "2009-12-06"
+  weeks: 13
+  total_gross: 15168742
+  total_attendance: 109175
+  total_performances: 80
+  average_ticket: 138.94
+  average_capacity_pct: 100.9
+  best_week: "2009-12-06"
+  best_week_gross: 1292210
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2009-09-13"
+      gross: 767663
+      attendance: 5355
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2009-09-20"
+      gross: 1167954
+      attendance: 8570
+      capacity_pct: 100.02
+      performances: 0
+    - week: "2009-09-27"
+      gross: 1153779
+      attendance: 8575
+      capacity_pct: 100.08
+      performances: 0
+    - week: "2009-10-04"
+      gross: 1096463
+      attendance: 8666
+      capacity_pct: 101.14
+      performances: 8
+    - week: "2009-10-11"
+      gross: 1276106
+      attendance: 8685
+      capacity_pct: 101.37
+      performances: 8
+    - week: "2009-10-18"
+      gross: 1239283
+      attendance: 8672
+      capacity_pct: 101.21
+      performances: 8
+    - week: "2009-10-25"
+      gross: 1213983
+      attendance: 8676
+      capacity_pct: 101.26
+      performances: 8
+    - week: "2009-11-01"
+      gross: 1187455
+      attendance: 8667
+      capacity_pct: 101.16
+      performances: 8
+    - week: "2009-11-08"
+      gross: 1201252
+      attendance: 8663
+      capacity_pct: 101.11
+      performances: 8
+    - week: "2009-11-15"
+      gross: 1202161
+      attendance: 8665
+      capacity_pct: 101.13
+      performances: 8
+    - week: "2009-11-22"
+      gross: 1170859
+      attendance: 8645
+      capacity_pct: 100.9
+      performances: 8
+    - week: "2009-11-29"
+      gross: 1199574
+      attendance: 8666
+      capacity_pct: 101.14
+      performances: 8
+    - week: "2009-12-06"
+      gross: 1292210
+      attendance: 8670
+      capacity_pct: 101.19
+      performances: 8
+wikipedia:
+  title: "A Steady Rain"
+  url: "https://en.wikipedia.org/wiki/A_Steady_Rain"
+  pageid: 24287760
+  match_score: 9
+  summary: "A Steady Rain is a play by Keith Huff. With a plot similar to a real-life event involving Jeffrey Dahmer, it focuses on two Chicago policemen who inadvertently return Konerak Sinthasomphone, the 14 year old Laotian immigrant, to Dahmer - the cannibalistic serial killer who claims to be the child's uncle. When he later becomes the man's latest victim, the lifelong friendship of the two men is threatened when it becomes clear someone must bear responsibility for their egregious failure to assess the situation accurately. The play alternates between two separate monologues and present-moment dialogue scenes.\nFollowing readings in New York City and Los Angeles, A Steady Rain was staged by Chicago Dramatists in 2007. It opened on Broadway in September 2009."
+  plot: "Chicago police officers Joey and Denny are longtime partners and best friends.  Joey is single and lonely, and Denny is married with children, but both men have flaws and serious problems. Denny cares deeply for his family, and that provides the justification for his criminal actions. Introverted Joey struggles with a drinking problem and secretly loves Denny's wife, Connie; angry tough-guy Denny can barely disguise his racism and cheats on Connie with a prostitute on his beat.\nThe two men offer contrasting descriptions to Internal Affairs interrogators of their harrowing experiences. They relate how Walter Lorenz, a pimp that Denny has harassed over the years, shoots a bullet through Denny's front window, causing the flying glass to sever an artery in Denny's son's neck. Denny pursues Lorenz relentlessly, drawing Joey into a series of dangerous and incriminating activities. During a domestic disturbance call, the two return a frightened Vietnamese boy to a man who says he is the boy's uncle. The uncle turns out to be a cannibalistic serial killer, who eats the boy."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # A Steady Rain
 
 *Original play · opened 29 September 2009 at the Gerald Schoenfeld Theatre, New York*
+
+## Summary
+
+A Steady Rain is a play by Keith Huff. With a plot similar to a real-life event involving Jeffrey Dahmer, it focuses on two Chicago policemen who inadvertently return Konerak Sinthasomphone, the 14 year old Laotian immigrant, to Dahmer - the cannibalistic serial killer who claims to be the child's uncle. When he later becomes the man's latest victim, the lifelong friendship of the two men is threatened when it becomes clear someone must bear responsibility for their egregious failure to assess the situation accurately. The play alternates between two separate monologues and present-moment dialogue scenes.
+Following readings in New York City and Los Angeles, A Steady Rain was staged by Chicago Dramatists in 2007. It opened on Broadway in September 2009.
 
 ## Run
 
@@ -34,17 +266,29 @@ sources:
 | Previewed from | 2009-09-10 |
 | Closed | 2009-12-06 |
 | Performances | unknown |
-| Theatre | Gerald Schoenfeld Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Gerald Schoenfeld Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Denny | Danny Mastrogiorgio, Hugh Jackman |
-| Joey | C J Wilson, Daniel Craig |
+| Denny | Danny Mastrogiorgio |
+| Denny | Hugh Jackman |
+| Joey | C J Wilson |
+| Joey | Daniel Craig |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -108,16 +352,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 13 |
+| First report | 2009-09-13 |
+| Last report | 2009-12-06 |
+| Total gross | $15,168,742 |
+| Paid attendance | 109,175 |
+| Reported performances | 80 |
+| Average ticket | $138.94 |
+| Average capacity | 100.9% |
+| Best week | 2009-12-06 · $1,292,210 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Chicago police officers Joey and Denny are longtime partners and best friends.  Joey is single and lonely, and Denny is married with children, but both men have flaws and serious problems. Denny cares deeply for his family, and that provides the justification for his criminal actions. Introverted Joey struggles with a drinking problem and secretly loves Denny's wife, Connie; angry tough-guy Denny can barely disguise his racism and cheats on Connie with a prostitute on his beat.
+The two men offer contrasting descriptions to Internal Affairs interrogators of their harrowing experiences. They relate how Walter Lorenz, a pimp that Denny has harassed over the years, shoots a bullet through Denny's front window, causing the flying glass to sever an artery in Denny's son's neck. Denny pursues Lorenz relentlessly, drawing Joey into a series of dangerous and incriminating activities. During a domestic disturbance call, the two return a frightened Vietnamese boy to a man who says he is the boy's uncle. The uncle turns out to be a cannibalistic serial killer, who eats the boy.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Steady Rain](https://en.wikipedia.org/wiki/A_Steady_Rain) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

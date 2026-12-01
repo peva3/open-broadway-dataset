@@ -1,30 +1,241 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6205"
 title: "The Nervous Set"
 slug: "the-nervous-set-1959"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1959-05-12"
-closing_date: "1959-05-30"
-preview_date: null
-performances: 23
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Henry Miller's Theatre"
-  city: "New York"
-  id: "5039"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1959-05-12"
+  closing: "1959-05-30"
+counts:
+  previews: null
+  performances: 23
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Henry Miller's Theatre"
+      city: "New York"
+      start: "1959-05-12"
+      end: "1959-05-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Joan"
+      performer: "Arlene Corwin"
+      person_id: "6566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer"
+      performer: "Barry Primus"
+      person_id: "8585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Calhoun"
+      performer: "David Sallade"
+      person_id: "22247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yogi"
+      performer: "Del Close"
+      person_id: "22814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brad"
+      performer: "Don Heller"
+      person_id: "23988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danny's Girl"
+      performer: "Elvira Pallas"
+      person_id: "30492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Landlady"
+      performer: "Florence Gassner"
+      person_id: "34048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max the Millionaire"
+      performer: "Gerald Hiken"
+      person_id: "39893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sari Shaw"
+      performer: "Janice Meshkoff"
+      person_id: "52994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bummy Carwell"
+      performer: "Larry Hagman"
+      person_id: "64713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony"
+      performer: "Lee Lindsey"
+      person_id: "65654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brad"
+      performer: "Richard Hayes"
+      person_id: "92805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jan"
+      performer: "Tani Seitz"
+      person_id: "103039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danny"
+      performer: "Tom Aldredge"
+      person_id: "105275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rejected Boy"
+      performer: "Zale Kessler"
+      person_id: "112506"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Fran Landesman"
+      person_id: "34494"
+    - department: "music"
+      role: "composer"
+      name: "Tommy Wolf"
+      person_id: "105777"
+    - department: "music"
+      role: "musical director"
+      name: "Tommy Wolf"
+      person_id: "105777"
+    - department: "direction"
+      role: "director"
+      name: "Theodore J Flicker"
+      person_id: "104150"
+    - department: "design"
+      role: "costume designer"
+      name: "Theoni Vachlioti Aldredge"
+      person_id: "104225"
+  producers:
+    - role: "producer"
+      name: "Robert Lantz"
+      person_id: "94388"
+  crew:
+    - role: "stage manager"
+      name: "Allan Mankoff"
+      person_id: "3694"
+    - role: "assistant stage manager"
+      name: "David Sallade"
+      person_id: "22247"
+    - role: "production manager"
+      name: "Walter Neal"
+      person_id: "109225"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Nervous Set"
+  url: "https://en.wikipedia.org/wiki/The_Nervous_Set"
+  pageid: 53356043
+  match_score: 9
+  summary: "The Nervous Set is a 1959 Broadway musical, written by Jay Landesman and Theodore J. Flicker, which centers on the Beat Generation.  It tells the story of a wealthy publisher and his wife from a Connecticut suburb exploring the Greenwich Village of New York City as they navigate their dysfunctional marriage."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Nervous Set
 
 *Original musical · opened 12 May 1959 at the Henry Miller's Theatre, New York*
+
+## Summary
+
+The Nervous Set is a 1959 Broadway musical, written by Jay Landesman and Theodore J. Flicker, which centers on the Beat Generation.  It tells the story of a wealthy publisher and his wife from a Connecticut suburb exploring the Greenwich Village of New York City as they navigate their dysfunctional marriage.
 
 ## Run
 
@@ -34,14 +245,21 @@ sources:
 | Previewed from | — |
 | Closed | 1959-05-30 |
 | Performances | 23 |
-| Theatre | Henry Miller's Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Henry Miller's Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Brad | Don Heller, Richard Hayes |
+| Brad | Don Heller |
+| Brad | Richard Hayes |
 | Bummy Carwell | Larry Hagman |
 | Customer | Barry Primus |
 | Danny | Tom Aldredge |
@@ -56,7 +274,11 @@ sources:
 | Tony | Lee Lindsey |
 | Yogi | Del Close |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -94,6 +316,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production manager | Walter Neal |
 | stage manager | Allan Mankoff |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,17 +327,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Jay Landesman |
 | source material (based on novel) | Jay Landesman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Nervous Set](https://en.wikipedia.org/wiki/The_Nervous_Set) (CC BY-SA).

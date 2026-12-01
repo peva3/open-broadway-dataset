@@ -1,25 +1,233 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320833"
 title: "War President"
 slug: "war-president-1944"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1944-04-24"
-closing_date: "1944-04-25"
-preview_date: null
-performances: 2
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1944-04-24"
+  closing: "1944-04-25"
+counts:
+  previews: null
+  performances: 2
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1944-04-24"
+      end: "1944-04-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "General George B. McClellan"
+      performer: "Alexander Scourby"
+      person_id: "2696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ellen McClellan"
+      performer: "Barbara Pond"
+      person_id: "8356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Congressman Kelly"
+      performer: "Bruce Halsey"
+      person_id: "13179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tad Lincoln"
+      performer: "Donald Rose"
+      person_id: "24364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horace Greeley"
+      performer: "Graham Velsey"
+      person_id: "41789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fernando Wood"
+      performer: "Gregory Morton"
+      person_id: "41995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Lincoln"
+      performer: "Harvey Marlowe"
+      person_id: "44585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Lincoln"
+      performer: "Joanna Roos"
+      person_id: "56102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abraham Lincoln"
+      performer: "Joel Ashley"
+      person_id: "56563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Joe Hooker"
+      performer: "Joseph Leon"
+      person_id: "59762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Philip Kearny"
+      performer: "Kenneth Dana"
+      person_id: "63324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General William F. Smith"
+      performer: "Morton Da Costa"
+      person_id: "81929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Zachariah Chandler"
+      performer: "Paul Ford"
+      person_id: "87607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horatio Seymour"
+      performer: "Peter Gregg"
+      person_id: "89189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Hay"
+      performer: "Philip Sand"
+      person_id: "89840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Benjamin Franklin Wade"
+      performer: "Russell Collins"
+      person_id: "96932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willie Lincoln"
+      performer: "Teddy Rose"
+      person_id: "103351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edwin M. Stanton"
+      performer: "William Marceau"
+      person_id: "111121"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Wendell K Phillips"
+      person_id: "109671"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jack Landau"
+      person_id: "50402"
+    - department: "design"
+      role: "scenic designer"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+  producers:
+    - role: "producer"
+      name: "The Escholiers"
+      person_id: "103753"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # War President
@@ -34,8 +242,14 @@ sources:
 | Previewed from | — |
 | Closed | 1944-04-25 |
 | Performances | 2 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -60,7 +274,15 @@ sources:
 | Tad Lincoln | Donald Rose |
 | Willie Lincoln | Teddy Rose |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -81,18 +303,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | The Escholiers |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

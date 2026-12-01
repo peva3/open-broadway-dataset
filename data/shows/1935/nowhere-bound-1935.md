@@ -1,25 +1,286 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317882"
 title: "Nowhere Bound"
 slug: "nowhere-bound-1935"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1935-01-22"
-closing_date: null
-preview_date: null
-performances: 15
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Imperial Theatre"
-  city: "New York"
-  id: "5042"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1935-01-22"
+  closing: null
+counts:
+  previews: null
+  performances: 15
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Imperial Theatre (Broadway)"
+      city: "New York"
+      start: "1935-01-22"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Grasso"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pat"
+      performer: "Donald Beddoe"
+      person_id: "84"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guzik"
+      performer: "Alexander Danaroff"
+      person_id: "2604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Basil Oxley"
+      performer: "CH Croker King"
+      person_id: "13907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ilona"
+      performer: "Clara Mahr"
+      person_id: "18513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al Pomo"
+      performer: "Edward Raquello"
+      person_id: "28238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Turk"
+      performer: "Franklin Heller"
+      person_id: "36174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schwartz"
+      performer: "Fred Kaufman"
+      person_id: "36490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Von Prellwitz"
+      performer: "Frederick Giermann"
+      person_id: "36925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Dope Peddler"
+      performer: "G Frederick"
+      person_id: "37305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Sergeant"
+      performer: "G Swayne Gordon"
+      person_id: "37377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Blum"
+      performer: "Helene Rapport"
+      person_id: "45826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Turk"
+      performer: "Henry De Koven"
+      person_id: "46080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Weber"
+      performer: "Herbert Treitel"
+      person_id: "46740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dobbs"
+      performer: "John Alexander"
+      person_id: "56758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maxa"
+      performer: "Marshall Hale"
+      person_id: "74985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Thurson"
+      performer: "Matt Briggs"
+      person_id: "76555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ipolita Romanescu"
+      performer: "Miriam Goldina"
+      person_id: "80401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Blum"
+      performer: "Naum Zemach"
+      person_id: "83989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lajos"
+      performer: "Nicholas Bela"
+      person_id: "84534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "State Senator Dalton"
+      performer: "Oswald Yorke"
+      person_id: "86304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maureen"
+      performer: "Patricia Deering"
+      person_id: "86964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tomski"
+      performer: "Pierre De Ramey"
+      person_id: "90160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Policeman"
+      performer: "Robert Williams"
+      person_id: "95003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chester"
+      performer: "Sherling Oliver"
+      person_id: "99780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Federal Official"
+      performer: "W W Shuttleworth"
+      person_id: "108627"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "AH Van Buren"
+      person_id: "407"
+    - department: "design"
+      role: "scenic designer"
+      name: "Karl Amend"
+      person_id: "61876"
+  producers:
+    - role: "producer"
+      name: "Inc. Birinski"
+      person_id: "11663"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Nowhere Bound
@@ -34,8 +295,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 15 |
-| Theatre | Imperial Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Imperial Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -68,7 +335,15 @@ sources:
 | Von Prellwitz | Frederick Giermann |
 | Weber | Herbert Treitel |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -88,25 +363,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Inc. Birinski |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Leo Birinski |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

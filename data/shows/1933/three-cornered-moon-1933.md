@@ -1,30 +1,179 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316417"
 title: "Three-Cornered Moon"
 slug: "three-cornered-moon-1933"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1933-03-16"
-closing_date: null
-preview_date: null
-performances: 76
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1933-03-16"
+  closing: null
+counts:
+  previews: null
+  performances: 76
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1933-03-16"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Kenneth Rimplegar"
+      performer: "Ben Lackland"
+      person_id: "9238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Alan Stevens"
+      performer: "Brian Donlevy"
+      person_id: "12841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Rimplegar"
+      performer: "Cecilia Loftus"
+      person_id: "15671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed Rimplegar"
+      performer: "Elisha Cook Jr."
+      person_id: "29452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kitty"
+      performer: "Eunice Stoddard"
+      person_id: "32557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Douglas Rimplegar"
+      performer: "John Eldredge"
+      person_id: "57378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenny"
+      performer: "Paula Bauersmith"
+      person_id: "88116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donald"
+      performer: "Richard Whorf"
+      person_id: "93261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth Rimplegar"
+      performer: "Ruth Gordon"
+      person_id: "97178"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "Arthur P Segal"
+      person_id: "7223"
+  producers:
+    - role: "producer"
+      name: "Richard Aldrich"
+      person_id: "92464"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Three-Cornered Moon"
+  url: "https://en.wikipedia.org/wiki/Three-Cornered_Moon"
+  pageid: 10393294
+  match_score: 6
+  summary: "Three Cornered Moon is a 1933 American pre-Code comedy film directed by Elliott Nugent, written by Ray Harris and S.K. Lauren, and starring Claudette Colbert, Richard Arlen, Mary Boland, and Wallace Ford. Based on a 1933 play by Gertrude Tonkonogy Friedberg, the film reached No. 9 in the National Board of Review Awards top-10 films in 1933. Film critic Leonard Maltin identifies it as one of the \"25 Vintage Movies You Really Shouldn't Miss\". This film is often mentioned as one of the earliest examples of screwball comedy."
+  plot: "Difficulties overtake a well-to-do family in New York when, due to margin calls, they lose all their money in the Great Depression, but all their problems are resolved magically in the end."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Three-Cornered Moon
 
 *Original play · opened 16 March 1933 at the Cort Theatre (Broadway), New York*
+
+## Summary
+
+Three Cornered Moon is a 1933 American pre-Code comedy film directed by Elliott Nugent, written by Ray Harris and S.K. Lauren, and starring Claudette Colbert, Richard Arlen, Mary Boland, and Wallace Ford. Based on a 1933 play by Gertrude Tonkonogy Friedberg, the film reached No. 9 in the National Board of Review Awards top-10 films in 1933. Film critic Leonard Maltin identifies it as one of the "25 Vintage Movies You Really Shouldn't Miss". This film is often mentioned as one of the earliest examples of screwball comedy.
 
 ## Run
 
@@ -34,8 +183,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 76 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +206,15 @@ sources:
 | Kitty | Eunice Stoddard |
 | Mrs. Rimplegar | Cecilia Loftus |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -71,25 +234,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Richard Aldrich |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Gertrude Tokonogy |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Difficulties overtake a well-to-do family in New York when, due to margin calls, they lose all their money in the Great Depression, but all their problems are resolved magically in the end.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Three-Cornered Moon](https://en.wikipedia.org/wiki/Three-Cornered_Moon) (CC BY-SA).

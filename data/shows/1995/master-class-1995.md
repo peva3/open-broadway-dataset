@@ -1,30 +1,640 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311569"
 title: "Master Class"
 slug: "master-class-1995"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1995-11-05"
-closing_date: "1997-06-29"
-preview_date: null
-performances: 598
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1995-11-05"
+  closing: "1997-06-29"
+counts:
+  previews: null
+  performances: 598
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1995-11-05"
+      end: "1997-06-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sharon"
+      performer: "Audra McDonald"
+      person_id: "7581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manny"
+      performer: "David Loud"
+      person_id: "22008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manny"
+      performer: "Gary Green"
+      person_id: "37704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony"
+      performer: "Jay Hunter Morris"
+      person_id: "53291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sophie"
+      performer: "Karen Kay Cody"
+      person_id: "61796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sophie"
+      performer: "Lorraine Goodman"
+      person_id: "68729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stagehand"
+      performer: "Matthew Walley"
+      person_id: "76789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stagehand"
+      performer: "Michael Friel"
+      person_id: "78677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria Callas"
+      performer: "Zoe Caldwell"
+      person_id: "112614"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical supervisor"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "direction"
+      role: "director"
+      name: "Leonard Foglia"
+      person_id: "66372"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "projection designer"
+      name: "Inc. Eriksson Design"
+      person_id: "31367"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "sound designer"
+      name: "Jon Gottlieb"
+      person_id: "59032"
+    - department: "design"
+      role: "scenic designer"
+      name: "Michael McGarty"
+      person_id: "78965"
+    - department: "design"
+      role: "hair designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+  producers:
+    - role: "producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+  crew:
+    - role: "production stage manager"
+      name: "Dianne Trulock"
+      person_id: "23429"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1995-10-29"
+  last_week: "1997-06-29"
+  weeks: 87
+  total_gross: 15082029
+  total_attendance: 424668
+  total_performances: 599
+  average_ticket: 35.51
+  average_capacity_pct: 87.6
+  best_week: "1996-01-07"
+  best_week_gross: 251559
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1995-10-29"
+      gross: 117959
+      attendance: 3815
+      capacity_pct: 96.22
+      performances: 0
+    - week: "1995-11-05"
+      gross: 187789
+      attendance: 5550
+      capacity_pct: 87.48
+      performances: 1
+    - week: "1995-11-12"
+      gross: 203405
+      attendance: 5981
+      capacity_pct: 94.28
+      performances: 8
+    - week: "1995-11-19"
+      gross: 216747
+      attendance: 6298
+      capacity_pct: 99.27
+      performances: 8
+    - week: "1995-11-26"
+      gross: 205230
+      attendance: 5529
+      capacity_pct: 99.6
+      performances: 7
+    - week: "1995-12-03"
+      gross: 234405
+      attendance: 6306
+      capacity_pct: 99.4
+      performances: 8
+    - week: "1995-12-10"
+      gross: 232580
+      attendance: 6281
+      capacity_pct: 99.01
+      performances: 8
+    - week: "1995-12-17"
+      gross: 236602
+      attendance: 6229
+      capacity_pct: 98.19
+      performances: 8
+    - week: "1995-12-24"
+      gross: 183736
+      attendance: 4718
+      capacity_pct: 99.16
+      performances: 6
+    - week: "1995-12-31"
+      gross: 217770
+      attendance: 5537
+      capacity_pct: 99.75
+      performances: 7
+    - week: "1996-01-07"
+      gross: 251559
+      attendance: 6330
+      capacity_pct: 99.78
+      performances: 8
+    - week: "1996-01-14"
+      gross: 238334
+      attendance: 6263
+      capacity_pct: 98.72
+      performances: 8
+    - week: "1996-01-21"
+      gross: 209194
+      attendance: 5511
+      capacity_pct: 86.87
+      performances: 8
+    - week: "1996-01-28"
+      gross: 205647
+      attendance: 5415
+      capacity_pct: 97.55
+      performances: 7
+    - week: "1996-02-04"
+      gross: 203929
+      attendance: 5391
+      capacity_pct: 84.98
+      performances: 8
+    - week: "1996-02-11"
+      gross: 204949
+      attendance: 5307
+      capacity_pct: 95.6
+      performances: 7
+    - week: "1996-02-18"
+      gross: 209504
+      attendance: 5430
+      capacity_pct: 97.82
+      performances: 7
+    - week: "1996-02-25"
+      gross: 153689
+      attendance: 3945
+      capacity_pct: 99.5
+      performances: 5
+    - week: "1996-03-03"
+      gross: 219110
+      attendance: 5489
+      capacity_pct: 98.88
+      performances: 7
+    - week: "1996-03-10"
+      gross: 221015
+      attendance: 5483
+      capacity_pct: 98.77
+      performances: 7
+    - week: "1996-03-17"
+      gross: 224747
+      attendance: 5541
+      capacity_pct: 99.82
+      performances: 7
+    - week: "1996-03-24"
+      gross: 222624
+      attendance: 5512
+      capacity_pct: 99.3
+      performances: 7
+    - week: "1996-03-31"
+      gross: 224504
+      attendance: 5450
+      capacity_pct: 98.18
+      performances: 7
+    - week: "1996-04-07"
+      gross: 223876
+      attendance: 5336
+      capacity_pct: 96.13
+      performances: 7
+    - week: "1996-04-14"
+      gross: 231965
+      attendance: 5523
+      capacity_pct: 99.5
+      performances: 7
+    - week: "1996-04-21"
+      gross: 224015
+      attendance: 5457
+      capacity_pct: 98.31
+      performances: 7
+    - week: "1996-04-28"
+      gross: 230808
+      attendance: 5519
+      capacity_pct: 99.42
+      performances: 7
+    - week: "1996-05-05"
+      gross: 225826
+      attendance: 5449
+      capacity_pct: 98.16
+      performances: 7
+    - week: "1996-05-12"
+      gross: 233911
+      attendance: 5516
+      capacity_pct: 99.37
+      performances: 7
+    - week: "1996-05-19"
+      gross: 232728
+      attendance: 5444
+      capacity_pct: 98.07
+      performances: 7
+    - week: "1996-05-26"
+      gross: 234061
+      attendance: 5489
+      capacity_pct: 98.88
+      performances: 7
+    - week: "1996-06-02"
+      gross: 235887
+      attendance: 5517
+      capacity_pct: 99.39
+      performances: 7
+    - week: "1996-06-09"
+      gross: 236571
+      attendance: 5526
+      capacity_pct: 99.55
+      performances: 7
+    - week: "1996-06-16"
+      gross: 238673
+      attendance: 5547
+      capacity_pct: 99.93
+      performances: 7
+    - week: "1996-06-23"
+      gross: 238564
+      attendance: 5543
+      capacity_pct: 99.86
+      performances: 7
+    - week: "1996-06-30"
+      gross: 245060
+      attendance: 5538
+      capacity_pct: 99.77
+      performances: 7
+    - week: "1996-07-07"
+      gross: 161576
+      attendance: 5053
+      capacity_pct: 91.03
+      performances: 7
+    - week: "1996-07-14"
+      gross: 173856
+      attendance: 5145
+      capacity_pct: 92.69
+      performances: 7
+    - week: "1996-07-21"
+      gross: 181481
+      attendance: 5412
+      capacity_pct: 97.5
+      performances: 7
+    - week: "1996-07-28"
+      gross: 97256
+      attendance: 3074
+      capacity_pct: 96.91
+      performances: 4
+    - week: "1996-08-04"
+      gross: 187563
+      attendance: 5418
+      capacity_pct: 97.6
+      performances: 7
+    - week: "1996-08-11"
+      gross: 218404
+      attendance: 6055
+      capacity_pct: 95.44
+      performances: 8
+    - week: "1996-08-18"
+      gross: 195382
+      attendance: 5135
+      capacity_pct: 92.51
+      performances: 7
+    - week: "1996-08-25"
+      gross: 176503
+      attendance: 5029
+      capacity_pct: 90.6
+      performances: 7
+    - week: "1996-09-01"
+      gross: 199597
+      attendance: 5588
+      capacity_pct: 88.08
+      performances: 8
+    - week: "1996-09-08"
+      gross: 135918
+      attendance: 4138
+      capacity_pct: 74.55
+      performances: 7
+    - week: "1996-09-15"
+      gross: 161061
+      attendance: 5179
+      capacity_pct: 81.64
+      performances: 8
+    - week: "1996-09-22"
+      gross: 156661
+      attendance: 4785
+      capacity_pct: 86.2
+      performances: 7
+    - week: "1996-09-29"
+      gross: 170105
+      attendance: 5095
+      capacity_pct: 91.79
+      performances: 7
+    - week: "1996-10-06"
+      gross: 169421
+      attendance: 5012
+      capacity_pct: 90.29
+      performances: 7
+    - week: "1996-10-13"
+      gross: 177846
+      attendance: 5188
+      capacity_pct: 93.46
+      performances: 7
+    - week: "1996-10-20"
+      gross: 183414
+      attendance: 5304
+      capacity_pct: 95.55
+      performances: 7
+    - week: "1996-10-27"
+      gross: 181126
+      attendance: 5336
+      capacity_pct: 96.13
+      performances: 7
+    - week: "1996-11-03"
+      gross: 164963
+      attendance: 4853
+      capacity_pct: 87.43
+      performances: 7
+    - week: "1996-11-10"
+      gross: 169123
+      attendance: 4926
+      capacity_pct: 88.74
+      performances: 7
+    - week: "1996-11-17"
+      gross: 173531
+      attendance: 5039
+      capacity_pct: 90.78
+      performances: 7
+    - week: "1996-11-24"
+      gross: 125969
+      attendance: 3503
+      capacity_pct: 88.35
+      performances: 5
+    - week: "1996-12-01"
+      gross: 184331
+      attendance: 5065
+      capacity_pct: 91.24
+      performances: 7
+    - week: "1996-12-08"
+      gross: 193713
+      attendance: 5425
+      capacity_pct: 85.51
+      performances: 8
+    - week: "1996-12-15"
+      gross: 178221
+      attendance: 5183
+      capacity_pct: 81.7
+      performances: 8
+    - week: "1996-12-22"
+      gross: 124028
+      attendance: 3706
+      capacity_pct: 66.76
+      performances: 7
+    - week: "1996-12-29"
+      gross: 216073
+      attendance: 5425
+      capacity_pct: 97.73
+      performances: 7
+    - week: "1997-01-05"
+      gross: 182497
+      attendance: 5224
+      capacity_pct: 94.11
+      performances: 7
+    - week: "1997-01-19"
+      gross: 183447
+      attendance: 5374
+      capacity_pct: 96.81
+      performances: 7
+    - week: "1997-01-26"
+      gross: 134673
+      attendance: 4283
+      capacity_pct: 90.02
+      performances: 6
+    - week: "1997-02-02"
+      gross: 156106
+      attendance: 5207
+      capacity_pct: 93.8
+      performances: 7
+    - week: "1997-02-09"
+      gross: 85802
+      attendance: 3176
+      capacity_pct: 57.21
+      performances: 7
+    - week: "1997-02-16"
+      gross: 103069
+      attendance: 3287
+      capacity_pct: 59.21
+      performances: 7
+    - week: "1997-02-23"
+      gross: 97234
+      attendance: 3464
+      capacity_pct: 62.4
+      performances: 7
+    - week: "1997-03-02"
+      gross: 91380
+      attendance: 3307
+      capacity_pct: 59.57
+      performances: 7
+    - week: "1997-03-09"
+      gross: 107394
+      attendance: 3994
+      capacity_pct: 71.95
+      performances: 7
+    - week: "1997-03-16"
+      gross: 119363
+      attendance: 4452
+      capacity_pct: 80.2
+      performances: 7
+    - week: "1997-03-23"
+      gross: 122331
+      attendance: 4254
+      capacity_pct: 76.63
+      performances: 7
+    - week: "1997-03-30"
+      gross: 140624
+      attendance: 4988
+      capacity_pct: 89.86
+      performances: 7
+    - week: "1997-04-06"
+      gross: 108315
+      attendance: 4201
+      capacity_pct: 75.68
+      performances: 7
+    - week: "1997-04-13"
+      gross: 96011
+      attendance: 3639
+      capacity_pct: 65.56
+      performances: 7
+    - week: "1997-04-20"
+      gross: 101886
+      attendance: 3798
+      capacity_pct: 68.42
+      performances: 7
+    - week: "1997-04-27"
+      gross: 107894
+      attendance: 3968
+      capacity_pct: 71.48
+      performances: 7
+    - week: "1997-05-04"
+      gross: 103197
+      attendance: 3577
+      capacity_pct: 64.44
+      performances: 7
+    - week: "1997-05-11"
+      gross: 89036
+      attendance: 3346
+      capacity_pct: 60.28
+      performances: 7
+    - week: "1997-05-18"
+      gross: 98575
+      attendance: 3818
+      capacity_pct: 68.78
+      performances: 7
+    - week: "1997-05-25"
+      gross: 101998
+      attendance: 3697
+      capacity_pct: 66.6
+      performances: 7
+    - week: "1997-06-01"
+      gross: 84752
+      attendance: 3305
+      capacity_pct: 59.54
+      performances: 7
+    - week: "1997-06-08"
+      gross: 77043
+      attendance: 2906
+      capacity_pct: 52.35
+      performances: 7
+    - week: "1997-06-15"
+      gross: 60754
+      attendance: 2116
+      capacity_pct: 53.37
+      performances: 5
+    - week: "1997-06-22"
+      gross: 105038
+      attendance: 3706
+      capacity_pct: 66.76
+      performances: 7
+    - week: "1997-06-29"
+      gross: 109515
+      attendance: 3795
+      capacity_pct: 68.37
+      performances: 7
+wikipedia:
+  title: "Master Class"
+  url: "https://en.wikipedia.org/wiki/Master_Class"
+  pageid: 8718499
+  match_score: 9
+  summary: "Master Class is a 1995 play by American playwright Terrence McNally, presented as a fictional master class by opera singer Maria Callas near the end of her life, in the 1970s. The play features incidental vocal music by Giuseppe Verdi, Giacomo Puccini, and Vincenzo Bellini. The play opened on Broadway in 1995, with stars Zoe Caldwell and Audra McDonald winning Tony Awards."
+  plot: "The opera diva Maria Callas, a glamorous, commanding, caustic and witty teacher, is holding a singing master class. Alternately dismayed and impressed by the students before her, she retreats into recollections about her own life and career. Included in her musings are her fierce hatred of her rivals, the unforgiving press that savaged her early performances, her triumphs at La Scala, and her relationship with Aristotle Onassis. The play culminates in a monologue about the sacrifices made in the name of art."
+  awards_text: "Master Class won both the 1996 Drama Desk Award for Outstanding New Play and the 1996 Tony Award for Best Play. Zoe Caldwell won the 1996 Tony Award for Actress in a Play, and Audra McDonald won the 1996 Tony Award for Featured Actress in a Play.\nThe 2011 Broadway production was nominated for Best Revival of a Play at the 66th Tony Awards."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Master Class
 
 *Original play · opened 05 November 1995 at the John Golden Theatre, New York*
+
+## Summary
+
+Master Class is a 1995 play by American playwright Terrence McNally, presented as a fictional master class by opera singer Maria Callas near the end of her life, in the 1970s. The play features incidental vocal music by Giuseppe Verdi, Giacomo Puccini, and Vincenzo Bellini. The play opened on Broadway in 1995, with stars Zoe Caldwell and Audra McDonald winning Tony Awards.
 
 ## Run
 
@@ -34,21 +644,34 @@ sources:
 | Previewed from | — |
 | Closed | 1997-06-29 |
 | Performances | 598 |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Manny | David Loud, Gary Green |
+| Manny | David Loud |
+| Manny | Gary Green |
 | Maria Callas | Zoe Caldwell |
 | Sharon | Audra McDonald |
-| Sophie | Karen Kay Cody, Lorraine Goodman |
-| Stagehand | Matthew Walley, Michael Friel |
+| Sophie | Karen Kay Cody |
+| Sophie | Lorraine Goodman |
+| Stagehand | Matthew Walley |
+| Stagehand | Michael Friel |
 | Tony | Jay Hunter Morris |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -90,6 +713,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Dianne Trulock |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,17 +725,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 87 |
+| First report | 1995-10-29 |
+| Last report | 1997-06-29 |
+| Total gross | $15,082,029 |
+| Paid attendance | 424,668 |
+| Reported performances | 599 |
+| Average ticket | $35.51 |
+| Average capacity | 87.6% |
+| Best week | 1996-01-07 · $251,559 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The opera diva Maria Callas, a glamorous, commanding, caustic and witty teacher, is holding a singing master class. Alternately dismayed and impressed by the students before her, she retreats into recollections about her own life and career. Included in her musings are her fierce hatred of her rivals, the unforgiving press that savaged her early performances, her triumphs at La Scala, and her relationship with Aristotle Onassis. The play culminates in a monologue about the sacrifices made in the name of art.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Master Class](https://en.wikipedia.org/wiki/Master_Class) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

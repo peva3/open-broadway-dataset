@@ -1,25 +1,162 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316511"
 title: "Dracula"
 slug: "dracula-1927"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1927-10-05"
-closing_date: null
-preview_date: null
-performances: 261
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Fulton Theatre"
-  city: "New York"
-  id: "7238"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-10-05"
+  closing: null
+counts:
+  previews: null
+  performances: 261
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Fulton Theatre"
+      city: "New York"
+      start: "1927-10-05"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Butterworth"
+      performer: "Alfred Frith"
+      person_id: "2935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Dracula"
+      performer: "Bela Lugosi"
+      person_id: "9019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "R. M. Renfield"
+      performer: "Bernard Jukes"
+      person_id: "9624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy Seward"
+      performer: "Dorothy Peterson"
+      person_id: "25328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abraham Van Helsing"
+      performer: "Edward Van Sloan"
+      person_id: "28350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Seward"
+      performer: "Herbert Bunston"
+      person_id: "46543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Wells"
+      performer: "Nedda Harrigan"
+      person_id: "84074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jonathan Harker"
+      performer: "Terence Neill"
+      person_id: "103424"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Ira Hards"
+      person_id: "48355"
+    - department: "design"
+      role: "scenic designer"
+      name: "Joseph A Physioc"
+      person_id: "59369"
+  producers:
+    - role: "producer"
+      name: "Horace Liveright"
+      person_id: "47289"
+  crew:
+    - role: "stage manager"
+      name: "Carl Reed"
+      person_id: "14362"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Dracula
@@ -34,8 +171,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 261 |
-| Theatre | Fulton Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Fulton Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +193,15 @@ sources:
 | Miss Wells | Nedda Harrigan |
 | R. M. Renfield | Bernard Jukes |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -78,6 +229,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Carl Reed |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -85,18 +240,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | adaptation | Hamilton Deane |
 | source material (based on novel) | Bram Stoker |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

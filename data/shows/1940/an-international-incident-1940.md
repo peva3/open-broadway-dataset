@@ -1,25 +1,191 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320602"
 title: "An International Incident"
 slug: "an-international-incident-1940"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1940-04-02"
-closing_date: "1940-04-13"
-preview_date: null
-performances: 15
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1940-04-02"
+  closing: "1940-04-13"
+counts:
+  previews: null
+  performances: 15
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1940-04-02"
+      end: "1940-04-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Smithers"
+      performer: "Arthur Kennedy"
+      person_id: "7110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Witherspoon"
+      performer: "Ben Lackland"
+      person_id: "9238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Right Honorable Charles Albert Clarke-Bates"
+      performer: "Cecil Humphreys"
+      person_id: "15591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Thrush"
+      performer: "Eda Heinemann"
+      person_id: "26664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Charles Rochester"
+      performer: "Ethel Barrymore"
+      person_id: "31938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "John Gordon Gage"
+      person_id: "57575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. G. Hiram Tracy"
+      performer: "Josephine Hull"
+      person_id: "60202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hank\" Rogers"
+      performer: "Kent Smith"
+      person_id: "63525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Burlingame"
+      performer: "Lea Penman"
+      person_id: "65475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Peter Scott"
+      person_id: "89427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ninette"
+      performer: "Regine Valdy"
+      person_id: "92072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Richard S Bishop"
+      person_id: "93109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reggiani"
+      performer: "Sidney Stone"
+      person_id: "100183"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - department: "design"
+      role: "scenic designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # An International Incident
@@ -34,8 +200,14 @@ sources:
 | Previewed from | — |
 | Closed | 1940-04-13 |
 | Performances | 15 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,13 +219,23 @@ sources:
 | Mrs. G. Hiram Tracy | Josephine Hull |
 | Mrs. Thrush | Eda Heinemann |
 | Ninette | Regine Valdy |
-| Photographer | John Gordon Gage, Peter Scott, Richard S Bishop |
+| Photographer | John Gordon Gage |
+| Photographer | Peter Scott |
+| Photographer | Richard S Bishop |
 | Reggiani | Sidney Stone |
 | Smithers | Arthur Kennedy |
 | The Right Honorable Charles Albert Clarke-Bates | Cecil Humphreys |
 | Witherspoon | Ben Lackland |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -67,24 +249,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Stewart Chaney |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Vincent Sheean |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

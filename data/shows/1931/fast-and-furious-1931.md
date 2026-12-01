@@ -1,25 +1,220 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320172"
 title: "Fast and Furious"
 slug: "fast-and-furious-1931"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1931-09-15"
-closing_date: "1931-09-19"
-preview_date: null
-performances: 7
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "New Yorker Theatre"
-  city: "New York"
-  id: "7011"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1931-09-15"
+  closing: "1931-09-19"
+counts:
+  previews: null
+  performances: 7
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "New Yorker Theatre"
+      city: "New York"
+      start: "1931-09-15"
+      end: "1931-09-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Aurelia Wheeldin"
+      person_id: "7762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Baby Goins"
+      person_id: "8064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "\"Dusty\" Clinton Fletcher"
+      person_id: "19150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Edna Guy"
+      person_id: "27443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Emma Maitland"
+      person_id: "30875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Etta Moten"
+      person_id: "32286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Grace Smith"
+      person_id: "41699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Hemsley Winfield"
+      person_id: "45871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jackie Mabley"
+      person_id: "50819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Juano Hernandez"
+      person_id: "60634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lois Deppe"
+      person_id: "68312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Melva Boden"
+      person_id: "78137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Midgie Lane"
+      person_id: "79519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Neeka Shaw"
+      person_id: "84084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tim Moore"
+      person_id: "104976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Zora Neale Hurston"
+      person_id: "112636"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Harry Revel"
+      person_id: "44337"
+    - department: "music"
+      role: "lyricist"
+      name: "Mack Gordon"
+      person_id: "71188"
+    - department: "direction"
+      role: "director"
+      name: "Forbes Randolph"
+      person_id: "34409"
+    - department: "direction"
+      role: "choreographer"
+      name: "Jack Donohue"
+      person_id: "50203"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Fast and Furious
@@ -34,16 +229,41 @@ sources:
 | Previewed from | — |
 | Closed | 1931-09-19 |
 | Performances | 7 |
-| Theatre | New Yorker Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | New Yorker Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | "Dusty" Clinton Fletcher, Aurelia Wheeldin, Baby Goins, Edna Guy, Emma Maitland, Etta Moten, Grace Smith, Hemsley Winfield, Jackie Mabley, Juano Hernandez, Lois Deppe, Melva Boden, Midgie Lane, Neeka Shaw, Tim Moore, Zora Neale Hurston |
+| Performer | Tim Moore |
+| Performer | Zora Neale Hurston |
+| Performer | "Dusty" Clinton Fletcher |
+| Performer | Edna Guy |
+| Performer | Emma Maitland |
+| Performer | Etta Moten |
+| Performer | Grace Smith |
+| Performer | Hemsley Winfield |
+| Performer | Jackie Mabley |
+| Performer | Juano Hernandez |
+| Performer | Lois Deppe |
+| Performer | Aurelia Wheeldin |
+| Performer | Melva Boden |
+| Performer | Midgie Lane |
+| Performer | Baby Goins |
+| Performer | Neeka Shaw |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -59,24 +279,57 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | choreographer | Jack Donohue |
 | director | Forbes Randolph |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | John Wells |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,337 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311610"
 title: "Enchanted April"
 slug: "enchanted-april-2003"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2003-04-29"
-closing_date: "2003-08-31"
-preview_date: null
-performances: 143
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2003-04-29"
+  closing: "2003-08-31"
+counts:
+  previews: null
+  performances: 143
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "2003-04-29"
+      end: "2003-08-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lady Caroline Bramble"
+      performer: "Dagmara Dominczyk"
+      person_id: "20423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederick Arnott"
+      performer: "Daniel Gerroll"
+      person_id: "20931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Graves"
+      performer: "Elizabeth Ashley"
+      person_id: "29488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lotty Wilton"
+      performer: "Jayne Atkinson"
+      person_id: "53380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Jill Tanner"
+      person_id: "55409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "John Feltch"
+      person_id: "57438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mellersh Wilton"
+      performer: "Michael Cumpsty"
+      person_id: "78564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antony Wilding"
+      performer: "Michael Hayden"
+      person_id: "78756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose Arnott"
+      performer: "Molly Ringwald"
+      person_id: "81565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Costanza"
+      performer: "Patricia Conolly"
+      person_id: "86953"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant director"
+      name: "Max Williams"
+      person_id: "77441"
+    - department: "direction"
+      role: "director"
+      name: "Michael Wilson"
+      person_id: "79298"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Alejo Vietti"
+      person_id: "2417"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Chris Akins"
+      person_id: "17668"
+    - department: "design"
+      role: "costume designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Michael Creason"
+      person_id: "78555"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "lighting designer"
+      name: "Rui Rita"
+      person_id: "96857"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tony Straiges"
+      person_id: "105972"
+  producers:
+    - role: "assistant to the producer"
+      name: "Eric Sanders"
+      person_id: "31241"
+    - role: "producer"
+      name: "Irving Welzer"
+      person_id: "48814"
+    - role: "associate producer"
+      name: "Lionel Goldfrank III"
+      person_id: "67908"
+  crew:
+    - role: "production stage manager"
+      name: "Katherine Lee Boyer"
+      person_id: "62313"
+    - role: "stage manager"
+      name: "Matthew Aaron Stern"
+      person_id: "76652"
+    - role: "production manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2003-04-13"
+  last_week: "2003-08-31"
+  weeks: 21
+  total_gross: 3492109
+  total_attendance: 85013
+  total_performances: 143
+  average_ticket: 41.08
+  average_capacity_pct: 49.0
+  best_week: "2003-05-18"
+  best_week_gross: 238496
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2003-04-13"
+      gross: 136009
+      attendance: 3548
+      capacity_pct: 42.77
+      performances: 0
+    - week: "2003-04-20"
+      gross: 139038
+      attendance: 3364
+      capacity_pct: 40.55
+      performances: 0
+    - week: "2003-04-27"
+      gross: 220314
+      attendance: 5345
+      capacity_pct: 64.43
+      performances: 0
+    - week: "2003-05-04"
+      gross: 151425
+      attendance: 3192
+      capacity_pct: 38.48
+      performances: 8
+    - week: "2003-05-11"
+      gross: 173047
+      attendance: 3833
+      capacity_pct: 46.2
+      performances: 8
+    - week: "2003-05-18"
+      gross: 238496
+      attendance: 5179
+      capacity_pct: 62.43
+      performances: 8
+    - week: "2003-05-25"
+      gross: 216706
+      attendance: 4896
+      capacity_pct: 59.02
+      performances: 8
+    - week: "2003-06-01"
+      gross: 143158
+      attendance: 3629
+      capacity_pct: 43.74
+      performances: 8
+    - week: "2003-06-08"
+      gross: 163707
+      attendance: 3669
+      capacity_pct: 44.23
+      performances: 8
+    - week: "2003-06-15"
+      gross: 165540
+      attendance: 3923
+      capacity_pct: 47.29
+      performances: 8
+    - week: "2003-06-22"
+      gross: 183975
+      attendance: 4475
+      capacity_pct: 53.94
+      performances: 8
+    - week: "2003-06-29"
+      gross: 191987
+      attendance: 5017
+      capacity_pct: 60.47
+      performances: 8
+    - week: "2003-07-06"
+      gross: 159762
+      attendance: 4542
+      capacity_pct: 54.75
+      performances: 8
+    - week: "2003-07-13"
+      gross: 173021
+      attendance: 4589
+      capacity_pct: 55.32
+      performances: 8
+    - week: "2003-07-20"
+      gross: 180171
+      attendance: 4405
+      capacity_pct: 53.1
+      performances: 8
+    - week: "2003-07-27"
+      gross: 160331
+      attendance: 4093
+      capacity_pct: 49.34
+      performances: 8
+    - week: "2003-08-03"
+      gross: 155807
+      attendance: 4050
+      capacity_pct: 48.82
+      performances: 8
+    - week: "2003-08-10"
+      gross: 153766
+      attendance: 3777
+      capacity_pct: 45.53
+      performances: 8
+    - week: "2003-08-17"
+      gross: 124107
+      attendance: 3018
+      capacity_pct: 41.58
+      performances: 7
+    - week: "2003-08-24"
+      gross: 115327
+      attendance: 2870
+      capacity_pct: 34.59
+      performances: 8
+    - week: "2003-08-31"
+      gross: 146415
+      attendance: 3599
+      capacity_pct: 43.38
+      performances: 8
+wikipedia:
+  title: "Enchanted April (play)"
+  url: "https://en.wikipedia.org/wiki/Enchanted_April_%28play%29"
+  pageid: 48635292
+  match_score: 13
+  summary: "Enchanted April is a 2003 stage play by Matthew Barber, adapted from Elizabeth von Arnim's 1922 novel The Enchanted April.  The play opened on Broadway at the Belasco Theatre on April 29, 2003, in a production directed by Michael Wilson."
+  plot: "Feeling lost in the shadows of marriage and forgotten in the rush of 1920s post-war society, two London housewives pool their savings to rent a villa in Italy for a ladies-only holiday away, reluctantly recruiting a pair of difficult upper-class women to share the cost and the experience.  Together under the Mediterranean sun, the four women clash — and then begin to bond and bloom — until men once again upset the balance."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Enchanted April
 
 *Original play · opened 29 April 2003 at the Belasco Theatre, New York*
+
+## Summary
+
+Enchanted April is a 2003 stage play by Matthew Barber, adapted from Elizabeth von Arnim's 1922 novel The Enchanted April.  The play opened on Broadway at the Belasco Theatre on April 29, 2003, in a production directed by Michael Wilson.
 
 ## Run
 
@@ -34,8 +341,14 @@ sources:
 | Previewed from | — |
 | Closed | 2003-08-31 |
 | Performances | 143 |
-| Theatre | Belasco Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,9 +362,18 @@ sources:
 | Mellersh Wilton | Michael Cumpsty |
 | Mrs. Graves | Elizabeth Ashley |
 | Rose Arnott | Molly Ringwald |
-| Servant | Jill Tanner, John Feltch |
+| Servant | Jill Tanner |
+| Servant | John Feltch |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -95,6 +417,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Katherine Lee Boyer |
 | stage manager | Matthew Aaron Stern |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -103,17 +429,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Matthew Barber |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 21 |
+| First report | 2003-04-13 |
+| Last report | 2003-08-31 |
+| Total gross | $3,492,109 |
+| Paid attendance | 85,013 |
+| Reported performances | 143 |
+| Average ticket | $41.08 |
+| Average capacity | 49.0% |
+| Best week | 2003-05-18 · $238,496 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Feeling lost in the shadows of marriage and forgotten in the rush of 1920s post-war society, two London housewives pool their savings to rent a villa in Italy for a ladies-only holiday away, reluctantly recruiting a pair of difficult upper-class women to share the cost and the experience.  Together under the Mediterranean sun, the four women clash — and then begin to bond and bloom — until men once again upset the balance.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Enchanted April (play)](https://en.wikipedia.org/wiki/Enchanted_April_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

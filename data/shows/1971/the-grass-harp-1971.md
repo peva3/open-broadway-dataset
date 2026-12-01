@@ -1,30 +1,294 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4900"
 title: "The Grass Harp"
 slug: "the-grass-harp-1971"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1971-11-02"
-closing_date: "1971-11-06"
-preview_date: null
-performances: 7
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1971-11-02"
+  closing: "1971-11-06"
+counts:
+  previews: null
+  performances: 7
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1971-11-02"
+      end: "1971-11-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sheriff Amos Legrand"
+      performer: "Allen Williams"
+      person_id: "3831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catherine Creek"
+      performer: "Alyce Webb"
+      person_id: "4137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maude Riordan"
+      performer: "Ann Hodapp"
+      person_id: "5298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly Talbo"
+      performer: "Barbara Cook"
+      person_id: "8186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catherine Creek"
+      performer: "Carol Brice"
+      person_id: "14677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maude Riordan"
+      performer: "Christine Stabile"
+      person_id: "17976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heavenly Pride & Joy"
+      performer: "Colin Duffy"
+      person_id: "19311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Heavenly Pride and Joys"
+      performer: "David Craig Moskin"
+      person_id: "21642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heavenly Pride & Joy"
+      performer: "Eva Grant"
+      person_id: "32607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff Amos Legrand"
+      performer: "Harvey Vernon"
+      person_id: "44601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Cool"
+      performer: "John Baragray"
+      person_id: "56835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Babylove"
+      performer: "Karen Morrow"
+      person_id: "61817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heavenly Pride & Joy"
+      performer: "Kelley Boa"
+      person_id: "63046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly Talbo"
+      performer: "Laurie Franks"
+      person_id: "65184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Morris Ritz"
+      performer: "Max Showalter"
+      person_id: "77410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Collin Talbo"
+      performer: "Russ Thacker"
+      person_id: "96908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Verena Talbo"
+      performer: "Ruth Ford"
+      person_id: "97154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Babylove"
+      performer: "Travis Hudson"
+      person_id: "106102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heavenly Pride & Joy"
+      performer: "Trudy Bordoff"
+      person_id: "106247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Collin Talbo"
+      performer: "Walter Bobbie"
+      person_id: "108942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Morris Ritz"
+      performer: "William Larsen"
+      person_id: "111041"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "music"
+      role: "composer"
+      name: "Claibe Richardson"
+      person_id: "18307"
+    - department: "music"
+      role: "dance/incidental music"
+      name: "John Berkman"
+      person_id: "56897"
+    - department: "music"
+      role: "bookwriter/lyricist"
+      name: "Kenward Elmslie"
+      person_id: "63531"
+    - department: "music"
+      role: "orchestrator (additional orchestrations)"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "direction"
+      role: "director"
+      name: "Ellis Rabb"
+      person_id: "30110"
+    - department: "design"
+      role: "lighting designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "costume designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+  producers:
+    - role: "producer"
+      name: "Charles Woodward"
+      person_id: "17177"
+    - role: "associate producer"
+      name: "Michael Kasdan"
+      person_id: "78834"
+  crew:
+    - role: "production stage manager"
+      name: "Bruce A Hoover"
+      person_id: "13111"
+    - role: "stage manager"
+      name: "Charles Kindl"
+      person_id: "16567"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Grass Harp (musical)"
+  url: "https://en.wikipedia.org/wiki/The_Grass_Harp_%28musical%29"
+  pageid: 79993690
+  match_score: 10
+  summary: "The Grass Harp is a one-act musical comedy based on the  novel by the same name by Truman Capote. It opened at the Martin Beck Theatre on November 2, 1971, and starred Barbara Cook, Carol Brice and Karen Morrow."
+  plot: "The Grass Harp tells the story of eccentric Southern spinster Dollyheart Talbo, her companion Catherine, and her nephew Collin, who flee their home and the clutches of Dolly's demanding sister Verena and her opportunistic boyfriend; even deciding to leave the house and live in a tree. They do this to protect Dolly's secret recipe for an elixir from Verena's greedy plans. Verena, driven by ambition, wants to exploit the recipe for riches and marriage."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Grass Harp
 
 *Original musical · opened 02 November 1971 at the Martin Beck Theatre, New York*
+
+## Summary
+
+The Grass Harp is a one-act musical comedy based on the  novel by the same name by Truman Capote. It opened at the Martin Beck Theatre on November 2, 1971, and starred Barbara Cook, Carol Brice and Karen Morrow.
 
 ## Run
 
@@ -34,26 +298,46 @@ sources:
 | Previewed from | — |
 | Closed | 1971-11-06 |
 | Performances | 7 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Babylove | Karen Morrow, Travis Hudson |
-| Catherine Creek | Alyce Webb, Carol Brice |
-| Collin Talbo | Russ Thacker, Walter Bobbie |
-| Dolly Talbo | Barbara Cook, Laurie Franks |
-| Dr. Morris Ritz | Max Showalter, William Larsen |
-| Heavenly Pride & Joy | Colin Duffy, Eva Grant, Kelley Boa, Trudy Bordoff |
+| Babylove | Travis Hudson |
+| Babylove | Karen Morrow |
+| Catherine Creek | Carol Brice |
+| Catherine Creek | Alyce Webb |
+| Collin Talbo | Walter Bobbie |
+| Collin Talbo | Russ Thacker |
+| Dolly Talbo | Laurie Franks |
+| Dolly Talbo | Barbara Cook |
+| Dr. Morris Ritz | William Larsen |
+| Dr. Morris Ritz | Max Showalter |
+| Heavenly Pride & Joy | Trudy Bordoff |
+| Heavenly Pride & Joy | Colin Duffy |
+| Heavenly Pride & Joy | Eva Grant |
+| Heavenly Pride & Joy | Kelley Boa |
 | Judge Cool | John Baragray |
-| Maude Riordan | Ann Hodapp, Christine Stabile |
+| Maude Riordan | Christine Stabile |
+| Maude Riordan | Ann Hodapp |
 | One of the Heavenly Pride and Joys | David Craig Moskin |
-| Sheriff Amos Legrand | Allen Williams, Harvey Vernon |
+| Sheriff Amos Legrand | Allen Williams |
+| Sheriff Amos Legrand | Harvey Vernon |
 | Verena Talbo | Ruth Ford |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -93,6 +377,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Bruce A Hoover |
 | stage manager | Charles Kindl |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -100,17 +388,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | music arrangements | j Ver Planck |
 | source material (based on novel) | Truman Capote |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The Grass Harp tells the story of eccentric Southern spinster Dollyheart Talbo, her companion Catherine, and her nephew Collin, who flee their home and the clutches of Dolly's demanding sister Verena and her opportunistic boyfriend; even deciding to leave the house and live in a tree. They do this to protect Dolly's secret recipe for an elixir from Verena's greedy plans. Verena, driven by ambition, wants to exploit the recipe for riches and marriage.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Grass Harp (musical)](https://en.wikipedia.org/wiki/The_Grass_Harp_%28musical%29) (CC BY-SA).

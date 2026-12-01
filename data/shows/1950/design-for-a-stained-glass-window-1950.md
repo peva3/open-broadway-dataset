@@ -1,25 +1,227 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321093"
 title: "Design for a Stained Glass Window"
 slug: "design-for-a-stained-glass-window-1950"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1950-01-23"
-closing_date: "1950-01-28"
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Mansfield Theatre"
-  city: "New York"
-  id: "7037"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1950-01-23"
+  closing: "1950-01-28"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Mansfield Theatre"
+      city: "New York"
+      start: "1950-01-23"
+      end: "1950-01-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Judge Clinch"
+      performer: "A Winfield Hoeny"
+      person_id: "381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne Tesh"
+      performer: "Carroll McComas"
+      person_id: "15175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Clitherow"
+      performer: "Charles Nolte"
+      person_id: "16791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Clitherow"
+      performer: "Charlton Heston"
+      person_id: "17408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Clitherow"
+      performer: "David Rosen"
+      person_id: "22211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Guard"
+      performer: "Donald Barton"
+      person_id: "24173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Van Lynch"
+      performer: "Donald Rose"
+      person_id: "24364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Hurlestson"
+      performer: "Harry Mehaffey"
+      person_id: "44237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Prior"
+      performer: "James Dobson"
+      person_id: "51412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Marsh"
+      performer: "John McKee"
+      person_id: "58121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little William"
+      performer: "Joseph Fallon"
+      person_id: "59588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally"
+      performer: "Kathleen Roland"
+      person_id: "62551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret Clitherow"
+      performer: "Martha Scott"
+      person_id: "75159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Maye"
+      performer: "Neil Fitzgerald"
+      person_id: "84121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robin Flemming"
+      performer: "Ralph Clanton"
+      person_id: "91031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Guard"
+      performer: "Thomas Walsh"
+      person_id: "104805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Guard"
+      performer: "Winston Ross"
+      person_id: "112046"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Ella Gerber"
+      person_id: "29842"
+    - department: "design"
+      role: "scenic designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+  producers:
+    - role: "producer"
+      name: "Jack Segasture"
+      person_id: "50643"
+    - role: "producer (in association with)"
+      name: "OBS Prods"
+      person_id: "85634"
+  crew:
+    - role: "stage manager"
+      name: "David Jordan"
+      person_id: "21895"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Design for a Stained Glass Window
@@ -34,8 +236,14 @@ sources:
 | Previewed from | — |
 | Closed | 1950-01-28 |
 | Performances | 8 |
-| Theatre | Mansfield Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Mansfield Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,7 +267,15 @@ sources:
 | Tom Prior | James Dobson |
 | William Clitherow | Charles Nolte |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,23 +302,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | David Jordan |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Howard Richardson |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

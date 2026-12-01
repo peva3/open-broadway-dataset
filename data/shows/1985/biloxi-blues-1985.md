@@ -1,30 +1,526 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323874"
 title: "Biloxi Blues"
 slug: "biloxi-blues-1985"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1985-03-28"
-closing_date: "1986-06-28"
-preview_date: null
-performances: 524
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Neil Simon Theatre"
-  city: "New York"
-  id: "6985"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1985-03-28"
+  closing: "1986-06-28"
+counts:
+  previews: null
+  performances: 524
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Neil Simon Theatre"
+      city: "New York"
+      start: "1985-03-28"
+      end: "1986-06-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Don Carney"
+      performer: "Alan Ruck"
+      person_id: "1921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arnold Epstein"
+      performer: "Barry Miller"
+      person_id: "8574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sgt. Merwin J. Toomey"
+      performer: "Bill Sadler"
+      person_id: "11264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy Selridge"
+      performer: "Brian Tarantina"
+      person_id: "12962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Hennesey"
+      performer: "Geoffrey Sharp"
+      person_id: "38221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eugene Morris Jerome"
+      performer: "Greg Germann"
+      person_id: "41880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sgt. Merwin J. Toomey"
+      performer: "Jamey Sheridan"
+      person_id: "52330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Carney"
+      performer: "Jim Fyfe"
+      person_id: "55482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rowena"
+      performer: "Joan Goodfellow"
+      person_id: "55910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daisy Hannigan"
+      performer: "Joyce O'Brien"
+      person_id: "60543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph Wykowski"
+      performer: "Matt Mulhern"
+      person_id: "76614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eugene Morris Jerome"
+      performer: "Matthew Broderick"
+      person_id: "76668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daisy Hannigan"
+      performer: "Penelope Ann Miller"
+      person_id: "88746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rowena"
+      performer: "Randall Edwards"
+      person_id: "91292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy Selridge"
+      performer: "Woody Harrelson"
+      person_id: "112113"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Bill Molloy"
+      person_id: "11216"
+    - department: "direction"
+      role: "director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "sound designer"
+      name: "Tom Morse"
+      person_id: "105525"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+  crew:
+    - role: "stage manager"
+      name: "Henry Velez"
+      person_id: "46426"
+    - role: "assistant stage manager"
+      name: "Joyce O'Brien"
+      person_id: "60543"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1985-06-09"
+  last_week: "1986-06-29"
+  weeks: 56
+  total_gross: 10760653
+  total_attendance: 410573
+  total_performances: 448
+  average_ticket: 26.21
+  average_capacity_pct: 68.6
+  best_week: "1985-06-23"
+  best_week_gross: 311884
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1985-06-09"
+      gross: 306839
+      attendance: 10831
+      capacity_pct: 101.34
+      performances: 8
+    - week: "1985-06-16"
+      gross: 310012
+      attendance: 10939
+      capacity_pct: 102.35
+      performances: 8
+    - week: "1985-06-23"
+      gross: 311884
+      attendance: 10983
+      capacity_pct: 102.76
+      performances: 8
+    - week: "1985-06-30"
+      gross: 308513
+      attendance: 11043
+      capacity_pct: 103.32
+      performances: 8
+    - week: "1985-07-07"
+      gross: 276542
+      attendance: 8775
+      capacity_pct: 82.1
+      performances: 8
+    - week: "1985-07-14"
+      gross: 288929
+      attendance: 10369
+      capacity_pct: 97.02
+      performances: 8
+    - week: "1985-07-21"
+      gross: 287590
+      attendance: 10610
+      capacity_pct: 99.27
+      performances: 8
+    - week: "1985-07-28"
+      gross: 288256
+      attendance: 10786
+      capacity_pct: 100.92
+      performances: 8
+    - week: "1985-08-04"
+      gross: 281677
+      attendance: 10581
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1985-08-11"
+      gross: 290979
+      attendance: 10786
+      capacity_pct: 100.92
+      performances: 8
+    - week: "1985-08-18"
+      gross: 298553
+      attendance: 10815
+      capacity_pct: 101.19
+      performances: 8
+    - week: "1985-08-25"
+      gross: 296460
+      attendance: 10961
+      capacity_pct: 102.55
+      performances: 8
+    - week: "1985-09-01"
+      gross: 279943
+      attendance: 10653
+      capacity_pct: 99.67
+      performances: 8
+    - week: "1985-09-08"
+      gross: 212616
+      attendance: 7868
+      capacity_pct: 73.62
+      performances: 8
+    - week: "1985-09-15"
+      gross: 238743
+      attendance: 9085
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1985-09-22"
+      gross: 219835
+      attendance: 8509
+      capacity_pct: 79.61
+      performances: 8
+    - week: "1985-09-29"
+      gross: 204844
+      attendance: 7883
+      capacity_pct: 73.76
+      performances: 8
+    - week: "1985-10-06"
+      gross: 231213
+      attendance: 8684
+      capacity_pct: 81.25
+      performances: 8
+    - week: "1985-10-13"
+      gross: 236626
+      attendance: 8558
+      capacity_pct: 80.07
+      performances: 8
+    - week: "1985-10-20"
+      gross: 250828
+      attendance: 8906
+      capacity_pct: 83.33
+      performances: 8
+    - week: "1985-10-27"
+      gross: 235868
+      attendance: 8605
+      capacity_pct: 80.51
+      performances: 8
+    - week: "1985-11-03"
+      gross: 220024
+      attendance: 8193
+      capacity_pct: 76.66
+      performances: 8
+    - week: "1985-11-10"
+      gross: 218962
+      attendance: 8040
+      capacity_pct: 75.22
+      performances: 8
+    - week: "1985-11-17"
+      gross: 220721
+      attendance: 8088
+      capacity_pct: 75.67
+      performances: 8
+    - week: "1985-11-24"
+      gross: 210168
+      attendance: 7711
+      capacity_pct: 72.15
+      performances: 8
+    - week: "1985-12-01"
+      gross: 260873
+      attendance: 8871
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1985-12-08"
+      gross: 232265
+      attendance: 8212
+      capacity_pct: 76.83
+      performances: 8
+    - week: "1985-12-15"
+      gross: 199590
+      attendance: 7549
+      capacity_pct: 70.63
+      performances: 8
+    - week: "1985-12-22"
+      gross: 134151
+      attendance: 5173
+      capacity_pct: 48.4
+      performances: 8
+    - week: "1985-12-29"
+      gross: 246859
+      attendance: 9160
+      capacity_pct: 85.7
+      performances: 8
+    - week: "1986-01-05"
+      gross: 203250
+      attendance: 7825
+      capacity_pct: 73.21
+      performances: 8
+    - week: "1986-01-12"
+      gross: 147275
+      attendance: 5689
+      capacity_pct: 53.23
+      performances: 8
+    - week: "1986-01-19"
+      gross: 156722
+      attendance: 5941
+      capacity_pct: 55.59
+      performances: 8
+    - week: "1986-01-26"
+      gross: 126669
+      attendance: 4889
+      capacity_pct: 45.74
+      performances: 8
+    - week: "1986-02-02"
+      gross: 114041
+      attendance: 4513
+      capacity_pct: 42.22
+      performances: 8
+    - week: "1986-02-09"
+      gross: 105286
+      attendance: 4046
+      capacity_pct: 37.86
+      performances: 8
+    - week: "1986-02-16"
+      gross: 148327
+      attendance: 6207
+      capacity_pct: 58.07
+      performances: 8
+    - week: "1986-02-23"
+      gross: 120838
+      attendance: 4803
+      capacity_pct: 44.94
+      performances: 8
+    - week: "1986-03-02"
+      gross: 108678
+      attendance: 4395
+      capacity_pct: 41.12
+      performances: 8
+    - week: "1986-03-09"
+      gross: 108491
+      attendance: 4358
+      capacity_pct: 40.77
+      performances: 8
+    - week: "1986-03-16"
+      gross: 138261
+      attendance: 5877
+      capacity_pct: 54.99
+      performances: 8
+    - week: "1986-03-23"
+      gross: 126305
+      attendance: 5358
+      capacity_pct: 50.13
+      performances: 8
+    - week: "1986-03-30"
+      gross: 145573
+      attendance: 6532
+      capacity_pct: 61.12
+      performances: 8
+    - week: "1986-04-06"
+      gross: 122002
+      attendance: 4616
+      capacity_pct: 43.19
+      performances: 8
+    - week: "1986-04-13"
+      gross: 112442
+      attendance: 4586
+      capacity_pct: 42.91
+      performances: 8
+    - week: "1986-04-20"
+      gross: 105089
+      attendance: 4463
+      capacity_pct: 41.76
+      performances: 8
+    - week: "1986-04-27"
+      gross: 110479
+      attendance: 4947
+      capacity_pct: 46.29
+      performances: 8
+    - week: "1986-05-04"
+      gross: 94991
+      attendance: 4105
+      capacity_pct: 38.41
+      performances: 8
+    - week: "1986-05-11"
+      gross: 90753
+      attendance: 3940
+      capacity_pct: 36.86
+      performances: 8
+    - week: "1986-05-18"
+      gross: 123827
+      attendance: 5489
+      capacity_pct: 51.36
+      performances: 8
+    - week: "1986-05-25"
+      gross: 123356
+      attendance: 5453
+      capacity_pct: 51.02
+      performances: 8
+    - week: "1986-06-01"
+      gross: 77145
+      attendance: 3597
+      capacity_pct: 33.65
+      performances: 8
+    - week: "1986-06-08"
+      gross: 100368
+      attendance: 4918
+      capacity_pct: 46.01
+      performances: 8
+    - week: "1986-06-15"
+      gross: 104976
+      attendance: 5091
+      capacity_pct: 47.63
+      performances: 8
+    - week: "1986-06-22"
+      gross: 108806
+      attendance: 5371
+      capacity_pct: 50.25
+      performances: 8
+    - week: "1986-06-29"
+      gross: 136340
+      attendance: 6337
+      capacity_pct: 59.29
+      performances: 8
+wikipedia:
+  title: "Biloxi Blues"
+  url: "https://en.wikipedia.org/wiki/Biloxi_Blues"
+  pageid: 2358066
+  match_score: 7
+  summary: "Biloxi Blues is a semi-autobiographical play by Neil Simon. It portrays the conflict of Sergeant Merwin J. Toomey and Arnold Epstein, one of many privates enlisted in the military stationed in Biloxi, Mississippi, seen through the eyes of Eugene Jerome, one of the other soldiers. This play is the second chapter in what is known as his Eugene trilogy, following Brighton Beach Memoirs and preceding Broadway Bound. The play won the Tony Award for Best Play, and Barry Miller won a Tony Award for Best Featured Actor in a Play for his performance as Arnold Epstein."
+  plot: null
+  awards_text: "Source: Tony Awards at BroadwayWorld, Playbill\n\nTony Award for Best Play (winner)\nTony Award for Best Performance by a Featured Actor in a Play (Barry Miller, winner)\nTony Award for Best Direction of a Play (Gene Saks, winner)\nTheatre World Award (Barry Miller, winner)\nDrama Desk Award for Outstanding New Play (nominee)\nDrama Desk Award for Outstanding Featured Actor in a Play (Barry Miller, winner; William  Sadler, nominee)\nDrama Desk Award for Outstanding Director of a Play (Gene Saks, nominee)\nNew York Drama Critics' Circle for Best Play (nominee)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Biloxi Blues
 
 *Original play · opened 28 March 1985 at the Neil Simon Theatre, New York*
+
+## Summary
+
+Biloxi Blues is a semi-autobiographical play by Neil Simon. It portrays the conflict of Sergeant Merwin J. Toomey and Arnold Epstein, one of many privates enlisted in the military stationed in Biloxi, Mississippi, seen through the eyes of Eugene Jerome, one of the other soldiers. This play is the second chapter in what is known as his Eugene trilogy, following Brighton Beach Memoirs and preceding Broadway Bound. The play won the Tony Award for Best Play, and Barry Miller won a Tony Award for Best Featured Actor in a Play for his performance as Arnold Epstein.
 
 ## Run
 
@@ -34,24 +530,44 @@ sources:
 | Previewed from | — |
 | Closed | 1986-06-28 |
 | Performances | 524 |
-| Theatre | Neil Simon Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Neil Simon Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Arnold Epstein | Barry Miller |
-| Daisy Hannigan | Joyce O'Brien, Penelope Ann Miller |
-| Don Carney | Alan Ruck, Jim Fyfe |
-| Eugene Morris Jerome | Greg Germann, Matthew Broderick |
+| Daisy Hannigan | Joyce O'Brien |
+| Daisy Hannigan | Penelope Ann Miller |
+| Don Carney | Alan Ruck |
+| Don Carney | Jim Fyfe |
+| Eugene Morris Jerome | Greg Germann |
+| Eugene Morris Jerome | Matthew Broderick |
 | James Hennesey | Geoffrey Sharp |
 | Joseph Wykowski | Matt Mulhern |
-| Rowena | Joan Goodfellow, Randall Edwards |
-| Roy Selridge | Brian Tarantina, Woody Harrelson |
-| Sgt. Merwin J. Toomey | Bill Sadler, Jamey Sheridan |
+| Rowena | Joan Goodfellow |
+| Rowena | Randall Edwards |
+| Roy Selridge | Woody Harrelson |
+| Roy Selridge | Brian Tarantina |
+| Sgt. Merwin J. Toomey | Bill Sadler |
+| Sgt. Merwin J. Toomey | Jamey Sheridan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -88,6 +604,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Joyce O'Brien |
 | stage manager | Henry Velez |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,17 +618,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | The Messrs Nederlander |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 56 |
+| First report | 1985-06-09 |
+| Last report | 1986-06-29 |
+| Total gross | $10,760,653 |
+| Paid attendance | 410,573 |
+| Reported performances | 448 |
+| Average ticket | $26.21 |
+| Average capacity | 68.6% |
+| Best week | 1985-06-23 · $311,884 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Biloxi Blues](https://en.wikipedia.org/wiki/Biloxi_Blues) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

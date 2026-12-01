@@ -1,30 +1,200 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315181"
 title: "The Bachelor Father"
 slug: "the-bachelor-father-1928"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1928-02-28"
-closing_date: null
-preview_date: null
-performances: 263
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-02-28"
+  closing: null
+counts:
+  previews: null
+  performances: 263
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1928-02-28"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Maria Credaro"
+      performer: "Adriana Dori"
+      person_id: "1183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Basil Winterton, V.C., K.C.B., K.C.G.M., K.W."
+      performer: "C Aubrey Smith"
+      person_id: "13675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francis Keating, M.D."
+      performer: "David Glassford"
+      person_id: "21772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Ashley"
+      performer: "Geoffrey Kerr"
+      person_id: "38205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larkin"
+      performer: "George Riddell"
+      person_id: "39313"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bianca Credaro"
+      performer: "Harriett Lorraine"
+      person_id: "43617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick Berney"
+      performer: "Howard Bouton"
+      person_id: "47365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antoinette (\"Tony\") Flagg"
+      performer: "June Walker"
+      person_id: "61514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hortense"
+      performer: "Kitty Gray"
+      person_id: "64008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jennie"
+      performer: "Maryland Jarbeau"
+      person_id: "76394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geoffrey Trent"
+      performer: "Rex O'Malley"
+      person_id: "92329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roberts"
+      performer: "Thomas Reynolds"
+      person_id: "104726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate Trent"
+      performer: "Viola Roache"
+      person_id: "107596"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "David Belasco"
+      person_id: "21533"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Bachelor Father"
+  url: "https://en.wikipedia.org/wiki/The_Bachelor_Father"
+  pageid: 13065473
+  match_score: 7
+  summary: "The Bachelor Father  is a 1931 American pre-Code MGM comedy drama film directed by Robert Z. Leonard and starring Marion Davies and featuring Ralph Forbes, C. Aubrey Smith, Ray Milland and Guinn \"Big Boy\" Williams. It was based on a same-titled play by Edward Childs Carpenter, with Smith re-creating his role from the Broadway production. The plot centers around a stuffy British nobleman whose three grown (and illegitimate) children suddenly arrive at his estate and decide to move in with him."
+  plot: "Sir Basil Algernon Winterton is an elderly, never-married baronet who decides to bring together his three illegitimate children, scattered around the world, on a whim. He assigns his young friend John Ashley the task. Antoinette \"Tony\" Flagg is an American showgirl whose mother died when she was young. She was raised by Mrs. Berney, along with Mrs. Berney's son, Richard. Mrs. Berney, seeing this as a wonderful opportunity for Tony, keeps a secret from her.\nTony goes to England. There, she meets her half-siblings, Geoffrey Trent and Maria Credaro, and together they see their father for the first time. They at first mistake him for a fish monger (as he is returning from fishing) and are engaging in youthful hijinks, making a bad first impression. While initially he bristles at their behaviour, with Tony especially trying his patience, he soon comes to love them all. Also, Tony and John fall in love.\nOne day, Richard comes to England to attempt a dangerous flight over the Atlantic Ocean. He visits and tells Tony the secret: she is not Sir Basil's daughter. That was her half-sister, 20 years deceased. While she tries to tell Sir Basil, she discovers that both Maria and Geoffrey are leaving; Maria has been offered a wonderful singing job. That and his love for her (and hers in return) prevent her from doing so. It eventually comes out when Sir Basil's lawyer, Mr. Creswell, discovers the truth and informs his employer. She tries to explain her behavior, but neither Sir Basil nor John are in a forgiving mood.\nHeartbroken, Tony persuades Richard to let her come along on his risky trans-Atlantic flight back to New York. Meanwhile, John has had second thoughts and still wants to marry Tony. Sir Basil, hearing about Tony's recklessness, realizes how much he cares for her and dispatches John to try to stop her. He is too late, but the overloaded airplane crashes into trees just off the end of the runway. Richard and Tony escape serious injury, and John brings Tony back for a reconciliation. When John insists on marrying Tony right away, Sir Basil objects strongly. Tony solves the problem by saying she will be Sir Basil's daughter during the day and John's wife at night."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Bachelor Father
 
 *Original production · opened 28 February 1928 at the Belasco Theatre, New York*
+
+## Summary
+
+The Bachelor Father  is a 1931 American pre-Code MGM comedy drama film directed by Robert Z. Leonard and starring Marion Davies and featuring Ralph Forbes, C. Aubrey Smith, Ray Milland and Guinn "Big Boy" Williams. It was based on a same-titled play by Edward Childs Carpenter, with Smith re-creating his role from the Broadway production. The plot centers around a stuffy British nobleman whose three grown (and illegitimate) children suddenly arrive at his estate and decide to move in with him.
 
 ## Run
 
@@ -34,8 +204,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 263 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -55,7 +231,15 @@ sources:
 | Roberts | Thomas Reynolds |
 | Sir Basil Winterton, V.C., K.C.B., K.C.G.M., K.W. | C Aubrey Smith |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -63,25 +247,61 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | David Belasco |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Edward Childs Carpenter |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Sir Basil Algernon Winterton is an elderly, never-married baronet who decides to bring together his three illegitimate children, scattered around the world, on a whim. He assigns his young friend John Ashley the task. Antoinette "Tony" Flagg is an American showgirl whose mother died when she was young. She was raised by Mrs. Berney, along with Mrs. Berney's son, Richard. Mrs. Berney, seeing this as a wonderful opportunity for Tony, keeps a secret from her.
+Tony goes to England. There, she meets her half-siblings, Geoffrey Trent and Maria Credaro, and together they see their father for the first time. They at first mistake him for a fish monger (as he is returning from fishing) and are engaging in youthful hijinks, making a bad first impression. While initially he bristles at their behaviour, with Tony especially trying his patience, he soon comes to love them all. Also, Tony and John fall in love.
+One day, Richard comes to England to attempt a dangerous flight over the Atlantic Ocean. He visits and tells Tony the secret: she is not Sir Basil's daughter. That was her half-sister, 20 years deceased. While she tries to tell Sir Basil, she discovers that both Maria and Geoffrey are leaving; Maria has been offered a wonderful singing job. That and his love for her (and hers in return) prevent her from doing so. It eventually comes out when Sir Basil's lawyer, Mr. Creswell, discovers the truth and informs his employer. She tries to explain her behavior, but neither Sir Basil nor John are in a forgiving mood.
+Heartbroken, Tony persuades Richard to let her come along on his risky trans-Atlantic flight back to New York. Meanwhile, John has had second thoughts and still wants to marry Tony. Sir Basil, hearing about Tony's recklessness, realizes how much he cares for her and dispatches John to try to stop her. He is too late, but the overloaded airplane crashes into trees just off the end of the runway. Richard and Tony escape serious injury, and John brings Tony back for a reconciliation. When John insists on marrying Tony right away, Sir Basil objects strongly. Tony solves the problem by saying she will be Sir Basil's daughter during the day and John's wife at night.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Bachelor Father](https://en.wikipedia.org/wiki/The_Bachelor_Father) (CC BY-SA).

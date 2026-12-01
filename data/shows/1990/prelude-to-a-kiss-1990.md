@@ -1,30 +1,553 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11373"
 title: "Prelude to a Kiss"
 slug: "prelude-to-a-kiss-1990"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1990-05-01"
-closing_date: "1991-05-19"
-preview_date: null
-performances: 440
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hayes Theatre"
-  city: "New York"
-  id: "5236"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1990-05-01"
+  closing: "1991-05-19"
+counts:
+  previews: null
+  performances: 440
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hayes Theatre"
+      city: "New York"
+      start: "1990-05-01"
+      end: "1991-05-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Old Man"
+      performer: "Barnard Hughes"
+      person_id: "8451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Brian Cousins"
+      person_id: "12823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minister"
+      performer: "Craig Bockhorn"
+      person_id: "19954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Dorothy"
+      performer: "Cynthia Darlow"
+      person_id: "20195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Boyle"
+      performer: "Debra Monk"
+      person_id: "22741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Taylor"
+      performer: "John Dossett"
+      person_id: "57296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Dorothy"
+      performer: "Joyce Reehling"
+      person_id: "60552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kimberly Dudwitt"
+      person_id: "63845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jamaican Waiter"
+      performer: "L Peter Callender"
+      person_id: "64375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Boyle"
+      performer: "Larry Bryggman"
+      person_id: "64657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rita"
+      performer: "Mary Louise Parker"
+      person_id: "76018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Warren Powell"
+      person_id: "79278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom"
+      performer: "Monté Russell"
+      person_id: "81762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minister"
+      performer: "Ron Parady"
+      person_id: "95669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Dorothy"
+      performer: "Susan Gabriel"
+      person_id: "102090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "Timothy Hutton"
+      person_id: "105068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minister"
+      performer: "Wyman Pendleton"
+      person_id: "112153"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Norman René"
+      person_id: "85478"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Bobby H Grayson"
+      person_id: "12285"
+    - department: "design"
+      role: "lighting designer"
+      name: "Debra J Kletter"
+      person_id: "22733"
+    - department: "design"
+      role: "logo designer"
+      name: "Doug Johnson"
+      person_id: "25588"
+    - department: "design"
+      role: "scenic designer"
+      name: "Loy Arcenas"
+      person_id: "69701"
+    - department: "design"
+      role: "sound designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Susan A White"
+      person_id: "102020"
+    - department: "design"
+      role: "costume designer"
+      name: "Walker Hicklin"
+      person_id: "108796"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Dodger Theatricals"
+      person_id: "23694"
+    - role: "associate producer"
+      name: "Lawrence J Wilker"
+      person_id: "65324"
+    - role: "original producer"
+      name: "South Coast Repertory"
+      person_id: "100649"
+  crew:
+    - role: "stage manager"
+      name: "M A Howard"
+      person_id: "70549"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1990-04-29"
+  last_week: "1991-05-19"
+  weeks: 56
+  total_gross: 5819573
+  total_attendance: 189647
+  total_performances: 440
+  average_ticket: 30.69
+  average_capacity_pct: 76.9
+  best_week: "1990-05-20"
+  best_week_gross: 144937
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1990-04-29"
+      gross: 86500
+      attendance: 3000
+      capacity_pct: 75.15
+      performances: 0
+    - week: "1990-05-06"
+      gross: 111033
+      attendance: 3304
+      capacity_pct: 82.77
+      performances: 8
+    - week: "1990-05-13"
+      gross: 132639
+      attendance: 3478
+      capacity_pct: 87.12
+      performances: 8
+    - week: "1990-05-20"
+      gross: 144937
+      attendance: 3776
+      capacity_pct: 94.59
+      performances: 8
+    - week: "1990-05-27"
+      gross: 137700
+      attendance: 3768
+      capacity_pct: 94.39
+      performances: 8
+    - week: "1990-06-03"
+      gross: 111199
+      attendance: 2852
+      capacity_pct: 71.44
+      performances: 8
+    - week: "1990-06-10"
+      gross: 131790
+      attendance: 3742
+      capacity_pct: 93.74
+      performances: 8
+    - week: "1990-06-17"
+      gross: 129363
+      attendance: 3912
+      capacity_pct: 98.0
+      performances: 8
+    - week: "1990-06-24"
+      gross: 124988
+      attendance: 3445
+      capacity_pct: 86.3
+      performances: 8
+    - week: "1990-07-01"
+      gross: 107086
+      attendance: 3121
+      capacity_pct: 78.18
+      performances: 8
+    - week: "1990-07-08"
+      gross: 105789
+      attendance: 3457
+      capacity_pct: 86.6
+      performances: 8
+    - week: "1990-07-15"
+      gross: 132574
+      attendance: 4398
+      capacity_pct: 97.3
+      performances: 8
+    - week: "1990-07-22"
+      gross: 128541
+      attendance: 4312
+      capacity_pct: 95.4
+      performances: 8
+    - week: "1990-07-29"
+      gross: 135140
+      attendance: 4408
+      capacity_pct: 97.52
+      performances: 8
+    - week: "1990-08-05"
+      gross: 124108
+      attendance: 4358
+      capacity_pct: 96.42
+      performances: 8
+    - week: "1990-08-12"
+      gross: 134721
+      attendance: 4439
+      capacity_pct: 98.21
+      performances: 8
+    - week: "1990-08-19"
+      gross: 131325
+      attendance: 4383
+      capacity_pct: 96.97
+      performances: 8
+    - week: "1990-08-26"
+      gross: 129900
+      attendance: 4336
+      capacity_pct: 95.93
+      performances: 8
+    - week: "1990-09-02"
+      gross: 130040
+      attendance: 4240
+      capacity_pct: 93.81
+      performances: 8
+    - week: "1990-09-09"
+      gross: 108015
+      attendance: 3572
+      capacity_pct: 79.03
+      performances: 8
+    - week: "1990-09-16"
+      gross: 121803
+      attendance: 4251
+      capacity_pct: 94.05
+      performances: 8
+    - week: "1990-09-23"
+      gross: 118422
+      attendance: 4191
+      capacity_pct: 92.72
+      performances: 8
+    - week: "1990-09-30"
+      gross: 122095
+      attendance: 4347
+      capacity_pct: 96.17
+      performances: 8
+    - week: "1990-10-07"
+      gross: 127140
+      attendance: 4436
+      capacity_pct: 98.14
+      performances: 8
+    - week: "1990-10-14"
+      gross: 122984
+      attendance: 3806
+      capacity_pct: 84.2
+      performances: 8
+    - week: "1990-10-21"
+      gross: 128174
+      attendance: 3915
+      capacity_pct: 86.62
+      performances: 8
+    - week: "1990-10-28"
+      gross: 113987
+      attendance: 3650
+      capacity_pct: 80.75
+      performances: 8
+    - week: "1990-11-04"
+      gross: 88088
+      attendance: 2870
+      capacity_pct: 63.5
+      performances: 8
+    - week: "1990-11-11"
+      gross: 99647
+      attendance: 3104
+      capacity_pct: 68.67
+      performances: 8
+    - week: "1990-11-18"
+      gross: 80969
+      attendance: 2600
+      capacity_pct: 57.52
+      performances: 8
+    - week: "1990-11-25"
+      gross: 98250
+      attendance: 3300
+      capacity_pct: 73.01
+      performances: 8
+    - week: "1990-12-02"
+      gross: 81391
+      attendance: 2621
+      capacity_pct: 57.99
+      performances: 8
+    - week: "1990-12-09"
+      gross: 102693
+      attendance: 3073
+      capacity_pct: 67.99
+      performances: 8
+    - week: "1990-12-16"
+      gross: 74668
+      attendance: 2491
+      capacity_pct: 55.11
+      performances: 8
+    - week: "1990-12-23"
+      gross: 60641
+      attendance: 2072
+      capacity_pct: 45.84
+      performances: 8
+    - week: "1990-12-30"
+      gross: 127276
+      attendance: 4075
+      capacity_pct: 90.15
+      performances: 8
+    - week: "1991-01-06"
+      gross: 103296
+      attendance: 3431
+      capacity_pct: 75.91
+      performances: 8
+    - week: "1991-01-13"
+      gross: 78501
+      attendance: 2800
+      capacity_pct: 61.95
+      performances: 8
+    - week: "1991-01-20"
+      gross: 80765
+      attendance: 2861
+      capacity_pct: 63.3
+      performances: 8
+    - week: "1991-01-27"
+      gross: 78355
+      attendance: 2856
+      capacity_pct: 63.19
+      performances: 8
+    - week: "1991-02-03"
+      gross: 76507
+      attendance: 2803
+      capacity_pct: 62.01
+      performances: 8
+    - week: "1991-02-10"
+      gross: 80491
+      attendance: 2823
+      capacity_pct: 62.46
+      performances: 8
+    - week: "1991-02-17"
+      gross: 98222
+      attendance: 3125
+      capacity_pct: 69.14
+      performances: 8
+    - week: "1991-02-24"
+      gross: 77879
+      attendance: 2986
+      capacity_pct: 66.06
+      performances: 8
+    - week: "1991-03-03"
+      gross: 61929
+      attendance: 2341
+      capacity_pct: 51.79
+      performances: 8
+    - week: "1991-03-10"
+      gross: 69294
+      attendance: 2455
+      capacity_pct: 54.31
+      performances: 8
+    - week: "1991-03-17"
+      gross: 60097
+      attendance: 2283
+      capacity_pct: 50.51
+      performances: 8
+    - week: "1991-03-24"
+      gross: 79855
+      attendance: 2889
+      capacity_pct: 63.92
+      performances: 8
+    - week: "1991-03-31"
+      gross: 87857
+      attendance: 3239
+      capacity_pct: 71.66
+      performances: 8
+    - week: "1991-04-07"
+      gross: 97895
+      attendance: 3468
+      capacity_pct: 76.73
+      performances: 8
+    - week: "1991-04-14"
+      gross: 95138
+      attendance: 3142
+      capacity_pct: 69.51
+      performances: 8
+    - week: "1991-04-21"
+      gross: 101822
+      attendance: 3505
+      capacity_pct: 77.54
+      performances: 8
+    - week: "1991-04-28"
+      gross: 95340
+      attendance: 3149
+      capacity_pct: 69.67
+      performances: 8
+    - week: "1991-05-05"
+      gross: 75669
+      attendance: 2518
+      capacity_pct: 55.71
+      performances: 8
+    - week: "1991-05-12"
+      gross: 71421
+      attendance: 2382
+      capacity_pct: 52.7
+      performances: 8
+    - week: "1991-05-19"
+      gross: 103624
+      attendance: 3488
+      capacity_pct: 77.17
+      performances: 8
+wikipedia:
+  title: "Prelude to a Kiss (play)"
+  url: "https://en.wikipedia.org/wiki/Prelude_to_a_Kiss_%28play%29"
+  pageid: 1942296
+  match_score: 10
+  summary: "Prelude to a Kiss is a 1988 play by Craig Lucas. The play, with a runtime of roughly 70 minutes, tells the story of Peter and Rita, a couple that falls in love despite the woman's pessimistic fear of the world. Shortly after their wedding, a supernatural event tests the strength of their love and commitment to each other. When it premiered, it was considered by many critics to be an allegory for couples affected by the AIDS crisis.\nA preview version of the play premiered on January 15, 1988, at South Coast Repertory in Costa Mesa, California, directed by Norman René. Following this, the play was revised and made its official debut on March 14, 1990, in New York City. The revised, official version was directed by Réné, with Alec Baldwin and Mary-Louise Parker as Peter and Rita. The title is taken from the 1938 torch song of the same title by Duke Ellington.\nThe play was later adapted into a 1992 film of the same title. Lucas adapted the play into a screenplay himself, and the play's original director Norman René. Alec Baldwin returned to play the role of Peter for the film, while Rita was played by Meg Ryan."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Prelude to a Kiss
 
 *Original play · opened 01 May 1990 at the Hayes Theatre, New York*
+
+## Summary
+
+Prelude to a Kiss is a 1988 play by Craig Lucas. The play, with a runtime of roughly 70 minutes, tells the story of Peter and Rita, a couple that falls in love despite the woman's pessimistic fear of the world. Shortly after their wedding, a supernatural event tests the strength of their love and commitment to each other. When it premiered, it was considered by many critics to be an allegory for couples affected by the AIDS crisis.
+A preview version of the play premiered on January 15, 1988, at South Coast Repertory in Costa Mesa, California, directed by Norman René. Following this, the play was revised and made its official debut on March 14, 1990, in New York City. The revised, official version was directed by Réné, with Alec Baldwin and Mary-Louise Parker as Peter and Rita. The title is taken from the 1938 torch song of the same title by Duke Ellington.
+The play was later adapted into a 1992 film of the same title. Lucas adapted the play into a screenplay himself, and the play's original director Norman René. Alec Baldwin returned to play the role of Peter for the film, while Rita was played by Meg Ryan.
 
 ## Run
 
@@ -34,18 +557,30 @@ sources:
 | Previewed from | — |
 | Closed | 1991-05-19 |
 | Performances | 440 |
-| Theatre | Hayes Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hayes Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Aunt Dorothy | Cynthia Darlow, Joyce Reehling, Susan Gabriel |
+| Aunt Dorothy | Susan Gabriel |
+| Aunt Dorothy | Cynthia Darlow |
+| Aunt Dorothy | Joyce Reehling |
 | Dr. Boyle | Larry Bryggman |
-| Ensemble | Brian Cousins, Kimberly Dudwitt, Michael Warren Powell |
+| Ensemble | Brian Cousins |
+| Ensemble | Kimberly Dudwitt |
+| Ensemble | Michael Warren Powell |
 | Jamaican Waiter | L Peter Callender |
-| Minister | Craig Bockhorn, Ron Parady, Wyman Pendleton |
+| Minister | Wyman Pendleton |
+| Minister | Craig Bockhorn |
+| Minister | Ron Parady |
 | Mrs. Boyle | Debra Monk |
 | Old Man | Barnard Hughes |
 | Peter | Timothy Hutton |
@@ -53,7 +588,15 @@ sources:
 | Taylor | John Dossett |
 | Tom | Monté Russell |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -94,6 +637,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | M A Howard |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -104,17 +651,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Bob Marshak |
 | theatre owner / operator | Donald Tick |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 56 |
+| First report | 1990-04-29 |
+| Last report | 1991-05-19 |
+| Total gross | $5,819,573 |
+| Paid attendance | 189,647 |
+| Reported performances | 440 |
+| Average ticket | $30.69 |
+| Average capacity | 76.9% |
+| Best week | 1990-05-20 · $144,937 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Prelude to a Kiss (play)](https://en.wikipedia.org/wiki/Prelude_to_a_Kiss_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

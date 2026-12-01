@@ -1,25 +1,230 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320137"
 title: "The International Review"
 slug: "the-international-review-1930"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1930-02-25"
-closing_date: "1930-05-17"
-preview_date: null
-performances: 95
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Majestic Theatre"
-  city: "New York"
-  id: "5052"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1930-02-25"
+  closing: "1930-05-17"
+counts:
+  previews: null
+  performances: 95
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Majestic Theatre (Broadway)"
+      city: "New York"
+      start: "1930-02-25"
+      end: "1930-05-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Anton Dolin"
+      person_id: "6319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Babe La Valle"
+      person_id: "8026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bernice  Emily"
+      person_id: "9723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Esther Muir"
+      person_id: "31872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eulalie Young"
+      person_id: "32528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Florence Moore"
+      person_id: "34179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gertrude Lawrence"
+      person_id: "40282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Harry Richman"
+      person_id: "44340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jack Pearl"
+      person_id: "50554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jans  Whalen"
+      person_id: "53041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Livia Marracci"
+      person_id: "68122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "McCann Sisters"
+      person_id: "77904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Moss  Fontana"
+      person_id: "81982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Richard Ryan"
+      person_id: "93106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Conche"
+      person_id: "93903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Hobbs"
+      person_id: "94251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rosemary Deering"
+      person_id: "96274"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Jimmy McHugh"
+      person_id: "55682"
+    - department: "direction"
+      role: "director"
+      name: "EC Lilley"
+      person_id: "26267"
+    - department: "direction"
+      role: "choreographer"
+      name: "Harry Crosley"
+      person_id: "43872"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The International Review
@@ -34,16 +239,43 @@ sources:
 | Previewed from | — |
 | Closed | 1930-05-17 |
 | Performances | 95 |
-| Theatre | Majestic Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Majestic Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Anton Dolin, Babe La Valle, Bernice  Emily, Esther Muir, Eulalie Young, Florence Moore, Gertrude Lawrence, Harry Richman, Jack Pearl, Jans  Whalen, Livia Marracci, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, McCann Sisters, Moss  Fontana, Richard Ryan, Robert Conche, Robert Hobbs, Rosemary Deering |
+| Performer | Esther Muir |
+| Performer | Eulalie Young |
+| Performer | Florence Moore |
+| Performer | Gertrude Lawrence |
+| Performer | Harry Richman |
+| Performer | Jack Pearl |
+| Performer | Jans  Whalen |
+| Performer | Anton Dolin |
+| Performer | Livia Marracci |
+| Performer | McCann Sisters |
+| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | Babe La Valle |
+| Performer | Moss  Fontana |
+| Performer | Richard Ryan |
+| Performer | Robert Conche |
+| Performer | Robert Hobbs |
+| Performer | Rosemary Deering |
+| Performer | Bernice  Emily |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -58,24 +290,57 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | choreographer | Harry Crosley |
 | director | EC Lilley |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Lew Leslie |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

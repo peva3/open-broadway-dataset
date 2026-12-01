@@ -1,30 +1,339 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321255"
 title: "Mister Johnson"
 slug: "mister-johnson-1956"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1956-03-29"
-closing_date: "1956-05-05"
-preview_date: null
-performances: 44
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1956-03-29"
+  closing: "1956-05-05"
+counts:
+  previews: null
+  performances: 44
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1956-03-29"
+      end: "1956-05-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Guard"
+      performer: "Alphonse Cimber"
+      person_id: "4031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ajali"
+      performer: "Brock Peters"
+      person_id: "13046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adamu"
+      performer: "Charles McRae"
+      person_id: "16735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Clayton Corbin"
+      person_id: "18928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Curtis James"
+      person_id: "20136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Berahzer"
+      person_id: "21540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mister Johnson"
+      performer: "Earle Hyman"
+      person_id: "26475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Esther Liburd"
+      person_id: "31860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Celia"
+      performer: "Gaby Rodgers"
+      person_id: "37485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "Geffrey Biddeau"
+      person_id: "37873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harold Nurse"
+      person_id: "43389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aliu"
+      performer: "James E Wall"
+      person_id: "51458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waziri"
+      performer: "Jay Riley"
+      person_id: "53344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benjamin"
+      performer: "John Akar"
+      person_id: "56751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bamu"
+      performer: "Josephine Premice"
+      person_id: "60247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Brother"
+      performer: "La Verne French"
+      person_id: "64457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bulteel"
+      performer: "Lawrence Fletcher"
+      person_id: "65292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Louise Gilkes"
+      person_id: "69458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Margie James"
+      person_id: "72827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Waithe"
+      person_id: "76320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brimah"
+      performer: "Milton Williams"
+      person_id: "80159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pearl Reynolds"
+      person_id: "88403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief"
+      performer: "Percival Borde"
+      person_id: "88818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Salch"
+      performer: "Philip Hepburn"
+      person_id: "89743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Audu"
+      performer: "Rai Saunders"
+      person_id: "90967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matumbi"
+      performer: "Rosetta LeNoire"
+      person_id: "96322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother"
+      performer: "Ruth Attaway"
+      person_id: "97046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "Samuel Phills"
+      person_id: "98400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gollup"
+      performer: "Thayer David"
+      person_id: "103655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rudbeck"
+      performer: "William Sylvester"
+      person_id: "111566"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant director"
+      name: "Pearl Primus"
+      person_id: "88397"
+    - department: "direction"
+      role: "director"
+      name: "Robert Lewis"
+      person_id: "94418"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "assistant to the costume designer"
+      name: "Betty Coe Armstrong"
+      person_id: "10540"
+    - department: "design"
+      role: "assistant to the scenic designer"
+      name: "Ralph Holmes"
+      person_id: "91084"
+  producers: []
+  crew:
+    - role: "assistant stage manager"
+      name: "James E Wall"
+      person_id: "51458"
+    - role: "production stage manager"
+      name: "John Effrat"
+      person_id: "57372"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Mister Johnson (novel)"
+  url: "https://en.wikipedia.org/wiki/Mister_Johnson_%28novel%29"
+  pageid: 19995005
+  match_score: 5
+  summary: "Mister Johnson (1939) is a novel by Joyce Cary. It is the story of a young Nigerian who falls foul of the British colonial authorities. Although the novel has a comic tone, the story itself is tragic. Joyce Cary has been quoted as saying that Mister Johnson was his favourite book that he had written. Mister Johnson is often read in schools and has had a wide audience. It has been adapted as a play by Norman Rosten and a 1990 film by Bruce Beresford. Nigerian author Chinua Achebe has said that Mister Johnson struck him as superficial and helped form his determination to write his own novels about Nigeria. Other critics have found Cary's portrayal of his main character patronising and Johnson himself childish."
+  plot: "Johnson, a young African, is assigned as clerk at a British district office in Fada, Nigeria. He is from a different district and is regarded as a foreigner by those native to the area. Johnson works his way into local society, marrying there only one wife (he is monogamous), but never really fitting in. At the same time, he has difficulties in adjusting to the regulations and mechanism of the district office and his official duties. The district officer, Rudbeck, meanwhile, is dissatisfied with his work in the service and his life in Africa.\nRudbeck conceives the notion that a road linking Fada to the main highway and larger population centers will be of great benefit to the region. Johnson, as Rudbeck's clerk, also becomes enthused about this project. Johnson stands out as one of Cary's most exuberant characters, possessing a contagious enthusiasm that elevates the spirits of everyone around him. People are drawn to Johnson and follow him without realising that they are being led. Indeed, Johnson has no clear idea of where he is going.\nHis delight is in seeing those around him happy. His mood infects Rudbeck and, when Johnson suggests how the books may be fiddled to support Rudbeck's road project, the colonial officer is seduced. But Rudbeck's swindle is uncovered, and he returns to England to be with his wife. Johnson now goes to work for Gollup, a retired army sergeant who lives with his Nigerian mistress and runs the local store. Gollup is an abusive drunkard given to racist epithets, but he admires Johnson's good-humored courage in facing up to his words and blows.\nJohnson, in turn, enjoys the compliment to his courage and, when Gollup next attacks him, retaliates. Gollup does not take this kind of violence seriously and thinks no less of Johnson, but he cannot have an employee who has struck him in public. Johnson is let go and leaves Fada. Meanwhile, a shortage of political officers means that Rudbeck must return. He immediately recommences his road-building. Rudbeck and his superior work out the extent to which he can finagle road-building funds from the accounts, but the older man warns Rudbeck that another scandal will destroy his career.\nThe road-building brings Johnson back to Fada. Rudbeck hires him again and Johnson's infectious enthusiasm makes the road-building successful. But Rudbeck discovers that Johnson has been engaged in petty graft and dismisses him. Johnson turns to theft from the store to support his lifestyle and, when Gollup discovers him, stabs and kills the storekeeper. Now Rudbeck must try Johnson for murder. The trial brings Rudbeck to breaking point. Johnson's irrepressible optimism renders him incapable of offering a defence, and Rudbeck has no alternative but to find him guilty and sentence him to be hanged. In his report to the governor-general Rudbeck recommends a reprieve, but this is rejected. Johnson begs Rudbeck to keep him from the gallows by shooting him. Rudbeck follows his heart rather than the rules and eventually does so, despite the ramifications for his own career."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Mister Johnson
 
 *Original play · opened 29 March 1956 at the Martin Beck Theatre, New York*
+
+## Summary
+
+Mister Johnson (1939) is a novel by Joyce Cary. It is the story of a young Nigerian who falls foul of the British colonial authorities. Although the novel has a comic tone, the story itself is tragic. Joyce Cary has been quoted as saying that Mister Johnson was his favourite book that he had written. Mister Johnson is often read in schools and has had a wide audience. It has been adapted as a play by Norman Rosten and a 1990 film by Bruce Beresford. Nigerian author Chinua Achebe has said that Mister Johnson struck him as superficial and helped form his determination to write his own novels about Nigeria. Other critics have found Cary's portrayal of his main character patronising and Johnson himself childish.
 
 ## Run
 
@@ -34,8 +343,14 @@ sources:
 | Previewed from | — |
 | Closed | 1956-05-05 |
 | Performances | 44 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,10 +366,18 @@ sources:
 | Bulteel | Lawrence Fletcher |
 | Celia | Gaby Rodgers |
 | Chief | Percival Borde |
-| Ensemble | Curtis James, David Berahzer, Esther Liburd, Harold Nurse, Louise Gilkes, Mary Waithe, Pearl Reynolds |
+| Ensemble | Curtis James |
+| Ensemble | David Berahzer |
+| Ensemble | Esther Liburd |
+| Ensemble | Harold Nurse |
+| Ensemble | Louise Gilkes |
+| Ensemble | Mary Waithe |
+| Ensemble | Pearl Reynolds |
 | Girl | Margie James |
 | Gollup | Thayer David |
-| Guard | Alphonse Cimber, Geffrey Biddeau, Samuel Phills |
+| Guard | Geffrey Biddeau |
+| Guard | Alphonse Cimber |
+| Guard | Samuel Phills |
 | Matumbi | Rosetta LeNoire |
 | Mister Johnson | Earle Hyman |
 | Mother | Ruth Attaway |
@@ -64,7 +387,15 @@ sources:
 | Second Brother | La Verne French |
 | Waziri | Jay Riley |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -81,6 +412,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to the scenic designer | Ralph Holmes |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
 ## Stage Crew
 
 | Role | Person |
@@ -88,23 +423,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | James E Wall |
 | production stage manager | John Effrat |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Norman Rosten |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Johnson, a young African, is assigned as clerk at a British district office in Fada, Nigeria. He is from a different district and is regarded as a foreigner by those native to the area. Johnson works his way into local society, marrying there only one wife (he is monogamous), but never really fitting in. At the same time, he has difficulties in adjusting to the regulations and mechanism of the district office and his official duties. The district officer, Rudbeck, meanwhile, is dissatisfied with his work in the service and his life in Africa.
+Rudbeck conceives the notion that a road linking Fada to the main highway and larger population centers will be of great benefit to the region. Johnson, as Rudbeck's clerk, also becomes enthused about this project. Johnson stands out as one of Cary's most exuberant characters, possessing a contagious enthusiasm that elevates the spirits of everyone around him. People are drawn to Johnson and follow him without realising that they are being led. Indeed, Johnson has no clear idea of where he is going.
+His delight is in seeing those around him happy. His mood infects Rudbeck and, when Johnson suggests how the books may be fiddled to support Rudbeck's road project, the colonial officer is seduced. But Rudbeck's swindle is uncovered, and he returns to England to be with his wife. Johnson now goes to work for Gollup, a retired army sergeant who lives with his Nigerian mistress and runs the local store. Gollup is an abusive drunkard given to racist epithets, but he admires Johnson's good-humored courage in facing up to his words and blows.
+Johnson, in turn, enjoys the compliment to his courage and, when Gollup next attacks him, retaliates. Gollup does not take this kind of violence seriously and thinks no less of Johnson, but he cannot have an employee who has struck him in public. Johnson is let go and leaves Fada. Meanwhile, a shortage of political officers means that Rudbeck must return. He immediately recommences his road-building. Rudbeck and his superior work out the extent to which he can finagle road-building funds from the accounts, but the older man warns Rudbeck that another scandal will destroy his career.
+The road-building brings Johnson back to Fada. Rudbeck hires him again and Johnson's infectious enthusiasm makes the road-building successful. But Rudbeck discovers that Johnson has been engaged in petty graft and dismisses him. Johnson turns to theft from the store to support his lifestyle and, when Gollup discovers him, stabs and kills the storekeeper. Now Rudbeck must try Johnson for murder. The trial brings Rudbeck to breaking point. Johnson's irrepressible optimism renders him incapable of offering a defence, and Rudbeck has no alternative but to find him guilty and sentence him to be hanged. In his report to the governor-general Rudbeck recommends a reprieve, but this is rejected. Johnson begs Rudbeck to keep him from the gallows by shooting him. Rudbeck follows his heart rather than the rules and eventually does so, despite the ramifications for his own career.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Mister Johnson (novel)](https://en.wikipedia.org/wiki/Mister_Johnson_%28novel%29) (CC BY-SA).

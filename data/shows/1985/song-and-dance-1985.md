@@ -1,30 +1,595 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7243"
 title: "Song and Dance"
 slug: "song-and-dance-1985"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1985-09-18"
-closing_date: "1986-11-08"
-preview_date: null
-performances: 474
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1985-09-18"
+  closing: "1986-11-08"
+counts:
+  previews: null
+  performances: 474
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1985-09-18"
+      end: "1986-11-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Emma"
+      performer: "Bernadette Peters"
+      person_id: "9560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A man from the streets"
+      performer: "Bruce Anthony Davis"
+      person_id: "13117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Bruce Falco"
+      person_id: "13166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman"
+      performer: "Charlotte d'Amboise"
+      person_id: "17405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Christopher d'Amboise"
+      person_id: "18182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Single"
+      performer: "Cynthia Onrubia"
+      person_id: "20226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Single"
+      performer: "Denise Faye"
+      person_id: "22962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tourist"
+      performer: "Horiuchi"
+      person_id: "37884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A man from the streets"
+      performer: "Gregg Burge"
+      person_id: "41931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Escort for the Woman in Gold"
+      performer: "Gregory Mitchell"
+      person_id: "41993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Escort for the Woman in Gold"
+      performer: "Kenneth Ard"
+      person_id: "63281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman"
+      performer: "Mary Ann Lamb"
+      person_id: "75541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman"
+      performer: "Mary Ellen Stuart"
+      person_id: "75744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emma"
+      performer: "Maureen Moore"
+      person_id: "77080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man"
+      performer: "Ramon Galindo"
+      person_id: "91245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man"
+      performer: "Scott Wise"
+      person_id: "99089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman in Gold"
+      performer: "Valerie Wright"
+      person_id: "106637"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "orchestrator"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "lyricist"
+      name: "Don Black"
+      person_id: "23912"
+    - department: "music"
+      role: "musical director"
+      name: "John Mauceri"
+      person_id: "58079"
+    - department: "direction"
+      role: "choreographer"
+      name: "Peter Martins"
+      person_id: "89321"
+    - department: "design"
+      role: "poster designer"
+      name: "Limited Dewynters"
+      person_id: "23220"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "sound designer"
+      name: "Martin Levan"
+      person_id: "75302"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "costume designer"
+      name: "Willa Kim"
+      person_id: "110069"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "executive producer"
+      name: "Peter Neufeld"
+      person_id: "89354"
+    - role: "producer (by arrangement with)"
+      name: "Ltd. Really Useful Company"
+      person_id: "91840"
+    - role: "producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+  crew:
+    - role: "assistant stage manager"
+      name: "Mitchell Lemsky"
+      person_id: "81201"
+    - role: "stage manager"
+      name: "Richard Jay Alexander"
+      person_id: "92855"
+    - role: "production stage manager"
+      name: "Sam Stickler"
+      person_id: "98209"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1985-09-08"
+  last_week: "1986-11-09"
+  weeks: 62
+  total_gross: 13004714
+  total_attendance: 395212
+  total_performances: 474
+  average_ticket: 32.91
+  average_capacity_pct: 77.1
+  best_week: "1985-12-01"
+  best_week_gross: 300940
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1985-09-08"
+      gross: 118201
+      attendance: 3684
+      capacity_pct: 68.92
+      performances: 0
+    - week: "1985-09-15"
+      gross: 195023
+      attendance: 5746
+      capacity_pct: 76.79
+      performances: 0
+    - week: "1985-09-22"
+      gross: 209244
+      attendance: 5643
+      capacity_pct: 75.41
+      performances: 2
+    - week: "1985-09-29"
+      gross: 259453
+      attendance: 7913
+      capacity_pct: 92.53
+      performances: 8
+    - week: "1985-10-06"
+      gross: 291915
+      attendance: 8302
+      capacity_pct: 97.08
+      performances: 8
+    - week: "1985-10-13"
+      gross: 262428
+      attendance: 7491
+      capacity_pct: 87.59
+      performances: 8
+    - week: "1985-10-20"
+      gross: 261407
+      attendance: 7290
+      capacity_pct: 85.24
+      performances: 8
+    - week: "1985-10-27"
+      gross: 215841
+      attendance: 5917
+      capacity_pct: 69.19
+      performances: 8
+    - week: "1985-11-03"
+      gross: 278580
+      attendance: 7849
+      capacity_pct: 91.78
+      performances: 8
+    - week: "1985-11-10"
+      gross: 292133
+      attendance: 8133
+      capacity_pct: 97.85
+      performances: 8
+    - week: "1985-11-17"
+      gross: 279998
+      attendance: 7886
+      capacity_pct: 94.87
+      performances: 8
+    - week: "1985-11-24"
+      gross: 277304
+      attendance: 7744
+      capacity_pct: 93.17
+      performances: 8
+    - week: "1985-12-01"
+      gross: 300940
+      attendance: 8051
+      capacity_pct: 96.86
+      performances: 8
+    - week: "1985-12-08"
+      gross: 290119
+      attendance: 8062
+      capacity_pct: 96.99
+      performances: 8
+    - week: "1985-12-15"
+      gross: 270024
+      attendance: 7403
+      capacity_pct: 89.06
+      performances: 8
+    - week: "1985-12-22"
+      gross: 204813
+      attendance: 5673
+      capacity_pct: 68.25
+      performances: 8
+    - week: "1985-12-29"
+      gross: 292181
+      attendance: 7772
+      capacity_pct: 93.5
+      performances: 8
+    - week: "1986-01-05"
+      gross: 269677
+      attendance: 7657
+      capacity_pct: 92.12
+      performances: 8
+    - week: "1986-01-12"
+      gross: 213778
+      attendance: 6414
+      capacity_pct: 77.17
+      performances: 8
+    - week: "1986-01-19"
+      gross: 210177
+      attendance: 6171
+      capacity_pct: 74.24
+      performances: 8
+    - week: "1986-01-26"
+      gross: 181791
+      attendance: 5203
+      capacity_pct: 62.6
+      performances: 8
+    - week: "1986-02-02"
+      gross: 150636
+      attendance: 4296
+      capacity_pct: 51.68
+      performances: 8
+    - week: "1986-02-09"
+      gross: 155832
+      attendance: 4427
+      capacity_pct: 53.26
+      performances: 8
+    - week: "1986-02-16"
+      gross: 191024
+      attendance: 5317
+      capacity_pct: 63.97
+      performances: 8
+    - week: "1986-02-23"
+      gross: 196964
+      attendance: 5959
+      capacity_pct: 71.69
+      performances: 8
+    - week: "1986-03-02"
+      gross: 159636
+      attendance: 4824
+      capacity_pct: 58.04
+      performances: 8
+    - week: "1986-03-09"
+      gross: 175129
+      attendance: 5310
+      capacity_pct: 62.09
+      performances: 8
+    - week: "1986-03-16"
+      gross: 179390
+      attendance: 5513
+      capacity_pct: 66.33
+      performances: 8
+    - week: "1986-03-23"
+      gross: 197972
+      attendance: 6290
+      capacity_pct: 75.67
+      performances: 8
+    - week: "1986-03-30"
+      gross: 223362
+      attendance: 6980
+      capacity_pct: 83.97
+      performances: 8
+    - week: "1986-04-06"
+      gross: 211955
+      attendance: 6710
+      capacity_pct: 80.73
+      performances: 8
+    - week: "1986-04-13"
+      gross: 173295
+      attendance: 5350
+      capacity_pct: 64.36
+      performances: 8
+    - week: "1986-04-20"
+      gross: 185838
+      attendance: 5651
+      capacity_pct: 67.99
+      performances: 8
+    - week: "1986-04-27"
+      gross: 194146
+      attendance: 6054
+      capacity_pct: 72.83
+      performances: 8
+    - week: "1986-05-04"
+      gross: 171790
+      attendance: 5442
+      capacity_pct: 65.47
+      performances: 8
+    - week: "1986-05-11"
+      gross: 183564
+      attendance: 5901
+      capacity_pct: 70.99
+      performances: 8
+    - week: "1986-05-18"
+      gross: 201951
+      attendance: 6309
+      capacity_pct: 75.9
+      performances: 8
+    - week: "1986-05-25"
+      gross: 217978
+      attendance: 6729
+      capacity_pct: 80.96
+      performances: 8
+    - week: "1986-06-01"
+      gross: 158054
+      attendance: 5288
+      capacity_pct: 63.62
+      performances: 8
+    - week: "1986-06-08"
+      gross: 204756
+      attendance: 6740
+      capacity_pct: 81.09
+      performances: 8
+    - week: "1986-06-15"
+      gross: 220973
+      attendance: 7288
+      capacity_pct: 87.68
+      performances: 8
+    - week: "1986-06-22"
+      gross: 211942
+      attendance: 7004
+      capacity_pct: 84.26
+      performances: 8
+    - week: "1986-06-29"
+      gross: 217598
+      attendance: 7047
+      capacity_pct: 84.78
+      performances: 8
+    - week: "1986-07-06"
+      gross: 202606
+      attendance: 6448
+      capacity_pct: 77.57
+      performances: 8
+    - week: "1986-07-13"
+      gross: 221962
+      attendance: 7192
+      capacity_pct: 86.53
+      performances: 8
+    - week: "1986-07-20"
+      gross: 242432
+      attendance: 8079
+      capacity_pct: 97.2
+      performances: 8
+    - week: "1986-07-27"
+      gross: 234852
+      attendance: 7758
+      capacity_pct: 93.33
+      performances: 8
+    - week: "1986-08-03"
+      gross: 222582
+      attendance: 7345
+      capacity_pct: 88.37
+      performances: 8
+    - week: "1986-08-10"
+      gross: 231079
+      attendance: 7598
+      capacity_pct: 91.41
+      performances: 8
+    - week: "1986-08-17"
+      gross: 231203
+      attendance: 7702
+      capacity_pct: 92.66
+      performances: 8
+    - week: "1986-08-24"
+      gross: 220541
+      attendance: 7523
+      capacity_pct: 90.51
+      performances: 8
+    - week: "1986-08-31"
+      gross: 213888
+      attendance: 7148
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1986-09-07"
+      gross: 132632
+      attendance: 4357
+      capacity_pct: 52.42
+      performances: 8
+    - week: "1986-09-14"
+      gross: 169850
+      attendance: 5531
+      capacity_pct: 66.54
+      performances: 8
+    - week: "1986-09-21"
+      gross: 191613
+      attendance: 6245
+      capacity_pct: 75.13
+      performances: 8
+    - week: "1986-09-28"
+      gross: 186990
+      attendance: 5801
+      capacity_pct: 69.79
+      performances: 8
+    - week: "1986-10-05"
+      gross: 196971
+      attendance: 6239
+      capacity_pct: 75.06
+      performances: 8
+    - week: "1986-10-12"
+      gross: 171776
+      attendance: 5453
+      capacity_pct: 65.6
+      performances: 8
+    - week: "1986-10-19"
+      gross: 153305
+      attendance: 4884
+      capacity_pct: 58.76
+      performances: 8
+    - week: "1986-10-26"
+      gross: 146138
+      attendance: 4792
+      capacity_pct: 57.65
+      performances: 8
+    - week: "1986-11-02"
+      gross: 123798
+      attendance: 3996
+      capacity_pct: 48.08
+      performances: 8
+    - week: "1986-11-09"
+      gross: 151684
+      attendance: 4688
+      capacity_pct: 56.4
+      performances: 8
+wikipedia:
+  title: "Song and Dance"
+  url: "https://en.wikipedia.org/wiki/Song_and_Dance"
+  pageid: 309703
+  match_score: 4
+  summary: "Song and Dance is a musical comprising two acts, one told entirely in \"Song\" and one entirely in \"Dance\", tied together by a unifying love story.\nThe \"Song\" act is Tell Me on a Sunday, with lyrics by Don Black and music by Andrew Lloyd Webber, about a young British woman's romantic misadventures in New York City and Hollywood. The \"Dance\" act is a ballet choreographed to Variations, composed by Andrew Lloyd Webber for his cellist brother Julian, which is based on the A Minor Caprice No. 24 by Paganini."
+  plot: "Song focuses on an English girl who has recently arrived in New York City. Following an argument with her boyfriend, they decide to break up. She writes to her mother in England about what happened, and that she has met a new man, Hollywood producer Sheldon Bloom, with whom she travels to California. She eventually realizes that Sheldon has only been using her as a trophy, and she ends things once and for all.\nThe woman returns to New York disappointed and meets a younger man who she finds more fulfilling. When he has to leave on a business trip, the woman can't bear to let him go. Her friend later comes over to tell her about the man's infidelity, and she asks him for the truth.\nDepressed, the woman walks through the city streets. She meets a married man and reflects on whether their affair is wrong. The married man comes by to confess his love; however, she realizes that she has been using him. In the end she decides that it was not the end of the world to have no one.\nDance explores the story of the younger man, his various relationships and his commitment issues. At the end, the man sees the woman, and they make up, joining both at last in Song and Dance."
+  awards_text: "Original London production\n\nOriginal Broadway production"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Song and Dance
 
 *Original musical · opened 18 September 1985 at the Royale Theatre, New York*
+
+## Summary
+
+Song and Dance is a musical comprising two acts, one told entirely in "Song" and one entirely in "Dance", tied together by a unifying love story.
+The "Song" act is Tell Me on a Sunday, with lyrics by Don Black and music by Andrew Lloyd Webber, about a young British woman's romantic misadventures in New York City and Hollywood. The "Dance" act is a ballet choreographed to Variations, composed by Andrew Lloyd Webber for his cellist brother Julian, which is based on the A Minor Caprice No. 24 by Paganini.
 
 ## Run
 
@@ -34,24 +599,42 @@ sources:
 | Previewed from | — |
 | Closed | 1986-11-08 |
 | Performances | 474 |
-| Theatre | Royale Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| A Single | Cynthia Onrubia, Denise Faye |
-| A man from the streets | Bruce Anthony Davis, Gregg Burge |
-| Emma | Bernadette Peters, Maureen Moore |
-| Escort for the Woman in Gold | Gregory Mitchell, Kenneth Ard |
-| Joe | Bruce Falco, Christopher d'Amboise |
-| Man | Ramon Galindo, Scott Wise |
+| A man from the streets | Bruce Anthony Davis |
+| A man from the streets | Gregg Burge |
+| A Single | Cynthia Onrubia |
+| A Single | Denise Faye |
+| Emma | Maureen Moore |
+| Emma | Bernadette Peters |
+| Escort for the Woman in Gold | Gregory Mitchell |
+| Escort for the Woman in Gold | Kenneth Ard |
+| Joe | Bruce Falco |
+| Joe | Christopher d'Amboise |
+| Man | Ramon Galindo |
+| Man | Scott Wise |
 | Tourist | Horiuchi |
-| Woman | Charlotte d'Amboise, Mary Ann Lamb, Mary Ellen Stuart |
+| Woman | Charlotte d'Amboise |
+| Woman | Mary Ann Lamb |
+| Woman | Mary Ellen Stuart |
 | Woman in Gold | Valerie Wright |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -99,6 +682,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Sam Stickler |
 | stage manager | Richard Jay Alexander |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -113,17 +700,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | music contractor | Mel Rodnon |
 | technical supervisor | Inc. Theatrical Services |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 62 |
+| First report | 1985-09-08 |
+| Last report | 1986-11-09 |
+| Total gross | $13,004,714 |
+| Paid attendance | 395,212 |
+| Reported performances | 474 |
+| Average ticket | $32.91 |
+| Average capacity | 77.1% |
+| Best week | 1985-12-01 · $300,940 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Song focuses on an English girl who has recently arrived in New York City. Following an argument with her boyfriend, they decide to break up. She writes to her mother in England about what happened, and that she has met a new man, Hollywood producer Sheldon Bloom, with whom she travels to California. She eventually realizes that Sheldon has only been using her as a trophy, and she ends things once and for all.
+The woman returns to New York disappointed and meets a younger man who she finds more fulfilling. When he has to leave on a business trip, the woman can't bear to let him go. Her friend later comes over to tell her about the man's infidelity, and she asks him for the truth.
+Depressed, the woman walks through the city streets. She meets a married man and reflects on whether their affair is wrong. The married man comes by to confess his love; however, she realizes that she has been using him. In the end she decides that it was not the end of the world to have no one.
+Dance explores the story of the younger man, his various relationships and his commitment issues. At the end, the man sees the woman, and they make up, joining both at last in Song and Dance.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Song and Dance](https://en.wikipedia.org/wiki/Song_and_Dance) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

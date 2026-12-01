@@ -1,30 +1,222 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318399"
 title: "The Playboy of the Western World"
 slug: "the-playboy-of-the-western-world-1930"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1930-01-02"
-closing_date: null
-preview_date: null
-performances: 27
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Irish Theatre"
-  city: "New York"
-  id: "7266"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1930-01-02"
+  closing: null
+counts:
+  previews: null
+  performances: 27
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Irish Theatre"
+      city: "New York"
+      start: "1930-01-02"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Susan Brady"
+      performer: "Alice Erhardt"
+      person_id: "3248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Barbara Robins"
+      person_id: "8367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Bernard Cahill"
+      person_id: "9573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret Flaherty"
+      performer: "Betty Murray"
+      person_id: "10748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nelly"
+      performer: "Cele McLaughlin"
+      person_id: "15696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Honor Blake"
+      performer: "Frances Kennan"
+      person_id: "34699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philly Cullen"
+      performer: "Francis Kennelly"
+      person_id: "35031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shawn Keogh"
+      performer: "George Mitchem"
+      person_id: "39138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Widow Quin"
+      performer: "Grania O'Malley"
+      person_id: "41800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy Farrell"
+      performer: "JS McLaughlin"
+      person_id: "49992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Mahon"
+      performer: "Jess Sidney"
+      person_id: "55088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Kathleen Baddeley"
+      person_id: "62438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellman"
+      performer: "RS Plowden"
+      person_id: "90808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael James Flaherty"
+      performer: "Dana Tracey"
+      person_id: "96660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christy Mahon"
+      performer: "Sean Dillon"
+      person_id: "99124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Walter Murphy"
+      person_id: "109218"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Miceal Breathnach"
+      person_id: "78396"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Playboy of the Western World"
+  url: "https://en.wikipedia.org/wiki/The_Playboy_of_the_Western_World"
+  pageid: 2394130
+  match_score: 4
+  summary: "The Playboy of the Western World is a three-act play written by Irish playwright John Millington Synge, first performed at the Abbey Theatre, Dublin, on 26 January 1907. The work is considered a centerpiece of the Irish Literary Revival movement and influenced numerous other writers of the period, but was initially met with riots and protests in Dublin when it first premiered. It is set in Michael James Flaherty's public house in County Mayo during the early 1900s, and tells the story of Christy Mahon, a young man running away from his farm, claiming he killed his father.\nThe play is known for its use of the poetic, evocative language of Hiberno-English, heavily influenced by the Irish language, as Synge celebrates the lyrical speech of the Irish. It remains a popular piece of literature in Ireland, and has been adapted for theatre musicals, plays, and films."
+  plot: "On the west coast of County Mayo Christy Mahon comes into Flaherty's tavern. He claims that he is on the run because he killed his father by driving a loy into his head. Everyone is impressed by Christy's boldness, and Flaherty's daughter (and barmaid), Pegeen, falls in love with Christy, to the dismay of her suitor, Shawn Keogh. Because of the novelty of Christy's exploits and the skill with which he tells his story, he becomes something of a town hero. Other women also become attracted to him, including the Widow Quin, who tries unsuccessfully to seduce Christy at Shawn's behest. Christy also impresses the village with his victory in a donkey race, using the slowest beast.\nEventually Christy's father, Mahon, who had actually only been  wounded, tracks him to the tavern. When the townsfolk realize that Christy's father is alive, everyone, including Pegeen, shuns him as a liar and a coward. To regain Pegeen's love and the respect of the town, Christy attacks his father a second time. This time it seems that Old Mahon really is dead, but instead of praising Christy, the townspeople, led by Pegeen, bind and prepare to hang him to avoid being implicated as accessories to murder. Christy's life is saved when his father, beaten and bloodied, crawls back onto the scene, having improbably survived his son's second attack. The two condemn the villagers' hypocrisy and leave to wander the world, their roles now reversed; Christy as \"master\" and his father subordinate. Shawn eagerly states that he and Pegeen can now be married, but she spurns him. Pegeen laments betraying and losing Christy: \"I've lost the only playboy of the western world.\""
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Playboy of the Western World
 
 *Revival play · opened 02 January 1930 at the Irish Theatre, New York*
+
+## Summary
+
+The Playboy of the Western World is a three-act play written by Irish playwright John Millington Synge, first performed at the Abbey Theatre, Dublin, on 26 January 1907. The work is considered a centerpiece of the Irish Literary Revival movement and influenced numerous other writers of the period, but was initially met with riots and protests in Dublin when it first premiered. It is set in Michael James Flaherty's public house in County Mayo during the early 1900s, and tells the story of Christy Mahon, a young man running away from his farm, claiming he killed his father.
+The play is known for its use of the poetic, evocative language of Hiberno-English, heavily influenced by the Irish language, as Synge celebrates the lyrical speech of the Irish. It remains a popular piece of literature in Ireland, and has been adapted for theatre musicals, plays, and films.
 
 ## Run
 
@@ -34,8 +226,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 27 |
-| Theatre | Irish Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Irish Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,10 +250,21 @@ sources:
 | Philly Cullen | Francis Kennelly |
 | Shawn Keogh | George Mitchem |
 | Susan Brady | Alice Erhardt |
-| Townsperson | Barbara Robins, Bernard Cahill, Kathleen Baddeley, Walter Murphy |
+| Townsperson | Walter Murphy |
+| Townsperson | Kathleen Baddeley |
+| Townsperson | Barbara Robins |
+| Townsperson | Bernard Cahill |
 | Widow Quin | Grania O'Malley |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -63,25 +272,59 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Miceal Breathnach |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | John Millington Synge |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+On the west coast of County Mayo Christy Mahon comes into Flaherty's tavern. He claims that he is on the run because he killed his father by driving a loy into his head. Everyone is impressed by Christy's boldness, and Flaherty's daughter (and barmaid), Pegeen, falls in love with Christy, to the dismay of her suitor, Shawn Keogh. Because of the novelty of Christy's exploits and the skill with which he tells his story, he becomes something of a town hero. Other women also become attracted to him, including the Widow Quin, who tries unsuccessfully to seduce Christy at Shawn's behest. Christy also impresses the village with his victory in a donkey race, using the slowest beast.
+Eventually Christy's father, Mahon, who had actually only been  wounded, tracks him to the tavern. When the townsfolk realize that Christy's father is alive, everyone, including Pegeen, shuns him as a liar and a coward. To regain Pegeen's love and the respect of the town, Christy attacks his father a second time. This time it seems that Old Mahon really is dead, but instead of praising Christy, the townspeople, led by Pegeen, bind and prepare to hang him to avoid being implicated as accessories to murder. Christy's life is saved when his father, beaten and bloodied, crawls back onto the scene, having improbably survived his son's second attack. The two condemn the villagers' hypocrisy and leave to wander the world, their roles now reversed; Christy as "master" and his father subordinate. Shawn eagerly states that he and Pegeen can now be married, but she spurns him. Pegeen laments betraying and losing Christy: "I've lost the only playboy of the western world."
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Playboy of the Western World](https://en.wikipedia.org/wiki/The_Playboy_of_the_Western_World) (CC BY-SA).

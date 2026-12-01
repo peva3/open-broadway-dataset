@@ -1,30 +1,304 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314553"
 title: "Iron Men"
 slug: "iron-men-1936"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1936-10-19"
-closing_date: null
-preview_date: null
-performances: 16
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1936-10-19"
+  closing: null
+counts:
+  previews: null
+  performances: 16
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "1936-10-19"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Collins"
+      performer: "Carl Cleator"
+      person_id: "14245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kid"
+      performer: "Clark Twelvetrees"
+      person_id: "18733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Insurance Man"
+      performer: "D J Hamilton"
+      person_id: "20338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Plumber"
+      performer: "Edward Bracken"
+      person_id: "27720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Frank Jaquet"
+      person_id: "35612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dutch"
+      performer: "Fritz Gerlach"
+      person_id: "37195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred"
+      performer: "Gerald Kent"
+      person_id: "39896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mabel"
+      performer: "Gloria Blondell"
+      person_id: "41028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nils"
+      performer: "Harold Moffet"
+      person_id: "43378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jigg"
+      performer: "Harris Wishart"
+      person_id: "43661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Smallens"
+      performer: "Harry Horner"
+      person_id: "44060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monk"
+      performer: "Jack Carr"
+      person_id: "50127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sadie"
+      performer: "Jeanne Marlowe"
+      person_id: "54007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mustard"
+      performer: "John F Hamilton"
+      person_id: "57412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kelly"
+      performer: "John Quartell"
+      person_id: "58372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ida"
+      performer: "Johnne Barrie"
+      person_id: "58891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pusher"
+      performer: "Josef Draper"
+      person_id: "59342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "Kathleen Fitz"
+      person_id: "62478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie"
+      performer: "Marion Stephenson"
+      person_id: "74209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Murphy"
+      performer: "Mary Perry"
+      person_id: "76175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Smith"
+      performer: "Meyer Berenson"
+      person_id: "78362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Windy"
+      performer: "Paul Randall"
+      person_id: "87928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scratch"
+      performer: "Richard Taber"
+      person_id: "93187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Whitey"
+      performer: "W Dana Hardwick"
+      person_id: "108380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barney"
+      performer: "William E Morris"
+      person_id: "110548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andy"
+      performer: "William Haade"
+      person_id: "110784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Taxi Driver"
+      performer: "Yale Okun"
+      person_id: "112214"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Iron Men"
+  url: "https://en.wikipedia.org/wiki/Iron_Men"
+  pageid: 23308745
+  match_score: 4
+  summary: "Iron Men is a gridiron football term referring to a group of players who play the entire duration of a game on both offense and defense without substitution. \nAs a popular nickname for famous squads it may refer to:\n\n1899 Sewanee Tigers football team\n1926 Brown Bears football team\n1933 Oregon State Beavers football team"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Iron Men
 
 *Unknown · opened 19 October 1936 at the Longacre Theatre, New York*
+
+## Summary
+
+Iron Men is a gridiron football term referring to a group of players who play the entire duration of a game on both offense and defense without substitution. 
+As a popular nickname for famous squads it may refer to:
+
+1899 Sewanee Tigers football team
+1926 Brown Bears football team
+1933 Oregon State Beavers football team
 
 ## Run
 
@@ -34,8 +308,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 16 |
-| Theatre | Longacre Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -69,7 +349,15 @@ sources:
 | Whitey | W Dana Hardwick |
 | Windy | Paul Randall |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -77,25 +365,59 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Norman Bel Geddes |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Francis Gallagher |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Iron Men](https://en.wikipedia.org/wiki/Iron_Men) (CC BY-SA).

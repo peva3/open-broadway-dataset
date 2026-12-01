@@ -1,30 +1,234 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-333170"
 title: "Betrayal"
 slug: "betrayal-2019"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2019-09-05"
-closing_date: "2019-12-08"
-preview_date: "2019-08-14"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Bernard B. Jacobs Theatre"
-  city: "New York"
-  id: "5934"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: "2019-08-14"
+  opening: "2019-09-05"
+  closing: "2019-12-08"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Bernard B. Jacobs Theatre"
+      city: "New York"
+      start: "2019-09-05"
+      end: "2019-12-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jerry"
+      performer: "Charlie Cox"
+      person_id: "17203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Eddie Arnold"
+      person_id: "26685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert"
+      performer: "Tom Hiddleston"
+      person_id: "105441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emma"
+      performer: "Zawe Ashton"
+      person_id: "112529"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Jamie Lloyd"
+      person_id: "52353"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jon Clark"
+      person_id: "59016"
+    - department: "design"
+      role: "sound design and music"
+      name: "Max Ringham"
+      person_id: "77391"
+    - department: "design"
+      role: "scenic and costume designer"
+      name: "Soutra Gilmour"
+      person_id: "100654"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2019-08-18"
+  last_week: "2019-12-08"
+  weeks: 17
+  total_gross: 11185970
+  total_attendance: 109936
+  total_performances: 109
+  average_ticket: 101.75
+  average_capacity_pct: 81.3
+  best_week: "2019-12-08"
+  best_week_gross: 826146
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2019-08-18"
+      gross: 420281
+      attendance: 3769
+      capacity_pct: 90.95
+      performances: 0
+    - week: "2019-08-25"
+      gross: 617087
+      attendance: 6105
+      capacity_pct: 84.18
+      performances: 0
+    - week: "2019-09-01"
+      gross: 626942
+      attendance: 7199
+      capacity_pct: 86.86
+      performances: 0
+    - week: "2019-09-08"
+      gross: 623474
+      attendance: 7718
+      capacity_pct: 93.12
+      performances: 5
+    - week: "2019-09-15"
+      gross: 803113
+      attendance: 7631
+      capacity_pct: 92.07
+      performances: 8
+    - week: "2019-09-22"
+      gross: 683274
+      attendance: 6172
+      capacity_pct: 74.47
+      performances: 8
+    - week: "2019-09-29"
+      gross: 658615
+      attendance: 5938
+      capacity_pct: 71.65
+      performances: 8
+    - week: "2019-10-06"
+      gross: 688901
+      attendance: 6116
+      capacity_pct: 73.79
+      performances: 8
+    - week: "2019-10-13"
+      gross: 730993
+      attendance: 6977
+      capacity_pct: 84.18
+      performances: 8
+    - week: "2019-10-20"
+      gross: 723031
+      attendance: 6809
+      capacity_pct: 82.15
+      performances: 8
+    - week: "2019-10-27"
+      gross: 678448
+      attendance: 6399
+      capacity_pct: 77.21
+      performances: 8
+    - week: "2019-11-03"
+      gross: 610796
+      attendance: 6438
+      capacity_pct: 77.68
+      performances: 8
+    - week: "2019-11-10"
+      gross: 697428
+      attendance: 6857
+      capacity_pct: 82.73
+      performances: 8
+    - week: "2019-11-17"
+      gross: 624575
+      attendance: 6243
+      capacity_pct: 75.33
+      performances: 8
+    - week: "2019-11-24"
+      gross: 549436
+      attendance: 5663
+      capacity_pct: 68.33
+      performances: 8
+    - week: "2019-12-01"
+      gross: 623430
+      attendance: 6339
+      capacity_pct: 76.48
+      performances: 8
+    - week: "2019-12-08"
+      gross: 826146
+      attendance: 7563
+      capacity_pct: 91.25
+      performances: 8
+wikipedia:
+  title: "Betrayal (play)"
+  url: "https://en.wikipedia.org/wiki/Betrayal_%28play%29"
+  pageid: 2835473
+  match_score: 8
+  summary: "Betrayal is a play written by Harold Pinter in 1978. Critically regarded as one of the English playwright's major dramatic works, it features his characteristically economical dialogue, characters' hidden emotions and veiled motivations, and their self-absorbed competitive one-upmanship, face-saving, dishonesty, and (self-) deceptions.\nInspired by Pinter's clandestine extramarital affair with BBC Television presenter Joan Bakewell, which spanned seven years, from 1962 to 1969, the plot of Betrayal integrates different permutations of betrayal relating to a seven-year affair involving a married couple, Emma and Robert, and Robert's \"close friend\" Jerry, who is also married, to a woman named Judith.  For five years, Jerry and Emma carry on their affair without Robert's knowledge, both cuckolding Robert and betraying Judith, until Emma, without telling Jerry she has done so, admits her infidelity to Robert (in effect, betraying Jerry), although she continues their affair.  In 1977, four years after exposing the affair (in 1973) and two years after their subsequent break up (in 1975), Emma meets Jerry to tell him that her marriage to Robert is over.  She then lies to Jerry in telling …"
+  plot: "The years between 1968 and 1977 occur in reverse order; scenes within years 1977 and 1973 move forward.\n\n1977\nScene One: Pub. 1977. Spring.\nEmma and Jerry meet for the first time in two years. For seven years they had an affair and a secret flat, and Jerry says no one else knew. Now Emma is having an affair with Casey, an author whose agent is Jerry and whose publisher is Robert, Emma's husband. Emma says she found out last night that Robert has betrayed her with other women for years, and admits she revealed her affair with Jerry.\nScene Two: Jerry's House. Later the same day.\nJerry meets Robert to talk about the affair. Robert reveals that in fact he learned about it four years ago. Since then their friendship has continued, albeit without playing squash.\n1975\nScene Three: Flat. 1975.  Winter.\nIt is the end of Jerry and Emma's affair. They rarely meet, and Emma's hopes that the flat would be a different kind of home are unfulfilled. They agree to give it up.\n1974\nScene Four: Robert and Emma's House. Living room.  1974. Autumn.\nJerry visits Robert and Emma at home. He reveals that Casey has left his wife and is living nearby. Jerry and Robert plan to play squash, but Jerry reveals that first he is visiting New York with Casey.\n1973\nScene Five: Hotel Room. 1973.  Summer.\nRobert and Emma are on holiday, intending to visit Torcello tomorrow. Emma is reading a book by Spinks, another author whose agent is Jerry. Robert says he refused to publish it because there is not much more to say about betrayal. Robert has discovered that Emma has received a private letter from Jerry. Emma admits they are having an affair.\nScene Six: Flat. 1973. Summer.\nEmma has returned from the holiday with Robert in Venice. She has bought a tablecloth for the flat. Jerry reveals that despite the affair he continues to lunch with Robert.\nScene Seven: Restaurant. 1973.  Summer.\nRobert gets drunk over lunch with Jerry. He says he hates modern novels, and that he went to Torcello on his own and read Yeats.\n1971\nScene Eight: Flat. 1971. Summer.\nEmma wants to know whether Jerry's wife suspects his affair, and announces that while Jerry was in America she became pregnant with Robert's child.\n1968\nScene Nine: Robert and Emma's House. Bedroom. 1968.  Winter.\nDuring a party Jerry surprises Emma in her bedroom and declares his love for her. He tells Robert he is his oldest friend as well as his best man."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Betrayal
 
 *Revival play · opened 05 September 2019 at the Bernard B. Jacobs Theatre, New York*
+
+## Summary
+
+Betrayal is a play written by Harold Pinter in 1978. Critically regarded as one of the English playwright's major dramatic works, it features his characteristically economical dialogue, characters' hidden emotions and veiled motivations, and their self-absorbed competitive one-upmanship, face-saving, dishonesty, and (self-) deceptions.
+Inspired by Pinter's clandestine extramarital affair with BBC Television presenter Joan Bakewell, which spanned seven years, from 1962 to 1969, the plot of Betrayal integrates different permutations of betrayal relating to a seven-year affair involving a married couple, Emma and Robert, and Robert's "close friend" Jerry, who is also married, to a woman named Judith.  For five years, Jerry and Emma carry on their affair without Robert's knowledge, both cuckolding Robert and betraying Judith, until Emma, without telling Jerry she has done so, admits her infidelity to Robert (in effect, betraying Jerry), although she continues their affair.  In 1977, four years after exposing the affair (in 1973) and two years after their subsequent break up (in 1975), Emma meets Jerry to tell him that her marriage to Robert is over.  She then lies to Jerry in telling …
 
 ## Run
 
@@ -34,8 +238,14 @@ sources:
 | Previewed from | 2019-08-14 |
 | Closed | 2019-12-08 |
 | Performances | unknown |
-| Theatre | Bernard B. Jacobs Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Bernard B. Jacobs Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +256,15 @@ sources:
 | Robert | Tom Hiddleston |
 | Waiter | Eddie Arnold |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -68,24 +286,86 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | casting | Jim Carnahan |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Harold Pinter |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 17 |
+| First report | 2019-08-18 |
+| Last report | 2019-12-08 |
+| Total gross | $11,185,970 |
+| Paid attendance | 109,936 |
+| Reported performances | 109 |
+| Average ticket | $101.75 |
+| Average capacity | 81.3% |
+| Best week | 2019-12-08 · $826,146 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The years between 1968 and 1977 occur in reverse order; scenes within years 1977 and 1973 move forward.
+
+1977
+Scene One: Pub. 1977. Spring.
+Emma and Jerry meet for the first time in two years. For seven years they had an affair and a secret flat, and Jerry says no one else knew. Now Emma is having an affair with Casey, an author whose agent is Jerry and whose publisher is Robert, Emma's husband. Emma says she found out last night that Robert has betrayed her with other women for years, and admits she revealed her affair with Jerry.
+Scene Two: Jerry's House. Later the same day.
+Jerry meets Robert to talk about the affair. Robert reveals that in fact he learned about it four years ago. Since then their friendship has continued, albeit without playing squash.
+1975
+Scene Three: Flat. 1975.  Winter.
+It is the end of Jerry and Emma's affair. They rarely meet, and Emma's hopes that the flat would be a different kind of home are unfulfilled. They agree to give it up.
+1974
+Scene Four: Robert and Emma's House. Living room.  1974. Autumn.
+Jerry visits Robert and Emma at home. He reveals that Casey has left his wife and is living nearby. Jerry and Robert plan to play squash, but Jerry reveals that first he is visiting New York with Casey.
+1973
+Scene Five: Hotel Room. 1973.  Summer.
+Robert and Emma are on holiday, intending to visit Torcello tomorrow. Emma is reading a book by Spinks, another author whose agent is Jerry. Robert says he refused to publish it because there is not much more to say about betrayal. Robert has discovered that Emma has received a private letter from Jerry. Emma admits they are having an affair.
+Scene Six: Flat. 1973. Summer.
+Emma has returned from the holiday with Robert in Venice. She has bought a tablecloth for the flat. Jerry reveals that despite the affair he continues to lunch with Robert.
+Scene Seven: Restaurant. 1973.  Summer.
+Robert gets drunk over lunch with Jerry. He says he hates modern novels, and that he went to Torcello on his own and read Yeats.
+1971
+Scene Eight: Flat. 1971. Summer.
+Emma wants to know whether Jerry's wife suspects his affair, and announces that while Jerry was in America she became pregnant with Robert's child.
+1968
+Scene Nine: Robert and Emma's House. Bedroom. 1968.  Winter.
+During a party Jerry surprises Emma in her bedroom and declares his love for her. He tells Robert he is his oldest friend as well as his best man.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Betrayal (play)](https://en.wikipedia.org/wiki/Betrayal_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

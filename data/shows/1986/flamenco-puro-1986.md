@@ -1,25 +1,199 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2917"
 title: "Flamenco Puro"
 slug: "flamenco-puro-1986"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1986-10-19"
-closing_date: "1986-11-30"
-preview_date: null
-performances: 53
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Mark Hellinger Theatre"
-  city: "New York"
-  id: "5053"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1986-10-19"
+  closing: "1986-11-30"
+counts:
+  previews: null
+  performances: 53
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Mark Hellinger Theatre"
+      city: "New York"
+      start: "1986-10-19"
+      end: "1986-11-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Cantaor"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Adela Chaqueta"
+      person_id: "873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailaor"
+      performer: "Angelita Vargas"
+      person_id: "5017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Antonio Montoya"
+      person_id: "6370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cantaor"
+      performer: "Antonio Núñez"
+      person_id: "6374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cantaor"
+      performer: "Diego Camacho"
+      person_id: "23563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Eduardo Serrano"
+      person_id: "27627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cantaor"
+      performer: "Fernanda de Utrera"
+      person_id: "33703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "José Cortés"
+      person_id: "60414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Juan Fernández"
+      person_id: "60585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cantaor"
+      performer: "Juan José Amador"
+      person_id: "60591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Manuela Carrasco"
+      person_id: "71939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailaor"
+      performer: "Pilar Montoya"
+      person_id: "90215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailaor"
+      performer: "Rosario Montoya"
+      person_id: "96025"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director/designer"
+      name: "Claudio Segovia"
+      person_id: "18880"
+  producers:
+    - role: "associate producer"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+  crew:
+    - role: "production stage manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Flamenco Puro
@@ -34,25 +208,53 @@ sources:
 | Previewed from | — |
 | Closed | 1986-11-30 |
 | Performances | 53 |
-| Theatre | Mark Hellinger Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Mark Hellinger Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Bailaor | Angelita Vargas, Pilar Montoya, Rosario Montoya |
-| Cantaor | Antonio Núñez, Diego Camacho, Fernanda de Utrera, Juan José Amador, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| Dancer | Antonio Montoya, Eduardo Serrano, José Cortés, Manuela Carrasco |
-| Singer | Adela Chaqueta, Juan Fernández |
+| Bailaor | Angelita Vargas |
+| Bailaor | Pilar Montoya |
+| Bailaor | Rosario Montoya |
+| Cantaor | Diego Camacho |
+| Cantaor | Fernanda de Utrera |
+| Cantaor | Juan José Amador |
+| Cantaor | Antonio Núñez |
+| Cantaor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Dancer | Eduardo Serrano |
+| Dancer | José Cortés |
+| Dancer | Antonio Montoya |
+| Dancer | Manuela Carrasco |
+| Singer | Juan Fernández |
+| Singer | Adela Chaqueta |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
 | director/designer | Claudio Segovia |
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -70,6 +272,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -79,17 +285,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | sound consultant | Inc. Sound Associates |
 | theatre owner / operator | The Messrs Nederlander |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

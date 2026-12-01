@@ -1,30 +1,264 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323599"
 title: "Man and Superman"
 slug: "man-and-superman-1978"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1978-12-14"
-closing_date: "1979-02-18"
-preview_date: null
-performances: 77
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Circle in the Square"
-  city: "New York"
-  id: "5230"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1978-12-14"
+  closing: "1979-02-18"
+counts:
+  previews: null
+  performances: 77
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Circle in the Square (Broadway)"
+      city: "New York"
+      start: "1978-12-14"
+      end: "1979-02-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Anne Whitefield"
+      performer: "Ann Sachs"
+      person_id: "5408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Parlour Maid"
+      performer: "Barbara Lester"
+      person_id: "8291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Ramsden"
+      performer: "Bette Henritze"
+      person_id: "10418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer"
+      performer: "David Berman"
+      person_id: "21543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne Whitefield"
+      performer: "Deena Dunagan"
+      person_id: "22788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Tanner"
+      performer: "George Grizzard"
+      person_id: "38820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anarchist"
+      performer: "George Hall"
+      person_id: "38858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rowdy Social Democrat"
+      performer: "James Storm"
+      person_id: "52182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Tanner"
+      performer: "Jerry ver Dorn"
+      person_id: "55059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sulky Social Democrat"
+      performer: "\"iii\" John Carroll"
+      person_id: "57090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Whitefield"
+      performer: "Kate Wilkinson"
+      person_id: "62141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Violet Robinson"
+      performer: "Laurie Kennedy"
+      person_id: "65193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Octavius Robinson"
+      performer: "Mark Lamos"
+      person_id: "74697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hector Malone, Jr."
+      performer: "Michael O'Hare"
+      person_id: "79023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Straker"
+      performer: "Nicholas Woodeson"
+      person_id: "84628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mendoza"
+      performer: "Philip Bosco"
+      person_id: "89670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roebuck Ramsden"
+      performer: "Richard Woods"
+      person_id: "93271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hector Malone, Sr."
+      performer: "Robert Nichols"
+      person_id: "94594"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical supervisor"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - department: "direction"
+      role: "circle in the square public relations director"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - department: "direction"
+      role: "director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "design"
+      role: "lighting designer"
+      name: "F Mitchell Dana"
+      person_id: "33240"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "costume designer"
+      name: "Zack Brown"
+      person_id: "112489"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "James Bernardi"
+      person_id: "51218"
+    - role: "stage manager"
+      name: "Rick Ralston"
+      person_id: "93351"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Man and Superman"
+  url: "https://en.wikipedia.org/wiki/Man_and_Superman"
+  pageid: 878164
+  match_score: 7
+  summary: "Man and Superman is a four-act drama written by Bernard Shaw in 1903 and premiered at the Court Theatre in London on 21 May 1905. The first production – like most subsequent ones – omitted a dream sequence, Don Juan in Hell, from the third act. That episode was first given at the Court in 1907. The play humorously illustrates the theories of the philosopher Friedrich Nietzsche that humanity will evolve to superman status and that it is women, rather than men, who drive the process.\nThe play was staged with success on Broadway within months of the West End premiere and has been revived many times in Britain, North America and elsewhere. It has also been adapted for radio and television."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Man and Superman
 
 *Revival play · opened 14 December 1978 at the Circle in the Square (Broadway), New York*
+
+## Summary
+
+Man and Superman is a four-act drama written by Bernard Shaw in 1903 and premiered at the Court Theatre in London on 21 May 1905. The first production – like most subsequent ones – omitted a dream sequence, Don Juan in Hell, from the third act. That episode was first given at the Court in 1907. The play humorously illustrates the theories of the philosopher Friedrich Nietzsche that humanity will evolve to superman status and that it is women, rather than men, who drive the process.
+The play was staged with success on Broadway within months of the West End premiere and has been revived many times in Britain, North America and elsewhere. It has also been adapted for radio and television.
 
 ## Run
 
@@ -34,19 +268,27 @@ sources:
 | Previewed from | — |
 | Closed | 1979-02-18 |
 | Performances | 77 |
-| Theatre | Circle in the Square (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Circle in the Square (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Anarchist | George Hall |
-| Anne Whitefield | Ann Sachs, Deena Dunagan |
+| Anne Whitefield | Deena Dunagan |
+| Anne Whitefield | Ann Sachs |
 | Hector Malone, Jr. | Michael O'Hare |
 | Hector Malone, Sr. | Robert Nichols |
 | Henry Straker | Nicholas Woodeson |
-| John Tanner | George Grizzard, Jerry ver Dorn |
+| John Tanner | George Grizzard |
+| John Tanner | Jerry ver Dorn |
 | Mendoza | Philip Bosco |
 | Mrs. Whitefield | Kate Wilkinson |
 | Octavius Robinson | Mark Lamos |
@@ -58,7 +300,11 @@ sources:
 | Susan Ramsden | Bette Henritze |
 | Violet Robinson | Laurie Kennedy |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -98,6 +344,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | James Bernardi |
 | stage manager | Rick Ralston |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -105,17 +355,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | George Bernard Shaw |
 | production photographer | Martha Swope |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Man and Superman](https://en.wikipedia.org/wiki/Man_and_Superman) (CC BY-SA).

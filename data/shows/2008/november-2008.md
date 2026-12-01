@@ -1,30 +1,366 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11383"
 title: "November"
 slug: "november-2008"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2008-01-17"
-closing_date: "2008-07-13"
-preview_date: null
-performances: 205
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2008-01-17"
+  closing: "2008-07-13"
+counts:
+  previews: null
+  performances: 205
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "2008-01-17"
+      end: "2008-07-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Clarice Bernstein"
+      performer: "Amy Hohn"
+      person_id: "4376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archer Brown"
+      performer: "Dylan Baker"
+      person_id: "25998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Representative"
+      performer: "Ethan Phillips"
+      person_id: "31919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archer Brown"
+      performer: "Greg Stuhr"
+      person_id: "41915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarice Bernstein"
+      performer: "Laurie Metcalf"
+      person_id: "65196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dwight Grackle"
+      performer: "Michael Nichols"
+      person_id: "79014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Smith"
+      performer: "Nathan Lane"
+      person_id: "83930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Smith"
+      performer: "Richard Kline"
+      person_id: "92881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dwight Grackle"
+      performer: "Victor Talmadge"
+      person_id: "107250"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "assistant director"
+      name: "Stephanie Yankwitt"
+      person_id: "101181"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Bobby Tilley"
+      person_id: "12345"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "costume designer"
+      name: "Laura Bauer"
+      person_id: "64853"
+    - department: "design"
+      role: "wig designer (men's wigs)"
+      name: "Martial Corneville"
+      person_id: "75200"
+    - department: "design"
+      role: "wigs designer (ladies' wigs)"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "scenic designer"
+      name: "Scott Pask"
+      person_id: "99036"
+  producers:
+    - role: "producer"
+      name: "Barry Weisbord"
+      person_id: "8607"
+    - role: "assistant producer"
+      name: "Noah Himmelstein"
+      person_id: "85057"
+  crew:
+    - role: "production stage manager"
+      name: "Jill Cordle"
+      person_id: "55376"
+    - role: "stage manager"
+      name: "Neil Krasnow"
+      person_id: "84137"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2007-12-23"
+  last_week: "2008-07-13"
+  weeks: 30
+  total_gross: 11194646
+  total_attendance: 160076
+  total_performances: 205
+  average_ticket: 69.93
+  average_capacity_pct: 63.6
+  best_week: "2008-03-30"
+  best_week_gross: 513101
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2007-12-23"
+      gross: 266490
+      attendance: 4082
+      capacity_pct: 64.3
+      performances: 0
+    - week: "2007-12-30"
+      gross: 404408
+      attendance: 5489
+      capacity_pct: 64.85
+      performances: 0
+    - week: "2008-01-06"
+      gross: 362138
+      attendance: 6185
+      capacity_pct: 73.07
+      performances: 0
+    - week: "2008-01-13"
+      gross: 393713
+      attendance: 6168
+      capacity_pct: 72.87
+      performances: 0
+    - week: "2008-01-20"
+      gross: 415167
+      attendance: 5746
+      capacity_pct: 67.89
+      performances: 5
+    - week: "2008-01-27"
+      gross: 478367
+      attendance: 6196
+      capacity_pct: 73.2
+      performances: 8
+    - week: "2008-02-03"
+      gross: 424198
+      attendance: 5397
+      capacity_pct: 63.76
+      performances: 8
+    - week: "2008-02-10"
+      gross: 380713
+      attendance: 5009
+      capacity_pct: 59.18
+      performances: 8
+    - week: "2008-02-17"
+      gross: 446566
+      attendance: 5683
+      capacity_pct: 67.14
+      performances: 8
+    - week: "2008-02-24"
+      gross: 426472
+      attendance: 5816
+      capacity_pct: 68.71
+      performances: 8
+    - week: "2008-03-02"
+      gross: 428021
+      attendance: 5773
+      capacity_pct: 68.21
+      performances: 8
+    - week: "2008-03-09"
+      gross: 459840
+      attendance: 6892
+      capacity_pct: 81.43
+      performances: 8
+    - week: "2008-03-16"
+      gross: 503678
+      attendance: 7136
+      capacity_pct: 84.31
+      performances: 8
+    - week: "2008-03-23"
+      gross: 504388
+      attendance: 7141
+      capacity_pct: 84.37
+      performances: 8
+    - week: "2008-03-30"
+      gross: 513101
+      attendance: 7170
+      capacity_pct: 84.71
+      performances: 8
+    - week: "2008-04-06"
+      gross: 400243
+      attendance: 5609
+      capacity_pct: 66.27
+      performances: 8
+    - week: "2008-04-13"
+      gross: 379784
+      attendance: 5152
+      capacity_pct: 60.87
+      performances: 8
+    - week: "2008-04-20"
+      gross: 350219
+      attendance: 4717
+      capacity_pct: 55.73
+      performances: 8
+    - week: "2008-04-27"
+      gross: 446286
+      attendance: 6205
+      capacity_pct: 73.31
+      performances: 8
+    - week: "2008-05-04"
+      gross: 289220
+      attendance: 4186
+      capacity_pct: 49.46
+      performances: 8
+    - week: "2008-05-11"
+      gross: 293895
+      attendance: 4097
+      capacity_pct: 48.41
+      performances: 8
+    - week: "2008-05-18"
+      gross: 319421
+      attendance: 4430
+      capacity_pct: 52.34
+      performances: 8
+    - week: "2008-05-25"
+      gross: 286173
+      attendance: 4325
+      capacity_pct: 51.1
+      performances: 8
+    - week: "2008-06-01"
+      gross: 259289
+      attendance: 3892
+      capacity_pct: 45.98
+      performances: 8
+    - week: "2008-06-08"
+      gross: 284001
+      attendance: 4299
+      capacity_pct: 50.79
+      performances: 8
+    - week: "2008-06-15"
+      gross: 303729
+      attendance: 4506
+      capacity_pct: 53.24
+      performances: 8
+    - week: "2008-06-22"
+      gross: 304067
+      attendance: 4619
+      capacity_pct: 54.57
+      performances: 8
+    - week: "2008-06-29"
+      gross: 314312
+      attendance: 4781
+      capacity_pct: 56.49
+      performances: 8
+    - week: "2008-07-06"
+      gross: 300479
+      attendance: 5163
+      capacity_pct: 61.0
+      performances: 8
+    - week: "2008-07-13"
+      gross: 256268
+      attendance: 4212
+      capacity_pct: 49.76
+      performances: 8
+wikipedia:
+  title: "November (play)"
+  url: "https://en.wikipedia.org/wiki/November_%28play%29"
+  pageid: 14187079
+  match_score: 13
+  summary: "November is a play written by David Mamet which premiered on Broadway in 2008."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # November
 
 *Original play · opened 17 January 2008 at the Ethel Barrymore Theatre, New York*
+
+## Summary
+
+November is a play written by David Mamet which premiered on Broadway in 2008.
 
 ## Run
 
@@ -34,20 +370,38 @@ sources:
 | Previewed from | — |
 | Closed | 2008-07-13 |
 | Performances | 205 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | A Representative | Ethan Phillips |
-| Archer Brown | Dylan Baker, Greg Stuhr |
-| Charles Smith | Nathan Lane, Richard Kline |
-| Clarice Bernstein | Amy Hohn, Laurie Metcalf |
-| Dwight Grackle | Michael Nichols, Victor Talmadge |
+| Archer Brown | Dylan Baker |
+| Archer Brown | Greg Stuhr |
+| Charles Smith | Nathan Lane |
+| Charles Smith | Richard Kline |
+| Clarice Bernstein | Amy Hohn |
+| Clarice Bernstein | Laurie Metcalf |
+| Dwight Grackle | Victor Talmadge |
+| Dwight Grackle | Michael Nichols |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -90,6 +444,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Jill Cordle |
 | stage manager | Neil Krasnow |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -100,17 +458,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Irene Wang |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 30 |
+| First report | 2007-12-23 |
+| Last report | 2008-07-13 |
+| Total gross | $11,194,646 |
+| Paid attendance | 160,076 |
+| Reported performances | 205 |
+| Average ticket | $69.93 |
+| Average capacity | 63.6% |
+| Best week | 2008-03-30 · $513,101 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [November (play)](https://en.wikipedia.org/wiki/November_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

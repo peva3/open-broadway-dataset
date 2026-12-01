@@ -1,25 +1,220 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323076"
 title: "Calculated Risk"
 slug: "calculated-risk-1962"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1962-10-31"
-closing_date: "1963-05-11"
-preview_date: null
-performances: 221
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ambassador Theatre"
-  city: "New York"
-  id: "6987"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1962-10-31"
+  closing: "1963-05-11"
+counts:
+  previews: null
+  performances: 221
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "1962-10-31"
+      end: "1963-05-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "James McQueen"
+      performer: "Alexander Clark"
+      person_id: "2597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quentin Armstone"
+      performer: "Ben Hayes"
+      person_id: "9208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Rhoda Andrews"
+      performer: "Dorrit Kelton"
+      person_id: "25515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clyde Norman"
+      performer: "Frank Conroy"
+      person_id: "35321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl"
+      performer: "Frank Tweddell"
+      person_id: "36030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roger Parkhurst"
+      performer: "Gene Blakely"
+      person_id: "37902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Medlow"
+      performer: "Gerald S O'Loughlin"
+      person_id: "39936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harrison Bellows"
+      performer: "John Beal"
+      person_id: "56869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Dodds"
+      performer: "John McQuade"
+      person_id: "58133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julian Armstone"
+      performer: "Joseph Cotten"
+      person_id: "59506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rita Southard Armstone"
+      performer: "Lois Markle"
+      person_id: "68354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Bellows Armstone"
+      performer: "Patricia Medina"
+      person_id: "87054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Malcolm Turnbull"
+      performer: "Roland Winters"
+      person_id: "95528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jonathan Travis"
+      performer: "Russell Collins"
+      person_id: "96932"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Robert Montgomery"
+      person_id: "94562"
+    - department: "design"
+      role: "costume designer"
+      name: "Mary McKinley"
+      person_id: "76093"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "associate producer"
+      name: "Lyn Austin"
+      person_id: "70353"
+    - role: "producer (by arrangement with)"
+      name: "Peter Bridge"
+      person_id: "89045"
+    - role: "producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+  crew:
+    - role: "stage manager"
+      name: "Martin Ashe"
+      person_id: "75211"
+    - role: "production stage manager"
+      name: "Paul A Foley"
+      person_id: "87405"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Calculated Risk
@@ -34,8 +229,14 @@ sources:
 | Previewed from | — |
 | Closed | 1963-05-11 |
 | Performances | 221 |
-| Theatre | Ambassador Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +257,15 @@ sources:
 | Walter Dodds | John McQuade |
 | William Medlow | Gerald S O'Loughlin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -93,6 +302,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Paul A Foley |
 | stage manager | Martin Ashe |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -100,17 +313,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Joseph Hayes |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

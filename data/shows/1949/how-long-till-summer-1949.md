@@ -1,25 +1,200 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321089"
 title: "How Long Till Summer"
 slug: "how-long-till-summer-1949"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1949-12-27"
-closing_date: "1949-12-31"
-preview_date: null
-performances: 7
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Playhouse Theatre"
-  city: "New York"
-  id: "5301"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1949-12-27"
+  closing: "1949-12-31"
+counts:
+  previews: null
+  performances: 7
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Playhouse Theatre"
+      city: "New York"
+      start: "1949-12-27"
+      end: "1949-12-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Fred Johnson"
+      performer: "Arthur O'Connell"
+      person_id: "7210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny Burns"
+      performer: "Charles Taylor"
+      person_id: "17042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary"
+      performer: "Evelyn Davis"
+      person_id: "32851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Dan Benson"
+      performer: "Frank Wilson"
+      person_id: "36095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Dan Benson"
+      performer: "Fredi Washington"
+      person_id: "37115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate Jeffers"
+      performer: "Ida James"
+      person_id: "48032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mathew Jeffers"
+      performer: "Josh White"
+      person_id: "60333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josh Jeffers"
+      performer: "Josh White Jr."
+      person_id: "60334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al Gaige"
+      performer: "Leigh Whipper"
+      person_id: "65813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harlan"
+      performer: "Maxwell Glanville"
+      person_id: "77526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harold Carver"
+      performer: "Milton Williams"
+      person_id: "80159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Man"
+      performer: "Peter Capell"
+      person_id: "89058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Burns"
+      performer: "Sam Gilman"
+      person_id: "98085"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Herbert Rudley"
+      person_id: "46709"
+    - department: "design"
+      role: "costume designer"
+      name: "Enid Smiley"
+      person_id: "31045"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+  producers:
+    - role: "producer"
+      name: "Edward M Gilbert"
+      person_id: "28098"
+  crew:
+    - role: "production stage manager"
+      name: "Ben Ross Berenberg"
+      person_id: "9284"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # How Long Till Summer
@@ -34,8 +209,14 @@ sources:
 | Previewed from | — |
 | Closed | 1949-12-31 |
 | Performances | 7 |
-| Theatre | Playhouse Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Playhouse Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +224,8 @@ sources:
 | --- | --- |
 | A Man | Peter Capell |
 | Al Gaige | Leigh Whipper |
-| Dr. Dan Benson | Frank Wilson, Fredi Washington |
+| Dr. Dan Benson | Frank Wilson |
+| Dr. Dan Benson | Fredi Washington |
 | Fred Johnson | Arthur O'Connell |
 | Harlan | Maxwell Glanville |
 | Harold Carver | Milton Williams |
@@ -54,7 +236,15 @@ sources:
 | Mathew Jeffers | Josh White |
 | Mr. Burns | Sam Gilman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -81,23 +271,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Ben Ross Berenberg |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Herbert Rudley |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

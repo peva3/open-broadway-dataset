@@ -1,30 +1,459 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3800"
 title: "Camelot"
 slug: "camelot-1981"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1981-11-15"
-closing_date: "1982-01-02"
-preview_date: null
-performances: 57
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Winter Garden Theatre"
-  city: "New York"
-  id: "7070"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1981-11-15"
+  closing: "1982-01-02"
+counts:
+  previews: null
+  performances: 57
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Winter Garden Theatre (Broadway)"
+      city: "New York"
+      start: "1981-11-15"
+      end: "1982-01-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sir Sagramore"
+      performer: "Andy McAvin"
+      person_id: "4887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ann Neville"
+      person_id: "5374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Pellinore"
+      performer: "Barrie Ingham"
+      person_id: "8496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bjarne Buchtrup"
+      person_id: "11673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bruce Sherman"
+      person_id: "13246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Craig Mason"
+      person_id: "19978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "D Paul Shannon"
+      person_id: "20363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dale Kristien"
+      person_id: "20529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Debra Dickinson"
+      person_id: "22728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elaine Barnes"
+      person_id: "28844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ellyn Arons"
+      person_id: "30126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gary Wales"
+      person_id: "37781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Knight of the Investiture"
+      performer: "Jack Starkey"
+      person_id: "50679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merlyn"
+      performer: "James Valentine"
+      person_id: "52240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jeanne Caryl"
+      person_id: "53944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joel Sager"
+      person_id: "56610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "\"iii\" John Doyle"
+      person_id: "57303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kathy Flynn McGrath"
+      person_id: "62718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kelby Kirk"
+      person_id: "63040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Knight of the Investiture"
+      performer: "Ken Henley"
+      person_id: "63163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lauren Lipson"
+      person_id: "65079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lorraine Lazarus"
+      person_id: "68743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marie Berry"
+      person_id: "73351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mariellen Sereduke"
+      person_id: "73780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guenevere"
+      performer: "Meg Bussert"
+      person_id: "77939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Melanie Clements"
+      person_id: "78036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nicki Wood"
+      person_id: "84733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Norb Joerder"
+      person_id: "85238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Norbert Joerder"
+      person_id: "85245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Sybil"
+      performer: "Patrice Pickering"
+      person_id: "86909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Sagramore's Squire"
+      performer: "Randy Morgan"
+      person_id: "91384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mordred"
+      performer: "Richard Backus"
+      person_id: "92486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur"
+      performer: "Richard Harris"
+      person_id: "92796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Arthur"
+      performer: "Richard Harris"
+      person_id: "92797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Dinadin's Squire"
+      performer: "Richard Maxon"
+      person_id: "92968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lancelot Du Lac"
+      performer: "Richard Muenz"
+      person_id: "92996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Molnar"
+      person_id: "94558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ronald Bennett Stratton"
+      person_id: "95727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Anne"
+      performer: "Sally Williams"
+      person_id: "98003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Steve Osborn"
+      person_id: "101564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom"
+      performer: "Thor Fields"
+      person_id: "104842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friar"
+      performer: "Vincenzo Prestia"
+      person_id: "107497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Lionel"
+      performer: "William James"
+      person_id: "110947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Dinadan"
+      performer: "William Parry"
+      person_id: "111294"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "musical director"
+      name: "Franz Allers"
+      person_id: "36242"
+    - department: "music"
+      role: "composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "music"
+      role: "orchestrator"
+      name: "Phil Lang"
+      person_id: "89592"
+    - department: "music"
+      role: "conductor"
+      name: "Terry James"
+      person_id: "103553"
+    - department: "direction"
+      role: "choreographer"
+      name: "Buddy Schwab"
+      person_id: "13440"
+    - department: "direction"
+      role: "director"
+      name: "Frank Dunlop"
+      person_id: "35405"
+    - department: "design"
+      role: "costume designer"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
+      role: "lighting designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+  producers:
+    - role: "producer"
+      name: "Mike Merrick"
+      person_id: "79616"
+  crew:
+    - role: "production stage manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "stage manager"
+      name: "Steven Adler"
+      person_id: "101615"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Camelot (musical)"
+  url: "https://en.wikipedia.org/wiki/Camelot_%28musical%29"
+  pageid: 435750
+  match_score: 11
+  summary: "Camelot is a musical with music by Frederick Loewe and lyrics and a book by Alan Jay Lerner. It is based on the legend of King Arthur as adapted from the 1958 novel The Once and Future King by T. H. White.\nThe original 1960 production, directed by Moss Hart with orchestrations by Robert Russell Bennett and Philip J. Lang, ran on Broadway for 873 performances, winning four Tony Awards. It starred Richard Burton as Arthur, Julie Andrews as Guenevere, and Robert Goulet as Lancelot. \nIt spawned several notable productions including four Broadway revivals and a 1967 film adaptation. The 2023 Broadway revival featured a revised book by Aaron Sorkin.\nThe musical has become associated with the Presidency of John F. Kennedy, which is sometimes called the \"Camelot Era\", because of an interview with Jackie Kennedy in which she compared her husband's presidency to King Arthur's reign, specifically mentioning his fondness for the musical and particularly the closing lyrics of the eponymous final song."
+  plot: "In the 1981 revision of the stage musical, the action starts at the end of the plot as Arthur is about to fight Mordred. Arthur asks that Merlin take his memory back to the beginning and the rest of the musical is told in  flashback from this frame story. This was a device adopted from the 1967 film adaptation. The 1981 revision also changes the sequence of some scenes especially in Act II. What follows is a synopsis of the original 1960 version."
+  awards_text: "Source: IBDB"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Camelot
 
 *Revival musical · opened 15 November 1981 at the Winter Garden Theatre (Broadway), New York*
+
+## Summary
+
+Camelot is a musical with music by Frederick Loewe and lyrics and a book by Alan Jay Lerner. It is based on the legend of King Arthur as adapted from the 1958 novel The Once and Future King by T. H. White.
+The original 1960 production, directed by Moss Hart with orchestrations by Robert Russell Bennett and Philip J. Lang, ran on Broadway for 873 performances, winning four Tony Awards. It starred Richard Burton as Arthur, Julie Andrews as Guenevere, and Robert Goulet as Lancelot. 
+It spawned several notable productions including four Broadway revivals and a 1967 film adaptation. The 2023 Broadway revival featured a revised book by Aaron Sorkin.
+The musical has become associated with the Presidency of John F. Kennedy, which is sometimes called the "Camelot Era", because of an interview with Jackie Kennedy in which she compared her husband's presidency to King Arthur's reign, specifically mentioning his fondness for the musical and particularly the closing lyrics of the eponymous final song.
 
 ## Run
 
@@ -34,26 +463,57 @@ sources:
 | Previewed from | — |
 | Closed | 1982-01-02 |
 | Performances | 57 |
-| Theatre | Winter Garden Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Winter Garden Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Arthur | Richard Harris |
-| Ensemble | "iii" John Doyle, Ann Neville, Bjarne Buchtrup, Bruce Sherman, Craig Mason, D Paul Shannon, Dale Kristien, Debra Dickinson, Elaine Barnes, Jeanne Caryl, Joel Sager, Kathy Flynn McGrath, Kelby Kirk, Lauren Lipson, Lorraine Lazarus, Marie Berry, Mariellen Sereduke, Melanie Clements, Nicki Wood, Norb Joerder, Norbert Joerder, Robert Molnar, Ronald Bennett Stratton, Steve Osborn |
+| Ensemble | Steve Osborn |
+| Ensemble | Bjarne Buchtrup |
+| Ensemble | Bruce Sherman |
+| Ensemble | Craig Mason |
+| Ensemble | D Paul Shannon |
+| Ensemble | Dale Kristien |
+| Ensemble | Debra Dickinson |
+| Ensemble | Elaine Barnes |
+| Ensemble | Ann Neville |
+| Ensemble | Jeanne Caryl |
+| Ensemble | Joel Sager |
+| Ensemble | "iii" John Doyle |
+| Ensemble | Kathy Flynn McGrath |
+| Ensemble | Kelby Kirk |
+| Ensemble | Lauren Lipson |
+| Ensemble | Lorraine Lazarus |
+| Ensemble | Marie Berry |
+| Ensemble | Mariellen Sereduke |
+| Ensemble | Melanie Clements |
+| Ensemble | Nicki Wood |
+| Ensemble | Norb Joerder |
+| Ensemble | Norbert Joerder |
+| Ensemble | Robert Molnar |
+| Ensemble | Ronald Bennett Stratton |
 | Friar | Vincenzo Prestia |
 | Guenevere | Meg Bussert |
 | King Arthur | Richard Harris |
 | King Pellinore | Barrie Ingham |
-| Knight of the Investiture | Jack Starkey, Ken Henley |
+| Knight of the Investiture | Jack Starkey |
+| Knight of the Investiture | Ken Henley |
 | Lady Anne | Sally Williams |
 | Lady Sybil | Patrice Pickering |
 | Lancelot Du Lac | Richard Muenz |
 | Merlyn | James Valentine |
 | Mordred | Richard Backus |
-| Performer | Ellyn Arons, Gary Wales |
+| Performer | Ellyn Arons |
+| Performer | Gary Wales |
 | Sir Dinadan | William Parry |
 | Sir Dinadin's Squire | Richard Maxon |
 | Sir Lionel | William James |
@@ -61,7 +521,11 @@ sources:
 | Sir Sagramore's Squire | Randy Morgan |
 | Tom | Thor Fields |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -101,6 +565,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Alan Hall |
 | stage manager | Steven Adler |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -108,17 +576,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | musical coordinator | Robert Kreis |
 | source material (based on novel) | T H White |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In the 1981 revision of the stage musical, the action starts at the end of the plot as Arthur is about to fight Mordred. Arthur asks that Merlin take his memory back to the beginning and the rest of the musical is told in  flashback from this frame story. This was a device adopted from the 1967 film adaptation. The 1981 revision also changes the sequence of some scenes especially in Act II. What follows is a synopsis of the original 1960 version.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Camelot (musical)](https://en.wikipedia.org/wiki/Camelot_%28musical%29) (CC BY-SA).

@@ -1,25 +1,137 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11515"
 title: "Sexaholix"
 slug: "sexaholix-2003"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2003-11-11"
-closing_date: "2003-12-07"
-preview_date: null
-performances: 28
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2003-11-11"
+  closing: "2003-12-07"
+counts:
+  previews: null
+  performances: 28
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "2003-11-11"
+      end: "2003-12-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performers"
+      performer: "John Leguizamo"
+      person_id: "57967"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Peter Askin"
+      person_id: "89004"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "sound designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+  producers:
+    - role: "producer"
+      name: "Tate Entertainment Group"
+      person_id: "103110"
+  crew:
+    - role: "production stage manager"
+      name: "Arabella Powell"
+      person_id: "6431"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2003-11-16"
+  last_week: "2003-12-07"
+  weeks: 4
+  total_gross: 990923
+  total_attendance: 20224
+  total_performances: 28
+  average_ticket: 49.0
+  average_capacity_pct: 41.1
+  best_week: "2003-12-07"
+  best_week_gross: 293715
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2003-11-16"
+      gross: 217067
+      attendance: 4766
+      capacity_pct: 38.75
+      performances: 7
+    - week: "2003-11-23"
+      gross: 219103
+      attendance: 4486
+      capacity_pct: 36.47
+      performances: 7
+    - week: "2003-11-30"
+      gross: 261038
+      attendance: 5158
+      capacity_pct: 41.94
+      performances: 7
+    - week: "2003-12-07"
+      gross: 293715
+      attendance: 5814
+      capacity_pct: 47.27
+      performances: 7
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Sexaholix
@@ -34,8 +146,14 @@ sources:
 | Previewed from | — |
 | Closed | 2003-12-07 |
 | Performances | 28 |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +161,15 @@ sources:
 | --- | --- |
 | Performers | John Leguizamo |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -72,6 +198,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Arabella Powell |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -80,17 +210,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | John Leguizamo |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 4 |
+| First report | 2003-11-16 |
+| Last report | 2003-12-07 |
+| Total gross | $990,923 |
+| Paid attendance | 20,224 |
+| Reported performances | 28 |
+| Average ticket | $49.00 |
+| Average capacity | 41.1% |
+| Best week | 2003-12-07 · $293,715 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

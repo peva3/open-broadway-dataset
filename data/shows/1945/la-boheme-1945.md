@@ -1,25 +1,248 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321910"
 title: "La Bohème"
 slug: "la-boheme-1945"
+aliases: []
 show_type: "opera"
 production_type: "revival"
-opening_date: "1945-09-29"
-closing_date: "1946-05-26"
-preview_date: null
-performances: 7
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "City Center"
-  city: "New York"
-  id: "7191"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1945-09-29"
+  closing: "1946-05-26"
+counts:
+  previews: null
+  performances: 7
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "City Center"
+      city: "New York"
+      start: "1945-09-29"
+      end: "1946-05-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mimi"
+      performer: "Alice Ribeiro"
+      person_id: "3440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schaunard"
+      performer: "Arthur Newman"
+      person_id: "7203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colline"
+      performer: "Carlton Gauld"
+      person_id: "14565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcello"
+      performer: "Daniel Duno"
+      person_id: "20902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benoit"
+      performer: "Emile Renan"
+      person_id: "30617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcello"
+      performer: "Enzo Mascherini"
+      person_id: "31075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colline"
+      performer: "Gean Greenwell"
+      person_id: "37863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benoit"
+      performer: "George Lipton"
+      person_id: "39042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rodolfo"
+      performer: "Giulio Gari"
+      person_id: "40689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musetta"
+      performer: "Helen George"
+      person_id: "45208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alcindoro"
+      performer: "Hubert Norville"
+      person_id: "47616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mimi"
+      performer: "Irma Gonzalez"
+      person_id: "48667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colline"
+      performer: "James Pease"
+      person_id: "52020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcello"
+      performer: "John DeSurra"
+      person_id: "57252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musetta"
+      performer: "Lillian Fawcette"
+      person_id: "67362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mimi"
+      performer: "Lucille Manners"
+      person_id: "69917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musetta"
+      performer: "Nadine Ray"
+      person_id: "83312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musetta"
+      performer: "Natalie Bodanya"
+      person_id: "83787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Parpignol"
+      performer: "Nathaniel Sprinzena"
+      person_id: "83976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rodolfo"
+      performer: "Eugene Conley"
+      person_id: "90500"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Giacomo Puccini"
+      person_id: "40407"
+    - department: "music"
+      role: "musical director"
+      name: "Thomas Martin"
+      person_id: "104632"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Sally Stanfield"
+      person_id: "97988"
+    - department: "design"
+      role: "scenic designer"
+      name: "HA Condell"
+      person_id: "42755"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # La Bohème
@@ -34,24 +257,45 @@ sources:
 | Previewed from | — |
 | Closed | 1946-05-26 |
 | Performances | 7 |
-| Theatre | City Center |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | City Center, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Alcindoro | Hubert Norville |
-| Benoit | Emile Renan, George Lipton |
-| Colline | Carlton Gauld, Gean Greenwell, James Pease |
-| Marcello | Daniel Duno, Enzo Mascherini, John DeSurra |
-| Mimi | Alice Ribeiro, Irma Gonzalez, Lucille Manners |
-| Musetta | Helen George, Lillian Fawcette, Nadine Ray, Natalie Bodanya |
+| Benoit | Emile Renan |
+| Benoit | George Lipton |
+| Colline | Carlton Gauld |
+| Colline | Gean Greenwell |
+| Colline | James Pease |
+| Marcello | Daniel Duno |
+| Marcello | Enzo Mascherini |
+| Marcello | John DeSurra |
+| Mimi | Alice Ribeiro |
+| Mimi | Irma Gonzalez |
+| Mimi | Lucille Manners |
+| Musetta | Helen George |
+| Musetta | Lillian Fawcette |
+| Musetta | Nadine Ray |
+| Musetta | Natalie Bodanya |
 | Parpignol | Nathaniel Sprinzena |
-| Rodolfo | Eugene Conley, Giulio Gari |
+| Rodolfo | Giulio Gari |
+| Rodolfo | Eugene Conley |
 | Schaunard | Arthur Newman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -72,6 +316,18 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | HA Condell |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -79,18 +335,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | libretto | Luigi Illica |
 | source material (based on material) | Henri Murger |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

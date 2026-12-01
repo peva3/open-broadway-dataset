@@ -1,31 +1,466 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4765"
 title: "Georgy"
 slug: "georgy-1970"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1970-02-26"
-closing_date: "1970-02-28"
-preview_date: null
-performances: 4
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Winter Garden Theatre"
-  city: "London"
-  id: "5090"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1970-02-26"
+  closing: "1970-02-28"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Winter Garden Theatre"
+        city: "London"
+        start: "1970-02-26"
+        end: "1970-02-28"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Allan Sobek"
+      person_id: "3716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Anthony Marciona"
+      person_id: "6211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Arthur Faria"
+      person_id: "6989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest / Londoner / Etc."
+      performer: "Barbara Monte Britton"
+      person_id: "8330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgy"
+      performer: "Carol Prandis"
+      person_id: "14803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charlie Goeddertz"
+      person_id: "17213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Health Officer"
+      performer: "Cynthia Latham"
+      person_id: "20213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Del Horstmann"
+      person_id: "22820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Dewey Golkin"
+      person_id: "23216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgy"
+      performer: "Dilys Watling"
+      person_id: "23587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Don Jay"
+      person_id: "23996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Donna Sands"
+      person_id: "24480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Geoff Leon"
+      person_id: "38172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peg"
+      performer: "Helena Carroll"
+      person_id: "45722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Jackie Paris"
+      person_id: "50826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jane Karel"
+      person_id: "52637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Jeffrey Golkin"
+      person_id: "54295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Jill Streisant"
+      person_id: "55408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jos"
+      performer: "John Castle"
+      person_id: "57102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Leamington"
+      performer: "John O'Leary"
+      person_id: "58258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Johnny Welch"
+      person_id: "58980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kathryn Doby"
+      person_id: "62608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Kelley Boa"
+      person_id: "63046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ted"
+      performer: "Louis Beachner"
+      person_id: "68994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Margot Head"
+      person_id: "72879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Jane Houdina"
+      person_id: "75904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Zahn"
+      person_id: "76357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meredith"
+      performer: "Melissa Hart"
+      person_id: "78102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michon Peacock"
+      person_id: "79466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Mona Daleo"
+      person_id: "81593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peg"
+      performer: "Myra Carter"
+      person_id: "83118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest / Londoner / Etc."
+      performer: "Neil Jones"
+      person_id: "84135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Patricia Garland"
+      person_id: "86987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest / Londoner / Etc."
+      performer: "Pi Douglass"
+      person_id: "90131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Regina Lynn"
+      person_id: "91997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Quarry"
+      person_id: "93064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rick Atwell"
+      person_id: "93308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Roger Morgan"
+      person_id: "95434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sal Pernice"
+      person_id: "97835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sherry Durham"
+      person_id: "99818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Leamington"
+      performer: "Stephen Elliott"
+      person_id: "101254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Susan Goeppinger"
+      person_id: "102095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tony Stevens"
+      person_id: "105971"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Carole Bayer"
+      person_id: "14856"
+    - department: "music"
+      role: "orchestrator"
+      name: "Eddie Sauter"
+      person_id: "26814"
+    - department: "music"
+      role: "musical director"
+      name: "Elliot Lawrence"
+      person_id: "30056"
+    - department: "music"
+      role: "composer"
+      name: "George Fischoff"
+      person_id: "38720"
+    - department: "music"
+      role: "associate conductor"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Marvin Laird"
+      person_id: "75475"
+    - department: "direction"
+      role: "choreographer"
+      name: "Howard Jeffrey"
+      person_id: "47444"
+    - department: "direction"
+      role: "director"
+      name: "Peter Hunt"
+      person_id: "89233"
+    - department: "design"
+      role: "hair designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "associate designer"
+      name: "John H Doepp"
+      person_id: "57618"
+    - department: "design"
+      role: "costume designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+  producers:
+    - role: "producer"
+      name: "Fred Coe"
+      person_id: "36352"
+    - role: "assistant to the producer"
+      name: "Nancy Simmons"
+      person_id: "83590"
+  crew:
+    - role: "assistant stage manager"
+      name: "Lynn Montgomery"
+      person_id: "70459"
+    - role: "stage manager"
+      name: "Philip Mandelker"
+      person_id: "89785"
+    - role: "production manager"
+      name: "Porter Van Zandt"
+      person_id: "90351"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Georgy (musical)"
+  url: "https://en.wikipedia.org/wiki/Georgy_%28musical%29"
+  pageid: 9937006
+  match_score: 8
+  summary: "Georgy is a musical with a book by Tom Mankiewicz, lyrics by Carole Bayer Sager (listed as 'Carole Bayer'), and music by George Fischoff. The story is based on the Margaret Forster novel Georgy Girl and the subsequent 1966 film adaptation,"
+  plot: "The show tells the story of awkward, overweight, dowdy music teacher Georgy; her beautiful, self-centered roommate Meredith; Meredith's ne'er-do-well boyfriend Jos; and widower James Leamington, Georgy's father's wealthy employer, who has a lustful eye on the full-figured girl. When Meredith becomes pregnant, an overjoyed Georgy prepares for the blessed event, and soon after finds herself the baby's caregiver when the irresponsible Meredith disappears with a new beau. Georgy and Jos settle into an unlikely relationship threatened by his need to be independent, ultimately forcing Georgy to make a decision based on what's best for the child rather than her own needs and desires."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Georgy
 
 *Original musical · opened 26 February 1970 at the Winter Garden Theatre, London*
+
+## Summary
+
+Georgy is a musical with a book by Tom Mankiewicz, lyrics by Carole Bayer Sager (listed as 'Carole Bayer'), and music by George Fischoff. The story is based on the Margaret Forster novel Georgy Girl and the subsequent 1966 film adaptation,
 
 ## Run
 
@@ -35,26 +470,72 @@ sources:
 | Previewed from | — |
 | Closed | 1970-02-28 |
 | Performances | 4 |
-| Theatre | Winter Garden Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Winter Garden Theatre | London | 1970-02-26 | 1970-02-28 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Child | Anthony Marciona, Dewey Golkin, Donna Sands, Jackie Paris, Jeffrey Golkin, Jill Streisant, Johnny Welch, Kelley Boa, Mona Daleo, Roger Morgan |
-| Ensemble | Allan Sobek, Arthur Faria, Charlie Goeddertz, Jane Karel, Kathryn Doby, Margot Head, Mary Jane Houdina, Mary Zahn, Michon Peacock, Patricia Garland, Richard Quarry, Rick Atwell, Sal Pernice, Sherry Durham, Tony Stevens |
-| Georgy | Carol Prandis, Dilys Watling |
+| Child | Dewey Golkin |
+| Child | Donna Sands |
+| Child | Jackie Paris |
+| Child | Jeffrey Golkin |
+| Child | Jill Streisant |
+| Child | Johnny Welch |
+| Child | Anthony Marciona |
+| Child | Kelley Boa |
+| Child | Mona Daleo |
+| Child | Roger Morgan |
+| Ensemble | Tony Stevens |
+| Ensemble | Charlie Goeddertz |
+| Ensemble | Allan Sobek |
+| Ensemble | Jane Karel |
+| Ensemble | Kathryn Doby |
+| Ensemble | Arthur Faria |
+| Ensemble | Margot Head |
+| Ensemble | Mary Jane Houdina |
+| Ensemble | Mary Zahn |
+| Ensemble | Michon Peacock |
+| Ensemble | Patricia Garland |
+| Ensemble | Richard Quarry |
+| Ensemble | Rick Atwell |
+| Ensemble | Sal Pernice |
+| Ensemble | Sherry Durham |
+| Georgy | Carol Prandis |
+| Georgy | Dilys Watling |
 | Health Officer | Cynthia Latham |
-| James Leamington | John O'Leary, Stephen Elliott |
+| James Leamington | Stephen Elliott |
+| James Leamington | John O'Leary |
 | Jos | John Castle |
 | Meredith | Melissa Hart |
-| Party Guest / Londoner / Etc. | Barbara Monte Britton, Neil Jones, Pi Douglass |
-| Peg | Helena Carroll, Myra Carter |
-| Singer | Del Horstmann, Don Jay, Geoff Leon, Regina Lynn, Susan Goeppinger |
+| Party Guest / Londoner / Etc. | Barbara Monte Britton |
+| Party Guest / Londoner / Etc. | Neil Jones |
+| Party Guest / Londoner / Etc. | Pi Douglass |
+| Peg | Helena Carroll |
+| Peg | Myra Carter |
+| Singer | Susan Goeppinger |
+| Singer | Del Horstmann |
+| Singer | Don Jay |
+| Singer | Geoff Leon |
+| Singer | Regina Lynn |
 | Ted | Louis Beachner |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -103,6 +584,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production manager | Porter Van Zandt |
 | stage manager | Philip Mandelker |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -119,18 +604,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on screenplay) | Peter Nichols |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The show tells the story of awkward, overweight, dowdy music teacher Georgy; her beautiful, self-centered roommate Meredith; Meredith's ne'er-do-well boyfriend Jos; and widower James Leamington, Georgy's father's wealthy employer, who has a lustful eye on the full-figured girl. When Meredith becomes pregnant, an overjoyed Georgy prepares for the blessed event, and soon after finds herself the baby's caregiver when the irresponsible Meredith disappears with a new beau. Georgy and Jos settle into an unlikely relationship threatened by his need to be independent, ultimately forcing Georgy to make a decision based on what's best for the child rather than her own needs and desires.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is in London, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Georgy (musical)](https://en.wikipedia.org/wiki/Georgy_%28musical%29) (CC BY-SA).

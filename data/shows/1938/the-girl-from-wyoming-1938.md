@@ -1,25 +1,257 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322175"
 title: "The Girl from Wyoming"
 slug: "the-girl-from-wyoming-1938"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1938-10-29"
-closing_date: "1939-01-22"
-preview_date: null
-performances: 86
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "American Music Hall"
-  city: "New York"
-  id: "7126"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1938-10-29"
+  closing: "1939-01-22"
+counts:
+  previews: null
+  performances: 86
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "American Music Hall"
+      city: "New York"
+      start: "1938-10-29"
+      end: "1939-01-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Cow Hand"
+      performer: "Alfred Brower"
+      person_id: "2882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chiquori"
+      performer: "Anne Hunter"
+      person_id: "5837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff Peters"
+      performer: "Billy M Greene"
+      person_id: "11567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cow Hand"
+      performer: "Bruce Gordon"
+      person_id: "13173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alkali"
+      performer: "Donald MacDonald"
+      person_id: "24308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cow Hand"
+      performer: "Duncan Baldwin"
+      person_id: "25924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcy Desmond"
+      performer: "George Petrie"
+      person_id: "39242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cow Belle"
+      performer: "Irene Mann"
+      person_id: "48498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender"
+      performer: "Jack Goldie"
+      person_id: "50275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cow Hand"
+      performer: "Jack Riley"
+      person_id: "50605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cow Belle"
+      performer: "Jackie Susanne"
+      person_id: "50835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pedro"
+      performer: "James Russo"
+      person_id: "52109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Girl from Wyoming"
+      performer: "June Walker"
+      person_id: "61514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cow Belle"
+      performer: "Mary La Roche"
+      person_id: "75967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Longwood"
+      performer: "Nellie Thorne"
+      person_id: "84357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cow Hand"
+      performer: "Norman Barcliff"
+      person_id: "85356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Longwood"
+      performer: "Philip Huston"
+      person_id: "89749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cow Belle"
+      performer: "Polly Smiley"
+      person_id: "90315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cow Belle"
+      performer: "Ruth Mann"
+      person_id: "97290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cow Belle"
+      performer: "Sherrand Pollard"
+      person_id: "99805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sleepy"
+      performer: "Tony Kraber"
+      person_id: "105912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cow Hand"
+      performer: "Walter Smith"
+      person_id: "109315"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Robert Ross"
+      person_id: "94755"
+    - department: "design"
+      role: "scenic designer"
+      name: "Eugene B Dunkel"
+      person_id: "32307"
+  producers:
+    - role: "producer"
+      name: "John Krimsky"
+      person_id: "57909"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Girl from Wyoming
@@ -34,8 +266,14 @@ sources:
 | Previewed from | — |
 | Closed | 1939-01-22 |
 | Performances | 86 |
-| Theatre | American Music Hall |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | American Music Hall, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,8 +283,18 @@ sources:
 | Bartender | Jack Goldie |
 | Ben Longwood | Philip Huston |
 | Chiquori | Anne Hunter |
-| Cow Belle | Irene Mann, Jackie Susanne, Mary La Roche, Polly Smiley, Ruth Mann, Sherrand Pollard |
-| Cow Hand | Alfred Brower, Bruce Gordon, Duncan Baldwin, Jack Riley, Norman Barcliff, Walter Smith |
+| Cow Belle | Irene Mann |
+| Cow Belle | Jackie Susanne |
+| Cow Belle | Mary La Roche |
+| Cow Belle | Polly Smiley |
+| Cow Belle | Ruth Mann |
+| Cow Belle | Sherrand Pollard |
+| Cow Hand | Walter Smith |
+| Cow Hand | Bruce Gordon |
+| Cow Hand | Duncan Baldwin |
+| Cow Hand | Alfred Brower |
+| Cow Hand | Jack Riley |
+| Cow Hand | Norman Barcliff |
 | Marcy Desmond | George Petrie |
 | Mrs. Longwood | Nellie Thorne |
 | Pedro | James Russo |
@@ -54,7 +302,15 @@ sources:
 | Sleepy | Tony Kraber |
 | The Girl from Wyoming | June Walker |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -74,18 +330,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | John Krimsky |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

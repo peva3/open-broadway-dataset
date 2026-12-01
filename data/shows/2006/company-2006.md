@@ -1,30 +1,497 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-10737"
 title: "Company"
 slug: "company-2006"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "2006-11-29"
-closing_date: "2007-07-01"
-preview_date: null
-performances: 246
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2006-11-29"
+  closing: "2007-07-01"
+counts:
+  previews: null
+  performances: 246
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "2006-11-29"
+      end: "2007-07-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Susan"
+      performer: "Amy Justman"
+      person_id: "4384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marta"
+      performer: "Angel Desai"
+      person_id: "4927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joanne"
+      performer: "Barbara Walsh"
+      person_id: "8411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul"
+      performer: "Brandon J Ellis"
+      person_id: "12655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry"
+      performer: "Bruce Sabath"
+      person_id: "13242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry"
+      performer: "David Michael Garry"
+      person_id: "22063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "April"
+      performer: "Elizabeth Stanley"
+      person_id: "29758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David"
+      performer: "Fred Rose"
+      person_id: "36619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amy"
+      performer: "Heather Laws"
+      person_id: "44869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "Jason Ostrowski"
+      person_id: "53168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amy"
+      performer: "Jessica Wright"
+      person_id: "55216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "April"
+      performer: "Katrina Yaukey"
+      person_id: "62791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry"
+      performer: "Keith Buterbaugh"
+      person_id: "62964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kathy"
+      performer: "Kelly Jeanne Grant"
+      person_id: "63089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah"
+      performer: "Kristin Huffman"
+      person_id: "64155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenny"
+      performer: "Leenya Rideout"
+      person_id: "65778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "Matt Castle"
+      person_id: "76559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert"
+      performer: "Raul Esparza"
+      person_id: "91447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joanne"
+      performer: "Renee Bang Allen"
+      person_id: "92174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul"
+      performer: "Robert Cunningham"
+      person_id: "93941"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "resident music supervisor"
+      name: "Lynne Shankel"
+      person_id: "70517"
+    - department: "music"
+      role: "musical supervisor"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
+    - department: "music"
+      role: "composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "direction"
+      role: "associate director"
+      name: "Adam John Hunter"
+      person_id: "794"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "John Doyle"
+      person_id: "57301"
+    - department: "design"
+      role: "sound designer"
+      name: "Andrew Keister"
+      person_id: "4733"
+    - department: "design"
+      role: "make-up designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Bradley Clements"
+      person_id: "12609"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Josh Zangen"
+      person_id: "60336"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Mary Hamrick"
+      person_id: "75835"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Michael Bogden"
+      person_id: "78478"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Paul Miller"
+      person_id: "87847"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Sidney Shannon"
+      person_id: "100167"
+    - department: "design"
+      role: "lighting designer"
+      name: "Thomas C Hase"
+      person_id: "104378"
+  producers:
+    - role: "producer"
+      name: "Thomas Viertel"
+      person_id: "104792"
+  crew:
+    - role: "assistant stage manager"
+      name: "Claudia Lynch"
+      person_id: "18849"
+    - role: "production stage manager"
+      name: "Gary Mickelson"
+      person_id: "37743"
+    - role: "production manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "stage manager"
+      name: "Newton Cole"
+      person_id: "84499"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2006-11-05"
+  last_week: "2007-07-01"
+  weeks: 34
+  total_gross: 11789171
+  total_attendance: 172450
+  total_performances: 238
+  average_ticket: 68.36
+  average_capacity_pct: 60.5
+  best_week: "2006-12-31"
+  best_week_gross: 613894
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2006-11-05"
+      gross: 396816
+      attendance: 5926
+      capacity_pct: 70.01
+      performances: 0
+    - week: "2006-11-12"
+      gross: 440722
+      attendance: 6583
+      capacity_pct: 77.78
+      performances: 0
+    - week: "2006-11-19"
+      gross: 432950
+      attendance: 6359
+      capacity_pct: 75.13
+      performances: 0
+    - week: "2006-11-26"
+      gross: 428378
+      attendance: 5932
+      capacity_pct: 70.09
+      performances: 0
+    - week: "2006-12-03"
+      gross: 435511
+      attendance: 6001
+      capacity_pct: 70.9
+      performances: 6
+    - week: "2006-12-17"
+      gross: 536434
+      attendance: 7180
+      capacity_pct: 84.83
+      performances: 8
+    - week: "2006-12-24"
+      gross: 410224
+      attendance: 5017
+      capacity_pct: 59.7
+      performances: 8
+    - week: "2006-12-31"
+      gross: 613894
+      attendance: 7302
+      capacity_pct: 87.26
+      performances: 8
+    - week: "2007-01-07"
+      gross: 424132
+      attendance: 5860
+      capacity_pct: 70.03
+      performances: 8
+    - week: "2007-01-14"
+      gross: 420627
+      attendance: 5561
+      capacity_pct: 66.46
+      performances: 8
+    - week: "2007-01-21"
+      gross: 390022
+      attendance: 5230
+      capacity_pct: 62.5
+      performances: 8
+    - week: "2007-01-28"
+      gross: 374198
+      attendance: 5072
+      capacity_pct: 60.61
+      performances: 8
+    - week: "2007-02-04"
+      gross: 313819
+      attendance: 4459
+      capacity_pct: 53.29
+      performances: 8
+    - week: "2007-02-11"
+      gross: 359535
+      attendance: 4856
+      capacity_pct: 58.03
+      performances: 8
+    - week: "2007-02-18"
+      gross: 388279
+      attendance: 5506
+      capacity_pct: 65.8
+      performances: 8
+    - week: "2007-02-25"
+      gross: 380104
+      attendance: 5759
+      capacity_pct: 68.82
+      performances: 8
+    - week: "2007-03-04"
+      gross: 312745
+      attendance: 4684
+      capacity_pct: 55.98
+      performances: 8
+    - week: "2007-03-11"
+      gross: 327325
+      attendance: 4787
+      capacity_pct: 57.21
+      performances: 8
+    - week: "2007-03-18"
+      gross: 331414
+      attendance: 5219
+      capacity_pct: 62.37
+      performances: 8
+    - week: "2007-03-25"
+      gross: 314585
+      attendance: 4731
+      capacity_pct: 56.54
+      performances: 8
+    - week: "2007-04-01"
+      gross: 253502
+      attendance: 3963
+      capacity_pct: 47.36
+      performances: 8
+    - week: "2007-04-08"
+      gross: 305732
+      attendance: 5091
+      capacity_pct: 60.84
+      performances: 8
+    - week: "2007-04-15"
+      gross: 250250
+      attendance: 3896
+      capacity_pct: 46.56
+      performances: 8
+    - week: "2007-04-22"
+      gross: 254023
+      attendance: 3939
+      capacity_pct: 47.07
+      performances: 8
+    - week: "2007-04-29"
+      gross: 218615
+      attendance: 3428
+      capacity_pct: 40.97
+      performances: 8
+    - week: "2007-05-06"
+      gross: 222412
+      attendance: 3526
+      capacity_pct: 42.14
+      performances: 8
+    - week: "2007-05-13"
+      gross: 233902
+      attendance: 3612
+      capacity_pct: 43.16
+      performances: 8
+    - week: "2007-05-20"
+      gross: 256974
+      attendance: 3854
+      capacity_pct: 46.06
+      performances: 8
+    - week: "2007-05-27"
+      gross: 255239
+      attendance: 4175
+      capacity_pct: 49.89
+      performances: 8
+    - week: "2007-06-03"
+      gross: 226729
+      attendance: 3628
+      capacity_pct: 43.36
+      performances: 8
+    - week: "2007-06-10"
+      gross: 225986
+      attendance: 4012
+      capacity_pct: 47.94
+      performances: 8
+    - week: "2007-06-17"
+      gross: 274629
+      attendance: 4820
+      capacity_pct: 57.6
+      performances: 8
+    - week: "2007-06-24"
+      gross: 331306
+      attendance: 5475
+      capacity_pct: 65.43
+      performances: 8
+    - week: "2007-07-01"
+      gross: 448158
+      attendance: 7007
+      capacity_pct: 83.74
+      performances: 8
+wikipedia:
+  title: "Company (musical)"
+  url: "https://en.wikipedia.org/wiki/Company_%28musical%29"
+  pageid: 93096
+  match_score: 8
+  summary: "Company is a musical with music and lyrics by Stephen Sondheim and book by George Furth. The original 1970 production was nominated for a record-setting 14 Tony Awards, winning six. Company was among the first book musicals to deal with contemporary dating, marriage, and divorce, and is a notable example of a concept musical lacking a linear plot. In a series of vignettes, Company follows bachelor Bobby interacting with his married friends, who throw a party for his 35th birthday."
+  plot: "In the early 1990s, Furth and Sondheim revised the libretto, cutting and altering dialogue that had become dated and rewriting the end of act one. This synopsis is based on the revised libretto."
+  awards_text: "Source: Internet Broadway database\n\nSource: Internet Broadway Database\n\nDue to a performer only being allowed to win the Drama League Award for Distinguished Performance once in their lifetime, LuPone wasn't able to be officially nominated again; she was however given an honorable mention for her work in Company."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Company
 
 *Revival musical · opened 29 November 2006 at the Ethel Barrymore Theatre, New York*
+
+## Summary
+
+Company is a musical with music and lyrics by Stephen Sondheim and book by George Furth. The original 1970 production was nominated for a record-setting 14 Tony Awards, winning six. Company was among the first book musicals to deal with contemporary dating, marriage, and divorce, and is a notable example of a concept musical lacking a linear plot. In a series of vignettes, Company follows bachelor Bobby interacting with his married friends, who throw a party for his 35th birthday.
 
 ## Run
 
@@ -34,29 +501,45 @@ sources:
 | Previewed from | — |
 | Closed | 2007-07-01 |
 | Performances | 246 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Amy | Heather Laws, Jessica Wright |
-| April | Elizabeth Stanley, Katrina Yaukey |
+| Amy | Heather Laws |
+| Amy | Jessica Wright |
+| April | Elizabeth Stanley |
+| April | Katrina Yaukey |
 | David | Fred Rose |
-| Harry | David Michael Garry, Keith Buterbaugh |
+| Harry | David Michael Garry |
+| Harry | Keith Buterbaugh |
 | Jenny | Leenya Rideout |
-| Joanne | Barbara Walsh, Renee Bang Allen |
+| Joanne | Barbara Walsh |
+| Joanne | Renee Bang Allen |
 | Kathy | Kelly Jeanne Grant |
 | Larry | Bruce Sabath |
 | Marta | Angel Desai |
-| Paul | Brandon J Ellis, Robert Cunningham |
-| Peter | Jason Ostrowski, Matt Castle |
+| Paul | Brandon J Ellis |
+| Paul | Robert Cunningham |
+| Peter | Jason Ostrowski |
+| Peter | Matt Castle |
 | Robert | Raul Esparza |
 | Sarah | Kristin Huffman |
 | Susan | Amy Justman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -111,6 +594,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Gary Mickelson |
 | stage manager | Newton Cole |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -120,17 +607,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | synthesizer programmer | Randy Cohen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 34 |
+| First report | 2006-11-05 |
+| Last report | 2007-07-01 |
+| Total gross | $11,789,171 |
+| Paid attendance | 172,450 |
+| Reported performances | 238 |
+| Average ticket | $68.36 |
+| Average capacity | 60.5% |
+| Best week | 2006-12-31 · $613,894 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In the early 1990s, Furth and Sondheim revised the libretto, cutting and altering dialogue that had become dated and rewriting the end of act one. This synopsis is based on the revised libretto.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Company (musical)](https://en.wikipedia.org/wiki/Company_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

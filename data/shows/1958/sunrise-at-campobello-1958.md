@@ -1,30 +1,309 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322957"
 title: "Sunrise at Campobello"
 slug: "sunrise-at-campobello-1958"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1958-01-30"
-closing_date: "1959-05-30"
-preview_date: null
-performances: 556
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1958-01-30"
+  closing: "1959-05-30"
+counts:
+  previews: null
+  performances: 556
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1958-01-30"
+      end: "1959-05-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Duffy"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor Alfred E. Smith"
+      performer: "Alan Bunce"
+      person_id: "1775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Sara Delano Roosevelt"
+      performer: "Anne Seymour"
+      person_id: "5911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franklin D. Roosevelt, Jr."
+      performer: "Bert Harris"
+      person_id: "9869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Brimmer"
+      performer: "Clifford Carpenter"
+      person_id: "19064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Speaker"
+      performer: "Edwin Philips"
+      person_id: "28561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie"
+      performer: "Ethel Everett"
+      person_id: "32018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stretcher Bearer"
+      performer: "Floyd Curtis"
+      person_id: "34385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eleanor Roosevelt"
+      performer: "Grace Albertson"
+      person_id: "41392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis McHenry Howe"
+      performer: "Henry Jones"
+      person_id: "46209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Roosevelt"
+      performer: "James Bonnet"
+      person_id: "51232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward"
+      performer: "James Earl Jones"
+      person_id: "51464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Bennet"
+      performer: "James Reese"
+      person_id: "52079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Roosevelt"
+      performer: "Jeffrey Rowland"
+      person_id: "54342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daly"
+      performer: "Jerry Crews"
+      person_id: "54909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie"
+      performer: "Jill André"
+      person_id: "55363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Roosevelt"
+      performer: "Joanna Brown"
+      person_id: "56078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franklin D. Roosevelt, Jr."
+      performer: "Kenneth Kakos"
+      person_id: "63370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eleanor Roosevelt"
+      performer: "Mary Fickett"
+      person_id: "75764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Marguerite (Missy) LeHand"
+      performer: "Mary Welch"
+      person_id: "76328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elliott Roosevelt"
+      performer: "Perry Skaar"
+      person_id: "88950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franklin Delano Roosevelt"
+      performer: "Ralph Bellamy"
+      person_id: "91001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Lassiter"
+      performer: "Richard Robbins"
+      person_id: "93090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Roosevelt"
+      performer: "Roni Dengel"
+      person_id: "95837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Walsh"
+      performer: "Vincent Dowling"
+      person_id: "107414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franklin Calder"
+      performer: "William Fort"
+      person_id: "110624"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Vincent J Donehue"
+      person_id: "107437"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "costume designer"
+      name: "Virginia Volland"
+      person_id: "108058"
+  producers:
+    - role: "producer"
+      name: "Dore Schary"
+      person_id: "24571"
+  crew:
+    - role: "stage manager"
+      name: "Harry Young"
+      person_id: "44530"
+    - role: "production stage manager"
+      name: "Jean Barrere"
+      person_id: "53430"
+    - role: "assistant stage manager"
+      name: "Jerry Crews"
+      person_id: "54909"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Sunrise at Campobello (play)"
+  url: "https://en.wikipedia.org/wiki/Sunrise_at_Campobello_%28play%29"
+  pageid: 6628881
+  match_score: 10
+  summary: "Sunrise at Campobello is a 1958 play by American producer and writer Dore Schary based on U.S. President Franklin Delano Roosevelt's struggle with polio. The film version was released in 1960."
+  plot: "The play starred Ralph Bellamy as Roosevelt. Others in the cast included Henry Jones as Louis Howe, Mary Fickett as Eleanor Roosevelt; Anne Seymour as Sara Delano Roosevelt and, in his Broadway debut, James Earl Jones. Bellamy repeated his role in the film version of the play.\n\nCampobello Island was Roosevelt's summer home in New Brunswick, Canada. Early scenes in the play's actions take place there, where we see Roosevelt afflicted with paralysis of his legs, before the play's story shifts to Roosevelt's home in New York City, where he struggles to overcome the paralysis. The play ends with the 1924 Democratic National Convention speech, which catapulted him back into politics after an absence of several years.\nThe Scenic and Lighting Design were by Ralph Alswang; the costumes by Virginia Volland."
+  awards_text: "Awards\n1958 Tony Award for Best Play\n1958 Tony Award for Best Actor in Play - Ralph Bellamy\n1958 Tony Award for Best Featured Actor in a Play - Henry Jones\n1958 Tony Award for Best Director - Smajo Salcin\nNominations\n1958 Tony Award for Best Featured Actress in a Play - Mary Fickett"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Sunrise at Campobello
 
 *Original play · opened 30 January 1958 at the Cort Theatre (Broadway), New York*
+
+## Summary
+
+Sunrise at Campobello is a 1958 play by American producer and writer Dore Schary based on U.S. President Franklin Delano Roosevelt's struggle with polio. The film version was released in 1960.
 
 ## Run
 
@@ -34,29 +313,39 @@ sources:
 | Previewed from | — |
 | Closed | 1959-05-30 |
 | Performances | 556 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | A Speaker | Edwin Philips |
-| Anna Roosevelt | Joanna Brown, Roni Dengel |
+| Anna Roosevelt | Joanna Brown |
+| Anna Roosevelt | Roni Dengel |
 | Daly | Jerry Crews |
 | Doctor Bennet | James Reese |
 | Duffy | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Edward | James Earl Jones |
-| Eleanor Roosevelt | Grace Albertson, Mary Fickett |
+| Eleanor Roosevelt | Grace Albertson |
+| Eleanor Roosevelt | Mary Fickett |
 | Elliott Roosevelt | Perry Skaar |
 | Franklin Calder | William Fort |
-| Franklin D. Roosevelt, Jr. | Bert Harris, Kenneth Kakos |
+| Franklin D. Roosevelt, Jr. | Kenneth Kakos |
+| Franklin D. Roosevelt, Jr. | Bert Harris |
 | Franklin Delano Roosevelt | Ralph Bellamy |
 | Governor Alfred E. Smith | Alan Bunce |
 | James Roosevelt | James Bonnet |
 | John Roosevelt | Jeffrey Rowland |
 | Louis McHenry Howe | Henry Jones |
-| Marie | Ethel Everett, Jill André |
+| Marie | Ethel Everett |
+| Marie | Jill André |
 | Miss Marguerite (Missy) LeHand | Mary Welch |
 | Mr. Brimmer | Clifford Carpenter |
 | Mr. Lassiter | Richard Robbins |
@@ -64,7 +353,15 @@ sources:
 | Senator Walsh | Vincent Dowling |
 | Stretcher Bearer | Floyd Curtis |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -97,6 +394,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Jean Barrere |
 | stage manager | Harry Young |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -104,17 +405,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to mr. donehue | Robert Livingston |
 | playwright | Dore Schary |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play starred Ralph Bellamy as Roosevelt. Others in the cast included Henry Jones as Louis Howe, Mary Fickett as Eleanor Roosevelt; Anne Seymour as Sara Delano Roosevelt and, in his Broadway debut, James Earl Jones. Bellamy repeated his role in the film version of the play.
+
+Campobello Island was Roosevelt's summer home in New Brunswick, Canada. Early scenes in the play's actions take place there, where we see Roosevelt afflicted with paralysis of his legs, before the play's story shifts to Roosevelt's home in New York City, where he struggles to overcome the paralysis. The play ends with the 1924 Democratic National Convention speech, which catapulted him back into politics after an absence of several years.
+The Scenic and Lighting Design were by Ralph Alswang; the costumes by Virginia Volland.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Sunrise at Campobello (play)](https://en.wikipedia.org/wiki/Sunrise_at_Campobello_%28play%29) (CC BY-SA).

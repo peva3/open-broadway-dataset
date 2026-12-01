@@ -1,25 +1,313 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311561"
 title: "Taller Than A Dwarf"
 slug: "taller-than-a-dwarf-2000"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2000-04-25"
-closing_date: "2000-06-11"
-preview_date: null
-performances: 56
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2000-04-25"
+  closing: "2000-06-11"
+counts:
+  previews: null
+  performances: 56
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "2000-04-25"
+      end: "2000-06-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Enright"
+      performer: "Cynthia Darlow"
+      person_id: "20195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milton"
+      performer: "Dajon Matthews"
+      person_id: "20503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Greg Stuhr"
+      person_id: "41915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Miller"
+      performer: "Jerry Adler"
+      person_id: "54877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Enright"
+      performer: "Joel Rooks"
+      person_id: "56607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Josh Alexander"
+      person_id: "60284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Miller"
+      performer: "Joyce Van+Patten"
+      person_id: "60565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milton"
+      performer: "Marc John Jeffries"
+      person_id: "72012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Shawl"
+      performer: "Marcia Jean Kurtz"
+      person_id: "72160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Shawl"
+      performer: "Marilyn Pasekoff"
+      person_id: "73866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howard Miller"
+      performer: "Matthew Broderick"
+      person_id: "76668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Enright"
+      performer: "Micheal McShane"
+      person_id: "79329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Selma Miller"
+      performer: "Parker Posey"
+      person_id: "86741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Dupar"
+      performer: "Sam Groom"
+      person_id: "98094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Selma Miller"
+      performer: "Valerie Geffner"
+      person_id: "106596"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Alan Arkin"
+      person_id: "1751"
+    - department: "direction"
+      role: "assistant director"
+      name: "Nancy Robillard"
+      person_id: "83582"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Amy Appleyard"
+      person_id: "4332"
+    - department: "design"
+      role: "sound designer"
+      name: "Andrew Keister"
+      person_id: "4733"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Brett Bingman"
+      person_id: "12775"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian Nason"
+      person_id: "12919"
+    - department: "design"
+      role: "special effects designer"
+      name: "Gregory Meeh"
+      person_id: "41991"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Jennifer Vogt"
+      person_id: "54619"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Juliet Ouyoung"
+      person_id: "61283"
+    - department: "design"
+      role: "costume designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tony Walton"
+      person_id: "105987"
+  producers:
+    - role: "associate producer"
+      name: "Meyer Ackerman"
+      person_id: "78361"
+    - role: "producer"
+      name: "Ted Tulchin"
+      person_id: "103299"
+  crew:
+    - role: "production stage manager"
+      name: "Jane Grey"
+      person_id: "52593"
+    - role: "stage manager"
+      name: "William Gilinsky"
+      person_id: "110679"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2000-03-26"
+  last_week: "2000-06-11"
+  weeks: 12
+  total_gross: 2557061
+  total_attendance: 65891
+  total_performances: 56
+  average_ticket: 38.81
+  average_capacity_pct: 65.3
+  best_week: "2000-04-30"
+  best_week_gross: 263595
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2000-03-26"
+      gross: 152618
+      attendance: 4186
+      capacity_pct: 76.74
+      performances: 0
+    - week: "2000-04-02"
+      gross: 228102
+      attendance: 6285
+      capacity_pct: 72.01
+      performances: 0
+    - week: "2000-04-09"
+      gross: 230748
+      attendance: 6375
+      capacity_pct: 73.04
+      performances: 0
+    - week: "2000-04-16"
+      gross: 241880
+      attendance: 6456
+      capacity_pct: 73.97
+      performances: 0
+    - week: "2000-04-23"
+      gross: 240576
+      attendance: 6080
+      capacity_pct: 69.66
+      performances: 0
+    - week: "2000-04-30"
+      gross: 263595
+      attendance: 6768
+      capacity_pct: 77.54
+      performances: 8
+    - week: "2000-05-07"
+      gross: 245677
+      attendance: 6292
+      capacity_pct: 72.09
+      performances: 8
+    - week: "2000-05-14"
+      gross: 245709
+      attendance: 6279
+      capacity_pct: 71.94
+      performances: 8
+    - week: "2000-05-21"
+      gross: 186398
+      attendance: 4225
+      capacity_pct: 48.41
+      performances: 8
+    - week: "2000-05-28"
+      gross: 180038
+      attendance: 4387
+      capacity_pct: 50.26
+      performances: 8
+    - week: "2000-06-04"
+      gross: 163591
+      attendance: 4155
+      capacity_pct: 47.61
+      performances: 8
+    - week: "2000-06-11"
+      gross: 178129
+      attendance: 4403
+      capacity_pct: 50.45
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Taller Than A Dwarf
@@ -34,25 +322,44 @@ sources:
 | Previewed from | — |
 | Closed | 2000-06-11 |
 | Performances | 56 |
-| Theatre | Longacre Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Howard Miller | Matthew Broderick |
-| Milton | Dajon Matthews, Marc John Jeffries |
+| Milton | Dajon Matthews |
+| Milton | Marc John Jeffries |
 | Mr. Dupar | Sam Groom |
-| Mr. Enright | Joel Rooks, Micheal McShane |
+| Mr. Enright | Joel Rooks |
+| Mr. Enright | Micheal McShane |
 | Mr. Miller | Jerry Adler |
 | Mrs. Enright | Cynthia Darlow |
 | Mrs. Miller | Joyce Van+Patten |
-| Mrs. Shawl | Marcia Jean Kurtz, Marilyn Pasekoff |
-| Policeman | Greg Stuhr, Josh Alexander |
-| Selma Miller | Parker Posey, Valerie Geffner |
+| Mrs. Shawl | Marcia Jean Kurtz |
+| Mrs. Shawl | Marilyn Pasekoff |
+| Policeman | Greg Stuhr |
+| Policeman | Josh Alexander |
+| Selma Miller | Valerie Geffner |
+| Selma Miller | Parker Posey |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -92,6 +399,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Jane Grey |
 | stage manager | William Gilinsky |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -100,17 +411,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 2000-03-26 |
+| Last report | 2000-06-11 |
+| Total gross | $2,557,061 |
+| Paid attendance | 65,891 |
+| Reported performances | 56 |
+| Average ticket | $38.81 |
+| Average capacity | 65.3% |
+| Best week | 2000-04-30 · $263,595 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

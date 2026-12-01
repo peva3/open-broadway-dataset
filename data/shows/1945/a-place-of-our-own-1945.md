@@ -1,25 +1,197 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320896"
 title: "A Place of Our Own"
 slug: "a-place-of-our-own-1945"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1945-04-02"
-closing_date: "1945-04-07"
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1945-04-02"
+  closing: "1945-04-07"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1945-04-02"
+      end: "1945-04-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mike McGroarty"
+      performer: "Anthony Blair"
+      person_id: "6128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Brandt"
+      performer: "Helen Carew"
+      person_id: "45051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Reddy"
+      performer: "J C Nugent"
+      person_id: "49307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Barfuss"
+      performer: "Jack Howard"
+      person_id: "50344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nancy Monroe"
+      performer: "Jeanne Cagney"
+      person_id: "53942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Monroe"
+      performer: "John Archer"
+      person_id: "56783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pete Reis"
+      performer: "John Howes"
+      person_id: "57759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Augusta"
+      performer: "Lotta Palfi"
+      person_id: "68801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Lorimer"
+      performer: "Mercedes McCambridge"
+      person_id: "78212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Reddy"
+      performer: "Robert Keith"
+      person_id: "94337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jesse Ward"
+      performer: "Seth Arnold"
+      person_id: "99330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margie Johns"
+      performer: "Toni Favor"
+      person_id: "105794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Kaplan"
+      performer: "Wolfe Barzell"
+      person_id: "112077"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "costume designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "producer (in association with)"
+      name: "Elliott Nugent"
+      person_id: "30081"
+    - role: "producer"
+      name: "John Golden"
+      person_id: "57569"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # A Place of Our Own
@@ -34,8 +206,14 @@ sources:
 | Previewed from | — |
 | Closed | 1945-04-07 |
 | Performances | 8 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -55,7 +233,19 @@ sources:
 | Pete Reis | John Howes |
 | Sam Reddy | J C Nugent |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -71,24 +261,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | John Golden |
 | producer (in association with) | Elliott Nugent |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Elliott Nugent |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

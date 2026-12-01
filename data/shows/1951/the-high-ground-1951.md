@@ -1,25 +1,175 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321130"
 title: "The High Ground"
 slug: "the-high-ground-1951"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1951-02-20"
-closing_date: "1951-03-10"
-preview_date: null
-performances: 23
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "48th Street Theatre"
-  city: "New York"
-  id: "7094"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1951-02-20"
+  closing: "1951-03-10"
+counts:
+  previews: null
+  performances: 23
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "48th Street Theatre"
+      city: "New York"
+      start: "1951-02-20"
+      end: "1951-03-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Martha Pentridge"
+      performer: "Jean Cameron"
+      person_id: "53461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarat Cairn"
+      performer: "Leueen MacGrath"
+      person_id: "66904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willy Pentridge"
+      performer: "Logan Ramsey"
+      person_id: "68281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Mary Bonaventure"
+      performer: "Margaret Webster"
+      person_id: "72713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mother Superior"
+      performer: "Margery Maude"
+      person_id: "72782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse Phillips"
+      performer: "Marian Seldes"
+      person_id: "73238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Melling"
+      performer: "Neil Fitzgerald"
+      person_id: "84121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse Brent"
+      performer: "Patricia Hitchcock"
+      person_id: "87009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Josephine"
+      performer: "Ruth McDevitt"
+      person_id: "97314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Jeffreys"
+      performer: "Tom Helmore"
+      person_id: "105438"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - department: "design"
+      role: "costume designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+  producers:
+    - role: "producer"
+      name: "Albert H Rosen"
+      person_id: "2095"
+  crew:
+    - role: "stage manager"
+      name: "Felix Jacoves"
+      person_id: "33622"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The High Ground
@@ -34,8 +184,14 @@ sources:
 | Previewed from | — |
 | Closed | 1951-03-10 |
 | Performances | 23 |
-| Theatre | 48th Street Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | 48th Street Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +208,15 @@ sources:
 | The Mother Superior | Margery Maude |
 | Willy Pentridge | Logan Ramsey |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -78,23 +242,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Felix Jacoves |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Charlotte Hastings |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

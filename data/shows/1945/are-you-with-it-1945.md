@@ -1,30 +1,502 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3267"
 title: "Are You With It?"
 slug: "are-you-with-it-1945"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1945-11-10"
-closing_date: "1946-06-29"
-preview_date: null
-performances: 266
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "New Century Theatre"
-  city: "New York"
-  id: "5223"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1945-11-10"
+  closing: "1946-06-29"
+counts:
+  previews: null
+  performances: 266
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "New Century Theatre"
+      city: "New York"
+      start: "1945-11-10"
+      end: "1946-06-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Beth Green"
+      person_id: "10302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bette Valentine"
+      person_id: "10425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bill Julian"
+      person_id: "11173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cicero"
+      performer: "Bunny Briggs"
+      person_id: "13465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgetta"
+      performer: "Buster Shaver"
+      person_id: "13602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cece Eames"
+      person_id: "15544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charlotte Lorraine"
+      person_id: "17343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Musician"
+      performer: "David Lambert"
+      person_id: "21950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally Swivelhips"
+      performer: "Diane Adrian"
+      person_id: "23335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bunny La Fleur"
+      performer: "Dolores Gray"
+      person_id: "23809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Don Miraglia"
+      person_id: "24047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Doris York"
+      person_id: "24775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Bennett"
+      person_id: "24869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Drew"
+      person_id: "25042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Mchale"
+      person_id: "25906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eddie Vale"
+      person_id: "26825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "George Shaver"
+      person_id: "39393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Thornton"
+      person_id: "39478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gretchen Houser"
+      person_id: "42073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Office Boy"
+      performer: "Hal Hunter"
+      person_id: "42904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snake Charmer's Daughter"
+      performer: "Jane Deering"
+      person_id: "52534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marge Keller"
+      performer: "Jane Dulo"
+      person_id: "52544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Musician"
+      performer: "Jerry Duane"
+      person_id: "54921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "4th Musician"
+      performer: "Jerry Packer"
+      person_id: "55002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jimmy Allen"
+      person_id: "55635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jo Ann Kavanagh"
+      person_id: "55740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vivian Reilly"
+      performer: "Joan Roberts"
+      person_id: "56012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Laverty"
+      person_id: "57957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Martin"
+      person_id: "58071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilbur Haskins"
+      performer: "Johnny Downs"
+      person_id: "58926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Mapleton"
+      performer: "Johnny Stearns"
+      person_id: "58974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "June Morrison"
+      person_id: "61480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cleo"
+      performer: "June Richmond"
+      person_id: "61497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kay Popp"
+      person_id: "62877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carter"
+      performer: "Lew Eckels"
+      person_id: "66933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Goldie\""
+      performer: "Lew Parker"
+      person_id: "66967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Loren"
+      performer: "Loren Welch"
+      person_id: "68545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Musician"
+      performer: "Lou Hurst"
+      person_id: "68896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender"
+      performer: "Lou Wills Jr."
+      person_id: "68952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Balloon Seller"
+      performer: "Mildred Jocelyn"
+      person_id: "79788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olive"
+      performer: "Olive Shaver"
+      person_id: "85915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pat Marlowe"
+      person_id: "86825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Penny Holt"
+      person_id: "88783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Renee Russell"
+      person_id: "92227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard"
+      performer: "Richard Shaver"
+      person_id: "93141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Suzanne Graves"
+      person_id: "102338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Bixby"
+      performer: "Sydney Boyd"
+      person_id: "102521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tommy Morton"
+      person_id: "105753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vivian Cook"
+      person_id: "108134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Strong Man"
+      performer: "William Lundy"
+      person_id: "111100"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Arnold B Horwitt"
+      person_id: "6696"
+    - department: "music"
+      role: "orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "music arranger"
+      name: "H Clay Warnick"
+      person_id: "42547"
+    - department: "music"
+      role: "composer"
+      name: "Harry Revel"
+      person_id: "44337"
+    - department: "music"
+      role: "musical director"
+      name: "Will Irwin"
+      person_id: "109984"
+    - department: "direction"
+      role: "director"
+      name: "Edward Reveaux"
+      person_id: "28245"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Jack Donohue"
+      person_id: "50203"
+    - department: "design"
+      role: "lighting designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "costume designer"
+      name: "Willa Kim"
+      person_id: "110069"
+  producers:
+    - role: "producer"
+      name: "Richard Kollmar"
+      person_id: "92886"
+  crew:
+    - role: "general stage manager"
+      name: "Frank Coletti"
+      person_id: "35308"
+    - role: "stage manager"
+      name: "George Hunter"
+      person_id: "38918"
+    - role: "assistant stage manager"
+      name: "Jimmy Allen"
+      person_id: "55635"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Are You with It? (musical)"
+  url: "https://en.wikipedia.org/wiki/Are_You_with_It%3F_%28musical%29"
+  pageid: 22268873
+  match_score: 13
+  summary: "Are You with It? is an American musical with music by Harry Revel and lyrics by Arnold B. Horwitt. The musical book by Sam Perrin and George Balzer is based on the novel Slightly Perfect by George Malcolm-Smith. The production opened on Broadway at the New Century Theatre where it ran from November 10, 1945, through April 27, 1946. The show then moved to the Shubert Theatre where it played from April 30 through June 29, 1946, closing after a total of 264 performances."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Are You With It?
 
 *Original musical · opened 10 November 1945 at the New Century Theatre, New York*
+
+## Summary
+
+Are You with It? is an American musical with music by Harry Revel and lyrics by Arnold B. Horwitt. The musical book by Sam Perrin and George Balzer is based on the novel Slightly Perfect by George Malcolm-Smith. The production opened on Broadway at the New Century Theatre where it ran from November 10, 1945, through April 27, 1946. The show then moved to the Shubert Theatre where it played from April 30 through June 29, 1946, closing after a total of 264 performances.
 
 ## Run
 
@@ -34,8 +506,14 @@ sources:
 | Previewed from | — |
 | Closed | 1946-06-29 |
 | Performances | 266 |
-| Theatre | New Century Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | New Century Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +530,30 @@ sources:
 | Carter | Lew Eckels |
 | Cicero | Bunny Briggs |
 | Cleo | June Richmond |
-| Ensemble | Beth Green, Bette Valentine, Bill Julian, Cece Eames, Charlotte Lorraine, Don Miraglia, Doris York, Dorothy Bennett, Dorothy Drew, Eddie Vale, George Thornton, Gretchen Houser, Jimmy Allen, Jo Ann Kavanagh, John Laverty, John Martin, June Morrison, Kay Popp, Pat Marlowe, Penny Holt, Renee Russell, Suzanne Graves, Tommy Morton, Vivian Cook |
+| Ensemble | Suzanne Graves |
+| Ensemble | Beth Green |
+| Ensemble | Bette Valentine |
+| Ensemble | Tommy Morton |
+| Ensemble | Vivian Cook |
+| Ensemble | Bill Julian |
+| Ensemble | Cece Eames |
+| Ensemble | Charlotte Lorraine |
+| Ensemble | Don Miraglia |
+| Ensemble | Doris York |
+| Ensemble | Dorothy Bennett |
+| Ensemble | Dorothy Drew |
+| Ensemble | Eddie Vale |
+| Ensemble | George Thornton |
+| Ensemble | Gretchen Houser |
+| Ensemble | Jimmy Allen |
+| Ensemble | Jo Ann Kavanagh |
+| Ensemble | John Laverty |
+| Ensemble | John Martin |
+| Ensemble | June Morrison |
+| Ensemble | Kay Popp |
+| Ensemble | Pat Marlowe |
+| Ensemble | Penny Holt |
+| Ensemble | Renee Russell |
 | George | George Shaver |
 | Georgetta | Buster Shaver |
 | Loren | Loren Welch |
@@ -69,7 +570,11 @@ sources:
 | Vivian Reilly | Joan Roberts |
 | Wilbur Haskins | Johnny Downs |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -111,6 +616,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general stage manager | Frank Coletti |
 | stage manager | George Hunter |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -119,17 +628,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | music contractor | Murray Shusterman |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Are You with It? (musical)](https://en.wikipedia.org/wiki/Are_You_with_It%3F_%28musical%29) (CC BY-SA).

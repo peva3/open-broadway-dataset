@@ -1,26 +1,524 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2118"
 title: "She's My Baby"
 slug: "she-s-my-baby-1928"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1928-01-03"
-closing_date: "1928-03-03"
-preview_date: null
-performances: 71
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Globe Theatre"
-  city: "London"
-  id: "5135"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1928-01-03"
+  closing: "1928-03-03"
+counts:
+  previews: null
+  performances: 71
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Globe Theatre"
+        city: "London"
+        start: "1928-01-03"
+        end: "1928-03-03"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Alfred Hale"
+      person_id: "2958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alfred Milano"
+      person_id: "3013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Anna Riley"
+      person_id: "5681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tilly"
+      performer: "Beatrice Lillie"
+      person_id: "8829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bernie Dirkes"
+      person_id: "9782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Blanche O'Donohoe"
+      person_id: "11835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Catherine Na Varro"
+      person_id: "15432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charlotte Otis"
+      person_id: "17361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cleo Cullen"
+      person_id: "18988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clyde Parker"
+      performer: "Clifton Webb"
+      person_id: "19138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"The Nightingale Quartet\""
+      performer: "Doreen Glover"
+      person_id: "24576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"John Tiller's Lillie Cocktails\""
+      performer: "Doris Waterworth"
+      person_id: "24768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Wyatt"
+      person_id: "25498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"John Tiller's Lillie Cocktails\""
+      performer: "Elsie Holt"
+      person_id: "30363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Evelyn Dehkes"
+      person_id: "32852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Evelyn Ellsmore"
+      person_id: "32863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"The Nightingale Quartet\""
+      performer: "Evelyn Sayers"
+      person_id: "33002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Florence Ware"
+      person_id: "34294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Hemingway"
+      performer: "Frank Doane"
+      person_id: "35390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Vigouroux"
+      person_id: "39523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Georgie Sewell"
+      person_id: "39814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Geraldine Fitzgerald"
+      person_id: "39981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Glenn McComas"
+      person_id: "40982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"John Tiller's Lillie Cocktails\""
+      performer: "Grace Holt"
+      person_id: "41560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Hazel Webb"
+      person_id: "44826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"John Tiller's Lillie Cocktails\""
+      performer: "Hilda Winstanley"
+      person_id: "47037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polly"
+      performer: "Irene Dunne"
+      person_id: "48433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"John Tiller's Lillie Cocktails\""
+      performer: "Iris Smith"
+      person_id: "48637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack Stevens"
+      person_id: "50683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Martin"
+      performer: "Jack Whiting"
+      person_id: "50748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James H Beattie"
+      person_id: "51589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"The Nightingale Quartet\""
+      performer: "Jessie Payne"
+      person_id: "55288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jill Williams"
+      person_id: "55416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joan"
+      performer: "Joan Clement"
+      person_id: "55864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"John Tiller's Lillie Cocktails\""
+      performer: "Lily Reilly"
+      person_id: "67667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"The Nightingale Quartet\""
+      performer: "Loretta Sayers"
+      person_id: "68617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Malcolm Duffield"
+      person_id: "71755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"John Tiller's Lillie Cocktails\""
+      performer: "May Cornes"
+      person_id: "77598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Muriel Hayman"
+      person_id: "82942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Dance Director"
+      performer: "Nick Long Jr."
+      person_id: "84686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Norma Taylor"
+      person_id: "85339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Paul Banker"
+      person_id: "87443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pearl"
+      performer: "Pearl Eaton"
+      person_id: "88363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pearl Sodders"
+      person_id: "88412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peggy Cunningham"
+      person_id: "88524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"John Tiller's Lillie Cocktails\""
+      performer: "Peggy Sowden"
+      person_id: "88694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peti Reed"
+      person_id: "89499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phyllis"
+      performer: "Phyllis Rae"
+      person_id: "90096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Spencer"
+      person_id: "94831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Vreeland"
+      person_id: "94937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Teddy Denton"
+      person_id: "103336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Topsy Humphries"
+      person_id: "106008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josie"
+      performer: "Ula Sharon"
+      person_id: "106390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Violet Hanbury"
+      person_id: "107657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vivian Wilson"
+      person_id: "108221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ward Tallman"
+      person_id: "109442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meadows"
+      performer: "William Frawley"
+      person_id: "110635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Stage Manager"
+      performer: "William McCarthy"
+      person_id: "111140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Sholar Jr."
+      person_id: "111496"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "choreographer"
+      name: "Mary Read"
+      person_id: "76199"
+    - department: "design"
+      role: "costume designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "producer"
+      name: "Charles Dillingham"
+      person_id: "16177"
+  crew:
+    - role: "stage manager"
+      name: "Dan O'Neil"
+      person_id: "20718"
+    - role: "assistant stage manager"
+      name: "Robert Spencer"
+      person_id: "94831"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # She's My Baby
@@ -35,8 +533,18 @@ sources:
 | Previewed from | — |
 | Closed | 1928-03-03 |
 | Performances | 71 |
-| Theatre | Globe Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Globe Theatre | London | 1928-01-03 | 1928-03-03 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -44,12 +552,56 @@ sources:
 | --- | --- |
 | Bob Martin | Jack Whiting |
 | Clyde Parker | Clifton Webb |
-| Ensemble | Alfred Hale, Alfred Milano, Anna Riley, Bernie Dirkes, Blanche O'Donohoe, Catherine Na Varro, Charlotte Otis, Cleo Cullen, Dorothy Wyatt, Evelyn Dehkes, Evelyn Ellsmore, Florence Ware, George Vigouroux, Georgie Sewell, Geraldine Fitzgerald, Glenn McComas, Hazel Webb, Jack Stevens, James H Beattie, Jill Williams, Malcolm Duffield, Muriel Hayman, Norma Taylor, Paul Banker, Pearl Sodders, Peggy Cunningham, Peti Reed, Robert Spencer, Robert Vreeland, Teddy Denton, Topsy Humphries, Violet Hanbury, Vivian Wilson, Ward Tallman, William Sholar Jr. |
+| Ensemble | Teddy Denton |
+| Ensemble | Topsy Humphries |
+| Ensemble | Violet Hanbury |
+| Ensemble | Vivian Wilson |
+| Ensemble | Ward Tallman |
+| Ensemble | William Sholar Jr. |
+| Ensemble | Blanche O'Donohoe |
+| Ensemble | Catherine Na Varro |
+| Ensemble | Charlotte Otis |
+| Ensemble | Cleo Cullen |
+| Ensemble | Dorothy Wyatt |
+| Ensemble | Alfred Hale |
+| Ensemble | Alfred Milano |
+| Ensemble | Evelyn Dehkes |
+| Ensemble | Evelyn Ellsmore |
+| Ensemble | Florence Ware |
+| Ensemble | George Vigouroux |
+| Ensemble | Georgie Sewell |
+| Ensemble | Geraldine Fitzgerald |
+| Ensemble | Glenn McComas |
+| Ensemble | Hazel Webb |
+| Ensemble | Jack Stevens |
+| Ensemble | James H Beattie |
+| Ensemble | Jill Williams |
+| Ensemble | Anna Riley |
+| Ensemble | Malcolm Duffield |
+| Ensemble | Muriel Hayman |
+| Ensemble | Norma Taylor |
+| Ensemble | Paul Banker |
+| Ensemble | Pearl Sodders |
+| Ensemble | Peggy Cunningham |
+| Ensemble | Peti Reed |
+| Ensemble | Robert Spencer |
+| Ensemble | Robert Vreeland |
+| Ensemble | Bernie Dirkes |
 | Joan | Joan Clement |
 | Josie | Ula Sharon |
 | Meadows | William Frawley |
-| Member of "John Tiller's Lillie Cocktails" | Doris Waterworth, Elsie Holt, Grace Holt, Hilda Winstanley, Iris Smith, Lily Reilly, May Cornes, Peggy Sowden |
-| Member of "The Nightingale Quartet" | Doreen Glover, Evelyn Sayers, Jessie Payne, Loretta Sayers |
+| Member of "John Tiller's Lillie Cocktails" | Doris Waterworth |
+| Member of "John Tiller's Lillie Cocktails" | Elsie Holt |
+| Member of "John Tiller's Lillie Cocktails" | Grace Holt |
+| Member of "John Tiller's Lillie Cocktails" | Hilda Winstanley |
+| Member of "John Tiller's Lillie Cocktails" | Iris Smith |
+| Member of "John Tiller's Lillie Cocktails" | Lily Reilly |
+| Member of "John Tiller's Lillie Cocktails" | May Cornes |
+| Member of "John Tiller's Lillie Cocktails" | Peggy Sowden |
+| Member of "The Nightingale Quartet" | Doreen Glover |
+| Member of "The Nightingale Quartet" | Evelyn Sayers |
+| Member of "The Nightingale Quartet" | Jessie Payne |
+| Member of "The Nightingale Quartet" | Loretta Sayers |
 | Mr. Hemingway | Frank Doane |
 | Pearl | Pearl Eaton |
 | Phyllis | Phyllis Rae |
@@ -58,7 +610,15 @@ sources:
 | The Stage Manager | William McCarthy |
 | Tilly | Beatrice Lillie |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,18 +647,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Robert Spencer |
 | stage manager | Dan O'Neil |
 
-## Data gaps
+## Orchestra
 
-- No preview date recorded.
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is in London, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

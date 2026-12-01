@@ -1,30 +1,300 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-312273"
 title: "Twelfth Night"
 slug: "twelfth-night-1958"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1958-12-09"
-closing_date: "1959-01-10"
-preview_date: null
-performances: 14
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1958-12-09"
+  closing: "1959-01-10"
+counts:
+  previews: null
+  performances: 14
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "1958-12-09"
+      end: "1959-01-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Viola"
+      performer: "Barbara Jefford"
+      person_id: "8265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Crispian Woodgate"
+      person_id: "20040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sea Captain"
+      performer: "David Gardner"
+      person_id: "21756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Feste"
+      performer: "Dudley Jones"
+      person_id: "25884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dyson Lovell"
+      person_id: "26011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sebastian"
+      performer: "Gerald Harper"
+      person_id: "39890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer"
+      performer: "Harold Innocent"
+      person_id: "43323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fabian"
+      performer: "James Culliford"
+      person_id: "51376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Mellor"
+      person_id: "51913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olivia"
+      performer: "Jane Downs"
+      person_id: "52541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priest"
+      performer: "John Gay"
+      person_id: "57539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orsino"
+      performer: "John Humphry"
+      person_id: "57769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Andrew Aguecheek"
+      performer: "John Neville"
+      person_id: "58233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Toby Belch"
+      performer: "Joss Ackland"
+      person_id: "60411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria"
+      performer: "Judi Dench"
+      person_id: "60654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Culver"
+      person_id: "78562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antonio"
+      performer: "Oliver Neville"
+      person_id: "85983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peggy Butt"
+      person_id: "88500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valentine"
+      performer: "Peter Cellier"
+      person_id: "89062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peter Hodgson"
+      person_id: "89224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Malvolio"
+      performer: "Richard Wordsworth"
+      person_id: "93272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page to Olivia"
+      performer: "Simon Fraser"
+      person_id: "100280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Curio"
+      performer: "Thomas Johnston"
+      person_id: "104575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ursula Jenkins"
+      person_id: "106464"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Arthur Lief"
+      person_id: "7147"
+    - department: "music"
+      role: "music arranger"
+      name: "Gordon Jacob"
+      person_id: "41297"
+    - department: "direction"
+      role: "director"
+      name: "Michael Benthall"
+      person_id: "78461"
+    - department: "design"
+      role: "scenic designer"
+      name: "Desmond Heeley"
+      person_id: "23182"
+  producers:
+    - role: "producer"
+      name: "S Hurok"
+      person_id: "97617"
+  crew:
+    - role: "assistant stage manager"
+      name: "Andrew Laird"
+      person_id: "4741"
+    - role: "stage manager"
+      name: "Maurice Stewart"
+      person_id: "77237"
+    - role: "production manager"
+      name: "William Downing"
+      person_id: "110516"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Twelfth Night"
+  url: "https://en.wikipedia.org/wiki/Twelfth_Night"
+  pageid: 652812
+  match_score: 4
+  summary: "Twelfth Night, or What You Will is a romantic comedy by William Shakespeare, believed to have been written around 1601–1602 as a Twelfth Night entertainment for the close of the Christmas season. The play centres on the twins Viola and Sebastian, who are separated in a shipwreck. Viola (disguised as a page named Cesario) falls in love with the Duke Orsino, who in turn is in love with Countess Olivia. Upon meeting Viola, Countess Olivia falls in love with her, thinking she is a man.\nThe play expanded on the musical interludes and riotous disorder expected of the occasion, with plot elements drawn from Barnabe Rich's short story \"Of Apollonius and Silla\", based on a story by Matteo Bandello. The first documented public performance was on 2 February 1602, at Candlemas, the formal end of the Christmastide–Epiphanytide season in the Christian liturgical year's calendar. The play was not published until its inclusion in the 1623 First Folio."
+  plot: "Viola is shipwrecked on the coast of Illyria and comes ashore with a captain's help. She has lost contact with her twin brother, Sebastian, who she believes has drowned. With the aid of the Captain she disguises herself as a young man named Cesario and enters the service of Duke Orsino. Orsino has convinced himself he is in love with Olivia who is in mourning and who therefore refuses to see entertainments, be in the company of men, or accept love or marriage proposals from anyone, including Orsino, until seven years have passed. Orsino then uses \"Cesario\" as an intermediary to profess his passionate love for Olivia. But Olivia falls in love with \"Cesario\", setting her at odds with her professed duty. Meanwhile, Viola has fallen in love with Orsino, creating a love triangle: Viola loves Orsino, Orsino loves Olivia, and Olivia loves Viola disguised as Cesario.\n\nIn the comic subplot, several characters conspire to make Olivia's pompous steward, Malvolio, believe that she has fallen for him. This involves Olivia's riotous uncle, Sir Toby Belch; another would-be suitor, the silly squire Sir Andrew Aguecheek; Olivia's servants Maria and Fabian; and Olivia's witty fool, Feste. Sir Toby and Sir Andrew engage themselves in drinking and revelry, disrupting the peace of Olivia's household until late into the night, prompting Malvolio to chastise them. Sir Toby famously retorts,\n\n\"Dost thou think, because thou art virtuous, there shall be no more cakes and ale?\" (Act II, Scene III).\n\nMaria suggests taking revenge on Malvolio by convincing him that Olivia is secretly in love with him. She forges a love letter, mimicking Olivia's handwriting, and plants it in the garden. The letter asks Malvolio to wear yellow stockings cross-gartered—a colour and fashion that Olivia hates, to be rude to the rest of the servants, and to smile constantly in Olivia's presence. Watched by Sir Toby, Sir Andrew, and Fabian, Malvolio finds the letter and is surprised and delighted. He starts following the letter's instructions to show Olivia his feelings. Olivia is shocked by the changes in him and, agreeing that he seems mad, leaves him to be cared for by his tormentors. Pretending that Malvolio is insane, the tormentors lock him in a dark chamber. Feste visits Malvolio to mock Malvolio's professed insanity, both as himself and disguised as a priest.\nMeanwhile, Viola's twin, Sebastian, has been rescued by Antonio, a sea captain who previously fought Orsino, yet who accompanies Sebastian to Illyria, despite the danger, because of his admiration for Sebastian.\nWith their love for practical jokes, Sir Toby and Fabian convince Sir Andrew to challenge Cesario to a duel, knowing that neither of them can fight. Their initial duel is interrupted by Antonio, who believes Cesario to be Sebastian. Orsino's officers then arrest Antonio. Emboldened by this, Sir Andrew mistakes Sebastian for Cesario and slaps him, prompting Sebastian to beat up Sir Andrew. Olivia witnesses the skirmish and chastises Sir Toby, Sir Andrew, and Fabian. Taking Sebastian for \"Cesario\", Olivia asks him to marry her, and they are secretly married in a church. Finally, when \"Cesario\" and Sebastian appear in the presence of both Olivia and Orsino, there is more wonder and confusion at their physical similarity. At this point, Viola reveals her identity and is reunited with her brother.\nSebastian and Viola reunite, and the cases of mistaken identity are resolved. Orsino and Viola marry (Orsino to Viola: \"But when in other habits you are seen, Orsino's mistress, and his fancy's queen\"). Fabian confesses the plot against Malvolio, and reveals that Sir Toby has married Maria. Malvolio swears revenge on his tormentors and stalks off, but Orsino sends Fabian to placate him. The play ends with a song sung by Feste."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Twelfth Night
 
 *Revival play · opened 09 December 1958 at the Broadway Theatre (Broadway), New York*
+
+## Summary
+
+Twelfth Night, or What You Will is a romantic comedy by William Shakespeare, believed to have been written around 1601–1602 as a Twelfth Night entertainment for the close of the Christmas season. The play centres on the twins Viola and Sebastian, who are separated in a shipwreck. Viola (disguised as a page named Cesario) falls in love with the Duke Orsino, who in turn is in love with Countess Olivia. Upon meeting Viola, Countess Olivia falls in love with her, thinking she is a man.
+The play expanded on the musical interludes and riotous disorder expected of the occasion, with plot elements drawn from Barnabe Rich's short story "Of Apollonius and Silla", based on a story by Matteo Bandello. The first documented public performance was on 2 February 1602, at Candlemas, the formal end of the Christmastide–Epiphanytide season in the Christian liturgical year's calendar. The play was not published until its inclusion in the 1623 First Folio.
 
 ## Run
 
@@ -34,8 +304,14 @@ sources:
 | Previewed from | — |
 | Closed | 1959-01-10 |
 | Performances | 14 |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +319,13 @@ sources:
 | --- | --- |
 | Antonio | Oliver Neville |
 | Curio | Thomas Johnston |
-| Ensemble | Crispian Woodgate, Dyson Lovell, James Mellor, Michael Culver, Peggy Butt, Peter Hodgson, Ursula Jenkins |
+| Ensemble | Ursula Jenkins |
+| Ensemble | Crispian Woodgate |
+| Ensemble | Dyson Lovell |
+| Ensemble | James Mellor |
+| Ensemble | Michael Culver |
+| Ensemble | Peggy Butt |
+| Ensemble | Peter Hodgson |
 | Fabian | James Culliford |
 | Feste | Dudley Jones |
 | Malvolio | Richard Wordsworth |
@@ -60,7 +342,11 @@ sources:
 | Valentine | Peter Cellier |
 | Viola | Barbara Jefford |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -98,6 +384,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production manager | William Downing |
 | stage manager | Maurice Stewart |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -105,17 +395,43 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | William Shakespeare |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Viola is shipwrecked on the coast of Illyria and comes ashore with a captain's help. She has lost contact with her twin brother, Sebastian, who she believes has drowned. With the aid of the Captain she disguises herself as a young man named Cesario and enters the service of Duke Orsino. Orsino has convinced himself he is in love with Olivia who is in mourning and who therefore refuses to see entertainments, be in the company of men, or accept love or marriage proposals from anyone, including Orsino, until seven years have passed. Orsino then uses "Cesario" as an intermediary to profess his passionate love for Olivia. But Olivia falls in love with "Cesario", setting her at odds with her professed duty. Meanwhile, Viola has fallen in love with Orsino, creating a love triangle: Viola loves Orsino, Orsino loves Olivia, and Olivia loves Viola disguised as Cesario.
+
+In the comic subplot, several characters conspire to make Olivia's pompous steward, Malvolio, believe that she has fallen for him. This involves Olivia's riotous uncle, Sir Toby Belch; another would-be suitor, the silly squire Sir Andrew Aguecheek; Olivia's servants Maria and Fabian; and Olivia's witty fool, Feste. Sir Toby and Sir Andrew engage themselves in drinking and revelry, disrupting the peace of Olivia's household until late into the night, prompting Malvolio to chastise them. Sir Toby famously retorts,
+
+"Dost thou think, because thou art virtuous, there shall be no more cakes and ale?" (Act II, Scene III).
+
+Maria suggests taking revenge on Malvolio by convincing him that Olivia is secretly in love with him. She forges a love letter, mimicking Olivia's handwriting, and plants it in the garden. The letter asks Malvolio to wear yellow stockings cross-gartered—a colour and fashion that Olivia hates, to be rude to the rest of the servants, and to smile constantly in Olivia's presence. Watched by Sir Toby, Sir Andrew, and Fabian, Malvolio finds the letter and is surprised and delighted. He starts following the letter's instructions to show Olivia his feelings. Olivia is shocked by the changes in him and, agreeing that he seems mad, leaves him to be cared for by his tormentors. Pretending that Malvolio is insane, the tormentors lock him in a dark chamber. Feste visits Malvolio to mock Malvolio's professed insanity, both as himself and disguised as a priest.
+Meanwhile, Viola's twin, Sebastian, has been rescued by Antonio, a sea captain who previously fought Orsino, yet who accompanies Sebastian to Illyria, despite the danger, because of his admiration for Sebastian.
+With their love for practical jokes, Sir Toby and Fabian convince Sir Andrew to challenge Cesario to a duel, knowing that neither of them can fight. Their initial duel is interrupted by Antonio, who believes Cesario to be Sebastian. Orsino's officers then arrest Antonio. Emboldened by this, Sir Andrew mistakes Sebastian for Cesario and slaps him, prompting Sebastian to beat up Sir Andrew. Olivia witnesses the skirmish and chastises Sir Toby, Sir Andrew, and Fabian. Taking Sebastian for "Cesario", Olivia asks him to marry her, and they are secretly married in a church. Finally, when "Cesario" and Sebastian appear in the presence of both Olivia and Orsino, there is more wonder and confusion at their physical similarity. At this point, Viola reveals her identity and is reunited with her brother.
+Sebastian and Viola reunite, and the cases of mistaken identity are resolved. Orsino and Viola marry (Orsino to Viola: "But when in other habits you are seen, Orsino's mistress, and his fancy's queen"). Fabian confesses the plot against Malvolio, and reveals that Sir Toby has married Maria. Malvolio swears revenge on his tormentors and stalks off, but Orsino sends Fabian to placate him. The play ends with a song sung by Feste.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Twelfth Night](https://en.wikipedia.org/wiki/Twelfth_Night) (CC BY-SA).

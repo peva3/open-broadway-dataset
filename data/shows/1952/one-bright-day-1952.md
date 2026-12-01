@@ -1,30 +1,227 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321159"
 title: "One Bright Day"
 slug: "one-bright-day-1952"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1952-03-19"
-closing_date: "1952-04-12"
-preview_date: null
-performances: 29
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1952-03-19"
+  closing: "1952-04-12"
+counts:
+  previews: null
+  performances: 29
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1952-03-19"
+      end: "1952-04-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Theodore Cahill"
+      performer: "Addison Richards"
+      person_id: "865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Hagerty"
+      performer: "Bart Burns"
+      person_id: "8612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shelia Prescott"
+      performer: "Bess Winburn"
+      person_id: "10155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom McGowan"
+      performer: "Bruce Evans"
+      person_id: "13164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Mitchell"
+      performer: "Glenn Anders"
+      person_id: "40949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise Gordon"
+      performer: "Helen Harrelson"
+      person_id: "45260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julian Prescott"
+      performer: "Howard Lindsay"
+      person_id: "47471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Ferguson"
+      performer: "Joseph Warren"
+      person_id: "60087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanley Archer"
+      performer: "Kermit Kegley"
+      person_id: "63554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ginny"
+      performer: "Leora Thatcher"
+      person_id: "66576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margot Prescott"
+      performer: "Marian Russell"
+      person_id: "73237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul LeBarca"
+      performer: "Phillip Pine"
+      person_id: "89929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederick Newberry"
+      performer: "Raymond Bramley"
+      person_id: "91677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Rust"
+      performer: "Raymond Van Sickle"
+      person_id: "91814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Lawrence"
+      performer: "Walter Matthau"
+      person_id: "109196"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Michael Gordon"
+      person_id: "78712"
+    - department: "design"
+      role: "costume designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "producer"
+      name: "Howard Lindsay"
+      person_id: "47471"
+  crew:
+    - role: "stage manager"
+      name: "Del Hughes"
+      person_id: "22821"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "One Bright Day (play)"
+  url: "https://en.wikipedia.org/wiki/One_Bright_Day_%28play%29"
+  pageid: 42206226
+  match_score: 8
+  summary: "One Bright Day is a stage play written by Sigmund Miller. It has been adapted for television at least three times."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # One Bright Day
 
 *Original play · opened 19 March 1952 at the Royale Theatre, New York*
+
+## Summary
+
+One Bright Day is a stage play written by Sigmund Miller. It has been adapted for television at least three times.
 
 ## Run
 
@@ -34,8 +231,14 @@ sources:
 | Previewed from | — |
 | Closed | 1952-04-12 |
 | Performances | 29 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +260,15 @@ sources:
 | Theodore Cahill | Addison Richards |
 | Tom McGowan | Bruce Evans |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -84,23 +295,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Del Hughes |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Sigmund Miller |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [One Bright Day (play)](https://en.wikipedia.org/wiki/One_Bright_Day_%28play%29) (CC BY-SA).

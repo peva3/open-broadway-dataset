@@ -1,30 +1,531 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6847"
 title: "The Red Shoes"
 slug: "the-red-shoes-1993"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1993-12-16"
-closing_date: "1993-12-19"
-preview_date: null
-performances: 5
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Gershwin Theatre"
-  city: "New York"
-  id: "5035"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1993-12-16"
+  closing: "1993-12-19"
+counts:
+  previews: null
+  performances: 5
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Gershwin Theatre"
+      city: "New York"
+      start: "1993-12-16"
+      end: "1993-12-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Grisha Ljubov"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Alexies Sánchez"
+      person_id: "2799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Aliceann Wilson"
+      person_id: "3520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victoria Page"
+      performer: "Amy Wilder"
+      person_id: "4455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Company of The Ballet Lermontov"
+      performer: "Anita Intrieri"
+      person_id: "5124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Company of The Ballet Lermontov"
+      performer: "Antonia Franceschi"
+      person_id: "6340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Catherine Ulissey"
+      person_id: "15472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dmitri"
+      performer: "Charles Goff"
+      person_id: "16358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Company of The Ballet Lermontov"
+      performer: "Christina Johnson"
+      person_id: "17864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Company of The Ballet Lermontov"
+      performer: "Christina Marie Norrup"
+      person_id: "17868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Company of The Ballet Lermontov"
+      performer: "Daniel Wright"
+      person_id: "21097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jean-Louis"
+      performer: "Don Bellamy"
+      person_id: "23909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Company of The Ballet Lermontov"
+      performer: "Geralyn Del Corso"
+      person_id: "40023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julian Craster"
+      performer: "Hugh Panaro"
+      person_id: "47723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "James Hadley"
+      person_id: "51606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Company of The Ballet Lermontov"
+      performer: "James Weatherstone"
+      person_id: "52282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Company of The Ballet Lermontov"
+      performer: "Jamie Chandler Torns"
+      person_id: "52339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Company of The Ballet Lermontov"
+      performer: "Jeff Lander"
+      person_id: "54194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Company of The Ballet Lermontov"
+      performer: "Jennifer Alexander"
+      person_id: "54495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Company of The Ballet Lermontov"
+      performer: "Joan Tsao"
+      person_id: "56045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivan Boleslavsky"
+      performer: "Jon Marshall Sharp"
+      person_id: "59047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Company of The Ballet Lermontov"
+      performer: "Jonathan Riseling"
+      person_id: "59184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Company of The Ballet Lermontov"
+      performer: "Keith LaMelle Thomas"
+      person_id: "62994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kellye Gordon"
+      person_id: "63115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Company of The Ballet Lermontov"
+      performer: "Laurie Gamache"
+      person_id: "65186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irina Boronskaya"
+      performer: "Leslie Browne"
+      person_id: "66660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Company of The Ballet Lermontov"
+      performer: "Lydia Gaston"
+      person_id: "70295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victoria Page"
+      performer: "Margaret Illmann"
+      person_id: "72478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Company of The Ballet Lermontov"
+      performer: "Marie Santella"
+      person_id: "73688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Company of The Ballet Lermontov"
+      performer: "Mucuy Bolles"
+      person_id: "82865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Company of The Ballet Lermontov"
+      performer: "Nina Goldman"
+      person_id: "84932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Company of The Ballet Lermontov"
+      performer: "Oscar Ruge"
+      person_id: "86262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Ottoline Neston"
+      performer: "Pamela Burrell"
+      person_id: "86620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Livy"
+      performer: "Robert Jensen"
+      person_id: "94308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Company of The Ballet Lermontov"
+      performer: "Scott Fowler"
+      person_id: "98974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boris Lermontov"
+      performer: "Steve Barton"
+      person_id: "101477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergei Ratov"
+      performer: "Tad Ingram"
+      person_id: "102922"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "assistant conductor"
+      name: "Bryan Louiselle"
+      person_id: "13304"
+    - department: "music"
+      role: "musical director"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "lyricist"
+      name: "Paul Stryker"
+      person_id: "88033"
+    - department: "music"
+      role: "orchestrator"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Ginger Thatcher"
+      person_id: "40623"
+    - department: "direction"
+      role: "choreographer"
+      name: "Lar Lubovitch"
+      person_id: "64610"
+    - department: "direction"
+      role: "director"
+      name: "Stanley Donen"
+      person_id: "100861"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Susana Tubert"
+      person_id: "102228"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "costume designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "scenic designer"
+      name: "Heidi Landesman"
+      person_id: "44929"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Jeremy Grody"
+      person_id: "54728"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Joel Reynolds"
+      person_id: "56605"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "John McKernon"
+      person_id: "58124"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Laura Drawbaugh"
+      person_id: "64892"
+    - department: "design"
+      role: "make-up designer"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "sound designer"
+      name: "Tony Meola"
+      person_id: "105935"
+  producers:
+    - role: "producer (in association with)"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "producer"
+      name: "Martin Starger"
+      person_id: "75371"
+    - role: "associate producer"
+      name: "The Broadway Fund"
+      person_id: "103701"
+  crew:
+    - role: "stage manager"
+      name: "Frank Lombardi"
+      person_id: "35687"
+    - role: "production stage manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "assistant stage manager"
+      name: "Richard Hester"
+      person_id: "92816"
+  orchestra:
+    - instrument: "cello"
+      performer: "Beverly Lauridsen"
+      person_id: "10943"
+      chair: null
+    - instrument: "harp"
+      performer: "Francesca Corsi"
+      person_id: "34899"
+      chair: null
+    - instrument: "woodwind"
+      performer: "Joshua Siegel"
+      person_id: "60374"
+      chair: null
+    - instrument: "french horn"
+      performer: "Paul Riggio"
+      person_id: "87942"
+      chair: null
+    - instrument: "violin"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "percussion"
+      performer: "Ray Marchica"
+      person_id: "91574"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Richard Raffio"
+      person_id: "93068"
+      chair: null
+    - instrument: "viola"
+      performer: "Richard Spencer"
+      person_id: "93164"
+      chair: null
+    - instrument: "bass"
+      performer: "Ronald Raffio"
+      person_id: "95798"
+      chair: null
+    - instrument: "trombone"
+      performer: "Santo Russo"
+      person_id: "98592"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1993-11-07"
+  last_week: "1993-12-19"
+  weeks: 7
+  total_gross: 2568652
+  total_attendance: 66477
+  total_performances: 5
+  average_ticket: 38.64
+  average_capacity_pct: 61.7
+  best_week: "1993-12-05"
+  best_week_gross: 417040
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1993-11-07"
+      gross: 356071
+      attendance: 12571
+      capacity_pct: 81.67
+      performances: 0
+    - week: "1993-11-14"
+      gross: 381703
+      attendance: 10180
+      capacity_pct: 66.14
+      performances: 0
+    - week: "1993-11-21"
+      gross: 365809
+      attendance: 9561
+      capacity_pct: 62.12
+      performances: 0
+    - week: "1993-11-28"
+      gross: 359350
+      attendance: 8817
+      capacity_pct: 57.28
+      performances: 0
+    - week: "1993-12-05"
+      gross: 417040
+      attendance: 9614
+      capacity_pct: 62.46
+      performances: 0
+    - week: "1993-12-12"
+      gross: 390729
+      attendance: 8203
+      capacity_pct: 53.29
+      performances: 0
+    - week: "1993-12-19"
+      gross: 297950
+      attendance: 7531
+      capacity_pct: 48.93
+      performances: 5
+wikipedia:
+  title: "The Red Shoes (musical)"
+  url: "https://en.wikipedia.org/wiki/The_Red_Shoes_%28musical%29"
+  pageid: 3314574
+  match_score: 8
+  summary: "The Red Shoes is a musical with a book by Marsha Norman, lyrics by Norman and Bob Merrill (credited as Paul Stryker) and music by Jule Styne.  Based on Powell and Pressburger's 1948 film, it tells the tale of a young ballerina who performs in an adaptation of the 1845 Hans Christian Andersen story."
+  plot: "In 1921-1922 the Russian Ballet Lermontov company performs in London, Paris and Monte Carlo. Victoria Page is a ballet dancer with the company, which is led by Boris Lermontov. Julian Craster is an idealistic but egocentric young composer, who is in love with Victoria. Lermontov is a middle-aged impresario who wants to control Victoria, both on-stage and off. She is torn between the two men and her desire to dance, and ultimately commits suicide."
+  awards_text: "Drama Desk Award for Outstanding Actress in a Musical (Illmann, nominee)\nDrama Desk Award for Outstanding Supporting Actor in a Musical (De la Peña, nominee)\nTheatre World Award (Illmann, winner)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Red Shoes
 
 *Original musical · opened 16 December 1993 at the Gershwin Theatre, New York*
+
+## Summary
+
+The Red Shoes is a musical with a book by Marsha Norman, lyrics by Norman and Bob Merrill (credited as Paul Stryker) and music by Jule Styne.  Based on Powell and Pressburger's 1948 film, it tells the tale of a young ballerina who performs in an adaptation of the 1845 Hans Christian Andersen story.
 
 ## Run
 
@@ -34,8 +535,14 @@ sources:
 | Previewed from | — |
 | Closed | 1993-12-19 |
 | Performances | 5 |
-| Theatre | Gershwin Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Gershwin Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,12 +557,40 @@ sources:
 | Julian Craster | Hugh Panaro |
 | Lady Ottoline Neston | Pamela Burrell |
 | Livy | Robert Jensen |
-| Performer | Alexies Sánchez, Aliceann Wilson, Catherine Ulissey, James Hadley, Kellye Gordon |
+| Performer | Catherine Ulissey |
+| Performer | Alexies Sánchez |
+| Performer | Aliceann Wilson |
+| Performer | James Hadley |
+| Performer | Kellye Gordon |
 | Sergei Ratov | Tad Ingram |
-| The Company of The Ballet Lermontov | Anita Intrieri, Antonia Franceschi, Christina Johnson, Christina Marie Norrup, Daniel Wright, Geralyn Del Corso, James Weatherstone, Jamie Chandler Torns, Jeff Lander, Jennifer Alexander, Joan Tsao, Jonathan Riseling, Keith LaMelle Thomas, Laurie Gamache, Lydia Gaston, Marie Santella, Mucuy Bolles, Nina Goldman, Oscar Ruge, Scott Fowler |
-| Victoria Page | Amy Wilder, Margaret Illmann |
+| The Company of The Ballet Lermontov | Christina Johnson |
+| The Company of The Ballet Lermontov | Christina Marie Norrup |
+| The Company of The Ballet Lermontov | Daniel Wright |
+| The Company of The Ballet Lermontov | Geralyn Del Corso |
+| The Company of The Ballet Lermontov | Anita Intrieri |
+| The Company of The Ballet Lermontov | James Weatherstone |
+| The Company of The Ballet Lermontov | Jamie Chandler Torns |
+| The Company of The Ballet Lermontov | Jeff Lander |
+| The Company of The Ballet Lermontov | Jennifer Alexander |
+| The Company of The Ballet Lermontov | Joan Tsao |
+| The Company of The Ballet Lermontov | Jonathan Riseling |
+| The Company of The Ballet Lermontov | Keith LaMelle Thomas |
+| The Company of The Ballet Lermontov | Antonia Franceschi |
+| The Company of The Ballet Lermontov | Laurie Gamache |
+| The Company of The Ballet Lermontov | Lydia Gaston |
+| The Company of The Ballet Lermontov | Marie Santella |
+| The Company of The Ballet Lermontov | Mucuy Bolles |
+| The Company of The Ballet Lermontov | Nina Goldman |
+| The Company of The Ballet Lermontov | Oscar Ruge |
+| The Company of The Ballet Lermontov | Scott Fowler |
+| Victoria Page | Amy Wilder |
+| Victoria Page | Margaret Illmann |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -137,16 +672,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Kenneth G Keneally |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 1993-11-07 |
+| Last report | 1993-12-19 |
+| Total gross | $2,568,652 |
+| Paid attendance | 66,477 |
+| Reported performances | 5 |
+| Average ticket | $38.64 |
+| Average capacity | 61.7% |
+| Best week | 1993-12-05 · $417,040 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In 1921-1922 the Russian Ballet Lermontov company performs in London, Paris and Monte Carlo. Victoria Page is a ballet dancer with the company, which is led by Boris Lermontov. Julian Craster is an idealistic but egocentric young composer, who is in love with Victoria. Lermontov is a middle-aged impresario who wants to control Victoria, both on-stage and off. She is torn between the two men and her desire to dance, and ultimately commits suicide.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Red Shoes (musical)](https://en.wikipedia.org/wiki/The_Red_Shoes_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

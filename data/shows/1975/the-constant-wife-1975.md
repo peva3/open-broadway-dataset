@@ -1,30 +1,234 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323550"
 title: "The Constant Wife"
 slug: "the-constant-wife-1975"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1975-04-14"
-closing_date: "1975-05-10"
-preview_date: null
-performances: 32
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1975-04-14"
+  closing: "1975-05-10"
+counts:
+  previews: null
+  performances: 32
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1975-04-14"
+      end: "1975-05-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Culver"
+      performer: "Brenda Forbes"
+      person_id: "12713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie-Louise Durham"
+      performer: "Caroline Lagerfelt"
+      person_id: "14927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Culver"
+      performer: "Constance Dix"
+      person_id: "19546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha Culver"
+      performer: "Delphi Lawrence"
+      person_id: "22898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mortimer Durham"
+      performer: "Donald Silber"
+      person_id: "24373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constance Middleton"
+      performer: "Ingrid Bergman"
+      person_id: "48296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Middleton, F.R.C.S."
+      performer: "Jack Gwillim"
+      person_id: "50292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constance Middleton"
+      performer: "Jillian Lindig"
+      person_id: "55424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "F.R.C.S."
+      performer: "Joe Hill"
+      person_id: "56345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara Fawcett"
+      performer: "Marti Stevens"
+      person_id: "75197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernard Kersal"
+      performer: "Paul Harding"
+      person_id: "87670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bentley"
+      performer: "Richard Marr"
+      person_id: "92958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie-Louise Durham"
+      performer: "Sigourney Weaver"
+      person_id: "100233"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "John Gielgud"
+      person_id: "57551"
+    - department: "design"
+      role: "scenic designer"
+      name: "Alan Tagg"
+      person_id: "1944"
+    - department: "design"
+      role: "costume designer"
+      name: "Beatrice Dawson"
+      person_id: "8770"
+    - department: "design"
+      role: "lighting designer"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "hair designer"
+      name: "Joseph Osofsky"
+      person_id: "59897"
+  producers:
+    - role: "producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "producer (by arrangement with)"
+      name: "Ltd. H.m. Tennent"
+      person_id: "42811"
+  crew:
+    - role: "production stage manager"
+      name: "David Taylor"
+      person_id: "22335"
+    - role: "stage manager"
+      name: "Joe Hill"
+      person_id: "56345"
+    - role: "production manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "assistant stage manager"
+      name: "Sigourney Weaver"
+      person_id: "100233"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Constant Wife"
+  url: "https://en.wikipedia.org/wiki/The_Constant_Wife"
+  pageid: 2617237
+  match_score: 4
+  summary: "The Constant Wife, a play written in 1926 by W. Somerset Maugham, is a comedy whose modern and amusing take on marriage and infidelity gives a quick-witted, alternative view on how to deal with an extramarital affair.\nA \"sparkling comedy of ill manners\", The Constant Wife features the resourceful and charming Constance Middleton, who has long known that her husband had been having an affair with her best friend, Marie-Louise. When the affair is publicly acknowledged, rather than reprimanding or divorcing him, she embraces the opportunity to create an independent life, starting a new job, paying her husband for room and board, and taking on her own lover.\nThe Constant Wife was later published for general sale in April 1927."
+  plot: "Called one of Maugham's \"most clever and captivating creations\", Constance is the calm, intelligent, and self-possessed wife of John Middleton, a successful London doctor. Knowing full well of her husband's infidelity with her best friend Marie-Louise, Constance purposefully pretends that she has no idea of the affair. When Marie-Louise's jealous husband publicly confronts Constance about their spouses' affair, Constance protects both her husband and Marie-Louise by cleverly lying to disprove his evidence. She later reveals to her family that she has known of the affair all along, and further confounds them by demonstrating a total lack of sentiment on the subject of matrimony. Resolving to establish her own economic independence (\"which she considers the only real independence\"), she goes into business as an interior decorator with her friend Barbara. After taking London by storm in her new role, she determines to pay her husband for her room and board, and then announces she is going off for an Italian vacation with a longtime admirer. Her husband is, in turn, shocked and outraged at this turn of events, but finally capitulates to her outrageous charm—and to their unusual arrangement—as the curtain falls."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Constant Wife
 
 *Revival play · opened 14 April 1975 at the Shubert Theatre (Broadway), New York*
+
+## Summary
+
+The Constant Wife, a play written in 1926 by W. Somerset Maugham, is a comedy whose modern and amusing take on marriage and infidelity gives a quick-witted, alternative view on how to deal with an extramarital affair.
+A "sparkling comedy of ill manners", The Constant Wife features the resourceful and charming Constance Middleton, who has long known that her husband had been having an affair with her best friend, Marie-Louise. When the affair is publicly acknowledged, rather than reprimanding or divorcing him, she embraces the opportunity to create an independent life, starting a new job, paying her husband for room and board, and taking on her own lover.
+The Constant Wife was later published for general sale in April 1927.
 
 ## Run
 
@@ -34,8 +238,14 @@ sources:
 | Previewed from | — |
 | Closed | 1975-05-10 |
 | Performances | 32 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,15 +254,26 @@ sources:
 | Barbara Fawcett | Marti Stevens |
 | Bentley | Richard Marr |
 | Bernard Kersal | Paul Harding |
-| Constance Middleton | Ingrid Bergman, Jillian Lindig |
+| Constance Middleton | Ingrid Bergman |
+| Constance Middleton | Jillian Lindig |
 | F.R.C.S. | Joe Hill |
 | John Middleton, F.R.C.S. | Jack Gwillim |
-| Marie-Louise Durham | Caroline Lagerfelt, Sigourney Weaver |
+| Marie-Louise Durham | Sigourney Weaver |
+| Marie-Louise Durham | Caroline Lagerfelt |
 | Martha Culver | Delphi Lawrence |
 | Mortimer Durham | Donald Silber |
-| Mrs. Culver | Brenda Forbes, Constance Dix |
+| Mrs. Culver | Brenda Forbes |
+| Mrs. Culver | Constance Dix |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -88,6 +309,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | David Taylor |
 | stage manager | Joe Hill |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -96,17 +321,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | W Somerset Maugham |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Called one of Maugham's "most clever and captivating creations", Constance is the calm, intelligent, and self-possessed wife of John Middleton, a successful London doctor. Knowing full well of her husband's infidelity with her best friend Marie-Louise, Constance purposefully pretends that she has no idea of the affair. When Marie-Louise's jealous husband publicly confronts Constance about their spouses' affair, Constance protects both her husband and Marie-Louise by cleverly lying to disprove his evidence. She later reveals to her family that she has known of the affair all along, and further confounds them by demonstrating a total lack of sentiment on the subject of matrimony. Resolving to establish her own economic independence ("which she considers the only real independence"), she goes into business as an interior decorator with her friend Barbara. After taking London by storm in her new role, she determines to pay her husband for her room and board, and then announces she is going off for an Italian vacation with a longtime admirer. Her husband is, in turn, shocked and outraged at this turn of events, but finally capitulates to her outrageous charm—and to their unusual arrangement—as the curtain falls.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Constant Wife](https://en.wikipedia.org/wiki/The_Constant_Wife) (CC BY-SA).

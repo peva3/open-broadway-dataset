@@ -1,30 +1,313 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2374"
 title: "The Straw Hat Revue"
 slug: "the-straw-hat-revue-1939"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1939-09-29"
-closing_date: "1939-12-02"
-preview_date: null
-performances: 75
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Ambassador Theatre"
-  city: "New York"
-  id: "6987"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1939-09-29"
+  closing: "1939-12-02"
+counts:
+  previews: null
+  performances: 75
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "1939-09-29"
+      end: "1939-12-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Albia Kavan"
+      person_id: "2341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Alfred Drake"
+      person_id: "2918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bronson Dudley"
+      person_id: "13057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Danny Kaye"
+      person_id: "21182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dolores Granafei"
+      person_id: "23807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy Bird"
+      person_id: "24881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gertrude Goldsmith"
+      person_id: "40241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Henriette Henning"
+      person_id: "45973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Herbert Shepard"
+      person_id: "46721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Imogene Coca"
+      person_id: "48186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "James Shelton"
+      person_id: "52147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jerome Andrews"
+      person_id: "54782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jerome Robbins"
+      person_id: "54836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lee Brody"
+      person_id: "65575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leon Barte"
+      person_id: "66172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lilli Sandan"
+      person_id: "67262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marjorie Moffet"
+      person_id: "74457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mata  Hari"
+      person_id: "76510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Maude Davis"
+      person_id: "76951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nan Rae"
+      person_id: "83377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nana Matisse"
+      person_id: "83389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pancho Scordi"
+      person_id: "86706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Richard Reed"
+      person_id: "93077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Burton"
+      person_id: "93826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ruthanna Boris"
+      person_id: "97503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Vera Volkenau"
+      person_id: "106940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Bales"
+      person_id: "110218"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "James Shelton"
+      person_id: "52147"
+    - department: "direction"
+      role: "choreographer"
+      name: "Jerome Andrews"
+      person_id: "54782"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Max Liebman"
+      person_id: "77361"
+    - department: "design"
+      role: "scenic designer"
+      name: "Edward Gilbert"
+      person_id: "27913"
+  producers:
+    - role: "producer"
+      name: "Harry Kaufman"
+      person_id: "44110"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Straw Hat Revue"
+  url: "https://en.wikipedia.org/wiki/The_Straw_Hat_Revue"
+  pageid: 64795500
+  match_score: 9
+  summary: "The Straw Hat Revue is a musical comedy revue with sketches mostly by Max Liebman and Samuel Locke, and music and lyrics by Sylvia Fine and James Shelton. It was produced on Broadway in 1939."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Straw Hat Revue
 
 *Original revue · opened 29 September 1939 at the Ambassador Theatre, New York*
+
+## Summary
+
+The Straw Hat Revue is a musical comedy revue with sketches mostly by Max Liebman and Samuel Locke, and music and lyrics by Sylvia Fine and James Shelton. It was produced on Broadway in 1939.
 
 ## Run
 
@@ -34,16 +317,52 @@ sources:
 | Previewed from | — |
 | Closed | 1939-12-02 |
 | Performances | 75 |
-| Theatre | Ambassador Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Albia Kavan, Alfred Drake, Bronson Dudley, Danny Kaye, Dolores Granafei, Dorothy Bird, Gertrude Goldsmith, Henriette Henning, Herbert Shepard, Imogene Coca, James Shelton, Jerome Andrews, Jerome Robbins, Lee Brody, Leon Barte, Lilli Sandan, Marjorie Moffet, Mata  Hari, Maude Davis, Nan Rae, Nana Matisse, Pancho Scordi, Richard Reed, Robert Burton, Ruthanna Boris, Vera Volkenau, William Bales |
+| Performer | Vera Volkenau |
+| Performer | William Bales |
+| Performer | Bronson Dudley |
+| Performer | Danny Kaye |
+| Performer | Albia Kavan |
+| Performer | Dolores Granafei |
+| Performer | Dorothy Bird |
+| Performer | Alfred Drake |
+| Performer | Gertrude Goldsmith |
+| Performer | Henriette Henning |
+| Performer | Herbert Shepard |
+| Performer | Imogene Coca |
+| Performer | James Shelton |
+| Performer | Jerome Andrews |
+| Performer | Jerome Robbins |
+| Performer | Lee Brody |
+| Performer | Leon Barte |
+| Performer | Lilli Sandan |
+| Performer | Marjorie Moffet |
+| Performer | Mata  Hari |
+| Performer | Maude Davis |
+| Performer | Nan Rae |
+| Performer | Nana Matisse |
+| Performer | Pancho Scordi |
+| Performer | Richard Reed |
+| Performer | Robert Burton |
+| Performer | Ruthanna Boris |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -70,24 +389,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Harry Kaufman |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Sam Locke |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Straw Hat Revue](https://en.wikipedia.org/wiki/The_Straw_Hat_Revue) (CC BY-SA).

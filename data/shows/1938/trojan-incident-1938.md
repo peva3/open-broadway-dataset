@@ -1,25 +1,192 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316369"
 title: "Trojan Incident"
 slug: "trojan-incident-1938"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1938-04-21"
-closing_date: null
-preview_date: null
-performances: 26
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "St. James Theatre"
-  city: "New York"
-  id: "5077"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1938-04-21"
+  closing: null
+counts:
+  previews: null
+  performances: 26
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "St. James Theatre (Broadway)"
+      city: "New York"
+      start: "1938-04-21"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Cassandra"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Talthybius"
+      performer: "Colfax Sanderson"
+      person_id: "19295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Soldier"
+      performer: "Edward Segal"
+      person_id: "28284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen"
+      performer: "Evelyn Swenson Eden"
+      person_id: "33015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agamemnon"
+      performer: "Frank Curran"
+      person_id: "35342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hecuba"
+      performer: "Isabel Bonner"
+      person_id: "48878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andromache"
+      performer: "Jane Taylor"
+      person_id: "52774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Menelaus"
+      performer: "Joseph Kramm"
+      person_id: "59738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Odysseus"
+      performer: "Marcel Roussenu"
+      person_id: "72092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thersites"
+      performer: "Michael Cisney"
+      person_id: "78537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Astyanax"
+      performer: "Peggy Romano"
+      person_id: "88675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant"
+      performer: "Willie Kaufman"
+      person_id: "111764"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Wallingford Riegger"
+      person_id: "108864"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Helen Tamiris"
+      person_id: "45632"
+    - department: "design"
+      role: "scenic designer"
+      name: "Howard Bay"
+      person_id: "47356"
+  producers:
+    - role: "producer"
+      name: "Dillard Long"
+      person_id: "23579"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Trojan Incident
@@ -34,8 +201,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 26 |
-| Theatre | St. James Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | St. James Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -54,7 +227,11 @@ sources:
 | Talthybius | Colfax Sanderson |
 | Thersites | Michael Cisney |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -80,25 +257,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Dillard Long |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

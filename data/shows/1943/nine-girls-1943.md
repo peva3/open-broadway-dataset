@@ -1,30 +1,180 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322647"
 title: "Nine Girls"
 slug: "nine-girls-1943"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1943-01-13"
-closing_date: "1943-01-16"
-preview_date: null
-performances: 5
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1943-01-13"
+  closing: "1943-01-16"
+counts:
+  previews: null
+  performances: 5
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "1943-01-13"
+      end: "1943-01-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mary"
+      performer: "Adele Longmire"
+      person_id: "1018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice"
+      performer: "Barbara Bel Geddes"
+      person_id: "8133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stella"
+      performer: "Irene Dailey"
+      person_id: "48422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eve"
+      performer: "KT Stevens"
+      person_id: "61675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty"
+      performer: "Kayo Copeland"
+      person_id: "62921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shirley"
+      performer: "Marilyn Erskine"
+      person_id: "73829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sharon"
+      performer: "Mary McCormack"
+      person_id: "76082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane"
+      performer: "Maxine Stuart"
+      person_id: "77513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frieda"
+      performer: "Ruth K Hill"
+      person_id: "97247"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Reginald Denham"
+      person_id: "92035"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Root"
+      person_id: "58457"
+  producers:
+    - role: "producer"
+      name: "A H Woods"
+      person_id: "211"
+  crew:
+    - role: "stage manager"
+      name: "Ronald T Hammond"
+      person_id: "95817"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Nine Girls"
+  url: "https://en.wikipedia.org/wiki/Nine_Girls"
+  pageid: 57781129
+  match_score: 6
+  summary: "Nine Girls is a 1944 American mystery film directed by Leigh Jason from a screenplay by Karen DeWolf and Connie Lee, based on the 1943 play of the same name by Wilfred H. Petitt. The film stars Ann Harding, Evelyn Keyes, Jinx Falkenburg, Anita Louise, Leslie Brooks, Lynn Merrick, Jeff Donnell, Nina Foch, Shirley Mills, and Marcia Mae Jones."
+  plot: "Police arrive at a cabin in the woods to investigate the murder of a snooty sorority sister on initiation night. It is raining too hard for anyone to leave, and panic sets in as the sorority sisters and their house mother begin to point fingers at one another."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Nine Girls
 
 *Original play · opened 13 January 1943 at the Longacre Theatre, New York*
+
+## Summary
+
+Nine Girls is a 1944 American mystery film directed by Leigh Jason from a screenplay by Karen DeWolf and Connie Lee, based on the 1943 play of the same name by Wilfred H. Petitt. The film stars Ann Harding, Evelyn Keyes, Jinx Falkenburg, Anita Louise, Leslie Brooks, Lynn Merrick, Jeff Donnell, Nina Foch, Shirley Mills, and Marcia Mae Jones.
 
 ## Run
 
@@ -34,8 +184,14 @@ sources:
 | Previewed from | — |
 | Closed | 1943-01-16 |
 | Performances | 5 |
-| Theatre | Longacre Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +207,15 @@ sources:
 | Shirley | Marilyn Erskine |
 | Stella | Irene Dailey |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,6 +244,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Ronald T Hammond |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -88,17 +256,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Wilfred H Pettitt |
 | theatre owner / operator | Select Operating Corporation |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Police arrive at a cabin in the woods to investigate the murder of a snooty sorority sister on initiation night. It is raining too hard for anyone to leave, and panic sets in as the sorority sisters and their house mother begin to point fingers at one another.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Nine Girls](https://en.wikipedia.org/wiki/Nine_Girls) (CC BY-SA).

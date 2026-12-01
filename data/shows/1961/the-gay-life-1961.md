@@ -1,30 +1,494 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4725"
 title: "The Gay Life"
 slug: "the-gay-life-1961"
+aliases:
+  - "The High Life (alternate title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1961-11-18"
-closing_date: "1962-02-24"
-preview_date: null
-performances: 113
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1961-11-18"
+  closing: "1962-02-24"
+counts:
+  previews: null
+  performances: 113
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1961-11-18"
+      end: "1962-02-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dancing Ensemble"
+      performer: "Aura Vainio"
+      person_id: "7756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liesl Brandel"
+      performer: "Barbara Cook"
+      person_id: "8186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Bettye Jenkins"
+      person_id: "10880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Bonnie Brandon"
+      person_id: "12401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Headwaiter"
+      performer: "Carl Nicholas"
+      person_id: "14348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Carol Flemming"
+      person_id: "14717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Carole O'Hara"
+      person_id: "14875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Carolyn Clark"
+      person_id: "14992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Doris Ortiz"
+      person_id: "24731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Eleonore Treiber"
+      person_id: "29276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magda"
+      performer: "Elizabeth Allen"
+      person_id: "29481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Gerald Teijelo"
+      person_id: "39949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Hal Norman"
+      person_id: "42921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Great Gaston"
+      performer: "Jack Adams"
+      person_id: "50040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helene"
+      performer: "Jeanne Bal"
+      person_id: "53930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Jeanne Grant"
+      person_id: "53979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Jenny Workman"
+      person_id: "54680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Joan Bishop"
+      person_id: "55830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna"
+      performer: "Joanne Spiller"
+      person_id: "56141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max"
+      performer: "Jules Munshin"
+      person_id: "60879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "June Card"
+      person_id: "61392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Karoly Barta"
+      person_id: "61956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Ken Ayers"
+      person_id: "63134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Kip Andrews"
+      person_id: "63893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franz"
+      performer: "Leonard Elliott"
+      person_id: "66365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Leslie Franzos"
+      person_id: "66685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herr Brandel"
+      performer: "Loring Smith"
+      person_id: "68673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Louis Kosman"
+      person_id: "69155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Loyce Baker"
+      person_id: "69705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frau Brandel"
+      performer: "Lu Leonard"
+      person_id: "69710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Luce Ennis"
+      person_id: "69748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Marion Fels"
+      person_id: "74046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Proprietor"
+      performer: "\"ii\" Michael Quinn"
+      person_id: "79084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Michel Stuart"
+      person_id: "79367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Nancy Radcliffe"
+      person_id: "83573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Patrick King"
+      person_id: "87211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Ray Kirchner"
+      person_id: "91555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Otto"
+      performer: "Rico Froehlich"
+      person_id: "93389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Russell Goodwin"
+      person_id: "96950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anatol"
+      performer: "Stephen Elliott"
+      person_id: "101254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Sterling Clark"
+      person_id: "101448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Ted Lambrinos"
+      person_id: "103235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Thatcher Clarke"
+      person_id: "103654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Tony LaRusso"
+      person_id: "105914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Tony Russo"
+      person_id: "105959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anatol"
+      performer: "Walter Chiari"
+      person_id: "108977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mimi"
+      performer: "Yvonne Constant"
+      person_id: "112399"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Herbert Greene"
+      person_id: "46612"
+    - department: "music"
+      role: "lyricist"
+      name: "Howard Dietz"
+      person_id: "47391"
+    - department: "music"
+      role: "associate conductor"
+      name: "Karen Gustafson"
+      person_id: "61786"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Robert Starer"
+      person_id: "94838"
+    - department: "direction"
+      role: "director"
+      name: "Gerald Freedman"
+      person_id: "39870"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Herbert Ross"
+      person_id: "46704"
+    - department: "direction"
+      role: "choreographer"
+      name: "\"ii\" Herbert Ross"
+      person_id: "46706"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Nora Kaye"
+      person_id: "85195"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "costume designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "hair designer"
+      name: "Ronald De Mann"
+      person_id: "95742"
+  producers:
+    - role: "producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+  crew:
+    - role: "assistant stage manager"
+      name: "Charles McDaniel"
+      person_id: "16719"
+    - role: "stage manager"
+      name: "Cliff Cothren"
+      person_id: "19025"
+    - role: "production stage manager"
+      name: "Kermit Kegley"
+      person_id: "63554"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Gay Life"
+  url: "https://en.wikipedia.org/wiki/The_Gay_Life"
+  pageid: 9736267
+  match_score: 7
+  summary: "The Gay Life is a musical with a book by Fay and Michael Kanin, lyrics by Howard Dietz, and music by Arthur Schwartz.\nBased on a cycle of seven short plays by Arthur Schnitzler, published in 1893 and first staged in 1910, The Gay Life focuses on womanizing playboy Anatol von Huber. The score is a mixture of traditional Broadway show tunes and operetta."
+  plot: "In Vienna in 1904, Anatol von Huber is to marry Liesl, but his former mistress is discovered with him on his wedding day. In flashback Anatol remembers how he arrived at this circumstance.\nAnatol, a confirmed bachelor and playboy, has decided the time has come to settle down and get married. His target is the sister of his best friend Max, the virginal Liesl, whose longtime crush on him makes her the likeliest candidate. But the young lady is determined to tame the philanderer and make him swear to be true to her before she accepts his proposal.\nAfter meeting Anatol for the first time since she was a child at the marriage mart in Carlsbad, Liesl decides that Anatol is the  man for her. However, as the guests waltz, Anatol leaves with the Frenchwoman Mimi.\nWhen they meet again on Christmas Eve, Liesl tells Anatol how she feels, even though he is with Mimi.\nAnatol learns that Mimi plans on leaving him, and he invents a story about his relationship with Liesl. Anatol does in fact propose, but Liesl is doubtful they will really marry. Her doubts seem to come true when his old flame, Magda, is found in his bedroom. Although Liesl declares that she will not marry him, he proposes again, and they marry."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Gay Life
 
 *Original musical · opened 18 November 1961 at the Shubert Theatre (Broadway), New York*
+
+## Summary
+
+The Gay Life is a musical with a book by Fay and Michael Kanin, lyrics by Howard Dietz, and music by Arthur Schwartz.
+Based on a cycle of seven short plays by Arthur Schnitzler, published in 1893 and first staged in 1910, The Gay Life focuses on womanizing playboy Anatol von Huber. The score is a mixture of traditional Broadway show tunes and operetta.
 
 ## Run
 
@@ -34,16 +498,40 @@ sources:
 | Previewed from | — |
 | Closed | 1962-02-24 |
 | Performances | 113 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Anatol | Stephen Elliott, Walter Chiari |
+| Anatol | Stephen Elliott |
+| Anatol | Walter Chiari |
 | Anna | Joanne Spiller |
-| Dancing Ensemble | Aura Vainio, Bettye Jenkins, Bonnie Brandon, Carol Flemming, Carolyn Clark, Doris Ortiz, Eleonore Treiber, Jenny Workman, Karoly Barta, Kip Andrews, Leslie Franzos, Louis Kosman, Marion Fels, Michel Stuart, Patrick King, Ray Kirchner, Sterling Clark, Thatcher Clarke |
+| Dancing Ensemble | Sterling Clark |
+| Dancing Ensemble | Thatcher Clarke |
+| Dancing Ensemble | Bettye Jenkins |
+| Dancing Ensemble | Bonnie Brandon |
+| Dancing Ensemble | Carol Flemming |
+| Dancing Ensemble | Carolyn Clark |
+| Dancing Ensemble | Doris Ortiz |
+| Dancing Ensemble | Eleonore Treiber |
+| Dancing Ensemble | Jenny Workman |
+| Dancing Ensemble | Karoly Barta |
+| Dancing Ensemble | Kip Andrews |
+| Dancing Ensemble | Leslie Franzos |
+| Dancing Ensemble | Louis Kosman |
+| Dancing Ensemble | Marion Fels |
+| Dancing Ensemble | Aura Vainio |
+| Dancing Ensemble | Michel Stuart |
+| Dancing Ensemble | Patrick King |
+| Dancing Ensemble | Ray Kirchner |
 | Franz | Leonard Elliott |
 | Frau Brandel | Lu Leonard |
 | Headwaiter | Carl Nicholas |
@@ -56,11 +544,26 @@ sources:
 | Otto | Rico Froehlich |
 | Photographer | Gerald Teijelo |
 | Proprietor | "ii" Michael Quinn |
-| Singing Ensemble | Carole O'Hara, Jeanne Grant, Joan Bishop, June Card, Ken Ayers, Loyce Baker, Luce Ennis, Nancy Radcliffe, Tony LaRusso, Tony Russo |
+| Singing Ensemble | Tony LaRusso |
+| Singing Ensemble | Tony Russo |
+| Singing Ensemble | Carole O'Hara |
+| Singing Ensemble | Jeanne Grant |
+| Singing Ensemble | Joan Bishop |
+| Singing Ensemble | June Card |
+| Singing Ensemble | Ken Ayers |
+| Singing Ensemble | Loyce Baker |
+| Singing Ensemble | Luce Ennis |
+| Singing Ensemble | Nancy Radcliffe |
 | The Great Gaston | Jack Adams |
-| Waiter | Hal Norman, Russell Goodwin, Ted Lambrinos |
+| Waiter | Ted Lambrinos |
+| Waiter | Hal Norman |
+| Waiter | Russell Goodwin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -107,6 +610,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Kermit Kegley |
 | stage manager | Cliff Cothren |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -119,17 +626,38 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (suggested by play) | Arthur Schnitzler |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In Vienna in 1904, Anatol von Huber is to marry Liesl, but his former mistress is discovered with him on his wedding day. In flashback Anatol remembers how he arrived at this circumstance.
+Anatol, a confirmed bachelor and playboy, has decided the time has come to settle down and get married. His target is the sister of his best friend Max, the virginal Liesl, whose longtime crush on him makes her the likeliest candidate. But the young lady is determined to tame the philanderer and make him swear to be true to her before she accepts his proposal.
+After meeting Anatol for the first time since she was a child at the marriage mart in Carlsbad, Liesl decides that Anatol is the  man for her. However, as the guests waltz, Anatol leaves with the Frenchwoman Mimi.
+When they meet again on Christmas Eve, Liesl tells Anatol how she feels, even though he is with Mimi.
+Anatol learns that Mimi plans on leaving him, and he invents a story about his relationship with Liesl. Anatol does in fact propose, but Liesl is doubtful they will really marry. Her doubts seem to come true when his old flame, Magda, is found in his bedroom. Although Liesl declares that she will not marry him, he proposes again, and they marry.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Gay Life](https://en.wikipedia.org/wiki/The_Gay_Life) (CC BY-SA).

@@ -1,27 +1,94 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330495"
 title: "Frankie Valli and the Four Seasons in Concert"
 slug: "frankie-valli-and-the-four-seasons-in-concert-2012"
+aliases: []
 show_type: "concert"
 production_type: "other"
-opening_date: "2012-10-19"
-closing_date: "2012-10-27"
-preview_date: "2012-10-19"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2012-10-19"
+  opening: "2012-10-19"
+  closing: "2012-10-27"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "2012-10-19"
+      end: "2012-10-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast: []
+  understudies: []
+  swings: []
+  standbys: []
+  creative: []
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-cast"
   - "no-credits"
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No cast credits recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Frankie Valli and the Four Seasons in Concert
@@ -36,23 +103,80 @@ sources:
 | Previewed from | 2012-10-19 |
 | Closed | 2012-10-27 |
 | Performances | unknown |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | closed |
 
-## Data gaps
+## Pre-Broadway
 
-- No performance count recorded.
+No pre-Broadway engagement recorded.
+
+## Cast
+
+No cast credits recorded.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
-- No credits at all in the seed source.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`
+Flags: `no-cast`, `no-credits`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

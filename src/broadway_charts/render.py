@@ -1,9 +1,10 @@
 """Render one markdown data file per production.
 
-The markdown file is the canonical record: YAML front matter holds the
-machine-readable fields, the body holds the human-readable tables. Sections
-with no data are omitted, and every omission is listed under "Data gaps" so a
-blank is never mistaken for a zero.
+The markdown file is the canonical record: YAML front matter holds every
+machine-readable field, the body holds the human-readable tables. Every field
+is present in the front matter even when no source has supplied a value yet, so
+a later pass can fill it without changing the schema. Omissions are repeated
+under "Data gaps" so a blank is never mistaken for a zero.
 """
 
 from __future__ import annotations
@@ -11,16 +12,17 @@ from __future__ import annotations
 import json
 import re
 import unicodedata
+from dataclasses import dataclass
 from datetime import date
 
+from .grosses import BoxOffice
 from .obd import Person, Show, Theatre
 from .roles import DEPARTMENTS, department
+from .wikipedia import WikiMatch
 
 NEW_YORK_CITIES = {"new york", "new york city", "nyc", "manhattan"}
 
 _DEPARTMENT_TITLES = {
-    "cast": "Cast",
-    "understudies": "Understudies, Standbys and Swings",
     "music": "Music",
     "direction": "Direction and Choreography",
     "design": "Design",
@@ -29,6 +31,16 @@ _DEPARTMENT_TITLES = {
     "orchestra": "Orchestra",
     "other": "Other Credits",
 }
+_DEPARTMENT_ORDER = ("music", "direction", "design", "production", "crew", "orchestra", "other")
+
+
+@dataclass(frozen=True)
+class VenueRun:
+    name: str
+    city: str | None
+    start: date | None
+    end: date | None
+    note: str | None
 
 
 def slugify(value: str) -> str:
@@ -42,122 +54,396 @@ def file_slug(show: Show) -> str:
     return f"{slugify(show.title)}-{year}" if year else slugify(show.title)
 
 
-def render_show(show: Show, people: dict[str, Person], theatres: dict[str, Theatre]) -> str:
+def render_show(
+    show: Show,
+    people: dict[str, Person],
+    theatres: dict[str, Theatre],
+    wiki: WikiMatch | None = None,
+    box_office: BoxOffice | None = None,
+) -> str:
     theatre = theatres.get(show.theatre_id)
-    cast, other = _split_credits(show)
-    flags = _flags(show, theatre, cast, other)
+    broadway, pre_broadway = _venues(show, theatre)
+    cast, understudies, other = _split_credits(show)
+    flags = _flags(show, theatre, broadway, cast, other, box_office, wiki)
+    gaps = _gaps(show, theatre, broadway, cast, other, box_office, wiki)
     lines: list[str] = []
 
-    lines.extend(_front_matter(show, theatre, flags))
+    lines.extend(
+        _front_matter(show, theatre, broadway, pre_broadway, cast, understudies, other,
+                      flags, gaps, wiki, box_office, people)
+    )
     lines.append(f"# {show.title}")
     lines.append("")
     lines.append(_subtitle(show, theatre))
     lines.append("")
 
-    lines.extend(_run_section(show, theatre))
-    lines.extend(_cast_table(cast, people))
-    for key in DEPARTMENTS:
-        if key == "cast":
-            continue
-        lines.extend(_credit_table(key, other.get(key, []), people))
+    if wiki and wiki.summary:
+        lines.extend(["## Summary", "", _paragraph(wiki.summary), ""])
 
-    lines.extend(_gaps_section(show, theatre, cast, other, flags))
-    lines.extend(_sources_section())
+    lines.extend(_run_section(show, broadway, pre_broadway))
+    lines.extend(_pre_broadway_section(show, pre_broadway))
+    lines.extend(_cast_table(cast, people))
+    lines.extend(_understudy_table(understudies, people))
+    for key in _DEPARTMENT_ORDER:
+        lines.extend(_credit_table(key, other.get(key, []), people))
+    lines.extend(_box_office_section(box_office))
+    lines.extend(_awards_section())
+    lines.extend(_adaptations_section())
+    lines.extend(_plot_section(wiki))
+    lines.extend(_gaps_section(gaps, flags))
+    lines.extend(_sources_section(show, wiki, box_office))
     return "\n".join(lines).rstrip() + "\n"
 
 
-def _split_credits(show: Show) -> tuple[dict[str, list[str]], dict[str, list[tuple[str, str]]]]:
-    cast: dict[str, list[str]] = {}
+def _venues(
+    show: Show, theatre: Theatre | None
+) -> tuple[list[VenueRun], list[VenueRun]]:
+    """Separate the New York house from any non-New York tryout venue."""
+    name = theatre.name if theatre else show.theatre_name
+    city = theatre.city if theatre else None
+    if not name:
+        return [], []
+
+    run = VenueRun(
+        name=name,
+        city=city or None,
+        start=show.opening_date,
+        end=show.closing_date,
+        note=None,
+    )
+    if city and city.strip().lower() not in NEW_YORK_CITIES:
+        run = VenueRun(
+            name=name,
+            city=city,
+            start=show.opening_date,
+            end=show.closing_date,
+            note=(
+                "Recorded as the production's venue in the seed source; treated as a "
+                "pre-Broadway engagement because it is outside New York."
+            ),
+        )
+        return [], [run]
+    return [run], []
+
+
+def _split_credits(
+    show: Show,
+) -> tuple[list[tuple[str, str, str]], list[tuple[str, str, str]], dict[str, list[tuple[str, str]]]]:
+    cast: list[tuple[str, str, str]] = []
+    understudies: list[tuple[str, str, str]] = []
     other: dict[str, list[tuple[str, str]]] = {}
     for credit in show.credits:
-        if department(credit.role) == "cast":
-            character = credit.character or "Unnamed role"
-            cast.setdefault(character, []).append(credit.person_id)
+        bucket = department(credit.role)
+        if bucket == "cast":
+            cast.append((credit.character or "Unnamed role", credit.person_id, credit.role))
+        elif bucket == "understudies":
+            understudies.append((credit.character or credit.role, credit.person_id, credit.role))
         else:
-            other.setdefault(department(credit.role), []).append((credit.role, credit.person_id))
-    return cast, other
+            other.setdefault(bucket, []).append((credit.role, credit.person_id))
+    return cast, understudies, other
 
 
-def _front_matter(show: Show, theatre: Theatre | None, flags: list[str]) -> list[str]:
+def _front_matter(
+    show: Show,
+    theatre: Theatre | None,
+    broadway: list[VenueRun],
+    pre_broadway: list[VenueRun],
+    cast: list[tuple[str, str, str]],
+    understudies: list[tuple[str, str, str]],
+    other: dict[str, list[tuple[str, str]]],
+    flags: list[str],
+    gaps: list[str],
+    wiki: WikiMatch | None,
+    box_office: BoxOffice | None,
+    people: dict[str, Person],
+) -> list[str]:
     data = {
-        "schema_version": 1,
-        "id": f"bway-{show.id}",
+        "schema_version": 2,
+        "id": show.id if show.id.startswith("pb-") else f"bway-{show.id}",
         "title": show.title,
         "slug": file_slug(show),
+        "aliases": _aliases(show.other_titles),
         "show_type": show.show_type.lower() or None,
         "production_type": show.production_type.lower() or None,
-        "opening_date": _iso(show.opening_date),
-        "closing_date": _iso(show.closing_date),
-        "preview_date": _iso(show.preview_date),
-        "performances": show.performances,
-        "intermissions": show.intermissions,
-        "run_minutes": show.run_minutes or None,
-        "theatre": {
-            "name": show.theatre_name or None,
-            "city": theatre.city if theatre else None,
-            "id": show.theatre_id or None,
-            "verified": _theatre_is_new_york(theatre),
+        "is_revival": show.revival,
+        "status": show.status,
+        "dates": {
+            "preview_start": _iso(show.preview_date),
+            "opening": _iso(show.opening_date),
+            "closing": _iso(show.closing_date),
         },
+        "counts": {
+            "previews": None,
+            "performances": show.performances,
+            "intermissions": show.intermissions,
+        },
+        "runtime_minutes": show.run_minutes or None,
+        "venues": {
+            "broadway": [_venue(venue) for venue in broadway],
+            "pre_broadway": {
+                "flagged": show.pre_broadway or bool(pre_broadway),
+                "engagements": [_venue(venue) for venue in pre_broadway],
+            },
+            "tours": [],
+        },
+        "people": {
+            "cast": [
+                {
+                    "character": character,
+                    "performer": _name(people, person_id),
+                    "person_id": person_id,
+                    "billing": None,
+                    "start": None,
+                    "end": None,
+                    "note": None,
+                }
+                for character, person_id, _role in cast
+            ],
+            "understudies": [
+                {
+                    "character": character,
+                    "performer": _name(people, person_id),
+                    "person_id": person_id,
+                    "covers": None,
+                    "start": None,
+                    "end": None,
+                }
+                for character, person_id, _role in understudies
+            ],
+            "swings": [],
+            "standbys": [],
+            "creative": _creative(other, people),
+            "producers": _producers(other, people),
+            "crew": _raw_credits(other.get("crew", []), people),
+            "orchestra": [
+                {
+                    "instrument": role,
+                    "performer": _name(people, person_id),
+                    "person_id": person_id,
+                    "chair": None,
+                }
+                for role, person_id in other.get("orchestra", [])
+            ],
+            "replacements": [],
+        },
+        "box_office": _box_office(box_office),
+        "wikipedia": {
+            "title": wiki.title if wiki else None,
+            "url": wiki.url if wiki else None,
+            "pageid": wiki.pageid if wiki else None,
+            "match_score": wiki.score if wiki else None,
+            "summary": wiki.summary if wiki else None,
+            "plot": wiki.plot if wiki else None,
+            "awards_text": wiki.awards if wiki else None,
+        },
+        "awards": [],
+        "source_material": {"work": None, "author": None},
+        "adaptations": [],
+        "recordings": [],
         "flags": flags,
-        "sources": ["obd-ibdb-2020"],
+        "gaps": gaps,
+        "sources": _sources(show, wiki, box_office),
     }
     lines = ["---"]
-    for key, value in data.items():
-        if isinstance(value, dict):
-            lines.append(f"{key}:")
-            for sub_key, sub_value in value.items():
-                lines.append(f"  {sub_key}: {_yaml(sub_value)}")
-        elif isinstance(value, list):
-            if not value:
-                lines.append(f"{key}: []")
-            else:
-                lines.append(f"{key}:")
-                for item in value:
-                    lines.append(f"  - {_yaml(item)}")
-        else:
-            lines.append(f"{key}: {_yaml(value)}")
+    lines.extend(_yaml(data))
     lines.append("---")
     lines.append("")
     return lines
+
+
+def _creative(
+    other: dict[str, list[tuple[str, str]]], people: dict[str, Person]
+) -> list[dict]:
+    result = []
+    for key in ("music", "direction", "design"):
+        for role, person_id in other.get(key, []):
+            result.append(
+                {
+                    "department": key,
+                    "role": role,
+                    "name": _name(people, person_id),
+                    "person_id": person_id,
+                }
+            )
+    return result
+
+
+def _producers(
+    other: dict[str, list[tuple[str, str]]], people: dict[str, Person]
+) -> list[dict]:
+    result = []
+    for role, person_id in other.get("production", []):
+        if "producer" in role.lower():
+            result.append(
+                {
+                    "role": role,
+                    "name": _name(people, person_id),
+                    "person_id": person_id,
+                }
+            )
+    return result
+
+
+def _raw_credits(
+    credits: list[tuple[str, str]], people: dict[str, Person]
+) -> list[dict]:
+    return [
+        {
+            "role": role,
+            "name": _name(people, person_id),
+            "person_id": person_id,
+        }
+        for role, person_id in credits
+    ]
+
+
+def _box_office(box_office: BoxOffice | None) -> dict:
+    if not box_office:
+        return {
+            "source": None,
+            "first_week": None,
+            "last_week": None,
+            "weeks": 0,
+            "total_gross": None,
+            "total_attendance": None,
+            "total_performances": None,
+            "average_ticket": None,
+            "average_capacity_pct": None,
+            "best_week": None,
+            "best_week_gross": None,
+            "coverage_end": None,
+            "weekly": [],
+        }
+    best = box_office.best_week
+    return {
+        "source": box_office.source,
+        "first_week": _iso(box_office.first_week),
+        "last_week": _iso(box_office.last_week),
+        "weeks": len(box_office.weeks),
+        "total_gross": box_office.total_gross,
+        "total_attendance": box_office.total_attendance,
+        "total_performances": box_office.total_performances,
+        "average_ticket": box_office.average_ticket,
+        "average_capacity_pct": box_office.average_capacity_pct,
+        "best_week": _iso(best.week) if best else None,
+        "best_week_gross": best.gross if best else None,
+        "coverage_end": _iso(box_office.coverage_end),
+        "weekly": [
+            {
+                "week": _iso(week.week),
+                "gross": week.gross,
+                "attendance": week.attendance,
+                "capacity_pct": week.capacity_pct,
+                "performances": week.performances,
+            }
+            for week in box_office.weeks
+        ],
+    }
+
+
+def _sources(
+    show: Show, wiki: WikiMatch | None, box_office: BoxOffice | None
+) -> list[dict]:
+    sources: dict[str, list[str]] = {}
+    if show.discovered:
+        sources["playbill-weekly"] = ["discovery", "venues", "performances"]
+    else:
+        sources["obd-ibdb-2020"] = [
+            "dates", "venues", "production_type", "credits", "performances",
+        ]
+    if wiki:
+        sources["wikipedia"] = ["summary", "plot", "awards_text"]
+    if box_office:
+        fields = sources.setdefault(box_office.source, [])
+        if "box_office" not in fields:
+            fields.append("box_office")
+    return [{"id": key, "fields": value} for key, value in sources.items()]
 
 
 def _subtitle(show: Show, theatre: Theatre | None) -> str:
     kind = (show.show_type or "production").lower()
     production = show.production_type.lower()
     descriptor = f"{production} {kind}".strip() or kind
-    venue = theatre.name if theatre else show.theatre_name
+    venue = theatre.name if theatre else show.theatre_name or "venue unknown"
     city = f", {theatre.city}" if theatre and theatre.city else ""
     when = show.opening_date.strftime("%d %B %Y") if show.opening_date else "date unknown"
     return f"*{descriptor.capitalize()} · opened {when} at the {venue}{city}*"
 
 
-def _run_section(show: Show, theatre: Theatre | None) -> list[str]:
+def _run_section(
+    show: Show, broadway: list[VenueRun], pre_broadway: list[VenueRun]
+) -> list[str]:
+    venue = ", ".join(
+        f"{run.name}{f', {run.city}' if run.city else ''}" for run in broadway
+    ) or ("pre-Broadway venue only" if pre_broadway else "unknown")
     rows = [
         ("Opened", _iso(show.opening_date) or "unknown"),
         ("Previewed from", _iso(show.preview_date) or "—"),
         ("Closed", _iso(show.closing_date) or "open-ended"),
         ("Performances", _thousands(show.performances)),
-        ("Theatre", f"{theatre.name if theatre else show.theatre_name}"),
+        ("Intermissions", str(show.intermissions) if show.intermissions is not None else "unknown"),
+        ("Runtime", f"{show.run_minutes} minutes" if show.run_minutes else "unknown"),
+        ("Broadway theatre", venue),
         ("Status", show.status),
     ]
     lines = ["## Run", "", "| Field | Value |", "| --- | --- |"]
     lines.extend(f"| {label} | {value} |" for label, value in rows)
     lines.append("")
-    if show.pre_broadway:
-        lines.append("Pre-Broadway engagement recorded; the source date may be a tryout rather than the New York opening.")
+    if pre_broadway and not broadway:
+        lines.append(
+            "The seed source lists only a non-New York venue; the Broadway house and "
+            "opening date still need verification."
+        )
         lines.append("")
     return lines
 
 
-def _cast_table(cast: dict[str, list[str]], people: dict[str, Person]) -> list[str]:
-    if not cast:
-        return []
-    lines = ["## Cast", "", "| Character | Performer |", "| --- | --- |"]
-    for character in sorted(cast):
-        names = sorted(_name(people, pid) for pid in cast[character])
-        lines.append(f"| {_cell(character)} | {_cell(', '.join(names))} |")
+def _pre_broadway_section(show: Show, pre_broadway: list[VenueRun]) -> list[str]:
+    lines = ["## Pre-Broadway", ""]
+    if not pre_broadway:
+        if show.pre_broadway:
+            lines.append(
+                "The source flags a pre-Broadway engagement, but no venue or dates are recorded."
+            )
+        else:
+            lines.append("No pre-Broadway engagement recorded.")
+        lines.append("")
+        return lines
+    lines.extend(["| Venue | City | Start | End | Note |", "| --- | --- | --- | --- | --- |"])
+    for run in pre_broadway:
+        lines.append(
+            f"| {_cell(run.name)} | {_cell(run.city or 'unknown')} | "
+            f"{_iso(run.start) or '—'} | {_iso(run.end) or '—'} | {_cell(run.note or '')} |"
+        )
     lines.append("")
-    lines.append("Roles are listed alphabetically; the source does not preserve billing order.")
+    return lines
+
+
+def _cast_table(cast: list[tuple[str, str, str]], people: dict[str, Person]) -> list[str]:
+    if not cast:
+        return ["## Cast", "", "No cast credits recorded.", ""]
+    lines = ["## Cast", "", "| Character | Performer |", "| --- | --- |"]
+    for character, person_id, _role in sorted(cast, key=lambda row: (row[0].lower(), row[1])):
+        lines.append(f"| {_cell(character)} | {_cell(_name(people, person_id))} |")
+    lines.append("")
+    lines.append("Roles are alphabetical; the source does not preserve billing order.")
+    lines.append("")
+    return lines
+
+
+def _understudy_table(
+    understudies: list[tuple[str, str, str]], people: dict[str, Person]
+) -> list[str]:
+    lines = ["## Understudies, Standbys and Swings", ""]
+    if not understudies:
+        lines.append("No understudies, standbys or swings recorded.")
+        lines.append("")
+        return lines
+    lines.extend(["| Character | Performer | Credit |", "| --- | --- | --- |"])
+    for character, person_id, role in sorted(understudies):
+        lines.append(
+            f"| {_cell(character)} | {_cell(_name(people, person_id))} | {_cell(role)} |"
+        )
     lines.append("")
     return lines
 
@@ -165,12 +451,16 @@ def _cast_table(cast: dict[str, list[str]], people: dict[str, Person]) -> list[s
 def _credit_table(
     key: str, credits: list[tuple[str, str]], people: dict[str, Person]
 ) -> list[str]:
+    title = _DEPARTMENT_TITLES.get(key, key.title())
+    lines = [f"## {title}", ""]
     if not credits:
-        return []
+        lines.append(f"No {title.lower()} credits recorded.")
+        lines.append("")
+        return lines
     grouped: dict[str, list[str]] = {}
     for role, person_id in credits:
         grouped.setdefault(role, []).append(_name(people, person_id))
-    lines = [f"## {_DEPARTMENT_TITLES.get(key, key.title())}", "", "| Role | Person |", "| --- | --- |"]
+    lines.extend(["| Role | Person |", "| --- | --- |"])
     for role in sorted(grouped):
         names = ", ".join(sorted(set(grouped[role])))
         lines.append(f"| {_cell(role)} | {_cell(names)} |")
@@ -178,44 +468,78 @@ def _credit_table(
     return lines
 
 
-def _gaps_section(
-    show: Show,
-    theatre: Theatre | None,
-    cast: dict[str, list[str]],
-    other: dict[str, list[tuple[str, str]]],
-    flags: list[str],
-) -> list[str]:
-    gaps: list[str] = []
-    if not show.opening_date:
-        gaps.append("No opening date in the seed source.")
-    if not show.preview_date:
-        gaps.append("No preview date recorded.")
-    if not show.closing_date:
-        gaps.append("No closing date recorded.")
-    if not show.performances:
-        gaps.append("No performance count recorded.")
-    if not cast:
-        gaps.append("No cast credits recorded.")
-    if not other.get("understudies"):
-        gaps.append("No understudies, standbys or swings recorded.")
-    if not other.get("orchestra"):
-        gaps.append("No orchestra players or instruments recorded.")
-    if not other.get("crew"):
-        gaps.append("No stage crew recorded.")
-    if theatre and theatre.city and not _theatre_is_new_york(theatre):
-        gaps.append(
-            f"Listed theatre is in {theatre.city}, not New York; this is likely a "
-            "pre-Broadway tryout venue and the Broadway house still needs verification."
+def _box_office_section(box_office: BoxOffice | None) -> list[str]:
+    lines = ["## Box Office", ""]
+    if not box_office:
+        lines.append(
+            "No weekly grosses recorded. The weekly table begins in 1990, so earlier "
+            "productions need trade-paper or newspaper sourcing."
         )
-    if not theatre:
-        gaps.append("Listed theatre is not in the theatre reference table.")
-    gaps.append("Weekly grosses, ticket prices and attendance are not in the seed source.")
-    gaps.append("Casting-change dates are not in the seed source.")
-    gaps.append("Plot summary not yet imported.")
-    if not show.credits:
-        gaps.append("No credits at all in the seed source.")
+        lines.append("")
+        return lines
+    rows = [
+        ("Reported weeks", str(len(box_office.weeks))),
+        ("First report", _iso(box_office.first_week)),
+        ("Last report", _iso(box_office.last_week)),
+        ("Total gross", f"${box_office.total_gross:,}"),
+        ("Paid attendance", f"{box_office.total_attendance:,}"),
+        ("Reported performances", f"{box_office.total_performances:,}"),
+        (
+            "Average ticket",
+            f"${box_office.average_ticket:,.2f}" if box_office.average_ticket else "unknown",
+        ),
+        (
+            "Average capacity",
+            f"{box_office.average_capacity_pct}%" if box_office.average_capacity_pct else "unknown",
+        ),
+    ]
+    best = box_office.best_week
+    if best:
+        rows.append(("Best week", f"{_iso(best.week)} · ${best.gross:,}"))
+    lines.extend(["| Field | Value |", "| --- | --- |"])
+    lines.extend(f"| {label} | {value} |" for label, value in rows)
+    lines.append("")
+    lines.append("The full weekly series is embedded in `box_office.weekly` in the front matter.")
+    if box_office.coverage_end and (box_office.coverage_end - box_office.last_week).days > 60:
+        lines.append(
+            f"The weekly source ends on {_iso(box_office.coverage_end)}; later weeks are not recorded."
+        )
+    lines.append("")
+    return lines
 
-    lines = ["## Data gaps", ""]
+
+def _awards_section() -> list[str]:
+    return [
+        "## Awards",
+        "",
+        "No structured award records imported yet; the article's awards text, when "
+        "available, is stored under `wikipedia.awards_text`.",
+        "",
+    ]
+
+
+def _adaptations_section() -> list[str]:
+    return [
+        "## Adaptations and Recordings",
+        "",
+        "No cast recordings, film or television adaptations recorded yet.",
+        "",
+    ]
+
+
+def _plot_section(wiki: WikiMatch | None) -> list[str]:
+    lines = ["## Plot", ""]
+    if not wiki or not wiki.plot:
+        lines.append("No plot summary recorded.")
+        lines.append("")
+        return lines
+    lines.append(_paragraph(wiki.plot))
+    lines.append("")
+    return lines
+
+
+def _gaps_section(gaps: list[str], flags: list[str]) -> list[str]:
+    lines = ["## Data Gaps", ""]
     lines.extend(f"- {gap}" for gap in gaps)
     lines.append("")
     if flags:
@@ -224,53 +548,138 @@ def _gaps_section(
     return lines
 
 
-def _sources_section() -> list[str]:
-    return [
-        "## Sources",
-        "",
-        "- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, "
-        "circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.",
-        "",
-    ]
+def _sources_section(
+    show: Show, wiki: WikiMatch | None, box_office: BoxOffice | None
+) -> list[str]:
+    lines = ["## Sources", ""]
+    if show.discovered:
+        lines.append(
+            "- `playbill-weekly` — weekly Broadway box-office reports; the run was "
+            "discovered from these reports because it is missing from the seed dataset."
+        )
+    else:
+        lines.append(
+            "- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived "
+            "snapshot, circa 2020). Treated as a seed, not an authority."
+        )
+    if wiki:
+        lines.append(f"- `wikipedia` — [{wiki.title}]({wiki.url}) (CC BY-SA).")
+    if box_office:
+        if box_office.source not in ("playbill-weekly",):
+            lines.append(
+                f"- `{box_office.source}` — weekly Broadway box-office reports."
+            )
+    lines.append("")
+    return lines
 
 
 def _flags(
     show: Show,
     theatre: Theatre | None,
-    cast: dict[str, list[str]],
+    broadway: list[VenueRun],
+    cast: list[tuple[str, str, str]],
     other: dict[str, list[tuple[str, str]]],
+    box_office: BoxOffice | None,
+    wiki: WikiMatch | None,
 ) -> list[str]:
     flags: list[str] = []
     if show.never_opened:
         flags.append("never-opened")
-    if show.pre_broadway:
-        flags.append("pre-broadway-engagement")
     if not show.opening_date:
         flags.append("missing-opening-date")
-    if theatre is None:
+    if theatre is None and not broadway:
         flags.append("theatre-unknown")
-    elif theatre.city and not _theatre_is_new_york(theatre):
-        flags.append("theatre-outside-new-york")
+    if theatre and theatre.city and theatre.city.strip().lower() not in NEW_YORK_CITIES:
+        flags.append("non-new-york-venue")
+    if show.pre_broadway:
+        flags.append("pre-broadway-engagement")
     if not cast:
         flags.append("no-cast")
     if not show.credits:
         flags.append("no-credits")
     if not other.get("understudies"):
         flags.append("no-understudies")
+    if not box_office:
+        flags.append("no-box-office")
+    if not wiki:
+        flags.append("no-wikipedia-match")
+    if show.discovered:
+        flags.append("discovered-from-box-office")
+    if show.production_type.lower() == "return engagement":
+        flags.append("return-engagement")
     return flags
 
 
-def _theatre_is_new_york(theatre: Theatre | None) -> bool:
-    return bool(theatre and theatre.city.strip().lower() in NEW_YORK_CITIES)
+def _gaps(
+    show: Show,
+    theatre: Theatre | None,
+    broadway: list[VenueRun],
+    cast: list[tuple[str, str, str]],
+    other: dict[str, list[tuple[str, str]]],
+    box_office: BoxOffice | None,
+    wiki: WikiMatch | None,
+) -> list[str]:
+    gaps: list[str] = []
+    if not show.opening_date:
+        gaps.append("No opening date in the seed source.")
+    if not show.closing_date:
+        gaps.append("No closing date recorded.")
+    if show.preview_date is None:
+        gaps.append("No preview start recorded; the preview count is also unknown.")
+    if show.performances is None:
+        gaps.append("No performance count recorded.")
+    if not broadway:
+        gaps.append("No verified New York theatre recorded.")
+    if not cast:
+        gaps.append("No cast credits recorded.")
+    if not other.get("understudies"):
+        gaps.append("No understudies, standbys or swings recorded.")
+    if not other.get("orchestra"):
+        gaps.append("No orchestra players or instruments recorded.")
+    if not other.get("crew"):
+        gaps.append("No stage crew recorded.")
+    if not box_office:
+        gaps.append("No weekly grosses, ticket prices or attendance recorded.")
+    if not wiki:
+        gaps.append("No Wikipedia article matched, so no summary or plot is recorded.")
+    elif not wiki.plot:
+        gaps.append("No plot section found in the matched article.")
+    gaps.append("Casting-change dates and replacement timelines are not recorded.")
+    gaps.append("Awards, source material, adaptations and recordings are not imported yet.")
+    if theatre and theatre.city and theatre.city.strip().lower() not in NEW_YORK_CITIES:
+        gaps.append(
+            "The only recorded venue is outside New York; the Broadway house and "
+            "opening date need verification."
+        )
+    if show.production_type.lower() == "return engagement":
+        gaps.append(
+            "This run is a return engagement of an earlier production with the same "
+            "title, not a new staging; confirm whether it should share that production's record."
+        )
+    if show.discovered:
+        gaps.append(
+            "This run was discovered from weekly box-office reports, not the seed "
+            "dataset; credits, awards and opening-night details still need verification."
+        )
+        if show.closing_date:
+            gaps.append(
+                "The closing date is the last week with a box-office report, not a "
+                "verified closing date."
+            )
+    return gaps
 
 
-def _name(people: dict[str, Person], person_id: str) -> str:
-    person = people.get(person_id)
+def _name(people_map: dict[str, Person], person_id: str) -> str:
+    person = people_map.get(person_id)
     return person.name if person else f"Unknown ({person_id})"
 
 
 def _cell(value: str) -> str:
     return value.replace("|", "\\|").strip()
+
+
+def _paragraph(value: str) -> str:
+    return re.sub(r"\n{2,}", "\n\n", value.strip())
 
 
 def _iso(value: date | None) -> str | None:
@@ -281,11 +690,73 @@ def _thousands(value: int | None) -> str:
     return f"{value:,}" if value else "unknown"
 
 
-def _yaml(value: object) -> str:
+def _aliases(value: str) -> list[str]:
+    return [part.strip() for part in re.split(r"[;|]", value or "") if part.strip()]
+
+
+def _venue(venue: VenueRun) -> dict:
+    return {
+        "name": venue.name,
+        "city": venue.city,
+        "start": _iso(venue.start),
+        "end": _iso(venue.end),
+        "note": venue.note,
+    }
+
+
+def _yaml(value: object, indent: int = 0) -> list[str]:
+    pad = "  " * indent
+    if isinstance(value, dict):
+        if not value:
+            return [f"{pad}{{}}"]
+        lines: list[str] = []
+        for key, item in value.items():
+            if isinstance(item, (dict, list)):
+                if item:
+                    lines.append(f"{pad}{key}:")
+                    lines.extend(_yaml(item, indent + 1))
+                else:
+                    lines.append(f"{pad}{key}: {'{}' if isinstance(item, dict) else '[]'}")
+            else:
+                lines.append(f"{pad}{key}: {_scalar(item)}")
+        return lines
+    if isinstance(value, list):
+        if not value:
+            return [f"{pad}[]"]
+        lines = []
+        for item in value:
+            if isinstance(item, dict):
+                if not item:
+                    lines.append(f"{pad}- {{}}")
+                    continue
+                first = True
+                for key, sub in item.items():
+                    prefix = f"{pad}- " if first else f"{pad}  "
+                    if isinstance(sub, (dict, list)):
+                        if sub:
+                            lines.append(f"{prefix}{key}:")
+                            lines.extend(_yaml(sub, indent + 2))
+                        else:
+                            lines.append(
+                                f"{prefix}{key}: {'{}' if isinstance(sub, dict) else '[]'}"
+                            )
+                    else:
+                        lines.append(f"{prefix}{key}: {_scalar(sub)}")
+                    first = False
+            elif isinstance(item, list) and item:
+                lines.append(f"{pad}-")
+                lines.extend(_yaml(item, indent + 1))
+            else:
+                lines.append(f"{pad}- {_scalar(item)}")
+        return lines
+    return [f"{pad}{_scalar(value)}"]
+
+
+def _scalar(value: object) -> str:
     if value is None:
         return "null"
     if isinstance(value, bool):
         return "true" if value else "false"
-    if isinstance(value, int):
-        return str(value)
+    if isinstance(value, (int, float)):
+        return json.dumps(value)
     return json.dumps(str(value), ensure_ascii=False)

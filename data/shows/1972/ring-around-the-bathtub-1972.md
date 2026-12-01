@@ -1,25 +1,204 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321712"
 title: "Ring Around the Bathtub"
 slug: "ring-around-the-bathtub-1972"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1972-04-29"
-closing_date: "1972-04-29"
-preview_date: null
-performances: 1
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1972-04-29"
+  closing: "1972-04-29"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1972-04-29"
+      end: "1972-04-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mr. Enright"
+      performer: "Alek Primrose"
+      person_id: "2418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Hanlon"
+      performer: "Carmen Mathews"
+      person_id: "14632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esme Train"
+      performer: "Carol Kane"
+      person_id: "14751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Darcy Train"
+      performer: "Eileen Kearney"
+      person_id: "28764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie Train"
+      performer: "Elizabeth Ashley"
+      person_id: "29488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. Harfeather"
+      performer: "James Greene"
+      person_id: "51580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Radio Commentator"
+      performer: "John Cannon"
+      person_id: "57070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse Samson"
+      performer: "Kate Wilkinson"
+      person_id: "62141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bea Rockosy"
+      performer: "Kathleen Maguire"
+      person_id: "62514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis Rockosy"
+      performer: "Louis Turenne"
+      person_id: "69291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cousin Esther"
+      performer: "Margaret Linn"
+      person_id: "72530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dan Train"
+      performer: "Richard Mulligan"
+      person_id: "92997"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Harold Stone"
+      person_id: "43444"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "sound designer"
+      name: "Gary Harris"
+      person_id: "37712"
+    - department: "design"
+      role: "costume designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "lighting designer"
+      name: "Roger Morgan"
+      person_id: "95434"
+  producers:
+    - role: "producer"
+      name: "Jay Wolf"
+      person_id: "53369"
+  crew:
+    - role: "stage manager"
+      name: "Joel Wolfe"
+      person_id: "56633"
+    - role: "production stage manager"
+      name: "Steve Zweigbaum"
+      person_id: "101613"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Ring Around the Bathtub
@@ -34,8 +213,14 @@ sources:
 | Previewed from | — |
 | Closed | 1972-04-29 |
 | Performances | 1 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -54,7 +239,15 @@ sources:
 | Nurse Samson | Kate Wilkinson |
 | Radio Commentator | John Cannon |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,23 +278,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Steve Zweigbaum |
 | stage manager | Joel Wolfe |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Jane Trahey |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

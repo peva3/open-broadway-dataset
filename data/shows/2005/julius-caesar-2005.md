@@ -1,30 +1,471 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11448"
 title: "Julius Caesar"
 slug: "julius-caesar-2005"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2005-04-03"
-closing_date: "2005-06-12"
-preview_date: null
-performances: 81
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2005-04-03"
+  closing: "2005-06-12"
+counts:
+  previews: null
+  performances: 81
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "2005-04-03"
+      end: "2005-06-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Aaron Krohn"
+      person_id: "486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Soldier"
+      performer: "Christopher McHale"
+      person_id: "18118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cassius"
+      performer: "Colm Feore"
+      person_id: "19382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dan Moran"
+      person_id: "20709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cinna, the Poet"
+      performer: "David Cromwell"
+      person_id: "21646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcus Brutus"
+      performer: "Denzel Washington"
+      person_id: "23105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marc Antony"
+      performer: "Eamon Walker"
+      person_id: "26341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cato"
+      performer: "Ed Onipede Blunt"
+      person_id: "26608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Effie Johnson"
+      person_id: "28684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trebonius"
+      performer: "Henry Woronicz"
+      person_id: "46469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Howard Overshown"
+      person_id: "47501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Howard W Overshown"
+      person_id: "47558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Casca"
+      performer: "Jack Willis"
+      person_id: "50757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Artemidora"
+      performer: "Jacqueline Antaramian"
+      person_id: "50925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Popilius Lena"
+      performer: "Jason Manuel Olazábal"
+      person_id: "53157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jessica Hecht"
+      person_id: "55166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flavius"
+      performer: "John Douglas Thompson"
+      person_id: "57299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Cobbler"
+      performer: "Keith Davis"
+      person_id: "62975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Octavius Caesar"
+      performer: "Kelly AuCoin"
+      person_id: "63070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kurt Rhoads"
+      person_id: "64231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mark Mineart"
+      person_id: "74733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucius"
+      performer: "Maurice Jones"
+      person_id: "77172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messala"
+      performer: "Patrick Page"
+      person_id: "87246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucilius"
+      performer: "Peter Jay Fernandez"
+      person_id: "89247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clitus"
+      performer: "Quentin Maré"
+      person_id: "90590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lepidus"
+      performer: "Richard Topol"
+      person_id: "93205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Soldier"
+      performer: "Seth Fisher"
+      person_id: "99335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Soothsayer"
+      performer: "Stephen Lee Anderson"
+      person_id: "101322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Calpurnia"
+      performer: "Tamara Tunie"
+      person_id: "102998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ty Jones"
+      person_id: "106333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julius Caesar"
+      performer: "William Sadler"
+      person_id: "111442"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "direction"
+      role: "fight director"
+      name: "Robin H McFarquhar"
+      person_id: "95133"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Tre Garrett"
+      person_id: "106113"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Alejo Vietti"
+      person_id: "2417"
+    - department: "design"
+      role: "make-up designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "D M Wood"
+      person_id: "20355"
+    - department: "design"
+      role: "special effects designer"
+      name: "Gregory Meeh"
+      person_id: "41991"
+    - department: "design"
+      role: "costume designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "lighting designer"
+      name: "Mimi Jordan Sherin"
+      person_id: "80178"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Phillip Peglow"
+      person_id: "89928"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ralph Funicello"
+      person_id: "91065"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Randall K Richards"
+      person_id: "91296"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Ruth Pitzer"
+      person_id: "97358"
+  producers:
+    - role: "producer"
+      name: "Freddy De Mann"
+      person_id: "36767"
+    - role: "executive producer"
+      name: "Pilar De Mann"
+      person_id: "90211"
+  crew:
+    - role: "production manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "stage manager"
+      name: "Brian Meister"
+      person_id: "12913"
+    - role: "assistant stage manager"
+      name: "Kevin Bertolacci"
+      person_id: "63593"
+    - role: "production stage manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2005-03-13"
+  last_week: "2005-06-12"
+  weeks: 14
+  total_gross: 8543103
+  total_attendance: 102854
+  total_performances: 81
+  average_ticket: 83.06
+  average_capacity_pct: 92.1
+  best_week: "2005-06-12"
+  best_week_gross: 699180
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2005-03-13"
+      gross: 545149
+      attendance: 6732
+      capacity_pct: 84.4
+      performances: 0
+    - week: "2005-03-20"
+      gross: 561950
+      attendance: 6946
+      capacity_pct: 87.09
+      performances: 0
+    - week: "2005-03-27"
+      gross: 613320
+      attendance: 7468
+      capacity_pct: 93.63
+      performances: 0
+    - week: "2005-04-03"
+      gross: 512782
+      attendance: 6220
+      capacity_pct: 77.98
+      performances: 1
+    - week: "2005-04-10"
+      gross: 560833
+      attendance: 6981
+      capacity_pct: 87.53
+      performances: 8
+    - week: "2005-04-17"
+      gross: 603471
+      attendance: 7459
+      capacity_pct: 93.52
+      performances: 8
+    - week: "2005-04-24"
+      gross: 605952
+      attendance: 7528
+      capacity_pct: 94.38
+      performances: 8
+    - week: "2005-05-01"
+      gross: 593957
+      attendance: 7339
+      capacity_pct: 92.01
+      performances: 8
+    - week: "2005-05-08"
+      gross: 625293
+      attendance: 7350
+      capacity_pct: 92.15
+      performances: 8
+    - week: "2005-05-15"
+      gross: 635161
+      attendance: 7498
+      capacity_pct: 94.01
+      performances: 8
+    - week: "2005-05-22"
+      gross: 651215
+      attendance: 7667
+      capacity_pct: 96.13
+      performances: 8
+    - week: "2005-05-29"
+      gross: 660454
+      attendance: 7707
+      capacity_pct: 96.63
+      performances: 8
+    - week: "2005-06-05"
+      gross: 674386
+      attendance: 7898
+      capacity_pct: 99.02
+      performances: 8
+    - week: "2005-06-12"
+      gross: 699180
+      attendance: 8061
+      capacity_pct: 101.07
+      performances: 8
+wikipedia:
+  title: "Julius Caesar (play)"
+  url: "https://en.wikipedia.org/wiki/Julius_Caesar_%28play%29"
+  pageid: 57328
+  match_score: 8
+  summary: "The Tragedy of Julius Caesar, often shortened to Julius Caesar, is a historical tragedy by William Shakespeare, believed to have been written and first performed in 1599. The play portrays the political conspiracy that led to the assassination of the Roman dictator Julius Caesar and Rome's subsequent civil war. Drawing primarily (with deviations in various aspects) from Sir Thomas North's 1579 translation of Parallel Lives by Plutarch, Shakespeare presents a dramatised account of Caesar's growing power, his murder by a group of senators led by Cassius and Brutus, and the defeat of the conspirators by the forces of Mark Antony and Octavius at the Battle of Philippi.\nAlthough named after Caesar, the play focuses largely on Brutus, whose moral and political dilemmas have often led critics to regard him as its tragic hero. Central themes include the tension between personal loyalty and public duty, the use of rhetoric in politics, and the fragility of republican governance in the face of ambition and power.\nJulius Caesar was among the first plays performed at the Globe Theatre and has remained one of Shakespeare's most frequently staged works. It has been adapted in numerous forms and …"
+  plot: "The play opens with the two tribunes Flavius and Marullus (appointed leaders/officials of Rome) discovering the commoners of Rome celebrating Julius Caesar's triumphant return from defeating the sons of his military rival, Pompey. The tribunes, insulting the crowd for their change in loyalty from Pompey to Caesar, attempt to end the festivities and break up the commoners, who return the insults. During the feast of Lupercal, Caesar holds a victory parade and a soothsayer warns him to \"Beware the ides of March,\" which he ignores. Meanwhile, Cassius attempts to convince Brutus to join his conspiracy to kill Caesar. Although Brutus, friendly towards Caesar, is hesitant to kill him, he agrees that Caesar may be abusing his power. They then hear from Casca that Mark Antony has offered Caesar the crown of Rome three times. Casca tells them that each time Caesar refused it with increasing reluctance, hoping that the crowd watching would insist that he accept the crown. He describes how the crowd applauded Caesar for denying the crown, and how this upset Caesar. On the eve of the ides of March, the conspirators meet and reveal that they have forged letters of support from the Roman people to tempt Brutus into joining. Brutus reads the letters and, after much moral debate, decides to join the conspiracy, thinking that Caesar should be killed to prevent him from doing anything against the people of Rome if he were ever to be crowned.\n\nAfter ignoring the soothsayer, as well as his wife Calpurnia's own premonitions, Caesar goes to the Senate. The conspirators approach him with a fake petition pleading on behalf of Metellus Cimber's banished brother. As Caesar predictably rejects the petition, Casca and the others suddenly stab him; Brutus is last. At this, Caesar asks \"Et tu, Brute?\" (\"You too, Brutus?\"), concluding with \"Then fall, Caesar!\"\n\nThe conspirators attempt to demonstrate that they killed Caesar for the good of Rome, to prevent an autocrat. They prove this by not attempting to flee the scene. Brutus delivers an oration defending his actions, and for the moment, the crowd is on his side. However, Antony makes a subtle and eloquent speech over Caesar's corpse, beginning \"Friends, Romans, countrymen, lend me your ears!\" He deftly turns public opinion against the assassins by manipulating the emotions of the common people, in contrast to the rational tone of Brutus's speech, yet there is a method in his rhetorical speech and gestures. Antony reminds the crowd of the good Caesar had done for Rome, his sympathy with the poor, and his refusal of the crown at the Lupercal, thus questioning Brutus's claim of Caesar's ambition; he shows Caesar's bloody, lifeless body to the crowd to have them shed tears and gain sympathy for their fallen hero; and he reads Caesar's will, in which every Roman citizen would receive 75 drachmas. Antony, even as he states his intentions against it, rouses the mob to drive the conspirators from Rome. The mob takes Caesar's body to the Forum, lights his funeral pyre, and uses the pyre to light up torches for burning down the homes of the conspirators. Amid the violence, an innocent poet, Cinna, is confused with the conspirator Lucius Cinna and is taken by the mob, which kills him for such \"offences\" as his bad verses.\n\nBrutus and Cassius argue over Brutus' accusation that Cassius has soiled the noble act of regicide by having accepted bribes. (\"Did not great Julius bleed for justice' sake? / What villain touched his body, that did stab, / And not for justice?\") The two are reconciled after Brutus reveals that his beloved wife committed suicide under the stress of his absence from Rome. They prepare for a civil war against Antony, Caesar's adopted son Octavius, and Lepidus who have formed a triumvirate in Rome. That night, Caesar's ghost appears to Brutus with a warning of defeat. (He informs Brutus, \"Thou shalt see me at Philippi.\")\nAt the Battle of Philippi, Cassius and Brutus, knowing that they will probably …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Julius Caesar
 
 *Revival play · opened 03 April 2005 at the Belasco Theatre, New York*
+
+## Summary
+
+The Tragedy of Julius Caesar, often shortened to Julius Caesar, is a historical tragedy by William Shakespeare, believed to have been written and first performed in 1599. The play portrays the political conspiracy that led to the assassination of the Roman dictator Julius Caesar and Rome's subsequent civil war. Drawing primarily (with deviations in various aspects) from Sir Thomas North's 1579 translation of Parallel Lives by Plutarch, Shakespeare presents a dramatised account of Caesar's growing power, his murder by a group of senators led by Cassius and Brutus, and the defeat of the conspirators by the forces of Mark Antony and Octavius at the Battle of Philippi.
+Although named after Caesar, the play focuses largely on Brutus, whose moral and political dilemmas have often led critics to regard him as its tragic hero. Central themes include the tension between personal loyalty and public duty, the use of rhetoric in politics, and the fragility of republican governance in the face of ambition and power.
+Julius Caesar was among the first plays performed at the Globe Theatre and has remained one of Shakespeare's most frequently staged works. It has been adapted in numerous forms and …
 
 ## Run
 
@@ -34,8 +475,14 @@ sources:
 | Previewed from | — |
 | Closed | 2005-06-12 |
 | Performances | 81 |
-| Theatre | Belasco Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +497,15 @@ sources:
 | Cato | Ed Onipede Blunt |
 | Cinna, the Poet | David Cromwell |
 | Clitus | Quentin Maré |
-| Ensemble | Aaron Krohn, Dan Moran, Effie Johnson, Howard Overshown, Howard W Overshown, Jessica Hecht, Kurt Rhoads, Mark Mineart, Ty Jones |
+| Ensemble | Ty Jones |
+| Ensemble | Dan Moran |
+| Ensemble | Effie Johnson |
+| Ensemble | Howard Overshown |
+| Ensemble | Howard W Overshown |
+| Ensemble | Aaron Krohn |
+| Ensemble | Jessica Hecht |
+| Ensemble | Kurt Rhoads |
+| Ensemble | Mark Mineart |
 | First Soldier | Seth Fisher |
 | Flavius | John Douglas Thompson |
 | Julius Caesar | William Sadler |
@@ -65,7 +520,11 @@ sources:
 | Second Soldier | Christopher McHale |
 | Trebonius | Henry Woronicz |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -121,6 +580,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Lisa Dawn Cave |
 | stage manager | Brian Meister |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -133,17 +596,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal consultant | Elizabeth Smith |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 14 |
+| First report | 2005-03-13 |
+| Last report | 2005-06-12 |
+| Total gross | $8,543,103 |
+| Paid attendance | 102,854 |
+| Reported performances | 81 |
+| Average ticket | $83.06 |
+| Average capacity | 92.1% |
+| Best week | 2005-06-12 · $699,180 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play opens with the two tribunes Flavius and Marullus (appointed leaders/officials of Rome) discovering the commoners of Rome celebrating Julius Caesar's triumphant return from defeating the sons of his military rival, Pompey. The tribunes, insulting the crowd for their change in loyalty from Pompey to Caesar, attempt to end the festivities and break up the commoners, who return the insults. During the feast of Lupercal, Caesar holds a victory parade and a soothsayer warns him to "Beware the ides of March," which he ignores. Meanwhile, Cassius attempts to convince Brutus to join his conspiracy to kill Caesar. Although Brutus, friendly towards Caesar, is hesitant to kill him, he agrees that Caesar may be abusing his power. They then hear from Casca that Mark Antony has offered Caesar the crown of Rome three times. Casca tells them that each time Caesar refused it with increasing reluctance, hoping that the crowd watching would insist that he accept the crown. He describes how the crowd applauded Caesar for denying the crown, and how this upset Caesar. On the eve of the ides of March, the conspirators meet and reveal that they have forged letters of support from the Roman people to tempt Brutus into joining. Brutus reads the letters and, after much moral debate, decides to join the conspiracy, thinking that Caesar should be killed to prevent him from doing anything against the people of Rome if he were ever to be crowned.
+
+After ignoring the soothsayer, as well as his wife Calpurnia's own premonitions, Caesar goes to the Senate. The conspirators approach him with a fake petition pleading on behalf of Metellus Cimber's banished brother. As Caesar predictably rejects the petition, Casca and the others suddenly stab him; Brutus is last. At this, Caesar asks "Et tu, Brute?" ("You too, Brutus?"), concluding with "Then fall, Caesar!"
+
+The conspirators attempt to demonstrate that they killed Caesar for the good of Rome, to prevent an autocrat. They prove this by not attempting to flee the scene. Brutus delivers an oration defending his actions, and for the moment, the crowd is on his side. However, Antony makes a subtle and eloquent speech over Caesar's corpse, beginning "Friends, Romans, countrymen, lend me your ears!" He deftly turns public opinion against the assassins by manipulating the emotions of the common people, in contrast to the rational tone of Brutus's speech, yet there is a method in his rhetorical speech and gestures. Antony reminds the crowd of the good Caesar had done for Rome, his sympathy with the poor, and his refusal of the crown at the Lupercal, thus questioning Brutus's claim of Caesar's ambition; he shows Caesar's bloody, lifeless body to the crowd to have them shed tears and gain sympathy for their fallen hero; and he reads Caesar's will, in which every Roman citizen would receive 75 drachmas. Antony, even as he states his intentions against it, rouses the mob to drive the conspirators from Rome. The mob takes Caesar's body to the Forum, lights his funeral pyre, and uses the pyre to light up torches for burning down the homes of the conspirators. Amid the violence, an innocent poet, Cinna, is confused with the conspirator Lucius Cinna and is taken by the mob, which kills him for such "offences" as his bad verses.
+
+Brutus and Cassius argue over Brutus' accusation that Cassius has soiled the noble act of regicide by having accepted bribes. ("Did not great Julius bleed for justice' sake? / What villain touched his body, that did stab, / And not for justice?") The two are reconciled after Brutus reveals that his beloved wife committed suicide under the stress of his absence from Rome. They prepare for a civil war against Antony, Caesar's adopted son Octavius, and Lepidus who have formed a triumvirate in Rome. That night, Caesar's ghost appears to Brutus with a warning of defeat. (He informs Brutus, "Thou shalt see me at Philippi.")
+At the Battle of Philippi, Cassius and Brutus, knowing that they will probably …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Julius Caesar (play)](https://en.wikipedia.org/wiki/Julius_Caesar_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

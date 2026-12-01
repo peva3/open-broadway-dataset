@@ -1,30 +1,194 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3006"
 title: "Fool Moon"
 slug: "fool-moon-1998"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1998-11-23"
-closing_date: "1999-01-03"
-preview_date: null
-performances: 49
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1998-11-23"
+  closing: "1999-01-03"
+counts:
+  previews: null
+  performances: 49
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "1998-11-23"
+      end: "1999-01-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bill Irwin"
+      person_id: "11166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "David Shiner"
+      person_id: "22281"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "costume designer"
+      name: "Bill Kellard"
+      person_id: "11175"
+    - department: "design"
+      role: "scenic designer"
+      name: "Douglas Stein"
+      person_id: "25750"
+    - department: "design"
+      role: "lighting designer"
+      name: "Nancy Schertler"
+      person_id: "83587"
+    - department: "design"
+      role: "sound designer"
+      name: "Tom Morse"
+      person_id: "105525"
+  producers:
+    - role: "producer"
+      name: "James B Freydberg"
+      person_id: "51173"
+    - role: "associate producer"
+      name: "Sammi Rose Cannold"
+      person_id: "98267"
+  crew:
+    - role: "stage manager"
+      name: "Julie Baldauff"
+      person_id: "61136"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1998-11-22"
+  last_week: "1999-01-03"
+  weeks: 7
+  total_gross: 1686553
+  total_attendance: 44657
+  total_performances: 49
+  average_ticket: 37.77
+  average_capacity_pct: 76.7
+  best_week: "1999-01-03"
+  best_week_gross: 385125
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1998-11-22"
+      gross: 115803
+      attendance: 6876
+      capacity_pct: 82.64
+      performances: 1
+    - week: "1998-11-29"
+      gross: 239817
+      attendance: 5701
+      capacity_pct: 68.52
+      performances: 8
+    - week: "1998-12-06"
+      gross: 216292
+      attendance: 5495
+      capacity_pct: 66.05
+      performances: 8
+    - week: "1998-12-13"
+      gross: 189834
+      attendance: 5201
+      capacity_pct: 62.51
+      performances: 8
+    - week: "1998-12-20"
+      gross: 216085
+      attendance: 6024
+      capacity_pct: 72.4
+      performances: 8
+    - week: "1998-12-27"
+      gross: 323597
+      attendance: 7290
+      capacity_pct: 87.62
+      performances: 8
+    - week: "1999-01-03"
+      gross: 385125
+      attendance: 8070
+      capacity_pct: 97.0
+      performances: 8
+wikipedia:
+  title: "Fool Moon"
+  url: "https://en.wikipedia.org/wiki/Fool_Moon"
+  pageid: 17220768
+  match_score: 4
+  summary: "Fool Moon may refer to:\n\nFool Moon (The Dresden Files), a 2001 novel by Jim Butcher\nFool Moon (film), a 2016 French film\nFool Moon (play), a 1993 play by Bill Irwin and David Shiner\nFool Moon (band), a Hungarian a cappella group\nFool Moon, a 1989 album by Amon Düül UK\nFool Moon, a 2008 album by Anslom Nakikus\n\"Fool Moon\", a song by Anteros from the 2020 film Eurovision Song Contest: The Story of Fire Saga"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Fool Moon
 
 *Revival musical · opened 23 November 1998 at the Brooks Atkinson Theatre, New York*
+
+## Summary
+
+Fool Moon may refer to:
+
+Fool Moon (The Dresden Files), a 2001 novel by Jim Butcher
+Fool Moon (film), a 2016 French film
+Fool Moon (play), a 1993 play by Bill Irwin and David Shiner
+Fool Moon (band), a Hungarian a cappella group
+Fool Moon, a 1989 album by Amon Düül UK
+Fool Moon, a 2008 album by Anslom Nakikus
+"Fool Moon", a song by Anteros from the 2020 film Eurovision Song Contest: The Story of Fire Saga
 
 ## Run
 
@@ -34,16 +198,36 @@ sources:
 | Previewed from | — |
 | Closed | 1999-01-03 |
 | Performances | 49 |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Bill Irwin, David Shiner, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | Bill Irwin |
+| Performer | David Shiner |
+| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -71,6 +255,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Julie Baldauff |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -80,17 +268,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Unitech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 1998-11-22 |
+| Last report | 1999-01-03 |
+| Total gross | $1,686,553 |
+| Paid attendance | 44,657 |
+| Reported performances | 49 |
+| Average ticket | $37.77 |
+| Average capacity | 76.7% |
+| Best week | 1999-01-03 · $385,125 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Fool Moon](https://en.wikipedia.org/wiki/Fool_Moon) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

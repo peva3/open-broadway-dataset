@@ -1,25 +1,241 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317905"
 title: "Ragged Army"
 slug: "ragged-army-1934"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1934-02-26"
-closing_date: null
-preview_date: null
-performances: 2
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Selwyn Theatre"
-  city: "New York"
-  id: "7063"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1934-02-26"
+  closing: null
+counts:
+  previews: null
+  performances: 2
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Selwyn Theatre"
+      city: "New York"
+      start: "1934-02-26"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Harriett Stockwell"
+      performer: "Alice Ann Baker"
+      person_id: "3127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frances Lovejoy"
+      performer: "Ann Dere"
+      person_id: "5245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick Rubini"
+      performer: "Byron Shores"
+      person_id: "13656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Tripp"
+      performer: "Edwin Vickery"
+      person_id: "28601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alethea Page"
+      performer: "Emily Lowry"
+      person_id: "30735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eliot Lovejoy"
+      performer: "Fleming Ward"
+      person_id: "33804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nathan Littlefield"
+      performer: "Forrest Taylor"
+      person_id: "34449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cordelia Page"
+      performer: "Irby Marshall"
+      person_id: "48379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tim Page"
+      performer: "Johnny Downs"
+      person_id: "58926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emma Hallowell"
+      performer: "Justine Wayne"
+      person_id: "61622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priscilla Moody"
+      performer: "Lalive Brownell"
+      person_id: "64527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Stockwell"
+      performer: "Lee Baker"
+      person_id: "65554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geoffrey Carver"
+      performer: "Lloyd Nolan"
+      person_id: "68253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hannah"
+      performer: "Mathilde Baring"
+      person_id: "76526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Malachi Tripp"
+      performer: "Philip Van Zant"
+      person_id: "89868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandy McGregor"
+      performer: "Richard Bartel"
+      person_id: "92502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Hallowell"
+      performer: "Roy Gordon"
+      person_id: "96541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pat Halloran"
+      performer: "Roy Roberts"
+      person_id: "96616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Page"
+      performer: "Thomas Chalmers"
+      person_id: "104395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Etienne D'Aulney"
+      performer: "William Dorbin"
+      person_id: "110510"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Crosby Gaige"
+      person_id: "20060"
+    - department: "design"
+      role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Ragged Army
@@ -34,8 +250,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 2 |
-| Theatre | Selwyn Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Selwyn Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -62,7 +284,15 @@ sources:
 | Tim Page | Johnny Downs |
 | William Page | Thomas Chalmers |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,25 +306,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Raymond Sovey |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Bertram Millhauser |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

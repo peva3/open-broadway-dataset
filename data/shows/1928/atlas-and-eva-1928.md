@@ -1,25 +1,198 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317978"
 title: "Atlas and Eva"
 slug: "atlas-and-eva-1928"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1928-02-06"
-closing_date: null
-preview_date: null
-performances: 24
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Mansfield Theatre"
-  city: "New York"
-  id: "7037"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-02-06"
+  closing: null
+counts:
+  previews: null
+  performances: 24
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Mansfield Theatre"
+      city: "New York"
+      start: "1928-02-06"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "A Gatekeeper"
+      performer: "A C Henderson"
+      person_id: "142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Parker"
+      performer: "Arthur C Morris"
+      person_id: "6893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Donahue"
+      performer: "Charles Hanna"
+      person_id: "16442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. McGorky"
+      performer: "Clara Thropp"
+      person_id: "18541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al Sprocket"
+      performer: "Donald Dillaway"
+      person_id: "24223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josie"
+      performer: "Dorothea Chard"
+      person_id: "24799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pop"
+      performer: "George Marion"
+      person_id: "39091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elmer"
+      performer: "Harry Delf"
+      person_id: "43902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ma"
+      performer: "Helen Lowell"
+      person_id: "45384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Mullen"
+      performer: "Herbert Fortier"
+      person_id: "46598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eva"
+      performer: "Leona Hogarth"
+      person_id: "66303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Emma"
+      performer: "Lottie Linthicum"
+      person_id: "68839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cousin Bessie"
+      performer: "Sara Floyd"
+      person_id: "98625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herbie"
+      performer: "Tom Brown"
+      person_id: "105311"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Ira Hards"
+      person_id: "48355"
+  producers:
+    - role: "producer"
+      name: "Harry Delf"
+      person_id: "43902"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Atlas and Eva
@@ -34,8 +207,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 24 |
-| Theatre | Mansfield Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Mansfield Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +235,15 @@ sources:
 | Mrs. McGorky | Clara Thropp |
 | Pop | George Marion |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -64,11 +251,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Ira Hards |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Harry Delf |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -76,19 +275,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Harry Delf |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,368 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318390"
 title: "The Living Corpse"
 slug: "the-living-corpse-1929"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1929-12-06"
-closing_date: null
-preview_date: null
-performances: 33
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Civic Repertory Theatre"
-  city: "New York"
-  id: "7091"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-12-06"
+  closing: null
+counts:
+  previews: null
+  performances: 33
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Civic Repertory Theatre"
+      city: "New York"
+      start: "1929-12-06"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Anna Pavlovna"
+      performer: "Alma Kruger"
+      person_id: "3942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Koratkov"
+      performer: "Arnold Moss"
+      person_id: "6727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butkevitch"
+      performer: "Blake Scott"
+      person_id: "11718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy Musician"
+      performer: "Constantine Shevtchen"
+      person_id: "19636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stackov"
+      performer: "David Kerman"
+      person_id: "21912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Innkeeper"
+      performer: "David Turk"
+      person_id: "22364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor Michailovitch Karenin"
+      performer: "Donald Cameron"
+      person_id: "24197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivan Petrovitch Alexandrov"
+      performer: "Egon Brecher"
+      person_id: "28710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lady"
+      performer: "Elizabeth Shelly"
+      person_id: "29750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Dimitrievna Karenina"
+      performer: "Eva Le Gallienne"
+      person_id: "32623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sasha"
+      performer: "Florida Friebus"
+      person_id: "34345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Petushkov"
+      performer: "Gordon Wallace"
+      person_id: "41365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Afremov"
+      performer: "Harold Moulton"
+      person_id: "43381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Henry Howard"
+      person_id: "46189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Army Officer"
+      performer: "Herbert Shapiro"
+      person_id: "46719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Petrushin"
+      performer: "J Edward Bromberg"
+      person_id: "49387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fedya"
+      performer: "Jacob Ben Ami"
+      person_id: "50863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Army Officer"
+      performer: "Joseph Kramm"
+      person_id: "59738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lisa"
+      performer: "Josephine Hutchinson"
+      person_id: "60205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Footman"
+      performer: "Lee Hillery"
+      person_id: "65628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nastasia Ivanovna"
+      performer: "Leona Roberts"
+      person_id: "66327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lackey"
+      performer: "Leonard Farley"
+      person_id: "66367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Mary Sarton"
+      person_id: "76240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Mary Ward"
+      person_id: "76325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk"
+      performer: "Mooney Diamond"
+      person_id: "81768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Sergei Dimitrievitch Abrezkov"
+      performer: "Paul Leyssac"
+      person_id: "87781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy Musician"
+      performer: "Paul Zamulenko"
+      person_id: "88107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Drunken Woman"
+      performer: "Ria Mooney"
+      person_id: "92401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Masha"
+      performer: "Rita Romilly"
+      person_id: "93536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Artemyev"
+      performer: "Robert H Gordon"
+      person_id: "94187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Robert Lewis"
+      person_id: "94418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Attendant"
+      performer: "Robert Ross"
+      person_id: "94755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Gypsy Girl"
+      performer: "Ruth Wilton"
+      person_id: "97489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Musician"
+      performer: "Sayre Crawley"
+      person_id: "98901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy Choir Leader"
+      performer: "Theodore Zarkevitch"
+      person_id: "104218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Doctor"
+      performer: "Walter Beck"
+      person_id: "108930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Innkeeper's Assistant"
+      performer: "William Steinhorn"
+      person_id: "111536"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Jacob Ben Ami"
+      person_id: "50863"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Living Corpse"
+  url: "https://en.wikipedia.org/wiki/The_Living_Corpse"
+  pageid: 1552926
+  match_score: 7
+  summary: "The Living Corpse (Russian: Живой труп) is a Russian play by Leo Tolstoy. Although written around 1900, it was only published shortly after his death—Tolstoy had never considered the work finished. An immediate success, it is still performed. Arthur Hopkins produced its Broadway premiere in 1918 under the title Redemption, starring John Barrymore."
+  plot: "The central character of the play, Fedor Protasov, is tormented by the belief that his wife Liza never chose between him and Viktor Karenin, a suitor for her hand. He wants to kill himself, but doesn't have the nerve. Running away from his life, he first falls in with gypsies, and into a sexual relationship with a gypsy singer, Masha. However, due to the disapproval of Masha's parents, he runs away from this life as well. Again he wants to kill himself, but lacks the nerve; again, his descent continues.\nMeanwhile, his wife, presuming him dead, has married the other man. When Protasov is discovered, she is charged with bigamy, accused of arranging her husband's disappearance. He shows up in court to testify that she had no way of knowing that he was alive; when the judge rules that his wife must either give up her new husband or be exiled to Siberia, Protasov shoots himself. Hysterically, his wife declares that it is Protasov whom she always loved."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Living Corpse
 
 *Original play · opened 06 December 1929 at the Civic Repertory Theatre, New York*
+
+## Summary
+
+The Living Corpse (Russian: Живой труп) is a Russian play by Leo Tolstoy. Although written around 1900, it was only published shortly after his death—Tolstoy had never considered the work finished. An immediate success, it is still performed. Arthur Hopkins produced its Broadway premiere in 1918 under the title Redemption, starring John Barrymore.
 
 ## Run
 
@@ -34,8 +372,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 33 |
-| Theatre | Civic Repertory Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Civic Repertory Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -58,7 +402,8 @@ sources:
 | Fedya | Jacob Ben Ami |
 | Footman | Lee Hillery |
 | Gypsy Choir Leader | Theodore Zarkevitch |
-| Gypsy Musician | Constantine Shevtchen, Paul Zamulenko |
+| Gypsy Musician | Constantine Shevtchen |
+| Gypsy Musician | Paul Zamulenko |
 | Innkeeper | David Turk |
 | Innkeeper's Assistant | William Steinhorn |
 | Ivan Petrovitch Alexandrov | Egon Brecher |
@@ -78,7 +423,15 @@ sources:
 | Victor Michailovitch Karenin | Donald Cameron |
 | Waiter | Robert Lewis |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,25 +439,59 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Jacob Ben Ami |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Leo Nikolayevitch Tolstoy |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The central character of the play, Fedor Protasov, is tormented by the belief that his wife Liza never chose between him and Viktor Karenin, a suitor for her hand. He wants to kill himself, but doesn't have the nerve. Running away from his life, he first falls in with gypsies, and into a sexual relationship with a gypsy singer, Masha. However, due to the disapproval of Masha's parents, he runs away from this life as well. Again he wants to kill himself, but lacks the nerve; again, his descent continues.
+Meanwhile, his wife, presuming him dead, has married the other man. When Protasov is discovered, she is charged with bigamy, accused of arranging her husband's disappearance. He shows up in court to testify that she had no way of knowing that he was alive; when the judge rules that his wife must either give up her new husband or be exiled to Siberia, Protasov shoots himself. Hysterically, his wife declares that it is Protasov whom she always loved.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Living Corpse](https://en.wikipedia.org/wiki/The_Living_Corpse) (CC BY-SA).

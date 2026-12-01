@@ -1,31 +1,464 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7813"
 title: "Where's Charley?"
 slug: "where-s-charley-1948"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1948-10-11"
-closing_date: "1950-09-09"
-preview_date: null
-performances: 792
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Forrest Theatre"
-  city: "Philadelphia"
-  id: "5124"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1948-10-11"
+  closing: "1950-09-09"
+counts:
+  previews: null
+  performances: 792
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Forrest Theatre"
+        city: "Philadelphia"
+        start: "1948-10-11"
+        end: "1950-09-09"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Dancer"
+      performer: "Alex Dunaeff"
+      person_id: "2477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amy Spettigue"
+      performer: "Allyn Ann McLerie"
+      person_id: "3894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Betty Oakes"
+      person_id: "10762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Bill Weber"
+      person_id: "11316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Bob Held"
+      person_id: "12024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Bobby Harrell"
+      person_id: "12287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Chesney"
+      performer: "Byron Palmer"
+      person_id: "13652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Cornell MacNeil"
+      person_id: "19831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "\"ii\" Dan Gallagher"
+      person_id: "20649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kitty Verdun"
+      performer: "Doretta Morrow"
+      person_id: "24592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reggie"
+      performer: "Douglas Deane"
+      person_id: "25657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilkinson"
+      performer: "Edgar Kent"
+      person_id: "26918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Eleanor Parker"
+      person_id: "29127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ernest Taylor"
+      person_id: "31589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "George Enke"
+      person_id: "38681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Geraldine Delaney"
+      person_id: "39974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Gloria Sullivan"
+      person_id: "41143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Hazel Patterson"
+      person_id: "44794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Spettigue"
+      performer: "Horace Cooper"
+      person_id: "47270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Irene Weston"
+      person_id: "48583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "James Bird"
+      person_id: "51223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "James Lane"
+      person_id: "51780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jane Judge"
+      person_id: "52636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donna Lucia D'Alvadorez"
+      performer: "Jane Lawrence"
+      person_id: "52654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Allen"
+      person_id: "56762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "\"i\" John Allen"
+      person_id: "56763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor"
+      performer: "John Friend"
+      person_id: "57495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brassett"
+      performer: "John Lynds"
+      person_id: "58012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Katharine Reeve"
+      person_id: "62175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ken Whelan"
+      person_id: "63248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marcia Maier"
+      person_id: "72174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marge Ellis"
+      person_id: "72751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Marian Baird"
+      person_id: "73181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patricia"
+      performer: "Marie Foster"
+      person_id: "73462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mary Alice Bingham"
+      person_id: "75515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Nina Starkey"
+      person_id: "84981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Francis Chesney"
+      performer: "Paul England"
+      person_id: "87586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Rae Abruzzo"
+      person_id: "90907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charley Wykeham"
+      performer: "Ray Bolger"
+      person_id: "91473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ray Kyle"
+      person_id: "91558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Baird"
+      person_id: "93731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Stowe Phelps"
+      person_id: "101789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Susan Stewart"
+      person_id: "102199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Vicki Barrett"
+      person_id: "107086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Walter Rinner"
+      person_id: "109282"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Edward Simons"
+      person_id: "28298"
+    - department: "music"
+      role: "lyricist"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Gerry Dolin"
+      person_id: "40107"
+    - department: "music"
+      role: "orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Fred Danielli"
+      person_id: "36370"
+    - department: "direction"
+      role: "director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "choreographer"
+      name: "George Balanchine"
+      person_id: "38332"
+  producers:
+    - role: "producer"
+      name: "Ernest H Martin"
+      person_id: "31506"
+    - role: "producer (in association with)"
+      name: "Gwen Rickard"
+      person_id: "42415"
+  crew:
+    - role: "stage manager"
+      name: "Dan Sattler"
+      person_id: "20740"
+    - role: "assistant stage manager"
+      name: "John Friend"
+      person_id: "57495"
+    - role: "production stage manager"
+      name: "Robert Griffith"
+      person_id: "94178"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Where's Charley?"
+  url: "https://en.wikipedia.org/wiki/Where%27s_Charley%3F"
+  pageid: 990462
+  match_score: 9
+  summary: "Where's Charley? is a musical with music and lyrics by Frank Loesser and book by George Abbott. The story was based on the 1892 play Charley's Aunt by Brandon Thomas. The musical debuted on Broadway in 1948 and was revived on Broadway and in the West End. Ray Bolger starred, and sang the popular song \"Once in Love with Amy\"."
+  plot: "Act I\nThe setting is Oxford University in the year 1892 where a group of college seniors are bidding farewell to the years gone by (\"The Years Before Us\"). In his dorm room, graduating Jack Chesney is excitedly talking with his butler, Brassett, making sure that luncheon will be ready for later that afternoon. He is so excited because his roommate, Charley Wykeham, has gone to the train station to meet his aunt, Donna Lucia D'Alvadorez, who is coming in from Brazil for a visit. Having Charley's aunt there as chaperone will make it quite easy for their two girl friends, Kitty Verdun and Amy Spettigue, to come for a visit.\nCharley does return – but without his aunt. Apparently, she never was on the train. After reading her letter more carefully, Charley realizes that he made a mistake – she will be coming on a later one. Not having Charley's aunt there will make it impossible for the girls to stay – no decent girl would remain with two young men unchaperoned. The girls arrive early, and just as expected decide they must leave – not seeing Charley's Aunt Donna Lucia. (\"Better Get Out Of Here\"). Actually, they are more worried about being caught by their guardian, Mr. Spettigue, (Amy's uncle) who keeps a tight rein on the girls. The girls do leave.\nAfter the girls' departure, the boys are a bit depressed; nevertheless, they know that the girls will return when Charley's Aunt is there. In the meantime, Charley tries on his costume for the upcoming student production in which he is appearing. While Charley is doing this, Jack's father, Sir Francis Chesney, makes a surprise visit and informs his son that they are actually penniless. Jack suggests that possibly a wealthy marriage could alleviate their problems and suggests that Charley's rich widow Aunt Donna Lucia might just be the woman for his father to wed. All Sir Francis needs to do is charm her when she comes for lunch later that day. The plan seems to be perfect.\nAfter Jack's father leaves, Charley re-enters in costume rehearsing his lines for the school play. It appears that he will be playing a rather mature older woman – much like his Aunt Donna Lucia. Just then, he is informed by telegram that his aunt will not be arriving for lunch. Instead, she will surprise him at a later date. Jack is upset most of all because this will be his last chance to propose to Kitty – tomorrow she leaves for Scotland. The young ladies unexpectedly appear again assuming that a chaperone is there, and in a fit of desperation, Jack suggests that Charley pose as his aunt – anyway he's wearing the costume right now. Charley does pose as his aunt and fools the girls. They cover for Charley saying that he's not feeling well and has retired to his room.\nThe girls' guardian, Mr. Spettigue, comes looking for the girls, and everyone rushes out to hide from him – everyone except Charley who stays to tell Mr. Spettigue that she is \"the only young lady present.\" She finally hits him with her fan and says \"Be gone my good man and don't bother me any longer.\" Utterly baffled and confused, Mr. Spettigue leaves, and the girls and Jack return. Sir Francis then enters the scene and escorts Charley to lunch all ready to woo a rich woman into marriage. Just then, Mr. Spettigue re-enters and sees the girls there just as he suspected. He is quite angry until he learns that this \"woman/chaperone\" who dismissed him only a few moments earlier is actually the wealthy Donna Lucia D'Alvadorez from Brazil – \"where the nuts come from.\" He, too, is smitten by this rich available widow and is ready to make his move. Together, Sir Francis, Charley, and Mr. Spettigue go off to lunch. It's Charley's job to keep them occupied. Jack, Kitty, and Amy all go off to watch the parade and look for Charley.\nThe scene shifts to a street where the students' band is marching. Everyone is excited by what they hear and see. (\"The New Ashmolean Marching Society and Students' Conservatory Band\")\nIn a garden, Charley is returning from having …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Where's Charley?
 
 *Original musical · opened 11 October 1948 at the Forrest Theatre, Philadelphia*
+
+## Summary
+
+Where's Charley? is a musical with music and lyrics by Frank Loesser and book by George Abbott. The story was based on the 1892 play Charley's Aunt by Brandon Thomas. The musical debuted on Broadway in 1948 and was revived on Broadway and in the West End. Ray Bolger starred, and sang the popular song "Once in Love with Amy".
 
 ## Run
 
@@ -35,8 +468,18 @@ sources:
 | Previewed from | — |
 | Closed | 1950-09-09 |
 | Performances | 792 |
-| Theatre | Forrest Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Forrest Theatre | Philadelphia | 1948-10-11 | 1950-09-09 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -45,7 +488,21 @@ sources:
 | Amy Spettigue | Allyn Ann McLerie |
 | Brassett | John Lynds |
 | Charley Wykeham | Ray Bolger |
-| Dancer | Alex Dunaeff, Bill Weber, Bobby Harrell, George Enke, Geraldine Delaney, Hazel Patterson, Ken Whelan, Marcia Maier, Marge Ellis, Mary Alice Bingham, Nina Starkey, Ray Kyle, Susan Stewart, Vicki Barrett, Walter Rinner |
+| Dancer | Susan Stewart |
+| Dancer | Vicki Barrett |
+| Dancer | Walter Rinner |
+| Dancer | Bill Weber |
+| Dancer | Bobby Harrell |
+| Dancer | Alex Dunaeff |
+| Dancer | George Enke |
+| Dancer | Geraldine Delaney |
+| Dancer | Hazel Patterson |
+| Dancer | Ken Whelan |
+| Dancer | Marcia Maier |
+| Dancer | Marge Ellis |
+| Dancer | Mary Alice Bingham |
+| Dancer | Nina Starkey |
+| Dancer | Ray Kyle |
 | Donna Lucia D'Alvadorez | Jane Lawrence |
 | Jack Chesney | Byron Palmer |
 | Kitty Verdun | Doretta Morrow |
@@ -54,11 +511,31 @@ sources:
 | Photographer | James Lane |
 | Professor | John Friend |
 | Reggie | Douglas Deane |
-| Singer | "i" John Allen, "ii" Dan Gallagher, Betty Oakes, Bob Held, Cornell MacNeil, Eleanor Parker, Ernest Taylor, Gloria Sullivan, Irene Weston, James Bird, Jane Judge, John Allen, Katharine Reeve, Marian Baird, Rae Abruzzo, Robert Baird, Stowe Phelps |
+| Singer | Stowe Phelps |
+| Singer | Betty Oakes |
+| Singer | Bob Held |
+| Singer | Cornell MacNeil |
+| Singer | "ii" Dan Gallagher |
+| Singer | Eleanor Parker |
+| Singer | Ernest Taylor |
+| Singer | Gloria Sullivan |
+| Singer | Irene Weston |
+| Singer | James Bird |
+| Singer | Jane Judge |
+| Singer | John Allen |
+| Singer | "i" John Allen |
+| Singer | Katharine Reeve |
+| Singer | Marian Baird |
+| Singer | Rae Abruzzo |
+| Singer | Robert Baird |
 | Sir Francis Chesney | Paul England |
 | Wilkinson | Edgar Kent |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -76,6 +553,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to the choreographer | Fred Danielli |
 | choreographer | George Balanchine |
 | director | George Abbott |
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -95,6 +576,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Robert Griffith |
 | stage manager | Dan Sattler |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -107,18 +592,43 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act I
+The setting is Oxford University in the year 1892 where a group of college seniors are bidding farewell to the years gone by ("The Years Before Us"). In his dorm room, graduating Jack Chesney is excitedly talking with his butler, Brassett, making sure that luncheon will be ready for later that afternoon. He is so excited because his roommate, Charley Wykeham, has gone to the train station to meet his aunt, Donna Lucia D'Alvadorez, who is coming in from Brazil for a visit. Having Charley's aunt there as chaperone will make it quite easy for their two girl friends, Kitty Verdun and Amy Spettigue, to come for a visit.
+Charley does return – but without his aunt. Apparently, she never was on the train. After reading her letter more carefully, Charley realizes that he made a mistake – she will be coming on a later one. Not having Charley's aunt there will make it impossible for the girls to stay – no decent girl would remain with two young men unchaperoned. The girls arrive early, and just as expected decide they must leave – not seeing Charley's Aunt Donna Lucia. ("Better Get Out Of Here"). Actually, they are more worried about being caught by their guardian, Mr. Spettigue, (Amy's uncle) who keeps a tight rein on the girls. The girls do leave.
+After the girls' departure, the boys are a bit depressed; nevertheless, they know that the girls will return when Charley's Aunt is there. In the meantime, Charley tries on his costume for the upcoming student production in which he is appearing. While Charley is doing this, Jack's father, Sir Francis Chesney, makes a surprise visit and informs his son that they are actually penniless. Jack suggests that possibly a wealthy marriage could alleviate their problems and suggests that Charley's rich widow Aunt Donna Lucia might just be the woman for his father to wed. All Sir Francis needs to do is charm her when she comes for lunch later that day. The plan seems to be perfect.
+After Jack's father leaves, Charley re-enters in costume rehearsing his lines for the school play. It appears that he will be playing a rather mature older woman – much like his Aunt Donna Lucia. Just then, he is informed by telegram that his aunt will not be arriving for lunch. Instead, she will surprise him at a later date. Jack is upset most of all because this will be his last chance to propose to Kitty – tomorrow she leaves for Scotland. The young ladies unexpectedly appear again assuming that a chaperone is there, and in a fit of desperation, Jack suggests that Charley pose as his aunt – anyway he's wearing the costume right now. Charley does pose as his aunt and fools the girls. They cover for Charley saying that he's not feeling well and has retired to his room.
+The girls' guardian, Mr. Spettigue, comes looking for the girls, and everyone rushes out to hide from him – everyone except Charley who stays to tell Mr. Spettigue that she is "the only young lady present." She finally hits him with her fan and says "Be gone my good man and don't bother me any longer." Utterly baffled and confused, Mr. Spettigue leaves, and the girls and Jack return. Sir Francis then enters the scene and escorts Charley to lunch all ready to woo a rich woman into marriage. Just then, Mr. Spettigue re-enters and sees the girls there just as he suspected. He is quite angry until he learns that this "woman/chaperone" who dismissed him only a few moments earlier is actually the wealthy Donna Lucia D'Alvadorez from Brazil – "where the nuts come from." He, too, is smitten by this rich available widow and is ready to make his move. Together, Sir Francis, Charley, and Mr. Spettigue go off to lunch. It's Charley's job to keep them occupied. Jack, Kitty, and Amy all go off to watch the parade and look for Charley.
+The scene shifts to a street where the students' band is marching. Everyone is excited by what they hear and see. ("The New Ashmolean Marching Society and Students' Conservatory Band")
+In a garden, Charley is returning from having …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is in Philadelphia, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Where's Charley?](https://en.wikipedia.org/wiki/Where%27s_Charley%3F) (CC BY-SA).

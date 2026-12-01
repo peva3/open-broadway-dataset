@@ -1,30 +1,363 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324424"
 title: "The Rose Tattoo"
 slug: "the-rose-tattoo-1995"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1995-04-30"
-closing_date: "1995-07-02"
-preview_date: null
-performances: 73
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Circle in the Square"
-  city: "New York"
-  id: "5230"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1995-04-30"
+  closing: "1995-07-02"
+counts:
+  previews: null
+  performances: 73
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Circle in the Square (Broadway)"
+      city: "New York"
+      start: "1995-04-30"
+      end: "1995-07-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Alvaro Mangiacavallo"
+      performer: "Anthony LaPaglia"
+      person_id: "6199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Salvatore"
+      performer: "Anthony Manganiello"
+      person_id: "6207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assunta"
+      performer: "Antonia Rey"
+      person_id: "6344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosa Delle Rose"
+      performer: "Cara Buono"
+      person_id: "14170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giuseppina"
+      performer: "Carol Locatell"
+      person_id: "14767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flora"
+      performer: "Catherine Campbell"
+      person_id: "15331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Estelle Hohengarten"
+      performer: "Deborah Jolly"
+      person_id: "22689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peppina"
+      performer: "Diane Martella"
+      person_id: "23395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father De Leo"
+      performer: "Dominic Chianese"
+      person_id: "23869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Hunter"
+      performer: "Dylan Chalfy"
+      person_id: "25999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mariella"
+      performer: "Elaine Bromka"
+      person_id: "28852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosa Delle Rose"
+      performer: "Elizabeth Rouse"
+      person_id: "29738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Yorke"
+      performer: "Ellen Tobie"
+      person_id: "30017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Violetta"
+      performer: "Fiddle Viracola"
+      person_id: "33742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Strega"
+      performer: "Irma St Paule"
+      person_id: "48688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vivi"
+      performer: "Jackie Angelescu"
+      person_id: "50782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie"
+      performer: "Kay Walbye"
+      person_id: "62899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "Kevin Geer"
+      person_id: "63639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Serafina Delle Rose"
+      performer: "Mercedes Ruehl"
+      person_id: "78215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Salesman"
+      performer: "Philip LeStrange"
+      person_id: "89768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Hunter"
+      performer: "Sam Trammell"
+      person_id: "98219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peppina"
+      performer: "Suzanne Grodner"
+      person_id: "102339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vivi"
+      performer: "Teddy Alvaro"
+      person_id: "103325"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Robert Falls"
+      person_id: "94085"
+    - department: "direction"
+      role: "circle in the square director of marketing and developement"
+      name: "Stephen R Adler"
+      person_id: "101376"
+    - department: "design"
+      role: "costume designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "make-up designer"
+      name: "Claus Lulla"
+      person_id: "18886"
+    - department: "design"
+      role: "wig designer"
+      name: "John Aitchison"
+      person_id: "56750"
+    - department: "design"
+      role: "sound designer"
+      name: "John Kilgore"
+      person_id: "57885"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "scenic designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Peggy Peterson"
+      person_id: "88659"
+    - role: "assistant stage manager"
+      name: "Hare"
+      person_id: "112063"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1995-04-23"
+  last_week: "1995-07-02"
+  weeks: 11
+  total_gross: 1039948
+  total_attendance: 40801
+  total_performances: 73
+  average_ticket: 25.49
+  average_capacity_pct: 67.0
+  best_week: "1995-07-02"
+  best_week_gross: 123711
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1995-04-23"
+      gross: 22162
+      attendance: 1149
+      capacity_pct: 52.9
+      performances: 0
+    - week: "1995-04-30"
+      gross: 61479
+      attendance: 2607
+      capacity_pct: 45.01
+      performances: 1
+    - week: "1995-05-07"
+      gross: 94699
+      attendance: 3688
+      capacity_pct: 63.67
+      performances: 8
+    - week: "1995-05-14"
+      gross: 108295
+      attendance: 4111
+      capacity_pct: 70.98
+      performances: 8
+    - week: "1995-05-21"
+      gross: 111942
+      attendance: 4336
+      capacity_pct: 74.86
+      performances: 8
+    - week: "1995-05-28"
+      gross: 101137
+      attendance: 3858
+      capacity_pct: 66.61
+      performances: 8
+    - week: "1995-06-04"
+      gross: 98592
+      attendance: 3558
+      capacity_pct: 61.43
+      performances: 8
+    - week: "1995-06-11"
+      gross: 104038
+      attendance: 3851
+      capacity_pct: 66.49
+      performances: 8
+    - week: "1995-06-18"
+      gross: 110597
+      attendance: 4308
+      capacity_pct: 74.38
+      performances: 8
+    - week: "1995-06-25"
+      gross: 103296
+      attendance: 4405
+      capacity_pct: 76.05
+      performances: 8
+    - week: "1995-07-02"
+      gross: 123711
+      attendance: 4930
+      capacity_pct: 85.12
+      performances: 8
+wikipedia:
+  title: "The Rose Tattoo"
+  url: "https://en.wikipedia.org/wiki/The_Rose_Tattoo"
+  pageid: 92576
+  match_score: 7
+  summary: "The Rose Tattoo  is a three-act play written by Tennessee Williams in 1949 and 1950; after its Chicago premiere on December 29, 1950, he made further revisions to the play for its Broadway premiere on February 2, 1951, and its publication by New Directions the following month. A film adaptation was released in 1955. The Rose Tattoo tells the story of an Italian-American widow in Mississippi who has withdrawn from the world after her husband's death and expects her daughter to do the same.\nThe setting is a place in proximity to Biloxi. Jacob Adler stated that the story is disconnected from the culture of the Southern United States as the plot \"has almost no Southern connections\"."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Rose Tattoo
 
 *Revival play · opened 30 April 1995 at the Circle in the Square (Broadway), New York*
+
+## Summary
+
+The Rose Tattoo  is a three-act play written by Tennessee Williams in 1949 and 1950; after its Chicago premiere on December 29, 1950, he made further revisions to the play for its Broadway premiere on February 2, 1951, and its publication by New Directions the following month. A film adaptation was released in 1955. The Rose Tattoo tells the story of an Italian-American widow in Mississippi who has withdrawn from the world after her husband's death and expects her daughter to do the same.
+The setting is a place in proximity to Biloxi. Jacob Adler stated that the story is disconnected from the culture of the Southern United States as the plot "has almost no Southern connections".
 
 ## Run
 
@@ -34,8 +367,14 @@ sources:
 | Previewed from | — |
 | Closed | 1995-07-02 |
 | Performances | 73 |
-| Theatre | Circle in the Square (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Circle in the Square (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,19 +388,31 @@ sources:
 | Father De Leo | Dominic Chianese |
 | Flora | Catherine Campbell |
 | Giuseppina | Carol Locatell |
-| Jack Hunter | Dylan Chalfy, Sam Trammell |
+| Jack Hunter | Dylan Chalfy |
+| Jack Hunter | Sam Trammell |
 | Mariella | Elaine Bromka |
 | Miss Yorke | Ellen Tobie |
-| Peppina | Diane Martella, Suzanne Grodner |
-| Rosa Delle Rose | Cara Buono, Elizabeth Rouse |
+| Peppina | Suzanne Grodner |
+| Peppina | Diane Martella |
+| Rosa Delle Rose | Cara Buono |
+| Rosa Delle Rose | Elizabeth Rouse |
 | Salesman | Philip LeStrange |
 | Salvatore | Anthony Manganiello |
 | Serafina Delle Rose | Mercedes Ruehl |
 | The Strega | Irma St Paule |
 | Violetta | Fiddle Viracola |
-| Vivi | Jackie Angelescu, Teddy Alvaro |
+| Vivi | Teddy Alvaro |
+| Vivi | Jackie Angelescu |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -98,6 +449,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Hare |
 | stage manager | Peggy Peterson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -106,17 +461,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | dialect coach | KC Ligon |
 | playwright | Tennessee Williams |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 1995-04-23 |
+| Last report | 1995-07-02 |
+| Total gross | $1,039,948 |
+| Paid attendance | 40,801 |
+| Reported performances | 73 |
+| Average ticket | $25.49 |
+| Average capacity | 67.0% |
+| Best week | 1995-07-02 · $123,711 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Rose Tattoo](https://en.wikipedia.org/wiki/The_Rose_Tattoo) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,202 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322739"
 title: "Edward, My Son"
 slug: "edward-my-son-1948"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1948-09-30"
-closing_date: "1949-05-14"
-preview_date: null
-performances: 260
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1948-09-30"
+  closing: "1949-05-14"
+counts:
+  previews: null
+  performances: 260
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1948-09-30"
+      end: "1949-05-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Hanray"
+      performer: "DA Clarke Smith"
+      person_id: "20383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Waxman"
+      performer: "Dayton Lummis"
+      person_id: "22510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phyllis Maxwell"
+      performer: "Dorothy Beattie"
+      person_id: "24863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burton"
+      performer: "Godfrey Kenton"
+      person_id: "41191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry Parker"
+      performer: "Ian Hunter"
+      person_id: "47924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eileen Perry"
+      performer: "Leueen MacGrath"
+      person_id: "66904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty Fowler"
+      performer: "Patricia Hicks"
+      person_id: "87008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evelyn Holt"
+      performer: "Peggy Ashcroft"
+      person_id: "88477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prothero"
+      performer: "Richard Newton"
+      person_id: "93007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arnold Holt"
+      performer: "Robert Morley"
+      person_id: "94567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Soames"
+      performer: "Torin Thatcher"
+      person_id: "106014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cunningham"
+      performer: "Waldo Sturrey"
+      person_id: "108787"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Peter Ashmore"
+      person_id: "89003"
+  producers:
+    - role: "producer"
+      name: "Henry Sherek"
+      person_id: "46376"
+  crew:
+    - role: "assistant stage manager"
+      name: "George Calvert"
+      person_id: "38485"
+    - role: "stage manager"
+      name: "Richard Bender"
+      person_id: "92513"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Edward, My Son (play)"
+  url: "https://en.wikipedia.org/wiki/Edward%2C_My_Son_%28play%29"
+  pageid: 58454959
+  match_score: 13
+  summary: "Edward, My Son is a British play written by Noel Langley and Robert Morley. Its original West End run lasted for 782 performance between 30 May 1947 and 23 April 1949, initially at His Majesty's Theatre and then at the Lyric Theatre. The play portrays the moral decline of a business tycoon, Sir Arnold Holt, who has worked his way up from humble beginnings. Holt's efforts for social advancement are driven by his desire to provide the best for his only son, Edward of the title, who never actually appears. \nThe original cast included Morley himself as Arnold Holt alongside Peggy Ashcroft, Leueen MacGrath and Richard Caldicot. John Clements later took over the lead role from Morley. In 1948 it transferred to Broadway, lasting for 260 performances at the Martin Beck Theatre.  The play was selected as one of the best plays of 1948-1949, with an excerpted version published in \"The Burns Mantle Best Plays of 1948-1949.\""
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Edward, My Son
 
 *Original play · opened 30 September 1948 at the Martin Beck Theatre, New York*
+
+## Summary
+
+Edward, My Son is a British play written by Noel Langley and Robert Morley. Its original West End run lasted for 782 performance between 30 May 1947 and 23 April 1949, initially at His Majesty's Theatre and then at the Lyric Theatre. The play portrays the moral decline of a business tycoon, Sir Arnold Holt, who has worked his way up from humble beginnings. Holt's efforts for social advancement are driven by his desire to provide the best for his only son, Edward of the title, who never actually appears. 
+The original cast included Morley himself as Arnold Holt alongside Peggy Ashcroft, Leueen MacGrath and Richard Caldicot. John Clements later took over the lead role from Morley. In 1948 it transferred to Broadway, lasting for 260 performances at the Martin Beck Theatre.  The play was selected as one of the best plays of 1948-1949, with an excerpted version published in "The Burns Mantle Best Plays of 1948-1949."
 
 ## Run
 
@@ -34,8 +206,14 @@ sources:
 | Previewed from | — |
 | Closed | 1949-05-14 |
 | Performances | 260 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -54,13 +232,25 @@ sources:
 | Phyllis Maxwell | Dorothy Beattie |
 | Prothero | Richard Newton |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
 | director | Peter Ashmore |
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -77,6 +267,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | George Calvert |
 | stage manager | Richard Bender |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -84,17 +278,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Robert Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Edward, My Son (play)](https://en.wikipedia.org/wiki/Edward%2C_My_Son_%28play%29) (CC BY-SA).

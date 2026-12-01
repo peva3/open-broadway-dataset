@@ -1,25 +1,306 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2769"
 title: "Tricks"
 slug: "tricks-1973"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1973-01-08"
-closing_date: "1973-01-13"
-preview_date: null
-performances: 8
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Alvin Theatre"
-  city: "New York"
-  id: "6905"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1973-01-08"
+  closing: "1973-01-13"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1973-01-08"
+      end: "1973-01-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Property Mistress"
+      performer: "Adale O'Brien"
+      person_id: "750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hyacinthe"
+      performer: "Carolyn Mignini"
+      person_id: "15048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotta"
+      performer: "Charlotte Crossley"
+      person_id: "17286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvestre"
+      performer: "Christopher Murney"
+      person_id: "18123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvestre"
+      performer: "Eric Tavares"
+      person_id: "31265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernestina"
+      performer: "Ernestine Jackson"
+      person_id: "31617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabella"
+      performer: "Jo Ann Ogawa"
+      person_id: "55743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geronte"
+      performer: "Joe Hill"
+      person_id: "56345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arlecchino; Lead Singer"
+      performer: "Joe Morton"
+      person_id: "56436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gondolier"
+      performer: "John Handy"
+      person_id: "57653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zerbinetta"
+      performer: "June Helmers"
+      person_id: "61438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carmella"
+      performer: "Lani Sundsten"
+      person_id: "64597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Argante"
+      performer: "Mitchell Jason"
+      person_id: "81198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leandre"
+      performer: "Randy Herron"
+      person_id: "91370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scapin"
+      performer: "René Auberjonois"
+      person_id: "92259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shezwae"
+      performer: "Shezwae Powell"
+      person_id: "99855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hyacinthe"
+      performer: "Susan Dyas"
+      person_id: "102076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pantanella"
+      performer: "Suzanne Walker"
+      person_id: "102397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geronte"
+      performer: "Tom Toner"
+      person_id: "105643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carmella"
+      performer: "Vicki Frederick"
+      person_id: "107097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Octave"
+      performer: "Walter Bobbie"
+      person_id: "108942"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Bert De Cocteau"
+      person_id: "9840"
+    - department: "music"
+      role: "composer"
+      name: "Jerry Blatt"
+      person_id: "54889"
+    - department: "music"
+      role: "lyricist"
+      name: "Lonnie Burstein"
+      person_id: "68484"
+    - department: "direction"
+      role: "choreographer"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "director"
+      name: "Jon Jory"
+      person_id: "59036"
+    - department: "design"
+      role: "sound designer"
+      name: "Jack Shearing"
+      person_id: "50650"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "costume designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "scenic designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+  producers:
+    - role: "producer"
+      name: "Herman Levin"
+      person_id: "46811"
+    - role: "associate producer"
+      name: "Samuel Liff"
+      person_id: "98381"
+  crew:
+    - role: "stage manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+  orchestra:
+    - instrument: "bass"
+      performer: "Art Koenig"
+      person_id: "6786"
+      chair: null
+    - instrument: "violinist"
+      performer: "Avram Weiss"
+      person_id: "7860"
+      chair: null
+    - instrument: "percussion"
+      performer: "Chuck Spies"
+      person_id: "18229"
+      chair: null
+    - instrument: "keyboard"
+      performer: "David Frank"
+      person_id: "21739"
+      chair: null
+    - instrument: "trumpet"
+      performer: "James Bossy"
+      person_id: "51236"
+      chair: null
+    - instrument: "guitarist"
+      performer: "Tom Owen"
+      person_id: "105546"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Tricks
@@ -34,8 +315,14 @@ sources:
 | Previewed from | — |
 | Closed | 1973-01-13 |
 | Performances | 8 |
-| Theatre | Alvin Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,12 +330,15 @@ sources:
 | --- | --- |
 | Argante | Mitchell Jason |
 | Arlecchino; Lead Singer | Joe Morton |
-| Carmella | Lani Sundsten, Vicki Frederick |
+| Carmella | Vicki Frederick |
+| Carmella | Lani Sundsten |
 | Charlotta | Charlotte Crossley |
 | Ernestina | Ernestine Jackson |
-| Geronte | Joe Hill, Tom Toner |
+| Geronte | Tom Toner |
+| Geronte | Joe Hill |
 | Gondolier | John Handy |
-| Hyacinthe | Carolyn Mignini, Susan Dyas |
+| Hyacinthe | Susan Dyas |
+| Hyacinthe | Carolyn Mignini |
 | Isabella | Jo Ann Ogawa |
 | Leandre | Randy Herron |
 | Octave | Walter Bobbie |
@@ -56,10 +346,15 @@ sources:
 | Property Mistress | Adale O'Brien |
 | Scapin | René Auberjonois |
 | Shezwae | Shezwae Powell |
-| Sylvestre | Christopher Murney, Eric Tavares |
+| Sylvestre | Christopher Murney |
+| Sylvestre | Eric Tavares |
 | Zerbinetta | June Helmers |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -117,16 +412,33 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Jon Jory |
 | reed | William Morimando |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

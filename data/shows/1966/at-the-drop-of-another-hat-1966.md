@@ -1,30 +1,155 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2692"
 title: "At the Drop of Another Hat"
 slug: "at-the-drop-of-another-hat-1966"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1966-12-27"
-closing_date: null
-preview_date: null
-performances: 105
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1966-12-27"
+  closing: null
+counts:
+  previews: null
+  performances: 105
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1966-12-27"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Donald Swann"
+      person_id: "24383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael Flanders"
+      person_id: "78664"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Donald Swann"
+      person_id: "24383"
+    - department: "music"
+      role: "lyricist"
+      name: "Michael Flanders"
+      person_id: "78664"
+    - department: "design"
+      role: "sound designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "production designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+  producers:
+    - role: "producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "assistant to the producer"
+      name: "Davina Crawford"
+      person_id: "22460"
+    - role: "producer (original producer)"
+      name: "Nine O'Clock Theatre"
+      person_id: "84997"
+    - role: "associate producer"
+      name: "Sidney Lanier"
+      person_id: "100120"
+  crew:
+    - role: "production stage manager"
+      name: "Jake Hamilton"
+      person_id: "51093"
+    - role: "stage manager"
+      name: "Paul Maloney"
+      person_id: "87807"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "At the Drop of Another Hat"
+  url: "https://en.wikipedia.org/wiki/At_the_Drop_of_Another_Hat"
+  pageid: 12821609
+  match_score: 9
+  summary: "At the Drop of Another Hat is a musical revue by Flanders and Swann, similar in format to its long-running predecessor, At the Drop of a Hat (1956).  In the show, they both sang on a nearly bare stage, accompanied by Swann on the piano. The songs were linked by contemporary social commentary, mostly by Flanders. Highlights included \"Ill Wind\", in which Flanders sings rapidly about a pilfered horn to the tune of the Rondo from Mozart's Horn Concerto No. 4 and \"New Built Up Area\", a soliloquy by Flanders in which a disgruntled resident of Salisbury Plain complains of the newly erected Stonehenge.\nThe revue premiered at the Haymarket Theatre in London on 2 October 1963 and ran until 21 March 1964.  It was revived on the West End, at the Globe Theatre, from 29 September 1965 to 19 February 1966.\nThe show toured widely, including tours in Australia (1964), Hong Kong and England (1965) and in 1966 Canada and the US. A Broadway production played at the Booth Theatre from 31 December 1966 to 9 April 1967."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # At the Drop of Another Hat
 
 *Original musical · opened 27 December 1966 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+At the Drop of Another Hat is a musical revue by Flanders and Swann, similar in format to its long-running predecessor, At the Drop of a Hat (1956).  In the show, they both sang on a nearly bare stage, accompanied by Swann on the piano. The songs were linked by contemporary social commentary, mostly by Flanders. Highlights included "Ill Wind", in which Flanders sings rapidly about a pilfered horn to the tune of the Rondo from Mozart's Horn Concerto No. 4 and "New Built Up Area", a soliloquy by Flanders in which a disgruntled resident of Salisbury Plain complains of the newly erected Stonehenge.
+The revue premiered at the Haymarket Theatre in London on 2 October 1963 and ran until 21 March 1964.  It was revived on the West End, at the Globe Theatre, from 29 September 1965 to 19 February 1966.
+The show toured widely, including tours in Australia (1964), Hong Kong and England (1965) and in 1966 Canada and the US. A Broadway production played at the Booth Theatre from 31 December 1966 to 9 April 1967.
 
 ## Run
 
@@ -34,16 +159,27 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 105 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Donald Swann, Michael Flanders |
+| Performer | Donald Swann |
+| Performer | Michael Flanders |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -51,6 +187,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | composer | Donald Swann |
 | lyricist | Michael Flanders |
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -80,6 +220,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Jake Hamilton |
 | stage manager | Paul Maloney |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -90,18 +234,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Jerry Adler |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [At the Drop of Another Hat](https://en.wikipedia.org/wiki/At_the_Drop_of_Another_Hat) (CC BY-SA).

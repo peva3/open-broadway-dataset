@@ -1,30 +1,564 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-10733"
 title: "Grey Gardens"
 slug: "grey-gardens-2006"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2006-11-02"
-closing_date: "2007-07-29"
-preview_date: null
-performances: 308
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Walter Kerr Theatre"
-  city: "New York"
-  id: "5537"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2006-11-02"
+  closing: "2007-07-29"
+counts:
+  previews: null
+  performances: 308
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Walter Kerr Theatre"
+      city: "New York"
+      start: "2006-11-02"
+      end: "2007-07-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jacqueline \"Jackie\" Bouvier"
+      performer: "Abigail Ferenczy"
+      person_id: "590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Gould Strong"
+      performer: "Asa Somers"
+      person_id: "7449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Gould Strong"
+      performer: "Bob Stillman"
+      person_id: "12160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Little\" Edie Beale"
+      performer: "Christine Ebersole"
+      person_id: "17916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith Bouvier Beale"
+      performer: "Dale Soules"
+      person_id: "20543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J.V. \"Major\" Bouvier"
+      performer: "Donald Grody"
+      person_id: "24257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young \"Little\" Edie Beale"
+      performer: "Erin Davie"
+      person_id: "31372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J.V. \"Major\" Bouvier"
+      performer: "John McMartin"
+      person_id: "58130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lee Bouvier"
+      performer: "Kelsey Fowler"
+      person_id: "63119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith Bouvier Beale"
+      performer: "Mary Louise Wilson"
+      person_id: "76021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph Patrick Kennedy, Jr."
+      performer: "Matt Cavenaugh"
+      person_id: "76560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little'' Edie Beale / Edith Bouvier Beale"
+      performer: "Maureen Moore"
+      person_id: "77080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young \"Little\" Edie Beale"
+      performer: "Megan Elizabeth Lewis"
+      person_id: "77956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Edie"
+      performer: "Megan Lewis"
+      person_id: "77964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brooks Jr."
+      performer: "Michael Potts"
+      person_id: "79073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brooks, Sr."
+      performer: "Michael W Howell"
+      person_id: "79268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacqueline \"Jackie\" Bouvier"
+      performer: "Sarah Hyland"
+      person_id: "98738"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "music"
+      role: "musical director"
+      name: "Lawrence Yurman"
+      person_id: "65415"
+    - department: "music"
+      role: "composer"
+      name: "Scott Frankel"
+      person_id: "98975"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Jeff Calhoun"
+      person_id: "54150"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Jodi Moccia"
+      person_id: "56192"
+    - department: "direction"
+      role: "associate director"
+      name: "Johanna McKeon"
+      person_id: "56696"
+    - department: "direction"
+      role: "director"
+      name: "Michael Greif"
+      person_id: "78731"
+    - department: "design"
+      role: "scenic designer"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "sound designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "David Stollings"
+      person_id: "22320"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Warren Karp"
+      person_id: "109519"
+    - department: "design"
+      role: "projection designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "costume designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "associate projection designer"
+      name: "Zachary G Borovay"
+      person_id: "112474"
+  producers:
+    - role: "executive producer"
+      name: "Beth Williams"
+      person_id: "10352"
+    - role: "producer (in association with)"
+      name: "Playwrights Horizons"
+      person_id: "90253"
+    - role: "producer"
+      name: "Randall L Wreghitt"
+      person_id: "91297"
+  crew:
+    - role: "assistant stage manager"
+      name: "Bryan Landrine"
+      person_id: "13303"
+    - role: "production stage manager"
+      name: "Judith Schoenfeld"
+      person_id: "60736"
+    - role: "production manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+  orchestra:
+    - instrument: "cello"
+      performer: "Anik Oulianine"
+      person_id: "5064"
+      chair: null
+    - instrument: "acoustic bass"
+      performer: "Brian Cassier"
+      person_id: "12813"
+      chair: null
+    - instrument: "trumpet/flugelhorn"
+      performer: "Daniel Urness"
+      person_id: "21083"
+      chair: null
+    - instrument: "violin"
+      performer: "Eric DeGioia"
+      person_id: "31140"
+      chair: null
+    - instrument: "reeds"
+      performer: "Ken Hitchcock"
+      person_id: "63166"
+      chair: null
+    - instrument: "french horn"
+      performer: "Patrick Pridemore"
+      person_id: "87247"
+      chair: null
+    - instrument: "keyboards"
+      performer: "Paul Staroba"
+      person_id: "88017"
+      chair: null
+    - instrument: "percussion/drums"
+      performer: "Tim McLafferty"
+      person_id: "104971"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2006-10-08"
+  last_week: "2007-07-29"
+  weeks: 43
+  total_gross: 17542980
+  total_attendance: 234344
+  total_performances: 307
+  average_ticket: 74.86
+  average_capacity_pct: 74.8
+  best_week: "2007-07-29"
+  best_week_gross: 677169
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2006-10-08"
+      gross: 336151
+      attendance: 5109
+      capacity_pct: 81.46
+      performances: 0
+    - week: "2006-10-15"
+      gross: 338019
+      attendance: 5103
+      capacity_pct: 81.36
+      performances: 0
+    - week: "2006-10-22"
+      gross: 365346
+      attendance: 5453
+      capacity_pct: 86.94
+      performances: 0
+    - week: "2006-10-29"
+      gross: 400570
+      attendance: 6066
+      capacity_pct: 82.24
+      performances: 0
+    - week: "2006-11-05"
+      gross: 390959
+      attendance: 5370
+      capacity_pct: 72.8
+      performances: 4
+    - week: "2006-11-12"
+      gross: 468979
+      attendance: 6386
+      capacity_pct: 86.58
+      performances: 8
+    - week: "2006-11-19"
+      gross: 504924
+      attendance: 6306
+      capacity_pct: 85.49
+      performances: 8
+    - week: "2006-11-26"
+      gross: 455455
+      attendance: 5285
+      capacity_pct: 71.65
+      performances: 8
+    - week: "2006-12-03"
+      gross: 507563
+      attendance: 6097
+      capacity_pct: 82.66
+      performances: 8
+    - week: "2006-12-10"
+      gross: 504033
+      attendance: 5999
+      capacity_pct: 81.33
+      performances: 8
+    - week: "2006-12-17"
+      gross: 441346
+      attendance: 5198
+      capacity_pct: 70.47
+      performances: 8
+    - week: "2006-12-24"
+      gross: 383846
+      attendance: 4646
+      capacity_pct: 62.99
+      performances: 8
+    - week: "2006-12-31"
+      gross: 579108
+      attendance: 6604
+      capacity_pct: 89.53
+      performances: 8
+    - week: "2007-01-07"
+      gross: 389439
+      attendance: 5051
+      capacity_pct: 68.48
+      performances: 8
+    - week: "2007-01-14"
+      gross: 467346
+      attendance: 6041
+      capacity_pct: 81.9
+      performances: 8
+    - week: "2007-01-21"
+      gross: 427032
+      attendance: 5474
+      capacity_pct: 74.21
+      performances: 8
+    - week: "2007-01-28"
+      gross: 436961
+      attendance: 5659
+      capacity_pct: 76.72
+      performances: 8
+    - week: "2007-02-04"
+      gross: 398960
+      attendance: 5483
+      capacity_pct: 74.34
+      performances: 8
+    - week: "2007-02-11"
+      gross: 421526
+      attendance: 5614
+      capacity_pct: 76.11
+      performances: 8
+    - week: "2007-02-18"
+      gross: 393912
+      attendance: 5109
+      capacity_pct: 69.27
+      performances: 8
+    - week: "2007-02-25"
+      gross: 413027
+      attendance: 5655
+      capacity_pct: 76.67
+      performances: 8
+    - week: "2007-03-04"
+      gross: 317208
+      attendance: 4246
+      capacity_pct: 57.57
+      performances: 8
+    - week: "2007-03-11"
+      gross: 374926
+      attendance: 5148
+      capacity_pct: 69.79
+      performances: 8
+    - week: "2007-03-18"
+      gross: 364540
+      attendance: 5260
+      capacity_pct: 71.31
+      performances: 8
+    - week: "2007-03-25"
+      gross: 385301
+      attendance: 5267
+      capacity_pct: 71.41
+      performances: 8
+    - week: "2007-04-01"
+      gross: 328779
+      attendance: 4552
+      capacity_pct: 61.71
+      performances: 8
+    - week: "2007-04-08"
+      gross: 237144
+      attendance: 4588
+      capacity_pct: 62.2
+      performances: 8
+    - week: "2007-04-15"
+      gross: 335679
+      attendance: 5022
+      capacity_pct: 68.09
+      performances: 8
+    - week: "2007-04-22"
+      gross: 323278
+      attendance: 4535
+      capacity_pct: 61.48
+      performances: 8
+    - week: "2007-04-29"
+      gross: 295757
+      attendance: 3789
+      capacity_pct: 51.37
+      performances: 8
+    - week: "2007-05-06"
+      gross: 291913
+      attendance: 3819
+      capacity_pct: 51.78
+      performances: 8
+    - week: "2007-05-13"
+      gross: 318293
+      attendance: 4138
+      capacity_pct: 56.1
+      performances: 8
+    - week: "2007-05-20"
+      gross: 387395
+      attendance: 5253
+      capacity_pct: 71.22
+      performances: 8
+    - week: "2007-05-27"
+      gross: 364963
+      attendance: 5158
+      capacity_pct: 69.93
+      performances: 8
+    - week: "2007-06-03"
+      gross: 328292
+      attendance: 4769
+      capacity_pct: 64.66
+      performances: 8
+    - week: "2007-06-10"
+      gross: 430934
+      attendance: 5895
+      capacity_pct: 79.92
+      performances: 8
+    - week: "2007-06-17"
+      gross: 459289
+      attendance: 6436
+      capacity_pct: 87.26
+      performances: 8
+    - week: "2007-06-24"
+      gross: 465615
+      attendance: 6335
+      capacity_pct: 85.89
+      performances: 8
+    - week: "2007-07-01"
+      gross: 439922
+      attendance: 6048
+      capacity_pct: 82.0
+      performances: 8
+    - week: "2007-07-08"
+      gross: 369860
+      attendance: 5461
+      capacity_pct: 74.04
+      performances: 7
+    - week: "2007-07-15"
+      gross: 485807
+      attendance: 6575
+      capacity_pct: 89.14
+      performances: 8
+    - week: "2007-07-22"
+      gross: 536414
+      attendance: 6976
+      capacity_pct: 94.58
+      performances: 8
+    - week: "2007-07-29"
+      gross: 677169
+      attendance: 7366
+      capacity_pct: 99.86
+      performances: 8
+wikipedia:
+  title: "Grey Gardens (musical)"
+  url: "https://en.wikipedia.org/wiki/Grey_Gardens_%28musical%29"
+  pageid: 5071161
+  match_score: 10
+  summary: "Grey Gardens is a musical with book by Doug Wright, music by Scott Frankel, and lyrics by Michael Korie, produced in 2006 and based on the 1975 documentary of the same title about the lives of Edith Ewing Bouvier Beale (\"Big Edie\") and her daughter Edith Bouvier Beale (\"Little Edie\") by Albert and David Maysles. The Beales were Jacqueline Kennedy's aunt and cousin, respectively.  Set at Grey Gardens, the Bouviers' mansion in East Hampton, New York, the musical tracks the progression of the two women's lives from their original status as rich and socially polished aristocrats to their eventual largely isolated existence in a home overrun by cats and cited for repeated health code violations. However, its more central purpose is to untangle the complicated dynamics of their dysfunctional mother/daughter relationship."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Grey Gardens
 
 *Original musical · opened 02 November 2006 at the Walter Kerr Theatre, New York*
+
+## Summary
+
+Grey Gardens is a musical with book by Doug Wright, music by Scott Frankel, and lyrics by Michael Korie, produced in 2006 and based on the 1975 documentary of the same title about the lives of Edith Ewing Bouvier Beale ("Big Edie") and her daughter Edith Bouvier Beale ("Little Edie") by Albert and David Maysles. The Beales were Jacqueline Kennedy's aunt and cousin, respectively.  Set at Grey Gardens, the Bouviers' mansion in East Hampton, New York, the musical tracks the progression of the two women's lives from their original status as rich and socially polished aristocrats to their eventual largely isolated existence in a home overrun by cats and cited for repeated health code violations. However, its more central purpose is to untangle the complicated dynamics of their dysfunctional mother/daughter relationship.
 
 ## Run
 
@@ -34,8 +568,14 @@ sources:
 | Previewed from | — |
 | Closed | 2007-07-29 |
 | Performances | 308 |
-| Theatre | Walter Kerr Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Walter Kerr Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,17 +584,26 @@ sources:
 | "Little" Edie Beale | Christine Ebersole |
 | Brooks Jr. | Michael Potts |
 | Brooks, Sr. | Michael W Howell |
-| Edith Bouvier Beale | Dale Soules, Mary Louise Wilson |
-| George Gould Strong | Asa Somers, Bob Stillman |
-| J.V. "Major" Bouvier | Donald Grody, John McMartin |
-| Jacqueline "Jackie" Bouvier | Abigail Ferenczy, Sarah Hyland |
+| Edith Bouvier Beale | Dale Soules |
+| Edith Bouvier Beale | Mary Louise Wilson |
+| George Gould Strong | Bob Stillman |
+| George Gould Strong | Asa Somers |
+| J.V. "Major" Bouvier | Donald Grody |
+| J.V. "Major" Bouvier | John McMartin |
+| Jacqueline "Jackie" Bouvier | Abigail Ferenczy |
+| Jacqueline "Jackie" Bouvier | Sarah Hyland |
 | Joseph Patrick Kennedy, Jr. | Matt Cavenaugh |
 | Lee Bouvier | Kelsey Fowler |
 | Little Edie | Megan Lewis |
 | Little'' Edie Beale / Edith Bouvier Beale | Maureen Moore |
-| Young "Little" Edie Beale | Erin Davie, Megan Elizabeth Lewis |
+| Young "Little" Edie Beale | Erin Davie |
+| Young "Little" Edie Beale | Megan Elizabeth Lewis |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -137,16 +686,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | synthesizer programmer | Randy Cohen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 43 |
+| First report | 2006-10-08 |
+| Last report | 2007-07-29 |
+| Total gross | $17,542,980 |
+| Paid attendance | 234,344 |
+| Reported performances | 307 |
+| Average ticket | $74.86 |
+| Average capacity | 74.8% |
+| Best week | 2007-07-29 · $677,169 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Grey Gardens (musical)](https://en.wikipedia.org/wiki/Grey_Gardens_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

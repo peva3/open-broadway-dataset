@@ -1,25 +1,176 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323388"
 title: "Strangers"
 slug: "strangers-1979"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1979-03-04"
-closing_date: "1979-03-11"
-preview_date: null
-performances: 9
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1979-03-04"
+  closing: "1979-03-11"
+counts:
+  previews: null
+  performances: 9
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1979-03-04"
+      end: "1979-03-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sinclair 'Hal' Lewis"
+      performer: "Bruce Dern"
+      person_id: "13153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dan Hild"
+      person_id: "20662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Russian Commissar"
+      performer: "Ellen Parker"
+      person_id: "29989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorothy Thompson"
+      performer: "Jacqueline Coslow"
+      person_id: "50939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josef"
+      performer: "Jean Pierre Stewart"
+      person_id: "53846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorothy Thompson"
+      performer: "Lois Nettleton"
+      person_id: "68366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Manager"
+      performer: "William Newman"
+      person_id: "111236"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Arvin Brown"
+      person_id: "7444"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "hair designer"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "make-up designer"
+      name: "Joe Cranzano"
+      person_id: "56281"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ronald Wallace"
+      person_id: "95820"
+  producers:
+    - role: "producer"
+      name: "Bill Wilson"
+      person_id: "11323"
+    - role: "producer (in association with)"
+      name: "Peter Owens"
+      person_id: "89369"
+  crew:
+    - role: "stage manager"
+      name: "Dan Hild"
+      person_id: "20662"
+    - role: "production stage manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Strangers
@@ -34,21 +185,36 @@ sources:
 | Previewed from | — |
 | Closed | 1979-03-11 |
 | Performances | 9 |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Dancer | Dan Hild |
-| Dorothy Thompson | Jacqueline Coslow, Lois Nettleton |
+| Dorothy Thompson | Jacqueline Coslow |
+| Dorothy Thompson | Lois Nettleton |
 | Hotel Manager | William Newman |
 | Josef | Jean Pierre Stewart |
 | Russian Commissar | Ellen Parker |
 | Sinclair 'Hal' Lewis | Bruce Dern |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,6 +252,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Franklin Keysar |
 | stage manager | Dan Hild |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +265,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Sherman Yellen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

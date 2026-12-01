@@ -1,25 +1,219 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315560"
 title: "Caravan"
 slug: "caravan-1928"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1928-08-29"
-closing_date: null
-preview_date: null
-performances: 21
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Klaw Theatre"
-  city: "New York"
-  id: "7324"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-08-29"
+  closing: null
+counts:
+  previews: null
+  performances: 21
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Klaw Theatre"
+      city: "New York"
+      start: "1928-08-29"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jaques O'Moil"
+      performer: "Barry Macollum"
+      person_id: "8564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "M. Francois Lambert"
+      performer: "Edmund Forde"
+      person_id: "27299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gornez"
+      performer: "Edwin Thompson"
+      person_id: "28594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chiquita"
+      performer: "Elsa Shelley"
+      person_id: "30270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Duluc"
+      performer: "George Neville"
+      person_id: "39179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Black Bear"
+      performer: "George Thornton"
+      person_id: "39478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Stranger"
+      performer: "HH McCollum"
+      person_id: "42799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tonio"
+      performer: "Jerome Daley"
+      person_id: "54793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective Leland"
+      performer: "Jethro Warner"
+      person_id: "55329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cinnamon Bear"
+      performer: "Joseph Casey"
+      person_id: "59479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Concha"
+      performer: "Kate Mayhew"
+      person_id: "62081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madre Layet"
+      performer: "Katherine Clinton"
+      person_id: "62225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Silvio Mazetti"
+      performer: "Leo Kennedy"
+      person_id: "66097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paulette"
+      performer: "Louise Mainland"
+      person_id: "69538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irma"
+      performer: "Mildred Byron"
+      person_id: "79720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julio Layet"
+      performer: "Robert Hyman"
+      person_id: "94276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alza Gaudet"
+      performer: "Virginia Pemberton"
+      person_id: "107992"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Rollo Lloyd"
+      person_id: "95552"
+  producers:
+    - role: "producer"
+      name: "Richard Herndon"
+      person_id: "92815"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Caravan
@@ -34,8 +228,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 21 |
-| Theatre | Klaw Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Klaw Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,7 +259,15 @@ sources:
 | Silvio Mazetti | Leo Kennedy |
 | Tonio | Jerome Daley |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -67,11 +275,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Rollo Lloyd |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Richard Herndon |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -79,19 +299,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Clifford Pember |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

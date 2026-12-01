@@ -1,30 +1,423 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324102"
 title: "The Beauty Queen of Leenane"
 slug: "the-beauty-queen-of-leenane-1998"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1998-04-23"
-closing_date: "1999-03-14"
-preview_date: null
-performances: 365
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Walter Kerr Theatre"
-  city: "New York"
-  id: "5537"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1998-04-23"
+  closing: "1999-03-14"
+counts:
+  previews: null
+  performances: 365
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Walter Kerr Theatre"
+      city: "New York"
+      start: "1998-04-23"
+      end: "1999-03-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mag Folan"
+      performer: "Anna Manahan"
+      person_id: "5623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pato Dooley"
+      performer: "Brian F O'Byrne"
+      person_id: "12850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maureen Folan"
+      performer: "Marie Mullen"
+      person_id: "73618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ray Dooley"
+      performer: "Tom Murphy"
+      person_id: "105528"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Paddy Cunneen"
+      person_id: "86546"
+    - department: "direction"
+      role: "director"
+      name: "Garry Hynes"
+      person_id: "37653"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ben Ormerod"
+      person_id: "9265"
+    - department: "design"
+      role: "sound designer"
+      name: "David Murphy"
+      person_id: "22089"
+    - department: "design"
+      role: "scenic designer"
+      name: "Francis O'Connor"
+      person_id: "35061"
+    - department: "design"
+      role: "special effects designer"
+      name: "Gregory Meeh"
+      person_id: "41991"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Neil Austin"
+      person_id: "84098"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate producer"
+      name: "Charles Whitehead"
+      person_id: "17153"
+    - role: "producer (in association with)"
+      name: "Julian Schlossberg"
+      person_id: "61107"
+    - role: "producer"
+      name: "Randall L Wreghitt"
+      person_id: "91297"
+  crew:
+    - role: "production manager"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "stage manager"
+      name: "Darcy Stephens"
+      person_id: "21258"
+    - role: "production stage manager"
+      name: "Matthew Silver"
+      person_id: "76773"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1998-04-19"
+  last_week: "1999-03-14"
+  weeks: 48
+  total_gross: 12496388
+  total_attendance: 281378
+  total_performances: 365
+  average_ticket: 44.41
+  average_capacity_pct: 77.4
+  best_week: "1998-06-14"
+  best_week_gross: 367938
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1998-04-19"
+      gross: 320513
+      attendance: 6652
+      capacity_pct: 87.8
+      performances: 0
+    - week: "1998-04-26"
+      gross: 282667
+      attendance: 5853
+      capacity_pct: 77.26
+      performances: 0
+    - week: "1998-05-03"
+      gross: 313222
+      attendance: 6476
+      capacity_pct: 85.48
+      performances: 5
+    - week: "1998-05-10"
+      gross: 316783
+      attendance: 6678
+      capacity_pct: 88.15
+      performances: 8
+    - week: "1998-05-17"
+      gross: 325426
+      attendance: 6825
+      capacity_pct: 90.09
+      performances: 8
+    - week: "1998-05-24"
+      gross: 339169
+      attendance: 7143
+      capacity_pct: 94.28
+      performances: 8
+    - week: "1998-05-31"
+      gross: 318306
+      attendance: 6984
+      capacity_pct: 92.19
+      performances: 8
+    - week: "1998-06-07"
+      gross: 329091
+      attendance: 7296
+      capacity_pct: 96.3
+      performances: 8
+    - week: "1998-06-14"
+      gross: 367938
+      attendance: 7436
+      capacity_pct: 98.15
+      performances: 8
+    - week: "1998-06-21"
+      gross: 360354
+      attendance: 7277
+      capacity_pct: 96.05
+      performances: 8
+    - week: "1998-06-28"
+      gross: 362261
+      attendance: 7296
+      capacity_pct: 96.3
+      performances: 8
+    - week: "1998-07-05"
+      gross: 305260
+      attendance: 6679
+      capacity_pct: 88.16
+      performances: 8
+    - week: "1998-07-12"
+      gross: 320145
+      attendance: 6980
+      capacity_pct: 92.13
+      performances: 8
+    - week: "1998-07-19"
+      gross: 322369
+      attendance: 6944
+      capacity_pct: 91.66
+      performances: 8
+    - week: "1998-07-26"
+      gross: 297721
+      attendance: 6421
+      capacity_pct: 84.75
+      performances: 8
+    - week: "1998-08-02"
+      gross: 271254
+      attendance: 6062
+      capacity_pct: 80.02
+      performances: 8
+    - week: "1998-08-09"
+      gross: 285620
+      attendance: 6452
+      capacity_pct: 85.16
+      performances: 8
+    - week: "1998-08-16"
+      gross: 286269
+      attendance: 6523
+      capacity_pct: 86.1
+      performances: 8
+    - week: "1998-08-23"
+      gross: 255383
+      attendance: 5901
+      capacity_pct: 77.89
+      performances: 8
+    - week: "1998-08-30"
+      gross: 237518
+      attendance: 5469
+      capacity_pct: 72.19
+      performances: 8
+    - week: "1998-09-06"
+      gross: 258082
+      attendance: 5920
+      capacity_pct: 78.14
+      performances: 8
+    - week: "1998-09-13"
+      gross: 228360
+      attendance: 4974
+      capacity_pct: 65.65
+      performances: 8
+    - week: "1998-09-20"
+      gross: 242073
+      attendance: 5337
+      capacity_pct: 70.45
+      performances: 8
+    - week: "1998-09-27"
+      gross: 260765
+      attendance: 5617
+      capacity_pct: 74.14
+      performances: 8
+    - week: "1998-10-04"
+      gross: 268822
+      attendance: 5958
+      capacity_pct: 78.64
+      performances: 8
+    - week: "1998-10-11"
+      gross: 298830
+      attendance: 6308
+      capacity_pct: 83.26
+      performances: 8
+    - week: "1998-10-18"
+      gross: 285604
+      attendance: 6208
+      capacity_pct: 81.94
+      performances: 8
+    - week: "1998-10-25"
+      gross: 270070
+      attendance: 5726
+      capacity_pct: 75.58
+      performances: 8
+    - week: "1998-11-01"
+      gross: 229114
+      attendance: 5157
+      capacity_pct: 68.07
+      performances: 8
+    - week: "1998-11-08"
+      gross: 270177
+      attendance: 5820
+      capacity_pct: 76.82
+      performances: 8
+    - week: "1998-11-15"
+      gross: 257524
+      attendance: 5435
+      capacity_pct: 71.74
+      performances: 8
+    - week: "1998-11-22"
+      gross: 243718
+      attendance: 5125
+      capacity_pct: 67.65
+      performances: 8
+    - week: "1998-11-29"
+      gross: 223902
+      attendance: 4596
+      capacity_pct: 60.67
+      performances: 8
+    - week: "1998-12-06"
+      gross: 244864
+      attendance: 5373
+      capacity_pct: 70.92
+      performances: 8
+    - week: "1998-12-13"
+      gross: 228305
+      attendance: 5013
+      capacity_pct: 66.17
+      performances: 8
+    - week: "1998-12-20"
+      gross: 156720
+      attendance: 3430
+      capacity_pct: 45.27
+      performances: 8
+    - week: "1998-12-27"
+      gross: 173547
+      attendance: 3730
+      capacity_pct: 49.23
+      performances: 8
+    - week: "1999-01-03"
+      gross: 270117
+      attendance: 5545
+      capacity_pct: 73.19
+      performances: 8
+    - week: "1999-01-10"
+      gross: 207136
+      attendance: 6001
+      capacity_pct: 79.21
+      performances: 8
+    - week: "1999-01-17"
+      gross: 202306
+      attendance: 5438
+      capacity_pct: 71.78
+      performances: 8
+    - week: "1999-01-24"
+      gross: 179159
+      attendance: 5128
+      capacity_pct: 67.69
+      performances: 8
+    - week: "1999-01-31"
+      gross: 184739
+      attendance: 5663
+      capacity_pct: 74.75
+      performances: 8
+    - week: "1999-02-07"
+      gross: 174228
+      attendance: 5184
+      capacity_pct: 68.43
+      performances: 8
+    - week: "1999-02-14"
+      gross: 204872
+      attendance: 5562
+      capacity_pct: 73.42
+      performances: 8
+    - week: "1999-02-21"
+      gross: 171509
+      attendance: 5135
+      capacity_pct: 67.78
+      performances: 8
+    - week: "1999-02-28"
+      gross: 155701
+      attendance: 4428
+      capacity_pct: 58.45
+      performances: 8
+    - week: "1999-03-07"
+      gross: 191965
+      attendance: 5372
+      capacity_pct: 70.91
+      performances: 8
+    - week: "1999-03-14"
+      gross: 196910
+      attendance: 4848
+      capacity_pct: 63.99
+      performances: 8
+wikipedia:
+  title: "The Beauty Queen of Leenane"
+  url: "https://en.wikipedia.org/wiki/The_Beauty_Queen_of_Leenane"
+  pageid: 4467135
+  match_score: 9
+  summary: "The Beauty Queen of Leenane is a 1996 dramatic play by Martin McDonagh which was premiered by the Druid Theatre Company in Galway, Ireland. It also enjoyed successful runs at London's West End, Broadway and Off-Broadway.\nThe original London production was nominated for Best New Play at the 1997 Laurence Olivier Awards, and the 1998 Broadway production was nominated for six Tony Awards, winning four, for Best Leading Actress in a Play (Marie Mullen), Best Featured Actor in a Play (Tom Murphy), Best Featured Actress in a Play (Anna Manahan), and Best Direction of a Play (Garry Hynes)."
+  plot: null
+  awards_text: "Best New Play (nomination)\n\nBest Play (nomination)\nBest Leading Actress in a Play – Marie Mullen (winner)\nBest Featured Actor in a Play – Tom Murphy (winner)\nBest Featured Actor in a Play – Brían F. O'Byrne (nomination)\nBest Featured Actress in a Play – Anna Manahan (winner)\nBest Direction of a Play – Garry Hynes (winner)\n\nOutstanding Play (winner)\nOutstanding Actress in a Play – Marie Mullen (nomination)\n\n1998 Drama League Award for Best Play (winner)\n1998 Lucille Lortel Award for Outstanding Play (winner)\n1998 Lucille Lortel Award for Outstanding Director (winner)\n1998 Outer Critics Circle Award Best Broadway Play (winner)\n1998 Drama Critics Circle Award (nomination)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Beauty Queen of Leenane
 
 *Original production · opened 23 April 1998 at the Walter Kerr Theatre, New York*
+
+## Summary
+
+The Beauty Queen of Leenane is a 1996 dramatic play by Martin McDonagh which was premiered by the Druid Theatre Company in Galway, Ireland. It also enjoyed successful runs at London's West End, Broadway and Off-Broadway.
+The original London production was nominated for Best New Play at the 1997 Laurence Olivier Awards, and the 1998 Broadway production was nominated for six Tony Awards, winning four, for Best Leading Actress in a Play (Marie Mullen), Best Featured Actor in a Play (Tom Murphy), Best Featured Actress in a Play (Anna Manahan), and Best Direction of a Play (Garry Hynes).
 
 ## Run
 
@@ -34,8 +427,14 @@ sources:
 | Previewed from | — |
 | Closed | 1999-03-14 |
 | Performances | 365 |
-| Theatre | Walter Kerr Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Walter Kerr Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +445,11 @@ sources:
 | Pato Dooley | Brian F O'Byrne |
 | Ray Dooley | Tom Murphy |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -92,6 +495,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Matthew Silver |
 | stage manager | Darcy Stephens |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -99,17 +506,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Martin McDonagh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 48 |
+| First report | 1998-04-19 |
+| Last report | 1999-03-14 |
+| Total gross | $12,496,388 |
+| Paid attendance | 281,378 |
+| Reported performances | 365 |
+| Average ticket | $44.41 |
+| Average capacity | 77.4% |
+| Best week | 1998-06-14 · $367,938 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Beauty Queen of Leenane](https://en.wikipedia.org/wiki/The_Beauty_Queen_of_Leenane) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

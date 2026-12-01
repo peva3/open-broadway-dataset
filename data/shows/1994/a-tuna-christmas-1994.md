@@ -1,30 +1,187 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311788"
 title: "A Tuna Christmas"
 slug: "a-tuna-christmas-1994"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1994-12-15"
-closing_date: "1995-01-01"
-preview_date: null
-performances: 20
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1994-12-15"
+  closing: "1995-01-01"
+counts:
+  previews: null
+  performances: 20
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1994-12-15"
+      end: "1995-01-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dixie Deberry"
+      performer: "Greg Currie"
+      person_id: "41878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arles Struvie"
+      performer: "Jaston Williams"
+      person_id: "53219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertha Bumiller"
+      performer: "Joe Sears"
+      person_id: "56505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Bob Lipsey"
+      performer: "Tim Mateer"
+      person_id: "104968"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Ed Howard"
+      person_id: "26581"
+    - department: "design"
+      role: "lighting designer"
+      name: "Judy Rasmuson"
+      person_id: "60809"
+    - department: "design"
+      role: "sound designer"
+      name: "Ken Huncovsky"
+      person_id: "63170"
+    - department: "design"
+      role: "costume designer"
+      name: "Linda Fisher"
+      person_id: "67744"
+    - department: "design"
+      role: "scenic designer"
+      name: "Loren Sherman"
+      person_id: "68543"
+  producers:
+    - role: "producer"
+      name: "Charles H Duggan"
+      person_id: "16399"
+  crew:
+    - role: "production manager"
+      name: "J A Reedquist"
+      person_id: "49229"
+    - role: "production stage manager"
+      name: "Peter A Still"
+      person_id: "88992"
+    - role: "assistant stage manager"
+      name: "Robert Tolaro"
+      person_id: "94901"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1994-12-11"
+  last_week: "1995-01-01"
+  weeks: 4
+  total_gross: 465078
+  total_attendance: 13489
+  total_performances: 20
+  average_ticket: 34.48
+  average_capacity_pct: 60.1
+  best_week: "1995-01-01"
+  best_week_gross: 209755
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1994-12-11"
+      gross: 48413
+      attendance: 1652
+      capacity_pct: 52.48
+      performances: 0
+    - week: "1994-12-18"
+      gross: 99075
+      attendance: 3029
+      capacity_pct: 48.11
+      performances: 4
+    - week: "1994-12-25"
+      gross: 107835
+      attendance: 3227
+      capacity_pct: 51.25
+      performances: 8
+    - week: "1995-01-01"
+      gross: 209755
+      attendance: 5581
+      capacity_pct: 88.64
+      performances: 8
+wikipedia:
+  title: "A Tuna Christmas"
+  url: "https://en.wikipedia.org/wiki/A_Tuna_Christmas"
+  pageid: 5582408
+  match_score: 4
+  summary: "A Tuna Christmas is the second in a series of comedic plays (preceded by Greater Tuna and followed by Red, White and Tuna and Tuna Does Vegas), each set in the fictional town of Tuna, Texas, the \"third-smallest\" town in the state.  The trilogy was written by Jaston Williams, Joe Sears, and Ed Howard.  The plays are at once an affectionate comment on small-town, Southern life and attitudes but also a withering satire of same.  The plays are notable in that two men play the entire cast of over twenty eccentric characters of multiple genders and various ages.  The first play, Greater Tuna, debuted in 1981 in Austin; A Tuna Christmas debuted in 1989 with touring ending in 2012 after Sears' retirement from the troupe.\nWilliams and Sears regularly toured the country to perform all four plays, with Howard directing.  Sears and Williams did command performances of both Greater Tuna and A Tuna Christmas at the White House for President George H. W. Bush and Barbara Bush.\nA videotaped performance of A Tuna Christmas is available on VHS and DVD.\nThe play continues to be regularly performed across the country to positive reviews."
+  plot: "The plot of A Tuna Christmas centers on the town's annual Christmas Yard Display Contest, won 14 times in a row by Vera Carp.  A mysterious \"Christmas Phantom\", known for vandalizing the yard displays, threatens to throw the contest into turmoil.  Among the subplots are Stanley Bumiller's attempts to end his probation and leave Tuna, Bertha Bumiller's trying to hold her family together at Christmas time, and Joe Bob Lipsey's struggle to mount successfully his production of A Christmas Carol despite numerous vexations and obstacles."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # A Tuna Christmas
 
 *Original play · opened 15 December 1994 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+A Tuna Christmas is the second in a series of comedic plays (preceded by Greater Tuna and followed by Red, White and Tuna and Tuna Does Vegas), each set in the fictional town of Tuna, Texas, the "third-smallest" town in the state.  The trilogy was written by Jaston Williams, Joe Sears, and Ed Howard.  The plays are at once an affectionate comment on small-town, Southern life and attitudes but also a withering satire of same.  The plays are notable in that two men play the entire cast of over twenty eccentric characters of multiple genders and various ages.  The first play, Greater Tuna, debuted in 1981 in Austin; A Tuna Christmas debuted in 1989 with touring ending in 2012 after Sears' retirement from the troupe.
+Williams and Sears regularly toured the country to perform all four plays, with Howard directing.  Sears and Williams did command performances of both Greater Tuna and A Tuna Christmas at the White House for President George H. W. Bush and Barbara Bush.
+A videotaped performance of A Tuna Christmas is available on VHS and DVD.
+The play continues to be regularly performed across the country to positive reviews.
 
 ## Run
 
@@ -34,8 +191,14 @@ sources:
 | Previewed from | — |
 | Closed | 1995-01-01 |
 | Performances | 20 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +209,15 @@ sources:
 | Dixie Deberry | Greg Currie |
 | Joe Bob Lipsey | Tim Mateer |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -81,6 +252,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production manager | J A Reedquist |
 | production stage manager | Peter A Still |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -89,17 +264,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production associate | Shyrl Ponder |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 4 |
+| First report | 1994-12-11 |
+| Last report | 1995-01-01 |
+| Total gross | $465,078 |
+| Paid attendance | 13,489 |
+| Reported performances | 20 |
+| Average ticket | $34.48 |
+| Average capacity | 60.1% |
+| Best week | 1995-01-01 · $209,755 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The plot of A Tuna Christmas centers on the town's annual Christmas Yard Display Contest, won 14 times in a row by Vera Carp.  A mysterious "Christmas Phantom", known for vandalizing the yard displays, threatens to throw the contest into turmoil.  Among the subplots are Stanley Bumiller's attempts to end his probation and leave Tuna, Bertha Bumiller's trying to hold her family together at Christmas time, and Joe Bob Lipsey's struggle to mount successfully his production of A Christmas Carol despite numerous vexations and obstacles.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Tuna Christmas](https://en.wikipedia.org/wiki/A_Tuna_Christmas) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

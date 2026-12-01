@@ -1,30 +1,160 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3313"
 title: "At the Drop of a Hat"
 slug: "at-the-drop-of-a-hat-1959"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1959-10-08"
-closing_date: "1960-05-14"
-preview_date: null
-performances: 215
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1959-10-08"
+  closing: "1960-05-14"
+counts:
+  previews: null
+  performances: 215
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1959-10-08"
+      end: "1960-05-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Donald Swann"
+      person_id: "24383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The girl with the hat"
+      performer: "Luba Langdon"
+      person_id: "69718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael Flanders"
+      person_id: "78664"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Donald Swann"
+      person_id: "24383"
+    - department: "music"
+      role: "lyricist"
+      name: "Michael Flanders"
+      person_id: "78664"
+    - department: "music"
+      role: "lyricist (additional)"
+      name: "Sydney Carter"
+      person_id: "102527"
+    - department: "direction"
+      role: "director"
+      name: "Donald Swann"
+      person_id: "24383"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+  producers:
+    - role: "producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "producer (in association with)"
+      name: "Joseph I Levine"
+      person_id: "59684"
+    - role: "associate producer"
+      name: "Seymour Herscher"
+      person_id: "99375"
+  crew:
+    - role: "assistant stage manager"
+      name: "David Lindsey"
+      person_id: "21995"
+    - role: "stage manager"
+      name: "Irving Vincent"
+      person_id: "48812"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "At the Drop of a Hat"
+  url: "https://en.wikipedia.org/wiki/At_the_Drop_of_a_Hat"
+  pageid: 6371456
+  match_score: 4
+  summary: "At the Drop of a Hat is a musical revue by Flanders and Swann, described by them as \"an after-dinner farrago\". In the show, they both sang on a nearly bare stage, accompanied by Swann on the piano. The songs were linked by contemporary social commentary, mostly by Flanders. After a long London run the show played in the US, Switzerland, and on tour in Britain."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # At the Drop of a Hat
 
 *Original revue · opened 08 October 1959 at the John Golden Theatre, New York*
+
+## Summary
+
+At the Drop of a Hat is a musical revue by Flanders and Swann, described by them as "an after-dinner farrago". In the show, they both sang on a nearly bare stage, accompanied by Swann on the piano. The songs were linked by contemporary social commentary, mostly by Flanders. After a long London run the show played in the US, Switzerland, and on tour in Britain.
 
 ## Run
 
@@ -34,17 +164,28 @@ sources:
 | Previewed from | — |
 | Closed | 1960-05-14 |
 | Performances | 215 |
-| Theatre | John Golden Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Donald Swann, Michael Flanders |
+| Performer | Donald Swann |
+| Performer | Michael Flanders |
 | The girl with the hat | Luba Langdon |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -83,23 +224,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | David Lindsey |
 | stage manager | Irving Vincent |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [At the Drop of a Hat](https://en.wikipedia.org/wiki/At_the_Drop_of_a_Hat) (CC BY-SA).

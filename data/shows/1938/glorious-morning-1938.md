@@ -1,25 +1,223 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314048"
 title: "Glorious Morning"
 slug: "glorious-morning-1938"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1938-11-26"
-closing_date: null
-preview_date: null
-performances: 9
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Mansfield Theatre"
-  city: "New York"
-  id: "7037"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1938-11-26"
+  closing: null
+counts:
+  previews: null
+  performances: 9
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Mansfield Theatre"
+      city: "New York"
+      start: "1938-11-26"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "An Officer"
+      performer: "Arling Alcine"
+      person_id: "6621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hansen"
+      performer: "Bruce Evans"
+      person_id: "13164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duren"
+      performer: "Donald Campbell"
+      person_id: "24198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Soldier"
+      performer: "Eugene Francis"
+      person_id: "32353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth Kellner"
+      performer: "Frances Nabors"
+      person_id: "34766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Gurgani"
+      performer: "Frederic Tozere"
+      person_id: "36840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nekell"
+      performer: "Harry Mestayer"
+      person_id: "44241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Soldier"
+      performer: "Herschel Cropper"
+      person_id: "46891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leda"
+      performer: "Jeanne Dante"
+      person_id: "53953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woden"
+      performer: "John Balmer"
+      person_id: "56829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anton Veerkind"
+      performer: "Lee Baker"
+      person_id: "65554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buloff"
+      performer: "Len Mence"
+      person_id: "65928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katrina Hoefler"
+      performer: "Margaret Randall"
+      person_id: "72619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacob Kellner"
+      performer: "Maurice Wells"
+      person_id: "77249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rutzstein"
+      performer: "St Clair Bayfield"
+      person_id: "100724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann"
+      performer: "Vera Allen"
+      person_id: "106819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Hans Skaedia"
+      performer: "Winston O'Keefe"
+      person_id: "112045"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Koenig"
+      person_id: "57901"
+  producers:
+    - role: "producer (in association with)"
+      name: "Michael Hillman"
+      person_id: "78765"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Glorious Morning
@@ -34,8 +232,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 9 |
-| Theatre | Mansfield Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Mansfield Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,7 +263,15 @@ sources:
 | Second Soldier | Eugene Francis |
 | Woden | John Balmer |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,25 +291,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer (in association with) | Michael Hillman |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Norman MacOwan |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

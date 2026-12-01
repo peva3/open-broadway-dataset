@@ -1,30 +1,382 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11461"
 title: "Democracy"
 slug: "democracy-2004"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2004-11-18"
-closing_date: "2005-04-17"
-preview_date: null
-performances: 173
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2004-11-18"
+  closing: "2005-04-17"
+counts:
+  previews: null
+  performances: 173
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "2004-11-18"
+      end: "2005-04-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Willy Brandt"
+      performer: "James Naughton"
+      person_id: "51959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hans-Dietrich Genscher"
+      performer: "John Christopher Jones"
+      person_id: "57120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helmut Schmidt"
+      performer: "John Dossett"
+      person_id: "57296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ulrich Bauhaus"
+      performer: "Julian Gamble"
+      person_id: "61074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Günther Nollau"
+      performer: "Lee Wilkof"
+      person_id: "65767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herbert Wehner"
+      performer: "Martin Shakar"
+      person_id: "75356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arno Kretschmann"
+      performer: "Michael Cumpsty"
+      person_id: "78564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman's Voice"
+      performer: "Michele Pawk"
+      person_id: "79390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reinhard Wilke"
+      performer: "Paul O'Brien"
+      person_id: "87881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helmut Schmidt"
+      performer: "Ray Virta"
+      person_id: "91643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horst Ehmke"
+      performer: "Richard D Masur"
+      person_id: "92639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Thomas"
+      person_id: "93194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herbert Wehner"
+      performer: "Robert Prosky"
+      person_id: "94683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reinhard Wilke"
+      performer: "Terry Beaver"
+      person_id: "103517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Günter Guillaume"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "associate director"
+      name: "Jenny Eastop"
+      person_id: "54647"
+    - department: "direction"
+      role: "director"
+      name: "Michael Blakemore"
+      person_id: "78471"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "lighting designer"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "sound designer"
+      name: "Neil Alexander"
+      person_id: "84095"
+    - department: "design"
+      role: "scenic designer"
+      name: "Peter J Davison"
+      person_id: "89239"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Philip Heckman"
+      person_id: "89741"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "costume designer"
+      name: "Sue Wilmington"
+      person_id: "101954"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Boyett Ostar Productions"
+      person_id: "12551"
+  crew:
+    - role: "production stage manager"
+      name: "David Hyslop"
+      person_id: "21874"
+    - role: "stage manager"
+      name: "Deirdre McCrane"
+      person_id: "22803"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2004-11-07"
+  last_week: "2005-04-17"
+  weeks: 24
+  total_gross: 7091677
+  total_attendance: 124982
+  total_performances: 173
+  average_ticket: 56.74
+  average_capacity_pct: 62.8
+  best_week: "2005-01-02"
+  best_week_gross: 462857
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2004-11-07"
+      gross: 273582
+      attendance: 4764
+      capacity_pct: 76.71
+      performances: 0
+    - week: "2004-11-14"
+      gross: 380932
+      attendance: 7375
+      capacity_pct: 89.07
+      performances: 0
+    - week: "2004-11-21"
+      gross: 356112
+      attendance: 7195
+      capacity_pct: 86.9
+      performances: 5
+    - week: "2004-11-28"
+      gross: 428179
+      attendance: 5989
+      capacity_pct: 71.16
+      performances: 8
+    - week: "2004-12-05"
+      gross: 428983
+      attendance: 7457
+      capacity_pct: 88.61
+      performances: 8
+    - week: "2004-12-12"
+      gross: 459577
+      attendance: 7444
+      capacity_pct: 88.45
+      performances: 8
+    - week: "2004-12-19"
+      gross: 436349
+      attendance: 7245
+      capacity_pct: 86.09
+      performances: 8
+    - week: "2004-12-26"
+      gross: 344712
+      attendance: 4997
+      capacity_pct: 67.86
+      performances: 7
+    - week: "2005-01-02"
+      gross: 462857
+      attendance: 6610
+      capacity_pct: 69.81
+      performances: 9
+    - week: "2005-01-09"
+      gross: 336294
+      attendance: 5489
+      capacity_pct: 65.22
+      performances: 8
+    - week: "2005-01-16"
+      gross: 361069
+      attendance: 5977
+      capacity_pct: 71.02
+      performances: 8
+    - week: "2005-01-23"
+      gross: 275617
+      attendance: 4575
+      capacity_pct: 54.36
+      performances: 8
+    - week: "2005-01-30"
+      gross: 302105
+      attendance: 5292
+      capacity_pct: 62.88
+      performances: 8
+    - week: "2005-02-06"
+      gross: 253086
+      attendance: 5102
+      capacity_pct: 60.62
+      performances: 8
+    - week: "2005-02-13"
+      gross: 262845
+      attendance: 5095
+      capacity_pct: 60.54
+      performances: 8
+    - week: "2005-02-20"
+      gross: 327629
+      attendance: 5957
+      capacity_pct: 70.78
+      performances: 8
+    - week: "2005-02-27"
+      gross: 265515
+      attendance: 4980
+      capacity_pct: 59.17
+      performances: 8
+    - week: "2005-03-06"
+      gross: 183004
+      attendance: 3585
+      capacity_pct: 42.6
+      performances: 8
+    - week: "2005-03-13"
+      gross: 155399
+      attendance: 2979
+      capacity_pct: 35.4
+      performances: 8
+    - week: "2005-03-20"
+      gross: 172945
+      attendance: 3328
+      capacity_pct: 39.54
+      performances: 8
+    - week: "2005-03-27"
+      gross: 157089
+      attendance: 3323
+      capacity_pct: 39.48
+      performances: 8
+    - week: "2005-04-03"
+      gross: 154213
+      attendance: 3165
+      capacity_pct: 37.61
+      performances: 8
+    - week: "2005-04-10"
+      gross: 144969
+      attendance: 2892
+      capacity_pct: 34.36
+      performances: 8
+    - week: "2005-04-17"
+      gross: 168615
+      attendance: 4167
+      capacity_pct: 49.51
+      performances: 8
+wikipedia:
+  title: "Democracy (play)"
+  url: "https://en.wikipedia.org/wiki/Democracy_%28play%29"
+  pageid: 3116837
+  match_score: 13
+  summary: "Democracy is a play by Michael Frayn which premiered in London at the Royal National Theatre on September 9, 2003. Directed by Michael Blakemore, and starring Roger Allam as Willy Brandt and Conleth Hill as Günter Guillaume, it won the Evening Standard and Critics' Circle awards for Best Play.\nDemocracy premiered on Broadway at the Brooks Atkinson Theatre on November 18, 2004, and ran for 173 performances. It was nominated for the Tony Award and Drama Desk Award as Best Play.\nIt has also been staged in Copenhagen, Oslo, Stockholm, Helsinki (2005), Wellington, Vancouver, Toronto and Moscow (2016).\nA revival of the play, directed by Paul Miller at Sheffield's Crucible Theatre, transferred to London's Old Vic Theatre in 2012.\nThe play, based on actual events, deals with the decision West German chancellor Willy Brandt had to make about exposing the Communist spy Günter Guillaume who worked as his secretary and had heard some of the state's most important secrets."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Democracy
 
 *Original play · opened 18 November 2004 at the Brooks Atkinson Theatre, New York*
+
+## Summary
+
+Democracy is a play by Michael Frayn which premiered in London at the Royal National Theatre on September 9, 2003. Directed by Michael Blakemore, and starring Roger Allam as Willy Brandt and Conleth Hill as Günter Guillaume, it won the Evening Standard and Critics' Circle awards for Best Play.
+Democracy premiered on Broadway at the Brooks Atkinson Theatre on November 18, 2004, and ran for 173 performances. It was nominated for the Tony Award and Drama Desk Award as Best Play.
+It has also been staged in Copenhagen, Oslo, Stockholm, Helsinki (2005), Wellington, Vancouver, Toronto and Moscow (2016).
+A revival of the play, directed by Paul Miller at Sheffield's Crucible Theatre, transferred to London's Old Vic Theatre in 2012.
+The play, based on actual events, deals with the decision West German chancellor Willy Brandt had to make about exposing the Communist spy Günter Guillaume who worked as his secretary and had heard some of the state's most important secrets.
 
 ## Run
 
@@ -34,8 +386,14 @@ sources:
 | Previewed from | — |
 | Closed | 2005-04-17 |
 | Performances | 173 |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,16 +403,27 @@ sources:
 | Günter Guillaume | Tony Carlin |
 | Günther Nollau | Lee Wilkof |
 | Hans-Dietrich Genscher | John Christopher Jones |
-| Helmut Schmidt | John Dossett, Ray Virta |
-| Herbert Wehner | Martin Shakar, Robert Prosky |
+| Helmut Schmidt | John Dossett |
+| Helmut Schmidt | Ray Virta |
+| Herbert Wehner | Martin Shakar |
+| Herbert Wehner | Robert Prosky |
 | Horst Ehmke | Richard D Masur |
-| Reinhard Wilke | Paul O'Brien, Terry Beaver |
+| Reinhard Wilke | Terry Beaver |
+| Reinhard Wilke | Paul O'Brien |
 | Ulrich Bauhaus | Julian Gamble |
 | Unnamed role | Richard Thomas |
 | Willy Brandt | James Naughton |
 | Woman's Voice | Michele Pawk |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -94,6 +463,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | David Hyslop |
 | stage manager | Deirdre McCrane |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -102,17 +475,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Don Purdue |
 | technical supervisor | David Benken |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 24 |
+| First report | 2004-11-07 |
+| Last report | 2005-04-17 |
+| Total gross | $7,091,677 |
+| Paid attendance | 124,982 |
+| Reported performances | 173 |
+| Average ticket | $56.74 |
+| Average capacity | 62.8% |
+| Best week | 2005-01-02 · $462,857 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Democracy (play)](https://en.wikipedia.org/wiki/Democracy_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

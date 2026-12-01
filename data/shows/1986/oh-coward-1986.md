@@ -1,30 +1,222 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2922"
 title: "Oh Coward!"
 slug: "oh-coward-1986"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1986-11-17"
-closing_date: "1987-01-03"
-preview_date: null
-performances: 56
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Hayes Theatre"
-  city: "New York"
-  id: "5236"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1986-11-17"
+  closing: "1987-01-03"
+counts:
+  previews: null
+  performances: 56
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hayes Theatre"
+      city: "New York"
+      start: "1986-11-17"
+      end: "1987-01-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Catherine Cox"
+      person_id: "15349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dalton Cathey"
+      person_id: "20565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marianne Tatum"
+      person_id: "73293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Patrick Quinn"
+      person_id: "87248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Roderick Cook"
+      person_id: "95283"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Dennis Buck"
+      person_id: "23008"
+    - department: "direction"
+      role: "director"
+      name: "Roderick Cook"
+      person_id: "95283"
+    - department: "design"
+      role: "costume designer"
+      name: "David Toser"
+      person_id: "22355"
+    - department: "design"
+      role: "lighting designer"
+      name: "F Mitchell Dana"
+      person_id: "33240"
+    - department: "design"
+      role: "scenic designer"
+      name: "Herbert Senn"
+      person_id: "46718"
+    - department: "design"
+      role: "hair designer"
+      name: "Paul Warden"
+      person_id: "88076"
+  producers:
+    - role: "producer"
+      name: "Raymond J Greenwald"
+      person_id: "91730"
+    - role: "executive producer"
+      name: "Richard Seader"
+      person_id: "93132"
+  crew:
+    - role: "production stage manager"
+      name: "Andrew Burgreen"
+      person_id: "4662"
+    - role: "stage manager"
+      name: "Jim Woolley"
+      person_id: "55595"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1986-11-09"
+  last_week: "1987-01-04"
+  weeks: 9
+  total_gross: 185000
+  total_attendance: 16200
+  total_performances: 56
+  average_ticket: 11.42
+  average_capacity_pct: 45.1
+  best_week: "1986-11-30"
+  best_week_gross: 25000
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1986-11-09"
+      gross: 20000
+      attendance: 1800
+      capacity_pct: 45.09
+      performances: 0
+    - week: "1986-11-16"
+      gross: 20000
+      attendance: 1800
+      capacity_pct: 45.09
+      performances: 0
+    - week: "1986-11-23"
+      gross: 20000
+      attendance: 1800
+      capacity_pct: 45.09
+      performances: 8
+    - week: "1986-11-30"
+      gross: 25000
+      attendance: 1800
+      capacity_pct: 45.09
+      performances: 8
+    - week: "1986-12-07"
+      gross: 20000
+      attendance: 1800
+      capacity_pct: 45.09
+      performances: 8
+    - week: "1986-12-14"
+      gross: 20000
+      attendance: 1800
+      capacity_pct: 45.09
+      performances: 8
+    - week: "1986-12-21"
+      gross: 20000
+      attendance: 1800
+      capacity_pct: 45.09
+      performances: 8
+    - week: "1986-12-28"
+      gross: 20000
+      attendance: 1800
+      capacity_pct: 45.09
+      performances: 8
+    - week: "1987-01-04"
+      gross: 20000
+      attendance: 1800
+      capacity_pct: 45.09
+      performances: 8
+wikipedia:
+  title: "Oh, Coward!"
+  url: "https://en.wikipedia.org/wiki/Oh%2C_Coward%21"
+  pageid: 20067152
+  match_score: 9
+  summary: "Oh, Coward! is a musical revue in two acts devised by Roderick Cook and containing music and lyrics by Noël Coward. The revue consists of two men and one woman in formal dress, performing songs based on the following themes: England, family album, travel, theatre, love and women. There are also sketches, such as  \"London Pastoral\" which tells of the joys of London in the spring, \"Family Album\" about relatives who \"were not excessively bright\", and a scene with excerpts from several of Coward's plays, such as Private Lives.\nIt ran Off-Broadway in 1972, in London in 1975 and on Broadway in 1986. Also in 1972 a revue along similar lines, Cowardy Custard played in London."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Oh Coward!
 
 *Original musical · opened 17 November 1986 at the Hayes Theatre, New York*
+
+## Summary
+
+Oh, Coward! is a musical revue in two acts devised by Roderick Cook and containing music and lyrics by Noël Coward. The revue consists of two men and one woman in formal dress, performing songs based on the following themes: England, family album, travel, theatre, love and women. There are also sketches, such as  "London Pastoral" which tells of the joys of London in the spring, "Family Album" about relatives who "were not excessively bright", and a scene with excerpts from several of Coward's plays, such as Private Lives.
+It ran Off-Broadway in 1972, in London in 1975 and on Broadway in 1986. Also in 1972 a revue along similar lines, Cowardy Custard played in London.
 
 ## Run
 
@@ -34,16 +226,30 @@ sources:
 | Previewed from | — |
 | Closed | 1987-01-03 |
 | Performances | 56 |
-| Theatre | Hayes Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Hayes Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Catherine Cox, Dalton Cathey, Marianne Tatum, Patrick Quinn, Roderick Cook |
+| Performer | Catherine Cox |
+| Performer | Dalton Cathey |
+| Performer | Marianne Tatum |
+| Performer | Patrick Quinn |
+| Performer | Roderick Cook |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -84,6 +290,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Andrew Burgreen |
 | stage manager | Jim Woolley |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -93,17 +303,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | text | Noel Coward |
 | theatre owner / operator | Donald Tick |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 9 |
+| First report | 1986-11-09 |
+| Last report | 1987-01-04 |
+| Total gross | $185,000 |
+| Paid attendance | 16,200 |
+| Reported performances | 56 |
+| Average ticket | $11.42 |
+| Average capacity | 45.1% |
+| Best week | 1986-11-30 · $25,000 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Oh, Coward!](https://en.wikipedia.org/wiki/Oh%2C_Coward%21) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

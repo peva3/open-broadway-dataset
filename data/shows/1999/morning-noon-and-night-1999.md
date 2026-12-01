@@ -1,30 +1,195 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311819"
 title: "Morning, Noon and Night"
 slug: "morning-noon-and-night-1999"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1999-11-22"
-closing_date: "2000-01-10"
-preview_date: null
-performances: 12
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1999-11-22"
+  closing: "2000-01-10"
+counts:
+  previews: null
+  performances: 12
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "1999-11-22"
+      end: "2000-01-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Disembodied Voice of Death"
+      performer: "Meghan Coleman"
+      person_id: "77982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Spalding Gray"
+      person_id: "100658"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "lct director of development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "lct director of marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "lct production manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1999-10-31"
+  last_week: "2000-01-09"
+  weeks: 11
+  total_gross: 504719
+  total_attendance: 15504
+  total_performances: 12
+  average_ticket: 32.55
+  average_capacity_pct: 74.7
+  best_week: "1999-12-05"
+  best_week_gross: 66974
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1999-10-31"
+      gross: 14675
+      attendance: 512
+      capacity_pct: 47.94
+      performances: 0
+    - week: "1999-11-07"
+      gross: 36020
+      attendance: 1414
+      capacity_pct: 66.2
+      performances: 0
+    - week: "1999-11-14"
+      gross: 42421
+      attendance: 1620
+      capacity_pct: 75.84
+      performances: 0
+    - week: "1999-11-21"
+      gross: 57694
+      attendance: 1909
+      capacity_pct: 89.37
+      performances: 0
+    - week: "1999-11-28"
+      gross: 57563
+      attendance: 1665
+      capacity_pct: 77.95
+      performances: 2
+    - week: "1999-12-05"
+      gross: 66974
+      attendance: 1917
+      capacity_pct: 89.75
+      performances: 2
+    - week: "1999-12-12"
+      gross: 55552
+      attendance: 1633
+      capacity_pct: 76.45
+      performances: 2
+    - week: "1999-12-19"
+      gross: 54957
+      attendance: 1589
+      capacity_pct: 74.39
+      performances: 2
+    - week: "1999-12-26"
+      gross: 22074
+      attendance: 601
+      capacity_pct: 56.27
+      performances: 1
+    - week: "2000-01-02"
+      gross: 35201
+      attendance: 944
+      capacity_pct: 88.39
+      performances: 1
+    - week: "2000-01-09"
+      gross: 61588
+      attendance: 1700
+      capacity_pct: 79.59
+      performances: 2
+wikipedia:
+  title: "Morning, Noon and Night"
+  url: "https://en.wikipedia.org/wiki/Morning%2C_Noon_and_Night"
+  pageid: 34387874
+  match_score: 4
+  summary: "Morning, Noon and Night may refer to:\n\nMorning, Noon and Night (novel), a novel by Sidney Sheldon\nMorning, Noon and Night (film), a 1933 Fleischer Studios animated short film featuring the von Suppé music\nMorning, Noon and Night, a trio of plays written in 1968 by Terrence McNally, Israel Horovitz, and Leonard Melfi, see Noon\nMorning, Noon and Night (convenience store), a Scottish convenience store chain\nMorning Noon Night, a 2002 album by Canadian singer-songwriter Jim Guthrie\n\"Morning, Noon & Night\", a song recorded by Big Joe Turner"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Morning, Noon and Night
 
 *Original musical · opened 22 November 1999 at the Vivian Beaumont Theatre, New York*
+
+## Summary
+
+Morning, Noon and Night may refer to:
+
+Morning, Noon and Night (novel), a novel by Sidney Sheldon
+Morning, Noon and Night (film), a 1933 Fleischer Studios animated short film featuring the von Suppé music
+Morning, Noon and Night, a trio of plays written in 1968 by Terrence McNally, Israel Horovitz, and Leonard Melfi, see Noon
+Morning, Noon and Night (convenience store), a Scottish convenience store chain
+Morning Noon Night, a 2002 album by Canadian singer-songwriter Jim Guthrie
+"Morning, Noon & Night", a song recorded by Big Joe Turner
 
 ## Run
 
@@ -34,8 +199,14 @@ sources:
 | Previewed from | — |
 | Closed | 2000-01-10 |
 | Performances | 12 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +215,15 @@ sources:
 | Disembodied Voice of Death | Meghan Coleman |
 | Performer | Spalding Gray |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -52,6 +231,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | lct director of development | Hattie K Jutagir |
 | lct director of marketing | Thomas Cott |
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -67,6 +250,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | lct production manager | Jeff Hamlin |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -74,17 +261,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | creative consultant | Paul Spencer |
 | playwright | Spalding Gray |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 1999-10-31 |
+| Last report | 2000-01-09 |
+| Total gross | $504,719 |
+| Paid attendance | 15,504 |
+| Reported performances | 12 |
+| Average ticket | $32.55 |
+| Average capacity | 74.7% |
+| Best week | 1999-12-05 · $66,974 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Morning, Noon and Night](https://en.wikipedia.org/wiki/Morning%2C_Noon_and_Night) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

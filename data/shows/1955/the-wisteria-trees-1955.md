@@ -1,25 +1,294 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322051"
 title: "The Wisteria Trees"
 slug: "the-wisteria-trees-1955"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1955-02-02"
-closing_date: "1955-02-13"
-preview_date: null
-performances: 15
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "City Center"
-  city: "New York"
-  id: "7191"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1955-02-02"
+  closing: "1955-02-13"
+counts:
+  previews: null
+  performances: 15
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "City Center"
+      city: "New York"
+      start: "1955-02-02"
+      end: "1955-02-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Party Guest"
+      performer: "Alison Landor"
+      person_id: "3595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scott"
+      performer: "Alonzo Bosan"
+      person_id: "4012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gavin Leon Andree"
+      performer: "Bramwell Fletcher"
+      person_id: "12634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gracie"
+      performer: "Brook Seawell"
+      person_id: "13063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frankie"
+      performer: "Christopher Snell"
+      person_id: "18153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Whitfield"
+      performer: "Cliff Robertson"
+      person_id: "19045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "David Eliot"
+      person_id: "21700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha"
+      performer: "Ella Raines"
+      person_id: "29865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cassie"
+      performer: "Evelyn Davis"
+      person_id: "32851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly May"
+      performer: "Frances Foster"
+      person_id: "34630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy Andree Ransdell"
+      performer: "\"i\" Helen Hayes"
+      person_id: "45267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Hilda Haynes"
+      person_id: "46991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Jackson Young"
+      person_id: "50857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Jarmila Daubek"
+      person_id: "53079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Miss Lucy"
+      performer: "Jonelle Allen"
+      person_id: "59224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Keith Kirby"
+      person_id: "62991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Lily Lodge"
+      person_id: "67657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Linda Berlin"
+      person_id: "67718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antoinette"
+      performer: "Lois Smith"
+      person_id: "68381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Arthur Henry"
+      performer: "Maurice Ellis"
+      person_id: "77138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacques"
+      performer: "Ossie Davis"
+      person_id: "86291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Patty Burke"
+      person_id: "87386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Philip Dean"
+      person_id: "89699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yancy Loper"
+      performer: "Walter Matthau"
+      person_id: "109196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Warren Oates"
+      person_id: "109540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bowman WiTherspoon"
+      performer: "Will Geer"
+      person_id: "109957"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "John Stix"
+      person_id: "58612"
+    - department: "design"
+      role: "scenic designer"
+      name: "Herbert Gahagan"
+      person_id: "46601"
+    - department: "design"
+      role: "costume designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "Buford Armitage"
+      person_id: "13456"
+    - role: "stage manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Wisteria Trees
@@ -34,8 +303,14 @@ sources:
 | Previewed from | — |
 | Closed | 1955-02-13 |
 | Performances | 15 |
-| Theatre | City Center |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | City Center, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -54,13 +329,29 @@ sources:
 | Little Miss Lucy | Jonelle Allen |
 | Lucy Andree Ransdell | "i" Helen Hayes |
 | Martha | Ella Raines |
-| Party Guest | Alison Landor, David Eliot, Jackson Young, Jarmila Daubek, Keith Kirby, Lily Lodge, Linda Berlin, Warren Oates |
+| Party Guest | Warren Oates |
+| Party Guest | David Eliot |
+| Party Guest | Alison Landor |
+| Party Guest | Jackson Young |
+| Party Guest | Jarmila Daubek |
+| Party Guest | Keith Kirby |
+| Party Guest | Lily Lodge |
+| Party Guest | Linda Berlin |
 | Peter Whitfield | Cliff Robertson |
 | Scott | Alonzo Bosan |
-| Servant | Hilda Haynes, Philip Dean |
+| Servant | Hilda Haynes |
+| Servant | Philip Dean |
 | Yancy Loper | Walter Matthau |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -88,23 +379,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Buford Armitage |
 | stage manager | Herman Shapiro |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Joshua Logan |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

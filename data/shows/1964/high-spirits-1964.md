@@ -1,30 +1,411 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5090"
 title: "High Spirits"
 slug: "high-spirits-1964"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1964-04-07"
-closing_date: "1965-02-27"
-preview_date: null
-performances: 375
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Alvin Theatre"
-  city: "New York"
-  id: "6905"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1964-04-07"
+  closing: "1965-02-27"
+counts:
+  previews: null
+  performances: 375
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1964-04-07"
+      end: "1965-02-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble/Other Roles"
+      performer: "Adrienne Angel"
+      person_id: "1204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Al Lanti"
+      person_id: "1623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alex MacKay"
+      person_id: "2515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Altovise Gore"
+      person_id: "4066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Anne Wallace"
+      person_id: "5939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Arcati"
+      performer: "Beatrice Lillie"
+      person_id: "8829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Beth Howland"
+      person_id: "10309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Arcati"
+      performer: "Beulah Garrick"
+      person_id: "10896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bill Kennedy"
+      person_id: "11176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith"
+      performer: "Carol Arthur"
+      person_id: "14668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Don Percassi"
+      person_id: "24063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Condomine"
+      performer: "Edward Woodward"
+      person_id: "28398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gene Castle"
+      person_id: "37912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elvira"
+      performer: "Iva Withers"
+      person_id: "49087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Jack Kauflin"
+      person_id: "50368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jackie Cronin"
+      person_id: "50793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Jacqueline Maria"
+      person_id: "50971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Jerry Craig"
+      person_id: "54907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Joe MacGrath"
+      person_id: "56393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joe McGrath"
+      person_id: "56420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Judith Haskell"
+      person_id: "60699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Kathy Preston"
+      person_id: "62730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Bradman"
+      performer: "Lawrence Keith"
+      person_id: "65329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth Condomine"
+      performer: "Louise Troy"
+      person_id: "69644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth Condomine"
+      performer: "Lynne Stuart"
+      person_id: "70518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Bradman"
+      performer: "Margaret Hall"
+      person_id: "72445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miriam Lawrence"
+      person_id: "80415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Renee Lee"
+      person_id: "92206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Lenn"
+      person_id: "94407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Ronnie Walken"
+      person_id: "95877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stan Mazin"
+      person_id: "100797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sybil Scotford"
+      person_id: "102479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Syndee Balaber"
+      person_id: "102745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elvira"
+      performer: "Tammy Grimes"
+      person_id: "103021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Forever and a Day\" Singer"
+      performer: "Timothy Gray"
+      person_id: "105059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Tom Thornton"
+      person_id: "105640"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Fred Werner"
+      person_id: "36710"
+    - department: "music"
+      role: "orchestrator"
+      name: "Harry Zimmerman"
+      person_id: "44532"
+    - department: "music"
+      role: "bookwriter/composer/lyricist"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Rudolph Bennett"
+      person_id: "96786"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Danny Daniels"
+      person_id: "21155"
+    - department: "direction"
+      role: "director"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "design"
+      role: "wig designer"
+      name: "Ira Senz"
+      person_id: "48371"
+    - department: "design"
+      role: "sound designer"
+      name: "Jack Tolbutt"
+      person_id: "50708"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "costume designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+  producers:
+    - role: "producer"
+      name: "Lester Osterman"
+      person_id: "66856"
+  crew:
+    - role: "stage manager"
+      name: "Bruce Laffey"
+      person_id: "13201"
+    - role: "production stage manager"
+      name: "Frank Gero"
+      person_id: "35480"
+    - role: "assistant stage manager"
+      name: "George Spelvin"
+      person_id: "39424"
+    - role: "production manager"
+      name: "Jose Véga"
+      person_id: "59334"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "High Spirits (musical)"
+  url: "https://en.wikipedia.org/wiki/High_Spirits_%28musical%29"
+  pageid: 1956494
+  match_score: 8
+  summary: "High Spirits is a musical with a book, lyrics, and music by Hugh Martin and Timothy Gray, based on the play Blithe Spirit by Noël Coward, about a man coping with the ghost of his dead wife.\nMartin and Gray adhered closely to Coward's original text, while expanding the medium's character to the star role, initially calling the show Faster Than Sound. The playwright was delighted with their adaptation and agreed to direct it himself."
+  plot: "Hampstead Heath, in the north of London, claims as two of its more distinguished residents the best-selling author of mystery novels, Charles Condomine, and his second wife, Ruth. They are preparing to entertain at dinner, and Madame Arcati is expected later to conduct one of her famous séances. After dinner Madame Arcati breezes in on her bicycle, explains the details of the forthcoming séance, and begins the session to communicate with a spirit in the unknown. The spirit is Charles’ late wife, Elvira, whose voice is audible only to Charles. Unexpectedly, Elvira, clad in a greenish cloud-like garment, flies across the room, unseen by the guests. Charles sees Elvira and has a lengthy conversation with her. He even tries to introduce her to Ruth, who is upset, thinking her husband has gone slightly daffy. Ruth storms out of the room, leaving Charles with Elvira.\nThe next morning at breakfast, Ruth feels that Charles’ unusual behavior was due to the effects of alcohol, but when Elvira shoves a bowl of flowers in her face, Ruth believes. Ruth goes to Madame Arcati’s coffee shop, where she is surrounded by her student spiritualists, to plead with her to get rid of Elvira. Madame Arcati has bungled the job; she doesn’t know how to do it. While Ruth and Madame Arcati are having their difficulties, Charles and Elvira reminisce about their marriage. Charles agrees to take Elvira to the Penthouse Club for old times’ sake. She tries to convince Charles to forget everything and follow her, as she describes her astral activities. Excited about the wonderful things that Elvira describes, and encouraged by her, he mounts the parapet, extends his arms in an attempt to fly, and plunges out of sight.\n\nRuth points out to Charles, who as a result of his plunge has a bandaged head, that Elvira is attempting to kill him off. Elvira tampers with Charles’ car, hoping to kill him when he drives it. Instead Ruth drives it first and is killed. Elvira declares her spiritual return a flop because she hasn’t been successful in bringing Charles to her world. She confesses homesickness and sings about the extraordinary environment of her \"Home Sweet Heaven.\" Charles and Elvira arrive at Madame Arcati’s coffee shop to try to send Elvira back home. To Madame Arcati’s delight, Charles’ consternation and Elvira’s disgust, Ruth suddenly appears, fully materialized. Ruth bemoans the fact that she will have to spend eternity alone with Elvira. By mystical machinations, Elvira places an \"extremely long distance call\" to Merlin the Magician, somewhere in the great beyond. Merlin immediately dispenses a deadly poison, \"instant\" hemlock, which is poured into the brandy decanter. Charles and his two ectoplasmic wives try to make the best of an impossible situation. Madame Arcati attempts to untangle the mess. She discovers that Edith, the maid, unknown even to herself, is a natural medium. She dematerializes the two ghostly wives. As the dematerialized spirits romp around the house, playing havoc with the furnishings, Charles and Madame Arcati drink a toast to their success. The poisoned brandy acts quickly with Charles and Madame Arcati joining Elvira and Ruth in the celestial world of the unknown, where they will all fly faster than sound forever."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # High Spirits
 
 *Original musical · opened 07 April 1964 at the Alvin Theatre, New York*
+
+## Summary
+
+High Spirits is a musical with a book, lyrics, and music by Hugh Martin and Timothy Gray, based on the play Blithe Spirit by Noël Coward, about a man coping with the ghost of his dead wife.
+Martin and Gray adhered closely to Coward's original text, while expanding the medium's character to the star role, initially calling the show Faster Than Sound. The playwright was delighted with their adaptation and agreed to direct it himself.
 
 ## Run
 
@@ -34,8 +415,14 @@ sources:
 | Previewed from | — |
 | Closed | 1965-02-27 |
 | Performances | 375 |
-| Theatre | Alvin Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,14 +432,44 @@ sources:
 | Charles Condomine | Edward Woodward |
 | Dr. Bradman | Lawrence Keith |
 | Edith | Carol Arthur |
-| Elvira | Iva Withers, Tammy Grimes |
-| Ensemble | Alex MacKay, Bill Kennedy, Don Percassi, Gene Castle, Jackie Cronin, Joe McGrath, Miriam Lawrence, Robert Lenn, Stan Mazin, Sybil Scotford |
-| Ensemble/Other Roles | Adrienne Angel, Al Lanti, Altovise Gore, Anne Wallace, Beth Howland, Jack Kauflin, Jacqueline Maria, Jerry Craig, Joe MacGrath, Judith Haskell, Kathy Preston, Renee Lee, Ronnie Walken, Syndee Balaber, Tom Thornton |
-| Madame Arcati | Beatrice Lillie, Beulah Garrick |
+| Elvira | Tammy Grimes |
+| Elvira | Iva Withers |
+| Ensemble | Stan Mazin |
+| Ensemble | Sybil Scotford |
+| Ensemble | Bill Kennedy |
+| Ensemble | Don Percassi |
+| Ensemble | Alex MacKay |
+| Ensemble | Gene Castle |
+| Ensemble | Jackie Cronin |
+| Ensemble | Joe McGrath |
+| Ensemble | Miriam Lawrence |
+| Ensemble | Robert Lenn |
+| Ensemble/Other Roles | Syndee Balaber |
+| Ensemble/Other Roles | Beth Howland |
+| Ensemble/Other Roles | Tom Thornton |
+| Ensemble/Other Roles | Adrienne Angel |
+| Ensemble/Other Roles | Al Lanti |
+| Ensemble/Other Roles | Altovise Gore |
+| Ensemble/Other Roles | Jack Kauflin |
+| Ensemble/Other Roles | Jacqueline Maria |
+| Ensemble/Other Roles | Jerry Craig |
+| Ensemble/Other Roles | Joe MacGrath |
+| Ensemble/Other Roles | Anne Wallace |
+| Ensemble/Other Roles | Judith Haskell |
+| Ensemble/Other Roles | Kathy Preston |
+| Ensemble/Other Roles | Renee Lee |
+| Ensemble/Other Roles | Ronnie Walken |
+| Madame Arcati | Beulah Garrick |
+| Madame Arcati | Beatrice Lillie |
 | Mrs. Bradman | Margaret Hall |
-| Ruth Condomine | Louise Troy, Lynne Stuart |
+| Ruth Condomine | Louise Troy |
+| Ruth Condomine | Lynne Stuart |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -98,6 +515,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Frank Gero |
 | stage manager | Bruce Laffey |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -109,17 +530,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on play) | Noel Coward |
 | vocal coach | Hugh Martin |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Hampstead Heath, in the north of London, claims as two of its more distinguished residents the best-selling author of mystery novels, Charles Condomine, and his second wife, Ruth. They are preparing to entertain at dinner, and Madame Arcati is expected later to conduct one of her famous séances. After dinner Madame Arcati breezes in on her bicycle, explains the details of the forthcoming séance, and begins the session to communicate with a spirit in the unknown. The spirit is Charles’ late wife, Elvira, whose voice is audible only to Charles. Unexpectedly, Elvira, clad in a greenish cloud-like garment, flies across the room, unseen by the guests. Charles sees Elvira and has a lengthy conversation with her. He even tries to introduce her to Ruth, who is upset, thinking her husband has gone slightly daffy. Ruth storms out of the room, leaving Charles with Elvira.
+The next morning at breakfast, Ruth feels that Charles’ unusual behavior was due to the effects of alcohol, but when Elvira shoves a bowl of flowers in her face, Ruth believes. Ruth goes to Madame Arcati’s coffee shop, where she is surrounded by her student spiritualists, to plead with her to get rid of Elvira. Madame Arcati has bungled the job; she doesn’t know how to do it. While Ruth and Madame Arcati are having their difficulties, Charles and Elvira reminisce about their marriage. Charles agrees to take Elvira to the Penthouse Club for old times’ sake. She tries to convince Charles to forget everything and follow her, as she describes her astral activities. Excited about the wonderful things that Elvira describes, and encouraged by her, he mounts the parapet, extends his arms in an attempt to fly, and plunges out of sight.
+
+Ruth points out to Charles, who as a result of his plunge has a bandaged head, that Elvira is attempting to kill him off. Elvira tampers with Charles’ car, hoping to kill him when he drives it. Instead Ruth drives it first and is killed. Elvira declares her spiritual return a flop because she hasn’t been successful in bringing Charles to her world. She confesses homesickness and sings about the extraordinary environment of her "Home Sweet Heaven." Charles and Elvira arrive at Madame Arcati’s coffee shop to try to send Elvira back home. To Madame Arcati’s delight, Charles’ consternation and Elvira’s disgust, Ruth suddenly appears, fully materialized. Ruth bemoans the fact that she will have to spend eternity alone with Elvira. By mystical machinations, Elvira places an "extremely long distance call" to Merlin the Magician, somewhere in the great beyond. Merlin immediately dispenses a deadly poison, "instant" hemlock, which is poured into the brandy decanter. Charles and his two ectoplasmic wives try to make the best of an impossible situation. Madame Arcati attempts to untangle the mess. She discovers that Edith, the maid, unknown even to herself, is a natural medium. She dematerializes the two ghostly wives. As the dematerialized spirits romp around the house, playing havoc with the furnishings, Charles and Madame Arcati drink a toast to their success. The poisoned brandy acts quickly with Charles and Madame Arcati joining Elvira and Ruth in the celestial world of the unknown, where they will all fly faster than sound forever.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [High Spirits (musical)](https://en.wikipedia.org/wiki/High_Spirits_%28musical%29) (CC BY-SA).

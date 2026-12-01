@@ -1,25 +1,281 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321361"
 title: "Only in America"
 slug: "only-in-america-1959"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1959-11-19"
-closing_date: "1959-12-12"
-preview_date: null
-performances: 28
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1959-11-19"
+  closing: "1959-12-12"
+counts:
+  previews: null
+  performances: 28
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1959-11-19"
+      end: "1959-12-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Telephone Man"
+      performer: "Alan Alda"
+      person_id: "1743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth-Ella"
+      performer: "Charlotte Whaley"
+      person_id: "17398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred"
+      performer: "Daniel Keyes"
+      person_id: "20967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Calvin"
+      performer: "David Baker"
+      person_id: "21516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Velma"
+      performer: "Dinnie Smith"
+      person_id: "23606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Drake"
+      performer: "Don Fellows"
+      person_id: "23958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stenotypist"
+      performer: "Edmund Williams"
+      person_id: "27359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hershey M. Stoddard"
+      performer: "Edwin Whitner"
+      person_id: "28606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Archer-Loomis"
+      performer: "Enid Markey"
+      person_id: "31035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Leota Patterson"
+      performer: "Flora Campbell"
+      person_id: "33859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "State Senator Claypool"
+      performer: "Harry Holcombe"
+      person_id: "44053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wes"
+      performer: "Howard Wierum"
+      person_id: "47569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Balthasar"
+      performer: "Jerry Wimberly"
+      person_id: "55052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jed"
+      performer: "Josh White Jr."
+      person_id: "60334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Legislator"
+      performer: "Laurens Moore"
+      person_id: "65151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "I. Birnbaum"
+      performer: "Ludwig Donath"
+      person_id: "70088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Cheney"
+      performer: "Lynn Hamilton"
+      person_id: "70440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herbert Loomis"
+      performer: "Martin Huston"
+      person_id: "75279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Golden"
+      performer: "Nehemiah Persoff"
+      person_id: "84089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Man"
+      performer: "Norris Borden"
+      person_id: "85536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate Golden"
+      performer: "Shannon Bolin"
+      person_id: "99485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucius Whitmore"
+      performer: "Shepperd Strudwick"
+      person_id: "99756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chairman"
+      performer: "Vincent Gardenia"
+      person_id: "107424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ray"
+      performer: "Wayne Tippit"
+      person_id: "109624"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - department: "design"
+      role: "scenic designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "costume designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers: []
+  crew:
+    - role: "stage manager"
+      name: "Edmund Williams"
+      person_id: "27359"
+    - role: "production stage manager"
+      name: "Michael Thoma"
+      person_id: "79226"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Only in America
@@ -34,8 +290,14 @@ sources:
 | Previewed from | — |
 | Closed | 1959-12-12 |
 | Performances | 28 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -66,7 +328,15 @@ sources:
 | Wes | Howard Wierum |
 | Young Man | Norris Borden |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -95,23 +365,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Michael Thoma |
 | stage manager | Edmund Williams |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Robert E Lee |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

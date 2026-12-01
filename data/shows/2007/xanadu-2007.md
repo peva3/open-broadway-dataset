@@ -1,30 +1,656 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11272"
 title: "Xanadu"
 slug: "xanadu-2007"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2007-07-10"
-closing_date: "2008-09-28"
-preview_date: null
-performances: 528
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hayes Theatre"
-  city: "New York"
-  id: "5236"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2007-07-10"
+  closing: "2008-09-28"
+counts:
+  previews: null
+  performances: 528
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hayes Theatre"
+      city: "New York"
+      start: "2007-07-10"
+      end: "2008-09-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Hermes"
+      performer: "Andre Ward"
+      person_id: "4559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thetis"
+      performer: "Anika Larsen"
+      person_id: "5066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Melpomene"
+      performer: "Annie Golden"
+      person_id: "6040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sonny"
+      performer: "Cheyenne Jackson"
+      person_id: "17582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "'80s Singer"
+      performer: "Curtis Holbrook"
+      person_id: "20133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Calliope"
+      performer: "Jackie Hoffman"
+      person_id: "50805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "'40s Singer"
+      performer: "Kenita R Miller"
+      person_id: "63268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clio/Kira"
+      performer: "Kerry Butler"
+      person_id: "63562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Featured Skater"
+      performer: "Marty Thomas"
+      person_id: "75433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Melpomene"
+      performer: "Mary Testa"
+      person_id: "76296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Patti Murin"
+      person_id: "87358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zeus"
+      performer: "Peter Samuel"
+      person_id: "89412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danny"
+      performer: "Stuart Marland"
+      person_id: "101852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danny Maguire"
+      performer: "Tony Roberts"
+      person_id: "105955"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Eric Stern"
+      person_id: "31258"
+    - department: "music"
+      role: "composer"
+      name: "Jeff Lynne"
+      person_id: "54198"
+    - department: "direction"
+      role: "associate casting director"
+      name: "Adam Caldwell"
+      person_id: "760"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Allison Bibicoff"
+      person_id: "3858"
+    - department: "direction"
+      role: "director"
+      name: "Christopher Ashley"
+      person_id: "18005"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "DJ Gray"
+      person_id: "20404"
+    - department: "direction"
+      role: "choreographer"
+      name: "Dan Knechtges"
+      person_id: "20677"
+    - department: "direction"
+      role: "associate director"
+      name: "Dana Iris Harrel"
+      person_id: "20791"
+    - department: "design"
+      role: "associate projection designer"
+      name: "Austin Switser"
+      person_id: "7802"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "costume designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "lighting designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "make-up designer"
+      name: "John Carter"
+      person_id: "57094"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "sound designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "projection designer"
+      name: "Zachary G Borovay"
+      person_id: "112474"
+  producers:
+    - role: "associate producer"
+      name: "Cari Smulyan"
+      person_id: "14204"
+    - role: "producer"
+      name: "Dan Vickery"
+      person_id: "20762"
+  crew:
+    - role: "production stage manager"
+      name: "Arturo E Porazzi"
+      person_id: "7435"
+    - role: "stage manager"
+      name: "John M Atherlay"
+      person_id: "58015"
+    - role: "assistant stage manager"
+      name: "Peter Samuel"
+      person_id: "89412"
+  orchestra:
+    - instrument: "guitar"
+      performer: "Chris Biesterfeldt"
+      person_id: "17676"
+      chair: null
+    - instrument: "drums"
+      performer: "Eric Halvorson"
+      person_id: "31160"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2007-05-27"
+  last_week: "2008-09-28"
+  weeks: 71
+  total_gross: 17126310
+  total_attendance: 240985
+  total_performances: 512
+  average_ticket: 71.07
+  average_capacity_pct: 72.2
+  best_week: "2007-11-25"
+  best_week_gross: 460130
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2007-05-27"
+      gross: 122281
+      attendance: 2572
+      capacity_pct: 86.6
+      performances: 0
+    - week: "2007-06-03"
+      gross: 139059
+      attendance: 3112
+      capacity_pct: 74.84
+      performances: 0
+    - week: "2007-06-10"
+      gross: 140206
+      attendance: 2890
+      capacity_pct: 69.27
+      performances: 0
+    - week: "2007-06-17"
+      gross: 151835
+      attendance: 3046
+      capacity_pct: 73.0
+      performances: 0
+    - week: "2007-06-24"
+      gross: 173804
+      attendance: 3368
+      capacity_pct: 80.73
+      performances: 0
+    - week: "2007-07-01"
+      gross: 199214
+      attendance: 3673
+      capacity_pct: 77.03
+      performances: 0
+    - week: "2007-07-08"
+      gross: 152821
+      attendance: 3069
+      capacity_pct: 64.37
+      performances: 0
+    - week: "2007-07-15"
+      gross: 230521
+      attendance: 3560
+      capacity_pct: 74.66
+      performances: 8
+    - week: "2007-07-22"
+      gross: 295463
+      attendance: 4152
+      capacity_pct: 87.08
+      performances: 8
+    - week: "2007-07-29"
+      gross: 334388
+      attendance: 4507
+      capacity_pct: 94.53
+      performances: 8
+    - week: "2007-08-05"
+      gross: 356753
+      attendance: 4320
+      capacity_pct: 90.6
+      performances: 8
+    - week: "2007-08-12"
+      gross: 357527
+      attendance: 4244
+      capacity_pct: 89.01
+      performances: 8
+    - week: "2007-08-19"
+      gross: 343639
+      attendance: 4058
+      capacity_pct: 85.11
+      performances: 8
+    - week: "2007-08-26"
+      gross: 341527
+      attendance: 4096
+      capacity_pct: 85.91
+      performances: 8
+    - week: "2007-09-02"
+      gross: 344555
+      attendance: 4358
+      capacity_pct: 91.4
+      performances: 8
+    - week: "2007-09-09"
+      gross: 246547
+      attendance: 3193
+      capacity_pct: 66.97
+      performances: 8
+    - week: "2007-09-16"
+      gross: 240692
+      attendance: 3163
+      capacity_pct: 66.34
+      performances: 8
+    - week: "2007-09-23"
+      gross: 258017
+      attendance: 3352
+      capacity_pct: 70.3
+      performances: 8
+    - week: "2007-09-30"
+      gross: 272833
+      attendance: 3566
+      capacity_pct: 74.79
+      performances: 8
+    - week: "2007-10-07"
+      gross: 240772
+      attendance: 2861
+      capacity_pct: 60.0
+      performances: 8
+    - week: "2007-10-14"
+      gross: 276148
+      attendance: 3104
+      capacity_pct: 65.1
+      performances: 8
+    - week: "2007-10-21"
+      gross: 281087
+      attendance: 3410
+      capacity_pct: 71.52
+      performances: 8
+    - week: "2007-10-28"
+      gross: 280236
+      attendance: 3335
+      capacity_pct: 69.95
+      performances: 8
+    - week: "2007-11-04"
+      gross: 204196
+      attendance: 2631
+      capacity_pct: 55.18
+      performances: 8
+    - week: "2007-11-11"
+      gross: 320262
+      attendance: 3599
+      capacity_pct: 75.48
+      performances: 8
+    - week: "2007-11-18"
+      gross: 385715
+      attendance: 4070
+      capacity_pct: 85.36
+      performances: 8
+    - week: "2007-11-25"
+      gross: 460130
+      attendance: 4299
+      capacity_pct: 90.16
+      performances: 8
+    - week: "2007-12-02"
+      gross: 254303
+      attendance: 3156
+      capacity_pct: 66.19
+      performances: 8
+    - week: "2007-12-09"
+      gross: 243562
+      attendance: 2971
+      capacity_pct: 62.31
+      performances: 8
+    - week: "2007-12-16"
+      gross: 191820
+      attendance: 2412
+      capacity_pct: 50.59
+      performances: 8
+    - week: "2007-12-23"
+      gross: 200789
+      attendance: 2622
+      capacity_pct: 54.99
+      performances: 8
+    - week: "2007-12-30"
+      gross: 332153
+      attendance: 3726
+      capacity_pct: 78.15
+      performances: 8
+    - week: "2008-01-06"
+      gross: 230398
+      attendance: 3297
+      capacity_pct: 69.15
+      performances: 8
+    - week: "2008-01-13"
+      gross: 173750
+      attendance: 2723
+      capacity_pct: 57.11
+      performances: 8
+    - week: "2008-01-20"
+      gross: 218989
+      attendance: 3323
+      capacity_pct: 69.69
+      performances: 8
+    - week: "2008-01-27"
+      gross: 162947
+      attendance: 2450
+      capacity_pct: 51.38
+      performances: 8
+    - week: "2008-02-03"
+      gross: 153328
+      attendance: 2430
+      capacity_pct: 50.96
+      performances: 8
+    - week: "2008-02-10"
+      gross: 194215
+      attendance: 2964
+      capacity_pct: 62.16
+      performances: 8
+    - week: "2008-02-17"
+      gross: 224777
+      attendance: 3194
+      capacity_pct: 66.99
+      performances: 8
+    - week: "2008-02-24"
+      gross: 201788
+      attendance: 3278
+      capacity_pct: 68.75
+      performances: 8
+    - week: "2008-03-02"
+      gross: 162635
+      attendance: 2651
+      capacity_pct: 55.6
+      performances: 8
+    - week: "2008-03-09"
+      gross: 175833
+      attendance: 2682
+      capacity_pct: 56.25
+      performances: 8
+    - week: "2008-03-16"
+      gross: 191826
+      attendance: 3053
+      capacity_pct: 64.03
+      performances: 8
+    - week: "2008-03-23"
+      gross: 249676
+      attendance: 3883
+      capacity_pct: 81.44
+      performances: 8
+    - week: "2008-03-30"
+      gross: 263325
+      attendance: 3891
+      capacity_pct: 81.61
+      performances: 8
+    - week: "2008-04-06"
+      gross: 165593
+      attendance: 2580
+      capacity_pct: 54.11
+      performances: 8
+    - week: "2008-04-13"
+      gross: 168990
+      attendance: 2596
+      capacity_pct: 54.45
+      performances: 8
+    - week: "2008-04-20"
+      gross: 161901
+      attendance: 2613
+      capacity_pct: 54.8
+      performances: 8
+    - week: "2008-04-27"
+      gross: 226491
+      attendance: 3468
+      capacity_pct: 72.73
+      performances: 8
+    - week: "2008-05-04"
+      gross: 211007
+      attendance: 3138
+      capacity_pct: 65.81
+      performances: 8
+    - week: "2008-05-11"
+      gross: 218615
+      attendance: 3289
+      capacity_pct: 68.98
+      performances: 8
+    - week: "2008-05-18"
+      gross: 228658
+      attendance: 3294
+      capacity_pct: 69.09
+      performances: 8
+    - week: "2008-05-25"
+      gross: 218887
+      attendance: 3588
+      capacity_pct: 75.25
+      performances: 8
+    - week: "2008-06-01"
+      gross: 162193
+      attendance: 2750
+      capacity_pct: 57.68
+      performances: 8
+    - week: "2008-06-08"
+      gross: 187244
+      attendance: 2919
+      capacity_pct: 61.22
+      performances: 8
+    - week: "2008-06-15"
+      gross: 209970
+      attendance: 3449
+      capacity_pct: 72.34
+      performances: 8
+    - week: "2008-06-22"
+      gross: 245632
+      attendance: 4056
+      capacity_pct: 85.07
+      performances: 8
+    - week: "2008-06-29"
+      gross: 269188
+      attendance: 4217
+      capacity_pct: 88.44
+      performances: 8
+    - week: "2008-07-06"
+      gross: 238949
+      attendance: 4081
+      capacity_pct: 85.59
+      performances: 8
+    - week: "2008-07-13"
+      gross: 216449
+      attendance: 3230
+      capacity_pct: 67.74
+      performances: 8
+    - week: "2008-07-20"
+      gross: 242649
+      attendance: 3554
+      capacity_pct: 74.54
+      performances: 8
+    - week: "2008-07-27"
+      gross: 241048
+      attendance: 3519
+      capacity_pct: 73.8
+      performances: 8
+    - week: "2008-08-03"
+      gross: 316205
+      attendance: 4146
+      capacity_pct: 86.95
+      performances: 8
+    - week: "2008-08-10"
+      gross: 347813
+      attendance: 4443
+      capacity_pct: 93.18
+      performances: 8
+    - week: "2008-08-17"
+      gross: 362983
+      attendance: 4367
+      capacity_pct: 91.59
+      performances: 8
+    - week: "2008-08-24"
+      gross: 339549
+      attendance: 3981
+      capacity_pct: 83.49
+      performances: 8
+    - week: "2008-08-31"
+      gross: 355487
+      attendance: 4226
+      capacity_pct: 88.63
+      performances: 8
+    - week: "2008-09-07"
+      gross: 261194
+      attendance: 3365
+      capacity_pct: 70.57
+      performances: 8
+    - week: "2008-09-14"
+      gross: 166695
+      attendance: 3005
+      capacity_pct: 63.02
+      performances: 8
+    - week: "2008-09-21"
+      gross: 162616
+      attendance: 2907
+      capacity_pct: 60.97
+      performances: 8
+    - week: "2008-09-28"
+      gross: 223962
+      attendance: 3890
+      capacity_pct: 81.59
+      performances: 8
+wikipedia:
+  title: "Xanadu (musical)"
+  url: "https://en.wikipedia.org/wiki/Xanadu_%28musical%29"
+  pageid: 11380393
+  match_score: 13
+  summary: "Xanadu is a musical comedy with a book by Douglas Carter Beane and music and lyrics by Jeff Lynne and John Farrar, based on the 1980 film of the same name, which was, in turn, inspired by the 1947 Rita Hayworth film Down to Earth. The title refers to Xanadu, the site of the Mongolian emperor Kublai Khan's summer palace.\nThe musical opened on Broadway in 2007 and ran for over 500 performances. Unlike the 1980 film, it was generally well-received by critics upon opening. It earned an Outer Critics Circle Award for Best Musical and a Drama Desk Award for Best Book. It was also nominated for Tony Awards for Best Musical and Best Book. The US Tour officially began on December 15, 2009, at the Segerstrom Performing Arts Center."
+  plot: "It is 1980 and chalk artist Sonny Malone is dissatisfied with his sidewalk mural of the Greek Muses (daughters of Zeus) and determines to kill himself. On Mount Olympus, Clio (pronounced \"Kleye-o\"), the youngest, perkiest Muse, convinces her six sisters (two of whom are men in drag), to travel to Venice Beach (rising out of the sidewalk mural) to inspire Sonny (\"I'm Alive\"). Zeus's rules require that Muses must always be disguised from mortals. Clio has the idea to wear roller skates, leg warmers, and sport an Australian accent, and the other muses agree. Clio changes her name to something contemporary: \"Kira\". Quickly inspired (\"Magic\"), Sonny decides that he can combine all the arts and \"something athletic\" all into one spectacular entertainment: a roller disco.\nTwo of Clio's sisters, Melpomene (the oldest sister) and Calliope, are jealous that Clio (although the youngest) is the leader of the Muses and that Zeus had promised \"Xanadu\" to Clio, although no one knows exactly what that entails (\"Evil Woman\"). So they plot to discredit Clio and cause her banishment by tricking her into breaking one of Zeus's rules: a Muse must not fall in love with a mortal, so they will curse \"Kira\" and Sonny to fall in love.\nMeanwhile, Sonny finds a good location for the roller disco, a long-abandoned theater in the Fairfax district of Los Angeles called \"Xanadu\". \"Kira\" inspires him to locate the owner in the phone book (\"Suddenly\"), and they set up a meeting with real estate mogul Danny Maguire, who used to be a big band clarinetist before he started in the real estate game.\nSonny visits hard-hearted Danny in his posh office in downtown Los Angeles and tries to convince him to donate the theater for the roller disco, because it would bring the arts to the Fairfax district and drive up real estate values. But Danny scoffs, even though he had plans to open the theater himself, once upon a time. As Sonny leaves, \"Kira\" arrives, jogging Danny's memories of an old love and dance partner of his, who looked suspiciously like \"Kira\", named Kitty (\"Whenever You're Away from Me\"). Kira tells Danny that although he had let his greed stop him from pursuing his dream to open the theater 35 years ago, he has a chance to redeem himself now by opening the roller disco with Sonny. Danny finds Sonny and tells him that if he can get the disco up and running in one day, he'll give him 25% of the take from the Disco (\"Dancin'\"). Excited, Sonny readily agrees.\nSonny finds \"Kira\" and tells her the good news. She is not impressed with the deal that he has cut. It is then that the evil sisters work their curse, and the winged Eros, along with \"Mama Cupid\", shoots \"Kira\" and Sonny with the arrows of love (\"Strange Magic\"). \"Kira\" is soon overwhelmed with guilt over her loving feelings and of having created her own art (a hand-drawn picture) alongside Sonny – both violations of Zeus's restrictions on the Muses.\nWith the help of some of the muses, \"Kira\" and Sonny fix up the old theater (\"All Over the World\"), and Danny agrees to go ahead with the opening. Clio realizes that she is falling in love with Sonny and tells him that she must leave (\"Don't Walk Away\"). But the evil sisters are not finished. Now they offer Danny piles of money if he will tear down the theater and build condos. Danny can't resist and tells Sonny that the deal is off.\n\"Kira\" comes back to tell Sonny that she loves him, but the evil sisters tell her that she has broken Zeus's rules, and that she must tell Sonny the truth. So \"Kira\" reveals all to Sonny, including that her name is Clio, but he does not believe her and is upset. He suggests that she is a crackpot. He also doubts that she really loves him, and she is angry and hurt (\"Fool\"). The evil sisters have triumphed (\"The Fall\"), and Kira sets off for Mount Olympus to receive her punishment from Zeus (\"Suspended in Time\").\nMeanwhile, Sonny and Danny discuss \"Kira\" and after seeing her in the sky, it all makes sense. Danny tells Sonny not to …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Xanadu
 
 *Original musical · opened 10 July 2007 at the Hayes Theatre, New York*
+
+## Summary
+
+Xanadu is a musical comedy with a book by Douglas Carter Beane and music and lyrics by Jeff Lynne and John Farrar, based on the 1980 film of the same name, which was, in turn, inspired by the 1947 Rita Hayworth film Down to Earth. The title refers to Xanadu, the site of the Mongolian emperor Kublai Khan's summer palace.
+The musical opened on Broadway in 2007 and ran for over 500 performances. Unlike the 1980 film, it was generally well-received by critics upon opening. It earned an Outer Critics Circle Award for Best Musical and a Drama Desk Award for Best Book. It was also nominated for Tony Awards for Best Musical and Best Book. The US Tour officially began on December 15, 2009, at the Segerstrom Performing Arts Center.
 
 ## Run
 
@@ -34,8 +660,14 @@ sources:
 | Previewed from | — |
 | Closed | 2008-09-28 |
 | Performances | 528 |
-| Theatre | Hayes Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hayes Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,13 +681,18 @@ sources:
 | Danny Maguire | Tony Roberts |
 | Featured Skater | Marty Thomas |
 | Hermes | Andre Ward |
-| Melpomene | Annie Golden, Mary Testa |
+| Melpomene | Annie Golden |
+| Melpomene | Mary Testa |
 | Performer | Patti Murin |
 | Sonny | Cheyenne Jackson |
 | Thetis | Anika Larsen |
 | Zeus | Peter Samuel |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -133,16 +770,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Juniper Street Productions |
 | theatre owner / operator | Donald Tick |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 71 |
+| First report | 2007-05-27 |
+| Last report | 2008-09-28 |
+| Total gross | $17,126,310 |
+| Paid attendance | 240,985 |
+| Reported performances | 512 |
+| Average ticket | $71.07 |
+| Average capacity | 72.2% |
+| Best week | 2007-11-25 · $460,130 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+It is 1980 and chalk artist Sonny Malone is dissatisfied with his sidewalk mural of the Greek Muses (daughters of Zeus) and determines to kill himself. On Mount Olympus, Clio (pronounced "Kleye-o"), the youngest, perkiest Muse, convinces her six sisters (two of whom are men in drag), to travel to Venice Beach (rising out of the sidewalk mural) to inspire Sonny ("I'm Alive"). Zeus's rules require that Muses must always be disguised from mortals. Clio has the idea to wear roller skates, leg warmers, and sport an Australian accent, and the other muses agree. Clio changes her name to something contemporary: "Kira". Quickly inspired ("Magic"), Sonny decides that he can combine all the arts and "something athletic" all into one spectacular entertainment: a roller disco.
+Two of Clio's sisters, Melpomene (the oldest sister) and Calliope, are jealous that Clio (although the youngest) is the leader of the Muses and that Zeus had promised "Xanadu" to Clio, although no one knows exactly what that entails ("Evil Woman"). So they plot to discredit Clio and cause her banishment by tricking her into breaking one of Zeus's rules: a Muse must not fall in love with a mortal, so they will curse "Kira" and Sonny to fall in love.
+Meanwhile, Sonny finds a good location for the roller disco, a long-abandoned theater in the Fairfax district of Los Angeles called "Xanadu". "Kira" inspires him to locate the owner in the phone book ("Suddenly"), and they set up a meeting with real estate mogul Danny Maguire, who used to be a big band clarinetist before he started in the real estate game.
+Sonny visits hard-hearted Danny in his posh office in downtown Los Angeles and tries to convince him to donate the theater for the roller disco, because it would bring the arts to the Fairfax district and drive up real estate values. But Danny scoffs, even though he had plans to open the theater himself, once upon a time. As Sonny leaves, "Kira" arrives, jogging Danny's memories of an old love and dance partner of his, who looked suspiciously like "Kira", named Kitty ("Whenever You're Away from Me"). Kira tells Danny that although he had let his greed stop him from pursuing his dream to open the theater 35 years ago, he has a chance to redeem himself now by opening the roller disco with Sonny. Danny finds Sonny and tells him that if he can get the disco up and running in one day, he'll give him 25% of the take from the Disco ("Dancin'"). Excited, Sonny readily agrees.
+Sonny finds "Kira" and tells her the good news. She is not impressed with the deal that he has cut. It is then that the evil sisters work their curse, and the winged Eros, along with "Mama Cupid", shoots "Kira" and Sonny with the arrows of love ("Strange Magic"). "Kira" is soon overwhelmed with guilt over her loving feelings and of having created her own art (a hand-drawn picture) alongside Sonny – both violations of Zeus's restrictions on the Muses.
+With the help of some of the muses, "Kira" and Sonny fix up the old theater ("All Over the World"), and Danny agrees to go ahead with the opening. Clio realizes that she is falling in love with Sonny and tells him that she must leave ("Don't Walk Away"). But the evil sisters are not finished. Now they offer Danny piles of money if he will tear down the theater and build condos. Danny can't resist and tells Sonny that the deal is off.
+"Kira" comes back to tell Sonny that she loves him, but the evil sisters tell her that she has broken Zeus's rules, and that she must tell Sonny the truth. So "Kira" reveals all to Sonny, including that her name is Clio, but he does not believe her and is upset. He suggests that she is a crackpot. He also doubts that she really loves him, and she is angry and hurt ("Fool"). The evil sisters have triumphed ("The Fall"), and Kira sets off for Mount Olympus to receive her punishment from Zeus ("Suspended in Time").
+Meanwhile, Sonny and Danny discuss "Kira" and after seeing her in the sky, it all makes sense. Danny tells Sonny not to …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Xanadu (musical)](https://en.wikipedia.org/wiki/Xanadu_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

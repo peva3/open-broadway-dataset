@@ -1,25 +1,295 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316391"
 title: "Pride and Prejudice"
 slug: "pride-and-prejudice-1935"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1935-11-05"
-closing_date: null
-preview_date: null
-performances: 219
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1935-11-05"
+  closing: null
+counts:
+  previews: null
+  performances: 219
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1935-11-05"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Elizabeth Bennet"
+      performer: "Adrianne Allen"
+      person_id: "1192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Catherine de Bourgh"
+      performer: "Alma Kruger"
+      person_id: "3942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte Lucas"
+      performer: "Brenda Forbes"
+      person_id: "12713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie"
+      performer: "Chouteau Dyer"
+      person_id: "17662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Darcy"
+      performer: "Colin Keith Johnston"
+      person_id: "19324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Maid"
+      performer: "Dare Wright"
+      person_id: "21259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Lake"
+      performer: "Dorothy Scott"
+      person_id: "25385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amelia"
+      performer: "Edwina Wise"
+      person_id: "28624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Second Young Man"
+      performer: "Ferdi Hoffman"
+      person_id: "33661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Lucas"
+      performer: "Frances Brandt"
+      person_id: "34551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amanda"
+      performer: "Gail Bolger"
+      person_id: "37508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Collins"
+      performer: "Harold Scott"
+      person_id: "43423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hill"
+      performer: "Harold Thomas"
+      person_id: "43452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane Bennet"
+      performer: "Helen Chandler"
+      person_id: "45066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Man"
+      performer: "Hugh Nevill"
+      person_id: "47716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Denny"
+      performer: "James Jolley"
+      person_id: "51718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agatha"
+      performer: "Jeannette Chinley"
+      person_id: "54067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lydia Bennet"
+      performer: "Joan Tompkins"
+      person_id: "56042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Wickham"
+      performer: "John Davenport Seymour"
+      person_id: "57231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Bingley"
+      performer: "John Halloran"
+      person_id: "57640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belinda"
+      performer: "Kathleen Moran"
+      person_id: "62531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Bennet"
+      performer: "Lucile Watson"
+      person_id: "69836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Bingley"
+      performer: "Nancy Hamilton"
+      person_id: "83492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Bennet"
+      performer: "Percy Waram"
+      person_id: "88897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Guy Fitzwilliam"
+      performer: "Stephen Appleby"
+      person_id: "101191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Gardiner"
+      performer: "Viola Roache"
+      person_id: "107596"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger"
+      name: "Alexander Haas"
+      person_id: "2634"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Robert B Sinclair"
+      person_id: "93721"
+    - department: "design"
+      role: "costume designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+  crew:
+    - role: "stage manager"
+      name: "Eddie Sobol"
+      person_id: "26822"
+    - role: "assistant stage manager"
+      name: "Jock Munro"
+      person_id: "56179"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Pride and Prejudice
@@ -34,8 +304,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 219 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -68,7 +344,11 @@ sources:
 | Mrs. Gardiner | Viola Roache |
 | Mrs. Lake | Dorothy Scott |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -104,18 +384,43 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Jock Munro |
 | stage manager | Eddie Sobol |
 
-## Data gaps
+## Orchestra
 
-- No preview date recorded.
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

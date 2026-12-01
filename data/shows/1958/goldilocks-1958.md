@@ -1,30 +1,471 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4853"
 title: "Goldilocks"
 slug: "goldilocks-1958"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1958-10-11"
-closing_date: "1959-02-28"
-preview_date: null
-performances: 161
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Lunt-Fontanne Theatre"
-  city: "New York"
-  id: "5047"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1958-10-11"
+  closing: "1959-02-28"
+counts:
+  previews: null
+  performances: 161
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lunt-Fontanne Theatre"
+      city: "New York"
+      start: "1958-10-11"
+      end: "1959-02-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Deputy"
+      performer: "Beau Tilden"
+      person_id: "8943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ben Parrish"
+      person_id: "9268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Bunty Kelley"
+      person_id: "13484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Carolyn Morris"
+      person_id: "15049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "David Nillo"
+      person_id: "22103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Del Anderson"
+      person_id: "22811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Diana Turner"
+      person_id: "23326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max Grady"
+      performer: "Don Ameche"
+      person_id: "23899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Donald Barton"
+      person_id: "24173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie Harris"
+      performer: "Elaine Stritch"
+      person_id: "28929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Evelyn Taylor"
+      person_id: "33016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Gene Varrone"
+      person_id: "38047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "George Jack"
+      person_id: "38934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Illona Murai"
+      person_id: "48144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Imelda De Martin"
+      person_id: "48175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lois Lee"
+      performer: "Jan Norris"
+      person_id: "52424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jane Carlyle"
+      person_id: "52503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jeanne Grant"
+      person_id: "53979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Carter"
+      person_id: "57094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Josanne Lavalle"
+      person_id: "59295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Judith Chazin"
+      person_id: "60679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Kelly Brown"
+      person_id: "63074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Loren Hightower"
+      person_id: "68541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Lynne Broadbent"
+      person_id: "70488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie"
+      performer: "Margaret Hamilton"
+      person_id: "72447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Margaret Lithander"
+      person_id: "72532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max Grady"
+      performer: "Martin Brooks"
+      person_id: "75223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J.C."
+      performer: "Martin Wolfson"
+      person_id: "75392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Michael Fesco"
+      person_id: "78659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pete"
+      performer: "Nathaniel Frey"
+      person_id: "83963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lois Lee"
+      performer: "Pat Stanley"
+      person_id: "86870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Patricia Birch"
+      person_id: "86926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Patti Nestor"
+      person_id: "87359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Paul Olson"
+      person_id: "87885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Peter Saul"
+      person_id: "89415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andy"
+      performer: "Richard Armbruster"
+      person_id: "92478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Rita Noble"
+      person_id: "93516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ron Stratton"
+      person_id: "95695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ronnie Landry"
+      person_id: "95866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Rufus Smith"
+      person_id: "96853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Randolph Brown"
+      performer: "Russell Nype"
+      person_id: "96984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Sadie McCollum"
+      person_id: "97781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Sam Greene"
+      person_id: "98093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chauffeur"
+      performer: "Samye Van"
+      person_id: "98434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Suzanne Stahl"
+      person_id: "102390"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "assistant conductor"
+      name: "John Passaretti"
+      person_id: "58307"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Laurence Rosenthal"
+      person_id: "65140"
+    - department: "music"
+      role: "musical director"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "composer"
+      name: "Leroy Anderson"
+      person_id: "66586"
+    - department: "music"
+      role: "orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "lyricist"
+      name: "Walter Kerr"
+      person_id: "109151"
+    - department: "direction"
+      role: "choreographer"
+      name: "Agnes de+Mille"
+      person_id: "1397"
+    - department: "direction"
+      role: "director"
+      name: "Walter Kerr"
+      person_id: "109151"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+  producers:
+    - role: "producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+  crew:
+    - role: "assistant stage manager"
+      name: "Beau Tilden"
+      person_id: "8943"
+    - role: "stage manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "production stage manager"
+      name: "James Gelb"
+      person_id: "51555"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Goldilocks (musical)"
+  url: "https://en.wikipedia.org/wiki/Goldilocks_%28musical%29"
+  pageid: 2676252
+  match_score: 8
+  summary: "Goldilocks is a musical with a book by Jean and Walter Kerr, music by Leroy Anderson, and lyrics by the Kerrs and Joan Ford."
+  plot: null
+  awards_text: "Source: Playbill\n\nTony Award for Best Featured Actor in a Musical (Nype, winner, in a tie)\nTony Award for Best Featured Actress in a Musical (Stanley, winner)\nTony Award for Best Costume Design (nominee)\nTony Award for Best Choreography (nominee)\nTony Award for Best Conductor and musical director (nominee)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Goldilocks
 
 *Original musical · opened 11 October 1958 at the Lunt-Fontanne Theatre, New York*
+
+## Summary
+
+Goldilocks is a musical with a book by Jean and Walter Kerr, music by Leroy Anderson, and lyrics by the Kerrs and Joan Ford.
 
 ## Run
 
@@ -34,8 +475,14 @@ sources:
 | Previewed from | — |
 | Closed | 1959-02-28 |
 | Performances | 161 |
-| Theatre | Lunt-Fontanne Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Lunt-Fontanne Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,17 +491,54 @@ sources:
 | Andy | Richard Armbruster |
 | Bessie | Margaret Hamilton |
 | Chauffeur | Samye Van |
-| Dancer | Bunty Kelley, Carolyn Morris, David Nillo, Diana Turner, Donald Barton, George Jack, Illona Murai, Imelda De Martin, Judith Chazin, Kelly Brown, Loren Hightower, Lynne Broadbent, Margaret Lithander, Michael Fesco, Patricia Birch, Patti Nestor, Paul Olson, Peter Saul, Ron Stratton, Ronnie Landry |
+| Dancer | Bunty Kelley |
+| Dancer | Carolyn Morris |
+| Dancer | David Nillo |
+| Dancer | Diana Turner |
+| Dancer | Donald Barton |
+| Dancer | George Jack |
+| Dancer | Illona Murai |
+| Dancer | Imelda De Martin |
+| Dancer | Judith Chazin |
+| Dancer | Kelly Brown |
+| Dancer | Loren Hightower |
+| Dancer | Lynne Broadbent |
+| Dancer | Margaret Lithander |
+| Dancer | Michael Fesco |
+| Dancer | Patricia Birch |
+| Dancer | Patti Nestor |
+| Dancer | Paul Olson |
+| Dancer | Peter Saul |
+| Dancer | Ron Stratton |
+| Dancer | Ronnie Landry |
 | Deputy | Beau Tilden |
 | George Randolph Brown | Russell Nype |
 | J.C. | Martin Wolfson |
-| Lois Lee | Jan Norris, Pat Stanley |
+| Lois Lee | Jan Norris |
+| Lois Lee | Pat Stanley |
 | Maggie Harris | Elaine Stritch |
-| Max Grady | Don Ameche, Martin Brooks |
+| Max Grady | Don Ameche |
+| Max Grady | Martin Brooks |
 | Pete | Nathaniel Frey |
-| Singer | Ben Parrish, Del Anderson, Evelyn Taylor, Gene Varrone, Jane Carlyle, Jeanne Grant, John Carter, Josanne Lavalle, Rita Noble, Rufus Smith, Sadie McCollum, Sam Greene, Suzanne Stahl |
+| Singer | Suzanne Stahl |
+| Singer | Del Anderson |
+| Singer | Evelyn Taylor |
+| Singer | Gene Varrone |
+| Singer | Jane Carlyle |
+| Singer | Jeanne Grant |
+| Singer | John Carter |
+| Singer | Josanne Lavalle |
+| Singer | Ben Parrish |
+| Singer | Rita Noble |
+| Singer | Rufus Smith |
+| Singer | Sadie McCollum |
+| Singer | Sam Greene |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -102,6 +586,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | James Gelb |
 | stage manager | Frederic de Wilde |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -113,17 +601,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production associate | Joseph I Levine |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Goldilocks (musical)](https://en.wikipedia.org/wiki/Goldilocks_%28musical%29) (CC BY-SA).

@@ -1,30 +1,199 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2893"
 title: "Pump Boys and Dinettes"
 slug: "pump-boys-and-dinettes-1982"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1982-02-04"
-closing_date: "1983-06-18"
-preview_date: null
-performances: 573
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Princess Theatre"
-  city: "New York"
-  id: "7429"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1982-02-04"
+  closing: "1983-06-18"
+counts:
+  previews: null
+  performances: 573
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Princess Theatre"
+      city: "New York"
+      start: "1982-02-04"
+      end: "1983-06-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Rhetta Cupp"
+      performer: "Cass Morgan"
+      person_id: "15264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prudie Cupp"
+      performer: "Debra Monk"
+      person_id: "22741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim"
+      performer: "Jim Wann"
+      person_id: "55586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jackson"
+      performer: "John Foley"
+      person_id: "57467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "John Schimmel"
+      person_id: "58516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jackson"
+      performer: "John T Foley"
+      person_id: "58640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "L. M."
+      performer: "Malcolm Ruhl"
+      person_id: "71786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "L.M."
+      performer: "Mark Hardwick"
+      person_id: "74651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rhetta Cupp"
+      performer: "Rhonda Coullet"
+      person_id: "92393"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer/lyricist"
+      name: "Jim Wann"
+      person_id: "55586"
+    - department: "music"
+      role: "composer/lyricist (additional)"
+      name: "John Schimmel"
+      person_id: "58516"
+    - department: "design"
+      role: "sound designer"
+      name: "Bill Dreisbach"
+      person_id: "11107"
+    - department: "design"
+      role: "scenic designer"
+      name: "Christopher Nowak"
+      person_id: "18128"
+    - department: "design"
+      role: "lighting designer"
+      name: "Fred Buchholz"
+      person_id: "36328"
+    - department: "design"
+      role: "costume designer"
+      name: "Patricia McGourty"
+      person_id: "87050"
+  producers:
+    - role: "producer"
+      name: "Max Weitzenhoffer"
+      person_id: "77435"
+  crew:
+    - role: "assistant stage manager"
+      name: "Lucia Schliessmann"
+      person_id: "69769"
+    - role: "stage manager"
+      name: "Mo Donley"
+      person_id: "81446"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Pump Boys and Dinettes"
+  url: "https://en.wikipedia.org/wiki/Pump_Boys_and_Dinettes"
+  pageid: 2072525
+  match_score: 7
+  summary: "Pump Boys and Dinettes is a musical written by a performance group also called Pump Boys and Dinettes, which consists of John Foley, Mark Hardwick, Debra Monk, Cass Morgan, John Schimmel and Jim Wann. The members directed and starred in the Broadway production."
+  plot: "The story takes place on an unspecified \"Highway 57\" on the outskirts of Frog Level, a rural community somewhere in the southeastern United States (\"in Grand Ole Opry country\" according to the official summary), at two adjacent locations: the Pump Boys service station and general store co-owned by Jim and L.M., and the Double Cupp, a diner operated by sisters Prudie and Rhetta Cupp (\"Highway 57\"). Jim's Uncle Bob calls the gas station to inquire about when his Winnebago will be fixed, and Jim stalls him by saying it takes time and extra care to do the job right (\"Takin' It Slow\"). Jim talks about the ladies that swing through the area, noting that his employee Jackson chases them, Eddie (a friend of the pump boys who hangs out at the station while his Edsel is being fixed) once lured a wealthy actress, but L.M., the station bookkeeper, draws the most attention, which L.M. doesn't even want (\"Serve Yourself\").\nAt the Double Cupp, Rhetta advertises the diner's menu (\"Menu Song\"). Prudie talks about how the male-to-female ratio in the area plays in her favor, and that although Eddie comes close to her ideal, his being from the nearby \"inbred\" town of Smyrna is a deal-breaker, and her real soulmate is in the audience (\"Best Man\"). Jim talks about how he forgot he had promised to take Rhetta to a minor league baseball game when he chose to go fishing instead (\"Fisherman's Prayer\"/\"Catfish\"). Jim recalls his late grandmother (\"Mamaw\"). Jim takes one of the catfish from his fishing trip to Rhetta to cook, but Rhetta is still jilted and tells him off (\"Be Good or Be Gone\"), to which Jim tries to make good by offering her a silk artificial rose and to clean up his truck if she accepts another date at a nearby bar (\"Drinkin' Shoes\").\n\nAfter intermission, the Pump Boys advertise their gas station's services and goods (\"Pump Boys\"). Jackson talks about what he does on the weekends, when he goes into town, where he has a crush on a cashier at Woolworth's (\"Mona\"). Jim and Jackson recall an exceptionally dry and troublesome summer the previous year, when anything that could go wrong did, which segues into a story about how L.M. met Dolly Parton backstage after a concert and had a brief fling before he cut off the affair due to extenuating circumstances (\"The Night Dolly Parton Was Almost Mine\").\nAt the Double Cupp, Rhetta and Prudie sing about wanting tips from their customers (\"Tips\") before reflecting on their childhood under an absent single mother, lamenting the emotional distance between each other (\"Sisters\"), then decide to shut down the diner for a time and take a trip (\"I Need a Vacation\"). The pump boys and Cupp sisters all head on a road trip to Florida in Bob's miraculously fixed Winnebago (\"No Holds Barred\"), where L.M. now relishes in the attention of the ogling \"brown\" onlookers (\"Farmer Tan\"). Bob calls the group, and Jim assures him that they will be returning soon (\"Highway 57 (Reprise)\"). Upon returning, they close the diner and gas station (\"Closing Time\")."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Pump Boys and Dinettes
 
 *Original musical · opened 04 February 1982 at the Princess Theatre, New York*
+
+## Summary
+
+Pump Boys and Dinettes is a musical written by a performance group also called Pump Boys and Dinettes, which consists of John Foley, Mark Hardwick, Debra Monk, Cass Morgan, John Schimmel and Jim Wann. The members directed and starred in the Broadway production.
 
 ## Run
 
@@ -34,22 +203,34 @@ sources:
 | Previewed from | — |
 | Closed | 1983-06-18 |
 | Performances | 573 |
-| Theatre | Princess Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Princess Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Eddie | John Schimmel |
-| Jackson | John Foley, John T Foley |
+| Jackson | John Foley |
+| Jackson | John T Foley |
 | Jim | Jim Wann |
 | L. M. | Malcolm Ruhl |
 | L.M. | Mark Hardwick |
 | Prudie Cupp | Debra Monk |
-| Rhetta Cupp | Cass Morgan, Rhonda Coullet |
+| Rhetta Cupp | Cass Morgan |
+| Rhetta Cupp | Rhonda Coullet |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -57,6 +238,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | composer/lyricist | Jim Wann |
 | composer/lyricist (additional) | John Schimmel |
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -83,6 +268,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Lucia Schliessmann |
 | stage manager | Mo Donley |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -92,17 +281,38 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Susan Cook |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The story takes place on an unspecified "Highway 57" on the outskirts of Frog Level, a rural community somewhere in the southeastern United States ("in Grand Ole Opry country" according to the official summary), at two adjacent locations: the Pump Boys service station and general store co-owned by Jim and L.M., and the Double Cupp, a diner operated by sisters Prudie and Rhetta Cupp ("Highway 57"). Jim's Uncle Bob calls the gas station to inquire about when his Winnebago will be fixed, and Jim stalls him by saying it takes time and extra care to do the job right ("Takin' It Slow"). Jim talks about the ladies that swing through the area, noting that his employee Jackson chases them, Eddie (a friend of the pump boys who hangs out at the station while his Edsel is being fixed) once lured a wealthy actress, but L.M., the station bookkeeper, draws the most attention, which L.M. doesn't even want ("Serve Yourself").
+At the Double Cupp, Rhetta advertises the diner's menu ("Menu Song"). Prudie talks about how the male-to-female ratio in the area plays in her favor, and that although Eddie comes close to her ideal, his being from the nearby "inbred" town of Smyrna is a deal-breaker, and her real soulmate is in the audience ("Best Man"). Jim talks about how he forgot he had promised to take Rhetta to a minor league baseball game when he chose to go fishing instead ("Fisherman's Prayer"/"Catfish"). Jim recalls his late grandmother ("Mamaw"). Jim takes one of the catfish from his fishing trip to Rhetta to cook, but Rhetta is still jilted and tells him off ("Be Good or Be Gone"), to which Jim tries to make good by offering her a silk artificial rose and to clean up his truck if she accepts another date at a nearby bar ("Drinkin' Shoes").
+
+After intermission, the Pump Boys advertise their gas station's services and goods ("Pump Boys"). Jackson talks about what he does on the weekends, when he goes into town, where he has a crush on a cashier at Woolworth's ("Mona"). Jim and Jackson recall an exceptionally dry and troublesome summer the previous year, when anything that could go wrong did, which segues into a story about how L.M. met Dolly Parton backstage after a concert and had a brief fling before he cut off the affair due to extenuating circumstances ("The Night Dolly Parton Was Almost Mine").
+At the Double Cupp, Rhetta and Prudie sing about wanting tips from their customers ("Tips") before reflecting on their childhood under an absent single mother, lamenting the emotional distance between each other ("Sisters"), then decide to shut down the diner for a time and take a trip ("I Need a Vacation"). The pump boys and Cupp sisters all head on a road trip to Florida in Bob's miraculously fixed Winnebago ("No Holds Barred"), where L.M. now relishes in the attention of the ogling "brown" onlookers ("Farmer Tan"). Bob calls the group, and Jim assures him that they will be returning soon ("Highway 57 (Reprise)"). Upon returning, they close the diner and gas station ("Closing Time").
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Pump Boys and Dinettes](https://en.wikipedia.org/wiki/Pump_Boys_and_Dinettes) (CC BY-SA).

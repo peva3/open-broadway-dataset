@@ -1,30 +1,480 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2246"
 title: "There You Are"
 slug: "there-you-are-1932"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1932-05-16"
-closing_date: null
-preview_date: null
-performances: 8
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "George M. Cohan's Theatre"
-  city: "New York"
-  id: "5266"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1932-05-16"
+  closing: null
+counts:
+  previews: null
+  performances: 8
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "George M. Cohan's Theatre"
+      city: "New York"
+      start: "1932-05-16"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Pasquale Costeo"
+      performer: "Adrian Rosely"
+      person_id: "1172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter at \"The Blue Dove\""
+      performer: "Andrew Keller"
+      person_id: "4734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friar"
+      performer: "Antonio Gonzalez"
+      person_id: "6368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant"
+      performer: "Armundi Muzzi"
+      person_id: "6672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter at \"The Blue Dove\""
+      performer: "Arthur Marlowe"
+      person_id: "7171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aviator"
+      performer: "Arthur Van Haelst"
+      person_id: "7357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julia Danville"
+      performer: "Berta Donn"
+      person_id: "9946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Louis Fidelio"
+      performer: "Bruce Norman"
+      person_id: "13225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aviator"
+      performer: "Cornelius Pilcher"
+      person_id: "19824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aviator"
+      performer: "David Johns"
+      person_id: "21891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant"
+      performer: "David Tulin"
+      person_id: "22363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer at 'The Blue Dove\""
+      performer: "Dorothy Richmond"
+      person_id: "25359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "Dorothy Turry"
+      person_id: "25443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "Eddis Phillips"
+      person_id: "26840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peon"
+      performer: "Edwardo Salvo"
+      person_id: "28411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer at 'The Blue Dove\""
+      performer: "Eleanor Martin"
+      person_id: "29111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hostess at \"The Blue Dove\""
+      performer: "Georgina Dieter"
+      person_id: "39821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Mariposa"
+      performer: "Gertrude Stanton"
+      person_id: "40370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant"
+      performer: "Gwilym Williams"
+      person_id: "42462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer at 'The Blue Dove\""
+      performer: "Helen Newton"
+      person_id: "45488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senor Cambro"
+      performer: "Hyman Adler"
+      person_id: "47842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carolita Rodriguez"
+      performer: "Ilse Marvenga"
+      person_id: "48162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aviator"
+      performer: "Jack Malone"
+      person_id: "50458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diablo's Follower"
+      performer: "Jose Spiro"
+      person_id: "59326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Jose Gomez"
+      performer: "Joseph Lertora"
+      person_id: "59765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friar"
+      performer: "Juan Perez"
+      person_id: "60595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friar"
+      performer: "Julian Morales"
+      person_id: "61093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Leon Sabater"
+      person_id: "66269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Louis Napolis"
+      person_id: "69205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friar Francesco"
+      performer: "Louis Salvo"
+      person_id: "69249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer at 'The Blue Dove\""
+      performer: "Marjorie Rich"
+      person_id: "74483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer at 'The Blue Dove\""
+      performer: "Marjorie Sohmer"
+      person_id: "74497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peon"
+      performer: "Marvin Briggs"
+      person_id: "75460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer at 'The Blue Dove\""
+      performer: "Mary Downes"
+      person_id: "75710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chita"
+      performer: "Melba Marcelle"
+      person_id: "78059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hostess at \"The Blue Dove\""
+      performer: "Mona Medlin"
+      person_id: "81612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peggy Hastings"
+      performer: "Peggy O'Connor"
+      person_id: "88642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick Longwood"
+      performer: "Robert Capron"
+      person_id: "93849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hostess at \"The Blue Dove\""
+      performer: "Roberta Blake"
+      person_id: "95041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer at 'The Blue Dove\""
+      performer: "Rosalind Rensing"
+      person_id: "95987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lloyd Emerson"
+      performer: "Roy Cropper"
+      person_id: "96504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "Ruth Kramer"
+      person_id: "97259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "Theresa Hyle"
+      person_id: "104243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diablo's Follower"
+      performer: "\"i\" Tom Green"
+      person_id: "105416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer at 'The Blue Dove\""
+      performer: "Virginia May"
+      person_id: "107958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hidalgo Fernandez Bravo Herrara"
+      performer: "Walter Armin"
+      person_id: "108917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hostess at \"The Blue Dove\""
+      performer: "Wee Griffin"
+      person_id: "109639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant"
+      performer: "William Dunn"
+      person_id: "110529"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Fred Hoff"
+      person_id: "36452"
+    - department: "music"
+      role: "orchestrator"
+      name: "Roy Webb"
+      person_id: "96648"
+    - department: "music"
+      role: "composer"
+      name: "William Heagney"
+      person_id: "110833"
+    - department: "direction"
+      role: "director"
+      name: "Horace Sinclair"
+      person_id: "47303"
+    - department: "direction"
+      role: "choreographer"
+      name: "Vaughn Godfrey"
+      person_id: "106761"
+    - department: "design"
+      role: "costume designer"
+      name: "Bertha Beres"
+      person_id: "9965"
+    - department: "design"
+      role: "scenic designer"
+      name: "Carlo Studios"
+      person_id: "14490"
+  producers:
+    - role: "producer"
+      name: "Hyman Adler"
+      person_id: "47842"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "There You Are"
+  url: "https://en.wikipedia.org/wiki/There_You_Are"
+  pageid: 26403845
+  match_score: 4
+  summary: "There You Are may refer to:\n\n\"There You Are\" (Goo Goo Dolls song), 1990\n\"There You Are\" (Johnny Mathis song), 1961\n\"There You Are\" (Martina McBride song), 2000\n\"There You Are\" (Willie Nelson song), 1989\n\"There You Are\", a song by Iyaz from his 2010 album Replay\n”There You Are”, a song by Zayn from his 2018 album Icarus Falls"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # There You Are
 
 *Original musical · opened 16 May 1932 at the George M. Cohan's Theatre, New York*
+
+## Summary
+
+There You Are may refer to:
+
+"There You Are" (Goo Goo Dolls song), 1990
+"There You Are" (Johnny Mathis song), 1961
+"There You Are" (Martina McBride song), 2000
+"There You Are" (Willie Nelson song), 1989
+"There You Are", a song by Iyaz from his 2010 album Replay
+”There You Are”, a song by Zayn from his 2018 album Icarus Falls
 
 ## Run
 
@@ -34,38 +484,73 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 8 |
-| Theatre | George M. Cohan's Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | George M. Cohan's Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Aviator | Arthur Van Haelst, Cornelius Pilcher, David Johns, Jack Malone |
+| Aviator | Cornelius Pilcher |
+| Aviator | David Johns |
+| Aviator | Jack Malone |
+| Aviator | Arthur Van Haelst |
 | Captain Louis Fidelio | Bruce Norman |
 | Carolita Rodriguez | Ilse Marvenga |
 | Chita | Melba Marcelle |
-| Dancer at 'The Blue Dove" | Dorothy Richmond, Eleanor Martin, Helen Newton, Marjorie Rich, Marjorie Sohmer, Mary Downes, Rosalind Rensing, Virginia May |
-| Diablo's Follower | "i" Tom Green, Jose Spiro |
+| Dancer at 'The Blue Dove" | Virginia May |
+| Dancer at 'The Blue Dove" | Dorothy Richmond |
+| Dancer at 'The Blue Dove" | Eleanor Martin |
+| Dancer at 'The Blue Dove" | Helen Newton |
+| Dancer at 'The Blue Dove" | Marjorie Rich |
+| Dancer at 'The Blue Dove" | Marjorie Sohmer |
+| Dancer at 'The Blue Dove" | Mary Downes |
+| Dancer at 'The Blue Dove" | Rosalind Rensing |
+| Diablo's Follower | "i" Tom Green |
+| Diablo's Follower | Jose Spiro |
 | Dick Longwood | Robert Capron |
 | Don Jose Gomez | Joseph Lertora |
-| Friar | Antonio Gonzalez, Juan Perez, Julian Morales |
+| Friar | Juan Perez |
+| Friar | Julian Morales |
+| Friar | Antonio Gonzalez |
 | Friar Francesco | Louis Salvo |
 | Hidalgo Fernandez Bravo Herrara | Walter Armin |
-| Hostess at "The Blue Dove" | Georgina Dieter, Mona Medlin, Roberta Blake, Wee Griffin |
+| Hostess at "The Blue Dove" | Wee Griffin |
+| Hostess at "The Blue Dove" | Georgina Dieter |
+| Hostess at "The Blue Dove" | Mona Medlin |
+| Hostess at "The Blue Dove" | Roberta Blake |
 | Julia Danville | Berta Donn |
 | La Mariposa | Gertrude Stanton |
 | Lloyd Emerson | Roy Cropper |
-| Musician | Leon Sabater, Louis Napolis |
+| Musician | Leon Sabater |
+| Musician | Louis Napolis |
 | Pasquale Costeo | Adrian Rosely |
-| Peasant | Armundi Muzzi, David Tulin, Gwilym Williams, William Dunn |
+| Peasant | William Dunn |
+| Peasant | David Tulin |
+| Peasant | Gwilym Williams |
+| Peasant | Armundi Muzzi |
 | Peggy Hastings | Peggy O'Connor |
-| Peon | Edwardo Salvo, Marvin Briggs |
+| Peon | Edwardo Salvo |
+| Peon | Marvin Briggs |
 | Senor Cambro | Hyman Adler |
-| Villager | Dorothy Turry, Eddis Phillips, Ruth Kramer, Theresa Hyle |
-| Waiter at "The Blue Dove" | Andrew Keller, Arthur Marlowe |
+| Villager | Theresa Hyle |
+| Villager | Dorothy Turry |
+| Villager | Eddis Phillips |
+| Villager | Ruth Kramer |
+| Waiter at "The Blue Dove" | Andrew Keller |
+| Waiter at "The Blue Dove" | Arthur Marlowe |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -95,25 +580,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Hyman Adler |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Carl Bartfield |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [There You Are](https://en.wikipedia.org/wiki/There_You_Are) (CC BY-SA).

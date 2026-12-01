@@ -1,30 +1,345 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324436"
 title: "The Night of the Iguana"
 slug: "the-night-of-the-iguana-1996"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1996-03-21"
-closing_date: "1996-05-19"
-preview_date: null
-performances: 69
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Criterion Center Stage Right"
-  city: "New York"
-  id: "5271"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1996-03-21"
+  closing: "1996-05-19"
+counts:
+  previews: null
+  performances: 69
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Criterion Center Stage Right"
+      city: "New York"
+      start: "1996-03-21"
+      end: "1996-05-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Pedro"
+      performer: "A J Lopez"
+      person_id: "235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pancho"
+      performer: "Alfredo MacDonald"
+      person_id: "3093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frau Fahrenkopf"
+      performer: "Besty Freytag"
+      person_id: "10274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hank"
+      performer: "Charles Huston"
+      person_id: "16499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hannah Jelkes"
+      performer: "Cherry Jones"
+      person_id: "17485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herr Fahrenkopf"
+      performer: "Dan Frick"
+      person_id: "20648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake Latta"
+      performer: "Dennis Predovic"
+      person_id: "23070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pedro"
+      performer: "Diego Lopez"
+      person_id: "23565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Judith Fellowes"
+      performer: "Karen MacDonald"
+      person_id: "61812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nonno"
+      performer: "Lawrence McCauley"
+      person_id: "65350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wolfgang"
+      performer: "Lawrence Woshner"
+      person_id: "65414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maxine Faulk"
+      performer: "Marsha Mason"
+      person_id: "74952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Judith Fellowes"
+      performer: "Mary Beth Fisher"
+      person_id: "75595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte Goodall"
+      performer: "Michelle Courtney"
+      person_id: "79416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte Goodall"
+      performer: "Paula Cale"
+      person_id: "88118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nonno"
+      performer: "Richard Spore"
+      person_id: "93166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hank"
+      performer: "Scott Jaeck"
+      person_id: "99000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hilda"
+      performer: "Sinje Ollen"
+      person_id: "100335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake Latta"
+      performer: "Steve Boles"
+      person_id: "101486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Reverend T. Lawrence Shannon"
+      performer: "William Petersen"
+      person_id: "111308"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David Steffen"
+      person_id: "22312"
+    - department: "direction"
+      role: "roundabout director of development / public affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "technical director"
+      name: "Michael Curry"
+      person_id: "78568"
+    - department: "direction"
+      role: "director"
+      name: "Robert Falls"
+      person_id: "94085"
+    - department: "design"
+      role: "hair designer"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "lighting designer"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "scenic designer"
+      name: "Loy Arcenas"
+      person_id: "69701"
+    - department: "design"
+      role: "sound designer"
+      name: "Richard Woodbury"
+      person_id: "93270"
+    - department: "design"
+      role: "costume designer"
+      name: "Susan Hilferty"
+      person_id: "102108"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "Janet Beroza"
+      person_id: "52833"
+    - role: "stage manager"
+      name: "Matthew T Mundinger"
+      person_id: "76783"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1996-03-10"
+  last_week: "1996-05-19"
+  weeks: 11
+  total_gross: 1540907
+  total_attendance: 43376
+  total_performances: 69
+  average_ticket: 35.52
+  average_capacity_pct: 99.9
+  best_week: "1996-03-17"
+  best_week_gross: 157984
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1996-03-10"
+      gross: 121793
+      attendance: 3493
+      capacity_pct: 100.0
+      performances: 0
+    - week: "1996-03-17"
+      gross: 157984
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 0
+    - week: "1996-03-24"
+      gross: 134715
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 5
+    - week: "1996-03-31"
+      gross: 144247
+      attendance: 3980
+      capacity_pct: 99.7
+      performances: 8
+    - week: "1996-04-07"
+      gross: 151070
+      attendance: 3967
+      capacity_pct: 99.37
+      performances: 8
+    - week: "1996-04-14"
+      gross: 144682
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1996-04-21"
+      gross: 145402
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1996-04-28"
+      gross: 145883
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1996-05-05"
+      gross: 133895
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1996-05-12"
+      gross: 134156
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1996-05-19"
+      gross: 127080
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
+wikipedia:
+  title: "The Night of the Iguana"
+  url: "https://en.wikipedia.org/wiki/The_Night_of_the_Iguana"
+  pageid: 978784
+  match_score: 7
+  summary: "The Night of the Iguana is a stage play written by American author Tennessee Williams. It is based on his 1948 short story. In 1959, Williams staged it as a one-act play, and over the next two years he developed it into a full-length play, producing two different versions in 1959 and 1960, and then arriving at the three-act version that premiered on Broadway in 1961. Two film adaptations have been made: The Oscar-winning 1964 film directed by John Huston and starring Richard Burton, Ava Gardner, and Deborah Kerr, and a 2000 Croatian production."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Night of the Iguana
 
 *Revival play · opened 21 March 1996 at the Criterion Center Stage Right, New York*
+
+## Summary
+
+The Night of the Iguana is a stage play written by American author Tennessee Williams. It is based on his 1948 short story. In 1959, Williams staged it as a one-act play, and over the next two years he developed it into a full-length play, producing two different versions in 1959 and 1960, and then arriving at the three-act version that premiered on Broadway in 1961. Two film adaptations have been made: The Oscar-winning 1964 film directed by John Huston and starring Richard Burton, Ava Gardner, and Deborah Kerr, and a 2000 Croatian production.
 
 ## Run
 
@@ -34,29 +349,49 @@ sources:
 | Previewed from | — |
 | Closed | 1996-05-19 |
 | Performances | 69 |
-| Theatre | Criterion Center Stage Right |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Criterion Center Stage Right, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Charlotte Goodall | Michelle Courtney, Paula Cale |
+| Charlotte Goodall | Michelle Courtney |
+| Charlotte Goodall | Paula Cale |
 | Frau Fahrenkopf | Besty Freytag |
-| Hank | Charles Huston, Scott Jaeck |
+| Hank | Charles Huston |
+| Hank | Scott Jaeck |
 | Hannah Jelkes | Cherry Jones |
 | Herr Fahrenkopf | Dan Frick |
 | Hilda | Sinje Ollen |
-| Jake Latta | Dennis Predovic, Steve Boles |
+| Jake Latta | Steve Boles |
+| Jake Latta | Dennis Predovic |
 | Maxine Faulk | Marsha Mason |
-| Miss Judith Fellowes | Karen MacDonald, Mary Beth Fisher |
-| Nonno | Lawrence McCauley, Richard Spore |
+| Miss Judith Fellowes | Karen MacDonald |
+| Miss Judith Fellowes | Mary Beth Fisher |
+| Nonno | Lawrence McCauley |
+| Nonno | Richard Spore |
 | Pancho | Alfredo MacDonald |
-| Pedro | A J Lopez, Diego Lopez |
+| Pedro | A J Lopez |
+| Pedro | Diego Lopez |
 | The Reverend T. Lawrence Shannon | William Petersen |
 | Wolfgang | Lawrence Woshner |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -95,6 +430,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Janet Beroza |
 | stage manager | Matthew T Mundinger |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -104,17 +443,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | roundabout artistic associate | Jim Carnahan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 1996-03-10 |
+| Last report | 1996-05-19 |
+| Total gross | $1,540,907 |
+| Paid attendance | 43,376 |
+| Reported performances | 69 |
+| Average ticket | $35.52 |
+| Average capacity | 99.9% |
+| Best week | 1996-03-17 · $157,984 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Night of the Iguana](https://en.wikipedia.org/wiki/The_Night_of_the_Iguana) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

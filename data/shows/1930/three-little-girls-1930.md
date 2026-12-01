@@ -1,25 +1,476 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-319359"
 title: "Three Little Girls"
 slug: "three-little-girls-1930"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1930-04-14"
-closing_date: "1930-07-19"
-preview_date: null
-performances: 104
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1930-04-14"
+  closing: "1930-07-19"
+counts:
+  previews: null
+  performances: 104
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1930-04-14"
+      end: "1930-07-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Alice Douglas"
+      person_id: "3228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Artemis Faque"
+      person_id: "6808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Morrosini"
+      performer: "Bettina Hall"
+      person_id: "10442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Hans Norgard"
+      performer: "Buddy Proctor"
+      person_id: "13436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Caven Jones"
+      person_id: "15537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wendolin"
+      performer: "Charles Brown"
+      person_id: "16013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karl Norgard"
+      performer: "Charles Hedley"
+      person_id: "16464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles McClelland"
+      person_id: "16717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Diana Doering"
+      person_id: "23266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Wyndham"
+      person_id: "25501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron von Rankenau"
+      performer: "Edward Lester"
+      person_id: "28082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elaine Melchior"
+      person_id: "28911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eric Birlenbach"
+      person_id: "31112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Marie"
+      performer: "Frances Hess"
+      person_id: "34668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frances Stevens"
+      person_id: "34833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Escamillo"
+      performer: "Francis Riley"
+      person_id: "35073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George D'Andria"
+      person_id: "38565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franz Walden"
+      performer: "George Dobbs"
+      person_id: "38616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harry Kornbluth"
+      person_id: "44136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Otto Kunz"
+      performer: "Harry Puck"
+      person_id: "44320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helen Turner"
+      person_id: "45658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Isabel Henderson"
+      person_id: "48900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jerry Cummings"
+      person_id: "54911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hans von Kursten"
+      performer: "\"ii\" John Edwards"
+      person_id: "57371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count von Rambow"
+      performer: "John Goldsworthy"
+      person_id: "57570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsa"
+      performer: "Lillian Lane"
+      person_id: "67438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Munke"
+      performer: "Lorraine Weimar"
+      person_id: "68769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lu Talbott"
+      person_id: "69712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie"
+      performer: "Margaret Adams"
+      person_id: "72268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Margaret Stevenson"
+      person_id: "72672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marion Mayon"
+      person_id: "74141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annette"
+      performer: "Martha Lorber"
+      person_id: "75117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mademoiselle"
+      performer: "Mary Bell"
+      person_id: "75590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Bowman"
+      person_id: "75615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Ray"
+      person_id: "76197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Maurice Dobell"
+      person_id: "77130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Beate"
+      performer: "Natalie Hall"
+      person_id: "83812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Norma Perrin"
+      person_id: "85326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Patricia Allen"
+      person_id: "86914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peggy Rose"
+      person_id: "88676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ralph Jameson"
+      person_id: "91095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "von Hoffenstein"
+      performer: "Raymond O'Brien"
+      person_id: "91772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron von Biebitz-Biebitz"
+      performer: "Raymond Walburn"
+      person_id: "91818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fritz von Tormann"
+      performer: "Rollin Grimes Jr."
+      person_id: "95547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rosalind Rensing"
+      person_id: "95987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ruth Adele"
+      person_id: "97032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sam Bunin"
+      person_id: "98043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Simeon Jurist"
+      person_id: "100261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kunz"
+      performer: "Stephen Mills"
+      person_id: "101348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte"
+      performer: "Thelma Goodwin"
+      person_id: "104029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant at the Opera"
+      performer: "Tom Houston"
+      person_id: "105446"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Harry B Smith"
+      person_id: "43738"
+    - department: "music"
+      role: "musical director"
+      name: "Louis Kroll"
+      person_id: "69156"
+    - department: "music"
+      role: "composer"
+      name: "Walter Kollo"
+      person_id: "109161"
+    - department: "direction"
+      role: "director (staging)"
+      name: "J J Shubert"
+      person_id: "49550"
+    - department: "design"
+      role: "costume designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
+    - department: "design"
+      role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Three Little Girls
@@ -34,8 +485,14 @@ sources:
 | Previewed from | — |
 | Closed | 1930-07-19 |
 | Performances | 104 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,7 +505,34 @@ sources:
 | Charlotte | Thelma Goodwin |
 | Count von Rambow | John Goldsworthy |
 | Elsa | Lillian Lane |
-| Ensemble | Alice Douglas, Artemis Faque, Caven Jones, Charles McClelland, Diana Doering, Dorothy Wyndham, Elaine Melchior, Eric Birlenbach, Frances Stevens, George D'Andria, Harry Kornbluth, Helen Turner, Isabel Henderson, Jerry Cummings, Lu Talbott, Margaret Stevenson, Marion Mayon, Mary Bowman, Mary Ray, Maurice Dobell, Norma Perrin, Patricia Allen, Peggy Rose, Ralph Jameson, Rosalind Rensing, Ruth Adele, Sam Bunin, Simeon Jurist |
+| Ensemble | Simeon Jurist |
+| Ensemble | Caven Jones |
+| Ensemble | Charles McClelland |
+| Ensemble | Diana Doering |
+| Ensemble | Dorothy Wyndham |
+| Ensemble | Elaine Melchior |
+| Ensemble | Eric Birlenbach |
+| Ensemble | Alice Douglas |
+| Ensemble | Frances Stevens |
+| Ensemble | George D'Andria |
+| Ensemble | Harry Kornbluth |
+| Ensemble | Helen Turner |
+| Ensemble | Isabel Henderson |
+| Ensemble | Jerry Cummings |
+| Ensemble | Artemis Faque |
+| Ensemble | Lu Talbott |
+| Ensemble | Margaret Stevenson |
+| Ensemble | Marion Mayon |
+| Ensemble | Mary Bowman |
+| Ensemble | Mary Ray |
+| Ensemble | Maurice Dobell |
+| Ensemble | Norma Perrin |
+| Ensemble | Patricia Allen |
+| Ensemble | Peggy Rose |
+| Ensemble | Ralph Jameson |
+| Ensemble | Rosalind Rensing |
+| Ensemble | Ruth Adele |
+| Ensemble | Sam Bunin |
 | Escamillo | Francis Riley |
 | Franz Walden | George Dobbs |
 | Fritz von Tormann | Rollin Grimes Jr. |
@@ -63,10 +547,14 @@ sources:
 | Mme. Beate | Natalie Hall |
 | Mrs. Munke | Lorraine Weimar |
 | Otto Kunz | Harry Puck |
-| Wendolin | Charles Brown |
 | von Hoffenstein | Raymond O'Brien |
+| Wendolin | Charles Brown |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -95,24 +583,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Bruno Hardt Warden |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

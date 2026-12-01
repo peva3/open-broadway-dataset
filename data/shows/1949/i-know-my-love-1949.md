@@ -1,25 +1,267 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322763"
 title: "I Know My Love"
 slug: "i-know-my-love-1949"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1949-11-02"
-closing_date: "1950-06-03"
-preview_date: null
-performances: 247
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1949-11-02"
+  closing: "1950-06-03"
+counts:
+  previews: null
+  performances: 247
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1949-11-02"
+      end: "1950-06-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Thomas Chanler"
+      performer: "Alfred Lunt"
+      person_id: "3008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eugene Chanler"
+      performer: "Allen Martin"
+      person_id: "3793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eleanor Peabody"
+      performer: "Anne Sargent"
+      person_id: "5908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicola Ballard"
+      performer: "Betty Caulfield"
+      person_id: "10534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reilly"
+      performer: "Charles Bowden"
+      person_id: "15994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blanche Chanler"
+      performer: "Doreen Lang"
+      person_id: "24580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy"
+      performer: "Esther Mitchell"
+      person_id: "31869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederic Chanler"
+      performer: "Geoffrey Kerr"
+      person_id: "38205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Chanler"
+      performer: "Henry Barnard"
+      person_id: "46003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daniel Talbot"
+      performer: "Hugh Franklin"
+      person_id: "47666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fuller"
+      performer: "J P Wilson"
+      person_id: "49675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claire Ballard"
+      performer: "Katharine Bard"
+      person_id: "62151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agnes"
+      performer: "Lily Kemble Cooper"
+      person_id: "67650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emily Chanler"
+      performer: "Lynn Fontanne"
+      person_id: "70432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katie"
+      performer: "Mary Fickett"
+      person_id: "75764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerome Talbot"
+      performer: "Noel Leslie"
+      person_id: "85101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise"
+      performer: "Renee Orsell"
+      person_id: "92216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Photographer"
+      performer: "Roy Johnson"
+      person_id: "96556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Photographer"
+      performer: "Sandy Campbell"
+      person_id: "98533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicholas Ballard"
+      performer: "Thomas Palmer"
+      person_id: "104694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William"
+      performer: "William LeMassena"
+      person_id: "111054"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Alfred Lunt"
+      person_id: "3008"
+    - department: "direction"
+      role: "publicity director"
+      name: "Joseph Heidt"
+      person_id: "59664"
+    - department: "design"
+      role: "wig designer"
+      name: "Alfred Barris"
+      person_id: "2867"
+    - department: "design"
+      role: "make-up designer"
+      name: "Eddie Senz"
+      person_id: "26816"
+    - department: "design"
+      role: "lighting designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+  producers:
+    - role: "producer"
+      name: "John C Wilson"
+      person_id: "57054"
+  crew:
+    - role: "stage manager"
+      name: "Charva Chester"
+      person_id: "17421"
+    - role: "associate stage manager"
+      name: "Roy Johnson"
+      person_id: "96556"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # I Know My Love
@@ -34,8 +276,14 @@ sources:
 | Previewed from | — |
 | Closed | 1950-06-03 |
 | Performances | 247 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -63,7 +311,15 @@ sources:
 | Thomas Chanler | Alfred Lunt |
 | William | William LeMassena |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -96,6 +352,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | associate stage manager | Roy Johnson |
 | stage manager | Charva Chester |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -105,17 +365,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

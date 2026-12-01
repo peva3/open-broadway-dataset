@@ -1,30 +1,318 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311992"
 title: "Mr. Sycamore"
 slug: "mr-sycamore-1942"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1942-11-13"
-closing_date: "1942-11-28"
-preview_date: null
-performances: 19
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Guild Theatre"
-  city: "New York"
-  id: "7024"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1942-11-13"
+  closing: "1942-11-28"
+counts:
+  previews: null
+  performances: 19
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Guild Theatre"
+      city: "New York"
+      start: "1942-11-13"
+      end: "1942-11-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mr. Oikle"
+      performer: "Albert Bergh"
+      person_id: "2020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of Smeed"
+      performer: "Albert Vees"
+      person_id: "2271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of Smeed"
+      performer: "Barbara Dale"
+      person_id: "8190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albert Fernfield"
+      performer: "Buddy Swan"
+      person_id: "13445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Estelle Benlow"
+      performer: "Enid Markey"
+      person_id: "31035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Milkman"
+      performer: "Ernest Theiss"
+      person_id: "31592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fletcher Pingpank"
+      performer: "Franklyn Fox"
+      person_id: "36218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Fink"
+      performer: "Harry Bellaver"
+      person_id: "43755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ned Fish"
+      performer: "Harry Sheppard"
+      person_id: "44394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Burton"
+      performer: "Harry Townes"
+      person_id: "44464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of Smeed"
+      performer: "Helen Brown"
+      person_id: "45036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of Smeed"
+      performer: "Helen Dodson"
+      person_id: "45136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Hammond"
+      performer: "Jed Dooley"
+      person_id: "54126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abner Coote"
+      performer: "John Philliber"
+      person_id: "58340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of Smeed"
+      performer: "Kenneth Hayden"
+      person_id: "63357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myrtle Staines"
+      performer: "Leona Powers"
+      person_id: "66323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane Gwilt"
+      performer: "Lillian Gish"
+      person_id: "67383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of Smeed"
+      performer: "Louise McBride"
+      person_id: "69547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emily"
+      performer: "Mary Heckart"
+      person_id: "75858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Staines"
+      performer: "Otto Hulett"
+      person_id: "86355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daisy Staines"
+      performer: "Pearl Herzog"
+      person_id: "88380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of Smeed"
+      performer: "Peggy Opdycke"
+      person_id: "88649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Hoop"
+      performer: "Ray J Largay"
+      person_id: "91546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of Smeed"
+      performer: "Rupert Pole"
+      person_id: "96891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverand Doctor Doody"
+      performer: "Russell Collins"
+      person_id: "96932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Gwilt"
+      performer: "Stuart Erwin"
+      person_id: "101823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Fernfield"
+      performer: "Walter F Appler"
+      person_id: "109039"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Lester Vail"
+      person_id: "66875"
+    - department: "design"
+      role: "costume designer"
+      name: "Emeline Roche"
+      person_id: "30546"
+    - department: "design"
+      role: "scenic designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Elaine Anderson"
+      person_id: "28842"
+    - role: "production manager"
+      name: "John Haggott"
+      person_id: "57634"
+    - role: "assistant stage manager"
+      name: "Peggy Opdycke"
+      person_id: "88649"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Mr. Sycamore"
+  url: "https://en.wikipedia.org/wiki/Mr._Sycamore"
+  pageid: 2371665
+  match_score: 9
+  summary: "Mr. Sycamore is a play written by Ketti Frings that was published in 1942. It is about a meek mailman who becomes so obsessed with a particular sycamore tree on his delivery route that he leads himself to believe that the only way to end his troubles is to plant himself and become a tree. On Broadway, Mr. Sycamore starred Lillian Gish and Stuart Erwin.\nIn 1975, the play was adapted into a movie by the same name with Jason Robards, Sandy Dennis and Jean Simmons in the lead roles."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Mr. Sycamore
 
 *Original play · opened 13 November 1942 at the Guild Theatre, New York*
+
+## Summary
+
+Mr. Sycamore is a play written by Ketti Frings that was published in 1942. It is about a meek mailman who becomes so obsessed with a particular sycamore tree on his delivery route that he leads himself to believe that the only way to end his troubles is to plant himself and become a tree. On Broadway, Mr. Sycamore starred Lillian Gish and Stuart Erwin.
+In 1975, the play was adapted into a movie by the same name with Jason Robards, Sandy Dennis and Jean Simmons in the lead roles.
 
 ## Run
 
@@ -34,8 +322,14 @@ sources:
 | Previewed from | — |
 | Closed | 1942-11-28 |
 | Performances | 19 |
-| Theatre | Guild Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Guild Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -58,11 +352,26 @@ sources:
 | Mr. Oikle | Albert Bergh |
 | Myrtle Staines | Leona Powers |
 | Ned Fish | Harry Sheppard |
-| People of Smeed | Albert Vees, Barbara Dale, Helen Brown, Helen Dodson, Kenneth Hayden, Louise McBride, Peggy Opdycke, Rupert Pole |
+| People of Smeed | Albert Vees |
+| People of Smeed | Helen Brown |
+| People of Smeed | Helen Dodson |
+| People of Smeed | Kenneth Hayden |
+| People of Smeed | Louise McBride |
+| People of Smeed | Barbara Dale |
+| People of Smeed | Peggy Opdycke |
+| People of Smeed | Rupert Pole |
 | Reverand Doctor Doody | Russell Collins |
 | Tom Burton | Harry Townes |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -94,23 +403,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production manager | John Haggott |
 | stage manager | Elaine Anderson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Ketti Frings |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Mr. Sycamore](https://en.wikipedia.org/wiki/Mr._Sycamore) (CC BY-SA).

@@ -1,30 +1,698 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322737"
 title: "Howdy, Mr. Ice"
 slug: "howdy-mr-ice-1948"
+aliases: []
 show_type: "special"
 production_type: "original"
-opening_date: "1948-06-24"
-closing_date: "1949-04-23"
-preview_date: null
-performances: 406
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Center Theatre"
-  city: "New York"
-  id: "5024"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1948-06-24"
+  closing: "1949-04-23"
+counts:
+  previews: null
+  performances: 406
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Center Theatre"
+      city: "New York"
+      start: "1948-06-24"
+      end: "1949-04-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Featured Performer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"In The Pink\" Girl"
+      performer: "Ann Boykin"
+      person_id: "5200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid of Honor"
+      performer: "Ann Liff"
+      person_id: "5334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Strongman"
+      performer: "Arthur Erickson"
+      person_id: "6982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"In The Pink\" Girl"
+      performer: "Bernice Deane"
+      person_id: "9731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"In The Pink\" Girl"
+      performer: "Beth Stevens"
+      person_id: "10345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flapper"
+      performer: "Betty Smith"
+      person_id: "10815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hunter"
+      performer: "Buck Pennington"
+      person_id: "13360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Highland Laddie"
+      performer: "Buster Grace"
+      person_id: "13599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble"
+      performer: "Catherine Webber"
+      person_id: "15482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Islander"
+      performer: "Charles Caminiti"
+      person_id: "16043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dynamic Duo"
+      performer: "Cissy Trenholm"
+      person_id: "18300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yankee Doodle Dandy"
+      performer: "Dan Hurley"
+      person_id: "20666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schoolgirl"
+      performer: "Doris Nelson"
+      person_id: "24727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Black Panther"
+      performer: "Dorothy Bergman"
+      person_id: "24873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy"
+      performer: "Eddie Berry"
+      person_id: "26692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Equestrienne"
+      performer: "Eileen Seigh"
+      person_id: "28804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queen"
+      performer: "Eileen Thompson"
+      person_id: "28815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Islander"
+      performer: "Ernest Mann"
+      person_id: "31540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cocotte"
+      performer: "Evelyn Biderman"
+      person_id: "32811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal Vocalist"
+      performer: "Fred Martell"
+      person_id: "36538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble"
+      performer: "Gene Leff"
+      person_id: "37977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clown"
+      performer: "George Kramser"
+      person_id: "38979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blues Girl"
+      performer: "Gerri Richardson"
+      person_id: "40086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"In The Pink\" Boy"
+      performer: "Gerry Decker"
+      person_id: "40106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble"
+      performer: "Gloria Haupt"
+      person_id: "41076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble"
+      performer: "Grace Bleckman"
+      person_id: "41410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tumbler"
+      performer: "Gus Patrick"
+      person_id: "42202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ringmaster"
+      performer: "Harrison Thomson"
+      person_id: "43690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Turkey"
+      performer: "Harvey Weber"
+      person_id: "44604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aerialist"
+      performer: "Helen Dutcher"
+      person_id: "45153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble"
+      performer: "James Paul"
+      person_id: "52019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hunter"
+      performer: "James Sisk"
+      person_id: "52157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"In The Pink\" Boy"
+      performer: "James Toth"
+      person_id: "52227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sweetheart"
+      performer: "Jinx Clark"
+      person_id: "55730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gold Leopard"
+      performer: "Joan King"
+      person_id: "55948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pilgrim"
+      performer: "John Kasper"
+      person_id: "57862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Landscape Artist"
+      performer: "John Melendez"
+      person_id: "58144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince from the South"
+      performer: "John Walsh"
+      person_id: "58778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble"
+      performer: "Josephine Belluccia"
+      person_id: "60140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"In The Pink\" Boy"
+      performer: "Ken Parker"
+      person_id: "63211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble"
+      performer: "Kenneth Leslie"
+      person_id: "63389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Yuletide\" Townsperson"
+      performer: "Kurt Fischman"
+      person_id: "64213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier"
+      performer: "Lela Rolontz"
+      person_id: "65878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yankee Doodle Dandy"
+      performer: "Leonard Stofka"
+      person_id: "66459"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bluebird"
+      performer: "\"Skippy\" Lloyd Baxter"
+      person_id: "68208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier"
+      performer: "Louis Glessman"
+      person_id: "69095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"In The Pink\" Girl"
+      performer: "Lynne Immes"
+      person_id: "70502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"In The Dark\" Ensemble"
+      performer: "Margaret Barry"
+      person_id: "72290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbug"
+      performer: "Marjorie Mahne"
+      person_id: "74439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Easter Daffodil"
+      performer: "Marvette Mosic"
+      person_id: "75454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mam'zelle"
+      performer: "Mickee Preston"
+      person_id: "79475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tumbler"
+      performer: "Mickey Meehan"
+      person_id: "79493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble"
+      performer: "Nicholas Dantos"
+      person_id: "84554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal Vocalist"
+      performer: "Nola Fairbanks"
+      person_id: "85133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"In The Dark\" Ensemble"
+      performer: "Pat Harrington"
+      person_id: "86803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blues Girl"
+      performer: "Pat Lemaire"
+      person_id: "86818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mammy Mine"
+      performer: "Paul Castle"
+      person_id: "87504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellhop"
+      performer: "Paul Preston"
+      person_id: "87921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cakewalker"
+      performer: "Peggy Bauer"
+      person_id: "88483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blues Girl"
+      performer: "Priscilla Paulson"
+      person_id: "90436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"In The Dark\" Ensemble"
+      performer: "Ragna Ray"
+      person_id: "90963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blues Boy"
+      performer: "Ray Blow"
+      person_id: "91472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yankee Doodle Dandy"
+      performer: "Ray Hendrickson"
+      person_id: "91536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"In The Pink\" Boy"
+      performer: "Ray Henrickson"
+      person_id: "91537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal Vocalist"
+      performer: "Richard Craig"
+      person_id: "92627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Islander"
+      performer: "Robert Lewis"
+      person_id: "94418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince from the East"
+      performer: "Rudy Richards"
+      person_id: "96823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"48 States\" Ensemble"
+      performer: "Rusty Rodgers"
+      person_id: "97021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Yuletide\" Townsperson"
+      performer: "Sandy Quitne"
+      person_id: "98554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Yuletide\" Townsperson"
+      performer: "Stephen Stofka"
+      person_id: "101408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Featured Performer"
+      performer: "The Bruises"
+      person_id: "103705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Featured Performer"
+      performer: "The Prestons"
+      person_id: "103877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Black Panther"
+      performer: "Theresa Rothacker"
+      person_id: "104262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boogie Woogie"
+      performer: "Walli Hackman"
+      person_id: "108862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Islander"
+      performer: "Wally Van Sickle"
+      person_id: "108886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal Vocalist"
+      performer: "William Douglas"
+      person_id: "110513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier"
+      performer: "William Taft"
+      person_id: "111582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clown"
+      performer: "William Waldren"
+      person_id: "111667"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Albert Stillman"
+      person_id: "2255"
+    - department: "music"
+      role: "conductor"
+      name: "David Mendoza"
+      person_id: "22056"
+    - department: "music"
+      role: "music arranger"
+      name: "Paul Van Loan"
+      person_id: "88061"
+    - department: "direction"
+      role: "director (stage director)"
+      name: "Burton McEvilly"
+      person_id: "13582"
+    - department: "direction"
+      role: "choreographer"
+      name: "Catherine Littlefield"
+      person_id: "15412"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Dorothie Littlefield"
+      person_id: "24829"
+    - department: "design"
+      role: "costume designer"
+      name: "Billy Livingston"
+      person_id: "11564"
+    - department: "design"
+      role: "scenic designer"
+      name: "Bruno Maine"
+      person_id: "13280"
+    - department: "design"
+      role: "lighting designer"
+      name: "Eugene Braun"
+      person_id: "32321"
+  producers:
+    - role: "producer"
+      name: "Arthur M Wirtz"
+      person_id: "7161"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Howdy Mr. Ice"
+  url: "https://en.wikipedia.org/wiki/Howdy_Mr._Ice"
+  pageid: 5427461
+  match_score: 4
+  summary: "Howdy Mr. Ice was one of a series of ice shows at the Center Theatre in Rockefeller Center, New York City, that was produced by Sonja Henie and Arthur M. Wirtz in the 1940s.\nOther shows in the series include, It Happens on Ice, Stars on Ice, Hats Off to Ice, Icetime and Icetime of 1948. Howdy Mr. Ice boasted \"the greatest collection of comedians and skaters\" featuring the famed, \"icettes\"."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Howdy, Mr. Ice
 
 *Original special · opened 24 June 1948 at the Center Theatre, New York*
+
+## Summary
+
+Howdy Mr. Ice was one of a series of ice shows at the Center Theatre in Rockefeller Center, New York City, that was produced by Sonja Henie and Arthur M. Wirtz in the 1940s.
+Other shows in the series include, It Happens on Ice, Stars on Ice, Hats Off to Ice, Icetime and Icetime of 1948. Howdy Mr. Ice boasted "the greatest collection of comedians and skaters" featuring the famed, "icettes".
 
 ## Run
 
@@ -34,39 +702,75 @@ sources:
 | Previewed from | — |
 | Closed | 1949-04-23 |
 | Performances | 406 |
-| Theatre | Center Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Center Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| "48 States" Ensemble | Catherine Webber, Gene Leff, Gloria Haupt, Grace Bleckman, James Paul, Josephine Belluccia, Kenneth Leslie, Nicholas Dantos, Rusty Rodgers |
-| "In The Dark" Ensemble | Margaret Barry, Pat Harrington, Ragna Ray |
-| "In The Pink" Boy | Gerry Decker, James Toth, Ken Parker, Ray Henrickson |
-| "In The Pink" Girl | Ann Boykin, Bernice Deane, Beth Stevens, Lynne Immes |
-| "Yuletide" Townsperson | Kurt Fischman, Sandy Quitne, Stephen Stofka |
+| "48 States" Ensemble | Catherine Webber |
+| "48 States" Ensemble | Gene Leff |
+| "48 States" Ensemble | Gloria Haupt |
+| "48 States" Ensemble | Grace Bleckman |
+| "48 States" Ensemble | James Paul |
+| "48 States" Ensemble | Josephine Belluccia |
+| "48 States" Ensemble | Kenneth Leslie |
+| "48 States" Ensemble | Nicholas Dantos |
+| "48 States" Ensemble | Rusty Rodgers |
+| "In The Dark" Ensemble | Margaret Barry |
+| "In The Dark" Ensemble | Pat Harrington |
+| "In The Dark" Ensemble | Ragna Ray |
+| "In The Pink" Boy | Gerry Decker |
+| "In The Pink" Boy | James Toth |
+| "In The Pink" Boy | Ken Parker |
+| "In The Pink" Boy | Ray Henrickson |
+| "In The Pink" Girl | Beth Stevens |
+| "In The Pink" Girl | Ann Boykin |
+| "In The Pink" Girl | Lynne Immes |
+| "In The Pink" Girl | Bernice Deane |
+| "Yuletide" Townsperson | Stephen Stofka |
+| "Yuletide" Townsperson | Kurt Fischman |
+| "Yuletide" Townsperson | Sandy Quitne |
 | Aerialist | Helen Dutcher |
 | Bellhop | Paul Preston |
-| Black Panther | Dorothy Bergman, Theresa Rothacker |
+| Black Panther | Theresa Rothacker |
+| Black Panther | Dorothy Bergman |
 | Bluebird | "Skippy" Lloyd Baxter |
 | Blues Boy | Ray Blow |
-| Blues Girl | Gerri Richardson, Pat Lemaire, Priscilla Paulson |
+| Blues Girl | Gerri Richardson |
+| Blues Girl | Pat Lemaire |
+| Blues Girl | Priscilla Paulson |
 | Boogie Woogie | Walli Hackman |
 | Cakewalker | Peggy Bauer |
-| Clown | George Kramser, William Waldren |
+| Clown | William Waldren |
+| Clown | George Kramser |
 | Cocotte | Evelyn Biderman |
-| Courtier | Lela Rolontz, Louis Glessman, William Taft |
+| Courtier | William Taft |
+| Courtier | Lela Rolontz |
+| Courtier | Louis Glessman |
 | Cowboy | Eddie Berry |
 | Dynamic Duo | Cissy Trenholm |
 | Easter Daffodil | Marvette Mosic |
 | Equestrienne | Eileen Seigh |
-| Featured Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, The Bruises, The Prestons |
+| Featured Performer | The Bruises |
+| Featured Performer | The Prestons |
+| Featured Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Flapper | Betty Smith |
 | Gold Leopard | Joan King |
 | Highland Laddie | Buster Grace |
-| Hunter | Buck Pennington, James Sisk |
-| Islander | Charles Caminiti, Ernest Mann, Robert Lewis, Wally Van Sickle |
+| Hunter | Buck Pennington |
+| Hunter | James Sisk |
+| Islander | Wally Van Sickle |
+| Islander | Charles Caminiti |
+| Islander | Ernest Mann |
+| Islander | Robert Lewis |
 | Jitterbug | Marjorie Mahne |
 | Landscape Artist | John Melendez |
 | Maid of Honor | Ann Liff |
@@ -75,17 +779,27 @@ sources:
 | Pilgrim | John Kasper |
 | Prince from the East | Rudy Richards |
 | Prince from the South | John Walsh |
-| Principal Vocalist | Fred Martell, Nola Fairbanks, Richard Craig, William Douglas |
+| Principal Vocalist | William Douglas |
+| Principal Vocalist | Fred Martell |
+| Principal Vocalist | Nola Fairbanks |
+| Principal Vocalist | Richard Craig |
 | Queen | Eileen Thompson |
 | Ringmaster | Harrison Thomson |
 | Schoolgirl | Doris Nelson |
 | Strongman | Arthur Erickson |
 | Sweetheart | Jinx Clark |
-| Tumbler | Gus Patrick, Mickey Meehan |
+| Tumbler | Gus Patrick |
+| Tumbler | Mickey Meehan |
 | Turkey | Harvey Weber |
-| Yankee Doodle Dandy | Dan Hurley, Leonard Stofka, Ray Hendrickson |
+| Yankee Doodle Dandy | Dan Hurley |
+| Yankee Doodle Dandy | Leonard Stofka |
+| Yankee Doodle Dandy | Ray Hendrickson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -117,24 +831,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Arthur M Wirtz |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | theatre owner / operator | G S Eyssell |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Howdy Mr. Ice](https://en.wikipedia.org/wiki/Howdy_Mr._Ice) (CC BY-SA).

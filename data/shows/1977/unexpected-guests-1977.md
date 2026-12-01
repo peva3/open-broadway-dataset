@@ -1,25 +1,193 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323347"
 title: "Unexpected Guests"
 slug: "unexpected-guests-1977"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1977-03-02"
-closing_date: "1977-03-06"
-preview_date: null
-performances: 6
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Little Theatre"
-  city: "New York"
-  id: "7027"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1977-03-02"
+  closing: "1977-03-06"
+counts:
+  previews: null
+  performances: 6
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Little Theatre"
+      city: "New York"
+      start: "1977-03-02"
+      end: "1977-03-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Mullin"
+      performer: "Anne Ives"
+      person_id: "5839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gordon"
+      performer: "Bill Lazarus"
+      person_id: "11185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Beckerman"
+      performer: "Constance Forslund"
+      person_id: "19555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vince Provenzano"
+      performer: "Frank Piazza"
+      person_id: "35856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Mullin"
+      performer: "Jerry Stiller"
+      person_id: "55031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Mullin"
+      performer: "Loney Lewis"
+      person_id: "68473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "M. J. Nyberg"
+      performer: "Michael Vale"
+      person_id: "79254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delivery Man"
+      performer: "Robert Costanzo"
+      person_id: "93917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man"
+      performer: "Robert Earl Jones"
+      person_id: "94037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Melissa Mullin"
+      performer: "Sandy Gabriel"
+      person_id: "98544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Melissa Mullin"
+      performer: "Zohra Lampert"
+      person_id: "112624"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Charles Grodin"
+      person_id: "16375"
+    - department: "design"
+      role: "lighting designer"
+      name: "Cheryl Thacker"
+      person_id: "17518"
+    - department: "design"
+      role: "costume designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "scenic designer"
+      name: "Stuart Wurtzel"
+      person_id: "101883"
+  producers: []
+  crew:
+    - role: "house manager"
+      name: "Ashton Springer"
+      person_id: "7500"
+    - role: "stage manager"
+      name: "Ellsworth Wright"
+      person_id: "30119"
+    - role: "production stage manager"
+      name: "John Brigleb"
+      person_id: "56967"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Unexpected Guests
@@ -34,8 +202,14 @@ sources:
 | Previewed from | — |
 | Closed | 1977-03-06 |
 | Performances | 6 |
-| Theatre | Little Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Little Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,13 +220,22 @@ sources:
 | Harry Mullin | Jerry Stiller |
 | M. J. Nyberg | Michael Vale |
 | Man | Robert Earl Jones |
-| Melissa Mullin | Sandy Gabriel, Zohra Lampert |
+| Melissa Mullin | Zohra Lampert |
+| Melissa Mullin | Sandy Gabriel |
 | Mr. Mullin | Loney Lewis |
 | Mrs. Mullin | Anne Ives |
 | Susan Beckerman | Constance Forslund |
 | Vince Provenzano | Frank Piazza |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -84,6 +267,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | John Brigleb |
 | stage manager | Ellsworth Wright |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -92,17 +279,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Thomas Victor |
 | production supervisor | Richard Scanga |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

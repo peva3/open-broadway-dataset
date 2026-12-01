@@ -1,31 +1,363 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2463"
 title: "Carib Song"
 slug: "carib-song-1945"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1945-09-27"
-closing_date: null
-preview_date: null
-performances: 36
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Adelphi Theatre"
-  city: "London"
-  id: "5006"
-  verified: false
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1945-09-27"
+  closing: null
+counts:
+  previews: null
+  performances: 36
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Adelphi Theatre"
+        city: "London"
+        start: "1945-09-27"
+        end: null
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "The Fisherman"
+      performer: "Avon Long"
+      person_id: "7851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Byron Cutler"
+      person_id: "13628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Charles Welch"
+      person_id: "17136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Eartha Kitt"
+      person_id: "26495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Eddy Clay"
+      person_id: "26843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Fishwoman"
+      performer: "Elsie Benjamin"
+      person_id: "30299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Enid Williams"
+      person_id: "31048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Eugene Lee Robinson"
+      person_id: "32383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Eulabel Riley"
+      person_id: "32523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Gloria Mitchell"
+      person_id: "41112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Singer"
+      performer: "Harriet Jackson"
+      person_id: "43558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "James Alexander"
+      person_id: "51153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Jesse Hawkins"
+      person_id: "55106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "John Diggs"
+      person_id: "57276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Julio Mendez"
+      person_id: "61320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Woman"
+      performer: "Katherine Dunham"
+      person_id: "62242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Shango Priest"
+      performer: "La Rosa Estrada"
+      person_id: "64451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Lauwanne Ingram"
+      person_id: "65217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Lenwood Morris"
+      person_id: "66029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Lucille Ellis"
+      person_id: "69878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Fat Woman"
+      performer: "Mable Sanford Lewis"
+      person_id: "71159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Mary Lewis"
+      person_id: "75995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Tall Woman"
+      performer: "Mercedes Gilbert"
+      person_id: "78207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Norman Coker"
+      person_id: "85380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Ora Leak"
+      person_id: "86103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Priscilla Stephens"
+      person_id: "90442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Richardena Jackson"
+      person_id: "93287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Roxie Foster"
+      person_id: "96469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Boy Possessed by a Snake"
+      performer: "Tommy Gomez"
+      person_id: "105727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Leader of the Shango Dancers"
+      performer: "Vanoye Aikens"
+      person_id: "106727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "William C Smith"
+      person_id: "110339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Husband"
+      performer: "William Franklin"
+      person_id: "110632"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Baldwin Bergersen"
+      person_id: "8086"
+    - department: "music"
+      role: "musical director"
+      name: "Pembroke Davenport"
+      person_id: "88741"
+    - department: "music"
+      role: "lyricist"
+      name: "William Archibald"
+      person_id: "110185"
+    - department: "direction"
+      role: "choreographer"
+      name: "Katherine Dunham"
+      person_id: "62242"
+    - department: "direction"
+      role: "director"
+      name: "Mary Hunter"
+      person_id: "75890"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "producer"
+      name: "George Stanton"
+      person_id: "39435"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Carib Song"
+  url: "https://en.wikipedia.org/wiki/Carib_Song"
+  pageid: 73671721
+  match_score: 9
+  summary: "Carib Song is a 1945 Broadway musical with book and lyrics by William Archibald and music by Baldwin Bergersen. It opened at the Adelphi Theatre on September 27, 1945, and closed on October 27 after 36 performances. It was billed as \"A Musical Play of the West Indies in Two Acts and Thirteen Scenes\". The show focuses heavily on \"Trinidadian folklore, ritual, and ethnographic dance\"."
+  plot: "Setting: An unnamed island in the West Indies\nDuring Carnival, an unfaithful woman has an affair with a village fisherman. She becomes pregnant, leading to gossip; eventually she is cast out of her community and murdered by her husband. The first act ended with a \"stylized interpretation\" of a Shango ritual."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Carib Song
 
 *Original musical · opened 27 September 1945 at the Adelphi Theatre, London*
+
+## Summary
+
+Carib Song is a 1945 Broadway musical with book and lyrics by William Archibald and music by Baldwin Bergersen. It opened at the Adelphi Theatre on September 27, 1945, and closed on October 27 after 36 performances. It was billed as "A Musical Play of the West Indies in Two Acts and Thirteen Scenes". The show focuses heavily on "Trinidadian folklore, ritual, and ethnographic dance".
 
 ## Run
 
@@ -35,14 +367,45 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 36 |
-| Theatre | Adelphi Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | open-ended |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Adelphi Theatre | London | 1945-09-27 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Company | Byron Cutler, Charles Welch, Eartha Kitt, Eddy Clay, Enid Williams, Eugene Lee Robinson, Eulabel Riley, Gloria Mitchell, James Alexander, Jesse Hawkins, John Diggs, Julio Mendez, Lauwanne Ingram, Lenwood Morris, Lucille Ellis, Mary Lewis, Norman Coker, Ora Leak, Priscilla Stephens, Richardena Jackson, Roxie Foster, William C Smith |
+| Company | William C Smith |
+| Company | Byron Cutler |
+| Company | Charles Welch |
+| Company | Eartha Kitt |
+| Company | Eddy Clay |
+| Company | Enid Williams |
+| Company | Eugene Lee Robinson |
+| Company | Eulabel Riley |
+| Company | Gloria Mitchell |
+| Company | James Alexander |
+| Company | Jesse Hawkins |
+| Company | John Diggs |
+| Company | Julio Mendez |
+| Company | Lauwanne Ingram |
+| Company | Lenwood Morris |
+| Company | Lucille Ellis |
+| Company | Mary Lewis |
+| Company | Norman Coker |
+| Company | Ora Leak |
+| Company | Priscilla Stephens |
+| Company | Richardena Jackson |
+| Company | Roxie Foster |
 | The Boy Possessed by a Snake | Tommy Gomez |
 | The Fat Woman | Mable Sanford Lewis |
 | The Fisherman | Avon Long |
@@ -54,7 +417,11 @@ sources:
 | The Tall Woman | Mercedes Gilbert |
 | The Woman | Katherine Dunham |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -84,20 +451,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | George Stanton |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Setting: An unnamed island in the West Indies
+During Carnival, an unfaithful woman has an affair with a village fisherman. She becomes pregnant, leading to gossip; eventually she is cast out of her community and murdered by her husband. The first act ended with a "stylized interpretation" of a Shango ritual.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Listed theatre is in London, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Carib Song](https://en.wikipedia.org/wiki/Carib_Song) (CC BY-SA).

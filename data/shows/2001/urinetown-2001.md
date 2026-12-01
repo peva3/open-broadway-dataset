@@ -1,30 +1,975 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7686"
 title: "Urinetown"
 slug: "urinetown-2001"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2001-09-20"
-closing_date: "2004-01-18"
-preview_date: null
-performances: 965
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Henry Miller's Theatre"
-  city: "New York"
-  id: "5039"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2001-09-20"
+  closing: "2004-01-18"
+counts:
+  previews: null
+  performances: 965
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Henry Miller's Theatre"
+      city: "New York"
+      start: "2001-09-20"
+      end: "2004-01-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Officer Barrel"
+      performer: "Daniel Marcus"
+      person_id: "20997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. McQueen"
+      performer: "David Beach"
+      person_id: "21527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Don Richard"
+      person_id: "24083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Erin Hill"
+      person_id: "31379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby Strong"
+      performer: "Hunter Foster"
+      person_id: "47803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Lockstock"
+      performer: "Jeff McCarthy"
+      person_id: "54203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Becky Two Shoes / Mrs. Millennium"
+      performer: "Jennifer Cody"
+      person_id: "54509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hope Cladwell"
+      performer: "Jennifer Laura Thompson"
+      person_id: "54559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caldwell B. Cladwell"
+      performer: "John Cullum"
+      person_id: "57195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Fipp"
+      performer: "John Deyle"
+      person_id: "57271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Woman / Josephine Strong"
+      performer: "Kay Walbye"
+      person_id: "62899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Man Strong / Hot Blades Harry"
+      performer: "Ken Jennings"
+      person_id: "63174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Boy Bill / Business Man #2"
+      performer: "Lawrence Street"
+      person_id: "65392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Penelope Pennywise"
+      performer: "Nancy Opel"
+      person_id: "83558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Peter Reardon"
+      person_id: "89395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soupy Sue / Cladwell's Secretary"
+      performer: "Rachel Coloff"
+      person_id: "90834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tiny Tom / Dr. Billeaux"
+      performer: "Rick Crom"
+      person_id: "93314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Sally"
+      performer: "Spencer Kayden"
+      person_id: "100682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robbie The Stockfish / Business Man #1"
+      performer: "Victor W Hawks"
+      person_id: "107261"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "music"
+      role: "conductor"
+      name: "Ed Goldschneider"
+      person_id: "26566"
+    - department: "music"
+      role: "musical director"
+      name: "Edward Strauss"
+      person_id: "28320"
+    - department: "music"
+      role: "lyricist"
+      name: "Greg Kotis"
+      person_id: "41890"
+    - department: "music"
+      role: "composer"
+      name: "Mark Hollmann"
+      person_id: "74665"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "David Kennedy"
+      person_id: "21910"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "John Carrafa"
+      person_id: "57088"
+    - department: "direction"
+      role: "director"
+      name: "John Rando"
+      person_id: "58401"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Michele Lynch"
+      person_id: "79385"
+    - department: "direction"
+      role: "fight director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Charles Vorce"
+      person_id: "17086"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Darlene Dannenfelser"
+      person_id: "21295"
+    - department: "design"
+      role: "costume designer"
+      name: "Gregory Gale"
+      person_id: "41967"
+    - department: "design"
+      role: "sound designer"
+      name: "Lew Meade"
+      person_id: "66961"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Matthew Piercy"
+      person_id: "76755"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Michele Wynne"
+      person_id: "79401"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "scenic designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+  producers:
+    - role: "producer (in association with)"
+      name: "Lauren Mitchell"
+      person_id: "65083"
+    - role: "producer"
+      name: "The Araca Group"
+      person_id: "103674"
+  crew:
+    - role: "production stage manager"
+      name: "Julia P Jones"
+      person_id: "61008"
+    - role: "production manager"
+      name: "Kai Brothers"
+      person_id: "61690"
+    - role: "stage manager"
+      name: "Matthew Lacey"
+      person_id: "76722"
+    - role: "assistant stage manager"
+      name: "Peggy A Taphorn"
+      person_id: "88465"
+  orchestra:
+    - instrument: "tenor trombone, euphonium"
+      performer: "Ben Herrington"
+      person_id: "9213"
+      chair: null
+    - instrument: "bass"
+      performer: "Dick Sarpola"
+      person_id: "23519"
+      chair: null
+    - instrument: "clarinet, bass clarinet, alto sax, soprano sax"
+      performer: "Paul Garment"
+      person_id: "87622"
+      chair: null
+    - instrument: "drums, percussion"
+      performer: "Tim McLafferty"
+      person_id: "104971"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2001-09-02"
+  last_week: "2004-01-18"
+  weeks: 125
+  total_gross: 34815864
+  total_attendance: 524188
+  total_performances: 965
+  average_ticket: 66.42
+  average_capacity_pct: 83.7
+  best_week: "2001-12-30"
+  best_week_gross: 442338
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2001-09-02"
+      gross: 131424
+      attendance: 2584
+      capacity_pct: 51.0
+      performances: 0
+    - week: "2001-09-09"
+      gross: 157911
+      attendance: 3354
+      capacity_pct: 66.0
+      performances: 0
+    - week: "2001-09-16"
+      gross: 85040
+      attendance: 1852
+      capacity_pct: 58.0
+      performances: 0
+    - week: "2001-09-23"
+      gross: 188742
+      attendance: 3724
+      capacity_pct: 73.0
+      performances: 4
+    - week: "2001-09-30"
+      gross: 220875
+      attendance: 4591
+      capacity_pct: 90.0
+      performances: 8
+    - week: "2001-10-07"
+      gross: 240664
+      attendance: 5036
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2001-10-14"
+      gross: 240751
+      attendance: 5047
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2001-10-21"
+      gross: 352825
+      attendance: 5040
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2001-10-28"
+      gross: 341127
+      attendance: 4796
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2001-11-04"
+      gross: 316341
+      attendance: 4307
+      capacity_pct: 85.0
+      performances: 8
+    - week: "2001-11-11"
+      gross: 343108
+      attendance: 4520
+      capacity_pct: 90.0
+      performances: 8
+    - week: "2001-11-18"
+      gross: 320458
+      attendance: 4458
+      capacity_pct: 88.0
+      performances: 8
+    - week: "2001-11-25"
+      gross: 357102
+      attendance: 4659
+      capacity_pct: 92.0
+      performances: 8
+    - week: "2001-12-02"
+      gross: 322082
+      attendance: 4210
+      capacity_pct: 83.0
+      performances: 8
+    - week: "2001-12-09"
+      gross: 326006
+      attendance: 4273
+      capacity_pct: 85.0
+      performances: 8
+    - week: "2001-12-16"
+      gross: 312102
+      attendance: 4148
+      capacity_pct: 82.0
+      performances: 8
+    - week: "2001-12-23"
+      gross: 360734
+      attendance: 4798
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2001-12-30"
+      gross: 442338
+      attendance: 5664
+      capacity_pct: 100.0
+      performances: 9
+    - week: "2002-01-06"
+      gross: 315004
+      attendance: 4097
+      capacity_pct: 93.0
+      performances: 7
+    - week: "2002-01-13"
+      gross: 300106
+      attendance: 4160
+      capacity_pct: 82.0
+      performances: 8
+    - week: "2002-01-20"
+      gross: 324813
+      attendance: 4489
+      capacity_pct: 89.0
+      performances: 8
+    - week: "2002-01-27"
+      gross: 325489
+      attendance: 4646
+      capacity_pct: 92.0
+      performances: 8
+    - week: "2002-02-03"
+      gross: 299405
+      attendance: 4351
+      capacity_pct: 86.0
+      performances: 8
+    - week: "2002-02-10"
+      gross: 305641
+      attendance: 4460
+      capacity_pct: 88.0
+      performances: 8
+    - week: "2002-02-17"
+      gross: 343846
+      attendance: 4602
+      capacity_pct: 91.0
+      performances: 8
+    - week: "2002-02-24"
+      gross: 305798
+      attendance: 4134
+      capacity_pct: 82.0
+      performances: 8
+    - week: "2002-03-03"
+      gross: 262805
+      attendance: 3581
+      capacity_pct: 71.0
+      performances: 8
+    - week: "2002-03-10"
+      gross: 239337
+      attendance: 3183
+      capacity_pct: 63.0
+      performances: 8
+    - week: "2002-03-17"
+      gross: 241511
+      attendance: 3328
+      capacity_pct: 66.0
+      performances: 8
+    - week: "2002-03-24"
+      gross: 275454
+      attendance: 3738
+      capacity_pct: 74.0
+      performances: 8
+    - week: "2002-03-31"
+      gross: 280612
+      attendance: 3757
+      capacity_pct: 74.0
+      performances: 8
+    - week: "2002-04-07"
+      gross: 269697
+      attendance: 3591
+      capacity_pct: 71.0
+      performances: 8
+    - week: "2002-04-14"
+      gross: 207945
+      attendance: 2830
+      capacity_pct: 56.0
+      performances: 8
+    - week: "2002-04-21"
+      gross: 240741
+      attendance: 3298
+      capacity_pct: 65.0
+      performances: 8
+    - week: "2002-04-28"
+      gross: 225911
+      attendance: 3128
+      capacity_pct: 62.0
+      performances: 8
+    - week: "2002-05-05"
+      gross: 214734
+      attendance: 3144
+      capacity_pct: 62.0
+      performances: 8
+    - week: "2002-05-12"
+      gross: 267587
+      attendance: 4156
+      capacity_pct: 82.0
+      performances: 8
+    - week: "2002-05-19"
+      gross: 301288
+      attendance: 4607
+      capacity_pct: 91.0
+      performances: 8
+    - week: "2002-05-26"
+      gross: 312958
+      attendance: 4569
+      capacity_pct: 91.0
+      performances: 8
+    - week: "2002-06-02"
+      gross: 247395
+      attendance: 4023
+      capacity_pct: 91.0
+      performances: 7
+    - week: "2002-06-09"
+      gross: 367974
+      attendance: 5374
+      capacity_pct: 95.0
+      performances: 9
+    - week: "2002-06-16"
+      gross: 335044
+      attendance: 4753
+      capacity_pct: 94.0
+      performances: 8
+    - week: "2002-06-23"
+      gross: 274911
+      attendance: 3628
+      capacity_pct: 96.0
+      performances: 6
+    - week: "2002-06-30"
+      gross: 355452
+      attendance: 4817
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2002-07-07"
+      gross: 325925
+      attendance: 4746
+      capacity_pct: 94.0
+      performances: 8
+    - week: "2002-07-14"
+      gross: 349424
+      attendance: 4869
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2002-07-21"
+      gross: 355269
+      attendance: 4878
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2002-07-28"
+      gross: 345738
+      attendance: 4836
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2002-08-04"
+      gross: 344000
+      attendance: 4924
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2002-08-11"
+      gross: 355464
+      attendance: 4849
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2002-08-18"
+      gross: 348745
+      attendance: 4856
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2002-08-25"
+      gross: 336435
+      attendance: 4914
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2002-09-01"
+      gross: 338520
+      attendance: 4938
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2002-09-08"
+      gross: 207349
+      attendance: 3423
+      capacity_pct: 68.0
+      performances: 8
+    - week: "2002-09-15"
+      gross: 240743
+      attendance: 3668
+      capacity_pct: 73.0
+      performances: 8
+    - week: "2002-09-22"
+      gross: 298481
+      attendance: 4538
+      capacity_pct: 90.0
+      performances: 8
+    - week: "2002-09-29"
+      gross: 305045
+      attendance: 4478
+      capacity_pct: 89.0
+      performances: 8
+    - week: "2002-10-06"
+      gross: 298923
+      attendance: 4443
+      capacity_pct: 88.0
+      performances: 8
+    - week: "2002-10-13"
+      gross: 320367
+      attendance: 4541
+      capacity_pct: 90.0
+      performances: 8
+    - week: "2002-10-20"
+      gross: 318812
+      attendance: 4370
+      capacity_pct: 87.0
+      performances: 8
+    - week: "2002-10-27"
+      gross: 300703
+      attendance: 4376
+      capacity_pct: 87.0
+      performances: 8
+    - week: "2002-11-03"
+      gross: 243247
+      attendance: 3589
+      capacity_pct: 71.0
+      performances: 8
+    - week: "2002-11-10"
+      gross: 292352
+      attendance: 4068
+      capacity_pct: 81.0
+      performances: 8
+    - week: "2002-11-17"
+      gross: 268569
+      attendance: 4013
+      capacity_pct: 79.0
+      performances: 8
+    - week: "2002-11-24"
+      gross: 261919
+      attendance: 3931
+      capacity_pct: 78.0
+      performances: 8
+    - week: "2002-12-01"
+      gross: 372187
+      attendance: 4902
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2002-12-08"
+      gross: 309756
+      attendance: 4222
+      capacity_pct: 84.0
+      performances: 8
+    - week: "2002-12-15"
+      gross: 292018
+      attendance: 4097
+      capacity_pct: 81.0
+      performances: 8
+    - week: "2002-12-22"
+      gross: 263503
+      attendance: 3381
+      capacity_pct: 67.0
+      performances: 8
+    - week: "2002-12-29"
+      gross: 386948
+      attendance: 4810
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2003-01-05"
+      gross: 347166
+      attendance: 4891
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2003-01-12"
+      gross: 252523
+      attendance: 4043
+      capacity_pct: 80.0
+      performances: 8
+    - week: "2003-01-19"
+      gross: 266827
+      attendance: 3887
+      capacity_pct: 77.0
+      performances: 8
+    - week: "2003-01-26"
+      gross: 227917
+      attendance: 3570
+      capacity_pct: 71.0
+      performances: 8
+    - week: "2003-02-02"
+      gross: 214280
+      attendance: 3397
+      capacity_pct: 67.0
+      performances: 8
+    - week: "2003-02-09"
+      gross: 222506
+      attendance: 3511
+      capacity_pct: 70.0
+      performances: 8
+    - week: "2003-02-16"
+      gross: 266469
+      attendance: 3836
+      capacity_pct: 76.0
+      performances: 8
+    - week: "2003-02-23"
+      gross: 268808
+      attendance: 4316
+      capacity_pct: 85.0
+      performances: 8
+    - week: "2003-03-02"
+      gross: 242704
+      attendance: 3722
+      capacity_pct: 74.0
+      performances: 8
+    - week: "2003-03-09"
+      gross: 86343
+      attendance: 1540
+      capacity_pct: 61.0
+      performances: 4
+    - week: "2003-03-16"
+      gross: 269155
+      attendance: 4330
+      capacity_pct: 86.0
+      performances: 8
+    - week: "2003-03-23"
+      gross: 289749
+      attendance: 4738
+      capacity_pct: 94.0
+      performances: 8
+    - week: "2003-03-30"
+      gross: 288584
+      attendance: 4534
+      capacity_pct: 90.0
+      performances: 8
+    - week: "2003-04-06"
+      gross: 198282
+      attendance: 3267
+      capacity_pct: 65.0
+      performances: 8
+    - week: "2003-04-13"
+      gross: 238426
+      attendance: 3882
+      capacity_pct: 77.0
+      performances: 8
+    - week: "2003-04-20"
+      gross: 257950
+      attendance: 4148
+      capacity_pct: 82.0
+      performances: 8
+    - week: "2003-04-27"
+      gross: 295066
+      attendance: 4703
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2003-05-04"
+      gross: 195137
+      attendance: 3255
+      capacity_pct: 64.0
+      performances: 8
+    - week: "2003-05-11"
+      gross: 200525
+      attendance: 3311
+      capacity_pct: 66.0
+      performances: 8
+    - week: "2003-05-18"
+      gross: 255662
+      attendance: 4188
+      capacity_pct: 83.0
+      performances: 8
+    - week: "2003-05-25"
+      gross: 287044
+      attendance: 4485
+      capacity_pct: 89.0
+      performances: 8
+    - week: "2003-06-01"
+      gross: 246190
+      attendance: 4332
+      capacity_pct: 86.0
+      performances: 8
+    - week: "2003-06-08"
+      gross: 263843
+      attendance: 4384
+      capacity_pct: 87.0
+      performances: 8
+    - week: "2003-06-15"
+      gross: 281197
+      attendance: 4723
+      capacity_pct: 94.0
+      performances: 8
+    - week: "2003-06-22"
+      gross: 318347
+      attendance: 4912
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2003-06-29"
+      gross: 323093
+      attendance: 4945
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2003-07-06"
+      gross: 295634
+      attendance: 4836
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2003-07-13"
+      gross: 299735
+      attendance: 4919
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2003-07-20"
+      gross: 297650
+      attendance: 4945
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2003-07-27"
+      gross: 303297
+      attendance: 4964
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2003-08-03"
+      gross: 299860
+      attendance: 4966
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2003-08-10"
+      gross: 306661
+      attendance: 4993
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2003-08-17"
+      gross: 243806
+      attendance: 4079
+      capacity_pct: 92.0
+      performances: 7
+    - week: "2003-08-24"
+      gross: 282498
+      attendance: 4787
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2003-08-31"
+      gross: 292869
+      attendance: 4820
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2003-09-07"
+      gross: 172209
+      attendance: 3190
+      capacity_pct: 63.0
+      performances: 8
+    - week: "2003-09-14"
+      gross: 206606
+      attendance: 3654
+      capacity_pct: 72.0
+      performances: 8
+    - week: "2003-09-21"
+      gross: 224327
+      attendance: 3885
+      capacity_pct: 77.0
+      performances: 8
+    - week: "2003-09-28"
+      gross: 218007
+      attendance: 3829
+      capacity_pct: 76.0
+      performances: 8
+    - week: "2003-10-05"
+      gross: 245259
+      attendance: 4255
+      capacity_pct: 84.0
+      performances: 8
+    - week: "2003-10-12"
+      gross: 247513
+      attendance: 3981
+      capacity_pct: 79.0
+      performances: 8
+    - week: "2003-10-19"
+      gross: 256046
+      attendance: 4126
+      capacity_pct: 82.0
+      performances: 8
+    - week: "2003-10-26"
+      gross: 239834
+      attendance: 3939
+      capacity_pct: 78.0
+      performances: 8
+    - week: "2003-11-02"
+      gross: 203769
+      attendance: 3504
+      capacity_pct: 69.0
+      performances: 8
+    - week: "2003-11-09"
+      gross: 237806
+      attendance: 3874
+      capacity_pct: 77.0
+      performances: 8
+    - week: "2003-11-16"
+      gross: 228619
+      attendance: 3930
+      capacity_pct: 78.0
+      performances: 8
+    - week: "2003-11-23"
+      gross: 209295
+      attendance: 3513
+      capacity_pct: 70.0
+      performances: 8
+    - week: "2003-11-30"
+      gross: 294291
+      attendance: 4188
+      capacity_pct: 83.0
+      performances: 8
+    - week: "2003-12-07"
+      gross: 250973
+      attendance: 3848
+      capacity_pct: 76.0
+      performances: 8
+    - week: "2003-12-14"
+      gross: 249180
+      attendance: 4000
+      capacity_pct: 79.0
+      performances: 8
+    - week: "2003-12-21"
+      gross: 247154
+      attendance: 4303
+      capacity_pct: 85.0
+      performances: 8
+    - week: "2003-12-28"
+      gross: 345980
+      attendance: 4457
+      capacity_pct: 88.0
+      performances: 8
+    - week: "2004-01-04"
+      gross: 365309
+      attendance: 4983
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2004-01-11"
+      gross: 271211
+      attendance: 4175
+      capacity_pct: 83.0
+      performances: 8
+    - week: "2004-01-18"
+      gross: 295143
+      attendance: 4230
+      capacity_pct: 84.0
+      performances: 8
+wikipedia:
+  title: "Urinetown"
+  url: "https://en.wikipedia.org/wiki/Urinetown"
+  pageid: 668653
+  match_score: 9
+  summary: "Urinetown: The Musical is a satirical comedy musical that premiered in 2001, with music by Mark Hollmann, lyrics by Hollmann and Greg Kotis, and book by Kotis. It satirizes the legal system, capitalism, social irresponsibility, populism, bureaucracy, corporate mismanagement, and municipal politics. The show also parodies musicals such as The Threepenny Opera, Fiddler on the Roof, The Cradle Will Rock and Les Misérables, and the Broadway musical itself as a form."
+  plot: "Officer Lockstock, a policeman, grimly welcomes the audience, assisted by the street urchin Little Sally. According to the pair, a twenty-year drought has caused a terrible water shortage, making private toilets unthinkable. All restroom activities are done in public toilets (Public Amenities) controlled by a megacorporation called \"Urine Good Company\" (referred to as the UGC). To control water consumption, citizens have to pay to use the Amenities (\"Too Much Exposition\"). There are harsh laws ensuring that people pay to urinate, and if the laws are broken, the offender is sent to a place called \"Urinetown\", never to return.\nThe oppressed masses huddle in line at the poorest, filthiest urinal in town, Public Amenity #9, which is run by the rigid, harshly authoritarian Penelope Pennywise and her assistant, dashing young everyman Bobby Strong. Trouble ensues when Bobby's father Joseph \"Old Man\" Strong, unable to afford his daily urinal admission, asks Pennywise to let him go for free \"just this once.\" After Old Man Strong's plea is dismissed (\"It's a Privilege to Pee\"), he urinates on the street, and Officers Lockstock and Barrel soon arrest him and escort him off to Urinetown (\"It's a Privilege to Pee (Reprise)\").\nLater that day, in the corporate offices of Urine Good Company, CEO Caldwell B. Cladwell is discussing the new fee hikes with Senator Fipp, a politician firmly in Cladwell's pocket, when Cladwell's beautiful daughter, Hope Cladwell, arrives as the UGC's new fax/copy girl. As an introduction, the UGC staff sing a song praising their leader (\"Mr. Cladwell\").\nOfficers Lockstock and Barrel discuss the journey to Urinetown and how it reduces everyone, even the toughest, to screams (\"The Cop Song\"). Hope enters and encounters Bobby, who is distraught over his father's arrest and wonders if he could have done something to prevent it. Hope advises Bobby to follow his heart, and the two realize that they both want a happier world where people can pee for free. United by their belief, they fall in love (\"Follow Your Heart\"). Little Sally asks Officer Lockstock what Urinetown is like, but Lockstock replies that its power lies in its mystery and he cannot flippantly reveal that \"there is no Urinetown, we just kill people\", and that the reveal will not come until Act II, \"with everybody singing and things like that.\"\nThe next day, Cladwell's assistant, Mr. McQueen, announces the new fee hikes set upon the urinals. Bobby concludes that the laws are wrong. Opening the doors of the urinal, despite Ms. Pennywise's protests, he begins a pee-for-free rebellion (\"Look at the Sky\").\nPennywise rushes to the offices of UGC, where she informs Cladwell of the revolution. The two share a moment, but are interrupted by the situation at hand. Cladwell vows to crush the rebellion, frightening Hope, then uses a series of increasingly convoluted metaphors involving killing a bunny to tell Hope that their privilege and responsibility is to oppress the poor (\"Don't Be the Bunny\").\nCladwell, McQueen, Fipp, Pennywise, Lockstock and Barrel arrive at Amenity #9 to snuff out the uprising. Learning that Hope is Cladwell's daughter, Bobby realizes that the only way out of the trap is to kidnap Hope to use as leverage against Cladwell. The rebels make a poor escape with Hope as their hostage. The police give chase, but the slow-motion choreography makes it impossible for the police to catch them. Lockstock vows to catch the poor as he tells the audience to enjoy intermission (\"Act I Finale\").\n\nLockstock welcomes everyone back and tells the audience that the rebels, with their hostage Hope, are in hiding. The rebels wonder what Urinetown is, and two of them, Little Becky Two-Shoes and Hot Blades Harry, explain their theories. Cladwell orders Lockstock to search harder for the rebels, threatening to send everyone to Urinetown if Hope is not found. Bobby and his mother Josephine hand out memos to the other Assistant Custodians, hoping that they will join them. …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Urinetown
 
 *Original musical · opened 20 September 2001 at the Henry Miller's Theatre, New York*
+
+## Summary
+
+Urinetown: The Musical is a satirical comedy musical that premiered in 2001, with music by Mark Hollmann, lyrics by Hollmann and Greg Kotis, and book by Kotis. It satirizes the legal system, capitalism, social irresponsibility, populism, bureaucracy, corporate mismanagement, and municipal politics. The show also parodies musicals such as The Threepenny Opera, Fiddler on the Roof, The Cradle Will Rock and Les Misérables, and the Broadway musical itself as a form.
 
 ## Run
 
@@ -34,8 +979,14 @@ sources:
 | Previewed from | — |
 | Closed | 2004-01-18 |
 | Performances | 965 |
-| Theatre | Henry Miller's Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Henry Miller's Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,13 +1004,19 @@ sources:
 | Old Man Strong / Hot Blades Harry | Ken Jennings |
 | Old Woman / Josephine Strong | Kay Walbye |
 | Penelope Pennywise | Nancy Opel |
-| Performer | Don Richard, Erin Hill, Peter Reardon |
+| Performer | Don Richard |
+| Performer | Erin Hill |
+| Performer | Peter Reardon |
 | Robbie The Stockfish / Business Man #1 | Victor W Hawks |
 | Senator Fipp | John Deyle |
 | Soupy Sue / Cladwell's Secretary | Rachel Coloff |
 | Tiny Tom / Dr. Billeaux | Rick Crom |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -138,16 +1095,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Joan Marcus |
 | theatre owner / operator | The Durst Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 125 |
+| First report | 2001-09-02 |
+| Last report | 2004-01-18 |
+| Total gross | $34,815,864 |
+| Paid attendance | 524,188 |
+| Reported performances | 965 |
+| Average ticket | $66.42 |
+| Average capacity | 83.7% |
+| Best week | 2001-12-30 · $442,338 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Officer Lockstock, a policeman, grimly welcomes the audience, assisted by the street urchin Little Sally. According to the pair, a twenty-year drought has caused a terrible water shortage, making private toilets unthinkable. All restroom activities are done in public toilets (Public Amenities) controlled by a megacorporation called "Urine Good Company" (referred to as the UGC). To control water consumption, citizens have to pay to use the Amenities ("Too Much Exposition"). There are harsh laws ensuring that people pay to urinate, and if the laws are broken, the offender is sent to a place called "Urinetown", never to return.
+The oppressed masses huddle in line at the poorest, filthiest urinal in town, Public Amenity #9, which is run by the rigid, harshly authoritarian Penelope Pennywise and her assistant, dashing young everyman Bobby Strong. Trouble ensues when Bobby's father Joseph "Old Man" Strong, unable to afford his daily urinal admission, asks Pennywise to let him go for free "just this once." After Old Man Strong's plea is dismissed ("It's a Privilege to Pee"), he urinates on the street, and Officers Lockstock and Barrel soon arrest him and escort him off to Urinetown ("It's a Privilege to Pee (Reprise)").
+Later that day, in the corporate offices of Urine Good Company, CEO Caldwell B. Cladwell is discussing the new fee hikes with Senator Fipp, a politician firmly in Cladwell's pocket, when Cladwell's beautiful daughter, Hope Cladwell, arrives as the UGC's new fax/copy girl. As an introduction, the UGC staff sing a song praising their leader ("Mr. Cladwell").
+Officers Lockstock and Barrel discuss the journey to Urinetown and how it reduces everyone, even the toughest, to screams ("The Cop Song"). Hope enters and encounters Bobby, who is distraught over his father's arrest and wonders if he could have done something to prevent it. Hope advises Bobby to follow his heart, and the two realize that they both want a happier world where people can pee for free. United by their belief, they fall in love ("Follow Your Heart"). Little Sally asks Officer Lockstock what Urinetown is like, but Lockstock replies that its power lies in its mystery and he cannot flippantly reveal that "there is no Urinetown, we just kill people", and that the reveal will not come until Act II, "with everybody singing and things like that."
+The next day, Cladwell's assistant, Mr. McQueen, announces the new fee hikes set upon the urinals. Bobby concludes that the laws are wrong. Opening the doors of the urinal, despite Ms. Pennywise's protests, he begins a pee-for-free rebellion ("Look at the Sky").
+Pennywise rushes to the offices of UGC, where she informs Cladwell of the revolution. The two share a moment, but are interrupted by the situation at hand. Cladwell vows to crush the rebellion, frightening Hope, then uses a series of increasingly convoluted metaphors involving killing a bunny to tell Hope that their privilege and responsibility is to oppress the poor ("Don't Be the Bunny").
+Cladwell, McQueen, Fipp, Pennywise, Lockstock and Barrel arrive at Amenity #9 to snuff out the uprising. Learning that Hope is Cladwell's daughter, Bobby realizes that the only way out of the trap is to kidnap Hope to use as leverage against Cladwell. The rebels make a poor escape with Hope as their hostage. The police give chase, but the slow-motion choreography makes it impossible for the police to catch them. Lockstock vows to catch the poor as he tells the audience to enjoy intermission ("Act I Finale").
+
+Lockstock welcomes everyone back and tells the audience that the rebels, with their hostage Hope, are in hiding. The rebels wonder what Urinetown is, and two of them, Little Becky Two-Shoes and Hot Blades Harry, explain their theories. Cladwell orders Lockstock to search harder for the rebels, threatening to send everyone to Urinetown if Hope is not found. Bobby and his mother Josephine hand out memos to the other Assistant Custodians, hoping that they will join them. …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Urinetown](https://en.wikipedia.org/wiki/Urinetown) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

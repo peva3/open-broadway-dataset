@@ -1,30 +1,236 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317841"
 title: "Dear Octopus"
 slug: "dear-octopus-1939"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1939-01-11"
-closing_date: null
-preview_date: null
-performances: 53
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1939-01-11"
+  closing: null
+counts:
+  previews: null
+  performances: 53
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1939-01-11"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Nanny"
+      performer: "Alice Belmore Cliffe"
+      person_id: "3152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gertrude"
+      performer: "Georgia Harvey"
+      person_id: "39722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kathleen (Scrap) Kenton"
+      performer: "Helen Renee"
+      person_id: "45546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edna Randolph"
+      performer: "Ivy Troutman"
+      person_id: "49196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicholas Randolph"
+      performer: "Jack Hawkins"
+      person_id: "50320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace Fenning (Fenny)"
+      performer: "Lillian Gish"
+      person_id: "67383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dora Randolph"
+      performer: "Lucile Watson"
+      person_id: "69836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belle Schlessinger"
+      performer: "Margaret Dale"
+      person_id: "72361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laurel Randolph"
+      performer: "Naomi Campbell"
+      person_id: "83662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hugh Randolph"
+      performer: "Peter Robinson"
+      person_id: "89403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hilda Randolph"
+      performer: "Phyllis Joyce"
+      person_id: "90061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margery Harvey"
+      performer: "Phyllis Povah"
+      person_id: "90093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Randolph"
+      performer: "Reginald Mason"
+      person_id: "92051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kenneth Harvey"
+      performer: "Robert Craven"
+      person_id: "93929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cynthia Randolph"
+      performer: "Rose Hobart"
+      person_id: "96129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gwen (Flouncey) Harvey"
+      performer: "Shirley Poirier"
+      person_id: "99944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William (Bill) Harvey"
+      performer: "Warren Mills"
+      person_id: "109535"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Glen Byam Shaw"
+      person_id: "40912"
+    - department: "design"
+      role: "scenic designer"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
+  producers:
+    - role: "producer"
+      name: "John C Wilson"
+      person_id: "57054"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Dear Octopus"
+  url: "https://en.wikipedia.org/wiki/Dear_Octopus"
+  pageid: 28925067
+  match_score: 6
+  summary: "Dear Octopus is a comedy by the playwright and novelist Dodie Smith. It opened at the Queen's Theatre, London on 14 September 1938. On the outbreak of the Second World War in September 1939, the run was halted after 373 performances; after a spell in the provinces in early 1940, the play was brought back to London, and played two further runs there until 31 August 1940.\nThe play depicts the relationships between three generations of a large family. The \"dear octopus\" of the title refers to the family itself, whose tentacles its members can never escape."
+  plot: "As the critics pointed out, there is little plot in the play. The Times summarised the piece thus:\n\nThe fourth generation – or can we have lost count and this is the fifth? – remains unseen and unheard in the night nursery, but the other three are all present and correct. They are assembled to do honour to Charles and Dora's golden wedding, and all the honours are done. In the first act the Randolphs explain themselves in the hall; in the second, laid in the nursery, they explain themselves in greater detail, recalling the past … and in the third act they drink the family toast, proposed by Mr Gielgud, and the lady companion is sought in marriage by the eldest son – Mr Gielgud again."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Dear Octopus
 
 *Unknown · opened 11 January 1939 at the Broadhurst Theatre, New York*
+
+## Summary
+
+Dear Octopus is a comedy by the playwright and novelist Dodie Smith. It opened at the Queen's Theatre, London on 14 September 1938. On the outbreak of the Second World War in September 1939, the run was halted after 373 performances; after a spell in the provinces in early 1940, the play was brought back to London, and played two further runs there until 31 August 1940.
+The play depicts the relationships between three generations of a large family. The "dear octopus" of the title refers to the family itself, whose tentacles its members can never escape.
 
 ## Run
 
@@ -34,8 +240,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 53 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,7 +271,15 @@ sources:
 | Nicholas Randolph | Jack Hawkins |
 | William (Bill) Harvey | Warren Mills |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,25 +299,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | John C Wilson |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Dodie Smith |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+As the critics pointed out, there is little plot in the play. The Times summarised the piece thus:
+
+The fourth generation – or can we have lost count and this is the fifth? – remains unseen and unheard in the night nursery, but the other three are all present and correct. They are assembled to do honour to Charles and Dora's golden wedding, and all the honours are done. In the first act the Randolphs explain themselves in the hall; in the second, laid in the nursery, they explain themselves in greater detail, recalling the past … and in the third act they drink the family toast, proposed by Mr Gielgud, and the lady companion is sought in marriage by the eldest son – Mr Gielgud again.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Dear Octopus](https://en.wikipedia.org/wiki/Dear_Octopus) (CC BY-SA).

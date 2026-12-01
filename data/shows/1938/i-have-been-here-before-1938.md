@@ -1,30 +1,159 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315048"
 title: "I Have Been Here Before"
 slug: "i-have-been-here-before-1938"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1938-10-13"
-closing_date: null
-preview_date: null
-performances: 20
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Guild Theatre"
-  city: "New York"
-  id: "7024"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1938-10-13"
+  closing: null
+counts:
+  previews: null
+  performances: 20
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Guild Theatre"
+      city: "New York"
+      start: "1938-10-13"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sally Pratt"
+      performer: "Eileen Beldon"
+      person_id: "28723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oliver Farrant"
+      performer: "Eric Portman"
+      person_id: "31228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Goertier"
+      performer: "Ernst Deutsch"
+      person_id: "31664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Shipley"
+      performer: "Harry Rousby"
+      person_id: "44355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janet Ormund"
+      performer: "Lydia Sherwood"
+      person_id: "70318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Ormund"
+      performer: "Wilfrid Lawson"
+      person_id: "109893"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Lewis Allen"
+      person_id: "66985"
+    - department: "design"
+      role: "scenic designer"
+      name: "Laurence Irving"
+      person_id: "65128"
+  producers:
+    - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "I Have Been Here Before"
+  url: "https://en.wikipedia.org/wiki/I_Have_Been_Here_Before"
+  pageid: 30992275
+  match_score: 4
+  summary: "I Have Been Here Before is a play by J. B. Priestley, first produced by Lewis Casson at the Royalty Theatre, London, on 22 September 1937.\nThe play is one of Priestley's Time Plays, and in 1947, the script was republished in a Pan Books paperback titled Three Time-Plays, collected with the author's Dangerous Corner and Time and the Conways."
+  plot: "It is set at an inn on the Yorkshire moors. Hotelier Walter Ormond and daughter Janet are looking forward to a busy few days. One guest has already arrived, Oliver Farrant, a headmaster on leave. Oliver falls for Janet. Three women are expected. Dr Gortler, a professor driven into exile by the Nazis, arrives. Dr Gortler knows about their past and has a way of controlling their future."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # I Have Been Here Before
 
 *Unknown · opened 13 October 1938 at the Guild Theatre, New York*
+
+## Summary
+
+I Have Been Here Before is a play by J. B. Priestley, first produced by Lewis Casson at the Royalty Theatre, London, on 22 September 1937.
+The play is one of Priestley's Time Plays, and in 1947, the script was republished in a Pan Books paperback titled Three Time-Plays, collected with the author's Dangerous Corner and Time and the Conways.
 
 ## Run
 
@@ -34,8 +163,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 20 |
-| Theatre | Guild Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Guild Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,7 +183,15 @@ sources:
 | Sam Shipley | Harry Rousby |
 | Walter Ormund | Wilfrid Lawson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -68,25 +211,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Gilbert Miller |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | JB Priestley |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+It is set at an inn on the Yorkshire moors. Hotelier Walter Ormond and daughter Janet are looking forward to a busy few days. One guest has already arrived, Oliver Farrant, a headmaster on leave. Oliver falls for Janet. Three women are expected. Dr Gortler, a professor driven into exile by the Nazis, arrives. Dr Gortler knows about their past and has a way of controlling their future.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [I Have Been Here Before](https://en.wikipedia.org/wiki/I_Have_Been_Here_Before) (CC BY-SA).

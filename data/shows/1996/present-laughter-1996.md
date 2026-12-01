@@ -1,30 +1,380 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324448"
 title: "Present Laughter"
 slug: "present-laughter-1996"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1996-11-18"
-closing_date: "1997-04-20"
-preview_date: null
-performances: 175
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Walter Kerr Theatre"
-  city: "New York"
-  id: "5537"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1996-11-18"
+  closing: "1997-04-20"
+counts:
+  previews: null
+  performances: 175
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Walter Kerr Theatre"
+      city: "New York"
+      start: "1996-11-18"
+      end: "1997-04-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Liz Essendine"
+      performer: "Allison Janney"
+      person_id: "3868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joanna Lyppiatt"
+      performer: "Caroline Seymour"
+      person_id: "14962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morris Dixon"
+      performer: "David Cale"
+      person_id: "21591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Garry Essendine"
+      performer: "Frank Langella"
+      person_id: "35664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Saltburn"
+      performer: "Gayton Scott"
+      person_id: "37860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Lyppiatt"
+      performer: "Jeff Weiss"
+      person_id: "54240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Garry Essendine"
+      performer: "John Wojda"
+      person_id: "58854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Saltburn"
+      performer: "Judith Roberts"
+      person_id: "60727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roland Maule"
+      performer: "K L Marks"
+      person_id: "61654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daphne Stillington"
+      performer: "Kellie Overbey"
+      person_id: "63065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monica Reed"
+      performer: "Lisa Emery"
+      person_id: "67980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Erikson"
+      performer: "Margaret Sophie Stein"
+      person_id: "72664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daphne Stillington"
+      performer: "Orlagh Cassidy"
+      person_id: "86145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred"
+      performer: "Steve Ross"
+      person_id: "101581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Erikson"
+      performer: "Susan Pellegrino"
+      person_id: "102158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roland Maule"
+      performer: "Tim Hopper"
+      person_id: "104955"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Scott Elliott"
+      person_id: "98959"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "scenic designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "sound designer"
+      name: "Raymond D Schilke"
+      person_id: "91695"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Anita Waxman"
+      person_id: "5162"
+  crew:
+    - role: "production stage manager"
+      name: "Barnaby Harris"
+      person_id: "8450"
+    - role: "stage manager"
+      name: "John J Harmon"
+      person_id: "57802"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1996-10-27"
+  last_week: "1997-04-20"
+  weeks: 26
+  total_gross: 4334972
+  total_attendance: 133335
+  total_performances: 175
+  average_ticket: 32.51
+  average_capacity_pct: 70.5
+  best_week: "1996-12-29"
+  best_week_gross: 223064
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1996-10-27"
+      gross: 76085
+      attendance: 3502
+      capacity_pct: 93.54
+      performances: 0
+    - week: "1996-11-03"
+      gross: 164755
+      attendance: 5680
+      capacity_pct: 75.85
+      performances: 0
+    - week: "1996-11-10"
+      gross: 190539
+      attendance: 6241
+      capacity_pct: 83.35
+      performances: 0
+    - week: "1996-11-17"
+      gross: 190455
+      attendance: 6437
+      capacity_pct: 85.96
+      performances: 0
+    - week: "1996-11-24"
+      gross: 113220
+      attendance: 2760
+      capacity_pct: 42.12
+      performances: 7
+    - week: "1996-12-01"
+      gross: 175737
+      attendance: 4252
+      capacity_pct: 56.78
+      performances: 8
+    - week: "1996-12-08"
+      gross: 205602
+      attendance: 5193
+      capacity_pct: 69.35
+      performances: 8
+    - week: "1996-12-15"
+      gross: 178568
+      attendance: 4809
+      capacity_pct: 64.22
+      performances: 8
+    - week: "1996-12-22"
+      gross: 152454
+      attendance: 4450
+      capacity_pct: 59.43
+      performances: 8
+    - week: "1996-12-29"
+      gross: 223064
+      attendance: 5487
+      capacity_pct: 73.28
+      performances: 8
+    - week: "1997-01-05"
+      gross: 193340
+      attendance: 4955
+      capacity_pct: 66.17
+      performances: 8
+    - week: "1997-01-12"
+      gross: 170707
+      attendance: 5050
+      capacity_pct: 67.44
+      performances: 8
+    - week: "1997-01-19"
+      gross: 181797
+      attendance: 5425
+      capacity_pct: 72.45
+      performances: 8
+    - week: "1997-01-26"
+      gross: 162318
+      attendance: 4985
+      capacity_pct: 66.57
+      performances: 8
+    - week: "1997-02-02"
+      gross: 167653
+      attendance: 5067
+      capacity_pct: 67.67
+      performances: 8
+    - week: "1997-02-09"
+      gross: 161093
+      attendance: 5367
+      capacity_pct: 71.67
+      performances: 8
+    - week: "1997-02-16"
+      gross: 218866
+      attendance: 6085
+      capacity_pct: 81.26
+      performances: 8
+    - week: "1997-02-23"
+      gross: 189735
+      attendance: 6169
+      capacity_pct: 82.39
+      performances: 8
+    - week: "1997-03-02"
+      gross: 142139
+      attendance: 4537
+      capacity_pct: 60.59
+      performances: 8
+    - week: "1997-03-09"
+      gross: 150636
+      attendance: 4724
+      capacity_pct: 63.09
+      performances: 8
+    - week: "1997-03-16"
+      gross: 154010
+      attendance: 5140
+      capacity_pct: 68.64
+      performances: 8
+    - week: "1997-03-23"
+      gross: 161267
+      attendance: 5686
+      capacity_pct: 75.93
+      performances: 8
+    - week: "1997-03-30"
+      gross: 173000
+      attendance: 6034
+      capacity_pct: 80.58
+      performances: 8
+    - week: "1997-04-06"
+      gross: 132066
+      attendance: 4826
+      capacity_pct: 64.45
+      performances: 8
+    - week: "1997-04-13"
+      gross: 128614
+      attendance: 4485
+      capacity_pct: 59.9
+      performances: 8
+    - week: "1997-04-20"
+      gross: 177252
+      attendance: 5989
+      capacity_pct: 79.98
+      performances: 8
+wikipedia:
+  title: "Present Laughter"
+  url: "https://en.wikipedia.org/wiki/Present_Laughter"
+  pageid: 877129
+  match_score: 4
+  summary: "Present Laughter is a comic play written by Noël Coward in 1939, but not produced until 1942, because the Second World War began while it was in rehearsal, and the West End theatres closed. The title is drawn from a song in Shakespeare's Twelfth Night that urges carpe diem (\"present mirth hath present laughter\"). The play has been frequently revived in Britain, the US and beyond.\nThe plot depicts a few days in the life of the successful and self-obsessed light comedy actor Garry Essendine as he prepares to travel for a touring commitment in Africa. Amid a series of events bordering on farce, Garry has to deal with women who want to seduce him, placate both his long-suffering secretary and his wife, cope with a crazed young playwright, and overcome his impending mid-life crisis (he has recently turned forty). The character is a caricature of the author's real-life persona, as Coward acknowledged.\nCoward starred as Garry during the original run, which began with a long provincial tour to accommodate wartime audiences. He reprised the role in the first British revival and later in the United States and Paris. Subsequent productions have featured Albert Finney, Peter O'Toole, Donald …"
+  plot: "All three acts of the play are set in Garry Essendine's London flat. He is a successful West End actor, who has just turned forty."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Present Laughter
 
 *Revival play · opened 18 November 1996 at the Walter Kerr Theatre, New York*
+
+## Summary
+
+Present Laughter is a comic play written by Noël Coward in 1939, but not produced until 1942, because the Second World War began while it was in rehearsal, and the West End theatres closed. The title is drawn from a song in Shakespeare's Twelfth Night that urges carpe diem ("present mirth hath present laughter"). The play has been frequently revived in Britain, the US and beyond.
+The plot depicts a few days in the life of the successful and self-obsessed light comedy actor Garry Essendine as he prepares to travel for a touring commitment in Africa. Amid a series of events bordering on farce, Garry has to deal with women who want to seduce him, placate both his long-suffering secretary and his wife, cope with a crazed young playwright, and overcome his impending mid-life crisis (he has recently turned forty). The character is a caricature of the author's real-life persona, as Coward acknowledged.
+Coward starred as Garry during the original run, which began with a long provincial tour to accommodate wartime audiences. He reprised the role in the first British revival and later in the United States and Paris. Subsequent productions have featured Albert Finney, Peter O'Toole, Donald …
 
 ## Run
 
@@ -34,26 +384,45 @@ sources:
 | Previewed from | — |
 | Closed | 1997-04-20 |
 | Performances | 175 |
-| Theatre | Walter Kerr Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Walter Kerr Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Daphne Stillington | Kellie Overbey, Orlagh Cassidy |
+| Daphne Stillington | Kellie Overbey |
+| Daphne Stillington | Orlagh Cassidy |
 | Fred | Steve Ross |
-| Garry Essendine | Frank Langella, John Wojda |
+| Garry Essendine | Frank Langella |
+| Garry Essendine | John Wojda |
 | Henry Lyppiatt | Jeff Weiss |
 | Joanna Lyppiatt | Caroline Seymour |
-| Lady Saltburn | Gayton Scott, Judith Roberts |
+| Lady Saltburn | Gayton Scott |
+| Lady Saltburn | Judith Roberts |
 | Liz Essendine | Allison Janney |
-| Miss Erikson | Margaret Sophie Stein, Susan Pellegrino |
+| Miss Erikson | Susan Pellegrino |
+| Miss Erikson | Margaret Sophie Stein |
 | Monica Reed | Lisa Emery |
 | Morris Dixon | David Cale |
-| Roland Maule | K L Marks, Tim Hopper |
+| Roland Maule | Tim Hopper |
+| Roland Maule | K L Marks |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,6 +458,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Barnaby Harris |
 | stage manager | John J Harmon |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +470,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 26 |
+| First report | 1996-10-27 |
+| Last report | 1997-04-20 |
+| Total gross | $4,334,972 |
+| Paid attendance | 133,335 |
+| Reported performances | 175 |
+| Average ticket | $32.51 |
+| Average capacity | 70.5% |
+| Best week | 1996-12-29 · $223,064 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+All three acts of the play are set in Garry Essendine's London flat. He is a successful West End actor, who has just turned forty.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Present Laughter](https://en.wikipedia.org/wiki/Present_Laughter) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

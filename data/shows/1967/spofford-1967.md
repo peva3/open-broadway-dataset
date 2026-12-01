@@ -1,30 +1,266 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323178"
 title: "Spofford"
 slug: "spofford-1967"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1967-12-14"
-closing_date: "1968-06-08"
-preview_date: null
-performances: 202
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "ANTA Washington Square Theatre"
-  city: "New York"
-  id: "5387"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1967-12-14"
+  closing: "1968-06-08"
+counts:
+  previews: null
+  performances: 202
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "ANTA Washington Square Theatre"
+      city: "New York"
+      start: "1967-12-14"
+      end: "1968-06-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "George"
+      performer: "Alan North"
+      person_id: "1900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Springer"
+      performer: "Audra Lindley"
+      person_id: "7580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Beausigneur"
+      performer: "Barbara Britton"
+      person_id: "8151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Customer"
+      performer: "Carol Ann Lewis"
+      person_id: "14666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Committee Member"
+      performer: "Charles Maggiore"
+      person_id: "16682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hopwood"
+      performer: "Ian Martin"
+      person_id: "47939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Jan DeVries"
+      person_id: "52386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tad"
+      performer: "Jeffrey Weiss"
+      person_id: "54367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gowan McGland"
+      performer: "Jerome Dempsey"
+      person_id: "54795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Crane"
+      performer: "Joen Arliss"
+      person_id: "56638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gromler"
+      performer: "Joseph Boland"
+      person_id: "59432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spofford"
+      performer: "Melvyn Douglas"
+      person_id: "78186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Customer"
+      performer: "Oceana Briggs"
+      person_id: "85643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geneva"
+      performer: "Penelope Windust"
+      person_id: "88762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Punck"
+      performer: "Pert Kelton"
+      person_id: "88957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tad"
+      performer: "Robert Tananis"
+      person_id: "94876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mare"
+      performer: "Tresa Hughes"
+      person_id: "106122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pycraft"
+      performer: "Wallace Rooney"
+      person_id: "108848"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Jerry Douglas"
+      person_id: "54919"
+    - department: "design"
+      role: "lighting designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "associate designer"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - department: "design"
+      role: "costume designer"
+      name: "Winn Morton"
+      person_id: "111991"
+  producers:
+    - role: "producer (in association with)"
+      name: "James Riley"
+      person_id: "52090"
+    - role: "producer"
+      name: "Zev Bufman"
+      person_id: "112585"
+  crew:
+    - role: "production stage manager"
+      name: "Edward Julien"
+      person_id: "28029"
+    - role: "assistant stage manager"
+      name: "Jan DeVries"
+      person_id: "52386"
+    - role: "stage manager"
+      name: "Lola Shumlin"
+      person_id: "68439"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Spofford (play)"
+  url: "https://en.wikipedia.org/wiki/Spofford_%28play%29"
+  pageid: 39683801
+  match_score: 13
+  summary: "Spofford is a 1967 play based on episodes from the novel Reuben, Reuben by Peter DeVries. Melvyn Douglas appeared in the original Broadway run. The play was written and directed by Herman Shumlin. It was the one play written by Shumlin, who was known for his work as a producer and director.\nThe play was profiled in the William Goldman book The Season: A Candid Look at Broadway. The show ran for 202 performances, which Goldman put down to Douglas and some decent reviews. According to Goldman, \"Someone who had been with the production all the way\" felt the play was \"too literary... but the critics loved Douglas and forgave us. The play’s too damn dull for raves. We got the best notices we could, and even though they were good, a certain seepage of dullness crept out. Face it; we were lucky.” \nGoldman added the production \"is a perfect example of what makes Broadway such a crap game. It was a bore, but it had a nice job by Douglas, so there were at least two possible reactions. You could have said, “A nice job by Douglas can’t save Spofford from being a bore”; or you could have said, as the critics tended to, “Douglas makes Spofford a gentle, pleasant evening in the theatre.” These …"
+  plot: "A Connecticut chicken farmer decides to find out about the rich."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Spofford
 
 *Original play · opened 14 December 1967 at the ANTA Washington Square Theatre, New York*
+
+## Summary
+
+Spofford is a 1967 play based on episodes from the novel Reuben, Reuben by Peter DeVries. Melvyn Douglas appeared in the original Broadway run. The play was written and directed by Herman Shumlin. It was the one play written by Shumlin, who was known for his work as a producer and director.
+The play was profiled in the William Goldman book The Season: A Candid Look at Broadway. The show ran for 202 performances, which Goldman put down to Douglas and some decent reviews. According to Goldman, "Someone who had been with the production all the way" felt the play was "too literary... but the critics loved Douglas and forgave us. The play’s too damn dull for raves. We got the best notices we could, and even though they were good, a certain seepage of dullness crept out. Face it; we were lucky.” 
+Goldman added the production "is a perfect example of what makes Broadway such a crap game. It was a bore, but it had a nice job by Douglas, so there were at least two possible reactions. You could have said, “A nice job by Douglas can’t save Spofford from being a bore”; or you could have said, as the critics tended to, “Douglas makes Spofford a gentle, pleasant evening in the theatre.” These …
 
 ## Run
 
@@ -34,8 +270,14 @@ sources:
 | Previewed from | — |
 | Closed | 1968-06-08 |
 | Performances | 202 |
-| Theatre | ANTA Washington Square Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | ANTA Washington Square Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,9 +299,18 @@ sources:
 | Pycraft | Wallace Rooney |
 | Second Customer | Oceana Briggs |
 | Spofford | Melvyn Douglas |
-| Tad | Jeffrey Weiss, Robert Tananis |
+| Tad | Jeffrey Weiss |
+| Tad | Robert Tananis |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -96,23 +347,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Edward Julien |
 | stage manager | Lola Shumlin |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Herman Shumlin |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A Connecticut chicken farmer decides to find out about the rich.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Spofford (play)](https://en.wikipedia.org/wiki/Spofford_%28play%29) (CC BY-SA).

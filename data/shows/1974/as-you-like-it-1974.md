@@ -1,25 +1,283 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322150"
 title: "As You Like It"
 slug: "as-you-like-it-1974"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1974-12-03"
-closing_date: "1974-12-08"
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Mark Hellinger Theatre"
-  city: "New York"
-  id: "5053"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1974-12-03"
+  closing: "1974-12-08"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Mark Hellinger Theatre"
+      city: "New York"
+      start: "1974-12-03"
+      end: "1974-12-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Adam Kurakin"
+      person_id: "801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Andrew Johns"
+      person_id: "4728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adam"
+      performer: "Blake Butler"
+      person_id: "11709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phoebe"
+      performer: "Christopher Neame"
+      person_id: "18124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Christopher Robb"
+      person_id: "18143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oliver"
+      performer: "David Howey"
+      person_id: "21863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Mace"
+      person_id: "22024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Celia"
+      performer: "David Schofield"
+      person_id: "22255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Le Beau"
+      performer: "Dennis Edwards"
+      person_id: "23033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Silvius"
+      performer: "Geoffrey Burridge"
+      person_id: "38186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederick"
+      performer: "Gilbert Wynne"
+      person_id: "40517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Audrey"
+      performer: "Gordon Kaye"
+      person_id: "41303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosalind"
+      performer: "Gregory Floy"
+      person_id: "41965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hymen"
+      performer: "Ian Hanson"
+      person_id: "47919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jeff Murray"
+      person_id: "54207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Dallimore"
+      person_id: "57222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles"
+      performer: "John Flint"
+      person_id: "57462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corin"
+      performer: "John Gay"
+      person_id: "57539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacques"
+      performer: "John Nettleton"
+      person_id: "58232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke"
+      performer: "Michael Beint"
+      person_id: "78457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Touchstone"
+      performer: "Nigel Hawthorne"
+      person_id: "84815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orlando"
+      performer: "Paul Hastings"
+      person_id: "87679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Raymund Dring"
+      person_id: "91829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rod Willmott"
+      person_id: "95274"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Clifford Williams"
+      person_id: "19124"
+    - department: "design"
+      role: "costume designer"
+      name: "Ralph Koltai"
+      person_id: "91100"
+    - department: "design"
+      role: "lighting designer"
+      name: "Robert Ornbo"
+      person_id: "94623"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (in association with)"
+      name: "Diana Shumlin"
+      person_id: "23320"
+    - role: "producer"
+      name: "S Hurok"
+      person_id: "97617"
+  crew:
+    - role: "production stage manager"
+      name: "Robert Findlay"
+      person_id: "94097"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # As You Like It
@@ -34,8 +292,14 @@ sources:
 | Previewed from | — |
 | Closed | 1974-12-08 |
 | Performances | 8 |
-| Theatre | Mark Hellinger Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Mark Hellinger Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,7 +311,14 @@ sources:
 | Charles | John Flint |
 | Corin | John Gay |
 | Duke | Michael Beint |
-| Ensemble | Adam Kurakin, Andrew Johns, Christopher Robb, David Mace, Jeff Murray, John Dallimore, Raymund Dring, Rod Willmott |
+| Ensemble | Christopher Robb |
+| Ensemble | David Mace |
+| Ensemble | Andrew Johns |
+| Ensemble | Jeff Murray |
+| Ensemble | John Dallimore |
+| Ensemble | Adam Kurakin |
+| Ensemble | Raymund Dring |
+| Ensemble | Rod Willmott |
 | Frederick | Gilbert Wynne |
 | Hymen | Ian Hanson |
 | Jacques | John Nettleton |
@@ -59,7 +330,15 @@ sources:
 | Silvius | Geoffrey Burridge |
 | Touchstone | Nigel Hawthorne |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,23 +368,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Robert Findlay |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | William Shakespeare |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

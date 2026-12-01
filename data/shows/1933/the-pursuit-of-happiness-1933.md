@@ -1,25 +1,181 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316400"
 title: "The Pursuit of Happiness"
 slug: "the-pursuit-of-happiness-1933"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1933-10-09"
-closing_date: null
-preview_date: null
-performances: 252
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Avon Theatre"
-  city: "New York"
-  id: "7325"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1933-10-09"
+  closing: null
+counts:
+  previews: null
+  performances: 252
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Avon Theatre"
+      city: "New York"
+      start: "1933-10-09"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Captain Aaron Kirkland"
+      performer: "Charles Waldron"
+      person_id: "17114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Son of Liberty"
+      performer: "David Hart"
+      person_id: "21822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meg"
+      performer: "Dennie Moore"
+      person_id: "22993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Comfort Kirkland"
+      performer: "Eleanor Hicks"
+      person_id: "29070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Mortimer Sherwood"
+      performer: "Hunter Gardner"
+      person_id: "47805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mose"
+      performer: "Oscar Polk"
+      person_id: "86258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prudence Kirkland"
+      performer: "Peggy Conklin"
+      person_id: "88512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Son of Liberty"
+      performer: "R G Kirchner"
+      person_id: "90668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thaddeus Jennings"
+      performer: "Raymond Walburn"
+      person_id: "91818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Lyman Banks"
+      performer: "Seth Arnold"
+      person_id: "99330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max Christman"
+      performer: "Tonio Selwart"
+      person_id: "105827"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Miriam Doyle"
+      person_id: "80389"
+    - department: "design"
+      role: "scenic designer"
+      name: "Livingston Platt"
+      person_id: "68124"
+  producers:
+    - role: "producer"
+      name: "Inc. Laurence Rivers"
+      person_id: "65139"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Pursuit of Happiness
@@ -34,8 +190,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 252 |
-| Theatre | Avon Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Avon Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,10 +211,19 @@ sources:
 | Mose | Oscar Polk |
 | Prudence Kirkland | Peggy Conklin |
 | Reverend Lyman Banks | Seth Arnold |
-| Son of Liberty | David Hart, R G Kirchner |
+| Son of Liberty | David Hart |
+| Son of Liberty | R G Kirchner |
 | Thaddeus Jennings | Raymond Walburn |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -72,19 +243,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Inc. Laurence Rivers |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

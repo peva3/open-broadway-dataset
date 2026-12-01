@@ -1,30 +1,240 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11509"
 title: "Butley"
 slug: "butley-1972"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1972-10-31"
-closing_date: "1973-02-24"
-preview_date: null
-performances: 135
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1972-10-31"
+  closing: "1973-02-24"
+counts:
+  previews: null
+  performances: 135
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1972-10-31"
+      end: "1973-02-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ben Butley"
+      performer: "Alan Bates"
+      person_id: "1758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Heasman"
+      performer: "Andrea Stonorov"
+      person_id: "4602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edna Shaft"
+      performer: "Barbara Lester"
+      person_id: "8291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Gardner"
+      performer: "Christopher Hastings"
+      person_id: "18089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Gardner"
+      performer: "David Leary"
+      person_id: "21972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Heasman"
+      performer: "Geraldine Sherman"
+      person_id: "40010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph Keyston"
+      performer: "Hayward Morse"
+      person_id: "44698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne Butley"
+      performer: "Holland Taylor"
+      person_id: "47123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reg Nuttall"
+      performer: "Roger Newman"
+      person_id: "95436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Butley"
+      performer: "Ron Randell"
+      person_id: "95677"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant director"
+      name: "Michael Matthews"
+      person_id: "78945"
+    - department: "direction"
+      role: "director"
+      name: "Nicholas Martin"
+      person_id: "84592"
+    - department: "design"
+      role: "scenic designer"
+      name: "Alexander Dodge"
+      person_id: "2608"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "assistant wig designer"
+      name: "Carole Morales"
+      person_id: "14874"
+    - department: "design"
+      role: "hair & wig designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "David S Baker"
+      person_id: "22233"
+    - department: "design"
+      role: "lighting designer"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "sound designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Kevin Judge"
+      person_id: "63652"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Michelle Matland"
+      person_id: "79433"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Stephen Boulmetis"
+      person_id: "101207"
+  producers:
+    - role: "producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "exexutive producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "producer (in association with)"
+      name: "Michael Codron"
+      person_id: "78543"
+    - role: "assistant producer"
+      name: "SD Wagner"
+      person_id: "97695"
+    - role: "associate producer"
+      name: "Tommy DeMaio"
+      person_id: "105720"
+  crew:
+    - role: "stage manager"
+      name: "Andrea Stonorov"
+      person_id: "4602"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Butley (play)"
+  url: "https://en.wikipedia.org/wiki/Butley_%28play%29"
+  pageid: 5339017
+  match_score: 8
+  summary: "Butley is a play by Simon Gray set in the office of an English lecturer at a university in London, England.  The title character, a  T. S. Eliot scholar, is an alcoholic who loses his wife and his close friend and colleague – and possibly male lover – on the same day. The action of the dark comedy takes place over several hours on the same day during which he bullies students, friends and colleagues while falling apart at the seams. The play won the 1971 Evening Standard Award for Best Play."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Butley
 
 *Original play · opened 31 October 1972 at the Morosco Theatre, New York*
+
+## Summary
+
+Butley is a play by Simon Gray set in the office of an English lecturer at a university in London, England.  The title character, a  T. S. Eliot scholar, is an alcoholic who loses his wife and his close friend and colleague – and possibly male lover – on the same day. The action of the dark comedy takes place over several hours on the same day during which he bullies students, friends and colleagues while falling apart at the seams. The play won the 1971 Evening Standard Award for Best Play.
 
 ## Run
 
@@ -34,22 +244,39 @@ sources:
 | Previewed from | — |
 | Closed | 1973-02-24 |
 | Performances | 135 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Anne Butley | Holland Taylor |
-| Ben Butley | Alan Bates, Ron Randell |
+| Ben Butley | Alan Bates |
+| Ben Butley | Ron Randell |
 | Edna Shaft | Barbara Lester |
 | Joseph Keyston | Hayward Morse |
-| Miss Heasman | Andrea Stonorov, Geraldine Sherman |
-| Mr. Gardner | Christopher Hastings, David Leary |
+| Miss Heasman | Geraldine Sherman |
+| Miss Heasman | Andrea Stonorov |
+| Mr. Gardner | Christopher Hastings |
+| Mr. Gardner | David Leary |
 | Reg Nuttall | Roger Newman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -97,6 +324,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Andrea Stonorov |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -104,17 +335,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | dialect coach | Stephen Gabis |
 | playwright | Simon Gray |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Butley (play)](https://en.wikipedia.org/wiki/Butley_%28play%29) (CC BY-SA).

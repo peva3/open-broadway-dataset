@@ -1,30 +1,309 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330871"
 title: "The Cripple of Inishmaan"
 slug: "the-cripple-of-inishmaan-2014"
+aliases: []
 show_type: null
 production_type: "revival"
-opening_date: "2014-04-20"
-closing_date: "2014-07-20"
-preview_date: null
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2014-04-20"
+  closing: "2014-07-20"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "2014-04-20"
+      end: "2014-07-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Babbybobby"
+      performer: "Aidan Redmond"
+      person_id: "1435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartley McCormick"
+      performer: "Conor MacNeill"
+      person_id: "19489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Claven"
+      performer: "Daniel Radcliffe"
+      person_id: "21046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "Gary Lilburn"
+      person_id: "37733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eileen Osbourne"
+      performer: "Gillian Hanna"
+      person_id: "40558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen McCormick"
+      performer: "Helen Cespedes"
+      person_id: "45064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate Osbourne"
+      performer: "Ingrid Craigie"
+      person_id: "48297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy"
+      performer: "Josh Salt"
+      person_id: "60324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mammy"
+      performer: "June Watson"
+      person_id: "61516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mammy"
+      performer: "Leslie Lyles"
+      person_id: "66723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Babbybobby"
+      performer: "Padraic Delaney"
+      person_id: "86553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnnypateenmike"
+      performer: "Pat Shortt"
+      person_id: "86865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen McCormick"
+      performer: "Sarah Greene"
+      person_id: "98730"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer and sound design"
+      name: "Alex Baranowski"
+      person_id: "2452"
+    - department: "direction"
+      role: "director"
+      name: "Michael Grandage"
+      person_id: "78724"
+    - department: "direction"
+      role: "associate director"
+      name: "Timothy Koch"
+      person_id: "105075"
+    - department: "design"
+      role: "hair and makeup design"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "scenic and costume design"
+      name: "Christopher Oram"
+      person_id: "18129"
+    - department: "design"
+      role: "lighting design"
+      name: "Paule Constable"
+      person_id: "88198"
+  producers:
+    - role: "associate producer"
+      name: "Just+For+Laughs+Theatricals"
+      person_id: "61553"
+    - role: "producer"
+      name: "Zeilinger Productions"
+      person_id: "112536"
+  crew: []
+  orchestra:
+    - instrument: "producer (chairman, the shubert organization)"
+      performer: "Philip J Smith"
+      person_id: "89752"
+      chair: null
+    - instrument: "producer (president, the shubert organization)"
+      performer: "Robert E Wankel"
+      person_id: "94036"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2014-04-13"
+  last_week: "2014-07-20"
+  weeks: 15
+  total_gross: 7845617
+  total_attendance: 94219
+  total_performances: 105
+  average_ticket: 83.27
+  average_capacity_pct: 78.1
+  best_week: "2014-07-20"
+  best_week_gross: 740711
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2014-04-13"
+      gross: 155234
+      attendance: 2133
+      capacity_pct: 99.39
+      performances: 0
+    - week: "2014-04-20"
+      gross: 463064
+      attendance: 8212
+      capacity_pct: 95.67
+      performances: 1
+    - week: "2014-04-27"
+      gross: 579630
+      attendance: 7535
+      capacity_pct: 87.78
+      performances: 8
+    - week: "2014-05-04"
+      gross: 493595
+      attendance: 5682
+      capacity_pct: 66.19
+      performances: 8
+    - week: "2014-05-11"
+      gross: 571593
+      attendance: 6309
+      capacity_pct: 73.5
+      performances: 8
+    - week: "2014-05-18"
+      gross: 563894
+      attendance: 6514
+      capacity_pct: 75.89
+      performances: 8
+    - week: "2014-05-25"
+      gross: 614925
+      attendance: 6871
+      capacity_pct: 80.04
+      performances: 8
+    - week: "2014-06-01"
+      gross: 502637
+      attendance: 5850
+      capacity_pct: 68.15
+      performances: 8
+    - week: "2014-06-08"
+      gross: 546947
+      attendance: 6094
+      capacity_pct: 70.99
+      performances: 8
+    - week: "2014-06-15"
+      gross: 515389
+      attendance: 5776
+      capacity_pct: 67.29
+      performances: 8
+    - week: "2014-06-22"
+      gross: 502457
+      attendance: 5677
+      capacity_pct: 66.13
+      performances: 8
+    - week: "2014-06-29"
+      gross: 531522
+      attendance: 6094
+      capacity_pct: 70.99
+      performances: 8
+    - week: "2014-07-06"
+      gross: 467389
+      attendance: 5815
+      capacity_pct: 67.74
+      performances: 8
+    - week: "2014-07-13"
+      gross: 596630
+      attendance: 7300
+      capacity_pct: 85.04
+      performances: 8
+    - week: "2014-07-20"
+      gross: 740711
+      attendance: 8357
+      capacity_pct: 97.36
+      performances: 8
+wikipedia:
+  title: "The Cripple of Inishmaan"
+  url: "https://en.wikipedia.org/wiki/The_Cripple_of_Inishmaan"
+  pageid: 5082423
+  match_score: 4
+  summary: "The Cripple of Inishmaan is a dark comedy by Martin McDonagh who links the story to the real life filming of the documentary Man of Aran.\nThe play is set on the small Aran Islands community of Inishmaan (Inis Meáin) off the Western Coast of Ireland in 1934, where the inhabitants are excited to learn of a Hollywood film crew's arrival in neighbouring Inishmore (Inis Mór) to make a documentary about life on the islands.  \"Cripple\" Billy Claven, eager to escape the gossip, poverty and boredom of Inishmaan, vies for a part in the film, and to everyone's surprise, the orphan and outcast gets his chance...or so some believe."
+  plot: "\"Cripple\" Billy Claven is a disabled orphan living with his \"aunts\" Kate and Eileen Osbourne on the Irish island of Inishmaan. He is regularly ridiculed by the locals for his condition and odd habits, in particular his crush Helen, and is the subject of a rumor of his parents. His adoptive aunts comment on his looks and behaviour, but it is strongly implied they care about him and love him. While the townsfolk ridicule him and often behave cruelly towards him, they are not all without sympathy, though it is often well-hidden.\nOne day, Billy learns from Johnnypatteenmike, the local gossiper, that the American filmmaker Robert Flaherty is on a neighboring island filming a documentary about life on the local islands (the 1934 Irish fictional documentary-ethnofiction film Man of Aran). When he learns the Babbybobby Bennet will be transporting Helen and her brother Bartley to Inishmoore, Billy goes to plead with Babbybobby to take him as well. Babbybobby initially refuses, but Billy shows him a letter from Dr. McSharry, who is treating him for his various health problems, which states that he has contracted tuberculosis and has about three months to live. As Babbybobby's wife Annie died of the same illness, he agrees to take Billy on as a passenger. Johnnypateenmike overhears their conversation and demands to see the letter, threatening Babbybobby with divulging his secrets – that he kissed a green-toothed crippled girl in Antrim – to the community. Babbybobby loses his temper and throws stones at his head until Johnnypateenmike promises not to tell anyone what he had heard. The next day, Babbybobby takes Helen, Bartley, and Billy to see the film set. He returns several days later with Helen and Bartley only, informing Billy's aunts that Billy was taken to America for a screen test for a movie about a crippled boy. He gives them Billy's letter, in which Billy claims that if he does not write, it is only because he is happy and working hard.\nA scene of Billy in America plays out, where Billy has quite a long monologue to his long-dead mother, confessing to missing Ireland and getting more and more ill. The scene closes with what looks like Billy dying in the hotel bed.\nTime passes and the newly released Man of Aran comes to Inishmaan. Billy's aunts are convinced Billy forgot about them, Kate even goes a bit crazy and starts talking to a rock (something that has happened to her previously). The rest of the community knows of the letter Billy showed Babbybobby and are sure Billy is at least a month dead since four months have now passed. The screening, happening in the church hall, comes, and all the characters except for McSherry go to watch it. During the movie, the characters alternate between mocking the movie as stupid and boring and unwittingly letting some other characters' secrets slip. By the end of the movie, the aunts learn that Billy must be dead by now and sit there in dismay, only to see Billy return from America. Billy explains he made the whole tuberculosis up to convince Babbybobby to take him to Inishmoore. The scene with his monologue was apparently only Billy practicing his lines for the screen test. He tells his aunts he returned because he missed them, but later tells Bartley it was because they did not want him for the movie. Everyone is happy that Billy is back and slowly leaves the scene, until it is just Billy, who is quickly joined with a menacingly silent Babbybobby. He tries to explain the whole deception to him. Babbybobby does not share the sentiment and beats Billy with a pipe.\nBilly is being tended to by Dr. McSharry in his aunts' shop. McSharry discovers that Billy does, in fact, have tuberculosis, which Johnnypateenmike overhears but Billy makes him promise he will not tell anyone. Johnypateenmike then tells him what he claims was the real story of Billy's parents' death – they drowned the day they got insured, so that Billy would get money for the treatment he required to live. After …"
+  awards_text: "The 2014 Broadway production received six 2014 Tony Award nominations: Best Revival of a Play, Best Performance by an Actress in a Featured Role in a Play (Sarah Greene), Best Scenic Design of a Play (Christopher Oram), Best Lighting Design of a Play\n(Paule Constable), Best Sound Design of a Play (Alex Baranowski) and Best Direction of a Play (Michael Grandage)."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Cripple of Inishmaan
 
 *Revival production · opened 20 April 2014 at the Cort Theatre (Broadway), New York*
+
+## Summary
+
+The Cripple of Inishmaan is a dark comedy by Martin McDonagh who links the story to the real life filming of the documentary Man of Aran.
+The play is set on the small Aran Islands community of Inishmaan (Inis Meáin) off the Western Coast of Ireland in 1934, where the inhabitants are excited to learn of a Hollywood film crew's arrival in neighbouring Inishmore (Inis Mór) to make a documentary about life on the islands.  "Cripple" Billy Claven, eager to escape the gossip, poverty and boredom of Inishmaan, vies for a part in the film, and to everyone's surprise, the orphan and outcast gets his chance...or so some believe.
 
 ## Run
 
@@ -34,25 +313,38 @@ sources:
 | Previewed from | — |
 | Closed | 2014-07-20 |
 | Performances | unknown |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Babbybobby | Aidan Redmond, Padraic Delaney |
+| Babbybobby | Aidan Redmond |
+| Babbybobby | Padraic Delaney |
 | Bartley McCormick | Conor MacNeill |
 | Billy | Josh Salt |
 | Billy Claven | Daniel Radcliffe |
 | Doctor | Gary Lilburn |
 | Eileen Osbourne | Gillian Hanna |
-| Helen McCormick | Helen Cespedes, Sarah Greene |
+| Helen McCormick | Helen Cespedes |
+| Helen McCormick | Sarah Greene |
 | Johnnypateenmike | Pat Shortt |
 | Kate Osbourne | Ingrid Craigie |
-| Mammy | June Watson, Leslie Lyles |
+| Mammy | June Watson |
+| Mammy | Leslie Lyles |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -84,6 +376,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general manager | Ltd. 101 Productions |
 | producer | Zeilinger Productions |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
 ## Orchestra
 
 | Role | Person |
@@ -98,18 +394,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Martin McDonagh |
 | voice and dialect coach | Penny Dyer |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 15 |
+| First report | 2014-04-13 |
+| Last report | 2014-07-20 |
+| Total gross | $7,845,617 |
+| Paid attendance | 94,219 |
+| Reported performances | 105 |
+| Average ticket | $83.27 |
+| Average capacity | 78.1% |
+| Best week | 2014-07-20 · $740,711 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+"Cripple" Billy Claven is a disabled orphan living with his "aunts" Kate and Eileen Osbourne on the Irish island of Inishmaan. He is regularly ridiculed by the locals for his condition and odd habits, in particular his crush Helen, and is the subject of a rumor of his parents. His adoptive aunts comment on his looks and behaviour, but it is strongly implied they care about him and love him. While the townsfolk ridicule him and often behave cruelly towards him, they are not all without sympathy, though it is often well-hidden.
+One day, Billy learns from Johnnypatteenmike, the local gossiper, that the American filmmaker Robert Flaherty is on a neighboring island filming a documentary about life on the local islands (the 1934 Irish fictional documentary-ethnofiction film Man of Aran). When he learns the Babbybobby Bennet will be transporting Helen and her brother Bartley to Inishmoore, Billy goes to plead with Babbybobby to take him as well. Babbybobby initially refuses, but Billy shows him a letter from Dr. McSharry, who is treating him for his various health problems, which states that he has contracted tuberculosis and has about three months to live. As Babbybobby's wife Annie died of the same illness, he agrees to take Billy on as a passenger. Johnnypateenmike overhears their conversation and demands to see the letter, threatening Babbybobby with divulging his secrets – that he kissed a green-toothed crippled girl in Antrim – to the community. Babbybobby loses his temper and throws stones at his head until Johnnypateenmike promises not to tell anyone what he had heard. The next day, Babbybobby takes Helen, Bartley, and Billy to see the film set. He returns several days later with Helen and Bartley only, informing Billy's aunts that Billy was taken to America for a screen test for a movie about a crippled boy. He gives them Billy's letter, in which Billy claims that if he does not write, it is only because he is happy and working hard.
+A scene of Billy in America plays out, where Billy has quite a long monologue to his long-dead mother, confessing to missing Ireland and getting more and more ill. The scene closes with what looks like Billy dying in the hotel bed.
+Time passes and the newly released Man of Aran comes to Inishmaan. Billy's aunts are convinced Billy forgot about them, Kate even goes a bit crazy and starts talking to a rock (something that has happened to her previously). The rest of the community knows of the letter Billy showed Babbybobby and are sure Billy is at least a month dead since four months have now passed. The screening, happening in the church hall, comes, and all the characters except for McSherry go to watch it. During the movie, the characters alternate between mocking the movie as stupid and boring and unwittingly letting some other characters' secrets slip. By the end of the movie, the aunts learn that Billy must be dead by now and sit there in dismay, only to see Billy return from America. Billy explains he made the whole tuberculosis up to convince Babbybobby to take him to Inishmoore. The scene with his monologue was apparently only Billy practicing his lines for the screen test. He tells his aunts he returned because he missed them, but later tells Bartley it was because they did not want him for the movie. Everyone is happy that Billy is back and slowly leaves the scene, until it is just Billy, who is quickly joined with a menacingly silent Babbybobby. He tries to explain the whole deception to him. Babbybobby does not share the sentiment and beats Billy with a pipe.
+Billy is being tended to by Dr. McSharry in his aunts' shop. McSharry discovers that Billy does, in fact, have tuberculosis, which Johnnypateenmike overhears but Billy makes him promise he will not tell anyone. Johnypateenmike then tells him what he claims was the real story of Billy's parents' death – they drowned the day they got insured, so that Billy would get money for the treatment he required to live. After …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Cripple of Inishmaan](https://en.wikipedia.org/wiki/The_Cripple_of_Inishmaan) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

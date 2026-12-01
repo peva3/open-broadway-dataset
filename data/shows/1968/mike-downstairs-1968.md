@@ -1,30 +1,183 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321617"
 title: "Mike Downstairs"
 slug: "mike-downstairs-1968"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1968-04-18"
-closing_date: "1968-04-20"
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hudson Theatre"
-  city: "New York"
-  id: "6076"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1968-04-18"
+  closing: "1968-04-20"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hudson Theatre (Broadway)"
+      city: "New York"
+      start: "1968-04-18"
+      end: "1968-04-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Arnold Soboloff"
+      person_id: "6744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dane Clark"
+      person_id: "20832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Edmond Varrato"
+      person_id: "27266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leonardo Cimino"
+      person_id: "66476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Russell Baker"
+      person_id: "96922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tom Pedi"
+      person_id: "105556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Daprato"
+      person_id: "110472"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Peter Matz"
+      person_id: "89326"
+    - department: "direction"
+      role: "director"
+      name: "Donald Driver"
+      person_id: "24226"
+    - department: "design"
+      role: "scenic designer"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "costume designer"
+      name: "Hal George"
+      person_id: "42888"
+    - department: "design"
+      role: "lighting designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+  producers:
+    - role: "producer"
+      name: "Abe Margolies"
+      person_id: "567"
+  crew:
+    - role: "stage manager"
+      name: "Carol Raymont"
+      person_id: "14807"
+    - role: "production stage manager"
+      name: "William Krot"
+      person_id: "111014"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Mike Downstairs"
+  url: "https://en.wikipedia.org/wiki/Mike_Downstairs"
+  pageid: 39683655
+  match_score: 9
+  summary: "Mike Downstairs is a 1968 American play. It was poorly reviewed and had a short run on its Broadway debut despite starring Dane Clark.\nThe play was also profiled in the William Goldman book The Season: A Candid Look at Broadway. Goldman called it the best of the plays that came out in April of its year. He summaried it as \" a Spinoza-spouting Italian gets upset when the Authorities insist on holding an air-raid drill in preparation for when the Bomb drops, and he is beaten or killed and dragged off stage while all his friends roll around on the floor as the curtain comes down. (The play was a comedy.)\""
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Mike Downstairs
 
 *Original play · opened 18 April 1968 at the Hudson Theatre (Broadway), New York*
+
+## Summary
+
+Mike Downstairs is a 1968 American play. It was poorly reviewed and had a short run on its Broadway debut despite starring Dane Clark.
+The play was also profiled in the William Goldman book The Season: A Candid Look at Broadway. Goldman called it the best of the plays that came out in April of its year. He summaried it as " a Spinoza-spouting Italian gets upset when the Authorities insist on holding an air-raid drill in preparation for when the Bomb drops, and he is beaten or killed and dragged off stage while all his friends roll around on the floor as the curtain comes down. (The play was a comedy.)"
 
 ## Run
 
@@ -34,16 +187,32 @@ sources:
 | Previewed from | — |
 | Closed | 1968-04-20 |
 | Performances | 4 |
-| Theatre | Hudson Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hudson Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Arnold Soboloff, Dane Clark, Edmond Varrato, Leonardo Cimino, Russell Baker, Tom Pedi, William Daprato |
+| Performer | Tom Pedi |
+| Performer | William Daprato |
+| Performer | Dane Clark |
+| Performer | Edmond Varrato |
+| Performer | Leonardo Cimino |
+| Performer | Arnold Soboloff |
+| Performer | Russell Baker |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -78,23 +247,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | William Krot |
 | stage manager | Carol Raymont |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | George Panetta |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Mike Downstairs](https://en.wikipedia.org/wiki/Mike_Downstairs) (CC BY-SA).

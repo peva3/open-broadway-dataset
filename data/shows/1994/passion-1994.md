@@ -1,30 +1,526 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6538"
 title: "Passion"
 slug: "passion-1994"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1994-05-09"
-closing_date: "1995-01-07"
-preview_date: null
-performances: 280
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1994-05-09"
+  closing: "1995-01-07"
+counts:
+  previews: null
+  performances: 280
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1994-05-09"
+      end: "1995-01-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mistress"
+      performer: "Colleen Fitzpatrick"
+      person_id: "19355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Rizzolli"
+      performer: "Cris Groenendaal"
+      person_id: "20037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fosca"
+      performer: "Donna Murphy"
+      person_id: "24471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Torasso"
+      performer: "Francis Ruivivar"
+      person_id: "35077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Augenti"
+      performer: "Frank Lombardi"
+      person_id: "35687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Augenti"
+      performer: "George Dvorsky"
+      person_id: "38637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Augenti"
+      performer: "Gibby Brand"
+      person_id: "40419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Ricci"
+      performer: "Gregg Edelman"
+      person_id: "41933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giorgio"
+      performer: "Jere Shea"
+      person_id: "54697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fosca's Father"
+      performer: "John Leslie Wolfe"
+      person_id: "57980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mistress"
+      performer: "Juliet Lambert"
+      person_id: "61277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fosca's Mother"
+      performer: "Linda Balgord"
+      person_id: "67716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Lombardi"
+      performer: "Marcus Olson"
+      person_id: "72232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara"
+      performer: "Marin Mazzie"
+      person_id: "73897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ludovic"
+      performer: "Matthew Porretta"
+      person_id: "76758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Tambourri"
+      performer: "Tom Aldredge"
+      person_id: "105275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Barri"
+      performer: "William Parry"
+      person_id: "111294"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "associate conductor"
+      name: "Nick Archer"
+      person_id: "84638"
+    - department: "music"
+      role: "conductor"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "direction"
+      role: "director"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "direction"
+      role: "associate director"
+      name: "Jane Comfort"
+      person_id: "52515"
+    - department: "design"
+      role: "scenic designer"
+      name: "Adrianne Lobel"
+      person_id: "1193"
+    - department: "design"
+      role: "lighting designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "sound designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "hair designer"
+      name: "Phyllis Della"
+      person_id: "90032"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+  crew:
+    - role: "production stage manager"
+      name: "Beverley Randolph"
+      person_id: "10917"
+  orchestra:
+    - instrument: "bass"
+      performer: "Judith Sugarman"
+      person_id: "60742"
+      chair: null
+    - instrument: "woodwinds"
+      performer: "Les Scott"
+      person_id: "66611"
+      chair: null
+    - instrument: "horns"
+      performer: "Michael Ishii"
+      person_id: "78784"
+      chair: null
+    - instrument: "keyboard"
+      performer: "Paul Ford"
+      person_id: "87607"
+      chair: null
+    - instrument: "horns/orchestra contractor"
+      performer: "Ron Sell"
+      person_id: "95686"
+      chair: null
+    - instrument: "viola"
+      performer: "Sally Shumway"
+      person_id: "97985"
+      chair: null
+    - instrument: "cello"
+      performer: "Scott Ballantyne"
+      person_id: "98930"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Stu Satalof"
+      person_id: "101802"
+      chair: null
+    - instrument: "percussion/assistant conductor"
+      performer: "Thad Wheeler"
+      person_id: "103634"
+      chair: null
+    - instrument: "violin"
+      performer: "Xin Zhao"
+      person_id: "112194"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1994-03-27"
+  last_week: "1995-01-08"
+  weeks: 42
+  total_gross: 10680035
+  total_attendance: 238899
+  total_performances: 280
+  average_ticket: 44.71
+  average_capacity_pct: 69.1
+  best_week: "1995-01-01"
+  best_week_gross: 373299
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1994-03-27"
+      gross: 117096
+      attendance: 3385
+      capacity_pct: 81.14
+      performances: 0
+    - week: "1994-04-03"
+      gross: 291155
+      attendance: 7109
+      capacity_pct: 85.2
+      performances: 0
+    - week: "1994-04-10"
+      gross: 291636
+      attendance: 7551
+      capacity_pct: 90.5
+      performances: 0
+    - week: "1994-04-17"
+      gross: 286271
+      attendance: 6836
+      capacity_pct: 81.93
+      performances: 0
+    - week: "1994-04-24"
+      gross: 308899
+      attendance: 7082
+      capacity_pct: 84.88
+      performances: 0
+    - week: "1994-05-01"
+      gross: 260526
+      attendance: 5756
+      capacity_pct: 68.98
+      performances: 0
+    - week: "1994-05-08"
+      gross: 286634
+      attendance: 6692
+      capacity_pct: 80.2
+      performances: 0
+    - week: "1994-05-15"
+      gross: 264327
+      attendance: 5549
+      capacity_pct: 66.5
+      performances: 8
+    - week: "1994-05-22"
+      gross: 306377
+      attendance: 6586
+      capacity_pct: 78.93
+      performances: 8
+    - week: "1994-05-29"
+      gross: 278972
+      attendance: 6001
+      capacity_pct: 71.92
+      performances: 8
+    - week: "1994-06-05"
+      gross: 218131
+      attendance: 4599
+      capacity_pct: 55.12
+      performances: 8
+    - week: "1994-06-12"
+      gross: 233578
+      attendance: 4942
+      capacity_pct: 59.23
+      performances: 8
+    - week: "1994-06-19"
+      gross: 274218
+      attendance: 5283
+      capacity_pct: 63.31
+      performances: 8
+    - week: "1994-06-26"
+      gross: 347853
+      attendance: 7348
+      capacity_pct: 88.06
+      performances: 8
+    - week: "1994-07-03"
+      gross: 284786
+      attendance: 6552
+      capacity_pct: 78.52
+      performances: 8
+    - week: "1994-07-10"
+      gross: 205842
+      attendance: 4449
+      capacity_pct: 53.32
+      performances: 8
+    - week: "1994-07-17"
+      gross: 256044
+      attendance: 5675
+      capacity_pct: 68.01
+      performances: 8
+    - week: "1994-07-24"
+      gross: 264378
+      attendance: 5956
+      capacity_pct: 71.38
+      performances: 8
+    - week: "1994-07-31"
+      gross: 259674
+      attendance: 5879
+      capacity_pct: 70.46
+      performances: 8
+    - week: "1994-08-07"
+      gross: 256394
+      attendance: 5892
+      capacity_pct: 70.61
+      performances: 8
+    - week: "1994-08-14"
+      gross: 275419
+      attendance: 6309
+      capacity_pct: 75.61
+      performances: 8
+    - week: "1994-08-21"
+      gross: 265389
+      attendance: 6116
+      capacity_pct: 73.3
+      performances: 8
+    - week: "1994-08-28"
+      gross: 232020
+      attendance: 5473
+      capacity_pct: 65.59
+      performances: 8
+    - week: "1994-09-04"
+      gross: 234572
+      attendance: 5542
+      capacity_pct: 66.42
+      performances: 8
+    - week: "1994-09-11"
+      gross: 211907
+      attendance: 4918
+      capacity_pct: 58.94
+      performances: 8
+    - week: "1994-09-18"
+      gross: 210871
+      attendance: 4542
+      capacity_pct: 54.43
+      performances: 8
+    - week: "1994-09-25"
+      gross: 254249
+      attendance: 5630
+      capacity_pct: 67.47
+      performances: 8
+    - week: "1994-10-02"
+      gross: 232582
+      attendance: 5184
+      capacity_pct: 62.13
+      performances: 8
+    - week: "1994-10-09"
+      gross: 273711
+      attendance: 5933
+      capacity_pct: 71.1
+      performances: 8
+    - week: "1994-10-16"
+      gross: 271513
+      attendance: 6005
+      capacity_pct: 71.97
+      performances: 8
+    - week: "1994-10-23"
+      gross: 258493
+      attendance: 5719
+      capacity_pct: 68.54
+      performances: 8
+    - week: "1994-10-30"
+      gross: 229141
+      attendance: 5016
+      capacity_pct: 60.12
+      performances: 8
+    - week: "1994-11-06"
+      gross: 228035
+      attendance: 5147
+      capacity_pct: 61.69
+      performances: 8
+    - week: "1994-11-13"
+      gross: 242865
+      attendance: 5395
+      capacity_pct: 64.66
+      performances: 8
+    - week: "1994-11-20"
+      gross: 224320
+      attendance: 4834
+      capacity_pct: 57.93
+      performances: 8
+    - week: "1994-11-27"
+      gross: 263336
+      attendance: 5467
+      capacity_pct: 65.52
+      performances: 8
+    - week: "1994-12-04"
+      gross: 238365
+      attendance: 4986
+      capacity_pct: 59.76
+      performances: 8
+    - week: "1994-12-11"
+      gross: 251906
+      attendance: 5366
+      capacity_pct: 64.31
+      performances: 8
+    - week: "1994-12-18"
+      gross: 198748
+      attendance: 4930
+      capacity_pct: 59.08
+      performances: 8
+    - week: "1994-12-25"
+      gross: 127896
+      attendance: 2965
+      capacity_pct: 35.53
+      performances: 8
+    - week: "1995-01-01"
+      gross: 373299
+      attendance: 7558
+      capacity_pct: 90.58
+      performances: 8
+    - week: "1995-01-08"
+      gross: 288607
+      attendance: 6742
+      capacity_pct: 80.8
+      performances: 8
+wikipedia:
+  title: "Passion (musical)"
+  url: "https://en.wikipedia.org/wiki/Passion_%28musical%29"
+  pageid: 536220
+  match_score: 8
+  summary: "Passion is a one-act musical, with music and lyrics by Stephen Sondheim and a book by James Lapine. The story is adapted from Ettore Scola's 1981 film Passione d'Amore, and its source material, Iginio Ugo Tarchetti's 1869 novel Fosca. Central themes include love, sex, obsession, illness, passion, and the nature of beauty and power. Passion is notable as one of the few projects that Sondheim himself conceived, along with Sweeney Todd and Road Show.\nSet in Risorgimento-era Italy, the plot concerns a young soldier and the changes in him brought about by the obsessive love of Fosca, his Colonel's homely, ailing cousin."
+  plot: "The musical is usually presented in one act. An intermission was added only for the London production."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Passion
 
 *Original musical · opened 09 May 1994 at the Plymouth Theatre, New York*
+
+## Summary
+
+Passion is a one-act musical, with music and lyrics by Stephen Sondheim and a book by James Lapine. The story is adapted from Ettore Scola's 1981 film Passione d'Amore, and its source material, Iginio Ugo Tarchetti's 1869 novel Fosca. Central themes include love, sex, obsession, illness, passion, and the nature of beauty and power. Passion is notable as one of the few projects that Sondheim himself conceived, along with Sweeney Todd and Road Show.
+Set in Risorgimento-era Italy, the plot concerns a young soldier and the changes in him brought about by the obsessive love of Fosca, his Colonel's homely, ailing cousin.
 
 ## Run
 
@@ -34,8 +530,14 @@ sources:
 | Previewed from | — |
 | Closed | 1995-01-07 |
 | Performances | 280 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,11 +554,18 @@ sources:
 | Lieutenant Torasso | Francis Ruivivar |
 | Ludovic | Matthew Porretta |
 | Major Rizzolli | Cris Groenendaal |
-| Mistress | Colleen Fitzpatrick, Juliet Lambert |
-| Private Augenti | Frank Lombardi, George Dvorsky, Gibby Brand |
+| Mistress | Colleen Fitzpatrick |
+| Mistress | Juliet Lambert |
+| Private Augenti | Frank Lombardi |
+| Private Augenti | George Dvorsky |
+| Private Augenti | Gibby Brand |
 | Sergeant Lombardi | Marcus Olson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -129,16 +638,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Fred Gallo Jr. |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 42 |
+| First report | 1994-03-27 |
+| Last report | 1995-01-08 |
+| Total gross | $10,680,035 |
+| Paid attendance | 238,899 |
+| Reported performances | 280 |
+| Average ticket | $44.71 |
+| Average capacity | 69.1% |
+| Best week | 1995-01-01 · $373,299 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The musical is usually presented in one act. An intermission was added only for the London production.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Passion (musical)](https://en.wikipedia.org/wiki/Passion_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

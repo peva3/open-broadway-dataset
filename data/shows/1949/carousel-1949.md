@@ -1,30 +1,290 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3871"
 title: "Carousel"
 slug: "carousel-1949"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1949-02-22"
-closing_date: "1949-03-05"
-preview_date: null
-performances: 32
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Majestic Theatre"
-  city: "New York"
-  id: "5052"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1949-02-22"
+  closing: "1949-03-05"
+counts:
+  previews: null
+  performances: 32
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Majestic Theatre (Broadway)"
+      city: "New York"
+      start: "1949-02-22"
+      end: "1949-03-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Enoch Snow, Jr."
+      performer: "Anthony Aleo"
+      person_id: "6114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jennie"
+      performer: "Audrey Sabetti"
+      person_id: "7646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arminy Livermore"
+      performer: "Bobra Suiter"
+      person_id: "12359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Starkeeper"
+      performer: "Calvin Thomas"
+      person_id: "14026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nettie Fowler"
+      performer: "Christine Johnson"
+      person_id: "17931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise"
+      performer: "Diane Keith"
+      person_id: "23388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hannah Bentley"
+      performer: "Dusty Worrall"
+      person_id: "25958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Enoch Snow"
+      performer: "Eric Mattson"
+      person_id: "31202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Penny Sinclair"
+      performer: "Evelyn Ross"
+      person_id: "32994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julie Jordan"
+      performer: "Iva Withers"
+      person_id: "49087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heavenly Friend"
+      performer: "Jay Velie"
+      person_id: "53364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virginia Frazer"
+      performer: "Jean Rogers"
+      person_id: "53729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Policeman"
+      performer: "Kenneth Knapp"
+      person_id: "63376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carnival Boy"
+      performer: "Kenneth MacKenzie"
+      person_id: "63399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Mullin"
+      performer: "Louise Larabee"
+      person_id: "69515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carrie Pipperidge"
+      performer: "Margot Moser"
+      person_id: "72887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jigger Craigin"
+      performer: "Mario De Laval"
+      person_id: "73920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "June Girl"
+      performer: "Mavis Ray"
+      person_id: "77282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Policeman"
+      performer: "Richmond Page"
+      person_id: "93304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Bascombe"
+      performer: "Ross Chetwynd"
+      person_id: "96386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Peters"
+      performer: "Ruth Devorin"
+      person_id: "97126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Bigelow"
+      performer: "Stephen Douglass"
+      person_id: "101249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain"
+      performer: "Warren Harr"
+      person_id: "109508"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "direction"
+      role: "choreographer"
+      name: "Agnes De Mille"
+      person_id: "1295"
+    - department: "direction"
+      role: "director"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "costume designer"
+      name: "Miles White"
+      person_id: "79944"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Carousel (musical)"
+  url: "https://en.wikipedia.org/wiki/Carousel_%28musical%29"
+  pageid: 7566
+  match_score: 11
+  summary: "Carousel is the second musical by the team of Richard Rodgers (music) and Oscar Hammerstein II (book and lyrics). The 1945 work was adapted from Ferenc Molnár's 1909 play Liliom, transplanting its Budapest setting to the Maine coastline. The story revolves around carousel barker Billy Bigelow, whose romance with millworker Julie Jordan comes at the price of both their jobs. He participates in a robbery to provide for Julie and their unborn child; after it goes tragically wrong, he is given a chance to make things right. A secondary plot line deals with millworker Carrie Pipperidge and her romance with ambitious fisherman Enoch Snow. The show includes the songs \"If I Loved You\", \"June Is Bustin' Out All Over\" and \"You'll Never Walk Alone\". Richard Rodgers later wrote that Carousel was his favorite of all his musicals.\nFollowing the spectacular success of the first Rodgers and Hammerstein musical, Oklahoma! (1943), the pair sought to collaborate on another piece, knowing that any resulting work would be compared with Oklahoma!, most likely unfavorably. They were initially reluctant to seek the rights to Liliom; Molnár had refused permission for the work to be adapted in the past, …"
+  plot: "Two young female millworkers in 1873 Maine visit the town's carousel after work. One of them, Julie Jordan, attracts the attention of the barker, Billy Bigelow (\"The Carousel Waltz\"). When Julie lets Billy put his arm around her during the ride, Mrs. Mullin, the widowed owner of the carousel, tells Julie never to return. Julie and her friend, Carrie Pipperidge, argue with Mrs. Mullin.  Billy arrives and, seeing that Mrs. Mullin is jealous, mocks her; he is fired from his job. Billy, unconcerned, invites Julie to join him for a drink. As he goes to get his belongings, Carrie presses Julie about her feelings toward him, but Julie is evasive (\"You're a Queer One, Julie Jordan\"). Carrie has a beau too, fisherman Enoch Snow (\"(When I Marry) Mister Snow\"), to whom she is newly engaged.  Billy returns for Julie as the departing Carrie warns that staying out late means the loss of Julie's job. Mr. Bascombe, owner of the mill, happens by along with a policeman, and offers to escort Julie to her home, but she refuses and is fired. Left alone, she and Billy talk about what life might be like if they were in love, but neither quite confesses to the growing attraction they feel for each other (\"If I Loved You\").\n\nOver a month passes, and preparations for the summer clambake are under way (\"June Is Bustin' Out All Over\"). Julie and Billy, now married, live at Julie's cousin Nettie's spa.  Julie confides in Carrie that Billy, frustrated over being unemployed, hit her. Carrie has happier news—she is engaged to Enoch, who enters as she discusses him (\"(When I Marry) Mister Snow (reprise))\".  Billy arrives with his ne'er-do-well whaler friend, Jigger.  Billy is openly rude to Enoch and Julie, then leaves with Jigger, followed by a distraught Julie.  Enoch tells Carrie that he expects to become rich selling herring and to have a large family, larger perhaps than Carrie is comfortable having (\"When the Children Are Asleep\").\nJigger and his shipmates, joined by Billy, then sing about life on the sea (\"Blow High, Blow Low\").  The whaler tries to recruit Billy to help with a robbery, but Billy declines, as the victim—Julie's former boss, Mr. Bascombe—might have to be killed.  Mrs. Mullin enters and tries to tempt Billy back to the carousel (and to her).  He would have to abandon Julie; a married barker cannot evoke the same sexual tension as one who is single. Billy reluctantly mulls it over as Julie arrives and the others leave.  She tells him that she is pregnant, and Billy is overwhelmed with happiness, ending all thoughts of returning to the carousel.  Once alone, Billy imagines the fun he will have with Bill Jr., until he realizes that his child might be a girl and reflects soberly that \"you've got to be a father to a girl\" (\"Soliloquy\"). Determined to provide financially for his future child, whatever the means, Billy decides to be Jigger's accomplice.\nThe whole town leaves for the clambake. Billy, who had earlier refused to go, agrees to join in, to Julie's delight, as he realizes that being seen at the clambake is integral to his and Jigger's alibi (\"Act I Finale\").\n\nEveryone reminisces about the huge meal and much fun (\"This Was a Real Nice Clambake\").  Jigger tries to seduce Carrie; Enoch walks in at the wrong moment, and declares that he is finished with her (\"Geraniums In the Winder\"), as Jigger jeers (\"There's Nothin' So Bad for a Woman\"). The girls try to comfort Carrie, but for Julie all that matters is that \"he's your feller and you love him\" (\"What's the Use of Wond'rin'?\"). Julie sees Billy trying to sneak away with Jigger and, trying to stop him, feels the knife hidden in his shirt. She begs him to give it to her, but he refuses and leaves to commit the robbery.\nAs they wait, Jigger and Billy gamble with cards. They stake their shares of the anticipated robbery spoils. Billy loses: his participation is now pointless. Unknown to Billy and Jigger, Mr. Bascombe, the intended victim, has already deposited the mill's money.  The …"
+  awards_text: "Note: The Tony Awards were not established until 1947, and so Carousel was not eligible to win any Tonys for the original Broadway production."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Carousel
 
 *Revival musical · opened 22 February 1949 at the Majestic Theatre (Broadway), New York*
+
+## Summary
+
+Carousel is the second musical by the team of Richard Rodgers (music) and Oscar Hammerstein II (book and lyrics). The 1945 work was adapted from Ferenc Molnár's 1909 play Liliom, transplanting its Budapest setting to the Maine coastline. The story revolves around carousel barker Billy Bigelow, whose romance with millworker Julie Jordan comes at the price of both their jobs. He participates in a robbery to provide for Julie and their unborn child; after it goes tragically wrong, he is given a chance to make things right. A secondary plot line deals with millworker Carrie Pipperidge and her romance with ambitious fisherman Enoch Snow. The show includes the songs "If I Loved You", "June Is Bustin' Out All Over" and "You'll Never Walk Alone". Richard Rodgers later wrote that Carousel was his favorite of all his musicals.
+Following the spectacular success of the first Rodgers and Hammerstein musical, Oklahoma! (1943), the pair sought to collaborate on another piece, knowing that any resulting work would be compared with Oklahoma!, most likely unfavorably. They were initially reluctant to seek the rights to Liliom; Molnár had refused permission for the work to be adapted in the past, …
 
 ## Run
 
@@ -34,8 +294,14 @@ sources:
 | Previewed from | — |
 | Closed | 1949-03-05 |
 | Performances | 32 |
-| Theatre | Majestic Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Majestic Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -65,7 +331,11 @@ sources:
 | Susan Peters | Ruth Devorin |
 | Virginia Frazer | Jean Rogers |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -88,6 +358,18 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | costume designer | Miles White |
 | lighting designer | Jo Mielziner |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,18 +377,42 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on play) | Ferenc Molnár |
 | source material (translation) | Benjamin F Glazer |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Two young female millworkers in 1873 Maine visit the town's carousel after work. One of them, Julie Jordan, attracts the attention of the barker, Billy Bigelow ("The Carousel Waltz"). When Julie lets Billy put his arm around her during the ride, Mrs. Mullin, the widowed owner of the carousel, tells Julie never to return. Julie and her friend, Carrie Pipperidge, argue with Mrs. Mullin.  Billy arrives and, seeing that Mrs. Mullin is jealous, mocks her; he is fired from his job. Billy, unconcerned, invites Julie to join him for a drink. As he goes to get his belongings, Carrie presses Julie about her feelings toward him, but Julie is evasive ("You're a Queer One, Julie Jordan"). Carrie has a beau too, fisherman Enoch Snow ("(When I Marry) Mister Snow"), to whom she is newly engaged.  Billy returns for Julie as the departing Carrie warns that staying out late means the loss of Julie's job. Mr. Bascombe, owner of the mill, happens by along with a policeman, and offers to escort Julie to her home, but she refuses and is fired. Left alone, she and Billy talk about what life might be like if they were in love, but neither quite confesses to the growing attraction they feel for each other ("If I Loved You").
+
+Over a month passes, and preparations for the summer clambake are under way ("June Is Bustin' Out All Over"). Julie and Billy, now married, live at Julie's cousin Nettie's spa.  Julie confides in Carrie that Billy, frustrated over being unemployed, hit her. Carrie has happier news—she is engaged to Enoch, who enters as she discusses him ("(When I Marry) Mister Snow (reprise))".  Billy arrives with his ne'er-do-well whaler friend, Jigger.  Billy is openly rude to Enoch and Julie, then leaves with Jigger, followed by a distraught Julie.  Enoch tells Carrie that he expects to become rich selling herring and to have a large family, larger perhaps than Carrie is comfortable having ("When the Children Are Asleep").
+Jigger and his shipmates, joined by Billy, then sing about life on the sea ("Blow High, Blow Low").  The whaler tries to recruit Billy to help with a robbery, but Billy declines, as the victim—Julie's former boss, Mr. Bascombe—might have to be killed.  Mrs. Mullin enters and tries to tempt Billy back to the carousel (and to her).  He would have to abandon Julie; a married barker cannot evoke the same sexual tension as one who is single. Billy reluctantly mulls it over as Julie arrives and the others leave.  She tells him that she is pregnant, and Billy is overwhelmed with happiness, ending all thoughts of returning to the carousel.  Once alone, Billy imagines the fun he will have with Bill Jr., until he realizes that his child might be a girl and reflects soberly that "you've got to be a father to a girl" ("Soliloquy"). Determined to provide financially for his future child, whatever the means, Billy decides to be Jigger's accomplice.
+The whole town leaves for the clambake. Billy, who had earlier refused to go, agrees to join in, to Julie's delight, as he realizes that being seen at the clambake is integral to his and Jigger's alibi ("Act I Finale").
+
+Everyone reminisces about the huge meal and much fun ("This Was a Real Nice Clambake").  Jigger tries to seduce Carrie; Enoch walks in at the wrong moment, and declares that he is finished with her ("Geraniums In the Winder"), as Jigger jeers ("There's Nothin' So Bad for a Woman"). The girls try to comfort Carrie, but for Julie all that matters is that "he's your feller and you love him" ("What's the Use of Wond'rin'?"). Julie sees Billy trying to sneak away with Jigger and, trying to stop him, feels the knife hidden in his shirt. She begs him to give it to her, but he refuses and leaves to commit the robbery.
+As they wait, Jigger and Billy gamble with cards. They stake their shares of the anticipated robbery spoils. Billy loses: his participation is now pointless. Unknown to Billy and Jigger, Mr. Bascombe, the intended victim, has already deposited the mill's money.  The …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Carousel (musical)](https://en.wikipedia.org/wiki/Carousel_%28musical%29) (CC BY-SA).

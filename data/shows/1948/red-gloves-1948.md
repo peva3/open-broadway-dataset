@@ -1,30 +1,207 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322749"
 title: "Red Gloves"
 slug: "red-gloves-1948"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1948-12-04"
-closing_date: "1949-03-12"
-preview_date: null
-performances: 113
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Mansfield Theatre"
-  city: "New York"
-  id: "7037"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1948-12-04"
+  closing: "1949-03-12"
+counts:
+  previews: null
+  performances: 113
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Mansfield Theatre"
+      city: "New York"
+      start: "1948-12-04"
+      end: "1949-03-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Reich"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johanna"
+      performer: "Anna Karen"
+      person_id: "5584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hoederer"
+      performer: "Charles Boyer"
+      person_id: "15998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Loutec"
+      performer: "Dick Martin"
+      person_id: "23500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Prince"
+      performer: "Francis Compton"
+      person_id: "34979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Munster"
+      performer: "Horace McMahon"
+      person_id: "47292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marochek"
+      performer: "\"ii\" Jesse White"
+      person_id: "55136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessica"
+      performer: "Joan Tetzel"
+      person_id: "56037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hugo"
+      performer: "John Dall"
+      person_id: "57221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kirtz"
+      performer: "Martin Kingsley"
+      person_id: "75290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karsky"
+      performer: "Beal"
+      person_id: "96655"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Jed Harris"
+      person_id: "54127"
+    - department: "design"
+      role: "costume designer"
+      name: "Emeline C Roche"
+      person_id: "30543"
+    - department: "design"
+      role: "scenic designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Gabriel Pascal"
+      person_id: "37445"
+    - role: "producer"
+      name: "Jean Dalrymple"
+      person_id: "53503"
+  crew:
+    - role: "stage manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
+    - role: "assistant stage manager"
+      name: "Richard Martin"
+      person_id: "92961"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Red Gloves"
+  url: "https://en.wikipedia.org/wiki/Red_Gloves"
+  pageid: 61938492
+  match_score: 9
+  summary: "Red Gloves is a play by Jean-Paul Sartre. It appeared on Broadway in 1948 in a production adapted by Daniel Taradash and starring John Dall, Joan Tetzel, and Charles Boyer.\nIt was originally called Crime Passionel. Jed Harris directed the Broadway production.\nSartre successfully sued the producers of the adaptation, fearing--unjustly, according to Harris--that it had become “a vulgar, common melodrama with an anti-Communist bias.\""
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Red Gloves
 
 *Original play · opened 04 December 1948 at the Mansfield Theatre, New York*
+
+## Summary
+
+Red Gloves is a play by Jean-Paul Sartre. It appeared on Broadway in 1948 in a production adapted by Daniel Taradash and starring John Dall, Joan Tetzel, and Charles Boyer.
+It was originally called Crime Passionel. Jed Harris directed the Broadway production.
+Sartre successfully sued the producers of the adaptation, fearing--unjustly, according to Harris--that it had become “a vulgar, common melodrama with an anti-Communist bias."
 
 ## Run
 
@@ -34,8 +211,14 @@ sources:
 | Previewed from | — |
 | Closed | 1949-03-12 |
 | Performances | 113 |
-| Theatre | Mansfield Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Mansfield Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +236,15 @@ sources:
 | Reich | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | The Prince | Francis Compton |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,6 +276,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Richard Martin |
 | stage manager | Herman Shapiro |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -93,17 +288,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Jean Paul Sartre |
 | production assistant to mr. harris | Fred F Finklehoffe |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Red Gloves](https://en.wikipedia.org/wiki/Red_Gloves) (CC BY-SA).

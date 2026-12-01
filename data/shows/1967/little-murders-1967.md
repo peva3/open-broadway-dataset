@@ -1,30 +1,177 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321582"
 title: "Little Murders"
 slug: "little-murders-1967"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1967-04-25"
-closing_date: "1967-04-29"
-preview_date: null
-performances: 7
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1967-04-25"
+  closing: "1967-04-29"
+counts:
+  previews: null
+  performances: 7
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1967-04-25"
+      end: "1967-04-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Patsy Newquist"
+      performer: "Barbara Cook"
+      person_id: "8186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kenny Newquist"
+      performer: "David Steinberg"
+      person_id: "22314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfred Chamberlain"
+      performer: "Elliott Gould"
+      person_id: "30074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carol Newquist"
+      performer: "Heywood Hale Broun"
+      person_id: "46936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieut. Miles Practice"
+      performer: "Phil Leeds"
+      person_id: "89594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Henry Dupas"
+      performer: "Richard Schaal"
+      person_id: "93123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marjorie Newquist"
+      performer: "Ruth White"
+      person_id: "97483"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "George L Sherman"
+      person_id: "38991"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "costume designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+  producers:
+    - role: "producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "associate producer"
+      name: "Sidney Lanier"
+      person_id: "100120"
+  crew:
+    - role: "production stage manager"
+      name: "Jake Hamilton"
+      person_id: "51093"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Little Murders"
+  url: "https://en.wikipedia.org/wiki/Little_Murders"
+  pageid: 6612569
+  match_score: 4
+  summary: "Little Murders is a 1971 American black comedy film directed by Alan Arkin, in his feature film directorial debut, and starring Elliott Gould and Marcia Rodd. Based on the stage play of the same name by Jules Feiffer, it is the story of a woman, Patsy Newquist (Rodd), who brings home her boyfriend, Alfred Chamberlain (Gould), to meet her severely dysfunctional family amidst a series of random shootings, garbage strikes and electrical outages ravaging their New York City neighborhood."
+  plot: "Patsy Newquist is a 27-year-old interior designer who lives in a New York City that is rife with street crime, noise, obscene phone calls, power blackouts and unsolved homicides. When she sees a defenseless man being attacked by street thugs, she intervenes, but is surprised when the passive victim doesn't even bother to thank her. She ends up attracted to the man, Alfred Chamberlain, a photographer of excrement, but finds that he is emotionally vacant, barely able to feel pain or pleasure. He permits muggers to beat him up until they get tired and go away.\nPatsy is accustomed to \"molding\" men. Alfred is different. When she brings him home to meet her parents Carol and Marjorie and her brother Kenny, he is almost non-verbal, except to tell her that he doesn't care for families. He learns that Patsy had another brother who was murdered for no known reason. Patsy's eccentric family is surprised when she announces their intention to wed, then amazed when their marriage ceremony conducted by the existential Rev. Henry Dupas turns into a mass fight. Determined to discover why her new husband is the way he is, Patsy sends Alfred to Chicago to visit his parents, who he left at 17 years of age, with a questionnaire about his childhood. He records the interview with his parents, in which they deny memory of his childhood.\nAlfred ultimately agrees to try to become Patsy's kind of man, the kind willing to \"fight back,\" professes he is able to feel emotions again, and that his first feeling is worship for Patsy. The instant that happens, a sniper's bullet kills Patsy, again for no apparent reason. A blood-splattered Alfred goes to her parents' apartment, New Yorkers barely noticing his state. He descends into a silent stupor, Carol even having to feed him. A ranting, disturbed police detective, Lt. Miles Practice, drops by, almost unable to function due to the number of unsolved murders in the city. After he leaves, Alfred goes for a walk in the park, where he starts to take photographs of a statue and some kids. He returns with a rifle, which he doesn't know how to load. Carol shows him how. Then the two of them, along with Kenny, take turns shooting people down on the street. Upon believing Alfred to have shot Lt. Practice, their mood brightens, and all three men giddily join Marjorie for dinner at the table."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Little Murders
 
 *Original play · opened 25 April 1967 at the Broadhurst Theatre, New York*
+
+## Summary
+
+Little Murders is a 1971 American black comedy film directed by Alan Arkin, in his feature film directorial debut, and starring Elliott Gould and Marcia Rodd. Based on the stage play of the same name by Jules Feiffer, it is the story of a woman, Patsy Newquist (Rodd), who brings home her boyfriend, Alfred Chamberlain (Gould), to meet her severely dysfunctional family amidst a series of random shootings, garbage strikes and electrical outages ravaging their New York City neighborhood.
 
 ## Run
 
@@ -34,8 +181,14 @@ sources:
 | Previewed from | — |
 | Closed | 1967-04-29 |
 | Performances | 7 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,7 +202,15 @@ sources:
 | Patsy Newquist | Barbara Cook |
 | Reverend Henry Dupas | Richard Schaal |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,6 +240,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Jake Hamilton |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -87,17 +252,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production associate | Hildy Parks |
 | production supervisor | Jerry Adler |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Patsy Newquist is a 27-year-old interior designer who lives in a New York City that is rife with street crime, noise, obscene phone calls, power blackouts and unsolved homicides. When she sees a defenseless man being attacked by street thugs, she intervenes, but is surprised when the passive victim doesn't even bother to thank her. She ends up attracted to the man, Alfred Chamberlain, a photographer of excrement, but finds that he is emotionally vacant, barely able to feel pain or pleasure. He permits muggers to beat him up until they get tired and go away.
+Patsy is accustomed to "molding" men. Alfred is different. When she brings him home to meet her parents Carol and Marjorie and her brother Kenny, he is almost non-verbal, except to tell her that he doesn't care for families. He learns that Patsy had another brother who was murdered for no known reason. Patsy's eccentric family is surprised when she announces their intention to wed, then amazed when their marriage ceremony conducted by the existential Rev. Henry Dupas turns into a mass fight. Determined to discover why her new husband is the way he is, Patsy sends Alfred to Chicago to visit his parents, who he left at 17 years of age, with a questionnaire about his childhood. He records the interview with his parents, in which they deny memory of his childhood.
+Alfred ultimately agrees to try to become Patsy's kind of man, the kind willing to "fight back," professes he is able to feel emotions again, and that his first feeling is worship for Patsy. The instant that happens, a sniper's bullet kills Patsy, again for no apparent reason. A blood-splattered Alfred goes to her parents' apartment, New Yorkers barely noticing his state. He descends into a silent stupor, Carol even having to feed him. A ranting, disturbed police detective, Lt. Miles Practice, drops by, almost unable to function due to the number of unsolved murders in the city. After he leaves, Alfred goes for a walk in the park, where he starts to take photographs of a statue and some kids. He returns with a rifle, which he doesn't know how to load. Carol shows him how. Then the two of them, along with Kenny, take turns shooting people down on the street. Upon believing Alfred to have shot Lt. Practice, their mood brightens, and all three men giddily join Marjorie for dinner at the table.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Little Murders](https://en.wikipedia.org/wiki/Little_Murders) (CC BY-SA).

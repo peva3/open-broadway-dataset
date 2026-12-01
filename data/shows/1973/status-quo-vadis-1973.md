@@ -1,25 +1,239 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321736"
 title: "Status Quo Vadis"
 slug: "status-quo-vadis-1973"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1973-02-18"
-closing_date: "1973-02-18"
-preview_date: null
-performances: 1
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1973-02-18"
+  closing: "1973-02-18"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "1973-02-18"
+      end: "1973-02-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Coffman"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horace Elgin"
+      performer: "Bruce Boxleitner"
+      person_id: "13133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laporski"
+      performer: "Charles Welch"
+      person_id: "17136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Boys"
+      performer: "Diana Corto"
+      person_id: "23259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Walgren"
+      performer: "Don Marston"
+      person_id: "24032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irene Phillips"
+      performer: "Gail Strickland"
+      person_id: "37534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Elgin"
+      performer: "Geraldine Kay"
+      person_id: "39991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Grammerky"
+      performer: "John C Becher"
+      person_id: "57013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah"
+      performer: "Katherine Korla"
+      person_id: "62307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Russel"
+      performer: "Kenneth Kimmins"
+      person_id: "63374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara"
+      performer: "Lee Zara"
+      person_id: "65774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reinke"
+      performer: "Ralph Strait"
+      person_id: "91197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joyce Grishaw"
+      performer: "Rebecca Taylor"
+      person_id: "91904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Mathais"
+      performer: "Robert E Thompson"
+      person_id: "94035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Elgin"
+      performer: "Roberts Blossom"
+      person_id: "95107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Boys"
+      performer: "Sue Renee"
+      person_id: "101944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Regents III"
+      performer: "Ted Danson"
+      person_id: "103193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend John Purdy"
+      performer: "William Francis"
+      person_id: "110627"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Donald Driver"
+      person_id: "24226"
+    - department: "design"
+      role: "costume designer"
+      name: "David Toser"
+      person_id: "22355"
+    - department: "design"
+      role: "scenic designer"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "lighting designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+  producers:
+    - role: "producer"
+      name: "Jack Lenny"
+      person_id: "50415"
+  crew:
+    - role: "production stage manager"
+      name: "Murray Gitlin"
+      person_id: "83035"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Status Quo Vadis
@@ -34,15 +248,22 @@ sources:
 | Previewed from | — |
 | Closed | 1973-02-18 |
 | Performances | 1 |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Barbara | Lee Zara |
-| Choir Boys | Diana Corto, Sue Renee |
+| Choir Boys | Sue Renee |
+| Choir Boys | Diana Corto |
 | Coffman | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Don Walgren | Don Marston |
 | Father Mathais | Robert E Thompson |
@@ -59,7 +280,15 @@ sources:
 | Reverend John Purdy | William Francis |
 | Sarah | Katherine Korla |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -88,6 +317,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Murray Gitlin |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +328,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Donald Driver |
 | production associate | Joy Welfeld |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

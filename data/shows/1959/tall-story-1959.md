@@ -1,30 +1,328 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322980"
 title: "Tall Story"
 slug: "tall-story-1959"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1959-01-29"
-closing_date: "1959-05-22"
-preview_date: null
-performances: 108
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1959-01-29"
+  closing: "1959-05-22"
+counts:
+  previews: null
+  performances: 108
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1959-01-29"
+      end: "1959-05-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Grant"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myers"
+      performer: "Bob Lynn Jr."
+      person_id: "12074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Donald Dawson"
+      person_id: "24220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick Stevens"
+      performer: "Edmund Williams"
+      person_id: "27359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Leon Solomon"
+      performer: "Hans Conried"
+      person_id: "43095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Jensen"
+      performer: "Hazen Gifford"
+      person_id: "44835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wesley Davis"
+      performer: "Jamie Smith"
+      person_id: "52363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hazel"
+      performer: "Janet Fox"
+      person_id: "52859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wyman"
+      performer: "Jeff Harris"
+      person_id: "54181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Collins"
+      performer: "John Astin"
+      person_id: "56793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nancy"
+      performer: "Joyce Bulifant"
+      person_id: "60490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "Kevin Carpenter"
+      person_id: "63608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Charles Osman"
+      performer: "Marc Connelly"
+      person_id: "71990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myra Solomon"
+      performer: "Marian Winters"
+      person_id: "73256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandy Hardy"
+      performer: "Mason Adams"
+      person_id: "76425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Connie"
+      performer: "Nancy Baker"
+      person_id: "83417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "June Ryder"
+      performer: "Nina Wilcox"
+      person_id: "84995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frieda Jensen"
+      performer: "Patricia Finch"
+      person_id: "86978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike Giardineri"
+      performer: "Ralph Stanley"
+      person_id: "91189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albert Solomon"
+      performer: "Ray Merritt"
+      person_id: "91581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clark"
+      performer: "Rex Everhart"
+      person_id: "92318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don"
+      performer: "Richard Franchot"
+      person_id: "92729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ray Blent"
+      performer: "Robert Elston"
+      person_id: "94053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "President Harmon Nagel"
+      performer: "Robert Wright"
+      person_id: "95017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agnes"
+      performer: "Sally Jessup"
+      person_id: "97940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary"
+      performer: "Sherry Lafollette"
+      person_id: "99821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baker"
+      performer: "Tom Williams"
+      person_id: "105677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simpson"
+      performer: "Wayne Tippit"
+      person_id: "109624"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger"
+      name: "Edward Thomas"
+      person_id: "28339"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - department: "design"
+      role: "lighting designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "costume designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+  producers:
+    - role: "producer"
+      name: "Robert Weiner"
+      person_id: "94979"
+  crew:
+    - role: "assistant stage manager"
+      name: "Edmund Williams"
+      person_id: "27359"
+    - role: "stage manager"
+      name: "Edward Nayor"
+      person_id: "28169"
+    - role: "production stage manager"
+      name: "Michael Thoma"
+      person_id: "79226"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Tall Story"
+  url: "https://en.wikipedia.org/wiki/Tall_Story"
+  pageid: 19612846
+  match_score: 9
+  summary: "Tall Story is a 1960 American romantic comedy film made by Warner Bros. Pictures, directed by Joshua Logan, and starring Anthony Perkins and Jane Fonda in her film debut. It is based on the 1957 novel The Homecoming Game by Howard Nemerov, which was the basis of a successful 1959 Broadway play titled Tall Story, by the writing team of Howard Lindsay and Russel Crouse. The film was a considerable departure from Logan's previous two projects, the drama Sayonara, which won multiple Academy Awards, and the blockbuster South Pacific. It was Robert Redford's first film — he played a basketball player in an uncredited role (Redford had previously appeared as a replacement in the Broadway play in 1959).\nThe film is a farcical social satire of American campus life, making fun of the way college life can become a marriage market for some students. Fonda portrays a character who is the complete opposite of the independent liberated woman she later personified."
+  plot: "At Custer University, Ray Blent is an honor student and college basketball star. June Ryder has come to the university to study home economics and to find a husband. Both students and faculty are scandalized by Ryder's unashamed pursuit of Blent. She joins the pom-pom girls and attends all the classes taken by Blent to ensure she has maximum contact with him. Everyone is aware of her designs on the sexually naive Blent except for him. She succeeds in convincing him that she has an intelligent, inquiring mind that he admires, although this is all done through deception. She eventually gets Blent to fall for her and, on the night of their first date, he proposes marriage. However, they need several thousand dollars to set up a home.\nBlent is secretly propositioned, via a radio message, by a gambling syndicate to lose a key game with a visiting Russian team. He refuses to do this, but is unable to return the US$4,000 (equivalent to $43,500 in 2025) cash as he does not know who is behind the bribe. Rather than deliberately throw the game, he decides to deliberately fail an ethics exam, which automatically disqualifies him from playing. He is the best student in class, and the only way he can fail is by copying Ryder's paper. He realizes too late that his not playing is tantamount to ensuring his team will lose and that he has given the gamblers exactly what they want.\nMeanwhile, his ethics professor, Leo Sullivan, is coming under extreme student and faculty pressure to reverse the failure and give Blent a passing grade. He refuses to do this on principle, but finally consents to give Blent an oral retest while the game is in progress. Blent passes and plays for the last few minutes, achieving a one-point victory for the school."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Tall Story
 
 *Original play · opened 29 January 1959 at the Belasco Theatre, New York*
+
+## Summary
+
+Tall Story is a 1960 American romantic comedy film made by Warner Bros. Pictures, directed by Joshua Logan, and starring Anthony Perkins and Jane Fonda in her film debut. It is based on the 1957 novel The Homecoming Game by Howard Nemerov, which was the basis of a successful 1959 Broadway play titled Tall Story, by the writing team of Howard Lindsay and Russel Crouse. The film was a considerable departure from Logan's previous two projects, the drama Sayonara, which won multiple Academy Awards, and the blockbuster South Pacific. It was Robert Redford's first film — he played a basketball player in an uncredited role (Redford had previously appeared as a replacement in the Broadway play in 1959).
+The film is a farcical social satire of American campus life, making fun of the way college life can become a marriage market for some students. Fonda portrays a character who is the complete opposite of the independent liberated woman she later personified.
 
 ## Run
 
@@ -34,8 +332,14 @@ sources:
 | Previewed from | — |
 | Closed | 1959-05-22 |
 | Performances | 108 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -70,7 +374,11 @@ sources:
 | Wesley Davis | Jamie Smith |
 | Wyman | Jeff Harris |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -108,6 +416,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Michael Thoma |
 | stage manager | Edward Nayor |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -116,17 +428,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to mr. taylor | George Sullivan |
 | playwright | Howard Lindsay |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+At Custer University, Ray Blent is an honor student and college basketball star. June Ryder has come to the university to study home economics and to find a husband. Both students and faculty are scandalized by Ryder's unashamed pursuit of Blent. She joins the pom-pom girls and attends all the classes taken by Blent to ensure she has maximum contact with him. Everyone is aware of her designs on the sexually naive Blent except for him. She succeeds in convincing him that she has an intelligent, inquiring mind that he admires, although this is all done through deception. She eventually gets Blent to fall for her and, on the night of their first date, he proposes marriage. However, they need several thousand dollars to set up a home.
+Blent is secretly propositioned, via a radio message, by a gambling syndicate to lose a key game with a visiting Russian team. He refuses to do this, but is unable to return the US$4,000 (equivalent to $43,500 in 2025) cash as he does not know who is behind the bribe. Rather than deliberately throw the game, he decides to deliberately fail an ethics exam, which automatically disqualifies him from playing. He is the best student in class, and the only way he can fail is by copying Ryder's paper. He realizes too late that his not playing is tantamount to ensuring his team will lose and that he has given the gamblers exactly what they want.
+Meanwhile, his ethics professor, Leo Sullivan, is coming under extreme student and faculty pressure to reverse the failure and give Blent a passing grade. He refuses to do this on principle, but finally consents to give Blent an oral retest while the game is in progress. Blent passes and plays for the last few minutes, achieving a one-point victory for the school.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Tall Story](https://en.wikipedia.org/wiki/Tall_Story) (CC BY-SA).

@@ -1,30 +1,436 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4231"
 title: "The Desert Song"
 slug: "the-desert-song-1973"
+aliases:
+  - "Fair Lady"
 show_type: "musical"
 production_type: "revival"
-opening_date: "1973-09-05"
-closing_date: "1973-09-16"
-preview_date: null
-performances: 15
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Uris Theatre"
-  city: "New York"
-  id: "7068"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1973-09-05"
+  closing: "1973-09-16"
+counts:
+  previews: null
+  performances: 15
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Uris Theatre"
+      city: "New York"
+      start: "1973-09-05"
+      end: "1973-09-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Anthony Tamburello"
+      person_id: "6271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Arthur Shaffer"
+      person_id: "7293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Austin Colyer"
+      person_id: "7779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Berdeen Pigorsh"
+      person_id: "9525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bill Collins"
+      person_id: "11081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bonnie Hinson"
+      person_id: "12423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Brenda Schaffer"
+      person_id: "12726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan"
+      performer: "Britt Swanson"
+      person_id: "13016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margot Vonvalet"
+      performer: "Christopher Callen"
+      person_id: "18034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pierre Birabeau"
+      performer: "David Cryer"
+      person_id: "21649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Vogel"
+      person_id: "22384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Weatherspoon"
+      person_id: "22408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dennis Dohman"
+      person_id: "23030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hadji"
+      performer: "Dick Ensslen"
+      person_id: "23462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Donald Coleman"
+      person_id: "24206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dundi Wright"
+      person_id: "25941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Palace Guard"
+      performer: "Frederick Sampson III"
+      person_id: "37037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Azuri"
+      performer: "Gloria Rossi"
+      person_id: "41130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clementina"
+      performer: "Gloria Zaglool"
+      person_id: "41161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jacqueline Clark"
+      person_id: "50937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jane Lucas"
+      person_id: "52664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benjamin Kidd"
+      performer: "Jerry Dodge"
+      person_id: "54917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sid El Kar"
+      performer: "John Ribecchi"
+      person_id: "58430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Karen Ford"
+      person_id: "61779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Davergne"
+      performer: "Kent Cottam"
+      person_id: "63520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kita Bouroff+de+Sesa"
+      person_id: "63961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lana Caradimas"
+      person_id: "64544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hassi"
+      performer: "Mandingo Shaka"
+      person_id: "71849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marsha Bagwell"
+      person_id: "74941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ali Ben Ali"
+      performer: "Michael Kermoyan"
+      person_id: "78847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mindar"
+      performer: "Nicholas Scarpinati"
+      person_id: "84613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith"
+      performer: "Osceola Davis"
+      person_id: "86281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peter Schroeder"
+      person_id: "89424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rita Oney Best"
+      person_id: "93519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ronald De Felice"
+      person_id: "95741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neri"
+      performer: "Ruby Greene Aspinall"
+      person_id: "96727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sandra Mannis"
+      person_id: "98498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Birabeau"
+      performer: "Shepperd Strudwick"
+      person_id: "99756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Paul Fontaine"
+      performer: "Stanley Grover"
+      person_id: "100885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Urylee Leonardos"
+      person_id: "106476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Violet Ley"
+      person_id: "107688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sgt. Boussac"
+      performer: "William Leyerle"
+      person_id: "111074"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "dance music arranger"
+      name: "Dorothea Freitag"
+      person_id: "24805"
+    - department: "music"
+      role: "composer"
+      name: "Sigmund Romberg"
+      person_id: "100216"
+    - department: "direction"
+      role: "choreographer"
+      name: "David Nillo"
+      person_id: "22103"
+    - department: "direction"
+      role: "director"
+      name: "Henry Butler"
+      person_id: "46032"
+    - department: "design"
+      role: "scenic designer"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "costume designer"
+      name: "Sara Brook"
+      person_id: "98610"
+  producers:
+    - role: "producer (in association with)"
+      name: "Jack L Wolgin"
+      person_id: "50398"
+    - role: "producer"
+      name: "Moe Septee"
+      person_id: "81460"
+  crew:
+    - role: "production stage manager"
+      name: "Lee Murray"
+      person_id: "65687"
+    - role: "stage manager"
+      name: "Patricia Drylie"
+      person_id: "86970"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Desert Song"
+  url: "https://en.wikipedia.org/wiki/The_Desert_Song"
+  pageid: 622940
+  match_score: 7
+  summary: "The Desert Song is an operetta with music by Sigmund Romberg and book and lyrics by Oscar Hammerstein II, Otto Harbach and Frank Mandel. It was inspired by the 1925 uprising of the Riffs, a group of Berber fighters, against French colonial rule in Morocco. It was also inspired by stories of Lawrence of Arabia aiding native guerrillas. Many tales romanticizing Saharan North Africa were in vogue, including Beau Geste and The Son of the Sheik.\nOriginally titled \"Lady Fair\", after successful out-of-town tryouts in Wilmington, Delaware, and Boston, Massachusetts, the original Broadway production opened at the Casino Theatre on November 30, 1926, and ran for 471 performances. The piece enjoyed a London production and was revived on Broadway in 1946 and 1973.  In the 1980s, it was played regularly by the Light Opera of Manhattan and revived by the New York City Opera. It is a popular piece for community light opera groups.\nThe story is a version of plots such as The Scarlet Pimpernel, Zorro and later Superman, where a hero adopts a mild-mannered disguise to keep his true identity a secret. He loves a beautiful and spirited girl, who loves his hero persona but does not know his real …"
+  plot: "French General Birabeau has been sent to Morocco to root out and destroy the Riffs, a band of desert rebels, who threaten the safety of the French outpost in the Moroccan desert.  Their dashing, daredevil leader is the mysterious \"Red Shadow\", a Frenchman. The Red Shadow, his Berber lieutenant, Sid El Kar, and their wealthy host, Ali Ben Ali, discuss the relative merits of the Eastern tradition of love for a harem of women (like having a garden full of fragrant flowers), and the Western ideal of loving one woman for life. Margot Bonvalet, a lovely, sassy French girl, is soon to be married at the French fort to Birabeau's right-hand man, Captain Fontaine.  Birabeau's son Pierre, in reality the Red Shadow, loves Margot, but pretends to be a milksop to preserve his secret identity.  Meanwhile, Benny, a reporter, and Susan, the girl who loves him, provide comic relief.\nMargot tells Pierre that she secretly yearns to be swept into the arms of some bold, dashing sheik, perhaps even the Red Shadow himself.  Pierre, as the Red Shadow, kidnaps Margot and declares his love for her.  To her surprise, Margot's mysterious abductor treats her with every Western consideration.  Benny and Susan are captured too.  When the Red Shadow comes face to face with General Birabeau, the old man challenges the rebel leader to a duel.  Of course Pierre will not kill his own father, so he refuses to fight, losing the respect of the Riffs.  Azuri, a sinuous and secretive native dancing girl, who knows the secret of the Red Shadow's true identity, might be persuaded to reveal the information if she could capture the attention of Captain Fontaine. Eventually, the Red Shadow's identity is discovered, a deal is struck with the Riffs, and Pierre and Margot live happily ever after."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Desert Song
 
 *Revival musical · opened 05 September 1973 at the Uris Theatre, New York*
+
+## Summary
+
+The Desert Song is an operetta with music by Sigmund Romberg and book and lyrics by Oscar Hammerstein II, Otto Harbach and Frank Mandel. It was inspired by the 1925 uprising of the Riffs, a group of Berber fighters, against French colonial rule in Morocco. It was also inspired by stories of Lawrence of Arabia aiding native guerrillas. Many tales romanticizing Saharan North Africa were in vogue, including Beau Geste and The Son of the Sheik.
+Originally titled "Lady Fair", after successful out-of-town tryouts in Wilmington, Delaware, and Boston, Massachusetts, the original Broadway production opened at the Casino Theatre on November 30, 1926, and ran for 471 performances. The piece enjoyed a London production and was revived on Broadway in 1946 and 1973.  In the 1980s, it was played regularly by the Light Opera of Manhattan and revived by the New York City Opera. It is a popular piece for community light opera groups.
+The story is a version of plots such as The Scarlet Pimpernel, Zorro and later Superman, where a hero adopts a mild-mannered disguise to keep his true identity a secret. He loves a beautiful and spirited girl, who loves his hero persona but does not know his real …
 
 ## Run
 
@@ -34,8 +440,14 @@ sources:
 | Previewed from | — |
 | Closed | 1973-09-16 |
 | Performances | 15 |
-| Theatre | Uris Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Uris Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,7 +459,30 @@ sources:
 | Captain Paul Fontaine | Stanley Grover |
 | Clementina | Gloria Zaglool |
 | Edith | Osceola Davis |
-| Ensemble | Anthony Tamburello, Arthur Shaffer, Austin Colyer, Berdeen Pigorsh, Bill Collins, Bonnie Hinson, Brenda Schaffer, David Vogel, David Weatherspoon, Dennis Dohman, Donald Coleman, Dundi Wright, Jacqueline Clark, Jane Lucas, Karen Ford, Kita Bouroff+de+Sesa, Lana Caradimas, Marsha Bagwell, Peter Schroeder, Rita Oney Best, Ronald De Felice, Sandra Mannis, Urylee Leonardos, Violet Ley |
+| Ensemble | Urylee Leonardos |
+| Ensemble | Violet Ley |
+| Ensemble | Bill Collins |
+| Ensemble | Bonnie Hinson |
+| Ensemble | Brenda Schaffer |
+| Ensemble | David Vogel |
+| Ensemble | David Weatherspoon |
+| Ensemble | Dennis Dohman |
+| Ensemble | Donald Coleman |
+| Ensemble | Dundi Wright |
+| Ensemble | Jacqueline Clark |
+| Ensemble | Jane Lucas |
+| Ensemble | Karen Ford |
+| Ensemble | Anthony Tamburello |
+| Ensemble | Kita Bouroff+de+Sesa |
+| Ensemble | Lana Caradimas |
+| Ensemble | Arthur Shaffer |
+| Ensemble | Marsha Bagwell |
+| Ensemble | Austin Colyer |
+| Ensemble | Peter Schroeder |
+| Ensemble | Rita Oney Best |
+| Ensemble | Berdeen Pigorsh |
+| Ensemble | Ronald De Felice |
+| Ensemble | Sandra Mannis |
 | General Birabeau | Shepperd Strudwick |
 | Hadji | Dick Ensslen |
 | Hassi | Mandingo Shaka |
@@ -61,7 +496,11 @@ sources:
 | Sid El Kar | John Ribecchi |
 | Susan | Britt Swanson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -99,23 +538,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Lee Murray |
 | stage manager | Patricia Drylie |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Frank Mandel |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+French General Birabeau has been sent to Morocco to root out and destroy the Riffs, a band of desert rebels, who threaten the safety of the French outpost in the Moroccan desert.  Their dashing, daredevil leader is the mysterious "Red Shadow", a Frenchman. The Red Shadow, his Berber lieutenant, Sid El Kar, and their wealthy host, Ali Ben Ali, discuss the relative merits of the Eastern tradition of love for a harem of women (like having a garden full of fragrant flowers), and the Western ideal of loving one woman for life. Margot Bonvalet, a lovely, sassy French girl, is soon to be married at the French fort to Birabeau's right-hand man, Captain Fontaine.  Birabeau's son Pierre, in reality the Red Shadow, loves Margot, but pretends to be a milksop to preserve his secret identity.  Meanwhile, Benny, a reporter, and Susan, the girl who loves him, provide comic relief.
+Margot tells Pierre that she secretly yearns to be swept into the arms of some bold, dashing sheik, perhaps even the Red Shadow himself.  Pierre, as the Red Shadow, kidnaps Margot and declares his love for her.  To her surprise, Margot's mysterious abductor treats her with every Western consideration.  Benny and Susan are captured too.  When the Red Shadow comes face to face with General Birabeau, the old man challenges the rebel leader to a duel.  Of course Pierre will not kill his own father, so he refuses to fight, losing the respect of the Riffs.  Azuri, a sinuous and secretive native dancing girl, who knows the secret of the Red Shadow's true identity, might be persuaded to reveal the information if she could capture the attention of Captain Fontaine. Eventually, the Red Shadow's identity is discovered, a deal is struck with the Riffs, and Pierre and Margot live happily ever after.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Desert Song](https://en.wikipedia.org/wiki/The_Desert_Song) (CC BY-SA).

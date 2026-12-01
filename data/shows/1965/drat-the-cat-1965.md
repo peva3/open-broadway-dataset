@@ -1,30 +1,386 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4318"
 title: "Drat! The Cat!"
 slug: "drat-the-cat-1965"
+aliases:
+  - "Cat and Mouse (working title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1965-10-10"
-closing_date: "1965-10-23"
-preview_date: null
-performances: 8
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1965-10-10"
+  closing: "1965-10-23"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1965-10-10"
+      end: "1965-10-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Minister"
+      performer: "Al Lanti"
+      person_id: "1623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor"
+      performer: "Alfred Spindleman"
+      person_id: "3058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrolman"
+      performer: "Barney Johnston"
+      person_id: "8466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Beth Howland"
+      person_id: "10309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrolman"
+      performer: "Bill Starr"
+      person_id: "11289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carmen Morales"
+      person_id: "14636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pincer"
+      performer: "Charles Durning"
+      person_id: "16205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrolman"
+      performer: "Dan Siretta"
+      person_id: "20749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge"
+      performer: "David Goldstein"
+      person_id: "21778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Purefoy"
+      performer: "Elliott Gould"
+      person_id: "30074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mallet"
+      performer: "Gene Varrone"
+      person_id: "38047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrolman"
+      performer: "George Marcy"
+      person_id: "39089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Van Guilder's Butler"
+      performer: "Harry Naughton"
+      person_id: "44266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrolman"
+      performer: "Ian Garry"
+      person_id: "47916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucius Van Guilder"
+      performer: "Jack Fletcher"
+      person_id: "50243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Jacque Dean"
+      person_id: "50914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrolman"
+      performer: "James Powers"
+      person_id: "52032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matilda Van Guilder"
+      performer: "Jane Connell"
+      person_id: "52516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jeri Barto"
+      person_id: "54767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrolman"
+      performer: "Larry Moss"
+      person_id: "64760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrolman"
+      performer: "Leo Bloom"
+      person_id: "66039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Van Guilder"
+      performer: "Lesley Ann Warren"
+      person_id: "66619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lillian Bozinoff"
+      person_id: "67292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate Purefoy"
+      performer: "Lu Leonard"
+      person_id: "69710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Margery Gray"
+      person_id: "72777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor's Wife"
+      performer: "Marian Haraldson"
+      person_id: "73208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julietta Onderdonck"
+      performer: "Mariana Doro"
+      person_id: "73258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Zahn"
+      person_id: "76357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Meg Walter"
+      person_id: "77950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nancy Lynch"
+      person_id: "83533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrolman"
+      performer: "Ralph Farnworth"
+      person_id: "91056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrolman"
+      performer: "Ron Paré"
+      person_id: "95670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emma"
+      performer: "Sandy Ellen"
+      person_id: "98540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrolman"
+      performer: "William Lutz"
+      person_id: "111101"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "dance music"
+      name: "Genevieve Pitot"
+      person_id: "38123"
+    - department: "music"
+      role: "musical director"
+      name: "Herbert Grossman"
+      person_id: "46616"
+    - department: "music"
+      role: "orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "composer"
+      name: "Milton Schafer"
+      person_id: "80134"
+    - department: "direction"
+      role: "director/choreographer"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "design"
+      role: "lighting designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "costume designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "hair designer"
+      name: "Joe Tubens"
+      person_id: "56528"
+  producers:
+    - role: "producer"
+      name: "Norman Rosemont"
+      person_id: "85485"
+  crew:
+    - role: "production stage manager"
+      name: "George Thorn"
+      person_id: "39476"
+    - role: "assistant stage manager"
+      name: "Robert Borod"
+      person_id: "93788"
+    - role: "stage manager"
+      name: "Tom Porter"
+      person_id: "105566"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Drat! The Cat!"
+  url: "https://en.wikipedia.org/wiki/Drat%21_The_Cat%21"
+  pageid: 8646509
+  match_score: 9
+  summary: "Drat! The Cat! is a 1965 musical comedy that follows a gilded age police officer's attempts to arrest The Cat, a notorious jewel thief whose civilian alter ego he is deeply in love with. Its Broadway run lasted just eight days. The show features a book and lyrics by Ira Levin with music by Milton Schafer."
+  plot: "The spoof of late-Victorian melodrama has at its core Alice Van Guilder, who wants to be a career girl at a time when nice young ladies marry well instead of having careers. Frustrated by the obstacles standing in her way, she becomes a cat burglar and plunders the homes of Manhattan's high society in the 1890s."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Drat! The Cat!
 
 *Original musical · opened 10 October 1965 at the Martin Beck Theatre, New York*
+
+## Summary
+
+Drat! The Cat! is a 1965 musical comedy that follows a gilded age police officer's attempts to arrest The Cat, a notorious jewel thief whose civilian alter ego he is deeply in love with. Its Broadway run lasted just eight days. The show features a book and lyrics by Ira Levin with music by Milton Schafer.
 
 ## Run
 
@@ -34,8 +390,14 @@ sources:
 | Previewed from | — |
 | Closed | 1965-10-23 |
 | Performances | 8 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +406,14 @@ sources:
 | Alice Van Guilder | Lesley Ann Warren |
 | Bob Purefoy | Elliott Gould |
 | Emma | Sandy Ellen |
-| Ensemble | Beth Howland, Carmen Morales, Jeri Barto, Lillian Bozinoff, Margery Gray, Mary Zahn, Meg Walter, Nancy Lynch |
+| Ensemble | Beth Howland |
+| Ensemble | Carmen Morales |
+| Ensemble | Jeri Barto |
+| Ensemble | Lillian Bozinoff |
+| Ensemble | Margery Gray |
+| Ensemble | Mary Zahn |
+| Ensemble | Meg Walter |
+| Ensemble | Nancy Lynch |
 | Judge | David Goldstein |
 | Julietta Onderdonck | Mariana Doro |
 | Kate Purefoy | Lu Leonard |
@@ -55,11 +424,25 @@ sources:
 | Mayor | Alfred Spindleman |
 | Mayor's Wife | Marian Haraldson |
 | Minister | Al Lanti |
-| Patrolman | Barney Johnston, Bill Starr, Dan Siretta, George Marcy, Ian Garry, James Powers, Larry Moss, Leo Bloom, Ralph Farnworth, Ron Paré, William Lutz |
+| Patrolman | William Lutz |
+| Patrolman | Bill Starr |
+| Patrolman | Dan Siretta |
+| Patrolman | George Marcy |
+| Patrolman | Ian Garry |
+| Patrolman | James Powers |
+| Patrolman | Larry Moss |
+| Patrolman | Leo Bloom |
+| Patrolman | Barney Johnston |
+| Patrolman | Ralph Farnworth |
+| Patrolman | Ron Paré |
 | Pincer | Charles Durning |
 | Van Guilder's Butler | Harry Naughton |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -99,23 +482,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | George Thorn |
 | stage manager | Tom Porter |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Ira Levin |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The spoof of late-Victorian melodrama has at its core Alice Van Guilder, who wants to be a career girl at a time when nice young ladies marry well instead of having careers. Frustrated by the obstacles standing in her way, she becomes a cat burglar and plunders the homes of Manhattan's high society in the 1890s.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Drat! The Cat!](https://en.wikipedia.org/wiki/Drat%21_The_Cat%21) (CC BY-SA).

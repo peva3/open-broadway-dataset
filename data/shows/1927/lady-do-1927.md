@@ -1,25 +1,508 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322545"
 title: "Lady Do"
 slug: "lady-do-1927"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1927-04-18"
-closing_date: "1927-06-04"
-preview_date: null
-performances: 56
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Liberty Theatre"
-  city: "New York"
-  id: "5250"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1927-04-18"
+  closing: "1927-06-04"
+counts:
+  previews: null
+  performances: 56
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Liberty Theatre"
+      city: "New York"
+      start: "1927-04-18"
+      end: "1927-06-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "William Walthal"
+      performer: "AS Byron"
+      person_id: "431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Ada Winston"
+      person_id: "741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Betty McMillan"
+      person_id: "10732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Billy Skinner"
+      person_id: "11616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Bobby Campbell"
+      person_id: "12255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Buddy Niles"
+      person_id: "13435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Cecil Boylan"
+      person_id: "15568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Edward Mackey"
+      person_id: "28107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Edyth Ray"
+      person_id: "28639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Elizabeth Huber"
+      person_id: "29615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Frances Suzanne"
+      person_id: "34841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marion Hobart"
+      performer: "Frances Upton"
+      person_id: "34854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "George Ganz"
+      person_id: "38767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henri"
+      performer: "Glenn McComas"
+      person_id: "40982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valda De Corsona"
+      performer: "Harriett Lorraine"
+      person_id: "43617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen"
+      performer: "Helen Fables"
+      person_id: "45174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Helen Landis"
+      person_id: "45347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Four Buddies"
+      performer: "Henry Shope"
+      person_id: "46381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Hester Bailey"
+      person_id: "46914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Four Buddies"
+      performer: "James A Waites"
+      person_id: "51143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jill"
+      performer: "Jane Moore"
+      person_id: "52693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henriette"
+      performer: "Jane Swanson"
+      person_id: "52772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Jean Swanson"
+      person_id: "53769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Jean Watson"
+      person_id: "53798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Johanna Unger"
+      person_id: "56701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "John Coughlin"
+      person_id: "57175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "John McCoughlin"
+      person_id: "58103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke De Corsona"
+      performer: "Joseph Lertora"
+      person_id: "59765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Nurse"
+      performer: "Juanita Zerbe"
+      person_id: "60633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Flunkey"
+      performer: "Julio Alvarez"
+      person_id: "61313"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "June Ferguson"
+      person_id: "61421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose Walthal"
+      performer: "Karyl Norman"
+      person_id: "61961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georges"
+      performer: "Leonard Saxon"
+      person_id: "66447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pat Perkins"
+      performer: "Lew Hearn"
+      person_id: "66945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Lew Walker"
+      person_id: "66977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Pop\" Poulet"
+      performer: "Luis Alberni"
+      person_id: "70117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Margaret Seidel"
+      person_id: "72651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mimi"
+      performer: "Marguerite Dunne"
+      person_id: "72944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Marion Herson"
+      person_id: "74091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Walthal"
+      performer: "Maude Odell"
+      person_id: "77001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorothy Walthal"
+      performer: "Nancy Welford"
+      person_id: "83616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fifi"
+      performer: "Ninon Natalie"
+      person_id: "85016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Oliver Wendel Twist"
+      person_id: "86002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis"
+      performer: "Paul Darnelle"
+      person_id: "87537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Peggy Pidgin"
+      person_id: "88662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Four Buddies"
+      performer: "Philip Duey"
+      person_id: "89707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Polly Ray"
+      person_id: "90309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Powers"
+      performer: "Ralph Whitehead"
+      person_id: "91224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Rita Dunne"
+      person_id: "93468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rita"
+      performer: "Rita Howard"
+      person_id: "93487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Rosalie Trego"
+      person_id: "95963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Ruth Sato"
+      person_id: "97400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack"
+      performer: "Sylvan Lee"
+      person_id: "102595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Thelma Rankin"
+      person_id: "104056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Virginia Ray"
+      person_id: "107999"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Abel Baer"
+      person_id: "579"
+    - department: "music"
+      role: "orchestrator"
+      name: "Frank E Barry"
+      person_id: "35409"
+    - department: "music"
+      role: "lyricist"
+      name: "Joseph Young"
+      person_id: "60120"
+    - department: "music"
+      role: "musical director"
+      name: "Louis Gress"
+      person_id: "69101"
+    - department: "direction"
+      role: "director (stage director)"
+      name: "P A Leonard"
+      person_id: "86441"
+    - department: "design"
+      role: "costume designer"
+      name: "Ellis Porter"
+      person_id: "30109"
+    - department: "design"
+      role: "scenic designer"
+      name: "Gus Wimazal"
+      person_id: "42233"
+  producers:
+    - role: "producer"
+      name: "Frank L Teller"
+      person_id: "35653"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Lady Do
@@ -34,8 +517,14 @@ sources:
 | Previewed from | — |
 | Closed | 1927-06-04 |
 | Performances | 56 |
-| Theatre | Liberty Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Liberty Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,14 +535,42 @@ sources:
 | Dorothy Walthal | Nancy Welford |
 | Duke De Corsona | Joseph Lertora |
 | Fifi | Ninon Natalie |
-| Gentleman of the Ensemble | Billy Skinner, Buddy Niles, Edward Mackey, George Ganz, John Coughlin, John McCoughlin, Lew Walker, Oliver Wendel Twist |
+| Gentleman of the Ensemble | Billy Skinner |
+| Gentleman of the Ensemble | Buddy Niles |
+| Gentleman of the Ensemble | Edward Mackey |
+| Gentleman of the Ensemble | George Ganz |
+| Gentleman of the Ensemble | John Coughlin |
+| Gentleman of the Ensemble | John McCoughlin |
+| Gentleman of the Ensemble | Lew Walker |
+| Gentleman of the Ensemble | Oliver Wendel Twist |
 | Georges | Leonard Saxon |
 | Helen | Helen Fables |
 | Henri | Glenn McComas |
 | Henriette | Jane Swanson |
 | Jack | Sylvan Lee |
 | Jill | Jane Moore |
-| Lady of the Ensemble | Ada Winston, Betty McMillan, Bobby Campbell, Cecil Boylan, Edyth Ray, Elizabeth Huber, Frances Suzanne, Helen Landis, Hester Bailey, Jean Swanson, Jean Watson, Johanna Unger, June Ferguson, Margaret Seidel, Marion Herson, Peggy Pidgin, Polly Ray, Rita Dunne, Rosalie Trego, Ruth Sato, Thelma Rankin, Virginia Ray |
+| Lady of the Ensemble | Thelma Rankin |
+| Lady of the Ensemble | Betty McMillan |
+| Lady of the Ensemble | Virginia Ray |
+| Lady of the Ensemble | Bobby Campbell |
+| Lady of the Ensemble | Cecil Boylan |
+| Lady of the Ensemble | Edyth Ray |
+| Lady of the Ensemble | Elizabeth Huber |
+| Lady of the Ensemble | Frances Suzanne |
+| Lady of the Ensemble | Helen Landis |
+| Lady of the Ensemble | Hester Bailey |
+| Lady of the Ensemble | Jean Swanson |
+| Lady of the Ensemble | Jean Watson |
+| Lady of the Ensemble | Johanna Unger |
+| Lady of the Ensemble | June Ferguson |
+| Lady of the Ensemble | Margaret Seidel |
+| Lady of the Ensemble | Marion Herson |
+| Lady of the Ensemble | Ada Winston |
+| Lady of the Ensemble | Peggy Pidgin |
+| Lady of the Ensemble | Polly Ray |
+| Lady of the Ensemble | Rita Dunne |
+| Lady of the Ensemble | Rosalie Trego |
+| Lady of the Ensemble | Ruth Sato |
 | Louis | Paul Darnelle |
 | Marion Hobart | Frances Upton |
 | Mimi | Marguerite Dunne |
@@ -62,12 +579,18 @@ sources:
 | Powers | Ralph Whitehead |
 | Rita | Rita Howard |
 | Rose Walthal | Karyl Norman |
-| The Four Buddies | Henry Shope, James A Waites, Philip Duey |
+| The Four Buddies | Henry Shope |
+| The Four Buddies | James A Waites |
+| The Four Buddies | Philip Duey |
 | The Nurse | Juanita Zerbe |
 | Valda De Corsona | Harriett Lorraine |
 | William Walthal | AS Byron |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -99,6 +622,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | press representative | D Frank Marcus |
 | producer | Frank L Teller |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -106,18 +637,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Jack McClellan |
 | theatre owner / operator | AL Erlanger |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

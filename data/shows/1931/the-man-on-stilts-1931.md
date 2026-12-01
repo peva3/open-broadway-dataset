@@ -1,25 +1,342 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315537"
 title: "The Man on Stilts"
 slug: "the-man-on-stilts-1931"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1931-09-09"
-closing_date: null
-preview_date: null
-performances: 6
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-09-09"
+  closing: null
+counts:
+  previews: null
+  performances: 6
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1931-09-09"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mr. Yellow Sheet"
+      performer: "Arthur Marlowe"
+      person_id: "7171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bellboy"
+      performer: "Bruce Duncan"
+      person_id: "13159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Song Plugger"
+      performer: "Charles F O'Connor"
+      person_id: "16275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ted Sensibull"
+      performer: "Charles Thompson"
+      person_id: "17048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Tousey"
+      performer: "Eda Heinemann"
+      person_id: "26664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. White Sheet"
+      performer: "Elmer Cornell"
+      person_id: "30150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Van Allen"
+      performer: "Flora Zabelle"
+      person_id: "33903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Human Fly"
+      performer: "Frank Layton"
+      person_id: "35669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Radio Engineer"
+      performer: "Garland Kerr"
+      person_id: "37612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rufus Blindloss"
+      performer: "George Pembroke"
+      person_id: "39234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fourth Porter"
+      performer: "Harold Enright"
+      person_id: "43265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heine Clabber"
+      performer: "Harold Kennedy"
+      person_id: "43337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Godfrey Block"
+      performer: "Harry Ellerbe"
+      person_id: "43934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mark Van Allen"
+      performer: "Harry Knapp"
+      person_id: "44134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgia Van Allen"
+      performer: "Helen Dodge"
+      person_id: "45135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Tabloid"
+      performer: "Helen Dudley"
+      person_id: "45148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McGann"
+      performer: "Hobart Cavanaugh"
+      person_id: "47101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Pink Sheet"
+      performer: "Jack Daniels"
+      person_id: "50178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Porter"
+      performer: "Jack Tyler"
+      person_id: "50714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Porter"
+      performer: "James Bruce"
+      person_id: "51261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Radio Announcer"
+      performer: "\"ii\" James Macdonald"
+      person_id: "51848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman Doyle"
+      performer: "James T Ford"
+      person_id: "52197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cleary"
+      performer: "Kirk Brown Jr."
+      person_id: "63923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Accordion Player"
+      performer: "Len Doig"
+      person_id: "65922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Homey\" Callahan"
+      performer: "Lillian Emerson"
+      person_id: "67358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phoebe Smith"
+      performer: "Madeline King"
+      person_id: "71324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minnie Schmaltz"
+      performer: "Maud Burns"
+      person_id: "76854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A.L. Fishel"
+      performer: "Mel Taylor"
+      person_id: "78026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Detective"
+      performer: "Owen Coll"
+      person_id: "86396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Magazine Man"
+      performer: "Pascal Cowan"
+      person_id: "86751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Englehouse Verbena Coffypopper"
+      performer: "Paul Porter"
+      person_id: "87919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Day"
+      performer: "Raymond Bramley"
+      person_id: "91677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Abner Tarbottom"
+      performer: "Robert Cummings"
+      person_id: "93940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "B.J. Goldfoyle"
+      performer: "Samuel Schneider"
+      person_id: "98417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Porter"
+      performer: "William Layden"
+      person_id: "111049"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Arthur Hopkins"
+      person_id: "7072"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Man on Stilts
@@ -34,8 +351,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 6 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -77,7 +400,15 @@ sources:
 | The Human Fly | Frank Layton |
 | Third Porter | James Bruce |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,25 +416,58 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Arthur Hopkins |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Albert Wineman Barker |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

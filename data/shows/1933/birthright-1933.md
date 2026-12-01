@@ -1,30 +1,281 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314598"
 title: "Birthright"
 slug: "birthright-1933"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1933-11-21"
-closing_date: null
-preview_date: null
-performances: 7
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "49th Street Theatre"
-  city: "New York"
-  id: "6902"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1933-11-21"
+  closing: null
+counts:
+  previews: null
+  performances: 7
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "49th Street Theatre"
+      city: "New York"
+      start: "1933-11-21"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Kurt Strasser"
+      performer: "Donald Beddoe"
+      person_id: "84"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willi"
+      performer: "Alan Bunce"
+      person_id: "1775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max"
+      performer: "Alan Gould"
+      person_id: "1827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abram"
+      performer: "Charles P Burrows"
+      person_id: "16812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hilda"
+      performer: "Charlotte Reynolds"
+      person_id: "17368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hugo"
+      performer: "Courtney White"
+      person_id: "19915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfred"
+      performer: "David Leonard"
+      person_id: "21982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nazi Shock Trooper"
+      performer: "Dennis Gurney"
+      person_id: "23038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nazi Shock Trooper"
+      performer: "Don Shelton"
+      person_id: "24105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph"
+      performer: "Edgar Stehli"
+      person_id: "26954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friedrich Lowenberg"
+      performer: "Harold Elliott"
+      person_id: "43264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Erik Phalaum"
+      performer: "Harry Levian"
+      person_id: "44177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karl"
+      performer: "Hayden Roike"
+      person_id: "44672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leopold"
+      performer: "Herbert Warren"
+      person_id: "46752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nazi Shock Trooper"
+      performer: "Jay Addison"
+      person_id: "53229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nazi Shock Trooper"
+      performer: "Joseph Grant"
+      person_id: "59626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freeda"
+      performer: "Julio Brown"
+      person_id: "61315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nazi Shock Trooper"
+      performer: "Larry Williams"
+      person_id: "64827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Walter Federmann"
+      performer: "Milano Tilden"
+      person_id: "79688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jakob Eisner"
+      performer: "Montagu Love"
+      person_id: "81725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elga"
+      performer: "Rose Burdick"
+      person_id: "96067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nazi Shock Trooper"
+      performer: "Stephen Courtleigh"
+      person_id: "101230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara"
+      performer: "Sylvia Field"
+      person_id: "102649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minna"
+      performer: "Thais Lawton"
+      person_id: "103640"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Robert Rossen"
+      person_id: "94757"
+    - department: "design"
+      role: "scenic designer"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Birthright (play)"
+  url: "https://en.wikipedia.org/wiki/Birthright_%28play%29"
+  pageid: 84471258
+  match_score: 8
+  summary: "Birthright is a  dramatic stage play written by American playwright Jonathan Spector. The play concerns a group of six friends who meet during their Birthright trip and how their lives and relationships change between three timeframes in 2006, 2016, and 2024."
+  plot: "A group of six young Ashkenazi Jewish Americans meet during their Birthright trip in 2006. In the decades to come, the play observes how their relationships and lives change until they are nearing forty years old."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Birthright
 
 *Original play · opened 21 November 1933 at the 49th Street Theatre, New York*
+
+## Summary
+
+Birthright is a  dramatic stage play written by American playwright Jonathan Spector. The play concerns a group of six friends who meet during their Birthright trip and how their lives and relationships change between three timeframes in 2006, 2016, and 2024.
 
 ## Run
 
@@ -34,8 +285,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 7 |
-| Theatre | 49th Street Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | 49th Street Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -58,10 +315,23 @@ sources:
 | Leopold | Herbert Warren |
 | Max | Alan Gould |
 | Minna | Thais Lawton |
-| Nazi Shock Trooper | Dennis Gurney, Don Shelton, Jay Addison, Joseph Grant, Larry Williams, Stephen Courtleigh |
+| Nazi Shock Trooper | Stephen Courtleigh |
+| Nazi Shock Trooper | Dennis Gurney |
+| Nazi Shock Trooper | Don Shelton |
+| Nazi Shock Trooper | Jay Addison |
+| Nazi Shock Trooper | Joseph Grant |
+| Nazi Shock Trooper | Larry Williams |
 | Willi | Alan Bunce |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -75,25 +345,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Cleon Throckmorton |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Richard Maibaum |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A group of six young Ashkenazi Jewish Americans meet during their Birthright trip in 2006. In the decades to come, the play observes how their relationships and lives change until they are nearing forty years old.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Birthright (play)](https://en.wikipedia.org/wiki/Birthright_%28play%29) (CC BY-SA).

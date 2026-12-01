@@ -1,30 +1,497 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5738"
 title: "Love Life"
 slug: "love-life-1948"
+aliases:
+  - "A Dish for the Gods (working title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1948-10-07"
-closing_date: "1949-05-14"
-preview_date: null
-performances: 252
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "46th Street Theatre"
-  city: "New York"
-  id: "6906"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1948-10-07"
+  closing: "1949-05-14"
+counts:
+  previews: null
+  performances: 252
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "46th Street Theatre"
+      city: "New York"
+      start: "1948-10-07"
+      end: "1949-05-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dancer"
+      performer: "Arthur Partington"
+      person_id: "7227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Barbara McCutcheon"
+      person_id: "8316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Speedy Pair"
+      performer: "Bill Bradley"
+      person_id: "11050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Bill Bradley"
+      person_id: "11051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth Cooper"
+      performer: "Carol O'Donnell"
+      person_id: "14790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Mysticism"
+      performer: "Carolyn Maye"
+      person_id: "15041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth Cooper"
+      performer: "Cheryl Archer"
+      person_id: "17489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "David Collyer"
+      person_id: "21630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harvey"
+      performer: "\"ii\" David Thomas"
+      person_id: "22339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Dorothea Berthelson"
+      person_id: "24794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Elizabeth Gibson"
+      person_id: "29580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trapeze Artist"
+      performer: "Elly Ardelty"
+      person_id: "30123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walt"
+      performer: "Evans Thornton"
+      person_id: "32750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soloist"
+      performer: "Faye Elizabeth Smith"
+      person_id: "33549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lawyer"
+      performer: "Frank Westbrook"
+      person_id: "36082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Go-Getter"
+      performer: "Gene Tobin"
+      person_id: "38043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Horoscope"
+      performer: "Holly Harris"
+      person_id: "47148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Jack Claus"
+      person_id: "50142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Quartette"
+      performer: "James Young"
+      person_id: "52320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Janet Gaylord"
+      person_id: "52866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Jay Lloyd"
+      person_id: "53311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Magician"
+      performer: "Jay Marshall"
+      person_id: "53317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Correspondent"
+      performer: "Jean Kinsella"
+      person_id: "53614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "John Diggs"
+      person_id: "57276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny Cooper"
+      performer: "Johnny Stewart"
+      person_id: "58976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hobo"
+      performer: "Johnny Thompson"
+      person_id: "58977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "\"i\" Johnny Thompson"
+      person_id: "58978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Joseph James"
+      person_id: "59694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Josephine Lambert"
+      person_id: "60218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Jules Racine"
+      person_id: "60884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Go-Getter"
+      performer: "Larry Robbins"
+      person_id: "64783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tot"
+      performer: "Lenn Dale"
+      person_id: "65966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Lily Paget"
+      person_id: "67665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Taylor"
+      performer: "Lyle Bettger"
+      person_id: "70334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Mariane Oliphant"
+      person_id: "73263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Marie Leidal"
+      person_id: "73569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Will"
+      performer: "Mark Kramer"
+      person_id: "74689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Cooper"
+      performer: "Nanette Fabray"
+      person_id: "83635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Nina Frenkin"
+      person_id: "84928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Pat Hammerlee"
+      person_id: "86802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Peggy Turnley"
+      person_id: "88709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Cooper"
+      performer: "Ray Middleton"
+      person_id: "91582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Go-Getter"
+      performer: "Robert Byrn"
+      person_id: "93829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Rosalie Alter"
+      person_id: "95939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hep Cat"
+      performer: "Scott Merrill"
+      person_id: "99025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Stanley Simmons"
+      person_id: "100956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "\"ii\" Stanley Simmons"
+      person_id: "100958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Sylvia Stahlman"
+      person_id: "102726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Tony Charmoli"
+      person_id: "105861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boylan"
+      performer: "Victor Clarke"
+      person_id: "107146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Vincent Gugleotti"
+      person_id: "107430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Virginia Conwell"
+      person_id: "107836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Wana Allison"
+      person_id: "109385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "William Veasey"
+      person_id: "111639"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "bookwriter/lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "orchestrator"
+      name: "Kurt Weill"
+      person_id: "64241"
+  producers: []
+  crew:
+    - role: "stage manager"
+      name: "James C Wicker"
+      person_id: "51297"
+    - role: "production stage manager"
+      name: "Robert Calley"
+      person_id: "93844"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Love Life (musical)"
+  url: "https://en.wikipedia.org/wiki/Love_Life_%28musical%29"
+  pageid: 1154841
+  match_score: 13
+  summary: "Love Life is a musical written by Kurt Weill (music) and Alan Jay Lerner (book and lyrics). \nThe musical opened at the 46th Street Theatre on Broadway (now the Richard Rodgers) on October 7, 1948, and closed on May 14, 1949, after having played 252 performances. The original production starred Ray Middleton and Nanette Fabray, was directed by Elia Kazan, and choreographed by Michael Kidd. Fabray won the Tony Award for Best Leading Actress in a Musical for her performance."
+  plot: "The show told the story of a married couple, Sam and Susan Cooper, who never age as they progress from 1791 to 1948, encountering difficulties in their marriage (and thus the very fabric of marriage) as they struggle to cope with changing social mores. One of the earliest examples of the concept musical, the action of Love Life was interspersed with vaudeville-style numbers that commented on the story, in a way very similar to Cabaret (which opened in 1966)."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Love Life
 
 *Original musical · opened 07 October 1948 at the 46th Street Theatre, New York*
+
+## Summary
+
+Love Life is a musical written by Kurt Weill (music) and Alan Jay Lerner (book and lyrics). 
+The musical opened at the 46th Street Theatre on Broadway (now the Richard Rodgers) on October 7, 1948, and closed on May 14, 1949, after having played 252 performances. The original production starred Ray Middleton and Nanette Fabray, was directed by Elia Kazan, and choreographed by Michael Kidd. Fabray won the Tony Award for Best Leading Actress in a Musical for her performance.
 
 ## Run
 
@@ -34,20 +501,51 @@ sources:
 | Previewed from | — |
 | Closed | 1949-05-14 |
 | Performances | 252 |
-| Theatre | 46th Street Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | 46th Street Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| A Go-Getter | Gene Tobin, Larry Robbins, Robert Byrn |
+| A Go-Getter | Gene Tobin |
+| A Go-Getter | Larry Robbins |
+| A Go-Getter | Robert Byrn |
 | Boylan | Victor Clarke |
-| Child | Nina Frenkin, Vincent Gugleotti |
+| Child | Vincent Gugleotti |
+| Child | Nina Frenkin |
 | Correspondent | Jean Kinsella |
-| Dancer | Arthur Partington, Janet Gaylord, Stanley Simmons, Wana Allison |
-| Elizabeth Cooper | Carol O'Donnell, Cheryl Archer |
-| Ensemble/Other Roles | "i" Johnny Thompson, "ii" Stanley Simmons, Barbara McCutcheon, Bill Bradley, Elizabeth Gibson, Jack Claus, Jay Lloyd, John Diggs, Joseph James, Josephine Lambert, Jules Racine, Lily Paget, Mariane Oliphant, Pat Hammerlee, Rosalie Alter, Sylvia Stahlman, Tony Charmoli, Virginia Conwell, William Veasey |
+| Dancer | Stanley Simmons |
+| Dancer | Wana Allison |
+| Dancer | Janet Gaylord |
+| Dancer | Arthur Partington |
+| Elizabeth Cooper | Carol O'Donnell |
+| Elizabeth Cooper | Cheryl Archer |
+| Ensemble/Other Roles | "ii" Stanley Simmons |
+| Ensemble/Other Roles | Sylvia Stahlman |
+| Ensemble/Other Roles | Tony Charmoli |
+| Ensemble/Other Roles | Virginia Conwell |
+| Ensemble/Other Roles | Bill Bradley |
+| Ensemble/Other Roles | William Veasey |
+| Ensemble/Other Roles | Elizabeth Gibson |
+| Ensemble/Other Roles | Jack Claus |
+| Ensemble/Other Roles | Jay Lloyd |
+| Ensemble/Other Roles | John Diggs |
+| Ensemble/Other Roles | "i" Johnny Thompson |
+| Ensemble/Other Roles | Joseph James |
+| Ensemble/Other Roles | Josephine Lambert |
+| Ensemble/Other Roles | Jules Racine |
+| Ensemble/Other Roles | Lily Paget |
+| Ensemble/Other Roles | Mariane Oliphant |
+| Ensemble/Other Roles | Barbara McCutcheon |
+| Ensemble/Other Roles | Pat Hammerlee |
+| Ensemble/Other Roles | Rosalie Alter |
 | Harvey | "ii" David Thomas |
 | Hep Cat | Scott Merrill |
 | Hobo | Johnny Thompson |
@@ -58,7 +556,10 @@ sources:
 | One of the Quartette | James Young |
 | One of the Speedy Pair | Bill Bradley |
 | Sam Cooper | Ray Middleton |
-| Singer | David Collyer, Dorothea Berthelson, Marie Leidal, Peggy Turnley |
+| Singer | David Collyer |
+| Singer | Dorothea Berthelson |
+| Singer | Marie Leidal |
+| Singer | Peggy Turnley |
 | Soloist | Faye Elizabeth Smith |
 | Susan Cooper | Nanette Fabray |
 | The Magician | Jay Marshall |
@@ -68,7 +569,11 @@ sources:
 | Will | Mark Kramer |
 | William Taylor | Lyle Bettger |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -76,6 +581,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | bookwriter/lyricist | Alan Jay Lerner |
 | orchestrator | Kurt Weill |
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -90,6 +603,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Robert Calley |
 | stage manager | James C Wicker |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -99,17 +616,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | orchestra manager | Morris Stonzek |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The show told the story of a married couple, Sam and Susan Cooper, who never age as they progress from 1791 to 1948, encountering difficulties in their marriage (and thus the very fabric of marriage) as they struggle to cope with changing social mores. One of the earliest examples of the concept musical, the action of Love Life was interspersed with vaudeville-style numbers that commented on the story, in a way very similar to Cabaret (which opened in 1966).
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Love Life (musical)](https://en.wikipedia.org/wiki/Love_Life_%28musical%29) (CC BY-SA).

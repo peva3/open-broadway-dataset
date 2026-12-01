@@ -1,30 +1,781 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11551"
 title: "I'm Not Rappaport"
 slug: "i-m-not-rappaport-1985"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1985-11-19"
-closing_date: "1988-01-17"
-preview_date: null
-performances: 891
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1985-11-19"
+  closing: "1988-01-17"
+counts:
+  previews: null
+  performances: 891
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1985-11-19"
+      end: "1988-01-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Midge"
+      performer: "Cleavon Little"
+      person_id: "18945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laurie"
+      performer: "Elaine Bromka"
+      person_id: "28852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danforth"
+      performer: "Gregg Almquist"
+      person_id: "41926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gilley"
+      performer: "Jace Alexander"
+      person_id: "50033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gilley"
+      performer: "Josh Pais"
+      person_id: "60319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Natt"
+      performer: "Judd Hirsch"
+      person_id: "60644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laurie"
+      performer: "Liann Pattison"
+      person_id: "67130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara"
+      performer: "Mercedes Ruehl"
+      person_id: "78215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danforth"
+      performer: "Richard Council"
+      person_id: "92622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Cowboy"
+      performer: "Richard E Council"
+      person_id: "92681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nat"
+      performer: "Salem Ludwig"
+      person_id: "97843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Cowboy"
+      performer: "Steve Ryan"
+      person_id: "101584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Midge"
+      performer: "William Courtleigh Jr."
+      person_id: "110435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Midge"
+      performer: "William Hall Jr."
+      person_id: "110790"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "fight director"
+      name: "B H Barry"
+      person_id: "7920"
+    - department: "design"
+      role: "make-up designer"
+      name: "Joseph Laudati"
+      person_id: "59751"
+  producers: []
+  crew:
+    - role: "stage manager"
+      name: "Charles Kindl"
+      person_id: "16567"
+    - role: "production stage manager"
+      name: "Thomas A Kelly"
+      person_id: "104325"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1985-11-24"
+  last_week: "1988-01-17"
+  weeks: 113
+  total_gross: 14950986
+  total_attendance: 571321
+  total_performances: 891
+  average_ticket: 26.17
+  average_capacity_pct: 81.8
+  best_week: "1988-01-03"
+  best_week_gross: 195249
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1985-11-24"
+      gross: 115436
+      attendance: 4959
+      capacity_pct: 78.96
+      performances: 8
+    - week: "1985-12-01"
+      gross: 131965
+      attendance: 5514
+      capacity_pct: 87.8
+      performances: 8
+    - week: "1985-12-08"
+      gross: 132546
+      attendance: 5313
+      capacity_pct: 84.6
+      performances: 8
+    - week: "1985-12-15"
+      gross: 126296
+      attendance: 5010
+      capacity_pct: 79.78
+      performances: 8
+    - week: "1985-12-22"
+      gross: 99965
+      attendance: 4029
+      capacity_pct: 64.16
+      performances: 8
+    - week: "1985-12-29"
+      gross: 156620
+      attendance: 6030
+      capacity_pct: 96.02
+      performances: 8
+    - week: "1986-01-05"
+      gross: 138805
+      attendance: 5342
+      capacity_pct: 85.06
+      performances: 8
+    - week: "1986-01-12"
+      gross: 123740
+      attendance: 4975
+      capacity_pct: 79.22
+      performances: 8
+    - week: "1986-01-19"
+      gross: 130954
+      attendance: 5170
+      capacity_pct: 82.32
+      performances: 8
+    - week: "1986-01-26"
+      gross: 103056
+      attendance: 4083
+      capacity_pct: 65.02
+      performances: 8
+    - week: "1986-02-02"
+      gross: 99388
+      attendance: 3935
+      capacity_pct: 62.66
+      performances: 8
+    - week: "1986-02-09"
+      gross: 91967
+      attendance: 3524
+      capacity_pct: 56.11
+      performances: 8
+    - week: "1986-02-16"
+      gross: 113771
+      attendance: 4253
+      capacity_pct: 67.72
+      performances: 8
+    - week: "1986-02-23"
+      gross: 106795
+      attendance: 4265
+      capacity_pct: 67.91
+      performances: 8
+    - week: "1986-03-02"
+      gross: 98403
+      attendance: 3954
+      capacity_pct: 62.96
+      performances: 8
+    - week: "1986-03-09"
+      gross: 108447
+      attendance: 4401
+      capacity_pct: 70.08
+      performances: 8
+    - week: "1986-03-16"
+      gross: 116316
+      attendance: 4712
+      capacity_pct: 75.03
+      performances: 8
+    - week: "1986-03-23"
+      gross: 119211
+      attendance: 4712
+      capacity_pct: 75.03
+      performances: 8
+    - week: "1986-03-30"
+      gross: 130262
+      attendance: 5328
+      capacity_pct: 84.84
+      performances: 8
+    - week: "1986-04-06"
+      gross: 120639
+      attendance: 5002
+      capacity_pct: 79.65
+      performances: 8
+    - week: "1986-04-13"
+      gross: 120252
+      attendance: 4757
+      capacity_pct: 75.75
+      performances: 8
+    - week: "1986-04-20"
+      gross: 110253
+      attendance: 4339
+      capacity_pct: 69.09
+      performances: 8
+    - week: "1986-04-27"
+      gross: 106103
+      attendance: 4207
+      capacity_pct: 66.99
+      performances: 8
+    - week: "1986-05-04"
+      gross: 122115
+      attendance: 4968
+      capacity_pct: 79.11
+      performances: 8
+    - week: "1986-05-11"
+      gross: 129477
+      attendance: 5127
+      capacity_pct: 81.64
+      performances: 8
+    - week: "1986-05-18"
+      gross: 147758
+      attendance: 5613
+      capacity_pct: 89.38
+      performances: 8
+    - week: "1986-05-25"
+      gross: 145497
+      attendance: 5639
+      capacity_pct: 89.79
+      performances: 8
+    - week: "1986-06-01"
+      gross: 117005
+      attendance: 4820
+      capacity_pct: 76.75
+      performances: 8
+    - week: "1986-06-08"
+      gross: 169164
+      attendance: 6134
+      capacity_pct: 97.68
+      performances: 8
+    - week: "1986-06-15"
+      gross: 172513
+      attendance: 6138
+      capacity_pct: 97.74
+      performances: 8
+    - week: "1986-06-22"
+      gross: 178250
+      attendance: 6179
+      capacity_pct: 98.39
+      performances: 8
+    - week: "1986-06-29"
+      gross: 184533
+      attendance: 6269
+      capacity_pct: 99.82
+      performances: 8
+    - week: "1986-07-06"
+      gross: 159254
+      attendance: 5759
+      capacity_pct: 91.7
+      performances: 8
+    - week: "1986-07-13"
+      gross: 176852
+      attendance: 6347
+      capacity_pct: 101.07
+      performances: 8
+    - week: "1986-07-20"
+      gross: 176447
+      attendance: 6419
+      capacity_pct: 102.21
+      performances: 8
+    - week: "1986-07-27"
+      gross: 176929
+      attendance: 6087
+      capacity_pct: 96.93
+      performances: 8
+    - week: "1986-08-03"
+      gross: 175953
+      attendance: 6363
+      capacity_pct: 101.58
+      performances: 8
+    - week: "1986-08-10"
+      gross: 181510
+      attendance: 6337
+      capacity_pct: 101.17
+      performances: 8
+    - week: "1986-08-17"
+      gross: 178727
+      attendance: 6220
+      capacity_pct: 99.04
+      performances: 8
+    - week: "1986-08-24"
+      gross: 179351
+      attendance: 5569
+      capacity_pct: 88.68
+      performances: 8
+    - week: "1986-08-31"
+      gross: 183708
+      attendance: 6452
+      capacity_pct: 103.0
+      performances: 8
+    - week: "1986-09-07"
+      gross: 134234
+      attendance: 5525
+      capacity_pct: 88.2
+      performances: 8
+    - week: "1986-09-14"
+      gross: 158739
+      attendance: 6011
+      capacity_pct: 95.96
+      performances: 8
+    - week: "1986-09-21"
+      gross: 162664
+      attendance: 6088
+      capacity_pct: 97.19
+      performances: 8
+    - week: "1986-09-28"
+      gross: 166837
+      attendance: 6179
+      capacity_pct: 98.64
+      performances: 8
+    - week: "1986-10-05"
+      gross: 137211
+      attendance: 5611
+      capacity_pct: 89.58
+      performances: 8
+    - week: "1986-10-12"
+      gross: 160920
+      attendance: 6088
+      capacity_pct: 97.19
+      performances: 8
+    - week: "1986-10-19"
+      gross: 160126
+      attendance: 5924
+      capacity_pct: 94.57
+      performances: 8
+    - week: "1986-10-26"
+      gross: 163960
+      attendance: 6000
+      capacity_pct: 95.79
+      performances: 8
+    - week: "1986-11-02"
+      gross: 151179
+      attendance: 5790
+      capacity_pct: 92.43
+      performances: 8
+    - week: "1986-11-09"
+      gross: 164335
+      attendance: 5933
+      capacity_pct: 94.72
+      performances: 8
+    - week: "1986-11-16"
+      gross: 156545
+      attendance: 5854
+      capacity_pct: 93.45
+      performances: 8
+    - week: "1986-11-23"
+      gross: 143622
+      attendance: 5387
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1986-11-30"
+      gross: 154694
+      attendance: 5622
+      capacity_pct: 89.75
+      performances: 8
+    - week: "1986-12-07"
+      gross: 143012
+      attendance: 5264
+      capacity_pct: 84.04
+      performances: 8
+    - week: "1986-12-14"
+      gross: 129560
+      attendance: 4889
+      capacity_pct: 78.05
+      performances: 8
+    - week: "1986-12-21"
+      gross: 103193
+      attendance: 4163
+      capacity_pct: 66.46
+      performances: 8
+    - week: "1986-12-28"
+      gross: 150959
+      attendance: 5753
+      capacity_pct: 91.84
+      performances: 8
+    - week: "1987-01-04"
+      gross: 158019
+      attendance: 5985
+      capacity_pct: 95.55
+      performances: 8
+    - week: "1987-01-11"
+      gross: 124204
+      attendance: 4929
+      capacity_pct: 78.69
+      performances: 8
+    - week: "1987-01-18"
+      gross: 130559
+      attendance: 5066
+      capacity_pct: 80.87
+      performances: 8
+    - week: "1987-01-25"
+      gross: 97863
+      attendance: 3885
+      capacity_pct: 62.02
+      performances: 8
+    - week: "1987-02-01"
+      gross: 102510
+      attendance: 3999
+      capacity_pct: 63.84
+      performances: 8
+    - week: "1987-02-08"
+      gross: 101201
+      attendance: 4080
+      capacity_pct: 65.13
+      performances: 8
+    - week: "1987-02-15"
+      gross: 122342
+      attendance: 5573
+      capacity_pct: 88.97
+      performances: 8
+    - week: "1987-02-22"
+      gross: 121234
+      attendance: 4982
+      capacity_pct: 79.53
+      performances: 8
+    - week: "1987-03-01"
+      gross: 98897
+      attendance: 3861
+      capacity_pct: 61.64
+      performances: 8
+    - week: "1987-03-08"
+      gross: 101248
+      attendance: 4031
+      capacity_pct: 64.35
+      performances: 8
+    - week: "1987-03-15"
+      gross: 107368
+      attendance: 4293
+      capacity_pct: 68.53
+      performances: 8
+    - week: "1987-03-22"
+      gross: 121891
+      attendance: 4800
+      capacity_pct: 76.63
+      performances: 8
+    - week: "1987-03-29"
+      gross: 124156
+      attendance: 5026
+      capacity_pct: 80.24
+      performances: 8
+    - week: "1987-04-05"
+      gross: 113889
+      attendance: 4488
+      capacity_pct: 71.65
+      performances: 8
+    - week: "1987-04-12"
+      gross: 112529
+      attendance: 4504
+      capacity_pct: 71.9
+      performances: 8
+    - week: "1987-04-19"
+      gross: 128475
+      attendance: 5161
+      capacity_pct: 82.39
+      performances: 8
+    - week: "1987-04-26"
+      gross: 122020
+      attendance: 4724
+      capacity_pct: 75.42
+      performances: 8
+    - week: "1987-05-03"
+      gross: 121577
+      attendance: 4809
+      capacity_pct: 76.77
+      performances: 8
+    - week: "1987-05-10"
+      gross: 110262
+      attendance: 4322
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1987-05-17"
+      gross: 132757
+      attendance: 4983
+      capacity_pct: 79.55
+      performances: 8
+    - week: "1987-05-24"
+      gross: 123960
+      attendance: 4818
+      capacity_pct: 76.92
+      performances: 8
+    - week: "1987-05-31"
+      gross: 96055
+      attendance: 3771
+      capacity_pct: 60.2
+      performances: 8
+    - week: "1987-06-07"
+      gross: 108687
+      attendance: 4286
+      capacity_pct: 68.42
+      performances: 8
+    - week: "1987-06-14"
+      gross: 124980
+      attendance: 5004
+      capacity_pct: 79.89
+      performances: 8
+    - week: "1987-06-21"
+      gross: 129471
+      attendance: 5235
+      capacity_pct: 83.57
+      performances: 8
+    - week: "1987-06-28"
+      gross: 146756
+      attendance: 5657
+      capacity_pct: 90.31
+      performances: 8
+    - week: "1987-07-05"
+      gross: 115231
+      attendance: 5113
+      capacity_pct: 81.63
+      performances: 8
+    - week: "1987-07-12"
+      gross: 131277
+      attendance: 5259
+      capacity_pct: 83.96
+      performances: 8
+    - week: "1987-07-19"
+      gross: 124499
+      attendance: 5093
+      capacity_pct: 81.31
+      performances: 8
+    - week: "1987-07-26"
+      gross: 121326
+      attendance: 4918
+      capacity_pct: 78.51
+      performances: 8
+    - week: "1987-08-02"
+      gross: 124270
+      attendance: 5176
+      capacity_pct: 82.63
+      performances: 8
+    - week: "1987-08-09"
+      gross: 135018
+      attendance: 5629
+      capacity_pct: 89.86
+      performances: 8
+    - week: "1987-08-16"
+      gross: 131933
+      attendance: 5296
+      capacity_pct: 84.55
+      performances: 8
+    - week: "1987-08-23"
+      gross: 121464
+      attendance: 5051
+      capacity_pct: 80.64
+      performances: 8
+    - week: "1987-08-30"
+      gross: 130539
+      attendance: 5237
+      capacity_pct: 83.6
+      performances: 8
+    - week: "1987-09-06"
+      gross: 116255
+      attendance: 4828
+      capacity_pct: 77.08
+      performances: 8
+    - week: "1987-09-13"
+      gross: 99571
+      attendance: 3847
+      capacity_pct: 81.89
+      performances: 6
+    - week: "1987-09-20"
+      gross: 115626
+      attendance: 4351
+      capacity_pct: 69.46
+      performances: 8
+    - week: "1987-09-27"
+      gross: 105891
+      attendance: 4222
+      capacity_pct: 67.4
+      performances: 8
+    - week: "1987-10-04"
+      gross: 100103
+      attendance: 4010
+      capacity_pct: 64.02
+      performances: 8
+    - week: "1987-10-11"
+      gross: 133722
+      attendance: 4423
+      capacity_pct: 70.61
+      performances: 8
+    - week: "1987-10-18"
+      gross: 129307
+      attendance: 4783
+      capacity_pct: 87.27
+      performances: 7
+    - week: "1987-10-25"
+      gross: 127016
+      attendance: 4665
+      capacity_pct: 85.11
+      performances: 7
+    - week: "1987-11-01"
+      gross: 106944
+      attendance: 4060
+      capacity_pct: 74.07
+      performances: 7
+    - week: "1987-11-08"
+      gross: 122778
+      attendance: 4392
+      capacity_pct: 80.13
+      performances: 7
+    - week: "1987-11-15"
+      gross: 129658
+      attendance: 4706
+      capacity_pct: 85.86
+      performances: 7
+    - week: "1987-11-22"
+      gross: 118512
+      attendance: 4386
+      capacity_pct: 80.02
+      performances: 7
+    - week: "1987-11-29"
+      gross: 150252
+      attendance: 5300
+      capacity_pct: 84.61
+      performances: 8
+    - week: "1987-12-06"
+      gross: 134705
+      attendance: 4651
+      capacity_pct: 84.86
+      performances: 7
+    - week: "1987-12-13"
+      gross: 139209
+      attendance: 4876
+      capacity_pct: 88.96
+      performances: 7
+    - week: "1987-12-20"
+      gross: 109314
+      attendance: 4059
+      capacity_pct: 74.06
+      performances: 7
+    - week: "1987-12-27"
+      gross: 128423
+      attendance: 4615
+      capacity_pct: 84.2
+      performances: 7
+    - week: "1988-01-03"
+      gross: 195249
+      attendance: 6257
+      capacity_pct: 99.89
+      performances: 8
+    - week: "1988-01-10"
+      gross: 118465
+      attendance: 4135
+      capacity_pct: 75.44
+      performances: 7
+    - week: "1988-01-17"
+      gross: 153496
+      attendance: 5376
+      capacity_pct: 85.82
+      performances: 8
+wikipedia:
+  title: "I'm Not Rappaport"
+  url: "https://en.wikipedia.org/wiki/I%27m_Not_Rappaport"
+  pageid: 2629579
+  match_score: 9
+  summary: "I'm Not Rappaport is a play by Herb Gardner, which originally ran on Broadway in 1985."
+  plot: "Inspired by two elderly men Gardner met in New York City's Central Park, the play focuses on Nat Moyer, a feisty Jew, and Midge Carter, a cantankerous African-American, who spend their days sitting on a bench. They both mask the realities of aging, sharing tall tales that Nat spins. The play touches on several issues, including society's treatment of the aging, the difficulties dealing with adult children who think they know what's best for their parents, and the dangers that lurk in urban areas.\nIts title comes from an old vaudeville joke, a variation of which evolved into dialogue between the two protagonists:\n\nNat: Hey, Rappaport! I haven't seen you in ages. How have you been?\nMidge: I'm not Rappaport.\nNat: Rappaport, what happened to you? You used to be a short fat guy, and now you're a tall skinny guy.\nMidge: I'm not Rappaport.\nNat: Rappaport, you used to be a young guy with a beard, and now you're an old guy with a mustache.\nMidge: I'm not Rappaport.\nNat: Rappaport, how has this happened? You used to be a cowardly little white guy, and now you're a big imposing black guy.\nMidge: I'm not Rappaport.\nNat: And you changed your name, too!"
+  awards_text: "Source: PlaybillVault\n\n1986 Tony Award for Best Play – winner\n1986 Tony Award, Actor in a Play (Hirsch) – winner\n1986 Tony Award, Lighting Design (Play or Musical) (Pat Collins) – winner\n1986 Outer Critics Circle Award, John Gassner Award (Gardner) – winner\n1986 Outer Critics Circle Award, Outstanding Actor in a Play (Hirsch) – winner\n1986 Outer Critics Circle Award, Outstanding New Broadway Play – winner"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # I'm Not Rappaport
 
 *Original play · opened 19 November 1985 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+I'm Not Rappaport is a play by Herb Gardner, which originally ran on Broadway in 1985.
 
 ## Run
 
@@ -34,23 +785,43 @@ sources:
 | Previewed from | — |
 | Closed | 1988-01-17 |
 | Performances | 891 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Clara | Mercedes Ruehl |
-| Danforth | Gregg Almquist, Richard Council |
-| Gilley | Jace Alexander, Josh Pais |
-| Laurie | Elaine Bromka, Liann Pattison |
-| Midge | Cleavon Little, William Courtleigh Jr., William Hall Jr. |
+| Danforth | Gregg Almquist |
+| Danforth | Richard Council |
+| Gilley | Jace Alexander |
+| Gilley | Josh Pais |
+| Laurie | Elaine Bromka |
+| Laurie | Liann Pattison |
+| Midge | William Courtleigh Jr. |
+| Midge | William Hall Jr. |
+| Midge | Cleavon Little |
 | Nat | Salem Ludwig |
 | Natt | Judd Hirsch |
-| The Cowboy | Richard E Council, Steve Ryan |
+| The Cowboy | Steve Ryan |
+| The Cowboy | Richard E Council |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -81,6 +852,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Thomas A Kelly |
 | stage manager | Charles Kindl |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -92,17 +867,58 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical coordinator | Robert Scales |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 113 |
+| First report | 1985-11-24 |
+| Last report | 1988-01-17 |
+| Total gross | $14,950,986 |
+| Paid attendance | 571,321 |
+| Reported performances | 891 |
+| Average ticket | $26.17 |
+| Average capacity | 81.8% |
+| Best week | 1988-01-03 · $195,249 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Inspired by two elderly men Gardner met in New York City's Central Park, the play focuses on Nat Moyer, a feisty Jew, and Midge Carter, a cantankerous African-American, who spend their days sitting on a bench. They both mask the realities of aging, sharing tall tales that Nat spins. The play touches on several issues, including society's treatment of the aging, the difficulties dealing with adult children who think they know what's best for their parents, and the dangers that lurk in urban areas.
+Its title comes from an old vaudeville joke, a variation of which evolved into dialogue between the two protagonists:
+
+Nat: Hey, Rappaport! I haven't seen you in ages. How have you been?
+Midge: I'm not Rappaport.
+Nat: Rappaport, what happened to you? You used to be a short fat guy, and now you're a tall skinny guy.
+Midge: I'm not Rappaport.
+Nat: Rappaport, you used to be a young guy with a beard, and now you're an old guy with a mustache.
+Midge: I'm not Rappaport.
+Nat: Rappaport, how has this happened? You used to be a cowardly little white guy, and now you're a big imposing black guy.
+Midge: I'm not Rappaport.
+Nat: And you changed your name, too!
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [I'm Not Rappaport](https://en.wikipedia.org/wiki/I%27m_Not_Rappaport) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

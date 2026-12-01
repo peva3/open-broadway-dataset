@@ -1,25 +1,211 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311776"
 title: "Accomplice"
 slug: "accomplice-1990"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1990-04-26"
-closing_date: "1990-06-10"
-preview_date: null
-performances: 52
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Richard Rodgers Theatre"
-  city: "New York"
-  id: "6994"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1990-04-26"
+  closing: "1990-06-10"
+counts:
+  previews: null
+  performances: 52
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Richard Rodgers Theatre"
+      city: "New York"
+      start: "1990-04-26"
+      end: "1990-06-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Jason Alexander"
+      person_id: "53102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael McKean"
+      person_id: "78974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Natalia Nogulich"
+      person_id: "83778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pamela Brüll"
+      person_id: "86619"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Rupert Holmes"
+      person_id: "96883"
+    - department: "direction"
+      role: "director"
+      name: "Art Wolff"
+      person_id: "6801"
+    - department: "design"
+      role: "costume designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "special effects designer"
+      name: "Gregory Meeh"
+      person_id: "41991"
+    - department: "design"
+      role: "make-up designer"
+      name: "Joe Cranzano"
+      person_id: "56281"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
+  producers:
+    - role: "producer"
+      name: "Hildy Parks"
+      person_id: "47057"
+  crew:
+    - role: "stage manager"
+      name: "Glen Gardali"
+      person_id: "40919"
+    - role: "production stage manager"
+      name: "Thomas A Kelly"
+      person_id: "104325"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1990-04-08"
+  last_week: "1990-06-10"
+  weeks: 10
+  total_gross: 935345
+  total_attendance: 66323
+  total_performances: 52
+  average_ticket: 14.1
+  average_capacity_pct: 67.7
+  best_week: "1990-04-15"
+  best_week_gross: 124820
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1990-04-08"
+      gross: 36909
+      attendance: 3459
+      capacity_pct: 86.56
+      performances: 0
+    - week: "1990-04-15"
+      gross: 124820
+      attendance: 9145
+      capacity_pct: 85.82
+      performances: 0
+    - week: "1990-04-22"
+      gross: 120493
+      attendance: 9835
+      capacity_pct: 92.3
+      performances: 0
+    - week: "1990-04-29"
+      gross: 100732
+      attendance: 5721
+      capacity_pct: 53.69
+      performances: 4
+    - week: "1990-05-06"
+      gross: 102693
+      attendance: 7382
+      capacity_pct: 69.28
+      performances: 8
+    - week: "1990-05-13"
+      gross: 76867
+      attendance: 5923
+      capacity_pct: 55.58
+      performances: 8
+    - week: "1990-05-20"
+      gross: 98626
+      attendance: 6420
+      capacity_pct: 60.25
+      performances: 8
+    - week: "1990-05-27"
+      gross: 115415
+      attendance: 6964
+      capacity_pct: 65.35
+      performances: 8
+    - week: "1990-06-03"
+      gross: 76013
+      attendance: 5433
+      capacity_pct: 50.99
+      performances: 8
+    - week: "1990-06-10"
+      gross: 82777
+      attendance: 6041
+      capacity_pct: 56.69
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Accomplice
@@ -34,16 +220,29 @@ sources:
 | Previewed from | — |
 | Closed | 1990-06-10 |
 | Performances | 52 |
-| Theatre | Richard Rodgers Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Richard Rodgers Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Jason Alexander, Michael McKean, Natalia Nogulich, Pamela Brüll |
+| Performer | Jason Alexander |
+| Performer | Michael McKean |
+| Performer | Natalia Nogulich |
+| Performer | Pamela Brüll |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -86,6 +285,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Thomas A Kelly |
 | stage manager | Glen Gardali |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +300,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 10 |
+| First report | 1990-04-08 |
+| Last report | 1990-06-10 |
+| Total gross | $935,345 |
+| Paid attendance | 66,323 |
+| Reported performances | 52 |
+| Average ticket | $14.10 |
+| Average capacity | 67.7% |
+| Best week | 1990-04-15 · $124,820 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

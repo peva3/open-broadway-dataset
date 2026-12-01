@@ -1,25 +1,352 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321053"
 title: "Set My People Free"
 slug: "set-my-people-free-1948"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1948-11-03"
-closing_date: "1948-11-27"
-preview_date: null
-performances: 29
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hudson Theatre"
-  city: "New York"
-  id: "6076"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1948-11-03"
+  closing: "1948-11-27"
+counts:
+  previews: null
+  performances: 29
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hudson Theatre (Broadway)"
+      city: "New York"
+      start: "1948-11-03"
+      end: "1948-11-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Pompey"
+      performer: "Alonzo Bosan"
+      person_id: "4012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mauma"
+      performer: "Bertha T Powell"
+      person_id: "10042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Wilson"
+      performer: "Blaine Cordner"
+      person_id: "11686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "Canada Lee"
+      person_id: "14113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monday Gell"
+      performer: "Charles McRae"
+      person_id: "16735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Poyas"
+      performer: "Earl Sydnor"
+      person_id: "26444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tina"
+      performer: "Edith Atuka Reid"
+      person_id: "26997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mingo Harth"
+      performer: "Eric Burroughs"
+      person_id: "31124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morris Brown"
+      performer: "Frank Wilson"
+      person_id: "36095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rachel"
+      performer: "Fredye Marshall"
+      person_id: "37131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belleisle"
+      performer: "G. I. Harry Bolden"
+      person_id: "37330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eliza"
+      performer: "Gail Gladstone"
+      person_id: "37518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jemmy"
+      performer: "George Dosher"
+      person_id: "38621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blind Philip"
+      performer: "Harold Des Verney"
+      person_id: "43251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Perault Prioleau"
+      performer: "John Bouie"
+      person_id: "56937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denmark"
+      performer: "Juano Hernandez"
+      person_id: "60634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gullah Jack"
+      performer: "Leigh Whipper"
+      person_id: "65813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lot"
+      performer: "Louis Sharp"
+      person_id: "69263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phyllis"
+      performer: "Marion Scanlon"
+      person_id: "74196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adam"
+      performer: "Merritt Smith"
+      person_id: "78299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose"
+      performer: "Mildred Joanne Smith"
+      person_id: "79787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Drummer"
+      performer: "Moses Mianns"
+      person_id: "81978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sinah"
+      performer: "Musa Williams"
+      person_id: "83086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rolla Bennett"
+      performer: "William Marshall"
+      person_id: "90551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Ferguson"
+      performer: "Richard Silver"
+      person_id: "93149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Drummer"
+      performer: "Samuel Brown"
+      person_id: "98309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trader Henri"
+      performer: "Somer Alberg"
+      person_id: "100508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cuppy"
+      performer: "Theodore Hines"
+      person_id: "104147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jesse Blackwood"
+      performer: "Thomas Anderson"
+      person_id: "104339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrolman"
+      performer: "Tyler Carpenter"
+      person_id: "106341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blanche"
+      performer: "Urylee Leonardos"
+      person_id: "106476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benbow"
+      performer: "Wanza L King"
+      person_id: "109422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pharaoh"
+      performer: "William McDaniel"
+      person_id: "111146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aneas"
+      performer: "William Warfield"
+      person_id: "111681"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "choral director"
+      name: "Joshua Lee"
+      person_id: "60362"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Martin Ritt"
+      person_id: "75343"
+    - department: "design"
+      role: "costume designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate producer"
+      name: "Allyn Rice"
+      person_id: "3903"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Set My People Free
@@ -34,8 +361,14 @@ sources:
 | Previewed from | — |
 | Closed | 1948-11-27 |
 | Performances | 29 |
-| Theatre | Hudson Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hudson Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -76,7 +409,11 @@ sources:
 | Tina | Edith Atuka Reid |
 | Trader Henri | Somer Alberg |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -104,24 +441,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | associate producer | Allyn Rice |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Dorothy Heyward |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

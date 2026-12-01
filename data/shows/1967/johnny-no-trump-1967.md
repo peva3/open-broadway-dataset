@@ -1,30 +1,160 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321592"
 title: "Johnny No-Trump"
 slug: "johnny-no-trump-1967"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1967-10-08"
-closing_date: "1967-10-08"
-preview_date: null
-performances: 1
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1967-10-08"
+  closing: "1967-10-08"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1967-10-08"
+      end: "1967-10-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Franklin"
+      performer: "Barbara Lester"
+      person_id: "8291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bettina"
+      performer: "Bernadette Peters"
+      person_id: "9560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Edwards"
+      performer: "Don Scardino"
+      person_id: "24099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alexander Edwards"
+      performer: "James Broderick"
+      person_id: "51255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Armstrong"
+      performer: "Pat Hingle"
+      person_id: "86807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florence Edwards"
+      performer: "Sada Thompson"
+      person_id: "97752"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Joseph Hardy"
+      person_id: "59653"
+    - department: "design"
+      role: "costume designer"
+      name: "William Ritman"
+      person_id: "111395"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "D W Koehler"
+      person_id: "20376"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Johnny No-Trump"
+  url: "https://en.wikipedia.org/wiki/Johnny_No-Trump"
+  pageid: 12735770
+  match_score: 9
+  summary: "Johnny No-Trump is a 1967 play written by Mary Mercier which ran for one performance on Broadway.\nThe play has been discussed in several books, including Shoptalk: Conversations About Theater and Film With Twelve Writers by Dennis Brown (1993); Broadway's Beautiful Losers by Marilyn Stasio (1972); On Stage: The Making of a Broadway Play by Susan Jacobs (1967); and The Season by William Goldman (1969).  In the latter Goldman calls Johnny No-Trump \"The best new American play of the season\"."
+  plot: "Johnny, a teen-aged young man, tries to come to terms with himself and his family. He wants to leave school to be a poet, to the dismay of his schoolteacher mother. The play takes place in February 1965, in a small Long Island, New York town. The characters consist of 16-year-old Johnny Edwards; Florence Edwards, his mother; Alexander Edwards, her estranged husband; Harry Armstrong, Johnny's uncle; and Bettina, a \"very grown-up\" 15-year-old neighbor."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Johnny No-Trump
 
 *Original play · opened 08 October 1967 at the Cort Theatre (Broadway), New York*
+
+## Summary
+
+Johnny No-Trump is a 1967 play written by Mary Mercier which ran for one performance on Broadway.
+The play has been discussed in several books, including Shoptalk: Conversations About Theater and Film With Twelve Writers by Dennis Brown (1993); Broadway's Beautiful Losers by Marilyn Stasio (1972); On Stage: The Making of a Broadway Play by Susan Jacobs (1967); and The Season by William Goldman (1969).  In the latter Goldman calls Johnny No-Trump "The best new American play of the season".
 
 ## Run
 
@@ -34,8 +164,14 @@ sources:
 | Previewed from | — |
 | Closed | 1967-10-08 |
 | Performances | 1 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,7 +184,15 @@ sources:
 | John Edwards | Don Scardino |
 | Mrs. Franklin | Barbara Lester |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -75,23 +219,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | D W Koehler |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Mary Mercier |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Johnny, a teen-aged young man, tries to come to terms with himself and his family. He wants to leave school to be a poet, to the dismay of his schoolteacher mother. The play takes place in February 1965, in a small Long Island, New York town. The characters consist of 16-year-old Johnny Edwards; Florence Edwards, his mother; Alexander Edwards, her estranged husband; Harry Armstrong, Johnny's uncle; and Bettina, a "very grown-up" 15-year-old neighbor.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Johnny No-Trump](https://en.wikipedia.org/wiki/Johnny_No-Trump) (CC BY-SA).

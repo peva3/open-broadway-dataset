@@ -1,25 +1,220 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323988"
 title: "Shimada"
 slug: "shimada-1992"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1992-04-23"
-closing_date: "1992-04-25"
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1992-04-23"
+  closing: "1992-04-25"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1992-04-23"
+      end: "1992-04-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Eric Dawson"
+      performer: "Ben Gazzara"
+      person_id: "9187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commandant Matsumoto"
+      performer: "Christopher Taylor"
+      person_id: "18162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sharyn Beaumont"
+      performer: "Ellen Burstyn"
+      person_id: "29906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samurai"
+      performer: "Ernest Abuba"
+      person_id: "31436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denny"
+      performer: "Estelle Parsons"
+      person_id: "31796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eric Dawson"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy"
+      performer: "Jon Matthews"
+      person_id: "59048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denny"
+      performer: "Judith Barcroft"
+      person_id: "60669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wisteria Lady"
+      performer: "Pamela Stewart"
+      person_id: "86688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clive Beaumont"
+      performer: "Robert Joy"
+      person_id: "94318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jan Harding"
+      performer: "Tracy Sallows"
+      person_id: "106087"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Ian McDonald"
+      person_id: "47941"
+    - department: "direction"
+      role: "director"
+      name: "Simon Phillips"
+      person_id: "100301"
+    - department: "design"
+      role: "costume designer"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tony Straiges"
+      person_id: "105972"
+  producers:
+    - role: "producer"
+      name: "Mike Weatherly"
+      person_id: "79655"
+    - role: "producer (in association with)"
+      name: "Sally Sears"
+      person_id: "97982"
+  crew:
+    - role: "stage manager"
+      name: "John McNamara"
+      person_id: "58131"
+    - role: "production stage manager"
+      name: "Martin Gold"
+      person_id: "75259"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1992-04-12"
+  last_week: "1992-04-26"
+  weeks: 3
+  total_gross: 218103
+  total_attendance: 11950
+  total_performances: 4
+  average_ticket: 18.25
+  average_capacity_pct: 42.1
+  best_week: "1992-04-26"
+  best_week_gross: 100156
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1992-04-12"
+      gross: 51741
+      attendance: 3405
+      capacity_pct: 36.01
+      performances: 0
+    - week: "1992-04-19"
+      gross: 66206
+      attendance: 3756
+      capacity_pct: 39.72
+      performances: 0
+    - week: "1992-04-26"
+      gross: 100156
+      attendance: 4789
+      capacity_pct: 50.65
+      performances: 4
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Shimada
@@ -34,8 +229,14 @@ sources:
 | Previewed from | — |
 | Closed | 1992-04-25 |
 | Performances | 4 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,14 +245,20 @@ sources:
 | Billy | Jon Matthews |
 | Clive Beaumont | Robert Joy |
 | Commandant Matsumoto | Christopher Taylor |
-| Denny | Estelle Parsons, Judith Barcroft |
-| Eric Dawson | Ben Gazzara, Jack Davidson |
+| Denny | Estelle Parsons |
+| Denny | Judith Barcroft |
+| Eric Dawson | Jack Davidson |
+| Eric Dawson | Ben Gazzara |
 | Jan Harding | Tracy Sallows |
 | Samurai | Ernest Abuba |
 | Sharyn Beaumont | Ellen Burstyn |
 | Wisteria Lady | Pamela Stewart |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -92,6 +299,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Martin Gold |
 | stage manager | John McNamara |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -100,17 +311,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1992-04-12 |
+| Last report | 1992-04-26 |
+| Total gross | $218,103 |
+| Paid attendance | 11,950 |
+| Reported performances | 4 |
+| Average ticket | $18.25 |
+| Average capacity | 42.1% |
+| Best week | 1992-04-26 · $100,156 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

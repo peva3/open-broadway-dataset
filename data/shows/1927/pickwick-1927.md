@@ -1,25 +1,366 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314700"
 title: "Pickwick"
 slug: "pickwick-1927"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1927-09-05"
-closing_date: null
-preview_date: null
-performances: 72
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Empire Theatre"
-  city: "New York"
-  id: "7233"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-09-05"
+  closing: null
+counts:
+  previews: null
+  performances: 72
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Empire Theatre"
+      city: "New York"
+      start: "1927-09-05"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Butler"
+      performer: "Albert Somers"
+      person_id: "2248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betsy"
+      performer: "Alice Southern"
+      person_id: "3466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chairbearer"
+      performer: "Arthur Hains"
+      person_id: "7043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Gentleman in Black"
+      performer: "Basil Hanbury"
+      person_id: "8661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Buzfuz"
+      performer: "Bruce Winston"
+      person_id: "13269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Weller"
+      performer: "Charles McNaughton"
+      person_id: "16733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Elderly Gallant"
+      performer: "Claude Gouraud"
+      person_id: "18782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carol Singers"
+      performer: "Dickens Trio"
+      person_id: "23546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The 'Ead \"Ostler at the White Hart"
+      performer: "Edward Garbett"
+      person_id: "27905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Skimpin"
+      performer: "Edward Jephson"
+      person_id: "28022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Emily Wardle"
+      performer: "Elaine Temple"
+      person_id: "28932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Snubbin"
+      performer: "Frank Andrews"
+      person_id: "35178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Dodson"
+      performer: "Fred Monti"
+      person_id: "36561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Poor Debtor"
+      performer: "George Spelvin"
+      person_id: "39424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Ben Allen"
+      performer: "Guido Alexander"
+      person_id: "42147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tracy Tupman, Esq"
+      performer: "Harry Plimmer"
+      person_id: "44308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chairbearer"
+      performer: "Henry Waters"
+      person_id: "46442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Alfred Jingle"
+      performer: "Hugh Miller"
+      person_id: "47711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Isabella Wardle"
+      performer: "Jill Willis"
+      person_id: "55418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roker"
+      performer: "John A Regan"
+      person_id: "56727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samuel Pickwick, Esq"
+      performer: "John Cumberland"
+      person_id: "57196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Perker"
+      performer: "John Rogers"
+      person_id: "58454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Housemaid"
+      performer: "Josephine Dunn"
+      person_id: "60176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Martha Bardell"
+      performer: "Katherine Stewart"
+      person_id: "62394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Augustus Snodgrass, Esq"
+      performer: "MacKenzie Ward"
+      person_id: "71173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Trundle"
+      performer: "Malcolm Duffield"
+      person_id: "71755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary"
+      performer: "Marie Paxton"
+      person_id: "73643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Marshall Hale"
+      person_id: "74985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Mrs. Wardle"
+      performer: "Maureen Dillon"
+      person_id: "77065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Maxime Pomada"
+      person_id: "77456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Rachael Wardle"
+      performer: "Olga Katzin"
+      person_id: "85755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Sanders"
+      performer: "Pauline Porter"
+      person_id: "88297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nathaniel Winkle, Esq"
+      performer: "Ralph Bunker"
+      person_id: "91022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Cluppins"
+      performer: "Ruby Hallier"
+      person_id: "96728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Arabella Allen"
+      performer: "Sheelagh Hayes"
+      person_id: "99606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coach Guard"
+      performer: "Sol Solomon"
+      person_id: "100480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stable-Boy"
+      performer: "Tom McKay"
+      person_id: "105509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Wardle"
+      performer: "Walter Edwin"
+      person_id: "109034"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Campbell Gullan"
+      person_id: "14106"
+  producers:
+    - role: "producer"
+      name: "Frank C Reilly"
+      person_id: "35271"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Pickwick
@@ -34,8 +375,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 72 |
-| Theatre | Empire Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Empire Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +393,8 @@ sources:
 | Betsy | Alice Southern |
 | Butler | Albert Somers |
 | Carol Singers | Dickens Trio |
-| Chairbearer | Arthur Hains, Henry Waters |
+| Chairbearer | Henry Waters |
+| Chairbearer | Arthur Hains |
 | Coach Guard | Sol Solomon |
 | Joe | Maxime Pomada |
 | Mary | Marie Paxton |
@@ -79,7 +427,15 @@ sources:
 | Tracy Tupman, Esq | Harry Plimmer |
 | Waiter | Marshall Hale |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,11 +443,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Campbell Gullan |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Frank C Reilly |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -99,19 +467,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Frank C Reilly |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

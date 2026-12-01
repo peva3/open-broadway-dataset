@@ -1,30 +1,303 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11440"
 title: "Absurd Person Singular"
 slug: "absurd-person-singular-2005"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2005-10-18"
-closing_date: "2005-12-04"
-preview_date: null
-performances: 56
-intermissions: 2
-run_minutes: null
-theatre:
-  name: "Biltmore Theatre"
-  city: "New York"
-  id: "5199"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2005-10-18"
+  closing: "2005-12-04"
+counts:
+  previews: null
+  performances: 56
+  intermissions: 2
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Biltmore Theatre"
+      city: "New York"
+      start: "2005-10-18"
+      end: "2005-12-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sidney"
+      performer: "Alan Ruck"
+      person_id: "1921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane"
+      performer: "Clea Lewis"
+      person_id: "18942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane"
+      performer: "Crista Moore"
+      person_id: "20047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marion"
+      performer: "Deborah Rush"
+      person_id: "22709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ronald"
+      performer: "John Christopher Jones"
+      person_id: "57120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marion"
+      performer: "Leslie Lyles"
+      person_id: "66723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geoffrey"
+      performer: "Mark H Dold"
+      person_id: "74643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eva"
+      performer: "Mireille Enos"
+      person_id: "80365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ronald"
+      performer: "Paxton Whitehead"
+      person_id: "88339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geoffrey"
+      performer: "Sam Robards"
+      person_id: "98178"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "mtc director of marketing"
+      name: "Debra A Waxman"
+      person_id: "22722"
+    - department: "direction"
+      role: "assistant director"
+      name: "Henry Wishcamper"
+      person_id: "46464"
+    - department: "direction"
+      role: "mtc director of development"
+      name: "Jill Turner Lloyd"
+      person_id: "55412"
+    - department: "direction"
+      role: "director"
+      name: "John Tillinger"
+      person_id: "58682"
+    - department: "direction"
+      role: "mtc director of artistic operations"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - department: "direction"
+      role: "mtc director of artistic production"
+      name: "Michael Bush"
+      person_id: "78508"
+    - department: "direction"
+      role: "mtc director of artistic development"
+      name: "Paige Evans"
+      person_id: "86564"
+    - department: "direction"
+      role: "fight director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Alixandra Englund"
+      person_id: "3630"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "sound designer"
+      name: "Bruce Ellman"
+      person_id: "13162"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Erin Ballantine"
+      person_id: "31369"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Rachel Eichorn"
+      person_id: "90838"
+  producers: []
+  crew:
+    - role: "production stage manager"
+      name: "Diane DiVita"
+      person_id: "23367"
+    - role: "stage manager"
+      name: "Neil Krasnow"
+      person_id: "84137"
+    - role: "mtc production manager"
+      name: "Ryan McMahon"
+      person_id: "97548"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2005-09-25"
+  last_week: "2005-12-04"
+  weeks: 11
+  total_gross: 1816196
+  total_attendance: 37235
+  total_performances: 56
+  average_ticket: 48.78
+  average_capacity_pct: 68.2
+  best_week: "2005-10-30"
+  best_week_gross: 189219
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2005-09-25"
+      gross: 107270
+      attendance: 2444
+      capacity_pct: 75.2
+      performances: 0
+    - week: "2005-10-02"
+      gross: 178053
+      attendance: 4054
+      capacity_pct: 77.96
+      performances: 0
+    - week: "2005-10-09"
+      gross: 176880
+      attendance: 3678
+      capacity_pct: 71.39
+      performances: 0
+    - week: "2005-10-16"
+      gross: 179394
+      attendance: 3867
+      capacity_pct: 75.06
+      performances: 0
+    - week: "2005-10-23"
+      gross: 176355
+      attendance: 3477
+      capacity_pct: 67.49
+      performances: 8
+    - week: "2005-10-30"
+      gross: 189219
+      attendance: 3623
+      capacity_pct: 70.32
+      performances: 8
+    - week: "2005-11-06"
+      gross: 179306
+      attendance: 3492
+      capacity_pct: 67.78
+      performances: 8
+    - week: "2005-11-13"
+      gross: 178702
+      attendance: 3392
+      capacity_pct: 65.84
+      performances: 8
+    - week: "2005-11-20"
+      gross: 188325
+      attendance: 3747
+      capacity_pct: 72.73
+      performances: 8
+    - week: "2005-11-27"
+      gross: 157207
+      attendance: 3255
+      capacity_pct: 63.18
+      performances: 8
+    - week: "2005-12-04"
+      gross: 105485
+      attendance: 2206
+      capacity_pct: 42.82
+      performances: 8
+wikipedia:
+  title: "Absurd Person Singular"
+  url: "https://en.wikipedia.org/wiki/Absurd_Person_Singular"
+  pageid: 2875716
+  match_score: 4
+  summary: "Absurd Person Singular is a 1972 play by Alan Ayckbourn. Divided into three acts, it documents the changing fortunes of three married couples. Each act takes place at a Christmas celebration at one of the couples' homes on successive Christmas Eves."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Absurd Person Singular
 
 *Revival play · opened 18 October 2005 at the Biltmore Theatre, New York*
+
+## Summary
+
+Absurd Person Singular is a 1972 play by Alan Ayckbourn. Divided into three acts, it documents the changing fortunes of three married couples. Each act takes place at a Christmas celebration at one of the couples' homes on successive Christmas Eves.
 
 ## Run
 
@@ -34,21 +307,39 @@ sources:
 | Previewed from | — |
 | Closed | 2005-12-04 |
 | Performances | 56 |
-| Theatre | Biltmore Theatre |
+| Intermissions | 2 |
+| Runtime | unknown |
+| Broadway theatre | Biltmore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Eva | Mireille Enos |
-| Geoffrey | Mark H Dold, Sam Robards |
-| Jane | Clea Lewis, Crista Moore |
-| Marion | Deborah Rush, Leslie Lyles |
-| Ronald | John Christopher Jones, Paxton Whitehead |
+| Geoffrey | Mark H Dold |
+| Geoffrey | Sam Robards |
+| Jane | Clea Lewis |
+| Jane | Crista Moore |
+| Marion | Deborah Rush |
+| Marion | Leslie Lyles |
+| Ronald | John Christopher Jones |
+| Ronald | Paxton Whitehead |
 | Sidney | Alan Ruck |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -96,6 +387,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Diane DiVita |
 | stage manager | Neil Krasnow |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -106,17 +401,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 2005-09-25 |
+| Last report | 2005-12-04 |
+| Total gross | $1,816,196 |
+| Paid attendance | 37,235 |
+| Reported performances | 56 |
+| Average ticket | $48.78 |
+| Average capacity | 68.2% |
+| Best week | 2005-10-30 · $189,219 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Absurd Person Singular](https://en.wikipedia.org/wiki/Absurd_Person_Singular) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

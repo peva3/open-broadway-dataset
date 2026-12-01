@@ -1,31 +1,905 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2372"
 title: "Sing for Your Supper"
 slug: "sing-for-your-supper-1939"
+aliases: []
 show_type: "revue"
 production_type: null
-opening_date: "1939-04-24"
-closing_date: null
-preview_date: null
-performances: 44
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Adelphi Theatre"
-  city: "London"
-  id: "5006"
-  verified: false
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1939-04-24"
+  closing: null
+counts:
+  previews: null
+  performances: 44
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Adelphi Theatre"
+        city: "London"
+        start: "1939-04-24"
+        end: null
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Adele Leo"
+      person_id: "1016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alec Lovejoy"
+      person_id: "2393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alice Ramsey"
+      person_id: "3437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Allen Tinney"
+      person_id: "3824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Tapper"
+      performer: "Allen Williams"
+      person_id: "3831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Tapper"
+      performer: "Andre Pampleton"
+      person_id: "4544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Modern Dancer"
+      performer: "Anne Marcus"
+      person_id: "5861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Arthur Donaldson"
+      person_id: "6956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Modern Dancer"
+      performer: "Attilio Salzano"
+      person_id: "7555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Augustina Josephs"
+      person_id: "7720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Bidda Blakeley"
+      person_id: "11005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Tapper"
+      performer: "Blue McAllister"
+      person_id: "11905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bonnie Clarke"
+      person_id: "12407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Bowen Charleton Tufts III"
+      person_id: "12526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Carl Chapin"
+      person_id: "14243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Carol Coult"
+      person_id: "14697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Clarence Redd"
+      person_id: "18645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Coby Ruskin"
+      person_id: "19244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Tapper"
+      performer: "Costello Woolridge"
+      person_id: "19870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Tapper"
+      performer: "Doris Bramble"
+      person_id: "24627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Tapper"
+      performer: "Dorothy Gee"
+      person_id: "25097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Tapper"
+      performer: "Dorothy Turner"
+      person_id: "25442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Edith Groome"
+      person_id: "27080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Edward Fuller"
+      person_id: "27897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edward Gutter"
+      person_id: "27935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edward Hemmer"
+      person_id: "27965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Edward Le Due"
+      person_id: "28071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Edwin Cooper"
+      person_id: "28460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Edwin Whitner"
+      person_id: "28606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Tapper"
+      performer: "Elsie Sealy"
+      person_id: "30430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Emma Sealey"
+      person_id: "30902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ernest Pavano"
+      person_id: "31555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Estelle Ehrlich"
+      person_id: "31757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ethel Drayton"
+      person_id: "32005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eva Connell"
+      person_id: "32588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Modern Dancer"
+      performer: "Eve Lord"
+      person_id: "32771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Frank Newton"
+      person_id: "35809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Genora English"
+      person_id: "38162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Tapper"
+      performer: "George DeFour"
+      person_id: "38587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Whittington"
+      person_id: "39609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Modern Dancer"
+      performer: "Georgette Schneer"
+      person_id: "39681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Gordon Clarke"
+      person_id: "41257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Hansford Wilson"
+      person_id: "43139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harry Hart"
+      person_id: "44037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Tapper"
+      performer: "Hilaria Friend"
+      person_id: "46945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Tapper"
+      performer: "Iris Griffith"
+      person_id: "48610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Modern Dancer"
+      performer: "Israel Lansky"
+      person_id: "49062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Tapper"
+      performer: "J Mae Batie"
+      person_id: "49622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Eakins"
+      person_id: "51463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Tapper"
+      performer: "James Mordecai"
+      person_id: "51936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Tapper"
+      performer: "\"i\" John Berry"
+      person_id: "56898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "John Campbell"
+      person_id: "57067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Modern Dancer"
+      performer: "John Connolly"
+      person_id: "57156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Modern Dancer"
+      performer: "Joseph Belsky"
+      person_id: "59417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joseph Hall"
+      person_id: "59647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Modern Dancer"
+      performer: "Julia Lane"
+      person_id: "60982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Tapper"
+      performer: "Lee Speaks"
+      person_id: "65736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Lee Wainer"
+      person_id: "65759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lena Halsey"
+      person_id: "65942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Tapper"
+      performer: "Lenore Cobb"
+      person_id: "66004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Leon Diggs"
+      person_id: "66195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Tapper"
+      performer: "Libby Robinson"
+      person_id: "67150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Modern Dancer"
+      performer: "Lily Verne"
+      person_id: "67675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Modern Dancer"
+      performer: "Lou Rosen"
+      person_id: "68931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Louise Kelly"
+      person_id: "69505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Modern Dancer"
+      performer: "Mann Brown"
+      person_id: "71869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Modern Dancer"
+      performer: "Marjorie Church"
+      person_id: "74341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Modern Dancer"
+      performer: "Martin Michel"
+      person_id: "75320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Maurice Siegle"
+      person_id: "77229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Modern Dancer"
+      performer: "Maurice Silvers"
+      person_id: "77230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Minnie Hylton"
+      person_id: "80301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Muni Diamond"
+      person_id: "82877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Muriel McCrory"
+      person_id: "82967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Muriel Watts"
+      person_id: "83002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Modern Dancer"
+      performer: "Naomi Bodine"
+      person_id: "83659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Paul Jacchia"
+      person_id: "87717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Paula Laurence"
+      person_id: "88147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Peggy Coudray"
+      person_id: "88521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Modern Dancer"
+      performer: "Ray Lieb"
+      person_id: "91566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Richard Finlayson"
+      person_id: "92715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Tapper"
+      performer: "Rose Poindexter"
+      person_id: "96209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Roslyn Harvey"
+      person_id: "96366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Roy Holland"
+      person_id: "96549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ruby Meyers"
+      person_id: "96744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Rufus Finlayson"
+      person_id: "96844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Tapper"
+      performer: "Ruth LaMarr"
+      person_id: "97265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Tapper"
+      performer: "Ruth Lindsay"
+      person_id: "97274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ruth Thompson"
+      person_id: "97446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Tapper"
+      performer: "Samuel Owens"
+      person_id: "98399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Modern Dancer"
+      performer: "Sidney Stark"
+      person_id: "100180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Spencer Barnes"
+      person_id: "100670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Tapper"
+      performer: "St Clair Dotson"
+      person_id: "100725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Theodora Peck"
+      person_id: "104104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Theresa Alvarez"
+      person_id: "104229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Tapper"
+      performer: "Theresa Jentry"
+      person_id: "104244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Trudy Goodrich"
+      person_id: "106254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Violet Smith"
+      person_id: "107719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Virgil VanCleve"
+      person_id: "107772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Virginia Bolen"
+      person_id: "107802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Modern Dancer"
+      performer: "Virginia Mansfield"
+      person_id: "107951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vivian Holt"
+      person_id: "108160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Walter Franklyn"
+      person_id: "109064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Walter Le Roy"
+      person_id: "109171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "William Britten"
+      person_id: "110299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Tapper"
+      performer: "William Brown"
+      person_id: "110308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Clayton"
+      person_id: "110392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Modern Dancer"
+      performer: "William Elliott"
+      person_id: "110565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Modern Dancer"
+      performer: "\"ii\" William Garrett"
+      person_id: "110664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "William Myron"
+      person_id: "111220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "William Tinney"
+      person_id: "111604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Willis Bradley"
+      person_id: "111794"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "choreographer"
+      name: "Anna Sokolow"
+      person_id: "5696"
+    - department: "direction"
+      role: "director"
+      name: "Harold Hecht"
+      person_id: "43309"
+    - department: "design"
+      role: "scenic designer"
+      name: "Herbert Andrews"
+      person_id: "46516"
+    - department: "design"
+      role: "costume designer"
+      name: "Mary Merrill"
+      person_id: "76110"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Sing for Your Supper (musical)"
+  url: "https://en.wikipedia.org/wiki/Sing_for_Your_Supper_%28musical%29"
+  pageid: 84627489
+  match_score: 13
+  summary: "Sing for Your Supper is a musical revue in two acts and twenty scences with music by Lee Wainer and Ned Lehac, lyrics by Robert Sour, and a book co-written by Harold Hecht, David Lesan, Turner Bullock, Charlotte Kent, and John La Touche. Mounted by the Federal Theatre Project, it opened on Broadway at the Adelphi Theatre on April 24, 1939. It ran there for 44 performances; closing on June 30, 1939. One of the notable songs in the show was \"Ballad for Americans\" (originally titled \"Ballad for Uncle Sam\"). The show was choreographed by Anna Sokolow. Some of the performers in the cast included Paula Laurence and Edwin Cooper among many others."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Sing for Your Supper
 
 *Revue · opened 24 April 1939 at the Adelphi Theatre, London*
+
+## Summary
+
+Sing for Your Supper is a musical revue in two acts and twenty scences with music by Lee Wainer and Ned Lehac, lyrics by Robert Sour, and a book co-written by Harold Hecht, David Lesan, Turner Bullock, Charlotte Kent, and John La Touche. Mounted by the Federal Theatre Project, it opened on Broadway at the Adelphi Theatre on April 24, 1939. It ran there for 44 performances; closing on June 30, 1939. One of the notable songs in the show was "Ballad for Americans" (originally titled "Ballad for Uncle Sam"). The show was choreographed by Anna Sokolow. Some of the performers in the cast included Paula Laurence and Edwin Cooper among many others.
 
 ## Run
 
@@ -35,19 +909,144 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 44 |
-| Theatre | Adelphi Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | open-ended |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Adelphi Theatre | London | 1939-04-24 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Ensemble | Adele Leo, Alec Lovejoy, Alice Ramsey, Augustina Josephs, Bonnie Clarke, Clarence Redd, Edward Gutter, Edward Hemmer, Emma Sealey, Ernest Pavano, Estelle Ehrlich, Ethel Drayton, Eva Connell, Genora English, George Whittington, Harry Hart, James Eakins, Joseph Hall, Lena Halsey, Leon Diggs, Maurice Siegle, Minnie Hylton, Muriel McCrory, Muriel Watts, Roslyn Harvey, Roy Holland, Ruby Meyers, Ruth Thompson, Spencer Barnes, Trudy Goodrich, Violet Smith, Virgil VanCleve, Vivian Holt, Walter Franklyn, Walter Le Roy, William Clayton, Willis Bradley |
-| Modern Dancer | "ii" William Garrett, Anne Marcus, Attilio Salzano, Eve Lord, Georgette Schneer, Israel Lansky, John Connolly, Joseph Belsky, Julia Lane, Lily Verne, Lou Rosen, Mann Brown, Marjorie Church, Martin Michel, Maurice Silvers, Naomi Bodine, Ray Lieb, Sidney Stark, Virginia Mansfield, William Elliott |
-| Negro Tapper | "i" John Berry, Allen Williams, Andre Pampleton, Blue McAllister, Costello Woolridge, Doris Bramble, Dorothy Gee, Dorothy Turner, Elsie Sealy, George DeFour, Hilaria Friend, Iris Griffith, J Mae Batie, James Mordecai, Lee Speaks, Lenore Cobb, Libby Robinson, Rose Poindexter, Ruth LaMarr, Ruth Lindsay, Samuel Owens, St Clair Dotson, Theresa Jentry, William Brown |
-| Principal | Allen Tinney, Arthur Donaldson, Bidda Blakeley, Bowen Charleton Tufts III, Carl Chapin, Carol Coult, Coby Ruskin, Edith Groome, Edward Fuller, Edward Le Due, Edwin Cooper, Edwin Whitner, Frank Newton, Gordon Clarke, Hansford Wilson, John Campbell, Lee Wainer, Louise Kelly, Muni Diamond, Paul Jacchia, Paula Laurence, Peggy Coudray, Richard Finlayson, Rufus Finlayson, Theodora Peck, Theresa Alvarez, Virginia Bolen, William Britten, William Myron, William Tinney |
+| Ensemble | Spencer Barnes |
+| Ensemble | Adele Leo |
+| Ensemble | Trudy Goodrich |
+| Ensemble | Violet Smith |
+| Ensemble | Virgil VanCleve |
+| Ensemble | Vivian Holt |
+| Ensemble | Walter Franklyn |
+| Ensemble | Walter Le Roy |
+| Ensemble | William Clayton |
+| Ensemble | Willis Bradley |
+| Ensemble | Bonnie Clarke |
+| Ensemble | Clarence Redd |
+| Ensemble | Alec Lovejoy |
+| Ensemble | Edward Gutter |
+| Ensemble | Edward Hemmer |
+| Ensemble | Emma Sealey |
+| Ensemble | Ernest Pavano |
+| Ensemble | Estelle Ehrlich |
+| Ensemble | Ethel Drayton |
+| Ensemble | Eva Connell |
+| Ensemble | Alice Ramsey |
+| Ensemble | Genora English |
+| Ensemble | George Whittington |
+| Ensemble | Harry Hart |
+| Ensemble | James Eakins |
+| Ensemble | Joseph Hall |
+| Ensemble | Lena Halsey |
+| Ensemble | Leon Diggs |
+| Ensemble | Augustina Josephs |
+| Ensemble | Maurice Siegle |
+| Ensemble | Minnie Hylton |
+| Ensemble | Muriel McCrory |
+| Ensemble | Muriel Watts |
+| Ensemble | Roslyn Harvey |
+| Ensemble | Roy Holland |
+| Ensemble | Ruby Meyers |
+| Ensemble | Ruth Thompson |
+| Modern Dancer | Sidney Stark |
+| Modern Dancer | Virginia Mansfield |
+| Modern Dancer | William Elliott |
+| Modern Dancer | "ii" William Garrett |
+| Modern Dancer | Eve Lord |
+| Modern Dancer | Georgette Schneer |
+| Modern Dancer | Israel Lansky |
+| Modern Dancer | John Connolly |
+| Modern Dancer | Anne Marcus |
+| Modern Dancer | Joseph Belsky |
+| Modern Dancer | Julia Lane |
+| Modern Dancer | Lily Verne |
+| Modern Dancer | Lou Rosen |
+| Modern Dancer | Mann Brown |
+| Modern Dancer | Marjorie Church |
+| Modern Dancer | Martin Michel |
+| Modern Dancer | Attilio Salzano |
+| Modern Dancer | Maurice Silvers |
+| Modern Dancer | Naomi Bodine |
+| Modern Dancer | Ray Lieb |
+| Negro Tapper | St Clair Dotson |
+| Negro Tapper | Theresa Jentry |
+| Negro Tapper | William Brown |
+| Negro Tapper | Blue McAllister |
+| Negro Tapper | Costello Woolridge |
+| Negro Tapper | Doris Bramble |
+| Negro Tapper | Dorothy Gee |
+| Negro Tapper | Dorothy Turner |
+| Negro Tapper | Elsie Sealy |
+| Negro Tapper | Allen Williams |
+| Negro Tapper | George DeFour |
+| Negro Tapper | Andre Pampleton |
+| Negro Tapper | Hilaria Friend |
+| Negro Tapper | Iris Griffith |
+| Negro Tapper | J Mae Batie |
+| Negro Tapper | James Mordecai |
+| Negro Tapper | "i" John Berry |
+| Negro Tapper | Lee Speaks |
+| Negro Tapper | Lenore Cobb |
+| Negro Tapper | Libby Robinson |
+| Negro Tapper | Rose Poindexter |
+| Negro Tapper | Ruth LaMarr |
+| Negro Tapper | Ruth Lindsay |
+| Negro Tapper | Samuel Owens |
+| Principal | Theodora Peck |
+| Principal | Theresa Alvarez |
+| Principal | Virginia Bolen |
+| Principal | Bidda Blakeley |
+| Principal | William Britten |
+| Principal | William Myron |
+| Principal | William Tinney |
+| Principal | Bowen Charleton Tufts III |
+| Principal | Carl Chapin |
+| Principal | Carol Coult |
+| Principal | Coby Ruskin |
+| Principal | Edith Groome |
+| Principal | Edward Fuller |
+| Principal | Edward Le Due |
+| Principal | Edwin Cooper |
+| Principal | Edwin Whitner |
+| Principal | Frank Newton |
+| Principal | Allen Tinney |
+| Principal | Gordon Clarke |
+| Principal | Hansford Wilson |
+| Principal | John Campbell |
+| Principal | Lee Wainer |
+| Principal | Louise Kelly |
+| Principal | Arthur Donaldson |
+| Principal | Muni Diamond |
+| Principal | Paul Jacchia |
+| Principal | Paula Laurence |
+| Principal | Peggy Coudray |
+| Principal | Richard Finlayson |
+| Principal | Rufus Finlayson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -69,26 +1068,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | John La Touche |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Listed theatre is in London, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Sing for Your Supper (musical)](https://en.wikipedia.org/wiki/Sing_for_Your_Supper_%28musical%29) (CC BY-SA).

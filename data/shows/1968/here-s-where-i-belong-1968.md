@@ -1,30 +1,433 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5068"
 title: "Here's Where I Belong"
 slug: "here-s-where-i-belong-1968"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1968-03-03"
-closing_date: "1968-03-03"
-preview_date: null
-performances: 1
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Billy Rose Theatre"
-  city: "New York"
-  id: "7049"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1968-03-03"
+  closing: "1968-03-03"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Billy Rose Theatre"
+      city: "New York"
+      start: "1968-03-03"
+      end: "1968-03-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Andy Love"
+      person_id: "4884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eva"
+      performer: "Aniko Morgan"
+      person_id: "5069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Barbara Webb"
+      person_id: "8416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Bacon"
+      performer: "Bette Henritze"
+      person_id: "10418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bud Fleming"
+      person_id: "13375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Will Hamilton"
+      performer: "Casper Roos"
+      person_id: "15258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Clifford Scott"
+      person_id: "19113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "British Purchasing Agent"
+      performer: "Darrell Askey"
+      person_id: "21311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David McCorkle"
+      person_id: "22049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "\"ii\" David Thomas"
+      person_id: "22339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dena Dietrich"
+      person_id: "22920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Donald Norris"
+      person_id: "24339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy D Lister"
+      person_id: "24977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elisa De Marko"
+      person_id: "29380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gene Gavin"
+      person_id: "37946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Graciela Daniele"
+      person_id: "41747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Heather MacRae"
+      person_id: "44875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "James Coco"
+      person_id: "51342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jane Laughlin"
+      person_id: "52651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joan Nelson"
+      person_id: "55992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juana"
+      performer: "Joetta Cherry"
+      person_id: "56639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Dickerson"
+      person_id: "57274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Johann"
+      person_id: "57843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John William Gardner"
+      person_id: "58838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joseph Nelson"
+      person_id: "59883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joy Serio"
+      person_id: "60467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joyce McDonald"
+      person_id: "60537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aron Trask"
+      performer: "Ken Kercheval"
+      person_id: "63176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Larry Devon"
+      person_id: "64680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lee Wilson"
+      person_id: "65769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michele Simmons"
+      person_id: "79397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "Nancy Wickwire"
+      person_id: "83620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Heink"
+      performer: "Patricia Kelly"
+      person_id: "87022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adam Trask"
+      performer: "Paul Rogers"
+      person_id: "87951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ray Kirchner"
+      person_id: "91555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Marr"
+      person_id: "92958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Scott Jarvis"
+      person_id: "99001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newspaper Man"
+      performer: "Taylor Reed"
+      person_id: "103142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "School Child"
+      performer: "Tod Miller"
+      person_id: "105208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caleb Trask"
+      performer: "Walter McGinn"
+      person_id: "109204"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Alfred Uhry"
+      person_id: "3070"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Arnold Goland"
+      person_id: "6709"
+    - department: "music"
+      role: "orchestrator"
+      name: "Glenn Osser"
+      person_id: "40986"
+    - department: "music"
+      role: "composer"
+      name: "Robert Waldman"
+      person_id: "94954"
+    - department: "music"
+      role: "musical director"
+      name: "Theodore Saidenberg"
+      person_id: "104191"
+    - department: "direction"
+      role: "director"
+      name: "Michael Kahn"
+      person_id: "78828"
+    - department: "direction"
+      role: "choreographer"
+      name: "Tony Mordente"
+      person_id: "105939"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "costume designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+  producers:
+    - role: "producer"
+      name: "Mitch Miller"
+      person_id: "81172"
+  crew:
+    - role: "stage manager"
+      name: "D W Koehler"
+      person_id: "20376"
+    - role: "production stage manager"
+      name: "William Dodds"
+      person_id: "110504"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Here's Where I Belong"
+  url: "https://en.wikipedia.org/wiki/Here%27s_Where_I_Belong"
+  pageid: 9671230
+  match_score: 7
+  summary: "Here's Where I Belong is a musical with a book by Alex Gordon (a nom de plume of the novelist Gordon Cotler) and Terrence McNally, lyrics by Alfred Uhry, and music by Robert Waldman. The musical closed after one performance on Broadway."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Here's Where I Belong
 
 *Original musical · opened 03 March 1968 at the Billy Rose Theatre, New York*
+
+## Summary
+
+Here's Where I Belong is a musical with a book by Alex Gordon (a nom de plume of the novelist Gordon Cotler) and Terrence McNally, lyrics by Alfred Uhry, and music by Robert Waldman. The musical closed after one performance on Broadway.
 
 ## Run
 
@@ -34,8 +437,14 @@ sources:
 | Previewed from | — |
 | Closed | 1968-03-03 |
 | Performances | 1 |
-| Theatre | Billy Rose Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Billy Rose Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,18 +454,48 @@ sources:
 | Aron Trask | Ken Kercheval |
 | British Purchasing Agent | Darrell Askey |
 | Caleb Trask | Walter McGinn |
-| Ensemble | "ii" David Thomas, Andy Love, Barbara Webb, Clifford Scott, David McCorkle, Donald Norris, Elisa De Marko, Gene Gavin, Graciela Daniele, Jane Laughlin, Joan Nelson, John Dickerson, John Johann, John William Gardner, Joseph Nelson, Joy Serio, Joyce McDonald, Larry Devon, Lee Wilson, Michele Simmons, Ray Kirchner, Richard Marr |
+| Ensemble | Clifford Scott |
+| Ensemble | David McCorkle |
+| Ensemble | "ii" David Thomas |
+| Ensemble | Donald Norris |
+| Ensemble | Elisa De Marko |
+| Ensemble | Gene Gavin |
+| Ensemble | Graciela Daniele |
+| Ensemble | Andy Love |
+| Ensemble | Jane Laughlin |
+| Ensemble | Joan Nelson |
+| Ensemble | John Dickerson |
+| Ensemble | John Johann |
+| Ensemble | John William Gardner |
+| Ensemble | Joseph Nelson |
+| Ensemble | Joy Serio |
+| Ensemble | Joyce McDonald |
+| Ensemble | Larry Devon |
+| Ensemble | Lee Wilson |
+| Ensemble | Michele Simmons |
+| Ensemble | Barbara Webb |
+| Ensemble | Ray Kirchner |
+| Ensemble | Richard Marr |
 | Eva | Aniko Morgan |
 | Juana | Joetta Cherry |
 | Kate | Nancy Wickwire |
 | Mrs. Bacon | Bette Henritze |
 | Mrs. Heink | Patricia Kelly |
 | Newspaper Man | Taylor Reed |
-| Performer | Bud Fleming, Dena Dietrich, Dorothy D Lister, Heather MacRae, James Coco, Scott Jarvis |
+| Performer | Bud Fleming |
+| Performer | Dena Dietrich |
+| Performer | Dorothy D Lister |
+| Performer | Heather MacRae |
+| Performer | James Coco |
+| Performer | Scott Jarvis |
 | School Child | Tod Miller |
 | Will Hamilton | Casper Roos |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -97,6 +536,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | William Dodds |
 | stage manager | D W Koehler |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -104,17 +547,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Terrence McNally |
 | source material (based on novel) | John Steinbeck |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Here's Where I Belong](https://en.wikipedia.org/wiki/Here%27s_Where_I_Belong) (CC BY-SA).

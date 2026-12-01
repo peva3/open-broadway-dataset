@@ -1,30 +1,190 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321131"
 title: "The King of Friday's Men"
 slug: "the-king-of-friday-s-men-1951"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1951-02-21"
-closing_date: "1951-02-24"
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Playhouse Theatre"
-  city: "New York"
-  id: "5301"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1951-02-21"
+  closing: "1951-02-24"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Playhouse Theatre"
+      city: "New York"
+      start: "1951-02-21"
+      end: "1951-02-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Caesar French"
+      performer: "Frederic Tozere"
+      person_id: "36840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Biddy"
+      performer: "Grania O'Malley"
+      person_id: "41800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gaisceen"
+      performer: "Ian Martin"
+      person_id: "47939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maura Pender"
+      performer: "Janet Ward"
+      person_id: "52961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Murty"
+      performer: "John Drew Devereaux"
+      person_id: "57310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Owen Fennigan"
+      performer: "Mac McLeod"
+      person_id: "71164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Una Brehony"
+      performer: "Maggie McNamara"
+      person_id: "71643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kitty"
+      performer: "Peggy McCay"
+      person_id: "88625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rory Commons"
+      performer: "Sean McClory"
+      person_id: "99151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boorla"
+      performer: "Tudor Owen"
+      person_id: "106300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartley Dowd"
+      performer: "Walter Macken"
+      person_id: "109186"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "costume designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+  producers:
+    - role: "producer"
+      name: "Michael Grace"
+      person_id: "78721"
+  crew:
+    - role: "stage manager"
+      name: "Windsor Lewis"
+      person_id: "111919"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The King of Friday's Men"
+  url: "https://en.wikipedia.org/wiki/The_King_of_Friday%27s_Men"
+  pageid: 74525549
+  match_score: 4
+  summary: "King of Friday's Men (1948) is an Irish play in three acts by Michael Joseph (M.J.) Molloy and is considered his first masterpiece. The first production was on October 18, 1948, in the Abbey Theatre in Dublin, Ireland."
+  plot: "The story is set in 1787, in Ireland, where a young woman, Una Brehony, is rescued by an aged man, Bartley Dowd, from an Anglo-Irish landlord, Caesar French, who sought her \"for the first night\" before she was marry her future husband, which was disturbing and frightful. Dowd, although an elderly man, is capable of fighting with the shillelagh or wooden walking stick in the process of rescuing her. The story has twist and turns as Brehony has actually used Dowd to rescue the man she actually loves, her future husband.\nThe play brings up the issue of claims that feudal lords had Droit du seigneur or lus primae noctis (right to the first night) from serfs in medieval Europe. Dowd beings to see himself a servant of the Christian messiah, one of the men of \"The King of Friday's Men\". An ancient prayer in Ireland refers to Jesus as \"The King of Friday\" due to his death on Good Friday."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The King of Friday's Men
 
 *Original play · opened 21 February 1951 at the Playhouse Theatre, New York*
+
+## Summary
+
+King of Friday's Men (1948) is an Irish play in three acts by Michael Joseph (M.J.) Molloy and is considered his first masterpiece. The first production was on October 18, 1948, in the Abbey Theatre in Dublin, Ireland.
 
 ## Run
 
@@ -34,8 +194,14 @@ sources:
 | Previewed from | — |
 | Closed | 1951-02-24 |
 | Performances | 4 |
-| Theatre | Playhouse Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Playhouse Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +219,19 @@ sources:
 | Rory Commons | Sean McClory |
 | Una Brehony | Maggie McNamara |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -73,23 +251,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Windsor Lewis |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Michael J Molloy |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The story is set in 1787, in Ireland, where a young woman, Una Brehony, is rescued by an aged man, Bartley Dowd, from an Anglo-Irish landlord, Caesar French, who sought her "for the first night" before she was marry her future husband, which was disturbing and frightful. Dowd, although an elderly man, is capable of fighting with the shillelagh or wooden walking stick in the process of rescuing her. The story has twist and turns as Brehony has actually used Dowd to rescue the man she actually loves, her future husband.
+The play brings up the issue of claims that feudal lords had Droit du seigneur or lus primae noctis (right to the first night) from serfs in medieval Europe. Dowd beings to see himself a servant of the Christian messiah, one of the men of "The King of Friday's Men". An ancient prayer in Ireland refers to Jesus as "The King of Friday" due to his death on Good Friday.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The King of Friday's Men](https://en.wikipedia.org/wiki/The_King_of_Friday%27s_Men) (CC BY-SA).

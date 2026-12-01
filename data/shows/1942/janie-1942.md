@@ -1,25 +1,255 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322639"
 title: "Janie"
 slug: "janie-1942"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1942-09-10"
-closing_date: "1944-01-16"
-preview_date: null
-performances: 642
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Henry Miller's Theatre"
-  city: "New York"
-  id: "5039"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1942-09-10"
+  closing: "1944-01-16"
+counts:
+  previews: null
+  performances: 642
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Henry Miller's Theatre"
+      city: "New York"
+      start: "1942-09-10"
+      end: "1944-01-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Tina"
+      performer: "Artiebell McGinty"
+      person_id: "7428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernadine Dodd"
+      performer: "Betty Breckenridge"
+      person_id: "10501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Dead-Pan\" Hackett"
+      performer: "Blaine Fillmore"
+      person_id: "11687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsbeth Colburn"
+      performer: "Clare Foley"
+      person_id: "18564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl Loomis"
+      performer: "D Nick Raymond"
+      person_id: "20361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scooper Nolan"
+      performer: "Frank Amy"
+      person_id: "35175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank"
+      performer: "Franklin Kline"
+      person_id: "36183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hortense Bennington"
+      performer: "Gertrude Beach"
+      person_id: "40169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janie Colburn"
+      performer: "Gwen Anderson"
+      person_id: "42394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick Lawrence"
+      performer: "Herbert Evers"
+      person_id: "46590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Van Brunt"
+      performer: "Howard St John"
+      person_id: "47543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl Loomis"
+      performer: "J Franklin Jones"
+      person_id: "49432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rodney"
+      performer: "John Marriott"
+      person_id: "58068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mickey Malone"
+      performer: "Kenneth Tobey"
+      person_id: "63461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thelma Lawrence"
+      performer: "Linda Watkins"
+      person_id: "67836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paula Rainey"
+      performer: "Margaret Wallace"
+      person_id: "72706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Colburn"
+      performer: "Maurice Manson"
+      person_id: "77191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andy"
+      performer: "Michael St Angel"
+      person_id: "79199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucille Colburn"
+      performer: "Nancy Cushman"
+      person_id: "83450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar"
+      performer: "Paul Wilson"
+      person_id: "88093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle Poodgie"
+      performer: "W O McWatters"
+      person_id: "108559"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Alexander Haas"
+      person_id: "2634"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Root"
+      person_id: "58457"
+  producers:
+    - role: "producer"
+      name: "Brock Pemberton"
+      person_id: "13045"
+  crew:
+    - role: "assistant stage manager"
+      name: "J Franklin Jones"
+      person_id: "49432"
+    - role: "stage manager"
+      name: "Paul Foley"
+      person_id: "87606"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Janie
@@ -34,8 +264,14 @@ sources:
 | Previewed from | — |
 | Closed | 1944-01-16 |
 | Performances | 642 |
-| Theatre | Henry Miller's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Henry Miller's Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +280,8 @@ sources:
 | "Dead-Pan" Hackett | Blaine Fillmore |
 | Andy | Michael St Angel |
 | Bernadine Dodd | Betty Breckenridge |
-| Carl Loomis | D Nick Raymond, J Franklin Jones |
+| Carl Loomis | D Nick Raymond |
+| Carl Loomis | J Franklin Jones |
 | Charles Colburn | Maurice Manson |
 | Dick Lawrence | Herbert Evers |
 | Elsbeth Colburn | Clare Foley |
@@ -62,13 +299,21 @@ sources:
 | Tina | Artiebell McGinty |
 | Uncle Poodgie | W O McWatters |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
 | musical director | Alexander Haas |
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -92,6 +337,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | J Franklin Jones |
 | stage manager | Paul Foley |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -99,17 +348,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Herschel Williams |
 | theatre owner / operator | Gilbert Miller |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

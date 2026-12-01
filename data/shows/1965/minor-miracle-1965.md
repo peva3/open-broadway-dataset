@@ -1,25 +1,197 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323137"
 title: "Minor Miracle"
 slug: "minor-miracle-1965"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1965-10-07"
-closing_date: "1965-10-09"
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Henry Miller's Theatre"
-  city: "New York"
-  id: "5039"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1965-10-07"
+  closing: "1965-10-09"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Henry Miller's Theatre"
+      city: "New York"
+      start: "1965-10-07"
+      end: "1965-10-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Father Kincaid"
+      performer: "Conard Fowkes"
+      person_id: "19418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop William O'Leary"
+      performer: "Dennis King"
+      person_id: "23046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Maurice Britt"
+      performer: "Douglas McLean"
+      person_id: "25713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rickie Prosser"
+      performer: "Glenn Scimonelli"
+      person_id: "40996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Prosser"
+      performer: "Julie Bovasso"
+      person_id: "61144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Doody"
+      performer: "Kate Harrington"
+      person_id: "62051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Maurice Britt"
+      performer: "Lee Tracy"
+      person_id: "65751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herman Wekstein"
+      performer: "Maurice Brenner"
+      person_id: "77106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Doody"
+      performer: "Pert Kelton"
+      person_id: "88957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herman Wekstein"
+      performer: "Robert H Harris"
+      person_id: "94188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Kincaid"
+      performer: "Roger Johnson Jr."
+      person_id: "95402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Fuller"
+      performer: "Zamah Cunningham"
+      person_id: "112508"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Howard Erskine"
+      person_id: "47400"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "costume designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+  producers: []
+  crew:
+    - role: "production stage manager"
+      name: "Howard Whitfield"
+      person_id: "47567"
+    - role: "stage manager"
+      name: "Roger Johnson Jr."
+      person_id: "95402"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Minor Miracle
@@ -34,23 +206,41 @@ sources:
 | Previewed from | — |
 | Closed | 1965-10-09 |
 | Performances | 4 |
-| Theatre | Henry Miller's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Henry Miller's Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Bishop William O'Leary | Dennis King |
-| Father Kincaid | Conard Fowkes, Roger Johnson Jr. |
-| Father Maurice Britt | Douglas McLean, Lee Tracy |
-| Herman Wekstein | Maurice Brenner, Robert H Harris |
-| Mrs. Doody | Kate Harrington, Pert Kelton |
+| Father Kincaid | Conard Fowkes |
+| Father Kincaid | Roger Johnson Jr. |
+| Father Maurice Britt | Douglas McLean |
+| Father Maurice Britt | Lee Tracy |
+| Herman Wekstein | Maurice Brenner |
+| Herman Wekstein | Robert H Harris |
+| Mrs. Doody | Kate Harrington |
+| Mrs. Doody | Pert Kelton |
 | Mrs. Fuller | Zamah Cunningham |
 | Mrs. Prosser | Julie Bovasso |
 | Rickie Prosser | Glenn Scimonelli |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -81,6 +271,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Howard Whitfield |
 | stage manager | Roger Johnson Jr. |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -88,17 +282,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Al Morgan |
 | theatre owner / operator | Gilbert Miller |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

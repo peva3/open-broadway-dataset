@@ -1,25 +1,203 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323260"
 title: "Finishing Touches"
 slug: "finishing-touches-1973"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1973-02-08"
-closing_date: "1973-06-30"
-preview_date: null
-performances: 164
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1973-02-08"
+  closing: "1973-06-30"
+counts:
+  previews: null
+  performances: 164
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1973-02-08"
+      end: "1973-06-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Katy Cooper"
+      performer: "Barbara Bel Geddes"
+      person_id: "8133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve Cooper"
+      performer: "Brian Brownlee"
+      person_id: "12808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsie Ketchum"
+      performer: "Denise Galik"
+      person_id: "22965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Whitten"
+      performer: "Gene Rupert"
+      person_id: "38029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve Cooper"
+      performer: "James Woods"
+      person_id: "52310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hughie Cooper"
+      performer: "Kevin Smith"
+      person_id: "63718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Felicia Andrayson"
+      performer: "Marsha Wishusen"
+      person_id: "74963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katy Cooper"
+      performer: "Martha Randall"
+      person_id: "75152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeff Cooper"
+      performer: "Michael Fairman"
+      person_id: "78649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kevin Cooper"
+      performer: "Oliver Conant"
+      person_id: "85956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Felicia Andrayson"
+      performer: "Pamela Bellwood"
+      person_id: "86610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeff Cooper"
+      performer: "Robert Lansing"
+      person_id: "94387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hughie Cooper"
+      performer: "Scott Firestone"
+      person_id: "98969"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Joseph Anthony"
+      person_id: "59389"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+  producers:
+    - role: "producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+  crew:
+    - role: "production stage manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "stage manager"
+      name: "Wayne Carson"
+      person_id: "109591"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Finishing Touches
@@ -34,23 +212,42 @@ sources:
 | Previewed from | — |
 | Closed | 1973-06-30 |
 | Performances | 164 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Elsie Ketchum | Denise Galik |
-| Felicia Andrayson | Marsha Wishusen, Pamela Bellwood |
+| Felicia Andrayson | Marsha Wishusen |
+| Felicia Andrayson | Pamela Bellwood |
 | Fred Whitten | Gene Rupert |
-| Hughie Cooper | Kevin Smith, Scott Firestone |
-| Jeff Cooper | Michael Fairman, Robert Lansing |
-| Katy Cooper | Barbara Bel Geddes, Martha Randall |
+| Hughie Cooper | Kevin Smith |
+| Hughie Cooper | Scott Firestone |
+| Jeff Cooper | Michael Fairman |
+| Jeff Cooper | Robert Lansing |
+| Katy Cooper | Martha Randall |
+| Katy Cooper | Barbara Bel Geddes |
 | Kevin Cooper | Oliver Conant |
-| Steve Cooper | Brian Brownlee, James Woods |
+| Steve Cooper | Brian Brownlee |
+| Steve Cooper | James Woods |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -82,6 +279,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Frederic de Wilde |
 | stage manager | Wayne Carson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -91,17 +292,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Jean Kerr |
 | production assistant | Bill Becker |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

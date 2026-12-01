@@ -1,25 +1,178 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311608"
 title: "Love/Life"
 slug: "love-life-2005"
+aliases: []
 show_type: "concert"
 production_type: "original"
-opening_date: "2005-05-01"
-closing_date: "2005-05-23"
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2005-05-01"
+  closing: "2005-05-23"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "2005-05-01"
+      end: "2005-05-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Brian Stokes Mitchell"
+      person_id: "12956"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Charles Randolph Wright"
+      person_id: "16877"
+    - department: "direction"
+      role: "lct director of development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "lct director of marketing"
+      name: "Linda Mason Ross"
+      person_id: "67793"
+    - department: "direction"
+      role: "lct associate director of development"
+      name: "Rachel Norton"
+      person_id: "90861"
+    - department: "design"
+      role: "poster designer"
+      name: "James McMullan"
+      person_id: "51906"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "lct musical theatre associate producer"
+      name: "Ira Weitzman"
+      person_id: "48377"
+  crew:
+    - role: "lct associate production manager"
+      name: "Chris Akins"
+      person_id: "17668"
+    - role: "lct production manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "stage manager"
+      name: "Lisa Iacucci"
+      person_id: "67999"
+  orchestra:
+    - instrument: "bass"
+      performer: "Bob Cranshaw"
+      person_id: "11965"
+      chair: null
+    - instrument: "drums"
+      performer: "Buddy Williams"
+      person_id: "13446"
+      chair: null
+    - instrument: "piano"
+      performer: "Gerard D'Angelo"
+      person_id: "40033"
+      chair: null
+    - instrument: "woodwinds"
+      performer: "Lou Marini"
+      person_id: "68911"
+      chair: null
+    - instrument: "percussion"
+      performer: "Warren Smith"
+      person_id: "109550"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2005-05-01"
+  last_week: "2005-05-29"
+  weeks: 5
+  total_gross: 280480
+  total_attendance: 6914
+  total_performances: 8
+  average_ticket: 40.57
+  average_capacity_pct: 83.8
+  best_week: "2005-05-22"
+  best_week_gross: 81997
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2005-05-01"
+      gross: 32701
+      attendance: 853
+      capacity_pct: 81.94
+      performances: 1
+    - week: "2005-05-08"
+      gross: 60449
+      attendance: 1576
+      capacity_pct: 75.7
+      performances: 2
+    - week: "2005-05-15"
+      gross: 63408
+      attendance: 1554
+      capacity_pct: 74.64
+      performances: 2
+    - week: "2005-05-22"
+      gross: 81997
+      attendance: 1971
+      capacity_pct: 94.67
+      performances: 2
+    - week: "2005-05-29"
+      gross: 41925
+      attendance: 960
+      capacity_pct: 92.22
+      performances: 1
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Love/Life
@@ -34,8 +187,14 @@ sources:
 | Previewed from | — |
 | Closed | 2005-05-23 |
 | Performances | 8 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +202,15 @@ sources:
 | --- | --- |
 | Performer | Brian Stokes Mitchell |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -99,16 +266,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | lct management assistant | Beth Dembrow |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 5 |
+| First report | 2005-05-01 |
+| Last report | 2005-05-29 |
+| Total gross | $280,480 |
+| Paid attendance | 6,914 |
+| Reported performances | 8 |
+| Average ticket | $40.57 |
+| Average capacity | 83.8% |
+| Best week | 2005-05-22 · $81,997 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

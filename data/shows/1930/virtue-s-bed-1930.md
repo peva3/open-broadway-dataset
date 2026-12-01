@@ -1,25 +1,212 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316058"
 title: "Virtue's Bed"
 slug: "virtue-s-bed-1930"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1930-04-15"
-closing_date: null
-preview_date: null
-performances: 71
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hudson Theatre"
-  city: "New York"
-  id: "6076"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1930-04-15"
+  closing: null
+counts:
+  previews: null
+  performances: 71
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hudson Theatre (Broadway)"
+      city: "New York"
+      start: "1930-04-15"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Hilary Benson"
+      performer: "A J Herbert"
+      person_id: "233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donald Chamberlain"
+      performer: "Albert Hayes"
+      person_id: "2104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eileen Gregory"
+      performer: "Ara Gerald"
+      person_id: "6426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "May"
+      performer: "Audree Workman"
+      person_id: "7587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Clara Northrup"
+      performer: "Camilla Crume"
+      person_id: "14060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sonia"
+      performer: "Czara Romanyi"
+      person_id: "20292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Casey"
+      performer: "Doris Covert"
+      person_id: "24643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucia"
+      performer: "Dorothy Diane"
+      person_id: "25017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Chamberlain"
+      performer: "Ethel Remey"
+      person_id: "32172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Eric Ramsey"
+      performer: "J Kerby Hawkes"
+      person_id: "49575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenkins"
+      performer: "Joseph Greene"
+      person_id: "59630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Harry Austin"
+      performer: "Robert Strange"
+      person_id: "94856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hamid"
+      performer: "Sarat Lahiri"
+      person_id: "98832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Honorable Patricia Walls"
+      performer: "Shirley Gale"
+      person_id: "99910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Winnie St. Johns"
+      performer: "Valerie Dade"
+      person_id: "106584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Delange"
+      performer: "Vera G Hurst"
+      person_id: "106863"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Jo Graham"
+      person_id: "55758"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Virtue's Bed
@@ -34,8 +221,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 71 |
-| Theatre | Hudson Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hudson Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -58,7 +251,15 @@ sources:
 | The Honorable Patricia Walls | Shirley Gale |
 | Winnie St. Johns | Valerie Dade |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -66,11 +267,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Jo Graham |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -78,19 +291,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Courtenay Savage |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

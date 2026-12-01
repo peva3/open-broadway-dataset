@@ -1,30 +1,191 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321684"
 title: "The Philanthropist"
 slug: "the-philanthropist-1971"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1971-03-15"
-closing_date: "1971-05-15"
-preview_date: null
-performances: 64
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1971-03-15"
+  closing: "1971-05-15"
+counts:
+  previews: null
+  performances: 64
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1971-03-15"
+      end: "1971-05-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Braham"
+      performer: "Albert Stratton"
+      person_id: "2257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philip"
+      performer: "Alec McCowen"
+      person_id: "2395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liz"
+      performer: "Carolyn Lagerfelt"
+      person_id: "15032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donald"
+      performer: "Ed Zimmermann"
+      person_id: "26653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Celia"
+      performer: "Jane Asher"
+      person_id: "52465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John"
+      performer: "Paul Corum"
+      person_id: "87527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Araminta"
+      performer: "Penelope Wilton"
+      person_id: "88761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Braham"
+      performer: "Victor Spinetti"
+      person_id: "107244"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Robert Kidd"
+      person_id: "94347"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Gunter"
+      person_id: "57606"
+    - department: "design"
+      role: "lighting designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "costume designer"
+      name: "Sara Brook"
+      person_id: "98610"
+  producers:
+    - role: "producer (in association with)"
+      name: "Byron Goldman"
+      person_id: "13634"
+    - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "associate producer"
+      name: "Samuel Liff"
+      person_id: "98381"
+  crew:
+    - role: "assistant stage manager"
+      name: "Carolyn Lagerfelt"
+      person_id: "15032"
+    - role: "stage manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Philanthropist (play)"
+  url: "https://en.wikipedia.org/wiki/The_Philanthropist_%28play%29"
+  pageid: 29683916
+  match_score: 13
+  summary: "The Philanthropist is a play by Christopher Hampton, written as a response to Molière's The Misanthrope. After opening at the Royal Court Theatre, London in August 1970, the piece, directed by Robert Kidd, transferred to the May Fair Theatre in the West End and ran there for over three years, subsequently going on a regional tour in 1974. In the meantime, the play, directed once again by Kidd, premiered on Broadway in March 1971, running till May of the same year. Kidd had previously collaborated with Hampton on When Did You Last See Your Mother? (1964), which had also been staged at the Royal Court Theatre.\nDescribed by Hampton as a \"bourgeois comedy\", the piece is set in an \"English University Town\". The Philanthropist demonstrated Hampton's ability \"to write witty, subtle and revealing dialogue.\""
+  plot: "A CurtainUp! review gave the following summary:\n\nThe prelude to the play is so very clever and it must have marked out the young Christopher Hampton for notice. It reminded me of [Tom] Stoppard's The Real Thing when everything isn't as it seems and the audience are strung along. Philip and Donald are in a tutorial with a student, John, discussing John's play which has a dramatic but unbelievable ending. The first act continues in Philip's rooms in college where his fiancée Celia is cooking dinner for six. First on the guest list is fellow don, and English lecturer, Donald, colleague and confidant of Philip. They are to be joined by a writer, Braham, Araminta and Liz. After a pairing off with lifts offered home, the six mix and meld. The next morning they reap the aftermath of the previous night's sexual activity or even inactivity."
+  awards_text: "1970 Theatre Critics Awards\nBest New Play (winner)\n1971 Tony Awards\nBest Play (nominee)\nBest Actor in Play (McCowen, nominee)\nBest Featured Actor in a Play (Zimmermann, nominee)\n1971 Drama Desk Awards\nOutstanding Performance (McCowen, winner)\n2005 Evening Standard Awards\nBest Actor (Beale, winner)\n2006 Critics' Circle Awards\nBest Actor (Beale, winner)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Philanthropist
 
 *Original play · opened 15 March 1971 at the Ethel Barrymore Theatre, New York*
+
+## Summary
+
+The Philanthropist is a play by Christopher Hampton, written as a response to Molière's The Misanthrope. After opening at the Royal Court Theatre, London in August 1970, the piece, directed by Robert Kidd, transferred to the May Fair Theatre in the West End and ran there for over three years, subsequently going on a regional tour in 1974. In the meantime, the play, directed once again by Kidd, premiered on Broadway in March 1971, running till May of the same year. Kidd had previously collaborated with Hampton on When Did You Last See Your Mother? (1964), which had also been staged at the Royal Court Theatre.
+Described by Hampton as a "bourgeois comedy", the piece is set in an "English University Town". The Philanthropist demonstrated Hampton's ability "to write witty, subtle and revealing dialogue."
 
 ## Run
 
@@ -34,22 +195,37 @@ sources:
 | Previewed from | — |
 | Closed | 1971-05-15 |
 | Performances | 64 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Araminta | Penelope Wilton |
-| Braham | Albert Stratton, Victor Spinetti |
+| Braham | Victor Spinetti |
+| Braham | Albert Stratton |
 | Celia | Jane Asher |
 | Donald | Ed Zimmermann |
 | John | Paul Corum |
 | Liz | Carolyn Lagerfelt |
 | Philip | Alec McCowen |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -82,6 +258,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Carolyn Lagerfelt |
 | stage manager | Mitchell Erickson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -89,17 +269,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Christopher Hampton |
 | staff associate | Sylvia Schwartz |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A CurtainUp! review gave the following summary:
+
+The prelude to the play is so very clever and it must have marked out the young Christopher Hampton for notice. It reminded me of [Tom] Stoppard's The Real Thing when everything isn't as it seems and the audience are strung along. Philip and Donald are in a tutorial with a student, John, discussing John's play which has a dramatic but unbelievable ending. The first act continues in Philip's rooms in college where his fiancée Celia is cooking dinner for six. First on the guest list is fellow don, and English lecturer, Donald, colleague and confidant of Philip. They are to be joined by a writer, Braham, Araminta and Liz. After a pairing off with lifts offered home, the six mix and meld. The next morning they reap the aftermath of the previous night's sexual activity or even inactivity.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Philanthropist (play)](https://en.wikipedia.org/wiki/The_Philanthropist_%28play%29) (CC BY-SA).

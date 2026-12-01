@@ -1,30 +1,282 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322974"
 title: "The Disenchanted"
 slug: "the-disenchanted-1958"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1958-12-03"
-closing_date: "1959-05-16"
-preview_date: null
-performances: 189
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Walter Kerr Theatre"
-  city: "New York"
-  id: "5537"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1958-12-03"
+  closing: "1959-05-16"
+counts:
+  previews: null
+  performances: 189
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Walter Kerr Theatre"
+      city: "New York"
+      start: "1958-12-03"
+      end: "1959-05-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Freddie"
+      performer: "Bernard Kates"
+      person_id: "9627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Connelly"
+      performer: "Dorothea Biddle"
+      person_id: "24795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Llewellyn"
+      performer: "Eleanor Phelps"
+      person_id: "29131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shep Stearns"
+      performer: "George Grizzard"
+      person_id: "38820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manley Halliday"
+      performer: "Jason Robards Jr."
+      person_id: "53179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burt Seixas"
+      performer: "Jason Robards Sr."
+      person_id: "53180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dean Llewellyn"
+      performer: "John Leslie"
+      person_id: "57978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wister LaSalle"
+      performer: "Jon Cypher"
+      person_id: "59020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Larry Ward"
+      person_id: "64820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Merle Albertson"
+      person_id: "78257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boris Shlepnikov"
+      performer: "Michael Del Medico"
+      person_id: "78600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Moultrie Patten"
+      person_id: "81989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Nancy Kovack"
+      person_id: "83518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Ned Wertimer"
+      person_id: "84071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Nina Clair"
+      person_id: "84908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Richard Kneeland"
+      person_id: "92882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jere Halliday"
+      performer: "Rosemary Harris"
+      person_id: "96280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Connelly"
+      performer: "Salem Ludwig"
+      person_id: "97843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgette"
+      performer: "Salome Jens"
+      person_id: "98009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Sybil White"
+      person_id: "102486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor Milgrim"
+      performer: "Whitfield Connor"
+      person_id: "109793"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical supervisor"
+      name: "Urey Krasnopolsky"
+      person_id: "106452"
+    - department: "direction"
+      role: "director"
+      name: "David Pressman"
+      person_id: "22155"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+  producers:
+    - role: "producer"
+      name: "Eleanore Saidenberg"
+      person_id: "29228"
+  crew:
+    - role: "stage manager"
+      name: "Julian Barry"
+      person_id: "61052"
+    - role: "production stage manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Disenchanted"
+  url: "https://en.wikipedia.org/wiki/The_Disenchanted"
+  pageid: 24764678
+  match_score: 4
+  summary: "The Disenchanted is a 1950 American novel by Budd Schulberg.\nThe novel is about a young screenwriter, Shep, who collaborates on a screenplay about a college winter festival with a famous novelist, Manley Halliday, who was successful in the 1920s but is now considered over the hill. It was reportedly based on Schulberg's experiences writing the film Winter Carnival with F. Scott Fitzgerald.\nSheilah Graham wrote the novel contained \"a one-dimensional portrait of Scott. It showed him at his very worst, whining, antagonistic, boastful, exhausted. It simply was not true. When he was drunk, perhaps, but Budd had also seen Scott sober... He was not the miserable man in Schulberg’s book. How could Budd, who professed to love Scott, who seemed to regard himself as his heir, present such a dreadful image of him to the world?\""
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Disenchanted
 
 *Original play · opened 03 December 1958 at the Walter Kerr Theatre, New York*
+
+## Summary
+
+The Disenchanted is a 1950 American novel by Budd Schulberg.
+The novel is about a young screenwriter, Shep, who collaborates on a screenplay about a college winter festival with a famous novelist, Manley Halliday, who was successful in the 1920s but is now considered over the hill. It was reportedly based on Schulberg's experiences writing the film Winter Carnival with F. Scott Fitzgerald.
+Sheilah Graham wrote the novel contained "a one-dimensional portrait of Scott. It showed him at his very worst, whining, antagonistic, boastful, exhausted. It simply was not true. When he was drunk, perhaps, but Budd had also seen Scott sober... He was not the miserable man in Schulberg’s book. How could Budd, who professed to love Scott, who seemed to regard himself as his heir, present such a dreadful image of him to the world?"
 
 ## Run
 
@@ -34,8 +286,14 @@ sources:
 | Previewed from | — |
 | Closed | 1959-05-16 |
 | Performances | 189 |
-| Theatre | Walter Kerr Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Walter Kerr Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,14 +309,23 @@ sources:
 | Manley Halliday | Jason Robards Jr. |
 | Mrs. Connelly | Dorothea Biddle |
 | Mrs. Llewellyn | Eleanor Phelps |
-| Party Guest | Larry Ward, Merle Albertson, Moultrie Patten, Nina Clair, Sybil White |
+| Party Guest | Sybil White |
+| Party Guest | Larry Ward |
+| Party Guest | Merle Albertson |
+| Party Guest | Moultrie Patten |
+| Party Guest | Nina Clair |
 | Professor Connelly | Salem Ludwig |
 | Shep Stearns | George Grizzard |
-| Soldier | Ned Wertimer, Richard Kneeland |
+| Soldier | Ned Wertimer |
+| Soldier | Richard Kneeland |
 | Victor Milgrim | Whitfield Connor |
 | Wister LaSalle | Jon Cypher |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -96,6 +363,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Mortimer Halpern |
 | stage manager | Julian Barry |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -106,17 +377,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production assistant | Shirley Farmer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Disenchanted](https://en.wikipedia.org/wiki/The_Disenchanted) (CC BY-SA).

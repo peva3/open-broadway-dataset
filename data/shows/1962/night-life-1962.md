@@ -1,25 +1,325 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323073"
 title: "Night Life"
 slug: "night-life-1962"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1962-10-23"
-closing_date: "1962-12-15"
-preview_date: null
-performances: 63
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1962-10-23"
+  closing: "1962-12-15"
+counts:
+  previews: null
+  performances: 63
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "1962-10-23"
+      end: "1962-12-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Nick"
+      performer: "Alan Bergmann"
+      person_id: "1764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman"
+      performer: "Alicia Townsend"
+      person_id: "3543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Man"
+      performer: "Barry Newman"
+      person_id: "8579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy"
+      performer: "Bobby Short"
+      person_id: "12336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Cal Bostic"
+      person_id: "13987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ceil"
+      performer: "Carmen Mathews"
+      person_id: "14632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gia"
+      performer: "Carol Lawrence"
+      person_id: "14759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Cynthia McAdams"
+      person_id: "20220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Doris Chambers"
+      person_id: "24637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman"
+      performer: "Elizabeth Moore"
+      person_id: "29685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry"
+      performer: "Harrison Dowd"
+      person_id: "43675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neil"
+      performer: "Jack Kelly"
+      person_id: "50376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chinky"
+      performer: "James Greene"
+      person_id: "51580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cigarette Girl"
+      performer: "Jessica Walter"
+      person_id: "55211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Red"
+      performer: "Jock Livingston"
+      person_id: "56176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Joseph Mascolo"
+      person_id: "59824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman"
+      performer: "Kim Townsend"
+      person_id: "63827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gigolo"
+      performer: "Larry Farley"
+      person_id: "64690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frenchy"
+      performer: "Leonardo Cimino"
+      person_id: "66476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry's Girl"
+      performer: "Marilyn Hanold"
+      person_id: "73839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Man"
+      performer: "Michael Baseleon"
+      person_id: "78452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sonny"
+      performer: "Murray Roman"
+      person_id: "83058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kazar"
+      performer: "Neville Brand"
+      person_id: "84470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Woman"
+      performer: "Paula Wayne"
+      person_id: "88195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Raymond St Jacques"
+      person_id: "91804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron"
+      performer: "Robert Dryden"
+      person_id: "94007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iggy"
+      performer: "Robert Weil"
+      person_id: "94978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna"
+      performer: "Salome Jens"
+      person_id: "98009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cracker"
+      performer: "Victor Thorley"
+      person_id: "107252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lew"
+      performer: "Walter Abel"
+      person_id: "108909"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Sidney Kingsley"
+      person_id: "100116"
+    - department: "design"
+      role: "lighting designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "costume designer"
+      name: "Alice Gibson"
+      person_id: "3279"
+  producers:
+    - role: "associate producer"
+      name: "M Kirshner"
+      person_id: "70702"
+  crew:
+    - role: "assistant stage manager"
+      name: "Guy Cimbalo"
+      person_id: "42317"
+    - role: "production manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "stage manager"
+      name: "Joseph Kapfer"
+      person_id: "59714"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Night Life
@@ -34,8 +334,14 @@ sources:
 | Previewed from | — |
 | Closed | 1962-12-15 |
 | Performances | 63 |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +349,8 @@ sources:
 | --- | --- |
 | Anna | Salome Jens |
 | Baron | Robert Dryden |
-| Boy | Cal Bostic, Joseph Mascolo |
+| Boy | Cal Bostic |
+| Boy | Joseph Mascolo |
 | Ceil | Carmen Mathews |
 | Chinky | James Greene |
 | Cigarette Girl | Jessica Walter |
@@ -51,7 +358,8 @@ sources:
 | Frenchy | Leonardo Cimino |
 | Gia | Carol Lawrence |
 | Gigolo | Larry Farley |
-| Girl | Cynthia McAdams, Doris Chambers |
+| Girl | Cynthia McAdams |
+| Girl | Doris Chambers |
 | Harry | Harrison Dowd |
 | Harry's Girl | Marilyn Hanold |
 | Iggy | Robert Weil |
@@ -63,11 +371,22 @@ sources:
 | Red | Jock Livingston |
 | Sonny | Murray Roman |
 | Waiter | Raymond St Jacques |
-| Woman | Alicia Townsend, Elizabeth Moore, Kim Townsend |
-| Young Man | Barry Newman, Michael Baseleon |
+| Woman | Elizabeth Moore |
+| Woman | Alicia Townsend |
+| Woman | Kim Townsend |
+| Young Man | Michael Baseleon |
+| Young Man | Barry Newman |
 | Young Woman | Paula Wayne |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -98,17 +417,42 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production manager | Jose Véga |
 | stage manager | Joseph Kapfer |
 
-## Data gaps
+## Orchestra
 
-- No preview date recorded.
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

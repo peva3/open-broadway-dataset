@@ -1,25 +1,172 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2647"
 title: "Spoon River Anthology"
 slug: "spoon-river-anthology-1963"
+aliases:
+  - "Edgar Lee Master’s Spoon River Anthology (original title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1963-09-29"
-closing_date: "1964-01-04"
-preview_date: null
-performances: 111
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1963-09-29"
+  closing: "1964-01-04"
+counts:
+  previews: null
+  performances: 111
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1963-09-29"
+      end: "1964-01-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Singer"
+      performer: "Barbara Gilbert"
+      person_id: "8229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reader"
+      performer: "Betty Garrett"
+      person_id: "10603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reader"
+      performer: "Charles Aidman"
+      person_id: "15885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Hal Lynch"
+      person_id: "42914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reader"
+      performer: "Joyce Van+Patten"
+      person_id: "60565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Naomi Caryl Hirshhorn"
+      person_id: "83663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Doyle"
+      person_id: "93999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reader"
+      performer: "Robert Elston"
+      person_id: "94053"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Charles Aidman"
+      person_id: "15885"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "hair designer"
+      name: "Michel Kazan"
+      person_id: "79349"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Joseph Cates"
+      person_id: "59481"
+  crew:
+    - role: "stage manager"
+      name: "Robert Darnell"
+      person_id: "93960"
+    - role: "assistant stage manager"
+      name: "Robert Doyle"
+      person_id: "93999"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Spoon River Anthology
@@ -34,17 +181,37 @@ sources:
 | Previewed from | — |
 | Closed | 1964-01-04 |
 | Performances | 111 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Reader | Betty Garrett, Charles Aidman, Joyce Van+Patten, Robert Elston |
-| Singer | Barbara Gilbert, Hal Lynch, Naomi Caryl Hirshhorn, Robert Doyle |
+| Reader | Betty Garrett |
+| Reader | Charles Aidman |
+| Reader | Joyce Van+Patten |
+| Reader | Robert Elston |
+| Singer | Hal Lynch |
+| Singer | Barbara Gilbert |
+| Singer | Naomi Caryl Hirshhorn |
+| Singer | Robert Doyle |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,6 +243,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Robert Doyle |
 | stage manager | Robert Darnell |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -85,17 +256,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | presenter | Cates Brothers |
 | production supervisor | Robert Weiner |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

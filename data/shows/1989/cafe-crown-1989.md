@@ -1,30 +1,321 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324368"
 title: "Cafe Crown"
 slug: "cafe-crown-1989"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1989-02-18"
-closing_date: "1989-03-26"
-preview_date: null
-performances: 42
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1989-02-18"
+  closing: "1989-03-26"
+counts:
+  previews: null
+  performances: 42
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "1989-02-18"
+      end: "1989-03-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Anna Cole"
+      performer: "Anne Jackson"
+      person_id: "5840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacobson"
+      performer: "Bernie Passeltiner"
+      person_id: "9793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hymie"
+      performer: "Bob Dishy"
+      person_id: "11974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lipsky"
+      performer: "Carl Don"
+      person_id: "14259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter"
+      performer: "David Carroll"
+      person_id: "21604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mendel Polan"
+      performer: "David Margulies"
+      person_id: "22036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Cole"
+      performer: "Eli Wallach"
+      person_id: "29303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kaplan"
+      performer: "Felix Fibich"
+      person_id: "33612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Fyvush Finkel"
+      person_id: "37251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Toplitz"
+      performer: "George Guidall"
+      person_id: "38825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mendel Polan"
+      performer: "Jack Aaron"
+      person_id: "50038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rubin"
+      performer: "Jack Kenny"
+      person_id: "50378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norma Cole"
+      performer: "Laura Sametz"
+      person_id: "65001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ida Polan"
+      performer: "Maggie Burke"
+      person_id: "71618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ida Polan"
+      performer: "Marilyn Cooper"
+      person_id: "73822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Maurice Shrog"
+      person_id: "77226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Looie"
+      performer: "Mitchell Jason"
+      person_id: "81198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beggar"
+      performer: "Sidney Armus"
+      person_id: "100058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lester Freed"
+      performer: "Steven Skybell"
+      person_id: "101711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norma Cole"
+      performer: "Susan Bruce"
+      person_id: "102045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Perlman"
+      performer: "Tresa Hughes"
+      person_id: "106122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Burton"
+      performer: "Walter Bobbie"
+      person_id: "108942"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Martin Charnin"
+      person_id: "75230"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "costume designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Arthur Rubin"
+      person_id: "7274"
+  crew:
+    - role: "stage manager"
+      name: "Lisa Buxbaum"
+      person_id: "67966"
+    - role: "production stage manager"
+      name: "Thomas A Kelly"
+      person_id: "104325"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1989-02-19"
+  last_week: "1989-03-26"
+  weeks: 6
+  total_gross: 392105
+  total_attendance: 28930
+  total_performances: 42
+  average_ticket: 13.55
+  average_capacity_pct: 67.6
+  best_week: "1989-03-12"
+  best_week_gross: 82195
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1989-02-19"
+      gross: 23454
+      attendance: 2153
+      capacity_pct: 98.76
+      performances: 2
+    - week: "1989-02-26"
+      gross: 69941
+      attendance: 5874
+      capacity_pct: 67.36
+      performances: 8
+    - week: "1989-03-05"
+      gross: 69721
+      attendance: 6118
+      capacity_pct: 70.16
+      performances: 8
+    - week: "1989-03-12"
+      gross: 82195
+      attendance: 5519
+      capacity_pct: 63.29
+      performances: 8
+    - week: "1989-03-19"
+      gross: 80082
+      attendance: 5454
+      capacity_pct: 62.55
+      performances: 8
+    - week: "1989-03-26"
+      gross: 66712
+      attendance: 3812
+      capacity_pct: 43.72
+      performances: 8
+wikipedia:
+  title: "Cafe Crown"
+  url: "https://en.wikipedia.org/wiki/Cafe_Crown"
+  pageid: 40489282
+  match_score: 9
+  summary: "Cafe Crown is a three-act play by Hy Kraft that premiered on Broadway on January 23, 1942, at the Cort Theatre. The cast included Sam Jaffe and Morris Carnovsky. Its action presented \"a motley group of amiable squatters found in a Second Avenue restaurant ... members of the Yiddish theatre\", 21 characters in all. Elia Kazan directed and Boris Aronson designed the set. Brooks Atkinson, writing in The New York Times, called it a \"hospitable comedy\", \"simple but warm-hearted\", set in the cafe where:\n\nEvery one knows every one else. Business is conducted with tremendous outbursts of temperament. No one has any secrets and no one stands on ceremony. They are not exactly one happy family, but they are clannish, emotional, self-contained, cultivated, and loyal to Second Avenue.\nIt ended its run on May 23 after 140 performances. It was revived at the Public Theatre in 1988 with Eli Wallach and Anne Jackson. It moved to Broadway, pared to two acts, in the spring of 1989 and ran for 45 performances.\nA musical version with the same name premiered in 1964. It had music by Albert Hague, lyrics by Marty Brill and a book by Kraft. It opened in previews on Broadway at the Martin Beck Theatre on …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Cafe Crown
 
 *Revival play · opened 18 February 1989 at the Brooks Atkinson Theatre, New York*
+
+## Summary
+
+Cafe Crown is a three-act play by Hy Kraft that premiered on Broadway on January 23, 1942, at the Cort Theatre. The cast included Sam Jaffe and Morris Carnovsky. Its action presented "a motley group of amiable squatters found in a Second Avenue restaurant ... members of the Yiddish theatre", 21 characters in all. Elia Kazan directed and Boris Aronson designed the set. Brooks Atkinson, writing in The New York Times, called it a "hospitable comedy", "simple but warm-hearted", set in the cafe where:
+
+Every one knows every one else. Business is conducted with tremendous outbursts of temperament. No one has any secrets and no one stands on ceremony. They are not exactly one happy family, but they are clannish, emotional, self-contained, cultivated, and loyal to Second Avenue.
+It ended its run on May 23 after 140 performances. It was revived at the Public Theatre in 1988 with Eli Wallach and Anne Jackson. It moved to Broadway, pared to two acts, in the spring of 1989 and ran for 45 performances.
+A musical version with the same name premiered in 1964. It had music by Albert Hague, lyrics by Marty Brill and a book by Kraft. It opened in previews on Broadway at the Martin Beck Theatre on …
 
 ## Run
 
@@ -34,8 +325,14 @@ sources:
 | Previewed from | — |
 | Closed | 1989-03-26 |
 | Performances | 42 |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,21 +343,33 @@ sources:
 | David Cole | Eli Wallach |
 | George Burton | Walter Bobbie |
 | Hymie | Bob Dishy |
-| Ida Polan | Maggie Burke, Marilyn Cooper |
+| Ida Polan | Maggie Burke |
+| Ida Polan | Marilyn Cooper |
 | Jacobson | Bernie Passeltiner |
 | Kaplan | Felix Fibich |
 | Lester Freed | Steven Skybell |
 | Lipsky | Carl Don |
 | Looie | Mitchell Jason |
-| Mendel Polan | David Margulies, Jack Aaron |
+| Mendel Polan | David Margulies |
+| Mendel Polan | Jack Aaron |
 | Mrs. Perlman | Tresa Hughes |
-| Norma Cole | Laura Sametz, Susan Bruce |
+| Norma Cole | Susan Bruce |
+| Norma Cole | Laura Sametz |
 | Rubin | Jack Kenny |
-| Sam | Fyvush Finkel, Maurice Shrog |
+| Sam | Fyvush Finkel |
+| Sam | Maurice Shrog |
 | Toplitz | George Guidall |
 | Walter | David Carroll |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -94,6 +403,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Thomas A Kelly |
 | stage manager | Lisa Buxbaum |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -103,17 +416,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 6 |
+| First report | 1989-02-19 |
+| Last report | 1989-03-26 |
+| Total gross | $392,105 |
+| Paid attendance | 28,930 |
+| Reported performances | 42 |
+| Average ticket | $13.55 |
+| Average capacity | 67.6% |
+| Best week | 1989-03-12 · $82,195 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Cafe Crown](https://en.wikipedia.org/wiki/Cafe_Crown) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

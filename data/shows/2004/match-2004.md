@@ -1,30 +1,264 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11488"
 title: "Match"
 slug: "match-2004"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2004-04-08"
-closing_date: "2004-05-23"
-preview_date: null
-performances: 53
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2004-04-08"
+  closing: "2004-05-23"
+counts:
+  previews: null
+  performances: 53
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "2004-04-08"
+      end: "2004-05-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lisa"
+      performer: "Alexandra Neil"
+      person_id: "2759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tobi"
+      performer: "Frank Langella"
+      person_id: "35664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lisa"
+      performer: "Jane Adams"
+      person_id: "52449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike"
+      performer: "Karl Bury"
+      person_id: "61883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tobi"
+      performer: "Malcolm Ingram"
+      person_id: "71767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike"
+      performer: "Ray Liotta"
+      person_id: "91568"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant director"
+      name: "Jessica Stone"
+      person_id: "55205"
+    - department: "direction"
+      role: "director"
+      name: "Nicholas Martin"
+      person_id: "84592"
+    - department: "direction"
+      role: "fight director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Charles Pennebaker"
+      person_id: "16828"
+    - department: "design"
+      role: "scenic designer"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "sound designer"
+      name: "Jerry M Yager"
+      person_id: "54974"
+    - department: "design"
+      role: "costume designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "assistant to the lighting designer"
+      name: "Rachel Eichorn"
+      person_id: "90838"
+    - department: "design"
+      role: "assistant to the costume designer"
+      name: "Stephen Brackett"
+      person_id: "101209"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Vicki Davis"
+      person_id: "107096"
+  producers:
+    - role: "producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "associate producer"
+      name: "Edward Nelson"
+      person_id: "28171"
+    - role: "producer (in association with)"
+      name: "Kit Sawyer"
+      person_id: "63959"
+  crew:
+    - role: "production stage manager"
+      name: "\"Spook\" Andrea Testani"
+      person_id: "4561"
+    - role: "stage manager"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2004-03-14"
+  last_week: "2004-05-23"
+  weeks: 11
+  total_gross: 2333156
+  total_attendance: 49757
+  total_performances: 53
+  average_ticket: 46.89
+  average_capacity_pct: 57.7
+  best_week: "2004-05-23"
+  best_week_gross: 273304
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2004-03-14"
+      gross: 73635
+      attendance: 1468
+      capacity_pct: 68.03
+      performances: 0
+    - week: "2004-03-21"
+      gross: 187366
+      attendance: 4387
+      capacity_pct: 58.08
+      performances: 0
+    - week: "2004-03-28"
+      gross: 205938
+      attendance: 4982
+      capacity_pct: 57.72
+      performances: 0
+    - week: "2004-04-04"
+      gross: 199161
+      attendance: 4824
+      capacity_pct: 55.89
+      performances: 0
+    - week: "2004-04-11"
+      gross: 175885
+      attendance: 3508
+      capacity_pct: 40.64
+      performances: 5
+    - week: "2004-04-18"
+      gross: 228631
+      attendance: 5150
+      capacity_pct: 59.66
+      performances: 8
+    - week: "2004-04-25"
+      gross: 265729
+      attendance: 5476
+      capacity_pct: 63.44
+      performances: 8
+    - week: "2004-05-02"
+      gross: 251739
+      attendance: 4998
+      capacity_pct: 57.9
+      performances: 8
+    - week: "2004-05-09"
+      gross: 251251
+      attendance: 4860
+      capacity_pct: 56.3
+      performances: 8
+    - week: "2004-05-16"
+      gross: 220517
+      attendance: 4129
+      capacity_pct: 47.83
+      performances: 8
+    - week: "2004-05-23"
+      gross: 273304
+      attendance: 5975
+      capacity_pct: 69.22
+      performances: 8
+wikipedia:
+  title: "Match (play)"
+  url: "https://en.wikipedia.org/wiki/Match_%28play%29"
+  pageid: 27940461
+  match_score: 6
+  summary: "Match is a dramatic comedy by Stephen Belber."
+  plot: "Tobi is an aging dancer, choreographer and teacher who enjoys knitting. His quiet life is interrupted when Mike and Lisa enter his home under the pretense of interviewing him for Lisa's thesis."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Match
 
 *Original play · opened 08 April 2004 at the Plymouth Theatre, New York*
+
+## Summary
+
+Match is a dramatic comedy by Stephen Belber.
 
 ## Run
 
@@ -34,18 +268,35 @@ sources:
 | Previewed from | — |
 | Closed | 2004-05-23 |
 | Performances | 53 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Lisa | Alexandra Neil, Jane Adams |
-| Mike | Karl Bury, Ray Liotta |
-| Tobi | Frank Langella, Malcolm Ingram |
+| Lisa | Alexandra Neil |
+| Lisa | Jane Adams |
+| Mike | Karl Bury |
+| Mike | Ray Liotta |
+| Tobi | Frank Langella |
+| Tobi | Malcolm Ingram |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -88,6 +339,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | "Spook" Andrea Testani |
 | stage manager | Stephen M Kaus |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,17 +356,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal coach | Normi Noel |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 2004-03-14 |
+| Last report | 2004-05-23 |
+| Total gross | $2,333,156 |
+| Paid attendance | 49,757 |
+| Reported performances | 53 |
+| Average ticket | $46.89 |
+| Average capacity | 57.7% |
+| Best week | 2004-05-23 · $273,304 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Tobi is an aging dancer, choreographer and teacher who enjoys knitting. His quiet life is interrupted when Mike and Lisa enter his home under the pretense of interviewing him for Lisa's thesis.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Match (play)](https://en.wikipedia.org/wiki/Match_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,370 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6062"
 title: "Molly"
 slug: "molly-1973"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1973-11-01"
-closing_date: "1973-12-29"
-preview_date: null
-performances: 68
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Alvin Theatre"
-  city: "New York"
-  id: "6905"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1973-11-01"
+  closing: "1973-12-29"
+counts:
+  previews: null
+  performances: 68
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1973-11-01"
+      end: "1973-12-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Reggie"
+      performer: "Bob Heath"
+      person_id: "12023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Frazini"
+      performer: "Camila Ashland"
+      person_id: "14056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stella Hazelcorn"
+      performer: "Connie Day"
+      person_id: "19441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sammy"
+      performer: "Daniel Fortus"
+      person_id: "20919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skeeter"
+      performer: "Don Bonnell"
+      person_id: "23915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harold"
+      performer: "Don Percassi"
+      person_id: "24063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Sullivan"
+      performer: "Eddie Phillips"
+      person_id: "26799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle David"
+      performer: "Eli Mintz"
+      person_id: "29299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Filomena Frazini"
+      performer: "Ellie Smith"
+      person_id: "30041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter"
+      performer: "Gerald Teijelo"
+      person_id: "39949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Bloom"
+      performer: "Hazel Weber Steck"
+      person_id: "44827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Frazini"
+      performer: "Justine Johnston"
+      person_id: "61618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Molly"
+      performer: "Kaye Ballard"
+      person_id: "62903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake"
+      performer: "Lee Wallace"
+      person_id: "65760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "Leland Schwantes"
+      person_id: "65894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosalie"
+      performer: "Lisa Rochelle"
+      person_id: "68050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle David"
+      performer: "Martin Garner"
+      person_id: "75256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swing Dancer"
+      performer: "Mimi Wallace"
+      person_id: "80199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah"
+      performer: "Miriam Welch"
+      person_id: "80452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cousin Simon"
+      performer: "Mitchell Jason"
+      person_id: "81198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Kramer"
+      performer: "Molly Stark"
+      person_id: "81571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph"
+      performer: "Rodney Griffin"
+      person_id: "95310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belle Seidenschneer"
+      performer: "Ruth Manning"
+      person_id: "97292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vinnie"
+      performer: "Sal Pernice"
+      person_id: "97835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellen"
+      performer: "Suzanne Walker"
+      person_id: "102397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael Stone"
+      performer: "Swen Swenson"
+      person_id: "102440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Dutton"
+      performer: "Toni Darnay"
+      person_id: "105791"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "dance music arranger"
+      name: "Arnold Gross"
+      person_id: "6711"
+    - department: "music"
+      role: "orchestrator"
+      name: "Eddie Sauter"
+      person_id: "26814"
+    - department: "music"
+      role: "musical director"
+      name: "Jerry Goldberg"
+      person_id: "54933"
+    - department: "music"
+      role: "composer"
+      name: "Jerry Livingston"
+      person_id: "54968"
+    - department: "music"
+      role: "lyricist"
+      name: "Mack David"
+      person_id: "71183"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Woody Kessler"
+      person_id: "112116"
+    - department: "direction"
+      role: "director"
+      name: "Alan Arkin"
+      person_id: "1751"
+    - department: "direction"
+      role: "choreographer"
+      name: "Grover Dale"
+      person_id: "42124"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Jay Fox"
+      person_id: "53273"
+    - department: "design"
+      role: "costume designer"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "sound designer"
+      name: "Gary Harris"
+      person_id: "37712"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "scenic designer"
+      name: "Marsha L Eck"
+      person_id: "74950"
+    - department: "design"
+      role: "hair designer"
+      name: "Randy Coronato"
+      person_id: "91356"
+  producers:
+    - role: "producer (in association with)"
+      name: "Complex IV"
+      person_id: "19404"
+    - role: "producer"
+      name: "Don Saxon"
+      person_id: "24098"
+    - role: "producer (co-producer)"
+      name: "Larry Spellman"
+      person_id: "64802"
+    - role: "associate producer"
+      name: "Richard Vonella"
+      person_id: "93227"
+  crew:
+    - role: "assistant stage manager"
+      name: "Gerald Teijelo"
+      person_id: "39949"
+    - role: "stage manager"
+      name: "Jean Weigel"
+      person_id: "53804"
+    - role: "production stage manager"
+      name: "Martin Gold"
+      person_id: "75259"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Molly (musical)"
+  url: "https://en.wikipedia.org/wiki/Molly_%28musical%29"
+  pageid: 22229729
+  match_score: 13
+  summary: "Molly is a musical with lyrics by Leonard Adelson and Mack David and music by Jerry Livingston. The musical book by Louis A. Garfinkle and Adelson is based on characters from Gertrude Berg's The Goldbergs. The musical premiered on Broadway on September 27, 1973 at the Alvin Theatre where it ran for a total of 108 performances, closing on December 29, 1973. The cast included Kaye Ballard as Molly, Lee Wallace as Jake, Eli Mintz as Uncle David, and Swen Swenson as Michael Stone."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Molly
 
 *Original musical · opened 01 November 1973 at the Alvin Theatre, New York*
+
+## Summary
+
+Molly is a musical with lyrics by Leonard Adelson and Mack David and music by Jerry Livingston. The musical book by Louis A. Garfinkle and Adelson is based on characters from Gertrude Berg's The Goldbergs. The musical premiered on Broadway on September 27, 1973 at the Alvin Theatre where it ran for a total of 108 performances, closing on December 29, 1973. The cast included Kaye Ballard as Molly, Lee Wallace as Jake, Eli Mintz as Uncle David, and Swen Swenson as Michael Stone.
 
 ## Run
 
@@ -34,8 +374,14 @@ sources:
 | Previewed from | — |
 | Closed | 1973-12-29 |
 | Performances | 68 |
-| Theatre | Alvin Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +399,8 @@ sources:
 | Mr. Sullivan | Eddie Phillips |
 | Mrs. Bloom | Hazel Weber Steck |
 | Mrs. Dutton | Toni Darnay |
-| Mrs. Frazini | Camila Ashland, Justine Johnston |
+| Mrs. Frazini | Camila Ashland |
+| Mrs. Frazini | Justine Johnston |
 | Mrs. Kramer | Molly Stark |
 | Ralph | Rodney Griffin |
 | Reggie | Bob Heath |
@@ -63,11 +410,16 @@ sources:
 | Skeeter | Don Bonnell |
 | Stella Hazelcorn | Connie Day |
 | Swing Dancer | Mimi Wallace |
-| Uncle David | Eli Mintz, Martin Garner |
+| Uncle David | Eli Mintz |
+| Uncle David | Martin Garner |
 | Vinnie | Sal Pernice |
 | Walter | Gerald Teijelo |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -118,6 +470,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Martin Gold |
 | stage manager | Jean Weigel |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -132,17 +488,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | source material (based on characters) | Gertrude Berg |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Molly (musical)](https://en.wikipedia.org/wiki/Molly_%28musical%29) (CC BY-SA).

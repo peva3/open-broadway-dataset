@@ -1,30 +1,336 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321247"
 title: "Red Roses for Me"
 slug: "red-roses-for-me-1955"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1955-12-28"
-closing_date: "1956-01-21"
-preview_date: null
-performances: 29
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1955-12-28"
+  closing: "1956-01-21"
+counts:
+  previews: null
+  performances: 29
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1955-12-28"
+      end: "1956-01-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Eeada"
+      performer: "Ann Dere"
+      person_id: "5245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Foster"
+      performer: "Barry Macollum"
+      person_id: "8564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Woman"
+      performer: "Beatrice Seckler"
+      person_id: "8885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mulcanny"
+      performer: "Casey Walters"
+      person_id: "15247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lonely Man"
+      performer: "David Goldstein"
+      person_id: "21778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sammy"
+      performer: "David McDaniel"
+      person_id: "22050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lamplighter"
+      performer: "David Ryan"
+      person_id: "22230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brennan o' the Moor"
+      performer: "E G Marshall"
+      person_id: "26089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roory O'Balacaun"
+      performer: "Eamon Flynn"
+      person_id: "26336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Breydon"
+      performer: "Eileen Crowe"
+      person_id: "28736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Girl"
+      performer: "Eve Beck"
+      person_id: "32756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Neighbor"
+      performer: "Farrell Pelly"
+      person_id: "33478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drifter"
+      performer: "Jack Moore"
+      person_id: "50513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Railwayman"
+      performer: "James C Kelly"
+      person_id: "51283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Lounger"
+      performer: "Jeff Duncan"
+      person_id: "54166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dowzard"
+      performer: "Jock McGraw"
+      person_id: "56178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shelia Moorneen"
+      performer: "Joyce Sullivan"
+      person_id: "60560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Idle Woman"
+      performer: "Judith Coy"
+      person_id: "60681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dympna"
+      performer: "Katherine Hynes"
+      person_id: "62296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ayamonn Breydon"
+      performer: "Kevin McCarthy"
+      person_id: "63676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Railwayman"
+      performer: "Lou Frizzell"
+      person_id: "68886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. E. Clinton"
+      performer: "Michael Clarke Laurence"
+      person_id: "78540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Neighbor"
+      performer: "Page Johnson"
+      person_id: "86558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lounger"
+      performer: "Paul Sanasardo"
+      person_id: "87967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Sandra Pine"
+      person_id: "98506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inspector Finglas"
+      performer: "Shamus Locke"
+      person_id: "99467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Neighbor"
+      performer: "Vincent Dowling"
+      person_id: "107414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Finoola"
+      performer: "Virginia Bosler"
+      person_id: "107803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samuel"
+      performer: "Whitford Kane"
+      person_id: "109795"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Edwin Finckel"
+      person_id: "28473"
+    - department: "direction"
+      role: "choreographer"
+      name: "Anna Sokolow"
+      person_id: "5696"
+    - department: "direction"
+      role: "director"
+      name: "John O'Shaughnessy"
+      person_id: "58264"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "Howard Bay"
+      person_id: "47356"
+  producers:
+    - role: "producer"
+      name: "Gordon W Pollock"
+      person_id: "41364"
+  crew:
+    - role: "stage manager"
+      name: "Arthur Barkow"
+      person_id: "6840"
+    - role: "general stage manager"
+      name: "William Weaver"
+      person_id: "111687"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Red Roses for Me (play)"
+  url: "https://en.wikipedia.org/wiki/Red_Roses_for_Me_%28play%29"
+  pageid: 12393447
+  match_score: 8
+  summary: "Red Roses for Me is a four-act play written by Irish playwright Seán O'Casey which premiered at the Olympia Theatre in Dublin in 1943. The story is set against the backdrop of the Dublin Lockout of 1913, events in which O'Casey himself had participated."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Red Roses for Me
 
 *Original play · opened 28 December 1955 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+Red Roses for Me is a four-act play written by Irish playwright Seán O'Casey which premiered at the Olympia Theatre in Dublin in 1943. The story is set against the backdrop of the Dublin Lockout of 1913, events in which O'Casey himself had participated.
 
 ## Run
 
@@ -34,8 +340,14 @@ sources:
 | Previewed from | — |
 | Closed | 1956-01-21 |
 | Performances | 29 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -71,7 +383,11 @@ sources:
 | Shelia Moorneen | Joyce Sullivan |
 | Third Neighbor | Vincent Dowling |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -106,23 +422,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general stage manager | William Weaver |
 | stage manager | Arthur Barkow |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Sean O'Casey |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Red Roses for Me (play)](https://en.wikipedia.org/wiki/Red_Roses_for_Me_%28play%29) (CC BY-SA).

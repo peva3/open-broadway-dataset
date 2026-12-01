@@ -1,30 +1,213 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323526"
 title: "The School for Wives"
 slug: "the-school-for-wives-1971"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1971-02-16"
-closing_date: "1971-05-29"
-preview_date: null
-performances: 120
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1971-02-16"
+  closing: "1971-05-29"
+counts:
+  previews: null
+  performances: 120
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1971-02-16"
+      end: "1971-05-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Enrique"
+      performer: "Anthony Manionis"
+      person_id: "6208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arnolphe"
+      performer: "Brian Bedford"
+      person_id: "12802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agnes"
+      performer: "Brooke Harrow"
+      person_id: "13070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horace"
+      performer: "David Dukes"
+      person_id: "21685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Notary"
+      performer: "George Pentecost"
+      person_id: "39236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oronte"
+      performer: "Gordon Gould"
+      person_id: "41282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alain"
+      performer: "James Greene"
+      person_id: "51580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agnes"
+      performer: "Joan van Ark"
+      person_id: "56067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Enrique"
+      performer: "Mario Siletti"
+      person_id: "73939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crysalde"
+      performer: "Paul Ballantyne"
+      person_id: "87442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgette"
+      performer: "Peggy Pope"
+      person_id: "88664"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Conrad Susa"
+      person_id: "19513"
+    - department: "direction"
+      role: "assistant to the managing director"
+      name: "Daniel Freudenberger"
+      person_id: "20925"
+    - department: "direction"
+      role: "publicity director"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - department: "direction"
+      role: "director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "design"
+      role: "scenic designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "costume designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "assistant stage manager"
+      name: "Anthony Manionis"
+      person_id: "6208"
+    - role: "production stage manager"
+      name: "Bob Beard"
+      person_id: "11929"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The School for Wives"
+  url: "https://en.wikipedia.org/wiki/The_School_for_Wives"
+  pageid: 1762085
+  match_score: 4
+  summary: "The School for Wives (French: L'école des femmes; pronounced [lekɔl de fam]) is a theatrical comedy written by the seventeenth-century French playwright Molière and considered by some critics to be one of his finest achievements. It was first staged at the Palais Royal theatre on 26 December 1662 for the brother of the King. The play depicts a character who is so intimidated by femininity that he resolves to marry his young, naïve ward and proceeds to make clumsy advances to this purpose. It raised some outcry from the public and established Molière as a bold playwright who would not be afraid to write about controversial issues. In June 1663, the playwright cunningly responded to the uproar with another piece entitled La Critique de L'École des femmes, which provided some insight into his unique style of comedy."
+  plot: "Arnolphe, the protagonist, is a mature man who has groomed the young Agnès since she was 4 years old. Arnolphe supports Agnès living in a nunnery until the age of 17, when he moves her to one of his abodes, which he keeps under the name of Monsieur de la Souche. Arnolphe's intention is to bring up Agnès in such a manner that she will be too ignorant to be unfaithful to him and he becomes obsessed with avoiding this fate. To this end, he forbids the nuns who are instructing her from teaching her anything that might lead her astray. Right from the very first scene, a friend of his, Chrysalde, warns Arnolphe that such a scheme will likely fail, but Arnolphe takes no heed.\nAfter Agnès moves into Arnolphe's house, Arnolphe meets by chance Horace, the young son of Arnolphe's friend Oronte, whom Arnolphe had not seen in years. Not realizing that Arnolphe and Monsieur de la Souche are the same person, Horace unwittingly confides to Arnolphe he had been visiting Agnès for the past week while the master of the house, one Monsieur de la Souche, was away. Arnolphe then schemes to outmaneuver Horace and to ensure that Agnès will marry him.\nArnolphe becomes more and more frustrated as the play goes on. Agnès continues to meet with Horace despite Arnolphe's displeasure until, finally, a misunderstanding leads Arnolphe to believe that Agnès has agreed to marry him and Agnès to believe that Arnolphe has given her permission to marry Horace. When they realize the actual situation, Arnolphe forbids Agnès from seeing Horace. Horace, in his distress, comes to Arnolphe, asking for his help in rescuing Agnès from \"Monsieur de la Souche\".\nIn the final act Oronte and Enrique arrive and announce that Horace is to marry Enrique's daughter. The daughter turns out to be Agnès, rendering all of Arnolphe's scheming useless."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The School for Wives
 
 *Revival play · opened 16 February 1971 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+The School for Wives (French: L'école des femmes; pronounced [lekɔl de fam]) is a theatrical comedy written by the seventeenth-century French playwright Molière and considered by some critics to be one of his finest achievements. It was first staged at the Palais Royal theatre on 26 December 1662 for the brother of the King. The play depicts a character who is so intimidated by femininity that he resolves to marry his young, naïve ward and proceeds to make clumsy advances to this purpose. It raised some outcry from the public and established Molière as a bold playwright who would not be afraid to write about controversial issues. In June 1663, the playwright cunningly responded to the uproar with another piece entitled La Critique de L'École des femmes, which provided some insight into his unique style of comedy.
 
 ## Run
 
@@ -34,24 +217,36 @@ sources:
 | Previewed from | — |
 | Closed | 1971-05-29 |
 | Performances | 120 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Agnes | Brooke Harrow, Joan van Ark |
+| Agnes | Brooke Harrow |
+| Agnes | Joan van Ark |
 | Alain | James Greene |
 | Arnolphe | Brian Bedford |
 | Crysalde | Paul Ballantyne |
-| Enrique | Anthony Manionis, Mario Siletti |
+| Enrique | Anthony Manionis |
+| Enrique | Mario Siletti |
 | Georgette | Peggy Pope |
 | Horace | David Dukes |
 | Notary | George Pentecost |
 | Oronte | Gordon Gould |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -91,6 +286,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Anthony Manionis |
 | production stage manager | Bob Beard |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,17 +297,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Molière |
 | production photographer | Van Williams |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Arnolphe, the protagonist, is a mature man who has groomed the young Agnès since she was 4 years old. Arnolphe supports Agnès living in a nunnery until the age of 17, when he moves her to one of his abodes, which he keeps under the name of Monsieur de la Souche. Arnolphe's intention is to bring up Agnès in such a manner that she will be too ignorant to be unfaithful to him and he becomes obsessed with avoiding this fate. To this end, he forbids the nuns who are instructing her from teaching her anything that might lead her astray. Right from the very first scene, a friend of his, Chrysalde, warns Arnolphe that such a scheme will likely fail, but Arnolphe takes no heed.
+After Agnès moves into Arnolphe's house, Arnolphe meets by chance Horace, the young son of Arnolphe's friend Oronte, whom Arnolphe had not seen in years. Not realizing that Arnolphe and Monsieur de la Souche are the same person, Horace unwittingly confides to Arnolphe he had been visiting Agnès for the past week while the master of the house, one Monsieur de la Souche, was away. Arnolphe then schemes to outmaneuver Horace and to ensure that Agnès will marry him.
+Arnolphe becomes more and more frustrated as the play goes on. Agnès continues to meet with Horace despite Arnolphe's displeasure until, finally, a misunderstanding leads Arnolphe to believe that Agnès has agreed to marry him and Agnès to believe that Arnolphe has given her permission to marry Horace. When they realize the actual situation, Arnolphe forbids Agnès from seeing Horace. Horace, in his distress, comes to Arnolphe, asking for his help in rescuing Agnès from "Monsieur de la Souche".
+In the final act Oronte and Enrique arrive and announce that Horace is to marry Enrique's daughter. The daughter turns out to be Agnès, rendering all of Arnolphe's scheming useless.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The School for Wives](https://en.wikipedia.org/wiki/The_School_for_Wives) (CC BY-SA).

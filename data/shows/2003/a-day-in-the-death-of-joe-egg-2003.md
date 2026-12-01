@@ -1,30 +1,308 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11506"
 title: "A Day in the Death of Joe Egg"
 slug: "a-day-in-the-death-of-joe-egg-2003"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2003-04-03"
-closing_date: "2003-06-01"
-preview_date: null
-performances: 69
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "American Airlines Theatre"
-  city: "New York"
-  id: "5013"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2003-04-03"
+  closing: "2003-06-01"
+counts:
+  previews: null
+  performances: 69
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "American Airlines Theatre"
+      city: "New York"
+      start: "2003-04-03"
+      end: "2003-06-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Grace"
+      performer: "Dana Ivey"
+      person_id: "20792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bri"
+      performer: "Eddie Izzard"
+      person_id: "26757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Erica Getto"
+      person_id: "31298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace"
+      performer: "Lucy Martin"
+      person_id: "70037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Madeleine Martin"
+      person_id: "71267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pam"
+      performer: "Margaret Colin"
+      person_id: "72346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freddie"
+      performer: "Michael Gaston"
+      person_id: "78689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freddie"
+      performer: "Rufus Collins"
+      person_id: "96842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheila"
+      performer: "Tina Benko"
+      person_id: "105120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bri"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheila"
+      performer: "Victoria Hamilton"
+      person_id: "107286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pam"
+      performer: "Virginia Louise Smith"
+      person_id: "107942"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "assistant director"
+      name: "JV Mercanti"
+      person_id: "50004"
+    - department: "direction"
+      role: "director"
+      name: "Lawrence Boswell"
+      person_id: "65254"
+    - department: "direction"
+      role: "roundabout associate artistic director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "design"
+      role: "lighting designer"
+      name: "Adam Silverman"
+      person_id: "828"
+    - department: "design"
+      role: "make-up designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Brian Haynsworth"
+      person_id: "12868"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Chad W Owens"
+      person_id: "15780"
+    - department: "design"
+      role: "costume designer"
+      name: "Es Devlin"
+      person_id: "31696"
+    - department: "design"
+      role: "sound designer"
+      name: "Fergus O'Hare"
+      person_id: "33675"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+  producers:
+    - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "producer (in association with)"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+  crew:
+    - role: "assistant stage manager"
+      name: "Leslie C Lyter"
+      person_id: "66664"
+    - role: "stage manager"
+      name: "Richard Costabile"
+      person_id: "92620"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2003-03-16"
+  last_week: "2003-06-01"
+  weeks: 12
+  total_gross: 2874477
+  total_attendance: 63350
+  total_performances: 69
+  average_ticket: 45.37
+  average_capacity_pct: 91.8
+  best_week: "2003-05-25"
+  best_week_gross: 294749
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2003-03-16"
+      gross: 130302
+      attendance: 3109
+      capacity_pct: 84.03
+      performances: 0
+    - week: "2003-03-23"
+      gross: 205008
+      attendance: 4957
+      capacity_pct: 83.73
+      performances: 0
+    - week: "2003-03-30"
+      gross: 211403
+      attendance: 5148
+      capacity_pct: 86.96
+      performances: 0
+    - week: "2003-04-06"
+      gross: 201848
+      attendance: 5522
+      capacity_pct: 93.28
+      performances: 5
+    - week: "2003-04-13"
+      gross: 241916
+      attendance: 5454
+      capacity_pct: 92.13
+      performances: 8
+    - week: "2003-04-20"
+      gross: 245815
+      attendance: 5039
+      capacity_pct: 85.12
+      performances: 8
+    - week: "2003-04-27"
+      gross: 263564
+      attendance: 5538
+      capacity_pct: 93.55
+      performances: 8
+    - week: "2003-05-04"
+      gross: 264171
+      attendance: 5484
+      capacity_pct: 92.64
+      performances: 8
+    - week: "2003-05-11"
+      gross: 259924
+      attendance: 5369
+      capacity_pct: 90.69
+      performances: 8
+    - week: "2003-05-18"
+      gross: 276314
+      attendance: 5788
+      capacity_pct: 97.77
+      performances: 8
+    - week: "2003-05-25"
+      gross: 294749
+      attendance: 5991
+      capacity_pct: 101.2
+      performances: 8
+    - week: "2003-06-01"
+      gross: 279463
+      attendance: 5951
+      capacity_pct: 100.52
+      performances: 8
+wikipedia:
+  title: "A Day in the Death of Joe Egg"
+  url: "https://en.wikipedia.org/wiki/A_Day_in_the_Death_of_Joe_Egg"
+  pageid: 1700943
+  match_score: 4
+  summary: "A Day in the Death of Joe Egg is a 1967 play by the English playwright Peter Nichols, first staged at the Citizens Theatre in Glasgow, Scotland, before transferring to the Comedy Theatre in London's West End."
+  plot: "The play centres on a British couple, Bri and Sheila, who are struggling to save their marriage whilst trying to raise their only child, a small girl named Josephine, who has  cerebral palsy. She uses a wheelchair and is nonverbal, which her parents see as unable to communicate. Caring for her has occupied nearly every moment of her parents' lives since her birth, taking a heavy toll on their marriage. Sheila gives Josephine as much of a life as she can, while Bri wants the child institutionalised and has begun to entertain chilling fantasies of killing himself and Josephine."
+  awards_text: "Awards\n1985 Drama Desk Award for Outstanding Revival\n1985 Outer Critics Circle Award for Best Revival\n1985 Tony Award for Best Revival of a Play\nNominations\n1968 Tony Award for Best Play\n2003 Tony Award for Best Revival of a Play\n2003 Drama Desk Award for Outstanding Revival of a Play"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # A Day in the Death of Joe Egg
 
 *Revival play · opened 03 April 2003 at the American Airlines Theatre, New York*
+
+## Summary
+
+A Day in the Death of Joe Egg is a 1967 play by the English playwright Peter Nichols, first staged at the Citizens Theatre in Glasgow, Scotland, before transferring to the Comedy Theatre in London's West End.
 
 ## Run
 
@@ -34,21 +312,41 @@ sources:
 | Previewed from | — |
 | Closed | 2003-06-01 |
 | Performances | 69 |
-| Theatre | American Airlines Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | American Airlines Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Bri | Eddie Izzard, Tony Carlin |
-| Freddie | Michael Gaston, Rufus Collins |
-| Grace | Dana Ivey, Lucy Martin |
-| Joe | Erica Getto, Madeleine Martin |
-| Pam | Margaret Colin, Virginia Louise Smith |
-| Sheila | Tina Benko, Victoria Hamilton |
+| Bri | Tony Carlin |
+| Bri | Eddie Izzard |
+| Freddie | Michael Gaston |
+| Freddie | Rufus Collins |
+| Grace | Dana Ivey |
+| Grace | Lucy Martin |
+| Joe | Erica Getto |
+| Joe | Madeleine Martin |
+| Pam | Virginia Louise Smith |
+| Pam | Margaret Colin |
+| Sheila | Tina Benko |
+| Sheila | Victoria Hamilton |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -90,6 +388,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Leslie C Lyter |
 | stage manager | Richard Costabile |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -100,17 +402,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | roundabout technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 2003-03-16 |
+| Last report | 2003-06-01 |
+| Total gross | $2,874,477 |
+| Paid attendance | 63,350 |
+| Reported performances | 69 |
+| Average ticket | $45.37 |
+| Average capacity | 91.8% |
+| Best week | 2003-05-25 · $294,749 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play centres on a British couple, Bri and Sheila, who are struggling to save their marriage whilst trying to raise their only child, a small girl named Josephine, who has  cerebral palsy. She uses a wheelchair and is nonverbal, which her parents see as unable to communicate. Caring for her has occupied nearly every moment of her parents' lives since her birth, taking a heavy toll on their marriage. Sheila gives Josephine as much of a life as she can, while Bri wants the child institutionalised and has begun to entertain chilling fantasies of killing himself and Josephine.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Day in the Death of Joe Egg](https://en.wikipedia.org/wiki/A_Day_in_the_Death_of_Joe_Egg) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

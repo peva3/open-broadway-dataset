@@ -1,30 +1,263 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318278"
 title: "Swing Your Lady"
 slug: "swing-your-lady-1936"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1936-10-18"
-closing_date: null
-preview_date: null
-performances: 105
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1936-10-18"
+  closing: null
+counts:
+  previews: null
+  performances: 105
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1936-10-18"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "A Young Man"
+      performer: "Al Bartolot"
+      person_id: "1538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noah Wulliver"
+      performer: "Al Ochs"
+      person_id: "1650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roscoe Horn"
+      performer: "Billie Redfield"
+      person_id: "11400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mort Larkin"
+      performer: "Charles Niemeyer"
+      person_id: "16788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie McGinn"
+      performer: "Dennie Moore"
+      person_id: "22993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ollie Giffin"
+      performer: "Eddie Hodge"
+      person_id: "26752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff Tude Scott"
+      performer: "Eugene Keith"
+      person_id: "32371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Legionnaire"
+      performer: "Frank Harvey"
+      person_id: "35545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Girl"
+      performer: "Gloria Doray"
+      person_id: "41051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shiner Ward"
+      performer: "Henry Norell"
+      person_id: "46302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sadie Horn"
+      performer: "Hope Emerson"
+      person_id: "47235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Referee Smith"
+      performer: "Jack Byrne"
+      person_id: "50113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Legionnaire"
+      performer: "Jack Reynolds"
+      person_id: "50598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed Hatch"
+      performer: "Joe Laurie"
+      person_id: "56378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Skopapoulos"
+      performer: "John Alexander"
+      person_id: "56758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rufe Horn"
+      performer: "Eric Burtis"
+      person_id: "61536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Popeye Bronson"
+      performer: "Matt McHugh"
+      person_id: "76608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mabel"
+      performer: "Ruth Chorpenning"
+      person_id: "97099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Viney Horn"
+      performer: "Teresa Keane"
+      person_id: "103445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waldo Davis"
+      performer: "Walter Baldwin"
+      person_id: "108928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peanut Man"
+      performer: "Warren Parker"
+      person_id: "109543"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Bertram Harrison"
+      person_id: "10083"
+    - department: "design"
+      role: "scenic designer"
+      name: "S Syrjala"
+      person_id: "97679"
+  producers:
+    - role: "producer"
+      name: "Milton Shubert"
+      person_id: "80139"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Swing Your Lady"
+  url: "https://en.wikipedia.org/wiki/Swing_Your_Lady"
+  pageid: 29531230
+  match_score: 4
+  summary: "Swing Your Lady is a 1938 American country musical comedy film starring an ensemble cast of Humphrey Bogart, Frank McHugh, Louise Fazenda, Nat Pendleton, Penny Singleton, and Alan Jenkins, with the Weaver Brothers and Elviry in support.  The Warner Bros. production was directed by Ray Enright"
+  plot: "Promoter Ed Hatch arrives in the Ozarks with his slow-witted wrestler Joe Skopapoulos, whom he pits in a highly promoted bout to be held against a hillbilly Amazon blacksmith, Sadie Horn. Joe falls in love with Sadie and won't fight her, or, drunk in romantic rapture, anyone – at least not until Sadie's beau, Noah, shows up. Love triumphs, despite Ed's machinations, and after defeating Noah, Joe passes on a bout at Madison Square Garden to marry Sadie and take over the blacksmith's shop. Noah rides off with Ed and his crew."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Swing Your Lady
 
 *Unknown · opened 18 October 1936 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+Swing Your Lady is a 1938 American country musical comedy film starring an ensemble cast of Humphrey Bogart, Frank McHugh, Louise Fazenda, Nat Pendleton, Penny Singleton, and Alan Jenkins, with the Weaver Brothers and Elviry in support.  The Warner Bros. production was directed by Ray Enright
 
 ## Run
 
@@ -34,8 +267,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 105 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -63,7 +302,15 @@ sources:
 | Viney Horn | Teresa Keane |
 | Waldo Davis | Walter Baldwin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,25 +330,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Milton Shubert |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Charles Robinson |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Promoter Ed Hatch arrives in the Ozarks with his slow-witted wrestler Joe Skopapoulos, whom he pits in a highly promoted bout to be held against a hillbilly Amazon blacksmith, Sadie Horn. Joe falls in love with Sadie and won't fight her, or, drunk in romantic rapture, anyone – at least not until Sadie's beau, Noah, shows up. Love triumphs, despite Ed's machinations, and after defeating Noah, Joe passes on a bout at Madison Square Garden to marry Sadie and take over the blacksmith's shop. Noah rides off with Ed and his crew.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Swing Your Lady](https://en.wikipedia.org/wiki/Swing_Your_Lady) (CC BY-SA).

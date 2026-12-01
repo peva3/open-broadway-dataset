@@ -1,25 +1,361 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2748"
 title: "To Live Another Summer, To Pass Another Winter"
 slug: "to-live-another-summer-to-pass-another-winter-1971"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1971-10-21"
-closing_date: null
-preview_date: null
-performances: 173
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Hayes Theatre"
-  city: "New York"
-  id: "5236"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1971-10-21"
+  closing: null
+counts:
+  previews: null
+  performances: 173
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hayes Theatre"
+      city: "New York"
+      start: "1971-10-21"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Singer"
+      performer: "Abigail Atarri"
+      person_id: "587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Adam Pasternak"
+      person_id: "812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Aric Lavie"
+      person_id: "6528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Constantin Dolgicer"
+      person_id: "19626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "David Devon"
+      person_id: "21670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "David Glazer"
+      person_id: "21773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Efraim Zamir"
+      person_id: "28700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Hadassa Shachar"
+      person_id: "42837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Hana Kiviti"
+      person_id: "43032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Hanan Goldblatt"
+      person_id: "43034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Hillik Zadok"
+      person_id: "47069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ili Gorlizki"
+      person_id: "48137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ita Oren"
+      person_id: "49073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joseph Maimon"
+      person_id: "59809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Judith Rosenberg"
+      person_id: "60730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Katya Dror"
+      person_id: "62799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lenore Grant"
+      person_id: "66008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lisa Butbul"
+      person_id: "67965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Miriam Zamir"
+      person_id: "80454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Mordecai Hamer"
+      person_id: "81778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Moses Goldstein"
+      person_id: "81972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Nava Harari"
+      person_id: "83991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Rafi Ginat"
+      person_id: "90958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rivka Raz"
+      person_id: "93568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ronit Goldblatt"
+      person_id: "95838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ruth Lerman"
+      person_id: "97273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Sarah Golan"
+      person_id: "98726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Tsilila Steren"
+      person_id: "106283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Tuvia Tishler"
+      person_id: "106323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Yochai Hazani"
+      person_id: "112279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Yona Atari"
+      person_id: "112306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Yuval Harat"
+      person_id: "112357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Zvulum Cohen"
+      person_id: "112657"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Dov Seltzer"
+      person_id: "25778"
+    - department: "music"
+      role: "musical supervisor"
+      name: "Gary McFarland"
+      person_id: "37739"
+    - department: "music"
+      role: "lyricist"
+      name: "Naomi Shemer"
+      person_id: "83689"
+    - department: "music"
+      role: "composer (additional music)"
+      name: "Naomi Shemer"
+      person_id: "83689"
+    - department: "direction"
+      role: "choreographer"
+      name: "Jonathan Karmon"
+      person_id: "59153"
+    - department: "design"
+      role: "sound designer"
+      name: "Anthony Alloy"
+      person_id: "6115"
+    - department: "design"
+      role: "costume designer"
+      name: "Lydia Pincus Gany"
+      person_id: "70311"
+    - department: "design"
+      role: "scenic designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+  producers:
+    - role: "producer"
+      name: "Leonard Soloway"
+      person_id: "66452"
+  crew:
+    - role: "production stage manager"
+      name: "Moshe Raz"
+      person_id: "81981"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # To Live Another Summer, To Pass Another Winter
@@ -34,18 +370,58 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 173 |
-| Theatre | Hayes Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Hayes Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Dancer | Adam Pasternak, Constantin Dolgicer, David Glazer, Efraim Zamir, Hadassa Shachar, Hana Kiviti, Ita Oren, Joseph Maimon, Katya Dror, Miriam Zamir, Nava Harari, Ruth Lerman, Tuvia Tishler, Yuval Harat, Zvulum Cohen |
-| Performer | Aric Lavie, Hanan Goldblatt, Ili Gorlizki, Rivka Raz, Yona Atari |
-| Singer | Abigail Atarri, David Devon, Hillik Zadok, Judith Rosenberg, Lenore Grant, Lisa Butbul, Mordecai Hamer, Moses Goldstein, Rafi Ginat, Ronit Goldblatt, Sarah Golan, Tsilila Steren, Yochai Hazani |
+| Dancer | Tuvia Tishler |
+| Dancer | Yuval Harat |
+| Dancer | Zvulum Cohen |
+| Dancer | Constantin Dolgicer |
+| Dancer | David Glazer |
+| Dancer | Efraim Zamir |
+| Dancer | Hadassa Shachar |
+| Dancer | Hana Kiviti |
+| Dancer | Ita Oren |
+| Dancer | Joseph Maimon |
+| Dancer | Katya Dror |
+| Dancer | Miriam Zamir |
+| Dancer | Adam Pasternak |
+| Dancer | Nava Harari |
+| Dancer | Ruth Lerman |
+| Performer | Yona Atari |
+| Performer | Hanan Goldblatt |
+| Performer | Ili Gorlizki |
+| Performer | Aric Lavie |
+| Performer | Rivka Raz |
+| Singer | Tsilila Steren |
+| Singer | Yochai Hazani |
+| Singer | David Devon |
+| Singer | Hillik Zadok |
+| Singer | Abigail Atarri |
+| Singer | Judith Rosenberg |
+| Singer | Lenore Grant |
+| Singer | Lisa Butbul |
+| Singer | Mordecai Hamer |
+| Singer | Moses Goldstein |
+| Singer | Rafi Ginat |
+| Singer | Ronit Goldblatt |
+| Singer | Sarah Golan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -83,24 +459,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Moshe Raz |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Hayim Hefer |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

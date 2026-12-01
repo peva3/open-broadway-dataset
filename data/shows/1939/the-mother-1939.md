@@ -1,30 +1,202 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316898"
 title: "The Mother"
 slug: "the-mother-1939"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1939-04-25"
-closing_date: null
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1939-04-25"
+  closing: null
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1939-04-25"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Woman's Voice on Loudspeaker"
+      performer: "Agnes Young"
+      person_id: "1396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christopher"
+      performer: "Alan Brixey"
+      person_id: "1772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mother"
+      performer: "Alla Nazimova"
+      person_id: "3641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "Carl Norval"
+      person_id: "14350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Old Man"
+      performer: "Edward Broadley"
+      person_id: "27725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man's Voice on Loudspeaker"
+      performer: "Marvin Wells"
+      person_id: "75494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony"
+      performer: "Montgomery Clift"
+      person_id: "81750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Father"
+      performer: "Reginald Bach"
+      person_id: "92018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew"
+      performer: "Stephen Ker Appleby"
+      person_id: "101311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "Tom Palmer"
+      person_id: "105549"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Miles Malleson"
+      person_id: "79938"
+    - department: "design"
+      role: "scenic designer"
+      name: "Lester Polakov"
+      person_id: "66863"
+  producers:
+    - role: "producer (in association with)"
+      name: "Kathleen Robinson"
+      person_id: "62549"
+    - role: "producer"
+      name: "Victor Payne Jennings"
+      person_id: "107218"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Mother"
+  url: "https://en.wikipedia.org/wiki/The_Mother"
+  pageid: 19051557
+  match_score: 4
+  summary: "The Mother may refer to:\n\nMother (Gorky novel), 1906\nThe Mother (Brecht play), 1935, based on Gorky's novel\nThe Mother (Pearl S. Buck novel), 1934\nThe Mother (Čapek play), 1938\nThe Mother (TV play), 1954, by Paddy Chayefsky\nThe Mother (Zeller play), a 2010 play by Florian Zeller\nThe Mother (2003 film), directed by Roger Michell\nThe Mother (2023 film), an American action film\nMirra Alfassa (1878–1973), spiritual guru and collaborator with Sri Aurobindo, commonly referred to as The Mother\nThe Mother (Sri Aurobindo), a book about Alfassa by Aurobindo\nThe Mother (How I Met Your Mother), a fictional television character"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Mother
 
 *Unknown · opened 25 April 1939 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+The Mother may refer to:
+
+Mother (Gorky novel), 1906
+The Mother (Brecht play), 1935, based on Gorky's novel
+The Mother (Pearl S. Buck novel), 1934
+The Mother (Čapek play), 1938
+The Mother (TV play), 1954, by Paddy Chayefsky
+The Mother (Zeller play), a 2010 play by Florian Zeller
+The Mother (2003 film), directed by Roger Michell
+The Mother (2023 film), an American action film
+Mirra Alfassa (1878–1973), spiritual guru and collaborator with Sri Aurobindo, commonly referred to as The Mother
+The Mother (Sri Aurobindo), a book about Alfassa by Aurobindo
+The Mother (How I Met Your Mother), a fictional television character
 
 ## Run
 
@@ -34,8 +206,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 4 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +230,15 @@ sources:
 | Tony | Montgomery Clift |
 | Woman's Voice on Loudspeaker | Agnes Young |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -73,25 +259,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Victor Payne Jennings |
 | producer (in association with) | Kathleen Robinson |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Karel Capek |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Mother](https://en.wikipedia.org/wiki/The_Mother) (CC BY-SA).

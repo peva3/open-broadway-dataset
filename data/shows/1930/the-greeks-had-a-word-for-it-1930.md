@@ -1,30 +1,201 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316455"
 title: "The Greeks Had a Word for It"
 slug: "the-greeks-had-a-word-for-it-1930"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1930-09-25"
-closing_date: null
-preview_date: null
-performances: 253
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Sam H. Harris Theatre"
-  city: "New York"
-  id: "6152"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1930-09-25"
+  closing: null
+counts:
+  previews: null
+  performances: 253
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Sam H. Harris Theatre"
+      city: "New York"
+      start: "1930-09-25"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Louis Small"
+      performer: "Donald Beddoe"
+      person_id: "84"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schatze"
+      performer: "Dorothy Hall"
+      person_id: "25125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boris Feldman"
+      performer: "Ernest Glendinning"
+      person_id: "31496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellows"
+      performer: "Ethel Hamilton"
+      person_id: "32052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Justin Emery"
+      performer: "Frederic Worlock"
+      person_id: "36845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanton"
+      performer: "Gordon Stout"
+      person_id: "41358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dey Emery"
+      performer: "Hardie Albright"
+      person_id: "43163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jones"
+      performer: "Harold Heaton"
+      person_id: "43308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Russian Woman"
+      performer: "Helen Kingstead"
+      person_id: "45332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter in the Night Club"
+      performer: "Jack Bennett"
+      person_id: "50074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "John Walpole"
+      person_id: "58777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polaire"
+      performer: "Muriel Kirkland"
+      person_id: "82951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jean"
+      performer: "Verree Teasdale"
+      person_id: "107050"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "William H. Harris Jr."
+      person_id: "110752"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Greeks Had a Word for It"
+  url: "https://en.wikipedia.org/wiki/The_Greeks_Had_a_Word_for_It"
+  pageid: 74517801
+  match_score: 9
+  summary: "The Greeks Had a Word for It (also known as The Greeks Had a Name for It) is a 1930 play written by Zoe Akins. It is a three-act comedy that becomes farce only at the end. It has a medium-sized cast, multiple settings, and pacing that reviewers said showed \"indecision\" and \"sluggishness\". It is so episodic in nature that one critic called it three one-act plays joined together by leading characters. It depicts the relationships of three ex-chorus girls with one another and with would-be paramours. The author never reveals what word she had in mind.\nProduced and staged by William Harris Jr., with settings by Livingstone Platt, it starred Muriel Kirkland, Verree Teasdale, and Dorothy Hall. It ran on Broadway from September 1930 through May 1931. One reviewer criticized its moral quality even as he praised its writing and performance, while another put it on his end of season \"Best Plays\" list. The play was never published nor revived on Broadway, but was adapted for the film The Greeks Had a Word for Them in 1932. It was presented in the West End from November 1934 to May 1935 at the Duke of York's Theatre and then at the Cambridge Theatre starring Hermione Baddeley, Angela …"
+  plot: "Because the play was never published, this synopsis was compiled from contemporary newspaper reviews and articles.\nAct I (Scene 1: A private backroom in a New York City nightclub) Schatze, Polaire, and Jean meet up after the latter's return from Paris. Polaire suggests Jean take up with Dey Emery, who has been plaguing her with his attentions. Louis Small and Dey Emery join the trio, introducing Boris Feldman who is with them.\n(Scene 2: Boris Feldman's Apartment) Polaire, Jean, and Dey join Boris at his apartment. Boris is interested in Jean, who at first isn't. He bets her $5000 that she will be in love with him by the next morning. Meanwhile, an ignored Polaire has gone over to Boris' piano and begins playing. At once Boris forgets Jean and goes straight to Polaire. He likes her music and brags he can make her a concert sensation, but Polaire demurs. Now Jean wants Boris seeing Polaire's interest. Jean sneaks into Boris' bedroom and removes most of her clothes, letting the others think she had departed. Seeing Boris and Polaire are now clicking, Dey volunteers to leave. However, Polaire decides to leave too. Outside the apartment she stops to think things over, then turns back. But Boris, having decided to go to bed, doesn't answer the door, being now quite busy.\nAct II The storyline here involved a stolen necklace.\nAct III After proposing to Polaire, Dey Emery seeks his father Justin's approval. Justin gives it, but then steals Polaire away with his own proposal. Jean swoops in to capture the banker's attention. Jean and Justin become engaged and are at the Ambassador Hotel for the ceremony, when Polaire and Schatze sweep in to ply Jean with some drinks and their new-found friends, three French aviators. Soon Jean pulls off her wedding dress, throws a coat on, and abandons her groom to go to Paris with Polaire, Schatze and the fly-boys. (Curtain)"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Greeks Had a Word for It
 
 *Original play · opened 25 September 1930 at the Sam H. Harris Theatre, New York*
+
+## Summary
+
+The Greeks Had a Word for It (also known as The Greeks Had a Name for It) is a 1930 play written by Zoe Akins. It is a three-act comedy that becomes farce only at the end. It has a medium-sized cast, multiple settings, and pacing that reviewers said showed "indecision" and "sluggishness". It is so episodic in nature that one critic called it three one-act plays joined together by leading characters. It depicts the relationships of three ex-chorus girls with one another and with would-be paramours. The author never reveals what word she had in mind.
+Produced and staged by William Harris Jr., with settings by Livingstone Platt, it starred Muriel Kirkland, Verree Teasdale, and Dorothy Hall. It ran on Broadway from September 1930 through May 1931. One reviewer criticized its moral quality even as he praised its writing and performance, while another put it on his end of season "Best Plays" list. The play was never published nor revived on Broadway, but was adapted for the film The Greeks Had a Word for Them in 1932. It was presented in the West End from November 1934 to May 1935 at the Duke of York's Theatre and then at the Cambridge Theatre starring Hermione Baddeley, Angela …
 
 ## Run
 
@@ -34,8 +205,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 253 |
-| Theatre | Sam H. Harris Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Sam H. Harris Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -55,7 +232,15 @@ sources:
 | Waiter | John Walpole |
 | Waiter in the Night Club | Jack Bennett |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -63,25 +248,62 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | William H. Harris Jr. |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Zoe Akins |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Because the play was never published, this synopsis was compiled from contemporary newspaper reviews and articles.
+Act I (Scene 1: A private backroom in a New York City nightclub) Schatze, Polaire, and Jean meet up after the latter's return from Paris. Polaire suggests Jean take up with Dey Emery, who has been plaguing her with his attentions. Louis Small and Dey Emery join the trio, introducing Boris Feldman who is with them.
+(Scene 2: Boris Feldman's Apartment) Polaire, Jean, and Dey join Boris at his apartment. Boris is interested in Jean, who at first isn't. He bets her $5000 that she will be in love with him by the next morning. Meanwhile, an ignored Polaire has gone over to Boris' piano and begins playing. At once Boris forgets Jean and goes straight to Polaire. He likes her music and brags he can make her a concert sensation, but Polaire demurs. Now Jean wants Boris seeing Polaire's interest. Jean sneaks into Boris' bedroom and removes most of her clothes, letting the others think she had departed. Seeing Boris and Polaire are now clicking, Dey volunteers to leave. However, Polaire decides to leave too. Outside the apartment she stops to think things over, then turns back. But Boris, having decided to go to bed, doesn't answer the door, being now quite busy.
+Act II The storyline here involved a stolen necklace.
+Act III After proposing to Polaire, Dey Emery seeks his father Justin's approval. Justin gives it, but then steals Polaire away with his own proposal. Jean swoops in to capture the banker's attention. Jean and Justin become engaged and are at the Ambassador Hotel for the ceremony, when Polaire and Schatze sweep in to ply Jean with some drinks and their new-found friends, three French aviators. Soon Jean pulls off her wedding dress, throws a coat on, and abandons her groom to go to Paris with Polaire, Schatze and the fly-boys. (Curtain)
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Greeks Had a Word for It](https://en.wikipedia.org/wiki/The_Greeks_Had_a_Word_for_It) (CC BY-SA).

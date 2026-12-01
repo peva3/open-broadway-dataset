@@ -1,30 +1,525 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-9928"
 title: "On the Twentieth Century"
 slug: "on-the-twentieth-century-2005"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "2005-09-26"
-closing_date: "2005-09-26"
-preview_date: null
-performances: 1
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "New Amsterdam Theatre"
-  city: "New York"
-  id: "5169"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2005-09-26"
+  closing: "2005-09-26"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "New Amsterdam Theatre"
+      city: "New York"
+      start: "2005-09-26"
+      end: "2005-09-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Andy Karl"
+      person_id: "4877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Brad Bradley"
+      person_id: "12560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oliver Webb"
+      performer: "Brad Oscar"
+      person_id: "12580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bret Shuford"
+      person_id: "12772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Owen O'Malley"
+      performer: "Brooks Ashmanskas"
+      person_id: "13086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charlie Schwartz"
+      person_id: "17236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Cheyenne Jackson"
+      person_id: "17582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bruce Granit"
+      performer: "Christopher Sieber"
+      person_id: "18151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Christopher Windam"
+      person_id: "18177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter"
+      performer: "Christopher Windom"
+      person_id: "18178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Craig Ramsay"
+      person_id: "19987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Craig Ramsey"
+      person_id: "19988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conductor Flanagan"
+      performer: "Craig Wells"
+      person_id: "20007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "David Josefsberg"
+      person_id: "21896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar Jaffe"
+      performer: "Douglas Sills"
+      person_id: "25745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Elise Marie"
+      person_id: "29434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anita"
+      performer: "Jenifer Foote"
+      person_id: "54407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jermaine R Rembert"
+      person_id: "54771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jermaine Rembert"
+      person_id: "54772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max Jacobs"
+      performer: "Jesse Tyler Ferguson"
+      person_id: "55132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Letitia Primose"
+      performer: "Jo Anne Worley"
+      person_id: "55751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Letitia Primrose"
+      performer: "Joanne Worley"
+      person_id: "56146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joe Langworth"
+      person_id: "56375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter"
+      performer: "Josh Walden"
+      person_id: "60329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kate Chapman"
+      person_id: "62007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Imelda"
+      performer: "Kathleen Turner"
+      person_id: "62558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kim Alvarez"
+      person_id: "63777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kristoffer Lowe"
+      person_id: "64188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lanene Charters"
+      person_id: "64577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lorin Latarro"
+      person_id: "68668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mildred Plotka"
+      performer: "Marin Mazzie"
+      person_id: "73897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mark Ledbetter"
+      person_id: "74704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mary Ann Hu"
+      person_id: "75538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mary Stout"
+      person_id: "76275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agnes"
+      performer: "MaryAnn Hu"
+      person_id: "76367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mayumi Miguel"
+      person_id: "77873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Megan Sikora"
+      person_id: "77974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Naomi Naughton"
+      person_id: "83678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nell Snaidas"
+      person_id: "84233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter"
+      performer: "Phillip Attmore"
+      person_id: "89895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Johnson"
+      performer: "Robert Cuccioli"
+      person_id: "93937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Robert Fowler"
+      person_id: "94118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Todd Buonopane"
+      person_id: "105217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tyler Maynard"
+      person_id: "106348"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "music"
+      role: "composer"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "orchestrator (additional orchestrations)"
+      name: "Jesse C Vargas"
+      person_id: "55097"
+    - department: "direction"
+      role: "choreographer"
+      name: "Denis Jones"
+      person_id: "22941"
+    - department: "direction"
+      role: "director"
+      name: "Peter Flynn"
+      person_id: "89150"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Rachelle Rak"
+      person_id: "90894"
+    - department: "design"
+      role: "make-up designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Jeff Johnson Doherty"
+      person_id: "54186"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Jon Jordan"
+      person_id: "59035"
+    - department: "design"
+      role: "scenic designer"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "costume designer"
+      name: "Rob Bevenger"
+      person_id: "93587"
+    - department: "design"
+      role: "sound designer"
+      name: "Scott Stauffer"
+      person_id: "99066"
+  producers:
+    - role: "executive producer"
+      name: "Andrew Kato"
+      person_id: "4730"
+    - role: "consulting producer"
+      name: "Catherine Cooke"
+      person_id: "15346"
+    - role: "artistic producer"
+      name: "Seth Rudetsky"
+      person_id: "99346"
+  crew:
+    - role: "stage manager"
+      name: "Alissa Zulvergold"
+      person_id: "3618"
+    - role: "production stage manager"
+      name: "Bernita Robinson"
+      person_id: "9805"
+    - role: "assistant stage manager"
+      name: "Jason Truitt"
+      person_id: "53205"
+  orchestra:
+    - instrument: "cello"
+      performer: "Anik Oulianine"
+      person_id: "5064"
+      chair: null
+    - instrument: "harp"
+      performer: "Barbara Biggers"
+      person_id: "8141"
+      chair: null
+    - instrument: "bass"
+      performer: "Brian Cassier"
+      person_id: "12813"
+      chair: null
+    - instrument: "trombone"
+      performer: "Charles Gordon"
+      person_id: "16364"
+      chair: null
+    - instrument: "viola"
+      performer: "Debra Shufelt Dine"
+      person_id: "22746"
+      chair: null
+    - instrument: "violin"
+      performer: "Ella Rutkovsky"
+      person_id: "29871"
+      chair: null
+    - instrument: "bass trombone"
+      performer: "Jack Schatz"
+      person_id: "50633"
+      chair: null
+    - instrument: "french horn"
+      performer: "Jeffrey Nelson"
+      person_id: "54332"
+      chair: null
+    - instrument: "percussion"
+      performer: "Kerry Meads"
+      person_id: "63564"
+      chair: null
+    - instrument: "keyboard"
+      performer: "Steve Marzullo"
+      person_id: "101550"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Tony Kadleck"
+      person_id: "105910"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "On the Twentieth Century"
+  url: "https://en.wikipedia.org/wiki/On_the_Twentieth_Century"
+  pageid: 1190098
+  match_score: 7
+  summary: "On the Twentieth Century is a musical with book and lyrics by Betty Comden and Adolph Green and music by Cy Coleman. Based partly on the 1932 play Twentieth Century and its 1934 film adaptation, the musical is part operetta, part farce and part screwball comedy. The story involves the behind-the-scenes relationship between Lily, a temperamental actress and Oscar, a bankrupt theatre producer. On a luxury train traveling from Chicago to New York in the early 1930s, Oscar tries to cajole the glamorous Hollywood star into playing the lead in his new, but not-yet-written drama, and perhaps to rekindle their romance.\nThe musical ran on Broadway in 1978–1979, running for 449 performances and winning five Tony Awards. It showcased Madeline Kahn in the role of Lily Garland, and when Kahn left the show, the role launched the career of Judy Kaye. Several revivals followed in London and elsewhere, and a 2015 Broadway revival featured Kristin Chenoweth and Peter Gallagher."
+  plot: "In the early 1930s, egomaniacal impresario Oscar Jaffee is on the skids after four flops in a row. His latest show has abruptly closed in Chicago, leaving his angry cast and crew (to whom he owes back salary) \"Stranded Again\". On the lam, Oscar secretly sends orders to Owen O'Malley and Oliver Webb, his press agent and business manager, to meet him on the Twentieth Century Limited to New York and to get tickets for Drawing Room \"A\".\nOn the La Salle Station platform, the passengers praise the wonders of a journey \"On the Twentieth Century\". Owen and Oliver, bursting into Drawing Room \"A\", discover Congressman Grover Lockwood in a compromising position with his secretary Anita. Oliver easily persuades them to abandon Drawing Room \"A\". After making it on the departing train by climbing through a window, Oscar tells Owen and Oliver that he will soon regain his riches and success (\"I Rise Again\"). He reveals the reason they had to get Drawing Room \"A\": at the next stop, his former lover and protegee, Lily Garland (née Mildred Plotka), now a temperamental film star, will board the train and will be staying next door in Drawing Room 'B'. Oliver and Owen doubt that she will agree to be in Oscar's new play now that she's a movie star; Oscar insists that she will.\nIn a flashback, Oscar remembers the time he auditioned spoiled actress Imelda Thornton for the leading role in a play. Oscar discovered that the gawky young accompanist, Mildred Plotka, could sing \"The Indian Maiden's Lament\" much better than Imelda, even finishing with an operatic cadenza. Oscar immediately decided to cast Mildred in the leading role as \"Veronique\", a French street singer who wouldn't sleep with Otto von Bismarck and thus instigated the Franco-Prussian War. Mildred insisted that she did not want to be an actress, but Oscar convinced her to take the part, renaming her Lily Garland.\nThe conductor warns the passengers in Drawing Room \"A\" that a lunatic is on board the train. He then announces, \"I Have Written a Play\", titled Life on a Train. Oscar sends the conductor away. At Englewood, Illinois, all the passengers, especially Oscar, are thrilled that they and Lily Garland will be on the train \"Together\". Lily's costar and lover, Bruce Granit, fails to get off the train before it departs, and must come along for the ride. Owen and Oliver stop by Drawing Room \"B\" and beg Lily to return, revealing that Oscar is so poor, his theatre will be repossessed the next day. She replies, \"Never\". Bruce, suspicions aroused by Lily's passionate tirade, asks if she ever had a relationship with Oscar. She recites a long list of former lovers and insists that Oscar was never one of them. Still, in their separate drawing rooms, Oscar and Lily recall the relationship they once had (\"Our Private World\").\nIn the observation car, passengers complain that the religious lunatic has stuck \"Repent for the time is at hand\" stickers everywhere. The conductor assures them that they will catch the lunatic soon. This turns out to be Mrs. Letitia Primrose, who says it is her mission to warn sinners to \"Repent\". These stickers inspire Oscar with an idea for his new play: he will direct The Passion of Mary Magdalene, a role so good that Lily could not possibly refuse it. Bruce is equally confident that Lily will continue to act opposite him in Hollywood. In their respective drawing rooms, each prepares to meet with Lily again and vows that she will be his (\"Mine\"). As Oliver and Owen prepare a press release for the new play, Letitia remarks that she sponsors creative endeavors. She declares that she is the founder and president of Primrose Restoria Pills, and she does good works with her extra capital.\nLily enters Drawing Room \"B\" in a sexy negligee, and as Bruce and she begin playing, Oscar walks in. Oscar reveals his former relationship with Lily, and Bruce, outraged, walks out. Lily angrily recalls Oscar's jealousy and possessiveness in their former Svengali-like relationship. She is rich …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # On the Twentieth Century
 
 *Revival musical · opened 26 September 2005 at the New Amsterdam Theatre, New York*
+
+## Summary
+
+On the Twentieth Century is a musical with book and lyrics by Betty Comden and Adolph Green and music by Cy Coleman. Based partly on the 1932 play Twentieth Century and its 1934 film adaptation, the musical is part operetta, part farce and part screwball comedy. The story involves the behind-the-scenes relationship between Lily, a temperamental actress and Oscar, a bankrupt theatre producer. On a luxury train traveling from Chicago to New York in the early 1930s, Oscar tries to cajole the glamorous Hollywood star into playing the lead in his new, but not-yet-written drama, and perhaps to rekindle their romance.
+The musical ran on Broadway in 1978–1979, running for 449 performances and winning five Tony Awards. It showcased Madeline Kahn in the role of Lily Garland, and when Kahn left the show, the role launched the career of Judy Kaye. Several revivals followed in London and elsewhere, and a 2015 Broadway revival featured Kristin Chenoweth and Peter Gallagher.
 
 ## Run
 
@@ -34,8 +529,14 @@ sources:
 | Previewed from | — |
 | Closed | 2005-09-26 |
 | Performances | 1 |
-| Theatre | New Amsterdam Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | New Amsterdam Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +547,15 @@ sources:
 | Bruce Granit | Christopher Sieber |
 | Conductor Flanagan | Craig Wells |
 | Dr. Johnson | Robert Cuccioli |
-| Ensemble | Charlie Schwartz, Craig Ramsay, Jermaine R Rembert, Joe Langworth, Lanene Charters, Mark Ledbetter, Naomi Naughton, Nell Snaidas, Todd Buonopane |
+| Ensemble | Todd Buonopane |
+| Ensemble | Charlie Schwartz |
+| Ensemble | Craig Ramsay |
+| Ensemble | Jermaine R Rembert |
+| Ensemble | Joe Langworth |
+| Ensemble | Lanene Charters |
+| Ensemble | Mark Ledbetter |
+| Ensemble | Naomi Naughton |
+| Ensemble | Nell Snaidas |
 | Imelda | Kathleen Turner |
 | Letitia Primose | Jo Anne Worley |
 | Letitia Primrose | Joanne Worley |
@@ -55,11 +564,34 @@ sources:
 | Oliver Webb | Brad Oscar |
 | Oscar Jaffe | Douglas Sills |
 | Owen O'Malley | Brooks Ashmanskas |
-| Performer | Andy Karl, Brad Bradley, Bret Shuford, Cheyenne Jackson, Christopher Windam, Craig Ramsey, David Josefsberg, Elise Marie, Jermaine Rembert, Kate Chapman, Kim Alvarez, Kristoffer Lowe, Lorin Latarro, Mary Ann Hu, Mary Stout, Mayumi Miguel, Megan Sikora, Tyler Maynard |
+| Performer | Tyler Maynard |
+| Performer | Brad Bradley |
+| Performer | Bret Shuford |
+| Performer | Cheyenne Jackson |
+| Performer | Christopher Windam |
+| Performer | Craig Ramsey |
+| Performer | David Josefsberg |
+| Performer | Elise Marie |
+| Performer | Andy Karl |
+| Performer | Jermaine Rembert |
+| Performer | Kate Chapman |
+| Performer | Kim Alvarez |
+| Performer | Kristoffer Lowe |
+| Performer | Lorin Latarro |
+| Performer | Mary Ann Hu |
+| Performer | Mary Stout |
+| Performer | Mayumi Miguel |
+| Performer | Megan Sikora |
 | Photographer | Robert Fowler |
-| Porter | Christopher Windom, Josh Walden, Phillip Attmore |
+| Porter | Christopher Windom |
+| Porter | Josh Walden |
+| Porter | Phillip Attmore |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -137,16 +669,38 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | reed v | Frank Santagata |
 | source material (based on play) | Bruce Milholland |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In the early 1930s, egomaniacal impresario Oscar Jaffee is on the skids after four flops in a row. His latest show has abruptly closed in Chicago, leaving his angry cast and crew (to whom he owes back salary) "Stranded Again". On the lam, Oscar secretly sends orders to Owen O'Malley and Oliver Webb, his press agent and business manager, to meet him on the Twentieth Century Limited to New York and to get tickets for Drawing Room "A".
+On the La Salle Station platform, the passengers praise the wonders of a journey "On the Twentieth Century". Owen and Oliver, bursting into Drawing Room "A", discover Congressman Grover Lockwood in a compromising position with his secretary Anita. Oliver easily persuades them to abandon Drawing Room "A". After making it on the departing train by climbing through a window, Oscar tells Owen and Oliver that he will soon regain his riches and success ("I Rise Again"). He reveals the reason they had to get Drawing Room "A": at the next stop, his former lover and protegee, Lily Garland (née Mildred Plotka), now a temperamental film star, will board the train and will be staying next door in Drawing Room 'B'. Oliver and Owen doubt that she will agree to be in Oscar's new play now that she's a movie star; Oscar insists that she will.
+In a flashback, Oscar remembers the time he auditioned spoiled actress Imelda Thornton for the leading role in a play. Oscar discovered that the gawky young accompanist, Mildred Plotka, could sing "The Indian Maiden's Lament" much better than Imelda, even finishing with an operatic cadenza. Oscar immediately decided to cast Mildred in the leading role as "Veronique", a French street singer who wouldn't sleep with Otto von Bismarck and thus instigated the Franco-Prussian War. Mildred insisted that she did not want to be an actress, but Oscar convinced her to take the part, renaming her Lily Garland.
+The conductor warns the passengers in Drawing Room "A" that a lunatic is on board the train. He then announces, "I Have Written a Play", titled Life on a Train. Oscar sends the conductor away. At Englewood, Illinois, all the passengers, especially Oscar, are thrilled that they and Lily Garland will be on the train "Together". Lily's costar and lover, Bruce Granit, fails to get off the train before it departs, and must come along for the ride. Owen and Oliver stop by Drawing Room "B" and beg Lily to return, revealing that Oscar is so poor, his theatre will be repossessed the next day. She replies, "Never". Bruce, suspicions aroused by Lily's passionate tirade, asks if she ever had a relationship with Oscar. She recites a long list of former lovers and insists that Oscar was never one of them. Still, in their separate drawing rooms, Oscar and Lily recall the relationship they once had ("Our Private World").
+In the observation car, passengers complain that the religious lunatic has stuck "Repent for the time is at hand" stickers everywhere. The conductor assures them that they will catch the lunatic soon. This turns out to be Mrs. Letitia Primrose, who says it is her mission to warn sinners to "Repent". These stickers inspire Oscar with an idea for his new play: he will direct The Passion of Mary Magdalene, a role so good that Lily could not possibly refuse it. Bruce is equally confident that Lily will continue to act opposite him in Hollywood. In their respective drawing rooms, each prepares to meet with Lily again and vows that she will be his ("Mine"). As Oliver and Owen prepare a press release for the new play, Letitia remarks that she sponsors creative endeavors. She declares that she is the founder and president of Primrose Restoria Pills, and she does good works with her extra capital.
+Lily enters Drawing Room "B" in a sexy negligee, and as Bruce and she begin playing, Oscar walks in. Oscar reveals his former relationship with Lily, and Bruce, outraged, walks out. Lily angrily recalls Oscar's jealousy and possessiveness in their former Svengali-like relationship. She is rich …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [On the Twentieth Century](https://en.wikipedia.org/wiki/On_the_Twentieth_Century) (CC BY-SA).

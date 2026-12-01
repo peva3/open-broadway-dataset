@@ -1,30 +1,164 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321020"
 title: "Power Without Glory"
 slug: "power-without-glory-1948"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1948-01-13"
-closing_date: "1948-02-07"
-preview_date: null
-performances: 31
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1948-01-13"
+  closing: "1948-02-07"
+counts:
+  previews: null
+  performances: 31
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1948-01-13"
+      end: "1948-02-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Edith"
+      performer: "Helen Misener"
+      person_id: "45463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna"
+      performer: "Hilary Liddell"
+      person_id: "46960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flo"
+      performer: "Joan Newell"
+      person_id: "55993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "Lewis Stringer"
+      person_id: "67065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie"
+      performer: "Marjorie Rhodes"
+      person_id: "74482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cliff"
+      performer: "Peter Murray"
+      person_id: "89349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John"
+      performer: "Trevor Ward"
+      person_id: "106149"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Chloe Gibson"
+      person_id: "17647"
+    - department: "design"
+      role: "scenic designer"
+      name: "Charles Elson"
+      person_id: "16252"
+  producers:
+    - role: "producer"
+      name: "John C Wilson"
+      person_id: "57054"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Power Without Glory (play)"
+  url: "https://en.wikipedia.org/wiki/Power_Without_Glory_%28play%29"
+  pageid: 77963886
+  match_score: 13
+  summary: "Power Without Glory is a 1947 crime play by the British writer Michael Clayton Hutton. It first appeared at the New Lindsey Theatre in Notting Hill before transferring to the Fortune Theatre in London's West End where it ran for 73 performances between 5 April and 7 June 1947. The West End cast included Dirk Bogarde, Kenneth More, Maureen Pryor, Beatrice Varley and Dandy Nichols. It was filmed by the BBC the same year with the original cast. His appearance in the play brought Bogarde to the attention of filmmakers. Both he and More would go on to become stars of the Rank Organisation. It was staged at the Booth Theatre on Broadway in early 1948 with a different cast, lasting for 31 performances."
+  plot: "In the East End Cliff, the younger son of a shopkeeper, murders his pregnant girlfriend. His family members attempt to shield him from the law for varying reasons."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Power Without Glory
 
 *Original play · opened 13 January 1948 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+Power Without Glory is a 1947 crime play by the British writer Michael Clayton Hutton. It first appeared at the New Lindsey Theatre in Notting Hill before transferring to the Fortune Theatre in London's West End where it ran for 73 performances between 5 April and 7 June 1947. The West End cast included Dirk Bogarde, Kenneth More, Maureen Pryor, Beatrice Varley and Dandy Nichols. It was filmed by the BBC the same year with the original cast. His appearance in the play brought Bogarde to the attention of filmmakers. Both he and More would go on to become stars of the Rank Organisation. It was staged at the Booth Theatre on Broadway in early 1948 with a different cast, lasting for 31 performances.
 
 ## Run
 
@@ -34,8 +168,14 @@ sources:
 | Previewed from | — |
 | Closed | 1948-02-07 |
 | Performances | 31 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,7 +189,15 @@ sources:
 | John | Trevor Ward |
 | Maggie | Marjorie Rhodes |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -69,24 +217,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | John C Wilson |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Michael Clayton Hutton |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In the East End Cliff, the younger son of a shopkeeper, murders his pregnant girlfriend. His family members attempt to shield him from the law for varying reasons.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Power Without Glory (play)](https://en.wikipedia.org/wiki/Power_Without_Glory_%28play%29) (CC BY-SA).

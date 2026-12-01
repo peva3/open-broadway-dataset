@@ -1,30 +1,451 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2649"
 title: "Tovarich"
 slug: "tovarich-1963"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1963-03-18"
-closing_date: "1963-11-09"
-preview_date: null
-performances: 264
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1963-03-18"
+  closing: "1963-11-09"
+counts:
+  previews: null
+  performances: 264
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "1963-03-18"
+      end: "1963-11-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Alexander Scourby"
+      person_id: "2696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Alice Evans"
+      person_id: "3250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Dobrynin"
+      performer: "Antony De Vecci"
+      person_id: "6387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katrina Volinin"
+      performer: "Barbara Monte"
+      person_id: "8329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Barbara Richman"
+      person_id: "8364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Barney Johnston"
+      person_id: "8466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Bettye Jenkins"
+      person_id: "10880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Davis"
+      performer: "Byron Mitchell"
+      person_id: "13647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Muratova"
+      performer: "Carol Flemming"
+      person_id: "14717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Charlene Mehl"
+      person_id: "15842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Boruvsky"
+      performer: "Dale Malone"
+      person_id: "20532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Del Horstmann"
+      person_id: "22820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "M. Chauffourier-Dubieff"
+      performer: "Don McHenry"
+      person_id: "24041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Earl Montgomery"
+      person_id: "26418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Boruvsky"
+      performer: "Eleonore Treiber"
+      person_id: "29276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Elliott Savage"
+      person_id: "30086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gene Varrone"
+      person_id: "38047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Davis"
+      performer: "George S Irving"
+      person_id: "39347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Footman at The Davis Home"
+      performer: "Harald Horn"
+      person_id: "43153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mikail"
+      performer: "Jean Pierre Aumont"
+      person_id: "53842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jeff Killion"
+      person_id: "54189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tatiana"
+      performer: "Joan Copeland"
+      person_id: "55873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Soukhomine"
+      performer: "Joan Trona"
+      person_id: "56044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baroness Roumel"
+      performer: "Katia Geleznova"
+      person_id: "62743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Ossipovsky"
+      performer: "Larry Roquemore"
+      person_id: "64787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Lorenzo Bianco"
+      person_id: "68560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Louise Kirtland"
+      person_id: "69509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Natalia Mayovskaya"
+      performer: "Louise Troy"
+      person_id: "69644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise"
+      performer: "Maggie Task"
+      person_id: "71653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Margery Gray"
+      person_id: "72777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marion Fels"
+      person_id: "74046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Admiral Boris Soukhomine"
+      performer: "Michael Kermoyan"
+      person_id: "78847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baroness Rasumov"
+      performer: "Michele Franchi"
+      person_id: "79379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Mondovska"
+      performer: "Pat Kelly"
+      person_id: "86815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vassily"
+      performer: "Paul Michael"
+      person_id: "87844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rita Metzger"
+      person_id: "93509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Tom Abbott"
+      person_id: "105270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tatiana"
+      performer: "Vivien Leigh"
+      person_id: "108227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Rostoff"
+      performer: "Will Parkins"
+      person_id: "110026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "William Glassman"
+      person_id: "110685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivan"
+      performer: "William Reilly"
+      person_id: "111376"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Anne Croswell"
+      person_id: "5796"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Ed Simon"
+      person_id: "26632"
+    - department: "music"
+      role: "composer"
+      name: "Lee Pockriss"
+      person_id: "65705"
+    - department: "music"
+      role: "assistant musical director"
+      name: "Milton Setzer"
+      person_id: "80137"
+    - department: "music"
+      role: "orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
+    - department: "direction"
+      role: "choreographer"
+      name: "Herbert Ross"
+      person_id: "46704"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Joy Small"
+      person_id: "60469"
+    - department: "direction"
+      role: "director"
+      name: "Peter Glenville"
+      person_id: "89174"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "lighting designer"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "production designer"
+      name: "Rolf Gerard"
+      person_id: "95537"
+  producers:
+    - role: "producer (in association with)"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "producer"
+      name: "Sylvia Harris"
+      person_id: "102658"
+  crew:
+    - role: "stage manager"
+      name: "Harry Young"
+      person_id: "44530"
+    - role: "production manager"
+      name: "Jean Barrere"
+      person_id: "53430"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Tovarich (musical)"
+  url: "https://en.wikipedia.org/wiki/Tovarich_%28musical%29"
+  pageid: 7633117
+  match_score: 10
+  summary: "Tovarich is a 1963 stage musical in two acts with book by David Shaw; music by Lee Pockriss and lyrics by Anne Croswell; based on the comedy by Jacques Deval and Robert E. Sherwood."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Tovarich
 
 *Original musical · opened 18 March 1963 at the Broadway Theatre (Broadway), New York*
+
+## Summary
+
+Tovarich is a 1963 stage musical in two acts with book by David Shaw; music by Lee Pockriss and lyrics by Anne Croswell; based on the comedy by Jacques Deval and Robert E. Sherwood.
 
 ## Run
 
@@ -34,8 +455,14 @@ sources:
 | Previewed from | — |
 | Closed | 1963-11-09 |
 | Performances | 264 |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +473,13 @@ sources:
 | Baroness Roumel | Katia Geleznova |
 | Charles Davis | George S Irving |
 | Count Rostoff | Will Parkins |
-| Dancer | Barbara Richman, Bettye Jenkins, Charlene Mehl, Lorenzo Bianco, Marion Fels, Tom Abbott, William Glassman |
+| Dancer | Tom Abbott |
+| Dancer | Bettye Jenkins |
+| Dancer | William Glassman |
+| Dancer | Charlene Mehl |
+| Dancer | Lorenzo Bianco |
+| Dancer | Marion Fels |
+| Dancer | Barbara Richman |
 | General Boruvsky | Dale Malone |
 | George Davis | Byron Mitchell |
 | Ivan | William Reilly |
@@ -58,16 +491,30 @@ sources:
 | Mme. Boruvsky | Eleonore Treiber |
 | Mme. Muratova | Carol Flemming |
 | Natalia Mayovskaya | Louise Troy |
-| Performer | Alexander Scourby, Earl Montgomery, Gene Varrone, Louise Kirtland, Margery Gray, Rita Metzger |
+| Performer | Earl Montgomery |
+| Performer | Alexander Scourby |
+| Performer | Gene Varrone |
+| Performer | Louise Kirtland |
+| Performer | Margery Gray |
+| Performer | Rita Metzger |
 | Prince Dobrynin | Antony De Vecci |
 | Prince Ossipovsky | Larry Roquemore |
 | Princess Mondovska | Pat Kelly |
-| Singer | Alice Evans, Barney Johnston, Del Horstmann, Elliott Savage, Jeff Killion |
-| Tatiana | Joan Copeland, Vivien Leigh |
+| Singer | Del Horstmann |
+| Singer | Elliott Savage |
+| Singer | Alice Evans |
+| Singer | Jeff Killion |
+| Singer | Barney Johnston |
+| Tatiana | Vivien Leigh |
+| Tatiana | Joan Copeland |
 | The Footman at The Davis Home | Harald Horn |
 | Vassily | Paul Michael |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -114,6 +561,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production manager | Jean Barrere |
 | stage manager | Harry Young |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -124,17 +575,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | music preparation | Thomas P Brown |
 | production assistant | Delman Hendricks |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Tovarich (musical)](https://en.wikipedia.org/wiki/Tovarich_%28musical%29) (CC BY-SA).

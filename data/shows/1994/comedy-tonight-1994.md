@@ -1,25 +1,174 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2984"
 title: "Comedy Tonight"
 slug: "comedy-tonight-1994"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1994-12-18"
-closing_date: "1994-12-25"
-preview_date: null
-performances: 9
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Lunt-Fontanne Theatre"
-  city: "New York"
-  id: "5047"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1994-12-18"
+  closing: "1994-12-25"
+counts:
+  previews: null
+  performances: 9
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lunt-Fontanne Theatre"
+      city: "New York"
+      start: "1994-12-18"
+      end: "1994-12-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Dorothy Loudon"
+      person_id: "25242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joy Behar"
+      person_id: "60435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael Davis"
+      person_id: "78590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mort Sahl"
+      person_id: "81905"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Albert Stephenson"
+      person_id: "2251"
+    - department: "design"
+      role: "costume designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "sound designer"
+      name: "Bruce D Cameron"
+      person_id: "13148"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ray Klausen"
+      person_id: "91556"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+  producers:
+    - role: "associate producer"
+      name: "Hildy Parks"
+      person_id: "47057"
+    - role: "producer"
+      name: "Max Cooper"
+      person_id: "77312"
+  crew:
+    - role: "production stage manager"
+      name: "Bob Borod"
+      person_id: "11940"
+  orchestra:
+    - instrument: "bass"
+      performer: "Bruce Samuels"
+      person_id: "13243"
+      chair: null
+    - instrument: "drums"
+      performer: "Michael Keller"
+      person_id: "78841"
+      chair: null
+    - instrument: "guitar, banjo"
+      performer: "Vincent Bell"
+      person_id: "107393"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1994-12-18"
+  last_week: "1994-12-25"
+  weeks: 2
+  total_gross: 134514
+  total_attendance: 11981
+  total_performances: 9
+  average_ticket: 11.23
+  average_capacity_pct: 121.0
+  best_week: "1994-12-18"
+  best_week_gross: 69008
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1994-12-18"
+      gross: 69008
+      attendance: 6870
+      capacity_pct: 155.36
+      performances: 1
+    - week: "1994-12-25"
+      gross: 65506
+      attendance: 5111
+      capacity_pct: 86.69
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Comedy Tonight
@@ -34,16 +183,29 @@ sources:
 | Previewed from | — |
 | Closed | 1994-12-25 |
 | Performances | 9 |
-| Theatre | Lunt-Fontanne Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Lunt-Fontanne Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Dorothy Loudon, Joy Behar, Michael Davis, Mort Sahl |
+| Performer | Dorothy Loudon |
+| Performer | Joy Behar |
+| Performer | Michael Davis |
+| Performer | Mort Sahl |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -98,16 +260,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | musical coordinator | John Monaco |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 2 |
+| First report | 1994-12-18 |
+| Last report | 1994-12-25 |
+| Total gross | $134,514 |
+| Paid attendance | 11,981 |
+| Reported performances | 9 |
+| Average ticket | $11.23 |
+| Average capacity | 121.0% |
+| Best week | 1994-12-18 · $69,008 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

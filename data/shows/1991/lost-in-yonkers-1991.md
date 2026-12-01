@@ -1,30 +1,737 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323999"
 title: "Lost in Yonkers"
 slug: "lost-in-yonkers-1991"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1991-02-21"
-closing_date: "1993-01-03"
-preview_date: null
-performances: 780
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Richard Rodgers Theatre"
-  city: "New York"
-  id: "6994"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1991-02-21"
+  closing: "1993-01-03"
+counts:
+  previews: null
+  performances: 780
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Richard Rodgers Theatre"
+      city: "New York"
+      start: "1991-02-21"
+      end: "1993-01-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Arty"
+      performer: "Danny Gerard"
+      person_id: "21170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louie"
+      performer: "David Chandler"
+      person_id: "21611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jay"
+      performer: "David Neipris"
+      person_id: "22096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gert"
+      performer: "Didi Conn"
+      person_id: "23560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandma Kurnitz"
+      performer: "Irene Dailey"
+      person_id: "48422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandma Kurnitz"
+      performer: "Irene Worth"
+      person_id: "48591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jay"
+      performer: "Jamie Marsh"
+      person_id: "52356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arty"
+      performer: "Justin Strock"
+      person_id: "61601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louie"
+      performer: "Kevin Spacey"
+      person_id: "63721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gert"
+      performer: "Lauren Klein"
+      person_id: "65077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gert"
+      performer: "Leslie Ayvazian"
+      person_id: "66646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "Mark Blum"
+      person_id: "74587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bella"
+      performer: "Mercedes Ruehl"
+      person_id: "78215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arty"
+      performer: "Mike Damus"
+      person_id: "79581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandma Kurnitz"
+      performer: "Pauline Flanagan"
+      person_id: "88248"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Claudia Stephens"
+      person_id: "18863"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Douglas Cox"
+      person_id: "25653"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Peter Eastman"
+      person_id: "89124"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Robert J Rick"
+      person_id: "94293"
+    - department: "design"
+      role: "costume designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "sound designer"
+      name: "Tom Morse"
+      person_id: "105525"
+  producers:
+    - role: "producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+  crew:
+    - role: "stage manager"
+      name: "Jim Woolley"
+      person_id: "55595"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1991-02-17"
+  last_week: "1993-01-03"
+  weeks: 98
+  total_gross: 23125680
+  total_attendance: 765601
+  total_performances: 772
+  average_ticket: 30.21
+  average_capacity_pct: 71.5
+  best_week: "1991-06-30"
+  best_week_gross: 388720
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1991-02-17"
+      gross: 171600
+      attendance: 5739
+      capacity_pct: 59.93
+      performances: 0
+    - week: "1991-02-24"
+      gross: 173675
+      attendance: 5842
+      capacity_pct: 53.38
+      performances: 4
+    - week: "1991-03-03"
+      gross: 231835
+      attendance: 7190
+      capacity_pct: 65.7
+      performances: 8
+    - week: "1991-03-10"
+      gross: 269991
+      attendance: 8270
+      capacity_pct: 75.57
+      performances: 8
+    - week: "1991-03-17"
+      gross: 320273
+      attendance: 9637
+      capacity_pct: 88.06
+      performances: 8
+    - week: "1991-03-24"
+      gross: 331375
+      attendance: 9719
+      capacity_pct: 88.81
+      performances: 8
+    - week: "1991-03-31"
+      gross: 298820
+      attendance: 9242
+      capacity_pct: 84.45
+      performances: 8
+    - week: "1991-04-07"
+      gross: 322634
+      attendance: 9557
+      capacity_pct: 87.33
+      performances: 8
+    - week: "1991-04-14"
+      gross: 317745
+      attendance: 8954
+      capacity_pct: 81.82
+      performances: 8
+    - week: "1991-04-21"
+      gross: 348965
+      attendance: 10064
+      capacity_pct: 91.96
+      performances: 8
+    - week: "1991-04-28"
+      gross: 339092
+      attendance: 10016
+      capacity_pct: 91.52
+      performances: 8
+    - week: "1991-05-05"
+      gross: 344120
+      attendance: 5028
+      capacity_pct: 45.94
+      performances: 8
+    - week: "1991-05-12"
+      gross: 340135
+      attendance: 9668
+      capacity_pct: 88.34
+      performances: 8
+    - week: "1991-05-19"
+      gross: 348276
+      attendance: 9785
+      capacity_pct: 89.41
+      performances: 8
+    - week: "1991-05-26"
+      gross: 361774
+      attendance: 10042
+      capacity_pct: 91.76
+      performances: 8
+    - week: "1991-06-02"
+      gross: 323858
+      attendance: 9331
+      capacity_pct: 85.26
+      performances: 8
+    - week: "1991-06-09"
+      gross: 366473
+      attendance: 10419
+      capacity_pct: 95.2
+      performances: 8
+    - week: "1991-06-16"
+      gross: 377705
+      attendance: 10397
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1991-06-23"
+      gross: 374413
+      attendance: 10490
+      capacity_pct: 95.85
+      performances: 8
+    - week: "1991-06-30"
+      gross: 388720
+      attendance: 10703
+      capacity_pct: 97.8
+      performances: 8
+    - week: "1991-07-07"
+      gross: 344747
+      attendance: 10311
+      capacity_pct: 94.22
+      performances: 8
+    - week: "1991-07-14"
+      gross: 349881
+      attendance: 10333
+      capacity_pct: 94.42
+      performances: 8
+    - week: "1991-07-21"
+      gross: 335526
+      attendance: 9498
+      capacity_pct: 86.79
+      performances: 8
+    - week: "1991-07-28"
+      gross: 349866
+      attendance: 10282
+      capacity_pct: 93.95
+      performances: 8
+    - week: "1991-08-04"
+      gross: 335255
+      attendance: 10479
+      capacity_pct: 95.75
+      performances: 8
+    - week: "1991-08-11"
+      gross: 360800
+      attendance: 10896
+      capacity_pct: 99.56
+      performances: 8
+    - week: "1991-08-18"
+      gross: 355105
+      attendance: 10656
+      capacity_pct: 97.37
+      performances: 8
+    - week: "1991-08-25"
+      gross: 349272
+      attendance: 10548
+      capacity_pct: 96.38
+      performances: 8
+    - week: "1991-09-01"
+      gross: 323833
+      attendance: 10072
+      capacity_pct: 92.03
+      performances: 8
+    - week: "1991-09-08"
+      gross: 224419
+      attendance: 7070
+      capacity_pct: 64.6
+      performances: 8
+    - week: "1991-09-15"
+      gross: 253659
+      attendance: 7827
+      capacity_pct: 71.52
+      performances: 8
+    - week: "1991-09-22"
+      gross: 257115
+      attendance: 7960
+      capacity_pct: 72.73
+      performances: 8
+    - week: "1991-09-29"
+      gross: 306011
+      attendance: 8891
+      capacity_pct: 81.24
+      performances: 8
+    - week: "1991-10-06"
+      gross: 275281
+      attendance: 8297
+      capacity_pct: 75.81
+      performances: 8
+    - week: "1991-10-13"
+      gross: 301129
+      attendance: 9096
+      capacity_pct: 83.11
+      performances: 8
+    - week: "1991-10-20"
+      gross: 296657
+      attendance: 8738
+      capacity_pct: 79.84
+      performances: 8
+    - week: "1991-10-27"
+      gross: 301908
+      attendance: 8866
+      capacity_pct: 81.01
+      performances: 8
+    - week: "1991-11-03"
+      gross: 245369
+      attendance: 7500
+      capacity_pct: 68.53
+      performances: 8
+    - week: "1991-11-10"
+      gross: 257714
+      attendance: 7864
+      capacity_pct: 71.86
+      performances: 8
+    - week: "1991-11-17"
+      gross: 261104
+      attendance: 7941
+      capacity_pct: 72.56
+      performances: 8
+    - week: "1991-11-24"
+      gross: 246277
+      attendance: 7603
+      capacity_pct: 69.47
+      performances: 8
+    - week: "1991-12-01"
+      gross: 293603
+      attendance: 8411
+      capacity_pct: 76.85
+      performances: 8
+    - week: "1991-12-08"
+      gross: 287535
+      attendance: 8215
+      capacity_pct: 75.06
+      performances: 8
+    - week: "1991-12-15"
+      gross: 284473
+      attendance: 8343
+      capacity_pct: 76.23
+      performances: 8
+    - week: "1991-12-22"
+      gross: 185743
+      attendance: 5597
+      capacity_pct: 51.14
+      performances: 8
+    - week: "1991-12-29"
+      gross: 334069
+      attendance: 9652
+      capacity_pct: 88.19
+      performances: 8
+    - week: "1992-01-05"
+      gross: 284600
+      attendance: 8898
+      capacity_pct: 81.3
+      performances: 8
+    - week: "1992-01-12"
+      gross: 231913
+      attendance: 7065
+      capacity_pct: 64.56
+      performances: 8
+    - week: "1992-01-19"
+      gross: 210137
+      attendance: 6789
+      capacity_pct: 62.03
+      performances: 8
+    - week: "1992-01-26"
+      gross: 203119
+      attendance: 6560
+      capacity_pct: 59.94
+      performances: 8
+    - week: "1992-02-02"
+      gross: 197666
+      attendance: 6673
+      capacity_pct: 60.97
+      performances: 8
+    - week: "1992-02-09"
+      gross: 181366
+      attendance: 5956
+      capacity_pct: 54.42
+      performances: 8
+    - week: "1992-02-16"
+      gross: 260932
+      attendance: 7912
+      capacity_pct: 72.3
+      performances: 8
+    - week: "1992-02-23"
+      gross: 221684
+      attendance: 7585
+      capacity_pct: 69.31
+      performances: 8
+    - week: "1992-03-01"
+      gross: 205728
+      attendance: 6545
+      capacity_pct: 59.8
+      performances: 8
+    - week: "1992-03-08"
+      gross: 187845
+      attendance: 6493
+      capacity_pct: 59.33
+      performances: 8
+    - week: "1992-03-15"
+      gross: 194811
+      attendance: 6744
+      capacity_pct: 61.62
+      performances: 8
+    - week: "1992-03-22"
+      gross: 213986
+      attendance: 8204
+      capacity_pct: 74.96
+      performances: 8
+    - week: "1992-03-29"
+      gross: 213270
+      attendance: 7568
+      capacity_pct: 69.15
+      performances: 8
+    - week: "1992-04-05"
+      gross: 162195
+      attendance: 5609
+      capacity_pct: 51.25
+      performances: 8
+    - week: "1992-04-12"
+      gross: 173738
+      attendance: 6141
+      capacity_pct: 56.11
+      performances: 8
+    - week: "1992-04-19"
+      gross: 151629
+      attendance: 5371
+      capacity_pct: 49.08
+      performances: 8
+    - week: "1992-04-26"
+      gross: 202417
+      attendance: 6912
+      capacity_pct: 63.16
+      performances: 8
+    - week: "1992-05-03"
+      gross: 136193
+      attendance: 4920
+      capacity_pct: 44.96
+      performances: 8
+    - week: "1992-05-10"
+      gross: 140181
+      attendance: 5025
+      capacity_pct: 45.92
+      performances: 8
+    - week: "1992-05-17"
+      gross: 160203
+      attendance: 5581
+      capacity_pct: 51.0
+      performances: 8
+    - week: "1992-05-24"
+      gross: 151208
+      attendance: 5942
+      capacity_pct: 54.29
+      performances: 8
+    - week: "1992-05-31"
+      gross: 111885
+      attendance: 4727
+      capacity_pct: 43.19
+      performances: 8
+    - week: "1992-06-07"
+      gross: 122579
+      attendance: 4648
+      capacity_pct: 42.47
+      performances: 8
+    - week: "1992-06-14"
+      gross: 131747
+      attendance: 5740
+      capacity_pct: 52.45
+      performances: 8
+    - week: "1992-06-21"
+      gross: 147740
+      attendance: 6871
+      capacity_pct: 62.78
+      performances: 8
+    - week: "1992-06-28"
+      gross: 159937
+      attendance: 6924
+      capacity_pct: 63.27
+      performances: 8
+    - week: "1992-07-05"
+      gross: 126112
+      attendance: 6782
+      capacity_pct: 61.97
+      performances: 8
+    - week: "1992-07-19"
+      gross: 144395
+      attendance: 8019
+      capacity_pct: 73.27
+      performances: 8
+    - week: "1992-07-26"
+      gross: 179919
+      attendance: 9322
+      capacity_pct: 85.18
+      performances: 8
+    - week: "1992-08-02"
+      gross: 163057
+      attendance: 8130
+      capacity_pct: 74.29
+      performances: 8
+    - week: "1992-08-09"
+      gross: 177413
+      attendance: 8935
+      capacity_pct: 81.64
+      performances: 8
+    - week: "1992-08-16"
+      gross: 188983
+      attendance: 8710
+      capacity_pct: 79.59
+      performances: 8
+    - week: "1992-08-23"
+      gross: 168907
+      attendance: 8228
+      capacity_pct: 75.18
+      performances: 8
+    - week: "1992-08-30"
+      gross: 157143
+      attendance: 7591
+      capacity_pct: 69.36
+      performances: 8
+    - week: "1992-09-06"
+      gross: 164927
+      attendance: 7126
+      capacity_pct: 65.11
+      performances: 8
+    - week: "1992-09-13"
+      gross: 146843
+      attendance: 7161
+      capacity_pct: 65.43
+      performances: 8
+    - week: "1992-09-20"
+      gross: 146057
+      attendance: 7246
+      capacity_pct: 66.21
+      performances: 8
+    - week: "1992-09-27"
+      gross: 125408
+      attendance: 5733
+      capacity_pct: 52.38
+      performances: 8
+    - week: "1992-10-04"
+      gross: 103447
+      attendance: 4812
+      capacity_pct: 43.97
+      performances: 8
+    - week: "1992-10-11"
+      gross: 158265
+      attendance: 6849
+      capacity_pct: 62.58
+      performances: 8
+    - week: "1992-10-18"
+      gross: 160494
+      attendance: 7175
+      capacity_pct: 65.56
+      performances: 8
+    - week: "1992-10-25"
+      gross: 154942
+      attendance: 6868
+      capacity_pct: 62.76
+      performances: 8
+    - week: "1992-11-01"
+      gross: 112824
+      attendance: 4754
+      capacity_pct: 43.44
+      performances: 8
+    - week: "1992-11-08"
+      gross: 162130
+      attendance: 6259
+      capacity_pct: 57.19
+      performances: 8
+    - week: "1992-11-15"
+      gross: 189156
+      attendance: 8078
+      capacity_pct: 73.81
+      performances: 8
+    - week: "1992-11-22"
+      gross: 156956
+      attendance: 6141
+      capacity_pct: 56.11
+      performances: 8
+    - week: "1992-11-29"
+      gross: 214436
+      attendance: 7457
+      capacity_pct: 68.14
+      performances: 8
+    - week: "1992-12-06"
+      gross: 207566
+      attendance: 7566
+      capacity_pct: 69.13
+      performances: 8
+    - week: "1992-12-13"
+      gross: 180028
+      attendance: 6805
+      capacity_pct: 62.18
+      performances: 8
+    - week: "1992-12-20"
+      gross: 126186
+      attendance: 4749
+      capacity_pct: 43.39
+      performances: 8
+    - week: "1992-12-27"
+      gross: 177073
+      attendance: 6466
+      capacity_pct: 59.08
+      performances: 8
+    - week: "1993-01-03"
+      gross: 306474
+      attendance: 10197
+      capacity_pct: 93.17
+      performances: 8
+wikipedia:
+  title: "Lost in Yonkers"
+  url: "https://en.wikipedia.org/wiki/Lost_in_Yonkers"
+  pageid: 1612487
+  match_score: 6
+  summary: "Lost in Yonkers is a play by Neil Simon. The play won the 1991 Pulitzer Prize for Drama."
+  plot: "In Brooklyn in 1942, Evelyn Kurnitz has just died following a lengthy illness. Her husband, Eddie Kurnitz, needs to take a job as a traveling salesman to pay the medical bills incurred, so he decides to ask his stern and straight-talking mother (from whom he is slightly estranged) if his two early-teen sons, Jay and Arty (whom she insists on calling by their full given names, Jacob and Arthur, which she pronounces \"Yakob\" and \"Artur\"), can live with her and their Aunt Bella Kurnitz in Yonkers. She refuses. After a threat by Bella, she lets them stay without ever saying they could stay. Despite their grandmother owning and operating a candy store, Jay and Arty do not like their new living situation.  They are afraid of their grandmother and find it difficult to relate to their crazy Aunt Bella, whose slow mental state is manifested by perpetual excitability and a short attention span, which outwardly comes across as a childlike demeanor.\nInto their collective lives returns one of Eddie and Bella's other siblings, Louie Kurnitz, a henchman for some gangsters. He is hiding out from Hollywood Harry, who wants what Louie stole and is hiding in his small black bag. Jay and Arty's mission becomes how to make money fast so that they can help their father and move back in together, which may entail stealing the $15,000 their grandmother has hidden somewhere. Bella's mission is to find a way to tell the family that she wants to marry Johnny, her equally slow movie theater usher boyfriend; the two could also use $5,000 of Grandma's hidden money to open their dream restaurant. And Louie's mission is to survive the next couple of days."
+  awards_text: "Source: Playbill Vault\n\nAwards\nDrama Desk Award for Outstanding Actress in a Play (Mercedes Ruehl)\nDrama Desk Award for Outstanding Featured Actor in a Play (Kevin Spacey)\nDrama Desk Award for Outstanding Featured Actress in a Play (Irene Worth)\nDrama Desk Award for Outstanding Play\nPulitzer Prize for Drama\nTony Award for Best Actress in a Play (Mercedes Ruehl)\nTony Award for Best Featured Actor in a Play (Kevin Spacey)\nTony Award for Best Featured Actress in a Play (Irene Worth)\nTony Award for Best Play\nNominations\nTony Award for Best Direction of a Play (Gene Saks)\nDrama Desk Award for Outstanding Costume Design (Santo Loquasto)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Lost in Yonkers
 
 *Original play · opened 21 February 1991 at the Richard Rodgers Theatre, New York*
+
+## Summary
+
+Lost in Yonkers is a play by Neil Simon. The play won the 1991 Pulitzer Prize for Drama.
 
 ## Run
 
@@ -34,22 +741,44 @@ sources:
 | Previewed from | — |
 | Closed | 1993-01-03 |
 | Performances | 780 |
-| Theatre | Richard Rodgers Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Richard Rodgers Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Arty | Danny Gerard, Justin Strock, Mike Damus |
+| Arty | Danny Gerard |
+| Arty | Justin Strock |
+| Arty | Mike Damus |
 | Bella | Mercedes Ruehl |
 | Eddie | Mark Blum |
-| Gert | Didi Conn, Lauren Klein, Leslie Ayvazian |
-| Grandma Kurnitz | Irene Dailey, Irene Worth, Pauline Flanagan |
-| Jay | David Neipris, Jamie Marsh |
-| Louie | David Chandler, Kevin Spacey |
+| Gert | Didi Conn |
+| Gert | Lauren Klein |
+| Gert | Leslie Ayvazian |
+| Grandma Kurnitz | Irene Dailey |
+| Grandma Kurnitz | Irene Worth |
+| Grandma Kurnitz | Pauline Flanagan |
+| Jay | David Neipris |
+| Jay | Jamie Marsh |
+| Louie | David Chandler |
+| Louie | Kevin Spacey |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,6 +815,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Jim Woolley |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -94,17 +827,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Peter Lawrence |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 98 |
+| First report | 1991-02-17 |
+| Last report | 1993-01-03 |
+| Total gross | $23,125,680 |
+| Paid attendance | 765,601 |
+| Reported performances | 772 |
+| Average ticket | $30.21 |
+| Average capacity | 71.5% |
+| Best week | 1991-06-30 · $388,720 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In Brooklyn in 1942, Evelyn Kurnitz has just died following a lengthy illness. Her husband, Eddie Kurnitz, needs to take a job as a traveling salesman to pay the medical bills incurred, so he decides to ask his stern and straight-talking mother (from whom he is slightly estranged) if his two early-teen sons, Jay and Arty (whom she insists on calling by their full given names, Jacob and Arthur, which she pronounces "Yakob" and "Artur"), can live with her and their Aunt Bella Kurnitz in Yonkers. She refuses. After a threat by Bella, she lets them stay without ever saying they could stay. Despite their grandmother owning and operating a candy store, Jay and Arty do not like their new living situation.  They are afraid of their grandmother and find it difficult to relate to their crazy Aunt Bella, whose slow mental state is manifested by perpetual excitability and a short attention span, which outwardly comes across as a childlike demeanor.
+Into their collective lives returns one of Eddie and Bella's other siblings, Louie Kurnitz, a henchman for some gangsters. He is hiding out from Hollywood Harry, who wants what Louie stole and is hiding in his small black bag. Jay and Arty's mission becomes how to make money fast so that they can help their father and move back in together, which may entail stealing the $15,000 their grandmother has hidden somewhere. Bella's mission is to find a way to tell the family that she wants to marry Johnny, her equally slow movie theater usher boyfriend; the two could also use $5,000 of Grandma's hidden money to open their dream restaurant. And Louie's mission is to survive the next couple of days.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Lost in Yonkers](https://en.wikipedia.org/wiki/Lost_in_Yonkers) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

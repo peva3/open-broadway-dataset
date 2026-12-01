@@ -1,30 +1,490 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2453"
 title: "Sadie Thompson"
 slug: "sadie-thompson-1944"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1944-11-16"
-closing_date: "1945-01-06"
-preview_date: null
-performances: 60
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Alvin Theatre"
-  city: "New York"
-  id: "6905"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1944-11-16"
+  closing: "1945-01-06"
+counts:
+  previews: null
+  performances: 60
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1944-11-16"
+      end: "1945-01-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Featured Female Dancer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Adolph Anderson"
+      person_id: "1112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Alan Noel"
+      person_id: "1898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Alla Shishkina"
+      person_id: "3645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Andrea Downing"
+      person_id: "4575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ann Browning"
+      person_id: "5204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Anna Scarpova"
+      person_id: "5691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Anthony Amato"
+      person_id: "6116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Arlene Carmen"
+      person_id: "6563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Honeypie"
+      performer: "Beatrice Kraft"
+      person_id: "8820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Bob Gari"
+      person_id: "11995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polynesian Boy"
+      performer: "Chris Volkoff"
+      person_id: "17779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal Hodgson"
+      performer: "Daniel Cobb"
+      person_id: "20879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Del Horstmann"
+      person_id: "22820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cicely St. Clair"
+      performer: "Doris Patston"
+      person_id: "24739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Dorris Moore"
+      person_id: "25513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ethel Greene"
+      person_id: "32043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Fred Bernaski"
+      person_id: "36310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ameena"
+      performer: "Grazia Narciso"
+      person_id: "41862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Harold Bayne"
+      person_id: "43213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Tim O'Hara"
+      performer: "James Newill"
+      person_id: "51969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jimmy Allison"
+      person_id: "55636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quartermaster Bates"
+      performer: "John Adair"
+      person_id: "56736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Cassidy"
+      person_id: "57100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "John Ward"
+      person_id: "58785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sadie Thompson"
+      performer: "June Havoc"
+      person_id: "61434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Alfred Davidson"
+      performer: "Lansing Hatfield"
+      person_id: "64605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Lil Liandre"
+      person_id: "67185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Linda White"
+      person_id: "67838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Marilyn Merkt"
+      person_id: "73860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mary Grey"
+      person_id: "75823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polynesian Girl"
+      performer: "Milada Mladova"
+      person_id: "79679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mischa Pompianov"
+      person_id: "80464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Molly Cousley"
+      person_id: "81529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Griggs"
+      performer: "Norman Lawrence"
+      person_id: "85433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Paula Carpino"
+      person_id: "88119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Horn"
+      performer: "Ralph Dumke"
+      person_id: "91047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lao Lao"
+      performer: "Remington Olmstead"
+      person_id: "92104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Lawrence"
+      person_id: "94397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ruth Sobotka"
+      person_id: "97424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "T C Jones"
+      person_id: "102758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Theodora Roosevelt"
+      person_id: "104107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Toni Darnay"
+      person_id: "105791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Virginia Meyer"
+      person_id: "107968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Vivian Cherry"
+      person_id: "108130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quartermaster Bates"
+      performer: "Walter Burke"
+      person_id: "108960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "William Hunter"
+      person_id: "110887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "William Lundy"
+      person_id: "111100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "William Vaux"
+      person_id: "111638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Alfred Davidson"
+      performer: "Zolya Talma"
+      person_id: "112632"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Charles Sanford"
+      person_id: "16946"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Vernon Duke"
+      person_id: "106998"
+    - department: "direction"
+      role: "choreographer"
+      name: "Edward Caton"
+      person_id: "27755"
+    - department: "direction"
+      role: "director"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+  producers:
+    - role: "producer"
+      name: "A P Waxman"
+      person_id: "305"
+  crew:
+    - role: "stage manager"
+      name: "Don Darcy"
+      person_id: "23939"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Sadie Thompson"
+  url: "https://en.wikipedia.org/wiki/Sadie_Thompson"
+  pageid: 67485030
+  match_score: 6
+  summary: "Sadie Thompson refers to the main character from \"Rain\" by W. Somerset Maugham (1921). Several adaptations of that story exist with that title:\n\nMiss Sadie Thompson, a 1953 film starring Rita Hayworth as Sadie Thompson\nSadie Thompson (film), a 1928 silent film starring Gloria Swanson as Sadie Thompson\nSadie Thompson (musical), a 1944 musical starring June Havoc as Sadie Thompson\nSadie Thompson (opera), a 1997 opera by composer Richard Owen\nSadie Thompson Inn, a historical inn in American Samoa named after Maugham's Sadie Thompson"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Sadie Thompson
 
 *Original production · opened 16 November 1944 at the Alvin Theatre, New York*
+
+## Summary
+
+Sadie Thompson refers to the main character from "Rain" by W. Somerset Maugham (1921). Several adaptations of that story exist with that title:
+
+Miss Sadie Thompson, a 1953 film starring Rita Hayworth as Sadie Thompson
+Sadie Thompson (film), a 1928 silent film starring Gloria Swanson as Sadie Thompson
+Sadie Thompson (musical), a 1944 musical starring June Havoc as Sadie Thompson
+Sadie Thompson (opera), a 1997 opera by composer Richard Owen
+Sadie Thompson Inn, a historical inn in American Samoa named after Maugham's Sadie Thompson
 
 ## Run
 
@@ -34,8 +494,14 @@ sources:
 | Previewed from | — |
 | Closed | 1945-01-06 |
 | Performances | 60 |
-| Theatre | Alvin Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +510,24 @@ sources:
 | Ameena | Grazia Narciso |
 | Cicely St. Clair | Doris Patston |
 | Corporal Hodgson | Daniel Cobb |
-| Dancer | Alla Shishkina, Andrea Downing, Anna Scarpova, Bob Gari, Fred Bernaski, John Ward, Lil Liandre, Mary Grey, Mischa Pompianov, Ruth Sobotka, T C Jones, Theodora Roosevelt, Toni Darnay, Virginia Meyer, Vivian Cherry, William Hunter, William Lundy, William Vaux |
+| Dancer | T C Jones |
+| Dancer | Theodora Roosevelt |
+| Dancer | Toni Darnay |
+| Dancer | Virginia Meyer |
+| Dancer | Vivian Cherry |
+| Dancer | William Hunter |
+| Dancer | William Lundy |
+| Dancer | William Vaux |
+| Dancer | Bob Gari |
+| Dancer | Fred Bernaski |
+| Dancer | Alla Shishkina |
+| Dancer | Andrea Downing |
+| Dancer | Anna Scarpova |
+| Dancer | John Ward |
+| Dancer | Lil Liandre |
+| Dancer | Mary Grey |
+| Dancer | Mischa Pompianov |
+| Dancer | Ruth Sobotka |
 | Featured Female Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Honeypie | Beatrice Kraft |
 | Joe Horn | Ralph Dumke |
@@ -53,13 +536,33 @@ sources:
 | Polynesian Boy | Chris Volkoff |
 | Polynesian Girl | Milada Mladova |
 | Private Griggs | Norman Lawrence |
-| Quartermaster Bates | John Adair, Walter Burke |
+| Quartermaster Bates | Walter Burke |
+| Quartermaster Bates | John Adair |
 | Reverend Alfred Davidson | Lansing Hatfield |
 | Sadie Thompson | June Havoc |
 | Sergeant Tim O'Hara | James Newill |
-| Singer | Adolph Anderson, Alan Noel, Ann Browning, Anthony Amato, Arlene Carmen, Del Horstmann, Dorris Moore, Ethel Greene, Harold Bayne, Jimmy Allison, John Cassidy, Linda White, Marilyn Merkt, Molly Cousley, Paula Carpino, Robert Lawrence |
+| Singer | Adolph Anderson |
+| Singer | Alan Noel |
+| Singer | Del Horstmann |
+| Singer | Dorris Moore |
+| Singer | Ethel Greene |
+| Singer | Harold Bayne |
+| Singer | Ann Browning |
+| Singer | Jimmy Allison |
+| Singer | John Cassidy |
+| Singer | Anthony Amato |
+| Singer | Arlene Carmen |
+| Singer | Linda White |
+| Singer | Marilyn Merkt |
+| Singer | Molly Cousley |
+| Singer | Paula Carpino |
+| Singer | Robert Lawrence |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -96,6 +599,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Don Darcy |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -103,17 +610,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Rouben Mamoulian |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Sadie Thompson](https://en.wikipedia.org/wiki/Sadie_Thompson) (CC BY-SA).

@@ -1,25 +1,402 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4567"
 title: "Flora, the Red Menace"
 slug: "flora-the-red-menace-1965"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1965-05-11"
-closing_date: "1965-07-24"
-preview_date: null
-performances: 87
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Alvin Theatre"
-  city: "New York"
-  id: "6905"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1965-05-11"
+  closing: "1965-07-24"
+counts:
+  previews: null
+  performances: 87
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1965-05-11"
+      end: "1965-07-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "School principal"
+      performer: "Abbie Todd"
+      person_id: "525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lilly"
+      performer: "Anne C Russell"
+      person_id: "5785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "FDR's Voice"
+      performer: "Art Carney"
+      person_id: "6780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Barbara Christopher"
+      person_id: "8175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Barbara Doherty"
+      person_id: "8200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Toukarian"
+      performer: "Bob Dishy"
+      person_id: "11974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Comrade Charlotte"
+      performer: "Cathryn Damon"
+      person_id: "15506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Charles Kalan"
+      person_id: "16549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ciya Challis"
+      person_id: "18304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pencil seller"
+      performer: "Clark Morgan"
+      person_id: "18724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Daniel P Hannafin"
+      person_id: "21033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Danny Carroll"
+      person_id: "21153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Artist"
+      performer: "Diane McAfee"
+      person_id: "23396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Lady"
+      performer: "Dortha Duckworth"
+      person_id: "25521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie"
+      performer: "Elaine Cancilla"
+      person_id: "28854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ellen Graff"
+      person_id: "29934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Rearson"
+      performer: "Gordon Dilworth"
+      person_id: "41266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Harry Bell"
+      person_id: "43754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Henry Le Clair"
+      person_id: "46232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apple seller"
+      performer: "J Vernon Oaks"
+      person_id: "49797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bronco Smallwood"
+      performer: "James Cresson"
+      person_id: "51372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "James McArdle"
+      person_id: "51882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lulu"
+      performer: "Jamie Donnelly"
+      person_id: "52341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Weiss"
+      performer: "Joe E Marks"
+      person_id: "56309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fourth man"
+      performer: "John Taliaferro"
+      person_id: "58663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Judith Doren"
+      person_id: "60684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Artist"
+      performer: "Les Freed"
+      person_id: "66601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flora"
+      performer: "Liza Minnelli"
+      person_id: "68158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Comrade Galka"
+      performer: "Louis Guss"
+      person_id: "69103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marcel Gamboa"
+      person_id: "72080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katie"
+      performer: "Marie Santell"
+      person_id: "73687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mary Ann Niles"
+      person_id: "75546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Comrade Ada"
+      performer: "Mary Louise Wilson"
+      person_id: "76021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Neil J Schwartz"
+      person_id: "84132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Phyllis Wallach"
+      person_id: "90117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Robert Fitch"
+      person_id: "94102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Stanley"
+      performer: "Robert Kaye"
+      person_id: "94332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsa"
+      performer: "Stephanie Hill"
+      person_id: "101140"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "lyricist"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "music"
+      role: "musical director"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "composer"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "direction"
+      role: "director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Lee Theodore"
+      person_id: "65748"
+    - department: "design"
+      role: "costume designer"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "scenic designer"
+      name: "William Eckart"
+      person_id: "110556"
+  producers:
+    - role: "producer"
+      name: "Harold Prince"
+      person_id: "43400"
+  crew:
+    - role: "stage manager"
+      name: "Frank Gero"
+      person_id: "35480"
+    - role: "production stage manager"
+      name: "John Allen"
+      person_id: "56762"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Flora, the Red Menace
@@ -34,20 +411,38 @@ sources:
 | Previewed from | — |
 | Closed | 1965-07-24 |
 | Performances | 87 |
-| Theatre | Alvin Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Apple seller | J Vernon Oaks |
-| Artist | Diane McAfee, Les Freed |
+| Artist | Diane McAfee |
+| Artist | Les Freed |
 | Bronco Smallwood | James Cresson |
 | Comrade Ada | Mary Louise Wilson |
 | Comrade Charlotte | Cathryn Damon |
 | Comrade Galka | Louis Guss |
-| Dancer | Barbara Doherty, Charles Kalan, Ciya Challis, Ellen Graff, Harry Bell, James McArdle, Judith Doren, Marcel Gamboa, Mary Ann Niles, Neil J Schwartz, Phyllis Wallach, Robert Fitch |
+| Dancer | Charles Kalan |
+| Dancer | Ciya Challis |
+| Dancer | Ellen Graff |
+| Dancer | Harry Bell |
+| Dancer | James McArdle |
+| Dancer | Judith Doren |
+| Dancer | Marcel Gamboa |
+| Dancer | Mary Ann Niles |
+| Dancer | Barbara Doherty |
+| Dancer | Neil J Schwartz |
+| Dancer | Phyllis Wallach |
+| Dancer | Robert Fitch |
 | Elsa | Stephanie Hill |
 | FDR's Voice | Art Carney |
 | Flora | Liza Minnelli |
@@ -63,10 +458,16 @@ sources:
 | Mr. Weiss | Joe E Marks |
 | Pencil seller | Clark Morgan |
 | School principal | Abbie Todd |
-| Singer | Barbara Christopher, Daniel P Hannafin, Henry Le Clair |
+| Singer | Daniel P Hannafin |
+| Singer | Henry Le Clair |
+| Singer | Barbara Christopher |
 | The Lady | Dortha Duckworth |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -106,6 +507,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | John Allen |
 | stage manager | Frank Gero |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -114,17 +519,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | settings | Jean Eckart |
 | source material (based on novel) | Lester Atwell |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

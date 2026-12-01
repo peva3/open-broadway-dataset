@@ -1,30 +1,240 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323394"
 title: "My Old Friends"
 slug: "my-old-friends-1979"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1979-04-12"
-closing_date: "1979-05-27"
-preview_date: null
-performances: 53
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "22 Steps"
-  city: "New York"
-  id: "7333"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1979-04-12"
+  closing: "1979-05-27"
+counts:
+  previews: null
+  performances: 53
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "22 Steps"
+      city: "New York"
+      start: "1979-04-12"
+      end: "1979-05-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Catlan"
+      performer: "Allen Swift"
+      person_id: "3822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Cooper"
+      performer: "Birdie M Hale"
+      person_id: "11655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Stone"
+      performer: "Brenda Gardner"
+      person_id: "12715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Carpenter"
+      performer: "Fred Morsell"
+      person_id: "36563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Polianoffsky"
+      performer: "Grace Carney"
+      person_id: "41436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sidney Fineberg"
+      performer: "Leslie Barrett"
+      person_id: "66651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Cooper"
+      performer: "Maxine Sullivan"
+      person_id: "77514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arias"
+      performer: "Norberto Kerner"
+      person_id: "85249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sidney Fineberg"
+      performer: "Norman Goldenberg"
+      person_id: "85409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Gettlinger"
+      performer: "Peter Carew"
+      person_id: "89059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Schermann"
+      performer: "Peter Walker"
+      person_id: "89464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slocum"
+      performer: "Robert Weil"
+      person_id: "94978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heloise Michaud"
+      performer: "Sarah Felcher"
+      person_id: "98718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heloise Michaud"
+      performer: "Sylvia Davis"
+      person_id: "102632"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical supervisor"
+      name: "Norman Sachs"
+      person_id: "85489"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Bob Tucker"
+      person_id: "12169"
+    - department: "direction"
+      role: "director"
+      name: "Philip Rose"
+      person_id: "89832"
+    - department: "design"
+      role: "lighting designer"
+      name: "Barry Arnold"
+      person_id: "8507"
+    - department: "design"
+      role: "costume designer"
+      name: "George Drew"
+      person_id: "38627"
+    - department: "design"
+      role: "scenic designer"
+      name: "Leon Munier"
+      person_id: "66250"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Larry Abrams"
+      person_id: "64633"
+  crew:
+    - role: "production stage manager"
+      name: "Arturo E Porazzi"
+      person_id: "7435"
+    - role: "stage manager"
+      name: "Brenda Gardner"
+      person_id: "12715"
+  orchestra:
+    - instrument: "bass"
+      performer: "Thom Janusz"
+      person_id: "104308"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "My Old Friends (musical)"
+  url: "https://en.wikipedia.org/wiki/My_Old_Friends_%28musical%29"
+  pageid: 76372799
+  match_score: 10
+  summary: "My Old Friends is a 1979 stage musical created by Mel Mandel and Norman Sachs."
+  plot: "At the Golden Years retirement hotel, there's a mixed bag of guests, a little romance, plenty of time for song, a little dancing and lots of jokes."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # My Old Friends
 
 *Original musical · opened 12 April 1979 at the 22 Steps, New York*
+
+## Summary
+
+My Old Friends is a 1979 stage musical created by Mel Mandel and Norman Sachs.
 
 ## Run
 
@@ -34,8 +244,14 @@ sources:
 | Previewed from | — |
 | Closed | 1979-05-27 |
 | Performances | 53 |
-| Theatre | 22 Steps |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | 22 Steps, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,16 +260,23 @@ sources:
 | A Carpenter | Fred Morsell |
 | Arias | Norberto Kerner |
 | Catlan | Allen Swift |
-| Heloise Michaud | Sarah Felcher, Sylvia Davis |
+| Heloise Michaud | Sylvia Davis |
+| Heloise Michaud | Sarah Felcher |
 | Mr. Gettlinger | Peter Carew |
-| Mrs. Cooper | Birdie M Hale, Maxine Sullivan |
+| Mrs. Cooper | Birdie M Hale |
+| Mrs. Cooper | Maxine Sullivan |
 | Mrs. Polianoffsky | Grace Carney |
 | Mrs. Stone | Brenda Gardner |
 | Peter Schermann | Peter Walker |
-| Sidney Fineberg | Leslie Barrett, Norman Goldenberg |
+| Sidney Fineberg | Leslie Barrett |
+| Sidney Fineberg | Norman Goldenberg |
 | Slocum | Robert Weil |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -109,16 +332,33 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Carol Rosegg |
 | theatre owner / operator | Vaudetron Ltd |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+At the Golden Years retirement hotel, there's a mixed bag of guests, a little romance, plenty of time for song, a little dancing and lots of jokes.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [My Old Friends (musical)](https://en.wikipedia.org/wiki/My_Old_Friends_%28musical%29) (CC BY-SA).

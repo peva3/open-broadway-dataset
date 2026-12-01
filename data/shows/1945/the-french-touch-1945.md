@@ -1,25 +1,227 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322694"
 title: "The French Touch"
 slug: "the-french-touch-1945"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1945-12-08"
-closing_date: "1946-01-05"
-preview_date: null
-performances: 33
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1945-12-08"
+  closing: "1946-01-05"
+counts:
+  previews: null
+  performances: 33
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1945-12-08"
+      end: "1946-01-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jacqueline Carlier"
+      performer: "Arlene Francis"
+      person_id: "6570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roublard"
+      performer: "Brian Aherne"
+      person_id: "12794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reiner"
+      performer: "Dave Hyatt"
+      person_id: "21409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giselle Roublard"
+      performer: "Jacqueline Dalya"
+      person_id: "50941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henri"
+      performer: "Jerome Thor"
+      person_id: "54856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcel"
+      performer: "John Graham"
+      person_id: "57579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patard"
+      performer: "John Regan"
+      person_id: "58419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Felix Von Brenner"
+      performer: "John Wengraf"
+      person_id: "58812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paulette"
+      performer: "Libby Linn"
+      person_id: "67147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgette"
+      performer: "Louise Kelley"
+      person_id: "69504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Odette Renoux"
+      performer: "Madeleine Le Beau"
+      person_id: "71261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nanette"
+      performer: "Mary Cooper"
+      person_id: "75683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boucot"
+      performer: "Ralph Simone"
+      person_id: "91179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Toto"
+      performer: "Richard Bengali"
+      person_id: "92516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madeleine"
+      performer: "Sara Strengell"
+      person_id: "98670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert"
+      performer: "Stewart Stern"
+      person_id: "101764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schwartz"
+      performer: "William Malten"
+      person_id: "111118"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Rene Claire"
+      person_id: "92146"
+    - department: "design"
+      role: "lighting designer"
+      name: "George Jenkins"
+      person_id: "38939"
+  producers:
+    - role: "producer"
+      name: "Herbert H Harris"
+      person_id: "46618"
+  crew:
+    - role: "stage manager"
+      name: "Joseph Olney"
+      person_id: "59894"
+    - role: "assistant stage manager"
+      name: "Stewart Stern"
+      person_id: "101764"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The French Touch
@@ -34,8 +236,14 @@ sources:
 | Previewed from | — |
 | Closed | 1946-01-05 |
 | Performances | 33 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,7 +267,15 @@ sources:
 | Schwartz | William Malten |
 | Toto | Richard Bengali |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,23 +305,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Stewart Stern |
 | stage manager | Joseph Olney |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Joseph A Fields |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

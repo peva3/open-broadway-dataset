@@ -1,30 +1,343 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324719"
 title: "A View From The Bridge"
 slug: "a-view-from-the-bridge-2010"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2010-01-24"
-closing_date: "2010-04-04"
-preview_date: null
-performances: 81
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2010-01-24"
+  closing: "2010-04-04"
+counts:
+  previews: null
+  performances: 81
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "2010-01-24"
+      end: "2010-04-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Submarine"
+      performer: "Alex Cendese"
+      person_id: "2466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Immigration Officer"
+      performer: "Anthony DeSando"
+      person_id: "6159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Lipari"
+      performer: "Antoinette Lavecchia"
+      person_id: "6304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Lipari"
+      performer: "Bonnie Dennison"
+      person_id: "12409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marco"
+      performer: "Corey Stoll"
+      person_id: "19754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beatrice"
+      performer: "Jessica Hecht"
+      person_id: "55166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Submarine"
+      performer: "Jim Iorio"
+      person_id: "55496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike"
+      performer: "Joe Ricci"
+      person_id: "56485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "Liev Schreiber"
+      person_id: "67180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Immigration Officer"
+      performer: "Marco Verna"
+      person_id: "72212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Lipari"
+      performer: "Mark Morettini"
+      person_id: "74738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Submarine"
+      performer: "Matthew Montelongo"
+      person_id: "76740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfieri"
+      performer: "Michael Cristofer"
+      person_id: "78558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rodolpho"
+      performer: "Morgan Spector"
+      person_id: "81811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis"
+      performer: "Robert Turano"
+      person_id: "94911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catherine"
+      performer: "Scarlett Johansson"
+      person_id: "98903"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Gregory Mosher"
+      person_id: "41996"
+    - department: "direction"
+      role: "fight director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Alex Hawthorn"
+      person_id: "2495"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "sound designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Ward Laboissonneire"
+      person_id: "109436"
+  producers:
+    - role: "producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+  crew:
+    - role: "production manager"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "stage manager"
+      name: "Thea Bradshaw Scott"
+      person_id: "103965"
+    - role: "production stage manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2010-01-03"
+  last_week: "2010-04-04"
+  weeks: 14
+  total_gross: 10935941
+  total_attendance: 116582
+  total_performances: 81
+  average_ticket: 93.8
+  average_capacity_pct: 97.3
+  best_week: "2010-04-04"
+  best_week_gross: 988455
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2010-01-03"
+      gross: 601729
+      attendance: 7116
+      capacity_pct: 94.21
+      performances: 0
+    - week: "2010-01-10"
+      gross: 520676
+      attendance: 7372
+      capacity_pct: 85.4
+      performances: 0
+    - week: "2010-01-17"
+      gross: 589004
+      attendance: 7603
+      capacity_pct: 88.08
+      performances: 0
+    - week: "2010-01-24"
+      gross: 537078
+      attendance: 8086
+      capacity_pct: 93.67
+      performances: 1
+    - week: "2010-01-31"
+      gross: 731939
+      attendance: 8528
+      capacity_pct: 98.8
+      performances: 8
+    - week: "2010-02-07"
+      gross: 802066
+      attendance: 8626
+      capacity_pct: 99.93
+      performances: 8
+    - week: "2010-02-14"
+      gross: 791116
+      attendance: 8597
+      capacity_pct: 99.59
+      performances: 8
+    - week: "2010-02-21"
+      gross: 880386
+      attendance: 8763
+      capacity_pct: 101.52
+      performances: 8
+    - week: "2010-02-28"
+      gross: 899916
+      attendance: 8499
+      capacity_pct: 98.46
+      performances: 8
+    - week: "2010-03-07"
+      gross: 892291
+      attendance: 8493
+      capacity_pct: 98.39
+      performances: 8
+    - week: "2010-03-14"
+      gross: 895598
+      attendance: 8721
+      capacity_pct: 101.03
+      performances: 8
+    - week: "2010-03-21"
+      gross: 896520
+      attendance: 8677
+      capacity_pct: 100.52
+      performances: 8
+    - week: "2010-03-28"
+      gross: 909167
+      attendance: 8729
+      capacity_pct: 101.12
+      performances: 8
+    - week: "2010-04-04"
+      gross: 988455
+      attendance: 8772
+      capacity_pct: 101.62
+      performances: 8
+wikipedia:
+  title: "A View from the Bridge"
+  url: "https://en.wikipedia.org/wiki/A_View_from_the_Bridge"
+  pageid: 1281035
+  match_score: 7
+  summary: "A View from the Bridge is a play by American playwright Arthur Miller. It was first staged on September 29, 1955, as a one-act verse drama with A Memory of Two Mondays at the Coronet Theatre on Broadway. The run was unsuccessful, and Miller subsequently revised and extended the play to contain two acts; this version is the one with which audiences are most familiar. The two-act version premiered in the New Watergate theatre club in London's West End under the direction of Peter Brook on October 11, 1956.\nThe play is set in 1950s America, in an Italian-American neighborhood near the Brooklyn Bridge in New York. It employs a chorus and narrator in the character of Alfieri. Eddie, the tragic protagonist, has an improper love for, and almost an obsession with, Catherine, his wife Beatrice's orphaned niece, so he does not approve of her courtship of Beatrice's cousin Rodolpho. Miller's interest in writing about the world of the New York docks originated with an unproduced screenplay that he developed with Elia Kazan in the early 1950s (titled The Hook) that addressed corruption on the Brooklyn docks. Kazan later directed On the Waterfront, which dealt with the same subject."
+  plot: "The action is narrated by Alfieri, who was raised in 1900s Italy but is now working as an American lawyer, thereby representing the \"Bridge\" between the two cultures."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # A View From The Bridge
 
 *Revival play · opened 24 January 2010 at the Cort Theatre (Broadway), New York*
+
+## Summary
+
+A View from the Bridge is a play by American playwright Arthur Miller. It was first staged on September 29, 1955, as a one-act verse drama with A Memory of Two Mondays at the Coronet Theatre on Broadway. The run was unsuccessful, and Miller subsequently revised and extended the play to contain two acts; this version is the one with which audiences are most familiar. The two-act version premiered in the New Watergate theatre club in London's West End under the direction of Peter Brook on October 11, 1956.
+The play is set in 1950s America, in an Italian-American neighborhood near the Brooklyn Bridge in New York. It employs a chorus and narrator in the character of Alfieri. Eddie, the tragic protagonist, has an improper love for, and almost an obsession with, Catherine, his wife Beatrice's orphaned niece, so he does not approve of her courtship of Beatrice's cousin Rodolpho. Miller's interest in writing about the world of the New York docks originated with an unproduced screenplay that he developed with Elia Kazan in the early 1950s (titled The Hook) that addressed corruption on the Brooklyn docks. Kazan later directed On the Waterfront, which dealt with the same subject.
 
 ## Run
 
@@ -34,8 +347,14 @@ sources:
 | Previewed from | — |
 | Closed | 2010-04-04 |
 | Performances | 81 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,12 +369,23 @@ sources:
 | Marco | Corey Stoll |
 | Mike | Joe Ricci |
 | Mr. Lipari | Mark Morettini |
-| Mrs. Lipari | Antoinette Lavecchia, Bonnie Dennison |
+| Mrs. Lipari | Bonnie Dennison |
+| Mrs. Lipari | Antoinette Lavecchia |
 | Rodolpho | Morgan Spector |
 | Second Immigration Officer | Marco Verna |
-| Submarine | Alex Cendese, Jim Iorio, Matthew Montelongo |
+| Submarine | Alex Cendese |
+| Submarine | Jim Iorio |
+| Submarine | Matthew Montelongo |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -98,6 +428,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | William Joseph Barnes |
 | stage manager | Thea Bradshaw Scott |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -107,17 +441,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 14 |
+| First report | 2010-01-03 |
+| Last report | 2010-04-04 |
+| Total gross | $10,935,941 |
+| Paid attendance | 116,582 |
+| Reported performances | 81 |
+| Average ticket | $93.80 |
+| Average capacity | 97.3% |
+| Best week | 2010-04-04 · $988,455 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The action is narrated by Alfieri, who was raised in 1900s Italy but is now working as an American lawyer, thereby representing the "Bridge" between the two cultures.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A View from the Bridge](https://en.wikipedia.org/wiki/A_View_from_the_Bridge) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

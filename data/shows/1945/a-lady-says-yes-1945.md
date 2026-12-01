@@ -1,25 +1,354 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5516"
 title: "A Lady Says Yes"
 slug: "a-lady-says-yes-1945"
+aliases:
+  - "A Lady Of ? (original title - changed on the road)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1945-01-10"
-closing_date: "1945-03-25"
-preview_date: null
-performances: 87
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1945-01-10"
+  closing: "1945-03-25"
+counts:
+  previews: null
+  performances: 87
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1945-01-10"
+      end: "1945-03-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Second"
+      performer: "Al Klein"
+      person_id: "1619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Albertina Horstmann"
+      person_id: "2324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Alice Swanson"
+      person_id: "3470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anthony Caufield"
+      performer: "Arthur Maxwell"
+      person_id: "7178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosa"
+      performer: "Blanche Grady"
+      person_id: "11787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scapino"
+      performer: "Bobby Morris"
+      person_id: "12309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Candace Montgomery"
+      person_id: "14121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghisella"
+      performer: "Carole Landis"
+      person_id: "14869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christine"
+      performer: "Christine Ayres"
+      person_id: "17890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Doris Brent"
+      person_id: "24628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Gaspare"
+      performer: "Earl McDonald"
+      person_id: "26415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Eddie Miller"
+      person_id: "26786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Eddie Wells"
+      person_id: "26831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page Boy"
+      performer: "Francelia Schmidt"
+      person_id: "34520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Killer Pepoli"
+      performer: "Fred Catania"
+      person_id: "36345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Fredi Sears"
+      person_id: "37113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Helen Schmidt"
+      person_id: "45581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Nurse"
+      performer: "Helena Le Berthon"
+      person_id: "45741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "Jack Albertson"
+      person_id: "50041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jack Allen"
+      person_id: "50044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Nurse"
+      performer: "Jackson Jordan"
+      person_id: "50852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hildegarde"
+      performer: "Jacqueline Susann"
+      person_id: "50988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jan Brooks"
+      person_id: "52380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jeanne Lewis"
+      person_id: "54003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joseph Paz"
+      person_id: "59910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Lucas Aco"
+      person_id: "69734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Madeleine Detry"
+      person_id: "71249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabella"
+      performer: "Martha King"
+      person_id: "75108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Patricia Leith"
+      person_id: "87034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Gordon"
+      performer: "Pittman Corry"
+      person_id: "90240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pantaloon"
+      performer: "Steve Mills"
+      person_id: "101558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Licetta"
+      performer: "Sue Ryan"
+      person_id: "101946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Susan Pearce"
+      person_id: "102157"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Fred Spielman"
+      person_id: "36644"
+    - department: "music"
+      role: "lyricist"
+      name: "Stanley Adams"
+      person_id: "100834"
+    - department: "direction"
+      role: "choreographer"
+      name: "Boots McKenna"
+      person_id: "12468"
+    - department: "design"
+      role: "costume designer"
+      name: "Lou Eisele"
+      person_id: "68881"
+    - department: "design"
+      role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "lighting designer"
+      name: "William Thomas Evans"
+      person_id: "111594"
+  producers:
+    - role: "producer (in association with)"
+      name: "Clayton Ashley"
+      person_id: "18923"
+    - role: "producer"
+      name: "J J Shubert"
+      person_id: "49550"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # A Lady Says Yes
@@ -34,8 +363,14 @@ sources:
 | Previewed from | — |
 | Closed | 1945-03-25 |
 | Performances | 87 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,10 +379,24 @@ sources:
 | Anthony Caufield | Arthur Maxwell |
 | Captain Gordon | Pittman Corry |
 | Christine | Christine Ayres |
-| Dancer | Albertina Horstmann, Alice Swanson, Eddie Miller, Eddie Wells, Helen Schmidt, Jack Allen, Jeanne Lewis, Joseph Paz, Lucas Aco, Madeleine Detry, Patricia Leith, Susan Pearce |
+| Dancer | Susan Pearce |
+| Dancer | Albertina Horstmann |
+| Dancer | Eddie Miller |
+| Dancer | Eddie Wells |
+| Dancer | Alice Swanson |
+| Dancer | Helen Schmidt |
+| Dancer | Jack Allen |
+| Dancer | Jeanne Lewis |
+| Dancer | Joseph Paz |
+| Dancer | Lucas Aco |
+| Dancer | Madeleine Detry |
+| Dancer | Patricia Leith |
 | Doctor | Jack Albertson |
 | Dr. Gaspare | Earl McDonald |
-| Ensemble | Candace Montgomery, Doris Brent, Fredi Sears, Jan Brooks |
+| Ensemble | Candace Montgomery |
+| Ensemble | Doris Brent |
+| Ensemble | Fredi Sears |
+| Ensemble | Jan Brooks |
 | First Nurse | Helena Le Berthon |
 | Ghisella | Carole Landis |
 | Hildegarde | Jacqueline Susann |
@@ -61,7 +410,11 @@ sources:
 | Second | Al Klein |
 | Second Nurse | Jackson Jordan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -91,24 +444,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | J J Shubert |
 | producer (in association with) | Clayton Ashley |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Clayton Ashley |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

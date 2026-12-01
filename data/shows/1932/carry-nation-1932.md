@@ -1,30 +1,390 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314602"
 title: "Carry Nation"
 slug: "carry-nation-1932"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1932-10-29"
-closing_date: null
-preview_date: null
-performances: 30
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Biltmore Theatre"
-  city: "New York"
-  id: "5199"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1932-10-29"
+  closing: null
+counts:
+  previews: null
+  performances: 30
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Biltmore Theatre"
+      city: "New York"
+      start: "1932-10-29"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Aunt Judy"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mayor of Kiowa"
+      performer: "Alfred Dalrymple"
+      person_id: "2904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor Washbrook"
+      performer: "Arthur C Morris"
+      person_id: "6893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sporting Girl"
+      performer: "Barbara O'Neil"
+      person_id: "8345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Woman With a Club"
+      performer: "Bela Axman"
+      person_id: "9014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Buddy De Loach"
+      person_id: "13415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Gloyd"
+      performer: "Byron McGrath"
+      person_id: "13644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "O.L. Day"
+      performer: "Charles E Arnt"
+      person_id: "16207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Brute"
+      performer: "Clarence E Smith"
+      person_id: "18607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Cain"
+      performer: "Daisy Belmore"
+      person_id: "20437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daniel Dent"
+      performer: "Donald Foster"
+      person_id: "24242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Hull"
+      performer: "Ernest Pollock"
+      person_id: "31559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carry Nation"
+      performer: "Esther Dale"
+      person_id: "31840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kiowan Youth"
+      performer: "Frank Thomas Jr."
+      person_id: "36013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis Sauerberger"
+      performer: "Frederick Kemp"
+      person_id: "36955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Gloyd"
+      performer: "Frieda Altman"
+      person_id: "37158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Campbell Moore"
+      performer: "Gertrude Garstin"
+      person_id: "40236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Landlord"
+      performer: "Harry Bellaver"
+      person_id: "43755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Sheriff"
+      performer: "Helen Huberth"
+      person_id: "45297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable Gano"
+      performer: "James Stewart"
+      person_id: "52180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator"
+      performer: "John F Morrissey"
+      person_id: "57420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Moore"
+      performer: "John Parrish"
+      person_id: "58303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mart Strong"
+      performer: "Joshua Logan"
+      person_id: "60363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leader of the Vigilantes"
+      performer: "Karl Swenson"
+      person_id: "61931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Klopp"
+      performer: "Katherine Emery"
+      person_id: "62246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Salesperson"
+      performer: "Kenneth Berry"
+      person_id: "63284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Nation"
+      performer: "Leslie Adams"
+      person_id: "66637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Whiskey Drinker"
+      performer: "Leslie Hunt"
+      person_id: "66702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sporting Girl"
+      performer: "Lillian Okun"
+      person_id: "67496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skoll"
+      performer: "Luther Williams"
+      person_id: "70261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. McHenty"
+      performer: "Mary Jeffery"
+      person_id: "75918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Noble"
+      performer: "Mildred Natwick"
+      person_id: "79839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Sicat"
+      performer: "Minna Adams"
+      person_id: "80255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Campbell"
+      performer: "Myron McCormick"
+      person_id: "83160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Skoll"
+      performer: "Nina Varesi"
+      person_id: "84987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chairman"
+      performer: "Robert Allen"
+      person_id: "93685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Woman With a Whip"
+      performer: "Roberta Hoskins"
+      person_id: "95060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kiowan Youth"
+      performer: "Rufus Peabody"
+      person_id: "96850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jailor"
+      performer: "Walter Eviston"
+      person_id: "109038"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Blanche Yurka"
+      person_id: "11886"
+    - department: "design"
+      role: "scenic designer"
+      name: "Charles Boss"
+      person_id: "15993"
+  producers:
+    - role: "producer"
+      name: "Arthur J Beckhard"
+      person_id: "7085"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Carry Nation (play)"
+  url: "https://en.wikipedia.org/wiki/Carry_Nation_%28play%29"
+  pageid: 45324682
+  match_score: 11
+  summary: "Carry Nation is an historical play by Frank McGrath about the temperance leader Carrie Nation. It ran on Broadway and starred American film actress Esther Dale in the title role."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Carry Nation
 
 *Original play · opened 29 October 1932 at the Biltmore Theatre, New York*
+
+## Summary
+
+Carry Nation is an historical play by Frank McGrath about the temperance leader Carrie Nation. It ran on Broadway and starred American film actress Esther Dale in the title role.
 
 ## Run
 
@@ -34,8 +394,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 30 |
-| Theatre | Biltmore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Biltmore Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -55,7 +421,8 @@ sources:
 | George Moore | John Parrish |
 | Jailor | Walter Eviston |
 | James Campbell | Myron McCormick |
-| Kiowan Youth | Frank Thomas Jr., Rufus Peabody |
+| Kiowan Youth | Frank Thomas Jr. |
+| Kiowan Youth | Rufus Peabody |
 | Landlord | Harry Bellaver |
 | Leader of the Vigilantes | Karl Swenson |
 | Louis Sauerberger | Frederick Kemp |
@@ -74,12 +441,21 @@ sources:
 | Sam | Buddy De Loach |
 | Senator | John F Morrissey |
 | Skoll | Luther Williams |
-| Sporting Girl | Barbara O'Neil, Lillian Okun |
+| Sporting Girl | Lillian Okun |
+| Sporting Girl | Barbara O'Neil |
 | The Mayor of Kiowa | Alfred Dalrymple |
 | The Woman With a Club | Bela Axman |
 | The Woman With a Whip | Roberta Hoskins |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -99,25 +475,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Arthur J Beckhard |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Frank McGrath |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Carry Nation (play)](https://en.wikipedia.org/wiki/Carry_Nation_%28play%29) (CC BY-SA).

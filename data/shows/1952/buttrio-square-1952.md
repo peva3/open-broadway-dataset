@@ -1,25 +1,522 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3746"
 title: "Buttrio Square"
 slug: "buttrio-square-1952"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1952-10-14"
-closing_date: "1952-10-18"
-preview_date: null
-performances: 7
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "New Century Theatre"
-  city: "New York"
-  id: "5223"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1952-10-14"
+  closing: "1952-10-18"
+counts:
+  previews: null
+  performances: 7
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "New Century Theatre"
+      city: "New York"
+      start: "1952-10-14"
+      end: "1952-10-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Corporal Gower"
+      performer: "Al Checco"
+      person_id: "1550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Alvin Beam"
+      person_id: "4085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Alvin Bean"
+      person_id: "4086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ann DeBella"
+      person_id: "5238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ann Needham"
+      person_id: "5373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ann Olchoff"
+      person_id: "5379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Babs Wood"
+      person_id: "8053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Barbara Karen"
+      person_id: "8272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Beatrice Ruth"
+      person_id: "8879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Bettina Dearborn"
+      person_id: "10440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pappa Mario"
+      performer: "Billy Gilbert"
+      person_id: "11521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norina"
+      performer: "Charlotte Jones"
+      person_id: "17320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Darryl Richards"
+      person_id: "21348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michelino"
+      performer: "David Kurlan"
+      person_id: "21940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Webster"
+      performer: "Donald Driver"
+      person_id: "24226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron D'Alessandro"
+      performer: "Ernest Sarracino"
+      person_id: "31575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Estelle Aza"
+      person_id: "31742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rocco"
+      performer: "Ferdinand Hilt"
+      person_id: "33667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Gene Holman"
+      person_id: "37962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "George Foster"
+      person_id: "38739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Whitfield"
+      performer: "George Reeder"
+      person_id: "39301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Greg O'Brien"
+      person_id: "41900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Henry Hamilton"
+      person_id: "46168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Henry Lawrence"
+      person_id: "46231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Iona Noble"
+      person_id: "48326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "James Capp"
+      person_id: "51308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "James MacCracken"
+      person_id: "51847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Poole"
+      performer: "James Tarbutton"
+      person_id: "52212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jan Scott"
+      person_id: "52430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emelia"
+      performer: "Jane Harven"
+      person_id: "52605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joan Morton"
+      person_id: "55989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joanne Spiller"
+      person_id: "56141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Burns"
+      performer: "\"i\" Joe Mantell"
+      person_id: "56400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joseph Tocci"
+      person_id: "60062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joyce Carol"
+      person_id: "60493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Steve Dickson"
+      performer: "Lawrence Brooks"
+      person_id: "65259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tabulator"
+      performer: "Leon Daniels"
+      person_id: "66190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Lewis Schaw"
+      person_id: "67057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lionel Ames"
+      person_id: "67894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marisa D'Alessandro"
+      performer: "Lois Hunt"
+      person_id: "68337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Loren Hightower"
+      person_id: "68541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marcella Dodge"
+      person_id: "72109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francesca"
+      performer: "Marie Gibson"
+      person_id: "73478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joan Wellington"
+      performer: "Marti Stevens"
+      person_id: "75197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Michael King"
+      person_id: "78851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Noella Pelloquin"
+      person_id: "85121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cassio"
+      performer: "Orville Sherman"
+      person_id: "86188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Rina Falcone"
+      person_id: "93418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Gilson"
+      person_id: "94153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Rudy Mattise"
+      person_id: "96821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sandra Zell"
+      person_id: "98524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Sara Bettis"
+      person_id: "98605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Terry Patterson"
+      performer: "Susan Johnson"
+      person_id: "102114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ted Thurston"
+      person_id: "103295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Vera Lee"
+      person_id: "106882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Padre"
+      performer: "Vincent Barbi"
+      person_id: "107391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant McKenzie"
+      performer: "Walter Black"
+      person_id: "108939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Zoya Leporsky"
+      person_id: "112641"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "composer"
+      name: "Fred Stamer"
+      person_id: "36646"
+    - department: "music"
+      role: "lyricist"
+      name: "Genovese"
+      person_id: "37883"
+    - department: "direction"
+      role: "director"
+      name: "Eugene Loring"
+      person_id: "32387"
+    - department: "design"
+      role: "costume designer"
+      name: "Sal Anthony"
+      person_id: "97829"
+    - department: "design"
+      role: "scenic designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Buttrio Square
@@ -34,8 +531,14 @@ sources:
 | Previewed from | — |
 | Closed | 1952-10-18 |
 | Performances | 7 |
-| Theatre | New Century Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | New Century Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,9 +547,27 @@ sources:
 | Baron D'Alessandro | Ernest Sarracino |
 | Captain Steve Dickson | Lawrence Brooks |
 | Cassio | Orville Sherman |
-| Child | Babs Wood, Barbara Karen, Darryl Richards |
+| Child | Darryl Richards |
+| Child | Babs Wood |
+| Child | Barbara Karen |
 | Corporal Gower | Al Checco |
-| Dancer | Alvin Beam, Alvin Bean, Ann Needham, Ann Olchoff, Bettina Dearborn, Estelle Aza, George Foster, Greg O'Brien, James Capp, Joan Morton, Lewis Schaw, Loren Hightower, Marcella Dodge, Rudy Mattise, Sandra Zell, Vera Lee, Zoya Leporsky |
+| Dancer | Bettina Dearborn |
+| Dancer | Vera Lee |
+| Dancer | Zoya Leporsky |
+| Dancer | Estelle Aza |
+| Dancer | George Foster |
+| Dancer | Alvin Beam |
+| Dancer | Alvin Bean |
+| Dancer | Greg O'Brien |
+| Dancer | James Capp |
+| Dancer | Ann Needham |
+| Dancer | Ann Olchoff |
+| Dancer | Joan Morton |
+| Dancer | Lewis Schaw |
+| Dancer | Loren Hightower |
+| Dancer | Marcella Dodge |
+| Dancer | Rudy Mattise |
+| Dancer | Sandra Zell |
 | Emelia | Jane Harven |
 | Francesca | Marie Gibson |
 | Joan Wellington | Marti Stevens |
@@ -61,11 +582,32 @@ sources:
 | Private Whitfield | George Reeder |
 | Rocco | Ferdinand Hilt |
 | Sergeant McKenzie | Walter Black |
-| Singer | Ann DeBella, Beatrice Ruth, Gene Holman, Henry Hamilton, Henry Lawrence, Iona Noble, James MacCracken, Jan Scott, Joanne Spiller, Joseph Tocci, Joyce Carol, Lionel Ames, Michael King, Noella Pelloquin, Rina Falcone, Robert Gilson, Sara Bettis, Ted Thurston |
+| Singer | Ted Thurston |
+| Singer | Gene Holman |
+| Singer | Henry Hamilton |
+| Singer | Henry Lawrence |
+| Singer | Iona Noble |
+| Singer | James MacCracken |
+| Singer | Ann DeBella |
+| Singer | Jan Scott |
+| Singer | Joanne Spiller |
+| Singer | Joseph Tocci |
+| Singer | Joyce Carol |
+| Singer | Lionel Ames |
+| Singer | Michael King |
+| Singer | Noella Pelloquin |
+| Singer | Beatrice Ruth |
+| Singer | Rina Falcone |
+| Singer | Robert Gilson |
+| Singer | Sara Bettis |
 | Tabulator | Leon Daniels |
 | Terry Patterson | Susan Johnson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -88,6 +630,18 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | costume designer | Sal Anthony |
 | scenic designer | Samuel Leve |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,18 +649,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Billy Gilbert |
 | source material (based on play) | Hal Cranton |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

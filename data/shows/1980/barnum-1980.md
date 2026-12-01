@@ -1,30 +1,332 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3382"
 title: "Barnum"
 slug: "barnum-1980"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1980-04-30"
-closing_date: "1982-05-16"
-preview_date: null
-performances: 854
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "St. James Theatre"
-  city: "New York"
-  id: "5077"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1980-04-30"
+  closing: "1982-05-16"
+counts:
+  previews: null
+  performances: 854
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "St. James Theatre (Broadway)"
+      city: "New York"
+      start: "1980-04-30"
+      end: "1982-05-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "White-Faced Clown"
+      performer: "Andy Teirstein"
+      person_id: "4910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Juggler"
+      performer: "Barbara Nadel"
+      person_id: "8336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pre-Show Entertainer"
+      performer: "Bradley Steven Fields"
+      person_id: "12621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pre-Show Entertainer"
+      performer: "Bruce Robertson"
+      person_id: "13238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Plate Balancer"
+      performer: "Catherine Carr"
+      person_id: "15334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sherwood Stratton"
+      performer: "Dirk Lumbard"
+      person_id: "23641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Bricklayer"
+      performer: "Edward T Jacobs"
+      person_id: "28330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chairy Barnum"
+      performer: "Glenn Close"
+      person_id: "40958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phineas Taylor Barnum"
+      performer: "Harvey Evans"
+      person_id: "44563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phineas Taylor Barnum"
+      performer: "Jim Dale"
+      person_id: "55467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pianist"
+      performer: "Karen Gustafson"
+      person_id: "61786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan B. Anthony"
+      performer: "Karen Trott"
+      person_id: "61847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amos Scudder"
+      performer: "Kelly Walters"
+      person_id: "63112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Thumb"
+      performer: "Leonard John Crofoot"
+      person_id: "66398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenny Lind"
+      performer: "Marianne Tatum"
+      person_id: "73293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joice Heth"
+      performer: "Mary Testa"
+      person_id: "76296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pianist"
+      performer: "Peter Phillips"
+      person_id: "89381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Aerialist"
+      performer: "Robbi Morgan"
+      person_id: "93641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Sherwood Stratton"
+      performer: "Sophie Schwab"
+      person_id: "100627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One Man Band"
+      performer: "Steven Michael Harris"
+      person_id: "101690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chairy Barnum"
+      performer: "SuEllen Estey"
+      person_id: "101894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chester Lyman"
+      performer: "Terrence V Mann"
+      person_id: "103499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joice Heth"
+      performer: "Terri White"
+      person_id: "103508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James A. Bailey"
+      performer: "William C Witter"
+      person_id: "110342"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Jeremy Stone"
+      person_id: "54757"
+    - department: "music"
+      role: "lyricist"
+      name: "Michael Stewart"
+      person_id: "79207"
+    - department: "music"
+      role: "musical director"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "direction"
+      role: "director"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "John Mineo"
+      person_id: "58173"
+    - department: "design"
+      role: "lighting designer"
+      name: "Craig Miller"
+      person_id: "19981"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "sound designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "hair designer"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "costume designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+  producers:
+    - role: "producer (in association with)"
+      name: "Irvin Feld"
+      person_id: "48705"
+    - role: "producer"
+      name: "Lois F Rosenfield"
+      person_id: "68320"
+  crew:
+    - role: "stage manager"
+      name: "Marc Schlackman"
+      person_id: "72054"
+    - role: "assistant stage manager"
+      name: "Michael Mann"
+      person_id: "78934"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Barnum (musical)"
+  url: "https://en.wikipedia.org/wiki/Barnum_%28musical%29"
+  pageid: 935493
+  match_score: 11
+  summary: "Barnum is an American musical with a book by Mark Bramble, lyrics by Michael Stewart, and music by Cy Coleman. It is based on the life of showman P. T. Barnum, covering the period from 1835 through 1880 in America and major cities of the world where Barnum took his performing companies. The production combines elements of traditional musical theater with the spectacle of the circus. The characters include jugglers, trapeze artists and clowns, as well as such real-life personalities as Jenny Lind and General Tom Thumb.\nThe original Broadway production ran for 854 performances and was followed by a London production, among others."
+  plot: "In the middle of the 19th century, Phineas Taylor (P.T.) Barnum introduces his circus acts as he stands in front of a tent, proclaiming (\"There Is a Sucker Born Ev'ry Minute\"). He loves spectacle and excitement, using hype and \"humbug\" to promote his exhibits. His wife Charity disagrees with his use of \"humbug\" but loves him and aims to keep him grounded. Barnum then introduces the oldest woman alive, Joice Heth, and thanks to some Barnum humbug she becomes a success (\"Thank God I'm Old\"). His wife Charity (\"Chairy\") urges him to get a job in a factory, but Barnum refuses (\"The Colors of My Life [Part One]\") and Charity wryly admits and accepts the disparity between their views (\"The Colors of My Life [Part Two]\"). Barnum enlists clowns to help in building a museum to house his attractions (with expected comical results) and it's up to Charity to encourage him to keep going (\"One Brick at a Time\"), with the result that \"everything about [his] museum was spectacular\" (\"Museum Song\"); however, the museum burns down accidentally. Barnum finds two new star attractions, Tom Thumb, who appears to advise that \"Bigger Isn't Better\", and Jumbo the elephant. Barnum then becomes manager of the famous Swedish opera singer Jenny Lind (\"Love Makes Such Fools of Us All\"). Barnum becomes enamored of her and sees the attraction of going on tour with her (\"Out There\"). He accompanies Jenny on tour, leaving Charity behind, as a marching band greets them (\"Come Follow the Band\"). Although all seems to be going well for Barnum, he finds that without Charity in his life he is miserable, and he decides to break ties with Jenny and return home to the woman he loves (\"Love Makes Such Fools of Us All [Reprise]\"). Upon his return to Charity, he promises to live the more sedate life she desires for him, in \"Black and White.\" After a failed stint running a clockworks factory and a failed attempt to build his own city, he turns to politics; when his campaign looks doomed to fail due to lack of interest, Charity realizes how important his talents and passion are in his life and allows him to inject color and life into his campaign. He is elected Mayor of Bridgeport, and the two of them recognize the value in each other's approach to life and how they complement one another (\"The Colors of My Life [Reprise]\"). Barnum is prepared to run for Senator, but his beloved Charity dies suddenly, leaving Barnum bereft and alone. When Barnum finds himself cheated of the Senatorial nomination by his political party, he laments his position, realizes that his talent for Humbug will never leave him and wishes to \"make it right, shoot a rocket, shine a light\" (\"Prince of Humbug\"). James Anthony Bailey arrives and offers him the chance to \"Join the Circus\". Initially resisting, he relents (thanks in part to Charity's two-headed coin, which she has used to humbug him throughout the show) and joins Bailey, and they form the famous circus Barnum and Bailey.\nIn \"a princely final attraction\", Barnum appears before the audience (\"The Final Event: There is a Sucker Born Ev'ry Minute\" [Reprise]\") and reflects on his past:\n\nOf course, that was a long time ago...and Joice Heth is gone and forgotten. And so's the American Museum...and the Living Whale...and Jennie Lind...and my poor Tom Thumb. And them reubens that came over on the Mayflower have gone to dust...and Tom Jefferson's a memory...and old Franklin's flown his last kite.  So my kind of Humbug's disappeared. Pity."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Barnum
 
 *Original musical · opened 30 April 1980 at the St. James Theatre (Broadway), New York*
+
+## Summary
+
+Barnum is an American musical with a book by Mark Bramble, lyrics by Michael Stewart, and music by Cy Coleman. It is based on the life of showman P. T. Barnum, covering the period from 1835 through 1880 in America and major cities of the world where Barnum took his performing companies. The production combines elements of traditional musical theater with the spectacle of the circus. The characters include jugglers, trapeze artists and clowns, as well as such real-life personalities as Jenny Lind and General Tom Thumb.
+The original Broadway production ran for 854 performances and was followed by a London production, among others.
 
 ## Run
 
@@ -34,34 +336,49 @@ sources:
 | Previewed from | — |
 | Closed | 1982-05-16 |
 | Performances | 854 |
-| Theatre | St. James Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | St. James Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Amos Scudder | Kelly Walters |
-| Chairy Barnum | Glenn Close, SuEllen Estey |
+| Chairy Barnum | SuEllen Estey |
+| Chairy Barnum | Glenn Close |
 | Chester Lyman | Terrence V Mann |
 | Chief Bricklayer | Edward T Jacobs |
 | James A. Bailey | William C Witter |
 | Jenny Lind | Marianne Tatum |
-| Joice Heth | Mary Testa, Terri White |
+| Joice Heth | Terri White |
+| Joice Heth | Mary Testa |
 | Lady Aerialist | Robbi Morgan |
 | Lady Juggler | Barbara Nadel |
 | Lady Plate Balancer | Catherine Carr |
 | Mrs. Sherwood Stratton | Sophie Schwab |
 | One Man Band | Steven Michael Harris |
-| Phineas Taylor Barnum | Harvey Evans, Jim Dale |
-| Pianist | Karen Gustafson, Peter Phillips |
-| Pre-Show Entertainer | Bradley Steven Fields, Bruce Robertson |
+| Phineas Taylor Barnum | Harvey Evans |
+| Phineas Taylor Barnum | Jim Dale |
+| Pianist | Karen Gustafson |
+| Pianist | Peter Phillips |
+| Pre-Show Entertainer | Bradley Steven Fields |
+| Pre-Show Entertainer | Bruce Robertson |
 | Sherwood Stratton | Dirk Lumbard |
 | Susan B. Anthony | Karen Trott |
 | Tom Thumb | Leonard John Crofoot |
 | White-Faced Clown | Andy Teirstein |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -109,6 +426,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Michael Mann |
 | stage manager | Marc Schlackman |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -119,17 +440,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Peter Feller Sr. |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In the middle of the 19th century, Phineas Taylor (P.T.) Barnum introduces his circus acts as he stands in front of a tent, proclaiming ("There Is a Sucker Born Ev'ry Minute"). He loves spectacle and excitement, using hype and "humbug" to promote his exhibits. His wife Charity disagrees with his use of "humbug" but loves him and aims to keep him grounded. Barnum then introduces the oldest woman alive, Joice Heth, and thanks to some Barnum humbug she becomes a success ("Thank God I'm Old"). His wife Charity ("Chairy") urges him to get a job in a factory, but Barnum refuses ("The Colors of My Life [Part One]") and Charity wryly admits and accepts the disparity between their views ("The Colors of My Life [Part Two]"). Barnum enlists clowns to help in building a museum to house his attractions (with expected comical results) and it's up to Charity to encourage him to keep going ("One Brick at a Time"), with the result that "everything about [his] museum was spectacular" ("Museum Song"); however, the museum burns down accidentally. Barnum finds two new star attractions, Tom Thumb, who appears to advise that "Bigger Isn't Better", and Jumbo the elephant. Barnum then becomes manager of the famous Swedish opera singer Jenny Lind ("Love Makes Such Fools of Us All"). Barnum becomes enamored of her and sees the attraction of going on tour with her ("Out There"). He accompanies Jenny on tour, leaving Charity behind, as a marching band greets them ("Come Follow the Band"). Although all seems to be going well for Barnum, he finds that without Charity in his life he is miserable, and he decides to break ties with Jenny and return home to the woman he loves ("Love Makes Such Fools of Us All [Reprise]"). Upon his return to Charity, he promises to live the more sedate life she desires for him, in "Black and White." After a failed stint running a clockworks factory and a failed attempt to build his own city, he turns to politics; when his campaign looks doomed to fail due to lack of interest, Charity realizes how important his talents and passion are in his life and allows him to inject color and life into his campaign. He is elected Mayor of Bridgeport, and the two of them recognize the value in each other's approach to life and how they complement one another ("The Colors of My Life [Reprise]"). Barnum is prepared to run for Senator, but his beloved Charity dies suddenly, leaving Barnum bereft and alone. When Barnum finds himself cheated of the Senatorial nomination by his political party, he laments his position, realizes that his talent for Humbug will never leave him and wishes to "make it right, shoot a rocket, shine a light" ("Prince of Humbug"). James Anthony Bailey arrives and offers him the chance to "Join the Circus". Initially resisting, he relents (thanks in part to Charity's two-headed coin, which she has used to humbug him throughout the show) and joins Bailey, and they form the famous circus Barnum and Bailey.
+In "a princely final attraction", Barnum appears before the audience ("The Final Event: There is a Sucker Born Ev'ry Minute" [Reprise]") and reflects on his past:
+
+Of course, that was a long time ago...and Joice Heth is gone and forgotten. And so's the American Museum...and the Living Whale...and Jennie Lind...and my poor Tom Thumb. And them reubens that came over on the Mayflower have gone to dust...and Tom Jefferson's a memory...and old Franklin's flown his last kite.  So my kind of Humbug's disappeared. Pity.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Barnum (musical)](https://en.wikipedia.org/wiki/Barnum_%28musical%29) (CC BY-SA).

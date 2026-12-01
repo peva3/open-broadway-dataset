@@ -1,25 +1,203 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321486"
 title: "A Murderer Among Us"
 slug: "a-murderer-among-us-1964"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1964-03-25"
-closing_date: "1964-03-25"
-preview_date: null
-performances: 1
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1964-03-25"
+  closing: "1964-03-25"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1964-03-25"
+      end: "1964-03-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Pertuiset"
+      performer: "Dana Elcar"
+      person_id: "20786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Maille"
+      performer: "Edith King"
+      person_id: "27110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marolles"
+      performer: "George S Irving"
+      person_id: "39347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mademoiselle Suisson"
+      performer: "Jane Hoffman"
+      person_id: "52617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Jon Richards"
+      person_id: "59059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louisette"
+      performer: "Lauri Peters"
+      person_id: "65168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor"
+      performer: "Loring Smith"
+      person_id: "68673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Mike Flanagan"
+      person_id: "79593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louisette"
+      performer: "Nancy Haywood"
+      person_id: "83497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerome Lahutte"
+      performer: "Pierre Olaf"
+      person_id: "90181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Birgasse"
+      performer: "Severn Darden"
+      person_id: "99360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cabouche"
+      performer: "Tom Bosley"
+      person_id: "105302"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Paul Reif"
+      person_id: "87935"
+    - department: "direction"
+      role: "director"
+      name: "Sam Wanamaker"
+      person_id: "98223"
+    - department: "design"
+      role: "lighting designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "costume designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+  producers:
+    - role: "producer"
+      name: "Jeff Britton"
+      person_id: "54147"
+    - role: "producer (in association with)"
+      name: "Nan Lawrence"
+      person_id: "83364"
+  crew:
+    - role: "production stage manager"
+      name: "Joseph Brownstone"
+      person_id: "59445"
+    - role: "stage manager"
+      name: "Mike Flanagan"
+      person_id: "79593"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # A Murderer Among Us
@@ -34,8 +212,14 @@ sources:
 | Previewed from | — |
 | Closed | 1964-03-25 |
 | Performances | 1 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,15 +228,21 @@ sources:
 | Birgasse | Severn Darden |
 | Cabouche | Tom Bosley |
 | Jerome Lahutte | Pierre Olaf |
-| Louisette | Lauri Peters, Nancy Haywood |
+| Louisette | Lauri Peters |
+| Louisette | Nancy Haywood |
 | Madame Maille | Edith King |
 | Mademoiselle Suisson | Jane Hoffman |
 | Marolles | George S Irving |
 | Mayor | Loring Smith |
 | Pertuiset | Dana Elcar |
-| Policeman | Jon Richards, Mike Flanagan |
+| Policeman | Jon Richards |
+| Policeman | Mike Flanagan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -88,23 +278,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Joseph Brownstone |
 | stage manager | Mike Flanagan |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Yves Jamiaque |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

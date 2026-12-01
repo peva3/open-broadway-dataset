@@ -1,30 +1,562 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4673"
 title: "The Frogs"
 slug: "the-frogs-2004"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2004-07-22"
-closing_date: "2004-10-10"
-preview_date: null
-performances: 92
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2004-07-22"
+  closing: "2004-10-10"
+counts:
+  previews: null
+  performances: 92
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "2004-07-22"
+      end: "2004-10-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Handmaiden Charisma"
+      performer: "Bryn Dowling"
+      person_id: "13338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herakles"
+      performer: "Burke Moses"
+      person_id: "13499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Bernard Shaw"
+      performer: "Daniel Davis"
+      person_id: "20897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Lowenstein"
+      person_id: "22010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eric Michael Gillett"
+      person_id: "31208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shavian"
+      performer: "Francesca Harper"
+      person_id: "34908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "James Brown III"
+      person_id: "51260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jay Brian Winnick"
+      person_id: "53250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of Pluto's Hellraisers"
+      performer: "Jessica Howard"
+      person_id: "55169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joanne Manning"
+      person_id: "56135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charon / Aekos"
+      performer: "John Byner"
+      person_id: "57007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ariadne"
+      performer: "Kathy Voytko"
+      person_id: "62738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kenway Hon Wai+K+Kua"
+      person_id: "63532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fire Belly Bouncing Frog"
+      performer: "Luke Longacre"
+      person_id: "70166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shavian"
+      performer: "Meg Gillentine"
+      person_id: "77941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mia Price"
+      person_id: "78383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Shakespeare"
+      performer: "Michael Siberry"
+      person_id: "79178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of Pluto's Hellraisers"
+      performer: "Naomi Kakuk"
+      person_id: "83673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dionysos"
+      performer: "Nathan Lane"
+      person_id: "83930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pluto"
+      performer: "Peter Bartlett"
+      person_id: "89015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virilla"
+      performer: "Pia C Glenn"
+      person_id: "90132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shavian"
+      performer: "Rebecca Eichenberger"
+      person_id: "91861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rod Harrelson"
+      person_id: "95256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Xanthias"
+      performer: "Roger Bart"
+      person_id: "95350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fire Belly Bouncing Frog"
+      performer: "Ryan L Ball"
+      person_id: "97540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Steve Wilson"
+      person_id: "101609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Timothy Gulan"
+      person_id: "105060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tyler Hanes"
+      person_id: "106344"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "associate conductor"
+      name: "Annbritt duChateau"
+      person_id: "5767"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Glen Kelly"
+      person_id: "40925"
+    - department: "music"
+      role: "orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "composer (additional)"
+      name: "Michael Feingold"
+      person_id: "78655"
+    - department: "music"
+      role: "musical director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "lyricist (additional)"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "direction"
+      role: "lct director of marketing"
+      name: "Andrew Flatt"
+      person_id: "4698"
+    - department: "direction"
+      role: "lct director of development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "assistant director"
+      name: "Scott Bishop"
+      person_id: "98936"
+    - department: "direction"
+      role: "choreographer"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Tara Young"
+      person_id: "103093"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Anthony Smolenski"
+      person_id: "6266"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "poster designer"
+      name: "Frank Verlizzo"
+      person_id: "36044"
+    - department: "design"
+      role: "scenic designer"
+      name: "Giles Cadle"
+      person_id: "40539"
+    - department: "design"
+      role: "special effects designer"
+      name: "Gregory Meeh"
+      person_id: "41991"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "puppet designer"
+      name: "Martin P Robinson"
+      person_id: "75331"
+    - department: "design"
+      role: "make-up designer"
+      name: "Melissa Silver"
+      person_id: "78117"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Robert John Andrusko"
+      person_id: "94313"
+    - department: "design"
+      role: "sound designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Tom Beall"
+      person_id: "105292"
+    - department: "design"
+      role: "costume designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (in association with)"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "lct musical theatre associate producer"
+      name: "Ira Weitzman"
+      person_id: "48377"
+  crew:
+    - role: "lct production manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "assistant stage manager"
+      name: "Scott Taylor Rollison"
+      person_id: "99072"
+    - role: "stage manager"
+      name: "Thom Widmann"
+      person_id: "104316"
+  orchestra:
+    - instrument: "bass trombone"
+      performer: "Dean Plank"
+      person_id: "22588"
+      chair: null
+    - instrument: "cello"
+      performer: "Deborah Sepe"
+      person_id: "22711"
+      chair: null
+    - instrument: "first trumpet"
+      performer: "Dominic Derasse"
+      person_id: "23873"
+      chair: null
+    - instrument: "second clarinet"
+      performer: "Eric Weidman"
+      person_id: "31282"
+      chair: null
+    - instrument: "second bassoon"
+      performer: "Gili Sharett"
+      person_id: "40546"
+      chair: null
+    - instrument: "harp"
+      performer: "Jennifer Hoult"
+      person_id: "54543"
+      chair: null
+    - instrument: "bass"
+      performer: "John Beal"
+      person_id: "56869"
+      chair: null
+    - instrument: "first clarinet"
+      performer: "Les Scott"
+      person_id: "66611"
+      chair: null
+    - instrument: "second trombone"
+      performer: "Mike Boschen"
+      person_id: "79572"
+      chair: null
+    - instrument: "violin"
+      performer: "Mineko Yajima"
+      person_id: "80233"
+      chair: null
+    - instrument: "drums and percussion"
+      performer: "Paul Pizutti"
+      person_id: "87913"
+      chair: null
+    - instrument: "second trumpet"
+      performer: "Phil Granger"
+      person_id: "89578"
+      chair: null
+    - instrument: "viola"
+      performer: "Richard Brice"
+      person_id: "92553"
+      chair: null
+    - instrument: "first trombone"
+      performer: "Richard Clark"
+      person_id: "92599"
+      chair: null
+    - instrument: "percussion"
+      performer: "Thad Wheeler"
+      person_id: "103634"
+      chair: null
+    - instrument: "first bassoon"
+      performer: "Tom Sefcovic"
+      person_id: "105607"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2004-06-27"
+  last_week: "2004-10-10"
+  weeks: 16
+  total_gross: 7691480
+  total_attendance: 117040
+  total_performances: 92
+  average_ticket: 65.72
+  average_capacity_pct: 89.2
+  best_week: "2004-08-08"
+  best_week_gross: 629110
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2004-06-27"
+      gross: 312750
+      attendance: 6071
+      capacity_pct: 96.64
+      performances: 0
+    - week: "2004-07-04"
+      gross: 419222
+      attendance: 8078
+      capacity_pct: 96.9
+      performances: 0
+    - week: "2004-07-11"
+      gross: 455826
+      attendance: 8100
+      capacity_pct: 97.17
+      performances: 0
+    - week: "2004-07-18"
+      gross: 457753
+      attendance: 8112
+      capacity_pct: 97.31
+      performances: 0
+    - week: "2004-07-25"
+      gross: 475716
+      attendance: 7365
+      capacity_pct: 88.35
+      performances: 4
+    - week: "2004-08-01"
+      gross: 596162
+      attendance: 8096
+      capacity_pct: 97.12
+      performances: 8
+    - week: "2004-08-08"
+      gross: 629110
+      attendance: 8124
+      capacity_pct: 97.46
+      performances: 8
+    - week: "2004-08-15"
+      gross: 575116
+      attendance: 7882
+      capacity_pct: 94.55
+      performances: 8
+    - week: "2004-08-22"
+      gross: 553056
+      attendance: 7549
+      capacity_pct: 90.56
+      performances: 8
+    - week: "2004-08-29"
+      gross: 442899
+      attendance: 6164
+      capacity_pct: 73.94
+      performances: 8
+    - week: "2004-09-05"
+      gross: 383814
+      attendance: 5556
+      capacity_pct: 66.65
+      performances: 8
+    - week: "2004-09-12"
+      gross: 432657
+      attendance: 6361
+      capacity_pct: 76.31
+      performances: 8
+    - week: "2004-09-19"
+      gross: 468577
+      attendance: 7197
+      capacity_pct: 86.34
+      performances: 8
+    - week: "2004-09-26"
+      gross: 483082
+      attendance: 7538
+      capacity_pct: 90.43
+      performances: 8
+    - week: "2004-10-03"
+      gross: 491948
+      attendance: 7349
+      capacity_pct: 88.16
+      performances: 8
+    - week: "2004-10-10"
+      gross: 513792
+      attendance: 7498
+      capacity_pct: 90.0
+      performances: 8
+wikipedia:
+  title: "The Frogs (musical)"
+  url: "https://en.wikipedia.org/wiki/The_Frogs_%28musical%29"
+  pageid: 3558994
+  match_score: 13
+  summary: "The Frogs is a musical \"freely adapted\" by Stephen Sondheim and Burt Shevelove from The Frogs, an Ancient Greek comedy by Aristophanes. In the musical, Dionysos, despairing of the quality of living dramatists, travels to Hades to bring George Bernard Shaw back from the dead. William Shakespeare competes with Shaw for the title of best playwright, which he wins. Dionysos brings Shakespeare back to the world of the living in the hope that art can save civilization.\nThe musical was originally performed in Yale University's gymnasium's swimming pool in 1974. The show was produced on Broadway in 2004 with the book revised by Nathan Lane and the score expanded by Sondheim. This version was revived in London in 2017 and 2025."
+  plot: "The show opens with two \"actors,\" played by the same actors as the main characters of the play but considered different in the libretto, discussing which play they should perform. One actor suggests \"the one about the man who kills his father and sleeps with his mother\", but the other actor is in too good a mood for tragedy and they decide to perform a comedy instead. However, before they can perform, they must make an invocation: dedicating the performance to the theatre gods, and instructing the audience how to behave (\"Invocation and Instructions to the Audience\"). Just as they are about to further delay the action, the Chorus enters demanding the actors begin.\nThe Actors return as Dionysos, god of wine and drama, and his slave Xanthias. Dionysos is in despair about the state of the world, and has decided to travel to Hades to bring back the great writer George Bernard Shaw, who Dionysos believes will speak to society and help with its problems (\"It Is Time We Start Our Journey\") (\"I Love to Travel\"). His first stop is at the house of his half-brother Heracles to gain advice on how to enter Hades. Heracles says that Dionysos should don a lion-skin and pretend to be Heracles, and instructs the rather weak-willed god in proper heroic behaviour (\"Dress Big\"). The lesson seems to take, although Dionysos soon reverts to his old self. Heracles also warns them of the Frogs, dangerous creatures who live on the River Styx and are terrified of change.\nThe pair travel to the Styx (\"I Love to Travel (Reprise)\"), where they meet the severely depressive ferryman, Charon (\"All Aboard\"). Charon agrees to take Xanthias and Dionysos to the Underworld, and claims that there are no Frogs on the river. Traveling on the River, Dionysos recounts the (mythologically accurate) story of his deceased wife Ariadne (\"On The River Styx\"). When he took her to Mount Olympus to marry her, she was worried that she could not compare to the Olympian gods, he made her a crown of stars to help her look like a goddess. However, as she was only a mortal, she died soon afterwards, and Dionysos threw her crown back into the sky. He says he is glad that there are no stars in Hell (\"Ariadne\").\nLater that night, Dionysos is awoken by a cry of \"brek-ek-ek-ek!\" He soon works out that the Frogs have come; they drag him out of the boat and tempt him into a life of frogdom, hopping around without any cares or worries (\"The Frogs\"). Although Dionysos is briefly rescued by Xanthias, the Frogs return while Xanthias is distracted, and drag Dionysos back into the water.\n\nDionysos climbs back on the boat drenched and covered with weeds, still quivering from his horrible confrontation with the frogs. Undaunted, Charon steers them to the dock, where Dionysos and Xanthias disembark. They run into Dionysian worshipers (\"Hymn to Dionysos\"), but Xanthias reminds Dionysos of their mission, and they continue to the Palace of Pluto.\nAeakos, keeper of the keys to the palace, sees Dionysos in his Heracles disguise and vows vengeance on the god who slew the three-headed watchdog of Hades. At the urging of Dionysos, Xanthias dons the Heracles suit, and they encounter Charisma, the beautiful handmaiden to Persephone. Mistaking Xanthias for Heracles, she invites him to a sensuous bath in hippopotamus milk. Tantalized, Dionysos takes back the lion skin and encounters Virilla, Queen of the Amazons, who accuses him (Dionysos, again dressed as Heracles) of stealing the girdle of her leader Hippolyte.\nAt the height of all the confusion, Pluto enters, surrounded by the flames of Hades. Dionysos sheds his Heracles disguise, and Pluto welcomes the god with open arms, disabusing him of the misconception that Hades is a dangerous place (\"Hades\").\nDionysos tells Pluto of his plan to bring Shaw back to earth, and Pluto reveals that all the dead playwrights are banqueting at his palace at that very moment. As Pluto and Dionysos discuss the dire situation on Earth, the Greek Chorus offers ironic commentary …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Frogs
 
 *Original musical · opened 22 July 2004 at the Vivian Beaumont Theatre, New York*
+
+## Summary
+
+The Frogs is a musical "freely adapted" by Stephen Sondheim and Burt Shevelove from The Frogs, an Ancient Greek comedy by Aristophanes. In the musical, Dionysos, despairing of the quality of living dramatists, travels to Hades to bring George Bernard Shaw back from the dead. William Shakespeare competes with Shaw for the title of best playwright, which he wins. Dionysos brings Shakespeare back to the world of the living in the hope that art can save civilization.
+The musical was originally performed in Yale University's gymnasium's swimming pool in 1974. The show was produced on Broadway in 2004 with the book revised by Nathan Lane and the score expanded by Sondheim. This version was revived in London in 2017 and 2025.
 
 ## Run
 
@@ -34,8 +566,14 @@ sources:
 | Previewed from | — |
 | Closed | 2004-10-10 |
 | Performances | 92 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,20 +582,37 @@ sources:
 | Ariadne | Kathy Voytko |
 | Charon / Aekos | John Byner |
 | Dionysos | Nathan Lane |
-| Ensemble | David Lowenstein, Jay Brian Winnick, Kenway Hon Wai+K+Kua, Rod Harrelson, Steve Wilson, Tyler Hanes |
-| Fire Belly Bouncing Frog | Luke Longacre, Ryan L Ball |
+| Ensemble | Steve Wilson |
+| Ensemble | Tyler Hanes |
+| Ensemble | David Lowenstein |
+| Ensemble | Jay Brian Winnick |
+| Ensemble | Kenway Hon Wai+K+Kua |
+| Ensemble | Rod Harrelson |
+| Fire Belly Bouncing Frog | Luke Longacre |
+| Fire Belly Bouncing Frog | Ryan L Ball |
 | George Bernard Shaw | Daniel Davis |
 | Handmaiden Charisma | Bryn Dowling |
 | Herakles | Burke Moses |
-| One of Pluto's Hellraisers | Jessica Howard, Naomi Kakuk |
-| Performer | Eric Michael Gillett, James Brown III, Joanne Manning, Mia Price, Timothy Gulan |
+| One of Pluto's Hellraisers | Jessica Howard |
+| One of Pluto's Hellraisers | Naomi Kakuk |
+| Performer | Timothy Gulan |
+| Performer | Eric Michael Gillett |
+| Performer | James Brown III |
+| Performer | Joanne Manning |
+| Performer | Mia Price |
 | Pluto | Peter Bartlett |
-| Shavian | Francesca Harper, Meg Gillentine, Rebecca Eichenberger |
+| Shavian | Francesca Harper |
+| Shavian | Meg Gillentine |
+| Shavian | Rebecca Eichenberger |
 | Virilla | Pia C Glenn |
 | William Shakespeare | Michael Siberry |
 | Xanthias | Roger Bart |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -161,16 +716,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on play) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | special effects associate | Patrick M Boyd |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 16 |
+| First report | 2004-06-27 |
+| Last report | 2004-10-10 |
+| Total gross | $7,691,480 |
+| Paid attendance | 117,040 |
+| Reported performances | 92 |
+| Average ticket | $65.72 |
+| Average capacity | 89.2% |
+| Best week | 2004-08-08 · $629,110 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The show opens with two "actors," played by the same actors as the main characters of the play but considered different in the libretto, discussing which play they should perform. One actor suggests "the one about the man who kills his father and sleeps with his mother", but the other actor is in too good a mood for tragedy and they decide to perform a comedy instead. However, before they can perform, they must make an invocation: dedicating the performance to the theatre gods, and instructing the audience how to behave ("Invocation and Instructions to the Audience"). Just as they are about to further delay the action, the Chorus enters demanding the actors begin.
+The Actors return as Dionysos, god of wine and drama, and his slave Xanthias. Dionysos is in despair about the state of the world, and has decided to travel to Hades to bring back the great writer George Bernard Shaw, who Dionysos believes will speak to society and help with its problems ("It Is Time We Start Our Journey") ("I Love to Travel"). His first stop is at the house of his half-brother Heracles to gain advice on how to enter Hades. Heracles says that Dionysos should don a lion-skin and pretend to be Heracles, and instructs the rather weak-willed god in proper heroic behaviour ("Dress Big"). The lesson seems to take, although Dionysos soon reverts to his old self. Heracles also warns them of the Frogs, dangerous creatures who live on the River Styx and are terrified of change.
+The pair travel to the Styx ("I Love to Travel (Reprise)"), where they meet the severely depressive ferryman, Charon ("All Aboard"). Charon agrees to take Xanthias and Dionysos to the Underworld, and claims that there are no Frogs on the river. Traveling on the River, Dionysos recounts the (mythologically accurate) story of his deceased wife Ariadne ("On The River Styx"). When he took her to Mount Olympus to marry her, she was worried that she could not compare to the Olympian gods, he made her a crown of stars to help her look like a goddess. However, as she was only a mortal, she died soon afterwards, and Dionysos threw her crown back into the sky. He says he is glad that there are no stars in Hell ("Ariadne").
+Later that night, Dionysos is awoken by a cry of "brek-ek-ek-ek!" He soon works out that the Frogs have come; they drag him out of the boat and tempt him into a life of frogdom, hopping around without any cares or worries ("The Frogs"). Although Dionysos is briefly rescued by Xanthias, the Frogs return while Xanthias is distracted, and drag Dionysos back into the water.
+
+Dionysos climbs back on the boat drenched and covered with weeds, still quivering from his horrible confrontation with the frogs. Undaunted, Charon steers them to the dock, where Dionysos and Xanthias disembark. They run into Dionysian worshipers ("Hymn to Dionysos"), but Xanthias reminds Dionysos of their mission, and they continue to the Palace of Pluto.
+Aeakos, keeper of the keys to the palace, sees Dionysos in his Heracles disguise and vows vengeance on the god who slew the three-headed watchdog of Hades. At the urging of Dionysos, Xanthias dons the Heracles suit, and they encounter Charisma, the beautiful handmaiden to Persephone. Mistaking Xanthias for Heracles, she invites him to a sensuous bath in hippopotamus milk. Tantalized, Dionysos takes back the lion skin and encounters Virilla, Queen of the Amazons, who accuses him (Dionysos, again dressed as Heracles) of stealing the girdle of her leader Hippolyte.
+At the height of all the confusion, Pluto enters, surrounded by the flames of Hades. Dionysos sheds his Heracles disguise, and Pluto welcomes the god with open arms, disabusing him of the misconception that Hades is a dangerous place ("Hades").
+Dionysos tells Pluto of his plan to bring Shaw back to earth, and Pluto reveals that all the dead playwrights are banqueting at his palace at that very moment. As Pluto and Dionysos discuss the dire situation on Earth, the Greek Chorus offers ironic commentary …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Frogs (musical)](https://en.wikipedia.org/wiki/The_Frogs_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

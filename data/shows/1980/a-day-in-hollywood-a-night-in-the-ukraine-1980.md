@@ -1,30 +1,251 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4196"
 title: "A Day in Hollywood / A Night in the Ukraine"
 slug: "a-day-in-hollywood-a-night-in-the-ukraine-1980"
+aliases:
+  - "A Day In Hollywood, A Night In The Ukraine (London title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1980-05-01"
-closing_date: "1981-09-27"
-preview_date: null
-performances: 588
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1980-05-01"
+  closing: "1981-09-27"
+counts:
+  previews: null
+  performances: 588
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1980-05-01"
+      end: "1981-09-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sascha"
+      performer: "Albert Stephenson"
+      person_id: "2251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Day in Hollywood Ensemble"
+      performer: "Celia Tackaberry"
+      person_id: "15736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Serge B. Samovar"
+      performer: "David Garrison"
+      person_id: "21761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Frank Lazarus"
+      person_id: "35670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Day in Hollywood Ensemble"
+      performer: "Jack Magradey"
+      person_id: "50451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Masha"
+      performer: "Karen Harvey"
+      person_id: "61787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Day in Hollywood\" Ensemble"
+      performer: "Kate Draper"
+      person_id: "62024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Day in Hollywood Ensemble"
+      performer: "Mitchell Greenberg"
+      person_id: "81192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Day in Hollywood\" Ensemble"
+      performer: "Niki Harris"
+      person_id: "84835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Day in Hollywood\" Ensemble"
+      performer: "Peggy Hewett"
+      person_id: "88582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Priscilla Lopez"
+      person_id: "90430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "\"i\" Stephen James"
+      person_id: "101298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nina"
+      performer: "Tudi Roach"
+      person_id: "106297"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Frank Lazarus"
+      person_id: "35670"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Wally Harper"
+      person_id: "108876"
+    - department: "direction"
+      role: "choreographer (co-choreographer)"
+      name: "Thommie Walsh"
+      person_id: "104833"
+    - department: "direction"
+      role: "choreographer"
+      name: "Tommy Tune"
+      person_id: "105772"
+    - department: "design"
+      role: "lighting designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "make-up designer"
+      name: "Joe Cranzano"
+      person_id: "56281"
+    - department: "design"
+      role: "costume designer"
+      name: "Michel Stuart"
+      person_id: "79367"
+    - department: "design"
+      role: "sound designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "William Sohmer"
+      person_id: "111519"
+  producers:
+    - role: "producer"
+      name: "Hildy Parks"
+      person_id: "47057"
+    - role: "associate producer"
+      name: "Philip M Getter"
+      person_id: "89781"
+  crew:
+    - role: "stage manager"
+      name: "Christopher A Cohen"
+      person_id: "17997"
+    - role: "assistant stage manager"
+      name: "Jack Magradey"
+      person_id: "50451"
+    - role: "production stage manager"
+      name: "Thomas Kelly"
+      person_id: "104583"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "A Day in Hollywood / A Night in the Ukraine"
+  url: "https://en.wikipedia.org/wiki/A_Day_in_Hollywood_/_A_Night_in_the_Ukraine"
+  pageid: 7371111
+  match_score: 7
+  summary: "A Day in Hollywood / A Night in the Ukraine is a musical comedy consisting of two essentially independent one-act plays, with a book and lyrics by Dick Vosburgh and music by Frank Lazarus.  Additionally, songs by other composers are incorporated into the score. The musical premiered in the West End and then ran on Broadway."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # A Day in Hollywood / A Night in the Ukraine
 
 *Original musical · opened 01 May 1980 at the John Golden Theatre, New York*
+
+## Summary
+
+A Day in Hollywood / A Night in the Ukraine is a musical comedy consisting of two essentially independent one-act plays, with a book and lyrics by Dick Vosburgh and music by Frank Lazarus.  Additionally, songs by other composers are incorporated into the score. The musical premiered in the West End and then ran on Broadway.
 
 ## Run
 
@@ -34,22 +255,38 @@ sources:
 | Previewed from | — |
 | Closed | 1981-09-27 |
 | Performances | 588 |
-| Theatre | John Golden Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| "A Day in Hollywood" Ensemble | Kate Draper, Niki Harris, Peggy Hewett |
-| A Day in Hollywood Ensemble | Celia Tackaberry, Jack Magradey, Mitchell Greenberg |
+| "A Day in Hollywood" Ensemble | Kate Draper |
+| "A Day in Hollywood" Ensemble | Niki Harris |
+| "A Day in Hollywood" Ensemble | Peggy Hewett |
+| A Day in Hollywood Ensemble | Celia Tackaberry |
+| A Day in Hollywood Ensemble | Jack Magradey |
+| A Day in Hollywood Ensemble | Mitchell Greenberg |
 | Masha | Karen Harvey |
 | Nina | Tudi Roach |
-| Performer | "i" Stephen James, Frank Lazarus, Priscilla Lopez |
+| Performer | "i" Stephen James |
+| Performer | Frank Lazarus |
+| Performer | Priscilla Lopez |
 | Sascha | Albert Stephenson |
 | Serge B. Samovar | David Garrison |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -98,6 +335,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Thomas Kelly |
 | stage manager | Christopher A Cohen |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -115,17 +356,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Joseph Monaco |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Day in Hollywood / A Night in the Ukraine](https://en.wikipedia.org/wiki/A_Day_in_Hollywood_/_A_Night_in_the_Ukraine) (CC BY-SA).

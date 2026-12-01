@@ -1,30 +1,316 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11399"
 title: "The Constant Wife"
 slug: "the-constant-wife-2005"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2005-06-16"
-closing_date: "2005-08-21"
-preview_date: null
-performances: 77
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "American Airlines Theatre"
-  city: "New York"
-  id: "5013"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2005-06-16"
+  closing: "2005-08-21"
+counts:
+  previews: null
+  performances: 77
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "American Airlines Theatre"
+      city: "New York"
+      start: "2005-06-16"
+      end: "2005-08-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Bentley"
+      performer: "Denis Holmes"
+      person_id: "22939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha Culver"
+      performer: "Enid Graham"
+      person_id: "31029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernard Kersal"
+      performer: "John Dossett"
+      person_id: "57296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mortimer Durham"
+      performer: "John Ellison+Conlee"
+      person_id: "57384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constance Middleton"
+      performer: "Kate Burton"
+      person_id: "62001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara Fawcett"
+      performer: "Kathleen McNenny"
+      person_id: "62526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie-Louise Durham"
+      performer: "Kathryn Meisle"
+      person_id: "62662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara Fawcett"
+      performer: "Lucy Martin"
+      person_id: "70037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Culver"
+      performer: "Lynn Redgrave"
+      person_id: "70465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Middleton, F.R.C.S."
+      performer: "Michael Cumpsty"
+      person_id: "78564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha Culver"
+      performer: "Tara Falk"
+      person_id: "103078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Middleton, F.R.C.S."
+      performer: "Tony Carlin"
+      person_id: "105855"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (original music)"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "assistant director"
+      name: "Kip Fagan"
+      person_id: "63895"
+    - department: "direction"
+      role: "director"
+      name: "Mark Brokaw"
+      person_id: "74594"
+    - department: "direction"
+      role: "roundabout associate artistic director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "design"
+      role: "scenic designer"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Dennis Ballard"
+      person_id: "22999"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Elizabeth Gaines"
+      person_id: "29574"
+    - department: "design"
+      role: "lighting designer"
+      name: "Mary Louise Geiger"
+      person_id: "76014"
+    - department: "design"
+      role: "costume designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Warren Karp"
+      person_id: "109519"
+  producers:
+    - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "stage manager"
+      name: "Leslie C Lyter"
+      person_id: "66664"
+    - role: "production stage manager"
+      name: "Lisa Buxbaum"
+      person_id: "67966"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2005-05-29"
+  last_week: "2005-08-21"
+  weeks: 13
+  total_gross: 3365506
+  total_attendance: 63263
+  total_performances: 77
+  average_ticket: 53.2
+  average_capacity_pct: 85.4
+  best_week: "2005-07-17"
+  best_week_gross: 295143
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2005-05-29"
+      gross: 117381
+      attendance: 2496
+      capacity_pct: 84.32
+      performances: 0
+    - week: "2005-06-05"
+      gross: 233597
+      attendance: 4767
+      capacity_pct: 80.52
+      performances: 0
+    - week: "2005-06-12"
+      gross: 248327
+      attendance: 4923
+      capacity_pct: 83.16
+      performances: 0
+    - week: "2005-06-19"
+      gross: 218482
+      attendance: 4154
+      capacity_pct: 70.17
+      performances: 5
+    - week: "2005-06-26"
+      gross: 270728
+      attendance: 5138
+      capacity_pct: 86.79
+      performances: 8
+    - week: "2005-07-03"
+      gross: 274433
+      attendance: 5269
+      capacity_pct: 89.0
+      performances: 8
+    - week: "2005-07-10"
+      gross: 282853
+      attendance: 5385
+      capacity_pct: 90.96
+      performances: 8
+    - week: "2005-07-17"
+      gross: 295143
+      attendance: 5292
+      capacity_pct: 89.39
+      performances: 8
+    - week: "2005-07-24"
+      gross: 275081
+      attendance: 4923
+      capacity_pct: 83.16
+      performances: 8
+    - week: "2005-07-31"
+      gross: 279634
+      attendance: 4988
+      capacity_pct: 84.26
+      performances: 8
+    - week: "2005-08-07"
+      gross: 290224
+      attendance: 5135
+      capacity_pct: 86.74
+      performances: 8
+    - week: "2005-08-14"
+      gross: 285894
+      attendance: 5348
+      capacity_pct: 90.34
+      performances: 8
+    - week: "2005-08-21"
+      gross: 293729
+      attendance: 5445
+      capacity_pct: 91.98
+      performances: 8
+wikipedia:
+  title: "The Constant Wife"
+  url: "https://en.wikipedia.org/wiki/The_Constant_Wife"
+  pageid: 2617237
+  match_score: 4
+  summary: "The Constant Wife, a play written in 1926 by W. Somerset Maugham, is a comedy whose modern and amusing take on marriage and infidelity gives a quick-witted, alternative view on how to deal with an extramarital affair.\nA \"sparkling comedy of ill manners\", The Constant Wife features the resourceful and charming Constance Middleton, who has long known that her husband had been having an affair with her best friend, Marie-Louise. When the affair is publicly acknowledged, rather than reprimanding or divorcing him, she embraces the opportunity to create an independent life, starting a new job, paying her husband for room and board, and taking on her own lover.\nThe Constant Wife was later published for general sale in April 1927."
+  plot: "Called one of Maugham's \"most clever and captivating creations\", Constance is the calm, intelligent, and self-possessed wife of John Middleton, a successful London doctor. Knowing full well of her husband's infidelity with her best friend Marie-Louise, Constance purposefully pretends that she has no idea of the affair. When Marie-Louise's jealous husband publicly confronts Constance about their spouses' affair, Constance protects both her husband and Marie-Louise by cleverly lying to disprove his evidence. She later reveals to her family that she has known of the affair all along, and further confounds them by demonstrating a total lack of sentiment on the subject of matrimony. Resolving to establish her own economic independence (\"which she considers the only real independence\"), she goes into business as an interior decorator with her friend Barbara. After taking London by storm in her new role, she determines to pay her husband for her room and board, and then announces she is going off for an Italian vacation with a longtime admirer. Her husband is, in turn, shocked and outraged at this turn of events, but finally capitulates to her outrageous charm—and to their unusual arrangement—as the curtain falls."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Constant Wife
 
 *Revival play · opened 16 June 2005 at the American Airlines Theatre, New York*
+
+## Summary
+
+The Constant Wife, a play written in 1926 by W. Somerset Maugham, is a comedy whose modern and amusing take on marriage and infidelity gives a quick-witted, alternative view on how to deal with an extramarital affair.
+A "sparkling comedy of ill manners", The Constant Wife features the resourceful and charming Constance Middleton, who has long known that her husband had been having an affair with her best friend, Marie-Louise. When the affair is publicly acknowledged, rather than reprimanding or divorcing him, she embraces the opportunity to create an independent life, starting a new job, paying her husband for room and board, and taking on her own lover.
+The Constant Wife was later published for general sale in April 1927.
 
 ## Run
 
@@ -34,24 +320,37 @@ sources:
 | Previewed from | — |
 | Closed | 2005-08-21 |
 | Performances | 77 |
-| Theatre | American Airlines Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | American Airlines Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Barbara Fawcett | Kathleen McNenny, Lucy Martin |
+| Barbara Fawcett | Kathleen McNenny |
+| Barbara Fawcett | Lucy Martin |
 | Bentley | Denis Holmes |
 | Bernard Kersal | John Dossett |
 | Constance Middleton | Kate Burton |
-| John Middleton, F.R.C.S. | Michael Cumpsty, Tony Carlin |
+| John Middleton, F.R.C.S. | Tony Carlin |
+| John Middleton, F.R.C.S. | Michael Cumpsty |
 | Marie-Louise Durham | Kathryn Meisle |
-| Martha Culver | Enid Graham, Tara Falk |
+| Martha Culver | Tara Falk |
+| Martha Culver | Enid Graham |
 | Mortimer Durham | John Ellison+Conlee |
 | Mrs. Culver | Lynn Redgrave |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -99,6 +398,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Lisa Buxbaum |
 | stage manager | Leslie C Lyter |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -110,17 +413,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Joan Marcus |
 | roundabout technical supervisor | Steve Beers |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 13 |
+| First report | 2005-05-29 |
+| Last report | 2005-08-21 |
+| Total gross | $3,365,506 |
+| Paid attendance | 63,263 |
+| Reported performances | 77 |
+| Average ticket | $53.20 |
+| Average capacity | 85.4% |
+| Best week | 2005-07-17 · $295,143 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Called one of Maugham's "most clever and captivating creations", Constance is the calm, intelligent, and self-possessed wife of John Middleton, a successful London doctor. Knowing full well of her husband's infidelity with her best friend Marie-Louise, Constance purposefully pretends that she has no idea of the affair. When Marie-Louise's jealous husband publicly confronts Constance about their spouses' affair, Constance protects both her husband and Marie-Louise by cleverly lying to disprove his evidence. She later reveals to her family that she has known of the affair all along, and further confounds them by demonstrating a total lack of sentiment on the subject of matrimony. Resolving to establish her own economic independence ("which she considers the only real independence"), she goes into business as an interior decorator with her friend Barbara. After taking London by storm in her new role, she determines to pay her husband for her room and board, and then announces she is going off for an Italian vacation with a longtime admirer. Her husband is, in turn, shocked and outraged at this turn of events, but finally capitulates to her outrageous charm—and to their unusual arrangement—as the curtain falls.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Constant Wife](https://en.wikipedia.org/wiki/The_Constant_Wife) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

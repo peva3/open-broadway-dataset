@@ -1,26 +1,181 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4048"
 title: "Clownaround"
 slug: "clownaround-1972"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1972-04-27"
-closing_date: "1972-05-06"
-preview_date: null
-performances: 14
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Oakland Coliseum"
-  city: "Oakland, CA"
-  id: "5563"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1972-04-27"
+  closing: "1972-05-06"
+counts:
+  previews: null
+  performances: 14
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Oakland Coliseum"
+        city: "Oakland, CA"
+        start: "1972-04-27"
+        end: "1972-05-06"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Atos Troupe"
+      person_id: "7546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carillo Brothers"
+      person_id: "14206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Chrys Holt"
+      person_id: "18192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dennis Allen"
+      person_id: "22994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Damorra"
+      person_id: "80621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ruth Buzzi"
+      person_id: "97079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Burgesses"
+      person_id: "103707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Zamperla Family"
+      person_id: "112511"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "bookwriter/lyricist"
+      name: "Alvin Cooperman"
+      person_id: "4090"
+    - department: "music"
+      role: "musical director"
+      name: "Harper MacKay"
+      person_id: "43497"
+    - department: "music"
+      role: "composer"
+      name: "Moose Charlap"
+      person_id: "81769"
+    - department: "direction"
+      role: "director"
+      name: "Gene Kelly"
+      person_id: "37970"
+    - department: "direction"
+      role: "choreographer"
+      name: "Howard Jeffrey"
+      person_id: "47444"
+    - department: "design"
+      role: "scenic designer"
+      name: "Sean Kenny"
+      person_id: "99145"
+  producers:
+    - role: "producer (in association with)"
+      name: "Franklin Roberts"
+      person_id: "36196"
+    - role: "producer"
+      name: "Inc. Theatre Now"
+      person_id: "103987"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Clownaround
@@ -35,16 +190,37 @@ sources:
 | Previewed from | — |
 | Closed | 1972-05-06 |
 | Performances | 14 |
-| Theatre | Oakland Coliseum |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Oakland Coliseum | Oakland, CA | 1972-04-27 | 1972-05-06 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Atos Troupe, Carillo Brothers, Chrys Holt, Damorra, Dennis Allen, Ruth Buzzi, The Burgesses, Zamperla Family |
+| Performer | The Burgesses |
+| Performer | Zamperla Family |
+| Performer | Carillo Brothers |
+| Performer | Chrys Holt |
+| Performer | Dennis Allen |
+| Performer | Atos Troupe |
+| Performer | Damorra |
+| Performer | Ruth Buzzi |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -74,19 +250,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Inc. Theatre Now |
 | producer (in association with) | Franklin Roberts |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Listed theatre is in Oakland, CA, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

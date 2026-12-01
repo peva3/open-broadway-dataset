@@ -1,25 +1,163 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314169"
 title: "A Primer for Lovers"
 slug: "a-primer-for-lovers-1929"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1929-11-18"
-closing_date: null
-preview_date: null
-performances: 24
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-11-18"
+  closing: null
+counts:
+  previews: null
+  performances: 24
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "1929-11-18"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jessica Featherston"
+      performer: "Alison Skipworth"
+      person_id: "3609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy Elliott"
+      performer: "Ann Mason"
+      person_id: "5352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Elliott"
+      performer: "Charles Laite"
+      person_id: "16613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virginia Beechmore"
+      performer: "Dorothy Mortimer"
+      person_id: "25297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ned Jacques"
+      performer: "Gavin Muir"
+      person_id: "37814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katie"
+      performer: "Gwendolyn De Lany"
+      person_id: "42432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walters"
+      performer: "Joseph Greene"
+      person_id: "59630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elkin Beechmore"
+      performer: "Robert Warwick"
+      person_id: "94966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marguerite Brace"
+      performer: "Rose Hobart"
+      person_id: "96129"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "William P Adams"
+      person_id: "111276"
+  producers:
+    - role: "producer"
+      name: "Herman Gantvoort"
+      person_id: "46784"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # A Primer for Lovers
@@ -34,8 +172,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 24 |
-| Theatre | Longacre Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +195,15 @@ sources:
 | Virginia Beechmore | Dorothy Mortimer |
 | Walters | Joseph Greene |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -59,11 +211,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | William P Adams |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Herman Gantvoort |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -71,19 +235,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | William J Hurlbut |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

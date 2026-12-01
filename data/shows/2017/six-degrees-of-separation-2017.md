@@ -1,30 +1,338 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-331686"
 title: "Six Degrees of Separation"
 slug: "six-degrees-of-separation-2017"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2017-04-25"
-closing_date: "2017-06-18"
-preview_date: "2017-04-05"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: "2017-04-05"
+  opening: "2017-04-25"
+  closing: "2017-06-18"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "2017-04-25"
+      end: "2017-06-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ouisa"
+      performer: "Allison Janney"
+      person_id: "3868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trent"
+      performer: "Chris Perfetti"
+      person_id: "17757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doug"
+      performer: "Cody Kostro"
+      person_id: "19252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tess"
+      performer: "Colby Minifie"
+      person_id: "19267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul"
+      performer: "Corey Hawkins"
+      person_id: "19747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hustler"
+      performer: "James Cusati Moyer"
+      person_id: "51378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Jim Bracchitta"
+      person_id: "55445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flan"
+      performer: "John Benjamin Hickey"
+      person_id: "56887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woody"
+      performer: "Keenan Jolliff"
+      person_id: "62940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kitty"
+      performer: "Lisa Emery"
+      person_id: "67980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larkin"
+      performer: "Michael Countryman"
+      person_id: "78549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geoffrey"
+      performer: "Michael Siberry"
+      person_id: "79178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Fine"
+      performer: "Ned Eisenberg"
+      person_id: "84039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben"
+      performer: "Ned Riseley"
+      person_id: "84062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective"
+      performer: "Paul O'Brien"
+      person_id: "87881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rick"
+      performer: "Peter Mark Kendall"
+      person_id: "89316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth"
+      performer: "Sarah Mezzanotte"
+      person_id: "98773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Doorman"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "producer (director, lincoln center theater)"
+      name: "Gregory Mosher"
+      person_id: "41996"
+    - department: "direction"
+      role: "director"
+      name: "Trip Cullman"
+      person_id: "106178"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "A Ram Kim"
+      person_id: "98"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "wigs"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "sound designer"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "projections"
+      name: "Lucy Mackinnon"
+      person_id: "70034"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Michelle Ridley"
+      person_id: "79447"
+    - department: "design"
+      role: "associate projection designer"
+      name: "Olivia Sebesky"
+      person_id: "86025"
+  producers:
+    - role: "producer (executive producer, lincoln center theater)"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "associate producer"
+      name: "Kevin Emrick"
+      person_id: "63635"
+    - role: "producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2017-04-09"
+  last_week: "2017-06-18"
+  weeks: 11
+  total_gross: 3536801
+  total_attendance: 52936
+  total_performances: 63
+  average_ticket: 66.81
+  average_capacity_pct: 60.8
+  best_week: "2017-05-07"
+  best_week_gross: 399522
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2017-04-09"
+      gross: 198221
+      attendance: 3390
+      capacity_pct: 80.56
+      performances: 0
+    - week: "2017-04-16"
+      gross: 365762
+      attendance: 6191
+      capacity_pct: 73.56
+      performances: 0
+    - week: "2017-04-23"
+      gross: 312069
+      attendance: 6240
+      capacity_pct: 74.14
+      performances: 0
+    - week: "2017-04-30"
+      gross: 361925
+      attendance: 5998
+      capacity_pct: 71.27
+      performances: 7
+    - week: "2017-05-07"
+      gross: 399522
+      attendance: 5304
+      capacity_pct: 63.02
+      performances: 8
+    - week: "2017-05-14"
+      gross: 390243
+      attendance: 5084
+      capacity_pct: 60.41
+      performances: 8
+    - week: "2017-05-21"
+      gross: 341437
+      attendance: 4406
+      capacity_pct: 52.35
+      performances: 8
+    - week: "2017-05-28"
+      gross: 320060
+      attendance: 4272
+      capacity_pct: 50.76
+      performances: 8
+    - week: "2017-06-04"
+      gross: 259703
+      attendance: 3664
+      capacity_pct: 43.54
+      performances: 8
+    - week: "2017-06-11"
+      gross: 271320
+      attendance: 3893
+      capacity_pct: 46.26
+      performances: 8
+    - week: "2017-06-18"
+      gross: 316539
+      attendance: 4494
+      capacity_pct: 53.4
+      performances: 8
+wikipedia:
+  title: "Six Degrees of Separation (play)"
+  url: "https://en.wikipedia.org/wiki/Six_Degrees_of_Separation_%28play%29"
+  pageid: 73653
+  match_score: 8
+  summary: "Six Degrees of Separation is a play written by American playwright John Guare that premiered in 1990. The play was nominated for the Pulitzer Prize for Drama and the Tony Award for Best Play. The play explores the existential premise that everyone in the world is connected to everyone else in the world by a chain of no more than six acquaintances, thus, \"six degrees of separation\". It was adapted into a film of the same name in 1993."
+  plot: "A young black man named Paul shows up at the home of art dealer Flan Kittredge and his wife Louisa, known simply as \"Ouisa\", who live overlooking Central Park in New York City. Paul has a minor stab wound from an attempted mugging, and says he is a friend of their children at Harvard University. The Kittredges are trying to get the money to buy a painting by Paul Cézanne, and now have this wounded stranger in their home. Paul claims he is in New York to meet his father, Sidney Poitier, who is directing a film version of the Broadway musical Cats. Paul continues to charm them with his story, though in reality, it is all a lie: Paul is no Harvard student and obtained details on the Kittredges from a male student he had seduced. Eventually Paul uses their home for an encounter with a hustler, but is caught red-handed. The police are called, but Paul escapes.\nSoon after, Paul starts up another con against a sensitive young man named Rick and his live-in girlfriend, Elizabeth. The naive young couple are new to the big city having just moved to New York from Utah and, based on Paul's con, invite him to live with them until he gets everything sorted out with his wealthy father—who Paul tells them is Flan Kittredge. The trio become good friends, with Paul spinning a tale of being estranged from his racist father, but still, the girlfriend tells Rick not to lend Paul any money. One night Paul takes Rick out on the town and seduces him in order to get the money. Later that night, Rick tells Elizabeth that Paul is gone, that he has all their money, and that he and Paul had sex. In a fit of fury, she cruelly suggests that Rick's father had always questioned his son's sexuality. Soon afterwards Rick commits suicide.\nIn desperation, Paul calls the Kittredges for assistance. Partly due to strained relations with her children, Ouisa finds herself feeling emotionally attached to Paul, hoping to be able to help him in some way despite the fact that he has victimized them. Over a protracted and laborious phone call, he agrees to give himself up to the police; however, during the arrest, he and the couple are separated. Despite their efforts—Ouisa's more than Flan's—his fate is unresolved, except for a possibly tragic end. Towards the end of the play, in a climactic moment of reflection, she delivers the play's most famous monologue:\n\nI read somewhere that everybody on this planet is separated by only six other people. Six degrees of separation. Between us and everybody else on this planet. The president of the United States. A gondolier in Venice. Fill in the names. I find that A) tremendously comforting that we're so close and B) like Chinese water torture that we're so close. Because you have to find the right six people to make the connection. It's not just big names. It's anyone. A native in a rain forest. A Tierra del Fuegan. An Eskimo. I am bound to everyone on this planet by a trail of six people. It's a profound thought. How Paul found us. How to find the man whose son he pretends to be. Or perhaps is his son, although I doubt it. How every person is a new door, opening up into other worlds. Six degrees of separation between me and everyone else on this planet. But to find the right six people."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Six Degrees of Separation
 
 *Revival play · opened 25 April 2017 at the Ethel Barrymore Theatre, New York*
+
+## Summary
+
+Six Degrees of Separation is a play written by American playwright John Guare that premiered in 1990. The play was nominated for the Pulitzer Prize for Drama and the Tony Award for Best Play. The play explores the existential premise that everyone in the world is connected to everyone else in the world by a chain of no more than six acquaintances, thus, "six degrees of separation". It was adapted into a film of the same name in 1993.
 
 ## Run
 
@@ -34,8 +342,14 @@ sources:
 | Previewed from | 2017-04-05 |
 | Closed | 2017-06-18 |
 | Performances | unknown |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -60,7 +374,15 @@ sources:
 | Trent | Chris Perfetti |
 | Woody | Keenan Jolliff |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -93,6 +415,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Stuart Thompson |
 | producer (executive producer, lincoln center theater) | Bernard Gersten |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,18 +431,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | John Guare |
 | set desginer | Mark Wendland |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 2017-04-09 |
+| Last report | 2017-06-18 |
+| Total gross | $3,536,801 |
+| Paid attendance | 52,936 |
+| Reported performances | 63 |
+| Average ticket | $66.81 |
+| Average capacity | 60.8% |
+| Best week | 2017-05-07 · $399,522 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A young black man named Paul shows up at the home of art dealer Flan Kittredge and his wife Louisa, known simply as "Ouisa", who live overlooking Central Park in New York City. Paul has a minor stab wound from an attempted mugging, and says he is a friend of their children at Harvard University. The Kittredges are trying to get the money to buy a painting by Paul Cézanne, and now have this wounded stranger in their home. Paul claims he is in New York to meet his father, Sidney Poitier, who is directing a film version of the Broadway musical Cats. Paul continues to charm them with his story, though in reality, it is all a lie: Paul is no Harvard student and obtained details on the Kittredges from a male student he had seduced. Eventually Paul uses their home for an encounter with a hustler, but is caught red-handed. The police are called, but Paul escapes.
+Soon after, Paul starts up another con against a sensitive young man named Rick and his live-in girlfriend, Elizabeth. The naive young couple are new to the big city having just moved to New York from Utah and, based on Paul's con, invite him to live with them until he gets everything sorted out with his wealthy father—who Paul tells them is Flan Kittredge. The trio become good friends, with Paul spinning a tale of being estranged from his racist father, but still, the girlfriend tells Rick not to lend Paul any money. One night Paul takes Rick out on the town and seduces him in order to get the money. Later that night, Rick tells Elizabeth that Paul is gone, that he has all their money, and that he and Paul had sex. In a fit of fury, she cruelly suggests that Rick's father had always questioned his son's sexuality. Soon afterwards Rick commits suicide.
+In desperation, Paul calls the Kittredges for assistance. Partly due to strained relations with her children, Ouisa finds herself feeling emotionally attached to Paul, hoping to be able to help him in some way despite the fact that he has victimized them. Over a protracted and laborious phone call, he agrees to give himself up to the police; however, during the arrest, he and the couple are separated. Despite their efforts—Ouisa's more than Flan's—his fate is unresolved, except for a possibly tragic end. Towards the end of the play, in a climactic moment of reflection, she delivers the play's most famous monologue:
+
+I read somewhere that everybody on this planet is separated by only six other people. Six degrees of separation. Between us and everybody else on this planet. The president of the United States. A gondolier in Venice. Fill in the names. I find that A) tremendously comforting that we're so close and B) like Chinese water torture that we're so close. Because you have to find the right six people to make the connection. It's not just big names. It's anyone. A native in a rain forest. A Tierra del Fuegan. An Eskimo. I am bound to everyone on this planet by a trail of six people. It's a profound thought. How Paul found us. How to find the man whose son he pretends to be. Or perhaps is his son, although I doubt it. How every person is a new door, opening up into other worlds. Six degrees of separation between me and everyone else on this planet. But to find the right six people.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Six Degrees of Separation (play)](https://en.wikipedia.org/wiki/Six_Degrees_of_Separation_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

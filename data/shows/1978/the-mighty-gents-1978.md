@@ -1,30 +1,205 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323370"
 title: "The Mighty Gents"
 slug: "the-mighty-gents-1978"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1978-04-16"
-closing_date: "1978-04-23"
-preview_date: null
-performances: 9
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ambassador Theatre"
-  city: "New York"
-  id: "6987"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1978-04-16"
+  closing: "1978-04-23"
+counts:
+  previews: null
+  performances: 9
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "1978-04-16"
+      end: "1978-04-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Braxton"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tiny"
+      performer: "Brent Jennings"
+      person_id: "12757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frankie"
+      performer: "Charles Brown"
+      person_id: "16013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frankie"
+      performer: "Dorian Harewood"
+      person_id: "24599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father"
+      performer: "Frank Adu"
+      person_id: "35164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rita"
+      performer: "Loretta Greene"
+      person_id: "68589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucky"
+      performer: "Mansoor Najee Ullah"
+      person_id: "71896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zeke"
+      performer: "Morgan Freeman"
+      person_id: "81792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eldridge"
+      performer: "Richard Gant"
+      person_id: "92750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rita"
+      performer: "Starletta DuPois"
+      person_id: "101000"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Peter Link"
+      person_id: "89299"
+    - department: "direction"
+      role: "director"
+      name: "Harold Scott"
+      person_id: "43423"
+    - department: "design"
+      role: "lighting designer"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
+    - department: "design"
+      role: "costume designer"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "scenic designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+  producers:
+    - role: "producer"
+      name: "James Lipton Productions"
+      person_id: "51817"
+    - role: "producer (in association with)"
+      name: "Ron Dante"
+      person_id: "95611"
+  crew:
+    - role: "production stage manager"
+      name: "David Taylor"
+      person_id: "22335"
+    - role: "stage manager"
+      name: "Joseph DePauw"
+      person_id: "59535"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Mighty Gents"
+  url: "https://en.wikipedia.org/wiki/The_Mighty_Gents"
+  pageid: 71249803
+  match_score: 9
+  summary: "The Mighty Gents is a 1978 play which originally starred Morgan Freeman and Dorian Harewood in its Broadway theater debut."
+  plot: "The story of former gang members in Newark, New Jersey."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Mighty Gents
 
 *Original play · opened 16 April 1978 at the Ambassador Theatre, New York*
+
+## Summary
+
+The Mighty Gents is a 1978 play which originally starred Morgan Freeman and Dorian Harewood in its Broadway theater debut.
 
 ## Run
 
@@ -34,8 +209,14 @@ sources:
 | Previewed from | — |
 | Closed | 1978-04-23 |
 | Performances | 9 |
-| Theatre | Ambassador Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,13 +225,19 @@ sources:
 | Braxton | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Eldridge | Richard Gant |
 | Father | Frank Adu |
-| Frankie | Charles Brown, Dorian Harewood |
+| Frankie | Charles Brown |
+| Frankie | Dorian Harewood |
 | Lucky | Mansoor Najee Ullah |
-| Rita | Loretta Greene, Starletta DuPois |
+| Rita | Starletta DuPois |
+| Rita | Loretta Greene |
 | Tiny | Brent Jennings |
 | Zeke | Morgan Freeman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -91,6 +278,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | David Taylor |
 | stage manager | Joseph DePauw |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -99,17 +290,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The story of former gang members in Newark, New Jersey.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Mighty Gents](https://en.wikipedia.org/wiki/The_Mighty_Gents) (CC BY-SA).

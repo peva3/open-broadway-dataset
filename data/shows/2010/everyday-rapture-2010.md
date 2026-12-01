@@ -1,30 +1,325 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-329738"
 title: "Everyday Rapture"
 slug: "everyday-rapture-2010"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2010-04-29"
-closing_date: "2010-07-11"
-preview_date: null
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "American Airlines Theatre"
-  city: "New York"
-  id: "5013"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2010-04-29"
+  closing: "2010-07-11"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "American Airlines Theatre"
+      city: "New York"
+      start: "2010-04-29"
+      end: "2010-07-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Betsy Wolfe"
+      person_id: "10406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eamon Foley"
+      person_id: "26337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lindsay Mendez"
+      person_id: "67859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Natalie Weiss"
+      person_id: "83860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Riley Costello"
+      person_id: "93410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sherie Rene Scott"
+      person_id: "99772"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Marco Paguia"
+      person_id: "72206"
+    - department: "music"
+      role: "musical supervisor"
+      name: "Michael Rafter"
+      person_id: "79089"
+    - department: "music"
+      role: "music arranger"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "direction"
+      role: "assistant director"
+      name: "Austin Regan"
+      person_id: "7799"
+    - department: "direction"
+      role: "roundabout director of marketing & sales promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Eric Sean Fogel"
+      person_id: "31250"
+    - department: "direction"
+      role: "director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "direction"
+      role: "choreographer"
+      name: "Michele Lynch"
+      person_id: "79385"
+    - department: "direction"
+      role: "roundabout associate artistic director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "design"
+      role: "sound designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "scenic designer"
+      name: "Christine Jones"
+      person_id: "17932"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
+    - department: "design"
+      role: "associate projection designer"
+      name: "Dan Scully"
+      person_id: "20743"
+    - department: "design"
+      role: "projection designer"
+      name: "Darrel Maloney"
+      person_id: "21308"
+    - department: "design"
+      role: "associate costume designer"
+      name: "David Withrow"
+      person_id: "22429"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "hair designer"
+      name: "John Barrett"
+      person_id: "56848"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Jonathan Collins"
+      person_id: "59113"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "make-up designer"
+      name: "Tiffany Hicks"
+      person_id: "104887"
+    - department: "design"
+      role: "costume designer"
+      name: "Tom Broecker"
+      person_id: "105310"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (original)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "stage manager"
+      name: "Bryce McDonald"
+      person_id: "13334"
+    - role: "production stage manager"
+      name: "Richard C Rauscher"
+      person_id: "92569"
+  orchestra:
+    - instrument: "bass"
+      performer: "Brian Hamm"
+      person_id: "12865"
+      chair: null
+    - instrument: "drums"
+      performer: "Clint de Ganon"
+      person_id: "19149"
+      chair: null
+    - instrument: "violin/guitar"
+      performer: "Joe Brent"
+      person_id: "56248"
+      chair: null
+    - instrument: "guitar"
+      performer: "John Benthal"
+      person_id: "56892"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2010-04-25"
+  last_week: "2010-07-11"
+  weeks: 12
+  total_gross: 2358299
+  total_attendance: 53366
+  total_performances: 85
+  average_ticket: 44.19
+  average_capacity_pct: 75.1
+  best_week: "2010-07-11"
+  best_week_gross: 253560
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2010-04-25"
+      gross: 97803
+      attendance: 5168
+      capacity_pct: 87.3
+      performances: 0
+    - week: "2010-05-02"
+      gross: 136732
+      attendance: 4815
+      capacity_pct: 81.33
+      performances: 5
+    - week: "2010-05-09"
+      gross: 187862
+      attendance: 4438
+      capacity_pct: 74.97
+      performances: 8
+    - week: "2010-05-16"
+      gross: 206516
+      attendance: 4198
+      capacity_pct: 70.91
+      performances: 8
+    - week: "2010-05-23"
+      gross: 236859
+      attendance: 4602
+      capacity_pct: 77.74
+      performances: 8
+    - week: "2010-05-30"
+      gross: 202287
+      attendance: 4464
+      capacity_pct: 75.41
+      performances: 8
+    - week: "2010-06-06"
+      gross: 205346
+      attendance: 4031
+      capacity_pct: 68.09
+      performances: 8
+    - week: "2010-06-13"
+      gross: 219975
+      attendance: 4025
+      capacity_pct: 67.99
+      performances: 8
+    - week: "2010-06-20"
+      gross: 213249
+      attendance: 4024
+      capacity_pct: 67.97
+      performances: 8
+    - week: "2010-06-27"
+      gross: 226168
+      attendance: 4340
+      capacity_pct: 73.31
+      performances: 8
+    - week: "2010-07-04"
+      gross: 171942
+      attendance: 4332
+      capacity_pct: 73.18
+      performances: 8
+    - week: "2010-07-11"
+      gross: 253560
+      attendance: 4929
+      capacity_pct: 83.26
+      performances: 8
+wikipedia:
+  title: "Everyday Rapture"
+  url: "https://en.wikipedia.org/wiki/Everyday_Rapture"
+  pageid: 26987569
+  match_score: 9
+  summary: "Everyday Rapture is a musical with a book written by Sherie Rene Scott and Dick Scanlan and music by various composers. It ran Off-Broadway in 2009 and opened on Broadway in 2010. The musical is a loose autobiography of Scott herself, showing her travels from her half-Mennonite Kansas childhood to a life in show business."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Everyday Rapture
 
 *Original musical · opened 29 April 2010 at the American Airlines Theatre, New York*
+
+## Summary
+
+Everyday Rapture is a musical with a book written by Sherie Rene Scott and Dick Scanlan and music by various composers. It ran Off-Broadway in 2009 and opened on Broadway in 2010. The musical is a loose autobiography of Scott herself, showing her travels from her half-Mennonite Kansas childhood to a life in show business.
 
 ## Run
 
@@ -34,16 +329,31 @@ sources:
 | Previewed from | — |
 | Closed | 2010-07-11 |
 | Performances | unknown |
-| Theatre | American Airlines Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | American Airlines Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Betsy Wolfe, Eamon Foley, Lindsay Mendez, Natalie Weiss, Riley Costello, Sherie Rene Scott |
+| Performer | Betsy Wolfe |
+| Performer | Eamon Foley |
+| Performer | Lindsay Mendez |
+| Performer | Natalie Weiss |
+| Performer | Riley Costello |
+| Performer | Sherie Rene Scott |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -127,17 +437,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | synthesizer programmer | Randy Cohen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 2010-04-25 |
+| Last report | 2010-07-11 |
+| Total gross | $2,358,299 |
+| Paid attendance | 53,366 |
+| Reported performances | 85 |
+| Average ticket | $44.19 |
+| Average capacity | 75.1% |
+| Best week | 2010-07-11 · $253,560 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Everyday Rapture](https://en.wikipedia.org/wiki/Everyday_Rapture) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

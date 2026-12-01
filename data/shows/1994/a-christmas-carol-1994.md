@@ -1,25 +1,129 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311789"
 title: "A Christmas Carol"
 slug: "a-christmas-carol-1994"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1994-12-22"
-closing_date: "1995-01-08"
-preview_date: null
-performances: 18
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Richard Rodgers Theatre"
-  city: "New York"
-  id: "6994"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1994-12-22"
+  closing: "1995-01-08"
+counts:
+  previews: null
+  performances: 18
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Richard Rodgers Theatre"
+      city: "New York"
+      start: "1994-12-22"
+      end: "1995-01-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Patrick Stewart"
+      person_id: "100354"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Patrick Stewart"
+      person_id: "100354"
+    - department: "design"
+      role: "lighting designer"
+      name: "Fred Allen"
+      person_id: "36285"
+  producers:
+    - role: "executive producer"
+      name: "Kate Elliott"
+      person_id: "62027"
+    - role: "producer"
+      name: "Terri+and+Timothy Childs"
+      person_id: "103509"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1994-12-25"
+  last_week: "1995-01-08"
+  weeks: 3
+  total_gross: 1326574
+  total_attendance: 29179
+  total_performances: 18
+  average_ticket: 45.46
+  average_capacity_pct: 98.7
+  best_week: "1995-01-01"
+  best_week_gross: 456632
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1994-12-25"
+      gross: 437272
+      attendance: 9831
+      capacity_pct: 99.75
+      performances: 4
+    - week: "1995-01-01"
+      gross: 456632
+      attendance: 9665
+      capacity_pct: 98.06
+      performances: 7
+    - week: "1995-01-08"
+      gross: 432670
+      attendance: 9683
+      capacity_pct: 98.24
+      performances: 7
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # A Christmas Carol
@@ -34,8 +138,14 @@ sources:
 | Previewed from | — |
 | Closed | 1995-01-08 |
 | Performances | 18 |
-| Theatre | Richard Rodgers Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Richard Rodgers Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +153,15 @@ sources:
 | --- | --- |
 | Performer | Patrick Stewart |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -68,6 +186,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general press representative | Boneau  Bryan Brown |
 | producer | Terri+and+Timothy Childs |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -75,18 +201,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Charles Dickens |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1994-12-25 |
+| Last report | 1995-01-08 |
+| Total gross | $1,326,574 |
+| Paid attendance | 29,179 |
+| Reported performances | 18 |
+| Average ticket | $45.46 |
+| Average capacity | 98.7% |
+| Best week | 1995-01-01 · $456,632 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

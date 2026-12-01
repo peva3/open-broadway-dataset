@@ -1,25 +1,307 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321040"
 title: "The Insect Comedy"
 slug: "the-insect-comedy-1948"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1948-06-03"
-closing_date: "1948-06-12"
-preview_date: null
-performances: 14
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "City Center"
-  city: "New York"
-  id: "7191"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1948-06-03"
+  closing: "1948-06-12"
+counts:
+  previews: null
+  performances: 14
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "City Center"
+      city: "New York"
+      start: "1948-06-03"
+      end: "1948-06-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "1st Engineer"
+      performer: "Alexander Scourby"
+      person_id: "2696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Butterfly"
+      performer: "Annabelle Lyon"
+      person_id: "5756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wood Cutter"
+      performer: "Arthur Newman"
+      person_id: "7203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wounded Man"
+      performer: "Bert Whitley"
+      person_id: "9935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Butterfly"
+      performer: "Betty Low"
+      person_id: "10710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Snail"
+      performer: "Bobby Busch"
+      person_id: "12254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bond Salesman"
+      performer: "Chevi Colton"
+      person_id: "17579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Butterfly"
+      performer: "Claire Hale"
+      person_id: "18354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Vagrant"
+      performer: "George Coulouris"
+      person_id: "38546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Traitor"
+      performer: "George Hall"
+      person_id: "38858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Butterfly"
+      performer: "Jane White"
+      person_id: "52803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Felix"
+      performer: "José Ferrer"
+      person_id: "60417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "War Worker"
+      performer: "Joyce Hill"
+      person_id: "60519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blind Ant"
+      performer: "Leonardo Cimino"
+      person_id: "66476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Snail"
+      performer: "Mack Busch"
+      person_id: "71182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chrysalis"
+      performer: "Mildred Joanne Smith"
+      person_id: "79787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman"
+      performer: "Nan McFarland"
+      person_id: "83369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Beetle"
+      performer: "Paula Laurence"
+      person_id: "88147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iris"
+      performer: "Phyllis Hill"
+      person_id: "90053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Telegrapher"
+      performer: "Ray Walston"
+      person_id: "91647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clythia"
+      performer: "Rita Gam"
+      person_id: "93474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Engineer"
+      performer: "Robert Carroll"
+      person_id: "93858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Professor"
+      performer: "Robinson Stone"
+      person_id: "95208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Ant"
+      performer: "Sidney Walters"
+      person_id: "100189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Beetle"
+      performer: "Stanley Carlson"
+      person_id: "100851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Ant"
+      performer: "Ted Allegretti"
+      person_id: "103164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quartermaster"
+      performer: "Thomas Poston"
+      person_id: "104709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor"
+      performer: "Tom Avera"
+      person_id: "105283"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "choreographer"
+      name: "Hanya Holm"
+      person_id: "43141"
+    - department: "direction"
+      role: "director (staging)"
+      name: "José Ferrer"
+      person_id: "60417"
+    - department: "design"
+      role: "costume designer"
+      name: "Emeline Roche"
+      person_id: "30546"
+    - department: "design"
+      role: "scenic designer"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Insect Comedy
@@ -34,8 +316,14 @@ sources:
 | Previewed from | — |
 | Closed | 1948-06-12 |
 | Performances | 14 |
-| Theatre | City Center |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | City Center, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -65,9 +353,20 @@ sources:
 | Woman | Nan McFarland |
 | Wood Cutter | Arthur Newman |
 | Wounded Man | Bert Whitley |
-| Young Butterfly | Annabelle Lyon, Betty Low, Claire Hale, Jane White |
+| Young Butterfly | Betty Low |
+| Young Butterfly | Claire Hale |
+| Young Butterfly | Jane White |
+| Young Butterfly | Annabelle Lyon |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,24 +388,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Josef Capek |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

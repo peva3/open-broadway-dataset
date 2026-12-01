@@ -1,30 +1,195 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314162"
 title: "Let Us Be Gay"
 slug: "let-us-be-gay-1929"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1929-02-19"
-closing_date: null
-preview_date: null
-performances: 353
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Little Theatre"
-  city: "New York"
-  id: "7027"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-02-19"
+  closing: null
+counts:
+  previews: null
+  performances: 353
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Little Theatre"
+      city: "New York"
+      start: "1929-02-19"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Madge Livingston"
+      performer: "Adele Klaer"
+      person_id: "1011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Boucicault"
+      performer: "Charlotte Granville"
+      person_id: "17309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kitty Brown"
+      performer: "Francine Larrimore"
+      person_id: "34947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Whitman"
+      performer: "George Wright Jr."
+      person_id: "39628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wallace Grainger"
+      performer: "Gilbert Douglas"
+      person_id: "40469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Struthers"
+      performer: "James C Lane"
+      person_id: "51284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townley Town"
+      performer: "Kenneth Hunter"
+      person_id: "63362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Perkins"
+      performer: "Natalie Potter"
+      person_id: "83845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dierdre Lessing"
+      performer: "Rita Vale"
+      person_id: "93549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bruce Keen"
+      performer: "Ross Alexander"
+      person_id: "96378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Brown"
+      performer: "Warren William"
+      person_id: "109558"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Rachel Crothers"
+      person_id: "90835"
+    - department: "design"
+      role: "scenic designer"
+      name: "Cirker  Robbins"
+      person_id: "18277"
+  producers:
+    - role: "producer"
+      name: "John Golden"
+      person_id: "57569"
+  crew:
+    - role: "stage manager"
+      name: "George Wright Jr."
+      person_id: "39628"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Let Us Be Gay"
+  url: "https://en.wikipedia.org/wiki/Let_Us_Be_Gay"
+  pageid: 33434044
+  match_score: 6
+  summary: "Let Us Be Gay is a 1930 American pre-Code romantic comedy-drama film produced and distributed by MGM. It was directed by Robert Z. Leonard and stars Norma Shearer. It was based on and filmed concurrently with the 1929 play by Rachel Crothers which starred Tallulah Bankhead and ran for 128 performances at London's Lyric Theater. Critics generally preferred Tallulah's rendition to Shearer's."
+  plot: "Housewife Kitty Brown does not spend much time on her personal appearance.  She is devoted to her husband Bob.  Kitty spends all her time seeing that Bob has everything he needs. Bob is embarrassed to be seen with his wife because he considers her dowdy and he does not like the homemade clothes she wears.\nKitty gets a shock when Bob's latest girlfriend, Helen, shows up at their home.  Kitty is polite to Helen and pretends that she has known about the affair all along but secretly she is broken-hearted.  She excuses herself to go to her room and cry. When she refuses to accept Bob's apology, he leaves, and their marriage is over.\nThree years later, Bob is courting Diane.  Diane's grandmother, Mrs. Bouccicault, is a leader in local society and disapproves of the match.  Mrs. Bouccicault invites Kitty for the weekend.  Kitty is now a fashionable, very attractive woman.  Mrs. Bouccicault hopes to use Kitty to break Diane and Bob up.\nMrs. Bouccicault asks Kitty to steal a gentleman away from her granddaughter so Kitty flirts with each arriving male guest in turn assuming that each is the gentleman in question.\nBob arrives and is surprised by Kitty's appearance.  They pretend to meet for the first time.    The other weekend guests, including Townley, Madge, and Wallace, are baffled by the way Bob and Kitty behave around each other. Kitty continues to flirt with the male guests.  She speaks disdainfully of marriage and makes it clear she is happily divorced.  Diane is engaged to Bruce, who is also a guest.  Bruce loves Diane and is pained to see her with Bob.\nTownley goes to the terrace outside Kitty's room.  She flirts with him.  When Bob knocks on the door, Townley hides.  Bob begs Kitty to marry him again.  Bob hears a sneeze and discovers Townley hiding in the bathroom.  He leaves through the terrace only to find Wallace waiting.  Wallace has brought Kitty a poem.  Disgusted and angry, Bob leaves.  A few minutes later Mrs. Bouccicault comes to Kitty's room to announce that Bob has just become engaged to Diane.\nThe next day, Bob is upset to overhear Kitty making plans for a yachting trip with Townley.  Kitty plans on leaving immediately, but her nanny shows up with Kitty and Bob's children.  The children are overjoyed to see their father.\nBob tells Diane he still feels he is married to Kitty.  Diane breaks up with Bob.  Kitty says she does not want him either.  She says goodbye to Bob.  He begs for another chance.  Again, he asks her to marry him.  She tearfully tells him she still loves him and she asks him to take her back."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Let Us Be Gay
 
 *Original play · opened 19 February 1929 at the Little Theatre, New York*
+
+## Summary
+
+Let Us Be Gay is a 1930 American pre-Code romantic comedy-drama film produced and distributed by MGM. It was directed by Robert Z. Leonard and stars Norma Shearer. It was based on and filmed concurrently with the 1929 play by Rachel Crothers which starred Tallulah Bankhead and ran for 128 performances at London's Lyric Theater. Critics generally preferred Tallulah's rendition to Shearer's.
 
 ## Run
 
@@ -34,8 +199,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 353 |
-| Theatre | Little Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Little Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +224,15 @@ sources:
 | Wallace Grainger | Gilbert Douglas |
 | Whitman | George Wright Jr. |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,24 +259,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | George Wright Jr. |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Rachel Crothers |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Housewife Kitty Brown does not spend much time on her personal appearance.  She is devoted to her husband Bob.  Kitty spends all her time seeing that Bob has everything he needs. Bob is embarrassed to be seen with his wife because he considers her dowdy and he does not like the homemade clothes she wears.
+Kitty gets a shock when Bob's latest girlfriend, Helen, shows up at their home.  Kitty is polite to Helen and pretends that she has known about the affair all along but secretly she is broken-hearted.  She excuses herself to go to her room and cry. When she refuses to accept Bob's apology, he leaves, and their marriage is over.
+Three years later, Bob is courting Diane.  Diane's grandmother, Mrs. Bouccicault, is a leader in local society and disapproves of the match.  Mrs. Bouccicault invites Kitty for the weekend.  Kitty is now a fashionable, very attractive woman.  Mrs. Bouccicault hopes to use Kitty to break Diane and Bob up.
+Mrs. Bouccicault asks Kitty to steal a gentleman away from her granddaughter so Kitty flirts with each arriving male guest in turn assuming that each is the gentleman in question.
+Bob arrives and is surprised by Kitty's appearance.  They pretend to meet for the first time.    The other weekend guests, including Townley, Madge, and Wallace, are baffled by the way Bob and Kitty behave around each other. Kitty continues to flirt with the male guests.  She speaks disdainfully of marriage and makes it clear she is happily divorced.  Diane is engaged to Bruce, who is also a guest.  Bruce loves Diane and is pained to see her with Bob.
+Townley goes to the terrace outside Kitty's room.  She flirts with him.  When Bob knocks on the door, Townley hides.  Bob begs Kitty to marry him again.  Bob hears a sneeze and discovers Townley hiding in the bathroom.  He leaves through the terrace only to find Wallace waiting.  Wallace has brought Kitty a poem.  Disgusted and angry, Bob leaves.  A few minutes later Mrs. Bouccicault comes to Kitty's room to announce that Bob has just become engaged to Diane.
+The next day, Bob is upset to overhear Kitty making plans for a yachting trip with Townley.  Kitty plans on leaving immediately, but her nanny shows up with Kitty and Bob's children.  The children are overjoyed to see their father.
+Bob tells Diane he still feels he is married to Kitty.  Diane breaks up with Bob.  Kitty says she does not want him either.  She says goodbye to Bob.  He begs for another chance.  Again, he asks her to marry him.  She tearfully tells him she still loves him and she asks him to take her back.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Let Us Be Gay](https://en.wikipedia.org/wiki/Let_Us_Be_Gay) (CC BY-SA).

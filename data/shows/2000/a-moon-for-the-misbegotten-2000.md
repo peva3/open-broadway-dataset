@@ -1,30 +1,261 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11502"
 title: "A Moon for the Misbegotten"
 slug: "a-moon-for-the-misbegotten-2000"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2000-03-19"
-closing_date: "2000-07-02"
-preview_date: null
-performances: 120
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Walter Kerr Theatre"
-  city: "New York"
-  id: "5537"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2000-03-19"
+  closing: "2000-07-02"
+counts:
+  previews: null
+  performances: 120
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Walter Kerr Theatre"
+      city: "New York"
+      start: "2000-03-19"
+      end: "2000-07-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Josie Hogan"
+      performer: "Cherry Jones"
+      person_id: "17485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josie Hogan"
+      performer: "Effie Johnson"
+      person_id: "28684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Tyrone, Jr."
+      performer: "Gabriel Byrne"
+      person_id: "37429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phil Hogan"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike Hogan"
+      performer: "Paul Hewitt"
+      person_id: "87693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phil Hogan"
+      performer: "Roy Dotrice"
+      person_id: "96517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "T. Stedman Harder"
+      performer: "Tuck Milligan"
+      person_id: "106291"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "sound designer"
+      name: "Richard Woodbury"
+      person_id: "93270"
+  producers:
+    - role: "producer"
+      name: "Chase Mishkin"
+      person_id: "17432"
+    - role: "producer (in association with)"
+      name: "Elizabeth Williams"
+      person_id: "29807"
+    - role: "producer (in association with)"
+      name: "Elizabeth Williamson"
+      person_id: "29808"
+  crew:
+    - role: "stage manager"
+      name: "Denise Yaney"
+      person_id: "22988"
+    - role: "production stage manager"
+      name: "Roy Harris"
+      person_id: "96547"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2000-03-12"
+  last_week: "2000-07-02"
+  weeks: 17
+  total_gross: 5354179
+  total_attendance: 102568
+  total_performances: 120
+  average_ticket: 52.2
+  average_capacity_pct: 81.2
+  best_week: "2000-04-30"
+  best_week_gross: 363708
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2000-03-12"
+      gross: 213910
+      attendance: 5405
+      capacity_pct: 72.18
+      performances: 0
+    - week: "2000-03-19"
+      gross: 225309
+      attendance: 4947
+      capacity_pct: 66.07
+      performances: 1
+    - week: "2000-03-26"
+      gross: 301856
+      attendance: 6128
+      capacity_pct: 81.84
+      performances: 8
+    - week: "2000-04-02"
+      gross: 318418
+      attendance: 6883
+      capacity_pct: 91.92
+      performances: 8
+    - week: "2000-04-09"
+      gross: 349619
+      attendance: 6239
+      capacity_pct: 83.32
+      performances: 8
+    - week: "2000-04-16"
+      gross: 341308
+      attendance: 6071
+      capacity_pct: 81.08
+      performances: 8
+    - week: "2000-04-23"
+      gross: 302392
+      attendance: 5381
+      capacity_pct: 82.13
+      performances: 7
+    - week: "2000-04-30"
+      gross: 363708
+      attendance: 6480
+      capacity_pct: 86.54
+      performances: 8
+    - week: "2000-05-07"
+      gross: 333156
+      attendance: 5930
+      capacity_pct: 79.19
+      performances: 8
+    - week: "2000-05-14"
+      gross: 317378
+      attendance: 5648
+      capacity_pct: 75.43
+      performances: 8
+    - week: "2000-05-21"
+      gross: 349612
+      attendance: 6239
+      capacity_pct: 83.32
+      performances: 8
+    - week: "2000-05-28"
+      gross: 338881
+      attendance: 6057
+      capacity_pct: 80.89
+      performances: 8
+    - week: "2000-06-04"
+      gross: 300610
+      attendance: 5539
+      capacity_pct: 73.97
+      performances: 8
+    - week: "2000-06-11"
+      gross: 320410
+      attendance: 5760
+      capacity_pct: 76.92
+      performances: 8
+    - week: "2000-06-18"
+      gross: 331094
+      attendance: 6292
+      capacity_pct: 84.03
+      performances: 8
+    - week: "2000-06-25"
+      gross: 304430
+      attendance: 6448
+      capacity_pct: 86.11
+      performances: 8
+    - week: "2000-07-02"
+      gross: 342088
+      attendance: 7121
+      capacity_pct: 95.1
+      performances: 8
+wikipedia:
+  title: "A Moon for the Misbegotten"
+  url: "https://en.wikipedia.org/wiki/A_Moon_for_the_Misbegotten"
+  pageid: 8387081
+  match_score: 7
+  summary: "A Moon for the Misbegotten is a play in four acts by Eugene O'Neill. The play is a sequel to O'Neill's Long Day's Journey into Night, with the Jim Tyrone character as an older version of Jamie Tyrone. He began drafting the play late in 1941, set it aside after a few months and returned to it a year later, completing the text in 1943 – his final work, as his failing health made it physically impossible for him to write. The play premiered on Broadway in 1957 and has had four Broadway revivals, plus a West End engagement."
+  plot: "Set in a dilapidated Connecticut house in early September 1923, the play focuses on three characters: Josie, a domineering Irish woman with a quick tongue and a ruined reputation, her conniving father, tenant farmer  and bullying widower Phil Hogan, and James Tyrone, Jr., Hogan's landlord and drinking companion, a cynical alcoholic haunted by the death of his mother.\nThe play begins with Mike, the last of Hogan's three sons, leaving the farm. As a joke during one of their drunken bouts, Tyrone threatens to sell his land to his hated neighbor, T. Steadman Harder, and evict Hogan. Hogan creates a scheme in which Josie will get Tyrone drunk, seduce him, and blackmail him. Josie and Tyrone court in the moonlight.\nThe scheme falls through when Josie finds out that Tyrone isn't going to sell the land to Harder after all. Tyrone tells Josie the story of how, after his mother died, he traveled back East on the train, and hired a blonde prostitute for $50 a night to overcome his grief.\nThe four-act play ends with James Tyrone leaving for New York to handle his mother's estate, apparently to die soon of complications from alcoholism."
+  awards_text: "2007\nBest Actress in a Play, Eve Best (nominee)\n2000\nTony Award, Best Revival of a Play (nominee)\nTony Award, Best Actor in Play, Byrne (nominee)\nTony Award, Best Actress in a Play, Jones (nominee)\nTony Award, Best Featured Actor in a Play, Dotrice (winner)\n1984\nTony Award, Best Actress in a Play, Nelligan (nominee)\nTony Award, Best Lighting Design, Marc B. Weiss (nominee)\nTony Award, Best Direction of a Play (nominee)\nTony Award, Best Reproduction (nominee)\n1973\nAcademy Playhouse, Lake Forest, Illinois, Producers Marshall Migatz and William T. Gardner\n1974\nTony Award, Best Actor in Play, Robards (nominee)\nTony Award, Best Actress in a Play, Dewhurst (winner)\nTony Award, Best Featured Actor in a Play, Flanders (winner)\nTony Award, Best Lighting Design, Ben Edwards (nominee)\nTony Award, Best Direction of a Play, Quintero (winner)\nTony Award, Special Award, Elliot Martin (recipient)\nTony Award, Special Award, Lester Osterman Productions (recipient)\n1958\nTony Award, Best Actress in a Play, Hiller (nominee)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # A Moon for the Misbegotten
 
 *Revival play · opened 19 March 2000 at the Walter Kerr Theatre, New York*
+
+## Summary
+
+A Moon for the Misbegotten is a play in four acts by Eugene O'Neill. The play is a sequel to O'Neill's Long Day's Journey into Night, with the Jim Tyrone character as an older version of Jamie Tyrone. He began drafting the play late in 1941, set it aside after a few months and returned to it a year later, completing the text in 1943 – his final work, as his failing health made it physically impossible for him to write. The play premiered on Broadway in 1957 and has had four Broadway revivals, plus a West End engagement.
 
 ## Run
 
@@ -34,20 +265,40 @@ sources:
 | Previewed from | — |
 | Closed | 2000-07-02 |
 | Performances | 120 |
-| Theatre | Walter Kerr Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Walter Kerr Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | James Tyrone, Jr. | Gabriel Byrne |
-| Josie Hogan | Cherry Jones, Effie Johnson |
+| Josie Hogan | Cherry Jones |
+| Josie Hogan | Effie Johnson |
 | Mike Hogan | Paul Hewitt |
-| Phil Hogan | Jack Davidson, Roy Dotrice |
+| Phil Hogan | Jack Davidson |
+| Phil Hogan | Roy Dotrice |
 | T. Stedman Harder | Tuck Milligan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -73,23 +324,60 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | technical supervisor | Gene O'Donovan |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 17 |
+| First report | 2000-03-12 |
+| Last report | 2000-07-02 |
+| Total gross | $5,354,179 |
+| Paid attendance | 102,568 |
+| Reported performances | 120 |
+| Average ticket | $52.20 |
+| Average capacity | 81.2% |
+| Best week | 2000-04-30 · $363,708 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Set in a dilapidated Connecticut house in early September 1923, the play focuses on three characters: Josie, a domineering Irish woman with a quick tongue and a ruined reputation, her conniving father, tenant farmer  and bullying widower Phil Hogan, and James Tyrone, Jr., Hogan's landlord and drinking companion, a cynical alcoholic haunted by the death of his mother.
+The play begins with Mike, the last of Hogan's three sons, leaving the farm. As a joke during one of their drunken bouts, Tyrone threatens to sell his land to his hated neighbor, T. Steadman Harder, and evict Hogan. Hogan creates a scheme in which Josie will get Tyrone drunk, seduce him, and blackmail him. Josie and Tyrone court in the moonlight.
+The scheme falls through when Josie finds out that Tyrone isn't going to sell the land to Harder after all. Tyrone tells Josie the story of how, after his mother died, he traveled back East on the train, and hired a blonde prostitute for $50 a night to overcome his grief.
+The four-act play ends with James Tyrone leaving for New York to handle his mother's estate, apparently to die soon of complications from alcoholism.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Moon for the Misbegotten](https://en.wikipedia.org/wiki/A_Moon_for_the_Misbegotten) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

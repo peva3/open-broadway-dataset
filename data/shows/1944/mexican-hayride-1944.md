@@ -1,31 +1,809 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6008"
 title: "Mexican Hayride"
 slug: "mexican-hayride-1944"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1944-01-28"
-closing_date: "1945-03-17"
-preview_date: null
-performances: 481
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Winter Garden Theatre"
-  city: "London"
-  id: "5090"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1944-01-28"
+  closing: "1945-03-17"
+counts:
+  previews: null
+  performances: 481
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Winter Garden Theatre"
+        city: "London"
+        start: "1944-01-28"
+        end: "1945-03-17"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Dancer"
+      performer: "Aleks Bird"
+      person_id: "2419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Alicia Krug"
+      person_id: "3531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showgirl"
+      performer: "Andrea Mann"
+      person_id: "4591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showgirl"
+      performer: "Anita Arden"
+      person_id: "5078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Anne Helm"
+      person_id: "5834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Armando Sisto"
+      person_id: "6655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carol"
+      performer: "Arthur Gondra"
+      person_id: "7020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Aura Vainio"
+      person_id: "7756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Barbara Jevne"
+      person_id: "8266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3d Merchant"
+      performer: "Ben Hernandez"
+      person_id: "9212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Betty Williams"
+      person_id: "10862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy"
+      performer: "Bill Callahan"
+      person_id: "11066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Bascom"
+      performer: "Bobby Clark"
+      person_id: "12259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Bascom"
+      performer: "\"i\" Bobby Clark"
+      person_id: "12260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "5th Merchant"
+      performer: "Bobby Lane"
+      person_id: "12300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showgirl"
+      performer: "Candy Jones"
+      person_id: "14145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Catherine Hyatt"
+      person_id: "15391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Charles Flynn"
+      person_id: "16289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman Vendor"
+      performer: "Claire Anderson"
+      person_id: "18317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lolita Cantine"
+      performer: "Corinna Mura"
+      person_id: "19764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showgirl"
+      performer: "Cynthia Cavanaugh"
+      person_id: "20189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Danny Leeds"
+      person_id: "21185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senor Martinez"
+      performer: "David Leonard"
+      person_id: "21982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dean Mylas"
+      person_id: "22582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dean Myles"
+      person_id: "22583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Donald Powell"
+      person_id: "24354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Lupescu"
+      performer: "Dorothy Durkee"
+      person_id: "25050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dorothy Hyatt"
+      person_id: "25159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eadie Johnson"
+      performer: "Edith Meiser"
+      person_id: "27143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Edmund Howland"
+      person_id: "27315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eleanor"
+      performer: "Eleanor Tennis"
+      person_id: "29178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Augustus, Jr."
+      performer: "Eric Roberts"
+      person_id: "31235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Augustus, Jr."
+      performer: "Eric Roberts"
+      person_id: "31236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Eric Schepard"
+      person_id: "31245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lottery Girl"
+      performer: "Eva Reyes"
+      person_id: "32665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Francine Fernandez"
+      person_id: "34943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mariachi Player"
+      performer: "Frank Guzzardo"
+      person_id: "35516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showgirl"
+      performer: "Gail Banner"
+      person_id: "37502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Gar Moore"
+      person_id: "37576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Gedda Petry"
+      person_id: "37866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lombo Campos"
+      performer: "George Givot"
+      person_id: "38788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Grace Martin"
+      person_id: "41618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Hank Wolf"
+      person_id: "43055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Merchant"
+      performer: "Horton Henderson"
+      person_id: "47333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "James Lanphier"
+      person_id: "51783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "James Mate"
+      person_id: "51874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Janet Gaylord"
+      person_id: "52866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Augustus Adamson"
+      performer: "Jean Cleveland"
+      person_id: "53481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jean Cummings"
+      person_id: "53499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jeanne Coyne"
+      person_id: "53948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Molly Wincor"
+      performer: "Jeanne Shelby"
+      person_id: "54031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jerry Meilan"
+      person_id: "54988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Picador"
+      performer: "Jerry Sylvon"
+      person_id: "55036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Jimmy Dutton"
+      person_id: "55656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jimmy Russell"
+      person_id: "55697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joe Viggiano"
+      person_id: "56532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "John Conrad"
+      person_id: "57159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John O'Neil"
+      person_id: "58261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "John Robinson"
+      person_id: "58447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Montana"
+      performer: "June Havoc"
+      person_id: "61434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Leon Palmer"
+      person_id: "66255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Leonard Bushong"
+      person_id: "66353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tillie Leeds"
+      performer: "Lois Bolton"
+      person_id: "68301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dagmar Marshak"
+      performer: "Luba Malina"
+      person_id: "69720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lucille Lewis"
+      person_id: "69910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lydia Fredericks"
+      person_id: "70294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Malka Farber"
+      person_id: "71806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Margaret Cuddy"
+      person_id: "72356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Margie Markle"
+      person_id: "72829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marjorie Gaye"
+      person_id: "74393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Martha McKinney"
+      person_id: "75131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showgirl"
+      performer: "Mildred Hughes"
+      person_id: "79783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Morton Beck"
+      person_id: "81924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showgirl"
+      performer: "Nancy Callahan"
+      person_id: "83436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Naomi Sanders"
+      person_id: "83687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Pat Vecchio"
+      person_id: "86878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul"
+      performer: "Paul Haakon"
+      person_id: "87662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Peggy Holmes"
+      person_id: "88587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Perdita Hanson"
+      person_id: "88906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ramona Lang"
+      person_id: "91260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Merchant"
+      performer: "Raul Reyes"
+      person_id: "91451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Richard Andre"
+      person_id: "92473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief of Police"
+      performer: "Richard Bengali"
+      person_id: "92516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Tavis"
+      person_id: "94882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Watoff"
+      person_id: "94968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Rose Marie Patane"
+      person_id: "96177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miguel Correres"
+      performer: "Sergio DeKarlo"
+      person_id: "99316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ted Lund"
+      person_id: "103242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Terry Lasky"
+      person_id: "103563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Thor Bassoe"
+      person_id: "104841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Tony Montell"
+      person_id: "105938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Vera Teatom"
+      person_id: "106932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lydia Toddle"
+      performer: "Virginia Edwards"
+      person_id: "107860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Winthrop"
+      performer: "Wilbur Evans"
+      person_id: "109838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Augustus Adamson"
+      performer: "William A Lee"
+      person_id: "110155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "William Hearne"
+      person_id: "110835"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "William Parson"
+      person_id: "111296"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "director (book direction)"
+      name: "John Kennedy"
+      person_id: "57874"
+    - department: "direction"
+      role: "choreographer"
+      name: "Lew Kessler"
+      person_id: "66953"
+  producers: []
+  crew:
+    - role: "stage manager"
+      name: "John Scott"
+      person_id: "58522"
+    - role: "general stage manager"
+      name: "Sammy Lambert"
+      person_id: "98280"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Mexican Hayride (musical)"
+  url: "https://en.wikipedia.org/wiki/Mexican_Hayride_%28musical%29"
+  pageid: 15808373
+  match_score: 13
+  summary: "Mexican Hayride is a musical with a book by Herbert Fields and Dorothy Fields and music and lyrics by Cole Porter. The show opened  on Broadway in 1944."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Mexican Hayride
 
 *Original musical · opened 28 January 1944 at the Winter Garden Theatre, London*
+
+## Summary
+
+Mexican Hayride is a musical with a book by Herbert Fields and Dorothy Fields and music and lyrics by Cole Porter. The show opened  on Broadway in 1944.
 
 ## Run
 
@@ -35,8 +813,18 @@ sources:
 | Previewed from | — |
 | Closed | 1945-03-17 |
 | Performances | 481 |
-| Theatre | Winter Garden Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Winter Garden Theatre | London | 1944-01-28 | 1945-03-17 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -46,17 +834,53 @@ sources:
 | 2nd Merchant | Horton Henderson |
 | 3d Merchant | Ben Hernandez |
 | 5th Merchant | Bobby Lane |
-| Augustus, Jr. | Eric Roberts, Eric Roberts |
+| Augustus, Jr. | Eric Roberts |
+| Augustus, Jr. | Eric Roberts |
 | Billy | Bill Callahan |
 | Carol | Arthur Gondra |
 | Chief of Police | Richard Bengali |
-| Child | Francine Fernandez, Hank Wolf, Jimmy Dutton |
+| Child | Francine Fernandez |
+| Child | Hank Wolf |
+| Child | Jimmy Dutton |
 | Dagmar Marshak | Luba Malina |
-| Dancer | Aleks Bird, Alicia Krug, Anne Helm, Aura Vainio, Betty Williams, Catherine Hyatt, Dean Mylas, Dean Myles, Donald Powell, Dorothy Hyatt, Edmund Howland, Eric Schepard, James Lanphier, Janet Gaylord, Jeanne Coyne, Jerry Meilan, Jimmy Russell, Joe Viggiano, John Conrad, John Robinson, Leon Palmer, Leonard Bushong, Malka Farber, Margaret Cuddy, Marjorie Gaye, Pat Vecchio, Peggy Holmes, Ramona Lang, Richard Andre, Ted Lund, Terry Lasky, Thor Bassoe, Vera Teatom |
+| Dancer | Ted Lund |
+| Dancer | Terry Lasky |
+| Dancer | Thor Bassoe |
+| Dancer | Vera Teatom |
+| Dancer | Betty Williams |
+| Dancer | Catherine Hyatt |
+| Dancer | Dean Mylas |
+| Dancer | Dean Myles |
+| Dancer | Aleks Bird |
+| Dancer | Donald Powell |
+| Dancer | Dorothy Hyatt |
+| Dancer | Edmund Howland |
+| Dancer | Eric Schepard |
+| Dancer | Alicia Krug |
+| Dancer | James Lanphier |
+| Dancer | Janet Gaylord |
+| Dancer | Jeanne Coyne |
+| Dancer | Jerry Meilan |
+| Dancer | Jimmy Russell |
+| Dancer | Joe Viggiano |
+| Dancer | John Conrad |
+| Dancer | Anne Helm |
+| Dancer | John Robinson |
+| Dancer | Leon Palmer |
+| Dancer | Leonard Bushong |
+| Dancer | Malka Farber |
+| Dancer | Margaret Cuddy |
+| Dancer | Marjorie Gaye |
+| Dancer | Aura Vainio |
+| Dancer | Pat Vecchio |
+| Dancer | Peggy Holmes |
+| Dancer | Ramona Lang |
+| Dancer | Richard Andre |
 | David Winthrop | Wilbur Evans |
 | Eadie Johnson | Edith Meiser |
 | Eleanor | Eleanor Tennis |
-| Joe Bascom | "i" Bobby Clark, Bobby Clark |
+| Joe Bascom | Bobby Clark |
+| Joe Bascom | "i" Bobby Clark |
 | Lolita Cantine | Corinna Mura |
 | Lombo Campos | George Givot |
 | Lottery Girl | Eva Reyes |
@@ -71,13 +895,43 @@ sources:
 | Paul | Paul Haakon |
 | Picador | Jerry Sylvon |
 | Senor Martinez | David Leonard |
-| Show Girl | Margie Markle, Martha McKinney |
-| Showgirl | Andrea Mann, Anita Arden, Candy Jones, Cynthia Cavanaugh, Gail Banner, Mildred Hughes, Nancy Callahan |
-| Singer | Armando Sisto, Barbara Jevne, Charles Flynn, Danny Leeds, Gar Moore, Gedda Petry, Grace Martin, James Mate, Jean Cummings, John O'Neil, Lucille Lewis, Lydia Fredericks, Morton Beck, Naomi Sanders, Perdita Hanson, Robert Tavis, Robert Watoff, Rose Marie Patane, Tony Montell, William Hearne |
+| Show Girl | Margie Markle |
+| Show Girl | Martha McKinney |
+| Showgirl | Candy Jones |
+| Showgirl | Cynthia Cavanaugh |
+| Showgirl | Gail Banner |
+| Showgirl | Andrea Mann |
+| Showgirl | Anita Arden |
+| Showgirl | Mildred Hughes |
+| Showgirl | Nancy Callahan |
+| Singer | Tony Montell |
+| Singer | William Hearne |
+| Singer | Charles Flynn |
+| Singer | Danny Leeds |
+| Singer | Gar Moore |
+| Singer | Gedda Petry |
+| Singer | Grace Martin |
+| Singer | James Mate |
+| Singer | Jean Cummings |
+| Singer | John O'Neil |
+| Singer | Armando Sisto |
+| Singer | Lucille Lewis |
+| Singer | Lydia Fredericks |
+| Singer | Morton Beck |
+| Singer | Barbara Jevne |
+| Singer | Naomi Sanders |
+| Singer | Perdita Hanson |
+| Singer | Robert Tavis |
+| Singer | Robert Watoff |
+| Singer | Rose Marie Patane |
 | Tillie Leeds | Lois Bolton |
 | Woman Vendor | Claire Anderson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -95,6 +949,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | director (book direction) | John Kennedy |
 | director (staging) | Hassard Short |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
@@ -111,6 +969,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general stage manager | Sammy Lambert |
 | stage manager | John Scott |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -121,18 +983,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to mr. todd | Harry Bloomfield |
 | bookwriter | Herbert Fields |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is in London, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Mexican Hayride (musical)](https://en.wikipedia.org/wiki/Mexican_Hayride_%28musical%29) (CC BY-SA).

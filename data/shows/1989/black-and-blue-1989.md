@@ -1,30 +1,654 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2944"
 title: "Black and Blue"
 slug: "black-and-blue-1989"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1989-01-26"
-closing_date: "1991-01-20"
-preview_date: null
-performances: 829
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Minskoff Theatre"
-  city: "New York"
-  id: "7393"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1989-01-26"
+  closing: "1991-01-20"
+counts:
+  previews: null
+  performances: 829
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Minskoff Theatre"
+      city: "New York"
+      start: "1989-01-26"
+      end: "1991-01-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dancer"
+      performer: "Bernard Manners"
+      person_id: "9646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hoofer"
+      performer: "Bunny Briggs"
+      person_id: "13465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carrie Smith"
+      person_id: "15140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Younger Generation"
+      performer: "Cyd Glover"
+      person_id: "20169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Deborah Mitchell"
+      person_id: "22703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dianne Walker"
+      person_id: "23431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Eugene Fleming"
+      person_id: "32350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Frederick J Boothe"
+      person_id: "36947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Germaine Goodson"
+      person_id: "40070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jimmy Slyde"
+      person_id: "55705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ken Roberson"
+      person_id: "63223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Kevin Ramsey"
+      person_id: "63703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Linda Hopkins"
+      person_id: "67764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hoofer"
+      performer: "Lon Chaney"
+      person_id: "68460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Melba Joyce"
+      person_id: "78057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Melvin Washington"
+      person_id: "78185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hoofer"
+      performer: "Ralph Brown"
+      person_id: "91017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Rashamella Cumbo"
+      person_id: "91436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ruth Brown"
+      person_id: "97074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Younger Generation"
+      performer: "Savion Glover"
+      person_id: "98884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Tanya Gibson"
+      person_id: "103061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Younger Generation"
+      performer: "Tarik Winston"
+      person_id: "103099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ted Levy"
+      person_id: "103238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Valerie E Smith"
+      person_id: "106590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Valerie Macklin"
+      person_id: "106612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Van Porter"
+      person_id: "106682"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Leonard Oxley"
+      person_id: "66430"
+    - department: "music"
+      role: "music arranger (additional arrangements)"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "music arranger"
+      name: "Sy Johnson"
+      person_id: "102446"
+    - department: "direction"
+      role: "director"
+      name: "Claudio Segovia"
+      person_id: "18880"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Dianne Walker"
+      person_id: "23431"
+    - department: "direction"
+      role: "choreographer"
+      name: "Fayard Nicholas"
+      person_id: "33544"
+    - department: "design"
+      role: "sound designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Douglas Cox"
+      person_id: "25653"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jane Reisman"
+      person_id: "52726"
+    - department: "design"
+      role: "hair designer"
+      name: "Jean Luc Don Vito"
+      person_id: "53833"
+    - department: "design"
+      role: "logo designer"
+      name: "Juan Gatti"
+      person_id: "60586"
+  producers:
+    - role: "associate producer"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "producer"
+      name: "Mel Howard"
+      person_id: "78011"
+  crew:
+    - role: "production stage manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "stage manager"
+      name: "Ruth E Rinklin"
+      person_id: "97133"
+    - role: "assistant stage manager"
+      name: "Tamara K Heeschen"
+      person_id: "102989"
+  orchestra:
+    - instrument: "bass"
+      performer: "Al McKibbon"
+      person_id: "1637"
+      chair: null
+    - instrument: "guitar"
+      performer: "Billy Butler"
+      person_id: "11475"
+      chair: null
+    - instrument: "trombone"
+      performer: "Britt Woodman"
+      person_id: "13019"
+      chair: null
+    - instrument: "violin"
+      performer: "Claude Williams"
+      person_id: "18810"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Emory Thompson"
+      person_id: "30994"
+      chair: null
+    - instrument: "drums"
+      performer: "Grady Tate"
+      person_id: "41756"
+      chair: null
+    - instrument: "clarinet"
+      performer: "Haywood Henry"
+      person_id: "44699"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1989-01-01"
+  last_week: "1990-01-21"
+  weeks: 56
+  total_gross: 18752396
+  total_attendance: 515536
+  total_performances: 413
+  average_ticket: 36.37
+  average_capacity_pct: 72.6
+  best_week: "1989-12-31"
+  best_week_gross: 532872
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1989-01-01"
+      gross: 135740
+      attendance: 966
+      capacity_pct: 12.17
+      performances: 0
+    - week: "1989-01-08"
+      gross: 174231
+      attendance: 7314
+      capacity_pct: 57.61
+      performances: 0
+    - week: "1989-01-15"
+      gross: 225812
+      attendance: 9583
+      capacity_pct: 75.53
+      performances: 0
+    - week: "1989-01-22"
+      gross: 204568
+      attendance: 7503
+      capacity_pct: 59.13
+      performances: 0
+    - week: "1989-01-29"
+      gross: 232688
+      attendance: 6686
+      capacity_pct: 52.7
+      performances: 5
+    - week: "1989-02-05"
+      gross: 225561
+      attendance: 6702
+      capacity_pct: 52.82
+      performances: 8
+    - week: "1989-02-12"
+      gross: 294709
+      attendance: 9234
+      capacity_pct: 72.78
+      performances: 8
+    - week: "1989-02-19"
+      gross: 343995
+      attendance: 9922
+      capacity_pct: 78.2
+      performances: 8
+    - week: "1989-02-26"
+      gross: 326104
+      attendance: 10286
+      capacity_pct: 81.07
+      performances: 8
+    - week: "1989-03-05"
+      gross: 298811
+      attendance: 9550
+      capacity_pct: 75.27
+      performances: 8
+    - week: "1989-03-12"
+      gross: 333625
+      attendance: 10104
+      capacity_pct: 79.63
+      performances: 8
+    - week: "1989-03-19"
+      gross: 329037
+      attendance: 9949
+      capacity_pct: 78.41
+      performances: 8
+    - week: "1989-03-26"
+      gross: 364404
+      attendance: 9829
+      capacity_pct: 77.47
+      performances: 8
+    - week: "1989-04-02"
+      gross: 337734
+      attendance: 9677
+      capacity_pct: 76.27
+      performances: 8
+    - week: "1989-04-09"
+      gross: 337734
+      attendance: 9677
+      capacity_pct: 76.27
+      performances: 8
+    - week: "1989-04-16"
+      gross: 275634
+      attendance: 7459
+      capacity_pct: 58.79
+      performances: 8
+    - week: "1989-04-23"
+      gross: 320559
+      attendance: 8950
+      capacity_pct: 70.54
+      performances: 8
+    - week: "1989-04-30"
+      gross: 322600
+      attendance: 8814
+      capacity_pct: 69.47
+      performances: 8
+    - week: "1989-05-07"
+      gross: 343588
+      attendance: 9248
+      capacity_pct: 72.89
+      performances: 8
+    - week: "1989-05-14"
+      gross: 360987
+      attendance: 9544
+      capacity_pct: 75.22
+      performances: 8
+    - week: "1989-05-21"
+      gross: 391994
+      attendance: 10404
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1989-05-28"
+      gross: 395395
+      attendance: 10643
+      capacity_pct: 83.88
+      performances: 8
+    - week: "1989-06-04"
+      gross: 293387
+      attendance: 8156
+      capacity_pct: 64.28
+      performances: 8
+    - week: "1989-06-11"
+      gross: 395229
+      attendance: 10745
+      capacity_pct: 84.69
+      performances: 8
+    - week: "1989-06-18"
+      gross: 427142
+      attendance: 11556
+      capacity_pct: 91.08
+      performances: 8
+    - week: "1989-06-25"
+      gross: 391693
+      attendance: 10533
+      capacity_pct: 83.02
+      performances: 8
+    - week: "1989-07-02"
+      gross: 349714
+      attendance: 11098
+      capacity_pct: 87.47
+      performances: 8
+    - week: "1989-07-09"
+      gross: 309598
+      attendance: 10829
+      capacity_pct: 85.35
+      performances: 8
+    - week: "1989-07-16"
+      gross: 359951
+      attendance: 10189
+      capacity_pct: 80.3
+      performances: 8
+    - week: "1989-07-23"
+      gross: 358919
+      attendance: 9902
+      capacity_pct: 78.04
+      performances: 8
+    - week: "1989-07-30"
+      gross: 347470
+      attendance: 9897
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1989-08-06"
+      gross: 335089
+      attendance: 9423
+      capacity_pct: 74.27
+      performances: 8
+    - week: "1989-08-13"
+      gross: 383857
+      attendance: 10863
+      capacity_pct: 85.62
+      performances: 8
+    - week: "1989-08-20"
+      gross: 397071
+      attendance: 11168
+      capacity_pct: 88.02
+      performances: 8
+    - week: "1989-08-27"
+      gross: 330474
+      attendance: 9393
+      capacity_pct: 74.03
+      performances: 8
+    - week: "1989-09-03"
+      gross: 347197
+      attendance: 11022
+      capacity_pct: 86.87
+      performances: 8
+    - week: "1989-09-10"
+      gross: 329986
+      attendance: 10377
+      capacity_pct: 81.79
+      performances: 8
+    - week: "1989-09-17"
+      gross: 379150
+      attendance: 9712
+      capacity_pct: 76.54
+      performances: 8
+    - week: "1989-09-24"
+      gross: 376058
+      attendance: 9590
+      capacity_pct: 75.58
+      performances: 8
+    - week: "1989-10-01"
+      gross: 337436
+      attendance: 8701
+      capacity_pct: 68.58
+      performances: 8
+    - week: "1989-10-08"
+      gross: 405749
+      attendance: 10115
+      capacity_pct: 79.72
+      performances: 8
+    - week: "1989-10-15"
+      gross: 404317
+      attendance: 10132
+      capacity_pct: 79.85
+      performances: 8
+    - week: "1989-10-22"
+      gross: 421842
+      attendance: 10549
+      capacity_pct: 83.14
+      performances: 8
+    - week: "1989-10-29"
+      gross: 409508
+      attendance: 10035
+      capacity_pct: 79.09
+      performances: 8
+    - week: "1989-11-05"
+      gross: 376771
+      attendance: 9059
+      capacity_pct: 71.4
+      performances: 8
+    - week: "1989-11-12"
+      gross: 376459
+      attendance: 9198
+      capacity_pct: 72.49
+      performances: 8
+    - week: "1989-11-19"
+      gross: 349423
+      attendance: 8736
+      capacity_pct: 68.85
+      performances: 8
+    - week: "1989-11-26"
+      gross: 413036
+      attendance: 9463
+      capacity_pct: 74.58
+      performances: 8
+    - week: "1989-12-03"
+      gross: 344314
+      attendance: 8246
+      capacity_pct: 64.99
+      performances: 8
+    - week: "1989-12-10"
+      gross: 378630
+      attendance: 9064
+      capacity_pct: 71.44
+      performances: 8
+    - week: "1989-12-17"
+      gross: 259190
+      attendance: 6447
+      capacity_pct: 50.81
+      performances: 8
+    - week: "1989-12-24"
+      gross: 237106
+      attendance: 6025
+      capacity_pct: 47.49
+      performances: 8
+    - week: "1989-12-31"
+      gross: 532872
+      attendance: 12373
+      capacity_pct: 97.52
+      performances: 8
+    - week: "1990-01-07"
+      gross: 275436
+      attendance: 7030
+      capacity_pct: 55.41
+      performances: 8
+    - week: "1990-01-14"
+      gross: 282800
+      attendance: 7270
+      capacity_pct: 57.3
+      performances: 8
+    - week: "1990-01-21"
+      gross: 260012
+      attendance: 6596
+      capacity_pct: 51.99
+      performances: 8
+wikipedia:
+  title: "Black and Blue (musical)"
+  url: "https://en.wikipedia.org/wiki/Black_and_Blue_%28musical%29"
+  pageid: 7996647
+  match_score: 8
+  summary: "Black and Blue is a musical revue celebrating the black culture of dance and music in Paris between World War I and World War II.\nBased on an idea by Mel Howard and conceived by Hector Orezzoli and Claudio Segovia, it consists of songs by artists such as W. C. Handy, Louis Armstrong, Duke Ellington, Fats Waller, Eubie Blake, and Big Maybelle and skits peppered with bits of bawdy humor."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Black and Blue
 
 *Original revue · opened 26 January 1989 at the Minskoff Theatre, New York*
+
+## Summary
+
+Black and Blue is a musical revue celebrating the black culture of dance and music in Paris between World War I and World War II.
+Based on an idea by Mel Howard and conceived by Hector Orezzoli and Claudio Segovia, it consists of songs by artists such as W. C. Handy, Louis Armstrong, Duke Ellington, Fats Waller, Eubie Blake, and Big Maybelle and skits peppered with bits of bawdy humor.
 
 ## Run
 
@@ -34,20 +658,51 @@ sources:
 | Previewed from | — |
 | Closed | 1991-01-20 |
 | Performances | 829 |
-| Theatre | Minskoff Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Minskoff Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Dancer | Bernard Manners, Deborah Mitchell, Eugene Fleming, Frederick J Boothe, Germaine Goodson, Ken Roberson, Kevin Ramsey, Melvin Washington, Rashamella Cumbo, Tanya Gibson, Ted Levy, Valerie E Smith, Valerie Macklin, Van Porter |
-| Hoofer | Bunny Briggs, Lon Chaney, Ralph Brown |
-| Performer | Carrie Smith, Dianne Walker, Jimmy Slyde, Linda Hopkins, Ruth Brown |
+| Dancer | Tanya Gibson |
+| Dancer | Ted Levy |
+| Dancer | Valerie E Smith |
+| Dancer | Valerie Macklin |
+| Dancer | Van Porter |
+| Dancer | Deborah Mitchell |
+| Dancer | Eugene Fleming |
+| Dancer | Frederick J Boothe |
+| Dancer | Germaine Goodson |
+| Dancer | Ken Roberson |
+| Dancer | Kevin Ramsey |
+| Dancer | Melvin Washington |
+| Dancer | Rashamella Cumbo |
+| Dancer | Bernard Manners |
+| Hoofer | Bunny Briggs |
+| Hoofer | Lon Chaney |
+| Hoofer | Ralph Brown |
+| Performer | Carrie Smith |
+| Performer | Dianne Walker |
+| Performer | Jimmy Slyde |
+| Performer | Linda Hopkins |
+| Performer | Ruth Brown |
 | Singer | Melba Joyce |
-| Younger Generation | Cyd Glover, Savion Glover, Tarik Winston |
+| Younger Generation | Tarik Winston |
+| Younger Generation | Cyd Glover |
+| Younger Generation | Savion Glover |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -122,16 +777,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Minskoff Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 56 |
+| First report | 1989-01-01 |
+| Last report | 1990-01-21 |
+| Total gross | $18,752,396 |
+| Paid attendance | 515,536 |
+| Reported performances | 413 |
+| Average ticket | $36.37 |
+| Average capacity | 72.6% |
+| Best week | 1989-12-31 · $532,872 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Black and Blue (musical)](https://en.wikipedia.org/wiki/Black_and_Blue_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

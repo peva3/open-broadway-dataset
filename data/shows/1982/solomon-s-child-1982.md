@@ -1,25 +1,200 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323767"
 title: "Solomon's Child"
 slug: "solomon-s-child-1982"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1982-04-08"
-closing_date: "1982-04-11"
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Little Theatre"
-  city: "New York"
-  id: "7027"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1982-04-08"
+  closing: "1982-04-11"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Little Theatre"
+      city: "New York"
+      start: "1982-04-08"
+      end: "1982-04-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Balthazar"
+      performer: "Anthony Zerbe"
+      person_id: "6286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liz"
+      performer: "Catherine Byers"
+      person_id: "15323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Naomi"
+      performer: "Deborah Hedwall"
+      person_id: "22687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Ellis Williams"
+      person_id: "30115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shelley"
+      performer: "Evan Handler"
+      person_id: "32707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Naomi"
+      performer: "Ilvi Dulack"
+      person_id: "48166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liz"
+      performer: "Joanna Merlin"
+      person_id: "56093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allan"
+      performer: "John McMartin"
+      person_id: "58130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Balthazar"
+      performer: "John Seitz"
+      person_id: "58530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trooper"
+      performer: "Mike Houlihan"
+      person_id: "79601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trooper"
+      performer: "Munson Hicks"
+      person_id: "82882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Tom Nardini"
+      person_id: "105530"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "John Tillinger"
+      person_id: "58682"
+    - department: "design"
+      role: "costume designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "scenic designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+  producers:
+    - role: "producer"
+      name: "FDM Productions"
+      person_id: "33352"
+  crew:
+    - role: "production stage manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+    - role: "assistant stage manager"
+      name: "Robin Kevrick"
+      person_id: "95146"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Solomon's Child
@@ -34,23 +209,41 @@ sources:
 | Previewed from | — |
 | Closed | 1982-04-11 |
 | Performances | 4 |
-| Theatre | Little Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Little Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Allan | John McMartin |
-| Balthazar | Anthony Zerbe, John Seitz |
+| Balthazar | John Seitz |
+| Balthazar | Anthony Zerbe |
 | Joe | Ellis Williams |
-| Liz | Catherine Byers, Joanna Merlin |
-| Naomi | Deborah Hedwall, Ilvi Dulack |
+| Liz | Catherine Byers |
+| Liz | Joanna Merlin |
+| Naomi | Deborah Hedwall |
+| Naomi | Ilvi Dulack |
 | Sam | Tom Nardini |
 | Shelley | Evan Handler |
-| Trooper | Mike Houlihan, Munson Hicks |
+| Trooper | Mike Houlihan |
+| Trooper | Munson Hicks |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,6 +276,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Robin Kevrick |
 | production stage manager | Franklin Keysar |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -91,17 +288,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Gerry Goodstein |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,25 +1,236 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320724"
 title: "The Walking Gentleman"
 slug: "the-walking-gentleman-1942"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1942-05-07"
-closing_date: "1942-05-12"
-preview_date: null
-performances: 6
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1942-05-07"
+  closing: "1942-05-12"
+counts:
+  previews: null
+  performances: 6
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1942-05-07"
+      end: "1942-05-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Poole"
+      performer: "A J Herbert"
+      person_id: "233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doris"
+      performer: "Arlene Francis"
+      person_id: "6570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Benoit"
+      performer: "Arnold Korff"
+      person_id: "6715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Hertz"
+      performer: "Clarence Derwent"
+      person_id: "18605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Savage"
+      performer: "Clay Clement"
+      person_id: "18894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Lake"
+      performer: "Cledge Roberts"
+      person_id: "18949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lanyon"
+      performer: "David Stewart"
+      person_id: "22317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frazier"
+      performer: "George Spaulding"
+      person_id: "39420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Connie"
+      performer: "Jane Forbes"
+      person_id: "52572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wrinkles"
+      performer: "Lew Hearn"
+      person_id: "66945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Shriver"
+      performer: "Margery Maude"
+      person_id: "72782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsie Ellis"
+      performer: "Margo Railton"
+      person_id: "72860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marmot"
+      performer: "Oscar Polk"
+      person_id: "86258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Blake"
+      performer: "Richard Gaines"
+      person_id: "92746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Blum"
+      performer: "Roderick Maybee"
+      person_id: "95287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newcome"
+      performer: "Ross Chetwynd"
+      person_id: "96386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Marshall"
+      performer: "Ruth Thea Ford"
+      person_id: "97444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myrtle Tracey"
+      performer: "Toni Gilman"
+      person_id: "105796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Victor Francen"
+      person_id: "107157"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Marion Gering"
+      person_id: "74063"
+    - department: "design"
+      role: "scenic designer"
+      name: "Harry Horner"
+      person_id: "44060"
+  producers:
+    - role: "producer"
+      name: "Albert Lewis"
+      person_id: "2146"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Walking Gentleman
@@ -34,8 +245,14 @@ sources:
 | Previewed from | — |
 | Closed | 1942-05-12 |
 | Performances | 6 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -61,7 +278,15 @@ sources:
 | Savage | Clay Clement |
 | Wrinkles | Lew Hearn |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -81,24 +306,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Albert Lewis |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | George Perkins |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

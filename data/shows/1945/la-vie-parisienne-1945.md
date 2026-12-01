@@ -1,25 +1,457 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2474"
 title: "La Vie Parisienne"
 slug: "la-vie-parisienne-1945"
+aliases: []
 show_type: "opera"
 production_type: null
-opening_date: "1945-01-12"
-closing_date: null
-preview_date: null
-performances: 37
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "City Center"
-  city: "New York"
-  id: "7191"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1945-01-12"
+  closing: null
+counts:
+  previews: null
+  performances: 37
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "City Center"
+      city: "New York"
+      start: "1945-01-12"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ballet"
+      performer: "Aline Dubois"
+      person_id: "3560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Premiere Dansueuse"
+      performer: "Anna Istomina"
+      person_id: "5578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Hutchinson"
+      performer: "Arthur Newman"
+      person_id: "7203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Barkev Vartanyan"
+      person_id: "8446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delivery Person"
+      performer: "Bonnie Murray"
+      person_id: "12438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Comte Raoul de Gardefu"
+      performer: "Brian Lawrence"
+      person_id: "12893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Charlotte Cheney"
+      person_id: "17276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jackson"
+      performer: "David Morris"
+      person_id: "22079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet"
+      performer: "Deanne Benmore"
+      person_id: "22618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delivery Person"
+      performer: "Doris Sward"
+      person_id: "24759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron Bobinet"
+      performer: "Edward Roecker"
+      person_id: "28255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Premiere Dansueuse"
+      performer: "Elena Kramarr"
+      person_id: "29246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet"
+      performer: "Elmer Maddox"
+      person_id: "30164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Flora Previn"
+      person_id: "33891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabrielle"
+      performer: "Frances Watkins"
+      person_id: "34870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delivery Person"
+      performer: "George Bakos"
+      person_id: "38331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet"
+      performer: "Gloria Morgan"
+      person_id: "41113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newsboy"
+      performer: "Irene E Sherrock"
+      person_id: "48434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet"
+      performer: "Irene Larson"
+      person_id: "48490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Premiere Dansueuse"
+      performer: "James Lyons"
+      person_id: "51831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet"
+      performer: "Jane Kiser"
+      person_id: "52645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet"
+      performer: "Jane Rattinger"
+      person_id: "52724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Jean Mary Lawrence"
+      person_id: "53655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Jean Reeves"
+      person_id: "53718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Jeannette Weise"
+      person_id: "54101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "John J Girt"
+      person_id: "57801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet"
+      performer: "Julian Mitchell"
+      person_id: "61092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "June Dunn"
+      person_id: "61414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet"
+      performer: "Kirra LeHachova"
+      person_id: "63938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alphonse"
+      performer: "Lee Edwards"
+      person_id: "65606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evelyn"
+      performer: "Lillian Andersen"
+      person_id: "67268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Loretta Schere"
+      person_id: "68618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Louise Barnhart"
+      person_id: "69350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Metella"
+      performer: "Marion Carter"
+      person_id: "73991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Mary Lou Wallace"
+      person_id: "76010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Millicent Lewis"
+      person_id: "79985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Nicholas J Insardi"
+      person_id: "84580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Patricia Glennon"
+      person_id: "86991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Phillip George"
+      person_id: "89910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet"
+      performer: "Rex Harrower"
+      person_id: "92322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Rosalind Guest"
+      person_id: "95979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Roy Ballard"
+      person_id: "96485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Salvatore Cosentino"
+      person_id: "98016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet"
+      performer: "Stephen Billings"
+      person_id: "101204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Custom Inspector"
+      performer: "Sylvan Evans"
+      person_id: "102593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "William Peen Bradford"
+      person_id: "111302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "William Schwarz"
+      person_id: "111471"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Antal Dorati"
+      person_id: "6109"
+    - department: "music"
+      role: "choral director"
+      name: "Irving Landau"
+      person_id: "48774"
+    - department: "music"
+      role: "composer"
+      name: "Jacques Offenbach"
+      person_id: "51033"
+    - department: "music"
+      role: "lyricist"
+      name: "Marion Farquhar"
+      person_id: "74043"
+    - department: "direction"
+      role: "choreographer"
+      name: "Léonide Massine"
+      person_id: "70543"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Ralph Herbert"
+      person_id: "91080"
+    - department: "design"
+      role: "costume designer"
+      name: "Ladislas Czettel"
+      person_id: "64494"
+    - department: "design"
+      role: "scenic designer"
+      name: "Richard Rychtarik"
+      person_id: "93107"
+  producers:
+    - role: "producer"
+      name: "Yolanda Mero Irian"
+      person_id: "112290"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # La Vie Parisienne
@@ -34,29 +466,72 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 37 |
-| Theatre | City Center |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | City Center, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Alphonse | Lee Edwards |
-| Ballet | Aline Dubois, Deanne Benmore, Elmer Maddox, Gloria Morgan, Irene Larson, Jane Kiser, Jane Rattinger, Julian Mitchell, Kirra LeHachova, Rex Harrower, Stephen Billings |
+| Ballet | Stephen Billings |
+| Ballet | Deanne Benmore |
+| Ballet | Elmer Maddox |
+| Ballet | Aline Dubois |
+| Ballet | Gloria Morgan |
+| Ballet | Irene Larson |
+| Ballet | Jane Kiser |
+| Ballet | Jane Rattinger |
+| Ballet | Julian Mitchell |
+| Ballet | Kirra LeHachova |
+| Ballet | Rex Harrower |
 | Baron Bobinet | Edward Roecker |
-| Chorus | Barkev Vartanyan, Charlotte Cheney, Flora Previn, Jean Mary Lawrence, Jean Reeves, Jeannette Weise, John J Girt, June Dunn, Loretta Schere, Louise Barnhart, Mary Lou Wallace, Millicent Lewis, Nicholas J Insardi, Patricia Glennon, Phillip George, Rosalind Guest, Roy Ballard, Salvatore Cosentino, William Peen Bradford, William Schwarz |
+| Chorus | William Peen Bradford |
+| Chorus | William Schwarz |
+| Chorus | Charlotte Cheney |
+| Chorus | Flora Previn |
+| Chorus | Jean Mary Lawrence |
+| Chorus | Jean Reeves |
+| Chorus | Jeannette Weise |
+| Chorus | John J Girt |
+| Chorus | June Dunn |
+| Chorus | Loretta Schere |
+| Chorus | Louise Barnhart |
+| Chorus | Mary Lou Wallace |
+| Chorus | Millicent Lewis |
+| Chorus | Barkev Vartanyan |
+| Chorus | Nicholas J Insardi |
+| Chorus | Patricia Glennon |
+| Chorus | Phillip George |
+| Chorus | Rosalind Guest |
+| Chorus | Roy Ballard |
+| Chorus | Salvatore Cosentino |
 | Comte Raoul de Gardefu | Brian Lawrence |
 | Custom Inspector | Sylvan Evans |
-| Delivery Person | Bonnie Murray, Doris Sward, George Bakos |
+| Delivery Person | Bonnie Murray |
+| Delivery Person | Doris Sward |
+| Delivery Person | George Bakos |
 | Evelyn | Lillian Andersen |
 | Gabrielle | Frances Watkins |
 | Jackson | David Morris |
 | Metella | Marion Carter |
 | Mr. Hutchinson | Arthur Newman |
 | Newsboy | Irene E Sherrock |
-| Premiere Dansueuse | Anna Istomina, Elena Kramarr, James Lyons |
+| Premiere Dansueuse | Elena Kramarr |
+| Premiere Dansueuse | James Lyons |
+| Premiere Dansueuse | Anna Istomina |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -87,25 +562,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Yolanda Mero Irian |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Frank Torloff |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

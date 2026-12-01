@@ -1,30 +1,211 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-312373"
 title: "Blithe Spirit"
 slug: "blithe-spirit-1987"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1987-03-31"
-closing_date: "1987-06-28"
-preview_date: null
-performances: 104
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Neil Simon Theatre"
-  city: "New York"
-  id: "6985"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1987-03-31"
+  closing: "1987-06-28"
+counts:
+  previews: null
+  performances: 104
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Neil Simon Theatre"
+      city: "New York"
+      start: "1987-03-31"
+      end: "1987-06-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Elvira"
+      performer: "Blythe Danner"
+      person_id: "11908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Arcati"
+      performer: "Geraldine Page"
+      person_id: "40003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elvira"
+      performer: "Jennifer Harmon"
+      person_id: "54538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth"
+      performer: "Judith Ivey"
+      person_id: "60704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith"
+      performer: "Le+ClanchÃ© du+Rand"
+      person_id: "65435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Bradman"
+      performer: "Lewis Arlt"
+      person_id: "66989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith"
+      performer: "Nicola Cavendish"
+      person_id: "84747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Bradman"
+      performer: "Patricia Conolly"
+      person_id: "86953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles"
+      performer: "Richard Chamberlain"
+      person_id: "92591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Bradman"
+      performer: "William LeMassena"
+      person_id: "111054"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger"
+      name: "Marvin Hamlisch"
+      person_id: "75467"
+    - department: "direction"
+      role: "director"
+      name: "Brian Murray"
+      person_id: "12918"
+    - department: "design"
+      role: "scenic designer"
+      name: "Finlay James"
+      person_id: "33768"
+    - department: "design"
+      role: "sound designer"
+      name: "Jan Nebozenko"
+      person_id: "52422"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "costume designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+  producers:
+    - role: "producer"
+      name: "Douglas Urbanski"
+      person_id: "25757"
+    - role: "producer (in association with)"
+      name: "Duncan C Weldon"
+      person_id: "25925"
+  crew:
+    - role: "production stage manager"
+      name: "Murray Gitlin"
+      person_id: "83035"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Blithe Spirit (play)"
+  url: "https://en.wikipedia.org/wiki/Blithe_Spirit_%28play%29"
+  pageid: 448898
+  match_score: 11
+  summary: "Blithe Spirit is a comic play by Noël Coward, described by the author as \"an improbable farce in three acts\". The play concerns the socialite and novelist Charles Condomine, who invites the eccentric medium and clairvoyant Madame Arcati to his house to conduct a séance, hoping to gather material for his next book. The scheme backfires when he is haunted by the ghost of his wilful and temperamental first wife, Elvira, after the séance. Elvira makes continual attempts to disrupt Charles's marriage to his second wife, Ruth, who cannot see or hear the ghost.\nThe play was first seen in the West End in 1941 and ran for 1,997 performances, a new record for a non-musical play in London. It also did well on Broadway later that year, running for 657 performances. The play was adapted for the cinema in 1945; a second film version followed in 2020. Coward directed a musical adaptation, High Spirits, seen on Broadway and in the West End in 1964. Radio and television presentations of the play have been broadcast in Britain and the US from 1944 onwards. It continues to be revived in the West End, on Broadway and elsewhere."
+  plot: "Charles Condomine is a successful novelist. At the start of the play, while dressing for dinner, he and his second wife, Ruth, discuss his first wife, Elvira, who died young, seven years earlier. He comments, \"I remember her physical attractiveness, which was tremendous, and her spiritual integrity, which was nil\". Among the Condomines' dinner guests is an eccentric medium, Madame Arcati, whom Charles has invited in the hope of learning about the occult for a story he is writing. He has arranged for her to conduct a séance after dinner. During the séance she plays a recording of Irving Berlin's song \"Always\" on the gramophone, inadvertently attracting the ghost of Elvira.\nThe medium leaves, unaware of what she has done. Only Charles can see or hear Elvira, and Ruth does not believe that Elvira exists, until a floating vase is handed to her out of thin air. The ghostly Elvira makes continued, and increasingly desperate, efforts to disrupt Charles's current marriage. Charles accuses her of being \"feckless and irresponsible and morally unstable\". She finally sabotages his car in the hope of killing him so that he will join her in the spirit world, but it is Ruth rather than Charles who drives off and is killed.\nRuth's ghost immediately comes back for revenge on Elvira, and though Charles cannot at first see Ruth, he can see that Elvira is being chased and tormented, and his house is in uproar. He calls Madame Arcati back to exorcise both the spirits, but instead of banishing them she unintentionally materialises Ruth. With both his dead wives now fully visible, and neither of them in the best of tempers, Charles, together with Madame Arcati, goes through séance after séance and spell after spell to try to exorcise them. It is not until Madame Arcati works out that the housemaid, Edith, is psychic and had unwittingly been the conduit through which Elvira was summoned that she succeeds in dematerialising both ghosts. Charles is left seemingly in peace, but Madame Arcati, hinting that the ghosts may still be around unseen, warns him that he should go far away as soon as possible. Coward repeats one of his signature theatrical devices at the end of the play, where the central character tiptoes out as the curtain falls – a device that he also used in Present Laughter, Private Lives and Hay Fever. Charles bids his vanished wives farewell and leaves at once; the unseen ghosts throw things and wreck the room as soon as he has gone."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Blithe Spirit
 
 *Revival play · opened 31 March 1987 at the Neil Simon Theatre, New York*
+
+## Summary
+
+Blithe Spirit is a comic play by Noël Coward, described by the author as "an improbable farce in three acts". The play concerns the socialite and novelist Charles Condomine, who invites the eccentric medium and clairvoyant Madame Arcati to his house to conduct a séance, hoping to gather material for his next book. The scheme backfires when he is haunted by the ghost of his wilful and temperamental first wife, Elvira, after the séance. Elvira makes continual attempts to disrupt Charles's marriage to his second wife, Ruth, who cannot see or hear the ghost.
+The play was first seen in the West End in 1941 and ran for 1,997 performances, a new record for a non-musical play in London. It also did well on Broadway later that year, running for 657 performances. The play was adapted for the cinema in 1945; a second film version followed in 2020. Coward directed a musical adaptation, High Spirits, seen on Broadway and in the West End in 1964. Radio and television presentations of the play have been broadcast in Britain and the US from 1944 onwards. It continues to be revived in the West End, on Broadway and elsewhere.
 
 ## Run
 
@@ -34,22 +215,35 @@ sources:
 | Previewed from | — |
 | Closed | 1987-06-28 |
 | Performances | 104 |
-| Theatre | Neil Simon Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Neil Simon Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Charles | Richard Chamberlain |
-| Doctor Bradman | Lewis Arlt, William LeMassena |
-| Edith | Le+ClanchÃ© du+Rand, Nicola Cavendish |
-| Elvira | Blythe Danner, Jennifer Harmon |
+| Doctor Bradman | William LeMassena |
+| Doctor Bradman | Lewis Arlt |
+| Edith | Le+ClanchÃ© du+Rand |
+| Edith | Nicola Cavendish |
+| Elvira | Blythe Danner |
+| Elvira | Jennifer Harmon |
 | Madame Arcati | Geraldine Page |
 | Mrs. Bradman | Patricia Conolly |
 | Ruth | Judith Ivey |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -90,6 +284,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Murray Gitlin |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,17 +296,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Charles Condomine is a successful novelist. At the start of the play, while dressing for dinner, he and his second wife, Ruth, discuss his first wife, Elvira, who died young, seven years earlier. He comments, "I remember her physical attractiveness, which was tremendous, and her spiritual integrity, which was nil". Among the Condomines' dinner guests is an eccentric medium, Madame Arcati, whom Charles has invited in the hope of learning about the occult for a story he is writing. He has arranged for her to conduct a séance after dinner. During the séance she plays a recording of Irving Berlin's song "Always" on the gramophone, inadvertently attracting the ghost of Elvira.
+The medium leaves, unaware of what she has done. Only Charles can see or hear Elvira, and Ruth does not believe that Elvira exists, until a floating vase is handed to her out of thin air. The ghostly Elvira makes continued, and increasingly desperate, efforts to disrupt Charles's current marriage. Charles accuses her of being "feckless and irresponsible and morally unstable". She finally sabotages his car in the hope of killing him so that he will join her in the spirit world, but it is Ruth rather than Charles who drives off and is killed.
+Ruth's ghost immediately comes back for revenge on Elvira, and though Charles cannot at first see Ruth, he can see that Elvira is being chased and tormented, and his house is in uproar. He calls Madame Arcati back to exorcise both the spirits, but instead of banishing them she unintentionally materialises Ruth. With both his dead wives now fully visible, and neither of them in the best of tempers, Charles, together with Madame Arcati, goes through séance after séance and spell after spell to try to exorcise them. It is not until Madame Arcati works out that the housemaid, Edith, is psychic and had unwittingly been the conduit through which Elvira was summoned that she succeeds in dematerialising both ghosts. Charles is left seemingly in peace, but Madame Arcati, hinting that the ghosts may still be around unseen, warns him that he should go far away as soon as possible. Coward repeats one of his signature theatrical devices at the end of the play, where the central character tiptoes out as the curtain falls – a device that he also used in Present Laughter, Private Lives and Hay Fever. Charles bids his vanished wives farewell and leaves at once; the unseen ghosts throw things and wreck the room as soon as he has gone.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Blithe Spirit (play)](https://en.wikipedia.org/wiki/Blithe_Spirit_%28play%29) (CC BY-SA).

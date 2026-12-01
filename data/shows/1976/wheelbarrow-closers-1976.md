@@ -1,30 +1,183 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323328"
 title: "Wheelbarrow Closers"
 slug: "wheelbarrow-closers-1976"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1976-10-11"
-closing_date: "1976-10-16"
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Bijou Theatre"
-  city: "New York"
-  id: "7145"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1976-10-11"
+  closing: "1976-10-16"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Bijou Theatre"
+      city: "New York"
+      start: "1976-10-11"
+      end: "1976-10-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Chester Grant"
+      performer: "Danny Aiello"
+      person_id: "21141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beatrice Grant"
+      performer: "Frances Helm"
+      person_id: "34663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry Freede"
+      performer: "Harvey Siegel"
+      person_id: "44596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chet Grant"
+      performer: "James Allen Bartz"
+      person_id: "51155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Millie Grant"
+      performer: "Norah Foster"
+      person_id: "85229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Mogan"
+      performer: "Ray Serra"
+      person_id: "91620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilfred Dee"
+      performer: "Tom Degidon"
+      person_id: "105353"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Paul Sorvino"
+      person_id: "88004"
+    - department: "design"
+      role: "scenic designer"
+      name: "Charles Carmello Jr."
+      person_id: "16056"
+    - department: "design"
+      role: "costume designer"
+      name: "Jan Wallace"
+      person_id: "52438"
+    - department: "design"
+      role: "lighting designer"
+      name: "Leon DiLeone"
+      person_id: "66194"
+  producers:
+    - role: "producer (in association with)"
+      name: "George Tunick"
+      person_id: "39507"
+    - role: "associate producer"
+      name: "Howard Wesson"
+      person_id: "47565"
+    - role: "producer"
+      name: "Tony Conforti"
+      person_id: "105865"
+  crew:
+    - role: "production stage manager"
+      name: "Gary Stein"
+      person_id: "37772"
+    - role: "assistant stage manager"
+      name: "Jane Barish"
+      person_id: "52472"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Wheelbarrow Closers"
+  url: "https://en.wikipedia.org/wiki/Wheelbarrow_Closers"
+  pageid: 31779230
+  match_score: 6
+  summary: "Wheelbarrow Closers is a 1976 play written by Louis La Russo II. The show opened at the Bijou Theatre on October 11, 1976 and closed on October 16, 1976 after 8 performances."
+  plot: "In the present at the Grant household, a tough sales executive comes to grips with the problem of his own retirement."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Wheelbarrow Closers
 
 *Original play · opened 11 October 1976 at the Bijou Theatre, New York*
+
+## Summary
+
+Wheelbarrow Closers is a 1976 play written by Louis La Russo II. The show opened at the Bijou Theatre on October 11, 1976 and closed on October 16, 1976 after 8 performances.
 
 ## Run
 
@@ -34,8 +187,14 @@ sources:
 | Previewed from | — |
 | Closed | 1976-10-16 |
 | Performances | 8 |
-| Theatre | Bijou Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Bijou Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,7 +208,15 @@ sources:
 | Millie Grant | Norah Foster |
 | Wilfred Dee | Tom Degidon |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,6 +252,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Jane Barish |
 | production stage manager | Gary Stein |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +266,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Carol Luiken |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In the present at the Grant household, a tough sales executive comes to grips with the problem of his own retirement.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Wheelbarrow Closers](https://en.wikipedia.org/wiki/Wheelbarrow_Closers) (CC BY-SA).

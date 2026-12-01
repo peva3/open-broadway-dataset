@@ -1,25 +1,320 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3942"
 title: "Chauve-Souris [1943]"
 slug: "chauve-souris-1943-1943"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1943-08-12"
-closing_date: "1943-08-21"
-preview_date: null
-performances: 12
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1943-08-12"
+  closing: "1943-08-21"
+counts:
+  previews: null
+  performances: 12
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1943-08-12"
+      end: "1943-08-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Arcady Stoyanovsky"
+      person_id: "6436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Arsen Tarpoff"
+      person_id: "6770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Audrey Keane"
+      person_id: "7621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Blanche Sanborska"
+      person_id: "11851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Cyprienne Gabelman"
+      person_id: "20245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dania Krupska"
+      person_id: "20848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Fern Sironi"
+      person_id: "33692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Florence Berline"
+      person_id: "33938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "George Yurka"
+      person_id: "39637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Georges Doubrovsky"
+      person_id: "39654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Georgiana Bannister"
+      person_id: "39763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jack Gansert"
+      person_id: "50257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jeanne Soudeikina"
+      person_id: "54033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leo Resnickoff"
+      person_id: "66132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leo Vlassoff"
+      person_id: "66149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leon Greanin"
+      person_id: "66215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lev Xanoff"
+      person_id: "66907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marusia Sava"
+      person_id: "75441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael Dalamatoff"
+      person_id: "78576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michel Michon"
+      person_id: "79355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nicholas Dontzoff"
+      person_id: "84559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nicolas Yourovsky"
+      person_id: "84764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Norma Slavina"
+      person_id: "85337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Olga Nicolaeva"
+      person_id: "85783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sergei Zdanoff"
+      person_id: "99307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Simeon Karavaeff"
+      person_id: "100262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tatiana Pobers"
+      person_id: "103115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Vera Pavlovska"
+      person_id: "106920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Vladimir Lazarev"
+      person_id: "108269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Zinaida Alvers"
+      person_id: "112597"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Gleb Yellin"
+      person_id: "40906"
+    - department: "direction"
+      role: "director"
+      name: "Michael Michon"
+      person_id: "78984"
+    - department: "direction"
+      role: "choreographer"
+      name: "Vecheslav Swoboda"
+      person_id: "106771"
+  producers:
+    - role: "producer"
+      name: "Leon Greanin"
+      person_id: "66215"
+    - role: "producer (by arrangement with)"
+      name: "Nikita Balieff"
+      person_id: "81413"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Chauve-Souris [1943]
@@ -34,16 +329,55 @@ sources:
 | Previewed from | — |
 | Closed | 1943-08-21 |
 | Performances | 12 |
-| Theatre | Royale Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Arcady Stoyanovsky, Arsen Tarpoff, Audrey Keane, Blanche Sanborska, Cyprienne Gabelman, Dania Krupska, Fern Sironi, Florence Berline, George Yurka, Georges Doubrovsky, Georgiana Bannister, Jack Gansert, Jeanne Soudeikina, Leo Resnickoff, Leo Vlassoff, Leon Greanin, Lev Xanoff, Marusia Sava, Michael Dalamatoff, Michel Michon, Nicholas Dontzoff, Nicolas Yourovsky, Norma Slavina, Olga Nicolaeva, Sergei Zdanoff, Simeon Karavaeff, Tatiana Pobers, Vera Pavlovska, Vladimir Lazarev, Zinaida Alvers |
+| Performer | Simeon Karavaeff |
+| Performer | Tatiana Pobers |
+| Performer | Vera Pavlovska |
+| Performer | Vladimir Lazarev |
+| Performer | Zinaida Alvers |
+| Performer | Blanche Sanborska |
+| Performer | Cyprienne Gabelman |
+| Performer | Dania Krupska |
+| Performer | Fern Sironi |
+| Performer | Florence Berline |
+| Performer | George Yurka |
+| Performer | Georges Doubrovsky |
+| Performer | Georgiana Bannister |
+| Performer | Jack Gansert |
+| Performer | Jeanne Soudeikina |
+| Performer | Arcady Stoyanovsky |
+| Performer | Leo Resnickoff |
+| Performer | Leo Vlassoff |
+| Performer | Leon Greanin |
+| Performer | Lev Xanoff |
+| Performer | Arsen Tarpoff |
+| Performer | Marusia Sava |
+| Performer | Audrey Keane |
+| Performer | Michael Dalamatoff |
+| Performer | Michel Michon |
+| Performer | Nicholas Dontzoff |
+| Performer | Nicolas Yourovsky |
+| Performer | Norma Slavina |
+| Performer | Olga Nicolaeva |
+| Performer | Sergei Zdanoff |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -58,6 +392,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | choreographer | Vecheslav Swoboda |
 | director | Michael Michon |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
@@ -65,18 +403,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Leon Greanin |
 | producer (by arrangement with) | Nikita Balieff |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

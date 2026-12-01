@@ -1,31 +1,282 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5657"
 title: "A Little Night Music"
 slug: "a-little-night-music-1973"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1973-02-25"
-closing_date: "1974-08-03"
-preview_date: null
-performances: 601
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Colonial Theatre"
-  city: "Boston"
-  id: "5567"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1973-02-25"
+  closing: "1974-08-03"
+counts:
+  previews: null
+  performances: 601
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Colonial Theatre"
+        city: "Boston"
+        start: "1973-02-25"
+        end: "1974-08-03"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Anderssen"
+      performer: "Barbara Lang"
+      person_id: "8283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Lindquist"
+      performer: "Benjamin Rayson"
+      person_id: "9439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Segstrom"
+      performer: "Beth Fowler"
+      person_id: "10295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Petra"
+      performer: "D'Jamin Bartlett"
+      person_id: "20299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Erlanson"
+      performer: "Gene Varrone"
+      person_id: "38047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frid"
+      performer: "George Lee Andrews"
+      person_id: "39020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Desiree Armfeldt"
+      performer: "Glynis Johns"
+      person_id: "41178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Armfeldt"
+      performer: "Hermione Gingold"
+      person_id: "46876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fredrika Armfeldt"
+      performer: "Judy Kahan"
+      person_id: "60794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Carl-Magnus Malcolm"
+      performer: "Laurence Guittard"
+      person_id: "65120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederik Egerman"
+      performer: "Len Cariou"
+      person_id: "65919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Carl-Magnus Malcolm"
+      performer: "Len Gochman"
+      person_id: "65925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henrik Egerman"
+      performer: "Mark Lambert"
+      person_id: "74696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess Charlotte Malcolm"
+      performer: "Patricia Elliott"
+      person_id: "86973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Osa"
+      performer: "Sherry Mathis"
+      person_id: "99827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Nordstrom"
+      performer: "Teri Ralston"
+      person_id: "103477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne Egerman"
+      performer: "Victoria Mallory"
+      person_id: "107298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertrand"
+      performer: "Will Sharpe Marshall"
+      person_id: "110046"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Annette Brafman Meyers"
+      person_id: "5966"
+    - department: "direction"
+      role: "director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "choreographer"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "design"
+      role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "hair designer"
+      name: "Charles La France"
+      person_id: "16605"
+    - department: "design"
+      role: "costume designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+  crew:
+    - role: "second assistant stage manager"
+      name: "David Wolf"
+      person_id: "22431"
+    - role: "production stage manager"
+      name: "George Martin"
+      person_id: "39096"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "A Little Night Music"
+  url: "https://en.wikipedia.org/wiki/A_Little_Night_Music"
+  pageid: 2942
+  match_score: 9
+  summary: "A Little Night Music is a musical with music and lyrics by Stephen Sondheim and book by Hugh Wheeler. Inspired by the 1955 Ingmar Bergman film Smiles of a Summer Night, it involves the romantic lives of several couples. Its title is a literal English translation of the German name for Mozart's Serenade No. 13, K. 525, Eine kleine Nachtmusik. The musical includes the popular song \"Send In the Clowns\", written for Glynis Johns.\nSince its original 1973 Broadway production, the musical has enjoyed professional productions in the West End, by opera companies, in a 2009 Broadway revival, and elsewhere, and it is a popular choice for regional groups. It was adapted for film in 1977, with Harold Prince directing and Elizabeth Taylor, Len Cariou, Lesley-Anne Down, and Diana Rigg starring."
+  plot: "The setting is Sweden, around the turn of the 20th century. One by one, the Quintet – five singers who comment like a Greek chorus throughout the show – enter, tuning up. Gradually, their vocalizing becomes an overture blending fragments of \"Remember,\" \"Soon,\" and \"The Glamorous Life.\" The other characters enter waltzing, each uncomfortable with their partner (\"Night Waltz\"). After they drift back off, the aging and sardonic Madame Leonora Armfeldt, a wealthy former courtesan, and her solemn granddaughter, Fredrika, enter. Madame Armfeldt tells Fredrika that the summer night \"smiles\" three times: first on the young, second on fools, and third on the old. Fredrika vows to watch the smiles occur.\nMiddle-aged, successful lawyer Fredrik Egerman has recently married an 18-year-old trophy wife, Anne, a naive girl who loves Fredrik but is not attracted to him. The two have been married for eleven months, and Anne still protects her virginity. Upon coming home from work, Fredrik surprises Anne with tickets to a play, starring Desiree Armfeldt, a glamorous actress whom Anne greatly admires. Anne giddily fantasizes about what it would be like to be as beautiful and beloved as Desiree, and starts talking at Fredrik about her day. Fredrik, distracted by his lust, considers various ways he might seduce his wife but ultimately rules each one out and elects to take a nap instead (\"Now\"). Meanwhile, his son Henrik, a seminary student a year older than his stepmother, is frustrated and ignored (\"Later\"). Anne promises her husband that shortly she will consent to have sex even though she can't help recoiling at his touch (\"Soon\"), and all three of them lament at once. The number concludes with Fredrik sighing Desiree's name in his sleep, which Anne overhears. Anne's maidservant Petra, an experienced and forthright girl, slightly older than the teen herself, offers her worldly but crass advice.\nDesiree Armfeldt, although once prominent, is now a fading flower clinging onto what's left of her past fame. Desiree tours in small, obscure towns with her theatre troupe. Madame Armfeldt, Desiree's mother, has taken over the care of Desiree's daughter Fredrika. Fredrika misses her mother, but Desiree continually delays seeing her, preferring, somewhat ironically, her life on tour (\"The Glamorous Life\"). As Fredrik and Anne take their seats at Desiree's play, Anne's previous excitement quickly devolves into anxiety, suspicious that Fredrik and Desiree have a romantic history that he never disclosed to her. The play begins and Desiree immediately notices Fredrik in the audience, and the Quintet reveals their shared memories and passionate relationship (\"Remember\"). Desiree, ironically playing a sexually irresistible countess, exchanges amorous glances with Fredrik and delivers her lines in an overtly suggestive tone, confirming Anne's suspicions as true. Anne, upset and overwhelmed, demands that Fredrik take her home. Meanwhile, Petra tries to seduce a nervous and petulant Henrik.\nThat night, as Fredrik remembers his past with Desiree, he sneaks out to see her. The two have a happy but strained reunion, reflecting on their new lives. Desiree sarcastically boasts of her own adultery, as she has been seeing the married dragoon, Count Carl-Magnus Malcolm. Following, Fredrik tries to explain how much he loves Anne, fending off Desiree's interjecting quips, but he ultimately reveals his sexual frustration (\"You Must Meet My Wife\"). Upon learning that Fredrik has gone for eleven months without sex, she agrees to accommodate him as a favor for an old friend.\nMadame Armfeldt offers advice to young Fredrika. The elderly woman reflects poignantly on her own checkered past and wonders what happened to prior refined styles of living (\"Liaisons\"). In Desiree's apartment, Count Carl-Magnus Malcolm proclaims his unannounced arrival in his usual booming tones. Fredrik and Desiree fool the Count with an innocent explanation for their disheveled appearance, but he is …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # A Little Night Music
 
 *Original musical · opened 25 February 1973 at the Colonial Theatre, Boston*
+
+## Summary
+
+A Little Night Music is a musical with music and lyrics by Stephen Sondheim and book by Hugh Wheeler. Inspired by the 1955 Ingmar Bergman film Smiles of a Summer Night, it involves the romantic lives of several couples. Its title is a literal English translation of the German name for Mozart's Serenade No. 13, K. 525, Eine kleine Nachtmusik. The musical includes the popular song "Send In the Clowns", written for Glynis Johns.
+Since its original 1973 Broadway production, the musical has enjoyed professional productions in the West End, by opera companies, in a 2009 Broadway revival, and elsewhere, and it is a popular choice for regional groups. It was adapted for film in 1977, with Harold Prince directing and Elizabeth Taylor, Len Cariou, Lesley-Anne Down, and Diana Rigg starring.
 
 ## Run
 
@@ -35,8 +286,18 @@ sources:
 | Previewed from | — |
 | Closed | 1974-08-03 |
 | Performances | 601 |
-| Theatre | Colonial Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Colonial Theatre | Boston | 1973-02-25 | 1974-08-03 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -44,7 +305,8 @@ sources:
 | --- | --- |
 | Anne Egerman | Victoria Mallory |
 | Bertrand | Will Sharpe Marshall |
-| Count Carl-Magnus Malcolm | Laurence Guittard, Len Gochman |
+| Count Carl-Magnus Malcolm | Laurence Guittard |
+| Count Carl-Magnus Malcolm | Len Gochman |
 | Countess Charlotte Malcolm | Patricia Elliott |
 | Desiree Armfeldt | Glynis Johns |
 | Frederik Egerman | Len Cariou |
@@ -60,7 +322,11 @@ sources:
 | Osa | Sherry Mathis |
 | Petra | D'Jamin Bartlett |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -106,6 +372,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | George Martin |
 | second assistant stage manager | David Wolf |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -121,18 +391,40 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (suggested by film) | Ingmar Bergman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The setting is Sweden, around the turn of the 20th century. One by one, the Quintet – five singers who comment like a Greek chorus throughout the show – enter, tuning up. Gradually, their vocalizing becomes an overture blending fragments of "Remember," "Soon," and "The Glamorous Life." The other characters enter waltzing, each uncomfortable with their partner ("Night Waltz"). After they drift back off, the aging and sardonic Madame Leonora Armfeldt, a wealthy former courtesan, and her solemn granddaughter, Fredrika, enter. Madame Armfeldt tells Fredrika that the summer night "smiles" three times: first on the young, second on fools, and third on the old. Fredrika vows to watch the smiles occur.
+Middle-aged, successful lawyer Fredrik Egerman has recently married an 18-year-old trophy wife, Anne, a naive girl who loves Fredrik but is not attracted to him. The two have been married for eleven months, and Anne still protects her virginity. Upon coming home from work, Fredrik surprises Anne with tickets to a play, starring Desiree Armfeldt, a glamorous actress whom Anne greatly admires. Anne giddily fantasizes about what it would be like to be as beautiful and beloved as Desiree, and starts talking at Fredrik about her day. Fredrik, distracted by his lust, considers various ways he might seduce his wife but ultimately rules each one out and elects to take a nap instead ("Now"). Meanwhile, his son Henrik, a seminary student a year older than his stepmother, is frustrated and ignored ("Later"). Anne promises her husband that shortly she will consent to have sex even though she can't help recoiling at his touch ("Soon"), and all three of them lament at once. The number concludes with Fredrik sighing Desiree's name in his sleep, which Anne overhears. Anne's maidservant Petra, an experienced and forthright girl, slightly older than the teen herself, offers her worldly but crass advice.
+Desiree Armfeldt, although once prominent, is now a fading flower clinging onto what's left of her past fame. Desiree tours in small, obscure towns with her theatre troupe. Madame Armfeldt, Desiree's mother, has taken over the care of Desiree's daughter Fredrika. Fredrika misses her mother, but Desiree continually delays seeing her, preferring, somewhat ironically, her life on tour ("The Glamorous Life"). As Fredrik and Anne take their seats at Desiree's play, Anne's previous excitement quickly devolves into anxiety, suspicious that Fredrik and Desiree have a romantic history that he never disclosed to her. The play begins and Desiree immediately notices Fredrik in the audience, and the Quintet reveals their shared memories and passionate relationship ("Remember"). Desiree, ironically playing a sexually irresistible countess, exchanges amorous glances with Fredrik and delivers her lines in an overtly suggestive tone, confirming Anne's suspicions as true. Anne, upset and overwhelmed, demands that Fredrik take her home. Meanwhile, Petra tries to seduce a nervous and petulant Henrik.
+That night, as Fredrik remembers his past with Desiree, he sneaks out to see her. The two have a happy but strained reunion, reflecting on their new lives. Desiree sarcastically boasts of her own adultery, as she has been seeing the married dragoon, Count Carl-Magnus Malcolm. Following, Fredrik tries to explain how much he loves Anne, fending off Desiree's interjecting quips, but he ultimately reveals his sexual frustration ("You Must Meet My Wife"). Upon learning that Fredrik has gone for eleven months without sex, she agrees to accommodate him as a favor for an old friend.
+Madame Armfeldt offers advice to young Fredrika. The elderly woman reflects poignantly on her own checkered past and wonders what happened to prior refined styles of living ("Liaisons"). In Desiree's apartment, Count Carl-Magnus Malcolm proclaims his unannounced arrival in his usual booming tones. Fredrik and Desiree fool the Count with an innocent explanation for their disheveled appearance, but he is …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is in Boston, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Little Night Music](https://en.wikipedia.org/wiki/A_Little_Night_Music) (CC BY-SA).

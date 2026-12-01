@@ -1,30 +1,1028 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5472"
 title: "Kiss Me, Kate"
 slug: "kiss-me-kate-1999"
+aliases:
+  - "My Fair Lady (working title)"
 show_type: "musical"
 production_type: "revival"
-opening_date: "1999-11-18"
-closing_date: "2001-12-30"
-preview_date: null
-performances: 881
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1999-11-18"
+  closing: "2001-12-30"
+counts:
+  previews: null
+  performances: 881
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1999-11-18"
+      end: "2001-12-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Hattie"
+      performer: "Adriane Lenox"
+      person_id: "1188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lois Lane / Bianca"
+      performer: "Amy Spanger"
+      person_id: "4439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Blake Hammond"
+      person_id: "11714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Graham / Petruchio"
+      performer: "Brian Stokes Mitchell"
+      person_id: "12956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carol Lee Meadows"
+      person_id: "14763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Christopher L Morgan"
+      person_id: "18106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cynthia Sophiea"
+      person_id: "20235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Darren Lee"
+      person_id: "21328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elizabeth Mills"
+      person_id: "29681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stage Manager"
+      performer: "Eric Michael Gillett"
+      person_id: "31208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cab Driver"
+      performer: "Jerome Vivona"
+      person_id: "54859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "JoAnn M Hunter"
+      person_id: "55798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Trevor / Baptista"
+      performer: "John Horton"
+      person_id: "57750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gremio (First Suitor)"
+      performer: "Kevin Neil McCready"
+      person_id: "63685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Man"
+      performer: "Lee Wilkof"
+      person_id: "65767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Linda Mugleston"
+      person_id: "67801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lilli Vanessi / Katharine"
+      performer: "Marin Mazzie"
+      person_id: "73897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Graham / Petruchio"
+      performer: "Merwin Foard"
+      person_id: "78322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Calhoun / Lucentio"
+      performer: "Michael Berresse"
+      person_id: "78466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2d Man"
+      performer: "Michael Mulheren"
+      person_id: "79006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael X Martin"
+      person_id: "79304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nadine Isenegger"
+      person_id: "83306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nancy Lemenager"
+      person_id: "83527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Patty Goble"
+      person_id: "87390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Paula Leggett Chase"
+      person_id: "88150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stage Doorman"
+      performer: "Robert Ousley"
+      person_id: "94627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harrison Howell"
+      performer: "Ron Holgate"
+      person_id: "95631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul"
+      performer: "Stanley Wayne Mathis"
+      person_id: "100973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "T+Oliver Reid"
+      person_id: "102823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gregory"
+      performer: "Vince Pesce"
+      person_id: "107385"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "dance music arranger"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "orchestrator"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "associate conductor"
+      name: "Mark Mitchell"
+      person_id: "74734"
+    - department: "music"
+      role: "conductor"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "direction"
+      role: "fight director"
+      name: "B H Barry"
+      person_id: "7920"
+    - department: "direction"
+      role: "choreographer"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "direction"
+      role: "director"
+      name: "Michael Blakemore"
+      person_id: "78471"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Rob Ashford"
+      person_id: "93578"
+    - department: "design"
+      role: "special effects designer"
+      name: "Chic Silber"
+      person_id: "17592"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "David Peterson"
+      person_id: "22136"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Eden Miller"
+      person_id: "26862"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Marion Williams"
+      person_id: "74245"
+    - department: "design"
+      role: "costume designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "sound designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Traci Klainer"
+      person_id: "106052"
+  producers:
+    - role: "associate producer"
+      name: "Edwin W Schloss"
+      person_id: "28604"
+    - role: "producer"
+      name: "Roger Horchow"
+      person_id: "95395"
+  crew:
+    - role: "production manager"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "assistant stage manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+    - role: "stage manager"
+      name: "Àra Marx"
+      person_id: "112673"
+  orchestra:
+    - instrument: "trombone"
+      performer: "Bruce Eidem"
+      person_id: "13161"
+      chair: null
+    - instrument: "woodwind #3"
+      performer: "Charles Pillow"
+      person_id: "16839"
+      chair: null
+    - instrument: "woodwind #1"
+      performer: "Dennis Anderson"
+      person_id: "22995"
+      chair: null
+    - instrument: "trumpet #1"
+      performer: "Dominic Derasse"
+      person_id: "23873"
+      chair: null
+    - instrument: "woodwind #4"
+      performer: "Don McGeen"
+      person_id: "24038"
+      chair: null
+    - instrument: "woodwind #2"
+      performer: "Eric Weidman"
+      person_id: "31282"
+      chair: null
+    - instrument: "cello"
+      performer: "Igor Seedrov"
+      person_id: "48108"
+      chair: null
+    - instrument: "bass"
+      performer: "John Beal"
+      person_id: "56869"
+      chair: null
+    - instrument: "trumpet #2"
+      performer: "Larry Lunetta"
+      person_id: "64746"
+      chair: null
+    - instrument: "drums/percussion"
+      performer: "Paul Pizzuti"
+      person_id: "87914"
+      chair: null
+    - instrument: "viola/violin"
+      performer: "Richard Brice"
+      person_id: "92553"
+      chair: null
+    - instrument: "french horn"
+      performer: "Ronald Sell"
+      person_id: "95810"
+      chair: null
+    - instrument: "violin"
+      performer: "Xin Zhao"
+      person_id: "112194"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1999-10-31"
+  last_week: "2001-12-30"
+  weeks: 114
+  total_gross: 65051743
+  total_attendance: 1056908
+  total_performances: 882
+  average_ticket: 61.55
+  average_capacity_pct: 81.4
+  best_week: "2000-12-31"
+  best_week_gross: 835974
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1999-10-31"
+      gross: 384395
+      attendance: 7479
+      capacity_pct: 65.74
+      performances: 0
+    - week: "1999-11-07"
+      gross: 444490
+      attendance: 8516
+      capacity_pct: 74.86
+      performances: 0
+    - week: "1999-11-14"
+      gross: 530689
+      attendance: 9793
+      capacity_pct: 86.08
+      performances: 0
+    - week: "1999-11-21"
+      gross: 430401
+      attendance: 7955
+      capacity_pct: 69.93
+      performances: 4
+    - week: "1999-11-28"
+      gross: 667056
+      attendance: 10209
+      capacity_pct: 89.74
+      performances: 8
+    - week: "1999-12-05"
+      gross: 636042
+      attendance: 10692
+      capacity_pct: 93.99
+      performances: 8
+    - week: "1999-12-12"
+      gross: 648044
+      attendance: 10907
+      capacity_pct: 95.88
+      performances: 8
+    - week: "1999-12-19"
+      gross: 631816
+      attendance: 10745
+      capacity_pct: 94.45
+      performances: 8
+    - week: "1999-12-26"
+      gross: 702945
+      attendance: 10294
+      capacity_pct: 90.49
+      performances: 8
+    - week: "2000-01-02"
+      gross: 766825
+      attendance: 11199
+      capacity_pct: 98.44
+      performances: 8
+    - week: "2000-01-09"
+      gross: 641268
+      attendance: 9330
+      capacity_pct: 82.01
+      performances: 8
+    - week: "2000-01-16"
+      gross: 650388
+      attendance: 9548
+      capacity_pct: 83.93
+      performances: 8
+    - week: "2000-01-23"
+      gross: 612725
+      attendance: 8917
+      capacity_pct: 78.38
+      performances: 8
+    - week: "2000-01-30"
+      gross: 620732
+      attendance: 9654
+      capacity_pct: 84.86
+      performances: 8
+    - week: "2000-02-06"
+      gross: 609090
+      attendance: 9476
+      capacity_pct: 83.3
+      performances: 8
+    - week: "2000-02-13"
+      gross: 611010
+      attendance: 9191
+      capacity_pct: 80.79
+      performances: 8
+    - week: "2000-02-20"
+      gross: 649912
+      attendance: 9709
+      capacity_pct: 85.35
+      performances: 8
+    - week: "2000-02-27"
+      gross: 680335
+      attendance: 10082
+      capacity_pct: 88.63
+      performances: 8
+    - week: "2000-03-05"
+      gross: 595263
+      attendance: 8639
+      capacity_pct: 75.94
+      performances: 8
+    - week: "2000-03-12"
+      gross: 608480
+      attendance: 8910
+      capacity_pct: 78.32
+      performances: 8
+    - week: "2000-03-19"
+      gross: 698004
+      attendance: 10230
+      capacity_pct: 89.93
+      performances: 8
+    - week: "2000-03-26"
+      gross: 706607
+      attendance: 10237
+      capacity_pct: 89.99
+      performances: 8
+    - week: "2000-04-02"
+      gross: 681788
+      attendance: 9893
+      capacity_pct: 86.96
+      performances: 8
+    - week: "2000-04-09"
+      gross: 671059
+      attendance: 9886
+      capacity_pct: 86.9
+      performances: 8
+    - week: "2000-04-16"
+      gross: 662093
+      attendance: 9904
+      capacity_pct: 87.06
+      performances: 8
+    - week: "2000-04-23"
+      gross: 737750
+      attendance: 10966
+      capacity_pct: 96.4
+      performances: 8
+    - week: "2000-04-30"
+      gross: 745999
+      attendance: 10855
+      capacity_pct: 95.42
+      performances: 8
+    - week: "2000-05-07"
+      gross: 660852
+      attendance: 9921
+      capacity_pct: 87.21
+      performances: 8
+    - week: "2000-05-14"
+      gross: 684129
+      attendance: 10131
+      capacity_pct: 89.06
+      performances: 8
+    - week: "2000-05-21"
+      gross: 729995
+      attendance: 10842
+      capacity_pct: 95.31
+      performances: 8
+    - week: "2000-05-28"
+      gross: 710958
+      attendance: 10634
+      capacity_pct: 93.48
+      performances: 8
+    - week: "2000-06-04"
+      gross: 679863
+      attendance: 10419
+      capacity_pct: 91.59
+      performances: 8
+    - week: "2000-06-11"
+      gross: 746405
+      attendance: 10869
+      capacity_pct: 95.54
+      performances: 8
+    - week: "2000-06-18"
+      gross: 767100
+      attendance: 11084
+      capacity_pct: 97.43
+      performances: 8
+    - week: "2000-06-25"
+      gross: 786854
+      attendance: 11128
+      capacity_pct: 97.82
+      performances: 8
+    - week: "2000-07-02"
+      gross: 723526
+      attendance: 11024
+      capacity_pct: 96.91
+      performances: 8
+    - week: "2000-07-09"
+      gross: 726108
+      attendance: 11006
+      capacity_pct: 96.75
+      performances: 8
+    - week: "2000-07-16"
+      gross: 727634
+      attendance: 10850
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2000-07-23"
+      gross: 704350
+      attendance: 10952
+      capacity_pct: 96.27
+      performances: 8
+    - week: "2000-07-30"
+      gross: 721060
+      attendance: 11094
+      capacity_pct: 97.52
+      performances: 8
+    - week: "2000-08-06"
+      gross: 715019
+      attendance: 11167
+      capacity_pct: 98.16
+      performances: 8
+    - week: "2000-08-13"
+      gross: 716296
+      attendance: 11294
+      capacity_pct: 99.28
+      performances: 8
+    - week: "2000-08-20"
+      gross: 676177
+      attendance: 11035
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2000-08-27"
+      gross: 701107
+      attendance: 11063
+      capacity_pct: 97.25
+      performances: 8
+    - week: "2000-09-03"
+      gross: 666611
+      attendance: 10501
+      capacity_pct: 92.31
+      performances: 8
+    - week: "2000-09-10"
+      gross: 580815
+      attendance: 9069
+      capacity_pct: 79.72
+      performances: 8
+    - week: "2000-09-17"
+      gross: 622463
+      attendance: 9893
+      capacity_pct: 86.96
+      performances: 8
+    - week: "2000-09-24"
+      gross: 655962
+      attendance: 10297
+      capacity_pct: 90.52
+      performances: 8
+    - week: "2000-10-01"
+      gross: 606319
+      attendance: 9548
+      capacity_pct: 83.93
+      performances: 8
+    - week: "2000-10-08"
+      gross: 668580
+      attendance: 10110
+      capacity_pct: 88.87
+      performances: 8
+    - week: "2000-10-15"
+      gross: 695753
+      attendance: 10311
+      capacity_pct: 90.64
+      performances: 8
+    - week: "2000-10-22"
+      gross: 725948
+      attendance: 10827
+      capacity_pct: 95.17
+      performances: 8
+    - week: "2000-10-29"
+      gross: 661755
+      attendance: 10302
+      capacity_pct: 90.56
+      performances: 8
+    - week: "2000-11-05"
+      gross: 569402
+      attendance: 8770
+      capacity_pct: 77.09
+      performances: 8
+    - week: "2000-11-12"
+      gross: 642938
+      attendance: 9687
+      capacity_pct: 85.15
+      performances: 8
+    - week: "2000-11-19"
+      gross: 625458
+      attendance: 9419
+      capacity_pct: 82.8
+      performances: 8
+    - week: "2000-11-26"
+      gross: 780619
+      attendance: 11248
+      capacity_pct: 98.87
+      performances: 8
+    - week: "2000-12-03"
+      gross: 640072
+      attendance: 9289
+      capacity_pct: 81.65
+      performances: 8
+    - week: "2000-12-10"
+      gross: 730475
+      attendance: 10761
+      capacity_pct: 94.59
+      performances: 8
+    - week: "2000-12-17"
+      gross: 609117
+      attendance: 9318
+      capacity_pct: 81.91
+      performances: 8
+    - week: "2000-12-24"
+      gross: 433760
+      attendance: 6965
+      capacity_pct: 69.97
+      performances: 7
+    - week: "2000-12-31"
+      gross: 835974
+      attendance: 12177
+      capacity_pct: 95.15
+      performances: 9
+    - week: "2001-01-07"
+      gross: 555261
+      attendance: 9822
+      capacity_pct: 86.34
+      performances: 8
+    - week: "2001-01-14"
+      gross: 555979
+      attendance: 9393
+      capacity_pct: 82.57
+      performances: 8
+    - week: "2001-01-21"
+      gross: 504041
+      attendance: 8762
+      capacity_pct: 77.02
+      performances: 8
+    - week: "2001-01-28"
+      gross: 545780
+      attendance: 9387
+      capacity_pct: 82.52
+      performances: 8
+    - week: "2001-02-04"
+      gross: 473564
+      attendance: 8692
+      capacity_pct: 76.41
+      performances: 8
+    - week: "2001-02-11"
+      gross: 468241
+      attendance: 8400
+      capacity_pct: 73.84
+      performances: 8
+    - week: "2001-02-18"
+      gross: 553611
+      attendance: 8646
+      capacity_pct: 76.0
+      performances: 8
+    - week: "2001-02-25"
+      gross: 579090
+      attendance: 10194
+      capacity_pct: 89.61
+      performances: 8
+    - week: "2001-03-04"
+      gross: 461499
+      attendance: 8081
+      capacity_pct: 71.04
+      performances: 8
+    - week: "2001-03-11"
+      gross: 482375
+      attendance: 8171
+      capacity_pct: 71.83
+      performances: 8
+    - week: "2001-03-18"
+      gross: 565946
+      attendance: 10430
+      capacity_pct: 91.68
+      performances: 8
+    - week: "2001-03-25"
+      gross: 556824
+      attendance: 9355
+      capacity_pct: 82.23
+      performances: 8
+    - week: "2001-04-01"
+      gross: 525297
+      attendance: 8863
+      capacity_pct: 77.91
+      performances: 8
+    - week: "2001-04-08"
+      gross: 500019
+      attendance: 8213
+      capacity_pct: 72.2
+      performances: 8
+    - week: "2001-04-15"
+      gross: 624025
+      attendance: 10403
+      capacity_pct: 91.45
+      performances: 8
+    - week: "2001-04-22"
+      gross: 634484
+      attendance: 10210
+      capacity_pct: 89.75
+      performances: 8
+    - week: "2001-04-29"
+      gross: 520025
+      attendance: 8426
+      capacity_pct: 74.07
+      performances: 8
+    - week: "2001-05-06"
+      gross: 467299
+      attendance: 7995
+      capacity_pct: 70.28
+      performances: 8
+    - week: "2001-05-13"
+      gross: 467049
+      attendance: 7860
+      capacity_pct: 69.09
+      performances: 8
+    - week: "2001-05-20"
+      gross: 511070
+      attendance: 8418
+      capacity_pct: 74.0
+      performances: 8
+    - week: "2001-05-27"
+      gross: 515136
+      attendance: 8651
+      capacity_pct: 76.05
+      performances: 8
+    - week: "2001-06-03"
+      gross: 411624
+      attendance: 7177
+      capacity_pct: 63.09
+      performances: 8
+    - week: "2001-06-10"
+      gross: 423167
+      attendance: 7311
+      capacity_pct: 64.27
+      performances: 8
+    - week: "2001-06-17"
+      gross: 444736
+      attendance: 7770
+      capacity_pct: 68.3
+      performances: 8
+    - week: "2001-06-24"
+      gross: 500274
+      attendance: 8814
+      capacity_pct: 77.48
+      performances: 8
+    - week: "2001-07-01"
+      gross: 438920
+      attendance: 8062
+      capacity_pct: 70.87
+      performances: 8
+    - week: "2001-07-08"
+      gross: 434080
+      attendance: 8630
+      capacity_pct: 75.86
+      performances: 8
+    - week: "2001-07-15"
+      gross: 407133
+      attendance: 7364
+      capacity_pct: 64.73
+      performances: 8
+    - week: "2001-07-22"
+      gross: 423966
+      attendance: 7697
+      capacity_pct: 67.66
+      performances: 8
+    - week: "2001-07-29"
+      gross: 435738
+      attendance: 8079
+      capacity_pct: 71.02
+      performances: 8
+    - week: "2001-08-05"
+      gross: 477237
+      attendance: 8649
+      capacity_pct: 76.03
+      performances: 8
+    - week: "2001-08-12"
+      gross: 431724
+      attendance: 7880
+      capacity_pct: 69.27
+      performances: 8
+    - week: "2001-08-19"
+      gross: 420822
+      attendance: 7860
+      capacity_pct: 69.09
+      performances: 8
+    - week: "2001-08-26"
+      gross: 387591
+      attendance: 7539
+      capacity_pct: 66.27
+      performances: 8
+    - week: "2001-09-02"
+      gross: 421243
+      attendance: 8087
+      capacity_pct: 71.09
+      performances: 8
+    - week: "2001-09-09"
+      gross: 331673
+      attendance: 6207
+      capacity_pct: 54.56
+      performances: 8
+    - week: "2001-09-16"
+      gross: 84766
+      attendance: 1597
+      capacity_pct: 22.46
+      performances: 5
+    - week: "2001-09-23"
+      gross: 344200
+      attendance: 6296
+      capacity_pct: 55.34
+      performances: 8
+    - week: "2001-09-30"
+      gross: 434856
+      attendance: 7898
+      capacity_pct: 69.43
+      performances: 8
+    - week: "2001-10-07"
+      gross: 516118
+      attendance: 9741
+      capacity_pct: 85.63
+      performances: 8
+    - week: "2001-10-14"
+      gross: 434445
+      attendance: 8971
+      capacity_pct: 78.86
+      performances: 8
+    - week: "2001-10-21"
+      gross: 460723
+      attendance: 9359
+      capacity_pct: 82.27
+      performances: 8
+    - week: "2001-10-28"
+      gross: 423368
+      attendance: 8671
+      capacity_pct: 76.22
+      performances: 8
+    - week: "2001-11-04"
+      gross: 302216
+      attendance: 6092
+      capacity_pct: 53.55
+      performances: 8
+    - week: "2001-11-11"
+      gross: 394458
+      attendance: 7702
+      capacity_pct: 67.7
+      performances: 8
+    - week: "2001-11-18"
+      gross: 344238
+      attendance: 6966
+      capacity_pct: 61.23
+      performances: 8
+    - week: "2001-11-25"
+      gross: 498310
+      attendance: 9103
+      capacity_pct: 80.02
+      performances: 8
+    - week: "2001-12-02"
+      gross: 399735
+      attendance: 7434
+      capacity_pct: 65.35
+      performances: 8
+    - week: "2001-12-09"
+      gross: 444201
+      attendance: 8171
+      capacity_pct: 71.83
+      performances: 8
+    - week: "2001-12-16"
+      gross: 400890
+      attendance: 7587
+      capacity_pct: 66.69
+      performances: 8
+    - week: "2001-12-23"
+      gross: 373699
+      attendance: 6820
+      capacity_pct: 59.95
+      performances: 8
+    - week: "2001-12-30"
+      gross: 784317
+      attendance: 12781
+      capacity_pct: 99.87
+      performances: 9
+wikipedia:
+  title: "Kiss Me, Kate"
+  url: "https://en.wikipedia.org/wiki/Kiss_Me%2C_Kate"
+  pageid: 70317
+  match_score: 7
+  summary: "Kiss Me, Kate is a musical with music and lyrics by Cole Porter and a book by Bella and Samuel Spewack. The story involves the production of a musical version of William Shakespeare's The Taming of the Shrew and the conflict on and off-stage between Fred Graham, the show's director, producer, and star, and his leading lady, his ex-wife Lilli Vanessi. A secondary romance concerns Lois Lane, the actress playing Bianca, and her gambler boyfriend, Bill, who runs afoul of some gangsters. The original production starred Alfred Drake, Patricia Morison, Lisa Kirk and Harold Lang.\nKiss Me, Kate was Porter's response to Rodgers and Hammerstein's Oklahoma! and other integrated musicals; it was the first show he wrote in which the music and lyrics were firmly connected to the script. The musical premiered in 1948 and proved to be Porter's only show to run for more than 1,000 performances on  Broadway. In 1949, it won the first Tony Award for Best Musical."
+  plot: "Act I\nThe cast of a musical version of William Shakespeare's The Taming of the Shrew is rehearsing for the opening of the show that evening (\"Another Op'nin', Another Show\"). Egotistical Fred Graham is the director and producer and is starring as Petruchio; his movie-star ex-wife, Lilli Vanessi, is playing Katharine. The two seem to be constantly arguing, and Lilli is particularly angry that Fred is pursuing the alluring young actress Lois Lane, who is playing Bianca. After the rehearsal, Lois's boyfriend Bill appears; he is playing Lucentio, but he missed the rehearsal because he was gambling. He tells her that he signed a $10,000 IOU in Fred's name, and Lois reprimands him (\"Why Can't You Behave?\").\nBefore the opening, Fred and Lilli meet backstage, and Lilli shows off her engagement ring from Washington insider General Harrison Howell, reminding Fred that it is the anniversary of their divorce. They recall the operetta in which they met, which included \"Wunderbar\", a Viennese waltz; they end up fondly reminiscing, singing and dancing. Two gangsters show up to collect the $10,000 IOU, and Fred replies that he never signed it; the gangsters obligingly say they will give him time to remember it and will return later. In her dressing room, Lilli receives flowers from Fred, and she declares that she is still \"So In Love\" with him. Fred tries to keep Lilli from reading the card that came with the flowers, which reveals that he really intended them for Lois. However, Lilli takes the card with her onstage, saying she will read it later.\nThe show begins (\"We Open in Venice\"). Baptista, Katharine and Bianca's father, will not allow his younger daughter Bianca to marry until his older daughter Katharine is married. However, she is shrewish and ill-tempered, and no man desires to marry her. Three suitors – Lucentio, Hortensio, and Gremio – try to woo Bianca, and she says that she would marry any of them (\"Tom, Dick, or Harry\"). Petruchio, a friend of Lucentio, expresses a desire to marry into wealth (\"I've Come to Wive it Wealthily in Padua\"). The suitors hatch a plan for him to marry Kate, as Baptista is rich. Kate, however, has no intentions of getting married (\"I Hate Men\"); Petruchio attempts to woo her (\"Were Thine That Special Face\"). Offstage, Lilli has an opportunity to read the card. She walks on stage off-cue and begins beating Fred, who, along with the other actors, tries to remain in character as Baptista gives Petruchio permission to marry Kate. Lilli continues to strike Fred, and he ends up spanking her onstage.\nOffstage, Lilli furiously declares she is leaving the show. However, the gangsters reappear, and Fred tells them that if Lilli quits, he'll have to close the show and won't be able to pay them the $10,000; the gangsters force her to stay at gunpoint. Back onstage, Bianca and Lucentio dance while the chorus performs \"We Sing of Love\", covering a scene change. The curtain opens, revealing the exterior of a church; Petruchio and Kate have just been married, and they exit the church; the gangsters, dressed in Shakespearean costume, are onstage to make sure that Lilli stays. Petruchio implores for Kate to kiss him, and she refuses. He lifts her over his shoulder and carries her offstage while she pummels his shoulder with her fists (\"Kiss Me Kate\").\nAct II\nDuring the show's intermission, the cast and crew relax in the alley behind the theater, lamenting that it's \"Too Darn Hot\" to meet their lovers that night. The play continues, as Petruchio tries to \"tame\" Katharine and mourns for his now-lost bachelor life (\"Where Is the Life That Late I Led?\"). Offstage, Lilli's fiancé Harrison Howell is looking for her. He runs into Lois, and she recognizes him as a former lover but promises not to tell Lilli. Bill is shocked to overhear this, but Lois tells him that even if she is involved with other men, she is faithful to him in her own way (\"Always True to You in My Fashion\"). Lilli tries to explain to Howell that she is …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Kiss Me, Kate
 
 *Revival musical · opened 18 November 1999 at the Martin Beck Theatre, New York*
+
+## Summary
+
+Kiss Me, Kate is a musical with music and lyrics by Cole Porter and a book by Bella and Samuel Spewack. The story involves the production of a musical version of William Shakespeare's The Taming of the Shrew and the conflict on and off-stage between Fred Graham, the show's director, producer, and star, and his leading lady, his ex-wife Lilli Vanessi. A secondary romance concerns Lois Lane, the actress playing Bianca, and her gambler boyfriend, Bill, who runs afoul of some gangsters. The original production starred Alfred Drake, Patricia Morison, Lisa Kirk and Harold Lang.
+Kiss Me, Kate was Porter's response to Rodgers and Hammerstein's Oklahoma! and other integrated musicals; it was the first show he wrote in which the music and lyrics were firmly connected to the script. The musical premiered in 1948 and proved to be Porter's only show to run for more than 1,000 performances on  Broadway. In 1949, it won the first Tony Award for Best Musical.
 
 ## Run
 
@@ -34,8 +1032,14 @@ sources:
 | Previewed from | — |
 | Closed | 2001-12-30 |
 | Performances | 881 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,9 +1048,20 @@ sources:
 | 2d Man | Michael Mulheren |
 | Bill Calhoun / Lucentio | Michael Berresse |
 | Cab Driver | Jerome Vivona |
-| Ensemble | Blake Hammond, Carol Lee Meadows, Cynthia Sophiea, Darren Lee, Elizabeth Mills, JoAnn M Hunter, Linda Mugleston, Michael X Martin, Nadine Isenegger, Nancy Lemenager, Patty Goble |
+| Ensemble | Blake Hammond |
+| Ensemble | Carol Lee Meadows |
+| Ensemble | Cynthia Sophiea |
+| Ensemble | Darren Lee |
+| Ensemble | Elizabeth Mills |
+| Ensemble | JoAnn M Hunter |
+| Ensemble | Linda Mugleston |
+| Ensemble | Michael X Martin |
+| Ensemble | Nadine Isenegger |
+| Ensemble | Nancy Lemenager |
+| Ensemble | Patty Goble |
 | First Man | Lee Wilkof |
-| Fred Graham / Petruchio | Brian Stokes Mitchell, Merwin Foard |
+| Fred Graham / Petruchio | Brian Stokes Mitchell |
+| Fred Graham / Petruchio | Merwin Foard |
 | Gregory | Vince Pesce |
 | Gremio (First Suitor) | Kevin Neil McCready |
 | Harrison Howell | Ron Holgate |
@@ -55,11 +1070,17 @@ sources:
 | Lilli Vanessi / Katharine | Marin Mazzie |
 | Lois Lane / Bianca | Amy Spanger |
 | Paul | Stanley Wayne Mathis |
-| Performer | Christopher L Morgan, Paula Leggett Chase, T+Oliver Reid |
+| Performer | T+Oliver Reid |
+| Performer | Christopher L Morgan |
+| Performer | Paula Leggett Chase |
 | Stage Doorman | Robert Ousley |
 | Stage Manager | Eric Michael Gillett |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -149,16 +1170,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on play) | William Shakespeare |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 114 |
+| First report | 1999-10-31 |
+| Last report | 2001-12-30 |
+| Total gross | $65,051,743 |
+| Paid attendance | 1,056,908 |
+| Reported performances | 882 |
+| Average ticket | $61.55 |
+| Average capacity | 81.4% |
+| Best week | 2000-12-31 · $835,974 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act I
+The cast of a musical version of William Shakespeare's The Taming of the Shrew is rehearsing for the opening of the show that evening ("Another Op'nin', Another Show"). Egotistical Fred Graham is the director and producer and is starring as Petruchio; his movie-star ex-wife, Lilli Vanessi, is playing Katharine. The two seem to be constantly arguing, and Lilli is particularly angry that Fred is pursuing the alluring young actress Lois Lane, who is playing Bianca. After the rehearsal, Lois's boyfriend Bill appears; he is playing Lucentio, but he missed the rehearsal because he was gambling. He tells her that he signed a $10,000 IOU in Fred's name, and Lois reprimands him ("Why Can't You Behave?").
+Before the opening, Fred and Lilli meet backstage, and Lilli shows off her engagement ring from Washington insider General Harrison Howell, reminding Fred that it is the anniversary of their divorce. They recall the operetta in which they met, which included "Wunderbar", a Viennese waltz; they end up fondly reminiscing, singing and dancing. Two gangsters show up to collect the $10,000 IOU, and Fred replies that he never signed it; the gangsters obligingly say they will give him time to remember it and will return later. In her dressing room, Lilli receives flowers from Fred, and she declares that she is still "So In Love" with him. Fred tries to keep Lilli from reading the card that came with the flowers, which reveals that he really intended them for Lois. However, Lilli takes the card with her onstage, saying she will read it later.
+The show begins ("We Open in Venice"). Baptista, Katharine and Bianca's father, will not allow his younger daughter Bianca to marry until his older daughter Katharine is married. However, she is shrewish and ill-tempered, and no man desires to marry her. Three suitors – Lucentio, Hortensio, and Gremio – try to woo Bianca, and she says that she would marry any of them ("Tom, Dick, or Harry"). Petruchio, a friend of Lucentio, expresses a desire to marry into wealth ("I've Come to Wive it Wealthily in Padua"). The suitors hatch a plan for him to marry Kate, as Baptista is rich. Kate, however, has no intentions of getting married ("I Hate Men"); Petruchio attempts to woo her ("Were Thine That Special Face"). Offstage, Lilli has an opportunity to read the card. She walks on stage off-cue and begins beating Fred, who, along with the other actors, tries to remain in character as Baptista gives Petruchio permission to marry Kate. Lilli continues to strike Fred, and he ends up spanking her onstage.
+Offstage, Lilli furiously declares she is leaving the show. However, the gangsters reappear, and Fred tells them that if Lilli quits, he'll have to close the show and won't be able to pay them the $10,000; the gangsters force her to stay at gunpoint. Back onstage, Bianca and Lucentio dance while the chorus performs "We Sing of Love", covering a scene change. The curtain opens, revealing the exterior of a church; Petruchio and Kate have just been married, and they exit the church; the gangsters, dressed in Shakespearean costume, are onstage to make sure that Lilli stays. Petruchio implores for Kate to kiss him, and she refuses. He lifts her over his shoulder and carries her offstage while she pummels his shoulder with her fists ("Kiss Me Kate").
+Act II
+During the show's intermission, the cast and crew relax in the alley behind the theater, lamenting that it's "Too Darn Hot" to meet their lovers that night. The play continues, as Petruchio tries to "tame" Katharine and mourns for his now-lost bachelor life ("Where Is the Life That Late I Led?"). Offstage, Lilli's fiancé Harrison Howell is looking for her. He runs into Lois, and she recognizes him as a former lover but promises not to tell Lilli. Bill is shocked to overhear this, but Lois tells him that even if she is involved with other men, she is faithful to him in her own way ("Always True to You in My Fashion"). Lilli tries to explain to Howell that she is …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Kiss Me, Kate](https://en.wikipedia.org/wiki/Kiss_Me%2C_Kate) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

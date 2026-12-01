@@ -1,25 +1,350 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322714"
 title: "The Story of Mary Surratt"
 slug: "the-story-of-mary-surratt-1947"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1947-02-08"
-closing_date: "1947-02-15"
-preview_date: null
-performances: 11
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Henry Miller's Theatre"
-  city: "New York"
-  id: "5039"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1947-02-08"
+  closing: "1947-02-15"
+counts:
+  previews: null
+  performances: 11
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Henry Miller's Theatre"
+      city: "New York"
+      start: "1947-02-08"
+      end: "1947-02-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Colonel Clendenin"
+      performer: "Arthur Stenning"
+      person_id: "7324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis Weichman"
+      performer: "Bernard Thomas"
+      person_id: "9700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael O'Laughlin"
+      performer: "Bill Reynolds"
+      person_id: "11252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Clyde Cook"
+      person_id: "19200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brigadier General Foster"
+      performer: "Dallas Boyd"
+      person_id: "20554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis Payne"
+      performer: "Don Shelton"
+      person_id: "24105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Surratt"
+      performer: "Dorothy Gish"
+      person_id: "25103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Burnett"
+      performer: "Douglas McEachin"
+      person_id: "25711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "Earl Dawson"
+      person_id: "26367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major General Hunter"
+      performer: "Edward Harvey"
+      person_id: "27957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Surratt"
+      performer: "Elizabeth Ross"
+      person_id: "29736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brigadier General Harris"
+      performer: "Frank McFarland"
+      person_id: "35752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Henry Rathbone"
+      performer: "Gordon Barnes"
+      person_id: "41240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain William Smith"
+      performer: "Graham Denton"
+      person_id: "41771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Wiget"
+      performer: "Harlan Briggs"
+      person_id: "43169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "W.E. Doster"
+      performer: "Hugh Mosher"
+      person_id: "47714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Wilkes Booth"
+      performer: "James Monks"
+      person_id: "51927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Surratt"
+      performer: "John Conway"
+      person_id: "57162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Jubal Bentley"
+      performer: "John Pimley"
+      person_id: "58349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverdy Johnson"
+      performer: "Kent Smith"
+      person_id: "63525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sgt. Day"
+      performer: "Larry Johns"
+      person_id: "64730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Tompkins"
+      performer: "Lee Malbourne"
+      person_id: "65661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Spangler"
+      performer: "Lytton Robinson"
+      person_id: "70539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Herold"
+      performer: "Michael Fox"
+      person_id: "78671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Michael Roane"
+      person_id: "79115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Joshua Holden"
+      performer: "Richard Sanders"
+      person_id: "93116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brigadier General Howe"
+      performer: "Robert Morgan"
+      person_id: "94566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major General Wallace"
+      performer: "Robert Neff"
+      person_id: "94585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Special Provost Marshal"
+      performer: "Thomas Daly"
+      person_id: "104414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major General Kautz"
+      performer: "Thomas Glynn"
+      person_id: "104487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Samuel Mudd"
+      performer: "Tom J McGivern"
+      person_id: "105454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brigadier General Ekin"
+      performer: "Wallis Roberts"
+      person_id: "108866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Henry Von Steinacker"
+      performer: "William Hitch"
+      person_id: "110855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Atzerodt"
+      performer: "Zachary Berger"
+      person_id: "112468"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "John Patrick"
+      person_id: "58308"
+    - department: "design"
+      role: "lighting designer"
+      name: "Girvan Higginson"
+      person_id: "40673"
+    - department: "design"
+      role: "scenic designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+  producers:
+    - role: "producer"
+      name: "Howard Young"
+      person_id: "47575"
+  crew:
+    - role: "assistant stage manager"
+      name: "Earl Dawson"
+      person_id: "26367"
+    - role: "stage manager"
+      name: "Glen Jordan"
+      person_id: "40924"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Story of Mary Surratt
@@ -34,8 +359,14 @@ sources:
 | Previewed from | — |
 | Closed | 1947-02-15 |
 | Performances | 11 |
-| Theatre | Henry Miller's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Henry Miller's Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -71,11 +402,20 @@ sources:
 | Michael O'Laughlin | Bill Reynolds |
 | Reverdy Johnson | Kent Smith |
 | Sgt. Day | Larry Johns |
-| Soldier | Clyde Cook, Michael Roane |
+| Soldier | Clyde Cook |
+| Soldier | Michael Roane |
 | Special Provost Marshal | Thomas Daly |
 | W.E. Doster | Hugh Mosher |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -107,6 +447,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Earl Dawson |
 | stage manager | Glen Jordan |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -114,17 +458,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | John Patrick |
 | production assistant | Phil Friedman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

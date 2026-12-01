@@ -1,25 +1,513 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2213"
 title: "The Laugh Parade"
 slug: "the-laugh-parade-1931"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1931-11-02"
-closing_date: "1932-05-21"
-preview_date: null
-performances: 231
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Imperial Theatre"
-  city: "New York"
-  id: "5042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1931-11-02"
+  closing: "1932-05-21"
+counts:
+  previews: null
+  performances: 231
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Imperial Theatre (Broadway)"
+      city: "New York"
+      start: "1931-11-02"
+      end: "1932-05-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Muss."
+      performer: "Adam De Gatano"
+      person_id: "768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnnie"
+      performer: "Al Barron"
+      person_id: "1536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Housewife"
+      performer: "Amelia De Gatano"
+      person_id: "4251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Arlene Taylor"
+      person_id: "6588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bart"
+      performer: "Bartlett Simmons"
+      person_id: "8631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Betty Wright"
+      person_id: "10872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Billie Reynolds"
+      person_id: "11402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancers"
+      performer: "De Gatanos"
+      person_id: "22516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keep Kissable Girls"
+      performer: "Dianne Curzon"
+      person_id: "23426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Dorothy Frank"
+      person_id: "25089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Himself in \"The Starting Place\""
+      performer: "Ed Wynn"
+      person_id: "26649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Got to Go to Town\" Singer"
+      performer: "Eddie Cheney"
+      person_id: "26705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Elizabeth Turner"
+      person_id: "29782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "She Who Dances"
+      performer: "Eunice Healey"
+      person_id: "32544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Evelyn Paulson"
+      person_id: "32975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Flora Taylor"
+      person_id: "33901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albertina Rasch Dancer"
+      performer: "Florence Nelson"
+      person_id: "34188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Frances Krane"
+      person_id: "34707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Frances Woodward"
+      person_id: "34885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Acrobat"
+      performer: "Frank Seaman"
+      person_id: "35944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Captain"
+      performer: "Frieda Mierse"
+      person_id: "37168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Drunk"
+      performer: "George Prentice"
+      person_id: "39259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Iceman"
+      performer: "Harry Seaman"
+      person_id: "44376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Street Cleaner"
+      performer: "Jack Powell"
+      person_id: "50569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Jacqueline Paige"
+      person_id: "50978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Jane Dunlap"
+      person_id: "52545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Janis Williams"
+      person_id: "53033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"You're My Everything\" Singer"
+      performer: "Jeanne Aubert"
+      person_id: "53928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry in \"A Dandy Place\""
+      performer: "Jerry Rogers"
+      person_id: "55012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keep Kissable Girls"
+      performer: "Joyce Whitney"
+      person_id: "60568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Juliette Jordan"
+      person_id: "61304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "Kathleen Bryan"
+      person_id: "62446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Actress"
+      performer: "Kathryn Bryan"
+      person_id: "62590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lawrence in \"A Meeting Place\""
+      performer: "Lawrence Gray"
+      person_id: "65303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noria"
+      performer: "Levenoria Sabalis"
+      person_id: "66909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keep Kissable Girls"
+      performer: "Levenoria Saballs"
+      person_id: "66910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Lillian Ostrom"
+      person_id: "67499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albertina Rasch Dancer"
+      performer: "Mabel Barry"
+      person_id: "70925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keep Kissable Girls"
+      performer: "Madeline Dunbar"
+      person_id: "71306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keep Kissable Girls"
+      performer: "Madge Smylee"
+      person_id: "71451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Margaret Dawn"
+      person_id: "72369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Marjorie Bailey"
+      person_id: "74313"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Mary Aster"
+      person_id: "75568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Mary Phillips"
+      person_id: "76180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albertina Rasch Dancer"
+      performer: "Mary Wilkinson"
+      person_id: "76339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Mimi Sherman"
+      person_id: "80192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Renee Havel"
+      person_id: "92199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Roxey Fay Green"
+      person_id: "96467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sara in \"A Corking Place\""
+      performer: "Sara Jane"
+      person_id: "98629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Sunny Reddy"
+      person_id: "101998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Viola Paulson"
+      person_id: "107592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus Girl"
+      performer: "Virgil Dodd"
+      person_id: "107765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Virginia Case"
+      person_id: "107826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Vivian Hall"
+      person_id: "108156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delivery Boy"
+      performer: "Wilbur Hall"
+      person_id: "109839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cal."
+      performer: "William Crowley"
+      person_id: "110449"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "lyricist"
+      name: "\"i\" Joe Young"
+      person_id: "56557"
+    - department: "music"
+      role: "musical director"
+      name: "John McManus"
+      person_id: "58129"
+    - department: "direction"
+      role: "choreographer"
+      name: "Albertina Rasch"
+      person_id: "2325"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Ed Wynn"
+      person_id: "26649"
+    - department: "design"
+      role: "lighting designer"
+      name: "Clark Robinson"
+      person_id: "18727"
+  producers: []
+  crew:
+    - role: "assistant stage manager"
+      name: "Al Barron"
+      person_id: "1536"
+    - role: "stage manager"
+      name: "William C Schrode"
+      person_id: "110338"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Laugh Parade
@@ -34,8 +522,14 @@ sources:
 | Previewed from | — |
 | Closed | 1932-05-21 |
 | Performances | 231 |
-| Theatre | Imperial Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Imperial Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +538,9 @@ sources:
 | "Got to Go to Town" Singer | Eddie Cheney |
 | "You're My Everything" Singer | Jeanne Aubert |
 | A Housewife | Amelia De Gatano |
-| Albertina Rasch Dancer | Florence Nelson, Mabel Barry, Mary Wilkinson |
+| Albertina Rasch Dancer | Florence Nelson |
+| Albertina Rasch Dancer | Mabel Barry |
+| Albertina Rasch Dancer | Mary Wilkinson |
 | An Actress | Kathryn Bryan |
 | An Iceman | Harry Seaman |
 | Another Acrobat | Frank Seaman |
@@ -57,7 +553,11 @@ sources:
 | Jerry in "A Dandy Place" | Jerry Rogers |
 | Johnnie | Al Barron |
 | Kate | Kathleen Bryan |
-| Keep Kissable Girls | Dianne Curzon, Joyce Whitney, Levenoria Saballs, Madeline Dunbar, Madge Smylee |
+| Keep Kissable Girls | Dianne Curzon |
+| Keep Kissable Girls | Joyce Whitney |
+| Keep Kissable Girls | Levenoria Saballs |
+| Keep Kissable Girls | Madeline Dunbar |
+| Keep Kissable Girls | Madge Smylee |
 | Lawrence in "A Meeting Place" | Lawrence Gray |
 | Muss. | Adam De Gatano |
 | Noria | Levenoria Sabalis |
@@ -66,9 +566,37 @@ sources:
 | Street Cleaner | Jack Powell |
 | The Captain | Frieda Mierse |
 | The Drunk | George Prentice |
-| Wynnsome Dancing Girl | Arlene Taylor, Betty Wright, Billie Reynolds, Dorothy Frank, Elizabeth Turner, Evelyn Paulson, Flora Taylor, Frances Krane, Frances Woodward, Jacqueline Paige, Jane Dunlap, Janis Williams, Juliette Jordan, Lillian Ostrom, Margaret Dawn, Marjorie Bailey, Mary Aster, Mary Phillips, Mimi Sherman, Renee Havel, Roxey Fay Green, Sunny Reddy, Viola Paulson, Virginia Case, Vivian Hall |
+| Wynnsome Dancing Girl | Sunny Reddy |
+| Wynnsome Dancing Girl | Viola Paulson |
+| Wynnsome Dancing Girl | Virginia Case |
+| Wynnsome Dancing Girl | Vivian Hall |
+| Wynnsome Dancing Girl | Betty Wright |
+| Wynnsome Dancing Girl | Billie Reynolds |
+| Wynnsome Dancing Girl | Dorothy Frank |
+| Wynnsome Dancing Girl | Elizabeth Turner |
+| Wynnsome Dancing Girl | Evelyn Paulson |
+| Wynnsome Dancing Girl | Flora Taylor |
+| Wynnsome Dancing Girl | Frances Krane |
+| Wynnsome Dancing Girl | Frances Woodward |
+| Wynnsome Dancing Girl | Jacqueline Paige |
+| Wynnsome Dancing Girl | Jane Dunlap |
+| Wynnsome Dancing Girl | Janis Williams |
+| Wynnsome Dancing Girl | Juliette Jordan |
+| Wynnsome Dancing Girl | Arlene Taylor |
+| Wynnsome Dancing Girl | Lillian Ostrom |
+| Wynnsome Dancing Girl | Margaret Dawn |
+| Wynnsome Dancing Girl | Marjorie Bailey |
+| Wynnsome Dancing Girl | Mary Aster |
+| Wynnsome Dancing Girl | Mary Phillips |
+| Wynnsome Dancing Girl | Mimi Sherman |
+| Wynnsome Dancing Girl | Renee Havel |
+| Wynnsome Dancing Girl | Roxey Fay Green |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -105,6 +633,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Al Barron |
 | stage manager | William C Schrode |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -112,17 +644,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Ed Wynn |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

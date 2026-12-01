@@ -1,30 +1,136 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322205"
 title: "Romeo and Juliet"
 slug: "romeo-and-juliet-1986"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1986-11-12"
-closing_date: "1987-05-31"
-preview_date: null
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1986-11-12"
+  closing: "1987-05-31"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1986-11-12"
+      end: "1987-05-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Juliet"
+      performer: "Regina Taylor"
+      person_id: "92009"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Michael Friedman"
+      person_id: "78676"
+    - department: "direction"
+      role: "director"
+      name: "Estelle Parsons"
+      person_id: "31796"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "Loren Sherman"
+      person_id: "68543"
+    - department: "design"
+      role: "costume designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+  producers:
+    - role: "producer"
+      name: "Joseph Papp"
+      person_id: "59906"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Romeo and Juliet"
+  url: "https://en.wikipedia.org/wiki/Romeo_and_Juliet"
+  pageid: 25821
+  match_score: 4
+  summary: "The Tragedy of Romeo and Juliet, often shortened to Romeo and Juliet, is a tragedy written by William Shakespeare about the romance between two young Italians from feuding families. It was among Shakespeare's most popular plays during his lifetime and, along with Hamlet, is one of his most frequently performed. The title characters are regarded as archetypal young lovers.\nRomeo and Juliet belongs to a tradition of tragic romances stretching back to antiquity. The plot is based on an Italian tale written by Matteo Bandello, translated into verse as The Tragical History of Romeus and Juliet by Arthur Brooke in 1562, and retold in prose in Palace of Pleasure by William Painter in 1567. Shakespeare borrowed heavily from both but expanded the plot by developing a number of supporting characters, in particular Mercutio and Paris. Believed to have been written between 1591 and 1595, the play was first published in a quarto version in 1597. The text of the first quarto version was of poor quality, however, and later editions corrected the text to conform more closely with Shakespeare's original.\nShakespeare's use of poetic dramatic structure (including effects such as switching between …"
+  plot: "The play, set in Verona, Italy, begins with a street brawl between Montague and Capulet servants who, like the masters they serve, are sworn enemies. Prince Escalus of Verona intervenes and declares that further breach of the peace will be punishable by death. Later, Count Paris talks to Capulet about marrying his daughter Juliet, but Capulet asks Paris to wait another two years and invites him to attend a planned Capulet ball. Lady Capulet and Juliet's nurse try to persuade Juliet to accept Paris's courtship.\nMeanwhile, Benvolio talks with his cousin Romeo, Montague's son, about Romeo's recent depression. Benvolio discovers that it stems from lovesickness for a girl named Rosaline, one of Capulet's nieces. Persuaded by Benvolio and Mercutio, Romeo attends the ball at the Capulet house in hopes of meeting Rosaline. However, Romeo instead meets and falls in love with Juliet. Juliet's cousin, Tybalt, is enraged at Romeo for sneaking into the ball but is stopped from killing Romeo by Juliet's father, who does not wish to shed blood in his house. After the ball, in what is now famously known as the \"balcony scene\", Romeo sneaks into the Capulet orchard and overhears Juliet at her window vowing her love to him in spite of her family's hatred of the Montagues. Romeo makes himself known to her, and they agree to be married. With the help of Friar Laurence, who hopes to reconcile the two families through their children's union, they are secretly married the next day.\n\nTybalt, meanwhile, still incensed that Romeo had sneaked into the Capulet ball, challenges him to a duel. Romeo, now considering Tybalt his kinsman, refuses to fight. Mercutio is offended by Tybalt's insolence, as well as Romeo's \"vile submission\", and accepts the duel on Romeo's behalf. Mercutio is fatally wounded when Romeo attempts to break up the fight, and declares a curse upon both households before he dies (\"A plague on both your houses!\"). Grief-stricken and racked with guilt, Romeo confronts and slays Tybalt.\nMontague argues that Romeo has justly executed Tybalt for the murder of Mercutio. The Prince, now having lost a kinsman in the warring families' feud, exiles Romeo from Verona under penalty of death if he ever returns. Romeo secretly spends the night in Juliet's chamber, where they consummate their marriage. Capulet, misinterpreting Juliet's grief, agrees to marry her to Count Paris and threatens to disown her when she refuses to become Paris's \"joyful bride\". When she then pleads for the marriage to be delayed, her mother rejects her.\nJuliet visits Friar Laurence for help, and he offers her a potion that will put her into a deathlike coma or catalepsy for \"two and forty hours\". The friar promises to send a messenger, Friar John, to inform Romeo of the plan so that he can rejoin her when she awakens. On the night before the wedding, she takes the drug and, when discovered apparently dead, she is laid in the family crypt.\nFriar John, however, is unable to deliver the message about Juliet to Romeo because the onset of a plague makes travel impossible. Instead, Romeo learns of Juliet's apparent death from his servant, Balthasar. Heartbroken, Romeo buys poison from an apothecary and goes to the Capulet crypt. He encounters Paris, who has come to mourn Juliet privately. Believing Romeo to be a vandal, Paris confronts him and, in the ensuing battle, Romeo kills Paris. Still believing Juliet to be dead, he drinks the poison. Juliet then awakens and, discovering that Romeo is dead, stabs herself with his dagger and joins him in death. The feuding families and the Prince meet at the tomb to find all three dead. Friar Laurence recounts the story of the two \"star-cross'd lovers\", fulfilling the curse that Mercutio swore. The families are reconciled by their children's deaths and agree to end their violent feud. The play ends with the Prince's elegy for the lovers: \"For never was a story of more woe / Than this of Juliet and her Romeo.\""
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Romeo and Juliet
 
 *Revival play · opened 12 November 1986 at the Belasco Theatre, New York*
+
+## Summary
+
+The Tragedy of Romeo and Juliet, often shortened to Romeo and Juliet, is a tragedy written by William Shakespeare about the romance between two young Italians from feuding families. It was among Shakespeare's most popular plays during his lifetime and, along with Hamlet, is one of his most frequently performed. The title characters are regarded as archetypal young lovers.
+Romeo and Juliet belongs to a tradition of tragic romances stretching back to antiquity. The plot is based on an Italian tale written by Matteo Bandello, translated into verse as The Tragical History of Romeus and Juliet by Arthur Brooke in 1562, and retold in prose in Palace of Pleasure by William Painter in 1567. Shakespeare borrowed heavily from both but expanded the plot by developing a number of supporting characters, in particular Mercutio and Paris. Believed to have been written between 1591 and 1595, the play was first published in a quarto version in 1597. The text of the first quarto version was of poor quality, however, and later editions corrected the text to conform more closely with Shakespeare's original.
+Shakespeare's use of poetic dramatic structure (including effects such as switching between …
 
 ## Run
 
@@ -34,8 +140,14 @@ sources:
 | Previewed from | — |
 | Closed | 1987-05-31 |
 | Performances | unknown |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +155,11 @@ sources:
 | --- | --- |
 | Juliet | Regina Taylor |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -71,6 +187,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Joseph Papp |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -79,19 +203,41 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | music | Jonathan Sanborn |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play, set in Verona, Italy, begins with a street brawl between Montague and Capulet servants who, like the masters they serve, are sworn enemies. Prince Escalus of Verona intervenes and declares that further breach of the peace will be punishable by death. Later, Count Paris talks to Capulet about marrying his daughter Juliet, but Capulet asks Paris to wait another two years and invites him to attend a planned Capulet ball. Lady Capulet and Juliet's nurse try to persuade Juliet to accept Paris's courtship.
+Meanwhile, Benvolio talks with his cousin Romeo, Montague's son, about Romeo's recent depression. Benvolio discovers that it stems from lovesickness for a girl named Rosaline, one of Capulet's nieces. Persuaded by Benvolio and Mercutio, Romeo attends the ball at the Capulet house in hopes of meeting Rosaline. However, Romeo instead meets and falls in love with Juliet. Juliet's cousin, Tybalt, is enraged at Romeo for sneaking into the ball but is stopped from killing Romeo by Juliet's father, who does not wish to shed blood in his house. After the ball, in what is now famously known as the "balcony scene", Romeo sneaks into the Capulet orchard and overhears Juliet at her window vowing her love to him in spite of her family's hatred of the Montagues. Romeo makes himself known to her, and they agree to be married. With the help of Friar Laurence, who hopes to reconcile the two families through their children's union, they are secretly married the next day.
+
+Tybalt, meanwhile, still incensed that Romeo had sneaked into the Capulet ball, challenges him to a duel. Romeo, now considering Tybalt his kinsman, refuses to fight. Mercutio is offended by Tybalt's insolence, as well as Romeo's "vile submission", and accepts the duel on Romeo's behalf. Mercutio is fatally wounded when Romeo attempts to break up the fight, and declares a curse upon both households before he dies ("A plague on both your houses!"). Grief-stricken and racked with guilt, Romeo confronts and slays Tybalt.
+Montague argues that Romeo has justly executed Tybalt for the murder of Mercutio. The Prince, now having lost a kinsman in the warring families' feud, exiles Romeo from Verona under penalty of death if he ever returns. Romeo secretly spends the night in Juliet's chamber, where they consummate their marriage. Capulet, misinterpreting Juliet's grief, agrees to marry her to Count Paris and threatens to disown her when she refuses to become Paris's "joyful bride". When she then pleads for the marriage to be delayed, her mother rejects her.
+Juliet visits Friar Laurence for help, and he offers her a potion that will put her into a deathlike coma or catalepsy for "two and forty hours". The friar promises to send a messenger, Friar John, to inform Romeo of the plan so that he can rejoin her when she awakens. On the night before the wedding, she takes the drug and, when discovered apparently dead, she is laid in the family crypt.
+Friar John, however, is unable to deliver the message about Juliet to Romeo because the onset of a plague makes travel impossible. Instead, Romeo learns of Juliet's apparent death from his servant, Balthasar. Heartbroken, Romeo buys poison from an apothecary and goes to the Capulet crypt. He encounters Paris, who has come to mourn Juliet privately. Believing Romeo to be a vandal, Paris confronts him and, in the ensuing battle, Romeo kills Paris. Still believing Juliet to be dead, he drinks the poison. Juliet then awakens and, discovering that Romeo is dead, stabs herself with his dagger and joins him in death. The feuding families and the Prince meet at the tomb to find all three dead. Friar Laurence recounts the story of the two "star-cross'd lovers", fulfilling the curse that Mercutio swore. The families are reconciled by their children's deaths and agree to end their violent feud. The play ends with the Prince's elegy for the lovers: "For never was a story of more woe / Than this of Juliet and her Romeo."
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Romeo and Juliet](https://en.wikipedia.org/wiki/Romeo_and_Juliet) (CC BY-SA).

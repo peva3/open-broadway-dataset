@@ -1,30 +1,217 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316101"
 title: "Lombardi, Ltd."
 slug: "lombardi-ltd-1927"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1927-06-06"
-closing_date: null
-preview_date: null
-performances: 24
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "George M. Cohan's Theatre"
-  city: "New York"
-  id: "5266"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-06-06"
+  closing: null
+counts:
+  previews: null
+  performances: 24
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "George M. Cohan's Theatre"
+      city: "New York"
+      start: "1927-06-06"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Muriel"
+      performer: "Adele Le Roy"
+      person_id: "1015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max Strohm"
+      performer: "Arthur Ross"
+      person_id: "7268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lida Moore"
+      performer: "Audrey Ridgewell"
+      person_id: "7642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eloise"
+      performer: "Barbara Weeks"
+      person_id: "8417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Tarrant"
+      performer: "Beresford Lovett"
+      person_id: "9531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Expressman"
+      performer: "Edward Shaw"
+      person_id: "28289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daisy"
+      performer: "Eunice Hunt"
+      person_id: "32547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Warrington Brown"
+      performer: "Evelyn Carter Carrington"
+      person_id: "32829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norah Blake"
+      performer: "Helen Dedens"
+      person_id: "45121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Hodgkins"
+      performer: "John Saunders"
+      person_id: "58501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tito Lombardi"
+      performer: "Leo Carrillo"
+      person_id: "66046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Millie McNeal"
+      performer: "Marion Abbott"
+      person_id: "73944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yvette"
+      performer: "Marion Martin"
+      person_id: "74139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riccardo Tosello"
+      performer: "Philip Tonge"
+      person_id: "89862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phyllis Manning"
+      performer: "Rita Vale"
+      person_id: "93549"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Cecil Owen"
+      person_id: "15609"
+  producers:
+    - role: "producer"
+      name: "Murray Phillips"
+      person_id: "83055"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Lombardi, Ltd."
+  url: "https://en.wikipedia.org/wiki/Lombardi%2C_Ltd."
+  pageid: 38876515
+  match_score: 4
+  summary: "Lombardi, Ltd. (also sometimes styled Lombardi Limited in publicity materials) is a surviving 1919 American silent feature comedy film. It was adapted by June Mathis from a 1917 play of the same name by Frederick and Fanny Hatton, and directed by Jack Conway. Warner Baxter had an early uncredited minor role in the film."
+  plot: "Tito Lombardi's struggling Fifth Avenue couture house is spiraling into financial failure. Through a Broadway investor he meets and falls for a showgirl who soon proves to be a gold-digger; his attractive but unassuming female assistant Norah loves him but has never made her feelings known. With money from a third-party inheritance and some ingenuity on Norah's part, the House of Lombardi is resurrected. Lombardi and Norah find true love together."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Lombardi, Ltd.
 
 *Revival play · opened 06 June 1927 at the George M. Cohan's Theatre, New York*
+
+## Summary
+
+Lombardi, Ltd. (also sometimes styled Lombardi Limited in publicity materials) is a surviving 1919 American silent feature comedy film. It was adapted by June Mathis from a 1917 play of the same name by Frederick and Fanny Hatton, and directed by Jack Conway. Warner Baxter had an early uncredited minor role in the film.
 
 ## Run
 
@@ -34,8 +221,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 24 |
-| Theatre | George M. Cohan's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | George M. Cohan's Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +250,15 @@ sources:
 | Tito Lombardi | Leo Carrillo |
 | Yvette | Marion Martin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -65,11 +266,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Cecil Owen |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Murray Phillips |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -77,19 +290,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Fanny Hatton |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Tito Lombardi's struggling Fifth Avenue couture house is spiraling into financial failure. Through a Broadway investor he meets and falls for a showgirl who soon proves to be a gold-digger; his attractive but unassuming female assistant Norah loves him but has never made her feelings known. With money from a third-party inheritance and some ingenuity on Norah's part, the House of Lombardi is resurrected. Lombardi and Norah find true love together.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Lombardi, Ltd.](https://en.wikipedia.org/wiki/Lombardi%2C_Ltd.) (CC BY-SA).

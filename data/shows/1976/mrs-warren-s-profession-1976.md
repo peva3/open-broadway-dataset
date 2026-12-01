@@ -1,30 +1,212 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323566"
 title: "Mrs. Warren's Profession"
 slug: "mrs-warren-s-profession-1976"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1976-02-18"
-closing_date: "1976-04-04"
-preview_date: null
-performances: 55
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1976-02-18"
+  closing: "1976-04-04"
+counts:
+  previews: null
+  performances: 55
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "1976-02-18"
+      end: "1976-04-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Vivie Warren"
+      performer: "Donna Isaacson"
+      person_id: "24451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Praed"
+      performer: "Edmund Lyndeck"
+      person_id: "27326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Gardner"
+      performer: "Edward Herrmann"
+      person_id: "27968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir George Crofts"
+      performer: "John Carpenter"
+      person_id: "57085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Gardner"
+      performer: "John Schak"
+      person_id: "58509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vivie Warren"
+      performer: "Lynn Redgrave"
+      person_id: "70465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Samuel Gardner"
+      performer: "Milo O'Shea"
+      person_id: "80035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir George Crofts"
+      performer: "Philip Bosco"
+      person_id: "89670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Praed"
+      performer: "Ron Randell"
+      person_id: "95677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Kitty Warren"
+      performer: "Ruth Gordon"
+      person_id: "97178"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Gerald Freedman"
+      person_id: "39870"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "John Seidman"
+      person_id: "58529"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "hair designer"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "costume designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+  crew:
+    - role: "nysf production manager"
+      name: "Andrew Mihok"
+      person_id: "4766"
+    - role: "assistant stage manager"
+      name: "John Beven"
+      person_id: "56904"
+    - role: "production stage manager"
+      name: "Mary Porter Hall"
+      person_id: "76188"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Mrs. Warren's Profession"
+  url: "https://en.wikipedia.org/wiki/Mrs._Warren%27s_Profession"
+  pageid: 1562296
+  match_score: 4
+  summary: "Mrs Warren's Profession is a 1893 play by George Bernard Shaw, first performed in London in 1902. It was included in Shaw's 1898 collection Plays Unpleasant, alongside The Philanderer and Widowers' Houses. The story concerns a former prostitute, now a madam (brothel proprietor), who attempts to come to terms with her disapproving daughter. It is a problem play, offering social commentary to argue that prostitution was not caused by moral failure but by economic necessity. Shaw borrowed several elements from his own 1882 novel Cashel Byron's Profession, about a man who becomes a boxer due to limited employment opportunities."
+  plot: "Vivie Warren, a thoroughly modern young woman, has just graduated from the University of Cambridge with high honours in Mathematics (equal Third Wrangler). Her mother, Mrs Warren, who has been a distant figure during Vivie's childhood in boarding schools and college, arranges for her to meet her friend Mr Praed, a middle-aged, handsome architect, at the house where Vivie is staying. Mrs Warren arrives with her business partner, Sir George Crofts, who is attracted to Vivie despite their 25-year age difference. Vivie flirts with the youthful waster Frank Gardner. Frank's father, the Reverend Samuel Gardner, has a past history with Vivie's mother; indeed, he may be Vivie's out-of-wedlock father, making Vivie and Frank half-siblings. \nMrs Warren tells her daughter that following a destitute childhood she had gone into her profession due to absolute economic necessity. Having eventually saved enough money to buy into a business, she helped develop and run a chain of brothels across Europe. By her self-respect and self-control, she says, she pulled herself out of the gutter and lived a life of independence, able to provide her daughter with a first-rate education. Vivie is at first repulsed by the revelation of her mother's past, but then lauds her as a wonderful woman, \"stronger than all England\".\nHowever, her opinion changes when Vivie discovers that her mother continues to own and operate the business with Sir George Crofts, despite now being wealthy and no longer in financial need. She is appalled to learn that her mother takes pleasure in her work and has no intention of giving it up. Vivie takes an office job in the city and breaks off her relationship with Frank, vowing she will never marry. She disowns her mother, leaving Mrs Warren heartbroken."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Mrs. Warren's Profession
 
 *Revival play · opened 18 February 1976 at the Vivian Beaumont Theatre, New York*
+
+## Summary
+
+Mrs Warren's Profession is a 1893 play by George Bernard Shaw, first performed in London in 1902. It was included in Shaw's 1898 collection Plays Unpleasant, alongside The Philanderer and Widowers' Houses. The story concerns a former prostitute, now a madam (brothel proprietor), who attempts to come to terms with her disapproving daughter. It is a problem play, offering social commentary to argue that prostitution was not caused by moral failure but by economic necessity. Shaw borrowed several elements from his own 1882 novel Cashel Byron's Profession, about a man who becomes a boxer due to limited employment opportunities.
 
 ## Run
 
@@ -34,21 +216,39 @@ sources:
 | Previewed from | — |
 | Closed | 1976-04-04 |
 | Performances | 55 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Frank Gardner | Edward Herrmann, John Schak |
-| Mr. Praed | Edmund Lyndeck, Ron Randell |
+| Frank Gardner | Edward Herrmann |
+| Frank Gardner | John Schak |
+| Mr. Praed | Edmund Lyndeck |
+| Mr. Praed | Ron Randell |
 | Mrs. Kitty Warren | Ruth Gordon |
 | Reverend Samuel Gardner | Milo O'Shea |
-| Sir George Crofts | John Carpenter, Philip Bosco |
-| Vivie Warren | Donna Isaacson, Lynn Redgrave |
+| Sir George Crofts | John Carpenter |
+| Sir George Crofts | Philip Bosco |
+| Vivie Warren | Donna Isaacson |
+| Vivie Warren | Lynn Redgrave |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -84,23 +284,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | nysf production manager | Andrew Mihok |
 | production stage manager | Mary Porter Hall |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | George Bernard Shaw |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Vivie Warren, a thoroughly modern young woman, has just graduated from the University of Cambridge with high honours in Mathematics (equal Third Wrangler). Her mother, Mrs Warren, who has been a distant figure during Vivie's childhood in boarding schools and college, arranges for her to meet her friend Mr Praed, a middle-aged, handsome architect, at the house where Vivie is staying. Mrs Warren arrives with her business partner, Sir George Crofts, who is attracted to Vivie despite their 25-year age difference. Vivie flirts with the youthful waster Frank Gardner. Frank's father, the Reverend Samuel Gardner, has a past history with Vivie's mother; indeed, he may be Vivie's out-of-wedlock father, making Vivie and Frank half-siblings. 
+Mrs Warren tells her daughter that following a destitute childhood she had gone into her profession due to absolute economic necessity. Having eventually saved enough money to buy into a business, she helped develop and run a chain of brothels across Europe. By her self-respect and self-control, she says, she pulled herself out of the gutter and lived a life of independence, able to provide her daughter with a first-rate education. Vivie is at first repulsed by the revelation of her mother's past, but then lauds her as a wonderful woman, "stronger than all England".
+However, her opinion changes when Vivie discovers that her mother continues to own and operate the business with Sir George Crofts, despite now being wealthy and no longer in financial need. She is appalled to learn that her mother takes pleasure in her work and has no intention of giving it up. Vivie takes an office job in the city and breaks off her relationship with Frank, vowing she will never marry. She disowns her mother, leaving Mrs Warren heartbroken.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Mrs. Warren's Profession](https://en.wikipedia.org/wiki/Mrs._Warren%27s_Profession) (CC BY-SA).

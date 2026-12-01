@@ -1,25 +1,169 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2611"
 title: "From the Second City"
 slug: "from-the-second-city-1961"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1961-09-26"
-closing_date: "1961-12-09"
-preview_date: null
-performances: 87
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1961-09-26"
+  closing: "1961-12-09"
+counts:
+  previews: null
+  performances: 87
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1961-09-26"
+      end: "1961-12-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "\"Hollywood Ten\" performer"
+      performer: "Alan Arkin"
+      person_id: "1751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Football Comes to the U. of C.\" performer"
+      performer: "Andrew Duncan"
+      person_id: "4691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Hoboken Story\" performer"
+      performer: "Barbara Harris"
+      person_id: "8245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Minstrel Show\" performer"
+      performer: "Eugene Troobnick"
+      person_id: "32459"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Football Comes to the U. of C.\" performer"
+      performer: "Howard Alk"
+      person_id: "47347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Short Message\" performer"
+      performer: "Mina Kolb"
+      person_id: "80213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Hoboken Story\" performer"
+      performer: "Paul Sand"
+      person_id: "87968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Interview: Louisiana\" performer"
+      performer: "Severn Darden"
+      person_id: "99360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Mathieu"
+      person_id: "111132"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "William Mathieu"
+      person_id: "111132"
+    - department: "direction"
+      role: "director"
+      name: "Paul Sills"
+      person_id: "87989"
+    - department: "design"
+      role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+  producers: []
+  crew:
+    - role: "stage manager"
+      name: "Gordon Davidson"
+      person_id: "41263"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # From the Second City
@@ -34,22 +178,34 @@ sources:
 | Previewed from | — |
 | Closed | 1961-12-09 |
 | Performances | 87 |
-| Theatre | Royale Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | "A Short Message" performer | Mina Kolb |
-| "Football Comes to the U. of C." performer | Andrew Duncan, Howard Alk |
+| "Football Comes to the U. of C." performer | Andrew Duncan |
+| "Football Comes to the U. of C." performer | Howard Alk |
 | "Hollywood Ten" performer | Alan Arkin |
 | "Interview: Louisiana" performer | Severn Darden |
 | "Minstrel Show" performer | Eugene Troobnick |
-| "The Hoboken Story" performer | Barbara Harris, Paul Sand |
+| "The Hoboken Story" performer | Barbara Harris |
+| "The Hoboken Story" performer | Paul Sand |
 | Performer | William Mathieu |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -81,17 +237,42 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Gordon Davidson |
 
-## Data gaps
+## Orchestra
 
-- No preview date recorded.
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

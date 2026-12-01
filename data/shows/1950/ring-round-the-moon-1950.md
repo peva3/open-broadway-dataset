@@ -1,30 +1,224 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-312491"
 title: "Ring Round the Moon"
 slug: "ring-round-the-moon-1950"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1950-11-23"
-closing_date: "1951-01-13"
-preview_date: null
-performances: 68
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1950-11-23"
+  closing: "1951-01-13"
+counts:
+  previews: null
+  performances: 68
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1950-11-23"
+      end: "1951-01-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Footman"
+      performer: "Bennett Martin"
+      person_id: "9475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabelle's Mother"
+      performer: "Brenda Forbes"
+      person_id: "12713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capulat"
+      performer: "Cynthia Latham"
+      person_id: "20213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederic"
+      performer: "Denholm Elliott"
+      person_id: "22928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joshua"
+      performer: "Francis Compton"
+      person_id: "34979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady India"
+      performer: "Georgina Cookson"
+      person_id: "39819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Desmermortes"
+      performer: "Lucile Watson"
+      person_id: "69836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The General"
+      performer: "Marcel Dill"
+      person_id: "72076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrice Bombelles"
+      performer: "Michael Evans"
+      person_id: "78641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diana Messerschmann"
+      performer: "Neva Patterson"
+      person_id: "84461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messerschmann"
+      performer: "Oscar Karlweis"
+      person_id: "86233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Romainville"
+      performer: "Philip Tonge"
+      person_id: "89862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabelle"
+      performer: "Stella Andrew"
+      person_id: "101032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Footman"
+      performer: "William Allyn"
+      person_id: "110174"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Francis Poulenc"
+      person_id: "35064"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - department: "direction"
+      role: "choreographer"
+      name: "Ted Cappy"
+      person_id: "103185"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  producers: []
+  crew:
+    - role: "production stage manager"
+      name: "BD Kranz"
+      person_id: "7987"
+    - role: "assistant stage manager"
+      name: "Boris Marshalov"
+      person_id: "12492"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Ring Round the Moon"
+  url: "https://en.wikipedia.org/wiki/Ring_Round_the_Moon"
+  pageid: 16719391
+  match_score: 6
+  summary: "Ring Round the Moon is a 1950 adaptation by the English dramatist Christopher Fry of Jean Anouilh's Invitation to the Castle (1947). Peter Brook commissioned Fry to adapt the play and the first production of Ring Round the Moon was given at the Globe Theatre. The production starred Paul Scofield, Claire Bloom and Margaret Rutherford."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Ring Round the Moon
 
 *Original play · opened 23 November 1950 at the Martin Beck Theatre, New York*
+
+## Summary
+
+Ring Round the Moon is a 1950 adaptation by the English dramatist Christopher Fry of Jean Anouilh's Invitation to the Castle (1947). Peter Brook commissioned Fry to adapt the play and the first production of Ring Round the Moon was given at the Globe Theatre. The production starred Paul Scofield, Claire Bloom and Margaret Rutherford.
 
 ## Run
 
@@ -34,8 +228,14 @@ sources:
 | Previewed from | — |
 | Closed | 1951-01-13 |
 | Performances | 68 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +243,8 @@ sources:
 | --- | --- |
 | Capulat | Cynthia Latham |
 | Diana Messerschmann | Neva Patterson |
-| Footman | Bennett Martin, William Allyn |
+| Footman | William Allyn |
+| Footman | Bennett Martin |
 | Frederic | Denholm Elliott |
 | Isabelle | Stella Andrew |
 | Isabelle's Mother | Brenda Forbes |
@@ -55,7 +256,11 @@ sources:
 | Romainville | Philip Tonge |
 | The General | Marcel Dill |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -91,6 +296,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Boris Marshalov |
 | production stage manager | BD Kranz |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -100,17 +309,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production assistant | Richard Bender |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Ring Round the Moon](https://en.wikipedia.org/wiki/Ring_Round_the_Moon) (CC BY-SA).

@@ -1,30 +1,384 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323102"
 title: "The Passion of Josef D."
 slug: "the-passion-of-josef-d-1964"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1964-02-11"
-closing_date: "1964-02-22"
-preview_date: null
-performances: 15
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1964-02-11"
+  closing: "1964-02-22"
+counts:
+  previews: null
+  performances: 15
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1964-02-11"
+      end: "1964-02-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Alexander Lomov"
+      performer: "Alvin Epstein"
+      person_id: "4095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Anthony Palmer"
+      person_id: "6229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olga Evgeyevna"
+      performer: "Betty Walker"
+      person_id: "10847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bruce Kimes"
+      person_id: "13196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soloist"
+      performer: "Carol Wilder"
+      person_id: "14841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carole Crook"
+      person_id: "14862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chugurin"
+      performer: "Don Wesley"
+      person_id: "24139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elaine Sulka"
+      person_id: "28930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nadezhda"
+      performer: "Elizabeth Hubbard"
+      person_id: "29614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frank Bouley"
+      person_id: "35236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gedda Petry"
+      person_id: "37866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Muranov"
+      performer: "Gene Gross"
+      person_id: "37956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Janet Frank"
+      person_id: "52861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rykov"
+      performer: "John A Coe"
+      person_id: "56716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Sailor"
+      performer: "John Carver"
+      person_id: "57096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Kornilov"
+      performer: "Jon Silo"
+      person_id: "59065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lenin"
+      performer: "Luther Adler"
+      person_id: "70244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mervyn Williams"
+      person_id: "78321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Enserro"
+      person_id: "78637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kapinsky"
+      performer: "Michael McGuire"
+      person_id: "78972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kamenev"
+      performer: "Milt Kamen"
+      person_id: "80044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orjonikidze"
+      performer: "Nicholas Saunders"
+      person_id: "84612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peggy Steffans"
+      person_id: "88697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Penelope Laughton"
+      person_id: "88753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stalin"
+      performer: "Peter Falk"
+      person_id: "89135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alliluyev"
+      performer: "Ramon Bieri"
+      person_id: "91242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Frisch"
+      person_id: "92736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Robbins"
+      person_id: "93090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brustein"
+      performer: "Rico Froehlich"
+      person_id: "93389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Berdeen"
+      person_id: "93764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Royce Lenelle"
+      person_id: "96676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "\"i\" Sean Allan"
+      person_id: "99111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Molotov"
+      performer: "Simm Landres"
+      person_id: "100268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stafford Wing"
+      person_id: "100773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sylvia O'Brien"
+      person_id: "102701"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "David Amram"
+      person_id: "21492"
+    - department: "direction"
+      role: "director"
+      name: "Paddy Chayefsky"
+      person_id: "86543"
+    - department: "design"
+      role: "costume designer"
+      name: "Domingo A Rodriguez"
+      person_id: "23864"
+    - department: "design"
+      role: "make-up designer"
+      name: "Richard Corson"
+      person_id: "92618"
+    - department: "design"
+      role: "scenic designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+  producers:
+    - role: "producer (in association with)"
+      name: "Mark L Productions"
+      person_id: "74693"
+    - role: "producer"
+      name: "Mark Lawrence"
+      person_id: "74701"
+  crew:
+    - role: "assistant stage manager"
+      name: "Don Wesley"
+      person_id: "24139"
+    - role: "production stage manager"
+      name: "John Allen"
+      person_id: "56762"
+    - role: "stage manager"
+      name: "William Krot"
+      person_id: "111014"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Passion of Josef D."
+  url: "https://en.wikipedia.org/wiki/The_Passion_of_Josef_D."
+  pageid: 40921965
+  match_score: 9
+  summary: "The Passion of Josef D is a play by Paddy Chayefsky based on the life of Josef Stalin. It only had a short run on Broadway in 1964 despite being directed by Chayefsky himself and featuring a cast including Luther Adler and Peter Falk. This experience deterred Chayefsky from having his plays produced on Broadway for the rest of his career.  David Amram composed acappella vocal music for the play and hired two perfect pitch singers to get the ensemble started on key.  Tyrone Guthrie was scheduled to direct but when he became unavailable Chayefsky decided he would direct it himself, his first and last time directing. Many years later, when asked by original cast member Robert Aberdeen if he had any unproduced plays that he would consider having produced, Chayefsky replied, \"Bob, I'm not interested in theater.  There's no money in Theater.\" Jerome Robbins came in as a \"show doctor\" try to help to no avail.  David Amram said of the play, \"If Guthrie and not Chayefsky had directed it, we'd still be running.\""
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Passion of Josef D.
 
 *Original play · opened 11 February 1964 at the Ethel Barrymore Theatre, New York*
+
+## Summary
+
+The Passion of Josef D is a play by Paddy Chayefsky based on the life of Josef Stalin. It only had a short run on Broadway in 1964 despite being directed by Chayefsky himself and featuring a cast including Luther Adler and Peter Falk. This experience deterred Chayefsky from having his plays produced on Broadway for the rest of his career.  David Amram composed acappella vocal music for the play and hired two perfect pitch singers to get the ensemble started on key.  Tyrone Guthrie was scheduled to direct but when he became unavailable Chayefsky decided he would direct it himself, his first and last time directing. Many years later, when asked by original cast member Robert Aberdeen if he had any unproduced plays that he would consider having produced, Chayefsky replied, "Bob, I'm not interested in theater.  There's no money in Theater." Jerome Robbins came in as a "show doctor" try to help to no avail.  David Amram said of the play, "If Guthrie and not Chayefsky had directed it, we'd still be running."
 
 ## Run
 
@@ -34,8 +388,14 @@ sources:
 | Previewed from | — |
 | Closed | 1964-02-22 |
 | Performances | 15 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,7 +405,24 @@ sources:
 | Alliluyev | Ramon Bieri |
 | Brustein | Rico Froehlich |
 | Chugurin | Don Wesley |
-| Ensemble | "i" Sean Allan, Anthony Palmer, Bruce Kimes, Carole Crook, Elaine Sulka, Frank Bouley, Gedda Petry, Janet Frank, Mervyn Williams, Michael Enserro, Peggy Steffans, Penelope Laughton, Richard Frisch, Richard Robbins, Robert Berdeen, Royce Lenelle, Stafford Wing, Sylvia O'Brien |
+| Ensemble | Stafford Wing |
+| Ensemble | Sylvia O'Brien |
+| Ensemble | Bruce Kimes |
+| Ensemble | Carole Crook |
+| Ensemble | Elaine Sulka |
+| Ensemble | Frank Bouley |
+| Ensemble | Gedda Petry |
+| Ensemble | Janet Frank |
+| Ensemble | Anthony Palmer |
+| Ensemble | Mervyn Williams |
+| Ensemble | Michael Enserro |
+| Ensemble | Peggy Steffans |
+| Ensemble | Penelope Laughton |
+| Ensemble | Richard Frisch |
+| Ensemble | Richard Robbins |
+| Ensemble | Robert Berdeen |
+| Ensemble | Royce Lenelle |
+| Ensemble | "i" Sean Allan |
 | First Sailor | John Carver |
 | General Kornilov | Jon Silo |
 | Kamenev | Milt Kamen |
@@ -60,7 +437,11 @@ sources:
 | Soloist | Carol Wilder |
 | Stalin | Peter Falk |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -101,6 +482,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | John Allen |
 | stage manager | William Krot |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -109,17 +494,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production associate | Kip Cohen |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Passion of Josef D.](https://en.wikipedia.org/wiki/The_Passion_of_Josef_D.) (CC BY-SA).

@@ -1,31 +1,641 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5128"
 title: "Hooray For What!"
 slug: "hooray-for-what-1937"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1937-12-01"
-closing_date: null
-preview_date: null
-performances: 200
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Winter Garden Theatre"
-  city: "London"
-  id: "5090"
-  verified: false
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1937-12-01"
+  closing: null
+counts:
+  previews: null
+  performances: 200
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Winter Garden Theatre"
+        city: "London"
+        start: "1937-12-01"
+        end: null
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Al Baron"
+      person_id: "1535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Al Gordon's Dogs"
+      person_id: "1588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Anthony Albert"
+      person_id: "6113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Armonce Wilkins"
+      person_id: "6668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Arthur Kay"
+      person_id: "7105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Barbara Towne"
+      person_id: "8402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Beverly Hosier"
+      person_id: "10936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Bidda Blakely"
+      person_id: "11006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Bill Pillick"
+      person_id: "11239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Girl"
+      performer: "Carol Louise Wanderman"
+      person_id: "14770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Carrol Clarke"
+      person_id: "15155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Castle Williams"
+      person_id: "15288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daniel"
+      performer: "Charles Senna"
+      person_id: "16972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Constance Carr"
+      person_id: "19537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Dagmar Nilsson"
+      person_id: "20421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Detmar Poppen"
+      person_id: "23193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Comrade Popikoff"
+      performer: "Don Popikoff"
+      person_id: "24072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Dorothy Bird"
+      person_id: "24881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ed Wynn"
+      person_id: "26649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Edward Murray"
+      person_id: "28162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Evelyn Laurie"
+      person_id: "32931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Evelyn Moser"
+      person_id: "32960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Five Reillys"
+      person_id: "33795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Florine Callahan"
+      person_id: "34352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Ford Crane"
+      person_id: "34414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Frank Howard"
+      person_id: "35580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Tough"
+      performer: "Franklyn Fox"
+      person_id: "36218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gracie"
+      performer: "Gracie Reilly"
+      person_id: "41744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Harold Cook"
+      person_id: "43241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Helen Hannan"
+      person_id: "45255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Helene Ecklund"
+      person_id: "45783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Hugh Martin"
+      person_id: "47705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jack Whiting"
+      person_id: "50748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Jo Raskin"
+      person_id: "55775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Joanna Allen"
+      person_id: "56076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Joel Friend"
+      person_id: "56578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "John Smedberg"
+      person_id: "58570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "June Clyde"
+      person_id: "61397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leo Chalzel"
+      person_id: "66048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Act"
+      performer: "Leon Polinsky"
+      person_id: "66258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Louise de Forrest"
+      person_id: "69669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marcel Rousseau"
+      person_id: "72090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Margorie Baglin"
+      person_id: "72864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Marie Vanneman"
+      person_id: "73737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Mary Ann Parker"
+      person_id: "75550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Mary Joan Martin"
+      person_id: "75927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Mary Meyer"
+      person_id: "76112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Maxine Darrell"
+      person_id: "77474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Meg Mundy"
+      person_id: "77944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Department Head"
+      performer: "Mickey Moore"
+      person_id: "79495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal Dancer"
+      performer: "Paul Haakon"
+      person_id: "87662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Peggy Badey"
+      person_id: "88478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Peggy Gallimore"
+      person_id: "88562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Phillip Gordon"
+      person_id: "89912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Spy"
+      performer: "Ralph Blane"
+      person_id: "91008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Rita Horgan"
+      person_id: "93486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Shafer"
+      person_id: "94797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Ruth Shaw"
+      person_id: "97413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal Dancer"
+      performer: "Ruthanna Boris"
+      person_id: "97503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Sid Salzer"
+      person_id: "100041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Act"
+      performer: "Sue Hastings' Marionettes"
+      person_id: "101926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Act"
+      performer: "The Briants"
+      person_id: "103697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Act"
+      performer: "The Five Reillys"
+      person_id: "103759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Virginia Smith"
+      person_id: "108030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Virginia Vonne"
+      person_id: "108059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Vivian Vance"
+      person_id: "108214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Harriman"
+      performer: "Will Ferry"
+      person_id: "109953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "William Chandler"
+      person_id: "110380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "William Hawley"
+      person_id: "110828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Wynelle Patterson"
+      person_id: "112159"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "composer"
+      name: "Harold Arlen"
+      person_id: "43203"
+    - department: "music"
+      role: "music arranger"
+      name: "Kay Thompson"
+      person_id: "62890"
+    - department: "music"
+      role: "composer (additional)"
+      name: "Michael Rice"
+      person_id: "79108"
+    - department: "music"
+      role: "orchestrator (additional orchestrations)"
+      name: "Paul Sterrett"
+      person_id: "88025"
+    - department: "music"
+      role: "musical director"
+      name: "Robert Emmett Dolan"
+      person_id: "94059"
+    - department: "direction"
+      role: "director (book staging)"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "direction"
+      role: "choreographer"
+      name: "\"i\" Robert Alton"
+      person_id: "93689"
+    - department: "design"
+      role: "special effects designer"
+      name: "Langdon McCormack"
+      person_id: "64585"
+    - department: "design"
+      role: "scenic designer"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+  producers:
+    - role: "producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Hooray for What!"
+  url: "https://en.wikipedia.org/wiki/Hooray_for_What%21"
+  pageid: 13753731
+  match_score: 4
+  summary: "Hooray for What! is an anti-war musical with music by Harold Arlen, lyrics by  E. Y. Harburg and a book by Howard Lindsay and Russel Crouse. It introduced the song \"Down With Love\"."
+  plot: "In Sprinkle, Indiana, Chuckles, a chemist, accidentally discovers a poisonous gas that could dominate the world. Breezy Cunningham is a weapons manufacturer, and tries to get the formula; when Chuckles refuses, Breezy hires the famous and alluring spy Stephanie Stephanovich to tempt it from Chuckles. Chuckles does not give in to Stephanie's wiles but goes to the League of Nations Peace Conference in Geneva to try to sell his discovery, which has somehow turned into a \"love\" potion. Meanwhile, Breezy, Stephanie, and their cohorts try to obtain the formula for the poisonous gas."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Hooray For What!
 
 *Original musical · opened 01 December 1937 at the Winter Garden Theatre, London*
+
+## Summary
+
+Hooray for What! is an anti-war musical with music by Harold Arlen, lyrics by  E. Y. Harburg and a book by Howard Lindsay and Russel Crouse. It introduced the song "Down With Love".
 
 ## Run
 
@@ -35,8 +645,18 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 200 |
-| Theatre | Winter Garden Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | open-ended |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Winter Garden Theatre | London | 1937-12-01 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -44,19 +664,80 @@ sources:
 | --- | --- |
 | A Spy | Ralph Blane |
 | Comrade Popikoff | Don Popikoff |
-| Dancing Ensemble | Anthony Albert, Bill Pillick, Dorothy Bird, Edward Murray, Evelyn Laurie, Evelyn Moser, Florine Callahan, Helen Hannan, Helene Ecklund, Jo Raskin, Joanna Allen, Joel Friend, Louise de Forrest, Margorie Baglin, Marie Vanneman, Mary Ann Parker, Mary Joan Martin, Mary Meyer, Maxine Darrell, Peggy Gallimore, Phillip Gordon, Rita Horgan, Ruth Shaw, Sid Salzer, Virginia Smith, William Hawley |
+| Dancing Ensemble | Sid Salzer |
+| Dancing Ensemble | Virginia Smith |
+| Dancing Ensemble | William Hawley |
+| Dancing Ensemble | Bill Pillick |
+| Dancing Ensemble | Dorothy Bird |
+| Dancing Ensemble | Edward Murray |
+| Dancing Ensemble | Evelyn Laurie |
+| Dancing Ensemble | Evelyn Moser |
+| Dancing Ensemble | Florine Callahan |
+| Dancing Ensemble | Helen Hannan |
+| Dancing Ensemble | Helene Ecklund |
+| Dancing Ensemble | Jo Raskin |
+| Dancing Ensemble | Joanna Allen |
+| Dancing Ensemble | Joel Friend |
+| Dancing Ensemble | Anthony Albert |
+| Dancing Ensemble | Louise de Forrest |
+| Dancing Ensemble | Margorie Baglin |
+| Dancing Ensemble | Marie Vanneman |
+| Dancing Ensemble | Mary Ann Parker |
+| Dancing Ensemble | Mary Joan Martin |
+| Dancing Ensemble | Mary Meyer |
+| Dancing Ensemble | Maxine Darrell |
+| Dancing Ensemble | Peggy Gallimore |
+| Dancing Ensemble | Phillip Gordon |
+| Dancing Ensemble | Rita Horgan |
+| Dancing Ensemble | Ruth Shaw |
 | Daniel | Charles Senna |
 | Department Head | Mickey Moore |
 | First Tough | Franklyn Fox |
 | Gracie | Gracie Reilly |
 | Little Girl | Carol Louise Wanderman |
 | Mr. Harriman | Will Ferry |
-| Performer | Al Baron, Al Gordon's Dogs, Arthur Kay, Detmar Poppen, Ed Wynn, Five Reillys, Jack Whiting, June Clyde, Leo Chalzel, Marcel Rousseau, Robert Shafer, Vivian Vance |
-| Principal Dancer | Paul Haakon, Ruthanna Boris |
-| Singing Ensemble | Armonce Wilkins, Barbara Towne, Beverly Hosier, Bidda Blakely, Carrol Clarke, Castle Williams, Constance Carr, Dagmar Nilsson, Ford Crane, Frank Howard, Harold Cook, Hugh Martin, John Smedberg, Meg Mundy, Peggy Badey, Virginia Vonne, William Chandler, Wynelle Patterson |
-| Specialty Act | Leon Polinsky, Sue Hastings' Marionettes, The Briants, The Five Reillys |
+| Performer | Vivian Vance |
+| Performer | Al Baron |
+| Performer | Al Gordon's Dogs |
+| Performer | Detmar Poppen |
+| Performer | Ed Wynn |
+| Performer | Five Reillys |
+| Performer | Jack Whiting |
+| Performer | June Clyde |
+| Performer | Leo Chalzel |
+| Performer | Arthur Kay |
+| Performer | Marcel Rousseau |
+| Performer | Robert Shafer |
+| Principal Dancer | Paul Haakon |
+| Principal Dancer | Ruthanna Boris |
+| Singing Ensemble | Virginia Vonne |
+| Singing Ensemble | Beverly Hosier |
+| Singing Ensemble | Bidda Blakely |
+| Singing Ensemble | William Chandler |
+| Singing Ensemble | Wynelle Patterson |
+| Singing Ensemble | Carrol Clarke |
+| Singing Ensemble | Castle Williams |
+| Singing Ensemble | Constance Carr |
+| Singing Ensemble | Dagmar Nilsson |
+| Singing Ensemble | Ford Crane |
+| Singing Ensemble | Frank Howard |
+| Singing Ensemble | Harold Cook |
+| Singing Ensemble | Hugh Martin |
+| Singing Ensemble | John Smedberg |
+| Singing Ensemble | Armonce Wilkins |
+| Singing Ensemble | Meg Mundy |
+| Singing Ensemble | Barbara Towne |
+| Singing Ensemble | Peggy Badey |
+| Specialty Act | Sue Hastings' Marionettes |
+| Specialty Act | The Briants |
+| Specialty Act | The Five Reillys |
+| Specialty Act | Leon Polinsky |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -89,26 +770,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Messrs Shubert |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Howard Lindsay |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In Sprinkle, Indiana, Chuckles, a chemist, accidentally discovers a poisonous gas that could dominate the world. Breezy Cunningham is a weapons manufacturer, and tries to get the formula; when Chuckles refuses, Breezy hires the famous and alluring spy Stephanie Stephanovich to tempt it from Chuckles. Chuckles does not give in to Stephanie's wiles but goes to the League of Nations Peace Conference in Geneva to try to sell his discovery, which has somehow turned into a "love" potion. Meanwhile, Breezy, Stephanie, and their cohorts try to obtain the formula for the poisonous gas.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Listed theatre is in London, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Hooray for What!](https://en.wikipedia.org/wiki/Hooray_for_What%21) (CC BY-SA).

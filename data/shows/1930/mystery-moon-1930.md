@@ -1,25 +1,385 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320139"
 title: "Mystery Moon"
 slug: "mystery-moon-1930"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1930-06-23"
-closing_date: "1930-06-23"
-preview_date: null
-performances: 1
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1930-06-23"
+  closing: "1930-06-23"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1930-06-23"
+      end: "1930-06-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "James Boyd"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Bradley"
+      performer: "Arthur Campbell"
+      person_id: "6900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flash Darrell"
+      performer: "Arthur Uttry"
+      person_id: "7354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Bee Walz"
+      person_id: "9006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Martin"
+      performer: "Charles Lawrence"
+      person_id: "16627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lee Foo"
+      performer: "Curtis Karpe"
+      person_id: "20138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Doris deLanti"
+      person_id: "24777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Dorothy Dawn"
+      person_id: "24996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Dorothy Waller"
+      person_id: "25467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Ellen Sparks"
+      person_id: "30008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Elsie Thorne"
+      person_id: "30443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernie Valle"
+      performer: "Ernie Valle"
+      person_id: "31657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Faith Hope"
+      person_id: "33385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lola Harriott"
+      performer: "Frances Shelley"
+      person_id: "34821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Hendricks"
+      performer: "Frank Shannon"
+      person_id: "35945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Gene Fontaine"
+      person_id: "37934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Flint"
+      performer: "Harrison Brockbank"
+      person_id: "43670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Smith Banks"
+      performer: "Harry Short"
+      person_id: "44397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Helen Swift"
+      person_id: "45628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doris Flint"
+      performer: "Jane Taylor"
+      person_id: "52774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Kay Apgar"
+      person_id: "62808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mildred Middleton"
+      performer: "Kitty Kelly"
+      person_id: "64017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable Smedley Baker"
+      performer: "Larry Woods"
+      person_id: "64829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Lenore Simone"
+      person_id: "66021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Leonra Theodra"
+      person_id: "66558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Louise Baldwin"
+      person_id: "69348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pearl Lindy"
+      performer: "Marjorie Gaines"
+      person_id: "74390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "May Delight"
+      performer: "Maude Brooks"
+      person_id: "76934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty"
+      performer: "Nat Lazarro Jr."
+      person_id: "83730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goldie Del Monte"
+      performer: "Pauline Dee"
+      person_id: "88237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Rosalie Trego"
+      person_id: "95963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Ruth Hatch"
+      person_id: "97212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Vera Clarke"
+      person_id: "106838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie Van Neer"
+      performer: "Virginia Dawe"
+      person_id: "107849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gladys St. James"
+      performer: "Virginia Watts"
+      person_id: "108067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Vivian Roscoe"
+      person_id: "108205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queenie North"
+      performer: "Winfred Barry"
+      person_id: "111924"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Alma M Sanders"
+      person_id: "3948"
+    - department: "music"
+      role: "musical director"
+      name: "Ernie Valle"
+      person_id: "31657"
+    - department: "music"
+      role: "orchestrator"
+      name: "Joe Weiss"
+      person_id: "56541"
+    - department: "direction"
+      role: "choreographer"
+      name: "Bunny Weldon"
+      person_id: "13479"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Victor Morley"
+      person_id: "107212"
+    - department: "design"
+      role: "costume designer"
+      name: "Brooks Costume Company"
+      person_id: "13092"
+    - department: "design"
+      role: "scenic designer"
+      name: "Theatrical Art Studios"
+      person_id: "104000"
+  producers:
+    - role: "producer"
+      name: "James M Graf"
+      person_id: "51835"
+    - role: "producer (in association with)"
+      name: "Paul M Trebitsch"
+      person_id: "87801"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Mystery Moon
@@ -34,8 +394,14 @@ sources:
 | Previewed from | — |
 | Closed | 1930-06-23 |
 | Performances | 1 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +409,23 @@ sources:
 | --- | --- |
 | Ben Flint | Harrison Brockbank |
 | Bessie Van Neer | Virginia Dawe |
-| Chorus | Bee Walz, Doris deLanti, Dorothy Dawn, Dorothy Waller, Ellen Sparks, Elsie Thorne, Faith Hope, Gene Fontaine, Helen Swift, Kay Apgar, Lenore Simone, Leonra Theodra, Louise Baldwin, Rosalie Trego, Ruth Hatch, Vera Clarke, Vivian Roscoe |
+| Chorus | Vera Clarke |
+| Chorus | Vivian Roscoe |
+| Chorus | Doris deLanti |
+| Chorus | Dorothy Dawn |
+| Chorus | Dorothy Waller |
+| Chorus | Ellen Sparks |
+| Chorus | Elsie Thorne |
+| Chorus | Faith Hope |
+| Chorus | Gene Fontaine |
+| Chorus | Helen Swift |
+| Chorus | Kay Apgar |
+| Chorus | Lenore Simone |
+| Chorus | Leonra Theodra |
+| Chorus | Louise Baldwin |
+| Chorus | Bee Walz |
+| Chorus | Rosalie Trego |
+| Chorus | Ruth Hatch |
 | Constable Smedley Baker | Larry Woods |
 | Don Bradley | Arthur Campbell |
 | Doris Flint | Jane Taylor |
@@ -63,7 +445,11 @@ sources:
 | Smith Banks | Harry Short |
 | Specialty | Nat Lazarro Jr. |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -94,18 +480,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | James M Graf |
 | producer (in association with) | Paul M Trebitsch |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

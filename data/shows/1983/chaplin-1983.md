@@ -1,26 +1,317 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3923"
 title: "Chaplin"
 slug: "chaplin-1983"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1983-08-12"
-closing_date: "1983-09-24"
-preview_date: null
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Music Center Pavilion"
-  city: "Los Angeles"
-  id: "6086"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1983-08-12"
+  closing: "1983-09-24"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Music Center Pavilion"
+        city: "Los Angeles"
+        start: "1983-08-12"
+        end: "1983-09-24"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Aaron Lohr"
+      person_id: "489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Andrea Marcovicci"
+      person_id: "4592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Chaplin"
+      performer: "Anthony Newley"
+      person_id: "6222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Barbara Moroz"
+      person_id: "8332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bridget Michele"
+      person_id: "12988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Chance Taylor"
+      person_id: "15794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dennis Daniels"
+      person_id: "23023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jack Ritschel"
+      person_id: "50606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jim MacGeorge"
+      person_id: "55508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Allee"
+      person_id: "56761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "K T Brown"
+      person_id: "61663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kathleen Dawson"
+      person_id: "62462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kathy Andrini"
+      person_id: "62704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kenneth H Waller"
+      person_id: "63349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lyle Kanouse"
+      person_id: "70340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marsha Bagwell"
+      person_id: "74941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mary Leigh Stahl"
+      person_id: "75989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael Byers"
+      person_id: "78511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael Estes"
+      person_id: "78639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael Jay Lawrence"
+      person_id: "78812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nikki D'Amico"
+      person_id: "84844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ric Stoneback"
+      person_id: "92406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ricky Segall"
+      person_id: "93386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Roger Spivy"
+      person_id: "95464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "S Marc Jordan"
+      person_id: "97651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Scott Grimes"
+      person_id: "98983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sheri Cowart"
+      person_id: "99763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Thom Keeling"
+      person_id: "104309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Thom Sesma"
+      person_id: "104314"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Ian Fraser"
+      person_id: "47915"
+    - department: "music"
+      role: "lyricist"
+      name: "Lee Goldsmith"
+      person_id: "65615"
+    - department: "music"
+      role: "composer"
+      name: "\"i\" Roger Anderson"
+      person_id: "95346"
+    - department: "direction"
+      role: "director"
+      name: "Joe Layton"
+      person_id: "56380"
+  producers:
+    - role: "producer"
+      name: "Don Gregory"
+      person_id: "23978"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Chaplin
@@ -35,17 +326,58 @@ sources:
 | Previewed from | — |
 | Closed | 1983-09-24 |
 | Performances | unknown |
-| Theatre | Music Center Pavilion |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Music Center Pavilion | Los Angeles | 1983-08-12 | 1983-09-24 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Charlie Chaplin | Anthony Newley |
-| Performer | Aaron Lohr, Andrea Marcovicci, Barbara Moroz, Bridget Michele, Chance Taylor, Dennis Daniels, Jack Ritschel, Jim MacGeorge, John Allee, K T Brown, Kathleen Dawson, Kathy Andrini, Kenneth H Waller, Lyle Kanouse, Marsha Bagwell, Mary Leigh Stahl, Michael Byers, Michael Estes, Michael Jay Lawrence, Nikki D'Amico, Ric Stoneback, Ricky Segall, Roger Spivy, S Marc Jordan, Scott Grimes, Sheri Cowart, Thom Keeling, Thom Sesma |
+| Performer | Thom Keeling |
+| Performer | Thom Sesma |
+| Performer | Bridget Michele |
+| Performer | Chance Taylor |
+| Performer | Dennis Daniels |
+| Performer | Andrea Marcovicci |
+| Performer | Aaron Lohr |
+| Performer | Jack Ritschel |
+| Performer | Jim MacGeorge |
+| Performer | John Allee |
+| Performer | K T Brown |
+| Performer | Kathleen Dawson |
+| Performer | Kathy Andrini |
+| Performer | Kenneth H Waller |
+| Performer | Lyle Kanouse |
+| Performer | Marsha Bagwell |
+| Performer | Mary Leigh Stahl |
+| Performer | Michael Byers |
+| Performer | Michael Estes |
+| Performer | Michael Jay Lawrence |
+| Performer | Barbara Moroz |
+| Performer | Nikki D'Amico |
+| Performer | Ric Stoneback |
+| Performer | Ricky Segall |
+| Performer | Roger Spivy |
+| Performer | S Marc Jordan |
+| Performer | Scott Grimes |
+| Performer | Sheri Cowart |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -61,11 +393,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Joe Layton |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Don Gregory |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -74,20 +418,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Ernest Kinoy |
 | settings/costumes | Tony Walton |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Listed theatre is in Los Angeles, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

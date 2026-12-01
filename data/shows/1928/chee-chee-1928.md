@@ -1,30 +1,325 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2094"
 title: "Chee-Chee"
 slug: "chee-chee-1928"
+aliases: []
 show_type: "musical"
 production_type: null
-opening_date: "1928-09-25"
-closing_date: null
-preview_date: null
-performances: 31
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Lew Fields' Mansfield Theatre"
-  city: "New York"
-  id: "7038"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-09-25"
+  closing: null
+counts:
+  previews: null
+  performances: 31
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lew Fields' Mansfield Theatre"
+      city: "New York"
+      start: "1928-09-25"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Another Eunuch"
+      performer: "Alan Lowe"
+      person_id: "1868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Li-Li Wee"
+      performer: "Betty Starbuck"
+      person_id: "10821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bunny Moore"
+      person_id: "13473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Smile of a Rose at the Dawning of Spring"
+      performer: "Dorothy Roye"
+      person_id: "25364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eugenia Renon"
+      person_id: "32486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Evelyn Hannons"
+      person_id: "32900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gene Byron"
+      person_id: "37907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "San Toy"
+      performer: "George Ali"
+      person_id: "38283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George C Lehrian"
+      person_id: "38464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Li-Pi Siao"
+      performer: "George Hassell"
+      person_id: "38874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Tartar Chief"
+      performer: "George Houston"
+      person_id: "38906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chee-Chee"
+      performer: "Helen Ford"
+      person_id: "45187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helen Shepard"
+      person_id: "45591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Dale"
+      person_id: "51387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leader of Khonghouses"
+      performer: "Marshall Bradford"
+      person_id: "74974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Idol"
+      performer: "Masa Sanami"
+      person_id: "76417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Paul Jensen"
+      person_id: "87725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Innkeeper"
+      performer: "Philip Loeb"
+      person_id: "89777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Eunuch"
+      performer: "Ralph Glover"
+      person_id: "91069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richardson Brown"
+      person_id: "93290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Davis"
+      person_id: "93964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ruby Poe"
+      person_id: "96750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Tao-Tee"
+      performer: "Starke Patterson"
+      person_id: "100996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ted White"
+      person_id: "103309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Velma Valentine"
+      person_id: "106793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Idol"
+      performer: "Violetta Aoki"
+      person_id: "107740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Radiance and Felicity"
+      performer: "William Griffith"
+      person_id: "110714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Li-Pi Tchou"
+      performer: "William Williams"
+      person_id: "111714"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Roy Webb"
+      person_id: "96648"
+    - department: "direction"
+      role: "director"
+      name: "Alexander Leftwich"
+      person_id: "2653"
+    - department: "direction"
+      role: "choreographer"
+      name: "Jack Haskell"
+      person_id: "50316"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "costume designer"
+      name: "John Booth Jr."
+      person_id: "56931"
+  producers:
+    - role: "producer"
+      name: "Lew M Fields"
+      person_id: "66959"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Chee-Chee (musical)"
+  url: "https://en.wikipedia.org/wiki/Chee-Chee_%28musical%29"
+  pageid: 59826346
+  match_score: 13
+  summary: "Chee-Chee is a musical by Richard Rodgers and Lorenz Hart based on the 1927 book, The Son of the Grand Eunuch, by Charles Pettit. Chee-Chee opened on Broadway September 25, 1928, and the show closed after 31 performances.\nIn 1963 vocalist Betty Comden released an album that included some of the songs from the musical."
+  plot: "In 1928 Herbert Fields wrote a libretto based on Pettit's book in which the Grand Eunuch's son, Li-Pi, and his wife, Chee-Chee, are forced into exile when the Grand Eunuch announces his plan for Li-Pi to become a eunuch and take his father's place as the Grand Eunuch. Chee-Chee is captured and rescued, and Li-Pi is captured and rescued, and finally the musical ends happily."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Chee-Chee
 
 *Musical · opened 25 September 1928 at the Lew Fields' Mansfield Theatre, New York*
+
+## Summary
+
+Chee-Chee is a musical by Richard Rodgers and Lorenz Hart based on the 1927 book, The Son of the Grand Eunuch, by Charles Pettit. Chee-Chee opened on Broadway September 25, 1928, and the show closed after 31 performances.
+In 1963 vocalist Betty Comden released an album that included some of the songs from the musical.
 
 ## Run
 
@@ -34,8 +329,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 31 |
-| Theatre | Lew Fields' Mansfield Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Lew Fields' Mansfield Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,8 +345,21 @@ sources:
 | A Eunuch | Ralph Glover |
 | Another Eunuch | Alan Lowe |
 | Chee-Chee | Helen Ford |
-| Dancing Idol | Masa Sanami, Violetta Aoki |
-| Ensemble | Bunny Moore, Eugenia Renon, Evelyn Hannons, Gene Byron, George C Lehrian, Helen Shepard, James Dale, Paul Jensen, Richardson Brown, Robert Davis, Ruby Poe, Ted White, Velma Valentine |
+| Dancing Idol | Violetta Aoki |
+| Dancing Idol | Masa Sanami |
+| Ensemble | Ted White |
+| Ensemble | Velma Valentine |
+| Ensemble | Bunny Moore |
+| Ensemble | Eugenia Renon |
+| Ensemble | Evelyn Hannons |
+| Ensemble | Gene Byron |
+| Ensemble | George C Lehrian |
+| Ensemble | Helen Shepard |
+| Ensemble | James Dale |
+| Ensemble | Paul Jensen |
+| Ensemble | Richardson Brown |
+| Ensemble | Robert Davis |
+| Ensemble | Ruby Poe |
 | Innkeeper | Philip Loeb |
 | Leader of Khonghouses | Marshall Bradford |
 | Li-Li Wee | Betty Starbuck |
@@ -57,7 +371,11 @@ sources:
 | San Toy | George Ali |
 | The Tartar Chief | George Houston |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -85,25 +403,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Lew M Fields |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Herbert Fields |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In 1928 Herbert Fields wrote a libretto based on Pettit's book in which the Grand Eunuch's son, Li-Pi, and his wife, Chee-Chee, are forced into exile when the Grand Eunuch announces his plan for Li-Pi to become a eunuch and take his father's place as the Grand Eunuch. Chee-Chee is captured and rescued, and Li-Pi is captured and rescued, and finally the musical ends happily.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Chee-Chee (musical)](https://en.wikipedia.org/wiki/Chee-Chee_%28musical%29) (CC BY-SA).

@@ -1,30 +1,227 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321343"
 title: "The Cold Wind and the Warm"
 slug: "the-cold-wind-and-the-warm-1958"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1958-12-08"
-closing_date: "1959-03-21"
-preview_date: null
-performances: 120
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1958-12-08"
+  closing: "1959-03-21"
+counts:
+  previews: null
+  performances: 120
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1958-12-08"
+      end: "1959-03-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Myra"
+      performer: "Carol Grace"
+      person_id: "14728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Nightengale"
+      performer: "Clement Fowler"
+      person_id: "18962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dan"
+      performer: "Ed Printz"
+      person_id: "26618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willie"
+      performer: "Eli Wallach"
+      person_id: "29303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ren"
+      performer: "Jada Rowland"
+      person_id: "51056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ida"
+      performer: "Maureen Stapleton"
+      person_id: "77092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Sacher"
+      performer: "Morris Carnovsky"
+      person_id: "81845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ida"
+      performer: "Pearl Pierson"
+      person_id: "88396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aaron"
+      performer: "Peter Trytler"
+      person_id: "89448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norbert Mandel"
+      performer: "Sanford Meisner"
+      person_id: "98576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dan"
+      performer: "Sidney Armus"
+      person_id: "100058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rappaport"
+      performer: "Sig Arno"
+      person_id: "100209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leah"
+      performer: "Suzanne Pleshette"
+      person_id: "102370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tobey"
+      performer: "Timmy Everett"
+      person_id: "105021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Nightengale"
+      performer: "Vincent Gardenia"
+      person_id: "107424"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+  producers:
+    - role: "producer"
+      name: "The Producers Theatre"
+      person_id: "103880"
+  crew:
+    - role: "stage manager"
+      name: "Walter Neal"
+      person_id: "109225"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Cold Wind and the Warm"
+  url: "https://en.wikipedia.org/wiki/The_Cold_Wind_and_the_Warm"
+  pageid: 76551086
+  match_score: 9
+  summary: "The Cold Wind And The Warm is a dramatic stage play written by American playwright S. N. Behrman. The play premiered on Broadway at the Morosco Theatre in 1958. The play is semi-autobiographical and based on Behrman's memoirs originally published in The New Yorker and his book The Worcester Account that was published in 1954."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Cold Wind and the Warm
 
 *Original play · opened 08 December 1958 at the Morosco Theatre, New York*
+
+## Summary
+
+The Cold Wind And The Warm is a dramatic stage play written by American playwright S. N. Behrman. The play premiered on Broadway at the Morosco Theatre in 1958. The play is semi-autobiographical and based on Behrman's memoirs originally published in The New Yorker and his book The Worcester Account that was published in 1954.
 
 ## Run
 
@@ -34,17 +231,26 @@ sources:
 | Previewed from | — |
 | Closed | 1959-03-21 |
 | Performances | 120 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Aaron | Peter Trytler |
-| Dan | Ed Printz, Sidney Armus |
-| Ida | Maureen Stapleton, Pearl Pierson |
-| Jim Nightengale | Clement Fowler, Vincent Gardenia |
+| Dan | Sidney Armus |
+| Dan | Ed Printz |
+| Ida | Maureen Stapleton |
+| Ida | Pearl Pierson |
+| Jim Nightengale | Vincent Gardenia |
+| Jim Nightengale | Clement Fowler |
 | Leah | Suzanne Pleshette |
 | Mr. Sacher | Morris Carnovsky |
 | Myra | Carol Grace |
@@ -54,7 +260,15 @@ sources:
 | Tobey | Timmy Everett |
 | Willie | Eli Wallach |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -84,23 +298,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Walter Neal |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | SN Behrman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Cold Wind and the Warm](https://en.wikipedia.org/wiki/The_Cold_Wind_and_the_Warm) (CC BY-SA).

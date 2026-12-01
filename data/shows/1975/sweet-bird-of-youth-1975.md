@@ -1,30 +1,296 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323563"
 title: "Sweet Bird of Youth"
 slug: "sweet-bird-of-youth-1975"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1975-12-29"
-closing_date: "1976-02-08"
-preview_date: null
-performances: 48
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Harkness Theatre"
-  city: "New York"
-  id: "5542"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1975-12-29"
+  closing: "1976-02-08"
+counts:
+  previews: null
+  performances: 48
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Harkness Theatre"
+      city: "New York"
+      start: "1975-12-29"
+      end: "1976-02-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Baton Twirler"
+      performer: "Alicia Enterline"
+      person_id: "3524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Bunny Kacher"
+      person_id: "13471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Lucy"
+      performer: "Cathryn Damon"
+      person_id: "15506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Scudder"
+      performer: "Christopher Bernau"
+      person_id: "18017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chance Wayne"
+      performer: "Christopher Walken"
+      person_id: "18170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man in Bar"
+      performer: "Dan Hild"
+      person_id: "20662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heckler"
+      performer: "David Gale"
+      person_id: "21752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bud"
+      performer: "Eric Loeb"
+      person_id: "31195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Nonnie"
+      performer: "Eugenia Rawls"
+      person_id: "32484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fly"
+      performer: "Flloyd Ennis"
+      person_id: "33815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man in Bar"
+      performer: "Frank Rohrbach"
+      person_id: "35905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trooper"
+      performer: "George Bamford"
+      person_id: "38335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Kosmonopolis"
+      performer: "Irene Worth"
+      person_id: "48591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scotty"
+      performer: "Lanny Flaherty"
+      person_id: "64602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Violet"
+      performer: "Linda Martin"
+      person_id: "67790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heavenly Finney"
+      performer: "Lisa Richards"
+      person_id: "68047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Junior"
+      performer: "Matthew Cowles"
+      person_id: "76674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boss Finley"
+      performer: "Pat Corley"
+      person_id: "86780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles"
+      performer: "Philip Lindsay"
+      person_id: "89774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man in Bar"
+      performer: "Richard Babcock"
+      person_id: "92484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hatcher"
+      performer: "Richard Kuss"
+      person_id: "92893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edna"
+      performer: "Susan Logan"
+      person_id: "102130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stuff"
+      performer: "Tom Stechschulte"
+      person_id: "105624"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Edwin Sherin"
+      person_id: "28576"
+    - department: "design"
+      role: "scenic designer"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "costume designer"
+      name: "Laura Crow"
+      person_id: "64883"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Michael Harvey"
+      person_id: "78755"
+  crew:
+    - role: "stage manager"
+      name: "Andrea Wilson"
+      person_id: "4605"
+    - role: "production stage manager"
+      name: "Mark Wright"
+      person_id: "74847"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Sweet Bird of Youth"
+  url: "https://en.wikipedia.org/wiki/Sweet_Bird_of_Youth"
+  pageid: 206733
+  match_score: 4
+  summary: "Sweet Bird of Youth is a 1959 play by Tennessee Williams that tells the story of a gigolo and drifter, Chance Wayne, who returns to his hometown as the companion of a faded movie star, Alexandra del Lago (travelling incognito as Princess Kosmonopolis), whom he hopes to use to help him break into the movies. The main reason for his homecoming is to get back what he had in his youth, primarily, his old girlfriend, whose father had run him out of town years before. The play was written for Tallulah Bankhead, a good friend of Williams.\nSweet Bird of Youth originated around 1956 as two plays: a two-character version of the final play featuring only Chance and the Princess, and a one-act play titled The Pink Bedroom that was later developed into Act Two of the play, featuring Boss Finley and his family."
+  plot: "In St. Cloud, native son Chance Wayne has fled his hometown, seeking to profit from his beauty and youth in New York or Hollywood. When he fails as an actor and a personality in both cities, he becomes a gigolo. As the traveling escort of his employer, Chance returns to St. Cloud to win back his childhood lover, escorting an aging, depressed, semi-alcoholic film star: Alexandra del Lago, who is running away from the negative criticism of her recently released comeback film.\nDel Lago had been burying herself in sex, alcohol, and drugs until Chance recognized her while hustling in a Florida resort. He saw in her a last chance to build a relationship (taking care of her while on their drive back to Hollywood, with him as her escort). As he and del Lago are driving along the Sunset Route back to California, Chance hopes that he will reunite with Heavenly Finley, his childhood sweetheart, and bring her back to Hollywood, where – with del Lago's aid – they will both achieve stardom.\nOnce back in St. Cloud, Chance discovers Heavenly is only a shadow of the girl he knew. During his last visit to St. Cloud, she was infected with a venereal disease by Chance. The disease was discovered late in its stages, resulting in a hysterectomy and her sterility. Her father and brother are determined to make Chance pay for the injury done to Heavenly. Chance worries that he will receive the same fate as a Black man in town who was recently attacked and castrated.\nUsing Alexandra's car and funds, Chance tries to prove to the town that he is a success, but his old friends call his bluff and see him for what he has become. Meanwhile, del Lago receives news that the criticism she has been running from is actually praise and that her comeback could not have gone better. Chance believes he will ride with her to the top, but she now has no interest helping him start an acting career. With his youth gone, Chance does not know how to move on with his life. Although she will not recommend him for a job in Hollywood, del Lago urges him to continue as her escort, but he decides to stay and accept his punishment in St. Cloud."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Sweet Bird of Youth
 
 *Revival play · opened 29 December 1975 at the Harkness Theatre, New York*
+
+## Summary
+
+Sweet Bird of Youth is a 1959 play by Tennessee Williams that tells the story of a gigolo and drifter, Chance Wayne, who returns to his hometown as the companion of a faded movie star, Alexandra del Lago (travelling incognito as Princess Kosmonopolis), whom he hopes to use to help him break into the movies. The main reason for his homecoming is to get back what he had in his youth, primarily, his old girlfriend, whose father had run him out of town years before. The play was written for Tallulah Bankhead, a good friend of Williams.
+Sweet Bird of Youth originated around 1956 as two plays: a two-character version of the final play featuring only Chance and the Princess, and a one-act play titled The Pink Bedroom that was later developed into Act Two of the play, featuring Boss Finley and his family.
 
 ## Run
 
@@ -34,8 +300,14 @@ sources:
 | Previewed from | — |
 | Closed | 1976-02-08 |
 | Performances | 48 |
-| Theatre | Harkness Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Harkness Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -54,7 +326,9 @@ sources:
 | Heavenly Finney | Lisa Richards |
 | Heckler | David Gale |
 | Maid | Bunny Kacher |
-| Man in Bar | Dan Hild, Frank Rohrbach, Richard Babcock |
+| Man in Bar | Dan Hild |
+| Man in Bar | Frank Rohrbach |
+| Man in Bar | Richard Babcock |
 | Miss Lucy | Cathryn Damon |
 | Princess Kosmonopolis | Irene Worth |
 | Scotty | Lanny Flaherty |
@@ -63,7 +337,15 @@ sources:
 | Trooper | George Bamford |
 | Violet | Linda Martin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -98,6 +380,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Mark Wright |
 | stage manager | Andrea Wilson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -105,17 +391,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Tennessee Williams |
 | theatre owner / operator | Alvin Cooperman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In St. Cloud, native son Chance Wayne has fled his hometown, seeking to profit from his beauty and youth in New York or Hollywood. When he fails as an actor and a personality in both cities, he becomes a gigolo. As the traveling escort of his employer, Chance returns to St. Cloud to win back his childhood lover, escorting an aging, depressed, semi-alcoholic film star: Alexandra del Lago, who is running away from the negative criticism of her recently released comeback film.
+Del Lago had been burying herself in sex, alcohol, and drugs until Chance recognized her while hustling in a Florida resort. He saw in her a last chance to build a relationship (taking care of her while on their drive back to Hollywood, with him as her escort). As he and del Lago are driving along the Sunset Route back to California, Chance hopes that he will reunite with Heavenly Finley, his childhood sweetheart, and bring her back to Hollywood, where – with del Lago's aid – they will both achieve stardom.
+Once back in St. Cloud, Chance discovers Heavenly is only a shadow of the girl he knew. During his last visit to St. Cloud, she was infected with a venereal disease by Chance. The disease was discovered late in its stages, resulting in a hysterectomy and her sterility. Her father and brother are determined to make Chance pay for the injury done to Heavenly. Chance worries that he will receive the same fate as a Black man in town who was recently attacked and castrated.
+Using Alexandra's car and funds, Chance tries to prove to the town that he is a success, but his old friends call his bluff and see him for what he has become. Meanwhile, del Lago receives news that the criticism she has been running from is actually praise and that her comeback could not have gone better. Chance believes he will ride with her to the top, but she now has no interest helping him start an acting career. With his youth gone, Chance does not know how to move on with his life. Although she will not recommend him for a job in Hollywood, del Lago urges him to continue as her escort, but he decides to stay and accept his punishment in St. Cloud.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Sweet Bird of Youth](https://en.wikipedia.org/wiki/Sweet_Bird_of_Youth) (CC BY-SA).

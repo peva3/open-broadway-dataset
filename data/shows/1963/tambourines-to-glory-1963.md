@@ -1,30 +1,329 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2648"
 title: "Tambourines to Glory"
 slug: "tambourines-to-glory-1963"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1963-11-02"
-closing_date: "1963-11-23"
-preview_date: null
-performances: 48
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Little Theatre"
-  city: "New York"
-  id: "7027"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1963-11-02"
+  closing: "1963-11-23"
+counts:
+  previews: null
+  performances: 48
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Little Theatre"
+      city: "New York"
+      start: "1963-11-02"
+      end: "1963-11-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Tambourine Temple Choir, Passerby, Cabaret Patron, etc."
+      performer: "Adele Schofield"
+      person_id: "1044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tambourine Temple Choir, Passerby, Cabaret Patron, etc."
+      performer: "Alma Hubbard"
+      person_id: "3937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minister of Music"
+      performer: "Alton Williams"
+      person_id: "4064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria Dawn"
+      performer: "Anna English"
+      person_id: "5541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Deacon"
+      performer: "John Sellers"
+      person_id: "13102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tambourine Temple Choir, Passerby, Cabaret Patron, etc."
+      performer: "Carl Hall"
+      person_id: "14286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Birdie Lee"
+      performer: "Clara Ward"
+      person_id: "18548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tambourine Temple Choir, Passerby, Cabaret Patron, etc."
+      performer: "Claretta Freemon"
+      person_id: "18671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Deacon"
+      performer: "Clark Morgan"
+      person_id: "18724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Clyde"
+      performer: "Clyde Williams"
+      person_id: "19233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tambourine Temple Choir, Passerby, Cabaret Patron, etc."
+      performer: "Dorothy Drake"
+      person_id: "25041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Marshall"
+      performer: "Garwood Perkins"
+      person_id: "37667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tambourine Temple Choir, Passerby, Cabaret Patron, etc."
+      performer: "Helen Ferguson"
+      person_id: "45182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura Wright Reed"
+      performer: "Hilda Simms"
+      person_id: "47025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chicken-Crow-for-Day"
+      performer: "Joseph Attles"
+      person_id: "59395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tambourine Temple Choir, Passerby, Cabaret Patron, etc."
+      performer: "Judd Jones"
+      person_id: "60645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tambourine Temple Choir, Passerby, Cabaret Patron, etc."
+      performer: "Julie Merrell"
+      person_id: "61220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Deacon"
+      performer: "Laurence Watson"
+      person_id: "65149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big-Eyed Buddy Lomax"
+      performer: "Louis Gossett"
+      person_id: "69100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deaconess Lucy Mae Hobbs"
+      performer: "Lynn Hamilton"
+      person_id: "70440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marietta Johnson"
+      performer: "Micki Grant"
+      person_id: "79504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "C.J. Moore"
+      performer: "Robert Guillaume"
+      person_id: "94181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tambourine Temple Choir, Passerby, Cabaret Patron, etc."
+      performer: "Rosalie King"
+      person_id: "95949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Essie Belle Johnson"
+      performer: "Rosetta LeNoire"
+      person_id: "96322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Windus"
+      performer: "Rudy Challenger"
+      person_id: "96816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tambourine Temple Choir, Passerby, Cabaret Patron, etc."
+      performer: "Theresa Merritt"
+      person_id: "104254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Glorietta"
+      performer: "Tina Sattin"
+      person_id: "105147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tambourine Temple Choir, Passerby, Cabaret Patron, etc."
+      performer: "Voyla Crowley"
+      person_id: "108300"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "choral director"
+      name: "Clara Ward"
+      person_id: "18548"
+    - department: "music"
+      role: "composer"
+      name: "Jobe Huntley"
+      person_id: "56157"
+    - department: "direction"
+      role: "director"
+      name: "Nikos Psacharopoulos"
+      person_id: "84881"
+    - department: "design"
+      role: "costume designer"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peter Hunt"
+      person_id: "89233"
+  producers:
+    - role: "producer"
+      name: "Sydney S Baron"
+      person_id: "102572"
+  crew:
+    - role: "stage manager"
+      name: "Otis Young"
+      person_id: "86329"
+    - role: "production stage manager"
+      name: "Richard Blofson"
+      person_id: "92533"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Tambourines to Glory"
+  url: "https://en.wikipedia.org/wiki/Tambourines_to_Glory"
+  pageid: 2756187
+  match_score: 9
+  summary: "Tambourines to Glory is a gospel play with music by Langston Hughes and Jobe Huntley which tells the story of two female street preachers who open a storefront church in Harlem. The play premiered on Broadway in 1963."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Tambourines to Glory
 
 *Original production · opened 02 November 1963 at the Little Theatre, New York*
+
+## Summary
+
+Tambourines to Glory is a gospel play with music by Langston Hughes and Jobe Huntley which tells the story of two female street preachers who open a storefront church in Harlem. The play premiered on Broadway in 1963.
 
 ## Run
 
@@ -34,14 +333,22 @@ sources:
 | Previewed from | — |
 | Closed | 1963-11-23 |
 | Performances | 48 |
-| Theatre | Little Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Little Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| A Deacon | Clark Morgan, John Sellers, Laurence Watson |
+| A Deacon | John Sellers |
+| A Deacon | Clark Morgan |
+| A Deacon | Laurence Watson |
 | A Glorietta | Tina Sattin |
 | A Marshall | Garwood Perkins |
 | Big-Eyed Buddy Lomax | Louis Gossett |
@@ -55,10 +362,24 @@ sources:
 | Laura Wright Reed | Hilda Simms |
 | Marietta Johnson | Micki Grant |
 | Minister of Music | Alton Williams |
-| Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Adele Schofield, Alma Hubbard, Carl Hall, Claretta Freemon, Dorothy Drake, Helen Ferguson, Judd Jones, Julie Merrell, Rosalie King, Theresa Merritt, Voyla Crowley |
+| Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Theresa Merritt |
+| Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Adele Schofield |
+| Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Voyla Crowley |
+| Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Carl Hall |
+| Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Claretta Freemon |
+| Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Dorothy Drake |
+| Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Alma Hubbard |
+| Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Helen Ferguson |
+| Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Judd Jones |
+| Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Julie Merrell |
+| Tambourine Temple Choir, Passerby, Cabaret Patron, etc. | Rosalie King |
 | Windus | Rudy Challenger |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -94,23 +415,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Richard Blofson |
 | stage manager | Otis Young |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Langston Hughes |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Tambourines to Glory](https://en.wikipedia.org/wiki/Tambourines_to_Glory) (CC BY-SA).

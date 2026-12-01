@@ -1,30 +1,367 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330271"
 title: "Bullets Over Broadway: The Musical"
 slug: "bullets-over-broadway-the-musical-2014"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2014-04-10"
-closing_date: "2014-08-24"
-preview_date: "2014-03-11"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "St. James Theatre"
-  city: "New York"
-  id: "5077"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2014-03-11"
+  opening: "2014-04-10"
+  closing: "2014-08-24"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "St. James Theatre (Broadway)"
+      city: "New York"
+      start: "2014-04-10"
+      end: "2014-08-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Amanda Kloots Larsen"
+      person_id: "4183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Andy Huntington Jones"
+      person_id: "4874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Beth Johnson Nicely"
+      person_id: "10311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellen"
+      performer: "Betsy Wolfe"
+      person_id: "10406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Brittany Marcin"
+      person_id: "13027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Warner Purcell"
+      performer: "Brooks Ashmanskas"
+      person_id: "13086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bryn Dowling"
+      person_id: "13338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Casey Garvin"
+      person_id: "15236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Clyde Alves"
+      person_id: "19197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dan Horn"
+      person_id: "20664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eric Santagata"
+      person_id: "31242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olive Neal"
+      performer: "Helene Yorke"
+      person_id: "45846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Moye"
+      person_id: "51948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Janet Dickinson"
+      person_id: "52852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jim Borstelmann"
+      person_id: "55444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eden Brent"
+      performer: "Karen Ziemba"
+      person_id: "61855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kelcy Griffin"
+      person_id: "63042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kevin Ligon"
+      person_id: "63663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kevin Worley"
+      person_id: "63730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kimberly FaurÃ©"
+      person_id: "63847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julian Marx"
+      performer: "Lenny Wolpe"
+      person_id: "65986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Sinclair"
+      performer: "Marin Mazzie"
+      person_id: "73897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cheech"
+      performer: "Nick Cordero"
+      person_id: "84656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Paige Faure"
+      person_id: "86565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Preston Truman Boyd"
+      person_id: "90393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sarah L Johnson"
+      person_id: "98755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Synthia Link"
+      person_id: "102747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick Valenti"
+      performer: "Vincent Pastore"
+      person_id: "107456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Shayne"
+      performer: "Zach Braff"
+      person_id: "112459"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Andy Einhorn"
+      person_id: "4862"
+    - department: "music"
+      role: "orchestrator"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "musical supervisor"
+      name: "Glen Kelly"
+      person_id: "40925"
+    - department: "direction"
+      role: "associate director"
+      name: "Jeff Whiting"
+      person_id: "54241"
+    - department: "direction"
+      role: "director"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "design"
+      role: "lighting designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "scenic designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "costume designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+  producers:
+    - role: "producer (in association with)"
+      name: "Llc Don'T Speak"
+      person_id: "24143"
+    - role: "co-producer"
+      name: "Edward Walson"
+      person_id: "28366"
+    - role: "producer (senior vice president, jujamcyn theaters)"
+      name: "Jack Viertel"
+      person_id: "50719"
+    - role: "producer (president, jujamcyn theaters)"
+      name: "Jordan Roth"
+      person_id: "59264"
+    - role: "producer"
+      name: "Julian Schlossberg"
+      person_id: "61107"
+    - role: "producer (executive vice president)"
+      name: "Paul Libin"
+      person_id: "87782"
+    - role: "producer (president emeritus, jujamcyn theaters)"
+      name: "Rocco Landesman"
+      person_id: "95226"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Bullets Over Broadway (musical)"
+  url: "https://en.wikipedia.org/wiki/Bullets_Over_Broadway_%28musical%29"
+  pageid: 42627350
+  match_score: 5
+  summary: "Bullets Over Broadway the Musical is a jukebox musical written by Woody Allen, based on his and Douglas McGrath's 1994 film Bullets Over Broadway about a young playwright whose first Broadway play is financed by a gangster. The score consists of jazz and popular standards of the years between World War I and about 1930 by various songwriters. It received its premiere on Broadway, in 2014, at the St. James Theatre, and closed on August 24, 2014, after over a hundred performances."
+  plot: "In 1929, playwright David Shayne is finally getting his first play God of Our Fathers produced on Broadway. The producer, Julian Marx, has enlisted the wealthy gangster Nick Valenti to pay for the show. Valenti wants to have his dim-witted and untalented girlfriend, Olive Neal, star as one of the leads. Valenti has assigned his strong-arm gangster Cheech to watch over Olive.  Surprisingly, Cheech comes up with great ideas for improving the play.  However, aging diva Helen Sinclair, the real star of the show, romances the younger David, who already has a girlfriend, Ellen. Meanwhile, the leading man, Warner Purcell, has his eye on Olive."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Bullets Over Broadway: The Musical
 
 *Original musical · opened 10 April 2014 at the St. James Theatre (Broadway), New York*
+
+## Summary
+
+Bullets Over Broadway the Musical is a jukebox musical written by Woody Allen, based on his and Douglas McGrath's 1994 film Bullets Over Broadway about a young playwright whose first Broadway play is financed by a gangster. The score consists of jazz and popular standards of the years between World War I and about 1930 by various songwriters. It received its premiere on Broadway, in 2014, at the St. James Theatre, and closed on August 24, 2014, after over a hundred performances.
 
 ## Run
 
@@ -34,8 +371,14 @@ sources:
 | Previewed from | 2014-03-11 |
 | Closed | 2014-08-24 |
 | Performances | unknown |
-| Theatre | St. James Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | St. James Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,14 +388,37 @@ sources:
 | David Shayne | Zach Braff |
 | Eden Brent | Karen Ziemba |
 | Ellen | Betsy Wolfe |
-| Ensemble | Amanda Kloots Larsen, Andy Huntington Jones, Beth Johnson Nicely, Brittany Marcin, Bryn Dowling, Casey Garvin, Clyde Alves, Dan Horn, Eric Santagata, James Moye, Janet Dickinson, Jim Borstelmann, Kelcy Griffin, Kevin Ligon, Kevin Worley, Kimberly FaurÃ©, Paige Faure, Preston Truman Boyd, Sarah L Johnson, Synthia Link |
+| Ensemble | Synthia Link |
+| Ensemble | Beth Johnson Nicely |
+| Ensemble | Brittany Marcin |
+| Ensemble | Bryn Dowling |
+| Ensemble | Casey Garvin |
+| Ensemble | Clyde Alves |
+| Ensemble | Dan Horn |
+| Ensemble | Eric Santagata |
+| Ensemble | Amanda Kloots Larsen |
+| Ensemble | Andy Huntington Jones |
+| Ensemble | James Moye |
+| Ensemble | Janet Dickinson |
+| Ensemble | Jim Borstelmann |
+| Ensemble | Kelcy Griffin |
+| Ensemble | Kevin Ligon |
+| Ensemble | Kevin Worley |
+| Ensemble | Kimberly FaurÃ© |
+| Ensemble | Paige Faure |
+| Ensemble | Preston Truman Boyd |
+| Ensemble | Sarah L Johnson |
 | Helen Sinclair | Marin Mazzie |
 | Julian Marx | Lenny Wolpe |
 | Nick Valenti | Vincent Pastore |
 | Olive Neal | Helene Yorke |
 | Warner Purcell | Brooks Ashmanskas |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -93,6 +459,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer (president, jujamcyn theaters) | Jordan Roth |
 | producer (senior vice president, jujamcyn theaters) | Jack Viertel |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -103,18 +477,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on screenplay) | Douglas McGrath |
 | theatre owner / operator | Jujamcyn Theaters (jordan Roth President; Rocco L Emeri |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In 1929, playwright David Shayne is finally getting his first play God of Our Fathers produced on Broadway. The producer, Julian Marx, has enlisted the wealthy gangster Nick Valenti to pay for the show. Valenti wants to have his dim-witted and untalented girlfriend, Olive Neal, star as one of the leads. Valenti has assigned his strong-arm gangster Cheech to watch over Olive.  Surprisingly, Cheech comes up with great ideas for improving the play.  However, aging diva Helen Sinclair, the real star of the show, romances the younger David, who already has a girlfriend, Ellen. Meanwhile, the leading man, Warner Purcell, has his eye on Olive.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Bullets Over Broadway (musical)](https://en.wikipedia.org/wiki/Bullets_Over_Broadway_%28musical%29) (CC BY-SA).

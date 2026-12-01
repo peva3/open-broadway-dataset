@@ -1,25 +1,210 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311771"
 title: "A Month of Sundays"
 slug: "a-month-of-sundays-1987"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1987-04-16"
-closing_date: "1987-04-18"
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ritz Theatre"
-  city: "New York"
-  id: "7057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1987-04-16"
+  closing: "1987-04-18"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ritz Theatre"
+      city: "New York"
+      start: "1987-04-16"
+      end: "1987-04-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Nurse Wilson"
+      performer: "Alma Cuervo"
+      person_id: "3922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "Curt Karibalis"
+      person_id: "20112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse Wilson"
+      performer: "Felicity LaFortune"
+      person_id: "33592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cooper"
+      performer: "James Cahill"
+      person_id: "51301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cooper"
+      performer: "Jason Robards"
+      person_id: "53178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Baker"
+      performer: "L Scott Caldwell"
+      person_id: "64395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Baker"
+      performer: "Lynne Thigpen"
+      person_id: "70520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julia"
+      performer: "Patricia Elliott"
+      person_id: "86973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "Richard Portnow"
+      person_id: "93050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aylott"
+      performer: "Salem Ludwig"
+      person_id: "97843"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant director"
+      name: "Bill Molloy"
+      person_id: "11216"
+    - department: "direction"
+      role: "director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "design"
+      role: "sound designer"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - department: "design"
+      role: "costume designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "scenic designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "producer"
+      name: "Jerome Minskoff"
+      person_id: "54828"
+  crew:
+    - role: "stage manager"
+      name: "Steven Shaw"
+      person_id: "101708"
+    - role: "production stage manager"
+      name: "William Buxton"
+      person_id: "110322"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1987-04-05"
+  last_week: "1987-04-19"
+  weeks: 3
+  total_gross: 132421
+  total_attendance: 7862
+  total_performances: 4
+  average_ticket: 16.84
+  average_capacity_pct: 36.0
+  best_week: "1987-04-19"
+  best_week_gross: 51164
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1987-04-05"
+      gross: 35612
+      attendance: 2690
+      capacity_pct: 40.28
+      performances: 0
+    - week: "1987-04-12"
+      gross: 45645
+      attendance: 2701
+      capacity_pct: 35.39
+      performances: 0
+    - week: "1987-04-19"
+      gross: 51164
+      attendance: 2471
+      capacity_pct: 32.38
+      performances: 4
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # A Month of Sundays
@@ -34,21 +219,39 @@ sources:
 | Previewed from | — |
 | Closed | 1987-04-18 |
 | Performances | 4 |
-| Theatre | Ritz Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ritz Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Aylott | Salem Ludwig |
-| Cooper | James Cahill, Jason Robards |
+| Cooper | James Cahill |
+| Cooper | Jason Robards |
 | Julia | Patricia Elliott |
-| Mrs. Baker | L Scott Caldwell, Lynne Thigpen |
-| Nurse Wilson | Alma Cuervo, Felicity LaFortune |
-| Peter | Curt Karibalis, Richard Portnow |
+| Mrs. Baker | L Scott Caldwell |
+| Mrs. Baker | Lynne Thigpen |
+| Nurse Wilson | Felicity LaFortune |
+| Nurse Wilson | Alma Cuervo |
+| Peter | Curt Karibalis |
+| Peter | Richard Portnow |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -84,6 +287,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | William Buxton |
 | stage manager | Steven Shaw |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -93,17 +300,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1987-04-05 |
+| Last report | 1987-04-19 |
+| Total gross | $132,421 |
+| Paid attendance | 7,862 |
+| Reported performances | 4 |
+| Average ticket | $16.84 |
+| Average capacity | 36.0% |
+| Best week | 1987-04-19 · $51,164 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

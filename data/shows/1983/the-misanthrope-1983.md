@@ -1,30 +1,229 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324320"
 title: "The Misanthrope"
 slug: "the-misanthrope-1983"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1983-01-27"
-closing_date: "1983-03-27"
-preview_date: null
-performances: 69
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Circle in the Square"
-  city: "New York"
-  id: "5230"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1983-01-27"
+  closing: "1983-03-27"
+counts:
+  previews: null
+  performances: 69
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Circle in the Square (Broadway)"
+      city: "New York"
+      start: "1983-01-27"
+      end: "1983-03-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Guard of the Marshalsea"
+      performer: "A Robert Scott"
+      person_id: "319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alceste"
+      performer: "Brian Bedford"
+      person_id: "12802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arsinoe"
+      performer: "Carole Shelley"
+      person_id: "14880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oronte"
+      performer: "David Schramm"
+      person_id: "22256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Basque"
+      performer: "Duffy Hudson"
+      person_id: "25899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acaste"
+      performer: "George Pentecost"
+      person_id: "39236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Beth Hurt"
+      person_id: "75596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eliante"
+      performer: "Mary Layne"
+      person_id: "75979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clitandre"
+      performer: "Munson Hicks"
+      person_id: "82882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pamela Lewis"
+      person_id: "86659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dubois"
+      performer: "Stanley Tucci"
+      person_id: "100968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philinte"
+      performer: "Stephen D Newman"
+      person_id: "101235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard of the Marshalsea"
+      performer: "Steve Hendrickson"
+      person_id: "101526"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "circle in the square public relations director"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - department: "direction"
+      role: "director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "scenic designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "wig designer"
+      name: "Peg Schierholz"
+      person_id: "88456"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "A Robert Scott"
+      person_id: "319"
+    - role: "production stage manager"
+      name: "Michael F Ritchie"
+      person_id: "78646"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Misanthrope"
+  url: "https://en.wikipedia.org/wiki/The_Misanthrope"
+  pageid: 1729959
+  match_score: 4
+  summary: "The Misanthrope, or the Cantankerous Lover (French: Le Misanthrope ou l'Atrabilaire amoureux; French pronunciation: [lə mizɑ̃tʁɔp u latʁabilɛːʁ amuʁø]) is a 17th-century comedy in verse written by Molière. It was first performed on 4 June 1666 at the Théâtre du Palais-Royal, Paris by the King's Players.\nThe play satirizes the hypocrisies of French aristocratic society, but it also engages a more serious tone when pointing out the flaws that afflict all humans. The play differs from other farces of the time by employing dynamic characters like Alceste and Célimène as opposed to the flat caricatures of traditional social satire. It also differs from most of Molière's other works by focusing more on character development and nuances than on plot progression. The play, though not a commercial success in its time, survives as Molière's best-known work today.\nBecause both Tartuffe and Don Juan, two of Molière's previous plays, had already been banned by the French government, Molière may have softened his ideas to make the play more socially acceptable. As a result, there is much ambiguity about whether the main character Alceste is intended as a hero for his uncompromising honesty, or …"
+  plot: "Much to the horror of his friends and companions, Alceste rejects la politesse, the social conventions of the 17th-century French ruelles (later called salons in the 18th century). His refusal to \"make nice\" makes him tremendously unpopular and he laments his isolation in a world he sees as superficial and base, saying early in Act I, \"... Mankind has grown so base, / I mean to break with the whole human race.\"\nDespite his convictions, however, Alceste cannot help but love the coquettish and playful Célimène, a consummate flirt whose wit and frivolity epitomize the courtly manners that Alceste despises. Though he constantly reprimands her, Célimène refuses to change, charging Alceste with being unfit for society because he hates humanity.\nDespite his sour reputation as the misanthrope, Alceste does have women pining for him, particularly the prudish Arsinoé and the honest Éliante. Though he acknowledges their superior virtues, his heart still lies with Célimène. His deep feelings for her primarily serve to counter his negative expressions about mankind, since the fact that he has such feelings includes him amongst those he so fiercely criticizes.\nWhen Alceste insults a sonnet written by the powerful noble Oronte, he is called to stand trial. Refusing to dole out false compliments, he is charged and humiliated and resolves on self-imposed exile.\nArsinoé, in trying to win his affection, shows him a love letter Célimène wrote to another suitor. He discovers that Célimène has been leading him on. She has written identical love letters to numerous suitors (including to Oronte) and broken her vow to favor him above all others. He gives her an ultimatum: he will forgive her and marry her if she runs away with him to exile. Célimène refuses, believing herself too young and beautiful to leave society and all her suitors behind. Philinte, for his part, becomes betrothed to Éliante. Alceste then decides to exile himself from society, and the play ends with Philinte and Éliante running off to convince him to return."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Misanthrope
 
 *Revival play · opened 27 January 1983 at the Circle in the Square (Broadway), New York*
+
+## Summary
+
+The Misanthrope, or the Cantankerous Lover (French: Le Misanthrope ou l'Atrabilaire amoureux; French pronunciation: [lə mizɑ̃tʁɔp u latʁabilɛːʁ amuʁø]) is a 17th-century comedy in verse written by Molière. It was first performed on 4 June 1666 at the Théâtre du Palais-Royal, Paris by the King's Players.
+The play satirizes the hypocrisies of French aristocratic society, but it also engages a more serious tone when pointing out the flaws that afflict all humans. The play differs from other farces of the time by employing dynamic characters like Alceste and Célimène as opposed to the flat caricatures of traditional social satire. It also differs from most of Molière's other works by focusing more on character development and nuances than on plot progression. The play, though not a commercial success in its time, survives as Molière's best-known work today.
+Because both Tartuffe and Don Juan, two of Molière's previous plays, had already been banned by the French government, Molière may have softened his ideas to make the play more socially acceptable. As a result, there is much ambiguity about whether the main character Alceste is intended as a hero for his uncompromising honesty, or …
 
 ## Run
 
@@ -34,8 +233,14 @@ sources:
 | Previewed from | — |
 | Closed | 1983-03-27 |
 | Performances | 69 |
-| Theatre | Circle in the Square (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Circle in the Square (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,12 +253,22 @@ sources:
 | Clitandre | Munson Hicks |
 | Dubois | Stanley Tucci |
 | Eliante | Mary Layne |
-| Guard of the Marshalsea | A Robert Scott, Steve Hendrickson |
+| Guard of the Marshalsea | Steve Hendrickson |
+| Guard of the Marshalsea | A Robert Scott |
 | Oronte | David Schramm |
 | Philinte | Stephen D Newman |
-| Unnamed role | Mary Beth Hurt, Pamela Lewis |
+| Unnamed role | Mary Beth Hurt |
+| Unnamed role | Pamela Lewis |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -88,6 +303,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Michael F Ritchie |
 | stage manager | A Robert Scott |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +314,38 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Molière |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Much to the horror of his friends and companions, Alceste rejects la politesse, the social conventions of the 17th-century French ruelles (later called salons in the 18th century). His refusal to "make nice" makes him tremendously unpopular and he laments his isolation in a world he sees as superficial and base, saying early in Act I, "... Mankind has grown so base, / I mean to break with the whole human race."
+Despite his convictions, however, Alceste cannot help but love the coquettish and playful Célimène, a consummate flirt whose wit and frivolity epitomize the courtly manners that Alceste despises. Though he constantly reprimands her, Célimène refuses to change, charging Alceste with being unfit for society because he hates humanity.
+Despite his sour reputation as the misanthrope, Alceste does have women pining for him, particularly the prudish Arsinoé and the honest Éliante. Though he acknowledges their superior virtues, his heart still lies with Célimène. His deep feelings for her primarily serve to counter his negative expressions about mankind, since the fact that he has such feelings includes him amongst those he so fiercely criticizes.
+When Alceste insults a sonnet written by the powerful noble Oronte, he is called to stand trial. Refusing to dole out false compliments, he is charged and humiliated and resolves on self-imposed exile.
+Arsinoé, in trying to win his affection, shows him a love letter Célimène wrote to another suitor. He discovers that Célimène has been leading him on. She has written identical love letters to numerous suitors (including to Oronte) and broken her vow to favor him above all others. He gives her an ultimatum: he will forgive her and marry her if she runs away with him to exile. Célimène refuses, believing herself too young and beautiful to leave society and all her suitors behind. Philinte, for his part, becomes betrothed to Éliante. Alceste then decides to exile himself from society, and the play ends with Philinte and Éliante running off to convince him to return.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Misanthrope](https://en.wikipedia.org/wiki/The_Misanthrope) (CC BY-SA).

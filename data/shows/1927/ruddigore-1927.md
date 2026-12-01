@@ -1,25 +1,443 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2078"
 title: "Ruddigore"
 slug: "ruddigore-1927"
+aliases:
+  - "Ruddigore, or, the Witch's Curse (full title)"
 show_type: "opera"
 production_type: "revival"
-opening_date: "1927-05-20"
-closing_date: null
-preview_date: null
-performances: 19
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Cosmopolitan Theatre"
-  city: "New York"
-  id: "7368"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-05-20"
+  closing: null
+counts:
+  previews: null
+  performances: 19
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cosmopolitan Theatre"
+      city: "New York"
+      start: "1927-05-20"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Chorus"
+      performer: "Alan Moray"
+      person_id: "1887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robin Oakapple"
+      performer: "Alexander Clark"
+      person_id: "2597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Alice Huntington"
+      person_id: "3319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Andrew Burjoyne"
+      person_id: "4663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Basil Kirk"
+      person_id: "8667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Beatrice Clark"
+      person_id: "8755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Carolyn Ferree"
+      person_id: "15006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Cassandra Brown"
+      person_id: "15265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Dauntless"
+      performer: "Craig Campbell"
+      person_id: "19957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Donald Black"
+      person_id: "24176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Dorothy Johnson"
+      person_id: "25174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dame Hannah"
+      performer: "Dorothy Pilzer"
+      person_id: "25331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Edward Hoffman"
+      person_id: "27975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Eva Syfert"
+      person_id: "32676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "George Ganon"
+      person_id: "38766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Adam Goodheart"
+      performer: "Harvey Howard"
+      person_id: "44573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Helen Lehman"
+      person_id: "45364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost of Sir Lionel Murgatroyd"
+      performer: "Henry Riebeselle"
+      person_id: "46347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Herbert Rothwell"
+      person_id: "46707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost of Sir Roderic Murgatroyd"
+      performer: "Herbert Waterous"
+      person_id: "46754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Hilda Withes"
+      person_id: "47039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Hugh Sorenson"
+      person_id: "47736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Jack Edmunds"
+      person_id: "50219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "John Jendrick"
+      person_id: "57839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "John Russell"
+      person_id: "58467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth"
+      performer: "Juliet Buell"
+      person_id: "61270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Lee Burroughs"
+      person_id: "65580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Leona Mourton"
+      person_id: "66315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Madeline Biltmore"
+      person_id: "71292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Margaret Grove"
+      person_id: "72444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Mary Felder"
+      person_id: "75760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost of Sir Desmond Murgatroyd"
+      performer: "Noel Harlan"
+      person_id: "85098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Patricia Johnson"
+      person_id: "87017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Paul Shorran"
+      person_id: "87985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Peggy Thomas"
+      person_id: "88705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Robert Bennett"
+      person_id: "93759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Robert Willard"
+      person_id: "95001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Rose Host"
+      person_id: "96130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zorah"
+      performer: "Ruth Ramsey"
+      person_id: "97366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Sally Coakley"
+      person_id: "97905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mad Margaret"
+      performer: "Sarah M Edwards"
+      person_id: "98762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Sue Lake"
+      person_id: "101933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Vernon Rudolph"
+      person_id: "107017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Vestol Christenberry"
+      person_id: "107063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose Maybud"
+      performer: "Violet Carlson"
+      person_id: "107632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Walter Brennon"
+      person_id: "108949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Despard Murgatroyd"
+      performer: "William Danforth"
+      person_id: "110467"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "choral director"
+      name: "Harry Gilbert"
+      person_id: "43988"
+    - department: "music"
+      role: "conductor"
+      name: "Max Hirschfeld"
+      person_id: "77348"
+    - department: "music"
+      role: "bookwriter/lyricist"
+      name: "William S Gilbert"
+      person_id: "111432"
+    - department: "direction"
+      role: "director"
+      name: "Charles Jones"
+      person_id: "16535"
+    - department: "design"
+      role: "scenic designer"
+      name: "Rollo Wayne"
+      person_id: "95554"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Ruddigore
@@ -34,14 +452,54 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 19 |
-| Theatre | Cosmopolitan Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Cosmopolitan Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Chorus | Alan Moray, Alice Huntington, Andrew Burjoyne, Basil Kirk, Beatrice Clark, Carolyn Ferree, Cassandra Brown, Donald Black, Dorothy Johnson, Edward Hoffman, Eva Syfert, George Ganon, Helen Lehman, Herbert Rothwell, Hilda Withes, Hugh Sorenson, Jack Edmunds, John Jendrick, John Russell, Lee Burroughs, Leona Mourton, Madeline Biltmore, Margaret Grove, Mary Felder, Patricia Johnson, Paul Shorran, Peggy Thomas, Robert Bennett, Robert Willard, Rose Host, Sally Coakley, Sue Lake, Vernon Rudolph, Vestol Christenberry, Walter Brennon |
+| Chorus | Sue Lake |
+| Chorus | Vernon Rudolph |
+| Chorus | Vestol Christenberry |
+| Chorus | Walter Brennon |
+| Chorus | Carolyn Ferree |
+| Chorus | Cassandra Brown |
+| Chorus | Alan Moray |
+| Chorus | Donald Black |
+| Chorus | Dorothy Johnson |
+| Chorus | Edward Hoffman |
+| Chorus | Eva Syfert |
+| Chorus | Alice Huntington |
+| Chorus | George Ganon |
+| Chorus | Helen Lehman |
+| Chorus | Andrew Burjoyne |
+| Chorus | Herbert Rothwell |
+| Chorus | Hilda Withes |
+| Chorus | Hugh Sorenson |
+| Chorus | Jack Edmunds |
+| Chorus | John Jendrick |
+| Chorus | John Russell |
+| Chorus | Lee Burroughs |
+| Chorus | Leona Mourton |
+| Chorus | Madeline Biltmore |
+| Chorus | Margaret Grove |
+| Chorus | Mary Felder |
+| Chorus | Basil Kirk |
+| Chorus | Patricia Johnson |
+| Chorus | Beatrice Clark |
+| Chorus | Paul Shorran |
+| Chorus | Peggy Thomas |
+| Chorus | Robert Bennett |
+| Chorus | Robert Willard |
+| Chorus | Rose Host |
+| Chorus | Sally Coakley |
 | Dame Hannah | Dorothy Pilzer |
 | Ghost of Sir Desmond Murgatroyd | Noel Harlan |
 | Ghost of Sir Lionel Murgatroyd | Henry Riebeselle |
@@ -55,7 +513,11 @@ sources:
 | Sir Despard Murgatroyd | William Danforth |
 | Zorah | Ruth Ramsey |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -77,6 +539,18 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Rollo Wayne |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -84,19 +558,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | librettist | W S Gilbert |
 | production supervisor | Lawrence J Anhalt |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

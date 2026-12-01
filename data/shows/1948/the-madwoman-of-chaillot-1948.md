@@ -1,30 +1,329 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322752"
 title: "The Madwoman of Chaillot"
 slug: "the-madwoman-of-chaillot-1948"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1948-12-27"
-closing_date: "1950-01-07"
-preview_date: null
-performances: 368
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1948-12-27"
+  closing: "1950-01-07"
+counts:
+  previews: null
+  performances: 368
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1948-12-27"
+      end: "1950-01-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Pierre"
+      performer: "Alan Shayne"
+      person_id: "1930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Press Agents"
+      performer: "Archie Smith"
+      person_id: "6486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paulette"
+      performer: "Barbara Pond"
+      person_id: "8356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The President"
+      performer: "Clarence Derwent"
+      person_id: "18605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Josephine"
+      performer: "Doris Rich"
+      person_id: "24744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Constance"
+      performer: "Estelle Winwood"
+      person_id: "31823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Street Singer"
+      performer: "Eugene Cibelli"
+      person_id: "32328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Adolphe Bertaut"
+      performer: "Gilbert Smith"
+      person_id: "40506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Adolphe Bertaut"
+      performer: "Harold Grau"
+      person_id: "43292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Press Agents"
+      performer: "James Westerfield"
+      person_id: "52288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Street Juggler"
+      performer: "John Beahan"
+      person_id: "56868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Ragpicker"
+      performer: "John Carradine"
+      person_id: "57087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Broker"
+      performer: "Jonathan Harris"
+      person_id: "59147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Baron"
+      performer: "Le Roi Operti"
+      person_id: "65439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irma"
+      performer: "Leora Dana"
+      person_id: "66575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Deaf Mute"
+      performer: "Martin Kosleck"
+      person_id: "75292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess Aurelia"
+      performer: "Martita Hunt"
+      person_id: "75405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Prospectors"
+      performer: "Maurice Brenner"
+      person_id: "77106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Flower Girl"
+      performer: "Millicent Brower"
+      person_id: "79974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mlle. Gabrielle"
+      performer: "Nydia Westman"
+      person_id: "85584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Patricia Courtley"
+      person_id: "86957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Adolphe Bertaut"
+      performer: "Paul Byron"
+      person_id: "87491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Policeman"
+      performer: "Ralph Roberts"
+      person_id: "91164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Waiter"
+      performer: "Ralph Smiley"
+      person_id: "91183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Sergeant"
+      performer: "Richard Sanders"
+      person_id: "93116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Press Agents"
+      performer: "Sandro Giglio"
+      person_id: "98526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Sonia Sorel"
+      person_id: "100542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Prospector"
+      performer: "Vladimir Sokoloff"
+      person_id: "108275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Adolphe Bertaut"
+      performer: "William Chambers"
+      person_id: "110378"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Albert Hague"
+      person_id: "2098"
+    - department: "direction"
+      role: "director"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "costume designer"
+      name: "Christian Berard"
+      person_id: "17806"
+    - department: "design"
+      role: "lighting designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+  producers: []
+  crew:
+    - role: "stage manager"
+      name: "Will Gould"
+      person_id: "109961"
+    - role: "assistant stage manager"
+      name: "William Chambers"
+      person_id: "110378"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Madwoman of Chaillot"
+  url: "https://en.wikipedia.org/wiki/The_Madwoman_of_Chaillot"
+  pageid: 10870417
+  match_score: 4
+  summary: "The Madwoman of Chaillot (French: La Folle de Chaillot, pronounced [la fɔl də ʃajo]) is a two-act play, a poetic satire, by French dramatist Jean Giraudoux, written in 1943 and first performed in 1945, after his death. The story concerns an eccentric Parisian woman and her struggles against the straitlaced authority figures in her life.\nThe original production was done with Giraudoux's frequent collaborator, actor and theater director Louis Jouvet, who played the Ragpicker. French actress Marguerite Moreno was the inspiration for the piece. The play has frequently been revived in France, with the title role played by Edwige Feuillère, Madeleine Robinson, or Judith Magre."
+  plot: "The play is set in the café \"chez Francis\" in the Place de l'Alma in the Chaillot district of Paris. A group of corrupt corporate executives is meeting. They include the Prospector, the President, the Broker and the Baron, and they are planning to dig up Paris to get at the oil which they believe lies beneath its streets. Their nefarious plans come to the attention of Countess Aurelia, the benignly eccentric madwoman of the title. She is an aging idealist who sees the world as happy and beautiful. But, advised by her associate the Ragpicker, who is a bit more worldly than the Countess, she soon comes to realize that the world might well be ruined by these evil men who seek only wealth and power. These people have taken over Paris. \"They run everything, they corrupt everything,\" says the Ragpicker. Already things have gotten so bad that the pigeons do not bother to fly any more. One of the businessmen says in all seriousness, \"What would you rather have in your backyard: an almond tree or an oil well?\"\nAurelia resolves to fight back and rescue humanity from the scheming and corrupt developers. She enlists the help of her fellow outcasts: the Street Singer, the Ragpicker, the Sewer Man, the Flower Girl, the Sergeant, and various other oddballs and dreamers. These include her fellow madwomen: the acidic Constance, the girlish Gabrielle, and the ethereal Josephine. In a tea party every bit as mad as a scene from Alice in Wonderland, they put the \"wreckers of the world's joy\" on trial, and in the end condemn them to banishment—or perhaps, death. One by one, the greedy businessmen are lured by the smell of oil to a bottomless pit from which they will (presumably) never return. Peace, love, and joy return to the world. Even the earthbound pigeons are flying again."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Madwoman of Chaillot
 
 *Original play · opened 27 December 1948 at the Belasco Theatre, New York*
+
+## Summary
+
+The Madwoman of Chaillot (French: La Folle de Chaillot, pronounced [la fɔl də ʃajo]) is a two-act play, a poetic satire, by French dramatist Jean Giraudoux, written in 1943 and first performed in 1945, after his death. The story concerns an eccentric Parisian woman and her struggles against the straitlaced authority figures in her life.
+The original production was done with Giraudoux's frequent collaborator, actor and theater director Louis Jouvet, who played the Ragpicker. French actress Marguerite Moreno was the inspiration for the piece. The play has frequently been revived in France, with the title role played by Edwige Feuillère, Madeleine Robinson, or Judith Magre.
 
 ## Run
 
@@ -34,21 +333,33 @@ sources:
 | Previewed from | — |
 | Closed | 1950-01-07 |
 | Performances | 368 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| An Adolphe Bertaut | Gilbert Smith, Harold Grau, Paul Byron, William Chambers |
+| An Adolphe Bertaut | William Chambers |
+| An Adolphe Bertaut | Gilbert Smith |
+| An Adolphe Bertaut | Harold Grau |
+| An Adolphe Bertaut | Paul Byron |
 | Countess Aurelia | Martita Hunt |
 | Irma | Leora Dana |
-| Lady | Patricia Courtley, Sonia Sorel |
+| Lady | Sonia Sorel |
+| Lady | Patricia Courtley |
 | Mlle. Gabrielle | Nydia Westman |
 | Mme. Constance | Estelle Winwood |
 | Mme. Josephine | Doris Rich |
-| One of the Press Agents | Archie Smith, James Westerfield, Sandro Giglio |
+| One of the Press Agents | James Westerfield |
+| One of the Press Agents | Archie Smith |
+| One of the Press Agents | Sandro Giglio |
 | One of the Prospectors | Maurice Brenner |
 | Paulette | Barbara Pond |
 | Pierre | Alan Shayne |
@@ -65,7 +376,11 @@ sources:
 | The Street Singer | Eugene Cibelli |
 | The Waiter | Ralph Smiley |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -101,6 +416,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | William Chambers |
 | stage manager | Will Gould |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -108,17 +427,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Jean Giraudoux |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is set in the café "chez Francis" in the Place de l'Alma in the Chaillot district of Paris. A group of corrupt corporate executives is meeting. They include the Prospector, the President, the Broker and the Baron, and they are planning to dig up Paris to get at the oil which they believe lies beneath its streets. Their nefarious plans come to the attention of Countess Aurelia, the benignly eccentric madwoman of the title. She is an aging idealist who sees the world as happy and beautiful. But, advised by her associate the Ragpicker, who is a bit more worldly than the Countess, she soon comes to realize that the world might well be ruined by these evil men who seek only wealth and power. These people have taken over Paris. "They run everything, they corrupt everything," says the Ragpicker. Already things have gotten so bad that the pigeons do not bother to fly any more. One of the businessmen says in all seriousness, "What would you rather have in your backyard: an almond tree or an oil well?"
+Aurelia resolves to fight back and rescue humanity from the scheming and corrupt developers. She enlists the help of her fellow outcasts: the Street Singer, the Ragpicker, the Sewer Man, the Flower Girl, the Sergeant, and various other oddballs and dreamers. These include her fellow madwomen: the acidic Constance, the girlish Gabrielle, and the ethereal Josephine. In a tea party every bit as mad as a scene from Alice in Wonderland, they put the "wreckers of the world's joy" on trial, and in the end condemn them to banishment—or perhaps, death. One by one, the greedy businessmen are lured by the smell of oil to a bottomless pit from which they will (presumably) never return. Peace, love, and joy return to the world. Even the earthbound pigeons are flying again.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Madwoman of Chaillot](https://en.wikipedia.org/wiki/The_Madwoman_of_Chaillot) (CC BY-SA).

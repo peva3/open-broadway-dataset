@@ -1,30 +1,422 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3814"
 title: "Can-Can"
 slug: "can-can-1981"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1981-04-30"
-closing_date: "1981-05-03"
-preview_date: null
-performances: 5
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Minskoff Theatre"
-  city: "New York"
-  id: "7393"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1981-04-30"
+  closing: "1981-05-03"
+counts:
+  previews: null
+  performances: 5
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Minskoff Theatre"
+      city: "New York"
+      start: "1981-04-30"
+      end: "1981-05-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Boris Adzinidzinadze"
+      performer: "Avery Schreiber"
+      person_id: "7832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bob Renny"
+      person_id: "12128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Brenda Holmes"
+      person_id: "12718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adam"
+      performer: "Darrell Barnett"
+      person_id: "21312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Daryl Richardson"
+      person_id: "21366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Paul Barniere"
+      performer: "David Brooks"
+      person_id: "21565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Model"
+      performer: "Deborah Carlson"
+      person_id: "22669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patron"
+      performer: "Dennis Batutis"
+      person_id: "23001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Donna King"
+      person_id: "24454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edyie Fleming"
+      person_id: "28631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gail Pennington"
+      person_id: "37532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gregory Schanuel"
+      person_id: "42008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "James Dunne"
+      person_id: "51434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snake"
+      performer: "James Horvath"
+      person_id: "51664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snake"
+      performer: "Jeanmaire"
+      person_id: "53922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailiff"
+      performer: "Joe Cusanelli"
+      person_id: "56282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "John Dolf"
+      person_id: "57287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "John Remme"
+      person_id: "58426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailiff/Tabac Waiter/Chief Justice"
+      performer: "Joseph Cusanelli"
+      person_id: "59519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kevin McCready"
+      person_id: "63679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kim Noor"
+      person_id: "63812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Linda Haberman"
+      person_id: "67755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Linda Von Germer"
+      person_id: "67835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apache Leader"
+      performer: "Luigi Bonino"
+      person_id: "70108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Manette LaChance"
+      person_id: "71858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Meredith McIver"
+      person_id: "78237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hercule"
+      performer: "Michael Dantuono"
+      person_id: "78582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theophile"
+      performer: "Mitchell Greenberg"
+      person_id: "81192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nancy Hess"
+      person_id: "83500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patron"
+      performer: "Nealey Gilbert"
+      person_id: "84023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pam Cecil"
+      person_id: "86593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eve"
+      performer: "Pamela Sousa"
+      person_id: "86686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Aristide Forestier"
+      performer: "Ron Husmann"
+      person_id: "95634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rosemary Rado"
+      person_id: "96300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Snake"
+      performer: "Steven LaChance"
+      person_id: "101671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hilaire Jussac"
+      performer: "Swen Swenson"
+      person_id: "102440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court President/Monarchist/Prosecutor"
+      performer: "Tom Batten"
+      person_id: "105291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Etienne"
+      performer: "Tommy Breslin"
+      person_id: "105717"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Donald York"
+      person_id: "24412"
+    - department: "music"
+      role: "associate conductor"
+      name: "Nick Archer"
+      person_id: "84638"
+    - department: "music"
+      role: "orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "musical director"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
+    - department: "direction"
+      role: "director"
+      name: "Roland Petit"
+      person_id: "95513"
+    - department: "design"
+      role: "costume designer"
+      name: "Franca Squarciapino"
+      person_id: "34512"
+    - department: "design"
+      role: "sound designer"
+      name: "Larry Spurgeon"
+      person_id: "64805"
+    - department: "design"
+      role: "hair designer"
+      name: "Ronald De Mann"
+      person_id: "95742"
+    - department: "design"
+      role: "lighting designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+  producers:
+    - role: "producer"
+      name: "Carole J Shorenstein"
+      person_id: "14867"
+  crew:
+    - role: "production stage manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
+    - role: "stage manager"
+      name: "Nate Barnett"
+      person_id: "83883"
+    - role: "assistant stage manager"
+      name: "Sherry Lambert"
+      person_id: "99822"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Can-Can (musical)"
+  url: "https://en.wikipedia.org/wiki/Can-Can_%28musical%29"
+  pageid: 3354228
+  match_score: 11
+  summary: "Can-Can is a musical with music and lyrics by Cole Porter, and a book by Abe Burrows. The story concerns the showgirls of the Montmartre dance halls during the 1890s.\nThe original Broadway production ran for over two years beginning in 1953, and the 1954 West End production was also a success. Gwen Verdon, in only her second Broadway role, and choreographer Michael Kidd won Tony Awards and were praised, but both the score and book received tepid reviews, and revivals generally have not fared well."
+  plot: "In Paris in 1893, the dance-hall in Montmartre owned by La Môme Pistache, Bal du Paradis, is being threatened with closing by a self-righteous judge, Aristide Forestier. He is offended by the scandalous but popular dance that the attractive dancers perform at the dance-hall, the \"Can-Can.\" The judge sends the police to harass the owner and dancers, but the police like the dancers so much that they are reluctant to testify against them in court. The judge decides to gather evidence himself, and takes a trip to the club. Once there, he and the owner, La Môme, fall in love. He tries to keep his identity a secret but the girls recognize him. He sees the Can-Can and gets photographic evidence of its scandalousness. La Môme and the dancers are sent to jail.\nOne of the dancers, Claudine, a laundry girl by day, has been pursued by Hilaire, an art critic, who plans to host an elaborate ball at the club. Claudine, who loves a sculptor, Boris, arranges to have dinner with Hilaire so that her sculptor will receive a favourable review. Now, with the proprietress and dancers locked up, the ball cannot go forward. The judge is struggling with the conflict between his moral scruples and his love for La Môme. Eventually, he concedes that \"obscenity is in the eye of the beholder\". He urges her to escape, but a journalist gets a photograph of him kissing her – a scandal for him!\nHilaire criticises Boris's sculptures, and the cowardly artist manages to challenge the critic to a duel before fainting. Eventually, Hilaire writes a gushing review of Boris's work. Judge Aristide loses his judgeship and is disbarred, but La Môme and the girls all go to court with him and all win their cases."
+  awards_text: "Tony Awards\n\nBest Featured Actress in a Musical - Gwen Verdon [winner]\nBest Choreography - Michael Kidd [winner]\n\nTheatre World Award\n\nGwen Verdon [winner]\n\nTony Awards\n\nBest Scenic Design - David Mitchell [nominee]\nBest Costume Design - Franca Squarciapino [nominee]\nBest Choreography - Roland Petit [nominee]"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Can-Can
 
 *Revival musical · opened 30 April 1981 at the Minskoff Theatre, New York*
+
+## Summary
+
+Can-Can is a musical with music and lyrics by Cole Porter, and a book by Abe Burrows. The story concerns the showgirls of the Montmartre dance halls during the 1890s.
+The original Broadway production ran for over two years beginning in 1953, and the 1954 West End production was also a success. Gwen Verdon, in only her second Broadway role, and choreographer Michael Kidd won Tony Awards and were praised, but both the score and book received tepid reviews, and revivals generally have not fared well.
 
 ## Run
 
@@ -34,8 +426,14 @@ sources:
 | Previewed from | — |
 | Closed | 1981-05-03 |
 | Performances | 5 |
-| Theatre | Minskoff Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Minskoff Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,7 +445,20 @@ sources:
 | Bailiff/Tabac Waiter/Chief Justice | Joseph Cusanelli |
 | Boris Adzinidzinadze | Avery Schreiber |
 | Court President/Monarchist/Prosecutor | Tom Batten |
-| Ensemble | Brenda Holmes, Daryl Richardson, Donna King, Edyie Fleming, Gail Pennington, Gregory Schanuel, Kevin McCready, Linda Haberman, Linda Von Germer, Manette LaChance, Meredith McIver, Nancy Hess, Pam Cecil, Rosemary Rado |
+| Ensemble | Brenda Holmes |
+| Ensemble | Daryl Richardson |
+| Ensemble | Donna King |
+| Ensemble | Edyie Fleming |
+| Ensemble | Gail Pennington |
+| Ensemble | Gregory Schanuel |
+| Ensemble | Kevin McCready |
+| Ensemble | Linda Haberman |
+| Ensemble | Linda Von Germer |
+| Ensemble | Manette LaChance |
+| Ensemble | Meredith McIver |
+| Ensemble | Nancy Hess |
+| Ensemble | Pam Cecil |
+| Ensemble | Rosemary Rado |
 | Etienne | Tommy Breslin |
 | Eve | Pamela Sousa |
 | Hercule | Michael Dantuono |
@@ -55,15 +466,23 @@ sources:
 | Judge Aristide Forestier | Ron Husmann |
 | Judge Paul Barniere | David Brooks |
 | Model | Deborah Carlson |
-| Patron | Dennis Batutis, Nealey Gilbert |
-| Performer | Bob Renny, Kim Noor |
+| Patron | Dennis Batutis |
+| Patron | Nealey Gilbert |
+| Performer | Bob Renny |
+| Performer | Kim Noor |
 | Photographer | James Dunne |
-| Policeman | John Dolf, John Remme |
-| Snake | James Horvath, Jeanmaire |
+| Policeman | John Dolf |
+| Policeman | John Remme |
+| Snake | James Horvath |
+| Snake | Jeanmaire |
 | The Snake | Steven LaChance |
 | Theophile | Mitchell Greenberg |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -109,6 +528,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Mortimer Halpern |
 | stage manager | Nate Barnett |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -121,17 +544,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre operator | The Nederlander Organization |
 | theatre owner / operator | Minskoff Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In Paris in 1893, the dance-hall in Montmartre owned by La Môme Pistache, Bal du Paradis, is being threatened with closing by a self-righteous judge, Aristide Forestier. He is offended by the scandalous but popular dance that the attractive dancers perform at the dance-hall, the "Can-Can." The judge sends the police to harass the owner and dancers, but the police like the dancers so much that they are reluctant to testify against them in court. The judge decides to gather evidence himself, and takes a trip to the club. Once there, he and the owner, La Môme, fall in love. He tries to keep his identity a secret but the girls recognize him. He sees the Can-Can and gets photographic evidence of its scandalousness. La Môme and the dancers are sent to jail.
+One of the dancers, Claudine, a laundry girl by day, has been pursued by Hilaire, an art critic, who plans to host an elaborate ball at the club. Claudine, who loves a sculptor, Boris, arranges to have dinner with Hilaire so that her sculptor will receive a favourable review. Now, with the proprietress and dancers locked up, the ball cannot go forward. The judge is struggling with the conflict between his moral scruples and his love for La Môme. Eventually, he concedes that "obscenity is in the eye of the beholder". He urges her to escape, but a journalist gets a photograph of him kissing her – a scandal for him!
+Hilaire criticises Boris's sculptures, and the cowardly artist manages to challenge the critic to a duel before fainting. Eventually, Hilaire writes a gushing review of Boris's work. Judge Aristide loses his judgeship and is disbarred, but La Môme and the girls all go to court with him and all win their cases.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Can-Can (musical)](https://en.wikipedia.org/wiki/Can-Can_%28musical%29) (CC BY-SA).

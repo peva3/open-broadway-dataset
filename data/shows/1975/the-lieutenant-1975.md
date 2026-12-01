@@ -1,25 +1,250 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5579"
 title: "The Lieutenant"
 slug: "the-lieutenant-1975"
+aliases: []
 show_type: "opera"
 production_type: "original"
-opening_date: "1975-03-09"
-closing_date: "1975-03-16"
-preview_date: null
-performances: 9
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1975-03-09"
+  closing: "1975-03-16"
+counts:
+  previews: null
+  performances: 9
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1975-03-09"
+      end: "1975-03-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "New Recruit"
+      performer: "Alan K Siegel"
+      person_id: "1854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"C\" Company"
+      performer: "Burt Rodriguez"
+      person_id: "13561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First General"
+      performer: "Chet D'Elia"
+      person_id: "17570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"C\" Company"
+      performer: "Clark James"
+      person_id: "18716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third General"
+      performer: "Danny Taylor"
+      person_id: "21212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chaplain"
+      performer: "Don McGrath"
+      person_id: "24039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant"
+      performer: "Eddie Mekka"
+      person_id: "26785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second General"
+      performer: "Eugene Moose"
+      person_id: "32398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "OCS Sergeant"
+      performer: "Gene Curty"
+      person_id: "37921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Defense Attorney"
+      performer: "Gordon Grody"
+      person_id: "41285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"C\" Company"
+      performer: "Jim Litten"
+      person_id: "55506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"C\" Company"
+      performer: "Jim Patrick McMahon"
+      person_id: "55599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Reporter"
+      performer: "Jo Speros"
+      person_id: "55779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Recruiting Sergeant"
+      performer: "Joel Powers"
+      person_id: "56601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"C\" Company"
+      performer: "Joseph Pugliese"
+      person_id: "59930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"C\" Company"
+      performer: "Steven Boockvor"
+      person_id: "101628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "G.I."
+      performer: "Tom Tofel"
+      person_id: "105642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain"
+      performer: "Walt Hunter"
+      person_id: "108895"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Chuck Strand"
+      person_id: "18231"
+    - department: "music"
+      role: "musical director"
+      name: "Chuck Strand"
+      person_id: "18231"
+    - department: "direction"
+      role: "choreographer"
+      name: "Dennis Dennehy"
+      person_id: "23027"
+    - department: "design"
+      role: "sound designer"
+      name: "Bill Merrill"
+      person_id: "11211"
+    - department: "design"
+      role: "costume designer"
+      name: "Frank J Boros"
+      person_id: "35593"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ian Calderon"
+      person_id: "47902"
+  producers:
+    - role: "producer"
+      name: "Joseph S Kutrzeba"
+      person_id: "59986"
+  crew:
+    - role: "production stage manager"
+      name: "Bruce Hoover"
+      person_id: "13186"
+    - role: "stage manager"
+      name: "Phillip Moser"
+      person_id: "89923"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Lieutenant
@@ -34,14 +259,25 @@ sources:
 | Previewed from | — |
 | Closed | 1975-03-16 |
 | Performances | 9 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| "C" Company | Burt Rodriguez, Clark James, Jim Litten, Jim Patrick McMahon, Joseph Pugliese, Steven Boockvor |
+| "C" Company | Steven Boockvor |
+| "C" Company | Burt Rodriguez |
+| "C" Company | Clark James |
+| "C" Company | Jim Litten |
+| "C" Company | Jim Patrick McMahon |
+| "C" Company | Joseph Pugliese |
 | Captain | Walt Hunter |
 | Chaplain | Don McGrath |
 | Defense Attorney | Gordon Grody |
@@ -55,7 +291,11 @@ sources:
 | Third General | Danny Taylor |
 | Third Reporter | Jo Speros |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -92,23 +332,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Bruce Hoover |
 | stage manager | Phillip Moser |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | dance captain | Jim Patrick McMahon |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,25 +1,209 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316362"
 title: "Day in the Sun"
 slug: "day-in-the-sun-1939"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1939-05-16"
-closing_date: null
-preview_date: null
-performances: 6
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Biltmore Theatre"
-  city: "New York"
-  id: "5199"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1939-05-16"
+  closing: null
+counts:
+  previews: null
+  performances: 6
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Biltmore Theatre"
+      city: "New York"
+      start: "1939-05-16"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "J.D. Crabshaw"
+      performer: "Edward Butler"
+      person_id: "27739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Sumner"
+      performer: "Elizabeth Reller"
+      person_id: "29725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horace Grogan"
+      performer: "Frank McCormack"
+      person_id: "35744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin Mallon"
+      performer: "Franklyn Fox"
+      person_id: "36218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Radio Commentator"
+      performer: "Jack Hasler"
+      person_id: "50318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss McLean"
+      performer: "Jacqueline DeWit"
+      person_id: "50943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Burroughs"
+      performer: "James Todd"
+      person_id: "52224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brickie Hubbell"
+      performer: "James Truex"
+      person_id: "52233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gert Hubbell"
+      performer: "Maida Reade"
+      person_id: "71691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed Hubbell"
+      performer: "Matt Briggs"
+      person_id: "76555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Sumner"
+      performer: "Ralph Holmes"
+      person_id: "91084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Postman"
+      performer: "Cutter"
+      person_id: "96659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Sorele Sayer"
+      person_id: "100641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Livingstone"
+      performer: "St Clair Bayfield"
+      person_id: "100724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick Blanchard"
+      performer: "Taylor Holmes"
+      person_id: "103138"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Arthur Sircom"
+      person_id: "7309"
+    - department: "design"
+      role: "scenic designer"
+      name: "Louis Kennel"
+      person_id: "69152"
+  producers:
+    - role: "producer"
+      name: "Forbes Dawson"
+      person_id: "34408"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Day in the Sun
@@ -34,8 +218,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 6 |
-| Theatre | Biltmore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Biltmore Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +247,15 @@ sources:
 | Postman | Cutter |
 | Radio Commentator | Jack Hasler |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -77,25 +275,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Forbes Dawson |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Edward R Sammis |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,1919 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3321"
 title: "Avenue Q"
 slug: "avenue-q-2003"
+aliases:
+  - "Pilot Episode and Selected Scenes and Songs (working title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "2003-07-31"
-closing_date: "2009-09-13"
-preview_date: null
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2003-07-31"
+  closing: "2009-09-13"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "2003-07-31"
+      end: "2009-09-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Christmas Eve"
+      performer: "Ann Harada"
+      person_id: "5286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate Monster"
+      performer: "Aymee Garcia"
+      person_id: "7876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gary Coleman"
+      performer: "Carmen Ruby Floyd"
+      person_id: "14643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christmas Eve"
+      performer: "Erin Quill"
+      person_id: "31389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. T"
+      performer: "Jennifer Barnhart"
+      person_id: "54502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jodi Eichelberger"
+      person_id: "56186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princeton"
+      performer: "John Tartaglia"
+      person_id: "58667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brian"
+      performer: "Jordan Gelber"
+      person_id: "59254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trekkie Monster"
+      performer: "Matt Schreiber"
+      person_id: "76626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gary Coleman"
+      performer: "Natalie Venetia Belcon"
+      person_id: "83857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peter Linz"
+      person_id: "89300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bear"
+      performer: "Rick Lyon"
+      person_id: "93337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Characters"
+      performer: "Stephanie D'Abruzzo"
+      person_id: "101129"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Gary Adler"
+      person_id: "37668"
+    - department: "music"
+      role: "lyricist"
+      name: "Jeff Marx"
+      person_id: "54202"
+    - department: "music"
+      role: "orchestrator"
+      name: "Stephen Oremus"
+      person_id: "101358"
+    - department: "music"
+      role: "musical supervisor"
+      name: "Stephen Oremus"
+      person_id: "101358"
+    - department: "direction"
+      role: "director"
+      name: "Jason Moore"
+      person_id: "53166"
+    - department: "direction"
+      role: "assistant director"
+      name: "Jen Bender"
+      person_id: "54391"
+    - department: "direction"
+      role: "choreographer"
+      name: "Ken Roberson"
+      person_id: "63223"
+    - department: "design"
+      role: "sound designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "scenic designer"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Charles Foster"
+      person_id: "16295"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Elizabeth Bourgeois"
+      person_id: "29503"
+    - department: "design"
+      role: "lighting designer (was replaced in previews)"
+      name: "Frances Aronson"
+      person_id: "34536"
+    - department: "design"
+      role: "lighting designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "costume designer"
+      name: "Mirena Rada"
+      person_id: "80366"
+    - department: "design"
+      role: "puppet designer"
+      name: "Rick Lyon"
+      person_id: "93337"
+    - department: "design"
+      role: "animation designer"
+      name: "Robert Lopez"
+      person_id: "94444"
+    - department: "design"
+      role: "web designer"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Todd Potter"
+      person_id: "105247"
+  producers:
+    - role: "associate producer"
+      name: "Morton Swinsky"
+      person_id: "81952"
+    - role: "producer"
+      name: "Vineyard Theatre"
+      person_id: "107502"
+  crew:
+    - role: "assistant stage manager"
+      name: "Aymee Garcia"
+      person_id: "7876"
+    - role: "stage manager"
+      name: "Christine M Daly"
+      person_id: "17942"
+    - role: "production stage manager"
+      name: "Robert Witherow"
+      person_id: "95008"
+  orchestra:
+    - instrument: "guitars"
+      performer: "Brian Koonin"
+      person_id: "12891"
+      chair: null
+    - instrument: "bass"
+      performer: "Maryann McSweeney"
+      person_id: "76376"
+      chair: null
+    - instrument: "drums"
+      performer: "Michael Croiter"
+      person_id: "78559"
+      chair: null
+    - instrument: "keyboard"
+      performer: "Michael Patrick Walker"
+      person_id: "79052"
+      chair: null
+    - instrument: "reeds"
+      performer: "Patience Higgins"
+      person_id: "86895"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2003-07-13"
+  last_week: "2009-09-13"
+  weeks: 323
+  total_gross: 121918918
+  total_attendance: 1731068
+  total_performances: 2534
+  average_ticket: 70.43
+  average_capacity_pct: 84.9
+  best_week: "2006-12-31"
+  best_week_gross: 665181
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2003-07-13"
+      gross: 47049
+      attendance: 847
+      capacity_pct: 35.47
+      performances: 0
+    - week: "2003-07-20"
+      gross: 143314
+      attendance: 2695
+      capacity_pct: 42.32
+      performances: 0
+    - week: "2003-07-27"
+      gross: 191055
+      attendance: 3609
+      capacity_pct: 56.67
+      performances: 0
+    - week: "2003-08-03"
+      gross: 209916
+      attendance: 3875
+      capacity_pct: 60.85
+      performances: 5
+    - week: "2003-08-10"
+      gross: 312051
+      attendance: 5358
+      capacity_pct: 84.14
+      performances: 8
+    - week: "2003-08-17"
+      gross: 289775
+      attendance: 4538
+      capacity_pct: 81.44
+      performances: 7
+    - week: "2003-08-24"
+      gross: 338257
+      attendance: 5208
+      capacity_pct: 81.78
+      performances: 8
+    - week: "2003-08-31"
+      gross: 347931
+      attendance: 5316
+      capacity_pct: 83.48
+      performances: 8
+    - week: "2003-09-07"
+      gross: 288747
+      attendance: 4596
+      capacity_pct: 72.17
+      performances: 8
+    - week: "2003-09-14"
+      gross: 302068
+      attendance: 4831
+      capacity_pct: 75.86
+      performances: 8
+    - week: "2003-09-21"
+      gross: 336578
+      attendance: 5373
+      capacity_pct: 84.38
+      performances: 8
+    - week: "2003-09-28"
+      gross: 329839
+      attendance: 5241
+      capacity_pct: 82.3
+      performances: 8
+    - week: "2003-10-05"
+      gross: 343799
+      attendance: 5515
+      capacity_pct: 86.6
+      performances: 8
+    - week: "2003-10-12"
+      gross: 363239
+      attendance: 5089
+      capacity_pct: 79.92
+      performances: 8
+    - week: "2003-10-19"
+      gross: 346064
+      attendance: 4894
+      capacity_pct: 76.85
+      performances: 8
+    - week: "2003-10-26"
+      gross: 358890
+      attendance: 5060
+      capacity_pct: 79.46
+      performances: 8
+    - week: "2003-11-02"
+      gross: 317304
+      attendance: 4591
+      capacity_pct: 72.09
+      performances: 8
+    - week: "2003-11-09"
+      gross: 369712
+      attendance: 5186
+      capacity_pct: 81.44
+      performances: 8
+    - week: "2003-11-16"
+      gross: 335989
+      attendance: 4823
+      capacity_pct: 75.74
+      performances: 8
+    - week: "2003-11-23"
+      gross: 324176
+      attendance: 4589
+      capacity_pct: 72.06
+      performances: 8
+    - week: "2003-11-30"
+      gross: 398264
+      attendance: 5567
+      capacity_pct: 87.42
+      performances: 8
+    - week: "2003-12-07"
+      gross: 357252
+      attendance: 4966
+      capacity_pct: 77.98
+      performances: 8
+    - week: "2003-12-14"
+      gross: 353926
+      attendance: 4931
+      capacity_pct: 77.43
+      performances: 8
+    - week: "2003-12-21"
+      gross: 369776
+      attendance: 5193
+      capacity_pct: 81.55
+      performances: 8
+    - week: "2003-12-28"
+      gross: 468262
+      attendance: 6056
+      capacity_pct: 95.1
+      performances: 8
+    - week: "2004-01-04"
+      gross: 493129
+      attendance: 6300
+      capacity_pct: 98.93
+      performances: 8
+    - week: "2004-01-11"
+      gross: 403971
+      attendance: 6047
+      capacity_pct: 94.96
+      performances: 8
+    - week: "2004-01-18"
+      gross: 406894
+      attendance: 6110
+      capacity_pct: 95.95
+      performances: 8
+    - week: "2004-01-25"
+      gross: 370864
+      attendance: 5564
+      capacity_pct: 87.37
+      performances: 8
+    - week: "2004-02-01"
+      gross: 350578
+      attendance: 5284
+      capacity_pct: 82.98
+      performances: 8
+    - week: "2004-02-08"
+      gross: 354619
+      attendance: 5446
+      capacity_pct: 85.52
+      performances: 8
+    - week: "2004-02-15"
+      gross: 397212
+      attendance: 5679
+      capacity_pct: 89.18
+      performances: 8
+    - week: "2004-02-22"
+      gross: 400164
+      attendance: 6009
+      capacity_pct: 94.36
+      performances: 8
+    - week: "2004-02-29"
+      gross: 383387
+      attendance: 5649
+      capacity_pct: 88.71
+      performances: 8
+    - week: "2004-03-07"
+      gross: 376613
+      attendance: 5648
+      capacity_pct: 88.69
+      performances: 8
+    - week: "2004-03-14"
+      gross: 421330
+      attendance: 6283
+      capacity_pct: 98.67
+      performances: 8
+    - week: "2004-03-21"
+      gross: 418297
+      attendance: 6222
+      capacity_pct: 97.71
+      performances: 8
+    - week: "2004-03-28"
+      gross: 425377
+      attendance: 6246
+      capacity_pct: 98.08
+      performances: 8
+    - week: "2004-04-04"
+      gross: 390898
+      attendance: 5620
+      capacity_pct: 88.25
+      performances: 8
+    - week: "2004-04-11"
+      gross: 418246
+      attendance: 6072
+      capacity_pct: 95.35
+      performances: 8
+    - week: "2004-04-18"
+      gross: 384556
+      attendance: 5561
+      capacity_pct: 87.33
+      performances: 8
+    - week: "2004-04-25"
+      gross: 367695
+      attendance: 5326
+      capacity_pct: 83.64
+      performances: 8
+    - week: "2004-05-02"
+      gross: 336578
+      attendance: 4920
+      capacity_pct: 77.26
+      performances: 8
+    - week: "2004-05-09"
+      gross: 331809
+      attendance: 4798
+      capacity_pct: 75.35
+      performances: 8
+    - week: "2004-05-16"
+      gross: 388292
+      attendance: 5649
+      capacity_pct: 88.71
+      performances: 8
+    - week: "2004-05-23"
+      gross: 410559
+      attendance: 6068
+      capacity_pct: 95.29
+      performances: 8
+    - week: "2004-05-30"
+      gross: 413925
+      attendance: 6043
+      capacity_pct: 94.9
+      performances: 8
+    - week: "2004-06-06"
+      gross: 401423
+      attendance: 6095
+      capacity_pct: 95.71
+      performances: 8
+    - week: "2004-06-13"
+      gross: 446043
+      attendance: 6283
+      capacity_pct: 98.67
+      performances: 8
+    - week: "2004-06-20"
+      gross: 465745
+      attendance: 6322
+      capacity_pct: 99.28
+      performances: 8
+    - week: "2004-06-27"
+      gross: 458442
+      attendance: 6326
+      capacity_pct: 99.34
+      performances: 8
+    - week: "2004-07-04"
+      gross: 461806
+      attendance: 6256
+      capacity_pct: 98.24
+      performances: 8
+    - week: "2004-07-11"
+      gross: 469220
+      attendance: 6320
+      capacity_pct: 99.25
+      performances: 8
+    - week: "2004-07-18"
+      gross: 480750
+      attendance: 6346
+      capacity_pct: 99.65
+      performances: 8
+    - week: "2004-07-25"
+      gross: 483508
+      attendance: 6355
+      capacity_pct: 99.8
+      performances: 8
+    - week: "2004-08-01"
+      gross: 488695
+      attendance: 6334
+      capacity_pct: 99.47
+      performances: 8
+    - week: "2004-08-08"
+      gross: 496711
+      attendance: 6341
+      capacity_pct: 99.58
+      performances: 8
+    - week: "2004-08-15"
+      gross: 501136
+      attendance: 6340
+      capacity_pct: 99.56
+      performances: 8
+    - week: "2004-08-22"
+      gross: 502779
+      attendance: 6351
+      capacity_pct: 99.73
+      performances: 8
+    - week: "2004-08-29"
+      gross: 495218
+      attendance: 6343
+      capacity_pct: 99.61
+      performances: 8
+    - week: "2004-09-05"
+      gross: 425084
+      attendance: 5544
+      capacity_pct: 87.06
+      performances: 8
+    - week: "2004-09-12"
+      gross: 498144
+      attendance: 6326
+      capacity_pct: 99.34
+      performances: 8
+    - week: "2004-09-19"
+      gross: 489977
+      attendance: 6300
+      capacity_pct: 98.93
+      performances: 8
+    - week: "2004-09-26"
+      gross: 496435
+      attendance: 6329
+      capacity_pct: 99.39
+      performances: 8
+    - week: "2004-10-03"
+      gross: 495395
+      attendance: 6347
+      capacity_pct: 99.67
+      performances: 8
+    - week: "2004-10-10"
+      gross: 498969
+      attendance: 6342
+      capacity_pct: 99.59
+      performances: 8
+    - week: "2004-10-17"
+      gross: 502367
+      attendance: 6348
+      capacity_pct: 99.69
+      performances: 8
+    - week: "2004-10-24"
+      gross: 500641
+      attendance: 6358
+      capacity_pct: 99.84
+      performances: 8
+    - week: "2004-10-31"
+      gross: 492444
+      attendance: 6223
+      capacity_pct: 97.72
+      performances: 8
+    - week: "2004-11-07"
+      gross: 495525
+      attendance: 6227
+      capacity_pct: 97.79
+      performances: 8
+    - week: "2004-11-14"
+      gross: 480654
+      attendance: 6350
+      capacity_pct: 99.72
+      performances: 8
+    - week: "2004-11-21"
+      gross: 510313
+      attendance: 6346
+      capacity_pct: 99.65
+      performances: 8
+    - week: "2004-11-28"
+      gross: 520332
+      attendance: 6365
+      capacity_pct: 99.95
+      performances: 8
+    - week: "2004-12-05"
+      gross: 512712
+      attendance: 6357
+      capacity_pct: 99.83
+      performances: 8
+    - week: "2004-12-12"
+      gross: 509121
+      attendance: 6355
+      capacity_pct: 99.8
+      performances: 8
+    - week: "2004-12-19"
+      gross: 511945
+      attendance: 6351
+      capacity_pct: 99.73
+      performances: 8
+    - week: "2004-12-26"
+      gross: 547332
+      attendance: 6368
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2005-01-02"
+      gross: 553077
+      attendance: 6368
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2005-01-09"
+      gross: 514456
+      attendance: 6278
+      capacity_pct: 98.59
+      performances: 8
+    - week: "2005-01-16"
+      gross: 512469
+      attendance: 6287
+      capacity_pct: 98.73
+      performances: 8
+    - week: "2005-01-23"
+      gross: 482326
+      attendance: 6115
+      capacity_pct: 96.03
+      performances: 8
+    - week: "2005-01-30"
+      gross: 484447
+      attendance: 6109
+      capacity_pct: 95.93
+      performances: 8
+    - week: "2005-02-06"
+      gross: 430043
+      attendance: 5651
+      capacity_pct: 88.74
+      performances: 8
+    - week: "2005-02-13"
+      gross: 451082
+      attendance: 5810
+      capacity_pct: 91.24
+      performances: 8
+    - week: "2005-02-20"
+      gross: 492341
+      attendance: 6265
+      capacity_pct: 98.38
+      performances: 8
+    - week: "2005-02-27"
+      gross: 489837
+      attendance: 6304
+      capacity_pct: 98.99
+      performances: 8
+    - week: "2005-03-06"
+      gross: 446805
+      attendance: 5782
+      capacity_pct: 90.8
+      performances: 8
+    - week: "2005-03-13"
+      gross: 481608
+      attendance: 6313
+      capacity_pct: 99.14
+      performances: 8
+    - week: "2005-03-20"
+      gross: 497020
+      attendance: 6360
+      capacity_pct: 99.87
+      performances: 8
+    - week: "2005-03-27"
+      gross: 521393
+      attendance: 6354
+      capacity_pct: 99.78
+      performances: 8
+    - week: "2005-04-03"
+      gross: 511632
+      attendance: 6345
+      capacity_pct: 99.64
+      performances: 8
+    - week: "2005-04-10"
+      gross: 470724
+      attendance: 6096
+      capacity_pct: 95.73
+      performances: 8
+    - week: "2005-04-17"
+      gross: 472120
+      attendance: 6138
+      capacity_pct: 96.39
+      performances: 8
+    - week: "2005-04-24"
+      gross: 460653
+      attendance: 5962
+      capacity_pct: 93.62
+      performances: 8
+    - week: "2005-05-01"
+      gross: 453759
+      attendance: 5892
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2005-05-08"
+      gross: 463458
+      attendance: 6156
+      capacity_pct: 96.67
+      performances: 8
+    - week: "2005-05-15"
+      gross: 459604
+      attendance: 6247
+      capacity_pct: 98.1
+      performances: 8
+    - week: "2005-05-22"
+      gross: 492344
+      attendance: 6350
+      capacity_pct: 99.72
+      performances: 8
+    - week: "2005-05-29"
+      gross: 488007
+      attendance: 6222
+      capacity_pct: 97.71
+      performances: 8
+    - week: "2005-06-05"
+      gross: 431305
+      attendance: 5892
+      capacity_pct: 92.53
+      performances: 8
+    - week: "2005-06-12"
+      gross: 484308
+      attendance: 6321
+      capacity_pct: 99.26
+      performances: 8
+    - week: "2005-06-19"
+      gross: 478142
+      attendance: 6198
+      capacity_pct: 97.33
+      performances: 8
+    - week: "2005-06-26"
+      gross: 490614
+      attendance: 6294
+      capacity_pct: 98.84
+      performances: 8
+    - week: "2005-07-03"
+      gross: 465188
+      attendance: 6225
+      capacity_pct: 97.75
+      performances: 8
+    - week: "2005-07-10"
+      gross: 452018
+      attendance: 5982
+      capacity_pct: 93.94
+      performances: 8
+    - week: "2005-07-17"
+      gross: 458344
+      attendance: 5953
+      capacity_pct: 93.48
+      performances: 8
+    - week: "2005-07-24"
+      gross: 467749
+      attendance: 6081
+      capacity_pct: 95.49
+      performances: 8
+    - week: "2005-07-31"
+      gross: 461809
+      attendance: 6036
+      capacity_pct: 94.79
+      performances: 8
+    - week: "2005-08-07"
+      gross: 469495
+      attendance: 6081
+      capacity_pct: 95.49
+      performances: 8
+    - week: "2005-08-14"
+      gross: 482835
+      attendance: 6234
+      capacity_pct: 97.9
+      performances: 8
+    - week: "2005-08-21"
+      gross: 472553
+      attendance: 6184
+      capacity_pct: 97.11
+      performances: 8
+    - week: "2005-08-28"
+      gross: 438271
+      attendance: 6159
+      capacity_pct: 96.72
+      performances: 8
+    - week: "2005-09-04"
+      gross: 444703
+      attendance: 6170
+      capacity_pct: 96.89
+      performances: 8
+    - week: "2005-09-11"
+      gross: 362314
+      attendance: 5074
+      capacity_pct: 79.68
+      performances: 8
+    - week: "2005-09-18"
+      gross: 419119
+      attendance: 5816
+      capacity_pct: 91.33
+      performances: 8
+    - week: "2005-09-25"
+      gross: 428075
+      attendance: 6049
+      capacity_pct: 94.99
+      performances: 8
+    - week: "2005-10-02"
+      gross: 418002
+      attendance: 5830
+      capacity_pct: 91.55
+      performances: 8
+    - week: "2005-10-09"
+      gross: 454512
+      attendance: 6130
+      capacity_pct: 96.26
+      performances: 8
+    - week: "2005-10-16"
+      gross: 420380
+      attendance: 5468
+      capacity_pct: 85.87
+      performances: 8
+    - week: "2005-10-23"
+      gross: 442830
+      attendance: 5710
+      capacity_pct: 89.67
+      performances: 8
+    - week: "2005-10-30"
+      gross: 367822
+      attendance: 5139
+      capacity_pct: 80.7
+      performances: 8
+    - week: "2005-11-06"
+      gross: 390642
+      attendance: 5124
+      capacity_pct: 80.46
+      performances: 8
+    - week: "2005-11-13"
+      gross: 438809
+      attendance: 5808
+      capacity_pct: 91.21
+      performances: 8
+    - week: "2005-11-20"
+      gross: 403804
+      attendance: 5510
+      capacity_pct: 86.53
+      performances: 8
+    - week: "2005-11-27"
+      gross: 485021
+      attendance: 6084
+      capacity_pct: 95.54
+      performances: 8
+    - week: "2005-12-04"
+      gross: 400872
+      attendance: 5309
+      capacity_pct: 83.37
+      performances: 8
+    - week: "2005-12-11"
+      gross: 433923
+      attendance: 5800
+      capacity_pct: 91.08
+      performances: 8
+    - week: "2005-12-18"
+      gross: 422445
+      attendance: 5582
+      capacity_pct: 87.66
+      performances: 8
+    - week: "2005-12-25"
+      gross: 434046
+      attendance: 5549
+      capacity_pct: 87.14
+      performances: 8
+    - week: "2006-01-01"
+      gross: 553735
+      attendance: 6368
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2006-01-08"
+      gross: 471746
+      attendance: 6235
+      capacity_pct: 97.91
+      performances: 8
+    - week: "2006-01-15"
+      gross: 465439
+      attendance: 6298
+      capacity_pct: 98.9
+      performances: 8
+    - week: "2006-01-22"
+      gross: 414431
+      attendance: 5784
+      capacity_pct: 90.83
+      performances: 8
+    - week: "2006-01-29"
+      gross: 407682
+      attendance: 5693
+      capacity_pct: 89.4
+      performances: 8
+    - week: "2006-02-05"
+      gross: 372636
+      attendance: 5773
+      capacity_pct: 90.66
+      performances: 8
+    - week: "2006-02-12"
+      gross: 385215
+      attendance: 5327
+      capacity_pct: 83.65
+      performances: 8
+    - week: "2006-02-19"
+      gross: 468633
+      attendance: 6245
+      capacity_pct: 98.07
+      performances: 8
+    - week: "2006-02-26"
+      gross: 443109
+      attendance: 6248
+      capacity_pct: 98.12
+      performances: 8
+    - week: "2006-03-05"
+      gross: 390128
+      attendance: 5575
+      capacity_pct: 87.55
+      performances: 8
+    - week: "2006-03-12"
+      gross: 424152
+      attendance: 6071
+      capacity_pct: 95.34
+      performances: 8
+    - week: "2006-03-19"
+      gross: 449688
+      attendance: 6295
+      capacity_pct: 98.85
+      performances: 8
+    - week: "2006-03-26"
+      gross: 462364
+      attendance: 6339
+      capacity_pct: 99.54
+      performances: 8
+    - week: "2006-04-02"
+      gross: 440689
+      attendance: 6047
+      capacity_pct: 94.96
+      performances: 8
+    - week: "2006-04-09"
+      gross: 381705
+      attendance: 5234
+      capacity_pct: 82.19
+      performances: 8
+    - week: "2006-04-16"
+      gross: 460719
+      attendance: 6063
+      capacity_pct: 95.21
+      performances: 8
+    - week: "2006-04-23"
+      gross: 428905
+      attendance: 5786
+      capacity_pct: 90.86
+      performances: 8
+    - week: "2006-04-30"
+      gross: 356252
+      attendance: 4892
+      capacity_pct: 76.82
+      performances: 8
+    - week: "2006-05-07"
+      gross: 341803
+      attendance: 4694
+      capacity_pct: 73.71
+      performances: 8
+    - week: "2006-05-14"
+      gross: 361625
+      attendance: 5134
+      capacity_pct: 80.62
+      performances: 8
+    - week: "2006-05-21"
+      gross: 430285
+      attendance: 6126
+      capacity_pct: 96.2
+      performances: 8
+    - week: "2006-05-28"
+      gross: 418905
+      attendance: 5992
+      capacity_pct: 94.1
+      performances: 8
+    - week: "2006-06-04"
+      gross: 377897
+      attendance: 5627
+      capacity_pct: 88.36
+      performances: 8
+    - week: "2006-06-11"
+      gross: 392104
+      attendance: 5767
+      capacity_pct: 90.56
+      performances: 8
+    - week: "2006-06-18"
+      gross: 421276
+      attendance: 6045
+      capacity_pct: 94.93
+      performances: 8
+    - week: "2006-06-25"
+      gross: 433852
+      attendance: 6044
+      capacity_pct: 94.91
+      performances: 8
+    - week: "2006-07-02"
+      gross: 426047
+      attendance: 6211
+      capacity_pct: 97.53
+      performances: 8
+    - week: "2006-07-09"
+      gross: 397738
+      attendance: 5953
+      capacity_pct: 93.48
+      performances: 8
+    - week: "2006-07-16"
+      gross: 418091
+      attendance: 5993
+      capacity_pct: 94.11
+      performances: 8
+    - week: "2006-07-23"
+      gross: 416106
+      attendance: 6129
+      capacity_pct: 96.25
+      performances: 8
+    - week: "2006-07-30"
+      gross: 429307
+      attendance: 6213
+      capacity_pct: 97.57
+      performances: 8
+    - week: "2006-08-06"
+      gross: 413560
+      attendance: 5987
+      capacity_pct: 94.02
+      performances: 8
+    - week: "2006-08-13"
+      gross: 427307
+      attendance: 6025
+      capacity_pct: 94.61
+      performances: 8
+    - week: "2006-08-20"
+      gross: 417580
+      attendance: 6116
+      capacity_pct: 96.04
+      performances: 8
+    - week: "2006-08-27"
+      gross: 413985
+      attendance: 6182
+      capacity_pct: 97.08
+      performances: 8
+    - week: "2006-09-03"
+      gross: 440202
+      attendance: 6296
+      capacity_pct: 98.87
+      performances: 8
+    - week: "2006-09-10"
+      gross: 322832
+      attendance: 4911
+      capacity_pct: 77.12
+      performances: 8
+    - week: "2006-09-17"
+      gross: 361579
+      attendance: 5283
+      capacity_pct: 82.96
+      performances: 8
+    - week: "2006-09-24"
+      gross: 349995
+      attendance: 5336
+      capacity_pct: 83.79
+      performances: 8
+    - week: "2006-10-01"
+      gross: 372157
+      attendance: 5591
+      capacity_pct: 87.8
+      performances: 8
+    - week: "2006-10-08"
+      gross: 399449
+      attendance: 5541
+      capacity_pct: 87.01
+      performances: 8
+    - week: "2006-10-15"
+      gross: 410388
+      attendance: 5922
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2006-10-22"
+      gross: 409653
+      attendance: 5896
+      capacity_pct: 92.59
+      performances: 8
+    - week: "2006-10-29"
+      gross: 388509
+      attendance: 5566
+      capacity_pct: 87.41
+      performances: 8
+    - week: "2006-11-05"
+      gross: 317607
+      attendance: 4382
+      capacity_pct: 68.81
+      performances: 8
+    - week: "2006-11-12"
+      gross: 385333
+      attendance: 5303
+      capacity_pct: 83.28
+      performances: 8
+    - week: "2006-11-19"
+      gross: 341030
+      attendance: 5081
+      capacity_pct: 79.79
+      performances: 8
+    - week: "2006-11-26"
+      gross: 463248
+      attendance: 6058
+      capacity_pct: 95.13
+      performances: 8
+    - week: "2006-12-03"
+      gross: 355492
+      attendance: 5160
+      capacity_pct: 81.03
+      performances: 8
+    - week: "2006-12-10"
+      gross: 364742
+      attendance: 5270
+      capacity_pct: 82.76
+      performances: 8
+    - week: "2006-12-17"
+      gross: 362619
+      attendance: 5205
+      capacity_pct: 81.74
+      performances: 8
+    - week: "2006-12-24"
+      gross: 415861
+      attendance: 4960
+      capacity_pct: 89.02
+      performances: 7
+    - week: "2006-12-31"
+      gross: 665181
+      attendance: 7144
+      capacity_pct: 99.72
+      performances: 9
+    - week: "2007-01-07"
+      gross: 434610
+      attendance: 6195
+      capacity_pct: 97.28
+      performances: 8
+    - week: "2007-01-14"
+      gross: 422352
+      attendance: 6163
+      capacity_pct: 96.78
+      performances: 8
+    - week: "2007-01-21"
+      gross: 362933
+      attendance: 5552
+      capacity_pct: 87.19
+      performances: 8
+    - week: "2007-01-28"
+      gross: 363862
+      attendance: 5409
+      capacity_pct: 84.94
+      performances: 8
+    - week: "2007-02-04"
+      gross: 296720
+      attendance: 4684
+      capacity_pct: 73.56
+      performances: 8
+    - week: "2007-02-11"
+      gross: 332656
+      attendance: 4916
+      capacity_pct: 77.2
+      performances: 8
+    - week: "2007-02-18"
+      gross: 412760
+      attendance: 5626
+      capacity_pct: 88.35
+      performances: 8
+    - week: "2007-02-25"
+      gross: 408727
+      attendance: 6038
+      capacity_pct: 94.82
+      performances: 8
+    - week: "2007-03-04"
+      gross: 318516
+      attendance: 4820
+      capacity_pct: 75.69
+      performances: 8
+    - week: "2007-03-11"
+      gross: 370293
+      attendance: 5493
+      capacity_pct: 86.26
+      performances: 8
+    - week: "2007-03-18"
+      gross: 349841
+      attendance: 5177
+      capacity_pct: 81.3
+      performances: 8
+    - week: "2007-03-25"
+      gross: 373086
+      attendance: 5355
+      capacity_pct: 84.09
+      performances: 8
+    - week: "2007-04-01"
+      gross: 384735
+      attendance: 5584
+      capacity_pct: 87.69
+      performances: 8
+    - week: "2007-04-08"
+      gross: 421108
+      attendance: 5952
+      capacity_pct: 93.47
+      performances: 8
+    - week: "2007-04-15"
+      gross: 382568
+      attendance: 5738
+      capacity_pct: 90.11
+      performances: 8
+    - week: "2007-04-22"
+      gross: 337656
+      attendance: 4929
+      capacity_pct: 77.4
+      performances: 8
+    - week: "2007-04-29"
+      gross: 318002
+      attendance: 4737
+      capacity_pct: 74.39
+      performances: 8
+    - week: "2007-05-06"
+      gross: 314840
+      attendance: 4415
+      capacity_pct: 69.33
+      performances: 8
+    - week: "2007-05-13"
+      gross: 311297
+      attendance: 4449
+      capacity_pct: 69.86
+      performances: 8
+    - week: "2007-05-20"
+      gross: 377892
+      attendance: 5351
+      capacity_pct: 84.03
+      performances: 8
+    - week: "2007-05-27"
+      gross: 370757
+      attendance: 5221
+      capacity_pct: 81.99
+      performances: 8
+    - week: "2007-06-03"
+      gross: 284504
+      attendance: 4177
+      capacity_pct: 65.59
+      performances: 8
+    - week: "2007-06-10"
+      gross: 323357
+      attendance: 4821
+      capacity_pct: 75.71
+      performances: 8
+    - week: "2007-06-17"
+      gross: 338581
+      attendance: 5023
+      capacity_pct: 78.88
+      performances: 8
+    - week: "2007-06-24"
+      gross: 385292
+      attendance: 5505
+      capacity_pct: 86.45
+      performances: 8
+    - week: "2007-07-01"
+      gross: 378310
+      attendance: 5697
+      capacity_pct: 89.46
+      performances: 8
+    - week: "2007-07-08"
+      gross: 386244
+      attendance: 5966
+      capacity_pct: 93.69
+      performances: 8
+    - week: "2007-07-15"
+      gross: 380003
+      attendance: 5585
+      capacity_pct: 87.7
+      performances: 8
+    - week: "2007-07-22"
+      gross: 386063
+      attendance: 5801
+      capacity_pct: 91.1
+      performances: 8
+    - week: "2007-07-29"
+      gross: 387883
+      attendance: 5100
+      capacity_pct: 80.09
+      performances: 8
+    - week: "2007-08-05"
+      gross: 415921
+      attendance: 5549
+      capacity_pct: 87.14
+      performances: 8
+    - week: "2007-08-12"
+      gross: 417136
+      attendance: 5622
+      capacity_pct: 88.29
+      performances: 8
+    - week: "2007-08-19"
+      gross: 398512
+      attendance: 5380
+      capacity_pct: 84.48
+      performances: 8
+    - week: "2007-08-26"
+      gross: 376236
+      attendance: 5230
+      capacity_pct: 82.13
+      performances: 8
+    - week: "2007-09-02"
+      gross: 414826
+      attendance: 5836
+      capacity_pct: 91.65
+      performances: 8
+    - week: "2007-09-09"
+      gross: 233515
+      attendance: 3569
+      capacity_pct: 56.05
+      performances: 8
+    - week: "2007-09-16"
+      gross: 295263
+      attendance: 5314
+      capacity_pct: 83.45
+      performances: 8
+    - week: "2007-09-23"
+      gross: 298137
+      attendance: 4836
+      capacity_pct: 75.94
+      performances: 8
+    - week: "2007-09-30"
+      gross: 312184
+      attendance: 4615
+      capacity_pct: 72.47
+      performances: 8
+    - week: "2007-10-07"
+      gross: 350869
+      attendance: 4836
+      capacity_pct: 75.94
+      performances: 8
+    - week: "2007-10-14"
+      gross: 352004
+      attendance: 4978
+      capacity_pct: 78.17
+      performances: 8
+    - week: "2007-10-21"
+      gross: 359211
+      attendance: 5072
+      capacity_pct: 79.65
+      performances: 8
+    - week: "2007-10-28"
+      gross: 329207
+      attendance: 4978
+      capacity_pct: 78.17
+      performances: 8
+    - week: "2007-11-04"
+      gross: 321143
+      attendance: 4940
+      capacity_pct: 77.58
+      performances: 8
+    - week: "2007-11-11"
+      gross: 156342
+      attendance: 2554
+      capacity_pct: 80.21
+      performances: 4
+    - week: "2007-11-18"
+      gross: 0
+      attendance: 0
+      capacity_pct: 0.0
+      performances: 0
+    - week: "2007-11-25"
+      gross: 0
+      attendance: 0
+      capacity_pct: 0.0
+      performances: 0
+    - week: "2007-12-02"
+      gross: 191343
+      attendance: 2606
+      capacity_pct: 54.56
+      performances: 6
+    - week: "2007-12-09"
+      gross: 262691
+      attendance: 4026
+      capacity_pct: 63.22
+      performances: 8
+    - week: "2007-12-16"
+      gross: 275989
+      attendance: 4255
+      capacity_pct: 66.82
+      performances: 8
+    - week: "2007-12-23"
+      gross: 320705
+      attendance: 4134
+      capacity_pct: 64.92
+      performances: 8
+    - week: "2007-12-30"
+      gross: 597902
+      attendance: 6829
+      capacity_pct: 95.32
+      performances: 9
+    - week: "2008-01-06"
+      gross: 338178
+      attendance: 4580
+      capacity_pct: 82.2
+      performances: 7
+    - week: "2008-01-13"
+      gross: 367582
+      attendance: 5467
+      capacity_pct: 85.85
+      performances: 8
+    - week: "2008-01-20"
+      gross: 360921
+      attendance: 5341
+      capacity_pct: 83.87
+      performances: 8
+    - week: "2008-01-27"
+      gross: 291067
+      attendance: 4526
+      capacity_pct: 71.07
+      performances: 8
+    - week: "2008-02-03"
+      gross: 233724
+      attendance: 3800
+      capacity_pct: 59.67
+      performances: 8
+    - week: "2008-02-10"
+      gross: 290751
+      attendance: 4505
+      capacity_pct: 70.74
+      performances: 8
+    - week: "2008-02-17"
+      gross: 389728
+      attendance: 5486
+      capacity_pct: 86.15
+      performances: 8
+    - week: "2008-02-24"
+      gross: 335387
+      attendance: 5311
+      capacity_pct: 83.4
+      performances: 8
+    - week: "2008-03-02"
+      gross: 281303
+      attendance: 4842
+      capacity_pct: 76.04
+      performances: 8
+    - week: "2008-03-09"
+      gross: 284276
+      attendance: 4579
+      capacity_pct: 71.91
+      performances: 8
+    - week: "2008-03-16"
+      gross: 340095
+      attendance: 5185
+      capacity_pct: 81.42
+      performances: 8
+    - week: "2008-03-23"
+      gross: 421559
+      attendance: 6058
+      capacity_pct: 95.13
+      performances: 8
+    - week: "2008-03-30"
+      gross: 414520
+      attendance: 5855
+      capacity_pct: 91.94
+      performances: 8
+    - week: "2008-04-06"
+      gross: 298019
+      attendance: 4900
+      capacity_pct: 76.95
+      performances: 8
+    - week: "2008-04-13"
+      gross: 281329
+      attendance: 4463
+      capacity_pct: 70.08
+      performances: 8
+    - week: "2008-04-20"
+      gross: 261788
+      attendance: 4102
+      capacity_pct: 64.42
+      performances: 8
+    - week: "2008-04-27"
+      gross: 293999
+      attendance: 4758
+      capacity_pct: 74.72
+      performances: 8
+    - week: "2008-05-04"
+      gross: 253877
+      attendance: 4207
+      capacity_pct: 66.06
+      performances: 8
+    - week: "2008-05-11"
+      gross: 218791
+      attendance: 3528
+      capacity_pct: 55.4
+      performances: 8
+    - week: "2008-05-18"
+      gross: 319510
+      attendance: 4957
+      capacity_pct: 77.84
+      performances: 8
+    - week: "2008-05-25"
+      gross: 331361
+      attendance: 5148
+      capacity_pct: 80.84
+      performances: 8
+    - week: "2008-06-01"
+      gross: 276130
+      attendance: 4227
+      capacity_pct: 66.38
+      performances: 8
+    - week: "2008-06-08"
+      gross: 263089
+      attendance: 4199
+      capacity_pct: 65.94
+      performances: 8
+    - week: "2008-06-15"
+      gross: 262434
+      attendance: 4263
+      capacity_pct: 66.94
+      performances: 8
+    - week: "2008-06-22"
+      gross: 301602
+      attendance: 4774
+      capacity_pct: 74.97
+      performances: 8
+    - week: "2008-06-29"
+      gross: 291207
+      attendance: 4313
+      capacity_pct: 67.73
+      performances: 8
+    - week: "2008-07-06"
+      gross: 324376
+      attendance: 5287
+      capacity_pct: 83.02
+      performances: 8
+    - week: "2008-07-13"
+      gross: 294265
+      attendance: 4731
+      capacity_pct: 74.29
+      performances: 8
+    - week: "2008-07-20"
+      gross: 315963
+      attendance: 5318
+      capacity_pct: 83.51
+      performances: 8
+    - week: "2008-07-27"
+      gross: 317522
+      attendance: 4907
+      capacity_pct: 77.06
+      performances: 8
+    - week: "2008-08-03"
+      gross: 333060
+      attendance: 5161
+      capacity_pct: 81.05
+      performances: 8
+    - week: "2008-08-10"
+      gross: 326979
+      attendance: 5053
+      capacity_pct: 79.35
+      performances: 8
+    - week: "2008-08-17"
+      gross: 324180
+      attendance: 4910
+      capacity_pct: 77.1
+      performances: 8
+    - week: "2008-08-24"
+      gross: 319127
+      attendance: 4894
+      capacity_pct: 76.85
+      performances: 8
+    - week: "2008-08-31"
+      gross: 357071
+      attendance: 5321
+      capacity_pct: 83.56
+      performances: 8
+    - week: "2008-09-07"
+      gross: 237760
+      attendance: 4562
+      capacity_pct: 71.64
+      performances: 8
+    - week: "2008-09-14"
+      gross: 275948
+      attendance: 5175
+      capacity_pct: 81.27
+      performances: 8
+    - week: "2008-09-21"
+      gross: 293068
+      attendance: 4724
+      capacity_pct: 74.18
+      performances: 8
+    - week: "2008-09-28"
+      gross: 276047
+      attendance: 4575
+      capacity_pct: 71.84
+      performances: 8
+    - week: "2008-10-05"
+      gross: 248279
+      attendance: 4070
+      capacity_pct: 63.91
+      performances: 8
+    - week: "2008-10-12"
+      gross: 334790
+      attendance: 5104
+      capacity_pct: 80.15
+      performances: 8
+    - week: "2008-10-19"
+      gross: 302304
+      attendance: 4661
+      capacity_pct: 73.19
+      performances: 8
+    - week: "2008-10-26"
+      gross: 303309
+      attendance: 4637
+      capacity_pct: 72.82
+      performances: 8
+    - week: "2008-11-02"
+      gross: 203230
+      attendance: 3514
+      capacity_pct: 55.18
+      performances: 8
+    - week: "2008-11-09"
+      gross: 262480
+      attendance: 4399
+      capacity_pct: 69.08
+      performances: 8
+    - week: "2008-11-16"
+      gross: 257593
+      attendance: 4449
+      capacity_pct: 69.86
+      performances: 8
+    - week: "2008-11-23"
+      gross: 226322
+      attendance: 3930
+      capacity_pct: 61.71
+      performances: 8
+    - week: "2008-11-30"
+      gross: 305855
+      attendance: 4240
+      capacity_pct: 66.58
+      performances: 8
+    - week: "2008-12-07"
+      gross: 267568
+      attendance: 4360
+      capacity_pct: 68.47
+      performances: 8
+    - week: "2008-12-14"
+      gross: 258640
+      attendance: 4409
+      capacity_pct: 69.24
+      performances: 8
+    - week: "2008-12-21"
+      gross: 311379
+      attendance: 5068
+      capacity_pct: 79.59
+      performances: 8
+    - week: "2008-12-28"
+      gross: 451722
+      attendance: 5644
+      capacity_pct: 88.63
+      performances: 8
+    - week: "2009-01-04"
+      gross: 453119
+      attendance: 5746
+      capacity_pct: 90.23
+      performances: 8
+    - week: "2009-01-11"
+      gross: 321533
+      attendance: 5694
+      capacity_pct: 89.42
+      performances: 8
+    - week: "2009-01-18"
+      gross: 319716
+      attendance: 5359
+      capacity_pct: 84.16
+      performances: 8
+    - week: "2009-01-25"
+      gross: 247179
+      attendance: 4417
+      capacity_pct: 69.36
+      performances: 8
+    - week: "2009-02-01"
+      gross: 191418
+      attendance: 3604
+      capacity_pct: 56.6
+      performances: 8
+    - week: "2009-02-08"
+      gross: 236737
+      attendance: 4306
+      capacity_pct: 67.62
+      performances: 8
+    - week: "2009-02-15"
+      gross: 347043
+      attendance: 5101
+      capacity_pct: 80.1
+      performances: 8
+    - week: "2009-02-22"
+      gross: 321544
+      attendance: 5426
+      capacity_pct: 85.21
+      performances: 8
+    - week: "2009-03-01"
+      gross: 249123
+      attendance: 4542
+      capacity_pct: 71.33
+      performances: 8
+    - week: "2009-03-08"
+      gross: 227059
+      attendance: 4150
+      capacity_pct: 65.17
+      performances: 8
+    - week: "2009-03-15"
+      gross: 296972
+      attendance: 4872
+      capacity_pct: 76.51
+      performances: 8
+    - week: "2009-03-22"
+      gross: 332180
+      attendance: 5410
+      capacity_pct: 84.96
+      performances: 8
+    - week: "2009-03-29"
+      gross: 285394
+      attendance: 4661
+      capacity_pct: 73.19
+      performances: 8
+    - week: "2009-04-05"
+      gross: 246425
+      attendance: 4118
+      capacity_pct: 64.67
+      performances: 8
+    - week: "2009-04-12"
+      gross: 347579
+      attendance: 5514
+      capacity_pct: 86.59
+      performances: 8
+    - week: "2009-04-19"
+      gross: 322213
+      attendance: 5282
+      capacity_pct: 82.95
+      performances: 8
+    - week: "2009-04-26"
+      gross: 236576
+      attendance: 4156
+      capacity_pct: 65.26
+      performances: 8
+    - week: "2009-05-03"
+      gross: 205001
+      attendance: 3598
+      capacity_pct: 56.5
+      performances: 8
+    - week: "2009-05-10"
+      gross: 177736
+      attendance: 3082
+      capacity_pct: 48.4
+      performances: 8
+    - week: "2009-05-17"
+      gross: 243118
+      attendance: 4259
+      capacity_pct: 66.88
+      performances: 8
+    - week: "2009-05-24"
+      gross: 290542
+      attendance: 4878
+      capacity_pct: 76.6
+      performances: 8
+    - week: "2009-05-31"
+      gross: 242406
+      attendance: 3897
+      capacity_pct: 61.2
+      performances: 8
+    - week: "2009-06-07"
+      gross: 225561
+      attendance: 3521
+      capacity_pct: 55.29
+      performances: 8
+    - week: "2009-06-14"
+      gross: 275220
+      attendance: 4297
+      capacity_pct: 67.48
+      performances: 8
+    - week: "2009-06-21"
+      gross: 291806
+      attendance: 4619
+      capacity_pct: 72.53
+      performances: 8
+    - week: "2009-06-28"
+      gross: 335712
+      attendance: 5366
+      capacity_pct: 84.27
+      performances: 8
+    - week: "2009-07-05"
+      gross: 318640
+      attendance: 4956
+      capacity_pct: 77.83
+      performances: 8
+    - week: "2009-07-12"
+      gross: 336986
+      attendance: 4843
+      capacity_pct: 76.05
+      performances: 8
+    - week: "2009-07-19"
+      gross: 340324
+      attendance: 4726
+      capacity_pct: 74.21
+      performances: 8
+    - week: "2009-07-26"
+      gross: 361778
+      attendance: 4938
+      capacity_pct: 77.54
+      performances: 8
+    - week: "2009-08-02"
+      gross: 410259
+      attendance: 5334
+      capacity_pct: 83.76
+      performances: 8
+    - week: "2009-08-09"
+      gross: 422513
+      attendance: 5500
+      capacity_pct: 86.37
+      performances: 8
+    - week: "2009-08-16"
+      gross: 430303
+      attendance: 5659
+      capacity_pct: 88.87
+      performances: 8
+    - week: "2009-08-23"
+      gross: 454132
+      attendance: 5952
+      capacity_pct: 93.47
+      performances: 8
+    - week: "2009-08-30"
+      gross: 456768
+      attendance: 5923
+      capacity_pct: 93.01
+      performances: 8
+    - week: "2009-09-06"
+      gross: 498339
+      attendance: 6126
+      capacity_pct: 96.2
+      performances: 8
+    - week: "2009-09-13"
+      gross: 477496
+      attendance: 6170
+      capacity_pct: 96.89
+      performances: 8
+wikipedia:
+  title: "Avenue Q"
+  url: "https://en.wikipedia.org/wiki/Avenue_Q"
+  pageid: 778916
+  match_score: 9
+  summary: "Avenue Q is a musical comedy featuring puppets and human actors with music and lyrics by Robert Lopez and Jeff Marx and a book by Jeff Whitty. It won Best Musical, Book, and Score at the 2004 Tony Awards. The show's format is a parody of Sesame Street, but its content involves adult-oriented themes. It has been praised for its approach to themes of racism, homosexuality and internet pornography.\nThe musical premiered off-Broadway in 2003 at the Vineyard Theatre, co-produced by the Vineyard Theatre and The New Group. In July of that same year, the show moved to the John Golden Theatre on Broadway, where it ran until 2009, playing for over 2,500 performances. It transferred to the off-Broadway New World Stages within weeks of ending its Broadway run, where it played until 2019; together, the two productions played 6,569 performances. Major productions have been staged in Las Vegas and the West End, and the musical has been staged and toured in several countries around the world. A school-friendly script has been produced.\nThe principal cast includes four puppeteers and three human actors. The puppet characters, Princeton, Kate, Nicky, and others, are played by the unconcealed …"
+  plot: "The show is set on a Sesame Street-like \"outer-outer borough\" of New York City."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Avenue Q
 
 *Original musical · opened 31 July 2003 at the John Golden Theatre, New York*
+
+## Summary
+
+Avenue Q is a musical comedy featuring puppets and human actors with music and lyrics by Robert Lopez and Jeff Marx and a book by Jeff Whitty. It won Best Musical, Book, and Score at the 2004 Tony Awards. The show's format is a parody of Sesame Street, but its content involves adult-oriented themes. It has been praised for its approach to themes of racism, homosexuality and internet pornography.
+The musical premiered off-Broadway in 2003 at the Vineyard Theatre, co-produced by the Vineyard Theatre and The New Group. In July of that same year, the show moved to the John Golden Theatre on Broadway, where it ran until 2009, playing for over 2,500 performances. It transferred to the off-Broadway New World Stages within weeks of ending its Broadway run, where it played until 2019; together, the two productions played 6,569 performances. Major productions have been staged in Las Vegas and the West End, and the musical has been staged and toured in several countries around the world. A school-friendly script has been produced.
+The principal cast includes four puppeteers and three human actors. The puppet characters, Princeton, Kate, Nicky, and others, are played by the unconcealed …
 
 ## Run
 
@@ -34,8 +1923,14 @@ sources:
 | Previewed from | — |
 | Closed | 2009-09-13 |
 | Performances | unknown |
-| Theatre | John Golden Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,16 +1938,23 @@ sources:
 | --- | --- |
 | Bear | Rick Lyon |
 | Brian | Jordan Gelber |
-| Christmas Eve | Ann Harada, Erin Quill |
-| Ensemble | Jodi Eichelberger, Peter Linz |
-| Gary Coleman | Carmen Ruby Floyd, Natalie Venetia Belcon |
+| Christmas Eve | Erin Quill |
+| Christmas Eve | Ann Harada |
+| Ensemble | Jodi Eichelberger |
+| Ensemble | Peter Linz |
+| Gary Coleman | Carmen Ruby Floyd |
+| Gary Coleman | Natalie Venetia Belcon |
 | Kate Monster | Aymee Garcia |
 | Mrs. T | Jennifer Barnhart |
 | Other Characters | Stephanie D'Abruzzo |
 | Princeton | John Tartaglia |
 | Trekkie Monster | Matt Schreiber |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -132,17 +2034,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | synthesizer program consultant | Andrew Barrett |
 | technical supervisor | Brian Lynch |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 323 |
+| First report | 2003-07-13 |
+| Last report | 2009-09-13 |
+| Total gross | $121,918,918 |
+| Paid attendance | 1,731,068 |
+| Reported performances | 2,534 |
+| Average ticket | $70.43 |
+| Average capacity | 84.9% |
+| Best week | 2006-12-31 · $665,181 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The show is set on a Sesame Street-like "outer-outer borough" of New York City.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Avenue Q](https://en.wikipedia.org/wiki/Avenue_Q) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

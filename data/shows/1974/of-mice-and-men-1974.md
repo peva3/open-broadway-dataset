@@ -1,30 +1,192 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322152"
 title: "Of Mice and Men"
 slug: "of-mice-and-men-1974"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1974-12-18"
-closing_date: "1975-02-08"
-preview_date: null
-performances: 62
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1974-12-18"
+  closing: "1975-02-08"
+counts:
+  previews: null
+  performances: 62
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "1974-12-18"
+      end: "1975-02-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "The Boss"
+      performer: "David Clarke"
+      person_id: "21619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slim"
+      performer: "David Gale"
+      person_id: "21752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lennie"
+      performer: "James Earl Jones"
+      person_id: "51464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Whit"
+      performer: "James Staley"
+      person_id: "52172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crooks"
+      performer: "Joe Seneca"
+      person_id: "56506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "Kevin Conway"
+      person_id: "63616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Curley"
+      performer: "Mark Gordon"
+      person_id: "74640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Curley's Wife"
+      performer: "Pamela Blair"
+      person_id: "86612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carlson"
+      performer: "Pat Corley"
+      person_id: "86780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Candy"
+      performer: "Stefan Gierasch"
+      person_id: "101015"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Mark Hardwick"
+      person_id: "74651"
+    - department: "direction"
+      role: "director"
+      name: "Edwin Sherin"
+      person_id: "28576"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  producers:
+    - role: "producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "producer (in association with)"
+      name: "Mortimer Levitt"
+      person_id: "81915"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Of Mice and Men (play)"
+  url: "https://en.wikipedia.org/wiki/Of_Mice_and_Men_%28play%29"
+  pageid: 21458696
+  match_score: 8
+  summary: "Of Mice and Men is a play adapted from John Steinbeck's 1937 novel of the same name. The play, which predates the Tony Awards and the Drama Desk Awards, earned the 1938 New York Drama Critics' Circle Best Play."
+  plot: "George, an affable migrant farm worker, and Lennie, a towering simple-minded pleasantly humble young man, are the subjects. They are bound by George's devotion and Lennie's \"pathetic helplessness\". George's guardianship keeps Lennie out of trouble, but we soon see this is a slippery slope. Lennie's displays of love result in several deaths ranging from mice and puppies to a beautiful woman. Eventually, in the face of a lynch mob, George kills Lennie to put him out of his misery."
+  awards_text: "The production was chosen as Best American Play of the 1937-1938 season by the New York Drama Critics' Circle. The 2014 production earned two Tony Award nominations at the 68th Tony Awards (O'Dowd—Leading Actor and Japhy Weideman—Lighting Design)."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Of Mice and Men
 
 *Revival play · opened 18 December 1974 at the Brooks Atkinson Theatre, New York*
+
+## Summary
+
+Of Mice and Men is a play adapted from John Steinbeck's 1937 novel of the same name. The play, which predates the Tony Awards and the Drama Desk Awards, earned the 1938 New York Drama Critics' Circle Best Play.
 
 ## Run
 
@@ -34,8 +196,14 @@ sources:
 | Previewed from | — |
 | Closed | 1975-02-08 |
 | Performances | 62 |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +220,11 @@ sources:
 | The Boss | David Clarke |
 | Whit | James Staley |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -79,24 +251,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Elliot Martin |
 | producer (in association with) | Mortimer Levitt |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | John Steinbeck |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+George, an affable migrant farm worker, and Lennie, a towering simple-minded pleasantly humble young man, are the subjects. They are bound by George's devotion and Lennie's "pathetic helplessness". George's guardianship keeps Lennie out of trouble, but we soon see this is a slippery slope. Lennie's displays of love result in several deaths ranging from mice and puppies to a beautiful woman. Eventually, in the face of a lynch mob, George kills Lennie to put him out of his misery.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Of Mice and Men (play)](https://en.wikipedia.org/wiki/Of_Mice_and_Men_%28play%29) (CC BY-SA).

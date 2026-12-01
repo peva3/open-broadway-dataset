@@ -1,25 +1,241 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322836"
 title: "Slavenska-Franklin Co."
 slug: "slavenska-franklin-co-1952"
+aliases: []
 show_type: "special"
 production_type: "original"
-opening_date: "1952-12-08"
-closing_date: "1953-01-03"
-preview_date: null
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "New Century Theatre"
-  city: "New York"
-  id: "5223"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1952-12-08"
+  closing: "1953-01-03"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "New Century Theatre"
+      city: "New York"
+      start: "1952-12-08"
+      end: "1953-01-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Danse de la Fee Dragee"
+      performer: "Alexandra Danilova"
+      person_id: "2743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maestro"
+      performer: "Frederic Franklin"
+      person_id: "36800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Figure of Desire"
+      performer: "Gene Gavin"
+      person_id: "37946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vendor of Flowers for the Dead"
+      performer: "Jamie Bauer"
+      person_id: "52334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mother (Epilogue)"
+      performer: "Karel Williams"
+      person_id: "61748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Figure of Desire"
+      performer: "Lee Theodore"
+      person_id: "65748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stella"
+      performer: "Lois Ellyn"
+      person_id: "68317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Figure of Desire"
+      performer: "Lolita San Miguel"
+      person_id: "68448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mother"
+      performer: "Marvin Krauter"
+      person_id: "75472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Portrait of a Ballerina (Epilogue)"
+      performer: "Mia Slavenska"
+      person_id: "78386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mask"
+      performer: "Naomi Boneck"
+      person_id: "83660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waltz of the Flowers"
+      performer: "Peter Bonura"
+      person_id: "89034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Collector"
+      performer: "Robert Morrow"
+      person_id: "94568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince"
+      performer: "Roland Vazquez"
+      person_id: "95523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trepak"
+      performer: "Ronald Colton"
+      person_id: "95737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Woman From Upstairs"
+      performer: "Sally Seven"
+      person_id: "97983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waltz of the Flowers"
+      performer: "Sally Streets"
+      person_id: "97991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Figure of Death"
+      performer: "Shirley Weaver"
+      person_id: "99968"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Ernst von Dohnanyi"
+      person_id: "31674"
+    - department: "music"
+      role: "orchestrator"
+      name: "Otto Frolich"
+      person_id: "86347"
+    - department: "direction"
+      role: "artistic director"
+      name: "Mia Slavenska"
+      person_id: "78386"
+    - department: "design"
+      role: "wig designer"
+      name: "Ira Senz"
+      person_id: "48371"
+    - department: "design"
+      role: "production designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+  producers:
+    - role: "producer"
+      name: "Charles Green"
+      person_id: "16371"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Slavenska-Franklin Co.
@@ -34,8 +250,14 @@ sources:
 | Previewed from | — |
 | Closed | 1953-01-03 |
 | Performances | unknown |
-| Theatre | New Century Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | New Century Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +266,9 @@ sources:
 | A Young Collector | Robert Morrow |
 | Danse de la Fee Dragee | Alexandra Danilova |
 | Figure of Death | Shirley Weaver |
-| Figure of Desire | Gene Gavin, Lee Theodore, Lolita San Miguel |
+| Figure of Desire | Gene Gavin |
+| Figure of Desire | Lee Theodore |
+| Figure of Desire | Lolita San Miguel |
 | Maestro | Frederic Franklin |
 | Mask | Naomi Boneck |
 | Portrait of a Ballerina (Epilogue) | Mia Slavenska |
@@ -55,9 +279,14 @@ sources:
 | The Woman From Upstairs | Sally Seven |
 | Trepak | Ronald Colton |
 | Vendor of Flowers for the Dead | Jamie Bauer |
-| Waltz of the Flowers | Peter Bonura, Sally Streets |
+| Waltz of the Flowers | Peter Bonura |
+| Waltz of the Flowers | Sally Streets |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -87,25 +316,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | press representative | Isadora Bennett |
 | producer | Charles Green |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | orchestra contractor | Danny Epstein |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

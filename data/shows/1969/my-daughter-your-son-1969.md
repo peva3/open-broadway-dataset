@@ -1,25 +1,183 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321652"
 title: "My Daughter, Your Son"
 slug: "my-daughter-your-son-1969"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1969-05-14"
-closing_date: "1969-06-21"
-preview_date: null
-performances: 47
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1969-05-14"
+  closing: "1969-06-21"
+counts:
+  previews: null
+  performances: 47
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1969-05-14"
+      end: "1969-06-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Daddy Ellis"
+      performer: "Bill McCutcheon"
+      person_id: "11204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally Ellis"
+      performer: "Dody Goodman"
+      person_id: "23706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy Gordon"
+      performer: "Don Scardino"
+      person_id: "24099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Ellis"
+      performer: "Gene Lindsey"
+      person_id: "37980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne Gordon"
+      performer: "Lee Lawson"
+      person_id: "65650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally Ellis"
+      performer: "Merle Albertson"
+      person_id: "78257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Gordon"
+      performer: "Robert Alda"
+      person_id: "93680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie Gordon"
+      performer: "Vivian Vance"
+      person_id: "108214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Ellis"
+      performer: "William C Poore"
+      person_id: "110335"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Jane Becker"
+      person_id: "52476"
+    - department: "direction"
+      role: "director"
+      name: "Larry Arrick"
+      person_id: "64638"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "lighting designer"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+  producers:
+    - role: "producer"
+      name: "Chandler Warren"
+      person_id: "15800"
+  crew:
+    - role: "production stage manager"
+      name: "D W Koehler"
+      person_id: "20376"
+    - role: "stage manager"
+      name: "William C Poore"
+      person_id: "110335"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # My Daughter, Your Son
@@ -34,8 +192,14 @@ sources:
 | Previewed from | — |
 | Closed | 1969-06-21 |
 | Performances | 47 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,11 +209,21 @@ sources:
 | Arthur Gordon | Robert Alda |
 | Daddy Ellis | Bill McCutcheon |
 | Jimmy Gordon | Don Scardino |
-| Joe Ellis | Gene Lindsey, William C Poore |
+| Joe Ellis | William C Poore |
+| Joe Ellis | Gene Lindsey |
 | Maggie Gordon | Vivian Vance |
-| Sally Ellis | Dody Goodman, Merle Albertson |
+| Sally Ellis | Dody Goodman |
+| Sally Ellis | Merle Albertson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,6 +257,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | D W Koehler |
 | stage manager | William C Poore |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -91,17 +269,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production assistant | Jonathan Galente |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,504 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6005"
 title: "Metro"
 slug: "metro-1992"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1992-04-16"
-closing_date: "1992-04-26"
-preview_date: null
-performances: 13
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Minskoff Theatre"
-  city: "New York"
-  id: "7393"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1992-04-16"
+  closing: "1992-04-26"
+counts:
+  previews: null
+  performances: 13
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Minskoff Theatre"
+      city: "New York"
+      start: "1992-04-16"
+      end: "1992-04-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Adam Kamien"
+      person_id: "795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alicja Borkowska"
+      person_id: "3545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Andrew Appolonow"
+      person_id: "4637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Andrzej Kubicki"
+      person_id: "4831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Barbara Melzer"
+      person_id: "8321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Beata Pawlik"
+      person_id: "8724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Beata Urbanska"
+      person_id: "8725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Denisa Geislerova"
+      person_id: "22949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edyta"
+      performer: "Edyta Gorniak"
+      person_id: "28632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ewa Szawlowska"
+      person_id: "33100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Grzegorz Kowalczyk"
+      person_id: "42131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Igor Sorine"
+      person_id: "48109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ilona Trybula"
+      person_id: "48156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iwona"
+      performer: "Iwona Runowska"
+      person_id: "49201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jacek Badurek"
+      person_id: "50035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Janusz Józefowicz"
+      person_id: "53044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jaroslaw Derybowski"
+      person_id: "53084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jaroslaw Janikowski"
+      person_id: "53085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joanna Jagla"
+      person_id: "56087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kamila Zapytowska"
+      person_id: "61728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Katarzyna Galica"
+      person_id: "61977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Katarzyna Gawel"
+      person_id: "61978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anka"
+      performer: "Katarzyna Groniec"
+      person_id: "61979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Katarzyna Lewandowska"
+      person_id: "61980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Katarzyna Skarpetowska"
+      person_id: "61981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Krzysztof Adamski"
+      person_id: "64201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lidia Groblewska"
+      person_id: "67166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Magdalena Depczyk"
+      person_id: "71610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Malgorzata Duda"
+      person_id: "71798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marc Thomas"
+      person_id: "72063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marek Palucki"
+      person_id: "72255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max"
+      performer: "Mariusz Czajka"
+      person_id: "74296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michal Chamera"
+      person_id: "79324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michal Milowicz"
+      person_id: "79326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Monika Ambroziak"
+      person_id: "81670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philip"
+      performer: "Olek Krupa"
+      person_id: "85711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pawel Cheda"
+      person_id: "88336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Piotr Hajduk"
+      person_id: "90227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Polina Oziernych"
+      person_id: "90269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Radoslaw Natkanski"
+      person_id: "90905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jan"
+      performer: "Robert Janowski"
+      person_id: "94301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anka"
+      performer: "Robyn Griggs"
+      person_id: "95213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jan"
+      performer: "Rohn Seykell"
+      person_id: "95477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Viola"
+      performer: "Violetta Klimczewska"
+      person_id: "107742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wojciech Dmochowski"
+      person_id: "112068"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Janusz Stoklosa"
+      person_id: "53046"
+    - department: "music"
+      role: "conductor"
+      name: "Janusz Stoklosa"
+      person_id: "53046"
+    - department: "music"
+      role: "lyricist"
+      name: "Maryna Miklaszewska"
+      person_id: "76407"
+    - department: "music"
+      role: "bookwriter/lyricist"
+      name: "Maryna Miklaszewska"
+      person_id: "76407"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Nicholas Archer"
+      person_id: "84531"
+    - department: "direction"
+      role: "choreographer"
+      name: "Janusz Józefowicz"
+      person_id: "53044"
+    - department: "design"
+      role: "logo designer"
+      name: "Andrzej Pagowski"
+      person_id: "4832"
+    - department: "design"
+      role: "scenic designer"
+      name: "Janusz Sosnowski"
+      person_id: "53045"
+    - department: "design"
+      role: "sound designer"
+      name: "Jaroslaw Regulski"
+      person_id: "53086"
+    - department: "design"
+      role: "costume designer"
+      name: "Juliet Polcsa"
+      person_id: "61284"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ken Billington"
+      person_id: "63139"
+  producers:
+    - role: "executive producer"
+      name: "Donald C Farber"
+      person_id: "24192"
+    - role: "producer"
+      name: "Wiktor Kubiak"
+      person_id: "109818"
+  crew:
+    - role: "production stage manager"
+      name: "Beverley Randolph"
+      person_id: "10917"
+    - role: "stage manager"
+      name: "Dale Kaufman"
+      person_id: "20525"
+    - role: "assistant stage manager"
+      name: "Michael Pule"
+      person_id: "79082"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1992-03-29"
+  last_week: "1992-04-26"
+  weeks: 5
+  total_gross: 362026
+  total_attendance: 20470
+  total_performances: 13
+  average_ticket: 17.69
+  average_capacity_pct: 35.1
+  best_week: "1992-04-19"
+  best_week_gross: 79303
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1992-03-29"
+      gross: 55502
+      attendance: 3275
+      capacity_pct: 40.96
+      performances: 0
+    - week: "1992-04-05"
+      gross: 73308
+      attendance: 4807
+      capacity_pct: 37.58
+      performances: 0
+    - week: "1992-04-12"
+      gross: 74792
+      attendance: 4775
+      capacity_pct: 37.33
+      performances: 0
+    - week: "1992-04-19"
+      gross: 79303
+      attendance: 3726
+      capacity_pct: 29.13
+      performances: 5
+    - week: "1992-04-26"
+      gross: 79121
+      attendance: 3887
+      capacity_pct: 30.39
+      performances: 8
+wikipedia:
+  title: "Metro (musical)"
+  url: "https://en.wikipedia.org/wiki/Metro_%28musical%29"
+  pageid: 21961725
+  match_score: 13
+  summary: "Metro is a Polish musical with music by Janusz Stokłosa and lyrics by Agata and Maryna Miklaszewska. Choreographed and directed by Janusz Józefowicz, the musical was funded and initially produced by Wiktor Kubiak. The play, initially staged on January 31, 1991 in Warsaw's Dramatic Theatre, turned out to be a major success in Poland and is notable for a large number of young artists who started their career in its crew. Among those who rose to fame were: Edyta Górniak, Viola Brzezińska, Katarzyna Groniec, Robert Janowski, Michał Milowicz, Grzegorz Kowalczyk and Natasza Urbańska.\nIn 1992 the musical opened on Broadway at the Minskoff Theatre, but soon closed due to unfavorable reviews. In 1997, the musical moved to Studio Buffo theatre in Warsaw, where it is still running in simplified arrangement after more than 2,100 performances in total. According to estimates, it was watched by approx. 2 million viewers."
+  plot: "The storyline focuses on a group of youngsters who decided to live in the subway tunnels for various reasons. Everyone of them brings his own history and dreams. Teenagers take part in a casting to a theatre, but they do not succeed and because of that decide to organize their own musical on the subway station. After success of underground show, they get a job offer from the theater which previously rejected them. A dilemma whether to go for money or for dreams appears."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Metro
 
 *Original musical · opened 16 April 1992 at the Minskoff Theatre, New York*
+
+## Summary
+
+Metro is a Polish musical with music by Janusz Stokłosa and lyrics by Agata and Maryna Miklaszewska. Choreographed and directed by Janusz Józefowicz, the musical was funded and initially produced by Wiktor Kubiak. The play, initially staged on January 31, 1991 in Warsaw's Dramatic Theatre, turned out to be a major success in Poland and is notable for a large number of young artists who started their career in its crew. Among those who rose to fame were: Edyta Górniak, Viola Brzezińska, Katarzyna Groniec, Robert Janowski, Michał Milowicz, Grzegorz Kowalczyk and Natasza Urbańska.
+In 1992 the musical opened on Broadway at the Minskoff Theatre, but soon closed due to unfavorable reviews. In 1997, the musical moved to Studio Buffo theatre in Warsaw, where it is still running in simplified arrangement after more than 2,100 performances in total. According to estimates, it was watched by approx. 2 million viewers.
 
 ## Run
 
@@ -34,24 +508,70 @@ sources:
 | Previewed from | — |
 | Closed | 1992-04-26 |
 | Performances | 13 |
-| Theatre | Minskoff Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Minskoff Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Anka | Katarzyna Groniec, Robyn Griggs |
+| Anka | Katarzyna Groniec |
+| Anka | Robyn Griggs |
 | Edyta | Edyta Gorniak |
-| Ensemble | Adam Kamien, Alicja Borkowska, Andrew Appolonow, Andrzej Kubicki, Barbara Melzer, Beata Pawlik, Beata Urbanska, Denisa Geislerova, Ewa Szawlowska, Grzegorz Kowalczyk, Igor Sorine, Ilona Trybula, Jacek Badurek, Jaroslaw Derybowski, Jaroslaw Janikowski, Joanna Jagla, Kamila Zapytowska, Katarzyna Galica, Katarzyna Gawel, Katarzyna Lewandowska, Katarzyna Skarpetowska, Krzysztof Adamski, Lidia Groblewska, Magdalena Depczyk, Malgorzata Duda, Marc Thomas, Marek Palucki, Michal Chamera, Michal Milowicz, Monika Ambroziak, Pawel Cheda, Piotr Hajduk, Polina Oziernych, Radoslaw Natkanski, Wojciech Dmochowski |
+| Ensemble | Wojciech Dmochowski |
+| Ensemble | Denisa Geislerova |
+| Ensemble | Ewa Szawlowska |
+| Ensemble | Alicja Borkowska |
+| Ensemble | Grzegorz Kowalczyk |
+| Ensemble | Andrew Appolonow |
+| Ensemble | Igor Sorine |
+| Ensemble | Ilona Trybula |
+| Ensemble | Andrzej Kubicki |
+| Ensemble | Jacek Badurek |
+| Ensemble | Jaroslaw Derybowski |
+| Ensemble | Jaroslaw Janikowski |
+| Ensemble | Joanna Jagla |
+| Ensemble | Kamila Zapytowska |
+| Ensemble | Katarzyna Galica |
+| Ensemble | Katarzyna Gawel |
+| Ensemble | Katarzyna Lewandowska |
+| Ensemble | Katarzyna Skarpetowska |
+| Ensemble | Krzysztof Adamski |
+| Ensemble | Lidia Groblewska |
+| Ensemble | Magdalena Depczyk |
+| Ensemble | Malgorzata Duda |
+| Ensemble | Marc Thomas |
+| Ensemble | Marek Palucki |
+| Ensemble | Michal Chamera |
+| Ensemble | Michal Milowicz |
+| Ensemble | Adam Kamien |
+| Ensemble | Monika Ambroziak |
+| Ensemble | Barbara Melzer |
+| Ensemble | Beata Pawlik |
+| Ensemble | Beata Urbanska |
+| Ensemble | Pawel Cheda |
+| Ensemble | Piotr Hajduk |
+| Ensemble | Polina Oziernych |
+| Ensemble | Radoslaw Natkanski |
 | Iwona | Iwona Runowska |
-| Jan | Robert Janowski, Rohn Seykell |
+| Jan | Robert Janowski |
+| Jan | Rohn Seykell |
 | Max | Mariusz Czajka |
 | Performer | Janusz Józefowicz |
 | Philip | Olek Krupa |
 | Viola | Violetta Klimczewska |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -98,6 +618,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Beverley Randolph |
 | stage manager | Dale Kaufman |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -109,17 +633,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Minskoff Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 5 |
+| First report | 1992-03-29 |
+| Last report | 1992-04-26 |
+| Total gross | $362,026 |
+| Paid attendance | 20,470 |
+| Reported performances | 13 |
+| Average ticket | $17.69 |
+| Average capacity | 35.1% |
+| Best week | 1992-04-19 · $79,303 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The storyline focuses on a group of youngsters who decided to live in the subway tunnels for various reasons. Everyone of them brings his own history and dreams. Teenagers take part in a casting to a theatre, but they do not succeed and because of that decide to organize their own musical on the subway station. After success of underground show, they get a job offer from the theater which previously rejected them. A dilemma whether to go for money or for dreams appears.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Metro (musical)](https://en.wikipedia.org/wiki/Metro_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

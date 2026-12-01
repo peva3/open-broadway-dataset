@@ -1,30 +1,317 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3826"
 title: "Candide"
 slug: "candide-1974"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1974-03-10"
-closing_date: "1976-01-04"
-preview_date: "1974-03-05"
-performances: 740
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: "1974-03-05"
+  opening: "1974-03-10"
+  closing: "1976-01-04"
+counts:
+  previews: null
+  performances: 740
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "1974-03-10"
+      end: "1976-01-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Cartagenian"
+      performer: "Becky McSpadden"
+      person_id: "8985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fruit vendor"
+      performer: "Carlos Gorbea"
+      person_id: "14511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aristocrat"
+      performer: "Carolann Page"
+      person_id: "14854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Westphalian Soldier"
+      performer: "Chip Garnett"
+      person_id: "17633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Recruiting Officer"
+      performer: "David Horwitz"
+      person_id: "21859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paquette"
+      performer: "Deborah St Darr"
+      person_id: "22713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Gail Boggs"
+      person_id: "37507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Jeff Keller"
+      person_id: "54188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Westphalian Soldier"
+      performer: "Jim Corti"
+      person_id: "55464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grand Inquisitor"
+      performer: "Joe Palmieri"
+      person_id: "56454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Lady"
+      performer: "June Gable"
+      person_id: "61425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cunegonde"
+      performer: "Kathryn Ritter"
+      person_id: "62684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cow"
+      performer: "Kelly Walters"
+      person_id: "63112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voltaire"
+      performer: "Lewis J Stadlen"
+      person_id: "67033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Lynne Gannaway"
+      person_id: "70498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Candide"
+      performer: "Mark Baker"
+      person_id: "74570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baroness Von Thunder"
+      performer: "Mary Pat Green"
+      person_id: "76363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cunegonde"
+      performer: "Maureen Brennan"
+      person_id: "77059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Recruiting Officer"
+      performer: "Peter Vogt"
+      person_id: "89458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Sheep"
+      performer: "Renee Semes"
+      person_id: "92228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rhoda Butler"
+      person_id: "92373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Robert Henderson"
+      person_id: "94239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maximilian"
+      performer: "Sam Freed"
+      person_id: "98083"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "musical director"
+      name: "John Mauceri"
+      person_id: "58079"
+    - department: "music"
+      role: "composer"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "lyricist"
+      name: "Richard Wilbur"
+      person_id: "93263"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Annette Brafman Meyers"
+      person_id: "5966"
+    - department: "direction"
+      role: "director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Lynne Gannaway"
+      person_id: "70498"
+    - department: "direction"
+      role: "choreographer"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "design"
+      role: "scenic designer"
+      name: "Franne Lee"
+      person_id: "36234"
+    - department: "design"
+      role: "sound designer"
+      name: "Robert Maybaum"
+      person_id: "94508"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Errol Selsby"
+      person_id: "31680"
+    - role: "production stage manager"
+      name: "George Martin"
+      person_id: "39096"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Candide (operetta)"
+  url: "https://en.wikipedia.org/wiki/Candide_%28operetta%29"
+  pageid: 1423416
+  match_score: 5
+  summary: "Candide is an operetta with music composed by Leonard Bernstein and lyrics primarily by the poet Richard Wilbur, based on the 1759 novella of the same name by Voltaire. Other contributors to the text were John Latouche, Dorothy Parker, Lillian Hellman, Stephen Sondheim, John Mauceri, John Wells, and Bernstein himself. Maurice Peress and Hershy Kay contributed orchestrations.\nThe operetta was first performed in 1956 with a libretto by Lillian Hellman, but since 1974 it has been generally performed with a book by Hugh Wheeler, which is more faithful to Voltaire's novella. Although unsuccessful at its premiere, Candide has overcome the unenthusiastic reaction of early audiences and critics, and achieved more popularity."
+  plot: "Act 1\nIn the country of Westphalia, Candide is about to be married to the lovely Cunegonde.  Dr. Pangloss, Candide's teacher, expounds his famous philosophy, to the effect that all is for the best (\"The Best of All Possible Worlds\")  The happy couple sing their marriage duet (\"Oh, Happy We\"), and the ceremony is about to take place (\"Wedding Chorale\") when war breaks out between Westphalia and Hesse.  Westphalia is destroyed, and Cunegonde is raped, multiple times, and seemingly killed.  Candide takes comfort in the Panglossian doctrine (\"It Must Be So\") and sets out on his journeys.\nIn the public square of Lisbon (\"Lisbon Fair\"), the Infant Casmira, a deranged mystic in the caravan of an Arab conjuror, predicts dire happenings (\"The Prediction\"), leaving the public in terror (\"Pray For Us\"). Candide discovers Pangloss, who has contracted syphilis, yet remains optimistic (\"Dear Boy\"*). The Inquisition appears, in the persons of two ancient Inquisitors and their lawyer, and many citizens are tried and sentenced to hang, including Candide and Dr. Pangloss (\"The Inquisition: Auto-da-Fé\"*).  Suddenly an earthquake occurs, killing Dr. Pangloss, and Candide barely escapes.\nCandide, faced with the loss of both Cunegonde and Dr. Pangloss, starts out for Paris.  He is unable to reconcile Dr. Pangloss's ideas with the bitter events that have occurred, but concludes that the fault must lie within himself, rather than in the philosophy of optimism (\"It Must Be Me\").\nCunegonde turns up alive in Paris (\"The Paris Waltz\"), a demi-mondaine in a house shared by a Marquis and a Sultan.  A party is in progress.  Urged by the Old Lady, who serves as her duenna, Cunegonde arrays herself in her jewels (\"Glitter and Be Gay\").  Candide stumbles into the scene and is amazed to find Cunegonde still alive (\"You Were Dead, You Know\"). In a duel, he kills both the Marquis and the Sultan, and flees with Cunegonde, accompanied by the Old Lady.\nThey fall in with a band of devout Pilgrims on their way to the New World and sail with them (\"Pilgrims' Procession\" / \"Alleluia\").  Arriving in Buenos Aires, the group is brought to the Governor's Palace (where Maximilian is alive and working for the Governor), where all except Cunegonde and the Old Lady are immediately enslaved.  A street cleaner appears in the person of the pessimistic Martin, warning Candide of the future. Candide and Maximilian are joyfully reunited, but when Candide states his intention to marry Cunegonde, Maximilian starts to strike him with a glove. Candide starts to strike him back, but before he actually does Maximilian drops, apparently dead.  The Governor serenades Cunegonde (\"My Love\") and she, abetted by the Old Lady, agrees to live in the palace (\"I Am Easily Assimilated\"). The Old Lady urges Candide to flee, but Candide, fired by reports of Eldorado from Martin, sets off to seek his fortune, planning to return for Cunegonde later (\"Quartet Finale\").\nAct 2\nIn the heat of Buenos Aires, Cunegonde, the Old Lady and the Governor display their fraying nerves  (\"Quiet\"), and the Governor resolves to get rid of the tiresome ladies.  Candide returns from Eldorado (\"Eldorado\"), his pockets full of gold and searches for Cunegonde.  The Governor, however, has had both Cunegonde and the Old Lady tied up in sacks and carried to a boat in the harbor.  He tells Candide that the women have sailed for Europe, and Candide eagerly purchases a leaky ship from the Governor and dashes off.  As the Governor and his suite watch from his terrace, the ship with Candide and Martin casts off and almost immediately sinks (\"Bon Voyage\").\nCandide and Martin have been rescued from the ship, and are floating about the ocean on a raft.  Martin is devoured by a shark, but Dr. Pangloss miraculously reappears.  Candide is overjoyed to find his old teacher, and Pangloss sets about repairing the damage done to his philosophy by Candide's experiences.\nIn a luxurious palazzo of Venice (\"Money, Money, Money\"), Cunegonde turns …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Candide
 
 *Revival musical · opened 10 March 1974 at the Broadway Theatre (Broadway), New York*
+
+## Summary
+
+Candide is an operetta with music composed by Leonard Bernstein and lyrics primarily by the poet Richard Wilbur, based on the 1759 novella of the same name by Voltaire. Other contributors to the text were John Latouche, Dorothy Parker, Lillian Hellman, Stephen Sondheim, John Mauceri, John Wells, and Bernstein himself. Maurice Peress and Hershy Kay contributed orchestrations.
+The operetta was first performed in 1956 with a libretto by Lillian Hellman, but since 1974 it has been generally performed with a book by Hugh Wheeler, which is more faithful to Voltaire's novella. Although unsuccessful at its premiere, Candide has overcome the unenthusiastic reaction of early audiences and critics, and achieved more popularity.
 
 ## Run
 
@@ -34,8 +321,14 @@ sources:
 | Previewed from | 1974-03-05 |
 | Closed | 1976-01-04 |
 | Performances | 740 |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,8 +342,10 @@ sources:
 | Candide | Mark Baker |
 | Cartagenian | Becky McSpadden |
 | Cow | Kelly Walters |
-| Cunegonde | Kathryn Ritter, Maureen Brennan |
-| Ensemble/Other Roles | Gail Boggs, Lynne Gannaway |
+| Cunegonde | Kathryn Ritter |
+| Cunegonde | Maureen Brennan |
+| Ensemble/Other Roles | Gail Boggs |
+| Ensemble/Other Roles | Lynne Gannaway |
 | Fruit vendor | Carlos Gorbea |
 | Grand Inquisitor | Joe Palmieri |
 | Guest | Jeff Keller |
@@ -60,9 +355,14 @@ sources:
 | Performer | Rhoda Butler |
 | Servant | Robert Henderson |
 | Voltaire | Lewis J Stadlen |
-| Westphalian Soldier | Chip Garnett, Jim Corti |
+| Westphalian Soldier | Chip Garnett |
+| Westphalian Soldier | Jim Corti |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -107,6 +407,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | George Martin |
 | stage manager | Errol Selsby |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -119,16 +423,42 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on novel) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act 1
+In the country of Westphalia, Candide is about to be married to the lovely Cunegonde.  Dr. Pangloss, Candide's teacher, expounds his famous philosophy, to the effect that all is for the best ("The Best of All Possible Worlds")  The happy couple sing their marriage duet ("Oh, Happy We"), and the ceremony is about to take place ("Wedding Chorale") when war breaks out between Westphalia and Hesse.  Westphalia is destroyed, and Cunegonde is raped, multiple times, and seemingly killed.  Candide takes comfort in the Panglossian doctrine ("It Must Be So") and sets out on his journeys.
+In the public square of Lisbon ("Lisbon Fair"), the Infant Casmira, a deranged mystic in the caravan of an Arab conjuror, predicts dire happenings ("The Prediction"), leaving the public in terror ("Pray For Us"). Candide discovers Pangloss, who has contracted syphilis, yet remains optimistic ("Dear Boy"*). The Inquisition appears, in the persons of two ancient Inquisitors and their lawyer, and many citizens are tried and sentenced to hang, including Candide and Dr. Pangloss ("The Inquisition: Auto-da-Fé"*).  Suddenly an earthquake occurs, killing Dr. Pangloss, and Candide barely escapes.
+Candide, faced with the loss of both Cunegonde and Dr. Pangloss, starts out for Paris.  He is unable to reconcile Dr. Pangloss's ideas with the bitter events that have occurred, but concludes that the fault must lie within himself, rather than in the philosophy of optimism ("It Must Be Me").
+Cunegonde turns up alive in Paris ("The Paris Waltz"), a demi-mondaine in a house shared by a Marquis and a Sultan.  A party is in progress.  Urged by the Old Lady, who serves as her duenna, Cunegonde arrays herself in her jewels ("Glitter and Be Gay").  Candide stumbles into the scene and is amazed to find Cunegonde still alive ("You Were Dead, You Know"). In a duel, he kills both the Marquis and the Sultan, and flees with Cunegonde, accompanied by the Old Lady.
+They fall in with a band of devout Pilgrims on their way to the New World and sail with them ("Pilgrims' Procession" / "Alleluia").  Arriving in Buenos Aires, the group is brought to the Governor's Palace (where Maximilian is alive and working for the Governor), where all except Cunegonde and the Old Lady are immediately enslaved.  A street cleaner appears in the person of the pessimistic Martin, warning Candide of the future. Candide and Maximilian are joyfully reunited, but when Candide states his intention to marry Cunegonde, Maximilian starts to strike him with a glove. Candide starts to strike him back, but before he actually does Maximilian drops, apparently dead.  The Governor serenades Cunegonde ("My Love") and she, abetted by the Old Lady, agrees to live in the palace ("I Am Easily Assimilated"). The Old Lady urges Candide to flee, but Candide, fired by reports of Eldorado from Martin, sets off to seek his fortune, planning to return for Cunegonde later ("Quartet Finale").
+Act 2
+In the heat of Buenos Aires, Cunegonde, the Old Lady and the Governor display their fraying nerves  ("Quiet"), and the Governor resolves to get rid of the tiresome ladies.  Candide returns from Eldorado ("Eldorado"), his pockets full of gold and searches for Cunegonde.  The Governor, however, has had both Cunegonde and the Old Lady tied up in sacks and carried to a boat in the harbor.  He tells Candide that the women have sailed for Europe, and Candide eagerly purchases a leaky ship from the Governor and dashes off.  As the Governor and his suite watch from his terrace, the ship with Candide and Martin casts off and almost immediately sinks ("Bon Voyage").
+Candide and Martin have been rescued from the ship, and are floating about the ocean on a raft.  Martin is devoured by a shark, but Dr. Pangloss miraculously reappears.  Candide is overjoyed to find his old teacher, and Pangloss sets about repairing the damage done to his philosophy by Candide's experiences.
+In a luxurious palazzo of Venice ("Money, Money, Money"), Cunegonde turns …
+
+## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Candide (operetta)](https://en.wikipedia.org/wiki/Candide_%28operetta%29) (CC BY-SA).

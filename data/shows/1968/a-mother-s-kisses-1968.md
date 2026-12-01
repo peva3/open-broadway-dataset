@@ -1,26 +1,231 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6093"
 title: "A Mother's Kisses"
 slug: "a-mother-s-kisses-1968"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1968-09-23"
-closing_date: "1968-10-19"
-preview_date: null
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Mechanic Theatre"
-  city: "Baltimore, MD"
-  id: "5585"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1968-09-23"
+  closing: "1968-10-19"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Mechanic Theatre"
+        city: "Baltimore, MD"
+        start: "1968-09-23"
+        end: "1968-10-19"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Alan North"
+      person_id: "1900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Arthur Anderson"
+      person_id: "6821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Beatrice Arthur"
+      person_id: "8733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bernadette Peters"
+      person_id: "9560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bill Callaway"
+      person_id: "11067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carl Ballantine"
+      person_id: "14223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Daniel Goldman"
+      person_id: "20934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kate Wilkinson"
+      person_id: "62141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Martin Wolfson"
+      person_id: "75392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ned Wertimer"
+      person_id: "84071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Renee Roy"
+      person_id: "92225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rudy Bond"
+      person_id: "96815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ruth Jaroslow"
+      person_id: "97237"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Colin Romoff"
+      person_id: "19336"
+    - department: "music"
+      role: "orchestrator"
+      name: "\"i\" Jack Andrews"
+      person_id: "50048"
+    - department: "music"
+      role: "composer/lyricist"
+      name: "Richard Adler"
+      person_id: "92460"
+    - department: "music"
+      role: "dance music"
+      name: "Roger Adams"
+      person_id: "95337"
+    - department: "direction"
+      role: "director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "direction"
+      role: "choreographer"
+      name: "Onna White"
+      person_id: "86080"
+    - department: "design"
+      role: "costume designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "scenic designer"
+      name: "William Eckart"
+      person_id: "110556"
+  producers:
+    - role: "producer (in association with)"
+      name: "Barbara Mates"
+      person_id: "8311"
+    - role: "producer (in association with)"
+      name: "Frederic S Mates"
+      person_id: "36831"
+    - role: "producer"
+      name: "Lester Osterman Productions"
+      person_id: "66857"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # A Mother's Kisses
@@ -35,16 +240,42 @@ sources:
 | Previewed from | — |
 | Closed | 1968-10-19 |
 | Performances | unknown |
-| Theatre | Mechanic Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Mechanic Theatre | Baltimore, MD | 1968-09-23 | 1968-10-19 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Alan North, Arthur Anderson, Beatrice Arthur, Bernadette Peters, Bill Callaway, Carl Ballantine, Daniel Goldman, Kate Wilkinson, Martin Wolfson, Ned Wertimer, Renee Roy, Rudy Bond, Ruth Jaroslow |
+| Performer | Bill Callaway |
+| Performer | Carl Ballantine |
+| Performer | Alan North |
+| Performer | Daniel Goldman |
+| Performer | Kate Wilkinson |
+| Performer | Arthur Anderson |
+| Performer | Martin Wolfson |
+| Performer | Ned Wertimer |
+| Performer | Beatrice Arthur |
+| Performer | Renee Roy |
+| Performer | Bernadette Peters |
+| Performer | Rudy Bond |
+| Performer | Ruth Jaroslow |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -77,6 +308,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Lester Osterman Productions |
 | producer (in association with) | Barbara Mates, Frederic S Mates |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -84,20 +323,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Bruce Jay Friedman |
 | settings | Jean Eckart |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Listed theatre is in Baltimore, MD, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

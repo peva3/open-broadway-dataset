@@ -1,30 +1,217 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324022"
 title: "Twilight: Los Angeles, 1992"
 slug: "twilight-los-angeles-1992-1994"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1994-04-17"
-closing_date: "1994-06-19"
-preview_date: null
-performances: 72
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1994-04-17"
+  closing: "1994-06-19"
+counts:
+  previews: null
+  performances: 72
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1994-04-17"
+      end: "1994-06-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Anna Deavere Smith"
+      person_id: "5741"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Wendy Blackstone"
+      person_id: "109684"
+    - department: "direction"
+      role: "director"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "design"
+      role: "projection designer"
+      name: "Inc. Batwin & Robin Productions"
+      person_id: "8693"
+    - department: "design"
+      role: "video designer"
+      name: "Inc. Batwin & Robin Productions"
+      person_id: "8693"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "sound designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "costume designer"
+      name: "Toni Leslie James"
+      person_id: "105802"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (in association with)"
+      name: "Jo Lynne Worley"
+      person_id: "55796"
+    - role: "producer"
+      name: "Ric Wanetik"
+      person_id: "92407"
+  crew:
+    - role: "production stage manager"
+      name: "Jane E Neufeld"
+      person_id: "52548"
+    - role: "stage manager"
+      name: "Jane Gorey"
+      person_id: "52585"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1994-04-10"
+  last_week: "1994-06-19"
+  weeks: 11
+  total_gross: 1106723
+  total_attendance: 41770
+  total_performances: 72
+  average_ticket: 26.5
+  average_capacity_pct: 51.0
+  best_week: "1994-06-19"
+  best_week_gross: 140916
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1994-04-10"
+      gross: 22597
+      attendance: 930
+      capacity_pct: 84.24
+      performances: 0
+    - week: "1994-04-17"
+      gross: 113496
+      attendance: 4781
+      capacity_pct: 61.87
+      performances: 1
+    - week: "1994-04-24"
+      gross: 119616
+      attendance: 4754
+      capacity_pct: 53.83
+      performances: 8
+    - week: "1994-05-01"
+      gross: 136837
+      attendance: 5257
+      capacity_pct: 59.52
+      performances: 8
+    - week: "1994-05-08"
+      gross: 102364
+      attendance: 3618
+      capacity_pct: 40.96
+      performances: 8
+    - week: "1994-05-15"
+      gross: 117432
+      attendance: 4136
+      capacity_pct: 46.83
+      performances: 8
+    - week: "1994-05-22"
+      gross: 102011
+      attendance: 3749
+      capacity_pct: 48.51
+      performances: 7
+    - week: "1994-05-29"
+      gross: 92314
+      attendance: 3324
+      capacity_pct: 37.64
+      performances: 8
+    - week: "1994-06-05"
+      gross: 84908
+      attendance: 3177
+      capacity_pct: 35.97
+      performances: 8
+    - week: "1994-06-12"
+      gross: 74232
+      attendance: 2692
+      capacity_pct: 30.48
+      performances: 8
+    - week: "1994-06-19"
+      gross: 140916
+      attendance: 5352
+      capacity_pct: 60.6
+      performances: 8
+wikipedia:
+  title: "Twilight: Los Angeles, 1992"
+  url: "https://en.wikipedia.org/wiki/Twilight%3A_Los_Angeles%2C_1992"
+  pageid: 24647008
+  match_score: 9
+  summary: "Twilight: Los Angeles, 1992 is a one-woman play written and originally performed by Anna Deavere Smith, an American actress, playwright and professor. It is about the infamous 1992 Los Angeles riots.\nIt was originally commissioned by the Mark Taper Forum in Los Angeles and premiered there in 1993. The original Broadway production opened at the Cort Theatre in New York City on April 17, 1994, and ran for 72 performances.\nThe play is composed of a series of monologues by real people connected directly and indirectly to the uprising. Smith chose the texts of the monologues and the subjects from interviews that she had conducted with more than 300 individuals in the process of researching the play. It is considered an example of the genre of verbatim theatre. The play was nominated in 1994 for a Tony Award for Best Play. It won the Drama Desk Award for Outstanding One-Person Show, Smith's second such honor in two years.\nA 2021 off-Broadway revival, produced by Signature Theatre Company at the Pershing Square Signature Center in New York was well-received and won the Lucille Lortel Award for Outstanding Revival, out of four nominations."
+  plot: null
+  awards_text: "The original production was nominated for the 1994 Tony Award for Best Play, losing to Angels in America: Perestroika. Smith was nominated for the Tony Award for Best Actress in a Play, losing to Diana Rigg in Medea. Twilight won the Drama Desk Award for Outstanding One-Person Show, Smith's second such honor in two years.\nThe 2021 off-Broadway revival won the Lucille Lortel Award for Outstanding Revival, out of four nominations."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Twilight: Los Angeles, 1992
 
 *Original play · opened 17 April 1994 at the Cort Theatre (Broadway), New York*
+
+## Summary
+
+Twilight: Los Angeles, 1992 is a one-woman play written and originally performed by Anna Deavere Smith, an American actress, playwright and professor. It is about the infamous 1992 Los Angeles riots.
+It was originally commissioned by the Mark Taper Forum in Los Angeles and premiered there in 1993. The original Broadway production opened at the Cort Theatre in New York City on April 17, 1994, and ran for 72 performances.
+The play is composed of a series of monologues by real people connected directly and indirectly to the uprising. Smith chose the texts of the monologues and the subjects from interviews that she had conducted with more than 300 individuals in the process of researching the play. It is considered an example of the genre of verbatim theatre. The play was nominated in 1994 for a Tony Award for Best Play. It won the Drama Desk Award for Outstanding One-Person Show, Smith's second such honor in two years.
+A 2021 off-Broadway revival, produced by Signature Theatre Company at the Pershing Square Signature Center in New York was well-received and won the Lucille Lortel Award for Outstanding Revival, out of four nominations.
 
 ## Run
 
@@ -34,8 +221,14 @@ sources:
 | Previewed from | — |
 | Closed | 1994-06-19 |
 | Performances | 72 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +236,11 @@ sources:
 | --- | --- |
 | Performer | Anna Deavere Smith |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -87,6 +284,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Jane E Neufeld |
 | stage manager | Jane Gorey |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -96,17 +297,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 1994-04-10 |
+| Last report | 1994-06-19 |
+| Total gross | $1,106,723 |
+| Paid attendance | 41,770 |
+| Reported performances | 72 |
+| Average ticket | $26.50 |
+| Average capacity | 51.0% |
+| Best week | 1994-06-19 · $140,916 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Twilight: Los Angeles, 1992](https://en.wikipedia.org/wiki/Twilight%3A_Los_Angeles%2C_1992) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

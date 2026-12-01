@@ -1,25 +1,395 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316370"
 title: "Escape This Night"
 slug: "escape-this-night-1938"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1938-04-22"
-closing_date: null
-preview_date: null
-performances: 11
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "44th Street Theatre"
-  city: "New York"
-  id: "7488"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1938-04-22"
+  closing: null
+counts:
+  previews: null
+  performances: 11
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "44th Street Theatre"
+      city: "New York"
+      start: "1938-04-22"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Alfred Morton"
+      performer: "Albert Bergh"
+      person_id: "2020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Richter"
+      performer: "Arnold Korff"
+      person_id: "6715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rogers"
+      performer: "Arthur Griffin"
+      person_id: "7034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Barbara Paige"
+      person_id: "8347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Sanders"
+      performer: "Betty Jenckes"
+      person_id: "10663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman Murphy"
+      performer: "Bradford Kirkbride"
+      person_id: "12601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Brock"
+      performer: "Calvin Thomas"
+      person_id: "14026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Wayne"
+      person_id: "22407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dearon Darnay"
+      person_id: "22622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higgins"
+      performer: "Donald Black"
+      person_id: "24176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Lawson"
+      performer: "Donald Cameron"
+      person_id: "24197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth"
+      performer: "Dorothy Littlejohn"
+      person_id: "25234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inspector Brogan"
+      performer: "Edward Butler"
+      person_id: "27739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Richter"
+      performer: "Ellen Hall"
+      person_id: "29937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Enid Cooper"
+      person_id: "31025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frances Kay"
+      person_id: "34695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally Turner"
+      performer: "Francesca Bruning"
+      person_id: "34895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Gans"
+      performer: "Frank Gould"
+      person_id: "35498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Monocled Man"
+      performer: "Gage Clarke"
+      person_id: "37497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Marine"
+      performer: "George Mathews"
+      person_id: "39098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gertrude Clemens"
+      person_id: "40191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "College Boy"
+      performer: "Giles Kellogg"
+      person_id: "40541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Library Guard"
+      performer: "Harry Fisher"
+      person_id: "43962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joan"
+      performer: "Helen Golden"
+      person_id: "45225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve"
+      performer: "Hume Cronyn"
+      person_id: "47793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossipy Woman"
+      performer: "Irene Cattell"
+      person_id: "48410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pete"
+      performer: "Jack Tyler"
+      person_id: "50714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laurence Harding"
+      performer: "John Halloran"
+      person_id: "57640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Thompson"
+      performer: "John Toll"
+      person_id: "58685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eunice"
+      performer: "Margaret Ormsby"
+      person_id: "72604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Mathews"
+      performer: "Maurice Wells"
+      person_id: "77249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Underwood"
+      performer: "Charles Willard"
+      person_id: "82672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peter Carhartt"
+      person_id: "89060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peter Kinnell"
+      person_id: "89272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Phyllis Cornell"
+      person_id: "90025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Freeman"
+      person_id: "92734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Winters"
+      performer: "Robert Allen"
+      person_id: "93685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmey"
+      performer: "Ronald Brogan"
+      person_id: "95729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Clark"
+      performer: "Virginia Chauvenet"
+      person_id: "107828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Ellswood"
+      performer: "Virginia Tracy"
+      person_id: "108047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilson \"Alabama\" Rice"
+      performer: "Walter Coy"
+      person_id: "108994"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Robert Steiner"
+      person_id: "94843"
+    - department: "design"
+      role: "scenic designer"
+      name: "Harry Horner"
+      person_id: "44060"
+    - department: "design"
+      role: "costume designer"
+      name: "Helene Pons"
+      person_id: "45824"
+  producers:
+    - role: "producer"
+      name: "Robinson Smith"
+      person_id: "95207"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Escape This Night
@@ -34,8 +404,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 11 |
-| Theatre | 44th Street Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | 44th Street Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +419,16 @@ sources:
 | --- | --- |
 | Alfred Morton | Albert Bergh |
 | College Boy | Giles Kellogg |
-| Ensemble | Barbara Paige, David Wayne, Dearon Darnay, Enid Cooper, Frances Kay, Gertrude Clemens, Peter Carhartt, Peter Kinnell, Phyllis Cornell, Richard Freeman |
+| Ensemble | David Wayne |
+| Ensemble | Dearon Darnay |
+| Ensemble | Enid Cooper |
+| Ensemble | Frances Kay |
+| Ensemble | Gertrude Clemens |
+| Ensemble | Barbara Paige |
+| Ensemble | Peter Carhartt |
+| Ensemble | Peter Kinnell |
+| Ensemble | Phyllis Cornell |
+| Ensemble | Richard Freeman |
 | Eunice | Margaret Ormsby |
 | First Marine | George Mathews |
 | Gossipy Woman | Irene Cattell |
@@ -74,7 +459,15 @@ sources:
 | The Monocled Man | Gage Clarke |
 | Wilson "Alabama" Rice | Walter Coy |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -95,25 +488,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Robinson Smith |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Robert Steiner |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

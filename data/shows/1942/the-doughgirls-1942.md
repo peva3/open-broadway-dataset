@@ -1,30 +1,363 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322646"
 title: "The Doughgirls"
 slug: "the-doughgirls-1942"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1942-12-30"
-closing_date: "1944-07-29"
-preview_date: null
-performances: 671
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1942-12-30"
+  closing: "1944-07-29"
+counts:
+  previews: null
+  performances: 671
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1942-12-30"
+      end: "1944-07-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Vivian"
+      performer: "Arleen Whelan"
+      person_id: "6557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Natalia Chodorov"
+      performer: "Arlene Francis"
+      person_id: "6570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bernard Winter"
+      person_id: "9711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nan"
+      performer: "Doris Nolan"
+      person_id: "24729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Warren Buckley"
+      performer: "Edward H Robins"
+      person_id: "27943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edward Joyce"
+      person_id: "28028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Honoria Blake"
+      performer: "Ethel Wilson"
+      person_id: "32236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frank Taft"
+      person_id: "36005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bellboy"
+      performer: "George Calvert"
+      person_id: "38485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Davis"
+      person_id: "38579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Stranger"
+      performer: "Harold Grau"
+      person_id: "43292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harold Murphy"
+      person_id: "43382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Henry Howell"
+      person_id: "46190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Porter"
+      performer: "Hugh Williamson"
+      person_id: "47752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timothy Walsh"
+      performer: "\"ii\" James Macdonald"
+      person_id: "51848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Bellboy"
+      performer: "Jerome Thor"
+      person_id: "54856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joseph Martin"
+      person_id: "59823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orderly"
+      performer: "Joseph Olney"
+      person_id: "59894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kermit Kegley"
+      person_id: "63554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julian Cadman"
+      performer: "Calder"
+      person_id: "63878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Mary Cooper"
+      person_id: "75683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stephen Forbes"
+      performer: "Maurice Burke"
+      person_id: "77110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Nicholai"
+      performer: "Maxim Panteleieff"
+      person_id: "77454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Mildred Haines"
+      person_id: "79768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvia"
+      performer: "Natalie Schafer"
+      person_id: "83850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Harry Halstead"
+      performer: "Reed Brown Jr."
+      person_id: "91941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chaplain Stevens"
+      performer: "Reynolds Evans"
+      person_id: "92347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Jordan"
+      performer: "Sydney Grant"
+      person_id: "102539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Theodore Bryant"
+      person_id: "104121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Admiral Owens"
+      performer: "Thomas F Tracey"
+      person_id: "104460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Dillon"
+      performer: "Vinton Hayworth"
+      person_id: "107521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edna"
+      performer: "Virginia Field"
+      person_id: "107868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Walter Beck"
+      person_id: "108930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brigadier General Slade"
+      performer: "William J Kelly"
+      person_id: "110919"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "design"
+      role: "lighting designer"
+      name: "Al Alloy"
+      person_id: "1532"
+    - department: "design"
+      role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+  producers:
+    - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+  crew:
+    - role: "stage manager"
+      name: "Bernard Hart"
+      person_id: "9612"
+    - role: "assistant stage manager"
+      name: "Joseph Olney"
+      person_id: "59894"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Doughgirls (play)"
+  url: "https://en.wikipedia.org/wiki/The_Doughgirls_%28play%29"
+  pageid: 62177521
+  match_score: 13
+  summary: "The Doughgirls is a three-act play written by Joseph Fields. Producer Max Gordon staged it on Broadway, where it debuted at the Lyceum Theatre on December 30, 1942. The play is a comedy about three unmarried women sharing a room in an overcrowded hotel in Washington, D.C. during World War II. The Broadway production was a hit that ran for 671 performances and closed on July 29, 1944. It was adapted as a film of the same name in 1944."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Doughgirls
 
 *Original play · opened 30 December 1942 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+The Doughgirls is a three-act play written by Joseph Fields. Producer Max Gordon staged it on Broadway, where it debuted at the Lyceum Theatre on December 30, 1942. The play is a comedy about three unmarried women sharing a room in an overcrowded hotel in Washington, D.C. during World War II. The Broadway production was a hit that ran for 671 performances and closed on July 29, 1944. It was adapted as a film of the same name in 1944.
 
 ## Run
 
@@ -34,8 +367,14 @@ sources:
 | Previewed from | — |
 | Closed | 1944-07-29 |
 | Performances | 671 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,11 +389,20 @@ sources:
 | Chaplain Stevens | Reynolds Evans |
 | Colonel Harry Halstead | Reed Brown Jr. |
 | Edna | Virginia Field |
-| Ensemble | Bernard Winter, Edward Joyce, Frank Taft, George Davis, Harold Murphy, Henry Howell, Joseph Martin, Kermit Kegley, Theodore Bryant |
+| Ensemble | Theodore Bryant |
+| Ensemble | Edward Joyce |
+| Ensemble | Frank Taft |
+| Ensemble | George Davis |
+| Ensemble | Harold Murphy |
+| Ensemble | Henry Howell |
+| Ensemble | Joseph Martin |
+| Ensemble | Kermit Kegley |
+| Ensemble | Bernard Winter |
 | Father Nicholai | Maxim Panteleieff |
 | Judge Honoria Blake | Ethel Wilson |
 | Julian Cadman | Calder |
-| Maid | Mary Cooper, Mildred Haines |
+| Maid | Mary Cooper |
+| Maid | Mildred Haines |
 | Mr. Jordan | Sydney Grant |
 | Nan | Doris Nolan |
 | Natalia Chodorov | Arlene Francis |
@@ -67,7 +415,15 @@ sources:
 | Waiter | Walter Beck |
 | Warren Buckley | Edward H Robins |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -99,6 +455,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Joseph Olney |
 | stage manager | Bernard Hart |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -106,17 +466,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | costume supervisor | Bianca Stroock |
 | theatre operator | Moss Hart |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Doughgirls (play)](https://en.wikipedia.org/wiki/The_Doughgirls_%28play%29) (CC BY-SA).

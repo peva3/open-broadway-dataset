@@ -1,25 +1,242 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2690"
 title: "This was Burlesque"
 slug: "this-was-burlesque-1965"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1965-03-16"
-closing_date: "1965-06-06"
-preview_date: null
-performances: 124
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Hudson Theatre"
-  city: "New York"
-  id: "6076"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1965-03-16"
+  closing: "1965-06-06"
+counts:
+  previews: null
+  performances: 124
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hudson Theatre (Broadway)"
+      city: "New York"
+      start: "1965-03-16"
+      end: "1965-06-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Ann Corio"
+      person_id: "5227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burley Cutie"
+      performer: "Barbara Rhodes"
+      person_id: "8363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burley Cutie"
+      performer: "Betsy Haug"
+      person_id: "10389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dexter Maitland"
+      person_id: "23223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dick Bernie"
+      person_id: "23441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burley Cutie"
+      performer: "Geraldine Barron"
+      person_id: "39959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Harry Conley"
+      person_id: "43850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burley Cutie"
+      performer: "Jerry Beth Shotwell"
+      person_id: "54887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kitty Lynne"
+      person_id: "64027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burley Cutie"
+      performer: "Linda Donovan"
+      person_id: "67736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mac Dennison"
+      person_id: "71161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burley Cutie"
+      performer: "Maria Bradley"
+      person_id: "73059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marilyn Marshall"
+      person_id: "73857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burley Cutie"
+      performer: "Mary Alagia"
+      person_id: "75508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burley Cutie"
+      performer: "Nicole Jailer"
+      person_id: "84780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Paul West"
+      person_id: "88084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burley Cutie"
+      performer: "Rita O'Connor"
+      person_id: "93517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burley Cutie"
+      performer: "Sharon Taylor"
+      person_id: "99553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tina Kay"
+      person_id: "105132"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer/lyricist"
+      name: "Sonny Lester"
+      person_id: "100563"
+    - department: "direction"
+      role: "director"
+      name: "Ann Corio"
+      person_id: "5227"
+    - department: "design"
+      role: "costume designer"
+      name: "Rex Huntington"
+      person_id: "92324"
+  producers:
+    - role: "producer"
+      name: "Michael P Iannucci"
+      person_id: "79037"
+  crew:
+    - role: "stage manager"
+      name: "Paul Morokoff"
+      person_id: "87853"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # This was Burlesque
@@ -34,17 +251,44 @@ sources:
 | Previewed from | — |
 | Closed | 1965-06-06 |
 | Performances | 124 |
-| Theatre | Hudson Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Hudson Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Burley Cutie | Barbara Rhodes, Betsy Haug, Geraldine Barron, Jerry Beth Shotwell, Linda Donovan, Maria Bradley, Mary Alagia, Nicole Jailer, Rita O'Connor, Sharon Taylor |
-| Performer | Ann Corio, Dexter Maitland, Dick Bernie, Harry Conley, Kitty Lynne, Mac Dennison, Marilyn Marshall, Paul West, Tina Kay |
+| Burley Cutie | Betsy Haug |
+| Burley Cutie | Geraldine Barron |
+| Burley Cutie | Jerry Beth Shotwell |
+| Burley Cutie | Linda Donovan |
+| Burley Cutie | Maria Bradley |
+| Burley Cutie | Mary Alagia |
+| Burley Cutie | Barbara Rhodes |
+| Burley Cutie | Nicole Jailer |
+| Burley Cutie | Rita O'Connor |
+| Burley Cutie | Sharon Taylor |
+| Performer | Tina Kay |
+| Performer | Dexter Maitland |
+| Performer | Dick Bernie |
+| Performer | Harry Conley |
+| Performer | Ann Corio |
+| Performer | Kitty Lynne |
+| Performer | Mac Dennison |
+| Performer | Marilyn Marshall |
+| Performer | Paul West |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -77,6 +321,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Paul Morokoff |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -84,17 +332,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | conceiver | Joe Dimona |
 | source material (based on material) | Ann Corio |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

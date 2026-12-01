@@ -1,30 +1,279 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323536"
 title: "The Visit"
 slug: "the-visit-1973"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1973-11-25"
-closing_date: "1974-02-16"
-preview_date: null
-performances: 32
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1973-11-25"
+  closing: "1974-02-16"
+counts:
+  previews: null
+  performances: 32
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1973-11-25"
+      end: "1974-02-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Station Master"
+      performer: "Bill Moor"
+      person_id: "11217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frau Burgomaster"
+      performer: "Bonnie Gallup"
+      person_id: "12415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frau Schill"
+      performer: "\"US\" Charlotte Moore"
+      person_id: "17353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max"
+      performer: "Chip Lucia"
+      person_id: "17636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Chief Schultz"
+      performer: "Curt Karibalis"
+      person_id: "20112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Athlete"
+      performer: "David Dukes"
+      person_id: "21685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "Ellen Tovatt"
+      person_id: "30018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burgomaster"
+      performer: "George Ede"
+      person_id: "38666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Koby"
+      performer: "George Pentecost"
+      person_id: "39236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Muller"
+      performer: "John Glover"
+      person_id: "57566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anton Schill"
+      performer: "John McMartin"
+      person_id: "58130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pastor"
+      performer: "Merwin Goldsmith"
+      person_id: "78323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Loby"
+      performer: "Nicholas Hormann"
+      person_id: "84577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carpenter"
+      performer: "Peter Friedman"
+      person_id: "89159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claire Zachanassian"
+      performer: "Rachel Roberts"
+      person_id: "90869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Painter"
+      performer: "Ralph Drischell"
+      person_id: "91046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boby"
+      performer: "Richard Venture"
+      person_id: "93218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ottilie Schill"
+      performer: "Robin Pearson Rose"
+      person_id: "95165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karl Schill"
+      performer: "Thomas A Stewart"
+      person_id: "104329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Truck Driver"
+      performer: "Valentine Mayer"
+      person_id: "106562"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "assistant director"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - department: "design"
+      role: "wig designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "costume designer"
+      name: "Carolyn Parker"
+      person_id: "15054"
+    - department: "design"
+      role: "scenic designer"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ken Billington"
+      person_id: "63139"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Louis Pulvino"
+      person_id: "69231"
+    - role: "production stage manager"
+      name: "Murray Gitlin"
+      person_id: "83035"
+    - role: "assistant stage manager"
+      name: "Val Mayer"
+      person_id: "106533"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Visit (play)"
+  url: "https://en.wikipedia.org/wiki/The_Visit_%28play%29"
+  pageid: 335060
+  match_score: 8
+  summary: "The Visit (German: Der Besuch der alten Dame, English: The Visit of the Old Lady) is a 1956 tragicomic play by Swiss dramatist Friedrich Dürrenmatt."
+  plot: "The story opens with the town of Güllen (a name evoking \"liquid manure\" in German) preparing for the arrival of famed billionaire Claire Zachanassian, who grew up there. Güllen has fallen on hard times, and the townspeople hope that Claire will provide them with much-needed funds. Alfred Ill (Anton Schill in a common English-language adaptation) is the owner of Güllen's general store and the most popular man in town. He was Claire's lover when they were young, and agrees with the mayor that the task of convincing her to make a donation should fall to him.\nAfter settling into the hotel, Claire joins the rest of the town, who have gathered outside for a homecoming celebration. Claire takes the opportunity to announce that she will make a huge donation: one billion (presumably Swiss francs), half for the town and half to be shared among the families. The townspeople are overjoyed, but their happiness is damped when Claire's butler steps forward to reveal her condition for the donation. The butler was once the Chief Magistrate of Güllen, and had heard the paternity suit that Claire had brought against Alfred. In the suit, Alfred produced two false witnesses (who have since been transformed into Claire's eunuchs), and the court ruled in his favor. Socially disgraced, Claire was exiled, lost the child and eventually met a wealthy client while working as a prostitute in the city. Her donation is conditional on someone killing Alfred. The mayor refuses and the town seems aghast, but Claire says that she will wait.\n\nAs time passes, Alfred becomes increasingly paranoid as he sees everyone purchasing especially costly items on credit in his shop. Alfred visits the police officer and the mayor, who have also bought new expensive items, and they dismiss his concerns. He then visits the priest, who attempts to calm him, but finally admits they have been paid off, and advises Alfred to flee.\nAlfred heads to the railway station to escape, but finds that the entire town is gathered there. They ask him where he is going, and he says that he is planning to move to Australia. They wish him well, again assuring him that he has nothing to fear in Güllen, but Alfred grows increasingly nervous nonetheless. The train arrives, but he decides not to board, believing that someone will stop him anyway. Paralyzed, he collapses in the crowd, crying, \"I'm lost!\"\n\nClaire weds a new husband in the Güllen cathedral. The doctor and the schoolmaster go to see her and explain that the townspeople have run up considerable debt since her arrival. The schoolmaster begs her to abandon her desire for vengeance and help the town out of the goodness of her heart, and also because it would be good business: they need her money merely as (profitable) investment, as the city despite its current ruined state has great economic potential. However, Claire informs him that she knows that quite well, and she herself had caused Güllen to fall on hard times to ensure that the people would do anything for money.\nAlfred's terror grows as the townspeople buy more expensive products on credit. Hearing of Claire's wedding, reporters are everywhere, and they enter the store to interview Alfred. The schoolmaster, drunk, tries to inform the press about Claire's proposal, but the townspeople stop him. The schoolmaster and Alfred have a discussion and the schoolmaster explains Alfred will be killed. Alfred accepts his guilt and acknowledges the town's suffering is his fault. Alfred is then confronted by the mayor who asks if he will accept the town's judgment. Alfred says that he will.\nClaire tells Alfred that she never stopped loving him, but that over time her love has grown into something monstrous.\nWhen Alfred arrives at the town meeting, it is flooded with the press, and the town publicly announces their acceptance of Claire's donation. The inhabitants then go through the formality of a vote, which is unanimous, and the mayor states that they have Alfred to thank for their newfound …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Visit
 
 *Revival play · opened 25 November 1973 at the Ethel Barrymore Theatre, New York*
+
+## Summary
+
+The Visit (German: Der Besuch der alten Dame, English: The Visit of the Old Lady) is a 1956 tragicomic play by Swiss dramatist Friedrich Dürrenmatt.
 
 ## Run
 
@@ -34,8 +283,14 @@ sources:
 | Previewed from | — |
 | Closed | 1974-02-16 |
 | Performances | 32 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -62,7 +317,15 @@ sources:
 | The Painter | Ralph Drischell |
 | Truck Driver | Valentine Mayer |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -99,6 +362,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Murray Gitlin |
 | stage manager | Louis Pulvino |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -110,17 +377,43 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Van Williams |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The story opens with the town of Güllen (a name evoking "liquid manure" in German) preparing for the arrival of famed billionaire Claire Zachanassian, who grew up there. Güllen has fallen on hard times, and the townspeople hope that Claire will provide them with much-needed funds. Alfred Ill (Anton Schill in a common English-language adaptation) is the owner of Güllen's general store and the most popular man in town. He was Claire's lover when they were young, and agrees with the mayor that the task of convincing her to make a donation should fall to him.
+After settling into the hotel, Claire joins the rest of the town, who have gathered outside for a homecoming celebration. Claire takes the opportunity to announce that she will make a huge donation: one billion (presumably Swiss francs), half for the town and half to be shared among the families. The townspeople are overjoyed, but their happiness is damped when Claire's butler steps forward to reveal her condition for the donation. The butler was once the Chief Magistrate of Güllen, and had heard the paternity suit that Claire had brought against Alfred. In the suit, Alfred produced two false witnesses (who have since been transformed into Claire's eunuchs), and the court ruled in his favor. Socially disgraced, Claire was exiled, lost the child and eventually met a wealthy client while working as a prostitute in the city. Her donation is conditional on someone killing Alfred. The mayor refuses and the town seems aghast, but Claire says that she will wait.
+
+As time passes, Alfred becomes increasingly paranoid as he sees everyone purchasing especially costly items on credit in his shop. Alfred visits the police officer and the mayor, who have also bought new expensive items, and they dismiss his concerns. He then visits the priest, who attempts to calm him, but finally admits they have been paid off, and advises Alfred to flee.
+Alfred heads to the railway station to escape, but finds that the entire town is gathered there. They ask him where he is going, and he says that he is planning to move to Australia. They wish him well, again assuring him that he has nothing to fear in Güllen, but Alfred grows increasingly nervous nonetheless. The train arrives, but he decides not to board, believing that someone will stop him anyway. Paralyzed, he collapses in the crowd, crying, "I'm lost!"
+
+Claire weds a new husband in the Güllen cathedral. The doctor and the schoolmaster go to see her and explain that the townspeople have run up considerable debt since her arrival. The schoolmaster begs her to abandon her desire for vengeance and help the town out of the goodness of her heart, and also because it would be good business: they need her money merely as (profitable) investment, as the city despite its current ruined state has great economic potential. However, Claire informs him that she knows that quite well, and she herself had caused Güllen to fall on hard times to ensure that the people would do anything for money.
+Alfred's terror grows as the townspeople buy more expensive products on credit. Hearing of Claire's wedding, reporters are everywhere, and they enter the store to interview Alfred. The schoolmaster, drunk, tries to inform the press about Claire's proposal, but the townspeople stop him. The schoolmaster and Alfred have a discussion and the schoolmaster explains Alfred will be killed. Alfred accepts his guilt and acknowledges the town's suffering is his fault. Alfred is then confronted by the mayor who asks if he will accept the town's judgment. Alfred says that he will.
+Claire tells Alfred that she never stopped loving him, but that over time her love has grown into something monstrous.
+When Alfred arrives at the town meeting, it is flooded with the press, and the town publicly announces their acceptance of Claire's donation. The inhabitants then go through the formality of a vote, which is unanimous, and the mayor states that they have Alfred to thank for their newfound …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Visit (play)](https://en.wikipedia.org/wiki/The_Visit_%28play%29) (CC BY-SA).

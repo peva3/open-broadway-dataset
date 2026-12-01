@@ -1,30 +1,233 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323169"
 title: "After the Rain"
 slug: "after-the-rain-1967"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1967-10-09"
-closing_date: "1967-12-02"
-preview_date: null
-performances: 64
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1967-10-09"
+  closing: "1967-12-02"
+counts:
+  previews: null
+  performances: 64
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1967-10-09"
+      end: "1967-12-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Harold Banner"
+      performer: "Alan MacNaughtan"
+      person_id: "1871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lecturer's Assistant"
+      performer: "Alan Rachins"
+      person_id: "1912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Henderson"
+      performer: "Alec McCowen"
+      person_id: "2395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Hunter"
+      performer: "Anthony Oliver"
+      person_id: "6226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony Batch"
+      performer: "Bill Burns"
+      person_id: "11061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Hunter"
+      performer: "Colgate Salsbury"
+      person_id: "19296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lecturer's Assistant"
+      performer: "Edward J Moore"
+      person_id: "28007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sonya Banks"
+      performer: "Gretchen Corbett"
+      person_id: "42061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wesley Otterdale"
+      performer: "John Carpenter"
+      person_id: "57085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alan Armitage"
+      performer: "John Colenback"
+      person_id: "57147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gertrude Forbes-Cooper"
+      performer: "Joyce Reed"
+      person_id: "60550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Muriel Otterdale"
+      performer: "Maureen Pryor"
+      person_id: "77086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gertrude Forbes-Cooper"
+      performer: "Nancy Marchand"
+      person_id: "83537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Lecturer"
+      performer: "Paul Sparer"
+      person_id: "88007"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Vivian Matalon"
+      person_id: "108185"
+    - department: "design"
+      role: "scenic designer"
+      name: "Brian Currah"
+      person_id: "12829"
+    - department: "design"
+      role: "costume designer"
+      name: "Domingo A Rodriguez"
+      person_id: "23864"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "producer"
+      name: "Helen Jacobson"
+      person_id: "45306"
+    - role: "producer (by arrangement with)"
+      name: "John Roberts"
+      person_id: "58446"
+  crew:
+    - role: "production stage manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "stage manager"
+      name: "Nelle Nugent"
+      person_id: "84247"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "After the Rain (play)"
+  url: "https://en.wikipedia.org/wiki/After_the_Rain_%28play%29"
+  pageid: 39683695
+  match_score: 13
+  summary: "After the Rain is a play by John Griffith Bowen, based on his 1958 novel about a 200-year flood. The action takes place in a university lecture hall two centuries after a massive rainfall.\nThe play's first English staging was at the Hampstead Theatre in 1966, and was notable for involving the audience in the action of the play by situating them as students in a lecture hall.\nIts U.S. premiere on October 9, 1967, at the John Golden Theatre in New York City starred Alec McCowen and was directed by Vivian Matalon. It received a good review in The New York Times but only ran a short time.\nThe play was profiled in the William Goldman book The Season: A Candid Look at Broadway."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # After the Rain
 
 *Original play · opened 09 October 1967 at the John Golden Theatre, New York*
+
+## Summary
+
+After the Rain is a play by John Griffith Bowen, based on his 1958 novel about a 200-year flood. The action takes place in a university lecture hall two centuries after a massive rainfall.
+The play's first English staging was at the Hampstead Theatre in 1966, and was notable for involving the audience in the action of the play by situating them as students in a lecture hall.
+Its U.S. premiere on October 9, 1967, at the John Golden Theatre in New York City starred Alec McCowen and was directed by Vivian Matalon. It received a good review in The New York Times but only ran a short time.
+The play was profiled in the William Goldman book The Season: A Candid Look at Broadway.
 
 ## Run
 
@@ -34,8 +237,14 @@ sources:
 | Previewed from | — |
 | Closed | 1967-12-02 |
 | Performances | 64 |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,17 +252,28 @@ sources:
 | --- | --- |
 | Alan Armitage | John Colenback |
 | Arthur Henderson | Alec McCowen |
-| Captain Hunter | Anthony Oliver, Colgate Salsbury |
-| Gertrude Forbes-Cooper | Joyce Reed, Nancy Marchand |
+| Captain Hunter | Colgate Salsbury |
+| Captain Hunter | Anthony Oliver |
+| Gertrude Forbes-Cooper | Joyce Reed |
+| Gertrude Forbes-Cooper | Nancy Marchand |
 | Harold Banner | Alan MacNaughtan |
-| Lecturer's Assistant | Alan Rachins, Edward J Moore |
+| Lecturer's Assistant | Alan Rachins |
+| Lecturer's Assistant | Edward J Moore |
 | Muriel Otterdale | Maureen Pryor |
 | Sonya Banks | Gretchen Corbett |
 | The Lecturer | Paul Sparer |
 | Tony Batch | Bill Burns |
 | Wesley Otterdale | John Carpenter |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,6 +306,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Ben Janney |
 | stage manager | Nelle Nugent |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +319,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | John Bowen |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [After the Rain (play)](https://en.wikipedia.org/wiki/After_the_Rain_%28play%29) (CC BY-SA).

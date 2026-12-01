@@ -1,25 +1,144 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311683"
 title: "Bill Maher: Victory Begins At Home"
 slug: "bill-maher-victory-begins-at-home-2003"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2003-05-05"
-closing_date: "2003-05-18"
-preview_date: null
-performances: 16
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Virginia Theatre"
-  city: "New York"
-  id: "7020"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2003-05-05"
+  closing: "2003-05-18"
+counts:
+  previews: null
+  performances: 16
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Virginia Theatre"
+      city: "New York"
+      start: "2003-05-05"
+      end: "2003-05-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Bill Maher"
+      person_id: "11199"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "poster designer"
+      name: "Bill Maher"
+      person_id: "11199"
+    - department: "design"
+      role: "sound designer"
+      name: "Jill BC Du+Boff"
+      person_id: "55366"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "John Petrafesa"
+      person_id: "58335"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Michael Matthews"
+      person_id: "78945"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peter R Feuchtwanger"
+      person_id: "89389"
+  producers:
+    - role: "producer"
+      name: "Anne Strickland Squadron"
+      person_id: "5922"
+    - role: "producer (in association with)"
+      name: "Michael Viner"
+      person_id: "79261"
+    - role: "executive producer"
+      name: "Sheila Griffiths"
+      person_id: "99631"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2003-05-04"
+  last_week: "2003-05-18"
+  weeks: 3
+  total_gross: 533861
+  total_attendance: 12034
+  total_performances: 16
+  average_ticket: 44.36
+  average_capacity_pct: 39.9
+  best_week: "2003-05-18"
+  best_week_gross: 244164
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2003-05-04"
+      gross: 118401
+      attendance: 3146
+      capacity_pct: 31.33
+      performances: 0
+    - week: "2003-05-11"
+      gross: 171296
+      attendance: 3915
+      capacity_pct: 38.99
+      performances: 8
+    - week: "2003-05-18"
+      gross: 244164
+      attendance: 4973
+      capacity_pct: 49.53
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Bill Maher: Victory Begins At Home
@@ -34,8 +153,14 @@ sources:
 | Previewed from | — |
 | Closed | 2003-05-18 |
 | Performances | 16 |
-| Theatre | Virginia Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Virginia Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +168,19 @@ sources:
 | --- | --- |
 | Performer | Bill Maher |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -66,6 +203,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Anne Strickland Squadron |
 | producer (in association with) | Michael Viner |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -75,18 +220,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (inspired by book) | Bill Maher |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 2003-05-04 |
+| Last report | 2003-05-18 |
+| Total gross | $533,861 |
+| Paid attendance | 12,034 |
+| Reported performances | 16 |
+| Average ticket | $44.36 |
+| Average capacity | 39.9% |
+| Best week | 2003-05-18 · $244,164 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

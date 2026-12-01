@@ -1,30 +1,225 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322774"
 title: "Come Back, Little Sheba"
 slug: "come-back-little-sheba-1950"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1950-02-15"
-closing_date: "1950-07-29"
-preview_date: null
-performances: 190
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1950-02-15"
+  closing: "1950-07-29"
+counts:
+  previews: null
+  performances: 190
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1950-02-15"
+      end: "1950-07-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Messenger"
+      performer: "Arnold Schulman"
+      person_id: "6743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Postman"
+      performer: "Daniel Reed"
+      person_id: "21049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dennis Weaver"
+      person_id: "23089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie"
+      performer: "Joan Lorring"
+      person_id: "55958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milkman"
+      performer: "John Randolph"
+      person_id: "58402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Turk"
+      performer: "Lonny Chapman"
+      person_id: "68493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Coffman"
+      performer: "Olga Fabian"
+      person_id: "85741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Olive Stacey"
+      person_id: "85918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elmo Huston"
+      performer: "Paul Krauss"
+      person_id: "87761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Polly Rowles"
+      person_id: "90311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bruce"
+      performer: "Robert Cunningham"
+      person_id: "93941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lola"
+      performer: "Shirley Booth"
+      person_id: "99891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doc"
+      performer: "Sidney Blackmer"
+      person_id: "100065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed Anderson"
+      performer: "Wilson Brooks"
+      person_id: "111876"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Daniel Mann"
+      person_id: "20996"
+    - department: "design"
+      role: "lighting designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "costume designer"
+      name: "Lucille Little"
+      person_id: "69912"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate producer"
+      name: "Phyllis Anderson"
+      person_id: "89997"
+  crew:
+    - role: "assistant stage manager"
+      name: "Paul Krauss"
+      person_id: "87761"
+    - role: "stage manager"
+      name: "Philip S Barry"
+      person_id: "89836"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Come Back, Little Sheba (play)"
+  url: "https://en.wikipedia.org/wiki/Come_Back%2C_Little_Sheba_%28play%29"
+  pageid: 444143
+  match_score: 10
+  summary: "Come Back, Little Sheba is a 1950 play by the American dramatist William Inge. Inge wrote the play while he was a teacher at Washington University in St. Louis."
+  plot: "Set in the Midwestern house of Lola and Doc Delaney, the plot centers on how their life is disrupted by the presence of a boarder, Marie, a college art student who has a keen interest in the young men around her.\nMiddle-aged Lola engages in mild flirtations with the milkman and the mailman. She sees in Marie a younger version of herself and encourages her pursuit of her hometown boyfriend, the wealthy Bruce, but also her classmate, the athletic Turk.\nDoc, a chiropractor, abandoned a different career in medicine when he married a pregnant Lola, who subsequently lost the baby.\nA recovering alcoholic, Doc maintains a precarious sobriety. To him, Marie represents youth and opportunities long gone; seeing her with Turk brings out resentments against Lola for ruining his life. Ultimately these feelings cause him to fall off the wagon, and act violently toward Lola. Frightened, she calls Doc's Alcoholics Anonymous sponsor, who comes to collect Doc and take him to a state asylum where he can be sobered up.  When he comes back four days later, Marie has married Bruce and left, and he and Lola reconcile.\nThe title refers to Lola's missing dog, who disappeared before the play's opening and remains gone throughout the story. Lola hopes for the puppy's return throughout the play by calling \"Come back, little Sheba\" daily from the front door, but eventually faces reality and gives up on Sheba's return."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Come Back, Little Sheba
 
 *Original play · opened 15 February 1950 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+Come Back, Little Sheba is a 1950 play by the American dramatist William Inge. Inge wrote the play while he was a teacher at Washington University in St. Louis.
 
 ## Run
 
@@ -34,8 +229,14 @@ sources:
 | Previewed from | — |
 | Closed | 1950-07-29 |
 | Performances | 190 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,11 +251,21 @@ sources:
 | Messenger | Arnold Schulman |
 | Milkman | John Randolph |
 | Mrs. Coffman | Olga Fabian |
-| Performer | Dennis Weaver, Olive Stacey, Polly Rowles |
+| Performer | Dennis Weaver |
+| Performer | Olive Stacey |
+| Performer | Polly Rowles |
 | Postman | Daniel Reed |
 | Turk | Lonny Chapman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,23 +296,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Paul Krauss |
 | stage manager | Philip S Barry |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Set in the Midwestern house of Lola and Doc Delaney, the plot centers on how their life is disrupted by the presence of a boarder, Marie, a college art student who has a keen interest in the young men around her.
+Middle-aged Lola engages in mild flirtations with the milkman and the mailman. She sees in Marie a younger version of herself and encourages her pursuit of her hometown boyfriend, the wealthy Bruce, but also her classmate, the athletic Turk.
+Doc, a chiropractor, abandoned a different career in medicine when he married a pregnant Lola, who subsequently lost the baby.
+A recovering alcoholic, Doc maintains a precarious sobriety. To him, Marie represents youth and opportunities long gone; seeing her with Turk brings out resentments against Lola for ruining his life. Ultimately these feelings cause him to fall off the wagon, and act violently toward Lola. Frightened, she calls Doc's Alcoholics Anonymous sponsor, who comes to collect Doc and take him to a state asylum where he can be sobered up.  When he comes back four days later, Marie has married Bruce and left, and he and Lola reconcile.
+The title refers to Lola's missing dog, who disappeared before the play's opening and remains gone throughout the story. Lola hopes for the puppy's return throughout the play by calling "Come back, little Sheba" daily from the front door, but eventually faces reality and gives up on Sheba's return.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Come Back, Little Sheba (play)](https://en.wikipedia.org/wiki/Come_Back%2C_Little_Sheba_%28play%29) (CC BY-SA).

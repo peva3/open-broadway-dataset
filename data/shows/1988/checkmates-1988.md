@@ -1,25 +1,296 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323923"
 title: "Checkmates"
 slug: "checkmates-1988"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1988-08-04"
-closing_date: "1988-12-31"
-preview_date: null
-performances: 172
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "46th Street Theatre"
-  city: "New York"
-  id: "6906"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1988-08-04"
+  closing: "1988-12-31"
+counts:
+  previews: null
+  performances: 172
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "46th Street Theatre"
+      city: "New York"
+      start: "1988-08-04"
+      end: "1988-12-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sylvester Williams"
+      performer: "Darnell Williams"
+      person_id: "21306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvester Williams"
+      performer: "Denzel Washington"
+      person_id: "23105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura McClellan-Williams"
+      performer: "Elizabeth Van Dyke"
+      person_id: "29788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Cooper"
+      performer: "Gilbert Lewis"
+      person_id: "40488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura McClellan-Williams"
+      performer: "Marsha Jackson"
+      person_id: "74947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Cooper"
+      performer: "Paul Winfield"
+      person_id: "88096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mattie Cooper"
+      performer: "Ruby Dee"
+      person_id: "96720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mattie Cooper"
+      performer: "Yvette Hawkins"
+      person_id: "112376"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Woodie King Jr."
+      person_id: "112103"
+    - department: "design"
+      role: "scenic designer"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "costume designer"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ronald Wallace"
+      person_id: "95820"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Philip Rose"
+      person_id: "89832"
+  crew:
+    - role: "stage manager"
+      name: "Ed DeShae"
+      person_id: "26547"
+    - role: "production manager"
+      name: "\"i\" Robert Bennett"
+      person_id: "93760"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1988-07-24"
+  last_week: "1989-01-01"
+  weeks: 24
+  total_gross: 2396727
+  total_attendance: 125264
+  total_performances: 172
+  average_ticket: 19.13
+  average_capacity_pct: 48.1
+  best_week: "1989-01-01"
+  best_week_gross: 199353
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1988-07-24"
+      gross: 73381
+      attendance: 5084
+      capacity_pct: 60.52
+      performances: 0
+    - week: "1988-07-31"
+      gross: 93819
+      attendance: 6756
+      capacity_pct: 80.43
+      performances: 0
+    - week: "1988-08-07"
+      gross: 106504
+      attendance: 7738
+      capacity_pct: 69.09
+      performances: 4
+    - week: "1988-08-14"
+      gross: 97948
+      attendance: 4590
+      capacity_pct: 40.98
+      performances: 8
+    - week: "1988-08-21"
+      gross: 96343
+      attendance: 4889
+      capacity_pct: 43.65
+      performances: 8
+    - week: "1988-08-28"
+      gross: 89847
+      attendance: 4639
+      capacity_pct: 41.42
+      performances: 8
+    - week: "1988-09-04"
+      gross: 82096
+      attendance: 4386
+      capacity_pct: 39.16
+      performances: 8
+    - week: "1988-09-11"
+      gross: 76320
+      attendance: 4080
+      capacity_pct: 36.43
+      performances: 8
+    - week: "1988-09-18"
+      gross: 69508
+      attendance: 3934
+      capacity_pct: 35.13
+      performances: 8
+    - week: "1988-09-25"
+      gross: 77656
+      attendance: 4087
+      capacity_pct: 36.49
+      performances: 8
+    - week: "1988-10-02"
+      gross: 87721
+      attendance: 3910
+      capacity_pct: 34.91
+      performances: 8
+    - week: "1988-10-09"
+      gross: 102579
+      attendance: 5429
+      capacity_pct: 48.47
+      performances: 8
+    - week: "1988-10-16"
+      gross: 109100
+      attendance: 5863
+      capacity_pct: 52.35
+      performances: 8
+    - week: "1988-10-23"
+      gross: 117165
+      attendance: 6606
+      capacity_pct: 58.98
+      performances: 8
+    - week: "1988-10-30"
+      gross: 119545
+      attendance: 6300
+      capacity_pct: 56.25
+      performances: 8
+    - week: "1988-11-06"
+      gross: 95787
+      attendance: 4586
+      capacity_pct: 40.95
+      performances: 8
+    - week: "1988-11-13"
+      gross: 130622
+      attendance: 6418
+      capacity_pct: 57.3
+      performances: 8
+    - week: "1988-11-20"
+      gross: 110629
+      attendance: 5580
+      capacity_pct: 49.82
+      performances: 8
+    - week: "1988-11-27"
+      gross: 134747
+      attendance: 5523
+      capacity_pct: 49.31
+      performances: 8
+    - week: "1988-12-04"
+      gross: 101240
+      attendance: 5050
+      capacity_pct: 45.09
+      performances: 8
+    - week: "1988-12-11"
+      gross: 95291
+      attendance: 4173
+      capacity_pct: 37.26
+      performances: 8
+    - week: "1988-12-18"
+      gross: 70461
+      attendance: 4218
+      capacity_pct: 37.66
+      performances: 8
+    - week: "1988-12-25"
+      gross: 59065
+      attendance: 3839
+      capacity_pct: 34.28
+      performances: 8
+    - week: "1989-01-01"
+      gross: 199353
+      attendance: 7586
+      capacity_pct: 67.73
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Checkmates
@@ -34,19 +305,37 @@ sources:
 | Previewed from | — |
 | Closed | 1988-12-31 |
 | Performances | 172 |
-| Theatre | 46th Street Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | 46th Street Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Frank Cooper | Gilbert Lewis, Paul Winfield |
-| Laura McClellan-Williams | Elizabeth Van Dyke, Marsha Jackson |
-| Mattie Cooper | Ruby Dee, Yvette Hawkins |
-| Sylvester Williams | Darnell Williams, Denzel Washington |
+| Frank Cooper | Gilbert Lewis |
+| Frank Cooper | Paul Winfield |
+| Laura McClellan-Williams | Elizabeth Van Dyke |
+| Laura McClellan-Williams | Marsha Jackson |
+| Mattie Cooper | Yvette Hawkins |
+| Mattie Cooper | Ruby Dee |
+| Sylvester Williams | Darnell Williams |
+| Sylvester Williams | Denzel Washington |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -81,6 +370,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production manager | "i" Robert Bennett |
 | stage manager | Ed DeShae |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -91,17 +384,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 24 |
+| First report | 1988-07-24 |
+| Last report | 1989-01-01 |
+| Total gross | $2,396,727 |
+| Paid attendance | 125,264 |
+| Reported performances | 172 |
+| Average ticket | $19.13 |
+| Average capacity | 48.1% |
+| Best week | 1989-01-01 · $199,353 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,25 +1,341 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311867"
 title: "The Rainmaker"
 slug: "the-rainmaker-1999"
+aliases: []
 show_type: null
 production_type: "revival"
-opening_date: "1999-11-11"
-closing_date: "2000-01-23"
-preview_date: null
-performances: 74
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1999-11-11"
+  closing: "2000-01-23"
+counts:
+  previews: null
+  performances: 74
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "1999-11-11"
+      end: "2000-01-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lizzie Curry"
+      performer: "Angela Reed"
+      person_id: "4985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff Thomas"
+      performer: "Bernie McInerney"
+      person_id: "9789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farmhand"
+      performer: "Brian Ibsen"
+      person_id: "12877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Curry"
+      performer: "David Aaron Baker"
+      person_id: "21471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farmhand"
+      performer: "David Harbour"
+      person_id: "21816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farmhand"
+      performer: "Donovan McGrath"
+      person_id: "24507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farmhand"
+      performer: "Dustin Tucker"
+      person_id: "25956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farmhand"
+      performer: "Eric Axen"
+      person_id: "31104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farmhand"
+      performer: "Jason Winther"
+      person_id: "53209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lizzie Curry"
+      performer: "Jayne Atkinson"
+      person_id: "53380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "H.C. Curry"
+      performer: "Jerry Hardin"
+      person_id: "54940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noah Curry"
+      performer: "John Bedford Lloyd"
+      person_id: "56876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noah Curry"
+      performer: "Mark Zimmerman"
+      person_id: "74853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "File"
+      performer: "Randle Mell"
+      person_id: "91318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farmhand"
+      performer: "Rey Lucas"
+      person_id: "92341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farmhand"
+      performer: "Scott McTyer Cowart"
+      person_id: "99024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Starbuck"
+      performer: "Stevie Ray Dallimore"
+      person_id: "101739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Starbuck"
+      performer: "Woody Harrelson"
+      person_id: "112113"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Louis Rosen"
+      person_id: "69241"
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "fight director"
+      name: "David Leong"
+      person_id: "21983"
+    - department: "direction"
+      role: "roundabout director of casting and artistic development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "roundabout associate artistic director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "design"
+      role: "sound designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "special effects designer"
+      name: "Gregory Meeh"
+      person_id: "41991"
+    - department: "design"
+      role: "scenic designer"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "costume designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "Lori M Doyle"
+      person_id: "68648"
+    - role: "stage manager"
+      name: "Michael Sisolak"
+      person_id: "79184"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1999-10-24"
+  last_week: "2000-01-23"
+  weeks: 14
+  total_gross: 3321242
+  total_attendance: 88453
+  total_performances: 82
+  average_ticket: 37.55
+  average_capacity_pct: 82.9
+  best_week: "1999-11-28"
+  best_week_gross: 276314
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1999-10-24"
+      gross: 175781
+      attendance: 5525
+      capacity_pct: 92.27
+      performances: 0
+    - week: "1999-10-31"
+      gross: 242435
+      attendance: 6383
+      capacity_pct: 79.95
+      performances: 0
+    - week: "1999-11-07"
+      gross: 255147
+      attendance: 7377
+      capacity_pct: 92.4
+      performances: 0
+    - week: "1999-11-14"
+      gross: 226789
+      attendance: 7710
+      capacity_pct: 96.57
+      performances: 5
+    - week: "1999-11-21"
+      gross: 272174
+      attendance: 7196
+      capacity_pct: 90.13
+      performances: 8
+    - week: "1999-11-28"
+      gross: 276314
+      attendance: 6544
+      capacity_pct: 81.96
+      performances: 8
+    - week: "1999-12-05"
+      gross: 274364
+      attendance: 7006
+      capacity_pct: 87.75
+      performances: 8
+    - week: "1999-12-12"
+      gross: 271333
+      attendance: 6820
+      capacity_pct: 85.42
+      performances: 8
+    - week: "1999-12-19"
+      gross: 252558
+      attendance: 5578
+      capacity_pct: 69.86
+      performances: 8
+    - week: "1999-12-26"
+      gross: 183612
+      attendance: 5028
+      capacity_pct: 62.98
+      performances: 8
+    - week: "2000-01-02"
+      gross: 147501
+      attendance: 3951
+      capacity_pct: 79.18
+      performances: 5
+    - week: "2000-01-09"
+      gross: 249475
+      attendance: 6353
+      capacity_pct: 79.57
+      performances: 8
+    - week: "2000-01-16"
+      gross: 260783
+      attendance: 6769
+      capacity_pct: 84.78
+      performances: 8
+    - week: "2000-01-23"
+      gross: 232976
+      attendance: 6213
+      capacity_pct: 77.82
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Rainmaker
@@ -34,23 +350,43 @@ sources:
 | Previewed from | — |
 | Closed | 2000-01-23 |
 | Performances | 74 |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Bill Starbuck | Stevie Ray Dallimore, Woody Harrelson |
-| Farmhand | Brian Ibsen, David Harbour, Donovan McGrath, Dustin Tucker, Eric Axen, Jason Winther, Rey Lucas, Scott McTyer Cowart |
+| Bill Starbuck | Stevie Ray Dallimore |
+| Bill Starbuck | Woody Harrelson |
+| Farmhand | Brian Ibsen |
+| Farmhand | David Harbour |
+| Farmhand | Donovan McGrath |
+| Farmhand | Dustin Tucker |
+| Farmhand | Eric Axen |
+| Farmhand | Jason Winther |
+| Farmhand | Rey Lucas |
+| Farmhand | Scott McTyer Cowart |
 | File | Randle Mell |
 | H.C. Curry | Jerry Hardin |
 | Jim Curry | David Aaron Baker |
-| Lizzie Curry | Angela Reed, Jayne Atkinson |
-| Noah Curry | John Bedford Lloyd, Mark Zimmerman |
+| Lizzie Curry | Angela Reed |
+| Lizzie Curry | Jayne Atkinson |
+| Noah Curry | John Bedford Lloyd |
+| Noah Curry | Mark Zimmerman |
 | Sheriff Thomas | Bernie McInerney |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -96,6 +432,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Lori M Doyle |
 | stage manager | Michael Sisolak |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -105,17 +445,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal coach | Kate Wilson |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 14 |
+| First report | 1999-10-24 |
+| Last report | 2000-01-23 |
+| Total gross | $3,321,242 |
+| Paid attendance | 88,453 |
+| Reported performances | 82 |
+| Average ticket | $37.55 |
+| Average capacity | 82.9% |
+| Best week | 1999-11-28 · $276,314 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

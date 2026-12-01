@@ -1,30 +1,586 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4159"
 title: "Cyrano - The Musical"
 slug: "cyrano-the-musical-1993"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1993-11-21"
-closing_date: "1994-03-20"
-preview_date: null
-performances: 137
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Neil Simon Theatre"
-  city: "New York"
-  id: "6985"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1993-11-21"
+  closing: "1994-03-20"
+counts:
+  previews: null
+  performances: 137
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Neil Simon Theatre"
+      city: "New York"
+      start: "1993-11-21"
+      end: "1994-03-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Adam Pelty"
+      person_id: "813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ann Van Cleave"
+      person_id: "5450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roxane"
+      performer: "Anne Runolfsson"
+      person_id: "5906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cyrano"
+      performer: "Bill Van Dijk"
+      person_id: "11310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bjorn Johnson"
+      person_id: "11675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carina Andersson"
+      person_id: "14208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "\"i\" Charles West"
+      person_id: "17145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Christian Nova"
+      person_id: "17834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Christopher Eaton Bailey"
+      person_id: "18062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Daniel Guzman"
+      person_id: "20935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ragueneau"
+      performer: "Ed Dixon"
+      person_id: "26549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elizabeth Acosta"
+      person_id: "29477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Geoffrey Blaisdell"
+      person_id: "38182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Barbour"
+      person_id: "51196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jeff Gardner"
+      person_id: "54175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cyrano"
+      performer: "Jordan Bennett"
+      person_id: "59245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chaperone"
+      performer: "Joy Hermalyn"
+      person_id: "60449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kerry O'Malley"
+      person_id: "63566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Montfleury"
+      performer: "Mark Agnes"
+      person_id: "74556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christian De Neuvillette"
+      performer: "Max Baker"
+      person_id: "77293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michele Ragusa"
+      person_id: "79392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michelle Dawson"
+      person_id: "79417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christian"
+      performer: "Paul Anthony Stewart"
+      person_id: "87426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Le Bret"
+      performer: "Paul Schoeffler"
+      person_id: "87975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peter Lockyer"
+      person_id: "89301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robin Skye"
+      person_id: "95178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rose McGuire"
+      person_id: "96189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sam Scalamoni"
+      person_id: "98191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stuart Marland"
+      person_id: "101852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tami Tappan"
+      person_id: "103008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ted Keegan"
+      person_id: "103228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "De Guiche"
+      performer: "Timothy Nolen"
+      person_id: "105086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tom Polum"
+      person_id: "105565"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Ad Van+Dijk"
+      person_id: "647"
+    - department: "music"
+      role: "conductor"
+      name: "Constantine Kitsopoulos"
+      person_id: "19631"
+    - department: "music"
+      role: "orchestrator"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "lyricist"
+      name: "Koen Van+Dijk"
+      person_id: "64091"
+    - department: "music"
+      role: "bookwriter/lyricist"
+      name: "Koen Van+Dijk"
+      person_id: "64091"
+    - department: "music"
+      role: "lyricist (additional)"
+      name: "Sheldon Harnick"
+      person_id: "99680"
+    - department: "direction"
+      role: "director"
+      name: "Eddy Habbema"
+      person_id: "26849"
+    - department: "direction"
+      role: "associate director"
+      name: "Eleanor Fazan"
+      person_id: "29039"
+    - department: "direction"
+      role: "fight director"
+      name: "Malcom Ranson"
+      person_id: "71795"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Brian Nason"
+      person_id: "12919"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Durfee"
+      person_id: "25901"
+    - department: "design"
+      role: "special effects designer"
+      name: "Gregory Meeh"
+      person_id: "41991"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Marcia K McDonald"
+      person_id: "72162"
+    - department: "design"
+      role: "scenic designer"
+      name: "Paul Gallis"
+      person_id: "87617"
+    - department: "design"
+      role: "lighting designer"
+      name: "Reinier Tweebeeke"
+      person_id: "92091"
+    - department: "design"
+      role: "sound designer"
+      name: "Rogier Van Rossum"
+      person_id: "95473"
+    - department: "design"
+      role: "make-up designer"
+      name: "Sjoerd Didden"
+      person_id: "100376"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Winnie Gallis"
+      person_id: "112003"
+    - department: "design"
+      role: "costume designer"
+      name: "Yan Tax"
+      person_id: "112219"
+  producers:
+    - role: "producer"
+      name: "Joop Van+Den+Ende"
+      person_id: "59240"
+    - role: "producer (in association with)"
+      name: "Peter T Kulok"
+      person_id: "89444"
+    - role: "executive producer"
+      name: "Robin De Levita"
+      person_id: "95128"
+  crew:
+    - role: "production stage manager"
+      name: "Bob Borod"
+      person_id: "11940"
+    - role: "stage manager"
+      name: "David John O'Brien"
+      person_id: "21889"
+  orchestra:
+    - instrument: "cello"
+      performer: "Alvin McCall"
+      person_id: "4104"
+      chair: null
+    - instrument: "percussion"
+      performer: "Dean Witten"
+      person_id: "22605"
+      chair: null
+    - instrument: "keyboards"
+      performer: "Ethyl Will"
+      person_id: "32267"
+      chair: null
+    - instrument: "bass"
+      performer: "Jeffrey Carney"
+      person_id: "54281"
+      chair: null
+    - instrument: "trombone"
+      performer: "Nathan Durham"
+      person_id: "83915"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Neil Balm"
+      person_id: "84100"
+      chair: null
+    - instrument: "french horn"
+      performer: "Peter Gordon"
+      person_id: "89180"
+      chair: null
+    - instrument: "viola"
+      performer: "Rachel Evans"
+      person_id: "90839"
+      chair: null
+    - instrument: "woodwinds"
+      performer: "Richard Shapiro"
+      person_id: "93139"
+      chair: null
+    - instrument: "violin"
+      performer: "Robert Shaw"
+      person_id: "94803"
+      chair: null
+    - instrument: "guitar"
+      performer: "Scott Kuney"
+      person_id: "99009"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1993-10-24"
+  last_week: "1994-03-20"
+  weeks: 22
+  total_gross: 4135600
+  total_attendance: 125574
+  total_performances: 137
+  average_ticket: 32.93
+  average_capacity_pct: 53.9
+  best_week: "1994-01-02"
+  best_week_gross: 361805
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1993-10-24"
+      gross: 205978
+      attendance: 7304
+      capacity_pct: 78.22
+      performances: 0
+    - week: "1993-10-31"
+      gross: 192812
+      attendance: 7335
+      capacity_pct: 68.73
+      performances: 0
+    - week: "1993-11-07"
+      gross: 187258
+      attendance: 6903
+      capacity_pct: 64.68
+      performances: 0
+    - week: "1993-11-14"
+      gross: 203129
+      attendance: 6516
+      capacity_pct: 61.06
+      performances: 0
+    - week: "1993-11-21"
+      gross: 190373
+      attendance: 6536
+      capacity_pct: 61.24
+      performances: 1
+    - week: "1993-11-28"
+      gross: 313385
+      attendance: 7622
+      capacity_pct: 71.42
+      performances: 8
+    - week: "1993-12-05"
+      gross: 276186
+      attendance: 6213
+      capacity_pct: 58.22
+      performances: 8
+    - week: "1993-12-12"
+      gross: 269143
+      attendance: 6252
+      capacity_pct: 58.58
+      performances: 8
+    - week: "1993-12-19"
+      gross: 207789
+      attendance: 5187
+      capacity_pct: 48.6
+      performances: 8
+    - week: "1993-12-26"
+      gross: 158350
+      attendance: 3699
+      capacity_pct: 34.66
+      performances: 8
+    - week: "1994-01-02"
+      gross: 361805
+      attendance: 7747
+      capacity_pct: 72.59
+      performances: 8
+    - week: "1994-01-09"
+      gross: 178136
+      attendance: 5788
+      capacity_pct: 54.24
+      performances: 8
+    - week: "1994-01-16"
+      gross: 191747
+      attendance: 6475
+      capacity_pct: 60.67
+      performances: 8
+    - week: "1994-01-23"
+      gross: 152233
+      attendance: 4998
+      capacity_pct: 46.83
+      performances: 8
+    - week: "1994-01-30"
+      gross: 135917
+      attendance: 4366
+      capacity_pct: 40.91
+      performances: 8
+    - week: "1994-02-06"
+      gross: 151264
+      attendance: 5771
+      capacity_pct: 54.08
+      performances: 8
+    - week: "1994-02-13"
+      gross: 144379
+      attendance: 4925
+      capacity_pct: 46.15
+      performances: 8
+    - week: "1994-02-20"
+      gross: 173386
+      attendance: 5765
+      capacity_pct: 54.02
+      performances: 8
+    - week: "1994-02-27"
+      gross: 116989
+      attendance: 4119
+      capacity_pct: 38.6
+      performances: 8
+    - week: "1994-03-06"
+      gross: 92719
+      attendance: 3383
+      capacity_pct: 31.7
+      performances: 8
+    - week: "1994-03-13"
+      gross: 110588
+      attendance: 4002
+      capacity_pct: 37.5
+      performances: 8
+    - week: "1994-03-20"
+      gross: 122034
+      attendance: 4668
+      capacity_pct: 43.74
+      performances: 8
+wikipedia:
+  title: "Cyrano: The Musical"
+  url: "https://en.wikipedia.org/wiki/Cyrano%3A_The_Musical"
+  pageid: 10016249
+  match_score: 9
+  summary: "Cyrano: The Musical is a musical with music by Ad van Dijk, an original book and lyrics (in Dutch) by Koen van Dijk. For the Broadway production, English lyrics were provided by Peter Reeves, with additional lyrics by Sheldon Harnick.\nProduced by Joop van den Ende, the original Dutch production Cyrano de Musical premiered in 1992 at the Stadsschouwburg (City Theatre) in Amsterdam. It is based on Edmond Rostand's classic 1897 play of the same name focusing on a love triangle involving the large-nosed poetic Cyrano de Bergerac, his beautiful cousin Roxane, and his classically handsome but inarticulate friend Christian de Neuvillette who, unaware of Cyrano's unrequited passion for Roxane, imposes upon him to provide the romantic words he can use to woo her successfully in mid-17th century Paris.\nAfter 38 previews, the Broadway production, directed by Eddy Habbema, opened on November 21, 1993, at the Neil Simon Theatre, where it ran for 137 performances. The cast included Bill van Dijk as Cyrano, Anne Runolfsson as Roxane, and Paul Anthony Stewart as Christian, with James Barbour and Jeff Gardner in supporting roles. Timothy Nolen played Comte de Guiche and later took over the role of …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Cyrano - The Musical
 
 *Original musical · opened 21 November 1993 at the Neil Simon Theatre, New York*
+
+## Summary
+
+Cyrano: The Musical is a musical with music by Ad van Dijk, an original book and lyrics (in Dutch) by Koen van Dijk. For the Broadway production, English lyrics were provided by Peter Reeves, with additional lyrics by Sheldon Harnick.
+Produced by Joop van den Ende, the original Dutch production Cyrano de Musical premiered in 1992 at the Stadsschouwburg (City Theatre) in Amsterdam. It is based on Edmond Rostand's classic 1897 play of the same name focusing on a love triangle involving the large-nosed poetic Cyrano de Bergerac, his beautiful cousin Roxane, and his classically handsome but inarticulate friend Christian de Neuvillette who, unaware of Cyrano's unrequited passion for Roxane, imposes upon him to provide the romantic words he can use to woo her successfully in mid-17th century Paris.
+After 38 previews, the Broadway production, directed by Eddy Habbema, opened on November 21, 1993, at the Neil Simon Theatre, where it ran for 137 performances. The cast included Bill van Dijk as Cyrano, Anne Runolfsson as Roxane, and Paul Anthony Stewart as Christian, with James Barbour and Jeff Gardner in supporting roles. Timothy Nolen played Comte de Guiche and later took over the role of …
 
 ## Run
 
@@ -34,8 +590,14 @@ sources:
 | Previewed from | — |
 | Closed | 1994-03-20 |
 | Performances | 137 |
-| Theatre | Neil Simon Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Neil Simon Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,16 +606,42 @@ sources:
 | Chaperone | Joy Hermalyn |
 | Christian | Paul Anthony Stewart |
 | Christian De Neuvillette | Max Baker |
-| Cyrano | Bill Van Dijk, Jordan Bennett |
+| Cyrano | Bill Van Dijk |
+| Cyrano | Jordan Bennett |
 | De Guiche | Timothy Nolen |
-| Ensemble | "i" Charles West, Adam Pelty, Ann Van Cleave, Bjorn Johnson, Carina Andersson, Christopher Eaton Bailey, Daniel Guzman, Elizabeth Acosta, Geoffrey Blaisdell, James Barbour, Jeff Gardner, Kerry O'Malley, Michele Ragusa, Michelle Dawson, Peter Lockyer, Robin Skye, Sam Scalamoni, Stuart Marland, Tami Tappan, Tom Polum |
+| Ensemble | Stuart Marland |
+| Ensemble | Tami Tappan |
+| Ensemble | Tom Polum |
+| Ensemble | Bjorn Johnson |
+| Ensemble | Carina Andersson |
+| Ensemble | "i" Charles West |
+| Ensemble | Christopher Eaton Bailey |
+| Ensemble | Daniel Guzman |
+| Ensemble | Elizabeth Acosta |
+| Ensemble | Geoffrey Blaisdell |
+| Ensemble | James Barbour |
+| Ensemble | Jeff Gardner |
+| Ensemble | Ann Van Cleave |
+| Ensemble | Kerry O'Malley |
+| Ensemble | Michele Ragusa |
+| Ensemble | Michelle Dawson |
+| Ensemble | Adam Pelty |
+| Ensemble | Peter Lockyer |
+| Ensemble | Robin Skye |
+| Ensemble | Sam Scalamoni |
 | Le Bret | Paul Schoeffler |
 | Montfleury | Mark Agnes |
-| Performer | Christian Nova, Rose McGuire, Ted Keegan |
+| Performer | Ted Keegan |
+| Performer | Christian Nova |
+| Performer | Rose McGuire |
 | Ragueneau | Ed Dixon |
 | Roxane | Anne Runolfsson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -137,16 +725,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Roy Sears |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 22 |
+| First report | 1993-10-24 |
+| Last report | 1994-03-20 |
+| Total gross | $4,135,600 |
+| Paid attendance | 125,574 |
+| Reported performances | 137 |
+| Average ticket | $32.93 |
+| Average capacity | 53.9% |
+| Best week | 1994-01-02 · $361,805 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Cyrano: The Musical](https://en.wikipedia.org/wiki/Cyrano%3A_The_Musical) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

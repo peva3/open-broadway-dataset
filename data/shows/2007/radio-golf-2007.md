@@ -1,30 +1,273 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11372"
 title: "Radio Golf"
 slug: "radio-golf-2007"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2007-05-08"
-closing_date: "2007-07-01"
-preview_date: null
-performances: 64
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2007-05-08"
+  closing: "2007-07-01"
+counts:
+  previews: null
+  performances: 64
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "2007-05-08"
+      end: "2007-07-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Elder Joseph Barlow"
+      performer: "Anthony Chisholm"
+      person_id: "6146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roosevelt Hicks"
+      performer: "Billy Eugene Jones"
+      person_id: "11507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sterling Johnson"
+      performer: "Cedric Young"
+      person_id: "15691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harmond Wilks"
+      performer: "Harry Lennix"
+      person_id: "44172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roosevelt Hicks"
+      performer: "James A Williams"
+      person_id: "51144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sterling Johnson"
+      performer: "John Earl Jelks"
+      person_id: "57362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mame Wilks"
+      performer: "Rosalyn Coleman"
+      person_id: "95998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mame Wilks"
+      performer: "Tonya Pinkins"
+      person_id: "105998"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (original music & arrangement)"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "direction"
+      role: "assistant director"
+      name: "Derrick Sanders"
+      person_id: "23159"
+    - department: "direction"
+      role: "director"
+      name: "Kenny Leon"
+      person_id: "63500"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Charlie Smith"
+      person_id: "17240"
+    - department: "design"
+      role: "associate sound designer"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "lighting designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Maiko Matsushima"
+      person_id: "71700"
+    - department: "design"
+      role: "costume designer"
+      name: "Susan Hilferty"
+      person_id: "102108"
+  producers:
+    - role: "producer (in association with)"
+      name: "Jack Viertel"
+      person_id: "50719"
+    - role: "executive producer"
+      name: "Nicole Kastrinos"
+      person_id: "84782"
+    - role: "producer"
+      name: "Tamara Tunie"
+      person_id: "102998"
+  crew:
+    - role: "production manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "stage manager"
+      name: "Marion Friedman"
+      person_id: "74054"
+    - role: "production stage manager"
+      name: "Narda Alcorn"
+      person_id: "83699"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2007-04-22"
+  last_week: "2007-07-01"
+  weeks: 11
+  total_gross: 1825735
+  total_attendance: 46200
+  total_performances: 64
+  average_ticket: 39.52
+  average_capacity_pct: 52.7
+  best_week: "2007-07-01"
+  best_week_gross: 255162
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2007-04-22"
+      gross: 62832
+      attendance: 1742
+      capacity_pct: 53.67
+      performances: 0
+    - week: "2007-04-29"
+      gross: 133896
+      attendance: 3620
+      capacity_pct: 47.8
+      performances: 0
+    - week: "2007-05-06"
+      gross: 136285
+      attendance: 3737
+      capacity_pct: 49.34
+      performances: 0
+    - week: "2007-05-13"
+      gross: 184370
+      attendance: 4790
+      capacity_pct: 55.34
+      performances: 8
+    - week: "2007-05-20"
+      gross: 194551
+      attendance: 5238
+      capacity_pct: 60.51
+      performances: 8
+    - week: "2007-05-27"
+      gross: 180510
+      attendance: 4600
+      capacity_pct: 53.14
+      performances: 8
+    - week: "2007-06-03"
+      gross: 172862
+      attendance: 4406
+      capacity_pct: 50.9
+      performances: 8
+    - week: "2007-06-10"
+      gross: 166369
+      attendance: 4105
+      capacity_pct: 47.42
+      performances: 8
+    - week: "2007-06-17"
+      gross: 165591
+      attendance: 3869
+      capacity_pct: 44.7
+      performances: 8
+    - week: "2007-06-24"
+      gross: 173307
+      attendance: 4087
+      capacity_pct: 47.22
+      performances: 8
+    - week: "2007-07-01"
+      gross: 255162
+      attendance: 6006
+      capacity_pct: 69.39
+      performances: 8
+wikipedia:
+  title: "Radio Golf"
+  url: "https://en.wikipedia.org/wiki/Radio_Golf"
+  pageid: 1396635
+  match_score: 9
+  summary: "Radio Golf is a play by American playwright, August Wilson, the final installment in his ten-part series, The Century Cycle, and his final work overall. It was first performed in 2005 by the Yale Repertory Theatre in New Haven, Connecticut and had its Broadway premiere in 2007 at the Cort Theatre."
+  plot: "Harmond Wilks, an Ivy League-educated man who has inherited a real estate agency from his father, his ambitious wife Mame, and his friend Roosevelt Hicks want to redevelop the Hill District in Pittsburgh, Pennsylvania. The project, called the Bedford Hills Redevelopment Project, includes two high-rise apartment buildings and high-end chain stores like Starbucks, Whole Foods, and Barnes & Noble. Harmond is also about to declare his candidacy to be Pittsburgh's first black mayor. Roosevelt has just been named a vice-president of Mellon Bank and has been tapped by a Bernie Smith to help him acquire a local radio station at less than market value, which is possible through a minority tax incentive.\nA complication arises when Harmond discovers that the house at 1839 Wylie, slated for demolition, was acquired illegally. Harmond offers the owner of the property market value for the house, but the owner refuses to sell. Harmond decides the only way to proceed is to build around the house, which will require minor modifications to the planned development, and calls the demolition company to cancel the demolition. Roosevelt sees no reason to delay since no one but Harmond, Roosevelt, Mame, and the house's owner know the truth, a view Mame supports. When, on the day of the demolition, which Roosevelt has put back into motion, Harmond refuses to be swayed from his stand, Roosevelt announces he will be buying Harmond out and Bernie Smith will be helping him. Harmond accuses Roosevelt of being Smith's \"black face\" and the two argue over the consequences of Harmond demanding changes in the development plans and if Roosevelt is allowing himself to be used by Bernie Smith.  Harmond tells Roosevelt to leave the Bedford Hills Redevelopment office, which is owned by Wilks Realty. The scene ends with Harmond leaving the office to join the group of Hill residents at 1839 Wylie protesting the demolition."
+  awards_text: "Awards\n2007 New York Drama Critics' Circle Award for Best American Play\nNominations\n2007 Tony Award for Best Play\n2007 Tony Award for Best Featured Actor in a Play -- Anthony Chisholm\n2007 Tony Award for Best Featured Actor in a Play -- John Earl Jelks\n2007 Drama Desk Award for Outstanding Play\n2007 Drama League Award for Distinguished Production of a Play\n2007 Outer Critics Circle Award for Outstanding New Broadway Play"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Radio Golf
 
 *Original play · opened 08 May 2007 at the Cort Theatre (Broadway), New York*
+
+## Summary
+
+Radio Golf is a play by American playwright, August Wilson, the final installment in his ten-part series, The Century Cycle, and his final work overall. It was first performed in 2005 by the Yale Repertory Theatre in New Haven, Connecticut and had its Broadway premiere in 2007 at the Cort Theatre.
 
 ## Run
 
@@ -34,8 +277,14 @@ sources:
 | Previewed from | — |
 | Closed | 2007-07-01 |
 | Performances | 64 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,11 +292,18 @@ sources:
 | --- | --- |
 | Elder Joseph Barlow | Anthony Chisholm |
 | Harmond Wilks | Harry Lennix |
-| Mame Wilks | Rosalyn Coleman, Tonya Pinkins |
-| Roosevelt Hicks | Billy Eugene Jones, James A Williams |
-| Sterling Johnson | Cedric Young, John Earl Jelks |
+| Mame Wilks | Tonya Pinkins |
+| Mame Wilks | Rosalyn Coleman |
+| Roosevelt Hicks | Billy Eugene Jones |
+| Roosevelt Hicks | James A Williams |
+| Sterling Johnson | Cedric Young |
+| Sterling Johnson | John Earl Jelks |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -97,6 +353,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Narda Alcorn |
 | stage manager | Marion Friedman |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -107,17 +367,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal coach | Erin Annarella |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 2007-04-22 |
+| Last report | 2007-07-01 |
+| Total gross | $1,825,735 |
+| Paid attendance | 46,200 |
+| Reported performances | 64 |
+| Average ticket | $39.52 |
+| Average capacity | 52.7% |
+| Best week | 2007-07-01 · $255,162 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Harmond Wilks, an Ivy League-educated man who has inherited a real estate agency from his father, his ambitious wife Mame, and his friend Roosevelt Hicks want to redevelop the Hill District in Pittsburgh, Pennsylvania. The project, called the Bedford Hills Redevelopment Project, includes two high-rise apartment buildings and high-end chain stores like Starbucks, Whole Foods, and Barnes & Noble. Harmond is also about to declare his candidacy to be Pittsburgh's first black mayor. Roosevelt has just been named a vice-president of Mellon Bank and has been tapped by a Bernie Smith to help him acquire a local radio station at less than market value, which is possible through a minority tax incentive.
+A complication arises when Harmond discovers that the house at 1839 Wylie, slated for demolition, was acquired illegally. Harmond offers the owner of the property market value for the house, but the owner refuses to sell. Harmond decides the only way to proceed is to build around the house, which will require minor modifications to the planned development, and calls the demolition company to cancel the demolition. Roosevelt sees no reason to delay since no one but Harmond, Roosevelt, Mame, and the house's owner know the truth, a view Mame supports. When, on the day of the demolition, which Roosevelt has put back into motion, Harmond refuses to be swayed from his stand, Roosevelt announces he will be buying Harmond out and Bernie Smith will be helping him. Harmond accuses Roosevelt of being Smith's "black face" and the two argue over the consequences of Harmond demanding changes in the development plans and if Roosevelt is allowing himself to be used by Bernie Smith.  Harmond tells Roosevelt to leave the Bedford Hills Redevelopment office, which is owned by Wilks Realty. The scene ends with Harmond leaving the office to join the group of Hill residents at 1839 Wylie protesting the demolition.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Radio Golf](https://en.wikipedia.org/wiki/Radio_Golf) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

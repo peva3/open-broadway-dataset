@@ -1,25 +1,430 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6466"
 title: "Out of this World"
 slug: "out-of-this-world-1950"
+aliases:
+  - "Heaven Sent (working title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1950-12-21"
-closing_date: "1951-05-05"
-preview_date: null
-performances: 157
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "New Century Theatre"
-  city: "New York"
-  id: "5223"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1950-12-21"
+  closing: "1951-05-05"
+counts:
+  previews: null
+  performances: 157
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "New Century Theatre"
+      city: "New York"
+      start: "1950-12-21"
+      end: "1951-05-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Singer"
+      performer: "BJ Keating"
+      person_id: "8002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chloe"
+      performer: "Barbara Ashley"
+      person_id: "8118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Barbara Weaver"
+      person_id: "8415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Barton Mumaw"
+      person_id: "8641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juno"
+      performer: "Charlotte Greenwood"
+      person_id: "17310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Niki Skolianos"
+      performer: "David Burns"
+      person_id: "21575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "David Nillo"
+      person_id: "22103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Doria Avila"
+      person_id: "24594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Eleanor Fairchild"
+      person_id: "29034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Enid Hall"
+      person_id: "31031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Eric Kristen"
+      person_id: "31184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Frank Milton"
+      person_id: "35778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jupiter"
+      performer: "George Jongeyans"
+      person_id: "38944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Gisella Svetlik"
+      person_id: "40676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Glen Tetley"
+      person_id: "40937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jacqueline Sager"
+      person_id: "50983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jan Kovac"
+      person_id: "52403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Night"
+      performer: "Janet Collins"
+      person_id: "52845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joan Engel"
+      person_id: "55896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joan Kruger"
+      person_id: "55950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joe Hill"
+      person_id: "56345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joe Hill"
+      person_id: "56346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "John Mayo"
+      person_id: "58085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Schickling"
+      person_id: "58514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Schmidt"
+      person_id: "58518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ken Ayers"
+      person_id: "63134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Leo Kayeworth"
+      person_id: "66095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lois Monroe"
+      person_id: "68363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Michael Kingsley"
+      person_id: "78852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Nola Fairbanks"
+      person_id: "85133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Orrin Hill"
+      person_id: "86168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Paul Lyday"
+      person_id: "87794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vulcania"
+      performer: "Peggy Rea"
+      person_id: "88670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen"
+      performer: "Priscilla Gillette"
+      person_id: "90424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Strephon"
+      performer: "Ray Harrison"
+      person_id: "91530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Richard Curry"
+      person_id: "92636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Baird"
+      person_id: "93731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Shirley Ann Prior"
+      person_id: "99878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Stanley Simmons"
+      person_id: "100956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "\"ii\" Stanley Simmons"
+      person_id: "100958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Virginia Bosler"
+      person_id: "107803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Art O'Malley"
+      performer: "William Eythe"
+      person_id: "110575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mercury"
+      performer: "William Redfield"
+      person_id: "111368"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Genevieve Pitot"
+      person_id: "38123"
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Trude Rittman"
+      person_id: "106238"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Agnes De Mille"
+      person_id: "1295"
+    - department: "direction"
+      role: "director"
+      name: "Agnes de+Mille"
+      person_id: "1397"
+    - department: "direction"
+      role: "technical director"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "direction"
+      role: "director (additional)"
+      name: "George Abbott"
+      person_id: "38274"
+  producers: []
+  crew:
+    - role: "assistant stage manager"
+      name: "Frank Milton"
+      person_id: "35778"
+    - role: "stage manager"
+      name: "John Mayo"
+      person_id: "58085"
+    - role: "production stage manager"
+      name: "Ward Bishop"
+      person_id: "109429"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Out of this World
@@ -34,8 +439,14 @@ sources:
 | Previewed from | — |
 | Closed | 1951-05-05 |
 | Performances | 157 |
-| Theatre | New Century Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | New Century Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,19 +454,53 @@ sources:
 | --- | --- |
 | Art O'Malley | William Eythe |
 | Chloe | Barbara Ashley |
-| Dancer | "ii" Stanley Simmons, Barton Mumaw, David Nillo, Doria Avila, Eleanor Fairchild, Eric Kristen, Gisella Svetlik, Glen Tetley, Jacqueline Sager, Jan Kovac, Joan Engel, Joan Kruger, Paul Lyday, Stanley Simmons, Virginia Bosler |
+| Dancer | Stanley Simmons |
+| Dancer | "ii" Stanley Simmons |
+| Dancer | Virginia Bosler |
+| Dancer | David Nillo |
+| Dancer | Doria Avila |
+| Dancer | Eleanor Fairchild |
+| Dancer | Eric Kristen |
+| Dancer | Gisella Svetlik |
+| Dancer | Glen Tetley |
+| Dancer | Jacqueline Sager |
+| Dancer | Jan Kovac |
+| Dancer | Joan Engel |
+| Dancer | Joan Kruger |
+| Dancer | Barton Mumaw |
+| Dancer | Paul Lyday |
 | Helen | Priscilla Gillette |
 | Juno | Charlotte Greenwood |
 | Jupiter | George Jongeyans |
 | Mercury | William Redfield |
 | Night | Janet Collins |
 | Niki Skolianos | David Burns |
-| Singer | BJ Keating, Barbara Weaver, Enid Hall, Joe Hill, Joe Hill, John Schickling, John Schmidt, Ken Ayers, Leo Kayeworth, Lois Monroe, Michael Kingsley, Nola Fairbanks, Orrin Hill, Richard Curry, Robert Baird, Shirley Ann Prior |
+| Singer | Enid Hall |
+| Singer | Joe Hill |
+| Singer | Joe Hill |
+| Singer | John Schickling |
+| Singer | John Schmidt |
+| Singer | Ken Ayers |
+| Singer | Leo Kayeworth |
+| Singer | Lois Monroe |
+| Singer | Michael Kingsley |
+| Singer | BJ Keating |
+| Singer | Barbara Weaver |
+| Singer | Nola Fairbanks |
+| Singer | Orrin Hill |
+| Singer | Richard Curry |
+| Singer | Robert Baird |
+| Singer | Shirley Ann Prior |
 | Strephon | Ray Harrison |
 | Vulcania | Peggy Rea |
-| Waiter | Frank Milton, John Mayo |
+| Waiter | Frank Milton |
+| Waiter | John Mayo |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -74,6 +519,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | director (staging) | Agnes De Mille |
 | technical director | Charles Elson |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
@@ -89,6 +538,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Ward Bishop |
 | stage manager | John Mayo |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,17 +554,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | settings/costumes | Lemuel Ayers |
 | theatre owner / operator | Barrymore Theatre Corporation |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,25 +1,352 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311604"
 title: "Macbeth"
 slug: "macbeth-2008"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2008-04-08"
-closing_date: "2008-05-24"
-preview_date: null
-performances: 52
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2008-04-08"
+  closing: "2008-05-24"
+counts:
+  previews: null
+  performances: 52
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "2008-04-08"
+      end: "2008-05-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Young Seyward"
+      performer: "Ben Carpenter"
+      person_id: "9154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angus"
+      performer: "Bill Nash"
+      person_id: "11221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duncan"
+      performer: "Byron Jennings"
+      person_id: "13638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Seyward"
+      performer: "Christopher Knott"
+      person_id: "18104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Seton"
+      performer: "Christopher Patrick Nolan"
+      person_id: "18130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fleance"
+      performer: "Emmett White"
+      person_id: "30970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Macduff's Daughter"
+      performer: "Gabrielle Piacentile"
+      person_id: "37468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Macduff's Son"
+      performer: "Henry Hodges"
+      person_id: "46185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Murderer"
+      performer: "Hywel John"
+      person_id: "47850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Macduff's Son"
+      performer: "Jacob Rosenbaum"
+      person_id: "50897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Macbeth"
+      performer: "Kate Fleetwood"
+      person_id: "62029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lennox"
+      performer: "Mark Rawlings"
+      person_id: "74768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Banquo"
+      performer: "Martin Turner"
+      person_id: "75380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Macduff"
+      performer: "Michael Feast"
+      person_id: "78653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Witch"
+      performer: "Niamh McGrady"
+      person_id: "84524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Macbeth's servant"
+      performer: "Oliver Birch"
+      person_id: "85947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Macduff's Daughter"
+      performer: "Phoebe Keeling VanDusen"
+      person_id: "89974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentlewoman"
+      performer: "Polly Frame"
+      person_id: "90287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Macduff"
+      performer: "Rachel Ticotin"
+      person_id: "90881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Malcolm"
+      performer: "Scott Handy"
+      person_id: "98987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Macbeth"
+      performer: "Patrick Stewart"
+      person_id: "100354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Witch"
+      performer: "Sophie Hunter"
+      person_id: "100611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ross"
+      performer: "Tim Treloar"
+      person_id: "105005"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Adam Cork"
+      person_id: "766"
+    - department: "direction"
+      role: "movement director"
+      name: "Georgina Lamb"
+      person_id: "39823"
+    - department: "direction"
+      role: "director"
+      name: "Rupert Goold"
+      person_id: "96875"
+    - department: "direction"
+      role: "associate director"
+      name: "Steve Marmion"
+      person_id: "101547"
+    - department: "direction"
+      role: "fight director"
+      name: "Terry King"
+      person_id: "103559"
+    - department: "design"
+      role: "production designer"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "lighting designer"
+      name: "Howard Harrison"
+      person_id: "47427"
+    - department: "design"
+      role: "video and projection designer"
+      name: "Lorna Heavey"
+      person_id: "68686"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Paul Miller"
+      person_id: "87847"
+  producers:
+    - role: "producer (original producer)"
+      name: "Chichester Festival Theatre"
+      person_id: "17595"
+    - role: "producer"
+      name: "Duncan C Weldon"
+      person_id: "25925"
+  crew:
+    - role: "production manager (uk)"
+      name: "Dan Watkins"
+      person_id: "20767"
+    - role: "production stage manager"
+      name: "Jane Pole"
+      person_id: "52720"
+    - role: "assistant stage manager"
+      name: "Laura Levis"
+      person_id: "64957"
+    - role: "stage manager"
+      name: "Lorna Seymour"
+      person_id: "68699"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2008-03-30"
+  last_week: "2008-05-25"
+  weeks: 9
+  total_gross: 4105572
+  total_attendance: 51048
+  total_performances: 52
+  average_ticket: 80.43
+  average_capacity_pct: 88.4
+  best_week: "2008-05-18"
+  best_week_gross: 618354
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2008-03-30"
+      gross: 176719
+      attendance: 2098
+      capacity_pct: 76.85
+      performances: 0
+    - week: "2008-04-06"
+      gross: 371601
+      attendance: 5557
+      capacity_pct: 76.33
+      performances: 0
+    - week: "2008-04-13"
+      gross: 381988
+      attendance: 5092
+      capacity_pct: 79.94
+      performances: 7
+    - week: "2008-04-20"
+      gross: 473447
+      attendance: 6247
+      capacity_pct: 85.81
+      performances: 8
+    - week: "2008-04-27"
+      gross: 492616
+      attendance: 6235
+      capacity_pct: 97.88
+      performances: 7
+    - week: "2008-05-04"
+      gross: 516940
+      attendance: 6496
+      capacity_pct: 89.23
+      performances: 8
+    - week: "2008-05-11"
+      gross: 489874
+      attendance: 5925
+      capacity_pct: 93.01
+      performances: 7
+    - week: "2008-05-18"
+      gross: 618354
+      attendance: 7145
+      capacity_pct: 98.15
+      performances: 8
+    - week: "2008-05-25"
+      gross: 584033
+      attendance: 6253
+      capacity_pct: 98.16
+      performances: 7
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Macbeth
@@ -34,8 +361,14 @@ sources:
 | Previewed from | — |
 | Closed | 2008-05-24 |
 | Performances | 52 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,17 +385,24 @@ sources:
 | Lennox | Mark Rawlings |
 | Macbeth | Patrick Stewart |
 | Macduff | Michael Feast |
-| Macduff's Daughter | Gabrielle Piacentile, Phoebe Keeling VanDusen |
-| Macduff's Son | Henry Hodges, Jacob Rosenbaum |
+| Macduff's Daughter | Gabrielle Piacentile |
+| Macduff's Daughter | Phoebe Keeling VanDusen |
+| Macduff's Son | Henry Hodges |
+| Macduff's Son | Jacob Rosenbaum |
 | Malcolm | Scott Handy |
 | Murderer | Hywel John |
 | Old Seyward | Christopher Knott |
 | Ross | Tim Treloar |
 | Seton | Christopher Patrick Nolan |
-| Witch | Niamh McGrady, Sophie Hunter |
+| Witch | Sophie Hunter |
+| Witch | Niamh McGrady |
 | Young Seyward | Ben Carpenter |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -108,6 +448,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Jane Pole |
 | stage manager | Lorna Seymour |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -117,17 +461,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 9 |
+| First report | 2008-03-30 |
+| Last report | 2008-05-25 |
+| Total gross | $4,105,572 |
+| Paid attendance | 51,048 |
+| Reported performances | 52 |
+| Average ticket | $80.43 |
+| Average capacity | 88.4% |
+| Best week | 2008-05-18 · $618,354 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

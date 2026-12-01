@@ -1,30 +1,343 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323866"
 title: "Execution of Justice"
 slug: "execution-of-justice-1986"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1986-03-13"
-closing_date: "1986-03-22"
-preview_date: null
-performances: 12
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Virginia Theatre"
-  city: "New York"
-  id: "7020"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1986-03-13"
+  closing: "1986-03-22"
+counts:
+  previews: null
+  performances: 12
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Virginia Theatre"
+      city: "New York"
+      start: "1986-03-13"
+      end: "1986-03-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Milk's Friend"
+      performer: "Adam Redfield"
+      person_id: "818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Mother"
+      performer: "Carlotta Schoch"
+      person_id: "14557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Denman"
+      performer: "Christopher McHale"
+      person_id: "18118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Blinder"
+      performer: "Donal Donnelly"
+      person_id: "24155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rudy Nothenberg"
+      performer: "Earle Hyman"
+      person_id: "26475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara Taylor"
+      performer: "Elise Warner"
+      person_id: "29447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joanna Lu"
+      performer: "Freda Foh Shen"
+      person_id: "36728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Levy"
+      performer: "Gary Reineke"
+      person_id: "37758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas F. Norman"
+      performer: "Gerry Bamman"
+      person_id: "40097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Byrne"
+      performer: "Isabell Monk"
+      person_id: "48956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailiff"
+      performer: "Jeremy O Caplin"
+      person_id: "54743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dan White"
+      performer: "John Spencer"
+      person_id: "58584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Falzon"
+      performer: "Jon DeVries"
+      person_id: "59024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prospective Juror"
+      performer: "Josh Clark"
+      person_id: "60295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Clerk"
+      performer: "Lisabeth Bartlett"
+      person_id: "68068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Solomon"
+      performer: "Marcia Jean Kurtz"
+      person_id: "72160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Ann White"
+      performer: "Mary McDonnell"
+      person_id: "76085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl Henry Carlson"
+      performer: "Nicholas Hormann"
+      person_id: "84577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Court"
+      performer: "Nicholas Kepros"
+      person_id: "84585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Douglas Schmidt"
+      performer: "Peter Friedman"
+      person_id: "89159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Action Cameraman"
+      performer: "Richard Howard"
+      person_id: "92830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sherratt"
+      performer: "Richard Poe"
+      person_id: "93046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Melia"
+      performer: "Richard Riehle"
+      person_id: "93087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riot Policeman"
+      performer: "Stanley Tucci"
+      person_id: "100968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cyr Copertini"
+      performer: "Suzy Hunt"
+      person_id: "102416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Pabich"
+      performer: "Wesley Snipes"
+      person_id: "109758"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Emily Mann"
+      person_id: "30739"
+    - department: "direction"
+      role: "assistant director"
+      name: "Molly Fowler"
+      person_id: "81533"
+    - department: "design"
+      role: "costume designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "lighting designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "sound designer"
+      name: "Tom Morse"
+      person_id: "105525"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Marjorie Osterman"
+      person_id: "74467"
+  crew:
+    - role: "assistant stage manager"
+      name: "Elise Warner"
+      person_id: "29447"
+    - role: "production stage manager"
+      name: "Frank Marino"
+      person_id: "35723"
+    - role: "stage manager"
+      name: "Fredric Hanson"
+      person_id: "37121"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1986-03-09"
+  last_week: "1986-03-23"
+  weeks: 3
+  total_gross: 93247
+  total_attendance: 7053
+  total_performances: 12
+  average_ticket: 13.22
+  average_capacity_pct: 31.6
+  best_week: "1986-03-16"
+  best_week_gross: 46222
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1986-03-09"
+      gross: 20693
+      attendance: 1674
+      capacity_pct: 36.42
+      performances: 0
+    - week: "1986-03-16"
+      gross: 46222
+      attendance: 3466
+      capacity_pct: 37.71
+      performances: 4
+    - week: "1986-03-23"
+      gross: 26332
+      attendance: 1913
+      capacity_pct: 20.81
+      performances: 8
+wikipedia:
+  title: "Execution of Justice"
+  url: "https://en.wikipedia.org/wiki/Execution_of_Justice"
+  pageid: 11544926
+  match_score: 9
+  summary: "Execution of Justice is an ensemble play by Emily Mann chronicling the case of Dan White, who assassinated San Francisco mayor George Moscone and openly gay city supervisor Harvey Milk in November 1978. The play was originally commissioned by the Eureka Theatre Company, but premiered at Arena Stage on May 10, 1985.\nIn the play, the trial itself is on trial in the court of theater, and is found guilty of a miscarriage of justice. In the actual trial, White was convicted only of a lesser charge of voluntary manslaughter, rather than two counts of first-degree murder; he was sentenced to less than eight years in prison. The dialogue mentions the urban legend that White's defense strategy was primarily the so-called \"Twinkie defense\"—painting his junk food consumption as a significant factor in his capacity for murder.\nThe play's Broadway premiere was on March 13, 1986. John Spencer played the role of Dan White. Also among the cast were Wesley Snipes, Stanley Tucci, Mary McDonnell, and Earle Hyman. The set was designed by Ming Cho Lee, costumes by Jennifer von Mayrhauser, lighting by Pat Collins."
+  plot: null
+  awards_text: "Execution of Justice won the HBO New Plays USA award, the Helen Hayes Award, the Bay Area Critics Circle Award. It was nominated for a Drama Desk and Outer Critics Circle Award."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Execution of Justice
 
 *Original play · opened 13 March 1986 at the Virginia Theatre, New York*
+
+## Summary
+
+Execution of Justice is an ensemble play by Emily Mann chronicling the case of Dan White, who assassinated San Francisco mayor George Moscone and openly gay city supervisor Harvey Milk in November 1978. The play was originally commissioned by the Eureka Theatre Company, but premiered at Arena Stage on May 10, 1985.
+In the play, the trial itself is on trial in the court of theater, and is found guilty of a miscarriage of justice. In the actual trial, White was convicted only of a lesser charge of voluntary manslaughter, rather than two counts of first-degree murder; he was sentenced to less than eight years in prison. The dialogue mentions the urban legend that White's defense strategy was primarily the so-called "Twinkie defense"—painting his junk food consumption as a significant factor in his capacity for murder.
+The play's Broadway premiere was on March 13, 1986. John Spencer played the role of Dan White. Also among the cast were Wesley Snipes, Stanley Tucci, Mary McDonnell, and Earle Hyman. The set was designed by Ming Cho Lee, costumes by Jennifer von Mayrhauser, lighting by Pat Collins.
 
 ## Run
 
@@ -34,8 +347,14 @@ sources:
 | Previewed from | — |
 | Closed | 1986-03-22 |
 | Performances | 12 |
-| Theatre | Virginia Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Virginia Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -68,7 +387,15 @@ sources:
 | William Melia | Richard Riehle |
 | Young Mother | Carlotta Schoch |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -105,6 +432,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Frank Marino |
 | stage manager | Fredric Hanson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -115,17 +446,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1986-03-09 |
+| Last report | 1986-03-23 |
+| Total gross | $93,247 |
+| Paid attendance | 7,053 |
+| Reported performances | 12 |
+| Average ticket | $13.22 |
+| Average capacity | 31.6% |
+| Best week | 1986-03-16 · $46,222 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Execution of Justice](https://en.wikipedia.org/wiki/Execution_of_Justice) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

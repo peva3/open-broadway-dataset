@@ -1,30 +1,236 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320946"
 title: "Swan Song"
 slug: "swan-song-1946"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1946-05-15"
-closing_date: "1946-09-28"
-preview_date: null
-performances: 22
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1946-05-15"
+  closing: "1946-09-28"
+counts:
+  previews: null
+  performances: 22
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1946-05-15"
+      end: "1946-09-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Captain Bartow"
+      performer: "Arthur Sachs"
+      person_id: "7282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth Trefon"
+      performer: "Barbara Perry"
+      person_id: "8353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leo Pollard"
+      performer: "David Yellin"
+      person_id: "22443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max Vonzell"
+      performer: "Harry Sothern"
+      person_id: "44411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Titogh"
+      performer: "Ivan Simpson"
+      person_id: "49133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vera Novak"
+      performer: "Jacqueline Horner"
+      person_id: "50961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katya"
+      performer: "Kasia Orzazewski"
+      person_id: "61969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Agatha"
+      performer: "Leni Stengel"
+      person_id: "65962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gustav Wexler"
+      performer: "Louis Sorin"
+      person_id: "69274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise Kubin"
+      performer: "Marianne Stewart"
+      person_id: "73292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Mary Jones"
+      person_id: "75934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stella Hemingway"
+      performer: "Mary Servoss"
+      person_id: "76246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor Remezoff"
+      performer: "Michael Dalmatoff"
+      person_id: "78577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Corbett"
+      performer: "Owen Coll"
+      person_id: "86396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar Mutzenbauer"
+      performer: "Rand Elliot"
+      person_id: "91278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eric Moore"
+      performer: "Scott McKay"
+      person_id: "99022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanislaus Kubin"
+      performer: "Theo Goetz"
+      person_id: "104083"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Joseph C Pevney"
+      person_id: "59457"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+  producers:
+    - role: "producer"
+      name: "John Clein"
+      person_id: "57134"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Swan song"
+  url: "https://en.wikipedia.org/wiki/Swan_song"
+  pageid: 410604
+  match_score: 4
+  summary: "The phrase \"swan song\" (Ancient Greek: κύκνειον ᾆσμα kýkneion ásma; Latin: carmen cygni) refers to a final gesture, effort, or performance given just before death or retirement. It is metaphorical and refers to an ancient belief that swans sing a beautiful song just before their death while they have been silent (or alternatively not so musical) for most of their lifetime.\nThe belief, whose basis has been long debated, had become proverbial in ancient Greece by the 3rd century BCE and was reiterated many times in later Western poetry and art. In reality, swans learn a variety of sounds throughout their lifetime; their sounds are more distinguishable during courting rituals, and are not typically correlated with time of death (although see \"Ornithological accuracy\" below)."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Swan Song
 
 *Original play · opened 15 May 1946 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+The phrase "swan song" (Ancient Greek: κύκνειον ᾆσμα kýkneion ásma; Latin: carmen cygni) refers to a final gesture, effort, or performance given just before death or retirement. It is metaphorical and refers to an ancient belief that swans sing a beautiful song just before their death while they have been silent (or alternatively not so musical) for most of their lifetime.
+The belief, whose basis has been long debated, had become proverbial in ancient Greece by the 3rd century BCE and was reiterated many times in later Western poetry and art. In reality, swans learn a variety of sounds throughout their lifetime; their sounds are more distinguishable during courting rituals, and are not typically correlated with time of death (although see "Ornithological accuracy" below).
 
 ## Run
 
@@ -34,8 +240,14 @@ sources:
 | Previewed from | — |
 | Closed | 1946-09-28 |
 | Performances | 22 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,7 +271,15 @@ sources:
 | Vera Novak | Jacqueline Horner |
 | Victor Remezoff | Michael Dalmatoff |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,24 +299,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | John Clein |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Charles MacArthur |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Swan song](https://en.wikipedia.org/wiki/Swan_song) (CC BY-SA).

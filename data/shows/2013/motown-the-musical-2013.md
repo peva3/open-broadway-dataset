@@ -1,25 +1,1029 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330400"
 title: "Motown the Musical"
 slug: "motown-the-musical-2013"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2013-04-14"
-closing_date: "2015-01-18"
-preview_date: null
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Lunt-Fontanne Theatre"
-  city: "New York"
-  id: "5047"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2013-04-14"
+  closing: "2015-01-18"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lunt-Fontanne Theatre"
+      city: "New York"
+      start: "2013-04-14"
+      end: "2015-01-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Andrea Dora"
+      person_id: "4573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ariana DeBose"
+      person_id: "6521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Berry Gordy"
+      performer: "Brandon Victor Dixon"
+      person_id: "12675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marvin Gaye"
+      performer: "Bryan Terrell Clark"
+      person_id: "13316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Smokey Robinson"
+      performer: "Charl Brown"
+      person_id: "15830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Crystal Joy"
+      person_id: "20079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Daniel J Watts"
+      person_id: "20953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dionne Figgins"
+      person_id: "23634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dominic Nolfi"
+      person_id: "23876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Donald Webber Jr."
+      person_id: "24399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ephraim M Sykes"
+      person_id: "31083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eric LaJuan Summers"
+      person_id: "31186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Grasan Kingsberry"
+      person_id: "41843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jamal Story"
+      person_id: "51118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jamie LaVerdiere"
+      person_id: "52352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jarran Muse"
+      person_id: "53087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jawan M Jackson"
+      person_id: "53227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jesse Nager"
+      person_id: "55123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Stevie"
+      performer: "Jibreel Mawry"
+      person_id: "55357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Jellison"
+      person_id: "57838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Julius Thomas III"
+      person_id: "61364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lauren Lim Jackson"
+      person_id: "65078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marielys Molina"
+      person_id: "73781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marva Hicks"
+      person_id: "75442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Maurice Murphy"
+      person_id: "77203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Arnold"
+      person_id: "78423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Milton Craig Nealy"
+      person_id: "80065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Morgan James"
+      person_id: "81797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "N'Kenge"
+      person_id: "83238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nicholas Christopher"
+      person_id: "84545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Preston W. Dugger III"
+      person_id: "90395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Stevie Wonder"
+      performer: "Raymond Luke Jr."
+      person_id: "91755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rebecca E Covington"
+      person_id: "91860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ryan Michael Shaw"
+      person_id: "97574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sasha Hutchings"
+      person_id: "98853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Saycon Sengbloh"
+      person_id: "98898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sydney Morton"
+      person_id: "102561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tiffany Janene Howard"
+      person_id: "104889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Timothy J Alex"
+      person_id: "105069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diana Ross"
+      performer: "Valisia LeKae"
+      person_id: "106651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wilkie Ferguson"
+      person_id: "109912"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger (additional arrangements)"
+      name: "Bryan Crook"
+      person_id: "13292"
+    - department: "music"
+      role: "orchestrator"
+      name: "Ethan Popp"
+      person_id: "31920"
+    - department: "music"
+      role: "associate conductor"
+      name: "Jason Michael Webb"
+      person_id: "53163"
+    - department: "music"
+      role: "musical director"
+      name: "Joseph Joubert"
+      person_id: "59705"
+    - department: "music"
+      role: "lyricist (additional lyrics)"
+      name: "Syreeta Wright"
+      person_id: "102748"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Zane Mark"
+      person_id: "112516"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Brian H Brooks"
+      person_id: "12862"
+    - department: "direction"
+      role: "director"
+      name: "Charles Randolph Wright"
+      person_id: "16877"
+    - department: "direction"
+      role: "choreographer"
+      name: "Patricia Wilcox"
+      person_id: "87128"
+    - department: "direction"
+      role: "associate director"
+      name: "Schele Williams"
+      person_id: "98907"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Cathy Parrott"
+      person_id: "15524"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "projection designer"
+      name: "Daniel Brodie"
+      person_id: "20870"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "costume designer"
+      name: "ESosa"
+      person_id: "26331"
+    - department: "design"
+      role: "associate make-up designer"
+      name: "Elias Aguirre"
+      person_id: "29310"
+    - department: "design"
+      role: "make-up designer"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Keith Caggiano"
+      person_id: "62966"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "lighting designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Sarah Muxlow"
+      person_id: "98776"
+  producers:
+    - role: "producer"
+      name: "Doug Morris"
+      person_id: "25600"
+    - role: "executive producer"
+      name: "Nina Lannan"
+      person_id: "84947"
+  crew:
+    - role: "assistant stage manager"
+      name: "Cody Renard Richard"
+      person_id: "19253"
+    - role: "production manager"
+      name: "David Benken"
+      person_id: "21536"
+    - role: "production stage manager"
+      name: "Julia P Jones"
+      person_id: "61008"
+    - role: "stage manager"
+      name: "Matthew Lacey"
+      person_id: "76722"
+  orchestra:
+    - instrument: "keyboard 2"
+      performer: "Alvin Hough"
+      person_id: "4096"
+      chair: null
+    - instrument: "cello"
+      performer: "Amy Ralske"
+      person_id: "4419"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Brian Pareschi"
+      person_id: "12928"
+      chair: null
+    - instrument: "drums"
+      performer: "Buddy Williams"
+      person_id: "13446"
+      chair: null
+    - instrument: "trombone"
+      performer: "Jason Jackson"
+      person_id: "53139"
+      chair: null
+    - instrument: "guitars"
+      performer: "Kenny Brescia"
+      person_id: "63493"
+      chair: null
+    - instrument: "bass"
+      performer: "Luico Hopper"
+      person_id: "70104"
+      chair: null
+    - instrument: "violin/viola"
+      performer: "Orlando Wells"
+      person_id: "86155"
+      chair: null
+    - instrument: "keyboard programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "percussion"
+      performer: "Roger Squitero"
+      person_id: "95465"
+      chair: null
+    - instrument: "violin"
+      performer: "Sean Carney"
+      person_id: "99117"
+      chair: null
+    - instrument: "reeds"
+      performer: "Todd Groves"
+      person_id: "105229"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2013-03-17"
+  last_week: "2015-01-18"
+  weeks: 97
+  total_gross: 115002552
+  total_attendance: 1063474
+  total_performances: 738
+  average_ticket: 108.14
+  average_capacity_pct: 91.3
+  best_week: "2013-12-29"
+  best_week_gross: 1708597
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2013-03-17"
+      gross: 1029883
+      attendance: 10554
+      capacity_pct: 102.92
+      performances: 0
+    - week: "2013-03-24"
+      gross: 1015331
+      attendance: 10552
+      capacity_pct: 102.9
+      performances: 0
+    - week: "2013-03-31"
+      gross: 1164191
+      attendance: 12058
+      capacity_pct: 103.59
+      performances: 0
+    - week: "2013-04-07"
+      gross: 1130744
+      attendance: 12056
+      capacity_pct: 103.57
+      performances: 0
+    - week: "2013-04-14"
+      gross: 959091
+      attendance: 12063
+      capacity_pct: 103.63
+      performances: 1
+    - week: "2013-04-21"
+      gross: 1151759
+      attendance: 12127
+      capacity_pct: 100.59
+      performances: 8
+    - week: "2013-04-28"
+      gross: 1213611
+      attendance: 12139
+      capacity_pct: 100.69
+      performances: 8
+    - week: "2013-05-05"
+      gross: 1209773
+      attendance: 12147
+      capacity_pct: 100.76
+      performances: 8
+    - week: "2013-05-12"
+      gross: 1194456
+      attendance: 12150
+      capacity_pct: 100.78
+      performances: 8
+    - week: "2013-05-19"
+      gross: 1249920
+      attendance: 12152
+      capacity_pct: 100.8
+      performances: 8
+    - week: "2013-05-26"
+      gross: 1371341
+      attendance: 12151
+      capacity_pct: 100.79
+      performances: 8
+    - week: "2013-06-02"
+      gross: 1354876
+      attendance: 12144
+      capacity_pct: 100.73
+      performances: 8
+    - week: "2013-06-09"
+      gross: 1395663
+      attendance: 12139
+      capacity_pct: 100.69
+      performances: 8
+    - week: "2013-06-16"
+      gross: 1441448
+      attendance: 12142
+      capacity_pct: 100.71
+      performances: 8
+    - week: "2013-06-23"
+      gross: 1443867
+      attendance: 12152
+      capacity_pct: 100.8
+      performances: 8
+    - week: "2013-06-30"
+      gross: 1447785
+      attendance: 12150
+      capacity_pct: 100.78
+      performances: 8
+    - week: "2013-07-07"
+      gross: 1500580
+      attendance: 12142
+      capacity_pct: 100.71
+      performances: 8
+    - week: "2013-07-14"
+      gross: 1456066
+      attendance: 12145
+      capacity_pct: 100.74
+      performances: 8
+    - week: "2013-07-21"
+      gross: 1478595
+      attendance: 12135
+      capacity_pct: 100.66
+      performances: 8
+    - week: "2013-07-28"
+      gross: 1483470
+      attendance: 12132
+      capacity_pct: 100.63
+      performances: 8
+    - week: "2013-08-04"
+      gross: 1423791
+      attendance: 11812
+      capacity_pct: 97.98
+      performances: 8
+    - week: "2013-08-11"
+      gross: 1476600
+      attendance: 12126
+      capacity_pct: 100.58
+      performances: 8
+    - week: "2013-08-18"
+      gross: 1437843
+      attendance: 11980
+      capacity_pct: 99.37
+      performances: 8
+    - week: "2013-08-25"
+      gross: 1401954
+      attendance: 11701
+      capacity_pct: 97.06
+      performances: 8
+    - week: "2013-09-01"
+      gross: 1428092
+      attendance: 11708
+      capacity_pct: 97.11
+      performances: 8
+    - week: "2013-09-08"
+      gross: 1277120
+      attendance: 10799
+      capacity_pct: 89.57
+      performances: 8
+    - week: "2013-09-15"
+      gross: 1241903
+      attendance: 10476
+      capacity_pct: 87.0
+      performances: 8
+    - week: "2013-09-22"
+      gross: 1425653
+      attendance: 11841
+      capacity_pct: 98.22
+      performances: 8
+    - week: "2013-09-29"
+      gross: 1384216
+      attendance: 11630
+      capacity_pct: 96.47
+      performances: 8
+    - week: "2013-10-06"
+      gross: 1394785
+      attendance: 11630
+      capacity_pct: 96.47
+      performances: 8
+    - week: "2013-10-13"
+      gross: 1488380
+      attendance: 12124
+      capacity_pct: 100.56
+      performances: 8
+    - week: "2013-10-20"
+      gross: 1464583
+      attendance: 12133
+      capacity_pct: 100.64
+      performances: 8
+    - week: "2013-10-27"
+      gross: 1425902
+      attendance: 11691
+      capacity_pct: 96.97
+      performances: 8
+    - week: "2013-11-03"
+      gross: 1288507
+      attendance: 10706
+      capacity_pct: 88.8
+      performances: 8
+    - week: "2013-11-10"
+      gross: 1333883
+      attendance: 11085
+      capacity_pct: 91.95
+      performances: 8
+    - week: "2013-11-17"
+      gross: 1306070
+      attendance: 10978
+      capacity_pct: 91.06
+      performances: 8
+    - week: "2013-11-24"
+      gross: 1255847
+      attendance: 10525
+      capacity_pct: 87.3
+      performances: 8
+    - week: "2013-12-01"
+      gross: 1522003
+      attendance: 11301
+      capacity_pct: 93.74
+      performances: 8
+    - week: "2013-12-08"
+      gross: 1563294
+      attendance: 11593
+      capacity_pct: 96.16
+      performances: 8
+    - week: "2013-12-15"
+      gross: 1538154
+      attendance: 11527
+      capacity_pct: 95.61
+      performances: 8
+    - week: "2013-12-22"
+      gross: 1407739
+      attendance: 10970
+      capacity_pct: 90.99
+      performances: 8
+    - week: "2013-12-29"
+      gross: 1708597
+      attendance: 12070
+      capacity_pct: 100.12
+      performances: 8
+    - week: "2014-01-05"
+      gross: 1334907
+      attendance: 10758
+      capacity_pct: 89.23
+      performances: 8
+    - week: "2014-01-12"
+      gross: 1113620
+      attendance: 9912
+      capacity_pct: 82.22
+      performances: 8
+    - week: "2014-01-19"
+      gross: 1169588
+      attendance: 10235
+      capacity_pct: 84.9
+      performances: 8
+    - week: "2014-01-26"
+      gross: 1115402
+      attendance: 10338
+      capacity_pct: 85.75
+      performances: 8
+    - week: "2014-02-02"
+      gross: 978954
+      attendance: 9694
+      capacity_pct: 80.41
+      performances: 8
+    - week: "2014-02-09"
+      gross: 1005080
+      attendance: 9864
+      capacity_pct: 81.82
+      performances: 8
+    - week: "2014-02-16"
+      gross: 1197720
+      attendance: 10977
+      capacity_pct: 91.05
+      performances: 8
+    - week: "2014-02-23"
+      gross: 1134039
+      attendance: 11075
+      capacity_pct: 91.86
+      performances: 8
+    - week: "2014-03-02"
+      gross: 1036817
+      attendance: 10433
+      capacity_pct: 86.54
+      performances: 8
+    - week: "2014-03-09"
+      gross: 1119747
+      attendance: 10880
+      capacity_pct: 90.25
+      performances: 8
+    - week: "2014-03-16"
+      gross: 1084613
+      attendance: 10745
+      capacity_pct: 89.13
+      performances: 8
+    - week: "2014-03-23"
+      gross: 1078097
+      attendance: 10359
+      capacity_pct: 85.92
+      performances: 8
+    - week: "2014-03-30"
+      gross: 1171326
+      attendance: 11075
+      capacity_pct: 91.86
+      performances: 8
+    - week: "2014-04-06"
+      gross: 1016236
+      attendance: 10318
+      capacity_pct: 85.58
+      performances: 8
+    - week: "2014-04-13"
+      gross: 1067046
+      attendance: 10425
+      capacity_pct: 86.47
+      performances: 8
+    - week: "2014-04-20"
+      gross: 1179643
+      attendance: 11533
+      capacity_pct: 95.66
+      performances: 8
+    - week: "2014-04-27"
+      gross: 1203398
+      attendance: 11487
+      capacity_pct: 95.28
+      performances: 8
+    - week: "2014-05-04"
+      gross: 1123937
+      attendance: 10710
+      capacity_pct: 88.84
+      performances: 8
+    - week: "2014-05-11"
+      gross: 1159405
+      attendance: 11032
+      capacity_pct: 91.51
+      performances: 8
+    - week: "2014-05-18"
+      gross: 1124866
+      attendance: 10854
+      capacity_pct: 90.03
+      performances: 8
+    - week: "2014-05-25"
+      gross: 1124613
+      attendance: 11113
+      capacity_pct: 92.18
+      performances: 8
+    - week: "2014-06-01"
+      gross: 929137
+      attendance: 9471
+      capacity_pct: 78.56
+      performances: 8
+    - week: "2014-06-08"
+      gross: 908099
+      attendance: 9044
+      capacity_pct: 75.02
+      performances: 8
+    - week: "2014-06-15"
+      gross: 991944
+      attendance: 9948
+      capacity_pct: 82.51
+      performances: 8
+    - week: "2014-06-22"
+      gross: 1061896
+      attendance: 10705
+      capacity_pct: 88.79
+      performances: 8
+    - week: "2014-06-29"
+      gross: 992537
+      attendance: 10261
+      capacity_pct: 85.11
+      performances: 8
+    - week: "2014-07-06"
+      gross: 833702
+      attendance: 9092
+      capacity_pct: 75.41
+      performances: 8
+    - week: "2014-07-13"
+      gross: 866511
+      attendance: 9224
+      capacity_pct: 76.51
+      performances: 8
+    - week: "2014-07-20"
+      gross: 983055
+      attendance: 10290
+      capacity_pct: 85.35
+      performances: 8
+    - week: "2014-07-27"
+      gross: 991495
+      attendance: 10220
+      capacity_pct: 84.77
+      performances: 8
+    - week: "2014-08-03"
+      gross: 1016377
+      attendance: 10893
+      capacity_pct: 90.35
+      performances: 8
+    - week: "2014-08-10"
+      gross: 979900
+      attendance: 10206
+      capacity_pct: 84.65
+      performances: 8
+    - week: "2014-08-17"
+      gross: 968020
+      attendance: 10123
+      capacity_pct: 83.97
+      performances: 8
+    - week: "2014-08-24"
+      gross: 979849
+      attendance: 10372
+      capacity_pct: 86.03
+      performances: 8
+    - week: "2014-08-31"
+      gross: 1100811
+      attendance: 11603
+      capacity_pct: 96.24
+      performances: 8
+    - week: "2014-09-07"
+      gross: 979034
+      attendance: 10715
+      capacity_pct: 88.88
+      performances: 8
+    - week: "2014-09-14"
+      gross: 1026470
+      attendance: 11108
+      capacity_pct: 92.14
+      performances: 8
+    - week: "2014-09-21"
+      gross: 1021745
+      attendance: 10609
+      capacity_pct: 88.0
+      performances: 8
+    - week: "2014-09-28"
+      gross: 972330
+      attendance: 10063
+      capacity_pct: 83.47
+      performances: 8
+    - week: "2014-10-05"
+      gross: 981415
+      attendance: 10300
+      capacity_pct: 85.43
+      performances: 8
+    - week: "2014-10-12"
+      gross: 1109204
+      attendance: 11130
+      capacity_pct: 92.32
+      performances: 8
+    - week: "2014-10-19"
+      gross: 1074895
+      attendance: 10768
+      capacity_pct: 89.32
+      performances: 8
+    - week: "2014-10-26"
+      gross: 1112901
+      attendance: 11462
+      capacity_pct: 95.07
+      performances: 8
+    - week: "2014-11-02"
+      gross: 855012
+      attendance: 8993
+      capacity_pct: 74.59
+      performances: 8
+    - week: "2014-11-09"
+      gross: 1025917
+      attendance: 10480
+      capacity_pct: 86.93
+      performances: 8
+    - week: "2014-11-16"
+      gross: 997824
+      attendance: 10157
+      capacity_pct: 84.25
+      performances: 8
+    - week: "2014-11-23"
+      gross: 981245
+      attendance: 10303
+      capacity_pct: 85.46
+      performances: 8
+    - week: "2014-11-30"
+      gross: 1011459
+      attendance: 9200
+      capacity_pct: 76.31
+      performances: 8
+    - week: "2014-12-07"
+      gross: 1065120
+      attendance: 9474
+      capacity_pct: 78.58
+      performances: 8
+    - week: "2014-12-14"
+      gross: 982656
+      attendance: 8993
+      capacity_pct: 74.59
+      performances: 8
+    - week: "2014-12-21"
+      gross: 889590
+      attendance: 8366
+      capacity_pct: 69.39
+      performances: 8
+    - week: "2014-12-28"
+      gross: 1285105
+      attendance: 11063
+      capacity_pct: 91.76
+      performances: 8
+    - week: "2015-01-04"
+      gross: 1215495
+      attendance: 10613
+      capacity_pct: 88.03
+      performances: 8
+    - week: "2015-01-11"
+      gross: 1086042
+      attendance: 10376
+      capacity_pct: 86.07
+      performances: 8
+    - week: "2015-01-18"
+      gross: 1299340
+      attendance: 12196
+      capacity_pct: 89.92
+      performances: 9
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Motown the Musical
@@ -34,8 +1038,14 @@ sources:
 | Previewed from | — |
 | Closed | 2015-01-18 |
 | Performances | unknown |
-| Theatre | Lunt-Fontanne Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Lunt-Fontanne Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,14 +1053,51 @@ sources:
 | --- | --- |
 | Berry Gordy | Brandon Victor Dixon |
 | Diana Ross | Valisia LeKae |
-| Ensemble | Andrea Dora, Ariana DeBose, Daniel J Watts, Dominic Nolfi, Donald Webber Jr., Ephraim M Sykes, Eric LaJuan Summers, Grasan Kingsberry, Jamal Story, Jawan M Jackson, Jesse Nager, John Jellison, Julius Thomas III, Lauren Lim Jackson, Marielys Molina, Marva Hicks, Maurice Murphy, Michael Arnold, Milton Craig Nealy, Morgan James, N'Kenge, Nicholas Christopher, Rebecca E Covington, Ryan Michael Shaw, Sasha Hutchings, Saycon Sengbloh, Sydney Morton, Tiffany Janene Howard, Timothy J Alex, Wilkie Ferguson |
+| Ensemble | Sydney Morton |
+| Ensemble | Tiffany Janene Howard |
+| Ensemble | Timothy J Alex |
+| Ensemble | Wilkie Ferguson |
+| Ensemble | Daniel J Watts |
+| Ensemble | Dominic Nolfi |
+| Ensemble | Donald Webber Jr. |
+| Ensemble | Ephraim M Sykes |
+| Ensemble | Eric LaJuan Summers |
+| Ensemble | Grasan Kingsberry |
+| Ensemble | Andrea Dora |
+| Ensemble | Jamal Story |
+| Ensemble | Jawan M Jackson |
+| Ensemble | Jesse Nager |
+| Ensemble | John Jellison |
+| Ensemble | Julius Thomas III |
+| Ensemble | Lauren Lim Jackson |
+| Ensemble | Ariana DeBose |
+| Ensemble | Marielys Molina |
+| Ensemble | Marva Hicks |
+| Ensemble | Maurice Murphy |
+| Ensemble | Michael Arnold |
+| Ensemble | Milton Craig Nealy |
+| Ensemble | Morgan James |
+| Ensemble | N'Kenge |
+| Ensemble | Nicholas Christopher |
+| Ensemble | Rebecca E Covington |
+| Ensemble | Ryan Michael Shaw |
+| Ensemble | Sasha Hutchings |
+| Ensemble | Saycon Sengbloh |
 | Marvin Gaye | Bryan Terrell Clark |
-| Performer | Crystal Joy, Dionne Figgins, Jamie LaVerdiere, Jarran Muse, Preston W. Dugger III |
+| Performer | Crystal Joy |
+| Performer | Dionne Figgins |
+| Performer | Jamie LaVerdiere |
+| Performer | Jarran Muse |
+| Performer | Preston W. Dugger III |
 | Smokey Robinson | Charl Brown |
 | Young Stevie | Jibreel Mawry |
 | Young Stevie Wonder | Raymond Luke Jr. |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -148,17 +1195,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | script consultant | Dick Scanlan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 97 |
+| First report | 2013-03-17 |
+| Last report | 2015-01-18 |
+| Total gross | $115,002,552 |
+| Paid attendance | 1,063,474 |
+| Reported performances | 738 |
+| Average ticket | $108.14 |
+| Average capacity | 91.3% |
+| Best week | 2013-12-29 · $1,708,597 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

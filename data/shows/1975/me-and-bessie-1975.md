@@ -1,30 +1,172 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2794"
 title: "Me and Bessie"
 slug: "me-and-bessie-1975"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1975-10-22"
-closing_date: "1976-12-05"
-preview_date: null
-performances: 453
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Ambassador Theatre"
-  city: "New York"
-  id: "6987"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1975-10-22"
+  closing: "1976-12-05"
+counts:
+  previews: null
+  performances: 453
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "1975-10-22"
+      end: "1976-12-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Woman"
+      performer: "Alfre Woodard"
+      person_id: "2852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman"
+      performer: "Gerri Dean"
+      person_id: "40083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man"
+      performer: "Lester Wilson"
+      person_id: "66879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Linda Hopkins"
+      person_id: "67764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man"
+      performer: "Thomas M Pollard"
+      person_id: "104621"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Howlett Smith"
+      person_id: "47584"
+    - department: "direction"
+      role: "director"
+      name: "Robert Greenwald"
+      person_id: "94174"
+    - department: "design"
+      role: "scenic designer"
+      name: "Donald Harris"
+      person_id: "24263"
+    - department: "design"
+      role: "costume designer"
+      name: "Pete Menefee"
+      person_id: "88980"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "producer"
+      name: "Lee Apostoleris"
+      person_id: "65550"
+  crew:
+    - role: "stage manager"
+      name: "Bethe Ward"
+      person_id: "10365"
+    - role: "production stage manager"
+      name: "Lani Sundsten"
+      person_id: "64597"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Me and Bessie"
+  url: "https://en.wikipedia.org/wiki/Me_and_Bessie"
+  pageid: 693873
+  match_score: 9
+  summary: "Me and Bessie is a musical revue about the life and career of blues singer Bessie Smith. The basically one-woman show, conceived and written by Will Holt and Linda Hopkins and performed by Hopkins, features songs by Lil Green, Clarence Williams, Henry Creamer, Andy Razaf, and Jimmy Cox, among others.\nIt originally was presented at Ford's Theatre in Washington, D.C. from November 1–17, 1974, then produced by the Center Theatre Group and staged by Robert Greenwald at the Mark Taper Forum from April 4 through May 3, 1975.\nThe Broadway production was directed by Greenwald, with special dance sequences choreographed by Lester Wilson for two characters, identified only as Man and Woman (Lester Wilson and Gerri Dean). Howlett Smith and Lenny Hambro were co-Musical Directors. Donald Harris was responsible for scenic design.\nFollowing two previews, it opened at the Ambassador Theatre on October 22, 1975. It transferred to the Edison Theatre on December 3, 1975 and remained there until December 5, 1976, running for a total of 453 performances. Between September 24 and its closing, it ran in repertory with Oh! Calcutta!\nIn and Around Town, a weekly critical guide for entertainment in New …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Me and Bessie
 
 *Original musical · opened 22 October 1975 at the Ambassador Theatre, New York*
+
+## Summary
+
+Me and Bessie is a musical revue about the life and career of blues singer Bessie Smith. The basically one-woman show, conceived and written by Will Holt and Linda Hopkins and performed by Hopkins, features songs by Lil Green, Clarence Williams, Henry Creamer, Andy Razaf, and Jimmy Cox, among others.
+It originally was presented at Ford's Theatre in Washington, D.C. from November 1–17, 1974, then produced by the Center Theatre Group and staged by Robert Greenwald at the Mark Taper Forum from April 4 through May 3, 1975.
+The Broadway production was directed by Greenwald, with special dance sequences choreographed by Lester Wilson for two characters, identified only as Man and Woman (Lester Wilson and Gerri Dean). Howlett Smith and Lenny Hambro were co-Musical Directors. Donald Harris was responsible for scenic design.
+Following two previews, it opened at the Ambassador Theatre on October 22, 1975. It transferred to the Edison Theatre on December 3, 1975 and remained there until December 5, 1976, running for a total of 453 performances. Between September 24 and its closing, it ran in repertory with Oh! Calcutta!
+In and Around Town, a weekly critical guide for entertainment in New …
 
 ## Run
 
@@ -34,18 +176,30 @@ sources:
 | Previewed from | — |
 | Closed | 1976-12-05 |
 | Performances | 453 |
-| Theatre | Ambassador Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Man | Lester Wilson, Thomas M Pollard |
+| Man | Thomas M Pollard |
+| Man | Lester Wilson |
 | Performer | Linda Hopkins |
-| Woman | Alfre Woodard, Gerri Dean |
+| Woman | Alfre Woodard |
+| Woman | Gerri Dean |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -85,6 +239,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Lani Sundsten |
 | stage manager | Bethe Ward |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -93,17 +251,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | musical coordinator | Earl Shendell |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Me and Bessie](https://en.wikipedia.org/wiki/Me_and_Bessie) (CC BY-SA).

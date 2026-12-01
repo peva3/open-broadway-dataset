@@ -1,30 +1,561 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6385"
 title: "On the Town"
 slug: "on-the-town-1998"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1998-11-19"
-closing_date: "1999-01-17"
-preview_date: null
-performances: 69
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Gershwin Theatre"
-  city: "New York"
-  id: "5035"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1998-11-19"
+  closing: "1999-01-17"
+counts:
+  previews: null
+  performances: 69
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Gershwin Theatre"
+      city: "New York"
+      start: "1998-11-19"
+      end: "1999-01-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mannequin"
+      performer: "Amy Heggins"
+      person_id: "4373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy Schmeeler"
+      performer: "Annie Golden"
+      person_id: "6040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. S. Uperman/Master of Ceremonies"
+      performer: "Blake Hammond"
+      person_id: "11714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Brad Aspel"
+      person_id: "12557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "New Yorker"
+      performer: "Chandra Wilson"
+      person_id: "15807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Christopher F Davis"
+      person_id: "18066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivy Smith"
+      performer: "Dana Stackpole"
+      person_id: "20816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Darren Gibson"
+      person_id: "21323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Darren Lee"
+      person_id: "21328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rajah Bimmy"
+      performer: "David Lowenstein"
+      person_id: "22010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mannequin"
+      performer: "Dottie Earle DeLuca"
+      person_id: "25550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Edgard Gallardo"
+      person_id: "26967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Egard Gallardo"
+      person_id: "28704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of New York"
+      performer: "Gregory Emanuel Rahming"
+      person_id: "41963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claire DeLoone"
+      performer: "Janet Metz"
+      person_id: "52918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diamond Eddie's Girl"
+      performer: "Jennifer Frankel"
+      person_id: "54524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chip"
+      performer: "Jesse Tyler Ferguson"
+      person_id: "55132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quartet"
+      performer: "John Jellison"
+      person_id: "57838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pitkin W. Bridgework"
+      performer: "Jonathan Freeman"
+      person_id: "59132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Judine Richard"
+      person_id: "60661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Judine Richàrd"
+      person_id: "60662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diamond Eddie's Girl"
+      performer: "Keenah Reid"
+      person_id: "62939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kim Craven"
+      person_id: "63785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pas de Deux Dancer"
+      performer: "Kristine Bendul"
+      person_id: "64179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hildy Esterhazy"
+      performer: "Lea DeLaria"
+      person_id: "65468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "New Yorker"
+      performer: "Linda Mugleston"
+      person_id: "67801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Old Lady"
+      performer: "Mary Testa"
+      person_id: "76296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senorita Dolores Dolores"
+      performer: "Nora Cole"
+      person_id: "85179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabey"
+      performer: "Perry Laylon Ojeda"
+      person_id: "88944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "RJ Durell"
+      person_id: "90789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ozzie"
+      performer: "Robert Montano"
+      person_id: "94561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rommy Sandhu"
+      person_id: "95588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claire DeLoone"
+      performer: "Sarah Knowlton"
+      person_id: "98752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Scott Spahr"
+      person_id: "99064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sloan Just"
+      person_id: "100418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "New Sailor in Town"
+      performer: "Stephen Campanella"
+      person_id: "101217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivy Smith"
+      performer: "Tai Jimenez"
+      person_id: "102937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waldo Figment"
+      performer: "Tom Aulino"
+      person_id: "105282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Wes Pope"
+      person_id: "109735"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "music"
+      role: "associate conductor"
+      name: "Jeffrey Harris"
+      person_id: "54299"
+    - department: "music"
+      role: "conductor"
+      name: "Kevin Stites"
+      person_id: "63724"
+    - department: "direction"
+      role: "director"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Joy Tomasko"
+      person_id: "60474"
+    - department: "direction"
+      role: "choreographer"
+      name: "Keith Young"
+      person_id: "63038"
+    - department: "direction"
+      role: "assistant director"
+      name: "Leah C Gardiner"
+      person_id: "65487"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Lloyd Culbreath"
+      person_id: "68225"
+    - department: "direction"
+      role: "nysf senior director, external affairs"
+      name: "Margaret M Lioi"
+      person_id: "72538"
+    - department: "design"
+      role: "scenic designer"
+      name: "Adrianne Lobel"
+      person_id: "1193"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Andrew Keister"
+      person_id: "4733"
+    - department: "design"
+      role: "hair designer"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Douglas Huszti"
+      person_id: "25695"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Jeff Nellis"
+      person_id: "54208"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Joel Reynolds"
+      person_id: "56605"
+    - department: "design"
+      role: "sound designer"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Nancy Palmetier"
+      person_id: "83560"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Paul Rosenberg"
+      person_id: "87952"
+    - department: "design"
+      role: "costume designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (additional)"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "nysf associate producer"
+      name: "Wiley Hausam"
+      person_id: "109858"
+  crew:
+    - role: "stage manager"
+      name: "Kenneth J McGee"
+      person_id: "63364"
+    - role: "production manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+  orchestra:
+    - instrument: "drums"
+      performer: "Brian Grice"
+      person_id: "12861"
+      chair: null
+    - instrument: "woodwind"
+      performer: "Edward Zuhlke"
+      person_id: "28408"
+      chair: null
+    - instrument: "percussion"
+      performer: "Eric Kivnick"
+      person_id: "31182"
+      chair: null
+    - instrument: "trombone"
+      performer: "Joel Shelton"
+      person_id: "56613"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Larry Lunetta"
+      person_id: "64746"
+      chair: null
+    - instrument: "bass"
+      performer: "Peter Donovan"
+      person_id: "89116"
+      chair: null
+    - instrument: "french horn"
+      performer: "Roger Wendt"
+      person_id: "95471"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1998-10-25"
+  last_week: "1999-01-17"
+  weeks: 13
+  total_gross: 5236292
+  total_attendance: 143790
+  total_performances: 69
+  average_ticket: 36.42
+  average_capacity_pct: 75.4
+  best_week: "1999-01-03"
+  best_week_gross: 561393
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1998-10-25"
+      gross: 400341
+      attendance: 13189
+      capacity_pct: 86.63
+      performances: 0
+    - week: "1998-11-01"
+      gross: 327447
+      attendance: 12700
+      capacity_pct: 95.34
+      performances: 0
+    - week: "1998-11-08"
+      gross: 421753
+      attendance: 13132
+      capacity_pct: 86.26
+      performances: 0
+    - week: "1998-11-15"
+      gross: 375514
+      attendance: 10708
+      capacity_pct: 94.0
+      performances: 0
+    - week: "1998-11-22"
+      gross: 407049
+      attendance: 13419
+      capacity_pct: 88.14
+      performances: 5
+    - week: "1998-11-29"
+      gross: 480953
+      attendance: 11303
+      capacity_pct: 74.24
+      performances: 8
+    - week: "1998-12-06"
+      gross: 505493
+      attendance: 11769
+      capacity_pct: 77.31
+      performances: 8
+    - week: "1998-12-13"
+      gross: 466269
+      attendance: 10703
+      capacity_pct: 70.3
+      performances: 8
+    - week: "1998-12-20"
+      gross: 322332
+      attendance: 6967
+      capacity_pct: 45.76
+      performances: 8
+    - week: "1998-12-27"
+      gross: 397660
+      attendance: 8150
+      capacity_pct: 53.53
+      performances: 8
+    - week: "1999-01-03"
+      gross: 561393
+      attendance: 10949
+      capacity_pct: 71.92
+      performances: 8
+    - week: "1999-01-10"
+      gross: 255653
+      attendance: 8376
+      capacity_pct: 55.02
+      performances: 8
+    - week: "1999-01-17"
+      gross: 314435
+      attendance: 12425
+      capacity_pct: 81.61
+      performances: 8
+wikipedia:
+  title: "On the Town (musical)"
+  url: "https://en.wikipedia.org/wiki/On_the_Town_%28musical%29"
+  pageid: 605826
+  match_score: 11
+  summary: "On the Town is a musical with music by Leonard Bernstein and book and lyrics by Betty Comden and Adolph Green, based on Jerome Robbins' idea for his  1944 ballet Fancy Free, which he had set to Bernstein's music. The musical introduced several popular and classic songs, among them \"New York, New York\", \"Lonely Town\", \"I Can Cook, Too\" (for which Bernstein also wrote the lyric), and \"Some Other Time\". The story concerns three American sailors on a 24-hour shore leave in New York City in 1944, during World War II. Each of the three sailors meets and quickly connects with a woman.\nOn the Town was first produced on Broadway in 1944 and was made into a film in 1949, although the film replaced all but four of the original Broadway numbers with Hollywood-written substitutes. The show has enjoyed several major revivals. The musical integrates dance into its storytelling: Robbins made several ballets and extended dance sequences for the show, including the \"Imaginary Coney Island\" ballet."
+  plot: "A trio of dockyard workers mourns the start of a new workday (\"I Feel Like I'm Not Out of Bed Yet\"). The whistle blows at 6 AM, and three sailors emerge: Ozzie, Chip, and Gabey, excited for 24 hours of shore leave (\"New York, New York\"). Chip is excited to see all the sights that his father told him about after his trip to New York in 1934, with his decade-old guidebook by his side. Ozzie is interested in finding a date (or several) because Manhattan women are the prettiest in the world. Gabey is looking for one special girl, hopefully one who reminds him of his 7th-grade girlfriend, Minnie Finchley. On the subway, the three spot a poster of Ivy Smith, \"Miss Turnstiles\" for June. Gabey, overcome with love for the picture, takes it with him. An old lady angrily tells him that she will have him arrested for vandalism and the three run off.\nGabey wants to meet Ivy Smith, despite Chip's protests that the city is too big for things like that to happen. Ozzie, recounting an incident where Gabey saved their lives, convinces Chip to help Gabey find her. Chip grudgingly agrees and Ozzie coaches Gabey on what to do once he meets Ivy (\"Gabey's Comin',\" performed in the 2014 Broadway revival). The three break up, Gabey to Carnegie Hall, Ozzie to the Museum of Modern Art, and Chip to the \"subway people.\" The three imagine what Miss Turnstiles must be like, and a ballet is performed in which Ivy demonstrates all the many different, contradictory, skills she has.\nThe little old lady finds a policeman and the two chase after the sailors.\nA young woman cabbie named Hildy is found asleep in her cab by her irate boss S. Uperman. He fires her and tells her to return the cab in an hour or he will call the police. Looking for one last fare, she comes across Chip. It is love at first sight, at least for Hildy. She forcefully kisses Chip, but Chip wants nothing more than to find Ivy. Hildy tempts him into taking a tour of the city, but all the places he wants to go to (the Hippodrome, the Forrest Theatre to see Tobacco Road, the New York City Aquarium, and the Woolworth Building) are either no longer in existence or no longer notable. The only place Hildy wants to take Chip is her apartment (\"Come Up to My Place\"). Uperman joins the lady and the cop in the chase, implying Hildy stole the cab.\nOzzie goes to the museum but mistakenly arrives at the Museum of Natural History instead of the Museum of Modern Art. There he meets a budding anthropologist, Claire de Loone. She is amazed at his resemblance to a prehistoric man and asks him for his measurements. He mistakes her scientific interest for romantic interest, but as she explains, she is engaged to be married to the famous Judge Pitkin W. Bridgework. Pitkin has taught her to learn to know men scientifically, but she, like Ozzie, often gets \"Carried Away.\" The two of them accidentally knock over a dinosaur. Waldo Figment, the professor who built the dinosaur, joins Uperman, the cop, and the lady in the chase.\nGabey mopes around the city. Without love, New York is nothing but a \"Lonely Town.\"\nAt Carnegie Hall, Ivy Smith is taking lessons from Madame Dilly, a drunk who clearly does not know vocal training. Ivy is not quite as glamorous as the Miss Turnstiles contest has made her out to be. In reality, while she is studying to do all the things they said she was, she is nothing more than a \"cooch dancer\" at Coney Island. When Madame Dilly leaves to refill her flask, Gabey enters. He asks Ivy to go out with him, and to his surprise, she accepts. Gabey leaves ecstatically. Madame Dilly advises Ivy to break the date as \"sex and art don't mix\" (\"Carnegie Hall Pavane\").\nOzzie accompanies Claire back to her apartment, where he meets Claire's fiancé, Pitkin W. Bridgework. They try desperately to explain what they are doing together, but Pitkin does not mind (\"I Understand\"). He leaves them alone to go to a meeting, reminding Claire that they are to meet at Diamond Eddie's to celebrate their engagement. The two …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # On the Town
 
 *Revival musical · opened 19 November 1998 at the Gershwin Theatre, New York*
+
+## Summary
+
+On the Town is a musical with music by Leonard Bernstein and book and lyrics by Betty Comden and Adolph Green, based on Jerome Robbins' idea for his  1944 ballet Fancy Free, which he had set to Bernstein's music. The musical introduced several popular and classic songs, among them "New York, New York", "Lonely Town", "I Can Cook, Too" (for which Bernstein also wrote the lyric), and "Some Other Time". The story concerns three American sailors on a 24-hour shore leave in New York City in 1944, during World War II. Each of the three sailors meets and quickly connects with a woman.
+On the Town was first produced on Broadway in 1944 and was made into a film in 1949, although the film replaced all but four of the original Broadway numbers with Hollywood-written substitutes. The show has enjoyed several major revivals. The musical integrates dance into its storytelling: Robbins made several ballets and extended dance sequences for the show, including the "Imaginary Coney Island" ballet.
 
 ## Run
 
@@ -34,29 +565,51 @@ sources:
 | Previewed from | — |
 | Closed | 1999-01-17 |
 | Performances | 69 |
-| Theatre | Gershwin Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Gershwin Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Chip | Jesse Tyler Ferguson |
-| Claire DeLoone | Janet Metz, Sarah Knowlton |
-| Dance Ensemble | Brad Aspel, Darren Gibson, Darren Lee, Edgard Gallardo, Egard Gallardo, Judine Richard, Judine Richàrd, RJ Durell |
-| Diamond Eddie's Girl | Jennifer Frankel, Keenah Reid |
+| Claire DeLoone | Janet Metz |
+| Claire DeLoone | Sarah Knowlton |
+| Dance Ensemble | Brad Aspel |
+| Dance Ensemble | Darren Gibson |
+| Dance Ensemble | Darren Lee |
+| Dance Ensemble | Edgard Gallardo |
+| Dance Ensemble | Egard Gallardo |
+| Dance Ensemble | Judine Richard |
+| Dance Ensemble | Judine Richàrd |
+| Dance Ensemble | RJ Durell |
+| Diamond Eddie's Girl | Jennifer Frankel |
+| Diamond Eddie's Girl | Keenah Reid |
 | Gabey | Perry Laylon Ojeda |
 | Hildy Esterhazy | Lea DeLaria |
-| Ivy Smith | Dana Stackpole, Tai Jimenez |
+| Ivy Smith | Tai Jimenez |
+| Ivy Smith | Dana Stackpole |
 | Little Old Lady | Mary Testa |
 | Lucy Schmeeler | Annie Golden |
-| Mannequin | Amy Heggins, Dottie Earle DeLuca |
+| Mannequin | Dottie Earle DeLuca |
+| Mannequin | Amy Heggins |
 | Mr. S. Uperman/Master of Ceremonies | Blake Hammond |
 | New Sailor in Town | Stephen Campanella |
-| New Yorker | Chandra Wilson, Linda Mugleston |
+| New Yorker | Chandra Wilson |
+| New Yorker | Linda Mugleston |
 | Ozzie | Robert Montano |
 | Pas de Deux Dancer | Kristine Bendul |
-| Performer | Kim Craven, Rommy Sandhu, Scott Spahr, Sloan Just, Wes Pope |
+| Performer | Sloan Just |
+| Performer | Wes Pope |
+| Performer | Kim Craven |
+| Performer | Rommy Sandhu |
+| Performer | Scott Spahr |
 | Person of New York | Gregory Emanuel Rahming |
 | Pitkin W. Bridgework | Jonathan Freeman |
 | Policeman | Christopher F Davis |
@@ -65,7 +618,11 @@ sources:
 | Senorita Dolores Dolores | Nora Cole |
 | Waldo Figment | Tom Aulino |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -149,16 +706,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 13 |
+| First report | 1998-10-25 |
+| Last report | 1999-01-17 |
+| Total gross | $5,236,292 |
+| Paid attendance | 143,790 |
+| Reported performances | 69 |
+| Average ticket | $36.42 |
+| Average capacity | 75.4% |
+| Best week | 1999-01-03 · $561,393 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A trio of dockyard workers mourns the start of a new workday ("I Feel Like I'm Not Out of Bed Yet"). The whistle blows at 6 AM, and three sailors emerge: Ozzie, Chip, and Gabey, excited for 24 hours of shore leave ("New York, New York"). Chip is excited to see all the sights that his father told him about after his trip to New York in 1934, with his decade-old guidebook by his side. Ozzie is interested in finding a date (or several) because Manhattan women are the prettiest in the world. Gabey is looking for one special girl, hopefully one who reminds him of his 7th-grade girlfriend, Minnie Finchley. On the subway, the three spot a poster of Ivy Smith, "Miss Turnstiles" for June. Gabey, overcome with love for the picture, takes it with him. An old lady angrily tells him that she will have him arrested for vandalism and the three run off.
+Gabey wants to meet Ivy Smith, despite Chip's protests that the city is too big for things like that to happen. Ozzie, recounting an incident where Gabey saved their lives, convinces Chip to help Gabey find her. Chip grudgingly agrees and Ozzie coaches Gabey on what to do once he meets Ivy ("Gabey's Comin'," performed in the 2014 Broadway revival). The three break up, Gabey to Carnegie Hall, Ozzie to the Museum of Modern Art, and Chip to the "subway people." The three imagine what Miss Turnstiles must be like, and a ballet is performed in which Ivy demonstrates all the many different, contradictory, skills she has.
+The little old lady finds a policeman and the two chase after the sailors.
+A young woman cabbie named Hildy is found asleep in her cab by her irate boss S. Uperman. He fires her and tells her to return the cab in an hour or he will call the police. Looking for one last fare, she comes across Chip. It is love at first sight, at least for Hildy. She forcefully kisses Chip, but Chip wants nothing more than to find Ivy. Hildy tempts him into taking a tour of the city, but all the places he wants to go to (the Hippodrome, the Forrest Theatre to see Tobacco Road, the New York City Aquarium, and the Woolworth Building) are either no longer in existence or no longer notable. The only place Hildy wants to take Chip is her apartment ("Come Up to My Place"). Uperman joins the lady and the cop in the chase, implying Hildy stole the cab.
+Ozzie goes to the museum but mistakenly arrives at the Museum of Natural History instead of the Museum of Modern Art. There he meets a budding anthropologist, Claire de Loone. She is amazed at his resemblance to a prehistoric man and asks him for his measurements. He mistakes her scientific interest for romantic interest, but as she explains, she is engaged to be married to the famous Judge Pitkin W. Bridgework. Pitkin has taught her to learn to know men scientifically, but she, like Ozzie, often gets "Carried Away." The two of them accidentally knock over a dinosaur. Waldo Figment, the professor who built the dinosaur, joins Uperman, the cop, and the lady in the chase.
+Gabey mopes around the city. Without love, New York is nothing but a "Lonely Town."
+At Carnegie Hall, Ivy Smith is taking lessons from Madame Dilly, a drunk who clearly does not know vocal training. Ivy is not quite as glamorous as the Miss Turnstiles contest has made her out to be. In reality, while she is studying to do all the things they said she was, she is nothing more than a "cooch dancer" at Coney Island. When Madame Dilly leaves to refill her flask, Gabey enters. He asks Ivy to go out with him, and to his surprise, she accepts. Gabey leaves ecstatically. Madame Dilly advises Ivy to break the date as "sex and art don't mix" ("Carnegie Hall Pavane").
+Ozzie accompanies Claire back to her apartment, where he meets Claire's fiancé, Pitkin W. Bridgework. They try desperately to explain what they are doing together, but Pitkin does not mind ("I Understand"). He leaves them alone to go to a meeting, reminding Claire that they are to meet at Diamond Eddie's to celebrate their engagement. The two …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [On the Town (musical)](https://en.wikipedia.org/wiki/On_the_Town_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,673 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-331744"
 title: "The Play That Goes Wrong"
 slug: "the-play-that-goes-wrong-2017"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2017-04-02"
-closing_date: "2019-01-06"
-preview_date: "2017-03-09"
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2017-03-09"
+  opening: "2017-04-02"
+  closing: "2019-01-06"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "2017-04-02"
+      end: "2019-01-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Bryony Corrigan"
+      person_id: "13346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandra"
+      performer: "Charlie Russell"
+      person_id: "17235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max"
+      performer: "Dave Hearn"
+      person_id: "21408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jonathan"
+      performer: "Greg Tannahill"
+      person_id: "41916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert"
+      performer: "Henry Lewis"
+      person_id: "46243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chris"
+      performer: "Henry Shields"
+      person_id: "46380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dennis"
+      performer: "Jonathan Sayer"
+      person_id: "59191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Matthew Cavendish"
+      person_id: "76673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie"
+      performer: "Nancy Zamit"
+      person_id: "83628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trevor"
+      performer: "Rob Falconer"
+      person_id: "93596"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Mark Bell"
+      person_id: "74577"
+    - department: "design"
+      role: "sound designer"
+      name: "Andy Johnson"
+      person_id: "4876"
+    - department: "design"
+      role: "set designer"
+      name: "Nigel Hook"
+      person_id: "84817"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ric Mountjoy"
+      person_id: "92403"
+    - department: "design"
+      role: "costume designer"
+      name: "Roberto Surace"
+      person_id: "95105"
+  producers:
+    - role: "producer"
+      name: "John Yonover"
+      person_id: "58874"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2017-03-12"
+  last_week: "2019-01-06"
+  weeks: 95
+  total_gross: 33991835
+  total_attendance: 495874
+  total_performances: 729
+  average_ticket: 68.55
+  average_capacity_pct: 76.6
+  best_week: "2017-12-31"
+  best_week_gross: 707315
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2017-03-12"
+      gross: 187198
+      attendance: 3382
+      capacity_pct: 92.51
+      performances: 0
+    - week: "2017-03-19"
+      gross: 332881
+      attendance: 6527
+      capacity_pct: 89.26
+      performances: 0
+    - week: "2017-03-26"
+      gross: 340848
+      attendance: 6075
+      capacity_pct: 83.08
+      performances: 0
+    - week: "2017-04-02"
+      gross: 288592
+      attendance: 6799
+      capacity_pct: 92.98
+      performances: 1
+    - week: "2017-04-09"
+      gross: 430598
+      attendance: 6351
+      capacity_pct: 88.6
+      performances: 8
+    - week: "2017-04-16"
+      gross: 509168
+      attendance: 6402
+      capacity_pct: 93.71
+      performances: 8
+    - week: "2017-04-23"
+      gross: 460591
+      attendance: 6060
+      capacity_pct: 88.7
+      performances: 8
+    - week: "2017-04-30"
+      gross: 414318
+      attendance: 5315
+      capacity_pct: 77.8
+      performances: 8
+    - week: "2017-05-07"
+      gross: 348272
+      attendance: 4842
+      capacity_pct: 70.87
+      performances: 8
+    - week: "2017-05-14"
+      gross: 384273
+      attendance: 5349
+      capacity_pct: 78.29
+      performances: 8
+    - week: "2017-05-21"
+      gross: 394495
+      attendance: 5318
+      capacity_pct: 77.84
+      performances: 8
+    - week: "2017-05-28"
+      gross: 399887
+      attendance: 5468
+      capacity_pct: 80.04
+      performances: 8
+    - week: "2017-06-11"
+      gross: 366882
+      attendance: 5133
+      capacity_pct: 75.13
+      performances: 8
+    - week: "2017-06-18"
+      gross: 377205
+      attendance: 5270
+      capacity_pct: 77.14
+      performances: 8
+    - week: "2017-06-25"
+      gross: 362877
+      attendance: 5285
+      capacity_pct: 77.36
+      performances: 8
+    - week: "2017-07-02"
+      gross: 364942
+      attendance: 5580
+      capacity_pct: 81.67
+      performances: 8
+    - week: "2017-07-09"
+      gross: 328094
+      attendance: 5122
+      capacity_pct: 74.97
+      performances: 8
+    - week: "2017-07-16"
+      gross: 381420
+      attendance: 5529
+      capacity_pct: 80.93
+      performances: 8
+    - week: "2017-07-23"
+      gross: 362701
+      attendance: 5504
+      capacity_pct: 80.56
+      performances: 8
+    - week: "2017-07-30"
+      gross: 372305
+      attendance: 5269
+      capacity_pct: 77.12
+      performances: 8
+    - week: "2017-08-06"
+      gross: 364395
+      attendance: 5255
+      capacity_pct: 76.92
+      performances: 8
+    - week: "2017-08-13"
+      gross: 332103
+      attendance: 5125
+      capacity_pct: 75.01
+      performances: 8
+    - week: "2017-08-20"
+      gross: 322085
+      attendance: 4916
+      capacity_pct: 71.96
+      performances: 8
+    - week: "2017-08-27"
+      gross: 328979
+      attendance: 4993
+      capacity_pct: 73.08
+      performances: 8
+    - week: "2017-09-03"
+      gross: 376043
+      attendance: 5519
+      capacity_pct: 80.78
+      performances: 8
+    - week: "2017-09-10"
+      gross: 307598
+      attendance: 4574
+      capacity_pct: 66.95
+      performances: 8
+    - week: "2017-09-17"
+      gross: 335892
+      attendance: 5034
+      capacity_pct: 73.68
+      performances: 8
+    - week: "2017-09-24"
+      gross: 297080
+      attendance: 5304
+      capacity_pct: 77.63
+      performances: 8
+    - week: "2017-10-01"
+      gross: 319543
+      attendance: 5279
+      capacity_pct: 77.27
+      performances: 8
+    - week: "2017-10-08"
+      gross: 391934
+      attendance: 5727
+      capacity_pct: 83.83
+      performances: 8
+    - week: "2017-10-15"
+      gross: 397689
+      attendance: 5674
+      capacity_pct: 83.05
+      performances: 8
+    - week: "2017-10-22"
+      gross: 414902
+      attendance: 5692
+      capacity_pct: 83.31
+      performances: 8
+    - week: "2017-10-29"
+      gross: 376856
+      attendance: 5456
+      capacity_pct: 79.86
+      performances: 8
+    - week: "2017-11-05"
+      gross: 332744
+      attendance: 5060
+      capacity_pct: 74.06
+      performances: 8
+    - week: "2017-11-12"
+      gross: 435298
+      attendance: 5452
+      capacity_pct: 79.8
+      performances: 8
+    - week: "2017-11-19"
+      gross: 376404
+      attendance: 5111
+      capacity_pct: 74.81
+      performances: 8
+    - week: "2017-11-26"
+      gross: 523957
+      attendance: 5311
+      capacity_pct: 77.74
+      performances: 8
+    - week: "2017-12-03"
+      gross: 380965
+      attendance: 4500
+      capacity_pct: 65.87
+      performances: 8
+    - week: "2017-12-10"
+      gross: 401867
+      attendance: 4849
+      capacity_pct: 70.97
+      performances: 8
+    - week: "2017-12-17"
+      gross: 382965
+      attendance: 4587
+      capacity_pct: 67.14
+      performances: 8
+    - week: "2017-12-24"
+      gross: 446336
+      attendance: 4935
+      capacity_pct: 72.23
+      performances: 8
+    - week: "2017-12-31"
+      gross: 707315
+      attendance: 6592
+      capacity_pct: 91.96
+      performances: 8
+    - week: "2018-01-07"
+      gross: 453676
+      attendance: 5844
+      capacity_pct: 85.54
+      performances: 8
+    - week: "2018-01-14"
+      gross: 418670
+      attendance: 5435
+      capacity_pct: 79.55
+      performances: 8
+    - week: "2018-01-21"
+      gross: 338040
+      attendance: 5122
+      capacity_pct: 74.97
+      performances: 8
+    - week: "2018-01-28"
+      gross: 343415
+      attendance: 5180
+      capacity_pct: 75.82
+      performances: 8
+    - week: "2018-02-04"
+      gross: 295910
+      attendance: 4556
+      capacity_pct: 66.69
+      performances: 8
+    - week: "2018-02-11"
+      gross: 237857
+      attendance: 4060
+      capacity_pct: 59.43
+      performances: 8
+    - week: "2018-02-18"
+      gross: 377775
+      attendance: 5341
+      capacity_pct: 78.18
+      performances: 8
+    - week: "2018-02-25"
+      gross: 365659
+      attendance: 5867
+      capacity_pct: 85.88
+      performances: 8
+    - week: "2018-03-04"
+      gross: 249413
+      attendance: 4462
+      capacity_pct: 65.31
+      performances: 8
+    - week: "2018-03-11"
+      gross: 303968
+      attendance: 4368
+      capacity_pct: 63.93
+      performances: 8
+    - week: "2018-03-18"
+      gross: 361549
+      attendance: 5796
+      capacity_pct: 84.84
+      performances: 8
+    - week: "2018-03-25"
+      gross: 327696
+      attendance: 4913
+      capacity_pct: 71.91
+      performances: 8
+    - week: "2018-04-01"
+      gross: 431330
+      attendance: 6196
+      capacity_pct: 90.69
+      performances: 8
+    - week: "2018-04-08"
+      gross: 446582
+      attendance: 6232
+      capacity_pct: 91.22
+      performances: 8
+    - week: "2018-04-15"
+      gross: 314104
+      attendance: 4712
+      capacity_pct: 68.97
+      performances: 8
+    - week: "2018-04-22"
+      gross: 316767
+      attendance: 5067
+      capacity_pct: 74.17
+      performances: 8
+    - week: "2018-04-29"
+      gross: 309854
+      attendance: 4674
+      capacity_pct: 68.41
+      performances: 8
+    - week: "2018-05-06"
+      gross: 241751
+      attendance: 3647
+      capacity_pct: 53.38
+      performances: 8
+    - week: "2018-05-13"
+      gross: 314322
+      attendance: 4820
+      capacity_pct: 70.55
+      performances: 8
+    - week: "2018-05-20"
+      gross: 337480
+      attendance: 5168
+      capacity_pct: 75.64
+      performances: 8
+    - week: "2018-05-27"
+      gross: 340105
+      attendance: 5003
+      capacity_pct: 73.23
+      performances: 8
+    - week: "2018-06-03"
+      gross: 312664
+      attendance: 4724
+      capacity_pct: 69.15
+      performances: 8
+    - week: "2018-06-10"
+      gross: 365986
+      attendance: 5189
+      capacity_pct: 75.95
+      performances: 8
+    - week: "2018-06-17"
+      gross: 379796
+      attendance: 5662
+      capacity_pct: 82.87
+      performances: 8
+    - week: "2018-06-24"
+      gross: 413779
+      attendance: 5799
+      capacity_pct: 84.88
+      performances: 8
+    - week: "2018-07-01"
+      gross: 349077
+      attendance: 5250
+      capacity_pct: 76.84
+      performances: 8
+    - week: "2018-07-08"
+      gross: 357179
+      attendance: 5552
+      capacity_pct: 81.26
+      performances: 8
+    - week: "2018-07-15"
+      gross: 341040
+      attendance: 5243
+      capacity_pct: 76.74
+      performances: 8
+    - week: "2018-07-22"
+      gross: 344448
+      attendance: 5501
+      capacity_pct: 80.52
+      performances: 8
+    - week: "2018-07-29"
+      gross: 378858
+      attendance: 5848
+      capacity_pct: 85.6
+      performances: 8
+    - week: "2018-08-05"
+      gross: 375051
+      attendance: 5753
+      capacity_pct: 84.21
+      performances: 8
+    - week: "2018-08-12"
+      gross: 357151
+      attendance: 5359
+      capacity_pct: 78.44
+      performances: 8
+    - week: "2018-08-19"
+      gross: 327158
+      attendance: 5039
+      capacity_pct: 73.76
+      performances: 8
+    - week: "2018-08-26"
+      gross: 310523
+      attendance: 4770
+      capacity_pct: 69.82
+      performances: 8
+    - week: "2018-09-02"
+      gross: 306496
+      attendance: 4625
+      capacity_pct: 67.7
+      performances: 8
+    - week: "2018-09-09"
+      gross: 278953
+      attendance: 4454
+      capacity_pct: 65.19
+      performances: 8
+    - week: "2018-09-16"
+      gross: 296680
+      attendance: 4829
+      capacity_pct: 70.68
+      performances: 8
+    - week: "2018-09-23"
+      gross: 266179
+      attendance: 4812
+      capacity_pct: 70.43
+      performances: 8
+    - week: "2018-09-30"
+      gross: 263008
+      attendance: 4743
+      capacity_pct: 69.42
+      performances: 8
+    - week: "2018-10-07"
+      gross: 298897
+      attendance: 4919
+      capacity_pct: 72.0
+      performances: 8
+    - week: "2018-10-14"
+      gross: 300431
+      attendance: 4640
+      capacity_pct: 67.92
+      performances: 8
+    - week: "2018-10-21"
+      gross: 322549
+      attendance: 5009
+      capacity_pct: 73.32
+      performances: 8
+    - week: "2018-10-28"
+      gross: 288334
+      attendance: 4744
+      capacity_pct: 69.44
+      performances: 8
+    - week: "2018-11-04"
+      gross: 226490
+      attendance: 3959
+      capacity_pct: 57.95
+      performances: 8
+    - week: "2018-11-11"
+      gross: 326463
+      attendance: 5146
+      capacity_pct: 75.32
+      performances: 8
+    - week: "2018-11-18"
+      gross: 251431
+      attendance: 4215
+      capacity_pct: 61.69
+      performances: 8
+    - week: "2018-11-25"
+      gross: 446544
+      attendance: 5827
+      capacity_pct: 85.29
+      performances: 8
+    - week: "2018-12-02"
+      gross: 283366
+      attendance: 4534
+      capacity_pct: 66.36
+      performances: 8
+    - week: "2018-12-09"
+      gross: 310882
+      attendance: 4723
+      capacity_pct: 69.13
+      performances: 8
+    - week: "2018-12-16"
+      gross: 324990
+      attendance: 5049
+      capacity_pct: 73.9
+      performances: 8
+    - week: "2018-12-23"
+      gross: 380378
+      attendance: 5286
+      capacity_pct: 77.37
+      performances: 8
+    - week: "2018-12-30"
+      gross: 623414
+      attendance: 6650
+      capacity_pct: 97.34
+      performances: 8
+    - week: "2019-01-06"
+      gross: 497220
+      attendance: 6033
+      capacity_pct: 88.31
+      performances: 8
+wikipedia:
+  title: "The Play That Goes Wrong"
+  url: "https://en.wikipedia.org/wiki/The_Play_That_Goes_Wrong"
+  pageid: 46423168
+  match_score: 9
+  summary: "The Play That Goes Wrong is a play by Henry Lewis, Jonathan Sayer, and Henry Shields of Mischief Theatre Company. The story follows a performance of a murder mystery, produced by a university drama society, during which the ill-fated theatre company encounters numerous mishaps.\nThe original production has been running since 2012 in London, where it won Best New Comedy at the 2015 Laurence Olivier Awards. Since 2014, the play has undertaken five tours of the UK, and a Broadway production ran from 2017–2019 and then continued off-Broadway."
+  plot: "The Cornley Polytechnic Drama Society, after being forced by a lack of personnel to stage scaled-down productions such as Two Sisters, The Lion and The Wardrobe, Cat, and James and the Peach, has received a substantial bequest and is putting on a performance of The Murder at Haversham Manor – a 1920s murder mystery play, similar to The Mousetrap, which has the right number of parts for its members. The cast is headed by Chris Bean, who plays Inspector Carter and serves as the show's director, set designer, costume designer, props maker, box office manager, press and PR person, voice and dialect coach, and fight choreographer.\nBefore the play starts the backstage staff makes last-minute adjustments to the set, including trying to mend a broken mantelpiece and find a dog that has run off. \nDuring the performance, a plethora of disasters befalls the actors, including doors sticking or failing to stay closed, loose floorboards, set pieces falling, and platforms collapsing. Cast members fall down, are struck by set pieces, misplace and break props, forget lines, miss cues, break character, drink white spirit instead of Scotch whisky, mispronounce words, step on fingers, are hidden in a grandfather clock, and are manhandled off stage. One cast member is knocked unconscious, and her replacement (the group's technician reading the lines from a script) refuses to yield when the actress returns. An actor repeats an earlier line of dialogue, cuing the other actors to repeat the whole dialogue sequence, ever more frenetically, several times. During intermission, a few of the actors will interact directly with patrons in the lobby as Bean desperately tries to corral them back into the dressing room. In the climax, virtually the whole of the remaining set collapses."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Play That Goes Wrong
 
 *Original play · opened 02 April 2017 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+The Play That Goes Wrong is a play by Henry Lewis, Jonathan Sayer, and Henry Shields of Mischief Theatre Company. The story follows a performance of a murder mystery, produced by a university drama society, during which the ill-fated theatre company encounters numerous mishaps.
+The original production has been running since 2012 in London, where it won Best New Comedy at the 2015 Laurence Olivier Awards. Since 2014, the play has undertaken five tours of the UK, and a Broadway production ran from 2017–2019 and then continued off-Broadway.
 
 ## Run
 
@@ -34,8 +677,14 @@ sources:
 | Previewed from | 2017-03-09 |
 | Closed | 2019-01-06 |
 | Performances | unknown |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,12 +695,21 @@ sources:
 | Dennis | Jonathan Sayer |
 | Jonathan | Greg Tannahill |
 | Max | Dave Hearn |
-| Performer | Bryony Corrigan, Matthew Cavendish |
+| Performer | Bryony Corrigan |
+| Performer | Matthew Cavendish |
 | Robert | Henry Lewis |
 | Sandra | Charlie Russell |
 | Trevor | Rob Falconer |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -74,24 +732,63 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | John Yonover |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | author | Henry Shields |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 95 |
+| First report | 2017-03-12 |
+| Last report | 2019-01-06 |
+| Total gross | $33,991,835 |
+| Paid attendance | 495,874 |
+| Reported performances | 729 |
+| Average ticket | $68.55 |
+| Average capacity | 76.6% |
+| Best week | 2017-12-31 · $707,315 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The Cornley Polytechnic Drama Society, after being forced by a lack of personnel to stage scaled-down productions such as Two Sisters, The Lion and The Wardrobe, Cat, and James and the Peach, has received a substantial bequest and is putting on a performance of The Murder at Haversham Manor – a 1920s murder mystery play, similar to The Mousetrap, which has the right number of parts for its members. The cast is headed by Chris Bean, who plays Inspector Carter and serves as the show's director, set designer, costume designer, props maker, box office manager, press and PR person, voice and dialect coach, and fight choreographer.
+Before the play starts the backstage staff makes last-minute adjustments to the set, including trying to mend a broken mantelpiece and find a dog that has run off. 
+During the performance, a plethora of disasters befalls the actors, including doors sticking or failing to stay closed, loose floorboards, set pieces falling, and platforms collapsing. Cast members fall down, are struck by set pieces, misplace and break props, forget lines, miss cues, break character, drink white spirit instead of Scotch whisky, mispronounce words, step on fingers, are hidden in a grandfather clock, and are manhandled off stage. One cast member is knocked unconscious, and her replacement (the group's technician reading the lines from a script) refuses to yield when the actress returns. An actor repeats an earlier line of dialogue, cuing the other actors to repeat the whole dialogue sequence, ever more frenetically, several times. During intermission, a few of the actors will interact directly with patrons in the lobby as Bean desperately tries to corral them back into the dressing room. In the climax, virtually the whole of the remaining set collapses.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Play That Goes Wrong](https://en.wikipedia.org/wiki/The_Play_That_Goes_Wrong) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,244 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324025"
 title: "Broken Glass"
 slug: "broken-glass-1994"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1994-04-24"
-closing_date: "1994-06-26"
-preview_date: null
-performances: 73
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1994-04-24"
+  closing: "1994-06-26"
+counts:
+  previews: null
+  performances: 73
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1994-04-24"
+      end: "1994-06-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sylvia Gellburg"
+      performer: "Amy Irving"
+      person_id: "4378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Harry Hyman"
+      performer: "David Dukes"
+      person_id: "21685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret Hyman"
+      performer: "Frances Conroy"
+      person_id: "34578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanton Case"
+      performer: "George N Martin"
+      person_id: "39171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harriet"
+      performer: "Lauren Klein"
+      person_id: "65077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phillip Gellburg"
+      performer: "Ron Rifkin"
+      person_id: "95681"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "William Bolcom"
+      person_id: "110271"
+    - department: "direction"
+      role: "assistant director"
+      name: "John Rando"
+      person_id: "58401"
+    - department: "direction"
+      role: "director"
+      name: "John Tillinger"
+      person_id: "58682"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian Nason"
+      person_id: "12919"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "costume designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "sound designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+  producers:
+    - role: "producer (in association with)"
+      name: "Herb Alpert"
+      person_id: "46479"
+    - role: "associate producer"
+      name: "Herb Goldsmith"
+      person_id: "46492"
+    - role: "producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+  crew:
+    - role: "stage manager"
+      name: "Diane DiVita"
+      person_id: "23367"
+    - role: "production stage manager"
+      name: "Pamela Singer"
+      person_id: "86685"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1994-04-17"
+  last_week: "1994-06-26"
+  weeks: 11
+  total_gross: 1393461
+  total_attendance: 49960
+  total_performances: 73
+  average_ticket: 27.89
+  average_capacity_pct: 70.4
+  best_week: "1994-06-26"
+  best_week_gross: 155897
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1994-04-17"
+      gross: 101439
+      attendance: 4693
+      capacity_pct: 72.78
+      performances: 0
+    - week: "1994-04-24"
+      gross: 110828
+      attendance: 4350
+      capacity_pct: 67.46
+      performances: 1
+    - week: "1994-05-01"
+      gross: 130235
+      attendance: 4611
+      capacity_pct: 71.51
+      performances: 8
+    - week: "1994-05-08"
+      gross: 137387
+      attendance: 4820
+      capacity_pct: 74.75
+      performances: 8
+    - week: "1994-05-15"
+      gross: 144713
+      attendance: 5375
+      capacity_pct: 83.36
+      performances: 8
+    - week: "1994-05-22"
+      gross: 128673
+      attendance: 4422
+      capacity_pct: 68.58
+      performances: 8
+    - week: "1994-05-29"
+      gross: 134999
+      attendance: 4568
+      capacity_pct: 70.84
+      performances: 8
+    - week: "1994-06-05"
+      gross: 110708
+      attendance: 3668
+      capacity_pct: 56.89
+      performances: 8
+    - week: "1994-06-12"
+      gross: 134698
+      attendance: 4752
+      capacity_pct: 73.7
+      performances: 8
+    - week: "1994-06-19"
+      gross: 103884
+      attendance: 3655
+      capacity_pct: 56.68
+      performances: 8
+    - week: "1994-06-26"
+      gross: 155897
+      attendance: 5046
+      capacity_pct: 78.26
+      performances: 8
+wikipedia:
+  title: "Broken Glass (play)"
+  url: "https://en.wikipedia.org/wiki/Broken_Glass_%28play%29"
+  pageid: 8969284
+  match_score: 10
+  summary: "Broken Glass is a 1994 play by Arthur Miller, focusing on a couple in New York City in 1938, the same time of Kristallnacht, in Nazi Germany. The play's title is derived from Kristallnacht, which is also known as the Night of Broken Glass."
+  plot: "Phillip and Sylvia Gellburg are a Jewish married couple living in Brooklyn, New York City, in the last days of November 1938. Phillip works on foreclosures, at a Brooklyn mortgage bank.\nWhen Sylvia suddenly becomes partially paralyzed from the waist down, after reading about the events of Kristallnacht in the newspaper, Phillip contacts Dr. Harry Hyman. Dr. Hyman believes Sylvia's paralysis is psychosomatic, and though he is not a psychiatrist, he begins to treat her according to his diagnosis. Throughout the play, Dr. Hyman learns more about the problems Sylvia is having in her personal life, particularly in her marriage.\nAfter an argument with his boss, Philip suffers a heart attack and begins dying at his home. He and Sylvia confront each other about their feelings. Before Phillip dies (although his death is never confirmed), his final words are \"Sylvia, forgive me!\". Upon his \"death\", Sylvia is cured of her paralysis."
+  awards_text: "1994 Tony Award for Best Play - nominee\n1994 Drama Desk Award for Outstanding Actress in a Play (Amy Irving) - nominee\n1995 Olivier Award\nBest Actress, Margot Leicester - nominee\nBest Actor in a Supporting Role, Ken Stott - winner\nBBC Award for the Play of the Year - winner"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Broken Glass
 
 *Original play · opened 24 April 1994 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+Broken Glass is a 1994 play by Arthur Miller, focusing on a couple in New York City in 1938, the same time of Kristallnacht, in Nazi Germany. The play's title is derived from Kristallnacht, which is also known as the Night of Broken Glass.
 
 ## Run
 
@@ -34,8 +248,14 @@ sources:
 | Previewed from | — |
 | Closed | 1994-06-26 |
 | Performances | 73 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,7 +268,11 @@ sources:
 | Stanton Case | George N Martin |
 | Sylvia Gellburg | Amy Irving |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -92,6 +316,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Pamela Singer |
 | stage manager | Diane DiVita |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -99,17 +327,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Arthur Miller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 1994-04-17 |
+| Last report | 1994-06-26 |
+| Total gross | $1,393,461 |
+| Paid attendance | 49,960 |
+| Reported performances | 73 |
+| Average ticket | $27.89 |
+| Average capacity | 70.4% |
+| Best week | 1994-06-26 · $155,897 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Phillip and Sylvia Gellburg are a Jewish married couple living in Brooklyn, New York City, in the last days of November 1938. Phillip works on foreclosures, at a Brooklyn mortgage bank.
+When Sylvia suddenly becomes partially paralyzed from the waist down, after reading about the events of Kristallnacht in the newspaper, Phillip contacts Dr. Harry Hyman. Dr. Hyman believes Sylvia's paralysis is psychosomatic, and though he is not a psychiatrist, he begins to treat her according to his diagnosis. Throughout the play, Dr. Hyman learns more about the problems Sylvia is having in her personal life, particularly in her marriage.
+After an argument with his boss, Philip suffers a heart attack and begins dying at his home. He and Sylvia confront each other about their feelings. Before Phillip dies (although his death is never confirmed), his final words are "Sylvia, forgive me!". Upon his "death", Sylvia is cured of her paralysis.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Broken Glass (play)](https://en.wikipedia.org/wiki/Broken_Glass_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

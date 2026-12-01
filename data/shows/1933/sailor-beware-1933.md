@@ -1,30 +1,258 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314108"
 title: "Sailor, Beware!"
 slug: "sailor-beware-1933"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1933-09-28"
-closing_date: null
-preview_date: null
-performances: 500
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1933-09-28"
+  closing: null
+counts:
+  previews: null
+  performances: 500
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1933-09-28"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Bernice Dooley"
+      performer: "Ann Thomas"
+      person_id: "5445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruby Keefer"
+      performer: "Ann Winthrop"
+      person_id: "5469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billie \"Stonewall\" Jackson"
+      performer: "Audrey Christie"
+      person_id: "7604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luther Reed"
+      performer: "Bradford Hatton"
+      person_id: "12599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chester \"Dynamite\" Jones"
+      performer: "Bruce MacFarlane"
+      person_id: "13212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peewee Moore"
+      performer: "Don Rowen"
+      person_id: "24095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Humpty Singer"
+      performer: "Edgar Nelson"
+      person_id: "26936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barney Waters"
+      performer: "Edward Craven"
+      person_id: "27792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wop Wilchinski"
+      performer: "George Heller"
+      person_id: "38881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harry Hornick"
+      person_id: "44061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mattie Matthews"
+      performer: "Horace MacMahon"
+      person_id: "47291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louie"
+      performer: "John Bard"
+      person_id: "56838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dode Bronson"
+      performer: "Josephine Evans"
+      person_id: "60180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake Edwards"
+      performer: "Larry Fletcher"
+      person_id: "64694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herb Marley"
+      performer: "Murray Alper"
+      person_id: "83017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieut. Loomis, U.S.N."
+      performer: "Paul Huber"
+      person_id: "87705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Texas Patton"
+      performer: "Rod Maybee"
+      person_id: "95263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spud Newton"
+      performer: "Ross Hertz"
+      person_id: "96397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hazel de Fay"
+      performer: "Ruth Conley"
+      person_id: "97104"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Arthur Sircom"
+      person_id: "7309"
+    - department: "design"
+      role: "scenic designer"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+  producers:
+    - role: "producer"
+      name: "Courtney Burr"
+      person_id: "19901"
+  crew:
+    - role: "assistant stage manager"
+      name: "William Culloo"
+      person_id: "110453"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Sailor Beware"
+  url: "https://en.wikipedia.org/wiki/Sailor_Beware"
+  pageid: 22303617
+  match_score: 9
+  summary: "Sailor Beware may refer to:\n\nSailors, Beware!, a 1927 silent film starring Laurel and Hardy\nSailor, Beware!, a 1933 Broadway play by Kenyon Nicholson and Charles Robinson\nSailor Beware (1952 film), featuring Jerry Lewis and Dean Martin\nSailor Beware! (play), a 1954 play by Philip King and Falkland Cary\nSailor Beware! (1956 film), a British comedy starring Peggy Mount and Shirley Eaton, an adaptation of the 1954 play"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Sailor, Beware!
 
 *Original play · opened 28 September 1933 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+Sailor Beware may refer to:
+
+Sailors, Beware!, a 1927 silent film starring Laurel and Hardy
+Sailor, Beware!, a 1933 Broadway play by Kenyon Nicholson and Charles Robinson
+Sailor Beware (1952 film), featuring Jerry Lewis and Dean Martin
+Sailor Beware! (play), a 1954 play by Philip King and Falkland Cary
+Sailor Beware! (1956 film), a British comedy starring Peggy Mount and Shirley Eaton, an adaptation of the 1954 play
 
 ## Run
 
@@ -34,8 +262,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 500 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -61,7 +295,15 @@ sources:
 | Unnamed role | Harry Hornick |
 | Wop Wilchinski | George Heller |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,6 +331,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | assistant stage manager | William Culloo |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -96,18 +342,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Charles Robinson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Sailor Beware](https://en.wikipedia.org/wiki/Sailor_Beware) (CC BY-SA).

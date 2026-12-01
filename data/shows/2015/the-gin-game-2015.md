@@ -1,30 +1,227 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-331277"
 title: "The Gin Game"
 slug: "the-gin-game-2015"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2015-10-14"
-closing_date: "2016-01-10"
-preview_date: "2015-09-23"
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: "2015-09-23"
+  opening: "2015-10-14"
+  closing: "2016-01-10"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "2015-10-14"
+      end: "2016-01-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Fonsia Dorsey"
+      performer: "Cicely Tyson"
+      person_id: "18256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Weller Martin"
+      performer: "James Earl Jones"
+      person_id: "51464"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Leonard Foglia"
+      person_id: "66372"
+    - department: "design"
+      role: "sound designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "costume and scenic designer"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ron Simons"
+      person_id: "95691"
+    - role: "producer"
+      name: "Sanford Robertson"
+      person_id: "98578"
+  crew: []
+  orchestra:
+    - instrument: "producer (chairman, the shubert organization)"
+      performer: "Philip J Smith"
+      person_id: "89752"
+      chair: null
+    - instrument: "producer (president, the shubert organization)"
+      performer: "Robert E Wankel"
+      person_id: "94036"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2015-09-27"
+  last_week: "2016-01-10"
+  weeks: 16
+  total_gross: 5514612
+  total_attendance: 70656
+  total_performances: 92
+  average_ticket: 78.05
+  average_capacity_pct: 76.8
+  best_week: "2016-01-10"
+  best_week_gross: 500356
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2015-09-27"
+      gross: 321528
+      attendance: 4701
+      capacity_pct: 97.69
+      performances: 0
+    - week: "2015-10-04"
+      gross: 351748
+      attendance: 5026
+      capacity_pct: 89.53
+      performances: 0
+    - week: "2015-10-11"
+      gross: 341483
+      attendance: 4983
+      capacity_pct: 88.76
+      performances: 0
+    - week: "2015-10-18"
+      gross: 344764
+      attendance: 5475
+      capacity_pct: 97.52
+      performances: 4
+    - week: "2015-10-25"
+      gross: 446983
+      attendance: 4494
+      capacity_pct: 80.05
+      performances: 7
+    - week: "2015-11-01"
+      gross: 353787
+      attendance: 3982
+      capacity_pct: 70.93
+      performances: 7
+    - week: "2015-11-08"
+      gross: 400232
+      attendance: 4466
+      capacity_pct: 79.55
+      performances: 7
+    - week: "2015-11-15"
+      gross: 391114
+      attendance: 4194
+      capacity_pct: 74.71
+      performances: 7
+    - week: "2015-11-22"
+      gross: 361031
+      attendance: 3891
+      capacity_pct: 69.31
+      performances: 7
+    - week: "2015-11-29"
+      gross: 241917
+      attendance: 3073
+      capacity_pct: 54.74
+      performances: 7
+    - week: "2015-12-06"
+      gross: 218301
+      attendance: 2897
+      capacity_pct: 51.6
+      performances: 7
+    - week: "2015-12-13"
+      gross: 356745
+      attendance: 3763
+      capacity_pct: 67.03
+      performances: 7
+    - week: "2015-12-20"
+      gross: 283931
+      attendance: 3668
+      capacity_pct: 57.17
+      performances: 8
+    - week: "2015-12-27"
+      gross: 250913
+      attendance: 4418
+      capacity_pct: 68.86
+      performances: 8
+    - week: "2016-01-03"
+      gross: 349779
+      attendance: 5611
+      capacity_pct: 87.45
+      performances: 8
+    - week: "2016-01-10"
+      gross: 500356
+      attendance: 6014
+      capacity_pct: 93.73
+      performances: 8
+wikipedia:
+  title: "The Gin Game"
+  url: "https://en.wikipedia.org/wiki/The_Gin_Game"
+  pageid: 8391231
+  match_score: 4
+  summary: "The Gin Game is a two-person, two-act play by Donald L. Coburn that premiered at American Theater Arts in Hollywood in September 1976, directed by Kip Niven. It was Coburn's first play, and the theater's first production. The play won the 1978 Pulitzer Prize for Drama."
+  plot: "Weller Martin and Fonsia Dorsey, two elderly residents at a nursing home for senior citizens, strike up an acquaintance. Neither seems to have any other friends, and they start to enjoy each other's company. Weller offers to teach Fonsia how to play gin rummy, and they begin playing a series of games that Fonsia always wins. Weller's inability to win a single hand becomes increasingly frustrating to him, while Fonsia becomes increasingly confident.\nWhile playing their games of gin, they engage in lengthy conversations about their families and their lives in the outside world. Gradually, each conversation becomes a battle, much like the ongoing gin games, as each player tries to expose the other's weaknesses, to belittle the other's life, and to humiliate the other thoroughly."
+  awards_text: "The Gin Game won the Pulitzer Prize for Drama for 1978. The Pulitzer jury, in awarding the prize, said: \"The one new play...of sufficient originality, invention and staying power was 'The Gin Game'\".\n\nAwards\n1978 Pulitzer Prize for Drama\n1978 Tony Award, Best Actress in a Play (Jessica Tandy)\nNominations\n1978 Drama Desk Award Outstanding New Play\n1978 Tony Award for Best Play\n1978 Tony Award, Actor in a Play (Hume Cronyn)\n1978 Tony Award for Best Direction of a Play\n1997 Drama Desk Award Outstanding Revival of a Play\n1997 Tony Award for Best Revival of a Play\n1997 Tony Award, Actress in a Play (Julie Harris)\n1997 Tony Award, Direction of a Play"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Gin Game
 
 *Revival play · opened 14 October 2015 at the John Golden Theatre, New York*
+
+## Summary
+
+The Gin Game is a two-person, two-act play by Donald L. Coburn that premiered at American Theater Arts in Hollywood in September 1976, directed by Kip Niven. It was Coburn's first play, and the theater's first production. The play won the 1978 Pulitzer Prize for Drama.
 
 ## Run
 
@@ -34,8 +231,14 @@ sources:
 | Previewed from | 2015-09-23 |
 | Closed | 2016-01-10 |
 | Performances | unknown |
-| Theatre | John Golden Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +247,15 @@ sources:
 | Fonsia Dorsey | Cicely Tyson |
 | Weller Martin | James Earl Jones |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -68,6 +279,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Sanford Robertson |
 | producer (in association with) | Ron Simons |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
 ## Orchestra
 
 | Role | Person |
@@ -81,17 +296,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | DL Coburn |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 16 |
+| First report | 2015-09-27 |
+| Last report | 2016-01-10 |
+| Total gross | $5,514,612 |
+| Paid attendance | 70,656 |
+| Reported performances | 92 |
+| Average ticket | $78.05 |
+| Average capacity | 76.8% |
+| Best week | 2016-01-10 · $500,356 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Weller Martin and Fonsia Dorsey, two elderly residents at a nursing home for senior citizens, strike up an acquaintance. Neither seems to have any other friends, and they start to enjoy each other's company. Weller offers to teach Fonsia how to play gin rummy, and they begin playing a series of games that Fonsia always wins. Weller's inability to win a single hand becomes increasingly frustrating to him, while Fonsia becomes increasingly confident.
+While playing their games of gin, they engage in lengthy conversations about their families and their lives in the outside world. Gradually, each conversation becomes a battle, much like the ongoing gin games, as each player tries to expose the other's weaknesses, to belittle the other's life, and to humiliate the other thoroughly.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Gin Game](https://en.wikipedia.org/wiki/The_Gin_Game) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

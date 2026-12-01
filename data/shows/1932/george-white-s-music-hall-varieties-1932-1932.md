@@ -1,25 +1,504 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2235"
 title: "George White's Music Hall Varieties [1932]"
 slug: "george-white-s-music-hall-varieties-1932-1932"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1932-11-22"
-closing_date: "1932-12-31"
-preview_date: null
-performances: 47
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Casa Manana"
-  city: "New York"
-  id: "5022"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1932-11-22"
+  closing: "1932-12-31"
+counts:
+  previews: null
+  performances: 47
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Casa Manana"
+      city: "New York"
+      start: "1932-11-22"
+      end: "1932-12-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Alice Jordan"
+      person_id: "3325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Alma Saunders"
+      person_id: "3971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Barbara Pepper"
+      person_id: "8352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Waltz That Brought You Back To Me\" Singer"
+      performer: "Barre Hill"
+      person_id: "8485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Smyler"
+      performer: "Bert Lahr"
+      person_id: "9880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Betty Allen"
+      person_id: "10454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Betty Collette"
+      person_id: "10544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Smyler"
+      performer: "Betty Kean"
+      person_id: "10672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Connie Alderson"
+      person_id: "19431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Edna Eustace"
+      person_id: "27423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Edwina Steel"
+      person_id: "28621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eleanor Powell"
+      person_id: "29134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Ethel Lawrence"
+      person_id: "32094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Evelyn Neilson"
+      person_id: "32963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Evelyn Nichols"
+      person_id: "32967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Gay Delys"
+      person_id: "37826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Gwen Tremble"
+      person_id: "42420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Sweet Liar\" Singer"
+      performer: "Harry Richman"
+      person_id: "44340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Hazel Boffinger"
+      person_id: "44712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Hold Me Closer\" Singer"
+      performer: "Helen Arnold"
+      person_id: "44978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Helen Dongan"
+      person_id: "45137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barber's Daughter"
+      performer: "Helen Gordon"
+      person_id: "45228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Second Suspect"
+      performer: "Herr Al Gordon"
+      person_id: "46887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Hilda Knight"
+      person_id: "47002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Fourth Suspect"
+      performer: "James Howard"
+      person_id: "51666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Joanna Allen"
+      person_id: "56076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Turn Out The Lights And Go To Bed\" Singer"
+      performer: "Joseph Donatella"
+      person_id: "59544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Turn Out The Lights And Go To Bed\" Singer"
+      performer: "Joseph Vitale"
+      person_id: "60081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Joy Marsh"
+      person_id: "60459"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Lela Manors"
+      person_id: "65873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Lenora McDermott"
+      person_id: "65992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Lila Manors"
+      person_id: "67205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Two Feet in Two-Four Time\" Singer"
+      performer: "Lili Damita"
+      person_id: "67219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Birds of a Feather\" Singer"
+      performer: "Loomis Sisters"
+      person_id: "68498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Madeline Lawson"
+      person_id: "71327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Margorie Baglin"
+      person_id: "72864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Maria Steel"
+      person_id: "73153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Marie Graham"
+      person_id: "73486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Nancy Nelson"
+      person_id: "83549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Pam McAvoy"
+      person_id: "86600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Paula Sands"
+      person_id: "88176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Peggy Moseley"
+      person_id: "88639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Peggy Ring"
+      person_id: "88674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Peggy Seal"
+      person_id: "88684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Peggy Van Oden"
+      person_id: "88714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Renee Landeau"
+      person_id: "92205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Rita Mackin"
+      person_id: "93501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Ruth Doran"
+      person_id: "97129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Sunny Kest"
+      person_id: "101996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Turn Out The Lights And Go To Bed\" Singer"
+      performer: "Thomas Phillips"
+      person_id: "104704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Beauty and the Beast\" Dancer"
+      performer: "Vivian Fay"
+      person_id: "108147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Vivian Porter"
+      person_id: "108198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George White's Dancing Beauty"
+      performer: "Zynaid Spencer"
+      person_id: "112662"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Irving Caesar"
+      person_id: "48728"
+    - department: "music"
+      role: "orchestrator"
+      name: "Maurice DePackh"
+      person_id: "77127"
+    - department: "music"
+      role: "composer (additional music)"
+      name: "Sam H Stept"
+      person_id: "98099"
+    - department: "direction"
+      role: "orchestra director"
+      name: "Al Goodman"
+      person_id: "1586"
+    - department: "direction"
+      role: "director (staging)"
+      name: "George White"
+      person_id: "39604"
+    - department: "direction"
+      role: "publicity director"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "costume designer"
+      name: "Charles Le Maire"
+      person_id: "16630"
+  producers: []
+  crew:
+    - role: "general stage manager"
+      name: "Joseph Vitale"
+      person_id: "60081"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # George White's Music Hall Varieties [1932]
@@ -34,8 +513,14 @@ sources:
 | Previewed from | — |
 | Closed | 1932-12-31 |
 | Performances | 47 |
-| Theatre | Casa Manana |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Casa Manana, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,17 +531,61 @@ sources:
 | "Hold Me Closer" Singer | Helen Arnold |
 | "Sweet Liar" Singer | Harry Richman |
 | "The Waltz That Brought You Back To Me" Singer | Barre Hill |
-| "Turn Out The Lights And Go To Bed" Singer | Joseph Donatella, Joseph Vitale, Thomas Phillips |
+| "Turn Out The Lights And Go To Bed" Singer | Thomas Phillips |
+| "Turn Out The Lights And Go To Bed" Singer | Joseph Donatella |
+| "Turn Out The Lights And Go To Bed" Singer | Joseph Vitale |
 | "Two Feet in Two-Four Time" Singer | Lili Damita |
 | A Fourth Suspect | James Howard |
 | A Second Suspect | Herr Al Gordon |
 | Barber's Daughter | Helen Gordon |
-| George White's Dancing Beauty | Alice Jordan, Alma Saunders, Barbara Pepper, Betty Allen, Betty Collette, Connie Alderson, Edna Eustace, Edwina Steel, Ethel Lawrence, Evelyn Neilson, Evelyn Nichols, Gay Delys, Gwen Tremble, Hazel Boffinger, Helen Dongan, Hilda Knight, Joanna Allen, Joy Marsh, Lela Manors, Lenora McDermott, Lila Manors, Madeline Lawson, Margorie Baglin, Maria Steel, Marie Graham, Nancy Nelson, Pam McAvoy, Paula Sands, Peggy Moseley, Peggy Ring, Peggy Seal, Peggy Van Oden, Renee Landeau, Rita Mackin, Ruth Doran, Sunny Kest, Vivian Porter, Zynaid Spencer |
+| George White's Dancing Beauty | Sunny Kest |
+| George White's Dancing Beauty | Betty Allen |
+| George White's Dancing Beauty | Betty Collette |
+| George White's Dancing Beauty | Vivian Porter |
+| George White's Dancing Beauty | Zynaid Spencer |
+| George White's Dancing Beauty | Connie Alderson |
+| George White's Dancing Beauty | Edna Eustace |
+| George White's Dancing Beauty | Edwina Steel |
+| George White's Dancing Beauty | Ethel Lawrence |
+| George White's Dancing Beauty | Evelyn Neilson |
+| George White's Dancing Beauty | Evelyn Nichols |
+| George White's Dancing Beauty | Alice Jordan |
+| George White's Dancing Beauty | Gay Delys |
+| George White's Dancing Beauty | Alma Saunders |
+| George White's Dancing Beauty | Gwen Tremble |
+| George White's Dancing Beauty | Hazel Boffinger |
+| George White's Dancing Beauty | Helen Dongan |
+| George White's Dancing Beauty | Hilda Knight |
+| George White's Dancing Beauty | Joanna Allen |
+| George White's Dancing Beauty | Joy Marsh |
+| George White's Dancing Beauty | Lela Manors |
+| George White's Dancing Beauty | Lenora McDermott |
+| George White's Dancing Beauty | Lila Manors |
+| George White's Dancing Beauty | Madeline Lawson |
+| George White's Dancing Beauty | Margorie Baglin |
+| George White's Dancing Beauty | Maria Steel |
+| George White's Dancing Beauty | Marie Graham |
+| George White's Dancing Beauty | Barbara Pepper |
+| George White's Dancing Beauty | Nancy Nelson |
+| George White's Dancing Beauty | Pam McAvoy |
+| George White's Dancing Beauty | Paula Sands |
+| George White's Dancing Beauty | Peggy Moseley |
+| George White's Dancing Beauty | Peggy Ring |
+| George White's Dancing Beauty | Peggy Seal |
+| George White's Dancing Beauty | Peggy Van Oden |
+| George White's Dancing Beauty | Renee Landeau |
+| George White's Dancing Beauty | Rita Mackin |
+| George White's Dancing Beauty | Ruth Doran |
 | Mr. Smyler | Bert Lahr |
 | Mrs. Smyler | Betty Kean |
-| Performer | Eleanor Powell, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | Eleanor Powell |
+| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -81,11 +610,19 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | costume designer | Charles Le Maire |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | general stage manager | Joseph Vitale |
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -93,17 +630,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | sketches | George White |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

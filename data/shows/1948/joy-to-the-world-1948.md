@@ -1,25 +1,284 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322735"
 title: "Joy to the World"
 slug: "joy-to-the-world-1948"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1948-03-18"
-closing_date: "1948-07-03"
-preview_date: null
-performances: 124
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1948-03-18"
+  closing: "1948-07-03"
+counts:
+  previews: null
+  performances: 124
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1948-03-18"
+      end: "1948-07-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Alexander Soren"
+      performer: "Alfred Drake"
+      person_id: "2918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward F. Gannon"
+      performer: "Bert Freed"
+      person_id: "9854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messenger"
+      performer: "Beverly Thawl"
+      person_id: "10968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messenger"
+      performer: "Blanche Zohar"
+      person_id: "11887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John V. Hopper"
+      performer: "Clay Clement"
+      person_id: "18894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sampson"
+      performer: "Hal Gerson"
+      person_id: "42889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tilworthy"
+      performer: "Harris Brown"
+      person_id: "43643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve Walton"
+      performer: "Herb Ratner"
+      person_id: "46498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Stanton"
+      performer: "Hugh Rennie"
+      person_id: "47727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messenger"
+      performer: "Jeanne Jorden"
+      person_id: "53988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dmitri Oumansky"
+      performer: "Kurt Kasznar"
+      person_id: "64222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mortimer Behrman"
+      performer: "Leslie Litomy"
+      person_id: "66720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mildred"
+      performer: "Lois Hall"
+      person_id: "68330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara Benton"
+      performer: "Lucille Patton"
+      person_id: "69937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Wood"
+      performer: "Marsha Hunt"
+      person_id: "74946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Magill"
+      performer: "Mary Welch"
+      person_id: "76328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Floyd"
+      performer: "Michael Dreyfuss"
+      person_id: "78610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Blumenfeld"
+      performer: "Morris Carnovsky"
+      person_id: "81845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. Newton Mckeon"
+      performer: "Myron McCormick"
+      person_id: "83160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith Wham"
+      performer: "Peggy Maley"
+      person_id: "88619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry"
+      performer: "Sam Bonnell"
+      person_id: "98037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Wilcox"
+      performer: "Theodore Newton"
+      person_id: "104174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messenger"
+      performer: "Vicki Carlson"
+      person_id: "107092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Saintsbury"
+      performer: "Walter F Appler"
+      person_id: "109039"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Jules Dassin"
+      person_id: "60849"
+    - department: "design"
+      role: "costume designer"
+      name: "Beverly Woodner"
+      person_id: "10978"
+    - department: "design"
+      role: "scenic designer"
+      name: "Harry Horner"
+      person_id: "44060"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+  producers:
+    - role: "producer"
+      name: "William R Katzell"
+      person_id: "111355"
+  crew:
+    - role: "production stage manager"
+      name: "Ben Ross Berenberg"
+      person_id: "9284"
+    - role: "assistant stage manager"
+      name: "Hal Resner"
+      person_id: "42928"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Joy to the World
@@ -34,8 +293,14 @@ sources:
 | Previewed from | — |
 | Closed | 1948-07-03 |
 | Performances | 124 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +318,10 @@ sources:
 | J. Newton Mckeon | Myron McCormick |
 | John V. Hopper | Clay Clement |
 | Mary Magill | Mary Welch |
-| Messenger | Beverly Thawl, Blanche Zohar, Jeanne Jorden, Vicki Carlson |
+| Messenger | Vicki Carlson |
+| Messenger | Beverly Thawl |
+| Messenger | Blanche Zohar |
+| Messenger | Jeanne Jorden |
 | Mildred | Lois Hall |
 | Mortimer Behrman | Leslie Litomy |
 | Mr. Wilcox | Theodore Newton |
@@ -63,7 +331,15 @@ sources:
 | Steve Walton | Herb Ratner |
 | Tilworthy | Harris Brown |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -93,6 +369,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Hal Resner |
 | production stage manager | Ben Ross Berenberg |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -100,17 +380,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | "ii" Allan Scott |
 | theatre owner / operator | Select Operating Corporation |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

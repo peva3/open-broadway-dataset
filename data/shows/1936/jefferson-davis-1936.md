@@ -1,25 +1,283 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317871"
 title: "Jefferson Davis"
 slug: "jefferson-davis-1936"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1936-02-18"
-closing_date: null
-preview_date: null
-performances: 3
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Biltmore Theatre"
-  city: "New York"
-  id: "5199"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1936-02-18"
+  closing: null
+counts:
+  previews: null
+  performances: 3
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Biltmore Theatre"
+      city: "New York"
+      start: "1936-02-18"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Robert Toombs"
+      performer: "Charles Douglass"
+      person_id: "16188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alexander H. Stephens"
+      performer: "Charles Peyton Glockner"
+      person_id: "16836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gen. Joseph Johnston"
+      performer: "Clay Cody"
+      person_id: "18896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor Smith"
+      performer: "Earl W Mayo"
+      person_id: "26450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Foote"
+      performer: "Frederick Smith"
+      person_id: "37051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gen. Robert E. Lee"
+      performer: "George Duthie"
+      person_id: "38636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jefferson Davis"
+      performer: "Guy Standing"
+      person_id: "42380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Barnwell"
+      performer: "Halbert Brown"
+      person_id: "42950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judah P. Benjamin"
+      performer: "Harry Golson"
+      person_id: "43995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Govenor Moore"
+      performer: "Harry McKee"
+      person_id: "44230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Seward"
+      performer: "James P Houston"
+      person_id: "52009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Chestnut"
+      performer: "Jean Newcombe"
+      person_id: "53688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gen. P.T. Beauregarde"
+      performer: "Lawrence O'Brien"
+      person_id: "65363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Mallory"
+      performer: "Lawrence Stanhope"
+      person_id: "65390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert"
+      performer: "Louis Gibbs"
+      person_id: "69092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constance Cary"
+      performer: "Mildred Byron"
+      person_id: "79720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Varina Davis"
+      performer: "William Courtleigh"
+      person_id: "82854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Grimes"
+      performer: "Oscar Schoemaker"
+      person_id: "86266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Wigfall"
+      performer: "Ray Rawlings"
+      person_id: "91601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J.C. Breckenridge"
+      performer: "Raymond Southwick"
+      person_id: "91801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "C.C. Clay, Jr."
+      performer: "Robert Toms"
+      person_id: "94902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burton Harrison"
+      performer: "Thomas Carnahan"
+      person_id: "104388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J.H. Reagan"
+      performer: "Wilbur De Rouge"
+      person_id: "109835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Rhett"
+      performer: "William Mulligan"
+      person_id: "111214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leroy Walker"
+      performer: "William Parke"
+      person_id: "111292"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Henry Stillman"
+      person_id: "46399"
+    - department: "design"
+      role: "scenic designer"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - department: "design"
+      role: "costume designer"
+      name: "Ivan Glidden"
+      person_id: "49108"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Jefferson Davis
@@ -34,8 +292,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 3 |
-| Theatre | Biltmore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Biltmore Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -67,7 +331,15 @@ sources:
 | William Mallory | Lawrence Stanhope |
 | William Seward | James P Houston |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -88,25 +360,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | John McGee |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,435 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6412"
 title: "110 in the Shade"
 slug: "110-in-the-shade-1963"
+aliases:
+  - "Rainbow (working title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1963-10-24"
-closing_date: "1964-08-09"
-preview_date: null
-performances: 330
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1963-10-24"
+  closing: "1964-08-09"
+counts:
+  previews: null
+  performances: 330
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1963-10-24"
+      end: "1964-08-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Townsperson"
+      performer: "Arthur Whitfield"
+      person_id: "7391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Barbara Bossert"
+      person_id: "8144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Ben Gillespie"
+      person_id: "9190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Carl Nicholas"
+      person_id: "14348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Carolyn Kemp"
+      person_id: "15027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy"
+      performer: "Christopher Votos"
+      person_id: "18169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Clifford Fearl"
+      person_id: "19076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "David London"
+      person_id: "22002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Jensen"
+      performer: "Diane Deering"
+      person_id: "23363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Don Atkinson"
+      person_id: "23904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geshy Toops"
+      performer: "Don Crabtree"
+      person_id: "23931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Donna Sanders"
+      person_id: "24479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Dori Davis"
+      person_id: "24593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Esther Villavicencio"
+      person_id: "31899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maurine Toops"
+      performer: "Evelyn Taylor"
+      person_id: "33016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Florence Willson"
+      person_id: "34313"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Frank Derbas"
+      person_id: "35383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Toby"
+      performer: "George Church"
+      person_id: "38515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Gretchen Cryer"
+      person_id: "42062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lizzie Curry"
+      performer: "Inga Swenson"
+      person_id: "48277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gil Demby"
+      performer: "Jerry Dodge"
+      person_id: "54917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lizzie Curry"
+      performer: "Joan Fagan"
+      person_id: "55900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snookie"
+      performer: "Lesley Warren"
+      person_id: "66631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olive Barrow"
+      performer: "Leslie Franzos"
+      person_id: "66685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wally Skacks III"
+      performer: "Loren Hightower"
+      person_id: "68541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Lucia Lambert"
+      person_id: "69762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Lynne Broadbent"
+      person_id: "70488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belinda"
+      performer: "Renee Dudley"
+      person_id: "92186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Starbuck"
+      performer: "Robert Horton"
+      person_id: "94263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Curtis"
+      performer: "Robert Shepard"
+      person_id: "94810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy Curry"
+      performer: "Scooter Teague"
+      person_id: "98920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phil Mackey"
+      performer: "Seth Riggs"
+      person_id: "99345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Stan Page"
+      person_id: "100800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "File"
+      performer: "Stephen Douglass"
+      person_id: "101249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noah Curry"
+      performer: "Steve Roland"
+      person_id: "101579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Urylee Leonardos"
+      person_id: "106476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bo Dollivan"
+      performer: "Vernon Lusby"
+      person_id: "107011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "H. C. Curry"
+      performer: "Will Geer"
+      person_id: "109957"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "assistant musical director"
+      name: "Frederick Vogelgesang"
+      person_id: "37079"
+    - department: "music"
+      role: "composer"
+      name: "Harvey Schmidt"
+      person_id: "44594"
+    - department: "music"
+      role: "orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Robert DeCormier"
+      person_id: "93973"
+    - department: "music"
+      role: "lyricist"
+      name: "Tom Jones"
+      person_id: "105459"
+    - department: "music"
+      role: "dance music arranger"
+      name: "William Goldenberg"
+      person_id: "110690"
+    - department: "direction"
+      role: "choreographer"
+      name: "Agnes De Mille"
+      person_id: "1295"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Ann McIntosh"
+      person_id: "5355"
+    - department: "direction"
+      role: "director"
+      name: "Joseph Anthony"
+      person_id: "59389"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Mavis Ray"
+      person_id: "77282"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "hair designer"
+      name: "Michel Kazan"
+      person_id: "79349"
+  producers:
+    - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+  crew:
+    - role: "production stage manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "stage manager"
+      name: "Charles Blackwell"
+      person_id: "15985"
+    - role: "assistant stage manager"
+      name: "May Muth"
+      person_id: "77741"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "110 in the Shade"
+  url: "https://en.wikipedia.org/wiki/110_in_the_Shade"
+  pageid: 940035
+  match_score: 4
+  summary: "110 in the Shade is a musical with a book by N. Richard Nash, lyrics by Tom Jones, and music by Harvey Schmidt.\nBased on Nash's 1954 play The Rainmaker, it focuses on Lizzie Curry, a spinster living on a ranch in the American southwest, and her relationships with local sheriff File, a cautious divorcé who fears being hurt again, and charismatic con man Bill Starbuck, posing as a rainmaker who promises the locals he can bring relief to the drought-stricken area. Nash's book is faithful to his original play, although all the interior scenes were moved outdoors to allow for the addition of townspeople for ensemble numbers and dances. Many of Jones' lyrics come directly from Nash's play."
+  plot: "It's the Fourth of July in 1936, in the small town of Three Point in the Southwestern U.S., where a blistering heat wave has the local sheriff, File, and the other townsfolk forever eyeing the sky (\"Another Hot Day\"). Elsewhere in town, on the ranch of widower H.C. Curry, the air is also charged with anticipation, due to the imminent arrival of H.C.'s daughter (\"Lizzie's Coming Home\"), who's been off visiting friends of the family (pseudo-relatives \"Uncle\" Ned and \"Aunt\" Marabelle and their sons) in [Sweetwater]. The trip was designed to find Lizzie a husband, but to no avail: as at home, her intelligence, sharp wit, and insecurities proved her undoing. H.C. and his sons, Jim and Noah, hatch a plan to invite Sheriff File to the annual picnic lunch, where Lizzie can impress him with her prettiest party dress and tastiest picnic basket. Reluctant at first, but then allowing herself to dream just a bit, Lizzie agrees (\"Love Don't Turn Away\").\nSheriff File, unfortunately, proves immune to every enticement the Curry boys offer (\"Poker Polka\"). His mind is more on \"some sort of outlaw\" heading into town, a fellow named Tornado Johnson; besides, he knows a fix-up when he sees one, and as he puts it, \"I can mend my own shirts.\" Jim and Noah depart, but H.C. stays behind to tell File he knows the lie File's been living: that File's not a widower, as he claims to be—that his wife ran out on him. H.C. sees a man who's lonely and shut off, one who needs \"a lot more mendin' than shirts,\" but File grows angry and defensive, and H.C. leaves him be.\nAs the ladies at the picnic grounds await the arrival of \"The Hungry Men\", File is noticeably not among them, and although her father and brothers do their best to console her, Lizzie feels the sting of File's rejection. Jim suggests she'd have more luck if she flirted more—played down her intelligence and told men what they wanted to hear like Lily Ann Beasley, who has all the men in town weak in the knees. But Lizzie is resolute in her vision of a husband: \"I want him to stand up straight—and I want to be able to stand up straight to him!\"\nSuddenly, something sounds like a dry, rattling crack of summer thunder, and with it appears a handsome stranger who introduces himself as \"Starbuck—Rainmaker.\" His bold promises induce the town into a revivalist frenzy (\"The Rain Song\"), and H.C. plunks down a hundred dollars for the promise of rain within twenty-four hours. But Lizzie sees through Starbuck's pretenses, and he instantly sees through hers (\"You're Not Foolin' Me\"). His accusations touch a nerve, and as he exits, a childhood song runs through her head (\"Cinderella\") that darkens her mood further. Feeling a need to \"get out of me for a while,\" she imagines a different sort of Lizzie Curry (\"Raunchy\").\nFile appears unexpectedly at the picnic grounds and, still insistent that he has a right to be alone, nonetheless reaches out to Lizzie, coming clean about his past and, almost despite himself, revealing old wounds (\"A Man and a Woman\"). But as they start to open up to each other, Lizzie's candid comments—and her feeble attempts to retract them—drive File away in a fury. Her family appears instantly to grill her, and Noah lashes out at her father's efforts to console her, insisting she accept the reality that she's going to end up alone. Lizzie, with terror in her heart, faces her future (\"Old Maid\").\n\nAs twilight approaches, lovers still haunt the picnic grounds. Starbuck is there as well, alone and quiet, doing a bit of soul-searching (\"Evenin' Star\", added for the 2007 revival). The others merely admire the majesty of the night sky (\"Everything Beautiful Happens At Night\"). For Lizzie, though, twilight means putting an end to her daydreams, and yet, still in search of something she can't quite define, she finds herself drawn to Starbuck's camp. Sensing her discontent, he encourages her to dream again—this time far beyond her small-town horizons (\"Melisande\"). Instinctively defensive, as before, …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # 110 in the Shade
 
 *Original musical · opened 24 October 1963 at the Broadhurst Theatre, New York*
+
+## Summary
+
+110 in the Shade is a musical with a book by N. Richard Nash, lyrics by Tom Jones, and music by Harvey Schmidt.
+Based on Nash's 1954 play The Rainmaker, it focuses on Lizzie Curry, a spinster living on a ranch in the American southwest, and her relationships with local sheriff File, a cautious divorcé who fears being hurt again, and charismatic con man Bill Starbuck, posing as a rainmaker who promises the locals he can bring relief to the drought-stricken area. Nash's book is faithful to his original play, although all the interior scenes were moved outdoors to allow for the addition of townspeople for ensemble numbers and dances. Many of Jones' lyrics come directly from Nash's play.
 
 ## Run
 
@@ -34,8 +439,14 @@ sources:
 | Previewed from | — |
 | Closed | 1964-08-09 |
 | Performances | 330 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,7 +460,8 @@ sources:
 | Gil Demby | Jerry Dodge |
 | H. C. Curry | Will Geer |
 | Jimmy Curry | Scooter Teague |
-| Lizzie Curry | Inga Swenson, Joan Fagan |
+| Lizzie Curry | Inga Swenson |
+| Lizzie Curry | Joan Fagan |
 | Maurine Toops | Evelyn Taylor |
 | Mr. Curtis | Robert Shepard |
 | Mrs. Jensen | Diane Deering |
@@ -59,10 +471,31 @@ sources:
 | Snookie | Lesley Warren |
 | Toby | George Church |
 | Tommy | Christopher Votos |
-| Townsperson | Arthur Whitfield, Barbara Bossert, Ben Gillespie, Carl Nicholas, Carolyn Kemp, Clifford Fearl, David London, Don Atkinson, Donna Sanders, Dori Davis, Esther Villavicencio, Florence Willson, Frank Derbas, Gretchen Cryer, Lucia Lambert, Lynne Broadbent, Stan Page, Urylee Leonardos |
+| Townsperson | Stan Page |
+| Townsperson | Urylee Leonardos |
+| Townsperson | Carl Nicholas |
+| Townsperson | Carolyn Kemp |
+| Townsperson | Clifford Fearl |
+| Townsperson | David London |
+| Townsperson | Don Atkinson |
+| Townsperson | Donna Sanders |
+| Townsperson | Dori Davis |
+| Townsperson | Esther Villavicencio |
+| Townsperson | Florence Willson |
+| Townsperson | Frank Derbas |
+| Townsperson | Gretchen Cryer |
+| Townsperson | Lucia Lambert |
+| Townsperson | Lynne Broadbent |
+| Townsperson | Arthur Whitfield |
+| Townsperson | Barbara Bossert |
+| Townsperson | Ben Gillespie |
 | Wally Skacks III | Loren Hightower |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -111,6 +544,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Bill Ross |
 | stage manager | Charles Blackwell |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -126,17 +563,40 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | staff associate | Sylvia Schwartz |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+It's the Fourth of July in 1936, in the small town of Three Point in the Southwestern U.S., where a blistering heat wave has the local sheriff, File, and the other townsfolk forever eyeing the sky ("Another Hot Day"). Elsewhere in town, on the ranch of widower H.C. Curry, the air is also charged with anticipation, due to the imminent arrival of H.C.'s daughter ("Lizzie's Coming Home"), who's been off visiting friends of the family (pseudo-relatives "Uncle" Ned and "Aunt" Marabelle and their sons) in [Sweetwater]. The trip was designed to find Lizzie a husband, but to no avail: as at home, her intelligence, sharp wit, and insecurities proved her undoing. H.C. and his sons, Jim and Noah, hatch a plan to invite Sheriff File to the annual picnic lunch, where Lizzie can impress him with her prettiest party dress and tastiest picnic basket. Reluctant at first, but then allowing herself to dream just a bit, Lizzie agrees ("Love Don't Turn Away").
+Sheriff File, unfortunately, proves immune to every enticement the Curry boys offer ("Poker Polka"). His mind is more on "some sort of outlaw" heading into town, a fellow named Tornado Johnson; besides, he knows a fix-up when he sees one, and as he puts it, "I can mend my own shirts." Jim and Noah depart, but H.C. stays behind to tell File he knows the lie File's been living: that File's not a widower, as he claims to be—that his wife ran out on him. H.C. sees a man who's lonely and shut off, one who needs "a lot more mendin' than shirts," but File grows angry and defensive, and H.C. leaves him be.
+As the ladies at the picnic grounds await the arrival of "The Hungry Men", File is noticeably not among them, and although her father and brothers do their best to console her, Lizzie feels the sting of File's rejection. Jim suggests she'd have more luck if she flirted more—played down her intelligence and told men what they wanted to hear like Lily Ann Beasley, who has all the men in town weak in the knees. But Lizzie is resolute in her vision of a husband: "I want him to stand up straight—and I want to be able to stand up straight to him!"
+Suddenly, something sounds like a dry, rattling crack of summer thunder, and with it appears a handsome stranger who introduces himself as "Starbuck—Rainmaker." His bold promises induce the town into a revivalist frenzy ("The Rain Song"), and H.C. plunks down a hundred dollars for the promise of rain within twenty-four hours. But Lizzie sees through Starbuck's pretenses, and he instantly sees through hers ("You're Not Foolin' Me"). His accusations touch a nerve, and as he exits, a childhood song runs through her head ("Cinderella") that darkens her mood further. Feeling a need to "get out of me for a while," she imagines a different sort of Lizzie Curry ("Raunchy").
+File appears unexpectedly at the picnic grounds and, still insistent that he has a right to be alone, nonetheless reaches out to Lizzie, coming clean about his past and, almost despite himself, revealing old wounds ("A Man and a Woman"). But as they start to open up to each other, Lizzie's candid comments—and her feeble attempts to retract them—drive File away in a fury. Her family appears instantly to grill her, and Noah lashes out at her father's efforts to console her, insisting she accept the reality that she's going to end up alone. Lizzie, with terror in her heart, faces her future ("Old Maid").
+
+As twilight approaches, lovers still haunt the picnic grounds. Starbuck is there as well, alone and quiet, doing a bit of soul-searching ("Evenin' Star", added for the 2007 revival). The others merely admire the majesty of the night sky ("Everything Beautiful Happens At Night"). For Lizzie, though, twilight means putting an end to her daydreams, and yet, still in search of something she can't quite define, she finds herself drawn to Starbuck's camp. Sensing her discontent, he encourages her to dream again—this time far beyond her small-town horizons ("Melisande"). Instinctively defensive, as before, …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [110 in the Shade](https://en.wikipedia.org/wiki/110_in_the_Shade) (CC BY-SA).

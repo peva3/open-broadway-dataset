@@ -1,0 +1,201 @@
+---
+schema_version: 2
+id: "bway-319298"
+title: "Fra Diavolo"
+slug: "fra-diavolo"
+aliases:
+  - "The Devil's Brother (alternate title)"
+show_type: "musical"
+production_type: "revival"
+is_revival: true
+status: "never-opened"
+dates:
+  preview_start: null
+  opening: null
+  closing: "1901-05-04"
+counts:
+  previews: null
+  performances: 12
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Koster and Bial's Music Hall"
+      city: "New York"
+      start: null
+      end: "1901-05-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast: []
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Daniel Auber"
+      person_id: "20857"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
+flags:
+  - "never-opened"
+  - "missing-opening-date"
+  - "no-cast"
+  - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No opening date in the seed source."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No cast credits recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+sources:
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+---
+
+# Fra Diavolo
+
+*Revival musical · opened date unknown at the Koster and Bial's Music Hall, New York*
+
+## Run
+
+| Field | Value |
+| --- | --- |
+| Opened | unknown |
+| Previewed from | — |
+| Closed | 1901-05-04 |
+| Performances | 12 |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Koster and Bial's Music Hall, New York |
+| Status | never-opened |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
+
+## Cast
+
+No cast credits recorded.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+| Role | Person |
+| --- | --- |
+| composer | Daniel Auber |
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+| Role | Person |
+| --- | --- |
+| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+| Role | Person |
+| --- | --- |
+| librettist | Eugene Scribe |
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No opening date in the seed source.
+- No preview start recorded; the preview count is also unknown.
+- No cast credits recorded.
+- No understudies, standbys or swings recorded.
+- No orchestra players or instruments recorded.
+- No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+
+Flags: `never-opened`, `missing-opening-date`, `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+
+## Sources
+
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

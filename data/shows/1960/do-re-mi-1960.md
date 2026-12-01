@@ -1,30 +1,506 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4265"
 title: "Do Re Mi"
 slug: "do-re-mi-1960"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1960-12-26"
-closing_date: "1962-01-13"
-preview_date: null
-performances: 400
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "St. James Theatre"
-  city: "New York"
-  id: "5077"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1960-12-26"
+  closing: "1962-01-13"
+counts:
+  previews: null
+  performances: 400
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "St. James Theatre (Broadway)"
+      city: "New York"
+      start: "1960-12-26"
+      end: "1962-01-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Moe Shtarker"
+      performer: "Al Lewis"
+      person_id: "1631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wolfie"
+      performer: "Al Nesor"
+      person_id: "1646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Rogers"
+      performer: "Albert Linville"
+      person_id: "2147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Commentator"
+      performer: "Allan Stevenson"
+      person_id: "3717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Public"
+      performer: "Barbara Lang"
+      person_id: "8283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hubert Cram"
+      performer: "Bernie West"
+      person_id: "9801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Swinger"
+      performer: "Betty Kent"
+      person_id: "10676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maitre D'"
+      performer: "Bob McClure"
+      person_id: "12090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Casa Girl"
+      performer: "Carol Stevens"
+      person_id: "14830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Public"
+      performer: "Carolyn Ragaini"
+      person_id: "15058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Russell Lowell, IV"
+      performer: "Chad Block"
+      person_id: "15763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Public"
+      performer: "Curtis Hood"
+      person_id: "20135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Public"
+      performer: "Daniel Jasinski"
+      person_id: "20957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brains Berman"
+      performer: "David Burns"
+      person_id: "21575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Interviewer"
+      performer: "David Goldstein"
+      person_id: "21778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Public"
+      performer: "Dawn Nickerson"
+      person_id: "22490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Animal Girl"
+      performer: "Dean Taliaferro"
+      person_id: "22598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Casa Girl"
+      performer: "Diane Ball"
+      person_id: "23339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Swingers"
+      performer: "Donna Sanders"
+      person_id: "24479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Public"
+      performer: "Doria Avila"
+      person_id: "24594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Public"
+      performer: "Ed Pfeiffer"
+      person_id: "26611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Redfield"
+      performer: "Edward Grace"
+      person_id: "27924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Frank Derbas"
+      person_id: "35383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skin Demopoulos"
+      performer: "George Givot"
+      person_id: "38788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fatso O'Rear"
+      performer: "George Mathews"
+      person_id: "39098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Public"
+      performer: "James Moore"
+      person_id: "51931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Public"
+      performer: "\"ii\" James Moore"
+      person_id: "51933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Public"
+      performer: "Jim Marley"
+      person_id: "55513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Henry Wheeler"
+      performer: "John Reardon"
+      person_id: "58413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Public"
+      performer: "Josephine Lang"
+      person_id: "60219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Public"
+      performer: "Ken Malone"
+      person_id: "63190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Public"
+      performer: "Liza Stuart"
+      person_id: "68161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Public"
+      performer: "Marc Jordan"
+      person_id: "72013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thelma Berman"
+      performer: "Marilyn Child"
+      person_id: "73817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Casa Girl"
+      performer: "Marilynn Allwyn"
+      person_id: "73887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tilda Mullen"
+      performer: "Nancy Dussault"
+      person_id: "83467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Public"
+      performer: "Nancy Van+Rijn"
+      person_id: "83608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kay Cram"
+      performer: "Nancy Walker"
+      person_id: "83611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brains' Lawyer"
+      performer: "Pat Tolson"
+      person_id: "86875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Animal Girl"
+      performer: "Patti Karr"
+      person_id: "87352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hubert Cram"
+      performer: "Phil Silvers"
+      person_id: "89628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Sumo Student"
+      performer: "Ray Kirchner"
+      person_id: "91555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Public"
+      performer: "Regina Groves"
+      person_id: "91991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Public"
+      performer: "Richard Young"
+      person_id: "93280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Casa Girl"
+      performer: "Sandra Devlin"
+      person_id: "98476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lou"
+      performer: "Steve Roland"
+      person_id: "101579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Photographer"
+      performer: "Stuart Hodes"
+      person_id: "101836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Public"
+      performer: "Suzanne Shaw"
+      person_id: "102383"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Buster Davis"
+      person_id: "13598"
+    - department: "music"
+      role: "assistant conductor"
+      name: "John Passaretti"
+      person_id: "58307"
+    - department: "music"
+      role: "composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "musical director"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Chad Block"
+      person_id: "15763"
+    - department: "direction"
+      role: "choreographer"
+      name: "Deedee Wood"
+      person_id: "22781"
+    - department: "direction"
+      role: "director"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Joan Suny"
+      person_id: "56032"
+    - department: "direction"
+      role: "casting director"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - department: "direction"
+      role: "associate director"
+      name: "William Hammerstein"
+      person_id: "110796"
+    - department: "design"
+      role: "lighting designer"
+      name: "Al Alloy"
+      person_id: "1532"
+    - department: "design"
+      role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+  producers:
+    - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "associate producer"
+      name: "Jones Harris"
+      person_id: "59227"
+  crew:
+    - role: "general stage manager"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "assistant stage manager"
+      name: "Bob McClure"
+      person_id: "12090"
+    - role: "stage manager"
+      name: "May Muth"
+      person_id: "77741"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Do Re Mi (musical)"
+  url: "https://en.wikipedia.org/wiki/Do_Re_Mi_%28musical%29"
+  pageid: 938826
+  match_score: 13
+  summary: "Do Re Mi is a musical with music by Jule Styne, lyrics by Betty Comden and Adolph Green, and a book by Garson Kanin, who also directed the original 1960 Broadway production. The plot centers on a minor-league con man who decides to go (somewhat) straight by moving into the legitimate business of juke boxes and music promotion. The musical was headlined by the comedy couple of Phil Silvers and Nancy Walker, both of whom were Tony nominated. Popular songs introduced included \"Cry Like the Wind\" and \"Make Someone Happy\"."
+  plot: "Hubie Cram is \"a loser endlessly scheming to win big.\" His long-suffering and patient wife Kay urges him to \"Take a Job,\" while he plots. He finds three pals, Fatso O'Rear, Brains Berman and Skin Demopoulos, and they scheme to enter the juke-box business (\"It's Legitimate\"). Soon they have 300 juke-boxes, which they plan on selling to John Henry Wheeler, a record producer.  Hubie discovers a naive singer, Tilda Mullen, and they plan their future (\"Ambition\"). At a fancy nightclub Hubie explains, and demonstrates, gangster's behavior that he learned from watching the Late Late Show. Kay compares her abandoned comfortable existence with the insecurity of life with Hubie (\"Adventure\").  Tilda and Wheeler fall in love (\"Make Someone Happy\"). In the end Hubie realizes that he has nothing except a wonderful marriage."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Do Re Mi
 
 *Original musical · opened 26 December 1960 at the St. James Theatre (Broadway), New York*
+
+## Summary
+
+Do Re Mi is a musical with music by Jule Styne, lyrics by Betty Comden and Adolph Green, and a book by Garson Kanin, who also directed the original 1960 Broadway production. The plot centers on a minor-league con man who decides to go (somewhat) straight by moving into the legitimate business of juke boxes and music promotion. The musical was headlined by the comedy couple of Phil Silvers and Nancy Walker, both of whom were Tony nominated. Popular songs introduced included "Cry Like the Wind" and "Make Someone Happy".
 
 ## Run
 
@@ -34,29 +510,55 @@ sources:
 | Previewed from | — |
 | Closed | 1962-01-13 |
 | Performances | 400 |
-| Theatre | St. James Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | St. James Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| A Casa Girl | Carol Stevens, Diane Ball |
+| A Casa Girl | Carol Stevens |
+| A Casa Girl | Diane Ball |
 | A Commentator | Allan Stevenson |
 | A Swinger | Betty Kent |
 | An Animal Girl | Patti Karr |
 | Animal Girl | Dean Taliaferro |
 | Brains Berman | David Burns |
 | Brains' Lawyer | Pat Tolson |
-| Casa Girl | Marilynn Allwyn, Sandra Devlin |
+| Casa Girl | Marilynn Allwyn |
+| Casa Girl | Sandra Devlin |
 | Fatso O'Rear | George Mathews |
-| Hubert Cram | Bernie West, Phil Silvers |
+| Hubert Cram | Phil Silvers |
+| Hubert Cram | Bernie West |
 | James Russell Lowell, IV | Chad Block |
 | John Henry Wheeler | John Reardon |
 | Kay Cram | Nancy Walker |
 | Lou | Steve Roland |
 | Maitre D' | Bob McClure |
-| Member of the Public | "ii" James Moore, Barbara Lang, Carolyn Ragaini, Curtis Hood, Daniel Jasinski, Dawn Nickerson, Doria Avila, Ed Pfeiffer, James Moore, Jim Marley, Josephine Lang, Ken Malone, Liza Stuart, Marc Jordan, Nancy Van+Rijn, Regina Groves, Richard Young, Suzanne Shaw |
+| Member of the Public | Suzanne Shaw |
+| Member of the Public | Carolyn Ragaini |
+| Member of the Public | Curtis Hood |
+| Member of the Public | Daniel Jasinski |
+| Member of the Public | Dawn Nickerson |
+| Member of the Public | Doria Avila |
+| Member of the Public | Ed Pfeiffer |
+| Member of the Public | James Moore |
+| Member of the Public | "ii" James Moore |
+| Member of the Public | Jim Marley |
+| Member of the Public | Josephine Lang |
+| Member of the Public | Ken Malone |
+| Member of the Public | Liza Stuart |
+| Member of the Public | Marc Jordan |
+| Member of the Public | Barbara Lang |
+| Member of the Public | Nancy Van+Rijn |
+| Member of the Public | Regina Groves |
+| Member of the Public | Richard Young |
 | Moe Shtarker | Al Lewis |
 | Senator Redfield | Edward Grace |
 | Senator Rogers | Albert Linville |
@@ -70,7 +572,11 @@ sources:
 | Waiter | Frank Derbas |
 | Wolfie | Al Nesor |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -120,6 +626,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general stage manager | Bernard Gersten |
 | stage manager | May Muth |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -133,17 +643,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Neil Hartley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Hubie Cram is "a loser endlessly scheming to win big." His long-suffering and patient wife Kay urges him to "Take a Job," while he plots. He finds three pals, Fatso O'Rear, Brains Berman and Skin Demopoulos, and they scheme to enter the juke-box business ("It's Legitimate"). Soon they have 300 juke-boxes, which they plan on selling to John Henry Wheeler, a record producer.  Hubie discovers a naive singer, Tilda Mullen, and they plan their future ("Ambition"). At a fancy nightclub Hubie explains, and demonstrates, gangster's behavior that he learned from watching the Late Late Show. Kay compares her abandoned comfortable existence with the insecurity of life with Hubie ("Adventure").  Tilda and Wheeler fall in love ("Make Someone Happy"). In the end Hubie realizes that he has nothing except a wonderful marriage.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Do Re Mi (musical)](https://en.wikipedia.org/wiki/Do_Re_Mi_%28musical%29) (CC BY-SA).

@@ -1,25 +1,284 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3652"
 title: "Borscht Capades"
 slug: "borscht-capades-1951"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1951-09-17"
-closing_date: "1951-12-02"
-preview_date: null
-performances: 90
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1951-09-17"
+  closing: "1951-12-02"
+counts:
+  previews: null
+  performances: 90
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1951-09-17"
+      end: "1951-12-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Alan Shackner"
+      person_id: "1928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Barry Sisters"
+      person_id: "8592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ted Adair Dancer"
+      performer: "Carey Leverett"
+      person_id: "14198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ted Adair Dancer"
+      performer: "Carmen Montoya"
+      person_id: "14635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ted Adair Dancer"
+      performer: "Carol Chanson"
+      person_id: "14688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Claire Barry"
+      person_id: "18318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "\"i\" Dave Barry"
+      person_id: "21385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ted Adair Dancer"
+      performer: "Eddie Andrews"
+      person_id: "26684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ted Adair Dancer"
+      performer: "Faye Keith"
+      person_id: "33557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ted Adair Dancer"
+      performer: "Harold Lawrence"
+      person_id: "43346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jack Hilliard"
+      person_id: "50331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joel Kaye"
+      person_id: "56589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ted Adair Dancer"
+      performer: "Max Solomon"
+      person_id: "77416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Merna Barry"
+      person_id: "78279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mickey Katz"
+      person_id: "79489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Patsy Abbott"
+      person_id: "87291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ted Adair Dancer"
+      performer: "Peter Holmes"
+      person_id: "89228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Phil Foster"
+      person_id: "89572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ted Adair Dancer"
+      performer: "Sonia Levkova"
+      person_id: "100530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ted Adair"
+      person_id: "103160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ted Adair Dancer"
+      performer: "Troubles Weithorn"
+      person_id: "106223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ted Adair Dancer"
+      performer: "Vincent Morino"
+      person_id: "107453"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Joseph Rumshinsky"
+      person_id: "59981"
+    - department: "music"
+      role: "dance music (additional)"
+      name: "Joseph Rumshinsky"
+      person_id: "59981"
+    - department: "music"
+      role: "conductor"
+      name: "Max Pollack"
+      person_id: "77383"
+    - department: "direction"
+      role: "director"
+      name: "Mickey Katz"
+      person_id: "79489"
+    - department: "direction"
+      role: "choreographer"
+      name: "Ted Adair"
+      person_id: "103160"
+    - department: "design"
+      role: "scenic designer"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "costume designer"
+      name: "Natalie Barth Walker"
+      person_id: "83782"
+  producers:
+    - role: "producer"
+      name: "Hal Zeiger"
+      person_id: "42949"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Borscht Capades
@@ -34,17 +293,48 @@ sources:
 | Previewed from | — |
 | Closed | 1951-12-02 |
 | Performances | 90 |
-| Theatre | Royale Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | "i" Dave Barry, Alan Shackner, Barry Sisters, Claire Barry, Jack Hilliard, Joel Kaye, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Merna Barry, Mickey Katz, Patsy Abbott, Phil Foster, Ted Adair |
-| Ted Adair Dancer | Carey Leverett, Carmen Montoya, Carol Chanson, Eddie Andrews, Faye Keith, Harold Lawrence, Max Solomon, Peter Holmes, Sonia Levkova, Troubles Weithorn, Vincent Morino |
+| Performer | Ted Adair |
+| Performer | Claire Barry |
+| Performer | Alan Shackner |
+| Performer | "i" Dave Barry |
+| Performer | Jack Hilliard |
+| Performer | Joel Kaye |
+| Performer | Merna Barry |
+| Performer | Mickey Katz |
+| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | Barry Sisters |
+| Performer | Patsy Abbott |
+| Performer | Phil Foster |
+| Ted Adair Dancer | Sonia Levkova |
+| Ted Adair Dancer | Troubles Weithorn |
+| Ted Adair Dancer | Vincent Morino |
+| Ted Adair Dancer | Carey Leverett |
+| Ted Adair Dancer | Carmen Montoya |
+| Ted Adair Dancer | Carol Chanson |
+| Ted Adair Dancer | Eddie Andrews |
+| Ted Adair Dancer | Faye Keith |
+| Ted Adair Dancer | Harold Lawrence |
+| Ted Adair Dancer | Max Solomon |
+| Ted Adair Dancer | Peter Holmes |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -74,18 +364,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Hal Zeiger |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

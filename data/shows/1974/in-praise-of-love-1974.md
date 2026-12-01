@@ -1,30 +1,181 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321781"
 title: "In Praise of Love"
 slug: "in-praise-of-love-1974"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1974-12-10"
-closing_date: "1975-05-31"
-preview_date: null
-performances: 200
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1974-12-10"
+  closing: "1975-05-31"
+counts:
+  previews: null
+  performances: 200
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1974-12-10"
+      end: "1975-05-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Joey Cruttwell"
+      performer: "Bill Biskup"
+      person_id: "11043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lydia Cruttwell"
+      performer: "Joan Bassie"
+      person_id: "55821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lydia Cruttwell"
+      performer: "Julie Harris"
+      person_id: "61183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mark Walters"
+      performer: "Martin Gabel"
+      person_id: "75255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sebastian Cruttwell"
+      performer: "Paul Sparer"
+      person_id: "88007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joey Cruttwell"
+      performer: "Peter Burnell"
+      person_id: "89051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sebastian Cruttwell"
+      performer: "Rex Harrison"
+      person_id: "92321"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Fred Coe"
+      person_id: "36352"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "costume designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+  producers:
+    - role: "producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+  crew:
+    - role: "stage manager"
+      name: "Bill Biskup"
+      person_id: "11043"
+    - role: "production stage manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "In Praise of Love (play)"
+  url: "https://en.wikipedia.org/wiki/In_Praise_of_Love_%28play%29"
+  pageid: 32009403
+  match_score: 8
+  summary: "In Praise of Love, originally entitled After Lydia, is the first part of a 1973 double-bill play by the English playwright Terence Rattigan (the second half being Before Dawn, a burlesque of the opera Tosca).  It was the penultimate play he wrote.\nThe play's action was loosely inspired by the relationship between the actor Rex Harrison and his actress wife Kay Kendall.  In the play, the couple are transformed into the egotistical left-wing literary critic Sebastian and his East European refugee wife Lydia.   During the Second World War, some 30 years previously, Sebastian had served in military intelligence while the part-Jewish Lydia was with the Resistance and then survived on her wits and her feminine charms; each is shown using the aptitude for deception developed then to try to protect the other from the knowledge that Lydia is suffering from a terminal illness.  Rounding out the cast are Mark, a best-selling popular novelist and a friend of Sebastian's, who has long carried a torch for Lydia, and Joey, the couple's 20-year-old son, himself an aspiring writer, who is in rebellion against his father's overbearing manner and professed Marxist views.\n\nThe plays were described by …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # In Praise of Love
 
 *Original play · opened 10 December 1974 at the Morosco Theatre, New York*
+
+## Summary
+
+In Praise of Love, originally entitled After Lydia, is the first part of a 1973 double-bill play by the English playwright Terence Rattigan (the second half being Before Dawn, a burlesque of the opera Tosca).  It was the penultimate play he wrote.
+The play's action was loosely inspired by the relationship between the actor Rex Harrison and his actress wife Kay Kendall.  In the play, the couple are transformed into the egotistical left-wing literary critic Sebastian and his East European refugee wife Lydia.   During the Second World War, some 30 years previously, Sebastian had served in military intelligence while the part-Jewish Lydia was with the Resistance and then survived on her wits and her feminine charms; each is shown using the aptitude for deception developed then to try to protect the other from the knowledge that Lydia is suffering from a terminal illness.  Rounding out the cast are Mark, a best-selling popular novelist and a friend of Sebastian's, who has long carried a torch for Lydia, and Joey, the couple's 20-year-old son, himself an aspiring writer, who is in rebellion against his father's overbearing manner and professed Marxist views.
+
+The plays were described by …
 
 ## Run
 
@@ -34,19 +185,36 @@ sources:
 | Previewed from | — |
 | Closed | 1975-05-31 |
 | Performances | 200 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Joey Cruttwell | Bill Biskup, Peter Burnell |
-| Lydia Cruttwell | Joan Bassie, Julie Harris |
+| Joey Cruttwell | Bill Biskup |
+| Joey Cruttwell | Peter Burnell |
+| Lydia Cruttwell | Joan Bassie |
+| Lydia Cruttwell | Julie Harris |
 | Mark Walters | Martin Gabel |
-| Sebastian Cruttwell | Paul Sparer, Rex Harrison |
+| Sebastian Cruttwell | Paul Sparer |
+| Sebastian Cruttwell | Rex Harrison |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -78,6 +246,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Mortimer Halpern |
 | stage manager | Bill Biskup |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -87,17 +259,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Terence Rattigan |
 | production photographer | Martha Swope |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [In Praise of Love (play)](https://en.wikipedia.org/wiki/In_Praise_of_Love_%28play%29) (CC BY-SA).

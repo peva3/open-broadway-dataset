@@ -1,30 +1,285 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330735"
 title: "Richard III"
 slug: "richard-iii-2013"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2013-11-10"
-closing_date: "2014-02-01"
-preview_date: null
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2013-11-10"
+  closing: "2014-02-01"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "2013-11-10"
+      end: "2014-02-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Duke of Buckingham"
+      performer: "Angus Wright"
+      person_id: "5058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward (King Edward IV)"
+      performer: "Colin Hurley"
+      person_id: "19322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorset"
+      performer: "Dominic Brewer"
+      person_id: "23868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward"
+      performer: "Dylan Clark Marshall"
+      person_id: "26000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of York"
+      performer: "Hayden Signoretti"
+      person_id: "44675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Halberdier"
+      performer: "Jethro Skinner"
+      person_id: "55328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Halberdier"
+      performer: "John Paul Connolly"
+      person_id: "58317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Anne"
+      performer: "Joseph Timms"
+      person_id: "60060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richmond"
+      performer: "Kurt Egyiawan"
+      person_id: "64211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Lord Mayor of London"
+      performer: "Liam Brennan"
+      person_id: "67103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard III"
+      performer: "Mark Rylance"
+      person_id: "74783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "Matt Harrington"
+      person_id: "76586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward, Prince of Wales"
+      performer: "Matthew Schechter"
+      person_id: "76766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Hastings"
+      performer: "Paul Chahidi"
+      person_id: "87509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir William Brackenbury"
+      performer: "Peter Hamilton Dyer"
+      person_id: "89206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queen Elizabeth"
+      performer: "Samuel Barnett"
+      person_id: "98301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scrivener"
+      performer: "Terry McGinity"
+      person_id: "103573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "Tony Ward"
+      person_id: "105988"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (original music)"
+      name: "Claire van+Kampen"
+      person_id: "18437"
+    - department: "direction"
+      role: "associate director"
+      name: "Jenny Lord"
+      person_id: "54663"
+    - department: "direction"
+      role: "fight director"
+      name: "Jonathan Waller"
+      person_id: "59215"
+    - department: "direction"
+      role: "choreographer"
+      name: "SiÃ¢n Williams"
+      person_id: "100366"
+    - department: "direction"
+      role: "director"
+      name: "Tim Carroll"
+      person_id: "104926"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "costume designer"
+      name: "Jenny Tiramani"
+      person_id: "54677"
+    - department: "design"
+      role: "lighting designer"
+      name: "Stan Pressner"
+      person_id: "100804"
+  producers:
+    - role: "producer (original)"
+      name: "Shakespeare's+Globe"
+      person_id: "99461"
+    - role: "producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+  crew:
+    - role: "production stage manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "stage manager"
+      name: "Bryan Paterson"
+      person_id: "13309"
+    - role: "production manager (uk)"
+      name: "Paul Russell"
+      person_id: "87959"
+  orchestra:
+    - instrument: "tenor sackbut, bass sackbut, tenor recorder"
+      performer: "Edward Hilton"
+      person_id: "27973"
+      chair: null
+    - instrument: "drum, tambourine, baroque timpani"
+      performer: "Samuel Budish"
+      person_id: "98310"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Richard III (play)"
+  url: "https://en.wikipedia.org/wiki/Richard_III_%28play%29"
+  pageid: 176961
+  match_score: 8
+  summary: "The Tragedy of Richard the Third, often shortened to Richard III, is a play by William Shakespeare, which depicts the Machiavellian rise to power and subsequent short reign of King Richard III of England. \nIt was probably written c. 1592–1594. It is labelled a history in the First Folio and is usually considered one. In the quarto edition and elsewhere it is listed as a tragedy given its meditations on conscience, decision making, and death. Richard III concludes Shakespeare's first tetralogy which also contains Henry VI, Part 1, Henry VI, Part 2, and Henry VI, Part 3.\nIt is the second longest play in the Shakespearean canon by word count and the fourth longest by number of lines, as well as the longest of the First Folio. Hamlet, otherwise the longest, is shorter than its quarto counterpart. The play is often abridged for brevity, and peripheral characters removed. In such cases, extra lines are often invented or added from elsewhere to establish the nature of the characters' relationships. Shakespeare also assumed his audiences' familiarity with his Henry VI plays, frequently referring to them."
+  plot: "The play begins with Richard of Gloucester, the youngest brother of King Edward IV, describing Edward's re-accession to the throne (implying the year is 1471, after the Battle of Tewkesbury):\n\nDespite this new era of peace and joy, Richard is an ugly and unloved hunchback who is therefore \"determined to prove a villain\". Due to a prophecy that \"G of Edward's heirs the murderer shall be\", Richard and Edward's brother Clarence (whose given name is George) is placed under arrest. (Edward interpreted the prophecy as referring to George, but it could just as easily refer to Richard of Gloucester.) Speaking to Clarence as he is escorted along to the Tower of London, Richard blames the queen, Elizabeth, and says that he will try to help Clarence.\nRichard describes to the audience his plot to marry Lady Anne, despite being responsible for the death of her father and her husband. Anne attends the corpse of the late king, Henry VI, lamenting. When Richard appears, Anne berates him and says that \"Henry's wounds [...] bleed afresh\". He confesses to murdering the king, saying her beauty motivated it, and she spits at him. He proclaims his feelings for her and offers his sword for her to kill him, but she drops it. He then offers to kill himself, but she instead accepts his ring unhappily (and, it is implied, marriage) as he promises to repent for the murder. Richard exults at having won her over and tells the audience that he will discard her once she has served his purpose.\nThe atmosphere at Edward's court is poisonous. The established nobles are at odds with the ambitious relatives of Elizabeth, a hostility fuelled by Richard's machinations. Queen Margaret, Henry VI's widow, returns, though banished, and she warns the squabbling nobles about Richard, cursing extensively. The nobles, all Yorkists, unite against this last Lancastrian and ignore her warnings.\nRichard orders two murderers to assassinate Clarence. The murderers arrive at the Tower with a warrant and, while they ponder how to carry out the deed, Clarence wakes and pleads for his life, telling them to go to Richard, who will reward them better for having kept him alive. One of the murderers explains that Richard hates him and indeed sent them, before they stab Clarence and drown him in a butt of Malmsey wine (the year 1478).\nThe nobles pledge absent enmities before Edward, and Elizabeth asks him to pardon his brother Clarence. Richard reveals that Clarence is dead on the king's own orders. Edward, who is ill and near death, is much upset by this news, expecting the order of execution to have been stopped in time, and Richard openly blames those attending Edward. Edward soon dies, and Richard becomes Protector (1483). Several prominent officials in Edward's court have been imprisoned. His two young boys, including the uncrowned Edward V, are coaxed by Richard into an extended stay at the Tower of London.\nAssisted by his cousin Buckingham, Richard mounts a campaign to present himself as the true heir to the throne, pretending to be a modest and devout man with no pretensions to greatness. Edward's Lord Chamberlain, who objects to Richard's accession, is arrested and executed on a trumped-up charge of treason. Richard and Buckingham spread the rumour that Edward's two sons are illegitimate and therefore have no rightful claims, assisted by certain allies. The other lords are thus cajoled into accepting Richard as king, despite the continued survival of his nephews (the Princes in the Tower).\n\nRichard asks Buckingham to assassinate the princes, but Buckingham hesitates. Richard instead recruits an assassin who kills both children. When Richard denies Buckingham a promised land grant, Buckingham turns against Richard and defects to the side of Henry VI's nephew, the Earl of Richmond, who is currently in exile. Richard has his eye on the young Elizabeth of York, Edward IV's next remaining heir, and kills Lady Anne by poison so he can be free to woo this younger Elizabeth. Richard's …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Richard III
 
 *Revival play · opened 10 November 2013 at the Belasco Theatre, New York*
+
+## Summary
+
+The Tragedy of Richard the Third, often shortened to Richard III, is a play by William Shakespeare, which depicts the Machiavellian rise to power and subsequent short reign of King Richard III of England. 
+It was probably written c. 1592–1594. It is labelled a history in the First Folio and is usually considered one. In the quarto edition and elsewhere it is listed as a tragedy given its meditations on conscience, decision making, and death. Richard III concludes Shakespeare's first tetralogy which also contains Henry VI, Part 1, Henry VI, Part 2, and Henry VI, Part 3.
+It is the second longest play in the Shakespearean canon by word count and the fourth longest by number of lines, as well as the longest of the First Folio. Hamlet, otherwise the longest, is shorter than its quarto counterpart. The play is often abridged for brevity, and peripheral characters removed. In such cases, extra lines are often invented or added from elsewhere to establish the nature of the characters' relationships. Shakespeare also assumed his audiences' familiarity with his Henry VI plays, frequently referring to them.
 
 ## Run
 
@@ -34,8 +289,14 @@ sources:
 | Previewed from | — |
 | Closed | 2014-02-01 |
 | Performances | unknown |
-| Theatre | Belasco Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,8 +308,10 @@ sources:
 | Edward | Dylan Clark Marshall |
 | Edward (King Edward IV) | Colin Hurley |
 | Edward, Prince of Wales | Matthew Schechter |
-| Guard | Matt Harrington, Tony Ward |
-| Halberdier | Jethro Skinner, John Paul Connolly |
+| Guard | Tony Ward |
+| Guard | Matt Harrington |
+| Halberdier | Jethro Skinner |
+| Halberdier | John Paul Connolly |
 | Lady Anne | Joseph Timms |
 | Lord Hastings | Paul Chahidi |
 | Queen Elizabeth | Samuel Barnett |
@@ -58,7 +321,11 @@ sources:
 | Sir William Brackenbury | Peter Hamilton Dyer |
 | The Lord Mayor of London | Liam Brennan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -125,17 +392,42 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor (us) | Hudson Theatrical Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play begins with Richard of Gloucester, the youngest brother of King Edward IV, describing Edward's re-accession to the throne (implying the year is 1471, after the Battle of Tewkesbury):
+
+Despite this new era of peace and joy, Richard is an ugly and unloved hunchback who is therefore "determined to prove a villain". Due to a prophecy that "G of Edward's heirs the murderer shall be", Richard and Edward's brother Clarence (whose given name is George) is placed under arrest. (Edward interpreted the prophecy as referring to George, but it could just as easily refer to Richard of Gloucester.) Speaking to Clarence as he is escorted along to the Tower of London, Richard blames the queen, Elizabeth, and says that he will try to help Clarence.
+Richard describes to the audience his plot to marry Lady Anne, despite being responsible for the death of her father and her husband. Anne attends the corpse of the late king, Henry VI, lamenting. When Richard appears, Anne berates him and says that "Henry's wounds [...] bleed afresh". He confesses to murdering the king, saying her beauty motivated it, and she spits at him. He proclaims his feelings for her and offers his sword for her to kill him, but she drops it. He then offers to kill himself, but she instead accepts his ring unhappily (and, it is implied, marriage) as he promises to repent for the murder. Richard exults at having won her over and tells the audience that he will discard her once she has served his purpose.
+The atmosphere at Edward's court is poisonous. The established nobles are at odds with the ambitious relatives of Elizabeth, a hostility fuelled by Richard's machinations. Queen Margaret, Henry VI's widow, returns, though banished, and she warns the squabbling nobles about Richard, cursing extensively. The nobles, all Yorkists, unite against this last Lancastrian and ignore her warnings.
+Richard orders two murderers to assassinate Clarence. The murderers arrive at the Tower with a warrant and, while they ponder how to carry out the deed, Clarence wakes and pleads for his life, telling them to go to Richard, who will reward them better for having kept him alive. One of the murderers explains that Richard hates him and indeed sent them, before they stab Clarence and drown him in a butt of Malmsey wine (the year 1478).
+The nobles pledge absent enmities before Edward, and Elizabeth asks him to pardon his brother Clarence. Richard reveals that Clarence is dead on the king's own orders. Edward, who is ill and near death, is much upset by this news, expecting the order of execution to have been stopped in time, and Richard openly blames those attending Edward. Edward soon dies, and Richard becomes Protector (1483). Several prominent officials in Edward's court have been imprisoned. His two young boys, including the uncrowned Edward V, are coaxed by Richard into an extended stay at the Tower of London.
+Assisted by his cousin Buckingham, Richard mounts a campaign to present himself as the true heir to the throne, pretending to be a modest and devout man with no pretensions to greatness. Edward's Lord Chamberlain, who objects to Richard's accession, is arrested and executed on a trumped-up charge of treason. Richard and Buckingham spread the rumour that Edward's two sons are illegitimate and therefore have no rightful claims, assisted by certain allies. The other lords are thus cajoled into accepting Richard as king, despite the continued survival of his nephews (the Princes in the Tower).
+
+Richard asks Buckingham to assassinate the princes, but Buckingham hesitates. Richard instead recruits an assassin who kills both children. When Richard denies Buckingham a promised land grant, Buckingham turns against Richard and defects to the side of Henry VI's nephew, the Earl of Richmond, who is currently in exile. Richard has his eye on the young Elizabeth of York, Edward IV's next remaining heir, and kills Lady Anne by poison so he can be free to woo this younger Elizabeth. Richard's …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Richard III (play)](https://en.wikipedia.org/wiki/Richard_III_%28play%29) (CC BY-SA).

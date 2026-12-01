@@ -1,30 +1,336 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7468"
 title: "Take Me Along"
 slug: "take-me-along-1985"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1985-04-14"
-closing_date: "1985-04-14"
-preview_date: null
-performances: 1
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1985-04-14"
+  closing: "1985-04-14"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1985-04-14"
+      end: "1985-04-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mildred Miller"
+      performer: "Alyson Kirk"
+      person_id: "4152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Andy Hostettler"
+      person_id: "4873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lily Miller"
+      performer: "Beth Fowler"
+      person_id: "10295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Essie Miller"
+      performer: "Betty Johnson"
+      person_id: "10667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Betty Winsett"
+      person_id: "10865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Blake Atherton"
+      person_id: "11706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender"
+      performer: "David Vosburgh"
+      person_id: "22386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ed Brazo"
+      person_id: "26536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swing Dancer"
+      performer: "Erik Geier"
+      person_id: "31340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Miller"
+      performer: "Gary Landon Wright"
+      person_id: "37729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wint"
+      performer: "Joel Whittaker"
+      person_id: "56632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Salesman"
+      performer: "John Witham"
+      person_id: "58852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kathy Andrini"
+      person_id: "62704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Keith Savage"
+      person_id: "63020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swing Dancer"
+      performer: "Kimberly Campbell"
+      person_id: "63842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sid Davis"
+      performer: "Kurt Knudson"
+      person_id: "64226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Mercedes Perez"
+      person_id: "78214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Kelly Boone"
+      person_id: "78844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belle"
+      performer: "Nikki Sahagen"
+      person_id: "84851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Patrick S Murphy"
+      person_id: "87256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Richard Dodd"
+      person_id: "92666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Macomber"
+      performer: "Richard Korthaze"
+      person_id: "92889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nat Miller"
+      performer: "Robert Nichols"
+      person_id: "94594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Miller"
+      performer: "Stephen McDonough"
+      person_id: "101340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Muriel Macomber"
+      performer: "Taryn Grimes"
+      person_id: "103104"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Bob Merrill"
+      person_id: "12091"
+    - department: "music"
+      role: "musical director"
+      name: "Lynn Crigler"
+      person_id: "70421"
+    - department: "music"
+      role: "associate conductor"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "direction"
+      role: "choreographer"
+      name: "Dan Siretta"
+      person_id: "20749"
+    - department: "direction"
+      role: "director"
+      name: "Thomas Gruenewald"
+      person_id: "104498"
+    - department: "design"
+      role: "lighting designer"
+      name: "Craig Miller"
+      person_id: "19981"
+    - department: "design"
+      role: "costume designer"
+      name: "David Toser"
+      person_id: "22355"
+    - department: "design"
+      role: "sound designer"
+      name: "Jan Nebozenko"
+      person_id: "52422"
+    - department: "design"
+      role: "hair designer"
+      name: "Stephen LoVullo"
+      person_id: "101326"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Goodspeed Opera House"
+      person_id: "41225"
+  crew:
+    - role: "assistant stage manager"
+      name: "Andy Hostettler"
+      person_id: "4873"
+    - role: "stage manager"
+      name: "Bryan Harris"
+      person_id: "13297"
+    - role: "production stage manager"
+      name: "John Bonanni"
+      person_id: "56926"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Take Me Along"
+  url: "https://en.wikipedia.org/wiki/Take_Me_Along"
+  pageid: 4576652
+  match_score: 4
+  summary: "Take Me Along is a 1959 musical based on the 1933 Eugene O'Neill play Ah, Wilderness!, with music and lyrics by Bob Merrill and book by Joseph Stein and Robert Russell."
+  plot: "In a small Connecticut town on July 4, 1906, Nat and Essie Miller head a middle class New England family with teenage children who are coming of age, falling in love, and desperately trying to stay out of trouble. Bob Merrill's score includes \"Staying Young,\" \"That's How It Starts,\" \"Promise Me A Rose,\" and the title song."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Take Me Along
 
 *Revival musical · opened 14 April 1985 at the Martin Beck Theatre, New York*
+
+## Summary
+
+Take Me Along is a 1959 musical based on the 1933 Eugene O'Neill play Ah, Wilderness!, with music and lyrics by Bob Merrill and book by Joseph Stein and Robert Russell.
 
 ## Run
 
@@ -34,8 +340,14 @@ sources:
 | Previewed from | — |
 | Closed | 1985-04-14 |
 | Performances | 1 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,8 +357,16 @@ sources:
 | Bartender | David Vosburgh |
 | Belle | Nikki Sahagen |
 | David Macomber | Richard Korthaze |
-| Ensemble | Andy Hostettler, Ed Brazo, Kathy Andrini, Keith Savage, Michael Kelly Boone, Patrick S Murphy |
-| Ensemble/Other Roles | Betty Winsett, Blake Atherton, Mercedes Perez, Richard Dodd |
+| Ensemble | Ed Brazo |
+| Ensemble | Andy Hostettler |
+| Ensemble | Kathy Andrini |
+| Ensemble | Keith Savage |
+| Ensemble | Michael Kelly Boone |
+| Ensemble | Patrick S Murphy |
+| Ensemble/Other Roles | Betty Winsett |
+| Ensemble/Other Roles | Blake Atherton |
+| Ensemble/Other Roles | Mercedes Perez |
+| Ensemble/Other Roles | Richard Dodd |
 | Essie Miller | Betty Johnson |
 | Lily Miller | Beth Fowler |
 | Mildred Miller | Alyson Kirk |
@@ -54,11 +374,16 @@ sources:
 | Nat Miller | Robert Nichols |
 | Richard Miller | Gary Landon Wright |
 | Sid Davis | Kurt Knudson |
-| Swing Dancer | Erik Geier, Kimberly Campbell |
+| Swing Dancer | Erik Geier |
+| Swing Dancer | Kimberly Campbell |
 | The Salesman | John Witham |
 | Wint | Joel Whittaker |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -105,6 +430,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | John Bonanni |
 | stage manager | Bryan Harris |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -116,17 +445,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on play) | Eugene O'Neill |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In a small Connecticut town on July 4, 1906, Nat and Essie Miller head a middle class New England family with teenage children who are coming of age, falling in love, and desperately trying to stay out of trouble. Bob Merrill's score includes "Staying Young," "That's How It Starts," "Promise Me A Rose," and the title song.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Take Me Along](https://en.wikipedia.org/wiki/Take_Me_Along) (CC BY-SA).

@@ -1,25 +1,408 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2985"
 title: "Jackie Mason: Politically Incorrect"
 slug: "jackie-mason-politically-incorrect-1994"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1994-04-05"
-closing_date: "1995-06-04"
-preview_date: null
-performances: 348
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1994-04-05"
+  closing: "1995-06-04"
+counts:
+  previews: null
+  performances: 348
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1994-04-05"
+      end: "1995-06-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Jackie Mason"
+      person_id: "50820"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "sound designer"
+      name: "Bruce Cameron"
+      person_id: "13138"
+    - department: "design"
+      role: "lighting designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+  producers:
+    - role: "producer"
+      name: "Jyll Rosenfeld"
+      person_id: "61634"
+  crew:
+    - role: "production stage manager"
+      name: "Don Myers"
+      person_id: "24053"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1994-03-27"
+  last_week: "1995-06-04"
+  weeks: 59
+  total_gross: 5061323
+  total_attendance: 154724
+  total_performances: 348
+  average_ticket: 32.71
+  average_capacity_pct: 53.7
+  best_week: "1994-05-22"
+  best_week_gross: 165168
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1994-03-27"
+      gross: 67333
+      attendance: 1812
+      capacity_pct: 37.52
+      performances: 0
+    - week: "1994-04-03"
+      gross: 117565
+      attendance: 3132
+      capacity_pct: 64.84
+      performances: 0
+    - week: "1994-04-10"
+      gross: 116173
+      attendance: 2845
+      capacity_pct: 58.9
+      performances: 5
+    - week: "1994-04-17"
+      gross: 129765
+      attendance: 3170
+      capacity_pct: 65.63
+      performances: 6
+    - week: "1994-04-24"
+      gross: 142672
+      attendance: 3544
+      capacity_pct: 73.37
+      performances: 6
+    - week: "1994-05-01"
+      gross: 140264
+      attendance: 3459
+      capacity_pct: 71.61
+      performances: 6
+    - week: "1994-05-08"
+      gross: 140328
+      attendance: 3450
+      capacity_pct: 71.43
+      performances: 6
+    - week: "1994-05-15"
+      gross: 141858
+      attendance: 3476
+      capacity_pct: 71.97
+      performances: 6
+    - week: "1994-05-22"
+      gross: 165168
+      attendance: 3939
+      capacity_pct: 69.9
+      performances: 7
+    - week: "1994-05-29"
+      gross: 119361
+      attendance: 2893
+      capacity_pct: 71.88
+      performances: 5
+    - week: "1994-06-05"
+      gross: 105100
+      attendance: 2576
+      capacity_pct: 53.33
+      performances: 6
+    - week: "1994-06-12"
+      gross: 126995
+      attendance: 3121
+      capacity_pct: 64.62
+      performances: 6
+    - week: "1994-06-19"
+      gross: 122062
+      attendance: 3025
+      capacity_pct: 62.63
+      performances: 6
+    - week: "1994-06-26"
+      gross: 123748
+      attendance: 3109
+      capacity_pct: 64.37
+      performances: 6
+    - week: "1994-07-03"
+      gross: 122615
+      attendance: 3161
+      capacity_pct: 65.45
+      performances: 6
+    - week: "1994-07-10"
+      gross: 76346
+      attendance: 1975
+      capacity_pct: 49.07
+      performances: 5
+    - week: "1994-07-17"
+      gross: 85074
+      attendance: 2197
+      capacity_pct: 54.58
+      performances: 5
+    - week: "1994-07-24"
+      gross: 77865
+      attendance: 2085
+      capacity_pct: 51.8
+      performances: 5
+    - week: "1994-07-31"
+      gross: 108057
+      attendance: 2987
+      capacity_pct: 53.01
+      performances: 7
+    - week: "1994-08-07"
+      gross: 90483
+      attendance: 2526
+      capacity_pct: 52.3
+      performances: 6
+    - week: "1994-08-14"
+      gross: 96324
+      attendance: 2681
+      capacity_pct: 55.51
+      performances: 6
+    - week: "1994-08-21"
+      gross: 96420
+      attendance: 2706
+      capacity_pct: 56.02
+      performances: 6
+    - week: "1994-08-28"
+      gross: 85919
+      attendance: 2411
+      capacity_pct: 49.92
+      performances: 6
+    - week: "1994-09-04"
+      gross: 67975
+      attendance: 2010
+      capacity_pct: 49.94
+      performances: 5
+    - week: "1994-09-11"
+      gross: 67456
+      attendance: 1775
+      capacity_pct: 44.1
+      performances: 5
+    - week: "1994-09-18"
+      gross: 69439
+      attendance: 1810
+      capacity_pct: 44.97
+      performances: 5
+    - week: "1994-09-25"
+      gross: 100310
+      attendance: 2883
+      capacity_pct: 51.16
+      performances: 7
+    - week: "1994-10-02"
+      gross: 77115
+      attendance: 2191
+      capacity_pct: 45.36
+      performances: 6
+    - week: "1994-10-16"
+      gross: 79232
+      attendance: 2080
+      capacity_pct: 51.68
+      performances: 5
+    - week: "1994-10-23"
+      gross: 69933
+      attendance: 2074
+      capacity_pct: 64.41
+      performances: 4
+    - week: "1994-10-30"
+      gross: 86958
+      attendance: 2992
+      capacity_pct: 53.1
+      performances: 7
+    - week: "1994-11-06"
+      gross: 78034
+      attendance: 2698
+      capacity_pct: 55.86
+      performances: 6
+    - week: "1994-11-13"
+      gross: 89311
+      attendance: 3171
+      capacity_pct: 65.65
+      performances: 6
+    - week: "1994-11-20"
+      gross: 65861
+      attendance: 2600
+      capacity_pct: 53.83
+      performances: 6
+    - week: "1994-11-27"
+      gross: 105495
+      attendance: 3198
+      capacity_pct: 56.75
+      performances: 7
+    - week: "1994-12-04"
+      gross: 84345
+      attendance: 2910
+      capacity_pct: 51.64
+      performances: 7
+    - week: "1994-12-11"
+      gross: 77151
+      attendance: 2651
+      capacity_pct: 54.89
+      performances: 6
+    - week: "1995-01-01"
+      gross: 133725
+      attendance: 3965
+      capacity_pct: 70.36
+      performances: 7
+    - week: "1995-01-08"
+      gross: 76273
+      attendance: 2599
+      capacity_pct: 53.81
+      performances: 6
+    - week: "1995-01-15"
+      gross: 100989
+      attendance: 3558
+      capacity_pct: 63.14
+      performances: 7
+    - week: "1995-01-22"
+      gross: 54952
+      attendance: 1856
+      capacity_pct: 76.85
+      performances: 3
+    - week: "1995-01-29"
+      gross: 50725
+      attendance: 2342
+      capacity_pct: 48.49
+      performances: 6
+    - week: "1995-02-05"
+      gross: 55504
+      attendance: 2270
+      capacity_pct: 40.28
+      performances: 7
+    - week: "1995-02-12"
+      gross: 59202
+      attendance: 2563
+      capacity_pct: 45.48
+      performances: 7
+    - week: "1995-02-19"
+      gross: 83768
+      attendance: 3113
+      capacity_pct: 55.24
+      performances: 7
+    - week: "1995-03-05"
+      gross: 54411
+      attendance: 2409
+      capacity_pct: 49.88
+      performances: 6
+    - week: "1995-03-12"
+      gross: 54898
+      attendance: 2055
+      capacity_pct: 42.55
+      performances: 6
+    - week: "1995-03-19"
+      gross: 51040
+      attendance: 1856
+      capacity_pct: 32.94
+      performances: 7
+    - week: "1995-03-26"
+      gross: 55942
+      attendance: 2459
+      capacity_pct: 43.64
+      performances: 7
+    - week: "1995-04-02"
+      gross: 62846
+      attendance: 2992
+      capacity_pct: 53.1
+      performances: 7
+    - week: "1995-04-09"
+      gross: 41344
+      attendance: 1816
+      capacity_pct: 32.23
+      performances: 7
+    - week: "1995-04-16"
+      gross: 37558
+      attendance: 1799
+      capacity_pct: 31.93
+      performances: 7
+    - week: "1995-04-23"
+      gross: 53540
+      attendance: 2082
+      capacity_pct: 43.11
+      performances: 6
+    - week: "1995-04-30"
+      gross: 49378
+      attendance: 1934
+      capacity_pct: 34.32
+      performances: 7
+    - week: "1995-05-07"
+      gross: 44318
+      attendance: 1891
+      capacity_pct: 39.15
+      performances: 6
+    - week: "1995-05-14"
+      gross: 37136
+      attendance: 1482
+      capacity_pct: 30.68
+      performances: 6
+    - week: "1995-05-21"
+      gross: 64844
+      attendance: 3103
+      capacity_pct: 55.07
+      performances: 7
+    - week: "1995-05-28"
+      gross: 65329
+      attendance: 2914
+      capacity_pct: 51.71
+      performances: 7
+    - week: "1995-06-04"
+      gross: 57491
+      attendance: 2343
+      capacity_pct: 41.58
+      performances: 7
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Jackie Mason: Politically Incorrect
@@ -34,8 +417,14 @@ sources:
 | Previewed from | — |
 | Closed | 1995-06-04 |
 | Performances | 348 |
-| Theatre | John Golden Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +432,19 @@ sources:
 | --- | --- |
 | Performer | Jackie Mason |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -68,6 +469,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Don Myers |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -76,17 +481,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 59 |
+| First report | 1994-03-27 |
+| Last report | 1995-06-04 |
+| Total gross | $5,061,323 |
+| Paid attendance | 154,724 |
+| Reported performances | 348 |
+| Average ticket | $32.71 |
+| Average capacity | 53.7% |
+| Best week | 1994-05-22 · $165,168 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

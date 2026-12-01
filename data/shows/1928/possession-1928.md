@@ -1,25 +1,188 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314695"
 title: "Possession"
 slug: "possession-1928"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1928-10-02"
-closing_date: null
-preview_date: null
-performances: 47
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-10-02"
+  closing: null
+counts:
+  previews: null
+  performances: 47
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1928-10-02"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Her Butler"
+      performer: "Charles Santon"
+      person_id: "16947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Molly Russell"
+      performer: "Edna Hibbard"
+      person_id: "27450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Marrow"
+      performer: "George Graham"
+      person_id: "38803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Graham"
+      performer: "Joseph Baird"
+      person_id: "59402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Anne Whiteman"
+      performer: "Margaret Lawrence"
+      person_id: "72518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rachel"
+      performer: "Maude Malcolm"
+      person_id: "76992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J.P. Hassard"
+      performer: "Pierre Watkin"
+      person_id: "90193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry Beagle"
+      performer: "Robert Craig"
+      person_id: "93926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer"
+      performer: "\"i\" Robert Long"
+      person_id: "94440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Whiteman"
+      performer: "Robert Montgomery"
+      person_id: "94562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edyth Grange"
+      performer: "Roberta Beatty"
+      person_id: "95037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanley Whiteman"
+      performer: "Walter Connolly"
+      person_id: "108990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hardy"
+      performer: "William Postance"
+      person_id: "111330"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Edgar Selwyn"
+      person_id: "26951"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Possession
@@ -34,8 +197,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 47 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -55,7 +224,15 @@ sources:
 | Rachel | Maude Malcolm |
 | Stanley Whiteman | Walter Connolly |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -63,25 +240,58 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Edgar Selwyn |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Edgar Selwyn |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

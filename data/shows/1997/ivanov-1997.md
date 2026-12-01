@@ -1,25 +1,346 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324458"
 title: "Ivanov"
 slug: "ivanov-1997"
+aliases: []
 show_type: null
 production_type: "revival"
-opening_date: "1997-11-20"
-closing_date: "1998-01-04"
-preview_date: null
-performances: 51
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1997-11-20"
+  closing: "1998-01-04"
+counts:
+  previews: null
+  performances: 51
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "1997-11-20"
+      end: "1998-01-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Guest"
+      performer: "Evan Thompson"
+      person_id: "32733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sasha"
+      performer: "Hope Davis"
+      person_id: "47233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Jane Cronin"
+      person_id: "52525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Petrovna"
+      performer: "Jayne Atkinson"
+      person_id: "53380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kosykh"
+      performer: "Jeff Weiss"
+      person_id: "54240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Joan Buddenhagen"
+      person_id: "55845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "John Michael Gilbert"
+      person_id: "58156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "John Newton"
+      person_id: "58236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marfusha Babakina"
+      performer: "Judith Hawking"
+      person_id: "60701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nikolai Ivanov"
+      performer: "Kevin Kline"
+      person_id: "63655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Lawrence Nathanson"
+      person_id: "65361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Avdotya Nazarovna"
+      performer: "Lynn Cohen"
+      person_id: "70419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zinaida Savishna"
+      performer: "Marian Seldes"
+      person_id: "73238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pavel Lebedev"
+      performer: "Max Wright"
+      person_id: "77444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yevgeni Lvov"
+      performer: "Rob Campbell"
+      person_id: "93590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Matvyei Shabyelski"
+      performer: "Robert Foxworth"
+      person_id: "94121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pyotr"
+      performer: "Stuart Zamsky"
+      person_id: "101885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Susan Wilder"
+      person_id: "102222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Thomas Schall"
+      person_id: "104739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mikhail Borkin"
+      performer: "Tom McGowan"
+      person_id: "105508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gavrila"
+      performer: "William Preston"
+      person_id: "111333"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Robert Waldman"
+      person_id: "94954"
+    - department: "direction"
+      role: "lct casting director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "director"
+      name: "Gerald Gutierrez"
+      person_id: "39886"
+    - department: "direction"
+      role: "lct director of development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "lct director of marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "design"
+      role: "sound designer"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "costume designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "lighting designer"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+  producers: []
+  crew:
+    - role: "assistant stage manager"
+      name: "Deirdre McCrane"
+      person_id: "22803"
+    - role: "stage manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - role: "lct production manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+  orchestra:
+    - instrument: "composer (incidental music - \"andante cantabile\" from string quartet # 1 in d)"
+      performer: "Peter Ilyich Tchaikovsky"
+      person_id: "89236"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1997-10-26"
+  last_week: "1998-01-04"
+  weeks: 11
+  total_gross: 2953109
+  total_attendance: 83270
+  total_performances: 51
+  average_ticket: 35.46
+  average_capacity_pct: 92.3
+  best_week: "1998-01-04"
+  best_week_gross: 362244
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1997-10-26"
+      gross: 133730
+      attendance: 4251
+      capacity_pct: 96.53
+      performances: 0
+    - week: "1997-11-02"
+      gross: 230363
+      attendance: 8272
+      capacity_pct: 93.91
+      performances: 0
+    - week: "1997-11-09"
+      gross: 251683
+      attendance: 8713
+      capacity_pct: 98.92
+      performances: 0
+    - week: "1997-11-16"
+      gross: 253308
+      attendance: 8318
+      capacity_pct: 94.44
+      performances: 0
+    - week: "1997-11-23"
+      gross: 236314
+      attendance: 7846
+      capacity_pct: 89.08
+      performances: 5
+    - week: "1997-11-30"
+      gross: 290248
+      attendance: 7098
+      capacity_pct: 92.1
+      performances: 7
+    - week: "1997-12-07"
+      gross: 295857
+      attendance: 8419
+      capacity_pct: 95.58
+      performances: 8
+    - week: "1997-12-14"
+      gross: 304103
+      attendance: 8294
+      capacity_pct: 94.16
+      performances: 8
+    - week: "1997-12-21"
+      gross: 306944
+      attendance: 7769
+      capacity_pct: 88.2
+      performances: 8
+    - week: "1997-12-28"
+      gross: 288315
+      attendance: 6435
+      capacity_pct: 83.5
+      performances: 7
+    - week: "1998-01-04"
+      gross: 362244
+      attendance: 7855
+      capacity_pct: 89.18
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Ivanov
@@ -34,8 +355,14 @@ sources:
 | Previewed from | — |
 | Closed | 1998-01-04 |
 | Performances | 51 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,7 +372,14 @@ sources:
 | Avdotya Nazarovna | Lynn Cohen |
 | Count Matvyei Shabyelski | Robert Foxworth |
 | Gavrila | William Preston |
-| Guest | Evan Thompson, Jane Cronin, Joan Buddenhagen, John Michael Gilbert, John Newton, Lawrence Nathanson, Susan Wilder, Thomas Schall |
+| Guest | Susan Wilder |
+| Guest | Thomas Schall |
+| Guest | Evan Thompson |
+| Guest | Jane Cronin |
+| Guest | Joan Buddenhagen |
+| Guest | John Michael Gilbert |
+| Guest | John Newton |
+| Guest | Lawrence Nathanson |
 | Kosykh | Jeff Weiss |
 | Marfusha Babakina | Judith Hawking |
 | Mikhail Borkin | Tom McGowan |
@@ -56,7 +390,11 @@ sources:
 | Yevgeni Lvov | Rob Campbell |
 | Zinaida Savishna | Marian Seldes |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -113,16 +451,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | lct dramaturg | Anne Cattaneo |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 1997-10-26 |
+| Last report | 1998-01-04 |
+| Total gross | $2,953,109 |
+| Paid attendance | 83,270 |
+| Reported performances | 51 |
+| Average ticket | $35.46 |
+| Average capacity | 92.3% |
+| Best week | 1998-01-04 · $362,244 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

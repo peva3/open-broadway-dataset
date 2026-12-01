@@ -1,30 +1,193 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315889"
 title: "Tomorrow and Tomorrow"
 slug: "tomorrow-and-tomorrow-1931"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1931-01-13"
-closing_date: null
-preview_date: null
-performances: 206
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Henry Miller's Theatre"
-  city: "New York"
-  id: "5039"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-01-13"
+  closing: null
+counts:
+  previews: null
+  performances: 206
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Henry Miller's Theatre"
+      city: "New York"
+      start: "1931-01-13"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jane"
+      performer: "Adele Schuyler"
+      person_id: "1045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Blake"
+      performer: "Alice MacIntosh"
+      person_id: "3366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christian Redman"
+      performer: "Drew Price"
+      person_id: "25831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary"
+      performer: "Eileen Byron"
+      person_id: "28728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gail Redman"
+      performer: "Harvey Stephens"
+      person_id: "44597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicholas Hay"
+      performer: "Herbert Marshall"
+      person_id: "46669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Burke"
+      performer: "John T Doyle"
+      person_id: "58638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ella"
+      performer: "Marie Bruce"
+      person_id: "73365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Frazer"
+      performer: "Mary Elizabeth Forbes"
+      person_id: "75726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samuel Gillespie"
+      performer: "Osgood Perkins"
+      person_id: "86282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eve Redman"
+      performer: "Zita Johann"
+      person_id: "112603"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Gilbert Miller"
+      person_id: "40491"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Tomorrow and Tomorrow"
+  url: "https://en.wikipedia.org/wiki/Tomorrow_and_Tomorrow"
+  pageid: 35394100
+  match_score: 7
+  summary: "Tomorrow and Tomorrow may refer to:\n\nTomorrow and Tomorrow (film), a 1932 film based on a Broadway play\nTomorrow and Tomorrow (novel), a 1997 science fiction novel by Charles Sheffield\n\"Tomorrow and Tomorrow\", the second subtitled section of \"Epitaph\" (song), a 1969 song by King Crimson\n\"Tomorrow and Tomorrow\", one of the main musical themes of Final Fantasy XIV: Shadowbringers\n\"Tomorrow and Tomorrow and so Forth\", a 1955 short story by John Updike"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Tomorrow and Tomorrow
 
 *Original play · opened 13 January 1931 at the Henry Miller's Theatre, New York*
+
+## Summary
+
+Tomorrow and Tomorrow may refer to:
+
+Tomorrow and Tomorrow (film), a 1932 film based on a Broadway play
+Tomorrow and Tomorrow (novel), a 1997 science fiction novel by Charles Sheffield
+"Tomorrow and Tomorrow", the second subtitled section of "Epitaph" (song), a 1969 song by King Crimson
+"Tomorrow and Tomorrow", one of the main musical themes of Final Fantasy XIV: Shadowbringers
+"Tomorrow and Tomorrow and so Forth", a 1955 short story by John Updike
 
 ## Run
 
@@ -34,8 +197,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 206 |
-| Theatre | Henry Miller's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Henry Miller's Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +222,15 @@ sources:
 | Samuel Gillespie | Osgood Perkins |
 | Walter Burke | John T Doyle |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -61,25 +238,59 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Gilbert Miller |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Philip Barry |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Tomorrow and Tomorrow](https://en.wikipedia.org/wiki/Tomorrow_and_Tomorrow) (CC BY-SA).

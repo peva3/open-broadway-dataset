@@ -1,30 +1,455 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3678"
 title: "The Boys from Syracuse"
 slug: "the-boys-from-syracuse-2002"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "2002-08-18"
-closing_date: "2002-10-20"
-preview_date: null
-performances: 73
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "American Airlines Theatre"
-  city: "New York"
-  id: "5013"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2002-08-18"
+  closing: "2002-10-20"
+counts:
+  previews: null
+  performances: 73
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "American Airlines Theatre"
+      city: "New York"
+      start: "2002-08-18"
+      end: "2002-10-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Courtesan"
+      performer: "Allyson Turner"
+      person_id: "3908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dromio of Ephesus"
+      performer: "Chip Zien"
+      person_id: "17640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Davis Kirby"
+      person_id: "22466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtesan"
+      performer: "Deidre Goodwin"
+      person_id: "22795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Elizabeth Mills"
+      person_id: "29681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luciana"
+      performer: "Erin Dilly"
+      person_id: "31373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Fred Inkley"
+      person_id: "36464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sorceror"
+      performer: "George Hall"
+      person_id: "38858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Seeress"
+      performer: "Georgia Engel"
+      person_id: "39712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Ephesus"
+      performer: "J C Montgomery"
+      person_id: "49305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Ephesus"
+      performer: "JC Montgomery"
+      person_id: "49877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madam"
+      performer: "Jackée Harry"
+      person_id: "50858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angelo"
+      performer: "Jeffrey Broadhurst"
+      person_id: "54275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antipholus of Syracuse"
+      performer: "Jonathan Dokuchitz"
+      person_id: "59120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tailor"
+      performer: "Joseph Siravo"
+      person_id: "60022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tailor's Apprentice"
+      performer: "Kirk McDonald"
+      person_id: "63929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adriana"
+      performer: "Lauren Mitchell"
+      person_id: "65083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dromio of Syracuse"
+      performer: "Lee Wilkof"
+      person_id: "65767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtesan"
+      performer: "Milena Govich"
+      person_id: "79927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtesan"
+      performer: "Sara Gettelfinger"
+      person_id: "98626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchant of Ephesus"
+      performer: "Scott Robertson"
+      person_id: "99047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Teri Hansen"
+      person_id: "103473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antipholus of Syracuse"
+      performer: "Tom Galantich"
+      person_id: "105397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antipholus of Ephesus"
+      performer: "Tom Hewitt"
+      person_id: "105440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luce"
+      performer: "Toni diBuono"
+      person_id: "105822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchant of Ephesus"
+      performer: "Tripp Hanson"
+      person_id: "106181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aegon"
+      performer: "Walter Charles"
+      person_id: "108975"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "dance music arranger"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "orchestrator"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "associate conductor"
+      name: "Ethyl Will"
+      person_id: "32267"
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "roundabout director of artistic development / casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "fight director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "choreographer"
+      name: "Rob Ashford"
+      person_id: "93578"
+    - department: "direction"
+      role: "roundabout associate artistic director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "assistant director"
+      name: "Tim Lee"
+      person_id: "104962"
+    - department: "design"
+      role: "sound designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "hair designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "lighting designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "costume designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "scenic designer"
+      name: "Thomas Lynch"
+      person_id: "104615"
+  producers:
+    - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "stage manager"
+      name: "James Mountcastle"
+      person_id: "51947"
+    - role: "production stage manager"
+      name: "Peter Hanson"
+      person_id: "89208"
+  orchestra:
+    - instrument: "bass"
+      performer: "Brian Cassier"
+      person_id: "12813"
+      chair: null
+    - instrument: "drums/percussion"
+      performer: "Bruce Doctor"
+      person_id: "13156"
+      chair: null
+    - instrument: "trombone"
+      performer: "Charles Gordon"
+      person_id: "16364"
+      chair: null
+    - instrument: "reeds"
+      performer: "Mark Thrasher"
+      person_id: "74822"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Matthew Peterson"
+      person_id: "76753"
+      chair: null
+    - instrument: "violin"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "french horn"
+      performer: "RJ Kelly"
+      person_id: "90791"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2002-07-28"
+  last_week: "2002-10-20"
+  weeks: 13
+  total_gross: 3286075
+  total_attendance: 68115
+  total_performances: 73
+  average_ticket: 48.24
+  average_capacity_pct: 91.8
+  best_week: "2002-08-11"
+  best_week_gross: 277396
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2002-07-28"
+      gross: 193895
+      attendance: 4101
+      capacity_pct: 93.89
+      performances: 0
+    - week: "2002-08-04"
+      gross: 259536
+      attendance: 5262
+      capacity_pct: 90.35
+      performances: 0
+    - week: "2002-08-11"
+      gross: 277396
+      attendance: 5621
+      capacity_pct: 96.51
+      performances: 0
+    - week: "2002-08-18"
+      gross: 231567
+      attendance: 5936
+      capacity_pct: 101.92
+      performances: 1
+    - week: "2002-08-25"
+      gross: 268225
+      attendance: 5483
+      capacity_pct: 94.14
+      performances: 8
+    - week: "2002-09-01"
+      gross: 260141
+      attendance: 5267
+      capacity_pct: 90.44
+      performances: 8
+    - week: "2002-09-08"
+      gross: 229397
+      attendance: 4543
+      capacity_pct: 78.0
+      performances: 8
+    - week: "2002-09-15"
+      gross: 253128
+      attendance: 5075
+      capacity_pct: 87.14
+      performances: 8
+    - week: "2002-09-22"
+      gross: 273043
+      attendance: 5486
+      capacity_pct: 94.2
+      performances: 8
+    - week: "2002-09-29"
+      gross: 275895
+      attendance: 5621
+      capacity_pct: 96.51
+      performances: 8
+    - week: "2002-10-06"
+      gross: 260896
+      attendance: 5242
+      capacity_pct: 90.01
+      performances: 8
+    - week: "2002-10-13"
+      gross: 244772
+      attendance: 5238
+      capacity_pct: 89.94
+      performances: 8
+    - week: "2002-10-20"
+      gross: 258184
+      attendance: 5240
+      capacity_pct: 89.97
+      performances: 8
+wikipedia:
+  title: "The Boys from Syracuse"
+  url: "https://en.wikipedia.org/wiki/The_Boys_from_Syracuse"
+  pageid: 935901
+  match_score: 9
+  summary: "The Boys from Syracuse is a musical by Richard Rodgers and lyrics by Lorenz Hart, based on William Shakespeare's play The Comedy of Errors, as adapted by librettist George Abbott.  The score includes swing and other contemporary rhythms of the 1930s.  The show was the first musical based on a Shakespeare play. The Comedy of Errors was itself loosely based on a Roman play, The Menaechmi, or the Twin Brothers, by Plautus.\nThe show premiered on Broadway in 1938 and Off-Broadway in 1963, with later productions including a West End run in 1963 and in a Broadway revival in 2002.  A film adaptation was released in 1940.  Well-known songs from the score include \"Falling in Love with Love\", \"This Can't Be Love\" and \"Sing for Your Supper\"."
+  plot: "Identical twins Antipholus of Ephesus and Antipholus of Syracuse were separated from each other  in a shipwreck as young children.  Their servants, both named Dromio, are also long-separated identical twins.  When the pair from Syracuse come to Ephesus, a comedy of errors and mistaken identities ensues when the wives of the Ephesians, Adriana and her servant Luce, mistake the two strangers for their husbands.  Adriana's sister Luciana and the Syracuse Antipholus fall in love.  But all ends happily."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Boys from Syracuse
 
 *Revival musical · opened 18 August 2002 at the American Airlines Theatre, New York*
+
+## Summary
+
+The Boys from Syracuse is a musical by Richard Rodgers and lyrics by Lorenz Hart, based on William Shakespeare's play The Comedy of Errors, as adapted by librettist George Abbott.  The score includes swing and other contemporary rhythms of the 1930s.  The show was the first musical based on a Shakespeare play. The Comedy of Errors was itself loosely based on a Roman play, The Menaechmi, or the Twin Brothers, by Plautus.
+The show premiered on Broadway in 1938 and Off-Broadway in 1963, with later productions including a West End run in 1963 and in a Broadway revival in 2002.  A film adaptation was released in 1940.  Well-known songs from the score include "Falling in Love with Love", "This Can't Be Love" and "Sing for Your Supper".
 
 ## Run
 
@@ -34,8 +459,14 @@ sources:
 | Previewed from | — |
 | Closed | 2002-10-20 |
 | Performances | 73 |
-| Theatre | American Airlines Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | American Airlines Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,23 +476,35 @@ sources:
 | Aegon | Walter Charles |
 | Angelo | Jeffrey Broadhurst |
 | Antipholus of Ephesus | Tom Hewitt |
-| Antipholus of Syracuse | Jonathan Dokuchitz, Tom Galantich |
-| Courtesan | Allyson Turner, Deidre Goodwin, Milena Govich, Sara Gettelfinger |
+| Antipholus of Syracuse | Tom Galantich |
+| Antipholus of Syracuse | Jonathan Dokuchitz |
+| Courtesan | Deidre Goodwin |
+| Courtesan | Allyson Turner |
+| Courtesan | Milena Govich |
+| Courtesan | Sara Gettelfinger |
 | Dromio of Ephesus | Chip Zien |
 | Dromio of Syracuse | Lee Wilkof |
-| Duke of Ephesus | J C Montgomery, JC Montgomery |
-| Ensemble/Other Roles | Elizabeth Mills, Fred Inkley, Teri Hansen |
+| Duke of Ephesus | J C Montgomery |
+| Duke of Ephesus | JC Montgomery |
+| Ensemble/Other Roles | Teri Hansen |
+| Ensemble/Other Roles | Elizabeth Mills |
+| Ensemble/Other Roles | Fred Inkley |
 | Luce | Toni diBuono |
 | Luciana | Erin Dilly |
 | Madam | Jackée Harry |
-| Merchant of Ephesus | Scott Robertson, Tripp Hanson |
+| Merchant of Ephesus | Tripp Hanson |
+| Merchant of Ephesus | Scott Robertson |
 | Seeress | Georgia Engel |
 | Soldier | Davis Kirby |
 | Sorceror | George Hall |
 | Tailor | Joseph Siravo |
 | Tailor's Apprentice | Kirk McDonald |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -132,16 +575,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on play) | William Shakespeare |
 | technical supervisor | Steve Beers |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 13 |
+| First report | 2002-07-28 |
+| Last report | 2002-10-20 |
+| Total gross | $3,286,075 |
+| Paid attendance | 68,115 |
+| Reported performances | 73 |
+| Average ticket | $48.24 |
+| Average capacity | 91.8% |
+| Best week | 2002-08-11 · $277,396 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Identical twins Antipholus of Ephesus and Antipholus of Syracuse were separated from each other  in a shipwreck as young children.  Their servants, both named Dromio, are also long-separated identical twins.  When the pair from Syracuse come to Ephesus, a comedy of errors and mistaken identities ensues when the wives of the Ephesians, Adriana and her servant Luce, mistake the two strangers for their husbands.  Adriana's sister Luciana and the Syracuse Antipholus fall in love.  But all ends happily.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Boys from Syracuse](https://en.wikipedia.org/wiki/The_Boys_from_Syracuse) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

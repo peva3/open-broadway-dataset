@@ -1,30 +1,193 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2703"
 title: "Wait a Minim!"
 slug: "wait-a-minim-1966"
+aliases: []
 show_type: "revue"
 production_type: null
-opening_date: "1966-03-07"
-closing_date: "1967-04-15"
-preview_date: null
-performances: 456
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1966-03-07"
+  closing: "1967-04-15"
+counts:
+  previews: null
+  performances: 456
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1966-03-07"
+      end: "1967-04-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Andrew Tracey"
+      person_id: "4809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "April Olrich"
+      person_id: "6421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dana Valery"
+      person_id: "20819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kendrew Lascelles"
+      person_id: "63263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michel Martel"
+      person_id: "79353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nigel Pegram"
+      person_id: "84824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Paul Tracey"
+      person_id: "88048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sarah Atkinson"
+      person_id: "98680"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger"
+      name: "Andrew Tracey"
+      person_id: "4809"
+    - department: "music"
+      role: "musical director"
+      name: "Andrew Tracey"
+      person_id: "4809"
+    - department: "music"
+      role: "composer/lyricist (additional)"
+      name: "Jeremy Taylor"
+      person_id: "54760"
+    - department: "direction"
+      role: "choreographer"
+      name: "Frank Staff"
+      person_id: "35975"
+    - department: "design"
+      role: "lighting designer"
+      name: "Frank Rembach"
+      person_id: "35891"
+    - department: "design"
+      role: "costume designer"
+      name: "Heather Macdonald Rouse"
+      person_id: "44876"
+    - department: "design"
+      role: "scenic designer"
+      name: "Leon Gluckman"
+      person_id: "66212"
+  producers:
+    - role: "producer"
+      name: "Inc. Frank Productions"
+      person_id: "35866"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Wait a Minim!"
+  url: "https://en.wikipedia.org/wiki/Wait_a_Minim%21"
+  pageid: 11863263
+  match_score: 7
+  summary: "Wait a Minim! (1962–68) was a musical revue conceived by Leon Gluckman, with original songs by Jeremy Taylor, and a collection of international folk music arranged by Andrew Tracey. Many authentic instruments were played to accompany dances and pantomimes satirizing the national characteristics and political and social eccentricities of many countries. The only spoken words were when the cast was introduced, and in the South African scene where apartheid was ridiculed.\nThe revue originated in South Africa and toured Southern Rhodesia (now Zimbabwe), and London before opening on Broadway in New York City."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Wait a Minim!
 
 *Revue · opened 07 March 1966 at the John Golden Theatre, New York*
+
+## Summary
+
+Wait a Minim! (1962–68) was a musical revue conceived by Leon Gluckman, with original songs by Jeremy Taylor, and a collection of international folk music arranged by Andrew Tracey. Many authentic instruments were played to accompany dances and pantomimes satirizing the national characteristics and political and social eccentricities of many countries. The only spoken words were when the cast was introduced, and in the South African scene where apartheid was ridiculed.
+The revue originated in South Africa and toured Southern Rhodesia (now Zimbabwe), and London before opening on Broadway in New York City.
 
 ## Run
 
@@ -34,16 +197,33 @@ sources:
 | Previewed from | — |
 | Closed | 1967-04-15 |
 | Performances | 456 |
-| Theatre | John Golden Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Andrew Tracey, April Olrich, Dana Valery, Kendrew Lascelles, Michel Martel, Nigel Pegram, Paul Tracey, Sarah Atkinson |
+| Performer | Dana Valery |
+| Performer | Andrew Tracey |
+| Performer | Kendrew Lascelles |
+| Performer | April Olrich |
+| Performer | Michel Martel |
+| Performer | Nigel Pegram |
+| Performer | Paul Tracey |
+| Performer | Sarah Atkinson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -76,6 +256,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | press representative | Reuben Rabinovitch |
 | producer | Inc. Frank Productions |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -84,18 +272,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | lighting supervisor | Klaus Holm |
 | production supervisor | Lanier Davis |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Wait a Minim!](https://en.wikipedia.org/wiki/Wait_a_Minim%21) (CC BY-SA).

@@ -1,25 +1,208 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311878"
 title: "The Blue Room"
 slug: "the-blue-room-1998"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1998-12-13"
-closing_date: "1999-02-25"
-preview_date: null
-performances: 81
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1998-12-13"
+  closing: "1999-02-25"
+counts:
+  previews: null
+  performances: 81
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1998-12-13"
+      end: "1999-02-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "The student"
+      performer: "Iain Glen"
+      person_id: "47889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The au pair"
+      performer: "Nicole Kidman"
+      person_id: "84783"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Paddy Cunneen"
+      person_id: "86546"
+    - department: "direction"
+      role: "director"
+      name: "Sam Mendes"
+      person_id: "98157"
+    - department: "design"
+      role: "lighting designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "scenic designer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "sound designer"
+      name: "Scott Myers"
+      person_id: "99030"
+  producers:
+    - role: "producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "producer (original producer)"
+      name: "The Donmar Warehouse"
+      person_id: "103741"
+  crew:
+    - role: "production stage manager"
+      name: "David Hyslop"
+      person_id: "21874"
+    - role: "stage manager"
+      name: "Sally J Jacobs"
+      person_id: "97938"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1998-11-29"
+  last_week: "1999-02-28"
+  weeks: 14
+  total_gross: 4589721
+  total_attendance: 101355
+  total_performances: 81
+  average_ticket: 45.28
+  average_capacity_pct: 99.6
+  best_week: "1999-02-14"
+  best_week_gross: 419208
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1998-11-29"
+      gross: 142964
+      attendance: 3159
+      capacity_pct: 99.43
+      performances: 0
+    - week: "1998-12-06"
+      gross: 298431
+      attendance: 7500
+      capacity_pct: 101.17
+      performances: 0
+    - week: "1998-12-13"
+      gross: 213055
+      attendance: 5750
+      capacity_pct: 90.49
+      performances: 1
+    - week: "1998-12-20"
+      gross: 315529
+      attendance: 8242
+      capacity_pct: 97.29
+      performances: 8
+    - week: "1998-12-27"
+      gross: 175681
+      attendance: 4299
+      capacity_pct: 101.49
+      performances: 4
+    - week: "1999-01-03"
+      gross: 397129
+      attendance: 8611
+      capacity_pct: 101.64
+      performances: 8
+    - week: "1999-01-10"
+      gross: 378042
+      attendance: 8412
+      capacity_pct: 99.29
+      performances: 8
+    - week: "1999-01-17"
+      gross: 402418
+      attendance: 8430
+      capacity_pct: 99.5
+      performances: 8
+    - week: "1999-01-24"
+      gross: 406279
+      attendance: 8429
+      capacity_pct: 99.49
+      performances: 8
+    - week: "1999-01-31"
+      gross: 409488
+      attendance: 8459
+      capacity_pct: 99.85
+      performances: 8
+    - week: "1999-02-07"
+      gross: 409706
+      attendance: 8603
+      capacity_pct: 101.55
+      performances: 8
+    - week: "1999-02-14"
+      gross: 419208
+      attendance: 8598
+      capacity_pct: 101.49
+      performances: 8
+    - week: "1999-02-21"
+      gross: 418343
+      attendance: 8599
+      capacity_pct: 101.5
+      performances: 8
+    - week: "1999-02-28"
+      gross: 203448
+      attendance: 4264
+      capacity_pct: 100.66
+      performances: 4
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Blue Room
@@ -34,8 +217,14 @@ sources:
 | Previewed from | — |
 | Closed | 1999-02-25 |
 | Performances | 81 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +233,11 @@ sources:
 | The au pair | Nicole Kidman |
 | The student | Iain Glen |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -83,6 +276,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | David Hyslop |
 | stage manager | Sally J Jacobs |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -92,17 +289,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 14 |
+| First report | 1998-11-29 |
+| Last report | 1999-02-28 |
+| Total gross | $4,589,721 |
+| Paid attendance | 101,355 |
+| Reported performances | 81 |
+| Average ticket | $45.28 |
+| Average capacity | 99.6% |
+| Best week | 1999-02-14 · $419,208 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

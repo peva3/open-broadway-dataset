@@ -1,25 +1,303 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315191"
 title: "Elmer the Great"
 slug: "elmer-the-great-1928"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1928-09-24"
-closing_date: null
-preview_date: null
-performances: 40
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-09-24"
+  closing: null
+counts:
+  previews: null
+  performances: 40
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1928-09-24"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mr. Stillman"
+      performer: "Arthur Finnegan"
+      person_id: "6991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kit Graham"
+      performer: "Barney Thronton"
+      person_id: "8475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bone Bonham"
+      performer: "Bill Bender"
+      person_id: "11038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Odd Olds"
+      performer: "Charles Johnson"
+      person_id: "16534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar"
+      performer: "D J Hamilton"
+      person_id: "20338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nosey Noonan"
+      performer: "Dan Carey"
+      person_id: "20612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed Murphy"
+      performer: "Edgar Eastman"
+      person_id: "26892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amy Gillan"
+      performer: "Edith Luckett"
+      person_id: "27128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Harris"
+      performer: "Edwin Walter"
+      person_id: "28605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Mullen"
+      performer: "Everett Surratt"
+      person_id: "33079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cy Allen"
+      performer: "Fred De Cordova"
+      person_id: "36374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grouch Stevens"
+      performer: "George Sawyer"
+      person_id: "39371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kid Crowley"
+      performer: "Gordon Hicks"
+      person_id: "41293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave Walker"
+      performer: "Harold Healy"
+      person_id: "43307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny Abbott"
+      performer: "Henry Shelvey"
+      person_id: "46375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "High Hip Healy"
+      performer: "Jack Clifford"
+      person_id: "50145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slat Stout"
+      performer: "Jack Williams"
+      person_id: "50756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Grayson"
+      performer: "John Pierson"
+      person_id: "58347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah"
+      performer: "Kate Morgan"
+      person_id: "62092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evelyn Corey"
+      performer: "Katharine Francis"
+      person_id: "62161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Kane"
+      performer: "Lida MacMillan"
+      person_id: "67160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Beeson"
+      performer: "Mark Sullivan"
+      person_id: "74814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha"
+      performer: "Mary Lohman"
+      person_id: "76000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nellie Poole"
+      performer: "Nan Sunderland"
+      person_id: "83380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabby Sutton"
+      performer: "Rodney Hildebrand"
+      person_id: "95313"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pinky Doyle"
+      performer: "Ted Newton"
+      person_id: "103257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick"
+      performer: "Thomas V Gillen"
+      person_id: "104785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bull Wade"
+      performer: "Tom Blake"
+      person_id: "105298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elmer Kane"
+      performer: "Walter Huston"
+      person_id: "109124"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Sam Forrest"
+      person_id: "98082"
+  producers:
+    - role: "producer"
+      name: "George M Cohan"
+      person_id: "39064"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Elmer the Great
@@ -34,8 +312,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 40 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -71,7 +355,15 @@ sources:
 | Sarah | Kate Morgan |
 | Slat Stout | Jack Williams |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,11 +371,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Sam Forrest |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | George M Cohan |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -91,19 +395,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Ring Lardner |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

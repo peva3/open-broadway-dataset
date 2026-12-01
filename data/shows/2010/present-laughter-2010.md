@@ -1,30 +1,346 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324693"
 title: "Present Laughter"
 slug: "present-laughter-2010"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2010-01-21"
-closing_date: "2010-03-21"
-preview_date: null
-performances: 69
-intermissions: 2
-run_minutes: null
-theatre:
-  name: "American Airlines Theatre"
-  city: "New York"
-  id: "5013"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2010-01-21"
+  closing: "2010-03-21"
+counts:
+  previews: null
+  performances: 69
+  intermissions: 2
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "American Airlines Theatre"
+      city: "New York"
+      start: "2010-01-21"
+      end: "2010-03-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lady Saltburn"
+      performer: "Alice Duffy"
+      person_id: "3235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roland Maule"
+      performer: "Brooks Ashmanskas"
+      person_id: "13086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monica Reed"
+      performer: "Harriet Harris"
+      person_id: "43544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daphne Stillington"
+      performer: "Holley Fain"
+      person_id: "47125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred"
+      performer: "James Joseph O'Neil"
+      person_id: "51722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daphne Stillington"
+      performer: "Kathleen McElfresh"
+      person_id: "62521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liz Essendine"
+      performer: "Lisa Banes"
+      person_id: "67957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morris Dixon"
+      performer: "Mark Vietor"
+      person_id: "74832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Erikson"
+      performer: "Nancy E Carroll"
+      person_id: "83469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joanna Lyppiatt"
+      performer: "Nicole Orth Pallavicini"
+      person_id: "84790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joanna Lyppiatt"
+      performer: "Pamela Jane Gray"
+      person_id: "86647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Lyppiatt"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Lyppiatt"
+      performer: "Richard Poe"
+      person_id: "93046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Erikson"
+      performer: "Robin Moseley"
+      person_id: "95163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Garry Essendine"
+      performer: "Victor Garber"
+      person_id: "107161"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "roundabout director of marketing & sales promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "assistant director"
+      name: "Erick Herrscher"
+      person_id: "31329"
+    - department: "direction"
+      role: "director"
+      name: "Nicholas Martin"
+      person_id: "84592"
+    - department: "direction"
+      role: "roundabout associate artistic director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "design"
+      role: "scenic designer"
+      name: "Alexander Dodge"
+      person_id: "2608"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Carl Faber"
+      person_id: "14269"
+    - department: "design"
+      role: "sound designer"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Kevin Judge"
+      person_id: "63652"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Matthew Taylor"
+      person_id: "76784"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Melissa Shakun"
+      person_id: "78116"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Moria Clinton"
+      person_id: "81821"
+    - department: "design"
+      role: "lighting designer"
+      name: "Rui Rita"
+      person_id: "96857"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Will Pickens"
+      person_id: "110030"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (may, 2007 production)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "stage manager"
+      name: "Jamie Greathouse"
+      person_id: "52342"
+    - role: "production stage manager"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2010-01-03"
+  last_week: "2010-03-21"
+  weeks: 12
+  total_gross: 3071438
+  total_attendance: 58727
+  total_performances: 69
+  average_ticket: 52.3
+  average_capacity_pct: 85.8
+  best_week: "2010-03-21"
+  best_week_gross: 324058
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2010-01-03"
+      gross: 88615
+      attendance: 2258
+      capacity_pct: 76.28
+      performances: 0
+    - week: "2010-01-10"
+      gross: 196871
+      attendance: 4225
+      capacity_pct: 71.37
+      performances: 0
+    - week: "2010-01-17"
+      gross: 225441
+      attendance: 5339
+      capacity_pct: 90.19
+      performances: 0
+    - week: "2010-01-24"
+      gross: 247538
+      attendance: 5481
+      capacity_pct: 92.58
+      performances: 5
+    - week: "2010-01-31"
+      gross: 280928
+      attendance: 5179
+      capacity_pct: 87.48
+      performances: 8
+    - week: "2010-02-07"
+      gross: 270551
+      attendance: 4695
+      capacity_pct: 79.31
+      performances: 8
+    - week: "2010-02-14"
+      gross: 282052
+      attendance: 5070
+      capacity_pct: 85.64
+      performances: 8
+    - week: "2010-02-21"
+      gross: 296348
+      attendance: 5228
+      capacity_pct: 88.31
+      performances: 8
+    - week: "2010-02-28"
+      gross: 267148
+      attendance: 4743
+      capacity_pct: 80.12
+      performances: 8
+    - week: "2010-03-07"
+      gross: 284329
+      attendance: 5065
+      capacity_pct: 85.56
+      performances: 8
+    - week: "2010-03-14"
+      gross: 307559
+      attendance: 5490
+      capacity_pct: 92.74
+      performances: 8
+    - week: "2010-03-21"
+      gross: 324058
+      attendance: 5954
+      capacity_pct: 100.57
+      performances: 8
+wikipedia:
+  title: "Present Laughter"
+  url: "https://en.wikipedia.org/wiki/Present_Laughter"
+  pageid: 877129
+  match_score: 4
+  summary: "Present Laughter is a comic play written by Noël Coward in 1939, but not produced until 1942, because the Second World War began while it was in rehearsal, and the West End theatres closed. The title is drawn from a song in Shakespeare's Twelfth Night that urges carpe diem (\"present mirth hath present laughter\"). The play has been frequently revived in Britain, the US and beyond.\nThe plot depicts a few days in the life of the successful and self-obsessed light comedy actor Garry Essendine as he prepares to travel for a touring commitment in Africa. Amid a series of events bordering on farce, Garry has to deal with women who want to seduce him, placate both his long-suffering secretary and his wife, cope with a crazed young playwright, and overcome his impending mid-life crisis (he has recently turned forty). The character is a caricature of the author's real-life persona, as Coward acknowledged.\nCoward starred as Garry during the original run, which began with a long provincial tour to accommodate wartime audiences. He reprised the role in the first British revival and later in the United States and Paris. Subsequent productions have featured Albert Finney, Peter O'Toole, Donald …"
+  plot: "All three acts of the play are set in Garry Essendine's London flat. He is a successful West End actor, who has just turned forty."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Present Laughter
 
 *Revival play · opened 21 January 2010 at the American Airlines Theatre, New York*
+
+## Summary
+
+Present Laughter is a comic play written by Noël Coward in 1939, but not produced until 1942, because the Second World War began while it was in rehearsal, and the West End theatres closed. The title is drawn from a song in Shakespeare's Twelfth Night that urges carpe diem ("present mirth hath present laughter"). The play has been frequently revived in Britain, the US and beyond.
+The plot depicts a few days in the life of the successful and self-obsessed light comedy actor Garry Essendine as he prepares to travel for a touring commitment in Africa. Amid a series of events bordering on farce, Garry has to deal with women who want to seduce him, placate both his long-suffering secretary and his wife, cope with a crazed young playwright, and overcome his impending mid-life crisis (he has recently turned forty). The character is a caricature of the author's real-life persona, as Coward acknowledged.
+Coward starred as Garry during the original run, which began with a long provincial tour to accommodate wartime audiences. He reprised the role in the first British revival and later in the United States and Paris. Subsequent productions have featured Albert Finney, Peter O'Toole, Donald …
 
 ## Run
 
@@ -34,26 +350,44 @@ sources:
 | Previewed from | — |
 | Closed | 2010-03-21 |
 | Performances | 69 |
-| Theatre | American Airlines Theatre |
+| Intermissions | 2 |
+| Runtime | unknown |
+| Broadway theatre | American Airlines Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Daphne Stillington | Holley Fain, Kathleen McElfresh |
+| Daphne Stillington | Holley Fain |
+| Daphne Stillington | Kathleen McElfresh |
 | Fred | James Joseph O'Neil |
 | Garry Essendine | Victor Garber |
-| Henry Lyppiatt | Peter Bradbury, Richard Poe |
-| Joanna Lyppiatt | Nicole Orth Pallavicini, Pamela Jane Gray |
+| Henry Lyppiatt | Peter Bradbury |
+| Henry Lyppiatt | Richard Poe |
+| Joanna Lyppiatt | Nicole Orth Pallavicini |
+| Joanna Lyppiatt | Pamela Jane Gray |
 | Lady Saltburn | Alice Duffy |
 | Liz Essendine | Lisa Banes |
-| Miss Erikson | Nancy E Carroll, Robin Moseley |
+| Miss Erikson | Nancy E Carroll |
+| Miss Erikson | Robin Moseley |
 | Monica Reed | Harriet Harris |
 | Morris Dixon | Mark Vietor |
 | Roland Maule | Brooks Ashmanskas |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -101,6 +435,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Stephen M Kaus |
 | stage manager | Jamie Greathouse |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -109,17 +447,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Noel Coward |
 | production photographer | Joan Marcus |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 2010-01-03 |
+| Last report | 2010-03-21 |
+| Total gross | $3,071,438 |
+| Paid attendance | 58,727 |
+| Reported performances | 69 |
+| Average ticket | $52.30 |
+| Average capacity | 85.8% |
+| Best week | 2010-03-21 · $324,058 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+All three acts of the play are set in Garry Essendine's London flat. He is a successful West End actor, who has just turned forty.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Present Laughter](https://en.wikipedia.org/wiki/Present_Laughter) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

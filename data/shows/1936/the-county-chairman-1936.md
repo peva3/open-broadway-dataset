@@ -1,30 +1,299 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316000"
 title: "The County Chairman"
 slug: "the-county-chairman-1936"
+aliases: []
 show_type: "play"
 production_type: null
-opening_date: "1936-05-25"
-closing_date: null
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "National Theatre"
-  city: "New York"
-  id: "7050"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1936-05-25"
+  closing: null
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1936-05-25"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Tilford Wheeler"
+      performer: "Alexander Kirkland"
+      person_id: "2649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vance Jimmison"
+      performer: "Arthur Allen"
+      person_id: "6818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jupiter Pettaway"
+      performer: "Ben Lackland"
+      person_id: "9238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph Whittker"
+      performer: "Ben Smith"
+      person_id: "9302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antioch Peerless Quartette"
+      performer: "Carl Mathieu"
+      person_id: "14337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Honorable Jim Hackler, County Chairman"
+      performer: "Charles Coburn"
+      person_id: "16095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lorena Watkins"
+      performer: "Dorothy Stickney"
+      person_id: "25414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Jefferson Briscoe"
+      performer: "Eda Heinemann"
+      person_id: "26664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elias Rigby"
+      performer: "Forrest Orr"
+      person_id: "34444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilson Prewitt"
+      performer: "George Christie"
+      person_id: "38514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amos Whitney"
+      performer: "Harold McGee"
+      person_id: "43366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cal Barcus"
+      performer: "Houston Richards"
+      person_id: "47340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Chub\" Tolliver"
+      performer: "Jackie Kelk"
+      person_id: "50813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sassafras Livingstone"
+      performer: "\"ii\" James Kirkwood"
+      person_id: "51757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry"
+      performer: "James La Curto"
+      person_id: "51775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jefferson Briscoe"
+      performer: "Jay Fassett"
+      person_id: "53269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "D. Montgomery"
+      performer: "John C King"
+      person_id: "57030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Chick\" Elzey"
+      performer: "Linda Watkins"
+      person_id: "67836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riley Cleaver"
+      performer: "Lyster Chambers"
+      person_id: "70537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Elias Rigby"
+      performer: "Mary Ryan"
+      person_id: "76235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle Eck Milbury"
+      performer: "Parker Fennelly"
+      person_id: "86735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antioch Peerless Quartette"
+      performer: "Paul Parks"
+      person_id: "87896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Glabe Overton"
+      performer: "Philip F Borughton"
+      person_id: "89712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy Rigby"
+      performer: "Rose Hobart"
+      person_id: "96129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antioch Peerless Quartette"
+      performer: "Thomas Montgomery"
+      person_id: "104663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antioch Peerless Quartette"
+      performer: "Walter Scanlon"
+      person_id: "109300"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Sam Forrest"
+      person_id: "98082"
+    - department: "design"
+      role: "scenic designer"
+      name: "W Oden Waller"
+      person_id: "108560"
+  producers:
+    - role: "producer"
+      name: "The Players"
+      person_id: "103866"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The County Chairman (play)"
+  url: "https://en.wikipedia.org/wiki/The_County_Chairman_%28play%29"
+  pageid: 48539849
+  match_score: 11
+  summary: "The County Chairman is a 1903 comedy play by George Ade, which was one of his greatest successes.  Produced by Henry W. Savage, it played for 222 performances on Broadway at Wallack's Theatre. It was also adapted to film in 1914 and 1935."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The County Chairman
 
 *Play · opened 25 May 1936 at the National Theatre, New York*
+
+## Summary
+
+The County Chairman is a 1903 comedy play by George Ade, which was one of his greatest successes.  Produced by Henry W. Savage, it played for 222 performances on Broadway at Wallack's Theatre. It was also adapted to film in 1914 and 1935.
 
 ## Run
 
@@ -34,8 +303,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 8 |
-| Theatre | National Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | National Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +319,10 @@ sources:
 | "Chick" Elzey | Linda Watkins |
 | "Chub" Tolliver | Jackie Kelk |
 | Amos Whitney | Harold McGee |
-| Antioch Peerless Quartette | Carl Mathieu, Paul Parks, Thomas Montgomery, Walter Scanlon |
+| Antioch Peerless Quartette | Thomas Montgomery |
+| Antioch Peerless Quartette | Walter Scanlon |
+| Antioch Peerless Quartette | Carl Mathieu |
+| Antioch Peerless Quartette | Paul Parks |
 | Cal Barcus | Houston Richards |
 | D. Montgomery | John C King |
 | Elias Rigby | Forrest Orr |
@@ -65,7 +343,15 @@ sources:
 | Vance Jimmison | Arthur Allen |
 | Wilson Prewitt | George Christie |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,25 +371,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | The Players |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | George Ade |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The County Chairman (play)](https://en.wikipedia.org/wiki/The_County_Chairman_%28play%29) (CC BY-SA).

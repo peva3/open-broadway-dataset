@@ -1,30 +1,268 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11433"
 title: "Faith Healer"
 slug: "faith-healer-2006"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2006-05-04"
-closing_date: "2006-08-13"
-preview_date: null
-performances: 117
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2006-05-04"
+  closing: "2006-08-13"
+counts:
+  previews: null
+  performances: 117
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "2006-05-04"
+      end: "2006-08-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Grace"
+      performer: "Cherry Jones"
+      person_id: "17485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teddy"
+      performer: "Ian McDiarmid"
+      person_id: "47940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teddy"
+      performer: "Jarlath Conroy"
+      person_id: "53078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank"
+      performer: "Patrick Boll"
+      person_id: "87149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank"
+      performer: "Ralph Fiennes"
+      person_id: "91060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace"
+      performer: "Robin Moseley"
+      person_id: "95163"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Jonathan Kent"
+      person_id: "59155"
+    - department: "design"
+      role: "sound designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jonathan Fensom"
+      person_id: "59128"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Kristina Kloss"
+      person_id: "64173"
+    - department: "design"
+      role: "lighting designer"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "video designer"
+      name: "Sven Ortel"
+      person_id: "102425"
+  producers:
+    - role: "producer"
+      name: "Dublin Gate Theatre"
+      person_id: "25873"
+    - role: "associate producer"
+      name: "Lauren Doll"
+      person_id: "65066"
+  crew:
+    - role: "production manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "stage manager"
+      name: "Sid King"
+      person_id: "100029"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2006-04-23"
+  last_week: "2006-08-13"
+  weeks: 17
+  total_gross: 7583448
+  total_attendance: 99297
+  total_performances: 117
+  average_ticket: 76.37
+  average_capacity_pct: 93.6
+  best_week: "2006-06-18"
+  best_week_gross: 530702
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2006-04-23"
+      gross: 479868
+      attendance: 6110
+      capacity_pct: 97.92
+      performances: 0
+    - week: "2006-04-30"
+      gross: 463953
+      attendance: 6112
+      capacity_pct: 97.95
+      performances: 0
+    - week: "2006-05-07"
+      gross: 418032
+      attendance: 5462
+      capacity_pct: 87.53
+      performances: 5
+    - week: "2006-05-14"
+      gross: 439507
+      attendance: 5868
+      capacity_pct: 94.04
+      performances: 8
+    - week: "2006-05-21"
+      gross: 475267
+      attendance: 6178
+      capacity_pct: 99.01
+      performances: 8
+    - week: "2006-05-28"
+      gross: 464498
+      attendance: 6160
+      capacity_pct: 98.72
+      performances: 8
+    - week: "2006-06-04"
+      gross: 440885
+      attendance: 6144
+      capacity_pct: 98.46
+      performances: 8
+    - week: "2006-06-11"
+      gross: 529957
+      attendance: 6182
+      capacity_pct: 99.07
+      performances: 8
+    - week: "2006-06-18"
+      gross: 530702
+      attendance: 6263
+      capacity_pct: 100.37
+      performances: 8
+    - week: "2006-06-25"
+      gross: 517437
+      attendance: 6188
+      capacity_pct: 99.17
+      performances: 8
+    - week: "2006-07-02"
+      gross: 465870
+      attendance: 5788
+      capacity_pct: 92.76
+      performances: 8
+    - week: "2006-07-09"
+      gross: 368919
+      attendance: 4863
+      capacity_pct: 77.93
+      performances: 8
+    - week: "2006-07-16"
+      gross: 427436
+      attendance: 5411
+      capacity_pct: 86.71
+      performances: 8
+    - week: "2006-07-23"
+      gross: 415245
+      attendance: 5667
+      capacity_pct: 90.82
+      performances: 8
+    - week: "2006-07-30"
+      gross: 429150
+      attendance: 5815
+      capacity_pct: 93.19
+      performances: 8
+    - week: "2006-08-06"
+      gross: 329915
+      attendance: 5180
+      capacity_pct: 83.01
+      performances: 8
+    - week: "2006-08-13"
+      gross: 386807
+      attendance: 5906
+      capacity_pct: 94.65
+      performances: 8
+wikipedia:
+  title: "Faith Healer"
+  url: "https://en.wikipedia.org/wiki/Faith_Healer"
+  pageid: 4336430
+  match_score: 4
+  summary: "Faith Healer is a  play by Brian Friel about the life of the faith healer Francis Hardy as monologued through the shifting memories of Hardy, his wife, Grace, and stage manager, Teddy. It was first produced in 1979.\nThe play was voted as one of the 100 most significant plays of the 20th century in a poll conducted by Royal National Theatre and has been named by The Independent as one of the \"40 best plays of all time\"."
+  plot: "The play consists of four parts, with a monologue making up each part. The monologues are given, in order, by Hardy himself; his wife, Grace; his manager, Teddy, and finally Hardy again.\nThe monologues tell the story of Hardy, including an incident in a Welsh village in which he cures ten people. Teddy's monologue reveals that Grace dies by suicide, while Hardy ponders whether his gift is real or not. In Hardy's second monologue, it is suggested that he is beaten to death for his failure to heal a cripple. He says that he knows he will not be able to heal him and, going to face death, he feels a sense of homecoming. From Teddy's preceding monologue it is made explicit however, that Hardy is actually killed."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Faith Healer
 
 *Revival play · opened 04 May 2006 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+Faith Healer is a  play by Brian Friel about the life of the faith healer Francis Hardy as monologued through the shifting memories of Hardy, his wife, Grace, and stage manager, Teddy. It was first produced in 1979.
+The play was voted as one of the 100 most significant plays of the 20th century in a poll conducted by Royal National Theatre and has been named by The Independent as one of the "40 best plays of all time".
 
 ## Run
 
@@ -34,18 +272,35 @@ sources:
 | Previewed from | — |
 | Closed | 2006-08-13 |
 | Performances | 117 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Frank | Patrick Boll, Ralph Fiennes |
-| Grace | Cherry Jones, Robin Moseley |
-| Teddy | Ian McDiarmid, Jarlath Conroy |
+| Frank | Patrick Boll |
+| Frank | Ralph Fiennes |
+| Grace | Cherry Jones |
+| Grace | Robin Moseley |
+| Teddy | Ian McDiarmid |
+| Teddy | Jarlath Conroy |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -82,6 +337,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production manager | Aurora Productions |
 | stage manager | Sid King |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -92,17 +351,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 17 |
+| First report | 2006-04-23 |
+| Last report | 2006-08-13 |
+| Total gross | $7,583,448 |
+| Paid attendance | 99,297 |
+| Reported performances | 117 |
+| Average ticket | $76.37 |
+| Average capacity | 93.6% |
+| Best week | 2006-06-18 · $530,702 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play consists of four parts, with a monologue making up each part. The monologues are given, in order, by Hardy himself; his wife, Grace; his manager, Teddy, and finally Hardy again.
+The monologues tell the story of Hardy, including an incident in a Welsh village in which he cures ten people. Teddy's monologue reveals that Grace dies by suicide, while Hardy ponders whether his gift is real or not. In Hardy's second monologue, it is suggested that he is beaten to death for his failure to heal a cripple. He says that he knows he will not be able to heal him and, going to face death, he feels a sense of homecoming. From Teddy's preceding monologue it is made explicit however, that Hardy is actually killed.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Faith Healer](https://en.wikipedia.org/wiki/Faith_Healer) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,266 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322746"
 title: "Goodbye, My Fancy"
 slug: "goodbye-my-fancy-1948"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1948-11-17"
-closing_date: "1949-12-24"
-preview_date: null
-performances: 446
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1948-11-17"
+  closing: "1949-12-24"
+counts:
+  previews: null
+  performances: 446
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1948-11-17"
+      end: "1949-12-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Janitor"
+      performer: "Andrew George"
+      person_id: "4704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ginny Merrill"
+      performer: "Bethel Leslie"
+      person_id: "10366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carol"
+      performer: "Betty Lou Holland"
+      person_id: "10707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Merrill"
+      performer: "Conrad Nagel"
+      person_id: "19504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Shackleford"
+      performer: "Eda Heinemann"
+      person_id: "26664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Pitt"
+      performer: "George Mitchell"
+      person_id: "39137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarisse"
+      performer: "Gerrianne Raphael"
+      person_id: "40088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janitor"
+      performer: "John Ware"
+      person_id: "58787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claude Griswold"
+      performer: "Joseph Boland"
+      person_id: "59432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jo"
+      performer: "Lenore Garland"
+      person_id: "66007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prof. Birdeshaw"
+      performer: "Lillian Foster"
+      person_id: "67368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellen Griswold"
+      performer: "Lulu Mae Hubbard"
+      person_id: "70206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agatha Reed"
+      performer: "Madeline Carroll"
+      person_id: "71297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Nell"
+      performer: "Mary Malone"
+      person_id: "76050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan"
+      performer: "Patty Pope"
+      person_id: "87400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prof. Dingley"
+      performer: "Ralph Bunker"
+      person_id: "91022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amelia"
+      performer: "Sally Hester"
+      person_id: "97932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matt Cole"
+      performer: "Sam Wanamaker"
+      person_id: "98223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace Woods"
+      performer: "Shirley Booth"
+      person_id: "99891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Telephone Man"
+      performer: "Tom Donovan"
+      person_id: "105361"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Sam Wanamaker"
+      person_id: "98223"
+    - department: "design"
+      role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "costume designer"
+      name: "Emeline Roche"
+      person_id: "30546"
+  producers:
+    - role: "producer"
+      name: "Michael Kanin"
+      person_id: "78832"
+    - role: "producer (in association with)"
+      name: "Richard Meyers"
+      person_id: "92984"
+  crew:
+    - role: "production stage manager"
+      name: "John Effrat"
+      person_id: "57372"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Goodbye, My Fancy"
+  url: "https://en.wikipedia.org/wiki/Goodbye%2C_My_Fancy"
+  pageid: 69097375
+  match_score: 9
+  summary: "Goodbye, My Fancy is a 1948 play by Fay Kanin. A comedy in three acts and four scenes, the work premiered at the Grand Theatre in London, Ontario, on October 21, 1948, for tryout performances before the production moved to Broadway in New York City. The work premiered on Broadway on November 17, 1948, at the Morosco Theatre.\nThe original production was staged by Sam Wanamaker and produced by Michael Kanin, Richard Aldrich, and Richard Myers. Donald Oenslager designed the production's sets and lights, and Emeline Roche designed the costumes. The cast was led by Madeleine Carroll as Agatha Reed, Bethel Leslie as Ginny Merrill, Conrad Nagel as James Merrill, Shirley Booth as Grace Woods, George Mitchell as Dr. Pitt, Lulu Mae Hubbard as Ellen Griswold, Eda Heinemann as Miss Shackleford, and Wanamaker as Matt Cole. Booth won the Tony Award for Best Featured Actress in a Play for her performance in 1949 at the 3rd Tony Awards.  The play was selected as one of the best plays of 1948–1949, with an excerpted version published in The Burns Mantle Best Plays of 1948–1949."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Goodbye, My Fancy
 
 *Original play · opened 17 November 1948 at the Morosco Theatre, New York*
+
+## Summary
+
+Goodbye, My Fancy is a 1948 play by Fay Kanin. A comedy in three acts and four scenes, the work premiered at the Grand Theatre in London, Ontario, on October 21, 1948, for tryout performances before the production moved to Broadway in New York City. The work premiered on Broadway on November 17, 1948, at the Morosco Theatre.
+The original production was staged by Sam Wanamaker and produced by Michael Kanin, Richard Aldrich, and Richard Myers. Donald Oenslager designed the production's sets and lights, and Emeline Roche designed the costumes. The cast was led by Madeleine Carroll as Agatha Reed, Bethel Leslie as Ginny Merrill, Conrad Nagel as James Merrill, Shirley Booth as Grace Woods, George Mitchell as Dr. Pitt, Lulu Mae Hubbard as Ellen Griswold, Eda Heinemann as Miss Shackleford, and Wanamaker as Matt Cole. Booth won the Tony Award for Best Featured Actress in a Play for her performance in 1949 at the 3rd Tony Awards.  The play was selected as one of the best plays of 1948–1949, with an excerpted version published in The Burns Mantle Best Plays of 1948–1949.
 
 ## Run
 
@@ -34,8 +270,14 @@ sources:
 | Previewed from | — |
 | Closed | 1949-12-24 |
 | Performances | 446 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +293,8 @@ sources:
 | Ginny Merrill | Bethel Leslie |
 | Grace Woods | Shirley Booth |
 | James Merrill | Conrad Nagel |
-| Janitor | Andrew George, John Ware |
+| Janitor | Andrew George |
+| Janitor | John Ware |
 | Jo | Lenore Garland |
 | Mary Nell | Mary Malone |
 | Matt Cole | Sam Wanamaker |
@@ -61,7 +304,15 @@ sources:
 | Susan | Patty Pope |
 | Telephone Man | Tom Donovan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -92,6 +343,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | John Effrat |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,17 +356,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production assistant | Roy A Somlyo |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Goodbye, My Fancy](https://en.wikipedia.org/wiki/Goodbye%2C_My_Fancy) (CC BY-SA).

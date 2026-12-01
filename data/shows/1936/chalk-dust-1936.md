@@ -1,25 +1,356 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316922"
 title: "Chalk Dust"
 slug: "chalk-dust-1936"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1936-03-04"
-closing_date: null
-preview_date: null
-performances: 51
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Experimental Theatre"
-  city: "New York"
-  id: "7110"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1936-03-04"
+  closing: null
+counts:
+  previews: null
+  performances: 51
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Experimental Theatre"
+      city: "New York"
+      start: "1936-03-04"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dr. Basingstoke"
+      performer: "Alan MacAteer"
+      person_id: "1870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Amelia Romano"
+      person_id: "4273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Arthur Singer"
+      person_id: "7308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Murtagh"
+      performer: "Bertha Willsea"
+      person_id: "10052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Beth Cantreau"
+      person_id: "10285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teacher"
+      performer: "Dorothee Nolan"
+      person_id: "24826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Eleanor Scherr"
+      person_id: "29156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Bohn"
+      performer: "Eugenia Woods"
+      person_id: "32489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Kittredge"
+      performer: "Faith Avery"
+      person_id: "33371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Frances Victory"
+      person_id: "34858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brown"
+      performer: "Frederic Giuliano"
+      person_id: "36802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Westbrook"
+      performer: "George Pembroke"
+      person_id: "39234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Madison"
+      performer: "George Smithfield"
+      person_id: "39415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "George Yesner"
+      person_id: "39633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Duffy"
+      performer: "Georgiana Brand"
+      person_id: "39764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teacher"
+      performer: "Gordon Fitts"
+      person_id: "41278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Harriman"
+      performer: "Herschel Cropper"
+      person_id: "46891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Phipps"
+      performer: "Jerome Sheldon"
+      person_id: "54843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Dana"
+      performer: "John Adair"
+      person_id: "56736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Elevator Man"
+      performer: "\"i\" John Carr"
+      person_id: "57086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Sherwood"
+      performer: "Katherine Standing"
+      person_id: "62392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Stange"
+      performer: "Lida MacMillan"
+      person_id: "67160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Merriweather"
+      performer: "Lisa Rembova"
+      person_id: "68045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Louise Kirby"
+      person_id: "69508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Maryn Myers"
+      person_id: "76406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teacher"
+      performer: "Minnie Lithgow"
+      person_id: "80306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Allen Rogers"
+      performer: "Mitchell Grayson"
+      person_id: "81191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Montague Ash"
+      person_id: "81726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teacher"
+      performer: "Phillip C Jones"
+      person_id: "89900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Richard Huett"
+      person_id: "92833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Roslyn Gilbert"
+      person_id: "96365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kaplan"
+      performer: "Shimen Ruskin"
+      person_id: "99862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Trudy Goldrich"
+      person_id: "106253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Williams"
+      performer: "Violet McKinley"
+      person_id: "107699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Fuller"
+      performer: "William Hitch"
+      person_id: "110855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teacher"
+      performer: "Ymske Tyssen"
+      person_id: "112276"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "James Light"
+      person_id: "51810"
+    - department: "design"
+      role: "scenic designer"
+      name: "Howard Bay"
+      person_id: "47356"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Chalk Dust
@@ -34,8 +365,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 51 |
-| Theatre | Experimental Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Experimental Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,11 +396,34 @@ sources:
 | Mr. Madison | George Smithfield |
 | Mr. Phipps | Jerome Sheldon |
 | Mr. Westbrook | George Pembroke |
-| Pupil | Amelia Romano, Arthur Singer, Beth Cantreau, Eleanor Scherr, Frances Victory, George Yesner, Louise Kirby, Maryn Myers, Montague Ash, Richard Huett, Roslyn Gilbert, Trudy Goldrich |
-| Teacher | Dorothee Nolan, Gordon Fitts, Minnie Lithgow, Phillip C Jones, Ymske Tyssen |
+| Pupil | Beth Cantreau |
+| Pupil | Trudy Goldrich |
+| Pupil | Eleanor Scherr |
+| Pupil | Frances Victory |
+| Pupil | George Yesner |
+| Pupil | Amelia Romano |
+| Pupil | Louise Kirby |
+| Pupil | Arthur Singer |
+| Pupil | Maryn Myers |
+| Pupil | Montague Ash |
+| Pupil | Richard Huett |
+| Pupil | Roslyn Gilbert |
+| Teacher | Ymske Tyssen |
+| Teacher | Dorothee Nolan |
+| Teacher | Gordon Fitts |
+| Teacher | Minnie Lithgow |
+| Teacher | Phillip C Jones |
 | The Elevator Man | "i" John Carr |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,25 +443,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Maxwell Nurnberg |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

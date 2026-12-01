@@ -1,30 +1,553 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330111"
 title: "Big Fish"
 slug: "big-fish-2013"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2013-10-06"
-closing_date: "2013-12-29"
-preview_date: null
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Neil Simon Theatre"
-  city: "New York"
-  id: "6985"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2013-10-06"
+  closing: "2013-12-29"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Neil Simon Theatre"
+      city: "New York"
+      start: "2013-10-06"
+      end: "2013-12-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Alex Brightman"
+      person_id: "2461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Angie Schworer"
+      person_id: "5039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Will"
+      performer: "Anthony Pierini"
+      person_id: "6240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ashley Yeater"
+      person_id: "7496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Price"
+      performer: "Ben Crawford"
+      person_id: "9160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Will Bloom"
+      performer: "Bobby Steggert"
+      person_id: "12340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amos Calloway"
+      performer: "Brad Oscar"
+      person_id: "12580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bree Branker"
+      person_id: "12695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bryn Dowling"
+      person_id: "13338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cary Tedder"
+      person_id: "15211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ciara Renee"
+      person_id: "18245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Bennett"
+      performer: "J C Montgomery"
+      person_id: "49305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jason Lee Garrett"
+      person_id: "53149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joshua Buscher"
+      person_id: "60343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandra Bloom"
+      performer: "Kate Baldwin"
+      person_id: "61985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenny Hill"
+      performer: "Kirsten Scott"
+      person_id: "63945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josephine Bloom"
+      performer: "Krystal Joy Brown"
+      person_id: "64197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lara Seibert"
+      person_id: "64613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Leah Hoffman"
+      person_id: "65495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Bloom"
+      performer: "Norbert Leo Butz"
+      person_id: "85246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Preston Truman Boyd"
+      person_id: "90393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alabama Lamb"
+      performer: "Robin Campbell"
+      person_id: "95123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karl"
+      performer: "Ryan Andes"
+      person_id: "97522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sarrah Strimel"
+      person_id: "98845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Synthia Link"
+      person_id: "102747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor"
+      performer: "Tally Sessions"
+      person_id: "102967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Will"
+      performer: "Zachary Unger"
+      person_id: "112487"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Andrew Lippa"
+      person_id: "4749"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Andrew Lippa"
+      person_id: "4749"
+    - department: "music"
+      role: "orchestrator (additional orchestrations)"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "music"
+      role: "orchestrator"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "conductor"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Sam Davis"
+      person_id: "98068"
+    - department: "music"
+      role: "associate musical director"
+      name: "Shawn Gough"
+      person_id: "99588"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Chris Peterson"
+      person_id: "17758"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Jeff Whiting"
+      person_id: "54241"
+    - department: "direction"
+      role: "director"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "fight director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "design"
+      role: "make-up designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "projection designer"
+      name: "Benjamin Pearcy"
+      person_id: "9435"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "associate costume designer"
+      name: "David Kaley"
+      person_id: "21897"
+    - department: "design"
+      role: "lighting designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "associate hair and wig designer"
+      name: "Edward J Wilson"
+      person_id: "28014"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Heather Graff"
+      person_id: "44858"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Jason Strangfeld"
+      person_id: "53194"
+    - department: "design"
+      role: "special effects designer"
+      name: "Jeremy Chernick"
+      person_id: "54717"
+    - department: "design"
+      role: "sound designer"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "scenic designer"
+      name: "Julian Crouch"
+      person_id: "61062"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Sarah Cubbage"
+      person_id: "98709"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Sean Foote"
+      person_id: "99129"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Stephen Davan"
+      person_id: "101239"
+    - department: "design"
+      role: "puppet designer"
+      name: "Will Pike"
+      person_id: "110031"
+    - department: "design"
+      role: "costume designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+  producers:
+    - role: "producer (in association with)"
+      name: "Columbia Pictures"
+      person_id: "19394"
+    - role: "producer"
+      name: "Harvey Weinstein"
+      person_id: "44605"
+  crew:
+    - role: "production manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "stage manager"
+      name: "Jason Brouillard"
+      person_id: "53109"
+    - role: "assistant stage manager"
+      name: "Rachel Miller Davis"
+      person_id: "90859"
+  orchestra:
+    - instrument: "percussion"
+      performer: "Billy Miller"
+      person_id: "11581"
+      chair: null
+    - instrument: "bass"
+      performer: "Brian Hamm"
+      person_id: "12865"
+      chair: null
+    - instrument: "violin"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
+      chair: null
+    - instrument: "french horn"
+      performer: "David Byrd Marrow"
+      person_id: "21578"
+      chair: null
+    - instrument: "keyboard 1"
+      performer: "David Gardos"
+      person_id: "21757"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Dylan Schwab"
+      person_id: "26006"
+      chair: null
+    - instrument: "guitar"
+      performer: "Jim Hershman"
+      person_id: "55488"
+      chair: null
+    - instrument: "viola"
+      performer: "Liuh Wen Ting"
+      person_id: "68115"
+      chair: null
+    - instrument: "drums"
+      performer: "Perry Cavari"
+      person_id: "88932"
+      chair: null
+    - instrument: "reeds"
+      performer: "Richard Walburn"
+      person_id: "93234"
+      chair: null
+    - instrument: "cello"
+      performer: "Summer Boggess"
+      person_id: "101984"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2013-09-08"
+  last_week: "2013-12-29"
+  weeks: 17
+  total_gross: 10858194
+  total_attendance: 146730
+  total_performances: 98
+  average_ticket: 74.0
+  average_capacity_pct: 80.2
+  best_week: "2013-12-29"
+  best_week_gross: 950667
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2013-09-08"
+      gross: 383543
+      attendance: 5520
+      capacity_pct: 100.95
+      performances: 0
+    - week: "2013-09-15"
+      gross: 582583
+      attendance: 8836
+      capacity_pct: 92.34
+      performances: 0
+    - week: "2013-09-22"
+      gross: 690188
+      attendance: 9685
+      capacity_pct: 88.56
+      performances: 0
+    - week: "2013-09-29"
+      gross: 736722
+      attendance: 10048
+      capacity_pct: 91.88
+      performances: 0
+    - week: "2013-10-06"
+      gross: 643550
+      attendance: 10434
+      capacity_pct: 95.41
+      performances: 1
+    - week: "2013-10-13"
+      gross: 856110
+      attendance: 10112
+      capacity_pct: 89.58
+      performances: 8
+    - week: "2013-10-20"
+      gross: 841498
+      attendance: 9700
+      capacity_pct: 85.93
+      performances: 8
+    - week: "2013-10-27"
+      gross: 751326
+      attendance: 8870
+      capacity_pct: 78.58
+      performances: 8
+    - week: "2013-11-03"
+      gross: 647165
+      attendance: 7781
+      capacity_pct: 68.93
+      performances: 8
+    - week: "2013-11-10"
+      gross: 600339
+      attendance: 7595
+      capacity_pct: 67.28
+      performances: 8
+    - week: "2013-11-17"
+      gross: 465471
+      attendance: 7942
+      capacity_pct: 70.36
+      performances: 8
+    - week: "2013-11-24"
+      gross: 453940
+      attendance: 7223
+      capacity_pct: 63.99
+      performances: 8
+    - week: "2013-12-01"
+      gross: 642180
+      attendance: 8093
+      capacity_pct: 71.7
+      performances: 8
+    - week: "2013-12-08"
+      gross: 571516
+      attendance: 8082
+      capacity_pct: 71.6
+      performances: 8
+    - week: "2013-12-15"
+      gross: 503315
+      attendance: 7721
+      capacity_pct: 68.4
+      performances: 8
+    - week: "2013-12-22"
+      gross: 538081
+      attendance: 7925
+      capacity_pct: 70.21
+      performances: 8
+    - week: "2013-12-29"
+      gross: 950667
+      attendance: 11163
+      capacity_pct: 87.9
+      performances: 9
+wikipedia:
+  title: "Big Fish (musical)"
+  url: "https://en.wikipedia.org/wiki/Big_Fish_%28musical%29"
+  pageid: 40301232
+  match_score: 8
+  summary: "Big Fish is a musical with music and lyrics by Andrew Lippa and book by John August. It is based on Daniel Wallace's 1998 novel, Big Fish: A Novel of Mythic Proportions, and the 2003 film Big Fish written by John August and directed by Tim Burton.\nBig Fish revolves around the relationship between Edward Bloom, a traveling salesman, and his adult son Will. The story shifts between two timelines. In the present-day real world, sixty-year-old Edward Bloom faces his mortality while his son, Will, prepares to become a father himself. In the storybook past, Edward ages from a teenager, encountering a Witch, a Giant, a Mermaid, and the love of his life, Sandra. The stories meet as Will discovers the secret his father never revealed."
+  plot: "Act 1\nIn Alabama, Edward Bloom and his son, Will, discuss Will's impending wedding. Entering a flashback to when Will was a child, Edward tells him a story. Edward is walking down the river when he meets a man trying to catch fish to no avail. So Edward teaches him the proper way to catch fish (\"Be the Hero\"). When he finishes his story, Edward's wife, Sandra, tells them it's time for Will to go to bed. Edward refuses behind her back and tells Will another story of a witch that Edward met as a teenager (\"The Witch\").\nThe story returns to the present day, where Edward suspects that Will's fiancée, Josephine, is pregnant. He reveals this at the wedding, angering Will and as Josephine takes the shocked crowd to catch the bouquet, Will and Edward argue. After the reception, Edward's doctor notices that Edward seems to be in pain and suggests that he come in for an examination. Edward and Sandra discover that the cancer Edward has been fighting has spread beyond where they had thought. Will and Josephine discover that their child is a boy (\"Take Another Look\"). Later that day, Will promises to strengthen his relationship with his father, who he sees as a \"Stranger\".\nSandra tells Will that although he and Edward can be a handful, she loves them both (\"Two Men in My Life\"). Edward tells her another story about how he was the hero of his small town, Ashton, and was the boyfriend of the head cheerleader, Jenny Hill (\"Ashton's Favorite Son\"). \nThe town of Ashton, Alabama, is scared by a giant living in a nearby cave, so Edward volunteers to go talk to him. He introduces himself to the giant, named Karl, and convinces him to join him on a journey away from Ashton (\"Out There on the Road\").\nBack in the present, Josephine finds a deed to a house in Ashton signed by Jenny Hill and Edward. She thinks this proves that Edward must be telling the truth, but Will denies it. However, Josephine's interest sparks a conversation of Edward and Sandra's meeting. While Will believes they met in college, Josephine explains that is not what Edward told her. Will asks which version of the story she was told, and there is another flashback.\nEdward has taken Karl to try out for a circus. When they get there, three girls are auditioning with their song and dance routine (\"Little Lamb from Alabama\"). Edward notices one of the girls, Sandra, and it is love at first sight (\"Time Stops\"). He convinces the ringmaster, Amos Calloway, to hire Karl, and then agrees to work for the circus for free in exchange for one clue about Sandra each month (\"Closer to Her\"). After three years of working at the circus, Edward finds Amos in his true form: a werewolf. Upon learning Amos' big secret, Edward finally convinces him to tell him what he wants to know: Her name is Sandra Templeton, she goes to Auburn University, and she loves daffodils.\nEdward finds Sandra only to discover that she is engaged to Don Price, Edward's high school rival. When Don sees Edward talking to Sandra, he beats him to the ground. Undaunted, Edward proposes to Sandra, and promises her a life full of \"Daffodils\".\n\nAct 2\nThe show continues as Edward leads young Will and some other boys in a boy scouts troop to make a bonfire. He tells them the story of when he was in the war (\"Red, White, and True\"). Edward tells Sandra and Will he has to travel for a while for his work as a traveling salesman. Will is upset, but Edward tells him he must be brave and \"Fight the Dragons\".\nIn the present, Will prepares to confront Edward about the deed he and Josephine found (\"Stranger\" (Reprise)). Edward is lying in bed when Will comes in and asks about the Ashton deed, but Edward grows angry and yells at him to get out. He falls into an uneasy sleep and has a dream that he and Will have a Western-style duel and trial over the issue (\"The Showdown\"). He wakes up screaming, and as Sandra comforts him, it begins to rain. Edward says the roof should hold up for another ten years after he's gone, and Sandra tells him \"I …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Big Fish
 
 *Original musical · opened 06 October 2013 at the Neil Simon Theatre, New York*
+
+## Summary
+
+Big Fish is a musical with music and lyrics by Andrew Lippa and book by John August. It is based on Daniel Wallace's 1998 novel, Big Fish: A Novel of Mythic Proportions, and the 2003 film Big Fish written by John August and directed by Tim Burton.
+Big Fish revolves around the relationship between Edward Bloom, a traveling salesman, and his adult son Will. The story shifts between two timelines. In the present-day real world, sixty-year-old Edward Bloom faces his mortality while his son, Will, prepares to become a father himself. In the storybook past, Edward ages from a teenager, encountering a Witch, a Giant, a Mermaid, and the love of his life, Sandra. The stories meet as Will discovers the secret his father never revealed.
 
 ## Run
 
@@ -34,8 +557,14 @@ sources:
 | Previewed from | — |
 | Closed | 2013-12-29 |
 | Performances | unknown |
-| Theatre | Neil Simon Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Neil Simon Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,17 +575,34 @@ sources:
 | Don Price | Ben Crawford |
 | Dr. Bennett | J C Montgomery |
 | Edward Bloom | Norbert Leo Butz |
-| Ensemble | Alex Brightman, Angie Schworer, Bree Branker, Bryn Dowling, Cary Tedder, Ciara Renee, Jason Lee Garrett, Lara Seibert, Leah Hoffman, Sarrah Strimel |
+| Ensemble | Bree Branker |
+| Ensemble | Bryn Dowling |
+| Ensemble | Cary Tedder |
+| Ensemble | Ciara Renee |
+| Ensemble | Alex Brightman |
+| Ensemble | Angie Schworer |
+| Ensemble | Jason Lee Garrett |
+| Ensemble | Lara Seibert |
+| Ensemble | Leah Hoffman |
+| Ensemble | Sarrah Strimel |
 | Jenny Hill | Kirsten Scott |
 | Josephine Bloom | Krystal Joy Brown |
 | Karl | Ryan Andes |
 | Mayor | Tally Sessions |
-| Performer | Ashley Yeater, Joshua Buscher, Preston Truman Boyd, Synthia Link |
+| Performer | Synthia Link |
+| Performer | Joshua Buscher |
+| Performer | Ashley Yeater |
+| Performer | Preston Truman Boyd |
 | Sandra Bloom | Kate Baldwin |
 | Will Bloom | Bobby Steggert |
-| Young Will | Anthony Pierini, Zachary Unger |
+| Young Will | Zachary Unger |
+| Young Will | Anthony Pierini |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -154,17 +700,57 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | synthesizer programmer | James Abbott |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 17 |
+| First report | 2013-09-08 |
+| Last report | 2013-12-29 |
+| Total gross | $10,858,194 |
+| Paid attendance | 146,730 |
+| Reported performances | 98 |
+| Average ticket | $74.00 |
+| Average capacity | 80.2% |
+| Best week | 2013-12-29 · $950,667 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act 1
+In Alabama, Edward Bloom and his son, Will, discuss Will's impending wedding. Entering a flashback to when Will was a child, Edward tells him a story. Edward is walking down the river when he meets a man trying to catch fish to no avail. So Edward teaches him the proper way to catch fish ("Be the Hero"). When he finishes his story, Edward's wife, Sandra, tells them it's time for Will to go to bed. Edward refuses behind her back and tells Will another story of a witch that Edward met as a teenager ("The Witch").
+The story returns to the present day, where Edward suspects that Will's fiancée, Josephine, is pregnant. He reveals this at the wedding, angering Will and as Josephine takes the shocked crowd to catch the bouquet, Will and Edward argue. After the reception, Edward's doctor notices that Edward seems to be in pain and suggests that he come in for an examination. Edward and Sandra discover that the cancer Edward has been fighting has spread beyond where they had thought. Will and Josephine discover that their child is a boy ("Take Another Look"). Later that day, Will promises to strengthen his relationship with his father, who he sees as a "Stranger".
+Sandra tells Will that although he and Edward can be a handful, she loves them both ("Two Men in My Life"). Edward tells her another story about how he was the hero of his small town, Ashton, and was the boyfriend of the head cheerleader, Jenny Hill ("Ashton's Favorite Son"). 
+The town of Ashton, Alabama, is scared by a giant living in a nearby cave, so Edward volunteers to go talk to him. He introduces himself to the giant, named Karl, and convinces him to join him on a journey away from Ashton ("Out There on the Road").
+Back in the present, Josephine finds a deed to a house in Ashton signed by Jenny Hill and Edward. She thinks this proves that Edward must be telling the truth, but Will denies it. However, Josephine's interest sparks a conversation of Edward and Sandra's meeting. While Will believes they met in college, Josephine explains that is not what Edward told her. Will asks which version of the story she was told, and there is another flashback.
+Edward has taken Karl to try out for a circus. When they get there, three girls are auditioning with their song and dance routine ("Little Lamb from Alabama"). Edward notices one of the girls, Sandra, and it is love at first sight ("Time Stops"). He convinces the ringmaster, Amos Calloway, to hire Karl, and then agrees to work for the circus for free in exchange for one clue about Sandra each month ("Closer to Her"). After three years of working at the circus, Edward finds Amos in his true form: a werewolf. Upon learning Amos' big secret, Edward finally convinces him to tell him what he wants to know: Her name is Sandra Templeton, she goes to Auburn University, and she loves daffodils.
+Edward finds Sandra only to discover that she is engaged to Don Price, Edward's high school rival. When Don sees Edward talking to Sandra, he beats him to the ground. Undaunted, Edward proposes to Sandra, and promises her a life full of "Daffodils".
+
+Act 2
+The show continues as Edward leads young Will and some other boys in a boy scouts troop to make a bonfire. He tells them the story of when he was in the war ("Red, White, and True"). Edward tells Sandra and Will he has to travel for a while for his work as a traveling salesman. Will is upset, but Edward tells him he must be brave and "Fight the Dragons".
+In the present, Will prepares to confront Edward about the deed he and Josephine found ("Stranger" (Reprise)). Edward is lying in bed when Will comes in and asks about the Ashton deed, but Edward grows angry and yells at him to get out. He falls into an uneasy sleep and has a dream that he and Will have a Western-style duel and trial over the issue ("The Showdown"). He wakes up screaming, and as Sandra comforts him, it begins to rain. Edward says the roof should hold up for another ten years after he's gone, and Sandra tells him "I …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Big Fish (musical)](https://en.wikipedia.org/wiki/Big_Fish_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,25 +1,217 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-10062"
 title: "Mostly Sondheim"
 slug: "mostly-sondheim-2002"
+aliases: []
 show_type: "concert"
 production_type: "original"
-opening_date: "2002-01-14"
-closing_date: "2002-08-25"
-preview_date: null
-performances: 26
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2002-01-14"
+  closing: "2002-08-25"
+counts:
+  previews: null
+  performances: 26
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "2002-01-14"
+      end: "2002-08-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Barbara Cook"
+      person_id: "8186"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Jack Yellen"
+      person_id: "50770"
+    - department: "music"
+      role: "music arranger"
+      name: "Wally Harper"
+      person_id: "108876"
+    - department: "direction"
+      role: "lct director of development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "lct director of marketing & special projects"
+      name: "Thomas Cott"
+      person_id: "104409"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Evan Ensign"
+      person_id: "32703"
+    - role: "lct production manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+  orchestra:
+    - instrument: "bass"
+      performer: "Jon Burr"
+      person_id: "59012"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2001-12-30"
+  last_week: "2002-08-25"
+  weeks: 18
+  total_gross: 1202305
+  total_attendance: 28176
+  total_performances: 26
+  average_ticket: 42.67
+  average_capacity_pct: 85.7
+  best_week: "2002-08-25"
+  best_week_gross: 101759
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2001-12-30"
+      gross: 39219
+      attendance: 1012
+      capacity_pct: 94.85
+      performances: 0
+    - week: "2002-01-06"
+      gross: 79989
+      attendance: 2059
+      capacity_pct: 96.49
+      performances: 0
+    - week: "2002-01-13"
+      gross: 72445
+      attendance: 1930
+      capacity_pct: 90.44
+      performances: 0
+    - week: "2002-01-20"
+      gross: 66283
+      attendance: 1613
+      capacity_pct: 75.59
+      performances: 2
+    - week: "2002-01-27"
+      gross: 81966
+      attendance: 2003
+      capacity_pct: 93.86
+      performances: 2
+    - week: "2002-02-03"
+      gross: 86475
+      attendance: 1989
+      capacity_pct: 93.21
+      performances: 2
+    - week: "2002-02-10"
+      gross: 85346
+      attendance: 1997
+      capacity_pct: 93.58
+      performances: 2
+    - week: "2002-02-17"
+      gross: 42665
+      attendance: 948
+      capacity_pct: 88.85
+      performances: 1
+    - week: "2002-06-23"
+      gross: 41932
+      attendance: 1016
+      capacity_pct: 95.22
+      performances: 1
+    - week: "2002-06-30"
+      gross: 69718
+      attendance: 1599
+      capacity_pct: 74.93
+      performances: 2
+    - week: "2002-07-07"
+      gross: 64809
+      attendance: 1397
+      capacity_pct: 65.46
+      performances: 2
+    - week: "2002-07-14"
+      gross: 69302
+      attendance: 1553
+      capacity_pct: 72.77
+      performances: 2
+    - week: "2002-07-21"
+      gross: 70873
+      attendance: 1648
+      capacity_pct: 77.23
+      performances: 2
+    - week: "2002-07-28"
+      gross: 76550
+      attendance: 1779
+      capacity_pct: 83.36
+      performances: 2
+    - week: "2002-08-04"
+      gross: 75268
+      attendance: 1784
+      capacity_pct: 83.6
+      performances: 2
+    - week: "2002-08-11"
+      gross: 37683
+      attendance: 874
+      capacity_pct: 81.91
+      performances: 1
+    - week: "2002-08-18"
+      gross: 40023
+      attendance: 882
+      capacity_pct: 82.66
+      performances: 1
+    - week: "2002-08-25"
+      gross: 101759
+      attendance: 2093
+      capacity_pct: 98.08
+      performances: 2
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Mostly Sondheim
@@ -34,8 +226,14 @@ sources:
 | Previewed from | — |
 | Closed | 2002-08-25 |
 | Performances | 26 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +241,11 @@ sources:
 | --- | --- |
 | Performer | Barbara Cook |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -58,6 +260,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | lct director of development | Hattie K Jutagir |
 | lct director of marketing & special projects | Thomas Cott |
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -88,16 +294,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production consultant | Mahlon Kruse |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 18 |
+| First report | 2001-12-30 |
+| Last report | 2002-08-25 |
+| Total gross | $1,202,305 |
+| Paid attendance | 28,176 |
+| Reported performances | 26 |
+| Average ticket | $42.67 |
+| Average capacity | 85.7% |
+| Best week | 2002-08-25 · $101,759 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

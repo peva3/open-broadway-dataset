@@ -1,30 +1,309 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324393"
 title: "Salome"
 slug: "salome-1992"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1992-06-28"
-closing_date: "1992-07-29"
-preview_date: null
-performances: 19
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Circle in the Square"
-  city: "New York"
-  id: "5230"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1992-06-28"
+  closing: "1992-07-29"
+counts:
+  previews: null
+  performances: 19
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Circle in the Square (Broadway)"
+      city: "New York"
+      start: "1992-06-28"
+      end: "1992-07-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Herod Antipas"
+      performer: "Al Pacino"
+      person_id: "1651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Nazarene"
+      performer: "Alan Nebelthau"
+      person_id: "1897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jokanaan"
+      performer: "Arnold Vosloo"
+      person_id: "6752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Nazarene"
+      performer: "Charles Cragin"
+      person_id: "16123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Naaman"
+      performer: "Dennis P Huggins"
+      person_id: "23064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Roman"
+      performer: "Emilio Del Pozo"
+      person_id: "30655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Young Syrian"
+      performer: "Esai Morales"
+      person_id: "31697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Jew"
+      performer: "Frank Raiter"
+      person_id: "35879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tigellinus"
+      performer: "John Joseph Freeman"
+      person_id: "57848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Soldier"
+      performer: "John Robinson"
+      person_id: "58447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Jew"
+      performer: "John Straub"
+      person_id: "58619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Slave"
+      performer: "Keith Randolph Smith"
+      person_id: "63014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Jew"
+      performer: "Kermit Brown"
+      person_id: "63552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Soldier"
+      performer: "Kevin Carrigan"
+      person_id: "63609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Page of Herodias"
+      performer: "Mark Kevin Lewis"
+      person_id: "74687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manasseh"
+      performer: "Mark Wilson"
+      person_id: "74842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant to Salome"
+      performer: "Molly Price"
+      person_id: "81559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Soldier"
+      performer: "Neil Maffin"
+      person_id: "84141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Cappadocian"
+      performer: "René Rivera"
+      person_id: "92267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Slave"
+      performer: "Scott Rabinowitz"
+      person_id: "99040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Salome"
+      performer: "\"I\" Sheryl Lee"
+      person_id: "99847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herodias"
+      performer: "Suzanne Bertish"
+      person_id: "102304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant to Salome"
+      performer: "Tanya M Gibson"
+      person_id: "103064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fourth Jew"
+      performer: "Tom Brennan"
+      person_id: "105308"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Richard Peaslee"
+      person_id: "93038"
+    - department: "direction"
+      role: "circle in the square director of development"
+      name: "Craig Raia"
+      person_id: "19986"
+    - department: "direction"
+      role: "choreographer"
+      name: "Lar Lubovitch"
+      person_id: "64610"
+    - department: "direction"
+      role: "director"
+      name: "Robert Allan Ackerman"
+      person_id: "93684"
+    - department: "design"
+      role: "lighting designer"
+      name: "Arden Fingerhut"
+      person_id: "6499"
+    - department: "design"
+      role: "sound designer"
+      name: "Fox and Perla"
+      person_id: "34477"
+    - department: "design"
+      role: "scenic designer"
+      name: "Zack Brown"
+      person_id: "112489"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Joe Lorden"
+      person_id: "56387"
+    - role: "production stage manager"
+      name: "Hare"
+      person_id: "112063"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Salome (play)"
+  url: "https://en.wikipedia.org/wiki/Salome_%28play%29"
+  pageid: 1000202
+  match_score: 8
+  summary: "Salome (French: Salomé, pronounced [salɔme]) is a one-act tragedy by Oscar Wilde. The original version of the play was first published in French in 1893; an English translation was published a year later. The play depicts the attempted seduction of Jokanaan (John the Baptist) by Salome, stepdaughter of Herod Antipas; her dance of the seven veils; the execution of Jokanaan at Salome's instigation; and her death on Herod's orders.\nThe first production was in Paris in 1896. Because the play depicted biblical characters it was banned in Britain and was not performed publicly there until 1931. The play became popular in Germany, and Wilde's text was taken by the composer Richard Strauss as the basis of his 1905 opera Salome, the international success of which has overshadowed the play itself. Film and other adaptations have also been made of the play."
+  plot: "Jokanaan (John the Baptist, Iokanaan in the original French text) has been imprisoned by Herod Antipas in a cistern below the terrace of Herod's palace, for his hostile comments about Herodias, Herod's second wife. A young captain of the guard admires the beautiful princess Salome, Herod's stepdaughter. A page warns the captain that something terrible may happen if he continues to stare at the princess. Salome is fascinated by Jokanaan's voice. She persuades the captain to open the cistern so that the prophet can emerge, and she can see him and touch him. Jokanaan appears, denouncing Herodias and her husband. At first frightened by the sight of the holy man, Salome becomes fascinated by him, begging him to let her touch his hair, his skin and kiss his mouth. When she tells him she is Herodias's daughter, he calls her a \"daughter of Sodom\" and bids her keep away from him. All Salome's attempts to attract him fail, and he swears she will never kiss his mouth, cursing her as the daughter of an adulteress and advising her to seek the Lord. He returns to his underground confinement. The young captain of the guard, unable to bear Salome's desire for another man, fatally stabs himself.\nHerod appears from the palace, looking for the princess and commenting on the strange look of the moon. When he slips in the captain's blood, he suddenly panics. Herodias dismisses his fears and asks him to go back inside with her, but Herod's attention has turned libidinously towards Salome, who rejects his advances. From the cistern, Jokanaan resumes his denunciation of Herodias; she demands that Herod hand the prophet over to the Jews. Herod refuses, maintaining that Jokanaan is a holy man and has seen God. His words spark an argument among the Jews concerning the true nature of God, and two Nazarenes talk about the miracles of Jesus. As Jokanaan continues to accuse her, Herodias demands that he is silenced.\n\nHerod asks Salome to dance for him. She refuses, but when he promises to give her anything she wants, she agrees. Ignoring her mother's pleas – \"Ne dansez pas, ma fille\" – \"Do not dance, my daughter\" – Salome performs the dance of the seven veils. Delighted, Herod asks what reward she would like, and she asks for the head of Jokanaan on a silver platter. Horrified, Herod refuses, while Herodias rejoices at Salome's choice. Herod offers other rewards, but Salome insists and reminds Herod of his promise. He finally yields. The executioner descends into the cistern, and Salome impatiently awaits her reward. When the prophet's head is brought to her, she passionately addresses Jokanaan as if he were still alive and finally kisses his lips:\n\nHerod, frightened and appalled at Salome's behaviour, orders the soldiers, \"Tuez cette femme!\" – \"Kill that woman!\", and they crush her to death under their shields."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Salome
 
 *Revival play · opened 28 June 1992 at the Circle in the Square (Broadway), New York*
+
+## Summary
+
+Salome (French: Salomé, pronounced [salɔme]) is a one-act tragedy by Oscar Wilde. The original version of the play was first published in French in 1893; an English translation was published a year later. The play depicts the attempted seduction of Jokanaan (John the Baptist) by Salome, stepdaughter of Herod Antipas; her dance of the seven veils; the execution of Jokanaan at Salome's instigation; and her death on Herod's orders.
+The first production was in Paris in 1896. Because the play depicted biblical characters it was banned in Britain and was not performed publicly there until 1931. The play became popular in Germany, and Wilde's text was taken by the composer Richard Strauss as the basis of his 1905 opera Salome, the international success of which has overshadowed the play itself. Film and other adaptations have also been made of the play.
 
 ## Run
 
@@ -34,8 +313,14 @@ sources:
 | Previewed from | — |
 | Closed | 1992-07-29 |
 | Performances | 19 |
-| Theatre | Circle in the Square (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Circle in the Square (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,9 +328,11 @@ sources:
 | --- | --- |
 | A Cappadocian | René Rivera |
 | A Roman | Emilio Del Pozo |
-| A Slave | Keith Randolph Smith, Scott Rabinowitz |
+| A Slave | Keith Randolph Smith |
+| A Slave | Scott Rabinowitz |
 | A Soldier | Kevin Carrigan |
-| Attendant to Salome | Molly Price, Tanya M Gibson |
+| Attendant to Salome | Tanya M Gibson |
+| Attendant to Salome | Molly Price |
 | First Jew | Frank Raiter |
 | First Nazarene | Charles Cragin |
 | First Soldier | John Robinson |
@@ -64,7 +351,11 @@ sources:
 | Third Jew | John Straub |
 | Tigellinus | John Joseph Freeman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -104,23 +395,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Hare |
 | stage manager | Joe Lorden |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Oscar Wilde |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Jokanaan (John the Baptist, Iokanaan in the original French text) has been imprisoned by Herod Antipas in a cistern below the terrace of Herod's palace, for his hostile comments about Herodias, Herod's second wife. A young captain of the guard admires the beautiful princess Salome, Herod's stepdaughter. A page warns the captain that something terrible may happen if he continues to stare at the princess. Salome is fascinated by Jokanaan's voice. She persuades the captain to open the cistern so that the prophet can emerge, and she can see him and touch him. Jokanaan appears, denouncing Herodias and her husband. At first frightened by the sight of the holy man, Salome becomes fascinated by him, begging him to let her touch his hair, his skin and kiss his mouth. When she tells him she is Herodias's daughter, he calls her a "daughter of Sodom" and bids her keep away from him. All Salome's attempts to attract him fail, and he swears she will never kiss his mouth, cursing her as the daughter of an adulteress and advising her to seek the Lord. He returns to his underground confinement. The young captain of the guard, unable to bear Salome's desire for another man, fatally stabs himself.
+Herod appears from the palace, looking for the princess and commenting on the strange look of the moon. When he slips in the captain's blood, he suddenly panics. Herodias dismisses his fears and asks him to go back inside with her, but Herod's attention has turned libidinously towards Salome, who rejects his advances. From the cistern, Jokanaan resumes his denunciation of Herodias; she demands that Herod hand the prophet over to the Jews. Herod refuses, maintaining that Jokanaan is a holy man and has seen God. His words spark an argument among the Jews concerning the true nature of God, and two Nazarenes talk about the miracles of Jesus. As Jokanaan continues to accuse her, Herodias demands that he is silenced.
+
+Herod asks Salome to dance for him. She refuses, but when he promises to give her anything she wants, she agrees. Ignoring her mother's pleas – "Ne dansez pas, ma fille" – "Do not dance, my daughter" – Salome performs the dance of the seven veils. Delighted, Herod asks what reward she would like, and she asks for the head of Jokanaan on a silver platter. Horrified, Herod refuses, while Herodias rejoices at Salome's choice. Herod offers other rewards, but Salome insists and reminds Herod of his promise. He finally yields. The executioner descends into the cistern, and Salome impatiently awaits her reward. When the prophet's head is brought to her, she passionately addresses Jokanaan as if he were still alive and finally kisses his lips:
+
+Herod, frightened and appalled at Salome's behaviour, orders the soldiers, "Tuez cette femme!" – "Kill that woman!", and they crush her to death under their shields.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Salome (play)](https://en.wikipedia.org/wiki/Salome_%28play%29) (CC BY-SA).

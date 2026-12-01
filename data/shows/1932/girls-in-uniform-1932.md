@@ -1,30 +1,434 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318334"
 title: "Girls in Uniform"
 slug: "girls-in-uniform-1932"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1932-12-30"
-closing_date: null
-preview_date: null
-performances: 12
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1932-12-30"
+  closing: null
+counts:
+  previews: null
+  performances: 12
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1932-12-30"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mademoiselle Alaret"
+      performer: "Andre Caron"
+      person_id: "4523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paula von Bley"
+      performer: "Barbara Hunter"
+      person_id: "8258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Beverly Roberts"
+      person_id: "10959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Cathleen Barrett"
+      person_id: "15495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jose"
+      performer: "Charlotte Silton"
+      person_id: "17376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Grand Duchess"
+      performer: "Charlotte Walker"
+      person_id: "17394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha"
+      performer: "Clara Thropp"
+      person_id: "18541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mia von Wollen"
+      performer: "Dana Hughes"
+      person_id: "20789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edith Gresham"
+      person_id: "27078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Edith Lyon"
+      person_id: "27132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Elizabeth Townsend"
+      person_id: "29781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johanna"
+      performer: "Elizabeth Upthegrove"
+      person_id: "29785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess Kernitz"
+      performer: "Ethel Jackson"
+      person_id: "32080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ilse von Westhagen"
+      performer: "Florence McGee"
+      person_id: "34162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manuela von Meinhardis"
+      performer: "Florence Williams"
+      person_id: "34311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Gretchen Rochelle"
+      person_id: "42083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edelgard Countess Mengsberg"
+      performer: "Helen Claire"
+      person_id: "45079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frau Lehmann"
+      performer: "Hope Landen"
+      person_id: "47244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Janet Lord"
+      person_id: "52900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Jean McIntyre"
+      person_id: "53665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Excellency von Ehrenhardt"
+      performer: "Jean Newcombe"
+      person_id: "53688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manni"
+      performer: "Jessamine Newcombe"
+      person_id: "55094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greta"
+      performer: "Jonatha Jones"
+      person_id: "59088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "June Cox"
+      person_id: "61402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oda von Eldenslehen"
+      performer: "Lily Marne"
+      person_id: "67662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lilli von Kattner"
+      performer: "Marcella Abels"
+      person_id: "72108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ilse von Treischke"
+      performer: "Margaret Oliver"
+      person_id: "72602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Marjorie A Cushman"
+      person_id: "74307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mathilde Baring"
+      person_id: "76526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frau Alden"
+      performer: "May Ediss"
+      person_id: "77620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Nancy Hughes"
+      person_id: "83505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Olive Corn"
+      person_id: "85840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Renah Homer"
+      person_id: "92132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roberta Beatty"
+      person_id: "95037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rose Hobart"
+      person_id: "96129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anneliese von Beckendorf"
+      performer: "Rose Lieder"
+      person_id: "96158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freda"
+      performer: "Ruth Gilbert"
+      person_id: "97169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Ruth Ryan"
+      person_id: "97395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Sarita Coffyn"
+      person_id: "98840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Sonya Jaffe"
+      person_id: "100582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Sonya Staff"
+      person_id: "100587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Thelma Lynn"
+      person_id: "104042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Gibson"
+      performer: "Velma Roberts"
+      person_id: "106791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pupil"
+      performer: "Wanda Perry"
+      person_id: "109407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marga von Rasso"
+      performer: "Wauna Lidwell"
+      person_id: "109575"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Frank Gregory"
+      person_id: "35506"
+  producers:
+    - role: "producer"
+      name: "Sidney Phillips"
+      person_id: "100145"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Girls in Uniform"
+  url: "https://en.wikipedia.org/wiki/Girls_in_Uniform"
+  pageid: 43512812
+  match_score: 4
+  summary: "Girls in Uniform may refer to:\n\nMädchen in Uniform, 1931 film\nGirls in Uniform (1951 film), a Mexican drama film\nMädchen in Uniform (1958 film), a German drama film\n\"Girls in Uniform\", a 1967 episode of Play of the Month\n\"Girls in Uniform\", a song by Beady Eye from BE"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Girls in Uniform
 
 *Original play · opened 30 December 1932 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+Girls in Uniform may refer to:
+
+Mädchen in Uniform, 1931 film
+Girls in Uniform (1951 film), a Mexican drama film
+Mädchen in Uniform (1958 film), a German drama film
+"Girls in Uniform", a 1967 episode of Play of the Month
+"Girls in Uniform", a song by Beady Eye from BE
 
 ## Run
 
@@ -34,8 +438,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 12 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -63,11 +473,39 @@ sources:
 | Miss Gibson | Velma Roberts |
 | Oda von Eldenslehen | Lily Marne |
 | Paula von Bley | Barbara Hunter |
-| Pupil | Beverly Roberts, Cathleen Barrett, Edith Lyon, Elizabeth Townsend, Gretchen Rochelle, Janet Lord, Jean McIntyre, June Cox, Marjorie A Cushman, Nancy Hughes, Olive Corn, Renah Homer, Ruth Ryan, Sarita Coffyn, Sonya Jaffe, Sonya Staff, Thelma Lynn, Wanda Perry |
+| Pupil | Sonya Jaffe |
+| Pupil | Sonya Staff |
+| Pupil | Thelma Lynn |
+| Pupil | Wanda Perry |
+| Pupil | Beverly Roberts |
+| Pupil | Cathleen Barrett |
+| Pupil | Edith Lyon |
+| Pupil | Elizabeth Townsend |
+| Pupil | Gretchen Rochelle |
+| Pupil | Janet Lord |
+| Pupil | Jean McIntyre |
+| Pupil | June Cox |
+| Pupil | Marjorie A Cushman |
+| Pupil | Nancy Hughes |
+| Pupil | Olive Corn |
+| Pupil | Renah Homer |
+| Pupil | Ruth Ryan |
+| Pupil | Sarita Coffyn |
 | The Grand Duchess | Charlotte Walker |
-| Unnamed role | Edith Gresham, Mathilde Baring, Roberta Beatty, Rose Hobart |
+| Unnamed role | Edith Gresham |
+| Unnamed role | Mathilde Baring |
+| Unnamed role | Roberta Beatty |
+| Unnamed role | Rose Hobart |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -75,11 +513,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Frank Gregory |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Sidney Phillips |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -87,19 +537,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Christa Winsloe |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Girls in Uniform](https://en.wikipedia.org/wiki/Girls_in_Uniform) (CC BY-SA).

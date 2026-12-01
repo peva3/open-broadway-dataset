@@ -1,30 +1,188 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2284"
 title: "The Mikado"
 slug: "the-mikado-1934"
+aliases:
+  - "The Mikado, or, the Town of Titipu (full title)"
 show_type: "musical"
 production_type: "revival"
-opening_date: "1934-09-17"
-closing_date: "1934-12-07"
-preview_date: null
-performances: 20
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1934-09-17"
+  closing: "1934-12-07"
+counts:
+  previews: null
+  performances: 20
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1934-09-17"
+      end: "1934-12-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "The Mikado of Japan"
+      performer: "Darrell Fancourt"
+      person_id: "21313"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nanki-Poo"
+      performer: "Derek Oldham"
+      person_id: "23129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katisha"
+      performer: "Dorothy Gill"
+      person_id: "25102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yum-Yum"
+      performer: "Eileen Moody"
+      person_id: "28780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peep-Bo"
+      performer: "Elizabeth Nickell Lean"
+      person_id: "29695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pish-Tush"
+      performer: "Leslie Rands"
+      person_id: "66757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pitti-Sing"
+      performer: "Marjorie Eyre"
+      person_id: "74376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ko-Ko"
+      performer: "Martyn Green"
+      person_id: "75436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Go-To"
+      performer: "Radley Flynn"
+      person_id: "90903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pooh-Bah"
+      performer: "Sydney Granville"
+      person_id: "102540"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Isadore Godfrey"
+      person_id: "49010"
+    - department: "direction"
+      role: "director"
+      name: "James McRobbie Gordon"
+      person_id: "51911"
+    - department: "design"
+      role: "scenic designer"
+      name: "Charles Ricketts"
+      person_id: "16900"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Mikado"
+  url: "https://en.wikipedia.org/wiki/The_Mikado"
+  pageid: 46747
+  match_score: 4
+  summary: "The Mikado; or, The Town of Titipu is a comic opera in two acts, with music by Arthur Sullivan and libretto by W. S. Gilbert, their ninth of fourteen operatic collaborations. It opened on 14 March 1885, in London, where it ran at the Savoy Theatre for 672 performances, the second-longest run for any work of musical theatre and one of the longest runs of any theatre piece up to that time. By the end of 1885, it was estimated that, in Europe and America, at least 150 companies were producing the opera.\nThe Mikado is the most internationally successful Savoy opera and has been especially popular with amateur and school productions. The work has been translated into numerous languages and is one of the most frequently played musical theatre pieces in history. The Mikado is a satire of late 19th-century British institutions, society and politics. By setting the opera in a fantasy Japan, an exotic locale far away from contemporary Britain, Gilbert was able to satirise British politics more freely and soften the impact of his criticisms of British social institutions, in a similar way that he used other \"foreign\" settings in Princess Ida, The Gondoliers, Utopia, Limited and The Grand …"
+  plot: "Courtyard of Ko-Ko's official residence\n\nGentlemen of the fictitious Japanese town of Titipu are gathered (\"If you want to know who we are\"). A handsome but poor minstrel, Nanki-Poo, arrives and introduces himself (\"A wand'ring minstrel I\"). He inquires about his beloved, a schoolgirl called Yum-Yum, who is a ward of Ko-Ko (formerly a cheap tailor). One of the gentlemen, Pish-Tush, explains that when the Mikado decreed that flirting was a capital crime, the Titipu authorities frustrated the decree by appointing Ko-Ko, a prisoner condemned to death for flirting, to the post of Lord High Executioner (\"Our great Mikado, virtuous man\"). As Ko-Ko was the next prisoner scheduled to be decapitated, the town authorities reasoned that he could \"not cut off another's head until he cut his own off\", and since Ko-Ko was not likely to execute himself, no executions could take place. But all the town officials, except the haughty nobleman Pooh-Bah, proved too proud to serve under an ex-tailor and resigned. Pooh-Bah now holds all their posts and collects all their salaries. He informs Nanki-Poo that Yum-Yum is scheduled to marry Ko-Ko on the very day that he has returned (\"Young man, despair\").\nKo-Ko enters (\"Behold the Lord High Executioner\") and asserts himself by reading off a list of people \"who would not be missed\" if they were executed (\"As some day it may happen\"), such as people \"who eat peppermint and puff it in your face\". Yum-Yum appears with Ko-Ko's other two wards, Peep-Bo and Pitti-Sing (\"Comes a train of little ladies\", \"Three little maids from school\"). Pooh-Bah does not think that the girls have shown him enough respect (\"So please you, sir\"). Nanki-Poo arrives and informs Ko-Ko of his love for Yum-Yum. Ko-Ko sends him away, but Nanki-Poo manages to meet with his beloved and reveals his secret to Yum-Yum: he is the son and heir of the Mikado, but travels in disguise to avoid the amorous advances of Katisha, an elderly lady of his father's court. They lament that the law forbids them to flirt (\"Were you not to Ko-Ko plighted\").\nKo-Ko and Pooh-Bah receive news that the Mikado has just decreed that unless an execution is carried out in Titipu within a month, the town will be reduced to the rank of a village, which would bring \"irretrievable ruin\". Pooh-Bah and Pish-Tush point to Ko-Ko himself as the obvious choice for beheading, since he was already under sentence of death (\"I am so proud\"). But Ko-Ko argues that it would be \"extremely difficult, not to say dangerous\", for someone to attempt to behead himself, and that suicide is a capital offence. Fortuitously, Ko-Ko discovers that Nanki-Poo, in despair over losing Yum-Yum, is preparing to commit suicide. After ascertaining that nothing would change Nanki-Poo's mind, Ko-Ko makes a bargain with him: Nanki-Poo may marry Yum-Yum for one month if, at the end of that time, he allows himself to be executed. Ko-Ko would then marry the young widow.\nEveryone arrives to celebrate Nanki-Poo and Yum-Yum's union (\"With aspect stern and gloomy stride\"), but the festivities are interrupted by the arrival of Katisha, who has come to claim Nanki-Poo as her husband. But the townspeople are sympathetic to the young couple, and Katisha's attempts to reveal Nanki-Poo's secret are drowned out by their shouting. Outwitted but not defeated, Katisha makes clear that she intends to be avenged.\n\nKo-Ko's garden\nYum-Yum's friends are preparing her for her wedding (\"Braid the raven hair\"). She muses on her own beauty (\"The sun whose rays\"), but Pitti-Sing and Peep-Bo remind her of the limited duration of her approaching union with Nanki-Poo. Joined by Nanki-Poo and Pish-Tush, they try to keep their spirits up (\"Brightly dawns our wedding-day\"), but soon Ko-Ko and Pooh-Bah enter to inform them of a twist in the law that states that when a married man is beheaded for flirting, his wife must be buried alive (\"Here's a how-de-do\"). Yum-Yum is unwilling to marry under these circumstances, and so Nanki-Poo …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Mikado
 
 *Revival musical · opened 17 September 1934 at the Martin Beck Theatre, New York*
+
+## Summary
+
+The Mikado; or, The Town of Titipu is a comic opera in two acts, with music by Arthur Sullivan and libretto by W. S. Gilbert, their ninth of fourteen operatic collaborations. It opened on 14 March 1885, in London, where it ran at the Savoy Theatre for 672 performances, the second-longest run for any work of musical theatre and one of the longest runs of any theatre piece up to that time. By the end of 1885, it was estimated that, in Europe and America, at least 150 companies were producing the opera.
+The Mikado is the most internationally successful Savoy opera and has been especially popular with amateur and school productions. The work has been translated into numerous languages and is one of the most frequently played musical theatre pieces in history. The Mikado is a satire of late 19th-century British institutions, society and politics. By setting the opera in a fantasy Japan, an exotic locale far away from contemporary Britain, Gilbert was able to satirise British politics more freely and soften the impact of his criticisms of British social institutions, in a similar way that he used other "foreign" settings in Princess Ida, The Gondoliers, Utopia, Limited and The Grand …
 
 ## Run
 
@@ -34,8 +192,14 @@ sources:
 | Previewed from | — |
 | Closed | 1934-12-07 |
 | Performances | 20 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +216,11 @@ sources:
 | The Mikado of Japan | Darrell Fancourt |
 | Yum-Yum | Eileen Moody |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -72,6 +240,18 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Charles Ricketts |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -79,18 +259,43 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | William S Gilbert |
 | librettist | W S Gilbert |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Courtyard of Ko-Ko's official residence
+
+Gentlemen of the fictitious Japanese town of Titipu are gathered ("If you want to know who we are"). A handsome but poor minstrel, Nanki-Poo, arrives and introduces himself ("A wand'ring minstrel I"). He inquires about his beloved, a schoolgirl called Yum-Yum, who is a ward of Ko-Ko (formerly a cheap tailor). One of the gentlemen, Pish-Tush, explains that when the Mikado decreed that flirting was a capital crime, the Titipu authorities frustrated the decree by appointing Ko-Ko, a prisoner condemned to death for flirting, to the post of Lord High Executioner ("Our great Mikado, virtuous man"). As Ko-Ko was the next prisoner scheduled to be decapitated, the town authorities reasoned that he could "not cut off another's head until he cut his own off", and since Ko-Ko was not likely to execute himself, no executions could take place. But all the town officials, except the haughty nobleman Pooh-Bah, proved too proud to serve under an ex-tailor and resigned. Pooh-Bah now holds all their posts and collects all their salaries. He informs Nanki-Poo that Yum-Yum is scheduled to marry Ko-Ko on the very day that he has returned ("Young man, despair").
+Ko-Ko enters ("Behold the Lord High Executioner") and asserts himself by reading off a list of people "who would not be missed" if they were executed ("As some day it may happen"), such as people "who eat peppermint and puff it in your face". Yum-Yum appears with Ko-Ko's other two wards, Peep-Bo and Pitti-Sing ("Comes a train of little ladies", "Three little maids from school"). Pooh-Bah does not think that the girls have shown him enough respect ("So please you, sir"). Nanki-Poo arrives and informs Ko-Ko of his love for Yum-Yum. Ko-Ko sends him away, but Nanki-Poo manages to meet with his beloved and reveals his secret to Yum-Yum: he is the son and heir of the Mikado, but travels in disguise to avoid the amorous advances of Katisha, an elderly lady of his father's court. They lament that the law forbids them to flirt ("Were you not to Ko-Ko plighted").
+Ko-Ko and Pooh-Bah receive news that the Mikado has just decreed that unless an execution is carried out in Titipu within a month, the town will be reduced to the rank of a village, which would bring "irretrievable ruin". Pooh-Bah and Pish-Tush point to Ko-Ko himself as the obvious choice for beheading, since he was already under sentence of death ("I am so proud"). But Ko-Ko argues that it would be "extremely difficult, not to say dangerous", for someone to attempt to behead himself, and that suicide is a capital offence. Fortuitously, Ko-Ko discovers that Nanki-Poo, in despair over losing Yum-Yum, is preparing to commit suicide. After ascertaining that nothing would change Nanki-Poo's mind, Ko-Ko makes a bargain with him: Nanki-Poo may marry Yum-Yum for one month if, at the end of that time, he allows himself to be executed. Ko-Ko would then marry the young widow.
+Everyone arrives to celebrate Nanki-Poo and Yum-Yum's union ("With aspect stern and gloomy stride"), but the festivities are interrupted by the arrival of Katisha, who has come to claim Nanki-Poo as her husband. But the townspeople are sympathetic to the young couple, and Katisha's attempts to reveal Nanki-Poo's secret are drowned out by their shouting. Outwitted but not defeated, Katisha makes clear that she intends to be avenged.
+
+Ko-Ko's garden
+Yum-Yum's friends are preparing her for her wedding ("Braid the raven hair"). She muses on her own beauty ("The sun whose rays"), but Pitti-Sing and Peep-Bo remind her of the limited duration of her approaching union with Nanki-Poo. Joined by Nanki-Poo and Pish-Tush, they try to keep their spirits up ("Brightly dawns our wedding-day"), but soon Ko-Ko and Pooh-Bah enter to inform them of a twist in the law that states that when a married man is beheaded for flirting, his wife must be buried alive ("Here's a how-de-do"). Yum-Yum is unwilling to marry under these circumstances, and so Nanki-Poo …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Mikado](https://en.wikipedia.org/wiki/The_Mikado) (CC BY-SA).

@@ -1,25 +1,191 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316982"
 title: "School for Virtue"
 slug: "school-for-virtue-1931"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1931-04-21"
-closing_date: null
-preview_date: null
-performances: 7
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-04-21"
+  closing: null
+counts:
+  previews: null
+  performances: 7
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "1931-04-21"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Taylor"
+      performer: "Barbara Graft"
+      person_id: "8234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Evening"
+      performer: "Betty Worth"
+      person_id: "10870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bud Heasley"
+      performer: "Buford Armitage"
+      person_id: "13456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ray Graylen"
+      performer: "Clarence Rock"
+      person_id: "18648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Evening"
+      performer: "Elma Mirian"
+      person_id: "30134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarinda Robbins"
+      performer: "Evelyn Wade"
+      person_id: "33024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill"
+      performer: "J C Osborne"
+      person_id: "49309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grocery Boy"
+      performer: "Leopold Badia"
+      person_id: "66562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Evening"
+      performer: "Merry Wagner"
+      person_id: "78306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Raydon"
+      performer: "Robert W Craig"
+      person_id: "94940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Evening"
+      performer: "Ruth Baumon"
+      person_id: "97053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marg"
+      performer: "Shirley Booth"
+      person_id: "99891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ron Sinton"
+      performer: "William Atlee"
+      person_id: "110193"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Victor Morley"
+      person_id: "107212"
+  producers:
+    - role: "producer"
+      name: "Edward Casey"
+      person_id: "27754"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # School for Virtue
@@ -34,8 +200,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 7 |
-| Theatre | Longacre Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,14 +217,25 @@ sources:
 | Bud Heasley | Buford Armitage |
 | Clarinda Robbins | Evelyn Wade |
 | Grocery Boy | Leopold Badia |
-| Lady of the Evening | Betty Worth, Elma Mirian, Merry Wagner, Ruth Baumon |
+| Lady of the Evening | Betty Worth |
+| Lady of the Evening | Elma Mirian |
+| Lady of the Evening | Merry Wagner |
+| Lady of the Evening | Ruth Baumon |
 | Marg | Shirley Booth |
 | Mrs. Taylor | Barbara Graft |
 | Ray Graylen | Clarence Rock |
 | Ron Sinton | William Atlee |
 | Tom Raydon | Robert W Craig |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -60,11 +243,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Victor Morley |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Edward Casey |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -72,19 +267,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Arthur Ebenhack |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

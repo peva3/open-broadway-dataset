@@ -1,30 +1,390 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-331103"
 title: "Side Show"
 slug: "side-show-2014"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "2014-11-17"
-closing_date: "2015-01-04"
-preview_date: "2014-10-28"
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "St. James Theatre"
-  city: "New York"
-  id: "5077"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: "2014-10-28"
+  opening: "2014-11-17"
+  closing: "2015-01-04"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "St. James Theatre (Broadway)"
+      city: "New York"
+      start: "2014-11-17"
+      end: "2015-01-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ray"
+      performer: "Barrett Martin"
+      person_id: "8494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Auntie"
+      performer: "Blair Ross"
+      person_id: "11698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peformer"
+      performer: "Brandon Andrus"
+      person_id: "12643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3 Legged Man"
+      performer: "Brandon Bieber"
+      person_id: "12645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fortune Teller"
+      performer: "Charity Dawson"
+      person_id: "15827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roustabout"
+      performer: "Con O'Shea Creal"
+      person_id: "19413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake"
+      performer: "David St Louis"
+      person_id: "22306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "DeLaney Westfall"
+      person_id: "22529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor #2"
+      performer: "Derek Hanson"
+      person_id: "23119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor #1"
+      performer: "Don Richard"
+      person_id: "24083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daisy Hilton"
+      performer: "Emily Padgett"
+      person_id: "30760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Violet Hilton"
+      performer: "Erin Davie"
+      person_id: "31372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tattoo Girl"
+      performer: "Hannah Shankman"
+      person_id: "43076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dog Boy"
+      performer: "Javier Ignacio"
+      person_id: "53222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cossack Woman"
+      performer: "Jordanna James"
+      person_id: "59271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hans"
+      performer: "Josh Walker"
+      person_id: "60330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor #4"
+      performer: "Kelvin Moon Loh"
+      person_id: "63125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Venus di Milo"
+      performer: "Lauren Elder"
+      person_id: "65068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buddy Foster"
+      performer: "Matthew Hydzik"
+      person_id: "76711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cupid"
+      performer: "Matthew Patrick Davis"
+      person_id: "76750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael Jon Slinger"
+      person_id: "78819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir"
+      performer: "Robert Joy"
+      person_id: "94318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Terry Connor"
+      performer: "Ryan Silverman"
+      person_id: "97562"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrations"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "composer"
+      name: "Henry Krieger"
+      person_id: "46221"
+    - department: "direction"
+      role: "choreographer"
+      name: "Anthony Van+Laast"
+      person_id: "6275"
+    - department: "direction"
+      role: "director"
+      name: "Bill Condon"
+      person_id: "11082"
+    - department: "direction"
+      role: "producer (artistic director, la jolla playhouse)"
+      name: "Christopher Ashley"
+      person_id: "18005"
+    - department: "direction"
+      role: "producer (managing director, la jolla playhouse)"
+      name: "Michael S Rosenberg"
+      person_id: "79139"
+    - department: "design"
+      role: "hari and wig designer"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "make-up designer"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "special make-up effects"
+      name: "Dave Elsy"
+      person_id: "21402"
+    - department: "design"
+      role: "set designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "illusion designer"
+      name: "Paul Kieve"
+      person_id: "87752"
+    - department: "design"
+      role: "costume designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+  producers:
+    - role: "producer (senior vice president, jujamcyn theaters)"
+      name: "Jack Viertel"
+      person_id: "50719"
+    - role: "producer (president, jujamcyn theaters)"
+      name: "Jordan Roth"
+      person_id: "59264"
+    - role: "producer"
+      name: "Justin Weatherby"
+      person_id: "61606"
+    - role: "producer (in association with)"
+      name: "La Jolla Playhouse"
+      person_id: "64441"
+    - role: "producer (executive vice president, jujamcyn theaters)"
+      name: "Paul Libin"
+      person_id: "87782"
+    - role: "producer (president emeritus, jujamcyn theaters)"
+      name: "Rocco Landesman"
+      person_id: "95226"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2014-11-02"
+  last_week: "2015-01-04"
+  weeks: 10
+  total_gross: 4963029
+  total_attendance: 73844
+  total_performances: 56
+  average_ticket: 67.21
+  average_capacity_pct: 73.6
+  best_week: "2015-01-04"
+  best_week_gross: 810486
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2014-11-02"
+      gross: 349563
+      attendance: 5696
+      capacity_pct: 72.86
+      performances: 0
+    - week: "2014-11-09"
+      gross: 413928
+      attendance: 7135
+      capacity_pct: 78.23
+      performances: 0
+    - week: "2014-11-16"
+      gross: 449747
+      attendance: 8957
+      capacity_pct: 85.93
+      performances: 0
+    - week: "2014-11-23"
+      gross: 419203
+      attendance: 7397
+      capacity_pct: 70.96
+      performances: 8
+    - week: "2014-11-30"
+      gross: 466970
+      attendance: 5800
+      capacity_pct: 55.64
+      performances: 8
+    - week: "2014-12-07"
+      gross: 483252
+      attendance: 6438
+      capacity_pct: 61.76
+      performances: 8
+    - week: "2014-12-14"
+      gross: 467909
+      attendance: 6467
+      capacity_pct: 62.04
+      performances: 8
+    - week: "2014-12-21"
+      gross: 513912
+      attendance: 7512
+      capacity_pct: 72.06
+      performances: 8
+    - week: "2014-12-28"
+      gross: 588059
+      attendance: 8115
+      capacity_pct: 77.85
+      performances: 8
+    - week: "2015-01-04"
+      gross: 810486
+      attendance: 10327
+      capacity_pct: 99.07
+      performances: 8
+wikipedia:
+  title: "Side Show (musical)"
+  url: "https://en.wikipedia.org/wiki/Side_Show_%28musical%29"
+  pageid: 4299907
+  match_score: 13
+  summary: "Side Show is a musical by Bill Russell (book and lyrics) and Henry Krieger (music) based on the lives of Daisy and Violet Hilton, conjoined twins who became famous stage performers in the 1930s.\nThe musical opened October 16, 1997, on Broadway; Robert Longbottom directed and choreographed, and the cast starred Emily Skinner as Daisy and Alice Ripley as Violet. Despite receiving some positive reviews, the show closed after 91 performances.  A Broadway revival opened in November 2014, and closed after 56 performances."
+  plot: "The Boss, the ringmaster of a sideshow, introduces the exhibits: the bearded lady, a geek, the Cannibal King, the seraglio of a Hashemite sheik, and, lastly, his star attraction, the Siamese twins (\"Come Look at the Freaks\"). Buddy Foster, an aspiring musician, brings Terry Connor, a press agent and talent scout for the Orpheum Circuit, to see the Siamese twins, persuading him to enter the show all the way. Coerced ominously in by the Boss, Buddy thinks he could help them create an act and convinces Terry to meet them. The two men interrupt a birthday party for the girls (\"Happy Birthday To You And To You\").\nTerry asks their names and they respond, \"I'm Daisy\" and \"I'm Violet\". He then asks them their dreams (\"Like Everyone Else\"); Violet, the gentler of the two, wants a life of a husband and home; Daisy, on the other hand, seeks fame and fortune. Terry tells them he wants to help their dreams come true (\"You Deserve a Better Life\"). After the Boss rudely refuses Terry's offer to be cut in on the twins' potential vaudeville career (\"Crazy, Deaf and Blind\"), Terry devises a scheme whereby Buddy will teach the girls a song. Jake, who plays the Cannibal King in the sideshow and is the twins' friend and protector, begs them to consider what they're getting into and the whole sideshow family adds its opinion (\"The Devil You Know\").\nTwo weeks later, Terry returns to see the twins perform and Buddy tells him how the personal dynamics with the girls are getting sticky (\"More Than We Bargained For\"). Before their secret late-night performance, the twins confess to each other how infatuated they are with the two men who've come into their lives (\"Feelings You've Got to Hide\").\nThe Hilton Sisters' secret debut is a great success (\"When I'm By Your Side\"). But the Boss discovers the subterfuge and physically threatens the twins when they tell him they're leaving the sideshow. Jake comes to their rescue and the other attractions threaten to leave also, causing the Boss to back down. Daisy, Violet and Jake, whom Terry has invited to help backstage on the twins' tour, bid farewell to their sideshow family (\"Say Goodbye to the Freak Show\").\nIt's time for the twins' first public performance, and Terry invites a group of reporters together before the show (\"Overnight Sensation\"). Before their vaudeville debut, the twins argue about their different ways of expressing interest in men (\"Leave Me Alone\"). Onstage they sing \"We Share Everything\" in a production number featuring them as queens of ancient Egypt.\nAfter the twins' performing triumph, Terry and Buddy shower them with kisses. Hostile reporters ask tough questions about the girls' love life (\"The Interview\"). Terry and Buddy deny any romantic inclinations, leaving the twins to wonder if they will ever find romantic fulfillment (\"Who Will Love Me as I Am?\").\n\nThe second act opens with the Hilton Sisters at the height of their success - a Follies-style production number (\"Rare Songbirds on Display\"). Daisy's dream of stardom has come true but Violet seems no closer to her dream of finding a husband.\nAt a fancy New Year's Eve party, Buddy tries to cheer up Violet and ends up proposing marriage (\"New Year's Day\"). Afterwards, Terry imagines what it would be like to be alone with Daisy (\"Private Conversation\").\nIn an onstage number (\"One Plus One Equals Three\"), Buddy, Violet and Daisy issue an upbeat invitation to their wedding. But backstage both Daisy and Buddy separately express doubts as to how the arrangement will work. Jake overhears Buddy and, in an effort to save Violet from seemingly imminent heartbreak, confesses that he has loved her for years (\"You Should Be Loved\").\nThe night before Violet and Buddy's wedding as the grand finale of the Texas Centennial, Daisy is feeling left out. To appease her, Terry suggests going where they could be more-or-less alone together (\"Tunnel of Love\").\nThe big day arrives. Hawkers sell tickets and souvenirs (\"Beautiful Day for a Wedding\"). But in …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Side Show
 
 *Revival musical · opened 17 November 2014 at the St. James Theatre (Broadway), New York*
+
+## Summary
+
+Side Show is a musical by Bill Russell (book and lyrics) and Henry Krieger (music) based on the lives of Daisy and Violet Hilton, conjoined twins who became famous stage performers in the 1930s.
+The musical opened October 16, 1997, on Broadway; Robert Longbottom directed and choreographed, and the cast starred Emily Skinner as Daisy and Alice Ripley as Violet. Despite receiving some positive reviews, the show closed after 91 performances.  A Broadway revival opened in November 2014, and closed after 56 performances.
 
 ## Run
 
@@ -34,8 +394,14 @@ sources:
 | Previewed from | 2014-10-28 |
 | Closed | 2015-01-04 |
 | Performances | unknown |
-| Theatre | St. James Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | St. James Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -55,7 +421,8 @@ sources:
 | Hans | Josh Walker |
 | Jake | David St Louis |
 | Peformer | Brandon Andrus |
-| Performer | DeLaney Westfall, Michael Jon Slinger |
+| Performer | DeLaney Westfall |
+| Performer | Michael Jon Slinger |
 | Ray | Barrett Martin |
 | Roustabout | Con O'Shea Creal |
 | Sir | Robert Joy |
@@ -64,7 +431,11 @@ sources:
 | Venus di Milo | Lauren Elder |
 | Violet Hilton | Erin Davie |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -107,6 +478,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer (president, jujamcyn theaters) | Jordan Roth |
 | producer (senior vice president, jujamcyn theaters) | Jack Viertel |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -115,18 +494,58 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | creative supervisor | Jack Tantleff |
 | musical direction and arrangements | Sam Davis |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 10 |
+| First report | 2014-11-02 |
+| Last report | 2015-01-04 |
+| Total gross | $4,963,029 |
+| Paid attendance | 73,844 |
+| Reported performances | 56 |
+| Average ticket | $67.21 |
+| Average capacity | 73.6% |
+| Best week | 2015-01-04 · $810,486 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The Boss, the ringmaster of a sideshow, introduces the exhibits: the bearded lady, a geek, the Cannibal King, the seraglio of a Hashemite sheik, and, lastly, his star attraction, the Siamese twins ("Come Look at the Freaks"). Buddy Foster, an aspiring musician, brings Terry Connor, a press agent and talent scout for the Orpheum Circuit, to see the Siamese twins, persuading him to enter the show all the way. Coerced ominously in by the Boss, Buddy thinks he could help them create an act and convinces Terry to meet them. The two men interrupt a birthday party for the girls ("Happy Birthday To You And To You").
+Terry asks their names and they respond, "I'm Daisy" and "I'm Violet". He then asks them their dreams ("Like Everyone Else"); Violet, the gentler of the two, wants a life of a husband and home; Daisy, on the other hand, seeks fame and fortune. Terry tells them he wants to help their dreams come true ("You Deserve a Better Life"). After the Boss rudely refuses Terry's offer to be cut in on the twins' potential vaudeville career ("Crazy, Deaf and Blind"), Terry devises a scheme whereby Buddy will teach the girls a song. Jake, who plays the Cannibal King in the sideshow and is the twins' friend and protector, begs them to consider what they're getting into and the whole sideshow family adds its opinion ("The Devil You Know").
+Two weeks later, Terry returns to see the twins perform and Buddy tells him how the personal dynamics with the girls are getting sticky ("More Than We Bargained For"). Before their secret late-night performance, the twins confess to each other how infatuated they are with the two men who've come into their lives ("Feelings You've Got to Hide").
+The Hilton Sisters' secret debut is a great success ("When I'm By Your Side"). But the Boss discovers the subterfuge and physically threatens the twins when they tell him they're leaving the sideshow. Jake comes to their rescue and the other attractions threaten to leave also, causing the Boss to back down. Daisy, Violet and Jake, whom Terry has invited to help backstage on the twins' tour, bid farewell to their sideshow family ("Say Goodbye to the Freak Show").
+It's time for the twins' first public performance, and Terry invites a group of reporters together before the show ("Overnight Sensation"). Before their vaudeville debut, the twins argue about their different ways of expressing interest in men ("Leave Me Alone"). Onstage they sing "We Share Everything" in a production number featuring them as queens of ancient Egypt.
+After the twins' performing triumph, Terry and Buddy shower them with kisses. Hostile reporters ask tough questions about the girls' love life ("The Interview"). Terry and Buddy deny any romantic inclinations, leaving the twins to wonder if they will ever find romantic fulfillment ("Who Will Love Me as I Am?").
+
+The second act opens with the Hilton Sisters at the height of their success - a Follies-style production number ("Rare Songbirds on Display"). Daisy's dream of stardom has come true but Violet seems no closer to her dream of finding a husband.
+At a fancy New Year's Eve party, Buddy tries to cheer up Violet and ends up proposing marriage ("New Year's Day"). Afterwards, Terry imagines what it would be like to be alone with Daisy ("Private Conversation").
+In an onstage number ("One Plus One Equals Three"), Buddy, Violet and Daisy issue an upbeat invitation to their wedding. But backstage both Daisy and Buddy separately express doubts as to how the arrangement will work. Jake overhears Buddy and, in an effort to save Violet from seemingly imminent heartbreak, confesses that he has loved her for years ("You Should Be Loved").
+The night before Violet and Buddy's wedding as the grand finale of the Texas Centennial, Daisy is feeling left out. To appease her, Terry suggests going where they could be more-or-less alone together ("Tunnel of Love").
+The big day arrives. Hawkers sell tickets and souvenirs ("Beautiful Day for a Wedding"). But in …
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Side Show (musical)](https://en.wikipedia.org/wiki/Side_Show_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

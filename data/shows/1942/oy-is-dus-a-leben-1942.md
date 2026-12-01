@@ -1,25 +1,262 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320744"
 title: "Oy Is Dus a Leben!"
 slug: "oy-is-dus-a-leben-1942"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1942-10-12"
-closing_date: "1943-02-06"
-preview_date: null
-performances: 139
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Molly Picon Theatre"
-  city: "New York"
-  id: "7321"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1942-10-12"
+  closing: "1943-02-06"
+counts:
+  previews: null
+  performances: 139
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Molly Picon Theatre"
+      city: "New York"
+      start: "1942-10-12"
+      end: "1943-02-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Rosalia"
+      performer: "Anna Appel"
+      person_id: "5481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacob P. Adler"
+      performer: "Boris Auerbach"
+      person_id: "12476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keni Lipzin"
+      performer: "Celia Pearson"
+      person_id: "15729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schlome"
+      performer: "Charles Cohan"
+      person_id: "16098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Achashverosh"
+      performer: "David Lubritzky"
+      person_id: "22011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Picon"
+      performer: "Dora Weissman"
+      person_id: "24556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vaizuso"
+      performer: "Esta Saltzman"
+      person_id: "31728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Refugee Child"
+      performer: "Herbert Cohen"
+      person_id: "46559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Kessler"
+      performer: "Izidor Casher"
+      person_id: "49207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Kay"
+      performer: "Jacob Kalich"
+      person_id: "50880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vaschti"
+      performer: "Jennie Casher"
+      person_id: "54446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Misha"
+      performer: "Leon Gold"
+      person_id: "66213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boris Thomashefsky"
+      performer: "Michael Welinski"
+      person_id: "79284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Molly"
+      performer: "Molly Picon"
+      person_id: "81557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Romanian Policeman"
+      performer: "Morris Friedman"
+      person_id: "81854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chayeh-Sura"
+      performer: "Rebecca Weintraub"
+      person_id: "91910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rebbitzen"
+      performer: "Rosa Greenfield"
+      person_id: "95914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Comedian"
+      performer: "Sam Kasten"
+      person_id: "98120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Refugee Child"
+      performer: "Sam Milman"
+      person_id: "98162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Romanian Policeman"
+      performer: "Samuel Mlanock"
+      person_id: "98392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie Thomashefsky"
+      performer: "Tillie Rabinowitz"
+      person_id: "104914"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Joseph Rumshinsky"
+      person_id: "59981"
+    - department: "music"
+      role: "lyricist"
+      name: "Molly Picon"
+      person_id: "81557"
+    - department: "direction"
+      role: "director"
+      name: "Jacob Kalich"
+      person_id: "50880"
+    - department: "direction"
+      role: "choreographer"
+      name: "Lillian Shapero"
+      person_id: "67536"
+    - department: "design"
+      role: "scenic designer"
+      name: "Harry Gordon Bennett"
+      person_id: "43998"
+  producers:
+    - role: "producer"
+      name: "Edwin A Relkin"
+      person_id: "28419"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Oy Is Dus a Leben!
@@ -34,8 +271,14 @@ sources:
 | Previewed from | — |
 | Closed | 1943-02-06 |
 | Performances | 139 |
-| Theatre | Molly Picon Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Molly Picon Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -54,14 +297,20 @@ sources:
 | Mr. Kay | Jacob Kalich |
 | Mrs. Picon | Dora Weissman |
 | Rebbitzen | Rosa Greenfield |
-| Refugee Child | Herbert Cohen, Sam Milman |
-| Romanian Policeman | Morris Friedman, Samuel Mlanock |
+| Refugee Child | Herbert Cohen |
+| Refugee Child | Sam Milman |
+| Romanian Policeman | Morris Friedman |
+| Romanian Policeman | Samuel Mlanock |
 | Rosalia | Anna Appel |
 | Schlome | Charles Cohan |
 | Vaizuso | Esta Saltzman |
 | Vaschti | Jennie Casher |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -89,24 +338,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Edwin A Relkin |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Jacob Jalich |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

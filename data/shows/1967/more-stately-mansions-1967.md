@@ -1,30 +1,226 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323175"
 title: "More Stately Mansions"
 slug: "more-stately-mansions-1967"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1967-10-31"
-closing_date: "1968-03-02"
-preview_date: null
-performances: 142
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1967-10-31"
+  closing: "1968-03-02"
+counts:
+  previews: null
+  performances: 142
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1967-10-31"
+      end: "1968-03-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Nicholas Gadsby"
+      performer: "Alfred Hinckley"
+      person_id: "2970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon Harford"
+      performer: "Arthur Hill"
+      person_id: "7062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jamie Cregan"
+      performer: "Barry Macollum"
+      person_id: "8564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sara"
+      performer: "Colleen Dewhurst"
+      person_id: "19352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicholas Gadsby"
+      performer: "Fred Stewart"
+      person_id: "36652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nora Melody"
+      performer: "Helen Craig"
+      person_id: "45099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deborah"
+      performer: "Ingrid Bergman"
+      person_id: "48296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sara"
+      performer: "Jacqueline Brookes"
+      person_id: "50931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cato"
+      performer: "John Marriott"
+      person_id: "58068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benjamin Tenard"
+      performer: "Kermit Murdock"
+      person_id: "63557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joel Harford"
+      performer: "Lawrence Linville"
+      person_id: "65343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mickey Maloy"
+      performer: "Vincent Dowling"
+      person_id: "107414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joel Harford"
+      performer: "William Goodwin"
+      person_id: "110697"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "lighting designer"
+      name: "John Harvey"
+      person_id: "57667"
+  producers:
+    - role: "producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "producer (by arrangement with)"
+      name: "Inc. Quinto Productions"
+      person_id: "90607"
+  crew:
+    - role: "stage manager"
+      name: "Alfred Hinckley"
+      person_id: "2970"
+    - role: "production stage manager"
+      name: "William Weaver"
+      person_id: "111687"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "More Stately Mansions"
+  url: "https://en.wikipedia.org/wiki/More_Stately_Mansions"
+  pageid: 8407443
+  match_score: 9
+  summary: "More Stately Mansions is a play by Eugene O'Neill.\nOriginally intended to be part of a nine-play cycle entitled A Tale of Possessors Self-Dispossessed, Mansions was an incomplete rough draft written between 1936 and 1939 that O'Neill did not want posthumously finished or produced. A sequel to A Touch of the Poet, it picks up four years later in 1832 Massachusetts, with Simon Harford, now married to Sara Melody, finding himself the pawn in a battle between his wife and his mother to control him through love.  Played out against the background of an industrial revolution, the struggle ultimately leads to tragedy and despair.\nThe title of the play was derived from the line \"Build thee more stately mansions, O my soul\" in the poem The Chambered Nautilus by Oliver Wendell Holmes.\nAgainst his wishes, O'Neill's widow, Carlotta Monterey, authorized Karl Ragnar Gierow of the Swedish Royal Dramatic Theatre to turn the unfinished work into an acting version. The play had its American premiere at the Ahmanson Theatre in Los Angeles, where it opened as the Center Theatre Group's first production at that theatre on September 12, 1967, in a production by Elliot Martin, with Ingrid Bergman, …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # More Stately Mansions
 
 *Original play · opened 31 October 1967 at the Broadhurst Theatre, New York*
+
+## Summary
+
+More Stately Mansions is a play by Eugene O'Neill.
+Originally intended to be part of a nine-play cycle entitled A Tale of Possessors Self-Dispossessed, Mansions was an incomplete rough draft written between 1936 and 1939 that O'Neill did not want posthumously finished or produced. A sequel to A Touch of the Poet, it picks up four years later in 1832 Massachusetts, with Simon Harford, now married to Sara Melody, finding himself the pawn in a battle between his wife and his mother to control him through love.  Played out against the background of an industrial revolution, the struggle ultimately leads to tragedy and despair.
+The title of the play was derived from the line "Build thee more stately mansions, O my soul" in the poem The Chambered Nautilus by Oliver Wendell Holmes.
+Against his wishes, O'Neill's widow, Carlotta Monterey, authorized Karl Ragnar Gierow of the Swedish Royal Dramatic Theatre to turn the unfinished work into an acting version. The play had its American premiere at the Ahmanson Theatre in Los Angeles, where it opened as the Center Theatre Group's first production at that theatre on September 12, 1967, in a production by Elliot Martin, with Ingrid Bergman, …
 
 ## Run
 
@@ -34,8 +230,14 @@ sources:
 | Previewed from | — |
 | Closed | 1968-03-02 |
 | Performances | 142 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,14 +247,25 @@ sources:
 | Cato | John Marriott |
 | Deborah | Ingrid Bergman |
 | Jamie Cregan | Barry Macollum |
-| Joel Harford | Lawrence Linville, William Goodwin |
+| Joel Harford | William Goodwin |
+| Joel Harford | Lawrence Linville |
 | Mickey Maloy | Vincent Dowling |
-| Nicholas Gadsby | Alfred Hinckley, Fred Stewart |
+| Nicholas Gadsby | Alfred Hinckley |
+| Nicholas Gadsby | Fred Stewart |
 | Nora Melody | Helen Craig |
-| Sara | Colleen Dewhurst, Jacqueline Brookes |
+| Sara | Colleen Dewhurst |
+| Sara | Jacqueline Brookes |
 | Simon Harford | Arthur Hill |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -84,6 +297,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | William Weaver |
 | stage manager | Alfred Hinckley |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -92,17 +309,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production associate | Marjorie Martin |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [More Stately Mansions](https://en.wikipedia.org/wiki/More_Stately_Mansions) (CC BY-SA).

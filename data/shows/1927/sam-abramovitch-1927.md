@@ -1,25 +1,313 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318474"
 title: "Sam Abramovitch"
 slug: "sam-abramovitch-1927"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1927-01-18"
-closing_date: null
-preview_date: null
-performances: 15
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "National Theatre"
-  city: "New York"
-  id: "7050"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-01-18"
+  closing: null
+counts:
+  previews: null
+  performances: 15
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1927-01-18"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ruth"
+      performer: "Adele Ronson"
+      person_id: "1037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Ranke"
+      performer: "Ainsworth Arnold"
+      person_id: "1511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moses Rosenfeld"
+      performer: "Arthur Hohl"
+      person_id: "7067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary"
+      performer: "Charles Adams"
+      person_id: "15880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eli Frankel"
+      performer: "Charles MacLean Savage"
+      person_id: "16676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Orphan Boy"
+      performer: "Charles Walters"
+      person_id: "17119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Well Dressed Woman"
+      performer: "Edna Washburn"
+      person_id: "27576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sloog"
+      performer: "Edward Chodorov"
+      person_id: "27765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Broker"
+      performer: "Ernest Howard"
+      person_id: "31517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commissioner"
+      performer: "Fred J Fairbanks"
+      person_id: "36468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Small Boy"
+      performer: "George Offerman Jr."
+      person_id: "39199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inspector"
+      performer: "Gerald Cornell"
+      person_id: "39859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Jewish Immigrant"
+      performer: "Harry Barker"
+      person_id: "43746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Excluded Man"
+      performer: "John Davis"
+      person_id: "57236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esther"
+      performer: "Julia Cohn"
+      person_id: "60929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Housekeeper"
+      performer: "Kate Morgan"
+      person_id: "62092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Clerk"
+      performer: "Kirk Ames"
+      person_id: "63920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A German Immigrant Woman"
+      performer: "Leah Hanna"
+      person_id: "65493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wolf Joseph"
+      performer: "Lee Kohlmar"
+      person_id: "65643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Italian Immigrant Woman"
+      performer: "Lillian Okun"
+      person_id: "67496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matron"
+      performer: "Marie Offerman"
+      person_id: "73633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fradil"
+      performer: "Mark Adams"
+      person_id: "74554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sara Abramovitch"
+      performer: "Mary Fowler"
+      person_id: "75776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rebecca"
+      performer: "Maud Brooks"
+      person_id: "76851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Abramovitch"
+      performer: "Pedro De Cordoba"
+      person_id: "88433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beryl Aaron"
+      performer: "Richard Abbott"
+      person_id: "92457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Friend of Sam's"
+      performer: "Richard Freeman"
+      person_id: "92734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zmira"
+      performer: "Ruth Chorpenning"
+      person_id: "97099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Fat Immigrant"
+      performer: "Vyvyan Dobbie"
+      person_id: "108306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Landlord"
+      performer: "Will Marsh"
+      person_id: "110007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dixon"
+      performer: "William Frederic"
+      person_id: "110638"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative: []
+  producers:
+    - role: "producer"
+      name: "Anne Nichols"
+      person_id: "5889"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Sam Abramovitch
@@ -34,8 +322,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 15 |
-| Theatre | National Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | National Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -73,7 +367,23 @@ sources:
 | Wolf Joseph | Lee Kohlmar |
 | Zmira | Ruth Chorpenning |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -81,25 +391,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Anne Nichols |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Francois Porche |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

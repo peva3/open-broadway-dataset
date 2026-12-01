@@ -1,25 +1,157 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321406"
 title: "Look, We've Come Through"
 slug: "look-we-ve-come-through-1961"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1961-10-25"
-closing_date: "1961-10-28"
-preview_date: null
-performances: 5
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hudson Theatre"
-  city: "New York"
-  id: "6076"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1961-10-25"
+  closing: "1961-10-28"
+counts:
+  previews: null
+  performances: 5
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hudson Theatre (Broadway)"
+      city: "New York"
+      start: "1961-10-25"
+      end: "1961-10-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Skip"
+      performer: "Burt Reynolds"
+      person_id: "13558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wain Dumke"
+      performer: "Clinton Kimbrough"
+      person_id: "19166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belle Dort"
+      performer: "Collin Wilcox"
+      person_id: "19378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby Kraweig"
+      performer: "Ralph Williams"
+      person_id: "91230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miltie Mizer"
+      performer: "Zack Matalon"
+      person_id: "112491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jennifer Lewison"
+      performer: "Zohra Lampert"
+      person_id: "112624"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Hays"
+      person_id: "21829"
+  producers:
+    - role: "producer (in association with)"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
+    - role: "producer"
+      name: "Frank Prince"
+      person_id: "35865"
+  crew:
+    - role: "stage manager"
+      name: "Ian Cadenhead"
+      person_id: "47901"
+    - role: "production stage manager"
+      name: "Joseph Olney"
+      person_id: "59894"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Look, We've Come Through
@@ -34,8 +166,14 @@ sources:
 | Previewed from | — |
 | Closed | 1961-10-28 |
 | Performances | 5 |
-| Theatre | Hudson Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hudson Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,7 +186,15 @@ sources:
 | Skip | Burt Reynolds |
 | Wain Dumke | Clinton Kimbrough |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -78,23 +224,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Joseph Olney |
 | stage manager | Ian Cadenhead |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Hugh Wheeler |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

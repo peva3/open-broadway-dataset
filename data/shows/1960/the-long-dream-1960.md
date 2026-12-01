@@ -1,25 +1,284 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321367"
 title: "The Long Dream"
 slug: "the-long-dream-1960"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1960-02-17"
-closing_date: "1960-02-20"
-preview_date: null
-performances: 5
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ambassador Theatre"
-  city: "New York"
-  id: "6987"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1960-02-17"
+  closing: "1960-02-20"
+counts:
+  previews: null
+  performances: 5
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "1960-02-17"
+      end: "1960-02-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Rex (Fishbelly) Tucker"
+      performer: "Al Freeman"
+      person_id: "1578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. McWilliams"
+      performer: "Arthur Storch"
+      person_id: "7327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "White Girl"
+      performer: "Barbara Loden"
+      person_id: "8297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Harvey"
+      performer: "Charles McDaniel"
+      person_id: "16719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chris"
+      performer: "Clarence Williams III"
+      person_id: "18666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clem"
+      performer: "Clifton James"
+      person_id: "19130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zeke"
+      performer: "Edward Phifer"
+      person_id: "28207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emma Tucker"
+      performer: "Gertrude Jeannette"
+      person_id: "40269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maude Carter"
+      performer: "Helen Martin"
+      person_id: "45420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gladys"
+      performer: "Isabelle Cooley"
+      person_id: "48972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phil"
+      performer: "James Jeter"
+      person_id: "51715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Clintonville"
+      performer: "Jeannette DuBois"
+      person_id: "54075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Ragland"
+      performer: "John Garth III"
+      person_id: "57534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony"
+      performer: "Josh White Jr."
+      person_id: "60334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vera Mason"
+      performer: "Joya Sherrill"
+      person_id: "60477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tyree Tucker"
+      performer: "Lawrence Winters"
+      person_id: "65409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Clintonville"
+      performer: "Leonard Parker"
+      person_id: "66431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Clintonville"
+      performer: "Marshall Hill"
+      person_id: "74988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Clintonville"
+      performer: "Peggy Pope"
+      person_id: "88664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief of Police Gerald Canley"
+      performer: "R G Armstrong"
+      person_id: "90665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doc Bruce"
+      performer: "Stanley Greene"
+      person_id: "100881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Clintonville"
+      performer: "Sylvia Ray"
+      person_id: "102708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Bowers"
+      performer: "Walter Mason"
+      person_id: "109194"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Pembroke Davenport"
+      person_id: "88741"
+    - department: "direction"
+      role: "director"
+      name: "Lloyd Richards"
+      person_id: "68260"
+    - department: "design"
+      role: "costume designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "scenic designer"
+      name: "Zvi Geyra"
+      person_id: "112654"
+  producers:
+    - role: "producer"
+      name: "Joel W Schenker"
+      person_id: "56628"
+    - role: "producer (in association with)"
+      name: "Inc. October Productions"
+      person_id: "85661"
+  crew:
+    - role: "stage manager"
+      name: "James E Wall"
+      person_id: "51458"
+    - role: "production stage manager"
+      name: "Robert Downing"
+      person_id: "93998"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Long Dream
@@ -34,8 +293,14 @@ sources:
 | Previewed from | — |
 | Closed | 1960-02-20 |
 | Performances | 5 |
-| Theatre | Ambassador Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +308,11 @@ sources:
 | --- | --- |
 | Chief of Police Gerald Canley | R G Armstrong |
 | Chris | Clarence Williams III |
-| Citizen of Clintonville | Jeannette DuBois, Leonard Parker, Marshall Hill, Peggy Pope, Sylvia Ray |
+| Citizen of Clintonville | Sylvia Ray |
+| Citizen of Clintonville | Jeannette DuBois |
+| Citizen of Clintonville | Leonard Parker |
+| Citizen of Clintonville | Marshall Hill |
+| Citizen of Clintonville | Peggy Pope |
 | Clem | Clifton James |
 | Doc Bruce | Stanley Greene |
 | Emma Tucker | Gertrude Jeannette |
@@ -61,7 +330,11 @@ sources:
 | White Girl | Barbara Loden |
 | Zeke | Edward Phifer |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -98,23 +371,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Robert Downing |
 | stage manager | James E Wall |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Ketti Frings |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

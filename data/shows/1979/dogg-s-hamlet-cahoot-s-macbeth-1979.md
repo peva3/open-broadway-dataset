@@ -1,30 +1,206 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323408"
 title: "Dogg's Hamlet, Cahoot's Macbeth"
 slug: "dogg-s-hamlet-cahoot-s-macbeth-1979"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1979-10-03"
-closing_date: "1979-10-28"
-preview_date: null
-performances: 30
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "22 Steps"
-  city: "New York"
-  id: "7333"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1979-10-03"
+  closing: "1979-10-28"
+counts:
+  previews: null
+  performances: 30
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "22 Steps"
+      city: "New York"
+      start: "1979-10-03"
+      end: "1979-10-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Banquo/Cahoot"
+      performer: "Alan Thompson"
+      person_id: "1945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Malcolm"
+      performer: "Ben Gotlieb"
+      person_id: "9191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ophelia"
+      performer: "Davis Hall"
+      person_id: "22465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Easy"
+      performer: "John Challis"
+      person_id: "57106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duncan"
+      performer: "John Straub"
+      person_id: "58619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claudius"
+      performer: "Louis Haslar"
+      person_id: "69115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernardo/Marcellus"
+      performer: "Peter Grayer"
+      person_id: "89188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inspector"
+      performer: "Peter Woodthorpe"
+      person_id: "89486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Ruth Hunt"
+      person_id: "97231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Witch 3"
+      performer: "Sarah Venable"
+      person_id: "98821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fortinbras"
+      performer: "Stephen D Newman"
+      person_id: "101235"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "\"i\" Ed Berman"
+      person_id: "26532"
+    - department: "design"
+      role: "lighting designer"
+      name: "Howard Eaton"
+      person_id: "47395"
+    - department: "design"
+      role: "production designer"
+      name: "Norman Coates"
+      person_id: "85378"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate producer"
+      name: "James Ware"
+      person_id: "52276"
+  crew:
+    - role: "production stage manager"
+      name: "George Allison Elmer"
+      person_id: "38288"
+    - role: "stage manager"
+      name: "\"ii\" Jennifer Smith"
+      person_id: "54607"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Dogg's Hamlet, Cahoot's Macbeth"
+  url: "https://en.wikipedia.org/wiki/Dogg%27s_Hamlet%2C_Cahoot%27s_Macbeth"
+  pageid: 5185971
+  match_score: 9
+  summary: "Dogg's Hamlet, Cahoot's Macbeth are two plays by Tom Stoppard, written to be performed together. This was not the first time that Stoppard had made use of Shakespearean texts in his own plays or even the first time he had used Hamlet although the context is far different from that of his earlier Rosencrantz and Guildenstern Are Dead. Stoppard would return to the theme of artistic dissent against the Communist Party of Czechoslovakia in Rock 'n' Roll.\nIt was performed on Broadway for 28 performances and 2 previews at the 22 Steps opening October 3, 1979 and closing October 28, 1979."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Dogg's Hamlet, Cahoot's Macbeth
 
 *Original play · opened 03 October 1979 at the 22 Steps, New York*
+
+## Summary
+
+Dogg's Hamlet, Cahoot's Macbeth are two plays by Tom Stoppard, written to be performed together. This was not the first time that Stoppard had made use of Shakespearean texts in his own plays or even the first time he had used Hamlet although the context is far different from that of his earlier Rosencrantz and Guildenstern Are Dead. Stoppard would return to the theme of artistic dissent against the Communist Party of Czechoslovakia in Rock 'n' Roll.
+It was performed on Broadway for 28 performances and 2 previews at the 22 Steps opening October 3, 1979 and closing October 28, 1979.
 
 ## Run
 
@@ -34,8 +210,14 @@ sources:
 | Previewed from | — |
 | Closed | 1979-10-28 |
 | Performances | 30 |
-| Theatre | 22 Steps |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | 22 Steps, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +235,15 @@ sources:
 | Ophelia | Davis Hall |
 | Witch 3 | Sarah Venable |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,6 +276,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | George Allison Elmer |
 | stage manager | "ii" Jennifer Smith |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +289,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | public relations | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Paul B Berkowsky |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Dogg's Hamlet, Cahoot's Macbeth](https://en.wikipedia.org/wiki/Dogg%27s_Hamlet%2C_Cahoot%27s_Macbeth) (CC BY-SA).

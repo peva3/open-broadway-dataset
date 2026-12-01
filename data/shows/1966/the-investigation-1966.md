@@ -1,30 +1,311 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321557"
 title: "The Investigation"
 slug: "the-investigation-1966"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1966-10-04"
-closing_date: "1966-12-31"
-preview_date: null
-performances: 103
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ambassador Theatre"
-  city: "New York"
-  id: "6987"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1966-10-04"
+  closing: "1966-12-31"
+counts:
+  previews: null
+  performances: 103
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "1966-10-04"
+      end: "1966-12-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Witness for the Prosecution"
+      performer: "Alice Hirson"
+      person_id: "3306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Curt Dempster"
+      person_id: "20107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Accused"
+      performer: "Dan Priest"
+      person_id: "20726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Accused"
+      performer: "Ferdi Hoffman"
+      person_id: "33661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prosecuting Attorney"
+      performer: "Franklin Cover"
+      person_id: "36160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Accused"
+      performer: "Gordon B Clarke"
+      person_id: "41236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Witness for the Prosecution"
+      performer: "Graham Jarvis"
+      person_id: "41777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Witness for the Accused"
+      performer: "Henry Oliver"
+      person_id: "46308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Accused"
+      performer: "Ivor Francis"
+      person_id: "49162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Witness for the Prosecution"
+      performer: "John Marley"
+      person_id: "58062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Accused"
+      performer: "John Servetnik"
+      person_id: "58533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Defense Attorney"
+      performer: "Leon B Stevens"
+      person_id: "66168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Witness for the Accused"
+      performer: "Leslie Barrett"
+      person_id: "66651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mitchell Jason"
+      person_id: "81198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Accused"
+      performer: "Paul Larson"
+      person_id: "87774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Accused"
+      performer: "Peter Brandon"
+      person_id: "89044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Accused"
+      performer: "Richard Castellano"
+      person_id: "92587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rose Gregorio"
+      person_id: "96120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Accused"
+      performer: "Russell Baker"
+      person_id: "96922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Accused"
+      performer: "Tom Gorman"
+      person_id: "105410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Accused"
+      performer: "Tom Pedi"
+      person_id: "105556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Witness for the Prosecution"
+      performer: "Vivian Nathan"
+      person_id: "108192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Accused"
+      performer: "Wallace Rooney"
+      person_id: "108848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Witness for the Prosecution"
+      performer: "Ward Costello"
+      person_id: "109430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Accused"
+      performer: "Wendell K Phillips"
+      person_id: "109671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge"
+      performer: "Will Hussung"
+      person_id: "109982"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Ulu Grosbard"
+      person_id: "106405"
+    - department: "design"
+      role: "costume designer"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
+    - department: "design"
+      role: "scenic designer"
+      name: "Kert F Lundell"
+      person_id: "63570"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+  producers:
+    - role: "producer"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+  crew:
+    - role: "stage manager"
+      name: "Curt Dempster"
+      person_id: "20107"
+    - role: "production stage manager"
+      name: "Del Hughes"
+      person_id: "22821"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Investigation (play)"
+  url: "https://en.wikipedia.org/wiki/The_Investigation_%28play%29"
+  pageid: 33564732
+  match_score: 10
+  summary: "The Investigation (1965) is a play by German playwright Peter Weiss that depicts the Frankfurt Auschwitz Trials of 1963–1965. It carries the subtitle \"Oratorio in 11 Cantos\". Weiss was an observer at the trials and developed the play partially from the reports of Bernd Naumann. The work premiered on October 19, 1965 on stages in fourteen West and East German cities and at the Royal Shakespeare Company in London. In 1966 the production was presented at the Royal Dramatic Theatre in Stockholm which featured sets and costumes designed by Weiss's wife, Gunilla Palmstierna-Weiss, and was directed by Ingmar Bergman."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Investigation
 
 *Original play · opened 04 October 1966 at the Ambassador Theatre, New York*
+
+## Summary
+
+The Investigation (1965) is a play by German playwright Peter Weiss that depicts the Frankfurt Auschwitz Trials of 1963–1965. It carries the subtitle "Oratorio in 11 Cantos". Weiss was an observer at the trials and developed the play partially from the reports of Bernd Naumann. The work premiered on October 19, 1965 on stages in fourteen West and East German cities and at the Royal Shakespeare Company in London. In 1966 the production was presented at the Royal Dramatic Theatre in Stockholm which featured sets and costumes designed by Weiss's wife, Gunilla Palmstierna-Weiss, and was directed by Ingmar Bergman.
 
 ## Run
 
@@ -34,8 +315,14 @@ sources:
 | Previewed from | — |
 | Closed | 1966-12-31 |
 | Performances | 103 |
-| Theatre | Ambassador Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,13 +330,40 @@ sources:
 | --- | --- |
 | Defense Attorney | Leon B Stevens |
 | Judge | Will Hussung |
-| Performer | Curt Dempster, Mitchell Jason, Rose Gregorio |
+| Performer | Curt Dempster |
+| Performer | Mitchell Jason |
+| Performer | Rose Gregorio |
 | Prosecuting Attorney | Franklin Cover |
-| The Accused | Dan Priest, Ferdi Hoffman, Gordon B Clarke, Ivor Francis, John Servetnik, Paul Larson, Peter Brandon, Richard Castellano, Russell Baker, Tom Gorman, Tom Pedi, Wallace Rooney, Wendell K Phillips |
-| Witness for the Accused | Henry Oliver, Leslie Barrett |
-| Witness for the Prosecution | Alice Hirson, Graham Jarvis, John Marley, Vivian Nathan, Ward Costello |
+| The Accused | Tom Gorman |
+| The Accused | Tom Pedi |
+| The Accused | Wallace Rooney |
+| The Accused | Wendell K Phillips |
+| The Accused | Dan Priest |
+| The Accused | Ferdi Hoffman |
+| The Accused | Gordon B Clarke |
+| The Accused | Ivor Francis |
+| The Accused | John Servetnik |
+| The Accused | Paul Larson |
+| The Accused | Peter Brandon |
+| The Accused | Richard Castellano |
+| The Accused | Russell Baker |
+| Witness for the Accused | Henry Oliver |
+| Witness for the Accused | Leslie Barrett |
+| Witness for the Prosecution | Vivian Nathan |
+| Witness for the Prosecution | Ward Costello |
+| Witness for the Prosecution | Alice Hirson |
+| Witness for the Prosecution | Graham Jarvis |
+| Witness for the Prosecution | John Marley |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,23 +394,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Del Hughes |
 | stage manager | Curt Dempster |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Peter Weiss |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Investigation (play)](https://en.wikipedia.org/wiki/The_Investigation_%28play%29) (CC BY-SA).

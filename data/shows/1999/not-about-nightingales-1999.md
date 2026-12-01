@@ -1,30 +1,401 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311877"
 title: "Not About Nightingales"
 slug: "not-about-nightingales-1999"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1999-02-25"
-closing_date: "1999-06-13"
-preview_date: null
-performances: 125
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Circle in the Square"
-  city: "New York"
-  id: "5230"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1999-02-25"
+  closing: "1999-06-13"
+counts:
+  previews: null
+  performances: 125
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Circle in the Square (Broadway)"
+      city: "New York"
+      start: "1999-02-25"
+      end: "1999-06-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Joe"
+      performer: "Alex Giannini"
+      person_id: "2489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Convict"
+      performer: "Bruce Kirkpatrick"
+      person_id: "13199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Convict"
+      performer: "Chico Andrade"
+      person_id: "17604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bert \"Boss\" Whalen"
+      performer: "Corin Redgrave"
+      person_id: "19761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "Daniel Freedom Stewart"
+      person_id: "20924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oliver Armsted"
+      performer: "Dion Graham"
+      person_id: "23625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Allison"
+      performer: "Finbar Lynch"
+      person_id: "33763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Convict"
+      performer: "Gregory Simmons"
+      person_id: "42011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McBurney"
+      performer: "JP Linton"
+      person_id: "49971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butch O'Fallon"
+      performer: "James Black"
+      person_id: "51224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shapiro"
+      performer: "Joel Leffert"
+      person_id: "56592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Queen"
+      performer: "Jude Akuwudike"
+      person_id: "60648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeremy Trout"
+      performer: "Mark Dexter"
+      person_id: "74615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice of the Lorelei"
+      performer: "Mark Heenehan"
+      person_id: "74660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Bristol"
+      performer: "Matthew Floyd Miller"
+      person_id: "76691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butch O'Fallon"
+      performer: "Michael Pemberton"
+      person_id: "79057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Hooker"
+      performer: "Noble Shropshire"
+      person_id: "85069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Krause"
+      performer: "Philip Anthony"
+      person_id: "89653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schultz"
+      performer: "Richard Ziman"
+      person_id: "93283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Bristol"
+      performer: "Sandra Searles Dickinson"
+      person_id: "98512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eva Crane"
+      performer: "Sherri Parker Lee"
+      person_id: "99806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Bristol"
+      performer: "Tina Benko"
+      person_id: "105120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom"
+      performer: "Tom Hodgkins"
+      person_id: "105443"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Steven Edis"
+      person_id: "101642"
+    - department: "direction"
+      role: "fight director"
+      name: "Malcom Ranson"
+      person_id: "71795"
+    - department: "direction"
+      role: "associate director"
+      name: "Stephen Rayne"
+      person_id: "101381"
+    - department: "direction"
+      role: "director"
+      name: "Trevor Nunn"
+      person_id: "106147"
+    - department: "design"
+      role: "lighting designer"
+      name: "Chris Parry"
+      person_id: "17754"
+    - department: "design"
+      role: "sound designer"
+      name: "Christopher Shutt"
+      person_id: "18150"
+    - department: "design"
+      role: "costume designer"
+      name: "Karyl Newman"
+      person_id: "61960"
+    - department: "design"
+      role: "scenic designer"
+      name: "Richard Hoover"
+      person_id: "92827"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Marsha Garces Williams"
+      person_id: "74943"
+    - role: "associate producer"
+      name: "Phyllis Wattis"
+      person_id: "90118"
+  crew:
+    - role: "production stage manager"
+      name: "Michael Brunner"
+      person_id: "78496"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1999-02-14"
+  last_week: "1999-06-13"
+  weeks: 18
+  total_gross: 2465086
+  total_attendance: 59027
+  total_performances: 125
+  average_ticket: 41.76
+  average_capacity_pct: 76.1
+  best_week: "1999-03-21"
+  best_week_gross: 171656
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1999-02-14"
+      gross: 32239
+      attendance: 828
+      capacity_pct: 73.8
+      performances: 0
+    - week: "1999-02-21"
+      gross: 84999
+      attendance: 2362
+      capacity_pct: 52.63
+      performances: 0
+    - week: "1999-02-28"
+      gross: 101430
+      attendance: 2309
+      capacity_pct: 51.45
+      performances: 5
+    - week: "1999-03-07"
+      gross: 134515
+      attendance: 2844
+      capacity_pct: 63.37
+      performances: 8
+    - week: "1999-03-14"
+      gross: 166608
+      attendance: 3670
+      capacity_pct: 81.77
+      performances: 8
+    - week: "1999-03-21"
+      gross: 171656
+      attendance: 3747
+      capacity_pct: 83.49
+      performances: 8
+    - week: "1999-03-28"
+      gross: 171041
+      attendance: 3881
+      capacity_pct: 86.48
+      performances: 8
+    - week: "1999-04-04"
+      gross: 137820
+      attendance: 3227
+      capacity_pct: 71.9
+      performances: 8
+    - week: "1999-04-11"
+      gross: 138789
+      attendance: 3584
+      capacity_pct: 79.86
+      performances: 8
+    - week: "1999-04-18"
+      gross: 143174
+      attendance: 3332
+      capacity_pct: 74.24
+      performances: 8
+    - week: "1999-04-25"
+      gross: 138609
+      attendance: 3250
+      capacity_pct: 72.42
+      performances: 8
+    - week: "1999-05-02"
+      gross: 135499
+      attendance: 3177
+      capacity_pct: 70.79
+      performances: 8
+    - week: "1999-05-09"
+      gross: 149174
+      attendance: 3425
+      capacity_pct: 76.31
+      performances: 8
+    - week: "1999-05-16"
+      gross: 168564
+      attendance: 4169
+      capacity_pct: 92.89
+      performances: 8
+    - week: "1999-05-23"
+      gross: 152641
+      attendance: 3936
+      capacity_pct: 87.7
+      performances: 8
+    - week: "1999-05-30"
+      gross: 143933
+      attendance: 3713
+      capacity_pct: 82.73
+      performances: 8
+    - week: "1999-06-06"
+      gross: 128604
+      attendance: 3298
+      capacity_pct: 73.48
+      performances: 8
+    - week: "1999-06-13"
+      gross: 165791
+      attendance: 4275
+      capacity_pct: 95.25
+      performances: 8
+wikipedia:
+  title: "Not About Nightingales"
+  url: "https://en.wikipedia.org/wiki/Not_About_Nightingales"
+  pageid: 14012645
+  match_score: 4
+  summary: "Not About Nightingales is a three-act play by Tennessee Williams. He wrote the play late in 1938, after reading in a newspaper about striking inmates of a Holmesburg, Pennsylvania prison in August 1938, who had been placed in \"an isolation unit lined with radiators, where four died from temperatures approaching 150 degrees.\".\nThe play focuses on a group of inmates who go on a hunger strike. There is also a love story, with the characters Eva, the new secretary at the prison, and Jim, a handsome inmate who works for the warden and is trying to get out on parole.\nIn February 1939, Williams submitted the play to the Group Theatre in New York City, but they rejected it. Not About Nightingales remained unperformed and unpublished until the late 1990s when Vanessa Redgrave made it her personal mission to track the play down. It had its world premiere at the Alley Theatre in Houston in 1998 and was published the same year by New Directions, with a foreword by Redgrave."
+  plot: "The play begins outside the warden's office with Eva Crane and Mrs. Bristol. Eva is there for a job interview as the new secretary for the Warden, while Mrs. Bristol is here to give her son Sailor Jack some baked goods she made just for him.\nMoments after the scene begins, Jim walks through towards the warden's office and informs the women that the warden is out inspecting the grounds, and may not be back for a while. Mrs. Bristol can't stay and leaves the food on the warden's desk.\nWarden Whalen enters in an unannounced, brash way. He is a short, fat, yet powerful man with a presence. Eva begins to beg him for a job; however the warden doesn't want to hear it, saying \"A business executive is not interested in your personal misfortunes.\" In the end, after careful consideration, he gives Eva the job.\nMeanwhile, Jim is being escorted back to his cell. Jim is a convict who helps out the Warden during the day. He enjoys the job because it gets him out of his cell all day. At nights when he returns, his cellmates are constantly calling him names such as Allison and Canary Bird. Some of the notable supporting characters introduced are Butch, the unofficial leader among the inmates; Queen, a gay convict who's not all that smart; and Ollie, a smart black convict who's well respected by all the inmates.\nThe next morning, Mrs. Bristol returns to see the warden and this time she had brought more food for her son. She explains how she hasn't heard from her son in a while and is getting worried. The warden explains, in a coarse manner, that her son had gone insane and had to be killed.\nThe next day, Eva talks to Jim and asks him about the eating conditions at the prison. Jim says the food is terrible; however the warden enters, and says that the food is fine. In an effort to put Jim back in line he tells the story to Eva about when Jim first got to the prison and how he had to whip him for 14 straight days to try to break through his rough exterior. This story is too much for Eva, and she ends up fainting at the end of the scene.\nDown in the prison, the prisoners begin to get pains in their stomachs and have a hard time getting to sleep. Butch says that it's the poor food they are served everyday that is causing their pain, and suggests that they all go on a hunger strike. The men, all in pain, agree to the idea. Jim re-enters the prison and tells the men to hold off on the hunger-strike as he feels with his upcoming parole he can \"tear down the walls of this prison\".\nThe men agree and say they will hold off for a little longer, and instead go to dinner and cause a small prison riot. By doing so, they have all earned time in \"the hole.\"\nBack upstairs, Eva is working with the warden alone in his office. The warden begins asking personal questions toward Eva and also starts being suggestive, even asking her to \"come into the closet with him.\" Before anything can happen, Jim walks in with a report about the prisoners in \"the hole,\" even bringing them up to see him. After talking to them all, the warden decides they all need more time and he sends them back. Ollie, however, loses himself and doesn't want to go back; instead he rams his head into a wall and kills himself.\nWord reaches the prisoners and at this moment they can't take it anymore. They are fed up with everything that is going on at the prison and begin their hunger strike.\n\nThe act begins with the Warden talking with the Prisons Chaplain, who is concerned about how the Warden is treating his prisoners. The Warden expresses his \"my way or the highway\" attitude toward the Chaplain. The Chaplain, not in agreement with the Warden's methods, decides to quit.\nOut in the waiting room, life in the prison is getting restless, due in part of the hunger strike. Eva is answering phone calls left and right, while showing signs of stress during the process.\nJim enters with a bloody arm. He tells her that he walked too close to one of the cages and one of the inmate's grabbed hold of him. Jim …"
+  awards_text: "Tony Awards\n\nTony Award for Best Play\nTony Award for Best Performance by a Leading Actor in a Play (Corin Redgrave)\nTony Award for Best Performance by a Featured Actor in a Play (Finbar Lynch)\nTony Award for Best Scenic Design (Richard Hoover) Winner\nTony Award for Best Lighting Design (Chris Parry)\nTony Award for Best Direction of a Play (Trevor Nunn)\nDrama Desk Awards\n\nOutstanding Play\nOutstanding Actor in a Play (Finbar Lynch, Corin Redgrave)\nOutstanding Featured Actor in a Play (James Black)\nOutstanding Director of a Play (Trevor Nunn) Winner\nOutstanding Set Design of a Play (Richard Hoover) Winner\nOutstanding Lighting Design (Chris Parry) Winner\nOutstanding Sound Design (Christopher Shutt) Winner\nOutstanding Music in a Play (Steven Edis)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Not About Nightingales
 
 *Original production · opened 25 February 1999 at the Circle in the Square (Broadway), New York*
+
+## Summary
+
+Not About Nightingales is a three-act play by Tennessee Williams. He wrote the play late in 1938, after reading in a newspaper about striking inmates of a Holmesburg, Pennsylvania prison in August 1938, who had been placed in "an isolation unit lined with radiators, where four died from temperatures approaching 150 degrees.".
+The play focuses on a group of inmates who go on a hunger strike. There is also a love story, with the characters Eva, the new secretary at the prison, and Jim, a handsome inmate who works for the warden and is trying to get out on parole.
+In February 1939, Williams submitted the play to the Group Theatre in New York City, but they rejected it. Not About Nightingales remained unperformed and unpublished until the late 1990s when Vanessa Redgrave made it her personal mission to track the play down. It had its world premiere at the Alley Theatre in Houston in 1998 and was published the same year by New Directions, with a foreword by Redgrave.
 
 ## Run
 
@@ -34,16 +405,25 @@ sources:
 | Previewed from | — |
 | Closed | 1999-06-13 |
 | Performances | 125 |
-| Theatre | Circle in the Square (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Circle in the Square (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Bert "Boss" Whalen | Corin Redgrave |
-| Butch O'Fallon | James Black, Michael Pemberton |
-| Convict | Bruce Kirkpatrick, Chico Andrade, Gregory Simmons |
+| Butch O'Fallon | James Black |
+| Butch O'Fallon | Michael Pemberton |
+| Convict | Bruce Kirkpatrick |
+| Convict | Chico Andrade |
+| Convict | Gregory Simmons |
 | Eva Crane | Sherri Parker Lee |
 | Guard | Daniel Freedom Stewart |
 | Jack Bristol | Matthew Floyd Miller |
@@ -52,7 +432,8 @@ sources:
 | Joe | Alex Giannini |
 | Krause | Philip Anthony |
 | McBurney | JP Linton |
-| Mrs. Bristol | Sandra Searles Dickinson, Tina Benko |
+| Mrs. Bristol | Tina Benko |
+| Mrs. Bristol | Sandra Searles Dickinson |
 | Oliver Armsted | Dion Graham |
 | Reverend Hooker | Noble Shropshire |
 | Schultz | Richard Ziman |
@@ -61,7 +442,11 @@ sources:
 | Tom | Tom Hodgkins |
 | Voice of the Lorelei | Mark Heenehan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -105,6 +490,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Michael Brunner |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -112,17 +501,60 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Tennessee Williams |
 | technical supervisor | Aurora Productions |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 18 |
+| First report | 1999-02-14 |
+| Last report | 1999-06-13 |
+| Total gross | $2,465,086 |
+| Paid attendance | 59,027 |
+| Reported performances | 125 |
+| Average ticket | $41.76 |
+| Average capacity | 76.1% |
+| Best week | 1999-03-21 · $171,656 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play begins outside the warden's office with Eva Crane and Mrs. Bristol. Eva is there for a job interview as the new secretary for the Warden, while Mrs. Bristol is here to give her son Sailor Jack some baked goods she made just for him.
+Moments after the scene begins, Jim walks through towards the warden's office and informs the women that the warden is out inspecting the grounds, and may not be back for a while. Mrs. Bristol can't stay and leaves the food on the warden's desk.
+Warden Whalen enters in an unannounced, brash way. He is a short, fat, yet powerful man with a presence. Eva begins to beg him for a job; however the warden doesn't want to hear it, saying "A business executive is not interested in your personal misfortunes." In the end, after careful consideration, he gives Eva the job.
+Meanwhile, Jim is being escorted back to his cell. Jim is a convict who helps out the Warden during the day. He enjoys the job because it gets him out of his cell all day. At nights when he returns, his cellmates are constantly calling him names such as Allison and Canary Bird. Some of the notable supporting characters introduced are Butch, the unofficial leader among the inmates; Queen, a gay convict who's not all that smart; and Ollie, a smart black convict who's well respected by all the inmates.
+The next morning, Mrs. Bristol returns to see the warden and this time she had brought more food for her son. She explains how she hasn't heard from her son in a while and is getting worried. The warden explains, in a coarse manner, that her son had gone insane and had to be killed.
+The next day, Eva talks to Jim and asks him about the eating conditions at the prison. Jim says the food is terrible; however the warden enters, and says that the food is fine. In an effort to put Jim back in line he tells the story to Eva about when Jim first got to the prison and how he had to whip him for 14 straight days to try to break through his rough exterior. This story is too much for Eva, and she ends up fainting at the end of the scene.
+Down in the prison, the prisoners begin to get pains in their stomachs and have a hard time getting to sleep. Butch says that it's the poor food they are served everyday that is causing their pain, and suggests that they all go on a hunger strike. The men, all in pain, agree to the idea. Jim re-enters the prison and tells the men to hold off on the hunger-strike as he feels with his upcoming parole he can "tear down the walls of this prison".
+The men agree and say they will hold off for a little longer, and instead go to dinner and cause a small prison riot. By doing so, they have all earned time in "the hole."
+Back upstairs, Eva is working with the warden alone in his office. The warden begins asking personal questions toward Eva and also starts being suggestive, even asking her to "come into the closet with him." Before anything can happen, Jim walks in with a report about the prisoners in "the hole," even bringing them up to see him. After talking to them all, the warden decides they all need more time and he sends them back. Ollie, however, loses himself and doesn't want to go back; instead he rams his head into a wall and kills himself.
+Word reaches the prisoners and at this moment they can't take it anymore. They are fed up with everything that is going on at the prison and begin their hunger strike.
+
+The act begins with the Warden talking with the Prisons Chaplain, who is concerned about how the Warden is treating his prisoners. The Warden expresses his "my way or the highway" attitude toward the Chaplain. The Chaplain, not in agreement with the Warden's methods, decides to quit.
+Out in the waiting room, life in the prison is getting restless, due in part of the hunger strike. Eva is answering phone calls left and right, while showing signs of stress during the process.
+Jim enters with a bloody arm. He tells her that he walked too close to one of the cages and one of the inmate's grabbed hold of him. Jim …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Not About Nightingales](https://en.wikipedia.org/wiki/Not_About_Nightingales) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

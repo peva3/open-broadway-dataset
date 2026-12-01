@@ -1,30 +1,147 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322103"
 title: "Tiny Alice"
 slug: "tiny-alice-1969"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1969-09-29"
-closing_date: "1969-10-25"
-preview_date: null
-performances: 10
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "ANTA Washington Square Theatre"
-  city: "New York"
-  id: "5387"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1969-09-29"
+  closing: "1969-10-25"
+counts:
+  previews: null
+  performances: 10
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "ANTA Washington Square Theatre"
+      city: "New York"
+      start: "1969-09-29"
+      end: "1969-10-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Harry Frazier"
+      person_id: "43974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Paul Shenar"
+      person_id: "87980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Philip Kerr"
+      person_id: "89758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ray Reinhardt"
+      person_id: "91604"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "William Ball"
+      person_id: "110220"
+    - department: "design"
+      role: "lighting designer"
+      name: "John McLain"
+      person_id: "58126"
+    - department: "design"
+      role: "scenic designer"
+      name: "Stuart Wurtzel"
+      person_id: "101883"
+  producers:
+    - role: "producer"
+      name: "Jean Dalrymple"
+      person_id: "53503"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Tiny Alice"
+  url: "https://en.wikipedia.org/wiki/Tiny_Alice"
+  pageid: 11993728
+  match_score: 7
+  summary: "Tiny Alice is a three-act play written by Edward Albee that premiered on Broadway at the Billy Rose Theatre in 1964."
+  plot: "Powerful widow Miss Alice and her lawyer offer a generous grant to the church on the condition that the cardinal's naïve secretary be used as a liaison. The play is Edward Albee's look at the corruption involved in mixing religion and money. Julian is the lay brother who is sent to live with \"Miss Alice\".\nMiss Alice, her lawyer, and her butler are \"representatives of the unseen Tiny Alice, who resides in an altar-like 18-foot model of Miss Alice's baronial mansion.\""
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Tiny Alice
 
 *Revival play · opened 29 September 1969 at the ANTA Washington Square Theatre, New York*
+
+## Summary
+
+Tiny Alice is a three-act play written by Edward Albee that premiered on Broadway at the Billy Rose Theatre in 1964.
 
 ## Run
 
@@ -34,16 +151,33 @@ sources:
 | Previewed from | — |
 | Closed | 1969-10-25 |
 | Performances | 10 |
-| Theatre | ANTA Washington Square Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | ANTA Washington Square Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Harry Frazier, Paul Shenar, Philip Kerr, Ray Reinhardt |
+| Performer | Harry Frazier |
+| Performer | Paul Shenar |
+| Performer | Philip Kerr |
+| Performer | Ray Reinhardt |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -64,24 +198,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Jean Dalrymple |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Edward Albee |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Powerful widow Miss Alice and her lawyer offer a generous grant to the church on the condition that the cardinal's naïve secretary be used as a liaison. The play is Edward Albee's look at the corruption involved in mixing religion and money. Julian is the lay brother who is sent to live with "Miss Alice".
+Miss Alice, her lawyer, and her butler are "representatives of the unseen Tiny Alice, who resides in an altar-like 18-foot model of Miss Alice's baronial mansion."
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Tiny Alice](https://en.wikipedia.org/wiki/Tiny_Alice) (CC BY-SA).

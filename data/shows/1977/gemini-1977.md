@@ -1,30 +1,210 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323748"
 title: "Gemini"
 slug: "gemini-1977"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1977-05-21"
-closing_date: "1981-09-06"
-preview_date: null
-performances: 1819
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Little Theatre"
-  city: "New York"
-  id: "7027"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1977-05-21"
+  closing: "1981-09-06"
+counts:
+  previews: null
+  performances: 1819
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Little Theatre"
+      city: "New York"
+      start: "1977-05-21"
+      end: "1981-09-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lucille Pompi"
+      performer: "Anne DeSalvo"
+      person_id: "5800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judith Hastings"
+      performer: "Carol Potter"
+      person_id: "14802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fran Geminiani"
+      performer: "Danny Aiello"
+      person_id: "21141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herschel Weinberger"
+      performer: "Jeff Daniels"
+      person_id: "54162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bunny Weinberger"
+      performer: "Jessica James"
+      person_id: "55172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herschel Weinberger"
+      performer: "Jonathan Hadary"
+      person_id: "59144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bunny Weinberger"
+      performer: "Maralyn Dossey"
+      person_id: "71967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Randy Hastings"
+      performer: "Reed Birney"
+      person_id: "91940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fran Geminiani"
+      performer: "Richard Boccelli"
+      person_id: "92535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francis Geminiani"
+      performer: "Robert Picardo"
+      person_id: "94666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judith Hastings"
+      performer: "Stephanie Musnick"
+      person_id: "101158"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Peter Mark Schifter"
+      person_id: "89317"
+    - department: "design"
+      role: "sound designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "Christopher Nowak"
+      person_id: "18128"
+    - department: "design"
+      role: "costume designer"
+      name: "Ernest Allen Smith"
+      person_id: "31441"
+    - department: "design"
+      role: "hair designer"
+      name: "Jose Anselmi"
+      person_id: "59298"
+    - department: "design"
+      role: "lighting designer"
+      name: "Larry Crimmins"
+      person_id: "64670"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "assistant stage manager"
+      name: "Michael K Klingher"
+      person_id: "78825"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Gemini (play)"
+  url: "https://en.wikipedia.org/wiki/Gemini_%28play%29"
+  pageid: 9465260
+  match_score: 11
+  summary: "Gemini is a 1976 American play by Albert Innaurato that became the fourth longest-running non-musical play in Broadway history."
+  plot: "Set in the backyard of a blue-collar neighborhood in South Philadelphia early in the summer of 1973, the comedy-drama focuses on the 21st birthday celebration of Harvard student Francis Geminiani. In attendance are his divorced father Fran and Fran's widowed girlfriend Lucille, next-door neighbor Bunny Weinberger and her overweight son Herschel, and Francis' classmates, the wealthy WASP Hastings siblings; Judith (who seeks romance with Francis) and Randy (the object of Francis' unexpressed affection), who have arrived unexpectedly, much to their friend's dismay. All are dysfunctional to varying degrees, and the interactions among them provide the play with its comic and dramatic moments."
+  awards_text: "1977 Off-Broadway\nObie Award\nAnne DeSalvo – performance – winner\nDanny Aiello- performance – winner\nAlbert Innaurato – playwriting – winner\n1977 Broadway\nDrama Desk Award for Outstanding New American Play – nomination"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Gemini
 
 *Original play · opened 21 May 1977 at the Little Theatre, New York*
+
+## Summary
+
+Gemini is a 1976 American play by Albert Innaurato that became the fourth longest-running non-musical play in Broadway history.
 
 ## Run
 
@@ -34,22 +214,40 @@ sources:
 | Previewed from | — |
 | Closed | 1981-09-06 |
 | Performances | 1,819 |
-| Theatre | Little Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Little Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Bunny Weinberger | Jessica James, Maralyn Dossey |
-| Fran Geminiani | Danny Aiello, Richard Boccelli |
+| Bunny Weinberger | Jessica James |
+| Bunny Weinberger | Maralyn Dossey |
+| Fran Geminiani | Danny Aiello |
+| Fran Geminiani | Richard Boccelli |
 | Francis Geminiani | Robert Picardo |
-| Herschel Weinberger | Jeff Daniels, Jonathan Hadary |
-| Judith Hastings | Carol Potter, Stephanie Musnick |
+| Herschel Weinberger | Jeff Daniels |
+| Herschel Weinberger | Jonathan Hadary |
+| Judith Hastings | Stephanie Musnick |
+| Judith Hastings | Carol Potter |
 | Lucille Pompi | Anne DeSalvo |
 | Randy Hastings | Reed Birney |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,6 +283,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | assistant stage manager | Michael K Klingher |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -94,17 +296,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Ken Howard |
 | production supervisor | Fred Reinglas |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Set in the backyard of a blue-collar neighborhood in South Philadelphia early in the summer of 1973, the comedy-drama focuses on the 21st birthday celebration of Harvard student Francis Geminiani. In attendance are his divorced father Fran and Fran's widowed girlfriend Lucille, next-door neighbor Bunny Weinberger and her overweight son Herschel, and Francis' classmates, the wealthy WASP Hastings siblings; Judith (who seeks romance with Francis) and Randy (the object of Francis' unexpressed affection), who have arrived unexpectedly, much to their friend's dismay. All are dysfunctional to varying degrees, and the interactions among them provide the play with its comic and dramatic moments.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Gemini (play)](https://en.wikipedia.org/wiki/Gemini_%28play%29) (CC BY-SA).

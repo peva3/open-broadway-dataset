@@ -1,25 +1,364 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320058"
 title: "Ballet Moderne"
 slug: "ballet-moderne-1928"
+aliases: []
 show_type: "special"
 production_type: "original"
-opening_date: "1928-04-09"
-closing_date: "1928-04-21"
-preview_date: null
-performances: 14
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Gallo Opera House"
-  city: "New York"
-  id: "7016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1928-04-09"
+  closing: "1928-04-21"
+counts:
+  previews: null
+  performances: 14
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Gallo Opera House"
+      city: "New York"
+      start: "1928-04-09"
+      end: "1928-04-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Alexandre Gavrilov"
+      person_id: "2779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Anne Denny"
+      person_id: "5802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Anthony J Sansome"
+      person_id: "6190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bogden Ganjoulevich"
+      person_id: "12364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Charlotte Saks"
+      person_id: "17370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Demetrios Vilan"
+      person_id: "22914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Diane Hubert"
+      person_id: "23383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Emily Day"
+      person_id: "30683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Emily T Oppa"
+      person_id: "30794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ethel Sa er"
+      person_id: "32182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Francesca de Cotelet"
+      person_id: "34922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "George Ganjoulevich"
+      person_id: "38765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Geraldine Spencer"
+      person_id: "40011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gwendolyn Bennett"
+      person_id: "42429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jimmy Pendleton"
+      person_id: "55692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Abbott"
+      person_id: "56733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leila Laney"
+      person_id: "65847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lelia Lang"
+      person_id: "65902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lucille Laniere"
+      person_id: "69903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Margaret Rutherford"
+      person_id: "72633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marjorie White"
+      person_id: "74520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michel Fedorin"
+      person_id: "79340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nellie Savage"
+      person_id: "84349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nesta Glynn"
+      person_id: "84427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nicholas Roodsen"
+      person_id: "84608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Oleg Boutsilo"
+      person_id: "85709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Paul Novitsky"
+      person_id: "87877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rene Crandall"
+      person_id: "92148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rita Glynde"
+      person_id: "93477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Gorham"
+      person_id: "94163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sada Ter Oganov"
+      person_id: "97751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Serge Abagoff"
+      person_id: "99278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sven Larsen"
+      person_id: "102424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Urey Orlin"
+      person_id: "106453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Virgil Goudy"
+      person_id: "107767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Dollar"
+      person_id: "110506"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Arthur Gutman"
+      person_id: "7037"
+    - department: "direction"
+      role: "choreographer"
+      name: "Alexandre Gavrilov"
+      person_id: "2779"
+    - department: "direction"
+      role: "director"
+      name: "Serge Nadejdin"
+      person_id: "99287"
+    - department: "design"
+      role: "costume designer"
+      name: "Alexis Vasilchikov"
+      person_id: "2823"
+    - department: "design"
+      role: "scenic designer"
+      name: "Dunkel Saulter Studio"
+      person_id: "25943"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Ballet Moderne
@@ -34,16 +373,61 @@ sources:
 | Previewed from | — |
 | Closed | 1928-04-21 |
 | Performances | 14 |
-| Theatre | Gallo Opera House |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Gallo Opera House, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Alexandre Gavrilov, Anne Denny, Anthony J Sansome, Bogden Ganjoulevich, Charlotte Saks, Demetrios Vilan, Diane Hubert, Emily Day, Emily T Oppa, Ethel Sa er, Francesca de Cotelet, George Ganjoulevich, Geraldine Spencer, Gwendolyn Bennett, Jimmy Pendleton, John Abbott, Leila Laney, Lelia Lang, Lucille Laniere, Margaret Rutherford, Marjorie White, Michel Fedorin, Nellie Savage, Nesta Glynn, Nicholas Roodsen, Oleg Boutsilo, Paul Novitsky, Rene Crandall, Rita Glynde, Robert Gorham, Sada Ter Oganov, Serge Abagoff, Sven Larsen, Urey Orlin, Virgil Goudy, William Dollar |
+| Performer | Sven Larsen |
+| Performer | Urey Orlin |
+| Performer | Virgil Goudy |
+| Performer | William Dollar |
+| Performer | Bogden Ganjoulevich |
+| Performer | Charlotte Saks |
+| Performer | Demetrios Vilan |
+| Performer | Diane Hubert |
+| Performer | Alexandre Gavrilov |
+| Performer | Emily Day |
+| Performer | Emily T Oppa |
+| Performer | Ethel Sa er |
+| Performer | Francesca de Cotelet |
+| Performer | George Ganjoulevich |
+| Performer | Geraldine Spencer |
+| Performer | Gwendolyn Bennett |
+| Performer | Jimmy Pendleton |
+| Performer | John Abbott |
+| Performer | Anne Denny |
+| Performer | Anthony J Sansome |
+| Performer | Leila Laney |
+| Performer | Lelia Lang |
+| Performer | Lucille Laniere |
+| Performer | Margaret Rutherford |
+| Performer | Marjorie White |
+| Performer | Michel Fedorin |
+| Performer | Nellie Savage |
+| Performer | Nesta Glynn |
+| Performer | Nicholas Roodsen |
+| Performer | Oleg Boutsilo |
+| Performer | Paul Novitsky |
+| Performer | Rene Crandall |
+| Performer | Rita Glynde |
+| Performer | Robert Gorham |
+| Performer | Sada Ter Oganov |
+| Performer | Serge Abagoff |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -65,18 +449,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | costume designer | Alexis Vasilchikov |
 | scenic designer | Dunkel Saulter Studio |
 
-## Data gaps
+## Producing and Management
 
-- No preview date recorded.
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

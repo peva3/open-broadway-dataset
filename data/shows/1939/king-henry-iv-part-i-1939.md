@@ -1,25 +1,316 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316894"
 title: "King Henry IV, Part I"
 slug: "king-henry-iv-part-i-1939"
+aliases: []
 show_type: "play"
 production_type: null
-opening_date: "1939-01-30"
-closing_date: null
-preview_date: null
-performances: 74
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "St. James Theatre"
-  city: "New York"
-  id: "5077"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1939-01-30"
+  closing: null
+counts:
+  previews: null
+  performances: 74
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "St. James Theatre (Broadway)"
+      city: "New York"
+      start: "1939-01-30"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Alex Nicol"
+      person_id: "2529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Westmoreland"
+      performer: "Alexander Scourby"
+      person_id: "2696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Carrier"
+      performer: "Alfred Paschall"
+      person_id: "3027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Mortimer"
+      performer: "Carmen Mathews"
+      person_id: "14632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles Bowden"
+      person_id: "15994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Northumberland"
+      performer: "Charles Dalton"
+      person_id: "16147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gadshill"
+      performer: "Donald Arbury"
+      person_id: "24164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Walter Blunt"
+      performer: "Donald Cameron"
+      person_id: "24197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Worcester"
+      performer: "Donald Randolph"
+      person_id: "24356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry, Prince of Wales"
+      performer: "Edmond O'Brien"
+      person_id: "27262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Poins"
+      performer: "Emmett Rogers"
+      person_id: "30968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Feeble"
+      performer: "Everett Ripley"
+      person_id: "33074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wart"
+      performer: "Frederic Carney"
+      person_id: "36784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Justice Shallow"
+      performer: "George Graham"
+      person_id: "38803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page"
+      performer: "George Keane"
+      person_id: "38956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Henry IV"
+      performer: "Henry Edwards"
+      person_id: "46107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Justice Silence"
+      performer: "Henry Jones"
+      person_id: "46209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mistress Quickly"
+      performer: "Irene Tedrow"
+      person_id: "48563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Richard Vernon"
+      performer: "John Kennedy"
+      person_id: "57874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Percy"
+      performer: "Mady Christians"
+      person_id: "71499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir John Falstaff"
+      performer: "Maurice Evans"
+      person_id: "77141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mouldy"
+      performer: "Maury Tuckerman"
+      person_id: "77277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bardolph"
+      performer: "Reynolds Evans"
+      person_id: "92347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Carrier"
+      performer: "Rhys Williams"
+      person_id: "92400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Janaver"
+      person_id: "92853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Brooks"
+      person_id: "93806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archibald"
+      performer: "Sydney Smith"
+      person_id: "102578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Percy"
+      performer: "Wesley Addy"
+      person_id: "109740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John of Lancaster"
+      performer: "William Prince"
+      person_id: "111336"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Rupert Graves"
+      person_id: "96876"
+    - department: "direction"
+      role: "director"
+      name: "Margaret Webster"
+      person_id: "72713"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Ffolkes"
+      person_id: "21728"
+  producers:
+    - role: "producer"
+      name: "Maurice Evans"
+      person_id: "77141"
+  crew:
+    - role: "general stage manager"
+      name: "Edward P Dimond"
+      person_id: "28188"
+    - role: "assistant stage manager"
+      name: "Rhys Williams"
+      person_id: "92400"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # King Henry IV, Part I
@@ -34,8 +325,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 74 |
-| Theatre | St. James Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | St. James Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +343,10 @@ sources:
 | Earl of Northumberland | Charles Dalton |
 | Earl of Westmoreland | Alexander Scourby |
 | Earl of Worcester | Donald Randolph |
-| Ensemble | Alex Nicol, Charles Bowden, Richard Janaver, Robert Brooks |
+| Ensemble | Charles Bowden |
+| Ensemble | Alex Nicol |
+| Ensemble | Richard Janaver |
+| Ensemble | Robert Brooks |
 | Feeble | Everett Ripley |
 | First Carrier | Rhys Williams |
 | Gadshill | Donald Arbury |
@@ -68,7 +368,11 @@ sources:
 | Sir Walter Blunt | Donald Cameron |
 | Wart | Frederic Carney |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -103,24 +407,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Rhys Williams |
 | general stage manager | Edward P Dimond |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | William Shakespeare |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

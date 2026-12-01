@@ -1,30 +1,587 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3795"
 title: "Camelot"
 slug: "camelot-1960"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1960-12-03"
-closing_date: "1963-01-05"
-preview_date: null
-performances: 873
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Majestic Theatre"
-  city: "New York"
-  id: "5052"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1960-12-03"
+  closing: "1963-01-05"
+counts:
+  previews: null
+  performances: 873
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Majestic Theatre (Broadway)"
+      city: "New York"
+      start: "1960-12-03"
+      end: "1963-01-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dancer"
+      performer: "Adriana Keathley"
+      person_id: "1185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Benita James"
+      person_id: "9371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Beti Seay"
+      person_id: "10370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Lionel"
+      performer: "Bruce Yarnell"
+      person_id: "13270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Carlene Carroll"
+      person_id: "14450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Anne"
+      performer: "Christina Gillespie"
+      person_id: "17862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Claudia Schroeder"
+      person_id: "18859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merlyn"
+      performer: "David Hurst"
+      person_id: "21870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Dawn Mitchell"
+      person_id: "22488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Donald Maloof"
+      person_id: "24316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Dorothy White"
+      person_id: "25483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Frank Bouley"
+      person_id: "35236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Gene GeBauer"
+      person_id: "37947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guenevere"
+      performer: "Inga Swenson"
+      person_id: "48277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jack Dabdoub"
+      person_id: "50175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "James Gannon"
+      person_id: "51547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "James Kirby"
+      person_id: "51755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Jerry Bowers"
+      person_id: "54891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jimmy Tarbutton"
+      person_id: "55710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joan August"
+      person_id: "55813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joan Coddington"
+      person_id: "55869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joe Nelson"
+      person_id: "56445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Dinadan"
+      performer: "John Cullum"
+      person_id: "57195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "John Starkweather"
+      person_id: "58599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Taliaferro"
+      person_id: "58663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Judi Allinson"
+      person_id: "60653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Judy Hastings"
+      person_id: "60790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guenevere"
+      performer: "Julie Andrews"
+      person_id: "61130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Katia Geleznova"
+      person_id: "62743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Larry Mitchell"
+      person_id: "64755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Laurie Archer"
+      person_id: "65173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Leesa Troy"
+      person_id: "65780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Leland Mayforth"
+      person_id: "65888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morgan Le Fey"
+      performer: "M'el Dowd"
+      person_id: "70546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Marjorie Smith"
+      person_id: "74495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Marnell Bruce"
+      person_id: "74909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Mary Sue Berry"
+      person_id: "76280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Michael Clarke Laurence"
+      person_id: "78540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Michael Kermoyan"
+      person_id: "78847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Murray Goldkind"
+      person_id: "83036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Paul Huddleston"
+      person_id: "87706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Paul Richards"
+      person_id: "87940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Paul David Richards"
+      person_id: "88109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Peter De Visé"
+      person_id: "89103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Peter Deign"
+      person_id: "89108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Randy Doney"
+      person_id: "91361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur"
+      performer: "Richard Burton"
+      person_id: "92566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur"
+      performer: "\"ii\" Richard Burton"
+      person_id: "92568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Richard Englund"
+      person_id: "92695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Richard Gain"
+      person_id: "92745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Richard Kuch"
+      person_id: "92892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Pellinore"
+      performer: "Robert Coote"
+      person_id: "93910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lancelot Du Lac"
+      performer: "Robert Goulet"
+      person_id: "94168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom of Warwick"
+      performer: "Robin Stewart"
+      person_id: "95181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mordred"
+      performer: "Roddy McDowall"
+      person_id: "95277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Sheila Swenson"
+      person_id: "99654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Shelia Swenson"
+      person_id: "99703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Virginia Allen"
+      person_id: "107778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Warren Hays"
+      person_id: "109509"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "musical director"
+      name: "Franz Allers"
+      person_id: "36242"
+    - department: "music"
+      role: "composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "music"
+      role: "choral assistant to mr. allers"
+      name: "Mary Sue Berry"
+      person_id: "76280"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Max Tarr"
+      person_id: "77423"
+    - department: "music"
+      role: "orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "dance/vocal arrangements"
+      name: "Trude Rittman"
+      person_id: "106238"
+    - department: "direction"
+      role: "director"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "direction"
+      role: "choreographer"
+      name: "Hanya Holm"
+      person_id: "43141"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Pat Drylie"
+      person_id: "86788"
+    - department: "design"
+      role: "hair designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "sound designer"
+      name: "Jack Mitnick"
+      person_id: "50510"
+    - department: "design"
+      role: "costume designer"
+      name: "Tony Duquette"
+      person_id: "105879"
+  producers:
+    - role: "producer"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - role: "assistant to the producer"
+      name: "Stone Widney"
+      person_id: "101784"
+  crew:
+    - role: "stage manager"
+      name: "Edward Preston"
+      person_id: "28222"
+    - role: "production stage manager"
+      name: "Robert Downing"
+      person_id: "93998"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Camelot (musical)"
+  url: "https://en.wikipedia.org/wiki/Camelot_%28musical%29"
+  pageid: 435750
+  match_score: 13
+  summary: "Camelot is a musical with music by Frederick Loewe and lyrics and a book by Alan Jay Lerner. It is based on the legend of King Arthur as adapted from the 1958 novel The Once and Future King by T. H. White.\nThe original 1960 production, directed by Moss Hart with orchestrations by Robert Russell Bennett and Philip J. Lang, ran on Broadway for 873 performances, winning four Tony Awards. It starred Richard Burton as Arthur, Julie Andrews as Guenevere, and Robert Goulet as Lancelot. \nIt spawned several notable productions including four Broadway revivals and a 1967 film adaptation. The 2023 Broadway revival featured a revised book by Aaron Sorkin.\nThe musical has become associated with the Presidency of John F. Kennedy, which is sometimes called the \"Camelot Era\", because of an interview with Jackie Kennedy in which she compared her husband's presidency to King Arthur's reign, specifically mentioning his fondness for the musical and particularly the closing lyrics of the eponymous final song."
+  plot: "In the 1981 revision of the stage musical, the action starts at the end of the plot as Arthur is about to fight Mordred. Arthur asks that Merlin take his memory back to the beginning and the rest of the musical is told in  flashback from this frame story. This was a device adopted from the 1967 film adaptation. The 1981 revision also changes the sequence of some scenes especially in Act II. What follows is a synopsis of the original 1960 version."
+  awards_text: "Source: IBDB"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Camelot
 
 *Original musical · opened 03 December 1960 at the Majestic Theatre (Broadway), New York*
+
+## Summary
+
+Camelot is a musical with music by Frederick Loewe and lyrics and a book by Alan Jay Lerner. It is based on the legend of King Arthur as adapted from the 1958 novel The Once and Future King by T. H. White.
+The original 1960 production, directed by Moss Hart with orchestrations by Robert Russell Bennett and Philip J. Lang, ran on Broadway for 873 performances, winning four Tony Awards. It starred Richard Burton as Arthur, Julie Andrews as Guenevere, and Robert Goulet as Lancelot. 
+It spawned several notable productions including four Broadway revivals and a 1967 film adaptation. The 2023 Broadway revival featured a revised book by Aaron Sorkin.
+The musical has become associated with the Presidency of John F. Kennedy, which is sometimes called the "Camelot Era", because of an interview with Jackie Kennedy in which she compared her husband's presidency to King Arthur's reign, specifically mentioning his fondness for the musical and particularly the closing lyrics of the eponymous final song.
 
 ## Run
 
@@ -34,29 +591,84 @@ sources:
 | Previewed from | — |
 | Closed | 1963-01-05 |
 | Performances | 873 |
-| Theatre | Majestic Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Majestic Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Arthur | "ii" Richard Burton, Richard Burton |
-| Dancer | Adriana Keathley, Beti Seay, Carlene Carroll, James Kirby, Jimmy Tarbutton, Joan Coddington, Joe Nelson, Katia Geleznova, Laurie Archer, Randy Doney, Richard Gain, Virginia Allen |
-| Ensemble/Other Roles | Benita James, Claudia Schroeder, Dawn Mitchell, Dorothy White, Gene GeBauer, James Gannon, Jerry Bowers, John Starkweather, Judi Allinson, Judy Hastings, Larry Mitchell, Leland Mayforth, Marjorie Smith, Michael Clarke Laurence, Murray Goldkind, Paul Huddleston, Paul Richards, Peter De Visé, Peter Deign, Richard Englund, Richard Kuch, Sheila Swenson, Warren Hays |
-| Guenevere | Inga Swenson, Julie Andrews |
+| Arthur | Richard Burton |
+| Arthur | "ii" Richard Burton |
+| Dancer | Beti Seay |
+| Dancer | Virginia Allen |
+| Dancer | Adriana Keathley |
+| Dancer | Carlene Carroll |
+| Dancer | James Kirby |
+| Dancer | Jimmy Tarbutton |
+| Dancer | Joan Coddington |
+| Dancer | Joe Nelson |
+| Dancer | Katia Geleznova |
+| Dancer | Laurie Archer |
+| Dancer | Randy Doney |
+| Dancer | Richard Gain |
+| Ensemble/Other Roles | Warren Hays |
+| Ensemble/Other Roles | Claudia Schroeder |
+| Ensemble/Other Roles | Dawn Mitchell |
+| Ensemble/Other Roles | Dorothy White |
+| Ensemble/Other Roles | Gene GeBauer |
+| Ensemble/Other Roles | James Gannon |
+| Ensemble/Other Roles | Jerry Bowers |
+| Ensemble/Other Roles | John Starkweather |
+| Ensemble/Other Roles | Judi Allinson |
+| Ensemble/Other Roles | Judy Hastings |
+| Ensemble/Other Roles | Larry Mitchell |
+| Ensemble/Other Roles | Leland Mayforth |
+| Ensemble/Other Roles | Marjorie Smith |
+| Ensemble/Other Roles | Michael Clarke Laurence |
+| Ensemble/Other Roles | Murray Goldkind |
+| Ensemble/Other Roles | Paul Huddleston |
+| Ensemble/Other Roles | Paul Richards |
+| Ensemble/Other Roles | Peter De Visé |
+| Ensemble/Other Roles | Peter Deign |
+| Ensemble/Other Roles | Richard Englund |
+| Ensemble/Other Roles | Richard Kuch |
+| Ensemble/Other Roles | Benita James |
+| Ensemble/Other Roles | Sheila Swenson |
+| Guenevere | Inga Swenson |
+| Guenevere | Julie Andrews |
 | King Pellinore | Robert Coote |
 | Lady Anne | Christina Gillespie |
 | Lancelot Du Lac | Robert Goulet |
 | Merlyn | David Hurst |
 | Mordred | Roddy McDowall |
 | Morgan Le Fey | M'el Dowd |
-| Singer | Donald Maloof, Frank Bouley, Jack Dabdoub, Joan August, John Taliaferro, Leesa Troy, Marnell Bruce, Mary Sue Berry, Michael Kermoyan, Paul David Richards, Shelia Swenson |
+| Singer | Donald Maloof |
+| Singer | Frank Bouley |
+| Singer | Jack Dabdoub |
+| Singer | Joan August |
+| Singer | John Taliaferro |
+| Singer | Leesa Troy |
+| Singer | Marnell Bruce |
+| Singer | Mary Sue Berry |
+| Singer | Michael Kermoyan |
+| Singer | Paul David Richards |
+| Singer | Shelia Swenson |
 | Sir Dinadan | John Cullum |
 | Sir Lionel | Bruce Yarnell |
 | Tom of Warwick | Robin Stewart |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -105,6 +717,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Robert Downing |
 | stage manager | Edward Preston |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -115,17 +731,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on novel) | T H White |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In the 1981 revision of the stage musical, the action starts at the end of the plot as Arthur is about to fight Mordred. Arthur asks that Merlin take his memory back to the beginning and the rest of the musical is told in  flashback from this frame story. This was a device adopted from the 1967 film adaptation. The 1981 revision also changes the sequence of some scenes especially in Act II. What follows is a synopsis of the original 1960 version.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Camelot (musical)](https://en.wikipedia.org/wiki/Camelot_%28musical%29) (CC BY-SA).

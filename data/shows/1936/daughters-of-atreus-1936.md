@@ -1,25 +1,388 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315069"
 title: "Daughters of Atreus"
 slug: "daughters-of-atreus-1936"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1936-10-14"
-closing_date: null
-preview_date: null
-performances: 13
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "44th Street Theatre"
-  city: "New York"
-  id: "7488"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1936-10-14"
+  closing: null
+counts:
+  previews: null
+  performances: 13
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "44th Street Theatre"
+      city: "New York"
+      start: "1936-10-14"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Euterpe"
+      performer: "Ann Freschmann"
+      person_id: "5269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Arthur Sachs"
+      person_id: "7282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thetis"
+      performer: "Barbara Adams"
+      person_id: "8104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ben Edwards"
+      person_id: "9169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carl Rodgers"
+      person_id: "14369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nerissa"
+      performer: "Carla Ogle"
+      person_id: "14434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sharadha"
+      performer: "Clara Mahr"
+      person_id: "18513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phaon"
+      performer: "Cornel Wilde"
+      person_id: "19797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cheops"
+      performer: "Edgar Stehli"
+      person_id: "26954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pylades"
+      performer: "Edmond O'Brien"
+      person_id: "27262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Achilles"
+      performer: "Edward Trevor"
+      person_id: "28345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fria"
+      performer: "Eileen Burns"
+      person_id: "28727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Melissa"
+      performer: "Eleanor Powers"
+      person_id: "29135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Klytaimnestra"
+      performer: "Eleonora Mendelssohn"
+      person_id: "29275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nephis"
+      performer: "Elizabeth Young"
+      person_id: "29816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orestes"
+      performer: "Eric Wollencott"
+      person_id: "31288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Franklin Webb"
+      person_id: "36206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agamemnon"
+      performer: "Gale Gordon"
+      person_id: "37546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elecktra, as a Child"
+      performer: "Gilda Oakleaf"
+      person_id: "40532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gordon Peters"
+      person_id: "41337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aegisthos"
+      performer: "Hal Conklin"
+      person_id: "42869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kalchas"
+      performer: "Harry Irvine"
+      person_id: "44079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hero"
+      performer: "Helen Walpole"
+      person_id: "45677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Larmore"
+      person_id: "51787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elektra"
+      performer: "Joanna Roos"
+      person_id: "56102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vortigern"
+      performer: "John Boruff"
+      person_id: "56933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Grimshaw"
+      person_id: "57596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Messenger"
+      performer: "Leslie Gorall"
+      person_id: "66691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Louis Varca"
+      person_id: "69294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polymnia"
+      performer: "Maria Ouspenskaya"
+      person_id: "73132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Melvin Parks"
+      person_id: "78177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Sage"
+      person_id: "79143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iphegeneia"
+      performer: "Olive Deering"
+      person_id: "85847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Burdette"
+      person_id: "92564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orestes' Attendant"
+      performer: "Robert Stewart"
+      person_id: "94849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sidney Bryson"
+      person_id: "100073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aesculapios"
+      performer: "Thomas Coffin Cooke"
+      person_id: "104398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hippolytos"
+      performer: "Tom Neal"
+      person_id: "105532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vincent Gardner"
+      person_id: "107426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Van Gundy"
+      person_id: "111634"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Frederic McConnell"
+      person_id: "36818"
+    - department: "design"
+      role: "costume designer"
+      name: "James Reynolds"
+      person_id: "52087"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "producer"
+      name: "Delos Chappell"
+      person_id: "22894"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Daughters of Atreus
@@ -34,8 +397,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 13 |
-| Theatre | 44th Street Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | 44th Street Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,7 +418,20 @@ sources:
 | Cheops | Edgar Stehli |
 | Elecktra, as a Child | Gilda Oakleaf |
 | Elektra | Joanna Roos |
-| Ensemble | Arthur Sachs, Ben Edwards, Carl Rodgers, Franklin Webb, Gordon Peters, James Larmore, John Grimshaw, Louis Varca, Melvin Parks, Michael Sage, Richard Burdette, Sidney Bryson, Vincent Gardner, William Van Gundy |
+| Ensemble | Sidney Bryson |
+| Ensemble | Vincent Gardner |
+| Ensemble | William Van Gundy |
+| Ensemble | Carl Rodgers |
+| Ensemble | Franklin Webb |
+| Ensemble | Gordon Peters |
+| Ensemble | James Larmore |
+| Ensemble | John Grimshaw |
+| Ensemble | Louis Varca |
+| Ensemble | Arthur Sachs |
+| Ensemble | Melvin Parks |
+| Ensemble | Michael Sage |
+| Ensemble | Ben Edwards |
+| Ensemble | Richard Burdette |
 | Euterpe | Ann Freschmann |
 | Fria | Eileen Burns |
 | Hero | Helen Walpole |
@@ -69,7 +451,15 @@ sources:
 | Thetis | Barbara Adams |
 | Vortigern | John Boruff |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -90,25 +480,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Delos Chappell |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Robert Turney |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

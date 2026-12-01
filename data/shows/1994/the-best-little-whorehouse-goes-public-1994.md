@@ -1,30 +1,465 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3479"
 title: "The Best Little Whorehouse Goes Public"
 slug: "the-best-little-whorehouse-goes-public-1994"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1994-05-10"
-closing_date: "1994-05-22"
-preview_date: null
-performances: 16
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Lunt-Fontanne Theatre"
-  city: "New York"
-  id: "5047"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1994-05-10"
+  closing: "1994-05-22"
+counts:
+  previews: null
+  performances: 16
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lunt-Fontanne Theatre"
+      city: "New York"
+      start: "1994-05-10"
+      end: "1994-05-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Street Whore"
+      performer: "Amy N Heggins"
+      person_id: "4411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showroom Patron"
+      performer: "Casey Nicholaw"
+      person_id: "15244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Street Whore"
+      performer: "Christina Youngman"
+      person_id: "17884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph J. Bostick"
+      performer: "Danny Rutigliano"
+      person_id: "21201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "B. S. Bullehit"
+      performer: "David Doty"
+      person_id: "21676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mona Stangley"
+      performer: "Dee Hoty"
+      person_id: "22768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showroom Patron"
+      performer: "Don Johanson"
+      person_id: "23998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Working Girl"
+      performer: "Ganine Giorgione"
+      person_id: "37571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Las Vegas Legend"
+      performer: "Gerry Burkhardt"
+      person_id: "40102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Terri Clark"
+      performer: "Gina Torres"
+      person_id: "40606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Dallas"
+      performer: "J Mark McVey"
+      person_id: "49626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Working Girl"
+      performer: "Jillana Urbina"
+      person_id: "55420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Comedian"
+      performer: "Jim David"
+      person_id: "55469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wall Street Wolf"
+      performer: "Joe Hart"
+      person_id: "56340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "I. R. S. Director"
+      performer: "Kevin Cooney"
+      person_id: "63617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Working Girl"
+      performer: "Lainie Sakakura"
+      person_id: "64516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showroom Patron"
+      performer: "Laurel Lynn Collins"
+      person_id: "65054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mona Stangley"
+      performer: "Lauren Mitchell"
+      person_id: "65083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showroom Patron"
+      performer: "Louise Ruck"
+      person_id: "69606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showroom Patron"
+      performer: "Mark Manley"
+      person_id: "74719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Working Girl"
+      performer: "Mary Frances McCatty"
+      person_id: "75784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pit Vocalist"
+      performer: "Nancy LaMott"
+      person_id: "83520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Niki Harris"
+      person_id: "84835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Street Whore"
+      performer: "Pamela Everett"
+      person_id: "86631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wall Street Wolf"
+      performer: "Richard Vida"
+      person_id: "93221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator A. Harry Hardast"
+      performer: "Ronn Carroll"
+      person_id: "95839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pit Vocalist"
+      performer: "Ryan Perry"
+      person_id: "97554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Working Girl"
+      performer: "Sally Mae Dunn"
+      person_id: "97955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Dallas"
+      performer: "Scott Holmes"
+      person_id: "98991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Working Girl"
+      performer: "Shaver Tillitt"
+      person_id: "99581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pit Vocalist"
+      performer: "Susannah Blinkoff"
+      person_id: "102234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Las Vegas Legend"
+      performer: "Theara J Ward"
+      person_id: "103973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showroom Patron"
+      performer: "Tom Flagg"
+      person_id: "105388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wall Street Wolf"
+      performer: "Troy Britton Johnson"
+      person_id: "106226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Vincent A Delia"
+      person_id: "107388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wall Street Wolf"
+      performer: "William Ryall"
+      person_id: "111426"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Carol Hall"
+      person_id: "14731"
+    - department: "music"
+      role: "orchestrator"
+      name: "Peter Matz"
+      person_id: "89326"
+    - department: "music"
+      role: "conductor"
+      name: "Robert Billig"
+      person_id: "93771"
+    - department: "music"
+      role: "dance/vocal arrangements"
+      name: "Wally Harper"
+      person_id: "108876"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Niki Harris"
+      person_id: "84835"
+    - department: "direction"
+      role: "associate director"
+      name: "Phillip Oesterman"
+      person_id: "89924"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Steven Minning"
+      person_id: "101691"
+    - department: "direction"
+      role: "director"
+      name: "Tommy Tune"
+      person_id: "105772"
+    - department: "design"
+      role: "video designer"
+      name: "Inc. Batwin & Robin Productions"
+      person_id: "8693"
+    - department: "design"
+      role: "costume designer"
+      name: "Bob Mackie"
+      person_id: "12077"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Bobby H Grayson"
+      person_id: "12285"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "sound designer"
+      name: "Tony Meola"
+      person_id: "105935"
+  producers:
+    - role: "assistant to the producer"
+      name: "Carl D White"
+      person_id: "14251"
+    - role: "producer"
+      name: "Stevie Phillips"
+      person_id: "101738"
+  crew:
+    - role: "production stage manager"
+      name: "Arturo E Porazzi"
+      person_id: "7435"
+    - role: "stage manager"
+      name: "Bonnie L Becker"
+      person_id: "12426"
+    - role: "assistant stage manager"
+      name: "Kimberly Russell"
+      person_id: "63860"
+  orchestra:
+    - instrument: "cello"
+      performer: "Bruce Wang"
+      person_id: "13261"
+      chair: null
+    - instrument: "trumpet"
+      performer: "David Rogers"
+      person_id: "22205"
+      chair: null
+    - instrument: "keyboard"
+      performer: "Donald Rebic"
+      person_id: "24357"
+      chair: null
+    - instrument: "woodwind"
+      performer: "Edward Zuhlke"
+      person_id: "28408"
+      chair: null
+    - instrument: "guitar"
+      performer: "Jay Berliner"
+      person_id: "53241"
+      chair: null
+    - instrument: "bass"
+      performer: "John Burr"
+      person_id: "56999"
+      chair: null
+    - instrument: "harp"
+      performer: "Lise Nadeau"
+      person_id: "68076"
+      chair: null
+    - instrument: "violin"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "percussion"
+      performer: "Ronald Zito"
+      person_id: "95830"
+      chair: null
+    - instrument: "trombone"
+      performer: "Sonny Russo"
+      person_id: "100568"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Best Little Whorehouse Goes Public"
+  url: "https://en.wikipedia.org/wiki/The_Best_Little_Whorehouse_Goes_Public"
+  pageid: 10795788
+  match_score: 6
+  summary: "The Best Little Whorehouse Goes Public is a 1994 musical with a book by Larry L. King and Peter Masterson and music and lyrics by Carol Hall, a sequel to The Best Little Whorehouse in Texas."
+  plot: "Hoping to recover $26 million in back taxes owed them by Las Vegas whorehouse Stallion Fields, the IRS lures former brothel madam Mona Stangley out of retirement to run the operation. Complications arise when billionaire Sam Dallas arranges the sale of shares in the enterprise on the stock exchange and right-wing politician Senator A. Harry Hardast objects to his plan.\nThe Vegas locale allows for an ongoing parade of barely dressed showgirls in glitzy Bob Mackie costumes, Sonny and Cher, Elvis Presley, Liberace, and Siegfried and Roy impersonators, and a two-bit stand-up comic acting as emcee against a background of flashing neon lights and accompanied by the sound of ever-jangling slot machines."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Best Little Whorehouse Goes Public
 
 *Original musical · opened 10 May 1994 at the Lunt-Fontanne Theatre, New York*
+
+## Summary
+
+The Best Little Whorehouse Goes Public is a 1994 musical with a book by Larry L. King and Peter Masterson and music and lyrics by Carol Hall, a sequel to The Best Little Whorehouse in Texas.
 
 ## Run
 
@@ -34,8 +469,14 @@ sources:
 | Previewed from | — |
 | Closed | 1994-05-22 |
 | Performances | 16 |
-| Theatre | Lunt-Fontanne Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Lunt-Fontanne Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,20 +485,45 @@ sources:
 | B. S. Bullehit | David Doty |
 | Comedian | Jim David |
 | I. R. S. Director | Kevin Cooney |
-| Las Vegas Legend | Gerry Burkhardt, Theara J Ward |
-| Mona Stangley | Dee Hoty, Lauren Mitchell |
-| Performer | Niki Harris, Vincent A Delia |
-| Pit Vocalist | Nancy LaMott, Ryan Perry, Susannah Blinkoff |
+| Las Vegas Legend | Theara J Ward |
+| Las Vegas Legend | Gerry Burkhardt |
+| Mona Stangley | Dee Hoty |
+| Mona Stangley | Lauren Mitchell |
+| Performer | Vincent A Delia |
+| Performer | Niki Harris |
+| Pit Vocalist | Susannah Blinkoff |
+| Pit Vocalist | Nancy LaMott |
+| Pit Vocalist | Ryan Perry |
 | Ralph J. Bostick | Danny Rutigliano |
-| Sam Dallas | J Mark McVey, Scott Holmes |
+| Sam Dallas | J Mark McVey |
+| Sam Dallas | Scott Holmes |
 | Senator A. Harry Hardast | Ronn Carroll |
-| Showroom Patron | Casey Nicholaw, Don Johanson, Laurel Lynn Collins, Louise Ruck, Mark Manley, Tom Flagg |
-| Street Whore | Amy N Heggins, Christina Youngman, Pamela Everett |
+| Showroom Patron | Tom Flagg |
+| Showroom Patron | Casey Nicholaw |
+| Showroom Patron | Don Johanson |
+| Showroom Patron | Laurel Lynn Collins |
+| Showroom Patron | Louise Ruck |
+| Showroom Patron | Mark Manley |
+| Street Whore | Christina Youngman |
+| Street Whore | Amy N Heggins |
+| Street Whore | Pamela Everett |
 | Terri Clark | Gina Torres |
-| Wall Street Wolf | Joe Hart, Richard Vida, Troy Britton Johnson, William Ryall |
-| Working Girl | Ganine Giorgione, Jillana Urbina, Lainie Sakakura, Mary Frances McCatty, Sally Mae Dunn, Shaver Tillitt |
+| Wall Street Wolf | Troy Britton Johnson |
+| Wall Street Wolf | William Ryall |
+| Wall Street Wolf | Joe Hart |
+| Wall Street Wolf | Richard Vida |
+| Working Girl | Ganine Giorgione |
+| Working Girl | Jillana Urbina |
+| Working Girl | Lainie Sakakura |
+| Working Girl | Mary Frances McCatty |
+| Working Girl | Sally Mae Dunn |
+| Working Girl | Shaver Tillitt |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -137,16 +603,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | synthesizer programmer | Keith Levenson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Hoping to recover $26 million in back taxes owed them by Las Vegas whorehouse Stallion Fields, the IRS lures former brothel madam Mona Stangley out of retirement to run the operation. Complications arise when billionaire Sam Dallas arranges the sale of shares in the enterprise on the stock exchange and right-wing politician Senator A. Harry Hardast objects to his plan.
+The Vegas locale allows for an ongoing parade of barely dressed showgirls in glitzy Bob Mackie costumes, Sonny and Cher, Elvis Presley, Liberace, and Siegfried and Roy impersonators, and a two-bit stand-up comic acting as emcee against a background of flashing neon lights and accompanied by the sound of ever-jangling slot machines.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Best Little Whorehouse Goes Public](https://en.wikipedia.org/wiki/The_Best_Little_Whorehouse_Goes_Public) (CC BY-SA).

@@ -1,25 +1,292 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320033"
 title: "Bottomland"
 slug: "bottomland-1927"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1927-06-27"
-closing_date: "1927-07-13"
-preview_date: null
-performances: 19
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Princess Theatre"
-  city: "New York"
-  id: "7429"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1927-06-27"
+  closing: "1927-07-13"
+counts:
+  previews: null
+  performances: 19
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Princess Theatre"
+      city: "New York"
+      start: "1927-06-27"
+      end: "1927-07-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Shiftless Sam"
+      performer: "\"Nuggie\" Johnson"
+      person_id: "19"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Alice Carter"
+      person_id: "3191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Bertha Wright"
+      person_id: "10055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Billie Yarbough"
+      person_id: "11443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Henpeck"
+      performer: "Charles Doyle"
+      person_id: "16194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "At the Piano"
+      performer: "Clarence Williams"
+      person_id: "18665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty"
+      performer: "Craddock and Shadney"
+      person_id: "19946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Dolly Langhorn"
+      person_id: "23758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Dot Campbell"
+      person_id: "25530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Edith Dunbar"
+      person_id: "27051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rastus"
+      performer: "Edward Farrow"
+      person_id: "27868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman Doolittle"
+      performer: "Edwin Tonde"
+      person_id: "28595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kid Slick"
+      performer: "Emanuel Weston"
+      person_id: "30538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "May Mandy Lee"
+      performer: "Eva Taylor"
+      person_id: "32678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Gansea Otiz"
+      person_id: "37573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pappy Lee"
+      performer: "James A Lilliard"
+      person_id: "51133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Dumb Waiter"
+      performer: "John Mason"
+      person_id: "58075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tough Tilly"
+      performer: "Katherine Henderson"
+      person_id: "62281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy"
+      performer: "Louis Cole"
+      person_id: "69022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Mildred Pritchard"
+      person_id: "79855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally"
+      performer: "Olive Otiz"
+      person_id: "85902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Portia Hands"
+      person_id: "90355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skinny"
+      performer: "Raymond Campbell"
+      person_id: "91685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mammy Lee"
+      performer: "Sara Martin"
+      person_id: "98648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joshua"
+      performer: "Slim Henderson"
+      person_id: "100416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Walter Miller"
+      person_id: "109208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mammy Chloe"
+      performer: "Willie Porter"
+      person_id: "111772"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Clarence Williams"
+      person_id: "18665"
+    - department: "design"
+      role: "scenic designer"
+      name: "Beaumont Studios"
+      person_id: "8948"
+  producers:
+    - role: "producer"
+      name: "Inc. Clarence Williams"
+      person_id: "18667"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Bottomland
@@ -34,15 +301,30 @@ sources:
 | Previewed from | — |
 | Closed | 1927-07-13 |
 | Performances | 19 |
-| Theatre | Princess Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Princess Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | At the Piano | Clarence Williams |
-| Chorus | Alice Carter, Bertha Wright, Billie Yarbough, Dolly Langhorn, Dot Campbell, Edith Dunbar, Gansea Otiz, Mildred Pritchard, Portia Hands, Walter Miller |
+| Chorus | Bertha Wright |
+| Chorus | Walter Miller |
+| Chorus | Billie Yarbough |
+| Chorus | Dolly Langhorn |
+| Chorus | Dot Campbell |
+| Chorus | Edith Dunbar |
+| Chorus | Alice Carter |
+| Chorus | Gansea Otiz |
+| Chorus | Mildred Pritchard |
+| Chorus | Portia Hands |
 | Henry Henpeck | Charles Doyle |
 | Jimmy | Louis Cole |
 | Joshua | Slim Henderson |
@@ -60,7 +342,15 @@ sources:
 | The Dumb Waiter | John Mason |
 | Tough Tilly | Katherine Henderson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,24 +370,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Inc. Clarence Williams |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Clarence Williams |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

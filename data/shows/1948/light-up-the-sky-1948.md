@@ -1,30 +1,216 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322747"
 title: "Light Up the Sky"
 slug: "light-up-the-sky-1948"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1948-11-18"
-closing_date: "1949-05-21"
-preview_date: null
-performances: 214
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1948-11-18"
+  closing: "1949-05-21"
+counts:
+  previews: null
+  performances: 214
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1948-11-18"
+      end: "1949-05-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Frances Black"
+      performer: "Audrey Christie"
+      person_id: "7604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Sloan"
+      performer: "Barry Nelson"
+      person_id: "8578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tyler Rayburn"
+      performer: "Bartlett Robinson"
+      person_id: "8629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William H. Gallegher"
+      performer: "Donald McClelland"
+      person_id: "24323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carleton Fitzgerald"
+      performer: "Glenn Anders"
+      person_id: "40949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Lowell"
+      performer: "Jane Middleton"
+      person_id: "52691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Shriner"
+      performer: "John D Seymour"
+      person_id: "57218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Owen Turner"
+      performer: "Philip Ober"
+      person_id: "89808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stella Livingston"
+      performer: "Phyllis Povah"
+      person_id: "90093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Plainclothes Man"
+      performer: "Ronald Alexander"
+      person_id: "95721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sven"
+      performer: "S Oakland"
+      person_id: "97659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sidney Black"
+      performer: "Sam Levene"
+      person_id: "98139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irene Livingston"
+      performer: "Virginia Field"
+      person_id: "107868"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+  producers:
+    - role: "producer"
+      name: "Joseph M Hyman"
+      person_id: "59794"
+  crew:
+    - role: "general stage manager"
+      name: "Don Hershey"
+      person_id: "23990"
+    - role: "stage manager"
+      name: "Terence Little"
+      person_id: "103420"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Light Up the Sky (play)"
+  url: "https://en.wikipedia.org/wiki/Light_Up_the_Sky_%28play%29"
+  pageid: 71437197
+  match_score: 10
+  summary: "Light Up the Sky is a three-act play written by the American playwright Moss Hart. It is a character-driven satire with the fast pacing of a farce, a simple plot, medium-sized cast, and only one setting. The plot concerns the interrelations of theater people before and after a first-night tryout, when they experience nervous anticipation, perceived failure, and unexpected success in sequence. The play became known before its premiere as well-founded rumors suggested some characters were modelled on actual theater personalities. There are allusions to figures from the larger world of New York shows, including David Belasco and George Jean Nathan, as well as topical references to the late 1940s stage scene. The most egregious of these was Hart's mention of real drama critics then active in Boston, attributing to them spurious quotes for the fictional tryout.\nThe play was selected as one of the best plays of 1948-1949, with an excerpted version published in \"The Burns Mantle Best Plays of 1948-1949.\""
+  plot: "The story concerns the tryout of a fictional play, The Time Is Now, at the Colonial Theatre in Boston. The play itself is neither seen nor heard. The setting is the living room of the star's luxury suite, in the Ritz-Carlton hotel across the street from the theater.\nThe first act takes place at 5:30 pm, before the tryout starts, with hopes high and nerves on edge. Miss Lowell sits at a typewriter in the living room, with just Orson for company. One or two at a time the other characters come in and are introduced:  Carleton FitzGerald, the overly emotional director; Frances Black, the shockingly outspoken wife of the producer; Owen Turner, the experienced older playwright just stopping by for a drink; Stella Livingston, the star's pessimistic mother who prophisises doom; Peter Sloan, the starry-eyed young trucker turned author, whose novice effort is now being given a tryout; Sidney Black, the excited, over-eager producer sponsoring his first play; and finally, Irene Livingston, the self-absorbed, aristocratic-behaving star.\nThe second act occurs at 12:30 am, after the performance has had a seemingly disastrous finish, many in the audience having laughed and walked out before the ending. Sloan is blamed for the failure, and in turn vents about the harsh treatment lavished on him by those who earlier praised his work. Turner counsels him to accept compromises in his play in order to salvage it. Meanwhile, joyfully raucous Shriners, attending a convention, roam the hotel hallways and even burst into the suite on occasion. The act ends with Sloan storming out, headed for the airport.\nThe final act is set at 3:30 am; the rest of the characters are still conducting a gloomy post-mortem on the performance. They are disturbed by the entry of an uninvited guest, William H. Gallegher, a Shriner, who announces the play is a success. He has copies of the early morning papers, from which it is learned the audience were largely his drunken compatriots, with the critics hailing the play as very good but needing some work. Sidney Black phones a plain-clothes detective, who brings Sloan unwillingly back from the airport. Grasping the changed state of affairs, Sloan takes charge of the others, who now look to him for advice on how to proceed."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Light Up the Sky
 
 *Original play · opened 18 November 1948 at the Royale Theatre, New York*
+
+## Summary
+
+Light Up the Sky is a three-act play written by the American playwright Moss Hart. It is a character-driven satire with the fast pacing of a farce, a simple plot, medium-sized cast, and only one setting. The plot concerns the interrelations of theater people before and after a first-night tryout, when they experience nervous anticipation, perceived failure, and unexpected success in sequence. The play became known before its premiere as well-founded rumors suggested some characters were modelled on actual theater personalities. There are allusions to figures from the larger world of New York shows, including David Belasco and George Jean Nathan, as well as topical references to the late 1940s stage scene. The most egregious of these was Hart's mention of real drama critics then active in Boston, attributing to them spurious quotes for the fictional tryout.
+The play was selected as one of the best plays of 1948-1949, with an excerpted version published in "The Burns Mantle Best Plays of 1948-1949."
 
 ## Run
 
@@ -34,8 +220,14 @@ sources:
 | Previewed from | — |
 | Closed | 1949-05-21 |
 | Performances | 214 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -55,7 +247,15 @@ sources:
 | Tyler Rayburn | Bartlett Robinson |
 | William H. Gallegher | Donald McClelland |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,6 +287,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general stage manager | Don Hershey |
 | stage manager | Terence Little |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +299,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production assistant | Ann Brooks Oakman |
 | theatre owner / operator | Magoro Operating Corporation |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The story concerns the tryout of a fictional play, The Time Is Now, at the Colonial Theatre in Boston. The play itself is neither seen nor heard. The setting is the living room of the star's luxury suite, in the Ritz-Carlton hotel across the street from the theater.
+The first act takes place at 5:30 pm, before the tryout starts, with hopes high and nerves on edge. Miss Lowell sits at a typewriter in the living room, with just Orson for company. One or two at a time the other characters come in and are introduced:  Carleton FitzGerald, the overly emotional director; Frances Black, the shockingly outspoken wife of the producer; Owen Turner, the experienced older playwright just stopping by for a drink; Stella Livingston, the star's pessimistic mother who prophisises doom; Peter Sloan, the starry-eyed young trucker turned author, whose novice effort is now being given a tryout; Sidney Black, the excited, over-eager producer sponsoring his first play; and finally, Irene Livingston, the self-absorbed, aristocratic-behaving star.
+The second act occurs at 12:30 am, after the performance has had a seemingly disastrous finish, many in the audience having laughed and walked out before the ending. Sloan is blamed for the failure, and in turn vents about the harsh treatment lavished on him by those who earlier praised his work. Turner counsels him to accept compromises in his play in order to salvage it. Meanwhile, joyfully raucous Shriners, attending a convention, roam the hotel hallways and even burst into the suite on occasion. The act ends with Sloan storming out, headed for the airport.
+The final act is set at 3:30 am; the rest of the characters are still conducting a gloomy post-mortem on the performance. They are disturbed by the entry of an uninvited guest, William H. Gallegher, a Shriner, who announces the play is a success. He has copies of the early morning papers, from which it is learned the audience were largely his drunken compatriots, with the critics hailing the play as very good but needing some work. Sidney Black phones a plain-clothes detective, who brings Sloan unwillingly back from the airport. Grasping the changed state of affairs, Sloan takes charge of the others, who now look to him for advice on how to proceed.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Light Up the Sky (play)](https://en.wikipedia.org/wiki/Light_Up_the_Sky_%28play%29) (CC BY-SA).

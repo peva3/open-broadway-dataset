@@ -1,25 +1,231 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321507"
 title: "Poor Bitos"
 slug: "poor-bitos-1964"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1964-11-14"
-closing_date: "1964-11-28"
-preview_date: null
-performances: 17
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1964-11-14"
+  closing: "1964-11-28"
+counts:
+  previews: null
+  performances: 17
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1964-11-14"
+      end: "1964-11-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Charles"
+      performer: "Bernie West"
+      person_id: "9801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robespierre as a Child"
+      performer: "Bryant Fraser"
+      person_id: "13324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vulturne (Mirabeau)"
+      performer: "C K Alexander"
+      person_id: "13772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maxime (Saint-Just)"
+      performer: "Charles D Gray"
+      person_id: "16138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vulturne (Mirabeau)"
+      performer: "Charles Durning"
+      person_id: "16205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victoire (Lucille Desmoulins)"
+      performer: "Diana Muldaur"
+      person_id: "23306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lila (Marie Antoinette)"
+      performer: "Dixie Marquis"
+      person_id: "23663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bitos (Robespieere)"
+      performer: "Donald Pleasence"
+      person_id: "24352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph"
+      performer: "Gino Conforti"
+      person_id: "40640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maxime (Saint-Just)"
+      performer: "James Antonio"
+      person_id: "51159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lila (Marie Antoinette)"
+      performer: "Jane Lowry"
+      person_id: "52663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brassac (Tallien)"
+      performer: "John Devlin"
+      person_id: "57267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delanoue (Merda)"
+      performer: "Marco St John"
+      person_id: "72211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deschamps (Camille Desmoulins)"
+      performer: "Michael Lombard"
+      person_id: "78907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amanda (Madame Tallien)"
+      performer: "Nancy Reardon"
+      person_id: "83575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phillippe (Jesuit Father)"
+      performer: "Norman Barrs"
+      person_id: "85358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julien (Danton)"
+      performer: "Roy Poole"
+      person_id: "96602"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Shirley Butler"
+      person_id: "99895"
+    - department: "design"
+      role: "costume designer"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+  producers:
+    - role: "producer"
+      name: "Harold Prince"
+      person_id: "43400"
+    - role: "producer (in association with)"
+      name: "Ltd. Pledon"
+      person_id: "90256"
+  crew:
+    - role: "production stage manager"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Poor Bitos
@@ -34,8 +240,14 @@ sources:
 | Previewed from | — |
 | Closed | 1964-11-28 |
 | Performances | 17 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,14 +261,25 @@ sources:
 | Deschamps (Camille Desmoulins) | Michael Lombard |
 | Joseph | Gino Conforti |
 | Julien (Danton) | Roy Poole |
-| Lila (Marie Antoinette) | Dixie Marquis, Jane Lowry |
-| Maxime (Saint-Just) | Charles D Gray, James Antonio |
+| Lila (Marie Antoinette) | Dixie Marquis |
+| Lila (Marie Antoinette) | Jane Lowry |
+| Maxime (Saint-Just) | Charles D Gray |
+| Maxime (Saint-Just) | James Antonio |
 | Phillippe (Jesuit Father) | Norman Barrs |
 | Robespierre as a Child | Bryant Fraser |
 | Victoire (Lucille Desmoulins) | Diana Muldaur |
-| Vulturne (Mirabeau) | C K Alexander, Charles Durning |
+| Vulturne (Mirabeau) | C K Alexander |
+| Vulturne (Mirabeau) | Charles Durning |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,23 +308,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Ruth Mitchell |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Jean Anouilh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,25 +1,419 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318293"
 title: "O Evening Star"
 slug: "o-evening-star-1936"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1936-01-08"
-closing_date: null
-preview_date: null
-performances: 5
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Empire Theatre"
-  city: "New York"
-  id: "7233"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1936-01-08"
+  closing: null
+counts:
+  previews: null
+  performances: 5
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Empire Theatre"
+      city: "New York"
+      start: "1936-01-08"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Ada Elliott"
+      person_id: "673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Actor Playing \"The Half Breed\""
+      performer: "Alexander Micone"
+      person_id: "2670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ronald Bland"
+      performer: "Anderson Lawlor"
+      person_id: "4505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Annette Robinson"
+      person_id: "6001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Camera Man"
+      performer: "BD Kranz"
+      person_id: "7987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard"
+      performer: "Biacouren Yoshiwara"
+      person_id: "10987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carrie Weller"
+      person_id: "15147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Earl Talbot"
+      person_id: "26445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Martin"
+      performer: "Eddie Albert"
+      person_id: "26683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frau Wolfram"
+      performer: "Edith Andree"
+      person_id: "26990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Strassberg"
+      performer: "Edward Emerson"
+      person_id: "27847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Professor"
+      performer: "Edward Jephson"
+      person_id: "28022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Emily Draper"
+      person_id: "30690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Actress Playing \"Hannah\""
+      performer: "Ethel Intropidi"
+      person_id: "32077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed"
+      performer: "Ezra Stone"
+      person_id: "33123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Auctioneer"
+      performer: "Foster J Williams"
+      person_id: "34466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Howard"
+      performer: "Frank Conroy"
+      person_id: "35321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellis Charteris"
+      performer: "Frank Fenton"
+      person_id: "35449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Auctioneer's Assistant"
+      performer: "George Justin"
+      person_id: "38947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Lambert"
+      person_id: "39002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Woman"
+      performer: "Grace Fox"
+      person_id: "41504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Wolfram"
+      performer: "Hans Hansen"
+      person_id: "43103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Studio Gate Keeper"
+      performer: "Jack Ball"
+      person_id: "50060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Boyd"
+      performer: "James Todd"
+      person_id: "52224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jenny Mac"
+      person_id: "54665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lillian Bunn"
+      performer: "Joan Engel"
+      person_id: "55896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amy Bellaire"
+      performer: "Jobyna Howland"
+      person_id: "56159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joe Fields"
+      person_id: "56316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Sothern Paul"
+      performer: "John Raby"
+      person_id: "58388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Marie"
+      performer: "Josie Intropodi"
+      person_id: "60393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Larry Williams"
+      person_id: "64827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Leland"
+      performer: "Mary Howes"
+      person_id: "75882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Maxine Marlowe"
+      person_id: "77494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agnes Jessey"
+      performer: "Merle Maddern"
+      person_id: "78269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Myrtle Ross"
+      person_id: "83220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Assistant Director"
+      performer: "OZ Whitehead"
+      person_id: "85633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Radio Announcer"
+      performer: "Patterson Greene"
+      person_id: "87329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Quina Bilotti"
+      person_id: "90598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter"
+      performer: "Regis Joyce"
+      person_id: "92077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Ogden"
+      person_id: "93022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Studio Guard"
+      performer: "Ross Chetwynd"
+      person_id: "96386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sara Floyd"
+      person_id: "98625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Hooper"
+      performer: "Vera Hurst"
+      person_id: "106874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Virginia Gregori"
+      person_id: "107885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Whitridge"
+      performer: "Whitney Bourne"
+      person_id: "109803"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Leontine Sagan"
+      person_id: "66560"
+    - department: "design"
+      role: "scenic designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+  producers:
+    - role: "producer"
+      name: "Harry Moses"
+      person_id: "44258"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # O Evening Star
@@ -34,8 +428,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 5 |
-| Theatre | Empire Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Empire Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +452,21 @@ sources:
 | Ed | Ezra Stone |
 | Edward Sothern Paul | John Raby |
 | Ellis Charteris | Frank Fenton |
-| Ensemble | Ada Elliott, Annette Robinson, Carrie Weller, Earl Talbot, Emily Draper, George Lambert, Jenny Mac, Joe Fields, Larry Williams, Maxine Marlowe, Myrtle Ross, Quina Bilotti, Richard Ogden, Sara Floyd, Virginia Gregori |
+| Ensemble | Virginia Gregori |
+| Ensemble | Carrie Weller |
+| Ensemble | Earl Talbot |
+| Ensemble | Emily Draper |
+| Ensemble | George Lambert |
+| Ensemble | Jenny Mac |
+| Ensemble | Joe Fields |
+| Ensemble | Annette Robinson |
+| Ensemble | Larry Williams |
+| Ensemble | Ada Elliott |
+| Ensemble | Maxine Marlowe |
+| Ensemble | Myrtle Ross |
+| Ensemble | Quina Bilotti |
+| Ensemble | Richard Ogden |
+| Ensemble | Sara Floyd |
 | Frau Wolfram | Edith Andree |
 | Lillian Bunn | Joan Engel |
 | Madame Marie | Josie Intropodi |
@@ -73,7 +487,15 @@ sources:
 | The Studio Guard | Ross Chetwynd |
 | Walter | Regis Joyce |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -93,25 +515,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Harry Moses |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Zoe Akins |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,331 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311727"
 title: "Les Liaisons Dangereuses"
 slug: "les-liaisons-dangereuses-1987"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1987-04-30"
-closing_date: "1987-09-06"
-preview_date: null
-performances: 149
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1987-04-30"
+  closing: "1987-09-06"
+counts:
+  previews: null
+  performances: 149
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1987-04-30"
+      end: "1987-09-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Le Vicomte de Valmont"
+      performer: "Alan Rickman"
+      person_id: "1917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major-domo"
+      performer: "Barry Heins"
+      person_id: "8540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Beatie Edney"
+      person_id: "8726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame de Volanges"
+      performer: "Cissy Collins"
+      person_id: "18296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Le Chevalier Danceny"
+      performer: "Hilton McRae"
+      person_id: "47077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Azolan"
+      performer: "Hugh Simon"
+      person_id: "47732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame de Rosemonde"
+      performer: "Jean Anderson"
+      person_id: "53412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame de Volanges"
+      performer: "Kristin Milward"
+      person_id: "64164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Marquise de Merteuil"
+      performer: "Lindsay Duncan"
+      person_id: "67851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lucy Aston"
+      person_id: "69997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harpsichord"
+      performer: "Michael Dansicker"
+      person_id: "78581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Suzanne Burden"
+      person_id: "102310"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Ilona Sekacz"
+      person_id: "48151"
+    - department: "direction"
+      role: "director"
+      name: "Howard Davies"
+      person_id: "47389"
+    - department: "direction"
+      role: "fight director"
+      name: "Malcom Ranson"
+      person_id: "71795"
+    - department: "design"
+      role: "costume designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "lighting designer"
+      name: "Chris Parry"
+      person_id: "17754"
+    - department: "design"
+      role: "sound designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "producer (in association with)"
+      name: "Jonathan Farkas"
+      person_id: "59125"
+    - role: "associate producer"
+      name: "Sylvia Brennick"
+      person_id: "102613"
+  crew:
+    - role: "stage manager"
+      name: "Paul Mills Holmes"
+      person_id: "87848"
+    - role: "production stage manager"
+      name: "Susie Cordon"
+      person_id: "102263"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1987-04-26"
+  last_week: "1987-09-06"
+  weeks: 20
+  total_gross: 3910600
+  total_attendance: 137581
+  total_performances: 149
+  average_ticket: 28.42
+  average_capacity_pct: 90.4
+  best_week: "1987-09-06"
+  best_week_gross: 244136
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1987-04-26"
+      gross: 125974
+      attendance: 4947
+      capacity_pct: 85.18
+      performances: 0
+    - week: "1987-05-03"
+      gross: 147580
+      attendance: 5149
+      capacity_pct: 75.99
+      performances: 5
+    - week: "1987-05-10"
+      gross: 203169
+      attendance: 7251
+      capacity_pct: 93.63
+      performances: 8
+    - week: "1987-05-17"
+      gross: 221372
+      attendance: 7468
+      capacity_pct: 96.44
+      performances: 8
+    - week: "1987-05-24"
+      gross: 223553
+      attendance: 7386
+      capacity_pct: 95.38
+      performances: 8
+    - week: "1987-05-31"
+      gross: 204278
+      attendance: 6741
+      capacity_pct: 87.05
+      performances: 8
+    - week: "1987-06-07"
+      gross: 208395
+      attendance: 6941
+      capacity_pct: 89.63
+      performances: 8
+    - week: "1987-06-14"
+      gross: 221018
+      attendance: 7368
+      capacity_pct: 95.14
+      performances: 8
+    - week: "1987-06-21"
+      gross: 214441
+      attendance: 7347
+      capacity_pct: 94.87
+      performances: 8
+    - week: "1987-06-28"
+      gross: 212963
+      attendance: 7398
+      capacity_pct: 95.53
+      performances: 8
+    - week: "1987-07-05"
+      gross: 171191
+      attendance: 6735
+      capacity_pct: 86.97
+      performances: 8
+    - week: "1987-07-12"
+      gross: 176372
+      attendance: 6298
+      capacity_pct: 81.33
+      performances: 8
+    - week: "1987-07-19"
+      gross: 172599
+      attendance: 6388
+      capacity_pct: 82.49
+      performances: 8
+    - week: "1987-07-26"
+      gross: 168323
+      attendance: 6072
+      capacity_pct: 78.41
+      performances: 8
+    - week: "1987-08-02"
+      gross: 183836
+      attendance: 6949
+      capacity_pct: 89.73
+      performances: 8
+    - week: "1987-08-09"
+      gross: 195471
+      attendance: 7368
+      capacity_pct: 95.14
+      performances: 8
+    - week: "1987-08-16"
+      gross: 196861
+      attendance: 7444
+      capacity_pct: 96.13
+      performances: 8
+    - week: "1987-08-23"
+      gross: 191740
+      attendance: 7140
+      capacity_pct: 92.2
+      performances: 8
+    - week: "1987-08-30"
+      gross: 227328
+      attendance: 7501
+      capacity_pct: 96.86
+      performances: 8
+    - week: "1987-09-06"
+      gross: 244136
+      attendance: 7690
+      capacity_pct: 99.3
+      performances: 8
+wikipedia:
+  title: "Les Liaisons Dangereuses (play)"
+  url: "https://en.wikipedia.org/wiki/Les_Liaisons_Dangereuses_%28play%29"
+  pageid: 19641627
+  match_score: 13
+  summary: "Les Liaisons Dangereuses (French: [le ljɛzɔ̃ dɑ̃ʒ(ə)ʁøz]) is a 1985 play by Christopher Hampton adapted from the 1782 novel of the same name by Pierre Choderlos de Laclos. The play was first staged by the Royal Shakespeare Company and opened at The Other Place in Stratford-upon-Avon on 24 September 1985 starring Lindsay Duncan, Alan Rickman, Juliet Stevenson, Lesley Manville, and Fiona Shaw. It made its Broadway debut in 1987, with Duncan and Rickman reprising their roles. The play has since been revived several times on Broadway and the West End.\nThe play was adapted into the 1988 film Dangerous Liaisons, directed by Stephen Frears and starring Glenn Close, John Malkovich, and Michelle Pfeiffer."
+  plot: "The plot focuses on the Marquise de Merteuil and the Vicomte de Valmont, rivals who use sex as a weapon of humiliation and degradation, all the while enjoying their cruel games. Their targets are the virtuous (and married) Madame de Tourvel and Cécile de Volanges, a young girl who has fallen in love with her music tutor, the Chevalier Danceny. In order to gain their trust, Merteuil and Valmont pretend to help the secret lovers so they can use them later in their own treacherous schemes."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Les Liaisons Dangereuses
 
 *Original play · opened 30 April 1987 at the Music Box Theatre, New York*
+
+## Summary
+
+Les Liaisons Dangereuses (French: [le ljɛzɔ̃ dɑ̃ʒ(ə)ʁøz]) is a 1985 play by Christopher Hampton adapted from the 1782 novel of the same name by Pierre Choderlos de Laclos. The play was first staged by the Royal Shakespeare Company and opened at The Other Place in Stratford-upon-Avon on 24 September 1985 starring Lindsay Duncan, Alan Rickman, Juliet Stevenson, Lesley Manville, and Fiona Shaw. It made its Broadway debut in 1987, with Duncan and Rickman reprising their roles. The play has since been revived several times on Broadway and the West End.
+The play was adapted into the 1988 film Dangerous Liaisons, directed by Stephen Frears and starring Glenn Close, John Malkovich, and Michelle Pfeiffer.
 
 ## Run
 
@@ -34,8 +335,14 @@ sources:
 | Previewed from | — |
 | Closed | 1987-09-06 |
 | Performances | 149 |
-| Theatre | Music Box Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,11 +354,18 @@ sources:
 | Le Chevalier Danceny | Hilton McRae |
 | Le Vicomte de Valmont | Alan Rickman |
 | Madame de Rosemonde | Jean Anderson |
-| Madame de Volanges | Cissy Collins, Kristin Milward |
+| Madame de Volanges | Cissy Collins |
+| Madame de Volanges | Kristin Milward |
 | Major-domo | Barry Heins |
-| Unnamed role | Beatie Edney, Lucy Aston, Suzanne Burden |
+| Unnamed role | Suzanne Burden |
+| Unnamed role | Lucy Aston |
+| Unnamed role | Beatie Edney |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -95,6 +409,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Susie Cordon |
 | stage manager | Paul Mills Holmes |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -105,17 +423,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre owner / operator | Irving Berlin |
 | vocal coach | Clive Vinson |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 20 |
+| First report | 1987-04-26 |
+| Last report | 1987-09-06 |
+| Total gross | $3,910,600 |
+| Paid attendance | 137,581 |
+| Reported performances | 149 |
+| Average ticket | $28.42 |
+| Average capacity | 90.4% |
+| Best week | 1987-09-06 · $244,136 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The plot focuses on the Marquise de Merteuil and the Vicomte de Valmont, rivals who use sex as a weapon of humiliation and degradation, all the while enjoying their cruel games. Their targets are the virtuous (and married) Madame de Tourvel and Cécile de Volanges, a young girl who has fallen in love with her music tutor, the Chevalier Danceny. In order to gain their trust, Merteuil and Valmont pretend to help the secret lovers so they can use them later in their own treacherous schemes.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Les Liaisons Dangereuses (play)](https://en.wikipedia.org/wiki/Les_Liaisons_Dangereuses_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,424 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311842"
 title: "The Goat, or Who Is Sylvia?"
 slug: "the-goat-or-who-is-sylvia-2002"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2002-03-10"
-closing_date: "2002-12-15"
-preview_date: null
-performances: 309
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2002-03-10"
+  closing: "2002-12-15"
+counts:
+  previews: null
+  performances: 309
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "2002-03-10"
+      end: "2002-12-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Martin"
+      performer: "Bill Pullman"
+      person_id: "11245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stevie"
+      performer: "Felicity LaFortune"
+      person_id: "33592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy"
+      performer: "Jeffrey Carlson"
+      person_id: "54280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stevie"
+      performer: "Mercedes Ruehl"
+      person_id: "78215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin"
+      performer: "Richard Thompson"
+      person_id: "93195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ross"
+      performer: "Stephen Rowe"
+      person_id: "101391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ross"
+      performer: "Stephen Schnetzer"
+      person_id: "101396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy"
+      performer: "Todd Swenson"
+      person_id: "105256"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "David Esbjornson"
+      person_id: "21711"
+    - department: "direction"
+      role: "assistant director"
+      name: "Leah C Gardiner"
+      person_id: "65487"
+    - department: "design"
+      role: "costume designer"
+      name: "Elizabeth Hope Clancy"
+      person_id: "29609"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Jesse Poleshuck"
+      person_id: "55127"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "sound designer"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Michael McDonald"
+      person_id: "78961"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Michele Disco"
+      person_id: "79377"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Mike Creason"
+      person_id: "79579"
+  producers:
+    - role: "producer"
+      name: "Sine  ZPI"
+      person_id: "100331"
+  crew:
+    - role: "stage manager"
+      name: "Charles Means"
+      person_id: "16737"
+    - role: "production stage manager"
+      name: "Erica Schwartz"
+      person_id: "31308"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2002-02-17"
+  last_week: "2002-12-15"
+  weeks: 43
+  total_gross: 7932478
+  total_attendance: 179887
+  total_performances: 309
+  average_ticket: 44.1
+  average_capacity_pct: 68.0
+  best_week: "2002-12-08"
+  best_week_gross: 278967
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2002-02-17"
+      gross: 61603
+      attendance: 1542
+      capacity_pct: 95.9
+      performances: 0
+    - week: "2002-02-24"
+      gross: 197456
+      attendance: 5164
+      capacity_pct: 91.76
+      performances: 0
+    - week: "2002-03-03"
+      gross: 200204
+      attendance: 5226
+      capacity_pct: 92.86
+      performances: 0
+    - week: "2002-03-10"
+      gross: 200611
+      attendance: 5227
+      capacity_pct: 81.27
+      performances: 1
+    - week: "2002-03-17"
+      gross: 204235
+      attendance: 4369
+      capacity_pct: 67.93
+      performances: 8
+    - week: "2002-03-24"
+      gross: 205404
+      attendance: 4527
+      capacity_pct: 70.38
+      performances: 8
+    - week: "2002-03-31"
+      gross: 182607
+      attendance: 3820
+      capacity_pct: 59.39
+      performances: 8
+    - week: "2002-04-07"
+      gross: 134198
+      attendance: 2652
+      capacity_pct: 41.23
+      performances: 8
+    - week: "2002-04-14"
+      gross: 122508
+      attendance: 2487
+      capacity_pct: 38.67
+      performances: 8
+    - week: "2002-04-21"
+      gross: 123777
+      attendance: 2706
+      capacity_pct: 42.07
+      performances: 8
+    - week: "2002-04-28"
+      gross: 125482
+      attendance: 3102
+      capacity_pct: 48.23
+      performances: 8
+    - week: "2002-05-05"
+      gross: 122149
+      attendance: 3237
+      capacity_pct: 50.33
+      performances: 8
+    - week: "2002-05-12"
+      gross: 140761
+      attendance: 3620
+      capacity_pct: 56.28
+      performances: 8
+    - week: "2002-05-19"
+      gross: 160916
+      attendance: 4433
+      capacity_pct: 68.92
+      performances: 8
+    - week: "2002-05-26"
+      gross: 160741
+      attendance: 4467
+      capacity_pct: 69.45
+      performances: 8
+    - week: "2002-06-02"
+      gross: 154015
+      attendance: 4282
+      capacity_pct: 66.57
+      performances: 8
+    - week: "2002-06-09"
+      gross: 212613
+      attendance: 5457
+      capacity_pct: 84.84
+      performances: 8
+    - week: "2002-06-16"
+      gross: 190657
+      attendance: 4921
+      capacity_pct: 76.51
+      performances: 8
+    - week: "2002-06-23"
+      gross: 189277
+      attendance: 4715
+      capacity_pct: 73.31
+      performances: 8
+    - week: "2002-06-30"
+      gross: 186378
+      attendance: 4401
+      capacity_pct: 68.42
+      performances: 8
+    - week: "2002-07-07"
+      gross: 139868
+      attendance: 3337
+      capacity_pct: 51.88
+      performances: 8
+    - week: "2002-07-14"
+      gross: 169022
+      attendance: 3816
+      capacity_pct: 59.33
+      performances: 8
+    - week: "2002-07-21"
+      gross: 158599
+      attendance: 3599
+      capacity_pct: 55.95
+      performances: 8
+    - week: "2002-07-28"
+      gross: 177581
+      attendance: 4220
+      capacity_pct: 65.61
+      performances: 8
+    - week: "2002-08-04"
+      gross: 166882
+      attendance: 4011
+      capacity_pct: 62.36
+      performances: 8
+    - week: "2002-08-11"
+      gross: 178450
+      attendance: 4667
+      capacity_pct: 72.56
+      performances: 8
+    - week: "2002-08-18"
+      gross: 166045
+      attendance: 4146
+      capacity_pct: 64.46
+      performances: 8
+    - week: "2002-08-25"
+      gross: 165060
+      attendance: 4112
+      capacity_pct: 63.93
+      performances: 8
+    - week: "2002-09-01"
+      gross: 211685
+      attendance: 4781
+      capacity_pct: 74.33
+      performances: 8
+    - week: "2002-09-15"
+      gross: 82298
+      attendance: 1954
+      capacity_pct: 60.76
+      performances: 4
+    - week: "2002-09-22"
+      gross: 182960
+      attendance: 4070
+      capacity_pct: 63.28
+      performances: 8
+    - week: "2002-09-29"
+      gross: 207669
+      attendance: 4652
+      capacity_pct: 72.33
+      performances: 8
+    - week: "2002-10-06"
+      gross: 221957
+      attendance: 5094
+      capacity_pct: 79.2
+      performances: 8
+    - week: "2002-10-13"
+      gross: 252871
+      attendance: 5280
+      capacity_pct: 82.09
+      performances: 8
+    - week: "2002-10-20"
+      gross: 249336
+      attendance: 5083
+      capacity_pct: 79.03
+      performances: 8
+    - week: "2002-10-27"
+      gross: 242970
+      attendance: 5054
+      capacity_pct: 78.58
+      performances: 8
+    - week: "2002-11-03"
+      gross: 203583
+      attendance: 4326
+      capacity_pct: 67.26
+      performances: 8
+    - week: "2002-11-10"
+      gross: 260590
+      attendance: 4864
+      capacity_pct: 75.62
+      performances: 8
+    - week: "2002-11-17"
+      gross: 246181
+      attendance: 4498
+      capacity_pct: 69.93
+      performances: 8
+    - week: "2002-11-24"
+      gross: 226145
+      attendance: 4227
+      capacity_pct: 65.72
+      performances: 8
+    - week: "2002-12-01"
+      gross: 251200
+      attendance: 4661
+      capacity_pct: 72.47
+      performances: 8
+    - week: "2002-12-08"
+      gross: 278967
+      attendance: 5022
+      capacity_pct: 78.08
+      performances: 8
+    - week: "2002-12-15"
+      gross: 216967
+      attendance: 4058
+      capacity_pct: 63.09
+      performances: 8
+wikipedia:
+  title: "The Goat, or Who Is Sylvia?"
+  url: "https://en.wikipedia.org/wiki/The_Goat%2C_or_Who_Is_Sylvia%3F"
+  pageid: 515790
+  match_score: 9
+  summary: "The Goat, or Who Is Sylvia? is a full-length play written in 2000 by Edward Albee which opened on Broadway in 2002. It won the 2002 Tony Award for Best Play, the 2002 Drama Desk Award for Outstanding Play, and was a finalist for the 2003 Pulitzer Prize for Drama. The play transferred to London in 2004 and received nominations for Best Play at the 2005 Oliver Awards and the 2005 Critic's Choice Awards."
+  plot: "It's Martin's 50th birthday. In his suburban living room, he and his wife Stevie prepare to be interviewed on television by their friend Ross. Martin seems distracted and cannot remember anything. Stevie casually asks Martin about a woman's business card in his pocket and his odd scent. Martin denies having an affair with a woman, but confesses to falling in love with a goat named Sylvia. Stevie laughs it off, thinking it is a joke. Stevie leaves when Ross arrives. Ross begins interviewing Martin, congratulating him for being the youngest man ever to win the Pritzker Prize and recently being chosen to design a multi-billion-dollar city. However, Ross soon becomes frustrated with Martin’s inability to concentrate on the interview. Martin confides that the reason for his absent-mindedness is his affair with Sylvia, which began during his search for a country home. Amazed that Martin could fall in love with anyone but Stevie, Ross asks repeatedly, \"Who is Sylvia?\" Martin reveals a photo of Sylvia and Ross screams that Sylvia is a goat.\n\nRoss has written Stevie a letter regarding Martin's affair and Sylvia's identity. Stevie confronts Martin about this, with their son Billy also in the room. Billy is shocked and flees (throughout this scene, he enters and exits sporadically). Stevie recounts the normalcy of her life before she opened Ross's letter. She realizes that Martin was telling the truth in Scene 1 and that she was right to worry about the business card and the odd scent. The card belongs to a member of a support group for bestiality. Martin claims that people like him seek animal company as a coping mechanism. For him, Sylvia is not just an animal; she has a soul and reciprocates his love. As Martin tries to justify himself, Stevie breaks various objects and overturns furniture. Finally, she exits, vowing revenge.\n\nBilly enters the ruined living room where Martin remains. Billy claims that Martin and Stevie are good people and are better than most of his classmates' parents. However, he begins crying once he realizes that Martin's bestiality has torn their once happy family apart beyond repair.\nOverwhelmed with a sense of loss and love for his father, Billy embraces Martin and kisses him sexually on the mouth. Martin pushes Billy away just as Ross enters to witness the scene. Martin angrily defends both his son and himself. Ross says he received a call from Stevie saying Martin needed him. Ross and Martin spar over Ross's letter and how Martin's public image can be saved from disgrace.\nStevie then enters, dragging a dead goat. With directions from Ross to the farm where Sylvia was kept, she found and killed the goat, because she could not stand the idea that she and Sylvia loved Martin equally, and were loved as equally by him. The scene and play ends with a tableau as Ross freezes, Stevie remains emotionless, Martin breaks down in tears, and Billy quietly tries to address his parents."
+  awards_text: "The play was a finalist for the 2003 Pulitzer Prize for Drama (won that year by Anna in the Tropics)."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Goat, or Who Is Sylvia?
 
 *Original play · opened 10 March 2002 at the John Golden Theatre, New York*
+
+## Summary
+
+The Goat, or Who Is Sylvia? is a full-length play written in 2000 by Edward Albee which opened on Broadway in 2002. It won the 2002 Tony Award for Best Play, the 2002 Drama Desk Award for Outstanding Play, and was a finalist for the 2003 Pulitzer Prize for Drama. The play transferred to London in 2004 and received nominations for Best Play at the 2005 Oliver Awards and the 2005 Critic's Choice Awards.
 
 ## Run
 
@@ -34,19 +428,37 @@ sources:
 | Previewed from | — |
 | Closed | 2002-12-15 |
 | Performances | 309 |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Billy | Jeffrey Carlson, Todd Swenson |
-| Martin | Bill Pullman, Richard Thompson |
-| Ross | Stephen Rowe, Stephen Schnetzer |
-| Stevie | Felicity LaFortune, Mercedes Ruehl |
+| Billy | Todd Swenson |
+| Billy | Jeffrey Carlson |
+| Martin | Bill Pullman |
+| Martin | Richard Thompson |
+| Ross | Stephen Rowe |
+| Ross | Stephen Schnetzer |
+| Stevie | Felicity LaFortune |
+| Stevie | Mercedes Ruehl |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -88,6 +500,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Erica Schwartz |
 | stage manager | Charles Means |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -96,17 +512,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Carol Rosegg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 43 |
+| First report | 2002-02-17 |
+| Last report | 2002-12-15 |
+| Total gross | $7,932,478 |
+| Paid attendance | 179,887 |
+| Reported performances | 309 |
+| Average ticket | $44.10 |
+| Average capacity | 68.0% |
+| Best week | 2002-12-08 · $278,967 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+It's Martin's 50th birthday. In his suburban living room, he and his wife Stevie prepare to be interviewed on television by their friend Ross. Martin seems distracted and cannot remember anything. Stevie casually asks Martin about a woman's business card in his pocket and his odd scent. Martin denies having an affair with a woman, but confesses to falling in love with a goat named Sylvia. Stevie laughs it off, thinking it is a joke. Stevie leaves when Ross arrives. Ross begins interviewing Martin, congratulating him for being the youngest man ever to win the Pritzker Prize and recently being chosen to design a multi-billion-dollar city. However, Ross soon becomes frustrated with Martin’s inability to concentrate on the interview. Martin confides that the reason for his absent-mindedness is his affair with Sylvia, which began during his search for a country home. Amazed that Martin could fall in love with anyone but Stevie, Ross asks repeatedly, "Who is Sylvia?" Martin reveals a photo of Sylvia and Ross screams that Sylvia is a goat.
+
+Ross has written Stevie a letter regarding Martin's affair and Sylvia's identity. Stevie confronts Martin about this, with their son Billy also in the room. Billy is shocked and flees (throughout this scene, he enters and exits sporadically). Stevie recounts the normalcy of her life before she opened Ross's letter. She realizes that Martin was telling the truth in Scene 1 and that she was right to worry about the business card and the odd scent. The card belongs to a member of a support group for bestiality. Martin claims that people like him seek animal company as a coping mechanism. For him, Sylvia is not just an animal; she has a soul and reciprocates his love. As Martin tries to justify himself, Stevie breaks various objects and overturns furniture. Finally, she exits, vowing revenge.
+
+Billy enters the ruined living room where Martin remains. Billy claims that Martin and Stevie are good people and are better than most of his classmates' parents. However, he begins crying once he realizes that Martin's bestiality has torn their once happy family apart beyond repair.
+Overwhelmed with a sense of loss and love for his father, Billy embraces Martin and kisses him sexually on the mouth. Martin pushes Billy away just as Ross enters to witness the scene. Martin angrily defends both his son and himself. Ross says he received a call from Stevie saying Martin needed him. Ross and Martin spar over Ross's letter and how Martin's public image can be saved from disgrace.
+Stevie then enters, dragging a dead goat. With directions from Ross to the farm where Sylvia was kept, she found and killed the goat, because she could not stand the idea that she and Sylvia loved Martin equally, and were loved as equally by him. The scene and play ends with a tableau as Ross freezes, Stevie remains emotionless, Martin breaks down in tears, and Billy quietly tries to address his parents.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Goat, or Who Is Sylvia?](https://en.wikipedia.org/wiki/The_Goat%2C_or_Who_Is_Sylvia%3F) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

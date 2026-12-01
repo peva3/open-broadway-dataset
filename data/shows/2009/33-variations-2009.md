@@ -1,30 +1,367 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311892"
 title: "33 Variations"
 slug: "33-variations-2009"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2009-03-09"
-closing_date: "2009-05-21"
-preview_date: null
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Eugene O'Neill Theatre"
-  city: "New York"
-  id: "5032"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2009-03-09"
+  closing: "2009-05-21"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Eugene O'Neill Theatre"
+      city: "New York"
+      start: "2009-03-09"
+      end: "2009-05-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dr. Katherine Brandt"
+      performer: "Caitlin O'Connell"
+      person_id: "13981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike Clark"
+      performer: "Colin Hanks"
+      person_id: "19318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pianist"
+      performer: "Diane Walsh"
+      person_id: "23414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anton Diabelli"
+      performer: "Don Amendolia"
+      person_id: "23900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Emily Donahoe"
+      person_id: "30687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anton Schindler"
+      performer: "Erik Steele"
+      person_id: "31351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Katherine Brandt"
+      performer: "Jane Fonda"
+      person_id: "52571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Winther"
+      person_id: "79301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara Brandt"
+      performer: "Samantha Mathis"
+      person_id: "98251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Scott Barrow"
+      person_id: "98933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Gertie Ladenburger"
+      performer: "Susan Kellermann"
+      person_id: "102118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ludwig van Beethoven"
+      performer: "Zach Grenier"
+      person_id: "112460"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Diane Walsh"
+      person_id: "23414"
+    - department: "music"
+      role: "composer"
+      name: "Ludwig van+Beethoven"
+      person_id: "70097"
+    - department: "direction"
+      role: "choreographer"
+      name: "Daniel Pelzig"
+      person_id: "21035"
+    - department: "direction"
+      role: "assistant director"
+      name: "Jimmy Maize"
+      person_id: "55679"
+    - department: "direction"
+      role: "director"
+      name: "Moisés Kaufman"
+      person_id: "81481"
+    - department: "design"
+      role: "assistant projection designer"
+      name: "Adam Larsen"
+      person_id: "802"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Amelia Dombrowski"
+      person_id: "4252"
+    - department: "design"
+      role: "sound designer"
+      name: "André J Pluess"
+      person_id: "4842"
+    - department: "design"
+      role: "make-up designer (for ms. fonda)"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "costume designer (additional costumes)"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "lighting designer"
+      name: "\"iii\" David Lander"
+      person_id: "21955"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "scenic designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "costume designer"
+      name: "Janice Pytel"
+      person_id: "53001"
+    - department: "design"
+      role: "projection designer"
+      name: "Jeff Sugg"
+      person_id: "54232"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Justin Partier"
+      person_id: "61588"
+    - department: "design"
+      role: "hair and wig designer (for ms. fonda)"
+      name: "Martial Corneville"
+      person_id: "75200"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Nick Borisjuk"
+      person_id: "84646"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Shoko Kambara"
+      person_id: "99984"
+  producers:
+    - role: "producer (original)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (premiered at)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Barbara Whitman"
+      person_id: "8419"
+    - role: "producer (subsequent production)"
+      name: "The+La+Jolla+Playhouse"
+      person_id: "103818"
+  crew:
+    - role: "production manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "production stage manager"
+      name: "Linda Marvel"
+      person_id: "67791"
+    - role: "assistant stage manager"
+      name: "Melissa M Spengler"
+      person_id: "78105"
+    - role: "stage manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2009-02-15"
+  last_week: "2009-05-24"
+  weeks: 15
+  total_gross: 4380302
+  total_attendance: 70012
+  total_performances: 85
+  average_ticket: 62.57
+  average_capacity_pct: 57.0
+  best_week: "2009-03-22"
+  best_week_gross: 367554
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2009-02-15"
+      gross: 246337
+      attendance: 4154
+      capacity_pct: 56.04
+      performances: 0
+    - week: "2009-02-22"
+      gross: 257720
+      attendance: 4386
+      capacity_pct: 51.77
+      performances: 0
+    - week: "2009-03-01"
+      gross: 255692
+      attendance: 4740
+      capacity_pct: 55.95
+      performances: 0
+    - week: "2009-03-08"
+      gross: 269780
+      attendance: 4961
+      capacity_pct: 58.34
+      performances: 0
+    - week: "2009-03-15"
+      gross: 317866
+      attendance: 5119
+      capacity_pct: 60.2
+      performances: 8
+    - week: "2009-03-22"
+      gross: 367554
+      attendance: 5322
+      capacity_pct: 62.58
+      performances: 8
+    - week: "2009-03-29"
+      gross: 304731
+      attendance: 4990
+      capacity_pct: 58.68
+      performances: 8
+    - week: "2009-04-05"
+      gross: 303803
+      attendance: 4948
+      capacity_pct: 58.18
+      performances: 8
+    - week: "2009-04-12"
+      gross: 325279
+      attendance: 5261
+      capacity_pct: 61.87
+      performances: 8
+    - week: "2009-04-19"
+      gross: 301812
+      attendance: 4505
+      capacity_pct: 52.98
+      performances: 8
+    - week: "2009-04-26"
+      gross: 291195
+      attendance: 4526
+      capacity_pct: 53.22
+      performances: 8
+    - week: "2009-05-03"
+      gross: 280760
+      attendance: 4238
+      capacity_pct: 49.84
+      performances: 8
+    - week: "2009-05-10"
+      gross: 287867
+      attendance: 4356
+      capacity_pct: 51.22
+      performances: 8
+    - week: "2009-05-17"
+      gross: 333656
+      attendance: 5092
+      capacity_pct: 59.88
+      performances: 8
+    - week: "2009-05-24"
+      gross: 236250
+      attendance: 3414
+      capacity_pct: 64.23
+      performances: 5
+wikipedia:
+  title: "33 Variations"
+  url: "https://en.wikipedia.org/wiki/33_Variations"
+  pageid: 21995189
+  match_score: 9
+  summary: "33 Variations is a play by Moisés Kaufman, inspired by Ludwig van Beethoven's Diabelli Variations. It débuted on Broadway on March 9, 2009, starring Jane Fonda. Originally written in 2007, its world première was held at Arena Stage in Washington, D.C. before continuing on to La Jolla Playhouse in 2008."
+  plot: "The play simultaneously examines the creative process behind Beethoven's Diabelli Variations and the journey of a musicologist, Katherine Brandt, to discover the meaning behind why Beethoven was compelled to write thirty-three distinct variations on a simple theme by a minor music publisher. The progression of her Amyotrophic lateral sclerosis (ALS) and her relationship with her daughter are also themes of the story, as is Beethoven's growing deafness.\nThe action takes place both in Beethoven's time and the present, switching back and forth between the two. However, at certain key points, characters from both time periods appear on stage to deliver lines simultaneously, emphasizing the parallels between the exploits of both sets of characters."
+  awards_text: "2009 Tony Awards:\n\nBest Play (nominated)\nBest Performance by a Leading Actress in a Play, Jane Fonda (nominated)\nBest Performance by a Featured Actor in a Play, Zach Grenier (nominated)\nBest Scenic Design of a Play, Derek McLane (WINNER)\nBest Lighting Design of a Play, David Lander (nominated)\nIt won the 2007 Edgerton New American Play Award  and the 2008 Harold and Mimi Steinberg American Theatre Critics Association New Play Award."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # 33 Variations
 
 *Original play · opened 09 March 2009 at the Eugene O'Neill Theatre, New York*
+
+## Summary
+
+33 Variations is a play by Moisés Kaufman, inspired by Ludwig van Beethoven's Diabelli Variations. It débuted on Broadway on March 9, 2009, starring Jane Fonda. Originally written in 2007, its world première was held at Arena Stage in Washington, D.C. before continuing on to La Jolla Playhouse in 2008.
 
 ## Run
 
@@ -34,8 +371,14 @@ sources:
 | Previewed from | — |
 | Closed | 2009-05-21 |
 | Performances | unknown |
-| Theatre | Eugene O'Neill Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Eugene O'Neill Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,13 +388,20 @@ sources:
 | Anton Schindler | Erik Steele |
 | Clara Brandt | Samantha Mathis |
 | Dr. Gertie Ladenburger | Susan Kellermann |
-| Dr. Katherine Brandt | Caitlin O'Connell, Jane Fonda |
-| Ensemble | Emily Donahoe, Michael Winther, Scott Barrow |
+| Dr. Katherine Brandt | Caitlin O'Connell |
+| Dr. Katherine Brandt | Jane Fonda |
+| Ensemble | Emily Donahoe |
+| Ensemble | Michael Winther |
+| Ensemble | Scott Barrow |
 | Ludwig van Beethoven | Zach Grenier |
 | Mike Clark | Colin Hanks |
 | Pianist | Diane Walsh |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -111,6 +461,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Linda Marvel |
 | stage manager | Pat Sosnow |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -121,18 +475,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 15 |
+| First report | 2009-02-15 |
+| Last report | 2009-05-24 |
+| Total gross | $4,380,302 |
+| Paid attendance | 70,012 |
+| Reported performances | 85 |
+| Average ticket | $62.57 |
+| Average capacity | 57.0% |
+| Best week | 2009-03-22 · $367,554 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play simultaneously examines the creative process behind Beethoven's Diabelli Variations and the journey of a musicologist, Katherine Brandt, to discover the meaning behind why Beethoven was compelled to write thirty-three distinct variations on a simple theme by a minor music publisher. The progression of her Amyotrophic lateral sclerosis (ALS) and her relationship with her daughter are also themes of the story, as is Beethoven's growing deafness.
+The action takes place both in Beethoven's time and the present, switching back and forth between the two. However, at certain key points, characters from both time periods appear on stage to deliver lines simultaneously, emphasizing the parallels between the exploits of both sets of characters.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [33 Variations](https://en.wikipedia.org/wiki/33_Variations) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,25 +1,203 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323293"
 title: "Little Black Sheep"
 slug: "little-black-sheep-1975"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1975-05-07"
-closing_date: "1975-06-01"
-preview_date: null
-performances: 33
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1975-05-07"
+  closing: "1975-06-01"
+counts:
+  previews: null
+  performances: 33
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "1975-05-07"
+      end: "1975-06-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sister Mary Charles"
+      performer: "Diane Kagan"
+      person_id: "23386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael George"
+      performer: "Douglas Jones"
+      person_id: "25699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnnie Rock"
+      performer: "Edward Grover"
+      person_id: "27933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vinnie Caputo"
+      performer: "Gastone Rossilli"
+      person_id: "37803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael George"
+      performer: "John Christopher Jones"
+      person_id: "57120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Finley"
+      performer: "Joseph Warren"
+      person_id: "60087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Hassler"
+      performer: "\"i\" Ken Howard"
+      person_id: "63168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Morlino"
+      performer: "Pierre Epstein"
+      person_id: "90168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willie Schmidt"
+      performer: "Stefan Schnabel"
+      person_id: "101018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Morlino"
+      performer: "Tom Toner"
+      person_id: "105643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Hassler"
+      performer: "Will Lyman"
+      person_id: "110001"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Edward Payson Call"
+      person_id: "28199"
+    - department: "direction"
+      role: "nysf technical director"
+      name: "Mervyn Haines Jr."
+      person_id: "78318"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "costume designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+  crew:
+    - role: "nysf production manager"
+      name: "Andrew Mihok"
+      person_id: "4766"
+    - role: "production stage manager"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
+    - role: "stage manager"
+      name: "John Beven"
+      person_id: "56904"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Little Black Sheep
@@ -34,23 +212,40 @@ sources:
 | Previewed from | — |
 | Closed | 1975-06-01 |
 | Performances | 33 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Father Finley | Joseph Warren |
-| Henry Morlino | Pierre Epstein, Tom Toner |
-| Jack Hassler | "i" Ken Howard, Will Lyman |
+| Henry Morlino | Tom Toner |
+| Henry Morlino | Pierre Epstein |
+| Jack Hassler | Will Lyman |
+| Jack Hassler | "i" Ken Howard |
 | Johnnie Rock | Edward Grover |
-| Michael George | Douglas Jones, John Christopher Jones |
+| Michael George | Douglas Jones |
+| Michael George | John Christopher Jones |
 | Sister Mary Charles | Diane Kagan |
 | Vinnie Caputo | Gastone Rossilli |
 | Willie Schmidt | Stefan Schnabel |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -88,6 +283,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Jason Steven Cohen |
 | stage manager | John Beven |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +294,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | nysf production supervisor | Tom Gardner |
 | playwright | Anthony Scully |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,209 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323150"
 title: "Wait Until Dark"
 slug: "wait-until-dark-1966"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1966-02-02"
-closing_date: "1966-12-31"
-preview_date: null
-performances: 374
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1966-02-02"
+  closing: "1966-12-31"
+counts:
+  previews: null
+  performances: 374
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1966-02-02"
+      end: "1966-12-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Susy Hendrix"
+      performer: "Dixie Marquis"
+      person_id: "23663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Hendrix"
+      performer: "James Congdon"
+      person_id: "51349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Roat, Jr."
+      performer: "James Tolkan"
+      person_id: "52226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria"
+      performer: "Julie Herrod"
+      person_id: "61189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susy Hendrix"
+      performer: "Lee Remick"
+      person_id: "65712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike Talman"
+      performer: "Mitchell Ryan"
+      person_id: "81210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Richard Kuss"
+      person_id: "92893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Roat, Jr."
+      performer: "Robert Duvall"
+      person_id: "94017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria"
+      performer: "Susan Dunfee"
+      person_id: "102074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sgt. Carlino"
+      performer: "Val Bisoglio"
+      person_id: "106523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "William Jordan"
+      person_id: "110965"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Arthur Penn"
+      person_id: "7233"
+    - department: "design"
+      role: "wig designer"
+      name: "Dick Smith"
+      person_id: "23525"
+    - department: "design"
+      role: "lighting designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "sound designer"
+      name: "Robert Liftin"
+      person_id: "94422"
+    - department: "design"
+      role: "costume designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+  producers:
+    - role: "producer"
+      name: "Fred Coe"
+      person_id: "36352"
+    - role: "producer (in association with)"
+      name: "Ltd. Hiller Productions"
+      person_id: "47067"
+  crew:
+    - role: "stage manager"
+      name: "Ellen Wittman"
+      person_id: "30026"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Wait Until Dark"
+  url: "https://en.wikipedia.org/wiki/Wait_Until_Dark"
+  pageid: 217755
+  match_score: 9
+  summary: "Wait Until Dark is a play by Frederick Knott, first performed on Broadway in 1966 and often revived since then. A film adaptation was released in 1967, and the play was published in the same year."
+  plot: "Susy Hendrix is a blind Greenwich Village housewife who becomes the target of three con-men searching for the heroin hidden in a doll, which her husband Sam unwittingly transported from Canada as a favor to a woman who has since been murdered. \"Roat\" leads his companions into thinking that they are going to be rich and will get the heroin soon enough, but in the end he murders all of his partners after they outlive their usefulness.\nThe trio tries to convince Susy that her husband will be suspected of murdering the woman, and the only way to protect him is to give them the doll, which connects him to her. Little do the men know that Gloria, a little girl in the upstairs apartment, has stolen the doll after finding out it was not a gift for her.\nOne of the men poses as Sergeant Carlino, a strange police detective, while another poses as Mike, an old friend of her husband dropping by for a visit. Susy relies on \"Mike\", and he eventually begins to feel sympathy for her.\n\"Roat\" poses as both the elderly Mr. Roat and his \"son\", Roat Junior. Roat Senior ransacks Susy's room and steals a wedding photo from the bedroom. He threatens Susy's and her husband's well-being, so she calls the police.  Her call is intercepted by \"Mike\", and Susy is visited by \"Sergeant Carlino\".\nGloria returns and admits her theft of the doll, and Susy hides it. Susy contacts \"Mike\" to ask for help now that the doll is found. Gloria has been watching the nearby phone booth used by the con-men, and she alerts Susy that all three of the men she has been dealing with are tricking her. Susy sends Gloria to meet her husband on his way home from work, and begins planning to handle the intruders.\nRoat kills both of his partners after the men discover Susy has the doll in the apartment. He spills gas around the apartment to destroy any evidence.\nSusy turns off all the lights so that \"Roat\" cannot see her. \"Roat\" uses matches to see until Susy douses him with the gasoline. He uses the refrigerator light to see, threatens Susy, and tries to kill her. She ultimately defeats \"Roat\".\nSam bursts in with the police and finds that Susy has already dealt with Roat.  He sees that Mike is also dead. Gloria yells at the police when they appear too patronizing to Susy and defends Susy's ability to take care of herself. After the police leave, Susy and Sam embrace."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Wait Until Dark
 
 *Original play · opened 02 February 1966 at the Ethel Barrymore Theatre, New York*
+
+## Summary
+
+Wait Until Dark is a play by Frederick Knott, first performed on Broadway in 1966 and often revived since then. A film adaptation was released in 1967, and the play was published in the same year.
 
 ## Run
 
@@ -34,22 +213,40 @@ sources:
 | Previewed from | — |
 | Closed | 1966-12-31 |
 | Performances | 374 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Gloria | Julie Herrod, Susan Dunfee |
-| Harry Roat, Jr. | James Tolkan, Robert Duvall |
+| Gloria | Susan Dunfee |
+| Gloria | Julie Herrod |
+| Harry Roat, Jr. | James Tolkan |
+| Harry Roat, Jr. | Robert Duvall |
 | Mike Talman | Mitchell Ryan |
-| Policeman | Richard Kuss, William Jordan |
+| Policeman | William Jordan |
+| Policeman | Richard Kuss |
 | Sam Hendrix | James Congdon |
 | Sgt. Carlino | Val Bisoglio |
-| Susy Hendrix | Dixie Marquis, Lee Remick |
+| Susy Hendrix | Dixie Marquis |
+| Susy Hendrix | Lee Remick |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,6 +283,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Ellen Wittman |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +296,41 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Porter Van Zandt |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Susy Hendrix is a blind Greenwich Village housewife who becomes the target of three con-men searching for the heroin hidden in a doll, which her husband Sam unwittingly transported from Canada as a favor to a woman who has since been murdered. "Roat" leads his companions into thinking that they are going to be rich and will get the heroin soon enough, but in the end he murders all of his partners after they outlive their usefulness.
+The trio tries to convince Susy that her husband will be suspected of murdering the woman, and the only way to protect him is to give them the doll, which connects him to her. Little do the men know that Gloria, a little girl in the upstairs apartment, has stolen the doll after finding out it was not a gift for her.
+One of the men poses as Sergeant Carlino, a strange police detective, while another poses as Mike, an old friend of her husband dropping by for a visit. Susy relies on "Mike", and he eventually begins to feel sympathy for her.
+"Roat" poses as both the elderly Mr. Roat and his "son", Roat Junior. Roat Senior ransacks Susy's room and steals a wedding photo from the bedroom. He threatens Susy's and her husband's well-being, so she calls the police.  Her call is intercepted by "Mike", and Susy is visited by "Sergeant Carlino".
+Gloria returns and admits her theft of the doll, and Susy hides it. Susy contacts "Mike" to ask for help now that the doll is found. Gloria has been watching the nearby phone booth used by the con-men, and she alerts Susy that all three of the men she has been dealing with are tricking her. Susy sends Gloria to meet her husband on his way home from work, and begins planning to handle the intruders.
+Roat kills both of his partners after the men discover Susy has the doll in the apartment. He spills gas around the apartment to destroy any evidence.
+Susy turns off all the lights so that "Roat" cannot see her. "Roat" uses matches to see until Susy douses him with the gasoline. He uses the refrigerator light to see, threatens Susy, and tries to kill her. She ultimately defeats "Roat".
+Sam bursts in with the police and finds that Susy has already dealt with Roat.  He sees that Mike is also dead. Gloria yells at the police when they appear too patronizing to Susy and defends Susy's ability to take care of herself. After the police leave, Susy and Sam embrace.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Wait Until Dark](https://en.wikipedia.org/wiki/Wait_Until_Dark) (CC BY-SA).

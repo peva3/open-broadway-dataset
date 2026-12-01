@@ -1,30 +1,155 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322918"
 title: "Janus"
 slug: "janus-1955"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1955-11-24"
-closing_date: "1956-06-30"
-preview_date: null
-performances: 251
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1955-11-24"
+  closing: "1956-06-30"
+counts:
+  previews: null
+  performances: 251
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1955-11-24"
+      end: "1956-06-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Denny"
+      performer: "Claude Dauphin"
+      person_id: "18765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessica"
+      performer: "Margaret Sullavan"
+      person_id: "72675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Addy"
+      performer: "Mary Finney"
+      person_id: "75765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Harper"
+      performer: "Robert Emhardt"
+      person_id: "94055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gil"
+      performer: "Robert Preston"
+      person_id: "94680"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Reginald Denham"
+      person_id: "92035"
+    - department: "design"
+      role: "lighting designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Arthur Marlowe"
+      person_id: "7171"
+    - role: "production stage manager"
+      name: "William Chambers"
+      person_id: "110378"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Janus (play)"
+  url: "https://en.wikipedia.org/wiki/Janus_%28play%29"
+  pageid: 53102951
+  match_score: 10
+  summary: "Janus is a 1955 romantic comedy play by Carolyn Green."
+  plot: "The action concerns two people, Jessica and Denny (married, but not to each other), who get together in New York for a couple of months each year, to engage romantically and also to write a novel each year, which novels (published under the pen name \"Janus\") are regularly best-sellers. Jessica's husband (a shipping tycoon) turns up for a surprise visit, and complications ensue, including a dogged taxman who is after Denny for false tax filings – specifically, not claiming enough deductions. The taxman proves that the shipping tycoon owes enormous taxes on his wife's earnings, and so for their financial well-being – and since Jessica is so charming about it all – he accepts the arrangement, and all ends well."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Janus
 
 *Original play · opened 24 November 1955 at the Plymouth Theatre, New York*
+
+## Summary
+
+Janus is a 1955 romantic comedy play by Carolyn Green.
 
 ## Run
 
@@ -34,8 +159,14 @@ sources:
 | Previewed from | — |
 | Closed | 1956-06-30 |
 | Performances | 251 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,7 +178,15 @@ sources:
 | Miss Addy | Mary Finney |
 | Mr. Harper | Robert Emhardt |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,6 +215,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | William Chambers |
 | stage manager | Arthur Marlowe |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -85,17 +228,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre operator | Select Operating Corporation |
 | theatre owner | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The action concerns two people, Jessica and Denny (married, but not to each other), who get together in New York for a couple of months each year, to engage romantically and also to write a novel each year, which novels (published under the pen name "Janus") are regularly best-sellers. Jessica's husband (a shipping tycoon) turns up for a surprise visit, and complications ensue, including a dogged taxman who is after Denny for false tax filings – specifically, not claiming enough deductions. The taxman proves that the shipping tycoon owes enormous taxes on his wife's earnings, and so for their financial well-being – and since Jessica is so charming about it all – he accepts the arrangement, and all ends well.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Janus (play)](https://en.wikipedia.org/wiki/Janus_%28play%29) (CC BY-SA).

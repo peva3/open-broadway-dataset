@@ -1,30 +1,264 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3090"
 title: "Ain't Supposed to Die a Natural Death"
 slug: "ain-t-supposed-to-die-a-natural-death-1971"
+aliases:
+  - "Ain't Supposed to Die a Natural Death Tunes from Blackness (full title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1971-10-20"
-closing_date: "1972-07-30"
-preview_date: null
-performances: 325
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1971-10-20"
+  closing: "1972-07-30"
+counts:
+  previews: null
+  performances: 325
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1971-10-20"
+      end: "1972-07-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Arthur French"
+      person_id: "7004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Barbara Alston"
+      person_id: "8107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Beatrice Winde"
+      person_id: "8919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bill Duke"
+      person_id: "11109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carl Gordon"
+      person_id: "14278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Clebert Ford"
+      person_id: "18946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dick Anthony Williams"
+      person_id: "23437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Garrett Morris"
+      person_id: "37636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gloria Edwards"
+      person_id: "41052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jimmy Hayeson"
+      person_id: "55665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joe Fields"
+      person_id: "56316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lauren Jones"
+      person_id: "65075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Madge Wells"
+      person_id: "71465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marilyn Coleman"
+      person_id: "73821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Minnie Gentry"
+      person_id: "80293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ralph Wilcox"
+      person_id: "91227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sati Jamal"
+      person_id: "98858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Toney Brealond"
+      person_id: "105783"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Melvin Van Peebles"
+      person_id: "78184"
+    - department: "direction"
+      role: "director"
+      name: "Gilbert Moses"
+      person_id: "40493"
+    - department: "design"
+      role: "sound designer"
+      name: "Jack Shearing"
+      person_id: "50650"
+    - department: "design"
+      role: "scenic designer"
+      name: "Kert F Lundell"
+      person_id: "63570"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+  producers:
+    - role: "producer"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "associate producer"
+      name: "Howard Friedman"
+      person_id: "47409"
+  crew:
+    - role: "stage manager"
+      name: "Helaine Head"
+      person_id: "44958"
+    - role: "production stage manager"
+      name: "Nate Barnett"
+      person_id: "83883"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Ain't Supposed to Die a Natural Death"
+  url: "https://en.wikipedia.org/wiki/Ain%27t_Supposed_to_Die_a_Natural_Death"
+  pageid: 9486308
+  match_score: 7
+  summary: "Ain't Supposed to Die a Natural Death (Tunes from Blackness) is a musical with a book, music, and lyrics by Melvin Van Peebles.  The musical contains some material also on three of Van Peebles' albums, Brer Soul, Ain't Supposed to Die a Natural Death and As Serious as a Heart-Attack, some of which were yet to come out.\nThe musical is a series of 19 politically outspoken, darkly comic, and sexually charged musical monologues that explore the negative aspects of African-American street life and the ghetto experience. Each character has a painful story to tell in funk, soul, jazz and blues-inflected songs.  The innovative piece, presented in a confrontational, \"in your face\" style, is a precursor to choreopoem, spoken word, and rap music.  It \"contributed to the growing black presence on Broadway.\"\nIn 1970, Van Peebles decided to transform some of the albums he had recorded between 1968 and 1970 into a musical.  According to Van Peebles, \"The songs were mirroring the incidents that were happening in the streets.\"  Van Peebles marketed the musical to black audiences in churches \"all up and down the fucking East Coast. Ministers have congregations, and the congregations would come with …"
+  plot: "In a poor Black neighborhood, nameless characters rail against a general malaise called \"the Man.\"  Each one begins his or her musical rant with the repetition of one or two signature phrases.  They sing of their frustrations, fears, regrets and pain.  The drama stems from the characters' words about their daily lives.  Act I follows a \"normal\" day in the ghetto, but Act II graphically depicts a particularly violent day, in which looting and several brutal killings occur.  The characters include a blind beggar, a Malcolm X lieutenant, a pimp, prostitutes, a drag queen, a lesbian, looters, lovers, junkies, a wino, a bag lady, corrupt cops, a disgruntled postal worker, sweatshop workers, and a death row prisoner.  The work begins with the \"Star Spangled Banner\" and ends with the accusatory \"Put a Curse on You.\""
+  awards_text: "Original Broadway production"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Ain't Supposed to Die a Natural Death
 
 *Original musical · opened 20 October 1971 at the Ethel Barrymore Theatre, New York*
+
+## Summary
+
+Ain't Supposed to Die a Natural Death (Tunes from Blackness) is a musical with a book, music, and lyrics by Melvin Van Peebles.  The musical contains some material also on three of Van Peebles' albums, Brer Soul, Ain't Supposed to Die a Natural Death and As Serious as a Heart-Attack, some of which were yet to come out.
+The musical is a series of 19 politically outspoken, darkly comic, and sexually charged musical monologues that explore the negative aspects of African-American street life and the ghetto experience. Each character has a painful story to tell in funk, soul, jazz and blues-inflected songs.  The innovative piece, presented in a confrontational, "in your face" style, is a precursor to choreopoem, spoken word, and rap music.  It "contributed to the growing black presence on Broadway."
+In 1970, Van Peebles decided to transform some of the albums he had recorded between 1968 and 1970 into a musical.  According to Van Peebles, "The songs were mirroring the incidents that were happening in the streets."  Van Peebles marketed the musical to black audiences in churches "all up and down the fucking East Coast. Ministers have congregations, and the congregations would come with …
 
 ## Run
 
@@ -34,16 +268,43 @@ sources:
 | Previewed from | — |
 | Closed | 1972-07-30 |
 | Performances | 325 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Arthur French, Barbara Alston, Beatrice Winde, Bill Duke, Carl Gordon, Clebert Ford, Dick Anthony Williams, Garrett Morris, Gloria Edwards, Jimmy Hayeson, Joe Fields, Lauren Jones, Madge Wells, Marilyn Coleman, Minnie Gentry, Ralph Wilcox, Sati Jamal, Toney Brealond |
+| Performer | Toney Brealond |
+| Performer | Bill Duke |
+| Performer | Carl Gordon |
+| Performer | Clebert Ford |
+| Performer | Dick Anthony Williams |
+| Performer | Garrett Morris |
+| Performer | Gloria Edwards |
+| Performer | Jimmy Hayeson |
+| Performer | Joe Fields |
+| Performer | Lauren Jones |
+| Performer | Arthur French |
+| Performer | Madge Wells |
+| Performer | Marilyn Coleman |
+| Performer | Minnie Gentry |
+| Performer | Barbara Alston |
+| Performer | Beatrice Winde |
+| Performer | Ralph Wilcox |
+| Performer | Sati Jamal |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -80,23 +341,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Nate Barnett |
 | stage manager | Helaine Head |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | musician | Harold Wheeler |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In a poor Black neighborhood, nameless characters rail against a general malaise called "the Man."  Each one begins his or her musical rant with the repetition of one or two signature phrases.  They sing of their frustrations, fears, regrets and pain.  The drama stems from the characters' words about their daily lives.  Act I follows a "normal" day in the ghetto, but Act II graphically depicts a particularly violent day, in which looting and several brutal killings occur.  The characters include a blind beggar, a Malcolm X lieutenant, a pimp, prostitutes, a drag queen, a lesbian, looters, lovers, junkies, a wino, a bag lady, corrupt cops, a disgruntled postal worker, sweatshop workers, and a death row prisoner.  The work begins with the "Star Spangled Banner" and ends with the accusatory "Put a Curse on You."
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Ain't Supposed to Die a Natural Death](https://en.wikipedia.org/wiki/Ain%27t_Supposed_to_Die_a_Natural_Death) (CC BY-SA).

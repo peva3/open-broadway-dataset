@@ -1,30 +1,581 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323917"
 title: "Broadway Bound"
 slug: "broadway-bound-1986"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1986-12-04"
-closing_date: "1988-09-25"
-preview_date: null
-performances: 756
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1986-12-04"
+  closing: "1988-09-25"
+counts:
+  previews: null
+  performances: 756
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1986-12-04"
+      end: "1988-09-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jack"
+      performer: "Alan Manson"
+      person_id: "1875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "Carol Locatell"
+      person_id: "14767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer"
+      performer: "Ed Herlihy"
+      person_id: "26575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanley"
+      performer: "Jason Alexander"
+      person_id: "53102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben"
+      performer: "John Randolph"
+      person_id: "58402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eugene"
+      performer: "Jonathan Silverman"
+      person_id: "59200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "Linda Lavin"
+      person_id: "67778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chubby Waters"
+      performer: "MacIntyre Dixon"
+      person_id: "71171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Pitkin"
+      performer: "Marilyn Cooper"
+      person_id: "73822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanley"
+      performer: "Peter Birkenhead"
+      person_id: "89029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack"
+      performer: "Philip Sterling"
+      person_id: "89856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blanche"
+      performer: "Phyllis Newman"
+      person_id: "90088"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant director"
+      name: "Bill Molloy"
+      person_id: "11216"
+    - department: "direction"
+      role: "director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "hair designer"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "costume designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "sound designer"
+      name: "Tom Morse"
+      person_id: "105525"
+  producers:
+    - role: "producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+  crew:
+    - role: "stage manager"
+      name: "Henry Velez"
+      person_id: "46426"
+    - role: "production stage manager"
+      name: "Peter Lawrence"
+      person_id: "89290"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1987-05-03"
+  last_week: "1988-09-25"
+  weeks: 71
+  total_gross: 9859625
+  total_attendance: 407788
+  total_performances: 568
+  average_ticket: 24.18
+  average_capacity_pct: 60.5
+  best_week: "1987-06-14"
+  best_week_gross: 256682
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1987-05-03"
+      gross: 233290
+      attendance: 7699
+      capacity_pct: 81.14
+      performances: 8
+    - week: "1987-05-10"
+      gross: 221400
+      attendance: 7482
+      capacity_pct: 78.86
+      performances: 8
+    - week: "1987-05-17"
+      gross: 229718
+      attendance: 7765
+      capacity_pct: 81.84
+      performances: 8
+    - week: "1987-05-24"
+      gross: 235059
+      attendance: 7944
+      capacity_pct: 83.73
+      performances: 8
+    - week: "1987-05-31"
+      gross: 193842
+      attendance: 6871
+      capacity_pct: 72.42
+      performances: 8
+    - week: "1987-06-07"
+      gross: 213586
+      attendance: 7392
+      capacity_pct: 77.91
+      performances: 8
+    - week: "1987-06-14"
+      gross: 256682
+      attendance: 9043
+      capacity_pct: 95.31
+      performances: 8
+    - week: "1987-07-12"
+      gross: 194335
+      attendance: 7214
+      capacity_pct: 76.03
+      performances: 8
+    - week: "1987-07-19"
+      gross: 193069
+      attendance: 7237
+      capacity_pct: 76.28
+      performances: 8
+    - week: "1987-07-26"
+      gross: 184823
+      attendance: 7028
+      capacity_pct: 74.07
+      performances: 8
+    - week: "1987-08-02"
+      gross: 184944
+      attendance: 7116
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1987-08-09"
+      gross: 203509
+      attendance: 7838
+      capacity_pct: 82.61
+      performances: 8
+    - week: "1987-08-16"
+      gross: 215720
+      attendance: 8223
+      capacity_pct: 86.67
+      performances: 8
+    - week: "1987-08-23"
+      gross: 200654
+      attendance: 7912
+      capacity_pct: 83.39
+      performances: 8
+    - week: "1987-08-30"
+      gross: 174548
+      attendance: 6908
+      capacity_pct: 72.81
+      performances: 8
+    - week: "1987-09-06"
+      gross: 156503
+      attendance: 6495
+      capacity_pct: 68.45
+      performances: 8
+    - week: "1987-09-13"
+      gross: 136737
+      attendance: 5087
+      capacity_pct: 53.62
+      performances: 8
+    - week: "1987-09-20"
+      gross: 141911
+      attendance: 5217
+      capacity_pct: 54.99
+      performances: 8
+    - week: "1987-09-27"
+      gross: 129680
+      attendance: 4809
+      capacity_pct: 50.69
+      performances: 8
+    - week: "1987-10-04"
+      gross: 115141
+      attendance: 4327
+      capacity_pct: 45.6
+      performances: 8
+    - week: "1987-10-11"
+      gross: 170472
+      attendance: 6172
+      capacity_pct: 65.05
+      performances: 8
+    - week: "1987-10-18"
+      gross: 164031
+      attendance: 5996
+      capacity_pct: 63.2
+      performances: 8
+    - week: "1987-10-25"
+      gross: 173330
+      attendance: 6219
+      capacity_pct: 65.55
+      performances: 8
+    - week: "1987-11-01"
+      gross: 113999
+      attendance: 4323
+      capacity_pct: 45.56
+      performances: 8
+    - week: "1987-11-08"
+      gross: 142877
+      attendance: 5327
+      capacity_pct: 56.14
+      performances: 8
+    - week: "1987-11-15"
+      gross: 151012
+      attendance: 5681
+      capacity_pct: 59.88
+      performances: 8
+    - week: "1987-11-22"
+      gross: 132842
+      attendance: 5087
+      capacity_pct: 53.62
+      performances: 8
+    - week: "1987-11-29"
+      gross: 163332
+      attendance: 5562
+      capacity_pct: 58.62
+      performances: 8
+    - week: "1987-12-06"
+      gross: 138224
+      attendance: 4943
+      capacity_pct: 52.1
+      performances: 8
+    - week: "1987-12-13"
+      gross: 132792
+      attendance: 4792
+      capacity_pct: 50.51
+      performances: 8
+    - week: "1987-12-20"
+      gross: 81620
+      attendance: 3069
+      capacity_pct: 32.35
+      performances: 8
+    - week: "1987-12-27"
+      gross: 132837
+      attendance: 5365
+      capacity_pct: 56.55
+      performances: 8
+    - week: "1988-01-03"
+      gross: 204351
+      attendance: 8016
+      capacity_pct: 84.49
+      performances: 8
+    - week: "1988-01-10"
+      gross: 85075
+      attendance: 4283
+      capacity_pct: 45.14
+      performances: 8
+    - week: "1988-01-17"
+      gross: 134400
+      attendance: 6701
+      capacity_pct: 70.63
+      performances: 8
+    - week: "1988-01-24"
+      gross: 110093
+      attendance: 5595
+      capacity_pct: 58.97
+      performances: 8
+    - week: "1988-01-31"
+      gross: 108464
+      attendance: 5585
+      capacity_pct: 58.86
+      performances: 8
+    - week: "1988-02-07"
+      gross: 96708
+      attendance: 5049
+      capacity_pct: 53.21
+      performances: 8
+    - week: "1988-02-14"
+      gross: 131211
+      attendance: 5899
+      capacity_pct: 62.17
+      performances: 8
+    - week: "1988-02-21"
+      gross: 106479
+      attendance: 5426
+      capacity_pct: 57.19
+      performances: 8
+    - week: "1988-02-28"
+      gross: 77080
+      attendance: 3900
+      capacity_pct: 41.1
+      performances: 8
+    - week: "1988-03-06"
+      gross: 96573
+      attendance: 4442
+      capacity_pct: 46.82
+      performances: 8
+    - week: "1988-03-13"
+      gross: 92865
+      attendance: 4605
+      capacity_pct: 48.53
+      performances: 8
+    - week: "1988-03-20"
+      gross: 118420
+      attendance: 5810
+      capacity_pct: 61.24
+      performances: 8
+    - week: "1988-03-27"
+      gross: 116796
+      attendance: 5684
+      capacity_pct: 59.91
+      performances: 8
+    - week: "1988-04-03"
+      gross: 98734
+      attendance: 5113
+      capacity_pct: 53.89
+      performances: 8
+    - week: "1988-04-10"
+      gross: 116036
+      attendance: 4922
+      capacity_pct: 51.88
+      performances: 8
+    - week: "1988-04-17"
+      gross: 108882
+      attendance: 5365
+      capacity_pct: 56.55
+      performances: 8
+    - week: "1988-04-24"
+      gross: 128780
+      attendance: 5991
+      capacity_pct: 63.14
+      performances: 8
+    - week: "1988-05-01"
+      gross: 109082
+      attendance: 4985
+      capacity_pct: 52.54
+      performances: 8
+    - week: "1988-05-08"
+      gross: 109108
+      attendance: 5767
+      capacity_pct: 60.78
+      performances: 8
+    - week: "1988-05-15"
+      gross: 109924
+      attendance: 5576
+      capacity_pct: 58.77
+      performances: 8
+    - week: "1988-05-22"
+      gross: 126249
+      attendance: 6340
+      capacity_pct: 66.82
+      performances: 8
+    - week: "1988-05-29"
+      gross: 108574
+      attendance: 4794
+      capacity_pct: 50.53
+      performances: 8
+    - week: "1988-06-05"
+      gross: 84814
+      attendance: 4327
+      capacity_pct: 45.6
+      performances: 8
+    - week: "1988-06-12"
+      gross: 105961
+      attendance: 5509
+      capacity_pct: 58.06
+      performances: 8
+    - week: "1988-06-19"
+      gross: 98932
+      attendance: 5592
+      capacity_pct: 58.94
+      performances: 8
+    - week: "1988-06-26"
+      gross: 112581
+      attendance: 4639
+      capacity_pct: 48.89
+      performances: 8
+    - week: "1988-07-03"
+      gross: 120707
+      attendance: 5518
+      capacity_pct: 58.16
+      performances: 8
+    - week: "1988-07-10"
+      gross: 92797
+      attendance: 4039
+      capacity_pct: 42.57
+      performances: 8
+    - week: "1988-07-17"
+      gross: 104054
+      attendance: 4622
+      capacity_pct: 48.71
+      performances: 8
+    - week: "1988-07-24"
+      gross: 115948
+      attendance: 5217
+      capacity_pct: 54.99
+      performances: 8
+    - week: "1988-07-31"
+      gross: 132972
+      attendance: 6176
+      capacity_pct: 65.09
+      performances: 8
+    - week: "1988-08-07"
+      gross: 119573
+      attendance: 5253
+      capacity_pct: 55.36
+      performances: 8
+    - week: "1988-08-14"
+      gross: 128650
+      attendance: 6003
+      capacity_pct: 63.27
+      performances: 8
+    - week: "1988-08-21"
+      gross: 126925
+      attendance: 5586
+      capacity_pct: 58.87
+      performances: 8
+    - week: "1988-08-28"
+      gross: 118497
+      attendance: 5566
+      capacity_pct: 58.66
+      performances: 8
+    - week: "1988-09-04"
+      gross: 113198
+      attendance: 5330
+      capacity_pct: 56.18
+      performances: 8
+    - week: "1988-09-11"
+      gross: 79167
+      attendance: 3642
+      capacity_pct: 38.39
+      performances: 8
+    - week: "1988-09-18"
+      gross: 97907
+      attendance: 4388
+      capacity_pct: 46.25
+      performances: 8
+    - week: "1988-09-25"
+      gross: 100539
+      attendance: 4390
+      capacity_pct: 46.27
+      performances: 8
+wikipedia:
+  title: "Broadway Bound"
+  url: "https://en.wikipedia.org/wiki/Broadway_Bound"
+  pageid: 2172622
+  match_score: 7
+  summary: "Broadway Bound is a semi-autobiographical play by Neil Simon. It is the last chapter in his Eugene trilogy, following Brighton Beach Memoirs and Biloxi Blues."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Broadway Bound
 
 *Original play · opened 04 December 1986 at the Broadhurst Theatre, New York*
+
+## Summary
+
+Broadway Bound is a semi-autobiographical play by Neil Simon. It is the last chapter in his Eugene trilogy, following Brighton Beach Memoirs and Biloxi Blues.
 
 ## Run
 
@@ -34,8 +585,14 @@ sources:
 | Previewed from | — |
 | Closed | 1988-09-25 |
 | Performances | 756 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,12 +603,23 @@ sources:
 | Blanche | Phyllis Newman |
 | Chubby Waters | MacIntyre Dixon |
 | Eugene | Jonathan Silverman |
-| Jack | Alan Manson, Philip Sterling |
-| Kate | Carol Locatell, Linda Lavin |
+| Jack | Alan Manson |
+| Jack | Philip Sterling |
+| Kate | Carol Locatell |
+| Kate | Linda Lavin |
 | Mrs. Pitkin | Marilyn Cooper |
-| Stanley | Jason Alexander, Peter Birkenhead |
+| Stanley | Jason Alexander |
+| Stanley | Peter Birkenhead |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,6 +655,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Peter Lawrence |
 | stage manager | Henry Velez |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +669,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 71 |
+| First report | 1987-05-03 |
+| Last report | 1988-09-25 |
+| Total gross | $9,859,625 |
+| Paid attendance | 407,788 |
+| Reported performances | 568 |
+| Average ticket | $24.18 |
+| Average capacity | 60.5% |
+| Best week | 1987-06-14 · $256,682 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Broadway Bound](https://en.wikipedia.org/wiki/Broadway_Bound) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

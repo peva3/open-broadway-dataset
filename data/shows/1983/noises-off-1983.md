@@ -1,30 +1,230 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323846"
 title: "Noises Off"
 slug: "noises-off-1983"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1983-12-11"
-closing_date: "1985-04-06"
-preview_date: null
-performances: 553
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1983-12-11"
+  closing: "1985-04-06"
+counts:
+  previews: null
+  performances: 553
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "1983-12-11"
+      end: "1985-04-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Poppy Norton-Taylor"
+      performer: "Amy Wright"
+      person_id: "4457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lloyd Dallas"
+      performer: "Brian Murray"
+      person_id: "12918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brooke Ashton"
+      performer: "Deborah Rush"
+      person_id: "22709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dotty Otley"
+      performer: "Dorothy Loudon"
+      person_id: "25242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Selsdon Mowbray"
+      performer: "Douglas Seale"
+      person_id: "25744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brooke Ashton"
+      performer: "Elizabeth Austin"
+      person_id: "29490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Selsdon Mowbray"
+      performer: "Herb Foster"
+      person_id: "46490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tim Allgood"
+      performer: "Jim Piddock"
+      person_id: "55536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belinda Blair"
+      performer: "Linda Thorson"
+      person_id: "67831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dotty Otley"
+      performer: "Patricia Kilgarriff"
+      person_id: "87027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Garry Lejeune"
+      performer: "Patrick Clear"
+      person_id: "87159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederick Fellowes"
+      performer: "Paxton Whitehead"
+      person_id: "88339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederick Fellowes"
+      performer: "Rudolph Willrich"
+      person_id: "96811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Garry Lejeune"
+      performer: "Victor Garber"
+      person_id: "107161"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Michael Blakemore"
+      person_id: "78471"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "scenic designer"
+      name: "Michael Annals"
+      person_id: "78419"
+  producers:
+    - role: "producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "producer (in association with)"
+      name: "Inc. Mtm Enterprises"
+      person_id: "70900"
+  crew:
+    - role: "stage manager"
+      name: "Laura deBuys"
+      person_id: "65041"
+    - role: "assistant stage manager"
+      name: "Patrick Clear"
+      person_id: "87159"
+    - role: "production stage manager"
+      name: "Susie Cordon"
+      person_id: "102263"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Noises Off"
+  url: "https://en.wikipedia.org/wiki/Noises_Off"
+  pageid: 123431
+  match_score: 4
+  summary: "Noises Off is a 1982 farce by the English playwright Michael Frayn.\nFrayn conceived the idea in 1970 while watching from the wings a performance of The Two of Us, a farce that he had written for Lynn Redgrave. He said, \"It was funnier from behind than in front, and I thought that one day I must write a farce from behind.\" The prototype, a short-lived one-act play called Exits, was written and performed in 1977. At the request of his associate, Michael Codron, Frayn expanded this into what would become Noises Off. \nIt takes its title from the theatrical stage direction indicating sounds coming from offstage."
+  plot: "Each of the three acts of Noises Off contains a performance of the first act of a play within a play, a sex farce called Nothing On. The three acts of Noises Off are each named \"Act One\" on the contents page of the script, though they are labelled normally in the body of the script, and the programme for Noises Off will include, provided by the author, a comprehensive programme for the Weston-super-Mare run of Nothing On, including spoof advertisements (for sardines) and acknowledgments to the providers of mysterious props that do not actually appear (e.g. stethoscope, hospital trolley, and straitjacket). Nothing is seen of the rest of Nothing On except for the ending of its Act 2.\nNothing On is the type of farce in which young women run about in their underwear, men drop their trousers, and many doors continually bang open and shut. It is set in \"a delightful 16th-century posset mill\", modernised by the current owners and available to let while they are abroad; the fictional playwright is appropriately named Robin Housemonger.\nAct One is set at the dress rehearsal at the (fictional) Grand Theatre in Weston-super-Mare. It is midnight, the night before the first performance and the cast are hopelessly unready. Baffled by entrances and exits, missed cues, missed lines, and bothersome props, including several plates of sardines, they drive Lloyd, their director, into a seething rage and back several times during the run.\nAct Two shows a Wednesday matinée performance one month later, at the Theatre Royal in Ashton-under-Lyne. (Designed by Frank Matcham in 1891, the Theatre Royal, Ashton-under-Lyne was demolished in 1963.) In this act, the play is seen from backstage, providing a view that emphasises the deteriorating relationships between the cast. Romantic rivalries, lovers' tiffs and personal quarrels lead to offstage shenanigans, onstage bedlam and the occasional attack with a fire axe.\nAct Three depicts a performance near the end of the ten-week run, at the (fictional) Municipal Theatre in Stockton-on-Tees. Relationships between the cast have soured considerably, the set is breaking down and props are winding up in the wrong hands, on the floor, and in the way. The actors remain determined at all costs to cover up the mounting chaos, but it is not long before the plot has to be abandoned entirely and the more coherent characters are obliged to take a lead in ad-libbing towards some sort of end.\nMuch of the comedy emerges from the subtle variations in each version as character flaws play off each other off-stage to undermine on-stage performance, with a great deal of slapstick. The contrast between players' on-stage and off-stage personalities is also a source of comic dissonance."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Noises Off
 
 *Original production · opened 11 December 1983 at the Brooks Atkinson Theatre, New York*
+
+## Summary
+
+Noises Off is a 1982 farce by the English playwright Michael Frayn.
+Frayn conceived the idea in 1970 while watching from the wings a performance of The Two of Us, a farce that he had written for Lynn Redgrave. He said, "It was funnier from behind than in front, and I thought that one day I must write a farce from behind." The prototype, a short-lived one-act play called Exits, was written and performed in 1977. At the request of his associate, Michael Codron, Frayn expanded this into what would become Noises Off. 
+It takes its title from the theatrical stage direction indicating sounds coming from offstage.
 
 ## Run
 
@@ -34,24 +234,43 @@ sources:
 | Previewed from | — |
 | Closed | 1985-04-06 |
 | Performances | 553 |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Belinda Blair | Linda Thorson |
-| Brooke Ashton | Deborah Rush, Elizabeth Austin |
-| Dotty Otley | Dorothy Loudon, Patricia Kilgarriff |
-| Frederick Fellowes | Paxton Whitehead, Rudolph Willrich |
-| Garry Lejeune | Patrick Clear, Victor Garber |
+| Brooke Ashton | Deborah Rush |
+| Brooke Ashton | Elizabeth Austin |
+| Dotty Otley | Dorothy Loudon |
+| Dotty Otley | Patricia Kilgarriff |
+| Frederick Fellowes | Paxton Whitehead |
+| Frederick Fellowes | Rudolph Willrich |
+| Garry Lejeune | Victor Garber |
+| Garry Lejeune | Patrick Clear |
 | Lloyd Dallas | Brian Murray |
 | Poppy Norton-Taylor | Amy Wright |
-| Selsdon Mowbray | Douglas Seale, Herb Foster |
+| Selsdon Mowbray | Douglas Seale |
+| Selsdon Mowbray | Herb Foster |
 | Tim Allgood | Jim Piddock |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,6 +306,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Susie Cordon |
 | stage manager | Laura deBuys |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,17 +321,39 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Jeremiah Harris |
 | theatre owner / operator | The Messrs Nederlander |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Each of the three acts of Noises Off contains a performance of the first act of a play within a play, a sex farce called Nothing On. The three acts of Noises Off are each named "Act One" on the contents page of the script, though they are labelled normally in the body of the script, and the programme for Noises Off will include, provided by the author, a comprehensive programme for the Weston-super-Mare run of Nothing On, including spoof advertisements (for sardines) and acknowledgments to the providers of mysterious props that do not actually appear (e.g. stethoscope, hospital trolley, and straitjacket). Nothing is seen of the rest of Nothing On except for the ending of its Act 2.
+Nothing On is the type of farce in which young women run about in their underwear, men drop their trousers, and many doors continually bang open and shut. It is set in "a delightful 16th-century posset mill", modernised by the current owners and available to let while they are abroad; the fictional playwright is appropriately named Robin Housemonger.
+Act One is set at the dress rehearsal at the (fictional) Grand Theatre in Weston-super-Mare. It is midnight, the night before the first performance and the cast are hopelessly unready. Baffled by entrances and exits, missed cues, missed lines, and bothersome props, including several plates of sardines, they drive Lloyd, their director, into a seething rage and back several times during the run.
+Act Two shows a Wednesday matinée performance one month later, at the Theatre Royal in Ashton-under-Lyne. (Designed by Frank Matcham in 1891, the Theatre Royal, Ashton-under-Lyne was demolished in 1963.) In this act, the play is seen from backstage, providing a view that emphasises the deteriorating relationships between the cast. Romantic rivalries, lovers' tiffs and personal quarrels lead to offstage shenanigans, onstage bedlam and the occasional attack with a fire axe.
+Act Three depicts a performance near the end of the ten-week run, at the (fictional) Municipal Theatre in Stockton-on-Tees. Relationships between the cast have soured considerably, the set is breaking down and props are winding up in the wrong hands, on the floor, and in the way. The actors remain determined at all costs to cover up the mounting chaos, but it is not long before the plot has to be abandoned entirely and the more coherent characters are obliged to take a lead in ad-libbing towards some sort of end.
+Much of the comedy emerges from the subtle variations in each version as character flaws play off each other off-stage to undermine on-stage performance, with a great deal of slapstick. The contrast between players' on-stage and off-stage personalities is also a source of comic dissonance.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Noises Off](https://en.wikipedia.org/wiki/Noises_Off) (CC BY-SA).

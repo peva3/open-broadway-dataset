@@ -1,30 +1,239 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323929"
 title: "Run for Your Wife"
 slug: "run-for-your-wife-1989"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1989-03-07"
-closing_date: "1989-04-09"
-preview_date: null
-performances: 47
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Virginia Theatre"
-  city: "New York"
-  id: "7020"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1989-03-07"
+  closing: "1989-04-09"
+counts:
+  previews: null
+  performances: 47
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Virginia Theatre"
+      city: "New York"
+      start: "1989-03-07"
+      end: "1989-04-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Barbara Smith"
+      performer: "Alexandra O'Karma"
+      person_id: "2760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective Sgt. Porterhouse"
+      performer: "Dennis Ramsden"
+      person_id: "23074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Reporter"
+      performer: "Doug Stender"
+      person_id: "25612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective Sgt. Troughton"
+      performer: "Gareth Hunt"
+      person_id: "37595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby Franklyn"
+      performer: "Gavin Reed"
+      person_id: "37815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara Smith"
+      performer: "Hilary Labow"
+      person_id: "46959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective Sgt. Troughton"
+      performer: "Ian Stuart"
+      person_id: "47959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Smith"
+      performer: "Kay Walbye"
+      person_id: "62899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanley Gardner"
+      performer: "Paxton Whitehead"
+      person_id: "88339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Smith"
+      performer: "Ray Cooney"
+      person_id: "91493"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Ray Cooney"
+      person_id: "91493"
+    - department: "design"
+      role: "costume designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "lighting designer"
+      name: "Marilyn Rennagel"
+      person_id: "73870"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Strada Entertainment Trust"
+      person_id: "101790"
+  crew:
+    - role: "production stage manager"
+      name: "Amy Pell"
+      person_id: "4416"
+    - role: "stage manager"
+      name: "Travis Decastro"
+      person_id: "106100"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1989-02-26"
+  last_week: "1989-04-09"
+  weeks: 7
+  total_gross: 406383
+  total_attendance: 27781
+  total_performances: 39
+  average_ticket: 14.63
+  average_capacity_pct: 45.4
+  best_week: "1989-04-09"
+  best_week_gross: 66545
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1989-02-26"
+      gross: 56040
+      attendance: 4046
+      capacity_pct: 56.19
+      performances: 0
+    - week: "1989-03-05"
+      gross: 56040
+      attendance: 4046
+      capacity_pct: 56.19
+      performances: 0
+    - week: "1989-03-12"
+      gross: 51284
+      attendance: 3891
+      capacity_pct: 40.53
+      performances: 7
+    - week: "1989-03-19"
+      gross: 50480
+      attendance: 3228
+      capacity_pct: 33.62
+      performances: 8
+    - week: "1989-03-26"
+      gross: 59542
+      attendance: 3572
+      capacity_pct: 37.21
+      performances: 8
+    - week: "1989-04-02"
+      gross: 66452
+      attendance: 4499
+      capacity_pct: 46.86
+      performances: 8
+    - week: "1989-04-09"
+      gross: 66545
+      attendance: 4499
+      capacity_pct: 46.86
+      performances: 8
+wikipedia:
+  title: "Run for Your Wife"
+  url: "https://en.wikipedia.org/wiki/Run_for_Your_Wife"
+  pageid: 29494874
+  match_score: 4
+  summary: "Run for Your Wife may refer to:\n\nRun for Your Wife (play), a 1983 play by Ray Cooney\nRun for Your Wife (Modern Family), a 2009 episode of the TV series Modern Family\nRun for Your Wife (1965 film), a 1965 Italian comedy\nRun for Your Wife (2012 film), a UK-made 2012 film, based on the theatre farce Run For Your Wife"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Run for Your Wife
 
 *Original play · opened 07 March 1989 at the Virginia Theatre, New York*
+
+## Summary
+
+Run for Your Wife may refer to:
+
+Run for Your Wife (play), a 1983 play by Ray Cooney
+Run for Your Wife (Modern Family), a 2009 episode of the TV series Modern Family
+Run for Your Wife (1965 film), a 1965 Italian comedy
+Run for Your Wife (2012 film), a UK-made 2012 film, based on the theatre farce Run For Your Wife
 
 ## Run
 
@@ -34,23 +243,39 @@ sources:
 | Previewed from | — |
 | Closed | 1989-04-09 |
 | Performances | 47 |
-| Theatre | Virginia Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Virginia Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Barbara Smith | Alexandra O'Karma, Hilary Labow |
+| Barbara Smith | Alexandra O'Karma |
+| Barbara Smith | Hilary Labow |
 | Bobby Franklyn | Gavin Reed |
 | Detective Sgt. Porterhouse | Dennis Ramsden |
-| Detective Sgt. Troughton | Gareth Hunt, Ian Stuart |
+| Detective Sgt. Troughton | Gareth Hunt |
+| Detective Sgt. Troughton | Ian Stuart |
 | John Smith | Ray Cooney |
 | Mary Smith | Kay Walbye |
 | Stanley Gardner | Paxton Whitehead |
 | The Reporter | Doug Stender |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -84,6 +309,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Amy Pell |
 | stage manager | Travis Decastro |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -92,17 +321,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 1989-02-26 |
+| Last report | 1989-04-09 |
+| Total gross | $406,383 |
+| Paid attendance | 27,781 |
+| Reported performances | 39 |
+| Average ticket | $14.63 |
+| Average capacity | 45.4% |
+| Best week | 1989-04-09 · $66,545 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Run for Your Wife](https://en.wikipedia.org/wiki/Run_for_Your_Wife) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

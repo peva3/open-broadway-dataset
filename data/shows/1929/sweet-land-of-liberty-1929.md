@@ -1,25 +1,212 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315552"
 title: "Sweet Land of Liberty"
 slug: "sweet-land-of-liberty-1929"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1929-09-23"
-closing_date: null
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Knickerbocker Theatre"
-  city: "New York"
-  id: "5300"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-09-23"
+  closing: null
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Knickerbocker Theatre"
+      city: "New York"
+      start: "1929-09-23"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Flossie Brendell"
+      performer: "Anne Forrest"
+      person_id: "5819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Jackie"
+      performer: "Bobbie Steele"
+      person_id: "12230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Molly Richards"
+      performer: "Dorothy Blackburn"
+      person_id: "24882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Hunter"
+      performer: "Elsa Ryan"
+      person_id: "30269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Hunter"
+      performer: "George Barbier"
+      person_id: "38341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franklin Baker"
+      performer: "Hermann Lieb"
+      person_id: "46865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrolman Russ"
+      performer: "J J Hyland"
+      person_id: "49536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nevens"
+      performer: "James Keane"
+      person_id: "51737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph J. Davis"
+      performer: "John Sharkey"
+      person_id: "58538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Otis"
+      performer: "Joseph Crehan"
+      person_id: "59512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dan"
+      performer: "Joseph Woodburn"
+      person_id: "60117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Richards"
+      performer: "Ralph Theodore"
+      person_id: "91205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newton"
+      performer: "Robert Harrison"
+      person_id: "94219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buckley"
+      performer: "Robert Lynn"
+      person_id: "94462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Muserve"
+      performer: "Thomas Coffin Cooke"
+      person_id: "104398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "War Veteran"
+      performer: "Wilton Lackaye"
+      person_id: "111909"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Philip Dunning"
+      person_id: "89708"
+  producers:
+    - role: "producer"
+      name: "George C Tyler"
+      person_id: "38477"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Sweet Land of Liberty
@@ -34,8 +221,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 8 |
-| Theatre | Knickerbocker Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Knickerbocker Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -58,7 +251,15 @@ sources:
 | Patrolman Russ | J J Hyland |
 | War Veteran | Wilton Lackaye |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -66,11 +267,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Philip Dunning |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | George C Tyler |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -78,19 +291,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Philip Dunning |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

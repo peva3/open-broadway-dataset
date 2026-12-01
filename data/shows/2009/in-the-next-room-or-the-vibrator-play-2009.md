@@ -1,25 +1,227 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324692"
 title: "In the Next Room (or the vibrator play)"
 slug: "in-the-next-room-or-the-vibrator-play-2009"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2009-11-19"
-closing_date: "2010-01-10"
-preview_date: "2009-10-22"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2009-10-22"
+  opening: "2009-11-19"
+  closing: "2010-01-10"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "2009-11-19"
+      end: "2010-01-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Leo Irving"
+      performer: "Chandler Williams"
+      person_id: "15801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Givings"
+      performer: "Laura Benanti"
+      person_id: "64856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Daldry"
+      performer: "Maria Dizzia"
+      person_id: "73080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Givings"
+      performer: "Michael Cerveris"
+      person_id: "78530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth"
+      performer: "Quincy Tyler Bernstine"
+      person_id: "90601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Daldry"
+      performer: "Thomas Jay Ryan"
+      person_id: "104570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie"
+      performer: "Wendy Rich Stetson"
+      person_id: "109708"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (original music)"
+      name: "Jonathan Bell"
+      person_id: "59096"
+    - department: "direction"
+      role: "director"
+      name: "Les Waters"
+      person_id: "66615"
+    - department: "design"
+      role: "scenic designer"
+      name: "Annie Smart"
+      person_id: "6088"
+    - department: "design"
+      role: "sound designer"
+      name: "Bray Poor"
+      person_id: "12692"
+    - department: "design"
+      role: "costume designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "lighting designer"
+      name: "Russell H Champa"
+      person_id: "96954"
+  producers: []
+  crew:
+    - role: "production stage manager"
+      name: "Roy Harris"
+      person_id: "96547"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2009-10-25"
+  last_week: "2010-01-10"
+  weeks: 12
+  total_gross: 2129999
+  total_attendance: 47282
+  total_performances: 60
+  average_ticket: 45.05
+  average_capacity_pct: 56.8
+  best_week: "2010-01-10"
+  best_week_gross: 295615
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2009-10-25"
+      gross: 56201
+      attendance: 1710
+      capacity_pct: 46.0
+      performances: 0
+    - week: "2009-11-01"
+      gross: 120650
+      attendance: 3336
+      capacity_pct: 45.0
+      performances: 0
+    - week: "2009-11-08"
+      gross: 142206
+      attendance: 3569
+      capacity_pct: 48.0
+      performances: 0
+    - week: "2009-11-15"
+      gross: 162622
+      attendance: 5268
+      capacity_pct: 71.0
+      performances: 0
+    - week: "2009-11-22"
+      gross: 143731
+      attendance: 4427
+      capacity_pct: 62.0
+      performances: 5
+    - week: "2009-11-29"
+      gross: 150727
+      attendance: 3430
+      capacity_pct: 48.0
+      performances: 8
+    - week: "2009-12-06"
+      gross: 226704
+      attendance: 4135
+      capacity_pct: 57.0
+      performances: 8
+    - week: "2009-12-13"
+      gross: 235481
+      attendance: 4258
+      capacity_pct: 59.0
+      performances: 8
+    - week: "2009-12-20"
+      gross: 175078
+      attendance: 3461
+      capacity_pct: 48.0
+      performances: 8
+    - week: "2009-12-27"
+      gross: 167550
+      attendance: 3178
+      capacity_pct: 51.0
+      performances: 7
+    - week: "2010-01-03"
+      gross: 253434
+      attendance: 4804
+      capacity_pct: 67.0
+      performances: 8
+    - week: "2010-01-10"
+      gross: 295615
+      attendance: 5706
+      capacity_pct: 79.0
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # In the Next Room (or the vibrator play)
@@ -34,8 +236,14 @@ sources:
 | Previewed from | 2009-10-22 |
 | Closed | 2010-01-10 |
 | Performances | unknown |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,7 +257,11 @@ sources:
 | Mrs. Daldry | Maria Dizzia |
 | Mrs. Givings | Laura Benanti |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -88,6 +300,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Roy Harris |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +311,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Sarah Ruhl |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 2009-10-25 |
+| Last report | 2010-01-10 |
+| Total gross | $2,129,999 |
+| Paid attendance | 47,282 |
+| Reported performances | 60 |
+| Average ticket | $45.05 |
+| Average capacity | 56.8% |
+| Best week | 2010-01-10 · $295,615 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

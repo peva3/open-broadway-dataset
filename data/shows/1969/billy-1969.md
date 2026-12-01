@@ -1,30 +1,391 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3522"
 title: "Billy"
 slug: "billy-1969"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1969-03-22"
-closing_date: "1969-03-22"
-preview_date: null
-performances: 1
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Billy Rose Theatre"
-  city: "New York"
-  id: "7049"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1969-03-22"
+  closing: "1969-03-22"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Billy Rose Theatre"
+      city: "New York"
+      start: "1969-03-22"
+      end: "1969-03-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Boscombe"
+      performer: "Alan Weeks"
+      person_id: "1956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Molly"
+      performer: "Barbara Monte"
+      person_id: "8329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stafford"
+      performer: "Bill Schustik"
+      person_id: "11269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter"
+      performer: "Christopher Chadman"
+      person_id: "18039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rawley"
+      performer: "Danny Carroll"
+      person_id: "21153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine Corporal"
+      performer: "Danny Villa"
+      person_id: "21216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grimer"
+      performer: "De Wayne Oliver"
+      person_id: "22520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Whiskers"
+      performer: "Dolph Sweet"
+      person_id: "23848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Seeger"
+      performer: "Frank DeSal"
+      person_id: "35375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Campbell"
+      performer: "George Marcy"
+      person_id: "39089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Smithy"
+      performer: "Howard Girven"
+      person_id: "47413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boyer"
+      performer: "Igors Gavon"
+      person_id: "48113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dansker"
+      performer: "John Beal"
+      person_id: "56869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Claggart, Master-At-Arms"
+      performer: "John Devlin"
+      person_id: "57267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Thorp"
+      performer: "Joseph Della Sorte"
+      person_id: "59537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine Corporal"
+      performer: "Laried Montgomery"
+      person_id: "64621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Edward Vere"
+      performer: "Laurence Naismith"
+      person_id: "65133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roper"
+      performer: "Michael Peters"
+      person_id: "79062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Roger Mordant"
+      performer: "Michael Tartel"
+      person_id: "79225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fallon"
+      performer: "Pascual Vaquer"
+      person_id: "86756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donald Taff"
+      performer: "Peter DeMaio"
+      person_id: "89105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Budd"
+      performer: "Robert Berdeen"
+      person_id: "93764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Budd"
+      performer: "Robert Salvio"
+      person_id: "94775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harker"
+      performer: "Ron Tassone"
+      person_id: "95697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cpl. John Bernard"
+      performer: "Simm Landres"
+      person_id: "100268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rush"
+      performer: "Steven Boockvor"
+      person_id: "101628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rush"
+      performer: "Steven Broockvor"
+      person_id: "101632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Molly"
+      performer: "Susan Hufford"
+      person_id: "102110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marsten"
+      performer: "Tim Ramirez"
+      person_id: "104988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swing Dancer"
+      performer: "Tony Stevens"
+      person_id: "105971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. William Radcliffe"
+      performer: "William Countryman"
+      person_id: "110432"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "dance music arranger"
+      name: "Coleridge Perkinson"
+      person_id: "19280"
+    - department: "music"
+      role: "lyricist"
+      name: "Ron Dante"
+      person_id: "95611"
+    - department: "music"
+      role: "orchestrator"
+      name: "Ronald Frangipane"
+      person_id: "95755"
+    - department: "music"
+      role: "bookwriter/lyricist"
+      name: "Stephen Glassman"
+      person_id: "101276"
+    - department: "direction"
+      role: "director"
+      name: "Arthur A Seidelman"
+      person_id: "6812"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "David Fallon"
+      person_id: "21722"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Grover Dale"
+      person_id: "42124"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Steven Boockvor"
+      person_id: "101628"
+    - department: "design"
+      role: "sound designer"
+      name: "Ltd. Admins"
+      person_id: "1102"
+    - department: "design"
+      role: "poster designer"
+      name: "Lee Savage"
+      person_id: "65724"
+    - department: "design"
+      role: "associate designer"
+      name: "Leigh Rand"
+      person_id: "65811"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "costume designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+  producers:
+    - role: "producer"
+      name: "Bruce W Stark"
+      person_id: "13259"
+    - role: "producer (in association with)"
+      name: "Joseph H Shoctor"
+      person_id: "59640"
+  crew:
+    - role: "production stage manager"
+      name: "Frank Rembach"
+      person_id: "35891"
+    - role: "assistant stage manager"
+      name: "Pascual Vaquer"
+      person_id: "86756"
+    - role: "stage manager"
+      name: "Tom Porter"
+      person_id: "105566"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Billy (musical)"
+  url: "https://en.wikipedia.org/wiki/Billy_%28musical%29"
+  pageid: 7742153
+  match_score: 8
+  summary: "Billy is a musical based on the novel and play Billy Liar by Keith Waterhouse and Willis Hall. The book was written by Dick Clement and Ian La Frenais, the music is by John Barry, and the lyrics are by Don Black."
+  plot: "Billy Fisher is an undertaker's assistant who daydreams and lies about his life. He wants to leave his dull, middle-class home in Yorkshire and his dreams become reality for him. In one dream, he is in the mythical land of \"Ambrosia\", where he is its president and also Captain of its football team. In other dreams he becomes both famous dancers Gene Kelly and Fred Astaire."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Billy
 
 *Original musical · opened 22 March 1969 at the Billy Rose Theatre, New York*
+
+## Summary
+
+Billy is a musical based on the novel and play Billy Liar by Keith Waterhouse and Willis Hall. The book was written by Dick Clement and Ian La Frenais, the music is by John Barry, and the lyrics are by Don Black.
 
 ## Run
 
@@ -34,14 +395,21 @@ sources:
 | Previewed from | — |
 | Closed | 1969-03-22 |
 | Performances | 1 |
-| Theatre | Billy Rose Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Billy Rose Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Billy Budd | Robert Berdeen, Robert Salvio |
+| Billy Budd | Robert Berdeen |
+| Billy Budd | Robert Salvio |
 | Boscombe | Alan Weeks |
 | Boyer | Igors Gavon |
 | Campbell | George Marcy |
@@ -56,20 +424,27 @@ sources:
 | John Thorp | Joseph Della Sorte |
 | Lt. Roger Mordant | Michael Tartel |
 | Lt. William Radcliffe | William Countryman |
-| Marine Corporal | Danny Villa, Laried Montgomery |
+| Marine Corporal | Danny Villa |
+| Marine Corporal | Laried Montgomery |
 | Marsten | Tim Ramirez |
-| Molly | Barbara Monte, Susan Hufford |
+| Molly | Susan Hufford |
+| Molly | Barbara Monte |
 | Porter | Christopher Chadman |
 | Rawley | Danny Carroll |
 | Roper | Michael Peters |
-| Rush | Steven Boockvor, Steven Broockvor |
+| Rush | Steven Boockvor |
+| Rush | Steven Broockvor |
 | Seeger | Frank DeSal |
 | Smithy | Howard Girven |
 | Stafford | Bill Schustik |
 | Swing Dancer | Tony Stevens |
 | Whiskers | Dolph Sweet |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -120,6 +495,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Frank Rembach |
 | stage manager | Tom Porter |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -130,17 +509,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | orchestra personnel manager | Martin Grupp |
 | source material (suggested by story) | Herman Melville |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Billy Fisher is an undertaker's assistant who daydreams and lies about his life. He wants to leave his dull, middle-class home in Yorkshire and his dreams become reality for him. In one dream, he is in the mythical land of "Ambrosia", where he is its president and also Captain of its football team. In other dreams he becomes both famous dancers Gene Kelly and Fred Astaire.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Billy (musical)](https://en.wikipedia.org/wiki/Billy_%28musical%29) (CC BY-SA).

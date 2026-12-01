@@ -1,30 +1,173 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316528"
 title: "Mixed Doubles"
 slug: "mixed-doubles-1927"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1927-04-26"
-closing_date: null
-preview_date: null
-performances: 15
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Bijou Theatre"
-  city: "New York"
-  id: "7145"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-04-26"
+  closing: null
+counts:
+  previews: null
+  performances: 15
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Bijou Theatre"
+      city: "New York"
+      start: "1927-04-26"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Reggie Ervine"
+      performer: "Eric Blore"
+      person_id: "31115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howell Jamess"
+      performer: "John Williams"
+      person_id: "58840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose"
+      performer: "Marcella Swanson"
+      person_id: "72119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty"
+      performer: "Margaret Lawrence"
+      person_id: "72518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Audrey Irvine"
+      performer: "Marion Coakley"
+      person_id: "74000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barrett"
+      performer: "Roy Cochrane"
+      person_id: "96501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ian McConochie"
+      performer: "Russell Morrison"
+      person_id: "96982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir John Dorle"
+      performer: "Thurston Hall"
+      person_id: "104866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Arthur Escott"
+      performer: "William Evill"
+      person_id: "110574"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative: []
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Mixed Doubles (play)"
+  url: "https://en.wikipedia.org/wiki/Mixed_Doubles_%28play%29"
+  pageid: 2952715
+  match_score: 8
+  summary: "Mixed Doubles: An Entertainment on Marriage (London: Methuen, 1970) is a programme consisting of a series of eight short plays or revue sketches, each with two characters, composed by various English playwrights.  It was first performed on 6 February 1969 in the Hampstead Theatre Club with the title, We Who Are About To....  The programme was then presented as Mixed Doubles: An Entertainment on Marriage at the Comedy Theatre, London, on 9 April 1969.\nThe eight dramatic sketches, each portraying marriage at a different stage of life, are linked together by a series of anti-authoritarian monologues written by George Melly.  Taken together, the programme presents an acidly humorous image of marriage from the moment of blessing to the silver wedding anniversary.  In the course of the programme, many people appear on stage in various professional roles. The characters in Mixed Doubles appear to be plagued by everyday trivialities, their pasts, their jobs, and their marital problems."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Mixed Doubles
 
 *Original play · opened 26 April 1927 at the Bijou Theatre, New York*
+
+## Summary
+
+Mixed Doubles: An Entertainment on Marriage (London: Methuen, 1970) is a programme consisting of a series of eight short plays or revue sketches, each with two characters, composed by various English playwrights.  It was first performed on 6 February 1969 in the Hampstead Theatre Club with the title, We Who Are About To....  The programme was then presented as Mixed Doubles: An Entertainment on Marriage at the Comedy Theatre, London, on 9 April 1969.
+The eight dramatic sketches, each portraying marriage at a different stage of life, are linked together by a series of anti-authoritarian monologues written by George Melly.  Taken together, the programme presents an acidly humorous image of marriage from the moment of blessing to the silver wedding anniversary.  In the course of the programme, many people appear on stage in various professional roles. The characters in Mixed Doubles appear to be plagued by everyday trivialities, their pasts, their jobs, and their marital problems.
 
 ## Run
 
@@ -34,8 +177,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 15 |
-| Theatre | Bijou Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Bijou Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +200,23 @@ sources:
 | Rose | Marcella Swanson |
 | Sir John Dorle | Thurston Hall |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -59,25 +224,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Frank Stayton |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Mixed Doubles (play)](https://en.wikipedia.org/wiki/Mixed_Doubles_%28play%29) (CC BY-SA).

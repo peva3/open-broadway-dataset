@@ -1,30 +1,328 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311574"
 title: "Proposals"
 slug: "proposals-1997"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1997-11-06"
-closing_date: "1998-01-11"
-preview_date: null
-performances: 77
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1997-11-06"
+  closing: "1998-01-11"
+counts:
+  previews: null
+  performances: 77
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1997-11-06"
+      end: "1998-01-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Clemma Diggins"
+      performer: "Brenda Denmark"
+      person_id: "12710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lewis Barnett"
+      performer: "Chuck Patterson"
+      person_id: "18226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burt Hines"
+      performer: "Dick Latessa"
+      person_id: "23494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sammii"
+      performer: "Katie Finneran"
+      person_id: "62755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie Robbins"
+      performer: "Kelly Bishop"
+      person_id: "63072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie Robbins"
+      performer: "Kit Flanagan"
+      person_id: "63957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clemma Diggins"
+      performer: "L Scott Caldwell"
+      person_id: "64395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ray Dolenz"
+      performer: "Matt Letscher"
+      person_id: "76599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ken Norman"
+      performer: "Matthew Rauch"
+      person_id: "76759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lewis Barnett"
+      performer: "Mel Winkler"
+      person_id: "78030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sammii"
+      performer: "Nina Garbiras"
+      person_id: "84929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vinnie Bavasi"
+      performer: "Peter Rini"
+      person_id: "89402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ken Norman"
+      performer: "Reg Rogers"
+      person_id: "91966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vinnie Bavasi"
+      performer: "Rick Pasqualone"
+      person_id: "93346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burt Hines"
+      performer: "Robert Silver"
+      person_id: "94816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josie Hines"
+      performer: "Suzanne Cryer"
+      person_id: "102328"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Stephen Flaherty"
+      person_id: "101263"
+    - department: "direction"
+      role: "director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "assistant director"
+      name: "William Sanders"
+      person_id: "111448"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Jean Paul Szczepanski"
+      person_id: "53841"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "sound designer"
+      name: "Tom Clark"
+      person_id: "105334"
+  producers:
+    - role: "producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "associate producer"
+      name: "Ginger Montel"
+      person_id: "40619"
+  crew:
+    - role: "assistant stage manager"
+      name: "Brendan Smith"
+      person_id: "12744"
+    - role: "production stage manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1997-11-02"
+  last_week: "1998-01-11"
+  weeks: 11
+  total_gross: 2172196
+  total_attendance: 51007
+  total_performances: 77
+  average_ticket: 42.59
+  average_capacity_pct: 49.7
+  best_week: "1997-11-16"
+  best_week_gross: 234725
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1997-11-02"
+      gross: 213315
+      attendance: 6160
+      capacity_pct: 74.2
+      performances: 0
+    - week: "1997-11-09"
+      gross: 225393
+      attendance: 5722
+      capacity_pct: 60.31
+      performances: 5
+    - week: "1997-11-16"
+      gross: 234725
+      attendance: 5402
+      capacity_pct: 56.94
+      performances: 8
+    - week: "1997-11-23"
+      gross: 222012
+      attendance: 5129
+      capacity_pct: 54.06
+      performances: 8
+    - week: "1997-11-30"
+      gross: 214507
+      attendance: 4558
+      capacity_pct: 48.04
+      performances: 8
+    - week: "1997-12-07"
+      gross: 230386
+      attendance: 4984
+      capacity_pct: 52.53
+      performances: 8
+    - week: "1997-12-14"
+      gross: 200905
+      attendance: 4403
+      capacity_pct: 46.41
+      performances: 8
+    - week: "1997-12-21"
+      gross: 132390
+      attendance: 2971
+      capacity_pct: 31.31
+      performances: 8
+    - week: "1997-12-28"
+      gross: 197806
+      attendance: 4115
+      capacity_pct: 43.37
+      performances: 8
+    - week: "1998-01-04"
+      gross: 155262
+      attendance: 3376
+      capacity_pct: 35.58
+      performances: 8
+    - week: "1998-01-11"
+      gross: 145495
+      attendance: 4187
+      capacity_pct: 44.13
+      performances: 8
+wikipedia:
+  title: "Proposals (play)"
+  url: "https://en.wikipedia.org/wiki/Proposals_%28play%29"
+  pageid: 4401725
+  match_score: 13
+  summary: "Proposals is a comedy-drama by Neil Simon, his 30th play. After running in Los Angeles and the Kennedy Center in 1997, the play opened on Broadway in 1997."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Proposals
 
 *Original play · opened 06 November 1997 at the Broadhurst Theatre, New York*
+
+## Summary
+
+Proposals is a comedy-drama by Neil Simon, his 30th play. After running in Los Angeles and the Kennedy Center in 1997, the play opened on Broadway in 1997.
 
 ## Run
 
@@ -34,24 +332,41 @@ sources:
 | Previewed from | — |
 | Closed | 1998-01-11 |
 | Performances | 77 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Annie Robbins | Kelly Bishop, Kit Flanagan |
-| Burt Hines | Dick Latessa, Robert Silver |
-| Clemma Diggins | Brenda Denmark, L Scott Caldwell |
+| Annie Robbins | Kelly Bishop |
+| Annie Robbins | Kit Flanagan |
+| Burt Hines | Dick Latessa |
+| Burt Hines | Robert Silver |
+| Clemma Diggins | Brenda Denmark |
+| Clemma Diggins | L Scott Caldwell |
 | Josie Hines | Suzanne Cryer |
-| Ken Norman | Matthew Rauch, Reg Rogers |
-| Lewis Barnett | Chuck Patterson, Mel Winkler |
+| Ken Norman | Matthew Rauch |
+| Ken Norman | Reg Rogers |
+| Lewis Barnett | Chuck Patterson |
+| Lewis Barnett | Mel Winkler |
 | Ray Dolenz | Matt Letscher |
-| Sammii | Katie Finneran, Nina Garbiras |
-| Vinnie Bavasi | Peter Rini, Rick Pasqualone |
+| Sammii | Katie Finneran |
+| Sammii | Nina Garbiras |
+| Vinnie Bavasi | Peter Rini |
+| Vinnie Bavasi | Rick Pasqualone |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -98,6 +413,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Brendan Smith |
 | production stage manager | William Joseph Barnes |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -106,17 +425,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Unitech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 1997-11-02 |
+| Last report | 1998-01-11 |
+| Total gross | $2,172,196 |
+| Paid attendance | 51,007 |
+| Reported performances | 77 |
+| Average ticket | $42.59 |
+| Average capacity | 49.7% |
+| Best week | 1997-11-16 · $234,725 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Proposals (play)](https://en.wikipedia.org/wiki/Proposals_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

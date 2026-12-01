@@ -1,30 +1,304 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5012"
 title: "Happy New Year"
 slug: "happy-new-year-1980"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1980-04-27"
-closing_date: "1980-05-10"
-preview_date: null
-performances: 17
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1980-04-27"
+  closing: "1980-05-10"
+counts:
+  previews: null
+  performances: 17
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1980-04-27"
+      end: "1980-05-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Gloria"
+      performer: "Bobbie Nord"
+      person_id: "12222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrick"
+      performer: "J Thomas Smith"
+      person_id: "49788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Narrator"
+      performer: "John McMartin"
+      person_id: "58130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frazer"
+      performer: "Ken Mitchell"
+      person_id: "63200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julia Seton"
+      performer: "Kimberly Farr"
+      person_id: "63846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor"
+      performer: "Lara Teeter"
+      person_id: "64614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose"
+      performer: "Lauren Goler"
+      person_id: "65070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Linda Seton"
+      performer: "Leslie Denniston"
+      person_id: "66675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Madden"
+      performer: "Mary Sue Finnerty"
+      person_id: "76281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny Case"
+      performer: "Michael Scott"
+      person_id: "79152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridget"
+      performer: "Michelle Marshall"
+      person_id: "79432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anderson"
+      performer: "Morgan Ensminger"
+      person_id: "81790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Seton, Jr."
+      performer: "Richard Bekins"
+      person_id: "92511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harrison"
+      performer: "Richard Christopher"
+      person_id: "92597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frazer"
+      performer: "Roger Hamilton"
+      person_id: "95392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Terry Rieser"
+      person_id: "103578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thompson"
+      performer: "Tim Flavin"
+      person_id: "104945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Seton"
+      performer: "William Roerick"
+      person_id: "111408"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Buster Davis"
+      person_id: "13598"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Charles Coleman"
+      person_id: "16100"
+    - department: "music"
+      role: "associate conductor"
+      name: "Charles H Coleman"
+      person_id: "16392"
+    - department: "music"
+      role: "composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "orchestrator (additional orchestrations)"
+      name: "Daniel Troob"
+      person_id: "21081"
+    - department: "music"
+      role: "musical supervisor"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "direction"
+      role: "director"
+      name: "Burt Shevelove"
+      person_id: "13562"
+    - department: "direction"
+      role: "choreographer"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Mercedes Ellington"
+      person_id: "78205"
+    - department: "design"
+      role: "make-up designer"
+      name: "John Richardson"
+      person_id: "58433"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "production designer"
+      name: "Michael Eagan"
+      person_id: "78620"
+    - department: "design"
+      role: "costume designer"
+      name: "Pierre Balmain"
+      person_id: "90152"
+    - department: "design"
+      role: "sound designer"
+      name: "Tom Morse"
+      person_id: "105525"
+  producers:
+    - role: "associate producer"
+      name: "Dorothy Cherry"
+      person_id: "24940"
+    - role: "producer"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "producer (in association with)"
+      name: "Marble Arch Productions"
+      person_id: "71972"
+  crew:
+    - role: "assistant stage manager"
+      name: "Alan Mann"
+      person_id: "1874"
+    - role: "production stage manager"
+      name: "Nina Seely"
+      person_id: "84976"
+    - role: "stage manager"
+      name: "Zane Weiner"
+      person_id: "112519"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Happy New Year (musical)"
+  url: "https://en.wikipedia.org/wiki/Happy_New_Year_%28musical%29"
+  pageid: 11139012
+  match_score: 8
+  summary: "Happy New Year is a musical with a book by Burt Shevelove and music and lyrics by Cole Porter.\nBased on Philip Barry's comic 1928 play Holiday and its subsequent 1930 film adaptation and better known 1938 remake, it focuses on hedonistic young Wall Street attorney Johnny Case who, driven by his passion to live life as a holiday, contemplates abandoning his career for a carefree existence by marrying wealthy upper class Julia Seton."
+  plot: "The Narrator introduces the Seton family, who in December 1933 live in a five-story townhouse on Fifth Avenue in New York City. He relates their story.\nSuccessful Wall Street lawyer Johnny Case has become engaged to Julia Seton. Julia and her sister Linda celebrate the engagement (\"At Long Last Love\").  However, Johnny has decided to abandon his well-paid career and instead live a life of pleasure, using Julia's money. Julia's banker father Edward is very upset and her willful sister Linda is fascinated. Johnny begins to realize that he loves the unconventional Linda, and they become a couple, disregarding the \"old money and values\" of others for a life together."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Happy New Year
 
 *Original musical · opened 27 April 1980 at the Morosco Theatre, New York*
+
+## Summary
+
+Happy New Year is a musical with a book by Burt Shevelove and music and lyrics by Cole Porter.
+Based on Philip Barry's comic 1928 play Holiday and its subsequent 1930 film adaptation and better known 1938 remake, it focuses on hedonistic young Wall Street attorney Johnny Case who, driven by his passion to live life as a holiday, contemplates abandoning his career for a carefree existence by marrying wealthy upper class Julia Seton.
 
 ## Run
 
@@ -34,8 +308,14 @@ sources:
 | Previewed from | — |
 | Closed | 1980-05-10 |
 | Performances | 17 |
-| Theatre | Morosco Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,7 +325,8 @@ sources:
 | Bridget | Michelle Marshall |
 | Edward Seton | William Roerick |
 | Edward Seton, Jr. | Richard Bekins |
-| Frazer | Ken Mitchell, Roger Hamilton |
+| Frazer | Ken Mitchell |
+| Frazer | Roger Hamilton |
 | Gloria | Bobbie Nord |
 | Harrison | Richard Christopher |
 | Johnny Case | Michael Scott |
@@ -59,7 +340,11 @@ sources:
 | Thompson | Tim Flavin |
 | Victor | Lara Teeter |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -110,6 +395,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Nina Seely |
 | stage manager | Zane Weiner |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -125,17 +414,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | Lester Osterman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The Narrator introduces the Seton family, who in December 1933 live in a five-story townhouse on Fifth Avenue in New York City. He relates their story.
+Successful Wall Street lawyer Johnny Case has become engaged to Julia Seton. Julia and her sister Linda celebrate the engagement ("At Long Last Love").  However, Johnny has decided to abandon his well-paid career and instead live a life of pleasure, using Julia's money. Julia's banker father Edward is very upset and her willful sister Linda is fascinated. Johnny begins to realize that he loves the unconventional Linda, and they become a couple, disregarding the "old money and values" of others for a life together.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Happy New Year (musical)](https://en.wikipedia.org/wiki/Happy_New_Year_%28musical%29) (CC BY-SA).

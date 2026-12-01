@@ -1,30 +1,165 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323002"
 title: "Five Finger Exercise"
 slug: "five-finger-exercise-1959"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1959-12-02"
-closing_date: "1960-10-01"
-preview_date: null
-performances: 337
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1959-12-02"
+  closing: "1960-10-01"
+counts:
+  previews: null
+  performances: 337
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1959-12-02"
+      end: "1960-10-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Clive Harrington"
+      performer: "Brian Bedford"
+      person_id: "12802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise Harrington"
+      performer: "Jessica Tandy"
+      person_id: "55206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pamela Harrington"
+      performer: "Juliet Mills"
+      person_id: "61279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Langer"
+      performer: "Michael Bryant"
+      person_id: "78499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanley Harrington"
+      performer: "Roland Culver"
+      person_id: "95490"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "John Gielgud"
+      person_id: "57551"
+    - department: "design"
+      role: "scenic designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "producer"
+      name: "Frederick Brisson"
+      person_id: "36879"
+    - role: "producer (by arrangement with)"
+      name: "Ltd. H.m. Tennent"
+      person_id: "42811"
+  crew:
+    - role: "production stage manager"
+      name: "Fred Hebert"
+      person_id: "36442"
+    - role: "assistant stage manager"
+      name: "William Bruce"
+      person_id: "110311"
+    - role: "stage manager"
+      name: "William Dodds"
+      person_id: "110504"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Five Finger Exercise (play)"
+  url: "https://en.wikipedia.org/wiki/Five_Finger_Exercise_%28play%29"
+  pageid: 82846984
+  match_score: 8
+  summary: "Five Finger Exercise, produced in 1958, is the first play written by Peter Shaffer. It depicts a dysfunctional English family in which the father's philistinism is in conflict with the aesthetic sensibilities of the son and the aspirations of the snobbish mother. The position is complicated by the feelings of the mother and the son towards the daughter's young German tutor. The play was later adapted for the cinema under the same title and has been adapted for radio."
+  plot: "The play is set in the Harrington family's weekend cottage in Suffolk. Stanley Harrington is a self-made and extremely prosperous manufacturer of furniture. He is wary of culture and cannot understand his son, who has just become an undergraduate at Cambridge. Both the father and son feel isolated and are unhappy. Clive recoils equally from the boorish attitude of his father and the suffocating excess of maternal love from his mother. Louise Harrington is a social and intellectual snob who dabbles in culture. Pamela is a fairly cheerful and relatively normal schoolgirl.\nWalter, Pamela's tutor, is the catalyst bringing the family's suppressed resentments to the surface, leading to frank exchanges and potential reconciliation. Louise blames Stanley for suppressing her creative aspirations;  Stanley pooh-poohs Clive's pursuit of a meaningful life beyond the family business; Pamela believes Clive is over-indulged; Clive feels unappreciated and misunderstood. Walter, who has fled from Nazi-sympathising parents, is grateful for the security and acceptance he has found with the Harringtons. By engaging with each family member, Walter helps them gain a perspective on the issues facing each of them, guiding them towards resolution. He exemplifies the qualities to which Clive aspires: independence, education, self-sufficiency, and artistic inclination, balanced by self-acceptance.\nTensions increase when Clive, envious of his mother's fondness for Walter (to whom he feels a half-suppressed gay attraction) mendaciously tells Stanley that Louise and Walter are having an affair. In fact Walter is seeking a mother-substitute rather than a lover, although Louise has other ideas. She turns against Walter and insists on his dismissal. His pleas to remain with the family are rebuffed.\nLouise discovers Clive's deceit and spurns his apology in a heated argument. In a dramatic climax Walter attempts suicide by gas inhalation in his bedroom. The family members rally to save him, recognising the profound impact he has had on their lives. They successfully revive him and the play concludes with Clive praying for courage for all of them."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Five Finger Exercise
 
 *Original play · opened 02 December 1959 at the Music Box Theatre, New York*
+
+## Summary
+
+Five Finger Exercise, produced in 1958, is the first play written by Peter Shaffer. It depicts a dysfunctional English family in which the father's philistinism is in conflict with the aesthetic sensibilities of the son and the aspirations of the snobbish mother. The position is complicated by the feelings of the mother and the son towards the daughter's young German tutor. The play was later adapted for the cinema under the same title and has been adapted for radio.
 
 ## Run
 
@@ -34,8 +169,14 @@ sources:
 | Previewed from | — |
 | Closed | 1960-10-01 |
 | Performances | 337 |
-| Theatre | Music Box Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,7 +188,15 @@ sources:
 | Stanley Harrington | Roland Culver |
 | Walter Langer | Michael Bryant |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,6 +229,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Fred Hebert |
 | stage manager | William Dodds |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -89,17 +242,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production assistant | Michael Mabry |
 | theatre owner / operator | Irving Berlin |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is set in the Harrington family's weekend cottage in Suffolk. Stanley Harrington is a self-made and extremely prosperous manufacturer of furniture. He is wary of culture and cannot understand his son, who has just become an undergraduate at Cambridge. Both the father and son feel isolated and are unhappy. Clive recoils equally from the boorish attitude of his father and the suffocating excess of maternal love from his mother. Louise Harrington is a social and intellectual snob who dabbles in culture. Pamela is a fairly cheerful and relatively normal schoolgirl.
+Walter, Pamela's tutor, is the catalyst bringing the family's suppressed resentments to the surface, leading to frank exchanges and potential reconciliation. Louise blames Stanley for suppressing her creative aspirations;  Stanley pooh-poohs Clive's pursuit of a meaningful life beyond the family business; Pamela believes Clive is over-indulged; Clive feels unappreciated and misunderstood. Walter, who has fled from Nazi-sympathising parents, is grateful for the security and acceptance he has found with the Harringtons. By engaging with each family member, Walter helps them gain a perspective on the issues facing each of them, guiding them towards resolution. He exemplifies the qualities to which Clive aspires: independence, education, self-sufficiency, and artistic inclination, balanced by self-acceptance.
+Tensions increase when Clive, envious of his mother's fondness for Walter (to whom he feels a half-suppressed gay attraction) mendaciously tells Stanley that Louise and Walter are having an affair. In fact Walter is seeking a mother-substitute rather than a lover, although Louise has other ideas. She turns against Walter and insists on his dismissal. His pleas to remain with the family are rebuffed.
+Louise discovers Clive's deceit and spurns his apology in a heated argument. In a dramatic climax Walter attempts suicide by gas inhalation in his bedroom. The family members rally to save him, recognising the profound impact he has had on their lives. They successfully revive him and the play concludes with Clive praying for courage for all of them.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Five Finger Exercise (play)](https://en.wikipedia.org/wiki/Five_Finger_Exercise_%28play%29) (CC BY-SA).

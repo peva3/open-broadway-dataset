@@ -1,26 +1,407 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6187"
 title: "Naughty Marietta"
 slug: "naughty-marietta-1931"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1931-11-16"
-closing_date: null
-preview_date: null
-performances: 16
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Erlanger Theatre"
-  city: "Philadelphia"
-  id: "5187"
-  verified: false
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-11-16"
+  closing: null
+counts:
+  previews: null
+  performances: 16
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Erlanger Theatre"
+        city: "Philadelphia"
+        start: "1931-11-16"
+        end: null
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Alexander Black"
+      person_id: "2582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adah"
+      performer: "Ann Carey"
+      person_id: "5213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ann Johnson"
+      person_id: "5310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "August Loring"
+      person_id: "7673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bella Girard"
+      person_id: "9035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Buck Williams"
+      person_id: "13362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Deborah Ledger"
+      person_id: "22695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Detmar Poppen"
+      person_id: "23193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dhenise Delehente"
+      person_id: "23229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanchon"
+      performer: "Dhoris Delehante"
+      person_id: "23230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Doris Colman"
+      person_id: "24641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elsie Frank"
+      person_id: "30336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ethel Sheridan"
+      person_id: "32191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eulalie Young"
+      person_id: "32528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Koenig"
+      person_id: "38975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Georgina Deiter"
+      person_id: "39820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gertrude Rittenhouse"
+      person_id: "40349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Hudson James"
+      person_id: "47622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marietta D'Altena"
+      performer: "Ilse Marvenga"
+      person_id: "48162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rudolfo"
+      performer: "James Murray"
+      person_id: "51952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "\"i\" James Murray"
+      person_id: "51953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lauretta Brislin"
+      person_id: "65154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Harry Blake"
+      performer: "Leslie McCloud"
+      person_id: "66730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lloyd Ericsson"
+      person_id: "68227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Etienne Grandet"
+      performer: "Louis Templeman"
+      person_id: "69283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lowell Handshaw"
+      person_id: "69693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Maria Julian"
+      person_id: "73097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Hennessy"
+      person_id: "75862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mitzi Eder"
+      person_id: "81226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Muriel Day"
+      person_id: "82918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Olga Schumacher"
+      person_id: "85797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Otis Holwerk"
+      person_id: "86317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Paul Graham"
+      person_id: "87646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Capron"
+      person_id: "93849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Roy Cropper"
+      person_id: "96504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rudy Glaisek"
+      person_id: "96819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Siegfried Langer"
+      person_id: "100202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Theo Van Tassell"
+      person_id: "104090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tom Collins"
+      person_id: "105336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vera Mueller"
+      person_id: "106908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Winifred McClary"
+      person_id: "111971"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Louis Kroll"
+      person_id: "69156"
+    - department: "music"
+      role: "lyricist"
+      name: "Rida Johnson Young"
+      person_id: "93393"
+    - department: "music"
+      role: "composer"
+      name: "Victor Herbert"
+      person_id: "107173"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Alonzo Price"
+      person_id: "4020"
+    - department: "direction"
+      role: "art director"
+      name: "Charles Baatz"
+      person_id: "15936"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Naughty Marietta
@@ -35,23 +416,70 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 16 |
-| Theatre | Erlanger Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | open-ended |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Erlanger Theatre | Philadelphia | 1931-11-16 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Adah | Ann Carey |
-| Ensemble | Alexander Black, August Loring, Bella Girard, Buck Williams, Deborah Ledger, Dhenise Delehente, Doris Colman, Elsie Frank, Ethel Sheridan, George Koenig, Georgina Deiter, Gertrude Rittenhouse, Hudson James, Lauretta Brislin, Lloyd Ericsson, Lowell Handshaw, Maria Julian, Mary Hennessy, Mitzi Eder, Muriel Day, Olga Schumacher, Otis Holwerk, Paul Graham, Rudy Glaisek, Siegfried Langer, Theo Van Tassell, Vera Mueller, Winifred McClary |
+| Ensemble | Siegfried Langer |
+| Ensemble | Theo Van Tassell |
+| Ensemble | Vera Mueller |
+| Ensemble | Winifred McClary |
+| Ensemble | Buck Williams |
+| Ensemble | Deborah Ledger |
+| Ensemble | Dhenise Delehente |
+| Ensemble | Doris Colman |
+| Ensemble | Alexander Black |
+| Ensemble | Elsie Frank |
+| Ensemble | Ethel Sheridan |
+| Ensemble | George Koenig |
+| Ensemble | Georgina Deiter |
+| Ensemble | Gertrude Rittenhouse |
+| Ensemble | Hudson James |
+| Ensemble | Lauretta Brislin |
+| Ensemble | Lloyd Ericsson |
+| Ensemble | Lowell Handshaw |
+| Ensemble | Maria Julian |
+| Ensemble | Mary Hennessy |
+| Ensemble | August Loring |
+| Ensemble | Mitzi Eder |
+| Ensemble | Muriel Day |
+| Ensemble | Olga Schumacher |
+| Ensemble | Otis Holwerk |
+| Ensemble | Paul Graham |
+| Ensemble | Bella Girard |
+| Ensemble | Rudy Glaisek |
 | Etienne Grandet | Louis Templeman |
 | Fanchon | Dhoris Delehante |
 | Marietta D'Altena | Ilse Marvenga |
-| Performer | "i" James Murray, Ann Johnson, Detmar Poppen, Eulalie Young, Robert Capron, Roy Cropper, Tom Collins |
+| Performer | Tom Collins |
+| Performer | Detmar Poppen |
+| Performer | Eulalie Young |
+| Performer | "i" James Murray |
+| Performer | Ann Johnson |
+| Performer | Robert Capron |
+| Performer | Roy Cropper |
 | Rudolfo | James Murray |
 | Sir Harry Blake | Leslie McCloud |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -74,20 +502,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Producing and Management
 
-- No preview date recorded.
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Listed theatre is in Philadelphia, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

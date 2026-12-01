@@ -1,30 +1,320 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321997"
 title: "The Corn Is Green"
 slug: "the-corn-is-green-1950"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1950-01-11"
-closing_date: "1950-01-22"
-preview_date: null
-performances: 16
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "City Center"
-  city: "New York"
-  id: "7191"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1950-01-11"
+  closing: "1950-01-22"
+counts:
+  previews: null
+  performances: 16
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "City Center"
+      city: "New York"
+      start: "1950-01-11"
+      end: "1950-01-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Arlouine Goodjohn"
+      person_id: "6623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Betty Conibear"
+      person_id: "10547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Idwal Morris"
+      performer: "Billy James"
+      person_id: "11543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Ronberry"
+      performer: "Carmen Mathews"
+      person_id: "14632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cavada Humphrey"
+      person_id: "15536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dafydd Thomas"
+      person_id: "20415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie Watty"
+      performer: "Darthy Hinkley"
+      person_id: "21353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Tom"
+      performer: "Ernest Rowan"
+      person_id: "31572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Moffat"
+      performer: "Eva La Gallienne"
+      person_id: "32618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Watty"
+      performer: "Eva Leonard Boyne"
+      person_id: "32626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Groom"
+      performer: "George Bleasdale"
+      person_id: "38391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gloria Valborg"
+      person_id: "41150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Goronwy Jones"
+      performer: "Gwilym Williams"
+      person_id: "42462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah Pugh"
+      performer: "Gwyneth Hughes"
+      person_id: "42474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Goodwin"
+      person_id: "51570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jeanne Beauvais"
+      person_id: "53934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kayton Nesbitt"
+      person_id: "62923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Will Hughes"
+      performer: "Louis Hollister"
+      person_id: "69125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Louise Severn"
+      person_id: "69618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "O Tolbert Hewitt"
+      person_id: "85621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Olive Dunbar"
+      person_id: "85849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robbart Robbatch"
+      performer: "Paul Anderson"
+      person_id: "87424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peggy Turnley"
+      person_id: "88709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Owen"
+      performer: "Richard Deane"
+      person_id: "92654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morgan Evans"
+      performer: "Richard Waring"
+      person_id: "93241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Squire"
+      performer: "Robin Craven"
+      person_id: "95127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robinson Stone"
+      person_id: "95208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sally Hester"
+      person_id: "97932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Glyn Thomas"
+      performer: "Sherman Lloyd"
+      person_id: "99794"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "costume designer"
+      name: "Emeline Roche"
+      person_id: "30546"
+    - department: "design"
+      role: "scenic designer"
+      name: "Peter Wolf"
+      person_id: "89484"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Edward McHugh"
+      person_id: "28128"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Corn Is Green"
+  url: "https://en.wikipedia.org/wiki/The_Corn_Is_Green"
+  pageid: 1365267
+  match_score: 7
+  summary: "The Corn Is Green is a 1938 semi-autobiographical play by Welsh dramatist and actor Emlyn Williams. The play premiered in London at the Duchess Theatre in September 1938; with Sybil Thorndike as Miss Moffat and Williams himself portraying Morgan Evans, the West End production ran in all for 600 performances. The original Broadway production starred Ethel Barrymore and premiered at the National Theatre in November 1940, running for 477 performances."
+  plot: "L.C. Moffat is a strong-willed English school teacher working in a poverty-stricken coal mining village in late 19th century Wales. She struggles to win the local Welsh miners over to her English ways. She takes in Morgan Evans, an illiterate but promising teenager, to prepare him for higher schooling, but finds she must help him deal with the long-term consequences of an impulsive choice he had made earlier."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Corn Is Green
 
 *Revival play · opened 11 January 1950 at the City Center, New York*
+
+## Summary
+
+The Corn Is Green is a 1938 semi-autobiographical play by Welsh dramatist and actor Emlyn Williams. The play premiered in London at the Duchess Theatre in September 1938; with Sybil Thorndike as Miss Moffat and Williams himself portraying Morgan Evans, the West End production ran in all for 600 performances. The original Broadway production starred Ethel Barrymore and premiered at the National Theatre in November 1940, running for 477 performances.
 
 ## Run
 
@@ -34,8 +324,14 @@ sources:
 | Previewed from | — |
 | Closed | 1950-01-22 |
 | Performances | 16 |
-| Theatre | City Center |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | City Center, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +339,20 @@ sources:
 | --- | --- |
 | A Groom | George Bleasdale |
 | Bessie Watty | Darthy Hinkley |
-| Ensemble | Arlouine Goodjohn, Betty Conibear, Cavada Humphrey, Dafydd Thomas, Gloria Valborg, James Goodwin, Jeanne Beauvais, Kayton Nesbitt, Louise Severn, O Tolbert Hewitt, Olive Dunbar, Peggy Turnley, Robinson Stone, Sally Hester |
+| Ensemble | Betty Conibear |
+| Ensemble | Cavada Humphrey |
+| Ensemble | Dafydd Thomas |
+| Ensemble | Gloria Valborg |
+| Ensemble | James Goodwin |
+| Ensemble | Jeanne Beauvais |
+| Ensemble | Kayton Nesbitt |
+| Ensemble | Arlouine Goodjohn |
+| Ensemble | Louise Severn |
+| Ensemble | O Tolbert Hewitt |
+| Ensemble | Olive Dunbar |
+| Ensemble | Peggy Turnley |
+| Ensemble | Robinson Stone |
+| Ensemble | Sally Hester |
 | Glyn Thomas | Sherman Lloyd |
 | Idwal Morris | Billy James |
 | John Goronwy Jones | Gwilym Williams |
@@ -58,7 +367,19 @@ sources:
 | The Squire | Robin Craven |
 | Will Hughes | Louis Hollister |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -79,23 +400,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Edward McHugh |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Emlyn Williams |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+L.C. Moffat is a strong-willed English school teacher working in a poverty-stricken coal mining village in late 19th century Wales. She struggles to win the local Welsh miners over to her English ways. She takes in Morgan Evans, an illiterate but promising teenager, to prepare him for higher schooling, but finds she must help him deal with the long-term consequences of an impulsive choice he had made earlier.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Corn Is Green](https://en.wikipedia.org/wiki/The_Corn_Is_Green) (CC BY-SA).

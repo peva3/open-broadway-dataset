@@ -1,25 +1,633 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5070"
 title: "A Hero is Born"
 slug: "a-hero-is-born-1937"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1937-10-01"
-closing_date: "1937-11-27"
-preview_date: null
-performances: 50
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Adelphi Theatre"
-  city: "New York"
-  id: "7203"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1937-10-01"
+  closing: "1937-11-27"
+counts:
+  previews: null
+  performances: 50
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Adelphi Theatre"
+      city: "New York"
+      start: "1937-10-01"
+      end: "1937-11-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "A Royal Nurse"
+      performer: "Agnes Williams"
+      person_id: "1394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ladies and Gentlemen and Servants of the Court"
+      performer: "Albert McWilliams"
+      person_id: "2170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ladies and Gentlemen and Servants of the Court"
+      performer: "Alfredo Allegro"
+      person_id: "3088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest"
+      performer: "Anthony Grey"
+      person_id: "6174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest"
+      performer: "Beatrice Olson"
+      person_id: "8858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "H.R.H. Prince Prigio"
+      performer: "Ben Starkie"
+      person_id: "9305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ladies and Gentlemen and Servants of the Court"
+      performer: "Camelia Campbell"
+      person_id: "14033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Inebriated Patron"
+      performer: "Charles Henderson"
+      person_id: "16465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest"
+      performer: "Charles MacLean Savage"
+      person_id: "16676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest"
+      performer: "Claire Lillis"
+      person_id: "18374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Under Cook"
+      performer: "Clarence Kane"
+      person_id: "18628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gaston's Chef"
+      performer: "Clay Cody"
+      person_id: "18896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Prankster"
+      performer: "David Enton"
+      person_id: "21709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicolo"
+      performer: "David Resnikoff"
+      person_id: "22198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Servant"
+      performer: "Delancey Cleveland"
+      person_id: "22829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron Grouchogg"
+      performer: "Doan Borup"
+      person_id: "23682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest"
+      performer: "Donald Stewart"
+      person_id: "24379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Rosalind"
+      performer: "Drue Leyton"
+      person_id: "25851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Steward"
+      performer: "Edward Forbes"
+      person_id: "27889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ladies and Gentlemen and Servants of the Court"
+      performer: "Eleanor Benedikt"
+      person_id: "28980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest"
+      performer: "Eleanora Barrie"
+      person_id: "29208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Guest Who Loves Dancing"
+      performer: "Elinor Flynn"
+      person_id: "29341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ladies and Gentlemen and Servants of the Court"
+      performer: "Elizabeth Bilencova"
+      person_id: "29500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ladies and Gentlemen and Servants of the Court"
+      performer: "Ethel Reynolds"
+      person_id: "32173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Royal Nurse"
+      performer: "Frances Ritchie"
+      person_id: "34800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "H.M. The King"
+      performer: "Frederic Tozere"
+      person_id: "36840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Kelso"
+      performer: "George Le Soir"
+      person_id: "39015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Gentleman Who Should Know Better"
+      performer: "George Probert"
+      person_id: "39262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Viscount Piffle"
+      performer: "Harry Redding"
+      person_id: "44334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas Benson"
+      performer: "Harry Sothern"
+      person_id: "44411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Molinda"
+      performer: "Helen Morrow"
+      person_id: "45473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest"
+      performer: "Hugh Banks"
+      person_id: "47635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ladies and Gentlemen and Servants of the Court"
+      performer: "Ione Bright"
+      person_id: "48328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Guest"
+      performer: "Isabel Marlyn"
+      person_id: "48921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfredo"
+      performer: "Jack Egan"
+      person_id: "50222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ladies and Gentlemen and Servants of the Court"
+      performer: "Jack Shipman"
+      person_id: "50653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest"
+      performer: "James Bradleigh"
+      person_id: "51243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Under Cook"
+      performer: "James Coyle"
+      person_id: "51368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest"
+      performer: "Jane Jonson"
+      person_id: "52635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Piffledown"
+      performer: "Janet Rathbun"
+      person_id: "52931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Golden Fairy"
+      performer: "Jennie Wren"
+      person_id: "54493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest"
+      performer: "John Christian"
+      person_id: "57118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Escort"
+      performer: "John Farman"
+      person_id: "57432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Servitor"
+      performer: "John McCormack"
+      person_id: "58102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Retainer of Baron Grouchogg"
+      performer: "John McNulty"
+      person_id: "58132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orchestral Trio"
+      performer: "June Victor"
+      person_id: "61513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Servitor"
+      performer: "Lewis McMichael"
+      person_id: "67041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest"
+      performer: "Lillian Shrewsbury"
+      person_id: "67543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Fairy of Le Rouge et Noir"
+      performer: "Lillian Steele"
+      person_id: "67555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest"
+      performer: "Louis Cruger"
+      person_id: "69030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Star Fairy"
+      performer: "Louise Swanson"
+      person_id: "69634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "H.M. Queen of Pantouoflia"
+      performer: "Margaret Wycherly"
+      person_id: "72729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orchestral Trio"
+      performer: "Marie Valdez"
+      person_id: "73731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Kathleena"
+      performer: "Marjorie Brown"
+      person_id: "74330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchess of Kinbabbles"
+      performer: "Mary Berkeley"
+      person_id: "75592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Bubble Fairy"
+      performer: "Mary Roth"
+      person_id: "76232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Black Fairy"
+      performer: "Minnie Stanley"
+      person_id: "80328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orchestral Trio"
+      performer: "Mollie Hakim"
+      person_id: "81495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest"
+      performer: "Muni Diamond"
+      person_id: "82877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Son"
+      performer: "Paul Jacchia"
+      person_id: "87717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Manservant"
+      performer: "Peter Byrne"
+      person_id: "89052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gaston's Waiter"
+      performer: "Raymond Southwick"
+      person_id: "91801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Piffledown"
+      performer: "Robert Bruce"
+      person_id: "93811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ladies and Gentlemen and Servants of the Court"
+      performer: "Robert Lowe"
+      person_id: "94453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest"
+      performer: "Ronald Brogan"
+      person_id: "95729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ladies and Gentlemen and Servants of the Court"
+      performer: "Seymour Malmude"
+      person_id: "99382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Guest"
+      performer: "Sidney Williams"
+      person_id: "100193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest"
+      performer: "Sylvia St John"
+      person_id: "102725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest"
+      performer: "Toccoa Lauder"
+      person_id: "105204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Servitor"
+      performer: "Tom Greenway"
+      person_id: "105418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gossiping Guest"
+      performer: "Viola Swayne"
+      person_id: "107600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William"
+      performer: "Walter Burke"
+      person_id: "108960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zoroaster"
+      performer: "William Phelps"
+      person_id: "111311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony"
+      performer: "William Vaughan"
+      person_id: "111635"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Agnes Morgan"
+      person_id: "1355"
+    - department: "music"
+      role: "orchestrator"
+      name: "Alexander Saron"
+      person_id: "2693"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Agnes Morgan"
+      person_id: "1355"
+    - department: "design"
+      role: "costume designer"
+      name: "Alexander Jones"
+      person_id: "2645"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # A Hero is Born
@@ -34,8 +642,14 @@ sources:
 | Previewed from | — |
 | Closed | 1937-11-27 |
 | Performances | 50 |
-| Theatre | Adelphi Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Adelphi Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,11 +660,14 @@ sources:
 | A Manservant | Peter Byrne |
 | A Prankster | David Enton |
 | A Retainer of Baron Grouchogg | John McNulty |
-| A Royal Nurse | Agnes Williams, Frances Ritchie |
+| A Royal Nurse | Agnes Williams |
+| A Royal Nurse | Frances Ritchie |
 | A Servant | Delancey Cleveland |
 | Alfredo | Jack Egan |
 | An Inebriated Patron | Charles Henderson |
-| Another Servitor | John McCormack, Lewis McMichael, Tom Greenway |
+| Another Servitor | Tom Greenway |
+| Another Servitor | John McCormack |
+| Another Servitor | Lewis McMichael |
 | Baron Grouchogg | Doan Borup |
 | Chief Steward | Edward Forbes |
 | Count Piffledown | Robert Bruce |
@@ -58,19 +675,47 @@ sources:
 | First Under Cook | James Coyle |
 | Gaston's Chef | Clay Cody |
 | Gaston's Waiter | Raymond Southwick |
-| Gossiping Guest | Anthony Grey, Beatrice Olson, Charles MacLean Savage, Claire Lillis, Donald Stewart, Eleanora Barrie, Hugh Banks, James Bradleigh, Jane Jonson, John Christian, Lillian Shrewsbury, Louis Cruger, Muni Diamond, Ronald Brogan, Sylvia St John, Toccoa Lauder, Viola Swayne |
+| Gossiping Guest | Sylvia St John |
+| Gossiping Guest | Toccoa Lauder |
+| Gossiping Guest | Viola Swayne |
+| Gossiping Guest | Charles MacLean Savage |
+| Gossiping Guest | Claire Lillis |
+| Gossiping Guest | Donald Stewart |
+| Gossiping Guest | Eleanora Barrie |
+| Gossiping Guest | Hugh Banks |
+| Gossiping Guest | James Bradleigh |
+| Gossiping Guest | Jane Jonson |
+| Gossiping Guest | John Christian |
+| Gossiping Guest | Anthony Grey |
+| Gossiping Guest | Lillian Shrewsbury |
+| Gossiping Guest | Louis Cruger |
+| Gossiping Guest | Muni Diamond |
+| Gossiping Guest | Beatrice Olson |
+| Gossiping Guest | Ronald Brogan |
 | H.M. Queen of Pantouoflia | Margaret Wycherly |
 | H.M. The King | Frederic Tozere |
 | H.R.H. Prince Prigio | Ben Starkie |
-| Ladies and Gentlemen and Servants of the Court | Albert McWilliams, Alfredo Allegro, Camelia Campbell, Eleanor Benedikt, Elizabeth Bilencova, Ethel Reynolds, Ione Bright, Jack Shipman, Robert Lowe, Seymour Malmude |
+| Ladies and Gentlemen and Servants of the Court | Camelia Campbell |
+| Ladies and Gentlemen and Servants of the Court | Albert McWilliams |
+| Ladies and Gentlemen and Servants of the Court | Eleanor Benedikt |
+| Ladies and Gentlemen and Servants of the Court | Elizabeth Bilencova |
+| Ladies and Gentlemen and Servants of the Court | Alfredo Allegro |
+| Ladies and Gentlemen and Servants of the Court | Ethel Reynolds |
+| Ladies and Gentlemen and Servants of the Court | Ione Bright |
+| Ladies and Gentlemen and Servants of the Court | Jack Shipman |
+| Ladies and Gentlemen and Servants of the Court | Robert Lowe |
+| Ladies and Gentlemen and Servants of the Court | Seymour Malmude |
 | Lady Kathleena | Marjorie Brown |
 | Lady Molinda | Helen Morrow |
 | Lady Piffledown | Janet Rathbun |
 | Lady Rosalind | Drue Leyton |
 | Lord Kelso | George Le Soir |
 | Nicolo | David Resnikoff |
-| Orchestral Trio | June Victor, Marie Valdez, Mollie Hakim |
-| Other Guest | Isabel Marlyn, Sidney Williams |
+| Orchestral Trio | June Victor |
+| Orchestral Trio | Marie Valdez |
+| Orchestral Trio | Mollie Hakim |
+| Other Guest | Sidney Williams |
+| Other Guest | Isabel Marlyn |
 | Second Under Cook | Clarence Kane |
 | Singing Escort | John Farman |
 | Son | Paul Jacchia |
@@ -85,7 +730,11 @@ sources:
 | William | Walter Burke |
 | Zoroaster | William Phelps |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -113,6 +762,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -120,18 +777,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Theresa Helburn |
 | production supervisor | Edward Goodman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

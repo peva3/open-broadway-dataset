@@ -1,25 +1,196 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323891"
 title: "Sleight of Hand"
 slug: "sleight-of-hand-1987"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1987-05-03"
-closing_date: "1987-05-09"
-preview_date: null
-performances: 9
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1987-05-03"
+  closing: "1987-05-09"
+counts:
+  previews: null
+  performances: 9
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1987-05-03"
+      end: "1987-05-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Paul"
+      performer: "Harry Groener"
+      person_id: "44009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jeffrey DeMunn"
+      person_id: "54288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sharon"
+      performer: "Priscilla Shanks"
+      person_id: "90440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul"
+      performer: "Stephen Rowe"
+      person_id: "101391"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "fight director"
+      name: "B H Barry"
+      person_id: "7920"
+    - department: "direction"
+      role: "technical director"
+      name: "Elbert Kuhn"
+      person_id: "28952"
+    - department: "direction"
+      role: "assistant director"
+      name: "Michael Greif"
+      person_id: "78731"
+    - department: "direction"
+      role: "director"
+      name: "Walton Jones"
+      person_id: "109383"
+    - department: "design"
+      role: "special effects designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "sound designer"
+      name: "Jan Nebozenko"
+      person_id: "52422"
+    - department: "design"
+      role: "scenic designer"
+      name: "Loren Sherman"
+      person_id: "68543"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "costume designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+  producers:
+    - role: "associate producer"
+      name: "Douglas B Leeds"
+      person_id: "25629"
+    - role: "producer (in association with)"
+      name: "Jennifer Manocherian"
+      person_id: "54567"
+    - role: "producer"
+      name: "Suzanne J Schwartz"
+      person_id: "102347"
+  crew:
+    - role: "production stage manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+    - role: "stage manager"
+      name: "R Nelson Barbee"
+      person_id: "90726"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1987-04-12"
+  last_week: "1987-05-10"
+  weeks: 5
+  total_gross: 309141
+  total_attendance: 21844
+  total_performances: 9
+  average_ticket: 14.15
+  average_capacity_pct: 50.4
+  best_week: "1987-04-19"
+  best_week_gross: 78776
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1987-04-12"
+      gross: 70548
+      attendance: 5814
+      capacity_pct: 67.04
+      performances: 0
+    - week: "1987-04-19"
+      gross: 78776
+      attendance: 5509
+      capacity_pct: 63.53
+      performances: 0
+    - week: "1987-04-26"
+      gross: 73109
+      attendance: 4759
+      capacity_pct: 54.88
+      performances: 0
+    - week: "1987-05-03"
+      gross: 51266
+      attendance: 3361
+      capacity_pct: 38.76
+      performances: 1
+    - week: "1987-05-10"
+      gross: 35442
+      attendance: 2401
+      capacity_pct: 27.69
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Sleight of Hand
@@ -34,18 +205,33 @@ sources:
 | Previewed from | — |
 | Closed | 1987-05-09 |
 | Performances | 9 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Dancer | Jeffrey DeMunn |
-| Paul | Harry Groener, Stephen Rowe |
+| Paul | Stephen Rowe |
+| Paul | Harry Groener |
 | Sharon | Priscilla Shanks |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,6 +272,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Franklin Keysar |
 | stage manager | R Nelson Barbee |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -96,17 +286,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 5 |
+| First report | 1987-04-12 |
+| Last report | 1987-05-10 |
+| Total gross | $309,141 |
+| Paid attendance | 21,844 |
+| Reported performances | 9 |
+| Average ticket | $14.15 |
+| Average capacity | 50.4% |
+| Best week | 1987-04-19 · $78,776 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

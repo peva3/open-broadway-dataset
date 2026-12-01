@@ -1,30 +1,339 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315993"
 title: "First Lady"
 slug: "first-lady-1935"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1935-11-26"
-closing_date: null
-preview_date: null
-performances: 246
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1935-11-26"
+  closing: null
+counts:
+  previews: null
+  performances: 246
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1935-11-26"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jason Fleming"
+      performer: "Donald Beddoe"
+      person_id: "84"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senor Ortega"
+      performer: "Armand Cortes"
+      person_id: "6636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Bradford Hunt"
+      person_id: "12600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Charles La Rue"
+      person_id: "16606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Daniel Ocko"
+      person_id: "21025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sophy Prescott"
+      performer: "Diantha Pattison"
+      person_id: "23433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A General"
+      performer: "Donald McKenzie"
+      person_id: "24329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Creevey"
+      performer: "Ethel Wilson"
+      person_id: "32236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellsworth T. Ganning"
+      performer: "Florenz Ames"
+      person_id: "34329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Mason"
+      performer: "Frank Dae"
+      person_id: "35350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herbert Sedgwick"
+      performer: "George Parsons"
+      person_id: "39229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emmy Paige"
+      performer: "Helen Brooks"
+      person_id: "45034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Chinese"
+      performer: "Wu"
+      person_id: "47200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Isis Brinn"
+      person_id: "49034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles"
+      performer: "James Seeley"
+      person_id: "52140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy Chase Wayne"
+      performer: "Jane Cowl"
+      person_id: "52523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belle Hardwick"
+      performer: "Jessie Busley"
+      person_id: "55234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bleecker"
+      performer: "John M Troughton"
+      person_id: "58031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Keane"
+      performer: "Judson Laire"
+      person_id: "60752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Her Friend"
+      performer: "Leslie Bingham"
+      person_id: "66656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Davenport"
+      performer: "Lillian Norton"
+      person_id: "67493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irene Hibbard"
+      performer: "Lily Cahill"
+      person_id: "67642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Congressman's Wife"
+      performer: "Margherita Sargent"
+      person_id: "72803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Naoe Kondo"
+      person_id: "83656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carter Hibbard"
+      performer: "Oswald Yorke"
+      person_id: "86304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ives"
+      performer: "Regina Wallace"
+      person_id: "92012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Forrester"
+      performer: "Rita Vale"
+      person_id: "93549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Baroness"
+      performer: "Ruth Hovey"
+      person_id: "97229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stephen Wayne"
+      performer: "Stanley Ridges"
+      person_id: "100942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Susan Powers"
+      person_id: "102165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Hartwick"
+      performer: "Thomas Findlay"
+      person_id: "104467"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "design"
+      role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers:
+    - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+  crew:
+    - role: "assistant stage manager"
+      name: "Armand Cortes"
+      person_id: "6636"
+    - role: "stage manager"
+      name: "William McFadden"
+      person_id: "111148"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "First Lady (play)"
+  url: "https://en.wikipedia.org/wiki/First_Lady_%28play%29"
+  pageid: 26440260
+  match_score: 13
+  summary: "First Lady is a 1935 play written by Katharine Dayton and George S. Kaufman. It is a three-act comedy, with three settings and a large cast. There are four scenes, which occur at monthly intervals starting with the December prior to a presidential election year. The story concerns a Washington, D.C. socialite who almost lets her rivalry with another social maven impede her husband's political future. The title is a play on the usual term accorded to a president's wife, suggesting it really belongs to the leading society hostess in the capitol.\nIt was first produced by Sam H. Harris, staged by George S. Kaufman, with sets by Donald Oenslager, costumes by John Hambleton, and starred Jane Cowl. It ran on Broadway from November 1935 through June 1936. It was third on the Best Plays of the Season list by Burns Mantle of the New York Daily News. The play was adapted for a film of the same name in 1937, and was revived for a limited engagement on Broadway during 1952."
+  plot: "Lucy Chase Wayne, wife of the secretary of state, who exemplifies the pedigreed Washington hostess, is incensed with the upstart Irene Hibbard, wife of a Supreme Court justice. Irene has stolen away Lucy's cook, an unforgivable social transgression. It is doubly mortifying, for though Irene is only the daughter of a Midwest auto seller, she has acquired a sophisticated image from her European education and a brief prior marriage to a \"Slovanian\" prince. Furthermore, Lucy learns that Irene is contemplating divorce from her elderly and dyspeptic husband Carter, whose only interests are fishing, comic strips, and radio programs. Irene is ambitious to become First Lady, and has chosen for her vehicle a personable young senator Keane from the Western United States.\nTo thwart Irene, Lucy creates a rumor that Carter is highly thought of for his party's nomination. She spreads it by flattering Mrs. Creevey and Ellsworth T. Ganning with her \"confidences\". Her reasoning is that the rumors will force Irene to stick with Carter, whose age and unambitious nature is unlikely to excite a nominating committee. However, as the months go by she finds that a groundswell of popular opinion, now propelled by Irene, is floating Carter Hibbard's candidacy. Senator Hardwick remonstrates with Lucy, because the party elders had been contemplating her own husband Stephen Wayne for the nomination. Aghast, Lucy tries to find a way to stymie Irene's campaign. It comes from an unexpected source, Jason Fleming, a State department expert on the Balkans, who is dating her niece Emmy. Lucy learns that a treaty between the US and Slovania was never ratified, so the divorce Irene obtained in that country is not recognized in the states. Lucy uses her knowledge to pressure Irene into backing down, allowing Stephen's candidacy to gain momentum."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # First Lady
 
 *Original play · opened 26 November 1935 at the Music Box Theatre, New York*
+
+## Summary
+
+First Lady is a 1935 play written by Katharine Dayton and George S. Kaufman. It is a three-act comedy, with three settings and a large cast. There are four scenes, which occur at monthly intervals starting with the December prior to a presidential election year. The story concerns a Washington, D.C. socialite who almost lets her rivalry with another social maven impede her husband's political future. The title is a play on the usual term accorded to a president's wife, suggesting it really belongs to the leading society hostess in the capitol.
+It was first produced by Sam H. Harris, staged by George S. Kaufman, with sets by Donald Oenslager, costumes by John Hambleton, and starred Jane Cowl. It ran on Broadway from November 1935 through June 1936. It was third on the Best Plays of the Season list by Burns Mantle of the New York Daily News. The play was adapted for a film of the same name in 1937, and was revived for a limited engagement on Broadway during 1952.
 
 ## Run
 
@@ -34,8 +343,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 246 |
-| Theatre | Music Box Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +367,12 @@ sources:
 | Ellsworth T. Ganning | Florenz Ames |
 | Emmy Paige | Helen Brooks |
 | George Mason | Frank Dae |
-| Guest | Bradford Hunt, Charles La Rue, Daniel Ocko, Isis Brinn, Naoe Kondo, Susan Powers |
+| Guest | Susan Powers |
+| Guest | Bradford Hunt |
+| Guest | Charles La Rue |
+| Guest | Daniel Ocko |
+| Guest | Isis Brinn |
+| Guest | Naoe Kondo |
 | Her Friend | Leslie Bingham |
 | Herbert Sedgwick | George Parsons |
 | Irene Hibbard | Lily Cahill |
@@ -68,7 +388,15 @@ sources:
 | The Baroness | Ruth Hovey |
 | Tom Hartwick | Thomas Findlay |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -98,24 +426,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Armand Cortes |
 | stage manager | William McFadden |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | George S Kaufman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Lucy Chase Wayne, wife of the secretary of state, who exemplifies the pedigreed Washington hostess, is incensed with the upstart Irene Hibbard, wife of a Supreme Court justice. Irene has stolen away Lucy's cook, an unforgivable social transgression. It is doubly mortifying, for though Irene is only the daughter of a Midwest auto seller, she has acquired a sophisticated image from her European education and a brief prior marriage to a "Slovanian" prince. Furthermore, Lucy learns that Irene is contemplating divorce from her elderly and dyspeptic husband Carter, whose only interests are fishing, comic strips, and radio programs. Irene is ambitious to become First Lady, and has chosen for her vehicle a personable young senator Keane from the Western United States.
+To thwart Irene, Lucy creates a rumor that Carter is highly thought of for his party's nomination. She spreads it by flattering Mrs. Creevey and Ellsworth T. Ganning with her "confidences". Her reasoning is that the rumors will force Irene to stick with Carter, whose age and unambitious nature is unlikely to excite a nominating committee. However, as the months go by she finds that a groundswell of popular opinion, now propelled by Irene, is floating Carter Hibbard's candidacy. Senator Hardwick remonstrates with Lucy, because the party elders had been contemplating her own husband Stephen Wayne for the nomination. Aghast, Lucy tries to find a way to stymie Irene's campaign. It comes from an unexpected source, Jason Fleming, a State department expert on the Balkans, who is dating her niece Emmy. Lucy learns that a treaty between the US and Slovania was never ratified, so the divorce Irene obtained in that country is not recognized in the states. Lucy uses her knowledge to pressure Irene into backing down, allowing Stephen's candidacy to gain momentum.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [First Lady (play)](https://en.wikipedia.org/wiki/First_Lady_%28play%29) (CC BY-SA).

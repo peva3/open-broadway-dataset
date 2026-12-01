@@ -1,30 +1,399 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11532"
 title: "The Diary of Anne Frank"
 slug: "the-diary-of-anne-frank-1997"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1997-12-04"
-closing_date: "1998-06-14"
-preview_date: null
-performances: 221
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1997-12-04"
+  closing: "1998-06-14"
+counts:
+  previews: null
+  performances: 221
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1997-12-04"
+      end: "1998-06-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Anne Frank"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Dussel"
+      performer: "Austin Pendleton"
+      person_id: "7797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Man"
+      performer: "Eddie Kaye Thomas"
+      person_id: "26765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Otto Frank"
+      performer: "George Hearn"
+      person_id: "38879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Van Daan"
+      performer: "Harris Yulin"
+      person_id: "43663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Man"
+      performer: "James Hallett"
+      person_id: "51614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miep Gies"
+      performer: "Jessica Walling"
+      person_id: "55210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Van Daan"
+      performer: "Jonathan Kaplan"
+      person_id: "59152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Van Daan"
+      performer: "Linda Lavin"
+      person_id: "67778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith Frank"
+      performer: "Lori Wilner"
+      person_id: "68659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margot Frank"
+      performer: "Missy Yager"
+      person_id: "81158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne Frank"
+      performer: "Natalie Portman"
+      person_id: "83844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Man"
+      performer: "Peter Kybart"
+      person_id: "89282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Kraler"
+      performer: "Philip Goodwin"
+      person_id: "89727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith Frank"
+      performer: "Sophie Hayden"
+      person_id: "100609"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "design"
+      role: "scenic designer"
+      name: "Adrianne Lobel"
+      person_id: "1193"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "sound designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "costume designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+  producers:
+    - role: "producer (in association with)"
+      name: "James D Stern"
+      person_id: "51385"
+    - role: "assistant to the producer"
+      name: "Jeff Klein"
+      person_id: "54190"
+  crew:
+    - role: "assistant stage manager"
+      name: "Bart Kahn"
+      person_id: "8618"
+    - role: "production stage manager"
+      name: "David Hyslop"
+      person_id: "21874"
+    - role: "stage manager"
+      name: "Greg Schanuel"
+      person_id: "41908"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1997-11-23"
+  last_week: "1998-06-14"
+  weeks: 30
+  total_gross: 6086337
+  total_attendance: 156663
+  total_performances: 221
+  average_ticket: 38.85
+  average_capacity_pct: 67.8
+  best_week: "1997-12-28"
+  best_week_gross: 352608
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1997-11-23"
+      gross: 134692
+      attendance: 3679
+      capacity_pct: 93.38
+      performances: 0
+    - week: "1997-11-30"
+      gross: 232108
+      attendance: 5657
+      capacity_pct: 71.79
+      performances: 0
+    - week: "1997-12-07"
+      gross: 198936
+      attendance: 5040
+      capacity_pct: 63.96
+      performances: 5
+    - week: "1997-12-14"
+      gross: 228694
+      attendance: 5654
+      capacity_pct: 71.75
+      performances: 8
+    - week: "1997-12-21"
+      gross: 235866
+      attendance: 5903
+      capacity_pct: 74.91
+      performances: 8
+    - week: "1997-12-28"
+      gross: 352608
+      attendance: 7613
+      capacity_pct: 96.61
+      performances: 8
+    - week: "1998-01-04"
+      gross: 345880
+      attendance: 7417
+      capacity_pct: 94.12
+      performances: 8
+    - week: "1998-01-11"
+      gross: 244889
+      attendance: 5532
+      capacity_pct: 70.2
+      performances: 8
+    - week: "1998-01-18"
+      gross: 250211
+      attendance: 5702
+      capacity_pct: 72.36
+      performances: 8
+    - week: "1998-01-25"
+      gross: 193641
+      attendance: 4635
+      capacity_pct: 58.82
+      performances: 8
+    - week: "1998-02-01"
+      gross: 216073
+      attendance: 5560
+      capacity_pct: 70.56
+      performances: 8
+    - week: "1998-02-08"
+      gross: 183598
+      attendance: 4777
+      capacity_pct: 60.62
+      performances: 8
+    - week: "1998-02-15"
+      gross: 222466
+      attendance: 5299
+      capacity_pct: 67.25
+      performances: 8
+    - week: "1998-02-22"
+      gross: 239337
+      attendance: 5943
+      capacity_pct: 75.42
+      performances: 8
+    - week: "1998-03-01"
+      gross: 196053
+      attendance: 5035
+      capacity_pct: 63.9
+      performances: 8
+    - week: "1998-03-08"
+      gross: 173179
+      attendance: 4506
+      capacity_pct: 57.18
+      performances: 8
+    - week: "1998-03-15"
+      gross: 200644
+      attendance: 5307
+      capacity_pct: 67.35
+      performances: 8
+    - week: "1998-03-22"
+      gross: 238177
+      attendance: 6506
+      capacity_pct: 82.56
+      performances: 8
+    - week: "1998-03-29"
+      gross: 216736
+      attendance: 6120
+      capacity_pct: 77.66
+      performances: 8
+    - week: "1998-04-05"
+      gross: 202066
+      attendance: 5631
+      capacity_pct: 71.46
+      performances: 8
+    - week: "1998-04-12"
+      gross: 194972
+      attendance: 5511
+      capacity_pct: 69.94
+      performances: 8
+    - week: "1998-04-19"
+      gross: 251869
+      attendance: 6726
+      capacity_pct: 85.36
+      performances: 8
+    - week: "1998-04-26"
+      gross: 168646
+      attendance: 4828
+      capacity_pct: 61.27
+      performances: 8
+    - week: "1998-05-03"
+      gross: 138468
+      attendance: 4225
+      capacity_pct: 53.62
+      performances: 8
+    - week: "1998-05-10"
+      gross: 136775
+      attendance: 3852
+      capacity_pct: 48.88
+      performances: 8
+    - week: "1998-05-17"
+      gross: 125061
+      attendance: 3664
+      capacity_pct: 46.5
+      performances: 8
+    - week: "1998-05-24"
+      gross: 146286
+      attendance: 4371
+      capacity_pct: 55.47
+      performances: 8
+    - week: "1998-05-31"
+      gross: 134009
+      attendance: 3850
+      capacity_pct: 48.86
+      performances: 8
+    - week: "1998-06-07"
+      gross: 113356
+      attendance: 3340
+      capacity_pct: 42.39
+      performances: 8
+    - week: "1998-06-14"
+      gross: 171041
+      attendance: 4780
+      capacity_pct: 60.66
+      performances: 8
+wikipedia:
+  title: "The Diary of Anne Frank (play)"
+  url: "https://en.wikipedia.org/wiki/The_Diary_of_Anne_Frank_%28play%29"
+  pageid: 7900445
+  match_score: 9
+  summary: "The Diary of Anne Frank is a stage adaptation of the posthumously published 1947 book The Diary of a Young Girl by Anne Frank. It premiered on Broadway at the Cort Theatre in 1955. Its script also primarily formed the basis of the Academy Award-winning 1959 film adaptation."
+  plot: null
+  awards_text: "The play received the Tony Award for Best Play and was nominated for Best Actress (Susan Strasberg), Best Scenic Design (Boris Aronson), Best Costume Design (Helene Pons), Best Director (Garson Kanin). The play received the Pulitzer Prize for Drama for Albert Hackett and Frances Goodrich. Susan Strasberg won the 1956 Theatre World Award. The play received the 1956 New York Drama Critics Circle award for best play."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Diary of Anne Frank
 
 *Revival play · opened 04 December 1997 at the Music Box Theatre, New York*
+
+## Summary
+
+The Diary of Anne Frank is a stage adaptation of the posthumously published 1947 book The Diary of a Young Girl by Anne Frank. It premiered on Broadway at the Cort Theatre in 1955. Its script also primarily formed the basis of the Academy Award-winning 1959 film adaptation.
 
 ## Run
 
@@ -34,15 +403,23 @@ sources:
 | Previewed from | — |
 | Closed | 1998-06-14 |
 | Performances | 221 |
-| Theatre | Music Box Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Anne Frank | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Natalie Portman |
-| Edith Frank | Lori Wilner, Sophie Hayden |
+| Anne Frank | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Anne Frank | Natalie Portman |
+| Edith Frank | Sophie Hayden |
+| Edith Frank | Lori Wilner |
 | First Man | Peter Kybart |
 | Margot Frank | Missy Yager |
 | Miep Gies | Jessica Walling |
@@ -55,7 +432,15 @@ sources:
 | Second Man | James Hallett |
 | Third Man | Eddie Kaye Thomas |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -94,6 +479,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | David Hyslop |
 | stage manager | Greg Schanuel |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -105,17 +494,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Irving Berlin |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 30 |
+| First report | 1997-11-23 |
+| Last report | 1998-06-14 |
+| Total gross | $6,086,337 |
+| Paid attendance | 156,663 |
+| Reported performances | 221 |
+| Average ticket | $38.85 |
+| Average capacity | 67.8% |
+| Best week | 1997-12-28 · $352,608 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Diary of Anne Frank (play)](https://en.wikipedia.org/wiki/The_Diary_of_Anne_Frank_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,284 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322015"
 title: "The Taming of the Shrew"
 slug: "the-taming-of-the-shrew-1951"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1951-04-25"
-closing_date: "1951-05-06"
-preview_date: null
-performances: 15
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "City Center"
-  city: "New York"
-  id: "7191"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1951-04-25"
+  closing: "1951-05-06"
+counts:
+  previews: null
+  performances: 15
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "City Center"
+      city: "New York"
+      start: "1951-04-25"
+      end: "1951-05-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Widow"
+      performer: "Cavada Humphrey"
+      person_id: "15536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katharina"
+      performer: "Claire Luce"
+      person_id: "18379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tranio"
+      performer: "David Lewis"
+      person_id: "21989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grumio"
+      performer: "Dion Allen"
+      person_id: "23622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Pedant"
+      performer: "Donald Somers"
+      person_id: "24376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Troilus"
+      performer: "Dooley Horton Hill"
+      person_id: "24513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer"
+      performer: "Edmund Cambridge"
+      person_id: "27282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Tapster"
+      performer: "Frank Corsaro"
+      person_id: "35331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tailor"
+      performer: "Frederic Warriner"
+      person_id: "36842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hortensio"
+      performer: "George Roy Hill"
+      person_id: "39335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Biondello"
+      performer: "Herbert Coleman"
+      person_id: "46561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartholomew"
+      performer: "John Glennon"
+      person_id: "57565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baptista"
+      performer: "John Straub"
+      person_id: "58619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Joseph Dooley"
+      person_id: "59549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christopher Sly"
+      performer: "Larry Gates"
+      person_id: "64701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant to Petruchio"
+      performer: "Larry Hageman"
+      person_id: "64711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Curtis"
+      performer: "Nancy Marchand"
+      person_id: "83537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Petruchio"
+      performer: "Ralph Clanton"
+      person_id: "91031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vincentio"
+      performer: "Reynolds Evans"
+      person_id: "92347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lord"
+      performer: "Robert Pastene"
+      person_id: "94642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucentio"
+      performer: "Robert Quarry"
+      person_id: "94688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bianca"
+      performer: "Susan Douglas"
+      person_id: "102069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gremio"
+      performer: "Thayer David"
+      person_id: "103655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Theodore Tenley"
+      person_id: "104204"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Margaret Webster"
+      person_id: "72713"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+  producers: []
+  crew:
+    - role: "stage manager"
+      name: "Thelma Chandler"
+      person_id: "104016"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Taming of the Shrew"
+  url: "https://en.wikipedia.org/wiki/The_Taming_of_the_Shrew"
+  pageid: 62654
+  match_score: 4
+  summary: "The Taming of the Shrew is a comedy by William Shakespeare written between 1590 and 1592. The play begins with a framing device, often referred to as the induction, in which a mischievous nobleman tricks a drunken tinker named Christopher Sly into believing he is actually a nobleman himself. The nobleman then has the play performed for Sly's diversion.\nThe main plot depicts the courtship of Petruchio and Katherina, the headstrong, obdurate shrew. Initially, Katherina is an unwilling participant in the relationship; however, Petruchio \"tames\" her with various psychological and physical torments, such as keeping her from eating and drinking, until she becomes a desirable, compliant, and obedient bride. The subplot features a competition among the suitors of Katherina's younger sister, Bianca, who is seen as the \"ideal\" woman. The question of whether the play is misogynistic has become the subject of considerable controversy.\nThe Taming of the Shrew has been adapted numerous times for stage, screen, opera, ballet, and musical theatre, perhaps the most famous adaptations being Cole Porter's Kiss Me, Kate; McLintock!, a 1963 American Western comedy film, starring John Wayne and Maureen …"
+  plot: "Prior to the first act, an induction frames the play as a \"kind of history\" played in front of a befuddled drunkard named Christopher Sly who is tricked into believing that he is a lord. The play is performed in order to distract Sly from his \"wife,\" who is actually Bartholomew, a servant, dressed as a woman.\nIn the play performed for Sly, the \"shrew\" is Katherina, the elder daughter of Baptista Minola, a lord in Padua. Numerous men, including Tranio, deem Katherina an unworthy option for marriage because of her notorious assertiveness and willfulness. On the other hand, men such as Hortensio and Gremio are eager to marry her younger sister Bianca. However, Baptista has sworn Bianca is not allowed to marry until Katherina is wed; this motivates Bianca's suitors to work together to find Katherina a husband so that they may compete for Bianca. The plot thickens when Lucentio, who has recently come to Padua to attend university, falls in love with Bianca. Overhearing Baptista say that he is on the lookout for tutors for his daughters, Lucentio devises a plan in which he disguises himself as a Latin tutor named Cambio in order to woo Bianca behind Baptista's back and meanwhile has his servant Tranio pretend to be him.\nIn the meantime, Petruchio, accompanied by his servant Grumio, arrives in Padua from Verona. He explains to Hortensio, an old friend of his, that since his father's death, he has set out to enjoy life and wed. Hearing this, Hortensio recruits Petruchio as a suitor for Katherina. He also has Petruchio present him (Hortensio) to Baptista disguised as a music tutor named Litio. Thus, Lucentio and Hortensio attempt to woo Bianca while pretending to be the tutors Cambio and Litio respectively.\nTo counter Katherina's shrewish nature, Petruchio pretends that any harsh things she says or does are actually kind and gentle. Katherina agrees to marry Petruchio after seeing that he is the only man willing to counter her quick remarks; however, at the ceremony, Petruchio makes an embarrassing scene when he strikes the priest and drinks the communion wine. After the wedding, Petruchio takes Katherina to his home against her will. Once they are gone, Gremio and Tranio (disguised as Lucentio) formally bid for Bianca, with Tranio easily outbidding Gremio. However, in his zeal to win, he promises much more than Lucentio possesses. When Baptista determines that once Lucentio's father confirms the dowry, Bianca and Tranio (i.e., Lucentio) can marry, Tranio decides that they will need someone to pretend to be Vincentio, Lucentio's father. Meanwhile, Tranio persuades Hortensio that Bianca is not worthy of his attention, thus removing Lucentio's remaining rival.\n\nIn Verona, Petruchio begins the \"taming\" of his new wife. She is refused food and clothing because nothing – according to Petruchio – is good enough for her; he claims that perfectly cooked meat is overcooked, a beautiful dress doesn't fit right, and a stylish hat is not fashionable. He also disagrees with everything that she says, forcing her to agree with everything that he says, no matter how absurd; on their way back to Padua to attend Bianca's wedding, she agrees with Petruchio that the sun is the moon, and proclaims \"if you please to call it a rush-candle,/Henceforth I vow it shall be so for me\" (4.5.14–15). Along the way, they meet Vincentio, who is also on his way to Padua, and Katherina agrees with Petruchio when he declares that Vincentio is a woman and then apologises to Vincentio when Petruchio tells her that he is a man.\nBack in Padua, Lucentio and Tranio convince a passing pedant to pretend to be Vincentio and confirm the dowry for Bianca. The man does so, and Baptista is happy for Bianca to wed Lucentio (still Tranio in disguise). Bianca, aware of the deception, then secretly elopes with the real Lucentio to get married. However, when Vincentio reaches Padua, he encounters the pedant, who claims to be Lucentio's father. Tranio (still disguised as Lucentio) appears, …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Taming of the Shrew
 
 *Revival play · opened 25 April 1951 at the City Center, New York*
+
+## Summary
+
+The Taming of the Shrew is a comedy by William Shakespeare written between 1590 and 1592. The play begins with a framing device, often referred to as the induction, in which a mischievous nobleman tricks a drunken tinker named Christopher Sly into believing he is actually a nobleman himself. The nobleman then has the play performed for Sly's diversion.
+The main plot depicts the courtship of Petruchio and Katherina, the headstrong, obdurate shrew. Initially, Katherina is an unwilling participant in the relationship; however, Petruchio "tames" her with various psychological and physical torments, such as keeping her from eating and drinking, until she becomes a desirable, compliant, and obedient bride. The subplot features a competition among the suitors of Katherina's younger sister, Bianca, who is seen as the "ideal" woman. The question of whether the play is misogynistic has become the subject of considerable controversy.
+The Taming of the Shrew has been adapted numerous times for stage, screen, opera, ballet, and musical theatre, perhaps the most famous adaptations being Cole Porter's Kiss Me, Kate; McLintock!, a 1963 American Western comedy film, starring John Wayne and Maureen …
 
 ## Run
 
@@ -34,8 +288,14 @@ sources:
 | Previewed from | — |
 | Closed | 1951-05-06 |
 | Performances | 15 |
-| Theatre | City Center |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | City Center, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +317,8 @@ sources:
 | Lucentio | Robert Quarry |
 | Officer | Edmund Cambridge |
 | Petruchio | Ralph Clanton |
-| Servant | Joseph Dooley, Theodore Tenley |
+| Servant | Theodore Tenley |
+| Servant | Joseph Dooley |
 | Servant to Petruchio | Larry Hageman |
 | Tailor | Frederic Warriner |
 | Tranio | David Lewis |
@@ -65,7 +326,15 @@ sources:
 | Vincentio | Reynolds Evans |
 | Widow | Cavada Humphrey |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,11 +348,19 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Ben Edwards |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | stage manager | Thelma Chandler |
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -91,17 +368,40 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | William Shakespeare |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Prior to the first act, an induction frames the play as a "kind of history" played in front of a befuddled drunkard named Christopher Sly who is tricked into believing that he is a lord. The play is performed in order to distract Sly from his "wife," who is actually Bartholomew, a servant, dressed as a woman.
+In the play performed for Sly, the "shrew" is Katherina, the elder daughter of Baptista Minola, a lord in Padua. Numerous men, including Tranio, deem Katherina an unworthy option for marriage because of her notorious assertiveness and willfulness. On the other hand, men such as Hortensio and Gremio are eager to marry her younger sister Bianca. However, Baptista has sworn Bianca is not allowed to marry until Katherina is wed; this motivates Bianca's suitors to work together to find Katherina a husband so that they may compete for Bianca. The plot thickens when Lucentio, who has recently come to Padua to attend university, falls in love with Bianca. Overhearing Baptista say that he is on the lookout for tutors for his daughters, Lucentio devises a plan in which he disguises himself as a Latin tutor named Cambio in order to woo Bianca behind Baptista's back and meanwhile has his servant Tranio pretend to be him.
+In the meantime, Petruchio, accompanied by his servant Grumio, arrives in Padua from Verona. He explains to Hortensio, an old friend of his, that since his father's death, he has set out to enjoy life and wed. Hearing this, Hortensio recruits Petruchio as a suitor for Katherina. He also has Petruchio present him (Hortensio) to Baptista disguised as a music tutor named Litio. Thus, Lucentio and Hortensio attempt to woo Bianca while pretending to be the tutors Cambio and Litio respectively.
+To counter Katherina's shrewish nature, Petruchio pretends that any harsh things she says or does are actually kind and gentle. Katherina agrees to marry Petruchio after seeing that he is the only man willing to counter her quick remarks; however, at the ceremony, Petruchio makes an embarrassing scene when he strikes the priest and drinks the communion wine. After the wedding, Petruchio takes Katherina to his home against her will. Once they are gone, Gremio and Tranio (disguised as Lucentio) formally bid for Bianca, with Tranio easily outbidding Gremio. However, in his zeal to win, he promises much more than Lucentio possesses. When Baptista determines that once Lucentio's father confirms the dowry, Bianca and Tranio (i.e., Lucentio) can marry, Tranio decides that they will need someone to pretend to be Vincentio, Lucentio's father. Meanwhile, Tranio persuades Hortensio that Bianca is not worthy of his attention, thus removing Lucentio's remaining rival.
+
+In Verona, Petruchio begins the "taming" of his new wife. She is refused food and clothing because nothing – according to Petruchio – is good enough for her; he claims that perfectly cooked meat is overcooked, a beautiful dress doesn't fit right, and a stylish hat is not fashionable. He also disagrees with everything that she says, forcing her to agree with everything that he says, no matter how absurd; on their way back to Padua to attend Bianca's wedding, she agrees with Petruchio that the sun is the moon, and proclaims "if you please to call it a rush-candle,/Henceforth I vow it shall be so for me" (4.5.14–15). Along the way, they meet Vincentio, who is also on his way to Padua, and Katherina agrees with Petruchio when he declares that Vincentio is a woman and then apologises to Vincentio when Petruchio tells her that he is a man.
+Back in Padua, Lucentio and Tranio convince a passing pedant to pretend to be Vincentio and confirm the dowry for Bianca. The man does so, and Baptista is happy for Bianca to wed Lucentio (still Tranio in disguise). Bianca, aware of the deception, then secretly elopes with the real Lucentio to get married. However, when Vincentio reaches Padua, he encounters the pedant, who claims to be Lucentio's father. Tranio (still disguised as Lucentio) appears, …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Taming of the Shrew](https://en.wikipedia.org/wiki/The_Taming_of_the_Shrew) (CC BY-SA).

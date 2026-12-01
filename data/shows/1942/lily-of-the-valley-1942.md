@@ -1,30 +1,242 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320706"
 title: "Lily of the Valley"
 slug: "lily-of-the-valley-1942"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1942-01-26"
-closing_date: "1942-01-31"
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Windsor Theatre"
-  city: "New York"
-  id: "7095"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1942-01-26"
+  closing: "1942-01-31"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Windsor Theatre"
+      city: "New York"
+      start: "1942-01-26"
+      end: "1942-01-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mag"
+      performer: "Alison Skipworth"
+      person_id: "3609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beitler"
+      performer: "Charles Mendick"
+      person_id: "16742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Balboa"
+      performer: "Clay Clement"
+      person_id: "18894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willie"
+      performer: "David Hoffman"
+      person_id: "21852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butch"
+      performer: "David Kerman"
+      person_id: "21912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Smaley"
+      performer: "Edmund Dorsey"
+      person_id: "27291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Whittleson"
+      performer: "Eugene Keith"
+      person_id: "32371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie"
+      performer: "Grania O'Malley"
+      person_id: "41800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bum"
+      performer: "John Philliber"
+      person_id: "58340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike"
+      performer: "John Shellie"
+      person_id: "58545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andy Miller"
+      performer: "Joseph Pevney"
+      person_id: "59915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frances"
+      performer: "Katharine Bard"
+      person_id: "62151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emma Jolonick"
+      performer: "Minnie Dupree"
+      person_id: "80286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shorty"
+      performer: "Myron McCormick"
+      person_id: "83160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man"
+      performer: "Paul R Lipson"
+      person_id: "87925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blakie Gagin"
+      performer: "Richard Taber"
+      person_id: "93187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Swen Houseman"
+      performer: "Siegfried Rumann"
+      person_id: "100203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Will Lee"
+      person_id: "109996"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Ben Hecht"
+      person_id: "9209"
+    - department: "design"
+      role: "scenic designer"
+      name: "Harry Horner"
+      person_id: "44060"
+  producers:
+    - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Lily of the Valley (play)"
+  url: "https://en.wikipedia.org/wiki/Lily_of_the_Valley_%28play%29"
+  pageid: 82678580
+  match_score: 13
+  summary: "Lily of the Valley is a drama in three acts by Ben Hecht. The play is set inside New York City's county morgue and centers around a visiting preacher who hears the ghosts of the dead. Other central characters include a police lieutenant and a photographer for the morgue. It premiered on Broadway at the Windsor Theatre on January 26, 1942. It had a short run of just eight performances. It was produced by Gilbert Miller and directed by Hecht. Harry Horner designed both the lights and sets. Helene Pons designed the costumes. The cast was led by Siegfried Rumann as the Rev. Swen Houseman, Clay Clement as Lieutenant Balboa, Myron McCormick as the longshoreman Shorty, Minnie Dupree as Emma Jolonick, Katharine Bard as Frances, Will Lee as Joe, Grania O'Malley as Annie, Alison Skipworth as Mag, and Richard Taber as Blakie Gagin among others."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Lily of the Valley
 
 *Original play · opened 26 January 1942 at the Windsor Theatre, New York*
+
+## Summary
+
+Lily of the Valley is a drama in three acts by Ben Hecht. The play is set inside New York City's county morgue and centers around a visiting preacher who hears the ghosts of the dead. Other central characters include a police lieutenant and a photographer for the morgue. It premiered on Broadway at the Windsor Theatre on January 26, 1942. It had a short run of just eight performances. It was produced by Gilbert Miller and directed by Hecht. Harry Horner designed both the lights and sets. Helene Pons designed the costumes. The cast was led by Siegfried Rumann as the Rev. Swen Houseman, Clay Clement as Lieutenant Balboa, Myron McCormick as the longshoreman Shorty, Minnie Dupree as Emma Jolonick, Katharine Bard as Frances, Will Lee as Joe, Grania O'Malley as Annie, Alison Skipworth as Mag, and Richard Taber as Blakie Gagin among others.
 
 ## Run
 
@@ -34,8 +246,14 @@ sources:
 | Previewed from | — |
 | Closed | 1942-01-31 |
 | Performances | 8 |
-| Theatre | Windsor Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Windsor Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -60,7 +278,15 @@ sources:
 | Smaley | Edmund Dorsey |
 | Willie | David Hoffman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,24 +306,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Gilbert Miller |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Ben Hecht |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Lily of the Valley (play)](https://en.wikipedia.org/wiki/Lily_of_the_Valley_%28play%29) (CC BY-SA).

@@ -1,30 +1,303 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323993"
 title: "Two Trains Running"
 slug: "two-trains-running-1992"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1992-04-13"
-closing_date: "1992-08-30"
-preview_date: null
-performances: 160
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Walter Kerr Theatre"
-  city: "New York"
-  id: "5537"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1992-04-13"
+  closing: "1992-08-30"
+counts:
+  previews: null
+  performances: 160
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Walter Kerr Theatre"
+      city: "New York"
+      start: "1992-04-13"
+      end: "1992-08-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Memphis"
+      performer: "Al White"
+      person_id: "1706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wolf"
+      performer: "Anthony Chisholm"
+      person_id: "6146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "West"
+      performer: "Chuck Patterson"
+      person_id: "18226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Risa"
+      performer: "Cynthia Martells"
+      person_id: "20219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "West"
+      performer: "Ed Cambridge"
+      person_id: "26539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sterling"
+      performer: "Laurence Fishburne"
+      person_id: "65116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Memphis"
+      performer: "Robinson Frank Adu"
+      person_id: "95202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Holloway"
+      performer: "Roscoe Lee Browne"
+      person_id: "96034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hambone"
+      performer: "Sullivan Walker"
+      person_id: "101975"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Lloyd Richards"
+      person_id: "68260"
+    - department: "design"
+      role: "costume designer"
+      name: "Chrisi Karvonides"
+      person_id: "17789"
+    - department: "design"
+      role: "lighting designer"
+      name: "Geoff Korf"
+      person_id: "38171"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tony Fanning"
+      person_id: "105884"
+  producers:
+    - role: "executive producer"
+      name: "Benjamin Mordecai"
+      person_id: "9428"
+    - role: "producer (in association with)"
+      name: "Seattle Repertory Theatre"
+      person_id: "99181"
+    - role: "producer"
+      name: "Yale Repertory Theatre"
+      person_id: "112215"
+  crew:
+    - role: "stage manager"
+      name: "Fred Seagraves"
+      person_id: "36631"
+    - role: "production stage manager"
+      name: "Karen L Carpenter"
+      person_id: "61800"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1992-04-12"
+  last_week: "1992-08-30"
+  weeks: 21
+  total_gross: 3043768
+  total_attendance: 132923
+  total_performances: 160
+  average_ticket: 22.9
+  average_capacity_pct: 84.2
+  best_week: "1992-08-30"
+  best_week_gross: 207376
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1992-04-12"
+      gross: 105843
+      attendance: 5204
+      capacity_pct: 78.67
+      performances: 0
+    - week: "1992-04-19"
+      gross: 115634
+      attendance: 5979
+      capacity_pct: 79.09
+      performances: 8
+    - week: "1992-04-26"
+      gross: 139324
+      attendance: 7276
+      capacity_pct: 96.24
+      performances: 8
+    - week: "1992-05-03"
+      gross: 130467
+      attendance: 6827
+      capacity_pct: 90.3
+      performances: 8
+    - week: "1992-05-10"
+      gross: 134177
+      attendance: 6895
+      capacity_pct: 91.2
+      performances: 8
+    - week: "1992-05-17"
+      gross: 137997
+      attendance: 6650
+      capacity_pct: 87.96
+      performances: 8
+    - week: "1992-05-24"
+      gross: 140560
+      attendance: 6663
+      capacity_pct: 88.13
+      performances: 8
+    - week: "1992-05-31"
+      gross: 118315
+      attendance: 4669
+      capacity_pct: 61.76
+      performances: 8
+    - week: "1992-06-07"
+      gross: 135541
+      attendance: 5362
+      capacity_pct: 70.93
+      performances: 8
+    - week: "1992-06-14"
+      gross: 141214
+      attendance: 5746
+      capacity_pct: 76.01
+      performances: 8
+    - week: "1992-06-21"
+      gross: 155986
+      attendance: 6274
+      capacity_pct: 82.99
+      performances: 8
+    - week: "1992-06-28"
+      gross: 154377
+      attendance: 6495
+      capacity_pct: 85.91
+      performances: 8
+    - week: "1992-07-05"
+      gross: 116740
+      attendance: 5419
+      capacity_pct: 71.68
+      performances: 8
+    - week: "1992-07-12"
+      gross: 125555
+      attendance: 5260
+      capacity_pct: 69.58
+      performances: 8
+    - week: "1992-07-19"
+      gross: 138359
+      attendance: 5900
+      capacity_pct: 78.04
+      performances: 8
+    - week: "1992-07-26"
+      gross: 155410
+      attendance: 6606
+      capacity_pct: 87.38
+      performances: 8
+    - week: "1992-08-02"
+      gross: 163783
+      attendance: 6996
+      capacity_pct: 92.54
+      performances: 8
+    - week: "1992-08-09"
+      gross: 165571
+      attendance: 6891
+      capacity_pct: 91.15
+      performances: 8
+    - week: "1992-08-16"
+      gross: 179714
+      attendance: 7173
+      capacity_pct: 94.88
+      performances: 8
+    - week: "1992-08-23"
+      gross: 181825
+      attendance: 7218
+      capacity_pct: 95.48
+      performances: 8
+    - week: "1992-08-30"
+      gross: 207376
+      attendance: 7420
+      capacity_pct: 98.15
+      performances: 8
+wikipedia:
+  title: "Two Trains Running"
+  url: "https://en.wikipedia.org/wiki/Two_Trains_Running"
+  pageid: 3117927
+  match_score: 9
+  summary: "Two Trains Running is a 1990 play by American playwright August Wilson, the seventh in his ten-part series The Pittsburgh Cycle. The play takes place in 1969 in the Hill District, an African-American neighborhood in Pittsburgh, Pennsylvania. It explores the social and psychological manifestations of changing attitudes toward race from the perspective of its urban Black characters. The play reached Broadway in 1992, won several awards, and was a finalist for the Pulitzer Prize for Drama."
+  plot: "In 1969 amidst the civil rights movement, Memphis Lee's restaurant is set to be demolished by the city. While he fights to be paid a fair price for his property, his employees and regulars search for work, love, and justice as their neighborhood changes around them."
+  awards_text: "Awards\n1991 American Theatre Critics Association New Play Award, for the best new play not yet produced in New York\n1992 Tony Award for Best Featured Actor in a Play (Laurence Fishburne)\n1992 Drama Desk Award for Outstanding Featured Actor in a Play (Laurence Fishburne)\n1992 New York Drama Critics' Circle Award for Best American Play\n2007 Lucille Lortel Award for Outstanding Revival\nNominations\n1992 Pulitzer Prize for Drama\n1992 Tony Award for Best Play \n1992 Tony Award for Best Featured Actor in a Play (Roscoe Lee Browne)\n1992 Tony Award for Best Featured Actress in a Play (Cynthia Martells)\n2007 Audelco Award for Dramatic Production of the Year"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Two Trains Running
 
 *Original play · opened 13 April 1992 at the Walter Kerr Theatre, New York*
+
+## Summary
+
+Two Trains Running is a 1990 play by American playwright August Wilson, the seventh in his ten-part series The Pittsburgh Cycle. The play takes place in 1969 in the Hill District, an African-American neighborhood in Pittsburgh, Pennsylvania. It explores the social and psychological manifestations of changing attitudes toward race from the perspective of its urban Black characters. The play reached Broadway in 1992, won several awards, and was a finalist for the Pulitzer Prize for Drama.
 
 ## Run
 
@@ -34,8 +307,14 @@ sources:
 | Previewed from | — |
 | Closed | 1992-08-30 |
 | Performances | 160 |
-| Theatre | Walter Kerr Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Walter Kerr Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,13 +322,23 @@ sources:
 | --- | --- |
 | Hambone | Sullivan Walker |
 | Holloway | Roscoe Lee Browne |
-| Memphis | Al White, Robinson Frank Adu |
+| Memphis | Al White |
+| Memphis | Robinson Frank Adu |
 | Risa | Cynthia Martells |
 | Sterling | Laurence Fishburne |
-| West | Chuck Patterson, Ed Cambridge |
+| West | Chuck Patterson |
+| West | Ed Cambridge |
 | Wolf | Anthony Chisholm |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,6 +375,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Karen L Carpenter |
 | stage manager | Fred Seagraves |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -94,17 +387,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Neil Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 21 |
+| First report | 1992-04-12 |
+| Last report | 1992-08-30 |
+| Total gross | $3,043,768 |
+| Paid attendance | 132,923 |
+| Reported performances | 160 |
+| Average ticket | $22.90 |
+| Average capacity | 84.2% |
+| Best week | 1992-08-30 · $207,376 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In 1969 amidst the civil rights movement, Memphis Lee's restaurant is set to be demolished by the city. While he fights to be paid a fair price for his property, his employees and regulars search for work, love, and justice as their neighborhood changes around them.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Two Trains Running](https://en.wikipedia.org/wiki/Two_Trains_Running) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

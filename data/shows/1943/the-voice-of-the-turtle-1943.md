@@ -1,30 +1,147 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322659"
 title: "The Voice of the Turtle"
 slug: "the-voice-of-the-turtle-1943"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1943-12-08"
-closing_date: "1948-01-03"
-preview_date: null
-performances: 1557
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1943-12-08"
+  closing: "1948-01-03"
+counts:
+  previews: null
+  performances: 1557
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1943-12-08"
+      end: "1948-01-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Olive Lashbrooke"
+      performer: "Audrey Christie"
+      person_id: "7604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Page"
+      performer: "Elliott Nugent"
+      person_id: "30081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally Middleton"
+      performer: "Margaret Sullavan"
+      person_id: "72675"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Alexander Haas"
+      person_id: "2634"
+    - department: "direction"
+      role: "director (staging)"
+      name: "John Van+Druten"
+      person_id: "58724"
+    - department: "design"
+      role: "scenic designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "lighting designer"
+      name: "William Richardson"
+      person_id: "111392"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "assistant stage manager"
+      name: "Mary Dickson"
+      person_id: "75702"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Voice of the Turtle (play)"
+  url: "https://en.wikipedia.org/wiki/The_Voice_of_the_Turtle_%28play%29"
+  pageid: 18116711
+  match_score: 11
+  summary: "The Voice of the Turtle is a Broadway comedy by John William Van Druten dealing with the challenges of the single life in New York City during World War II. Controversial in its time, The Voice of the Turtle explores the sexual struggles of Sally Middleton, a young woman attempting to reconcile her childhood teachings on the importance of chastity with her newfound affection for Bill Page. The play derives its name from a verse in the Song of Solomon in the Bible, which reads \"The voice of the turtle [as in turtle dove] is heard in our land.\" (2:10–13) On December 8, 1943, the show opened at the Morosco Theatre and ran for 1,557 performances, making it the 51st longest-running show and the 9th longest-running play in Broadway history. In 1947, the stage play was adapted into a film of the same name starring Ronald Reagan, Eleanor Parker, Eve Arden, and Wayne Morris."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Voice of the Turtle
 
 *Original play · opened 08 December 1943 at the Morosco Theatre, New York*
+
+## Summary
+
+The Voice of the Turtle is a Broadway comedy by John William Van Druten dealing with the challenges of the single life in New York City during World War II. Controversial in its time, The Voice of the Turtle explores the sexual struggles of Sally Middleton, a young woman attempting to reconcile her childhood teachings on the importance of chastity with her newfound affection for Bill Page. The play derives its name from a verse in the Song of Solomon in the Bible, which reads "The voice of the turtle [as in turtle dove] is heard in our land." (2:10–13) On December 8, 1943, the show opened at the Morosco Theatre and ran for 1,557 performances, making it the 51st longest-running show and the 9th longest-running play in Broadway history. In 1947, the stage play was adapted into a film of the same name starring Ronald Reagan, Eleanor Parker, Eve Arden, and Wayne Morris.
 
 ## Run
 
@@ -34,8 +151,14 @@ sources:
 | Previewed from | — |
 | Closed | 1948-01-03 |
 | Performances | 1,557 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,7 +168,11 @@ sources:
 | Olive Lashbrooke | Audrey Christie |
 | Sally Middleton | Margaret Sullavan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -81,6 +208,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | assistant stage manager | Mary Dickson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -89,17 +220,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | John Van+Druten |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Voice of the Turtle (play)](https://en.wikipedia.org/wiki/The_Voice_of_the_Turtle_%28play%29) (CC BY-SA).

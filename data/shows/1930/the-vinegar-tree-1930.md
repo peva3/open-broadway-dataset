@@ -1,30 +1,168 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316039"
 title: "The Vinegar Tree"
 slug: "the-vinegar-tree-1930"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1930-11-19"
-closing_date: null
-preview_date: null
-performances: 229
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Playhouse Theatre"
-  city: "New York"
-  id: "5301"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1930-11-19"
+  closing: null
+counts:
+  previews: null
+  performances: 229
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Playhouse Theatre"
+      city: "New York"
+      start: "1930-11-19"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Geoffry Cole"
+      performer: "Allen Vincent"
+      person_id: "3827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Augustus Merrick"
+      performer: "H Reeves Smith"
+      person_id: "42704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leone Merrick"
+      performer: "Helen Brooks"
+      person_id: "45034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Winifred Mansfield"
+      performer: "Katherine Wilson"
+      person_id: "62411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura Merrick"
+      performer: "Mary Boland"
+      person_id: "75608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis"
+      performer: "Walter Colligan"
+      person_id: "108988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max Lawrence"
+      performer: "Warren William"
+      person_id: "109558"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Winchell Smith"
+      person_id: "111918"
+    - department: "design"
+      role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Vinegar Tree"
+  url: "https://en.wikipedia.org/wiki/The_Vinegar_Tree"
+  pageid: 54224193
+  match_score: 6
+  summary: "The Vinegar Tree is an early play by the American playwright Paul Osborn.  It is a light comedy of manners and opened in 1930 at the Playhouse in New York starring Mary Boland and Warren William. In the review from the New York Times, Brooks Atkinson called Mary Boland's performance \"a great treat for an audience that laughed until it burst its stays at The Playhouse last evening.\"\nThe Vinegar Tree was revived successfully at the York Theater in 1988 with Frances Cuka. Clive Barnes remarked in his review, \"The misunderstandings are all very well understood, but what gives Osborn's play its finesse and glitter is the neatness of its writing and the sheer style of its construction as well as the observation and comic insight Osborn brings to his characters\"\nThe Vinegar Tree was made into a movie called Should Ladies Behave? in 1933 with Alice Brady, Lionel Barrymore,  Conway Tearle, Katherine Alexander, Mary Carlisle, William Janney, Halliwell Hobbes. The screenwriters were Bella and Samuel Spewack and the director was Harry Beaumont."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Vinegar Tree
 
 *Original play · opened 19 November 1930 at the Playhouse Theatre, New York*
+
+## Summary
+
+The Vinegar Tree is an early play by the American playwright Paul Osborn.  It is a light comedy of manners and opened in 1930 at the Playhouse in New York starring Mary Boland and Warren William. In the review from the New York Times, Brooks Atkinson called Mary Boland's performance "a great treat for an audience that laughed until it burst its stays at The Playhouse last evening."
+The Vinegar Tree was revived successfully at the York Theater in 1988 with Frances Cuka. Clive Barnes remarked in his review, "The misunderstandings are all very well understood, but what gives Osborn's play its finesse and glitter is the neatness of its writing and the sheer style of its construction as well as the observation and comic insight Osborn brings to his characters"
+The Vinegar Tree was made into a movie called Should Ladies Behave? in 1933 with Alice Brady, Lionel Barrymore,  Conway Tearle, Katherine Alexander, Mary Carlisle, William Janney, Halliwell Hobbes. The screenwriters were Bella and Samuel Spewack and the director was Harry Beaumont.
 
 ## Run
 
@@ -34,8 +172,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 229 |
-| Theatre | Playhouse Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Playhouse Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,7 +193,15 @@ sources:
 | Max Lawrence | Warren William |
 | Winifred Mansfield | Katherine Wilson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -72,25 +224,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general press representative | Robert MacGunigle |
 | producer | Dwight Deere Wiman |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Paul Osborn |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Vinegar Tree](https://en.wikipedia.org/wiki/The_Vinegar_Tree) (CC BY-SA).

@@ -1,30 +1,148 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323126"
 title: "Hughie"
 slug: "hughie-1964"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1964-12-22"
-closing_date: "1965-01-30"
-preview_date: null
-performances: 51
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1964-12-22"
+  closing: "1965-01-30"
+counts:
+  previews: null
+  performances: 51
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1964-12-22"
+      end: "1965-01-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Dana Elcar"
+      person_id: "20786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Night Clerk"
+      performer: "Jack Dodson"
+      person_id: "50198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Erie\" Smith"
+      performer: "Jason Robards"
+      person_id: "53178"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "design"
+      role: "lighting designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "costume designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+  producers:
+    - role: "producer (in association with)"
+      name: "Katzka Berne Productions"
+      person_id: "62801"
+    - role: "producer"
+      name: "Theodore Mann"
+      person_id: "104166"
+  crew:
+    - role: "production stage manager"
+      name: "Richard Blofson"
+      person_id: "92533"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Hughie"
+  url: "https://en.wikipedia.org/wiki/Hughie"
+  pageid: 9846186
+  match_score: 9
+  summary: "Hughie is a short two-character play by Eugene O'Neill set in the lobby of a small hotel on a West Side street in Midtown Manhattan, New York, during the summer of 1928. The play is essentially a long monologue delivered by a small-time hustler named Erie Smith to the hotel's new night clerk Charlie Hughes, lamenting how Smith's luck has gone bad since the death of Hughie, Hughes' predecessor. O'Neill wrote Hughie in 1942, although it did not receive its world premiere until 1958, when it was staged in Sweden at the Royal Dramatic Theatre with Bengt Eklund as Erie Smith. It was first staged in English at the Theatre Royal, Bath, in 1963 with Burgess Meredith as Erie.\nThe play was first presented on Broadway in 1964 starring Jason Robards as Erie and directed by José Quintero. Robards received a Tony Award nomination for his performance, and revived the production in 1975 in Berkeley, California, with Jack Dodson as Charlie Hughes. Robards and Dodson returned to perform it at the Hyde Park Festival Theatre in 1981 and with the Trinity Repertory Company in Providence, Rhode Island, in 1991, also televising their performances in 1984 for PBS.\nHughie has been produced on Broadway …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Hughie
 
 *Original play · opened 22 December 1964 at the Royale Theatre, New York*
+
+## Summary
+
+Hughie is a short two-character play by Eugene O'Neill set in the lobby of a small hotel on a West Side street in Midtown Manhattan, New York, during the summer of 1928. The play is essentially a long monologue delivered by a small-time hustler named Erie Smith to the hotel's new night clerk Charlie Hughes, lamenting how Smith's luck has gone bad since the death of Hughie, Hughes' predecessor. O'Neill wrote Hughie in 1942, although it did not receive its world premiere until 1958, when it was staged in Sweden at the Royal Dramatic Theatre with Bengt Eklund as Erie Smith. It was first staged in English at the Theatre Royal, Bath, in 1963 with Burgess Meredith as Erie.
+The play was first presented on Broadway in 1964 starring Jason Robards as Erie and directed by José Quintero. Robards received a Tony Award nomination for his performance, and revived the production in 1975 in Berkeley, California, with Jack Dodson as Charlie Hughes. Robards and Dodson returned to perform it at the Hyde Park Festival Theatre in 1981 and with the Trinity Repertory Company in Providence, Rhode Island, in 1991, also televising their performances in 1984 for PBS.
+Hughie has been produced on Broadway …
 
 ## Run
 
@@ -34,8 +152,14 @@ sources:
 | Previewed from | — |
 | Closed | 1965-01-30 |
 | Performances | 51 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,7 +169,15 @@ sources:
 | A Night Clerk | Jack Dodson |
 | Performer | Dana Elcar |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -74,23 +206,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Richard Blofson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Eugene O'Neill |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Hughie](https://en.wikipedia.org/wiki/Hughie) (CC BY-SA).

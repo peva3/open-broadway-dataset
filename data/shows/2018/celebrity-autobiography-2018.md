@@ -1,31 +1,221 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-332911"
 title: "Celebrity Autobiography"
 slug: "celebrity-autobiography-2018"
+aliases: []
 show_type: "special"
 production_type: "original"
-opening_date: "2018-11-26"
-closing_date: "2018-12-17"
-preview_date: "2018-11-26"
-performances: 3
-intermissions: 0
-run_minutes: null
-theatre:
-  name: null
-  city: null
-  id: "0"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2018-11-26"
+  opening: "2018-11-26"
+  closing: "2018-12-17"
+counts:
+  previews: null
+  performances: 3
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Alec Baldwin"
+      person_id: "2379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Antoni Porowski"
+      person_id: "6338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Cecily Strong"
+      person_id: "15682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dayle Reyfel"
+      person_id: "22506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eugene Pack"
+      person_id: "32412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jonathan Van Ness"
+      person_id: "59211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lewis Black"
+      person_id: "66996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mario Cantone"
+      person_id: "73918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Matthew Broderick"
+      person_id: "76668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael Urie"
+      person_id: "79248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rachel Dratch"
+      person_id: "90837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Susan Lucci"
+      person_id: "102133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tate Donovan"
+      person_id: "103108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tony Danza"
+      person_id: "105871"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative: []
+  producers:
+    - role: "producer"
+      name: "Dayle Reyfel"
+      person_id: "22506"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2018-12-02"
+  last_week: "2018-12-23"
+  weeks: 3
+  total_gross: 223394
+  total_attendance: 4124
+  total_performances: 3
+  average_ticket: 54.17
+  average_capacity_pct: 83.9
+  best_week: "2018-12-16"
+  best_week_gross: 115653
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2018-12-02"
+      gross: 41882
+      attendance: 1336
+      capacity_pct: 81.56
+      performances: 1
+    - week: "2018-12-16"
+      gross: 115653
+      attendance: 1404
+      capacity_pct: 85.71
+      performances: 1
+    - week: "2018-12-23"
+      gross: 65859
+      attendance: 1384
+      capacity_pct: 84.49
+      performances: 1
+wikipedia:
+  title: "Celebrity Autobiography: In Their Own Words"
+  url: "https://en.wikipedia.org/wiki/Celebrity_Autobiography%3A_In_Their_Own_Words"
+  pageid: 3445763
+  match_score: 6
+  summary: "Celebrity Autobiography: In Their Own Words was a one-hour comedy television special that premiered on December 5, 2005, on Bravo. The show featured comedians reading actual excerpts from celebrity autobiographies. The special was based on a live show written by Eugene Pack, which opened in Los Angeles, California in 1998.\nExcerpts were chosen because of their melodramatic and/or vacuous nature. Autobiographies which were connected, such as memoirs by former Hollywood couple Burt Reynolds and Loni Anderson, were read together.\nCelebrities whose autobiographies were read included Burt Reynolds, Loni Anderson, members of 'N Sync, Madonna, Sylvester Stallone, Mr. T, Elizabeth Taylor, Kathie Lee Gifford, Ivana Trump, Zsa Zsa Gabor, Vanna White, Kenny Loggins, Tommy Lee and David Cassidy. Comedians included Bruce Vilanch, Jay Mohr, Cheryl Hines, Kevin Nealon, Doris Roberts, Fred Willard, Niecy Nash, Kel Mitchell, Laraine Newman and Andrea Martin.\nAn off-Broadway production with a rotating cast featuring Matthew Broderick, Kristen Johnston, Rachel Dratch, Kristen Wiig, Sherri Shepherd, Richard Kind, Claudia Shear, Scott Adsit, Fred Armisen, Will Forte, Jason Sudeikis, Kenan Thompson, …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "theatre-unknown"
   - "no-understudies"
+gaps:
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Celebrity Autobiography
 
-*Original special · opened 26 November 2018 at the *
+*Original special · opened 26 November 2018 at the venue unknown*
+
+## Summary
+
+Celebrity Autobiography: In Their Own Words was a one-hour comedy television special that premiered on December 5, 2005, on Bravo. The show featured comedians reading actual excerpts from celebrity autobiographies. The special was based on a live show written by Eugene Pack, which opened in Los Angeles, California in 1998.
+Excerpts were chosen because of their melodramatic and/or vacuous nature. Autobiographies which were connected, such as memoirs by former Hollywood couple Burt Reynolds and Loni Anderson, were read together.
+Celebrities whose autobiographies were read included Burt Reynolds, Loni Anderson, members of 'N Sync, Madonna, Sylvester Stallone, Mr. T, Elizabeth Taylor, Kathie Lee Gifford, Ivana Trump, Zsa Zsa Gabor, Vanna White, Kenny Loggins, Tommy Lee and David Cassidy. Comedians included Bruce Vilanch, Jay Mohr, Cheryl Hines, Kevin Nealon, Doris Roberts, Fred Willard, Niecy Nash, Kel Mitchell, Laraine Newman and Andrea Martin.
+An off-Broadway production with a rotating cast featuring Matthew Broderick, Kristen Johnston, Rachel Dratch, Kristen Wiig, Sherri Shepherd, Richard Kind, Claudia Shear, Scott Adsit, Fred Armisen, Will Forte, Jason Sudeikis, Kenan Thompson, …
 
 ## Run
 
@@ -35,16 +225,51 @@ sources:
 | Previewed from | 2018-11-26 |
 | Closed | 2018-12-17 |
 | Performances | 3 |
-| Theatre |  |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | unknown |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Alec Baldwin, Antoni Porowski, Cecily Strong, Dayle Reyfel, Eugene Pack, Jonathan Van Ness, Lewis Black, Mario Cantone, Matthew Broderick, Michael Urie, Rachel Dratch, Susan Lucci, Tate Donovan, Tony Danza |
+| Performer | Susan Lucci |
+| Performer | Tate Donovan |
+| Performer | Tony Danza |
+| Performer | Cecily Strong |
+| Performer | Dayle Reyfel |
+| Performer | Alec Baldwin |
+| Performer | Eugene Pack |
+| Performer | Jonathan Van Ness |
+| Performer | Antoni Porowski |
+| Performer | Lewis Black |
+| Performer | Mario Cantone |
+| Performer | Matthew Broderick |
+| Performer | Michael Urie |
+| Performer | Rachel Dratch |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -53,6 +278,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general manager | Alchemy Production Group |
 | producer | Dayle Reyfel |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -60,18 +293,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | conceiver | Eugene Pack |
 | creator/developer | Eugene Pack |
 
-## Data gaps
+## Box Office
 
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 2018-12-02 |
+| Last report | 2018-12-23 |
+| Total gross | $223,394 |
+| Paid attendance | 4,124 |
+| Reported performances | 3 |
+| Average ticket | $54.17 |
+| Average capacity | 83.9% |
+| Best week | 2018-12-16 · $115,653 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Listed theatre is not in the theatre reference table.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `theatre-unknown`, `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Celebrity Autobiography: In Their Own Words](https://en.wikipedia.org/wiki/Celebrity_Autobiography%3A_In_Their_Own_Words) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

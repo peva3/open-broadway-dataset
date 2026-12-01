@@ -1,30 +1,482 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5094"
 title: "Higher and Higher"
 slug: "higher-and-higher-1940"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1940-04-04"
-closing_date: "1940-06-15"
-preview_date: null
-performances: 84
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1940-04-04"
+  closing: "1940-06-15"
+counts:
+  previews: null
+  performances: 84
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1940-04-04"
+      end: "1940-06-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Specialty Girl"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dottie"
+      performer: "Billie Worth"
+      person_id: "11441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higher and Higher Specialty Boy"
+      performer: "Billy Skipper Jr."
+      person_id: "11617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higher and Higher Specialty Boy"
+      performer: "Bunnie Hightower"
+      person_id: "13461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Boy"
+      performer: "Burton Pierce"
+      person_id: "13583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higher and Higher Specialty Boy"
+      performer: "Carl Trees"
+      person_id: "14404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higher and Higher Specialty Boy"
+      performer: "Cliff Ferre"
+      person_id: "19031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Girl"
+      performer: "Eleanor Eberle"
+      person_id: "29025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hilda O'Brien"
+      performer: "Eva Condon"
+      person_id: "32587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snorri"
+      performer: "Fin Olsen"
+      person_id: "33760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higher and Higher Specialty Boy"
+      performer: "Frederic Nay"
+      person_id: "36824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Truckman"
+      performer: "George Griffith"
+      person_id: "38816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "Gloria Hope"
+      person_id: "41079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Boy"
+      performer: "Harry Rogue"
+      person_id: "44348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Whiffen"
+      performer: "Hilda Spong"
+      person_id: "47028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Hollace Shaw"
+      person_id: "47120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higher and Higher Specialty Girl"
+      performer: "Irene Austin"
+      person_id: "48387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zachary Ash"
+      performer: "Jack Haley"
+      person_id: "50298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higher and Higher Specialty Boy"
+      performer: "Jack Seymour"
+      person_id: "50646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Couturier"
+      performer: "Jack Whitney"
+      person_id: "50750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Girl"
+      performer: "Jane Ball"
+      person_id: "52470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nursemaid"
+      performer: "Jane Richardson"
+      person_id: "52728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellen"
+      performer: "Janet Fox"
+      person_id: "52859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joseph Granville"
+      person_id: "59627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joseph Scandur"
+      person_id: "59998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Girl"
+      performer: "June Allyson"
+      person_id: "61375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Kay Duncan"
+      person_id: "62830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Girl"
+      performer: "Kay Picture"
+      person_id: "62875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike O'Brien"
+      performer: "Lee Dixon"
+      person_id: "65603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrick O'Toole"
+      performer: "Leif Erickson"
+      person_id: "65796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higher and Higher Specialty Boy"
+      performer: "Louis Hightower"
+      person_id: "69122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Frog"
+      performer: "Lyda Sue"
+      person_id: "70276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higher and Higher Specialty Girl"
+      performer: "Marguerite James"
+      person_id: "72962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "Marie Louise Quevli"
+      person_id: "73583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "Marie Nash"
+      person_id: "73622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minnie Sorenson"
+      performer: "Marta Eggert"
+      person_id: "75023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minnie Sorenson"
+      performer: "Marta Eggerth"
+      person_id: "75024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higher and Higher Specialty Boy"
+      performer: "Michael Moore"
+      person_id: "78999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Boy"
+      performer: "Michael Moore"
+      person_id: "79000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Girl"
+      performer: "Miriam Franklin"
+      person_id: "80397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "Richard Moore"
+      person_id: "92990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Byng"
+      performer: "Robert Chisholm"
+      person_id: "93877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soda Jerker"
+      performer: "Robert Rounseville"
+      person_id: "94758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "Robert Shanley"
+      person_id: "94798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Girl"
+      performer: "Ronnie Cunningham"
+      person_id: "95854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandy Moore"
+      performer: "Shirley Ross"
+      person_id: "99951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Girl"
+      performer: "Sigrid Dagnie"
+      person_id: "100234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Cat"
+      performer: "Ted Adair"
+      person_id: "103160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higher and Higher Specialty Girl"
+      performer: "Vera Ellen"
+      person_id: "106853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "William Geery"
+      person_id: "110671"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Al Goodman"
+      person_id: "1586"
+    - department: "music"
+      role: "orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "direction"
+      role: "director"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "direction"
+      role: "choreographer"
+      name: "\"i\" Robert Alton"
+      person_id: "93689"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "costume designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+  producers:
+    - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Higher and Higher (musical)"
+  url: "https://en.wikipedia.org/wiki/Higher_and_Higher_%28musical%29"
+  pageid: 9847084
+  match_score: 13
+  summary: "Higher and Higher is a musical comedy with music by Richard Rodgers, lyrics by Lorenz Hart, and book by Gladys Hurlbut and Joshua Logan and produced by Dwight Deere Wiman. It ran on Broadway for 84 performances in 1940."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Higher and Higher
 
 *Original musical · opened 04 April 1940 at the Shubert Theatre (Broadway), New York*
+
+## Summary
+
+Higher and Higher is a musical comedy with music by Richard Rodgers, lyrics by Lorenz Hart, and book by Gladys Hurlbut and Joshua Logan and produced by Dwight Deere Wiman. It ran on Broadway for 84 performances in 1940.
 
 ## Run
 
@@ -34,8 +486,14 @@ sources:
 | Previewed from | — |
 | Closed | 1940-06-15 |
 | Performances | 84 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,28 +503,58 @@ sources:
 | Couturier | Jack Whitney |
 | Dottie | Billie Worth |
 | Ellen | Janet Fox |
-| Higher and Higher Specialty Boy | Billy Skipper Jr., Bunnie Hightower, Carl Trees, Cliff Ferre, Frederic Nay, Jack Seymour, Louis Hightower, Michael Moore |
-| Higher and Higher Specialty Girl | Irene Austin, Marguerite James, Vera Ellen |
+| Higher and Higher Specialty Boy | Billy Skipper Jr. |
+| Higher and Higher Specialty Boy | Bunnie Hightower |
+| Higher and Higher Specialty Boy | Carl Trees |
+| Higher and Higher Specialty Boy | Cliff Ferre |
+| Higher and Higher Specialty Boy | Frederic Nay |
+| Higher and Higher Specialty Boy | Jack Seymour |
+| Higher and Higher Specialty Boy | Louis Hightower |
+| Higher and Higher Specialty Boy | Michael Moore |
+| Higher and Higher Specialty Girl | Vera Ellen |
+| Higher and Higher Specialty Girl | Irene Austin |
+| Higher and Higher Specialty Girl | Marguerite James |
 | Hilda O'Brien | Eva Condon |
 | Mike O'Brien | Lee Dixon |
-| Minnie Sorenson | Marta Eggert, Marta Eggerth |
+| Minnie Sorenson | Marta Eggert |
+| Minnie Sorenson | Marta Eggerth |
 | Miss Whiffen | Hilda Spong |
 | Nursemaid | Jane Richardson |
 | Patrick O'Toole | Leif Erickson |
 | Sandy Moore | Shirley Ross |
-| Singer | Hollace Shaw, Joseph Granville, Joseph Scandur, Kay Duncan |
-| Singing Boy | Richard Moore, Robert Shanley, William Geery |
-| Singing Girl | Gloria Hope, Marie Louise Quevli, Marie Nash |
+| Singer | Hollace Shaw |
+| Singer | Joseph Granville |
+| Singer | Joseph Scandur |
+| Singer | Kay Duncan |
+| Singing Boy | William Geery |
+| Singing Boy | Richard Moore |
+| Singing Boy | Robert Shanley |
+| Singing Girl | Gloria Hope |
+| Singing Girl | Marie Louise Quevli |
+| Singing Girl | Marie Nash |
 | Snorri | Fin Olsen |
 | Soda Jerker | Robert Rounseville |
-| Specialty Boy | Burton Pierce, Harry Rogue, Michael Moore |
-| Specialty Girl | Eleanor Eberle, Jane Ball, June Allyson, Kay Picture, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Miriam Franklin, Ronnie Cunningham, Sigrid Dagnie |
+| Specialty Boy | Burton Pierce |
+| Specialty Boy | Harry Rogue |
+| Specialty Boy | Michael Moore |
+| Specialty Girl | Sigrid Dagnie |
+| Specialty Girl | Eleanor Eberle |
+| Specialty Girl | Jane Ball |
+| Specialty Girl | June Allyson |
+| Specialty Girl | Kay Picture |
+| Specialty Girl | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Specialty Girl | Miriam Franklin |
+| Specialty Girl | Ronnie Cunningham |
 | The Cat | Ted Adair |
 | The Frog | Lyda Sue |
 | Truckman | George Griffith |
 | Zachary Ash | Jack Haley |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -95,6 +583,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Dwight Deere Wiman |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -102,18 +598,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Joshua Logan |
 | source material (based on idea) | Irvin Pincus |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Higher and Higher (musical)](https://en.wikipedia.org/wiki/Higher_and_Higher_%28musical%29) (CC BY-SA).

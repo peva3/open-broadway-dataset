@@ -1,25 +1,283 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314532"
 title: "Ringside Seat"
 slug: "ringside-seat-1938"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1938-11-22"
-closing_date: null
-preview_date: null
-performances: 7
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Guild Theatre"
-  city: "New York"
-  id: "7024"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1938-11-22"
+  closing: null
+counts:
+  previews: null
+  performances: 7
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Guild Theatre"
+      city: "New York"
+      start: "1938-11-22"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Laundryman"
+      performer: "Casper Kuhn"
+      person_id: "15256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dodd"
+      performer: "Dave Mallen"
+      person_id: "21420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Haskell"
+      performer: "Frank Rothe"
+      person_id: "35909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phillipson"
+      performer: "Frederic Clark"
+      person_id: "36786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Siever"
+      performer: "G Pat Collins"
+      person_id: "37360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Feeny"
+      performer: "Garney Wilson"
+      person_id: "37621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orrin Sturgis"
+      performer: "Grant Mitchell"
+      person_id: "41816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harold"
+      performer: "Haldor deBecker"
+      person_id: "42955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fitzgerald"
+      performer: "Harry Antrim"
+      person_id: "43722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tuttle"
+      performer: "Harry Young"
+      person_id: "44530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother Jones"
+      performer: "Jacquelyn Green"
+      person_id: "50997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harold's Mother"
+      performer: "Jean Croix"
+      person_id: "53495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hingham"
+      performer: "John Adair"
+      person_id: "56736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Hodge"
+      performer: "Leo Herbert"
+      person_id: "66086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hattie"
+      performer: "Lorene Scott"
+      person_id: "68554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Burton"
+      performer: "Louise Larabee"
+      person_id: "69515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Sturgis"
+      performer: "Lucia Seger"
+      person_id: "69770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenny"
+      performer: "Marion Sittler"
+      person_id: "74205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Sturgis"
+      performer: "Mary Rolfe"
+      person_id: "76226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Deputy"
+      performer: "Pass Le Noir"
+      person_id: "86759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Man"
+      performer: "Richard Abert"
+      person_id: "92458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Socialite"
+      performer: "Roc Galvann"
+      person_id: "95223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother Jones"
+      performer: "Roy Roberts"
+      person_id: "96616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hazelton"
+      performer: "Russell Morrison"
+      person_id: "96982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Berg"
+      performer: "Sanford Bickart"
+      person_id: "98569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Deputy"
+      performer: "William Balfour"
+      person_id: "110219"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Rufus Phillips"
+      person_id: "96851"
+    - department: "design"
+      role: "scenic designer"
+      name: "Lawrence L Goldwasser"
+      person_id: "65335"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Ringside Seat
@@ -34,8 +292,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 7 |
-| Theatre | Guild Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Guild Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -58,7 +322,8 @@ sources:
 | Jenny | Marion Sittler |
 | Laundryman | Casper Kuhn |
 | Mary Sturgis | Mary Rolfe |
-| Mother Jones | Jacquelyn Green, Roy Roberts |
+| Mother Jones | Jacquelyn Green |
+| Mother Jones | Roy Roberts |
 | Mrs. Burton | Louise Larabee |
 | Mrs. Sturgis | Lucia Seger |
 | Orrin Sturgis | Grant Mitchell |
@@ -67,7 +332,15 @@ sources:
 | Siever | G Pat Collins |
 | Tuttle | Harry Young |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -81,25 +354,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Lawrence L Goldwasser |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Leonard Ide |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

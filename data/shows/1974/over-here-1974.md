@@ -1,30 +1,396 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2780"
 title: "Over Here!"
 slug: "over-here-1974"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1974-03-06"
-closing_date: "1975-01-04"
-preview_date: null
-performances: 341
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1974-03-06"
+  closing: "1975-01-04"
+counts:
+  previews: null
+  performances: 341
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1974-03-06"
+      end: "1975-01-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Maggie"
+      performer: "Ann Reinking"
+      person_id: "5393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "June"
+      performer: "April Shawhan"
+      person_id: "6422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother"
+      performer: "Bette Henritze"
+      person_id: "10418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Betty Henritze"
+      person_id: "10637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paulette de Paul"
+      performer: "Chevi Colton"
+      person_id: "17579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "June"
+      performer: "Christopher Callen"
+      person_id: "18034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Douglass Watson"
+      person_id: "25774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Edmond Wesley"
+      person_id: "27268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father"
+      performer: "Jack Naughton"
+      person_id: "50527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Janie Sell"
+      person_id: "53017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Make-out"
+      performer: "Jim Weston"
+      person_id: "55591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill"
+      performer: "John Driver"
+      person_id: "57314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "\"ii\" John Driver"
+      person_id: "57316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Utah"
+      performer: "John Fennessy"
+      person_id: "57440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Mineo"
+      person_id: "58173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Misfit"
+      performer: "John Travolta"
+      person_id: "58691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "MacIntyre Dixon"
+      person_id: "71171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marilu Henner"
+      person_id: "73808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pauline de Paul"
+      performer: "Maxene Andrews"
+      person_id: "77449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Patty Andrews"
+      person_id: "87381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Phyllis Somerville"
+      person_id: "90112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Samuel E Wright"
+      person_id: "98331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Samuel Wright"
+      person_id: "98431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Utah"
+      performer: "Treat Williams"
+      person_id: "106114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rankin"
+      performer: "William Griffis"
+      person_id: "110713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarge"
+      performer: "William Newman"
+      person_id: "111236"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Jim Tyler"
+      person_id: "55579"
+    - department: "music"
+      role: "musical director"
+      name: "Joseph Klein"
+      person_id: "59735"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Louis St Louis"
+      person_id: "69275"
+    - department: "music"
+      role: "lyricist"
+      name: "Richard M Sherman"
+      person_id: "92939"
+    - department: "music"
+      role: "composer/lyricist"
+      name: "Robert B Sherman"
+      person_id: "93720"
+    - department: "direction"
+      role: "choreographer"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "direction"
+      role: "director"
+      name: "Tom Moore"
+      person_id: "105521"
+    - department: "design"
+      role: "costume designer"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "scenic designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "sound designer"
+      name: "Jack Shearing"
+      person_id: "50650"
+    - department: "design"
+      role: "lighting designer"
+      name: "John Gleason"
+      person_id: "57561"
+  producers:
+    - role: "producer"
+      name: "Kenneth Waissman"
+      person_id: "63471"
+    - role: "assistant to the producer"
+      name: "Linda Scoullar"
+      person_id: "67820"
+    - role: "associate producer"
+      name: "Lou Kramer"
+      person_id: "68900"
+  crew:
+    - role: "assistant stage manager"
+      name: "Richard Maxon"
+      person_id: "92968"
+    - role: "stage manager"
+      name: "Stacy McAdams"
+      person_id: "100767"
+    - role: "production stage manager"
+      name: "T Schuyler Smith"
+      person_id: "102839"
+  orchestra:
+    - instrument: "guitar / banjo"
+      performer: "Carmen Mastren"
+      person_id: "14631"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Charles Sullivan"
+      person_id: "17023"
+      chair: null
+    - instrument: "piano / accordian"
+      performer: "Clay Fullum"
+      person_id: "18899"
+      chair: null
+    - instrument: "bass"
+      performer: "Doc Solomon"
+      person_id: "23685"
+      chair: null
+    - instrument: "piano"
+      performer: "Hal Schaefer"
+      person_id: "42935"
+      chair: null
+    - instrument: "lead trumpet"
+      performer: "Jimmy Sedlar"
+      person_id: "55701"
+      chair: null
+    - instrument: "trombone"
+      performer: "Merv Gold"
+      person_id: "78309"
+      chair: null
+    - instrument: "saxophone"
+      performer: "Michael Schuster"
+      person_id: "79150"
+      chair: null
+    - instrument: "lead clarinet"
+      performer: "Mike Cavin"
+      person_id: "79577"
+      chair: null
+    - instrument: "cello"
+      performer: "Ruben Rivera"
+      person_id: "96700"
+      chair: null
+    - instrument: "drums"
+      performer: "Teddy Sommer"
+      person_id: "103355"
+      chair: null
+    - instrument: "percussion"
+      performer: "Warren Hard"
+      person_id: "109507"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Over Here!"
+  url: "https://en.wikipedia.org/wiki/Over_Here%21"
+  pageid: 4550343
+  match_score: 7
+  summary: "Over Here! is a musical with a score by Richard M. Sherman and Robert B. Sherman and book by Will Holt. The original Broadway production was directed by Tom Moore and choreographed by Patricia Birch, with scenic design by Douglas W. Schmidt and costumes by Carrie F. Robbins.\nOver Here! was a follow-up to the Sherman brothers' World War II musical Victory Canteen, an off-Broadway production that featured 1940s icon Patty Andrews. The setting is a cross-country train trip in the United States during World War II (hence the name of the play, in contrast to the popular patriotic war anthem entitled Over There). The show begins as a nostalgic look at 1940s America (where fashion, music, big bands and swing dance dominates) but,  quickly evolves into a social commentary about the fear of dying in battle, prejudice, and discrimination."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Over Here!
 
 *Original musical · opened 06 March 1974 at the Shubert Theatre (Broadway), New York*
+
+## Summary
+
+Over Here! is a musical with a score by Richard M. Sherman and Robert B. Sherman and book by Will Holt. The original Broadway production was directed by Tom Moore and choreographed by Patricia Birch, with scenic design by Douglas W. Schmidt and costumes by Carrie F. Robbins.
+Over Here! was a follow-up to the Sherman brothers' World War II musical Victory Canteen, an off-Broadway production that featured 1940s icon Patty Andrews. The setting is a cross-country train trip in the United States during World War II (hence the name of the play, in contrast to the popular patriotic war anthem entitled Over There). The show begins as a nostalgic look at 1940s America (where fashion, music, big bands and swing dance dominates) but,  quickly evolves into a social commentary about the fear of dying in battle, prejudice, and discrimination.
 
 ## Run
 
@@ -34,8 +400,14 @@ sources:
 | Previewed from | — |
 | Closed | 1975-01-04 |
 | Performances | 341 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,20 +415,36 @@ sources:
 | --- | --- |
 | Bill | John Driver |
 | Father | Jack Naughton |
-| June | April Shawhan, Christopher Callen |
+| June | Christopher Callen |
+| June | April Shawhan |
 | Maggie | Ann Reinking |
 | Make-out | Jim Weston |
 | Misfit | John Travolta |
 | Mother | Bette Henritze |
 | Paulette de Paul | Chevi Colton |
 | Pauline de Paul | Maxene Andrews |
-| Performer | "ii" John Driver, Betty Henritze, Douglass Watson, Janie Sell, John Mineo, MacIntyre Dixon, Marilu Henner, Patty Andrews, Phyllis Somerville, Samuel Wright |
+| Performer | Betty Henritze |
+| Performer | Douglass Watson |
+| Performer | Janie Sell |
+| Performer | "ii" John Driver |
+| Performer | John Mineo |
+| Performer | MacIntyre Dixon |
+| Performer | Marilu Henner |
+| Performer | Patty Andrews |
+| Performer | Phyllis Somerville |
+| Performer | Samuel Wright |
 | Rankin | William Griffis |
-| Sam | Edmond Wesley, Samuel E Wright |
+| Sam | Edmond Wesley |
+| Sam | Samuel E Wright |
 | Sarge | William Newman |
-| Utah | John Fennessy, Treat Williams |
+| Utah | Treat Williams |
+| Utah | John Fennessy |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -133,16 +521,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Over Here!](https://en.wikipedia.org/wiki/Over_Here%21) (CC BY-SA).

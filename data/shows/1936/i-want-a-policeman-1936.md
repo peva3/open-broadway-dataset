@@ -1,25 +1,202 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317864"
 title: "I Want a Policeman"
 slug: "i-want-a-policeman-1936"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1936-01-14"
-closing_date: null
-preview_date: null
-performances: 47
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1936-01-14"
+  closing: null
+counts:
+  previews: null
+  performances: 47
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1936-01-14"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Captain Lynch"
+      performer: "Barry Sullivan"
+      person_id: "8596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Talbot"
+      performer: "Clinton Sundberg"
+      person_id: "19176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karl"
+      performer: "Con MacSunday"
+      person_id: "19411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eric Davidson"
+      performer: "Dudley Hawley"
+      person_id: "25883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Davidson"
+      performer: "Eric Wollencott"
+      person_id: "31288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Breen"
+      performer: "Estelle Winwood"
+      person_id: "31823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Semple"
+      performer: "Frederick Graham"
+      person_id: "36926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dennis"
+      performer: "Harold Morfet"
+      person_id: "43379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cotswold"
+      performer: "Larry Bolton"
+      person_id: "64652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Commissioner Baldwin"
+      performer: "Paul Huber"
+      person_id: "87705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jepson"
+      performer: "Robert Bartron"
+      person_id: "93747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fern Davidson"
+      performer: "Sylvia Field"
+      person_id: "102649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfaro"
+      performer: "Weldon Heyburn"
+      person_id: "109649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eleanore Breen"
+      performer: "Wendy Atkin"
+      person_id: "109680"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Arthur Sircom"
+      person_id: "7309"
+    - department: "design"
+      role: "scenic designer"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+  producers:
+    - role: "producer"
+      name: "Richard Meyers"
+      person_id: "92984"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # I Want a Policeman
@@ -34,8 +211,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 47 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +239,15 @@ sources:
 | Lady Breen | Estelle Winwood |
 | Police Commissioner Baldwin | Paul Huber |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,25 +267,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Richard Meyers |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Milton Lazarus |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

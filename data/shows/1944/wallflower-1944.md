@@ -1,25 +1,212 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320813"
 title: "Wallflower"
 slug: "wallflower-1944"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1944-01-26"
-closing_date: "1944-07-08"
-preview_date: null
-performances: 192
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1944-01-26"
+  closing: "1944-07-08"
+counts:
+  previews: null
+  performances: 192
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1944-01-26"
+      end: "1944-07-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Hennicut"
+      performer: "Ann Dere"
+      person_id: "5245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobbie"
+      performer: "Charles Laffin"
+      person_id: "16612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry Oakleaf"
+      performer: "Frank McNellis"
+      person_id: "35764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wardwell James"
+      performer: "Fred Lewis"
+      person_id: "36517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bruce"
+      performer: "James McMahon"
+      person_id: "51903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Warren James"
+      performer: "Joel Marson"
+      person_id: "56594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessamine Linnet"
+      performer: "Kathryn Givney"
+      person_id: "62621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jasper"
+      performer: "Kurt Richards"
+      person_id: "64232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dixie James"
+      performer: "Leona Powers"
+      person_id: "66323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth Hennicutt"
+      performer: "Mary Orr"
+      person_id: "76157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jackie Linnet"
+      performer: "Mary Rolfe"
+      person_id: "76226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chet"
+      performer: "Michael King"
+      person_id: "78851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joy Linnet"
+      performer: "Sunnie O'Dea"
+      person_id: "101991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brigitte"
+      performer: "Vilma Kurer"
+      person_id: "107367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew Linnet"
+      performer: "Walter N Greaza"
+      person_id: "109220"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Reginald Denham"
+      person_id: "92035"
+    - department: "design"
+      role: "costume designer"
+      name: "Bianca Stroock"
+      person_id: "10996"
+    - department: "design"
+      role: "scenic designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+  producers:
+    - role: "producer"
+      name: "Meyer Davis"
+      person_id: "78364"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Wallflower
@@ -34,8 +221,14 @@ sources:
 | Previewed from | — |
 | Closed | 1944-07-08 |
 | Performances | 192 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +250,15 @@ sources:
 | Wardwell James | Fred Lewis |
 | Warren James | Joel Marson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -78,24 +279,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Meyer Davis |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Mary Orr |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

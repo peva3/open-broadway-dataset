@@ -1,25 +1,275 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320810"
 title: "Suds in Your Eye"
 slug: "suds-in-your-eye-1944"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1944-01-12"
-closing_date: "1944-01-23"
-preview_date: null
-performances: 37
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1944-01-12"
+  closing: "1944-01-23"
+counts:
+  previews: null
+  performances: 37
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1944-01-12"
+      end: "1944-01-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Miss Tinkham"
+      performer: "Brenda Forbes"
+      person_id: "12713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shipyard Worker"
+      performer: "Bruno Wick"
+      person_id: "13285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chinatown"
+      performer: "Chueck Ming Chin"
+      person_id: "18238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Miller"
+      performer: "Cynthia Latham"
+      person_id: "20213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Armond Hansen"
+      performer: "Frank Tweddell"
+      person_id: "36030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chinatown"
+      performer: "Fredric Munn Szeto"
+      person_id: "37123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "June"
+      performer: "Helene Young"
+      person_id: "45847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Herbert James"
+      person_id: "46637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Feeley"
+      performer: "Jane Darwell"
+      person_id: "52530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate Logan"
+      performer: "Janet Tyler"
+      person_id: "52957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Fitzgerald"
+      performer: "John Adair"
+      person_id: "56736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elmer"
+      performer: "John Gerard"
+      person_id: "57544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Rasmussen"
+      performer: "Kasia Orgazewski"
+      person_id: "61966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mac"
+      performer: "Kenneth Tobey"
+      person_id: "63461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moe"
+      performer: "Loy Nilson"
+      person_id: "69703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ferguson"
+      performer: "Lujah Fonnesbeck"
+      person_id: "70155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Katz"
+      performer: "Marie Kenney"
+      person_id: "73543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Wilson"
+      performer: "Robert Rhodes"
+      person_id: "94728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Buyer"
+      performer: "Russell Morrison"
+      person_id: "96982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conchita"
+      performer: "Ruth Gilbert"
+      person_id: "97169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Reynolds"
+      performer: "Tom Hoier"
+      person_id: "105444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pinky Kennedy"
+      performer: "Tom McElhany"
+      person_id: "105507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Rasmussen's Daughter"
+      performer: "Wanda Sponder"
+      person_id: "109411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danny Feeley"
+      performer: "Will Hare"
+      person_id: "109975"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Jack Kirkland"
+      person_id: "50385"
+    - department: "design"
+      role: "scenic designer"
+      name: "Joseph B Platt"
+      person_id: "59400"
+    - department: "design"
+      role: "costume designer"
+      name: "Kermit Love"
+      person_id: "63555"
+  producers:
+    - role: "producer"
+      name: "Katharine Brown"
+      person_id: "62153"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Suds in Your Eye
@@ -34,8 +284,14 @@ sources:
 | Previewed from | — |
 | Closed | 1944-01-23 |
 | Performances | 37 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +299,8 @@ sources:
 | --- | --- |
 | 1st Buyer | Russell Morrison |
 | Armond Hansen | Frank Tweddell |
-| Chinatown | Chueck Ming Chin, Fredric Munn Szeto |
+| Chinatown | Chueck Ming Chin |
+| Chinatown | Fredric Munn Szeto |
 | Conchita | Ruth Gilbert |
 | Danny Feeley | Will Hare |
 | Elmer | John Gerard |
@@ -65,7 +322,15 @@ sources:
 | Policeman | Herbert James |
 | Shipyard Worker | Bruno Wick |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,24 +351,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Katharine Brown |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Jack Kirkland |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

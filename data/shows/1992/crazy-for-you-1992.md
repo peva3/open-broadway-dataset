@@ -1,30 +1,1481 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4146"
 title: "Crazy for You"
 slug: "crazy-for-you-1992"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1992-02-19"
-closing_date: "1996-01-07"
-preview_date: null
-performances: 1622
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1992-02-19"
+  closing: "1996-01-07"
+counts:
+  previews: null
+  performances: 1622
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1992-02-19"
+      end: "1996-01-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble/Other Roles"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patricia"
+      performer: "\"ii\" Amelia White"
+      person_id: "4278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tess"
+      performer: "Beth Leavel"
+      person_id: "10312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moose"
+      performer: "Brian M Nalepka"
+      person_id: "12900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bela Zangler"
+      performer: "Bruce Adler"
+      person_id: "13115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Junior"
+      performer: "Casey Nicholaw"
+      person_id: "15244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Chris Peterson"
+      person_id: "17758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pete"
+      performer: "Fred Anderson"
+      person_id: "36287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Perkins"
+      performer: "Gerry Burkhardt"
+      person_id: "40102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Hal Shane"
+      person_id: "42936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby Child"
+      performer: "Harry Groener"
+      person_id: "44009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susie"
+      performer: "Ida Henry"
+      person_id: "48027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother"
+      performer: "Jane Connell"
+      person_id: "52516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jean Marie"
+      person_id: "53646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wyatt"
+      performer: "Jeffrey Lee Broadhurst"
+      person_id: "54320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patricia"
+      performer: "Jessica Molaskey"
+      person_id: "55184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polly Baker"
+      performer: "Jodi Benson"
+      person_id: "56183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joel Goodness"
+      person_id: "56580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lank Hawkins"
+      performer: "John Hillner"
+      person_id: "57727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Judine Hawkins Richárd"
+      person_id: "60660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ken Lundie"
+      person_id: "63188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Louise Ruck"
+      person_id: "69606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Maryellen Scilla"
+      person_id: "76390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy"
+      performer: "Michael Kubala"
+      person_id: "78866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irene Roth"
+      performer: "Michele Pawk"
+      person_id: "79390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pamela Everett"
+      person_id: "86631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "\"i\" Paula Leggett"
+      person_id: "88149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mitzi"
+      performer: "Paula Leggett Chase"
+      person_id: "88150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Penny Ayn Maas"
+      person_id: "88768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy"
+      performer: "Ray Roderick"
+      person_id: "91607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Everett Baker"
+      performer: "Ronn Carroll"
+      person_id: "95839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Salomé Mazard"
+      person_id: "98010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patsy"
+      performer: "Stacey Logan"
+      person_id: "100742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eugene"
+      performer: "Stephen Temperley"
+      person_id: "101414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tripp Hanson"
+      person_id: "106181"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "George Gershwin"
+      person_id: "38779"
+    - department: "music"
+      role: "lyricist"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Pam Drews Phillips"
+      person_id: "86594"
+    - department: "music"
+      role: "musical director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "music"
+      role: "orchestrator (additional orchestrations)"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "orchestrator"
+      name: "William D Brohn"
+      person_id: "110457"
+    - department: "direction"
+      role: "fight director"
+      name: "B H Barry"
+      person_id: "7920"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Chris Peterson"
+      person_id: "17758"
+    - department: "direction"
+      role: "director"
+      name: "Mike Ockrent"
+      person_id: "79629"
+    - department: "direction"
+      role: "choreographer"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "design"
+      role: "hair designer"
+      name: "Angela Gari"
+      person_id: "4952"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Dave Peterson"
+      person_id: "21434"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Michael Lincoln"
+      person_id: "78902"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "sound designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "lighting designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "make-up consultant"
+      name: "Randy Mercer"
+      person_id: "91382"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Scott Sanders"
+      person_id: "99053"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "costume designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+  producers:
+    - role: "producer"
+      name: "Elizabeth Williams"
+      person_id: "29807"
+    - role: "associate producer"
+      name: "Valerie Gordon"
+      person_id: "106597"
+  crew:
+    - role: "stage manager"
+      name: "Brian Meister"
+      person_id: "12913"
+    - role: "production manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "production stage manager"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1992-02-02"
+  last_week: "1996-01-07"
+  weeks: 205
+  total_gross: 92174232
+  total_attendance: 2080938
+  total_performances: 1614
+  average_ticket: 44.29
+  average_capacity_pct: 86.6
+  best_week: "1993-01-03"
+  best_week_gross: 626317
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1992-02-02"
+      gross: 121818
+      attendance: 3451
+      capacity_pct: 29.45
+      performances: 0
+    - week: "1992-02-09"
+      gross: 288336
+      attendance: 8541
+      capacity_pct: 72.88
+      performances: 0
+    - week: "1992-02-16"
+      gross: 360524
+      attendance: 10016
+      capacity_pct: 85.46
+      performances: 0
+    - week: "1992-02-23"
+      gross: 362007
+      attendance: 8595
+      capacity_pct: 73.34
+      performances: 6
+    - week: "1992-03-01"
+      gross: 447322
+      attendance: 10285
+      capacity_pct: 87.76
+      performances: 8
+    - week: "1992-03-08"
+      gross: 481554
+      attendance: 10621
+      capacity_pct: 90.62
+      performances: 8
+    - week: "1992-03-15"
+      gross: 500442
+      attendance: 10659
+      capacity_pct: 90.95
+      performances: 8
+    - week: "1992-03-22"
+      gross: 520110
+      attendance: 10971
+      capacity_pct: 93.61
+      performances: 8
+    - week: "1992-03-29"
+      gross: 520396
+      attendance: 10876
+      capacity_pct: 92.8
+      performances: 8
+    - week: "1992-04-05"
+      gross: 483904
+      attendance: 9967
+      capacity_pct: 85.04
+      performances: 8
+    - week: "1992-04-12"
+      gross: 498201
+      attendance: 10340
+      capacity_pct: 88.23
+      performances: 8
+    - week: "1992-04-19"
+      gross: 568119
+      attendance: 11653
+      capacity_pct: 99.43
+      performances: 8
+    - week: "1992-04-26"
+      gross: 567490
+      attendance: 11723
+      capacity_pct: 100.03
+      performances: 8
+    - week: "1992-05-03"
+      gross: 537841
+      attendance: 11045
+      capacity_pct: 94.24
+      performances: 8
+    - week: "1992-05-10"
+      gross: 538144
+      attendance: 11035
+      capacity_pct: 94.16
+      performances: 8
+    - week: "1992-05-17"
+      gross: 554334
+      attendance: 11612
+      capacity_pct: 99.08
+      performances: 8
+    - week: "1992-05-24"
+      gross: 560220
+      attendance: 11579
+      capacity_pct: 98.8
+      performances: 8
+    - week: "1992-05-31"
+      gross: 554646
+      attendance: 11603
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1992-06-07"
+      gross: 574629
+      attendance: 11814
+      capacity_pct: 100.8
+      performances: 8
+    - week: "1992-06-14"
+      gross: 571108
+      attendance: 11848
+      capacity_pct: 101.09
+      performances: 8
+    - week: "1992-06-21"
+      gross: 578880
+      attendance: 11897
+      capacity_pct: 101.51
+      performances: 8
+    - week: "1992-06-28"
+      gross: 582897
+      attendance: 11922
+      capacity_pct: 101.72
+      performances: 8
+    - week: "1992-07-05"
+      gross: 585032
+      attendance: 11837
+      capacity_pct: 101.0
+      performances: 8
+    - week: "1992-07-12"
+      gross: 579131
+      attendance: 11798
+      capacity_pct: 100.67
+      performances: 8
+    - week: "1992-07-19"
+      gross: 571989
+      attendance: 11813
+      capacity_pct: 100.79
+      performances: 8
+    - week: "1992-07-26"
+      gross: 581735
+      attendance: 11905
+      capacity_pct: 101.58
+      performances: 8
+    - week: "1992-08-02"
+      gross: 587368
+      attendance: 11929
+      capacity_pct: 101.78
+      performances: 8
+    - week: "1992-08-09"
+      gross: 588948
+      attendance: 11918
+      capacity_pct: 101.69
+      performances: 8
+    - week: "1992-08-16"
+      gross: 575284
+      attendance: 11923
+      capacity_pct: 101.73
+      performances: 8
+    - week: "1992-08-23"
+      gross: 585473
+      attendance: 11917
+      capacity_pct: 101.68
+      performances: 8
+    - week: "1992-08-30"
+      gross: 584425
+      attendance: 11904
+      capacity_pct: 101.57
+      performances: 8
+    - week: "1992-09-06"
+      gross: 588554
+      attendance: 11796
+      capacity_pct: 100.65
+      performances: 8
+    - week: "1992-09-13"
+      gross: 590209
+      attendance: 11813
+      capacity_pct: 100.79
+      performances: 8
+    - week: "1992-09-20"
+      gross: 584398
+      attendance: 11779
+      capacity_pct: 100.5
+      performances: 8
+    - week: "1992-09-27"
+      gross: 585079
+      attendance: 11805
+      capacity_pct: 100.73
+      performances: 8
+    - week: "1992-10-04"
+      gross: 576260
+      attendance: 11729
+      capacity_pct: 100.08
+      performances: 8
+    - week: "1992-10-11"
+      gross: 584881
+      attendance: 11890
+      capacity_pct: 101.45
+      performances: 8
+    - week: "1992-10-18"
+      gross: 578362
+      attendance: 11907
+      capacity_pct: 101.6
+      performances: 8
+    - week: "1992-10-25"
+      gross: 592775
+      attendance: 11890
+      capacity_pct: 101.45
+      performances: 8
+    - week: "1992-11-01"
+      gross: 591538
+      attendance: 11826
+      capacity_pct: 100.9
+      performances: 8
+    - week: "1992-11-08"
+      gross: 570831
+      attendance: 11415
+      capacity_pct: 97.4
+      performances: 8
+    - week: "1992-11-15"
+      gross: 594754
+      attendance: 11869
+      capacity_pct: 101.27
+      performances: 8
+    - week: "1992-11-22"
+      gross: 576860
+      attendance: 11709
+      capacity_pct: 99.91
+      performances: 8
+    - week: "1992-11-29"
+      gross: 598717
+      attendance: 11882
+      capacity_pct: 101.38
+      performances: 8
+    - week: "1992-12-06"
+      gross: 583552
+      attendance: 11825
+      capacity_pct: 100.9
+      performances: 8
+    - week: "1992-12-13"
+      gross: 589579
+      attendance: 11875
+      capacity_pct: 101.32
+      performances: 8
+    - week: "1992-12-20"
+      gross: 566451
+      attendance: 11267
+      capacity_pct: 96.13
+      performances: 8
+    - week: "1992-12-27"
+      gross: 601323
+      attendance: 11871
+      capacity_pct: 101.29
+      performances: 8
+    - week: "1993-01-03"
+      gross: 626317
+      attendance: 11924
+      capacity_pct: 101.74
+      performances: 8
+    - week: "1993-01-10"
+      gross: 574694
+      attendance: 11384
+      capacity_pct: 97.13
+      performances: 8
+    - week: "1993-01-17"
+      gross: 541762
+      attendance: 10908
+      capacity_pct: 93.07
+      performances: 8
+    - week: "1993-01-24"
+      gross: 517084
+      attendance: 10424
+      capacity_pct: 88.94
+      performances: 8
+    - week: "1993-01-31"
+      gross: 480327
+      attendance: 9664
+      capacity_pct: 82.46
+      performances: 8
+    - week: "1993-02-07"
+      gross: 452337
+      attendance: 9047
+      capacity_pct: 77.19
+      performances: 8
+    - week: "1993-02-14"
+      gross: 489762
+      attendance: 9907
+      capacity_pct: 84.53
+      performances: 8
+    - week: "1993-02-21"
+      gross: 535269
+      attendance: 11152
+      capacity_pct: 95.15
+      performances: 8
+    - week: "1993-02-28"
+      gross: 492875
+      attendance: 10434
+      capacity_pct: 89.03
+      performances: 8
+    - week: "1993-03-07"
+      gross: 448689
+      attendance: 9379
+      capacity_pct: 80.03
+      performances: 8
+    - week: "1993-03-14"
+      gross: 467091
+      attendance: 9776
+      capacity_pct: 83.41
+      performances: 8
+    - week: "1993-03-21"
+      gross: 464519
+      attendance: 10081
+      capacity_pct: 86.02
+      performances: 8
+    - week: "1993-03-28"
+      gross: 499291
+      attendance: 10912
+      capacity_pct: 93.11
+      performances: 8
+    - week: "1993-04-04"
+      gross: 505597
+      attendance: 11068
+      capacity_pct: 94.44
+      performances: 8
+    - week: "1993-04-11"
+      gross: 556355
+      attendance: 11860
+      capacity_pct: 101.19
+      performances: 8
+    - week: "1993-04-18"
+      gross: 514689
+      attendance: 11195
+      capacity_pct: 95.52
+      performances: 8
+    - week: "1993-04-25"
+      gross: 517954
+      attendance: 11170
+      capacity_pct: 95.31
+      performances: 8
+    - week: "1993-05-02"
+      gross: 507898
+      attendance: 10806
+      capacity_pct: 92.2
+      performances: 8
+    - week: "1993-05-09"
+      gross: 524570
+      attendance: 11130
+      capacity_pct: 94.97
+      performances: 8
+    - week: "1993-05-16"
+      gross: 514306
+      attendance: 11142
+      capacity_pct: 95.07
+      performances: 8
+    - week: "1993-05-23"
+      gross: 553638
+      attendance: 11616
+      capacity_pct: 99.11
+      performances: 8
+    - week: "1993-05-30"
+      gross: 512829
+      attendance: 11042
+      capacity_pct: 94.22
+      performances: 8
+    - week: "1993-06-06"
+      gross: 463378
+      attendance: 10016
+      capacity_pct: 85.46
+      performances: 8
+    - week: "1993-06-13"
+      gross: 516384
+      attendance: 11020
+      capacity_pct: 94.03
+      performances: 8
+    - week: "1993-06-20"
+      gross: 537385
+      attendance: 11586
+      capacity_pct: 98.86
+      performances: 8
+    - week: "1993-06-27"
+      gross: 507467
+      attendance: 11041
+      capacity_pct: 94.21
+      performances: 8
+    - week: "1993-07-04"
+      gross: 455374
+      attendance: 10432
+      capacity_pct: 89.01
+      performances: 8
+    - week: "1993-07-11"
+      gross: 407163
+      attendance: 8977
+      capacity_pct: 76.6
+      performances: 8
+    - week: "1993-07-18"
+      gross: 448385
+      attendance: 10031
+      capacity_pct: 85.59
+      performances: 8
+    - week: "1993-07-25"
+      gross: 434639
+      attendance: 10000
+      capacity_pct: 85.32
+      performances: 8
+    - week: "1993-08-01"
+      gross: 439737
+      attendance: 9954
+      capacity_pct: 84.93
+      performances: 8
+    - week: "1993-08-08"
+      gross: 464104
+      attendance: 10615
+      capacity_pct: 90.57
+      performances: 8
+    - week: "1993-08-15"
+      gross: 484970
+      attendance: 11246
+      capacity_pct: 95.96
+      performances: 8
+    - week: "1993-08-22"
+      gross: 485047
+      attendance: 11417
+      capacity_pct: 97.41
+      performances: 8
+    - week: "1993-08-29"
+      gross: 441186
+      attendance: 10061
+      capacity_pct: 85.84
+      performances: 8
+    - week: "1993-09-05"
+      gross: 421508
+      attendance: 9701
+      capacity_pct: 82.77
+      performances: 8
+    - week: "1993-09-12"
+      gross: 473456
+      attendance: 10316
+      capacity_pct: 88.02
+      performances: 8
+    - week: "1993-09-19"
+      gross: 466941
+      attendance: 10047
+      capacity_pct: 85.73
+      performances: 8
+    - week: "1993-09-26"
+      gross: 515436
+      attendance: 11200
+      capacity_pct: 95.56
+      performances: 8
+    - week: "1993-10-03"
+      gross: 502633
+      attendance: 10781
+      capacity_pct: 91.99
+      performances: 8
+    - week: "1993-10-10"
+      gross: 539818
+      attendance: 11523
+      capacity_pct: 98.32
+      performances: 8
+    - week: "1993-10-17"
+      gross: 533022
+      attendance: 11437
+      capacity_pct: 97.59
+      performances: 8
+    - week: "1993-10-24"
+      gross: 526382
+      attendance: 11270
+      capacity_pct: 96.16
+      performances: 8
+    - week: "1993-10-31"
+      gross: 458901
+      attendance: 9985
+      capacity_pct: 85.2
+      performances: 8
+    - week: "1993-11-07"
+      gross: 456882
+      attendance: 10131
+      capacity_pct: 86.44
+      performances: 8
+    - week: "1993-11-14"
+      gross: 465723
+      attendance: 9885
+      capacity_pct: 84.34
+      performances: 8
+    - week: "1993-11-21"
+      gross: 445965
+      attendance: 9534
+      capacity_pct: 81.35
+      performances: 8
+    - week: "1993-11-28"
+      gross: 537077
+      attendance: 10825
+      capacity_pct: 92.36
+      performances: 8
+    - week: "1993-12-05"
+      gross: 501059
+      attendance: 10241
+      capacity_pct: 87.38
+      performances: 8
+    - week: "1993-12-12"
+      gross: 544631
+      attendance: 11337
+      capacity_pct: 96.73
+      performances: 8
+    - week: "1993-12-19"
+      gross: 437424
+      attendance: 9178
+      capacity_pct: 78.31
+      performances: 8
+    - week: "1993-12-26"
+      gross: 444683
+      attendance: 9735
+      capacity_pct: 83.06
+      performances: 8
+    - week: "1994-01-02"
+      gross: 606335
+      attendance: 11928
+      capacity_pct: 101.77
+      performances: 8
+    - week: "1994-01-09"
+      gross: 419383
+      attendance: 9122
+      capacity_pct: 77.83
+      performances: 8
+    - week: "1994-01-16"
+      gross: 383330
+      attendance: 8507
+      capacity_pct: 72.59
+      performances: 8
+    - week: "1994-01-23"
+      gross: 350514
+      attendance: 7569
+      capacity_pct: 64.58
+      performances: 8
+    - week: "1994-01-30"
+      gross: 309229
+      attendance: 6914
+      capacity_pct: 58.99
+      performances: 8
+    - week: "1994-02-06"
+      gross: 303252
+      attendance: 6902
+      capacity_pct: 58.89
+      performances: 8
+    - week: "1994-02-13"
+      gross: 327065
+      attendance: 7044
+      capacity_pct: 60.1
+      performances: 8
+    - week: "1994-02-20"
+      gross: 412030
+      attendance: 9114
+      capacity_pct: 77.76
+      performances: 8
+    - week: "1994-02-27"
+      gross: 331657
+      attendance: 8204
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1994-03-06"
+      gross: 290624
+      attendance: 6971
+      capacity_pct: 59.48
+      performances: 8
+    - week: "1994-03-13"
+      gross: 319808
+      attendance: 7506
+      capacity_pct: 64.04
+      performances: 8
+    - week: "1994-03-20"
+      gross: 369151
+      attendance: 8840
+      capacity_pct: 75.43
+      performances: 8
+    - week: "1994-03-27"
+      gross: 383649
+      attendance: 9330
+      capacity_pct: 79.61
+      performances: 8
+    - week: "1994-04-03"
+      gross: 444455
+      attendance: 10622
+      capacity_pct: 90.63
+      performances: 8
+    - week: "1994-04-10"
+      gross: 416497
+      attendance: 9815
+      capacity_pct: 83.75
+      performances: 8
+    - week: "1994-04-17"
+      gross: 392482
+      attendance: 9054
+      capacity_pct: 77.25
+      performances: 8
+    - week: "1994-04-24"
+      gross: 421041
+      attendance: 9787
+      capacity_pct: 83.51
+      performances: 8
+    - week: "1994-05-01"
+      gross: 412205
+      attendance: 9815
+      capacity_pct: 83.75
+      performances: 8
+    - week: "1994-05-08"
+      gross: 433654
+      attendance: 10071
+      capacity_pct: 85.93
+      performances: 8
+    - week: "1994-05-15"
+      gross: 450210
+      attendance: 10546
+      capacity_pct: 89.98
+      performances: 8
+    - week: "1994-05-22"
+      gross: 452223
+      attendance: 10518
+      capacity_pct: 89.74
+      performances: 8
+    - week: "1994-05-29"
+      gross: 418616
+      attendance: 10079
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1994-06-05"
+      gross: 384085
+      attendance: 9174
+      capacity_pct: 78.28
+      performances: 8
+    - week: "1994-06-12"
+      gross: 408130
+      attendance: 9769
+      capacity_pct: 83.35
+      performances: 8
+    - week: "1994-06-19"
+      gross: 390497
+      attendance: 9190
+      capacity_pct: 78.41
+      performances: 8
+    - week: "1994-06-26"
+      gross: 434068
+      attendance: 10285
+      capacity_pct: 87.76
+      performances: 8
+    - week: "1994-07-03"
+      gross: 380348
+      attendance: 9438
+      capacity_pct: 80.53
+      performances: 8
+    - week: "1994-07-10"
+      gross: 320417
+      attendance: 7991
+      capacity_pct: 68.18
+      performances: 8
+    - week: "1994-07-17"
+      gross: 388729
+      attendance: 9698
+      capacity_pct: 82.75
+      performances: 8
+    - week: "1994-07-24"
+      gross: 412654
+      attendance: 10411
+      capacity_pct: 88.83
+      performances: 8
+    - week: "1994-07-31"
+      gross: 404014
+      attendance: 10111
+      capacity_pct: 86.27
+      performances: 8
+    - week: "1994-08-07"
+      gross: 410437
+      attendance: 10451
+      capacity_pct: 89.17
+      performances: 8
+    - week: "1994-08-14"
+      gross: 432993
+      attendance: 10721
+      capacity_pct: 91.48
+      performances: 8
+    - week: "1994-08-21"
+      gross: 428728
+      attendance: 10838
+      capacity_pct: 92.47
+      performances: 8
+    - week: "1994-08-28"
+      gross: 395801
+      attendance: 9892
+      capacity_pct: 84.4
+      performances: 8
+    - week: "1994-09-04"
+      gross: 408449
+      attendance: 10123
+      capacity_pct: 86.37
+      performances: 8
+    - week: "1994-09-11"
+      gross: 364254
+      attendance: 8798
+      capacity_pct: 75.07
+      performances: 8
+    - week: "1994-09-18"
+      gross: 371642
+      attendance: 8616
+      capacity_pct: 73.52
+      performances: 8
+    - week: "1994-09-25"
+      gross: 434312
+      attendance: 10077
+      capacity_pct: 85.98
+      performances: 8
+    - week: "1994-10-02"
+      gross: 378595
+      attendance: 8946
+      capacity_pct: 76.33
+      performances: 8
+    - week: "1994-10-09"
+      gross: 471896
+      attendance: 10892
+      capacity_pct: 92.94
+      performances: 8
+    - week: "1994-10-16"
+      gross: 446242
+      attendance: 10187
+      capacity_pct: 86.92
+      performances: 8
+    - week: "1994-10-23"
+      gross: 450277
+      attendance: 10325
+      capacity_pct: 88.1
+      performances: 8
+    - week: "1994-10-30"
+      gross: 400496
+      attendance: 9419
+      capacity_pct: 80.37
+      performances: 8
+    - week: "1994-11-06"
+      gross: 372979
+      attendance: 8688
+      capacity_pct: 74.13
+      performances: 8
+    - week: "1994-11-13"
+      gross: 399269
+      attendance: 9261
+      capacity_pct: 79.02
+      performances: 8
+    - week: "1994-11-20"
+      gross: 376373
+      attendance: 8815
+      capacity_pct: 75.21
+      performances: 8
+    - week: "1994-11-27"
+      gross: 476007
+      attendance: 10114
+      capacity_pct: 86.3
+      performances: 8
+    - week: "1994-12-04"
+      gross: 402984
+      attendance: 9042
+      capacity_pct: 77.15
+      performances: 8
+    - week: "1994-12-11"
+      gross: 473818
+      attendance: 10649
+      capacity_pct: 90.86
+      performances: 8
+    - week: "1994-12-18"
+      gross: 393587
+      attendance: 9122
+      capacity_pct: 77.83
+      performances: 8
+    - week: "1994-12-25"
+      gross: 266527
+      attendance: 6467
+      capacity_pct: 55.18
+      performances: 8
+    - week: "1995-01-01"
+      gross: 573456
+      attendance: 11142
+      capacity_pct: 95.07
+      performances: 8
+    - week: "1995-01-08"
+      gross: 390986
+      attendance: 9760
+      capacity_pct: 83.28
+      performances: 8
+    - week: "1995-01-15"
+      gross: 372424
+      attendance: 9057
+      capacity_pct: 77.28
+      performances: 8
+    - week: "1995-01-22"
+      gross: 326711
+      attendance: 8157
+      capacity_pct: 69.6
+      performances: 8
+    - week: "1995-01-29"
+      gross: 311983
+      attendance: 7940
+      capacity_pct: 67.75
+      performances: 8
+    - week: "1995-02-05"
+      gross: 235737
+      attendance: 6106
+      capacity_pct: 52.1
+      performances: 8
+    - week: "1995-02-12"
+      gross: 270015
+      attendance: 6912
+      capacity_pct: 58.98
+      performances: 8
+    - week: "1995-02-19"
+      gross: 386529
+      attendance: 9314
+      capacity_pct: 79.47
+      performances: 8
+    - week: "1995-02-26"
+      gross: 404129
+      attendance: 10655
+      capacity_pct: 90.91
+      performances: 8
+    - week: "1995-03-05"
+      gross: 299114
+      attendance: 7590
+      capacity_pct: 64.76
+      performances: 8
+    - week: "1995-03-12"
+      gross: 304830
+      attendance: 8363
+      capacity_pct: 71.36
+      performances: 8
+    - week: "1995-03-19"
+      gross: 333055
+      attendance: 8777
+      capacity_pct: 74.89
+      performances: 8
+    - week: "1995-03-26"
+      gross: 352590
+      attendance: 9523
+      capacity_pct: 81.25
+      performances: 8
+    - week: "1995-04-02"
+      gross: 332468
+      attendance: 8650
+      capacity_pct: 73.81
+      performances: 8
+    - week: "1995-04-09"
+      gross: 311108
+      attendance: 8160
+      capacity_pct: 69.62
+      performances: 8
+    - week: "1995-04-16"
+      gross: 366778
+      attendance: 9873
+      capacity_pct: 84.24
+      performances: 8
+    - week: "1995-04-23"
+      gross: 452374
+      attendance: 11216
+      capacity_pct: 95.7
+      performances: 8
+    - week: "1995-04-30"
+      gross: 380372
+      attendance: 9935
+      capacity_pct: 84.77
+      performances: 8
+    - week: "1995-05-07"
+      gross: 396939
+      attendance: 10256
+      capacity_pct: 87.51
+      performances: 8
+    - week: "1995-05-14"
+      gross: 351471
+      attendance: 9385
+      capacity_pct: 80.08
+      performances: 8
+    - week: "1995-05-21"
+      gross: 402079
+      attendance: 10326
+      capacity_pct: 88.11
+      performances: 8
+    - week: "1995-05-28"
+      gross: 400541
+      attendance: 10600
+      capacity_pct: 90.44
+      performances: 8
+    - week: "1995-06-04"
+      gross: 329610
+      attendance: 8951
+      capacity_pct: 76.37
+      performances: 8
+    - week: "1995-06-11"
+      gross: 362898
+      attendance: 9682
+      capacity_pct: 82.61
+      performances: 8
+    - week: "1995-06-18"
+      gross: 352404
+      attendance: 9484
+      capacity_pct: 80.92
+      performances: 8
+    - week: "1995-06-25"
+      gross: 388400
+      attendance: 10430
+      capacity_pct: 88.99
+      performances: 8
+    - week: "1995-07-02"
+      gross: 373333
+      attendance: 10151
+      capacity_pct: 86.61
+      performances: 8
+    - week: "1995-07-09"
+      gross: 334317
+      attendance: 9553
+      capacity_pct: 81.51
+      performances: 8
+    - week: "1995-07-16"
+      gross: 353960
+      attendance: 9714
+      capacity_pct: 82.88
+      performances: 8
+    - week: "1995-07-23"
+      gross: 356035
+      attendance: 9923
+      capacity_pct: 84.67
+      performances: 8
+    - week: "1995-07-30"
+      gross: 365868
+      attendance: 10401
+      capacity_pct: 88.75
+      performances: 8
+    - week: "1995-08-06"
+      gross: 346493
+      attendance: 9851
+      capacity_pct: 84.05
+      performances: 8
+    - week: "1995-08-13"
+      gross: 412017
+      attendance: 11407
+      capacity_pct: 97.33
+      performances: 8
+    - week: "1995-08-20"
+      gross: 412656
+      attendance: 11335
+      capacity_pct: 96.72
+      performances: 8
+    - week: "1995-08-27"
+      gross: 384032
+      attendance: 10917
+      capacity_pct: 93.15
+      performances: 8
+    - week: "1995-09-03"
+      gross: 376326
+      attendance: 10446
+      capacity_pct: 89.13
+      performances: 8
+    - week: "1995-09-10"
+      gross: 336529
+      attendance: 8997
+      capacity_pct: 76.77
+      performances: 8
+    - week: "1995-09-17"
+      gross: 383983
+      attendance: 10027
+      capacity_pct: 85.55
+      performances: 8
+    - week: "1995-09-24"
+      gross: 391368
+      attendance: 10050
+      capacity_pct: 85.75
+      performances: 8
+    - week: "1995-10-01"
+      gross: 369404
+      attendance: 9951
+      capacity_pct: 84.91
+      performances: 8
+    - week: "1995-10-08"
+      gross: 395160
+      attendance: 10089
+      capacity_pct: 86.08
+      performances: 8
+    - week: "1995-10-15"
+      gross: 436929
+      attendance: 11381
+      capacity_pct: 97.11
+      performances: 8
+    - week: "1995-10-22"
+      gross: 415167
+      attendance: 11001
+      capacity_pct: 93.87
+      performances: 8
+    - week: "1995-11-05"
+      gross: 397685
+      attendance: 10208
+      capacity_pct: 87.1
+      performances: 8
+    - week: "1995-11-12"
+      gross: 325381
+      attendance: 7980
+      capacity_pct: 68.09
+      performances: 8
+    - week: "1995-11-19"
+      gross: 339596
+      attendance: 7966
+      capacity_pct: 67.97
+      performances: 8
+    - week: "1995-11-26"
+      gross: 452740
+      attendance: 9848
+      capacity_pct: 84.03
+      performances: 8
+    - week: "1995-12-03"
+      gross: 369937
+      attendance: 8388
+      capacity_pct: 71.57
+      performances: 8
+    - week: "1995-12-10"
+      gross: 419475
+      attendance: 9414
+      capacity_pct: 80.32
+      performances: 8
+    - week: "1995-12-17"
+      gross: 362861
+      attendance: 8423
+      capacity_pct: 71.87
+      performances: 8
+    - week: "1995-12-24"
+      gross: 332995
+      attendance: 7900
+      capacity_pct: 67.41
+      performances: 8
+    - week: "1995-12-31"
+      gross: 610190
+      attendance: 11911
+      capacity_pct: 101.63
+      performances: 8
+    - week: "1996-01-07"
+      gross: 383733
+      attendance: 9006
+      capacity_pct: 76.84
+      performances: 8
+wikipedia:
+  title: "Crazy for You (musical)"
+  url: "https://en.wikipedia.org/wiki/Crazy_for_You_%28musical%29"
+  pageid: 363568
+  match_score: 13
+  summary: "Crazy for You is a romantic comedy musical with a book by Ken Ludwig, lyrics by Ira Gershwin, and music by George Gershwin. Billed as \"The New Gershwin Musical Comedy\", it is largely based on the songwriting team's 1930 musical Girl Crazy, but also incorporates songs from several other productions. It won the 1992 Tony Award (Broadway), the 1993 Olivier Award (London), and the 1994 Dora Award (Toronto) for Best Musical."
+  plot: "Act 1\nBackstage at the Zangler Theater in New York in the 1930s, the last performance of the Zangler Follies is wrapping up for the season, and Tess, the Dance Director, is dodging the advances of the married Bela Zangler.  Bobby Child, the rich son of a banking family, is backstage hoping for an audition with Mr. Zangler.  Bobby performs \"K-ra-zy for You,\" but fails to impress Zangler, having landed on Zangler's foot during the final flourish of his dance routine.  Dejected, Bobby heads outside.\nBobby is met by Irene, the wealthy woman to whom he has been engaged for five years, and then by his mother, who demands that Bobby take over her piece of the banking business.  Bobby is told to go to Deadrock, Nevada, to foreclose on a rundown theater.  As the women argue over him, Bobby imagines himself dancing with the Follies Girls and joins them in a rousing rendition of \"I Can't Be Bothered Now.\"   Brought back to reality, Bobby decides to escape to Nevada.\nWhen Bobby arrives in Deadrock, it's clear that the gold mining town has seen better days.  The men, who are cowboys, sing \"Bidin' My Time\" in a long, slow drawl.  Everett Baker receives a letter from New York warning of the bank foreclosing on the Gaiety Theater.  The only woman left in this forlorn town is Everett's daughter, the spunky Polly Baker, who vows to get even with Bobby Child if she ever meets him.\nLank Hawkins, proprietor of the town's saloon, argues with Everett, trying to convince Everett to let him buy the theater before the bank takes it. The stubborn old man refuses to give up the theater due to his memories of Polly's mother being the star of all the theater's old shows.\nBobby enters the town almost dying of thirst, and falls in love with Polly at first sight, not realizing who she is, and expresses his excitement in \"Things Are Looking Up.\"  Lank isn't pleased to see a rival for Polly's affections.\nBobby finds himself in quite a bind.  If he forecloses on the theater he will lose the girl of his dreams.  Inspired, he comes up with the idea of putting on a show to pay off the mortgage. Polly agrees to this plan until she finds out who he is and suspects a trick. Bobby and Polly are both heartbroken, but Bobby decides to put on the show anyway... disguised as Mr. Zangler. Polly, deeply hurt, expresses her loneliness in \"Someone to Watch Over Me.\"\nA few days later, ten Follies Girls on vacation from The Zangler Follies appear like a mirage in the desert.  Bobby has asked them to help stage a spectacular show in Deadrock.  When the men of Deadrock see the girls, the sleepy town becomes very lively. Lank Hawkins continues to express extreme dislike for the show, threatening to shoot Bobby. Rehearsals for the show aren't going well and the cowboys in particular are terrible dancers. Bobby changes all that in the course of one rehearsal with the song \"Slap That Bass.\" Spirits are now at a high point. Meanwhile, to Bobby's dismay, Irene arrives, threatening to expose Bobby's charade, and Polly has fallen in love with Bobby's impersonation of Zangler.  She expresses her love for Zangler with the song \"Embraceable You.\"\nOpening night arrives, with everyone's hopes high (\"Tonight's the Night!\"). Sadly, everyone is disappointed to find that the only people to arrive at the show are Eugene and Patricia Fodor, British tourists writing a guidebook on the American West.  What starts out as a disappointment changes into the realization that the show has galvanized the once sleepy town.  They celebrate with a spirited rendition of \"I Got Rhythm\" while the real Zangler stumbles unnoticed into the town, almost dehydrated, and collapses just as the scene ends.\n\nAct 2\nIn Lank's saloon Bobby is professing his love to Polly.  Unfortunately, she is still in love with the man who she thinks is Zangler.  Bobby is about to convince Polly that he has been impersonating \"Zangler\" when the real Zangler stumbles into the saloon looking for Tess.\nZangler finds Tess, but refuses her …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Crazy for You
 
 *Original musical · opened 19 February 1992 at the Shubert Theatre (Broadway), New York*
+
+## Summary
+
+Crazy for You is a romantic comedy musical with a book by Ken Ludwig, lyrics by Ira Gershwin, and music by George Gershwin. Billed as "The New Gershwin Musical Comedy", it is largely based on the songwriting team's 1930 musical Girl Crazy, but also incorporates songs from several other productions. It won the 1992 Tony Award (Broadway), the 1993 Olivier Award (London), and the 1994 Dora Award (Toronto) for Best Musical.
 
 ## Run
 
@@ -34,8 +1485,14 @@ sources:
 | Previewed from | — |
 | Closed | 1996-01-07 |
 | Performances | 1,622 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +1501,16 @@ sources:
 | Bela Zangler | Bruce Adler |
 | Billy | Ray Roderick |
 | Bobby Child | Harry Groener |
-| Ensemble | "i" Paula Leggett, Hal Shane, Jean Marie, Joel Goodness, Judine Hawkins Richárd, Louise Ruck, Pamela Everett, Penny Ayn Maas, Salomé Mazard, Tripp Hanson |
+| Ensemble | Tripp Hanson |
+| Ensemble | Hal Shane |
+| Ensemble | Jean Marie |
+| Ensemble | Joel Goodness |
+| Ensemble | Judine Hawkins Richárd |
+| Ensemble | Louise Ruck |
+| Ensemble | Pamela Everett |
+| Ensemble | "i" Paula Leggett |
+| Ensemble | Penny Ayn Maas |
+| Ensemble | Salomé Mazard |
 | Ensemble/Other Roles | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Eugene | Stephen Temperley |
 | Everett Baker | Ronn Carroll |
@@ -55,9 +1521,12 @@ sources:
 | Mitzi | Paula Leggett Chase |
 | Moose | Brian M Nalepka |
 | Mother | Jane Connell |
-| Patricia | "ii" Amelia White, Jessica Molaskey |
+| Patricia | "ii" Amelia White |
+| Patricia | Jessica Molaskey |
 | Patsy | Stacey Logan |
-| Performer | Chris Peterson, Ken Lundie, Maryellen Scilla |
+| Performer | Chris Peterson |
+| Performer | Ken Lundie |
+| Performer | Maryellen Scilla |
 | Perkins | Gerry Burkhardt |
 | Pete | Fred Anderson |
 | Polly Baker | Jodi Benson |
@@ -65,7 +1534,11 @@ sources:
 | Tess | Beth Leavel |
 | Wyatt | Jeffrey Lee Broadhurst |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -126,6 +1599,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Steven Zweigbaum |
 | stage manager | Brian Meister |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -140,17 +1617,59 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (inspired by material) | "i" John Mcgowan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 205 |
+| First report | 1992-02-02 |
+| Last report | 1996-01-07 |
+| Total gross | $92,174,232 |
+| Paid attendance | 2,080,938 |
+| Reported performances | 1,614 |
+| Average ticket | $44.29 |
+| Average capacity | 86.6% |
+| Best week | 1993-01-03 · $626,317 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act 1
+Backstage at the Zangler Theater in New York in the 1930s, the last performance of the Zangler Follies is wrapping up for the season, and Tess, the Dance Director, is dodging the advances of the married Bela Zangler.  Bobby Child, the rich son of a banking family, is backstage hoping for an audition with Mr. Zangler.  Bobby performs "K-ra-zy for You," but fails to impress Zangler, having landed on Zangler's foot during the final flourish of his dance routine.  Dejected, Bobby heads outside.
+Bobby is met by Irene, the wealthy woman to whom he has been engaged for five years, and then by his mother, who demands that Bobby take over her piece of the banking business.  Bobby is told to go to Deadrock, Nevada, to foreclose on a rundown theater.  As the women argue over him, Bobby imagines himself dancing with the Follies Girls and joins them in a rousing rendition of "I Can't Be Bothered Now."   Brought back to reality, Bobby decides to escape to Nevada.
+When Bobby arrives in Deadrock, it's clear that the gold mining town has seen better days.  The men, who are cowboys, sing "Bidin' My Time" in a long, slow drawl.  Everett Baker receives a letter from New York warning of the bank foreclosing on the Gaiety Theater.  The only woman left in this forlorn town is Everett's daughter, the spunky Polly Baker, who vows to get even with Bobby Child if she ever meets him.
+Lank Hawkins, proprietor of the town's saloon, argues with Everett, trying to convince Everett to let him buy the theater before the bank takes it. The stubborn old man refuses to give up the theater due to his memories of Polly's mother being the star of all the theater's old shows.
+Bobby enters the town almost dying of thirst, and falls in love with Polly at first sight, not realizing who she is, and expresses his excitement in "Things Are Looking Up."  Lank isn't pleased to see a rival for Polly's affections.
+Bobby finds himself in quite a bind.  If he forecloses on the theater he will lose the girl of his dreams.  Inspired, he comes up with the idea of putting on a show to pay off the mortgage. Polly agrees to this plan until she finds out who he is and suspects a trick. Bobby and Polly are both heartbroken, but Bobby decides to put on the show anyway... disguised as Mr. Zangler. Polly, deeply hurt, expresses her loneliness in "Someone to Watch Over Me."
+A few days later, ten Follies Girls on vacation from The Zangler Follies appear like a mirage in the desert.  Bobby has asked them to help stage a spectacular show in Deadrock.  When the men of Deadrock see the girls, the sleepy town becomes very lively. Lank Hawkins continues to express extreme dislike for the show, threatening to shoot Bobby. Rehearsals for the show aren't going well and the cowboys in particular are terrible dancers. Bobby changes all that in the course of one rehearsal with the song "Slap That Bass." Spirits are now at a high point. Meanwhile, to Bobby's dismay, Irene arrives, threatening to expose Bobby's charade, and Polly has fallen in love with Bobby's impersonation of Zangler.  She expresses her love for Zangler with the song "Embraceable You."
+Opening night arrives, with everyone's hopes high ("Tonight's the Night!"). Sadly, everyone is disappointed to find that the only people to arrive at the show are Eugene and Patricia Fodor, British tourists writing a guidebook on the American West.  What starts out as a disappointment changes into the realization that the show has galvanized the once sleepy town.  They celebrate with a spirited rendition of "I Got Rhythm" while the real Zangler stumbles unnoticed into the town, almost dehydrated, and collapses just as the scene ends.
+
+Act 2
+In Lank's saloon Bobby is professing his love to Polly.  Unfortunately, she is still in love with the man who she thinks is Zangler.  Bobby is about to convince Polly that he has been impersonating "Zangler" when the real Zangler stumbles into the saloon looking for Tess.
+Zangler finds Tess, but refuses her …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Crazy for You (musical)](https://en.wikipedia.org/wiki/Crazy_for_You_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,277 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311838"
 title: "Topdog / Underdog"
 slug: "topdog-underdog-2002"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2002-04-07"
-closing_date: "2002-08-11"
-preview_date: null
-performances: 144
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ambassador Theatre"
-  city: "New York"
-  id: "6987"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2002-04-07"
+  closing: "2002-08-11"
+counts:
+  previews: null
+  performances: 144
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "2002-04-07"
+      end: "2002-08-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lincoln"
+      performer: "Jeffrey Wright"
+      person_id: "54370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "BooTh"
+      performer: "Jeremiah W Birkett"
+      person_id: "54709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lincoln"
+      performer: "Kevin Jackson"
+      person_id: "63649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "BooTh"
+      performer: "Mos Def"
+      person_id: "81965"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "design"
+      role: "sound designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "costume designer"
+      name: "Emilio Sosa"
+      person_id: "30660"
+    - department: "design"
+      role: "scenic designer"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
+      role: "lighting designer"
+      name: "Scott Zielinski"
+      person_id: "99093"
+  producers:
+    - role: "executive producer"
+      name: "Greg Holland"
+      person_id: "41886"
+    - role: "producer"
+      name: "Ira Pittelman"
+      person_id: "48369"
+    - role: "producer (in association with)"
+      name: "Rick Steiner"
+      person_id: "93364"
+  crew:
+    - role: "stage manager"
+      name: "Gwendolyn M Gilliam"
+      person_id: "42443"
+    - role: "production stage manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2002-03-17"
+  last_week: "2002-08-11"
+  weeks: 22
+  total_gross: 5405007
+  total_attendance: 121725
+  total_performances: 144
+  average_ticket: 44.4
+  average_capacity_pct: 62.7
+  best_week: "2002-08-11"
+  best_week_gross: 404277
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2002-03-17"
+      gross: 69618
+      attendance: 2286
+      capacity_pct: 25.77
+      performances: 0
+    - week: "2002-03-24"
+      gross: 94407
+      attendance: 3169
+      capacity_pct: 35.72
+      performances: 0
+    - week: "2002-03-31"
+      gross: 108803
+      attendance: 3253
+      capacity_pct: 36.67
+      performances: 0
+    - week: "2002-04-07"
+      gross: 81941
+      attendance: 2404
+      capacity_pct: 27.1
+      performances: 1
+    - week: "2002-04-14"
+      gross: 242981
+      attendance: 6096
+      capacity_pct: 68.71
+      performances: 8
+    - week: "2002-04-21"
+      gross: 276785
+      attendance: 7697
+      capacity_pct: 86.76
+      performances: 8
+    - week: "2002-04-28"
+      gross: 292662
+      attendance: 6910
+      capacity_pct: 77.89
+      performances: 8
+    - week: "2002-05-05"
+      gross: 291518
+      attendance: 6202
+      capacity_pct: 69.91
+      performances: 8
+    - week: "2002-05-12"
+      gross: 324432
+      attendance: 6744
+      capacity_pct: 76.01
+      performances: 8
+    - week: "2002-05-19"
+      gross: 330014
+      attendance: 6888
+      capacity_pct: 77.64
+      performances: 8
+    - week: "2002-05-26"
+      gross: 325146
+      attendance: 6533
+      capacity_pct: 73.64
+      performances: 8
+    - week: "2002-06-02"
+      gross: 251588
+      attendance: 5129
+      capacity_pct: 57.81
+      performances: 8
+    - week: "2002-06-09"
+      gross: 206649
+      attendance: 4048
+      capacity_pct: 52.14
+      performances: 7
+    - week: "2002-06-16"
+      gross: 266601
+      attendance: 5290
+      capacity_pct: 59.63
+      performances: 8
+    - week: "2002-06-23"
+      gross: 283337
+      attendance: 5692
+      capacity_pct: 64.16
+      performances: 8
+    - week: "2002-06-30"
+      gross: 271746
+      attendance: 5564
+      capacity_pct: 62.71
+      performances: 8
+    - week: "2002-07-07"
+      gross: 238708
+      attendance: 5607
+      capacity_pct: 63.2
+      performances: 8
+    - week: "2002-07-14"
+      gross: 252480
+      attendance: 5421
+      capacity_pct: 61.1
+      performances: 8
+    - week: "2002-07-21"
+      gross: 249191
+      attendance: 5426
+      capacity_pct: 61.16
+      performances: 8
+    - week: "2002-07-28"
+      gross: 283263
+      attendance: 6214
+      capacity_pct: 70.04
+      performances: 8
+    - week: "2002-08-04"
+      gross: 258860
+      attendance: 6297
+      capacity_pct: 70.98
+      performances: 8
+    - week: "2002-08-11"
+      gross: 404277
+      attendance: 8855
+      capacity_pct: 99.81
+      performances: 8
+wikipedia:
+  title: "Topdog/Underdog"
+  url: "https://en.wikipedia.org/wiki/Topdog/Underdog"
+  pageid: 3290351
+  match_score: 9
+  summary: "Topdog/Underdog is a play by American playwright Suzan-Lori Parks that premiered in 2001 off-Broadway in New York City. The next year it opened on Broadway, at the Ambassador Theatre, where it played for several months. In 2002, Parks received the Pulitzer Prize for Drama and the Outer Critics Circle Award for the play; it received other awards for the director and cast. In 2023, it won the Tony Award for Best Revival of a Play."
+  plot: "The play chronicles the adult lives of two African-American brothers as they cope with poverty, racism, work, women, and their troubled upbringings. Lincoln lives with Booth, his younger brother, after being thrown out by his wife. Booth reminds Lincoln that his presence was meant to be a temporary arrangement. But  Lincoln, who works at an arcade as a whiteface Abraham Lincoln impersonator, is their only source of income.\nWhile the work is honest, both brothers find it humiliating. Booth repeatedly attempts to persuade Lincoln to return to running games of three-card monte. Lincoln had sworn off the hustle after one of his crew had been shot dead, believing he would be next. Idolizing his brother's former glory, Booth aspires to become a three-card monte card sharp, frequently practicing the routine in his apartment, although his act is awkward; his own talent lies in shoplifting.\nBooth is preoccupied with a woman named Grace whom he tries to impress with shoplifted luxuries. He boasts to his brother about their relationship, but in truth she spurns his advances. Lincoln reveals that his wife Cookie had misread his depression as lack of interest in her, before she threw him out and slept with Booth. In the present, Lincoln is about to be laid off, replaced at his job by a wax model. Booth suggests that Lincoln save his job by vividly acting out Abraham Lincoln's death throes after the customers shoot him with the provided blank—an idea they rehearse before abandoning.\nThe brothers reflect on their past together: Their parents deserted them as teenagers. Each parent, before leaving with a new lover, left one brother $500 in cash, which they refer to as their \"inheritance\". Lincoln spent his; Booth saved and hid his, never even opening the stocking that held it.\nAfter losing his job at the arcade, Lincoln returns to three-card monte the next day and comes home exuberant. Meanwhile, Booth boasts that Grace has proposed marriage to him. Lincoln suggests that Booth find employment in order to keep Grace, calling his card shark abilities \"double left-handed.\" Insulted, Booth challenges him to a game of three-card monte. Lincoln leads him to believe that he can win, inducing Booth to wager his $500 inheritance on the game before beating him. Laughing, Lincoln explains that the conceit behind three-card monte is that the dealer always decides when he wins. Over Booth's protests, he tries to open the stocking containing the inheritance. An agitated Booth reveals that he had shot Grace. Lincoln attempts to return the inheritance, but Booth dares him to open it instead.\nAs Lincoln cuts the stocking, Booth brings a gun to Lincoln's neck and shoots him. Booth rants at his brother's corpse for mocking him and stealing his inheritance, before crumpling and sobbing over the dead body."
+  awards_text: "2001-2002 Obie Award, Performance (Wright) and Direction (Wolfe) (winners)\n\n2002 Pulitzer Prize for Drama\n2002 Outer Critics Circle Award, Outstanding Director of a Play (Wolfe)\n2001-2002 Outer Critics Circle Award, Outstanding John Glassner Award, Playwriting, Parks (winner)\n2001-2002 Outer Critics Circle Award, Outstanding Special Achievement Award. Wright (winner)\n2001-2002 Outer Critics Circle Award, Outstanding Special Achievement Award, Mos Def (winner)\n2002 Lucille Lortel Award, Outstanding Actor, Jeffrey Wright (nominee)\n2002 Drama Desk Award, Outstanding Play (nominee)\n2002 Drama Desk Award, Outstanding Actor, Jeffrey Wright (nominee)\n2002 Tony Award, Best Play (nominee)\n2002 Tony Award, Best Actor in Play (Wright) (nominee)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Topdog / Underdog
 
 *Original play · opened 07 April 2002 at the Ambassador Theatre, New York*
+
+## Summary
+
+Topdog/Underdog is a play by American playwright Suzan-Lori Parks that premiered in 2001 off-Broadway in New York City. The next year it opened on Broadway, at the Ambassador Theatre, where it played for several months. In 2002, Parks received the Pulitzer Prize for Drama and the Outer Critics Circle Award for the play; it received other awards for the director and cast. In 2023, it won the Tony Award for Best Revival of a Play.
 
 ## Run
 
@@ -34,17 +281,33 @@ sources:
 | Previewed from | — |
 | Closed | 2002-08-11 |
 | Performances | 144 |
-| Theatre | Ambassador Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| BooTh | Jeremiah W Birkett, Mos Def |
-| Lincoln | Jeffrey Wright, Kevin Jackson |
+| BooTh | Jeremiah W Birkett |
+| BooTh | Mos Def |
+| Lincoln | Jeffrey Wright |
+| Lincoln | Kevin Jackson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,6 +346,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Rick Steiger |
 | stage manager | Gwendolyn M Gilliam |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -91,17 +358,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 22 |
+| First report | 2002-03-17 |
+| Last report | 2002-08-11 |
+| Total gross | $5,405,007 |
+| Paid attendance | 121,725 |
+| Reported performances | 144 |
+| Average ticket | $44.40 |
+| Average capacity | 62.7% |
+| Best week | 2002-08-11 · $404,277 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play chronicles the adult lives of two African-American brothers as they cope with poverty, racism, work, women, and their troubled upbringings. Lincoln lives with Booth, his younger brother, after being thrown out by his wife. Booth reminds Lincoln that his presence was meant to be a temporary arrangement. But  Lincoln, who works at an arcade as a whiteface Abraham Lincoln impersonator, is their only source of income.
+While the work is honest, both brothers find it humiliating. Booth repeatedly attempts to persuade Lincoln to return to running games of three-card monte. Lincoln had sworn off the hustle after one of his crew had been shot dead, believing he would be next. Idolizing his brother's former glory, Booth aspires to become a three-card monte card sharp, frequently practicing the routine in his apartment, although his act is awkward; his own talent lies in shoplifting.
+Booth is preoccupied with a woman named Grace whom he tries to impress with shoplifted luxuries. He boasts to his brother about their relationship, but in truth she spurns his advances. Lincoln reveals that his wife Cookie had misread his depression as lack of interest in her, before she threw him out and slept with Booth. In the present, Lincoln is about to be laid off, replaced at his job by a wax model. Booth suggests that Lincoln save his job by vividly acting out Abraham Lincoln's death throes after the customers shoot him with the provided blank—an idea they rehearse before abandoning.
+The brothers reflect on their past together: Their parents deserted them as teenagers. Each parent, before leaving with a new lover, left one brother $500 in cash, which they refer to as their "inheritance". Lincoln spent his; Booth saved and hid his, never even opening the stocking that held it.
+After losing his job at the arcade, Lincoln returns to three-card monte the next day and comes home exuberant. Meanwhile, Booth boasts that Grace has proposed marriage to him. Lincoln suggests that Booth find employment in order to keep Grace, calling his card shark abilities "double left-handed." Insulted, Booth challenges him to a game of three-card monte. Lincoln leads him to believe that he can win, inducing Booth to wager his $500 inheritance on the game before beating him. Laughing, Lincoln explains that the conceit behind three-card monte is that the dealer always decides when he wins. Over Booth's protests, he tries to open the stocking containing the inheritance. An agitated Booth reveals that he had shot Grace. Lincoln attempts to return the inheritance, but Booth dares him to open it instead.
+As Lincoln cuts the stocking, Booth brings a gun to Lincoln's neck and shoots him. Booth rants at his brother's corpse for mocking him and stealing his inheritance, before crumpling and sobbing over the dead body.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Topdog/Underdog](https://en.wikipedia.org/wiki/Topdog/Underdog) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

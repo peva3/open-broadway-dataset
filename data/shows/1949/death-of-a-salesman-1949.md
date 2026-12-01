@@ -1,30 +1,241 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322755"
 title: "Death of a Salesman"
 slug: "death-of-a-salesman-1949"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1949-02-10"
-closing_date: "1950-11-18"
-preview_date: null
-performances: 742
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1949-02-10"
+  closing: "1950-11-18"
+counts:
+  previews: null
+  performances: 742
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1949-02-10"
+      end: "1950-11-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Howard Wagner"
+      performer: "Alan Hewitt"
+      person_id: "1839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary"
+      performer: "Ann Driscoll"
+      person_id: "5250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Biff"
+      performer: "Arthur Kennedy"
+      person_id: "7110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Happy"
+      performer: "Cameron Mitchell"
+      person_id: "14050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Forsythe"
+      performer: "Constance Ford"
+      person_id: "19554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernard"
+      performer: "Don Keefer"
+      person_id: "24005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Letta"
+      performer: "Hope Cameron"
+      person_id: "47226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charley"
+      performer: "Howard Smith"
+      person_id: "47541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willy Loman"
+      performer: "Lee J Cobb"
+      person_id: "65634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Linda"
+      performer: "Mildred Dunnock"
+      person_id: "79744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle Ben"
+      performer: "Thomas Chalmers"
+      person_id: "104395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanley"
+      performer: "Tom Pedi"
+      person_id: "105556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Woman"
+      performer: "Winifred Cushing"
+      person_id: "111945"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Alex North"
+      person_id: "2530"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Robert Simon"
+      person_id: "94818"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "costume designer"
+      name: "Julia Sze"
+      person_id: "61037"
+  producers:
+    - role: "producer"
+      name: "Walter Fried"
+      person_id: "109066"
+  crew:
+    - role: "production stage manager"
+      name: "Del Hughes"
+      person_id: "22821"
+    - role: "assistant stage manager"
+      name: "James Gregory"
+      person_id: "51581"
+    - role: "stage manager"
+      name: "Leonard Patrick"
+      person_id: "66432"
+  orchestra:
+    - instrument: "cello"
+      performer: "Abe Kessler"
+      person_id: "564"
+      chair: null
+    - instrument: "clarinet"
+      performer: "Louis Klein"
+      person_id: "69154"
+      chair: null
+    - instrument: "flute"
+      performer: "Victor Harris"
+      person_id: "107169"
+      chair: null
+    - instrument: "trumpet"
+      performer: "William Brooks"
+      person_id: "110304"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Death of a Salesman"
+  url: "https://en.wikipedia.org/wiki/Death_of_a_Salesman"
+  pageid: 156620
+  match_score: 9
+  summary: "Death of a Salesman is a 1949 stage play written by the American playwright Arthur Miller. The play premiered on Broadway on February 10, 1949, running for 742 performances. It is a two-act tragedy—the subtitle of the play is \"Certain Private Conversations in Two Acts and a Requiem\"—set in late 1940s Brooklyn and told through a montage of memories, dreams, and arguments of the protagonist Willy Loman, a traveling salesman who is despondent with his life and appears to be slipping into senility. The play addresses a variety of themes, such as the American Dream, the anatomy of truth, and infidelity. It won the 1949 Pulitzer Prize for Drama and Tony Award for Best Play. Since its premiere, the play has been revived on Broadway five times, winning an unprecedented four Tony Awards for Best Revival. It has been adapted for the cinema ten times. In 1999, New Yorker drama critic John Lahr said that with 11 million copies sold, it was \"probably the most successful modern play ever published.\""
+  plot: "The play takes place in 1949. The setting is the Loman home in Brooklyn, located amidst a typical row of urban apartment buildings."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Death of a Salesman
 
 *Original play · opened 10 February 1949 at the Morosco Theatre, New York*
+
+## Summary
+
+Death of a Salesman is a 1949 stage play written by the American playwright Arthur Miller. The play premiered on Broadway on February 10, 1949, running for 742 performances. It is a two-act tragedy—the subtitle of the play is "Certain Private Conversations in Two Acts and a Requiem"—set in late 1940s Brooklyn and told through a montage of memories, dreams, and arguments of the protagonist Willy Loman, a traveling salesman who is despondent with his life and appears to be slipping into senility. The play addresses a variety of themes, such as the American Dream, the anatomy of truth, and infidelity. It won the 1949 Pulitzer Prize for Drama and Tony Award for Best Play. Since its premiere, the play has been revived on Broadway five times, winning an unprecedented four Tony Awards for Best Revival. It has been adapted for the cinema ten times. In 1999, New Yorker drama critic John Lahr said that with 11 million copies sold, it was "probably the most successful modern play ever published."
 
 ## Run
 
@@ -34,8 +245,14 @@ sources:
 | Previewed from | — |
 | Closed | 1950-11-18 |
 | Performances | 742 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -55,7 +272,11 @@ sources:
 | Uncle Ben | Thomas Chalmers |
 | Willy Loman | Lee J Cobb |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -113,16 +334,33 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production assistant | Ethel Winant |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play takes place in 1949. The setting is the Loman home in Brooklyn, located amidst a typical row of urban apartment buildings.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Death of a Salesman](https://en.wikipedia.org/wiki/Death_of_a_Salesman) (CC BY-SA).

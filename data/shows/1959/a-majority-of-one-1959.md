@@ -1,30 +1,231 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322982"
 title: "A Majority of One"
 slug: "a-majority-of-one-1959"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1959-02-16"
-closing_date: "1960-06-25"
-preview_date: null
-performances: 556
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1959-02-16"
+  closing: "1960-06-25"
+counts:
+  previews: null
+  performances: 556
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1959-02-16"
+      end: "1960-06-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "House Boy"
+      performer: "Arsenio Trinidad"
+      person_id: "6771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Norcross"
+      performer: "Barnard Hughes"
+      person_id: "8451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Jacoby"
+      performer: "Berta Gersten"
+      person_id: "9948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Koichi Asano"
+      performer: "Cedric Hardwicke"
+      person_id: "15686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Norcross"
+      performer: "David Ford"
+      person_id: "21736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Jacoby"
+      performer: "Gertrude Berg"
+      person_id: "40171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Black"
+      performer: "Ina Balin"
+      person_id: "48196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ayako Asano"
+      performer: "Kanna Ishii"
+      person_id: "61736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Rubin"
+      performer: "Mae Questel"
+      person_id: "71571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "Marc Marno"
+      person_id: "72030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerome Black"
+      performer: "Michael Tolan"
+      person_id: "79233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noketi"
+      performer: "Sahomi Tachibana"
+      person_id: "97815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Passenger"
+      performer: "Selma Halpern"
+      person_id: "99237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tateshi"
+      performer: "Tsuruko Kobayashi"
+      person_id: "106286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant Girl"
+      performer: "Yasuko Adachi"
+      person_id: "112248"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "lighting designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers:
+    - role: "producer"
+      name: "Dore Schary"
+      person_id: "24571"
+    - role: "associate producer"
+      name: "Philip Langner"
+      person_id: "89766"
+  crew:
+    - role: "assistant stage manager"
+      name: "Arsenio Trinidad"
+      person_id: "6771"
+    - role: "stage manager"
+      name: "David Ford"
+      person_id: "21736"
+    - role: "production stage manager"
+      name: "Elliot Martin"
+      person_id: "30057"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "A Majority of One"
+  url: "https://en.wikipedia.org/wiki/A_Majority_of_One"
+  pageid: 11916826
+  match_score: 7
+  summary: "A Majority of One is a play by Leonard Spigelgass. The 1958-59 Broadway production was directed by Dore Schary and ran for three previews and 556 performances, with Gertrude Berg, Cedric Hardwicke, and Ina Balin."
+  plot: "The play is a comedy concerning racial prejudice involving Mrs. Jacoby, a Jewish widow from Brooklyn, New York, and Koichi Asano, a millionaire widower from Tokyo. Mrs. Jacoby is sailing to Japan with her daughter and foreign service officer son-in-law who is being posted to the U.S. Embassy in Tokyo. She still considers the country the enemy responsible for the death of her son during World War II, but her feelings change when she meets Mr. Asano on board the ship. When she advises her family of Mr. Asano's desire to court her, Mrs. Jacoby's daughter, whose loyalty is to her mother rather than her husband, objects to the possibility of an interracial marriage."
+  awards_text: "Tony Award for Best Actor in Play (Cedric Hardwicke, nominee)\nTony Award for Best Actress in a Play (Gertrude Berg, winner)\nTony Award for Best Scenic Design (Donald Oenslager, winner)\nTony Award for Best Direction (Dore Schary, nominee)\nTheatre World Award (Ina Balin, winner)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # A Majority of One
 
 *Original production · opened 16 February 1959 at the Shubert Theatre (Broadway), New York*
+
+## Summary
+
+A Majority of One is a play by Leonard Spigelgass. The 1958-59 Broadway production was directed by Dore Schary and ran for three previews and 556 performances, with Gertrude Berg, Cedric Hardwicke, and Ina Balin.
 
 ## Run
 
@@ -34,8 +235,14 @@ sources:
 | Previewed from | — |
 | Closed | 1960-06-25 |
 | Performances | 556 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,19 +250,33 @@ sources:
 | --- | --- |
 | Alice Black | Ina Balin |
 | Ayako Asano | Kanna Ishii |
-| Captain Norcross | Barnard Hughes, David Ford |
+| Captain Norcross | David Ford |
+| Captain Norcross | Barnard Hughes |
 | Eddie | Marc Marno |
 | House Boy | Arsenio Trinidad |
 | Jerome Black | Michael Tolan |
 | Koichi Asano | Cedric Hardwicke |
 | Lady Passenger | Selma Halpern |
-| Mrs. Jacoby | Berta Gersten, Gertrude Berg |
+| Mrs. Jacoby | Gertrude Berg |
+| Mrs. Jacoby | Berta Gersten |
 | Mrs. Rubin | Mae Questel |
 | Noketi | Sahomi Tachibana |
 | Servant Girl | Yasuko Adachi |
 | Tateshi | Tsuruko Kobayashi |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -83,6 +304,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Elliot Martin |
 | stage manager | David Ford |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -92,17 +317,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Leonard Spigelgass |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is a comedy concerning racial prejudice involving Mrs. Jacoby, a Jewish widow from Brooklyn, New York, and Koichi Asano, a millionaire widower from Tokyo. Mrs. Jacoby is sailing to Japan with her daughter and foreign service officer son-in-law who is being posted to the U.S. Embassy in Tokyo. She still considers the country the enemy responsible for the death of her son during World War II, but her feelings change when she meets Mr. Asano on board the ship. When she advises her family of Mr. Asano's desire to court her, Mrs. Jacoby's daughter, whose loyalty is to her mother rather than her husband, objects to the possibility of an interracial marriage.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Majority of One](https://en.wikipedia.org/wiki/A_Majority_of_One) (CC BY-SA).

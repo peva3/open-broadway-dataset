@@ -1,25 +1,223 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322160"
 title: "Heads or Tails"
 slug: "heads-or-tails-1947"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1947-05-02"
-closing_date: "1947-05-31"
-preview_date: null
-performances: 35
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1947-05-02"
+  closing: "1947-05-31"
+counts:
+  previews: null
+  performances: 35
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1947-05-02"
+      end: "1947-05-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mr. Green"
+      performer: "Anthony Gray"
+      person_id: "6173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Sheldon"
+      performer: "Audra Lindley"
+      person_id: "7580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senor Costamara"
+      performer: "Frank De Kova"
+      person_id: "35365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Jones"
+      performer: "Gregory Robbins"
+      person_id: "42003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Milford"
+      performer: "Jean Cobb"
+      person_id: "53483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philip McGill"
+      performer: "Jed Prouty"
+      person_id: "54131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernest Milford"
+      performer: "Joseph Graham"
+      person_id: "59624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burton Snead"
+      performer: "Joseph Silver"
+      person_id: "60018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Warren"
+      performer: "Lelah Tyler"
+      person_id: "65881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cornelius T. Sheldon"
+      performer: "Les Tremayne"
+      person_id: "66614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marion Gilmore"
+      performer: "Lucie Lancaster"
+      person_id: "69785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amy"
+      performer: "Lulu Belle Clarke"
+      person_id: "70189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McNulty"
+      performer: "Paul Lipson"
+      person_id: "87786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barney McGill"
+      performer: "Ralph Simone"
+      person_id: "91179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Humperdinck"
+      performer: "Richard Barron"
+      person_id: "92497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eric Petersen"
+      performer: "Werner Klemperer"
+      person_id: "109728"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Edward F Cline"
+      person_id: "27855"
+    - department: "design"
+      role: "costume designer"
+      name: "Alice Gibson"
+      person_id: "3279"
+    - department: "design"
+      role: "lighting designer"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+  producers:
+    - role: "producer"
+      name: "H J Lengsfelder"
+      person_id: "42628"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Heads or Tails
@@ -34,8 +232,14 @@ sources:
 | Previewed from | — |
 | Closed | 1947-05-31 |
 | Performances | 35 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -58,7 +262,15 @@ sources:
 | Philip McGill | Jed Prouty |
 | Senor Costamara | Frank De Kova |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,24 +292,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | H J Lengsfelder |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | H J Lengsfelder |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

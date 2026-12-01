@@ -1,30 +1,306 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322614"
 title: "My Sister Eileen"
 slug: "my-sister-eileen-1940"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1940-12-26"
-closing_date: "1943-01-16"
-preview_date: null
-performances: 864
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Biltmore Theatre"
-  city: "New York"
-  id: "5199"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1940-12-26"
+  closing: "1943-01-16"
+counts:
+  previews: null
+  performances: 864
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Biltmore Theatre"
+      city: "New York"
+      start: "1940-12-26"
+      end: "1943-01-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Future Admiral"
+      performer: "Alan Brixey"
+      person_id: "1772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cossack"
+      performer: "Benson Spring"
+      person_id: "9510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chic Clark"
+      performer: "Bruce MacFarlane"
+      person_id: "13212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Fletcher"
+      performer: "Charles Martin"
+      person_id: "16700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Sherwood"
+      performer: "Donald Foster"
+      person_id: "24242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Prospective Tenant"
+      performer: "Eda Heinemann"
+      person_id: "26664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Violet Shelton"
+      performer: "Effie Afton"
+      person_id: "28672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Street Arab"
+      performer: "Eric Roberts"
+      person_id: "31235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jensen"
+      performer: "George Cotton"
+      person_id: "38545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Wreck"
+      performer: "Gordon Jones"
+      person_id: "41301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Wade"
+      performer: "Helen Ray"
+      person_id: "45539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eileen Sherwood"
+      performer: "Jo Ann Sayers"
+      person_id: "55744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Wade"
+      performer: "Joan Tompkins"
+      person_id: "56042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Consul"
+      performer: "Joseph Kallini"
+      person_id: "59710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Future Admiral"
+      performer: "Mel Roberts"
+      person_id: "78021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Future Admiral"
+      performer: "Michael Ames"
+      person_id: "78416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Appolpolous"
+      performer: "Morris Carnovsky"
+      person_id: "81845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Future Admiral"
+      performer: "Paul Marion"
+      person_id: "87813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Future Admiral"
+      performer: "Paul Seymour"
+      person_id: "87978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Future Admiral"
+      performer: "Peter Knego"
+      person_id: "89275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Lippencott"
+      performer: "Richard Quine"
+      person_id: "93066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Street Arab"
+      performer: "Robert White"
+      person_id: "94991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth Sherwood"
+      performer: "Shirley Booth"
+      person_id: "99891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lonigan"
+      performer: "Tom Dillon"
+      person_id: "105357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Baker"
+      performer: "William Post Jr."
+      person_id: "111329"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "design"
+      role: "lighting designer"
+      name: "Al Alloy"
+      person_id: "1532"
+    - department: "design"
+      role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers:
+    - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+  crew:
+    - role: "stage manager"
+      name: "David Pardoll"
+      person_id: "22121"
+    - role: "general stage manager"
+      name: "Franklin Heller"
+      person_id: "36174"
+    - role: "assistant stage manager"
+      name: "Kurt Steinbart"
+      person_id: "64237"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "My Sister Eileen (play)"
+  url: "https://en.wikipedia.org/wiki/My_Sister_Eileen_%28play%29"
+  pageid: 24087218
+  match_score: 11
+  summary: "My Sister Eileen is an American comedy stage production, written by Joseph A. Fields and Jerome Chodorov, based on autobiographical short stories by Ruth McKenney. The stories were originally published in The New Yorker and then collected and published as the book My Sister Eileen in 1938.\nThe plot focuses on Ruth and Eileen Sherwood, sisters from Ohio who relocate to New York City in search of fame and fortune. Witty Ruth aspires to be a published writer, while pretty Eileen dreams of success as an actress. Their financial circumstances force them to rent a dingy basement studio apartment in a Greenwich Village building owned by Mr. Appopoulos, one of many colorful characters who cross their path.\nThe Broadway production, produced by Max Gordon and directed by George S. Kaufman, opened 26 December 1940 at the Biltmore Theatre. It transferred three times during its run of 864 performances: to the Martin Beck Theatre, opening 4 August 1942; to the Ritz Theatre, opening 23 November 1942; and to the Broadway Theatre, opening 13 December 1942.\nThe original cast included Shirley Booth as Ruth Sherwood, Jo Ann Sayers as Eileen Sherwood, Morris Carnovsky as Mr. Appopoulos, and Richard …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # My Sister Eileen
 
 *Original play · opened 26 December 1940 at the Biltmore Theatre, New York*
+
+## Summary
+
+My Sister Eileen is an American comedy stage production, written by Joseph A. Fields and Jerome Chodorov, based on autobiographical short stories by Ruth McKenney. The stories were originally published in The New Yorker and then collected and published as the book My Sister Eileen in 1938.
+The plot focuses on Ruth and Eileen Sherwood, sisters from Ohio who relocate to New York City in search of fame and fortune. Witty Ruth aspires to be a published writer, while pretty Eileen dreams of success as an actress. Their financial circumstances force them to rent a dingy basement studio apartment in a Greenwich Village building owned by Mr. Appopoulos, one of many colorful characters who cross their path.
+The Broadway production, produced by Max Gordon and directed by George S. Kaufman, opened 26 December 1940 at the Biltmore Theatre. It transferred three times during its run of 864 performances: to the Martin Beck Theatre, opening 4 August 1942; to the Ritz Theatre, opening 23 November 1942; and to the Broadway Theatre, opening 13 December 1942.
+The original cast included Shirley Booth as Ruth Sherwood, Jo Ann Sayers as Eileen Sherwood, Morris Carnovsky as Mr. Appopoulos, and Richard …
 
 ## Run
 
@@ -34,8 +310,14 @@ sources:
 | Previewed from | — |
 | Closed | 1943-01-16 |
 | Performances | 864 |
-| Theatre | Biltmore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Biltmore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,7 +331,12 @@ sources:
 | Cossack | Benson Spring |
 | Eileen Sherwood | Jo Ann Sayers |
 | Frank Lippencott | Richard Quine |
-| Future Admiral | Alan Brixey, Mel Roberts, Michael Ames, Paul Marion, Paul Seymour, Peter Knego |
+| Future Admiral | Alan Brixey |
+| Future Admiral | Mel Roberts |
+| Future Admiral | Michael Ames |
+| Future Admiral | Paul Marion |
+| Future Admiral | Paul Seymour |
+| Future Admiral | Peter Knego |
 | Helen Wade | Joan Tompkins |
 | Jensen | George Cotton |
 | Lonigan | Tom Dillon |
@@ -62,7 +349,15 @@ sources:
 | Violet Shelton | Effie Afton |
 | Walter Sherwood | Donald Foster |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -97,23 +392,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general stage manager | Franklin Heller |
 | stage manager | David Pardoll |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Joseph A Fields |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [My Sister Eileen (play)](https://en.wikipedia.org/wiki/My_Sister_Eileen_%28play%29) (CC BY-SA).

@@ -1,25 +1,181 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323876"
 title: "The Petition"
 slug: "the-petition-1986"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1986-04-24"
-closing_date: "1986-06-29"
-preview_date: null
-performances: 75
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1986-04-24"
+  closing: "1986-06-29"
+counts:
+  previews: null
+  performances: 75
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1986-04-24"
+      end: "1986-06-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "General Sir Edmund Milne"
+      performer: "Hume Cronyn"
+      person_id: "47793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Elizabeth Milne"
+      performer: "Jessica Tandy"
+      person_id: "55206"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Peter Hall"
+      person_id: "89204"
+    - department: "design"
+      role: "production designer"
+      name: "John Bury"
+      person_id: "57003"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+  crew:
+    - role: "stage manager"
+      name: "Amy Pell"
+      person_id: "4416"
+    - role: "production stage manager"
+      name: "William Dodds"
+      person_id: "110504"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1986-04-20"
+  last_week: "1986-06-29"
+  weeks: 11
+  total_gross: 883085
+  total_attendance: 48859
+  total_performances: 75
+  average_ticket: 18.07
+  average_capacity_pct: 71.3
+  best_week: "1986-06-29"
+  best_week_gross: 99673
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1986-04-20"
+      gross: 43262
+      attendance: 3086
+      capacity_pct: 63.89
+      performances: 0
+    - week: "1986-04-27"
+      gross: 81423
+      attendance: 4674
+      capacity_pct: 72.58
+      performances: 4
+    - week: "1986-05-04"
+      gross: 83025
+      attendance: 4644
+      capacity_pct: 72.11
+      performances: 8
+    - week: "1986-05-11"
+      gross: 88398
+      attendance: 4306
+      capacity_pct: 66.86
+      performances: 8
+    - week: "1986-05-18"
+      gross: 91697
+      attendance: 4582
+      capacity_pct: 71.15
+      performances: 8
+    - week: "1986-05-25"
+      gross: 91749
+      attendance: 4568
+      capacity_pct: 70.93
+      performances: 8
+    - week: "1986-06-01"
+      gross: 67857
+      attendance: 3497
+      capacity_pct: 54.3
+      performances: 8
+    - week: "1986-06-08"
+      gross: 84602
+      attendance: 4389
+      capacity_pct: 68.15
+      performances: 8
+    - week: "1986-06-15"
+      gross: 71113
+      attendance: 4466
+      capacity_pct: 79.25
+      performances: 7
+    - week: "1986-06-22"
+      gross: 80286
+      attendance: 4953
+      capacity_pct: 76.91
+      performances: 8
+    - week: "1986-06-29"
+      gross: 99673
+      attendance: 5694
+      capacity_pct: 88.42
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Petition
@@ -34,8 +190,14 @@ sources:
 | Previewed from | — |
 | Closed | 1986-06-29 |
 | Performances | 75 |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +206,15 @@ sources:
 | General Sir Edmund Milne | Hume Cronyn |
 | Lady Elizabeth Milne | Jessica Tandy |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -75,6 +245,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | William Dodds |
 | stage manager | Amy Pell |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -84,17 +258,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | speech consultant | Timothy Monich |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 1986-04-20 |
+| Last report | 1986-06-29 |
+| Total gross | $883,085 |
+| Paid attendance | 48,859 |
+| Reported performances | 75 |
+| Average ticket | $18.07 |
+| Average capacity | 71.3% |
+| Best week | 1986-06-29 · $99,673 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

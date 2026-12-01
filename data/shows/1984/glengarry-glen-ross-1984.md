@@ -1,30 +1,193 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11500"
 title: "Glengarry Glen Ross"
 slug: "glengarry-glen-ross-1984"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1984-03-25"
-closing_date: "1985-02-17"
-preview_date: null
-performances: 378
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1984-03-25"
+  closing: "1985-02-17"
+counts:
+  previews: null
+  performances: 378
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1984-03-25"
+      end: "1985-02-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Richard Roma"
+      performer: "Alfred Karl"
+      person_id: "2987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave Moss"
+      performer: "Chuck Stransky"
+      person_id: "18232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Williamson"
+      performer: "J T Walsh"
+      person_id: "49784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baylen"
+      performer: "Jack Wallace"
+      person_id: "50725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave Moss"
+      performer: "James Tolkan"
+      person_id: "52226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Roma"
+      performer: "Joe Mantegna"
+      person_id: "56399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Lingk"
+      performer: "Lane Smith"
+      person_id: "64574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Aaronow"
+      performer: "Mike Nussbaum"
+      person_id: "79626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shelly Levene"
+      performer: "Robert Prosky"
+      person_id: "94683"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Gregory Mosher"
+      person_id: "41996"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kevin Rigdon"
+      person_id: "63705"
+    - department: "design"
+      role: "scenic designer"
+      name: "Michael Merritt"
+      person_id: "78980"
+    - department: "design"
+      role: "costume designer"
+      name: "Nan Cibula"
+      person_id: "83350"
+  producers:
+    - role: "producer"
+      name: "Theatre"
+      person_id: "41224"
+  crew:
+    - role: "stage manager"
+      name: "Daniel Miller Morris"
+      person_id: "21010"
+    - role: "production stage manager"
+      name: "Joseph Drummond"
+      person_id: "59553"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Glengarry Glen Ross"
+  url: "https://en.wikipedia.org/wiki/Glengarry_Glen_Ross"
+  pageid: 589722
+  match_score: 9
+  summary: "Glengarry Glen Ross is a 1983 stage play written by the American playwright David Mamet. It is a two-act tragedy that depicts two days in the lives of four desperate Chicago real estate agents who are prepared to engage in any number of unethical, illegal acts—from lies and flattery to bribery, threats, intimidation, and burglary—to sell real estate to unwitting prospective buyers.\nGlengarry Glen Ross explores themes of capitalism, morality, and masculinity. The play's title comes from the two real estate developments frequently mentioned by the characters: Glengarry Highlands and Glen Ross Farms. The former is the prime real estate that all of the agents are trying to sell, while the latter was very lucrative for those who sold it several years ago. Glengarry Glen Ross premiered at the Cottesloe Theatre, the smallest house of London's National Theatre, on September 21, 1983. The production was directed by Bill Bryden and was acclaimed as a triumph of ensemble acting.\nGlengarry Glen Ross debuted on Broadway on March 25, 1984, at the John Golden Theatre, and closed on February 17, 1985, after 378 performances. Among its four nominations at the 38th Tony Awards, including Best Play …"
+  plot: "Setting: a Chinese restaurant\nScene 1: Shelly Levene tries to convince office manager John Williamson to give him some of \"the Glengarry leads\" (names and phone numbers of promising potential clients for expensive properties). Williamson is willing to sell some of the prime leads, but demands cash in advance. Levene cannot come up with the cash and must leave without any good leads to work with.\nScene 2: Dave Moss and George Aaronow hate the pressure management has put on them to succeed. Moss tells Aaronow that they need to strike back by stealing all the Glengarry leads and selling them to another real estate agency. Moss's plan would require Aaronow to break into the office, stage a burglary, and steal all the prime leads. Aaronow wants no part of the plan, but Moss intimidates him, claiming that he is already an accomplice simply by listening to Moss's pitch.\nScene 3: Ricky Roma delivers a monologue to James Lingk. Roma does not bring up the real estate he wants to sell to Lingk until the very end. Instead, Roma preys upon Lingk's insecurities, and his sense that he has never done anything adventurous with his life.\n\nSetting: a real estate sales office\nThe burglary is discovered. Williamson has summoned a police detective. Shelly Levene is happy, because he has finally sold a large plot of land to a couple named Nyborg. James Lingk enters the office, looking for Ricky Roma. Lingk's wife has ordered him to cancel the sales\ncontract he signed with Roma. Roma attempts to smooth-talk Lingk into not canceling the contract, informing Lingk that his check has not yet been brought to the bank; this begins to have its intended calming effect on Lingk, who is clearly agitated. Levene supports the ruse, but Williamson, thinking Lingk is worried about the safety of his check, accidentally ruins Roma's ploy when he tells Lingk that his check has just been deposited.  Lingk abruptly leaves, telling Roma he's sorry for letting him down.\nRoma is furious at Williamson, who has blown a big sale. Levene picks up where Roma left off, and begins insulting Williamson. Mid-rant, Levene accidentally reveals his knowledge that Williamson made up the claim about the check being cashed, information he could not have known unless he had been in Williamson's office. Williamson accuses Levene of robbing the office. Levene quickly folds and admits that he and Dave Moss were the thieves. Levene tries to bribe Williamson, offering half of his future sales. Williamson reveals that the Nyborg sale is worthless, as the couple is elderly, mentally ill, and just like talking to salesmen because they're so lonely. Levene asks why Williamson wants him turned in, and why he wouldn't give him the leads in the first place. Williamson simply states he doesn't like Levene, for the years of verbal abuse, and the old man's flippant nature.  Roma comes back from his interrogation and Williamson goes in the back room to speak with the detective. Alone with a devastated Levene, Roma proposes the two men work together. The door opens and the detective demands to speak with Levene, shoving him into the back room.\nRoma, unaware of Levene's fate, reveals his true intentions behind the partnership. Roma orders Williamson to not only continue to hand him the best leads, but to add half of Levene's commissions. Williamson tells Roma not to worry about it but Roma won't listen. (This exchange is omitted in both the published play script and film adaptation.) Aaronow enters the office, desperate to know if they found the perpetrators. Roma says no and heads out to the restaurant."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Glengarry Glen Ross
 
 *Original play · opened 25 March 1984 at the John Golden Theatre, New York*
+
+## Summary
+
+Glengarry Glen Ross is a 1983 stage play written by the American playwright David Mamet. It is a two-act tragedy that depicts two days in the lives of four desperate Chicago real estate agents who are prepared to engage in any number of unethical, illegal acts—from lies and flattery to bribery, threats, intimidation, and burglary—to sell real estate to unwitting prospective buyers.
+Glengarry Glen Ross explores themes of capitalism, morality, and masculinity. The play's title comes from the two real estate developments frequently mentioned by the characters: Glengarry Highlands and Glen Ross Farms. The former is the prime real estate that all of the agents are trying to sell, while the latter was very lucrative for those who sold it several years ago. Glengarry Glen Ross premiered at the Cottesloe Theatre, the smallest house of London's National Theatre, on September 21, 1983. The production was directed by Bill Bryden and was acclaimed as a triumph of ensemble acting.
+Glengarry Glen Ross debuted on Broadway on March 25, 1984, at the John Golden Theatre, and closed on February 17, 1985, after 378 performances. Among its four nominations at the 38th Tony Awards, including Best Play …
 
 ## Run
 
@@ -34,22 +197,38 @@ sources:
 | Previewed from | — |
 | Closed | 1985-02-17 |
 | Performances | 378 |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Baylen | Jack Wallace |
-| Dave Moss | Chuck Stransky, James Tolkan |
+| Dave Moss | Chuck Stransky |
+| Dave Moss | James Tolkan |
 | George Aaronow | Mike Nussbaum |
 | James Lingk | Lane Smith |
 | John Williamson | J T Walsh |
-| Richard Roma | Alfred Karl, Joe Mantegna |
+| Richard Roma | Alfred Karl |
+| Richard Roma | Joe Mantegna |
 | Shelly Levene | Robert Prosky |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,6 +262,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Joseph Drummond |
 | stage manager | Daniel Miller Morris |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -94,17 +277,43 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Setting: a Chinese restaurant
+Scene 1: Shelly Levene tries to convince office manager John Williamson to give him some of "the Glengarry leads" (names and phone numbers of promising potential clients for expensive properties). Williamson is willing to sell some of the prime leads, but demands cash in advance. Levene cannot come up with the cash and must leave without any good leads to work with.
+Scene 2: Dave Moss and George Aaronow hate the pressure management has put on them to succeed. Moss tells Aaronow that they need to strike back by stealing all the Glengarry leads and selling them to another real estate agency. Moss's plan would require Aaronow to break into the office, stage a burglary, and steal all the prime leads. Aaronow wants no part of the plan, but Moss intimidates him, claiming that he is already an accomplice simply by listening to Moss's pitch.
+Scene 3: Ricky Roma delivers a monologue to James Lingk. Roma does not bring up the real estate he wants to sell to Lingk until the very end. Instead, Roma preys upon Lingk's insecurities, and his sense that he has never done anything adventurous with his life.
+
+Setting: a real estate sales office
+The burglary is discovered. Williamson has summoned a police detective. Shelly Levene is happy, because he has finally sold a large plot of land to a couple named Nyborg. James Lingk enters the office, looking for Ricky Roma. Lingk's wife has ordered him to cancel the sales
+contract he signed with Roma. Roma attempts to smooth-talk Lingk into not canceling the contract, informing Lingk that his check has not yet been brought to the bank; this begins to have its intended calming effect on Lingk, who is clearly agitated. Levene supports the ruse, but Williamson, thinking Lingk is worried about the safety of his check, accidentally ruins Roma's ploy when he tells Lingk that his check has just been deposited.  Lingk abruptly leaves, telling Roma he's sorry for letting him down.
+Roma is furious at Williamson, who has blown a big sale. Levene picks up where Roma left off, and begins insulting Williamson. Mid-rant, Levene accidentally reveals his knowledge that Williamson made up the claim about the check being cashed, information he could not have known unless he had been in Williamson's office. Williamson accuses Levene of robbing the office. Levene quickly folds and admits that he and Dave Moss were the thieves. Levene tries to bribe Williamson, offering half of his future sales. Williamson reveals that the Nyborg sale is worthless, as the couple is elderly, mentally ill, and just like talking to salesmen because they're so lonely. Levene asks why Williamson wants him turned in, and why he wouldn't give him the leads in the first place. Williamson simply states he doesn't like Levene, for the years of verbal abuse, and the old man's flippant nature.  Roma comes back from his interrogation and Williamson goes in the back room to speak with the detective. Alone with a devastated Levene, Roma proposes the two men work together. The door opens and the detective demands to speak with Levene, shoving him into the back room.
+Roma, unaware of Levene's fate, reveals his true intentions behind the partnership. Roma orders Williamson to not only continue to hand him the best leads, but to add half of Levene's commissions. Williamson tells Roma not to worry about it but Roma won't listen. (This exchange is omitted in both the published play script and film adaptation.) Aaronow enters the office, desperate to know if they found the perpetrators. Roma says no and heads out to the restaurant.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Glengarry Glen Ross](https://en.wikipedia.org/wiki/Glengarry_Glen_Ross) (CC BY-SA).

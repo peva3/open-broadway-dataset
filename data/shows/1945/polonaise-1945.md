@@ -1,25 +1,556 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2473"
 title: "Polonaise"
 slug: "polonaise-1945"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1945-10-06"
-closing_date: null
-preview_date: null
-performances: 113
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Alvin Theatre"
-  city: "New York"
-  id: "6905"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1945-10-06"
+  closing: null
+counts:
+  previews: null
+  performances: 113
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1945-10-06"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Female Dancer"
+      performer: "Alicia Krug"
+      person_id: "3531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Singer"
+      performer: "Allen Bindler"
+      person_id: "3741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kollontaj"
+      performer: "Andrew Thurston"
+      person_id: "4807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Singer"
+      performer: "Ann Dennis"
+      person_id: "5244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Singer"
+      performer: "Arthur Lincoln"
+      person_id: "7148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Singer"
+      performer: "Barbara Barlow"
+      person_id: "8123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Dancer"
+      performer: "Bettye Durrence"
+      person_id: "10877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Dancer"
+      performer: "Brooks Jackson"
+      person_id: "13095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Margarita"
+      performer: "Candy Jones"
+      person_id: "14145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Dancer"
+      performer: "Dorothy Love"
+      person_id: "25243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Dancer"
+      performer: "Dorothy Scott"
+      person_id: "25385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Singer"
+      performer: "Eileen Ayers"
+      person_id: "28718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Potocki"
+      performer: "\"i\" Gary Green"
+      person_id: "37705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Boris Volfoff"
+      performer: "Harry Bannister"
+      person_id: "43743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Dancer"
+      performer: "Hilda Wagner"
+      person_id: "47035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Dancer"
+      performer: "Hubert Bland"
+      person_id: "47594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Stanislaus Augustus"
+      performer: "James MacColl"
+      person_id: "51846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Thaddeus Kosciusko"
+      performer: "Jan Kiepura"
+      person_id: "52402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Dancer"
+      performer: "Jane Collenette"
+      person_id: "52514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Singer"
+      performer: "Jean Cumming"
+      person_id: "53498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Dancer"
+      performer: "Jean Harris"
+      person_id: "53584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Singer"
+      performer: "Jeanette Weiss"
+      person_id: "53907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Singer"
+      performer: "Joan Bartels"
+      person_id: "55820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Ballerina"
+      performer: "Joan Collenette"
+      person_id: "55870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Adams"
+      performer: "John Schmidt"
+      person_id: "58518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Washington"
+      performer: "Josef Draper"
+      person_id: "59342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Singer"
+      performer: "Larry Beck"
+      person_id: "64644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priest"
+      performer: "Larry O'Dell"
+      person_id: "64764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Singer"
+      performer: "Leigh Hoffman"
+      person_id: "65805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peniatowski"
+      performer: "Lewis Appleton"
+      person_id: "66988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marisha"
+      performer: "Marta Eggerth"
+      person_id: "75024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Anna"
+      performer: "Martha Emma Watson"
+      person_id: "75073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blacksmith"
+      performer: "Martin Cooke"
+      person_id: "75235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Dancer"
+      performer: "Martin Kraft"
+      person_id: "75293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Hale"
+      performer: "Martin Lewis"
+      person_id: "75303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Dancer"
+      performer: "Martin Schneider"
+      person_id: "75353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Singer"
+      performer: "Mary McQuade"
+      person_id: "76099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Singer"
+      performer: "Mary Woodley"
+      person_id: "76349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Dancer"
+      performer: "May Block"
+      person_id: "77567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Singer"
+      performer: "Michael Vertzilous"
+      person_id: "79260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Singer"
+      performer: "Oakley Bailey"
+      person_id: "85638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Singer"
+      performer: "Oliver Boersma"
+      person_id: "85949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Singer"
+      performer: "Otto Simanek"
+      person_id: "86378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Dancer"
+      performer: "Pamela Kastner"
+      person_id: "86651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Singer"
+      performer: "Raynor Howell"
+      person_id: "91832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wladek"
+      performer: "Rem Olmsted"
+      person_id: "92099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Wacek Zapolski"
+      performer: "Rex Weber"
+      person_id: "92337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess Ludwika Zaleski"
+      performer: "Rose Inghram"
+      person_id: "96134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Dancer"
+      performer: "Ruth Riekman"
+      person_id: "97383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Dancer"
+      performer: "Ruthanna Mitchell"
+      person_id: "97505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Dancer"
+      performer: "Sergei Ismaeloff"
+      person_id: "99299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Dancer"
+      performer: "Shaun O'Brien"
+      person_id: "99573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Prince"
+      performer: "Shawn O'brien"
+      person_id: "99592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Lania"
+      performer: "Sherry Shadburne"
+      person_id: "99831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pianist"
+      performer: "Sidney Foster"
+      person_id: "100098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Tompkins"
+      performer: "Sidney Lawson"
+      person_id: "100121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Dancer"
+      performer: "Tangi Nicelli"
+      person_id: "103038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tecla"
+      performer: "Tania Riabouchinska"
+      person_id: "103045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Dancer"
+      performer: "Victor Duntiery"
+      person_id: "107152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Ballerina"
+      performer: "Virginia Barnes"
+      person_id: "107787"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "musical director"
+      name: "Ignace Strasfogel"
+      person_id: "48097"
+    - department: "music"
+      role: "choral director"
+      name: "Irving Landau"
+      person_id: "48774"
+    - department: "music"
+      role: "lyricist"
+      name: "John La Touche"
+      person_id: "57937"
+    - department: "direction"
+      role: "choreographer"
+      name: "David Lichine"
+      person_id: "21990"
+    - department: "direction"
+      role: "director"
+      name: "Stella Adler"
+      person_id: "101030"
+    - department: "design"
+      role: "scenic designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "costume designer"
+      name: "Mary Grant"
+      person_id: "75818"
+  producers:
+    - role: "producer (in association with)"
+      name: "Harry Bloomfield"
+      person_id: "43772"
+    - role: "producer"
+      name: "W Horace Schmidlapp"
+      person_id: "108480"
+  crew:
+    - role: "stage manager"
+      name: "Frank Hall"
+      person_id: "35527"
+    - role: "assistant stage manager"
+      name: "Mildred Sherman"
+      person_id: "79879"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Polonaise
@@ -34,8 +565,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 113 |
-| Theatre | Alvin Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,15 +582,47 @@ sources:
 | Captain Adams | John Schmidt |
 | Colonel Hale | Martin Lewis |
 | Countess Ludwika Zaleski | Rose Inghram |
-| Female Dancer | Alicia Krug, Bettye Durrence, Dorothy Love, Dorothy Scott, Hilda Wagner, Jane Collenette, Jean Harris, May Block, Pamela Kastner, Ruth Riekman, Ruthanna Mitchell |
-| Female Singer | Ann Dennis, Barbara Barlow, Eileen Ayers, Jean Cumming, Jeanette Weiss, Joan Bartels, Leigh Hoffman, Mary McQuade, Mary Woodley |
+| Female Dancer | Bettye Durrence |
+| Female Dancer | Dorothy Love |
+| Female Dancer | Dorothy Scott |
+| Female Dancer | Alicia Krug |
+| Female Dancer | Hilda Wagner |
+| Female Dancer | Jane Collenette |
+| Female Dancer | Jean Harris |
+| Female Dancer | May Block |
+| Female Dancer | Pamela Kastner |
+| Female Dancer | Ruth Riekman |
+| Female Dancer | Ruthanna Mitchell |
+| Female Singer | Eileen Ayers |
+| Female Singer | Ann Dennis |
+| Female Singer | Jean Cumming |
+| Female Singer | Jeanette Weiss |
+| Female Singer | Joan Bartels |
+| Female Singer | Leigh Hoffman |
+| Female Singer | Mary McQuade |
+| Female Singer | Mary Woodley |
+| Female Singer | Barbara Barlow |
 | General Boris Volfoff | Harry Bannister |
 | General Thaddeus Kosciusko | Jan Kiepura |
 | General Washington | Josef Draper |
 | King Stanislaus Augustus | James MacColl |
 | Kollontaj | Andrew Thurston |
-| Male Dancer | Brooks Jackson, Hubert Bland, Martin Kraft, Martin Schneider, Sergei Ismaeloff, Shaun O'Brien, Tangi Nicelli, Victor Duntiery |
-| Male Singer | Allen Bindler, Arthur Lincoln, Larry Beck, Michael Vertzilous, Oakley Bailey, Oliver Boersma, Otto Simanek, Raynor Howell |
+| Male Dancer | Tangi Nicelli |
+| Male Dancer | Victor Duntiery |
+| Male Dancer | Brooks Jackson |
+| Male Dancer | Hubert Bland |
+| Male Dancer | Martin Kraft |
+| Male Dancer | Martin Schneider |
+| Male Dancer | Sergei Ismaeloff |
+| Male Dancer | Shaun O'Brien |
+| Male Singer | Allen Bindler |
+| Male Singer | Larry Beck |
+| Male Singer | Arthur Lincoln |
+| Male Singer | Michael Vertzilous |
+| Male Singer | Oakley Bailey |
+| Male Singer | Oliver Boersma |
+| Male Singer | Otto Simanek |
+| Male Singer | Raynor Howell |
 | Marisha | Marta Eggerth |
 | Peniatowski | Lewis Appleton |
 | Pianist | Sidney Foster |
@@ -65,11 +634,16 @@ sources:
 | Private Tompkins | Sidney Lawson |
 | Sergeant Wacek Zapolski | Rex Weber |
 | Tecla | Tania Riabouchinska |
-| The Ballerina | Joan Collenette, Virginia Barnes |
+| The Ballerina | Virginia Barnes |
+| The Ballerina | Joan Collenette |
 | The Prince | Shawn O'brien |
 | Wladek | Rem Olmsted |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -110,24 +684,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Mildred Sherman |
 | stage manager | Frank Hall |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | source material (based on music) | Frédéric Chopin |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

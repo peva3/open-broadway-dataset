@@ -1,30 +1,216 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323259"
 title: "The Sunshine Boys"
 slug: "the-sunshine-boys-1972"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1972-12-20"
-closing_date: "1974-04-21"
-preview_date: null
-performances: 538
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1972-12-20"
+  closing: "1974-04-21"
+counts:
+  previews: null
+  performances: 538
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1972-12-20"
+      end: "1974-04-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Television Announcer"
+      performer: "Beatrice Tremaine"
+      person_id: "8905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al Lewis"
+      performer: "Clement Fowler"
+      person_id: "18962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Registered Nurse"
+      performer: "Cynthia Belgrave"
+      person_id: "20178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sketch Nurse"
+      performer: "Darlene Parks"
+      person_id: "21298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "George Rando"
+      person_id: "39291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willie Clark"
+      performer: "Jack Albertson"
+      person_id: "50041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "John Batiste"
+      person_id: "56862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sketch Nurse"
+      performer: "Lee Meredith"
+      person_id: "65670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Silverman"
+      performer: "Lewis J Stadlen"
+      person_id: "67033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Registered Nurse"
+      performer: "Minnie Gentry"
+      person_id: "80293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al Lewis"
+      performer: "Sam Levene"
+      person_id: "98139"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Alan Arkin"
+      person_id: "1751"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Theodore S Chapin"
+      person_id: "104188"
+    - department: "design"
+      role: "costume designer"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "hair designer"
+      name: "John Quaglia"
+      person_id: "58371"
+    - department: "design"
+      role: "scenic designer"
+      name: "Kert Lundell"
+      person_id: "63571"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "producer"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "producer (original producer)"
+      name: "Inc. Nancy Enterprises"
+      person_id: "83475"
+  crew:
+    - role: "assistant stage manager"
+      name: "James Bernardi"
+      person_id: "51218"
+    - role: "stage manager"
+      name: "Tom Porter"
+      person_id: "105566"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Sunshine Boys"
+  url: "https://en.wikipedia.org/wiki/The_Sunshine_Boys"
+  pageid: 163467
+  match_score: 9
+  summary: "The Sunshine Boys is an original two-act play written by Neil Simon that premiered December 20, 1972, on Broadway starring Jack Albertson as Willie Clark and Sam Levene as Al Lewis and later adapted for film and television."
+  plot: "The play's protagonists are Al Lewis and Willie Clark.  Lewis and Clark were once a successful vaudevillian comedy duo known as the Sunshine Boys.  During the later years of their 43-year run, animosity between the partners grew to the point where they ceased to speak with each other. Eleven years prior to the events of the play, Al retired from show business, leaving Willie struggling to keep his career afloat.\nWillie, now an old man struggling with memory loss, reluctantly accepts an offer from his nephew Ben, a talent agent, to reunite with Al for a CBS special on the history of comedy.  Willie and Al meet in Willie's apartment to rehearse their classic doctor and tax collector sketch.  The reunion gets off to a bad start, with the two getting into heated arguments over various aspects of the performance.  However, thanks to the urging of Al's daughter, the two decide to go through with the performance.\nWillie and Al's dress rehearsal at CBS' studio is derailed by Al's aggressive habit of poking Willie's chest with his index finger and spitting at him every time he says a word that has a \"T\" in it. One of the running gags in \"The Sunshine Boys\" involves Willie's resentment over having been constantly poked in the chest by his partner's all‐too‐emphatic forefinger in the course of their countless routines on stage. Willie cries, \"I had a black and blue hole in my chest. He gave me the finger for 43 years!\"  As Al walks off the stage in regret, Willie has a heart attack as a result of his agitated state.\nTwo weeks later, Willie is recovering under the care of a nurse.  Upon Ben's recommendation, he decides to move into an actors' retirement home in New Jersey.  Al, concerned about Willie's well-being, makes a visit. When the two talk, it is revealed that Al will be moving into the same home as Willie.\nNeil Simon was inspired by two venerable vaudeville teams. The longevity of \"Lewis and Clark\" was inspired by Smith and Dale who, unlike their theatrical counterparts, were inseparable lifelong friends. The undercurrent of backstage hostility between \"Lewis and Clark\" was inspired by the team of Gallagher and Shean, who were successful professionally but argumentative personally. Other sources say this is based on Weber and Fields."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Sunshine Boys
 
 *Original play · opened 20 December 1972 at the Broadhurst Theatre, New York*
+
+## Summary
+
+The Sunshine Boys is an original two-act play written by Neil Simon that premiered December 20, 1972, on Broadway starring Jack Albertson as Willie Clark and Sam Levene as Al Lewis and later adapted for film and television.
 
 ## Run
 
@@ -34,22 +220,40 @@ sources:
 | Previewed from | — |
 | Closed | 1974-04-21 |
 | Performances | 538 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Al Lewis | Clement Fowler, Sam Levene |
+| Al Lewis | Clement Fowler |
+| Al Lewis | Sam Levene |
 | Ben Silverman | Lewis J Stadlen |
-| Eddie | George Rando, John Batiste |
-| Registered Nurse | Cynthia Belgrave, Minnie Gentry |
-| Sketch Nurse | Darlene Parks, Lee Meredith |
+| Eddie | George Rando |
+| Eddie | John Batiste |
+| Registered Nurse | Cynthia Belgrave |
+| Registered Nurse | Minnie Gentry |
+| Sketch Nurse | Darlene Parks |
+| Sketch Nurse | Lee Meredith |
 | Television Announcer | Beatrice Tremaine |
 | Willie Clark | Jack Albertson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -84,6 +288,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | James Bernardi |
 | stage manager | Tom Porter |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -93,17 +301,38 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play's protagonists are Al Lewis and Willie Clark.  Lewis and Clark were once a successful vaudevillian comedy duo known as the Sunshine Boys.  During the later years of their 43-year run, animosity between the partners grew to the point where they ceased to speak with each other. Eleven years prior to the events of the play, Al retired from show business, leaving Willie struggling to keep his career afloat.
+Willie, now an old man struggling with memory loss, reluctantly accepts an offer from his nephew Ben, a talent agent, to reunite with Al for a CBS special on the history of comedy.  Willie and Al meet in Willie's apartment to rehearse their classic doctor and tax collector sketch.  The reunion gets off to a bad start, with the two getting into heated arguments over various aspects of the performance.  However, thanks to the urging of Al's daughter, the two decide to go through with the performance.
+Willie and Al's dress rehearsal at CBS' studio is derailed by Al's aggressive habit of poking Willie's chest with his index finger and spitting at him every time he says a word that has a "T" in it. One of the running gags in "The Sunshine Boys" involves Willie's resentment over having been constantly poked in the chest by his partner's all‐too‐emphatic forefinger in the course of their countless routines on stage. Willie cries, "I had a black and blue hole in my chest. He gave me the finger for 43 years!"  As Al walks off the stage in regret, Willie has a heart attack as a result of his agitated state.
+Two weeks later, Willie is recovering under the care of a nurse.  Upon Ben's recommendation, he decides to move into an actors' retirement home in New Jersey.  Al, concerned about Willie's well-being, makes a visit. When the two talk, it is revealed that Al will be moving into the same home as Willie.
+Neil Simon was inspired by two venerable vaudeville teams. The longevity of "Lewis and Clark" was inspired by Smith and Dale who, unlike their theatrical counterparts, were inseparable lifelong friends. The undercurrent of backstage hostility between "Lewis and Clark" was inspired by the team of Gallagher and Shean, who were successful professionally but argumentative personally. Other sources say this is based on Weber and Fields.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Sunshine Boys](https://en.wikipedia.org/wiki/The_Sunshine_Boys) (CC BY-SA).

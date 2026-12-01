@@ -1,30 +1,271 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311773"
 title: "A Walk in the Woods"
 slug: "a-walk-in-the-woods-1988"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1988-02-28"
-closing_date: "1988-06-26"
-preview_date: null
-performances: 137
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1988-02-28"
+  closing: "1988-06-26"
+counts:
+  previews: null
+  performances: 137
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1988-02-28"
+      end: "1988-06-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "John Honeyman"
+      performer: "Eric Booth"
+      person_id: "31118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrey Botvinnik"
+      performer: "Frederick Neumann"
+      person_id: "37003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrey Botvinnik"
+      performer: "Robert Prosky"
+      person_id: "94683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Honeyman"
+      performer: "Sam Waterston"
+      person_id: "98226"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Michael S Roth"
+      person_id: "79140"
+    - department: "direction"
+      role: "assistant director"
+      name: "Beverly Smith Dawson"
+      person_id: "10964"
+    - department: "direction"
+      role: "director"
+      name: "Des McAnuff"
+      person_id: "23162"
+    - department: "design"
+      role: "scenic designer"
+      name: "Bill Clarke"
+      person_id: "11078"
+    - department: "design"
+      role: "costume designer"
+      name: "Ellen V McCartney"
+      person_id: "30020"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Riddell"
+      person_id: "93084"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Susan A White"
+      person_id: "102020"
+    - department: "design"
+      role: "sound designer"
+      name: "Tom Clark"
+      person_id: "105334"
+  producers:
+    - role: "producer"
+      name: "Lucille Lortel"
+      person_id: "69913"
+    - role: "producer (in association with)"
+      name: "Yale Repertory Theatre"
+      person_id: "112215"
+  crew:
+    - role: "stage manager"
+      name: "Jim Woolley"
+      person_id: "55595"
+    - role: "production stage manager"
+      name: "Maureen F Gibson"
+      person_id: "77067"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1988-02-21"
+  last_week: "1988-06-26"
+  weeks: 19
+  total_gross: 1518484
+  total_attendance: 69295
+  total_performances: 137
+  average_ticket: 21.91
+  average_capacity_pct: 59.4
+  best_week: "1988-06-26"
+  best_week_gross: 110163
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1988-02-21"
+      gross: 57049
+      attendance: 4294
+      capacity_pct: 69.62
+      performances: 0
+    - week: "1988-02-28"
+      gross: 44416
+      attendance: 2450
+      capacity_pct: 39.72
+      performances: 1
+    - week: "1988-03-06"
+      gross: 48599
+      attendance: 2412
+      capacity_pct: 39.11
+      performances: 8
+    - week: "1988-03-13"
+      gross: 65237
+      attendance: 3876
+      capacity_pct: 62.84
+      performances: 8
+    - week: "1988-03-20"
+      gross: 87300
+      attendance: 3585
+      capacity_pct: 58.12
+      performances: 8
+    - week: "1988-03-27"
+      gross: 70101
+      attendance: 2898
+      capacity_pct: 46.98
+      performances: 8
+    - week: "1988-04-03"
+      gross: 69222
+      attendance: 2680
+      capacity_pct: 43.45
+      performances: 8
+    - week: "1988-04-10"
+      gross: 89830
+      attendance: 3759
+      capacity_pct: 60.94
+      performances: 8
+    - week: "1988-04-17"
+      gross: 69441
+      attendance: 2840
+      capacity_pct: 46.04
+      performances: 8
+    - week: "1988-04-24"
+      gross: 87424
+      attendance: 3392
+      capacity_pct: 59.63
+      performances: 8
+    - week: "1988-05-01"
+      gross: 87345
+      attendance: 3866
+      capacity_pct: 62.68
+      performances: 8
+    - week: "1988-05-08"
+      gross: 73833
+      attendance: 3665
+      capacity_pct: 59.42
+      performances: 8
+    - week: "1988-05-15"
+      gross: 89526
+      attendance: 4215
+      capacity_pct: 68.34
+      performances: 8
+    - week: "1988-05-22"
+      gross: 96207
+      attendance: 4584
+      capacity_pct: 74.32
+      performances: 8
+    - week: "1988-05-29"
+      gross: 101724
+      attendance: 4656
+      capacity_pct: 75.49
+      performances: 8
+    - week: "1988-06-05"
+      gross: 86700
+      attendance: 4182
+      capacity_pct: 67.8
+      performances: 8
+    - week: "1988-06-12"
+      gross: 101883
+      attendance: 4183
+      capacity_pct: 67.82
+      performances: 8
+    - week: "1988-06-19"
+      gross: 82484
+      attendance: 3362
+      capacity_pct: 54.51
+      performances: 8
+    - week: "1988-06-26"
+      gross: 110163
+      attendance: 4396
+      capacity_pct: 71.27
+      performances: 8
+wikipedia:
+  title: "A Walk in the Woods (play)"
+  url: "https://en.wikipedia.org/wiki/A_Walk_in_the_Woods_%28play%29"
+  pageid: 5910269
+  match_score: 10
+  summary: "A Walk in the Woods is a 1988 play by Lee Blessing. The play depicts the developing relationship between two arms limitation negotiators, one Russian and one American, over a year of negotiations."
+  plot: "Two arms negotiators stroll in the woods above Geneva, Switzerland, in the late summer, away from the glare of the negotiating table. They are a Soviet diplomat, Andrey Botvinnik, age 57, and John Honeyman, age 45, an American negotiator. The two men eventually develop a relationship, although their personalities differ. Botvinnik is friendly and enjoys American culture, Honeyman is formal and idealistic.\nNote: the play is suggested by a real-life incident, which occurred in 1982. \"Negotiators Paul H. Nitze and Yuli A. Kvitsinsky left the official Geneva sessions for an unofficial \"walk in the woods\" and achieved a breakthrough, soon rejected by their Governments.\""
+  awards_text: "The play was nominated for the 1988 Tony Award, Play and Actor in a Play (Prosky). Prosky won the 1988 Outer Critics Circle Award, Outstanding Actor in a Play.\nThe play was a finalist for the 1987 Pulitzer Prize for Drama.\nAlec Guinness was nominated for the 1988 Olivier Award, Actor of the Year in a New Play, and the play was nominated as the BBC Award for the Play of the Year"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # A Walk in the Woods
 
 *Original play · opened 28 February 1988 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+A Walk in the Woods is a 1988 play by Lee Blessing. The play depicts the developing relationship between two arms limitation negotiators, one Russian and one American, over a year of negotiations.
 
 ## Run
 
@@ -34,17 +275,29 @@ sources:
 | Previewed from | — |
 | Closed | 1988-06-26 |
 | Performances | 137 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Andrey Botvinnik | Frederick Neumann, Robert Prosky |
-| John Honeyman | Eric Booth, Sam Waterston |
+| Andrey Botvinnik | Frederick Neumann |
+| Andrey Botvinnik | Robert Prosky |
+| John Honeyman | Eric Booth |
+| John Honeyman | Sam Waterston |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -87,6 +340,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Maureen F Gibson |
 | stage manager | Jim Woolley |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,17 +355,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 19 |
+| First report | 1988-02-21 |
+| Last report | 1988-06-26 |
+| Total gross | $1,518,484 |
+| Paid attendance | 69,295 |
+| Reported performances | 137 |
+| Average ticket | $21.91 |
+| Average capacity | 59.4% |
+| Best week | 1988-06-26 · $110,163 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Two arms negotiators stroll in the woods above Geneva, Switzerland, in the late summer, away from the glare of the negotiating table. They are a Soviet diplomat, Andrey Botvinnik, age 57, and John Honeyman, age 45, an American negotiator. The two men eventually develop a relationship, although their personalities differ. Botvinnik is friendly and enjoys American culture, Honeyman is formal and idealistic.
+Note: the play is suggested by a real-life incident, which occurred in 1982. "Negotiators Paul H. Nitze and Yuli A. Kvitsinsky left the official Geneva sessions for an unofficial "walk in the woods" and achieved a breakthrough, soon rejected by their Governments."
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Walk in the Woods (play)](https://en.wikipedia.org/wiki/A_Walk_in_the_Woods_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

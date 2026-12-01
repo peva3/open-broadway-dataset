@@ -1,30 +1,538 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6929"
 title: "Rocky"
 slug: "rocky-2014"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2014-03-13"
-closing_date: "2014-08-17"
-preview_date: "2014-02-13"
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Winter Garden Theatre"
-  city: "New York"
-  id: "7070"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2014-02-13"
+  opening: "2014-03-13"
+  closing: "2014-08-17"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Winter Garden Theatre (Broadway)"
+      city: "New York"
+      start: "2014-03-13"
+      end: "2014-08-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Red Brady"
+      performer: "Adam Perry"
+      person_id: "814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "Adrian Aguilar"
+      person_id: "1150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rocky Balboa"
+      performer: "Andy Karl"
+      person_id: "4877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bradley Gibson"
+      person_id: "12613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mickey"
+      performer: "Dakin Matthews"
+      person_id: "20504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dan'yelle Williamson"
+      person_id: "20777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paulie"
+      performer: "Danny Mastrogiorgio"
+      person_id: "21191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miles Jergens"
+      performer: "David Andrew Macdonald"
+      person_id: "21496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gazzo"
+      performer: "Eric Anderson"
+      person_id: "31100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sugar Jackson"
+      performer: "James Brown III"
+      person_id: "51260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria"
+      performer: "Jennifer Mudge"
+      person_id: "54573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joanne"
+      performer: "Jenny Lee Stern"
+      person_id: "54662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buddy"
+      performer: "John Schiappa"
+      person_id: "58513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newscaster"
+      performer: "Jonathan Walker"
+      person_id: "59214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike"
+      performer: "Kevin Del+Aguila"
+      person_id: "63629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shirley"
+      performer: "Kristin Piro"
+      person_id: "64166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kid Rizzo"
+      performer: "Luis Salgado"
+      person_id: "70143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adrian"
+      performer: "Margo Seibert"
+      person_id: "72862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mark Zimmerman"
+      person_id: "74853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angie"
+      performer: "Michelle Aravena"
+      person_id: "79408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wysocki"
+      performer: "Ned Eisenberg"
+      person_id: "84039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dipper Riley"
+      performer: "Okieriete Onaodowan"
+      person_id: "85691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rocky Marciano"
+      performer: "Sam J Cahn"
+      person_id: "98112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Samantha Shafer"
+      person_id: "98255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apollo Girl"
+      performer: "Sasha Hutchings"
+      person_id: "98853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apollo Creed"
+      performer: "Terence Archie"
+      person_id: "103415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Linda McKenna"
+      performer: "Vasthy Mompoint"
+      person_id: "106747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boxer"
+      performer: "Vince Oddo"
+      person_id: "107384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Vincent Corazza"
+      person_id: "107405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apollo's Manager"
+      performer: "Wallace Smith"
+      person_id: "108853"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music director"
+      name: "Chris Fenwick"
+      person_id: "17703"
+    - department: "music"
+      role: "music supervisor"
+      name: "David Holcenberg"
+      person_id: "21853"
+    - department: "music"
+      role: "lyricist"
+      name: "Lynn Ahrens"
+      person_id: "70400"
+    - department: "music"
+      role: "orchestrations"
+      name: "Neil Douglas Reilly"
+      person_id: "84117"
+    - department: "music"
+      role: "composer"
+      name: "Stephen Flaherty"
+      person_id: "101263"
+    - department: "direction"
+      role: "director"
+      name: "Alex Timbers"
+      person_id: "2555"
+    - department: "direction"
+      role: "associate director"
+      name: "Ian Unterman"
+      person_id: "47965"
+    - department: "direction"
+      role: "assistant director"
+      name: "Lillian King"
+      person_id: "67432"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Marcos Santana"
+      person_id: "72215"
+    - department: "direction"
+      role: "associate fight choreographer"
+      name: "Patrick McCollum"
+      person_id: "87226"
+    - department: "direction"
+      role: "choreographer"
+      name: "Steven Hoggett"
+      person_id: "101660"
+    - department: "design"
+      role: "scenic designer"
+      name: "Chris Barreca"
+      person_id: "17673"
+    - department: "design"
+      role: "lighting designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "costume designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "wig and makeup design"
+      name: "Harold Mertens"
+      person_id: "43372"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+  producers:
+    - role: "executive producer"
+      name: "Adam Silberman"
+      person_id: "827"
+    - role: "producer"
+      name: "Cheryl Wiesenfeld"
+      person_id: "17520"
+    - role: "associate producer"
+      name: "Michael Hildebrandt"
+      person_id: "78764"
+  crew:
+    - role: "stage manager"
+      name: "Charles Underhill"
+      person_id: "17069"
+    - role: "assistant stage manager"
+      name: "Kelly Stillwell"
+      person_id: "63109"
+    - role: "production stage manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
+  orchestra:
+    - instrument: "producer (chairman, the shubert organization)"
+      performer: "Philip J Smith"
+      person_id: "89752"
+      chair: null
+    - instrument: "producer (president, the shubert organization)"
+      performer: "Robert E Wankel"
+      person_id: "94036"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2014-02-16"
+  last_week: "2014-08-17"
+  weeks: 27
+  total_gross: 19222100
+  total_attendance: 235400
+  total_performances: 180
+  average_ticket: 81.66
+  average_capacity_pct: 74.9
+  best_week: "2014-04-20"
+  best_week_gross: 1022747
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2014-02-16"
+      gross: 373672
+      attendance: 3905
+      capacity_pct: 84.97
+      performances: 0
+    - week: "2014-02-23"
+      gross: 642830
+      attendance: 8091
+      capacity_pct: 88.02
+      performances: 0
+    - week: "2014-03-02"
+      gross: 551300
+      attendance: 7890
+      capacity_pct: 73.57
+      performances: 0
+    - week: "2014-03-09"
+      gross: 635153
+      attendance: 9581
+      capacity_pct: 78.17
+      performances: 0
+    - week: "2014-03-16"
+      gross: 639757
+      attendance: 10182
+      capacity_pct: 83.08
+      performances: 4
+    - week: "2014-03-23"
+      gross: 799879
+      attendance: 9746
+      capacity_pct: 79.52
+      performances: 8
+    - week: "2014-03-30"
+      gross: 828848
+      attendance: 9178
+      capacity_pct: 75.68
+      performances: 8
+    - week: "2014-04-06"
+      gross: 753365
+      attendance: 8485
+      capacity_pct: 69.96
+      performances: 8
+    - week: "2014-04-13"
+      gross: 754394
+      attendance: 8773
+      capacity_pct: 72.34
+      performances: 8
+    - week: "2014-04-20"
+      gross: 1022747
+      attendance: 10654
+      capacity_pct: 87.85
+      performances: 8
+    - week: "2014-04-27"
+      gross: 783892
+      attendance: 8805
+      capacity_pct: 72.6
+      performances: 8
+    - week: "2014-05-04"
+      gross: 707891
+      attendance: 8051
+      capacity_pct: 66.38
+      performances: 8
+    - week: "2014-05-11"
+      gross: 741927
+      attendance: 8795
+      capacity_pct: 72.52
+      performances: 8
+    - week: "2014-05-18"
+      gross: 742525
+      attendance: 9098
+      capacity_pct: 75.02
+      performances: 8
+    - week: "2014-05-25"
+      gross: 719407
+      attendance: 8858
+      capacity_pct: 73.04
+      performances: 8
+    - week: "2014-06-01"
+      gross: 652931
+      attendance: 7654
+      capacity_pct: 63.11
+      performances: 8
+    - week: "2014-06-08"
+      gross: 617990
+      attendance: 7453
+      capacity_pct: 61.45
+      performances: 8
+    - week: "2014-06-15"
+      gross: 761451
+      attendance: 8629
+      capacity_pct: 71.15
+      performances: 8
+    - week: "2014-06-22"
+      gross: 719363
+      attendance: 8194
+      capacity_pct: 67.56
+      performances: 8
+    - week: "2014-06-29"
+      gross: 711332
+      attendance: 8244
+      capacity_pct: 67.97
+      performances: 8
+    - week: "2014-07-06"
+      gross: 625635
+      attendance: 9015
+      capacity_pct: 74.33
+      performances: 8
+    - week: "2014-07-13"
+      gross: 626984
+      attendance: 7693
+      capacity_pct: 63.43
+      performances: 8
+    - week: "2014-07-20"
+      gross: 674063
+      attendance: 8333
+      capacity_pct: 68.71
+      performances: 8
+    - week: "2014-07-27"
+      gross: 701805
+      attendance: 9278
+      capacity_pct: 76.5
+      performances: 8
+    - week: "2014-08-03"
+      gross: 767519
+      attendance: 10152
+      capacity_pct: 83.71
+      performances: 8
+    - week: "2014-08-10"
+      gross: 795275
+      attendance: 10308
+      capacity_pct: 84.99
+      performances: 8
+    - week: "2014-08-17"
+      gross: 870165
+      attendance: 10355
+      capacity_pct: 85.38
+      performances: 8
+wikipedia:
+  title: "Rocky the Musical"
+  url: "https://en.wikipedia.org/wiki/Rocky_the_Musical"
+  pageid: 40865189
+  match_score: 10
+  summary: "Rocky the Musical (originally Rocky: Das Musical)  is a 2012 musical with music by Stephen Flaherty, lyrics by Lynn Ahrens, and a book by Thomas Meehan and Sylvester Stallone, based on the 1976 film of the same name written by Stallone. The show held its world premiere in Hamburg in 2012 and opened on Broadway in 2014 at the Winter Garden Theatre."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Rocky
 
 *Original musical · opened 13 March 2014 at the Winter Garden Theatre (Broadway), New York*
+
+## Summary
+
+Rocky the Musical (originally Rocky: Das Musical)  is a 2012 musical with music by Stephen Flaherty, lyrics by Lynn Ahrens, and a book by Thomas Meehan and Sylvester Stallone, based on the 1976 film of the same name written by Stallone. The show held its world premiere in Hamburg in 2012 and opened on Broadway in 2014 at the Winter Garden Theatre.
 
 ## Run
 
@@ -34,8 +542,14 @@ sources:
 | Previewed from | 2014-02-13 |
 | Closed | 2014-08-17 |
 | Performances | unknown |
-| Theatre | Winter Garden Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Winter Garden Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,7 +573,11 @@ sources:
 | Miles Jergens | David Andrew Macdonald |
 | Newscaster | Jonathan Walker |
 | Paulie | Danny Mastrogiorgio |
-| Performer | Bradley Gibson, Dan'yelle Williamson, Mark Zimmerman, Samantha Shafer, Vincent Corazza |
+| Performer | Vincent Corazza |
+| Performer | Bradley Gibson |
+| Performer | Dan'yelle Williamson |
+| Performer | Mark Zimmerman |
+| Performer | Samantha Shafer |
 | Red Brady | Adam Perry |
 | Reporter | Adrian Aguilar |
 | Rocky Balboa | Andy Karl |
@@ -68,7 +586,11 @@ sources:
 | Sugar Jackson | James Brown III |
 | Wysocki | Ned Eisenberg |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -141,16 +663,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | video design | Dan Scully |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 27 |
+| First report | 2014-02-16 |
+| Last report | 2014-08-17 |
+| Total gross | $19,222,100 |
+| Paid attendance | 235,400 |
+| Reported performances | 180 |
+| Average ticket | $81.66 |
+| Average capacity | 74.9% |
+| Best week | 2014-04-20 · $1,022,747 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Rocky the Musical](https://en.wikipedia.org/wiki/Rocky_the_Musical) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

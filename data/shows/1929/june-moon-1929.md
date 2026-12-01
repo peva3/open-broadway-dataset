@@ -1,30 +1,200 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316345"
 title: "June Moon"
 slug: "june-moon-1929"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1929-10-09"
-closing_date: null
-preview_date: null
-performances: 273
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-10-09"
+  closing: null
+counts:
+  previews: null
+  performances: 273
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1929-10-09"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "A Man Named Brainard"
+      performer: "Emil Hoch"
+      person_id: "30589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goldie"
+      performer: "Florence D Rice"
+      person_id: "33996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Window Cleaner"
+      performer: "Frank Conlan"
+      person_id: "35316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Sears"
+      performer: "Frank Otto"
+      person_id: "35824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maxie"
+      performer: "Harry Rosenthal"
+      person_id: "44353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucille"
+      performer: "Jean Dixon"
+      person_id: "53521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eileen"
+      performer: "Lee Patrick"
+      person_id: "65699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Hart"
+      performer: "Leo Kennedy"
+      person_id: "66097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edna Baker"
+      performer: "Linda Watkins"
+      person_id: "67836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Rixey"
+      performer: "Margaret Lee"
+      person_id: "72519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred M. Stevens"
+      performer: "Norman Foster"
+      person_id: "85403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benny Fox"
+      performer: "Philip Loeb"
+      person_id: "89777"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Ring Lardner"
+      person_id: "93423"
+    - department: "direction"
+      role: "director (staging)"
+      name: "George S Kaufman"
+      person_id: "39348"
+  producers:
+    - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "June Moon"
+  url: "https://en.wikipedia.org/wiki/June_Moon"
+  pageid: 20713216
+  match_score: 4
+  summary: "June Moon is a play by George S. Kaufman and Ring Lardner. Based on the Lardner short story \"Some Like Them Cold,\" about a love affair that loses steam before it ever gets started, it includes songs with words and music by Lardner but is not considered a musical."
+  plot: "At the center of June Moon is Fred Stevens, a young aspiring lyricist who journeys from Schenectady to New York City, where he hopes to make a name for himself in the world of song publishing and night clubs. On the train, he meets dental assistant Edna Baker, and the two embark upon a friendship that evolves into love for her and fondness for him. While struggling to become a Tin Pan Alley notable, Fred takes a shine to his composer partner Paul's glamorous, gold-digging sister-in-law Eileen. The two men sell a song to a music publisher and it develops into a hit. Ultimately, revelations about Eileen's true character help return Fred to his senses and Edna, whom he realizes he truly loves."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # June Moon
 
 *Original play · opened 09 October 1929 at the Broadhurst Theatre, New York*
+
+## Summary
+
+June Moon is a play by George S. Kaufman and Ring Lardner. Based on the Lardner short story "Some Like Them Cold," about a love affair that loses steam before it ever gets started, it includes songs with words and music by Lardner but is not considered a musical.
 
 ## Run
 
@@ -34,8 +204,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 273 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -54,7 +230,11 @@ sources:
 | Mr. Hart | Leo Kennedy |
 | Paul Sears | Frank Otto |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -68,25 +248,58 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | George S Kaufman |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Sam H Harris |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+At the center of June Moon is Fred Stevens, a young aspiring lyricist who journeys from Schenectady to New York City, where he hopes to make a name for himself in the world of song publishing and night clubs. On the train, he meets dental assistant Edna Baker, and the two embark upon a friendship that evolves into love for her and fondness for him. While struggling to become a Tin Pan Alley notable, Fred takes a shine to his composer partner Paul's glamorous, gold-digging sister-in-law Eileen. The two men sell a song to a music publisher and it develops into a hit. Ultimately, revelations about Eileen's true character help return Fred to his senses and Edna, whom he realizes he truly loves.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [June Moon](https://en.wikipedia.org/wiki/June_Moon) (CC BY-SA).

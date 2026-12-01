@@ -1,30 +1,338 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324051"
 title: "Racing Demon"
 slug: "racing-demon-1995"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1995-11-20"
-closing_date: "1995-12-31"
-preview_date: null
-performances: 56
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1995-11-20"
+  closing: "1995-12-31"
+counts:
+  previews: null
+  performances: 56
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "1995-11-20"
+      end: "1995-12-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Synod Delegate"
+      performer: "Alison Sheehy"
+      person_id: "3607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Synod Delegate"
+      performer: "Angela Thornton"
+      person_id: "4992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Rev. Harry Henderson"
+      performer: "Brian Murray"
+      person_id: "12918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ewan Gilmour"
+      performer: "Denis O'Hare"
+      person_id: "22947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Rt. Rev. Charlie Allen"
+      performer: "George N Martin"
+      person_id: "39171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Server"
+      performer: "Ian Stuart"
+      person_id: "47959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Rt. Rev. Gilbert Heffernan"
+      performer: "John C Vennema"
+      person_id: "57051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy Adair"
+      performer: "John Curless"
+      person_id: "57198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Rev. Lionel Espy"
+      performer: "Josef Sommer"
+      person_id: "59351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heather Espy"
+      performer: "Kathleen Chalfant"
+      person_id: "62449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frances Parnell"
+      performer: "Kathryn Meisle"
+      person_id: "62662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Rev. Tony Ferris"
+      performer: "Michael Cumpsty"
+      person_id: "78564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stella Marr"
+      performer: "Patrice Johnson"
+      person_id: "86907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Rev. Donald \"Streaky\" Bacon"
+      performer: "Paul Giamatti"
+      person_id: "87638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Server"
+      performer: "Richard Clarke"
+      person_id: "92600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Robert Gomes"
+      person_id: "94159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Synod Delegate"
+      performer: "Terri Towns"
+      person_id: "103506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Synod Delegate"
+      performer: "Tom Bloom"
+      person_id: "105300"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "George Fenton"
+      person_id: "38714"
+    - department: "direction"
+      role: "assistant director"
+      name: "Christopher Wigle"
+      person_id: "18176"
+    - department: "direction"
+      role: "lct director of development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "director"
+      name: "Richard Eyre"
+      person_id: "92701"
+    - department: "direction"
+      role: "lct director of marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "design"
+      role: "hair designer"
+      name: "Angela Gari"
+      person_id: "4952"
+    - department: "design"
+      role: "scenic designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "lighting designer"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Michael Baldassari"
+      person_id: "78436"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "sound designer"
+      name: "Scott Myers"
+      person_id: "99030"
+    - department: "design"
+      role: "projection designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (by arrangement with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "lct production manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "stage manager"
+      name: "Susie Cordon"
+      person_id: "102263"
+    - role: "assistant stage manager"
+      name: "Thom Widmann"
+      person_id: "104316"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1995-11-12"
+  last_week: "1995-12-31"
+  weeks: 8
+  total_gross: 1160216
+  total_attendance: 47451
+  total_performances: 56
+  average_ticket: 24.45
+  average_capacity_pct: 70.2
+  best_week: "1995-12-31"
+  best_week_gross: 208269
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1995-11-12"
+      gross: 113592
+      attendance: 5798
+      capacity_pct: 68.63
+      performances: 0
+    - week: "1995-11-19"
+      gross: 124646
+      attendance: 6151
+      capacity_pct: 72.81
+      performances: 8
+    - week: "1995-11-26"
+      gross: 103880
+      attendance: 4082
+      capacity_pct: 48.32
+      performances: 8
+    - week: "1995-12-03"
+      gross: 159018
+      attendance: 6057
+      capacity_pct: 71.7
+      performances: 8
+    - week: "1995-12-10"
+      gross: 166378
+      attendance: 6793
+      capacity_pct: 80.41
+      performances: 8
+    - week: "1995-12-17"
+      gross: 165822
+      attendance: 7052
+      capacity_pct: 83.48
+      performances: 8
+    - week: "1995-12-24"
+      gross: 118611
+      attendance: 4721
+      capacity_pct: 55.88
+      performances: 8
+    - week: "1995-12-31"
+      gross: 208269
+      attendance: 6797
+      capacity_pct: 80.46
+      performances: 8
+wikipedia:
+  title: "Racing Demon (play)"
+  url: "https://en.wikipedia.org/wiki/Racing_Demon_%28play%29"
+  pageid: 4733977
+  match_score: 8
+  summary: "Racing Demon is a 1990 play by English playwright David Hare. Part of a trio of plays about British institutions, it focuses on the Church of England, and tackles issues such as gay ordination, and the role of evangelism in inner-city communities. The play debuted at the National Theatre, in London."
+  plot: null
+  awards_text: "1990 Laurence Olivier Award for Best New Play\n\n1996 Tony Award for Best Play"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Racing Demon
 
 *Original play · opened 20 November 1995 at the Vivian Beaumont Theatre, New York*
+
+## Summary
+
+Racing Demon is a 1990 play by English playwright David Hare. Part of a trio of plays about British institutions, it focuses on the Church of England, and tackles issues such as gay ordination, and the role of evangelism in inner-city communities. The play debuted at the National Theatre, in London.
 
 ## Run
 
@@ -34,8 +342,14 @@ sources:
 | Previewed from | — |
 | Closed | 1995-12-31 |
 | Performances | 56 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,9 +358,13 @@ sources:
 | Ewan Gilmour | Denis O'Hare |
 | Frances Parnell | Kathryn Meisle |
 | Heather Espy | Kathleen Chalfant |
-| Server | Ian Stuart, Richard Clarke |
+| Server | Ian Stuart |
+| Server | Richard Clarke |
 | Stella Marr | Patrice Johnson |
-| Synod Delegate | Alison Sheehy, Angela Thornton, Terri Towns, Tom Bloom |
+| Synod Delegate | Terri Towns |
+| Synod Delegate | Tom Bloom |
+| Synod Delegate | Alison Sheehy |
+| Synod Delegate | Angela Thornton |
 | The Rev. Donald "Streaky" Bacon | Paul Giamatti |
 | The Rev. Harry Henderson | Brian Murray |
 | The Rev. Lionel Espy | Josef Sommer |
@@ -56,7 +374,11 @@ sources:
 | Tommy Adair | John Curless |
 | Waiter | Robert Gomes |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -106,6 +428,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | lct production manager | Jeff Hamlin |
 | stage manager | Susie Cordon |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -115,17 +441,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | David Hare |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 8 |
+| First report | 1995-11-12 |
+| Last report | 1995-12-31 |
+| Total gross | $1,160,216 |
+| Paid attendance | 47,451 |
+| Reported performances | 56 |
+| Average ticket | $24.45 |
+| Average capacity | 70.2% |
+| Best week | 1995-12-31 · $208,269 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Racing Demon (play)](https://en.wikipedia.org/wiki/Racing_Demon_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

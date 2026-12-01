@@ -1,30 +1,240 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323768"
 title: "The Dresser"
 slug: "the-dresser-1981"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1981-11-09"
-closing_date: "1982-05-01"
-preview_date: null
-performances: 200
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1981-11-09"
+  closing: "1982-05-01"
+counts:
+  previews: null
+  performances: 200
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "1981-11-09"
+      end: "1982-05-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Oxenby"
+      performer: "Don McAllen Leslie"
+      person_id: "24035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geoffrey"
+      performer: "Douglas Seale"
+      person_id: "25744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Electrician"
+      performer: "Geoff Garland"
+      person_id: "38168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kent"
+      performer: "Jeffrey Alan Chandler"
+      person_id: "54267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albany"
+      performer: "Jerome Collamore"
+      person_id: "54788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloucester"
+      performer: "Leslie Barrett"
+      person_id: "66651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irene"
+      performer: "Lisabeth Bartlett"
+      person_id: "68068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madge"
+      performer: "Marge Redmond"
+      person_id: "72754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir"
+      performer: "Michael Egan"
+      person_id: "78628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irene"
+      performer: "Michelle Seyler"
+      person_id: "79451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir"
+      performer: "Paul Rogers"
+      person_id: "87951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Her Ladyship"
+      performer: "Rachel Gurney"
+      person_id: "90842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Knight 2"
+      performer: "Richard Frank"
+      person_id: "92730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norman"
+      performer: "Tom Courtenay"
+      person_id: "105338"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Michael Elliott"
+      person_id: "78631"
+    - department: "design"
+      role: "lighting designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "special effects designer"
+      name: "Chic Silber"
+      person_id: "17592"
+    - department: "design"
+      role: "sound designer"
+      name: "Ian Gibson"
+      person_id: "47917"
+    - department: "design"
+      role: "scenic designer"
+      name: "Laurie Dennett"
+      person_id: "65180"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "costume designer"
+      name: "Stephen Doncaster"
+      person_id: "101247"
+  producers:
+    - role: "producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+  crew:
+    - role: "stage manager"
+      name: "Arlene Grayson"
+      person_id: "6573"
+    - role: "production stage manager"
+      name: "Steve Beckler"
+      person_id: "101480"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Dresser"
+  url: "https://en.wikipedia.org/wiki/The_Dresser"
+  pageid: 50788080
+  match_score: 7
+  summary: "The Dresser is a 1980 West End and Broadway play by Ronald Harwood, which tells the story of an aging actor's personal assistant, who struggles to keep his charge's life together.\nHarwood based the play on his experiences as dresser to English Shakespearean actor-manager Sir Donald Wolfit, who is the model for the character \"Sir\" in the play."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Dresser
 
 *Original play · opened 09 November 1981 at the Brooks Atkinson Theatre, New York*
+
+## Summary
+
+The Dresser is a 1980 West End and Broadway play by Ronald Harwood, which tells the story of an aging actor's personal assistant, who struggles to keep his charge's life together.
+Harwood based the play on his experiences as dresser to English Shakespearean actor-manager Sir Donald Wolfit, who is the model for the character "Sir" in the play.
 
 ## Run
 
@@ -34,8 +244,14 @@ sources:
 | Previewed from | — |
 | Closed | 1982-05-01 |
 | Performances | 200 |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,15 +262,25 @@ sources:
 | Geoffrey | Douglas Seale |
 | Gloucester | Leslie Barrett |
 | Her Ladyship | Rachel Gurney |
-| Irene | Lisabeth Bartlett, Michelle Seyler |
+| Irene | Lisabeth Bartlett |
+| Irene | Michelle Seyler |
 | Kent | Jeffrey Alan Chandler |
 | Knight 2 | Richard Frank |
 | Madge | Marge Redmond |
 | Norman | Tom Courtenay |
 | Oxenby | Don McAllen Leslie |
-| Sir | Michael Egan, Paul Rogers |
+| Sir | Michael Egan |
+| Sir | Paul Rogers |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -91,6 +317,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Steve Beckler |
 | stage manager | Arlene Grayson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -100,17 +330,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production coordinator | Brent Peek |
 | theatre owner / operator | The Nederlander Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Dresser](https://en.wikipedia.org/wiki/The_Dresser) (CC BY-SA).

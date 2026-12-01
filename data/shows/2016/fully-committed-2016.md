@@ -1,25 +1,212 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-331467"
 title: "Fully Committed"
 slug: "fully-committed-2016"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "2016-04-25"
-closing_date: "2016-07-31"
-preview_date: "2016-04-02"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2016-04-02"
+  opening: "2016-04-25"
+  closing: "2016-07-31"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "2016-04-25"
+      end: "2016-07-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sam... and 39 others"
+      performer: "Jesse Tyler Ferguson"
+      person_id: "55132"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Jason Moore"
+      person_id: "53166"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "scenic designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "sound designer"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "costume designer"
+      name: "Sarah Laux"
+      person_id: "98756"
+  producers:
+    - role: "producer"
+      name: "Barbara Whitman"
+      person_id: "8419"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2016-04-03"
+  last_week: "2016-07-31"
+  weeks: 18
+  total_gross: 7068649
+  total_attendance: 93227
+  total_performances: 112
+  average_ticket: 75.82
+  average_capacity_pct: 73.0
+  best_week: "2016-07-24"
+  best_week_gross: 471574
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2016-04-03"
+      gross: 210547
+      attendance: 2809
+      capacity_pct: 76.83
+      performances: 0
+    - week: "2016-04-10"
+      gross: 386498
+      attendance: 5372
+      capacity_pct: 73.47
+      performances: 0
+    - week: "2016-04-17"
+      gross: 387494
+      attendance: 5137
+      capacity_pct: 70.25
+      performances: 0
+    - week: "2016-04-24"
+      gross: 364745
+      attendance: 5934
+      capacity_pct: 81.15
+      performances: 0
+    - week: "2016-05-01"
+      gross: 377270
+      attendance: 5606
+      capacity_pct: 76.67
+      performances: 8
+    - week: "2016-05-08"
+      gross: 385641
+      attendance: 4995
+      capacity_pct: 68.31
+      performances: 8
+    - week: "2016-05-15"
+      gross: 419040
+      attendance: 5239
+      capacity_pct: 71.65
+      performances: 8
+    - week: "2016-05-22"
+      gross: 426562
+      attendance: 5321
+      capacity_pct: 72.77
+      performances: 8
+    - week: "2016-05-29"
+      gross: 371653
+      attendance: 4819
+      capacity_pct: 65.91
+      performances: 8
+    - week: "2016-06-05"
+      gross: 343091
+      attendance: 4545
+      capacity_pct: 62.16
+      performances: 8
+    - week: "2016-06-12"
+      gross: 370368
+      attendance: 5009
+      capacity_pct: 68.5
+      performances: 8
+    - week: "2016-06-19"
+      gross: 417307
+      attendance: 5134
+      capacity_pct: 70.21
+      performances: 8
+    - week: "2016-06-26"
+      gross: 426532
+      attendance: 5381
+      capacity_pct: 73.59
+      performances: 8
+    - week: "2016-07-03"
+      gross: 430790
+      attendance: 5743
+      capacity_pct: 78.54
+      performances: 8
+    - week: "2016-07-10"
+      gross: 395188
+      attendance: 4959
+      capacity_pct: 67.82
+      performances: 8
+    - week: "2016-07-17"
+      gross: 415766
+      attendance: 5245
+      capacity_pct: 71.73
+      performances: 8
+    - week: "2016-07-24"
+      gross: 471574
+      attendance: 5774
+      capacity_pct: 78.97
+      performances: 8
+    - week: "2016-07-31"
+      gross: 468583
+      attendance: 6205
+      capacity_pct: 84.86
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Fully Committed
@@ -34,8 +221,14 @@ sources:
 | Previewed from | 2016-04-02 |
 | Closed | 2016-07-31 |
 | Performances | unknown |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +236,15 @@ sources:
 | --- | --- |
 | Sam... and 39 others | Jesse Tyler Ferguson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -67,6 +268,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general manager | 321 Theatrical Management |
 | producer | Barbara Whitman |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -74,18 +283,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | original music | Jeff Richmond |
 | playwright | Becky Mode |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 18 |
+| First report | 2016-04-03 |
+| Last report | 2016-07-31 |
+| Total gross | $7,068,649 |
+| Paid attendance | 93,227 |
+| Reported performances | 112 |
+| Average ticket | $75.82 |
+| Average capacity | 73.0% |
+| Best week | 2016-07-24 · $471,574 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

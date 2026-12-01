@@ -1,30 +1,240 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324435"
 title: "Bus Stop"
 slug: "bus-stop-1996"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1996-02-22"
-closing_date: "1996-03-17"
-preview_date: null
-performances: 29
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Circle in the Square"
-  city: "New York"
-  id: "5230"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1996-02-22"
+  closing: "1996-03-17"
+counts:
+  previews: null
+  performances: 29
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Circle in the Square (Broadway)"
+      city: "New York"
+      start: "1996-02-22"
+      end: "1996-03-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Bo Decker"
+      performer: "Billy Crudup"
+      person_id: "11488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Catherine Campbell"
+      person_id: "15331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace Hoylard"
+      performer: "Kelly Bishop"
+      person_id: "63072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virgil Blessing"
+      performer: "Larry Pine"
+      person_id: "64772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cherie"
+      performer: "Mary Louise Parker"
+      person_id: "76018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl"
+      performer: "Michael Cullen"
+      person_id: "78561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elma Duckworth"
+      performer: "Patricia Dunnock"
+      person_id: "86972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Gerald Lyman"
+      performer: "Ron Perlman"
+      person_id: "95672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Will Masters"
+      performer: "Scott Sowers"
+      person_id: "99063"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "fight director"
+      name: "B H Barry"
+      person_id: "7920"
+    - department: "direction"
+      role: "director"
+      name: "Josephine Abady"
+      person_id: "60127"
+    - department: "design"
+      role: "lighting designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "scenic designer"
+      name: "Hugh Landwehr"
+      person_id: "47695"
+    - department: "design"
+      role: "costume designer"
+      name: "Linda Fisher"
+      person_id: "67744"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "sound designer"
+      name: "Tom Gould"
+      person_id: "105413"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "Frank Marino"
+      person_id: "35723"
+    - role: "stage manager"
+      name: "\"i\" Robert Bennett"
+      person_id: "93760"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1996-02-04"
+  last_week: "1996-03-17"
+  weeks: 7
+  total_gross: 589888
+  total_attendance: 28672
+  total_performances: 29
+  average_ticket: 20.57
+  average_capacity_pct: 77.2
+  best_week: "1996-03-17"
+  best_week_gross: 109821
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1996-02-04"
+      gross: 19782
+      attendance: 830
+      capacity_pct: 57.56
+      performances: 0
+    - week: "1996-02-11"
+      gross: 80000
+      attendance: 4000
+      capacity_pct: 69.35
+      performances: 0
+    - week: "1996-02-18"
+      gross: 100181
+      attendance: 4369
+      capacity_pct: 75.75
+      performances: 0
+    - week: "1996-02-25"
+      gross: 96254
+      attendance: 4425
+      capacity_pct: 76.72
+      performances: 5
+    - week: "1996-03-03"
+      gross: 91120
+      attendance: 4927
+      capacity_pct: 85.42
+      performances: 8
+    - week: "1996-03-10"
+      gross: 92730
+      attendance: 4798
+      capacity_pct: 83.18
+      performances: 8
+    - week: "1996-03-17"
+      gross: 109821
+      attendance: 5323
+      capacity_pct: 92.29
+      performances: 8
+wikipedia:
+  title: "Bus Stop (play)"
+  url: "https://en.wikipedia.org/wiki/Bus_Stop_%28play%29"
+  pageid: 5785921
+  match_score: 11
+  summary: "Bus Stop  is a 1955 play by American playwright William Inge. Produced on Broadway, it was nominated for four Tony Awards in 1956. It received major revivals in the United States and United Kingdom in 2010 and 2011.\nBus Stop was adapted as a 1956 film of the same name, directed by Joshua Logan and starring Marilyn Monroe and Don Murray; none of the original Broadway cast repeated their roles for the film. The play was also adapted as a 26-episode TV series which aired on ABC from 1961–1962. A special theater production broadcast from the Claremont Theater in California was aired in 1982 on HBO."
+  plot: "The play is set in a diner about 25 miles west of Kansas City in early March 1955. A freak snowstorm has halted the bus, and the eight characters (five on the bus) have a weather-enforced layover in the diner from approximately 1 am to 5 am. Romantic or quasi-romantic relationships include Grace and Carl, Professor Lyman and Elma, and Cherie and Bo. Virgil and Will are the older authority figures outside the relationships."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Bus Stop
 
 *Revival play · opened 22 February 1996 at the Circle in the Square (Broadway), New York*
+
+## Summary
+
+Bus Stop  is a 1955 play by American playwright William Inge. Produced on Broadway, it was nominated for four Tony Awards in 1956. It received major revivals in the United States and United Kingdom in 2010 and 2011.
+Bus Stop was adapted as a 1956 film of the same name, directed by Joshua Logan and starring Marilyn Monroe and Don Murray; none of the original Broadway cast repeated their roles for the film. The play was also adapted as a 26-episode TV series which aired on ABC from 1961–1962. A special theater production broadcast from the Claremont Theater in California was aired in 1982 on HBO.
 
 ## Run
 
@@ -34,8 +244,14 @@ sources:
 | Previewed from | — |
 | Closed | 1996-03-17 |
 | Performances | 29 |
-| Theatre | Circle in the Square (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Circle in the Square (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +267,15 @@ sources:
 | Virgil Blessing | Larry Pine |
 | Will Masters | Scott Sowers |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,6 +311,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Frank Marino |
 | stage manager | "i" Robert Bennett |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -94,17 +322,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | dialect coach | KC Ligon |
 | playwright | William Inge |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 1996-02-04 |
+| Last report | 1996-03-17 |
+| Total gross | $589,888 |
+| Paid attendance | 28,672 |
+| Reported performances | 29 |
+| Average ticket | $20.57 |
+| Average capacity | 77.2% |
+| Best week | 1996-03-17 · $109,821 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is set in a diner about 25 miles west of Kansas City in early March 1955. A freak snowstorm has halted the bus, and the eight characters (five on the bus) have a weather-enforced layover in the diner from approximately 1 am to 5 am. Romantic or quasi-romantic relationships include Grace and Carl, Professor Lyman and Elma, and Cherie and Bo. Virgil and Will are the older authority figures outside the relationships.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Bus Stop (play)](https://en.wikipedia.org/wiki/Bus_Stop_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

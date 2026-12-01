@@ -1,30 +1,739 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11348"
 title: "August: Osage County"
 slug: "august-osage-county-2007"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2007-12-04"
-closing_date: "2009-06-28"
-preview_date: null
-performances: 0
-intermissions: 2
-run_minutes: null
-theatre:
-  name: "Imperial Theatre"
-  city: "New York"
-  id: "5042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2007-12-04"
+  closing: "2009-06-28"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 2
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Imperial Theatre (Broadway)"
+      city: "New York"
+      start: "2007-12-04"
+      end: "2009-06-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Aaron Serotsky"
+      person_id: "501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara Fordham"
+      performer: "Amy Morton"
+      person_id: "4409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve Heidebrecht"
+      performer: "Brian Kerwin"
+      person_id: "12889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Violet Weston"
+      performer: "Deanna Dunagan"
+      person_id: "22615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karen Weston"
+      performer: "Dee Pelletier"
+      person_id: "22772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beverly Weston"
+      performer: "Dennis Letts"
+      person_id: "23048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Aiken"
+      performer: "Francis Guinan"
+      person_id: "35014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Charles"
+      performer: "Ian Barford"
+      person_id: "47897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve Heidebrecht"
+      performer: "Jay Patterson"
+      person_id: "53333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Fordham"
+      performer: "Jeff Perry"
+      person_id: "54212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnna Monevata"
+      performer: "Kimberly Guerrero"
+      person_id: "63849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnna Monevata"
+      performer: "Kristina Valada Viars"
+      person_id: "64177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jean Fordham"
+      performer: "Madeleine Martin"
+      person_id: "71267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karen Weston"
+      performer: "Mariann Mayberry"
+      person_id: "73265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jean Fordham"
+      performer: "Molly Ranson"
+      person_id: "81561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Aiken"
+      performer: "Munson Hicks"
+      person_id: "82882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mattie Fae Aiken"
+      performer: "Rondi Reed"
+      person_id: "95835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivy Weston"
+      performer: "Sally Murphy"
+      person_id: "97961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Violet Weston"
+      performer: "Susanne Marley"
+      person_id: "102249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff Deon Gilbeau"
+      performer: "Troy West"
+      person_id: "106234"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (original music)"
+      name: "David Singer"
+      person_id: "22292"
+    - department: "direction"
+      role: "director"
+      name: "Anna D Shapiro"
+      person_id: "5528"
+    - department: "direction"
+      role: "fight director"
+      name: "Chuck Coyl"
+      person_id: "18210"
+    - department: "direction"
+      role: "assistant director"
+      name: "Henry Wishcamper"
+      person_id: "46464"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Amelia Dombrowski"
+      person_id: "4252"
+    - department: "design"
+      role: "costume designer"
+      name: "Ana Kuzmanic"
+      person_id: "4465"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ann G Wrightson"
+      person_id: "5272"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Joanna Lynne Staub"
+      person_id: "56090"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Kristina Kloss"
+      person_id: "64173"
+    - department: "design"
+      role: "sound designer"
+      name: "Richard Woodbury"
+      person_id: "93270"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Stephen T Sorenson"
+      person_id: "101412"
+    - department: "design"
+      role: "scenic designer"
+      name: "Todd Rosenthal"
+      person_id: "105249"
+  producers:
+    - role: "assistant producer"
+      name: "Ben West"
+      person_id: "9337"
+    - role: "original producer (commissioned by and world premiere production)"
+      name: "Steppenwolf Theatre Company"
+      person_id: "101445"
+    - role: "producer"
+      name: "Steve Traxler"
+      person_id: "101604"
+  crew:
+    - role: "stage manager"
+      name: "Cambra Overend"
+      person_id: "14031"
+    - role: "production stage manager"
+      name: "Deb Styler"
+      person_id: "22624"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2007-11-04"
+  last_week: "2009-06-28"
+  weeks: 86
+  total_gross: 32835606
+  total_attendance: 463842
+  total_performances: 648
+  average_ticket: 70.79
+  average_capacity_pct: 63.3
+  best_week: "2008-01-20"
+  best_week_gross: 609017
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2007-11-04"
+      gross: 198575
+      attendance: 4652
+      capacity_pct: 40.41
+      performances: 0
+    - week: "2007-11-11"
+      gross: 128401
+      attendance: 3191
+      capacity_pct: 44.35
+      performances: 0
+    - week: "2007-11-18"
+      gross: 0
+      attendance: 0
+      capacity_pct: 0.0
+      performances: 0
+    - week: "2007-11-25"
+      gross: 0
+      attendance: 0
+      capacity_pct: 0.0
+      performances: 0
+    - week: "2007-12-02"
+      gross: 129137
+      attendance: 2595
+      capacity_pct: 36.07
+      performances: 0
+    - week: "2007-12-09"
+      gross: 327133
+      attendance: 5969
+      capacity_pct: 51.85
+      performances: 8
+    - week: "2007-12-16"
+      gross: 406534
+      attendance: 7751
+      capacity_pct: 67.33
+      performances: 8
+    - week: "2007-12-23"
+      gross: 484101
+      attendance: 8079
+      capacity_pct: 70.18
+      performances: 8
+    - week: "2007-12-30"
+      gross: 599852
+      attendance: 8943
+      capacity_pct: 77.68
+      performances: 8
+    - week: "2008-01-06"
+      gross: 545945
+      attendance: 7799
+      capacity_pct: 67.75
+      performances: 8
+    - week: "2008-01-13"
+      gross: 603293
+      attendance: 8583
+      capacity_pct: 74.56
+      performances: 8
+    - week: "2008-01-20"
+      gross: 609017
+      attendance: 8491
+      capacity_pct: 74.8
+      performances: 8
+    - week: "2008-01-27"
+      gross: 577927
+      attendance: 8034
+      capacity_pct: 70.77
+      performances: 8
+    - week: "2008-02-03"
+      gross: 559401
+      attendance: 7778
+      capacity_pct: 68.52
+      performances: 8
+    - week: "2008-02-10"
+      gross: 535598
+      attendance: 7347
+      capacity_pct: 64.72
+      performances: 8
+    - week: "2008-02-17"
+      gross: 571350
+      attendance: 7874
+      capacity_pct: 69.36
+      performances: 8
+    - week: "2008-02-24"
+      gross: 534740
+      attendance: 7591
+      capacity_pct: 66.87
+      performances: 8
+    - week: "2008-03-02"
+      gross: 520824
+      attendance: 7289
+      capacity_pct: 64.21
+      performances: 8
+    - week: "2008-03-09"
+      gross: 537178
+      attendance: 7580
+      capacity_pct: 66.77
+      performances: 8
+    - week: "2008-03-16"
+      gross: 453605
+      attendance: 6549
+      capacity_pct: 57.69
+      performances: 8
+    - week: "2008-03-23"
+      gross: 479145
+      attendance: 7115
+      capacity_pct: 62.68
+      performances: 8
+    - week: "2008-03-30"
+      gross: 516943
+      attendance: 7550
+      capacity_pct: 66.51
+      performances: 8
+    - week: "2008-04-06"
+      gross: 445061
+      attendance: 6389
+      capacity_pct: 56.28
+      performances: 8
+    - week: "2008-04-13"
+      gross: 480327
+      attendance: 6700
+      capacity_pct: 59.02
+      performances: 8
+    - week: "2008-04-20"
+      gross: 380123
+      attendance: 5514
+      capacity_pct: 48.57
+      performances: 8
+    - week: "2008-05-04"
+      gross: 393452
+      attendance: 5930
+      capacity_pct: 75.72
+      performances: 8
+    - week: "2008-05-11"
+      gross: 390469
+      attendance: 5936
+      capacity_pct: 75.79
+      performances: 8
+    - week: "2008-05-18"
+      gross: 436388
+      attendance: 6143
+      capacity_pct: 78.43
+      performances: 8
+    - week: "2008-05-25"
+      gross: 459493
+      attendance: 6172
+      capacity_pct: 78.8
+      performances: 8
+    - week: "2008-06-01"
+      gross: 371909
+      attendance: 4960
+      capacity_pct: 63.33
+      performances: 8
+    - week: "2008-06-08"
+      gross: 400733
+      attendance: 5327
+      capacity_pct: 68.02
+      performances: 8
+    - week: "2008-06-15"
+      gross: 518694
+      attendance: 6568
+      capacity_pct: 83.86
+      performances: 8
+    - week: "2008-06-22"
+      gross: 528473
+      attendance: 6452
+      capacity_pct: 82.38
+      performances: 8
+    - week: "2008-06-29"
+      gross: 525202
+      attendance: 6447
+      capacity_pct: 82.32
+      performances: 8
+    - week: "2008-07-06"
+      gross: 509700
+      attendance: 6962
+      capacity_pct: 88.89
+      performances: 8
+    - week: "2008-07-13"
+      gross: 521624
+      attendance: 6671
+      capacity_pct: 85.18
+      performances: 8
+    - week: "2008-07-20"
+      gross: 542291
+      attendance: 6465
+      capacity_pct: 82.55
+      performances: 8
+    - week: "2008-07-27"
+      gross: 550495
+      attendance: 6453
+      capacity_pct: 82.39
+      performances: 8
+    - week: "2008-08-03"
+      gross: 566065
+      attendance: 6559
+      capacity_pct: 83.75
+      performances: 8
+    - week: "2008-08-10"
+      gross: 564656
+      attendance: 6559
+      capacity_pct: 83.75
+      performances: 8
+    - week: "2008-08-17"
+      gross: 530513
+      attendance: 6291
+      capacity_pct: 80.32
+      performances: 8
+    - week: "2008-08-24"
+      gross: 506237
+      attendance: 5932
+      capacity_pct: 75.74
+      performances: 8
+    - week: "2008-08-31"
+      gross: 551684
+      attendance: 6593
+      capacity_pct: 84.18
+      performances: 8
+    - week: "2008-09-07"
+      gross: 407075
+      attendance: 5060
+      capacity_pct: 64.61
+      performances: 8
+    - week: "2008-09-14"
+      gross: 448399
+      attendance: 5151
+      capacity_pct: 65.77
+      performances: 8
+    - week: "2008-09-21"
+      gross: 453813
+      attendance: 5241
+      capacity_pct: 66.92
+      performances: 8
+    - week: "2008-09-28"
+      gross: 419184
+      attendance: 4851
+      capacity_pct: 61.94
+      performances: 8
+    - week: "2008-10-05"
+      gross: 391308
+      attendance: 4765
+      capacity_pct: 60.84
+      performances: 8
+    - week: "2008-10-12"
+      gross: 449532
+      attendance: 5390
+      capacity_pct: 68.82
+      performances: 8
+    - week: "2008-10-19"
+      gross: 472334
+      attendance: 5483
+      capacity_pct: 70.01
+      performances: 8
+    - week: "2008-10-26"
+      gross: 452359
+      attendance: 5343
+      capacity_pct: 68.22
+      performances: 8
+    - week: "2008-11-02"
+      gross: 331628
+      attendance: 4079
+      capacity_pct: 52.08
+      performances: 8
+    - week: "2008-11-09"
+      gross: 369338
+      attendance: 4556
+      capacity_pct: 58.17
+      performances: 8
+    - week: "2008-11-16"
+      gross: 360015
+      attendance: 4452
+      capacity_pct: 56.84
+      performances: 8
+    - week: "2008-11-23"
+      gross: 316174
+      attendance: 4155
+      capacity_pct: 53.05
+      performances: 8
+    - week: "2008-11-30"
+      gross: 364347
+      attendance: 4317
+      capacity_pct: 55.12
+      performances: 8
+    - week: "2008-12-07"
+      gross: 325897
+      attendance: 4094
+      capacity_pct: 52.27
+      performances: 8
+    - week: "2008-12-14"
+      gross: 324511
+      attendance: 4251
+      capacity_pct: 54.28
+      performances: 8
+    - week: "2008-12-21"
+      gross: 265384
+      attendance: 3795
+      capacity_pct: 48.46
+      performances: 8
+    - week: "2008-12-28"
+      gross: 366377
+      attendance: 4740
+      capacity_pct: 69.17
+      performances: 7
+    - week: "2009-01-04"
+      gross: 395288
+      attendance: 5390
+      capacity_pct: 61.17
+      performances: 9
+    - week: "2009-01-11"
+      gross: 343057
+      attendance: 5188
+      capacity_pct: 66.24
+      performances: 8
+    - week: "2009-01-18"
+      gross: 371918
+      attendance: 5274
+      capacity_pct: 67.34
+      performances: 8
+    - week: "2009-01-25"
+      gross: 316644
+      attendance: 5084
+      capacity_pct: 64.91
+      performances: 8
+    - week: "2009-02-01"
+      gross: 282793
+      attendance: 4832
+      capacity_pct: 61.7
+      performances: 8
+    - week: "2009-02-08"
+      gross: 252766
+      attendance: 4403
+      capacity_pct: 56.22
+      performances: 8
+    - week: "2009-02-15"
+      gross: 359225
+      attendance: 5338
+      capacity_pct: 68.16
+      performances: 8
+    - week: "2009-02-22"
+      gross: 280378
+      attendance: 4757
+      capacity_pct: 60.74
+      performances: 8
+    - week: "2009-03-01"
+      gross: 246357
+      attendance: 4124
+      capacity_pct: 52.66
+      performances: 8
+    - week: "2009-03-08"
+      gross: 212048
+      attendance: 3454
+      capacity_pct: 44.1
+      performances: 8
+    - week: "2009-03-15"
+      gross: 252801
+      attendance: 4390
+      capacity_pct: 56.05
+      performances: 8
+    - week: "2009-03-22"
+      gross: 271147
+      attendance: 4504
+      capacity_pct: 57.51
+      performances: 8
+    - week: "2009-03-29"
+      gross: 252336
+      attendance: 4065
+      capacity_pct: 51.9
+      performances: 8
+    - week: "2009-04-05"
+      gross: 240251
+      attendance: 3930
+      capacity_pct: 50.18
+      performances: 8
+    - week: "2009-04-12"
+      gross: 261800
+      attendance: 4394
+      capacity_pct: 56.1
+      performances: 8
+    - week: "2009-04-19"
+      gross: 224692
+      attendance: 3707
+      capacity_pct: 47.33
+      performances: 8
+    - week: "2009-04-26"
+      gross: 203577
+      attendance: 3085
+      capacity_pct: 39.39
+      performances: 8
+    - week: "2009-05-03"
+      gross: 180426
+      attendance: 3296
+      capacity_pct: 42.08
+      performances: 8
+    - week: "2009-05-10"
+      gross: 167803
+      attendance: 2607
+      capacity_pct: 33.29
+      performances: 8
+    - week: "2009-05-17"
+      gross: 198336
+      attendance: 3177
+      capacity_pct: 40.56
+      performances: 8
+    - week: "2009-05-24"
+      gross: 196533
+      attendance: 3131
+      capacity_pct: 39.98
+      performances: 8
+    - week: "2009-05-31"
+      gross: 188062
+      attendance: 3251
+      capacity_pct: 42.0
+      performances: 8
+    - week: "2009-06-07"
+      gross: 204496
+      attendance: 4169
+      capacity_pct: 53.23
+      performances: 8
+    - week: "2009-06-14"
+      gross: 226151
+      attendance: 4665
+      capacity_pct: 59.56
+      performances: 8
+    - week: "2009-06-21"
+      gross: 282158
+      attendance: 5092
+      capacity_pct: 65.02
+      performances: 8
+    - week: "2009-06-28"
+      gross: 414600
+      attendance: 7029
+      capacity_pct: 89.75
+      performances: 8
+wikipedia:
+  title: "August: Osage County"
+  url: "https://en.wikipedia.org/wiki/August%3A_Osage_County"
+  pageid: 14525943
+  match_score: 9
+  summary: "August: Osage County is a tragicomedy play by Tracy Letts. It was the recipient of the 2008 Pulitzer Prize for Drama. The play premiered at the Steppenwolf Theatre in Chicago on June 28, 2007, and closed on August 26, 2007. It had its Broadway debut at the Imperial Theater on December 4, 2007, and the production transferred to the Music Box Theatre on April 29, 2008. The Broadway show closed on June 28, 2009, after 648 performances and 18 previews.\nThe show made its UK debut at London's National Theatre in November 2008. A US national tour began on July 24, 2009, with its first performance at Denver's Buell Theatre.\nIn 2013, it was adapted and brought to the stage by the Greenray Theatre, a Taiwanese theater troupe. The story and characters remained unchanged, except the plot took place in a Taiwanese family."
+  plot: "The action takes place over the course of several weeks in August inside the three-story home of Beverly and Violet Weston outside Pawhuska, Oklahoma."
+  awards_text: "In 2009, Entertainment Weekly put it on its end-of-the-decade, \"best-of\" list, saying, \"Even with a run time of three and a half hours, Tracy Letts' 2007 drama of Southern-fried familial dysfunction went by in one lightning-fast jolt of pure theatrical electricity.\""
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # August: Osage County
 
 *Original play · opened 04 December 2007 at the Imperial Theatre (Broadway), New York*
+
+## Summary
+
+August: Osage County is a tragicomedy play by Tracy Letts. It was the recipient of the 2008 Pulitzer Prize for Drama. The play premiered at the Steppenwolf Theatre in Chicago on June 28, 2007, and closed on August 26, 2007. It had its Broadway debut at the Imperial Theater on December 4, 2007, and the production transferred to the Music Box Theatre on April 29, 2008. The Broadway show closed on June 28, 2009, after 648 performances and 18 previews.
+The show made its UK debut at London's National Theatre in November 2008. A US national tour began on July 24, 2009, with its first performance at Denver's Buell Theatre.
+In 2013, it was adapted and brought to the stage by the Greenray Theatre, a Taiwanese theater troupe. The story and characters remained unchanged, except the plot took place in a Taiwanese family.
 
 ## Run
 
@@ -34,8 +743,14 @@ sources:
 | Previewed from | — |
 | Closed | 2009-06-28 |
 | Performances | unknown |
-| Theatre | Imperial Theatre (Broadway) |
+| Intermissions | 2 |
+| Runtime | unknown |
+| Broadway theatre | Imperial Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,19 +759,29 @@ sources:
 | Barbara Fordham | Amy Morton |
 | Beverly Weston | Dennis Letts |
 | Bill Fordham | Jeff Perry |
-| Charlie Aiken | Francis Guinan, Munson Hicks |
+| Charlie Aiken | Francis Guinan |
+| Charlie Aiken | Munson Hicks |
 | Ivy Weston | Sally Murphy |
-| Jean Fordham | Madeleine Martin, Molly Ranson |
-| Johnna Monevata | Kimberly Guerrero, Kristina Valada Viars |
-| Karen Weston | Dee Pelletier, Mariann Mayberry |
+| Jean Fordham | Madeleine Martin |
+| Jean Fordham | Molly Ranson |
+| Johnna Monevata | Kimberly Guerrero |
+| Johnna Monevata | Kristina Valada Viars |
+| Karen Weston | Dee Pelletier |
+| Karen Weston | Mariann Mayberry |
 | Little Charles | Ian Barford |
 | Mattie Fae Aiken | Rondi Reed |
 | Performer | Aaron Serotsky |
 | Sheriff Deon Gilbeau | Troy West |
-| Steve Heidebrecht | Brian Kerwin, Jay Patterson |
-| Violet Weston | Deanna Dunagan, Susanne Marley |
+| Steve Heidebrecht | Brian Kerwin |
+| Steve Heidebrecht | Jay Patterson |
+| Violet Weston | Susanne Marley |
+| Violet Weston | Deanna Dunagan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -108,6 +833,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Deb Styler |
 | stage manager | Cambra Overend |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -119,18 +848,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Jane Grey |
 | technical supervisor | Christopher C Smith |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 86 |
+| First report | 2007-11-04 |
+| Last report | 2009-06-28 |
+| Total gross | $32,835,606 |
+| Paid attendance | 463,842 |
+| Reported performances | 648 |
+| Average ticket | $70.79 |
+| Average capacity | 63.3% |
+| Best week | 2008-01-20 · $609,017 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The action takes place over the course of several weeks in August inside the three-story home of Beverly and Violet Weston outside Pawhuska, Oklahoma.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [August: Osage County](https://en.wikipedia.org/wiki/August%3A_Osage_County) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,443 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5415"
 title: "Kelly"
 slug: "kelly-1965"
+aliases:
+  - "Never Go There Anymore (working title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1965-02-06"
-closing_date: "1965-02-06"
-preview_date: null
-performances: 1
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1965-02-06"
+  closing: "1965-02-06"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1965-02-06"
+      end: "1965-02-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Angela Crane"
+      performer: "Anita Gillette"
+      person_id: "5116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Three Tough Guys"
+      performer: "Anthony De Vecchi"
+      person_id: "6157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tough Kid"
+      performer: "Barbara Monte"
+      person_id: "8329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lollypop Girl"
+      performer: "Bettye Jenkins"
+      person_id: "10880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sparkenbroke (the butler)"
+      performer: "Bill Richards"
+      person_id: "11253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carruthers"
+      performer: "Brandon Maggart"
+      person_id: "12662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Carol Joplin"
+      person_id: "14749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ceil Delli"
+      person_id: "15694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hop Kelly"
+      performer: "Don Francks"
+      person_id: "23964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Donna Monroe"
+      person_id: "24470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fay Cherry"
+      performer: "Eileen Rodgers"
+      person_id: "28799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Three Ladies"
+      performer: "Eleonore Treiber"
+      person_id: "29276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Georgia Creighton"
+      person_id: "39701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor Tully"
+      performer: "Hamilton Camp"
+      person_id: "43008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Girl"
+      performer: "Hanne Marie Reiner"
+      person_id: "43084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Howard Hartman"
+      person_id: "47428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Chief"
+      performer: "J Vernon Oaks"
+      person_id: "49797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bum"
+      performer: "James Moore"
+      person_id: "51931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "\"ii\" James Moore"
+      person_id: "51933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stickpin Sidney Crane"
+      performer: "Jessie White"
+      person_id: "55312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie"
+      performer: "Josip Elic"
+      person_id: "60410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Kathleen Doherty"
+      person_id: "62467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Young Man"
+      performer: "Larry Roquemore"
+      person_id: "64787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Augie Masters"
+      performer: "Leon Janney"
+      person_id: "66224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of three ladies"
+      performer: "Leslie Franzos"
+      person_id: "66685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lorene Latine"
+      person_id: "68552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Three Tough Guys"
+      performer: "Louis Kosman"
+      person_id: "69155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Redhead"
+      performer: "Lynn Fields"
+      person_id: "70430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Maggie Task"
+      person_id: "71653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Three Tough Guys"
+      performer: "Michael Nestor"
+      person_id: "79010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Mulligan"
+      performer: "Mickey Shaughnessy"
+      person_id: "79499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Young Man"
+      performer: "Paul Charles"
+      person_id: "87510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Robert L Hultman"
+      person_id: "94367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Drunk"
+      performer: "Ron Stratton"
+      person_id: "95695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Dignitary"
+      performer: "Stanley Simmonds"
+      person_id: "100955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sterling Clark"
+      person_id: "101448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James"
+      performer: "Steve Elmore"
+      person_id: "101510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Englishman"
+      performer: "Thomas Rezarf"
+      person_id: "104727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Walter P Brown"
+      person_id: "109239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dan Kelly"
+      performer: "Wilfrid Brambell"
+      person_id: "109890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "William Wendt"
+      person_id: "111696"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "dance music arranger"
+      name: "Betty Walberg"
+      person_id: "10844"
+    - department: "music"
+      role: "lyricist"
+      name: "Eddie Lawrence"
+      person_id: "26770"
+    - department: "music"
+      role: "orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "composer"
+      name: "Moose Charlap"
+      person_id: "81769"
+    - department: "music"
+      role: "musical director"
+      name: "Samuel Matlovsky"
+      person_id: "98388"
+    - department: "direction"
+      role: "choreographer"
+      name: "Herbert Ross"
+      person_id: "46704"
+    - department: "direction"
+      role: "director/choreographer"
+      name: "\"ii\" Herbert Ross"
+      person_id: "46706"
+    - department: "design"
+      role: "costume designer"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "producer"
+      name: "David Susskind"
+      person_id: "22330"
+    - role: "producer (in association with)"
+      name: "Joseph E Levine"
+      person_id: "59560"
+    - role: "associate producer"
+      name: "Robert L Livingston"
+      person_id: "94369"
+  crew:
+    - role: "production stage manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "stage manager"
+      name: "Tom Porter"
+      person_id: "105566"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Kelly (musical)"
+  url: "https://en.wikipedia.org/wiki/Kelly_%28musical%29"
+  pageid: 24738599
+  match_score: 13
+  summary: "Kelly is a musical with a book and lyrics by Eddie Lawrence and music by Moose Charlap. It was inspired by Steve Brodie, who in 1886 claimed to have jumped off the Brooklyn Bridge and survived. The story centers around Hop Kelly, a daredevil busboy. Some Bowery gamblers try to prevent him from surviving a jump from the Brooklyn Bridge.\nThe 1965 musical is notable for having closed after its opening night performance on Broadway, becoming one of the biggest flops in Broadway history."
+  plot: "In turn of the century 1880s New York an Irish immigrant, teenage busboy named Hop Kelly is a sentimental daredevil who wants to make a successful jump from the Brooklyn Bridge and become a hero. He has chickened out of three attempts already. A group of Bowery gamblers are betting against him surviving the jump, and they don't like the suspense. They decide to throw a dummy off the bridge in his place, but Hop really wants to make the jump, and eventually he successfully does so."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Kelly
 
 *Original musical · opened 06 February 1965 at the Broadhurst Theatre, New York*
+
+## Summary
+
+Kelly is a musical with a book and lyrics by Eddie Lawrence and music by Moose Charlap. It was inspired by Steve Brodie, who in 1886 claimed to have jumped off the Brooklyn Bridge and survived. The story centers around Hop Kelly, a daredevil busboy. Some Bowery gamblers try to prevent him from surviving a jump from the Brooklyn Bridge.
+The 1965 musical is notable for having closed after its opening night performance on Broadway, becoming one of the biggest flops in Broadway history.
 
 ## Run
 
@@ -34,8 +447,14 @@ sources:
 | Previewed from | — |
 | Closed | 1965-02-06 |
 | Performances | 1 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,7 +467,8 @@ sources:
 | Charlie | Josip Elic |
 | Chief Dignitary | Stanley Simmonds |
 | Dan Kelly | Wilfrid Brambell |
-| Dancer | Kathleen Doherty, Sterling Clark |
+| Dancer | Sterling Clark |
+| Dancer | Kathleen Doherty |
 | Englishman | Thomas Rezarf |
 | Fay Cherry | Eileen Rodgers |
 | First Young Man | Larry Roquemore |
@@ -62,17 +482,31 @@ sources:
 | Policeman | Robert L Hultman |
 | Sailor | "ii" James Moore |
 | Second Young Man | Paul Charles |
-| Singer | Carol Joplin, Ceil Delli, Donna Monroe, Georgia Creighton, Howard Hartman, Lorene Latine, Maggie Task, Walter P Brown, William Wendt |
+| Singer | Walter P Brown |
+| Singer | William Wendt |
+| Singer | Carol Joplin |
+| Singer | Ceil Delli |
+| Singer | Donna Monroe |
+| Singer | Georgia Creighton |
+| Singer | Howard Hartman |
+| Singer | Lorene Latine |
+| Singer | Maggie Task |
 | Sparkenbroke (the butler) | Bill Richards |
 | Stickpin Sidney Crane | Jessie White |
 | The Drunk | Ron Stratton |
 | The Redhead | Lynn Fields |
 | Three Ladies | Eleonore Treiber |
-| Three Tough Guys | Anthony De Vecchi, Louis Kosman, Michael Nestor |
+| Three Tough Guys | Anthony De Vecchi |
+| Three Tough Guys | Louis Kosman |
+| Three Tough Guys | Michael Nestor |
 | Tough Kid | Barbara Monte |
 | Young Girl | Hanne Marie Reiner |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -114,17 +548,42 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Randall Brooks |
 | stage manager | Tom Porter |
 
-## Data gaps
+## Orchestra
 
-- No preview date recorded.
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In turn of the century 1880s New York an Irish immigrant, teenage busboy named Hop Kelly is a sentimental daredevil who wants to make a successful jump from the Brooklyn Bridge and become a hero. He has chickened out of three attempts already. A group of Bowery gamblers are betting against him surviving the jump, and they don't like the suspense. They decide to throw a dummy off the bridge in his place, but Hop really wants to make the jump, and eventually he successfully does so.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Kelly (musical)](https://en.wikipedia.org/wiki/Kelly_%28musical%29) (CC BY-SA).

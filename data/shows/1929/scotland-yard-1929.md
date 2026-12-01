@@ -1,30 +1,222 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315166"
 title: "Scotland Yard"
 slug: "scotland-yard-1929"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1929-09-27"
-closing_date: null
-preview_date: null
-performances: 27
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Sam H. Harris Theatre"
-  city: "New York"
-  id: "6152"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-09-27"
+  closing: null
+counts:
+  previews: null
+  performances: 27
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Sam H. Harris Theatre"
+      city: "New York"
+      start: "1929-09-27"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sir Clive Heathcote"
+      performer: "A P Kaye"
+      person_id: "302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Cecilia"
+      performer: "Andree Corday"
+      person_id: "4617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kent Heathcote"
+      performer: "Bramwell Fletcher"
+      person_id: "12634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "MacKillop"
+      performer: "Byron Russell"
+      person_id: "13654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hargest"
+      performer: "C Haviland Chappell"
+      person_id: "13755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gates"
+      performer: "Charles Row"
+      person_id: "16917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Dennis O'More"
+      performer: "Edward Rigby"
+      person_id: "28248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord. St. Arran"
+      performer: "Frederic Worlock"
+      person_id: "36845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk"
+      performer: "Frederick Sutton"
+      person_id: "37064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Fox"
+      performer: "Gerald McCarthy"
+      person_id: "39908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady St. Arran"
+      performer: "Marga La Rubia"
+      person_id: "72264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. John Leigh, D.S.O."
+      performer: "Paul Cavanagh"
+      person_id: "87507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Xandra Usher"
+      performer: "Phoebe Foster"
+      person_id: "89968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Deon"
+      performer: "Raoul De Tisne"
+      person_id: "91405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rudge"
+      performer: "Robert Vivian"
+      person_id: "94934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Inspector Yorke"
+      performer: "Stapleton Kent"
+      person_id: "100991"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative: []
+  producers:
+    - role: "producer"
+      name: "A H Woods"
+      person_id: "211"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Scotland Yard"
+  url: "https://en.wikipedia.org/wiki/Scotland_Yard"
+  pageid: 27158
+  match_score: 5
+  summary: "Scotland Yard (officially New Scotland Yard) is the headquarters of the Metropolitan Police, the territorial police force responsible for policing Greater London's 32 boroughs, and several additional authorities throughout the United Kingdom. Its name derives from the location of the original Metropolitan Police headquarters at 4 Whitehall Place, which had its main public entrance on the Westminster street called Great Scotland Yard. The Scotland Yard entrance became the public entrance, and over time \"Scotland Yard\" came to be used not only as the common name of the headquarters building, but also as a metonym for the Metropolitan Police Service (MPS) itself and police officers, especially detectives, who serve in it. The New York Times wrote in 1964 that, just as Wall Street gave its name to New York's financial district, Scotland Yard became the name for police activity in London.\nThe force moved from Great Scotland Yard in 1890 to a newly completed building on the Victoria Embankment, and the name \"New Scotland Yard\" was adopted for the new headquarters. An adjacent building was completed in 1906, and a third building (the Curtis Green Building) was added in 1940. In 1967 the …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Scotland Yard
 
 *Original play · opened 27 September 1929 at the Sam H. Harris Theatre, New York*
+
+## Summary
+
+Scotland Yard (officially New Scotland Yard) is the headquarters of the Metropolitan Police, the territorial police force responsible for policing Greater London's 32 boroughs, and several additional authorities throughout the United Kingdom. Its name derives from the location of the original Metropolitan Police headquarters at 4 Whitehall Place, which had its main public entrance on the Westminster street called Great Scotland Yard. The Scotland Yard entrance became the public entrance, and over time "Scotland Yard" came to be used not only as the common name of the headquarters building, but also as a metonym for the Metropolitan Police Service (MPS) itself and police officers, especially detectives, who serve in it. The New York Times wrote in 1964 that, just as Wall Street gave its name to New York's financial district, Scotland Yard became the name for police activity in London.
+The force moved from Great Scotland Yard in 1890 to a newly completed building on the Victoria Embankment, and the name "New Scotland Yard" was adopted for the new headquarters. An adjacent building was completed in 1906, and a third building (the Curtis Green Building) was added in 1940. In 1967 the …
 
 ## Run
 
@@ -34,8 +226,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 27 |
-| Theatre | Sam H. Harris Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Sam H. Harris Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -58,7 +256,23 @@ sources:
 | Sir Dennis O'More | Edward Rigby |
 | Sister Cecilia | Andree Corday |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -66,25 +280,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | A H Woods |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Denison Cliff |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Scotland Yard](https://en.wikipedia.org/wiki/Scotland_Yard) (CC BY-SA).

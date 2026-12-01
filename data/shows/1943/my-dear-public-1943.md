@@ -1,25 +1,464 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2431"
 title: "My Dear Public"
 slug: "my-dear-public-1943"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1943-09-09"
-closing_date: "1943-10-16"
-preview_date: null
-performances: 45
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "46th Street Theatre"
-  city: "New York"
-  id: "6906"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1943-09-09"
+  closing: "1943-10-16"
+counts:
+  previews: null
+  performances: 45
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "46th Street Theatre"
+      city: "New York"
+      start: "1943-09-09"
+      end: "1943-10-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Specialty"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Anne Middleton"
+      person_id: "5880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Betty Burns"
+      person_id: "10519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Betty Leighton"
+      person_id: "10694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bill Ferguson"
+      person_id: "11123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty"
+      performer: "Crandall Sisters"
+      person_id: "20014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walters"
+      performer: "David Burns"
+      person_id: "21575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty"
+      performer: "Della Lorrie"
+      person_id: "22866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Hyatt"
+      person_id: "25159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Thomas"
+      person_id: "25433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edith Laumer"
+      person_id: "27118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Byron Burns"
+      performer: "Eric Brotherson"
+      person_id: "31120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ernie DiGennaro"
+      person_id: "31641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daphne Drew"
+      performer: "Ethel Shutta"
+      person_id: "32193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tapps"
+      performer: "Georgie Tapps"
+      person_id: "39817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ginger Lynne"
+      person_id: "40616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gordon"
+      performer: "Gordon Gifford"
+      person_id: "41280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty"
+      performer: "Harry Day"
+      person_id: "43894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack Lyons"
+      person_id: "50441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth"
+      performer: "Janice Wallace"
+      person_id: "53008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jean Cooke"
+      person_id: "53489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gus Wagner"
+      performer: "\"ii\" Jesse White"
+      person_id: "55136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joan Sommers"
+      person_id: "56023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Larry Evers"
+      person_id: "64688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty"
+      performer: "Lee Varrett"
+      person_id: "65755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lorene Gray"
+      person_id: "68551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Louise Fiske"
+      person_id: "69443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty"
+      performer: "Louise Rose"
+      person_id: "69601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marilyn J Johnson"
+      person_id: "73846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marjorie Gaye"
+      person_id: "74393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty"
+      performer: "Marlynn Arden"
+      person_id: "74901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mitzi Perry"
+      person_id: "81240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty"
+      performer: "Monica Boyer"
+      person_id: "81646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jean"
+      performer: "Nanette Fabray"
+      person_id: "83635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Paul Vincent"
+      person_id: "88065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Renee Russell"
+      person_id: "92227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Andre"
+      person_id: "92473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robin Marlowe"
+      person_id: "95155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lulu"
+      performer: "Sherle North"
+      person_id: "99778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty"
+      performer: "The Harmoneers"
+      person_id: "103793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Virginia Stevens"
+      person_id: "108036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vivian Newell"
+      person_id: "108194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Hunter"
+      person_id: "110887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Lundy"
+      person_id: "111100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Playwright"
+      performer: "William Nunn"
+      person_id: "111250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barney Short"
+      performer: "Willie Howard"
+      person_id: "111763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Zynaid Spencer"
+      person_id: "112662"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Clay Warnick"
+      person_id: "18917"
+    - department: "music"
+      role: "lyricist"
+      name: "Gerald Marks"
+      person_id: "39906"
+    - department: "music"
+      role: "orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "musical director"
+      name: "Harry S Levant"
+      person_id: "44364"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "choreographer"
+      name: "Felicia Sorel"
+      person_id: "33588"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Henry LeTang"
+      person_id: "46233"
+    - department: "design"
+      role: "lighting designer"
+      name: "Al Alloy"
+      person_id: "1532"
+    - department: "design"
+      role: "scenic designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "costume designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+  producers:
+    - role: "producer"
+      name: "Irving Caesar"
+      person_id: "48728"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # My Dear Public
@@ -34,8 +473,14 @@ sources:
 | Previewed from | — |
 | Closed | 1943-10-16 |
 | Performances | 45 |
-| Theatre | 46th Street Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | 46th Street Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,18 +489,56 @@ sources:
 | Barney Short | Willie Howard |
 | Byron Burns | Eric Brotherson |
 | Daphne Drew | Ethel Shutta |
-| Ensemble | Anne Middleton, Betty Burns, Betty Leighton, Bill Ferguson, Dorothy Hyatt, Dorothy Thomas, Edith Laumer, Ernie DiGennaro, Ginger Lynne, Jack Lyons, Jean Cooke, Joan Sommers, Larry Evers, Lorene Gray, Louise Fiske, Marilyn J Johnson, Marjorie Gaye, Mitzi Perry, Paul Vincent, Renee Russell, Richard Andre, Robin Marlowe, Virginia Stevens, Vivian Newell, William Hunter, William Lundy, Zynaid Spencer |
+| Ensemble | Betty Burns |
+| Ensemble | Betty Leighton |
+| Ensemble | Virginia Stevens |
+| Ensemble | Vivian Newell |
+| Ensemble | William Hunter |
+| Ensemble | William Lundy |
+| Ensemble | Bill Ferguson |
+| Ensemble | Zynaid Spencer |
+| Ensemble | Dorothy Hyatt |
+| Ensemble | Dorothy Thomas |
+| Ensemble | Edith Laumer |
+| Ensemble | Ernie DiGennaro |
+| Ensemble | Ginger Lynne |
+| Ensemble | Jack Lyons |
+| Ensemble | Jean Cooke |
+| Ensemble | Joan Sommers |
+| Ensemble | Anne Middleton |
+| Ensemble | Larry Evers |
+| Ensemble | Lorene Gray |
+| Ensemble | Louise Fiske |
+| Ensemble | Marilyn J Johnson |
+| Ensemble | Marjorie Gaye |
+| Ensemble | Mitzi Perry |
+| Ensemble | Paul Vincent |
+| Ensemble | Renee Russell |
+| Ensemble | Richard Andre |
+| Ensemble | Robin Marlowe |
 | Gordon | Gordon Gifford |
 | Gus Wagner | "ii" Jesse White |
 | Jean | Nanette Fabray |
 | Lulu | Sherle North |
 | Playwright | William Nunn |
 | Ruth | Janice Wallace |
-| Specialty | Crandall Sisters, Della Lorrie, Harry Day, Lee Varrett, Louise Rose, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Marlynn Arden, Monica Boyer, The Harmoneers |
+| Specialty | The Harmoneers |
+| Specialty | Crandall Sisters |
+| Specialty | Della Lorrie |
+| Specialty | Harry Day |
+| Specialty | Lee Varrett |
+| Specialty | Louise Rose |
+| Specialty | Marlynn Arden |
+| Specialty | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Specialty | Monica Boyer |
 | Tapps | Georgie Tapps |
 | Walters | David Burns |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -88,18 +571,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Irving Caesar |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

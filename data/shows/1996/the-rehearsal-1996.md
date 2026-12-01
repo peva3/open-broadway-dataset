@@ -1,30 +1,304 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324445"
 title: "The Rehearsal"
 slug: "the-rehearsal-1996"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1996-11-21"
-closing_date: "1997-01-10"
-preview_date: null
-performances: 55
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Criterion Center Stage Right"
-  city: "New York"
-  id: "5271"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1996-11-21"
+  closing: "1997-01-10"
+counts:
+  previews: null
+  performances: 55
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Criterion Center Stage Right"
+      city: "New York"
+      start: "1996-11-21"
+      end: "1997-01-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lucile"
+      performer: "Anna Gunn"
+      person_id: "5561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valet"
+      performer: "Clay Hopper"
+      person_id: "18902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Count"
+      performer: "David Threlfall"
+      person_id: "22345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valet"
+      performer: "Douglas Mercer"
+      person_id: "25715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Countess"
+      performer: "Frances Conroy"
+      person_id: "34578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villebosse"
+      performer: "Frederick Weller"
+      person_id: "37094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valet"
+      performer: "Jeffrey Cox"
+      person_id: "54283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hortensia"
+      performer: "Kathryn Meisle"
+      person_id: "62662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucile"
+      performer: "Mary Frances Miller"
+      person_id: "75786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hortensia"
+      performer: "Nance Williamson"
+      person_id: "83398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Damiens"
+      performer: "Nicholas Kepros"
+      person_id: "84585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hero"
+      performer: "Roger Rees"
+      person_id: "95455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Count"
+      performer: "Terry Layman"
+      person_id: "103566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Count"
+      performer: "Tom Bloom"
+      person_id: "105300"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "roundabout director of development / public affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "technical director"
+      name: "Michael Curry"
+      person_id: "78568"
+    - department: "direction"
+      role: "director"
+      name: "Nicholas Martin"
+      person_id: "84592"
+    - department: "design"
+      role: "sound designer"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "costume designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robert Brill"
+      person_id: "93798"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "Jay Adler"
+      person_id: "53230"
+    - role: "stage manager"
+      name: "Julie Baldauff"
+      person_id: "61136"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1996-11-03"
+  last_week: "1997-01-12"
+  weeks: 11
+  total_gross: 1147712
+  total_attendance: 36206
+  total_performances: 55
+  average_ticket: 31.7
+  average_capacity_pct: 91.1
+  best_week: "1996-12-08"
+  best_week_gross: 129137
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1996-11-03"
+      gross: 81654
+      attendance: 2821
+      capacity_pct: 94.22
+      performances: 0
+    - week: "1996-11-10"
+      gross: 107324
+      attendance: 3599
+      capacity_pct: 90.16
+      performances: 0
+    - week: "1996-11-17"
+      gross: 125155
+      attendance: 3771
+      capacity_pct: 94.46
+      performances: 0
+    - week: "1996-11-24"
+      gross: 122962
+      attendance: 3949
+      capacity_pct: 98.92
+      performances: 5
+    - week: "1996-12-01"
+      gross: 93385
+      attendance: 2948
+      capacity_pct: 73.85
+      performances: 8
+    - week: "1996-12-08"
+      gross: 129137
+      attendance: 3696
+      capacity_pct: 92.59
+      performances: 8
+    - week: "1996-12-15"
+      gross: 127089
+      attendance: 3698
+      capacity_pct: 92.64
+      performances: 8
+    - week: "1996-12-22"
+      gross: 104378
+      attendance: 3201
+      capacity_pct: 80.19
+      performances: 8
+    - week: "1996-12-29"
+      gross: 71106
+      attendance: 2236
+      capacity_pct: 89.62
+      performances: 5
+    - week: "1997-01-05"
+      gross: 114514
+      attendance: 3792
+      capacity_pct: 94.99
+      performances: 8
+    - week: "1997-01-12"
+      gross: 71008
+      attendance: 2495
+      capacity_pct: 100.0
+      performances: 5
+wikipedia:
+  title: "The Rehearsal (play)"
+  url: "https://en.wikipedia.org/wiki/The_Rehearsal_%28play%29"
+  pageid: 1027263
+  match_score: 8
+  summary: "The Rehearsal was a satirical play aimed specifically at John Dryden and generally at the sententious and overly ambitious theatre of the Restoration tragedy. The play was first staged on 7 December 1671 at the Theatre Royal, and published anonymously in 1672, but it is certainly by George Villiers, 2nd Duke of Buckingham and others. Several people have been suggested as collaborators, including Samuel Butler of Hudibras fame, Martin Clifford, and Thomas Sprat, a Royal Society founder and later Bishop of Rochester.\nThe play concerns a playwright named Bayes attempting to stage a play. The play he is going to put on is made up almost entirely of excerpts of existing heroic dramas. The name \"Bayes\" indicates the poet laureate. The previous poet laureate had been William Davenant, and Davenant did stage spectacles and plays with exceptionally bombastic speeches from the heroes (e.g. The Siege of Rhodes). However, the poet laureate at the time of the play was Dryden, and most of the excerpts in the play-within-a-play are liftings from Dryden. In particular, Dryden's The Conquest of Granada, which had been his most popular play (and the one whose preface had defined \"heroic drama\"), is …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Rehearsal
 
 *Revival play · opened 21 November 1996 at the Criterion Center Stage Right, New York*
+
+## Summary
+
+The Rehearsal was a satirical play aimed specifically at John Dryden and generally at the sententious and overly ambitious theatre of the Restoration tragedy. The play was first staged on 7 December 1671 at the Theatre Royal, and published anonymously in 1672, but it is certainly by George Villiers, 2nd Duke of Buckingham and others. Several people have been suggested as collaborators, including Samuel Butler of Hudibras fame, Martin Clifford, and Thomas Sprat, a Royal Society founder and later Bishop of Rochester.
+The play concerns a playwright named Bayes attempting to stage a play. The play he is going to put on is made up almost entirely of excerpts of existing heroic dramas. The name "Bayes" indicates the poet laureate. The previous poet laureate had been William Davenant, and Davenant did stage spectacles and plays with exceptionally bombastic speeches from the heroes (e.g. The Siege of Rhodes). However, the poet laureate at the time of the play was Dryden, and most of the excerpts in the play-within-a-play are liftings from Dryden. In particular, Dryden's The Conquest of Granada, which had been his most popular play (and the one whose preface had defined "heroic drama"), is …
 
 ## Run
 
@@ -34,8 +308,14 @@ sources:
 | Previewed from | — |
 | Closed | 1997-01-10 |
 | Performances | 55 |
-| Theatre | Criterion Center Stage Right |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Criterion Center Stage Right, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,14 +323,28 @@ sources:
 | --- | --- |
 | Damiens | Nicholas Kepros |
 | Hero | Roger Rees |
-| Hortensia | Kathryn Meisle, Nance Williamson |
-| Lucile | Anna Gunn, Mary Frances Miller |
-| The Count | David Threlfall, Terry Layman, Tom Bloom |
+| Hortensia | Kathryn Meisle |
+| Hortensia | Nance Williamson |
+| Lucile | Anna Gunn |
+| Lucile | Mary Frances Miller |
+| The Count | Terry Layman |
+| The Count | Tom Bloom |
+| The Count | David Threlfall |
 | The Countess | Frances Conroy |
-| Valet | Clay Hopper, Douglas Mercer, Jeffrey Cox |
+| Valet | Clay Hopper |
+| Valet | Douglas Mercer |
+| Valet | Jeffrey Cox |
 | Villebosse | Frederick Weller |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,6 +383,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Jay Adler |
 | stage manager | Julie Baldauff |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -96,17 +394,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Jean Anouilh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 1996-11-03 |
+| Last report | 1997-01-12 |
+| Total gross | $1,147,712 |
+| Paid attendance | 36,206 |
+| Reported performances | 55 |
+| Average ticket | $31.70 |
+| Average capacity | 91.1% |
+| Best week | 1996-12-08 · $129,137 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Rehearsal (play)](https://en.wikipedia.org/wiki/The_Rehearsal_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

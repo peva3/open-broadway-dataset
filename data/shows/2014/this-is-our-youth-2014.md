@@ -1,30 +1,258 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330946"
 title: "This is Our Youth"
 slug: "this-is-our-youth-2014"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2014-09-11"
-closing_date: "2015-01-04"
-preview_date: "2014-08-18"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: "2014-08-18"
+  opening: "2014-09-11"
+  closing: "2015-01-04"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "2014-09-11"
+      end: "2015-01-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Kieran Culkin"
+      person_id: "63759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael Cera"
+      person_id: "78529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tavi Gevinson"
+      person_id: "103129"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Anna D Shapiro"
+      person_id: "5528"
+    - department: "design"
+      role: "costume design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "lighting design"
+      name: "Brian McDevitt"
+      person_id: "12911"
+    - department: "design"
+      role: "sound design"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "scenic design"
+      name: "Todd Rosenthal"
+      person_id: "105249"
+  producers:
+    - role: "producer"
+      name: "Norman Tulchin"
+      person_id: "85511"
+    - role: "executive producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+  crew: []
+  orchestra:
+    - instrument: "producer (chairman, the shubert organization)"
+      performer: "Philip J Smith"
+      person_id: "89752"
+      chair: null
+    - instrument: "producer (president, the shubert organization)"
+      performer: "Robert E Wankel"
+      person_id: "94036"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2014-08-24"
+  last_week: "2015-01-04"
+  weeks: 20
+  total_gross: 7229324
+  total_attendance: 112415
+  total_performances: 133
+  average_ticket: 64.31
+  average_capacity_pct: 66.6
+  best_week: "2015-01-04"
+  best_week_gross: 569187
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2014-08-24"
+      gross: 365614
+      attendance: 5772
+      capacity_pct: 77.72
+      performances: 0
+    - week: "2014-08-31"
+      gross: 390372
+      attendance: 6437
+      capacity_pct: 75.84
+      performances: 0
+    - week: "2014-09-07"
+      gross: 367207
+      attendance: 7220
+      capacity_pct: 85.06
+      performances: 0
+    - week: "2014-09-14"
+      gross: 372793
+      attendance: 7164
+      capacity_pct: 84.4
+      performances: 5
+    - week: "2014-09-21"
+      gross: 418041
+      attendance: 5580
+      capacity_pct: 65.74
+      performances: 8
+    - week: "2014-09-28"
+      gross: 395194
+      attendance: 5140
+      capacity_pct: 60.56
+      performances: 8
+    - week: "2014-10-05"
+      gross: 358375
+      attendance: 5472
+      capacity_pct: 64.47
+      performances: 8
+    - week: "2014-10-12"
+      gross: 421840
+      attendance: 5378
+      capacity_pct: 63.36
+      performances: 8
+    - week: "2014-10-19"
+      gross: 409597
+      attendance: 5796
+      capacity_pct: 68.28
+      performances: 8
+    - week: "2014-10-26"
+      gross: 367824
+      attendance: 4996
+      capacity_pct: 58.86
+      performances: 8
+    - week: "2014-11-02"
+      gross: 294214
+      attendance: 4058
+      capacity_pct: 47.81
+      performances: 8
+    - week: "2014-11-09"
+      gross: 349111
+      attendance: 4805
+      capacity_pct: 56.61
+      performances: 8
+    - week: "2014-11-16"
+      gross: 322033
+      attendance: 4772
+      capacity_pct: 56.22
+      performances: 8
+    - week: "2014-11-23"
+      gross: 287243
+      attendance: 4533
+      capacity_pct: 53.4
+      performances: 8
+    - week: "2014-11-30"
+      gross: 341572
+      attendance: 4977
+      capacity_pct: 58.64
+      performances: 8
+    - week: "2014-12-07"
+      gross: 262663
+      attendance: 5247
+      capacity_pct: 61.82
+      performances: 8
+    - week: "2014-12-14"
+      gross: 270455
+      attendance: 5260
+      capacity_pct: 61.97
+      performances: 8
+    - week: "2014-12-21"
+      gross: 322733
+      attendance: 6123
+      capacity_pct: 72.14
+      performances: 8
+    - week: "2014-12-28"
+      gross: 343256
+      attendance: 5449
+      capacity_pct: 73.37
+      performances: 7
+    - week: "2015-01-04"
+      gross: 569187
+      attendance: 8236
+      capacity_pct: 86.25
+      performances: 9
+wikipedia:
+  title: "This Is Our Youth"
+  url: "https://en.wikipedia.org/wiki/This_Is_Our_Youth"
+  pageid: 4773695
+  match_score: 7
+  summary: "This Is Our Youth is a play by American dramatist and screenwriter Kenneth Lonergan. It premiered Off-Broadway in 1996 and since been produced all over the world, including the West End, Broadway, Sydney, and Toronto."
+  plot: "The play takes place in Dennis Ziegler's family's apartment on the Upper West Side of Manhattan in March 1982.\nDennis's friend Warren Straub, a dejected 19-year-old, has just been kicked out of his house and stolen $15,000 from his abusive lingerie tycoon father.  Dennis, the more wily and domineering of the two, spends some of the money on cocaine, hoping to sell it to a friend for much more. Jessica Goldman, an \"anxiously insightful\" fashion student, arrives, and Warren hopes that he can use the money to entice her into bed.\nThe play explores timeless issues of adolescence and maturity, as well as the Reagan Era in which it is set: the characters feel adrift in 1980s-style materialism."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # This is Our Youth
 
 *Revival play · opened 11 September 2014 at the Cort Theatre (Broadway), New York*
+
+## Summary
+
+This Is Our Youth is a play by American dramatist and screenwriter Kenneth Lonergan. It premiered Off-Broadway in 1996 and since been produced all over the world, including the West End, Broadway, Sydney, and Toronto.
 
 ## Run
 
@@ -34,16 +262,32 @@ sources:
 | Previewed from | 2014-08-18 |
 | Closed | 2015-01-04 |
 | Performances | unknown |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Kieran Culkin, Michael Cera, Tavi Gevinson |
+| Performer | Tavi Gevinson |
+| Performer | Kieran Culkin |
+| Performer | Michael Cera |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -67,6 +311,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | executive producer | Sue Wagner |
 | producer | Norman Tulchin |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
 ## Orchestra
 
 | Role | Person |
@@ -74,17 +322,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer (chairman, the shubert organization) | Philip J Smith |
 | producer (president, the shubert organization) | Robert E Wankel |
 
-## Data gaps
+## Other Credits
 
-- No performance count recorded.
+No other credits credits recorded.
+
+## Box Office
+
+| Field | Value |
+| --- | --- |
+| Reported weeks | 20 |
+| First report | 2014-08-24 |
+| Last report | 2015-01-04 |
+| Total gross | $7,229,324 |
+| Paid attendance | 112,415 |
+| Reported performances | 133 |
+| Average ticket | $64.31 |
+| Average capacity | 66.6% |
+| Best week | 2015-01-04 · $569,187 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play takes place in Dennis Ziegler's family's apartment on the Upper West Side of Manhattan in March 1982.
+Dennis's friend Warren Straub, a dejected 19-year-old, has just been kicked out of his house and stolen $15,000 from his abusive lingerie tycoon father.  Dennis, the more wily and domineering of the two, spends some of the money on cocaine, hoping to sell it to a friend for much more. Jessica Goldman, an "anxiously insightful" fashion student, arrives, and Warren hopes that he can use the money to entice her into bed.
+The play explores timeless issues of adolescence and maturity, as well as the Reagan Era in which it is set: the characters feel adrift in 1980s-style materialism.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [This Is Our Youth](https://en.wikipedia.org/wiki/This_Is_Our_Youth) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

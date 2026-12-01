@@ -1,30 +1,157 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321225"
 title: "Black-Eyed Susan"
 slug: "black-eyed-susan-1954"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1954-12-23"
-closing_date: "1954-12-25"
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Playhouse Theatre"
-  city: "New York"
-  id: "5301"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1954-12-23"
+  closing: "1954-12-25"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Playhouse Theatre"
+      city: "New York"
+      start: "1954-12-23"
+      end: "1954-12-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Peter Gillespie"
+      performer: "Charles Boaz"
+      person_id: "15988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Gillespie"
+      performer: "Dana Wynter"
+      person_id: "20824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Louis Beaumont"
+      performer: "Everett Sloane"
+      person_id: "33076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Zelda Barry"
+      performer: "Kay Medford"
+      person_id: "62863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Nicholas Marsh"
+      performer: "Vincent Price"
+      person_id: "107459"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Gregory Ratoff"
+      person_id: "42002"
+    - department: "design"
+      role: "scenic designer"
+      name: "William Molyneux"
+      person_id: "111193"
+  producers:
+    - role: "producer (in association with)"
+      name: "Everett Hart"
+      person_id: "33065"
+    - role: "producer"
+      name: "Gordon W Pollock"
+      person_id: "41364"
+  crew:
+    - role: "stage manager"
+      name: "Richard B Shull"
+      person_id: "92483"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Black-Eyed Susan"
+  url: "https://en.wikipedia.org/wiki/Black-Eyed_Susan"
+  pageid: 22217222
+  match_score: 4
+  summary: "Black-Eyed Susan; or, All in the Downs is a comic play in three acts by Douglas Jerrold.  The story concerns a heroic sailor, William, who has been away from Britain for three years fighting in the Napoleonic Wars.  Meanwhile, his wife, Susan, has fallen on hard times and is being harassed by her crooked landlord uncle. A smuggler named Hatchet offers to pay her debts because he wants her for himself; he tries to persuade her that William is dead. Soon after William returns to solve this problem, his drunken, dastardly captain tries to seduce Susan. William, not recognising his captain from behind, strikes him with his cutlass. He is court-martialled for attacking a senior officer and sentenced to be hanged. But it turns out that he had been discharged from the navy before he struck his captain, so all ends well. Much of the humour in the piece centers on the sailor's nautical dialect, combined with his noble character. The play is a nautical melodrama (with all its stock characters) that praises the patriotic British tar (sailor) while critiquing authoritarianism in the British Navy. Aspects of the story were later parodied in H.M.S. Pinafore (1878).\nThe play was Jerrold's first …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Black-Eyed Susan
 
 *Original play · opened 23 December 1954 at the Playhouse Theatre, New York*
+
+## Summary
+
+Black-Eyed Susan; or, All in the Downs is a comic play in three acts by Douglas Jerrold.  The story concerns a heroic sailor, William, who has been away from Britain for three years fighting in the Napoleonic Wars.  Meanwhile, his wife, Susan, has fallen on hard times and is being harassed by her crooked landlord uncle. A smuggler named Hatchet offers to pay her debts because he wants her for himself; he tries to persuade her that William is dead. Soon after William returns to solve this problem, his drunken, dastardly captain tries to seduce Susan. William, not recognising his captain from behind, strikes him with his cutlass. He is court-martialled for attacking a senior officer and sentenced to be hanged. But it turns out that he had been discharged from the navy before he struck his captain, so all ends well. Much of the humour in the piece centers on the sailor's nautical dialect, combined with his noble character. The play is a nautical melodrama (with all its stock characters) that praises the patriotic British tar (sailor) while critiquing authoritarianism in the British Navy. Aspects of the story were later parodied in H.M.S. Pinafore (1878).
+The play was Jerrold's first …
 
 ## Run
 
@@ -34,8 +161,14 @@ sources:
 | Previewed from | — |
 | Closed | 1954-12-25 |
 | Performances | 4 |
-| Theatre | Playhouse Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Playhouse Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,7 +180,15 @@ sources:
 | Peter Gillespie | Charles Boaz |
 | Susan Gillespie | Dana Wynter |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -74,23 +215,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Richard B Shull |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | A B Sheffrin |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Black-Eyed Susan](https://en.wikipedia.org/wiki/Black-Eyed_Susan) (CC BY-SA).

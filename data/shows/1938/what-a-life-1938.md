@@ -1,30 +1,277 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320534"
 title: "What a Life"
 slug: "what-a-life-1938"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1938-04-13"
-closing_date: "1939-07-08"
-preview_date: null
-performances: 538
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Biltmore Theatre"
-  city: "New York"
-  id: "5199"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1938-04-13"
+  closing: "1939-07-08"
+counts:
+  previews: null
+  performances: 538
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Biltmore Theatre"
+      city: "New York"
+      start: "1938-04-13"
+      end: "1939-07-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mr. Nelson"
+      performer: "Arthur Pierson"
+      person_id: "7238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara Pearson"
+      performer: "Betty Field"
+      person_id: "10582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Student"
+      performer: "Blaine Fillmore"
+      person_id: "11687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary"
+      performer: "Butterfly McQueen"
+      person_id: "13611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Vecchitto"
+      performer: "Daniel Ocko"
+      person_id: "21025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill"
+      performer: "Eddie Bracken"
+      person_id: "26694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Pike"
+      performer: "Edith Van Cleve"
+      person_id: "27222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gertie"
+      performer: "Elena Salvatore"
+      person_id: "29258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Aldrich"
+      performer: "Ezra Stone"
+      person_id: "33123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Student"
+      performer: "Isla Vaile"
+      person_id: "49036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Ferguson"
+      performer: "Jack Byrne"
+      person_id: "50113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Bigelow"
+      performer: "James Corner"
+      person_id: "51361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Wheeler"
+      performer: "Joyce Arling"
+      person_id: "60480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Johnson"
+      performer: "Kay Loring"
+      person_id: "62852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Aldrich"
+      performer: "Lea Penman"
+      person_id: "65475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Eggleston"
+      performer: "Maidel Turner"
+      person_id: "71696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Student"
+      performer: "Marguerite Lodge"
+      person_id: "72976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Student"
+      performer: "Mitzi Miller"
+      person_id: "81238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Student"
+      performer: "Ralph Bell"
+      person_id: "91000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Shea"
+      performer: "Ruth Matteson"
+      person_id: "97306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Student"
+      performer: "Teresa Keane"
+      person_id: "103445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Bradley"
+      performer: "Vaughan Glaser"
+      person_id: "106753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Patterson"
+      performer: "William Mendrek"
+      person_id: "111171"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "scenic designer"
+      name: "Cirker  Robbins"
+      person_id: "18277"
+  producers:
+    - role: "producer"
+      name: "George Abbott"
+      person_id: "38274"
+  crew:
+    - role: "stage manager"
+      name: "George W Smith"
+      person_id: "39569"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "What a Life (play)"
+  url: "https://en.wikipedia.org/wiki/What_a_Life_%28play%29"
+  pageid: 54133571
+  match_score: 13
+  summary: "What a Life is a 1938 Broadway play by Clifford Goldsmith.\nWhat a Life is set in Central High School, with action primarily occurring in the principal's office. The main character, Henry Aldrich, \"thinks he is dumb because his father won a Phi Beta Kappa key at college.\" During the play, Aldrich faces charges that he caused a disturbance in class and that he stole brass instruments from the band. He also has to deal with a student who bullies him.\nThe play was copyrighted on July 7, 1936, under the title Enter to Learn. After some revisions, \"without, however, materially changing the plot or principal characters\", the title was changed to What a Life. It languished for more than one year, but things changed when producer George Abbott took charge."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # What a Life
 
 *Original play · opened 13 April 1938 at the Biltmore Theatre, New York*
+
+## Summary
+
+What a Life is a 1938 Broadway play by Clifford Goldsmith.
+What a Life is set in Central High School, with action primarily occurring in the principal's office. The main character, Henry Aldrich, "thinks he is dumb because his father won a Phi Beta Kappa key at college." During the play, Aldrich faces charges that he caused a disturbance in class and that he stole brass instruments from the band. He also has to deal with a student who bullies him.
+The play was copyrighted on July 7, 1936, under the title Enter to Learn. After some revisions, "without, however, materially changing the plot or principal characters", the title was changed to What a Life. It languished for more than one year, but things changed when producer George Abbott took charge.
 
 ## Run
 
@@ -34,8 +281,14 @@ sources:
 | Previewed from | — |
 | Closed | 1939-07-08 |
 | Performances | 538 |
-| Theatre | Biltmore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Biltmore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -58,9 +311,26 @@ sources:
 | Mr. Patterson | William Mendrek |
 | Mr. Vecchitto | Daniel Ocko |
 | Mrs. Aldrich | Lea Penman |
-| Student | Blaine Fillmore, Isla Vaile, Marguerite Lodge, Mitzi Miller, Ralph Bell, Teresa Keane |
+| Student | Teresa Keane |
+| Student | Blaine Fillmore |
+| Student | Isla Vaile |
+| Student | Marguerite Lodge |
+| Student | Mitzi Miller |
+| Student | Ralph Bell |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -82,6 +352,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | George W Smith |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -90,17 +364,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production assistant | Ezra Stone |
 | theatre owner / operator | Bernard Klawans |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [What a Life (play)](https://en.wikipedia.org/wiki/What_a_Life_%28play%29) (CC BY-SA).

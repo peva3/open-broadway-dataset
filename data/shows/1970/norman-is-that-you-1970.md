@@ -1,30 +1,160 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321664"
 title: "Norman, Is That You?"
 slug: "norman-is-that-you-1970"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1970-02-19"
-closing_date: "1970-02-28"
-preview_date: null
-performances: 12
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1970-02-19"
+  closing: "1970-02-28"
+counts:
+  previews: null
+  performances: 12
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1970-02-19"
+      end: "1970-02-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mary"
+      performer: "Dorothy Emmerson"
+      person_id: "25063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Chambers"
+      performer: "Lou Jacobi"
+      person_id: "68898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norman Chambers"
+      performer: "Martin Huston"
+      person_id: "75279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beatrice Chambers"
+      performer: "Maureen Stapleton"
+      person_id: "77092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Garson Hobart"
+      performer: "Walter Willison"
+      person_id: "109369"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "costume designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "lighting designer"
+      name: "Fred Allison"
+      person_id: "36286"
+  producers:
+    - role: "producer"
+      name: "Harold D Cohen"
+      person_id: "43245"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Norman, Is That You?"
+  url: "https://en.wikipedia.org/wiki/Norman%2C_Is_That_You%3F"
+  pageid: 22285756
+  match_score: 9
+  summary: "Norman, Is That You? is a 1970 play in two acts by American playwrights Ron Clark and Sam Bobrick about a Jewish couple coming to terms with their son's homosexuality. The work is notably the first play written by both writers. After 19 preview performances, the play officially opened on Broadway on February 19, 1970, at the Lyceum Theatre. It closed after only 12 more performances on February 28, 1970. The production was directed by George Abbott and starred Martin Huston as Norman Chambers, Walter Willison as Garson Hobart, Lou Jacobi as Ben Chambers, Dorothy Emmerson as Mary, and Maureen Stapleton as Beatrice Chambers.\n\nIn his review of the play, Clive Barnes of The New York Times wrote, It is strange how tastes and standards change. It seems only yesterday that we had plays such as The Green Bay Tree or even Tea and Sympathy which handled the then vexed subject of homosexuality with silk gloves ... Here for the first time was a homosexual play aimed at the theater-party set. It is called  Norman, Is That You? and it seems that it is him."
+  plot: "Ben Chambers, a drycleaner, and his wife Beatrice are having marital problems. Beatrice leaves her husband for his brother and Ben decides to take off for New York City to visit his son, Norman. Ben finds his son in a romantic relationship with another man, Garson Hobart. Determined to set his son on the straight and narrow path of heterosexuality, Ben hires Mary, a prostitute, to try to entice his son into pursuing women. The attempt backfires and Ben ultimately comes to the conclusion that his son is gay and that there is nothing he can do to change that. At this point, Beatrice shows up and, unaware of the prior events that have transpired, is shocked to learn her son is gay. She too ultimately comes to accept her son. When Norman joins the Navy, the couple invites Garson to come and live with them, an offer which he accepts."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Norman, Is That You?
 
 *Original play · opened 19 February 1970 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+Norman, Is That You? is a 1970 play in two acts by American playwrights Ron Clark and Sam Bobrick about a Jewish couple coming to terms with their son's homosexuality. The work is notably the first play written by both writers. After 19 preview performances, the play officially opened on Broadway on February 19, 1970, at the Lyceum Theatre. It closed after only 12 more performances on February 28, 1970. The production was directed by George Abbott and starred Martin Huston as Norman Chambers, Walter Willison as Garson Hobart, Lou Jacobi as Ben Chambers, Dorothy Emmerson as Mary, and Maureen Stapleton as Beatrice Chambers.
+
+In his review of the play, Clive Barnes of The New York Times wrote, It is strange how tastes and standards change. It seems only yesterday that we had plays such as The Green Bay Tree or even Tea and Sympathy which handled the then vexed subject of homosexuality with silk gloves ... Here for the first time was a homosexual play aimed at the theater-party set. It is called  Norman, Is That You? and it seems that it is him.
 
 ## Run
 
@@ -34,8 +164,14 @@ sources:
 | Previewed from | — |
 | Closed | 1970-02-28 |
 | Performances | 12 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,7 +183,15 @@ sources:
 | Mary | Dorothy Emmerson |
 | Norman Chambers | Martin Huston |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -69,24 +213,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Harold D Cohen |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Ron Clark |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Ben Chambers, a drycleaner, and his wife Beatrice are having marital problems. Beatrice leaves her husband for his brother and Ben decides to take off for New York City to visit his son, Norman. Ben finds his son in a romantic relationship with another man, Garson Hobart. Determined to set his son on the straight and narrow path of heterosexuality, Ben hires Mary, a prostitute, to try to entice his son into pursuing women. The attempt backfires and Ben ultimately comes to the conclusion that his son is gay and that there is nothing he can do to change that. At this point, Beatrice shows up and, unaware of the prior events that have transpired, is shocked to learn her son is gay. She too ultimately comes to accept her son. When Norman joins the Navy, the couple invites Garson to come and live with them, an offer which he accepts.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Norman, Is That You?](https://en.wikipedia.org/wiki/Norman%2C_Is_That_You%3F) (CC BY-SA).

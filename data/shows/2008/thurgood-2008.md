@@ -1,30 +1,272 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11389"
 title: "Thurgood"
 slug: "thurgood-2008"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2008-04-30"
-closing_date: "2008-08-17"
-preview_date: null
-performances: 126
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2008-04-30"
+  closing: "2008-08-17"
+counts:
+  previews: null
+  performances: 126
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "2008-04-30"
+      end: "2008-08-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Thurgood Marshall"
+      performer: "Laurence Fishburne"
+      person_id: "65116"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant director"
+      name: "Cat Williams"
+      person_id: "15292"
+    - department: "direction"
+      role: "director"
+      name: "Leonard Foglia"
+      person_id: "66372"
+    - department: "design"
+      role: "scenic designer"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian Nason"
+      person_id: "12919"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Christina Bullard"
+      person_id: "17856"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "projection designer"
+      name: "Elaine McCarthy"
+      person_id: "28909"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Michael Barczys"
+      person_id: "78444"
+    - department: "design"
+      role: "sound designer"
+      name: "Ryan Rumery"
+      person_id: "97556"
+    - department: "design"
+      role: "assistant projection designer"
+      name: "Shawn E Boyle"
+      person_id: "99586"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Warren Karp"
+      person_id: "109519"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "producer (in association with)"
+      name: "Ostar Productions"
+      person_id: "86294"
+  crew:
+    - role: "stage manager"
+      name: "Bernita Robinson"
+      person_id: "9805"
+    - role: "production manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "production stage manager"
+      name: "Marti McIntosh"
+      person_id: "75194"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2008-04-13"
+  last_week: "2008-08-17"
+  weeks: 19
+  total_gross: 4613166
+  total_attendance: 80291
+  total_performances: 126
+  average_ticket: 57.46
+  average_capacity_pct: 71.6
+  best_week: "2008-08-17"
+  best_week_gross: 325232
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2008-04-13"
+      gross: 79175
+      attendance: 1355
+      capacity_pct: 86.86
+      performances: 0
+    - week: "2008-04-20"
+      gross: 202006
+      attendance: 3909
+      capacity_pct: 62.64
+      performances: 0
+    - week: "2008-04-27"
+      gross: 208855
+      attendance: 4128
+      capacity_pct: 66.15
+      performances: 0
+    - week: "2008-05-04"
+      gross: 202134
+      attendance: 3637
+      capacity_pct: 66.61
+      performances: 6
+    - week: "2008-05-11"
+      gross: 239366
+      attendance: 4399
+      capacity_pct: 70.5
+      performances: 8
+    - week: "2008-05-18"
+      gross: 258739
+      attendance: 4694
+      capacity_pct: 75.22
+      performances: 8
+    - week: "2008-05-25"
+      gross: 292141
+      attendance: 5063
+      capacity_pct: 81.14
+      performances: 8
+    - week: "2008-06-01"
+      gross: 255157
+      attendance: 4649
+      capacity_pct: 74.5
+      performances: 8
+    - week: "2008-06-08"
+      gross: 225606
+      attendance: 3849
+      capacity_pct: 61.68
+      performances: 8
+    - week: "2008-06-15"
+      gross: 282126
+      attendance: 4512
+      capacity_pct: 72.31
+      performances: 8
+    - week: "2008-06-22"
+      gross: 250777
+      attendance: 4025
+      capacity_pct: 64.5
+      performances: 8
+    - week: "2008-06-29"
+      gross: 256679
+      attendance: 4336
+      capacity_pct: 69.49
+      performances: 8
+    - week: "2008-07-06"
+      gross: 237347
+      attendance: 4424
+      capacity_pct: 70.9
+      performances: 8
+    - week: "2008-07-13"
+      gross: 270272
+      attendance: 4390
+      capacity_pct: 70.35
+      performances: 8
+    - week: "2008-07-20"
+      gross: 242497
+      attendance: 3837
+      capacity_pct: 61.49
+      performances: 8
+    - week: "2008-07-27"
+      gross: 241534
+      attendance: 4058
+      capacity_pct: 65.03
+      performances: 8
+    - week: "2008-08-03"
+      gross: 254973
+      attendance: 4341
+      capacity_pct: 69.57
+      performances: 8
+    - week: "2008-08-10"
+      gross: 288550
+      attendance: 5254
+      capacity_pct: 84.2
+      performances: 8
+    - week: "2008-08-17"
+      gross: 325232
+      attendance: 5431
+      capacity_pct: 87.04
+      performances: 8
+wikipedia:
+  title: "Thurgood (play)"
+  url: "https://en.wikipedia.org/wiki/Thurgood_%28play%29"
+  pageid: 5982216
+  match_score: 13
+  summary: "Thurgood is a one-man play depicting the life and career of Thurgood Marshall. Written by George Stevens, Jr., the play premiered on Broadway in 2008. It was later adapted for television and broadcast on HBO, with Laurence Fishburne receiving nominations for both a Tony Award and a Primetime Emmy Award for his performance."
+  plot: "The one-man play follows Marshall from his childhood in Baltimore to his work as a U.S. Supreme Court Justice, which included arguing Brown v. Board of Education in 1954, and serving as the first African-American Supreme Court justice."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Thurgood
 
 *Original play · opened 30 April 2008 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+Thurgood is a one-man play depicting the life and career of Thurgood Marshall. Written by George Stevens, Jr., the play premiered on Broadway in 2008. It was later adapted for television and broadcast on HBO, with Laurence Fishburne receiving nominations for both a Tony Award and a Primetime Emmy Award for his performance.
 
 ## Run
 
@@ -34,8 +276,14 @@ sources:
 | Previewed from | — |
 | Closed | 2008-08-17 |
 | Performances | 126 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +291,15 @@ sources:
 | --- | --- |
 | Thurgood Marshall | Laurence Fishburne |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,6 +342,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Marti McIntosh |
 | stage manager | Bernita Robinson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -94,17 +354,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | George Stevens Jr. |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 19 |
+| First report | 2008-04-13 |
+| Last report | 2008-08-17 |
+| Total gross | $4,613,166 |
+| Paid attendance | 80,291 |
+| Reported performances | 126 |
+| Average ticket | $57.46 |
+| Average capacity | 71.6% |
+| Best week | 2008-08-17 · $325,232 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The one-man play follows Marshall from his childhood in Baltimore to his work as a U.S. Supreme Court Justice, which included arguing Brown v. Board of Education in 1954, and serving as the first African-American Supreme Court justice.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Thurgood (play)](https://en.wikipedia.org/wiki/Thurgood_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

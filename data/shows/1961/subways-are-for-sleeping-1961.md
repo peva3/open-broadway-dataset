@@ -1,30 +1,449 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7358"
 title: "Subways Are for Sleeping"
 slug: "subways-are-for-sleeping-1961"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1961-12-27"
-closing_date: "1962-06-23"
-preview_date: null
-performances: 205
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "St. James Theatre"
-  city: "New York"
-  id: "5077"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1961-12-27"
+  closing: "1962-06-23"
+counts:
+  previews: null
+  performances: 205
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "St. James Theatre (Broadway)"
+      city: "New York"
+      start: "1961-12-27"
+      end: "1962-06-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lancelot Zuckerman"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill"
+      performer: "Anthony Saverino"
+      person_id: "6260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Bob Gorman"
+      person_id: "12007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Bruce Payton"
+      person_id: "13231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Carlos Bas"
+      person_id: "14494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angela McKay"
+      performer: "Carol Lawrence"
+      person_id: "14759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gus Holt"
+      performer: "Cy Young"
+      person_id: "20168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angela McKay"
+      performer: "Dawn Nickerson"
+      person_id: "22490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Tompkins"
+      performer: "Dean Taliaferro"
+      person_id: "22598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Diane Ball"
+      person_id: "23339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Shelby"
+      performer: "Eugene R Wood"
+      person_id: "32423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Gene Kelton"
+      person_id: "37971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sleeper"
+      performer: "Gene Varrone"
+      person_id: "38047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Pitman"
+      performer: "Gordon Connell"
+      person_id: "41258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myra Blake"
+      performer: "Grayson Hall"
+      person_id: "41856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Helen Baisley"
+      person_id: "44986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jeannine Michael"
+      person_id: "54114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drunk"
+      performer: "Jim Weiss"
+      person_id: "55589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joan Sheller"
+      person_id: "56019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joe Hill"
+      person_id: "56345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. Edward Sykes"
+      performer: "Joe Hill"
+      person_id: "56346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joel Craig"
+      person_id: "56570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teenager"
+      performer: "John Sharpe"
+      person_id: "58541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Larry Roquemore"
+      person_id: "64787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zack Flint"
+      performer: "Lawrence Pool"
+      person_id: "65367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Delivery Boy"
+      performer: "Michael Bennett"
+      person_id: "78460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Smith"
+      performer: "Orson Bean"
+      person_id: "86175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Pepe De+Chazza"
+      person_id: "88796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha Vail"
+      performer: "Phyllis Newman"
+      person_id: "90088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Reby Howells"
+      person_id: "91921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Robert Evans"
+      person_id: "94070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Pilsudski"
+      performer: "Robert Howard"
+      person_id: "94267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ron Stratton"
+      person_id: "95695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ruth Shepard"
+      person_id: "97414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sandra Roveta"
+      person_id: "98509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sari Clymas"
+      person_id: "98836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Stokey Gray"
+      person_id: "101782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Bailey"
+      performer: "Sydney Chaplin"
+      person_id: "102528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ted Forlow"
+      person_id: "103205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Valerie Harper"
+      person_id: "106598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Vicki Belmonte"
+      person_id: "107089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Victoria Mansfield"
+      person_id: "107299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Wendy Nickerson"
+      person_id: "109702"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "music"
+      role: "composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "musical director"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "music"
+      role: "orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Marc Breaux"
+      person_id: "71984"
+    - department: "direction"
+      role: "director/choreographer"
+      name: "Michael Kidd"
+      person_id: "78848"
+    - department: "design"
+      role: "costume designer"
+      name: "Freddy Wittop"
+      person_id: "36774"
+  producers:
+    - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+  crew:
+    - role: "production stage manager"
+      name: "Howard Whitfield"
+      person_id: "47567"
+    - role: "stage manager"
+      name: "Joe Calvan"
+      person_id: "56263"
+    - role: "assistant stage manager"
+      name: "Lawrence Pool"
+      person_id: "65367"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Subways Are for Sleeping"
+  url: "https://en.wikipedia.org/wiki/Subways_Are_for_Sleeping"
+  pageid: 1919388
+  match_score: 9
+  summary: "Subways Are for Sleeping is a musical produced by David Merrick with book and lyrics by Betty Comden and Adolph Green and music by Jule Styne.  The original Broadway production played in 1961–62.\nThe musical was inspired by an article about subway homelessness in the March 1956 issue of Harper's magazine and a subsequent 1957 book based on it, both by Edmund G. Love, who slept on subway trains throughout the 1950s and encountered many unique individuals. With the profits from his book, Love then embarked on an extraordinary hobby: over the course of several years, he ate dinner at every restaurant listed in the Manhattan yellow pages directory, visiting them in alphabetical order. A previous adaptation of the Harper's article was aired August 3, 1956 on CBS Radio Workshop."
+  plot: "Angie McKay is a magazine writer assigned to write a story about a group of well-dressed homeless people sleeping in the New York subway system. Their leader is Tom Bailey, a one-man employment agency who finds other drifters odd jobs and sleeping quarters. To help research her story, Angie goes undercover and pretends to be a stranded girl from out-of-town. Trouble ensues when Tom discovers her real identity."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Subways Are for Sleeping
 
 *Original musical · opened 27 December 1961 at the St. James Theatre (Broadway), New York*
+
+## Summary
+
+Subways Are for Sleeping is a musical produced by David Merrick with book and lyrics by Betty Comden and Adolph Green and music by Jule Styne.  The original Broadway production played in 1961–62.
+The musical was inspired by an article about subway homelessness in the March 1956 issue of Harper's magazine and a subsequent 1957 book based on it, both by Edmund G. Love, who slept on subway trains throughout the 1950s and encountered many unique individuals. With the profits from his book, Love then embarked on an extraordinary hobby: over the course of several years, he ate dinner at every restaurant listed in the Manhattan yellow pages directory, visiting them in alphabetical order. A previous adaptation of the Harper's article was aired August 3, 1956 on CBS Radio Workshop.
 
 ## Run
 
@@ -34,18 +453,39 @@ sources:
 | Previewed from | — |
 | Closed | 1962-06-23 |
 | Performances | 205 |
-| Theatre | St. James Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | St. James Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | A Delivery Boy | Michael Bennett |
-| Angela McKay | Carol Lawrence, Dawn Nickerson |
+| Angela McKay | Carol Lawrence |
+| Angela McKay | Dawn Nickerson |
 | Bill | Anthony Saverino |
 | Charlie Smith | Orson Bean |
-| Dancer | Carlos Bas, Diane Ball, Gene Kelton, Joel Craig, Larry Roquemore, Pepe De+Chazza, Reby Howells, Robert Evans, Ron Stratton, Sandra Roveta, Sari Clymas, Ted Forlow, Valerie Harper, Victoria Mansfield, Wendy Nickerson |
+| Dancer | Ted Forlow |
+| Dancer | Valerie Harper |
+| Dancer | Victoria Mansfield |
+| Dancer | Wendy Nickerson |
+| Dancer | Carlos Bas |
+| Dancer | Diane Ball |
+| Dancer | Gene Kelton |
+| Dancer | Joel Craig |
+| Dancer | Larry Roquemore |
+| Dancer | Pepe De+Chazza |
+| Dancer | Reby Howells |
+| Dancer | Robert Evans |
+| Dancer | Ron Stratton |
+| Dancer | Sandra Roveta |
+| Dancer | Sari Clymas |
 | Drunk | Jim Weiss |
 | Gus Holt | Cy Young |
 | Harry Shelby | Eugene R Wood |
@@ -56,13 +496,25 @@ sources:
 | Mary Tompkins | Dean Taliaferro |
 | Mr. Pitman | Gordon Connell |
 | Myra Blake | Grayson Hall |
-| Singer | Bob Gorman, Bruce Payton, Helen Baisley, Jeannine Michael, Joan Sheller, Joe Hill, Ruth Shepard, Stokey Gray, Vicki Belmonte |
+| Singer | Stokey Gray |
+| Singer | Vicki Belmonte |
+| Singer | Bob Gorman |
+| Singer | Bruce Payton |
+| Singer | Helen Baisley |
+| Singer | Jeannine Michael |
+| Singer | Joan Sheller |
+| Singer | Joe Hill |
+| Singer | Ruth Shepard |
 | Sleeper | Gene Varrone |
 | Teenager | John Sharpe |
 | Tom Bailey | Sydney Chaplin |
 | Zack Flint | Lawrence Pool |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -107,6 +559,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Howard Whitfield |
 | stage manager | Joe Calvan |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -119,17 +575,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | settings/lighting | Will Steven Armstrong |
 | source material (suggested by book) | Edmund G Love |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Angie McKay is a magazine writer assigned to write a story about a group of well-dressed homeless people sleeping in the New York subway system. Their leader is Tom Bailey, a one-man employment agency who finds other drifters odd jobs and sleeping quarters. To help research her story, Angie goes undercover and pretends to be a stranded girl from out-of-town. Trouble ensues when Tom discovers her real identity.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Subways Are for Sleeping](https://en.wikipedia.org/wiki/Subways_Are_for_Sleeping) (CC BY-SA).

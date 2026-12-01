@@ -1,25 +1,206 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2744"
 title: "Inner City"
 slug: "inner-city-1971"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1971-12-19"
-closing_date: "1972-03-11"
-preview_date: null
-performances: 97
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1971-12-19"
+  closing: "1972-03-11"
+counts:
+  previews: null
+  performances: 97
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1971-12-19"
+      end: "1972-03-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Allan Nicholls"
+      person_id: "3700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carl Hall"
+      person_id: "14286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Delores Hall"
+      person_id: "22887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Florence Tarlow"
+      person_id: "34273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Fluffer Hirsch"
+      person_id: "34397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joy Garrett"
+      person_id: "60443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Larry Marshall"
+      person_id: "64748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Linda Hopkins"
+      person_id: "67764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Paulette Ellen Jones"
+      person_id: "88203"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Clay Fullum"
+      person_id: "18899"
+    - department: "music"
+      role: "lyricist"
+      name: "Eve Merriam"
+      person_id: "32776"
+    - department: "music"
+      role: "orchestrator"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Helen Miller"
+      person_id: "45457"
+    - department: "direction"
+      role: "director"
+      name: "Tom O'Horgan"
+      person_id: "105542"
+    - department: "design"
+      role: "sound designer"
+      name: "Gary Harris"
+      person_id: "37712"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Jane Reisman"
+      person_id: "52726"
+    - department: "design"
+      role: "lighting designer"
+      name: "John Dodd"
+      person_id: "57283"
+    - department: "design"
+      role: "costume designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+  producers:
+    - role: "associate producer"
+      name: "John M Nagel"
+      person_id: "58024"
+    - role: "producer (in association with)"
+      name: "RCA Records"
+      person_id: "90811"
+  crew:
+    - role: "stage manager"
+      name: "Daniel Landau"
+      person_id: "20978"
+    - role: "production stage manager"
+      name: "Nicholas Russiyan"
+      person_id: "84610"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Inner City
@@ -34,16 +215,34 @@ sources:
 | Previewed from | — |
 | Closed | 1972-03-11 |
 | Performances | 97 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Allan Nicholls, Carl Hall, Delores Hall, Florence Tarlow, Fluffer Hirsch, Joy Garrett, Larry Marshall, Linda Hopkins, Paulette Ellen Jones |
+| Performer | Carl Hall |
+| Performer | Delores Hall |
+| Performer | Florence Tarlow |
+| Performer | Fluffer Hirsch |
+| Performer | Allan Nicholls |
+| Performer | Joy Garrett |
+| Performer | Larry Marshall |
+| Performer | Linda Hopkins |
+| Performer | Paulette Ellen Jones |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -85,23 +284,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Nicholas Russiyan |
 | stage manager | Daniel Landau |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | conceiver | Tom O'Horgan |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

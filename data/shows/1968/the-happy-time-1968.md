@@ -1,30 +1,516 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5014"
 title: "The Happy Time"
 slug: "the-happy-time-1968"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1968-01-18"
-closing_date: "1968-09-28"
-preview_date: null
-performances: 286
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1968-01-18"
+  closing: "1968-09-28"
+counts:
+  previews: null
+  performances: 286
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "1968-01-18"
+      end: "1968-09-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Singing Student of the St. Pierre Boys' School"
+      performer: "Alan Blight"
+      person_id: "1768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis Bonnard"
+      performer: "Ben Kapen"
+      person_id: "9228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Blake Bown"
+      person_id: "11707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Student of the St. Pierre Boys' School"
+      performer: "Brandy Wayne"
+      person_id: "12687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Brian Shyer"
+      person_id: "12953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis Bonnard"
+      performer: "Charles Durning"
+      person_id: "16205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nanette Bonnard"
+      performer: "Connie Simmons"
+      person_id: "19475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Dallas Johann"
+      person_id: "20559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandpere Bonnard"
+      performer: "David Wayne"
+      person_id: "22407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Student of the St. Pierre Boys' School"
+      performer: "Eric Hamilton"
+      person_id: "31161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Student of the St. Pierre Boys' School"
+      performer: "Gary Hamilton"
+      person_id: "37710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Student of the St. Pierre Boys' School"
+      performer: "Gene Law"
+      person_id: "37975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "George Connolly"
+      person_id: "38537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philippe Bonnard"
+      performer: "George S Irving"
+      person_id: "39347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Suzanne Bonnard"
+      performer: "Iva Withers"
+      person_id: "49087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lizette [The Six Angels]"
+      performer: "Jacki Garland"
+      person_id: "50780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Suzanne Bonnard"
+      performer: "Jeanne Arnold"
+      person_id: "53927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Foufie"
+      performer: "Jeffrey Golkin"
+      person_id: "54295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Student of the St. Pierre Boys' School"
+      performer: "Jeffrey Hamilton"
+      person_id: "54297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Student of the St. Pierre Boys' School"
+      performer: "Joe Giamalva"
+      person_id: "56327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacques Bonnard"
+      performer: "John Gabriel"
+      person_id: "57510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Student of the St. Pierre Boys' School"
+      performer: "John Simonson"
+      person_id: "58561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Jovanni Anthony"
+      person_id: "60428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gillie Bonnard"
+      performer: "Julane Stites"
+      person_id: "60831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laurie Mannon"
+      performer: "Julie Gregg"
+      person_id: "61179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Felice Bonnard"
+      performer: "June Squibb"
+      person_id: "61507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Student of the St. Pierre Boys' School"
+      performer: "Kevin Hamilton"
+      person_id: "63643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annabelle Bonnard"
+      performer: "Kim Freund"
+      person_id: "63794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Student of the St. Pierre Boys' School"
+      performer: "Leonard Crofoot"
+      person_id: "66361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Student of the St. Pierre Boys' School"
+      performer: "Marc Anthony"
+      person_id: "71976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "\"i\" Marc Anthony"
+      person_id: "71977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Student of the St. Pierre Boys' School"
+      performer: "Marc Winters"
+      person_id: "72070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Student of the St. Pierre Boys' School"
+      performer: "Mark Lonergan"
+      person_id: "74712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monique"
+      performer: "Mary Ann O'Reilly"
+      person_id: "75548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorine [The Six Angels]"
+      performer: "Mary Gail Laverenz"
+      person_id: "75793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Michael Stearns"
+      person_id: "79204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bibi Bonnard"
+      performer: "Mike Rupert"
+      person_id: "79638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Student of the St. Pierre Boys' School"
+      performer: "Paul Dwyer"
+      person_id: "87573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Student of the St. Pierre Boys' School"
+      performer: "Quinn Baird"
+      person_id: "90603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacques Bonnard"
+      performer: "Robert Goulet"
+      person_id: "94168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Student of the St. Pierre Boys' School"
+      performer: "Ron Abshire"
+      person_id: "95598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Student of the St. Pierre Boys' School"
+      performer: "Ron Crofoot"
+      person_id: "95610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swing Dancer"
+      performer: "Sammy Williams"
+      person_id: "98289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Student of the St. Pierre Boys' School"
+      performer: "Scott Gandert"
+      person_id: "98976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Steve Reinhart"
+      person_id: "101577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace"
+      performer: "Susan Sigrist"
+      person_id: "102190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvie [The Six Angels]"
+      performer: "Tammie Fillhart"
+      person_id: "103017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Student of the St. Pierre Boys' School"
+      performer: "Teddy Williams"
+      person_id: "103367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Student of the St. Pierre Boys' School"
+      performer: "Tom De Mastri"
+      person_id: "105350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bella [The Six Angels]"
+      performer: "Vicki Powers"
+      person_id: "107105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Student of the St. Pierre Boys' School"
+      performer: "Wayne Dugger"
+      person_id: "109596"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "lyricist"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "music"
+      role: "composer"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "dance/incidental music"
+      name: "Marvin Laird"
+      person_id: "75475"
+    - department: "music"
+      role: "musical director"
+      name: "Oscar Kosarin"
+      person_id: "86235"
+    - department: "direction"
+      role: "director/choreographer"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Kevin Carlisle"
+      person_id: "63606"
+    - department: "design"
+      role: "costume designer"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "scenic designer"
+      name: "Peter Wexler"
+      person_id: "89474"
+  producers:
+    - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "associate producer"
+      name: "Samuel Liff"
+      person_id: "98381"
+  crew:
+    - role: "production stage manager"
+      name: "Bob Bernard"
+      person_id: "11934"
+    - role: "stage manager"
+      name: "Jeff Chambers"
+      person_id: "54153"
+    - role: "production manager"
+      name: "Michael Thoma"
+      person_id: "79226"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Happy Time (musical)"
+  url: "https://en.wikipedia.org/wiki/The_Happy_Time_%28musical%29"
+  pageid: 12347742
+  match_score: 13
+  summary: "The Happy Time is a musical with music by John Kander, lyrics by Fred Ebb, and a book by N. Richard Nash loosely based on a 1950 hit Broadway play, The Happy Time by Samuel A. Taylor, which was in turn based on stories by Robert Fontaine.  The story had also been made into a 1952 film version.\nThe original 1967 Los Angeles and 1968 Broadway productions were directed and choreographed by Gower Champion, who won Tony Awards in each category."
+  plot: "Jacques Bonnard is a prize-winning photographer who travels the world. He returns to his 1920s French-Canadian village, after five years away, seeking the happy time of his childhood. His cantankerous but lovable father (Grandpere), two brothers and their wives, and their children all welcome him (\"He's Back\"). His stories of his travels have a profound effect on his nephew Bibi, who is having trouble at school and going through an especially rough puberty, inspiring the boy to want to live life to the fullest. Jacques goes to a nightclub and takes Grandpere and Bibi, where they are entertained by the dancers (Six Angels) (\"Catch My Garter\"). After their night on the town, Bibi begs Jacques to \"Please Stay\".\nWhen Bibi takes Grandpere's \"naughty\" pictures to school and is discovered, his stern father Philippe forces him to apologize to his school-mates. Bibi is embarrassed and upset and tries to cajole Jacques into taking him away when he leaves. Although Jacques at first agrees, thinking that Bibi will be a companion, he quickly realizes that this would not be good for Bibi.\nMeanwhile, Jacques finds it difficult to commit to his former sweetheart Laurie (\"I Don't Remember You\").  The couple finally realize that they have opposite ideas about life and the future (\"Seeing Things\"), with Laurie understanding that Jacques is emotionally a boy, like her students. Grandpere, Jacques and Bibi playfully sing an ode to \"A Certain Girl\". Jacques finally realizes that he returned home searching for family and love (\"Running\"), and understands that he must set out alone again."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Happy Time
 
 *Original musical · opened 18 January 1968 at the Broadway Theatre (Broadway), New York*
+
+## Summary
+
+The Happy Time is a musical with music by John Kander, lyrics by Fred Ebb, and a book by N. Richard Nash loosely based on a 1950 hit Broadway play, The Happy Time by Samuel A. Taylor, which was in turn based on stories by Robert Fontaine.  The story had also been made into a 1952 film version.
+The original 1967 Los Angeles and 1968 Broadway productions were directed and choreographed by Gower Champion, who won Tony Awards in each category.
 
 ## Run
 
@@ -34,8 +520,14 @@ sources:
 | Previewed from | — |
 | Closed | 1968-09-28 |
 | Performances | 286 |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,28 +536,60 @@ sources:
 | Annabelle Bonnard | Kim Freund |
 | Bella [The Six Angels] | Vicki Powers |
 | Bibi Bonnard | Mike Rupert |
-| Dancing Ensemble | Blake Bown, Dallas Johann, Jovanni Anthony, Michael Stearns, Steve Reinhart |
-| Dancing Student of the St. Pierre Boys' School | Gene Law, Joe Giamalva, John Simonson, Leonard Crofoot, Quinn Baird, Ron Abshire, Ron Crofoot, Wayne Dugger |
+| Dancing Ensemble | Steve Reinhart |
+| Dancing Ensemble | Blake Bown |
+| Dancing Ensemble | Dallas Johann |
+| Dancing Ensemble | Jovanni Anthony |
+| Dancing Ensemble | Michael Stearns |
+| Dancing Student of the St. Pierre Boys' School | Wayne Dugger |
+| Dancing Student of the St. Pierre Boys' School | Gene Law |
+| Dancing Student of the St. Pierre Boys' School | Joe Giamalva |
+| Dancing Student of the St. Pierre Boys' School | John Simonson |
+| Dancing Student of the St. Pierre Boys' School | Leonard Crofoot |
+| Dancing Student of the St. Pierre Boys' School | Quinn Baird |
+| Dancing Student of the St. Pierre Boys' School | Ron Abshire |
+| Dancing Student of the St. Pierre Boys' School | Ron Crofoot |
 | Dorine [The Six Angels] | Mary Gail Laverenz |
 | Felice Bonnard | June Squibb |
 | Foufie | Jeffrey Golkin |
 | Gillie Bonnard | Julane Stites |
 | Grace | Susan Sigrist |
 | Grandpere Bonnard | David Wayne |
-| Jacques Bonnard | John Gabriel, Robert Goulet |
+| Jacques Bonnard | John Gabriel |
+| Jacques Bonnard | Robert Goulet |
 | Laurie Mannon | Julie Gregg |
 | Lizette [The Six Angels] | Jacki Garland |
-| Louis Bonnard | Ben Kapen, Charles Durning |
+| Louis Bonnard | Charles Durning |
+| Louis Bonnard | Ben Kapen |
 | Monique | Mary Ann O'Reilly |
 | Nanette Bonnard | Connie Simmons |
 | Philippe Bonnard | George S Irving |
-| Singing Ensemble | "i" Marc Anthony, Brian Shyer, George Connolly |
-| Singing Student of the St. Pierre Boys' School | Alan Blight, Brandy Wayne, Eric Hamilton, Gary Hamilton, Jeffrey Hamilton, Kevin Hamilton, Marc Anthony, Marc Winters, Mark Lonergan, Paul Dwyer, Scott Gandert, Teddy Williams, Tom De Mastri |
-| Suzanne Bonnard | Iva Withers, Jeanne Arnold |
+| Singing Ensemble | Brian Shyer |
+| Singing Ensemble | George Connolly |
+| Singing Ensemble | "i" Marc Anthony |
+| Singing Student of the St. Pierre Boys' School | Teddy Williams |
+| Singing Student of the St. Pierre Boys' School | Tom De Mastri |
+| Singing Student of the St. Pierre Boys' School | Brandy Wayne |
+| Singing Student of the St. Pierre Boys' School | Alan Blight |
+| Singing Student of the St. Pierre Boys' School | Eric Hamilton |
+| Singing Student of the St. Pierre Boys' School | Gary Hamilton |
+| Singing Student of the St. Pierre Boys' School | Jeffrey Hamilton |
+| Singing Student of the St. Pierre Boys' School | Kevin Hamilton |
+| Singing Student of the St. Pierre Boys' School | Marc Anthony |
+| Singing Student of the St. Pierre Boys' School | Marc Winters |
+| Singing Student of the St. Pierre Boys' School | Mark Lonergan |
+| Singing Student of the St. Pierre Boys' School | Paul Dwyer |
+| Singing Student of the St. Pierre Boys' School | Scott Gandert |
+| Suzanne Bonnard | Iva Withers |
+| Suzanne Bonnard | Jeanne Arnold |
 | Swing Dancer | Sammy Williams |
 | Sylvie [The Six Angels] | Tammie Fillhart |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -113,6 +637,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Bob Bernard |
 | stage manager | Jeff Chambers |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -126,17 +654,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on play) | Samuel Taylor |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Jacques Bonnard is a prize-winning photographer who travels the world. He returns to his 1920s French-Canadian village, after five years away, seeking the happy time of his childhood. His cantankerous but lovable father (Grandpere), two brothers and their wives, and their children all welcome him ("He's Back"). His stories of his travels have a profound effect on his nephew Bibi, who is having trouble at school and going through an especially rough puberty, inspiring the boy to want to live life to the fullest. Jacques goes to a nightclub and takes Grandpere and Bibi, where they are entertained by the dancers (Six Angels) ("Catch My Garter"). After their night on the town, Bibi begs Jacques to "Please Stay".
+When Bibi takes Grandpere's "naughty" pictures to school and is discovered, his stern father Philippe forces him to apologize to his school-mates. Bibi is embarrassed and upset and tries to cajole Jacques into taking him away when he leaves. Although Jacques at first agrees, thinking that Bibi will be a companion, he quickly realizes that this would not be good for Bibi.
+Meanwhile, Jacques finds it difficult to commit to his former sweetheart Laurie ("I Don't Remember You").  The couple finally realize that they have opposite ideas about life and the future ("Seeing Things"), with Laurie understanding that Jacques is emotionally a boy, like her students. Grandpere, Jacques and Bibi playfully sing an ode to "A Certain Girl". Jacques finally realizes that he returned home searching for family and love ("Running"), and understands that he must set out alone again.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Happy Time (musical)](https://en.wikipedia.org/wiki/The_Happy_Time_%28musical%29) (CC BY-SA).

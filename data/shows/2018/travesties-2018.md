@@ -1,30 +1,291 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-332285"
 title: "Travesties"
 slug: "travesties-2018"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2018-04-24"
-closing_date: "2018-06-17"
-preview_date: "2018-03-29"
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "American Airlines Theatre"
-  city: "New York"
-  id: "5013"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: "2018-03-29"
+  opening: "2018-04-24"
+  closing: "2018-06-17"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "American Airlines Theatre"
+      city: "New York"
+      start: "2018-04-24"
+      end: "2018-06-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lenin"
+      performer: "Dan Butler"
+      person_id: "20608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nadya"
+      performer: "Opal Alladin"
+      person_id: "86086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bennett"
+      performer: "Patrick Kerr"
+      person_id: "87209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Carr"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Joyce"
+      performer: "Peter McDonald"
+      person_id: "89331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lenin"
+      performer: "Richard Hollis"
+      person_id: "92825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nadya"
+      performer: "Rosalyn Coleman"
+      person_id: "95998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecily"
+      performer: "Sara Topham"
+      person_id: "98672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecily"
+      performer: "Sarah Killough"
+      person_id: "98750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gwendolen"
+      performer: "Scarlett Strallen"
+      person_id: "98905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tristan Tzara"
+      performer: "Seth Numrich"
+      person_id: "99344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Carr"
+      performer: "Tom Hollander"
+      person_id: "105445"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "producer (artistic director, menier chocolate factory)"
+      name: "David Babani"
+      person_id: "21513"
+    - department: "direction"
+      role: "producer (executive director, roundabout theatre company)"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "director"
+      name: "Patrick Marber"
+      person_id: "87223"
+    - department: "direction"
+      role: "producer (artistic director/ceo, roundabout theatre company)"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "design"
+      role: "sound design and original music"
+      name: "Adam Cork"
+      person_id: "766"
+    - department: "design"
+      role: "lighting design"
+      name: "Neil Austin"
+      person_id: "84098"
+    - department: "design"
+      role: "set and costume design"
+      name: "Tim Hatley"
+      person_id: "104950"
+  producers:
+    - role: "producer (originally produced by)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "producer (in association with)"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "producer (chief administrative officer, roundabout theatre company)"
+      name: "Steve Dow"
+      person_id: "101508"
+    - role: "producer (general manager, roundabout theatre company)"
+      name: "Sydney Beers"
+      person_id: "102516"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2018-04-01"
+  last_week: "2018-06-17"
+  weeks: 12
+  total_gross: 4355634
+  total_attendance: 54305
+  total_performances: 63
+  average_ticket: 80.21
+  average_capacity_pct: 83.1
+  best_week: "2018-06-17"
+  best_week_gross: 526489
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2018-04-01"
+      gross: 151212
+      attendance: 2468
+      capacity_pct: 85.22
+      performances: 0
+    - week: "2018-04-08"
+      gross: 289613
+      attendance: 4202
+      capacity_pct: 82.57
+      performances: 0
+    - week: "2018-04-15"
+      gross: 319040
+      attendance: 4512
+      capacity_pct: 77.58
+      performances: 0
+    - week: "2018-04-22"
+      gross: 319321
+      attendance: 5138
+      capacity_pct: 88.34
+      performances: 0
+    - week: "2018-04-29"
+      gross: 263664
+      attendance: 4217
+      capacity_pct: 82.87
+      performances: 7
+    - week: "2018-05-06"
+      gross: 378743
+      attendance: 4519
+      capacity_pct: 77.7
+      performances: 8
+    - week: "2018-05-13"
+      gross: 400681
+      attendance: 4578
+      capacity_pct: 78.71
+      performances: 8
+    - week: "2018-05-20"
+      gross: 418868
+      attendance: 4649
+      capacity_pct: 79.93
+      performances: 8
+    - week: "2018-05-27"
+      gross: 420272
+      attendance: 4781
+      capacity_pct: 82.2
+      performances: 8
+    - week: "2018-06-03"
+      gross: 410724
+      attendance: 4670
+      capacity_pct: 80.3
+      performances: 8
+    - week: "2018-06-10"
+      gross: 457007
+      attendance: 5079
+      capacity_pct: 87.33
+      performances: 8
+    - week: "2018-06-17"
+      gross: 526489
+      attendance: 5492
+      capacity_pct: 94.43
+      performances: 8
+wikipedia:
+  title: "Travesties"
+  url: "https://en.wikipedia.org/wiki/Travesties"
+  pageid: 534767
+  match_score: 4
+  summary: "Travesties is a 1974 play by Tom Stoppard. It centres on the figure of Henry Carr, an old man who reminisces about Zürich in 1917 during the First World War, and his interactions with James Joyce when he was writing Ulysses, Tristan Tzara during the rise of Dada, and Lenin leading up to the Russian Revolution, all of whom were living in Zürich at that time."
+  plot: "The play is set in Zürich, Switzerland during the First World War and in the 1970s. In 1917, three historically important figures were living in Zürich: the modernist author James Joyce, the communist revolutionary Lenin, and the Dada founder Tristan Tzara. The play centres on the less notable Henry Carr, a British consular official, as he recalls his encounters with these three. As he reminisces, Carr's memory becomes prone to distraction, and the narrative veers away from historical accuracy.\nThe young Carr spies on Lenin, argues with Tzara about the nature of true art, is persuaded by Joyce to play Algernon and later quarrels over the cost of buying new trousers for the role. The old Carr concludes the first act:\n\nI dreamed about him, dreamed I had him in the witness box, a masterly cross-examination, case practically won, admitted it all, the whole thing, the trousers, everything, and I flung at him – \"And what did you do in the Great War?\" \"I wrote Ulysses,\" he said. \"What did you do?\"Bloody nerve.\nAfter further confused memories and mix-ups in the second act, the old Carr concludes the play:\n\nGreat days ... Zurich during the war. Refugees, spies, exiles, painters, poets, writers, radicals of all kinds. I knew them all. Used to argue far into the night – at the Odeon, the Terrasse – I learned three things in Zurich during the war. I wrote them down. Firstly, you're either a revolutionary or you're not, and if you're not you might as well be an artist as anything else. Secondly, if you can't be an artist, you might as well be a revolutionary …I forget the third thing."
+  awards_text: "Awards\n1976 Broadway production\n1976 New York Drama Critics' Circle Award for Best Play\n1976 Tony Award for Best Play\n1976 Evening Standard Award for Best Comedy\n1976 Tony Award for Best Actor in a Play – John Wood\nNominations\n2017 West End production\nLaurence Olivier Award for Best Revival\nLaurence Olivier Award for Best Actor – Tom Hollander\nLaurence Olivier Award for Best Actor in a Supporting Role – Freddie Fox\nLaurence Olivier Award for Best Actress in a Supporting Role – Claire Foster\nLaurence Olivier Award for Best Sound Design – Adam Cork\nWhatsOnStage Award for Best Play Revival\nWhatsOnStage Award for Best Supporting Actor in a Play – Freddie Fox\n2018 Broadway revival\nTony Award for Best Revival of a Play\nTony Award for Best Actor in a Leading Role in a Play – Tom Hollander\nTony Award for Best Sound Design of a Play – Adam Cork\nTony Award for Best Direction of a Play – Patrick Marber\nDrama Desk Award for Best Revival of a Play\nDrama Desk Award for Outstanding Actor in a Play – Tom Hollander\nOuter Critics Circle Award for Outstanding Revival of a Play (Broadway or Off-Broadway)\nOuter Critics Circle Award for Outstanding Actor in a Play – Tom Hollander\nOuter Critics Circle Award for Outstanding Director of a Play – Patrick Marber\nDrama League Award for Outstanding Revival of a Broadway or Off-Broadway Play\nDistinguished Performance Award – Tom Hollander and Seth Numrich"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Travesties
 
 *Revival play · opened 24 April 2018 at the American Airlines Theatre, New York*
+
+## Summary
+
+Travesties is a 1974 play by Tom Stoppard. It centres on the figure of Henry Carr, an old man who reminisces about Zürich in 1917 during the First World War, and his interactions with James Joyce when he was writing Ulysses, Tristan Tzara during the rise of Dada, and Lenin leading up to the Russian Revolution, all of whom were living in Zürich at that time.
 
 ## Run
 
@@ -34,23 +295,41 @@ sources:
 | Previewed from | 2018-03-29 |
 | Closed | 2018-06-17 |
 | Performances | unknown |
-| Theatre | American Airlines Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | American Airlines Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Bennett | Patrick Kerr |
-| Cecily | Sara Topham, Sarah Killough |
+| Cecily | Sara Topham |
+| Cecily | Sarah Killough |
 | Gwendolen | Scarlett Strallen |
-| Henry Carr | Peter Bradbury, Tom Hollander |
+| Henry Carr | Tom Hollander |
+| Henry Carr | Peter Bradbury |
 | James Joyce | Peter McDonald |
-| Lenin | Dan Butler, Richard Hollis |
-| Nadya | Opal Alladin, Rosalyn Coleman |
+| Lenin | Dan Butler |
+| Lenin | Richard Hollis |
+| Nadya | Opal Alladin |
+| Nadya | Rosalyn Coleman |
 | Tristan Tzara | Seth Numrich |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,6 +359,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer (in association with) | Sonia Friedman Productions |
 | producer (originally produced by) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -87,18 +374,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | movement | Polly Bennett |
 | playwright | Tom Stoppard |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 2018-04-01 |
+| Last report | 2018-06-17 |
+| Total gross | $4,355,634 |
+| Paid attendance | 54,305 |
+| Reported performances | 63 |
+| Average ticket | $80.21 |
+| Average capacity | 83.1% |
+| Best week | 2018-06-17 · $526,489 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is set in Zürich, Switzerland during the First World War and in the 1970s. In 1917, three historically important figures were living in Zürich: the modernist author James Joyce, the communist revolutionary Lenin, and the Dada founder Tristan Tzara. The play centres on the less notable Henry Carr, a British consular official, as he recalls his encounters with these three. As he reminisces, Carr's memory becomes prone to distraction, and the narrative veers away from historical accuracy.
+The young Carr spies on Lenin, argues with Tzara about the nature of true art, is persuaded by Joyce to play Algernon and later quarrels over the cost of buying new trousers for the role. The old Carr concludes the first act:
+
+I dreamed about him, dreamed I had him in the witness box, a masterly cross-examination, case practically won, admitted it all, the whole thing, the trousers, everything, and I flung at him – "And what did you do in the Great War?" "I wrote Ulysses," he said. "What did you do?"Bloody nerve.
+After further confused memories and mix-ups in the second act, the old Carr concludes the play:
+
+Great days ... Zurich during the war. Refugees, spies, exiles, painters, poets, writers, radicals of all kinds. I knew them all. Used to argue far into the night – at the Odeon, the Terrasse – I learned three things in Zurich during the war. I wrote them down. Firstly, you're either a revolutionary or you're not, and if you're not you might as well be an artist as anything else. Secondly, if you can't be an artist, you might as well be a revolutionary …I forget the third thing.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Travesties](https://en.wikipedia.org/wiki/Travesties) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

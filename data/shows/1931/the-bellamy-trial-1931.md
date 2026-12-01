@@ -1,30 +1,228 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316459"
 title: "The Bellamy Trial"
 slug: "the-bellamy-trial-1931"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1931-04-22"
-closing_date: null
-preview_date: null
-performances: 16
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "48th Street Theatre"
-  city: "New York"
-  id: "7094"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-04-22"
+  closing: null
+counts:
+  previews: null
+  performances: 16
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "48th Street Theatre"
+      city: "New York"
+      start: "1931-04-22"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Court Attendant"
+      performer: "Alexander Leftwich"
+      person_id: "2653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrick Ives"
+      performer: "Ben Hoagland"
+      person_id: "9214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Gabriel Barretti"
+      performer: "Charles Esdale"
+      person_id: "16258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Melanie Cordier"
+      performer: "Clara Mahr"
+      person_id: "18513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Lambert"
+      performer: "EE Clive"
+      person_id: "26272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Ives"
+      performer: "Ellen Southbrook"
+      person_id: "30007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Farr"
+      performer: "Fred Eric"
+      person_id: "36392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Randolph Phillips"
+      performer: "Hannam Clark"
+      person_id: "43083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luigi Orsini"
+      performer: "Henry Sherwood"
+      person_id: "46379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Stanley"
+      performer: "Herbert Belmore"
+      person_id: "46527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Douglas Thorne"
+      performer: "Ian Emery"
+      person_id: "47912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Clerk"
+      performer: "Nat Foss"
+      person_id: "83720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stephen Bellamy"
+      performer: "Philip Tonge"
+      person_id: "89862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret Dunne"
+      performer: "Philippa Bevans"
+      person_id: "89881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Judge"
+      performer: "Ralph Roberts"
+      person_id: "91164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Daniel Ives"
+      performer: "Viola Roache"
+      person_id: "107596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elliott Farwell"
+      performer: "Wilfred Seagram"
+      person_id: "109884"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "EE Clive"
+      person_id: "26272"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Bellamy Trial"
+  url: "https://en.wikipedia.org/wiki/The_Bellamy_Trial"
+  pageid: 44343397
+  match_score: 4
+  summary: "The Bellamy Trial is a 1929 sound part-talkie American drama film directed by Monta Bell and written by Monta Bell and Joseph Farnham.  In addition to sequences with audible dialogue or talking sequences, the film features a synchronized musical score and sound effects along with English intertitles. The film stars Leatrice Joy, Betty Bronson, Edward J. Nugent, George Barraud, and Margaret Livingston. The film was released on January 23, 1929, by Metro-Goldwyn-Mayer. It was adapted from the 1927 novel The Bellamy Trial by Frances Noyes Hart, itself inspired by the Hall–Mills murder case."
+  plot: "For the murder of his wife, a husband along with a suspected female accomplice are put on trial. After a barrage of questions from the cross-examing district attorney, a surprise witness comes forth with testimony that may clear the two accused."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Bellamy Trial
 
 *Original play · opened 22 April 1931 at the 48th Street Theatre, New York*
+
+## Summary
+
+The Bellamy Trial is a 1929 sound part-talkie American drama film directed by Monta Bell and written by Monta Bell and Joseph Farnham.  In addition to sequences with audible dialogue or talking sequences, the film features a synchronized musical score and sound effects along with English intertitles. The film stars Leatrice Joy, Betty Bronson, Edward J. Nugent, George Barraud, and Margaret Livingston. The film was released on January 23, 1929, by Metro-Goldwyn-Mayer. It was adapted from the 1927 novel The Bellamy Trial by Frances Noyes Hart, itself inspired by the Hall–Mills murder case.
 
 ## Run
 
@@ -34,8 +232,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 16 |
-| Theatre | 48th Street Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | 48th Street Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,7 +263,15 @@ sources:
 | Susan Ives | Ellen Southbrook |
 | The Judge | Ralph Roberts |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -67,25 +279,58 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | EE Clive |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Frances Noyes Hart |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+For the murder of his wife, a husband along with a suspected female accomplice are put on trial. After a barrage of questions from the cross-examing district attorney, a surprise witness comes forth with testimony that may clear the two accused.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Bellamy Trial](https://en.wikipedia.org/wiki/The_Bellamy_Trial) (CC BY-SA).

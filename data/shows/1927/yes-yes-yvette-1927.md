@@ -1,30 +1,210 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2088"
 title: "Yes, Yes, Yvette"
 slug: "yes-yes-yvette-1927"
+aliases: []
 show_type: "musical"
 production_type: null
-opening_date: "1927-10-03"
-closing_date: null
-preview_date: null
-performances: 40
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Harris Theatre"
-  city: "New York"
-  id: "7342"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-10-03"
+  closing: null
+counts:
+  previews: null
+  performances: 40
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Harris Theatre"
+      city: "New York"
+      start: "1927-10-03"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Bishop Doran"
+      performer: "Arnold Lucy"
+      person_id: "6719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ethel Clark"
+      performer: "Brenda Bond"
+      person_id: "12703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "S. M. Ralston"
+      performer: "Charles Winninger"
+      person_id: "17169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sabel Terry"
+      performer: "Dorothy Waterman"
+      person_id: "25474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. P. Clark"
+      performer: "Frederick B Manatt"
+      person_id: "36859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mabel Terry"
+      performer: "Helene Lynd"
+      person_id: "45808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Bennett"
+      performer: "Jack Whiting"
+      person_id: "50748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yvette Ralston"
+      performer: "Jeanette MacDonald"
+      person_id: "53893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Van Dusen"
+      performer: "Joseph Herbert"
+      person_id: "59669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick Donnelly"
+      performer: "Roland Woodruff"
+      person_id: "95530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ralston"
+      performer: "Virginia Howell"
+      person_id: "107905"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Ben Jerome"
+      person_id: "9223"
+    - department: "music"
+      role: "lyricist"
+      name: "Irving Caesar"
+      person_id: "48728"
+    - department: "music"
+      role: "composer"
+      name: "Philip Charig"
+      person_id: "89687"
+    - department: "direction"
+      role: "director (staging)"
+      name: "H H Frazee"
+      person_id: "42604"
+    - department: "direction"
+      role: "choreographer"
+      name: "Sammy Lee"
+      person_id: "98282"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Yes, Yes, Yvette"
+  url: "https://en.wikipedia.org/wiki/Yes%2C_Yes%2C_Yvette"
+  pageid: 74100850
+  match_score: 4
+  summary: "Yes, Yes, Yvette is a musical in three acts with lyrics by Irving Caesar and music by Philip Charig and Ben Jerome. James Montgomery and William Cary Duncan co-authored the musical's book which was based on  Montgomery's 1916 play Nothing But the Truth which was in turn based on Frederic S. Isham's 1914 novel Nothing But the Truth. Producer Harry Frazee envisioned the work as a follow-up to the 1925 hit musical No, No, Nanette, a work which he had brought to the stage, and the work was billed as a companion piece to Nanette. Many of the cast members from Nanette's successful Chicago production also starred in Yvette."
+  plot: "Yes, Yes, Yvette takes place on Presidents' Day in Palm Beach, Florida."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Yes, Yes, Yvette
 
 *Musical · opened 03 October 1927 at the Harris Theatre, New York*
+
+## Summary
+
+Yes, Yes, Yvette is a musical in three acts with lyrics by Irving Caesar and music by Philip Charig and Ben Jerome. James Montgomery and William Cary Duncan co-authored the musical's book which was based on  Montgomery's 1916 play Nothing But the Truth which was in turn based on Frederic S. Isham's 1914 novel Nothing But the Truth. Producer Harry Frazee envisioned the work as a follow-up to the 1925 hit musical No, No, Nanette, a work which he had brought to the stage, and the work was billed as a companion piece to Nanette. Many of the cast members from Nanette's successful Chicago production also starred in Yvette.
 
 ## Run
 
@@ -34,8 +214,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 40 |
-| Theatre | Harris Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Harris Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +239,11 @@ sources:
 | Sabel Terry | Dorothy Waterman |
 | Yvette Ralston | Jeanette MacDonald |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -77,19 +267,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | P Dodd Ackerman |
 
-## Data gaps
+## Producing and Management
 
-- No preview date recorded.
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Yes, Yes, Yvette takes place on Presidents' Day in Palm Beach, Florida.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Yes, Yes, Yvette](https://en.wikipedia.org/wiki/Yes%2C_Yes%2C_Yvette) (CC BY-SA).

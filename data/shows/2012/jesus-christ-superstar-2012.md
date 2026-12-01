@@ -1,30 +1,463 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330110"
 title: "Jesus Christ Superstar"
 slug: "jesus-christ-superstar-2012"
+aliases:
+  - "Jesuchristo Superestrella (Mexican title)"
 show_type: "musical"
 production_type: "revival"
-opening_date: "2012-03-22"
-closing_date: "2012-07-01"
-preview_date: null
-performances: 116
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Neil Simon Theatre"
-  city: "New York"
-  id: "6985"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2012-03-22"
+  closing: "2012-07-01"
+counts:
+  previews: null
+  performances: 116
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Neil Simon Theatre"
+      city: "New York"
+      start: "2012-03-22"
+      end: "2012-07-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Annas"
+      performer: "Aaron Walpole"
+      person_id: "509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pontius Pilate"
+      performer: "Brent Carver"
+      person_id: "12755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Herod"
+      performer: "Bruce Dow"
+      person_id: "13158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Magdalene"
+      performer: "Chilina Kennedy"
+      person_id: "17618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary"
+      performer: "Jacqueline Burtney"
+      person_id: "50933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John"
+      performer: "Jason Sermonia"
+      person_id: "53187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas"
+      performer: "Jaz Sealey"
+      person_id: "53397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James The Lesser"
+      performer: "Jeremy Kushnier"
+      person_id: "54739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phillip"
+      performer: "Jonathan Winsby"
+      person_id: "59222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judas Iscariot"
+      performer: "Josh Young"
+      person_id: "60335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James"
+      performer: "Julius Sermonia"
+      person_id: "61360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth"
+      performer: "Karen Burthwright"
+      person_id: "61763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esther"
+      performer: "Katrina Reynolds"
+      person_id: "62787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah"
+      performer: "Kaylee Harwood"
+      person_id: "62918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Krista Leis"
+      person_id: "64123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rachel"
+      performer: "Laurin Padolina"
+      person_id: "65212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon Zealotes"
+      performer: "Lee Siegel"
+      person_id: "65731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caiaphas"
+      performer: "Marcus Nance"
+      person_id: "72230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matthew"
+      performer: "Mark Cassius"
+      person_id: "74599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth"
+      performer: "Mary Antonini"
+      person_id: "75561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thaddeus"
+      performer: "Matt Alfano"
+      person_id: "76543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Matthew Rossoff"
+      person_id: "76763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha"
+      performer: "Melissa O’Neil"
+      person_id: "78111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "Mike Nadajewski"
+      person_id: "79624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jesus of Nazareth"
+      performer: "Paul Nolan"
+      person_id: "87874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartholomew"
+      performer: "Ryan Gifford"
+      person_id: "97533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew"
+      performer: "Sandy Winsby"
+      person_id: "98565"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "associate musical director"
+      name: "Laura Burton"
+      person_id: "64869"
+    - department: "music"
+      role: "associate conductor"
+      name: "Matt Gallagher"
+      person_id: "76580"
+    - department: "music"
+      role: "musical director"
+      name: "Rick Fox"
+      person_id: "93321"
+    - department: "music"
+      role: "lyricist"
+      name: "Tim Rice"
+      person_id: "104990"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Bradley Rapier"
+      person_id: "12620"
+    - department: "direction"
+      role: "fight director"
+      name: "Daniel Levinson"
+      person_id: "20983"
+    - department: "direction"
+      role: "director"
+      name: "Des McAnuff"
+      person_id: "23162"
+    - department: "direction"
+      role: "assistant director"
+      name: "Lezlie Wade"
+      person_id: "67097"
+    - department: "direction"
+      role: "choreographer"
+      name: "Lisa Shriver"
+      person_id: "68054"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Marc Kimelman"
+      person_id: "72016"
+    - department: "design"
+      role: "lighting designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "sound designer"
+      name: "Jim Neil"
+      person_id: "55526"
+    - department: "design"
+      role: "costume designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robert Brill"
+      person_id: "93798"
+    - department: "design"
+      role: "video designer"
+      name: "Sean Nieuwenhuis"
+      person_id: "99160"
+    - department: "design"
+      role: "associate set designer"
+      name: "Steven C Kemp"
+      person_id: "101634"
+  producers:
+    - role: "producer"
+      name: "Dodger Properties"
+      person_id: "23693"
+    - role: "associate producer"
+      name: "Lauren Mitchell"
+      person_id: "65083"
+    - role: "producer (original)"
+      name: "The+Stratford+Shakespeare+Festival"
+      person_id: "103927"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2012-03-04"
+  last_week: "2012-07-01"
+  weeks: 18
+  total_gross: 10882991
+  total_attendance: 141223
+  total_performances: 116
+  average_ticket: 77.06
+  average_capacity_pct: 72.1
+  best_week: "2012-04-08"
+  best_week_gross: 904660
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2012-03-04"
+      gross: 370699
+      attendance: 5060
+      capacity_pct: 92.27
+      performances: 0
+    - week: "2012-03-11"
+      gross: 614299
+      attendance: 10233
+      capacity_pct: 93.3
+      performances: 0
+    - week: "2012-03-18"
+      gross: 649147
+      attendance: 10519
+      capacity_pct: 95.91
+      performances: 0
+    - week: "2012-03-25"
+      gross: 632019
+      attendance: 10601
+      capacity_pct: 96.65
+      performances: 4
+    - week: "2012-04-01"
+      gross: 750241
+      attendance: 8995
+      capacity_pct: 78.96
+      performances: 8
+    - week: "2012-04-08"
+      gross: 904660
+      attendance: 9239
+      capacity_pct: 81.1
+      performances: 8
+    - week: "2012-04-15"
+      gross: 836258
+      attendance: 9442
+      capacity_pct: 82.88
+      performances: 8
+    - week: "2012-04-22"
+      gross: 658515
+      attendance: 7385
+      capacity_pct: 64.83
+      performances: 8
+    - week: "2012-04-29"
+      gross: 626676
+      attendance: 7094
+      capacity_pct: 62.27
+      performances: 8
+    - week: "2012-05-06"
+      gross: 567282
+      attendance: 7121
+      capacity_pct: 62.51
+      performances: 8
+    - week: "2012-05-13"
+      gross: 583455
+      attendance: 7092
+      capacity_pct: 62.25
+      performances: 8
+    - week: "2012-05-20"
+      gross: 549379
+      attendance: 7373
+      capacity_pct: 64.72
+      performances: 8
+    - week: "2012-05-27"
+      gross: 542032
+      attendance: 7277
+      capacity_pct: 63.88
+      performances: 8
+    - week: "2012-06-03"
+      gross: 454745
+      attendance: 5822
+      capacity_pct: 51.11
+      performances: 8
+    - week: "2012-06-10"
+      gross: 483353
+      attendance: 6330
+      capacity_pct: 55.57
+      performances: 8
+    - week: "2012-06-17"
+      gross: 476383
+      attendance: 6251
+      capacity_pct: 54.87
+      performances: 8
+    - week: "2012-06-24"
+      gross: 505796
+      attendance: 6359
+      capacity_pct: 55.82
+      performances: 8
+    - week: "2012-07-01"
+      gross: 678052
+      attendance: 9030
+      capacity_pct: 79.27
+      performances: 8
+wikipedia:
+  title: "Jesus Christ Superstar"
+  url: "https://en.wikipedia.org/wiki/Jesus_Christ_Superstar"
+  pageid: 59554
+  match_score: 5
+  summary: "Jesus Christ Superstar is a sung-through rock opera with music by Andrew Lloyd Webber and lyrics by Tim Rice. Loosely based on the Gospel accounts of the Passion, the work interprets the psychology of Jesus and other characters, with much of the plot centred on Judas, who is disillusioned with the direction of Jesus' ministry. Contemporary attitudes, sensibilities, and slang pervade the rock opera's lyrics, and ironic allusions to modern life are scattered throughout the depiction of political events; stage and film productions accordingly contain many intentional anachronisms.\nInitially unable to get backing for a stage production, the composers released the score as a 1970 concept album, an immediate success which led to its Broadway stage debut in 1971. By 1980, the musical had grossed more than $237 million worldwide. Running over eight years in London between 1972 and 1980, the show held the record for longest-running West End musical until 1989 (overtaken by Cats)."
+  plot: "Judas Iscariot, one of the Twelve Apostles, worries that the followers of Jesus are getting out of control and may be seen as a threat by the Roman Empire, who might harshly suppress them (\"Heaven on Their Minds\").\nThe other apostles anticipate entering Jerusalem alongside Jesus and ask him about his plans, but Jesus tells them not to worry about the future. Meanwhile, Mary Magdalene tries to help Jesus relax. Judas warns Jesus to avoid Mary because a relationship with a prostitute could be seen as inconsistent with his teachings and be used against him. Jesus scolds Judas, saying he should not judge others unless he is free of sin. Jesus then reproaches the apostles and complains that none of them truly care for him (\"What's the Buzz/Strange Thing Mystifying\").\nMary reassures Jesus while anointing him. Judas fumes that the money spent on fine oil should have been used to help the poor. Jesus reasons they do not have the resources to end poverty, and that they should treasure what comforts they possess (\"Everything's Alright\").\nMeanwhile, Caiaphas, the High Priest of Israel, assembles the Pharisees and priests. Like Judas, they fear that Jesus's followers will be seen as a threat by the Romans, and that many innocent Jews might suffer the consequences. Thus, Caiaphas concludes that for the greater good, Jesus must be executed (\"This Jesus Must Die\"). As Jesus and his followers arrive exultantly in Jerusalem, they are confronted by Caiaphas, who demands that Jesus disperse the crowd. Jesus instead greets them (\"Hosanna\"). Simon the Zealot suggests that Jesus lead his mob in a war against Rome and gain absolute power (\"Simon Zealotes\"). Jesus rejects this, stating that none of his followers understand what true power is (\"Poor Jerusalem\").\nPontius Pilate, the governor of Judea, has a dream in which he meets a Galilean and then receives the blame for the man's violent death at the hands of a mob (\"Pilate's Dream\"). Jesus arrives at the Temple and finds that it is being used as a marketplace; angered by this, he drives everyone out. A group of lepers ask Jesus to heal them. Their number increases, and overwhelmed, Jesus rejects them (\"The Temple\"). Mary Magdalene sings Jesus to sleep (\"Everything's Alright (Reprise)\"). While he sleeps, Mary acknowledges that she is in love with him, and it frightens her (\"I Don't Know How to Love Him\").\nConflicted, Judas seeks out the Pharisees and proposes helping them arrest Jesus, believing that Jesus is out of control and that Jesus himself would approve of this action. In exchange for his help, Judas is offered thirty pieces of silver. Judas adamantly refuses, but then accepts upon Caiaphas's suggestion that he could use the money to help the poor (\"Damned for All Time/Blood Money\"). Judas tells the priests, on Thursday night, they will be finding him at the Garden of Gethsemane.\n\nJesus shares a Passover meal with his disciples, where they get drunk and pay little attention to him. He remarks that \"for all you care\" the wine they are drinking could be his blood and the bread his body. He asks them to remember him, and then, frustrated by their lack of understanding, he predicts that Peter will deny him three times that night, and that another one of them will betray him. Judas admits that he is the one who will betray Jesus and, saying that he does not understand why Jesus had no plan, leaves (\"The Last Supper\").\nThe remaining apostles fall asleep as Jesus retreats to the Garden of Gethsemane to pray. He tells God his doubts about whether his mission has had any success and pleads to find a way to avoid the horrible death that awaits him. Receiving no answer, he realises that there is no other way to complete his mission, and resigns himself to God's will (\"Gethsemane (I Only Want to Say)\"). Judas arrives with Roman soldiers and identifies Jesus by kissing him on the cheek. When Jesus is brought to trial before the Sanhedrin, Caiaphas and the priests send him to Pilate (\"The Arrest\"). …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Jesus Christ Superstar
 
 *Revival musical · opened 22 March 2012 at the Neil Simon Theatre, New York*
+
+## Summary
+
+Jesus Christ Superstar is a sung-through rock opera with music by Andrew Lloyd Webber and lyrics by Tim Rice. Loosely based on the Gospel accounts of the Passion, the work interprets the psychology of Jesus and other characters, with much of the plot centred on Judas, who is disillusioned with the direction of Jesus' ministry. Contemporary attitudes, sensibilities, and slang pervade the rock opera's lyrics, and ironic allusions to modern life are scattered throughout the depiction of political events; stage and film productions accordingly contain many intentional anachronisms.
+Initially unable to get backing for a stage production, the composers released the score as a 1970 concept album, an immediate success which led to its Broadway stage debut in 1971. By 1980, the musical had grossed more than $237 million worldwide. Running over eight years in London between 1972 and 1980, the show held the record for longest-running West End musical until 1989 (overtaken by Cats).
 
 ## Run
 
@@ -34,8 +467,14 @@ sources:
 | Previewed from | — |
 | Closed | 2012-07-01 |
 | Performances | 116 |
-| Theatre | Neil Simon Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Neil Simon Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +496,8 @@ sources:
 | Mary | Jacqueline Burtney |
 | Mary Magdalene | Chilina Kennedy |
 | Matthew | Mark Cassius |
-| Performer | Krista Leis, Matthew Rossoff |
+| Performer | Krista Leis |
+| Performer | Matthew Rossoff |
 | Peter | Mike Nadajewski |
 | Phillip | Jonathan Winsby |
 | Pontius Pilate | Brent Carver |
@@ -68,7 +508,11 @@ sources:
 | Thaddeus | Matt Alfano |
 | Thomas | Jaz Sealey |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -110,6 +554,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Dodger Properties |
 | producer (original) | The+Stratford+Shakespeare+Festival |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -118,18 +570,56 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Tom O'Horgan |
 | dramaturge | Chad Sylvain |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 18 |
+| First report | 2012-03-04 |
+| Last report | 2012-07-01 |
+| Total gross | $10,882,991 |
+| Paid attendance | 141,223 |
+| Reported performances | 116 |
+| Average ticket | $77.06 |
+| Average capacity | 72.1% |
+| Best week | 2012-04-08 · $904,660 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Judas Iscariot, one of the Twelve Apostles, worries that the followers of Jesus are getting out of control and may be seen as a threat by the Roman Empire, who might harshly suppress them ("Heaven on Their Minds").
+The other apostles anticipate entering Jerusalem alongside Jesus and ask him about his plans, but Jesus tells them not to worry about the future. Meanwhile, Mary Magdalene tries to help Jesus relax. Judas warns Jesus to avoid Mary because a relationship with a prostitute could be seen as inconsistent with his teachings and be used against him. Jesus scolds Judas, saying he should not judge others unless he is free of sin. Jesus then reproaches the apostles and complains that none of them truly care for him ("What's the Buzz/Strange Thing Mystifying").
+Mary reassures Jesus while anointing him. Judas fumes that the money spent on fine oil should have been used to help the poor. Jesus reasons they do not have the resources to end poverty, and that they should treasure what comforts they possess ("Everything's Alright").
+Meanwhile, Caiaphas, the High Priest of Israel, assembles the Pharisees and priests. Like Judas, they fear that Jesus's followers will be seen as a threat by the Romans, and that many innocent Jews might suffer the consequences. Thus, Caiaphas concludes that for the greater good, Jesus must be executed ("This Jesus Must Die"). As Jesus and his followers arrive exultantly in Jerusalem, they are confronted by Caiaphas, who demands that Jesus disperse the crowd. Jesus instead greets them ("Hosanna"). Simon the Zealot suggests that Jesus lead his mob in a war against Rome and gain absolute power ("Simon Zealotes"). Jesus rejects this, stating that none of his followers understand what true power is ("Poor Jerusalem").
+Pontius Pilate, the governor of Judea, has a dream in which he meets a Galilean and then receives the blame for the man's violent death at the hands of a mob ("Pilate's Dream"). Jesus arrives at the Temple and finds that it is being used as a marketplace; angered by this, he drives everyone out. A group of lepers ask Jesus to heal them. Their number increases, and overwhelmed, Jesus rejects them ("The Temple"). Mary Magdalene sings Jesus to sleep ("Everything's Alright (Reprise)"). While he sleeps, Mary acknowledges that she is in love with him, and it frightens her ("I Don't Know How to Love Him").
+Conflicted, Judas seeks out the Pharisees and proposes helping them arrest Jesus, believing that Jesus is out of control and that Jesus himself would approve of this action. In exchange for his help, Judas is offered thirty pieces of silver. Judas adamantly refuses, but then accepts upon Caiaphas's suggestion that he could use the money to help the poor ("Damned for All Time/Blood Money"). Judas tells the priests, on Thursday night, they will be finding him at the Garden of Gethsemane.
+
+Jesus shares a Passover meal with his disciples, where they get drunk and pay little attention to him. He remarks that "for all you care" the wine they are drinking could be his blood and the bread his body. He asks them to remember him, and then, frustrated by their lack of understanding, he predicts that Peter will deny him three times that night, and that another one of them will betray him. Judas admits that he is the one who will betray Jesus and, saying that he does not understand why Jesus had no plan, leaves ("The Last Supper").
+The remaining apostles fall asleep as Jesus retreats to the Garden of Gethsemane to pray. He tells God his doubts about whether his mission has had any success and pleads to find a way to avoid the horrible death that awaits him. Receiving no answer, he realises that there is no other way to complete his mission, and resigns himself to God's will ("Gethsemane (I Only Want to Say)"). Judas arrives with Roman soldiers and identifies Jesus by kissing him on the cheek. When Jesus is brought to trial before the Sanhedrin, Caiaphas and the priests send him to Pilate ("The Arrest"). …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Jesus Christ Superstar](https://en.wikipedia.org/wiki/Jesus_Christ_Superstar) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

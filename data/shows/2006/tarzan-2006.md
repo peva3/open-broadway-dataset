@@ -1,30 +1,845 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-9948"
 title: "Tarzan"
 slug: "tarzan-2006"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2006-05-10"
-closing_date: "2007-07-08"
-preview_date: null
-performances: 486
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Richard Rodgers Theatre"
-  city: "New York"
-  id: "6994"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2006-05-10"
+  closing: "2007-07-08"
+counts:
+  previews: null
+  performances: 486
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Richard Rodgers Theatre"
+      city: "New York"
+      start: "2006-05-10"
+      end: "2007-07-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Young Tarzan"
+      performer: "Alex Rutherford"
+      person_id: "2541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Anastacia McCleskey"
+      person_id: "4481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Andy Pellick"
+      person_id: "4893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Angela Phillips"
+      person_id: "4980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Celina Carvajal"
+      person_id: "15742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Terk"
+      performer: "Chester Gregory"
+      person_id: "17543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Tarzan"
+      performer: "Daniel Manche"
+      person_id: "20994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kerchak"
+      performer: "Darrin Baker"
+      person_id: "21337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Clayton"
+      performer: "Donnie R Keshawarz"
+      person_id: "24497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dwayne Clark"
+      person_id: "25961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Horace V Rogers"
+      person_id: "47304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "JD Aubrey Smith"
+      person_id: "49879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane Porter"
+      performer: "Jenn Gambatese"
+      person_id: "54410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Elliott Oyzon"
+      person_id: "57382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tarzan"
+      performer: "Josh Strickland"
+      person_id: "60328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joshua Kobak"
+      person_id: "60361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kara Madrid"
+      person_id: "61743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kearran Giovanni"
+      person_id: "62930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kevin Massey"
+      person_id: "63671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marcus Bellamy"
+      person_id: "72216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marlyn Oritz"
+      person_id: "74896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kala"
+      performer: "Merle Dandridge"
+      person_id: "78260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Hollick"
+      person_id: "78773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Natalie Silverlieb"
+      person_id: "83852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nick Sanchez"
+      person_id: "84709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Niki Scalera"
+      person_id: "84836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rachel Stern"
+      person_id: "90879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rika Okamoto"
+      person_id: "93406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sean Samuels"
+      person_id: "99172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kerchak"
+      performer: "Shuler Hensley"
+      person_id: "100002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stefan Raulston"
+      person_id: "101017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Porter"
+      performer: "Timothy Jerome"
+      person_id: "105071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Veronica deSoyza"
+      person_id: "107048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Whitney Osentoski"
+      person_id: "109808"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "conductor"
+      name: "Jim Abbott"
+      person_id: "55429"
+    - department: "music"
+      role: "lyricist"
+      name: "Phil Collins"
+      person_id: "89557"
+    - department: "direction"
+      role: "director"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "direction"
+      role: "associate director"
+      name: "Jeff Lee"
+      person_id: "54195"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Leonora Stapleton"
+      person_id: "66535"
+    - department: "direction"
+      role: "choreographer"
+      name: "Meryl Tankard"
+      person_id: "78328"
+    - department: "direction"
+      role: "fight director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "make-up design assistant"
+      name: "Angela Johnson"
+      person_id: "4961"
+    - department: "design"
+      role: "assistant aerial designer"
+      name: "Angela Phillips"
+      person_id: "4980"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Brian Webb"
+      person_id: "12969"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Daryl Stone"
+      person_id: "21369"
+    - department: "design"
+      role: "hair designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "associate sound designer"
+      name: "David Patridge"
+      person_id: "22123"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Jeremy Lee"
+      person_id: "54741"
+    - department: "design"
+      role: "sound designer"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Mary Nemecek Peterson"
+      person_id: "76142"
+    - department: "design"
+      role: "make-up designer"
+      name: "Naomi Donne"
+      person_id: "83666"
+    - department: "design"
+      role: "lighting designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "aerial designer"
+      name: "Pichón Baldinu"
+      person_id: "90137"
+    - department: "design"
+      role: "scenic design associate"
+      name: "Rosalind Coombes"
+      person_id: "95974"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+  producers:
+    - role: "associate producer"
+      name: "Marshall B Purdy"
+      person_id: "74969"
+    - role: "music producer"
+      name: "Paul Bogaev"
+      person_id: "87468"
+    - role: "producer and president, disney theatrical group"
+      name: "Thomas Schumacher"
+      person_id: "104746"
+  crew:
+    - role: "assistant stage manager"
+      name: "Allison A Lee"
+      person_id: "3856"
+    - role: "stage manager"
+      name: "Kenneth J McGee"
+      person_id: "63364"
+  orchestra:
+    - instrument: "flutes"
+      performer: "Anders Bostrom"
+      person_id: "4500"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Anthony Kadleck"
+      person_id: "6193"
+      chair: null
+    - instrument: "trombone"
+      performer: "Bruce Eidem"
+      person_id: "13161"
+      chair: null
+    - instrument: "reeds"
+      performer: "Charles Pillow"
+      person_id: "16839"
+      chair: null
+    - instrument: "keyboard 2"
+      performer: "Ethan Popp"
+      person_id: "31920"
+      chair: null
+    - instrument: "drums"
+      performer: "Gary Seligson"
+      person_id: "37764"
+      chair: null
+    - instrument: "bass"
+      performer: "Hugh Mason"
+      person_id: "47706"
+      chair: null
+    - instrument: "guitar"
+      performer: "JJ McGeehan"
+      person_id: "49935"
+      chair: null
+    - instrument: "keyboard 1"
+      performer: "James Abbott"
+      person_id: "51145"
+      chair: null
+    - instrument: "cello"
+      performer: "Jeanne LeBlanc"
+      person_id: "54000"
+      chair: null
+    - instrument: "keyboard 3"
+      performer: "Martyn Axe"
+      person_id: "75434"
+      chair: null
+    - instrument: "percussion"
+      performer: "Roger Squitero"
+      person_id: "95465"
+      chair: null
+    - instrument: "french horn"
+      performer: "Theresa MacDonnell"
+      person_id: "104246"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2006-03-26"
+  last_week: "2007-07-08"
+  weeks: 68
+  total_gross: 42722858
+  total_attendance: 580903
+  total_performances: 486
+  average_ticket: 73.55
+  average_capacity_pct: 85.2
+  best_week: "2006-12-31"
+  best_week_gross: 1057552
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2006-03-26"
+      gross: 149856
+      attendance: 2630
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2006-04-02"
+      gross: 307255
+      attendance: 5256
+      capacity_pct: 99.92
+      performances: 0
+    - week: "2006-04-09"
+      gross: 305710
+      attendance: 5260
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2006-04-16"
+      gross: 391794
+      attendance: 6575
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2006-04-23"
+      gross: 460527
+      attendance: 7843
+      capacity_pct: 100.01
+      performances: 0
+    - week: "2006-04-30"
+      gross: 384103
+      attendance: 6575
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2006-05-07"
+      gross: 518310
+      attendance: 9194
+      capacity_pct: 99.88
+      performances: 0
+    - week: "2006-05-14"
+      gross: 618338
+      attendance: 10185
+      capacity_pct: 96.52
+      performances: 6
+    - week: "2006-05-21"
+      gross: 690700
+      attendance: 9922
+      capacity_pct: 94.03
+      performances: 8
+    - week: "2006-05-28"
+      gross: 776562
+      attendance: 10108
+      capacity_pct: 95.79
+      performances: 8
+    - week: "2006-06-04"
+      gross: 720053
+      attendance: 9601
+      capacity_pct: 90.99
+      performances: 8
+    - week: "2006-06-11"
+      gross: 806637
+      attendance: 10458
+      capacity_pct: 99.11
+      performances: 8
+    - week: "2006-06-18"
+      gross: 816598
+      attendance: 10293
+      capacity_pct: 97.55
+      performances: 8
+    - week: "2006-06-25"
+      gross: 821218
+      attendance: 10388
+      capacity_pct: 98.45
+      performances: 8
+    - week: "2006-07-02"
+      gross: 820348
+      attendance: 9754
+      capacity_pct: 92.44
+      performances: 8
+    - week: "2006-07-09"
+      gross: 786183
+      attendance: 9524
+      capacity_pct: 90.26
+      performances: 8
+    - week: "2006-07-16"
+      gross: 837723
+      attendance: 10338
+      capacity_pct: 97.97
+      performances: 8
+    - week: "2006-07-23"
+      gross: 842869
+      attendance: 10233
+      capacity_pct: 96.98
+      performances: 8
+    - week: "2006-07-30"
+      gross: 857425
+      attendance: 10304
+      capacity_pct: 97.65
+      performances: 8
+    - week: "2006-08-06"
+      gross: 807192
+      attendance: 9936
+      capacity_pct: 94.16
+      performances: 8
+    - week: "2006-08-13"
+      gross: 843432
+      attendance: 9999
+      capacity_pct: 94.76
+      performances: 8
+    - week: "2006-08-20"
+      gross: 789289
+      attendance: 9460
+      capacity_pct: 89.65
+      performances: 8
+    - week: "2006-08-27"
+      gross: 696926
+      attendance: 8461
+      capacity_pct: 80.18
+      performances: 8
+    - week: "2006-09-03"
+      gross: 740643
+      attendance: 8758
+      capacity_pct: 83.0
+      performances: 8
+    - week: "2006-09-10"
+      gross: 563217
+      attendance: 7019
+      capacity_pct: 66.52
+      performances: 8
+    - week: "2006-09-17"
+      gross: 610250
+      attendance: 7899
+      capacity_pct: 74.86
+      performances: 8
+    - week: "2006-09-24"
+      gross: 585659
+      attendance: 7932
+      capacity_pct: 75.17
+      performances: 8
+    - week: "2006-10-01"
+      gross: 577748
+      attendance: 7402
+      capacity_pct: 70.15
+      performances: 8
+    - week: "2006-10-08"
+      gross: 686392
+      attendance: 8803
+      capacity_pct: 83.42
+      performances: 8
+    - week: "2006-10-15"
+      gross: 641120
+      attendance: 8351
+      capacity_pct: 79.14
+      performances: 8
+    - week: "2006-10-22"
+      gross: 641979
+      attendance: 8262
+      capacity_pct: 78.3
+      performances: 8
+    - week: "2006-10-29"
+      gross: 605547
+      attendance: 8037
+      capacity_pct: 76.17
+      performances: 8
+    - week: "2006-11-05"
+      gross: 598622
+      attendance: 7708
+      capacity_pct: 73.05
+      performances: 8
+    - week: "2006-11-12"
+      gross: 636318
+      attendance: 8204
+      capacity_pct: 77.75
+      performances: 8
+    - week: "2006-11-19"
+      gross: 593543
+      attendance: 8300
+      capacity_pct: 78.66
+      performances: 8
+    - week: "2006-11-26"
+      gross: 919950
+      attendance: 9281
+      capacity_pct: 87.95
+      performances: 8
+    - week: "2006-12-03"
+      gross: 646064
+      attendance: 8328
+      capacity_pct: 78.92
+      performances: 8
+    - week: "2006-12-10"
+      gross: 684662
+      attendance: 8746
+      capacity_pct: 82.88
+      performances: 8
+    - week: "2006-12-17"
+      gross: 638817
+      attendance: 7913
+      capacity_pct: 74.99
+      performances: 8
+    - week: "2006-12-24"
+      gross: 759324
+      attendance: 7836
+      capacity_pct: 74.26
+      performances: 8
+    - week: "2006-12-31"
+      gross: 1057552
+      attendance: 10552
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2007-01-07"
+      gross: 672317
+      attendance: 9293
+      capacity_pct: 88.07
+      performances: 8
+    - week: "2007-01-14"
+      gross: 613354
+      attendance: 8869
+      capacity_pct: 84.05
+      performances: 8
+    - week: "2007-01-21"
+      gross: 472524
+      attendance: 7464
+      capacity_pct: 70.74
+      performances: 8
+    - week: "2007-01-28"
+      gross: 474900
+      attendance: 7494
+      capacity_pct: 71.02
+      performances: 8
+    - week: "2007-02-04"
+      gross: 451322
+      attendance: 7584
+      capacity_pct: 71.87
+      performances: 8
+    - week: "2007-02-11"
+      gross: 465111
+      attendance: 7477
+      capacity_pct: 70.86
+      performances: 8
+    - week: "2007-02-18"
+      gross: 640900
+      attendance: 9097
+      capacity_pct: 86.21
+      performances: 8
+    - week: "2007-02-25"
+      gross: 644818
+      attendance: 9740
+      capacity_pct: 92.3
+      performances: 8
+    - week: "2007-03-04"
+      gross: 483503
+      attendance: 7725
+      capacity_pct: 73.21
+      performances: 8
+    - week: "2007-03-11"
+      gross: 562095
+      attendance: 8474
+      capacity_pct: 80.31
+      performances: 8
+    - week: "2007-03-18"
+      gross: 644115
+      attendance: 9582
+      capacity_pct: 90.81
+      performances: 8
+    - week: "2007-03-25"
+      gross: 608998
+      attendance: 9235
+      capacity_pct: 87.52
+      performances: 8
+    - week: "2007-04-01"
+      gross: 647369
+      attendance: 9333
+      capacity_pct: 88.45
+      performances: 8
+    - week: "2007-04-08"
+      gross: 863172
+      attendance: 10252
+      capacity_pct: 97.16
+      performances: 8
+    - week: "2007-04-15"
+      gross: 698041
+      attendance: 9191
+      capacity_pct: 87.1
+      performances: 8
+    - week: "2007-04-22"
+      gross: 563186
+      attendance: 8059
+      capacity_pct: 76.37
+      performances: 8
+    - week: "2007-04-29"
+      gross: 547876
+      attendance: 8001
+      capacity_pct: 75.82
+      performances: 8
+    - week: "2007-05-06"
+      gross: 481165
+      attendance: 7212
+      capacity_pct: 68.35
+      performances: 8
+    - week: "2007-05-13"
+      gross: 477562
+      attendance: 7339
+      capacity_pct: 69.55
+      performances: 8
+    - week: "2007-05-20"
+      gross: 509566
+      attendance: 7503
+      capacity_pct: 71.11
+      performances: 8
+    - week: "2007-05-27"
+      gross: 545171
+      attendance: 8114
+      capacity_pct: 76.9
+      performances: 8
+    - week: "2007-06-03"
+      gross: 475065
+      attendance: 7192
+      capacity_pct: 68.16
+      performances: 8
+    - week: "2007-06-10"
+      gross: 524206
+      attendance: 7790
+      capacity_pct: 73.82
+      performances: 8
+    - week: "2007-06-17"
+      gross: 516251
+      attendance: 7943
+      capacity_pct: 75.27
+      performances: 8
+    - week: "2007-06-24"
+      gross: 605781
+      attendance: 9130
+      capacity_pct: 86.52
+      performances: 8
+    - week: "2007-07-01"
+      gross: 635186
+      attendance: 9803
+      capacity_pct: 92.9
+      performances: 8
+    - week: "2007-07-08"
+      gross: 662849
+      attendance: 10379
+      capacity_pct: 98.36
+      performances: 8
+wikipedia:
+  title: "Tarzan (musical)"
+  url: "https://en.wikipedia.org/wiki/Tarzan_%28musical%29"
+  pageid: 4402844
+  match_score: 13
+  summary: "Tarzan is a musical based on the Walt Disney Animation Studios 1999 film of the same name, with music and lyrics by Phil Collins, and a book by David Henry Hwang. The musical follows Tarzan, who is raised by gorillas in West Africa. He meets Jane, a young English naturalist, and falls in love, unknowing that Jane's entourage plans to kill the gorillas.\nThe original Broadway production opened in 2006, directed and designed by Bob Crowley with choreography by Meryl Tankard. The production ran for 35 previews and 486 performances. Subsequently, the show has been staged in several other countries and by regional theatres."
+  plot: "Off the West African coast, a young English couple and their newborn son barely survive a shipwreck and land in Africa. They construct a tree house for their son before being killed by a leopard named Sabor. In the African Jungle, Kerchak, the leader of a tribe of gorillas admires his new infant son with his mate, Kala (\"Two Worlds\"). Sabor suddenly appears and kidnaps the newborn baby gorilla. Kala goes off to find her son but finds the human boy instead and names him Tarzan. She mothers him and raises him despite Kerchak's refusal to treat Tarzan as his son (\"You'll Be In My Heart\").\nAs a young child, Tarzan finds that he cannot keep up with the tribe, while Kerchak views him as a threat. Despite this, Tarzan is befriended by the lighthearted Terk, a young gorilla who teaches him the ways of the gorillas (\"Who Better Than Me\"). However, Kerchak finds Tarzan constructing a spear, and assuming he intends to hurt the gorillas, he holds Kala accountable (\"No Other Way\"). Kala worries for him and goes off to find him. She discovers him despairing by the water's edge (\"I Need To Know\"). Kala tells him that even though they look different, underneath the skin, they are just the same, reigniting Tarzan's desire to become the best ape ever.\nYears pass, and Tarzan grows into a young man, athletic and resourceful (\"Son of Man\"), accepted by many of the gorillas as one of their own, except for Kerchak. Kala tries to convince Kerchak to accept Tarzan (\"Sure As Sun Turns To Moon\"). Kerchak won't change his mind until Tarzan kills Sabor to avenge his parents and prevent him from terrorizing the tribe any longer. Suddenly, gunshots are heard throughout the jungle, causing the tribe to scatter while Tarzan investigates what scared them away. Deep in the jungle, Jane Porter, a young English naturalist, is overwhelmed by the thrillingly diverse jungle life (\"Waiting For This Moment\"). While exploring, she is attacked by a giant spider but is rescued by Tarzan. Tarzan and Jane carefully assess each other as they realize their similar qualities (\"Different\").\n\nAt the Porter expedition site, Terk and the other gorillas discover the site and all of its unique features, and do some redecorating (\"Trashin' The Camp\"). Jane returns to the site with Tarzan, and she is thrilled by the tribe of gorillas. Kerchak arrives and scares the gorillas off. Jane tries to convince her father, Professor Porter, and their guide, Clayton, that she discovered a wild man and a tribe of apes. Kerchak forbids contact with the humans, but Tarzan and Jane grow to love each other and Jane tells her father more about the wild ape man (\"Like No Man I've Ever Seen\"). Tarzan soon visits the humans and becomes properly acquainted with them, especially Jane, though Clayton becomes jealous of their love.\nJane tries to teach Tarzan more about humans and human life, while Tarzan shows her his jungle world, too (\"Strangers Like Me\"); all the while, Jane tries to cope with her emotions (\"For The First Time\"). She tries to tell her father to stop Clayton's plans of killing the gorillas, but Clayton, wanting to achieve his goal, tricks Tarzan into taking the humans to the gorilla nesting grounds. Tarzan asks Terk to help him by keeping Kerchak away, and Terk agrees (\"Who Better Than Me (Reprise)\"). As Tarzan shows the humans his gorilla family, Kerchak arrives anyway, scattering the humans and demanding that Tarzan choose who he is. Realizing her son is torn between his loyalty to his gorilla family and his need to be with humans, Kala shows Tarzan the treehouse his parents built and he discovers all of their belongings (\"Everything That I Am\"). He decides to go to England with Jane and live as a human and he tells Kala his decision (\"You'll Be In My Heart (Reprise)\").\nTarzan approaches Jane and Porter, announcing his intention to leave the jungle and be with Jane. At the same time, however, Clayton seizes the opportunity to capture the gorillas once and for all, and manages to shoot …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Tarzan
 
 *Original musical · opened 10 May 2006 at the Richard Rodgers Theatre, New York*
+
+## Summary
+
+Tarzan is a musical based on the Walt Disney Animation Studios 1999 film of the same name, with music and lyrics by Phil Collins, and a book by David Henry Hwang. The musical follows Tarzan, who is raised by gorillas in West Africa. He meets Jane, a young English naturalist, and falls in love, unknowing that Jane's entourage plans to kill the gorillas.
+The original Broadway production opened in 2006, directed and designed by Bob Crowley with choreography by Meryl Tankard. The production ran for 35 previews and 486 performances. Subsequently, the show has been staged in several other countries and by regional theatres.
 
 ## Run
 
@@ -34,25 +849,59 @@ sources:
 | Previewed from | — |
 | Closed | 2007-07-08 |
 | Performances | 486 |
-| Theatre | Richard Rodgers Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Richard Rodgers Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Ensemble | Anastacia McCleskey, Andy Pellick, Celina Carvajal, Dwayne Clark, Horace V Rogers, John Elliott Oyzon, Kara Madrid, Kearran Giovanni, Kevin Massey, Marcus Bellamy, Marlyn Oritz, Michael Hollick, Niki Scalera, Rika Okamoto, Sean Samuels, Stefan Raulston |
+| Ensemble | Stefan Raulston |
+| Ensemble | Celina Carvajal |
+| Ensemble | Dwayne Clark |
+| Ensemble | Anastacia McCleskey |
+| Ensemble | Horace V Rogers |
+| Ensemble | Andy Pellick |
+| Ensemble | John Elliott Oyzon |
+| Ensemble | Kara Madrid |
+| Ensemble | Kearran Giovanni |
+| Ensemble | Kevin Massey |
+| Ensemble | Marcus Bellamy |
+| Ensemble | Marlyn Oritz |
+| Ensemble | Michael Hollick |
+| Ensemble | Niki Scalera |
+| Ensemble | Rika Okamoto |
+| Ensemble | Sean Samuels |
 | Jane Porter | Jenn Gambatese |
 | Kala | Merle Dandridge |
-| Kerchak | Darrin Baker, Shuler Hensley |
+| Kerchak | Shuler Hensley |
+| Kerchak | Darrin Baker |
 | Mr. Clayton | Donnie R Keshawarz |
-| Performer | Angela Phillips, JD Aubrey Smith, Joshua Kobak, Natalie Silverlieb, Nick Sanchez, Rachel Stern, Veronica deSoyza, Whitney Osentoski |
+| Performer | Veronica deSoyza |
+| Performer | Whitney Osentoski |
+| Performer | Angela Phillips |
+| Performer | JD Aubrey Smith |
+| Performer | Joshua Kobak |
+| Performer | Natalie Silverlieb |
+| Performer | Nick Sanchez |
+| Performer | Rachel Stern |
 | Professor Porter | Timothy Jerome |
 | Tarzan | Josh Strickland |
 | Terk | Chester Gregory |
-| Young Tarzan | Alex Rutherford, Daniel Manche |
+| Young Tarzan | Daniel Manche |
+| Young Tarzan | Alex Rutherford |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -154,16 +1003,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Tom Shane Bussey |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 68 |
+| First report | 2006-03-26 |
+| Last report | 2007-07-08 |
+| Total gross | $42,722,858 |
+| Paid attendance | 580,903 |
+| Reported performances | 486 |
+| Average ticket | $73.55 |
+| Average capacity | 85.2% |
+| Best week | 2006-12-31 · $1,057,552 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Off the West African coast, a young English couple and their newborn son barely survive a shipwreck and land in Africa. They construct a tree house for their son before being killed by a leopard named Sabor. In the African Jungle, Kerchak, the leader of a tribe of gorillas admires his new infant son with his mate, Kala ("Two Worlds"). Sabor suddenly appears and kidnaps the newborn baby gorilla. Kala goes off to find her son but finds the human boy instead and names him Tarzan. She mothers him and raises him despite Kerchak's refusal to treat Tarzan as his son ("You'll Be In My Heart").
+As a young child, Tarzan finds that he cannot keep up with the tribe, while Kerchak views him as a threat. Despite this, Tarzan is befriended by the lighthearted Terk, a young gorilla who teaches him the ways of the gorillas ("Who Better Than Me"). However, Kerchak finds Tarzan constructing a spear, and assuming he intends to hurt the gorillas, he holds Kala accountable ("No Other Way"). Kala worries for him and goes off to find him. She discovers him despairing by the water's edge ("I Need To Know"). Kala tells him that even though they look different, underneath the skin, they are just the same, reigniting Tarzan's desire to become the best ape ever.
+Years pass, and Tarzan grows into a young man, athletic and resourceful ("Son of Man"), accepted by many of the gorillas as one of their own, except for Kerchak. Kala tries to convince Kerchak to accept Tarzan ("Sure As Sun Turns To Moon"). Kerchak won't change his mind until Tarzan kills Sabor to avenge his parents and prevent him from terrorizing the tribe any longer. Suddenly, gunshots are heard throughout the jungle, causing the tribe to scatter while Tarzan investigates what scared them away. Deep in the jungle, Jane Porter, a young English naturalist, is overwhelmed by the thrillingly diverse jungle life ("Waiting For This Moment"). While exploring, she is attacked by a giant spider but is rescued by Tarzan. Tarzan and Jane carefully assess each other as they realize their similar qualities ("Different").
+
+At the Porter expedition site, Terk and the other gorillas discover the site and all of its unique features, and do some redecorating ("Trashin' The Camp"). Jane returns to the site with Tarzan, and she is thrilled by the tribe of gorillas. Kerchak arrives and scares the gorillas off. Jane tries to convince her father, Professor Porter, and their guide, Clayton, that she discovered a wild man and a tribe of apes. Kerchak forbids contact with the humans, but Tarzan and Jane grow to love each other and Jane tells her father more about the wild ape man ("Like No Man I've Ever Seen"). Tarzan soon visits the humans and becomes properly acquainted with them, especially Jane, though Clayton becomes jealous of their love.
+Jane tries to teach Tarzan more about humans and human life, while Tarzan shows her his jungle world, too ("Strangers Like Me"); all the while, Jane tries to cope with her emotions ("For The First Time"). She tries to tell her father to stop Clayton's plans of killing the gorillas, but Clayton, wanting to achieve his goal, tricks Tarzan into taking the humans to the gorilla nesting grounds. Tarzan asks Terk to help him by keeping Kerchak away, and Terk agrees ("Who Better Than Me (Reprise)"). As Tarzan shows the humans his gorilla family, Kerchak arrives anyway, scattering the humans and demanding that Tarzan choose who he is. Realizing her son is torn between his loyalty to his gorilla family and his need to be with humans, Kala shows Tarzan the treehouse his parents built and he discovers all of their belongings ("Everything That I Am"). He decides to go to England with Jane and live as a human and he tells Kala his decision ("You'll Be In My Heart (Reprise)").
+Tarzan approaches Jane and Porter, announcing his intention to leave the jungle and be with Jane. At the same time, however, Clayton seizes the opportunity to capture the gorillas once and for all, and manages to shoot …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Tarzan (musical)](https://en.wikipedia.org/wiki/Tarzan_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

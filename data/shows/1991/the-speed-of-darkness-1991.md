@@ -1,30 +1,238 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323966"
 title: "The Speed of Darkness"
 slug: "the-speed-of-darkness-1991"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1991-02-28"
-closing_date: "1991-03-30"
-preview_date: null
-performances: 36
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1991-02-28"
+  closing: "1991-03-30"
+counts:
+  previews: null
+  performances: 36
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1991-02-28"
+      end: "1991-03-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mary"
+      performer: "Abigael Sanders"
+      person_id: "586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "Alan Mozes"
+      person_id: "1890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary"
+      performer: "Kathryn Erbe"
+      person_id: "62611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Len Cariou"
+      person_id: "65919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne"
+      performer: "Lisa Eichhorn"
+      person_id: "67978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne"
+      performer: "Lisa Sloan"
+      person_id: "68056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "Robert Sean Leonard"
+      person_id: "94791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lou"
+      performer: "Stephen Lang"
+      person_id: "101319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "William Wise"
+      person_id: "111719"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "direction"
+      role: "director"
+      name: "Robert Falls"
+      person_id: "94085"
+    - department: "design"
+      role: "costume designer"
+      name: "Merrily Murray Walsh"
+      person_id: "78295"
+    - department: "design"
+      role: "lighting designer"
+      name: "Michael S Philippi"
+      person_id: "79138"
+    - department: "design"
+      role: "scenic designer"
+      name: "Thomas Lynch"
+      person_id: "104615"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate producer"
+      name: "Constance Towers"
+      person_id: "19612"
+    - role: "producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+  crew:
+    - role: "stage manager"
+      name: "Jay Adler"
+      person_id: "53230"
+    - role: "production stage manager"
+      name: "William Dodds"
+      person_id: "110504"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1991-02-17"
+  last_week: "1991-03-31"
+  weeks: 7
+  total_gross: 375965
+  total_attendance: 24474
+  total_performances: 36
+  average_ticket: 15.36
+  average_capacity_pct: 46.3
+  best_week: "1991-03-17"
+  best_week_gross: 62903
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1991-02-17"
+      gross: 28060
+      attendance: 1903
+      capacity_pct: 46.73
+      performances: 0
+    - week: "1991-02-24"
+      gross: 60235
+      attendance: 4103
+      capacity_pct: 50.38
+      performances: 0
+    - week: "1991-03-03"
+      gross: 56481
+      attendance: 3637
+      capacity_pct: 44.66
+      performances: 4
+    - week: "1991-03-10"
+      gross: 60810
+      attendance: 4027
+      capacity_pct: 49.45
+      performances: 8
+    - week: "1991-03-17"
+      gross: 62903
+      attendance: 4261
+      capacity_pct: 52.32
+      performances: 8
+    - week: "1991-03-24"
+      gross: 57846
+      attendance: 3659
+      capacity_pct: 44.93
+      performances: 8
+    - week: "1991-03-31"
+      gross: 49630
+      attendance: 2884
+      capacity_pct: 35.41
+      performances: 8
+wikipedia:
+  title: "The Speed of Darkness (play)"
+  url: "https://en.wikipedia.org/wiki/The_Speed_of_Darkness_%28play%29"
+  pageid: 23954865
+  match_score: 13
+  summary: "The Speed of Darkness is a 1989 play written by Steve Tesich. The play is about two Vietnam War veterans who meet again after eighteen years. One man, Joe. is a success, while the other, Lou, is a failure. A long hidden secret threatens to destroy both men.\nThe play opened in Chicago at the Goodman Theatre in 1989 and debuted on Broadway in 1991 at the Belasco Theatre. The 1991 production received two Tony Award nominations for best actor and actress in a play,"
+  plot: "Joe is a successful businessman and a popular member of his community. He is a Vietnam War veteran. A hero to his neighbors. A construction contractor who has achieved phenomenal commercial success after the war. He is a family man. He has been named South Dakota's Man of the Year.\nEverything is going perfectly until he meets a fellow Vietnam War vet, Lou. Lou, by contrast, is a total failure, a homeless man who has been shattered by the war. During this unexpected encounter, Lou reveals secrets that threaten to undermine Joe's perfect world. Joe discovers that his daughter is not his own. But what brings their world crashing down is the long-held secret that Lou reveals on how Joe began his rise to success.\nJoe's fortune was based on a crime. Both Joe and Lou were complicit. They had illegally dumped barrels of toxic waste on the bluffs overlooking the area. The toxins polluted and poisoned the water supply in the region. Lou commits suicide. Joe must come to terms with their illegal act."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Speed of Darkness
 
 *Original play · opened 28 February 1991 at the Belasco Theatre, New York*
+
+## Summary
+
+The Speed of Darkness is a 1989 play written by Steve Tesich. The play is about two Vietnam War veterans who meet again after eighteen years. One man, Joe. is a success, while the other, Lou, is a failure. A long hidden secret threatens to destroy both men.
+The play opened in Chicago at the Goodman Theatre in 1989 and debuted on Broadway in 1991 at the Belasco Theatre. The 1991 production received two Tony Award nominations for best actor and actress in a play,
 
 ## Run
 
@@ -34,20 +242,34 @@ sources:
 | Previewed from | — |
 | Closed | 1991-03-30 |
 | Performances | 36 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Anne | Lisa Eichhorn, Lisa Sloan |
-| Eddie | Alan Mozes, Robert Sean Leonard |
-| Joe | Len Cariou, William Wise |
+| Anne | Lisa Eichhorn |
+| Anne | Lisa Sloan |
+| Eddie | Alan Mozes |
+| Eddie | Robert Sean Leonard |
+| Joe | William Wise |
+| Joe | Len Cariou |
 | Lou | Stephen Lang |
-| Mary | Abigael Sanders, Kathryn Erbe |
+| Mary | Abigael Sanders |
+| Mary | Kathryn Erbe |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -89,6 +311,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | William Dodds |
 | stage manager | Jay Adler |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +323,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 1991-02-17 |
+| Last report | 1991-03-31 |
+| Total gross | $375,965 |
+| Paid attendance | 24,474 |
+| Reported performances | 36 |
+| Average ticket | $15.36 |
+| Average capacity | 46.3% |
+| Best week | 1991-03-17 · $62,903 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Joe is a successful businessman and a popular member of his community. He is a Vietnam War veteran. A hero to his neighbors. A construction contractor who has achieved phenomenal commercial success after the war. He is a family man. He has been named South Dakota's Man of the Year.
+Everything is going perfectly until he meets a fellow Vietnam War vet, Lou. Lou, by contrast, is a total failure, a homeless man who has been shattered by the war. During this unexpected encounter, Lou reveals secrets that threaten to undermine Joe's perfect world. Joe discovers that his daughter is not his own. But what brings their world crashing down is the long-held secret that Lou reveals on how Joe began his rise to success.
+Joe's fortune was based on a crime. Both Joe and Lou were complicit. They had illegally dumped barrels of toxic waste on the bluffs overlooking the area. The toxins polluted and poisoned the water supply in the region. Lou commits suicide. Joe must come to terms with their illegal act.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Speed of Darkness (play)](https://en.wikipedia.org/wiki/The_Speed_of_Darkness_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

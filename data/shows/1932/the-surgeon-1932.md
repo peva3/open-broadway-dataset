@@ -1,25 +1,286 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314601"
 title: "The Surgeon"
 slug: "the-surgeon-1932"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1932-10-27"
-closing_date: null
-preview_date: null
-performances: 5
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belmont Theatre"
-  city: "New York"
-  id: "5624"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1932-10-27"
+  closing: null
+counts:
+  previews: null
+  performances: 5
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belmont Theatre"
+      city: "New York"
+      start: "1932-10-27"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Ann Smith"
+      person_id: "5425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Blanche Gordon"
+      person_id: "11786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bresci Thompson"
+      person_id: "12771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carlotta Hoff"
+      person_id: "14550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Strong"
+      performer: "Carolyn Wills"
+      person_id: "15071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charlotte Kybitz"
+      person_id: "17330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Allgood"
+      performer: "David Baylor"
+      person_id: "21526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Emil Hurst"
+      person_id: "30591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Grace Renee"
+      person_id: "41674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christine Hart"
+      performer: "Helen Marley"
+      person_id: "45417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "\"i\" Helen Murray"
+      person_id: "45477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joan Chapman"
+      person_id: "55859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Cook"
+      performer: "Joseph L Brandt"
+      person_id: "59739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Nurse"
+      performer: "Julia McGhan"
+      person_id: "60992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marion Wilcox"
+      person_id: "74243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Parkway"
+      performer: "Marriott Wilson"
+      person_id: "74934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Victor Strong"
+      performer: "Michael Randolf"
+      person_id: "79093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mildred Bell"
+      person_id: "79706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Milo Martin"
+      person_id: "80034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lo Chatterton"
+      performer: "Paul Barrett"
+      person_id: "87445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ramon Marien"
+      person_id: "91248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stanley B Robinson"
+      person_id: "100836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stanley Rash"
+      person_id: "100937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Voice of Conscience"
+      performer: "Stephen Juriste"
+      person_id: "101304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Walter Kybitz"
+      person_id: "109164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Zenith Meyers"
+      person_id: "112577"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Stephen Van Gluck"
+      person_id: "101425"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  producers:
+    - role: "producer"
+      name: "Mirror Players"
+      person_id: "80460"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Surgeon
@@ -34,8 +295,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 5 |
-| Theatre | Belmont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belmont Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +310,23 @@ sources:
 | --- | --- |
 | Christine Hart | Helen Marley |
 | Dr. Victor Strong | Michael Randolf |
-| Ensemble | "i" Helen Murray, Ann Smith, Blanche Gordon, Bresci Thompson, Carlotta Hoff, Charlotte Kybitz, Emil Hurst, Grace Renee, Joan Chapman, Marion Wilcox, Mildred Bell, Milo Martin, Ramon Marien, Stanley B Robinson, Stanley Rash, Walter Kybitz, Zenith Meyers |
+| Ensemble | Stanley B Robinson |
+| Ensemble | Stanley Rash |
+| Ensemble | Walter Kybitz |
+| Ensemble | Zenith Meyers |
+| Ensemble | Blanche Gordon |
+| Ensemble | Bresci Thompson |
+| Ensemble | Carlotta Hoff |
+| Ensemble | Charlotte Kybitz |
+| Ensemble | Emil Hurst |
+| Ensemble | Grace Renee |
+| Ensemble | "i" Helen Murray |
+| Ensemble | Ann Smith |
+| Ensemble | Joan Chapman |
+| Ensemble | Marion Wilcox |
+| Ensemble | Mildred Bell |
+| Ensemble | Milo Martin |
+| Ensemble | Ramon Marien |
 | Helen Strong | Carolyn Wills |
 | Jim Cook | Joseph L Brandt |
 | Lo Chatterton | Paul Barrett |
@@ -52,7 +335,15 @@ sources:
 | The Nurse | Julia McGhan |
 | The Voice of Conscience | Stephen Juriste |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -72,25 +363,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Mirror Players |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Anthony Young |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

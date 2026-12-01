@@ -1,25 +1,229 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322149"
 title: "Medea and Jason"
 slug: "medea-and-jason-1974"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1974-10-02"
-closing_date: "1974-10-02"
-preview_date: null
-performances: 2
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Little Theatre"
-  city: "New York"
-  id: "7027"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1974-10-02"
+  closing: "1974-10-02"
+counts:
+  previews: null
+  performances: 2
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Little Theatre"
+      city: "New York"
+      start: "1974-10-02"
+      end: "1974-10-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Tutor"
+      performer: "Al Hill"
+      person_id: "1602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Creon"
+      performer: "Chet Doherty"
+      person_id: "17571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messenger"
+      performer: "David MacEnulty"
+      person_id: "22022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fourth Woman"
+      performer: "Diane Burak"
+      person_id: "23347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "E Lynn Nickerson"
+      person_id: "26162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fifth Woman"
+      performer: "Ellen Farran"
+      person_id: "29924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Faustino Rothman"
+      person_id: "33488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Woman"
+      performer: "Glen Lincoln"
+      person_id: "40927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Henry Tunney"
+      person_id: "46421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helios"
+      performer: "James Spies"
+      person_id: "52166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Lilia Skala"
+      person_id: "67231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Medea"
+      performer: "Maria Oho"
+      person_id: "73129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Woman"
+      performer: "Millette Alexander"
+      person_id: "79969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herikles"
+      performer: "Philip McKeon"
+      person_id: "89792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jason"
+      performer: "Richmond F Johnson"
+      person_id: "93303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Woman"
+      performer: "Roz Vallero"
+      person_id: "96689"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Thom Edlun"
+      person_id: "104306"
+    - department: "direction"
+      role: "director"
+      name: "Eugenie Leontovich"
+      person_id: "32508"
+    - department: "direction"
+      role: "choreographer"
+      name: "Nora Peterson"
+      person_id: "85210"
+    - department: "design"
+      role: "scenic designer"
+      name: "Alan Beck"
+      person_id: "1760"
+    - department: "design"
+      role: "lighting designer"
+      name: "Lee Goldman"
+      person_id: "65614"
+  producers:
+    - role: "producer"
+      name: "Catherine Ellis"
+      person_id: "15364"
+  crew:
+    - role: "production stage manager"
+      name: "Susan Chase"
+      person_id: "102056"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Medea and Jason
@@ -34,8 +238,14 @@ sources:
 | Previewed from | — |
 | Closed | 1974-10-02 |
 | Performances | 2 |
-| Theatre | Little Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Little Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,11 +262,17 @@ sources:
 | Messenger | David MacEnulty |
 | Nurse | Lilia Skala |
 | Second Woman | Millette Alexander |
-| Soldier | E Lynn Nickerson, Faustino Rothman, Henry Tunney |
+| Soldier | E Lynn Nickerson |
+| Soldier | Faustino Rothman |
+| Soldier | Henry Tunney |
 | Third Woman | Roz Vallero |
 | Tutor | Al Hill |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -91,6 +307,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Susan Chase |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,17 +318,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Eugenie Leontovich |
 | production coordinator | Tatiana Survillo |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

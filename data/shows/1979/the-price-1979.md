@@ -1,30 +1,186 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323603"
 title: "The Price"
 slug: "the-price-1979"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1979-06-19"
-closing_date: "1979-10-21"
-preview_date: null
-performances: 144
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Playhouse Theatre"
-  city: "New York"
-  id: "7900"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1979-06-19"
+  closing: "1979-10-21"
+counts:
+  previews: null
+  performances: 144
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Playhouse Theatre"
+      city: "New York"
+      start: "1979-06-19"
+      end: "1979-10-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Walter Franz"
+      performer: "Daniel Pollack"
+      person_id: "21040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Franz"
+      performer: "Fritz Weaver"
+      person_id: "37218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gregory Solomon"
+      performer: "Joseph Buloff"
+      person_id: "59447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor Franz"
+      performer: "Mitchell Ryan"
+      person_id: "81210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esther Franz"
+      performer: "Scotty Bloch"
+      person_id: "99098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esther Franz"
+      performer: "Susan Lang"
+      person_id: "102128"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "John Stix"
+      person_id: "58612"
+    - department: "design"
+      role: "costume designer"
+      name: "Bob Wojewodski"
+      person_id: "12183"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "poster designer"
+      name: "Gilbert Lesser"
+      person_id: "40487"
+    - department: "design"
+      role: "hair designer"
+      name: "Keith Benedict"
+      person_id: "62963"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+  producers:
+    - role: "producer (original producer)"
+      name: "Harold Clurman Theater"
+      person_id: "43236"
+    - role: "producer (in association with)"
+      name: "Jack Clark"
+      person_id: "50140"
+    - role: "producer"
+      name: "Jack Garfein"
+      person_id: "50260"
+  crew:
+    - role: "production stage manager"
+      name: "David S Rosenak"
+      person_id: "22240"
+    - role: "assistant stage manager"
+      name: "Susan Lang"
+      person_id: "102128"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Price (play)"
+  url: "https://en.wikipedia.org/wiki/The_Price_%28play%29"
+  pageid: 8163172
+  match_score: 11
+  summary: "The Price is a two-act play written in 1967 by Arthur Miller. It is about family dynamics, the price of furniture and the price of one's decisions. The play premiered on Broadway in 1968, and has been revived four times on Broadway. It was nominated for two 1968 Tony Awards.\nMiller stated that he wrote the play as a response to the Vietnam War and the \"avant-garde plays that to one or another degree fit the absurd styles.\""
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Price
 
 *Revival play · opened 19 June 1979 at the Playhouse Theatre, New York*
+
+## Summary
+
+The Price is a two-act play written in 1967 by Arthur Miller. It is about family dynamics, the price of furniture and the price of one's decisions. The play premiered on Broadway in 1968, and has been revived four times on Broadway. It was nominated for two 1968 Tony Awards.
+Miller stated that he wrote the play as a response to the Vietnam War and the "avant-garde plays that to one or another degree fit the absurd styles."
 
 ## Run
 
@@ -34,19 +190,35 @@ sources:
 | Previewed from | — |
 | Closed | 1979-10-21 |
 | Performances | 144 |
-| Theatre | Playhouse Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Playhouse Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Esther Franz | Scotty Bloch, Susan Lang |
+| Esther Franz | Susan Lang |
+| Esther Franz | Scotty Bloch |
 | Gregory Solomon | Joseph Buloff |
 | Victor Franz | Mitchell Ryan |
-| Walter Franz | Daniel Pollack, Fritz Weaver |
+| Walter Franz | Daniel Pollack |
+| Walter Franz | Fritz Weaver |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,6 +255,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Susan Lang |
 | production stage manager | David S Rosenak |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -90,17 +266,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Arthur Miller |
 | theatre owner / operator | Paramount Pictures Corporation |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Price (play)](https://en.wikipedia.org/wiki/The_Price_%28play%29) (CC BY-SA).

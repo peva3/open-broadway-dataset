@@ -1,30 +1,222 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321799"
 title: "Travesties"
 slug: "travesties-1975"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1975-10-30"
-closing_date: "1976-03-13"
-preview_date: null
-performances: 156
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1975-10-30"
+  closing: "1976-03-13"
+counts:
+  previews: null
+  performances: 156
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1975-10-30"
+      end: "1976-03-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Cecily Carruthers"
+      performer: "Beth Morris"
+      person_id: "10327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Carr"
+      performer: "David Dukes"
+      person_id: "21685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Joyce"
+      performer: "Edward Earle"
+      person_id: "27837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nadezhda Krupskaya"
+      performer: "Frances Cuka"
+      person_id: "34583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vladimir Ilyich Ulyanov (Lenin)"
+      performer: "Harry Towb"
+      person_id: "44463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Joyce"
+      performer: "James Booth"
+      person_id: "51234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bennett"
+      performer: "John Bott"
+      person_id: "56935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bennett"
+      performer: "John Clarkson"
+      person_id: "57130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Carr"
+      performer: "John Wood"
+      person_id: "58856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gwendolen Carr"
+      performer: "Kate McGregor Stewart"
+      person_id: "62085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nadezhda Krupskaya"
+      performer: "Leila Martin"
+      person_id: "65848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gwendolen Carr"
+      performer: "Meg Wynn Owen"
+      person_id: "77952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tristan Tzara"
+      performer: "Tim Curry"
+      person_id: "104936"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical supervisor"
+      name: "Grant Hossack"
+      person_id: "41812"
+    - department: "direction"
+      role: "director"
+      name: "Peter Wood"
+      person_id: "89485"
+    - department: "design"
+      role: "scenic designer"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "lighting designer"
+      name: "Robert Ornbo"
+      person_id: "94623"
+  producers:
+    - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "producer (in association with)"
+      name: "Eddie Kulukundis"
+      person_id: "26769"
+  crew:
+    - role: "production stage manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "stage manager"
+      name: "Susie Cordon"
+      person_id: "102263"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Travesties"
+  url: "https://en.wikipedia.org/wiki/Travesties"
+  pageid: 534767
+  match_score: 4
+  summary: "Travesties is a 1974 play by Tom Stoppard. It centres on the figure of Henry Carr, an old man who reminisces about Zürich in 1917 during the First World War, and his interactions with James Joyce when he was writing Ulysses, Tristan Tzara during the rise of Dada, and Lenin leading up to the Russian Revolution, all of whom were living in Zürich at that time."
+  plot: "The play is set in Zürich, Switzerland during the First World War and in the 1970s. In 1917, three historically important figures were living in Zürich: the modernist author James Joyce, the communist revolutionary Lenin, and the Dada founder Tristan Tzara. The play centres on the less notable Henry Carr, a British consular official, as he recalls his encounters with these three. As he reminisces, Carr's memory becomes prone to distraction, and the narrative veers away from historical accuracy.\nThe young Carr spies on Lenin, argues with Tzara about the nature of true art, is persuaded by Joyce to play Algernon and later quarrels over the cost of buying new trousers for the role. The old Carr concludes the first act:\n\nI dreamed about him, dreamed I had him in the witness box, a masterly cross-examination, case practically won, admitted it all, the whole thing, the trousers, everything, and I flung at him – \"And what did you do in the Great War?\" \"I wrote Ulysses,\" he said. \"What did you do?\"Bloody nerve.\nAfter further confused memories and mix-ups in the second act, the old Carr concludes the play:\n\nGreat days ... Zurich during the war. Refugees, spies, exiles, painters, poets, writers, radicals of all kinds. I knew them all. Used to argue far into the night – at the Odeon, the Terrasse – I learned three things in Zurich during the war. I wrote them down. Firstly, you're either a revolutionary or you're not, and if you're not you might as well be an artist as anything else. Secondly, if you can't be an artist, you might as well be a revolutionary …I forget the third thing."
+  awards_text: "Awards\n1976 Broadway production\n1976 New York Drama Critics' Circle Award for Best Play\n1976 Tony Award for Best Play\n1976 Evening Standard Award for Best Comedy\n1976 Tony Award for Best Actor in a Play – John Wood\nNominations\n2017 West End production\nLaurence Olivier Award for Best Revival\nLaurence Olivier Award for Best Actor – Tom Hollander\nLaurence Olivier Award for Best Actor in a Supporting Role – Freddie Fox\nLaurence Olivier Award for Best Actress in a Supporting Role – Claire Foster\nLaurence Olivier Award for Best Sound Design – Adam Cork\nWhatsOnStage Award for Best Play Revival\nWhatsOnStage Award for Best Supporting Actor in a Play – Freddie Fox\n2018 Broadway revival\nTony Award for Best Revival of a Play\nTony Award for Best Actor in a Leading Role in a Play – Tom Hollander\nTony Award for Best Sound Design of a Play – Adam Cork\nTony Award for Best Direction of a Play – Patrick Marber\nDrama Desk Award for Best Revival of a Play\nDrama Desk Award for Outstanding Actor in a Play – Tom Hollander\nOuter Critics Circle Award for Outstanding Revival of a Play (Broadway or Off-Broadway)\nOuter Critics Circle Award for Outstanding Actor in a Play – Tom Hollander\nOuter Critics Circle Award for Outstanding Director of a Play – Patrick Marber\nDrama League Award for Outstanding Revival of a Broadway or Off-Broadway Play\nDistinguished Performance Award – Tom Hollander and Seth Numrich"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Travesties
 
 *Original play · opened 30 October 1975 at the Ethel Barrymore Theatre, New York*
+
+## Summary
+
+Travesties is a 1974 play by Tom Stoppard. It centres on the figure of Henry Carr, an old man who reminisces about Zürich in 1917 during the First World War, and his interactions with James Joyce when he was writing Ulysses, Tristan Tzara during the rise of Dada, and Lenin leading up to the Russian Revolution, all of whom were living in Zürich at that time.
 
 ## Run
 
@@ -34,23 +226,38 @@ sources:
 | Previewed from | — |
 | Closed | 1976-03-13 |
 | Performances | 156 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Bennett | John Bott, John Clarkson |
+| Bennett | John Bott |
+| Bennett | John Clarkson |
 | Cecily Carruthers | Beth Morris |
-| Gwendolen Carr | Kate McGregor Stewart, Meg Wynn Owen |
-| Henry Carr | David Dukes, John Wood |
-| James Joyce | Edward Earle, James Booth |
-| Nadezhda Krupskaya | Frances Cuka, Leila Martin |
+| Gwendolen Carr | Kate McGregor Stewart |
+| Gwendolen Carr | Meg Wynn Owen |
+| Henry Carr | David Dukes |
+| Henry Carr | John Wood |
+| James Joyce | Edward Earle |
+| James Joyce | James Booth |
+| Nadezhda Krupskaya | Frances Cuka |
+| Nadezhda Krupskaya | Leila Martin |
 | Tristan Tzara | Tim Curry |
 | Vladimir Ilyich Ulyanov (Lenin) | Harry Towb |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -86,23 +293,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Alan Hall |
 | stage manager | Susie Cordon |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Tom Stoppard |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is set in Zürich, Switzerland during the First World War and in the 1970s. In 1917, three historically important figures were living in Zürich: the modernist author James Joyce, the communist revolutionary Lenin, and the Dada founder Tristan Tzara. The play centres on the less notable Henry Carr, a British consular official, as he recalls his encounters with these three. As he reminisces, Carr's memory becomes prone to distraction, and the narrative veers away from historical accuracy.
+The young Carr spies on Lenin, argues with Tzara about the nature of true art, is persuaded by Joyce to play Algernon and later quarrels over the cost of buying new trousers for the role. The old Carr concludes the first act:
+
+I dreamed about him, dreamed I had him in the witness box, a masterly cross-examination, case practically won, admitted it all, the whole thing, the trousers, everything, and I flung at him – "And what did you do in the Great War?" "I wrote Ulysses," he said. "What did you do?"Bloody nerve.
+After further confused memories and mix-ups in the second act, the old Carr concludes the play:
+
+Great days ... Zurich during the war. Refugees, spies, exiles, painters, poets, writers, radicals of all kinds. I knew them all. Used to argue far into the night – at the Odeon, the Terrasse – I learned three things in Zurich during the war. I wrote them down. Firstly, you're either a revolutionary or you're not, and if you're not you might as well be an artist as anything else. Secondly, if you can't be an artist, you might as well be a revolutionary …I forget the third thing.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Travesties](https://en.wikipedia.org/wiki/Travesties) (CC BY-SA).

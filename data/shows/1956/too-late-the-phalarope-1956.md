@@ -1,25 +1,340 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321266"
 title: "Too Late the Phalarope"
 slug: "too-late-the-phalarope-1956"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1956-10-11"
-closing_date: "1956-11-10"
-preview_date: null
-performances: 36
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1956-10-11"
+  closing: "1956-11-10"
+counts:
+  previews: null
+  performances: 36
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1956-10-11"
+      end: "1956-11-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Native"
+      performer: "Adelaide Boatner"
+      person_id: "886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Massingham"
+      performer: "Alan Napier"
+      person_id: "1896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tante Sophie"
+      performer: "Ann Dere"
+      person_id: "5245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieut. Pieter Van Vlaanderen"
+      performer: "Barry Sullivan"
+      person_id: "8596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ben Piazza"
+      person_id: "9270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Native"
+      performer: "Bill Glover"
+      person_id: "11135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Veronica Massingham"
+      performer: "Bronia Stefan"
+      person_id: "13055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Bruce Peyton"
+      person_id: "13233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herman Geyer"
+      performer: "Byron Russell"
+      person_id: "13654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isak"
+      performer: "Cherokee Thornton"
+      person_id: "17479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stephanie"
+      performer: "Ellen Holby"
+      person_id: "29945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esther"
+      performer: "Estelle Hemsley"
+      person_id: "31772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jakob Van Vlaanderen"
+      performer: "Finlay Currie"
+      person_id: "33767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick Vorster"
+      performer: "Geoffrey Horne"
+      person_id: "38200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Steyn"
+      performer: "George Tyne"
+      person_id: "39510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dominee Stander"
+      performer: "Grant Code"
+      person_id: "41805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Van Aardt"
+      performer: "Janine Manatis"
+      person_id: "53022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Joe Biviano"
+      person_id: "56240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matthew Kaplan"
+      performer: "Joseph Boley"
+      person_id: "59433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Native"
+      performer: "Josephe Boatner"
+      person_id: "60125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johannes Maartens"
+      performer: "Kurt Cerf"
+      person_id: "64208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nella Van Vlaanderen"
+      performer: "Laurinda Barrett"
+      person_id: "65213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Lindsey Bergen"
+      person_id: "67867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Marvin Goodis"
+      person_id: "75465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frikkie Van Vlaanderen"
+      performer: "Patrick Dewar"
+      person_id: "87170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Japie Grobler"
+      performer: "Paul Mann"
+      person_id: "87809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Jooste"
+      performer: "Ralph Sumpter"
+      person_id: "91200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Native"
+      performer: "Robert Henson"
+      person_id: "94240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frikkie Van Vlaanderen"
+      performer: "Roy Barba"
+      person_id: "96486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Native Policeman"
+      performer: "Roy Thompson"
+      person_id: "96639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Rudolph Adler"
+      person_id: "96782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Wesley Lau"
+      person_id: "109751"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Joseph Marais"
+      person_id: "59815"
+    - department: "direction"
+      role: "director"
+      name: "John Stix"
+      person_id: "58612"
+    - department: "design"
+      role: "costume designer"
+      name: "Dorothy Jeakins"
+      person_id: "25169"
+    - department: "design"
+      role: "scenic designer"
+      name: "George Jenkins"
+      person_id: "38939"
+  producers:
+    - role: "producer"
+      name: "Mary K Frank"
+      person_id: "75937"
+  crew:
+    - role: "stage manager"
+      name: "Paul Leaf"
+      person_id: "87777"
+    - role: "production stage manager"
+      name: "Seymour Milbert"
+      person_id: "99384"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Too Late the Phalarope
@@ -34,8 +349,14 @@ sources:
 | Previewed from | — |
 | Closed | 1956-11-10 |
 | Performances | 36 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,7 +368,8 @@ sources:
 | Dick Vorster | Geoffrey Horne |
 | Dominee Stander | Grant Code |
 | Esther | Estelle Hemsley |
-| Frikkie Van Vlaanderen | Patrick Dewar, Roy Barba |
+| Frikkie Van Vlaanderen | Patrick Dewar |
+| Frikkie Van Vlaanderen | Roy Barba |
 | Herman Geyer | Byron Russell |
 | Isak | Cherokee Thornton |
 | Jakob Van Vlaanderen | Finlay Currie |
@@ -55,17 +377,29 @@ sources:
 | Johannes Maartens | Kurt Cerf |
 | Lieut. Pieter Van Vlaanderen | Barry Sullivan |
 | Matthew Kaplan | Joseph Boley |
-| Native | Adelaide Boatner, Bill Glover, Josephe Boatner, Robert Henson |
+| Native | Bill Glover |
+| Native | Josephe Boatner |
+| Native | Adelaide Boatner |
+| Native | Robert Henson |
 | Native Policeman | Roy Thompson |
 | Nella Van Vlaanderen | Laurinda Barrett |
-| Party Guest | Bruce Peyton, Joe Biviano, Lindsey Bergen, Marvin Goodis, Rudolph Adler, Wesley Lau |
+| Party Guest | Wesley Lau |
+| Party Guest | Bruce Peyton |
+| Party Guest | Joe Biviano |
+| Party Guest | Lindsey Bergen |
+| Party Guest | Marvin Goodis |
+| Party Guest | Rudolph Adler |
 | Performer | Ben Piazza |
 | Sergeant Steyn | George Tyne |
 | Stephanie | Ellen Holby |
 | Tante Sophie | Ann Dere |
 | Veronica Massingham | Bronia Stefan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -100,23 +434,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Seymour Milbert |
 | stage manager | Paul Leaf |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Robert Yale Libott |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

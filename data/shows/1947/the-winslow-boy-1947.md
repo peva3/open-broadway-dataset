@@ -1,30 +1,192 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321009"
 title: "The Winslow Boy"
 slug: "the-winslow-boy-1947"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1947-10-29"
-closing_date: "1948-05-01"
-preview_date: null
-performances: 214
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Empire Theatre"
-  city: "New York"
-  id: "7233"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1947-10-29"
+  closing: "1948-05-01"
+counts:
+  previews: null
+  performances: 214
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Empire Theatre"
+      city: "New York"
+      start: "1947-10-29"
+      end: "1948-05-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Arthur Winslow"
+      performer: "Alan Webb"
+      person_id: "1955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Violet"
+      performer: "Betty Sinclair"
+      person_id: "10814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Barnes"
+      performer: "Dorothy Hamilton"
+      person_id: "25126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Robert Morton"
+      performer: "Frank Allenby"
+      person_id: "35170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Desmond Curry"
+      performer: "George Benson"
+      person_id: "38370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred"
+      performer: "Leonard Michell"
+      person_id: "66418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace Winslow"
+      performer: "Madge Compton"
+      person_id: "71405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Wetherstone"
+      performer: "Michael Kingsley"
+      person_id: "78852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ronnie Winslow"
+      performer: "Michael Newell"
+      person_id: "79011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dickie Winslow"
+      performer: "Owen Holder"
+      person_id: "86409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catherine Winslow"
+      performer: "Valerie White"
+      person_id: "106635"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Glen Byam Shaw"
+      person_id: "40912"
+    - department: "design"
+      role: "scenic designer"
+      name: "Michael Weight"
+      person_id: "79283"
+  producers:
+    - role: "producer"
+      name: "John C Wilson"
+      person_id: "57054"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Winslow Boy"
+  url: "https://en.wikipedia.org/wiki/The_Winslow_Boy"
+  pageid: 738021
+  match_score: 4
+  summary: "The Winslow Boy is an English play from 1946 by Terence Rattigan based on an incident involving George Archer-Shee in the Edwardian era. The incident took place at the Royal Naval College, Osborne."
+  plot: "Ronnie Winslow, a fourteen-year-old cadet at the Royal Naval College, is accused of the theft of a five-shilling postal order. An internal inquiry, conducted without notice to his family and without the benefit of representation finds him guilty, and his father, Arthur Winslow, is \"requested to withdraw\" his son from the college (the formula of the day for expulsion). Arthur Winslow believes Ronnie's claim of innocence and, with the help of his suffragette daughter Catherine and his friend and family solicitor Desmond Curry, launches a concerted effort to clear Ronnie's name. This is no small matter, as, under English law, Admiralty decisions were official acts of the government, which could not be sued without its consent—traditionally expressed by the attorney general responding to a petition of right with the formula \"Let Right be done\".\nThe Winslows succeed in engaging the most highly sought-after barrister in England at the time, Sir Robert Morton, known also as a shrewd opposition Member of Parliament. Catherine had expected Sir Robert to decline the case, or at best to treat it as a political football; instead, he is coolly matter-of-fact about having been persuaded of Ronnie's innocence by his responses to questioning (in fact, a form of cross-examination, to see how young Ronnie would hold up in court) in the presence of his family, and is shown mustering his political forces in the House of Commons on the Winslows' behalf with little concern for the cost to his faction. Catherine remains unconvinced of Sir Robert's sincerity, perhaps not least because of his record of opposition to the cause of women's suffrage, but also due to his dispassionate manner in the midst of the Winslow family's financial sacrifices.\nThe government is strongly disinclined to allow the case to proceed, claiming that it is a distraction from pressing Admiralty business; but in the face of public sympathy garnered through Winslow and Catherine's efforts, and of Sir Robert's impassioned speech on the verge of defeat in the Commons, the government yields, and the case is allowed to come to court. At trial, Sir Robert (working together with Desmond Curry and his firm) is able to discredit much of the supposed evidence. The Admiralty, embarrassed and no longer confident of Ronnie's guilt, abruptly withdraws all charges against him, proclaiming him entirely innocent.\nAlthough the family has won the case at law and lifted the cloud over Ronnie, it has taken its toll on the rest. His father's physical health has deteriorated under the strain, as to some degree has the happiness of the Winslows' home. The costs of the suit and the publicity campaign have eaten up his older brother Dickie's Oxford tuition, and hence his chance at a career in the civil service, as well as Catherine's marriage settlement. Her fiancé John Watherstone has broken off the engagement in the face of opposition from his father (an Army Colonel), forcing her to consider a sincere and well-intentioned offer of marriage from Desmond, whom she does not love. Sir Robert, on his part, has declined appointment as Lord Chief Justice rather than drop the case. The play ends with a suggestion that romance may yet blossom between Sir Robert and Catherine, who acknowledges that she has misjudged him all along. The last couplet of the dialogue (\"How little you know women, Sir Robert\" and \"How little you know men, Miss Winslow\") seems to bolster this implication."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Winslow Boy
 
 *Original play · opened 29 October 1947 at the Empire Theatre, New York*
+
+## Summary
+
+The Winslow Boy is an English play from 1946 by Terence Rattigan based on an incident involving George Archer-Shee in the Edwardian era. The incident took place at the Royal Naval College, Osborne.
 
 ## Run
 
@@ -34,8 +196,14 @@ sources:
 | Previewed from | — |
 | Closed | 1948-05-01 |
 | Performances | 214 |
-| Theatre | Empire Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Empire Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +221,15 @@ sources:
 | Sir Robert Morton | Frank Allenby |
 | Violet | Betty Sinclair |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -73,24 +249,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | John C Wilson |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Terence Rattigan |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Ronnie Winslow, a fourteen-year-old cadet at the Royal Naval College, is accused of the theft of a five-shilling postal order. An internal inquiry, conducted without notice to his family and without the benefit of representation finds him guilty, and his father, Arthur Winslow, is "requested to withdraw" his son from the college (the formula of the day for expulsion). Arthur Winslow believes Ronnie's claim of innocence and, with the help of his suffragette daughter Catherine and his friend and family solicitor Desmond Curry, launches a concerted effort to clear Ronnie's name. This is no small matter, as, under English law, Admiralty decisions were official acts of the government, which could not be sued without its consent—traditionally expressed by the attorney general responding to a petition of right with the formula "Let Right be done".
+The Winslows succeed in engaging the most highly sought-after barrister in England at the time, Sir Robert Morton, known also as a shrewd opposition Member of Parliament. Catherine had expected Sir Robert to decline the case, or at best to treat it as a political football; instead, he is coolly matter-of-fact about having been persuaded of Ronnie's innocence by his responses to questioning (in fact, a form of cross-examination, to see how young Ronnie would hold up in court) in the presence of his family, and is shown mustering his political forces in the House of Commons on the Winslows' behalf with little concern for the cost to his faction. Catherine remains unconvinced of Sir Robert's sincerity, perhaps not least because of his record of opposition to the cause of women's suffrage, but also due to his dispassionate manner in the midst of the Winslow family's financial sacrifices.
+The government is strongly disinclined to allow the case to proceed, claiming that it is a distraction from pressing Admiralty business; but in the face of public sympathy garnered through Winslow and Catherine's efforts, and of Sir Robert's impassioned speech on the verge of defeat in the Commons, the government yields, and the case is allowed to come to court. At trial, Sir Robert (working together with Desmond Curry and his firm) is able to discredit much of the supposed evidence. The Admiralty, embarrassed and no longer confident of Ronnie's guilt, abruptly withdraws all charges against him, proclaiming him entirely innocent.
+Although the family has won the case at law and lifted the cloud over Ronnie, it has taken its toll on the rest. His father's physical health has deteriorated under the strain, as to some degree has the happiness of the Winslows' home. The costs of the suit and the publicity campaign have eaten up his older brother Dickie's Oxford tuition, and hence his chance at a career in the civil service, as well as Catherine's marriage settlement. Her fiancé John Watherstone has broken off the engagement in the face of opposition from his father (an Army Colonel), forcing her to consider a sincere and well-intentioned offer of marriage from Desmond, whom she does not love. Sir Robert, on his part, has declined appointment as Lord Chief Justice rather than drop the case. The play ends with a suggestion that romance may yet blossom between Sir Robert and Catherine, who acknowledges that she has misjudged him all along. The last couplet of the dialogue ("How little you know women, Sir Robert" and "How little you know men, Miss Winslow") seems to bolster this implication.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Winslow Boy](https://en.wikipedia.org/wiki/The_Winslow_Boy) (CC BY-SA).

@@ -1,30 +1,199 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2883"
 title: "Blues in the Night"
 slug: "blues-in-the-night-1982"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1982-06-02"
-closing_date: null
-preview_date: null
-performances: 53
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Rialto Theatre"
-  city: "New York"
-  id: "5544"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1982-06-02"
+  closing: null
+counts:
+  previews: null
+  performances: 53
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Rialto Theatre"
+      city: "New York"
+      start: "1982-06-02"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Woman #3"
+      performer: "Ann Duquesnay"
+      person_id: "5255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Saloon Singer"
+      performer: "Charles Coleman"
+      person_id: "16100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Saloon Singer"
+      performer: "David Brunetti"
+      person_id: "21568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman #2"
+      performer: "Debbie Shapiro"
+      person_id: "22643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman #3"
+      performer: "Jean Du Shon"
+      person_id: "53525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman #1"
+      performer: "Leslie Uggams"
+      person_id: "66785"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Charles Coleman"
+      person_id: "16100"
+    - department: "music"
+      role: "music arranger"
+      name: "Sy Johnson"
+      person_id: "102446"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Gary Easterling"
+      person_id: "37692"
+    - department: "direction"
+      role: "director"
+      name: "Sheldon Epps"
+      person_id: "99678"
+    - department: "design"
+      role: "sound designer"
+      name: "Bill Merrill"
+      person_id: "11211"
+    - department: "design"
+      role: "costume designer"
+      name: "David Murin"
+      person_id: "22088"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "\"ii\" Jeff Davis"
+      person_id: "54164"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ken Billington"
+      person_id: "63139"
+  producers:
+    - role: "producer"
+      name: "Alan J Schuster"
+      person_id: "1846"
+    - role: "associate producer"
+      name: "Joshua Silver"
+      person_id: "60375"
+  crew:
+    - role: "stage manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "assistant stage manager"
+      name: "David Brunetti"
+      person_id: "21568"
+    - role: "production stage manager"
+      name: "Zoya Wyeth"
+      person_id: "112642"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Blues in the Night (musical)"
+  url: "https://en.wikipedia.org/wiki/Blues_in_the_Night_%28musical%29"
+  pageid: 10088484
+  match_score: 8
+  summary: "Blues in the Night is a 1980s musical revue conceived by Sheldon Epps. It was produced by Mitchell Maxwell, Alan J. Schuster, Fred H. Krones and M Squared Entertainment, Inc., and Joshua Silver (Associate Producer).\nSet in a rundown Chicago hotel in 1938, the dialogue-free show focuses on three women's relationships with the same snake of a man, their interweaving stories told through the torch songs and blues of Bessie Smith, Johnny Mercer, Harold Arlen, Vernon Duke, Gordon Jenkins, and Alberta Hunter, among others."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Blues in the Night
 
 *Original revue · opened 02 June 1982 at the Rialto Theatre, New York*
+
+## Summary
+
+Blues in the Night is a 1980s musical revue conceived by Sheldon Epps. It was produced by Mitchell Maxwell, Alan J. Schuster, Fred H. Krones and M Squared Entertainment, Inc., and Joshua Silver (Associate Producer).
+Set in a rundown Chicago hotel in 1938, the dialogue-free show focuses on three women's relationships with the same snake of a man, their interweaving stories told through the torch songs and blues of Bessie Smith, Johnny Mercer, Harold Arlen, Vernon Duke, Gordon Jenkins, and Alberta Hunter, among others.
 
 ## Run
 
@@ -34,19 +203,31 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 53 |
-| Theatre | Rialto Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Rialto Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Saloon Singer | Charles Coleman, David Brunetti |
+| Saloon Singer | Charles Coleman |
+| Saloon Singer | David Brunetti |
 | Woman #1 | Leslie Uggams |
 | Woman #2 | Debbie Shapiro |
-| Woman #3 | Ann Duquesnay, Jean Du Shon |
+| Woman #3 | Ann Duquesnay |
+| Woman #3 | Jean Du Shon |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -91,6 +272,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Zoya Wyeth |
 | stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,18 +283,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | conceiver | Sheldon Epps |
 | theatre operator | Inc. Loubern Broadway |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Blues in the Night (musical)](https://en.wikipedia.org/wiki/Blues_in_the_Night_%28musical%29) (CC BY-SA).

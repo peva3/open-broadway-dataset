@@ -1,25 +1,236 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2529"
 title: "The Barrier"
 slug: "the-barrier-1950"
+aliases: []
 show_type: "opera"
 production_type: "original"
-opening_date: "1950-11-02"
-closing_date: "1950-11-04"
-preview_date: null
-performances: 4
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1950-11-02"
+  closing: "1950-11-04"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1950-11-02"
+      end: "1950-11-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sally"
+      performer: "Charlotte Holloman"
+      person_id: "17315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Livonia"
+      performer: "Dolores Bowman"
+      person_id: "23789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Bride"
+      performer: "Helene Ellis"
+      person_id: "45784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Undertaker"
+      performer: "Jesse Jacobs"
+      person_id: "55108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Houseman"
+      performer: "John Diggs"
+      person_id: "57276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Cora Dancer"
+      performer: "Josephine Keene"
+      person_id: "60210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Laurence Watson"
+      person_id: "65149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Thomas Norwood"
+      performer: "Lawrence Tibbett"
+      person_id: "65393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William"
+      performer: "Lorenzo Herrera"
+      person_id: "68567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Norwood Dancer"
+      performer: "Marc Breaux"
+      person_id: "71984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cora Lewis"
+      performer: "Muriel Rahn"
+      person_id: "82979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Reri Grist"
+      person_id: "92277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Higgins"
+      performer: "Richard Dennis"
+      person_id: "92655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Plantation Storekeeper"
+      performer: "Robert Tankersley"
+      person_id: "94877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant to the Undertaker"
+      performer: "Stuart Hodes"
+      person_id: "101836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Talbot"
+      performer: "Victor Thorley"
+      person_id: "107252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bert"
+      performer: "Wilton Clary"
+      person_id: "111905"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Herbert Zipper"
+      person_id: "46763"
+    - department: "music"
+      role: "composer"
+      name: "Jan Meyerowitz"
+      person_id: "52416"
+    - department: "direction"
+      role: "choreographer"
+      name: "Charles Weidman"
+      person_id: "17134"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Doris Humphrey"
+      person_id: "24694"
+    - department: "design"
+      role: "scenic designer"
+      name: "HA Condell"
+      person_id: "42755"
+  producers:
+    - role: "producer"
+      name: "Joel Spector"
+      person_id: "56619"
+  crew:
+    - role: "stage manager"
+      name: "John Paul"
+      person_id: "58315"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Barrier
@@ -34,8 +245,14 @@ sources:
 | Previewed from | — |
 | Closed | 1950-11-04 |
 | Performances | 4 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,7 +276,11 @@ sources:
 | Young Cora Dancer | Josephine Keene |
 | Young Norwood Dancer | Marc Breaux |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -93,23 +314,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | John Paul |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Langston Hughes |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

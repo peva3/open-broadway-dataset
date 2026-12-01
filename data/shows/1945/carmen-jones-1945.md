@@ -1,30 +1,312 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3851"
 title: "Carmen Jones"
 slug: "carmen-jones-1945"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1945-05-02"
-closing_date: null
-preview_date: null
-performances: 21
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "City Center"
-  city: "New York"
-  id: "7191"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1945-05-02"
+  closing: null
+counts:
+  previews: null
+  performances: 21
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "City Center"
+      city: "New York"
+      start: "1945-05-02"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Boy"
+      performer: "Bill O'Neil"
+      person_id: "11233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tough Kid"
+      performer: "Carlos Van Putten"
+      person_id: "14537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cindy Lou"
+      performer: "Carlotta Franzell"
+      person_id: "14549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drummer"
+      performer: "Cosy Cole"
+      person_id: "19871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Edward Christopher"
+      person_id: "27766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "T-Bone"
+      performer: "Edward Roche"
+      person_id: "28254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Poncho"
+      performer: "Elijah Hodges"
+      person_id: "29327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cindy Lou"
+      performer: "Elton J Warren"
+      person_id: "30467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Erona Harris"
+      person_id: "31676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dink"
+      performer: "Ford L Buck"
+      person_id: "34417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Foreman"
+      performer: "George Willis"
+      person_id: "39615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Husky Miller"
+      performer: "Glenn Bryant"
+      person_id: "40952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carmen"
+      performer: "Inez Matthews"
+      person_id: "48256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Brown"
+      performer: "Jack Carr"
+      person_id: "50127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rum"
+      performer: "John W Bubbles"
+      person_id: "58748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myrt"
+      performer: "June Hawkins"
+      person_id: "61435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "LeVern Hutcherson"
+      person_id: "65466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bullett Head"
+      performer: "Lee Allen"
+      person_id: "65548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender"
+      performer: "Maithe Marshall"
+      person_id: "71717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carmen"
+      performer: "Muriel Smith"
+      person_id: "82993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Napoleon Reed"
+      person_id: "83695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal Morrell"
+      performer: "Robert Clarke"
+      person_id: "93885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Ruth Crumpton"
+      person_id: "97111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally"
+      performer: "Sibol Cain"
+      person_id: "100014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frankie"
+      performer: "Theresa Merritt"
+      person_id: "104254"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "David Mordecai"
+      person_id: "22078"
+    - department: "music"
+      role: "lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "choral director"
+      name: "\"iii\" Robert Shaw"
+      person_id: "94805"
+    - department: "direction"
+      role: "choreographer"
+      name: "Eugene Loring"
+      person_id: "32387"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "scenic designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "costume designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Carmen Jones"
+  url: "https://en.wikipedia.org/wiki/Carmen_Jones"
+  pageid: 73382
+  match_score: 7
+  summary: "Carmen Jones is a 1943 Broadway musical with music by Georges Bizet (orchestrated for Broadway by Robert Russell Bennett) and lyrics and book by Oscar Hammerstein II which was performed at The Broadway Theatre. Conceptually, it is Bizet's opera Carmen updated to a World War II-era, African-American setting. Bizet's opera was, in turn, based on the 1846 novella by Prosper Mérimée. The Broadway musical was produced by Billy Rose, using an all-black cast, and directed by Hassard Short. Robert Shaw prepared the choral portions of the show.\nThe original Broadway production starred Muriel Smith (alternating with Muriel Rahn) in the title role. The original Broadway cast members were nearly all new to the stage; Kennedy and Muir each wrote that on the first day of rehearsal only one member had ever been on a stage before this musical.\nThe 1954 film was adapted by Hammerstein and Harry Kleiner. It was directed by Otto Preminger and starred Dorothy Dandridge and Harry Belafonte.\nThe musical has been revived in London, running for a season in 1991 at Old Vic and most recently in Royal Festival Hall in the Southbank Centre in 2007.\nIn 2018, it was revived off-Broadway at the Classic Stage …"
+  plot: "Parachute maker Carmen Jones makes a play for a \"fly boy\" Air Force man, Joe, who is in love with sweet Cindy Lou and about to marry her on a day pass when Carmen gets into a fight with another woman.\nJoe's pass is cancelled in order for him to drive her to the next town to be handed over to the non-military police. Instead, Carmen charms him and escapes, and he is put in the stockade for not delivering her to the authorities.\nWhile Carmen waits for Joe to be released from military prison, she hangs around Billy Pastor's jive cafe where she encounters boxer Husky Miller, who is instantly besotted with Carmen, calling her \"heatwave\".\nCarmen initially is uninterested, but her friends Frankie and Mert know that their invitation from Husky's manager to see him fight in Chicago depends on Carmen's being there, too.\n\nJoe, having been released from the stockade, turns up at the cafe the same evening. At first, his prospects seem to be looking up, as his connections have put Joe back on track for aviator school. Carmen lays down a guilt trip, protesting that a long-distance relationship with Joe 400 miles (640 km) away at school just isn't what she had in mind. He immediately gets into a fight with his sergeant, who is making a move on Carmen, as well as putting pressure on Joe. Starting the fight would have been enough to put Joe back in military prison for years, but the fight goes badly, and the sergeant ends up apparently dead. Carmen makes Joe hide the body because desertion seems better than a lengthy sentence.\nThe train ticket to Chicago originally given to Carmen offers them a way of avoiding the MPs. After a few days hiding in a seedy hotel with no money and no future with Joe, Carmen pays a visit to her two friends, now covered in diamonds and furs, at Husky's training camp. She only is looking for a loan, but they try to draw her to give up Joe and \"go with the money\" by staying with Husky.\nLater, at Husky's apartment, Frankie reads Carmen's \"cards\", and reveals the nine of spades - the card of death. In the belief that her days are numbered, Carmen gives in to Husky's advances, abandoning Joe for the luxurious life Husky can offer her.\nCindy Lou comes to look for Joe, but he is still in love with Carmen and spurns Cindy Lou. The night of Husky's title fight, Joe tries to convince Carmen to return to him, but when she rejects him, he kills her, thus making the card's prophecy a reality."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Carmen Jones
 
 *Revival musical · opened 02 May 1945 at the City Center, New York*
+
+## Summary
+
+Carmen Jones is a 1943 Broadway musical with music by Georges Bizet (orchestrated for Broadway by Robert Russell Bennett) and lyrics and book by Oscar Hammerstein II which was performed at The Broadway Theatre. Conceptually, it is Bizet's opera Carmen updated to a World War II-era, African-American setting. Bizet's opera was, in turn, based on the 1846 novella by Prosper Mérimée. The Broadway musical was produced by Billy Rose, using an all-black cast, and directed by Hassard Short. Robert Shaw prepared the choral portions of the show.
+The original Broadway production starred Muriel Smith (alternating with Muriel Rahn) in the title role. The original Broadway cast members were nearly all new to the stage; Kennedy and Muir each wrote that on the first day of rehearsal only one member had ever been on a stage before this musical.
+The 1954 film was adapted by Hammerstein and Harry Kleiner. It was directed by Otto Preminger and starred Dorothy Dandridge and Harry Belafonte.
+The musical has been revived in London, running for a season in 1991 at Old Vic and most recently in Royal Festival Hall in the Southbank Centre in 2007.
+In 2018, it was revived off-Broadway at the Classic Stage …
 
 ## Run
 
@@ -34,8 +316,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 21 |
-| Theatre | City Center |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | City Center, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,8 +332,10 @@ sources:
 | Bartender | Maithe Marshall |
 | Boy | Bill O'Neil |
 | Bullett Head | Lee Allen |
-| Carmen | Inez Matthews, Muriel Smith |
-| Cindy Lou | Carlotta Franzell, Elton J Warren |
+| Carmen | Inez Matthews |
+| Carmen | Muriel Smith |
+| Cindy Lou | Carlotta Franzell |
+| Cindy Lou | Elton J Warren |
 | Corporal Morrell | Robert Clarke |
 | Dancing Girl | Ruth Crumpton |
 | Dink | Ford L Buck |
@@ -54,7 +344,8 @@ sources:
 | Frankie | Theresa Merritt |
 | Girl | Erona Harris |
 | Husky Miller | Glenn Bryant |
-| Joe | LeVern Hutcherson, Napoleon Reed |
+| Joe | LeVern Hutcherson |
+| Joe | Napoleon Reed |
 | Myrt | June Hawkins |
 | Poncho | Elijah Hodges |
 | Rum | John W Bubbles |
@@ -64,7 +355,11 @@ sources:
 | Tough Kid | Carlos Van Putten |
 | Waiter | Edward Christopher |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -88,6 +383,18 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | costume designer | Raoul Pène+Du+Bois |
 | scenic designer | Howard Bay |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,19 +402,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on novel) | Prosper Merimee |
 | source material (based on opera) | Henri Meilhac |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Parachute maker Carmen Jones makes a play for a "fly boy" Air Force man, Joe, who is in love with sweet Cindy Lou and about to marry her on a day pass when Carmen gets into a fight with another woman.
+Joe's pass is cancelled in order for him to drive her to the next town to be handed over to the non-military police. Instead, Carmen charms him and escapes, and he is put in the stockade for not delivering her to the authorities.
+While Carmen waits for Joe to be released from military prison, she hangs around Billy Pastor's jive cafe where she encounters boxer Husky Miller, who is instantly besotted with Carmen, calling her "heatwave".
+Carmen initially is uninterested, but her friends Frankie and Mert know that their invitation from Husky's manager to see him fight in Chicago depends on Carmen's being there, too.
+
+Joe, having been released from the stockade, turns up at the cafe the same evening. At first, his prospects seem to be looking up, as his connections have put Joe back on track for aviator school. Carmen lays down a guilt trip, protesting that a long-distance relationship with Joe 400 miles (640 km) away at school just isn't what she had in mind. He immediately gets into a fight with his sergeant, who is making a move on Carmen, as well as putting pressure on Joe. Starting the fight would have been enough to put Joe back in military prison for years, but the fight goes badly, and the sergeant ends up apparently dead. Carmen makes Joe hide the body because desertion seems better than a lengthy sentence.
+The train ticket to Chicago originally given to Carmen offers them a way of avoiding the MPs. After a few days hiding in a seedy hotel with no money and no future with Joe, Carmen pays a visit to her two friends, now covered in diamonds and furs, at Husky's training camp. She only is looking for a loan, but they try to draw her to give up Joe and "go with the money" by staying with Husky.
+Later, at Husky's apartment, Frankie reads Carmen's "cards", and reveals the nine of spades - the card of death. In the belief that her days are numbered, Carmen gives in to Husky's advances, abandoning Joe for the luxurious life Husky can offer her.
+Cindy Lou comes to look for Joe, but he is still in love with Carmen and spurns Cindy Lou. The night of Husky's title fight, Joe tries to convince Carmen to return to him, but when she rejects him, he kills her, thus making the card's prophecy a reality.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Carmen Jones](https://en.wikipedia.org/wiki/Carmen_Jones) (CC BY-SA).

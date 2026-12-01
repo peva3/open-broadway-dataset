@@ -1,25 +1,342 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316420"
 title: "Little Ol' Boy"
 slug: "little-ol-boy-1933"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1933-04-24"
-closing_date: null
-preview_date: null
-performances: 12
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Playhouse Theatre"
-  city: "New York"
-  id: "5301"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1933-04-24"
+  closing: null
+counts:
+  previews: null
+  performances: 12
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Playhouse Theatre"
+      city: "New York"
+      start: "1933-04-24"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Boy"
+      performer: "Alex Ferency"
+      person_id: "2481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hyacinth"
+      performer: "Ara Gerald"
+      person_id: "6426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Boris Vodeski"
+      person_id: "12510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Red Barry"
+      performer: "Meredith"
+      person_id: "13490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brownie"
+      performer: "Charles Powers"
+      person_id: "16847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monitor"
+      performer: "Clem Wilenchick"
+      person_id: "18955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tall Boy"
+      performer: "Coleman Norton"
+      person_id: "19278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pieface"
+      performer: "Edward Craven"
+      person_id: "27792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Lockert"
+      performer: "Edwin Philips"
+      person_id: "28561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Possum"
+      performer: "Frank M. Thomas Jr."
+      person_id: "35707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Fred Kaufman"
+      person_id: "36490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy Deal"
+      performer: "Garson Kanin"
+      person_id: "37660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "George Leland"
+      person_id: "39026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carrol"
+      performer: "Harold Grau"
+      person_id: "43292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Henry De Koven"
+      person_id: "46080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Penitentiary Guard"
+      performer: "Jack Howard"
+      person_id: "50344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Enoch Bryant"
+      performer: "Jimmy Fallon"
+      person_id: "55657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Joe Zito"
+      person_id: "56560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy Wells"
+      performer: "John Drew Colt"
+      person_id: "57309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ossie Prater"
+      performer: "Josef Lazarovici"
+      person_id: "59346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy Green"
+      performer: "Joseph McGarrity"
+      person_id: "59836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Leach"
+      performer: "Leo Curley"
+      person_id: "66053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Lew Amster"
+      person_id: "66918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chock"
+      performer: "Lionel Stander"
+      person_id: "67936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed Sweet"
+      performer: "Muni Diamond"
+      person_id: "82877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Smithy"
+      performer: "Otto Frederick"
+      person_id: "86346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wagon-Driver"
+      performer: "Randolph Echols"
+      person_id: "91323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pee Wee"
+      performer: "Richard Segal"
+      person_id: "93136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Deadman"
+      performer: "Roy Le May"
+      person_id: "96569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Saul Gellis"
+      person_id: "98867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horsethief"
+      performer: "Thomas Fischer"
+      person_id: "104468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dewey Hunter"
+      performer: "Tom Fadden"
+      person_id: "105382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny Hamilton"
+      performer: "Warren Bryan"
+      person_id: "109477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Sanger"
+      performer: "William Lynn"
+      person_id: "111102"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Joseph Losey"
+      person_id: "59780"
+    - department: "design"
+      role: "scenic designer"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+  producers:
+    - role: "producer"
+      name: "Inc. Henry Hammond"
+      person_id: "46170"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Little Ol' Boy
@@ -34,14 +351,27 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 12 |
-| Theatre | Playhouse Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Playhouse Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Boy | Alex Ferency, Boris Vodeski, Fred Kaufman, George Leland, Henry De Koven, Joe Zito, Lew Amster, Saul Gellis |
+| Boy | Boris Vodeski |
+| Boy | Alex Ferency |
+| Boy | Fred Kaufman |
+| Boy | George Leland |
+| Boy | Henry De Koven |
+| Boy | Joe Zito |
+| Boy | Lew Amster |
+| Boy | Saul Gellis |
 | Brownie | Charles Powers |
 | Carrol | Harold Grau |
 | Chock | Lionel Stander |
@@ -69,7 +399,15 @@ sources:
 | Tommy Deal | Garson Kanin |
 | Wagon-Driver | Randolph Echols |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,25 +427,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Inc. Henry Hammond |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Albert Bein |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

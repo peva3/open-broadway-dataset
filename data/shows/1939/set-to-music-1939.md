@@ -1,30 +1,382 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2371"
 title: "Set to Music"
 slug: "set-to-music-1939"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1939-01-18"
-closing_date: "1939-05-06"
-preview_date: null
-performances: 129
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1939-01-18"
+  closing: "1939-05-06"
+counts:
+  previews: null
+  performances: 129
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1939-01-18"
+      end: "1939-05-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "\"The Stately Homes of England\" Performer"
+      performer: "Angus Menzies"
+      person_id: "5056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ann Eden"
+      person_id: "5260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Anne Graham"
+      person_id: "5828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Beardworth"
+      performer: "Anthony Pelissier"
+      person_id: "6237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A School Girl"
+      performer: "Beatrice Lillie"
+      person_id: "8829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Party's Over Now\" Dancer"
+      performer: "Bronson Dudley"
+      person_id: "13057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Patricia Gainton"
+      performer: "Carol Louise Wanderman"
+      person_id: "14770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Spanish Lady"
+      performer: "Eva Otega"
+      person_id: "32657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Masha"
+      performer: "Florence Britton"
+      person_id: "33953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivan"
+      performer: "Gilbert Wilson"
+      person_id: "40516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Moule"
+      performer: "Gladys Henson"
+      person_id: "40803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helen Bennett"
+      person_id: "45003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helene Hudson"
+      person_id: "45801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Hilda Knight"
+      person_id: "47002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "He"
+      performer: "Hugh French"
+      person_id: "47667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Patricia Gainton"
+      performer: "John Mathews"
+      person_id: "58077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Stately Homes of England\" Performer"
+      performer: "Kenneth Carten"
+      person_id: "63308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Rebecca Mosenthorpe"
+      performer: "Laura Douglas"
+      person_id: "64891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Three Little Debutantes\" Performer"
+      performer: "Laura Duncan"
+      person_id: "64895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tiger Plon Plon"
+      performer: "Leonard Gibson"
+      person_id: "66377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Marquise De Sauriole"
+      performer: "Maidie Andrews"
+      person_id: "71697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lorette"
+      performer: "Mary Ann Carr"
+      person_id: "75531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Germaine"
+      performer: "Moya Nugent"
+      person_id: "81995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blanche"
+      performer: "Penelope Dudley Ward"
+      person_id: "88751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Bitchette"
+      performer: "Ray Dennis"
+      person_id: "91499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Stuart Ingleby"
+      performer: "Richard Haydn"
+      person_id: "92804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sasha"
+      performer: "Robert Shackelton"
+      person_id: "94795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Society Woman's Friend"
+      performer: "Rosemary Lomax"
+      person_id: "96292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Three Little Debutantes\" Performer"
+      performer: "Ruby Green"
+      person_id: "96725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Serge"
+      performer: "Sanders Draper"
+      person_id: "98447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Millicent Headley"
+      performer: "Sarah Burton"
+      person_id: "98696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sylvia Dale"
+      person_id: "102629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. F.N.J. Wilson"
+      performer: "Tilda Getz"
+      person_id: "104900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel"
+      performer: "Toni Sorel"
+      person_id: "105812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Verna Long"
+      person_id: "106973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Never Again\" Dancer"
+      performer: "Victor Cutrar"
+      person_id: "107150"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "musical director"
+      name: "John McManus"
+      person_id: "58129"
+    - department: "music"
+      role: "lyricist"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "direction"
+      role: "director"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "design"
+      role: "scenic designer"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
+  producers:
+    - role: "producer"
+      name: "John C Wilson"
+      person_id: "57054"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Set to Music"
+  url: "https://en.wikipedia.org/wiki/Set_to_Music"
+  pageid: 16059966
+  match_score: 9
+  summary: "Set to Music is a musical revue with sketches, music and lyrics by Noël Coward.\nProduced by John C. Wilson, the Broadway production opened on January 15, 1939 at the Music Box Theatre, where it ran for 129 performances. Directed by Coward, the revue starred Beatrice Lillie.\nThis show originated in 1932 under the title of Words and Music, with a London production at the Adelphi Theatre.  It consisted of a series of sketches, some with songs.  Seven years later, it was revised for Broadway as Set to Music.  The song \"Mad Dogs and Englishmen\", one of Coward's best-known songs, was dropped, and four new songs were added.  The sketches included \"A Fragonard Impression\", and \"Midnight Matinée\"."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Set to Music
 
 *Original revue · opened 18 January 1939 at the Music Box Theatre, New York*
+
+## Summary
+
+Set to Music is a musical revue with sketches, music and lyrics by Noël Coward.
+Produced by John C. Wilson, the Broadway production opened on January 15, 1939 at the Music Box Theatre, where it ran for 129 performances. Directed by Coward, the revue starred Beatrice Lillie.
+This show originated in 1932 under the title of Words and Music, with a London production at the Adelphi Theatre.  It consisted of a series of sketches, some with songs.  Seven years later, it was revised for Broadway as Set to Music.  The song "Mad Dogs and Englishmen", one of Coward's best-known songs, was dropped, and four new songs were added.  The sketches included "A Fragonard Impression", and "Midnight Matinée".
 
 ## Run
 
@@ -34,8 +386,14 @@ sources:
 | Previewed from | — |
 | Closed | 1939-05-06 |
 | Performances | 129 |
-| Theatre | Music Box Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,20 +401,29 @@ sources:
 | --- | --- |
 | "Never Again" Dancer | Victor Cutrar |
 | "The Party's Over Now" Dancer | Bronson Dudley |
-| "The Stately Homes of England" Performer | Angus Menzies, Kenneth Carten |
-| "Three Little Debutantes" Performer | Laura Duncan, Ruby Green |
+| "The Stately Homes of England" Performer | Angus Menzies |
+| "The Stately Homes of England" Performer | Kenneth Carten |
+| "Three Little Debutantes" Performer | Laura Duncan |
+| "Three Little Debutantes" Performer | Ruby Green |
 | A School Girl | Beatrice Lillie |
 | A Spanish Lady | Eva Otega |
 | Angel | Toni Sorel |
 | Blanche | Penelope Dudley Ward |
-| Ensemble | Ann Eden, Anne Graham, Helen Bennett, Helene Hudson, Hilda Knight, Sylvia Dale, Verna Long |
+| Ensemble | Sylvia Dale |
+| Ensemble | Verna Long |
+| Ensemble | Helen Bennett |
+| Ensemble | Helene Hudson |
+| Ensemble | Hilda Knight |
+| Ensemble | Ann Eden |
+| Ensemble | Anne Graham |
 | Germaine | Moya Nugent |
 | He | Hugh French |
 | Henry Beardworth | Anthony Pelissier |
 | Ivan | Gilbert Wilson |
 | La Marquise De Sauriole | Maidie Andrews |
 | Lady Millicent Headley | Sarah Burton |
-| Lady Patricia Gainton | Carol Louise Wanderman, John Mathews |
+| Lady Patricia Gainton | Carol Louise Wanderman |
+| Lady Patricia Gainton | John Mathews |
 | Lord Bitchette | Ray Dennis |
 | Lorette | Mary Ann Carr |
 | Madame Moule | Gladys Henson |
@@ -69,7 +436,11 @@ sources:
 | Society Woman's Friend | Rosemary Lomax |
 | Tiger Plon Plon | Leonard Gibson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -97,18 +468,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | John C Wilson |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Set to Music](https://en.wikipedia.org/wiki/Set_to_Music) (CC BY-SA).

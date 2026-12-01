@@ -1,25 +1,276 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323461"
 title: "King Richard III"
 slug: "king-richard-iii-1949"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1949-02-08"
-closing_date: "1949-02-26"
-preview_date: null
-performances: 23
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1949-02-08"
+  closing: "1949-02-26"
+counts:
+  previews: null
+  performances: 23
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1949-02-08"
+      end: "1949-02-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sir Robert Brackenbury"
+      performer: "Alan Frost"
+      person_id: "1819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir William Lovel"
+      performer: "Charles Nahabedian"
+      person_id: "16776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen"
+      performer: "Connie Lessard"
+      person_id: "19458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Grey"
+      performer: "David Clive"
+      person_id: "21622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marquis of Dorset"
+      performer: "Douglass Watson"
+      person_id: "25774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen"
+      performer: "Ed Hoffman"
+      person_id: "26578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Anne"
+      performer: "Frances Reid"
+      person_id: "34794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anthony Woodville, Earl Rivers"
+      performer: "Glenn Wilson"
+      person_id: "41006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Margaret Plantagenet"
+      performer: "Grace Coppin"
+      person_id: "41450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward, Prince of Wales, afterwards Edward V"
+      performer: "Joseph Foley"
+      person_id: "59595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Tudor"
+      performer: "Michael Sivy"
+      person_id: "79185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Berkeley"
+      performer: "Milton Selzer"
+      person_id: "80136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir James Tyrrel"
+      performer: "Nehemiah Persoff"
+      person_id: "84089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Stanley"
+      performer: "Orrin Redfield"
+      person_id: "86171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Stafford"
+      performer: "Philip Bourneuf"
+      person_id: "89671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth"
+      performer: "Polly Rowles"
+      person_id: "90311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Richard Ratcliffe"
+      performer: "Ray Walston"
+      person_id: "91647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard, Duke of Gloucester, afterwards Richard III"
+      performer: "Richard Whorf"
+      person_id: "93261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tressel"
+      performer: "Robert Carricart"
+      person_id: "93856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Hastings"
+      performer: "Robert H Harris"
+      person_id: "94188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Mayor of London"
+      performer: "Walter F Appler"
+      person_id: "109039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Thomas Vaughan"
+      performer: "Warren Burmeister"
+      person_id: "109478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George, Duke of Clarence"
+      performer: "Will Kuluva"
+      person_id: "109994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir William Catesby"
+      performer: "William Nichols"
+      person_id: "111238"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Richard Barr"
+      person_id: "92496"
+    - department: "design"
+      role: "scenic designer"
+      name: "Richard Whorf"
+      person_id: "93261"
+  producers:
+    - role: "producer"
+      name: "Herman Levin"
+      person_id: "46811"
+  crew:
+    - role: "assistant stage manager"
+      name: "Charles Nahabedian"
+      person_id: "16776"
+    - role: "stage manager"
+      name: "Joseph Leon"
+      person_id: "59762"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # King Richard III
@@ -34,8 +285,14 @@ sources:
 | Previewed from | — |
 | Closed | 1949-02-26 |
 | Performances | 23 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +300,8 @@ sources:
 | --- | --- |
 | Anthony Woodville, Earl Rivers | Glenn Wilson |
 | Berkeley | Milton Selzer |
-| Citizen | Connie Lessard, Ed Hoffman |
+| Citizen | Connie Lessard |
+| Citizen | Ed Hoffman |
 | Edward, Prince of Wales, afterwards Edward V | Joseph Foley |
 | Elizabeth | Polly Rowles |
 | George, Duke of Clarence | Will Kuluva |
@@ -65,7 +323,15 @@ sources:
 | Sir William Lovel | Charles Nahabedian |
 | Tressel | Robert Carricart |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -94,6 +360,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Charles Nahabedian |
 | stage manager | Joseph Leon |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -104,17 +374,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

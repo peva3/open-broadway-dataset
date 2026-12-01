@@ -1,30 +1,191 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323792"
 title: "Steaming"
 slug: "steaming-1982"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1982-12-12"
-closing_date: "1983-02-05"
-preview_date: null
-performances: 65
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1982-12-12"
+  closing: "1983-02-05"
+counts:
+  previews: null
+  performances: 65
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "1982-12-12"
+      end: "1983-02-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Bill"
+      performer: "John Messenger"
+      person_id: "58152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josie"
+      performer: "Judith Ivey"
+      person_id: "60704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nancy"
+      performer: "Linda Thorson"
+      person_id: "67831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dawn"
+      performer: "Lisa Jane Persky"
+      person_id: "68003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane"
+      performer: "Margaret Whitton"
+      person_id: "72720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Violet"
+      performer: "Pauline Flanagan"
+      person_id: "88248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Meadow"
+      performer: "Polly Rowles"
+      person_id: "90311"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Richard Hartley"
+      person_id: "92801"
+    - department: "direction"
+      role: "director"
+      name: "Roger Smith"
+      person_id: "95463"
+    - department: "design"
+      role: "sound designer"
+      name: "David Rapkin"
+      person_id: "22182"
+    - department: "design"
+      role: "costume designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "scenic designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "lighting designer"
+      name: "Pat Collins"
+      person_id: "86779"
+  producers:
+    - role: "producer"
+      name: "Gene Wolsk"
+      person_id: "38058"
+    - role: "producer (by arrangement with)"
+      name: "John Wallbank"
+      person_id: "58775"
+  crew:
+    - role: "stage manager"
+      name: "Scott Glenn"
+      person_id: "98979"
+    - role: "production stage manager"
+      name: "Steve Zweigbaum"
+      person_id: "101613"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Steaming (play)"
+  url: "https://en.wikipedia.org/wiki/Steaming_%28play%29"
+  pageid: 21345640
+  match_score: 11
+  summary: "Steaming is a 1981 play written by English playwright Nell Dunn first staged at Theatre Royal, Stratford East, in London. It won the 1981 Laurence Olivier Award for Best New Comedy (at the time known as the Society of West End Theatre Award for Best New Comedy).\nThe play opened on Broadway at the Brooks Atkinson Theatre on 12 December 1983, running for 65 performances and ten previews. The cast included Judith Ivey, Pauline Flanagan, Lisa Jane Persky, Linda Thorson, and Margaret Whitton. Reviewing the production in The New York Times, Frank Rich praised Ivey's performance, and wrote \"Though in no way an accomplished play, Steaming is still lightly enjoyable when it isn't preaching. The talk is often amusing and seemingly authentic ... The American Steaming contains far more nudity than the London version, but it's handled un-self-consciously and adds verisimilitude where once there was prurient coyness.\"\nDuring 2010, Jally Entertainment toured Australia with the play, starring Val Lehman (best known for her role in TV serial Prisoner) and Alli Pope."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Steaming
 
 *Original play · opened 12 December 1982 at the Brooks Atkinson Theatre, New York*
+
+## Summary
+
+Steaming is a 1981 play written by English playwright Nell Dunn first staged at Theatre Royal, Stratford East, in London. It won the 1981 Laurence Olivier Award for Best New Comedy (at the time known as the Society of West End Theatre Award for Best New Comedy).
+The play opened on Broadway at the Brooks Atkinson Theatre on 12 December 1983, running for 65 performances and ten previews. The cast included Judith Ivey, Pauline Flanagan, Lisa Jane Persky, Linda Thorson, and Margaret Whitton. Reviewing the production in The New York Times, Frank Rich praised Ivey's performance, and wrote "Though in no way an accomplished play, Steaming is still lightly enjoyable when it isn't preaching. The talk is often amusing and seemingly authentic ... The American Steaming contains far more nudity than the London version, but it's handled un-self-consciously and adds verisimilitude where once there was prurient coyness."
+During 2010, Jally Entertainment toured Australia with the play, starring Val Lehman (best known for her role in TV serial Prisoner) and Alli Pope.
 
 ## Run
 
@@ -34,8 +195,14 @@ sources:
 | Previewed from | — |
 | Closed | 1983-02-05 |
 | Performances | 65 |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,7 +216,11 @@ sources:
 | Nancy | Linda Thorson |
 | Violet | Pauline Flanagan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -92,6 +263,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Steve Zweigbaum |
 | stage manager | Scott Glenn |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -102,17 +277,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Martha Swope |
 | theatre owner / operator | The Nederlander Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Steaming (play)](https://en.wikipedia.org/wiki/Steaming_%28play%29) (CC BY-SA).

@@ -1,30 +1,256 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315199"
 title: "Rang Tang"
 slug: "rang-tang-1927"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1927-07-12"
-closing_date: null
-preview_date: null
-performances: 119
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Majestic Theatre"
-  city: "New York"
-  id: "5052"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-07-12"
+  closing: null
+counts:
+  previews: null
+  performances: 119
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Majestic Theatre (Broadway)"
+      city: "New York"
+      start: "1927-07-12"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "A Lyles"
+      person_id: "273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Byron Jones"
+      person_id: "13639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Crawford Jackson"
+      person_id: "20019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Daniel Haynes"
+      person_id: "20944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Edward Thompson"
+      person_id: "28340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Evelyn Preer"
+      person_id: "32984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "F E Miller"
+      person_id: "33172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "George Battles"
+      person_id: "38354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gilbert Holland"
+      person_id: "40480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Inez Draw"
+      person_id: "48245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "James Strange"
+      person_id: "52185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Josephine Hall"
+      person_id: "60190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Josephine Jackson"
+      person_id: "60207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Josephine Willis"
+      person_id: "60278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lavinia Mack"
+      person_id: "65229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Le'etta Revells"
+      person_id: "65443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lillian Westmoreland"
+      person_id: "67585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marie Mahood"
+      person_id: "73593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "May Barnes"
+      person_id: "77552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Zaidee Jackson"
+      person_id: "112497"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Jo Trent"
+      person_id: "55785"
+    - department: "direction"
+      role: "director"
+      name: "Miller and Lyles"
+      person_id: "79966"
+  producers:
+    - role: "producer"
+      name: "Walker"
+      person_id: "82595"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Rang Tang"
+  url: "https://en.wikipedia.org/wiki/Rang_Tang"
+  pageid: 63200964
+  match_score: 9
+  summary: "Rang Tang is a musical that premiered July 12, 1927, on Broadway at the Royale Theater and ran for 119 performances, including a 14-week overrun, during which, the production moved September 12, 1927, to the Majestic – finishing October 24, 1927. It was acclaimed as one of the most successful black musical revues of the latter 1920s, and owed much to a star-laden cast headlined by Flournoy Miller and Aubrey Lyles. The book — in 2 acts and 12 scenes (2 scenes added later) — is by Kaj Gynt; the lyrics are by Joseph H. Trent; the music is composed by Ford Dabney, who tailored some of the songs for Mae Barnes and Evelyn Preer; the score and post-production music was published by Leo Feist; all copyrighted in 1927 and copyrights renewed in 1954."
+  plot: "Sam Peck (Miller) and Steve Jenkins (Lyles) are two debt-ridden Jimtown barbers who flee their creditors, steal an airplane, and, in the spirit of Charles Lindbergh, embark on another, further, albeit non-solo, first transatlantic non-stop flight from America to Africa in search of treasure. Toward the end of their destination, however, while in flight, the plane begins to malfunction and the wings fall off. Following a safe emergency splash landing in the sea near Madagascar, they meet (i) the Queen of Sheba (Josephine Hall), (ii) the King of Madagascar (Daniel L. Haynes), and (iii) a Zulu tribe. Peck and Jenkins become involved in series of comedic misadventures with natives and fierce animals in the forests, jungles, and deserts – staged as a mythical, exotic, and, at times, terrifying native land. They find a buried treasure, return to the U.S., and arrive at a Harlem cabaret, where they celebrate in grand style their new status as two of the richest men in the world."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Rang Tang
 
 *Original musical · opened 12 July 1927 at the Majestic Theatre (Broadway), New York*
+
+## Summary
+
+Rang Tang is a musical that premiered July 12, 1927, on Broadway at the Royale Theater and ran for 119 performances, including a 14-week overrun, during which, the production moved September 12, 1927, to the Majestic – finishing October 24, 1927. It was acclaimed as one of the most successful black musical revues of the latter 1920s, and owed much to a star-laden cast headlined by Flournoy Miller and Aubrey Lyles. The book — in 2 acts and 12 scenes (2 scenes added later) — is by Kaj Gynt; the lyrics are by Joseph H. Trent; the music is composed by Ford Dabney, who tailored some of the songs for Mae Barnes and Evelyn Preer; the score and post-production music was published by Leo Feist; all copyrighted in 1927 and copyrights renewed in 1954.
 
 ## Run
 
@@ -34,16 +260,45 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 119 |
-| Theatre | Majestic Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Majestic Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | A Lyles, Byron Jones, Crawford Jackson, Daniel Haynes, Edward Thompson, Evelyn Preer, F E Miller, George Battles, Gilbert Holland, Inez Draw, James Strange, Josephine Hall, Josephine Jackson, Josephine Willis, Lavinia Mack, Le'etta Revells, Lillian Westmoreland, Marie Mahood, May Barnes, Zaidee Jackson |
+| Performer | Zaidee Jackson |
+| Performer | Byron Jones |
+| Performer | Crawford Jackson |
+| Performer | Daniel Haynes |
+| Performer | A Lyles |
+| Performer | Edward Thompson |
+| Performer | Evelyn Preer |
+| Performer | F E Miller |
+| Performer | George Battles |
+| Performer | Gilbert Holland |
+| Performer | Inez Draw |
+| Performer | James Strange |
+| Performer | Josephine Hall |
+| Performer | Josephine Jackson |
+| Performer | Josephine Willis |
+| Performer | Lavinia Mack |
+| Performer | Le'etta Revells |
+| Performer | Lillian Westmoreland |
+| Performer | Marie Mahood |
+| Performer | May Barnes |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -57,11 +312,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Miller and Lyles |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Walker |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -69,19 +336,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | bookwriter | Kaj Gynt |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Sam Peck (Miller) and Steve Jenkins (Lyles) are two debt-ridden Jimtown barbers who flee their creditors, steal an airplane, and, in the spirit of Charles Lindbergh, embark on another, further, albeit non-solo, first transatlantic non-stop flight from America to Africa in search of treasure. Toward the end of their destination, however, while in flight, the plane begins to malfunction and the wings fall off. Following a safe emergency splash landing in the sea near Madagascar, they meet (i) the Queen of Sheba (Josephine Hall), (ii) the King of Madagascar (Daniel L. Haynes), and (iii) a Zulu tribe. Peck and Jenkins become involved in series of comedic misadventures with natives and fierce animals in the forests, jungles, and deserts – staged as a mythical, exotic, and, at times, terrifying native land. They find a buried treasure, return to the U.S., and arrive at a Harlem cabaret, where they celebrate in grand style their new status as two of the richest men in the world.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Rang Tang](https://en.wikipedia.org/wiki/Rang_Tang) (CC BY-SA).

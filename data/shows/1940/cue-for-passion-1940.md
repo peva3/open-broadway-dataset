@@ -1,25 +1,320 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320642"
 title: "Cue for Passion"
 slug: "cue-for-passion-1940"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1940-12-19"
-closing_date: "1940-12-28"
-preview_date: null
-performances: 12
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1940-12-19"
+  closing: "1940-12-28"
+counts:
+  previews: null
+  performances: 12
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1940-12-19"
+      end: "1940-12-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Doctor"
+      performer: "Albert Bergh"
+      person_id: "2020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellboy"
+      performer: "Bert Conway"
+      person_id: "9835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Bailey"
+      performer: "Claire Niesen"
+      person_id: "18400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsie"
+      performer: "Clare Saunders"
+      person_id: "18582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marvin A. Mallett"
+      performer: "Clay Clement"
+      person_id: "18894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vivienne Ames"
+      performer: "Doris Nolan"
+      person_id: "24729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hughes, D.A."
+      performer: "Douglas Gilmore"
+      person_id: "25675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commissioner"
+      performer: "Edward Butler"
+      person_id: "27739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective"
+      performer: "Edward Forbes"
+      person_id: "27889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective"
+      performer: "Edwin Gordon"
+      person_id: "28489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "Ellen Love"
+      person_id: "29961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "Fred Sears"
+      person_id: "36632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frances Chapman"
+      performer: "Gale Sondergaard"
+      person_id: "37550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Elliott"
+      performer: "George Coulouris"
+      person_id: "38546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Clark"
+      performer: "Guy J Sampsel"
+      person_id: "42342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florist"
+      performer: "Harold Grau"
+      person_id: "43292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "John Neilan"
+      person_id: "58227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herbert Lee Phillips"
+      performer: "Lauren Gilbert"
+      person_id: "65069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Leonard Keith"
+      person_id: "66400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ilsa Keppler"
+      performer: "Lili Valenty"
+      person_id: "67228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "Melchor Ferrer"
+      person_id: "78069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Albert Keppler"
+      performer: "Oscar Karlweis"
+      person_id: "86233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Peter Gregg"
+      person_id: "89189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Philip Faversham"
+      person_id: "89713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clifford Gates"
+      performer: "Ralph Locke"
+      person_id: "91111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maitre d'Hotel"
+      performer: "Roland Hogue"
+      person_id: "95502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Medical Examiner"
+      performer: "Russell Morrison"
+      person_id: "96982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective"
+      performer: "Scott Moore"
+      person_id: "99028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave Herrick"
+      performer: "Thomas Coley"
+      person_id: "104399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harkrider"
+      performer: "Whitner Bissell"
+      person_id: "109799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Escobar"
+      performer: "Wilton Graff"
+      person_id: "111907"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Otto Preminger"
+      person_id: "86374"
+    - department: "design"
+      role: "scenic designer"
+      name: "Herbert Andrews"
+      person_id: "46516"
+  producers:
+    - role: "producer"
+      name: "Richard Meyers"
+      person_id: "92984"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Cue for Passion
@@ -34,8 +329,14 @@ sources:
 | Previewed from | — |
 | Closed | 1940-12-28 |
 | Performances | 12 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +347,9 @@ sources:
 | Clifford Gates | Ralph Locke |
 | Commissioner | Edward Butler |
 | Dave Herrick | Thomas Coley |
-| Detective | Edward Forbes, Edwin Gordon, Scott Moore |
+| Detective | Edward Forbes |
+| Detective | Edwin Gordon |
+| Detective | Scott Moore |
 | Doctor | Albert Bergh |
 | Elsie | Clare Saunders |
 | Florist | Harold Grau |
@@ -62,12 +365,24 @@ sources:
 | Medical Examiner | Russell Morrison |
 | Mr. Clark | Guy J Sampsel |
 | Paul Albert Keppler | Oscar Karlweis |
-| Photographer | Leonard Keith, Philip Faversham |
-| Reporter | Ellen Love, Fred Sears, John Neilan, Melchor Ferrer |
+| Photographer | Leonard Keith |
+| Photographer | Philip Faversham |
+| Reporter | Ellen Love |
+| Reporter | Fred Sears |
+| Reporter | John Neilan |
+| Reporter | Melchor Ferrer |
 | Vivienne Ames | Doris Nolan |
 | Waiter | Peter Gregg |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,24 +402,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Richard Meyers |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Edward Chodorov |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,25 +1,328 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320926"
 title: "Strange Fruit"
 slug: "strange-fruit-1945"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1945-11-29"
-closing_date: "1946-01-19"
-preview_date: null
-performances: 60
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1945-11-29"
+  closing: "1946-01-19"
+counts:
+  previews: null
+  performances: 60
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1945-11-29"
+      end: "1946-01-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Gabe"
+      performer: "Alonzo Bozan"
+      person_id: "4014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Laura Deen"
+      performer: "Betty Lou Keim"
+      person_id: "10708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura Deen"
+      performer: "Charlotte Keane"
+      person_id: "17324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Miss Nobody"
+      performer: "Doris Block"
+      person_id: "24625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bess Anderson"
+      performer: "Dorothy Carter"
+      person_id: "24925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mamie McIntosh"
+      performer: "Edna Thomas"
+      person_id: "27563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Colored Man"
+      performer: "Ellsworth Wright"
+      person_id: "30119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Belle"
+      performer: "Esther Smith"
+      person_id: "31888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harriet Harris"
+      performer: "Eugenia Rawls"
+      person_id: "32484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Harris"
+      performer: "Francis Letton"
+      person_id: "35043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tut Deen"
+      performer: "Frank Tweddell"
+      person_id: "36030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed Anderson"
+      performer: "George B Oliver"
+      person_id: "38324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Salamander"
+      performer: "Hanson W Elkins"
+      person_id: "43140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal"
+      performer: "Herbert Junior"
+      person_id: "46642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nonnie Anderson"
+      performer: "Jane White"
+      person_id: "52803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doug"
+      performer: "Jay Norris"
+      person_id: "53329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jackie"
+      performer: "Juan Jose Hernandez"
+      person_id: "60590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Perry"
+      performer: "Juano Hernandez"
+      person_id: "60634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ten McIntosh"
+      performer: "Ken Renard"
+      person_id: "63220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Sadie"
+      performer: "Mary Fletcher"
+      person_id: "75769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tracy Deen"
+      performer: "Melchor Ferrer"
+      person_id: "78069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Mill Hand"
+      performer: "Murray Hamilton"
+      person_id: "83037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Tracy Deen"
+      performer: "Peter Griffith"
+      person_id: "89192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Little Girl"
+      performer: "Phyllis De Bus"
+      person_id: "90030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chuck"
+      performer: "Ralph Meeker"
+      person_id: "91123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Harris"
+      performer: "Ralph Theadore"
+      person_id: "91204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Henry McIntosh"
+      performer: "Richard Williams"
+      person_id: "93265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Mill Hand"
+      performer: "Robert T Daggett"
+      person_id: "94865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crazy Carl"
+      performer: "Robinson Stone"
+      person_id: "95208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Preacher Dunwoodie"
+      performer: "Stephen Chase"
+      person_id: "101222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dee Cassidy"
+      performer: "Ted Yaryan"
+      person_id: "103315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alma Deen"
+      performer: "Vera Allen"
+      person_id: "106819"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "José Ferrer"
+      person_id: "60417"
+    - department: "design"
+      role: "scenic designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "costume designer"
+      name: "Patricia Montgomery"
+      person_id: "87058"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Strange Fruit
@@ -34,8 +337,14 @@ sources:
 | Previewed from | — |
 | Closed | 1946-01-19 |
 | Performances | 60 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -74,7 +383,15 @@ sources:
 | Young Laura Deen | Betty Lou Keim |
 | Young Tracy Deen | Peter Griffith |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,6 +406,18 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | costume designer | Patricia Montgomery |
 | scenic designer | George Jenkins |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -96,18 +425,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Lillian Smith |
 | production supervisor | Arthur S Friend |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

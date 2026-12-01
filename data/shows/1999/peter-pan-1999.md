@@ -1,30 +1,465 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311732"
 title: "Peter Pan"
 slug: "peter-pan-1999"
+aliases:
+  - "Peter Pan, or The Boy Who Wouldn’t Grow Up (full title)"
 show_type: "musical"
 production_type: "revival"
-opening_date: "1999-04-07"
-closing_date: "1999-08-29"
-preview_date: null
-performances: 166
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Gershwin Theatre"
-  city: "New York"
-  id: "5035"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1999-04-07"
+  closing: "1999-08-29"
+counts:
+  previews: null
+  performances: 166
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Gershwin Theatre"
+      city: "New York"
+      start: "1999-04-07"
+      end: "1999-08-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jane"
+      performer: "Aileen Quinn"
+      person_id: "1465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Curly"
+      performer: "Alon Williams"
+      person_id: "4010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Darling"
+      performer: "Barbara McCulloh"
+      person_id: "8315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Darling"
+      performer: "Barry Cavanagh"
+      person_id: "8516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian"
+      performer: "Brian Shepard"
+      person_id: "12951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian"
+      performer: "Buck Mason"
+      person_id: "13359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate"
+      performer: "Casey Miles Good"
+      person_id: "15243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Pan"
+      performer: "Cathy Rigby"
+      person_id: "15527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tiger Lily"
+      performer: "Dana Solimando"
+      person_id: "20814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Twin"
+      performer: "Doreen Chila"
+      person_id: "24574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael Darling"
+      performer: "Drake English"
+      person_id: "25800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wendy Darling"
+      performer: "Elisa Sagardia"
+      person_id: "29387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane"
+      performer: "Hally McGehean"
+      person_id: "42998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael Darling"
+      performer: "Harrison Chad"
+      person_id: "43673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Twin"
+      performer: "Janet Higgins"
+      person_id: "52877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian"
+      performer: "Jeffrey Elsass"
+      person_id: "54291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian"
+      performer: "Kim Arnett"
+      person_id: "63778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Smee"
+      performer: "Michael Nostrand"
+      person_id: "79016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Twin"
+      performer: "Michelle Berti"
+      person_id: "79410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Hook"
+      performer: "Paul Schoeffler"
+      person_id: "87975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian"
+      performer: "Randy A Davis"
+      person_id: "91345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian"
+      performer: "Roger Preston Smith"
+      person_id: "95447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate"
+      performer: "Sam Zeller"
+      person_id: "98240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slightly"
+      performer: "Scott Bridges"
+      person_id: "98940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecco"
+      performer: "Tony Spinosa"
+      person_id: "105970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Alan Coats"
+      person_id: "110170"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist (additional)"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "music"
+      role: "lyricist"
+      name: "Carolyn Leigh"
+      person_id: "15036"
+    - department: "music"
+      role: "music arranger"
+      name: "Craig Barna"
+      person_id: "19951"
+    - department: "music"
+      role: "composer (additional)"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "composer (additional music)"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "composer"
+      name: "Mark Charlap"
+      person_id: "74601"
+    - department: "direction"
+      role: "director"
+      name: "Glenn Casale"
+      person_id: "40957"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "John Charron"
+      person_id: "57114"
+    - department: "direction"
+      role: "choreographer"
+      name: "Patti Colombo"
+      person_id: "87340"
+    - department: "design"
+      role: "sound designer"
+      name: "Francois Bergeron"
+      person_id: "35139"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Iacovelli"
+      person_id: "57778"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Robert Cybula"
+      person_id: "93948"
+    - department: "design"
+      role: "costume designer"
+      name: "Shigeru Yaji"
+      person_id: "99860"
+  producers:
+    - role: "producer (in association with)"
+      name: "J Lynn Singleton"
+      person_id: "49608"
+    - role: "producer"
+      name: "McCoy Rigby Entertainment"
+      person_id: "77911"
+  crew:
+    - role: "assistant stage manager"
+      name: "Gina Farina"
+      person_id: "40582"
+    - role: "production stage manager"
+      name: "Michael McEowen"
+      person_id: "78964"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1999-04-11"
+  last_week: "1999-08-29"
+  weeks: 21
+  total_gross: 9429991
+  total_attendance: 235029
+  total_performances: 166
+  average_ticket: 40.12
+  average_capacity_pct: 73.0
+  best_week: "1999-04-11"
+  best_week_gross: 600260
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1999-04-11"
+      gross: 600260
+      attendance: 12248
+      capacity_pct: 79.12
+      performances: 8
+    - week: "1999-04-18"
+      gross: 398152
+      attendance: 10326
+      capacity_pct: 66.71
+      performances: 8
+    - week: "1999-04-25"
+      gross: 452042
+      attendance: 10811
+      capacity_pct: 69.84
+      performances: 8
+    - week: "1999-05-02"
+      gross: 430785
+      attendance: 10690
+      capacity_pct: 69.06
+      performances: 8
+    - week: "1999-05-09"
+      gross: 418955
+      attendance: 10496
+      capacity_pct: 67.8
+      performances: 8
+    - week: "1999-05-16"
+      gross: 364918
+      attendance: 10431
+      capacity_pct: 67.38
+      performances: 8
+    - week: "1999-05-23"
+      gross: 353102
+      attendance: 10845
+      capacity_pct: 70.06
+      performances: 8
+    - week: "1999-05-30"
+      gross: 332137
+      attendance: 11930
+      capacity_pct: 77.07
+      performances: 8
+    - week: "1999-06-06"
+      gross: 165634
+      attendance: 6428
+      capacity_pct: 55.37
+      performances: 6
+    - week: "1999-06-13"
+      gross: 391498
+      attendance: 9836
+      capacity_pct: 63.54
+      performances: 8
+    - week: "1999-06-20"
+      gross: 441267
+      attendance: 11094
+      capacity_pct: 71.67
+      performances: 8
+    - week: "1999-06-27"
+      gross: 542850
+      attendance: 11817
+      capacity_pct: 76.34
+      performances: 8
+    - week: "1999-07-04"
+      gross: 433579
+      attendance: 12139
+      capacity_pct: 78.42
+      performances: 8
+    - week: "1999-07-11"
+      gross: 475645
+      attendance: 11664
+      capacity_pct: 75.35
+      performances: 8
+    - week: "1999-07-18"
+      gross: 473441
+      attendance: 11192
+      capacity_pct: 72.3
+      performances: 8
+    - week: "1999-07-25"
+      gross: 501642
+      attendance: 11694
+      capacity_pct: 75.54
+      performances: 8
+    - week: "1999-08-01"
+      gross: 497592
+      attendance: 11603
+      capacity_pct: 74.95
+      performances: 8
+    - week: "1999-08-08"
+      gross: 536870
+      attendance: 12923
+      capacity_pct: 83.48
+      performances: 8
+    - week: "1999-08-15"
+      gross: 520354
+      attendance: 11893
+      capacity_pct: 76.83
+      performances: 8
+    - week: "1999-08-22"
+      gross: 526954
+      attendance: 12325
+      capacity_pct: 79.62
+      performances: 8
+    - week: "1999-08-29"
+      gross: 572314
+      attendance: 12644
+      capacity_pct: 81.68
+      performances: 8
+wikipedia:
+  title: "Peter Pan"
+  url: "https://en.wikipedia.org/wiki/Peter_Pan"
+  pageid: 1363820
+  match_score: 4
+  summary: "Peter Pan commonly refers to:\n\nPeter Pan (character), a fictional boy who refuses to grow up, created by Scottish author J. M. Barrie\nPeter Pan (play and novel) (1904), the play that first popularised the character\nPeter Pan may also refer to:"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Peter Pan
 
 *Revival musical · opened 07 April 1999 at the Gershwin Theatre, New York*
+
+## Summary
+
+Peter Pan commonly refers to:
+
+Peter Pan (character), a fictional boy who refuses to grow up, created by Scottish author J. M. Barrie
+Peter Pan (play and novel) (1904), the play that first popularised the character
+Peter Pan may also refer to:
 
 ## Run
 
@@ -34,32 +469,51 @@ sources:
 | Previewed from | — |
 | Closed | 1999-08-29 |
 | Performances | 166 |
-| Theatre | Gershwin Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Gershwin Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | 1st Twin | Janet Higgins |
-| 2nd Twin | Doreen Chila, Michelle Berti |
+| 2nd Twin | Doreen Chila |
+| 2nd Twin | Michelle Berti |
 | Captain Hook | Paul Schoeffler |
 | Cecco | Tony Spinosa |
 | Curly | Alon Williams |
-| Indian | Brian Shepard, Buck Mason, Jeffrey Elsass, Kim Arnett, Randy A Davis, Roger Preston Smith |
-| Jane | Aileen Quinn, Hally McGehean |
+| Indian | Brian Shepard |
+| Indian | Buck Mason |
+| Indian | Jeffrey Elsass |
+| Indian | Kim Arnett |
+| Indian | Randy A Davis |
+| Indian | Roger Preston Smith |
+| Jane | Aileen Quinn |
+| Jane | Hally McGehean |
 | John Darling | Barry Cavanagh |
-| Michael Darling | Drake English, Harrison Chad |
+| Michael Darling | Drake English |
+| Michael Darling | Harrison Chad |
 | Mr. Smee | Michael Nostrand |
 | Mrs. Darling | Barbara McCulloh |
 | Performer | William Alan Coats |
 | Peter Pan | Cathy Rigby |
-| Pirate | Casey Miles Good, Sam Zeller |
+| Pirate | Casey Miles Good |
+| Pirate | Sam Zeller |
 | Slightly | Scott Bridges |
 | Tiger Lily | Dana Solimando |
 | Wendy Darling | Elisa Sagardia |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -111,6 +565,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Gina Farina |
 | production stage manager | Michael McEowen |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -119,17 +577,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | David Benken |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 21 |
+| First report | 1999-04-11 |
+| Last report | 1999-08-29 |
+| Total gross | $9,429,991 |
+| Paid attendance | 235,029 |
+| Reported performances | 166 |
+| Average ticket | $40.12 |
+| Average capacity | 73.0% |
+| Best week | 1999-04-11 · $600,260 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Peter Pan](https://en.wikipedia.org/wiki/Peter_Pan) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

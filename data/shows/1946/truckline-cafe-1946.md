@@ -1,30 +1,336 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320937"
 title: "Truckline Cafe"
 slug: "truckline-cafe-1946"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1946-02-27"
-closing_date: "1946-03-09"
-preview_date: null
-performances: 13
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1946-02-27"
+  closing: "1946-03-09"
+counts:
+  previews: null
+  performances: 13
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1946-02-27"
+      end: "1946-03-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Tory McRae"
+      performer: "Ann Shepherd"
+      person_id: "5420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Girl"
+      performer: "Anne Morgan"
+      person_id: "5883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wing Commander Hern"
+      performer: "David Manners"
+      person_id: "22033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tuffy Garrett"
+      performer: "Eugene Steiner"
+      person_id: "32451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Toby"
+      performer: "Frank Overton"
+      person_id: "35825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Girl"
+      performer: "Gloria Stroock"
+      person_id: "41142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angie"
+      performer: "Irene Dailey"
+      person_id: "48422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evvie Garrett"
+      performer: "Joann Dolan"
+      person_id: "56072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Celeste"
+      performer: "Joanne Tree"
+      person_id: "56143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stew"
+      performer: "John Sweet"
+      person_id: "58628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Man"
+      performer: "Joseph Adams"
+      person_id: "59378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mildred"
+      performer: "June March"
+      person_id: "61465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Min"
+      performer: "June Walker"
+      person_id: "61514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "June"
+      performer: "Jutta Wolf"
+      person_id: "61630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stag"
+      performer: "Karl Malden"
+      person_id: "61916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hutch"
+      performer: "Kenneth Tobey"
+      person_id: "63461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maurice"
+      performer: "Kevin McCarthy"
+      person_id: "63676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sissie"
+      performer: "Leila Ernst"
+      person_id: "65841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Woman"
+      performer: "Lorraine Kirby"
+      person_id: "68741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man With a Pail"
+      performer: "Lou Gilbert"
+      person_id: "68887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matt"
+      performer: "Louis A Florence"
+      person_id: "68975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sage McRae"
+      performer: "Marlon Brando"
+      person_id: "74890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janet"
+      performer: "Peggy Meredith"
+      person_id: "88631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Breadman"
+      performer: "Peter Hobbs"
+      person_id: "89222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kip"
+      performer: "Ralph Theadore"
+      person_id: "91204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bimi"
+      performer: "Richard Paul"
+      person_id: "93036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mort"
+      performer: "Richard Waring"
+      person_id: "93241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrolman Gray"
+      performer: "Robert Simon"
+      person_id: "94818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Woman"
+      performer: "Rose Steiner"
+      person_id: "96226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Man"
+      performer: "Solen Hayes"
+      person_id: "100489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne"
+      performer: "Virginia Gilmore"
+      person_id: "107880"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "costume designer"
+      name: "Millia Davenport"
+      person_id: "79970"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Elia Kazan"
+      person_id: "29305"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Truckline Cafe"
+  url: "https://en.wikipedia.org/wiki/Truckline_Cafe"
+  pageid: 14095927
+  match_score: 9
+  summary: "Truckline Cafe was the title of a 1946 Broadway play written by Maxwell Anderson, directed by Harold Clurman, produced by Elia Kazan, and starring Marlon Brando and Karl Malden. The short-lived play ran only 13 performances  and is best remembered today for the fact that each night Brando would run up and down a flight of stairs prior to an entrance to induce an effectively frenzied demeanor for one of the scenes. The cast also included David Manners, to whom Brando has attributed much of his subsequent success, and Kevin McCarthy. The play is noted for Brando's first major appearance on Broadway, during which he garnered attention for an unusually intense performance which presaged his later work on A Streetcar Named Desire. Truckline Cafe is also notable for being the first collaboration between Brando and Kazan, who later made A Streetcar Named Desire, Viva Zapata, and On the Waterfront together. The play also remains notable for being the first time Brando and Malden worked together, prior to co-starring in A Streetcar Named Desire, On the Waterfront, and One Eyed Jacks.\nFrom the May 1, 2007 issue of Slate Magazine, Troy Patterson notes in a review of a Turner Classic Movies …"
+  plot: "The play is set in a beachfront grill, shortly after World War II. It explores the emotional damage on the postwar home front. The main plot revolves around two couples."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Truckline Cafe
 
 *Original play · opened 27 February 1946 at the Belasco Theatre, New York*
+
+## Summary
+
+Truckline Cafe was the title of a 1946 Broadway play written by Maxwell Anderson, directed by Harold Clurman, produced by Elia Kazan, and starring Marlon Brando and Karl Malden. The short-lived play ran only 13 performances  and is best remembered today for the fact that each night Brando would run up and down a flight of stairs prior to an entrance to induce an effectively frenzied demeanor for one of the scenes. The cast also included David Manners, to whom Brando has attributed much of his subsequent success, and Kevin McCarthy. The play is noted for Brando's first major appearance on Broadway, during which he garnered attention for an unusually intense performance which presaged his later work on A Streetcar Named Desire. Truckline Cafe is also notable for being the first collaboration between Brando and Kazan, who later made A Streetcar Named Desire, Viva Zapata, and On the Waterfront together. The play also remains notable for being the first time Brando and Malden worked together, prior to co-starring in A Streetcar Named Desire, On the Waterfront, and One Eyed Jacks.
+From the May 1, 2007 issue of Slate Magazine, Troy Patterson notes in a review of a Turner Classic Movies …
 
 ## Run
 
@@ -34,8 +340,14 @@ sources:
 | Previewed from | — |
 | Closed | 1946-03-09 |
 | Performances | 13 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -73,7 +385,19 @@ sources:
 | Tuffy Garrett | Eugene Steiner |
 | Wing Commander Hern | David Manners |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -89,24 +413,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Elia Kazan |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Maxwell Anderson |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is set in a beachfront grill, shortly after World War II. It explores the emotional damage on the postwar home front. The main plot revolves around two couples.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Truckline Cafe](https://en.wikipedia.org/wiki/Truckline_Cafe) (CC BY-SA).

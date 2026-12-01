@@ -1,25 +1,374 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314094"
 title: "Judgment Day"
 slug: "judgment-day-1934"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1934-09-12"
-closing_date: null
-preview_date: null
-performances: 93
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1934-09-12"
+  closing: null
+counts:
+  previews: null
+  performances: 93
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1934-09-12"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Vidin"
+      performer: "Aage Steenshorne"
+      person_id: "454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marek"
+      performer: "Brice Disque Jr."
+      person_id: "12980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Wolfgang Bathory"
+      performer: "Carroll Ashburn"
+      person_id: "15156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Malinov"
+      performer: "Charles Durand"
+      person_id: "16204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nekludov"
+      performer: "Edward Downes"
+      person_id: "27823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edward Hill"
+      person_id: "27972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gluca"
+      performer: "Edward Mann"
+      person_id: "28110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kurt Schneider"
+      performer: "Eric Wollencott"
+      person_id: "31288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marthe Teodorova"
+      performer: "Ethel Intropidi"
+      person_id: "32077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giulia Crevellli"
+      performer: "Fania Marinoff"
+      person_id: "33402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Court Reporter"
+      performer: "Ferdi Hoffman"
+      person_id: "33661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jorga"
+      performer: "Frank Lovejoy"
+      person_id: "35693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Contantine Parvan"
+      performer: "Hans Robert"
+      person_id: "43119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Mensch"
+      performer: "Horace Casselberry"
+      person_id: "47269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grigori Vesnic"
+      performer: "House Jameson"
+      person_id: "47338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Stambulov"
+      performer: "James Moore"
+      person_id: "51931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Srazhimir"
+      performer: "Joseph Julian"
+      person_id: "59706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lydia Kuman"
+      performer: "Josephine Victor"
+      person_id: "60272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Michael Vlora"
+      performer: "Lee Baker"
+      person_id: "65554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Leslie Urbach"
+      person_id: "66786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pekmesi"
+      performer: "Lionel Dante"
+      person_id: "67902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jonescu"
+      performer: "Louis Le Bay"
+      person_id: "69168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vasili Bassaraba"
+      performer: "Mark Schweid"
+      person_id: "74796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sonia Kuman"
+      performer: "Olga Druce"
+      person_id: "85740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peggy Burt"
+      person_id: "88499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Paul Murusi"
+      performer: "Philip Leigh"
+      person_id: "89771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Panayot Tsankov"
+      performer: "Raymond Bramley"
+      person_id: "91677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Rice"
+      person_id: "94730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Michael Rakovski"
+      performer: "Romaine Callender"
+      person_id: "95571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Orthodox Priest"
+      performer: "Ryder Keane"
+      person_id: "97577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Leonid Slatarski"
+      performer: "St Clair Bayfield"
+      person_id: "100724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lubin"
+      performer: "St John Terrell"
+      person_id: "100732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ted Erwin"
+      person_id: "103201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Thomas B O'Connor"
+      person_id: "104346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conrad Noli"
+      performer: "Vincent Sherman"
+      person_id: "107470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gherea"
+      performer: "W J Hackett"
+      person_id: "108492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Khitov"
+      performer: "Walter N Greaza"
+      person_id: "109220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Jon Sturdza"
+      performer: "William H Barwald"
+      person_id: "110722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zogu"
+      performer: "William Toubin"
+      person_id: "111614"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Elmer Rice"
+      person_id: "30168"
+    - department: "design"
+      role: "scenic designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Judgment Day
@@ -34,8 +383,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 93 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +406,12 @@ sources:
 | Dr. Panayot Tsankov | Raymond Bramley |
 | Dr. Stambulov | James Moore |
 | Dr. Wolfgang Bathory | Carroll Ashburn |
-| Ensemble | Edward Hill, Leslie Urbach, Peggy Burt, Robert Rice, Ted Erwin, Thomas B O'Connor |
+| Ensemble | Ted Erwin |
+| Ensemble | Thomas B O'Connor |
+| Ensemble | Edward Hill |
+| Ensemble | Leslie Urbach |
+| Ensemble | Peggy Burt |
+| Ensemble | Robert Rice |
 | General Michael Rakovski | Romaine Callender |
 | George Khitov | Walter N Greaza |
 | Gherea | W J Hackett |
@@ -76,7 +436,15 @@ sources:
 | Vidin | Aage Steenshorne |
 | Zogu | William Toubin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -90,25 +458,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Aline Bernstein |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Elmer Rice |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

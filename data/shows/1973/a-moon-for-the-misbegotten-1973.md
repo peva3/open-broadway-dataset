@@ -1,30 +1,180 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323540"
 title: "A Moon for the Misbegotten"
 slug: "a-moon-for-the-misbegotten-1973"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1973-12-29"
-closing_date: "1974-11-17"
-preview_date: null
-performances: 313
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1973-12-29"
+  closing: "1974-11-17"
+counts:
+  previews: null
+  performances: 313
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1973-12-29"
+      end: "1974-11-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Josie Hogan"
+      performer: "Colleen Dewhurst"
+      person_id: "19352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phil Hogan"
+      performer: "Ed Flanders"
+      person_id: "26560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike Hogan"
+      performer: "Edwin J McDonough"
+      person_id: "28512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josie Hogan"
+      performer: "Jacqueline Brookes"
+      person_id: "50931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Tyrone, Jr."
+      performer: "James Karen"
+      person_id: "51733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Tyrone, Jr."
+      performer: "Jason Robards"
+      person_id: "53178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "T. Stedman Harder"
+      performer: "John O'Leary"
+      person_id: "58258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "T. Stedman Harder"
+      performer: "Ken Marsolais"
+      person_id: "63194"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+  producers:
+    - role: "producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+  crew:
+    - role: "production stage manager"
+      name: "Jane E Neufeld"
+      person_id: "52548"
+    - role: "assistant stage manager"
+      name: "Ken Marsolais"
+      person_id: "63194"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "A Moon for the Misbegotten"
+  url: "https://en.wikipedia.org/wiki/A_Moon_for_the_Misbegotten"
+  pageid: 8387081
+  match_score: 7
+  summary: "A Moon for the Misbegotten is a play in four acts by Eugene O'Neill. The play is a sequel to O'Neill's Long Day's Journey into Night, with the Jim Tyrone character as an older version of Jamie Tyrone. He began drafting the play late in 1941, set it aside after a few months and returned to it a year later, completing the text in 1943 – his final work, as his failing health made it physically impossible for him to write. The play premiered on Broadway in 1957 and has had four Broadway revivals, plus a West End engagement."
+  plot: "Set in a dilapidated Connecticut house in early September 1923, the play focuses on three characters: Josie, a domineering Irish woman with a quick tongue and a ruined reputation, her conniving father, tenant farmer  and bullying widower Phil Hogan, and James Tyrone, Jr., Hogan's landlord and drinking companion, a cynical alcoholic haunted by the death of his mother.\nThe play begins with Mike, the last of Hogan's three sons, leaving the farm. As a joke during one of their drunken bouts, Tyrone threatens to sell his land to his hated neighbor, T. Steadman Harder, and evict Hogan. Hogan creates a scheme in which Josie will get Tyrone drunk, seduce him, and blackmail him. Josie and Tyrone court in the moonlight.\nThe scheme falls through when Josie finds out that Tyrone isn't going to sell the land to Harder after all. Tyrone tells Josie the story of how, after his mother died, he traveled back East on the train, and hired a blonde prostitute for $50 a night to overcome his grief.\nThe four-act play ends with James Tyrone leaving for New York to handle his mother's estate, apparently to die soon of complications from alcoholism."
+  awards_text: "2007\nBest Actress in a Play, Eve Best (nominee)\n2000\nTony Award, Best Revival of a Play (nominee)\nTony Award, Best Actor in Play, Byrne (nominee)\nTony Award, Best Actress in a Play, Jones (nominee)\nTony Award, Best Featured Actor in a Play, Dotrice (winner)\n1984\nTony Award, Best Actress in a Play, Nelligan (nominee)\nTony Award, Best Lighting Design, Marc B. Weiss (nominee)\nTony Award, Best Direction of a Play (nominee)\nTony Award, Best Reproduction (nominee)\n1973\nAcademy Playhouse, Lake Forest, Illinois, Producers Marshall Migatz and William T. Gardner\n1974\nTony Award, Best Actor in Play, Robards (nominee)\nTony Award, Best Actress in a Play, Dewhurst (winner)\nTony Award, Best Featured Actor in a Play, Flanders (winner)\nTony Award, Best Lighting Design, Ben Edwards (nominee)\nTony Award, Best Direction of a Play, Quintero (winner)\nTony Award, Special Award, Elliot Martin (recipient)\nTony Award, Special Award, Lester Osterman Productions (recipient)\n1958\nTony Award, Best Actress in a Play, Hiller (nominee)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # A Moon for the Misbegotten
 
 *Revival play · opened 29 December 1973 at the Morosco Theatre, New York*
+
+## Summary
+
+A Moon for the Misbegotten is a play in four acts by Eugene O'Neill. The play is a sequel to O'Neill's Long Day's Journey into Night, with the Jim Tyrone character as an older version of Jamie Tyrone. He began drafting the play late in 1941, set it aside after a few months and returned to it a year later, completing the text in 1943 – his final work, as his failing health made it physically impossible for him to write. The play premiered on Broadway in 1957 and has had four Broadway revivals, plus a West End engagement.
 
 ## Run
 
@@ -34,20 +184,37 @@ sources:
 | Previewed from | — |
 | Closed | 1974-11-17 |
 | Performances | 313 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| James Tyrone, Jr. | James Karen, Jason Robards |
-| Josie Hogan | Colleen Dewhurst, Jacqueline Brookes |
+| James Tyrone, Jr. | James Karen |
+| James Tyrone, Jr. | Jason Robards |
+| Josie Hogan | Colleen Dewhurst |
+| Josie Hogan | Jacqueline Brookes |
 | Mike Hogan | Edwin J McDonough |
 | Phil Hogan | Ed Flanders |
-| T. Stedman Harder | John O'Leary, Ken Marsolais |
+| T. Stedman Harder | John O'Leary |
+| T. Stedman Harder | Ken Marsolais |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -78,23 +245,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Ken Marsolais |
 | production stage manager | Jane E Neufeld |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Set in a dilapidated Connecticut house in early September 1923, the play focuses on three characters: Josie, a domineering Irish woman with a quick tongue and a ruined reputation, her conniving father, tenant farmer  and bullying widower Phil Hogan, and James Tyrone, Jr., Hogan's landlord and drinking companion, a cynical alcoholic haunted by the death of his mother.
+The play begins with Mike, the last of Hogan's three sons, leaving the farm. As a joke during one of their drunken bouts, Tyrone threatens to sell his land to his hated neighbor, T. Steadman Harder, and evict Hogan. Hogan creates a scheme in which Josie will get Tyrone drunk, seduce him, and blackmail him. Josie and Tyrone court in the moonlight.
+The scheme falls through when Josie finds out that Tyrone isn't going to sell the land to Harder after all. Tyrone tells Josie the story of how, after his mother died, he traveled back East on the train, and hired a blonde prostitute for $50 a night to overcome his grief.
+The four-act play ends with James Tyrone leaving for New York to handle his mother's estate, apparently to die soon of complications from alcoholism.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Moon for the Misbegotten](https://en.wikipedia.org/wiki/A_Moon_for_the_Misbegotten) (CC BY-SA).

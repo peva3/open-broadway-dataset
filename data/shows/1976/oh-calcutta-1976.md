@@ -1,30 +1,1325 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2811"
 title: "Oh! Calcutta!"
 slug: "oh-calcutta-1976"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1976-09-24"
-closing_date: "1989-08-06"
-preview_date: null
-performances: 5959
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Edison Theatre"
-  city: "New York"
-  id: "7136"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1976-09-24"
+  closing: "1989-08-06"
+counts:
+  previews: null
+  performances: 5959
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Edison Theatre"
+      city: "New York"
+      start: "1976-09-24"
+      end: "1989-08-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Bill Bass"
+      person_id: "11035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Cress Darwin"
+      person_id: "20031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Cy Moore"
+      person_id: "20164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy Chansky"
+      person_id: "24934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Haru Aki"
+      person_id: "44543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jean Andalman"
+      person_id: "53411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Hammil"
+      person_id: "57647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pamela Pilkenton"
+      person_id: "86672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Peggy Jean Waller"
+      person_id: "88598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Knight"
+      person_id: "111007"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Michael Tschudin"
+      person_id: "79242"
+    - department: "music"
+      role: "musical director"
+      name: "Stanley Walden"
+      person_id: "100971"
+    - department: "music"
+      role: "composer/lyricist"
+      name: "Stanley Walden"
+      person_id: "100971"
+    - department: "direction"
+      role: "director"
+      name: "Jacques Levy"
+      person_id: "51029"
+    - department: "direction"
+      role: "choreographer"
+      name: "Margo Sappington"
+      person_id: "72861"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Nancy Tribush"
+      person_id: "83604"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Pamela Pilkenton"
+      person_id: "86672"
+    - department: "design"
+      role: "lighting designer"
+      name: "Harry Silverglat"
+      person_id: "44403"
+    - department: "design"
+      role: "scenic designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "costume designer"
+      name: "Kenneth M Yount"
+      person_id: "63396"
+    - department: "design"
+      role: "sound designer"
+      name: "Sander Hacker"
+      person_id: "98445"
+  producers:
+    - role: "executive producer"
+      name: "Maria Di Dia"
+      person_id: "73078"
+    - role: "producer"
+      name: "Norman Kean"
+      person_id: "85425"
+  crew:
+    - role: "production stage manager"
+      name: "David Rubinstein"
+      person_id: "22225"
+    - role: "stage manager"
+      name: "Ron Nash"
+      person_id: "95659"
+    - role: "production manager"
+      name: "Sam Stickler"
+      person_id: "98209"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1985-06-09"
+  last_week: "1989-08-06"
+  weeks: 218
+  total_gross: 9808991
+  total_attendance: 662070
+  total_performances: 2124
+  average_ticket: 14.82
+  average_capacity_pct: 62.4
+  best_week: "1989-08-06"
+  best_week_gross: 96112
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1985-06-09"
+      gross: 32330
+      attendance: 2273
+      capacity_pct: 50.61
+      performances: 9
+    - week: "1985-06-16"
+      gross: 33890
+      attendance: 2383
+      capacity_pct: 59.69
+      performances: 8
+    - week: "1985-06-23"
+      gross: 35108
+      attendance: 2467
+      capacity_pct: 54.93
+      performances: 9
+    - week: "1985-06-30"
+      gross: 33246
+      attendance: 2338
+      capacity_pct: 52.06
+      performances: 9
+    - week: "1985-07-07"
+      gross: 32298
+      attendance: 2269
+      capacity_pct: 50.52
+      performances: 9
+    - week: "1985-07-14"
+      gross: 31947
+      attendance: 2247
+      capacity_pct: 50.03
+      performances: 9
+    - week: "1985-07-21"
+      gross: 30099
+      attendance: 2117
+      capacity_pct: 47.14
+      performances: 9
+    - week: "1985-07-28"
+      gross: 30558
+      attendance: 2147
+      capacity_pct: 47.81
+      performances: 9
+    - week: "1985-08-04"
+      gross: 37101
+      attendance: 2604
+      capacity_pct: 57.98
+      performances: 9
+    - week: "1985-08-11"
+      gross: 36843
+      attendance: 2585
+      capacity_pct: 57.56
+      performances: 9
+    - week: "1985-08-18"
+      gross: 43638
+      attendance: 3060
+      capacity_pct: 68.14
+      performances: 9
+    - week: "1985-08-25"
+      gross: 42037
+      attendance: 2950
+      capacity_pct: 65.69
+      performances: 9
+    - week: "1985-09-01"
+      gross: 50090
+      attendance: 3330
+      capacity_pct: 74.15
+      performances: 9
+    - week: "1985-09-08"
+      gross: 39163
+      attendance: 2746
+      capacity_pct: 61.14
+      performances: 9
+    - week: "1985-09-15"
+      gross: 40246
+      attendance: 2824
+      capacity_pct: 70.74
+      performances: 8
+    - week: "1985-09-22"
+      gross: 38768
+      attendance: 2721
+      capacity_pct: 60.59
+      performances: 9
+    - week: "1985-09-29"
+      gross: 34680
+      attendance: 2435
+      capacity_pct: 54.22
+      performances: 9
+    - week: "1985-10-06"
+      gross: 39122
+      attendance: 2743
+      capacity_pct: 61.08
+      performances: 9
+    - week: "1985-10-13"
+      gross: 54314
+      attendance: 3857
+      capacity_pct: 85.88
+      performances: 9
+    - week: "1985-10-20"
+      gross: 48137
+      attendance: 3190
+      capacity_pct: 71.03
+      performances: 9
+    - week: "1985-10-27"
+      gross: 43253
+      attendance: 2885
+      capacity_pct: 64.24
+      performances: 9
+    - week: "1985-11-03"
+      gross: 39641
+      attendance: 2686
+      capacity_pct: 59.81
+      performances: 9
+    - week: "1985-11-10"
+      gross: 46881
+      attendance: 3121
+      capacity_pct: 78.18
+      performances: 8
+    - week: "1985-11-17"
+      gross: 37780
+      attendance: 2609
+      capacity_pct: 65.36
+      performances: 8
+    - week: "1985-11-24"
+      gross: 36934
+      attendance: 2563
+      capacity_pct: 64.2
+      performances: 8
+    - week: "1985-12-01"
+      gross: 44364
+      attendance: 3062
+      capacity_pct: 68.18
+      performances: 9
+    - week: "1985-12-08"
+      gross: 36135
+      attendance: 2504
+      capacity_pct: 55.76
+      performances: 9
+    - week: "1985-12-15"
+      gross: 32264
+      attendance: 2255
+      capacity_pct: 50.21
+      performances: 9
+    - week: "1985-12-22"
+      gross: 26226
+      attendance: 1842
+      capacity_pct: 41.02
+      performances: 9
+    - week: "1985-12-29"
+      gross: 44802
+      attendance: 3094
+      capacity_pct: 77.51
+      performances: 8
+    - week: "1986-01-05"
+      gross: 38512
+      attendance: 2691
+      capacity_pct: 59.92
+      performances: 9
+    - week: "1986-01-12"
+      gross: 30620
+      attendance: 2147
+      capacity_pct: 53.78
+      performances: 8
+    - week: "1986-01-19"
+      gross: 31051
+      attendance: 2179
+      capacity_pct: 48.52
+      performances: 9
+    - week: "1986-01-26"
+      gross: 27063
+      attendance: 1901
+      capacity_pct: 42.33
+      performances: 9
+    - week: "1986-02-02"
+      gross: 24953
+      attendance: 1755
+      capacity_pct: 39.08
+      performances: 9
+    - week: "1986-02-09"
+      gross: 24275
+      attendance: 1708
+      capacity_pct: 38.03
+      performances: 9
+    - week: "1986-02-16"
+      gross: 40808
+      attendance: 2828
+      capacity_pct: 70.84
+      performances: 8
+    - week: "1986-02-23"
+      gross: 32357
+      attendance: 2269
+      capacity_pct: 50.52
+      performances: 9
+    - week: "1986-03-02"
+      gross: 30541
+      attendance: 2145
+      capacity_pct: 53.73
+      performances: 8
+    - week: "1986-03-09"
+      gross: 29861
+      attendance: 1421
+      capacity_pct: 31.64
+      performances: 9
+    - week: "1986-03-16"
+      gross: 33594
+      attendance: 2359
+      capacity_pct: 52.53
+      performances: 9
+    - week: "1986-03-23"
+      gross: 32746
+      attendance: 2304
+      capacity_pct: 51.3
+      performances: 9
+    - week: "1986-03-30"
+      gross: 39805
+      attendance: 2791
+      capacity_pct: 62.15
+      performances: 9
+    - week: "1986-04-06"
+      gross: 33372
+      attendance: 2345
+      capacity_pct: 52.22
+      performances: 9
+    - week: "1986-04-13"
+      gross: 34399
+      attendance: 2416
+      capacity_pct: 53.8
+      performances: 9
+    - week: "1986-04-20"
+      gross: 36548
+      attendance: 2568
+      capacity_pct: 57.18
+      performances: 9
+    - week: "1986-04-27"
+      gross: 33730
+      attendance: 2372
+      capacity_pct: 52.82
+      performances: 9
+    - week: "1986-05-04"
+      gross: 39264
+      attendance: 2753
+      capacity_pct: 61.3
+      performances: 9
+    - week: "1986-05-11"
+      gross: 35976
+      attendance: 2526
+      capacity_pct: 56.25
+      performances: 9
+    - week: "1986-05-18"
+      gross: 45505
+      attendance: 3153
+      capacity_pct: 70.21
+      performances: 9
+    - week: "1986-05-25"
+      gross: 34307
+      attendance: 3079
+      capacity_pct: 68.56
+      performances: 9
+    - week: "1986-06-01"
+      gross: 38567
+      attendance: 2699
+      capacity_pct: 60.1
+      performances: 9
+    - week: "1986-06-08"
+      gross: 40588
+      attendance: 2834
+      capacity_pct: 63.1
+      performances: 9
+    - week: "1986-06-15"
+      gross: 39337
+      attendance: 2755
+      capacity_pct: 61.34
+      performances: 9
+    - week: "1986-06-22"
+      gross: 38195
+      attendance: 2678
+      capacity_pct: 59.63
+      performances: 9
+    - week: "1986-06-29"
+      gross: 38385
+      attendance: 2690
+      capacity_pct: 59.9
+      performances: 9
+    - week: "1986-07-06"
+      gross: 38961
+      attendance: 2741
+      capacity_pct: 54.93
+      performances: 10
+    - week: "1986-07-13"
+      gross: 44496
+      attendance: 3143
+      capacity_pct: 62.99
+      performances: 10
+    - week: "1986-07-20"
+      gross: 50291
+      attendance: 3409
+      capacity_pct: 68.32
+      performances: 10
+    - week: "1986-07-27"
+      gross: 49042
+      attendance: 3358
+      capacity_pct: 67.29
+      performances: 10
+    - week: "1986-08-03"
+      gross: 45555
+      attendance: 3341
+      capacity_pct: 66.95
+      performances: 10
+    - week: "1986-08-10"
+      gross: 53251
+      attendance: 3605
+      capacity_pct: 72.24
+      performances: 10
+    - week: "1986-08-17"
+      gross: 59015
+      attendance: 3984
+      capacity_pct: 99.8
+      performances: 8
+    - week: "1986-08-24"
+      gross: 58043
+      attendance: 3914
+      capacity_pct: 78.44
+      performances: 10
+    - week: "1986-08-31"
+      gross: 67755
+      attendance: 4371
+      capacity_pct: 87.6
+      performances: 10
+    - week: "1986-09-07"
+      gross: 42776
+      attendance: 2993
+      capacity_pct: 59.98
+      performances: 10
+    - week: "1986-09-14"
+      gross: 54005
+      attendance: 3787
+      capacity_pct: 68.99
+      performances: 11
+    - week: "1986-09-21"
+      gross: 62855
+      attendance: 4051
+      capacity_pct: 73.8
+      performances: 11
+    - week: "1986-09-28"
+      gross: 62002
+      attendance: 4005
+      capacity_pct: 72.96
+      performances: 11
+    - week: "1986-10-05"
+      gross: 54119
+      attendance: 3551
+      capacity_pct: 64.69
+      performances: 11
+    - week: "1986-10-12"
+      gross: 67908
+      attendance: 4378
+      capacity_pct: 79.76
+      performances: 11
+    - week: "1986-10-19"
+      gross: 60432
+      attendance: 3908
+      capacity_pct: 71.2
+      performances: 11
+    - week: "1986-10-26"
+      gross: 62822
+      attendance: 4066
+      capacity_pct: 74.08
+      performances: 11
+    - week: "1986-11-02"
+      gross: 53673
+      attendance: 3522
+      capacity_pct: 64.16
+      performances: 11
+    - week: "1986-11-09"
+      gross: 73686
+      attendance: 4828
+      capacity_pct: 87.96
+      performances: 11
+    - week: "1986-11-16"
+      gross: 70032
+      attendance: 4533
+      capacity_pct: 82.58
+      performances: 11
+    - week: "1986-11-23"
+      gross: 55708
+      attendance: 3638
+      capacity_pct: 66.28
+      performances: 11
+    - week: "1986-11-30"
+      gross: 60524
+      attendance: 3920
+      capacity_pct: 71.42
+      performances: 11
+    - week: "1986-12-07"
+      gross: 58482
+      attendance: 3807
+      capacity_pct: 69.36
+      performances: 11
+    - week: "1986-12-14"
+      gross: 51812
+      attendance: 3401
+      capacity_pct: 61.96
+      performances: 11
+    - week: "1986-12-21"
+      gross: 34538
+      attendance: 2335
+      capacity_pct: 46.79
+      performances: 10
+    - week: "1986-12-28"
+      gross: 48371
+      attendance: 3288
+      capacity_pct: 73.21
+      performances: 9
+    - week: "1987-01-04"
+      gross: 62074
+      attendance: 4041
+      capacity_pct: 73.62
+      performances: 11
+    - week: "1987-01-11"
+      gross: 42107
+      attendance: 2834
+      capacity_pct: 51.63
+      performances: 11
+    - week: "1987-01-18"
+      gross: 43714
+      attendance: 2958
+      capacity_pct: 53.89
+      performances: 11
+    - week: "1987-01-25"
+      gross: 37439
+      attendance: 2577
+      capacity_pct: 46.95
+      performances: 11
+    - week: "1987-02-01"
+      gross: 34443
+      attendance: 2373
+      capacity_pct: 43.23
+      performances: 11
+    - week: "1987-02-08"
+      gross: 36414
+      attendance: 2513
+      capacity_pct: 45.78
+      performances: 11
+    - week: "1987-02-15"
+      gross: 61631
+      attendance: 4247
+      capacity_pct: 85.11
+      performances: 10
+    - week: "1987-02-22"
+      gross: 42593
+      attendance: 2935
+      capacity_pct: 53.47
+      performances: 11
+    - week: "1987-03-01"
+      gross: 43390
+      attendance: 3000
+      capacity_pct: 60.12
+      performances: 10
+    - week: "1987-03-08"
+      gross: 41918
+      attendance: 2904
+      capacity_pct: 58.2
+      performances: 10
+    - week: "1987-03-15"
+      gross: 46612
+      attendance: 3212
+      capacity_pct: 64.37
+      performances: 10
+    - week: "1987-03-22"
+      gross: 53122
+      attendance: 3616
+      capacity_pct: 72.46
+      performances: 10
+    - week: "1987-03-29"
+      gross: 48911
+      attendance: 3334
+      capacity_pct: 66.81
+      performances: 10
+    - week: "1987-04-05"
+      gross: 45116
+      attendance: 3094
+      capacity_pct: 62.0
+      performances: 10
+    - week: "1987-04-12"
+      gross: 46212
+      attendance: 3173
+      capacity_pct: 63.59
+      performances: 10
+    - week: "1987-04-19"
+      gross: 61538
+      attendance: 3922
+      capacity_pct: 98.25
+      performances: 8
+    - week: "1987-04-26"
+      gross: 55132
+      attendance: 3619
+      capacity_pct: 65.93
+      performances: 11
+    - week: "1987-05-03"
+      gross: 53579
+      attendance: 3565
+      capacity_pct: 71.44
+      performances: 10
+    - week: "1987-05-10"
+      gross: 47757
+      attendance: 3251
+      capacity_pct: 65.15
+      performances: 10
+    - week: "1987-05-17"
+      gross: 55668
+      attendance: 3699
+      capacity_pct: 74.13
+      performances: 10
+    - week: "1987-05-24"
+      gross: 61947
+      attendance: 3999
+      capacity_pct: 80.14
+      performances: 10
+    - week: "1987-05-31"
+      gross: 51408
+      attendance: 3407
+      capacity_pct: 68.28
+      performances: 10
+    - week: "1987-06-07"
+      gross: 48243
+      attendance: 3220
+      capacity_pct: 58.66
+      performances: 11
+    - week: "1987-06-14"
+      gross: 47857
+      attendance: 3199
+      capacity_pct: 58.28
+      performances: 11
+    - week: "1987-06-21"
+      gross: 48702
+      attendance: 3262
+      capacity_pct: 81.71
+      performances: 8
+    - week: "1987-06-28"
+      gross: 47989
+      attendance: 3206
+      capacity_pct: 58.41
+      performances: 11
+    - week: "1987-07-05"
+      gross: 41063
+      attendance: 2844
+      capacity_pct: 51.81
+      performances: 11
+    - week: "1987-07-12"
+      gross: 43847
+      attendance: 2952
+      capacity_pct: 53.78
+      performances: 11
+    - week: "1987-07-19"
+      gross: 43985
+      attendance: 3025
+      capacity_pct: 55.11
+      performances: 11
+    - week: "1987-07-26"
+      gross: 40972
+      attendance: 2829
+      capacity_pct: 51.54
+      performances: 11
+    - week: "1987-08-02"
+      gross: 50496
+      attendance: 3417
+      capacity_pct: 62.25
+      performances: 11
+    - week: "1987-08-09"
+      gross: 54562
+      attendance: 3686
+      capacity_pct: 67.15
+      performances: 11
+    - week: "1987-08-16"
+      gross: 64707
+      attendance: 4226
+      capacity_pct: 76.99
+      performances: 11
+    - week: "1987-08-23"
+      gross: 60367
+      attendance: 3974
+      capacity_pct: 72.4
+      performances: 11
+    - week: "1987-08-30"
+      gross: 62750
+      attendance: 4112
+      capacity_pct: 74.91
+      performances: 11
+    - week: "1987-09-06"
+      gross: 57490
+      attendance: 3792
+      capacity_pct: 69.08
+      performances: 11
+    - week: "1987-09-13"
+      gross: 51207
+      attendance: 3356
+      capacity_pct: 67.25
+      performances: 10
+    - week: "1987-09-20"
+      gross: 60866
+      attendance: 3899
+      capacity_pct: 78.14
+      performances: 10
+    - week: "1987-09-27"
+      gross: 51873
+      attendance: 3371
+      capacity_pct: 67.56
+      performances: 10
+    - week: "1987-10-04"
+      gross: 49541
+      attendance: 3242
+      capacity_pct: 64.97
+      performances: 10
+    - week: "1987-10-11"
+      gross: 65747
+      attendance: 4185
+      capacity_pct: 83.87
+      performances: 10
+    - week: "1987-10-18"
+      gross: 56415
+      attendance: 3644
+      capacity_pct: 73.03
+      performances: 10
+    - week: "1987-10-25"
+      gross: 53226
+      attendance: 3465
+      capacity_pct: 69.44
+      performances: 10
+    - week: "1987-11-01"
+      gross: 50082
+      attendance: 3277
+      capacity_pct: 65.67
+      performances: 10
+    - week: "1987-11-08"
+      gross: 56343
+      attendance: 3633
+      capacity_pct: 72.81
+      performances: 10
+    - week: "1987-11-15"
+      gross: 51264
+      attendance: 3342
+      capacity_pct: 66.97
+      performances: 10
+    - week: "1987-11-22"
+      gross: 48259
+      attendance: 3158
+      capacity_pct: 63.29
+      performances: 10
+    - week: "1987-11-29"
+      gross: 58300
+      attendance: 3833
+      capacity_pct: 69.83
+      performances: 11
+    - week: "1987-12-06"
+      gross: 52993
+      attendance: 3419
+      capacity_pct: 68.52
+      performances: 10
+    - week: "1987-12-13"
+      gross: 48663
+      attendance: 3187
+      capacity_pct: 63.87
+      performances: 10
+    - week: "1987-12-20"
+      gross: 34050
+      attendance: 2321
+      capacity_pct: 46.51
+      performances: 10
+    - week: "1987-12-27"
+      gross: 38629
+      attendance: 2608
+      capacity_pct: 58.07
+      performances: 9
+    - week: "1988-01-03"
+      gross: 78141
+      attendance: 4988
+      capacity_pct: 90.87
+      performances: 11
+    - week: "1988-01-10"
+      gross: 37203
+      attendance: 2515
+      capacity_pct: 50.4
+      performances: 10
+    - week: "1988-01-17"
+      gross: 35279
+      attendance: 2431
+      capacity_pct: 48.72
+      performances: 10
+    - week: "1988-01-24"
+      gross: 35668
+      attendance: 2455
+      capacity_pct: 49.2
+      performances: 10
+    - week: "1988-01-31"
+      gross: 35914
+      attendance: 2468
+      capacity_pct: 49.46
+      performances: 10
+    - week: "1988-02-07"
+      gross: 35310
+      attendance: 2431
+      capacity_pct: 48.72
+      performances: 10
+    - week: "1988-02-14"
+      gross: 65561
+      attendance: 4173
+      capacity_pct: 83.63
+      performances: 10
+    - week: "1988-02-21"
+      gross: 42141
+      attendance: 2838
+      capacity_pct: 56.87
+      performances: 10
+    - week: "1988-02-28"
+      gross: 38936
+      attendance: 2651
+      capacity_pct: 53.13
+      performances: 10
+    - week: "1988-03-06"
+      gross: 44846
+      attendance: 3021
+      capacity_pct: 60.54
+      performances: 10
+    - week: "1988-03-13"
+      gross: 48520
+      attendance: 3233
+      capacity_pct: 64.79
+      performances: 10
+    - week: "1988-03-20"
+      gross: 52322
+      attendance: 3473
+      capacity_pct: 69.6
+      performances: 10
+    - week: "1988-03-27"
+      gross: 43402
+      attendance: 2932
+      capacity_pct: 58.76
+      performances: 10
+    - week: "1988-04-03"
+      gross: 46150
+      attendance: 3093
+      capacity_pct: 34.44
+      performances: 10
+    - week: "1988-04-10"
+      gross: 38264
+      attendance: 2605
+      capacity_pct: 52.2
+      performances: 10
+    - week: "1988-04-17"
+      gross: 44351
+      attendance: 2983
+      capacity_pct: 59.78
+      performances: 10
+    - week: "1988-04-24"
+      gross: 39339
+      attendance: 2667
+      capacity_pct: 53.45
+      performances: 10
+    - week: "1988-05-01"
+      gross: 46182
+      attendance: 3097
+      capacity_pct: 62.06
+      performances: 10
+    - week: "1988-05-08"
+      gross: 45397
+      attendance: 3049
+      capacity_pct: 61.1
+      performances: 10
+    - week: "1988-05-15"
+      gross: 50575
+      attendance: 4990
+      capacity_pct: 100.0
+      performances: 10
+    - week: "1988-05-22"
+      gross: 53678
+      attendance: 3555
+      capacity_pct: 71.24
+      performances: 10
+    - week: "1988-05-29"
+      gross: 44461
+      attendance: 2984
+      capacity_pct: 59.8
+      performances: 10
+    - week: "1988-06-05"
+      gross: 38737
+      attendance: 2691
+      capacity_pct: 49.03
+      performances: 11
+    - week: "1988-06-12"
+      gross: 42892
+      attendance: 2938
+      capacity_pct: 53.53
+      performances: 11
+    - week: "1988-06-19"
+      gross: 39312
+      attendance: 2711
+      capacity_pct: 67.91
+      performances: 8
+    - week: "1988-06-26"
+      gross: 40488
+      attendance: 2779
+      capacity_pct: 50.63
+      performances: 11
+    - week: "1988-07-03"
+      gross: 40481
+      attendance: 2782
+      capacity_pct: 50.68
+      performances: 11
+    - week: "1988-07-10"
+      gross: 38149
+      attendance: 2632
+      capacity_pct: 47.95
+      performances: 11
+    - week: "1988-07-17"
+      gross: 40723
+      attendance: 2799
+      capacity_pct: 70.12
+      performances: 8
+    - week: "1988-07-24"
+      gross: 41556
+      attendance: 2864
+      capacity_pct: 71.74
+      performances: 8
+    - week: "1988-07-31"
+      gross: 42258
+      attendance: 2908
+      capacity_pct: 52.98
+      performances: 11
+    - week: "1988-08-07"
+      gross: 42325
+      attendance: 2912
+      capacity_pct: 53.05
+      performances: 11
+    - week: "1988-08-14"
+      gross: 54691
+      attendance: 3671
+      capacity_pct: 66.88
+      performances: 11
+    - week: "1988-08-21"
+      gross: 55555
+      attendance: 3726
+      capacity_pct: 67.88
+      performances: 11
+    - week: "1988-08-28"
+      gross: 48851
+      attendance: 3346
+      capacity_pct: 60.96
+      performances: 11
+    - week: "1988-09-04"
+      gross: 53818
+      attendance: 3624
+      capacity_pct: 66.02
+      performances: 11
+    - week: "1988-09-11"
+      gross: 40159
+      attendance: 2723
+      capacity_pct: 54.57
+      performances: 10
+    - week: "1988-09-18"
+      gross: 45185
+      attendance: 3055
+      capacity_pct: 61.22
+      performances: 10
+    - week: "1988-09-25"
+      gross: 39473
+      attendance: 2685
+      capacity_pct: 53.81
+      performances: 10
+    - week: "1988-10-02"
+      gross: 39588
+      attendance: 2555
+      capacity_pct: 51.2
+      performances: 10
+    - week: "1988-10-09"
+      gross: 52484
+      attendance: 3487
+      capacity_pct: 69.88
+      performances: 10
+    - week: "1988-10-16"
+      gross: 56501
+      attendance: 3749
+      capacity_pct: 75.13
+      performances: 10
+    - week: "1988-10-23"
+      gross: 51745
+      attendance: 3438
+      capacity_pct: 68.9
+      performances: 10
+    - week: "1988-10-30"
+      gross: 44985
+      attendance: 3029
+      capacity_pct: 60.7
+      performances: 10
+    - week: "1988-11-06"
+      gross: 44985
+      attendance: 3029
+      capacity_pct: 60.7
+      performances: 10
+    - week: "1988-11-13"
+      gross: 51903
+      attendance: 3476
+      capacity_pct: 69.66
+      performances: 10
+    - week: "1988-11-20"
+      gross: 46698
+      attendance: 3136
+      capacity_pct: 78.56
+      performances: 8
+    - week: "1988-11-27"
+      gross: 51996
+      attendance: 3478
+      capacity_pct: 69.7
+      performances: 10
+    - week: "1988-12-04"
+      gross: 41208
+      attendance: 2794
+      capacity_pct: 55.99
+      performances: 10
+    - week: "1988-12-11"
+      gross: 42509
+      attendance: 2874
+      capacity_pct: 57.6
+      performances: 10
+    - week: "1988-12-18"
+      gross: 31414
+      attendance: 2195
+      capacity_pct: 43.99
+      performances: 10
+    - week: "1988-12-25"
+      gross: 26637
+      attendance: 1837
+      capacity_pct: 40.9
+      performances: 9
+    - week: "1989-01-01"
+      gross: 73845
+      attendance: 4422
+      capacity_pct: 88.62
+      performances: 10
+    - week: "1989-01-08"
+      gross: 40547
+      attendance: 2749
+      capacity_pct: 55.09
+      performances: 10
+    - week: "1989-01-15"
+      gross: 42072
+      attendance: 2843
+      capacity_pct: 56.97
+      performances: 10
+    - week: "1989-01-22"
+      gross: 35511
+      attendance: 2441
+      capacity_pct: 48.92
+      performances: 10
+    - week: "1989-01-29"
+      gross: 35664
+      attendance: 2464
+      capacity_pct: 49.38
+      performances: 10
+    - week: "1989-02-05"
+      gross: 29696
+      attendance: 2049
+      capacity_pct: 41.06
+      performances: 10
+    - week: "1989-02-12"
+      gross: 34929
+      attendance: 2401
+      capacity_pct: 48.12
+      performances: 10
+    - week: "1989-02-19"
+      gross: 51851
+      attendance: 3301
+      capacity_pct: 66.15
+      performances: 10
+    - week: "1989-02-26"
+      gross: 40439
+      attendance: 2742
+      capacity_pct: 54.95
+      performances: 10
+    - week: "1989-03-05"
+      gross: 43316
+      attendance: 2933
+      capacity_pct: 58.78
+      performances: 10
+    - week: "1989-03-12"
+      gross: 44277
+      attendance: 2992
+      capacity_pct: 59.96
+      performances: 10
+    - week: "1989-03-19"
+      gross: 48742
+      attendance: 3269
+      capacity_pct: 65.51
+      performances: 10
+    - week: "1989-03-26"
+      gross: 48016
+      attendance: 3227
+      capacity_pct: 64.67
+      performances: 10
+    - week: "1989-04-02"
+      gross: 34523
+      attendance: 2371
+      capacity_pct: 47.52
+      performances: 10
+    - week: "1989-04-09"
+      gross: 34523
+      attendance: 2371
+      capacity_pct: 47.52
+      performances: 10
+    - week: "1989-04-16"
+      gross: 32792
+      attendance: 2265
+      capacity_pct: 45.39
+      performances: 10
+    - week: "1989-04-23"
+      gross: 35533
+      attendance: 2442
+      capacity_pct: 61.17
+      performances: 8
+    - week: "1989-04-30"
+      gross: 39558
+      attendance: 2645
+      capacity_pct: 53.01
+      performances: 10
+    - week: "1989-05-07"
+      gross: 54232
+      attendance: 3628
+      capacity_pct: 72.71
+      performances: 10
+    - week: "1989-05-14"
+      gross: 41997
+      attendance: 2797
+      capacity_pct: 56.05
+      performances: 10
+    - week: "1989-05-21"
+      gross: 41271
+      attendance: 2760
+      capacity_pct: 55.31
+      performances: 10
+    - week: "1989-05-28"
+      gross: 45943
+      attendance: 3060
+      capacity_pct: 61.32
+      performances: 10
+    - week: "1989-06-04"
+      gross: 36870
+      attendance: 2529
+      capacity_pct: 63.35
+      performances: 8
+    - week: "1989-06-11"
+      gross: 41291
+      attendance: 2760
+      capacity_pct: 69.14
+      performances: 8
+    - week: "1989-06-18"
+      gross: 42085
+      attendance: 2809
+      capacity_pct: 70.37
+      performances: 8
+    - week: "1989-06-25"
+      gross: 37272
+      attendance: 2549
+      capacity_pct: 63.85
+      performances: 8
+    - week: "1989-07-02"
+      gross: 36686
+      attendance: 2528
+      capacity_pct: 63.33
+      performances: 8
+    - week: "1989-07-09"
+      gross: 35065
+      attendance: 2419
+      capacity_pct: 60.6
+      performances: 8
+    - week: "1989-07-16"
+      gross: 36179
+      attendance: 2492
+      capacity_pct: 62.42
+      performances: 8
+    - week: "1989-07-23"
+      gross: 37135
+      attendance: 2554
+      capacity_pct: 63.98
+      performances: 8
+    - week: "1989-07-30"
+      gross: 42452
+      attendance: 2908
+      capacity_pct: 72.85
+      performances: 8
+    - week: "1989-08-06"
+      gross: 96112
+      attendance: 4688
+      capacity_pct: 117.43
+      performances: 8
+wikipedia:
+  title: "Oh! Calcutta!"
+  url: "https://en.wikipedia.org/wiki/Oh%21_Calcutta%21"
+  pageid: 23386799
+  match_score: 7
+  summary: "Oh! Calcutta! is an avant-garde, risqué theatrical revue created by British drama critic Kenneth Tynan and produced by Hillard Elkins. The show, consisting of sketches on sex-related topics, debuted Off-Broadway in 1969 and then in the West End in 1970. It ran in London for over 3,900 performances, and in New York initially for 1,314. Revivals enjoyed even longer runs, including a 1976 Broadway revival that ran for 5,959 performances, making the show the longest-running revue in Broadway history, the second longest-running revival (after Chicago), and the eighth longest-running Broadway show ever.\nThe show sparked considerable controversy at the time due to its extended scenes of total nudity, both male and female. \nThe title is taken from a painting by French artist Clovis Trouille, a portrait of a reclining nude. Trouille's 1946 work Oh! Calcutta! Calcutta! mixes photographic collage and oil techniques; the inscription is a French pun (quel cul t'as!), an admiring exclamation on the woman's buttocks."
+  plot: "The revue takes place in the form of sketches. Lyrics and music are by Robert Dennis, Peter Schickele, and Stanley Walden unless otherwise noted. \nA number of sketches were cut before the show opened, by writers including Julian Barry, Maria Irene Fornes, Bruce Jay Friedman, Pat McCormick, David Mercer, Edna O'Brien, Levy, and Tynan."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Oh! Calcutta!
 
 *Revival musical · opened 24 September 1976 at the Edison Theatre, New York*
+
+## Summary
+
+Oh! Calcutta! is an avant-garde, risqué theatrical revue created by British drama critic Kenneth Tynan and produced by Hillard Elkins. The show, consisting of sketches on sex-related topics, debuted Off-Broadway in 1969 and then in the West End in 1970. It ran in London for over 3,900 performances, and in New York initially for 1,314. Revivals enjoyed even longer runs, including a 1976 Broadway revival that ran for 5,959 performances, making the show the longest-running revue in Broadway history, the second longest-running revival (after Chicago), and the eighth longest-running Broadway show ever.
+The show sparked considerable controversy at the time due to its extended scenes of total nudity, both male and female. 
+The title is taken from a painting by French artist Clovis Trouille, a portrait of a reclining nude. Trouille's 1946 work Oh! Calcutta! Calcutta! mixes photographic collage and oil techniques; the inscription is a French pun (quel cul t'as!), an admiring exclamation on the woman's buttocks.
 
 ## Run
 
@@ -34,16 +1329,35 @@ sources:
 | Previewed from | — |
 | Closed | 1989-08-06 |
 | Performances | 5,959 |
-| Theatre | Edison Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Edison Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Bill Bass, Cress Darwin, Cy Moore, Dorothy Chansky, Haru Aki, Jean Andalman, John Hammil, Pamela Pilkenton, Peggy Jean Waller, William Knight |
+| Performer | Bill Bass |
+| Performer | William Knight |
+| Performer | Cress Darwin |
+| Performer | Cy Moore |
+| Performer | Dorothy Chansky |
+| Performer | Haru Aki |
+| Performer | Jean Andalman |
+| Performer | John Hammil |
+| Performer | Pamela Pilkenton |
+| Performer | Peggy Jean Waller |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -92,6 +1406,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | David Rubinstein |
 | stage manager | Ron Nash |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -103,17 +1421,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | promotions | Sy Presten |
 | technical supervisor | Jim Bryne |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 218 |
+| First report | 1985-06-09 |
+| Last report | 1989-08-06 |
+| Total gross | $9,808,991 |
+| Paid attendance | 662,070 |
+| Reported performances | 2,124 |
+| Average ticket | $14.82 |
+| Average capacity | 62.4% |
+| Best week | 1989-08-06 · $96,112 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The revue takes place in the form of sketches. Lyrics and music are by Robert Dennis, Peter Schickele, and Stanley Walden unless otherwise noted. 
+A number of sketches were cut before the show opened, by writers including Julian Barry, Maria Irene Fornes, Bruce Jay Friedman, Pat McCormick, David Mercer, Edna O'Brien, Levy, and Tynan.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Oh! Calcutta!](https://en.wikipedia.org/wiki/Oh%21_Calcutta%21) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

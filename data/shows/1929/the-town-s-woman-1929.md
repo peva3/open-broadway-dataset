@@ -1,25 +1,205 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317509"
 title: "The Town's Woman"
 slug: "the-town-s-woman-1929"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1929-03-11"
-closing_date: null
-preview_date: null
-performances: 16
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Craig Theatre"
-  city: "New York"
-  id: "7202"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-03-11"
+  closing: null
+counts:
+  previews: null
+  performances: 16
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Craig Theatre"
+      city: "New York"
+      start: "1929-03-11"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Chrystal Waters"
+      performer: "Astrid Jason"
+      person_id: "7519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chuck"
+      performer: "Bill Cox"
+      person_id: "11090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lowell Gardner"
+      performer: "Charles O'Donnell"
+      person_id: "16796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Vorhees"
+      performer: "Don Darcy"
+      person_id: "23939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Gordon Lee"
+      performer: "Edward Keane"
+      person_id: "28035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Hudson"
+      performer: "Frank Monroe"
+      person_id: "35784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shirley Hudson"
+      performer: "Gladys Griswold"
+      person_id: "40791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nancy North"
+      performer: "Helen Baxter"
+      person_id: "44998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Hudson"
+      performer: "Jack McKee"
+      person_id: "50489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry"
+      performer: "Jerry Kennedy"
+      person_id: "54954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jaeger"
+      performer: "Joseph Granby"
+      person_id: "59625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peggy"
+      performer: "Mary Hutchinson"
+      person_id: "75892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stewart Sands"
+      performer: "Norman V Pearce"
+      person_id: "85513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara"
+      performer: "Pearl Hight"
+      person_id: "88381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Curry"
+      performer: "Ross Hertz"
+      person_id: "96397"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Ralph Murphy"
+      person_id: "91136"
+  producers:
+    - role: "producer"
+      name: "Martin Mooney"
+      person_id: "75324"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Town's Woman
@@ -34,8 +214,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 16 |
-| Theatre | Craig Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Craig Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +243,15 @@ sources:
 | Stewart Sands | Norman V Pearce |
 | William Hudson | Frank Monroe |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -65,11 +259,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Ralph Murphy |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Martin Mooney |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -77,19 +283,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Martin Mooney |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

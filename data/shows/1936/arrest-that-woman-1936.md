@@ -1,25 +1,216 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315509"
 title: "Arrest That Woman"
 slug: "arrest-that-woman-1936"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1936-09-18"
-closing_date: null
-preview_date: null
-performances: 7
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "National Theatre"
-  city: "New York"
-  id: "7050"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1936-09-18"
+  closing: null
+counts:
+  previews: null
+  performances: 7
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1936-09-18"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Officer McCarthy"
+      performer: "Charles Wiley Jr."
+      person_id: "17157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Dave Mallen"
+      person_id: "21420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie Smith"
+      performer: "Doris Nolan"
+      person_id: "24729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Telephone Operator"
+      performer: "Francis Roberts"
+      person_id: "35074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brown"
+      performer: "Frank Andrews"
+      person_id: "35178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Marvin Drake"
+      performer: "George Lessey"
+      person_id: "39032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Davis"
+      performer: "Gerald Kent"
+      person_id: "39896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Go-Go"
+      performer: "Gertrude Short"
+      person_id: "40367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kelly"
+      performer: "Harry Hanlon"
+      person_id: "44033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donald Drake"
+      performer: "Hugh Marlowe"
+      person_id: "47704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madlyn Harcourt"
+      performer: "Lillian Emerson"
+      person_id: "67358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buddy"
+      performer: "Merle Clayton"
+      person_id: "78258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Thornton"
+      performer: "Mervin Williams"
+      person_id: "78314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Radio Announcer"
+      performer: "Roger Hundley"
+      person_id: "95398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine"
+      performer: "Walter Kinsella"
+      person_id: "109156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Dorgan, District Attorney"
+      performer: "Walter N Greaza"
+      person_id: "109220"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Ira Hards"
+      person_id: "48355"
+    - department: "design"
+      role: "scenic designer"
+      name: "Nicholas Yellenti"
+      person_id: "84631"
+  producers:
+    - role: "producer"
+      name: "A H Woods"
+      person_id: "211"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Arrest That Woman
@@ -34,8 +225,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 7 |
-| Theatre | National Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | National Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -58,7 +255,15 @@ sources:
 | Sailor | Dave Mallen |
 | Tom Thornton | Mervin Williams |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -78,25 +283,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | A H Woods |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Maxine Alton |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

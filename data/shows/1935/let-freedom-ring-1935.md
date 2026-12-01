@@ -1,30 +1,493 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317875"
 title: "Let Freedom Ring"
 slug: "let-freedom-ring-1935"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1935-11-06"
-closing_date: null
-preview_date: null
-performances: 108
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Civic Repertory Theatre"
-  city: "New York"
-  id: "7091"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1935-11-06"
+  closing: null
+counts:
+  previews: null
+  performances: 108
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Civic Repertory Theatre"
+      city: "New York"
+      start: "1935-11-06"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Chester Wentworth"
+      performer: "Aldrich Bowker"
+      person_id: "2375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor Burnett"
+      performer: "Alvin Dexter"
+      person_id: "4093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "Bigelow Sayre"
+      person_id: "11016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy"
+      performer: "Booth Whitfield"
+      person_id: "12466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff Cole"
+      performer: "Charles Dingle"
+      person_id: "16179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed Allen"
+      performer: "Charles Jordan"
+      person_id: "16536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Old Man"
+      performer: "Charles Kuhn"
+      person_id: "16588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Dean Jenks"
+      person_id: "22575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally Martin"
+      performer: "Dorothy Brackett"
+      person_id: "24894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Office Boy"
+      performer: "Douglas Parkhurst"
+      person_id: "25725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John McClure as a Boy"
+      performer: "Edward Ryan Jr."
+      person_id: "28263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Randolph"
+      performer: "Edwin Cooper"
+      person_id: "28460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dan"
+      performer: "Elvin Field"
+      person_id: "30479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Representative"
+      performer: "Eric Burroughs"
+      person_id: "31124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Millhand"
+      performer: "Eric Walz"
+      person_id: "31280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Martin"
+      performer: "Frank Tweddell"
+      person_id: "36030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Stevens"
+      performer: "Fred Knight"
+      person_id: "36500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timothy O'Doul"
+      performer: "Garland F Smith"
+      person_id: "37610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frazer MacDonald"
+      performer: "George Oliver Taylor"
+      person_id: "39201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Millhand"
+      performer: "Herbert Levin"
+      person_id: "46655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary"
+      performer: "Herta Ware"
+      person_id: "46904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Brickhouse"
+      performer: "Hubert Brown"
+      person_id: "47595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie"
+      performer: "Isabel Bonner"
+      person_id: "48878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Millhand"
+      performer: "James Clairington"
+      person_id: "51332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Representative"
+      performer: "John O'Shaughnessy"
+      person_id: "58264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minnie Martin"
+      performer: "June Meier"
+      person_id: "61475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bonnie McClure"
+      performer: "Leslie Stafford"
+      person_id: "66770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Hawkins"
+      performer: "Lew Eckels"
+      person_id: "66933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sara"
+      performer: "Lucille Strudwick"
+      person_id: "69957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marge"
+      performer: "Mary Perry"
+      person_id: "76175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Millhand"
+      performer: "Michael Lettice"
+      person_id: "78894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ora McClure"
+      performer: "Norma Chambers"
+      person_id: "85275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Frank Martin at 13"
+      performer: "Norman Williams"
+      person_id: "85526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lou"
+      performer: "Patricia Barker"
+      person_id: "86918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emma Martin"
+      performer: "Paula Bauersmith"
+      person_id: "88116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Intern"
+      performer: "Philip Jones"
+      person_id: "89756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Millhand"
+      performer: "Richard Allen"
+      person_id: "92466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kirk McClure"
+      performer: "Robert B Williams"
+      person_id: "93725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jesse MacDonald"
+      performer: "Robert Porterfield"
+      person_id: "94676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill"
+      performer: "Robert Reed"
+      person_id: "94717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Basil McClure"
+      performer: "Robert Thomsen"
+      person_id: "94895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy"
+      performer: "Roger Blankenship"
+      person_id: "95355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minnie Hawkins"
+      performer: "Rose Keane"
+      person_id: "96138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Millhand"
+      performer: "Roy Johnson"
+      person_id: "96556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John McClure"
+      performer: "Shepperd Strudwick"
+      person_id: "99756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florrie"
+      performer: "Shirley Poirier"
+      person_id: "99944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Small Hardy"
+      performer: "Tom Ewell"
+      person_id: "105380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mill Worker's Child"
+      performer: "Toni Gilman"
+      person_id: "105796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Kirkland"
+      performer: "Will Geer"
+      person_id: "109957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Millhand"
+      performer: "Will Sterling"
+      person_id: "110049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Millhand"
+      performer: "William Triest"
+      person_id: "111623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Millhand"
+      performer: "Willson Tuttle"
+      person_id: "111823"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "C Worthington Miner"
+      person_id: "13876"
+    - department: "design"
+      role: "costume designer"
+      name: "Eva Rapoport"
+      person_id: "32664"
+    - department: "design"
+      role: "scenic designer"
+      name: "Max Gorelik"
+      person_id: "77339"
+  producers:
+    - role: "producer"
+      name: "Jack Goldsmith"
+      person_id: "50276"
+  crew:
+    - role: "production manager"
+      name: "Charles Friedman"
+      person_id: "16313"
+    - role: "assistant stage manager"
+      name: "Douglas Parkhurst"
+      person_id: "25725"
+    - role: "stage manager"
+      name: "Leslie Urbach"
+      person_id: "66786"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Let Freedom Ring (play)"
+  url: "https://en.wikipedia.org/wiki/Let_Freedom_Ring_%28play%29"
+  pageid: 84604448
+  match_score: 13
+  summary: "Let Freedom Ring is a play by Albert Bein adapted from Grace Lumpkin's 1932 novel To Make My Bread. It premiere on Broadway at the Broadhurst Theatre on November 6, 1935. It was staged by Worthington Miner and co-produced by Bein and Jack Goldsmith. The play's plot revolves around a labor crises at a cotton mill in the American South. The Broadway cast included Robert B. Williams as Kirk McClure, Paula Bauersmith as Emma Martin, Will Geer as John Kirkland, Edwin Cooper as Paul Randolph, Sheppard Strudwick as John McClure, Charles Dingle as Sheriff Cole, Tom Ewell as both Small Hardy and Young Frank Martin, Norma Chambers as Ora McClure, and Isabel Bonner as Bessie among others."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Let Freedom Ring
 
 *Original play · opened 06 November 1935 at the Civic Repertory Theatre, New York*
+
+## Summary
+
+Let Freedom Ring is a play by Albert Bein adapted from Grace Lumpkin's 1932 novel To Make My Bread. It premiere on Broadway at the Broadhurst Theatre on November 6, 1935. It was staged by Worthington Miner and co-produced by Bein and Jack Goldsmith. The play's plot revolves around a labor crises at a cotton mill in the American South. The Broadway cast included Robert B. Williams as Kirk McClure, Paula Bauersmith as Emma Martin, Will Geer as John Kirkland, Edwin Cooper as Paul Randolph, Sheppard Strudwick as John McClure, Charles Dingle as Sheriff Cole, Tom Ewell as both Small Hardy and Young Frank Martin, Norma Chambers as Ora McClure, and Isabel Bonner as Bessie among others.
 
 ## Run
 
@@ -34,14 +497,21 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 108 |
-| Theatre | Civic Repertory Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Civic Repertory Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| A Representative | Eric Burroughs, John O'Shaughnessy |
+| A Representative | Eric Burroughs |
+| A Representative | John O'Shaughnessy |
 | An Intern | Philip Jones |
 | An Office Boy | Douglas Parkhurst |
 | An Old Man | Charles Kuhn |
@@ -51,7 +521,8 @@ sources:
 | Bonnie McClure | Leslie Stafford |
 | Chester Wentworth | Aldrich Bowker |
 | Dan | Elvin Field |
-| Deputy | Booth Whitfield, Roger Blankenship |
+| Deputy | Booth Whitfield |
+| Deputy | Roger Blankenship |
 | Ed Allen | Charles Jordan |
 | Emma Martin | Paula Bauersmith |
 | Florrie | Shirley Poirier |
@@ -69,7 +540,15 @@ sources:
 | Marge | Mary Perry |
 | Mary | Herta Ware |
 | Mill Worker's Child | Toni Gilman |
-| Millhand | Eric Walz, Herbert Levin, James Clairington, Michael Lettice, Richard Allen, Roy Johnson, Will Sterling, William Triest, Willson Tuttle |
+| Millhand | Will Sterling |
+| Millhand | William Triest |
+| Millhand | Willson Tuttle |
+| Millhand | Eric Walz |
+| Millhand | Herbert Levin |
+| Millhand | James Clairington |
+| Millhand | Michael Lettice |
+| Millhand | Richard Allen |
+| Millhand | Roy Johnson |
 | Minnie Hawkins | Rose Keane |
 | Minnie Martin | June Meier |
 | Ora McClure | Norma Chambers |
@@ -84,7 +563,15 @@ sources:
 | Victor Burnett | Alvin Dexter |
 | Young Frank Martin at 13 | Norman Williams |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -116,24 +603,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production manager | Charles Friedman |
 | stage manager | Leslie Urbach |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Albert Bein |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Let Freedom Ring (play)](https://en.wikipedia.org/wiki/Let_Freedom_Ring_%28play%29) (CC BY-SA).

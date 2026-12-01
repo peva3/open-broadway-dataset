@@ -1,25 +1,447 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320426"
 title: "Manhattan Varieties"
 slug: "manhattan-varieties-1932"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1932-10-21"
-closing_date: "1932-10-29"
-preview_date: null
-performances: 11
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cosmopolitan Theatre"
-  city: "New York"
-  id: "7368"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1932-10-21"
+  closing: "1932-10-29"
+counts:
+  previews: null
+  performances: 11
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cosmopolitan Theatre"
+      city: "New York"
+      start: "1932-10-21"
+      end: "1932-10-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Alexis Rothov"
+      person_id: "2818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bert Prival"
+      person_id: "9903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carol Holmes"
+      person_id: "14739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Charles Kenny"
+      person_id: "16562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Diane Andre"
+      person_id: "23336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Don Deleo"
+      person_id: "23945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy Dare"
+      person_id: "24988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eddie Leslie"
+      person_id: "26773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Edith Reinhardt"
+      person_id: "27174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eleanore Wood"
+      person_id: "29232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Florence Herbert"
+      person_id: "34081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gordon Clarke"
+      person_id: "41257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Grace Cornell"
+      person_id: "41451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gustavo Carrasco"
+      person_id: "42290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Harriette Wesley"
+      person_id: "43636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Herbert Bien"
+      person_id: "46531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "J F Kelly"
+      person_id: "49409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "James Kelly"
+      person_id: "51743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jane Dudley"
+      person_id: "52543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jeanette Leland"
+      person_id: "53891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jeanne Walton"
+      person_id: "54051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Josette Tapie"
+      person_id: "60282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lilyan Astaire"
+      person_id: "67680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lita Lopez"
+      person_id: "68093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Louise Baer"
+      person_id: "69347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lucien La Riviere"
+      person_id: "69800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Margie Barrett"
+      person_id: "72808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marjorie Enters"
+      person_id: "74374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Martha Merrill"
+      person_id: "75132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Maryon Dale"
+      person_id: "76409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mauricette Ducret"
+      person_id: "77257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mura Dehn"
+      person_id: "82883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Phil Arnold"
+      person_id: "89546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Philippe Borgia"
+      person_id: "89884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pierce O'Hearn"
+      person_id: "90145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ray Lee"
+      person_id: "91563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Renee Graff"
+      person_id: "92196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Burke"
+      person_id: "93822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Roslyn Harvey"
+      person_id: "96366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Roy Benson"
+      person_id: "96489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Shawni Lani"
+      person_id: "99599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "T F S"
+      person_id: "102777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tad Allen"
+      person_id: "102919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Valodia Vestoff"
+      person_id: "106658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Viola Paulson"
+      person_id: "107592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Violet Dell"
+      person_id: "107642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Virginia Mortimer"
+      person_id: "107976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Sunderman"
+      person_id: "111559"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger"
+      name: "Bernabe Roxas Solis"
+      person_id: "9557"
+    - department: "music"
+      role: "lyricist"
+      name: "Charles Kenny"
+      person_id: "16562"
+    - department: "music"
+      role: "composer"
+      name: "Serge Walter"
+      person_id: "99295"
+    - department: "direction"
+      role: "director"
+      name: "Max Scheck"
+      person_id: "77403"
+  producers:
+    - role: "producer"
+      name: "Richard Herndon"
+      person_id: "92815"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Manhattan Varieties
@@ -34,16 +456,73 @@ sources:
 | Previewed from | — |
 | Closed | 1932-10-29 |
 | Performances | 11 |
-| Theatre | Cosmopolitan Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cosmopolitan Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Alexis Rothov, Bert Prival, Carol Holmes, Charles Kenny, Diane Andre, Don Deleo, Dorothy Dare, Eddie Leslie, Edith Reinhardt, Eleanore Wood, Florence Herbert, Gordon Clarke, Grace Cornell, Gustavo Carrasco, Harriette Wesley, Herbert Bien, J F Kelly, James Kelly, Jane Dudley, Jeanette Leland, Jeanne Walton, Josette Tapie, Lilyan Astaire, Lita Lopez, Louise Baer, Lucien La Riviere, Margie Barrett, Marjorie Enters, Martha Merrill, Maryon Dale, Mauricette Ducret, Mura Dehn, Phil Arnold, Philippe Borgia, Pierce O'Hearn, Ray Lee, Renee Graff, Robert Burke, Roslyn Harvey, Roy Benson, Shawni Lani, T F S, Tad Allen, Valodia Vestoff, Viola Paulson, Violet Dell, Virginia Mortimer, William Sunderman |
+| Performer | T F S |
+| Performer | Tad Allen |
+| Performer | Valodia Vestoff |
+| Performer | Viola Paulson |
+| Performer | Violet Dell |
+| Performer | Virginia Mortimer |
+| Performer | William Sunderman |
+| Performer | Carol Holmes |
+| Performer | Charles Kenny |
+| Performer | Diane Andre |
+| Performer | Don Deleo |
+| Performer | Dorothy Dare |
+| Performer | Eddie Leslie |
+| Performer | Edith Reinhardt |
+| Performer | Alexis Rothov |
+| Performer | Eleanore Wood |
+| Performer | Florence Herbert |
+| Performer | Gordon Clarke |
+| Performer | Grace Cornell |
+| Performer | Gustavo Carrasco |
+| Performer | Harriette Wesley |
+| Performer | Herbert Bien |
+| Performer | J F Kelly |
+| Performer | James Kelly |
+| Performer | Jane Dudley |
+| Performer | Jeanette Leland |
+| Performer | Jeanne Walton |
+| Performer | Josette Tapie |
+| Performer | Lilyan Astaire |
+| Performer | Lita Lopez |
+| Performer | Louise Baer |
+| Performer | Lucien La Riviere |
+| Performer | Margie Barrett |
+| Performer | Marjorie Enters |
+| Performer | Martha Merrill |
+| Performer | Maryon Dale |
+| Performer | Mauricette Ducret |
+| Performer | Mura Dehn |
+| Performer | Phil Arnold |
+| Performer | Philippe Borgia |
+| Performer | Pierce O'Hearn |
+| Performer | Ray Lee |
+| Performer | Renee Graff |
+| Performer | Robert Burke |
+| Performer | Roslyn Harvey |
+| Performer | Roy Benson |
+| Performer | Bert Prival |
+| Performer | Shawni Lani |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -59,11 +538,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Max Scheck |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Richard Herndon |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -71,18 +562,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | bookwriter | Nolan Leary |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

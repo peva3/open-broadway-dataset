@@ -1,25 +1,283 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320769"
 title: "The Family"
 slug: "the-family-1943"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1943-03-30"
-closing_date: "1943-04-03"
-preview_date: null
-performances: 7
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Windsor Theatre"
-  city: "New York"
-  id: "7095"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1943-03-30"
+  closing: "1943-04-03"
+counts:
+  previews: null
+  performances: 7
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Windsor Theatre"
+      city: "New York"
+      start: "1943-03-30"
+      end: "1943-04-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dog"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dima"
+      performer: "Alec Englander"
+      person_id: "2386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Chernov"
+      performer: "Arnold Korff"
+      person_id: "6715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy Bennett"
+      performer: "Bill Lipton"
+      person_id: "11194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Isaacs"
+      performer: "Boris Tumarin"
+      person_id: "12506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Parrish"
+      performer: "Carol Goodner"
+      person_id: "14726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lida"
+      performer: "Elisabeth Fraser"
+      person_id: "29395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Militza"
+      performer: "Evelyn Varden"
+      person_id: "33020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Japanese Lodger"
+      performer: "George Yamashige"
+      person_id: "39631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Japanese Lodger"
+      performer: "Henry Takeuchi"
+      person_id: "46410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kahn"
+      performer: "Joseph Tsho Shih"
+      person_id: "60069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amah"
+      performer: "June Kim"
+      person_id: "61447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wah Gay"
+      performer: "Kaie Deei"
+      person_id: "61694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Petrovna Chernov"
+      performer: "Katherine Squire"
+      person_id: "62391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phillip Stowne"
+      performer: "Lowell Gilmore"
+      person_id: "69692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Granny"
+      performer: "Lucile Watson"
+      person_id: "69836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tania"
+      performer: "Marion Evensen"
+      person_id: "74039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Japanese Lodger"
+      performer: "Nelson Kawate"
+      person_id: "84394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "Nicholas Conte"
+      person_id: "84547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Japanese Lodger"
+      performer: "PC Arenal"
+      person_id: "86503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chinese Gentleman Next Door"
+      performer: "Ping Yuen Zi"
+      person_id: "90222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chauffeur"
+      performer: "Ronald Dexter"
+      person_id: "95745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Japanese Lodger"
+      performer: "Takashi Ohta"
+      person_id: "102944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Sung"
+      performer: "Yung Ying Hsu"
+      person_id: "112347"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Bretaigne Windust"
+      person_id: "12773"
+    - department: "design"
+      role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "costume designer"
+      name: "Carolyn Hancock"
+      person_id: "15016"
+    - department: "design"
+      role: "lighting designer"
+      name: "Moe Hack"
+      person_id: "81456"
+    - department: "design"
+      role: "sound designer"
+      name: "Saki Oura"
+      person_id: "97827"
+  producers:
+    - role: "producer"
+      name: "Oscar Serlin"
+      person_id: "86268"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Family
@@ -34,8 +292,14 @@ sources:
 | Previewed from | — |
 | Closed | 1943-04-03 |
 | Performances | 7 |
-| Theatre | Windsor Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Windsor Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,7 +313,11 @@ sources:
 | Dog | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Dr. Isaacs | Boris Tumarin |
 | Granny | Lucile Watson |
-| Japanese Lodger | George Yamashige, Henry Takeuchi, Nelson Kawate, PC Arenal, Takashi Ohta |
+| Japanese Lodger | Takashi Ohta |
+| Japanese Lodger | George Yamashige |
+| Japanese Lodger | Henry Takeuchi |
+| Japanese Lodger | Nelson Kawate |
+| Japanese Lodger | PC Arenal |
 | Jimmy Bennett | Bill Lipton |
 | Kahn | Joseph Tsho Shih |
 | Lida | Elisabeth Fraser |
@@ -62,7 +330,15 @@ sources:
 | Tania | Marion Evensen |
 | Wah Gay | Kaie Deei |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,24 +361,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Oscar Serlin |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Victor Wolfson |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

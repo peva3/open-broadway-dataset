@@ -1,30 +1,229 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7173"
 title: "Simply Heavenly"
 slug: "simply-heavenly-1957"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1957-08-20"
-closing_date: "1957-10-12"
-preview_date: null
-performances: 62
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Playhouse Theatre"
-  city: "New York"
-  id: "5301"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1957-08-20"
+  closing: "1957-10-12"
+counts:
+  previews: null
+  performances: 62
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Playhouse Theatre"
+      city: "New York"
+      start: "1957-08-20"
+      end: "1957-10-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Character"
+      performer: "Allegro Kane"
+      person_id: "3736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zarita"
+      performer: "Anne English"
+      person_id: "5813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gitfiddle"
+      performer: "Brownie McGhee"
+      person_id: "13106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Jasper"
+      performer: "Charles Harrigan"
+      person_id: "16447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bodiddly"
+      performer: "Charles McRae"
+      person_id: "16735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mamie"
+      performer: "Claudia McNeil"
+      person_id: "18851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Dagmar Craig"
+      person_id: "20417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hopkins"
+      performer: "Williams"
+      person_id: "25909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Melon"
+      performer: "John Bouie"
+      person_id: "56937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arcie"
+      performer: "Josephine Woods"
+      person_id: "60280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joyce Lane"
+      performer: "Marilyn Berry"
+      person_id: "73810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cop"
+      performer: "Maxwell Glanville"
+      person_id: "77526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simple"
+      performer: "Melvin Stewart"
+      person_id: "78181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boyd"
+      performer: "Stanley Greene"
+      person_id: "100881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madam Butler"
+      performer: "Wilhelmina Gray"
+      person_id: "109905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bar Pianist"
+      performer: "Willie Pritchett"
+      person_id: "111773"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "bookwriter/lyricist"
+      name: "Langston Hughes"
+      person_id: "64592"
+    - department: "design"
+      role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers: []
+  crew:
+    - role: "production stage manager"
+      name: "Larry Parker"
+      person_id: "64767"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Simply Heavenly"
+  url: "https://en.wikipedia.org/wiki/Simply_Heavenly"
+  pageid: 57187600
+  match_score: 9
+  summary: "Simply Heavenly is a musical comedy with book and lyrics by Langston Hughes and music by David Martin, based on Hughes' novel Simple Takes A Wife and other Simple stories.\nThe story is concerned with Jess Simple, an honest, easy-going man trying to raise enough money to divorce a wife he does not love in order to marry his new love while attempting unsuccessfully to escape a “hussy” called Zarita, who is bent on leading him astray. In the background are the many aspects of Harlem at the time—its jazz, its humor, and the universal problems of paying the rent and buying a shot of gin. \nIt was first produced Off-Broadway at the 85th Street Playhouse for 44 performances from May 21, 1957, before transferring to the Playhouse Theatre on Broadway for 62 performances from August 20, 1957. A London West End production played at the Adelphi Theatre, running for 16 performances from 20 May 1958. \nThe musical was revived by the Young Vic in London in March to April 2003. Its West End transfer at the Trafalgar Studios from October 2004 to May 2005 was nominated for an Olivier Award for Outstanding Musical Production."
+  plot: "As the curtain rises, Simple is being informed by his landlady that he must walk her dog without complaining or pay his rent. Simple reluctantly agrees, as he is anxious to visit Joyce. Joyce waits in her furnished room for Simple's arrival, voicing her admiration for him (\"Simply Heavenly\"). Simple arrives and promises to mend his way of life and to accompany Joyce to church on Sunday. They go for a stroll. Simple returns Joyce to her room and instead of going home goes to Paddy's Bar. He is conversing with his friends when Zarita enters and persuades him to join her for an evening touring the gin mills of New Jersey (\"Let Me Take You for a Ride\"). \nGitfiddle, a guitar-playing blues singer, enters, having broken a string on his guitar, but still determined to play the blues (\"Broken Strings\"). \nThe next scene finds Simple in a hospital bed, as Zarita's car has \"tried to climb the George Washington Bridge instead of crossing it!\" The scene shifts back to the bar to find Simple out of the hospital but unable to sit down. He is as disgusted with himself as he is broke; he has spent nearly his last nickel on a newspaper that has no news about people of color (\"Flying Saucer Monologue\"). \nGitfiddle mourns the fact that jukeboxes are taking the place of live music. Mamie, the warmhearted woman everybody loves, assures him he can play the blues for her any time (\"Did You Ever Hear the Blues?\"). Simple's friends continue to admonish him for his fast living and he recalls the story of John Henry (\"I'm Gonna Be John Henry\"). \nMamie is constantly being pursued by Melon, a watermelon vendor. She expresses disgust at his constantly following her and forever ringing her bell (\"When I'm in a Quiet Mood\"). \nZarita returns, trying to get the bartender Hopkins to join her for a night of fun. She cannot understand his refusal and recalls the times when he would accept (\"Look for the Morning Star\"). \nThough Simple has made progress raising money for his divorce, he is now jobless. Joyce tells him she will lend him money and do his laundry (\"Gatekeeper of My Castle\"). \nSimple returns to his room, only to be interrupted by Zarita and many of her friends. It is Zarita's birthday (\"Let's Ball Awhile\"). Simple wants no part of this but can't help himself. Just as the fun is at its peak, Joyce enters to return Simple's laundry. Zarita decides she is unwanted and takes the party to her house.\nNext morning, the bar is saddened by Simple's troubles with Joyce. The bartender tries to spread a little cheer (\"Beat It Out, Mon\"). Zarita cannot understand why her charms are being rebuffed by Simple—she has never had trouble with men before (The Men in My Life). \nMeanwhile, Simple gets his job back and decides he will not see Joyce again until he has enough money to pay for his divorce."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Simply Heavenly
 
 *Original musical · opened 20 August 1957 at the Playhouse Theatre, New York*
+
+## Summary
+
+Simply Heavenly is a musical comedy with book and lyrics by Langston Hughes and music by David Martin, based on Hughes' novel Simple Takes A Wife and other Simple stories.
+The story is concerned with Jess Simple, an honest, easy-going man trying to raise enough money to divorce a wife he does not love in order to marry his new love while attempting unsuccessfully to escape a “hussy” called Zarita, who is bent on leading him astray. In the background are the many aspects of Harlem at the time—its jazz, its humor, and the universal problems of paying the rent and buying a shot of gin. 
+It was first produced Off-Broadway at the 85th Street Playhouse for 44 performances from May 21, 1957, before transferring to the Playhouse Theatre on Broadway for 62 performances from August 20, 1957. A London West End production played at the Adelphi Theatre, running for 16 performances from 20 May 1958. 
+The musical was revived by the Young Vic in London in March to April 2003. Its West End transfer at the Trafalgar Studios from October 2004 to May 2005 was nominated for an Olivier Award for Outstanding Musical Production.
 
 ## Run
 
@@ -34,8 +233,14 @@ sources:
 | Previewed from | — |
 | Closed | 1957-10-12 |
 | Performances | 62 |
-| Theatre | Playhouse Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Playhouse Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -58,13 +263,21 @@ sources:
 | Simple | Melvin Stewart |
 | Zarita | Anne English |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
 | bookwriter/lyricist | Langston Hughes |
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -84,17 +297,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Larry Parker |
 
-## Data gaps
+## Orchestra
 
-- No preview date recorded.
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+As the curtain rises, Simple is being informed by his landlady that he must walk her dog without complaining or pay his rent. Simple reluctantly agrees, as he is anxious to visit Joyce. Joyce waits in her furnished room for Simple's arrival, voicing her admiration for him ("Simply Heavenly"). Simple arrives and promises to mend his way of life and to accompany Joyce to church on Sunday. They go for a stroll. Simple returns Joyce to her room and instead of going home goes to Paddy's Bar. He is conversing with his friends when Zarita enters and persuades him to join her for an evening touring the gin mills of New Jersey ("Let Me Take You for a Ride"). 
+Gitfiddle, a guitar-playing blues singer, enters, having broken a string on his guitar, but still determined to play the blues ("Broken Strings"). 
+The next scene finds Simple in a hospital bed, as Zarita's car has "tried to climb the George Washington Bridge instead of crossing it!" The scene shifts back to the bar to find Simple out of the hospital but unable to sit down. He is as disgusted with himself as he is broke; he has spent nearly his last nickel on a newspaper that has no news about people of color ("Flying Saucer Monologue"). 
+Gitfiddle mourns the fact that jukeboxes are taking the place of live music. Mamie, the warmhearted woman everybody loves, assures him he can play the blues for her any time ("Did You Ever Hear the Blues?"). Simple's friends continue to admonish him for his fast living and he recalls the story of John Henry ("I'm Gonna Be John Henry"). 
+Mamie is constantly being pursued by Melon, a watermelon vendor. She expresses disgust at his constantly following her and forever ringing her bell ("When I'm in a Quiet Mood"). 
+Zarita returns, trying to get the bartender Hopkins to join her for a night of fun. She cannot understand his refusal and recalls the times when he would accept ("Look for the Morning Star"). 
+Though Simple has made progress raising money for his divorce, he is now jobless. Joyce tells him she will lend him money and do his laundry ("Gatekeeper of My Castle"). 
+Simple returns to his room, only to be interrupted by Zarita and many of her friends. It is Zarita's birthday ("Let's Ball Awhile"). Simple wants no part of this but can't help himself. Just as the fun is at its peak, Joyce enters to return Simple's laundry. Zarita decides she is unwanted and takes the party to her house.
+Next morning, the bar is saddened by Simple's troubles with Joyce. The bartender tries to spread a little cheer ("Beat It Out, Mon"). Zarita cannot understand why her charms are being rebuffed by Simple—she has never had trouble with men before (The Men in My Life). 
+Meanwhile, Simple gets his job back and decides he will not see Joyce again until he has enough money to pay for his divorce.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Simply Heavenly](https://en.wikipedia.org/wiki/Simply_Heavenly) (CC BY-SA).

@@ -1,30 +1,500 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5186"
 title: "I Married an Angel"
 slug: "i-married-an-angel-1938"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1938-05-11"
-closing_date: "1939-02-25"
-preview_date: null
-performances: 338
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1938-05-11"
+  closing: "1939-02-25"
+counts:
+  previews: null
+  performances: 338
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1938-05-11"
+      end: "1939-02-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lady of the Ballet"
+      performer: "Alma Wertley"
+      person_id: "3983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florabella"
+      performer: "Althea Elder"
+      person_id: "4046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Justice of Peace"
+      performer: "Arthur Kent"
+      person_id: "7112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Murphy"
+      performer: "Audrey Christie"
+      person_id: "7604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosalina"
+      performer: "Barbara Towne"
+      person_id: "8402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Beatrice Lynn"
+      person_id: "8834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Betty Jane Smith"
+      person_id: "10658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Bobby Howell"
+      person_id: "12292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ballet"
+      performer: "Boris Butleroff"
+      person_id: "12481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Premier Danseur"
+      performer: "Charles Laskey"
+      person_id: "16621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Mueller"
+      performer: "Charles Walters"
+      person_id: "17119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Clerk"
+      performer: "David Jones"
+      person_id: "21893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "\"ii\" David Jones"
+      person_id: "21894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Willy Palarffi"
+      performer: "Dennis King"
+      person_id: "23046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arabella"
+      performer: "Diana Gaylen"
+      person_id: "23273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Edward Brinkmann"
+      person_id: "27724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Eleanor Fiata"
+      person_id: "29040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Evelyn Lafferty"
+      person_id: "32929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Gedda Petry"
+      person_id: "37866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Genevieve Cooke"
+      person_id: "38087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Harold Haskin"
+      person_id: "43304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Harold Taub"
+      person_id: "43446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olga Madayn"
+      performer: "Hene Damur"
+      person_id: "45879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Isabelle Kimpal"
+      person_id: "48984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ballet"
+      performer: "Jack Quinn"
+      person_id: "50577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Venduse"
+      performer: "Janis Dremann"
+      person_id: "53029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ballet"
+      performer: "John Marshall"
+      person_id: "58069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchess of Holstein-Kuhhoff"
+      performer: "Katherine Stewart"
+      person_id: "62394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philomena"
+      performer: "Marcella Howard"
+      person_id: "72113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Femme de Chambre"
+      performer: "Marie Louise Quevli"
+      person_id: "73583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Marie Monnig"
+      person_id: "73615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Marion Davison"
+      person_id: "74015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "May Block"
+      person_id: "77567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ballet"
+      performer: "Michael Mann"
+      person_id: "78934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ballet"
+      performer: "Milton Barnett"
+      person_id: "80050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Morton L Stevens"
+      person_id: "81939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Nancy Knott"
+      person_id: "83517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Nicolai Popov"
+      person_id: "84756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Nikolas Vasilieff"
+      person_id: "84876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Petra Gray"
+      person_id: "89503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Ronnie Cunningham"
+      person_id: "95854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Ruth Haidt"
+      person_id: "97196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Modiste"
+      performer: "Ruth Urban"
+      person_id: "97456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Shirley F Shaffer"
+      person_id: "99907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Sonia Larina"
+      person_id: "100528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Stenographer"
+      performer: "Sylvia Stone"
+      person_id: "102728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Two Guests"
+      performer: "The Dunham Brothers"
+      person_id: "103746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel"
+      performer: "Vera Zorina"
+      person_id: "106944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Virginia Williams"
+      person_id: "108077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess Peggy Palarffi"
+      performer: "Vivienne Segal"
+      person_id: "108251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Mischka Szigetti"
+      performer: "Walter Slezak"
+      person_id: "109314"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Gene Salzer"
+      person_id: "38032"
+    - department: "music"
+      role: "orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "direction"
+      role: "choreographer"
+      name: "George Balanchine"
+      person_id: "38332"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "costume designer"
+      name: "John Hambleton"
+      person_id: "57643"
+    - department: "design"
+      role: "assistant to dwight deere wiman"
+      name: "Lina Abarbanell"
+      person_id: "67695"
+  producers:
+    - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+  crew:
+    - role: "stage manager"
+      name: "Edward Mendelsohn"
+      person_id: "28137"
+    - role: "assistant stage manager"
+      name: "Elwell Cobb"
+      person_id: "30499"
+  orchestra:
+    - instrument: "harp"
+      performer: "Casper Reardon"
+      person_id: "15257"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "I Married an Angel"
+  url: "https://en.wikipedia.org/wiki/I_Married_an_Angel"
+  pageid: 934376
+  match_score: 6
+  summary: "I Married an Angel is a 1938 musical comedy by Rodgers and Hart. It was adapted from a play by Hungarian playwright János Vaszary, entitled Angyalt Vettem Felesegul. The book was by Richard Rodgers and Lorenz Hart, with music by Rodgers and lyrics by Hart. The story concerns a wealthy banker who, disillusioned with women, decides that the only mate for him would be an angel. An angel soon arrives, and he marries her, but finds out that her perfection and guilelessness are inconvenient."
+  plot: "A wealthy Budapest banker, Count Willie Palaffi, is love-weary. He ends his engagement to Anna Murphy, swearing that the only girl he could marry would be an angel. A real angel soon flies into his life, and he marries her. It turns out, however, that she is free of the human failings that permit people to tolerate each other. In particular, she is unable to fib. Her honesty alienates Willie's high society acquaintances and his biggest customer and causes a run on his bank. His sister, Countess Palaffi, saves the day by teaching the angel about the real world. She also bribes taxi drivers to make Willie's creditors late, so that he has time to save his bank. Willie and his now Earthier angel live happily ever after."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # I Married an Angel
 
 *Original musical · opened 11 May 1938 at the Shubert Theatre (Broadway), New York*
+
+## Summary
+
+I Married an Angel is a 1938 musical comedy by Rodgers and Hart. It was adapted from a play by Hungarian playwright János Vaszary, entitled Angyalt Vettem Felesegul. The book was by Richard Rodgers and Lorenz Hart, with music by Rodgers and lyrics by Hart. The story concerns a wealthy banker who, disillusioned with women, decides that the only mate for him would be an angel. An angel soon arrives, and he marries her, but finds out that her perfection and guilelessness are inconvenient.
 
 ## Run
 
@@ -34,8 +504,14 @@ sources:
 | Previewed from | — |
 | Closed | 1939-02-25 |
 | Performances | 338 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,13 +526,41 @@ sources:
 | Count Willy Palarffi | Dennis King |
 | Countess Peggy Palarffi | Vivienne Segal |
 | Duchess of Holstein-Kuhhoff | Katherine Stewart |
-| Ensemble/Other Roles | "ii" David Jones, Edward Brinkmann, Eleanor Fiata, Evelyn Lafferty, Genevieve Cooke, Harold Haskin, Harold Taub, Isabelle Kimpal, Marie Monnig, Marion Davison, May Block, Morton L Stevens, Nancy Knott, Nicolai Popov, Nikolas Vasilieff, Ronnie Cunningham, Shirley F Shaffer, Sonia Larina |
+| Ensemble/Other Roles | Sonia Larina |
+| Ensemble/Other Roles | "ii" David Jones |
+| Ensemble/Other Roles | Edward Brinkmann |
+| Ensemble/Other Roles | Eleanor Fiata |
+| Ensemble/Other Roles | Evelyn Lafferty |
+| Ensemble/Other Roles | Genevieve Cooke |
+| Ensemble/Other Roles | Harold Haskin |
+| Ensemble/Other Roles | Harold Taub |
+| Ensemble/Other Roles | Isabelle Kimpal |
+| Ensemble/Other Roles | Marie Monnig |
+| Ensemble/Other Roles | Marion Davison |
+| Ensemble/Other Roles | May Block |
+| Ensemble/Other Roles | Morton L Stevens |
+| Ensemble/Other Roles | Nancy Knott |
+| Ensemble/Other Roles | Nicolai Popov |
+| Ensemble/Other Roles | Nikolas Vasilieff |
+| Ensemble/Other Roles | Ronnie Cunningham |
+| Ensemble/Other Roles | Shirley F Shaffer |
 | Femme de Chambre | Marie Louise Quevli |
 | Florabella | Althea Elder |
-| Gentleman of the Ballet | Boris Butleroff, Jack Quinn, John Marshall, Michael Mann, Milton Barnett |
+| Gentleman of the Ballet | Boris Butleroff |
+| Gentleman of the Ballet | Jack Quinn |
+| Gentleman of the Ballet | John Marshall |
+| Gentleman of the Ballet | Michael Mann |
+| Gentleman of the Ballet | Milton Barnett |
 | Harry Mischka Szigetti | Walter Slezak |
 | Justice of Peace | Arthur Kent |
-| Lady of the Ballet | Alma Wertley, Beatrice Lynn, Betty Jane Smith, Bobby Howell, Gedda Petry, Petra Gray, Ruth Haidt, Virginia Williams |
+| Lady of the Ballet | Betty Jane Smith |
+| Lady of the Ballet | Virginia Williams |
+| Lady of the Ballet | Bobby Howell |
+| Lady of the Ballet | Gedda Petry |
+| Lady of the Ballet | Alma Wertley |
+| Lady of the Ballet | Beatrice Lynn |
+| Lady of the Ballet | Petra Gray |
+| Lady of the Ballet | Ruth Haidt |
 | Modiste | Ruth Urban |
 | Olga Madayn | Hene Damur |
 | Peter Mueller | Charles Walters |
@@ -65,7 +569,11 @@ sources:
 | Rosalina | Barbara Towne |
 | Two Guests | The Dunham Brothers |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -120,16 +628,33 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on play) | Johann Vaszary |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A wealthy Budapest banker, Count Willie Palaffi, is love-weary. He ends his engagement to Anna Murphy, swearing that the only girl he could marry would be an angel. A real angel soon flies into his life, and he marries her. It turns out, however, that she is free of the human failings that permit people to tolerate each other. In particular, she is unable to fib. Her honesty alienates Willie's high society acquaintances and his biggest customer and causes a run on his bank. His sister, Countess Palaffi, saves the day by teaching the angel about the real world. She also bribes taxi drivers to make Willie's creditors late, so that he has time to save his bank. Willie and his now Earthier angel live happily ever after.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [I Married an Angel](https://en.wikipedia.org/wiki/I_Married_an_Angel) (CC BY-SA).

@@ -1,30 +1,237 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322597"
 title: "Life With Father"
 slug: "life-with-father-1939"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1939-11-08"
-closing_date: "1947-07-12"
-preview_date: null
-performances: 3224
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Empire Theatre"
-  city: "New York"
-  id: "7233"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1939-11-08"
+  closing: "1947-07-12"
+counts:
+  previews: null
+  performances: 3224
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Empire Theatre"
+      city: "New York"
+      start: "1939-11-08"
+      end: "1947-07-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dr. Humphreys"
+      performer: "AH Van Buren"
+      person_id: "407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret"
+      performer: "Dorothy Bernard"
+      person_id: "24874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vinnie"
+      performer: "Dorothy Stickney"
+      person_id: "25414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father"
+      performer: "Howard Lindsay"
+      person_id: "47471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Sommers"
+      performer: "John C King"
+      person_id: "57030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarence"
+      performer: "John Drew Devereaux"
+      person_id: "57310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie"
+      performer: "Katharine Bard"
+      person_id: "62151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harlan"
+      performer: "Larry Robinson"
+      person_id: "64784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nora"
+      performer: "Nellie Burt"
+      person_id: "84259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delia"
+      performer: "Portia Morrow"
+      person_id: "90357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Whitney"
+      performer: "Raymond Roe"
+      person_id: "91790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John"
+      performer: "Richard Simon"
+      person_id: "93151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Rev. Dr. Lloyd"
+      performer: "Richard Sterling"
+      person_id: "93168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cousin Cora"
+      performer: "Ruth Hammond"
+      person_id: "97200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Skinner"
+      performer: "Teresa Wright"
+      person_id: "103458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie"
+      performer: "Timothy Kearse"
+      person_id: "105073"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "production director"
+      name: "AH Van Buren"
+      person_id: "407"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Bretaigne Windust"
+      person_id: "12773"
+    - department: "design"
+      role: "scenic designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+  producers:
+    - role: "producer"
+      name: "Oscar Serlin"
+      person_id: "86268"
+  crew:
+    - role: "stage manager"
+      name: "Cecil Clovelly"
+      person_id: "15575"
+    - role: "assistant stage manager"
+      name: "Raymond Moorhead"
+      person_id: "91768"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Life with Father"
+  url: "https://en.wikipedia.org/wiki/Life_with_Father"
+  pageid: 149806
+  match_score: 9
+  summary: "Life with Father is a 1939 play by Howard Lindsay and Russel Crouse, adapted from a humorous autobiographical book of stories compiled in 1935 by Clarence Day. The Broadway production ran for 3,224 performances over 401 weeks to become the longest-running non-musical play on Broadway, a record that it still holds. The play was adapted into a 1947 feature film and a television series."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Life With Father
 
 *Original play · opened 08 November 1939 at the Empire Theatre, New York*
+
+## Summary
+
+Life with Father is a 1939 play by Howard Lindsay and Russel Crouse, adapted from a humorous autobiographical book of stories compiled in 1935 by Clarence Day. The Broadway production ran for 3,224 performances over 401 weeks to become the longest-running non-musical play on Broadway, a record that it still holds. The play was adapted into a 1947 feature film and a television series.
 
 ## Run
 
@@ -34,8 +241,14 @@ sources:
 | Previewed from | — |
 | Closed | 1947-07-12 |
 | Performances | 3,224 |
-| Theatre | Empire Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Empire Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -58,7 +271,15 @@ sources:
 | Vinnie | Dorothy Stickney |
 | Whitney | Raymond Roe |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,6 +310,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Raymond Moorhead |
 | stage manager | Cecil Clovelly |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -96,17 +321,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Howard Lindsay |
 | theatre owner / operator | Al Hayman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Life with Father](https://en.wikipedia.org/wiki/Life_with_Father) (CC BY-SA).

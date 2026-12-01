@@ -1,25 +1,247 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314096"
 title: "Ladies' Money"
 slug: "ladies-money-1934"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1934-11-01"
-closing_date: null
-preview_date: null
-performances: 36
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1934-11-01"
+  closing: null
+counts:
+  previews: null
+  performances: 36
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1934-11-01"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Brown"
+      performer: "Beatrice Behr"
+      person_id: "8737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Brown"
+      performer: "Boyd Crawford"
+      person_id: "12536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clare Touhey"
+      performer: "Eleanor Z Audley"
+      person_id: "29206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "Eric Linden"
+      person_id: "31194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fat Man"
+      performer: "Frank Jaquet"
+      person_id: "35612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Red"
+      performer: "Garson Kanin"
+      person_id: "37660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drunken Woman"
+      performer: "Gertrude Mudge"
+      person_id: "40324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective"
+      performer: "Gordon Hamilton"
+      person_id: "41287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fruity"
+      performer: "Hal K Dawson"
+      person_id: "42906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margie"
+      performer: "Helen Lynd"
+      person_id: "45389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Detective"
+      performer: "J Ascher Smith"
+      person_id: "49260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Jack Rigo"
+      person_id: "50604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Curtis"
+      performer: "James P Houston"
+      person_id: "52009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nelson Blummer"
+      performer: "Jerome Cowan"
+      person_id: "54791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth Potter"
+      performer: "Joyce Arling"
+      person_id: "60480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Platt Touhey"
+      performer: "Len Doyle"
+      person_id: "65923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Potter"
+      performer: "Lora Rogers"
+      person_id: "68508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "June"
+      performer: "Margaret Callahan"
+      person_id: "72328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty Harriss"
+      performer: "Margaret Mullen"
+      person_id: "72588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Nick Wiger"
+      person_id: "84727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Harriss"
+      performer: "Robert R Sloane"
+      person_id: "94694"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "George Abbott"
+      person_id: "38274"
+  producers:
+    - role: "producer"
+      name: "Courtney Burr"
+      person_id: "19901"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Ladies' Money
@@ -34,8 +256,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 36 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -63,7 +291,15 @@ sources:
 | Red | Garson Kanin |
 | Ruth Potter | Joyce Arling |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -71,11 +307,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | George Abbott |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Courtney Burr |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -83,19 +331,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | George Abbott |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

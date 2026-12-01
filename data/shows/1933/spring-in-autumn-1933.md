@@ -1,25 +1,209 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314587"
 title: "Spring in Autumn"
 slug: "spring-in-autumn-1933"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1933-10-24"
-closing_date: null
-preview_date: null
-performances: 41
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Henry Miller's Theatre"
-  city: "New York"
-  id: "5039"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1933-10-24"
+  closing: null
+counts:
+  previews: null
+  performances: 41
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Henry Miller's Theatre"
+      city: "New York"
+      start: "1933-10-24"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Miguel"
+      performer: "André Salama"
+      person_id: "4849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Elena Alcara"
+      performer: "Blanche Yurka"
+      person_id: "11886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juan Mauel Lorenzana"
+      performer: "Charles C Leatherbee"
+      person_id: "16036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dame Sarah Hutt"
+      performer: "Daisy Belmore"
+      person_id: "20437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Justa"
+      performer: "Esther Dale"
+      person_id: "31840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ramirez"
+      performer: "George Spelvin"
+      person_id: "39424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fifi"
+      performer: "Helen Huberth"
+      person_id: "45297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agustina Bastida"
+      performer: "Helen Walpole"
+      person_id: "45677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manolo"
+      performer: "Hugh Rennie"
+      person_id: "47727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Brennan"
+      performer: "James Stewart"
+      person_id: "52180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pura"
+      performer: "Mildred Natwick"
+      person_id: "79839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dmitri Alexei"
+      performer: "Paul Dane"
+      person_id: "87535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Enrique Bastida"
+      performer: "Richard Hale"
+      person_id: "92789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pepe"
+      performer: "Thomas Fisher"
+      person_id: "104469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Sebastian de la Fresneda"
+      performer: "Wyrley Birch"
+      person_id: "112177"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Bretaigne Windust"
+      person_id: "12773"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jarin Scenic Studio"
+      person_id: "53076"
+  producers:
+    - role: "producer"
+      name: "Arthur J Beckhard"
+      person_id: "7085"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Spring in Autumn
@@ -34,8 +218,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 41 |
-| Theatre | Henry Miller's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Henry Miller's Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +247,15 @@ sources:
 | Pura | Mildred Natwick |
 | Ramirez | George Spelvin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -77,25 +275,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Arthur J Beckhard |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Blanche Yurka |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

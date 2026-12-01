@@ -1,30 +1,624 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7098"
 title: "She Loves Me"
 slug: "she-loves-me-1993"
+aliases:
+  - "Sie liebt mich... (German title)"
 show_type: "musical"
 production_type: "revival"
-opening_date: "1993-06-10"
-closing_date: "1994-06-19"
-preview_date: null
-performances: 354
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Criterion Center Stage Right"
-  city: "New York"
-  id: "5271"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1993-06-10"
+  closing: "1994-06-19"
+counts:
+  previews: null
+  performances: 354
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Criterion Center Stage Right"
+      city: "New York"
+      start: "1993-06-10"
+      end: "1994-06-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Bill Badolato"
+      person_id: "11029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georg Nowack"
+      performer: "Boyd Gaines"
+      person_id: "12539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arpad Laszlo"
+      performer: "Brad Kane"
+      person_id: "12573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer"
+      performer: "Cynthia Sophiea"
+      person_id: "20235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steven Kodaly"
+      performer: "Howard McGillin"
+      person_id: "47485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Busboy"
+      performer: "Joey McKneely"
+      person_id: "56662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Headwaiter"
+      performer: "Jonathan Freeman"
+      person_id: "59132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amalia Balash"
+      performer: "Judy Kuhn"
+      person_id: "60797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer"
+      performer: "Kristi Lynes"
+      person_id: "64148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "5th Customer"
+      performer: "Laura Waterbury"
+      person_id: "65033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ladislav Sipos"
+      performer: "Lee Wilkof"
+      person_id: "65767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Maraczek"
+      performer: "Louis Zorich"
+      person_id: "69312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mary Illes"
+      person_id: "75895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mason Roberts"
+      person_id: "76429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keller"
+      performer: "Nick Corley"
+      person_id: "84657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peter Boynton"
+      person_id: "89042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ilona Ritter"
+      performer: "Sally Mayes"
+      person_id: "97957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Customer"
+      performer: "Tina Johnson"
+      person_id: "105130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Trisha Gorman"
+      person_id: "106191"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator (orchestration adaptations)"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "composer (dance music (additional))"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "composer"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "music"
+      role: "lyricist"
+      name: "Sheldon Harnick"
+      person_id: "99680"
+    - department: "music"
+      role: "associate conductor"
+      name: "Todd Ellison"
+      person_id: "105223"
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "roundabout director of planning and development"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Padraic Lillis"
+      person_id: "86554"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Rob Marshall"
+      person_id: "93609"
+    - department: "direction"
+      role: "director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Amy Appleyard"
+      person_id: "4332"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Ann Waugh"
+      person_id: "5457"
+    - department: "design"
+      role: "assistant to the costume designer"
+      name: "David Brooks"
+      person_id: "21565"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "assistant to the set designer"
+      name: "Joanie Schlafer"
+      person_id: "56071"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "special effects designer"
+      name: "Sebastian Schulherr"
+      person_id: "99196"
+    - department: "design"
+      role: "sound designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tony Walton"
+      person_id: "105987"
+  producers:
+    - role: "producer (original production)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (in association with)"
+      name: "Herbert Wasserman"
+      person_id: "46753"
+    - role: "producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "associate producer"
+      name: "Nick Scandalios"
+      person_id: "84711"
+  crew:
+    - role: "production manager"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
+    - role: "production stage manager"
+      name: "Kathy J Faul"
+      person_id: "62721"
+    - role: "stage manager"
+      name: "Matthew T Mundinger"
+      person_id: "76783"
+    - role: "assistant stage manager"
+      name: "Michael A Clarke"
+      person_id: "78401"
+  orchestra:
+    - instrument: "violin"
+      performer: "Alexander Vselensky"
+      person_id: "2721"
+      chair: null
+    - instrument: "bass"
+      performer: "Bob Renino"
+      person_id: "12127"
+      chair: null
+    - instrument: "percussion"
+      performer: "Bruce Doctor"
+      person_id: "13156"
+      chair: null
+    - instrument: "cello"
+      performer: "Diane Barere"
+      person_id: "23341"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Phil Granger"
+      person_id: "89578"
+      chair: null
+    - instrument: "woodwind"
+      performer: "Rich Prior"
+      person_id: "92443"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1993-05-16"
+  last_week: "1994-06-19"
+  weeks: 50
+  total_gross: 10716599
+  total_attendance: 277145
+  total_performances: 354
+  average_ticket: 38.67
+  average_capacity_pct: 81.1
+  best_week: "1994-01-02"
+  best_week_gross: 412497
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1993-05-16"
+      gross: 34633
+      attendance: 1348
+      capacity_pct: 67.54
+      performances: 0
+    - week: "1993-05-23"
+      gross: 68623
+      attendance: 3912
+      capacity_pct: 98.0
+      performances: 0
+    - week: "1993-05-30"
+      gross: 123425
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 0
+    - week: "1993-06-06"
+      gross: 114166
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 0
+    - week: "1993-06-13"
+      gross: 118747
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 5
+    - week: "1993-06-20"
+      gross: 106047
+      attendance: 3449
+      capacity_pct: 86.4
+      performances: 8
+    - week: "1993-06-27"
+      gross: 110941
+      attendance: 3662
+      capacity_pct: 91.73
+      performances: 8
+    - week: "1993-07-04"
+      gross: 125736
+      attendance: 3901
+      capacity_pct: 97.72
+      performances: 8
+    - week: "1993-07-11"
+      gross: 189189
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1993-07-18"
+      gross: 206960
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1993-07-25"
+      gross: 184636
+      attendance: 3890
+      capacity_pct: 97.44
+      performances: 8
+    - week: "1993-08-01"
+      gross: 216607
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1993-10-03"
+      gross: 262519
+      attendance: 6565
+      capacity_pct: 82.14
+      performances: 0
+    - week: "1993-10-10"
+      gross: 306758
+      attendance: 6941
+      capacity_pct: 86.85
+      performances: 5
+    - week: "1993-10-17"
+      gross: 332761
+      attendance: 7328
+      capacity_pct: 91.69
+      performances: 8
+    - week: "1993-10-24"
+      gross: 332002
+      attendance: 6784
+      capacity_pct: 84.88
+      performances: 8
+    - week: "1993-10-31"
+      gross: 304762
+      attendance: 6463
+      capacity_pct: 80.87
+      performances: 8
+    - week: "1993-11-07"
+      gross: 302730
+      attendance: 6684
+      capacity_pct: 83.63
+      performances: 8
+    - week: "1993-11-14"
+      gross: 318199
+      attendance: 6761
+      capacity_pct: 84.6
+      performances: 8
+    - week: "1993-11-21"
+      gross: 309483
+      attendance: 6533
+      capacity_pct: 81.74
+      performances: 8
+    - week: "1993-11-28"
+      gross: 358135
+      attendance: 7008
+      capacity_pct: 87.69
+      performances: 8
+    - week: "1993-12-05"
+      gross: 364771
+      attendance: 7020
+      capacity_pct: 87.84
+      performances: 8
+    - week: "1993-12-12"
+      gross: 362349
+      attendance: 6902
+      capacity_pct: 86.36
+      performances: 8
+    - week: "1993-12-19"
+      gross: 293264
+      attendance: 5833
+      capacity_pct: 72.99
+      performances: 8
+    - week: "1993-12-26"
+      gross: 275872
+      attendance: 5712
+      capacity_pct: 71.47
+      performances: 8
+    - week: "1994-01-02"
+      gross: 412497
+      attendance: 7793
+      capacity_pct: 97.51
+      performances: 8
+    - week: "1994-01-09"
+      gross: 229258
+      attendance: 5238
+      capacity_pct: 65.54
+      performances: 8
+    - week: "1994-01-16"
+      gross: 232777
+      attendance: 5178
+      capacity_pct: 64.79
+      performances: 8
+    - week: "1994-01-23"
+      gross: 204945
+      attendance: 4567
+      capacity_pct: 57.14
+      performances: 8
+    - week: "1994-01-30"
+      gross: 213923
+      attendance: 4962
+      capacity_pct: 62.09
+      performances: 8
+    - week: "1994-02-06"
+      gross: 193535
+      attendance: 5197
+      capacity_pct: 65.03
+      performances: 8
+    - week: "1994-02-13"
+      gross: 185844
+      attendance: 5479
+      capacity_pct: 68.56
+      performances: 8
+    - week: "1994-02-20"
+      gross: 238808
+      attendance: 6679
+      capacity_pct: 83.57
+      performances: 8
+    - week: "1994-02-27"
+      gross: 180457
+      attendance: 5294
+      capacity_pct: 66.24
+      performances: 8
+    - week: "1994-03-06"
+      gross: 159196
+      attendance: 4818
+      capacity_pct: 60.29
+      performances: 8
+    - week: "1994-03-13"
+      gross: 184214
+      attendance: 6157
+      capacity_pct: 77.04
+      performances: 8
+    - week: "1994-03-20"
+      gross: 170849
+      attendance: 4841
+      capacity_pct: 60.57
+      performances: 8
+    - week: "1994-03-27"
+      gross: 170123
+      attendance: 5903
+      capacity_pct: 73.86
+      performances: 8
+    - week: "1994-04-03"
+      gross: 190661
+      attendance: 6129
+      capacity_pct: 76.69
+      performances: 8
+    - week: "1994-04-10"
+      gross: 179154
+      attendance: 5048
+      capacity_pct: 63.16
+      performances: 8
+    - week: "1994-04-17"
+      gross: 169569
+      attendance: 4815
+      capacity_pct: 60.25
+      performances: 8
+    - week: "1994-04-24"
+      gross: 200163
+      attendance: 6170
+      capacity_pct: 77.2
+      performances: 8
+    - week: "1994-05-01"
+      gross: 181322
+      attendance: 5449
+      capacity_pct: 68.18
+      performances: 8
+    - week: "1994-05-08"
+      gross: 159281
+      attendance: 5810
+      capacity_pct: 72.7
+      performances: 8
+    - week: "1994-05-15"
+      gross: 187762
+      attendance: 6662
+      capacity_pct: 83.36
+      performances: 8
+    - week: "1994-05-22"
+      gross: 205630
+      attendance: 7585
+      capacity_pct: 94.91
+      performances: 8
+    - week: "1994-05-29"
+      gross: 192941
+      attendance: 7517
+      capacity_pct: 94.06
+      performances: 8
+    - week: "1994-06-05"
+      gross: 158832
+      attendance: 5563
+      capacity_pct: 69.61
+      performances: 8
+    - week: "1994-06-12"
+      gross: 193318
+      attendance: 6392
+      capacity_pct: 79.98
+      performances: 8
+    - week: "1994-06-19"
+      gross: 198225
+      attendance: 7251
+      capacity_pct: 90.73
+      performances: 8
+wikipedia:
+  title: "She Loves Me"
+  url: "https://en.wikipedia.org/wiki/She_Loves_Me"
+  pageid: 1007893
+  match_score: 7
+  summary: "She Loves Me is a musical with a book by Joe Masteroff, music by Jerry Bock, and lyrics by Sheldon Harnick. The plot revolves around Budapest shop employees Georg and Amalia, who, despite being consistently at odds with each other at work, are unaware that each is the other's secret pen pal met through lonely-hearts ads. It was the third adaptation of the 1937 play Parfumerie by Hungarian playwright Miklós László, following the 1940 film The Shop Around the Corner and the 1949 musical version In the Good Old Summertime. It was followed by the 1998 movie You've Got Mail. \nThe musical premiered on Broadway in 1963 and ran for 301 performances, was produced in the West End in 1964, and received award-winning revivals on each side of the Atlantic in the 1990s as well as numerous regional productions. Although the original Broadway run was not a financial success, She Loves Me slowly became a cult classic, and the very successful 2016 Broadway revival became the first Broadway show ever to be live-streamed."
+  plot: "On a beautiful summer day in Budapest in 1934, the employees of Maraczek's Parfumerie arrive at work (\"Good Morning, Good Day\"). Working at the shop are Ladislav Sipos, a fretful middle-aged salesman with a family; teenage delivery boy Arpad Laszlo; thirty-something Ilona Ritter, who is having an affair with suave Steven Kodaly; and Georg Nowack, the shy assistant manager. Mr. Maraczek arrives to open the store, and soon business is under way (\"Sounds While Selling\"/\"Thank You, Madam\"). Georg has been exchanging letters with an anonymous woman he knows only as \"Dear Friend\", and he shares today's romantic letter with Sipos. Maraczek advises Georg to get married and recalls being a bachelor (\"Days Gone By\").\nArpad begins stocking the shelves with a new musical cigarette case. Mr. Maraczek bets Georg that they will manage to sell one within an hour. A nervous young woman, Amalia Balash, enters, hoping to obtain a job at the Parfumerie. When Georg tells her they are not hiring, she demands to speak with Maraczek. Amalia takes one of the cigarette cases and convinces a customer that it is really a musical candy box that plays each time it is opened to gently tell the owner \"no more candy\" (\"No More Candy\"). Maraczek is impressed and immediately hires Amalia.\nAs summer turns into autumn and then into the early days of winter, tension grows in the shop. Ilona and Kodaly are at odds, Mr. Maraczek is increasingly short-tempered with Georg, and Georg and Amalia bicker constantly. Georg finds solace in his anonymous romantic pen pal, not suspecting that his correspondent is none other than Amalia (\"Three Letters\"). Their fellow employees observe their bickering, and Sipos explains to Arpad that they argue because they unknowingly like each other very much. Arpad naively suggests they tell Georg and Amalia this, and Sipos retorts that they'd never believe it. Finally, in early December, the two \"Dear Friends\" arrange to meet in person.\nMaraczek humiliatingly dresses down Georg for a minor problem. Georg tells Sipos that tonight he will finally meet his \"dear friend\" (\"Tonight At Eight\"). Meanwhile, Amalia explains to Ilona that even though she has not met her \"dear friend\" yet, she knows him very well from his letters (\"I Don't Know His Name\").\nMr. Maraczek and Georg argue, and when it becomes obvious that Maraczek is about to fire Georg, Sipos knocks over the stack of musical cigarette boxes to distract him. Maraczek reprimands Sipos and leaves. Sipos tells Georg that no replacement would treat him as well as Georg does (\"Perspective\"). Maraczek insists that everyone stay late to decorate for Christmas, but Amalia says she must leave early for her date. Georg asks to leave too, but Mr. Maraczek refuses to let him go. Georg angrily quits, and the other employees sadly say goodbye to Georg (\"Goodbye Georg\").  Amalia leaves clutching a copy of Anna Karenina with a rose in it so that her \"dear friend\" will be able to identify her. She wonders if \"dear friend\" will like her (\"Will He Like Me?\") Meanwhile, inside the shop, Kodaly begins seducing Ilona (\"Ilona\"). They make a date, but when Mr. Maraczek insists they must close the store early, Kodaly realizes that he has time for a 9:30 date that he previously scheduled. He postpones his date with Ilona, and she angrily declares that she will never fall for a man like him again (\"I Resolve\"). Georg is nervous and asks Sipos to give \"dear friend\" a note explaining that Georg could not come.\nMr. Maraczek's private investigator enters the shop and tells him that Kodaly is having an affair with his wife. Maraczek had assumed it was Georg. The investigator leaves, and Maraczek's wife calls to say she'll be out late. Maraczek points a gun at his own head and pulls the trigger as Arpad enters the shop. Meanwhile, in the Cafe Imperiale, the head waiter is trying to maintain a romantic atmosphere as Amalia waits with her book and rose (\"Romantic Atmosphere\"). Georg and Sipos enter and are shocked to …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # She Loves Me
 
 *Revival musical · opened 10 June 1993 at the Criterion Center Stage Right, New York*
+
+## Summary
+
+She Loves Me is a musical with a book by Joe Masteroff, music by Jerry Bock, and lyrics by Sheldon Harnick. The plot revolves around Budapest shop employees Georg and Amalia, who, despite being consistently at odds with each other at work, are unaware that each is the other's secret pen pal met through lonely-hearts ads. It was the third adaptation of the 1937 play Parfumerie by Hungarian playwright Miklós László, following the 1940 film The Shop Around the Corner and the 1949 musical version In the Good Old Summertime. It was followed by the 1998 movie You've Got Mail. 
+The musical premiered on Broadway in 1963 and ran for 301 performances, was produced in the West End in 1964, and received award-winning revivals on each side of the Atlantic in the 1990s as well as numerous regional productions. Although the original Broadway run was not a financial success, She Loves Me slowly became a cult classic, and the very successful 2016 Broadway revival became the first Broadway show ever to be live-streamed.
 
 ## Run
 
@@ -34,8 +628,14 @@ sources:
 | Previewed from | — |
 | Closed | 1994-06-19 |
 | Performances | 354 |
-| Theatre | Criterion Center Stage Right |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Criterion Center Stage Right, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,18 +646,26 @@ sources:
 | Amalia Balash | Judy Kuhn |
 | Arpad Laszlo | Brad Kane |
 | Busboy | Joey McKneely |
-| Customer | Cynthia Sophiea, Kristi Lynes |
-| Ensemble | Bill Badolato, Peter Boynton, Trisha Gorman |
+| Customer | Cynthia Sophiea |
+| Customer | Kristi Lynes |
+| Ensemble | Trisha Gorman |
+| Ensemble | Bill Badolato |
+| Ensemble | Peter Boynton |
 | Georg Nowack | Boyd Gaines |
 | Headwaiter | Jonathan Freeman |
 | Ilona Ritter | Sally Mayes |
 | Keller | Nick Corley |
 | Ladislav Sipos | Lee Wilkof |
 | Mr. Maraczek | Louis Zorich |
-| Performer | Mary Illes, Mason Roberts |
+| Performer | Mary Illes |
+| Performer | Mason Roberts |
 | Steven Kodaly | Howard McGillin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -144,16 +752,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 50 |
+| First report | 1993-05-16 |
+| Last report | 1994-06-19 |
+| Total gross | $10,716,599 |
+| Paid attendance | 277,145 |
+| Reported performances | 354 |
+| Average ticket | $38.67 |
+| Average capacity | 81.1% |
+| Best week | 1994-01-02 · $412,497 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+On a beautiful summer day in Budapest in 1934, the employees of Maraczek's Parfumerie arrive at work ("Good Morning, Good Day"). Working at the shop are Ladislav Sipos, a fretful middle-aged salesman with a family; teenage delivery boy Arpad Laszlo; thirty-something Ilona Ritter, who is having an affair with suave Steven Kodaly; and Georg Nowack, the shy assistant manager. Mr. Maraczek arrives to open the store, and soon business is under way ("Sounds While Selling"/"Thank You, Madam"). Georg has been exchanging letters with an anonymous woman he knows only as "Dear Friend", and he shares today's romantic letter with Sipos. Maraczek advises Georg to get married and recalls being a bachelor ("Days Gone By").
+Arpad begins stocking the shelves with a new musical cigarette case. Mr. Maraczek bets Georg that they will manage to sell one within an hour. A nervous young woman, Amalia Balash, enters, hoping to obtain a job at the Parfumerie. When Georg tells her they are not hiring, she demands to speak with Maraczek. Amalia takes one of the cigarette cases and convinces a customer that it is really a musical candy box that plays each time it is opened to gently tell the owner "no more candy" ("No More Candy"). Maraczek is impressed and immediately hires Amalia.
+As summer turns into autumn and then into the early days of winter, tension grows in the shop. Ilona and Kodaly are at odds, Mr. Maraczek is increasingly short-tempered with Georg, and Georg and Amalia bicker constantly. Georg finds solace in his anonymous romantic pen pal, not suspecting that his correspondent is none other than Amalia ("Three Letters"). Their fellow employees observe their bickering, and Sipos explains to Arpad that they argue because they unknowingly like each other very much. Arpad naively suggests they tell Georg and Amalia this, and Sipos retorts that they'd never believe it. Finally, in early December, the two "Dear Friends" arrange to meet in person.
+Maraczek humiliatingly dresses down Georg for a minor problem. Georg tells Sipos that tonight he will finally meet his "dear friend" ("Tonight At Eight"). Meanwhile, Amalia explains to Ilona that even though she has not met her "dear friend" yet, she knows him very well from his letters ("I Don't Know His Name").
+Mr. Maraczek and Georg argue, and when it becomes obvious that Maraczek is about to fire Georg, Sipos knocks over the stack of musical cigarette boxes to distract him. Maraczek reprimands Sipos and leaves. Sipos tells Georg that no replacement would treat him as well as Georg does ("Perspective"). Maraczek insists that everyone stay late to decorate for Christmas, but Amalia says she must leave early for her date. Georg asks to leave too, but Mr. Maraczek refuses to let him go. Georg angrily quits, and the other employees sadly say goodbye to Georg ("Goodbye Georg").  Amalia leaves clutching a copy of Anna Karenina with a rose in it so that her "dear friend" will be able to identify her. She wonders if "dear friend" will like her ("Will He Like Me?") Meanwhile, inside the shop, Kodaly begins seducing Ilona ("Ilona"). They make a date, but when Mr. Maraczek insists they must close the store early, Kodaly realizes that he has time for a 9:30 date that he previously scheduled. He postpones his date with Ilona, and she angrily declares that she will never fall for a man like him again ("I Resolve"). Georg is nervous and asks Sipos to give "dear friend" a note explaining that Georg could not come.
+Mr. Maraczek's private investigator enters the shop and tells him that Kodaly is having an affair with his wife. Maraczek had assumed it was Georg. The investigator leaves, and Maraczek's wife calls to say she'll be out late. Maraczek points a gun at his own head and pulls the trigger as Arpad enters the shop. Meanwhile, in the Cafe Imperiale, the head waiter is trying to maintain a romantic atmosphere as Amalia waits with her book and rose ("Romantic Atmosphere"). Georg and Sipos enter and are shocked to …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [She Loves Me](https://en.wikipedia.org/wiki/She_Loves_Me) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

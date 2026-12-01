@@ -1,30 +1,422 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330685"
 title: "Romeo and Juliet"
 slug: "romeo-and-juliet-2013"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2013-09-19"
-closing_date: "2013-12-08"
-preview_date: null
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Richard Rodgers Theatre"
-  city: "New York"
-  id: "6994"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2013-09-19"
+  closing: "2013-12-08"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Richard Rodgers Theatre"
+      city: "New York"
+      start: "2013-09-19"
+      end: "2013-12-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Friar Laurence"
+      performer: "Brent Carver"
+      person_id: "12755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince's Attendant"
+      performer: "Carolyn Michelle Smith"
+      person_id: "15047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mercutio"
+      performer: "Christian Camargo"
+      person_id: "17808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Capulet"
+      performer: "Chuck Cooper"
+      person_id: "18209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juliet"
+      performer: "Condola Rashad"
+      person_id: "19425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benvolio"
+      performer: "Conrad Kemp"
+      person_id: "19500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tybalt"
+      performer: "Corey Hawkins"
+      person_id: "19747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Verona"
+      performer: "Don Guillory"
+      person_id: "23983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Balthasar"
+      performer: "Eric Loscheider"
+      person_id: "31196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Escalus"
+      performer: "Geoffrey Owens"
+      person_id: "38215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Jayne Houdyshell"
+      person_id: "53388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Balthasar"
+      performer: "Joe Carroll"
+      person_id: "56268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paris"
+      performer: "Justin Guarini"
+      person_id: "61570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gregory"
+      performer: "Maurice Jones"
+      person_id: "77172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Montague"
+      performer: "Michael Rudko"
+      person_id: "79133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Verona"
+      performer: "Nance Williamson"
+      person_id: "83398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Romeo"
+      performer: "Orlando Bloom"
+      person_id: "86147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Capulet"
+      performer: "Roslyn Ruff"
+      person_id: "96371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juliet's Servant"
+      performer: "Sheria Irving"
+      person_id: "99765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abraham"
+      performer: "Spencer Plachy"
+      person_id: "100688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friar John"
+      performer: "Thomas Schall"
+      person_id: "104739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Montague"
+      performer: "Tracy Sallows"
+      person_id: "106087"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Michael Friedman"
+      person_id: "78676"
+    - department: "direction"
+      role: "director"
+      name: "David Leveaux"
+      person_id: "21986"
+    - department: "direction"
+      role: "casting director"
+      name: "JV Mercanti"
+      person_id: "50004"
+    - department: "direction"
+      role: "choreographer (movement)"
+      name: "Nancy Bannon"
+      person_id: "83418"
+    - department: "direction"
+      role: "fight director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "design"
+      role: "hair designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "associate sound designer"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "David Sexton"
+      person_id: "22266"
+    - department: "design"
+      role: "sound designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "lighting designer"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "costume designer"
+      name: "Fabio Toblini"
+      person_id: "33355"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Holly Cain"
+      person_id: "47139"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jesse Poleshuck"
+      person_id: "55127"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Rob Ross"
+      person_id: "93623"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Veronica Spink"
+      person_id: "107045"
+  producers:
+    - role: "producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "producer (in association with)"
+      name: "Jonathan M Tisch"
+      person_id: "59164"
+    - role: "associate producer"
+      name: "Michelle Williams"
+      person_id: "79455"
+  crew:
+    - role: "production stage manager"
+      name: "Kristen Harris"
+      person_id: "64135"
+    - role: "stage manager"
+      name: "Robert Witherow"
+      person_id: "95008"
+  orchestra:
+    - instrument: "cello"
+      performer: "Tahirah Whittington"
+      person_id: "102935"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2013-08-25"
+  last_week: "2013-12-08"
+  weeks: 16
+  total_gross: 6208798
+  total_attendance: 84914
+  total_performances: 93
+  average_ticket: 73.12
+  average_capacity_pct: 55.7
+  best_week: "2013-09-01"
+  best_week_gross: 489143
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2013-08-25"
+      gross: 207375
+      attendance: 2390
+      capacity_pct: 91.22
+      performances: 0
+    - week: "2013-09-01"
+      gross: 489143
+      attendance: 6527
+      capacity_pct: 70.69
+      performances: 0
+    - week: "2013-09-08"
+      gross: 442142
+      attendance: 6227
+      capacity_pct: 67.44
+      performances: 0
+    - week: "2013-09-15"
+      gross: 471807
+      attendance: 8010
+      capacity_pct: 75.91
+      performances: 0
+    - week: "2013-09-22"
+      gross: 471441
+      attendance: 7495
+      capacity_pct: 71.03
+      performances: 5
+    - week: "2013-09-29"
+      gross: 450894
+      attendance: 6030
+      capacity_pct: 57.15
+      performances: 8
+    - week: "2013-10-06"
+      gross: 366705
+      attendance: 5108
+      capacity_pct: 48.41
+      performances: 8
+    - week: "2013-10-13"
+      gross: 470744
+      attendance: 5832
+      capacity_pct: 55.27
+      performances: 8
+    - week: "2013-10-20"
+      gross: 447953
+      attendance: 5619
+      capacity_pct: 53.25
+      performances: 8
+    - week: "2013-10-27"
+      gross: 363076
+      attendance: 4382
+      capacity_pct: 41.53
+      performances: 8
+    - week: "2013-11-03"
+      gross: 331348
+      attendance: 4847
+      capacity_pct: 45.93
+      performances: 8
+    - week: "2013-11-10"
+      gross: 343802
+      attendance: 4480
+      capacity_pct: 42.46
+      performances: 8
+    - week: "2013-11-17"
+      gross: 323734
+      attendance: 4102
+      capacity_pct: 38.87
+      performances: 8
+    - week: "2013-11-24"
+      gross: 312045
+      attendance: 4000
+      capacity_pct: 37.91
+      performances: 8
+    - week: "2013-12-01"
+      gross: 329489
+      attendance: 4003
+      capacity_pct: 37.94
+      performances: 8
+    - week: "2013-12-08"
+      gross: 387100
+      attendance: 5862
+      capacity_pct: 55.55
+      performances: 8
+wikipedia:
+  title: "Romeo and Juliet"
+  url: "https://en.wikipedia.org/wiki/Romeo_and_Juliet"
+  pageid: 25821
+  match_score: 6
+  summary: "The Tragedy of Romeo and Juliet, often shortened to Romeo and Juliet, is a tragedy written by William Shakespeare about the romance between two young Italians from feuding families. It was among Shakespeare's most popular plays during his lifetime and, along with Hamlet, is one of his most frequently performed. The title characters are regarded as archetypal young lovers.\nRomeo and Juliet belongs to a tradition of tragic romances stretching back to antiquity. The plot is based on an Italian tale written by Matteo Bandello, translated into verse as The Tragical History of Romeus and Juliet by Arthur Brooke in 1562, and retold in prose in Palace of Pleasure by William Painter in 1567. Shakespeare borrowed heavily from both but expanded the plot by developing a number of supporting characters, in particular Mercutio and Paris. Believed to have been written between 1591 and 1595, the play was first published in a quarto version in 1597. The text of the first quarto version was of poor quality, however, and later editions corrected the text to conform more closely with Shakespeare's original.\nShakespeare's use of poetic dramatic structure (including effects such as switching between …"
+  plot: "The play, set in Verona, Italy, begins with a street brawl between Montague and Capulet servants who, like the masters they serve, are sworn enemies. Prince Escalus of Verona intervenes and declares that further breach of the peace will be punishable by death. Later, Count Paris talks to Capulet about marrying his daughter Juliet, but Capulet asks Paris to wait another two years and invites him to attend a planned Capulet ball. Lady Capulet and Juliet's nurse try to persuade Juliet to accept Paris's courtship.\nMeanwhile, Benvolio talks with his cousin Romeo, Montague's son, about Romeo's recent depression. Benvolio discovers that it stems from lovesickness for a girl named Rosaline, one of Capulet's nieces. Persuaded by Benvolio and Mercutio, Romeo attends the ball at the Capulet house in hopes of meeting Rosaline. However, Romeo instead meets and falls in love with Juliet. Juliet's cousin, Tybalt, is enraged at Romeo for sneaking into the ball but is stopped from killing Romeo by Juliet's father, who does not wish to shed blood in his house. After the ball, in what is now famously known as the \"balcony scene\", Romeo sneaks into the Capulet orchard and overhears Juliet at her window vowing her love to him in spite of her family's hatred of the Montagues. Romeo makes himself known to her, and they agree to be married. With the help of Friar Laurence, who hopes to reconcile the two families through their children's union, they are secretly married the next day.\n\nTybalt, meanwhile, still incensed that Romeo had sneaked into the Capulet ball, challenges him to a duel. Romeo, now considering Tybalt his kinsman, refuses to fight. Mercutio is offended by Tybalt's insolence, as well as Romeo's \"vile submission\", and accepts the duel on Romeo's behalf. Mercutio is fatally wounded when Romeo attempts to break up the fight, and declares a curse upon both households before he dies (\"A plague on both your houses!\"). Grief-stricken and racked with guilt, Romeo confronts and slays Tybalt.\nMontague argues that Romeo has justly executed Tybalt for the murder of Mercutio. The Prince, now having lost a kinsman in the warring families' feud, exiles Romeo from Verona under penalty of death if he ever returns. Romeo secretly spends the night in Juliet's chamber, where they consummate their marriage. Capulet, misinterpreting Juliet's grief, agrees to marry her to Count Paris and threatens to disown her when she refuses to become Paris's \"joyful bride\". When she then pleads for the marriage to be delayed, her mother rejects her.\nJuliet visits Friar Laurence for help, and he offers her a potion that will put her into a deathlike coma or catalepsy for \"two and forty hours\". The friar promises to send a messenger, Friar John, to inform Romeo of the plan so that he can rejoin her when she awakens. On the night before the wedding, she takes the drug and, when discovered apparently dead, she is laid in the family crypt.\nFriar John, however, is unable to deliver the message about Juliet to Romeo because the onset of a plague makes travel impossible. Instead, Romeo learns of Juliet's apparent death from his servant, Balthasar. Heartbroken, Romeo buys poison from an apothecary and goes to the Capulet crypt. He encounters Paris, who has come to mourn Juliet privately. Believing Romeo to be a vandal, Paris confronts him and, in the ensuing battle, Romeo kills Paris. Still believing Juliet to be dead, he drinks the poison. Juliet then awakens and, discovering that Romeo is dead, stabs herself with his dagger and joins him in death. The feuding families and the Prince meet at the tomb to find all three dead. Friar Laurence recounts the story of the two \"star-cross'd lovers\", fulfilling the curse that Mercutio swore. The families are reconciled by their children's deaths and agree to end their violent feud. The play ends with the Prince's elegy for the lovers: \"For never was a story of more woe / Than this of Juliet and her Romeo.\""
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Romeo and Juliet
 
 *Revival play · opened 19 September 2013 at the Richard Rodgers Theatre, New York*
+
+## Summary
+
+The Tragedy of Romeo and Juliet, often shortened to Romeo and Juliet, is a tragedy written by William Shakespeare about the romance between two young Italians from feuding families. It was among Shakespeare's most popular plays during his lifetime and, along with Hamlet, is one of his most frequently performed. The title characters are regarded as archetypal young lovers.
+Romeo and Juliet belongs to a tradition of tragic romances stretching back to antiquity. The plot is based on an Italian tale written by Matteo Bandello, translated into verse as The Tragical History of Romeus and Juliet by Arthur Brooke in 1562, and retold in prose in Palace of Pleasure by William Painter in 1567. Shakespeare borrowed heavily from both but expanded the plot by developing a number of supporting characters, in particular Mercutio and Paris. Believed to have been written between 1591 and 1595, the play was first published in a quarto version in 1597. The text of the first quarto version was of poor quality, however, and later editions corrected the text to conform more closely with Shakespeare's original.
+Shakespeare's use of poetic dramatic structure (including effects such as switching between …
 
 ## Run
 
@@ -34,17 +426,25 @@ sources:
 | Previewed from | — |
 | Closed | 2013-12-08 |
 | Performances | unknown |
-| Theatre | Richard Rodgers Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Richard Rodgers Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Abraham | Spencer Plachy |
-| Balthasar | Eric Loscheider, Joe Carroll |
+| Balthasar | Eric Loscheider |
+| Balthasar | Joe Carroll |
 | Benvolio | Conrad Kemp |
-| Citizen of Verona | Don Guillory, Nance Williamson |
+| Citizen of Verona | Don Guillory |
+| Citizen of Verona | Nance Williamson |
 | Friar John | Thomas Schall |
 | Friar Laurence | Brent Carver |
 | Gregory | Maurice Jones |
@@ -62,7 +462,11 @@ sources:
 | Romeo | Orlando Bloom |
 | Tybalt | Corey Hawkins |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -131,17 +535,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | voice coach | Patsy Rodenberg |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 16 |
+| First report | 2013-08-25 |
+| Last report | 2013-12-08 |
+| Total gross | $6,208,798 |
+| Paid attendance | 84,914 |
+| Reported performances | 93 |
+| Average ticket | $73.12 |
+| Average capacity | 55.7% |
+| Best week | 2013-09-01 · $489,143 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play, set in Verona, Italy, begins with a street brawl between Montague and Capulet servants who, like the masters they serve, are sworn enemies. Prince Escalus of Verona intervenes and declares that further breach of the peace will be punishable by death. Later, Count Paris talks to Capulet about marrying his daughter Juliet, but Capulet asks Paris to wait another two years and invites him to attend a planned Capulet ball. Lady Capulet and Juliet's nurse try to persuade Juliet to accept Paris's courtship.
+Meanwhile, Benvolio talks with his cousin Romeo, Montague's son, about Romeo's recent depression. Benvolio discovers that it stems from lovesickness for a girl named Rosaline, one of Capulet's nieces. Persuaded by Benvolio and Mercutio, Romeo attends the ball at the Capulet house in hopes of meeting Rosaline. However, Romeo instead meets and falls in love with Juliet. Juliet's cousin, Tybalt, is enraged at Romeo for sneaking into the ball but is stopped from killing Romeo by Juliet's father, who does not wish to shed blood in his house. After the ball, in what is now famously known as the "balcony scene", Romeo sneaks into the Capulet orchard and overhears Juliet at her window vowing her love to him in spite of her family's hatred of the Montagues. Romeo makes himself known to her, and they agree to be married. With the help of Friar Laurence, who hopes to reconcile the two families through their children's union, they are secretly married the next day.
+
+Tybalt, meanwhile, still incensed that Romeo had sneaked into the Capulet ball, challenges him to a duel. Romeo, now considering Tybalt his kinsman, refuses to fight. Mercutio is offended by Tybalt's insolence, as well as Romeo's "vile submission", and accepts the duel on Romeo's behalf. Mercutio is fatally wounded when Romeo attempts to break up the fight, and declares a curse upon both households before he dies ("A plague on both your houses!"). Grief-stricken and racked with guilt, Romeo confronts and slays Tybalt.
+Montague argues that Romeo has justly executed Tybalt for the murder of Mercutio. The Prince, now having lost a kinsman in the warring families' feud, exiles Romeo from Verona under penalty of death if he ever returns. Romeo secretly spends the night in Juliet's chamber, where they consummate their marriage. Capulet, misinterpreting Juliet's grief, agrees to marry her to Count Paris and threatens to disown her when she refuses to become Paris's "joyful bride". When she then pleads for the marriage to be delayed, her mother rejects her.
+Juliet visits Friar Laurence for help, and he offers her a potion that will put her into a deathlike coma or catalepsy for "two and forty hours". The friar promises to send a messenger, Friar John, to inform Romeo of the plan so that he can rejoin her when she awakens. On the night before the wedding, she takes the drug and, when discovered apparently dead, she is laid in the family crypt.
+Friar John, however, is unable to deliver the message about Juliet to Romeo because the onset of a plague makes travel impossible. Instead, Romeo learns of Juliet's apparent death from his servant, Balthasar. Heartbroken, Romeo buys poison from an apothecary and goes to the Capulet crypt. He encounters Paris, who has come to mourn Juliet privately. Believing Romeo to be a vandal, Paris confronts him and, in the ensuing battle, Romeo kills Paris. Still believing Juliet to be dead, he drinks the poison. Juliet then awakens and, discovering that Romeo is dead, stabs herself with his dagger and joins him in death. The feuding families and the Prince meet at the tomb to find all three dead. Friar Laurence recounts the story of the two "star-cross'd lovers", fulfilling the curse that Mercutio swore. The families are reconciled by their children's deaths and agree to end their violent feud. The play ends with the Prince's elegy for the lovers: "For never was a story of more woe / Than this of Juliet and her Romeo."
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Romeo and Juliet](https://en.wikipedia.org/wiki/Romeo_and_Juliet) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

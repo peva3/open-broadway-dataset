@@ -1,30 +1,281 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323240"
 title: "Abelard and Heloise"
 slug: "abelard-and-heloise-1971"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1971-03-10"
-closing_date: "1971-04-24"
-preview_date: null
-performances: 53
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1971-03-10"
+  closing: "1971-04-24"
+counts:
+  previews: null
+  performances: 53
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "1971-03-10"
+      end: "1971-04-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sister Laura"
+      performer: "Barbara Lester"
+      person_id: "8291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fulbert"
+      performer: "Barnard Hughes"
+      person_id: "8451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philippe"
+      performer: "Barney McFadden"
+      person_id: "8470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Godric"
+      performer: "Beulah Garrick"
+      person_id: "10896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alberic of Rheims"
+      performer: "Byron Webster"
+      person_id: "13661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jehan"
+      performer: "Christopher Pennock"
+      person_id: "18133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denise"
+      performer: "DeAnn Mears"
+      person_id: "22523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heloise"
+      performer: "Diana Rigg"
+      person_id: "23311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alain"
+      performer: "Dirk Benedict"
+      person_id: "23640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abbess of Argenteuil"
+      performer: "Jacqueline Brookes"
+      person_id: "50931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Constance"
+      performer: "Jennifer Moore"
+      person_id: "54571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernard"
+      performer: "John Tremain"
+      person_id: "58694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Abelard"
+      performer: "Keith Michell"
+      person_id: "63004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hugh"
+      performer: "Kelly Fitzpatrick"
+      person_id: "63083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gisela"
+      performer: "Nora Coppola"
+      person_id: "85180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert de Montboissier"
+      performer: "Peter Coffield"
+      person_id: "89071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guilbert"
+      performer: "Robert H Rovin"
+      person_id: "94192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gerard"
+      performer: "Ronald Hale"
+      person_id: "95763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gilies de Vannes"
+      performer: "Ronald Radd"
+      person_id: "95796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mariella"
+      performer: "Samantha Doane"
+      person_id: "98246"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant to the director"
+      name: "John Handy"
+      person_id: "57653"
+    - department: "direction"
+      role: "director"
+      name: "Robin Phillips"
+      person_id: "95166"
+    - department: "design"
+      role: "scenic designer"
+      name: "Christopher Morley"
+      person_id: "18122"
+    - department: "design"
+      role: "costume designer"
+      name: "Daphne Dare"
+      person_id: "21232"
+    - department: "design"
+      role: "lighting designer"
+      name: "H R Poindexter"
+      person_id: "42697"
+  producers:
+    - role: "producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "producer (by arrangement with)"
+      name: "John Gale"
+      person_id: "57513"
+  crew:
+    - role: "stage manager"
+      name: "Dom Salinaro"
+      person_id: "23856"
+    - role: "production stage manager"
+      name: "Norman Grogan"
+      person_id: "85413"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Abelard and Heloise"
+  url: "https://en.wikipedia.org/wiki/Abelard_and_Heloise"
+  pageid: 33508012
+  match_score: 4
+  summary: "Abelard and Heloise generally refers to the famous 12th-century Parisian love affair between Peter Abelard and Héloïse d’Argenteuil.\nIt may also refer to artistic works based on their story:\n\nAbelard and Heloise (album), 1970, by the Third Ear Band\nAbelard and Heloise, a 1970 play by Ronald Millar\nAbelard and Heloise, a book by Constant Mews"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Abelard and Heloise
 
 *Original play · opened 10 March 1971 at the Brooks Atkinson Theatre, New York*
+
+## Summary
+
+Abelard and Heloise generally refers to the famous 12th-century Parisian love affair between Peter Abelard and Héloïse d’Argenteuil.
+It may also refer to artistic works based on their story:
+
+Abelard and Heloise (album), 1970, by the Third Ear Band
+Abelard and Heloise, a 1970 play by Ronald Millar
+Abelard and Heloise, a book by Constant Mews
 
 ## Run
 
@@ -34,8 +285,14 @@ sources:
 | Previewed from | — |
 | Closed | 1971-04-24 |
 | Performances | 53 |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -62,7 +319,15 @@ sources:
 | Sister Godric | Beulah Garrick |
 | Sister Laura | Barbara Lester |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -97,6 +362,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Norman Grogan |
 | stage manager | Dom Salinaro |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -104,17 +373,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to mr. martin | Joanne Atkins |
 | playwright | "ii" Ronald Miller |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Abelard and Heloise](https://en.wikipedia.org/wiki/Abelard_and_Heloise) (CC BY-SA).

@@ -1,30 +1,533 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7192"
 title: "1600 Pennsylvania Avenue"
 slug: "1600-pennsylvania-avenue-1976"
+aliases:
+  - "1600 Pennsylvania Avenue A Musical About the Problems of Housekeeping (alternate title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1976-05-04"
-closing_date: "1976-05-08"
-preview_date: null
-performances: 7
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Mark Hellinger Theatre"
-  city: "New York"
-  id: "5053"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1976-05-04"
+  closing: "1976-05-08"
+counts:
+  previews: null
+  performances: 7
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Mark Hellinger Theatre"
+      city: "New York"
+      start: "1976-05-04"
+      end: "1976-05-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dancing Ensemble"
+      performer: "Al Perryman"
+      person_id: "1654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delaware"
+      performer: "Alexander Orfaly"
+      person_id: "2683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Allyne DeChalus"
+      person_id: "3904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Beth Fowler"
+      person_id: "10295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Bob Heath"
+      person_id: "12023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Bruce A Hubbard"
+      person_id: "13112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coley (The Staff)"
+      performer: "Carl Hall"
+      person_id: "14286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Clayton Strange"
+      person_id: "18939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Cleveland Pennington"
+      person_id: "19014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Clyde Jacques Barrett"
+      person_id: "19234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Cornel J Richie"
+      person_id: "19795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Stage Manager"
+      performer: "David E Thomas"
+      person_id: "21690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Diana Mirras"
+      person_id: "23304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge"
+      performer: "Edwin Steffe"
+      person_id: "28582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Elaine Bunse"
+      person_id: "28853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Seena"
+      performer: "Emily Yancy"
+      person_id: "30811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lud"
+      performer: "Gilbert Price"
+      person_id: "40496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Lud"
+      performer: "Guy Costley"
+      person_id: "42322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Massachusetts (The Thirteen Delegates)"
+      performer: "Howard Ross"
+      person_id: "47525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Héctor Jaime Mercado"
+      person_id: "47851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lud"
+      performer: "J Edwards Adams"
+      person_id: "49392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "J T Cromwell"
+      person_id: "49779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scott"
+      performer: "JT Cromwell"
+      person_id: "49996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joby"
+      performer: "Janette Moody"
+      person_id: "52970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Jo Ann Baldo"
+      person_id: "55793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Joella Breedlove"
+      person_id: "56636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "North Carolina"
+      performer: "John Witham"
+      person_id: "58852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Joyce MacDonald"
+      person_id: "60531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Juliet Seignious"
+      person_id: "61287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Lud"
+      performer: "Karl M Horton"
+      person_id: "61915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The President"
+      performer: "\"i\" Ken Howard"
+      person_id: "63168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Kris Karlowski"
+      person_id: "64115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leah Randolph"
+      person_id: "65510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Henry"
+      performer: "Lee Winston"
+      person_id: "65771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Linda Griffin"
+      person_id: "67753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally"
+      performer: "Louise Heath"
+      person_id: "69476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Martha Thigpen"
+      person_id: "75171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Martial Roumain"
+      person_id: "75201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Michael Lichtefeld"
+      person_id: "78900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Mimi B Wallace"
+      person_id: "80165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Nancy Callman"
+      person_id: "83437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The President's Wife"
+      performer: "Patricia Routledge"
+      person_id: "87108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pennsylvania (The Thirteen Delegates)"
+      performer: "Ralph Farnworth"
+      person_id: "91056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgia"
+      performer: "Randolph Riscol"
+      person_id: "91334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Raymond Bazemore"
+      person_id: "91670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Glieg (The British)"
+      performer: "Raymond Cox"
+      person_id: "91690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cockburn"
+      performer: "Reid Shelton"
+      person_id: "92080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Renee Rose"
+      person_id: "92224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Richard Chappell"
+      person_id: "92592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Budgen"
+      performer: "Richard Muenz"
+      person_id: "92996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Sharon Powers"
+      person_id: "99543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Thomas J Stanton"
+      person_id: "104565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rachel"
+      performer: "Urylee Leonardos"
+      person_id: "106476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "New Jersey (The Thirteen Delegates)"
+      performer: "Walter Charles"
+      person_id: "108975"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "composer"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "musical director"
+      name: "Roland Gagnon"
+      person_id: "95495"
+    - department: "music"
+      role: "orchestrator"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "direction"
+      role: "choreographer (co-choreographer)"
+      name: "Gilbert Moses"
+      person_id: "40493"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Renee Rose"
+      person_id: "92224"
+    - department: "direction"
+      role: "casting director"
+      name: "Terry Fay"
+      person_id: "103537"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "hair designer"
+      name: "Werner Sherer"
+      person_id: "109731"
+  producers:
+    - role: "associate producer"
+      name: "Ambergris Corporation"
+      person_id: "4230"
+    - role: "producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "producer (by arrangement with)"
+      name: "Subber"
+      person_id: "97825"
+  crew:
+    - role: "stage manager"
+      name: "Michael Turque"
+      person_id: "79245"
+    - role: "production stage manager"
+      name: "William Dodds"
+      person_id: "110504"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "1600 Pennsylvania Avenue (musical)"
+  url: "https://en.wikipedia.org/wiki/1600_Pennsylvania_Avenue_%28musical%29"
+  pageid: 738198
+  match_score: 13
+  summary: "1600 Pennsylvania Avenue is a 1976 musical with music by Leonard Bernstein and book and lyrics by Alan Jay Lerner. It is considered to be a legendary Broadway flop, running only seven performances. It was Bernstein's last original score for Broadway."
+  plot: "Philadelphia:\n\nA theater group is rehearsing a play.  The time of the rehearsal is the present, and the time of the play being rehearsed is 1792 to 1902.  The play being rehearsed is a history of the White House and the servants who serve the President.  One actor plays all the Presidents, and one actress plays all the First Ladies.  The main serving staff are the African-American characters of Lud Simmons and Seena. Three generations of adult and young Lud's are played by the same two actors. Lud is an escaped slave who later marries Seena.  The events covered in the play include the selection of a new capital city, the Burning of Washington in 1814, the prelude to the U.S. Civil War, the Impeachment of Andrew Johnson, the 1876 presidential election, and the administration of Chester Alan Arthur.  In between rehearsing the various scenes, the actors offer commentary and reflect on the past injustices suffered by black people throughout the time period covered by the play.  This culminates in the Actor Playing the President and the Actor Playing Lud refusing to continue rehearsing the show.  After reflection, the Actor Playing the President realizes all he wanted was to feel proud of his country and that he loves this land.\nNew York:\n\nThe four main cast members address the audience and inform them that the play covers the first one hundred years of the White House.  They say America is a play that is always in rehearsal, undergoing revisions and improvements.  The plot then covers the same historical material as the Philadelphia version; however, the actors' commentary is entirely removed."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # 1600 Pennsylvania Avenue
 
 *Original musical · opened 04 May 1976 at the Mark Hellinger Theatre, New York*
+
+## Summary
+
+1600 Pennsylvania Avenue is a 1976 musical with music by Leonard Bernstein and book and lyrics by Alan Jay Lerner. It is considered to be a legendary Broadway flop, running only seven performances. It was Bernstein's last original score for Broadway.
 
 ## Run
 
@@ -34,8 +537,14 @@ sources:
 | Previewed from | — |
 | Closed | 1976-05-08 |
 | Performances | 7 |
-| Theatre | Mark Hellinger Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Mark Hellinger Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,30 +553,63 @@ sources:
 | Budgen | Richard Muenz |
 | Cockburn | Reid Shelton |
 | Coley (The Staff) | Carl Hall |
-| Dancing Ensemble | Al Perryman, Allyne DeChalus, Bob Heath, Clayton Strange, Cleveland Pennington, Clyde Jacques Barrett, Diana Mirras, Héctor Jaime Mercado, Jo Ann Baldo, Joella Breedlove, Juliet Seignious, Linda Griffin, Michael Lichtefeld, Mimi B Wallace, Renee Rose, Thomas J Stanton |
+| Dancing Ensemble | Thomas J Stanton |
+| Dancing Ensemble | Bob Heath |
+| Dancing Ensemble | Al Perryman |
+| Dancing Ensemble | Clayton Strange |
+| Dancing Ensemble | Cleveland Pennington |
+| Dancing Ensemble | Clyde Jacques Barrett |
+| Dancing Ensemble | Diana Mirras |
+| Dancing Ensemble | Allyne DeChalus |
+| Dancing Ensemble | Héctor Jaime Mercado |
+| Dancing Ensemble | Jo Ann Baldo |
+| Dancing Ensemble | Joella Breedlove |
+| Dancing Ensemble | Juliet Seignious |
+| Dancing Ensemble | Linda Griffin |
+| Dancing Ensemble | Michael Lichtefeld |
+| Dancing Ensemble | Mimi B Wallace |
+| Dancing Ensemble | Renee Rose |
 | Delaware | Alexander Orfaly |
 | Georgia | Randolph Riscol |
 | Glieg (The British) | Raymond Cox |
 | Joby | Janette Moody |
 | Judge | Edwin Steffe |
-| Little Lud | Guy Costley, Karl M Horton |
-| Lud | Gilbert Price, J Edwards Adams |
+| Little Lud | Guy Costley |
+| Little Lud | Karl M Horton |
+| Lud | Gilbert Price |
+| Lud | J Edwards Adams |
 | Massachusetts (The Thirteen Delegates) | Howard Ross |
 | Mr. Henry | Lee Winston |
 | New Jersey (The Thirteen Delegates) | Walter Charles |
 | North Carolina | John Witham |
 | Pennsylvania (The Thirteen Delegates) | Ralph Farnworth |
-| Performer | Leah Randolph, Martial Roumain |
+| Performer | Leah Randolph |
+| Performer | Martial Roumain |
 | Rachel | Urylee Leonardos |
 | Sally | Louise Heath |
 | Scott | JT Cromwell |
 | Seena | Emily Yancy |
-| Singing Ensemble | Beth Fowler, Bruce A Hubbard, Cornel J Richie, Elaine Bunse, J T Cromwell, Joyce MacDonald, Kris Karlowski, Martha Thigpen, Nancy Callman, Raymond Bazemore, Richard Chappell, Sharon Powers |
+| Singing Ensemble | Beth Fowler |
+| Singing Ensemble | Bruce A Hubbard |
+| Singing Ensemble | Cornel J Richie |
+| Singing Ensemble | Elaine Bunse |
+| Singing Ensemble | J T Cromwell |
+| Singing Ensemble | Joyce MacDonald |
+| Singing Ensemble | Kris Karlowski |
+| Singing Ensemble | Martha Thigpen |
+| Singing Ensemble | Nancy Callman |
+| Singing Ensemble | Raymond Bazemore |
+| Singing Ensemble | Richard Chappell |
+| Singing Ensemble | Sharon Powers |
 | The President | "i" Ken Howard |
 | The President's Wife | Patricia Routledge |
 | The Stage Manager | David E Thomas |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -113,6 +655,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | William Dodds |
 | stage manager | Michael Turque |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -123,17 +669,39 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | settings (supervision) | Kert Lundell |
 | theatre owner / operator | The Messrs Nederlander |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Philadelphia:
+
+A theater group is rehearsing a play.  The time of the rehearsal is the present, and the time of the play being rehearsed is 1792 to 1902.  The play being rehearsed is a history of the White House and the servants who serve the President.  One actor plays all the Presidents, and one actress plays all the First Ladies.  The main serving staff are the African-American characters of Lud Simmons and Seena. Three generations of adult and young Lud's are played by the same two actors. Lud is an escaped slave who later marries Seena.  The events covered in the play include the selection of a new capital city, the Burning of Washington in 1814, the prelude to the U.S. Civil War, the Impeachment of Andrew Johnson, the 1876 presidential election, and the administration of Chester Alan Arthur.  In between rehearsing the various scenes, the actors offer commentary and reflect on the past injustices suffered by black people throughout the time period covered by the play.  This culminates in the Actor Playing the President and the Actor Playing Lud refusing to continue rehearsing the show.  After reflection, the Actor Playing the President realizes all he wanted was to feel proud of his country and that he loves this land.
+New York:
+
+The four main cast members address the audience and inform them that the play covers the first one hundred years of the White House.  They say America is a play that is always in rehearsal, undergoing revisions and improvements.  The plot then covers the same historical material as the Philadelphia version; however, the actors' commentary is entirely removed.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [1600 Pennsylvania Avenue (musical)](https://en.wikipedia.org/wiki/1600_Pennsylvania_Avenue_%28musical%29) (CC BY-SA).

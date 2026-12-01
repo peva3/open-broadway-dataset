@@ -1,25 +1,240 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317960"
 title: "Lady Dedlock"
 slug: "lady-dedlock-1928"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1928-12-31"
-closing_date: null
-preview_date: null
-performances: 40
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ambassador Theatre"
-  city: "New York"
-  id: "6987"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-12-31"
+  closing: null
+counts:
+  previews: null
+  performances: 40
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "1928-12-31"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Third Footman"
+      performer: "Charles Campbell"
+      person_id: "16044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jo"
+      performer: "Charles Cromer"
+      person_id: "16128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Link Boy"
+      performer: "Charles Dill"
+      person_id: "16176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir George Barberry"
+      performer: "Charles O'Neill"
+      person_id: "16797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harold Skimpole"
+      performer: "Edward Cooper"
+      person_id: "27785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Duchess of Lincolnshire"
+      performer: "Esta Rollo"
+      person_id: "31727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Volumnia Dedlock"
+      performer: "Ethel Griffies"
+      person_id: "32048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Footman"
+      performer: "Frances Moran"
+      person_id: "34761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable Gregory"
+      performer: "Francis Compton"
+      person_id: "34979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inspector Bucket"
+      performer: "Hubert Druce"
+      person_id: "47602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Tulkinghorn"
+      performer: "John Ivancovich"
+      person_id: "57787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary, Lady Woodcourt"
+      performer: "Katherine Lorimer"
+      person_id: "62323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hortense"
+      performer: "Margaret Anglin"
+      person_id: "72274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esther Summerson"
+      performer: "Margaret Shackelford"
+      person_id: "72653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Duke of Lincolnshire"
+      performer: "Patrick J MacMahn"
+      person_id: "87204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allan Dedlock"
+      performer: "Robert Harrigan"
+      person_id: "94215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William"
+      performer: "Robert Vivian"
+      person_id: "94934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Leicester Dedlock"
+      performer: "St Clair Bayfield"
+      person_id: "100724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jahn Jarndyce"
+      performer: "Thomas Holding"
+      person_id: "104535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James"
+      performer: "William Evill"
+      person_id: "110574"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Margaret Anglin"
+      person_id: "72274"
+  producers:
+    - role: "producer"
+      name: "Murray Phillips"
+      person_id: "83055"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Lady Dedlock
@@ -34,8 +249,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 40 |
-| Theatre | Ambassador Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -62,7 +283,15 @@ sources:
 | Volumnia Dedlock | Ethel Griffies |
 | William | Robert Vivian |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -70,11 +299,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Margaret Anglin |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Murray Phillips |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -82,19 +323,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Paul Kester |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

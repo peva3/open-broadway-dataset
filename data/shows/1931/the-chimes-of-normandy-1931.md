@@ -1,25 +1,361 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2198"
 title: "The Chimes of Normandy"
 slug: "the-chimes-of-normandy-1931"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1931-11-02"
-closing_date: null
-preview_date: null
-performances: 16
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Erlanger's Theatre"
-  city: "New York"
-  id: "7000"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-11-02"
+  closing: null
+counts:
+  previews: null
+  performances: 16
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Erlanger's Theatre"
+      city: "New York"
+      start: "1931-11-02"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Alexander Black"
+      person_id: "2582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ann Abbott"
+      person_id: "5179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gertrude"
+      performer: "Ann Johnson"
+      person_id: "5310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "August Loring"
+      person_id: "7673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Buck Williams"
+      person_id: "13362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cyrilla Tuitt"
+      person_id: "20285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Suzanne"
+      performer: "Detmar Poppen"
+      person_id: "23193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dhenise Delehente"
+      person_id: "23229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeanne"
+      performer: "Dhoris Delehante"
+      person_id: "23230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Doris Colman"
+      person_id: "24641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henri"
+      performer: "Edward Nell Jr."
+      person_id: "28170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Koenig"
+      person_id: "38975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Suzanne"
+      performer: "Georgina Dieter"
+      person_id: "39821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gertrude Rittenhouse"
+      person_id: "40349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gaspard"
+      performer: "Herbert Gould"
+      person_id: "46609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "June B Clarke"
+      person_id: "61378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Keitha Gillette"
+      person_id: "63039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lauretta Brislin"
+      person_id: "65154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lloyd Ericsson"
+      person_id: "68227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Maria Julian"
+      person_id: "73097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Hennessy"
+      person_id: "75862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary St John"
+      person_id: "76262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mitzi Eder"
+      person_id: "81226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Olga Schumacher"
+      person_id: "85797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Paul Graham"
+      person_id: "87646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Notary"
+      performer: "Robert Capron"
+      person_id: "93849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Dawson"
+      person_id: "93966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jean Grenicheux"
+      performer: "Roy Cropper"
+      person_id: "96504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rudy Glaisek"
+      person_id: "96819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Siegfried Langer"
+      person_id: "100202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Theo Van Tassell"
+      person_id: "104090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vera Mueller"
+      person_id: "106908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Germaine"
+      performer: "Vera Myers"
+      person_id: "106911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Serpolette"
+      performer: "Vivian Hart"
+      person_id: "108158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Winifred McClary"
+      person_id: "111971"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Louis Kroll"
+      person_id: "69156"
+    - department: "music"
+      role: "composer"
+      name: "Robert Planquette"
+      person_id: "94672"
+    - department: "direction"
+      role: "art director"
+      name: "Charles Baatz"
+      person_id: "15936"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Chimes of Normandy
@@ -34,14 +370,44 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 16 |
-| Theatre | Erlanger's Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Erlanger's Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Ensemble | Alexander Black, Ann Abbott, August Loring, Buck Williams, Cyrilla Tuitt, Dhenise Delehente, Doris Colman, George Koenig, Gertrude Rittenhouse, June B Clarke, Keitha Gillette, Lauretta Brislin, Lloyd Ericsson, Maria Julian, Mary Hennessy, Mary St John, Mitzi Eder, Olga Schumacher, Paul Graham, Robert Dawson, Rudy Glaisek, Siegfried Langer, Theo Van Tassell, Vera Mueller, Winifred McClary |
+| Ensemble | Siegfried Langer |
+| Ensemble | Theo Van Tassell |
+| Ensemble | Vera Mueller |
+| Ensemble | Winifred McClary |
+| Ensemble | Buck Williams |
+| Ensemble | Cyrilla Tuitt |
+| Ensemble | Dhenise Delehente |
+| Ensemble | Doris Colman |
+| Ensemble | Alexander Black |
+| Ensemble | George Koenig |
+| Ensemble | Gertrude Rittenhouse |
+| Ensemble | Ann Abbott |
+| Ensemble | June B Clarke |
+| Ensemble | Keitha Gillette |
+| Ensemble | Lauretta Brislin |
+| Ensemble | Lloyd Ericsson |
+| Ensemble | Maria Julian |
+| Ensemble | Mary Hennessy |
+| Ensemble | Mary St John |
+| Ensemble | August Loring |
+| Ensemble | Mitzi Eder |
+| Ensemble | Olga Schumacher |
+| Ensemble | Paul Graham |
+| Ensemble | Robert Dawson |
+| Ensemble | Rudy Glaisek |
 | Gaspard | Herbert Gould |
 | Germaine | Vera Myers |
 | Gertrude | Ann Johnson |
@@ -50,9 +416,14 @@ sources:
 | Jeanne | Dhoris Delehante |
 | Notary | Robert Capron |
 | Serpolette | Vivian Hart |
-| Suzanne | Detmar Poppen, Georgina Dieter |
+| Suzanne | Detmar Poppen |
+| Suzanne | Georgina Dieter |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -80,19 +451,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

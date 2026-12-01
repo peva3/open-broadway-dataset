@@ -1,30 +1,397 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7118"
 title: "Shinbone Alley"
 slug: "shinbone-alley-1957"
+aliases:
+  - "archie and mehitabel (original title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1957-04-13"
-closing_date: "1957-05-25"
-preview_date: null
-performances: 49
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1957-04-13"
+  closing: "1957-05-25"
+counts:
+  previews: null
+  performances: 49
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "1957-04-13"
+      end: "1957-05-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dancer"
+      performer: "Albert Popwell"
+      person_id: "2198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Penny"
+      performer: "Allegra Kent"
+      person_id: "3734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Bruce MacKay"
+      person_id: "13213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Bug"
+      performer: "Buzz Halliday"
+      person_id: "13615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gladys"
+      performer: "Carmen Gutierrez"
+      person_id: "14621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Carolyn George"
+      person_id: "15009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jail Crony"
+      performer: "Cathryn Damon"
+      person_id: "15506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "mehitabel"
+      performer: "Chita Rivera"
+      person_id: "17643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Claude Thompson"
+      person_id: "18808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "David Winters"
+      person_id: "22428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fighting Dog"
+      performer: "Don Farnworth"
+      person_id: "23957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Bug"
+      performer: "Dorothy Aull"
+      person_id: "24844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dorothy Scott"
+      person_id: "25385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "mehitabel"
+      performer: "Eartha Kitt"
+      person_id: "26495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "archy"
+      performer: "Eddie Bracken"
+      person_id: "26694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "\"ii\" Elizabeth Taylor"
+      person_id: "29775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jail Crony"
+      performer: "Elmarie Wendel"
+      person_id: "30139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tyone T. Tattersal"
+      performer: "Erik Rhodes"
+      person_id: "31349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fighting Dog"
+      performer: "Gene Gavin"
+      person_id: "37946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Bill"
+      performer: "George S Irving"
+      person_id: "39347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Bug"
+      performer: "Gwen Harmon"
+      person_id: "42404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Harold E Gordon"
+      person_id: "43259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buzz"
+      performer: "Howard Roberts"
+      person_id: "47522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry"
+      performer: "Jack Eddleman"
+      person_id: "50218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jack Rains"
+      person_id: "50583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frankie"
+      performer: "Jacques d'Amboise"
+      person_id: "51047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cooper"
+      performer: "James Marley"
+      person_id: "51864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "James Tarbutton"
+      person_id: "52212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice of Newspaperman"
+      performer: "Julian Barry"
+      person_id: "61052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blackie"
+      performer: "Larry Montaigne"
+      person_id: "64756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lillian Hayman"
+      person_id: "67406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butch"
+      performer: "Moses LaMarr"
+      person_id: "81976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Myrna White"
+      person_id: "83153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Nora Reho"
+      person_id: "85214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phyllis"
+      performer: "Reri Grist"
+      person_id: "92277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broadway"
+      performer: "Ross Martin"
+      person_id: "96405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "archy"
+      performer: "Tom Poston"
+      person_id: "105568"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "assistant conductor"
+      name: "Frederick Vogelgesang"
+      person_id: "37079"
+    - department: "music"
+      role: "musical director"
+      name: "Maurice Levine"
+      person_id: "77183"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Arthur Mitchell"
+      person_id: "7192"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "production designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "hair designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+  producers:
+    - role: "producer"
+      name: "\"i\" Peter Lawrence"
+      person_id: "89291"
+  crew:
+    - role: "stage manager"
+      name: "Gilbert Cates"
+      person_id: "40460"
+    - role: "production stage manager"
+      name: "Morty Halpern"
+      person_id: "81961"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Shinbone Alley"
+  url: "https://en.wikipedia.org/wiki/Shinbone_Alley"
+  pageid: 9974825
+  match_score: 4
+  summary: "Shinbone Alley (sometimes performed as archy & mehitabel) is a musical with a book by Joe Darion and Mel Brooks, lyrics by Darion, and music by George Kleinsinger. Based on the album Archy and Mehitabel: A Back-Alley Opera, which in turn was based on archy and mehitabel,  a series of New York Tribune columns by Don Marquis (illustrated by Krazy Kat author George Herriman), it focuses on poetic cockroach Archy (who wasn't strong enough to depress the typewriter's shift-key), alley cat Mehitabel, and her relationships with theatrical cat Tyrone T. Tattersall and tomcat Big Bill, under the watchful eye of the newspaperman, the voice-over narrator and only human being in the show."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Shinbone Alley
 
 *Original musical · opened 13 April 1957 at the Broadway Theatre (Broadway), New York*
+
+## Summary
+
+Shinbone Alley (sometimes performed as archy & mehitabel) is a musical with a book by Joe Darion and Mel Brooks, lyrics by Darion, and music by George Kleinsinger. Based on the album Archy and Mehitabel: A Back-Alley Opera, which in turn was based on archy and mehitabel,  a series of New York Tribune columns by Don Marquis (illustrated by Krazy Kat author George Herriman), it focuses on poetic cockroach Archy (who wasn't strong enough to depress the typewriter's shift-key), alley cat Mehitabel, and her relationships with theatrical cat Tyrone T. Tattersall and tomcat Big Bill, under the watchful eye of the newspaperman, the voice-over narrator and only human being in the show.
 
 ## Run
 
@@ -34,35 +401,62 @@ sources:
 | Previewed from | — |
 | Closed | 1957-05-25 |
 | Performances | 49 |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| archy | Tom Poston |
+| archy | Eddie Bracken |
 | Big Bill | George S Irving |
 | Blackie | Larry Montaigne |
 | Broadway | Ross Martin |
 | Butch | Moses LaMarr |
 | Buzz | Howard Roberts |
 | Cooper | James Marley |
-| Dancer | "ii" Elizabeth Taylor, Albert Popwell, Carolyn George, Claude Thompson, David Winters, Dorothy Scott, Harold E Gordon, James Tarbutton, Myrna White, Nora Reho |
-| Fighting Dog | Don Farnworth, Gene Gavin |
+| Dancer | Carolyn George |
+| Dancer | Claude Thompson |
+| Dancer | Albert Popwell |
+| Dancer | David Winters |
+| Dancer | Dorothy Scott |
+| Dancer | "ii" Elizabeth Taylor |
+| Dancer | Harold E Gordon |
+| Dancer | James Tarbutton |
+| Dancer | Myrna White |
+| Dancer | Nora Reho |
+| Fighting Dog | Don Farnworth |
+| Fighting Dog | Gene Gavin |
 | Frankie | Jacques d'Amboise |
 | Gladys | Carmen Gutierrez |
 | Harry | Jack Eddleman |
-| Jail Crony | Cathryn Damon, Elmarie Wendel |
-| Lady Bug | Buzz Halliday, Dorothy Aull, Gwen Harmon |
+| Jail Crony | Cathryn Damon |
+| Jail Crony | Elmarie Wendel |
+| Lady Bug | Buzz Halliday |
+| Lady Bug | Dorothy Aull |
+| Lady Bug | Gwen Harmon |
+| mehitabel | Chita Rivera |
+| mehitabel | Eartha Kitt |
 | Penny | Allegra Kent |
 | Phyllis | Reri Grist |
-| Singer | Bruce MacKay, Jack Rains, Lillian Hayman |
+| Singer | Bruce MacKay |
+| Singer | Jack Rains |
+| Singer | Lillian Hayman |
 | Tyone T. Tattersal | Erik Rhodes |
 | Voice of Newspaperman | Julian Barry |
-| archy | Eddie Bracken, Tom Poston |
-| mehitabel | Chita Rivera, Eartha Kitt |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -102,6 +496,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Morty Halpern |
 | stage manager | Gilbert Cates |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -115,17 +513,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on stories) | Don Marquis |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Shinbone Alley](https://en.wikipedia.org/wiki/Shinbone_Alley) (CC BY-SA).

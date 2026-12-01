@@ -1,25 +1,432 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321078"
 title: "Cabalgata"
 slug: "cabalgata-1949"
+aliases: []
 show_type: "special"
 production_type: "original"
-opening_date: "1949-07-07"
-closing_date: "1949-09-10"
-preview_date: null
-performances: 76
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1949-07-07"
+  closing: "1949-09-10"
+counts:
+  previews: null
+  performances: 76
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "1949-07-07"
+      end: "1949-09-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Andres Aguirre"
+      person_id: "4633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Armonia Villa"
+      person_id: "6669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Aurea Reyes"
+      person_id: "7759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carlos Castro"
+      person_id: "14499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carmen Gamez"
+      person_id: "14618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carmen Vasquez"
+      person_id: "14645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Catalina Maytorena"
+      person_id: "15294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Conchita Escobar"
+      person_id: "19423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Elba Ocaiza"
+      person_id: "28945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Enrique Barbera"
+      person_id: "31060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Fernando Martino"
+      person_id: "33709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Fernando Vargas"
+      person_id: "33715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Floriana Alba"
+      person_id: "34342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gracia Rios"
+      person_id: "41740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Guillermo Marin"
+      person_id: "42154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gustavo Delgado"
+      person_id: "42292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gustavo Garzon"
+      person_id: "42294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jose Toledano"
+      person_id: "59327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jose Valois"
+      person_id: "59331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "José Cortés"
+      person_id: "60414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Juan Villarias"
+      person_id: "60601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Julio Toledo"
+      person_id: "61323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Luis Riestra"
+      person_id: "70140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Luisa Garcia"
+      person_id: "70151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Malena Telmo"
+      person_id: "71797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Manuel Medina"
+      person_id: "71922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Maria Castan"
+      person_id: "73064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Miguel Herrero"
+      person_id: "79554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Paco Fernandez"
+      person_id: "86539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Paco Millet"
+      person_id: "86540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Paloma Larios"
+      person_id: "86587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pepita Durango"
+      person_id: "88802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pepita Marco"
+      person_id: "88804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pepita Ramirez"
+      person_id: "88805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pilar Calvo"
+      person_id: "90210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rafael Hernan"
+      person_id: "90942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Raul Izquierdo"
+      person_id: "91449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rene Ochoa"
+      person_id: "92159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ricardo Solano"
+      person_id: "92425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rocio Santisteban"
+      person_id: "95238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rosa de Avila"
+      person_id: "95930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sebastian Castro"
+      person_id: "99187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Teresa Martinez"
+      person_id: "103447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Victor Torres"
+      person_id: "107253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Violeta Carrillo"
+      person_id: "107739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Zenia Lopez"
+      person_id: "112576"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Ramon Bastida"
+      person_id: "91240"
+    - department: "music"
+      role: "orchestrator"
+      name: "Ramon Bastida"
+      person_id: "91240"
+    - department: "direction"
+      role: "choreographer"
+      name: "Daniel Cordoba"
+      person_id: "20882"
+    - department: "design"
+      role: "scenic designer"
+      name: "Luis Marquez"
+      person_id: "70132"
+  producers: []
+  crew:
+    - role: "stage manager"
+      name: "Miguel del Castillo"
+      person_id: "79560"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Cabalgata
@@ -34,16 +441,71 @@ sources:
 | Previewed from | — |
 | Closed | 1949-09-10 |
 | Performances | 76 |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Andres Aguirre, Armonia Villa, Aurea Reyes, Carlos Castro, Carmen Gamez, Carmen Vasquez, Catalina Maytorena, Conchita Escobar, Elba Ocaiza, Enrique Barbera, Fernando Martino, Fernando Vargas, Floriana Alba, Gracia Rios, Guillermo Marin, Gustavo Delgado, Gustavo Garzon, Jose Toledano, Jose Valois, José Cortés, Juan Villarias, Julio Toledo, Luis Riestra, Luisa Garcia, Malena Telmo, Manuel Medina, Maria Castan, Miguel Herrero, Paco Fernandez, Paco Millet, Paloma Larios, Pepita Durango, Pepita Marco, Pepita Ramirez, Pilar Calvo, Rafael Hernan, Raul Izquierdo, Rene Ochoa, Ricardo Solano, Rocio Santisteban, Rosa de Avila, Sebastian Castro, Teresa Martinez, Victor Torres, Violeta Carrillo, Zenia Lopez |
+| Performer | Teresa Martinez |
+| Performer | Victor Torres |
+| Performer | Violeta Carrillo |
+| Performer | Zenia Lopez |
+| Performer | Carlos Castro |
+| Performer | Carmen Gamez |
+| Performer | Carmen Vasquez |
+| Performer | Catalina Maytorena |
+| Performer | Conchita Escobar |
+| Performer | Elba Ocaiza |
+| Performer | Enrique Barbera |
+| Performer | Fernando Martino |
+| Performer | Fernando Vargas |
+| Performer | Floriana Alba |
+| Performer | Gracia Rios |
+| Performer | Guillermo Marin |
+| Performer | Gustavo Delgado |
+| Performer | Gustavo Garzon |
+| Performer | Andres Aguirre |
+| Performer | Jose Toledano |
+| Performer | Jose Valois |
+| Performer | José Cortés |
+| Performer | Juan Villarias |
+| Performer | Julio Toledo |
+| Performer | Armonia Villa |
+| Performer | Luis Riestra |
+| Performer | Luisa Garcia |
+| Performer | Malena Telmo |
+| Performer | Manuel Medina |
+| Performer | Maria Castan |
+| Performer | Aurea Reyes |
+| Performer | Miguel Herrero |
+| Performer | Paco Fernandez |
+| Performer | Paco Millet |
+| Performer | Paloma Larios |
+| Performer | Pepita Durango |
+| Performer | Pepita Marco |
+| Performer | Pepita Ramirez |
+| Performer | Pilar Calvo |
+| Performer | Rafael Hernan |
+| Performer | Raul Izquierdo |
+| Performer | Rene Ochoa |
+| Performer | Ricardo Solano |
+| Performer | Rocio Santisteban |
+| Performer | Rosa de Avila |
+| Performer | Sebastian Castro |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -64,11 +526,19 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Luis Marquez |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | stage manager | Miguel del Castillo |
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -76,17 +546,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | presenter | S Hurok |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

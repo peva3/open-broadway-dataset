@@ -1,25 +1,376 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7512"
 title: "The Third Little Show"
 slug: "the-third-little-show-1931"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1931-06-01"
-closing_date: null
-preview_date: null
-performances: 136
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-06-01"
+  closing: null
+counts:
+  previews: null
+  performances: 136
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1931-06-01"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Beatrice Lillie"
+      person_id: "8829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Beau Tilden"
+      person_id: "8943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Betty Lee"
+      person_id: "10690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Hunter"
+      performer: "Bob Long"
+      person_id: "12071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "He"
+      performer: "Carl Randall"
+      person_id: "14360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Harvey"
+      performer: "Constance Carpenter"
+      person_id: "19535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Dick Kirby"
+      person_id: "23486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Doris Maye"
+      person_id: "24722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Les Autres"
+      performer: "Dorothy Fitzgibbon"
+      person_id: "25074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Dorothy Waller"
+      person_id: "25467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Edward Arnold"
+      person_id: "27666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Elaine Mann"
+      person_id: "28904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr.Mercer"
+      performer: "Ernest Truex"
+      person_id: "31597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Frances Gordon"
+      person_id: "34645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Frank Edmunds"
+      person_id: "35425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "George Weedon"
+      person_id: "39592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Gertrude Blake"
+      person_id: "40178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "She"
+      performer: "Gertrude McDonald"
+      person_id: "40309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jack Riano"
+      person_id: "50599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Jack Voeth"
+      person_id: "50721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Say the Wrod\""
+      performer: "Jerry Norris"
+      person_id: "54998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Julie Jenner"
+      person_id: "61198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Kay Devery"
+      person_id: "62826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Kay Riley"
+      person_id: "62879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Lonita Foster"
+      person_id: "68479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Louise Allen"
+      person_id: "69337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Martha Maggard"
+      person_id: "75122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Marvin Lawlor"
+      person_id: "75477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Mary Jane Barrett"
+      person_id: "75900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Maxine Darrell"
+      person_id: "77474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Mickey Ray"
+      person_id: "79497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Milton Brodus"
+      person_id: "80056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Polly Porter"
+      person_id: "90305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Rose Shaw"
+      person_id: "96222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Ruth Gormly"
+      person_id: "97180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fango"
+      performer: "Sandra Gale"
+      person_id: "98478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Sara Jane"
+      person_id: "98629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grimes"
+      performer: "Walter O'Keefe"
+      person_id: "109234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maxie-the-Taxi"
+      performer: "William M Griffith"
+      person_id: "111104"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Alexander Leftwich"
+      person_id: "2653"
+  producers:
+    - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "producer (in association with)"
+      name: "Tom Weatherly"
+      person_id: "105669"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Third Little Show
@@ -34,34 +385,78 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 136 |
-| Theatre | Music Box Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | "Say the Wrod" | Jerry Norris |
-| Boy | Beau Tilden, Dick Kirby, Frank Edmunds, George Weedon, Jack Voeth, Marvin Lawlor, Mickey Ray, Milton Brodus |
+| Boy | Dick Kirby |
+| Boy | Frank Edmunds |
+| Boy | George Weedon |
+| Boy | Jack Voeth |
+| Boy | Marvin Lawlor |
+| Boy | Mickey Ray |
+| Boy | Milton Brodus |
+| Boy | Beau Tilden |
 | Fango | Sandra Gale |
-| Girl | Betty Lee, Doris Maye, Dorothy Waller, Elaine Mann, Frances Gordon, Gertrude Blake, Julie Jenner, Kay Devery, Kay Riley, Lonita Foster, Louise Allen, Martha Maggard, Mary Jane Barrett, Maxine Darrell, Polly Porter, Rose Shaw, Ruth Gormly, Sara Jane |
+| Girl | Betty Lee |
+| Girl | Doris Maye |
+| Girl | Dorothy Waller |
+| Girl | Elaine Mann |
+| Girl | Frances Gordon |
+| Girl | Gertrude Blake |
+| Girl | Julie Jenner |
+| Girl | Kay Devery |
+| Girl | Kay Riley |
+| Girl | Lonita Foster |
+| Girl | Louise Allen |
+| Girl | Martha Maggard |
+| Girl | Mary Jane Barrett |
+| Girl | Maxine Darrell |
+| Girl | Polly Porter |
+| Girl | Rose Shaw |
+| Girl | Ruth Gormly |
+| Girl | Sara Jane |
 | Grimes | Walter O'Keefe |
 | He | Carl Randall |
 | Les Autres | Dorothy Fitzgibbon |
 | Maxie-the-Taxi | William M Griffith |
 | Miss Harvey | Constance Carpenter |
 | Mr.Mercer | Ernest Truex |
-| Performer | Beatrice Lillie, Edward Arnold, Jack Riano |
+| Performer | Edward Arnold |
+| Performer | Jack Riano |
+| Performer | Beatrice Lillie |
 | She | Gertrude McDonald |
 | The Hunter | Bob Long |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
 | director (staging) | Alexander Leftwich |
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -70,25 +465,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Dwight Deere Wiman |
 | producer (in association with) | Tom Weatherly |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Dwight Deere Wiman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

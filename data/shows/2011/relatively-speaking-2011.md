@@ -1,30 +1,385 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-329981"
 title: "Relatively Speaking"
 slug: "relatively-speaking-2011"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2011-10-20"
-closing_date: "2012-01-29"
-preview_date: "2011-09-20"
-performances: 153
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2011-09-20"
+  opening: "2011-10-20"
+  closing: "2012-01-29"
+counts:
+  previews: null
+  performances: 153
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "2011-10-20"
+      end: "2012-01-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Nina Roth"
+      performer: "Ari Graynor"
+      person_id: "6512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Jessup"
+      performer: "Bill Army"
+      person_id: "11026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judy Spector"
+      performer: "Caroline Aaron"
+      person_id: "14889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sal Buonacotti"
+      performer: "Danny Hoch"
+      person_id: "21176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nanny"
+      performer: "Elizabeth Shepherd"
+      person_id: "29752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father"
+      performer: "Fred Melamed"
+      person_id: "36554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "Grant Shaud"
+      person_id: "41823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Brill"
+      performer: "Jason Kravits"
+      person_id: "53145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carla"
+      performer: "Julia Brothers"
+      person_id: "60916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fay Roth"
+      performer: "Julie Kavner"
+      person_id: "61201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother"
+      performer: "Katherine Borowitz"
+      person_id: "62208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carla"
+      performer: "Lisa Emery"
+      person_id: "67980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Roth"
+      performer: "Mark Linn Baker"
+      person_id: "74710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doreen"
+      performer: "Marlo Thomas"
+      person_id: "74889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sal Buonacotti"
+      performer: "Max Gordon Moore"
+      person_id: "77338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nanny"
+      performer: "Patricia O’Connell"
+      person_id: "87078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rabbi Baumel"
+      performer: "Richard Libertini"
+      person_id: "92921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nina Roth"
+      performer: "Sarah Sokolovic"
+      person_id: "98802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry Spector"
+      performer: "Steve Guttenberg"
+      person_id: "101523"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "John Turturro"
+      person_id: "58704"
+    - department: "design"
+      role: "sound designer"
+      name: "Carl Casella"
+      person_id: "14242"
+    - department: "design"
+      role: "costume designer"
+      name: "Donna Zakowska"
+      person_id: "24489"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Erika Ingred Lilienthal"
+      person_id: "31357"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Jenny B Sawyers"
+      person_id: "54639"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Josh Liebert"
+      person_id: "60312"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "scenic designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+  producers:
+    - role: "producer (co-producer)"
+      name: "Edward Walson"
+      person_id: "28366"
+    - role: "producer"
+      name: "Julian Schlossberg"
+      person_id: "61107"
+    - role: "associate producer"
+      name: "The Weinstein Company"
+      person_id: "103957"
+  crew:
+    - role: "production manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "production stage manager"
+      name: "Ira Mont"
+      person_id: "48368"
+    - role: "stage manager"
+      name: "Matthew Lacey"
+      person_id: "76722"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2011-09-25"
+  last_week: "2012-01-29"
+  weeks: 19
+  total_gross: 10077527
+  total_attendance: 126852
+  total_performances: 117
+  average_ticket: 79.44
+  average_capacity_pct: 77.7
+  best_week: "2011-11-06"
+  best_week_gross: 742893
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2011-09-25"
+      gross: 716252
+      attendance: 8302
+      capacity_pct: 98.09
+      performances: 0
+    - week: "2011-10-02"
+      gross: 664407
+      attendance: 7978
+      capacity_pct: 94.26
+      performances: 0
+    - week: "2011-10-09"
+      gross: 648394
+      attendance: 7304
+      capacity_pct: 86.29
+      performances: 0
+    - week: "2011-10-16"
+      gross: 677148
+      attendance: 8232
+      capacity_pct: 97.26
+      performances: 0
+    - week: "2011-10-23"
+      gross: 691942
+      attendance: 8328
+      capacity_pct: 96.75
+      performances: 5
+    - week: "2011-10-30"
+      gross: 741903
+      attendance: 8423
+      capacity_pct: 97.85
+      performances: 8
+    - week: "2011-11-06"
+      gross: 742893
+      attendance: 8022
+      capacity_pct: 93.19
+      performances: 8
+    - week: "2011-11-13"
+      gross: 689420
+      attendance: 6972
+      capacity_pct: 80.99
+      performances: 8
+    - week: "2011-11-20"
+      gross: 592551
+      attendance: 5951
+      capacity_pct: 69.13
+      performances: 8
+    - week: "2011-11-27"
+      gross: 520264
+      attendance: 5306
+      capacity_pct: 61.64
+      performances: 8
+    - week: "2011-12-04"
+      gross: 513769
+      attendance: 5317
+      capacity_pct: 61.77
+      performances: 8
+    - week: "2011-12-11"
+      gross: 451016
+      attendance: 4757
+      capacity_pct: 55.26
+      performances: 8
+    - week: "2011-12-18"
+      gross: 345133
+      attendance: 4526
+      capacity_pct: 52.58
+      performances: 8
+    - week: "2011-12-25"
+      gross: 254274
+      attendance: 4976
+      capacity_pct: 66.06
+      performances: 7
+    - week: "2012-01-01"
+      gross: 456036
+      attendance: 8959
+      capacity_pct: 92.51
+      performances: 9
+    - week: "2012-01-08"
+      gross: 341814
+      attendance: 6074
+      capacity_pct: 70.56
+      performances: 8
+    - week: "2012-01-15"
+      gross: 359460
+      attendance: 6044
+      capacity_pct: 70.21
+      performances: 8
+    - week: "2012-01-22"
+      gross: 332496
+      attendance: 5712
+      capacity_pct: 66.36
+      performances: 8
+    - week: "2012-01-29"
+      gross: 338355
+      attendance: 5669
+      capacity_pct: 65.86
+      performances: 8
+wikipedia:
+  title: "Relatively Speaking (Ayckbourn play)"
+  url: "https://en.wikipedia.org/wiki/Relatively_Speaking_%28Ayckbourn_play%29"
+  pageid: 5937676
+  match_score: 5
+  summary: "Relatively Speaking is a 1965 play by British playwright Alan Ayckbourn, originally titled Meet My Father, his first major success."
+  plot: "The play opens in the flat of Greg and Ginny, a young co-habiting couple, Ginny being the more sexually experienced.  Greg finds a strange pair of slippers under the bed and is too besotted to believe they might have been left by another man (which would also explain the bunches of flowers and boxes of sweets filling Ginny's apartment).  Ginny goes off for a day in the country, supposedly to visit her parents but actually to break things off with her older married lover, Philip.  Greg decides to follow her.\nThe next scene is on the patio at the home of Philip and his befuddled wife Sheila, whose marriage is clearly under strain.  Greg shows up unannounced before Ginny, and wrongly assumes that they are her parents.  Greg asks for her hand from Philip, while Philip mistakenly believes that the strange young man is asking permission to marry Sheila. Once Ginny arrives, she convinces Philip to play the role of her father. Meanwhile, Greg still believes that Sheila is Ginny's mother. The situation becomes increasingly complicated and hilarious.\nAlthough it is basically a comedy of misunderstandings and mistaken identity, as plays of this genre go it has a very well-constructed plot, plus some developed characters and a slightly dark streak."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Relatively Speaking
 
 *Original play · opened 20 October 2011 at the Brooks Atkinson Theatre, New York*
+
+## Summary
+
+Relatively Speaking is a 1965 play by British playwright Alan Ayckbourn, originally titled Meet My Father, his first major success.
 
 ## Run
 
@@ -34,14 +389,21 @@ sources:
 | Previewed from | 2011-09-20 |
 | Closed | 2012-01-29 |
 | Performances | 153 |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Carla | Julia Brothers, Lisa Emery |
+| Carla | Julia Brothers |
+| Carla | Lisa Emery |
 | Doreen | Marlo Thomas |
 | Dr. Brill | Jason Kravits |
 | Eddie | Grant Shaud |
@@ -50,14 +412,25 @@ sources:
 | Jerry Spector | Steve Guttenberg |
 | Judy Spector | Caroline Aaron |
 | Mother | Katherine Borowitz |
-| Nanny | Elizabeth Shepherd, Patricia O’Connell |
-| Nina Roth | Ari Graynor, Sarah Sokolovic |
+| Nanny | Elizabeth Shepherd |
+| Nanny | Patricia O’Connell |
+| Nina Roth | Ari Graynor |
+| Nina Roth | Sarah Sokolovic |
 | Paul Jessup | Bill Army |
 | Rabbi Baumel | Richard Libertini |
-| Sal Buonacotti | Danny Hoch, Max Gordon Moore |
+| Sal Buonacotti | Danny Hoch |
+| Sal Buonacotti | Max Gordon Moore |
 | Sam Roth | Mark Linn Baker |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -101,6 +474,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Ira Mont |
 | stage manager | Matthew Lacey |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -111,16 +488,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
+
+| Field | Value |
+| --- | --- |
+| Reported weeks | 19 |
+| First report | 2011-09-25 |
+| Last report | 2012-01-29 |
+| Total gross | $10,077,527 |
+| Paid attendance | 126,852 |
+| Reported performances | 117 |
+| Average ticket | $79.44 |
+| Average capacity | 77.7% |
+| Best week | 2011-11-06 · $742,893 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play opens in the flat of Greg and Ginny, a young co-habiting couple, Ginny being the more sexually experienced.  Greg finds a strange pair of slippers under the bed and is too besotted to believe they might have been left by another man (which would also explain the bunches of flowers and boxes of sweets filling Ginny's apartment).  Ginny goes off for a day in the country, supposedly to visit her parents but actually to break things off with her older married lover, Philip.  Greg decides to follow her.
+The next scene is on the patio at the home of Philip and his befuddled wife Sheila, whose marriage is clearly under strain.  Greg shows up unannounced before Ginny, and wrongly assumes that they are her parents.  Greg asks for her hand from Philip, while Philip mistakenly believes that the strange young man is asking permission to marry Sheila. Once Ginny arrives, she convinces Philip to play the role of her father. Meanwhile, Greg still believes that Sheila is Ginny's mother. The situation becomes increasingly complicated and hilarious.
+Although it is basically a comedy of misunderstandings and mistaken identity, as plays of this genre go it has a very well-constructed plot, plus some developed characters and a slightly dark streak.
+
+## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Relatively Speaking (Ayckbourn play)](https://en.wikipedia.org/wiki/Relatively_Speaking_%28Ayckbourn_play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

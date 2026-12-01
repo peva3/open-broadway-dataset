@@ -1,30 +1,213 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322911"
 title: "Will Success Spoil Rock Hunter"
 slug: "will-success-spoil-rock-hunter-1955"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1955-10-13"
-closing_date: "1956-11-10"
-preview_date: null
-performances: 444
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1955-10-13"
+  closing: "1956-11-10"
+counts:
+  previews: null
+  performances: 444
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1955-10-13"
+      end: "1956-11-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "A Secretary"
+      performer: "Carol Grace"
+      person_id: "14728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellman"
+      performer: "David Sheiner"
+      person_id: "22275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Kaye"
+      performer: "\"i\" Harry Clark"
+      person_id: "43840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rita Marlowe"
+      performer: "Jayne Mansfield"
+      person_id: "53390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Masseur"
+      performer: "Lew Gallo"
+      person_id: "66941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irving LaSalle"
+      performer: "Martin Gabel"
+      person_id: "75255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Chaffeur"
+      performer: "Michael Tolan"
+      person_id: "79233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George MacCauley"
+      performer: "Orson Bean"
+      person_id: "86175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Swimmer"
+      performer: "Tina Louise"
+      person_id: "105134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael Freeman"
+      performer: "Walter Matthau"
+      person_id: "109196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bronk Brannigan"
+      performer: "William Thourlby"
+      person_id: "111599"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "George Axelrod"
+      person_id: "38314"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Lillian Drazek"
+      person_id: "67349"
+    - department: "design"
+      role: "scenic designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+  producers:
+    - role: "producer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - role: "associate producer"
+      name: "Sylvia Herscher"
+      person_id: "102660"
+  crew:
+    - role: "production stage manager"
+      name: "David Kanter"
+      person_id: "21898"
+    - role: "assistant stage manager"
+      name: "Howard Austen"
+      person_id: "47353"
+    - role: "stage manager"
+      name: "Michael Wettach"
+      person_id: "79287"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Will Success Spoil Rock Hunter? (play)"
+  url: "https://en.wikipedia.org/wiki/Will_Success_Spoil_Rock_Hunter%3F_%28play%29"
+  pageid: 30872127
+  match_score: 11
+  summary: "Will Success Spoil Rock Hunter? is an original stage comedy in three acts and four scenes by George Axelrod. After a try-out run at the Plymouth Theatre in Boston from September 26, 1955, it opened at the Belasco Theatre on Broadway on October 13, starring Jayne Mansfield, Walter Matthau and Orson Bean. Directed by the author and produced by Jule Styne, it closed on November 3, 1956, after 444 performances.\nThe play is a Faustian comedy about a fan magazine writer who sells his soul to the Devil (in the guise of a literary agent) to become a successful screenwriter. The character of Rita Marlowe (played by Jayne Mansfield) is a vapid blonde sex symbol, an exaggerated lampoon of Marilyn Monroe (who had starred the previous year in the film version of Axelrod's play The Seven Year Itch). The surname Marlowe is an homage to 16th century playwright Christopher Marlowe, who wrote the 1604 drama The Tragical History of Doctor Faustus, the plot that served as the inspiration for Axelrod's play.\nThe 1957 film Will Success Spoil Rock Hunter? utilized the title of the play and the character of Rita Marlowe (with Mansfield repeating her stage role) but little else. The story was changed to a …"
+  plot: "Fan magazine writer George MacCauley visits Hollywood's reigning sex goddess Rita Marlowe in her swank New York hotel and confesses that this is only his second interview, the first having been titled 'Will Success Spoil Rock Hunter?' Arriving moments later is the hottest new playwright in town, Michael Freeman (author of 'No Hiding Place Down Here'), quickly followed by literary agent Irving 'Sneaky' LaSalle (inspired by real-life agent Irving 'Swifty' Lazar) and Hollywood mogul Harry Kaye, who is apoplectic about having paid $350,000 for the rights to Mike's play. LaSalle tries to convince the playwright to sign with his agency and write a second play, but Mike is reluctant to write what might be a flop. George, left alone with LaSalle, is persuaded to sign up instead. LaSalle's fee for each of his services is the usual ten per cent, but what George does not realise is that he'll be selling off pieces of his soul in ever-increasing increments. George's first wish is for a million dollars; he gets it. Then, when he fantasises about having a woman like Rita Marlowe love him, the suddenly love-struck Rita re-enters and Act One ends with George carrying her into the bedroom.\nIn Act Two, the scene shifts to the Hollywood office of Rita Marlowe Productions, where Mike flirts with Rita's pert secretary, Miss Logan. George has learned that Rita's not-yet-divorced husband, football star Bronk Brannigan, is none too happy about her new relationship. Worse, George has been engaged to write his first screenplay, an adaptation of Mike's psychological drama about a prostitute and a psychiatrist, and after four weeks he still has no idea how to go about it. With an all-important story conference due any minute, LaSalle increases his hold on George by giving him the requisite 'inspiration' to satisfy the increasingly impatient Harry.\nIn Act Three, a year has passed and George has won an Oscar. When Bronk shows up and begins to pummel George, LaSalle (exacting another ten per cent) enables George to get the better of Bronk; in fact, George tosses the astonished athlete through a window in a shower of broken glass. Soon afterwards, however, George decides he must get out of town before LaSalle takes complete control of him on reaching the full 100 per cent. His penultimate wish is to give Mike a ready-made Pulitzer Prize-winning play, but Mike suddenly realises that he could never pass off as his own a play he did not write. When LaSalle reappears, George selflessly releases Rita from his control and Mike convinces LaSalle to take him on as a client instead, even agreeing to start with the 90 per cent share already pledged. When LaSalle grabs the offer, Mike explains that it was a bad trade, because he's completely happy with his life and has no intention of selling off the remaining ten per cent. LaSalle petulantly grabs George's Oscar and departs. As the play ends, Mike and George are on their way back to New York, Mike not forgetting to grab his typewriter on the way out."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Will Success Spoil Rock Hunter
 
 *Original play · opened 13 October 1955 at the Belasco Theatre, New York*
+
+## Summary
+
+Will Success Spoil Rock Hunter? is an original stage comedy in three acts and four scenes by George Axelrod. After a try-out run at the Plymouth Theatre in Boston from September 26, 1955, it opened at the Belasco Theatre on Broadway on October 13, starring Jayne Mansfield, Walter Matthau and Orson Bean. Directed by the author and produced by Jule Styne, it closed on November 3, 1956, after 444 performances.
+The play is a Faustian comedy about a fan magazine writer who sells his soul to the Devil (in the guise of a literary agent) to become a successful screenwriter. The character of Rita Marlowe (played by Jayne Mansfield) is a vapid blonde sex symbol, an exaggerated lampoon of Marilyn Monroe (who had starred the previous year in the film version of Axelrod's play The Seven Year Itch). The surname Marlowe is an homage to 16th century playwright Christopher Marlowe, who wrote the 1604 drama The Tragical History of Doctor Faustus, the plot that served as the inspiration for Axelrod's play.
+The 1957 film Will Success Spoil Rock Hunter? utilized the title of the play and the character of Rita Marlowe (with Mansfield repeating her stage role) but little else. The story was changed to a …
 
 ## Run
 
@@ -34,8 +217,14 @@ sources:
 | Previewed from | — |
 | Closed | 1956-11-10 |
 | Performances | 444 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +242,15 @@ sources:
 | Michael Freeman | Walter Matthau |
 | Rita Marlowe | Jayne Mansfield |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -88,6 +285,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | David Kanter |
 | stage manager | Michael Wettach |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +296,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | George Axelrod |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Fan magazine writer George MacCauley visits Hollywood's reigning sex goddess Rita Marlowe in her swank New York hotel and confesses that this is only his second interview, the first having been titled 'Will Success Spoil Rock Hunter?' Arriving moments later is the hottest new playwright in town, Michael Freeman (author of 'No Hiding Place Down Here'), quickly followed by literary agent Irving 'Sneaky' LaSalle (inspired by real-life agent Irving 'Swifty' Lazar) and Hollywood mogul Harry Kaye, who is apoplectic about having paid $350,000 for the rights to Mike's play. LaSalle tries to convince the playwright to sign with his agency and write a second play, but Mike is reluctant to write what might be a flop. George, left alone with LaSalle, is persuaded to sign up instead. LaSalle's fee for each of his services is the usual ten per cent, but what George does not realise is that he'll be selling off pieces of his soul in ever-increasing increments. George's first wish is for a million dollars; he gets it. Then, when he fantasises about having a woman like Rita Marlowe love him, the suddenly love-struck Rita re-enters and Act One ends with George carrying her into the bedroom.
+In Act Two, the scene shifts to the Hollywood office of Rita Marlowe Productions, where Mike flirts with Rita's pert secretary, Miss Logan. George has learned that Rita's not-yet-divorced husband, football star Bronk Brannigan, is none too happy about her new relationship. Worse, George has been engaged to write his first screenplay, an adaptation of Mike's psychological drama about a prostitute and a psychiatrist, and after four weeks he still has no idea how to go about it. With an all-important story conference due any minute, LaSalle increases his hold on George by giving him the requisite 'inspiration' to satisfy the increasingly impatient Harry.
+In Act Three, a year has passed and George has won an Oscar. When Bronk shows up and begins to pummel George, LaSalle (exacting another ten per cent) enables George to get the better of Bronk; in fact, George tosses the astonished athlete through a window in a shower of broken glass. Soon afterwards, however, George decides he must get out of town before LaSalle takes complete control of him on reaching the full 100 per cent. His penultimate wish is to give Mike a ready-made Pulitzer Prize-winning play, but Mike suddenly realises that he could never pass off as his own a play he did not write. When LaSalle reappears, George selflessly releases Rita from his control and Mike convinces LaSalle to take him on as a client instead, even agreeing to start with the 90 per cent share already pledged. When LaSalle grabs the offer, Mike explains that it was a bad trade, because he's completely happy with his life and has no intention of selling off the remaining ten per cent. LaSalle petulantly grabs George's Oscar and departs. As the play ends, Mike and George are on their way back to New York, Mike not forgetting to grab his typewriter on the way out.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Will Success Spoil Rock Hunter? (play)](https://en.wikipedia.org/wiki/Will_Success_Spoil_Rock_Hunter%3F_%28play%29) (CC BY-SA).

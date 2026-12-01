@@ -1,30 +1,393 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5861"
 title: "Man of La Mancha"
 slug: "man-of-la-mancha-1992"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1992-04-24"
-closing_date: "1992-07-26"
-preview_date: null
-performances: 108
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Marquis Theatre"
-  city: "New York"
-  id: "7040"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1992-04-24"
+  closing: "1992-07-26"
+counts:
+  previews: null
+  performances: 108
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Marquis Theatre"
+      city: "New York"
+      start: "1992-04-24"
+      end: "1992-07-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jose"
+      performer: "Bill Santora"
+      person_id: "11265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "Chet D'Elia"
+      person_id: "17570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor"
+      performer: "Chev Rodgers"
+      person_id: "17578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "Darryl Ferrera"
+      person_id: "21344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Innkeeper"
+      performer: "David Holliday"
+      person_id: "21854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Padre"
+      performer: "David Wasson"
+      person_id: "22405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tenorio"
+      performer: "Gregory Mitchell"
+      person_id: "41993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paco"
+      performer: "Hechter Ubarry"
+      person_id: "44897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Carrasco"
+      performer: "Ian Sullivan"
+      person_id: "47960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juan"
+      performer: "Jean Paul Richard"
+      person_id: "53839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fermina"
+      performer: "Joan Susswein Barber"
+      person_id: "56034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain of the Inquisition"
+      performer: "Jon Vandertholen"
+      person_id: "59070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manuel"
+      performer: "Luis Perez"
+      person_id: "70137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Housekeeper"
+      performer: "Marceline Decker"
+      person_id: "72103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Quixote (Cervantes)"
+      performer: "Raul Julia"
+      person_id: "91450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rick Manning"
+      person_id: "93339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aldonza (Dulcinea)"
+      performer: "Sheena Easton"
+      person_id: "99608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria"
+      performer: "Tanny McDonald"
+      person_id: "103053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Barber"
+      performer: "Ted Forlow"
+      person_id: "103205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sancho Panza"
+      performer: "Tony Martinez"
+      person_id: "105929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antonia"
+      performer: "Valerie De Pena"
+      person_id: "106585"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Brian Salesky"
+      person_id: "12945"
+    - department: "music"
+      role: "associate conductor"
+      name: "Cherie Rosen"
+      person_id: "17477"
+    - department: "direction"
+      role: "director/choreographer"
+      name: "Albert Marre"
+      person_id: "2158"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Ted Forlow"
+      person_id: "103205"
+    - department: "design"
+      role: "associate sound designer"
+      name: "David F Shapiro"
+      person_id: "21719"
+    - department: "design"
+      role: "lighting designer"
+      name: "Gregory Allen Hirsch"
+      person_id: "41946"
+    - department: "design"
+      role: "scenic designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "sound designer"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "costume designer"
+      name: "Patton Campbell"
+      person_id: "87378"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "executive producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
+  crew:
+    - role: "stage manager"
+      name: "Betsy Nicholson"
+      person_id: "10400"
+    - role: "assistant stage manager"
+      name: "Larry Bussard"
+      person_id: "64660"
+    - role: "production stage manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
+  orchestra:
+    - instrument: "guitarist"
+      performer: "David Serva"
+      person_id: "22265"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1992-04-05"
+  last_week: "1992-07-26"
+  weeks: 17
+  total_gross: 8018715
+  total_attendance: 167938
+  total_performances: 108
+  average_ticket: 47.75
+  average_capacity_pct: 78.4
+  best_week: "1992-04-26"
+  best_week_gross: 601155
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1992-04-05"
+      gross: 578942
+      attendance: 11661
+      capacity_pct: 92.49
+      performances: 0
+    - week: "1992-04-12"
+      gross: 594008
+      attendance: 12016
+      capacity_pct: 95.3
+      performances: 0
+    - week: "1992-04-19"
+      gross: 566690
+      attendance: 11770
+      capacity_pct: 93.35
+      performances: 0
+    - week: "1992-04-26"
+      gross: 601155
+      attendance: 12418
+      capacity_pct: 98.49
+      performances: 4
+    - week: "1992-05-03"
+      gross: 543696
+      attendance: 10758
+      capacity_pct: 85.33
+      performances: 8
+    - week: "1992-05-10"
+      gross: 561560
+      attendance: 10715
+      capacity_pct: 84.99
+      performances: 8
+    - week: "1992-05-17"
+      gross: 576844
+      attendance: 11007
+      capacity_pct: 87.3
+      performances: 8
+    - week: "1992-05-24"
+      gross: 545010
+      attendance: 10428
+      capacity_pct: 82.71
+      performances: 8
+    - week: "1992-05-31"
+      gross: 494608
+      attendance: 9545
+      capacity_pct: 75.71
+      performances: 8
+    - week: "1992-06-07"
+      gross: 503110
+      attendance: 9580
+      capacity_pct: 75.98
+      performances: 8
+    - week: "1992-06-14"
+      gross: 486216
+      attendance: 9357
+      capacity_pct: 74.21
+      performances: 8
+    - week: "1992-06-21"
+      gross: 536271
+      attendance: 10583
+      capacity_pct: 83.94
+      performances: 8
+    - week: "1992-06-28"
+      gross: 568756
+      attendance: 11281
+      capacity_pct: 89.47
+      performances: 8
+    - week: "1992-07-05"
+      gross: 169797
+      attendance: 7808
+      capacity_pct: 61.93
+      performances: 8
+    - week: "1992-07-12"
+      gross: 239413
+      attendance: 6481
+      capacity_pct: 51.4
+      performances: 8
+    - week: "1992-07-19"
+      gross: 215586
+      attendance: 5603
+      capacity_pct: 44.44
+      performances: 8
+    - week: "1992-07-26"
+      gross: 237053
+      attendance: 6927
+      capacity_pct: 54.94
+      performances: 8
+wikipedia:
+  title: "Man of La Mancha"
+  url: "https://en.wikipedia.org/wiki/Man_of_La_Mancha"
+  pageid: 177860
+  match_score: 7
+  summary: "Man of La Mancha is a 1965 musical with a book by Dale Wasserman, music by Mitch Leigh, and lyrics by Joe Darion. It is adapted from Wasserman's non-musical 1959 teleplay I, Don Quixote, which was in turn inspired by Miguel de Cervantes and his 17th-century novel Don Quixote. It tells the story of the \"mad\" knight Don Quixote as a play within a play, performed by Cervantes and his fellow prisoners as he awaits a hearing with the Spanish Inquisition. \nThe work is not and does not pretend to be a faithful rendition of either Cervantes's life or Don Quixote. Wasserman complained repeatedly about people taking the work as a musical version of Don Quixote.\nThe original 1965 Broadway production ran for 2,328 performances and won five Tony Awards, including Best Musical. It has been revived four times on Broadway, becoming one of the most enduring works of musical theatre.\n\"The Impossible Dream\", the principal song in the show, became a standard. The musical has played in many other countries around the world, with productions in Croatian, Dutch, French (translation by Jacques Brel), German, Hebrew, Irish, Estonian, Japanese, Korean, Bengali, Gujarati, Uzbek, Bulgarian, Hungarian, …"
+  plot: "In the late sixteenth century, failed author-soldier-actor and tax collector Miguel de Cervantes has been thrown into a dungeon by the Spanish Inquisition, along with his manservant. They have been charged with foreclosing on a monastery. Their fellow prisoners attack them, eager to steal the contents of the large trunk Cervantes has brought with him. However, a sympathetic criminal known as \"the Governor\" suggests setting up a mock trial instead. Only if Cervantes is found guilty will he have to hand over his possessions. A cynical prisoner, known as \"the Duke,\" charges Cervantes with being an idealist and a bad poet. Cervantes pleads guilty, but then asks if he may offer a defense, in the form of a play, acted out by him and all the prisoners. The \"Governor\" agrees.\nCervantes takes out a makeup kit and costume from his trunk, and transforms himself into Alonso Quijano, an old gentleman who has read so many books of chivalry and thought so much about injustice that he has lost his mind and set out as a knight-errant. Quijano renames himself Don Quixote de La Mancha, and goes off to find adventures with his \"squire\", Sancho Panza. (\"Man of La Mancha (I, Don Quixote)\")\nDon Quixote warns Sancho that they are always in danger of being attacked by Quixote's mortal enemy, an evil magician known as the Enchanter. Suddenly he spots a windmill, mistakes it for a four-armed giant, attacks it, and receives a beating from the encounter. Quixote decides that he lost the battle because he was never properly knighted. He then mistakes a rundown inn for a castle and orders Sancho to announce their arrival by blowing his bugle.\nCervantes talks some prisoners into assuming the roles of the inn's serving wench and part-time prostitute Aldonza, and a group of muleteers who are propositioning her. Aldonza fends them off sarcastically (\"It's All The Same\"), but eventually deigns to accept their leader, Pedro, who pays in advance.\nDon Quixote enters with Sancho, asking for the lord of the castle. The Innkeeper (played by The Governor) humors Don Quixote as best he can. Quixote sees Aldonza and declares that she is his lady, Dulcinea, to whom he has sworn eternal loyalty (\"Dulcinea\"). Aldonza, used to rough treatment, is first flabbergasted and then annoyed at Quixote's kindness, and is further aggravated when the Muleteers turn Quixote's tender ballad into a mocking serenade.\nMeanwhile, Antonia, Don Quixote's niece, has gone with Quixote's housekeeper to seek advice from the local priest, who realizes that the two women are more concerned with the embarrassment Quixote's madness may bring them than with his actual welfare (\"I'm Only Thinking of Him\").\nCervantes chooses \"the Duke\" to play Dr. Sanson Carrasco, Antonia's fiancé, a man just as cynical and self-centered as the prisoner who is playing him. Carrasco is upset at the idea of marrying into the family of a madman, but the priest convinces Carrasco that it would be a worthy challenge to use his abilities to cure his prospective uncle-in-law. Carrasco and the priest set out to bring Don Quixote back home (\"I'm Only Thinking of Him [Reprise]\").\nBack at the inn, Sancho delivers a missive from Don Quixote to Aldonza courting her favor and asking for a token of her esteem. Aldonza provides the requested token: an old dishrag. She asks Sancho why he follows Quixote, but he can come up with no explanation other than \"I Really Like Him\". Alone, Aldonza ponders Quixote's behavior and her inability to laugh at him (\"What Do You Want of Me?\"). In the courtyard, the muleteers once again taunt Aldonza with a suggestive song (\"Little Bird, Little Bird\"). Pedro makes arrangements with her for an assignation later.\nThe priest and Dr. Carrasco arrive, but cannot reason with Don Quixote. Quixote becomes distracted by a barber who passes by the inn, wearing his shaving basin on his head to ward off the sun's heat (\"The Barber's Song\"). Quixote threatens the barber with a sword and snatches the basin, declaring …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Man of La Mancha
 
 *Revival musical · opened 24 April 1992 at the Marquis Theatre, New York*
+
+## Summary
+
+Man of La Mancha is a 1965 musical with a book by Dale Wasserman, music by Mitch Leigh, and lyrics by Joe Darion. It is adapted from Wasserman's non-musical 1959 teleplay I, Don Quixote, which was in turn inspired by Miguel de Cervantes and his 17th-century novel Don Quixote. It tells the story of the "mad" knight Don Quixote as a play within a play, performed by Cervantes and his fellow prisoners as he awaits a hearing with the Spanish Inquisition. 
+The work is not and does not pretend to be a faithful rendition of either Cervantes's life or Don Quixote. Wasserman complained repeatedly about people taking the work as a musical version of Don Quixote.
+The original 1965 Broadway production ran for 2,328 performances and won five Tony Awards, including Best Musical. It has been revived four times on Broadway, becoming one of the most enduring works of musical theatre.
+"The Impossible Dream", the principal song in the show, became a standard. The musical has played in many other countries around the world, with productions in Croatian, Dutch, French (translation by Jacques Brel), German, Hebrew, Irish, Estonian, Japanese, Korean, Bengali, Gujarati, Uzbek, Bulgarian, Hungarian, …
 
 ## Run
 
@@ -34,8 +397,14 @@ sources:
 | Previewed from | — |
 | Closed | 1992-07-26 |
 | Performances | 108 |
-| Theatre | Marquis Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Marquis Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,7 +417,8 @@ sources:
 | Dr. Carrasco | Ian Sullivan |
 | Fermina | Joan Susswein Barber |
 | Governor | Chev Rodgers |
-| Guard | Chet D'Elia, Darryl Ferrera |
+| Guard | Chet D'Elia |
+| Guard | Darryl Ferrera |
 | Jose | Bill Santora |
 | Juan | Jean Paul Richard |
 | Manuel | Luis Perez |
@@ -62,7 +432,11 @@ sources:
 | The Innkeeper | David Holliday |
 | The Padre | David Wasson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -122,16 +496,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (suggested by life and works) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 17 |
+| First report | 1992-04-05 |
+| Last report | 1992-07-26 |
+| Total gross | $8,018,715 |
+| Paid attendance | 167,938 |
+| Reported performances | 108 |
+| Average ticket | $47.75 |
+| Average capacity | 78.4% |
+| Best week | 1992-04-26 · $601,155 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In the late sixteenth century, failed author-soldier-actor and tax collector Miguel de Cervantes has been thrown into a dungeon by the Spanish Inquisition, along with his manservant. They have been charged with foreclosing on a monastery. Their fellow prisoners attack them, eager to steal the contents of the large trunk Cervantes has brought with him. However, a sympathetic criminal known as "the Governor" suggests setting up a mock trial instead. Only if Cervantes is found guilty will he have to hand over his possessions. A cynical prisoner, known as "the Duke," charges Cervantes with being an idealist and a bad poet. Cervantes pleads guilty, but then asks if he may offer a defense, in the form of a play, acted out by him and all the prisoners. The "Governor" agrees.
+Cervantes takes out a makeup kit and costume from his trunk, and transforms himself into Alonso Quijano, an old gentleman who has read so many books of chivalry and thought so much about injustice that he has lost his mind and set out as a knight-errant. Quijano renames himself Don Quixote de La Mancha, and goes off to find adventures with his "squire", Sancho Panza. ("Man of La Mancha (I, Don Quixote)")
+Don Quixote warns Sancho that they are always in danger of being attacked by Quixote's mortal enemy, an evil magician known as the Enchanter. Suddenly he spots a windmill, mistakes it for a four-armed giant, attacks it, and receives a beating from the encounter. Quixote decides that he lost the battle because he was never properly knighted. He then mistakes a rundown inn for a castle and orders Sancho to announce their arrival by blowing his bugle.
+Cervantes talks some prisoners into assuming the roles of the inn's serving wench and part-time prostitute Aldonza, and a group of muleteers who are propositioning her. Aldonza fends them off sarcastically ("It's All The Same"), but eventually deigns to accept their leader, Pedro, who pays in advance.
+Don Quixote enters with Sancho, asking for the lord of the castle. The Innkeeper (played by The Governor) humors Don Quixote as best he can. Quixote sees Aldonza and declares that she is his lady, Dulcinea, to whom he has sworn eternal loyalty ("Dulcinea"). Aldonza, used to rough treatment, is first flabbergasted and then annoyed at Quixote's kindness, and is further aggravated when the Muleteers turn Quixote's tender ballad into a mocking serenade.
+Meanwhile, Antonia, Don Quixote's niece, has gone with Quixote's housekeeper to seek advice from the local priest, who realizes that the two women are more concerned with the embarrassment Quixote's madness may bring them than with his actual welfare ("I'm Only Thinking of Him").
+Cervantes chooses "the Duke" to play Dr. Sanson Carrasco, Antonia's fiancé, a man just as cynical and self-centered as the prisoner who is playing him. Carrasco is upset at the idea of marrying into the family of a madman, but the priest convinces Carrasco that it would be a worthy challenge to use his abilities to cure his prospective uncle-in-law. Carrasco and the priest set out to bring Don Quixote back home ("I'm Only Thinking of Him [Reprise]").
+Back at the inn, Sancho delivers a missive from Don Quixote to Aldonza courting her favor and asking for a token of her esteem. Aldonza provides the requested token: an old dishrag. She asks Sancho why he follows Quixote, but he can come up with no explanation other than "I Really Like Him". Alone, Aldonza ponders Quixote's behavior and her inability to laugh at him ("What Do You Want of Me?"). In the courtyard, the muleteers once again taunt Aldonza with a suggestive song ("Little Bird, Little Bird"). Pedro makes arrangements with her for an assignation later.
+The priest and Dr. Carrasco arrive, but cannot reason with Don Quixote. Quixote becomes distracted by a barber who passes by the inn, wearing his shaving basin on his head to ward off the sun's heat ("The Barber's Song"). Quixote threatens the barber with a sword and snatches the basin, declaring …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Man of La Mancha](https://en.wikipedia.org/wiki/Man_of_La_Mancha) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

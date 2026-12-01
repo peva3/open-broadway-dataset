@@ -1,25 +1,257 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6215"
 title: "New Chauve-Souris"
 slug: "new-chauve-souris-1931"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1931-10-21"
-closing_date: null
-preview_date: null
-performances: 29
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Ambassador Theatre"
-  city: "New York"
-  id: "6987"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-10-21"
+  closing: null
+counts:
+  previews: null
+  performances: 29
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "1931-10-21"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Alexei Tcherkassky"
+      person_id: "2792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Boris Romanoff"
+      person_id: "12501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Geoffrey King"
+      person_id: "38206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "George Hayes"
+      person_id: "38875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gordon Weld"
+      person_id: "41368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Helen Kingstead"
+      person_id: "45332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Irina Hicks Antarova"
+      person_id: "48602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "K Moyeensko"
+      person_id: "61656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "M Dolinoff"
+      person_id: "70622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "M Vetchor"
+      person_id: "70847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mary Ault"
+      person_id: "75570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ryaboushinskaya"
+      person_id: "81328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Cortis"
+      person_id: "81359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Diakonova"
+      person_id: "81366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kommissarjevskaya"
+      person_id: "81399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nikitina"
+      person_id: "81414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Poliakova"
+      person_id: "81417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Zotoff"
+      person_id: "82638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nicholas Moyessenko"
+      person_id: "84594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nikita Balieff"
+      person_id: "84837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Norman Duggan"
+      person_id: "85395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Home"
+      person_id: "110869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Whitehead"
+      person_id: "111705"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative: []
+  producers:
+    - role: "producer"
+      name: "Morris Gest"
+      person_id: "81857"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # New Chauve-Souris
@@ -34,16 +266,60 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 29 |
-| Theatre | Ambassador Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Alexei Tcherkassky, Boris Romanoff, Cortis, Diakonova, Geoffrey King, George Hayes, Gordon Weld, Helen Kingstead, Irina Hicks Antarova, K Moyeensko, Kommissarjevskaya, M Dolinoff, M Vetchor, Mary Ault, Nicholas Moyessenko, Nikita Balieff, Nikitina, Norman Duggan, Poliakova, Ryaboushinskaya, William Home, William Whitehead, Zotoff |
+| Performer | William Home |
+| Performer | William Whitehead |
+| Performer | Boris Romanoff |
+| Performer | Alexei Tcherkassky |
+| Performer | Geoffrey King |
+| Performer | George Hayes |
+| Performer | Gordon Weld |
+| Performer | Helen Kingstead |
+| Performer | Irina Hicks Antarova |
+| Performer | K Moyeensko |
+| Performer | M Dolinoff |
+| Performer | M Vetchor |
+| Performer | Mary Ault |
+| Performer | Ryaboushinskaya |
+| Performer | Cortis |
+| Performer | Diakonova |
+| Performer | Kommissarjevskaya |
+| Performer | Nikitina |
+| Performer | Poliakova |
+| Performer | Zotoff |
+| Performer | Nicholas Moyessenko |
+| Performer | Nikita Balieff |
+| Performer | Norman Duggan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -51,25 +327,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Morris Gest |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Nikita Balieff |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

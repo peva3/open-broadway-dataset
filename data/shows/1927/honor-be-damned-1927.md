@@ -1,25 +1,177 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317544"
 title: "Honor Be Damned!"
 slug: "honor-be-damned-1927"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1927-01-26"
-closing_date: null
-preview_date: null
-performances: 45
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-01-26"
+  closing: null
+counts:
+  previews: null
+  performances: 45
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1927-01-26"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Beebe Dawley"
+      performer: "Beatrice Banyard"
+      person_id: "8734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lou Buckley"
+      performer: "Carl Gerard"
+      person_id: "14276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agnes Delrae"
+      performer: "Ethel Grey Terry"
+      person_id: "32046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sammie Stern"
+      performer: "George Cleveland"
+      person_id: "38522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ted McBride"
+      performer: "Harry English"
+      person_id: "43938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew Roby"
+      performer: "Huron L Blyden"
+      person_id: "47820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Connell"
+      performer: "Lizzie McCall"
+      person_id: "68191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Connell"
+      performer: "Ruth King"
+      person_id: "97254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phil McGoveny"
+      performer: "Thomas F Tracey"
+      person_id: "104460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Connell"
+      performer: "Willard Mack"
+      person_id: "110109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Tom Reynolds"
+      performer: "William Courtleigh"
+      person_id: "110434"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Willard Mack"
+      person_id: "110109"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "David Belasco"
+      person_id: "21533"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Honor Be Damned!
@@ -34,8 +186,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 45 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +211,15 @@ sources:
 | Sammie Stern | George Cleveland |
 | Ted McBride | Harry English |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -61,25 +227,58 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Willard Mack |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer (by arrangement with) | David Belasco |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

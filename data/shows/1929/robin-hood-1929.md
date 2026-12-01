@@ -1,25 +1,418 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6913"
 title: "Robin Hood"
 slug: "robin-hood-1929"
+aliases:
+  - "Maid Marian (London title)"
 show_type: "musical"
 production_type: "revival"
-opening_date: "1929-11-18"
-closing_date: null
-preview_date: null
-performances: 31
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Jolson's 59th Street Theatre"
-  city: "New York"
-  id: "7316"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-11-18"
+  closing: null
+counts:
+  previews: null
+  performances: 31
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Jolson's 59th Street Theatre"
+      city: "New York"
+      start: "1929-11-18"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Chorus"
+      performer: "Adele Savage"
+      person_id: "1041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Alfred Deste"
+      person_id: "2915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Bernie Sager"
+      person_id: "9795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Betty Wald"
+      person_id: "10845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Bronek Wrobleski"
+      person_id: "13054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Catherine Kent"
+      person_id: "15401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Will Scarlet"
+      performer: "Charles E Galagher"
+      person_id: "16219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Daniel Medwin"
+      person_id: "21005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Dene Dickens"
+      person_id: "22922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Donald Catlin"
+      person_id: "24199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annabel"
+      performer: "Dorothy Seegar"
+      person_id: "25387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Dorothy Wadleigh"
+      person_id: "25462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Eleanor Gilmore"
+      person_id: "29053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Elizabeth Flannigan"
+      person_id: "29566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Ethel Lynne"
+      person_id: "32109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Evelyn Brown"
+      person_id: "32818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Faye Joffee"
+      person_id: "33556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Florence Lamorer'e"
+      person_id: "34120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Frances Baviello"
+      person_id: "34543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Frances Moore"
+      person_id: "34760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Francesco Yannelli"
+      person_id: "34928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Fritzi Bullard"
+      person_id: "37223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "George Koenig"
+      person_id: "38975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "George Plummer"
+      person_id: "39254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little John"
+      performer: "Greek Evans"
+      person_id: "41867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Harry Knabenshue"
+      person_id: "44133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Helen Etheridge"
+      person_id: "45170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Helen Rae"
+      person_id: "45532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dame Durden"
+      performer: "Ida Brooks Hunt"
+      person_id: "47992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Jack Willard"
+      person_id: "50754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guy of Gisborne"
+      performer: "John Cherry"
+      person_id: "57115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Lillian Wallace"
+      person_id: "67578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Lisette Braddock"
+      person_id: "68080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alan-a-Dale"
+      performer: "Lorna Doone Jackson"
+      person_id: "68683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Louis Diamond"
+      person_id: "69046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Mary Thurman"
+      person_id: "76300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Nell McCormick"
+      person_id: "84224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid Marian"
+      performer: "Olga Steck"
+      person_id: "85801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robin Hood"
+      performer: "Roy Cropper"
+      person_id: "96504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Sally Galbreaith"
+      person_id: "97921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Wee Griffin"
+      person_id: "109639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "William Burbank"
+      person_id: "110313"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff of Nottingham"
+      performer: "William Danforth"
+      person_id: "110467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friar Tuck"
+      performer: "William J McCarthy"
+      person_id: "110924"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "bookwriter/lyricist"
+      name: "Harry B Smith"
+      person_id: "43738"
+    - department: "music"
+      role: "composer (additional music)"
+      name: "Louis Kroll"
+      person_id: "69156"
+    - department: "music"
+      role: "lyricist"
+      name: "Reginald De Koven"
+      person_id: "92032"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Milton Aborn"
+      person_id: "80047"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Robin Hood
@@ -34,8 +427,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 31 |
-| Theatre | Jolson's 59th Street Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Jolson's 59th Street Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +442,40 @@ sources:
 | --- | --- |
 | Alan-a-Dale | Lorna Doone Jackson |
 | Annabel | Dorothy Seegar |
-| Chorus | Adele Savage, Alfred Deste, Bernie Sager, Betty Wald, Bronek Wrobleski, Catherine Kent, Daniel Medwin, Dene Dickens, Donald Catlin, Dorothy Wadleigh, Eleanor Gilmore, Elizabeth Flannigan, Ethel Lynne, Evelyn Brown, Faye Joffee, Florence Lamorer'e, Frances Baviello, Frances Moore, Francesco Yannelli, Fritzi Bullard, George Koenig, George Plummer, Harry Knabenshue, Helen Etheridge, Helen Rae, Jack Willard, Lillian Wallace, Lisette Braddock, Louis Diamond, Mary Thurman, Nell McCormick, Sally Galbreaith, Wee Griffin, William Burbank |
+| Chorus | Adele Savage |
+| Chorus | Betty Wald |
+| Chorus | Wee Griffin |
+| Chorus | William Burbank |
+| Chorus | Bronek Wrobleski |
+| Chorus | Catherine Kent |
+| Chorus | Daniel Medwin |
+| Chorus | Dene Dickens |
+| Chorus | Donald Catlin |
+| Chorus | Dorothy Wadleigh |
+| Chorus | Eleanor Gilmore |
+| Chorus | Alfred Deste |
+| Chorus | Elizabeth Flannigan |
+| Chorus | Ethel Lynne |
+| Chorus | Evelyn Brown |
+| Chorus | Faye Joffee |
+| Chorus | Florence Lamorer'e |
+| Chorus | Frances Baviello |
+| Chorus | Frances Moore |
+| Chorus | Francesco Yannelli |
+| Chorus | Fritzi Bullard |
+| Chorus | George Koenig |
+| Chorus | George Plummer |
+| Chorus | Harry Knabenshue |
+| Chorus | Helen Etheridge |
+| Chorus | Helen Rae |
+| Chorus | Jack Willard |
+| Chorus | Lillian Wallace |
+| Chorus | Lisette Braddock |
+| Chorus | Louis Diamond |
+| Chorus | Mary Thurman |
+| Chorus | Nell McCormick |
+| Chorus | Sally Galbreaith |
+| Chorus | Bernie Sager |
 | Dame Durden | Ida Brooks Hunt |
 | Friar Tuck | William J McCarthy |
 | Guy of Gisborne | John Cherry |
@@ -53,7 +485,11 @@ sources:
 | Sheriff of Nottingham | William Danforth |
 | Will Scarlet | Charles E Galagher |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -69,19 +505,56 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Milton Aborn |
 
-## Data gaps
+## Design
 
-- No preview date recorded.
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,25 +1,160 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318277"
 title: "The Pepper Mill"
 slug: "the-pepper-mill-1937"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1937-01-05"
-closing_date: null
-preview_date: null
-performances: 6
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Chanin Auditorium"
-  city: "New York"
-  id: "7181"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1937-01-05"
+  closing: null
+counts:
+  previews: null
+  performances: 6
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Chanin Auditorium"
+      city: "New York"
+      start: "1937-01-05"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Erica Mann"
+      person_id: "31304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Beck"
+      person_id: "56875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John La Touche"
+      person_id: "57937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lotte Goslar"
+      person_id: "68806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sybille Schloss"
+      person_id: "102491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Therese Giehse"
+      person_id: "104276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Wallace Rooney"
+      person_id: "108848"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Herbert Murril"
+      person_id: "46680"
+    - department: "direction"
+      role: "director"
+      name: "Therese Giehse"
+      person_id: "104276"
+    - department: "design"
+      role: "scenic designer"
+      name: "Anton Refregier"
+      person_id: "6329"
+  producers:
+    - role: "producer (in association with)"
+      name: "Inc. Columbia Artist Theatricals"
+      person_id: "19391"
+    - role: "producer"
+      name: "FC Coppicus"
+      person_id: "33319"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Pepper Mill
@@ -34,16 +169,32 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 6 |
-| Theatre | Chanin Auditorium |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Chanin Auditorium, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Erica Mann, John Beck, John La Touche, Lotte Goslar, Sybille Schloss, Therese Giehse, Wallace Rooney |
+| Performer | Sybille Schloss |
+| Performer | Therese Giehse |
+| Performer | Wallace Rooney |
+| Performer | Erica Mann |
+| Performer | John Beck |
+| Performer | John La Touche |
+| Performer | Lotte Goslar |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -70,25 +221,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | FC Coppicus |
 | producer (in association with) | Inc. Columbia Artist Theatricals |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Ernst Toller |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

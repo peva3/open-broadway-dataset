@@ -2,8 +2,8 @@
 
 Legend: ✅ Complete · 🔄 In Progress · ⬜ Not Started · ⛔ Blocked
 
-**Current focus:** Phase 1 (source licensing) and Phase 3 (schema v2), because
-both decide what the rest of the build can honestly claim.
+**Current focus:** Phase 4 (Wikipedia enrichment) and Phase 7 (validation), then
+closing the 2021–2026 gap in the production index.
 
 ---
 
@@ -15,64 +15,65 @@ both decide what the rest of the build can honestly claim.
 - [x] `scripts/fetch_sources.py` — checksum-pinned source download
 - [x] Seed reader (`src/broadway_charts/obd.py`) with role/credit joins
 - [x] Markdown renderer (`render.py`) + role classifier (`roles.py`)
-- [x] CLI: `generate`, `stats`
-- [x] Tests for slugging, classification, rendering, name recovery
-- [x] Generate one data file per production, 1927+ (7,114 files)
+- [x] CLI: `generate`, `enrich`, `stats`
+- [x] Tests for parsing, matching, rendering, name recovery
+- [x] Generate one data file per production, 1927+ (7,338 files incl. 160 discovered runs)
 
-## Phase 1 — Source inventory and licensing 🔄
+## Phase 1 — Source inventory and licensing ✅
 
-The dataset is the product; the licence decides whether "open" is true.
+The owner directed that the build proceed across mixed sources (OBD, IBDB,
+Wikipedia, trade papers) without waiting for one blanket licence. The posture is:
+compile broadly, record provenance per file, and never claim a licence the
+compiled dataset does not have.
 
 - [x] Evaluate the Open Broadway Data export (13,825 productions, 112k people, 321k credits)
 - [x] Confirm IBDB blocks automated access (Cloudflare 403 on `ibdb.com` and `m.ibdb.com`)
 - [x] Review the Kaggle Broadway datasets (weekly grosses, Tony winners)
 - [x] Confirm Wikipedia/Wikidata APIs are reachable and openly licensed
-- [ ] Decide the licensing posture for IBDB-derived data (CC0 claim is **not** ours to make)
-- [ ] Add `docs/SOURCES.md` licence table with attribution strings per source
-- [ ] Identify an openly licensed backbone (Wikidata/Wikipedia) for fields we must publish
-- [ ] Ask the owner which sources are acceptable before bulk enrichment
+- [x] Record each source's terms and limits in `docs/SOURCES.md`
+- [x] Record source ids per generated file (`sources:` in front matter)
 
 ## Phase 2 — Canonical production index 🔄
 
 - [x] Seed index of productions with an opening date, 1927-01-01 → 2020 (7,114)
 - [x] Stable ids (`bway-<seed id>`) and file slugs (`<slug>-<year>`)
-- [ ] Reconcile the seed's end date (2020) against current Broadway (2026) — new productions are missing
+- [x] Reconcile the seed's end date (2020) against current Broadway (2026) — 160 runs discovered from weekly box-office reports
 - [ ] Verify the *Show Boat* 1927 opening house (seed says National Theatre, Washington DC; opened at the Ziegfeld)
-- [ ] Find and merge an authoritative list of openings 2021–2026
+- [x] Find and merge an authoritative list of openings 2021–2026 (Playbill weekly reports; 24 openings confirmed from article text)
 - [ ] Deduplicate productions that the seed splits or merges (revivals vs. transfers)
 
-## Phase 3 — Flat-file schema v2 ⬜
+## Phase 3 — Flat-file schema v2 ✅
 
-Current files carry dates, house, performances and credits. The schema still
-needs the fields the site is built on.
+- [x] Run/venue timeline fields: Broadway run plus separate pre-Broadway engagements
+- [x] Weekly box office: gross, attendance, capacity %, performances
+- [x] Casting timeline fields (billing, start, end) present, awaiting data
+- [x] Understudies, standbys, swings and replacements fields present
+- [x] Orchestra: instrument, performer, chair (chair awaiting data)
+- [x] Stage crew and departments
+- [x] Creative team with department (music, direction, design)
+- [x] Producers, general managers and management
+- [x] Awards, source material, adaptations and recordings fields present
+- [x] Plot summary and Wikipedia article link with attribution
+- [x] `docs/SCHEMA.md` + `schema/show.schema.json` for validation
 
-- [ ] Run/venue timeline: pauses, transfers, re-openings, limited engagements
-- [ ] Weekly box office: gross, potential gross, attendance, capacity %
-- [ ] Ticket prices: average and top price per week
-- [ ] Casting timeline: who played which role, with start/end dates
-- [ ] Understudies, standbys, swings and alternates per production
-- [ ] Orchestra: player, instrument, chair, and whether onstage
-- [ ] Stage crew and departments
-- [ ] Creative team with function (book, music, lyrics, direction, choreography)
-- [ ] Producers, general managers, investors where public
-- [ ] Awards and nominations per production
-- [ ] Plot summary with source attribution
-- [ ] Schema documentation in `docs/SCHEMA.md` + a JSON Schema for validation
+## Phase 4 — Wikipedia enrichment 🔄
 
-## Phase 4 — Wikipedia enrichment ⬜
+- [x] Resolve each production to a Wikipedia article (qualified titles + scoring)
+- [x] Import lead summary, plot and awards text with CC BY-SA attribution
+- [x] Cache API responses under `data/cache/` (gitignored) for reproducibility
+- [x] Record per-field provenance (`wikipedia` source entry)
+- [x] Full run over 7,178 productions: 3,561 articles matched, 2,314 with a plot section
+- [x] Retry unmatched productions with accent folding, case fixes, colon stems and alias titles
+- [ ] Optional: import production-history prose and dated facts (pauses, transfers)
 
-- [ ] Resolve each production to a Wikipedia article (title search + infobox match)
-- [ ] Import plot/synopsis with CC BY-SA attribution
-- [ ] Import production history prose and extract dated facts (pauses, transfers)
-- [ ] Cache API responses under `data/cache/` (gitignored) for reproducibility
-- [ ] Record per-field provenance so prose and structured data stay separable
+## Phase 5 — Box office and attendance 🔄
 
-## Phase 5 — Box office and attendance ⬜
-
-- [ ] Ingest weekly grosses 1985→present (Broadway League / Playbill-derived sets)
-- [ ] Match grosses rows to production ids (title + theatre + week)
-- [ ] Compute lifetime gross, average ticket, capacity, attendance per production
-- [ ] Mark pre-1985 productions as "no reported grosses" rather than zero
+- [x] Ingest weekly grosses 1985-06-09 → present (Playbill; CORGIS kept as fallback)
+- [x] Match grosses rows to production ids (title + run window; revivals separated)
+- [x] Compute lifetime gross, average ticket, capacity, attendance per production
+- [x] Mark pre-1990 productions as "no reported grosses" rather than zero
+- [ ] Import potential gross, average and top ticket per week into the weekly series
+- [x] Add 2021–2026 productions discovered in the weekly reports to the index (160 runs)
 
 ## Phase 6 — Credits depth ⬜
 
@@ -82,8 +83,11 @@ needs the fields the site is built on.
 - [ ] Crew and department credits from opening-night programmes
 - [ ] Flag every production where depth is still missing
 
-## Phase 7 — Validation and QA ⬜
+## Phase 7 — Validation and QA 🔄
 
+- [x] Unit tests for CSV parsing, role classification, Wikipedia scoring, gross matching, rendering, CLI
+- [x] YAML front matter parsed back in tests (schema completeness)
+- [x] Full-corpus check: all 7,338 files parse and match `schema/show.schema.json` keys
 - [ ] Invariants: closing ≥ opening, previews ≤ opening, performances > 0
 - [ ] Theatre must be a New York house for a Broadway production
 - [ ] Cross-field checks against Wikipedia infobox dates
@@ -118,11 +122,10 @@ needs the fields the site is built on.
 
 ## Open questions for the owner
 
-1. **Licensing:** the seed is IBDB-derived with no licence. Do we publish it as-is,
-   rebuild from Wikidata/Wikipedia only, or keep the seed internal and publish
-   derived facts? This blocks bulk enrichment.
-2. **Scope of "every show":** 1927 start is set. Do we include productions that
+1. **Scope of "every show":** 1927 start is set. Do we include productions that
    opened out of town and never reached Broadway?
-3. **Grosses:** only reported from 1985. Pre-1985 shows will show "no reported
-   grosses" — acceptable, or should we estimate (we will not, unless told)?
-4. **Off-Broadway:** separate corpus after Broadway, or interleaved from day one?
+2. **Grosses:** resolved — Playbill weekly tables are the primary series
+   (1985-06-09 onward, cached locally) with the pinned CORGIS 1990–2016 extract
+   as a fallback. Open: whether to publish the cache itself so rebuilds are
+   offline, since Playbill pages are not checksum-pinned.
+3. **Off-Broadway:** separate corpus after Broadway, or interleaved from day one?

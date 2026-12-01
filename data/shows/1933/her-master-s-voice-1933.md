@@ -1,30 +1,174 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316411"
 title: "Her Master's Voice"
 slug: "her-master-s-voice-1933"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1933-10-23"
-closing_date: null
-preview_date: null
-performances: 224
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1933-10-23"
+  closing: null
+counts:
+  previews: null
+  performances: 224
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1933-10-23"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Martin"
+      performer: "Elizabeth Patterson"
+      person_id: "29712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queena Farrar"
+      performer: "Frances Fuller"
+      person_id: "34634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Craddock"
+      performer: "Francis Pierlot"
+      person_id: "35063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Twilling"
+      performer: "Frederick Perry"
+      person_id: "37014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phoebe"
+      performer: "Josephine Williams"
+      person_id: "60277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Min"
+      performer: "Laura Hope Crews"
+      person_id: "64931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ned Farrar"
+      performer: "Roland Young"
+      person_id: "95531"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Clare Kummer"
+      person_id: "18577"
+    - department: "direction"
+      role: "director (staging)"
+      name: "C Worthington Miner"
+      person_id: "13876"
+    - department: "design"
+      role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+  crew:
+    - role: "stage manager"
+      name: "Paul Porter"
+      person_id: "87919"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Her Master's Voice (play)"
+  url: "https://en.wikipedia.org/wiki/Her_Master%27s_Voice_%28play%29"
+  pageid: 40681659
+  match_score: 13
+  summary: "Her Master's Voice was a 1933 Broadway two act comedy written by Clare Kummer, \nproduced by Max Gordon and staged by C. Worthington Miner with scenic design created by Raymond Sovey. Roland Young, who played Ned Farrar, was Clare Kummer's son-in-law at the time. The play ran for 224 performances from October 23, 1933 to May 1934 at the Plymouth Theatre.\nThe play was included in Burns Mantle's The Best Plays of 1933-1934."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Her Master's Voice
 
 *Original play · opened 23 October 1933 at the Plymouth Theatre, New York*
+
+## Summary
+
+Her Master's Voice was a 1933 Broadway two act comedy written by Clare Kummer, 
+produced by Max Gordon and staged by C. Worthington Miner with scenic design created by Raymond Sovey. Roland Young, who played Ned Farrar, was Clare Kummer's son-in-law at the time. The play ran for 224 performances from October 23, 1933 to May 1934 at the Plymouth Theatre.
+The play was included in Burns Mantle's The Best Plays of 1933-1934.
 
 ## Run
 
@@ -34,8 +178,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 224 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,7 +199,11 @@ sources:
 | Phoebe | Josephine Williams |
 | Queena Farrar | Frances Fuller |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -84,24 +238,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Paul Porter |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | theatre owner / operator | Plymouth Theatre Corporation |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Her Master's Voice (play)](https://en.wikipedia.org/wiki/Her_Master%27s_Voice_%28play%29) (CC BY-SA).

@@ -1,25 +1,195 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2642"
 title: "Man in the Moon"
 slug: "man-in-the-moon-1963"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1963-04-11"
-closing_date: "1963-04-21"
-preview_date: null
-performances: 7
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Biltmore Theatre"
-  city: "New York"
-  id: "5199"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1963-04-11"
+  closing: "1963-04-21"
+counts:
+  previews: null
+  performances: 7
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Biltmore Theatre"
+      city: "New York"
+      start: "1963-04-11"
+      end: "1963-04-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Bil Baird"
+      person_id: "11019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bil Baird's Marionettes"
+      person_id: "11020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bob Brown"
+      person_id: "11945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carl Harms"
+      person_id: "14291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Cora Baird"
+      person_id: "19673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eric Carlson"
+      person_id: "31126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Frank Sullivan"
+      person_id: "35994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Franz Fazakas"
+      person_id: "36247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "George Baird"
+      person_id: "38329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gerald Friedman"
+      person_id: "39871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mike King"
+      person_id: "79607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rose Marie Jun"
+      person_id: "96175"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Alvy West"
+      person_id: "4121"
+    - department: "music"
+      role: "composer"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "music"
+      role: "lyricist"
+      name: "Sheldon Harnick"
+      person_id: "99680"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Gerald Freedman"
+      person_id: "39870"
+  producers:
+    - role: "producer"
+      name: "Joseph Harris"
+      person_id: "59656"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Man in the Moon
@@ -34,16 +204,37 @@ sources:
 | Previewed from | — |
 | Closed | 1963-04-21 |
 | Performances | 7 |
-| Theatre | Biltmore Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Biltmore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Bil Baird, Bil Baird's Marionettes, Bob Brown, Carl Harms, Cora Baird, Eric Carlson, Frank Sullivan, Franz Fazakas, George Baird, Gerald Friedman, Mike King, Rose Marie Jun |
+| Performer | Bil Baird |
+| Performer | Bil Baird's Marionettes |
+| Performer | Bob Brown |
+| Performer | Carl Harms |
+| Performer | Cora Baird |
+| Performer | Eric Carlson |
+| Performer | Frank Sullivan |
+| Performer | Franz Fazakas |
+| Performer | George Baird |
+| Performer | Gerald Friedman |
+| Performer | Mike King |
+| Performer | Rose Marie Jun |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -59,11 +250,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Gerald Freedman |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Joseph Harris |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -71,18 +274,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | bookwriter | Arthur Burns |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

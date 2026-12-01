@@ -1,25 +1,195 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316378"
 title: "Without Warning"
 slug: "without-warning-1937"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1937-05-01"
-closing_date: null
-preview_date: null
-performances: 17
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "National Theatre"
-  city: "New York"
-  id: "7050"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1937-05-01"
+  closing: null
+counts:
+  previews: null
+  performances: 17
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1937-05-01"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Private of the Guard"
+      performer: "Carl Carr"
+      person_id: "14241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally"
+      performer: "Claire Carleton"
+      person_id: "18331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private of the Guard"
+      performer: "DAVID RUBIN"
+      person_id: "20402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Matthews"
+      performer: "Donald Dillaway"
+      person_id: "24223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Pratt"
+      performer: "Edward Craven"
+      person_id: "27792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private of the Guard"
+      performer: "Frank Ellis"
+      person_id: "35431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Hackett"
+      performer: "Franklyn Fox"
+      person_id: "36218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Ferris"
+      performer: "Harold Waldridge"
+      person_id: "43466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Brooks"
+      performer: "J Arthur Young"
+      person_id: "49259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Rodgers"
+      performer: "Jack Roseleigh"
+      person_id: "50615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private of the Guard"
+      performer: "Lee Worth"
+      person_id: "65773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Jevries"
+      performer: "Philip Ober"
+      person_id: "89808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal Sanger"
+      performer: "Russell Morrison"
+      person_id: "96982"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "John Hayden"
+      person_id: "57677"
+    - department: "design"
+      role: "scenic designer"
+      name: "Nat Karson"
+      person_id: "83728"
+  producers:
+    - role: "producer"
+      name: "A L Jones"
+      person_id: "254"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Without Warning
@@ -34,8 +204,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 17 |
-| Theatre | National Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | National Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,11 +224,22 @@ sources:
 | Lieutenant Matthews | Donald Dillaway |
 | Mr. Jevries | Philip Ober |
 | Private Ferris | Harold Waldridge |
+| Private of the Guard | Carl Carr |
+| Private of the Guard | DAVID RUBIN |
+| Private of the Guard | Frank Ellis |
+| Private of the Guard | Lee Worth |
 | Private Pratt | Edward Craven |
-| Private of the Guard | Carl Carr, DAVID RUBIN, Frank Ellis, Lee Worth |
 | Sally | Claire Carleton |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -72,25 +259,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | A L Jones |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Ralph Spencer Zink |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,346 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330704"
 title: "The Glass Menagerie"
 slug: "the-glass-menagerie-2013"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2013-09-26"
-closing_date: "2014-02-23"
-preview_date: null
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2013-09-26"
+  closing: "2014-02-23"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "2013-09-26"
+      end: "2014-02-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "The Gentleman Caller"
+      performer: "Brian J Smith"
+      person_id: "12880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Daughter"
+      performer: "Celia Keenan Bolger"
+      person_id: "15725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mother"
+      performer: "Cherry Jones"
+      person_id: "17485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mother"
+      performer: "Karen MacDonald"
+      person_id: "61812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Daughter"
+      performer: "Kathleen Littlefield"
+      person_id: "62507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Son"
+      performer: "Nick Rehberger"
+      person_id: "84703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Son"
+      performer: "Zachary Quinto"
+      person_id: "112481"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (original music)"
+      name: "Nico Muhly"
+      person_id: "84745"
+    - department: "direction"
+      role: "associate director"
+      name: "Benjamin Shaw"
+      person_id: "9444"
+    - department: "direction"
+      role: "director"
+      name: "John Tiffany"
+      person_id: "58679"
+    - department: "direction"
+      role: "choreographer (movement director)"
+      name: "Steven Hoggett"
+      person_id: "101660"
+    - department: "design"
+      role: "scenic designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Carolyn Wong"
+      person_id: "15072"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "sound designer"
+      name: "Clive Goodwin"
+      person_id: "19186"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Danny Erdberg"
+      person_id: "21166"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Mary Hurd"
+      person_id: "75891"
+    - department: "design"
+      role: "lighting designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "hair designer"
+      name: "Rachel Padula Shufelt"
+      person_id: "90862"
+  producers:
+    - role: "producer (original)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Lucky VIII"
+      person_id: "69989"
+    - role: "associate producer"
+      name: "Maximilian Traber"
+      person_id: "77461"
+  crew:
+    - role: "stage manager"
+      name: "Chris De+Camillis"
+      person_id: "17695"
+    - role: "production stage manager"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2013-09-08"
+  last_week: "2014-02-23"
+  weeks: 25
+  total_gross: 14107163
+  total_attendance: 133868
+  total_performances: 173
+  average_ticket: 105.38
+  average_capacity_pct: 87.3
+  best_week: "2013-10-27"
+  best_week_gross: 734661
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2013-09-08"
+      gross: 318952
+      attendance: 3847
+      capacity_pct: 82.41
+      performances: 0
+    - week: "2013-09-15"
+      gross: 465685
+      attendance: 5684
+      capacity_pct: 91.32
+      performances: 0
+    - week: "2013-09-22"
+      gross: 424420
+      attendance: 4829
+      capacity_pct: 88.67
+      performances: 0
+    - week: "2013-09-29"
+      gross: 511429
+      attendance: 5892
+      capacity_pct: 94.67
+      performances: 5
+    - week: "2013-10-06"
+      gross: 641797
+      attendance: 6162
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2013-10-13"
+      gross: 724363
+      attendance: 6327
+      capacity_pct: 101.66
+      performances: 8
+    - week: "2013-10-20"
+      gross: 722255
+      attendance: 6299
+      capacity_pct: 101.21
+      performances: 8
+    - week: "2013-10-27"
+      gross: 734661
+      attendance: 6305
+      capacity_pct: 101.3
+      performances: 8
+    - week: "2013-11-03"
+      gross: 633519
+      attendance: 5445
+      capacity_pct: 87.48
+      performances: 8
+    - week: "2013-11-10"
+      gross: 674956
+      attendance: 5575
+      capacity_pct: 89.57
+      performances: 8
+    - week: "2013-11-17"
+      gross: 626521
+      attendance: 5313
+      capacity_pct: 85.36
+      performances: 8
+    - week: "2013-11-24"
+      gross: 561563
+      attendance: 4961
+      capacity_pct: 79.71
+      performances: 8
+    - week: "2013-12-01"
+      gross: 611444
+      attendance: 5225
+      capacity_pct: 83.95
+      performances: 8
+    - week: "2013-12-08"
+      gross: 521121
+      attendance: 4517
+      capacity_pct: 72.57
+      performances: 8
+    - week: "2013-12-15"
+      gross: 504266
+      attendance: 4460
+      capacity_pct: 71.66
+      performances: 8
+    - week: "2013-12-22"
+      gross: 504049
+      attendance: 4379
+      capacity_pct: 70.36
+      performances: 8
+    - week: "2013-12-29"
+      gross: 660124
+      attendance: 5515
+      capacity_pct: 88.61
+      performances: 8
+    - week: "2014-01-05"
+      gross: 542803
+      attendance: 4835
+      capacity_pct: 77.68
+      performances: 8
+    - week: "2014-01-12"
+      gross: 537792
+      attendance: 5328
+      capacity_pct: 85.6
+      performances: 8
+    - week: "2014-01-19"
+      gross: 563227
+      attendance: 5608
+      capacity_pct: 90.1
+      performances: 8
+    - week: "2014-01-26"
+      gross: 509628
+      attendance: 5442
+      capacity_pct: 87.44
+      performances: 8
+    - week: "2014-02-02"
+      gross: 462224
+      attendance: 5246
+      capacity_pct: 84.29
+      performances: 8
+    - week: "2014-02-09"
+      gross: 466556
+      attendance: 5017
+      capacity_pct: 80.61
+      performances: 8
+    - week: "2014-02-16"
+      gross: 531602
+      attendance: 5520
+      capacity_pct: 88.69
+      performances: 8
+    - week: "2014-02-23"
+      gross: 652206
+      attendance: 6137
+      capacity_pct: 98.6
+      performances: 8
+wikipedia:
+  title: "The Glass Menagerie"
+  url: "https://en.wikipedia.org/wiki/The_Glass_Menagerie"
+  pageid: 407775
+  match_score: 7
+  summary: "The Glass Menagerie is a memory play by Tennessee Williams that premiered in 1944 and made him famous. The play has strong autobiographical elements, featuring characters based on its author, his histrionic mother, and his mentally fragile sister. In writing the play, Williams drew on an earlier short story, as well as a screenplay he had written under the title of The Gentleman Caller.\nThe play premiered in Chicago on 26 December 1944. After a shaky start, it was championed by Chicago critics Ashton Stevens and Claudia Cassidy, whose enthusiasm helped build audiences so the producers could move the play to Broadway where it won the New York Drama Critics' Circle Award in 1945. The Glass Menagerie was Williams's first successful play; he went on to become one of America's most highly regarded playwrights."
+  plot: "The play is introduced to the audience by Tom, the narrator and protagonist, as a memory play based on his recollection of his mother Amanda and his sister Laura. Because the play is based on memory, Tom cautions the audience that what they see may not be precisely what happened.\nAmanda Wingfield, a faded Southern belle of middle age, shares a dingy St. Louis apartment with her son Tom, in his early 20s, and his slightly older sister, Laura. Although she is a survivor and a pragmatist, Amanda yearns for the comforts and admiration she remembers from her days as a fêted debutante. She worries especially about the future of her daughter Laura, a young woman with a limp caused by a childhood illness, possibly polio, and a tremulous insecurity about the outside world. Tom works in a shoe warehouse doing his best to support the family. He chafes under the banality and boredom of everyday life and struggles to write, while spending much of his spare time going to the movies — or so he says — at all hours of the night.\nAmanda is obsessed with finding a suitor — or, as she puts it, a \"gentleman caller\" — for Laura, whose crippling shyness and anxiety led her to drop out of both high school and a subsequent secretarial course and who spends much of her time polishing and arranging her collection of little glass animals. Pressured by his mother to help find a caller for Laura, Tom invites Jim, an acquaintance from work, home for dinner.\nThe delighted Amanda spruces up the apartment, prepares a special dinner, and converses coquettishly with Jim, almost reliving her youth when she had an abundance of suitors calling on her. Laura discovers that Jim is the boy she was attracted to in high school and has often thought of since, though the relationship between the shy Laura and the \"most likely to succeed\" Jim was never more than a distant, teasing acquaintanceship. Initially, Laura is so overcome by shyness that she is unable to join the others at dinner, and she claims to be ill. After dinner, however, Jim and Laura are left alone by candlelight in the living room, waiting for the electricity to be restored. (Tom has not paid the power bill, which hints to the audience that he is banking the bill money and preparing to leave the household.) \nAs the evening progresses, Jim recognizes Laura's feelings of inferiority and encourages her to think better of herself. He and Laura share a quiet dance, in which he accidentally brushes against her glass menagerie, knocking a glass unicorn to the floor and breaking off its horn. Jim then compliments Laura and kisses her. After Jim tells Laura that he is engaged to be married, Laura asks him to take the broken unicorn as a gift, and he then leaves. When Amanda learns that Jim is to be married, she turns her anger upon Tom and cruelly lashes out at him, although Tom did not know that Jim was engaged. Tom seems quite surprised by this, and it is possible that Jim was only making up the story of the engagement, as he felt that the family was trying to set him up with Laura and he had no romantic interest in her.\nThe play concludes with Tom saying that he left home soon afterward and never returned. He then bids farewell to his mother and sister and asks Laura to blow out the candles."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Glass Menagerie
 
 *Revival play · opened 26 September 2013 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+The Glass Menagerie is a memory play by Tennessee Williams that premiered in 1944 and made him famous. The play has strong autobiographical elements, featuring characters based on its author, his histrionic mother, and his mentally fragile sister. In writing the play, Williams drew on an earlier short story, as well as a screenplay he had written under the title of The Gentleman Caller.
+The play premiered in Chicago on 26 December 1944. After a shaky start, it was championed by Chicago critics Ashton Stevens and Claudia Cassidy, whose enthusiasm helped build audiences so the producers could move the play to Broadway where it won the New York Drama Critics' Circle Award in 1945. The Glass Menagerie was Williams's first successful play; he went on to become one of America's most highly regarded playwrights.
 
 ## Run
 
@@ -34,19 +350,32 @@ sources:
 | Previewed from | — |
 | Closed | 2014-02-23 |
 | Performances | unknown |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| The Daughter | Celia Keenan Bolger, Kathleen Littlefield |
+| The Daughter | Celia Keenan Bolger |
+| The Daughter | Kathleen Littlefield |
 | The Gentleman Caller | Brian J Smith |
-| The Mother | Cherry Jones, Karen MacDonald |
-| The Son | Nick Rehberger, Zachary Quinto |
+| The Mother | Cherry Jones |
+| The Mother | Karen MacDonald |
+| The Son | Zachary Quinto |
+| The Son | Nick Rehberger |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -97,6 +426,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Steven Zweigbaum |
 | stage manager | Chris De+Camillis |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -106,18 +439,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Hudson Theatrical Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 25 |
+| First report | 2013-09-08 |
+| Last report | 2014-02-23 |
+| Total gross | $14,107,163 |
+| Paid attendance | 133,868 |
+| Reported performances | 173 |
+| Average ticket | $105.38 |
+| Average capacity | 87.3% |
+| Best week | 2013-10-27 · $734,661 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is introduced to the audience by Tom, the narrator and protagonist, as a memory play based on his recollection of his mother Amanda and his sister Laura. Because the play is based on memory, Tom cautions the audience that what they see may not be precisely what happened.
+Amanda Wingfield, a faded Southern belle of middle age, shares a dingy St. Louis apartment with her son Tom, in his early 20s, and his slightly older sister, Laura. Although she is a survivor and a pragmatist, Amanda yearns for the comforts and admiration she remembers from her days as a fêted debutante. She worries especially about the future of her daughter Laura, a young woman with a limp caused by a childhood illness, possibly polio, and a tremulous insecurity about the outside world. Tom works in a shoe warehouse doing his best to support the family. He chafes under the banality and boredom of everyday life and struggles to write, while spending much of his spare time going to the movies — or so he says — at all hours of the night.
+Amanda is obsessed with finding a suitor — or, as she puts it, a "gentleman caller" — for Laura, whose crippling shyness and anxiety led her to drop out of both high school and a subsequent secretarial course and who spends much of her time polishing and arranging her collection of little glass animals. Pressured by his mother to help find a caller for Laura, Tom invites Jim, an acquaintance from work, home for dinner.
+The delighted Amanda spruces up the apartment, prepares a special dinner, and converses coquettishly with Jim, almost reliving her youth when she had an abundance of suitors calling on her. Laura discovers that Jim is the boy she was attracted to in high school and has often thought of since, though the relationship between the shy Laura and the "most likely to succeed" Jim was never more than a distant, teasing acquaintanceship. Initially, Laura is so overcome by shyness that she is unable to join the others at dinner, and she claims to be ill. After dinner, however, Jim and Laura are left alone by candlelight in the living room, waiting for the electricity to be restored. (Tom has not paid the power bill, which hints to the audience that he is banking the bill money and preparing to leave the household.) 
+As the evening progresses, Jim recognizes Laura's feelings of inferiority and encourages her to think better of herself. He and Laura share a quiet dance, in which he accidentally brushes against her glass menagerie, knocking a glass unicorn to the floor and breaking off its horn. Jim then compliments Laura and kisses her. After Jim tells Laura that he is engaged to be married, Laura asks him to take the broken unicorn as a gift, and he then leaves. When Amanda learns that Jim is to be married, she turns her anger upon Tom and cruelly lashes out at him, although Tom did not know that Jim was engaged. Tom seems quite surprised by this, and it is possible that Jim was only making up the story of the engagement, as he felt that the family was trying to set him up with Laura and he had no romantic interest in her.
+The play concludes with Tom saying that he left home soon afterward and never returned. He then bids farewell to his mother and sister and asks Laura to blow out the candles.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Glass Menagerie](https://en.wikipedia.org/wiki/The_Glass_Menagerie) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

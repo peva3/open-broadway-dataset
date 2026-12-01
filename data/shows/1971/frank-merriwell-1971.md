@@ -1,25 +1,246 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2743"
 title: "Frank Merriwell"
 slug: "frank-merriwell-1971"
+aliases:
+  - "Frank Merriwell, or, Honor Challenged"
 show_type: "musical"
 production_type: "original"
-opening_date: "1971-04-24"
-closing_date: "1971-04-24"
-preview_date: null
-performances: 1
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1971-04-24"
+  closing: "1971-04-24"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "1971-04-24"
+      end: "1971-04-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Manuel"
+      performer: "Bill Hinnant"
+      person_id: "11155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Una Marle"
+      performer: "Ellie Smith"
+      person_id: "30041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tad Jones"
+      performer: "Gary Keith Stevens"
+      person_id: "37723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tad Jones"
+      performer: "Gary Stevens"
+      person_id: "37773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clyde"
+      performer: "J J Jepson"
+      person_id: "49537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clyde"
+      performer: "JJ Jepson"
+      person_id: "49931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esther Carmichael"
+      performer: "Jennifer Williams"
+      person_id: "54629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Merriwell"
+      performer: "Larry Ellis"
+      person_id: "64686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ned"
+      performer: "Larry Ross"
+      person_id: "64789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inza Burrage"
+      performer: "Linda Donovan"
+      person_id: "67736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Snodd"
+      performer: "Liz Sheridan"
+      person_id: "68144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snella Jean"
+      performer: "Lori Cesar"
+      person_id: "68639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belinda Bell Snodd"
+      performer: "Neva Small"
+      person_id: "84463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bart Hodge"
+      performer: "Peter Shawn"
+      person_id: "89430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Burrage"
+      performer: "Thomas Ruisinger"
+      person_id: "104733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hugh"
+      performer: "Walter Bobbie"
+      person_id: "108942"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Arnold Goland"
+      person_id: "6709"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Jack Holmes"
+      person_id: "50338"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Bonnie Ano"
+      person_id: "12387"
+    - department: "direction"
+      role: "director"
+      name: "Neal Kenyon"
+      person_id: "84015"
+    - department: "design"
+      role: "lighting designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tom John"
+      person_id: "105457"
+  producers:
+    - role: "associate producer"
+      name: "Aaron Ziegelman"
+      person_id: "511"
+    - role: "producer (in association with)"
+      name: "Nate Friedman"
+      person_id: "83887"
+    - role: "producer (in association with)"
+      name: "Nathan Friedman"
+      person_id: "83918"
+    - role: "producer"
+      name: "Sandy Farber"
+      person_id: "98542"
+  crew:
+    - role: "production stage manager"
+      name: "Don Lamb"
+      person_id: "24017"
+    - role: "stage manager"
+      name: "James Bernardi"
+      person_id: "51218"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Frank Merriwell
@@ -34,8 +255,14 @@ sources:
 | Previewed from | — |
 | Closed | 1971-04-24 |
 | Performances | 1 |
-| Theatre | Longacre Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +270,8 @@ sources:
 | --- | --- |
 | Bart Hodge | Peter Shawn |
 | Belinda Bell Snodd | Neva Small |
-| Clyde | J J Jepson, JJ Jepson |
+| Clyde | J J Jepson |
+| Clyde | JJ Jepson |
 | Esther Carmichael | Jennifer Williams |
 | Frank Merriwell | Larry Ellis |
 | Hugh | Walter Bobbie |
@@ -53,10 +281,15 @@ sources:
 | Ned | Larry Ross |
 | Professor Burrage | Thomas Ruisinger |
 | Snella Jean | Lori Cesar |
-| Tad Jones | Gary Keith Stevens, Gary Stevens |
+| Tad Jones | Gary Keith Stevens |
+| Tad Jones | Gary Stevens |
 | Una Marle | Ellie Smith |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -97,6 +330,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Don Lamb |
 | stage manager | James Bernardi |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -105,17 +342,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production coordinator | Don Eckstein |
 | source material (based on novel) | Burt L Standish |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

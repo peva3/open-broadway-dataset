@@ -1,30 +1,165 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321442"
 title: "Andorra"
 slug: "andorra-1963"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1963-02-09"
-closing_date: "1963-02-16"
-preview_date: null
-performances: 9
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Biltmore Theatre"
-  city: "New York"
-  id: "5199"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1963-02-09"
+  closing: "1963-02-16"
+counts:
+  previews: null
+  performances: 9
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Biltmore Theatre"
+      city: "New York"
+      start: "1963-02-09"
+      end: "1963-02-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Clifton James"
+      person_id: "19130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Horst Buchholz"
+      person_id: "47317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Hugh Griffith"
+      person_id: "47670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Irene Dailey"
+      person_id: "48422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lou Antonio"
+      person_id: "68867"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Louis Applebaum"
+      person_id: "68985"
+    - department: "direction"
+      role: "director"
+      name: "Michael Langham"
+      person_id: "78877"
+    - department: "design"
+      role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "costume designer"
+      name: "Ray Diffen"
+      person_id: "91501"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+  crew:
+    - role: "production stage manager"
+      name: "Charles Forsythe"
+      person_id: "16294"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Andorra (play)"
+  url: "https://en.wikipedia.org/wiki/Andorra_%28play%29"
+  pageid: 2780641
+  match_score: 8
+  summary: "Andorra is a play written by the Swiss dramatist  Max Frisch in 1961.  The original text came from a prose sketch Frisch had written in his diary titled Der andorranische Jude (The Andorran Jew). The Andorra in Frisch's play is fictional and not intended to be a representation of the real Andorra located between France and Spain. Frisch has stated that the title Andorra had only been intended as a working title but later liked using the term \"Andorrans\" so much he kept it.\nIn Germany, Andorra remains one of the best known of Frisch's plays."
+  plot: "Andri is a young man who has been raised by the Teacher (der Lehrer) and the Mother (die Mutter) as their Jewish adopted son alongside their daughter Barblin; the Teacher claims to have rescued Andri from the antisemitic Blacks (die Schwarzen) in the neighbouring country. Apart from Andri and Barblin, the other characters are referred to by their occupations or roles (though most do have names). After some of twelve scenes (which are called Bilder, meaning \"pictures\"), characters come forth to a witness box and talk about Andri's death in the past tense (each additional scene is denoted Vordergrund, which means \"foreground\"). In this way, information about Andri's parentage and fate is gradually revealed. Each townsperson attempts to rationalise their involvement in Andri's death; only the Priest (der Pater) is willing to accept any guilt. Every character alive at the end of the play makes such a statement, except for Barblin, the Mother, and the non-speaking characters.\nAt the beginning of the play, Andri is engaged to Barblin. The Soldier (der Soldat) is interested in her sexually, but she strongly dislikes him. The townspeople hold antisemitic views, and there are rumours of a coming invasion by the Blacks. The Teacher sells land to the Landlord (der Wirt) so that he can pay the Carpenter (der Tischler) to take on Andri as an apprentice. However, Andri is later dismissed from his apprenticeship when the Carpenter thinks that Andri has made a poor-quality chair, which was in fact made by the Journeyman (der Geselle), who does not admit to it. The Carpenter instead employs Andri as a salesman.\nThe Doctor (der Doktor) makes antisemitic remarks in front of Andri, unaware that Andri believes that he is Jewish. Andri tells the Teacher and the Mother that he and Barblin want to marry, and that they have been in love since childhood. The Teacher forbids the marriage without giving a reason; Andri thinks that it is because he is Jewish. The Teacher says (in an aside) that Andri is in fact his biological son. He tries to tell Andri this, but Andri has embraced his Jewishness and refuses to listen. At the same time, the Soldier rapes Barblin; Andri discovers this fact later.\nThe Mother, believing Andri to be a Jew, asks the Priest to speak to Andri to help him accept his Jewishness. The Señora (die Senora) then arrives in town; the townspeople are prejudiced against her because she is a foreigner. She helps Andri after he is assaulted by the Soldier. It is revealed that the Señora is Andri's real mother, but she leaves the town without telling Andri this (she gives Andri a ring). The Mother learns the truth about Andri's parentage, and the Teacher asks the Priest to explain the truth to Andri. Andri is not at all receptive and believes his fate to be sealed. The Señora is killed after a stone is thrown at her, and the Landlord claims that Andri is responsible (it is heavily implied that the Landlord killed her).\nThe Blacks invade, and the Soldier defects and joins them. The townspeople search for Andri, believing him to be a murderer; Andri hides outside, where the Teacher tries to persuade him of the truth, and then inside the Teacher's house with Barblin. Andri confronts Barblin about her relationship with the Soldier, and tells her to kiss him; he is not acting rationally at this point. The Soldier enters the house and arrests Andri.\nThe Blacks conduct a \"Jew-Show\" (die Judenschau) in the town square, led by the \"Jew-Inspector\" (der Judenschauer), to find the Señora's killer. This is shown to be a show trial; despite Barblin and the Mother's attempts to disrupt the process, the other townspeople co-operate. Andri does not defend himself, and is killed by soldiers, who are impelled to cut off his finger to take the Señora's ring. Afterwards, the Teacher hangs himself. Barblin has her head shaved (earlier in the play, the Blacks are rumoured to do this to the wives of Jews) and goes mad. She does not fully accept that Andri has …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Andorra
 
 *Original play · opened 09 February 1963 at the Biltmore Theatre, New York*
+
+## Summary
+
+Andorra is a play written by the Swiss dramatist  Max Frisch in 1961.  The original text came from a prose sketch Frisch had written in his diary titled Der andorranische Jude (The Andorran Jew). The Andorra in Frisch's play is fictional and not intended to be a representation of the real Andorra located between France and Spain. Frisch has stated that the title Andorra had only been intended as a working title but later liked using the term "Andorrans" so much he kept it.
+In Germany, Andorra remains one of the best known of Frisch's plays.
 
 ## Run
 
@@ -34,16 +169,30 @@ sources:
 | Previewed from | — |
 | Closed | 1963-02-16 |
 | Performances | 9 |
-| Theatre | Biltmore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Biltmore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Clifton James, Horst Buchholz, Hugh Griffith, Irene Dailey, Lou Antonio |
+| Performer | Clifton James |
+| Performer | Horst Buchholz |
+| Performer | Hugh Griffith |
+| Performer | Irene Dailey |
+| Performer | Lou Antonio |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -77,17 +226,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Charles Forsythe |
 
-## Data gaps
+## Orchestra
 
-- No preview date recorded.
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Andri is a young man who has been raised by the Teacher (der Lehrer) and the Mother (die Mutter) as their Jewish adopted son alongside their daughter Barblin; the Teacher claims to have rescued Andri from the antisemitic Blacks (die Schwarzen) in the neighbouring country. Apart from Andri and Barblin, the other characters are referred to by their occupations or roles (though most do have names). After some of twelve scenes (which are called Bilder, meaning "pictures"), characters come forth to a witness box and talk about Andri's death in the past tense (each additional scene is denoted Vordergrund, which means "foreground"). In this way, information about Andri's parentage and fate is gradually revealed. Each townsperson attempts to rationalise their involvement in Andri's death; only the Priest (der Pater) is willing to accept any guilt. Every character alive at the end of the play makes such a statement, except for Barblin, the Mother, and the non-speaking characters.
+At the beginning of the play, Andri is engaged to Barblin. The Soldier (der Soldat) is interested in her sexually, but she strongly dislikes him. The townspeople hold antisemitic views, and there are rumours of a coming invasion by the Blacks. The Teacher sells land to the Landlord (der Wirt) so that he can pay the Carpenter (der Tischler) to take on Andri as an apprentice. However, Andri is later dismissed from his apprenticeship when the Carpenter thinks that Andri has made a poor-quality chair, which was in fact made by the Journeyman (der Geselle), who does not admit to it. The Carpenter instead employs Andri as a salesman.
+The Doctor (der Doktor) makes antisemitic remarks in front of Andri, unaware that Andri believes that he is Jewish. Andri tells the Teacher and the Mother that he and Barblin want to marry, and that they have been in love since childhood. The Teacher forbids the marriage without giving a reason; Andri thinks that it is because he is Jewish. The Teacher says (in an aside) that Andri is in fact his biological son. He tries to tell Andri this, but Andri has embraced his Jewishness and refuses to listen. At the same time, the Soldier rapes Barblin; Andri discovers this fact later.
+The Mother, believing Andri to be a Jew, asks the Priest to speak to Andri to help him accept his Jewishness. The Señora (die Senora) then arrives in town; the townspeople are prejudiced against her because she is a foreigner. She helps Andri after he is assaulted by the Soldier. It is revealed that the Señora is Andri's real mother, but she leaves the town without telling Andri this (she gives Andri a ring). The Mother learns the truth about Andri's parentage, and the Teacher asks the Priest to explain the truth to Andri. Andri is not at all receptive and believes his fate to be sealed. The Señora is killed after a stone is thrown at her, and the Landlord claims that Andri is responsible (it is heavily implied that the Landlord killed her).
+The Blacks invade, and the Soldier defects and joins them. The townspeople search for Andri, believing him to be a murderer; Andri hides outside, where the Teacher tries to persuade him of the truth, and then inside the Teacher's house with Barblin. Andri confronts Barblin about her relationship with the Soldier, and tells her to kiss him; he is not acting rationally at this point. The Soldier enters the house and arrests Andri.
+The Blacks conduct a "Jew-Show" (die Judenschau) in the town square, led by the "Jew-Inspector" (der Judenschauer), to find the Señora's killer. This is shown to be a show trial; despite Barblin and the Mother's attempts to disrupt the process, the other townspeople co-operate. Andri does not defend himself, and is killed by soldiers, who are impelled to cut off his finger to take the Señora's ring. Afterwards, the Teacher hangs himself. Barblin has her head shaved (earlier in the play, the Blacks are rumoured to do this to the wives of Jews) and goes mad. She does not fully accept that Andri has …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Andorra (play)](https://en.wikipedia.org/wiki/Andorra_%28play%29) (CC BY-SA).

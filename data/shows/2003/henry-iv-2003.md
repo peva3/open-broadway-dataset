@@ -1,25 +1,479 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311568"
 title: "Henry IV"
 slug: "henry-iv-2003"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2003-11-20"
-closing_date: "2004-01-18"
-preview_date: null
-performances: 58
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2003-11-20"
+  closing: "2004-01-18"
+counts:
+  previews: null
+  performances: 58
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "2003-11-20"
+      end: "2004-01-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Francis"
+      performer: "Aaron Krohn"
+      person_id: "486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Albert Jones"
+      person_id: "2130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Mortimer"
+      performer: "Anastasia Barzee"
+      person_id: "4482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Percy"
+      performer: "Audra McDonald"
+      person_id: "7581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Baylen Thomas"
+      person_id: "8704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas Percy"
+      performer: "Byron Jennings"
+      person_id: "13638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Douglas"
+      performer: "C J Wilson"
+      person_id: "13770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Christine Marie Brown"
+      person_id: "17947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Corey Stoll"
+      person_id: "19754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Owen Glendower"
+      performer: "Dakin Matthews"
+      person_id: "20504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mistress Quickly"
+      performer: "Dana Ivey"
+      person_id: "20792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Daniel Stewart Sherman"
+      person_id: "21068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pistol"
+      performer: "David Manis"
+      person_id: "22029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Percy"
+      performer: "Ethan Hawke"
+      person_id: "31914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doll Tearsheet"
+      performer: "Genevieve Elam"
+      person_id: "38095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Davy"
+      performer: "Jed Orlemann"
+      person_id: "54130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Justice Shallow"
+      performer: "Jeff Weiss"
+      person_id: "54240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir John Falstaff"
+      performer: "Kevin Kline"
+      person_id: "63655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John of Lancaster"
+      performer: "Lorenzo Pisoni"
+      person_id: "68570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lucas Caleb Rooney"
+      person_id: "69735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry"
+      performer: "Michael Hayden"
+      person_id: "78756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nance Williamson"
+      person_id: "83398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Richard Vernon"
+      performer: "Peter Jay Fernandez"
+      person_id: "89247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Henry IV"
+      performer: "Richard Easton"
+      person_id: "92686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Ziman"
+      person_id: "93283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edmund Mortimer"
+      performer: "Scott Ferrara"
+      person_id: "98966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bardolph"
+      performer: "Stephen DeRosa"
+      person_id: "101242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Poins"
+      performer: "Steve Rankin"
+      person_id: "101574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Hastings"
+      performer: "Stevie Ray Dallimore"
+      person_id: "101739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Northumberland"
+      performer: "Terry Beaver"
+      person_id: "103517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Justice Silence"
+      performer: "Tom Bloom"
+      person_id: "105300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nym"
+      performer: "Ty Jones"
+      person_id: "106333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Westmoreland"
+      performer: "Tyrees Allen"
+      person_id: "106360"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "direction"
+      role: "lct director of marketing"
+      name: "Andrew Flatt"
+      person_id: "4698"
+    - department: "direction"
+      role: "lct casting director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Eli Gonda"
+      person_id: "29296"
+    - department: "direction"
+      role: "lct director of development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "associate director"
+      name: "Matt August"
+      person_id: "76545"
+    - department: "direction"
+      role: "fight director"
+      name: "Steve Rankin"
+      person_id: "101574"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Alejo Vietti"
+      person_id: "2417"
+    - department: "design"
+      role: "make-up designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "wig designer"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Charles Pennebaker"
+      person_id: "16828"
+    - department: "design"
+      role: "assistant to the costume designer"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "special effects designer"
+      name: "Gregory Meeh"
+      person_id: "41991"
+    - department: "design"
+      role: "poster designer"
+      name: "James McMullan"
+      person_id: "51906"
+    - department: "design"
+      role: "costume designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Michael Creason"
+      person_id: "78555"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ralph Funicello"
+      person_id: "91065"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Randall K Richards"
+      person_id: "91296"
+    - department: "design"
+      role: "assistant to the lighting designer"
+      name: "Sean Kane"
+      person_id: "99144"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "lct production manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "assistant stage manager"
+      name: "Julie Baldauff"
+      person_id: "61136"
+    - role: "production stage manager"
+      name: "Michael Brunner"
+      person_id: "78496"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2003-11-02"
+  last_week: "2004-01-18"
+  weeks: 12
+  total_gross: 4870242
+  total_attendance: 77060
+  total_performances: 58
+  average_ticket: 63.2
+  average_capacity_pct: 94.1
+  best_week: "2004-01-04"
+  best_week_gross: 599860
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2003-11-02"
+      gross: 211565
+      attendance: 4812
+      capacity_pct: 76.6
+      performances: 0
+    - week: "2003-11-09"
+      gross: 237189
+      attendance: 5822
+      capacity_pct: 92.68
+      performances: 0
+    - week: "2003-11-16"
+      gross: 238299
+      attendance: 5993
+      capacity_pct: 95.4
+      performances: 0
+    - week: "2003-11-23"
+      gross: 271587
+      attendance: 5477
+      capacity_pct: 87.19
+      performances: 4
+    - week: "2003-11-30"
+      gross: 457909
+      attendance: 7057
+      capacity_pct: 96.29
+      performances: 7
+    - week: "2003-12-07"
+      gross: 432956
+      attendance: 7126
+      capacity_pct: 97.23
+      performances: 7
+    - week: "2003-12-14"
+      gross: 442240
+      attendance: 7056
+      capacity_pct: 96.28
+      performances: 7
+    - week: "2003-12-21"
+      gross: 506555
+      attendance: 7118
+      capacity_pct: 97.12
+      performances: 7
+    - week: "2003-12-28"
+      gross: 469154
+      attendance: 6223
+      capacity_pct: 99.06
+      performances: 6
+    - week: "2004-01-04"
+      gross: 599860
+      attendance: 7291
+      capacity_pct: 99.48
+      performances: 7
+    - week: "2004-01-11"
+      gross: 509232
+      attendance: 7046
+      capacity_pct: 96.14
+      performances: 7
+    - week: "2004-01-18"
+      gross: 493696
+      attendance: 6039
+      capacity_pct: 96.13
+      performances: 6
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Henry IV
@@ -34,8 +488,14 @@ sources:
 | Previewed from | — |
 | Closed | 2004-01-18 |
 | Performances | 58 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,7 +508,14 @@ sources:
 | Earl of Northumberland | Terry Beaver |
 | Earl of Westmoreland | Tyrees Allen |
 | Edmund Mortimer | Scott Ferrara |
-| Ensemble | Albert Jones, Baylen Thomas, Christine Marie Brown, Corey Stoll, Daniel Stewart Sherman, Lucas Caleb Rooney, Nance Williamson, Richard Ziman |
+| Ensemble | Christine Marie Brown |
+| Ensemble | Corey Stoll |
+| Ensemble | Daniel Stewart Sherman |
+| Ensemble | Albert Jones |
+| Ensemble | Lucas Caleb Rooney |
+| Ensemble | Nance Williamson |
+| Ensemble | Baylen Thomas |
+| Ensemble | Richard Ziman |
 | Francis | Aaron Krohn |
 | Henry | Michael Hayden |
 | Henry Percy | Ethan Hawke |
@@ -68,7 +535,11 @@ sources:
 | Sir Richard Vernon | Peter Jay Fernandez |
 | Thomas Percy | Byron Jennings |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -124,6 +595,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | lct production manager | Jeff Hamlin |
 | production stage manager | Michael Brunner |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -133,17 +608,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | William Shakespeare |
 | production photographer | Paul Kolnik |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 2003-11-02 |
+| Last report | 2004-01-18 |
+| Total gross | $4,870,242 |
+| Paid attendance | 77,060 |
+| Reported performances | 58 |
+| Average ticket | $63.20 |
+| Average capacity | 94.1% |
+| Best week | 2004-01-04 · $599,860 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

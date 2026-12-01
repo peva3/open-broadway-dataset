@@ -1,30 +1,413 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323502"
 title: "Much Ado About Nothing"
 slug: "much-ado-about-nothing-1959"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1959-09-17"
-closing_date: "1959-11-07"
-preview_date: null
-performances: 58
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lunt-Fontanne Theatre"
-  city: "New York"
-  id: "5047"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1959-09-17"
+  closing: "1959-11-07"
+counts:
+  previews: null
+  performances: 58
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lunt-Fontanne Theatre"
+      city: "New York"
+      start: "1959-09-17"
+      end: "1959-11-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lord"
+      performer: "Allessandro Giannini"
+      person_id: "3839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page"
+      performer: "Arthur Teno Pollick"
+      person_id: "7347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Claudio of Florence"
+      performer: "Barrie Ingham"
+      person_id: "8496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sexton"
+      performer: "Barry Macollum"
+      person_id: "8564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret"
+      performer: "Betsy von Furstenberg"
+      person_id: "10407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page"
+      performer: "DF Gilliam"
+      person_id: "20392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friar Francis"
+      performer: "David King Wood"
+      person_id: "21921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord"
+      performer: "David Thurman"
+      person_id: "22346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain"
+      performer: "Donald Barton"
+      person_id: "24173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Verges"
+      performer: "Donald Moffat"
+      person_id: "24336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page"
+      performer: "Edward Moor"
+      person_id: "28145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Elizabeth Winship"
+      person_id: "29810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Fay Tracey"
+      person_id: "33535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dogberry"
+      performer: "George Rose"
+      person_id: "39328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Watch"
+      performer: "Graham Jarvis"
+      person_id: "41777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antonio"
+      performer: "Herbert Ranson"
+      person_id: "46694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Watch"
+      performer: "Howard Fischer"
+      person_id: "47406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don John"
+      performer: "Hurd Hatfield"
+      person_id: "47819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hero"
+      performer: "Jean Marsh"
+      person_id: "53650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Joan Hackett"
+      person_id: "55918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Watch"
+      performer: "Joe Ponazecki"
+      person_id: "56470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Signior Benedick of Padua"
+      performer: "John Gielgud"
+      person_id: "57551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page"
+      performer: "John Valva"
+      person_id: "58719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Balthasar"
+      performer: "Jonathan Anderson"
+      person_id: "59090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain"
+      performer: "Joseph Hoover"
+      person_id: "59677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Juliete Hunt"
+      person_id: "61292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page"
+      performer: "Louis Negin"
+      person_id: "69207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonato"
+      performer: "Malcolm Keen"
+      person_id: "71768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beatrice"
+      performer: "Margaret Leighton"
+      person_id: "72521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conrade"
+      performer: "Mark Lenard"
+      person_id: "74705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord"
+      performer: "Martin Herschberg"
+      person_id: "75272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Pedro"
+      performer: "Michéal MacLiammóir"
+      person_id: "79468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ursula"
+      performer: "Nancy Marchand"
+      person_id: "83537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord"
+      performer: "Neil Vipond"
+      person_id: "84174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Borachio"
+      performer: "Paul Sparer"
+      person_id: "88007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Acolyte"
+      performer: "Peter De Visé"
+      person_id: "89103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page"
+      performer: "Ralph Williams"
+      person_id: "91230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain"
+      performer: "Richard Buck"
+      person_id: "92560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Watch"
+      performer: "Theodore Tenley"
+      person_id: "104204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Virginia Robinson"
+      person_id: "108008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Willie Wade"
+      person_id: "111785"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Leslie Bridgewater"
+      person_id: "66658"
+    - department: "direction"
+      role: "director"
+      name: "John Gielgud"
+      person_id: "57551"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (by arrangement with)"
+      name: "The Producers Theatre"
+      person_id: "103880"
+  crew:
+    - role: "assistant stage manager"
+      name: "Howard Fischer"
+      person_id: "47406"
+    - role: "production stage manager"
+      name: "Keene Curtis"
+      person_id: "62943"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Much Ado About Nothing"
+  url: "https://en.wikipedia.org/wiki/Much_Ado_About_Nothing"
+  pageid: 8781048
+  match_score: 4
+  summary: "Much Ado About Nothing is a comedy by William Shakespeare thought to have been written in 1598 and 1599. The play was included in the First Folio, published in 1623.\nThe play is set in Messina and revolves around two romantic pairings that emerge when a group of soldiers arrive in the town. The first, between Claudio and Hero, is nearly scuppered by the accusations of the villain, Don John. The second, between Claudio's friend Benedick and Hero's cousin Beatrice, takes centre stage as the play continues, with both characters' wit and banter providing much of the humour.\nThrough \"noting\" (sounding like \"nothing\" and meaning gossip, rumour, overhearing), Benedick and Beatrice are tricked into confessing their love for each other, and Claudio is tricked into believing that Hero is not a maiden (virgin). The title's play on words references the secrets and trickery that form the backbone of the play's comedy, intrigue, and action."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Much Ado About Nothing
 
 *Revival play · opened 17 September 1959 at the Lunt-Fontanne Theatre, New York*
+
+## Summary
+
+Much Ado About Nothing is a comedy by William Shakespeare thought to have been written in 1598 and 1599. The play was included in the First Folio, published in 1623.
+The play is set in Messina and revolves around two romantic pairings that emerge when a group of soldiers arrive in the town. The first, between Claudio and Hero, is nearly scuppered by the accusations of the villain, Don John. The second, between Claudio's friend Benedick and Hero's cousin Beatrice, takes centre stage as the play continues, with both characters' wit and banter providing much of the humour.
+Through "noting" (sounding like "nothing" and meaning gossip, rumour, overhearing), Benedick and Beatrice are tricked into confessing their love for each other, and Claudio is tricked into believing that Hero is not a maiden (virgin). The title's play on words references the secrets and trickery that form the backbone of the play's comedy, intrigue, and action.
 
 ## Run
 
@@ -34,8 +417,14 @@ sources:
 | Previewed from | — |
 | Closed | 1959-11-07 |
 | Performances | 58 |
-| Theatre | Lunt-Fontanne Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lunt-Fontanne Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,7 +436,9 @@ sources:
 | Beatrice | Margaret Leighton |
 | Borachio | Paul Sparer |
 | Boy | Willie Wade |
-| Captain | Donald Barton, Joseph Hoover, Richard Buck |
+| Captain | Donald Barton |
+| Captain | Joseph Hoover |
+| Captain | Richard Buck |
 | Conrade | Mark Lenard |
 | Count Claudio of Florence | Barrie Ingham |
 | Dogberry | George Rose |
@@ -56,19 +447,36 @@ sources:
 | First Watch | Howard Fischer |
 | Friar Francis | David King Wood |
 | Hero | Jean Marsh |
-| Lady | Elizabeth Winship, Fay Tracey, Joan Hackett, Juliete Hunt, Virginia Robinson |
+| Lady | Virginia Robinson |
+| Lady | Elizabeth Winship |
+| Lady | Fay Tracey |
+| Lady | Joan Hackett |
+| Lady | Juliete Hunt |
 | Leonato | Malcolm Keen |
-| Lord | Allessandro Giannini, David Thurman, Martin Herschberg, Neil Vipond |
+| Lord | David Thurman |
+| Lord | Allessandro Giannini |
+| Lord | Martin Herschberg |
+| Lord | Neil Vipond |
 | Margaret | Betsy von Furstenberg |
-| Page | Arthur Teno Pollick, DF Gilliam, Edward Moor, John Valva, Louis Negin, Ralph Williams |
+| Page | DF Gilliam |
+| Page | Edward Moor |
+| Page | John Valva |
+| Page | Louis Negin |
+| Page | Arthur Teno Pollick |
+| Page | Ralph Williams |
 | Second Watch | Graham Jarvis |
 | Sexton | Barry Macollum |
 | Signior Benedick of Padua | John Gielgud |
 | Ursula | Nancy Marchand |
 | Verges | Donald Moffat |
-| Watch | Joe Ponazecki, Theodore Tenley |
+| Watch | Theodore Tenley |
+| Watch | Joe Ponazecki |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -81,6 +489,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | Role | Person |
 | --- | --- |
 | director | John Gielgud |
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -101,6 +513,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Howard Fischer |
 | production stage manager | Keene Curtis |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -108,17 +524,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | William Shakespeare |
 | production assistant | Malcolm Wells |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Much Ado About Nothing](https://en.wikipedia.org/wiki/Much_Ado_About_Nothing) (CC BY-SA).

@@ -1,25 +1,275 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316052"
 title: "An American Tragedy"
 slug: "an-american-tragedy-1931"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1931-02-20"
-closing_date: null
-preview_date: null
-performances: 137
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Waldorf Theatre"
-  city: "New York"
-  id: "7483"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-02-20"
+  closing: null
+counts:
+  previews: null
+  performances: 137
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Waldorf Theatre"
+      city: "New York"
+      start: "1931-02-20"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Gilbert Griffiths"
+      performer: "Anthony Pawley"
+      person_id: "6234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk of the Court"
+      performer: "Bert Emmors"
+      person_id: "9846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Innkeeper"
+      performer: "Bert Wilcox"
+      person_id: "9936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Girl"
+      performer: "Consuelo Flowerton"
+      person_id: "19641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bella Griffiths"
+      performer: "Dorothy Garnier"
+      person_id: "25094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sondra Finchley"
+      performer: "Dorothy Watson"
+      person_id: "25475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Peyton"
+      performer: "Gertrude Ritchie"
+      person_id: "40348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Guard"
+      performer: "Harry Watts"
+      person_id: "44505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Tramp"
+      performer: "Hilton Josephs"
+      person_id: "47076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harley Baggott"
+      performer: "Irvin Norvig"
+      person_id: "48709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alvin Belknap"
+      performer: "Joseph Eggenton"
+      person_id: "59569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Foreman of the Jury"
+      performer: "Joseph Lighthill"
+      person_id: "59771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Girl"
+      performer: "Juliana Taberna"
+      person_id: "61122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Girl"
+      performer: "Lora Hays"
+      person_id: "68501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Samuel Griffiths"
+      performer: "Marie Burke"
+      person_id: "73368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hester Griffiths"
+      performer: "Marjorie Brown"
+      person_id: "74330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruben Jephson"
+      performer: "Philip Van Zant"
+      person_id: "89868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samuel Griffiths"
+      performer: "Raymond Barrett"
+      person_id: "91666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Asa Griffiths"
+      performer: "Richard Barrow"
+      person_id: "92498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Guard"
+      performer: "Robert Emory"
+      person_id: "94062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clyde Griffiths"
+      performer: "Roy Hargrave"
+      person_id: "96546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roberta Alden"
+      performer: "Ruth Nugent"
+      person_id: "97347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stuart Finchley"
+      performer: "Tom Rutherfurd"
+      person_id: "105595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orville Mason"
+      performer: "Walter Cartwright"
+      person_id: "108972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Oberwaltzer"
+      performer: "William Balfour"
+      person_id: "110219"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "George Greenberg"
+      person_id: "38809"
+  producers:
+    - role: "producer"
+      name: "Jules J Leventhal"
+      person_id: "60868"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # An American Tragedy
@@ -34,14 +284,21 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 137 |
-| Theatre | Waldorf Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Waldorf Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| A Girl | Consuelo Flowerton, Lora Hays |
+| A Girl | Consuelo Flowerton |
+| A Girl | Lora Hays |
 | A Young Tramp | Hilton Josephs |
 | Alvin Belknap | Joseph Eggenton |
 | An Innkeeper | Bert Wilcox |
@@ -66,7 +323,15 @@ sources:
 | Stuart Finchley | Tom Rutherfurd |
 | Third Guard | Harry Watts |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -74,11 +339,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | George Greenberg |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Jules J Leventhal |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -86,19 +363,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Patrick Kearney |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

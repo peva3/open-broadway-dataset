@@ -1,30 +1,287 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323843"
 title: "Requiem for a Heavyweight"
 slug: "requiem-for-a-heavyweight-1985"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1985-03-07"
-closing_date: "1985-03-09"
-preview_date: null
-performances: 3
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1985-03-07"
+  closing: "1985-03-09"
+counts:
+  previews: null
+  performances: 3
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1985-03-07"
+      end: "1985-03-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Perelli"
+      performer: "Cosmo F Allegretti"
+      person_id: "19865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "Daniel F Keyes"
+      person_id: "20914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Army Hakes"
+      performer: "David Proval"
+      person_id: "22162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max Greeny"
+      performer: "Dominic Chianese"
+      person_id: "23869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fighter"
+      performer: "\"Skeeter\" Ellis Williams"
+      person_id: "30094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leo \"The Lion Hearted\" Loomis"
+      performer: "Eugene Troobnick"
+      person_id: "32459"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maish Resnick"
+      performer: "George Segal"
+      person_id: "39386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fighter"
+      performer: "Herbert Rubens"
+      person_id: "46708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Packy the Counterman"
+      performer: "John C McGinley"
+      person_id: "57036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie"
+      performer: "John C Moskoff"
+      person_id: "57040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fighter"
+      performer: "John Capodice"
+      person_id: "57072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harlan \"Mountain\" McClintock"
+      performer: "John Lithgow"
+      person_id: "57989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Golda"
+      performer: "Joyce Ebert"
+      person_id: "60504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Kid"
+      performer: "Kevin Carrigan"
+      person_id: "63609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fan"
+      performer: "Kit Flanagan"
+      person_id: "63957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harlan \"Mountain\" McClintock"
+      performer: "Lanny Flaherty"
+      person_id: "64602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace Miller"
+      performer: "Maria Tucci"
+      person_id: "73163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morrell"
+      performer: "Mike Starr"
+      person_id: "79642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Steven J Parris"
+      person_id: "101662"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Tom Fay"
+      person_id: "105383"
+    - department: "direction"
+      role: "director"
+      name: "Arvin Brown"
+      person_id: "7444"
+    - department: "direction"
+      role: "fight director"
+      name: "B H Barry"
+      person_id: "7920"
+    - department: "design"
+      role: "costume designer"
+      name: "Bill Walker"
+      person_id: "11312"
+    - department: "design"
+      role: "special effects designer"
+      name: "Brent Evans"
+      person_id: "12756"
+    - department: "design"
+      role: "scenic designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ron Wallace"
+      person_id: "95705"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate producer"
+      name: "Jay M Coggan"
+      person_id: "53313"
+    - role: "producer"
+      name: "Ken Butler"
+      person_id: "63144"
+  crew:
+    - role: "production stage manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "stage manager"
+      name: "Tracy B Cohen"
+      person_id: "106061"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Requiem for a Heavyweight"
+  url: "https://en.wikipedia.org/wiki/Requiem_for_a_Heavyweight"
+  pageid: 2104296
+  match_score: 4
+  summary: "\"Requiem for a Heavyweight\" is a teleplay written by Rod Serling and produced for the live television show Playhouse 90 on 11 October 1956. Six years later, it was adapted into the 1962 feature film of the same name starring Anthony Quinn, Jackie Gleason, Mickey Rooney, and Julie Harris.\nThe teleplay won a Peabody Award, the first given to an individual script in television, and helped establish Serling's reputation. The broadcast was directed by Ralph Nelson and is generally considered one of the finest examples of live television drama in the United States, as well as being Serling's personal favorite of his own work. Nelson and Serling won Emmy Awards for their work."
+  plot: "Harlan \"Mountain\" McClintock is a once-promising but now washed-up boxer who faces the end of his career after he is savagely defeated by a younger boxer. McClintock is managed by Maish, while Army serves as his cut man.\nMcClintock is suffering from punch drunk syndrome, a form of brain damage caused by his career. A fight doctor refuses to certify McClintock for further boxing, saying that another rough match could blind or even kill him. Boxing is all McClintock has ever known, and he is both terrified of trying something new and intensely loyal to Maish, who has nurtured him from his youth. Maish has troubles of his own, however: he owes money to the Mafia and tried to raise funds by betting that McClintock would be knocked out early by the young boxer, but lost a fortune when McClintock gamely and bravely took a beating, refusing to go down.\nGrace Carney is an employment agency worker who tries to help McClintock make a transition to a new career. Maish persuades the unflinchingly loyal McClintock to turn to professional wrestling, though McClintock is proud that he never had a fixed fight and is uncomfortable with the staged, predetermined wrestling match.\nArmy disapproves of Maish's plans and refuses to be a part of them. Just before he is scheduled to go into the wrestling ring in a humiliating mountain man costume, McClintock learns Maish bet against him in his last match and parts ways with his manager and mentor. Though he feels that boxing can ruin men's lives, Maish finds another promising young boxer to train. McClintock takes a chance on working with children at summer camp."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Requiem for a Heavyweight
 
 *Original play · opened 07 March 1985 at the Martin Beck Theatre, New York*
+
+## Summary
+
+"Requiem for a Heavyweight" is a teleplay written by Rod Serling and produced for the live television show Playhouse 90 on 11 October 1956. Six years later, it was adapted into the 1962 feature film of the same name starring Anthony Quinn, Jackie Gleason, Mickey Rooney, and Julie Harris.
+The teleplay won a Peabody Award, the first given to an individual script in television, and helped establish Serling's reputation. The broadcast was directed by Ralph Nelson and is generally considered one of the finest examples of live television drama in the United States, as well as being Serling's personal favorite of his own work. Nelson and Serling won Emmy Awards for their work.
 
 ## Run
 
@@ -34,8 +291,14 @@ sources:
 | Previewed from | — |
 | Closed | 1985-03-09 |
 | Performances | 3 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,10 +308,13 @@ sources:
 | Charlie | John C Moskoff |
 | Doctor | Daniel F Keyes |
 | Fan | Kit Flanagan |
-| Fighter | "Skeeter" Ellis Williams, Herbert Rubens, John Capodice |
+| Fighter | "Skeeter" Ellis Williams |
+| Fighter | Herbert Rubens |
+| Fighter | John Capodice |
 | Golda | Joyce Ebert |
 | Grace Miller | Maria Tucci |
-| Harlan "Mountain" McClintock | John Lithgow, Lanny Flaherty |
+| Harlan "Mountain" McClintock | John Lithgow |
+| Harlan "Mountain" McClintock | Lanny Flaherty |
 | Leo "The Lion Hearted" Loomis | Eugene Troobnick |
 | Maish Resnick | George Segal |
 | Max Greeny | Dominic Chianese |
@@ -58,7 +324,11 @@ sources:
 | Photographer | Steven J Parris |
 | The Kid | Kevin Carrigan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -105,6 +375,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | James Harker |
 | stage manager | Tracy B Cohen |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -114,17 +388,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Jeremiah J Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Harlan "Mountain" McClintock is a once-promising but now washed-up boxer who faces the end of his career after he is savagely defeated by a younger boxer. McClintock is managed by Maish, while Army serves as his cut man.
+McClintock is suffering from punch drunk syndrome, a form of brain damage caused by his career. A fight doctor refuses to certify McClintock for further boxing, saying that another rough match could blind or even kill him. Boxing is all McClintock has ever known, and he is both terrified of trying something new and intensely loyal to Maish, who has nurtured him from his youth. Maish has troubles of his own, however: he owes money to the Mafia and tried to raise funds by betting that McClintock would be knocked out early by the young boxer, but lost a fortune when McClintock gamely and bravely took a beating, refusing to go down.
+Grace Carney is an employment agency worker who tries to help McClintock make a transition to a new career. Maish persuades the unflinchingly loyal McClintock to turn to professional wrestling, though McClintock is proud that he never had a fixed fight and is uncomfortable with the staged, predetermined wrestling match.
+Army disapproves of Maish's plans and refuses to be a part of them. Just before he is scheduled to go into the wrestling ring in a humiliating mountain man costume, McClintock learns Maish bet against him in his last match and parts ways with his manager and mentor. Though he feels that boxing can ruin men's lives, Maish finds another promising young boxer to train. McClintock takes a chance on working with children at summer camp.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Requiem for a Heavyweight](https://en.wikipedia.org/wiki/Requiem_for_a_Heavyweight) (CC BY-SA).

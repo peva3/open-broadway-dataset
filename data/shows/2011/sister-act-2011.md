@@ -1,30 +1,772 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-329806"
 title: "Sister Act"
 slug: "sister-act-2011"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2011-04-20"
-closing_date: "2012-08-26"
-preview_date: null
-performances: 561
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2011-04-20"
+  closing: "2012-08-26"
+counts:
+  previews: null
+  performances: 561
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "2011-04-20"
+      end: "2012-08-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Alan H Green"
+      person_id: "1831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Alena Watters"
+      person_id: "2434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Mary Lazarus"
+      performer: "Audrie Neenan"
+      person_id: "7659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Blake Hammond"
+      person_id: "11714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "CJ Greer"
+      person_id: "13951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pablo"
+      performer: "Caesar Samayoa"
+      person_id: "13961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Charl Brown"
+      person_id: "15830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "Chester Gregory"
+      person_id: "17543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Chris Bohannon"
+      person_id: "17678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Christina DeCicco"
+      person_id: "17858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Corbin Reid"
+      person_id: "19722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "TJ"
+      performer: "Demond Green"
+      person_id: "22917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ernie Pruneda"
+      person_id: "31649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monsignor"
+      performer: "Fred Applegate"
+      person_id: "36288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Holly Davis"
+      person_id: "47142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jennifer Allen"
+      person_id: "54496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jennifer Simard"
+      person_id: "54604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joey"
+      performer: "John Treacy Egan"
+      person_id: "58692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kevin Ligon"
+      person_id: "63663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kimberly Marable"
+      person_id: "63858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Curtis"
+      performer: "Kingsley Leggs"
+      person_id: "63890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lael Van+Keuren"
+      person_id: "64506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lance Roberts"
+      person_id: "64562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Louise Madison"
+      person_id: "69537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Madeleine Doherty"
+      person_id: "71250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marissa Perry"
+      person_id: "74284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Mary Robert"
+      performer: "Marla Mindelle"
+      person_id: "74866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Natalie Bradshaw"
+      person_id: "83788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deloris Van Cartier"
+      performer: "Patina Miller"
+      person_id: "86897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rashidra Scott"
+      person_id: "91437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Roberta Wall"
+      person_id: "95085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Mary Patrick"
+      performer: "Sarah Bolt"
+      person_id: "98692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother Superior"
+      performer: "Victoria Clark"
+      person_id: "107276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Wendy James"
+      person_id: "109697"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Alan Menken"
+      person_id: "1880"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Aron Accurso"
+      person_id: "6766"
+    - department: "music"
+      role: "orchestrator"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "lyricist"
+      name: "Glenn Slater"
+      person_id: "40998"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Mark Hummel"
+      person_id: "74669"
+    - department: "music"
+      role: "musical supervisor"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "direction"
+      role: "choreographer"
+      name: "Anthony Van+Laast"
+      person_id: "6275"
+    - department: "direction"
+      role: "director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "design"
+      role: "scenic designer"
+      name: "Klara Zieglerova"
+      person_id: "64068"
+    - department: "design"
+      role: "costume designer"
+      name: "Lez Brotherston"
+      person_id: "67095"
+    - department: "design"
+      role: "sound designer"
+      name: "Mick Potter"
+      person_id: "79472"
+    - department: "design"
+      role: "lighting designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+  producers:
+    - role: "producer"
+      name: "Joop Van+Den+Ende"
+      person_id: "59240"
+    - role: "associate producer"
+      name: "Tom Leonardis"
+      person_id: "105486"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2011-03-27"
+  last_week: "2012-08-26"
+  weeks: 75
+  total_gross: 52509237
+  total_attendance: 721574
+  total_performances: 561
+  average_ticket: 72.77
+  average_capacity_pct: 72.9
+  best_week: "2012-01-01"
+  best_week_gross: 1278299
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2011-03-27"
+      gross: 291811
+      attendance: 4462
+      capacity_pct: 100.02
+      performances: 0
+    - week: "2011-04-03"
+      gross: 518355
+      attendance: 9701
+      capacity_pct: 93.2
+      performances: 0
+    - week: "2011-04-10"
+      gross: 600373
+      attendance: 11171
+      capacity_pct: 93.91
+      performances: 0
+    - week: "2011-04-17"
+      gross: 628457
+      attendance: 11030
+      capacity_pct: 92.72
+      performances: 0
+    - week: "2011-04-24"
+      gross: 692227
+      attendance: 10342
+      capacity_pct: 99.36
+      performances: 5
+    - week: "2011-05-01"
+      gross: 799322
+      attendance: 11802
+      capacity_pct: 99.21
+      performances: 8
+    - week: "2011-05-08"
+      gross: 854730
+      attendance: 11353
+      capacity_pct: 95.44
+      performances: 8
+    - week: "2011-05-15"
+      gross: 812853
+      attendance: 11655
+      capacity_pct: 97.97
+      performances: 8
+    - week: "2011-05-22"
+      gross: 916316
+      attendance: 12011
+      capacity_pct: 85.84
+      performances: 8
+    - week: "2011-05-29"
+      gross: 859804
+      attendance: 11446
+      capacity_pct: 81.8
+      performances: 8
+    - week: "2011-06-05"
+      gross: 789154
+      attendance: 10718
+      capacity_pct: 76.6
+      performances: 8
+    - week: "2011-06-12"
+      gross: 751626
+      attendance: 9902
+      capacity_pct: 80.88
+      performances: 7
+    - week: "2011-06-19"
+      gross: 905913
+      attendance: 11499
+      capacity_pct: 82.18
+      performances: 8
+    - week: "2011-06-26"
+      gross: 990657
+      attendance: 12864
+      capacity_pct: 91.94
+      performances: 8
+    - week: "2011-07-03"
+      gross: 738755
+      attendance: 9593
+      capacity_pct: 68.33
+      performances: 8
+    - week: "2011-07-10"
+      gross: 739871
+      attendance: 9223
+      capacity_pct: 65.69
+      performances: 8
+    - week: "2011-07-17"
+      gross: 770841
+      attendance: 9850
+      capacity_pct: 70.16
+      performances: 8
+    - week: "2011-07-24"
+      gross: 748117
+      attendance: 10320
+      capacity_pct: 73.5
+      performances: 8
+    - week: "2011-07-31"
+      gross: 758066
+      attendance: 10226
+      capacity_pct: 72.83
+      performances: 8
+    - week: "2011-08-07"
+      gross: 768522
+      attendance: 10991
+      capacity_pct: 78.28
+      performances: 8
+    - week: "2011-08-14"
+      gross: 700644
+      attendance: 9842
+      capacity_pct: 70.1
+      performances: 8
+    - week: "2011-08-21"
+      gross: 652197
+      attendance: 9510
+      capacity_pct: 67.74
+      performances: 8
+    - week: "2011-08-28"
+      gross: 364432
+      attendance: 5155
+      capacity_pct: 58.75
+      performances: 5
+    - week: "2011-09-04"
+      gross: 578156
+      attendance: 8129
+      capacity_pct: 57.9
+      performances: 8
+    - week: "2011-09-11"
+      gross: 463035
+      attendance: 6733
+      capacity_pct: 56.37
+      performances: 8
+    - week: "2011-09-18"
+      gross: 621509
+      attendance: 8478
+      capacity_pct: 70.98
+      performances: 8
+    - week: "2011-09-25"
+      gross: 721976
+      attendance: 10561
+      capacity_pct: 88.42
+      performances: 8
+    - week: "2011-10-02"
+      gross: 744742
+      attendance: 10582
+      capacity_pct: 88.6
+      performances: 8
+    - week: "2011-10-09"
+      gross: 811715
+      attendance: 10480
+      capacity_pct: 87.74
+      performances: 8
+    - week: "2011-10-16"
+      gross: 746753
+      attendance: 9852
+      capacity_pct: 82.48
+      performances: 8
+    - week: "2011-10-23"
+      gross: 735622
+      attendance: 9854
+      capacity_pct: 82.5
+      performances: 8
+    - week: "2011-10-30"
+      gross: 645348
+      attendance: 9201
+      capacity_pct: 77.03
+      performances: 8
+    - week: "2011-11-06"
+      gross: 627754
+      attendance: 8959
+      capacity_pct: 75.01
+      performances: 8
+    - week: "2011-11-13"
+      gross: 745619
+      attendance: 10284
+      capacity_pct: 73.25
+      performances: 8
+    - week: "2011-11-20"
+      gross: 770286
+      attendance: 10048
+      capacity_pct: 71.57
+      performances: 8
+    - week: "2011-11-27"
+      gross: 755160
+      attendance: 9293
+      capacity_pct: 66.19
+      performances: 8
+    - week: "2011-12-04"
+      gross: 787283
+      attendance: 9726
+      capacity_pct: 69.27
+      performances: 8
+    - week: "2011-12-11"
+      gross: 783988
+      attendance: 10188
+      capacity_pct: 72.56
+      performances: 8
+    - week: "2011-12-18"
+      gross: 601705
+      attendance: 7924
+      capacity_pct: 56.44
+      performances: 8
+    - week: "2011-12-25"
+      gross: 471323
+      attendance: 5769
+      capacity_pct: 46.96
+      performances: 7
+    - week: "2012-01-01"
+      gross: 1278299
+      attendance: 13649
+      capacity_pct: 86.41
+      performances: 9
+    - week: "2012-01-08"
+      gross: 673539
+      attendance: 9456
+      capacity_pct: 67.35
+      performances: 8
+    - week: "2012-01-15"
+      gross: 609189
+      attendance: 8742
+      capacity_pct: 62.27
+      performances: 8
+    - week: "2012-01-22"
+      gross: 462966
+      attendance: 6865
+      capacity_pct: 48.9
+      performances: 8
+    - week: "2012-01-29"
+      gross: 471977
+      attendance: 7490
+      capacity_pct: 53.35
+      performances: 8
+    - week: "2012-02-05"
+      gross: 482863
+      attendance: 7889
+      capacity_pct: 56.19
+      performances: 8
+    - week: "2012-02-12"
+      gross: 426152
+      attendance: 6700
+      capacity_pct: 47.72
+      performances: 8
+    - week: "2012-02-19"
+      gross: 674710
+      attendance: 9037
+      capacity_pct: 64.37
+      performances: 8
+    - week: "2012-02-26"
+      gross: 607881
+      attendance: 8279
+      capacity_pct: 58.97
+      performances: 8
+    - week: "2012-03-04"
+      gross: 482165
+      attendance: 6744
+      capacity_pct: 48.03
+      performances: 8
+    - week: "2012-03-11"
+      gross: 553290
+      attendance: 7608
+      capacity_pct: 54.19
+      performances: 8
+    - week: "2012-03-18"
+      gross: 594327
+      attendance: 9209
+      capacity_pct: 65.59
+      performances: 8
+    - week: "2012-03-25"
+      gross: 607370
+      attendance: 8879
+      capacity_pct: 63.24
+      performances: 8
+    - week: "2012-04-01"
+      gross: 760041
+      attendance: 10857
+      capacity_pct: 77.33
+      performances: 8
+    - week: "2012-04-08"
+      gross: 860625
+      attendance: 11880
+      capacity_pct: 84.62
+      performances: 8
+    - week: "2012-04-15"
+      gross: 951357
+      attendance: 11999
+      capacity_pct: 85.46
+      performances: 8
+    - week: "2012-04-22"
+      gross: 715351
+      attendance: 9234
+      capacity_pct: 65.77
+      performances: 8
+    - week: "2012-04-29"
+      gross: 735261
+      attendance: 9986
+      capacity_pct: 71.13
+      performances: 8
+    - week: "2012-05-06"
+      gross: 667335
+      attendance: 8743
+      capacity_pct: 62.27
+      performances: 8
+    - week: "2012-05-13"
+      gross: 702785
+      attendance: 9931
+      capacity_pct: 70.73
+      performances: 8
+    - week: "2012-05-20"
+      gross: 749067
+      attendance: 10680
+      capacity_pct: 76.07
+      performances: 8
+    - week: "2012-05-27"
+      gross: 727178
+      attendance: 10050
+      capacity_pct: 71.58
+      performances: 8
+    - week: "2012-06-03"
+      gross: 600976
+      attendance: 8487
+      capacity_pct: 60.45
+      performances: 8
+    - week: "2012-06-10"
+      gross: 665835
+      attendance: 9349
+      capacity_pct: 66.59
+      performances: 8
+    - week: "2012-06-17"
+      gross: 665744
+      attendance: 9261
+      capacity_pct: 65.96
+      performances: 8
+    - week: "2012-06-24"
+      gross: 681039
+      attendance: 9074
+      capacity_pct: 64.63
+      performances: 8
+    - week: "2012-07-01"
+      gross: 713263
+      attendance: 9551
+      capacity_pct: 68.03
+      performances: 8
+    - week: "2012-07-08"
+      gross: 701755
+      attendance: 10154
+      capacity_pct: 72.32
+      performances: 8
+    - week: "2012-07-15"
+      gross: 738916
+      attendance: 9499
+      capacity_pct: 67.66
+      performances: 8
+    - week: "2012-07-22"
+      gross: 733276
+      attendance: 9678
+      capacity_pct: 68.93
+      performances: 8
+    - week: "2012-07-29"
+      gross: 788215
+      attendance: 10492
+      capacity_pct: 74.73
+      performances: 8
+    - week: "2012-08-05"
+      gross: 723936
+      attendance: 9915
+      capacity_pct: 70.62
+      performances: 8
+    - week: "2012-08-12"
+      gross: 818454
+      attendance: 11122
+      capacity_pct: 79.22
+      performances: 8
+    - week: "2012-08-19"
+      gross: 804261
+      attendance: 9981
+      capacity_pct: 71.09
+      performances: 8
+    - week: "2012-08-26"
+      gross: 814822
+      attendance: 10377
+      capacity_pct: 73.91
+      performances: 8
+wikipedia:
+  title: "Sister Act (musical)"
+  url: "https://en.wikipedia.org/wiki/Sister_Act_%28musical%29"
+  pageid: 12564469
+  match_score: 11
+  summary: "Sister Act is a musical based on the 1992 film of the same name with music by Alan Menken, lyrics by Glenn Slater, book by Bill and Cheri Steinkellner, and additional material by Douglas Carter Beane. After having a regional premiere in 2006, in Pasadena, California, the original West End production opened on June 2, 2009, at the London Palladium, starring Patina Miller. Subsequent productions have been seen on Broadway and in many countries around the world. The Broadway musical is produced by Whoopi Goldberg and Stage Entertainment in association with The Shubert Organization and Disney Theatrical Productions."
+  plot: "Act 1\nIn Philadelphia, the Mother Superior declares that the convent is in need (Prologue) before Deloris Van Cartier, crowned 'Lady Fabulous' of 1978, is seen performing in the night club run by her gangster boyfriend Curtis Shank (\"Take Me to Heaven\"). Deloris is overjoyed as she believes her boyfriend is going to introduce her to a record producer on that day (her birthday), although she soon learns that this is not to be. Hurt and frustrated, Deloris goes to her backup singers KT and LaRosa, about her dreams of stardom and fame (\"Fabulous, Baby!\"). She decides to break up with Shank and head out of Philadelphia to go fulfill her dreams on her own. However she gets to Shank just in time to see him and his crew made up of nephew TJ, Bones, and Dinero, shoot someone who they believe has \"squealed\" about them to the cops. Horrified, Deloris runs away and Shank orders his men to get her and bring her back. Deloris runs to a police station and tells the desk chief, Eddie, about what happened. The two recognize each other as old friends from school with Deloris calling him \"Sweaty Eddie\". Eddie decides that Deloris needs to go into the witness protection program and sends her to the place he believes Shank will never find her - a convent called The Holy Order of the Little Sisters of Our Mother of Perpetual Faith.\nDeloris is disappointed by this idea as she learns from the Mother Superior that contact with the outside world is limited, and that she cannot smoke, drink, or wear any of her less than appropriate clothing (\"Here Within These Walls\"). Deloris joins the other nuns for dinner and after several comedic interactions with the overly perky Sister Mary Patrick, Deloris discovers how the other nuns got their \"calling\" from the Lord (\"How I Got the Calling\"). They then ask Deloris to share her story with them and she lies.\nMeanwhile, back in his nightclub, Shank is frustrated that he cannot find Deloris anywhere. He tells his goons how he will not stop until he finds and kills Deloris (\"When I Find My Baby\"). Back at the convent Deloris is bored by the simple life of the nuns and decides to hit the town. She goes across the street to a slinky bar, and is followed by Sister Mary Lazarus, Sister Mary Patrick, and Sister Mary Robert. When the three nuns arrive they are shocked to find Sister Mary Clarence (Deloris' undercover name) drinking and dancing, however they assume that she is attempting to save the lost souls in the bar. Deloris goes along with this idea and gets the whole bar dancing (\"Do the Sacred Mass\"). However, the joyful mood is quickly destroyed when Deloris recognises Shank's boys entering the bar. She tries to hide herself as they ask people in the bar if they've seen Deloris. Suddenly there is a fight in the bar which has to be broken up by Eddie and the Mother Superior, who orders the nuns to go back to the convent. She then confronts Deloris telling her that she must conform to the life of the nuns.  Eddie agrees, telling Deloris that Shank has upped the price on her head, so she needs to be careful. Deloris storms back to the convent after being informed that she has to wake up at 5 a.m. and join the choir. Eddie, now alone with only the drunks and homeless on the street, sings of his desire to be cool, to let go, and impress Deloris (\"I Could Be That Guy\").\nThe following morning Deloris attends the choir practice and loudly admits that the choir sounds terrible. This prompts the Mother superior to let Deloris lead the choir. Deloris does so and teaches the nuns how to sing on key and on time. She also manages to break the quiet and timid Sister Mary Robert out of her shell (\"Raise Your Voice\"). That Sunday, the choir perform an up-tempo hymn (\"Take Me to Heaven (Reprise)\") which to the struggling church's surprise brings in more people and more donations. The Mother Superior, however, is horrified how the simple traditional choir she knew has changed and become modern.  The news of the choir soon spreads …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Sister Act
 
 *Original musical · opened 20 April 2011 at the Broadway Theatre (Broadway), New York*
+
+## Summary
+
+Sister Act is a musical based on the 1992 film of the same name with music by Alan Menken, lyrics by Glenn Slater, book by Bill and Cheri Steinkellner, and additional material by Douglas Carter Beane. After having a regional premiere in 2006, in Pasadena, California, the original West End production opened on June 2, 2009, at the London Palladium, starring Patina Miller. Subsequent productions have been seen on Broadway and in many countries around the world. The Broadway musical is produced by Whoopi Goldberg and Stage Entertainment in association with The Shubert Organization and Disney Theatrical Productions.
 
 ## Run
 
@@ -34,8 +776,14 @@ sources:
 | Previewed from | — |
 | Closed | 2012-08-26 |
 | Performances | 561 |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,13 +796,39 @@ sources:
 | Monsignor | Fred Applegate |
 | Mother Superior | Victoria Clark |
 | Pablo | Caesar Samayoa |
-| Performer | Alan H Green, Alena Watters, Blake Hammond, CJ Greer, Charl Brown, Chris Bohannon, Christina DeCicco, Corbin Reid, Ernie Pruneda, Holly Davis, Jennifer Allen, Jennifer Simard, Kevin Ligon, Kimberly Marable, Lael Van+Keuren, Lance Roberts, Louise Madison, Madeleine Doherty, Marissa Perry, Natalie Bradshaw, Rashidra Scott, Roberta Wall, Wendy James |
+| Performer | Wendy James |
+| Performer | Blake Hammond |
+| Performer | CJ Greer |
+| Performer | Charl Brown |
+| Performer | Chris Bohannon |
+| Performer | Christina DeCicco |
+| Performer | Alan H Green |
+| Performer | Corbin Reid |
+| Performer | Alena Watters |
+| Performer | Ernie Pruneda |
+| Performer | Holly Davis |
+| Performer | Jennifer Allen |
+| Performer | Jennifer Simard |
+| Performer | Kevin Ligon |
+| Performer | Kimberly Marable |
+| Performer | Lael Van+Keuren |
+| Performer | Lance Roberts |
+| Performer | Louise Madison |
+| Performer | Madeleine Doherty |
+| Performer | Marissa Perry |
+| Performer | Natalie Bradshaw |
+| Performer | Rashidra Scott |
+| Performer | Roberta Wall |
 | Sister Mary Lazarus | Audrie Neenan |
 | Sister Mary Patrick | Sarah Bolt |
 | Sister Mary Robert | Marla Mindelle |
 | TJ | Demond Green |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -93,6 +867,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general press representative | The+Hartman+Group++ID |
 | producer | Joop Van+Den+Ende |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,18 +883,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | script associate | Paul Downs Colaizzo |
 | source material (based on screenplay) | Joseph Howard |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 75 |
+| First report | 2011-03-27 |
+| Last report | 2012-08-26 |
+| Total gross | $52,509,237 |
+| Paid attendance | 721,574 |
+| Reported performances | 561 |
+| Average ticket | $72.77 |
+| Average capacity | 72.9% |
+| Best week | 2012-01-01 · $1,278,299 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act 1
+In Philadelphia, the Mother Superior declares that the convent is in need (Prologue) before Deloris Van Cartier, crowned 'Lady Fabulous' of 1978, is seen performing in the night club run by her gangster boyfriend Curtis Shank ("Take Me to Heaven"). Deloris is overjoyed as she believes her boyfriend is going to introduce her to a record producer on that day (her birthday), although she soon learns that this is not to be. Hurt and frustrated, Deloris goes to her backup singers KT and LaRosa, about her dreams of stardom and fame ("Fabulous, Baby!"). She decides to break up with Shank and head out of Philadelphia to go fulfill her dreams on her own. However she gets to Shank just in time to see him and his crew made up of nephew TJ, Bones, and Dinero, shoot someone who they believe has "squealed" about them to the cops. Horrified, Deloris runs away and Shank orders his men to get her and bring her back. Deloris runs to a police station and tells the desk chief, Eddie, about what happened. The two recognize each other as old friends from school with Deloris calling him "Sweaty Eddie". Eddie decides that Deloris needs to go into the witness protection program and sends her to the place he believes Shank will never find her - a convent called The Holy Order of the Little Sisters of Our Mother of Perpetual Faith.
+Deloris is disappointed by this idea as she learns from the Mother Superior that contact with the outside world is limited, and that she cannot smoke, drink, or wear any of her less than appropriate clothing ("Here Within These Walls"). Deloris joins the other nuns for dinner and after several comedic interactions with the overly perky Sister Mary Patrick, Deloris discovers how the other nuns got their "calling" from the Lord ("How I Got the Calling"). They then ask Deloris to share her story with them and she lies.
+Meanwhile, back in his nightclub, Shank is frustrated that he cannot find Deloris anywhere. He tells his goons how he will not stop until he finds and kills Deloris ("When I Find My Baby"). Back at the convent Deloris is bored by the simple life of the nuns and decides to hit the town. She goes across the street to a slinky bar, and is followed by Sister Mary Lazarus, Sister Mary Patrick, and Sister Mary Robert. When the three nuns arrive they are shocked to find Sister Mary Clarence (Deloris' undercover name) drinking and dancing, however they assume that she is attempting to save the lost souls in the bar. Deloris goes along with this idea and gets the whole bar dancing ("Do the Sacred Mass"). However, the joyful mood is quickly destroyed when Deloris recognises Shank's boys entering the bar. She tries to hide herself as they ask people in the bar if they've seen Deloris. Suddenly there is a fight in the bar which has to be broken up by Eddie and the Mother Superior, who orders the nuns to go back to the convent. She then confronts Deloris telling her that she must conform to the life of the nuns.  Eddie agrees, telling Deloris that Shank has upped the price on her head, so she needs to be careful. Deloris storms back to the convent after being informed that she has to wake up at 5 a.m. and join the choir. Eddie, now alone with only the drunks and homeless on the street, sings of his desire to be cool, to let go, and impress Deloris ("I Could Be That Guy").
+The following morning Deloris attends the choir practice and loudly admits that the choir sounds terrible. This prompts the Mother superior to let Deloris lead the choir. Deloris does so and teaches the nuns how to sing on key and on time. She also manages to break the quiet and timid Sister Mary Robert out of her shell ("Raise Your Voice"). That Sunday, the choir perform an up-tempo hymn ("Take Me to Heaven (Reprise)") which to the struggling church's surprise brings in more people and more donations. The Mother Superior, however, is horrified how the simple traditional choir she knew has changed and become modern.  The news of the choir soon spreads …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Sister Act (musical)](https://en.wikipedia.org/wiki/Sister_Act_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,25 +1,374 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4311"
 title: "Dracula"
 slug: "dracula-2004"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2004-08-19"
-closing_date: "2005-01-02"
-preview_date: null
-performances: 157
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2004-08-19"
+  closing: "2005-01-02"
+counts:
+  previews: null
+  performances: 157
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "2004-08-19"
+      end: "2005-01-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Anthony Holds"
+      person_id: "6179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quincey Morris"
+      performer: "Bart Shatto"
+      person_id: "8622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Vampire"
+      performer: "Celina Carvajal"
+      person_id: "15742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Holmwood"
+      performer: "Chris Hoch"
+      person_id: "17717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quincey Morris"
+      performer: "Chuck Wagner"
+      person_id: "18234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jonathan Harker"
+      performer: "Darren Ritchie"
+      person_id: "21333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Renfield"
+      performer: "Don Stephenson"
+      person_id: "24111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Vampire"
+      performer: "Elizabeth Loyacano"
+      person_id: "29659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elizabeth Loyocano"
+      person_id: "29660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Graham Rowat"
+      person_id: "41786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Vampire"
+      performer: "Jenifer Foote"
+      person_id: "54407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy Westenra"
+      performer: "Kelli O'Hara"
+      person_id: "63060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Matthew Nardozzi"
+      person_id: "76745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Megan Sikora"
+      person_id: "77974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mina Murray"
+      performer: "Melissa Errico"
+      person_id: "78097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Vampire"
+      performer: "Melissa Fagan"
+      person_id: "78098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Michael Herwitz"
+      person_id: "78760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Vampire"
+      performer: "Pamela Jordan"
+      person_id: "86649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Seward"
+      performer: "Shonn Wiley"
+      person_id: "99991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abraham Van Helsing"
+      performer: "Stephen McKinley+Henderson"
+      person_id: "101343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dracula"
+      performer: "Tom Hewitt"
+      person_id: "105440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Vampire"
+      performer: "Tracy Miller"
+      person_id: "106081"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Christopher Hampton"
+      person_id: "18087"
+    - department: "music"
+      role: "musical director"
+      name: "Constantine Kitsopoulos"
+      person_id: "19631"
+    - department: "music"
+      role: "orchestrator"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "associate conductor"
+      name: "Ethyl Will"
+      person_id: "32267"
+    - department: "music"
+      role: "composer"
+      name: "Frank Wildhorn"
+      person_id: "36091"
+    - department: "direction"
+      role: "assistant director"
+      name: "Daisy Walker"
+      person_id: "20497"
+    - department: "direction"
+      role: "director"
+      name: "Des McAnuff"
+      person_id: "23162"
+    - department: "direction"
+      role: "second assistant director"
+      name: "Holly Anne Ruggiero"
+      person_id: "47164"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Lillie Kae Stevens"
+      person_id: "67612"
+    - department: "direction"
+      role: "choreographer"
+      name: "Mindy Cooper"
+      person_id: "80227"
+    - department: "direction"
+      role: "fight director"
+      name: "Steve Rankin"
+      person_id: "101574"
+    - department: "design"
+      role: "sound designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "make-up designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "costume designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "scenic designer"
+      name: "Heidi Ettinger"
+      person_id: "44926"
+    - department: "design"
+      role: "projection programmer"
+      name: "Hillary Knox"
+      person_id: "47065"
+    - department: "design"
+      role: "lighting designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "assistant projection designer"
+      name: "Jason Thompson"
+      person_id: "53202"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Luke Cantarella"
+      person_id: "70161"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Mark T Simpson"
+      person_id: "74817"
+    - department: "design"
+      role: "projection designer"
+      name: "Michael Clark"
+      person_id: "78539"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Michael Zecker"
+      person_id: "79311"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Patricia Nichols"
+      person_id: "87071"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Sten Severson"
+      person_id: "101103"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Todd Potter"
+      person_id: "105247"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (in association with)"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
+    - role: "executive producer"
+      name: "Dodger Management Group"
+      person_id: "23691"
+  crew:
+    - role: "assistant stage manager"
+      name: "Alex Lyu Volckhausen"
+      person_id: "2514"
+    - role: "production stage manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - role: "stage manager"
+      name: "Kelly Martindale"
+      person_id: "63094"
+  orchestra:
+    - instrument: "percussion"
+      performer: "Barbara Merjan"
+      person_id: "8322"
+      chair: null
+    - instrument: "cello"
+      performer: "Chungsun Kim"
+      person_id: "18241"
+      chair: null
+    - instrument: "reeds"
+      performer: "Richard A Heckman"
+      person_id: "92451"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Dracula
@@ -34,8 +383,14 @@ sources:
 | Previewed from | — |
 | Closed | 2005-01-02 |
 | Performances | 157 |
-| Theatre | Belasco Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,21 +398,32 @@ sources:
 | --- | --- |
 | Abraham Van Helsing | Stephen McKinley+Henderson |
 | Arthur Holmwood | Chris Hoch |
-| Child | Matthew Nardozzi, Michael Herwitz |
+| Child | Matthew Nardozzi |
+| Child | Michael Herwitz |
 | Dracula | Tom Hewitt |
-| Ensemble | Elizabeth Loyocano, Graham Rowat |
-| First Vampire | Jenifer Foote, Tracy Miller |
+| Ensemble | Elizabeth Loyocano |
+| Ensemble | Graham Rowat |
+| First Vampire | Tracy Miller |
+| First Vampire | Jenifer Foote |
 | Jack Seward | Shonn Wiley |
 | Jonathan Harker | Darren Ritchie |
 | Lucy Westenra | Kelli O'Hara |
 | Mina Murray | Melissa Errico |
-| Performer | Anthony Holds, Megan Sikora |
-| Quincey Morris | Bart Shatto, Chuck Wagner |
+| Performer | Anthony Holds |
+| Performer | Megan Sikora |
+| Quincey Morris | Chuck Wagner |
+| Quincey Morris | Bart Shatto |
 | Renfield | Don Stephenson |
-| Second Vampire | Celina Carvajal, Elizabeth Loyacano |
-| Third Vampire | Melissa Fagan, Pamela Jordan |
+| Second Vampire | Celina Carvajal |
+| Second Vampire | Elizabeth Loyacano |
+| Third Vampire | Melissa Fagan |
+| Third Vampire | Pamela Jordan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -148,16 +514,33 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | special effects | Chic Silber |
 | technical supervisor | Don S Gilmore |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

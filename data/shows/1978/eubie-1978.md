@@ -1,30 +1,330 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2826"
 title: "Eubie!"
 slug: "eubie-1978"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1978-09-20"
-closing_date: "1979-10-07"
-preview_date: null
-performances: 439
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Ambassador Theatre"
-  city: "New York"
-  id: "6987"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1978-09-20"
+  closing: "1979-10-07"
+counts:
+  previews: null
+  performances: 439
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "1978-09-20"
+      end: "1979-10-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Alaina Reed"
+      person_id: "1734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bernard J Marsh"
+      person_id: "9619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carol Lynn Maillard"
+      person_id: "14775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "David Jackson"
+      person_id: "21882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Deborah Burrell"
+      person_id: "22667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ethel Beatty"
+      person_id: "31941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gregory Hines"
+      person_id: "41977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Janet Powell"
+      person_id: "52929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jeffery V Thompson"
+      person_id: "54263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jeffrey V Thompson"
+      person_id: "54362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jenifer Lewis"
+      person_id: "54408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leslie Dockery"
+      person_id: "66676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lonnie McNeil"
+      person_id: "68491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lynnie Godfrey"
+      person_id: "70524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marion Ramsey"
+      person_id: "74179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Maurice Hines"
+      person_id: "77164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mel Johnson Jr."
+      person_id: "78013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nathan Jennings Jr."
+      person_id: "83926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Skip Cunningham"
+      person_id: "100381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Terry Burrell"
+      person_id: "103520"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger"
+      name: "Danny Holgate"
+      person_id: "21177"
+    - department: "music"
+      role: "composer"
+      name: "Eubie Blake"
+      person_id: "32298"
+    - department: "music"
+      role: "orchestrator"
+      name: "Neal Tate"
+      person_id: "84021"
+    - department: "music"
+      role: "lyricist"
+      name: "Noble Sissle"
+      person_id: "85070"
+    - department: "music"
+      role: "musical director"
+      name: "Vicki Carter"
+      person_id: "107093"
+    - department: "direction"
+      role: "choreographer"
+      name: "Billy Wilson"
+      person_id: "11637"
+    - department: "direction"
+      role: "director"
+      name: "Julianne Boyd"
+      person_id: "61126"
+    - department: "design"
+      role: "costume designer"
+      name: "Bernard Johnson"
+      person_id: "9623"
+    - department: "design"
+      role: "scenic designer"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "sound designer"
+      name: "Lou Gonzalez"
+      person_id: "68890"
+    - department: "design"
+      role: "lighting designer"
+      name: "William Mintzer"
+      person_id: "111188"
+  producers:
+    - role: "producer"
+      name: "Ashton Springer"
+      person_id: "7500"
+    - role: "producer (in association with)"
+      name: "Frank C Pierson"
+      person_id: "35269"
+    - role: "associate producer"
+      name: "John N. Hart Jr."
+      person_id: "58220"
+  crew:
+    - role: "production stage manager"
+      name: "Donald Christy"
+      person_id: "24202"
+    - role: "stage manager"
+      name: "Harrison Avery"
+      person_id: "43666"
+  orchestra:
+    - instrument: "trombone"
+      performer: "Arthur Hamilton"
+      person_id: "7046"
+      chair: null
+    - instrument: "trumpet, flugel horn"
+      performer: "EV Perry"
+      person_id: "26320"
+      chair: null
+    - instrument: "lead trumpet"
+      performer: "Ernest Royal"
+      person_id: "31573"
+      chair: null
+    - instrument: "bass, tuba"
+      performer: "Gregory Maker"
+      person_id: "41989"
+      chair: null
+    - instrument: "drums"
+      performer: "Percy Brice"
+      person_id: "88837"
+      chair: null
+    - instrument: "guitar-harmonica, banjo, flute"
+      performer: "Rudy Stevenson"
+      person_id: "96827"
+      chair: null
+    - instrument: "saxophone, clarinet, flute"
+      performer: "Zane Paul"
+      person_id: "112517"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Eubie!"
+  url: "https://en.wikipedia.org/wiki/Eubie%21"
+  pageid: 4023594
+  match_score: 4
+  summary: "Eubie! is a revue featuring the jazz and ragtime music of composer Eubie Blake, with lyrics by Noble Sissle, Andy Razaf, Johnny Brandon, F. E. Miller, and Jim Europe. The revue features no book, simply showcasing 23 of Eubie Blake's popular songs. The show was conceived by Julianne Boyd and opened in 1978, receiving positive reviews from Time, Newsweek, Variety, Backstage, and The Today Show."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Eubie!
 
 *Original revue · opened 20 September 1978 at the Ambassador Theatre, New York*
+
+## Summary
+
+Eubie! is a revue featuring the jazz and ragtime music of composer Eubie Blake, with lyrics by Noble Sissle, Andy Razaf, Johnny Brandon, F. E. Miller, and Jim Europe. The revue features no book, simply showcasing 23 of Eubie Blake's popular songs. The show was conceived by Julianne Boyd and opened in 1978, receiving positive reviews from Time, Newsweek, Variety, Backstage, and The Today Show.
 
 ## Run
 
@@ -34,16 +334,45 @@ sources:
 | Previewed from | — |
 | Closed | 1979-10-07 |
 | Performances | 439 |
-| Theatre | Ambassador Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Alaina Reed, Bernard J Marsh, Carol Lynn Maillard, David Jackson, Deborah Burrell, Ethel Beatty, Gregory Hines, Janet Powell, Jeffery V Thompson, Jeffrey V Thompson, Jenifer Lewis, Leslie Dockery, Lonnie McNeil, Lynnie Godfrey, Marion Ramsey, Maurice Hines, Mel Johnson Jr., Nathan Jennings Jr., Skip Cunningham, Terry Burrell |
+| Performer | Skip Cunningham |
+| Performer | Terry Burrell |
+| Performer | Carol Lynn Maillard |
+| Performer | Alaina Reed |
+| Performer | David Jackson |
+| Performer | Deborah Burrell |
+| Performer | Ethel Beatty |
+| Performer | Gregory Hines |
+| Performer | Janet Powell |
+| Performer | Jeffery V Thompson |
+| Performer | Jeffrey V Thompson |
+| Performer | Jenifer Lewis |
+| Performer | Leslie Dockery |
+| Performer | Lonnie McNeil |
+| Performer | Lynnie Godfrey |
+| Performer | Marion Ramsey |
+| Performer | Maurice Hines |
+| Performer | Mel Johnson Jr. |
+| Performer | Nathan Jennings Jr. |
+| Performer | Bernard J Marsh |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -107,16 +436,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | conceiver | Julianne Boyd |
 | production supervisor | Ron Abbott |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Eubie!](https://en.wikipedia.org/wiki/Eubie%21) (CC BY-SA).

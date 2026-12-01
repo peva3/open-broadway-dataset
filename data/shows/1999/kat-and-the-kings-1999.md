@@ -1,30 +1,365 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5404"
 title: "Kat and the Kings"
 slug: "kat-and-the-kings-1999"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1999-08-19"
-closing_date: "2000-01-02"
-preview_date: null
-performances: 157
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1999-08-19"
+  closing: "2000-01-02"
+counts:
+  previews: null
+  performances: 157
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1999-08-19"
+      end: "2000-01-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Magoo"
+      performer: "Alistair Izobell"
+      person_id: "3620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magoo"
+      performer: "E Clayton Cornelious"
+      person_id: "26059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Kat Diamond"
+      performer: "Jody J Abrahams"
+      person_id: "56205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballie"
+      performer: "Junaid Booysen"
+      person_id: "61373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy Dixon"
+      performer: "Kim Louis"
+      person_id: "63804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bingo"
+      performer: "Loukmaan Adams"
+      person_id: "69674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy Dixon"
+      performer: "Pia Glenn"
+      person_id: "90134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kat Diamond"
+      performer: "Rudy Roberson"
+      person_id: "96824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kat Diamond"
+      performer: "Terry Hector"
+      person_id: "103546"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "David Kramer"
+      person_id: "21931"
+    - department: "music"
+      role: "associate conductor"
+      name: "Francisco Contento"
+      person_id: "35116"
+    - department: "music"
+      role: "musical supervisor"
+      name: "Gary Hind"
+      person_id: "37714"
+    - department: "music"
+      role: "musical director"
+      name: "Jeff Lams"
+      person_id: "54193"
+    - department: "music"
+      role: "composer"
+      name: "Taliep Petersen"
+      person_id: "102960"
+    - department: "music"
+      role: "music arranger"
+      name: "Taliep Petersen"
+      person_id: "102960"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "David Kramer"
+      person_id: "21931"
+    - department: "direction"
+      role: "choreographer"
+      name: "Loukmaan Adams"
+      person_id: "69674"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Andrew Voeller"
+      person_id: "4815"
+    - department: "design"
+      role: "lighting designer"
+      name: "Howard Harrison"
+      person_id: "47427"
+    - department: "design"
+      role: "sound designer"
+      name: "Orbital Sound"
+      person_id: "86110"
+    - department: "design"
+      role: "costume designer"
+      name: "Saul Radomsky"
+      person_id: "98873"
+  producers:
+    - role: "producer"
+      name: "Judith Rosenbauer"
+      person_id: "60729"
+    - role: "producer (in association with)"
+      name: "Marc Routh"
+      person_id: "72048"
+    - role: "producer (by special arrangement with)"
+      name: "Nick Salmon"
+      person_id: "84708"
+    - role: "associate producer"
+      name: "Patrick Molony"
+      person_id: "87236"
+  crew:
+    - role: "production stage manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+    - role: "stage manager"
+      name: "Paul J Smith"
+      person_id: "87714"
+  orchestra:
+    - instrument: "bass"
+      performer: "Francisco Centeno"
+      person_id: "35115"
+      chair: null
+    - instrument: "guitar"
+      performer: "Jerome Harris"
+      person_id: "54803"
+      chair: null
+    - instrument: "sax / flute"
+      performer: "Mark Gross"
+      person_id: "74642"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Ravi Best"
+      person_id: "91454"
+      chair: null
+    - instrument: "drums"
+      performer: "Warren Odze"
+      person_id: "109541"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1999-08-08"
+  last_week: "2000-01-02"
+  weeks: 22
+  total_gross: 3418286
+  total_attendance: 94995
+  total_performances: 157
+  average_ticket: 35.98
+  average_capacity_pct: 50.8
+  best_week: "2000-01-02"
+  best_week_gross: 211530
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1999-08-08"
+      gross: 58647
+      attendance: 1999
+      capacity_pct: 46.1
+      performances: 0
+    - week: "1999-08-15"
+      gross: 134916
+      attendance: 4298
+      capacity_pct: 49.56
+      performances: 0
+    - week: "1999-08-22"
+      gross: 129923
+      attendance: 3894
+      capacity_pct: 44.9
+      performances: 5
+    - week: "1999-08-29"
+      gross: 165374
+      attendance: 5029
+      capacity_pct: 57.99
+      performances: 8
+    - week: "1999-09-05"
+      gross: 186403
+      attendance: 5406
+      capacity_pct: 62.34
+      performances: 8
+    - week: "1999-09-12"
+      gross: 108091
+      attendance: 3218
+      capacity_pct: 37.11
+      performances: 8
+    - week: "1999-09-19"
+      gross: 126580
+      attendance: 3630
+      capacity_pct: 41.86
+      performances: 8
+    - week: "1999-09-26"
+      gross: 148900
+      attendance: 4175
+      capacity_pct: 48.14
+      performances: 8
+    - week: "1999-10-03"
+      gross: 148314
+      attendance: 4187
+      capacity_pct: 48.28
+      performances: 8
+    - week: "1999-10-10"
+      gross: 201525
+      attendance: 5409
+      capacity_pct: 62.37
+      performances: 8
+    - week: "1999-10-17"
+      gross: 182318
+      attendance: 5060
+      capacity_pct: 58.35
+      performances: 8
+    - week: "1999-10-24"
+      gross: 177111
+      attendance: 5053
+      capacity_pct: 58.27
+      performances: 8
+    - week: "1999-10-31"
+      gross: 142800
+      attendance: 4340
+      capacity_pct: 50.05
+      performances: 8
+    - week: "1999-11-07"
+      gross: 132604
+      attendance: 3643
+      capacity_pct: 42.01
+      performances: 8
+    - week: "1999-11-14"
+      gross: 182975
+      attendance: 4989
+      capacity_pct: 57.53
+      performances: 8
+    - week: "1999-11-21"
+      gross: 170554
+      attendance: 4460
+      capacity_pct: 51.43
+      performances: 8
+    - week: "1999-11-28"
+      gross: 206588
+      attendance: 4465
+      capacity_pct: 51.49
+      performances: 8
+    - week: "1999-12-05"
+      gross: 162469
+      attendance: 4251
+      capacity_pct: 49.02
+      performances: 8
+    - week: "1999-12-12"
+      gross: 163570
+      attendance: 4400
+      capacity_pct: 50.74
+      performances: 8
+    - week: "1999-12-19"
+      gross: 144599
+      attendance: 4098
+      capacity_pct: 47.26
+      performances: 8
+    - week: "1999-12-26"
+      gross: 132495
+      attendance: 3524
+      capacity_pct: 40.64
+      performances: 8
+    - week: "2000-01-02"
+      gross: 211530
+      attendance: 5467
+      capacity_pct: 63.04
+      performances: 8
+wikipedia:
+  title: "Kat and the Kings"
+  url: "https://en.wikipedia.org/wiki/Kat_and_the_Kings"
+  pageid: 10391909
+  match_score: 9
+  summary: "Kat and the Kings is a South African musical with a book and lyrics by David Kramer and music by Taliep Petersen.\nSet in late-1950s South Africa, it focuses on teenager Kat Diamond, who believes he's the best singer and dancer in District Six, a multi-racial slum in Cape Town. With his friends Ballie, Magoo, Bingo, and Lucy, he forms the a cappella group the Cavalla Kings, and the quintet - emulating the American doo wop and rock and roll they adore - becomes a sensation, graduating from street corners to \"whites only\" nightclubs (where the dictates of apartheid force them to use the rear entrance) and a recording contract.\nThe show was inspired by the memories of Salie Daniels, the real-life Kat who appeared as the narrator in the original production. After touring South Africa, the show was invited to the Tricycle Theatre in Kilburn in November 1997, and returned to that venue prior to its opening in the West End.  Directed by Kramer and choreographed by Loukmaan Adams and Jody Abrahams, it opened on March 23, 1998 at the Vaudeville Theatre, where it ran for slightly more than four months. In addition to Daniels, the cast included Abrahams as the young Kat, Adams as Bingo, …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Kat and the Kings
 
 *Original musical · opened 19 August 1999 at the Cort Theatre (Broadway), New York*
+
+## Summary
+
+Kat and the Kings is a South African musical with a book and lyrics by David Kramer and music by Taliep Petersen.
+Set in late-1950s South Africa, it focuses on teenager Kat Diamond, who believes he's the best singer and dancer in District Six, a multi-racial slum in Cape Town. With his friends Ballie, Magoo, Bingo, and Lucy, he forms the a cappella group the Cavalla Kings, and the quintet - emulating the American doo wop and rock and roll they adore - becomes a sensation, graduating from street corners to "whites only" nightclubs (where the dictates of apartheid force them to use the rear entrance) and a recording contract.
+The show was inspired by the memories of Salie Daniels, the real-life Kat who appeared as the narrator in the original production. After touring South Africa, the show was invited to the Tricycle Theatre in Kilburn in November 1997, and returned to that venue prior to its opening in the West End.  Directed by Kramer and choreographed by Loukmaan Adams and Jody Abrahams, it opened on March 23, 1998 at the Vaudeville Theatre, where it ran for slightly more than four months. In addition to Daniels, the cast included Abrahams as the young Kat, Adams as Bingo, …
 
 ## Run
 
@@ -34,8 +369,14 @@ sources:
 | Previewed from | — |
 | Closed | 2000-01-02 |
 | Performances | 157 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,12 +384,19 @@ sources:
 | --- | --- |
 | Ballie | Junaid Booysen |
 | Bingo | Loukmaan Adams |
-| Kat Diamond | Rudy Roberson, Terry Hector |
-| Lucy Dixon | Kim Louis, Pia Glenn |
-| Magoo | Alistair Izobell, E Clayton Cornelious |
+| Kat Diamond | Terry Hector |
+| Kat Diamond | Rudy Roberson |
+| Lucy Dixon | Kim Louis |
+| Lucy Dixon | Pia Glenn |
+| Magoo | E Clayton Cornelious |
+| Magoo | Alistair Izobell |
 | Young Kat Diamond | Jody J Abrahams |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -116,16 +464,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 22 |
+| First report | 1999-08-08 |
+| Last report | 2000-01-02 |
+| Total gross | $3,418,286 |
+| Paid attendance | 94,995 |
+| Reported performances | 157 |
+| Average ticket | $35.98 |
+| Average capacity | 50.8% |
+| Best week | 2000-01-02 · $211,530 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Kat and the Kings](https://en.wikipedia.org/wiki/Kat_and_the_Kings) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

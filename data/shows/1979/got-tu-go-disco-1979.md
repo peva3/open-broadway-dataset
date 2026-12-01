@@ -1,30 +1,391 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4874"
 title: "Got Tu Go Disco"
 slug: "got-tu-go-disco-1979"
+aliases:
+  - "Gottu Go Disco (alternate title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1979-06-25"
-closing_date: "1979-06-30"
-preview_date: null
-performances: 8
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Minskoff Theatre"
-  city: "New York"
-  id: "7393"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1979-06-25"
+  closing: "1979-06-30"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Minskoff Theatre"
+      city: "New York"
+      start: "1979-06-25"
+      end: "1979-06-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dancing Ensemble"
+      performer: "Adrian Rosario"
+      person_id: "1171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Inter-mish-un\" Singer"
+      performer: "Billy Newton Davis"
+      person_id: "11591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spinner"
+      performer: "Bob Pettie"
+      person_id: "12118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Bronna Lipton"
+      person_id: "13056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cubby"
+      performer: "Charlie Serrano"
+      person_id: "17237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Christine Jacobsen"
+      person_id: "17930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Conni Marie Brazelton"
+      person_id: "19430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Dee Ranzweiler"
+      person_id: "22774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Gerri Griffin"
+      person_id: "40084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Gloria Covington"
+      person_id: "41042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cassette"
+      performer: "Irene Cara"
+      person_id: "48404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Jack Magradey"
+      person_id: "50451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Jamie Patterson"
+      person_id: "52358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lila"
+      performer: "Jane Holzer"
+      person_id: "52619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Jodi Moccia"
+      person_id: "56192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Narrator/Vitus"
+      performer: "Joe Masiell"
+      person_id: "56411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Julia Lema"
+      person_id: "60984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pete"
+      performer: "Justin Ross"
+      person_id: "61597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Contact"
+      performer: "Laurie Dawn Skinner"
+      person_id: "65179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minnie"
+      performer: "Lisa Raggio"
+      person_id: "68044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marc"
+      performer: "Marc Benecke"
+      person_id: "71980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Mark Manley"
+      person_id: "74719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Miguel Gonz"
+      person_id: "79553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy"
+      performer: "Patrick Jude"
+      person_id: "87206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Patrick Kinser Lau"
+      person_id: "87213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antwerp"
+      performer: "Patti Karr"
+      person_id: "87352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Peter Kapetan"
+      person_id: "89261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Prudence Darby"
+      person_id: "90460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snap-Flash"
+      performer: "Rhetta Hughes"
+      person_id: "92368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Robin Lynn Beck"
+      person_id: "95153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Ronald Dunham"
+      person_id: "95749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Sue Samuels"
+      person_id: "101947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Swing"
+      performer: "Tony Constantine"
+      person_id: "105867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Willie Rosario"
+      person_id: "111775"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Betty Rowland"
+      person_id: "10797"
+    - department: "music"
+      role: "orchestrator"
+      name: "Kenny Lehman"
+      person_id: "63499"
+    - department: "direction"
+      role: "choreographer"
+      name: "Jo Jo Smith"
+      person_id: "55763"
+    - department: "direction"
+      role: "director"
+      name: "Larry Forde"
+      person_id: "64695"
+    - department: "design"
+      role: "special effects designer"
+      name: "Chris Langhart"
+      person_id: "17730"
+    - department: "design"
+      role: "costume designer"
+      name: "Joe Eula"
+      person_id: "56312"
+    - department: "design"
+      role: "sound designer"
+      name: "Lenny Will"
+      person_id: "65985"
+    - department: "design"
+      role: "lighting designer"
+      name: "SA Cohen"
+      person_id: "97690"
+  producers:
+    - role: "producer (in association with)"
+      name: "Bill Spitalsky"
+      person_id: "11285"
+    - role: "producer"
+      name: "Jerry Brandt"
+      person_id: "54895"
+  crew:
+    - role: "stage manager"
+      name: "Arlene Grayson"
+      person_id: "6573"
+    - role: "assistant stage manager"
+      name: "Les Magerman"
+      person_id: "66604"
+    - role: "production stage manager"
+      name: "Michael Turque"
+      person_id: "79245"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Got tu Go Disco"
+  url: "https://en.wikipedia.org/wiki/Got_tu_Go_Disco"
+  pageid: 70675652
+  match_score: 9
+  summary: "Got tu Go Disco is a musical with music and lyrics by Kenny Lehman, John Davis, Ray Chew, Nat Adderley Jr., Thomas Jones, Wayne Morrison, Steve Boston, Eugene Narmore, Betty Rowland, Jerry Powell and a book by John Zodrow. Following nine previews, the show opened on Broadway in June 1979, where it ran for eight performances.\nThe plot adapts the Cinderella story to a nightclub setting, as the young woman Cassette sells clothes by day and becomes queen of the dancefloor by night."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Got Tu Go Disco
 
 *Original musical · opened 25 June 1979 at the Minskoff Theatre, New York*
+
+## Summary
+
+Got tu Go Disco is a musical with music and lyrics by Kenny Lehman, John Davis, Ray Chew, Nat Adderley Jr., Thomas Jones, Wayne Morrison, Steve Boston, Eugene Narmore, Betty Rowland, Jerry Powell and a book by John Zodrow. Following nine previews, the show opened on Broadway in June 1979, where it ran for eight performances.
+The plot adapts the Cinderella story to a nightclub setting, as the young woman Cassette sells clothes by day and becomes queen of the dancefloor by night.
 
 ## Run
 
@@ -34,8 +395,14 @@ sources:
 | Previewed from | — |
 | Closed | 1979-06-30 |
 | Performances | 8 |
-| Theatre | Minskoff Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Minskoff Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,18 +414,40 @@ sources:
 | Cassette | Irene Cara |
 | Contact | Laurie Dawn Skinner |
 | Cubby | Charlie Serrano |
-| Dancing Ensemble | Adrian Rosario, Bronna Lipton, Christine Jacobsen, Conni Marie Brazelton, Dee Ranzweiler, Jamie Patterson, Jodi Moccia, Julia Lema, Mark Manley, Miguel Gonz, Patrick Kinser Lau, Peter Kapetan, Prudence Darby, Ronald Dunham, Sue Samuels, Willie Rosario |
+| Dancing Ensemble | Sue Samuels |
+| Dancing Ensemble | Willie Rosario |
+| Dancing Ensemble | Adrian Rosario |
+| Dancing Ensemble | Bronna Lipton |
+| Dancing Ensemble | Christine Jacobsen |
+| Dancing Ensemble | Conni Marie Brazelton |
+| Dancing Ensemble | Dee Ranzweiler |
+| Dancing Ensemble | Jamie Patterson |
+| Dancing Ensemble | Jodi Moccia |
+| Dancing Ensemble | Julia Lema |
+| Dancing Ensemble | Mark Manley |
+| Dancing Ensemble | Miguel Gonz |
+| Dancing Ensemble | Patrick Kinser Lau |
+| Dancing Ensemble | Peter Kapetan |
+| Dancing Ensemble | Prudence Darby |
+| Dancing Ensemble | Ronald Dunham |
 | Lila | Jane Holzer |
 | Male Swing | Tony Constantine |
 | Marc | Marc Benecke |
 | Minnie | Lisa Raggio |
 | Narrator/Vitus | Joe Masiell |
 | Pete | Justin Ross |
-| Singing Ensemble | Gerri Griffin, Gloria Covington, Jack Magradey, Robin Lynn Beck |
+| Singing Ensemble | Gerri Griffin |
+| Singing Ensemble | Gloria Covington |
+| Singing Ensemble | Jack Magradey |
+| Singing Ensemble | Robin Lynn Beck |
 | Snap-Flash | Rhetta Hughes |
 | Spinner | Bob Pettie |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -102,6 +491,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Michael Turque |
 | stage manager | Arlene Grayson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -112,17 +505,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | settings | James Hamilton |
 | theatre owner / operator | Minskoff Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Got tu Go Disco](https://en.wikipedia.org/wiki/Got_tu_Go_Disco) (CC BY-SA).

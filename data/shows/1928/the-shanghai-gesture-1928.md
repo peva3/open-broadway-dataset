@@ -1,30 +1,261 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317981"
 title: "The Shanghai Gesture"
 slug: "the-shanghai-gesture-1928"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1928-02-13"
-closing_date: null
-preview_date: null
-performances: 16
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Century Theatre"
-  city: "New York"
-  id: "7180"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-02-13"
+  closing: null
+counts:
+  previews: null
+  performances: 16
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Century Theatre"
+      city: "New York"
+      start: "1928-02-13"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Apprentice Mouse"
+      performer: "Beatrice Bayard"
+      person_id: "8735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apprentice Mouse"
+      performer: "Bobby Lee"
+      person_id: "12301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caesar Hawkins"
+      performer: "C Haviland Chappell"
+      person_id: "13755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Oshima"
+      performer: "C Henry Gordon"
+      person_id: "13758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "M. Le Compte de Michot"
+      performer: "Charles Mather"
+      person_id: "16705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lin Chi"
+      performer: "Conrad Cantzen"
+      person_id: "19494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Le Comptesse de Michot"
+      performer: "Eunice Lyle"
+      person_id: "32549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother Goddam"
+      performer: "Florence Reed"
+      person_id: "34224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dudley Gregory"
+      performer: "Frank Hotaling"
+      person_id: "35579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ni Pau"
+      performer: "Georgia Decker"
+      person_id: "39705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Dudley Gregory"
+      performer: "Gladys Heaney"
+      person_id: "40802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apprentice Mouse"
+      performer: "Helen Ray"
+      person_id: "45539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir John Blessington"
+      performer: "Henry Warwick"
+      person_id: "46441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Querebro d'Achuna"
+      performer: "J Carrol Nash"
+      person_id: "49322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ex-Envoy Mandarin Koo Lot Foo"
+      performer: "Langdon Bruce"
+      person_id: "64583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ching Chang Mary"
+      performer: "Louie Emery"
+      person_id: "68966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donna Querebro d'Achuna"
+      performer: "Margarita Orlova"
+      person_id: "72745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Poppy"
+      performer: "Mary Fowler"
+      person_id: "75776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Blessington"
+      performer: "Mayme Kelso"
+      person_id: "77857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Guy Charteris"
+      performer: "Percy Waram"
+      person_id: "88897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apprentice Mouse"
+      performer: "Ruth Weeker"
+      person_id: "97476"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+  producers:
+    - role: "producer"
+      name: "A H Woods"
+      person_id: "211"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Shanghai Gesture"
+  url: "https://en.wikipedia.org/wiki/The_Shanghai_Gesture"
+  pageid: 1563948
+  match_score: 7
+  summary: "The Shanghai Gesture is a 1941 American film noir directed by Josef von Sternberg and starring Gene Tierney, Walter Huston, Victor Mature, and Ona Munson.\nThe film The Shanghai Gesture is based on a Broadway play The Shanghai Gesture by John Colton. It was adapted for the screen by Sternberg and produced by Arnold Pressburger for United Artists.\nBoris Leven received an Academy Award nomination for Best Art Direction, while Richard Hageman was nominated for Best Original Music Score."
+  plot: "The film begins in Shanghai, China, with the police arresting Dixie Pomeroy, a penniless chorus girl from Brooklyn. However, a man named Doctor Omar intervenes and bribes the police; they release Dixie into his custody. He takes her to a casino in the European sector of city that owned by \"Mother\" Gin Sling, his boss.\nMeanwhile, Victoria's father, Sir Guy Charteris, has purchase a large tract of land in Shanghai for development, including the casino building. The city authorities tell Gin Sling that she has until Chinese New Year, five or six weeks away, to vacate the premises.  Her only option is to move the casino into the Chinese section, which will severely impact her business.\nGin Sling orders her minions to find out the identify of the person buying the property. Dixie is able to identify Charteris as the buyer since he had taken her out several times. Dixie proves to be an unexpected source of information; Charteris had taken her out to dinner a number of times, then dumped her before his daughter arrived in Shanghai From Dixie's description, Gin Sling realizes Charteris is someone from her past.\nVictoria has become infatuated with Omar and addicted to gambling and alcohol. Although Victoria is contemptuous of Gin Sling, she allows her credit to cover her ever-growing losses. At one point, someone tries to sell Poppy's valuable necklace to her father. Realizing that his daughter is in deep trouble, Charteris orders her to fly back to England\nMeanwhile, Gin Sling had invited Charteris and other important dignitaries to a Chinese New Year dinner party. Charteris at first declines, but then changes his mind. At the dinner, Gin Sling exposes his disgraceful past. Years ago Charteris, then calling himself Victor Dawson, had married Gin Sling and they had a baby. At the party, Gin Sling accuses Charteris of abandoning her, taking her money and the baby, leaving her destitute and alone. Gin Sling wandered through China until she reached Shanghai. There, Percival Howe had faith in her and backed her financially, allowing her to work her way up to her current position.\nAt this point, Victoria appears in the casino.  As Charteris takes his wayward daughter out, he tells Van Elst privately to come to his office the next morning to pick up a £20,000 check for Gin Sling. Van Elst was to tell Gin Sling that \"the funds she claims I took are, and always have been in an account in her name\" in a North China bank. \nVictoria breaks away from her father and reenters the casino, where the other guests have left. When Charteris returns to retrieve her, he is confronted by Gin Sling. He then reveals to Gin Sling that Victoria is her daughter. He had found her abandoned in a hospital and took her to England.\nGin Sling then tries to talk to Victoria alone, revealing that she is her mother. When Victoria continues insulting her, Gin Sling shoots her dead. Gin Sling then remarks to Howe that this is something she cannot bribe her way out of. The muscular minion, standing outside with Charteris, delivers the bitingly ironic last line \"you likee Chinese New Year?\" as Charteris realizes what has happened."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Shanghai Gesture
 
 *Revival play · opened 13 February 1928 at the Century Theatre, New York*
+
+## Summary
+
+The Shanghai Gesture is a 1941 American film noir directed by Josef von Sternberg and starring Gene Tierney, Walter Huston, Victor Mature, and Ona Munson.
+The film The Shanghai Gesture is based on a Broadway play The Shanghai Gesture by John Colton. It was adapted for the screen by Sternberg and produced by Arnold Pressburger for United Artists.
+Boris Leven received an Academy Award nomination for Best Art Direction, while Richard Hageman was nominated for Best Original Music Score.
 
 ## Run
 
@@ -34,14 +265,23 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 16 |
-| Theatre | Century Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Century Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Apprentice Mouse | Beatrice Bayard, Bobby Lee, Helen Ray, Ruth Weeker |
+| Apprentice Mouse | Bobby Lee |
+| Apprentice Mouse | Helen Ray |
+| Apprentice Mouse | Beatrice Bayard |
+| Apprentice Mouse | Ruth Weeker |
 | Caesar Hawkins | C Haviland Chappell |
 | Ching Chang Mary | Louie Emery |
 | Don Querebro d'Achuna | J Carrol Nash |
@@ -60,7 +300,15 @@ sources:
 | Sir Guy Charteris | Percy Waram |
 | Sir John Blessington | Henry Warwick |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -68,11 +316,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Guthrie McClintic |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | A H Woods |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -80,19 +340,43 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | John Colton |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The film begins in Shanghai, China, with the police arresting Dixie Pomeroy, a penniless chorus girl from Brooklyn. However, a man named Doctor Omar intervenes and bribes the police; they release Dixie into his custody. He takes her to a casino in the European sector of city that owned by "Mother" Gin Sling, his boss.
+Meanwhile, Victoria's father, Sir Guy Charteris, has purchase a large tract of land in Shanghai for development, including the casino building. The city authorities tell Gin Sling that she has until Chinese New Year, five or six weeks away, to vacate the premises.  Her only option is to move the casino into the Chinese section, which will severely impact her business.
+Gin Sling orders her minions to find out the identify of the person buying the property. Dixie is able to identify Charteris as the buyer since he had taken her out several times. Dixie proves to be an unexpected source of information; Charteris had taken her out to dinner a number of times, then dumped her before his daughter arrived in Shanghai From Dixie's description, Gin Sling realizes Charteris is someone from her past.
+Victoria has become infatuated with Omar and addicted to gambling and alcohol. Although Victoria is contemptuous of Gin Sling, she allows her credit to cover her ever-growing losses. At one point, someone tries to sell Poppy's valuable necklace to her father. Realizing that his daughter is in deep trouble, Charteris orders her to fly back to England
+Meanwhile, Gin Sling had invited Charteris and other important dignitaries to a Chinese New Year dinner party. Charteris at first declines, but then changes his mind. At the dinner, Gin Sling exposes his disgraceful past. Years ago Charteris, then calling himself Victor Dawson, had married Gin Sling and they had a baby. At the party, Gin Sling accuses Charteris of abandoning her, taking her money and the baby, leaving her destitute and alone. Gin Sling wandered through China until she reached Shanghai. There, Percival Howe had faith in her and backed her financially, allowing her to work her way up to her current position.
+At this point, Victoria appears in the casino.  As Charteris takes his wayward daughter out, he tells Van Elst privately to come to his office the next morning to pick up a £20,000 check for Gin Sling. Van Elst was to tell Gin Sling that "the funds she claims I took are, and always have been in an account in her name" in a North China bank. 
+Victoria breaks away from her father and reenters the casino, where the other guests have left. When Charteris returns to retrieve her, he is confronted by Gin Sling. He then reveals to Gin Sling that Victoria is her daughter. He had found her abandoned in a hospital and took her to England.
+Gin Sling then tries to talk to Victoria alone, revealing that she is her mother. When Victoria continues insulting her, Gin Sling shoots her dead. Gin Sling then remarks to Howe that this is something she cannot bribe her way out of. The muscular minion, standing outside with Charteris, delivers the bitingly ironic last line "you likee Chinese New Year?" as Charteris realizes what has happened.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Shanghai Gesture](https://en.wikipedia.org/wiki/The_Shanghai_Gesture) (CC BY-SA).

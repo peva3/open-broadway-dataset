@@ -1,30 +1,353 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11368"
 title: "Frost/Nixon"
 slug: "frost-nixon-2007"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2007-04-22"
-closing_date: "2007-08-19"
-preview_date: null
-performances: 137
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Bernard B. Jacobs Theatre"
-  city: "New York"
-  id: "5934"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2007-04-22"
+  closing: "2007-08-19"
+counts:
+  previews: null
+  performances: 137
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Bernard B. Jacobs Theatre"
+      city: "New York"
+      start: "2007-04-22"
+      end: "2007-08-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Antony Hagopian"
+      person_id: "6391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Zelnick"
+      performer: "Armand Schultz"
+      person_id: "6648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Nixon"
+      performer: "Bob Ari"
+      person_id: "11918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Brennan"
+      performer: "Corey Johnson"
+      person_id: "19750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dennis Cockrum"
+      person_id: "23015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Nixon"
+      performer: "Frank Langella"
+      person_id: "35664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Frost"
+      performer: "Michael Sheen"
+      person_id: "79170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Birt"
+      performer: "Remy Auberjonois"
+      person_id: "92110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Roxanna Hope"
+      person_id: "96460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evonne Goolagong"
+      performer: "Shira Gregory"
+      person_id: "99867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caroline Cushing"
+      performer: "Sonya Walger"
+      person_id: "100590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Reston"
+      performer: "Stephen Kunken"
+      person_id: "101317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swifty Lazar/Mike Wallace"
+      performer: "Stephen Rowe"
+      person_id: "101391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manolo Sanchez"
+      performer: "Triney Sandoval"
+      person_id: "106173"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Adam Cork"
+      person_id: "766"
+    - department: "direction"
+      role: "director"
+      name: "Michael Grandage"
+      person_id: "78724"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "scenic designer"
+      name: "Christopher Oram"
+      person_id: "18129"
+    - department: "design"
+      role: "video designer"
+      name: "Jon Driscoll"
+      person_id: "59025"
+    - department: "design"
+      role: "lighting designer"
+      name: "Neil Austin"
+      person_id: "84098"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Richard Mawbey"
+      person_id: "92966"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Scott Traugott"
+      person_id: "99074"
+  producers:
+    - role: "producer"
+      name: "Matthew Byam Shaw"
+      person_id: "76670"
+  crew:
+    - role: "stage manager"
+      name: "Lisa Buxbaum"
+      person_id: "67966"
+    - role: "production stage manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2007-04-01"
+  last_week: "2007-08-19"
+  weeks: 21
+  total_gross: 9395227
+  total_attendance: 141445
+  total_performances: 137
+  average_ticket: 66.42
+  average_capacity_pct: 82.7
+  best_week: "2007-08-19"
+  best_week_gross: 578717
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2007-04-01"
+      gross: 52085
+      attendance: 971
+      capacity_pct: 88.68
+      performances: 0
+    - week: "2007-04-08"
+      gross: 267283
+      attendance: 5090
+      capacity_pct: 66.41
+      performances: 0
+    - week: "2007-04-15"
+      gross: 335375
+      attendance: 6190
+      capacity_pct: 72.31
+      performances: 0
+    - week: "2007-04-22"
+      gross: 276606
+      attendance: 4566
+      capacity_pct: 53.34
+      performances: 1
+    - week: "2007-04-29"
+      gross: 370841
+      attendance: 5837
+      capacity_pct: 68.19
+      performances: 8
+    - week: "2007-05-06"
+      gross: 417472
+      attendance: 6622
+      capacity_pct: 77.36
+      performances: 8
+    - week: "2007-05-13"
+      gross: 446777
+      attendance: 6943
+      capacity_pct: 81.11
+      performances: 8
+    - week: "2007-05-20"
+      gross: 483641
+      attendance: 7239
+      capacity_pct: 84.57
+      performances: 8
+    - week: "2007-05-27"
+      gross: 469613
+      attendance: 7217
+      capacity_pct: 84.31
+      performances: 8
+    - week: "2007-06-03"
+      gross: 468104
+      attendance: 6893
+      capacity_pct: 80.53
+      performances: 8
+    - week: "2007-06-10"
+      gross: 529772
+      attendance: 7895
+      capacity_pct: 92.23
+      performances: 8
+    - week: "2007-06-17"
+      gross: 536068
+      attendance: 7994
+      capacity_pct: 93.39
+      performances: 8
+    - week: "2007-06-24"
+      gross: 551714
+      attendance: 8057
+      capacity_pct: 94.12
+      performances: 8
+    - week: "2007-07-01"
+      gross: 505947
+      attendance: 7365
+      capacity_pct: 86.04
+      performances: 8
+    - week: "2007-07-08"
+      gross: 472168
+      attendance: 7415
+      capacity_pct: 86.62
+      performances: 8
+    - week: "2007-07-15"
+      gross: 534389
+      attendance: 7725
+      capacity_pct: 90.25
+      performances: 8
+    - week: "2007-07-22"
+      gross: 498439
+      attendance: 6898
+      capacity_pct: 80.58
+      performances: 8
+    - week: "2007-07-29"
+      gross: 512605
+      attendance: 7271
+      capacity_pct: 84.94
+      performances: 8
+    - week: "2007-08-05"
+      gross: 521048
+      attendance: 7465
+      capacity_pct: 87.21
+      performances: 8
+    - week: "2007-08-12"
+      gross: 566563
+      attendance: 7837
+      capacity_pct: 91.55
+      performances: 8
+    - week: "2007-08-19"
+      gross: 578717
+      attendance: 7955
+      capacity_pct: 92.93
+      performances: 8
+wikipedia:
+  title: "Frost/Nixon (play)"
+  url: "https://en.wikipedia.org/wiki/Frost/Nixon_%28play%29"
+  pageid: 7124962
+  match_score: 8
+  summary: "Frost/Nixon is a 2006 British historical play by Peter Morgan. The play is based on a series of controversial televised interviews granted by former U.S. president Richard Nixon to English broadcaster David Frost in 1977. The interviews focused on Nixon's administration, including his role in the Watergate scandal that ultimately led to his resignation as president."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Frost/Nixon
 
 *Original play · opened 22 April 2007 at the Bernard B. Jacobs Theatre, New York*
+
+## Summary
+
+Frost/Nixon is a 2006 British historical play by Peter Morgan. The play is based on a series of controversial televised interviews granted by former U.S. president Richard Nixon to English broadcaster David Frost in 1977. The interviews focused on Nixon's administration, including his role in the Watergate scandal that ultimately led to his resignation as president.
 
 ## Run
 
@@ -34,8 +357,14 @@ sources:
 | Previewed from | — |
 | Closed | 2007-08-19 |
 | Performances | 137 |
-| Theatre | Bernard B. Jacobs Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Bernard B. Jacobs Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,16 +373,23 @@ sources:
 | Bob Zelnick | Armand Schultz |
 | Caroline Cushing | Sonya Walger |
 | David Frost | Michael Sheen |
-| Ensemble | Antony Hagopian, Dennis Cockrum, Roxanna Hope |
+| Ensemble | Dennis Cockrum |
+| Ensemble | Antony Hagopian |
+| Ensemble | Roxanna Hope |
 | Evonne Goolagong | Shira Gregory |
 | Jack Brennan | Corey Johnson |
 | Jim Reston | Stephen Kunken |
 | John Birt | Remy Auberjonois |
 | Manolo Sanchez | Triney Sandoval |
-| Richard Nixon | Bob Ari, Frank Langella |
+| Richard Nixon | Bob Ari |
+| Richard Nixon | Frank Langella |
 | Swifty Lazar/Mike Wallace | Stephen Rowe |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -99,6 +435,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Rick Steiger |
 | stage manager | Lisa Buxbaum |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -111,17 +451,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor (us) | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 21 |
+| First report | 2007-04-01 |
+| Last report | 2007-08-19 |
+| Total gross | $9,395,227 |
+| Paid attendance | 141,445 |
+| Reported performances | 137 |
+| Average ticket | $66.42 |
+| Average capacity | 82.7% |
+| Best week | 2007-08-19 · $578,717 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Frost/Nixon (play)](https://en.wikipedia.org/wiki/Frost/Nixon_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

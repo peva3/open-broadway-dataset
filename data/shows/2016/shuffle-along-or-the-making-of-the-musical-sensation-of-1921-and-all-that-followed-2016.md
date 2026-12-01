@@ -1,25 +1,475 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-331367"
 title: "Shuffle Along Or The Making of the Musical Sensation of 1921 and All That Followed"
 slug: "shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-2016"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2016-04-28"
-closing_date: "2016-07-24"
-preview_date: "2016-03-15"
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2016-03-15"
+  opening: "2016-04-28"
+  closing: "2016-07-24"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "2016-04-28"
+      end: "2016-07-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Adrienne Howard"
+      person_id: "1224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gertrude Saunders"
+      performer: "Adrienne Warren"
+      person_id: "1242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Afra Hines"
+      person_id: "1255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alexandria Bradley"
+      person_id: "2783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alicia Lundgren"
+      person_id: "3532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Amber Iman"
+      person_id: "4223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Arbender Robinson"
+      person_id: "6435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lottie Gee"
+      performer: "Audra McDonald"
+      person_id: "7581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aubrey Lyles"
+      performer: "Billy Porter"
+      person_id: "11600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eubie Blake"
+      performer: "Brandon Victor Dixon"
+      person_id: "12675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "F.E. Miller"
+      performer: "Brian Stokes Mitchell"
+      person_id: "12956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Brittany Parks"
+      person_id: "13030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Britton Smith"
+      person_id: "13037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carlo"
+      performer: "Brooks Ashmanskas"
+      person_id: "13086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "CK Edwards"
+      person_id: "13923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Christian Dante White"
+      person_id: "17813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Curtis Holland"
+      person_id: "20134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Darius de Haas"
+      person_id: "21281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Darlesia Cearcy"
+      person_id: "21302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Erin N Moore"
+      person_id: "31385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "JC Montgomery"
+      person_id: "49877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Janelle Neal"
+      person_id: "52817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jason Holley"
+      person_id: "53131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joseph Wiggan"
+      person_id: "60103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noble Sissle"
+      performer: "Joshua Henry"
+      person_id: "60359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Karissa Royster"
+      person_id: "61875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kendrick Jones"
+      person_id: "63265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lee Howard"
+      person_id: "65633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Leo Ash Evens"
+      person_id: "66032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lisa Latouche"
+      person_id: "68011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pamela Yasutake"
+      person_id: "86699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Phillip Attmore"
+      person_id: "89895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Riaz Yoder"
+      person_id: "93083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Zurin Villanueva"
+      person_id: "112649"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music supervision, arrangements, and orchestrations"
+      name: "Daryl Waters"
+      person_id: "21371"
+    - department: "music"
+      role: "musical director"
+      name: "Shelton Becton"
+      person_id: "99739"
+    - department: "direction"
+      role: "producer (producing director, center theatre group)"
+      name: "Douglas C Baker"
+      person_id: "25641"
+    - department: "direction"
+      role: "director"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "direction"
+      role: "producer (artistic director, center theatre group)"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - department: "direction"
+      role: "choreographer"
+      name: "Savion Glover"
+      person_id: "98884"
+    - department: "direction"
+      role: "producer (managing director, center theatre group)"
+      name: "Stephen D Rountree"
+      person_id: "101236"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "scenic designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "sound designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+  producers:
+    - role: "producer"
+      name: "Columbia Live Stage"
+      person_id: "19393"
+    - role: "executive producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2016-03-20"
+  last_week: "2016-07-24"
+  weeks: 19
+  total_gross: 15174438
+  total_attendance: 131619
+  total_performances: 100
+  average_ticket: 115.29
+  average_capacity_pct: 99.1
+  best_week: "2016-05-29"
+  best_week_gross: 985655
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2016-03-20"
+      gross: 640453
+      attendance: 5660
+      capacity_pct: 97.96
+      performances: 0
+    - week: "2016-03-27"
+      gross: 358845
+      attendance: 2889
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2016-04-03"
+      gross: 235617
+      attendance: 1926
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2016-04-10"
+      gross: 766912
+      attendance: 6719
+      capacity_pct: 99.67
+      performances: 0
+    - week: "2016-04-17"
+      gross: 872205
+      attendance: 7689
+      capacity_pct: 99.81
+      performances: 0
+    - week: "2016-04-24"
+      gross: 809032
+      attendance: 7211
+      capacity_pct: 93.6
+      performances: 0
+    - week: "2016-05-01"
+      gross: 708267
+      attendance: 7647
+      capacity_pct: 99.26
+      performances: 4
+    - week: "2016-05-08"
+      gross: 924352
+      attendance: 7771
+      capacity_pct: 100.87
+      performances: 8
+    - week: "2016-05-15"
+      gross: 957143
+      attendance: 7822
+      capacity_pct: 101.53
+      performances: 8
+    - week: "2016-05-22"
+      gross: 949306
+      attendance: 7752
+      capacity_pct: 100.62
+      performances: 8
+    - week: "2016-05-29"
+      gross: 985655
+      attendance: 7832
+      capacity_pct: 101.66
+      performances: 8
+    - week: "2016-06-05"
+      gross: 960426
+      attendance: 7766
+      capacity_pct: 100.8
+      performances: 8
+    - week: "2016-06-12"
+      gross: 972860
+      attendance: 7650
+      capacity_pct: 99.3
+      performances: 8
+    - week: "2016-06-19"
+      gross: 973685
+      attendance: 7647
+      capacity_pct: 99.26
+      performances: 8
+    - week: "2016-06-26"
+      gross: 814941
+      attendance: 7404
+      capacity_pct: 96.11
+      performances: 8
+    - week: "2016-07-03"
+      gross: 787622
+      attendance: 7464
+      capacity_pct: 96.88
+      performances: 8
+    - week: "2016-07-10"
+      gross: 755787
+      attendance: 7334
+      capacity_pct: 95.2
+      performances: 8
+    - week: "2016-07-17"
+      gross: 835419
+      attendance: 7636
+      capacity_pct: 99.12
+      performances: 8
+    - week: "2016-07-24"
+      gross: 865911
+      attendance: 7800
+      capacity_pct: 101.25
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Shuffle Along Or The Making of the Musical Sensation of 1921 and All That Followed
@@ -34,8 +484,14 @@ sources:
 | Previewed from | 2016-03-15 |
 | Closed | 2016-07-24 |
 | Performances | unknown |
-| Theatre | Music Box Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,14 +499,44 @@ sources:
 | --- | --- |
 | Aubrey Lyles | Billy Porter |
 | Carlo | Brooks Ashmanskas |
-| Ensemble | Adrienne Howard, Afra Hines, Alexandria Bradley, Alicia Lundgren, Amber Iman, Arbender Robinson, Brittany Parks, Britton Smith, CK Edwards, Christian Dante White, Curtis Holland, Darius de Haas, Darlesia Cearcy, Erin N Moore, JC Montgomery, Janelle Neal, Jason Holley, Joseph Wiggan, Karissa Royster, Kendrick Jones, Lee Howard, Leo Ash Evens, Lisa Latouche, Pamela Yasutake, Phillip Attmore, Richard Riaz Yoder, Zurin Villanueva |
+| Ensemble | Zurin Villanueva |
+| Ensemble | Adrienne Howard |
+| Ensemble | Afra Hines |
+| Ensemble | Brittany Parks |
+| Ensemble | Britton Smith |
+| Ensemble | CK Edwards |
+| Ensemble | Christian Dante White |
+| Ensemble | Curtis Holland |
+| Ensemble | Darius de Haas |
+| Ensemble | Darlesia Cearcy |
+| Ensemble | Alexandria Bradley |
+| Ensemble | Erin N Moore |
+| Ensemble | Alicia Lundgren |
+| Ensemble | Amber Iman |
+| Ensemble | JC Montgomery |
+| Ensemble | Janelle Neal |
+| Ensemble | Jason Holley |
+| Ensemble | Joseph Wiggan |
+| Ensemble | Karissa Royster |
+| Ensemble | Kendrick Jones |
+| Ensemble | Arbender Robinson |
+| Ensemble | Lee Howard |
+| Ensemble | Leo Ash Evens |
+| Ensemble | Lisa Latouche |
+| Ensemble | Pamela Yasutake |
+| Ensemble | Phillip Attmore |
+| Ensemble | Richard Riaz Yoder |
 | Eubie Blake | Brandon Victor Dixon |
 | F.E. Miller | Brian Stokes Mitchell |
 | Gertrude Saunders | Adrienne Warren |
 | Lottie Gee | Audra McDonald |
 | Noble Sissle | Joshua Henry |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -86,6 +572,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general manager | Joey+Parnes+Productions |
 | producer | Columbia Live Stage |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -94,18 +588,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | original book | FE Miller |
 | songwriter | Noble Sissle |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 19 |
+| First report | 2016-03-20 |
+| Last report | 2016-07-24 |
+| Total gross | $15,174,438 |
+| Paid attendance | 131,619 |
+| Reported performances | 100 |
+| Average ticket | $115.29 |
+| Average capacity | 99.1% |
+| Best week | 2016-05-29 · $985,655 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

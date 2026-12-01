@@ -1,30 +1,248 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322661"
 title: "Ramshackle Inn"
 slug: "ramshackle-inn-1944"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1944-01-05"
-closing_date: "1944-07-08"
-preview_date: null
-performances: 216
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1944-01-05"
+  closing: "1944-07-08"
+counts:
+  previews: null
+  performances: 216
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1944-01-05"
+      end: "1944-07-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mame Phillips"
+      performer: "Cora Witherspoon"
+      person_id: "19708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable Small"
+      performer: "Harlan Briggs"
+      person_id: "43169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gail Russell"
+      performer: "Helene Heigh"
+      person_id: "45800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Porter"
+      performer: "John Lorenz"
+      person_id: "58001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patton"
+      performer: "Joseph Downing"
+      person_id: "59552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joyce Rogers"
+      performer: "Margaret Callahan"
+      person_id: "72328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Temple"
+      performer: "Mary Barthelmess"
+      person_id: "75585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arbothnot"
+      performer: "Mason Curry"
+      person_id: "76427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Fisher"
+      performer: "Maurine Alexander"
+      person_id: "77263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commodore Lucius Towser"
+      performer: "Ralph Theadore"
+      person_id: "91204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Russell"
+      performer: "Richard Rober"
+      person_id: "93091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gilhooley"
+      performer: "Robert Toms"
+      person_id: "94902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Temple"
+      performer: "Roy Dana Tracy"
+      person_id: "96510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mame Phillips"
+      performer: "Ruth Gates"
+      person_id: "97164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joyce Rogers"
+      performer: "Ruth Holden"
+      person_id: "97224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable Small"
+      performer: "Will H Philbrick"
+      person_id: "109972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Phillips"
+      performer: "William Blees"
+      person_id: "110264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belinda Pryde"
+      performer: "Zasu Pitts"
+      person_id: "112527"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Arthur Sircom"
+      person_id: "7309"
+    - department: "design"
+      role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "costume designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+  producers:
+    - role: "producer"
+      name: "Robert Reud"
+      person_id: "94727"
+  crew:
+    - role: "stage manager"
+      name: "Cledge Roberts"
+      person_id: "18949"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Ramshackle Inn"
+  url: "https://en.wikipedia.org/wiki/Ramshackle_Inn"
+  pageid: 73178804
+  match_score: 9
+  summary: "Ramshackle Inn is a three-act play, written by George Batson, revised by Owen Davis, and staged by Arthur Sircom. It is a comedy, a melodramatic farce, with a medium-sized cast, moderate pacing, and only one setting. The action takes place during two hours of a stormy evening in the lobby of a dilapidated inn along the seacoast near Gloucester, Massachusetts.\nThe play was produced by Robert Reud; settings were by Frederick Fox and costumes by Peggy Clark. Despite much critical skepticism, it was a moderate box office success on Broadway, running for 216 performances during early 1944. It then went on tour, and was played in community and regional theater during the 1950s, but has not had a Broadway revival."
+  plot: "The Philadelphia Inquirer critic Linton Martin noted \"'Ramshackle Inn' is the cluttered and confusing kind of play that would be difficult and dangerous to describe in detail\". Reviewer Bill Hill stated \"To reduce to sentence form any of the action of this play would be pointless\".\nBelinda Pryde, having read Grand Hotel, longs to own a similar rendezvous for interesting people. She settles for buying, sight unseen, Ye Olde Colonial Inn on the New England seacoast from its perpetually inebriated owner. It turns out to be a rundown, vermin-infested shambles, tenanted by a murderous liquor-cutting gang, kidnappers, undercover FBI agents and soon after her arrival, a growing number of corpses. Sinister folks, some toting bodies, sidle in and out of the lobby's ten doorways, while Miss Pryde stalks and is stalked. By play's end she has captured all the crooks still living and proved the innocence of the unjustly accused son of the previous owner so he can marry his sweetheart."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Ramshackle Inn
 
 *Original play · opened 05 January 1944 at the Royale Theatre, New York*
+
+## Summary
+
+Ramshackle Inn is a three-act play, written by George Batson, revised by Owen Davis, and staged by Arthur Sircom. It is a comedy, a melodramatic farce, with a medium-sized cast, moderate pacing, and only one setting. The action takes place during two hours of a stormy evening in the lobby of a dilapidated inn along the seacoast near Gloucester, Massachusetts.
+The play was produced by Robert Reud; settings were by Frederick Fox and costumes by Peggy Clark. Despite much critical skepticism, it was a moderate box office success on Broadway, running for 216 performances during early 1944. It then went on tour, and was played in community and regional theater during the 1950s, but has not had a Broadway revival.
 
 ## Run
 
@@ -34,8 +252,14 @@ sources:
 | Previewed from | — |
 | Closed | 1944-07-08 |
 | Performances | 216 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,18 +270,29 @@ sources:
 | Belinda Pryde | Zasu Pitts |
 | Bill Phillips | William Blees |
 | Commodore Lucius Towser | Ralph Theadore |
-| Constable Small | Harlan Briggs, Will H Philbrick |
+| Constable Small | Will H Philbrick |
+| Constable Small | Harlan Briggs |
 | Dr. Russell | Richard Rober |
 | Fred Porter | John Lorenz |
 | Gail Russell | Helene Heigh |
 | Gilhooley | Robert Toms |
-| Joyce Rogers | Margaret Callahan, Ruth Holden |
-| Mame Phillips | Cora Witherspoon, Ruth Gates |
+| Joyce Rogers | Margaret Callahan |
+| Joyce Rogers | Ruth Holden |
+| Mame Phillips | Cora Witherspoon |
+| Mame Phillips | Ruth Gates |
 | Mary Temple | Mary Barthelmess |
 | Mr. Temple | Roy Dana Tracy |
 | Patton | Joseph Downing |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,6 +321,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Cledge Roberts |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -93,17 +332,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | George Batson |
 | theatre owner / operator | Magoro Operating Corporation |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The Philadelphia Inquirer critic Linton Martin noted "'Ramshackle Inn' is the cluttered and confusing kind of play that would be difficult and dangerous to describe in detail". Reviewer Bill Hill stated "To reduce to sentence form any of the action of this play would be pointless".
+Belinda Pryde, having read Grand Hotel, longs to own a similar rendezvous for interesting people. She settles for buying, sight unseen, Ye Olde Colonial Inn on the New England seacoast from its perpetually inebriated owner. It turns out to be a rundown, vermin-infested shambles, tenanted by a murderous liquor-cutting gang, kidnappers, undercover FBI agents and soon after her arrival, a growing number of corpses. Sinister folks, some toting bodies, sidle in and out of the lobby's ten doorways, while Miss Pryde stalks and is stalked. By play's end she has captured all the crooks still living and proved the innocence of the unjustly accused son of the previous owner so he can marry his sweetheart.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Ramshackle Inn](https://en.wikipedia.org/wiki/Ramshackle_Inn) (CC BY-SA).

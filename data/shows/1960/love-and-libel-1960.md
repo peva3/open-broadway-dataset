@@ -1,25 +1,262 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-312016"
 title: "Love and Libel"
 slug: "love-and-libel-1960"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1960-12-07"
-closing_date: "1960-12-10"
-preview_date: null
-performances: 5
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1960-12-07"
+  closing: "1960-12-10"
+counts:
+  previews: null
+  performances: 5
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1960-12-07"
+      end: "1960-12-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Edith Little"
+      performer: "Amelia Hall"
+      person_id: "4258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kitten Morphew"
+      performer: "Barbara Hamilton"
+      person_id: "8242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Morphew"
+      performer: "Bruce Swerdfager"
+      person_id: "13252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moly Cobbler"
+      performer: "Charmion King"
+      person_id: "17415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pearl Vambrance"
+      performer: "Corinne Conley"
+      person_id: "19767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson of Salterton"
+      performer: "Cynthia Bebout"
+      person_id: "20177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Humphrey Cobbler"
+      performer: "Dennis King"
+      person_id: "23046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson of Salterton"
+      performer: "Edward K Holmes"
+      person_id: "28031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norman Yarrow"
+      performer: "Gene Saks"
+      person_id: "38031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson of Salterton"
+      performer: "Grania Mortimer"
+      person_id: "41799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dean Knapp"
+      performer: "James Edmond"
+      person_id: "51470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solomon Bridgetower"
+      performer: "John Milligan"
+      person_id: "58167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson of Salterton"
+      performer: "Kay Hawtrey"
+      person_id: "62839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson of Salterton"
+      performer: "Ken Pauli"
+      person_id: "63212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Vambrace"
+      performer: "Laurence Hardy"
+      person_id: "65123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bevill Higgin"
+      performer: "Leo Leyden"
+      person_id: "66104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Louisa Hansen Bridgetower"
+      performer: "Madeleine Christie"
+      person_id: "71246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson of Salterton"
+      performer: "Paul Robin"
+      person_id: "87948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloster Ridley"
+      performer: "Robert Christie"
+      person_id: "93880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dutchy Yarrow"
+      performer: "Roberta Kinnon"
+      person_id: "95064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swithin Shillito"
+      performer: "Tony Van Bridge"
+      person_id: "105984"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Tyrone Guthrie"
+      person_id: "106367"
+    - department: "design"
+      role: "lighting designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "costume designer"
+      name: "Marie Day"
+      person_id: "73410"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (in association with)"
+      name: "Don Herbert"
+      person_id: "23989"
+    - role: "producer"
+      name: "Guild"
+      person_id: "103933"
+  crew:
+    - role: "stage manager"
+      name: "Jack Hutt"
+      person_id: "50349"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Love and Libel
@@ -34,8 +271,14 @@ sources:
 | Previewed from | — |
 | Closed | 1960-12-10 |
 | Performances | 5 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,9 +299,22 @@ sources:
 | Professor Vambrace | Laurence Hardy |
 | Solomon Bridgetower | John Milligan |
 | Swithin Shillito | Tony Van Bridge |
-| Townsperson of Salterton | Cynthia Bebout, Edward K Holmes, Grania Mortimer, Kay Hawtrey, Ken Pauli, Paul Robin |
+| Townsperson of Salterton | Cynthia Bebout |
+| Townsperson of Salterton | Edward K Holmes |
+| Townsperson of Salterton | Grania Mortimer |
+| Townsperson of Salterton | Kay Hawtrey |
+| Townsperson of Salterton | Ken Pauli |
+| Townsperson of Salterton | Paul Robin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -88,23 +344,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Jack Hutt |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Robertson Davies |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

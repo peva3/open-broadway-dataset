@@ -1,25 +1,199 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311606"
 title: "As Long As We Both Shall Laugh"
 slug: "as-long-as-we-both-shall-laugh-2003"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2003-04-07"
-closing_date: "2003-05-26"
-preview_date: null
-performances: 15
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "American Airlines Theatre"
-  city: "New York"
-  id: "5013"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2003-04-07"
+  closing: "2003-05-26"
+counts:
+  previews: null
+  performances: 15
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "American Airlines Theatre"
+      city: "New York"
+      start: "2003-04-07"
+      end: "2003-05-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Yakov Smirnoff"
+      person_id: "112212"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "choreographer"
+      name: "Jennifer Werner"
+      person_id: "54624"
+    - department: "direction"
+      role: "roundabout director of artistic development / casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "design"
+      role: "sound designer"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "lighting designer"
+      name: "Mike Baldassari"
+      person_id: "79566"
+    - department: "design"
+      role: "costume designer"
+      name: "Robin L McGee"
+      person_id: "95148"
+  producers:
+    - role: "associate producer"
+      name: "Grant Niman"
+      person_id: "41819"
+  crew:
+    - role: "production stage manager"
+      name: "Jay Adler"
+      person_id: "53230"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2003-02-23"
+  last_week: "2003-06-01"
+  weeks: 14
+  total_gross: 330477
+  total_attendance: 14257
+  total_performances: 15
+  average_ticket: 23.18
+  average_capacity_pct: 79.7
+  best_week: "2003-03-02"
+  best_week_gross: 32277
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2003-02-23"
+      gross: 19830
+      attendance: 460
+      capacity_pct: 62.16
+      performances: 0
+    - week: "2003-03-02"
+      gross: 32277
+      attendance: 1194
+      capacity_pct: 80.68
+      performances: 0
+    - week: "2003-03-09"
+      gross: 15382
+      attendance: 623
+      capacity_pct: 84.19
+      performances: 0
+    - week: "2003-03-23"
+      gross: 18437
+      attendance: 641
+      capacity_pct: 86.62
+      performances: 0
+    - week: "2003-03-30"
+      gross: 28895
+      attendance: 1323
+      capacity_pct: 89.39
+      performances: 0
+    - week: "2003-04-06"
+      gross: 28137
+      attendance: 1289
+      capacity_pct: 87.09
+      performances: 0
+    - week: "2003-04-13"
+      gross: 28737
+      attendance: 1399
+      capacity_pct: 94.53
+      performances: 2
+    - week: "2003-04-20"
+      gross: 22427
+      attendance: 1194
+      capacity_pct: 80.68
+      performances: 2
+    - week: "2003-04-27"
+      gross: 25117
+      attendance: 1212
+      capacity_pct: 81.89
+      performances: 2
+    - week: "2003-05-04"
+      gross: 25558
+      attendance: 1226
+      capacity_pct: 82.84
+      performances: 2
+    - week: "2003-05-11"
+      gross: 24480
+      attendance: 1056
+      capacity_pct: 71.35
+      performances: 2
+    - week: "2003-05-18"
+      gross: 24480
+      attendance: 1056
+      capacity_pct: 71.35
+      performances: 2
+    - week: "2003-05-25"
+      gross: 24480
+      attendance: 1056
+      capacity_pct: 71.35
+      performances: 2
+    - week: "2003-06-01"
+      gross: 12240
+      attendance: 528
+      capacity_pct: 71.35
+      performances: 1
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # As Long As We Both Shall Laugh
@@ -34,8 +208,14 @@ sources:
 | Previewed from | — |
 | Closed | 2003-05-26 |
 | Performances | 15 |
-| Theatre | American Airlines Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | American Airlines Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +223,15 @@ sources:
 | --- | --- |
 | Performer | Yakov Smirnoff |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -77,6 +265,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Jay Adler |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -87,17 +279,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production consultant | BT McNicholl |
 | scenic consultant | Eric Renschler |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 14 |
+| First report | 2003-02-23 |
+| Last report | 2003-06-01 |
+| Total gross | $330,477 |
+| Paid attendance | 14,257 |
+| Reported performances | 15 |
+| Average ticket | $23.18 |
+| Average capacity | 79.7% |
+| Best week | 2003-03-02 · $32,277 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

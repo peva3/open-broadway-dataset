@@ -1,30 +1,333 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324695"
 title: "Next Fall"
 slug: "next-fall-2010"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2010-03-11"
-closing_date: "2010-07-04"
-preview_date: null
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Hayes Theatre"
-  city: "New York"
-  id: "5236"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2010-03-11"
+  closing: "2010-07-04"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hayes Theatre"
+      city: "New York"
+      start: "2010-03-11"
+      end: "2010-07-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Luke"
+      performer: "Clayton Apgar"
+      person_id: "18922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arlene"
+      performer: "Connie Ray"
+      person_id: "19467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butch"
+      performer: "Cotter Smith"
+      person_id: "19873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butch"
+      performer: "David Adkins"
+      person_id: "21478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arlene"
+      performer: "Kristie Dale Sanders"
+      person_id: "64149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Holly"
+      performer: "Maddie Corman"
+      person_id: "71229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adam"
+      performer: "Patrick Breen"
+      person_id: "87152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luke"
+      performer: "Patrick Heusinger"
+      person_id: "87197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brandon"
+      performer: "Sean Dugan"
+      person_id: "99126"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (original music)"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "direction"
+      role: "fight director"
+      name: "Drew Leary"
+      person_id: "25824"
+    - department: "direction"
+      role: "associate director"
+      name: "Joe Langworth"
+      person_id: "56375"
+    - department: "direction"
+      role: "director"
+      name: "Sheryl Kaller"
+      person_id: "99846"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "associate costume designer"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Grant WS Yeager"
+      person_id: "41834"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "costume designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "scenic designer"
+      name: "Wilson Chin"
+      person_id: "111878"
+  producers:
+    - role: "producer (in association with)"
+      name: "Naked Angels"
+      person_id: "83334"
+    - role: "producer"
+      name: "Richard Willis"
+      person_id: "93266"
+    - role: "executive producer"
+      name: "Susan Mindell"
+      person_id: "102149"
+  crew:
+    - role: "production manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "production stage manager"
+      name: "Charles Means"
+      person_id: "16737"
+    - role: "stage manager"
+      name: "Elizabeth Moloney"
+      person_id: "29683"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2010-02-21"
+  last_week: "2010-07-04"
+  weeks: 20
+  total_gross: 3056830
+  total_attendance: 57552
+  total_performances: 132
+  average_ticket: 53.11
+  average_capacity_pct: 61.9
+  best_week: "2010-07-04"
+  best_week_gross: 257274
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2010-02-21"
+      gross: 102609
+      attendance: 3219
+      capacity_pct: 78.07
+      performances: 0
+    - week: "2010-02-28"
+      gross: 99307
+      attendance: 2494
+      capacity_pct: 60.49
+      performances: 0
+    - week: "2010-03-07"
+      gross: 110010
+      attendance: 3543
+      capacity_pct: 75.19
+      performances: 0
+    - week: "2010-03-14"
+      gross: 109638
+      attendance: 3421
+      capacity_pct: 72.6
+      performances: 4
+    - week: "2010-03-21"
+      gross: 166259
+      attendance: 2908
+      capacity_pct: 61.71
+      performances: 8
+    - week: "2010-03-28"
+      gross: 181904
+      attendance: 3025
+      capacity_pct: 64.2
+      performances: 8
+    - week: "2010-04-04"
+      gross: 191500
+      attendance: 3052
+      capacity_pct: 64.77
+      performances: 8
+    - week: "2010-04-11"
+      gross: 168304
+      attendance: 2624
+      capacity_pct: 55.69
+      performances: 8
+    - week: "2010-04-18"
+      gross: 165164
+      attendance: 2800
+      capacity_pct: 59.42
+      performances: 8
+    - week: "2010-04-25"
+      gross: 167083
+      attendance: 2661
+      capacity_pct: 56.47
+      performances: 8
+    - week: "2010-05-02"
+      gross: 152391
+      attendance: 2468
+      capacity_pct: 52.38
+      performances: 8
+    - week: "2010-05-09"
+      gross: 132749
+      attendance: 2593
+      capacity_pct: 55.03
+      performances: 8
+    - week: "2010-05-16"
+      gross: 152021
+      attendance: 2488
+      capacity_pct: 52.8
+      performances: 8
+    - week: "2010-05-23"
+      gross: 150982
+      attendance: 2557
+      capacity_pct: 54.27
+      performances: 8
+    - week: "2010-05-30"
+      gross: 141409
+      attendance: 2322
+      capacity_pct: 49.28
+      performances: 8
+    - week: "2010-06-06"
+      gross: 116150
+      attendance: 2465
+      capacity_pct: 52.31
+      performances: 8
+    - week: "2010-06-13"
+      gross: 157552
+      attendance: 2833
+      capacity_pct: 60.12
+      performances: 8
+    - week: "2010-06-20"
+      gross: 154207
+      attendance: 2788
+      capacity_pct: 59.17
+      performances: 8
+    - week: "2010-06-27"
+      gross: 180317
+      attendance: 3044
+      capacity_pct: 64.6
+      performances: 8
+    - week: "2010-07-04"
+      gross: 257274
+      attendance: 4247
+      capacity_pct: 90.13
+      performances: 8
+wikipedia:
+  title: "Next Fall"
+  url: "https://en.wikipedia.org/wiki/Next_Fall"
+  pageid: 25995344
+  match_score: 9
+  summary: "Next Fall is a play written by Geoffrey Nauffts. The play is about two gay men in a committed relationship with a twist, with one, Luke, being devoutly religious and the other, Adam, an atheist. The play revolves around their five-year relationship and how they make it work despite their differences. However, when an accident changes everything, Adam must turn to Luke's family for support and answers. The play, directed by Sheryl Kaller with associate director Joe Langworth, opened off-Broadway in 2009 before transferring to the Helen Hayes Theater in February, 2010."
+  plot: "Luke believes in God. Adam believes in everything else. \"Next Fall\" portrays the ups and downs of this unlikely couple’s five-year relationship with sharp humor and unflinching honesty. And when an accident changes everything, Adam must turn to Luke’s family and friends for support... and answers. \"Next Fall\" offers a picture of modern romance, asking questions about commitment, love, and faith."
+  awards_text: "2010 Drama Desk Awards\nOutstanding Play (nominated)\nOutstanding Featured Actor in a Play – Sean Dugan (nominated)\n2010 Tony Awards\nBest Play (nominated)\nBest Direction of a Play – Sheryl Kaller (nominated)\n2010 Outer Critics Circle Awards\nOutstanding New Broadway Play (nominated)\nJohn Gassner Award – Geoffrey Nauffts (winner)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Next Fall
 
 *Original play · opened 11 March 2010 at the Hayes Theatre, New York*
+
+## Summary
+
+Next Fall is a play written by Geoffrey Nauffts. The play is about two gay men in a committed relationship with a twist, with one, Luke, being devoutly religious and the other, Adam, an atheist. The play revolves around their five-year relationship and how they make it work despite their differences. However, when an accident changes everything, Adam must turn to Luke's family for support and answers. The play, directed by Sheryl Kaller with associate director Joe Langworth, opened off-Broadway in 2009 before transferring to the Helen Hayes Theater in February, 2010.
 
 ## Run
 
@@ -34,21 +337,34 @@ sources:
 | Previewed from | — |
 | Closed | 2010-07-04 |
 | Performances | unknown |
-| Theatre | Hayes Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Hayes Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Adam | Patrick Breen |
-| Arlene | Connie Ray, Kristie Dale Sanders |
+| Arlene | Connie Ray |
+| Arlene | Kristie Dale Sanders |
 | Brandon | Sean Dugan |
-| Butch | Cotter Smith, David Adkins |
+| Butch | Cotter Smith |
+| Butch | David Adkins |
 | Holly | Maddie Corman |
-| Luke | Clayton Apgar, Patrick Heusinger |
+| Luke | Clayton Apgar |
+| Luke | Patrick Heusinger |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -99,6 +415,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Charles Means |
 | stage manager | Elizabeth Moloney |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -107,18 +427,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Carol Rosegg |
 | theatre owner / operator | Donald Tick |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 20 |
+| First report | 2010-02-21 |
+| Last report | 2010-07-04 |
+| Total gross | $3,056,830 |
+| Paid attendance | 57,552 |
+| Reported performances | 132 |
+| Average ticket | $53.11 |
+| Average capacity | 61.9% |
+| Best week | 2010-07-04 · $257,274 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Luke believes in God. Adam believes in everything else. "Next Fall" portrays the ups and downs of this unlikely couple’s five-year relationship with sharp humor and unflinching honesty. And when an accident changes everything, Adam must turn to Luke’s family and friends for support... and answers. "Next Fall" offers a picture of modern romance, asking questions about commitment, love, and faith.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Next Fall](https://en.wikipedia.org/wiki/Next_Fall) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

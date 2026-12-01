@@ -1,30 +1,409 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-331133"
 title: "Hand to God"
 slug: "hand-to-god-2015"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2015-04-07"
-closing_date: "2016-01-03"
-preview_date: "2015-03-14"
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2015-03-14"
+  opening: "2015-04-07"
+  closing: "2016-01-03"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "2015-04-07"
+      end: "2016-01-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Timothy"
+      performer: "Alex Mandell"
+      person_id: "2516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pastor Greg"
+      performer: "Beau Baxter"
+      person_id: "8937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margery"
+      performer: "Geneva Carr"
+      person_id: "38068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pastor Greg"
+      performer: "Marc Kudisch"
+      person_id: "72019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timmy"
+      performer: "Michael Oberholtzer"
+      person_id: "79030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessica"
+      performer: "Pamela Bob"
+      person_id: "86614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessica"
+      performer: "Sarah Stiles"
+      person_id: "98812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jason and Tyrone"
+      performer: "Steven Boyer"
+      person_id: "101630"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "producer (artistic director, mcc theater)"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - department: "direction"
+      role: "producer (executive director, mcc theater)"
+      name: "Blake West"
+      person_id: "11719"
+    - department: "direction"
+      role: "director"
+      name: "Moritz von Stuelpnagel"
+      person_id: "81827"
+    - department: "design"
+      role: "scenic design"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "lighting design"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "sound design"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "costume design"
+      name: "Sydney Maresca"
+      person_id: "102555"
+  producers:
+    - role: "producer"
+      name: "Broadway Global Ventures"
+      person_id: "13040"
+    - role: "associate producer"
+      name: "Lucas McMahon"
+      person_id: "69742"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2015-03-15"
+  last_week: "2016-01-03"
+  weeks: 43
+  total_gross: 12134434
+  total_attendance: 173143
+  total_performances: 311
+  average_ticket: 70.08
+  average_capacity_pct: 67.0
+  best_week: "2015-06-07"
+  best_week_gross: 449227
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2015-03-15"
+      gross: 36122
+      attendance: 768
+      capacity_pct: 98.21
+      performances: 0
+    - week: "2015-03-22"
+      gross: 217974
+      attendance: 5137
+      capacity_pct: 82.11
+      performances: 0
+    - week: "2015-03-29"
+      gross: 235413
+      attendance: 5379
+      capacity_pct: 85.98
+      performances: 0
+    - week: "2015-04-05"
+      gross: 213302
+      attendance: 4848
+      capacity_pct: 77.49
+      performances: 0
+    - week: "2015-04-12"
+      gross: 282901
+      attendance: 5431
+      capacity_pct: 86.81
+      performances: 7
+    - week: "2015-04-19"
+      gross: 319194
+      attendance: 4464
+      capacity_pct: 71.36
+      performances: 8
+    - week: "2015-04-26"
+      gross: 343575
+      attendance: 4575
+      capacity_pct: 73.13
+      performances: 8
+    - week: "2015-05-03"
+      gross: 346364
+      attendance: 4758
+      capacity_pct: 76.06
+      performances: 8
+    - week: "2015-05-10"
+      gross: 400886
+      attendance: 5061
+      capacity_pct: 80.9
+      performances: 8
+    - week: "2015-05-17"
+      gross: 427117
+      attendance: 5533
+      capacity_pct: 88.44
+      performances: 8
+    - week: "2015-05-24"
+      gross: 442073
+      attendance: 5478
+      capacity_pct: 88.7
+      performances: 8
+    - week: "2015-05-31"
+      gross: 406784
+      attendance: 5011
+      capacity_pct: 81.14
+      performances: 8
+    - week: "2015-06-07"
+      gross: 449227
+      attendance: 5481
+      capacity_pct: 88.75
+      performances: 8
+    - week: "2015-06-14"
+      gross: 389264
+      attendance: 4585
+      capacity_pct: 74.24
+      performances: 8
+    - week: "2015-06-21"
+      gross: 415154
+      attendance: 4784
+      capacity_pct: 77.46
+      performances: 8
+    - week: "2015-06-28"
+      gross: 400070
+      attendance: 4879
+      capacity_pct: 79.0
+      performances: 8
+    - week: "2015-07-05"
+      gross: 317404
+      attendance: 4357
+      capacity_pct: 70.55
+      performances: 8
+    - week: "2015-07-12"
+      gross: 317244
+      attendance: 4239
+      capacity_pct: 68.64
+      performances: 8
+    - week: "2015-07-19"
+      gross: 344030
+      attendance: 4598
+      capacity_pct: 74.45
+      performances: 8
+    - week: "2015-07-26"
+      gross: 339642
+      attendance: 4527
+      capacity_pct: 73.3
+      performances: 8
+    - week: "2015-08-02"
+      gross: 285603
+      attendance: 4186
+      capacity_pct: 67.78
+      performances: 8
+    - week: "2015-08-09"
+      gross: 288012
+      attendance: 4328
+      capacity_pct: 70.08
+      performances: 8
+    - week: "2015-08-16"
+      gross: 273184
+      attendance: 3921
+      capacity_pct: 63.49
+      performances: 8
+    - week: "2015-08-23"
+      gross: 255020
+      attendance: 3567
+      capacity_pct: 57.76
+      performances: 8
+    - week: "2015-08-30"
+      gross: 245469
+      attendance: 3622
+      capacity_pct: 58.65
+      performances: 8
+    - week: "2015-09-06"
+      gross: 251589
+      attendance: 3707
+      capacity_pct: 60.02
+      performances: 8
+    - week: "2015-09-13"
+      gross: 250923
+      attendance: 3611
+      capacity_pct: 58.47
+      performances: 8
+    - week: "2015-09-20"
+      gross: 304786
+      attendance: 4335
+      capacity_pct: 70.19
+      performances: 8
+    - week: "2015-09-27"
+      gross: 205062
+      attendance: 2821
+      capacity_pct: 45.68
+      performances: 8
+    - week: "2015-10-04"
+      gross: 238075
+      attendance: 3371
+      capacity_pct: 54.58
+      performances: 8
+    - week: "2015-10-11"
+      gross: 232405
+      attendance: 3192
+      capacity_pct: 51.68
+      performances: 8
+    - week: "2015-10-18"
+      gross: 214045
+      attendance: 3019
+      capacity_pct: 48.88
+      performances: 8
+    - week: "2015-10-25"
+      gross: 208655
+      attendance: 2805
+      capacity_pct: 45.42
+      performances: 8
+    - week: "2015-11-01"
+      gross: 142966
+      attendance: 2262
+      capacity_pct: 36.63
+      performances: 8
+    - week: "2015-11-08"
+      gross: 210937
+      attendance: 3455
+      capacity_pct: 55.94
+      performances: 8
+    - week: "2015-11-15"
+      gross: 221229
+      attendance: 3307
+      capacity_pct: 53.55
+      performances: 8
+    - week: "2015-11-22"
+      gross: 162974
+      attendance: 2331
+      capacity_pct: 37.74
+      performances: 8
+    - week: "2015-11-29"
+      gross: 211795
+      attendance: 2987
+      capacity_pct: 48.36
+      performances: 8
+    - week: "2015-12-06"
+      gross: 190205
+      attendance: 2573
+      capacity_pct: 41.66
+      performances: 8
+    - week: "2015-12-13"
+      gross: 192647
+      attendance: 3363
+      capacity_pct: 54.45
+      performances: 8
+    - week: "2015-12-20"
+      gross: 191331
+      attendance: 2734
+      capacity_pct: 44.27
+      performances: 8
+    - week: "2015-12-27"
+      gross: 288113
+      attendance: 3917
+      capacity_pct: 63.42
+      performances: 8
+    - week: "2016-01-03"
+      gross: 425669
+      attendance: 5836
+      capacity_pct: 94.49
+      performances: 8
+wikipedia:
+  title: "Hand to God (play)"
+  url: "https://en.wikipedia.org/wiki/Hand_to_God_%28play%29"
+  pageid: 12644990
+  match_score: 13
+  summary: "Hand to God is a play written by Robert Askins. The play was produced Off-Broadway in 2011 and 2014 and on Broadway in 2015. The Broadway production received five Tony Award nominations, including for Best New Play."
+  plot: "In the empty basement of a church \"Somewhere in Texas where the country meets the city\", a sock puppet emerges from an empty puppet stage and proceeds to tell the story of mankind and the origins of the devil. The puppet describes the devil as a creation made up by someone as a way to explain away all of the bad things people do. It leaves with a remark that all it takes for a person who has committed bad to be accepted by others is the excuse: \"the devil made me do it.\"\n\nThe same church basement is the setting of a puppet class, taught by the recently widowed Margery and attended by three disinterested teenagers: the nerdy and deadbeat Jessica, the hormonal and expletive-spouting Timothy, and Margery's introverted son Jason. Of the three, only Jason and Jessica have brought their puppets, and Jason is the only one who has finished his––a sock puppet named Tyrone, the same one from the opening monologue. Despite his repeated rude interruptions of the class, Timothy is romantically infatuated with Margery, which she gently tries to reject. The church's leader Pastor Greg ropes Margery into directing a performance of the puppet class in front of the congregation. While hanging out after class, Jason impresses Jessica by performing an  excerpt from \"Who's on First?\" with Tyrone. When Jason tries to lie he came up with the skit, Tyrone interrupts to call him out and crassly tells Jessica about Jason's crush on her. Although Jessica at first appears to reciprocate, they are interrupted by Tyrone further claiming that Jason \"touches himself\" thinking about her, scaring her off. In the car on the way home, Jason tells his mother he no longer wants to do the puppet class as he is scared of Tyrone, but Margery refuses to listen, insisting that she needs the performance to go well as they need a win since the death of Jason's father early in the year from a heart attack. Jason tries to get her attention by ripping his puppet's head in half, prompting Margery to hysterically kick him out of the car.\nWhen none of the students show up for puppet class the next day, Pastor Greg tries to comfort Margery and reveals his feelings for her. Margery gently turns him down, claiming it is too soon since her husband's death. As the rejected Pastor Greg leaves, he insists that they perform in front of the next Sunday's service. Frustrated, Margery starts destroying parts of the classroom just as Timothy enters with his puppet. Seeing her rampage, he joins in on her command, their actions becoming increasingly sexual before they give in to their urges and engage in violent intercourse. At home, Jason is woken up in the morning by Tyrone, who has been sewn back together and had teeth added to his mouth. Tyrone, angered by Jason tearing him in half, harasses Jason for his naïveté, claiming his father was miserable and ate himself to death because he resented his child. He convinces Jason to return to the church and tell everyone exactly what he thinks of them, and to act rude to Jessica so she will like him.\nThe next day, Pastor Greg finds the classroom in shambles. As Margery and the students enter, she denies any knowledge, though Timothy is insistent on reminding Margery of their dalliance. While waiting for Margery to find her scripts, Tyrone starts harassing Timothy and bluntly flirts with Jessica when she arrives. When Timothy starts bullying Jessica again, Tyrone comes to her defense and calls out Timothy for his behavior, accusing him of being pathetic. Timothy retorts by revealing he had sex with Margery, to Jason and Jessica's disbelief. An enraged Tyrone attacks Timothy, biting off his ear seemingly against Jason's will. Margery and Pastor Greg run in to see the commotion: when Tyrone calls out Margery with what he knows, Margery insists “the devil’s got him.” Tyrone responds by causing an overhead lamp to abruptly burn out, and the congregation flees from the classroom, leaving Jason alone with Tyrone.\n\nThe rest of the group gathers in …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Hand to God
 
 *Original play · opened 07 April 2015 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+Hand to God is a play written by Robert Askins. The play was produced Off-Broadway in 2011 and 2014 and on Broadway in 2015. The Broadway production received five Tony Award nominations, including for Best New Play.
 
 ## Run
 
@@ -34,21 +413,37 @@ sources:
 | Previewed from | 2015-03-14 |
 | Closed | 2016-01-03 |
 | Performances | unknown |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Jason and Tyrone | Steven Boyer |
-| Jessica | Pamela Bob, Sarah Stiles |
+| Jessica | Pamela Bob |
+| Jessica | Sarah Stiles |
 | Margery | Geneva Carr |
-| Pastor Greg | Beau Baxter, Marc Kudisch |
+| Pastor Greg | Marc Kudisch |
+| Pastor Greg | Beau Baxter |
 | Timmy | Michael Oberholtzer |
 | Timothy | Alex Mandell |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -75,6 +470,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general manager | Llc Corker Group |
 | producer | Broadway Global Ventures |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -83,18 +486,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Robert Askins |
 | puppet design | Marte Johanne Ekhougen |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 43 |
+| First report | 2015-03-15 |
+| Last report | 2016-01-03 |
+| Total gross | $12,134,434 |
+| Paid attendance | 173,143 |
+| Reported performances | 311 |
+| Average ticket | $70.08 |
+| Average capacity | 67.0% |
+| Best week | 2015-06-07 · $449,227 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In the empty basement of a church "Somewhere in Texas where the country meets the city", a sock puppet emerges from an empty puppet stage and proceeds to tell the story of mankind and the origins of the devil. The puppet describes the devil as a creation made up by someone as a way to explain away all of the bad things people do. It leaves with a remark that all it takes for a person who has committed bad to be accepted by others is the excuse: "the devil made me do it."
+
+The same church basement is the setting of a puppet class, taught by the recently widowed Margery and attended by three disinterested teenagers: the nerdy and deadbeat Jessica, the hormonal and expletive-spouting Timothy, and Margery's introverted son Jason. Of the three, only Jason and Jessica have brought their puppets, and Jason is the only one who has finished his––a sock puppet named Tyrone, the same one from the opening monologue. Despite his repeated rude interruptions of the class, Timothy is romantically infatuated with Margery, which she gently tries to reject. The church's leader Pastor Greg ropes Margery into directing a performance of the puppet class in front of the congregation. While hanging out after class, Jason impresses Jessica by performing an  excerpt from "Who's on First?" with Tyrone. When Jason tries to lie he came up with the skit, Tyrone interrupts to call him out and crassly tells Jessica about Jason's crush on her. Although Jessica at first appears to reciprocate, they are interrupted by Tyrone further claiming that Jason "touches himself" thinking about her, scaring her off. In the car on the way home, Jason tells his mother he no longer wants to do the puppet class as he is scared of Tyrone, but Margery refuses to listen, insisting that she needs the performance to go well as they need a win since the death of Jason's father early in the year from a heart attack. Jason tries to get her attention by ripping his puppet's head in half, prompting Margery to hysterically kick him out of the car.
+When none of the students show up for puppet class the next day, Pastor Greg tries to comfort Margery and reveals his feelings for her. Margery gently turns him down, claiming it is too soon since her husband's death. As the rejected Pastor Greg leaves, he insists that they perform in front of the next Sunday's service. Frustrated, Margery starts destroying parts of the classroom just as Timothy enters with his puppet. Seeing her rampage, he joins in on her command, their actions becoming increasingly sexual before they give in to their urges and engage in violent intercourse. At home, Jason is woken up in the morning by Tyrone, who has been sewn back together and had teeth added to his mouth. Tyrone, angered by Jason tearing him in half, harasses Jason for his naïveté, claiming his father was miserable and ate himself to death because he resented his child. He convinces Jason to return to the church and tell everyone exactly what he thinks of them, and to act rude to Jessica so she will like him.
+The next day, Pastor Greg finds the classroom in shambles. As Margery and the students enter, she denies any knowledge, though Timothy is insistent on reminding Margery of their dalliance. While waiting for Margery to find her scripts, Tyrone starts harassing Timothy and bluntly flirts with Jessica when she arrives. When Timothy starts bullying Jessica again, Tyrone comes to her defense and calls out Timothy for his behavior, accusing him of being pathetic. Timothy retorts by revealing he had sex with Margery, to Jason and Jessica's disbelief. An enraged Tyrone attacks Timothy, biting off his ear seemingly against Jason's will. Margery and Pastor Greg run in to see the commotion: when Tyrone calls out Margery with what he knows, Margery insists “the devil’s got him.” Tyrone responds by causing an overhead lamp to abruptly burn out, and the congregation flees from the classroom, leaving Jason alone with Tyrone.
+
+The rest of the group gathers in …
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Hand to God (play)](https://en.wikipedia.org/wiki/Hand_to_God_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

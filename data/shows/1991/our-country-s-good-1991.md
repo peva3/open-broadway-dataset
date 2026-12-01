@@ -1,30 +1,272 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323973"
 title: "Our Country's Good"
 slug: "our-country-s-good-1991"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1991-04-29"
-closing_date: "1991-06-08"
-preview_date: null
-performances: 48
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Nederlander Theatre"
-  city: "New York"
-  id: "7047"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1991-04-29"
+  closing: "1991-06-08"
+counts:
+  previews: null
+  performances: 48
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Nederlander Theatre"
+      city: "New York"
+      start: "1991-04-29"
+      end: "1991-06-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ketch Freeman"
+      performer: "Adam LeFevre"
+      person_id: "803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meg Long"
+      performer: "Amelia Campbell"
+      person_id: "4249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liz Morden"
+      performer: "Cherry Jones"
+      person_id: "17485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Black Caesar"
+      performer: "Gregory Wallace"
+      person_id: "42016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Lieutenant William Faddy"
+      performer: "J Smith Cameron"
+      person_id: "49770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Convict"
+      performer: "John Hickok"
+      person_id: "57719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Convict"
+      performer: "Neville Aurelius"
+      person_id: "84469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duckling Smith"
+      performer: "Orlagh Cassidy"
+      person_id: "86145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Lieutenant Ralph Clark"
+      performer: "Peter Frechette"
+      person_id: "89157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Wisehammer"
+      performer: "Richard Poe"
+      person_id: "93046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Jemmy Campbell"
+      performer: "Ron McLarty"
+      person_id: "95650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain David Collins"
+      performer: "Sam Tsoutsouvas"
+      person_id: "98221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Brenham"
+      performer: "Tracey Ellis"
+      person_id: "106045"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Mark Lamos"
+      person_id: "74697"
+    - department: "design"
+      role: "costume designer"
+      name: "Candice Donnelly"
+      person_id: "14129"
+    - department: "design"
+      role: "scenic designer"
+      name: "Chris Barreca"
+      person_id: "17673"
+    - department: "design"
+      role: "make-up designer"
+      name: "Cynthia Demand"
+      person_id: "20196"
+    - department: "design"
+      role: "sound designer"
+      name: "David Budries"
+      person_id: "21570"
+    - department: "design"
+      role: "lighting designer"
+      name: "Mimi Jordan Sherin"
+      person_id: "80178"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+  crew:
+    - role: "stage manager"
+      name: "Barbara Reo"
+      person_id: "8362"
+    - role: "production stage manager"
+      name: "Fredric H Orner"
+      person_id: "37120"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1991-04-21"
+  last_week: "1991-06-09"
+  weeks: 8
+  total_gross: 513073
+  total_attendance: 44965
+  total_performances: 48
+  average_ticket: 11.41
+  average_capacity_pct: 64.9
+  best_week: "1991-05-19"
+  best_week_gross: 85235
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1991-04-21"
+      gross: 20049
+      attendance: 3244
+      capacity_pct: 69.91
+      performances: 0
+    - week: "1991-04-28"
+      gross: 61320
+      attendance: 8040
+      capacity_pct: 86.64
+      performances: 0
+    - week: "1991-05-05"
+      gross: 65439
+      attendance: 6002
+      capacity_pct: 64.68
+      performances: 8
+    - week: "1991-05-12"
+      gross: 63363
+      attendance: 5306
+      capacity_pct: 57.18
+      performances: 8
+    - week: "1991-05-19"
+      gross: 85235
+      attendance: 5768
+      capacity_pct: 62.16
+      performances: 8
+    - week: "1991-05-26"
+      gross: 77602
+      attendance: 6027
+      capacity_pct: 64.95
+      performances: 8
+    - week: "1991-06-02"
+      gross: 59414
+      attendance: 4641
+      capacity_pct: 50.01
+      performances: 8
+    - week: "1991-06-09"
+      gross: 80651
+      attendance: 5937
+      capacity_pct: 63.98
+      performances: 8
+wikipedia:
+  title: "Our Country's Good"
+  url: "https://en.wikipedia.org/wiki/Our_Country%27s_Good"
+  pageid: 9110185
+  match_score: 9
+  summary: "Our Country's Good is a 1988 play written by British playwright Timberlake Wertenbaker, adapted from the Thomas Keneally novel The Playmaker.  The story concerns a group of Royal Marines and convicts in a penal colony in New South Wales, in the 1780s, who put on a production of The Recruiting Officer.\nIt was first staged at the Royal Court Theatre, London, on 10 September 1988, directed by Max Stafford-Clark.  It ran on Broadway in 1991."
+  plot: "In the hold of the convict ship Sirius, the convicts witness an (off-stage) flogging and express fear about their future. In Sydney Cove, an unnamed Aboriginal Australian witnesses the arrival of the first fleet. Throughout the play, he comments on the British settlement's effect on the indigenous populations, reacting with curiosity, confusion, and finally fear.\nSome time after arriving in Sydney, Governor Arthur Philip, Captain David Collins, Captain Watkin Tench, and Midshipman Harry Brewer debate the purpose of prison: should it be to punish or rehabilitate?; and the nature of criminal tendencies: are they innate or acquired? When Tench mentions that the convicts consider hanging to be \"entertainment,\" Philip wonders if they could be offered something else. He suggests that the convicts could stage a play, but nevertheless orders Harry to find a hangman and execute three men who have been convicted of stealing food.\nAfter hanging two of the thieves, Harry is plagued by guilt, especially as one of the thieves, Handy Baker, was Harry's rival for the affection of Duckling Smith, a young convict woman. Harry tells Second Lieutenant Ralph Clark about the Governor's idea to have the convicts stage a play and Ralph decides to take this project on, hoping to get the Governor to notice him.\nRalph chooses George Farquhar's restoration comedy The Recruiting Officer and holds auditions. Some of the convicts who audition are Meg Long, an aged prostitute; Robert Sideway, a flamboyant pickpocket; the shy Mary Brenham; her more outspoken friend Dabby Bryant; and the hardened criminal Liz Morden. Ralph offers Mary the main female role of Silvia and reluctantly agrees that Dabby can play Rose. Liz Morden is offered the role of Melinda.\nOne evening, the officers discuss theatre, punishment, criminality and morality, and debate the value of Ralph's project. Major Ross, his acolyte Captain Campbell, and the pragmatic Captain Tench express conservative opinions and oppose the play, which is defended vehemently by Philip, Collins and Ralph Clark. Collins conducts a vote and with the majority in favour, Ralph is allowed to start rehearsals.\nDuckling complains that Harry is always watching her, leaving her no freedom. To appease her, he says that he will let her take part in the play. Dabby and Mary start learning their lines. Mary feels inadequate to play a noble lady, as she is ashamed of having sold herself to a sailor on the ship for food. Dabby argues that Mary was no virgin and that she might otherwise not have survived the voyage. Liz interrupts them and demands to be included, but Dabby becomes resentful when it becomes clear that Liz can't read. Their fight is broken up by James “Ketch” Freeman, the hangman. Freeman visits Ralph in his tent, claims that he is innocent of the murder that got him transported to Australia. He explains why he agreed to take on the office of hangman; having been convicted for stealing food, he was told “hang or be hanged”. He finally begs Ralph for a part in the play. A Jewish convict, John Wisehammer, engages Mary in a conversation about the meanings and sounds of words; she suggests he also take part in the play.\nAt the first rehearsal, two actors, Kable and Arscott, are missing; Sideway overacts, and Liz can't act at all. A convict named Black Caesar arrives and asks to play a servant. The rehearsal is interrupted by Ross and Campbell, who inform Ralph that Cable and Arscott have escaped. Ross arrests Caesar, who initially went with the escapees but came back. He also arrests Wisehammer, because Cable was last seen near Wisehammer's hut; and Liz, accused of helping Cable steal food from the stores. The rehearsal is left in shambles.\nIn prison, Liz tells Wisehammer her life story. Wisehammer protests that he is innocent. Caesar dreams of making another escape attempt and returning to Madagascar. John Arscott, who has been recaptured, desperately cries out that escape is impossible. Sideway, Duckling and …"
+  awards_text: "1988 Laurence Olivier Award\nBBC Award for the Play of the Year {Winner}\nDirector of the Year (nominee)\nActor of the Year in a New Play (David Haig (Winner))\n1991 Tony Award\nBest Play (nominee)\nBest Actor in Play (Peter Frechette) (nominee)\nBest Actress in a Play (Cherry Jones) (nominee)\nBest Featured Actress in a Play\nAmelia Campbell (nominee)\nJ. Smith-Cameron (nominee)\nBest Direction of a Play (nominee)\n1991 New York Drama Critics' Circle Award\nBest Foreign Play\nDrama Desk Award\nOutstanding Featured Actress in a Play (Tracey Ellis) (nominee)\n2012 Manchester Theatre Award\nBest Visiting Production (Original Theatre Company) (nominee)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Our Country's Good
 
 *Original play · opened 29 April 1991 at the Nederlander Theatre, New York*
+
+## Summary
+
+Our Country's Good is a 1988 play written by British playwright Timberlake Wertenbaker, adapted from the Thomas Keneally novel The Playmaker.  The story concerns a group of Royal Marines and convicts in a penal colony in New South Wales, in the 1780s, who put on a production of The Recruiting Officer.
+It was first staged at the Royal Court Theatre, London, on 10 September 1988, directed by Max Stafford-Clark.  It ran on Broadway in 1991.
 
 ## Run
 
@@ -34,8 +276,14 @@ sources:
 | Previewed from | — |
 | Closed | 1991-06-08 |
 | Performances | 48 |
-| Theatre | Nederlander Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Nederlander Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +294,8 @@ sources:
 | Black Caesar | Gregory Wallace |
 | Captain David Collins | Sam Tsoutsouvas |
 | Captain Jemmy Campbell | Ron McLarty |
-| Convict | John Hickok, Neville Aurelius |
+| Convict | John Hickok |
+| Convict | Neville Aurelius |
 | Duckling Smith | Orlagh Cassidy |
 | John Wisehammer | Richard Poe |
 | Ketch Freeman | Adam LeFevre |
@@ -54,7 +303,15 @@ sources:
 | Mary Brenham | Tracey Ellis |
 | Meg Long | Amelia Campbell |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -90,6 +347,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Fredric H Orner |
 | stage manager | Barbara Reo |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,17 +359,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Timberlake Wertenbaker |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 8 |
+| First report | 1991-04-21 |
+| Last report | 1991-06-09 |
+| Total gross | $513,073 |
+| Paid attendance | 44,965 |
+| Reported performances | 48 |
+| Average ticket | $11.41 |
+| Average capacity | 64.9% |
+| Best week | 1991-05-19 · $85,235 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In the hold of the convict ship Sirius, the convicts witness an (off-stage) flogging and express fear about their future. In Sydney Cove, an unnamed Aboriginal Australian witnesses the arrival of the first fleet. Throughout the play, he comments on the British settlement's effect on the indigenous populations, reacting with curiosity, confusion, and finally fear.
+Some time after arriving in Sydney, Governor Arthur Philip, Captain David Collins, Captain Watkin Tench, and Midshipman Harry Brewer debate the purpose of prison: should it be to punish or rehabilitate?; and the nature of criminal tendencies: are they innate or acquired? When Tench mentions that the convicts consider hanging to be "entertainment," Philip wonders if they could be offered something else. He suggests that the convicts could stage a play, but nevertheless orders Harry to find a hangman and execute three men who have been convicted of stealing food.
+After hanging two of the thieves, Harry is plagued by guilt, especially as one of the thieves, Handy Baker, was Harry's rival for the affection of Duckling Smith, a young convict woman. Harry tells Second Lieutenant Ralph Clark about the Governor's idea to have the convicts stage a play and Ralph decides to take this project on, hoping to get the Governor to notice him.
+Ralph chooses George Farquhar's restoration comedy The Recruiting Officer and holds auditions. Some of the convicts who audition are Meg Long, an aged prostitute; Robert Sideway, a flamboyant pickpocket; the shy Mary Brenham; her more outspoken friend Dabby Bryant; and the hardened criminal Liz Morden. Ralph offers Mary the main female role of Silvia and reluctantly agrees that Dabby can play Rose. Liz Morden is offered the role of Melinda.
+One evening, the officers discuss theatre, punishment, criminality and morality, and debate the value of Ralph's project. Major Ross, his acolyte Captain Campbell, and the pragmatic Captain Tench express conservative opinions and oppose the play, which is defended vehemently by Philip, Collins and Ralph Clark. Collins conducts a vote and with the majority in favour, Ralph is allowed to start rehearsals.
+Duckling complains that Harry is always watching her, leaving her no freedom. To appease her, he says that he will let her take part in the play. Dabby and Mary start learning their lines. Mary feels inadequate to play a noble lady, as she is ashamed of having sold herself to a sailor on the ship for food. Dabby argues that Mary was no virgin and that she might otherwise not have survived the voyage. Liz interrupts them and demands to be included, but Dabby becomes resentful when it becomes clear that Liz can't read. Their fight is broken up by James “Ketch” Freeman, the hangman. Freeman visits Ralph in his tent, claims that he is innocent of the murder that got him transported to Australia. He explains why he agreed to take on the office of hangman; having been convicted for stealing food, he was told “hang or be hanged”. He finally begs Ralph for a part in the play. A Jewish convict, John Wisehammer, engages Mary in a conversation about the meanings and sounds of words; she suggests he also take part in the play.
+At the first rehearsal, two actors, Kable and Arscott, are missing; Sideway overacts, and Liz can't act at all. A convict named Black Caesar arrives and asks to play a servant. The rehearsal is interrupted by Ross and Campbell, who inform Ralph that Cable and Arscott have escaped. Ross arrests Caesar, who initially went with the escapees but came back. He also arrests Wisehammer, because Cable was last seen near Wisehammer's hut; and Liz, accused of helping Cable steal food from the stores. The rehearsal is left in shambles.
+In prison, Liz tells Wisehammer her life story. Wisehammer protests that he is innocent. Caesar dreams of making another escape attempt and returning to Madagascar. John Arscott, who has been recaptured, desperately cries out that escape is impossible. Sideway, Duckling and …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Our Country's Good](https://en.wikipedia.org/wiki/Our_Country%27s_Good) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

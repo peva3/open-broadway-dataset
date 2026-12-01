@@ -1,25 +1,261 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315550"
 title: "The Crooks' Convention"
 slug: "the-crooks-convention-1929"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1929-09-18"
-closing_date: null
-preview_date: null
-performances: 13
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Forrest Theatre"
-  city: "New York"
-  id: "7006"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-09-18"
+  closing: null
+counts:
+  previews: null
+  performances: 13
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Forrest Theatre"
+      city: "New York"
+      start: "1929-09-18"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Smith"
+      performer: "Charles Slattery"
+      person_id: "16988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Jennings"
+      performer: "Clifton Self"
+      person_id: "19135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Big Jennie\""
+      performer: "Eleanor Hicks"
+      person_id: "29070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballot Box Sam"
+      performer: "Frank Horton"
+      person_id: "35578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reed Harmon"
+      performer: "Gay B Kingston"
+      person_id: "37823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Jones"
+      performer: "Helene Dumas"
+      person_id: "45781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mazarin"
+      performer: "J Carrol Naish"
+      person_id: "49321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tim Doonan"
+      performer: "James T Ford"
+      person_id: "52197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Manners"
+      performer: "John Burkell"
+      person_id: "56996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Raynor"
+      performer: "John O Hewitt"
+      person_id: "58266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Stevens, \"Big Bill\""
+      performer: "Joseph Burton"
+      person_id: "59449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward J. Harrington"
+      performer: "Joseph Sweeney"
+      person_id: "60048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Badger Kate"
+      performer: "Kay Mallory"
+      person_id: "62857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Gildad"
+      performer: "Leo Donnelly"
+      person_id: "66061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abigail Hart"
+      performer: "Louise Perine"
+      person_id: "69576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake Sternberg"
+      performer: "Milton C Herman"
+      person_id: "80058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lifting Nell"
+      performer: "Natalie Frees"
+      person_id: "83807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Console"
+      performer: "OT Burke"
+      person_id: "85631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve"
+      performer: "Pat Kane"
+      person_id: "86813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Revival\" Hunt"
+      performer: "Stuart Fox"
+      person_id: "101827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The \"Yellow Kid\""
+      performer: "Tom Blake"
+      person_id: "105298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noah Withers"
+      performer: "Will Marsh"
+      person_id: "110007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James J. Timmons"
+      performer: "William Thompson"
+      person_id: "111596"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Leo Donnelly"
+      person_id: "66061"
+  producers:
+    - role: "producer"
+      name: "Irving Lande"
+      person_id: "48775"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Crooks' Convention
@@ -34,8 +270,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 13 |
-| Theatre | Forrest Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Forrest Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -65,7 +307,15 @@ sources:
 | The "Yellow Kid" | Tom Blake |
 | Tim Doonan | James T Ford |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -73,11 +323,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Leo Donnelly |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Irving Lande |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -85,19 +347,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Arthur Somers Roche |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

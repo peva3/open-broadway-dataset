@@ -1,30 +1,293 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330235"
 title: "Clybourne Park"
 slug: "clybourne-park-2012"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2012-04-19"
-closing_date: "2012-09-02"
-preview_date: "2012-03-26"
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Walter Kerr Theatre"
-  city: "New York"
-  id: "5537"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2012-03-26"
+  opening: "2012-04-19"
+  closing: "2012-09-02"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Walter Kerr Theatre"
+      city: "New York"
+      start: "2012-04-19"
+      end: "2012-09-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Annie Parisse"
+      person_id: "6075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Brendan Griffin"
+      person_id: "12740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Christina Kirk"
+      person_id: "17865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Crystal A Dickinson"
+      person_id: "20069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Damon Gupton"
+      person_id: "20589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Frank Wood"
+      person_id: "36102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jeremy Shamos"
+      person_id: "54754"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Pam MacKinnon"
+      person_id: "86599"
+    - department: "design"
+      role: "lighting designer"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
+    - department: "design"
+      role: "scenic designer"
+      name: "Daniel Ostling"
+      person_id: "21030"
+    - department: "design"
+      role: "costume designer"
+      name: "Ilona Somogyi"
+      person_id: "48154"
+    - department: "design"
+      role: "sound designer"
+      name: "John Gromada"
+      person_id: "57599"
+  producers:
+    - role: "producer"
+      name: "JTG Theatricals"
+      person_id: "50028"
+  crew:
+    - role: "production stage manager"
+      name: "CA Clark"
+      person_id: "13882"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2012-04-01"
+  last_week: "2012-09-02"
+  weeks: 23
+  total_gross: 8767402
+  total_attendance: 133198
+  total_performances: 157
+  average_ticket: 65.82
+  average_capacity_pct: 76.1
+  best_week: "2012-09-02"
+  best_week_gross: 486336
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2012-04-01"
+      gross: 233486
+      attendance: 5902
+      capacity_pct: 77.58
+      performances: 0
+    - week: "2012-04-08"
+      gross: 223190
+      attendance: 5687
+      capacity_pct: 74.75
+      performances: 0
+    - week: "2012-04-15"
+      gross: 263105
+      attendance: 6024
+      capacity_pct: 79.18
+      performances: 0
+    - week: "2012-04-22"
+      gross: 282159
+      attendance: 6262
+      capacity_pct: 82.31
+      performances: 5
+    - week: "2012-04-29"
+      gross: 373230
+      attendance: 5963
+      capacity_pct: 78.38
+      performances: 8
+    - week: "2012-05-06"
+      gross: 409873
+      attendance: 6087
+      capacity_pct: 80.01
+      performances: 8
+    - week: "2012-05-13"
+      gross: 400448
+      attendance: 5904
+      capacity_pct: 77.6
+      performances: 8
+    - week: "2012-05-20"
+      gross: 409148
+      attendance: 5843
+      capacity_pct: 76.8
+      performances: 8
+    - week: "2012-05-27"
+      gross: 404845
+      attendance: 5993
+      capacity_pct: 78.77
+      performances: 8
+    - week: "2012-06-03"
+      gross: 402653
+      attendance: 5656
+      capacity_pct: 74.34
+      performances: 8
+    - week: "2012-06-10"
+      gross: 425889
+      attendance: 5923
+      capacity_pct: 77.85
+      performances: 8
+    - week: "2012-06-17"
+      gross: 451082
+      attendance: 5770
+      capacity_pct: 75.84
+      performances: 8
+    - week: "2012-06-24"
+      gross: 440462
+      attendance: 5644
+      capacity_pct: 74.19
+      performances: 8
+    - week: "2012-07-01"
+      gross: 394874
+      attendance: 5647
+      capacity_pct: 74.22
+      performances: 8
+    - week: "2012-07-08"
+      gross: 412922
+      attendance: 6130
+      capacity_pct: 80.57
+      performances: 8
+    - week: "2012-07-15"
+      gross: 429513
+      attendance: 6188
+      capacity_pct: 81.34
+      performances: 8
+    - week: "2012-07-22"
+      gross: 358048
+      attendance: 4710
+      capacity_pct: 62.0
+      performances: 8
+    - week: "2012-07-29"
+      gross: 375483
+      attendance: 5161
+      capacity_pct: 67.84
+      performances: 8
+    - week: "2012-08-05"
+      gross: 393487
+      attendance: 5303
+      capacity_pct: 69.7
+      performances: 8
+    - week: "2012-08-12"
+      gross: 396645
+      attendance: 5243
+      capacity_pct: 68.91
+      performances: 8
+    - week: "2012-08-19"
+      gross: 380155
+      attendance: 5461
+      capacity_pct: 71.78
+      performances: 8
+    - week: "2012-08-26"
+      gross: 420369
+      attendance: 6098
+      capacity_pct: 80.15
+      performances: 8
+    - week: "2012-09-02"
+      gross: 486336
+      attendance: 6599
+      capacity_pct: 86.74
+      performances: 8
+wikipedia:
+  title: "Clybourne Park"
+  url: "https://en.wikipedia.org/wiki/Clybourne_Park"
+  pageid: 26022846
+  match_score: 6
+  summary: "Clybourne Park is a 2010 play by Bruce Norris inspired by Lorraine Hansberry's play A Raisin in the Sun (1959). It portrays fictional events set during and after the Hansberry play, and is loosely based on historical events that took place in the city of Chicago. It premiered in February 2010 at Playwrights Horizons in New York. The play received its UK premiere at the Royal Court Theatre in London in a production directed by Dominic Cooke. The play received its Chicago premiere at Steppenwolf Theatre Company in a production directed by Steppenwolf ensemble member Amy Morton. As described by The Washington Post, the play \"applies a modern twist to the issues of race and housing and aspirations for a better life.\" Clybourne Park was awarded the 2011 Pulitzer Prize for Drama and the 2012 Tony Award for Best Play."
+  plot: "Grieving parents Bev and Russ are planning to sell their home in the white middle-class Chicago neighborhood of Clybourne Park. They receive a visit from their local clergyman, Jim, as well as their neighbor Karl and his deaf, pregnant wife Betsy. Karl informs them that the family buying their house is Black, and pleads with Russ to back out of the deal, for fear that falling area property values will drive the Lindners' neighbors away and isolate them if Black residents move in. It becomes apparent that the Black family moving in are the Youngers, the protagonists of A Raisin in the Sun, and the neighbor is Karl Lindner, the minor character from that play who attempted to buyout the Youngers into abandoning their plans to move into the neighborhood. The action is taking place approximately an hour following Karl Lindner's departure from the Youngers' Hamilton Park residence, where they have rejected his first buyout attempt.  As arguments ensue about the potential problems of integrating the neighborhood, both couples awkwardly call on Russ and Bev's Black housekeeper Francine, and her husband, Albert, to express their opposing views. Russ finally snaps and throws everyone out of the house, saying he no longer cares about his neighbors, due to their shunning of his son Kenneth, a Korean War veteran who later committed suicide inside the house.\n\nSet in the same home as Act I, the same actors reappear playing different characters. In the intervening fifty years, Clybourne Park has become an all-Black neighborhood, which is now gentrifying. A white couple, Steve and Lindsey (played by the same actors who played Karl and Betsy in Act I), are seeking to buy, raze and rebuild the house at a larger scale, and are being forced to negotiate local housing regulations with a Black couple, Kevin and Lena (played by the same actors as Francine and Albert), who represent the housing board. Lena is related to the  Younger family (and named after matriarch Lena Younger), and is unwilling to have the house torn down. Steve and Lindsey's lawyer, Kathy (played by Bev) is revealed to be the daughter of Karl and Betsy, and mentions that her family moved out of the neighborhood around the time of her birth. A cordial discussion of housing codes soon degenerates into one of racial issues, instigated by a concerned Steve, who feels that the mask of \"political correctness\" is allowing for a more subtle kind of prejudice against them. The alternating disgust and dismissal that follows reveals resentments from both parties, and several awkward comments lead to Steve being goaded into telling a racist, homophobic joke that offends both Kevin and the other lawyer, Tom (played by Jim), who is gay. The discussion is interrupted several times by Dan (played by Russ), a workman who has found Kenneth's army trunk buried in the back yard. As fighting erupts and the two couples turn on each other and themselves, Dan opens the trunk and finds Kenneth's suicide note.\nIn a short coda, we see Bev back in 1957, catching her son awake late at night, dressed in his army uniform. He claims to be dressing for a job interview, though it is clear that he is in the act of writing his suicide note. Leaving him to tend to the house, Bev observes that \"I really believe things are about to change for the better.\"\n\nHansberry's parents bought a house in the white neighborhood known as the Washington Park Subdivision, which gave rise to a legal case (Hansberry v. Lee, 311 U.S. 32 [1940]). The Hansberry family home, a red brick three-floor at 6140 S. Rhodes, which they bought in 1937, is up for landmark status before the Chicago City Council's Committee on Historical Landmarks Preservation."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Clybourne Park
 
 *Original play · opened 19 April 2012 at the Walter Kerr Theatre, New York*
+
+## Summary
+
+Clybourne Park is a 2010 play by Bruce Norris inspired by Lorraine Hansberry's play A Raisin in the Sun (1959). It portrays fictional events set during and after the Hansberry play, and is loosely based on historical events that took place in the city of Chicago. It premiered in February 2010 at Playwrights Horizons in New York. The play received its UK premiere at the Royal Court Theatre in London in a production directed by Dominic Cooke. The play received its Chicago premiere at Steppenwolf Theatre Company in a production directed by Steppenwolf ensemble member Amy Morton. As described by The Washington Post, the play "applies a modern twist to the issues of race and housing and aspirations for a better life." Clybourne Park was awarded the 2011 Pulitzer Prize for Drama and the 2012 Tony Award for Best Play.
 
 ## Run
 
@@ -34,16 +297,36 @@ sources:
 | Previewed from | 2012-03-26 |
 | Closed | 2012-09-02 |
 | Performances | unknown |
-| Theatre | Walter Kerr Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Walter Kerr Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Annie Parisse, Brendan Griffin, Christina Kirk, Crystal A Dickinson, Damon Gupton, Frank Wood, Jeremy Shamos |
+| Performer | Brendan Griffin |
+| Performer | Christina Kirk |
+| Performer | Crystal A Dickinson |
+| Performer | Damon Gupton |
+| Performer | Frank Wood |
+| Performer | Jeremy Shamos |
+| Performer | Annie Parisse |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -72,23 +355,61 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | CA Clark |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Bruce Norris |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 23 |
+| First report | 2012-04-01 |
+| Last report | 2012-09-02 |
+| Total gross | $8,767,402 |
+| Paid attendance | 133,198 |
+| Reported performances | 157 |
+| Average ticket | $65.82 |
+| Average capacity | 76.1% |
+| Best week | 2012-09-02 · $486,336 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Grieving parents Bev and Russ are planning to sell their home in the white middle-class Chicago neighborhood of Clybourne Park. They receive a visit from their local clergyman, Jim, as well as their neighbor Karl and his deaf, pregnant wife Betsy. Karl informs them that the family buying their house is Black, and pleads with Russ to back out of the deal, for fear that falling area property values will drive the Lindners' neighbors away and isolate them if Black residents move in. It becomes apparent that the Black family moving in are the Youngers, the protagonists of A Raisin in the Sun, and the neighbor is Karl Lindner, the minor character from that play who attempted to buyout the Youngers into abandoning their plans to move into the neighborhood. The action is taking place approximately an hour following Karl Lindner's departure from the Youngers' Hamilton Park residence, where they have rejected his first buyout attempt.  As arguments ensue about the potential problems of integrating the neighborhood, both couples awkwardly call on Russ and Bev's Black housekeeper Francine, and her husband, Albert, to express their opposing views. Russ finally snaps and throws everyone out of the house, saying he no longer cares about his neighbors, due to their shunning of his son Kenneth, a Korean War veteran who later committed suicide inside the house.
+
+Set in the same home as Act I, the same actors reappear playing different characters. In the intervening fifty years, Clybourne Park has become an all-Black neighborhood, which is now gentrifying. A white couple, Steve and Lindsey (played by the same actors who played Karl and Betsy in Act I), are seeking to buy, raze and rebuild the house at a larger scale, and are being forced to negotiate local housing regulations with a Black couple, Kevin and Lena (played by the same actors as Francine and Albert), who represent the housing board. Lena is related to the  Younger family (and named after matriarch Lena Younger), and is unwilling to have the house torn down. Steve and Lindsey's lawyer, Kathy (played by Bev) is revealed to be the daughter of Karl and Betsy, and mentions that her family moved out of the neighborhood around the time of her birth. A cordial discussion of housing codes soon degenerates into one of racial issues, instigated by a concerned Steve, who feels that the mask of "political correctness" is allowing for a more subtle kind of prejudice against them. The alternating disgust and dismissal that follows reveals resentments from both parties, and several awkward comments lead to Steve being goaded into telling a racist, homophobic joke that offends both Kevin and the other lawyer, Tom (played by Jim), who is gay. The discussion is interrupted several times by Dan (played by Russ), a workman who has found Kenneth's army trunk buried in the back yard. As fighting erupts and the two couples turn on each other and themselves, Dan opens the trunk and finds Kenneth's suicide note.
+In a short coda, we see Bev back in 1957, catching her son awake late at night, dressed in his army uniform. He claims to be dressing for a job interview, though it is clear that he is in the act of writing his suicide note. Leaving him to tend to the house, Bev observes that "I really believe things are about to change for the better."
+
+Hansberry's parents bought a house in the white neighborhood known as the Washington Park Subdivision, which gave rise to a legal case (Hansberry v. Lee, 311 U.S. 32 [1940]). The Hansberry family home, a red brick three-floor at 6140 S. Rhodes, which they bought in 1937, is up for landmark status before the Chicago City Council's Committee on Historical Landmarks Preservation.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Clybourne Park](https://en.wikipedia.org/wiki/Clybourne_Park) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,267 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11349"
 title: "A Bronx Tale"
 slug: "a-bronx-tale-2007"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2007-10-25"
-closing_date: "2008-02-24"
-preview_date: null
-performances: 108
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Walter Kerr Theatre"
-  city: "New York"
-  id: "5537"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2007-10-25"
+  closing: "2008-02-24"
+counts:
+  previews: null
+  performances: 108
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Walter Kerr Theatre"
+      city: "New York"
+      start: "2007-10-25"
+      end: "2008-02-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Chazz Palminteri"
+      person_id: "17454"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "design"
+      role: "scenic designer"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "sound designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Michael Jones"
+      person_id: "78820"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Patrick Tennant"
+      person_id: "87262"
+    - department: "design"
+      role: "lighting designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Sten Severson"
+      person_id: "101103"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Go Productions"
+      person_id: "41185"
+    - role: "executive producer"
+      name: "Nicole Kastrinos"
+      person_id: "84782"
+    - role: "associate producer"
+      name: "Robert H Moretti"
+      person_id: "94191"
+  crew:
+    - role: "production manager"
+      name: "Bethany Weinstein"
+      person_id: "10364"
+    - role: "production stage manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "stage manager"
+      name: "Thea Bradshaw Scott"
+      person_id: "103965"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2007-10-07"
+  last_week: "2008-02-24"
+  weeks: 21
+  total_gross: 4888172
+  total_attendance: 74433
+  total_performances: 111
+  average_ticket: 65.67
+  average_capacity_pct: 61.0
+  best_week: "2007-12-30"
+  best_week_gross: 320586
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2007-10-07"
+      gross: 146469
+      attendance: 2623
+      capacity_pct: 69.24
+      performances: 0
+    - week: "2007-10-14"
+      gross: 195914
+      attendance: 3858
+      capacity_pct: 67.9
+      performances: 0
+    - week: "2007-10-21"
+      gross: 216978
+      attendance: 4273
+      capacity_pct: 75.2
+      performances: 0
+    - week: "2007-10-28"
+      gross: 257818
+      attendance: 4467
+      capacity_pct: 67.39
+      performances: 5
+    - week: "2007-11-04"
+      gross: 315143
+      attendance: 4738
+      capacity_pct: 71.47
+      performances: 7
+    - week: "2007-11-11"
+      gross: 142169
+      attendance: 2310
+      capacity_pct: 60.98
+      performances: 4
+    - week: "2007-11-18"
+      gross: 0
+      attendance: 0
+      capacity_pct: 0.0
+      performances: 0
+    - week: "2007-11-25"
+      gross: 0
+      attendance: 0
+      capacity_pct: 0.0
+      performances: 0
+    - week: "2007-12-02"
+      gross: 216363
+      attendance: 3065
+      capacity_pct: 64.59
+      performances: 5
+    - week: "2007-12-09"
+      gross: 288261
+      attendance: 4192
+      capacity_pct: 55.22
+      performances: 8
+    - week: "2007-12-16"
+      gross: 281601
+      attendance: 4426
+      capacity_pct: 58.3
+      performances: 8
+    - week: "2007-12-23"
+      gross: 284568
+      attendance: 4369
+      capacity_pct: 57.55
+      performances: 8
+    - week: "2007-12-30"
+      gross: 320586
+      attendance: 4357
+      capacity_pct: 57.39
+      performances: 8
+    - week: "2008-01-06"
+      gross: 259101
+      attendance: 3506
+      capacity_pct: 46.18
+      performances: 8
+    - week: "2008-01-13"
+      gross: 294854
+      attendance: 3830
+      capacity_pct: 57.65
+      performances: 7
+    - week: "2008-01-20"
+      gross: 268671
+      attendance: 3784
+      capacity_pct: 56.96
+      performances: 7
+    - week: "2008-01-27"
+      gross: 271505
+      attendance: 3880
+      capacity_pct: 58.41
+      performances: 7
+    - week: "2008-02-03"
+      gross: 233266
+      attendance: 3452
+      capacity_pct: 51.96
+      performances: 7
+    - week: "2008-02-10"
+      gross: 257830
+      attendance: 3769
+      capacity_pct: 56.74
+      performances: 7
+    - week: "2008-02-17"
+      gross: 317358
+      attendance: 4782
+      capacity_pct: 62.99
+      performances: 8
+    - week: "2008-02-24"
+      gross: 319717
+      attendance: 4752
+      capacity_pct: 62.59
+      performances: 7
+wikipedia:
+  title: "A Bronx Tale (play)"
+  url: "https://en.wikipedia.org/wiki/A_Bronx_Tale_%28play%29"
+  pageid: 13556700
+  match_score: 11
+  summary: "A Bronx Tale is an autobiographical one-man show written and performed by Chazz Palminteri. It tells the coming-of-age story of Calogero Anello, a young New Yorker torn between the temptations of organized crime and the values of his hardworking father. Developed and directed by Mark W. Travis, it originally premiered in Los Angeles in 1989 before moving off-Broadway.\nA film version, involving Palminteri and Robert De Niro, was released in 1993. In 2007, Palminteri performed his one-man show on Broadway and on tour. A musical version of the show co-directed by De Niro opened in 2016 at the Longacre Theatre on Broadway and played until August 2018."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # A Bronx Tale
 
 *Original play · opened 25 October 2007 at the Walter Kerr Theatre, New York*
+
+## Summary
+
+A Bronx Tale is an autobiographical one-man show written and performed by Chazz Palminteri. It tells the coming-of-age story of Calogero Anello, a young New Yorker torn between the temptations of organized crime and the values of his hardworking father. Developed and directed by Mark W. Travis, it originally premiered in Los Angeles in 1989 before moving off-Broadway.
+A film version, involving Palminteri and Robert De Niro, was released in 1993. In 2007, Palminteri performed his one-man show on Broadway and on tour. A musical version of the show co-directed by De Niro opened in 2016 at the Longacre Theatre on Broadway and played until August 2018.
 
 ## Run
 
@@ -34,8 +271,14 @@ sources:
 | Previewed from | — |
 | Closed | 2008-02-24 |
 | Performances | 108 |
-| Theatre | Walter Kerr Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Walter Kerr Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +286,15 @@ sources:
 | --- | --- |
 | Performer | Chazz Palminteri |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,6 +334,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | James Harker |
 | stage manager | Thea Bradshaw Scott |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -92,17 +347,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 21 |
+| First report | 2007-10-07 |
+| Last report | 2008-02-24 |
+| Total gross | $4,888,172 |
+| Paid attendance | 74,433 |
+| Reported performances | 111 |
+| Average ticket | $65.67 |
+| Average capacity | 61.0% |
+| Best week | 2007-12-30 · $320,586 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Bronx Tale (play)](https://en.wikipedia.org/wiki/A_Bronx_Tale_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

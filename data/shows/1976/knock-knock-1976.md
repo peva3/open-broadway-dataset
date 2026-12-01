@@ -1,30 +1,185 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323312"
 title: "Knock Knock"
 slug: "knock-knock-1976"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1976-02-24"
-closing_date: "1976-07-03"
-preview_date: null
-performances: 150
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Biltmore Theatre"
-  city: "New York"
-  id: "5199"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1976-02-24"
+  closing: "1976-07-03"
+counts:
+  previews: null
+  performances: 150
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Biltmore Theatre"
+      city: "New York"
+      start: "1976-02-24"
+      end: "1976-07-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Cohn"
+      performer: "Daniel Seltzer"
+      person_id: "21058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wiseman"
+      performer: "Herman O Arbeit"
+      person_id: "46827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge"
+      performer: "Judd Hirsch"
+      person_id: "60644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joan"
+      performer: "Kristin Van Buren"
+      person_id: "64169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joan"
+      performer: "Nancy Snyder"
+      person_id: "83595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abe"
+      performer: "Neil Flanagan"
+      person_id: "84122"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant director"
+      name: "John H Davis"
+      person_id: "57616"
+    - department: "direction"
+      role: "director"
+      name: "Marshall W Mason"
+      person_id: "75007"
+    - department: "design"
+      role: "sound designer"
+      name: "Charles London"
+      person_id: "16657"
+    - department: "design"
+      role: "lighting designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "costume designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "special effects designer"
+      name: "Robert E McCarthy"
+      person_id: "94029"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Harry Rigby"
+      person_id: "44342"
+  crew:
+    - role: "stage manager"
+      name: "Greg Taylor"
+      person_id: "41917"
+    - role: "production stage manager"
+      name: "Robert Vandergriff"
+      person_id: "94924"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Knock Knock (play)"
+  url: "https://en.wikipedia.org/wiki/Knock_Knock_%28play%29"
+  pageid: 50127855
+  match_score: 13
+  summary: "Knock Knock is a play written by American author, cartoonist and playwright Jules Feiffer. It is a comedy, and was produced on Broadway in 1976, where it earned Tony Award nominations including Best Play. In Feiffer's signature style, he created the artwork for the poster and program, which shows figures peering out from behind a door to answer the knock."
+  plot: "In a cabin in the woods, two bickering old Jewish recluses, Abe and Cohn, have retired, and haven't moved in two decades.  Abe is a former stockbroker, and Cohn is an unemployed musician. In fact Abe and Cohn represent one character, that has been split into two opposing sides of the same spirit: Cohn is the realist, who believing only in empirical reality, Abe is the romantic.  Miraculous events begin to happen.  When Cohn wishes for a new roommate, his wish is promptly granted by the arrival of a mad magus named Wiseman. This leads to another visitor who is none other than Joan of Arc, accompanied by her “Voices”. Though her arrival is at first greeted by a shotgun blast, Abe and Cohn are eventually charmed by the saint, and she gets them to re-consider many of their preconceived ideas to such an extent that Abe and Cohn eventually switch positions: Abe becomes the skeptical realist and Cohn becomes the true believer.  She calls Abe and Cohn to join her in a space ship on a pilgrimage to Heaven — before the coming holocaust. Cohn is willing to go along, but Abe refuses, so Joan remains and sets up housekeeping in the cabin. When Joan accidentally cuts her finger in the kitchen, she faints and dies, which gets her to heaven without the space ship. Abe and Cohn are left behind to argue with Joan's spiritual Voices.\nWhen Feiffer discussed Knock Knock, he considered that aspects of it can be a metaphor for the post-1960s era America.  “In the ‘60s there was an eruption of first rate social, political, cultural criticism that the country desperately needed.” He said, “The assumption was that all that had to be done was to show the people these things, and the country would change. … The full effect of all this exposure though was that instead of re-educating the country and making it ready for change, it terrified the country and made it withdraw from the idea of change.”  When Joan arrives in the play, he added, “she comes in as the life-giving figure to bring hope.  Because if those two men don’t change, they will die.”"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Knock Knock
 
 *Original play · opened 24 February 1976 at the Biltmore Theatre, New York*
+
+## Summary
+
+Knock Knock is a play written by American author, cartoonist and playwright Jules Feiffer. It is a comedy, and was produced on Broadway in 1976, where it earned Tony Award nominations including Best Play. In Feiffer's signature style, he created the artwork for the poster and program, which shows figures peering out from behind a door to answer the knock.
 
 ## Run
 
@@ -34,8 +189,14 @@ sources:
 | Previewed from | — |
 | Closed | 1976-07-03 |
 | Performances | 150 |
-| Theatre | Biltmore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Biltmore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,11 +204,20 @@ sources:
 | --- | --- |
 | Abe | Neil Flanagan |
 | Cohn | Daniel Seltzer |
-| Joan | Kristin Van Buren, Nancy Snyder |
+| Joan | Kristin Van Buren |
+| Joan | Nancy Snyder |
 | Judge | Judd Hirsch |
 | Wiseman | Herman O Arbeit |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,6 +256,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Robert Vandergriff |
 | stage manager | Greg Taylor |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -94,17 +268,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Martha Swope |
 | theatre owner / operator | David J Cogan |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In a cabin in the woods, two bickering old Jewish recluses, Abe and Cohn, have retired, and haven't moved in two decades.  Abe is a former stockbroker, and Cohn is an unemployed musician. In fact Abe and Cohn represent one character, that has been split into two opposing sides of the same spirit: Cohn is the realist, who believing only in empirical reality, Abe is the romantic.  Miraculous events begin to happen.  When Cohn wishes for a new roommate, his wish is promptly granted by the arrival of a mad magus named Wiseman. This leads to another visitor who is none other than Joan of Arc, accompanied by her “Voices”. Though her arrival is at first greeted by a shotgun blast, Abe and Cohn are eventually charmed by the saint, and she gets them to re-consider many of their preconceived ideas to such an extent that Abe and Cohn eventually switch positions: Abe becomes the skeptical realist and Cohn becomes the true believer.  She calls Abe and Cohn to join her in a space ship on a pilgrimage to Heaven — before the coming holocaust. Cohn is willing to go along, but Abe refuses, so Joan remains and sets up housekeeping in the cabin. When Joan accidentally cuts her finger in the kitchen, she faints and dies, which gets her to heaven without the space ship. Abe and Cohn are left behind to argue with Joan's spiritual Voices.
+When Feiffer discussed Knock Knock, he considered that aspects of it can be a metaphor for the post-1960s era America.  “In the ‘60s there was an eruption of first rate social, political, cultural criticism that the country desperately needed.” He said, “The assumption was that all that had to be done was to show the people these things, and the country would change. … The full effect of all this exposure though was that instead of re-educating the country and making it ready for change, it terrified the country and made it withdraw from the idea of change.”  When Joan arrives in the play, he added, “she comes in as the life-giving figure to bring hope.  Because if those two men don’t change, they will die.”
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Knock Knock (play)](https://en.wikipedia.org/wiki/Knock_Knock_%28play%29) (CC BY-SA).

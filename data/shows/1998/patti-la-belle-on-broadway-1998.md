@@ -1,25 +1,124 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322238"
 title: "Patti La Belle on Broadway"
 slug: "patti-la-belle-on-broadway-1998"
+aliases: []
 show_type: "special"
 production_type: "original"
-opening_date: "1998-01-13"
-closing_date: "1998-01-25"
-preview_date: null
-performances: 12
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "St. James Theatre"
-  city: "New York"
-  id: "5077"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1998-01-13"
+  closing: "1998-01-25"
+counts:
+  previews: null
+  performances: 12
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "St. James Theatre (Broadway)"
+      city: "New York"
+      start: "1998-01-13"
+      end: "1998-01-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Patti LaBelle"
+      person_id: "87354"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "\"Budd\" James Ellison"
+      person_id: "51119"
+    - department: "design"
+      role: "sound designer"
+      name: "Stage One Productions"
+      person_id: "100777"
+  producers:
+    - role: "producer"
+      name: "987 Kiss FM"
+      person_id: "93"
+    - role: "executive producer"
+      name: "L Armstead Edwards"
+      person_id: "64300"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1998-01-18"
+  last_week: "1998-01-25"
+  weeks: 2
+  total_gross: 989597
+  total_attendance: 17835
+  total_performances: 12
+  average_ticket: 55.49
+  average_capacity_pct: 91.6
+  best_week: "1998-01-18"
+  best_week_gross: 507418
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1998-01-18"
+      gross: 507418
+      attendance: 9203
+      capacity_pct: 94.51
+      performances: 6
+    - week: "1998-01-25"
+      gross: 482179
+      attendance: 8632
+      capacity_pct: 88.64
+      performances: 6
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Patti La Belle on Broadway
@@ -34,8 +133,14 @@ sources:
 | Previewed from | — |
 | Closed | 1998-01-25 |
 | Performances | 12 |
-| Theatre | St. James Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | St. James Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,13 +148,21 @@ sources:
 | --- | --- |
 | Performer | Patti LaBelle |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
 | musical director | "Budd" James Ellison |
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -64,24 +177,62 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | executive producer | L Armstead Edwards |
 | producer | 987 Kiss FM |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 2 |
+| First report | 1998-01-18 |
+| Last report | 1998-01-25 |
+| Total gross | $989,597 |
+| Paid attendance | 17,835 |
+| Reported performances | 12 |
+| Average ticket | $55.49 |
+| Average capacity | 91.6% |
+| Best week | 1998-01-18 · $507,418 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,25 +1,199 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322824"
 title: "The Brass Ring"
 slug: "the-brass-ring-1952"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1952-04-10"
-closing_date: "1952-04-12"
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1952-04-10"
+  closing: "1952-04-12"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1952-04-10"
+      end: "1952-04-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Joan Westman"
+      performer: "Bethel Leslie"
+      person_id: "10366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret Westman"
+      performer: "Carol Goodner"
+      person_id: "14726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Butler"
+      performer: "Conrad Janis"
+      person_id: "19498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herbert Westman"
+      performer: "Douglas Watson"
+      person_id: "25763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spence"
+      performer: "Fred Irving Lewis"
+      person_id: "36465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Butler"
+      performer: "Geoffrey Barr"
+      person_id: "38179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cora Potter"
+      performer: "Helene Dumas"
+      person_id: "45781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conductor"
+      performer: "Joseph Leberman"
+      person_id: "59757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George's Mother"
+      performer: "Margaretta Warwick"
+      person_id: "72742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosemary Adams"
+      performer: "Patricia Benoit"
+      person_id: "86923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George's Father"
+      performer: "Paul Ford"
+      person_id: "87607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Westman"
+      performer: "Sidney Blackmer"
+      person_id: "100065"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "John Barrows"
+      person_id: "56852"
+    - department: "direction"
+      role: "director"
+      name: "Stanley Gould"
+      person_id: "100878"
+    - department: "design"
+      role: "scenic designer"
+      name: "Elfi Von Kantzow"
+      person_id: "29283"
+  producers:
+    - role: "producer (in association with)"
+      name: "Donald Flamm"
+      person_id: "24239"
+    - role: "producer"
+      name: "Donald Wolin"
+      person_id: "24409"
+  crew:
+    - role: "assistant stage manager"
+      name: "Geoffrey Barr"
+      person_id: "38179"
+    - role: "stage manager"
+      name: "Philippa Hastings"
+      person_id: "89883"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Brass Ring
@@ -34,14 +208,21 @@ sources:
 | Previewed from | — |
 | Closed | 1952-04-12 |
 | Performances | 4 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Charlie Butler | Conrad Janis, Geoffrey Barr |
+| Charlie Butler | Conrad Janis |
+| Charlie Butler | Geoffrey Barr |
 | Conductor | Joseph Leberman |
 | Cora Potter | Helene Dumas |
 | George Westman | Sidney Blackmer |
@@ -53,7 +234,11 @@ sources:
 | Rosemary Adams | Patricia Benoit |
 | Spence | Fred Irving Lewis |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -90,6 +275,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Geoffrey Barr |
 | stage manager | Philippa Hastings |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +286,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Irving Elman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

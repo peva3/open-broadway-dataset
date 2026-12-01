@@ -1,30 +1,256 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317881"
 title: "Crime and Punishment"
 slug: "crime-and-punishment-1935"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1935-01-22"
-closing_date: null
-preview_date: null
-performances: 15
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Biltmore Theatre"
-  city: "New York"
-  id: "5199"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1935-01-22"
+  closing: null
+counts:
+  previews: null
+  performances: 15
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Biltmore Theatre"
+      city: "New York"
+      start: "1935-01-22"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "First Girl"
+      performer: "Anne Gerlette"
+      person_id: "5825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Margot"
+      performer: "Babette Feist"
+      person_id: "8038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nastasia"
+      performer: "Barna Ostertag"
+      person_id: "8449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Loushin"
+      performer: "Edward Forbes"
+      person_id: "27889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Painter"
+      performer: "Edward Mann"
+      person_id: "28110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Painter"
+      performer: "Frederic Giuliano"
+      person_id: "36802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon Zaharitch Marmeldoff"
+      performer: "Harry D Southard"
+      person_id: "43885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Raskolnikoff"
+      performer: "Irene Oshier"
+      person_id: "48522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sonia"
+      performer: "Juliana Taberna"
+      person_id: "61122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Girl"
+      performer: "Katherine Locke"
+      person_id: "62321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donnia Raskolnikoff"
+      performer: "Katherine Phelan"
+      person_id: "62358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Koch"
+      performer: "Lee J Cobb"
+      person_id: "65634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aliona"
+      performer: "Marfa Pasternak"
+      person_id: "72260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Girl"
+      performer: "Mary Whitbrook"
+      person_id: "76334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rodion Romanitch Raskolnikoff"
+      performer: "Morgan Farley"
+      person_id: "81791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pestrakoff"
+      performer: "Philip Remer"
+      person_id: "89825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janitor"
+      performer: "Robert Finch"
+      person_id: "94096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dmitri Prokovitch Razoumikhin"
+      performer: "Sam Wren"
+      person_id: "98237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porphyry"
+      performer: "Thomas Coffin Cooke"
+      person_id: "104398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Officer"
+      performer: "William Toubin"
+      person_id: "111614"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Victor Wolfson"
+      person_id: "107265"
+    - department: "design"
+      role: "scenic designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Crime and Punishment (play)"
+  url: "https://en.wikipedia.org/wiki/Crime_and_Punishment_%28play%29"
+  pageid: 27985376
+  match_score: 8
+  summary: "Crime and Punishment is a stage adaptation of Fyodor Dostoevsky's classic 1866 novel Crime and Punishment. The authors, Marilyn Campbell and Curt Columbus, created a 90-minute, three-person play, with each character playing multiple roles.\nThe play was performed at 59E59 St Theater with Writers' Theatre in 2007 in New York City. The New York Times, in its positive review of the play, rhetorically asked, \"Who would have thought that the novel no high school student has ever finished reading would make such engrossing theater?\" before promising that the Campbell and Columbus' stage adaptation would \"banish any bad memories you might have of trying to struggle through Dostoyevsky's book.\" The show received positive reviews in The Washington Post, The (Cleveland) Plain Dealer and The Seattle Times, as well.\nThe play was performed by the Arden Theatre Company in Philadelphia in 2006 and the Round House Theatre in Bethesda, Md., in 2007. In 2009, it was staged by Seattle's Intiman Theatre, the Cleveland Play House, and the Berkeley Repertory Theatre, and by the Kentucky Repertory Theatre in November 2010. It will be performed by the Boulder Ensemble Theatre Company in early …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Crime and Punishment
 
 *Original play · opened 22 January 1935 at the Biltmore Theatre, New York*
+
+## Summary
+
+Crime and Punishment is a stage adaptation of Fyodor Dostoevsky's classic 1866 novel Crime and Punishment. The authors, Marilyn Campbell and Curt Columbus, created a 90-minute, three-person play, with each character playing multiple roles.
+The play was performed at 59E59 St Theater with Writers' Theatre in 2007 in New York City. The New York Times, in its positive review of the play, rhetorically asked, "Who would have thought that the novel no high school student has ever finished reading would make such engrossing theater?" before promising that the Campbell and Columbus' stage adaptation would "banish any bad memories you might have of trying to struggle through Dostoyevsky's book." The show received positive reviews in The Washington Post, The (Cleveland) Plain Dealer and The Seattle Times, as well.
+The play was performed by the Arden Theatre Company in Philadelphia in 2006 and the Round House Theatre in Bethesda, Md., in 2007. In 2009, it was staged by Seattle's Intiman Theatre, the Cleveland Play House, and the Berkeley Repertory Theatre, and by the Kentucky Repertory Theatre in November 2010. It will be performed by the Boulder Ensemble Theatre Company in early …
 
 ## Run
 
@@ -34,8 +260,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 15 |
-| Theatre | Biltmore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Biltmore Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -62,7 +294,15 @@ sources:
 | Sonia | Juliana Taberna |
 | Third Girl | Mary Whitbrook |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,25 +316,55 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Irene Sharaff |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Fyodor Mikhaylovitch Dostoyevsky |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Crime and Punishment (play)](https://en.wikipedia.org/wiki/Crime_and_Punishment_%28play%29) (CC BY-SA).

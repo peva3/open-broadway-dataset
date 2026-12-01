@@ -1,30 +1,424 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323464"
 title: "Caesar and Cleopatra"
 slug: "caesar-and-cleopatra-1949"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1949-12-21"
-closing_date: "1950-04-29"
-preview_date: null
-performances: 151
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "National Theatre"
-  city: "New York"
-  id: "7050"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1949-12-21"
+  closing: "1950-04-29"
+counts:
+  previews: null
+  performances: 151
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1949-12-21"
+      end: "1950-04-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "First Auxiliary Sentinel"
+      performer: "Andrew George"
+      person_id: "4704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier, Courtier, Porter"
+      performer: "Arthur Popwell"
+      person_id: "7242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Britannus"
+      performer: "Arthur Treacher"
+      person_id: "7352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ftatateeta"
+      performer: "Bertha Belmore"
+      person_id: "9963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julius Caesar"
+      performer: "Cedric Hardwicke"
+      person_id: "15686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier, Courtier, Porter"
+      performer: "Clem Egolf"
+      person_id: "18954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roman Sentinel"
+      performer: "Clifford Carpenter"
+      person_id: "19064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady-in-Waiting and Slave Girl"
+      performer: "Courtenaye Olden"
+      person_id: "19894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady-in-Waiting and Slave Girl"
+      performer: "Dolores Jackson"
+      person_id: "23812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier, Courtier, Porter"
+      performer: "Donald Symington"
+      person_id: "24385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ptolemy"
+      performer: "Donny Harris"
+      person_id: "24503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady-in-Waiting and Slave Girl"
+      performer: "Dorothy Partington"
+      person_id: "25318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady-in-Waiting and Slave Girl"
+      performer: "Elnora Jones"
+      person_id: "30188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier, Courtier, Porter"
+      performer: "Ernest Butler"
+      person_id: "31459"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier, Courtier, Porter"
+      performer: "Fred Meek"
+      person_id: "36552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priest"
+      performer: "Harry Irvine"
+      person_id: "44079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theodotus"
+      performer: "Ivan Simpson"
+      person_id: "49133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady-in-Waiting and Slave Girl"
+      performer: "Jean Pearson"
+      person_id: "53701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apollodorus"
+      performer: "John Buckmaster"
+      person_id: "56989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Palace Official"
+      performer: "John Ware"
+      person_id: "58787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iris"
+      performer: "Julann Caffrey"
+      person_id: "60832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Persian"
+      performer: "Jules Getlin"
+      person_id: "60862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cleopatra"
+      performer: "Lilli Palmer"
+      person_id: "67261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady-in-Waiting and Slave Girl"
+      performer: "Marjorie Spencer"
+      person_id: "74499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charmian"
+      performer: "Mary Scott"
+      person_id: "76244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Achillas"
+      performer: "Michael Harvey"
+      person_id: "78755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier, Courtier, Porter"
+      performer: "Michael Lipton"
+      person_id: "78904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier, Courtier, Porter"
+      performer: "\"ii\" Morgan James"
+      person_id: "81798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pothinus"
+      performer: "Nicholas Joy"
+      person_id: "84581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier, Courtier, Porter"
+      performer: "Noel Robineau"
+      person_id: "85105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belzanor"
+      performer: "Norman Roland"
+      person_id: "85482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier, Courtier, Porter"
+      performer: "Ralph Browne"
+      person_id: "91018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rufio"
+      performer: "Ralph Forbes"
+      person_id: "91061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter"
+      performer: "Robert Earl Jones"
+      person_id: "94037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Palace Official"
+      performer: "Ronald Telfer"
+      person_id: "95818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady-in-Waiting and Slave Girl"
+      performer: "Royce Kane"
+      person_id: "96675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucius Septimus"
+      performer: "Si Oakland"
+      person_id: "100009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady-in-Waiting and Slave Girl"
+      performer: "Tanagra Markham"
+      person_id: "103029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Domo"
+      performer: "Tony Randall"
+      person_id: "105952"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Irma Jurist"
+      person_id: "48671"
+    - department: "direction"
+      role: "director"
+      name: "Cedric Hardwicke"
+      person_id: "15686"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "costume designer"
+      name: "Rolf Gerard"
+      person_id: "95537"
+  producers:
+    - role: "producer (in association with)"
+      name: "Julius Fleischmann"
+      person_id: "61341"
+    - role: "producer"
+      name: "Richard Meyers"
+      person_id: "92984"
+  crew:
+    - role: "stage manager"
+      name: "John Effrat"
+      person_id: "57372"
+    - role: "assistant stage manager"
+      name: "\"ii\" Morgan James"
+      person_id: "81798"
+  orchestra:
+    - instrument: "woodwinds"
+      performer: "Edgar Sarason"
+      person_id: "26948"
+      chair: null
+    - instrument: "french horn"
+      performer: "Kathleen Wilbur"
+      person_id: "62567"
+      chair: null
+    - instrument: "harp"
+      performer: "Myor Rosen"
+      person_id: "83112"
+      chair: null
+    - instrument: "percussion"
+      performer: "Nathan Steele"
+      person_id: "83950"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Philip Fisher"
+      person_id: "89714"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Caesar and Cleopatra (play)"
+  url: "https://en.wikipedia.org/wiki/Caesar_and_Cleopatra_%28play%29"
+  pageid: 6981777
+  match_score: 8
+  summary: "Caesar and Cleopatra (Shavian: ·𐑕𐑰𐑟𐑩𐑮 𐑨𐑯𐑛 ·𐑒𐑤𐑰𐑩𐑫𐑐𐑨𐑑𐑮𐑩) is a play written in 1898 by George Bernard Shaw that depicts a fictionalised account of the relationship between Julius Caesar and Cleopatra. It was first published with Captain Brassbound's Conversion and The Devil's Disciple in Shaw's 1901 collection Three Plays for Puritans. Shaw based his plot on  Theodor Mommsen's The History of Rome, which presents an admiring depiction of Caesar as a strong leader and great man, contrasting his piece with Shakespeare's Antony and Cleopatra, which was based on histories by Plutarch and Holinshed. Shaw focused on the background of Roman interference in the affairs of Alexandria, which he saw as akin to the British imperialism of his day. He also portrayed Cleopatra as sixteen years old to downplay the sexual relationship between the title characters and focus on the political story.\nThe play was first performed in a single staged reading at Newcastle upon Tyne in March 1899, to secure the copyright, starring Mrs Patrick Campbell and Nutcombe Gould, though Shaw said that he had written the role of Caesar with Johnston Forbes-Robertson in mind. Campbell resisted Shaw's concept of her …"
+  plot: "The teenage Cleopatra sleeps between the paws of a sphinx. Caesar, wandering in the desert night, comes upon the sphinx and speaks to it. Cleopatra wakes and, unseen, replies. At first Caesar imagines the sphinx is speaking. She, not recognising Caesar, thinks him a nice old man and tells him of her childish fear of Caesar and the Romans. Caesar urges bravery when she must face the conquerors, and then escorts her to her palace. Cleopatra reluctantly agrees to maintain a queenly presence, but fears that Caesar will nonetheless eat her. When the Roman guards arrive and hail Caesar, Cleopatra realises he has been with her all along. She sobs in relief, and falls into his arms.\n\nIn a hall in the royal palace in Alexandria, Caesar meets Cleopatra's younger brother, King Ptolemy and his retinue, including the king's Roman guardian, Pothinus. Caesar greets all with courtesy but demands a tribute whose amount disconcerts the Egyptians. He says he will settle the dispute between the claimants for the Egyptian throne by letting Cleopatra and Ptolemy reign jointly.\nThe Egyptians threaten military action against Caesar, who orders Rufio, his military aide, to take over the palace and other strategic spots including the Pharos lighthouse. Britannus, Caesar's secretary, proclaims Ptolemy and his courtiers prisoners of war, but Caesar permits the captives to depart. Only Cleopatra (with her retinue), fearing Ptolemy's associates, and Pothinus (for reasons of his own), choose to remain with Caesar. A siege is imminent; Caesar dons his armour and prepares for battle.\n\nThis act, which Shaw, conscious of the great length of the play, suggested could be omitted from productions, depicts the old legend of Cleopatra's smuggling herself into Caesar's presence in the Pharos lighthouse by hiding in a rolled-up carpet. The lighthouse comes under attack and Caesar and his entourage swim to a Roman ship in the eastern harbour, with Cleopatra clinging on to Caesar.\n\nSix months elapse with Romans and Cleopatra besieged in the palace in Alexandria. Cleopatra and Pothinus, who is a prisoner of war, discuss what will happen when Caesar eventually leaves and they disagree over whether Cleopatra or Ptolemy should rule. They part; Cleopatra to be hostess at a feast prepared for Caesar and his lieutenants, and Pothinus to tell Caesar that Cleopatra is a traitress who is only using Caesar to help her gain the Egyptian throne. Caesar considers that a natural motive and is not offended. But Cleopatra is enraged at Pothinus's allegation and secretly orders her nurse, Ftatateeta, to kill him, which she does, to the fury of the Egyptian populace, who begin storming the palace. Caesar draws up a battle plan and leaves to speak to his troops. Meanwhile, Rufio realises Ftatateeta was Pothinus's killer, and he kills her in turn. Cleopatra discovers the bloodied body concealed behind a curtain.\n\nAmid great pomp and ceremony, Caesar prepares to leave for Rome. His forces have swept Ptolemy's armies into the Nile, and Ptolemy himself was drowned when his barge sank. Caesar appoints Rufio governor of the province. As the gangplank is being extended from the quay to Caesar's ship, Cleopatra, dressed in mourning for her nurse, arrives. She accuses Rufio of murdering Ftatateeta. Rufio admits the killing, but says it was not for the sake of punishment, revenge or justice: he killed her without malice because she was a potential menace. Caesar approves of the execution because it was not influenced by spurious moralism. Cleopatra remains unforgiving until Caesar renews his earlier promise to send the young and dashing Mark Antony to Egypt. That renders her ecstatic as Caesar's ship starts moving out to sea."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Caesar and Cleopatra
 
 *Revival play · opened 21 December 1949 at the National Theatre, New York*
+
+## Summary
+
+Caesar and Cleopatra (Shavian: ·𐑕𐑰𐑟𐑩𐑮 𐑨𐑯𐑛 ·𐑒𐑤𐑰𐑩𐑫𐑐𐑨𐑑𐑮𐑩) is a play written in 1898 by George Bernard Shaw that depicts a fictionalised account of the relationship between Julius Caesar and Cleopatra. It was first published with Captain Brassbound's Conversion and The Devil's Disciple in Shaw's 1901 collection Three Plays for Puritans. Shaw based his plot on  Theodor Mommsen's The History of Rome, which presents an admiring depiction of Caesar as a strong leader and great man, contrasting his piece with Shakespeare's Antony and Cleopatra, which was based on histories by Plutarch and Holinshed. Shaw focused on the background of Roman interference in the affairs of Alexandria, which he saw as akin to the British imperialism of his day. He also portrayed Cleopatra as sixteen years old to downplay the sexual relationship between the title characters and focus on the political story.
+The play was first performed in a single staged reading at Newcastle upon Tyne in March 1899, to secure the copyright, starring Mrs Patrick Campbell and Nutcombe Gould, though Shaw said that he had written the role of Caesar with Johnston Forbes-Robertson in mind. Campbell resisted Shaw's concept of her …
 
 ## Run
 
@@ -34,8 +428,14 @@ sources:
 | Previewed from | — |
 | Closed | 1950-04-29 |
 | Performances | 151 |
-| Theatre | National Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | National Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +452,14 @@ sources:
 | Ftatateeta | Bertha Belmore |
 | Iris | Julann Caffrey |
 | Julius Caesar | Cedric Hardwicke |
-| Lady-in-Waiting and Slave Girl | Courtenaye Olden, Dolores Jackson, Dorothy Partington, Elnora Jones, Jean Pearson, Marjorie Spencer, Royce Kane, Tanagra Markham |
+| Lady-in-Waiting and Slave Girl | Tanagra Markham |
+| Lady-in-Waiting and Slave Girl | Courtenaye Olden |
+| Lady-in-Waiting and Slave Girl | Dolores Jackson |
+| Lady-in-Waiting and Slave Girl | Dorothy Partington |
+| Lady-in-Waiting and Slave Girl | Elnora Jones |
+| Lady-in-Waiting and Slave Girl | Jean Pearson |
+| Lady-in-Waiting and Slave Girl | Marjorie Spencer |
+| Lady-in-Waiting and Slave Girl | Royce Kane |
 | Lucius Septimus | Si Oakland |
 | Major Domo | Tony Randall |
 | Persian | Jules Getlin |
@@ -63,10 +470,22 @@ sources:
 | Roman Sentinel | Clifford Carpenter |
 | Rufio | Ralph Forbes |
 | Second Palace Official | John Ware |
-| Soldier, Courtier, Porter | "ii" Morgan James, Arthur Popwell, Clem Egolf, Donald Symington, Ernest Butler, Fred Meek, Michael Lipton, Noel Robineau, Ralph Browne |
+| Soldier, Courtier, Porter | Clem Egolf |
+| Soldier, Courtier, Porter | Donald Symington |
+| Soldier, Courtier, Porter | Ernest Butler |
+| Soldier, Courtier, Porter | Fred Meek |
+| Soldier, Courtier, Porter | Arthur Popwell |
+| Soldier, Courtier, Porter | Michael Lipton |
+| Soldier, Courtier, Porter | "ii" Morgan James |
+| Soldier, Courtier, Porter | Noel Robineau |
+| Soldier, Courtier, Porter | Ralph Browne |
 | Theodotus | Ivan Simpson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -122,16 +541,42 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Production Service |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The teenage Cleopatra sleeps between the paws of a sphinx. Caesar, wandering in the desert night, comes upon the sphinx and speaks to it. Cleopatra wakes and, unseen, replies. At first Caesar imagines the sphinx is speaking. She, not recognising Caesar, thinks him a nice old man and tells him of her childish fear of Caesar and the Romans. Caesar urges bravery when she must face the conquerors, and then escorts her to her palace. Cleopatra reluctantly agrees to maintain a queenly presence, but fears that Caesar will nonetheless eat her. When the Roman guards arrive and hail Caesar, Cleopatra realises he has been with her all along. She sobs in relief, and falls into his arms.
+
+In a hall in the royal palace in Alexandria, Caesar meets Cleopatra's younger brother, King Ptolemy and his retinue, including the king's Roman guardian, Pothinus. Caesar greets all with courtesy but demands a tribute whose amount disconcerts the Egyptians. He says he will settle the dispute between the claimants for the Egyptian throne by letting Cleopatra and Ptolemy reign jointly.
+The Egyptians threaten military action against Caesar, who orders Rufio, his military aide, to take over the palace and other strategic spots including the Pharos lighthouse. Britannus, Caesar's secretary, proclaims Ptolemy and his courtiers prisoners of war, but Caesar permits the captives to depart. Only Cleopatra (with her retinue), fearing Ptolemy's associates, and Pothinus (for reasons of his own), choose to remain with Caesar. A siege is imminent; Caesar dons his armour and prepares for battle.
+
+This act, which Shaw, conscious of the great length of the play, suggested could be omitted from productions, depicts the old legend of Cleopatra's smuggling herself into Caesar's presence in the Pharos lighthouse by hiding in a rolled-up carpet. The lighthouse comes under attack and Caesar and his entourage swim to a Roman ship in the eastern harbour, with Cleopatra clinging on to Caesar.
+
+Six months elapse with Romans and Cleopatra besieged in the palace in Alexandria. Cleopatra and Pothinus, who is a prisoner of war, discuss what will happen when Caesar eventually leaves and they disagree over whether Cleopatra or Ptolemy should rule. They part; Cleopatra to be hostess at a feast prepared for Caesar and his lieutenants, and Pothinus to tell Caesar that Cleopatra is a traitress who is only using Caesar to help her gain the Egyptian throne. Caesar considers that a natural motive and is not offended. But Cleopatra is enraged at Pothinus's allegation and secretly orders her nurse, Ftatateeta, to kill him, which she does, to the fury of the Egyptian populace, who begin storming the palace. Caesar draws up a battle plan and leaves to speak to his troops. Meanwhile, Rufio realises Ftatateeta was Pothinus's killer, and he kills her in turn. Cleopatra discovers the bloodied body concealed behind a curtain.
+
+Amid great pomp and ceremony, Caesar prepares to leave for Rome. His forces have swept Ptolemy's armies into the Nile, and Ptolemy himself was drowned when his barge sank. Caesar appoints Rufio governor of the province. As the gangplank is being extended from the quay to Caesar's ship, Cleopatra, dressed in mourning for her nurse, arrives. She accuses Rufio of murdering Ftatateeta. Rufio admits the killing, but says it was not for the sake of punishment, revenge or justice: he killed her without malice because she was a potential menace. Caesar approves of the execution because it was not influenced by spurious moralism. Cleopatra remains unforgiving until Caesar renews his earlier promise to send the young and dashing Mark Antony to Egypt. That renders her ecstatic as Caesar's ship starts moving out to sea.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Caesar and Cleopatra (play)](https://en.wikipedia.org/wiki/Caesar_and_Cleopatra_%28play%29) (CC BY-SA).

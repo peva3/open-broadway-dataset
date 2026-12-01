@@ -1,30 +1,221 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321879"
 title: "Boy Meets Girl"
 slug: "boy-meets-girl-1943"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1943-06-22"
-closing_date: "1943-07-03"
-preview_date: null
-performances: 15
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Windsor Theatre"
-  city: "New York"
-  id: "7095"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1943-06-22"
+  closing: "1943-07-03"
+counts:
+  previews: null
+  performances: 15
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Windsor Theatre"
+      city: "New York"
+      start: "1943-06-22"
+      end: "1943-07-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Green"
+      performer: "Bert Jeter"
+      person_id: "9876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Crews"
+      performer: "Catherine Linn"
+      person_id: "15410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Friday"
+      performer: "Gordon Nelson"
+      person_id: "41329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. Carlyle Benson"
+      performer: "Joey Faye"
+      person_id: "56655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Thompson"
+      performer: "John Lynds"
+      person_id: "58012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "John Souther"
+      person_id: "58578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Law"
+      performer: "Lewis Charles"
+      person_id: "67005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Studio Nurse"
+      performer: "Mabel Taylor"
+      person_id: "71114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rodney Bevan"
+      performer: "Marshall Reid"
+      person_id: "74996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slade"
+      performer: "Maurice Sommers"
+      person_id: "77234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry Toms"
+      performer: "Norman MacKay"
+      person_id: "85443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosetti"
+      performer: "Sanford Bickart"
+      person_id: "98569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susie"
+      performer: "Sara Lee Harris"
+      person_id: "98642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Premiere Announcer"
+      performer: "Stanley Phillips"
+      person_id: "100930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peggy"
+      performer: "Theodora Bender"
+      person_id: "104098"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Rodney Hale"
+      person_id: "95311"
+    - department: "design"
+      role: "scenic designer"
+      name: "Cirker  Robbins"
+      person_id: "18277"
+  producers:
+    - role: "producer"
+      name: "Lucia Victor"
+      person_id: "69772"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Boy Meets Girl (play)"
+  url: "https://en.wikipedia.org/wiki/Boy_Meets_Girl_%28play%29"
+  pageid: 73323388
+  match_score: 11
+  summary: "Boy Meets Girl is a three-act, seven-scene play, written by Bella and Samuel Spewack, staged and produced by George Abbott. It is a farce with a large cast, fast pacing, two settings and a film sequence. The action centers around two scenarists at the Royal Studios in Hollywood, their volatile producer, the fading western actor they write for, and a pregnant single waitress whose baby they turn into a film star. The play's title comes from a trope common to early film plots: Boy Meets Girl, Boy Loses Girl, Boy Gets Girl. Though not original to the play, the phrase received a boost in popular usage as a result.\nThe set designs were by Arne Lundborg. The show was a critical and popular success, winning the Dramatists Guild award for Best Comedy of the Season. It ran for twenty months on Broadway, closing after 669 performances. It was adapted for film in 1938, but had only two minor revivals on Broadway in later decades."
+  plot: "\"The story is too crack-brained to be intelligibly recorded here\". --Brooks Atkinson"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Boy Meets Girl
 
 *Revival play · opened 22 June 1943 at the Windsor Theatre, New York*
+
+## Summary
+
+Boy Meets Girl is a three-act, seven-scene play, written by Bella and Samuel Spewack, staged and produced by George Abbott. It is a farce with a large cast, fast pacing, two settings and a film sequence. The action centers around two scenarists at the Royal Studios in Hollywood, their volatile producer, the fading western actor they write for, and a pregnant single waitress whose baby they turn into a film star. The play's title comes from a trope common to early film plots: Boy Meets Girl, Boy Loses Girl, Boy Gets Girl. Though not original to the play, the phrase received a boost in popular usage as a result.
+The set designs were by Arne Lundborg. The show was a critical and popular success, winning the Dramatists Guild award for Best Comedy of the Season. It ran for twenty months on Broadway, closing after 669 performances. It was adapted for film in 1938, but had only two minor revivals on Broadway in later decades.
 
 ## Run
 
@@ -34,8 +225,14 @@ sources:
 | Previewed from | — |
 | Closed | 1943-07-03 |
 | Performances | 15 |
-| Theatre | Windsor Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Windsor Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +254,15 @@ sources:
 | Studio Nurse | Mabel Taylor |
 | Susie | Sara Lee Harris |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -77,24 +282,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Lucia Victor |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Bella Spewack |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+"The story is too crack-brained to be intelligibly recorded here". --Brooks Atkinson
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Boy Meets Girl (play)](https://en.wikipedia.org/wiki/Boy_Meets_Girl_%28play%29) (CC BY-SA).

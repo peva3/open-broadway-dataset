@@ -1,25 +1,217 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7639"
 title: "Truly Blessed"
 slug: "truly-blessed-1990"
+aliases:
+  - "Truly Blessed A Musical Celebration of Mahalia Jackson (full title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1990-04-22"
-closing_date: null
-preview_date: null
-performances: 33
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1990-04-22"
+  closing: null
+counts:
+  previews: null
+  performances: 33
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "1990-04-22"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Carl Hall"
+      person_id: "14286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Doug Eskew"
+      person_id: "25578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gwen Stewart"
+      person_id: "42419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lynette G DuPré"
+      person_id: "70396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mahalia Jackson"
+      performer: "Esther Marrow"
+      person_id: "90565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mahalia Jackson"
+      performer: "Tina Fabrique"
+      person_id: "105125"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Aaron Graves"
+      person_id: "476"
+    - department: "music"
+      role: "musical supervisor"
+      name: "Joseph Joubert"
+      person_id: "59705"
+    - department: "music"
+      role: "composer (additional music)"
+      name: "Reginald Royal"
+      person_id: "92060"
+    - department: "direction"
+      role: "choreographer"
+      name: "Larry Vickers"
+      person_id: "64817"
+    - department: "direction"
+      role: "director"
+      name: "Robert Kalfin"
+      person_id: "94324"
+    - department: "design"
+      role: "costume designer"
+      name: "Andrew B Marlay"
+      person_id: "4641"
+    - department: "design"
+      role: "lighting designer"
+      name: "Fred Kolo"
+      person_id: "36502"
+    - department: "design"
+      role: "hair designer"
+      name: "Michael Robinson"
+      person_id: "79118"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+  producers:
+    - role: "producer (in association with)"
+      name: "Frankie Hewitt"
+      person_id: "36134"
+    - role: "producer"
+      name: "Philip Rose"
+      person_id: "89832"
+  crew:
+    - role: "stage manager"
+      name: "Janice C Lane"
+      person_id: "52975"
+    - role: "production stage manager"
+      name: "Kenneth Hanson"
+      person_id: "63352"
+    - role: "assistant stage manager"
+      name: "Tina Fabrique"
+      person_id: "105125"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1990-04-15"
+  last_week: "1990-05-20"
+  weeks: 6
+  total_gross: 324829
+  total_attendance: 16920
+  total_performances: 33
+  average_ticket: 19.2
+  average_capacity_pct: 34.4
+  best_week: "1990-05-13"
+  best_week_gross: 76245
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1990-04-15"
+      gross: 31484
+      attendance: 1927
+      capacity_pct: 35.16
+      performances: 0
+    - week: "1990-04-22"
+      gross: 73491
+      attendance: 4524
+      capacity_pct: 51.6
+      performances: 1
+    - week: "1990-04-29"
+      gross: 57026
+      attendance: 3446
+      capacity_pct: 39.3
+      performances: 8
+    - week: "1990-05-06"
+      gross: 41438
+      attendance: 2310
+      capacity_pct: 26.35
+      performances: 8
+    - week: "1990-05-13"
+      gross: 76245
+      attendance: 2640
+      capacity_pct: 30.11
+      performances: 8
+    - week: "1990-05-20"
+      gross: 45145
+      attendance: 2073
+      capacity_pct: 23.64
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Truly Blessed
@@ -34,17 +226,31 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 33 |
-| Theatre | Longacre Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Ensemble | Carl Hall, Doug Eskew, Gwen Stewart, Lynette G DuPré |
-| Mahalia Jackson | Esther Marrow, Tina Fabrique |
+| Ensemble | Carl Hall |
+| Ensemble | Doug Eskew |
+| Ensemble | Gwen Stewart |
+| Ensemble | Lynette G DuPré |
+| Mahalia Jackson | Tina Fabrique |
+| Mahalia Jackson | Esther Marrow |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -89,6 +295,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Kenneth Hanson |
 | stage manager | Janice C Lane |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -100,18 +310,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 6 |
+| First report | 1990-04-15 |
+| Last report | 1990-05-20 |
+| Total gross | $324,829 |
+| Paid attendance | 16,920 |
+| Reported performances | 33 |
+| Average ticket | $19.20 |
+| Average capacity | 34.4% |
+| Best week | 1990-05-13 · $76,245 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

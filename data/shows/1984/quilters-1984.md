@@ -1,30 +1,227 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-8349"
 title: "Quilters"
 slug: "quilters-1984"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1984-09-25"
-closing_date: "1984-10-14"
-preview_date: null
-performances: 24
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Jack Lawrence Theatre"
-  city: "New York"
-  id: "6220"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1984-09-25"
+  closing: "1984-10-14"
+counts:
+  previews: null
+  performances: 24
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Jack Lawrence Theatre"
+      city: "New York"
+      start: "1984-09-25"
+      end: "1984-10-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Daughter"
+      performer: "Alma Cuervo"
+      person_id: "3922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician Daughter"
+      performer: "Catherine Way"
+      person_id: "15481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daughter"
+      performer: "Eda Seasongood"
+      person_id: "26669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Emily Knapp Chatfield"
+      person_id: "30729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Evalyn Baron"
+      person_id: "32691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daughter"
+      performer: "Jennifer Parsons"
+      person_id: "54581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John S Lionarons"
+      person_id: "58483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician Son"
+      performer: "Joseph A Waterkotte"
+      person_id: "59372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lenka Peterson"
+      person_id: "65965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daughter"
+      performer: "Lynn Lobban"
+      person_id: "70449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marjorie Berman"
+      person_id: "74322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician Daughter"
+      performer: "Melanie Sue Harby"
+      person_id: "78049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daughter"
+      performer: "Rosemary McNamara"
+      person_id: "96293"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Barbara Damashek"
+      person_id: "8191"
+    - department: "music"
+      role: "orchestrator"
+      name: "Michael Fauss"
+      person_id: "78652"
+    - department: "direction"
+      role: "assistant director"
+      name: "Charles Otte"
+      person_id: "16810"
+    - department: "design"
+      role: "lighting designer"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
+    - department: "design"
+      role: "costume designer"
+      name: "Elizabeth Palmer"
+      person_id: "29706"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ursula Belden"
+      person_id: "106458"
+  producers:
+    - role: "producer"
+      name: "Brockman Seawell"
+      person_id: "13047"
+  crew:
+    - role: "production stage manager"
+      name: "Bruce A Hoover"
+      person_id: "13111"
+    - role: "assistant stage manager"
+      name: "Diana M Scott"
+      person_id: "23299"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Quilters (musical)"
+  url: "https://en.wikipedia.org/wiki/Quilters_%28musical%29"
+  pageid: 9654358
+  match_score: 13
+  summary: "Quilters is a musical with a book by Molly Newman and Barbara Damashek, and lyrics and music by Barbara Damashek. It is about the lives of American pioneer women based on the book The Quilters: Women and Domestic Art by Patricia Cooper and Norma Bradley Allen. The show was originally developed and produced by the Denver Center Theater Company, Brockman Seawell, executive producer. It had a brief run on Broadway in 1984."
+  plot: "In the American West, Sarah, a pioneer woman, and six women, who are called her daughters, face frontier life. Rather than a straightforward story, the musical is presented as a series of short tales and tableau matched with musical numbers, each presenting an aspect of frontier life or womanhood. The patches or blocks show \"girlhood, marriage, childbirth, spinsterhood, twisters, fire, illness and death.\" The patches ultimately are put together to form one dramatic tableau."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Quilters
 
 *Original musical · opened 25 September 1984 at the Jack Lawrence Theatre, New York*
+
+## Summary
+
+Quilters is a musical with a book by Molly Newman and Barbara Damashek, and lyrics and music by Barbara Damashek. It is about the lives of American pioneer women based on the book The Quilters: Women and Domestic Art by Patricia Cooper and Norma Bradley Allen. The show was originally developed and produced by the Denver Center Theater Company, Brockman Seawell, executive producer. It had a brief run on Broadway in 1984.
 
 ## Run
 
@@ -34,19 +231,38 @@ sources:
 | Previewed from | — |
 | Closed | 1984-10-14 |
 | Performances | 24 |
-| Theatre | Jack Lawrence Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Jack Lawrence Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Daughter | Alma Cuervo, Eda Seasongood, Jennifer Parsons, Lynn Lobban, Rosemary McNamara |
-| Musician Daughter | Catherine Way, Melanie Sue Harby |
+| Daughter | Eda Seasongood |
+| Daughter | Alma Cuervo |
+| Daughter | Jennifer Parsons |
+| Daughter | Lynn Lobban |
+| Daughter | Rosemary McNamara |
+| Musician Daughter | Catherine Way |
+| Musician Daughter | Melanie Sue Harby |
 | Musician Son | Joseph A Waterkotte |
-| Performer | Emily Knapp Chatfield, Evalyn Baron, John S Lionarons, Lenka Peterson, Marjorie Berman |
+| Performer | Emily Knapp Chatfield |
+| Performer | Evalyn Baron |
+| Performer | John S Lionarons |
+| Performer | Lenka Peterson |
+| Performer | Marjorie Berman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -87,6 +303,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Diana M Scott |
 | production stage manager | Bruce A Hoover |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +315,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Martha Swope |
 | theatre owner / operator | Jack Lawrence |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In the American West, Sarah, a pioneer woman, and six women, who are called her daughters, face frontier life. Rather than a straightforward story, the musical is presented as a series of short tales and tableau matched with musical numbers, each presenting an aspect of frontier life or womanhood. The patches or blocks show "girlhood, marriage, childbirth, spinsterhood, twisters, fire, illness and death." The patches ultimately are put together to form one dramatic tableau.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Quilters (musical)](https://en.wikipedia.org/wiki/Quilters_%28musical%29) (CC BY-SA).

@@ -1,30 +1,140 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321773"
 title: "Sizwe Banzi Is Dead"
 slug: "sizwe-banzi-is-dead-1974"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1974-11-13"
-closing_date: "1975-05-18"
-preview_date: null
-performances: 159
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Edison Theatre"
-  city: "New York"
-  id: "7136"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1974-11-13"
+  closing: "1975-05-18"
+counts:
+  previews: null
+  performances: 159
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Edison Theatre"
+      city: "New York"
+      start: "1974-11-13"
+      end: "1975-05-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Styles"
+      performer: "John Kani"
+      person_id: "57859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sizwe Banzi"
+      performer: "Winston Ntshona"
+      person_id: "112044"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Athol Fugard"
+      person_id: "7539"
+    - department: "design"
+      role: "costume designer"
+      name: "Bill Walker"
+      person_id: "11312"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ronald Wallace"
+      person_id: "95820"
+    - department: "design"
+      role: "scenic designer"
+      name: "Stuart Wurtzel"
+      person_id: "101883"
+  producers:
+    - role: "producer"
+      name: "Michael White"
+      person_id: "79289"
+  crew:
+    - role: "production stage manager"
+      name: "Nina Seely"
+      person_id: "84976"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Sizwe Banzi Is Dead"
+  url: "https://en.wikipedia.org/wiki/Sizwe_Banzi_Is_Dead"
+  pageid: 10985904
+  match_score: 6
+  summary: "Sizwe Banzi Is Dead (originally produced and published as: Sizwe Bansi is Dead) is a play by Athol Fugard, written collaboratively with two South African actors, John Kani and Winston Ntshona, both of whom appeared in the original production. Its world première occurred on 8 October 1972 at the Space Theatre, Cape Town, South Africa. Its subsequent British première won a London Theatre Critics Award for the Best Play of 1974.  Its American première occurred at the Edison Theatre, in New York City, on 13 November 1974. It has been ranked among the best plays ever made by The Independent, where it was described as a \"deceptively light and humane play that outlasts the apartheid era.\""
+  plot: null
+  awards_text: "Tony Award for Best Play (co-nominee with The Island)\nTony Award for Best Actor in Play (Kani and Ntshona, winners)\nTony Award for Best Direction of a Play (nominee)\nDrama Desk Award for Outstanding Actor in a Play (Kani and Ntshona, co-nominees)\nDrama Desk Award for Outstanding Director of a Play (nominee)\nDrama Desk Award for Outstanding New Foreign Play (co-nominee with The Island)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Sizwe Banzi Is Dead
 
 *Original play · opened 13 November 1974 at the Edison Theatre, New York*
+
+## Summary
+
+Sizwe Banzi Is Dead (originally produced and published as: Sizwe Bansi is Dead) is a play by Athol Fugard, written collaboratively with two South African actors, John Kani and Winston Ntshona, both of whom appeared in the original production. Its world première occurred on 8 October 1972 at the Space Theatre, Cape Town, South Africa. Its subsequent British première won a London Theatre Critics Award for the Best Play of 1974.  Its American première occurred at the Edison Theatre, in New York City, on 13 November 1974. It has been ranked among the best plays ever made by The Independent, where it was described as a "deceptively light and humane play that outlasts the apartheid era."
 
 ## Run
 
@@ -34,8 +144,14 @@ sources:
 | Previewed from | — |
 | Closed | 1975-05-18 |
 | Performances | 159 |
-| Theatre | Edison Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Edison Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +160,15 @@ sources:
 | Sizwe Banzi | Winston Ntshona |
 | Styles | John Kani |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -73,23 +197,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Nina Seely |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Winston Ntshona |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Sizwe Banzi Is Dead](https://en.wikipedia.org/wiki/Sizwe_Banzi_Is_Dead) (CC BY-SA).

@@ -1,30 +1,216 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321340"
 title: "Comes a Day"
 slug: "comes-a-day-1958"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1958-11-06"
-closing_date: "1958-11-29"
-preview_date: null
-performances: 28
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ambassador Theatre"
-  city: "New York"
-  id: "6987"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1958-11-06"
+  closing: "1958-11-29"
+counts:
+  previews: null
+  performances: 28
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "1958-11-06"
+      end: "1958-11-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Caroline Lawton"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charley Lawton"
+      performer: "Arthur O'Connell"
+      person_id: "7210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "C. D. Lawton"
+      performer: "Brandon de+Wilde"
+      person_id: "12679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gordie Eubanks"
+      performer: "Charles White"
+      person_id: "17152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lorraine"
+      performer: "Eileen Ryan"
+      person_id: "28802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tydings Glenn"
+      performer: "George C Scott"
+      person_id: "38473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bud"
+      performer: "John Dutra"
+      person_id: "57333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lewis"
+      performer: "Joseph Barr"
+      person_id: "59406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabel Lawton"
+      performer: "Judith Anderson"
+      person_id: "60668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Culpepper"
+      performer: "Larry Hagman"
+      person_id: "64713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. McCarthy"
+      performer: "Lorna Thayer"
+      person_id: "68701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Glover"
+      performer: "Michael J Pollard"
+      person_id: "78798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Eubanks"
+      performer: "Ruth Hammond"
+      person_id: "97200"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Robert Mulligan"
+      person_id: "94576"
+    - department: "design"
+      role: "costume designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "scenic designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+  producers:
+    - role: "producer"
+      name: "Alan Pakula"
+      person_id: "1902"
+  crew:
+    - role: "stage manager"
+      name: "Hilmar Sallee"
+      person_id: "47072"
+    - role: "assistant stage manager"
+      name: "John Dutra"
+      person_id: "57333"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Comes a Day"
+  url: "https://en.wikipedia.org/wiki/Comes_a_Day"
+  pageid: 82167045
+  match_score: 4
+  summary: "Comes a Day is a three-act play written by American playwright Speed Lamkin. The drama is based on Lamkin's short story of the same name, which won a 1950 O. Henry Award."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Comes a Day
 
 *Original play · opened 06 November 1958 at the Ambassador Theatre, New York*
+
+## Summary
+
+Comes a Day is a three-act play written by American playwright Speed Lamkin. The drama is based on Lamkin's short story of the same name, which won a 1950 O. Henry Award.
 
 ## Run
 
@@ -34,8 +220,14 @@ sources:
 | Previewed from | — |
 | Closed | 1958-11-29 |
 | Performances | 28 |
-| Theatre | Ambassador Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -55,7 +247,15 @@ sources:
 | Mrs. McCarthy | Lorna Thayer |
 | Tydings Glenn | George C Scott |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,23 +285,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | John Dutra |
 | stage manager | Hilmar Sallee |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Speed Lamkin |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Comes a Day](https://en.wikipedia.org/wiki/Comes_a_Day) (CC BY-SA).

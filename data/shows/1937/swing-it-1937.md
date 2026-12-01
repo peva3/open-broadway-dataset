@@ -1,25 +1,472 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320520"
 title: "Swing It"
 slug: "swing-it-1937"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1937-07-22"
-closing_date: "1937-09-01"
-preview_date: null
-performances: 36
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Adelphi Theatre"
-  city: "New York"
-  id: "7203"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1937-07-22"
+  closing: "1937-09-01"
+counts:
+  previews: null
+  performances: 36
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Adelphi Theatre"
+      city: "New York"
+      start: "1937-07-22"
+      end: "1937-09-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sheriff"
+      performer: "\"i\" Al Young"
+      person_id: "1716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Allen George"
+      person_id: "3764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amy"
+      performer: "Anita Bush"
+      person_id: "5090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bennie Johnson"
+      person_id: "9483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Billy Young"
+      person_id: "11640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miranda"
+      performer: "Blanche Young"
+      person_id: "11885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bobby Jackson"
+      person_id: "12294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cliff Carter"
+      person_id: "19022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mom\" Brown"
+      performer: "Cora Parks"
+      person_id: "19698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Gee"
+      person_id: "25097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Su San"
+      performer: "Dorothy Turner"
+      person_id: "25442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edna Deas"
+      person_id: "27413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edna Ricks"
+      person_id: "27536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake Frye"
+      performer: "Edward Frye"
+      person_id: "27896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skadmoose"
+      performer: "Ernest Mickens"
+      person_id: "31546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Fannie Suber"
+      person_id: "33422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sadie"
+      performer: "Frances Everett"
+      person_id: "34612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flatfut"
+      performer: "Frank Jackson"
+      person_id: "35608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frederika Phoenix"
+      person_id: "37112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mame"
+      performer: "Genora English"
+      person_id: "38162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabby"
+      performer: "George Booker"
+      person_id: "38401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George St Clair"
+      person_id: "39429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Goldie Martien"
+      person_id: "41208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Grace Driver"
+      person_id: "41475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rusty"
+      performer: "Henry Jines"
+      person_id: "46207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Herbert Brown"
+      person_id: "46540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "J Flashe Riley"
+      person_id: "49419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James B McRiley"
+      person_id: "51179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jasper"
+      performer: "James Boxwell"
+      person_id: "51239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dusty"
+      performer: "James Green"
+      person_id: "51579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ginger"
+      performer: "James Mordecai"
+      person_id: "51936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bud"
+      performer: "Joe Loomis"
+      person_id: "56386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joe Northern"
+      person_id: "56448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jamaica Joe"
+      performer: "John Fortune"
+      person_id: "57474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swipes"
+      performer: "Lawrence Lomax"
+      person_id: "65344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Smoky"
+      performer: "Leo Bailey"
+      person_id: "66034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mabel Hamilton"
+      person_id: "71009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ethel"
+      performer: "Marion Brantley"
+      person_id: "73974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nat Wilson"
+      person_id: "83762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill"
+      performer: "Norman Barksdale"
+      person_id: "85357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gladys"
+      performer: "Olena Williams"
+      person_id: "85714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ollie Schoonmaker"
+      person_id: "86039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ralph Northern"
+      person_id: "91142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Smoky"
+      performer: "Richard Webb"
+      person_id: "93248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Roberta Lowery"
+      person_id: "95068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ruth La Marr"
+      person_id: "97264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sam Owens"
+      person_id: "98167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob"
+      performer: "Sherman Dirkson"
+      person_id: "99784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve"
+      performer: "Sonny Thompson"
+      person_id: "100572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Viola Smith"
+      person_id: "107598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nate Smith"
+      performer: "Walter Crumbley"
+      person_id: "109003"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Lorenzo Calduel"
+      person_id: "68561"
+    - department: "music"
+      role: "lyricist"
+      name: "Milton Reddie"
+      person_id: "80125"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Jack Mason"
+      person_id: "50467"
+    - department: "design"
+      role: "costume designer"
+      name: "Maxine Jones"
+      person_id: "77486"
+    - department: "design"
+      role: "scenic designer"
+      name: "Victor Zanoff"
+      person_id: "107269"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Swing It
@@ -34,8 +481,14 @@ sources:
 | Previewed from | — |
 | Closed | 1937-09-01 |
 | Performances | 36 |
-| Theatre | Adelphi Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Adelphi Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,7 +500,31 @@ sources:
 | Bob | Sherman Dirkson |
 | Bud | Joe Loomis |
 | Dusty | James Green |
-| Ensemble | Allen George, Bennie Johnson, Billy Young, Bobby Jackson, Cliff Carter, Dorothy Gee, Edna Deas, Edna Ricks, Fannie Suber, Frederika Phoenix, George St Clair, Goldie Martien, Grace Driver, Herbert Brown, J Flashe Riley, James B McRiley, Joe Northern, Mabel Hamilton, Nat Wilson, Ollie Schoonmaker, Ralph Northern, Roberta Lowery, Ruth La Marr, Sam Owens, Viola Smith |
+| Ensemble | Viola Smith |
+| Ensemble | Billy Young |
+| Ensemble | Bobby Jackson |
+| Ensemble | Cliff Carter |
+| Ensemble | Dorothy Gee |
+| Ensemble | Edna Deas |
+| Ensemble | Edna Ricks |
+| Ensemble | Fannie Suber |
+| Ensemble | Frederika Phoenix |
+| Ensemble | Allen George |
+| Ensemble | George St Clair |
+| Ensemble | Goldie Martien |
+| Ensemble | Grace Driver |
+| Ensemble | Herbert Brown |
+| Ensemble | J Flashe Riley |
+| Ensemble | James B McRiley |
+| Ensemble | Joe Northern |
+| Ensemble | Mabel Hamilton |
+| Ensemble | Nat Wilson |
+| Ensemble | Ollie Schoonmaker |
+| Ensemble | Ralph Northern |
+| Ensemble | Bennie Johnson |
+| Ensemble | Roberta Lowery |
+| Ensemble | Ruth La Marr |
+| Ensemble | Sam Owens |
 | Ethel | Marion Brantley |
 | Flatfut | Frank Jackson |
 | Gabby | George Booker |
@@ -63,12 +540,17 @@ sources:
 | Sadie | Frances Everett |
 | Sheriff | "i" Al Young |
 | Skadmoose | Ernest Mickens |
-| Smoky | Leo Bailey, Richard Webb |
+| Smoky | Leo Bailey |
+| Smoky | Richard Webb |
 | Steve | Sonny Thompson |
 | Su San | Dorothy Turner |
 | Swipes | Lawrence Lomax |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -96,24 +578,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | assistant to mr. calduel | Paul Heinberger |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

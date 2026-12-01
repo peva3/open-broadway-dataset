@@ -1,30 +1,317 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322913"
 title: "No Time for Sergeants"
 slug: "no-time-for-sergeants-1955"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1955-10-20"
-closing_date: "1957-09-14"
-preview_date: null
-performances: 796
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Alvin Theatre"
-  city: "New York"
-  id: "6905"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1955-10-20"
+  closing: "1957-09-14"
+counts:
+  previews: null
+  performances: 796
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1955-10-20"
+      end: "1957-09-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Will Stockdale"
+      performer: "Andy Griffith"
+      person_id: "4869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Infantryman"
+      performer: "Arthur P Keegan"
+      person_id: "7222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Cover"
+      performer: "Bill Hinnant"
+      person_id: "11155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Gardella"
+      performer: "Carl Albertson"
+      person_id: "14215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Kendall"
+      performer: "Cecil Rutherford"
+      person_id: "15619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal, Manual Dexterity"
+      performer: "Don Knotts"
+      person_id: "24013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lieutennant"
+      performer: "Earle Hyman"
+      person_id: "26475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Captain"
+      performer: "Ed Peck"
+      person_id: "26609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Baker"
+      performer: "Edmund Johnston"
+      person_id: "27317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pa Stockdale"
+      performer: "Floyd Buckley"
+      person_id: "34381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Bridges"
+      performer: "Hazen Gifford"
+      person_id: "44835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Bush"
+      performer: "Howard Freeman"
+      person_id: "47408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Psychiatrist"
+      performer: "James Millhollin"
+      person_id: "51921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inductee"
+      performer: "Jules Racine"
+      person_id: "60884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosabelle"
+      performer: "Maree Dow"
+      person_id: "72253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bus Driver"
+      performer: "Michael Thoma"
+      person_id: "79226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant King"
+      performer: "Myron McCormick"
+      person_id: "83160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Senator"
+      performer: "O Tolbert Hewitt"
+      person_id: "85621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aide to General Pollard"
+      performer: "Ray Johnson"
+      person_id: "91548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Abel"
+      performer: "Rex Everhart"
+      person_id: "92318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inductee"
+      performer: "Robert McQuade"
+      person_id: "94526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irvin Blanchard"
+      performer: "Robert Webber"
+      person_id: "94975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Whitledge"
+      performer: "Roddy McDowall"
+      person_id: "95277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Pollard"
+      performer: "Beal"
+      person_id: "96655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inductee"
+      performer: "Van Williams"
+      person_id: "106690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. Charles"
+      performer: "Wynn Pearce"
+      person_id: "112163"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Morton Da Costa"
+      person_id: "81929"
+    - department: "design"
+      role: "costume designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "scenic designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+  producers:
+    - role: "producer (in association with)"
+      name: "Emmett Rogers"
+      person_id: "30968"
+    - role: "producer"
+      name: "Maurice Evans"
+      person_id: "77141"
+  crew:
+    - role: "production stage manager"
+      name: "Edward Padula"
+      person_id: "28192"
+    - role: "stage manager"
+      name: "Jules Racine"
+      person_id: "60884"
+    - role: "assistant stage manager"
+      name: "Michael Thoma"
+      person_id: "79226"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "No Time for Sergeants"
+  url: "https://en.wikipedia.org/wiki/No_Time_for_Sergeants"
+  pageid: 4198715
+  match_score: 7
+  summary: "No Time for Sergeants is a 1954 novel by the American writer Mac Hyman, which was adapted into a teleplay on The United States Steel Hour, a popular Broadway play and 1958 motion picture, as well as a 1964 television series. The book chronicles the misadventures of a country bumpkin named Will Stockdale who is drafted into the U.S. Army during World War II and assigned to the U.S. Army Air Forces. Hyman was in the Army Air Forces during World War II."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # No Time for Sergeants
 
 *Original play · opened 20 October 1955 at the Alvin Theatre, New York*
+
+## Summary
+
+No Time for Sergeants is a 1954 novel by the American writer Mac Hyman, which was adapted into a teleplay on The United States Steel Hour, a popular Broadway play and 1958 motion picture, as well as a 1964 television series. The book chronicles the misadventures of a country bumpkin named Will Stockdale who is drafted into the U.S. Army during World War II and assigned to the U.S. Army Air Forces. Hyman was in the Army Air Forces during World War II.
 
 ## Run
 
@@ -34,8 +321,14 @@ sources:
 | Previewed from | — |
 | Closed | 1957-09-14 |
 | Performances | 796 |
-| Theatre | Alvin Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +346,9 @@ sources:
 | Corporal, Manual Dexterity | Don Knotts |
 | General Bush | Howard Freeman |
 | General Pollard | Beal |
-| Inductee | Jules Racine, Robert McQuade, Van Williams |
+| Inductee | Van Williams |
+| Inductee | Jules Racine |
+| Inductee | Robert McQuade |
 | Irvin Blanchard | Robert Webber |
 | Lt. Abel | Rex Everhart |
 | Lt. Baker | Edmund Johnston |
@@ -66,7 +361,15 @@ sources:
 | Sergeant King | Myron McCormick |
 | Will Stockdale | Andy Griffith |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -100,23 +403,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Edward Padula |
 | stage manager | Jules Racine |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Ira Levin |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [No Time for Sergeants](https://en.wikipedia.org/wiki/No_Time_for_Sergeants) (CC BY-SA).

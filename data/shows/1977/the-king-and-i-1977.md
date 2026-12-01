@@ -1,30 +1,535 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5435"
 title: "The King and I"
 slug: "the-king-and-i-1977"
+aliases:
+  - "Der König und ich (German title)"
 show_type: "musical"
 production_type: "revival"
-opening_date: "1977-05-02"
-closing_date: "1978-12-30"
-preview_date: null
-performances: 695
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Uris Theatre"
-  city: "New York"
-  id: "7068"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1977-05-02"
+  closing: "1978-12-30"
+counts:
+  previews: null
+  performances: 695
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Uris Theatre"
+      city: "New York"
+      start: "1977-05-02"
+      end: "1978-12-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Louis Leonowens"
+      performer: "Alan Amick"
+      person_id: "1746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swing Dancer"
+      performer: "Alis Elaine Anderson"
+      person_id: "3571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Annie Lam"
+      person_id: "6051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priests/Slaves"
+      performer: "Barrett Hong"
+      person_id: "8493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Dancer (ballet)"
+      performer: "Cecile Santas"
+      person_id: "15653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Dancer"
+      performer: "Cecile Santos"
+      person_id: "15654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Chandra Tanna"
+      person_id: "15806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swing Dancer"
+      performer: "Ching Gonzales"
+      person_id: "17624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princesses & Princes"
+      performer: "Clark Huang"
+      person_id: "18713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princesses & Princes"
+      performer: "Connie Lam"
+      person_id: "19454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Leonowens"
+      performer: "Constance Towers"
+      person_id: "19612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Dancer (ballet)"
+      performer: "Dale Hairmoto"
+      person_id: "20518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Dancer/Wife"
+      performer: "Dale Harimoto"
+      person_id: "20519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Eva (ballet)"
+      performer: "Diane Lam"
+      person_id: "23390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Dancer (ballet)"
+      performer: "Faye Fujisaka Mar"
+      person_id: "33551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Dancer/Wife"
+      performer: "Faye Fujisaki Mar"
+      person_id: "33552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Chulalongkorn"
+      performer: "Gene Profanato"
+      person_id: "38020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Dancer (ballet)"
+      performer: "Hope Sogawa"
+      person_id: "47255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Thiang"
+      performer: "Hye Young Choi"
+      person_id: "47837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ivan Ho"
+      person_id: "49111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Interpreter"
+      performer: "Jae Woo Lee"
+      person_id: "51063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jennifer Lam"
+      person_id: "54556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Dancer/Wife"
+      performer: "Jessica Chao"
+      person_id: "55152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Edward Ramsey"
+      performer: "John Michael King"
+      person_id: "58158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Julie Woo"
+      person_id: "61257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Narrator (ballet)"
+      performer: "June Angela"
+      person_id: "61376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Propman"
+      performer: "Kaipo Daniels"
+      person_id: "61697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princesses & Princes"
+      performer: "Kevan Weber"
+      person_id: "63576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kym Weber"
+      person_id: "64286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Orton"
+      performer: "Larry Swansen"
+      person_id: "64813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lei Lynne Doo"
+      person_id: "65790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Dancer (ballet)"
+      performer: "Libby Rhodes"
+      person_id: "67149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Leonowens"
+      performer: "Margot Moser"
+      person_id: "72887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurses/Amazons"
+      performer: "Marianne Tatum"
+      person_id: "73293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lun Tha"
+      performer: "Martin Vidnovic"
+      person_id: "75384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Dancer/Wife"
+      performer: "Mary Ann Teng"
+      person_id: "75554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princesses & Princes"
+      performer: "Mary Woo"
+      person_id: "76347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Kralahome"
+      performer: "Michael Kermoyan"
+      person_id: "78847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pamela Kalt"
+      person_id: "86650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Patricia K Thomas"
+      person_id: "87020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel"
+      performer: "Patricia Weber"
+      person_id: "87121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princesses & Princes"
+      performer: "Paul Siu"
+      person_id: "87991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurses/Amazons"
+      performer: "Rebecca West"
+      person_id: "91911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priests/Slaves"
+      performer: "Ric Ornellas"
+      person_id: "92404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priests/Slaves"
+      performer: "Robert Vega"
+      person_id: "94928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Dancer"
+      performer: "Simeon Den"
+      person_id: "100259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Dancer/Wife"
+      performer: "Su Applegate"
+      person_id: "101893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sumiko Murashima"
+      person_id: "101982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eliza (ballet)"
+      performer: "Susan Kikuchi"
+      person_id: "102120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sydney Smith"
+      person_id: "102578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurses/Amazons"
+      performer: "\"ii\" Sydney Smith"
+      person_id: "102579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Propman"
+      performer: "Thomas J Rees"
+      person_id: "104564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tim Waldrip"
+      person_id: "105007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The King"
+      performer: "Yul Brynner"
+      person_id: "112343"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "assistant conductor"
+      name: "Fred Manzella"
+      person_id: "36536"
+    - department: "music"
+      role: "musical director"
+      name: "John Lesko"
+      person_id: "57977"
+    - department: "music"
+      role: "musical supervisor"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "direction"
+      role: "choreographer (original choreography)"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "design"
+      role: "costume designer"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "sound designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "lighting designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "hair designer"
+      name: "Werner Sherer"
+      person_id: "109731"
+  producers:
+    - role: "associate producer"
+      name: "Fred Walker"
+      person_id: "36696"
+    - role: "producer"
+      name: "Lee Guber"
+      person_id: "65622"
+  crew:
+    - role: "production stage manager"
+      name: "Ed Preston"
+      person_id: "26617"
+    - role: "stage manager"
+      name: "Thomas J Rees"
+      person_id: "104564"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The King and I"
+  url: "https://en.wikipedia.org/wiki/The_King_and_I"
+  pageid: 60862
+  match_score: 7
+  summary: "The King and I is the fifth musical by the team of Rodgers and Hammerstein. It is based on Margaret Landon's novel Anna and the King of Siam (1944), which is in turn derived from the memoirs of Anna Leonowens, governess to the children of King Mongkut of Siam in the early 1860s. The musical's plot relates the experiences of Anna, a British schoolteacher who is hired as part of the King's drive to modernize his country.  The relationship between the King and Anna is marked by conflict through much of the piece, as well as by a love to which neither can admit. The musical premiered on March 29, 1951, at Broadway's St. James Theatre. It ran for nearly three years, making it the fourth-longest-running Broadway musical in history at the time, and has had many tours and revivals.\nIn 1950, theatrical attorney Fanny Holtzmann was looking for a part for her client, veteran leading lady Gertrude Lawrence.  Holtzmann realized that Landon's book would provide an ideal vehicle and contacted Rodgers and Hammerstein, who were initially reluctant but agreed to write the musical.  The pair initially sought Rex Harrison to play the supporting part of the King, a role he had played in the 1946 film …"
+  plot: "In 1862, a strong-willed, widowed schoolteacher, Anna Leonowens, arrives in Bangkok, Siam (later known as Thailand) at the request of the King of Siam to tutor his many children.  Anna's young son, Louis, fears the severe countenance of the King's prime minister, the Kralahome, but Anna refuses to be intimidated (\"I Whistle a Happy Tune\"). The Kralahome has come to escort them to the palace, where they are expected to live – a violation of Anna's contract, which calls for them to live in a separate house.  She considers returning to Singapore aboard the vessel that brought them, but goes with her son and the Kralahome.\n\nSeveral weeks pass, during which Anna and Louis are confined to their palace rooms.  The King receives a gift from the king of Burma, a lovely slave girl named Tuptim, to be one of his many wives.  She is escorted by Lun Tha, a scholar who has come to copy a design for a temple, and the two are secretly in love.  Tuptim, left alone, declares that the King may own her, but not her heart (\"My Lord and Master\").  The King gives Anna her first audience. The schoolteacher is a part of his plan for the modernization of Siam; he is impressed when she already knows this.  She raises the issue of her house with him, he dismisses her protests and orders her to talk with his wives.  They are interested in her, and she tells them of her late husband, Tom (\"Hello, Young Lovers\").  The King presents her new pupils; Anna is to teach those of his children whose mothers are in favor with him – several dozen – and is to teach their mothers as well.  The princes and princesses enter in procession (\"March of the Royal Siamese Children\").  Anna is charmed by the children, and formality breaks down after the ceremony as they crowd around her.\nAnna has not given up on the house, and teaches the children proverbs and songs extolling the virtues of home life, to the King's irritation.  The King has enough worries without battling the schoolteacher, and wonders why the world has become so complicated (\"A Puzzlement\").  The children and wives are hard at work learning English (\"The Royal Bangkok Academy\").  The children are surprised by a map showing how small Siam is compared with the rest of the world (\"Getting to Know You\").  As the crown prince, Chulalongkorn, disputes the map, the King enters a chaotic schoolroom.  He orders the pupils to believe the teacher but complains to Anna about her lessons about \"home\".  Anna stands her ground and insists on the letter of her contract, threatening to leave Siam, much to the dismay of wives and children.  The King orders her to obey as \"my servant\"; she repudiates the term and hurries away.  The King dismisses school, then leaves, uncertain of his next action. Meanwhile, Lun Tha comes upon Tuptim, and they muse about having to hide their relationship (\"We Kiss in a Shadow\").\n\nIn her room, Anna replays the confrontation in her mind, her anger building (\"Shall I Tell You What I Think of You?\").  Lady Thiang, the King's head wife, tells Anna that the King is troubled by his portrayal in the West as a barbarian, as the British are being urged to take over Siam as a protectorate.  Anna is shocked by the accusations – the King is a polygamist, but he is no barbarian – but she is reluctant to see him after their argument.  Lady Thiang convinces her that the King is deserving of support (\"Something Wonderful\").  Anna goes to him and finds him anxious for reconciliation.  The King tells her that the British are sending an envoy to Bangkok to evaluate the situation.  Anna \"guesses\" – the only guise in which the King will accept advice – that the King will receive the envoy in European style, and that the wives will be dressed in Western fashion.  Tuptim has been writing a play based on a book that Anna has lent her, Uncle Tom's Cabin, that can be presented to the guests.  News is brought to the King that the British are arriving much earlier than thought, and so Anna and the wives are to stay up all …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The King and I
 
 *Revival musical · opened 02 May 1977 at the Uris Theatre, New York*
+
+## Summary
+
+The King and I is the fifth musical by the team of Rodgers and Hammerstein. It is based on Margaret Landon's novel Anna and the King of Siam (1944), which is in turn derived from the memoirs of Anna Leonowens, governess to the children of King Mongkut of Siam in the early 1860s. The musical's plot relates the experiences of Anna, a British schoolteacher who is hired as part of the King's drive to modernize his country.  The relationship between the King and Anna is marked by conflict through much of the piece, as well as by a love to which neither can admit. The musical premiered on March 29, 1951, at Broadway's St. James Theatre. It ran for nearly three years, making it the fourth-longest-running Broadway musical in history at the time, and has had many tours and revivals.
+In 1950, theatrical attorney Fanny Holtzmann was looking for a part for her client, veteran leading lady Gertrude Lawrence.  Holtzmann realized that Landon's book would provide an ideal vehicle and contacted Rodgers and Hammerstein, who were initially reluctant but agreed to write the musical.  The pair initially sought Rex Harrison to play the supporting part of the King, a role he had played in the 1946 film …
 
 ## Run
 
@@ -34,38 +539,79 @@ sources:
 | Previewed from | — |
 | Closed | 1978-12-30 |
 | Performances | 695 |
-| Theatre | Uris Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Uris Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Angel | Patricia Weber |
-| Anna Leonowens | Constance Towers, Margot Moser |
+| Anna Leonowens | Constance Towers |
+| Anna Leonowens | Margot Moser |
 | Captain Orton | Larry Swansen |
 | Eliza (ballet) | Susan Kikuchi |
-| Ensemble | Annie Lam, Chandra Tanna, Ivan Ho, Jennifer Lam, Julie Woo, Kym Weber, Lei Lynne Doo, Pamela Kalt, Patricia K Thomas, Sumiko Murashima, Sydney Smith, Tim Waldrip |
+| Ensemble | Sumiko Murashima |
+| Ensemble | Sydney Smith |
+| Ensemble | Tim Waldrip |
+| Ensemble | Chandra Tanna |
+| Ensemble | Ivan Ho |
+| Ensemble | Jennifer Lam |
+| Ensemble | Annie Lam |
+| Ensemble | Julie Woo |
+| Ensemble | Kym Weber |
+| Ensemble | Lei Lynne Doo |
+| Ensemble | Pamela Kalt |
+| Ensemble | Patricia K Thomas |
 | Lady Thiang | Hye Young Choi |
 | Little Eva (ballet) | Diane Lam |
 | Louis Leonowens | Alan Amick |
 | Lun Tha | Martin Vidnovic |
 | Narrator (ballet) | June Angela |
-| Nurses/Amazons | "ii" Sydney Smith, Marianne Tatum, Rebecca West |
-| Priests/Slaves | Barrett Hong, Ric Ornellas, Robert Vega |
+| Nurses/Amazons | "ii" Sydney Smith |
+| Nurses/Amazons | Marianne Tatum |
+| Nurses/Amazons | Rebecca West |
+| Priests/Slaves | Barrett Hong |
+| Priests/Slaves | Ric Ornellas |
+| Priests/Slaves | Robert Vega |
 | Prince Chulalongkorn | Gene Profanato |
-| Princesses & Princes | Clark Huang, Connie Lam, Kevan Weber, Mary Woo, Paul Siu |
-| Propman | Kaipo Daniels, Thomas J Rees |
-| Royal Dancer | Cecile Santos, Simeon Den |
-| Royal Dancer (ballet) | Cecile Santas, Dale Hairmoto, Faye Fujisaka Mar, Hope Sogawa, Libby Rhodes |
-| Royal Dancer/Wife | Dale Harimoto, Faye Fujisaki Mar, Jessica Chao, Mary Ann Teng, Su Applegate |
+| Princesses & Princes | Clark Huang |
+| Princesses & Princes | Connie Lam |
+| Princesses & Princes | Kevan Weber |
+| Princesses & Princes | Mary Woo |
+| Princesses & Princes | Paul Siu |
+| Propman | Thomas J Rees |
+| Propman | Kaipo Daniels |
+| Royal Dancer | Simeon Den |
+| Royal Dancer | Cecile Santos |
+| Royal Dancer (ballet) | Cecile Santas |
+| Royal Dancer (ballet) | Dale Hairmoto |
+| Royal Dancer (ballet) | Faye Fujisaka Mar |
+| Royal Dancer (ballet) | Hope Sogawa |
+| Royal Dancer (ballet) | Libby Rhodes |
+| Royal Dancer/Wife | Su Applegate |
+| Royal Dancer/Wife | Dale Harimoto |
+| Royal Dancer/Wife | Faye Fujisaki Mar |
+| Royal Dancer/Wife | Jessica Chao |
+| Royal Dancer/Wife | Mary Ann Teng |
 | Sir Edward Ramsey | John Michael King |
-| Swing Dancer | Alis Elaine Anderson, Ching Gonzales |
+| Swing Dancer | Ching Gonzales |
+| Swing Dancer | Alis Elaine Anderson |
 | The Interpreter | Jae Woo Lee |
 | The King | Yul Brynner |
 | The Kralahome | Michael Kermoyan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -111,6 +657,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Ed Preston |
 | stage manager | Thomas J Rees |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -121,17 +671,39 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Mitch Miller |
 | theatre owner / operator | Gerald Oestreicher |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In 1862, a strong-willed, widowed schoolteacher, Anna Leonowens, arrives in Bangkok, Siam (later known as Thailand) at the request of the King of Siam to tutor his many children.  Anna's young son, Louis, fears the severe countenance of the King's prime minister, the Kralahome, but Anna refuses to be intimidated ("I Whistle a Happy Tune"). The Kralahome has come to escort them to the palace, where they are expected to live – a violation of Anna's contract, which calls for them to live in a separate house.  She considers returning to Singapore aboard the vessel that brought them, but goes with her son and the Kralahome.
+
+Several weeks pass, during which Anna and Louis are confined to their palace rooms.  The King receives a gift from the king of Burma, a lovely slave girl named Tuptim, to be one of his many wives.  She is escorted by Lun Tha, a scholar who has come to copy a design for a temple, and the two are secretly in love.  Tuptim, left alone, declares that the King may own her, but not her heart ("My Lord and Master").  The King gives Anna her first audience. The schoolteacher is a part of his plan for the modernization of Siam; he is impressed when she already knows this.  She raises the issue of her house with him, he dismisses her protests and orders her to talk with his wives.  They are interested in her, and she tells them of her late husband, Tom ("Hello, Young Lovers").  The King presents her new pupils; Anna is to teach those of his children whose mothers are in favor with him – several dozen – and is to teach their mothers as well.  The princes and princesses enter in procession ("March of the Royal Siamese Children").  Anna is charmed by the children, and formality breaks down after the ceremony as they crowd around her.
+Anna has not given up on the house, and teaches the children proverbs and songs extolling the virtues of home life, to the King's irritation.  The King has enough worries without battling the schoolteacher, and wonders why the world has become so complicated ("A Puzzlement").  The children and wives are hard at work learning English ("The Royal Bangkok Academy").  The children are surprised by a map showing how small Siam is compared with the rest of the world ("Getting to Know You").  As the crown prince, Chulalongkorn, disputes the map, the King enters a chaotic schoolroom.  He orders the pupils to believe the teacher but complains to Anna about her lessons about "home".  Anna stands her ground and insists on the letter of her contract, threatening to leave Siam, much to the dismay of wives and children.  The King orders her to obey as "my servant"; she repudiates the term and hurries away.  The King dismisses school, then leaves, uncertain of his next action. Meanwhile, Lun Tha comes upon Tuptim, and they muse about having to hide their relationship ("We Kiss in a Shadow").
+
+In her room, Anna replays the confrontation in her mind, her anger building ("Shall I Tell You What I Think of You?").  Lady Thiang, the King's head wife, tells Anna that the King is troubled by his portrayal in the West as a barbarian, as the British are being urged to take over Siam as a protectorate.  Anna is shocked by the accusations – the King is a polygamist, but he is no barbarian – but she is reluctant to see him after their argument.  Lady Thiang convinces her that the King is deserving of support ("Something Wonderful").  Anna goes to him and finds him anxious for reconciliation.  The King tells her that the British are sending an envoy to Bangkok to evaluate the situation.  Anna "guesses" – the only guise in which the King will accept advice – that the King will receive the envoy in European style, and that the wives will be dressed in Western fashion.  Tuptim has been writing a play based on a book that Anna has lent her, Uncle Tom's Cabin, that can be presented to the guests.  News is brought to the King that the British are arriving much earlier than thought, and so Anna and the wives are to stay up all …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The King and I](https://en.wikipedia.org/wiki/The_King_and_I) (CC BY-SA).

@@ -1,30 +1,398 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323466"
 title: "The Devil's Disciple"
 slug: "the-devil-s-disciple-1950"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1950-02-21"
-closing_date: "1950-05-27"
-preview_date: null
-performances: 111
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1950-02-21"
+  closing: "1950-05-27"
+counts:
+  previews: null
+  performances: 111
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1950-02-21"
+      end: "1950-05-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Soldier"
+      performer: "Alan Miller"
+      person_id: "1881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Benned Brownell"
+      person_id: "9465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Essie"
+      performer: "Betty Lou Holland"
+      person_id: "10707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Billy James"
+      person_id: "11543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Billy Matthews"
+      person_id: "11573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Bruce Jewell"
+      person_id: "13193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. William"
+      performer: "Cavada Humphrey"
+      person_id: "15536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer"
+      performer: "Cliff Cothren"
+      person_id: "19025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Burgoyne"
+      performer: "Dennis King"
+      person_id: "23046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Dorothy Johnston"
+      person_id: "25175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Swindon"
+      performer: "Gavin Gordon"
+      person_id: "37809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Gloria Valberg"
+      person_id: "41149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Dudgeon"
+      performer: "Hilda Vaughn"
+      person_id: "47034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant"
+      performer: "Ian Martin"
+      person_id: "47939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer"
+      performer: "James Newell"
+      person_id: "51968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Titus Dudgeon"
+      performer: "Janet Maria Burtis"
+      person_id: "52905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Joe Mego"
+      person_id: "56427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "John Murphy"
+      person_id: "58214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer"
+      performer: "Joseph Longstreth"
+      person_id: "59778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Kenn Mileston"
+      person_id: "63274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Leon Shaw"
+      person_id: "66274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christie"
+      performer: "Logan Ramsey"
+      person_id: "68281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Louis Hollister"
+      person_id: "69125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Dudgeon"
+      performer: "Louis Lytton"
+      person_id: "69178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judith Anderson"
+      performer: "Marsha Hunt"
+      person_id: "74946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Martine Bartlett"
+      person_id: "75398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Mary Rogan"
+      person_id: "76224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Dudgeon"
+      performer: "Maurice Evans"
+      person_id: "77141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Olive Dunbar"
+      person_id: "85849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Paul Anderson"
+      person_id: "87424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Paul Davis"
+      person_id: "87542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Richard Curry"
+      person_id: "92636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Robert Anderson"
+      person_id: "93693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer"
+      performer: "Robert Hartung"
+      person_id: "94222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Robert Latta"
+      person_id: "94392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Titus Dudgeon"
+      performer: "Robinson Stone"
+      person_id: "95208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brudenell"
+      performer: "Somer Alberg"
+      person_id: "100508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anthony Anderson"
+      performer: "Victor Jory"
+      person_id: "107185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "William Hawley"
+      person_id: "110828"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Margaret Webster"
+      person_id: "72713"
+    - department: "design"
+      role: "wig designer"
+      name: "David Lerch"
+      person_id: "21984"
+    - department: "design"
+      role: "costume designer"
+      name: "Emeline Roche"
+      person_id: "30546"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peter Wolf"
+      person_id: "89484"
+  producers:
+    - role: "producer"
+      name: "Richard Myers"
+      person_id: "92998"
+  crew:
+    - role: "stage manager"
+      name: "Hugh Rennie"
+      person_id: "47727"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Devil's Disciple (play)"
+  url: "https://en.wikipedia.org/wiki/The_Devil%27s_Disciple_%28play%29"
+  pageid: 276540
+  match_score: 8
+  summary: "The Devil's Disciple  is an 1897 play written by Irish dramatist George Bernard Shaw. The play is Shaw's eighth, and after Richard Mansfield's original 1897 American production it was his first financial success, which helped to affirm his career as a playwright. It was published in Shaw's 1901 collection Three Plays for Puritans together with Captain Brassbound's Conversion and Caesar and Cleopatra.  Set in Colonial America during the Revolutionary era, the play tells the story of Richard Dudgeon, a local outcast and self-proclaimed \"Devil's disciple\".  In a twist characteristic of Shaw's love of paradox, Dudgeon sacrifices himself in a Christ-like gesture despite his professed infernal allegiance."
+  plot: "The setting is in the Fall of 1777, during the Saratoga Campaign."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Devil's Disciple
 
 *Revival play · opened 21 February 1950 at the Royale Theatre, New York*
+
+## Summary
+
+The Devil's Disciple  is an 1897 play written by Irish dramatist George Bernard Shaw. The play is Shaw's eighth, and after Richard Mansfield's original 1897 American production it was his first financial success, which helped to affirm his career as a playwright. It was published in Shaw's 1901 collection Three Plays for Puritans together with Captain Brassbound's Conversion and Caesar and Cleopatra.  Set in Colonial America during the Revolutionary era, the play tells the story of Richard Dudgeon, a local outcast and self-proclaimed "Devil's disciple".  In a twist characteristic of Shaw's love of paradox, Dudgeon sacrifices himself in a Christ-like gesture despite his professed infernal allegiance.
 
 ## Run
 
@@ -34,8 +402,14 @@ sources:
 | Previewed from | — |
 | Closed | 1950-05-27 |
 | Performances | 111 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,15 +425,45 @@ sources:
 | Mrs. Dudgeon | Hilda Vaughn |
 | Mrs. Titus Dudgeon | Janet Maria Burtis |
 | Mrs. William | Cavada Humphrey |
-| Officer | Cliff Cothren, James Newell, Joseph Longstreth, Robert Hartung |
+| Officer | Cliff Cothren |
+| Officer | James Newell |
+| Officer | Joseph Longstreth |
+| Officer | Robert Hartung |
 | Richard Dudgeon | Maurice Evans |
 | Sergeant | Ian Martin |
-| Soldier | Alan Miller, Benned Brownell, Bruce Jewell, Joe Mego, John Murphy, Kenn Mileston, Leon Shaw, Richard Curry, Robert Anderson, Robert Latta |
+| Soldier | Bruce Jewell |
+| Soldier | Alan Miller |
+| Soldier | Joe Mego |
+| Soldier | John Murphy |
+| Soldier | Kenn Mileston |
+| Soldier | Leon Shaw |
+| Soldier | Richard Curry |
+| Soldier | Robert Anderson |
+| Soldier | Robert Latta |
+| Soldier | Benned Brownell |
 | Titus Dudgeon | Robinson Stone |
-| Townsperson | Billy James, Billy Matthews, Dorothy Johnston, Gloria Valberg, Louis Hollister, Martine Bartlett, Mary Rogan, Olive Dunbar, Paul Anderson, Paul Davis, William Hawley |
+| Townsperson | William Hawley |
+| Townsperson | Billy James |
+| Townsperson | Billy Matthews |
+| Townsperson | Dorothy Johnston |
+| Townsperson | Gloria Valberg |
+| Townsperson | Louis Hollister |
+| Townsperson | Martine Bartlett |
+| Townsperson | Mary Rogan |
+| Townsperson | Olive Dunbar |
+| Townsperson | Paul Anderson |
+| Townsperson | Paul Davis |
 | William Dudgeon | Louis Lytton |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,6 +493,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Hugh Rennie |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +505,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre operator | Magoro Operating Corporation |
 | theatre owner | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The setting is in the Fall of 1777, during the Saratoga Campaign.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Devil's Disciple (play)](https://en.wikipedia.org/wiki/The_Devil%27s_Disciple_%28play%29) (CC BY-SA).

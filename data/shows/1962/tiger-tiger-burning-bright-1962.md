@@ -1,25 +1,209 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321436"
 title: "Tiger Tiger Burning Bright"
 slug: "tiger-tiger-burning-bright-1962"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1962-12-22"
-closing_date: "1963-01-19"
-preview_date: null
-performances: 33
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1962-12-22"
+  closing: "1963-01-19"
+counts:
+  previews: null
+  performances: 33
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1962-12-22"
+      end: "1963-01-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dan Morris"
+      performer: "Al Freeman Jr."
+      person_id: "1579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarence Morris"
+      performer: "Alvin Ailey"
+      person_id: "4081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Billy Dee Williams"
+      person_id: "11500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dewey Chipley"
+      performer: "Bobby Dean Hooks"
+      person_id: "12269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Celeste Chipley"
+      performer: "Cicely Tyson"
+      person_id: "18256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mama"
+      performer: "Claudia McNeil"
+      person_id: "18851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adelaide Smith"
+      performer: "Diana Sands"
+      person_id: "23316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cille Morris"
+      performer: "Ellen Holly"
+      person_id: "29946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Neighbor"
+      performer: "Janet MacLachlan"
+      person_id: "52903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Keres"
+      performer: "Paul Barry"
+      person_id: "87446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Jameson"
+      performer: "Robert Macbeth"
+      person_id: "94477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deacon Sittre Morris"
+      performer: "Roscoe Lee Browne"
+      person_id: "96034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Neighbor"
+      performer: "Rudy Challenger"
+      person_id: "96816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ruth Attaway"
+      person_id: "97046"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "design"
+      role: "costume designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+  producers:
+    - role: "producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "associate producer"
+      name: "Victor Samrock"
+      person_id: "107230"
+  crew:
+    - role: "production stage manager"
+      name: "David Gray Jr."
+      person_id: "21791"
+    - role: "stage manager"
+      name: "Neil Havens"
+      person_id: "84131"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Tiger Tiger Burning Bright
@@ -34,8 +218,14 @@ sources:
 | Previewed from | — |
 | Closed | 1963-01-19 |
 | Performances | 33 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,11 +241,20 @@ sources:
 | First Neighbor | Janet MacLachlan |
 | Mama | Claudia McNeil |
 | Mr. Keres | Paul Barry |
-| Performer | Billy Dee Williams, Ruth Attaway |
+| Performer | Billy Dee Williams |
+| Performer | Ruth Attaway |
 | Second Neighbor | Rudy Challenger |
 | Sergeant Jameson | Robert Macbeth |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,23 +282,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | David Gray Jr. |
 | stage manager | Neil Havens |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Peter S Feibleman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

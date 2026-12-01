@@ -1,30 +1,189 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322927"
 title: "The Reluctant Debutante"
 slug: "the-reluctant-debutante-1956"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1956-10-10"
-closing_date: "1957-02-02"
-preview_date: null
-performances: 134
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Henry Miller's Theatre"
-  city: "New York"
-  id: "5039"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1956-10-10"
+  closing: "1957-02-02"
+counts:
+  previews: null
+  performances: 134
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Henry Miller's Theatre"
+      city: "New York"
+      start: "1956-10-10"
+      end: "1957-02-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sheila Broadbent"
+      performer: "Adrianne Allen"
+      person_id: "1192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane"
+      performer: "Anna Massey"
+      person_id: "5634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mabel Crosswaithe"
+      performer: "Brenda Forbes"
+      person_id: "12713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarissa"
+      performer: "Christina Gillespie"
+      person_id: "17862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Bulloch"
+      performer: "David Cole"
+      person_id: "21626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Hoylake-Johnston"
+      performer: "John Merivale"
+      person_id: "58148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Edgar"
+      performer: "Reneé Gadd"
+      person_id: "92239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy Broadbent"
+      performer: "Wilfred Hyde White"
+      person_id: "109874"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Cyril Ritchard"
+      person_id: "20275"
+    - department: "design"
+      role: "costume designer"
+      name: "Kathryn B Miller"
+      person_id: "62580"
+    - department: "design"
+      role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "EP Clift"
+      person_id: "26311"
+    - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "producer (in association with)"
+      name: "Inc Loew'S"
+      person_id: "68277"
+  crew:
+    - role: "assistant stage manager"
+      name: "Rhoderick Walker"
+      person_id: "92391"
+    - role: "stage manager"
+      name: "Richard Bender"
+      person_id: "92513"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Reluctant Debutante (play)"
+  url: "https://en.wikipedia.org/wiki/The_Reluctant_Debutante_%28play%29"
+  pageid: 32390525
+  match_score: 13
+  summary: "The Reluctant Debutante is a 1955 play by the British playwright William Douglas Home.\nIt was first performed (for a 'try-out' week) at the Theatre Royal Brighton after William Douglas-Home spotted the untrained 17-year-old actress Anna Massey and brought her in to audition for the title role. After she wowed the Brighton audiences the play quickly transferred to the Cambridge Theatre, London on 24 May 1955, where it enjoyed a long run  with Wilfrid Hyde-White continuing to play the father and Celia Johnson the neurotic mother, Sheila Broadbent. The production was directed by Jack Minster.\nOn 30 June 1955 MGM bought the film and stage rights to the play with the aim of taking it to Broadway.\nIn 1956 the play premièred on Broadway at the Henry Miller's Theatre with a mostly changed cast but still with Anna Massey in the lead and Wilfrid Hyde-White playing her father."
+  plot: "The plot follows an aristocratic family through one of London's debutante seasons. It is a light-hearted, almost farcical comedy which revolves around the mother's deep anxiety and attempts to avoid scandal after she confuses two men (both called David) and accidentally sets up her daughter with 'David Hoylake-Johnston' (who has a reputation as a philanderer) instead of 'David Bulloch' (whom she believes to be the perfect match for her daughter).\nThe debutante season was designed for aristocratic parents to find well-connected potential suitors for their daughters by throwing (often very expensive) parties and inviting eligible bachelors. 'Sheila Broadbent', the mother of Jane (the eponymous 'Reluctant Debutante'), is terrified that her daughter will lose the chance to meet a good husband if there is a scandal – i.e. 'David Hoylake-Johnston' charming her into having sex, something he is rumoured to have done with other girls. But the rumours are only rumours so she cannot be rude to him, especially after she accidentally invites him to be Jane's date for the night."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Reluctant Debutante
 
 *Original play · opened 10 October 1956 at the Henry Miller's Theatre, New York*
+
+## Summary
+
+The Reluctant Debutante is a 1955 play by the British playwright William Douglas Home.
+It was first performed (for a 'try-out' week) at the Theatre Royal Brighton after William Douglas-Home spotted the untrained 17-year-old actress Anna Massey and brought her in to audition for the title role. After she wowed the Brighton audiences the play quickly transferred to the Cambridge Theatre, London on 24 May 1955, where it enjoyed a long run  with Wilfrid Hyde-White continuing to play the father and Celia Johnson the neurotic mother, Sheila Broadbent. The production was directed by Jack Minster.
+On 30 June 1955 MGM bought the film and stage rights to the play with the aim of taking it to Broadway.
+In 1956 the play premièred on Broadway at the Henry Miller's Theatre with a mostly changed cast but still with Anna Massey in the lead and Wilfrid Hyde-White playing her father.
 
 ## Run
 
@@ -34,8 +193,14 @@ sources:
 | Previewed from | — |
 | Closed | 1957-02-02 |
 | Performances | 134 |
-| Theatre | Henry Miller's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Henry Miller's Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +215,15 @@ sources:
 | Mrs. Edgar | Reneé Gadd |
 | Sheila Broadbent | Adrianne Allen |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -84,6 +257,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Rhoderick Walker |
 | stage manager | Richard Bender |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -91,17 +268,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | William Douglas Home |
 | production assistant | Sallie Wilensky |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The plot follows an aristocratic family through one of London's debutante seasons. It is a light-hearted, almost farcical comedy which revolves around the mother's deep anxiety and attempts to avoid scandal after she confuses two men (both called David) and accidentally sets up her daughter with 'David Hoylake-Johnston' (who has a reputation as a philanderer) instead of 'David Bulloch' (whom she believes to be the perfect match for her daughter).
+The debutante season was designed for aristocratic parents to find well-connected potential suitors for their daughters by throwing (often very expensive) parties and inviting eligible bachelors. 'Sheila Broadbent', the mother of Jane (the eponymous 'Reluctant Debutante'), is terrified that her daughter will lose the chance to meet a good husband if there is a scandal – i.e. 'David Hoylake-Johnston' charming her into having sex, something he is rumoured to have done with other girls. But the rumours are only rumours so she cannot be rude to him, especially after she accidentally invites him to be Jane's date for the night.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Reluctant Debutante (play)](https://en.wikipedia.org/wiki/The_Reluctant_Debutante_%28play%29) (CC BY-SA).

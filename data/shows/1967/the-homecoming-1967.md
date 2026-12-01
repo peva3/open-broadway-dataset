@@ -1,30 +1,196 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11534"
 title: "The Homecoming"
 slug: "the-homecoming-1967"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1967-01-05"
-closing_date: "1967-10-14"
-preview_date: null
-performances: 324
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1967-01-05"
+  closing: "1967-10-14"
+counts:
+  previews: null
+  performances: 324
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1967-01-05"
+      end: "1967-10-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sam"
+      performer: "Denis Holmes"
+      person_id: "22939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lenny"
+      performer: "Ian Holm"
+      person_id: "47923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "John Normington"
+      person_id: "58245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joey"
+      performer: "Lloyd Battista"
+      person_id: "68212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth"
+      performer: "Lynn Farleigh"
+      person_id: "70429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teddy"
+      performer: "Michael Craig"
+      person_id: "78551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lenny"
+      performer: "Michael Jayston"
+      person_id: "78813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max"
+      performer: "Paul Rogers"
+      person_id: "87951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joey"
+      performer: "Terence Rigby"
+      person_id: "103427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth"
+      performer: "Vivien Merchant"
+      person_id: "108229"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "production designer"
+      name: "John Bury"
+      person_id: "57003"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "producer (in association with)"
+      name: "Gerry Geraldo"
+      person_id: "40108"
+    - role: "producer (by arrangement with)"
+      name: "Guild Productions"
+      person_id: "103982"
+  crew:
+    - role: "production stage manager"
+      name: "Jake Hamilton"
+      person_id: "51093"
+    - role: "stage manager"
+      name: "Robert Hewitt"
+      person_id: "94243"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Homecoming"
+  url: "https://en.wikipedia.org/wiki/The_Homecoming"
+  pageid: 4287721
+  match_score: 9
+  summary: "The Homecoming is a two-act play written in 1964 and published in 1965 by the English playwright and screenwriter Harold Pinter. Its premières in London (1965) and New York (1967) were both directed by Sir Peter Hall. The original Broadway production won the 1967 Tony Award for Best Play. Its 40th-anniversary Broadway production at the Cort Theatre was nominated for a 2008 Tony Award for \"Best Revival of a Play\".\nSet in North London, the play has six characters. Five of these are men of the same family: Max, a retired butcher; his brother Sam, a chauffeur; and Max's three sons: Teddy, a philosophy professor in the United States; Lenny, a pimp who only makes discreet references to his \"occupation\" and his clientele and flats in the city (London); and Joey, a brute training to become a professional boxer and who works in demolition. The sixth character is a woman, Ruth, Teddy's wife. The play concerns Teddy's and Ruth's \"homecoming\", which has distinctly different symbolic and thematic implications. In the initial productions (as well as a 1973 film adaptation), Pinter's first wife, Vivien Merchant, played Ruth."
+  plot: "After having lived in the United States for six years, Teddy brings his wife, Ruth, home for the first time to meet his working-class family in North London, where he grew up, and which she finds more familiar than their academic life in America. The two married in London before moving to the United States.\nMuch sexual tension occurs as Ruth teases Teddy's brothers and father, and the men taunt one another in a game of one-upmanship, resulting in Ruth's staying behind with Teddy's relatives as \"one of the family\" and Teddy returning home to their three sons in America without her."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Homecoming
 
 *Original play · opened 05 January 1967 at the Music Box Theatre, New York*
+
+## Summary
+
+The Homecoming is a two-act play written in 1964 and published in 1965 by the English playwright and screenwriter Harold Pinter. Its premières in London (1965) and New York (1967) were both directed by Sir Peter Hall. The original Broadway production won the 1967 Tony Award for Best Play. Its 40th-anniversary Broadway production at the Cort Theatre was nominated for a 2008 Tony Award for "Best Revival of a Play".
+Set in North London, the play has six characters. Five of these are men of the same family: Max, a retired butcher; his brother Sam, a chauffeur; and Max's three sons: Teddy, a philosophy professor in the United States; Lenny, a pimp who only makes discreet references to his "occupation" and his clientele and flats in the city (London); and Joey, a brute training to become a professional boxer and who works in demolition. The sixth character is a woman, Ruth, Teddy's wife. The play concerns Teddy's and Ruth's "homecoming", which has distinctly different symbolic and thematic implications. In the initial productions (as well as a 1973 film adaptation), Pinter's first wife, Vivien Merchant, played Ruth.
 
 ## Run
 
@@ -34,21 +200,43 @@ sources:
 | Previewed from | — |
 | Closed | 1967-10-14 |
 | Performances | 324 |
-| Theatre | Music Box Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Joey | Lloyd Battista, Terence Rigby |
-| Lenny | Ian Holm, Michael Jayston |
+| Joey | Terence Rigby |
+| Joey | Lloyd Battista |
+| Lenny | Ian Holm |
+| Lenny | Michael Jayston |
 | Max | Paul Rogers |
-| Ruth | Lynn Farleigh, Vivien Merchant |
-| Sam | Denis Holmes, John Normington |
+| Ruth | Vivien Merchant |
+| Ruth | Lynn Farleigh |
+| Sam | Denis Holmes |
+| Sam | John Normington |
 | Teddy | Michael Craig |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -78,6 +266,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Jake Hamilton |
 | stage manager | Robert Hewitt |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -88,17 +280,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Jerry Adler |
 | theatre owner / operator | J J Shubert |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+After having lived in the United States for six years, Teddy brings his wife, Ruth, home for the first time to meet his working-class family in North London, where he grew up, and which she finds more familiar than their academic life in America. The two married in London before moving to the United States.
+Much sexual tension occurs as Ruth teases Teddy's brothers and father, and the men taunt one another in a game of one-upmanship, resulting in Ruth's staying behind with Teddy's relatives as "one of the family" and Teddy returning home to their three sons in America without her.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Homecoming](https://en.wikipedia.org/wiki/The_Homecoming) (CC BY-SA).

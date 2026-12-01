@@ -1,30 +1,438 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2640"
 title: "Here's Love"
 slug: "here-s-love-1963"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1963-10-03"
-closing_date: "1964-07-25"
-preview_date: null
-performances: 334
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1963-10-03"
+  closing: "1964-07-25"
+counts:
+  previews: null
+  performances: 334
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1963-10-03"
+      end: "1964-07-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Tammany O'Halloran"
+      performer: "Arthur Rubin"
+      person_id: "7274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Baayork Lee"
+      person_id: "8018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk"
+      performer: "Bill Stanton"
+      person_id: "11288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Bob McClure"
+      person_id: "12090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Carolsue Shaer"
+      person_id: "14975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ceil Delli"
+      person_id: "15694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Cliff Hall"
+      person_id: "19036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Gaily"
+      performer: "Craig Stevens"
+      person_id: "19999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor"
+      performer: "Darrell Sandeen"
+      person_id: "21318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Psawyer"
+      performer: "David Doyle"
+      person_id: "21680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "\"ii\" David Lober"
+      person_id: "22001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Debbie Breen"
+      person_id: "22629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailiff"
+      performer: "Del Horstmann"
+      person_id: "22820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk"
+      performer: "Diane Ball"
+      person_id: "23339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Duane Bodin"
+      person_id: "25856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Elaine Cancilla"
+      person_id: "28854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Fred Gwynne"
+      person_id: "36426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk"
+      performer: "Gene Kelton"
+      person_id: "37971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mailman"
+      performer: "Hal Norman"
+      person_id: "42921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doris Walker"
+      performer: "Janis Paige"
+      person_id: "53032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine"
+      performer: "John Sharpe"
+      person_id: "58541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hendrika"
+      performer: "Kathy Cody"
+      person_id: "62711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "District Attorney Thomas Mara"
+      performer: "Larry Douglas"
+      person_id: "64682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Kris Kringle"
+      performer: "Laurence Naismith"
+      person_id: "65133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Leesa Troy"
+      person_id: "65780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Mara Landi"
+      person_id: "71956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk"
+      performer: "Michael Bennett"
+      person_id: "78460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk, Dancer"
+      performer: "Patrick Cummings"
+      person_id: "87165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Patti Pappathatos"
+      person_id: "87360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Paul Reed"
+      person_id: "87933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Penny Gaston"
+      person_id: "88779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Crookshank"
+      performer: "Reby Howells"
+      person_id: "91921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas Mara, Jr."
+      performer: "Ronnie Kroll"
+      person_id: "95864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Sal Lombardo"
+      person_id: "97831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sandra Roveta"
+      person_id: "98509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Suzanne France"
+      person_id: "102334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Terrin Miles"
+      person_id: "103513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Valerie Lee"
+      person_id: "106607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Griffis"
+      person_id: "110713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "William Louther"
+      person_id: "111094"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "associate conductor"
+      name: "Donald Smith"
+      person_id: "24375"
+    - department: "music"
+      role: "musical director"
+      name: "Elliot Lawrence"
+      person_id: "30056"
+    - department: "music"
+      role: "lyricist"
+      name: "Meredith Willson"
+      person_id: "78243"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "direction"
+      role: "choreographer"
+      name: "Michael Kidd"
+      person_id: "78848"
+    - department: "direction"
+      role: "director"
+      name: "Stuart Ostrow"
+      person_id: "101861"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "costume designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "hair designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Frank Spencer"
+      person_id: "35974"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers: []
+  crew:
+    - role: "stage manager"
+      name: "Arthur Rubin"
+      person_id: "7274"
+    - role: "production stage manager"
+      name: "Terence Little"
+      person_id: "103420"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Here's Love"
+  url: "https://en.wikipedia.org/wiki/Here%27s_Love"
+  pageid: 8615228
+  match_score: 4
+  summary: "Here's Love is a musical with a book, music, and lyrics by Meredith Willson. An adaptation of the film Miracle on 34th Street, the show is currently licensed under the film's name as Miracle on 34th Street: The Musical.\nThe musical, much like the film that inspired it, tells the tale of a skeptical young girl who doubts the existence of Santa Claus. When the real Kris Kringle is hired inadvertently to represent jolly St. Nick in the Macy's Thanksgiving Day Parade, he must convince the child and her cynical divorced mother (the department store's special events director) that he is the genuine article."
+  plot: "Susan Walker and her mother, Doris, live alone in New York City in the 1960s.  Doris works in an executive position at Macy's and, at the start of the musical, is busy organizing the Macy's Thanksgiving Day Parade.  Susan meets an ex-marine named Fred Gaily, who takes it upon himself to rid her of her \"realistic\" outlook on life by taking her to see Santa Claus at Macy's.  Kris (Santa) manages to win Susan over while love blooms between Fred and Doris.  The second act sees Kris appearing in the New York Supreme Court, with Fred helping him defend his sanity.  In the conclusion, Fred uses the Post Office to prove to the court (and the world) that Santa Claus does exist: Kris Kringle."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Here's Love
 
 *Original musical · opened 03 October 1963 at the Shubert Theatre (Broadway), New York*
+
+## Summary
+
+Here's Love is a musical with a book, music, and lyrics by Meredith Willson. An adaptation of the film Miracle on 34th Street, the show is currently licensed under the film's name as Miracle on 34th Street: The Musical.
+The musical, much like the film that inspired it, tells the tale of a skeptical young girl who doubts the existence of Santa Claus. When the real Kris Kringle is hired inadvertently to represent jolly St. Nick in the Macy's Thanksgiving Day Parade, he must convince the child and her cynical divorced mother (the department store's special events director) that he is the genuine article.
 
 ## Run
 
@@ -34,18 +442,37 @@ sources:
 | Previewed from | — |
 | Closed | 1964-07-25 |
 | Performances | 334 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Bailiff | Del Horstmann |
-| Child | Debbie Breen, Sal Lombardo, Terrin Miles |
-| Clerk | Bill Stanton, Diane Ball, Gene Kelton, Michael Bennett |
+| Child | Terrin Miles |
+| Child | Debbie Breen |
+| Child | Sal Lombardo |
+| Clerk | Bill Stanton |
+| Clerk | Diane Ball |
+| Clerk | Gene Kelton |
+| Clerk | Michael Bennett |
 | Clerk, Dancer | Patrick Cummings |
-| Dancer | "ii" David Lober, Baayork Lee, Carolsue Shaer, Duane Bodin, Elaine Cancilla, Patti Pappathatos, Sandra Roveta, Suzanne France, William Louther |
+| Dancer | Suzanne France |
+| Dancer | William Louther |
+| Dancer | Carolsue Shaer |
+| Dancer | "ii" David Lober |
+| Dancer | Duane Bodin |
+| Dancer | Elaine Cancilla |
+| Dancer | Baayork Lee |
+| Dancer | Patti Pappathatos |
+| Dancer | Sandra Roveta |
 | District Attorney Thomas Mara | Larry Douglas |
 | Doris Walker | Janis Paige |
 | Fred Gaily | Craig Stevens |
@@ -57,13 +484,23 @@ sources:
 | Mr. Kris Kringle | Laurence Naismith |
 | Mr. Psawyer | David Doyle |
 | Nurse | Leesa Troy |
-| Performer | Cliff Hall, Fred Gwynne, Paul Reed, Valerie Lee, William Griffis |
+| Performer | Valerie Lee |
+| Performer | William Griffis |
+| Performer | Cliff Hall |
+| Performer | Fred Gwynne |
+| Performer | Paul Reed |
 | Policeman | Bob McClure |
-| Singer | Ceil Delli, Mara Landi, Penny Gaston |
+| Singer | Ceil Delli |
+| Singer | Mara Landi |
+| Singer | Penny Gaston |
 | Tammany O'Halloran | Arthur Rubin |
 | Thomas Mara, Jr. | Ronnie Kroll |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -107,6 +544,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Terence Little |
 | stage manager | Arthur Rubin |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -114,17 +555,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to mr. kidd | John Sharpe |
 | assistant to the eckarts | Richard Casler |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Susan Walker and her mother, Doris, live alone in New York City in the 1960s.  Doris works in an executive position at Macy's and, at the start of the musical, is busy organizing the Macy's Thanksgiving Day Parade.  Susan meets an ex-marine named Fred Gaily, who takes it upon himself to rid her of her "realistic" outlook on life by taking her to see Santa Claus at Macy's.  Kris (Santa) manages to win Susan over while love blooms between Fred and Doris.  The second act sees Kris appearing in the New York Supreme Court, with Fred helping him defend his sanity.  In the conclusion, Fred uses the Post Office to prove to the court (and the world) that Santa Claus does exist: Kris Kringle.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Here's Love](https://en.wikipedia.org/wiki/Here%27s_Love) (CC BY-SA).

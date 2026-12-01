@@ -1,25 +1,212 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-10313"
 title: "Censored Scenes From King Kong"
 slug: "censored-scenes-from-king-kong-1980"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1980-03-06"
-closing_date: "1980-03-09"
-preview_date: null
-performances: 5
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Princess Theatre"
-  city: "New York"
-  id: "7334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1980-03-06"
+  closing: "1980-03-09"
+counts:
+  previews: null
+  performances: 5
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Princess Theatre"
+      city: "New York"
+      start: "1980-03-06"
+      end: "1980-03-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Deborah"
+      performer: "Alma Cuervo"
+      person_id: "3922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iris"
+      performer: "Candy Darling"
+      person_id: "14144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iris"
+      performer: "Carrie Fisher"
+      person_id: "15105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benchgelter"
+      performer: "Chris Sarandon"
+      person_id: "17769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Wilma"
+      performer: "Edward Love"
+      person_id: "28090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Wilma"
+      performer: "Kenny Brawner"
+      person_id: "63492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice of the Producer"
+      performer: "Nicky Mieholes"
+      person_id: "84739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Voice of The Author"
+      performer: "Pete Flasher"
+      person_id: "88971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vincenzo Chiaruggi"
+      performer: "Peter Riegert"
+      person_id: "89401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "S. K. Vogel"
+      performer: "Ron Fassler"
+      person_id: "95622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stephen"
+      performer: "Stephen Collins"
+      person_id: "101227"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "bookwriter/lyricist"
+      name: "Howard Schuman"
+      person_id: "47532"
+    - department: "music"
+      role: "musical supervisor"
+      name: "Keith Herrmann"
+      person_id: "62985"
+    - department: "direction"
+      role: "director"
+      name: "Colin Bucksey"
+      person_id: "19300"
+    - department: "direction"
+      role: "choreographer"
+      name: "David Toguri"
+      person_id: "22351"
+    - department: "design"
+      role: "wig designer"
+      name: "Charles LoPresto"
+      person_id: "16654"
+    - department: "design"
+      role: "make-up designer"
+      name: "Esther Teller"
+      person_id: "31897"
+    - department: "design"
+      role: "scenic designer"
+      name: "Mike Porter"
+      person_id: "79631"
+    - department: "design"
+      role: "sound designer"
+      name: "Robert Kerzman"
+      person_id: "94346"
+  producers:
+    - role: "producer"
+      name: "Michael White"
+      person_id: "79289"
+    - role: "associate producer"
+      name: "Robert S Fishko"
+      person_id: "94768"
+  crew:
+    - role: "assistant stage manager"
+      name: "Candy Darling"
+      person_id: "14144"
+    - role: "production stage manager"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Censored Scenes From King Kong
@@ -34,8 +221,14 @@ sources:
 | Previewed from | — |
 | Closed | 1980-03-09 |
 | Performances | 5 |
-| Theatre | Princess Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Princess Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,15 +236,21 @@ sources:
 | --- | --- |
 | Benchgelter | Chris Sarandon |
 | Deborah | Alma Cuervo |
-| Iris | Candy Darling, Carrie Fisher |
+| Iris | Candy Darling |
+| Iris | Carrie Fisher |
 | S. K. Vogel | Ron Fassler |
 | Stephen | Stephen Collins |
 | The Voice of The Author | Pete Flasher |
 | Vincenzo Chiaruggi | Peter Riegert |
 | Voice of the Producer | Nicky Mieholes |
-| Walter Wilma | Edward Love, Kenny Brawner |
+| Walter Wilma | Edward Love |
+| Walter Wilma | Kenny Brawner |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -94,6 +293,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Candy Darling |
 | production stage manager | Steven Zweigbaum |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -102,17 +305,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | graphic design | William Ricco |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

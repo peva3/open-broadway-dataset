@@ -1,30 +1,432 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322966"
 title: "The World of Suzie Wong"
 slug: "the-world-of-suzie-wong-1958"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1958-10-14"
-closing_date: "1960-01-02"
-preview_date: null
-performances: 508
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1958-10-14"
+  closing: "1960-01-02"
+counts:
+  previews: null
+  performances: 508
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1958-10-14"
+      end: "1960-01-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Gwenny"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Bill Harden"
+      person_id: "11142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Bill Jason"
+      person_id: "11168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chinese Officer"
+      performer: "Clifford Arashi"
+      person_id: "19056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chinese Policeman"
+      performer: "David Hill"
+      person_id: "21848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "British Sailor"
+      performer: "David Kitchen"
+      person_id: "21923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Derrick Dobb"
+      person_id: "23157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Ed Garrabrandt"
+      person_id: "26563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lily"
+      performer: "Ellen Davalos"
+      person_id: "29915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wednesday Lulu"
+      performer: "Flavia Hsu Kingman"
+      person_id: "33799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Suzie Wong"
+      performer: "France Nuyen"
+      person_id: "34518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tourist"
+      performer: "Fred Starbuck"
+      person_id: "36648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Hokon T'ang"
+      person_id: "47113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vendor"
+      performer: "Ichisuki Ishikawa"
+      person_id: "47977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Jerry Logas"
+      person_id: "54969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flower of the Bar"
+      performer: "Jin Jin Mai"
+      person_id: "55726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vendor"
+      performer: "John Mamo"
+      person_id: "58056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Jorge Benhur"
+      person_id: "59280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Karl Held"
+      person_id: "61894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tourist"
+      performer: "Kathleen Widdoes"
+      person_id: "62566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Kurt Bieber"
+      person_id: "64207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flower of the Bar"
+      performer: "Linda Ho"
+      person_id: "67761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Marc Marno"
+      person_id: "72030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minnie Ho"
+      performer: "Mary Mon Toy"
+      person_id: "76123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flower of the Bar"
+      performer: "Meiyu Chang"
+      person_id: "77993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Neil Vipond"
+      person_id: "84174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George O'Neill"
+      performer: "Noel Leslie"
+      person_id: "85101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Paul Smith"
+      person_id: "87998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Richard Nieves"
+      person_id: "93009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Jeffcoat"
+      performer: "Ron Randell"
+      person_id: "95677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kay Fletcher"
+      performer: "Sarah Marshall"
+      person_id: "98768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ah Tong"
+      performer: "Stephen Cheng"
+      person_id: "101223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Sufei T'ang"
+      person_id: "101961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Ted Morell"
+      person_id: "103253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flower of the Bar"
+      performer: "Tinya Lang Yun"
+      person_id: "105161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Tracy Everitt"
+      person_id: "106070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vendor"
+      performer: "Tsunao Sato"
+      person_id: "106285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fifi"
+      performer: "Vie Von Thom"
+      person_id: "107348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bystander"
+      performer: "Viraj Amonsin"
+      person_id: "107758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drunken Sailor"
+      performer: "Warren Robertson"
+      person_id: "109547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "William Becker"
+      person_id: "110242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Lomax"
+      performer: "William Shatner"
+      person_id: "111486"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "design"
+      role: "costume designer"
+      name: "Dorothy Jeakins"
+      person_id: "25169"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+  producers:
+    - role: "assistant to the producer"
+      name: "Edward Fuller"
+      person_id: "27897"
+    - role: "producer"
+      name: "Seven Arts Productions"
+      person_id: "99358"
+  crew:
+    - role: "stage manager"
+      name: "John Drew Devereaux"
+      person_id: "57310"
+    - role: "production stage manager"
+      name: "Neil Hartley"
+      person_id: "84128"
+    - role: "assistant stage manager"
+      name: "\"ii\" William Garrett"
+      person_id: "110664"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The World of Suzie Wong (play)"
+  url: "https://en.wikipedia.org/wiki/The_World_of_Suzie_Wong_%28play%29"
+  pageid: 58246720
+  match_score: 10
+  summary: "The World of Suzie Wong is a 1958-premiered stage play, adapted from the eponymous 1957 novel by Richard Mason, The World of Suzie Wong. The play was in turn adapted into the 1960 Hollywood British-American feature film The World of Suzie Wong. The novel was adapted into a play by playwright Paul Osborn. It is one of the major elements of the Suzie Wong franchise."
+  plot: "The play dramatizes the story of the eponymous Richard Mason novel, The World of Suzie Wong, upon which it is based."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The World of Suzie Wong
 
 *Original play · opened 14 October 1958 at the Broadhurst Theatre, New York*
+
+## Summary
+
+The World of Suzie Wong is a 1958-premiered stage play, adapted from the eponymous 1957 novel by Richard Mason, The World of Suzie Wong. The play was in turn adapted into the 1960 Hollywood British-American feature film The World of Suzie Wong. The novel was adapted into a play by playwright Paul Osborn. It is one of the major elements of the Suzie Wong franchise.
 
 ## Run
 
@@ -34,8 +436,14 @@ sources:
 | Previewed from | — |
 | Closed | 1960-01-02 |
 | Performances | 508 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,25 +453,54 @@ sources:
 | Ben Jeffcoat | Ron Randell |
 | British Sailor | David Kitchen |
 | Bystander | Viraj Amonsin |
-| Child | Hokon T'ang, Sufei T'ang |
+| Child | Sufei T'ang |
+| Child | Hokon T'ang |
 | Chinese Officer | Clifford Arashi |
 | Chinese Policeman | David Hill |
 | Drunken Sailor | Warren Robertson |
 | Fifi | Vie Von Thom |
-| Flower of the Bar | Jin Jin Mai, Linda Ho, Meiyu Chang, Tinya Lang Yun |
+| Flower of the Bar | Tinya Lang Yun |
+| Flower of the Bar | Jin Jin Mai |
+| Flower of the Bar | Linda Ho |
+| Flower of the Bar | Meiyu Chang |
 | George O'Neill | Noel Leslie |
 | Gwenny | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Kay Fletcher | Sarah Marshall |
 | Lily | Ellen Davalos |
 | Minnie Ho | Mary Mon Toy |
 | Robert Lomax | William Shatner |
-| Sailor | Bill Harden, Bill Jason, Derrick Dobb, Ed Garrabrandt, Jerry Logas, Jorge Benhur, Karl Held, Kurt Bieber, Marc Marno, Neil Vipond, Paul Smith, Richard Nieves, Ted Morell, Tracy Everitt, William Becker |
+| Sailor | Ted Morell |
+| Sailor | Tracy Everitt |
+| Sailor | William Becker |
+| Sailor | Bill Harden |
+| Sailor | Bill Jason |
+| Sailor | Derrick Dobb |
+| Sailor | Ed Garrabrandt |
+| Sailor | Jerry Logas |
+| Sailor | Jorge Benhur |
+| Sailor | Karl Held |
+| Sailor | Kurt Bieber |
+| Sailor | Marc Marno |
+| Sailor | Neil Vipond |
+| Sailor | Paul Smith |
+| Sailor | Richard Nieves |
 | Suzie Wong | France Nuyen |
-| Tourist | Fred Starbuck, Kathleen Widdoes |
-| Vendor | Ichisuki Ishikawa, John Mamo, Tsunao Sato |
+| Tourist | Fred Starbuck |
+| Tourist | Kathleen Widdoes |
+| Vendor | Tsunao Sato |
+| Vendor | Ichisuki Ishikawa |
+| Vendor | John Mamo |
 | Wednesday Lulu | Flavia Hsu Kingman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -99,6 +536,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Neil Hartley |
 | stage manager | John Drew Devereaux |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -110,17 +551,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production associate | Michael Mindlin Jr. |
 | speech consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play dramatizes the story of the eponymous Richard Mason novel, The World of Suzie Wong, upon which it is based.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The World of Suzie Wong (play)](https://en.wikipedia.org/wiki/The_World_of_Suzie_Wong_%28play%29) (CC BY-SA).

@@ -1,30 +1,162 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323109"
 title: "The Subject Was Roses"
 slug: "the-subject-was-roses-1964"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1964-05-25"
-closing_date: "1966-05-21"
-preview_date: "1964-05-18"
-performances: 832
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "1964-05-18"
+  opening: "1964-05-25"
+  closing: "1966-05-21"
+counts:
+  previews: null
+  performances: 832
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1964-05-25"
+      end: "1966-05-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Nettie Cleary"
+      performer: "Irene Dailey"
+      person_id: "48422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Cleary"
+      performer: "Jack Albertson"
+      person_id: "50041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Cleary"
+      performer: "Joseph Sullivan"
+      person_id: "60047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timmy Cleary"
+      performer: "Martin Sheen"
+      person_id: "75358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timmy Cleary"
+      performer: "Matt Clark"
+      person_id: "76561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nettie Cleary"
+      performer: "Peg Murray"
+      person_id: "88454"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Ulu Grosbard"
+      person_id: "106405"
+    - department: "design"
+      role: "costume designer"
+      name: "Donald Foote"
+      person_id: "24240"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+  producers:
+    - role: "producer"
+      name: "Edgar Lansbury"
+      person_id: "26920"
+  crew:
+    - role: "stage manager"
+      name: "Dustin Hoffman"
+      person_id: "25953"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Subject Was Roses"
+  url: "https://en.wikipedia.org/wiki/The_Subject_Was_Roses"
+  pageid: 217758
+  match_score: 6
+  summary: "The Subject Was Roses is a Pulitzer Prize-winning 1964 play written by Frank D. Gilroy, who also adapted the work in 1968 for a film with the same title."
+  plot: "Timmy Cleary returns home from his service during World War II. While he seems to vindicate himself in his father's eyes for surviving the war, his drinking and cursing disturb his mother. Though his parents, John and Nettie, seem to be happy, the peace proves to be a façade. Soon old emotional wounds and unresolved marital problems resurface. Caught in the middle, Timmy feels responsible for their squabbling, but can see no way to resolve their problems."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Subject Was Roses
 
 *Original play · opened 25 May 1964 at the Royale Theatre, New York*
+
+## Summary
+
+The Subject Was Roses is a Pulitzer Prize-winning 1964 play written by Frank D. Gilroy, who also adapted the work in 1968 for a film with the same title.
 
 ## Run
 
@@ -34,18 +166,35 @@ sources:
 | Previewed from | 1964-05-18 |
 | Closed | 1966-05-21 |
 | Performances | 832 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| John Cleary | Jack Albertson, Joseph Sullivan |
-| Nettie Cleary | Irene Dailey, Peg Murray |
-| Timmy Cleary | Martin Sheen, Matt Clark |
+| John Cleary | Jack Albertson |
+| John Cleary | Joseph Sullivan |
+| Nettie Cleary | Irene Dailey |
+| Nettie Cleary | Peg Murray |
+| Timmy Cleary | Martin Sheen |
+| Timmy Cleary | Matt Clark |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,6 +225,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Dustin Hoffman |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -83,16 +236,33 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Frank D Gilroy |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Timmy Cleary returns home from his service during World War II. While he seems to vindicate himself in his father's eyes for surviving the war, his drinking and cursing disturb his mother. Though his parents, John and Nettie, seem to be happy, the peace proves to be a façade. Soon old emotional wounds and unresolved marital problems resurface. Caught in the middle, Timmy feels responsible for their squabbling, but can see no way to resolve their problems.
+
+## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Subject Was Roses](https://en.wikipedia.org/wiki/The_Subject_Was_Roses) (CC BY-SA).

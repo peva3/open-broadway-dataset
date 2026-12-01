@@ -1,25 +1,309 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322123"
 title: "Mary Stuart"
 slug: "mary-stuart-1971"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1971-11-12"
-closing_date: "1971-12-18"
-preview_date: null
-performances: 44
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1971-11-12"
+  closing: "1971-12-18"
+counts:
+  previews: null
+  performances: 44
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "1971-11-12"
+      end: "1971-12-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Bellievre"
+      performer: "Adolph Caesar"
+      person_id: "1116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hannah Kennedy"
+      performer: "Aline MacMahon"
+      person_id: "3564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir WiIliam Davison"
+      performer: "Andy Robinson"
+      person_id: "4898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Serving Girl"
+      performer: "Crickett Coan"
+      person_id: "20035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Stuart"
+      performer: "Frances Sternhagen"
+      person_id: "34832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer"
+      performer: "James Tolkan"
+      person_id: "52226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Andrew Melvil"
+      performer: "Joseph Maher"
+      person_id: "59807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Guards, Courtier, Gentlewomen"
+      performer: "Kathleen Doyle"
+      person_id: "62468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Guards, Courtier, Gentlewomen"
+      performer: "Marilyn Meyers"
+      person_id: "73861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page"
+      performer: "Mark Woods"
+      person_id: "74845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queen Elizabeth"
+      performer: "Nancy Marchand"
+      person_id: "83537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Guards, Courtier, Gentlewomen"
+      performer: "Peter Weil"
+      person_id: "89469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Dudley"
+      performer: "Philip Bosco"
+      person_id: "89670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Aubespine"
+      performer: "Ray Fry"
+      person_id: "91512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Kent"
+      performer: "Ray Stewart"
+      person_id: "91629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Talbot"
+      performer: "Rey Stewart"
+      person_id: "92342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "O'Kelly"
+      performer: "Richard Greene"
+      person_id: "92777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Guards, Courtier, Gentlewomen"
+      performer: "Richard Kline"
+      person_id: "92881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Guards, Courtier, Gentlewomen"
+      performer: "Robert Christian"
+      person_id: "93879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Edward Mortimer"
+      performer: "Robert Phalen"
+      person_id: "94663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Amias Paulet"
+      performer: "Robert Symonds"
+      person_id: "94863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Guards, Courtier, Gentlewomen"
+      performer: "Ronald Roston"
+      person_id: "95806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Stuart"
+      performer: "Salome Jens"
+      person_id: "98009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Drue Drury"
+      performer: "Seth Allen"
+      person_id: "99329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Burleigh"
+      performer: "Stephen Elliott"
+      person_id: "101254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff of Northampton"
+      performer: "Stuart Pankin"
+      person_id: "101862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Talbot"
+      performer: "Sydney Walker"
+      person_id: "102585"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Stanley Silverman"
+      person_id: "100953"
+    - department: "direction"
+      role: "director"
+      name: "Jules Irving"
+      person_id: "60865"
+    - department: "design"
+      role: "scenic designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "lighting designer"
+      name: "James Gleason"
+      person_id: "51565"
+    - department: "design"
+      role: "costume designer"
+      name: "Malcolm McCornick"
+      person_id: "71776"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
+    - role: "stage manager"
+      name: "Craig Anderson"
+      person_id: "19949"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Mary Stuart
@@ -34,8 +318,14 @@ sources:
 | Previewed from | — |
 | Closed | 1971-12-18 |
 | Performances | 44 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,10 +336,16 @@ sources:
 | Earl of Kent | Ray Stewart |
 | Hannah Kennedy | Aline MacMahon |
 | Lord Burleigh | Stephen Elliott |
-| Mary Stuart | Frances Sternhagen, Salome Jens |
+| Mary Stuart | Frances Sternhagen |
+| Mary Stuart | Salome Jens |
 | O'Kelly | Richard Greene |
 | Officer | James Tolkan |
-| One of the Guards, Courtier, Gentlewomen | Kathleen Doyle, Marilyn Meyers, Peter Weil, Richard Kline, Robert Christian, Ronald Roston |
+| One of the Guards, Courtier, Gentlewomen | Kathleen Doyle |
+| One of the Guards, Courtier, Gentlewomen | Marilyn Meyers |
+| One of the Guards, Courtier, Gentlewomen | Peter Weil |
+| One of the Guards, Courtier, Gentlewomen | Richard Kline |
+| One of the Guards, Courtier, Gentlewomen | Robert Christian |
+| One of the Guards, Courtier, Gentlewomen | Ronald Roston |
 | Page | Mark Woods |
 | Queen Elizabeth | Nancy Marchand |
 | Robert Dudley | Philip Bosco |
@@ -60,9 +356,14 @@ sources:
 | Sir Drue Drury | Seth Allen |
 | Sir Edward Mortimer | Robert Phalen |
 | Sir WiIliam Davison | Andy Robinson |
-| Talbot | Rey Stewart, Sydney Walker |
+| Talbot | Sydney Walker |
+| Talbot | Rey Stewart |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -98,23 +399,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Barbara Mae Phillips |
 | stage manager | Craig Anderson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Friedrich Schiller |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

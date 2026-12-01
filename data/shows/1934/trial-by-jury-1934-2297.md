@@ -1,25 +1,167 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2297"
 title: "Trial by Jury"
 slug: "trial-by-jury-1934"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1934-09-13"
-closing_date: "1934-11-29"
-preview_date: null
-performances: 15
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1934-09-13"
+  closing: "1934-11-29"
+counts:
+  previews: null
+  performances: 15
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1934-09-13"
+      end: "1934-11-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Associate"
+      performer: "C William Morgan"
+      person_id: "13872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Plaintiff"
+      performer: "Doreen Denny"
+      person_id: "24575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Foreman of the Jury"
+      performer: "Frank Steward"
+      person_id: "35985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Bridesmaid"
+      performer: "Kathleen Frances"
+      person_id: "62480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Counsel for the Plaintiff"
+      performer: "Leslie Rands"
+      person_id: "66757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Usher"
+      performer: "Richard Walker"
+      person_id: "93235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Defendant"
+      performer: "Robert Wilson"
+      person_id: "95005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Defendant"
+      performer: "Robert Wilson"
+      person_id: "95006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Learned Judge"
+      performer: "Sydney Granville"
+      person_id: "102540"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Isadore Godfrey"
+      person_id: "49010"
+    - department: "direction"
+      role: "director"
+      name: "James McRobbie Gordon"
+      person_id: "51911"
+    - department: "design"
+      role: "scenic designer"
+      name: "Charles Ricketts"
+      person_id: "16900"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Trial by Jury
@@ -34,8 +176,14 @@ sources:
 | Previewed from | — |
 | Closed | 1934-11-29 |
 | Performances | 15 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,11 +194,16 @@ sources:
 | First Bridesmaid | Kathleen Frances |
 | Foreman of the Jury | Frank Steward |
 | Plaintiff | Doreen Denny |
-| The Defendant | Robert Wilson, Robert Wilson |
+| The Defendant | Robert Wilson |
+| The Defendant | Robert Wilson |
 | The Learned Judge | Sydney Granville |
 | Usher | Richard Walker |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -70,6 +223,18 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Charles Ricketts |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -77,18 +242,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | William S Gilbert |
 | librettist | W S Gilbert |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

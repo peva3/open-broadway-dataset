@@ -1,25 +1,506 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2104"
 title: "Keep Shufflin'"
 slug: "keep-shufflin-1928"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1928-02-27"
-closing_date: null
-preview_date: null
-performances: 104
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Daly's 63rd Street Theatre"
-  city: "New York"
-  id: "6055"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-02-27"
+  closing: null
+counts:
+  previews: null
+  performances: 104
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Daly's 63rd Street Theatre"
+      city: "New York"
+      start: "1928-02-27"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sam Peck"
+      performer: "Aubrey Lyles"
+      person_id: "7568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Billie Rickmon"
+      person_id: "11403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yarbo"
+      performer: "Billie Yarbough"
+      person_id: "11443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Burkie Jackson"
+      person_id: "13504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Byrdie Wallace"
+      person_id: "13622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scrappy"
+      performer: "Byron Jones"
+      person_id: "13639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles Lawrence"
+      person_id: "16627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Chris Gordon"
+      person_id: "17711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter"
+      performer: "Clarence Robinson"
+      person_id: "18647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Clarice Egbert"
+      person_id: "18683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edna Ellington"
+      person_id: "27422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edwin Alexander"
+      person_id: "28423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ethel Moses"
+      person_id: "32142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Evelyn Irving"
+      person_id: "32909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evelyn"
+      performer: "Evelyn Keyes"
+      person_id: "32921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve Jenkins"
+      performer: "Flournoy Miller"
+      person_id: "34377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Battles"
+      person_id: "38354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gertrude Gaines"
+      person_id: "40234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill"
+      performer: "Gilbert Holland"
+      person_id: "40480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gladyce Bronson"
+      person_id: "40708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grit"
+      performer: "Gretta Anderson"
+      person_id: "42104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gussie Williams"
+      person_id: "42245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Hazel Coles"
+      person_id: "44731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hazel"
+      performer: "Hazel Sheppard"
+      person_id: "44810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph"
+      performer: "Herman Listerino"
+      person_id: "46814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Honey"
+      performer: "Honey Brown"
+      person_id: "47201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Howard Browne"
+      person_id: "47369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jean Kane"
+      person_id: "53608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice"
+      performer: "Jean Starr"
+      person_id: "53760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boss"
+      performer: "Jerry Mills"
+      person_id: "54991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Jones"
+      performer: "John Gregg"
+      person_id: "57587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mose"
+      performer: "John Vigal"
+      person_id: "58737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joseph Willis"
+      person_id: "60108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth"
+      performer: "Josephine Hall"
+      person_id: "60190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kenneth Harris"
+      person_id: "63354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lila Brogdan"
+      person_id: "67190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lloyd Mitchell"
+      person_id: "68250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Madeline Odlum"
+      person_id: "71350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Jenkins"
+      performer: "Margaret Lee"
+      person_id: "72519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marie Buschell"
+      person_id: "73371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marie Dove"
+      person_id: "73429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marion Ford"
+      person_id: "74051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marion L Tyler"
+      person_id: "74114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maude"
+      performer: "Maude Russell"
+      person_id: "77015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mineola Phillips"
+      person_id: "80235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Olive Harrison"
+      person_id: "85859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pauline MacDowell"
+      person_id: "88275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peggy Burnett"
+      person_id: "88498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ruth Cherry"
+      person_id: "97097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ruth Lambert"
+      person_id: "97267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sandy Brown"
+      person_id: "98532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Shirley Abbey"
+      person_id: "99874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Violet Speedy"
+      person_id: "107721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vivienne G Brooks"
+      person_id: "108242"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Andy Razaf"
+      person_id: "4896"
+    - department: "music"
+      role: "musical director"
+      name: "Jimmy Johnson"
+      person_id: "55667"
+    - department: "music"
+      role: "composer"
+      name: "\"Fats\" Thomas Waller"
+      person_id: "104318"
+    - department: "music"
+      role: "orchestrator"
+      name: "Will Vodery"
+      person_id: "110058"
+    - department: "direction"
+      role: "choreographer"
+      name: "Clarence Robinson"
+      person_id: "18647"
+    - department: "direction"
+      role: "director"
+      name: "Con Conrad"
+      person_id: "19409"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "Karl O Amend"
+      person_id: "61923"
+  producers:
+    - role: "producer"
+      name: "Inc. Con Conrad"
+      person_id: "19410"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Keep Shufflin'
@@ -34,8 +515,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 104 |
-| Theatre | Daly's 63rd Street Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Daly's 63rd Street Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,7 +532,42 @@ sources:
 | Bill | Gilbert Holland |
 | Boss | Jerry Mills |
 | Brother Jones | John Gregg |
-| Ensemble | Billie Rickmon, Burkie Jackson, Byrdie Wallace, Charles Lawrence, Chris Gordon, Clarice Egbert, Edna Ellington, Edwin Alexander, Ethel Moses, Evelyn Irving, George Battles, Gertrude Gaines, Gladyce Bronson, Gussie Williams, Hazel Coles, Howard Browne, Jean Kane, Joseph Willis, Kenneth Harris, Lila Brogdan, Lloyd Mitchell, Madeline Odlum, Marie Buschell, Marie Dove, Marion Ford, Marion L Tyler, Mineola Phillips, Olive Harrison, Pauline MacDowell, Peggy Burnett, Ruth Cherry, Ruth Lambert, Sandy Brown, Shirley Abbey, Violet Speedy, Vivienne G Brooks |
+| Ensemble | Violet Speedy |
+| Ensemble | Vivienne G Brooks |
+| Ensemble | Billie Rickmon |
+| Ensemble | Burkie Jackson |
+| Ensemble | Byrdie Wallace |
+| Ensemble | Charles Lawrence |
+| Ensemble | Chris Gordon |
+| Ensemble | Clarice Egbert |
+| Ensemble | Edna Ellington |
+| Ensemble | Edwin Alexander |
+| Ensemble | Ethel Moses |
+| Ensemble | Evelyn Irving |
+| Ensemble | George Battles |
+| Ensemble | Gertrude Gaines |
+| Ensemble | Gladyce Bronson |
+| Ensemble | Gussie Williams |
+| Ensemble | Hazel Coles |
+| Ensemble | Howard Browne |
+| Ensemble | Jean Kane |
+| Ensemble | Joseph Willis |
+| Ensemble | Kenneth Harris |
+| Ensemble | Lila Brogdan |
+| Ensemble | Lloyd Mitchell |
+| Ensemble | Madeline Odlum |
+| Ensemble | Marie Buschell |
+| Ensemble | Marie Dove |
+| Ensemble | Marion Ford |
+| Ensemble | Marion L Tyler |
+| Ensemble | Mineola Phillips |
+| Ensemble | Olive Harrison |
+| Ensemble | Pauline MacDowell |
+| Ensemble | Peggy Burnett |
+| Ensemble | Ruth Cherry |
+| Ensemble | Ruth Lambert |
+| Ensemble | Sandy Brown |
+| Ensemble | Shirley Abbey |
 | Evelyn | Evelyn Keyes |
 | Grit | Gretta Anderson |
 | Hazel | Hazel Sheppard |
@@ -61,7 +583,11 @@ sources:
 | Walter | Clarence Robinson |
 | Yarbo | Billie Yarbough |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -92,25 +618,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Inc. Con Conrad |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Flournoy Miller |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

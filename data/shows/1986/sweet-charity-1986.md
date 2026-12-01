@@ -1,30 +1,634 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7429"
 title: "Sweet Charity"
 slug: "sweet-charity-1986"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1986-04-27"
-closing_date: "1987-03-15"
-preview_date: null
-performances: 369
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Minskoff Theatre"
-  city: "New York"
-  id: "7393"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1986-04-27"
+  closing: "1987-03-15"
+counts:
+  previews: null
+  performances: 369
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Minskoff Theatre"
+      city: "New York"
+      start: "1986-04-27"
+      end: "1987-03-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Manfred"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Spanish Man"
+      performer: "Adrian Rosario"
+      person_id: "1171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alice Everett Cox"
+      person_id: "3253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Allison Reneé Manson"
+      person_id: "3880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nickie"
+      performer: "Bebe Neuwirth"
+      person_id: "8957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ursula"
+      performer: "Carrie Nygren"
+      person_id: "15132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman with Hat"
+      performer: "Celia Tackaberry"
+      person_id: "15736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Chet Walker"
+      person_id: "17577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Christine Colby"
+      person_id: "17902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosie"
+      performer: "Dana Moore"
+      person_id: "20806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Warren+Gibson"
+      person_id: "22403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charity Hope Valentine"
+      performer: "Debbie Allen"
+      person_id: "22625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daddy Johann Sebastian Brubeck"
+      performer: "Irving Allen Lee"
+      person_id: "48715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Married Couple (woman)"
+      performer: "Jan Horvath"
+      person_id: "52395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jane Lanier"
+      person_id: "52648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Young Man"
+      performer: "Jeff Shade"
+      person_id: "54223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kelly Patterson"
+      person_id: "63102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kim Morgan Greene"
+      person_id: "63811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helene"
+      performer: "Kirsten Childs"
+      person_id: "63942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herman"
+      performer: "Lee Wilkof"
+      person_id: "65767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vittorio Vidal"
+      performer: "Mark Jacoby"
+      person_id: "74675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar"
+      performer: "Michael Licata"
+      person_id: "78899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar"
+      performer: "Michael Rupert"
+      person_id: "79135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michelle O'Steen"
+      person_id: "79442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mimi Quillin"
+      person_id: "80189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Married Couple"
+      performer: "Quinn Baird"
+      person_id: "90603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stanley Wesley Perryman"
+      person_id: "100975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tanis Michaels"
+      person_id: "103051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tom Wierney"
+      person_id: "105675"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Don Rebic"
+      person_id: "24078"
+    - department: "music"
+      role: "lyricist"
+      name: "Dorothy Fields"
+      person_id: "25071"
+    - department: "music"
+      role: "orchestrator (additional orchestrations)"
+      name: "Fred Werner"
+      person_id: "36710"
+    - department: "music"
+      role: "orchestrator"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "direction"
+      role: "choreographer"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "design"
+      role: "sound designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "costume designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "hair designer"
+      name: "Phyllis Della"
+      person_id: "90032"
+    - department: "design"
+      role: "lighting designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+  producers:
+    - role: "producer"
+      name: "Arthur Rubin"
+      person_id: "7274"
+  crew:
+    - role: "production stage manager"
+      name: "Craig Jacobs"
+      person_id: "19971"
+    - role: "assistant stage manager"
+      name: "David Blackwell"
+      person_id: "21552"
+    - role: "stage manager"
+      name: "Lani Ball"
+      person_id: "64594"
+    - role: "production manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+  orchestra:
+    - instrument: "trombone"
+      performer: "Bob Hankle"
+      person_id: "12017"
+      chair: null
+    - instrument: "bass"
+      performer: "David Finck"
+      person_id: "21731"
+      chair: null
+    - instrument: "trumpet"
+      performer: "David Rogers"
+      person_id: "22205"
+      chair: null
+    - instrument: "violin"
+      performer: "Deborah Wong"
+      person_id: "22719"
+      chair: null
+    - instrument: "reeds"
+      performer: "Eddie Salkin"
+      person_id: "26813"
+      chair: null
+    - instrument: "cello"
+      performer: "Eileen Folson"
+      person_id: "28750"
+      chair: null
+    - instrument: "drums"
+      performer: "Jimmie Young"
+      person_id: "55632"
+      chair: null
+    - instrument: "percussion"
+      performer: "Joseph Passaro"
+      person_id: "59909"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1986-04-20"
+  last_week: "1987-03-15"
+  weeks: 48
+  total_gross: 15373615
+  total_attendance: 444510
+  total_performances: 369
+  average_ticket: 34.59
+  average_capacity_pct: 71.4
+  best_week: "1986-07-27"
+  best_week_gross: 450199
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1986-04-20"
+      gross: 131419
+      attendance: 3086
+      capacity_pct: 23.8
+      performances: 0
+    - week: "1986-04-27"
+      gross: 174744
+      attendance: 5885
+      capacity_pct: 45.38
+      performances: 1
+    - week: "1986-05-04"
+      gross: 268756
+      attendance: 8512
+      capacity_pct: 65.64
+      performances: 8
+    - week: "1986-05-11"
+      gross: 344415
+      attendance: 10119
+      capacity_pct: 78.03
+      performances: 8
+    - week: "1986-05-18"
+      gross: 368754
+      attendance: 11100
+      capacity_pct: 85.6
+      performances: 8
+    - week: "1986-05-25"
+      gross: 401781
+      attendance: 11730
+      capacity_pct: 90.45
+      performances: 8
+    - week: "1986-06-01"
+      gross: 317471
+      attendance: 9385
+      capacity_pct: 72.37
+      performances: 8
+    - week: "1986-06-08"
+      gross: 399123
+      attendance: 11709
+      capacity_pct: 90.29
+      performances: 8
+    - week: "1986-06-15"
+      gross: 444879
+      attendance: 12358
+      capacity_pct: 95.3
+      performances: 8
+    - week: "1986-06-22"
+      gross: 439746
+      attendance: 12544
+      capacity_pct: 96.73
+      performances: 8
+    - week: "1986-06-29"
+      gross: 440974
+      attendance: 12785
+      capacity_pct: 98.59
+      performances: 8
+    - week: "1986-07-06"
+      gross: 356152
+      attendance: 10814
+      capacity_pct: 83.39
+      performances: 8
+    - week: "1986-07-13"
+      gross: 436908
+      attendance: 12826
+      capacity_pct: 98.9
+      performances: 8
+    - week: "1986-07-20"
+      gross: 445835
+      attendance: 12768
+      capacity_pct: 98.46
+      performances: 8
+    - week: "1986-07-27"
+      gross: 450199
+      attendance: 12768
+      capacity_pct: 98.46
+      performances: 8
+    - week: "1986-08-03"
+      gross: 433956
+      attendance: 12553
+      capacity_pct: 96.8
+      performances: 8
+    - week: "1986-08-10"
+      gross: 444165
+      attendance: 12786
+      capacity_pct: 98.6
+      performances: 8
+    - week: "1986-08-17"
+      gross: 434473
+      attendance: 12601
+      capacity_pct: 97.17
+      performances: 8
+    - week: "1986-08-24"
+      gross: 428016
+      attendance: 12559
+      capacity_pct: 96.85
+      performances: 8
+    - week: "1986-08-31"
+      gross: 424190
+      attendance: 12548
+      capacity_pct: 96.76
+      performances: 8
+    - week: "1986-09-07"
+      gross: 276306
+      attendance: 8395
+      capacity_pct: 64.74
+      performances: 8
+    - week: "1986-09-14"
+      gross: 346817
+      attendance: 10436
+      capacity_pct: 80.48
+      performances: 8
+    - week: "1986-09-21"
+      gross: 344999
+      attendance: 9958
+      capacity_pct: 76.79
+      performances: 8
+    - week: "1986-09-28"
+      gross: 385896
+      attendance: 11246
+      capacity_pct: 86.72
+      performances: 8
+    - week: "1986-10-05"
+      gross: 308272
+      attendance: 9108
+      capacity_pct: 70.23
+      performances: 8
+    - week: "1986-10-12"
+      gross: 405948
+      attendance: 11343
+      capacity_pct: 87.47
+      performances: 8
+    - week: "1986-10-19"
+      gross: 403414
+      attendance: 11123
+      capacity_pct: 85.77
+      performances: 8
+    - week: "1986-10-26"
+      gross: 412543
+      attendance: 9924
+      capacity_pct: 76.53
+      performances: 8
+    - week: "1986-11-02"
+      gross: 293153
+      attendance: 8500
+      capacity_pct: 65.55
+      performances: 8
+    - week: "1986-11-09"
+      gross: 342920
+      attendance: 9751
+      capacity_pct: 75.19
+      performances: 8
+    - week: "1986-11-16"
+      gross: 320855
+      attendance: 9166
+      capacity_pct: 70.68
+      performances: 8
+    - week: "1986-11-23"
+      gross: 292086
+      attendance: 8319
+      capacity_pct: 64.15
+      performances: 8
+    - week: "1986-11-30"
+      gross: 348051
+      attendance: 9112
+      capacity_pct: 70.27
+      performances: 8
+    - week: "1986-12-07"
+      gross: 355604
+      attendance: 9397
+      capacity_pct: 72.46
+      performances: 8
+    - week: "1986-12-14"
+      gross: 309392
+      attendance: 8343
+      capacity_pct: 64.34
+      performances: 8
+    - week: "1986-12-21"
+      gross: 202419
+      attendance: 5759
+      capacity_pct: 44.41
+      performances: 8
+    - week: "1986-12-28"
+      gross: 302124
+      attendance: 8772
+      capacity_pct: 67.64
+      performances: 8
+    - week: "1987-01-04"
+      gross: 324331
+      attendance: 9600
+      capacity_pct: 74.03
+      performances: 8
+    - week: "1987-01-11"
+      gross: 211418
+      attendance: 6065
+      capacity_pct: 46.77
+      performances: 8
+    - week: "1987-01-18"
+      gross: 225913
+      attendance: 6617
+      capacity_pct: 51.03
+      performances: 8
+    - week: "1987-01-25"
+      gross: 160554
+      attendance: 4649
+      capacity_pct: 35.85
+      performances: 8
+    - week: "1987-02-01"
+      gross: 151803
+      attendance: 4451
+      capacity_pct: 34.32
+      performances: 8
+    - week: "1987-02-08"
+      gross: 148886
+      attendance: 4469
+      capacity_pct: 34.46
+      performances: 8
+    - week: "1987-02-15"
+      gross: 233038
+      attendance: 6741
+      capacity_pct: 51.98
+      performances: 8
+    - week: "1987-02-22"
+      gross: 195690
+      attendance: 6306
+      capacity_pct: 48.63
+      performances: 8
+    - week: "1987-03-01"
+      gross: 147815
+      attendance: 4588
+      capacity_pct: 35.38
+      performances: 8
+    - week: "1987-03-08"
+      gross: 148315
+      attendance: 4382
+      capacity_pct: 33.79
+      performances: 8
+    - week: "1987-03-15"
+      gross: 189097
+      attendance: 6554
+      capacity_pct: 50.54
+      performances: 8
+wikipedia:
+  title: "Sweet Charity"
+  url: "https://en.wikipedia.org/wiki/Sweet_Charity"
+  pageid: 325517
+  match_score: 7
+  summary: "Sweet Charity is a musical with music by Cy Coleman, lyrics by Dorothy Fields, and book by Neil Simon, based on the screenplay for the 1957 Italian film Nights of Cabiria. It was directed and choreographed for Broadway by Bob Fosse starring his wife and muse Gwen Verdon as a dancer-for-hire at a Times Square dance hall, alongside John McMartin.\nThe musical premiered on Broadway in 1966, where it was nominated for nine Tony Awards, winning the Tony Award for Best Choreography. The production also ran in the West End and has run several revivals and international productions. It was adapted for the screen in 1969, directed and choreographed by Fosse in his feature-film directorial debut. Shirley MacLaine starred as the title character, and McMartin reprised his Broadway role as Oscar Lindquist."
+  plot: "The young woman Charity Hope Valentine is a taxi dancer at a dance hall called the Fandango Ballroom in New York City. With a shoulder bag and a heart tattooed on her left shoulder, Charity meets her boyfriend Charlie in Central Park. While Charlie silently preens himself, Charity speaks the pick-up lines she imagines him saying, and tells him how handsome he is (\"You Should See Yourself\"). Charlie then steals her handbag and pushes her into the lake (usually the orchestra pit) before running off. Passers-by discuss the apparent drowning but do nothing, until a young Spaniard finally rescues her. In the Hostess Room of the Fandango Ballroom, Charity tries to convince both herself and the other skeptical taxi dancers that Charlie tried to save her. Nickie, a fellow dancer, tells Charity that “your big problem is you run your heart like a hotel – you got guys checkin’ in and out all the time”. The manager, Herman, arrives to tell them it is time for work. The hostess dancers proposition the audience in the front room of the Fandango Ballroom (\"Big Spender\"). Helene and Nickie try to comfort Charity about Charlie's absence (\"Charity's Soliloquy\").\nOn the street, after work, Charity gives to every beggar who approaches her until she realizes she has no money. Just then, film star Vittorio Vidal rushes out of the smart Pompeii Club, in pursuit of his beautiful mistress, Ursula. Ursula refuses to go back inside with Vittorio, who promptly takes the only-too-willing Charity instead. Inside the Pompeii Club, the dancers are dancing the latest craze, The Rich Man's Frug. To everyone's astonishment, the famous Vittorio is accompanied by the unknown Charity. She tries to steer him away from the subject of Ursula. Finally, he wants to dance. Not having eaten since breakfast, Charity faints. There is general agreement amongst the dancers that she needs to be \"laid down\". Vittorio asks \"where?\", and Charity recovers enough to prompt Vittorio with \"your apartment!\".\nLying down on Vittorio's bed, Charity claims she is no longer hungry. She admits she is a dance hall hostess, putting it down to \"the fickle finger of fate\" (a favorite expression of hers). Vittorio is struck by her humor and honesty. Starstruck, Charity asks for a signed photograph to prove to the girls she was really in his apartment. While Vittorio fetches props from his old movies for further evidence, Charity remarks on her good fortune (\"If My Friends Could See Me Now\"). Ursula arrives to apologize for her jealousy; Charity is swiftly bundled into a closet before Vittorio opens the door to Ursula. (\"Too Many Tomorrows\")  While Charity watches from the closet, Vittorio and Ursula have sex inside his four-poster bed.  The following morning, Charity is escorted from the room by a mortified Vittorio. In the Hostess Room, the girls are disappointed that Charity failed to get more out of Vittorio. Nickie announces she is not going to remain at this job for the rest of her life, prompting the girls to speculate on alternative careers (\"There's Gotta Be Something Better Than This\"), but Herman brings them back down to earth. Charity decides to seek some cultural enlightenment at the 92nd Street Y, where she gets stuck in a broken elevator with shy tax accountant Oscar Lindquist. While trying to calm him down, Charity learns that he is not married. She declares, \"Oh Oscar... You're gonna be all right.\" After helping Oscar overcome his claustrophobia (\"I'm the Bravest Individual\"), the pair are plunged into new panic when the lights stop working.\n\nAfter being trapped in a broken elevator, Oscar and Charity are finally rescued when it starts working again. Oscar invites Charity to go to church with him, to which she hesitantly agrees. As they walk under the Manhattan Bridge to the church, the faint cries of the next person to be stuck in the elevator are heard. The Rhythm of Life Church turns out to be a thin veneer on hippie culture (\"The Rhythm of Life\"). A police raid breaks up …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Sweet Charity
 
 *Revival musical · opened 27 April 1986 at the Minskoff Theatre, New York*
+
+## Summary
+
+Sweet Charity is a musical with music by Cy Coleman, lyrics by Dorothy Fields, and book by Neil Simon, based on the screenplay for the 1957 Italian film Nights of Cabiria. It was directed and choreographed for Broadway by Bob Fosse starring his wife and muse Gwen Verdon as a dancer-for-hire at a Times Square dance hall, alongside John McMartin.
+The musical premiered on Broadway in 1966, where it was nominated for nine Tony Awards, winning the Tony Award for Best Choreography. The production also ran in the West End and has run several revivals and international productions. It was adapted for the screen in 1969, directed and choreographed by Fosse in his feature-film directorial debut. Shirley MacLaine starred as the title character, and McMartin reprised his Broadway role as Oscar Lindquist.
 
 ## Run
 
@@ -34,8 +638,14 @@ sources:
 | Previewed from | — |
 | Closed | 1987-03-15 |
 | Performances | 369 |
-| Theatre | Minskoff Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Minskoff Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +653,18 @@ sources:
 | --- | --- |
 | Charity Hope Valentine | Debbie Allen |
 | Daddy Johann Sebastian Brubeck | Irving Allen Lee |
-| Ensemble | Alice Everett Cox, Allison Reneé Manson, Christine Colby, David Warren+Gibson, Jane Lanier, Kelly Patterson, Kim Morgan Greene, Michelle O'Steen, Mimi Quillin, Stanley Wesley Perryman, Tanis Michaels, Tom Wierney |
+| Ensemble | Stanley Wesley Perryman |
+| Ensemble | Tanis Michaels |
+| Ensemble | Tom Wierney |
+| Ensemble | Christine Colby |
+| Ensemble | David Warren+Gibson |
+| Ensemble | Alice Everett Cox |
+| Ensemble | Allison Reneé Manson |
+| Ensemble | Jane Lanier |
+| Ensemble | Kelly Patterson |
+| Ensemble | Kim Morgan Greene |
+| Ensemble | Michelle O'Steen |
+| Ensemble | Mimi Quillin |
 | First Young Man | Jeff Shade |
 | Helene | Kirsten Childs |
 | Herman | Lee Wilkof |
@@ -51,7 +672,8 @@ sources:
 | Married Couple | Quinn Baird |
 | Married Couple (woman) | Jan Horvath |
 | Nickie | Bebe Neuwirth |
-| Oscar | Michael Licata, Michael Rupert |
+| Oscar | Michael Licata |
+| Oscar | Michael Rupert |
 | Performer | Chet Walker |
 | Rosie | Dana Moore |
 | Ursula | Carrie Nygren |
@@ -59,7 +681,11 @@ sources:
 | Woman with Hat | Celia Tackaberry |
 | Young Spanish Man | Adrian Rosario |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -134,16 +760,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Minskoff Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 48 |
+| First report | 1986-04-20 |
+| Last report | 1987-03-15 |
+| Total gross | $15,373,615 |
+| Paid attendance | 444,510 |
+| Reported performances | 369 |
+| Average ticket | $34.59 |
+| Average capacity | 71.4% |
+| Best week | 1986-07-27 · $450,199 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The young woman Charity Hope Valentine is a taxi dancer at a dance hall called the Fandango Ballroom in New York City. With a shoulder bag and a heart tattooed on her left shoulder, Charity meets her boyfriend Charlie in Central Park. While Charlie silently preens himself, Charity speaks the pick-up lines she imagines him saying, and tells him how handsome he is ("You Should See Yourself"). Charlie then steals her handbag and pushes her into the lake (usually the orchestra pit) before running off. Passers-by discuss the apparent drowning but do nothing, until a young Spaniard finally rescues her. In the Hostess Room of the Fandango Ballroom, Charity tries to convince both herself and the other skeptical taxi dancers that Charlie tried to save her. Nickie, a fellow dancer, tells Charity that “your big problem is you run your heart like a hotel – you got guys checkin’ in and out all the time”. The manager, Herman, arrives to tell them it is time for work. The hostess dancers proposition the audience in the front room of the Fandango Ballroom ("Big Spender"). Helene and Nickie try to comfort Charity about Charlie's absence ("Charity's Soliloquy").
+On the street, after work, Charity gives to every beggar who approaches her until she realizes she has no money. Just then, film star Vittorio Vidal rushes out of the smart Pompeii Club, in pursuit of his beautiful mistress, Ursula. Ursula refuses to go back inside with Vittorio, who promptly takes the only-too-willing Charity instead. Inside the Pompeii Club, the dancers are dancing the latest craze, The Rich Man's Frug. To everyone's astonishment, the famous Vittorio is accompanied by the unknown Charity. She tries to steer him away from the subject of Ursula. Finally, he wants to dance. Not having eaten since breakfast, Charity faints. There is general agreement amongst the dancers that she needs to be "laid down". Vittorio asks "where?", and Charity recovers enough to prompt Vittorio with "your apartment!".
+Lying down on Vittorio's bed, Charity claims she is no longer hungry. She admits she is a dance hall hostess, putting it down to "the fickle finger of fate" (a favorite expression of hers). Vittorio is struck by her humor and honesty. Starstruck, Charity asks for a signed photograph to prove to the girls she was really in his apartment. While Vittorio fetches props from his old movies for further evidence, Charity remarks on her good fortune ("If My Friends Could See Me Now"). Ursula arrives to apologize for her jealousy; Charity is swiftly bundled into a closet before Vittorio opens the door to Ursula. ("Too Many Tomorrows")  While Charity watches from the closet, Vittorio and Ursula have sex inside his four-poster bed.  The following morning, Charity is escorted from the room by a mortified Vittorio. In the Hostess Room, the girls are disappointed that Charity failed to get more out of Vittorio. Nickie announces she is not going to remain at this job for the rest of her life, prompting the girls to speculate on alternative careers ("There's Gotta Be Something Better Than This"), but Herman brings them back down to earth. Charity decides to seek some cultural enlightenment at the 92nd Street Y, where she gets stuck in a broken elevator with shy tax accountant Oscar Lindquist. While trying to calm him down, Charity learns that he is not married. She declares, "Oh Oscar... You're gonna be all right." After helping Oscar overcome his claustrophobia ("I'm the Bravest Individual"), the pair are plunged into new panic when the lights stop working.
+
+After being trapped in a broken elevator, Oscar and Charity are finally rescued when it starts working again. Oscar invites Charity to go to church with him, to which she hesitantly agrees. As they walk under the Manhattan Bridge to the church, the faint cries of the next person to be stuck in the elevator are heard. The Rhythm of Life Church turns out to be a thin veneer on hippie culture ("The Rhythm of Life"). A police raid breaks up …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Sweet Charity](https://en.wikipedia.org/wiki/Sweet_Charity) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

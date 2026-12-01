@@ -1,25 +1,204 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317550"
 title: "The Heaven Tappers"
 slug: "the-heaven-tappers-1927"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1927-03-08"
-closing_date: null
-preview_date: null
-performances: 9
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Forrest Theatre"
-  city: "New York"
-  id: "7006"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-03-08"
+  closing: null
+counts:
+  previews: null
+  performances: 9
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Forrest Theatre"
+      city: "New York"
+      start: "1927-03-08"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lafe Ketcham"
+      performer: "Charles Abbe"
+      person_id: "15878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Calvin"
+      performer: "Charles Waldron"
+      person_id: "17114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Gilson"
+      performer: "Florence Gerald"
+      person_id: "34054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kid Short"
+      performer: "Frank Marlowe"
+      person_id: "35727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Jud"
+      performer: "Frank Williams"
+      person_id: "36093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dock Tolliver"
+      performer: "Harry Clarens"
+      person_id: "43839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cap Mayhorn"
+      performer: "John Benson"
+      person_id: "56891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chaplain Francis"
+      performer: "John M Kline"
+      person_id: "58022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pop Peters"
+      performer: "\"i\" Joseph Allen"
+      person_id: "59384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Devil Ace Gibson"
+      performer: "Louis Bennison"
+      person_id: "68995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ketcham"
+      performer: "Lule Warrenton"
+      person_id: "70182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Red Belwyn"
+      performer: "Margaret Lawrence"
+      person_id: "72518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kent Hardy"
+      performer: "Reginald Barlow"
+      person_id: "92020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bud Ketcham"
+      performer: "Thomas Chalmers"
+      person_id: "104395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Warden"
+      performer: "Thomas Gunn"
+      person_id: "104499"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative: []
+  producers:
+    - role: "producer (in association with)"
+      name: "Edwin Carewe"
+      person_id: "28453"
+    - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Heaven Tappers
@@ -34,8 +213,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 9 |
-| Theatre | Forrest Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Forrest Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +242,23 @@ sources:
 | Red Belwyn | Margaret Lawrence |
 | Warden | Thomas Gunn |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -66,25 +267,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Lee Shubert |
 | producer (in association with) | Edwin Carewe |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Annette Westbay |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

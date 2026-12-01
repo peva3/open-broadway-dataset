@@ -1,30 +1,240 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323579"
 title: "The Night of the Iguana"
 slug: "the-night-of-the-iguana-1976"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1976-12-16"
-closing_date: "1977-02-20"
-preview_date: null
-performances: 77
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Circle in the Square"
-  city: "New York"
-  id: "5230"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1976-12-16"
+  closing: "1977-02-20"
+counts:
+  previews: null
+  performances: 77
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Circle in the Square (Broadway)"
+      city: "New York"
+      start: "1976-12-16"
+      end: "1977-02-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Charlotte Goodall"
+      performer: "Allison Argo"
+      person_id: "3857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frau Fahrenkopf"
+      performer: "Amelia Laurenson"
+      person_id: "4263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Judith Fellowes"
+      performer: "Barbara Caruso"
+      person_id: "8168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wolfgang"
+      performer: "Ben Van Vacter"
+      person_id: "9324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake Latta"
+      performer: "Benjamin Stewart"
+      person_id: "9446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maxine Faulk"
+      performer: "Darlene Conley"
+      person_id: "21294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hannah Jelkes"
+      performer: "Dorothy McGuire"
+      person_id: "25281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pedro"
+      performer: "Gary Tacon"
+      person_id: "37776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hilda"
+      performer: "Jennifer Savidge"
+      person_id: "54602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herr Fahrenkopf"
+      performer: "\"i\" John Rose"
+      person_id: "58458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pedro"
+      performer: "Martin Rabbett"
+      person_id: "75339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hank"
+      performer: "Matt Bennett"
+      person_id: "76550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Reverend T. Lawrence Shannon"
+      performer: "Richard Chamberlain"
+      person_id: "92591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maxine Faulk"
+      performer: "Sylvia Miles"
+      person_id: "102693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pancho"
+      performer: "William Paulson"
+      person_id: "111299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nonno"
+      performer: "William Roerick"
+      person_id: "111408"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Joseph Hardy"
+      person_id: "59653"
+    - department: "design"
+      role: "scenic designer"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "costume designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "James Bernardi"
+      person_id: "51218"
+    - role: "assistant stage manager"
+      name: "Martin Rabbett"
+      person_id: "75339"
+    - role: "production stage manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Night of the Iguana"
+  url: "https://en.wikipedia.org/wiki/The_Night_of_the_Iguana"
+  pageid: 978784
+  match_score: 7
+  summary: "The Night of the Iguana is a stage play written by American author Tennessee Williams. It is based on his 1948 short story. In 1959, Williams staged it as a one-act play, and over the next two years he developed it into a full-length play, producing two different versions in 1959 and 1960, and then arriving at the three-act version that premiered on Broadway in 1961. Two film adaptations have been made: The Oscar-winning 1964 film directed by John Huston and starring Richard Burton, Ava Gardner, and Deborah Kerr, and a 2000 Croatian production."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Night of the Iguana
 
 *Revival play · opened 16 December 1976 at the Circle in the Square (Broadway), New York*
+
+## Summary
+
+The Night of the Iguana is a stage play written by American author Tennessee Williams. It is based on his 1948 short story. In 1959, Williams staged it as a one-act play, and over the next two years he developed it into a full-length play, producing two different versions in 1959 and 1960, and then arriving at the three-act version that premiered on Broadway in 1961. Two film adaptations have been made: The Oscar-winning 1964 film directed by John Huston and starring Richard Burton, Ava Gardner, and Deborah Kerr, and a 2000 Croatian production.
 
 ## Run
 
@@ -34,8 +244,14 @@ sources:
 | Previewed from | — |
 | Closed | 1977-02-20 |
 | Performances | 77 |
-| Theatre | Circle in the Square (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Circle in the Square (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,15 +264,25 @@ sources:
 | Herr Fahrenkopf | "i" John Rose |
 | Hilda | Jennifer Savidge |
 | Jake Latta | Benjamin Stewart |
-| Maxine Faulk | Darlene Conley, Sylvia Miles |
+| Maxine Faulk | Sylvia Miles |
+| Maxine Faulk | Darlene Conley |
 | Miss Judith Fellowes | Barbara Caruso |
 | Nonno | William Roerick |
 | Pancho | William Paulson |
-| Pedro | Gary Tacon, Martin Rabbett |
+| Pedro | Gary Tacon |
+| Pedro | Martin Rabbett |
 | The Reverend T. Lawrence Shannon | Richard Chamberlain |
 | Wolfgang | Ben Van Vacter |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -90,6 +316,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Randall Brooks |
 | stage manager | James Bernardi |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +327,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Tennessee Williams |
 | production photographer | Martha Swope |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Night of the Iguana](https://en.wikipedia.org/wiki/The_Night_of_the_Iguana) (CC BY-SA).

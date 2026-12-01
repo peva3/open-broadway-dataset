@@ -1,25 +1,209 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316032"
 title: "Christopher Comes Across"
 slug: "christopher-comes-across-1932"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1932-05-31"
-closing_date: null
-preview_date: null
-performances: 7
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1932-05-31"
+  closing: null
+counts:
+  previews: null
+  performances: 7
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1932-05-31"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dolores De Arana"
+      performer: "Betty Laurence"
+      person_id: "10685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Marquis of Moya"
+      performer: "Charles Brown"
+      person_id: "16013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Porter"
+      performer: "Clarence Redd"
+      person_id: "18645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Alfonso"
+      performer: "Ernest Lawford"
+      person_id: "31531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beatriz"
+      performer: "Fania Marinoff"
+      person_id: "33402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hernando De Talavero"
+      performer: "Gilbert Douglas"
+      person_id: "40469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zita"
+      performer: "Gilda Oakleaf"
+      person_id: "40532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Otar of Homamb"
+      performer: "Gregory Gaye"
+      person_id: "41970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Sebastian De Corazilla"
+      performer: "Hamilton Brooks"
+      person_id: "43007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in Waiting"
+      performer: "Irene Homer"
+      person_id: "48470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Sentry"
+      performer: "John Gilchrist"
+      person_id: "57555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Medinia Sedonia"
+      performer: "Kirby Hawkes"
+      person_id: "63911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queen Isabella of Spain"
+      performer: "Patricia Calvert"
+      person_id: "86941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isadoro"
+      performer: "Patrick Glasgow"
+      person_id: "87181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Christopher Columbus"
+      performer: "Tullio Carminati"
+      person_id: "106308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Ferdinand of Spain"
+      performer: "Walter Kingsford"
+      person_id: "109155"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Brock Pemberton"
+      person_id: "13045"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Christopher Comes Across
@@ -34,8 +218,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 7 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -58,7 +248,15 @@ sources:
 | The Marquis of Moya | Charles Brown |
 | Zita | Gilda Oakleaf |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -66,25 +264,58 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Brock Pemberton |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Hawthorne Hurst |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,25 +1,331 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320566"
 title: "The World We Make"
 slug: "the-world-we-make-1939"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1939-11-20"
-closing_date: "1940-01-27"
-preview_date: null
-performances: 80
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Guild Theatre"
-  city: "New York"
-  id: "7024"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1939-11-20"
+  closing: "1940-01-27"
+counts:
+  previews: null
+  performances: 80
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Guild Theatre"
+      city: "New York"
+      start: "1939-11-20"
+      end: "1940-01-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Boss"
+      performer: "Albert Vees"
+      person_id: "2271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosebud"
+      performer: "Billie Haywood"
+      person_id: "11378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cora"
+      performer: "Bonnie Roberts"
+      person_id: "12444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danny"
+      performer: "Buddy Swan"
+      person_id: "13445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. McKay"
+      performer: "Carroll Ashburn"
+      person_id: "15156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary"
+      performer: "Daga Hammond"
+      person_id: "20416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laundry Worker"
+      performer: "Dagmar Hampf"
+      person_id: "20419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laundry Worker"
+      performer: "Eloise Bouldin"
+      person_id: "30191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janch"
+      performer: "Eric Roberts"
+      person_id: "31235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Laundry Truckman"
+      performer: "Erwin Edwards"
+      person_id: "31691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally"
+      performer: "Eve March"
+      person_id: "32773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laundry Worker"
+      performer: "Florence Redd"
+      person_id: "34222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Laundry Truckman"
+      performer: "Frank Richards"
+      person_id: "35896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis, the Foreman"
+      performer: "Harold Gary"
+      person_id: "43284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Zubriski"
+      performer: "Harold Stone"
+      person_id: "43444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Kohler"
+      performer: "Herbert Rudley"
+      person_id: "46709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al"
+      performer: "James O'Rear"
+      person_id: "51991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Laundry Truckman"
+      performer: "Jerome Thor"
+      person_id: "54856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Kohler"
+      performer: "Joseph Pevney"
+      person_id: "59915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Zubriski"
+      performer: "Kasia Orzaweski"
+      person_id: "61967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pearl"
+      performer: "Katherine Murphy"
+      person_id: "62350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Renting Agent"
+      performer: "Lee Harrett"
+      person_id: "65625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Head Nurse"
+      performer: "Louise Huntington"
+      person_id: "69495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laundry Worker"
+      performer: "May King"
+      person_id: "77694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laundry Worker"
+      performer: "Mildred Truppo"
+      person_id: "79911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Modesto"
+      performer: "Nick Dennis"
+      person_id: "84660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor"
+      performer: "Randolph Preston"
+      person_id: "91333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Schiller"
+      performer: "Rudolph Forster"
+      person_id: "96796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth"
+      performer: "Ruth Sherrill"
+      person_id: "97417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morris, the Marker"
+      performer: "Solen Burry"
+      person_id: "100488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna"
+      performer: "Thelma Schnee"
+      person_id: "104063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rocco"
+      performer: "Tito Vuolo"
+      person_id: "105171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. McKay"
+      performer: "Zolya Talma"
+      person_id: "112632"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Sidney Kingsley"
+      person_id: "100116"
+    - department: "design"
+      role: "scenic designer"
+      name: "Harry Horner"
+      person_id: "44060"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The World We Make
@@ -34,8 +340,14 @@ sources:
 | Previewed from | — |
 | Closed | 1940-01-27 |
 | Performances | 80 |
-| Theatre | Guild Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Guild Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +364,11 @@ sources:
 | Janch | Eric Roberts |
 | Jim Kohler | Joseph Pevney |
 | John Kohler | Herbert Rudley |
-| Laundry Worker | Dagmar Hampf, Eloise Bouldin, Florence Redd, May King, Mildred Truppo |
+| Laundry Worker | Dagmar Hampf |
+| Laundry Worker | Eloise Bouldin |
+| Laundry Worker | Florence Redd |
+| Laundry Worker | May King |
+| Laundry Worker | Mildred Truppo |
 | Louis, the Foreman | Harold Gary |
 | Mary | Daga Hammond |
 | Modesto | Nick Dennis |
@@ -71,7 +387,15 @@ sources:
 | Second Laundry Truckman | Erwin Edwards |
 | Third Laundry Truckman | Jerome Thor |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,24 +409,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Harry Horner |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Sidney Kingsley |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

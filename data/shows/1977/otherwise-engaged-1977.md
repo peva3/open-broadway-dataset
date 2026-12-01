@@ -1,30 +1,208 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323344"
 title: "Otherwise Engaged"
 slug: "otherwise-engaged-1977"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1977-02-02"
-closing_date: "1977-10-30"
-preview_date: null
-performances: 309
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1977-02-02"
+  closing: "1977-10-30"
+counts:
+  previews: null
+  performances: 309
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1977-02-02"
+      end: "1977-10-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Beth"
+      performer: "Carolyn Lagerfelt"
+      person_id: "15032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beth"
+      performer: "Catherine Wolf"
+      person_id: "15486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave"
+      performer: "Jeff Rubin"
+      person_id: "54220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave"
+      performer: "John Christopher Jones"
+      person_id: "57120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stephen"
+      performer: "John Horton"
+      person_id: "57750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Davina"
+      performer: "Laura Copland"
+      person_id: "64880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Davina"
+      performer: "Lynn Milgrim"
+      person_id: "70458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeff"
+      performer: "Michael Connolly"
+      person_id: "78546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wood"
+      performer: "Michael Lombard"
+      person_id: "78907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeff"
+      performer: "Nicolas Coster"
+      person_id: "84758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon"
+      performer: "Steven Sutherland"
+      person_id: "101719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon"
+      performer: "Tom Courtenay"
+      person_id: "105338"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Harold Pinter"
+      person_id: "43398"
+    - department: "design"
+      role: "scenic designer"
+      name: "Eileen Diss"
+      person_id: "28741"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+  producers:
+    - role: "producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+  crew:
+    - role: "production stage manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "assistant stage manager"
+      name: "Jeff Rubin"
+      person_id: "54220"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Otherwise Engaged"
+  url: "https://en.wikipedia.org/wiki/Otherwise_Engaged"
+  pageid: 12486806
+  match_score: 9
+  summary: "Otherwise Engaged is a bleakly comic play by English playwright Simon Gray. The play previewed at the Oxford Playhouse and the Richmond Theatre, and then opened at the Queen's Theatre in London on 10 July 1975, with Alan Bates as the star and Harold Pinter as director, produced by Michael Codron. Ian Charleson co-starred as Dave, a Glasgow lout. Michael Gambon took over from Bates in 1976, \"playing it for a year, eight times a week.\" The play also had a successful run on Broadway, opening in February 1977 with Tom Courtenay as Simon and Carolyn Lagerfelt as Beth. It won the New York Drama Critics' Circle Award for Best Play."
+  plot: "The play revolves around a British publisher named Simon Hench. When we first see Hench, he has settled down in his lavish living room, and plans to spend a pleasant afternoon listening to Parsifal. However, Hench is repeatedly interrupted by his tenant, his friends, family and aspiring writers, all of whom want something from him.\nFirst, he is visited by his tenant Dave, a penniless student. Later, Hench must deal with his brother, a money-strapped public school teacher with a large family to support. Later, Hench meets with a drunken journalist mate, and with that mate's girlfriend (an aspiring writer who is more than willing to flaunt her body to get a publishing contract from Hench). Later, Hench receives a call from a meek gentleman that Hench used to torment when they were schoolboys, and whose young girl friend Hench has been sleeping with.\nFinally, Hench's tranquil afternoon is interrupted by his wife, who announces that she is leaving him.\nInitially, Hench seems witty, warm and charming. For much of the play, he appears to be the one and only sane, grounded character. Gradually, this façade is stripped away, and Hench is revealed as a cold, selfish, cruel, lonely bully, unable to connect emotionally with others, and unable to care deeply about anyone but himself."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Otherwise Engaged
 
 *Original play · opened 02 February 1977 at the Plymouth Theatre, New York*
+
+## Summary
+
+Otherwise Engaged is a bleakly comic play by English playwright Simon Gray. The play previewed at the Oxford Playhouse and the Richmond Theatre, and then opened at the Queen's Theatre in London on 10 July 1975, with Alan Bates as the star and Harold Pinter as director, produced by Michael Codron. Ian Charleson co-starred as Dave, a Glasgow lout. Michael Gambon took over from Bates in 1976, "playing it for a year, eight times a week." The play also had a successful run on Broadway, opening in February 1977 with Tom Courtenay as Simon and Carolyn Lagerfelt as Beth. It won the New York Drama Critics' Circle Award for Best Play.
 
 ## Run
 
@@ -34,22 +212,41 @@ sources:
 | Previewed from | — |
 | Closed | 1977-10-30 |
 | Performances | 309 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Beth | Carolyn Lagerfelt, Catherine Wolf |
-| Dave | Jeff Rubin, John Christopher Jones |
-| Davina | Laura Copland, Lynn Milgrim |
-| Jeff | Michael Connolly, Nicolas Coster |
-| Simon | Steven Sutherland, Tom Courtenay |
+| Beth | Carolyn Lagerfelt |
+| Beth | Catherine Wolf |
+| Dave | Jeff Rubin |
+| Dave | John Christopher Jones |
+| Davina | Laura Copland |
+| Davina | Lynn Milgrim |
+| Jeff | Michael Connolly |
+| Jeff | Nicolas Coster |
+| Simon | Steven Sutherland |
+| Simon | Tom Courtenay |
 | Stephen | John Horton |
 | Wood | Michael Lombard |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -82,6 +279,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Jeff Rubin |
 | production stage manager | Ben Janney |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -92,17 +293,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Simon Gray |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play revolves around a British publisher named Simon Hench. When we first see Hench, he has settled down in his lavish living room, and plans to spend a pleasant afternoon listening to Parsifal. However, Hench is repeatedly interrupted by his tenant, his friends, family and aspiring writers, all of whom want something from him.
+First, he is visited by his tenant Dave, a penniless student. Later, Hench must deal with his brother, a money-strapped public school teacher with a large family to support. Later, Hench meets with a drunken journalist mate, and with that mate's girlfriend (an aspiring writer who is more than willing to flaunt her body to get a publishing contract from Hench). Later, Hench receives a call from a meek gentleman that Hench used to torment when they were schoolboys, and whose young girl friend Hench has been sleeping with.
+Finally, Hench's tranquil afternoon is interrupted by his wife, who announces that she is leaving him.
+Initially, Hench seems witty, warm and charming. For much of the play, he appears to be the one and only sane, grounded character. Gradually, this façade is stripped away, and Hench is revealed as a cold, selfish, cruel, lonely bully, unable to connect emotionally with others, and unable to care deeply about anyone but himself.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Otherwise Engaged](https://en.wikipedia.org/wiki/Otherwise_Engaged) (CC BY-SA).

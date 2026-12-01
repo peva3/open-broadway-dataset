@@ -1,25 +1,209 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2576"
 title: "The Yeomen of the Guard"
 slug: "the-yeomen-of-the-guard-1955"
+aliases:
+  - "The Yeomen of the Guard, or, the Merryman and His Maid (full title)"
 show_type: "musical"
 production_type: "revival"
-opening_date: "1955-10-03"
-closing_date: null
-preview_date: null
-performances: 8
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1955-10-03"
+  closing: null
+counts:
+  previews: null
+  performances: 8
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1955-10-03"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sir Richard Cholmondeley"
+      performer: "Alan Styler"
+      person_id: "1941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dame Carruthers"
+      performer: "Ann Drummond Grant"
+      person_id: "5251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Meryll"
+      performer: "Donald Adams"
+      person_id: "24161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilfred Shadbolt"
+      performer: "Fisher Morgan"
+      person_id: "33788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Yeoman"
+      performer: "Frederick Sinden"
+      person_id: "37050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Yeoman"
+      performer: "John Banks"
+      person_id: "56830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonard Meryll"
+      performer: "John Fryatt"
+      person_id: "57498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Citizen"
+      performer: "John Reed"
+      person_id: "58417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phoebe Meryll"
+      performer: "Joyce Wright"
+      person_id: "60571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Citizen"
+      performer: "Lawson Johnson"
+      person_id: "65421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Fairfax"
+      performer: "Leonard Osborn"
+      person_id: "66428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "Maureen Melvin"
+      person_id: "77079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsie Maynard"
+      performer: "Muriel Harding"
+      person_id: "82939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Point"
+      performer: "Peter Pratt"
+      person_id: "89384"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Isadore Godfrey"
+      person_id: "49010"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Robert A Gibson"
+      person_id: "93665"
+    - department: "design"
+      role: "scenic designer"
+      name: "Peter Goffin"
+      person_id: "89176"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Jerome Stephens"
+      person_id: "54847"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Yeomen of the Guard
@@ -34,8 +218,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 8 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +246,11 @@ sources:
 | Sir Richard Cholmondeley | Alan Styler |
 | Wilfred Shadbolt | Fisher Morgan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -91,6 +285,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Jerome Stephens |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,18 +296,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

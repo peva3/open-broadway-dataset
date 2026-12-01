@@ -1,25 +1,238 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318245"
 title: "Bright Rebel"
 slug: "bright-rebel-1938"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1938-12-27"
-closing_date: null
-preview_date: null
-performances: 7
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1938-12-27"
+  closing: null
+counts:
+  previews: null
+  performances: 7
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1938-12-27"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Augusta Leigh"
+      performer: "Ann Loring"
+      person_id: "5341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Melbourne"
+      performer: "\"ii\" Beatrice Terry"
+      person_id: "8900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Jersey"
+      performer: "Dana Dale"
+      person_id: "20781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicholas Kondylis"
+      performer: "Daniel Krewe"
+      person_id: "20972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annabelle Milbanke"
+      performer: "Francesca Bruning"
+      person_id: "34895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harrington"
+      performer: "Francis Swann"
+      person_id: "35087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Oxford"
+      performer: "Helena Glenn"
+      person_id: "45733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Lee Mann"
+      performer: "Henry Vincent"
+      person_id: "46428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Moore"
+      performer: "James MacGuire"
+      person_id: "51851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Caroline Lamb"
+      performer: "Janice Hanford"
+      person_id: "52987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Byron"
+      performer: "Jeanne Caselle"
+      person_id: "53945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Byron"
+      performer: "John Cromwell"
+      person_id: "57187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Melbourne"
+      performer: "Lewis L Russell"
+      person_id: "67036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Minns"
+      performer: "Marie De Becker"
+      person_id: "73412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peachey"
+      performer: "Mary McCormack"
+      person_id: "76082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Cam Hobhouse"
+      performer: "Maurice Manson"
+      person_id: "77191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scrope Davies"
+      performer: "Michael Wills"
+      person_id: "79296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Stanhope"
+      performer: "Richard Aherne"
+      person_id: "92461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fletcher"
+      performer: "Robert Vivian"
+      person_id: "94934"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "William Kilcullen"
+      person_id: "110997"
+    - department: "design"
+      role: "costume designer"
+      name: "Lucielle Samuels"
+      person_id: "69791"
+    - department: "design"
+      role: "scenic designer"
+      name: "Nicholas Yellenti"
+      person_id: "84631"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Bright Rebel
@@ -34,8 +247,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 7 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -61,7 +280,15 @@ sources:
 | Scrope Davies | Michael Wills |
 | Tom Moore | James MacGuire |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,25 +303,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | costume designer | Lucielle Samuels |
 | scenic designer | Nicholas Yellenti |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Stanley Young |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

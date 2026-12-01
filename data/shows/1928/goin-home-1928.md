@@ -1,25 +1,251 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315185"
 title: "Goin' Home"
 slug: "goin-home-1928"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1928-08-23"
-closing_date: null
-preview_date: null
-performances: 76
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hudson Theatre"
-  city: "New York"
-  id: "6076"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-08-23"
+  closing: null
+counts:
+  previews: null
+  performances: 76
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hudson Theatre (Broadway)"
+      city: "New York"
+      start: "1928-08-23"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Corporal Picot"
+      performer: "Alexander Zaroubine"
+      person_id: "2730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Durant"
+      performer: "Arvid Paulson"
+      person_id: "7442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lise"
+      performer: "Barbara Bulgakova"
+      person_id: "8160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom"
+      performer: "Brevard Burnett"
+      person_id: "12787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chuck"
+      performer: "Charles Benjamin"
+      person_id: "15968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mose"
+      performer: "Charles H Brown"
+      person_id: "16389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samba Saar"
+      performer: "Clarence Redd"
+      person_id: "18645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill"
+      performer: "F Barclay Trigg"
+      person_id: "33137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spuds"
+      performer: "Ferdinand J Accooe"
+      person_id: "33668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Banjo Eph"
+      performer: "Fred H Jennings"
+      person_id: "36427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walt"
+      performer: "Frederick D McCoy"
+      person_id: "36899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commandant Juneste"
+      performer: "Georges Renavent"
+      person_id: "39664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slick"
+      performer: "J William Maxwell"
+      person_id: "49840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slim, U.S. Military Police"
+      performer: "John Irwin"
+      person_id: "57785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luke"
+      performer: "Leo Bailey"
+      person_id: "66034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill, U.S. Military Police"
+      performer: "Ralph Cullinan"
+      person_id: "91036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buck"
+      performer: "Ray Giles"
+      person_id: "91517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Israel Du Bois"
+      performer: "Richard Hale"
+      person_id: "92789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marjor Edward Powell of the A. E. F."
+      performer: "Russell Hicks"
+      person_id: "96961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake"
+      performer: "Seifert C Pyle"
+      person_id: "99210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chip"
+      performer: "Snippy Mason"
+      person_id: "100440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim"
+      performer: "Thomas Mosely"
+      person_id: "104671"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Brock Pemberton"
+      person_id: "13045"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Goin' Home
@@ -34,8 +260,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 76 |
-| Theatre | Hudson Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hudson Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -64,7 +296,15 @@ sources:
 | Tom | Brevard Burnett |
 | Walt | Frederick D McCoy |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -72,25 +312,58 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Brock Pemberton |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Ransom Rideout |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

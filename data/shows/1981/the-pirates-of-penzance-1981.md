@@ -1,30 +1,411 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6679"
 title: "The Pirates of Penzance"
 slug: "the-pirates-of-penzance-1981"
+aliases:
+  - "The Pirates of Penzance or The Slave of Duty (full title)"
 show_type: "musical"
 production_type: "revival"
-opening_date: "1981-01-08"
-closing_date: "1982-11-28"
-preview_date: null
-performances: 787
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Uris Theatre"
-  city: "New York"
-  id: "7068"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1981-01-08"
+  closing: "1982-11-28"
+counts:
+  previews: null
+  performances: 787
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Uris Theatre"
+      city: "New York"
+      start: "1981-01-08"
+      end: "1982-11-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Edith"
+      performer: "Alexandra Korey"
+      person_id: "2755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major-General Stanley's Daughter"
+      performer: "Bonnie Simmons"
+      person_id: "12449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate and Policeman"
+      performer: "Brian Bullard"
+      person_id: "12810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate and Policeman"
+      performer: "Daniel Marcus"
+      person_id: "20997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate and Policeman"
+      performer: "Dean Badolato"
+      person_id: "22557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate and Policeman"
+      performer: "\"Skeeter\" Ellis Williams"
+      person_id: "30094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth"
+      performer: "Estelle Parsons"
+      person_id: "31796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate and Policeman"
+      performer: "G Eugene Moose"
+      person_id: "37298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate and Policeman"
+      performer: "George Kmeck"
+      person_id: "38973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major-General Stanley"
+      performer: "George Rose"
+      person_id: "39328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate and Policeman"
+      performer: "Joe Pichette"
+      person_id: "56468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate and Policeman"
+      performer: "Joseph Neal"
+      person_id: "59878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mabel"
+      performer: "Karla DeVito"
+      person_id: "61942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Pirate King"
+      performer: "Kevin Kline"
+      person_id: "63655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Laurie Beechman"
+      person_id: "65175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mabel"
+      performer: "Linda Ronstadt"
+      person_id: "67817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "Marcie Shaw"
+      person_id: "72200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major-General Stanley's Daughter"
+      performer: "Maria Guida"
+      person_id: "73093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate and Policeman"
+      performer: "Mark Beudert"
+      person_id: "74584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate and Policeman"
+      performer: "Michael Edwin Willson"
+      person_id: "78627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major-General Stanley's Daughter"
+      performer: "Nancy Heikin"
+      person_id: "83498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate and Policeman"
+      performer: "Ray Gill"
+      person_id: "91518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederic"
+      performer: "Rex Smith"
+      person_id: "92333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major-General Stanley's Daughter"
+      performer: "Robin Boudreau"
+      person_id: "95121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Roy Alan"
+      person_id: "96477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate and Policeman"
+      performer: "Scott Burkholder"
+      person_id: "98942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samuel"
+      performer: "Stephen Hanan"
+      person_id: "101289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate and Policeman"
+      performer: "Tim Flavin"
+      person_id: "104945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Sergeant of Police"
+      performer: "Tony Azito"
+      person_id: "105837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate and Policeman"
+      performer: "Walter Caldwell"
+      person_id: "108967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate and Policeman"
+      performer: "Walter Niehenke"
+      person_id: "109230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabel"
+      performer: "Wendy Wolfe"
+      person_id: "109719"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "choreographer"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "direction"
+      role: "nysf technical director"
+      name: "Mervyn Haines Jr."
+      person_id: "78318"
+    - department: "direction"
+      role: "director"
+      name: "Wilford Leach"
+      person_id: "109861"
+    - department: "design"
+      role: "scenic designer"
+      name: "Bob Shaw"
+      person_id: "12147"
+    - department: "design"
+      role: "sound designer"
+      name: "Don Ketteler"
+      person_id: "24010"
+    - department: "design"
+      role: "hair designer"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "costume designer"
+      name: "Patricia McGourty"
+      person_id: "87050"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Joseph Papp"
+      person_id: "59906"
+  crew:
+    - role: "nysf production manager"
+      name: "Andrew Mihok"
+      person_id: "4766"
+    - role: "stage manager"
+      name: "Frank di Filia"
+      person_id: "36119"
+    - role: "assistant stage manager"
+      name: "Roy Alan"
+      person_id: "96477"
+    - role: "production stage manager"
+      name: "Zane Weiner"
+      person_id: "112519"
+  orchestra:
+    - instrument: "keyboard"
+      performer: "Allen Shawn"
+      person_id: "3816"
+      chair: null
+    - instrument: "trombone"
+      performer: "Keith Green"
+      person_id: "62980"
+      chair: null
+    - instrument: "flute"
+      performer: "Keith Underwood"
+      person_id: "63031"
+      chair: null
+    - instrument: "percussion"
+      performer: "Larry Spivack"
+      person_id: "64804"
+      chair: null
+    - instrument: "bass"
+      performer: "Michael Tomasula"
+      person_id: "79235"
+      chair: null
+    - instrument: "clarinet"
+      performer: "Richard Cohen"
+      person_id: "92606"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Ron Stinson"
+      person_id: "95694"
+      chair: null
+    - instrument: "bassoon"
+      performer: "Simeon Westbrooke"
+      person_id: "100267"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Pirates of Penzance"
+  url: "https://en.wikipedia.org/wiki/The_Pirates_of_Penzance"
+  pageid: 46667
+  match_score: 7
+  summary: "The Pirates of Penzance; or, The Slave of Duty is a comic opera in two acts, with music by Arthur Sullivan and libretto by W. S. Gilbert. Its official premiere was at the Fifth Avenue Theatre in New York City on 31 December 1879, where it was well received by both audiences and critics. Its London debut was on 3 April 1880, at the Opera Comique, where it ran for 363 performances.\nThe story concerns Frederic, who, having completed his 21st year, is released from his apprenticeship to a band of tender-hearted pirates. He meets the daughters of the incompetent Major-General Stanley, including Mabel, and the two young people fall instantly in love. Frederic learns, however, that he was born on 29 February, and so, technically, he has a birthday only once each leap year. His indenture specifies that he remain apprenticed to the pirates until his \"twenty-first birthday\", meaning that he must serve for another 63 years. Bound by his own sense of duty to honour his bond with the pirates, Frederic's only solace is that Mabel agrees to wait for him faithfully. The pirates' maid-of-all-work, Ruth, eventually reveals a fact that saves the day.\nThe Pirates of Penzance was the fifth Gilbert and …"
+  plot: "On the coast of Cornwall, during Queen Victoria's reign, Frederic celebrates the completion of his twenty-first year and the end of his apprenticeship to a gentlemanly band of pirates (\"Pour, oh pour the pirate sherry\"). The pirates' maid of all work, Ruth, appears and reveals that, as Frederic's nursemaid long ago, she made a mistake \"through being hard of hearing\": mishearing Frederic's father's instructions, she apprenticed him to a pirate, instead of to a ship's pilot (\"When Frederic was a little lad\").\nFrederic has never seen any woman other than Ruth, and he believes her to be beautiful. The pirates know better and suggest that Frederic take Ruth with him when he returns to civilisation. Frederic announces that, although it pains him, so strong is his sense of duty that, once free from his apprenticeship, he will be forced to devote himself to the pirates' extermination. He also points out that they are not successful pirates: since they are all orphans, they allow their prey to go free if they too are orphans. Frederic notes that word of this has got about, so captured ships' companies routinely claim to be orphans. Frederic invites the pirates to give up piracy and go with him, so that he need not destroy them, but the Pirate King says that, contrasted with respectability, piracy is comparatively honest (\"Oh! better far to live and die\"). The pirates depart, leaving Frederic and Ruth. Frederic sees a group of beautiful young girls approaching the pirate lair, and realises that Ruth misled him about her appearance (\"Oh false one! You have deceived me!\"). Sending Ruth away, Frederic hides before the girls arrive.\n\nThe girls burst exuberantly upon the secluded spot (\"Climbing over rocky mountain\"). Frederic reveals himself (\"Stop, ladies, pray!\"), startling them. He appeals to them to help him reform (\"Oh! is there not one maiden breast?\"). The girls are fascinated by him, but all reject him, except one: Mabel responds to his plea, chiding her sisters for their lack of charity (\"Oh sisters deaf to pity's name for shame!\"). She offers Frederic her pity (\"Poor wand'ring one\"), and the two quickly fall in love. The other girls discuss whether to eavesdrop or to leave the new couple alone (\"What ought we to do?\"), deciding to \"talk about the weather,\" although they steal glances at the affectionate couple (\"How beautifully blue the sky\").\nFrederic warns the young ladies that his old associates will soon return (\"Stay, we must not lose our senses\"), but before they can flee, the pirates arrive and capture the girls, intending to marry them (\"Here's a first rate opportunity\"). Mabel warns the pirates that the girls' father is a Major-General (\"Hold, monsters!\"), who soon arrives and introduces himself (\"I am the very model of a modern Major-General\"). He appeals to the pirates not to take his daughters, leaving him to face his old age alone. Having heard of the famous Pirates of Penzance, he pretends that he is an orphan to elicit their sympathy (\"Oh, men of dark and dismal fate\"). The soft-hearted pirates release the girls (\"Hail, Poetry!\"), making Major-General Stanley and his daughters honorary members of their band (\"Pray observe the magnanimity\").\n\nThe Major-General sits in a ruined chapel on his estate, surrounded by his daughters. His conscience is tortured by the lie that he told the pirates, and the girls attempt to console him (\"Oh dry the glist'ning tear\"). The Sergeant of Police and his corps arrive to announce their readiness to arrest the pirates (\"When the foeman bares his steel\"). The girls loudly express their admiration of the police for facing likely slaughter by fierce and merciless foes. The police are unnerved by this and leave reluctantly.\n\nLeft alone, Frederic, who is to lead the police, reflects on his opportunity to atone for a life of piracy (\"Now for the pirates' lair\"), at which point he encounters Ruth and the Pirate King. They have realised that Frederic's apprenticeship was worded so as to bind …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Pirates of Penzance
 
 *Revival musical · opened 08 January 1981 at the Uris Theatre, New York*
+
+## Summary
+
+The Pirates of Penzance; or, The Slave of Duty is a comic opera in two acts, with music by Arthur Sullivan and libretto by W. S. Gilbert. Its official premiere was at the Fifth Avenue Theatre in New York City on 31 December 1879, where it was well received by both audiences and critics. Its London debut was on 3 April 1880, at the Opera Comique, where it ran for 363 performances.
+The story concerns Frederic, who, having completed his 21st year, is released from his apprenticeship to a band of tender-hearted pirates. He meets the daughters of the incompetent Major-General Stanley, including Mabel, and the two young people fall instantly in love. Frederic learns, however, that he was born on 29 February, and so, technically, he has a birthday only once each leap year. His indenture specifies that he remain apprenticed to the pirates until his "twenty-first birthday", meaning that he must serve for another 63 years. Bound by his own sense of duty to honour his bond with the pirates, Frederic's only solace is that Mabel agrees to wait for him faithfully. The pirates' maid-of-all-work, Ruth, eventually reveals a fact that saves the day.
+The Pirates of Penzance was the fifth Gilbert and …
 
 ## Run
 
@@ -34,8 +415,14 @@ sources:
 | Previewed from | — |
 | Closed | 1982-11-28 |
 | Performances | 787 |
-| Theatre | Uris Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Uris Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,17 +432,44 @@ sources:
 | Frederic | Rex Smith |
 | Isabel | Wendy Wolfe |
 | Kate | Marcie Shaw |
-| Mabel | Karla DeVito, Linda Ronstadt |
+| Mabel | Karla DeVito |
+| Mabel | Linda Ronstadt |
 | Major-General Stanley | George Rose |
-| Major-General Stanley's Daughter | Bonnie Simmons, Maria Guida, Nancy Heikin, Robin Boudreau |
-| Performer | Laurie Beechman, Roy Alan |
-| Pirate and Policeman | "Skeeter" Ellis Williams, Brian Bullard, Daniel Marcus, Dean Badolato, G Eugene Moose, George Kmeck, Joe Pichette, Joseph Neal, Mark Beudert, Michael Edwin Willson, Ray Gill, Scott Burkholder, Tim Flavin, Walter Caldwell, Walter Niehenke |
+| Major-General Stanley's Daughter | Bonnie Simmons |
+| Major-General Stanley's Daughter | Maria Guida |
+| Major-General Stanley's Daughter | Nancy Heikin |
+| Major-General Stanley's Daughter | Robin Boudreau |
+| Performer | Laurie Beechman |
+| Performer | Roy Alan |
+| Pirate and Policeman | Tim Flavin |
+| Pirate and Policeman | Walter Caldwell |
+| Pirate and Policeman | Walter Niehenke |
+| Pirate and Policeman | Brian Bullard |
+| Pirate and Policeman | Daniel Marcus |
+| Pirate and Policeman | Dean Badolato |
+| Pirate and Policeman | "Skeeter" Ellis Williams |
+| Pirate and Policeman | G Eugene Moose |
+| Pirate and Policeman | George Kmeck |
+| Pirate and Policeman | Joe Pichette |
+| Pirate and Policeman | Joseph Neal |
+| Pirate and Policeman | Mark Beudert |
+| Pirate and Policeman | Michael Edwin Willson |
+| Pirate and Policeman | Ray Gill |
+| Pirate and Policeman | Scott Burkholder |
 | Ruth | Estelle Parsons |
 | Samuel | Stephen Hanan |
 | The Pirate King | Kevin Kline |
 | The Sergeant of Police | Tony Azito |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -125,16 +539,41 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre owner / operator | The Messrs Nederlander |
 | tympani | Bill Ruyle |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+On the coast of Cornwall, during Queen Victoria's reign, Frederic celebrates the completion of his twenty-first year and the end of his apprenticeship to a gentlemanly band of pirates ("Pour, oh pour the pirate sherry"). The pirates' maid of all work, Ruth, appears and reveals that, as Frederic's nursemaid long ago, she made a mistake "through being hard of hearing": mishearing Frederic's father's instructions, she apprenticed him to a pirate, instead of to a ship's pilot ("When Frederic was a little lad").
+Frederic has never seen any woman other than Ruth, and he believes her to be beautiful. The pirates know better and suggest that Frederic take Ruth with him when he returns to civilisation. Frederic announces that, although it pains him, so strong is his sense of duty that, once free from his apprenticeship, he will be forced to devote himself to the pirates' extermination. He also points out that they are not successful pirates: since they are all orphans, they allow their prey to go free if they too are orphans. Frederic notes that word of this has got about, so captured ships' companies routinely claim to be orphans. Frederic invites the pirates to give up piracy and go with him, so that he need not destroy them, but the Pirate King says that, contrasted with respectability, piracy is comparatively honest ("Oh! better far to live and die"). The pirates depart, leaving Frederic and Ruth. Frederic sees a group of beautiful young girls approaching the pirate lair, and realises that Ruth misled him about her appearance ("Oh false one! You have deceived me!"). Sending Ruth away, Frederic hides before the girls arrive.
+
+The girls burst exuberantly upon the secluded spot ("Climbing over rocky mountain"). Frederic reveals himself ("Stop, ladies, pray!"), startling them. He appeals to them to help him reform ("Oh! is there not one maiden breast?"). The girls are fascinated by him, but all reject him, except one: Mabel responds to his plea, chiding her sisters for their lack of charity ("Oh sisters deaf to pity's name for shame!"). She offers Frederic her pity ("Poor wand'ring one"), and the two quickly fall in love. The other girls discuss whether to eavesdrop or to leave the new couple alone ("What ought we to do?"), deciding to "talk about the weather," although they steal glances at the affectionate couple ("How beautifully blue the sky").
+Frederic warns the young ladies that his old associates will soon return ("Stay, we must not lose our senses"), but before they can flee, the pirates arrive and capture the girls, intending to marry them ("Here's a first rate opportunity"). Mabel warns the pirates that the girls' father is a Major-General ("Hold, monsters!"), who soon arrives and introduces himself ("I am the very model of a modern Major-General"). He appeals to the pirates not to take his daughters, leaving him to face his old age alone. Having heard of the famous Pirates of Penzance, he pretends that he is an orphan to elicit their sympathy ("Oh, men of dark and dismal fate"). The soft-hearted pirates release the girls ("Hail, Poetry!"), making Major-General Stanley and his daughters honorary members of their band ("Pray observe the magnanimity").
+
+The Major-General sits in a ruined chapel on his estate, surrounded by his daughters. His conscience is tortured by the lie that he told the pirates, and the girls attempt to console him ("Oh dry the glist'ning tear"). The Sergeant of Police and his corps arrive to announce their readiness to arrest the pirates ("When the foeman bares his steel"). The girls loudly express their admiration of the police for facing likely slaughter by fierce and merciless foes. The police are unnerved by this and leave reluctantly.
+
+Left alone, Frederic, who is to lead the police, reflects on his opportunity to atone for a life of piracy ("Now for the pirates' lair"), at which point he encounters Ruth and the Pirate King. They have realised that Frederic's apprenticeship was worded so as to bind …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Pirates of Penzance](https://en.wikipedia.org/wiki/The_Pirates_of_Penzance) (CC BY-SA).

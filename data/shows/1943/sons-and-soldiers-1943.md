@@ -1,25 +1,268 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320772"
 title: "Sons and Soldiers"
 slug: "sons-and-soldiers-1943"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1943-05-04"
-closing_date: "1943-05-22"
-preview_date: null
-performances: 22
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1943-05-04"
+  closing: "1943-05-22"
+counts:
+  previews: null
+  performances: 22
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1943-05-04"
+      end: "1943-05-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Catherine's Escort"
+      performer: "Albert Bergh"
+      person_id: "2020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dora Applegate"
+      performer: "Audrey Long"
+      person_id: "7629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lincoln Graves as a Child"
+      performer: "Bobbie Schenck"
+      person_id: "12228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mark Lowry"
+      performer: "Edward Forbes"
+      person_id: "27889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mailman"
+      performer: "Edward Nannary"
+      person_id: "28167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rebecca Tadlock"
+      performer: "Geraldine Fitzgerald"
+      person_id: "39981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew Tadlock"
+      performer: "Gregory Peck"
+      person_id: "41998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice"
+      performer: "Harriet Jackson"
+      person_id: "43558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Tadlock"
+      performer: "Herbert Rudley"
+      person_id: "46709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew Tadlock as a Child"
+      performer: "Jack Willett"
+      person_id: "50755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Salesman"
+      performer: "\"ii\" Jesse White"
+      person_id: "55136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dora Applegate as a Child"
+      performer: "Joan McSweeney"
+      person_id: "55981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matthew Graves"
+      performer: "Karl Malden"
+      person_id: "61916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernest Tadlock"
+      performer: "Kenneth Tobey"
+      person_id: "63461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lincoln Graves"
+      performer: "Leonard Sues"
+      person_id: "66463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Gillespie"
+      performer: "Martha Greenhouse"
+      person_id: "75093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor Carnrick"
+      performer: "Millard Mitchell"
+      person_id: "79956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carol"
+      performer: "Phyllis Hill"
+      person_id: "90053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anthony"
+      performer: "Roderick Maybee"
+      person_id: "95287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minister"
+      performer: "Roy Dana Tracy"
+      person_id: "96510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie"
+      performer: "Sara Lee Harris"
+      person_id: "98642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catherine Carnrick"
+      performer: "Stella Adler"
+      person_id: "101030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernest Tadlock as a Child"
+      performer: "Ted Donaldson"
+      person_id: "103196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Leverhook"
+      performer: "William Beach"
+      person_id: "110239"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Max Reinhardt"
+      person_id: "77388"
+    - department: "design"
+      role: "scenic designer"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Sons and Soldiers
@@ -34,8 +277,14 @@ sources:
 | Previewed from | — |
 | Closed | 1943-05-22 |
 | Performances | 22 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -66,7 +315,15 @@ sources:
 | The Salesman | "ii" Jesse White |
 | Victor Carnrick | Millard Mitchell |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,24 +337,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Norman Bel Geddes |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Irwin Shaw |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

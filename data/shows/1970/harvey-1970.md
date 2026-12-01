@@ -1,30 +1,223 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322111"
 title: "Harvey"
 slug: "harvey-1970"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1970-02-24"
-closing_date: "1970-05-02"
-preview_date: null
-performances: 79
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "ANTA Washington Square Theatre"
-  city: "New York"
-  id: "5387"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1970-02-24"
+  closing: "1970-05-02"
+counts:
+  previews: null
+  performances: 79
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "ANTA Washington Square Theatre"
+      city: "New York"
+      start: "1970-02-24"
+      end: "1970-05-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "M.D."
+      performer: "Alexander Clark"
+      person_id: "2597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lyman Sanderson"
+      performer: "Don Lamb"
+      person_id: "24017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ethel Chauvenet"
+      performer: "Dorothy Blackburn"
+      person_id: "24882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "E. J. Lofgren"
+      performer: "Dort Clark"
+      person_id: "25519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Veta Louise Simmons"
+      performer: "\"i\" Helen Hayes"
+      person_id: "45267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William R. Chumley, M.D."
+      performer: "Henderson Forsythe"
+      person_id: "45874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elwood P. Dowd"
+      performer: "James Stewart"
+      person_id: "52180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duane Wilson"
+      performer: "\"ii\" Jesse White"
+      person_id: "55136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lyman Sanderson, M.D."
+      performer: "Joe Ponazecki"
+      person_id: "56470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Omar Gaffney"
+      performer: "John C Becher"
+      person_id: "57013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myrtle Mae Simmons"
+      performer: "Marian Hailey"
+      person_id: "73206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth Kelly, R.N."
+      performer: "Mariclare Costello"
+      person_id: "73303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty Chumley"
+      performer: "Peggy Pope"
+      person_id: "88664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth Kelly"
+      performer: "Zoe Kamitses"
+      person_id: "112618"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "managing director"
+      name: "T Edward Hambleton"
+      person_id: "102772"
+    - department: "design"
+      role: "lighting designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "costume designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "Don Lamb"
+      person_id: "24017"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Harvey (play)"
+  url: "https://en.wikipedia.org/wiki/Harvey_%28play%29"
+  pageid: 1612502
+  match_score: 8
+  summary: "Harvey is a 1944 play by the American playwright Mary Chase, who received the Pulitzer Prize for Drama for the work in 1945. It has been adapted for film and television several times, most notably in a 1950 film starring James Stewart and Josephine Hull."
+  plot: "Elwood P. Dowd is an affable man who claims to have an unseen (and presumably imaginary) friend Harvey – whom Elwood describes as a six foot, three-and-one-half inch pookah (Chase uses the spelling p-o-o-k-a as noted especially by the character Wilson who is reading the definition from a dictionary on page 33 of Chase's playbook) resembling an anthropomorphic rabbit. Elwood introduces Harvey to everyone he meets. His social-climbing sister, Veta Simmons, increasingly finds his eccentric behavior embarrassing. She decides to have him committed to a sanitarium. When they arrive at the sanitarium, a comedy of errors ensues. When Veta confesses that she has seen Harvey too, the young Dr. Sanderson commits Veta instead of Elwood. But when the mistake comes out, the search is on for Elwood and his invisible companion.\nWhen Elwood shows up at the sanitarium looking for his lost friend Harvey, it seems that the mild-mannered Elwood has had a strange influence on the staff, including sanitarium director Dr. Chumley. Only just before Elwood is to be given an injection that will make him into a \"perfectly normal human being, and you know what bastards they are!\" (in the words of a taxi driver who has become involved in the proceedings) does Veta realize that she would rather have Elwood the same as he has always been – carefree and kind – even if it means living with Harvey."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Harvey
 
 *Revival play · opened 24 February 1970 at the ANTA Washington Square Theatre, New York*
+
+## Summary
+
+Harvey is a 1944 play by the American playwright Mary Chase, who received the Pulitzer Prize for Drama for the work in 1945. It has been adapted for film and television several times, most notably in a 1950 film starring James Stewart and Josephine Hull.
 
 ## Run
 
@@ -34,8 +227,14 @@ sources:
 | Previewed from | — |
 | Closed | 1970-05-02 |
 | Performances | 79 |
-| Theatre | ANTA Washington Square Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | ANTA Washington Square Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +255,15 @@ sources:
 | Veta Louise Simmons | "i" Helen Hayes |
 | William R. Chumley, M.D. | Henderson Forsythe |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,23 +292,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Don Lamb |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Mary Chase |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Elwood P. Dowd is an affable man who claims to have an unseen (and presumably imaginary) friend Harvey – whom Elwood describes as a six foot, three-and-one-half inch pookah (Chase uses the spelling p-o-o-k-a as noted especially by the character Wilson who is reading the definition from a dictionary on page 33 of Chase's playbook) resembling an anthropomorphic rabbit. Elwood introduces Harvey to everyone he meets. His social-climbing sister, Veta Simmons, increasingly finds his eccentric behavior embarrassing. She decides to have him committed to a sanitarium. When they arrive at the sanitarium, a comedy of errors ensues. When Veta confesses that she has seen Harvey too, the young Dr. Sanderson commits Veta instead of Elwood. But when the mistake comes out, the search is on for Elwood and his invisible companion.
+When Elwood shows up at the sanitarium looking for his lost friend Harvey, it seems that the mild-mannered Elwood has had a strange influence on the staff, including sanitarium director Dr. Chumley. Only just before Elwood is to be given an injection that will make him into a "perfectly normal human being, and you know what bastards they are!" (in the words of a taxi driver who has become involved in the proceedings) does Veta realize that she would rather have Elwood the same as he has always been – carefree and kind – even if it means living with Harvey.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Harvey (play)](https://en.wikipedia.org/wiki/Harvey_%28play%29) (CC BY-SA).

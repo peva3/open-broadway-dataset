@@ -1,30 +1,306 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311578"
 title: "The Suicide"
 slug: "the-suicide-1980"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1980-10-09"
-closing_date: "1980-11-30"
-preview_date: null
-performances: 60
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "ANTA Washington Square Theatre"
-  city: "New York"
-  id: "5387"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1980-10-09"
+  closing: "1980-11-30"
+counts:
+  previews: null
+  performances: 60
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "ANTA Washington Square Theatre"
+      city: "New York"
+      start: "1980-10-09"
+      end: "1980-11-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Maria Lukyanovna"
+      performer: "Angela Pietropinto"
+      person_id: "4982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margarita Ivanovna"
+      performer: "Carol Mayo Jenkins"
+      person_id: "14782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tretya"
+      performer: "Cheryl Giannini"
+      person_id: "17502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor Victorovich"
+      performer: "Chip Zien"
+      person_id: "17640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waldemar Arsenyevich Pugachov"
+      performer: "Christopher Loomis"
+      person_id: "18110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alexander Petrovich Kalabushkin"
+      performer: "Clarence Felder"
+      person_id: "18610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Boy"
+      performer: "David Patrick Kelly"
+      person_id: "22122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waldemar Arsenyevich Pugachov"
+      performer: "David Sabin"
+      person_id: "22242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Semyon Semyonovich Podsekalnikov"
+      performer: "Derek Jacobi"
+      person_id: "23121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vtoroy"
+      performer: "Derek Meader"
+      person_id: "23125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Serafima Ilyinishna"
+      performer: "Grayson Hall"
+      person_id: "41856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trety"
+      performer: "Jeff Zinn"
+      person_id: "54248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yegor Timofeevich"
+      performer: "John Christopher Jones"
+      person_id: "57120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aristarkh Dominikovich Grand-Skubik"
+      performer: "\"i\" John Heffernan"
+      person_id: "57688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vtoroy"
+      performer: "John Seeman"
+      person_id: "58528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cleopatra Maximovna"
+      performer: "Laura Esterman"
+      person_id: "64902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pervaya"
+      performer: "Leda Siskind"
+      person_id: "65540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Raisa Filippovna"
+      performer: "Mary Lou Rosato"
+      person_id: "76007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pervaya"
+      performer: "Polly Pen"
+      person_id: "90302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Semyon Semyonovich Podsekalnikov"
+      performer: "Russell Horton"
+      person_id: "96964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vtoraya"
+      performer: "Susan Edwards"
+      person_id: "102078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Yelpidy"
+      performer: "William Myers"
+      person_id: "111219"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Richard Weinstock"
+      person_id: "93251"
+    - department: "direction"
+      role: "director"
+      name: "Jonas Jurasas"
+      person_id: "59087"
+    - department: "design"
+      role: "lighting designer"
+      name: "F Mitchell Dana"
+      person_id: "33240"
+    - department: "design"
+      role: "poster designer"
+      name: "Gilbert Lesser"
+      person_id: "40487"
+    - department: "design"
+      role: "make-up designer"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "sound designer"
+      name: "Jack Shearing"
+      person_id: "50650"
+    - department: "design"
+      role: "scenic designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Bill Dyer"
+      person_id: "11111"
+    - role: "executive producer"
+      name: "James L Stewart"
+      person_id: "51773"
+    - role: "associate producer"
+      name: "Peter Neufeld"
+      person_id: "89354"
+  crew:
+    - role: "stage manager"
+      name: "Jim Woolley"
+      person_id: "55595"
+    - role: "production stage manager"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "assistant stage manager"
+      name: "Sarah Whitham"
+      person_id: "98824"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Suicide (play)"
+  url: "https://en.wikipedia.org/wiki/The_Suicide_%28play%29"
+  pageid: 10971011
+  match_score: 8
+  summary: "The Suicide is a 1928 play by the Russian playwright Nikolai Erdman. Its performance was proscribed during the Stalinist era and it was only produced in Russia several years after the death of its writer. Today it is regarded as one of the finest plays to have come out of Communist Russia."
+  plot: "A young, unemployed man, Semyon, believes the answer to his problems is to learn to play the tuba. However, his plan fails and he contemplates suicide. Because he is committing suicide he is able to write anything in his suicide letter without fear of reprisal from the government. His neighbour: Alexander Petrovich, decides to make money from Semyon's misery by selling space in his intended suicide note to several bidders. These bidders plan to use Semyon's suicide note to further and advertise their own individual causes. The Intelligentsia, represented by Aristarkh, is the first to approach him and is followed by others representing the Proletariat, the business world, the arts, etc."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Suicide
 
 *Original play · opened 09 October 1980 at the ANTA Washington Square Theatre, New York*
+
+## Summary
+
+The Suicide is a 1928 play by the Russian playwright Nikolai Erdman. Its performance was proscribed during the Stalinist era and it was only produced in Russia several years after the death of its writer. Today it is regarded as one of the finest plays to have come out of Communist Russia.
 
 ## Run
 
@@ -34,8 +310,14 @@ sources:
 | Previewed from | — |
 | Closed | 1980-11-30 |
 | Performances | 60 |
-| Theatre | ANTA Washington Square Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | ANTA Washington Square Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,19 +330,27 @@ sources:
 | Father Yelpidy | William Myers |
 | Margarita Ivanovna | Carol Mayo Jenkins |
 | Maria Lukyanovna | Angela Pietropinto |
-| Pervaya | Leda Siskind, Polly Pen |
+| Pervaya | Leda Siskind |
+| Pervaya | Polly Pen |
 | Raisa Filippovna | Mary Lou Rosato |
-| Semyon Semyonovich Podsekalnikov | Derek Jacobi, Russell Horton |
+| Semyon Semyonovich Podsekalnikov | Derek Jacobi |
+| Semyon Semyonovich Podsekalnikov | Russell Horton |
 | Serafima Ilyinishna | Grayson Hall |
 | Trety | Jeff Zinn |
 | Tretya | Cheryl Giannini |
 | Victor Victorovich | Chip Zien |
 | Vtoraya | Susan Edwards |
-| Vtoroy | Derek Meader, John Seeman |
-| Waldemar Arsenyevich Pugachov | Christopher Loomis, David Sabin |
+| Vtoroy | Derek Meader |
+| Vtoroy | John Seeman |
+| Waldemar Arsenyevich Pugachov | Christopher Loomis |
+| Waldemar Arsenyevich Pugachov | David Sabin |
 | Yegor Timofeevich | John Christopher Jones |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -107,6 +397,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Peter Lawrence |
 | stage manager | Jim Woolley |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -117,17 +411,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Peter Cunningham |
 | technical coordinator | Arthur Siccardi |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A young, unemployed man, Semyon, believes the answer to his problems is to learn to play the tuba. However, his plan fails and he contemplates suicide. Because he is committing suicide he is able to write anything in his suicide letter without fear of reprisal from the government. His neighbour: Alexander Petrovich, decides to make money from Semyon's misery by selling space in his intended suicide note to several bidders. These bidders plan to use Semyon's suicide note to further and advertise their own individual causes. The Intelligentsia, represented by Aristarkh, is the first to approach him and is followed by others representing the Proletariat, the business world, the arts, etc.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Suicide (play)](https://en.wikipedia.org/wiki/The_Suicide_%28play%29) (CC BY-SA).

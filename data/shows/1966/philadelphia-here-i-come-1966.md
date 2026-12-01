@@ -1,30 +1,250 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321544"
 title: "Philadelphia, Here I Come!"
 slug: "philadelphia-here-i-come-1966"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1966-02-16"
-closing_date: "1966-10-01"
-preview_date: null
-performances: 326
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hayes Theatre"
-  city: "New York"
-  id: "5236"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1966-02-16"
+  closing: "1966-10-01"
+counts:
+  previews: null
+  performances: 326
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hayes Theatre"
+      city: "New York"
+      start: "1966-02-16"
+      end: "1966-10-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Gareth O'Donnell in Public"
+      performer: "David Haviland"
+      person_id: "21828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom"
+      performer: "Dermot McNamara"
+      person_id: "23147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gareth O'Donnell in Private"
+      performer: "Donal Donnelly"
+      person_id: "24155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Canon Mick O'Byrne"
+      performer: "Donald Marye"
+      person_id: "24321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "S. B. O'Donnell"
+      performer: "Eamon Kelly"
+      person_id: "26338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Eamon Morrissey"
+      person_id: "26340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madge"
+      performer: "Grace Carney"
+      person_id: "41436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Burton"
+      performer: "John Cecil Holm"
+      person_id: "57104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Master Boyle"
+      performer: "Joseph Boland"
+      person_id: "59432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Doogan"
+      performer: "Joseph Hill"
+      person_id: "59672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Con Sweeney"
+      performer: "Joseph Warren"
+      person_id: "60087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate Doogan"
+      performer: "Lanna Saunders"
+      person_id: "64601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate Doogan"
+      performer: "Lesley Hunt"
+      person_id: "66623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madge"
+      performer: "Mairin D O'Sullivan"
+      person_id: "71708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lizzy Sweeney"
+      performer: "Mavis Villiers"
+      person_id: "77283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gareth O'Donnell in Public"
+      performer: "Patrick Bedford"
+      person_id: "87146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ned"
+      performer: "Thomas Connolly"
+      person_id: "104403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Doogan"
+      performer: "William Griffis"
+      person_id: "110713"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Hilton Edwards"
+      person_id: "47075"
+    - department: "design"
+      role: "scenic designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (by arrangement with)"
+      name: "Michael White"
+      person_id: "79289"
+  crew:
+    - role: "stage manager"
+      name: "Joseph Hill"
+      person_id: "59672"
+    - role: "production stage manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Philadelphia, Here I Come!"
+  url: "https://en.wikipedia.org/wiki/Philadelphia%2C_Here_I_Come%21"
+  pageid: 2336349
+  match_score: 6
+  summary: "Philadelphia, Here I Come! is a 1964 play by Irish dramatist Brian Friel. Set in the fictional town of Ballybeg, County Donegal, the play launched Friel onto the international stage. The play was first staged at the Gaiety Theatre, Dublin on September 28, 1964.\nIn 1966, in the United States, it ran for 326 performances, and received several Tony Award nominations, including for Best Play and Best Director. The play has since been produced and performed numerous times throughout the years."
+  plot: "Philadelphia, Here I Come! centres on Gareth (Gar) O'Donnell's move to America, specifically Philadelphia. The play takes place on the night before and morning of Gar's departure to America. Gar is portrayed by two characters, Gar Public (\"the Gar that people see, talk to, talk about\") and Gar Private (\"the unseen man, the man within, the conscience\"). Gareth lives with his father, S. B. O'Donnell (\"a responsible, respectable citizen\") with whom he has never connected. Gar works for his father in his shop and their relationship is no different from that of Boss and Employee. Private often makes fun of S.B. calling him \"Screwballs\" and parodying his nightly routine as a fashion show.\nEssentially, this play is a tragicomedy. It contains many comical scenes, especially the scene with Lizzy Sweeney, Gar's aunt, in which Gar decides to go to America.  Despite the fact that Gar seems to have a relationship with his father no different from that of Boss and Employee, there are indications that there is love between them. In episode 1, Madge says \"It must have been near daybreak when he (SB O'Donnell) got to sleep last night. I could hear the bed creaking.\"  Other indications that SB is secretly devastated by his son's imminent departure, include his remembrance of Gar in a sailor suit proudly declaring he need not go to school, he'll work in his father's shop – a memory of an event that may not have happened, and the scene when he pretends to read the paper, but fails to notice that it has been upside-down.\nGar's reasons for going to America (he wanted to prove to Aunt Lizzie that he was not \"cold like the O'Donnells\"), along with his secret love for his uncommunicative father, and their desperate final, pathetic attempts to communicate make this play quite tragic.\nAll of the action in this play takes place within a period of a few hours on the evening of Gar's departure, but it also includes flashbacks to Gar's relationship with local girl Kate Doogan, and the visit from his Aunt Lizzie.\n\nI've stuck around this hole far too long. I'm telling you, it's a bloody quagmire, a backwater, a dead-end! And everybody in it goes crazy sooner or later! Everybody!"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Philadelphia, Here I Come!
 
 *Original play · opened 16 February 1966 at the Hayes Theatre, New York*
+
+## Summary
+
+Philadelphia, Here I Come! is a 1964 play by Irish dramatist Brian Friel. Set in the fictional town of Ballybeg, County Donegal, the play launched Friel onto the international stage. The play was first staged at the Gaiety Theatre, Dublin on September 28, 1964.
+In 1966, in the United States, it ran for 326 performances, and received several Tony Award nominations, including for Best Play and Best Director. The play has since been produced and performed numerous times throughout the years.
 
 ## Run
 
@@ -34,8 +254,14 @@ sources:
 | Previewed from | — |
 | Closed | 1966-10-01 |
 | Performances | 326 |
-| Theatre | Hayes Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hayes Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,18 +271,30 @@ sources:
 | Canon Mick O'Byrne | Donald Marye |
 | Con Sweeney | Joseph Warren |
 | Gareth O'Donnell in Private | Donal Donnelly |
-| Gareth O'Donnell in Public | David Haviland, Patrick Bedford |
+| Gareth O'Donnell in Public | David Haviland |
+| Gareth O'Donnell in Public | Patrick Bedford |
 | Joe | Eamon Morrissey |
-| Kate Doogan | Lanna Saunders, Lesley Hunt |
+| Kate Doogan | Lanna Saunders |
+| Kate Doogan | Lesley Hunt |
 | Lizzy Sweeney | Mavis Villiers |
-| Madge | Grace Carney, Mairin D O'Sullivan |
+| Madge | Grace Carney |
+| Madge | Mairin D O'Sullivan |
 | Master Boyle | Joseph Boland |
 | Ned | Thomas Connolly |
 | S. B. O'Donnell | Eamon Kelly |
-| Senator Doogan | Joseph Hill, William Griffis |
+| Senator Doogan | William Griffis |
+| Senator Doogan | Joseph Hill |
 | Tom | Dermot McNamara |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,23 +324,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Mitchell Erickson |
 | stage manager | Joseph Hill |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Brian Friel |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Philadelphia, Here I Come! centres on Gareth (Gar) O'Donnell's move to America, specifically Philadelphia. The play takes place on the night before and morning of Gar's departure to America. Gar is portrayed by two characters, Gar Public ("the Gar that people see, talk to, talk about") and Gar Private ("the unseen man, the man within, the conscience"). Gareth lives with his father, S. B. O'Donnell ("a responsible, respectable citizen") with whom he has never connected. Gar works for his father in his shop and their relationship is no different from that of Boss and Employee. Private often makes fun of S.B. calling him "Screwballs" and parodying his nightly routine as a fashion show.
+Essentially, this play is a tragicomedy. It contains many comical scenes, especially the scene with Lizzy Sweeney, Gar's aunt, in which Gar decides to go to America.  Despite the fact that Gar seems to have a relationship with his father no different from that of Boss and Employee, there are indications that there is love between them. In episode 1, Madge says "It must have been near daybreak when he (SB O'Donnell) got to sleep last night. I could hear the bed creaking."  Other indications that SB is secretly devastated by his son's imminent departure, include his remembrance of Gar in a sailor suit proudly declaring he need not go to school, he'll work in his father's shop – a memory of an event that may not have happened, and the scene when he pretends to read the paper, but fails to notice that it has been upside-down.
+Gar's reasons for going to America (he wanted to prove to Aunt Lizzie that he was not "cold like the O'Donnells"), along with his secret love for his uncommunicative father, and their desperate final, pathetic attempts to communicate make this play quite tragic.
+All of the action in this play takes place within a period of a few hours on the evening of Gar's departure, but it also includes flashbacks to Gar's relationship with local girl Kate Doogan, and the visit from his Aunt Lizzie.
+
+I've stuck around this hole far too long. I'm telling you, it's a bloody quagmire, a backwater, a dead-end! And everybody in it goes crazy sooner or later! Everybody!
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Philadelphia, Here I Come!](https://en.wikipedia.org/wiki/Philadelphia%2C_Here_I_Come%21) (CC BY-SA).

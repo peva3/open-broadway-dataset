@@ -1,30 +1,208 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322756"
 title: "The Big Knife"
 slug: "the-big-knife-1949"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1949-02-24"
-closing_date: "1949-05-28"
-preview_date: null
-performances: 109
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "National Theatre"
-  city: "New York"
-  id: "7050"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1949-02-24"
+  closing: "1949-05-28"
+counts:
+  previews: null
+  performances: 109
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1949-02-24"
+      end: "1949-05-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Russell"
+      performer: "Frank Wilson"
+      person_id: "36095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcus Hoff"
+      performer: "J Edward Bromberg"
+      person_id: "49387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dixie Evans"
+      performer: "Joan McCracken"
+      person_id: "55980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlies Castle"
+      performer: "John Garfield"
+      person_id: "57526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Frary"
+      performer: "John McKee"
+      person_id: "58121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patty Benedict"
+      performer: "Leona Powers"
+      person_id: "66323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Connie Bliss"
+      performer: "Mary Patton"
+      person_id: "76167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marion Castle"
+      performer: "Nancy Kelly"
+      person_id: "83513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Smiley Coy"
+      performer: "Paul McGrath"
+      person_id: "87832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nat Danziger"
+      performer: "Reinhold Schünzel"
+      person_id: "92090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hank Teagle"
+      performer: "Theodore Newton"
+      person_id: "104174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buddy Bliss"
+      performer: "William Terry"
+      person_id: "111592"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Lee Strasberg"
+      person_id: "65741"
+    - department: "design"
+      role: "scenic designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "costume designer"
+      name: "Lucille Little"
+      person_id: "69912"
+  producers:
+    - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+  crew:
+    - role: "stage manager"
+      name: "Amby Costello"
+      person_id: "4240"
+    - role: "assistant stage manager"
+      name: "James Noble"
+      person_id: "51975"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Big Knife (play)"
+  url: "https://en.wikipedia.org/wiki/The_Big_Knife_%28play%29"
+  pageid: 44726308
+  match_score: 13
+  summary: "The Big Knife is an American play by Clifford Odets. The original production was directed by Lee Strasberg, who had worked with Odets at the Group Theatre, and starring fellow Group Theatre alumnus John Garfield. The play debuted at Broadway's National Theatre on 24 February 1949 before closing on May 28 after 109 performances. The Big Knife marked the return of Odets to Broadway after a six-year hiatus in which he toiled in Hollywood as a screenwriter and motion picture director. The play concerns the disillusionment of a movie star with Hollywood's studio system and disgust with himself, as he has lost his idealism in the pursuit of success."
+  plot: "Garfield played major movie star Charlie Castle, whose idealistic wife Marion has left him. She has warned him not to sign a new contract with studio boss Marcus Hoff, or she will not return to him. Hoff has covered up a fatal hit-and-run committed by Castle, and he threatens Castle with the revelation of his secret if he does not sign the contract. Castle signs the contract, but subsequently commits suicide with the knowledge that he can never reclaim his lost idealism that he had sacrificed for success."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Big Knife
 
 *Original play · opened 24 February 1949 at the National Theatre, New York*
+
+## Summary
+
+The Big Knife is an American play by Clifford Odets. The original production was directed by Lee Strasberg, who had worked with Odets at the Group Theatre, and starring fellow Group Theatre alumnus John Garfield. The play debuted at Broadway's National Theatre on 24 February 1949 before closing on May 28 after 109 performances. The Big Knife marked the return of Odets to Broadway after a six-year hiatus in which he toiled in Hollywood as a screenwriter and motion picture director. The play concerns the disillusionment of a movie star with Hollywood's studio system and disgust with himself, as he has lost his idealism in the pursuit of success.
 
 ## Run
 
@@ -34,8 +212,14 @@ sources:
 | Previewed from | — |
 | Closed | 1949-05-28 |
 | Performances | 109 |
-| Theatre | National Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | National Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -54,7 +238,15 @@ sources:
 | Russell | Frank Wilson |
 | Smiley Coy | Paul McGrath |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,6 +275,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | James Noble |
 | stage manager | Amby Costello |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -91,17 +287,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Clifford Odets |
 | production supervisor | Forrest C Haring |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Garfield played major movie star Charlie Castle, whose idealistic wife Marion has left him. She has warned him not to sign a new contract with studio boss Marcus Hoff, or she will not return to him. Hoff has covered up a fatal hit-and-run committed by Castle, and he threatens Castle with the revelation of his secret if he does not sign the contract. Castle signs the contract, but subsequently commits suicide with the knowledge that he can never reclaim his lost idealism that he had sacrificed for success.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Big Knife (play)](https://en.wikipedia.org/wiki/The_Big_Knife_%28play%29) (CC BY-SA).

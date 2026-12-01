@@ -1,25 +1,429 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318420"
 title: "Jarnegan"
 slug: "jarnegan-1928"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1928-09-24"
-closing_date: null
-preview_date: null
-performances: 136
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-09-24"
+  closing: null
+counts:
+  previews: null
+  performances: 136
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "1928-09-24"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Nurse"
+      performer: "Angela Raigh"
+      person_id: "4984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Velma"
+      performer: "Beatrice Kay"
+      person_id: "8815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Betty James"
+      person_id: "10651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Betty Jordan"
+      person_id: "10668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Claudia Delys"
+      person_id: "18837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally"
+      performer: "Dennie Moore"
+      person_id: "22993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Dorothy Young"
+      person_id: "25505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Eddie Court"
+      person_id: "26713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cherry Lindal"
+      performer: "Edith Arnold"
+      person_id: "26995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Eleanor Cabot"
+      person_id: "28998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Elmer Berlab"
+      person_id: "30144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Frank Ross"
+      person_id: "35908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Frederick Rudin"
+      person_id: "37035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Guido Alexander"
+      person_id: "42147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Harry Schaefer"
+      person_id: "44374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Helen Nafe"
+      person_id: "45480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patsy Brady"
+      performer: "Henry O'Neill"
+      person_id: "46305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nathan Leedman"
+      performer: "Hooper L Atchley"
+      person_id: "47220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herb"
+      performer: "Jack Klendon"
+      person_id: "50387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Jack Reiger"
+      person_id: "50596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy Fallon"
+      performer: "James H Bell"
+      person_id: "51590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacob Isaacs"
+      performer: "James R Waters"
+      person_id: "52057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daisy Carol"
+      performer: "Joan Bennett"
+      person_id: "55826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Lillian Gibson"
+      person_id: "67379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Lionel Stander"
+      person_id: "67936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Louise Dear"
+      person_id: "69412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Lucy Dietz"
+      person_id: "70013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Crossman"
+      performer: "Mabel Allyn"
+      person_id: "70913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorothy Chester"
+      performer: "Margaret Mower"
+      person_id: "72587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Marian Martin"
+      person_id: "73224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Maynard Holmes"
+      person_id: "77861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Mindelle D'Or"
+      person_id: "80223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Moss Fleisig"
+      person_id: "81984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Peggy Blair"
+      person_id: "88488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Polly Peyton"
+      person_id: "90303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Ralph Willard"
+      person_id: "91228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Renee Shepard"
+      person_id: "92229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Jarnegan"
+      performer: "Richard Bennett"
+      person_id: "92518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Robert B Nelson"
+      person_id: "93717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Bernard"
+      performer: "Robert Cain"
+      person_id: "93842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Toren"
+      performer: "Ruthelma Stevens"
+      person_id: "97508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "SK Benyon"
+      person_id: "97702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Samuel Levine"
+      person_id: "98377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Velma Forrest"
+      person_id: "106786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at Leedman's Party"
+      performer: "Violet Gray"
+      person_id: "107654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Watchman"
+      performer: "Walter Plinge"
+      person_id: "109260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pauline Clare"
+      performer: "Wynne Gibson"
+      person_id: "112171"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Richard Bennett"
+      person_id: "92518"
+  producers:
+    - role: "producer"
+      name: "Paul Streger"
+      person_id: "88032"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Jarnegan
@@ -34,8 +438,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 136 |
-| Theatre | Longacre Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,7 +457,34 @@ sources:
 | Dancer | Lillian Gibson |
 | Dorothy Chester | Margaret Mower |
 | Edward Bernard | Robert Cain |
-| Guest at Leedman's Party | Betty James, Claudia Delys, Dorothy Young, Eddie Court, Eleanor Cabot, Elmer Berlab, Frank Ross, Frederick Rudin, Guido Alexander, Harry Schaefer, Helen Nafe, Jack Reiger, Lionel Stander, Louise Dear, Lucy Dietz, Marian Martin, Maynard Holmes, Mindelle D'Or, Moss Fleisig, Peggy Blair, Polly Peyton, Ralph Willard, Renee Shepard, Robert B Nelson, SK Benyon, Samuel Levine, Velma Forrest, Violet Gray |
+| Guest at Leedman's Party | Betty James |
+| Guest at Leedman's Party | Velma Forrest |
+| Guest at Leedman's Party | Violet Gray |
+| Guest at Leedman's Party | Claudia Delys |
+| Guest at Leedman's Party | Dorothy Young |
+| Guest at Leedman's Party | Eddie Court |
+| Guest at Leedman's Party | Eleanor Cabot |
+| Guest at Leedman's Party | Elmer Berlab |
+| Guest at Leedman's Party | Frank Ross |
+| Guest at Leedman's Party | Frederick Rudin |
+| Guest at Leedman's Party | Guido Alexander |
+| Guest at Leedman's Party | Harry Schaefer |
+| Guest at Leedman's Party | Helen Nafe |
+| Guest at Leedman's Party | Jack Reiger |
+| Guest at Leedman's Party | Lionel Stander |
+| Guest at Leedman's Party | Louise Dear |
+| Guest at Leedman's Party | Lucy Dietz |
+| Guest at Leedman's Party | Marian Martin |
+| Guest at Leedman's Party | Maynard Holmes |
+| Guest at Leedman's Party | Mindelle D'Or |
+| Guest at Leedman's Party | Moss Fleisig |
+| Guest at Leedman's Party | Peggy Blair |
+| Guest at Leedman's Party | Polly Peyton |
+| Guest at Leedman's Party | Ralph Willard |
+| Guest at Leedman's Party | Renee Shepard |
+| Guest at Leedman's Party | Robert B Nelson |
+| Guest at Leedman's Party | SK Benyon |
+| Guest at Leedman's Party | Samuel Levine |
 | Herb | Jack Klendon |
 | Jack Jarnegan | Richard Bennett |
 | Jacob Isaacs | James R Waters |
@@ -62,7 +499,15 @@ sources:
 | Velma | Beatrice Kay |
 | Watchman | Walter Plinge |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -70,11 +515,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Richard Bennett |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Paul Streger |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -82,19 +539,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Garrett Fort |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,26 +1,292 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2435"
 title: "What's Up"
 slug: "what-s-up-1943"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1943-11-11"
-closing_date: "1944-01-04"
-preview_date: null
-performances: 63
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "National Theatre"
-  city: "Washington"
-  id: "5259"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1943-11-11"
+  closing: "1944-01-04"
+counts:
+  previews: null
+  performances: 63
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "National Theatre"
+        city: "Washington"
+        start: "1943-11-11"
+        end: "1944-01-04"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Harriet Spinner"
+      performer: "Claire Meade"
+      person_id: "18390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Lt. Ed. Anderson"
+      performer: "Don Weissmuller"
+      person_id: "24138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "Frank Kreig"
+      person_id: "35645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virginia Miller"
+      performer: "Gloria Warren"
+      person_id: "41155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judy"
+      performer: "Helen Wenzel"
+      person_id: "45691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pamela"
+      performer: "Honey Murray"
+      person_id: "47204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sgt. Henry Wagner"
+      performer: "Jack Baker"
+      person_id: "50059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rawa of Tanglinia"
+      performer: "Jimmy Savo"
+      person_id: "55699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sgt. Moroney"
+      performer: "Johnny Morgan"
+      person_id: "58960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sgt. Jimmy Stevenson"
+      performer: "Kenneth Buffett"
+      person_id: "63299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sgt. Willie Klink"
+      performer: "Larry Douglas"
+      person_id: "64682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret"
+      performer: "Lynn Gardner"
+      person_id: "70435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "May"
+      performer: "Marjorie Beecher"
+      person_id: "74319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jayne"
+      performer: "Mary Roche"
+      person_id: "76219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eleanor"
+      performer: "Mitzi Perry"
+      person_id: "81240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan"
+      performer: "Pat Marshall"
+      person_id: "86826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jennifer"
+      performer: "Phyllis Hill"
+      person_id: "90053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Lt. Murray Bacchus"
+      performer: "Robert Bay"
+      person_id: "93748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Robert Lindsay"
+      performer: "Rodney McLennan"
+      person_id: "95315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha"
+      performer: "Sara Macon"
+      person_id: "98646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise"
+      performer: "Sondra Barrett"
+      person_id: "100511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sgt. Dick Benham"
+      performer: "William Tabbert"
+      person_id: "111581"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Bobby Tucker"
+      person_id: "12346"
+    - department: "music"
+      role: "composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "music"
+      role: "orchestrator"
+      name: "Van Cleave"
+      person_id: "106666"
+    - department: "music"
+      role: "musical director"
+      name: "Will Irwin"
+      person_id: "109984"
+    - department: "direction"
+      role: "director"
+      name: "George Balanchine"
+      person_id: "38332"
+    - department: "direction"
+      role: "director (book direction)"
+      name: "Robert H Gordon"
+      person_id: "94187"
+    - department: "design"
+      role: "lighting designer"
+      name: "Al Alloy"
+      person_id: "1532"
+    - department: "design"
+      role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "costume designer"
+      name: "Grace Houston"
+      person_id: "41564"
+  producers:
+    - role: "producer"
+      name: "Mark Warnow"
+      person_id: "74835"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # What's Up
@@ -35,8 +301,18 @@ sources:
 | Previewed from | — |
 | Closed | 1944-01-04 |
 | Performances | 63 |
-| Theatre | National Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| National Theatre | Washington | 1943-11-11 | 1944-01-04 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -65,7 +341,11 @@ sources:
 | Susan | Pat Marshall |
 | Virginia Miller | Gloria Warren |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -98,25 +378,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Mark Warnow |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Arthur Pierson |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Listed theatre is in Washington, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,244 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317491"
 title: "Richelieu"
 slug: "richelieu-1929"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1929-12-26"
-closing_date: null
-preview_date: null
-performances: 88
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hampden's Theatre"
-  city: "New York"
-  id: "7513"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-12-26"
+  closing: null
+counts:
+  previews: null
+  performances: 88
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hampden's Theatre"
+      city: "New York"
+      start: "1929-12-26"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Huguet"
+      performer: "C Norman Hammond"
+      person_id: "13808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marion De Lorme"
+      performer: "Caroline Meade"
+      person_id: "14935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph"
+      performer: "Cecil Yapp"
+      person_id: "15632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francois"
+      performer: "Charles McCarthy"
+      person_id: "16716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Gamester"
+      performer: "Clark Hundley"
+      person_id: "18714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis XIII"
+      performer: "Dallas Anderson"
+      person_id: "20553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Secretary of State"
+      performer: "Edwin Cushman"
+      person_id: "28462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chevalier De Mauprat"
+      performer: "Ernest Rowan"
+      person_id: "31572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Secretary of State"
+      performer: "Franklin Salisbury"
+      person_id: "36197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Secretary of State"
+      performer: "Gage Bennett"
+      person_id: "37495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sieur De Beringhen"
+      performer: "Gordon Hart"
+      person_id: "41290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Guard"
+      performer: "Harold Williams"
+      person_id: "43480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julie De Mortimer"
+      performer: "Ingeborg Torrup"
+      person_id: "48288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gaston"
+      performer: "Louis Polan"
+      person_id: "69227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count De Baradas"
+      performer: "Moffat Johnston"
+      person_id: "81463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duran"
+      performer: "Robert C Schnitzer"
+      person_id: "93837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clermont"
+      performer: "S Thomas Gomez"
+      person_id: "97680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Guard"
+      performer: "Stephen Irving"
+      person_id: "101295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cardinal Richelieu"
+      performer: "Walter Hampden"
+      person_id: "109095"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Walter Hampden"
+      person_id: "109095"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Richelieu (play)"
+  url: "https://en.wikipedia.org/wiki/Richelieu_%28play%29"
+  pageid: 34432776
+  match_score: 8
+  summary: "Richelieu; Or the Conspiracy (generally shortened to Richelieu) is an 1839 historical play by the British writer Edward Bulwer-Lytton. It portrays the life of the Seventeenth Century French statesman Cardinal Richelieu. It premiered at the Theatre Royal, Covent Garden on 7 March 1839. The original cast featured William Macready as Richelieu, Edward William Elton as Louis XIII, James Prescott Warde as Baradas, Frederick Vining as Sieur De Beringhen, Samuel Phelps as Joseph, George John Bennett as Huguet, Henry Howe as Francois and Helena Faucit as Julie De Mortemar.\nThe play has become best known for its line \"The pen is mightier than the sword\", spoken by the Cardinal in Act II, Scene II."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Richelieu
 
 *Revival play · opened 26 December 1929 at the Hampden's Theatre, New York*
+
+## Summary
+
+Richelieu; Or the Conspiracy (generally shortened to Richelieu) is an 1839 historical play by the British writer Edward Bulwer-Lytton. It portrays the life of the Seventeenth Century French statesman Cardinal Richelieu. It premiered at the Theatre Royal, Covent Garden on 7 March 1839. The original cast featured William Macready as Richelieu, Edward William Elton as Louis XIII, James Prescott Warde as Baradas, Frederick Vining as Sieur De Beringhen, Samuel Phelps as Joseph, George John Bennett as Huguet, Henry Howe as Francois and Helena Faucit as Julie De Mortemar.
+The play has become best known for its line "The pen is mightier than the sword", spoken by the Cardinal in Act II, Scene II.
 
 ## Run
 
@@ -34,8 +248,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 88 |
-| Theatre | Hampden's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hampden's Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -61,7 +281,15 @@ sources:
 | Sieur De Beringhen | Gordon Hart |
 | Third Secretary of State | Franklin Salisbury |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -69,25 +297,59 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Walter Hampden |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Edward Bulwer-Lytton |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Richelieu (play)](https://en.wikipedia.org/wiki/Richelieu_%28play%29) (CC BY-SA).

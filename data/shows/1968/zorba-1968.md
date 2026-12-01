@@ -1,30 +1,471 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-8004"
 title: "Zorba"
 slug: "zorba-1968"
+aliases:
+  - "Sorbas (German title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1968-11-16"
-closing_date: "1969-08-09"
-preview_date: null
-performances: 305
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Imperial Theatre"
-  city: "New York"
-  id: "5042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1968-11-16"
+  closing: "1969-08-09"
+counts:
+  previews: null
+  performances: 305
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Imperial Theatre (Broadway)"
+      city: "New York"
+      start: "1968-11-16"
+      end: "1969-08-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mimiko"
+      performer: "Al De Sio"
+      person_id: "1559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kanakis"
+      performer: "Al Hafid"
+      person_id: "1596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alexis"
+      performer: "Alex Petrides"
+      person_id: "2533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marina"
+      performer: "Alicia Helen Markarian"
+      person_id: "3529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Konstantinos"
+      performer: "Angelo Saridis"
+      person_id: "5032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Anna Maria Fanizzi"
+      person_id: "5626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antonis"
+      performer: "Anthony Marciona"
+      person_id: "6211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carlos Gorbea"
+      person_id: "14511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Widow"
+      performer: "Carmen Alvarez"
+      person_id: "14601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aristos"
+      performer: "Charles Kalan"
+      person_id: "16549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irini"
+      performer: "Connie Burnett"
+      person_id: "19435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable"
+      performer: "David Wilder"
+      person_id: "22420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zacharias"
+      performer: "Edward Nolfi"
+      person_id: "28175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Zacharia"
+      performer: "Gerard Russak"
+      person_id: "40047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fivos"
+      performer: "Gerrit de Beer"
+      person_id: "40093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zorba"
+      performer: "Herschel Bernardi"
+      person_id: "46890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manolakas"
+      performer: "James Luisi"
+      person_id: "51828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belly Dancer"
+      performer: "Jemela Omar"
+      person_id: "54385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kyriakos"
+      performer: "Jerry Sappir"
+      person_id: "55016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Niko"
+      performer: "John Cunningham"
+      person_id: "57197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgi"
+      performer: "Johnny La Motta"
+      person_id: "58944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Konstandi"
+      performer: "Joseph Alfasa"
+      person_id: "59383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meropi"
+      performer: "Juliette Durand"
+      person_id: "61300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Efterpi"
+      performer: "Lee Hooper"
+      person_id: "65631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thanos"
+      performer: "Lewis Gundunas"
+      person_id: "67023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leader"
+      performer: "Lorraine Serabian"
+      person_id: "68760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chyristo"
+      performer: "Louis Garcia"
+      person_id: "69085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Loukas"
+      performer: "Loukas Skipitaris"
+      person_id: "69672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Hortense"
+      performer: "Maria Karnilova"
+      person_id: "73099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sophia"
+      performer: "Marsha Tamaroff"
+      person_id: "74959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vasilis"
+      performer: "Martin Meyers"
+      person_id: "75319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aliki"
+      performer: "Miriam Welch"
+      person_id: "80452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Panayotis"
+      performer: "Nat Horne"
+      person_id: "83725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Despo"
+      performer: "Nina Dova"
+      person_id: "84918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mavrodani"
+      performer: "Paul Michael"
+      person_id: "87844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Athena"
+      performer: "Peggy Cooper"
+      person_id: "88516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pavli"
+      performer: "Richard Dmitri"
+      person_id: "92665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katapolis"
+      performer: "Richard Nieves"
+      person_id: "93009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Man"
+      performer: "Robert Bernard"
+      person_id: "93766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tasso"
+      performer: "Susan Marciona"
+      person_id: "102142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tasso"
+      performer: "Suzan Marciona"
+      person_id: "102290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Terry Violino"
+      person_id: "103590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grigoris"
+      performer: "Wayne Boyd"
+      person_id: "109588"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Dorothea Freitag"
+      person_id: "24805"
+    - department: "music"
+      role: "lyricist"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "music"
+      role: "musical director"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "composer"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "direction"
+      role: "director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "choreographer"
+      name: "Ronald Field"
+      person_id: "95752"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Tom Rolla"
+      person_id: "105588"
+    - department: "design"
+      role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "hair designer"
+      name: "D Rusty Bonaccorso"
+      person_id: "20367"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "make-up designer"
+      name: "Dick Smith"
+      person_id: "23525"
+    - department: "design"
+      role: "costume designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Pilbrow"
+      person_id: "93041"
+  producers: []
+  crew:
+    - role: "assistant stage manager"
+      name: "Bob Burland"
+      person_id: "11950"
+    - role: "stage manager"
+      name: "James Bronson"
+      person_id: "51256"
+    - role: "production stage manager"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Zorba (musical)"
+  url: "https://en.wikipedia.org/wiki/Zorba_%28musical%29"
+  pageid: 6958186
+  match_score: 13
+  summary: "Zorba is a musical with a book by Joseph Stein, lyrics by Fred Ebb, and music by John Kander.  Adapted from the 1946 novel Zorba the Greek by Nikos Kazantzakis and the subsequent 1964 film of the same name, it focuses on the friendship that evolves between Zorba and Nikos, a young American who has inherited an abandoned mine on Crete, and their romantic relationships with a French woman and a local widow, respectively.\nThe musical premiered on Broadway in 1968 in a production directed by Harold Prince.  It was nominated for the Tony Award for Best Musical in a season that included Hair, Promises, Promises and 1776.  The last of these won the award. The original production ran for 305 performances, and a 1983 Broadway revival ran for 362 performances with a cast starring Anthony Quinn."
+  plot: "The musical follows Nikos, an unworldly young American who travels to Greece after inheriting a mine on Crete. He befriends the carefree and charismatic Zorba, who accompanies him and becomes his guide to the local community. As the two attempt to reopen the mine, Zorba begins a romance with the aging French courtesan Madame Hortense, while Nikos is drawn to a withdrawn young widow.\nTheir plans and relationships are overtaken by a series of tragedies. The community's hostility toward the Widow leads to suicide, murder, and a blood feud, while an accident destroys the partners' hopes for the mine. Despite their losses, Zorba urges Nikos to accept both the joy and suffering of life."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Zorba
 
 *Original musical · opened 16 November 1968 at the Imperial Theatre (Broadway), New York*
+
+## Summary
+
+Zorba is a musical with a book by Joseph Stein, lyrics by Fred Ebb, and music by John Kander.  Adapted from the 1946 novel Zorba the Greek by Nikos Kazantzakis and the subsequent 1964 film of the same name, it focuses on the friendship that evolves between Zorba and Nikos, a young American who has inherited an abandoned mine on Crete, and their romantic relationships with a French woman and a local widow, respectively.
+The musical premiered on Broadway in 1968 in a production directed by Harold Prince.  It was nominated for the Tony Award for Best Musical in a season that included Hair, Promises, Promises and 1776.  The last of these won the award. The original production ran for 305 performances, and a 1983 Broadway revival ran for 362 performances with a cast starring Anthony Quinn.
 
 ## Run
 
@@ -34,8 +475,14 @@ sources:
 | Previewed from | — |
 | Closed | 1969-08-09 |
 | Performances | 305 |
-| Theatre | Imperial Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Imperial Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -73,16 +520,23 @@ sources:
 | Old Man | Robert Bernard |
 | Panayotis | Nat Horne |
 | Pavli | Richard Dmitri |
-| Performer | Anna Maria Fanizzi, Carlos Gorbea, Terry Violino |
+| Performer | Terry Violino |
+| Performer | Carlos Gorbea |
+| Performer | Anna Maria Fanizzi |
 | Sophia | Marsha Tamaroff |
-| Tasso | Susan Marciona, Suzan Marciona |
+| Tasso | Susan Marciona |
+| Tasso | Suzan Marciona |
 | Thanos | Lewis Gundunas |
 | The Widow | Carmen Alvarez |
 | Vasilis | Martin Meyers |
 | Zacharias | Edward Nolfi |
 | Zorba | Herschel Bernardi |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -130,6 +584,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Ruth Mitchell |
 | stage manager | James Bronson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -140,17 +598,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | dance captain | George Martin |
 | source material (based on novel) | Nikos Kazantzakis |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The musical follows Nikos, an unworldly young American who travels to Greece after inheriting a mine on Crete. He befriends the carefree and charismatic Zorba, who accompanies him and becomes his guide to the local community. As the two attempt to reopen the mine, Zorba begins a romance with the aging French courtesan Madame Hortense, while Nikos is drawn to a withdrawn young widow.
+Their plans and relationships are overtaken by a series of tragedies. The community's hostility toward the Widow leads to suicide, murder, and a blood feud, while an accident destroys the partners' hopes for the mine. Despite their losses, Zorba urges Nikos to accept both the joy and suffering of life.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Zorba (musical)](https://en.wikipedia.org/wiki/Zorba_%28musical%29) (CC BY-SA).

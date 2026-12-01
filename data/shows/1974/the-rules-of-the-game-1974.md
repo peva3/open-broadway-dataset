@@ -1,30 +1,234 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323546"
 title: "The Rules of the Game"
 slug: "the-rules-of-the-game-1974"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1974-12-12"
-closing_date: "1974-12-21"
-preview_date: null
-performances: 12
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hayes Theatre"
-  city: "New York"
-  id: "5236"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1974-12-12"
+  closing: "1974-12-21"
+counts:
+  previews: null
+  performances: 12
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hayes Theatre"
+      city: "New York"
+      start: "1974-12-12"
+      end: "1974-12-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dr. Spiga"
+      performer: "Charles Kimbrough"
+      person_id: "16566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor"
+      performer: "Clarence Felder"
+      person_id: "18610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guido Venanzi"
+      performer: "David Dukes"
+      person_id: "21685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor"
+      performer: "Ellen Tovatt"
+      person_id: "30018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor"
+      performer: "Fred Morsell"
+      person_id: "36563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Filippo"
+      performer: "George Ede"
+      person_id: "38666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor"
+      performer: "Glenn Close"
+      person_id: "40958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara"
+      performer: "Jeanette Landis"
+      person_id: "53887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Silia Gala"
+      performer: "Joan van Ark"
+      person_id: "56067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barelli"
+      performer: "Joel Fabiani"
+      person_id: "56575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leone Gala"
+      performer: "John McMartin"
+      person_id: "58130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara"
+      performer: "Marybeth Hurt"
+      person_id: "76384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meme"
+      performer: "Munson Hicks"
+      person_id: "82882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coco"
+      performer: "Nicholas Hormann"
+      person_id: "84577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marquis Miglioriti"
+      performer: "Peter Friedman"
+      person_id: "89159"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "design"
+      role: "scenic designer"
+      name: "Douglas Higgins"
+      person_id: "25689"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "costume designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Elisabeth Seley"
+      person_id: "29400"
+    - role: "production stage manager"
+      name: "Robert Beard"
+      person_id: "93751"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Rules of the Game (play)"
+  url: "https://en.wikipedia.org/wiki/The_Rules_of_the_Game_%28play%29"
+  pageid: 29785400
+  match_score: 8
+  summary: "The Rules of the Game (Italian: Il gi(u)oco delle parti [il ˈdʒ(w)ɔːko ˈdelle ˈparti]) is a play by Luigi Pirandello. It was written and first performed during 1918 (and first published in 1919) at the time when his wife was suffering from mental illness, but before she was committed to a mental hospital. It was first performed at the Teatro Quirino in Rome, with Ruggero Ruggeri as Leone. The Italian title means The Game of Roles, but the play is not usually published with that title in English.\nThe characters in Pirandello's better-known work Six Characters in Search of an Author (1921) are rehearsing this play."
+  plot: "Leone is estranged from his wife Silia who is having an affair with a man called Guido. Rather than allow himself to feel betrayed and angry, Leone chooses to empty himself of all emotion, becoming — in his own words — like an empty eggshell. He manipulates Guido into taking his place in a duel, in which Guido dies. Other characters include a group of drunken young men, who give Silia the opportunity for her scheming, and one of whom becomes the duellist; two friends of Leone, Barelli and Dr Spiga; and Leone's servant, Philip."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Rules of the Game
 
 *Revival play · opened 12 December 1974 at the Hayes Theatre, New York*
+
+## Summary
+
+The Rules of the Game (Italian: Il gi(u)oco delle parti [il ˈdʒ(w)ɔːko ˈdelle ˈparti]) is a play by Luigi Pirandello. It was written and first performed during 1918 (and first published in 1919) at the time when his wife was suffering from mental illness, but before she was committed to a mental hospital. It was first performed at the Teatro Quirino in Rome, with Ruggero Ruggeri as Leone. The Italian title means The Game of Roles, but the play is not usually published with that title in English.
+The characters in Pirandello's better-known work Six Characters in Search of an Author (1921) are rehearsing this play.
 
 ## Run
 
@@ -34,15 +238,22 @@ sources:
 | Previewed from | — |
 | Closed | 1974-12-21 |
 | Performances | 12 |
-| Theatre | Hayes Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hayes Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Barelli | Joel Fabiani |
-| Clara | Jeanette Landis, Marybeth Hurt |
+| Clara | Jeanette Landis |
+| Clara | Marybeth Hurt |
 | Coco | Nicholas Hormann |
 | Dr. Spiga | Charles Kimbrough |
 | Filippo | George Ede |
@@ -50,10 +261,21 @@ sources:
 | Leone Gala | John McMartin |
 | Marquis Miglioriti | Peter Friedman |
 | Meme | Munson Hicks |
-| Neighbor | Clarence Felder, Ellen Tovatt, Fred Morsell, Glenn Close |
+| Neighbor | Clarence Felder |
+| Neighbor | Ellen Tovatt |
+| Neighbor | Fred Morsell |
+| Neighbor | Glenn Close |
 | Silia Gala | Joan van Ark |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,6 +308,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Robert Beard |
 | stage manager | Elisabeth Seley |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -94,17 +320,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to mr. billington | Judith Binus |
 | playwright | Luigi Pirandello |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Leone is estranged from his wife Silia who is having an affair with a man called Guido. Rather than allow himself to feel betrayed and angry, Leone chooses to empty himself of all emotion, becoming — in his own words — like an empty eggshell. He manipulates Guido into taking his place in a duel, in which Guido dies. Other characters include a group of drunken young men, who give Silia the opportunity for her scheming, and one of whom becomes the duellist; two friends of Leone, Barelli and Dr Spiga; and Leone's servant, Philip.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Rules of the Game (play)](https://en.wikipedia.org/wiki/The_Rules_of_the_Game_%28play%29) (CC BY-SA).

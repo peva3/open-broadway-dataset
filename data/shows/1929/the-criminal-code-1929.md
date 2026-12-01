@@ -1,30 +1,256 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317471"
 title: "The Criminal Code"
 slug: "the-criminal-code-1929"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1929-10-02"
-closing_date: null
-preview_date: null
-performances: 173
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "National Theatre"
-  city: "New York"
-  id: "7050"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-10-02"
+  closing: null
+counts:
+  previews: null
+  performances: 173
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1929-10-02"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mary Brady"
+      performer: "Anita Kerry"
+      person_id: "5130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin Brady"
+      performer: "Arthur Byron"
+      person_id: "6889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Girl"
+      performer: "Bessie Belmont"
+      person_id: "10168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Nettlefold"
+      performer: "Burr Caruth"
+      person_id: "13527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Sheridan"
+      performer: "Carroll J Davis"
+      person_id: "15171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Clerk"
+      performer: "Charles Day"
+      person_id: "16156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lew"
+      performer: "Dan Poole"
+      person_id: "20725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simpkins"
+      performer: "Edwin E Vickery"
+      person_id: "28468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Brady"
+      performer: "Ethel Griffies"
+      person_id: "32048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stolper"
+      performer: "Frank Barnes"
+      person_id: "35205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Galloway"
+      performer: "Henry Crossen"
+      person_id: "46067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Fales"
+      performer: "Joseph Mackin Nerney"
+      person_id: "59804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Gleason"
+      performer: "Leo Curley"
+      person_id: "66053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laboratory Assistant"
+      performer: "Martin Perkins"
+      person_id: "75333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry"
+      performer: "Murray Bennett"
+      person_id: "83021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Negro"
+      performer: "Norman Miller"
+      person_id: "85456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Graham"
+      performer: "Russell Hardie"
+      person_id: "96956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "MacManus"
+      performer: "Thomas Findlay"
+      person_id: "104467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Waiter"
+      performer: "Walter Colligan"
+      person_id: "108988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Rinewulf"
+      performer: "Walter Kingsford"
+      person_id: "109155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Runch"
+      performer: "William Franklin"
+      person_id: "110632"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "William H. Harris Jr."
+      person_id: "110752"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Criminal Code"
+  url: "https://en.wikipedia.org/wiki/The_Criminal_Code"
+  pageid: 14655668
+  match_score: 6
+  summary: "The Criminal Code is a 1931 American pre-Code romantic crime drama film directed by Howard Hawks and starring Walter Huston and Phillips Holmes. The screenplay, based on a 1929 play of the same name by Martin Flavin, was written by Fred Niblo Jr. and Seton I. Miller, who were nominated for Best Adaptation at the 4th Academy Awards. The film is the first of three film adaptations of the play released by Columbia Pictures. It was followed by Penitentiary (1938) and Convicted (1950)."
+  plot: "In the film, Robert Graham, convicted of manslaughter after a drunken brawl, underwent 6 years of hard labor in the prison jute mill, which changed Graham from a polite man into a hardened convict. Mark Brady, the former district attorney who had prosecuted Graham and many of the men in the prison, becomes the warden and the prisoners stage a loud but nonviolent protest. Brady desires to become the state's governor following his term as warden.\nThe penitentiary's doctor recommends that Graham be offered a change of duties before psychological damage becomes irreversible. Brady assigns Graham to become his valet. Graham enjoys the change, especially the company of the warden's pretty young daughter Mary.\nOne of Graham's cellmates tries to escape with two others, but one of them is a stool pigeon who inadvertently discloses the plan to prison authorities, and the escape is a fiasco in which a guard kills a prisoner. Ned Galloway, Graham's other cellmate, finds the informer in the prison office and murders him. Although Graham is discovered in the office when Brady discovers the crime, Brady believes that Graham is not the culprit but knows the murderer's identity. Promising Graham parole, Brady and the cruel guard Captain Gleason aggressively demand the name of the killer, but Graham remains loyal to the prisoners' code of silence and will not betray Galloway. Brady sends him to \"the hole\", hoping that solitary confinement will convince Graham to change his mind.\nMary returns from a trip and is shocked to learn that Graham has been punished. She proclaims her love for him and urges Brady to release him. Brady's love for his daughter causes him to pledge that he will try to secure Graham's release. Galloway, grateful that Graham has not betrayed him, intentionally causes himself to be sent to the hole in order to protect Graham by killing Gleason, against whom he had a longstanding grudge."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Criminal Code
 
 *Original play · opened 02 October 1929 at the National Theatre, New York*
+
+## Summary
+
+The Criminal Code is a 1931 American pre-Code romantic crime drama film directed by Howard Hawks and starring Walter Huston and Phillips Holmes. The screenplay, based on a 1929 play of the same name by Martin Flavin, was written by Fred Niblo Jr. and Seton I. Miller, who were nominated for Best Adaptation at the 4th Academy Awards. The film is the first of three film adaptations of the play released by Columbia Pictures. It was followed by Penitentiary (1938) and Convicted (1950).
 
 ## Run
 
@@ -34,8 +260,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 173 |
-| Theatre | National Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | National Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -63,7 +295,15 @@ sources:
 | Simpkins | Edwin E Vickery |
 | Stolper | Frank Barnes |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -71,25 +311,61 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | William H. Harris Jr. |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Martin Flavin |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In the film, Robert Graham, convicted of manslaughter after a drunken brawl, underwent 6 years of hard labor in the prison jute mill, which changed Graham from a polite man into a hardened convict. Mark Brady, the former district attorney who had prosecuted Graham and many of the men in the prison, becomes the warden and the prisoners stage a loud but nonviolent protest. Brady desires to become the state's governor following his term as warden.
+The penitentiary's doctor recommends that Graham be offered a change of duties before psychological damage becomes irreversible. Brady assigns Graham to become his valet. Graham enjoys the change, especially the company of the warden's pretty young daughter Mary.
+One of Graham's cellmates tries to escape with two others, but one of them is a stool pigeon who inadvertently discloses the plan to prison authorities, and the escape is a fiasco in which a guard kills a prisoner. Ned Galloway, Graham's other cellmate, finds the informer in the prison office and murders him. Although Graham is discovered in the office when Brady discovers the crime, Brady believes that Graham is not the culprit but knows the murderer's identity. Promising Graham parole, Brady and the cruel guard Captain Gleason aggressively demand the name of the killer, but Graham remains loyal to the prisoners' code of silence and will not betray Galloway. Brady sends him to "the hole", hoping that solitary confinement will convince Graham to change his mind.
+Mary returns from a trip and is shocked to learn that Graham has been punished. She proclaims her love for him and urges Brady to release him. Brady's love for his daughter causes him to pledge that he will try to secure Graham's release. Galloway, grateful that Graham has not betrayed him, intentionally causes himself to be sent to the hole in order to protect Graham by killing Gleason, against whom he had a longstanding grudge.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Criminal Code](https://en.wikipedia.org/wiki/The_Criminal_Code) (CC BY-SA).

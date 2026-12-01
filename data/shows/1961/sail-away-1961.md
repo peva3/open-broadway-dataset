@@ -1,30 +1,449 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6996"
 title: "Sail Away"
 slug: "sail-away-1961"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1961-10-03"
-closing_date: "1962-02-24"
-preview_date: null
-performances: 167
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1961-10-03"
+  closing: "1962-02-24"
+counts:
+  previews: null
+  performances: 167
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1961-10-03"
+      end: "1962-02-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Glen Candijack"
+      performer: "Alan Helms"
+      person_id: "1838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alan Peterson"
+      person_id: "1907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elinor Spencer-Bollard"
+      performer: "Alice Pearce"
+      person_id: "3422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alice Shanahan"
+      person_id: "3460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ann Fraser"
+      person_id: "5268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maimie Candijack"
+      performer: "Betty Jane Watson"
+      person_id: "10660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bobby Allen"
+      person_id: "12239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bridget Knapp"
+      person_id: "12986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Gerard Nutfield"
+      performer: "C Stafford Dickens"
+      person_id: "13842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ali"
+      performer: "Charles Braswell"
+      person_id: "16004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cheryl Kilgren"
+      person_id: "17504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Christopher Votos"
+      person_id: "18169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arab, Italian, passenger, steward and child"
+      performer: "Dan Siretta"
+      person_id: "20749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "\"ii\" David Evans"
+      person_id: "21714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dennis Scott"
+      person_id: "23079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Don Atkinson"
+      person_id: "23904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Frank"
+      person_id: "25089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mimi Paragon"
+      performer: "Elaine Stritch"
+      person_id: "28929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Lush"
+      performer: "Evelyn Russell"
+      person_id: "32996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gary Crabbe"
+      person_id: "37689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gene Gavin"
+      person_id: "37946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gloria Stevens"
+      person_id: "41139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barnaby Slade"
+      performer: "Grover Dale"
+      person_id: "42124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elmer Candijack"
+      performer: "Henry Lawrence"
+      person_id: "46231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Frasher"
+      person_id: "51529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Van Mier"
+      performer: "James Hurst"
+      person_id: "51675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rawlings"
+      performer: "James Pritchett"
+      person_id: "52037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rawlings"
+      performer: "James T Pritchett"
+      person_id: "52205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jere Admire"
+      person_id: "54689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Sweeney"
+      performer: "Jon Richards"
+      person_id: "59059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shuttleworth"
+      performer: "Keith Prentice"
+      person_id: "63012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Van Mier"
+      performer: "Margalo Gillmore"
+      person_id: "72266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Nutfield"
+      performer: "Margaret Mower"
+      person_id: "72587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Ellen O'Keefe"
+      person_id: "75741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nancy Lynch"
+      person_id: "83533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arab, Italian, passenger, steward and child"
+      performer: "Pat Ferrier"
+      person_id: "86791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nancy Foyle"
+      performer: "Patricia Harty"
+      person_id: "87005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Patti Mariano"
+      person_id: "87356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Paul Gross"
+      person_id: "87654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alvin Lush"
+      performer: "Paul O'Keefe"
+      person_id: "87883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Sweeney"
+      performer: "Paula Bauersmith"
+      person_id: "88116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man from American Express"
+      performer: "Richard Woods"
+      person_id: "93271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "S Curtis Hood"
+      person_id: "97598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wish Mary Hunt"
+      person_id: "112057"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Fred Werner"
+      person_id: "36710"
+    - department: "music"
+      role: "orchestrator"
+      name: "Irwin Kostal"
+      person_id: "48834"
+    - department: "music"
+      role: "lyricist"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "music"
+      role: "musical director"
+      name: "Peter Matz"
+      person_id: "89326"
+    - department: "direction"
+      role: "choreographer"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "director"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+  producers:
+    - role: "producer"
+      name: "Bonard Productions"
+      person_id: "12371"
+    - role: "producer (in association with)"
+      name: "Charles Russell"
+      person_id: "16923"
+  crew:
+    - role: "stage manager"
+      name: "Joe Dooley"
+      person_id: "56300"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Sail Away (musical)"
+  url: "https://en.wikipedia.org/wiki/Sail_Away_%28musical%29"
+  pageid: 16060348
+  match_score: 13
+  summary: "Sail Away is a musical with a book, music and lyrics by Noël Coward. The show was the last musical for which Coward wrote both the book and music, although he wrote the music for one last book musical in 1963. \nThe story centres on brash, bold American divorcee Mimi Paragon, working as a hostess on a British cruise ship. The musical ran on Broadway (1961) and in the West End (1962) and has been revived since. Elaine Stritch was nominated for the Tony Award for Best Actress in a Musical for her performance in the original production."
+  plot: "The show is set aboard the British luxury cruise ship Coronia bound for the Mediterranean in 1961. The plot involves a romantic love affair aboard a cruise ship, with all the classic wit and charm of Broadway's golden era. Recent divorcée Mimi Paragon is stuck serving tourists as a hostess when she is drawn to the much younger and strikingly handsome Johnny Van Mier. Complicating their relationship are several eccentric characters, from the cynical and quirky Sweeneys to Johnny's dominating and diva-like mother, Mrs. Van Mier; to the wacky novelist Spencer Bollard and her wide-eyed niece, Nancy."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Sail Away
 
 *Original musical · opened 03 October 1961 at the Broadhurst Theatre, New York*
+
+## Summary
+
+Sail Away is a musical with a book, music and lyrics by Noël Coward. The show was the last musical for which Coward wrote both the book and music, although he wrote the music for one last book musical in 1963. 
+The story centres on brash, bold American divorcee Mimi Paragon, working as a hostess on a British cruise ship. The musical ran on Broadway (1961) and in the West End (1962) and has been revived since. Elaine Stritch was nominated for the Tony Award for Best Actress in a Musical for her performance in the original production.
 
 ## Run
 
@@ -34,8 +453,14 @@ sources:
 | Previewed from | — |
 | Closed | 1962-02-24 |
 | Performances | 167 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,11 +468,33 @@ sources:
 | --- | --- |
 | Ali | Charles Braswell |
 | Alvin Lush | Paul O'Keefe |
-| Arab, Italian, passenger, steward and child | Dan Siretta, Pat Ferrier |
+| Arab, Italian, passenger, steward and child | Dan Siretta |
+| Arab, Italian, passenger, steward and child | Pat Ferrier |
 | Barnaby Slade | Grover Dale |
 | Elinor Spencer-Bollard | Alice Pearce |
 | Elmer Candijack | Henry Lawrence |
-| Ensemble | "ii" David Evans, Alan Peterson, Alice Shanahan, Ann Fraser, Bobby Allen, Bridget Knapp, Cheryl Kilgren, Christopher Votos, Dennis Scott, Don Atkinson, Dorothy Frank, Gary Crabbe, Gene Gavin, Gloria Stevens, James Frasher, Jere Admire, Mary Ellen O'Keefe, Nancy Lynch, Patti Mariano, Paul Gross, S Curtis Hood, Wish Mary Hunt |
+| Ensemble | Wish Mary Hunt |
+| Ensemble | Bobby Allen |
+| Ensemble | Bridget Knapp |
+| Ensemble | Cheryl Kilgren |
+| Ensemble | Christopher Votos |
+| Ensemble | Alan Peterson |
+| Ensemble | "ii" David Evans |
+| Ensemble | Dennis Scott |
+| Ensemble | Don Atkinson |
+| Ensemble | Dorothy Frank |
+| Ensemble | Alice Shanahan |
+| Ensemble | Gary Crabbe |
+| Ensemble | Gene Gavin |
+| Ensemble | Gloria Stevens |
+| Ensemble | James Frasher |
+| Ensemble | Ann Fraser |
+| Ensemble | Jere Admire |
+| Ensemble | Mary Ellen O'Keefe |
+| Ensemble | Nancy Lynch |
+| Ensemble | Patti Mariano |
+| Ensemble | Paul Gross |
+| Ensemble | S Curtis Hood |
 | Glen Candijack | Alan Helms |
 | John Van Mier | James Hurst |
 | Lady Nutfield | Margaret Mower |
@@ -59,11 +506,16 @@ sources:
 | Mrs. Sweeney | Paula Bauersmith |
 | Mrs. Van Mier | Margalo Gillmore |
 | Nancy Foyle | Patricia Harty |
-| Rawlings | James Pritchett, James T Pritchett |
+| Rawlings | James Pritchett |
+| Rawlings | James T Pritchett |
 | Shuttleworth | Keith Prentice |
 | Sir Gerard Nutfield | C Stafford Dickens |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -101,23 +553,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Joe Dooley |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | costumes | Helene Pons |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The show is set aboard the British luxury cruise ship Coronia bound for the Mediterranean in 1961. The plot involves a romantic love affair aboard a cruise ship, with all the classic wit and charm of Broadway's golden era. Recent divorcée Mimi Paragon is stuck serving tourists as a hostess when she is drawn to the much younger and strikingly handsome Johnny Van Mier. Complicating their relationship are several eccentric characters, from the cynical and quirky Sweeneys to Johnny's dominating and diva-like mother, Mrs. Van Mier; to the wacky novelist Spencer Bollard and her wide-eyed niece, Nancy.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Sail Away (musical)](https://en.wikipedia.org/wiki/Sail_Away_%28musical%29) (CC BY-SA).

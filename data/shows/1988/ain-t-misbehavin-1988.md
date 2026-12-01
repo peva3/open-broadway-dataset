@@ -1,30 +1,333 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3086"
 title: "Ain't Misbehavin'"
 slug: "ain-t-misbehavin-1988"
+aliases: []
 show_type: "revue"
 production_type: "revival"
-opening_date: "1988-08-15"
-closing_date: "1989-01-15"
-preview_date: null
-performances: 176
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Ambassador Theatre"
-  city: "New York"
-  id: "6987"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1988-08-15"
+  closing: "1989-01-15"
+counts:
+  previews: null
+  performances: 176
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "1988-08-15"
+      end: "1989-01-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Armelia McQueen"
+      person_id: "6657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Charlaine Woodard"
+      person_id: "15831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eric Riley"
+      person_id: "31233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jackie Lowe"
+      person_id: "50818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kecia Lewis"
+      person_id: "62932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ken Page"
+      person_id: "63210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ken Prymus"
+      person_id: "63217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nell Carter"
+      person_id: "84203"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Jeffrey Gutcheon"
+      person_id: "54296"
+    - department: "music"
+      role: "lyricist (additional)"
+      name: "\"i\" Joe Young"
+      person_id: "56557"
+    - department: "music"
+      role: "associate conductor"
+      name: "Leonard Oxley"
+      person_id: "66430"
+    - department: "music"
+      role: "orchestrations/arrangements"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "composer (additional)"
+      name: "Roy Turk"
+      person_id: "96643"
+    - department: "music"
+      role: "composer"
+      name: "\"Fats\" Thomas Waller"
+      person_id: "104318"
+    - department: "direction"
+      role: "choreographer"
+      name: "Arthur Faria"
+      person_id: "6989"
+    - department: "direction"
+      role: "director"
+      name: "Richard Maltby Jr."
+      person_id: "92949"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "costume designer"
+      name: "Randy Barcelo"
+      person_id: "91349"
+    - department: "design"
+      role: "sound designer"
+      name: "Tom Morse"
+      person_id: "105525"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+  crew:
+    - role: "stage manager"
+      name: "Linnea Sundsten"
+      person_id: "67882"
+    - role: "production stage manager"
+      name: "Scott Glenn"
+      person_id: "98979"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1988-08-14"
+  last_week: "1989-01-15"
+  weeks: 23
+  total_gross: 5332871
+  total_attendance: 159433
+  total_performances: 176
+  average_ticket: 33.45
+  average_capacity_pct: 78.2
+  best_week: "1988-09-04"
+  best_week_gross: 287226
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1988-08-14"
+      gross: 170326
+      attendance: 6066
+      capacity_pct: 68.43
+      performances: 0
+    - week: "1988-08-21"
+      gross: 228845
+      attendance: 7274
+      capacity_pct: 82.06
+      performances: 8
+    - week: "1988-08-28"
+      gross: 285869
+      attendance: 8723
+      capacity_pct: 98.41
+      performances: 8
+    - week: "1988-09-04"
+      gross: 287226
+      attendance: 8791
+      capacity_pct: 99.18
+      performances: 8
+    - week: "1988-09-11"
+      gross: 244768
+      attendance: 7356
+      capacity_pct: 82.99
+      performances: 8
+    - week: "1988-09-18"
+      gross: 257599
+      attendance: 7518
+      capacity_pct: 84.81
+      performances: 8
+    - week: "1988-09-25"
+      gross: 257353
+      attendance: 7550
+      capacity_pct: 85.18
+      performances: 8
+    - week: "1988-10-02"
+      gross: 266248
+      attendance: 7859
+      capacity_pct: 88.66
+      performances: 8
+    - week: "1988-10-09"
+      gross: 268407
+      attendance: 7843
+      capacity_pct: 88.48
+      performances: 8
+    - week: "1988-10-16"
+      gross: 258816
+      attendance: 8182
+      capacity_pct: 92.31
+      performances: 8
+    - week: "1988-10-23"
+      gross: 280662
+      attendance: 8153
+      capacity_pct: 91.98
+      performances: 8
+    - week: "1988-10-30"
+      gross: 261972
+      attendance: 7650
+      capacity_pct: 86.3
+      performances: 8
+    - week: "1988-11-06"
+      gross: 229599
+      attendance: 6629
+      capacity_pct: 74.79
+      performances: 8
+    - week: "1988-11-13"
+      gross: 252439
+      attendance: 7292
+      capacity_pct: 82.27
+      performances: 8
+    - week: "1988-11-20"
+      gross: 221248
+      attendance: 6556
+      capacity_pct: 73.96
+      performances: 8
+    - week: "1988-11-27"
+      gross: 247626
+      attendance: 6953
+      capacity_pct: 78.44
+      performances: 8
+    - week: "1988-12-04"
+      gross: 226927
+      attendance: 6373
+      capacity_pct: 71.9
+      performances: 8
+    - week: "1988-12-11"
+      gross: 246216
+      attendance: 6941
+      capacity_pct: 78.31
+      performances: 8
+    - week: "1988-12-18"
+      gross: 209569
+      attendance: 6138
+      capacity_pct: 69.25
+      performances: 8
+    - week: "1988-12-25"
+      gross: 100968
+      attendance: 3183
+      capacity_pct: 35.91
+      performances: 8
+    - week: "1989-01-01"
+      gross: 277924
+      attendance: 8103
+      capacity_pct: 91.41
+      performances: 8
+    - week: "1989-01-08"
+      gross: 107375
+      attendance: 3378
+      capacity_pct: 38.11
+      performances: 8
+    - week: "1989-01-15"
+      gross: 144889
+      attendance: 4922
+      capacity_pct: 55.53
+      performances: 8
+wikipedia:
+  title: "Ain't Misbehavin' (musical)"
+  url: "https://en.wikipedia.org/wiki/Ain%27t_Misbehavin%27_%28musical%29"
+  pageid: 158781
+  match_score: 8
+  summary: "Ain't Misbehavin' is a musical revue with a book by Murray Horwitz and Richard Maltby Jr., and music by various composers and lyricists as arranged and orchestrated by Luther Henderson. It is named after the song by Fats Waller (with Harry Brooks and Andy Razaf), \"Ain't Misbehavin'\".\nThe musical is a tribute to the music of Waller (1904–1943), who composed in a time when Manhattan nightclubs such as the Cotton Club and the Savoy Ballroom were the playgrounds of high society and Lenox Avenue dives were filled with piano players banging out the new beat known as swing. Five performers present an evening of rowdy, raunchy, and humorous songs that encapsulate the various moods of the era and reflect Waller's view of life as a journey meant for pleasure and play."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Ain't Misbehavin'
 
 *Revival revue · opened 15 August 1988 at the Ambassador Theatre, New York*
+
+## Summary
+
+Ain't Misbehavin' is a musical revue with a book by Murray Horwitz and Richard Maltby Jr., and music by various composers and lyricists as arranged and orchestrated by Luther Henderson. It is named after the song by Fats Waller (with Harry Brooks and Andy Razaf), "Ain't Misbehavin'".
+The musical is a tribute to the music of Waller (1904–1943), who composed in a time when Manhattan nightclubs such as the Cotton Club and the Savoy Ballroom were the playgrounds of high society and Lenox Avenue dives were filled with piano players banging out the new beat known as swing. Five performers present an evening of rowdy, raunchy, and humorous songs that encapsulate the various moods of the era and reflect Waller's view of life as a journey meant for pleasure and play.
 
 ## Run
 
@@ -34,16 +337,33 @@ sources:
 | Previewed from | — |
 | Closed | 1989-01-15 |
 | Performances | 176 |
-| Theatre | Ambassador Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Armelia McQueen, Charlaine Woodard, Eric Riley, Jackie Lowe, Kecia Lewis, Ken Page, Ken Prymus, Nell Carter |
+| Performer | Charlaine Woodard |
+| Performer | Eric Riley |
+| Performer | Jackie Lowe |
+| Performer | Kecia Lewis |
+| Performer | Ken Page |
+| Performer | Ken Prymus |
+| Performer | Armelia McQueen |
+| Performer | Nell Carter |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -89,6 +409,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Scott Glenn |
 | stage manager | Linnea Sundsten |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -99,17 +423,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 23 |
+| First report | 1988-08-14 |
+| Last report | 1989-01-15 |
+| Total gross | $5,332,871 |
+| Paid attendance | 159,433 |
+| Reported performances | 176 |
+| Average ticket | $33.45 |
+| Average capacity | 78.2% |
+| Best week | 1988-09-04 · $287,226 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Ain't Misbehavin' (musical)](https://en.wikipedia.org/wiki/Ain%27t_Misbehavin%27_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

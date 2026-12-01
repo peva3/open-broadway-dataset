@@ -1,25 +1,552 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2542"
 title: "The Green Pastures"
 slug: "the-green-pastures-1951"
+aliases: []
 show_type: null
 production_type: "revival"
-opening_date: "1951-03-15"
-closing_date: "1951-04-21"
-preview_date: null
-performances: 44
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1951-03-15"
+  closing: "1951-04-21"
+counts:
+  previews: null
+  performances: 44
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "1951-03-15"
+      end: "1951-04-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Alto/Choir"
+      performer: "Alice Ajaye"
+      person_id: "3119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Cook"
+      performer: "Alma Hubbard"
+      person_id: "3937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soprano/Choir"
+      performer: "Alma L Hubbard"
+      person_id: "3943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noah"
+      performer: "Alonzo Bosan"
+      person_id: "4012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baritone/Choir"
+      performer: "Alonzo Jones"
+      person_id: "4018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Cleaner"
+      performer: "Anna Mae Richardson"
+      person_id: "5621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Head Magician"
+      performer: "Avon Long"
+      person_id: "7851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Beatrice Edwards"
+      person_id: "8780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baritone/Choir"
+      performer: "Beecher Wilson"
+      person_id: "9010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tenor/Choir"
+      performer: "Calvin Dash"
+      person_id: "14013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Concubine"
+      performer: "Courtenaye Olden"
+      person_id: "19894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tenor/Choir"
+      performer: "Curtis Hawkins"
+      person_id: "20132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Dierdre Greenway"
+      person_id: "23569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Randolph"
+      performer: "Ernest Bloomfield"
+      person_id: "31451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alto/Choir"
+      performer: "Ethel Purnello"
+      person_id: "32163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Eugene Bloomfield"
+      person_id: "32316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bass/Choir"
+      performer: "George Hill"
+      person_id: "38892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scout"
+      performer: "George O Willis"
+      person_id: "39196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tenor/Choir"
+      performer: "George Royston"
+      person_id: "39337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soprano/Choir"
+      performer: "Hope Foye"
+      person_id: "47236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bass/Choir"
+      performer: "Jack Carr"
+      person_id: "50127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Japheth"
+      performer: "James Fuller"
+      person_id: "51534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Jimmie Burton"
+      person_id: "55604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pharaoh"
+      performer: "John Bouie"
+      person_id: "56937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baritone/Choir"
+      performer: "John H Rainey"
+      person_id: "57627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Deshee"
+      performer: "John Marriott"
+      person_id: "58068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gambler"
+      performer: "John Rainey"
+      person_id: "58391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Joyce Gissentanner"
+      person_id: "60512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A King's Favorite"
+      performer: "Jumel Jones"
+      person_id: "61371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tenor/Choir"
+      performer: "Lawson Bates"
+      person_id: "65419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alto/Choir"
+      performer: "Leona Avery"
+      person_id: "66291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soprano/Choir"
+      performer: "Louise Hawthorne"
+      person_id: "69475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soprano/Choir"
+      performer: "Louvinia White"
+      person_id: "69677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soprano/Choir"
+      performer: "Mabel Bergen"
+      person_id: "70928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soprano/Choir"
+      performer: "Madeline Preston"
+      person_id: "71353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Marcia Titus"
+      person_id: "72189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Cleaner"
+      performer: "Margaret Williams"
+      person_id: "72721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Mary Young"
+      person_id: "76356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soprano/Choir"
+      performer: "Maudine Brown"
+      person_id: "77048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eve"
+      performer: "Milroy Ingram"
+      person_id: "80038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soprano/Choir"
+      performer: "Miriam Burton"
+      person_id: "80376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soprano/Choir"
+      performer: "Oci Johnson"
+      person_id: "85644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabriel"
+      performer: "Ossie Davis"
+      person_id: "86291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Patricia Bloomfield"
+      person_id: "86928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Philip Brinson"
+      person_id: "89674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Philip Hepburn"
+      person_id: "89743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Boy"
+      performer: "Phillip Hepburn"
+      person_id: "89914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Pierre Dillard"
+      person_id: "90165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "God"
+      performer: "William Marshall"
+      person_id: "90551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flatfoot"
+      performer: "Randolph Sawyer"
+      person_id: "91338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Officer"
+      performer: "Robert McFerrin"
+      person_id: "94520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Robert Titus"
+      person_id: "94900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tenor/Choir"
+      performer: "Rodger Alford"
+      person_id: "95293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Manicurist"
+      performer: "Tina Marshall"
+      person_id: "105139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joshua"
+      performer: "Van Prince"
+      person_id: "106683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zeba"
+      performer: "Vinie Burrows"
+      person_id: "107505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hezdrel"
+      performer: "William Dillard"
+      person_id: "110499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Voice"
+      performer: "William McDaniel"
+      person_id: "111146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Wizard"
+      performer: "William O Davis"
+      person_id: "111260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Cook"
+      performer: "William Veasey"
+      person_id: "111639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alto/Choir"
+      performer: "Willie Mays"
+      person_id: "111769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A King's Favorite"
+      performer: "Yvonne Jiggets"
+      person_id: "112420"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "choral director"
+      name: "Hall Johnson"
+      person_id: "42977"
+    - department: "direction"
+      role: "director"
+      name: "Marc Connelly"
+      person_id: "71990"
+    - department: "design"
+      role: "production designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+  producers:
+    - role: "producer (in association with)"
+      name: "Harry Fromkes"
+      person_id: "43977"
+    - role: "producer"
+      name: "The Wigreen Company"
+      person_id: "103959"
+  crew:
+    - role: "production stage manager"
+      name: "Ben D Kranz"
+      person_id: "9162"
+    - role: "stage manager"
+      name: "Charles Pratt Jr."
+      person_id: "16849"
+    - role: "assistant stage manager"
+      name: "Herman Magidson"
+      person_id: "46818"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Green Pastures
@@ -34,21 +561,45 @@ sources:
 | Previewed from | — |
 | Closed | 1951-04-21 |
 | Performances | 44 |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | A Concubine | Courtenaye Olden |
-| A King's Favorite | Jumel Jones, Yvonne Jiggets |
+| A King's Favorite | Yvonne Jiggets |
+| A King's Favorite | Jumel Jones |
 | A Manicurist | Tina Marshall |
 | A Voice | William McDaniel |
-| Alto/Choir | Alice Ajaye, Ethel Purnello, Leona Avery, Willie Mays |
-| Baritone/Choir | Alonzo Jones, Beecher Wilson, John H Rainey |
-| Bass/Choir | George Hill, Jack Carr |
-| Child | Beatrice Edwards, Dierdre Greenway, Eugene Bloomfield, Jimmie Burton, Joyce Gissentanner, Marcia Titus, Mary Young, Patricia Bloomfield, Philip Brinson, Philip Hepburn, Pierre Dillard, Robert Titus |
+| Alto/Choir | Willie Mays |
+| Alto/Choir | Alice Ajaye |
+| Alto/Choir | Ethel Purnello |
+| Alto/Choir | Leona Avery |
+| Baritone/Choir | Alonzo Jones |
+| Baritone/Choir | John H Rainey |
+| Baritone/Choir | Beecher Wilson |
+| Bass/Choir | George Hill |
+| Bass/Choir | Jack Carr |
+| Child | Dierdre Greenway |
+| Child | Eugene Bloomfield |
+| Child | Jimmie Burton |
+| Child | Joyce Gissentanner |
+| Child | Marcia Titus |
+| Child | Mary Young |
+| Child | Patricia Bloomfield |
+| Child | Beatrice Edwards |
+| Child | Philip Brinson |
+| Child | Philip Hepburn |
+| Child | Pierre Dillard |
+| Child | Robert Titus |
 | Eve | Milroy Ingram |
 | First Boy | Phillip Hepburn |
 | First Cleaner | Margaret Williams |
@@ -70,11 +621,27 @@ sources:
 | Second Cleaner | Anna Mae Richardson |
 | Second Cook | Alma Hubbard |
 | Second Officer | Robert McFerrin |
-| Soprano/Choir | Alma L Hubbard, Hope Foye, Louise Hawthorne, Louvinia White, Mabel Bergen, Madeline Preston, Maudine Brown, Miriam Burton, Oci Johnson |
-| Tenor/Choir | Calvin Dash, Curtis Hawkins, George Royston, Lawson Bates, Rodger Alford |
+| Soprano/Choir | Alma L Hubbard |
+| Soprano/Choir | Hope Foye |
+| Soprano/Choir | Louise Hawthorne |
+| Soprano/Choir | Louvinia White |
+| Soprano/Choir | Mabel Bergen |
+| Soprano/Choir | Madeline Preston |
+| Soprano/Choir | Maudine Brown |
+| Soprano/Choir | Miriam Burton |
+| Soprano/Choir | Oci Johnson |
+| Tenor/Choir | Calvin Dash |
+| Tenor/Choir | Curtis Hawkins |
+| Tenor/Choir | George Royston |
+| Tenor/Choir | Lawson Bates |
+| Tenor/Choir | Rodger Alford |
 | Zeba | Vinie Burrows |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -114,6 +681,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Ben D Kranz |
 | stage manager | Charles Pratt Jr. |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -121,17 +692,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Marc Connelly |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

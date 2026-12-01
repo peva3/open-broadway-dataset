@@ -1,30 +1,171 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323368"
 title: "The Effect of Gamma Rays on Man-in-the-Moon Marigolds"
 slug: "the-effect-of-gamma-rays-on-man-in-the-moon-marigolds-1978"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1978-03-14"
-closing_date: "1978-03-26"
-preview_date: null
-performances: 16
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Biltmore Theatre"
-  city: "New York"
-  id: "5199"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1978-03-14"
+  closing: "1978-03-26"
+counts:
+  previews: null
+  performances: 16
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Biltmore Theatre"
+      city: "New York"
+      start: "1978-03-14"
+      end: "1978-03-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Tillie"
+      performer: "Carol Kane"
+      person_id: "14751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nanny"
+      performer: "Isabella Hoopes"
+      person_id: "48958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janice Vickery"
+      performer: "Jill Caryn"
+      person_id: "55370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janice Vickery"
+      performer: "Lolly Boroff"
+      person_id: "68452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth"
+      performer: "Lori Shelle"
+      person_id: "68653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beatrice"
+      performer: "Shelley Winters"
+      person_id: "99724"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Richard Peaslee"
+      person_id: "93038"
+    - department: "direction"
+      role: "director"
+      name: "A J Antoon"
+      person_id: "229"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ian Calderon"
+      person_id: "47902"
+    - department: "design"
+      role: "scenic designer"
+      name: "Peter Harvey"
+      person_id: "89213"
+  producers:
+    - role: "producer"
+      name: "Nancy Rosenthal"
+      person_id: "83584"
+    - role: "associate producer"
+      name: "\"ii\" William King"
+      person_id: "110999"
+  crew:
+    - role: "production stage manager"
+      name: "Murray Gitlin"
+      person_id: "83035"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Effect of Gamma Rays on Man-in-the-Moon Marigolds"
+  url: "https://en.wikipedia.org/wiki/The_Effect_of_Gamma_Rays_on_Man-in-the-Moon_Marigolds"
+  pageid: 1955111
+  match_score: 4
+  summary: "The Effect of Gamma Rays on Man-in-the-Moon Marigolds is a play written by Paul Zindel, a playwright and science teacher. Zindel received the 1971 Pulitzer Prize for Drama and a New York Drama Critics' Circle Award for the work.\nThe play centers on a project for a science fair and the family life of the protagonist. It was performed throughout the 20th century and made into a film."
+  plot: "The play revolves around a dysfunctional family consisting of single mother Beatrice and her two daughters, Ruth and Tillie, who try to cope with their abysmal status in life. The play is a lyrical drama, reminiscent of Tennessee Williams' style.\nShy Matilda Hunsdorfer, nicknamed Tillie, prepares an experiment involving marigolds raised from seeds exposed to radioactivity for her science fair. She is, however, constantly thwarted by her self-centered and abusive mother, Beatrice, and by her extroverted yet unstable sister Ruth, who submits to her mother's will. Over the course of the play, Beatrice constantly tries to stamp out any opportunities Tillie has of succeeding, due to Beatrice's own lack of success in life. As the play progresses, the paths of the three characters diverge: Ruth has a nervous collapse while attempting to stand up to Beatrice, who, driven to the verge of insanity by her deep-seated enmity, impulsively kills the girls' pet rabbit, and wallows in her own perceived insignificance. Tillie meanwhile (much like her project's deformed yet beautiful, hardy marigolds) wins the science fair through sheer perseverance."
+  awards_text: "The play won the Pulitzer Prize for Drama for 1971.\n\nWinners\n1970 New York Drama Critics' Circle Award, Best American Play, Paul Zindel\n1970 Clarence Derwent Award, Pamela Payton-Wright\n1970 Obie Award\nDistinguished Direction, Melvin Bernhardt\nDistinguished Performance, Pamela Payton-Wright\nBest American Play, Paul Zindel\nBest Performance, Sada Thompson"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Effect of Gamma Rays on Man-in-the-Moon Marigolds
 
 *Original play · opened 14 March 1978 at the Biltmore Theatre, New York*
+
+## Summary
+
+The Effect of Gamma Rays on Man-in-the-Moon Marigolds is a play written by Paul Zindel, a playwright and science teacher. Zindel received the 1971 Pulitzer Prize for Drama and a New York Drama Critics' Circle Award for the work.
+The play centers on a project for a science fair and the family life of the protagonist. It was performed throughout the 20th century and made into a film.
 
 ## Run
 
@@ -34,20 +175,31 @@ sources:
 | Previewed from | — |
 | Closed | 1978-03-26 |
 | Performances | 16 |
-| Theatre | Biltmore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Biltmore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Beatrice | Shelley Winters |
-| Janice Vickery | Jill Caryn, Lolly Boroff |
+| Janice Vickery | Jill Caryn |
+| Janice Vickery | Lolly Boroff |
 | Nanny | Isabella Hoopes |
 | Ruth | Lori Shelle |
 | Tillie | Carol Kane |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -85,6 +237,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Murray Gitlin |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -93,17 +249,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production associate | Blossom Horowitz |
 | theatre owner / operator | David J Cogan |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play revolves around a dysfunctional family consisting of single mother Beatrice and her two daughters, Ruth and Tillie, who try to cope with their abysmal status in life. The play is a lyrical drama, reminiscent of Tennessee Williams' style.
+Shy Matilda Hunsdorfer, nicknamed Tillie, prepares an experiment involving marigolds raised from seeds exposed to radioactivity for her science fair. She is, however, constantly thwarted by her self-centered and abusive mother, Beatrice, and by her extroverted yet unstable sister Ruth, who submits to her mother's will. Over the course of the play, Beatrice constantly tries to stamp out any opportunities Tillie has of succeeding, due to Beatrice's own lack of success in life. As the play progresses, the paths of the three characters diverge: Ruth has a nervous collapse while attempting to stand up to Beatrice, who, driven to the verge of insanity by her deep-seated enmity, impulsively kills the girls' pet rabbit, and wallows in her own perceived insignificance. Tillie meanwhile (much like her project's deformed yet beautiful, hardy marigolds) wins the science fair through sheer perseverance.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Effect of Gamma Rays on Man-in-the-Moon Marigolds](https://en.wikipedia.org/wiki/The_Effect_of_Gamma_Rays_on_Man-in-the-Moon_Marigolds) (CC BY-SA).

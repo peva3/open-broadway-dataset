@@ -1,30 +1,239 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321397"
 title: "Mandingo"
 slug: "mandingo-1961"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1961-05-22"
-closing_date: "1961-05-27"
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1961-05-22"
+  closing: "1961-05-27"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1961-05-22"
+      end: "1961-05-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Meg"
+      performer: "Arnold Moore"
+      person_id: "6726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neri"
+      performer: "Arnold Soboloff"
+      person_id: "6744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blanche Maxwell"
+      performer: "Brooke Hayward"
+      person_id: "13071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Memnon"
+      performer: "Clark Morgan"
+      person_id: "18724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Topaz"
+      performer: "Coley Wallace"
+      person_id: "19293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hammond Maxwell"
+      performer: "Dennis Hopper"
+      person_id: "23041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Calvin Brownlee"
+      performer: "Farley"
+      person_id: "25903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy"
+      performer: "Fran Bennett"
+      person_id: "34483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Warren Maxwell"
+      performer: "Franchot Tone"
+      person_id: "34934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucretia Borgia"
+      performer: "Georgia Burke"
+      person_id: "39694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Remick"
+      performer: "John A Topa"
+      person_id: "56730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellen"
+      performer: "Maurishka Ferro"
+      person_id: "77268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doc Redfield"
+      performer: "Philip Huston"
+      person_id: "89749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mede"
+      performer: "Rockne Tarkington"
+      person_id: "95245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alpha"
+      performer: "Ronald Moore"
+      person_id: "95788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Pearl"
+      performer: "Verta Smart"
+      person_id: "107052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tense"
+      performer: "Vinie Burrows"
+      person_id: "107505"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Louis MacMillan"
+      person_id: "69182"
+    - department: "design"
+      role: "production designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+  producers:
+    - role: "producer"
+      name: "Edward Friedman"
+      person_id: "27895"
+  crew:
+    - role: "production stage manager"
+      name: "James Gelb"
+      person_id: "51555"
+    - role: "stage manager"
+      name: "Pierre Epstein"
+      person_id: "90168"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Mandingo (play)"
+  url: "https://en.wikipedia.org/wiki/Mandingo_%28play%29"
+  pageid: 44477206
+  match_score: 11
+  summary: "Mandingo is an American theatrical play written by Jack Kirkland and based on the 1957 novel of the same name by Kyle Onstott. The cast of the Broadway production included Dennis Hopper, Brooke Hayward, Franchot Tone, Rockne Tarkington, and Georgia Burke. The story was made into a film by Paramount Pictures in 1975, directed by Richard Fleischer."
+  plot: "An African slave is trained to fight other slaves on an antebellum Southern plantation."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Mandingo
 
 *Original play · opened 22 May 1961 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+Mandingo is an American theatrical play written by Jack Kirkland and based on the 1957 novel of the same name by Kyle Onstott. The cast of the Broadway production included Dennis Hopper, Brooke Hayward, Franchot Tone, Rockne Tarkington, and Georgia Burke. The story was made into a film by Paramount Pictures in 1975, directed by Richard Fleischer.
 
 ## Run
 
@@ -34,8 +243,14 @@ sources:
 | Previewed from | — |
 | Closed | 1961-05-27 |
 | Performances | 8 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,7 +274,15 @@ sources:
 | Topaz | Coley Wallace |
 | Warren Maxwell | Franchot Tone |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,23 +310,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | James Gelb |
 | stage manager | Pierre Epstein |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Jack Kirkland |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+An African slave is trained to fight other slaves on an antebellum Southern plantation.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Mandingo (play)](https://en.wikipedia.org/wiki/Mandingo_%28play%29) (CC BY-SA).

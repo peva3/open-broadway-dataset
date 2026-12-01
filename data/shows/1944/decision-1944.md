@@ -1,25 +1,222 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320814"
 title: "Decision"
 slug: "decision-1944"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1944-02-02"
-closing_date: "1944-06-17"
-preview_date: null
-performances: 160
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1944-02-02"
+  closing: "1944-06-17"
+counts:
+  previews: null
+  performances: 160
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1944-02-02"
+      end: "1944-06-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Felix"
+      performer: "Dickie Van Patten"
+      person_id: "23553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virgie"
+      performer: "Georgia Burke"
+      person_id: "39694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Bowen"
+      performer: "Grace Mills"
+      person_id: "41637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harriet Howard"
+      performer: "Gwen Anderson"
+      person_id: "42394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Morgan"
+      performer: "Herbert Junior"
+      person_id: "46642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brown"
+      performer: "Homer Miles"
+      person_id: "47186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allen"
+      performer: "Howard Smith"
+      person_id: "47541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Baines"
+      performer: "Jean Casto"
+      person_id: "53473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy Riggs"
+      performer: "Laurence Hugo"
+      person_id: "65127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peters"
+      performer: "Lee Sanford"
+      person_id: "65722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anderson"
+      performer: "Len D Hollister"
+      person_id: "65921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Masters"
+      performer: "Matt Crowley"
+      person_id: "76564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. May Howard"
+      performer: "Merle Maddern"
+      person_id: "78269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Carey"
+      performer: "Paul Ford"
+      person_id: "87607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fitzgerald"
+      performer: "Paul Huber"
+      person_id: "87705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riggs"
+      performer: "Raymond Greenleaf"
+      person_id: "91711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bennett"
+      performer: "Rusty Lane"
+      person_id: "97017"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Edward Chodorov"
+      person_id: "27765"
+    - department: "design"
+      role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+  producers:
+    - role: "producer"
+      name: "Edward Choate"
+      person_id: "27764"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Decision
@@ -34,8 +231,14 @@ sources:
 | Previewed from | — |
 | Closed | 1944-06-17 |
 | Performances | 160 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,7 +262,15 @@ sources:
 | Tommy Riggs | Laurence Hugo |
 | Virgie | Georgia Burke |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,24 +290,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Edward Choate |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Edward Chodorov |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

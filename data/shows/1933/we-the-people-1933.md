@@ -1,25 +1,479 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317425"
 title: "We, The People"
 slug: "we-the-people-1933"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1933-01-21"
-closing_date: null
-preview_date: null
-performances: 49
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Empire Theatre"
-  city: "New York"
-  id: "7233"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1933-01-21"
+  closing: null
+counts:
+  previews: null
+  performances: 49
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Empire Theatre"
+      city: "New York"
+      start: "1933-01-21"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Passer-by"
+      performer: "Alan Hale"
+      person_id: "1833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edna Innes"
+      performer: "Alice John"
+      person_id: "3322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Fallon"
+      performer: "Arthur Ritchie"
+      person_id: "7262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albert Collins"
+      performer: "Blaine Cordner"
+      person_id: "11686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Trowbridge"
+      performer: "Burr Caruth"
+      person_id: "13527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Applegate"
+      performer: "Calvin Thomas"
+      person_id: "14026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passer-by"
+      performer: "Carlton Moss"
+      person_id: "14569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry Collins"
+      performer: "Carol Ashburn"
+      person_id: "14669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mark Brookwood"
+      performer: "Charles H Davis"
+      person_id: "16395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis Volterra"
+      performer: "Charles La+Torre"
+      person_id: "16607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passer-by"
+      performer: "Clement O'Loghlin"
+      person_id: "18971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Clerk"
+      performer: "David Appelbe"
+      person_id: "21498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morris Hirschbein"
+      performer: "David Leonard"
+      person_id: "21982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony Volterra"
+      performer: "Egisto Visser"
+      person_id: "28709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Davis"
+      performer: "Eleanor Phelps"
+      person_id: "29131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passer-by"
+      performer: "Florence Robinson"
+      person_id: "34233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Marden"
+      performer: "Forrest Taylor"
+      person_id: "34449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve Clinton"
+      performer: "Frank Wilson"
+      person_id: "36095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donald Collins"
+      performer: "Fred Herrick"
+      person_id: "36447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passer-by"
+      performer: "Frieda Altman"
+      person_id: "37158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Gregg"
+      performer: "George Christie"
+      person_id: "38514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Cunningham"
+      performer: "George Pembroke"
+      person_id: "39234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passer-by"
+      performer: "Gladys Walker"
+      person_id: "40884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Callahan"
+      performer: "Glenn Coulter"
+      person_id: "40959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frieda Davis"
+      performer: "Grace Mills"
+      person_id: "41637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Whipple"
+      performer: "Gregory Deane"
+      person_id: "41958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike Ramsay"
+      performer: "Harry Bellaver"
+      person_id: "43755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passer-by"
+      performer: "Harry Fischer"
+      person_id: "43961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luther Weeks"
+      performer: "Harry Moore"
+      person_id: "44251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allen Davis"
+      performer: "Herbert Rudley"
+      person_id: "46709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Moulton"
+      performer: "House Jameson"
+      person_id: "47338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Meadows"
+      performer: "Howard Miller"
+      person_id: "47488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daisy Costigan"
+      performer: "Jane Hamilton"
+      person_id: "52600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luke Smith"
+      performer: "Jean Sidney"
+      person_id: "53750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herman Spandau"
+      performer: "Jules J Bennett"
+      person_id: "60867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Klobutsko"
+      performer: "Juliana Taberna"
+      person_id: "61122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah Collins"
+      performer: "Katherine Emmett"
+      person_id: "62248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passer-by"
+      performer: "Lawrence Ellinger"
+      person_id: "65286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabella Volterra"
+      performer: "Maria Sermolino"
+      person_id: "73146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leo Schwartz"
+      performer: "Marvin S Borowsky"
+      person_id: "75487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "C. Carter Sloane"
+      performer: "Maurice Wells"
+      person_id: "77249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Winifred Drew"
+      performer: "Mildred Baker"
+      person_id: "79702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Stenographer"
+      performer: "Mildred Quigley"
+      person_id: "79856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellis Jones"
+      performer: "Orrin Burke"
+      person_id: "86166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passer-by"
+      performer: "Phil Sheridan"
+      person_id: "89627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willard Drew"
+      performer: "Pierre Watkins"
+      person_id: "90194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passer-by"
+      performer: "R Birrell Rawls"
+      person_id: "90627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Davis"
+      performer: "Ralph Theadore"
+      person_id: "91204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Ingersoll"
+      performer: "Randolph Hale"
+      person_id: "91326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Hines"
+      performer: "Sam Byrd"
+      person_id: "98048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elbert Purdy"
+      performer: "Thomas F Tracey"
+      person_id: "104460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stella Collins"
+      performer: "Valerie Valaire"
+      person_id: "106631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cleveland Thomas"
+      performer: "Walter N Greaza"
+      person_id: "109220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas Williamson"
+      performer: "William Ingersoll"
+      person_id: "110895"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Elmer Rice"
+      person_id: "30168"
+    - department: "design"
+      role: "scenic designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # We, The People
@@ -34,8 +488,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 49 |
-| Theatre | Empire Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Empire Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -74,7 +534,16 @@ sources:
 | Mary Klobutsko | Juliana Taberna |
 | Mike Ramsay | Harry Bellaver |
 | Morris Hirschbein | David Leonard |
-| Passer-by | Alan Hale, Carlton Moss, Clement O'Loghlin, Florence Robinson, Frieda Altman, Gladys Walker, Harry Fischer, Lawrence Ellinger, Phil Sheridan, R Birrell Rawls |
+| Passer-by | Carlton Moss |
+| Passer-by | Alan Hale |
+| Passer-by | Clement O'Loghlin |
+| Passer-by | Florence Robinson |
+| Passer-by | Frieda Altman |
+| Passer-by | Gladys Walker |
+| Passer-by | Harry Fischer |
+| Passer-by | Lawrence Ellinger |
+| Passer-by | Phil Sheridan |
+| Passer-by | R Birrell Rawls |
 | Peter Hines | Sam Byrd |
 | Robert Marden | Forrest Taylor |
 | Sarah Collins | Katherine Emmett |
@@ -87,7 +556,15 @@ sources:
 | William Davis | Ralph Theadore |
 | Winifred Drew | Mildred Baker |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -101,25 +578,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Aline Bernstein |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Elmer Rice |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

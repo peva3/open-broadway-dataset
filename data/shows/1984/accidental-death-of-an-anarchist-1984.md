@@ -1,30 +1,205 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311764"
 title: "Accidental Death of an Anarchist"
 slug: "accidental-death-of-an-anarchist-1984"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1984-11-15"
-closing_date: "1984-12-01"
-preview_date: null
-performances: 20
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1984-11-15"
+  closing: "1984-12-01"
+counts:
+  previews: null
+  performances: 20
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1984-11-15"
+      end: "1984-12-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "The Sergeant"
+      performer: "Bill Irwin"
+      person_id: "11166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Bellati"
+      performer: "Frank Biancamano"
+      person_id: "35224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inspector Bertozzo"
+      performer: "Gerry Bamman"
+      person_id: "40097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Pisani"
+      performer: "Joe Grifasi"
+      person_id: "56336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Fool"
+      performer: "Jonathan Pryce"
+      person_id: "59178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Reporter"
+      performer: "Maia Danziger"
+      person_id: "71678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Reporter"
+      performer: "Patti LuPone"
+      person_id: "87355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Bellati"
+      performer: "Raymond Serra"
+      person_id: "91795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inspector Bertozzo"
+      performer: "Robert Fitch"
+      person_id: "94102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Fool"
+      performer: "Seth Allen"
+      person_id: "99329"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Douglas C Wager"
+      person_id: "25643"
+    - department: "design"
+      role: "lighting designer"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
+    - department: "design"
+      role: "hair designer"
+      name: "Joseph Dal Corso"
+      person_id: "59522"
+    - department: "design"
+      role: "scenic designer"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "costume designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+  producers:
+    - role: "producer (co-producer)"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "producer"
+      name: "Hildy Parks"
+      person_id: "47057"
+  crew:
+    - role: "stage manager"
+      name: "Marc Schlackman"
+      person_id: "72054"
+    - role: "production stage manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Accidental Death of an Anarchist"
+  url: "https://en.wikipedia.org/wiki/Accidental_Death_of_an_Anarchist"
+  pageid: 177201
+  match_score: 4
+  summary: "Accidental Death of an Anarchist (Italian: Morte accidentale di un anarchico) is a play by Italian playwright Dario Fo that premiered in 1970. It has been performed across the world in more than forty countries. The play is based on the 1969 Piazza Fontana bombing and on the death of Giuseppe Pinelli, an Italian anarchist, during a police interrogation."
+  plot: "The play opens with Inspector Francesco Bertozzo interrogating a clever, quick-witted and mischievous fraudster, simply known as the Maniac, in Bertozzo's office on the third floor of the police headquarters in Milan. The Maniac constantly outsmarts the dim-witted Bertozzo and, when Bertozzo leaves the room, intercepts a phone call from Inspector Pissani. Pissani reveals to the Maniac that a judge is due at the police station to investigate the interrogation of an \"accidental\" death of the anarchist, while the Maniac pretends to be a colleague of Bertozzo's and tells Pissani that Bertozzo is \"blowing a raspberry\" at him. The Maniac decides to impersonate the judge, Marco Malipiero, an opportunity he has been waiting a while for, and to humiliate the policemen responsible for the \"accidental\" death of an Anarchist. After Bertozzo re-enters his office, the Maniac is forced out of the office, taking Bertozzo's coat and hat to use in his disguise. Bertozzo chases him, running into Pissani, who punches him in retaliation for \"blowing a raspberry\" at him.\nThe Maniac, now impersonating Malipiero, finds Pissani and his lackey, the Constable, in the room where the anarchist was during his interrogation. Telling them that he is Malipiero, the Maniac asks for the Superintendent, who was involved with the interrogation with Pissani and the Constable. The Maniac orders the three policemen to re-enact the events of the interrogation; in turn fabricating many of the events, such as changing beating the anarchist to making jokes with him, incorporating new lines into the transcript and even breaking out in song. When the investigation reaches the matter of the fall, the Constable reveals he grabbed the anarchist's shoe, in an attempt to stop him from falling. However, the Maniac notes that witnesses reported that the anarchist had both shoes on. When Pissani surmises that the anarchist was wearing a galosh, the Superintendent breaks into a rage, making Pissani accidentally reveal that the Superintendent pushed the anarchist out of the window. The two policemen then realise that the Maniac was listening. The phone in the office suddenly rings, which Pissani answers. He tells them that it is a journalist called Maria Feletti, whom the Superintendent agreed to meet to clear rumors about the interrogation, wanting to come up to the office.\nAs the presence of Judge Malipiero would endanger them, the policemen tell the Maniac to leave for the time being. Instead, the Maniac intends to disguise himself as a forensic expert from Rome, Captain Piccini. The Maniac leaves the office. Feletti nearly exposes the three policemen, until the Maniac re-enters, as an extravagantly-dressed amputee. The Maniac manages to concoct a story on how the anarchist died: one of the impatient policemen hit the anarchist in the neck, an ambulance being called; the anarchist then being led to the window for fresh air, and pushed accidentally out of the window due to uncoordinated balance between the two policemen leading him to the window. Feletti is unconvinced, noting how the death of the anarchist was reported by the police to be a suicide, opposed to their original comment that it was \"accidental\". Bertozzo suddenly enters, delivering a replica of a bomb from another attack. Bertozzo partially recognises the Maniac, as he knows Captain Piccini, but is dissuaded by Pissani and the Superintendent. Feletti begins to pick out the inconsistencies in the policemen's stories, and showing that bombers in Milan are fascists, not revolutionaries.\nBertozzo realises that \"Piccini\" is the Maniac, after seeing his coat and hat on a stand. Bertozzo, holding the policemen at gunpoint, orders Feletti to cuff the three policemen; getting the Maniac to show them his medical records, exposing him as a fraud. The Maniac reveals a tape recorder, which he used to record Pissani and the Superintendent's tirade, exposing their crime. The Maniac strips off his disguise, making him recognizable …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Accidental Death of an Anarchist
 
 *Original play · opened 15 November 1984 at the Belasco Theatre, New York*
+
+## Summary
+
+Accidental Death of an Anarchist (Italian: Morte accidentale di un anarchico) is a play by Italian playwright Dario Fo that premiered in 1970. It has been performed across the world in more than forty countries. The play is based on the 1969 Piazza Fontana bombing and on the death of Giuseppe Pinelli, an Italian anarchist, during a police interrogation.
 
 ## Run
 
@@ -34,21 +209,39 @@ sources:
 | Previewed from | — |
 | Closed | 1984-12-01 |
 | Performances | 20 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Captain Pisani | Joe Grifasi |
-| Chief Bellati | Frank Biancamano, Raymond Serra |
-| Inspector Bertozzo | Gerry Bamman, Robert Fitch |
-| The Fool | Jonathan Pryce, Seth Allen |
-| The Reporter | Maia Danziger, Patti LuPone |
+| Chief Bellati | Frank Biancamano |
+| Chief Bellati | Raymond Serra |
+| Inspector Bertozzo | Gerry Bamman |
+| Inspector Bertozzo | Robert Fitch |
+| The Fool | Jonathan Pryce |
+| The Fool | Seth Allen |
+| The Reporter | Maia Danziger |
+| The Reporter | Patti LuPone |
 | The Sergeant | Bill Irwin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,6 +276,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Robert L Borod |
 | stage manager | Marc Schlackman |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -91,17 +288,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play opens with Inspector Francesco Bertozzo interrogating a clever, quick-witted and mischievous fraudster, simply known as the Maniac, in Bertozzo's office on the third floor of the police headquarters in Milan. The Maniac constantly outsmarts the dim-witted Bertozzo and, when Bertozzo leaves the room, intercepts a phone call from Inspector Pissani. Pissani reveals to the Maniac that a judge is due at the police station to investigate the interrogation of an "accidental" death of the anarchist, while the Maniac pretends to be a colleague of Bertozzo's and tells Pissani that Bertozzo is "blowing a raspberry" at him. The Maniac decides to impersonate the judge, Marco Malipiero, an opportunity he has been waiting a while for, and to humiliate the policemen responsible for the "accidental" death of an Anarchist. After Bertozzo re-enters his office, the Maniac is forced out of the office, taking Bertozzo's coat and hat to use in his disguise. Bertozzo chases him, running into Pissani, who punches him in retaliation for "blowing a raspberry" at him.
+The Maniac, now impersonating Malipiero, finds Pissani and his lackey, the Constable, in the room where the anarchist was during his interrogation. Telling them that he is Malipiero, the Maniac asks for the Superintendent, who was involved with the interrogation with Pissani and the Constable. The Maniac orders the three policemen to re-enact the events of the interrogation; in turn fabricating many of the events, such as changing beating the anarchist to making jokes with him, incorporating new lines into the transcript and even breaking out in song. When the investigation reaches the matter of the fall, the Constable reveals he grabbed the anarchist's shoe, in an attempt to stop him from falling. However, the Maniac notes that witnesses reported that the anarchist had both shoes on. When Pissani surmises that the anarchist was wearing a galosh, the Superintendent breaks into a rage, making Pissani accidentally reveal that the Superintendent pushed the anarchist out of the window. The two policemen then realise that the Maniac was listening. The phone in the office suddenly rings, which Pissani answers. He tells them that it is a journalist called Maria Feletti, whom the Superintendent agreed to meet to clear rumors about the interrogation, wanting to come up to the office.
+As the presence of Judge Malipiero would endanger them, the policemen tell the Maniac to leave for the time being. Instead, the Maniac intends to disguise himself as a forensic expert from Rome, Captain Piccini. The Maniac leaves the office. Feletti nearly exposes the three policemen, until the Maniac re-enters, as an extravagantly-dressed amputee. The Maniac manages to concoct a story on how the anarchist died: one of the impatient policemen hit the anarchist in the neck, an ambulance being called; the anarchist then being led to the window for fresh air, and pushed accidentally out of the window due to uncoordinated balance between the two policemen leading him to the window. Feletti is unconvinced, noting how the death of the anarchist was reported by the police to be a suicide, opposed to their original comment that it was "accidental". Bertozzo suddenly enters, delivering a replica of a bomb from another attack. Bertozzo partially recognises the Maniac, as he knows Captain Piccini, but is dissuaded by Pissani and the Superintendent. Feletti begins to pick out the inconsistencies in the policemen's stories, and showing that bombers in Milan are fascists, not revolutionaries.
+Bertozzo realises that "Piccini" is the Maniac, after seeing his coat and hat on a stand. Bertozzo, holding the policemen at gunpoint, orders Feletti to cuff the three policemen; getting the Maniac to show them his medical records, exposing him as a fraud. The Maniac reveals a tape recorder, which he used to record Pissani and the Superintendent's tirade, exposing their crime. The Maniac strips off his disguise, making him recognizable …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Accidental Death of an Anarchist](https://en.wikipedia.org/wiki/Accidental_Death_of_an_Anarchist) (CC BY-SA).

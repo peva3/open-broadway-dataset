@@ -1,30 +1,248 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324062"
 title: "Skylight"
 slug: "skylight-1996"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1996-09-19"
-closing_date: "1996-12-29"
-preview_date: null
-performances: 116
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1996-09-19"
+  closing: "1996-12-29"
+counts:
+  previews: null
+  performances: 116
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1996-09-19"
+      end: "1996-12-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Edward Sergeant"
+      performer: "Christian Camargo"
+      person_id: "17808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kyra Hollis"
+      performer: "Lia Williams"
+      person_id: "67101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Sergeant"
+      performer: "Michael C Hall"
+      person_id: "78514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Sergeant"
+      performer: "Michael Gambon"
+      person_id: "78686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kyra Hollis"
+      performer: "Sarah Knowlton"
+      person_id: "98752"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Richard Eyre"
+      person_id: "92701"
+    - department: "design"
+      role: "sound designer"
+      name: "Freya Edwards"
+      person_id: "37150"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Gunter"
+      person_id: "57606"
+    - department: "design"
+      role: "lighting designer"
+      name: "Michael Lincoln"
+      person_id: "78902"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+  crew:
+    - role: "production stage manager"
+      name: "Susie Cordon"
+      person_id: "102263"
+    - role: "assistant stage manager"
+      name: "Thom Widmann"
+      person_id: "104316"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1996-09-15"
+  last_week: "1996-12-29"
+  weeks: 16
+  total_gross: 4514236
+  total_attendance: 107557
+  total_performances: 116
+  average_ticket: 41.97
+  average_capacity_pct: 79.4
+  best_week: "1996-10-06"
+  best_week_gross: 334249
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1996-09-15"
+      gross: 198489
+      attendance: 6777
+      capacity_pct: 80.07
+      performances: 0
+    - week: "1996-09-22"
+      gross: 240675
+      attendance: 7400
+      capacity_pct: 87.43
+      performances: 4
+    - week: "1996-09-29"
+      gross: 283586
+      attendance: 8201
+      capacity_pct: 96.89
+      performances: 8
+    - week: "1996-10-06"
+      gross: 334249
+      attendance: 8031
+      capacity_pct: 94.88
+      performances: 8
+    - week: "1996-10-13"
+      gross: 324630
+      attendance: 7060
+      capacity_pct: 83.41
+      performances: 8
+    - week: "1996-10-20"
+      gross: 318711
+      attendance: 6852
+      capacity_pct: 80.95
+      performances: 8
+    - week: "1996-10-27"
+      gross: 318341
+      attendance: 6977
+      capacity_pct: 82.43
+      performances: 8
+    - week: "1996-11-03"
+      gross: 283607
+      attendance: 6322
+      capacity_pct: 74.69
+      performances: 8
+    - week: "1996-11-10"
+      gross: 290810
+      attendance: 6596
+      capacity_pct: 77.93
+      performances: 8
+    - week: "1996-11-17"
+      gross: 283237
+      attendance: 6403
+      capacity_pct: 75.65
+      performances: 8
+    - week: "1996-11-24"
+      gross: 277986
+      attendance: 6444
+      capacity_pct: 76.13
+      performances: 8
+    - week: "1996-12-01"
+      gross: 282801
+      attendance: 6139
+      capacity_pct: 72.53
+      performances: 8
+    - week: "1996-12-08"
+      gross: 269239
+      attendance: 6033
+      capacity_pct: 71.28
+      performances: 8
+    - week: "1996-12-15"
+      gross: 258062
+      attendance: 5810
+      capacity_pct: 68.64
+      performances: 8
+    - week: "1996-12-22"
+      gross: 234397
+      attendance: 5308
+      capacity_pct: 62.71
+      performances: 8
+    - week: "1996-12-29"
+      gross: 315416
+      attendance: 7204
+      capacity_pct: 85.11
+      performances: 8
+wikipedia:
+  title: "Skylight (play)"
+  url: "https://en.wikipedia.org/wiki/Skylight_%28play%29"
+  pageid: 10718366
+  match_score: 13
+  summary: "Skylight is a play by British dramatist David Hare. The play premiered in the West End at the Royal National Theatre in 1995, moving to the Wyndham's Theatre in 1996. After opening on Broadway in 1996, it played again in the West End in 1997 at the Vaudeville Theatre. It was revived at Wyndham's Theatre in the West End in 2014, and that production transferred to Broadway in 2015."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Skylight
 
 *Original play · opened 19 September 1996 at the Royale Theatre, New York*
+
+## Summary
+
+Skylight is a play by British dramatist David Hare. The play premiered in the West End at the Royal National Theatre in 1995, moving to the Wyndham's Theatre in 1996. After opening on Broadway in 1996, it played again in the West End in 1997 at the Vaudeville Theatre. It was revived at Wyndham's Theatre in the West End in 2014, and that production transferred to Broadway in 2015.
 
 ## Run
 
@@ -34,18 +252,34 @@ sources:
 | Previewed from | — |
 | Closed | 1996-12-29 |
 | Performances | 116 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Edward Sergeant | Christian Camargo, Michael C Hall |
-| Kyra Hollis | Lia Williams, Sarah Knowlton |
+| Edward Sergeant | Christian Camargo |
+| Edward Sergeant | Michael C Hall |
+| Kyra Hollis | Lia Williams |
+| Kyra Hollis | Sarah Knowlton |
 | Tom Sergeant | Michael Gambon |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,6 +313,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Thom Widmann |
 | production stage manager | Susie Cordon |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -87,17 +325,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 16 |
+| First report | 1996-09-15 |
+| Last report | 1996-12-29 |
+| Total gross | $4,514,236 |
+| Paid attendance | 107,557 |
+| Reported performances | 116 |
+| Average ticket | $41.97 |
+| Average capacity | 79.4% |
+| Best week | 1996-10-06 · $334,249 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Skylight (play)](https://en.wikipedia.org/wiki/Skylight_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

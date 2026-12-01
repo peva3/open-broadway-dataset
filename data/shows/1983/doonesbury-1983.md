@@ -1,30 +1,259 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4295"
 title: "Doonesbury"
 slug: "doonesbury-1983"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1983-11-21"
-closing_date: "1984-02-19"
-preview_date: null
-performances: 104
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Biltmore Theatre"
-  city: "New York"
-  id: "5199"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1983-11-21"
+  closing: "1984-02-19"
+counts:
+  previews: null
+  performances: 104
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Biltmore Theatre"
+      city: "New York"
+      start: "1983-11-21"
+      end: "1984-02-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Zonker"
+      performer: "Albert Macklin"
+      person_id: "2153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joanie"
+      performer: "Barbara Andres"
+      person_id: "8110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joanie"
+      performer: "Deborah Darr"
+      person_id: "22676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J.J."
+      performer: "Eve Bennett Gordon"
+      person_id: "32757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke"
+      performer: "Gary Beach"
+      person_id: "37674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Honey"
+      performer: "Janet Wong"
+      person_id: "52966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J.J."
+      performer: "Kate Burton"
+      person_id: "62001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "B.D."
+      performer: "Keith Szarabajka"
+      person_id: "63027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boopsie"
+      performer: "Laura Dean"
+      person_id: "64887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Honey"
+      performer: "Lauren Tom"
+      person_id: "65101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mark"
+      performer: "Mark Linn Baker"
+      person_id: "74710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "B.D."
+      performer: "Max Cantor"
+      person_id: "77306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Provost"
+      performer: "Peter Shawn"
+      person_id: "89430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike Doonesbury"
+      performer: "Ralph Bruneau"
+      person_id: "91019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice of President Reagan"
+      performer: "Reathel Bean"
+      person_id: "91845"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Elizabeth Swados"
+      person_id: "29770"
+    - department: "music"
+      role: "orchestrator"
+      name: "Elizabeth Swados"
+      person_id: "29770"
+    - department: "music"
+      role: "musical director"
+      name: "Jeff Waxman"
+      person_id: "54239"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Steve Skinner"
+      person_id: "101598"
+    - department: "direction"
+      role: "director"
+      name: "Jacques Levy"
+      person_id: "51029"
+    - department: "direction"
+      role: "choreographer"
+      name: "Margo Sappington"
+      person_id: "72861"
+    - department: "design"
+      role: "lighting designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "costume designer"
+      name: "Patricia McGourty"
+      person_id: "87050"
+    - department: "design"
+      role: "scenic designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "sound designer"
+      name: "Tom Morse"
+      person_id: "105525"
+  producers:
+    - role: "producer (in association with)"
+      name: "Universal Pictures"
+      person_id: "106438"
+  crew:
+    - role: "stage manager"
+      name: "Deborah Clelland"
+      person_id: "22671"
+    - role: "production stage manager"
+      name: "Warren Crane"
+      person_id: "109491"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Doonesbury (musical)"
+  url: "https://en.wikipedia.org/wiki/Doonesbury_%28musical%29"
+  pageid: 5589874
+  match_score: 10
+  summary: "Doonesbury, also known as Doonesbury: A Musical Comedy, is a 1983 musical with a book and lyrics by Garry Trudeau and music by Elizabeth Swados.\nBased on Trudeau's comic strip of the same name, it served to change the format of the strip from an episodic satire of college campus life that existed on a floating timeline to a more character driven, serialized political cartoon series in which characters changed, aged, and died, while still retaining a satirical political bent. Notably, the play depicts the core cast of characters—perpetually twenty-something undergraduates for the first twelve years of the strip's run—graduating college.\nTrudeau took a nearly two-year sabbatical from writing the comic strip to develop the project."
+  plot: "The play takes place over the course of two days, represented by two acts. During scene transitions, a backdrop of the White House descends in front of the stage and unseen voice actors engage in brief skits parodying the Reagan administration.\n\nAct I\nReporter Roland Hedley travels to the fictional Walden College to profile a group of students in the graduating class of 1983, the members of \"Walden Commune,\" an ersatz commune started by a diverse group of students in the 1970s: everyman Mike Doonesbury, jock B.D., campus radio host Mark Slackmeyer, stoner Zonker Harris, and B.D.'s ditzy girlfriend Boopsie (\"Graduation\"). Having spent the duration of college living together, the group are preparing to go their separate ways for the first time in years, with varying degrees of optimism towards their futures: B.D. has been drafted by the Dallas Cowboys professional football team; Mike is preparing to propose to his girlfriend, aspiring artist J.J., to whom he also plans to lose his virginity (\"Just One Night\"); Mark faces unemployment, as his job at the radio station ends with graduation; and Zonker, fearful of adult responsibility, escapes into fantasy and looks for excuses not to leave Walden (\"I Came to Tan\").\nMeanwhile, Zonker's career criminal uncle, Duke, appears before a federal court after unknowingly selling cocaine to undercover FBI agents in a sting operation. Against the counsel of his henchwoman and sidekick Honey Huan, Duke represents himself, claiming he intended to use the profits for altruistic purposes (\"Guilty\").\nBack at Walden, Mike and J.J. argue over the phone after she learns that he invited her estranged mother, attorney Joanie, to his graduation. Later, Joanie—who once lived at the commune as den mother—arrives with her son, Jeffrey, from her second marriage, reuniting with the Walden Commune group. Boopsie reveals her plans to become a Dallas Cowboys cheerleader so she can follow B.D. on the road (\"I Can Have it All\"), while Mark reveals Mike's proposal plans to the rest of the group.\nBack at the courthouse, Duke is found guilty and sentenced to probation, with the additional requirement that he open and manage a drug rehabilitation center for the next five years.\nJ.J. arrives at Walden, only to discover that Mike has meticulously planned out every aspect of their weekend down to the minute. Joanie returns from grocery shopping and attempts to mediate the tensions between the two, which only leads to an argument between mother and daughter (\"Get Together\"). At the campus radio station, Hedley and Mark campaign on-air to get Mark hired by another radio station after he graduates (\"Baby Boom Boogie Boy\").\nThat night, the members of Walden, Joanie, and J.J. come together for their final meal together, which descends into a roast as they mock Mike's cooking (\"Another Memorable Meal\"). Zonker proposes that the group continue living together after graduation, only to realize everyone else is looking forward to moving on with their lives. As the evening ends, Duke blasts down the front door with a grenade launcher, announcing that he's purchased the commune to turn into a rehab center.\n\nAct II\nThe next morning, the resident of the Commune awake to Duke bulldozing the meadow surrounding the building, and they engage in a debate with him about whether it's \"just a house\" (\"Just a House\"). Joanie intervenes, telling Duke that she'll represent the residents pro bono and will seek an injunction against him for redeveloping the house without a rezoning permit. A nonplussed Duke resumes bulldozing as Mike and Joanie leave for the courthouse.\nBoopsie and B.D. attempt to discuss the future of their relationship when B.D. receives a call from his agent Sid Kibbitz, informing him that he's been traded to Tampa Bay in exchange for a tour bus. Crushed that he was valued so little by the team, B.D. leaves, prompting Honey and Boopsie to commiserate on their complicated relationships with men (\"Complicated Man\"). Outside, …"
+  awards_text: "Theatre World Award (Dean, winner)\nGrammy Award for Best Cast Show Album (nominee)\nDrama Desk Award for Outstanding Book (nominee)\nDrama Desk Award for Outstanding Lyrics (nominee)\nDrama Desk Award for Outstanding Featured Actress in a Musical (Dean, nominee)\nDrama Desk Award for Outstanding Director of a Musical (nominee)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Doonesbury
 
 *Original musical · opened 21 November 1983 at the Biltmore Theatre, New York*
+
+## Summary
+
+Doonesbury, also known as Doonesbury: A Musical Comedy, is a 1983 musical with a book and lyrics by Garry Trudeau and music by Elizabeth Swados.
+Based on Trudeau's comic strip of the same name, it served to change the format of the strip from an episodic satire of college campus life that existed on a floating timeline to a more character driven, serialized political cartoon series in which characters changed, aged, and died, while still retaining a satirical political bent. Notably, the play depicts the core cast of characters—perpetually twenty-something undergraduates for the first twelve years of the strip's run—graduating college.
+Trudeau took a nearly two-year sabbatical from writing the comic strip to develop the project.
 
 ## Run
 
@@ -34,26 +263,40 @@ sources:
 | Previewed from | — |
 | Closed | 1984-02-19 |
 | Performances | 104 |
-| Theatre | Biltmore Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Biltmore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| B.D. | Keith Szarabajka, Max Cantor |
+| B.D. | Keith Szarabajka |
+| B.D. | Max Cantor |
 | Boopsie | Laura Dean |
 | Duke | Gary Beach |
-| Honey | Janet Wong, Lauren Tom |
-| J.J. | Eve Bennett Gordon, Kate Burton |
-| Joanie | Barbara Andres, Deborah Darr |
+| Honey | Janet Wong |
+| Honey | Lauren Tom |
+| J.J. | Eve Bennett Gordon |
+| J.J. | Kate Burton |
+| Joanie | Deborah Darr |
+| Joanie | Barbara Andres |
 | Mark | Mark Linn Baker |
 | Mike Doonesbury | Ralph Bruneau |
 | Provost | Peter Shawn |
 | Voice of President Reagan | Reathel Bean |
 | Zonker | Albert Macklin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -97,6 +340,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Warren Crane |
 | stage manager | Deborah Clelland |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -109,17 +356,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre operator | The Nederlander Organization |
 | theatre owner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play takes place over the course of two days, represented by two acts. During scene transitions, a backdrop of the White House descends in front of the stage and unseen voice actors engage in brief skits parodying the Reagan administration.
+
+Act I
+Reporter Roland Hedley travels to the fictional Walden College to profile a group of students in the graduating class of 1983, the members of "Walden Commune," an ersatz commune started by a diverse group of students in the 1970s: everyman Mike Doonesbury, jock B.D., campus radio host Mark Slackmeyer, stoner Zonker Harris, and B.D.'s ditzy girlfriend Boopsie ("Graduation"). Having spent the duration of college living together, the group are preparing to go their separate ways for the first time in years, with varying degrees of optimism towards their futures: B.D. has been drafted by the Dallas Cowboys professional football team; Mike is preparing to propose to his girlfriend, aspiring artist J.J., to whom he also plans to lose his virginity ("Just One Night"); Mark faces unemployment, as his job at the radio station ends with graduation; and Zonker, fearful of adult responsibility, escapes into fantasy and looks for excuses not to leave Walden ("I Came to Tan").
+Meanwhile, Zonker's career criminal uncle, Duke, appears before a federal court after unknowingly selling cocaine to undercover FBI agents in a sting operation. Against the counsel of his henchwoman and sidekick Honey Huan, Duke represents himself, claiming he intended to use the profits for altruistic purposes ("Guilty").
+Back at Walden, Mike and J.J. argue over the phone after she learns that he invited her estranged mother, attorney Joanie, to his graduation. Later, Joanie—who once lived at the commune as den mother—arrives with her son, Jeffrey, from her second marriage, reuniting with the Walden Commune group. Boopsie reveals her plans to become a Dallas Cowboys cheerleader so she can follow B.D. on the road ("I Can Have it All"), while Mark reveals Mike's proposal plans to the rest of the group.
+Back at the courthouse, Duke is found guilty and sentenced to probation, with the additional requirement that he open and manage a drug rehabilitation center for the next five years.
+J.J. arrives at Walden, only to discover that Mike has meticulously planned out every aspect of their weekend down to the minute. Joanie returns from grocery shopping and attempts to mediate the tensions between the two, which only leads to an argument between mother and daughter ("Get Together"). At the campus radio station, Hedley and Mark campaign on-air to get Mark hired by another radio station after he graduates ("Baby Boom Boogie Boy").
+That night, the members of Walden, Joanie, and J.J. come together for their final meal together, which descends into a roast as they mock Mike's cooking ("Another Memorable Meal"). Zonker proposes that the group continue living together after graduation, only to realize everyone else is looking forward to moving on with their lives. As the evening ends, Duke blasts down the front door with a grenade launcher, announcing that he's purchased the commune to turn into a rehab center.
+
+Act II
+The next morning, the resident of the Commune awake to Duke bulldozing the meadow surrounding the building, and they engage in a debate with him about whether it's "just a house" ("Just a House"). Joanie intervenes, telling Duke that she'll represent the residents pro bono and will seek an injunction against him for redeveloping the house without a rezoning permit. A nonplussed Duke resumes bulldozing as Mike and Joanie leave for the courthouse.
+Boopsie and B.D. attempt to discuss the future of their relationship when B.D. receives a call from his agent Sid Kibbitz, informing him that he's been traded to Tampa Bay in exchange for a tour bus. Crushed that he was valued so little by the team, B.D. leaves, prompting Honey and Boopsie to commiserate on their complicated relationships with men ("Complicated Man"). Outside, …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Doonesbury (musical)](https://en.wikipedia.org/wiki/Doonesbury_%28musical%29) (CC BY-SA).

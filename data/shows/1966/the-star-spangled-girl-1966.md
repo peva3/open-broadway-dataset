@@ -1,30 +1,164 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323163"
 title: "The Star-Spangled Girl"
 slug: "the-star-spangled-girl-1966"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1966-12-21"
-closing_date: "1967-08-05"
-preview_date: null
-performances: 261
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1966-12-21"
+  closing: "1967-08-05"
+counts:
+  previews: null
+  performances: 261
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1966-12-21"
+      end: "1967-08-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Andy Hobart"
+      performer: "Anthony Perkins"
+      person_id: "6239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sophie Rauschmeyer"
+      performer: "Connie Stevens"
+      person_id: "19477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sophie Rauschmeyer"
+      performer: "Melinda Plank"
+      person_id: "78082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norman Cornell"
+      performer: "Richard Benjamin"
+      person_id: "92517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norman Cornell"
+      performer: "William Bogert"
+      person_id: "110270"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "George Axelrod"
+      person_id: "38314"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "scenic designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+  producers:
+    - role: "producer"
+      name: "Subber"
+      person_id: "97825"
+  crew:
+    - role: "production stage manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "stage manager"
+      name: "Wisner Washam"
+      person_id: "112058"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Star-Spangled Girl"
+  url: "https://en.wikipedia.org/wiki/The_Star-Spangled_Girl"
+  pageid: 4484269
+  match_score: 4
+  summary: "The Star-Spangled Girl is a comedy written by Neil Simon. The play is set in San Francisco, California, in the 1960s."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Star-Spangled Girl
 
 *Original play · opened 21 December 1966 at the Plymouth Theatre, New York*
+
+## Summary
+
+The Star-Spangled Girl is a comedy written by Neil Simon. The play is set in San Francisco, California, in the 1960s.
 
 ## Run
 
@@ -34,18 +168,34 @@ sources:
 | Previewed from | — |
 | Closed | 1967-08-05 |
 | Performances | 261 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Andy Hobart | Anthony Perkins |
-| Norman Cornell | Richard Benjamin, William Bogert |
-| Sophie Rauschmeyer | Connie Stevens, Melinda Plank |
+| Norman Cornell | William Bogert |
+| Norman Cornell | Richard Benjamin |
+| Sophie Rauschmeyer | Connie Stevens |
+| Sophie Rauschmeyer | Melinda Plank |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,6 +229,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | William Dodds |
 | stage manager | Wisner Washam |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -89,17 +243,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production assistant to mr. smith | David Guthrie |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Star-Spangled Girl](https://en.wikipedia.org/wiki/The_Star-Spangled_Girl) (CC BY-SA).

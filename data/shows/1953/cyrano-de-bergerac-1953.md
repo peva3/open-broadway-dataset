@@ -1,30 +1,487 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322035"
 title: "Cyrano de Bergerac"
 slug: "cyrano-de-bergerac-1953"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1953-11-11"
-closing_date: "1953-11-22"
-preview_date: null
-performances: 15
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "City Center"
-  city: "New York"
-  id: "7191"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1953-11-11"
+  closing: "1953-11-22"
+counts:
+  previews: null
+  performances: 15
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "City Center"
+      city: "New York"
+      start: "1953-11-11"
+      end: "1953-11-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brisaille"
+      performer: "Albert Whitley"
+      person_id: "2285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Nun"
+      performer: "Ann Chisholm"
+      person_id: "5216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roxane"
+      performer: "Arlene Dahl"
+      person_id: "6567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet of Gascoyne"
+      performer: "Arthur Walsh"
+      person_id: "7376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Porter"
+      performer: "Benedict MacQuarrie"
+      person_id: "9361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lise"
+      performer: "Betty Bartley"
+      person_id: "10476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Meddler"
+      performer: "Bill Butler"
+      person_id: "11062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Musketeer"
+      performer: "Carl Albertson"
+      person_id: "14215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Flower Girl"
+      performer: "Carmen Alvarez"
+      person_id: "14601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Guardsman"
+      performer: "Charles Summers"
+      person_id: "17024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vicomte de Valvert"
+      performer: "Dean Cetrulo"
+      person_id: "22560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christian De Neuvillette"
+      performer: "Douglas Watson"
+      person_id: "25763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eva Rubinstein"
+      person_id: "32667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carbon de Castel Jaloux"
+      performer: "G Wood"
+      person_id: "37394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet of Gascoyne"
+      performer: "Garry Cowen"
+      person_id: "37649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gordon Nelson"
+      person_id: "41329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Honey Waldman"
+      person_id: "47207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Marquis"
+      performer: "Jack Fletcher"
+      person_id: "50243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ragueneau"
+      performer: "Jacques Aubuchon"
+      person_id: "51001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Marthe"
+      performer: "Jarmila Daubek"
+      person_id: "53079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Comedienne"
+      performer: "Jill Kraft"
+      person_id: "55388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jill McAnney"
+      person_id: "55393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Poet"
+      performer: "John Glennon"
+      person_id: "57565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cyrano de Bergerac"
+      performer: "José Ferrer"
+      person_id: "60417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet of Gascoyne"
+      performer: "Lee Danna"
+      person_id: "65597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Montfleury"
+      performer: "Leopold Badia"
+      person_id: "66562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lily Lodge"
+      person_id: "67657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Claire"
+      performer: "Linda Berlin"
+      person_id: "67718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Orange Girl"
+      performer: "Lori March"
+      person_id: "68650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Nun"
+      performer: "Marijane Maricle"
+      person_id: "73802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Muriel Dooley"
+      person_id: "82924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roxane's Duenna"
+      performer: "Paula Laurence"
+      person_id: "88147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Cavalier"
+      performer: "Peter Brandon"
+      person_id: "89044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cook"
+      performer: "Peter Buchan"
+      person_id: "89049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet of Gascoyne"
+      performer: "Peter Harris"
+      person_id: "89211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Le Bret"
+      performer: "Philip Huston"
+      person_id: "89749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cook"
+      performer: "Philip Prindle"
+      person_id: "89819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Comte de Guiche"
+      performer: "Ralph Clanton"
+      person_id: "91031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lackey"
+      performer: "Richard Cowdery"
+      person_id: "92625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet of Gascoyne"
+      performer: "Robert Lansing"
+      person_id: "94387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Roberta MacDonald"
+      person_id: "95069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Capuchin"
+      performer: "Robinson Stone"
+      person_id: "95208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen's Son"
+      performer: "Sandy Campbell"
+      person_id: "98533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellerose"
+      performer: "Stanley Carlson"
+      person_id: "100851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Soubrette"
+      performer: "Tamar Cooper"
+      person_id: "102974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet of Gascoyne"
+      performer: "Toby Allen"
+      person_id: "105187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Lackey"
+      performer: "Tom Tryon"
+      person_id: "105652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Poet"
+      performer: "Vincent Donahue"
+      person_id: "107412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother Marguerite"
+      performer: "Viola Roache"
+      person_id: "107596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Citizen"
+      performer: "Wallace Widdecombe"
+      person_id: "108855"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Paul Bowles"
+      person_id: "87470"
+    - department: "direction"
+      role: "director (staging)"
+      name: "José Ferrer"
+      person_id: "60417"
+    - department: "design"
+      role: "costume designer"
+      name: "Emeline Roche"
+      person_id: "30546"
+    - department: "design"
+      role: "scenic designer"
+      name: "Richard Whorf"
+      person_id: "93261"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "Buford Armitage"
+      person_id: "13456"
+    - role: "stage manager"
+      name: "Jess Kimmel"
+      person_id: "55080"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Cyrano de Bergerac (play)"
+  url: "https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29"
+  pageid: 1506060
+  match_score: 8
+  summary: "Cyrano de Bergerac ( SIRR-ə-noh də BUR-zhə-rak, – BAIR-, French: [siʁano d(ə) bɛʁʒəʁak]) is a French play written in 1897 by Edmond Rostand. The play  includes elements of the life of the 17th-century novelist and playwright Cyrano de Bergerac, along with elements of invention and myth. Cyrano's large nose is based on reality (see the accompanying portrait)  but in performance of the play is usually exaggerated.\nThe entire play is written in verse, in rhyming couplets of twelve syllables per line, very close to the classical alexandrine form, but the verses sometimes lack a caesura. It is also meticulously researched, down to the names of the members of the Académie française and the dames précieuses glimpsed before the performance in the first scene.\nThe play has been translated and performed many times, and it is responsible for introducing the word panache into the English language. The character of Cyrano himself makes reference to \"my panache\" in the play. The most famous English translations are those by Brian Hooker, Anthony Burgess, and Louis Untermeyer."
+  plot: "Hercule Savinien de Cyrano de Bergerac, a cadet (nobleman serving as a soldier) in the French Army, is a brash, strong-willed man of many talents. In addition to being a remarkable duelist, he is a gifted, joyful poet who also plays music. However, he has an obnoxiously large nose, which causes him to doubt himself. This doubt prevents him from expressing his love for his distant cousin, the beautiful and intellectual Roxane, as he believes that his ugliness would bar him from the \"dream of being loved by even an ugly woman.\"  Roxane loves the fair Christian de Neuvillette, who is too tongue-tied to romance her.  Cyrano famously writes love letters to Roxane, pretending to be Christian."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Cyrano de Bergerac
 
 *Revival play · opened 11 November 1953 at the City Center, New York*
+
+## Summary
+
+Cyrano de Bergerac ( SIRR-ə-noh də BUR-zhə-rak, – BAIR-, French: [siʁano d(ə) bɛʁʒəʁak]) is a French play written in 1897 by Edmond Rostand. The play  includes elements of the life of the 17th-century novelist and playwright Cyrano de Bergerac, along with elements of invention and myth. Cyrano's large nose is based on reality (see the accompanying portrait)  but in performance of the play is usually exaggerated.
+The entire play is written in verse, in rhyming couplets of twelve syllables per line, very close to the classical alexandrine form, but the verses sometimes lack a caesura. It is also meticulously researched, down to the names of the members of the Académie française and the dames précieuses glimpsed before the performance in the first scene.
+The play has been translated and performed many times, and it is responsible for introducing the word panache into the English language. The character of Cyrano himself makes reference to "my panache" in the play. The most famous English translations are those by Brian Hooker, Anthony Burgess, and Louis Untermeyer.
 
 ## Run
 
@@ -34,8 +491,14 @@ sources:
 | Previewed from | — |
 | Closed | 1953-11-22 |
 | Performances | 15 |
-| Theatre | City Center |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | City Center, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +514,8 @@ sources:
 | A Marquis | Jack Fletcher |
 | A Meddler | Bill Butler |
 | A Musketeer | Carl Albertson |
-| A Nun | Ann Chisholm, Marijane Maricle |
+| A Nun | Ann Chisholm |
+| A Nun | Marijane Maricle |
 | A Poet | Vincent Donahue |
 | A Porter | Benedict MacQuarrie |
 | A Soubrette | Tamar Cooper |
@@ -60,14 +524,26 @@ sources:
 | Another Poet | John Glennon |
 | Bellerose | Stanley Carlson |
 | Brisaille | Albert Whitley |
-| Cadet of Gascoyne | Arthur Walsh, Garry Cowen, Lee Danna, Peter Harris, Robert Lansing, Toby Allen |
+| Cadet of Gascoyne | Toby Allen |
+| Cadet of Gascoyne | Garry Cowen |
+| Cadet of Gascoyne | Lee Danna |
+| Cadet of Gascoyne | Arthur Walsh |
+| Cadet of Gascoyne | Peter Harris |
+| Cadet of Gascoyne | Robert Lansing |
 | Carbon de Castel Jaloux | G Wood |
 | Christian De Neuvillette | Douglas Watson |
 | Citizen's Son | Sandy Campbell |
 | Comte de Guiche | Ralph Clanton |
-| Cook | Peter Buchan, Philip Prindle |
+| Cook | Peter Buchan |
+| Cook | Philip Prindle |
 | Cyrano de Bergerac | José Ferrer |
-| Ensemble | Eva Rubinstein, Honey Waldman, Jill McAnney, Lily Lodge, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Muriel Dooley, Roberta MacDonald |
+| Ensemble | Eva Rubinstein |
+| Ensemble | Honey Waldman |
+| Ensemble | Jill McAnney |
+| Ensemble | Lily Lodge |
+| Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Ensemble | Muriel Dooley |
+| Ensemble | Roberta MacDonald |
 | Le Bret | Philip Huston |
 | Lise | Betty Bartley |
 | Montfleury | Leopold Badia |
@@ -80,7 +556,11 @@ sources:
 | Unnamed role | Gordon Nelson |
 | Vicomte de Valvert | Dean Cetrulo |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -114,23 +594,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Buford Armitage |
 | stage manager | Jess Kimmel |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Edmond Rostand |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Hercule Savinien de Cyrano de Bergerac, a cadet (nobleman serving as a soldier) in the French Army, is a brash, strong-willed man of many talents. In addition to being a remarkable duelist, he is a gifted, joyful poet who also plays music. However, he has an obnoxiously large nose, which causes him to doubt himself. This doubt prevents him from expressing his love for his distant cousin, the beautiful and intellectual Roxane, as he believes that his ugliness would bar him from the "dream of being loved by even an ugly woman."  Roxane loves the fair Christian de Neuvillette, who is too tongue-tied to romance her.  Cyrano famously writes love letters to Roxane, pretending to be Christian.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Cyrano de Bergerac (play)](https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29) (CC BY-SA).

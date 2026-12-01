@@ -1,30 +1,322 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2570"
 title: "3 for Tonight"
 slug: "3-for-tonight-1955"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1955-04-06"
-closing_date: "1955-06-18"
-preview_date: null
-performances: 85
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1955-04-06"
+  closing: "1955-06-18"
+counts:
+  previews: null
+  performances: 85
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1955-04-06"
+      end: "1955-06-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Chorus"
+      performer: "Andrew Case"
+      person_id: "4670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Betty Benson"
+      person_id: "10482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Brad Thomas"
+      person_id: "12588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Diane Doxee"
+      person_id: "23368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Dorothy Gill"
+      person_id: "25102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Elaine Drew"
+      person_id: "28862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Gina Christen"
+      person_id: "40577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gower Champion"
+      person_id: "41384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Harry Belafonte"
+      person_id: "43752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Story Teller"
+      performer: "Hiram Sherman"
+      person_id: "47087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Jack Steele"
+      person_id: "50681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Jerry Madison"
+      person_id: "54977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Jimmy Harris"
+      person_id: "55663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "John Bennett"
+      person_id: "56889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Joyce L Foss"
+      person_id: "60526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Karen Vonne"
+      person_id: "61850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marge Champion"
+      person_id: "72749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Mark Karl"
+      person_id: "74683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Nancy Harp"
+      person_id: "83493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Ned Romero"
+      person_id: "84063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Richard Wessler"
+      person_id: "93255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Robert Brink"
+      person_id: "93799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Robert Miller"
+      person_id: "94546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Robert Trevis"
+      person_id: "94906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Impressions"
+      performer: "Walter Schumann"
+      person_id: "109305"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (additional music)"
+      name: "Jack Norworth"
+      person_id: "50537"
+    - department: "music"
+      role: "music arranger"
+      name: "Nathan Scott"
+      person_id: "83946"
+    - department: "music"
+      role: "conductor"
+      name: "Richard Pribor"
+      person_id: "93057"
+    - department: "music"
+      role: "composer"
+      name: "Walter Schumann"
+      person_id: "109305"
+    - department: "direction"
+      role: "director"
+      name: "Gower Champion"
+      person_id: "41384"
+  producers:
+    - role: "producer"
+      name: "Charles Laughton"
+      person_id: "16624"
+  crew:
+    - role: "stage manager"
+      name: "Irving Sudrow"
+      person_id: "48811"
+    - role: "assistant stage manager"
+      name: "Thomas Wright"
+      person_id: "104827"
+  orchestra:
+    - instrument: "percussion"
+      performer: "Bob Morrison"
+      person_id: "12100"
+      chair: null
+    - instrument: "guitarist for mr. belafonte"
+      performer: "Millard Thomas"
+      person_id: "79958"
+      chair: null
+    - instrument: "bass"
+      performer: "Milton Nadel"
+      person_id: "80112"
+      chair: null
+    - instrument: "woodwinds"
+      performer: "Sherwin Lichtenfield"
+      person_id: "99840"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "3 for Tonight"
+  url: "https://en.wikipedia.org/wiki/3_for_Tonight"
+  pageid: 69817162
+  match_score: 9
+  summary: "3 for Tonight is a musical revue in two acts with music by composer Walter Schumann and lyrics by Robert Wells. It premiered at the Plymouth Theatre on Broadway in 1955, where it played for 85 performances."
+  plot: "3 for Tonight had music composed by Walter Schumann and lyrics by Robert Wells. In addition to the original material by Schumann and Wells, the revue also included the song \"In That Great Gettin' Up Mornin\" by Jester Hairston and two songs by Jack Norworth, \"By the Light of the Silvery Moon\" and \"Shine on, Harvest Moon\".\n3 for Tonight was described as \"not really a concert, not really a revue,\" instead a night of music celebrating the talents of the performers. It did not have a unifying theme or narrative, nor a specific style or era of music. A Time Magazine review of the show described it as \"sceneryless and recital-like.\""
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # 3 for Tonight
 
 *Original revue · opened 06 April 1955 at the Plymouth Theatre, New York*
+
+## Summary
+
+3 for Tonight is a musical revue in two acts with music by composer Walter Schumann and lyrics by Robert Wells. It premiered at the Plymouth Theatre on Broadway in 1955, where it played for 85 performances.
 
 ## Run
 
@@ -34,19 +326,50 @@ sources:
 | Previewed from | — |
 | Closed | 1955-06-18 |
 | Performances | 85 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Chorus | Andrew Case, Brad Thomas, Diane Doxee, Dorothy Gill, Elaine Drew, Gina Christen, Jack Steele, Jerry Madison, Jimmy Harris, John Bennett, Joyce L Foss, Karen Vonne, Mark Karl, Nancy Harp, Ned Romero, Richard Wessler, Robert Brink, Robert Miller, Robert Trevis |
+| Chorus | Brad Thomas |
+| Chorus | Diane Doxee |
+| Chorus | Dorothy Gill |
+| Chorus | Elaine Drew |
+| Chorus | Gina Christen |
+| Chorus | Andrew Case |
+| Chorus | Jack Steele |
+| Chorus | Jerry Madison |
+| Chorus | Jimmy Harris |
+| Chorus | John Bennett |
+| Chorus | Joyce L Foss |
+| Chorus | Karen Vonne |
+| Chorus | Mark Karl |
+| Chorus | Nancy Harp |
+| Chorus | Ned Romero |
+| Chorus | Richard Wessler |
+| Chorus | Robert Brink |
+| Chorus | Robert Miller |
+| Chorus | Robert Trevis |
 | Impressions | Walter Schumann |
-| Performer | Betty Benson, Gower Champion, Harry Belafonte, Marge Champion |
+| Performer | Betty Benson |
+| Performer | Gower Champion |
+| Performer | Harry Belafonte |
+| Performer | Marge Champion |
 | Story Teller | Hiram Sherman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -62,6 +385,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | Role | Person |
 | --- | --- |
 | director | Gower Champion |
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -97,16 +424,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre operator | Select Operating Corporation |
 | theatre owner | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+3 for Tonight had music composed by Walter Schumann and lyrics by Robert Wells. In addition to the original material by Schumann and Wells, the revue also included the song "In That Great Gettin' Up Mornin" by Jester Hairston and two songs by Jack Norworth, "By the Light of the Silvery Moon" and "Shine on, Harvest Moon".
+3 for Tonight was described as "not really a concert, not really a revue," instead a night of music celebrating the talents of the performers. It did not have a unifying theme or narrative, nor a specific style or era of music. A Time Magazine review of the show described it as "sceneryless and recital-like."
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [3 for Tonight](https://en.wikipedia.org/wiki/3_for_Tonight) (CC BY-SA).

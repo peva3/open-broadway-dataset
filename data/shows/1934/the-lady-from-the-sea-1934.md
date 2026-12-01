@@ -1,30 +1,165 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316410"
 title: "The Lady from the Sea"
 slug: "the-lady-from-the-sea-1934"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1934-05-01"
-closing_date: null
-preview_date: null
-performances: 15
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Little Theatre"
-  city: "New York"
-  id: "7027"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1934-05-01"
+  closing: null
+counts:
+  previews: null
+  performances: 15
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Little Theatre"
+      city: "New York"
+      start: "1934-05-01"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "The Stranger"
+      performer: "Clem Wilenchick"
+      person_id: "18955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hilda"
+      performer: "Margaret English"
+      person_id: "72401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellida"
+      performer: "Mary Hone"
+      person_id: "75874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Wangel"
+      performer: "Moffat Johnston"
+      person_id: "81463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lyngstrand"
+      performer: "Richard Whorf"
+      person_id: "93261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Arnholm"
+      performer: "Roman Bohnen"
+      person_id: "95579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boletta"
+      performer: "Rose Keane"
+      person_id: "96138"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "John Houseman"
+      person_id: "57753"
+    - department: "design"
+      role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers:
+    - role: "producer"
+      name: "Nathan Zatkin"
+      person_id: "83957"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Lady from the Sea"
+  url: "https://en.wikipedia.org/wiki/The_Lady_from_the_Sea"
+  pageid: 5204285
+  match_score: 4
+  summary: "The Lady from the Sea (Norwegian: Fruen fra havet) is a play written in 1888 by Norwegian playwright Henrik Ibsen inspired by the ballad Agnete og Havmanden. The drama was first translated in English by Eleanor Marx in 1890. The drama introduces the character of Hilde Wangel who is again portrayed in Ibsen's later play The Master Builder. Hilde Wangel has been portrayed twice in contemporary film, most recently in the 2014 film titled A Master Builder."
+  plot: "The central character, Ellida, is the daughter of a lighthouse-keeper, and grew up where the fjord met the open sea; she loves the sea. Her husband, Doctor Wangel, is a physician in a small fjord town in northern Norway who has two daughters (Bolette and Hilde) by his previous wife, now deceased. He and Ellida had a son who died as a baby. Ellida is restless and troubled by a former romantic attachment.  Wangel, fearing for Ellida’s mental health, has invited up Arnholm, Bolette’s former tutor, and a former suitor to Ellida, in the hope that he can help Ellida.\nSome years earlier Ellida was deeply in love and engaged to a sailor, but because he murdered his captain he had to escape. Nevertheless, he asked her to wait for him to come and fetch her. She tried to break the engagement, but he had too great a hold over her. The sailor then returns all these years later to claim her. Ellida then has to choose between her former lover or her husband. Dr Wangel finally recognises and accepts her freedom to choose since he comes to realise that he has no other option. This goes in his favour as she then chooses to remain with him. The play ends with the sailor leaving and Ellida and Wangel deciding to take up their lives again together."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Lady from the Sea
 
 *Revival play · opened 01 May 1934 at the Little Theatre, New York*
+
+## Summary
+
+The Lady from the Sea (Norwegian: Fruen fra havet) is a play written in 1888 by Norwegian playwright Henrik Ibsen inspired by the ballad Agnete og Havmanden. The drama was first translated in English by Eleanor Marx in 1890. The drama introduces the character of Hilde Wangel who is again portrayed in Ibsen's later play The Master Builder. Hilde Wangel has been portrayed twice in contemporary film, most recently in the 2014 film titled A Master Builder.
 
 ## Run
 
@@ -34,8 +169,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 15 |
-| Theatre | Little Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Little Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,7 +190,15 @@ sources:
 | Professor Arnholm | Roman Bohnen |
 | The Stranger | Clem Wilenchick |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -69,25 +218,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Nathan Zatkin |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Henrik Ibsen |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The central character, Ellida, is the daughter of a lighthouse-keeper, and grew up where the fjord met the open sea; she loves the sea. Her husband, Doctor Wangel, is a physician in a small fjord town in northern Norway who has two daughters (Bolette and Hilde) by his previous wife, now deceased. He and Ellida had a son who died as a baby. Ellida is restless and troubled by a former romantic attachment.  Wangel, fearing for Ellida’s mental health, has invited up Arnholm, Bolette’s former tutor, and a former suitor to Ellida, in the hope that he can help Ellida.
+Some years earlier Ellida was deeply in love and engaged to a sailor, but because he murdered his captain he had to escape. Nevertheless, he asked her to wait for him to come and fetch her. She tried to break the engagement, but he had too great a hold over her. The sailor then returns all these years later to claim her. Ellida then has to choose between her former lover or her husband. Dr Wangel finally recognises and accepts her freedom to choose since he comes to realise that he has no other option. This goes in his favour as she then chooses to remain with him. The play ends with the sailor leaving and Ellida and Wangel deciding to take up their lives again together.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Lady from the Sea](https://en.wikipedia.org/wiki/The_Lady_from_the_Sea) (CC BY-SA).

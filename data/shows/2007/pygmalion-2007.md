@@ -1,30 +1,360 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11354"
 title: "Pygmalion"
 slug: "pygmalion-2007"
+aliases:
+  - "Pygmalion, or, the Peerless & Beautiful Statue (full title)"
 show_type: "play"
 production_type: "revival"
-opening_date: "2007-10-18"
-closing_date: "2007-12-16"
-preview_date: null
-performances: 69
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "American Airlines Theatre"
-  city: "New York"
-  id: "5013"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2007-10-18"
+  closing: "2007-12-16"
+counts:
+  previews: null
+  performances: 69
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "American Airlines Theatre"
+      city: "New York"
+      start: "2007-10-18"
+      end: "2007-12-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Colonel Pickering"
+      performer: "Boyd Gaines"
+      person_id: "12539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bystander"
+      performer: "Brad Heikes"
+      person_id: "12571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Pearce"
+      performer: "Brenda Wehle"
+      person_id: "12730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eliza Doolittle"
+      performer: "Claire Danes"
+      person_id: "18341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bystander"
+      performer: "Curtis Shumaker"
+      person_id: "20144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bystander"
+      performer: "Doug Stender"
+      person_id: "25612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Higgins"
+      performer: "Helen Carey"
+      person_id: "45052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfred Doolittle"
+      performer: "Jay O Sanders"
+      person_id: "53330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Higgins"
+      performer: "Jefferson Mays"
+      person_id: "54255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bystander"
+      performer: "Jennifer Armour"
+      person_id: "54498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bystander"
+      performer: "Jonathan Fielding"
+      person_id: "59129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Parlourmaid"
+      performer: "Karen Walsh"
+      person_id: "61852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara Eynsford Hill"
+      performer: "Kerry Bishé"
+      person_id: "63561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freddy Eynsford Hill"
+      performer: "Kieran Campion"
+      person_id: "63758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bystander"
+      performer: "Robin Moseley"
+      person_id: "95163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Eynsford Hill"
+      performer: "Sandra Shipley"
+      person_id: "98513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarcastic Bystander"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "roundabout director of marketing & sales promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "director"
+      name: "David Grindley"
+      person_id: "21797"
+    - department: "direction"
+      role: "founding director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "roundabout director of development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "roundabout director of artistic development / casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "assistant director"
+      name: "Lori Wolter"
+      person_id: "68660"
+    - department: "direction"
+      role: "roundabout associate artistic director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "roundabout artistic director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Chad Owens"
+      person_id: "15775"
+    - department: "design"
+      role: "associate sound designer"
+      name: "David Stephen Baker"
+      person_id: "22315"
+    - department: "design"
+      role: "sound designer"
+      name: "Gregory Clarke"
+      person_id: "41954"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jason Taylor"
+      person_id: "53201"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jonathan Fensom"
+      person_id: "59128"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Patrick Bevilacqua"
+      person_id: "87147"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Richard Orton"
+      person_id: "93027"
+  producers: []
+  crew:
+    - role: "production stage manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "stage manager"
+      name: "David Sugarman"
+      person_id: "22327"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2007-09-23"
+  last_week: "2007-12-16"
+  weeks: 13
+  total_gross: 3558323
+  total_attendance: 66932
+  total_performances: 69
+  average_ticket: 53.16
+  average_capacity_pct: 90.4
+  best_week: "2007-11-25"
+  best_week_gross: 330699
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2007-09-23"
+      gross: 141710
+      attendance: 2655
+      capacity_pct: 89.7
+      performances: 0
+    - week: "2007-09-30"
+      gross: 287129
+      attendance: 5348
+      capacity_pct: 90.34
+      performances: 0
+    - week: "2007-10-07"
+      gross: 287429
+      attendance: 5521
+      capacity_pct: 93.26
+      performances: 0
+    - week: "2007-10-14"
+      gross: 268615
+      attendance: 5521
+      capacity_pct: 93.26
+      performances: 0
+    - week: "2007-10-21"
+      gross: 228601
+      attendance: 4429
+      capacity_pct: 74.81
+      performances: 5
+    - week: "2007-10-28"
+      gross: 282800
+      attendance: 5511
+      capacity_pct: 93.09
+      performances: 8
+    - week: "2007-11-04"
+      gross: 286310
+      attendance: 5409
+      capacity_pct: 91.37
+      performances: 8
+    - week: "2007-11-11"
+      gross: 300214
+      attendance: 5614
+      capacity_pct: 94.83
+      performances: 8
+    - week: "2007-11-18"
+      gross: 270379
+      attendance: 5112
+      capacity_pct: 86.35
+      performances: 8
+    - week: "2007-11-25"
+      gross: 330699
+      attendance: 5665
+      capacity_pct: 95.69
+      performances: 8
+    - week: "2007-12-02"
+      gross: 283259
+      attendance: 5501
+      capacity_pct: 92.97
+      performances: 8
+    - week: "2007-12-09"
+      gross: 286364
+      attendance: 5478
+      capacity_pct: 92.58
+      performances: 8
+    - week: "2007-12-16"
+      gross: 304814
+      attendance: 5168
+      capacity_pct: 87.34
+      performances: 8
+wikipedia:
+  title: "Pygmalion (play)"
+  url: "https://en.wikipedia.org/wiki/Pygmalion_%28play%29"
+  pageid: 1869055
+  match_score: 8
+  summary: "Pygmalion is a play written by George Bernard Shaw in 1912, named after the Greek mythological figure. It was first presented onstage in German translation, premiering at the Hofburg Theatre in Vienna on 16 October 1913. Its English-language premiere took place at His Majesty's Theatre in the West End of London in April 1914 and starred Herbert Beerbohm Tree as a phonetics professor, Henry Higgins, and Mrs Patrick Campbell as a Cockney flower girl, Eliza Doolittle.\nPygmalion became Shaw's most popular play, enduring in popular culture as the heavily adapted and romanticized My Fair Lady (1956 musical and 1964 film)."
+  plot: "On a rainy summer evening at Covent Garden in London, various pedestrians seek shelter under the portico of St. Paul's Church. Among them are a mother and daughter in evening dress - Mrs Eynsford-Hill and Clara - waiting for Clara's brother Freddy to secure a taxicab. Freddy returns unsuccessful after an extensive search and is dispatched once more by the impatient women. In his haste, he collides with a young flower girl, scattering her violets. Mrs Eynsford-Hill provides the girl with sixpence in compensation.\nAn elderly gentleman in evening attire then takes shelter. The flower girl attempts to sell him a bloom. A bystander draws attention to a man who has been recording the conversation in a notebook. The flower girl, fearing the note-taker to be a police informant who might compromise her respectability, becomes agitated. The note-taker calms the gathering and proceeds to identify the geographic origins of several individuals solely from their speech patterns, correctly placing the flower girl in Lisson Grove and the elderly gentleman in a sequence of locations including Cheltenham, Harrow, Cambridge, and India.\nAs the rain ceases, Mrs Eynsford-Hill and Clara depart on foot. The note-taker and the elderly gentleman introduce themselves: the former is Henry Higgins, a specialist in phonetics and author of a universal alphabet; the latter is Colonel Pickering, a student of Indian dialects who has travelled expressly to meet Higgins. The two men arrange to continue their acquaintance. Higgins asserts that, through phonetic training, he could enable the flower girl to pass as a duchess within three months. Before leaving with Pickering, he deposits a quantity of coins in her basket.\nFreddy reappears with a taxicab, only to discover that his mother and sister have already gone. The flower girl engages the vehicle and directs it first, for effect, toward Buckingham Palace before instructing the driver to convey her to her modest lodging in Angel Court, Drury Lane. Upon arrival, she counts her unexpected gains and retires to bed.\n\nThe next morning, in Higgins's laboratory at his residence in Wimpole Street, Higgins and Pickering examine phonetic apparatus and discuss the science of speech. Mrs Pearce, the housekeeper, announces the arrival of a young woman, the flower girl they encountered the previous evening. Identifying herself as Eliza Doolittle, she requests instruction in refined speech so that she may secure employment in a flower shop rather than sell flowers on the street, offering one shilling per lesson. Higgins initially dismisses her as of no further phonetic interest, but Pickering proposes a wager: he will cover all expenses of the experiment if Higgins succeeds in training Eliza to pass as a duchess at an ambassador's garden party within six months. Intrigued by the challenge and by Eliza's pronounced Cockney dialect, Higgins accepts. He instructs Mrs Pearce to bathe and reclothe the girl at once, treating the undertaking as a scientific project.\nMrs Pearce expresses practical and moral reservations concerning Eliza's welfare, family circumstances, and future prospects once the experiment concludes. Higgins remains largely indifferent to these considerations, regarding Eliza primarily as material for linguistic study. After some resistance, Eliza is compelled to bathe and is provided with clean attire. During this interval, Pickering seeks assurance that Higgins will behave honorably toward their pupil; Higgins affirms that pupils are regarded as sacred. Mrs Pearce further admonishes Higgins regarding his habitual language and personal manners, which she deems unsuitable for the girl's presence.\nAlfred Doolittle, Eliza's father and a dustman, then arrives. He first appears to demand his daughter's return, but soon reveals that he seeks financial compensation for relinquishing her. He describes himself as one of the \"undeserving poor\" and argues that middle-class morality systematically disadvantages men of his …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Pygmalion
 
 *Revival play · opened 18 October 2007 at the American Airlines Theatre, New York*
+
+## Summary
+
+Pygmalion is a play written by George Bernard Shaw in 1912, named after the Greek mythological figure. It was first presented onstage in German translation, premiering at the Hofburg Theatre in Vienna on 16 October 1913. Its English-language premiere took place at His Majesty's Theatre in the West End of London in April 1914 and starred Herbert Beerbohm Tree as a phonetics professor, Henry Higgins, and Mrs Patrick Campbell as a Cockney flower girl, Eliza Doolittle.
+Pygmalion became Shaw's most popular play, enduring in popular culture as the heavily adapted and romanticized My Fair Lady (1956 musical and 1964 film).
 
 ## Run
 
@@ -34,15 +364,26 @@ sources:
 | Previewed from | — |
 | Closed | 2007-12-16 |
 | Performances | 69 |
-| Theatre | American Airlines Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | American Airlines Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Alfred Doolittle | Jay O Sanders |
-| Bystander | Brad Heikes, Curtis Shumaker, Doug Stender, Jennifer Armour, Jonathan Fielding, Robin Moseley |
+| Bystander | Brad Heikes |
+| Bystander | Curtis Shumaker |
+| Bystander | Doug Stender |
+| Bystander | Jennifer Armour |
+| Bystander | Jonathan Fielding |
+| Bystander | Robin Moseley |
 | Clara Eynsford Hill | Kerry Bishé |
 | Colonel Pickering | Boyd Gaines |
 | Eliza Doolittle | Claire Danes |
@@ -54,7 +395,15 @@ sources:
 | Parlourmaid | Karen Walsh |
 | Sarcastic Bystander | Tony Carlin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -98,6 +447,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Arthur Gaffin |
 | stage manager | David Sugarman |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -111,17 +464,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | voice coach | Kate Maré |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 13 |
+| First report | 2007-09-23 |
+| Last report | 2007-12-16 |
+| Total gross | $3,558,323 |
+| Paid attendance | 66,932 |
+| Reported performances | 69 |
+| Average ticket | $53.16 |
+| Average capacity | 90.4% |
+| Best week | 2007-11-25 · $330,699 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+On a rainy summer evening at Covent Garden in London, various pedestrians seek shelter under the portico of St. Paul's Church. Among them are a mother and daughter in evening dress - Mrs Eynsford-Hill and Clara - waiting for Clara's brother Freddy to secure a taxicab. Freddy returns unsuccessful after an extensive search and is dispatched once more by the impatient women. In his haste, he collides with a young flower girl, scattering her violets. Mrs Eynsford-Hill provides the girl with sixpence in compensation.
+An elderly gentleman in evening attire then takes shelter. The flower girl attempts to sell him a bloom. A bystander draws attention to a man who has been recording the conversation in a notebook. The flower girl, fearing the note-taker to be a police informant who might compromise her respectability, becomes agitated. The note-taker calms the gathering and proceeds to identify the geographic origins of several individuals solely from their speech patterns, correctly placing the flower girl in Lisson Grove and the elderly gentleman in a sequence of locations including Cheltenham, Harrow, Cambridge, and India.
+As the rain ceases, Mrs Eynsford-Hill and Clara depart on foot. The note-taker and the elderly gentleman introduce themselves: the former is Henry Higgins, a specialist in phonetics and author of a universal alphabet; the latter is Colonel Pickering, a student of Indian dialects who has travelled expressly to meet Higgins. The two men arrange to continue their acquaintance. Higgins asserts that, through phonetic training, he could enable the flower girl to pass as a duchess within three months. Before leaving with Pickering, he deposits a quantity of coins in her basket.
+Freddy reappears with a taxicab, only to discover that his mother and sister have already gone. The flower girl engages the vehicle and directs it first, for effect, toward Buckingham Palace before instructing the driver to convey her to her modest lodging in Angel Court, Drury Lane. Upon arrival, she counts her unexpected gains and retires to bed.
+
+The next morning, in Higgins's laboratory at his residence in Wimpole Street, Higgins and Pickering examine phonetic apparatus and discuss the science of speech. Mrs Pearce, the housekeeper, announces the arrival of a young woman, the flower girl they encountered the previous evening. Identifying herself as Eliza Doolittle, she requests instruction in refined speech so that she may secure employment in a flower shop rather than sell flowers on the street, offering one shilling per lesson. Higgins initially dismisses her as of no further phonetic interest, but Pickering proposes a wager: he will cover all expenses of the experiment if Higgins succeeds in training Eliza to pass as a duchess at an ambassador's garden party within six months. Intrigued by the challenge and by Eliza's pronounced Cockney dialect, Higgins accepts. He instructs Mrs Pearce to bathe and reclothe the girl at once, treating the undertaking as a scientific project.
+Mrs Pearce expresses practical and moral reservations concerning Eliza's welfare, family circumstances, and future prospects once the experiment concludes. Higgins remains largely indifferent to these considerations, regarding Eliza primarily as material for linguistic study. After some resistance, Eliza is compelled to bathe and is provided with clean attire. During this interval, Pickering seeks assurance that Higgins will behave honorably toward their pupil; Higgins affirms that pupils are regarded as sacred. Mrs Pearce further admonishes Higgins regarding his habitual language and personal manners, which she deems unsuitable for the girl's presence.
+Alfred Doolittle, Eliza's father and a dustman, then arrives. He first appears to demand his daughter's return, but soon reveals that he seeks financial compensation for relinquishing her. He describes himself as one of the "undeserving poor" and argues that middle-class morality systematically disadvantages men of his …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Pygmalion (play)](https://en.wikipedia.org/wiki/Pygmalion_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

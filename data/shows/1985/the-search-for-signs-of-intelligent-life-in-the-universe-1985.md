@@ -1,30 +1,417 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323879"
 title: "The Search for Signs of Intelligent Life in the Universe"
 slug: "the-search-for-signs-of-intelligent-life-in-the-universe-1985"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1985-09-26"
-closing_date: "1986-10-05"
-preview_date: null
-performances: 391
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1985-09-26"
+  closing: "1986-10-05"
+counts:
+  previews: null
+  performances: 391
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1985-09-26"
+      end: "1986-10-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Chrissy"
+      performer: "Lily Tomlin"
+      person_id: "67671"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Jane Wagner"
+      person_id: "52792"
+    - department: "design"
+      role: "lighting designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "sound designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "hair designer"
+      name: "Phyllis Della"
+      person_id: "90032"
+  producers:
+    - role: "associate producer"
+      name: "Cheryl Swannack"
+      person_id: "17517"
+    - role: "producer"
+      name: "Lily Tomlin"
+      person_id: "67671"
+  crew:
+    - role: "production stage manager"
+      name: "Janet Beroza"
+      person_id: "52833"
+    - role: "stage manager"
+      name: "Pamela J Young"
+      person_id: "86646"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1985-09-15"
+  last_week: "1986-10-05"
+  weeks: 55
+  total_gross: 11404463
+  total_attendance: 421543
+  total_performances: 391
+  average_ticket: 27.05
+  average_capacity_pct: 96.5
+  best_week: "1986-01-05"
+  best_week_gross: 254147
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1985-09-15"
+      gross: 66360
+      attendance: 5172
+      capacity_pct: 96.85
+      performances: 0
+    - week: "1985-09-22"
+      gross: 146548
+      attendance: 7774
+      capacity_pct: 103.99
+      performances: 0
+    - week: "1985-09-29"
+      gross: 161547
+      attendance: 6930
+      capacity_pct: 92.7
+      performances: 5
+    - week: "1985-10-06"
+      gross: 195388
+      attendance: 7961
+      capacity_pct: 93.18
+      performances: 8
+    - week: "1985-10-13"
+      gross: 208191
+      attendance: 8562
+      capacity_pct: 100.21
+      performances: 8
+    - week: "1985-10-20"
+      gross: 208373
+      attendance: 8557
+      capacity_pct: 100.15
+      performances: 8
+    - week: "1985-10-27"
+      gross: 213762
+      attendance: 8527
+      capacity_pct: 99.8
+      performances: 8
+    - week: "1985-11-03"
+      gross: 215935
+      attendance: 8599
+      capacity_pct: 100.64
+      performances: 8
+    - week: "1985-11-10"
+      gross: 216475
+      attendance: 8256
+      capacity_pct: 95.64
+      performances: 8
+    - week: "1985-11-17"
+      gross: 219263
+      attendance: 8567
+      capacity_pct: 99.25
+      performances: 8
+    - week: "1985-11-24"
+      gross: 219771
+      attendance: 8426
+      capacity_pct: 97.61
+      performances: 8
+    - week: "1985-12-01"
+      gross: 206179
+      attendance: 7629
+      capacity_pct: 101.01
+      performances: 7
+    - week: "1985-12-08"
+      gross: 226562
+      attendance: 8529
+      capacity_pct: 98.81
+      performances: 8
+    - week: "1985-12-15"
+      gross: 227869
+      attendance: 8646
+      capacity_pct: 100.16
+      performances: 8
+    - week: "1985-12-22"
+      gross: 216027
+      attendance: 8093
+      capacity_pct: 93.76
+      performances: 8
+    - week: "1985-12-29"
+      gross: 237493
+      attendance: 8719
+      capacity_pct: 101.01
+      performances: 8
+    - week: "1986-01-05"
+      gross: 254147
+      attendance: 8724
+      capacity_pct: 101.07
+      performances: 8
+    - week: "1986-01-12"
+      gross: 238164
+      attendance: 8607
+      capacity_pct: 99.71
+      performances: 8
+    - week: "1986-01-19"
+      gross: 236076
+      attendance: 8566
+      capacity_pct: 99.24
+      performances: 8
+    - week: "1986-01-26"
+      gross: 233752
+      attendance: 8329
+      capacity_pct: 96.49
+      performances: 8
+    - week: "1986-02-02"
+      gross: 224648
+      attendance: 8024
+      capacity_pct: 92.96
+      performances: 8
+    - week: "1986-02-09"
+      gross: 213587
+      attendance: 7696
+      capacity_pct: 89.16
+      performances: 8
+    - week: "1986-02-16"
+      gross: 227711
+      attendance: 8093
+      capacity_pct: 93.76
+      performances: 8
+    - week: "1986-02-23"
+      gross: 223374
+      attendance: 8167
+      capacity_pct: 94.61
+      performances: 8
+    - week: "1986-03-02"
+      gross: 213993
+      attendance: 7931
+      capacity_pct: 91.88
+      performances: 8
+    - week: "1986-03-16"
+      gross: 150819
+      attendance: 5272
+      capacity_pct: 100.0
+      performances: 4
+    - week: "1986-03-23"
+      gross: 226609
+      attendance: 8273
+      capacity_pct: 95.84
+      performances: 8
+    - week: "1986-03-30"
+      gross: 237466
+      attendance: 8579
+      capacity_pct: 99.39
+      performances: 8
+    - week: "1986-04-06"
+      gross: 223123
+      attendance: 8242
+      capacity_pct: 95.48
+      performances: 8
+    - week: "1986-04-13"
+      gross: 200955
+      attendance: 7306
+      capacity_pct: 84.64
+      performances: 8
+    - week: "1986-04-20"
+      gross: 207807
+      attendance: 7628
+      capacity_pct: 88.37
+      performances: 8
+    - week: "1986-04-27"
+      gross: 188541
+      attendance: 6720
+      capacity_pct: 88.97
+      performances: 7
+    - week: "1986-05-04"
+      gross: 185705
+      attendance: 6722
+      capacity_pct: 89.0
+      performances: 7
+    - week: "1986-05-11"
+      gross: 202116
+      attendance: 7288
+      capacity_pct: 96.49
+      performances: 7
+    - week: "1986-05-18"
+      gross: 206206
+      attendance: 7414
+      capacity_pct: 98.16
+      performances: 7
+    - week: "1986-05-25"
+      gross: 216465
+      attendance: 7569
+      capacity_pct: 100.21
+      performances: 7
+    - week: "1986-06-01"
+      gross: 169865
+      attendance: 6233
+      capacity_pct: 96.28
+      performances: 6
+    - week: "1986-06-08"
+      gross: 204954
+      attendance: 7268
+      capacity_pct: 96.23
+      performances: 7
+    - week: "1986-06-15"
+      gross: 212019
+      attendance: 7499
+      capacity_pct: 99.29
+      performances: 7
+    - week: "1986-06-22"
+      gross: 216105
+      attendance: 7511
+      capacity_pct: 99.44
+      performances: 7
+    - week: "1986-06-29"
+      gross: 187341
+      attendance: 6458
+      capacity_pct: 99.75
+      performances: 6
+    - week: "1986-07-06"
+      gross: 201017
+      attendance: 6959
+      capacity_pct: 92.14
+      performances: 7
+    - week: "1986-07-13"
+      gross: 215852
+      attendance: 7589
+      capacity_pct: 100.48
+      performances: 7
+    - week: "1986-07-20"
+      gross: 216831
+      attendance: 7570
+      capacity_pct: 100.23
+      performances: 7
+    - week: "1986-07-27"
+      gross: 215411
+      attendance: 7521
+      capacity_pct: 99.58
+      performances: 7
+    - week: "1986-08-03"
+      gross: 178462
+      attendance: 6653
+      capacity_pct: 77.07
+      performances: 8
+    - week: "1986-08-10"
+      gross: 219268
+      attendance: 7575
+      capacity_pct: 100.29
+      performances: 7
+    - week: "1986-08-17"
+      gross: 221964
+      attendance: 7597
+      capacity_pct: 100.58
+      performances: 7
+    - week: "1986-08-24"
+      gross: 220555
+      attendance: 7569
+      capacity_pct: 100.21
+      performances: 7
+    - week: "1986-08-31"
+      gross: 217568
+      attendance: 7390
+      capacity_pct: 97.84
+      performances: 7
+    - week: "1986-09-07"
+      gross: 177507
+      attendance: 6727
+      capacity_pct: 89.06
+      performances: 7
+    - week: "1986-09-14"
+      gross: 203547
+      attendance: 7236
+      capacity_pct: 95.8
+      performances: 7
+    - week: "1986-09-21"
+      gross: 209351
+      attendance: 7346
+      capacity_pct: 97.26
+      performances: 7
+    - week: "1986-09-28"
+      gross: 219839
+      attendance: 7545
+      capacity_pct: 99.89
+      performances: 7
+    - week: "1986-10-05"
+      gross: 200000
+      attendance: 7200
+      capacity_pct: 95.33
+      performances: 7
+wikipedia:
+  title: "The Search for Signs of Intelligent Life in the Universe"
+  url: "https://en.wikipedia.org/wiki/The_Search_for_Signs_of_Intelligent_Life_in_the_Universe"
+  pageid: 8940771
+  match_score: 5
+  summary: "The Search for Signs of Intelligent Life in the Universe (1991) is a one-woman stage show written by Jane Wagner. The original Broadway production starred Lily Tomlin, won the Drama Desk Award for Unique Theatrical Experience, and was turned into a film in 1991.\nThe show, Tomlin's second Broadway billing as a solo performer, follows Tomlin as she performs various characters or personae, all while wearing simple black pants and a white blouse. The show appears disparate at first, but becomes unified under the sensibility of the opening \"bag lady\" persona as the performance progresses. The show is often praised or considered controversial for its feminist material, most notably the compressed history of the feminist movement offered in Act 2. For her stage performance, Tomlin won a Tony, Drama Desk, and Outer Critics' Circle awards.\nA film version was directed by John Bailey and edited by Sally Menke, and stays true to the original stage performance. The film earned the Golden Space Needle Award at the Seattle International Film Festival. For her efforts on the film, Tomlin received a Funniest Actress in a Motion Picture American Comedy Awards, amongst other notable accolades. A …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Search for Signs of Intelligent Life in the Universe
 
 *Original production · opened 26 September 1985 at the Plymouth Theatre, New York*
+
+## Summary
+
+The Search for Signs of Intelligent Life in the Universe (1991) is a one-woman stage show written by Jane Wagner. The original Broadway production starred Lily Tomlin, won the Drama Desk Award for Unique Theatrical Experience, and was turned into a film in 1991.
+The show, Tomlin's second Broadway billing as a solo performer, follows Tomlin as she performs various characters or personae, all while wearing simple black pants and a white blouse. The show appears disparate at first, but becomes unified under the sensibility of the opening "bag lady" persona as the performance progresses. The show is often praised or considered controversial for its feminist material, most notably the compressed history of the feminist movement offered in Act 2. For her stage performance, Tomlin won a Tony, Drama Desk, and Outer Critics' Circle awards.
+A film version was directed by John Bailey and edited by Sally Menke, and stays true to the original stage performance. The film earned the Golden Space Needle Award at the Seattle International Film Festival. For her efforts on the film, Tomlin received a Funniest Actress in a Motion Picture American Comedy Awards, amongst other notable accolades. A …
 
 ## Run
 
@@ -34,8 +421,14 @@ sources:
 | Previewed from | — |
 | Closed | 1986-10-05 |
 | Performances | 391 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +436,15 @@ sources:
 | --- | --- |
 | Chrissy | Lily Tomlin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -77,6 +478,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Janet Beroza |
 | stage manager | Pamela J Young |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -86,17 +491,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Charles Bowden |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 55 |
+| First report | 1985-09-15 |
+| Last report | 1986-10-05 |
+| Total gross | $11,404,463 |
+| Paid attendance | 421,543 |
+| Reported performances | 391 |
+| Average ticket | $27.05 |
+| Average capacity | 96.5% |
+| Best week | 1986-01-05 · $254,147 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Search for Signs of Intelligent Life in the Universe](https://en.wikipedia.org/wiki/The_Search_for_Signs_of_Intelligent_Life_in_the_Universe) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

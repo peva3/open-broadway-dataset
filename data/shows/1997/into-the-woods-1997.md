@@ -1,30 +1,276 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5226"
 title: "Into the Woods"
 slug: "into-the-woods-1997"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1997-11-09"
-closing_date: "1997-11-09"
-preview_date: null
-performances: 2
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1997-11-09"
+  closing: "1997-11-09"
+counts:
+  previews: null
+  performances: 2
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "1997-11-09"
+      end: "1997-11-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jack's Mother"
+      performer: "Barbara Bryne"
+      person_id: "8158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack"
+      performer: "Ben Wright"
+      person_id: "9341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Witch"
+      performer: "Bernadette Peters"
+      person_id: "9560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baker"
+      performer: "Chip Zien"
+      person_id: "17640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cinderella's Prince"
+      performer: "Chuck Wagner"
+      person_id: "18234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Red Riding Hood"
+      performer: "Danielle Ferland"
+      person_id: "21117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cinderella's Father"
+      performer: "Edmund Lyndeck"
+      person_id: "27326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steward"
+      performer: "Jeff Blumenkrantz"
+      person_id: "54143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baker's Wife"
+      performer: "Joanna Gleason"
+      person_id: "56082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rapunzel's Prince"
+      performer: "Jonathan Dokuchitz"
+      person_id: "59120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cinderella's Stepmother"
+      performer: "Joy Franz"
+      person_id: "60441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florinda"
+      performer: "Kay McClelland"
+      person_id: "62860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cinderella"
+      performer: "Kim Crosby"
+      person_id: "63787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucinda"
+      performer: "Lauren Mitchell"
+      person_id: "65083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sleeping Beauty"
+      performer: "Maureen Davis"
+      person_id: "77063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandmother"
+      performer: "Merle Louise"
+      person_id: "78268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rapunzel"
+      performer: "Pamela Winslow Kashani"
+      person_id: "86696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mysterious Man"
+      performer: "Tom Aldredge"
+      person_id: "105275"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "musical director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "direction"
+      role: "director"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "design"
+      role: "sound designer"
+      name: "Andrew Funk"
+      person_id: "4700"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "assistant to the costume designer"
+      name: "David C Paulin"
+      person_id: "21583"
+    - department: "design"
+      role: "scenic designer"
+      name: "\"ii\" Mitchell Greenberg"
+      person_id: "81193"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ted Mather"
+      person_id: "103246"
+    - department: "design"
+      role: "projection designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+  producers:
+    - role: "producer"
+      name: "\"iii\" David Wood"
+      person_id: "22435"
+  crew:
+    - role: "stage manager"
+      name: "Mark Dobrow"
+      person_id: "74617"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Into the Woods"
+  url: "https://en.wikipedia.org/wiki/Into_the_Woods"
+  pageid: 15341
+  match_score: 7
+  summary: "Into the Woods is a 1986 musical with music and lyrics by Stephen Sondheim and book by James Lapine. The musical intertwines the plots of several Brothers Grimm fairy tales, exploring the consequences of the characters' wishes and quests. The main characters are taken from \"Little Red Riding Hood\" (spelled \"Ridinghood\" in the published vocal score), \"Jack and the Beanstalk\", \"Rapunzel\", \"Cinderella\", and several others. The musical is tied together by a story involving a childless baker and his wife and their quest to begin a family (the original beginning of the Grimm Brothers' \"Rapunzel\"), their interaction with a witch who has placed a curse on them and encounters with other storybook characters during their journey.\nThe second collaboration between Sondheim and Lapine after Sunday in the Park with George (1984), Into the Woods premiered in San Diego, California, at the Old Globe Theatre in 1986 and transferred to Broadway on November 5, 1987, where it won three 1988 Tony Awards (Best Score, Best Book, and Best Actress in a Musical for Joanna Gleason). The musical has since been produced many times, including a 1988 U.S. national tour, a 1990 West End production, a 2002 …"
+  plot: "The Narrator introduces the main characters in the story. Cinderella wishes to attend a festival held by the king, but her Stepmother refuses. Jack wishes his cow, Milky White, would give milk, and his Mother wishes that Jack would sell Milky White. A Baker and his Wife wish to have a child, and Little Red Riding Hood wishes for bread to bring to her ill Grandmother. Little Red obtains bread from the Baker, who then is visited by his neighbor, an ugly old Witch. She reveals that the Baker and his Wife cannot have children because, when the Baker's father stole vegetables from her garden, she cursed his family tree to \"be a barren one\" and took the couple's other child, Rapunzel. If the Witch is brought four items – \"the cow as white as milk, the cape as red as blood, the hair as yellow as corn, and the slipper as pure as gold\" – in three days time, she will lift the curse. All begin their journey into the woods: Jack to sell Milky White, Cinderella to visit her mother's grave after her family left for the festival without her, Little Red to visit her Grandmother, and the Baker – refusing his wife's help – to find the ingredients (\"Into the Woods\"). \nCinderella receives a gown and golden slippers from her mother's spirit (\"Cinderella at the Grave\"). A Mysterious Man mocks Jack for valuing his cow more than a \"sack of beans\". Little Red meets a hungry Wolf who intends to eat her (\"Hello, Little Girl\"), which The Baker sees, and notices her cape. His Wife follows him; they meet Jack and convince him to trade Milky White for beans found in the Baker's jacket after lying and saying they're magic. Jack bids a tearful goodbye to Milky White (\"I Guess This Is Goodbye\"). The Baker regrets lying, but his Wife reassures him (\"Maybe They're Magic\").\nThe Witch has raised Rapunzel in a tall tower accessible only by climbing Rapunzel's long, golden hair (\"Our Little World\"), and a Prince spies Rapunzel, falling in love. Little Red and her Grandmother are eaten by the Wolf, but the Baker, in pursuit of the cape, saves them and kills the wolf. To thank the Baker, Little Red gifts him the cape (\"I Know Things Now\"). Jack returns to his Mother with the beans, which she angrily throws on the ground. After attending the festival, Cinderella flees from a Prince who has fallen in love with her. She meets the Baker's Wife who helps her hide (\"A Very Nice Prince\"). The Baker's Wife tries to grab one of Cinderella's slippers, but loses Milky White. As the day ends, the characters recall their morals from the day (\"First Midnight\").\nJack describes his adventure climbing a beanstalk the beans sprouted and meeting a giant couple (\"Giants in The Sky\"). Having stolen money from the giants, he tries to buy Milky White back, though the Baker refuses. After Jack returns up the beanstalk to get more treasure, the Mysterious Man takes the money from the Baker. Cinderella and Rapunzel's Princes, who are brothers, compare their maidens (\"Agony\"). The Baker's Wife, hearing of a girl with golden hair, finds Rapunzel, fools her into letting down her hair, and plucks some strands. The Mysterious Man finds Milky White and returns her to the Baker, and the Baker's Wife again fails to take Cinderella's slippers. The Baker admits they must work together (\"It Takes Two\"). Jack arrives with a hen that lays golden eggs, but Milky White keels over dead as midnight chimes (\"Second Midnight\").\nThe Witch discovers the Prince's visits to Rapunzel and demands she stay sheltered from the world. Rapunzel refuses, and the Witch cuts off her hair and banishes her to a remote desert (\"Stay with Me\"). The Mysterious Man gives the Baker money to buy another cow. Jack meets Little Red, now sporting a cape made from the wolf skin, and she goads him into stealing more from the giants. Torn between staying with her Prince or escaping, Cinderella leaves him a slipper as a clue (\"On the Steps of the Palace\") and trades shoes with the Baker's Wife. The Baker buys a new cow, and the two find …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Into the Woods
 
 *Revival musical · opened 09 November 1997 at the Broadway Theatre (Broadway), New York*
+
+## Summary
+
+Into the Woods is a 1986 musical with music and lyrics by Stephen Sondheim and book by James Lapine. The musical intertwines the plots of several Brothers Grimm fairy tales, exploring the consequences of the characters' wishes and quests. The main characters are taken from "Little Red Riding Hood" (spelled "Ridinghood" in the published vocal score), "Jack and the Beanstalk", "Rapunzel", "Cinderella", and several others. The musical is tied together by a story involving a childless baker and his wife and their quest to begin a family (the original beginning of the Grimm Brothers' "Rapunzel"), their interaction with a witch who has placed a curse on them and encounters with other storybook characters during their journey.
+The second collaboration between Sondheim and Lapine after Sunday in the Park with George (1984), Into the Woods premiered in San Diego, California, at the Old Globe Theatre in 1986 and transferred to Broadway on November 5, 1987, where it won three 1988 Tony Awards (Best Score, Best Book, and Best Actress in a Musical for Joanna Gleason). The musical has since been produced many times, including a 1988 U.S. national tour, a 1990 West End production, a 2002 …
 
 ## Run
 
@@ -34,8 +280,14 @@ sources:
 | Previewed from | — |
 | Closed | 1997-11-09 |
 | Performances | 2 |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -60,7 +312,11 @@ sources:
 | Steward | Jeff Blumenkrantz |
 | Witch | Bernadette Peters |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -100,6 +356,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Mark Dobrow |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -108,17 +368,38 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The Narrator introduces the main characters in the story. Cinderella wishes to attend a festival held by the king, but her Stepmother refuses. Jack wishes his cow, Milky White, would give milk, and his Mother wishes that Jack would sell Milky White. A Baker and his Wife wish to have a child, and Little Red Riding Hood wishes for bread to bring to her ill Grandmother. Little Red obtains bread from the Baker, who then is visited by his neighbor, an ugly old Witch. She reveals that the Baker and his Wife cannot have children because, when the Baker's father stole vegetables from her garden, she cursed his family tree to "be a barren one" and took the couple's other child, Rapunzel. If the Witch is brought four items – "the cow as white as milk, the cape as red as blood, the hair as yellow as corn, and the slipper as pure as gold" – in three days time, she will lift the curse. All begin their journey into the woods: Jack to sell Milky White, Cinderella to visit her mother's grave after her family left for the festival without her, Little Red to visit her Grandmother, and the Baker – refusing his wife's help – to find the ingredients ("Into the Woods"). 
+Cinderella receives a gown and golden slippers from her mother's spirit ("Cinderella at the Grave"). A Mysterious Man mocks Jack for valuing his cow more than a "sack of beans". Little Red meets a hungry Wolf who intends to eat her ("Hello, Little Girl"), which The Baker sees, and notices her cape. His Wife follows him; they meet Jack and convince him to trade Milky White for beans found in the Baker's jacket after lying and saying they're magic. Jack bids a tearful goodbye to Milky White ("I Guess This Is Goodbye"). The Baker regrets lying, but his Wife reassures him ("Maybe They're Magic").
+The Witch has raised Rapunzel in a tall tower accessible only by climbing Rapunzel's long, golden hair ("Our Little World"), and a Prince spies Rapunzel, falling in love. Little Red and her Grandmother are eaten by the Wolf, but the Baker, in pursuit of the cape, saves them and kills the wolf. To thank the Baker, Little Red gifts him the cape ("I Know Things Now"). Jack returns to his Mother with the beans, which she angrily throws on the ground. After attending the festival, Cinderella flees from a Prince who has fallen in love with her. She meets the Baker's Wife who helps her hide ("A Very Nice Prince"). The Baker's Wife tries to grab one of Cinderella's slippers, but loses Milky White. As the day ends, the characters recall their morals from the day ("First Midnight").
+Jack describes his adventure climbing a beanstalk the beans sprouted and meeting a giant couple ("Giants in The Sky"). Having stolen money from the giants, he tries to buy Milky White back, though the Baker refuses. After Jack returns up the beanstalk to get more treasure, the Mysterious Man takes the money from the Baker. Cinderella and Rapunzel's Princes, who are brothers, compare their maidens ("Agony"). The Baker's Wife, hearing of a girl with golden hair, finds Rapunzel, fools her into letting down her hair, and plucks some strands. The Mysterious Man finds Milky White and returns her to the Baker, and the Baker's Wife again fails to take Cinderella's slippers. The Baker admits they must work together ("It Takes Two"). Jack arrives with a hen that lays golden eggs, but Milky White keels over dead as midnight chimes ("Second Midnight").
+The Witch discovers the Prince's visits to Rapunzel and demands she stay sheltered from the world. Rapunzel refuses, and the Witch cuts off her hair and banishes her to a remote desert ("Stay with Me"). The Mysterious Man gives the Baker money to buy another cow. Jack meets Little Red, now sporting a cape made from the wolf skin, and she goads him into stealing more from the giants. Torn between staying with her Prince or escaping, Cinderella leaves him a slipper as a clue ("On the Steps of the Palace") and trades shoes with the Baker's Wife. The Baker buys a new cow, and the two find …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Into the Woods](https://en.wikipedia.org/wiki/Into_the_Woods) (CC BY-SA).

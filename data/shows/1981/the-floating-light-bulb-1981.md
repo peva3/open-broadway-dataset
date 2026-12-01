@@ -1,30 +1,189 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323742"
 title: "The Floating Light Bulb"
 slug: "the-floating-light-bulb-1981"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1981-04-27"
-closing_date: "1981-06-21"
-preview_date: null
-performances: 62
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1981-04-27"
+  closing: "1981-06-21"
+counts:
+  previews: null
+  performances: 62
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "1981-04-27"
+      end: "1981-06-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Enid Pollack"
+      performer: "Bea Arthur"
+      person_id: "8709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Pollack"
+      performer: "Brian Backer"
+      person_id: "12799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max Pollack"
+      performer: "Danny Aiello"
+      person_id: "21141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty"
+      performer: "Ellen March"
+      person_id: "29967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve Pollack"
+      performer: "Eric Gurry"
+      person_id: "31158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry Wexler"
+      performer: "Jack Weston"
+      person_id: "50744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Enid Pollack"
+      performer: "Tresa Hughes"
+      person_id: "106122"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "technical director"
+      name: "Jack Lines"
+      person_id: "50426"
+    - department: "direction"
+      role: "director"
+      name: "Ulu Grosbard"
+      person_id: "106405"
+    - department: "design"
+      role: "poster designer"
+      name: "Gilbert Lesser"
+      person_id: "40487"
+    - department: "design"
+      role: "lighting designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "sound designer"
+      name: "Richard Fitzgerald"
+      person_id: "92720"
+    - department: "design"
+      role: "costume designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "hair designer"
+      name: "Werner Sherer"
+      person_id: "109731"
+  producers:
+    - role: "executive producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+    - role: "stage manager"
+      name: "Wendy Chapin"
+      person_id: "109688"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Floating Light Bulb"
+  url: "https://en.wikipedia.org/wiki/The_Floating_Light_Bulb"
+  pageid: 23066351
+  match_score: 9
+  summary: "The Floating Light Bulb is a 1981 Broadway play by Woody Allen. Semi-autobiographical, it focuses on a lower middle class family living in Canarsie, Brooklyn, New York City, in 1945."
+  plot: "Matriarch Enid Pollack, who once aspired to be a dancer in George White's Scandals, spends her days hounding neighbors with telephone business schemes in order to support the family. Her philandering husband Max is a gambler, furtively planning his escape from his marriage. Stuttering teenaged son Paul is a frail, bright, shy boy who tries to perfect magic tricks — including a floating light bulb illusion — in his bedroom.\nWhen talent agent Jerry Wexler arrives at the house, seemingly to audition Paul, Enid seizes the opportunity for Paul to shine in the spotlight that eluded her, only to have her hopes dashed when she realizes Wexler is more interested in wooing her than signing her son as a client."
+  awards_text: "The Tony Award is presented by the American Theatre Wing and The Broadway League. Considered the highest honor in US theatre."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Floating Light Bulb
 
 *Original play · opened 27 April 1981 at the Vivian Beaumont Theatre, New York*
+
+## Summary
+
+The Floating Light Bulb is a 1981 Broadway play by Woody Allen. Semi-autobiographical, it focuses on a lower middle class family living in Canarsie, Brooklyn, New York City, in 1945.
 
 ## Run
 
@@ -34,21 +193,36 @@ sources:
 | Previewed from | — |
 | Closed | 1981-06-21 |
 | Performances | 62 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Betty | Ellen March |
-| Enid Pollack | Bea Arthur, Tresa Hughes |
+| Enid Pollack | Tresa Hughes |
+| Enid Pollack | Bea Arthur |
 | Jerry Wexler | Jack Weston |
 | Max Pollack | Danny Aiello |
 | Paul Pollack | Brian Backer |
 | Steve Pollack | Eric Gurry |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,6 +259,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Franklin Keysar |
 | stage manager | Wendy Chapin |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -93,17 +271,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Roger Greenawalt |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Matriarch Enid Pollack, who once aspired to be a dancer in George White's Scandals, spends her days hounding neighbors with telephone business schemes in order to support the family. Her philandering husband Max is a gambler, furtively planning his escape from his marriage. Stuttering teenaged son Paul is a frail, bright, shy boy who tries to perfect magic tricks — including a floating light bulb illusion — in his bedroom.
+When talent agent Jerry Wexler arrives at the house, seemingly to audition Paul, Enid seizes the opportunity for Paul to shine in the spotlight that eluded her, only to have her hopes dashed when she realizes Wexler is more interested in wooing her than signing her son as a client.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Floating Light Bulb](https://en.wikipedia.org/wiki/The_Floating_Light_Bulb) (CC BY-SA).

@@ -1,25 +1,170 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315202"
 title: "Blood Money"
 slug: "blood-money-1927"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1927-08-22"
-closing_date: null
-preview_date: null
-performances: 64
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hudson Theatre"
-  city: "New York"
-  id: "6076"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-08-22"
+  closing: null
+counts:
+  previews: null
+  performances: 64
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hudson Theatre (Broadway)"
+      city: "New York"
+      start: "1927-08-22"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mary Jefferson"
+      performer: "Beatrice Nichols"
+      person_id: "8852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wu Fang"
+      performer: "Harold De Becker"
+      person_id: "43248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passenger"
+      performer: "John Davenport Seymour"
+      person_id: "57231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nellie McKenna"
+      performer: "Kate McComb"
+      person_id: "62082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Smith"
+      performer: "Lawrence Cecil"
+      person_id: "65267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Jefferson"
+      performer: "Malcolm Cuncan"
+      person_id: "71752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julia Jones"
+      performer: "Phyllis Povah"
+      person_id: "90093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Harry Dark"
+      performer: "Reginald Barlow"
+      person_id: "92020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ned Timmins"
+      performer: "Robert Brister"
+      person_id: "93802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Bolton"
+      performer: "Thomas Mitchell"
+      person_id: "104661"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Ira Hards"
+      person_id: "48355"
+  producers:
+    - role: "producer"
+      name: "Henry B. Harris"
+      person_id: "82730"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Blood Money
@@ -34,8 +179,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 64 |
-| Theatre | Hudson Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hudson Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +203,15 @@ sources:
 | Tom Jefferson | Malcolm Cuncan |
 | Wu Fang | Harold De Becker |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -60,11 +219,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Ira Hards |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Henry B. Harris |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -72,19 +243,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | George Middleton |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

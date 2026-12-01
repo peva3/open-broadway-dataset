@@ -1,30 +1,347 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317468"
 title: "Elizabeth the Queen"
 slug: "elizabeth-the-queen-1930"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1930-11-03"
-closing_date: null
-preview_date: null
-performances: 147
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Guild Theatre"
-  city: "New York"
-  id: "7024"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1930-11-03"
+  closing: null
+counts:
+  previews: null
+  performances: 147
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Guild Theatre"
+      city: "New York"
+      start: "1930-11-03"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lord Essex"
+      performer: "Alfred Lunt"
+      person_id: "3008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Penelope Gray"
+      performer: "Anita Kerry"
+      person_id: "5130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady-in-Waiting"
+      performer: "Annabelle Williams"
+      person_id: "5761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Robert Cecil"
+      performer: "Arthur Hughes"
+      person_id: "7078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Fool"
+      performer: "Barry Macollum"
+      person_id: "8564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heming"
+      performer: "Charles Brokaw"
+      person_id: "16011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier, Guard, Man-at-Arms"
+      performer: "Curtis Arnall"
+      person_id: "20123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tressa"
+      performer: "Edla Frankau"
+      person_id: "27244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Captain of the Guards"
+      performer: "Edward Oldfield"
+      person_id: "28184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier, Guard, Man-at-Arms"
+      performer: "George Fleming"
+      person_id: "38726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier, Guard, Man-at-Arms"
+      performer: "Guy Moore"
+      person_id: "42359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier, Guard, Man-at-Arms"
+      performer: "Henry Lase"
+      person_id: "46229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier, Guard, Man-at-Arms"
+      performer: "James A Boshell"
+      person_id: "51123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier, Guard, Man-at-Arms"
+      performer: "James Wiley"
+      person_id: "52303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Man-at-arms"
+      performer: "John Ellsworth"
+      person_id: "57385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady-in-Waiting"
+      performer: "Louise Huntington"
+      person_id: "69495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth"
+      performer: "Lynn Fontanne"
+      person_id: "70432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary"
+      performer: "Mab Anthony"
+      person_id: "70906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier, Guard, Man-at-Arms"
+      performer: "Michael Borodin"
+      person_id: "78481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francis Bacon"
+      performer: "Morris Carnovsky"
+      person_id: "81845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier, Guard, Man-at-Arms"
+      performer: "Nick Wiger"
+      person_id: "84727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Walter Raleigh"
+      performer: "Percy Waram"
+      person_id: "88897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier, Guard, Man-at-Arms"
+      performer: "Perry King"
+      person_id: "88942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Armin"
+      performer: "Philip Foster"
+      person_id: "89716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellen"
+      performer: "Phoebe Brand"
+      person_id: "89957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Courtier"
+      performer: "Robert Caille"
+      person_id: "93841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Burghley"
+      performer: "Robert Conness"
+      person_id: "93904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marvel"
+      performer: "Beal"
+      person_id: "96655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier, Guard, Man-at-Arms"
+      performer: "Stanley Ruth"
+      person_id: "100948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier, Guard, Man-at-Arms"
+      performer: "Thomas Eyre"
+      person_id: "104451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Herald"
+      performer: "Vincent Sherman"
+      person_id: "107470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burbage"
+      performer: "Whitford Kane"
+      person_id: "109795"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Philip Moeller"
+      person_id: "89798"
+    - department: "design"
+      role: "scenic designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+  producers:
+    - role: "producer"
+      name: "Guild"
+      person_id: "103933"
+  crew:
+    - role: "assistant stage manager"
+      name: "Bretaigne Windust"
+      person_id: "12773"
+    - role: "stage manager"
+      name: "Leonard Loan"
+      person_id: "66410"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Elizabeth the Queen (play)"
+  url: "https://en.wikipedia.org/wiki/Elizabeth_the_Queen_%28play%29"
+  pageid: 40489069
+  match_score: 13
+  summary: "Elizabeth the Queen was a 1930 Broadway three-act play written in blank verse by Maxwell Anderson, produced by the Theatre Guild, directed by Philip Moeller and with scenic and costume design by Lee Simonson. It ran for 147 performances from November 3, 1930, to March 1931 at the Guild Theatre. The starring roles were played by Lynn Fontanne as Elizabeth and Alfred Lunt as Lord Essex.\nIt was adapted into a film The Private Lives of Elizabeth and Essex (1939) directed by Michael Curtiz and starring Bette Davis, Errol Flynn and Olivia de Havilland and a television movie, Elizabeth the Queen (1968) directed by George Schaefer and starring Judith Anderson and Charlton Heston.\nOn radio, it has been adapted four times: for NBC's \"Great Plays\" program on WJZ (May 7, 1939), with Mady Christians and Wesley Addy; on Matinee Theater (December 17, 1944) with Judith Evelyn and Victor Jory; on The Theatre Guild on the Air (December 2, 1945) with Lynn Fontanne and Alfred Lunt and on Best Plays (November 9, 1952) with Eva Le Gallienne."
+  plot: "The play revolves around the turbulent love affair between the aging Queen Elizabeth I of England and her much younger suitor Robert Devereux, 2nd Earl of Essex, who is ambitious for the throne."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Elizabeth the Queen
 
 *Original play · opened 03 November 1930 at the Guild Theatre, New York*
+
+## Summary
+
+Elizabeth the Queen was a 1930 Broadway three-act play written in blank verse by Maxwell Anderson, produced by the Theatre Guild, directed by Philip Moeller and with scenic and costume design by Lee Simonson. It ran for 147 performances from November 3, 1930, to March 1931 at the Guild Theatre. The starring roles were played by Lynn Fontanne as Elizabeth and Alfred Lunt as Lord Essex.
+It was adapted into a film The Private Lives of Elizabeth and Essex (1939) directed by Michael Curtiz and starring Bette Davis, Errol Flynn and Olivia de Havilland and a television movie, Elizabeth the Queen (1968) directed by George Schaefer and starring Judith Anderson and Charlton Heston.
+On radio, it has been adapted four times: for NBC's "Great Plays" program on WJZ (May 7, 1939), with Mady Christians and Wesley Addy; on Matinee Theater (December 17, 1944) with Judith Evelyn and Victor Jory; on The Theatre Guild on the Air (December 2, 1945) with Lynn Fontanne and Alfred Lunt and on Best Plays (November 9, 1952) with Eva Le Gallienne.
 
 ## Run
 
@@ -34,8 +351,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 147 |
-| Theatre | Guild Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Guild Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,12 +370,23 @@ sources:
 | A Man-at-arms | John Ellsworth |
 | Burbage | Whitford Kane |
 | Captain Armin | Philip Foster |
-| Courtier, Guard, Man-at-Arms | Curtis Arnall, George Fleming, Guy Moore, Henry Lase, James A Boshell, James Wiley, Michael Borodin, Nick Wiger, Perry King, Stanley Ruth, Thomas Eyre |
+| Courtier, Guard, Man-at-Arms | Stanley Ruth |
+| Courtier, Guard, Man-at-Arms | Thomas Eyre |
+| Courtier, Guard, Man-at-Arms | Curtis Arnall |
+| Courtier, Guard, Man-at-Arms | George Fleming |
+| Courtier, Guard, Man-at-Arms | Guy Moore |
+| Courtier, Guard, Man-at-Arms | Henry Lase |
+| Courtier, Guard, Man-at-Arms | James A Boshell |
+| Courtier, Guard, Man-at-Arms | James Wiley |
+| Courtier, Guard, Man-at-Arms | Michael Borodin |
+| Courtier, Guard, Man-at-Arms | Nick Wiger |
+| Courtier, Guard, Man-at-Arms | Perry King |
 | Elizabeth | Lynn Fontanne |
 | Ellen | Phoebe Brand |
 | Francis Bacon | Morris Carnovsky |
 | Heming | Charles Brokaw |
-| Lady-in-Waiting | Annabelle Williams, Louise Huntington |
+| Lady-in-Waiting | Annabelle Williams |
+| Lady-in-Waiting | Louise Huntington |
 | Lord Burghley | Robert Conness |
 | Lord Essex | Alfred Lunt |
 | Marvel | Beal |
@@ -63,7 +397,15 @@ sources:
 | The Fool | Barry Macollum |
 | Tressa | Edla Frankau |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -90,24 +432,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Bretaigne Windust |
 | stage manager | Leonard Loan |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Maxwell Anderson |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play revolves around the turbulent love affair between the aging Queen Elizabeth I of England and her much younger suitor Robert Devereux, 2nd Earl of Essex, who is ambitious for the throne.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Elizabeth the Queen (play)](https://en.wikipedia.org/wiki/Elizabeth_the_Queen_%28play%29) (CC BY-SA).

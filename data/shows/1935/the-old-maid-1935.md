@@ -1,30 +1,227 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315514"
 title: "The Old Maid"
 slug: "the-old-maid-1935"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1935-01-07"
-closing_date: null
-preview_date: null
-performances: 305
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Empire Theatre"
-  city: "New York"
-  id: "7233"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1935-01-07"
+  closing: null
+counts:
+  previews: null
+  performances: 305
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Empire Theatre"
+      city: "New York"
+      start: "1935-01-07"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Nora"
+      performer: "Dona Earl"
+      person_id: "24148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dee"
+      performer: "Florence Williams"
+      person_id: "34311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Ralston"
+      performer: "Frederick Voight"
+      person_id: "37080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Gail Reade"
+      person_id: "37533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Lanskell"
+      performer: "George Nash"
+      person_id: "39175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte Lovell"
+      performer: "Helen Menken"
+      person_id: "45448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridget"
+      performer: "Hope Landin"
+      person_id: "47245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lanning Halsey"
+      performer: "John Cromwell"
+      person_id: "57187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delia Lovell"
+      performer: "Judith Anderson"
+      person_id: "60668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tina"
+      performer: "Margaret Anderson"
+      person_id: "72272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Mingott"
+      performer: "Margaret Dale"
+      person_id: "72361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Jennie Meade"
+      performer: "Mary Ricard"
+      person_id: "76209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph Ralston"
+      performer: "Robert Wallsten"
+      person_id: "94957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Halsey"
+      performer: "Warren Trent"
+      person_id: "109554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clemintina"
+      performer: "Yvonne Mann"
+      person_id: "112425"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - department: "design"
+      role: "costume designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+  producers:
+    - role: "producer"
+      name: "Harry Moses"
+      person_id: "44258"
+  crew:
+    - role: "assistant stage manager"
+      name: "Edward T Howe"
+      person_id: "28329"
+    - role: "general stage manager"
+      name: "Harry Hanlon"
+      person_id: "44033"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Old Maid (play)"
+  url: "https://en.wikipedia.org/wiki/The_Old_Maid_%28play%29"
+  pageid: 18404750
+  match_score: 13
+  summary: "The Old Maid is a 1934 play by American playwright Zoë Akins, adapted from Edith Wharton's 1924 novella of the same name. The play as published has six \"episodes\", covering twenty-one years of time. It has a large cast, and three settings; one is used for the last four episodes (scenes). The story concerns two women, cousins, who allow rancor over a lost love to become a struggle for the illegitimate daughter of one.\nThe original production was produced by Harry Moses, staged by Guthrie McClintic, had sets and costumes by Stewart Chaney, and starred Judith Anderson and Helen Menken. It played on Broadway from January through September 1935, then went on tour for seven months. Despite reviews that ranged from mild praise to negative at its inception, the play was awarded the 1935 Pulitzer Prize for Drama, a decision marked by controversy over the snubbing of Lillian Hellman's The Children's Hour. It has never had a revival on Broadway. It was adapted for a motion picture under the same name in 1939."
+  plot: "The play as published has a program facsimile from the premiere that shows a different timeline from later programs, though the time intervals between scenes are the same. This article follows the timeline as shown in the published play, but uses conventional acts and scenes in place of episodes.\nAct I\nThe play opens in 1833, with Delia in her room at her parents' home in New York City, just before her wedding to Jim Ralston. Charlotte brings her a gift from Clem Spender, who has returned from Italy for the wedding. Chatty chides Delia for not having waited longer for Clem, who still loves her. Delia asks Chatty to take care of Clem at the wedding reception.\nThe second scene opens in 1839 at the day-nursery. Some poorly dressed children are taunting Clementina for living with a Negro family. Charlotte stops them and sends them home. Bridget takes Tina away for her supper, while Charlotte offers Jennie Meade work in the day-nursery since she has been dismissed from her position. Dr. Lanskell arrives, bringing Mrs. Mingott, just arrived from Paris. Delia, James, and Joseph arrive as well. Mrs. Mingott asks to see Charlotte's waifs, but only Tina remains. Tina is shy, responding only to Delia, which alarms Charlotte. After the others leave, Joseph tries to persuade Charlotte to leave running the day-nursery to someone else. He is afraid for her health, remembering she spent a year in the South to recoup from illness.\nAct II\nLater that same evening in the drawing room at Delia Ralston's home, Charlotte tells Delia the wedding is off because Joseph wants to separate her from the day-nursery. She confesses that Clementina is her own daughter. Delia is sympathetic until she learns that Clem Spender is the father. Charlotte pleads for her help, but Delia says she will do what she thinks best. She sends Charlotte away, then joins Dr. Lanskell, Mrs. Mingott, James, and Joseph. She tells them that Charlotte cannot marry Joseph because her illness has returned. Joseph is distraught, but James persuades him it is for the best. When the others leave, Dr. Lanskell confronts Delia with her lie. She says she'll adopt Tina, but the doctor persuades her not to separate Charlotte and Tina. Instead, Delia will convince her husband to buy a house for Chatty and Tina to live together.\nAct III\nThe first scene occurs in 1853, again at the Ralston drawing-room. James Ralston died twelve years previously, so Charlotte and Tina now live with Delia, whose own daughter Dee is married to John Halsey. Delia, Dee, Tina, John, and Lanning Halsey are singing in the parlor (off-stage). Dr. Lanskell sits with Charlotte, who complains Delia is spoiling Tina. Tina still has no idea that Charlotte is her real mother, which is how Charlotte wants it. When the others join them in the drawing-room (on stage), Charlotte scolds Tina for being late to a party, but Tina and Lanning poke fun at her severity. The second scene opens later that evening, with just Delia and Charlotte. Charlotte confronts her cousin over the romance between Tina and Lanning, which Delia is encouraging. The two women argue forcefully over the past and what's best for Tina. Delia finally begins to comprehend Charlotte's true concern for her daughter.\nThe final scene occurs in June 1854, the night before Tina's marriage to Lanning Halsey. Delia tells Tina, that after the ceremony, be sure to kiss Charlotte the last of all, before she enters the carriage to depart for her honeymoon. Tina is startled at the request; she seems to be wondering about her old maid Aunt Chatty. But she promises Delia to do so as the play ends."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Old Maid
 
 *Original play · opened 07 January 1935 at the Empire Theatre, New York*
+
+## Summary
+
+The Old Maid is a 1934 play by American playwright Zoë Akins, adapted from Edith Wharton's 1924 novella of the same name. The play as published has six "episodes", covering twenty-one years of time. It has a large cast, and three settings; one is used for the last four episodes (scenes). The story concerns two women, cousins, who allow rancor over a lost love to become a struggle for the illegitimate daughter of one.
+The original production was produced by Harry Moses, staged by Guthrie McClintic, had sets and costumes by Stewart Chaney, and starred Judith Anderson and Helen Menken. It played on Broadway from January through September 1935, then went on tour for seven months. Despite reviews that ranged from mild praise to negative at its inception, the play was awarded the 1935 Pulitzer Prize for Drama, a decision marked by controversy over the snubbing of Lillian Hellman's The Children's Hour. It has never had a revival on Broadway. It was adapted for a motion picture under the same name in 1939.
 
 ## Run
 
@@ -34,8 +231,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 305 |
-| Theatre | Empire Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Empire Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +260,15 @@ sources:
 | Servant | Gail Reade |
 | Tina | Margaret Anderson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,24 +297,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Edward T Howe |
 | general stage manager | Harry Hanlon |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Zoe Akins |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play as published has a program facsimile from the premiere that shows a different timeline from later programs, though the time intervals between scenes are the same. This article follows the timeline as shown in the published play, but uses conventional acts and scenes in place of episodes.
+Act I
+The play opens in 1833, with Delia in her room at her parents' home in New York City, just before her wedding to Jim Ralston. Charlotte brings her a gift from Clem Spender, who has returned from Italy for the wedding. Chatty chides Delia for not having waited longer for Clem, who still loves her. Delia asks Chatty to take care of Clem at the wedding reception.
+The second scene opens in 1839 at the day-nursery. Some poorly dressed children are taunting Clementina for living with a Negro family. Charlotte stops them and sends them home. Bridget takes Tina away for her supper, while Charlotte offers Jennie Meade work in the day-nursery since she has been dismissed from her position. Dr. Lanskell arrives, bringing Mrs. Mingott, just arrived from Paris. Delia, James, and Joseph arrive as well. Mrs. Mingott asks to see Charlotte's waifs, but only Tina remains. Tina is shy, responding only to Delia, which alarms Charlotte. After the others leave, Joseph tries to persuade Charlotte to leave running the day-nursery to someone else. He is afraid for her health, remembering she spent a year in the South to recoup from illness.
+Act II
+Later that same evening in the drawing room at Delia Ralston's home, Charlotte tells Delia the wedding is off because Joseph wants to separate her from the day-nursery. She confesses that Clementina is her own daughter. Delia is sympathetic until she learns that Clem Spender is the father. Charlotte pleads for her help, but Delia says she will do what she thinks best. She sends Charlotte away, then joins Dr. Lanskell, Mrs. Mingott, James, and Joseph. She tells them that Charlotte cannot marry Joseph because her illness has returned. Joseph is distraught, but James persuades him it is for the best. When the others leave, Dr. Lanskell confronts Delia with her lie. She says she'll adopt Tina, but the doctor persuades her not to separate Charlotte and Tina. Instead, Delia will convince her husband to buy a house for Chatty and Tina to live together.
+Act III
+The first scene occurs in 1853, again at the Ralston drawing-room. James Ralston died twelve years previously, so Charlotte and Tina now live with Delia, whose own daughter Dee is married to John Halsey. Delia, Dee, Tina, John, and Lanning Halsey are singing in the parlor (off-stage). Dr. Lanskell sits with Charlotte, who complains Delia is spoiling Tina. Tina still has no idea that Charlotte is her real mother, which is how Charlotte wants it. When the others join them in the drawing-room (on stage), Charlotte scolds Tina for being late to a party, but Tina and Lanning poke fun at her severity. The second scene opens later that evening, with just Delia and Charlotte. Charlotte confronts her cousin over the romance between Tina and Lanning, which Delia is encouraging. The two women argue forcefully over the past and what's best for Tina. Delia finally begins to comprehend Charlotte's true concern for her daughter.
+The final scene occurs in June 1854, the night before Tina's marriage to Lanning Halsey. Delia tells Tina, that after the ceremony, be sure to kiss Charlotte the last of all, before she enters the carriage to depart for her honeymoon. Tina is startled at the request; she seems to be wondering about her old maid Aunt Chatty. But she promises Delia to do so as the play ends.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Old Maid (play)](https://en.wikipedia.org/wiki/The_Old_Maid_%28play%29) (CC BY-SA).

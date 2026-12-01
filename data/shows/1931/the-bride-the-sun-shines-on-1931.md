@@ -1,25 +1,261 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317439"
 title: "The Bride the Sun Shines On"
 slug: "the-bride-the-sun-shines-on-1931"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1931-12-26"
-closing_date: null
-preview_date: null
-performances: 77
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Fulton Theatre"
-  city: "New York"
-  id: "7238"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-12-26"
+  closing: null
+counts:
+  previews: null
+  performances: 77
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Fulton Theatre"
+      city: "New York"
+      start: "1931-12-26"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Wedding Guest"
+      performer: "Alvin Barrett"
+      person_id: "4084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid"
+      performer: "Anita Heller"
+      person_id: "5123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid"
+      performer: "Ann Tewksbury"
+      person_id: "5444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wedding Guest"
+      performer: "Anton Bundsmann"
+      person_id: "6314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorine"
+      performer: "Armina Marshall"
+      person_id: "6666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid"
+      performer: "Barbara Child"
+      person_id: "8173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Psyche Marbury"
+      performer: "Dorothy Gish"
+      person_id: "25103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Everett Marbury"
+      performer: "Dudley Hawley"
+      person_id: "25883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria Fawcett"
+      performer: "Eleanor Shaler"
+      person_id: "29163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Lane"
+      performer: "Fania Marinoff"
+      person_id: "33402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Blair"
+      performer: "Frank Conlan"
+      person_id: "35316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid"
+      performer: "Helen Dedens"
+      person_id: "45121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hubert Burnet"
+      performer: "Henry Hull"
+      person_id: "46191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid"
+      performer: "Janet Langhorne"
+      person_id: "52891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Marbury"
+      performer: "Jessie Busley"
+      person_id: "55234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wedding Guest"
+      performer: "Jock Munro"
+      person_id: "56179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry James"
+      performer: "Mervin Williams"
+      person_id: "78314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid"
+      performer: "Muriel Chase"
+      person_id: "82910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meredith Lane"
+      performer: "Nicholas Joy"
+      person_id: "84581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wedding Guest"
+      performer: "Robert Turney"
+      person_id: "94913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wedding Guest"
+      performer: "Ronald Jones"
+      person_id: "95773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Treloar"
+      performer: "Russell Rhodes"
+      person_id: "96992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfred Satterlee"
+      performer: "Sam Wren"
+      person_id: "98237"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Knowles Entrikin"
+      person_id: "64079"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Bride the Sun Shines On
@@ -34,15 +270,26 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 77 |
-| Theatre | Fulton Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Fulton Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Alfred Satterlee | Sam Wren |
-| Bridesmaid | Anita Heller, Ann Tewksbury, Barbara Child, Helen Dedens, Janet Langhorne, Muriel Chase |
+| Bridesmaid | Helen Dedens |
+| Bridesmaid | Anita Heller |
+| Bridesmaid | Janet Langhorne |
+| Bridesmaid | Ann Tewksbury |
+| Bridesmaid | Barbara Child |
+| Bridesmaid | Muriel Chase |
 | Dorine | Armina Marshall |
 | Dr. Blair | Frank Conlan |
 | Everett Marbury | Dudley Hawley |
@@ -54,9 +301,21 @@ sources:
 | Mrs. Marbury | Jessie Busley |
 | Psyche Marbury | Dorothy Gish |
 | Treloar | Russell Rhodes |
-| Wedding Guest | Alvin Barrett, Anton Bundsmann, Jock Munro, Robert Turney, Ronald Jones |
+| Wedding Guest | Alvin Barrett |
+| Wedding Guest | Jock Munro |
+| Wedding Guest | Anton Bundsmann |
+| Wedding Guest | Robert Turney |
+| Wedding Guest | Ronald Jones |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -64,11 +323,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Knowles Entrikin |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -76,19 +347,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Will Cotton |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

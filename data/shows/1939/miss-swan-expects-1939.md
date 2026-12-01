@@ -1,25 +1,237 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317843"
 title: "Miss Swan Expects"
 slug: "miss-swan-expects-1939"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1939-02-20"
-closing_date: null
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1939-02-20"
+  closing: null
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1939-02-20"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Elsie"
+      performer: "Ann Andrews"
+      person_id: "5184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael Borodin"
+      performer: "Boris Belostozky"
+      person_id: "12478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Thomas"
+      performer: "C Norman Hammond"
+      person_id: "13808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bretherton"
+      performer: "Eduard Franz"
+      person_id: "27613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Dawson"
+      performer: "Esther Mitchell"
+      person_id: "31869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crampton"
+      performer: "George Nash"
+      person_id: "39175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Perry Weel"
+      performer: "James MacColl"
+      person_id: "51846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bert Nansen"
+      performer: "John Beal"
+      person_id: "56869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cunningham"
+      performer: "John Williams"
+      person_id: "58840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ethel"
+      performer: "Joyce Arling"
+      person_id: "60480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sloane"
+      performer: "Kurt Richards"
+      person_id: "64232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harold"
+      performer: "OZ Whitehead"
+      person_id: "85633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josie Swan"
+      performer: "Peggy Conklin"
+      person_id: "88512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cashier"
+      performer: "Sanford McCauley"
+      person_id: "98575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stenorgrapher"
+      performer: "Vera Matthews"
+      person_id: "106896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Silvermine"
+      performer: "William Bendix"
+      person_id: "110248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "William Bock"
+      person_id: "110267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jason"
+      performer: "William Hess"
+      person_id: "110850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Expressman"
+      performer: "Wylie Adams"
+      person_id: "112150"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Sam Spewack"
+      person_id: "98206"
+    - department: "design"
+      role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "producer"
+      name: "William H. Harris Jr."
+      person_id: "110752"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Miss Swan Expects
@@ -34,8 +246,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 8 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -61,7 +279,15 @@ sources:
 | Sloane | Kurt Richards |
 | Stenorgrapher | Vera Matthews |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -81,25 +307,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | William H. Harris Jr. |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Bella Spewack |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

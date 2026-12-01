@@ -1,30 +1,382 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324372"
 title: "Orpheus Descending"
 slug: "orpheus-descending-1989"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1989-09-24"
-closing_date: "1989-12-17"
-preview_date: null
-performances: 97
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Neil Simon Theatre"
-  city: "New York"
-  id: "6985"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1989-09-24"
+  closing: "1989-12-17"
+counts:
+  previews: null
+  performances: 97
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Neil Simon Theatre"
+      city: "New York"
+      start: "1989-09-24"
+      end: "1989-12-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Carol Cutrere"
+      performer: "Anne Twomey"
+      person_id: "5936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eva Temple"
+      performer: "Bette Henritze"
+      person_id: "10418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jabe Torrance"
+      performer: "Brad Sullivan"
+      person_id: "12587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman"
+      performer: "Constance Crawford"
+      person_id: "19541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle Pleasant"
+      performer: "Doyle Richmond"
+      person_id: "25788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle Pleasant"
+      performer: "Fred Tyson"
+      person_id: "36676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carol Cutrere"
+      performer: "Joan MacIntosh"
+      person_id: "55965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Val Xavier"
+      performer: "Kevin Anderson"
+      person_id: "63581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Cutrere"
+      performer: "Lewis Arlt"
+      person_id: "66989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Lynn Cohen"
+      person_id: "70419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff Talbott"
+      performer: "Manning Redwood"
+      person_id: "71877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse Porter"
+      performer: "Marcia Lewis"
+      person_id: "72167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dog Hamma"
+      performer: "Mitch Webb"
+      person_id: "81176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pee Wee Binnings"
+      performer: "Pat McNamara"
+      person_id: "86834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly Hamma"
+      performer: "Patti Allison"
+      person_id: "87332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Temple"
+      performer: "Peg Small"
+      person_id: "88458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Richard McWilliams"
+      person_id: "92979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beulah Binnings"
+      performer: "Sloane Shelton"
+      person_id: "100420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Man"
+      performer: "Stephen Mendillo"
+      person_id: "101346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vee Talbott"
+      performer: "Tammy Grimes"
+      person_id: "103021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Man"
+      performer: "Thomas Kopache"
+      person_id: "104592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Torrance"
+      performer: "Vanessa Redgrave"
+      person_id: "106714"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "direction"
+      role: "assistant director"
+      name: "John Cagan"
+      person_id: "57056"
+    - department: "direction"
+      role: "director"
+      name: "Peter Hall"
+      person_id: "89204"
+    - department: "design"
+      role: "costume designer"
+      name: "Alison Chitty"
+      person_id: "3585"
+    - department: "design"
+      role: "special effects designer"
+      name: "Chic Silber"
+      person_id: "17592"
+    - department: "design"
+      role: "mask designer"
+      name: "Naomi Jeffries"
+      person_id: "83671"
+    - department: "design"
+      role: "sound designer"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "lighting designer"
+      name: "Paul Pyant"
+      person_id: "87923"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (by arrangement with)"
+      name: "Duncan C Weldon"
+      person_id: "25925"
+    - role: "producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "associate producer"
+      name: "Nicki Frei"
+      person_id: "84732"
+    - role: "assistant to the producer"
+      name: "Thom Schilling"
+      person_id: "104313"
+  crew:
+    - role: "stage manager"
+      name: "Steven Shaw"
+      person_id: "101708"
+    - role: "production stage manager"
+      name: "William Dodds"
+      person_id: "110504"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1989-09-17"
+  last_week: "1989-12-17"
+  weeks: 14
+  total_gross: 3598732
+  total_attendance: 115625
+  total_performances: 97
+  average_ticket: 31.12
+  average_capacity_pct: 79.9
+  best_week: "1989-10-08"
+  best_week_gross: 317822
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1989-09-17"
+      gross: 202501
+      attendance: 7459
+      capacity_pct: 94.18
+      performances: 0
+    - week: "1989-09-24"
+      gross: 231134
+      attendance: 9072
+      capacity_pct: 85.91
+      performances: 1
+    - week: "1989-10-01"
+      gross: 288748
+      attendance: 10440
+      capacity_pct: 98.86
+      performances: 8
+    - week: "1989-10-08"
+      gross: 317822
+      attendance: 9119
+      capacity_pct: 86.35
+      performances: 8
+    - week: "1989-10-15"
+      gross: 315467
+      attendance: 9341
+      capacity_pct: 88.46
+      performances: 8
+    - week: "1989-10-22"
+      gross: 305407
+      attendance: 9169
+      capacity_pct: 86.83
+      performances: 8
+    - week: "1989-10-29"
+      gross: 299765
+      attendance: 9009
+      capacity_pct: 85.31
+      performances: 8
+    - week: "1989-11-05"
+      gross: 260877
+      attendance: 7668
+      capacity_pct: 72.61
+      performances: 8
+    - week: "1989-11-12"
+      gross: 264271
+      attendance: 8005
+      capacity_pct: 75.8
+      performances: 8
+    - week: "1989-11-19"
+      gross: 239376
+      attendance: 7580
+      capacity_pct: 71.78
+      performances: 8
+    - week: "1989-11-26"
+      gross: 217597
+      attendance: 6568
+      capacity_pct: 62.2
+      performances: 8
+    - week: "1989-12-03"
+      gross: 210425
+      attendance: 6999
+      capacity_pct: 66.28
+      performances: 8
+    - week: "1989-12-10"
+      gross: 221501
+      attendance: 7307
+      capacity_pct: 69.2
+      performances: 8
+    - week: "1989-12-17"
+      gross: 223841
+      attendance: 7889
+      capacity_pct: 74.71
+      performances: 8
+wikipedia:
+  title: "Orpheus Descending"
+  url: "https://en.wikipedia.org/wiki/Orpheus_Descending"
+  pageid: 824248
+  match_score: 9
+  summary: "Orpheus Descending is a three-act play by Tennessee Williams. It was first presented on Broadway  on March 17, 1957, with Maureen Stapleton and Cliff Robertson, under the direction of Harold Clurman, but had only a brief run (68 performances) and modest success. It was revived on Broadway in 1989, directed by Peter Hall and starring Vanessa Redgrave and Kevin Anderson. The production ran for 13 previews and 97 performances.\nThe play is a rewrite of an earlier play by Williams called Battle of Angels, which was written in 1940. Williams wrote the character of Myra Torrance for Tallulah Bankhead, but she turned down the role, saying \"The play is impossible, darling, but sit down and have a drink with me.\" The production previewed in Boston the same year, starring Miriam Hopkins. It was the first produced play written by Williams and by his account it \"failed spectacularly\". At one point, Boston's city censors and the City Council threatened to shut down the production over its \"lascivious and immoral\" language. Battle of Angels remained un-produced in New York for 34 years, until the Circle Repertory Company opened their sixth season with it in 1974, directed by Marshall W. …"
+  plot: "In the Torrance Mercantile Store in a small Mississippi town, Dolly and Beulah, two gossiping housewives, tell each other that store owner Jabe Torrance has just returned from having surgery in Memphis, but is dying. Carol Cutrere, a socialite, comes in to make a phone call. A little later Val, a roaming singer and musician, arrives. Carol flirts with Val, insisting she has met him before in New Orleans, but he denies any prior knowledge of her. Lady Torrance, who now runs the store since her husband is ill, agrees to hire Val as a clerk.\nAfter a few weeks, Val tells Lady about his wild past in New Orleans and admits that he once knew Carol. When David Cutrere, Carol's wealthy brother and Lady's former lover, enters the store, Lady tells him that she aborted his child when he left her. Val talks with Vee, the sheriff's wife, about her painting when Vee's husband, Talbot, catches him kissing her hand. Lady allows Val to stay at the store, but Val steals money from the cashbox when she leaves to get linens for the bed. He returns the money and wants to leave, but Lady begs him to stay.\nOn Easter, Jabe tells Lady he was responsible for her father's death and has a hemorrhage. At sunset, Vee says she has been blinded by a vision of the risen Christ and Val is yelled at by Vee's husband for helping her up. Vee's husband, Sheriff Talbot, tells him he has until sunrise to get out of town. Val is ready to leave but Lady tries to stop him. She tries to get the nurse to kill her husband with a lethal dose of morphine, but the nurse will not. Then Lady tells Val she is happily pregnant with his child, and tells Val she looks forward to a new life because of this.\nBoth walk about the newly decorated refreshment emporium adjoining the store, symbolizing the promise of a new start. As Val and Lady embrace, Val looks up to see that Jabe has torn a hole through his floor, and thus through the ceiling of the emporium, and is throwing coal oil into the place, setting it on fire while yelling out the upstairs window that Val has set the place on fire and is \"robbing the place.\" Lady escapes through the door of the emporium and heads up the stairs towards Jabe's room yelling \"No Jabe, no!\" whereupon Jabe shoots Lady on the stairway. As Lady dies, the local sheriff and fire squad break through the front door, and seeing Val trying to get out of the emporium, open their water hoses full force in an ultimately successful attempt to push him back into the burning building, thus murdering him. Lady calls out for him while dying from her husband Jabe's gunshots.\nIn the final scene, Carol walks in the remains of the burnt-out emporium while another transient looks about and discovers Val's snakeskin jacket. Carol trades a gold ring for the jacket and offers a soliloquy on \"the fugitive kind.\""
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Orpheus Descending
 
 *Revival play · opened 24 September 1989 at the Neil Simon Theatre, New York*
+
+## Summary
+
+Orpheus Descending is a three-act play by Tennessee Williams. It was first presented on Broadway  on March 17, 1957, with Maureen Stapleton and Cliff Robertson, under the direction of Harold Clurman, but had only a brief run (68 performances) and modest success. It was revived on Broadway in 1989, directed by Peter Hall and starring Vanessa Redgrave and Kevin Anderson. The production ran for 13 previews and 97 performances.
+The play is a rewrite of an earlier play by Williams called Battle of Angels, which was written in 1940. Williams wrote the character of Myra Torrance for Tallulah Bankhead, but she turned down the role, saying "The play is impossible, darling, but sit down and have a drink with me." The production previewed in Boston the same year, starring Miriam Hopkins. It was the first produced play written by Williams and by his account it "failed spectacularly". At one point, Boston's city censors and the City Council threatened to shut down the production over its "lascivious and immoral" language. Battle of Angels remained un-produced in New York for 34 years, until the Circle Repertory Company opened their sixth season with it in 1974, directed by Marshall W. …
 
 ## Run
 
@@ -34,8 +386,14 @@ sources:
 | Previewed from | — |
 | Closed | 1989-12-17 |
 | Performances | 97 |
-| Theatre | Neil Simon Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Neil Simon Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +402,8 @@ sources:
 | 1st Man | Thomas Kopache |
 | 2nd Man | Stephen Mendillo |
 | Beulah Binnings | Sloane Shelton |
-| Carol Cutrere | Anne Twomey, Joan MacIntosh |
+| Carol Cutrere | Joan MacIntosh |
+| Carol Cutrere | Anne Twomey |
 | David Cutrere | Lewis Arlt |
 | Dog Hamma | Mitch Webb |
 | Dolly Hamma | Patti Allison |
@@ -55,13 +414,19 @@ sources:
 | Pee Wee Binnings | Pat McNamara |
 | Sheriff Talbott | Manning Redwood |
 | Sister Temple | Peg Small |
-| Townsperson | Lynn Cohen, Richard McWilliams |
-| Uncle Pleasant | Doyle Richmond, Fred Tyson |
+| Townsperson | Lynn Cohen |
+| Townsperson | Richard McWilliams |
+| Uncle Pleasant | Doyle Richmond |
+| Uncle Pleasant | Fred Tyson |
 | Val Xavier | Kevin Anderson |
 | Vee Talbott | Tammy Grimes |
 | Woman | Constance Crawford |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -107,6 +472,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | William Dodds |
 | stage manager | Steven Shaw |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -115,17 +484,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | vocal coach (u.k.) | Joan Washington |
 | vocal coach (u.s.) | Tim Monich |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 14 |
+| First report | 1989-09-17 |
+| Last report | 1989-12-17 |
+| Total gross | $3,598,732 |
+| Paid attendance | 115,625 |
+| Reported performances | 97 |
+| Average ticket | $31.12 |
+| Average capacity | 79.9% |
+| Best week | 1989-10-08 · $317,822 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In the Torrance Mercantile Store in a small Mississippi town, Dolly and Beulah, two gossiping housewives, tell each other that store owner Jabe Torrance has just returned from having surgery in Memphis, but is dying. Carol Cutrere, a socialite, comes in to make a phone call. A little later Val, a roaming singer and musician, arrives. Carol flirts with Val, insisting she has met him before in New Orleans, but he denies any prior knowledge of her. Lady Torrance, who now runs the store since her husband is ill, agrees to hire Val as a clerk.
+After a few weeks, Val tells Lady about his wild past in New Orleans and admits that he once knew Carol. When David Cutrere, Carol's wealthy brother and Lady's former lover, enters the store, Lady tells him that she aborted his child when he left her. Val talks with Vee, the sheriff's wife, about her painting when Vee's husband, Talbot, catches him kissing her hand. Lady allows Val to stay at the store, but Val steals money from the cashbox when she leaves to get linens for the bed. He returns the money and wants to leave, but Lady begs him to stay.
+On Easter, Jabe tells Lady he was responsible for her father's death and has a hemorrhage. At sunset, Vee says she has been blinded by a vision of the risen Christ and Val is yelled at by Vee's husband for helping her up. Vee's husband, Sheriff Talbot, tells him he has until sunrise to get out of town. Val is ready to leave but Lady tries to stop him. She tries to get the nurse to kill her husband with a lethal dose of morphine, but the nurse will not. Then Lady tells Val she is happily pregnant with his child, and tells Val she looks forward to a new life because of this.
+Both walk about the newly decorated refreshment emporium adjoining the store, symbolizing the promise of a new start. As Val and Lady embrace, Val looks up to see that Jabe has torn a hole through his floor, and thus through the ceiling of the emporium, and is throwing coal oil into the place, setting it on fire while yelling out the upstairs window that Val has set the place on fire and is "robbing the place." Lady escapes through the door of the emporium and heads up the stairs towards Jabe's room yelling "No Jabe, no!" whereupon Jabe shoots Lady on the stairway. As Lady dies, the local sheriff and fire squad break through the front door, and seeing Val trying to get out of the emporium, open their water hoses full force in an ultimately successful attempt to push him back into the burning building, thus murdering him. Lady calls out for him while dying from her husband Jabe's gunshots.
+In the final scene, Carol walks in the remains of the burnt-out emporium while another transient looks about and discovers Val's snakeskin jacket. Carol trades a gold ring for the jacket and offers a soliloquy on "the fugitive kind."
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Orpheus Descending](https://en.wikipedia.org/wiki/Orpheus_Descending) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

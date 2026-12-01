@@ -1,30 +1,996 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3713"
 title: "Bring in 'Da Noise, Bring in 'Da Funk"
 slug: "bring-in-da-noise-bring-in-da-funk-1996"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1996-04-25"
-closing_date: "1999-01-10"
-preview_date: null
-performances: 1135
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Ambassador Theatre"
-  city: "New York"
-  id: "6987"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1996-04-25"
+  closing: "1999-01-10"
+counts:
+  previews: null
+  performances: 1135
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "1996-04-25"
+      end: "1999-01-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "The Chanteuse"
+      performer: "Ann Duquesnay"
+      person_id: "5255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Baakari Wilder"
+      person_id: "8017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drummer"
+      performer: "David Peter Chapman"
+      person_id: "22135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Derick K Grant"
+      person_id: "23141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dulé Hill"
+      person_id: "25919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drummers"
+      performer: "Jared Crawford"
+      person_id: "53062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "'da Voice"
+      performer: "Jeffrey Wright"
+      person_id: "54370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grin & Flash"
+      performer: "Jimmy Tate"
+      person_id: "55711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joseph Monroe Webb"
+      person_id: "59865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "da Singer"
+      performer: "Lynette G DuPré"
+      person_id: "70396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "da Voice"
+      performer: "Mark Gerald Douglas"
+      person_id: "74635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Omar A Edwards"
+      person_id: "86061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drummer"
+      performer: "Raymond King"
+      person_id: "91743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "'da Beat"
+      performer: "Savion Glover"
+      person_id: "98884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vincent Bingham"
+      person_id: "107394"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Ann Duquesnay"
+      person_id: "5255"
+    - department: "music"
+      role: "composer"
+      name: "Daryl Waters"
+      person_id: "21371"
+    - department: "music"
+      role: "musical supervisor"
+      name: "Daryl Waters"
+      person_id: "21371"
+    - department: "music"
+      role: "lyricist"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "music"
+      role: "musical director"
+      name: "Zane Mark"
+      person_id: "112516"
+    - department: "direction"
+      role: "director"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "direction"
+      role: "choreographer"
+      name: "Savion Glover"
+      person_id: "98884"
+    - department: "design"
+      role: "projection designer"
+      name: "Inc. Batwin & Robin Productions"
+      person_id: "8693"
+    - department: "design"
+      role: "sound designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "costume designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "scenic designer"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (by special arrangement)"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "nysf associate producer"
+      name: "Wiley Hausam"
+      person_id: "109858"
+  crew:
+    - role: "nysf production manager"
+      name: "Bonnie Metzgar"
+      person_id: "12436"
+    - role: "production stage manager"
+      name: "Bonnie Panson"
+      person_id: "12441"
+    - role: "stage manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1996-04-14"
+  last_week: "1999-01-10"
+  weeks: 144
+  total_gross: 54448939
+  total_attendance: 1118863
+  total_performances: 1135
+  average_ticket: 48.66
+  average_capacity_pct: 91.4
+  best_week: "1999-01-03"
+  best_week_gross: 487340
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1996-04-14"
+      gross: 232109
+      attendance: 5962
+      capacity_pct: 80.0
+      performances: 0
+    - week: "1996-04-21"
+      gross: 219492
+      attendance: 6005
+      capacity_pct: 71.0
+      performances: 0
+    - week: "1996-04-28"
+      gross: 243536
+      attendance: 6196
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1996-05-05"
+      gross: 299484
+      attendance: 6878
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1996-05-12"
+      gross: 365657
+      attendance: 8046
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1996-05-19"
+      gross: 375268
+      attendance: 7986
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1996-05-26"
+      gross: 367547
+      attendance: 7760
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1996-06-02"
+      gross: 371996
+      attendance: 7590
+      capacity_pct: 89.17
+      performances: 8
+    - week: "1996-06-09"
+      gross: 408313
+      attendance: 8472
+      capacity_pct: 99.53
+      performances: 8
+    - week: "1996-06-16"
+      gross: 398185
+      attendance: 8242
+      capacity_pct: 96.83
+      performances: 8
+    - week: "1996-06-23"
+      gross: 410597
+      attendance: 8409
+      capacity_pct: 98.79
+      performances: 8
+    - week: "1996-06-30"
+      gross: 419538
+      attendance: 8571
+      capacity_pct: 100.69
+      performances: 8
+    - week: "1996-07-07"
+      gross: 428877
+      attendance: 8476
+      capacity_pct: 99.58
+      performances: 8
+    - week: "1996-07-14"
+      gross: 428192
+      attendance: 8523
+      capacity_pct: 100.13
+      performances: 8
+    - week: "1996-07-21"
+      gross: 409287
+      attendance: 8283
+      capacity_pct: 97.31
+      performances: 8
+    - week: "1996-07-28"
+      gross: 400971
+      attendance: 8205
+      capacity_pct: 96.39
+      performances: 8
+    - week: "1996-08-04"
+      gross: 417739
+      attendance: 8417
+      capacity_pct: 98.88
+      performances: 8
+    - week: "1996-08-11"
+      gross: 422544
+      attendance: 8418
+      capacity_pct: 98.9
+      performances: 8
+    - week: "1996-08-18"
+      gross: 429648
+      attendance: 8475
+      capacity_pct: 99.57
+      performances: 8
+    - week: "1996-08-25"
+      gross: 430075
+      attendance: 8463
+      capacity_pct: 99.42
+      performances: 8
+    - week: "1996-09-01"
+      gross: 436808
+      attendance: 8438
+      capacity_pct: 99.13
+      performances: 8
+    - week: "1996-09-08"
+      gross: 423009
+      attendance: 8002
+      capacity_pct: 94.01
+      performances: 8
+    - week: "1996-09-15"
+      gross: 413131
+      attendance: 7929
+      capacity_pct: 93.15
+      performances: 8
+    - week: "1996-09-22"
+      gross: 420075
+      attendance: 8105
+      capacity_pct: 95.22
+      performances: 8
+    - week: "1996-09-29"
+      gross: 417049
+      attendance: 8173
+      capacity_pct: 96.02
+      performances: 8
+    - week: "1996-10-06"
+      gross: 426914
+      attendance: 8401
+      capacity_pct: 98.7
+      performances: 8
+    - week: "1996-10-13"
+      gross: 430800
+      attendance: 8582
+      capacity_pct: 100.82
+      performances: 8
+    - week: "1996-10-20"
+      gross: 436343
+      attendance: 8611
+      capacity_pct: 101.16
+      performances: 8
+    - week: "1996-10-27"
+      gross: 435557
+      attendance: 8556
+      capacity_pct: 100.52
+      performances: 8
+    - week: "1996-11-03"
+      gross: 428019
+      attendance: 8262
+      capacity_pct: 97.06
+      performances: 8
+    - week: "1996-11-10"
+      gross: 431509
+      attendance: 8409
+      capacity_pct: 98.79
+      performances: 8
+    - week: "1996-11-17"
+      gross: 435026
+      attendance: 8457
+      capacity_pct: 99.35
+      performances: 8
+    - week: "1996-11-24"
+      gross: 441430
+      attendance: 8600
+      capacity_pct: 101.03
+      performances: 8
+    - week: "1996-12-01"
+      gross: 463381
+      attendance: 8690
+      capacity_pct: 102.09
+      performances: 8
+    - week: "1996-12-08"
+      gross: 445197
+      attendance: 8523
+      capacity_pct: 100.13
+      performances: 8
+    - week: "1996-12-15"
+      gross: 440762
+      attendance: 8508
+      capacity_pct: 99.95
+      performances: 8
+    - week: "1996-12-22"
+      gross: 447910
+      attendance: 8500
+      capacity_pct: 99.86
+      performances: 8
+    - week: "1996-12-29"
+      gross: 476781
+      attendance: 8718
+      capacity_pct: 102.42
+      performances: 8
+    - week: "1997-01-05"
+      gross: 487289
+      attendance: 8723
+      capacity_pct: 102.48
+      performances: 8
+    - week: "1997-01-12"
+      gross: 428998
+      attendance: 8308
+      capacity_pct: 97.6
+      performances: 8
+    - week: "1997-01-19"
+      gross: 323207
+      attendance: 6433
+      capacity_pct: 75.58
+      performances: 8
+    - week: "1997-01-26"
+      gross: 397164
+      attendance: 7610
+      capacity_pct: 89.4
+      performances: 8
+    - week: "1997-02-02"
+      gross: 390133
+      attendance: 7967
+      capacity_pct: 93.6
+      performances: 8
+    - week: "1997-02-09"
+      gross: 386328
+      attendance: 7674
+      capacity_pct: 90.16
+      performances: 8
+    - week: "1997-02-16"
+      gross: 415467
+      attendance: 8159
+      capacity_pct: 95.85
+      performances: 8
+    - week: "1997-02-23"
+      gross: 441855
+      attendance: 8525
+      capacity_pct: 100.15
+      performances: 8
+    - week: "1997-03-02"
+      gross: 367854
+      attendance: 7255
+      capacity_pct: 97.41
+      performances: 7
+    - week: "1997-03-09"
+      gross: 423758
+      attendance: 8236
+      capacity_pct: 96.76
+      performances: 8
+    - week: "1997-03-16"
+      gross: 432771
+      attendance: 8533
+      capacity_pct: 100.25
+      performances: 8
+    - week: "1997-03-23"
+      gross: 424310
+      attendance: 8496
+      capacity_pct: 99.81
+      performances: 8
+    - week: "1997-03-30"
+      gross: 436323
+      attendance: 8559
+      capacity_pct: 100.55
+      performances: 8
+    - week: "1997-04-06"
+      gross: 440661
+      attendance: 8522
+      capacity_pct: 100.12
+      performances: 8
+    - week: "1997-04-13"
+      gross: 405489
+      attendance: 8067
+      capacity_pct: 94.77
+      performances: 8
+    - week: "1997-04-20"
+      gross: 431940
+      attendance: 8494
+      capacity_pct: 99.79
+      performances: 8
+    - week: "1997-04-27"
+      gross: 441557
+      attendance: 8588
+      capacity_pct: 100.89
+      performances: 8
+    - week: "1997-05-04"
+      gross: 436054
+      attendance: 8481
+      capacity_pct: 99.64
+      performances: 8
+    - week: "1997-05-11"
+      gross: 430687
+      attendance: 8357
+      capacity_pct: 98.18
+      performances: 8
+    - week: "1997-05-18"
+      gross: 435599
+      attendance: 8554
+      capacity_pct: 100.49
+      performances: 8
+    - week: "1997-05-25"
+      gross: 448646
+      attendance: 8368
+      capacity_pct: 98.31
+      performances: 8
+    - week: "1997-06-01"
+      gross: 439705
+      attendance: 8536
+      capacity_pct: 100.28
+      performances: 8
+    - week: "1997-06-08"
+      gross: 431560
+      attendance: 8515
+      capacity_pct: 100.04
+      performances: 8
+    - week: "1997-06-15"
+      gross: 439450
+      attendance: 8584
+      capacity_pct: 100.85
+      performances: 8
+    - week: "1997-06-22"
+      gross: 438476
+      attendance: 8656
+      capacity_pct: 101.69
+      performances: 8
+    - week: "1997-06-29"
+      gross: 440205
+      attendance: 8681
+      capacity_pct: 101.99
+      performances: 8
+    - week: "1997-07-06"
+      gross: 441769
+      attendance: 8620
+      capacity_pct: 101.27
+      performances: 8
+    - week: "1997-07-13"
+      gross: 443190
+      attendance: 8650
+      capacity_pct: 101.62
+      performances: 8
+    - week: "1997-07-20"
+      gross: 445533
+      attendance: 8673
+      capacity_pct: 101.89
+      performances: 8
+    - week: "1997-07-27"
+      gross: 443718
+      attendance: 8725
+      capacity_pct: 102.5
+      performances: 8
+    - week: "1997-08-03"
+      gross: 445066
+      attendance: 8652
+      capacity_pct: 101.64
+      performances: 8
+    - week: "1997-08-10"
+      gross: 448412
+      attendance: 8691
+      capacity_pct: 102.1
+      performances: 8
+    - week: "1997-08-17"
+      gross: 453088
+      attendance: 8700
+      capacity_pct: 102.21
+      performances: 8
+    - week: "1997-08-24"
+      gross: 443632
+      attendance: 8672
+      capacity_pct: 101.88
+      performances: 8
+    - week: "1997-08-31"
+      gross: 443161
+      attendance: 8672
+      capacity_pct: 101.88
+      performances: 8
+    - week: "1997-09-07"
+      gross: 334688
+      attendance: 7028
+      capacity_pct: 82.57
+      performances: 8
+    - week: "1997-09-14"
+      gross: 348400
+      attendance: 7312
+      capacity_pct: 85.9
+      performances: 8
+    - week: "1997-09-21"
+      gross: 356872
+      attendance: 7356
+      capacity_pct: 86.42
+      performances: 8
+    - week: "1997-09-28"
+      gross: 369440
+      attendance: 7781
+      capacity_pct: 91.41
+      performances: 8
+    - week: "1997-10-05"
+      gross: 355502
+      attendance: 7208
+      capacity_pct: 84.68
+      performances: 8
+    - week: "1997-10-12"
+      gross: 374482
+      attendance: 7559
+      capacity_pct: 88.8
+      performances: 8
+    - week: "1997-10-19"
+      gross: 407797
+      attendance: 8195
+      capacity_pct: 96.28
+      performances: 8
+    - week: "1997-10-26"
+      gross: 406064
+      attendance: 8176
+      capacity_pct: 96.05
+      performances: 8
+    - week: "1997-11-02"
+      gross: 352389
+      attendance: 7299
+      capacity_pct: 85.75
+      performances: 8
+    - week: "1997-11-09"
+      gross: 371975
+      attendance: 7460
+      capacity_pct: 87.64
+      performances: 8
+    - week: "1997-11-16"
+      gross: 371551
+      attendance: 7531
+      capacity_pct: 88.48
+      performances: 8
+    - week: "1997-11-23"
+      gross: 358756
+      attendance: 7278
+      capacity_pct: 85.5
+      performances: 8
+    - week: "1997-11-30"
+      gross: 449367
+      attendance: 8603
+      capacity_pct: 101.07
+      performances: 8
+    - week: "1997-12-07"
+      gross: 376985
+      attendance: 7321
+      capacity_pct: 86.01
+      performances: 8
+    - week: "1997-12-14"
+      gross: 381702
+      attendance: 7409
+      capacity_pct: 87.04
+      performances: 8
+    - week: "1997-12-21"
+      gross: 246702
+      attendance: 7059
+      capacity_pct: 82.93
+      performances: 8
+    - week: "1997-12-28"
+      gross: 457757
+      attendance: 8573
+      capacity_pct: 100.72
+      performances: 8
+    - week: "1998-01-04"
+      gross: 478906
+      attendance: 8709
+      capacity_pct: 102.31
+      performances: 8
+    - week: "1998-01-11"
+      gross: 359652
+      attendance: 7542
+      capacity_pct: 88.6
+      performances: 8
+    - week: "1998-01-18"
+      gross: 319275
+      attendance: 6783
+      capacity_pct: 79.69
+      performances: 8
+    - week: "1998-01-25"
+      gross: 290713
+      attendance: 6407
+      capacity_pct: 75.27
+      performances: 8
+    - week: "1998-02-01"
+      gross: 304390
+      attendance: 6658
+      capacity_pct: 78.22
+      performances: 8
+    - week: "1998-02-08"
+      gross: 277804
+      attendance: 6071
+      capacity_pct: 71.32
+      performances: 8
+    - week: "1998-02-15"
+      gross: 327853
+      attendance: 6874
+      capacity_pct: 80.76
+      performances: 8
+    - week: "1998-02-22"
+      gross: 374302
+      attendance: 8031
+      capacity_pct: 94.35
+      performances: 8
+    - week: "1998-03-01"
+      gross: 318469
+      attendance: 6678
+      capacity_pct: 78.45
+      performances: 8
+    - week: "1998-03-08"
+      gross: 336409
+      attendance: 7436
+      capacity_pct: 87.36
+      performances: 8
+    - week: "1998-03-15"
+      gross: 350725
+      attendance: 7692
+      capacity_pct: 90.37
+      performances: 8
+    - week: "1998-03-22"
+      gross: 384017
+      attendance: 8334
+      capacity_pct: 97.91
+      performances: 8
+    - week: "1998-03-29"
+      gross: 379035
+      attendance: 8279
+      capacity_pct: 97.26
+      performances: 8
+    - week: "1998-04-05"
+      gross: 358792
+      attendance: 7395
+      capacity_pct: 86.88
+      performances: 8
+    - week: "1998-04-12"
+      gross: 421314
+      attendance: 8462
+      capacity_pct: 99.41
+      performances: 8
+    - week: "1998-04-19"
+      gross: 437611
+      attendance: 8640
+      capacity_pct: 101.5
+      performances: 8
+    - week: "1998-04-26"
+      gross: 384916
+      attendance: 7921
+      capacity_pct: 93.06
+      performances: 8
+    - week: "1998-05-03"
+      gross: 361732
+      attendance: 7624
+      capacity_pct: 89.57
+      performances: 8
+    - week: "1998-05-10"
+      gross: 348436
+      attendance: 7274
+      capacity_pct: 85.46
+      performances: 8
+    - week: "1998-05-17"
+      gross: 333478
+      attendance: 7106
+      capacity_pct: 83.48
+      performances: 8
+    - week: "1998-05-24"
+      gross: 372288
+      attendance: 7833
+      capacity_pct: 92.02
+      performances: 8
+    - week: "1998-05-31"
+      gross: 286296
+      attendance: 6245
+      capacity_pct: 73.37
+      performances: 8
+    - week: "1998-06-07"
+      gross: 286440
+      attendance: 6376
+      capacity_pct: 74.91
+      performances: 8
+    - week: "1998-06-14"
+      gross: 337267
+      attendance: 7546
+      capacity_pct: 88.65
+      performances: 8
+    - week: "1998-06-21"
+      gross: 348755
+      attendance: 7725
+      capacity_pct: 90.75
+      performances: 8
+    - week: "1998-06-28"
+      gross: 357114
+      attendance: 7761
+      capacity_pct: 91.18
+      performances: 8
+    - week: "1998-07-05"
+      gross: 283208
+      attendance: 6538
+      capacity_pct: 76.81
+      performances: 8
+    - week: "1998-07-12"
+      gross: 329112
+      attendance: 7371
+      capacity_pct: 86.6
+      performances: 8
+    - week: "1998-07-19"
+      gross: 347524
+      attendance: 7832
+      capacity_pct: 92.01
+      performances: 8
+    - week: "1998-07-26"
+      gross: 334782
+      attendance: 7531
+      capacity_pct: 88.48
+      performances: 8
+    - week: "1998-08-02"
+      gross: 337689
+      attendance: 7787
+      capacity_pct: 91.48
+      performances: 8
+    - week: "1998-08-09"
+      gross: 351524
+      attendance: 7980
+      capacity_pct: 93.75
+      performances: 8
+    - week: "1998-08-16"
+      gross: 352118
+      attendance: 8017
+      capacity_pct: 94.18
+      performances: 8
+    - week: "1998-08-23"
+      gross: 340159
+      attendance: 7966
+      capacity_pct: 93.59
+      performances: 8
+    - week: "1998-08-30"
+      gross: 307829
+      attendance: 7025
+      capacity_pct: 82.53
+      performances: 8
+    - week: "1998-09-06"
+      gross: 283612
+      attendance: 6686
+      capacity_pct: 78.55
+      performances: 8
+    - week: "1998-09-13"
+      gross: 217583
+      attendance: 5109
+      capacity_pct: 60.02
+      performances: 8
+    - week: "1998-09-20"
+      gross: 230961
+      attendance: 5198
+      capacity_pct: 61.07
+      performances: 8
+    - week: "1998-09-27"
+      gross: 243414
+      attendance: 5380
+      capacity_pct: 63.2
+      performances: 8
+    - week: "1998-10-04"
+      gross: 228279
+      attendance: 5185
+      capacity_pct: 60.91
+      performances: 8
+    - week: "1998-10-11"
+      gross: 293279
+      attendance: 6434
+      capacity_pct: 75.59
+      performances: 8
+    - week: "1998-10-18"
+      gross: 284031
+      attendance: 6246
+      capacity_pct: 73.38
+      performances: 8
+    - week: "1998-10-25"
+      gross: 264023
+      attendance: 6029
+      capacity_pct: 70.83
+      performances: 8
+    - week: "1998-11-01"
+      gross: 213119
+      attendance: 5376
+      capacity_pct: 63.16
+      performances: 8
+    - week: "1998-11-08"
+      gross: 261470
+      attendance: 6715
+      capacity_pct: 78.89
+      performances: 8
+    - week: "1998-11-15"
+      gross: 282311
+      attendance: 7323
+      capacity_pct: 86.03
+      performances: 8
+    - week: "1998-11-22"
+      gross: 258005
+      attendance: 6718
+      capacity_pct: 78.92
+      performances: 8
+    - week: "1998-11-29"
+      gross: 369678
+      attendance: 7360
+      capacity_pct: 86.47
+      performances: 8
+    - week: "1998-12-06"
+      gross: 293399
+      attendance: 6775
+      capacity_pct: 79.59
+      performances: 8
+    - week: "1998-12-13"
+      gross: 312989
+      attendance: 7138
+      capacity_pct: 83.86
+      performances: 8
+    - week: "1998-12-20"
+      gross: 338490
+      attendance: 7723
+      capacity_pct: 90.73
+      performances: 8
+    - week: "1998-12-27"
+      gross: 425777
+      attendance: 8032
+      capacity_pct: 94.36
+      performances: 8
+    - week: "1999-01-03"
+      gross: 487340
+      attendance: 8614
+      capacity_pct: 101.2
+      performances: 8
+    - week: "1999-01-10"
+      gross: 369005
+      attendance: 8448
+      capacity_pct: 99.25
+      performances: 8
+wikipedia:
+  title: "Bring in 'da Noise, Bring in 'da Funk"
+  url: "https://en.wikipedia.org/wiki/Bring_in_%27da_Noise%2C_Bring_in_%27da_Funk"
+  pageid: 7023181
+  match_score: 9
+  summary: "Bring in 'da Noise, Bring in 'da Funk is a musical that debuted Off-Broadway at the New York Shakespeare Festival/Public Theater in 1995 and moved to Broadway in 1996. The show was conceived and directed by George C. Wolfe, and featured music by Daryl Waters, Zane Mark and Ann Duquesnay; lyrics by Reg E. Gaines, George C. Wolfe and Ann Duquesnay; and a book by Reg E. Gaines. The choreography was by Savion Glover."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Bring in 'Da Noise, Bring in 'Da Funk
 
 *Original revue · opened 25 April 1996 at the Ambassador Theatre, New York*
+
+## Summary
+
+Bring in 'da Noise, Bring in 'da Funk is a musical that debuted Off-Broadway at the New York Shakespeare Festival/Public Theater in 1995 and moved to Broadway in 1996. The show was conceived and directed by George C. Wolfe, and featured music by Daryl Waters, Zane Mark and Ann Duquesnay; lyrics by Reg E. Gaines, George C. Wolfe and Ann Duquesnay; and a book by Reg E. Gaines. The choreography was by Savion Glover.
 
 ## Run
 
@@ -34,8 +1000,14 @@ sources:
 | Previewed from | — |
 | Closed | 1999-01-10 |
 | Performances | 1,135 |
-| Theatre | Ambassador Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,16 +1015,25 @@ sources:
 | --- | --- |
 | 'da Beat | Savion Glover |
 | 'da Voice | Jeffrey Wright |
-| Drummer | David Peter Chapman, Raymond King |
+| da Singer | Lynette G DuPré |
+| da Voice | Mark Gerald Douglas |
+| Drummer | David Peter Chapman |
+| Drummer | Raymond King |
 | Drummers | Jared Crawford |
 | Ensemble | Vincent Bingham |
 | Grin & Flash | Jimmy Tate |
-| Performer | Baakari Wilder, Derick K Grant, Dulé Hill, Joseph Monroe Webb, Omar A Edwards |
+| Performer | Derick K Grant |
+| Performer | Dulé Hill |
+| Performer | Joseph Monroe Webb |
+| Performer | Baakari Wilder |
+| Performer | Omar A Edwards |
 | The Chanteuse | Ann Duquesnay |
-| da Singer | Lynette G DuPré |
-| da Voice | Mark Gerald Douglas |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -103,6 +1084,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Bonnie Panson |
 | stage manager | Rick Steiger |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -114,17 +1099,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | nysf dramaturg | Shelby Jiggetts |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 144 |
+| First report | 1996-04-14 |
+| Last report | 1999-01-10 |
+| Total gross | $54,448,939 |
+| Paid attendance | 1,118,863 |
+| Reported performances | 1,135 |
+| Average ticket | $48.66 |
+| Average capacity | 91.4% |
+| Best week | 1999-01-03 · $487,340 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Bring in 'da Noise, Bring in 'da Funk](https://en.wikipedia.org/wiki/Bring_in_%27da_Noise%2C_Bring_in_%27da_Funk) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

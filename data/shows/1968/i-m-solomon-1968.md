@@ -1,30 +1,521 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5192"
 title: "I'm Solomon"
 slug: "i-m-solomon-1968"
+aliases:
+  - "In Someone Else's Sandals (working title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1968-04-23"
-closing_date: "1968-04-27"
-preview_date: null
-performances: 7
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Mark Hellinger Theatre"
-  city: "New York"
-  id: "5053"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1968-04-23"
+  closing: "1968-04-27"
+counts:
+  previews: null
+  performances: 7
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Mark Hellinger Theatre"
+      city: "New York"
+      start: "1968-04-23"
+      end: "1968-04-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Al De Sio"
+      person_id: "1559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solomon"
+      performer: "Alfred Toigo"
+      person_id: "3067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aviva"
+      performer: "Alice Evans"
+      person_id: "3250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Nofrit"
+      performer: "Barbara Webb"
+      person_id: "8416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bruce Wells"
+      person_id: "13265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carmen Mathews"
+      person_id: "14632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carol Flemming"
+      person_id: "14717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carol Manning"
+      person_id: "14779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Caryl Tenney"
+      person_id: "15223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Christopher Callen"
+      person_id: "18034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Clay Taliaferro"
+      person_id: "18915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Clifford Allen"
+      person_id: "19055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Connie Burnett"
+      person_id: "19435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dick Shawn"
+      person_id: "23522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ed Ericksen"
+      person_id: "26556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Esteban De Leon"
+      person_id: "31733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ranor"
+      performer: "Fred Pinkard"
+      person_id: "36595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aide to Ranor"
+      performer: "Garrett Morris"
+      person_id: "37636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gordon Cook"
+      person_id: "41260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jacque Dean"
+      person_id: "50914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jason Howard"
+      person_id: "53133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jeffrey Shawn"
+      person_id: "54349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jeri Barto"
+      person_id: "54767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jerry Grimes"
+      person_id: "54936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joan Tannen"
+      person_id: "56036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Issac"
+      performer: "John Dorrin"
+      person_id: "57294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Johnny La Motta"
+      person_id: "58944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Karen Morrow"
+      person_id: "61817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Keith Perry"
+      person_id: "63011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ken Richards"
+      person_id: "63222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yoel"
+      performer: "Kenneth Scott"
+      person_id: "63448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kyle Weaver"
+      person_id: "64281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bruria"
+      performer: "Lynn Archer"
+      person_id: "70403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marsha Hastings"
+      person_id: "74944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Martha Pollak"
+      person_id: "75150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "F'htar"
+      performer: "Mary Barnett"
+      person_id: "75583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mary Jane Houdina"
+      person_id: "75904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Meir Alon"
+      person_id: "77990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miriam Ehrenberg"
+      person_id: "80390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Myrna White"
+      person_id: "83153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ambassador"
+      performer: "Nat Horne"
+      person_id: "83725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nicholas Dante"
+      person_id: "84553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nikolas Dante"
+      person_id: "84875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nina Janik"
+      person_id: "84942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nina Trasoff"
+      person_id: "84983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben-Hesed"
+      performer: "Paul Reed"
+      person_id: "87933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Renee Rose"
+      person_id: "92224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rodney Griffin"
+      person_id: "95310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tavern Dancer"
+      performer: "Sally Neal"
+      person_id: "97962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Makedah"
+      performer: "Salome Jens"
+      person_id: "98009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sherry Lambert"
+      person_id: "99822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Stokeley Gray"
+      person_id: "101779"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Anne Croswell"
+      person_id: "5796"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Dorothea Freitag"
+      person_id: "24805"
+    - department: "music"
+      role: "composer"
+      name: "Ernest Gold"
+      person_id: "31498"
+    - department: "music"
+      role: "musical director"
+      name: "Gershon Kingsley"
+      person_id: "40131"
+    - department: "music"
+      role: "orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "direction"
+      role: "choreographer"
+      name: "Donald McKayle"
+      person_id: "24327"
+    - department: "direction"
+      role: "director"
+      name: "Samuel Bunim"
+      person_id: "98311"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "scenic designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+  producers:
+    - role: "associate producer"
+      name: "Philip Turk"
+      person_id: "89865"
+    - role: "producer"
+      name: "Solomon Sagall"
+      person_id: "100499"
+  crew:
+    - role: "stage manager"
+      name: "Bert Wood"
+      person_id: "9941"
+    - role: "production stage manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "I'm Solomon"
+  url: "https://en.wikipedia.org/wiki/I%27m_Solomon"
+  pageid: 39683814
+  match_score: 9
+  summary: "I'm Solomon is a 1968 musical with music by Ernest Gold, lyrics by Anne Croswell, and book by Croswell and Dan Almagor. It opened 23 April 1968 and closed 27 April after seven performances.\nThe play was profiled in the William Goldman book The Season: A Candid Look at Broadway. Goldman wrote, \"The show advertised itself as 'A New Musical with a Cast of 60.' That's got to tell you something.I mean, when movies have made \"a cast of thousands\" a cliché, what's \"a cast of 60\" supposed to do to your pulse? One peek at the program indicated more trouble: the set designer had a box around his name, and when the outstanding billing for a show goes to the set designer, you just know you're in for a bumpy crossing.\" Goldman estimated the musical lost between $700,000 and $800,000."
+  plot: "King Solomon and a lookalike peddler change places for the day."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # I'm Solomon
 
 *Original musical · opened 23 April 1968 at the Mark Hellinger Theatre, New York*
+
+## Summary
+
+I'm Solomon is a 1968 musical with music by Ernest Gold, lyrics by Anne Croswell, and book by Croswell and Dan Almagor. It opened 23 April 1968 and closed 27 April after seven performances.
+The play was profiled in the William Goldman book The Season: A Candid Look at Broadway. Goldman wrote, "The show advertised itself as 'A New Musical with a Cast of 60.' That's got to tell you something.I mean, when movies have made "a cast of thousands" a cliché, what's "a cast of 60" supposed to do to your pulse? One peek at the program indicated more trouble: the set designer had a box around his name, and when the outstanding billing for a show goes to the set designer, you just know you're in for a bumpy crossing." Goldman estimated the musical lost between $700,000 and $800,000.
 
 ## Run
 
@@ -34,8 +525,14 @@ sources:
 | Previewed from | — |
 | Closed | 1968-04-27 |
 | Performances | 7 |
-| Theatre | Mark Hellinger Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Mark Hellinger Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,18 +543,59 @@ sources:
 | Aviva | Alice Evans |
 | Ben-Hesed | Paul Reed |
 | Bruria | Lynn Archer |
-| Ensemble | Al De Sio, Bruce Wells, Carol Flemming, Carol Manning, Caryl Tenney, Clay Taliaferro, Clifford Allen, Connie Burnett, Ed Ericksen, Esteban De Leon, Gordon Cook, Jacque Dean, Jason Howard, Jeffrey Shawn, Jeri Barto, Jerry Grimes, Joan Tannen, Johnny La Motta, Keith Perry, Ken Richards, Kyle Weaver, Marsha Hastings, Martha Pollak, Meir Alon, Miriam Ehrenberg, Myrna White, Nikolas Dante, Nina Janik, Nina Trasoff, Renee Rose, Rodney Griffin, Sherry Lambert |
+| Ensemble | Bruce Wells |
+| Ensemble | Carol Flemming |
+| Ensemble | Carol Manning |
+| Ensemble | Caryl Tenney |
+| Ensemble | Al De Sio |
+| Ensemble | Clay Taliaferro |
+| Ensemble | Clifford Allen |
+| Ensemble | Connie Burnett |
+| Ensemble | Ed Ericksen |
+| Ensemble | Esteban De Leon |
+| Ensemble | Gordon Cook |
+| Ensemble | Jacque Dean |
+| Ensemble | Jason Howard |
+| Ensemble | Jeffrey Shawn |
+| Ensemble | Jeri Barto |
+| Ensemble | Jerry Grimes |
+| Ensemble | Joan Tannen |
+| Ensemble | Johnny La Motta |
+| Ensemble | Keith Perry |
+| Ensemble | Ken Richards |
+| Ensemble | Kyle Weaver |
+| Ensemble | Marsha Hastings |
+| Ensemble | Martha Pollak |
+| Ensemble | Meir Alon |
+| Ensemble | Miriam Ehrenberg |
+| Ensemble | Myrna White |
+| Ensemble | Nikolas Dante |
+| Ensemble | Nina Janik |
+| Ensemble | Nina Trasoff |
+| Ensemble | Renee Rose |
+| Ensemble | Rodney Griffin |
+| Ensemble | Sherry Lambert |
 | F'htar | Mary Barnett |
 | Issac | John Dorrin |
 | Makedah | Salome Jens |
-| Performer | Carmen Mathews, Christopher Callen, Dick Shawn, Karen Morrow, Mary Jane Houdina, Nicholas Dante, Stokeley Gray |
+| Performer | Stokeley Gray |
+| Performer | Carmen Mathews |
+| Performer | Christopher Callen |
+| Performer | Dick Shawn |
+| Performer | Karen Morrow |
+| Performer | Mary Jane Houdina |
+| Performer | Nicholas Dante |
 | Princess Nofrit | Barbara Webb |
 | Ranor | Fred Pinkard |
 | Solomon | Alfred Toigo |
 | Tavern Dancer | Sally Neal |
 | Yoel | Kenneth Scott |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -99,6 +637,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Mortimer Halpern |
 | stage manager | Bert Wood |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -106,17 +648,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Erich Segal |
 | source material (based on play) | Sammy Gronemann |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+King Solomon and a lookalike peddler change places for the day.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [I'm Solomon](https://en.wikipedia.org/wiki/I%27m_Solomon) (CC BY-SA).

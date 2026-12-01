@@ -1,30 +1,183 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318394"
 title: "Seven"
 slug: "seven-1929"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1929-12-27"
-closing_date: null
-preview_date: null
-performances: 35
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Theatre Republic"
-  city: "New York"
-  id: "7446"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-12-27"
+  closing: null
+counts:
+  previews: null
+  performances: 35
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Theatre Republic"
+      city: "New York"
+      start: "1929-12-27"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Charlerois"
+      performer: "Armand Cortes"
+      person_id: "6636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heloise"
+      performer: "Beverly Sitgreaves"
+      person_id: "10963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carroll"
+      performer: "Del Cleveland"
+      person_id: "22813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Bayne"
+      performer: "George Lessey"
+      person_id: "39032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liane"
+      performer: "Helene Gunther"
+      person_id: "45795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake"
+      performer: "Millard F Mitchell"
+      person_id: "79953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Saunders"
+      performer: "Preston Foster"
+      person_id: "90386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Otis"
+      performer: "Robert Strange"
+      person_id: "94856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Comtesse de Villette"
+      performer: "Suzanne Caubaye"
+      person_id: "102312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Huston"
+      performer: "Tom Douglas"
+      person_id: "105364"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Lionel Atwill"
+      person_id: "67895"
+  producers:
+    - role: "producer"
+      name: "James Cooper"
+      person_id: "51358"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Seven (play)"
+  url: "https://en.wikipedia.org/wiki/Seven_%28play%29"
+  pageid: 50616575
+  match_score: 8
+  summary: "Seven is a documentary play, first performed in 2008, written by seven women playwrights based on interviews with seven women around the world who have fought for the rights and well-being of women and girls."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Seven
 
 *Original play · opened 27 December 1929 at the Theatre Republic, New York*
+
+## Summary
+
+Seven is a documentary play, first performed in 2008, written by seven women playwrights based on interviews with seven women around the world who have fought for the rights and well-being of women and girls.
 
 ## Run
 
@@ -34,8 +187,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 35 |
-| Theatre | Theatre Republic |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Theatre Republic, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +211,15 @@ sources:
 | Liane | Helene Gunther |
 | Saunders | Preston Foster |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -60,11 +227,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Lionel Atwill |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | James Cooper |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -72,19 +251,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Frank J Collins |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Seven (play)](https://en.wikipedia.org/wiki/Seven_%28play%29) (CC BY-SA).

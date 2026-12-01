@@ -1,30 +1,490 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5719"
 title: "Lost in the Stars"
 slug: "lost-in-the-stars-1972"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1972-04-18"
-closing_date: "1972-05-20"
-preview_date: null
-performances: 39
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Imperial Theatre"
-  city: "New York"
-  id: "5042"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1972-04-18"
+  closing: "1972-05-20"
+counts:
+  previews: null
+  performances: 39
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Imperial Theatre (Broadway)"
+      city: "New York"
+      start: "1972-04-18"
+      end: "1972-05-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dancer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stationmaster"
+      performer: "Adam Petroski"
+      person_id: "815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Aleesaa Foster"
+      person_id: "2411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eland"
+      performer: "Alex Reed"
+      person_id: "2535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burton"
+      performer: "Alexander Reed"
+      person_id: "2687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. M'kize"
+      performer: "Alyce Elizabeth Webb"
+      person_id: "4130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Amelia Haas"
+      person_id: "4257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johannes Pafuri"
+      performer: "Autris Paige"
+      person_id: "7814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drummer"
+      performer: "Babafumi Akunyun"
+      person_id: "8019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stephen Kumalo"
+      performer: "Brock Peters"
+      person_id: "13046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stephen Kumalo"
+      performer: "Clyde Walker"
+      person_id: "19231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matthew Kumalo"
+      performer: "Damon Evans"
+      person_id: "20587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matthew Kumalo"
+      performer: "\"i\" Damon Evans"
+      person_id: "20588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Jarvis"
+      performer: "David Jay"
+      person_id: "21886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Jarvis"
+      performer: "Don Fenwick"
+      person_id: "23959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Donald Coleman"
+      person_id: "24206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alex"
+      performer: "Douglas Grant"
+      person_id: "25678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Edna Husband"
+      person_id: "27458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hlabeni"
+      performer: "Garrett Saunders"
+      person_id: "37638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alex"
+      performer: "Giancarlo Esposito"
+      person_id: "40413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Absalom Kumalo"
+      performer: "Gilbert Price"
+      person_id: "40496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William"
+      performer: "Harold Pierson"
+      person_id: "43397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Jarvis"
+      performer: "Jack Gwillim"
+      person_id: "50292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose"
+      performer: "Judy Gibson"
+      person_id: "60783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Jarvis"
+      performer: "Karen Ford"
+      person_id: "61779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lana Caradimas"
+      person_id: "64544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Answerer"
+      performer: "Lee Hooper"
+      person_id: "65631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McRae"
+      performer: "Leonard Hayward"
+      person_id: "66386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Kumalo"
+      performer: "Leonard Jackson"
+      person_id: "66396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Mandingo Shaka"
+      person_id: "71849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irina"
+      performer: "Margaret Cowie"
+      person_id: "72351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Foreman/Policeman"
+      performer: "Mark Dempsey"
+      person_id: "74613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Linda"
+      performer: "Marki Bey"
+      person_id: "74860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Michael Harrison"
+      person_id: "78751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Michael Oiwake"
+      person_id: "79032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eland"
+      performer: "Peter Bailey Britton"
+      person_id: "89006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Raymond Frith"
+      person_id: "91703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Richard Triggs"
+      person_id: "93210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Jarvis"
+      performer: "Riley Mills"
+      person_id: "93412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leader"
+      performer: "Rod Perry"
+      person_id: "95267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Rona Leslie Pervil"
+      person_id: "95712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace Kumalo"
+      performer: "Rosetta LeNoire"
+      person_id: "96322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman/The Guard"
+      performer: "Roy Hausen"
+      person_id: "96548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ruby Greene Aspinall"
+      person_id: "96727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Young Man"
+      performer: "Sid Marshall"
+      person_id: "100035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Judge"
+      performer: "Staats Cotsworth"
+      person_id: "100737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Suzanne Cogan"
+      person_id: "102322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Therman Bailey"
+      person_id: "104290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Urylee Leonardos"
+      person_id: "106476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Wayne Stevenson Hayes"
+      person_id: "109623"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Karen Gustafson"
+      person_id: "61786"
+    - department: "music"
+      role: "composer"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "orchestrator"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "lyricist"
+      name: "Maxwell Anderson"
+      person_id: "77521"
+    - department: "direction"
+      role: "director"
+      name: "Gene Frankel"
+      person_id: "37940"
+    - department: "direction"
+      role: "choreographer"
+      name: "Louis Johnson"
+      person_id: "69140"
+    - department: "design"
+      role: "costume designer"
+      name: "Patricia Quinn Stuart"
+      person_id: "87092"
+  producers:
+    - role: "producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+  crew:
+    - role: "production stage manager"
+      name: "Frank Hamilton"
+      person_id: "35530"
+    - role: "stage manager"
+      name: "Robert Keegan"
+      person_id: "94333"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Lost in the Stars (1949 musical)"
+  url: "https://en.wikipedia.org/wiki/Lost_in_the_Stars_%281949_musical%29"
+  pageid: 349770
+  match_score: 8
+  summary: "Lost in the Stars is a 1949-premiered musical with book and lyrics by Maxwell Anderson and music by Kurt Weill, based on the novel Cry, the Beloved Country (1948) by Alan Paton. The musical premiered on Broadway in 1949; it was the composer's last work for the stage before he died the following year."
+  plot: "In August 1949, in the South African village of Ndotsheni (The song \"The Hills of Ixopo\" is sung at this point.), the black Anglican priest of St. Mark's Church, the Rev. Stephen Kumalo, learns from a letter from his brother (John Kumalo, who lives in Johannesburg) that their sister is in trouble. Stephen decides to travel to Johannesburg to help his sister; he will also seek his son, Absalom, who works in the mines (\"Thousands of Miles\"). In Johannesburg, Stephen learns that his sister will not leave but she asks him to take care of her young son, Alex.\nHe finally locates his son Absalom, who had been in jail. Absalom now plans with his friends to steal, so they can get enough money to avoid a life in the gold mines. Absalom's pregnant girlfriend Irina tries to convince him not to take part, but he goes ahead with his plan (\"Trouble Man\"). During the robbery, Absalom kills Arthur Jarvis, a white friend of his father, Stephen. As Absalom is jailed, Stephen wonders how to tell his wife, Grace, and he realizes he is facing a crisis of faith (\"Lost in the Stars\").\nStephen knows that his son could either tell a lie and live or tell the truth and die. He prays for guidance (\"O Tixo, Tixo, Help Me\"). At the trial, Absalom's two friends lie to the court and are freed, but Absalom, truly repentant, tells the truth and is sentenced to hang (\"Cry, the Beloved Country\"). Stephen performs a wedding between Absalom and Irina in prison and then returns home to Ndotsheni with Irina and Alex. Alex and the child of Arthur Jarvis meet and start to become friends (\"Big Mole\"). Stephen tells his flock he can no longer be their minister, and their faith is now also shaken (\"A Bird of Passage\").\nOn the still-dark morning of the execution, Stephen waits alone for the clock to strike (\"Four O'Clock\"). Unexpectedly, the father of the murdered man pays him a visit. He tells Stephen that he has realized that they have both lost sons. Out of recognition of their mutual sorrow, and despite their different races, he offers his friendship, and Stephen accepts."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Lost in the Stars
 
 *Revival musical · opened 18 April 1972 at the Imperial Theatre (Broadway), New York*
+
+## Summary
+
+Lost in the Stars is a 1949-premiered musical with book and lyrics by Maxwell Anderson and music by Kurt Weill, based on the novel Cry, the Beloved Country (1948) by Alan Paton. The musical premiered on Broadway in 1949; it was the composer's last work for the stage before he died the following year.
 
 ## Run
 
@@ -34,22 +494,34 @@ sources:
 | Previewed from | — |
 | Closed | 1972-05-20 |
 | Performances | 39 |
-| Theatre | Imperial Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Imperial Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Absalom Kumalo | Gilbert Price |
-| Alex | Douglas Grant, Giancarlo Esposito |
+| Alex | Douglas Grant |
+| Alex | Giancarlo Esposito |
 | Answerer | Lee Hooper |
 | Arthur Jarvis | Don Fenwick |
 | Burton | Alexander Reed |
-| Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Michael Harrison, Michael Oiwake, Wayne Stevenson Hayes |
+| Dancer | Wayne Stevenson Hayes |
+| Dancer | Michael Harrison |
+| Dancer | Michael Oiwake |
+| Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Drummer | Babafumi Akunyun |
-| Edward Jarvis | David Jay, Riley Mills |
-| Eland | Alex Reed, Peter Bailey Britton |
+| Edward Jarvis | David Jay |
+| Edward Jarvis | Riley Mills |
+| Eland | Alex Reed |
+| Eland | Peter Bailey Britton |
 | Foreman/Policeman | Mark Dempsey |
 | Grace Kumalo | Rosetta LeNoire |
 | Hlabeni | Garrett Saunders |
@@ -59,21 +531,38 @@ sources:
 | John Kumalo | Leonard Jackson |
 | Leader | Rod Perry |
 | Linda | Marki Bey |
-| Matthew Kumalo | "i" Damon Evans, Damon Evans |
+| Matthew Kumalo | Damon Evans |
+| Matthew Kumalo | "i" Damon Evans |
 | McRae | Leonard Hayward |
 | Mrs. Jarvis | Karen Ford |
 | Mrs. M'kize | Alyce Elizabeth Webb |
 | Policeman/The Guard | Roy Hausen |
 | Rose | Judy Gibson |
 | Servant | Richard Triggs |
-| Singer | Aleesaa Foster, Amelia Haas, Donald Coleman, Edna Husband, Lana Caradimas, Mandingo Shaka, Raymond Frith, Rona Leslie Pervil, Ruby Greene Aspinall, Suzanne Cogan, Therman Bailey, Urylee Leonardos |
+| Singer | Suzanne Cogan |
+| Singer | Therman Bailey |
+| Singer | Urylee Leonardos |
+| Singer | Aleesaa Foster |
+| Singer | Donald Coleman |
+| Singer | Edna Husband |
+| Singer | Amelia Haas |
+| Singer | Lana Caradimas |
+| Singer | Mandingo Shaka |
+| Singer | Raymond Frith |
+| Singer | Rona Leslie Pervil |
+| Singer | Ruby Greene Aspinall |
 | Stationmaster | Adam Petroski |
-| Stephen Kumalo | Brock Peters, Clyde Walker |
+| Stephen Kumalo | Brock Peters |
+| Stephen Kumalo | Clyde Walker |
 | The Judge | Staats Cotsworth |
 | The Young Man | Sid Marshall |
 | William | Harold Pierson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -111,23 +600,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Frank Hamilton |
 | stage manager | Robert Keegan |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | source material (based on novel) | Alan Paton |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In August 1949, in the South African village of Ndotsheni (The song "The Hills of Ixopo" is sung at this point.), the black Anglican priest of St. Mark's Church, the Rev. Stephen Kumalo, learns from a letter from his brother (John Kumalo, who lives in Johannesburg) that their sister is in trouble. Stephen decides to travel to Johannesburg to help his sister; he will also seek his son, Absalom, who works in the mines ("Thousands of Miles"). In Johannesburg, Stephen learns that his sister will not leave but she asks him to take care of her young son, Alex.
+He finally locates his son Absalom, who had been in jail. Absalom now plans with his friends to steal, so they can get enough money to avoid a life in the gold mines. Absalom's pregnant girlfriend Irina tries to convince him not to take part, but he goes ahead with his plan ("Trouble Man"). During the robbery, Absalom kills Arthur Jarvis, a white friend of his father, Stephen. As Absalom is jailed, Stephen wonders how to tell his wife, Grace, and he realizes he is facing a crisis of faith ("Lost in the Stars").
+Stephen knows that his son could either tell a lie and live or tell the truth and die. He prays for guidance ("O Tixo, Tixo, Help Me"). At the trial, Absalom's two friends lie to the court and are freed, but Absalom, truly repentant, tells the truth and is sentenced to hang ("Cry, the Beloved Country"). Stephen performs a wedding between Absalom and Irina in prison and then returns home to Ndotsheni with Irina and Alex. Alex and the child of Arthur Jarvis meet and start to become friends ("Big Mole"). Stephen tells his flock he can no longer be their minister, and their faith is now also shaken ("A Bird of Passage").
+On the still-dark morning of the execution, Stephen waits alone for the clock to strike ("Four O'Clock"). Unexpectedly, the father of the murdered man pays him a visit. He tells Stephen that he has realized that they have both lost sons. Out of recognition of their mutual sorrow, and despite their different races, he offers his friendship, and Stephen accepts.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Lost in the Stars (1949 musical)](https://en.wikipedia.org/wiki/Lost_in_the_Stars_%281949_musical%29) (CC BY-SA).

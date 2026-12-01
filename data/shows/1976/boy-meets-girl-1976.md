@@ -1,30 +1,259 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323571"
 title: "Boy Meets Girl"
 slug: "boy-meets-girl-1976"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1976-04-13"
-closing_date: "1976-05-01"
-preview_date: null
-performances: 10
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Playhouse Theatre"
-  city: "New York"
-  id: "7900"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1976-04-13"
+  closing: "1976-05-01"
+counts:
+  previews: null
+  performances: 10
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Playhouse Theatre"
+      city: "New York"
+      start: "1976-04-13"
+      end: "1976-05-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Miss Crews"
+      performer: "Alice Drummond"
+      person_id: "3232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peggy"
+      performer: "Ann McDonough"
+      person_id: "5353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cutter"
+      performer: "\"ii\" Arthur Miller"
+      person_id: "7190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. Carlyle Benson"
+      performer: "Charles Kimbrough"
+      person_id: "16566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Studio Officer"
+      performer: "David Harris"
+      person_id: "21819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rodney Bevan"
+      performer: "Don Scardino"
+      person_id: "24099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry Toms"
+      performer: "Frederick Coffin"
+      person_id: "36893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Studio Nurse"
+      performer: "Gwendolyn Brown"
+      person_id: "42430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Friday"
+      performer: "Hansford Rowe"
+      person_id: "43138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Thompson"
+      performer: "Jeffrey Jones"
+      person_id: "54310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Green"
+      performer: "Joe Grifasi"
+      person_id: "56336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Law"
+      performer: "Lenny Baker"
+      person_id: "65976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hospital Nurse"
+      performer: "Louise Stubbs"
+      person_id: "69633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susie"
+      performer: "Marybeth Hurt"
+      person_id: "76384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slade"
+      performer: "Moultrie Patten"
+      person_id: "81989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosetti"
+      performer: "Rex Robbins"
+      person_id: "92332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Friday"
+      performer: "Roy Poole"
+      person_id: "96602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Man"
+      performer: "Stuart Warmflash"
+      person_id: "101880"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "John Lithgow"
+      person_id: "57989"
+    - department: "design"
+      role: "costume designer"
+      name: "Clifford Capone"
+      person_id: "19063"
+    - department: "design"
+      role: "sound designer"
+      name: "David Rapkin"
+      person_id: "22182"
+    - department: "design"
+      role: "lighting designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "hair designer"
+      name: "Lyn Quiyou"
+      person_id: "70367"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Jonathan Penzner"
+      person_id: "59176"
+    - role: "production manager"
+      name: "Robert Beard"
+      person_id: "93751"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Boy Meets Girl (play)"
+  url: "https://en.wikipedia.org/wiki/Boy_Meets_Girl_%28play%29"
+  pageid: 73323388
+  match_score: 11
+  summary: "Boy Meets Girl is a three-act, seven-scene play, written by Bella and Samuel Spewack, staged and produced by George Abbott. It is a farce with a large cast, fast pacing, two settings and a film sequence. The action centers around two scenarists at the Royal Studios in Hollywood, their volatile producer, the fading western actor they write for, and a pregnant single waitress whose baby they turn into a film star. The play's title comes from a trope common to early film plots: Boy Meets Girl, Boy Loses Girl, Boy Gets Girl. Though not original to the play, the phrase received a boost in popular usage as a result.\nThe set designs were by Arne Lundborg. The show was a critical and popular success, winning the Dramatists Guild award for Best Comedy of the Season. It ran for twenty months on Broadway, closing after 669 performances. It was adapted for film in 1938, but had only two minor revivals on Broadway in later decades."
+  plot: "\"The story is too crack-brained to be intelligibly recorded here\". --Brooks Atkinson"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Boy Meets Girl
 
 *Revival play · opened 13 April 1976 at the Playhouse Theatre, New York*
+
+## Summary
+
+Boy Meets Girl is a three-act, seven-scene play, written by Bella and Samuel Spewack, staged and produced by George Abbott. It is a farce with a large cast, fast pacing, two settings and a film sequence. The action centers around two scenarists at the Royal Studios in Hollywood, their volatile producer, the fading western actor they write for, and a pregnant single waitress whose baby they turn into a film star. The play's title comes from a trope common to early film plots: Boy Meets Girl, Boy Loses Girl, Boy Gets Girl. Though not original to the play, the phrase received a boost in popular usage as a result.
+The set designs were by Arne Lundborg. The show was a critical and popular success, winning the Dramatists Guild award for Best Comedy of the Season. It ran for twenty months on Broadway, closing after 669 performances. It was adapted for film in 1938, but had only two minor revivals on Broadway in later decades.
 
 ## Run
 
@@ -34,8 +263,14 @@ sources:
 | Previewed from | — |
 | Closed | 1976-05-01 |
 | Performances | 10 |
-| Theatre | Playhouse Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Playhouse Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,7 +283,8 @@ sources:
 | Larry Toms | Frederick Coffin |
 | Major Thompson | Jeffrey Jones |
 | Miss Crews | Alice Drummond |
-| Mr. Friday | Hansford Rowe, Roy Poole |
+| Mr. Friday | Hansford Rowe |
+| Mr. Friday | Roy Poole |
 | Peggy | Ann McDonough |
 | Robert Law | Lenny Baker |
 | Rodney Bevan | Don Scardino |
@@ -59,7 +295,15 @@ sources:
 | Susie | Marybeth Hurt |
 | Young Man | Stuart Warmflash |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -93,23 +337,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production manager | Robert Beard |
 | stage manager | Jonathan Penzner |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Bella Spewack |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+"The story is too crack-brained to be intelligibly recorded here". --Brooks Atkinson
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Boy Meets Girl (play)](https://en.wikipedia.org/wiki/Boy_Meets_Girl_%28play%29) (CC BY-SA).

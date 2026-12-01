@@ -1,25 +1,319 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2253"
 title: "Champagne, Sec"
 slug: "champagne-sec-1933"
+aliases:
+  - "Champagne, Sec (revival title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1933-10-14"
-closing_date: "1934-01-20"
-preview_date: null
-performances: 113
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1933-10-14"
+  closing: "1934-01-20"
+counts:
+  previews: null
+  performances: 113
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1933-10-14"
+      end: "1934-01-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Chorus"
+      performer: "Alan M MacCracken"
+      person_id: "1869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Betty Quay"
+      person_id: "10777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Bruce Norman"
+      person_id: "13225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Carol Chandler"
+      person_id: "14686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Claire Miller"
+      person_id: "18392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "David Rogers"
+      person_id: "22205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Don English"
+      person_id: "23956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Dancer"
+      performer: "Eleanor Tennis"
+      person_id: "29178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Von Einstein"
+      performer: "George Meader"
+      person_id: "39126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfred"
+      performer: "George Trabert"
+      person_id: "39495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Glenn Darwin"
+      person_id: "40960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Gudrun Ekelund"
+      person_id: "42135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adele"
+      performer: "Helen Ford"
+      person_id: "45187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank"
+      performer: "John Barclay"
+      person_id: "56837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frosh"
+      performer: "John E Hazzard"
+      person_id: "57347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "John Thomas"
+      person_id: "58674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Falke"
+      performer: "Joseph Macaulay"
+      person_id: "59801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Orlofsky"
+      performer: "Kitty Carlisle"
+      person_id: "63986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Nellilew Winger"
+      person_id: "84371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Nina Dean"
+      person_id: "84912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ida"
+      performer: "Olive Jones"
+      person_id: "85868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Dancer"
+      performer: "Paul Haakon"
+      person_id: "87662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosalinde"
+      performer: "Peggy Wood"
+      person_id: "88731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Pierce O'Hearn"
+      person_id: "90145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Ronald Jones"
+      person_id: "95773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Samuel Mendel"
+      person_id: "98389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Wilfried Klamroth"
+      person_id: "109896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Blind"
+      performer: "William J McCarthy"
+      person_id: "110924"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Arthur Anderson"
+      person_id: "6821"
+    - department: "music"
+      role: "composer"
+      name: "Johann Strauss Jr."
+      person_id: "56686"
+    - department: "music"
+      role: "musical director"
+      name: "Rudolph Thomas"
+      person_id: "96803"
+    - department: "direction"
+      role: "director"
+      name: "Monty Woolley"
+      person_id: "81761"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Champagne, Sec
@@ -34,8 +328,14 @@ sources:
 | Previewed from | — |
 | Closed | 1934-01-20 |
 | Performances | 113 |
-| Theatre | Morosco Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +344,22 @@ sources:
 | A Dancer | Paul Haakon |
 | Adele | Helen Ford |
 | Alfred | George Trabert |
-| Chorus | Alan M MacCracken, Betty Quay, Bruce Norman, Carol Chandler, Claire Miller, David Rogers, Don English, Glenn Darwin, Gudrun Ekelund, John Thomas, Nellilew Winger, Nina Dean, Pierce O'Hearn, Ronald Jones, Samuel Mendel, Wilfried Klamroth |
+| Chorus | Betty Quay |
+| Chorus | Wilfried Klamroth |
+| Chorus | Bruce Norman |
+| Chorus | Carol Chandler |
+| Chorus | Claire Miller |
+| Chorus | Alan M MacCracken |
+| Chorus | David Rogers |
+| Chorus | Don English |
+| Chorus | Glenn Darwin |
+| Chorus | Gudrun Ekelund |
+| Chorus | John Thomas |
+| Chorus | Nellilew Winger |
+| Chorus | Nina Dean |
+| Chorus | Pierce O'Hearn |
+| Chorus | Ronald Jones |
+| Chorus | Samuel Mendel |
 | Dr. Blind | William J McCarthy |
 | Falke | Joseph Macaulay |
 | Frank | John Barclay |
@@ -55,7 +370,11 @@ sources:
 | Second Dancer | Eleanor Tennis |
 | Von Einstein | George Meader |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -85,6 +404,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Dwight Deere Wiman |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -93,18 +420,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | librettist | Carl Haffner |
 | libretto | Gladys Unger |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

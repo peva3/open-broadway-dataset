@@ -1,25 +1,384 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314604"
 title: "Dear Jane"
 slug: "dear-jane-1932"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1932-11-14"
-closing_date: null
-preview_date: null
-performances: 11
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Civic Repertory Theatre"
-  city: "New York"
-  id: "7091"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1932-11-14"
+  closing: null
+counts:
+  previews: null
+  performances: 11
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Civic Repertory Theatre"
+      city: "New York"
+      start: "1932-11-14"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Milliner"
+      performer: "Beatrice De Neergaard"
+      person_id: "8772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Austen"
+      performer: "\"ii\" Beatrice Terry"
+      person_id: "8900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hickson"
+      performer: "David Turk"
+      person_id: "22364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Austen"
+      performer: "Donald Cameron"
+      person_id: "24197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cassandra Austen"
+      performer: "Eva Le Gallienne"
+      person_id: "32623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Powlett"
+      performer: "Harold Moulton"
+      person_id: "43381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Samuel Johnson"
+      performer: "Howard Da Silva"
+      person_id: "47388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Garrick"
+      performer: "Joseph Kramm"
+      person_id: "59738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir John Evelyn"
+      performer: "Joseph Schildkraut"
+      person_id: "60000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane Austen"
+      performer: "Josephine Hutchinson"
+      person_id: "60205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Powlett"
+      performer: "Leona Roberts"
+      person_id: "66327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "M Leonard"
+      person_id: "70722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Mitford"
+      performer: "Margaret Love"
+      person_id: "72534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Beck"
+      person_id: "80511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Campbell"
+      person_id: "80563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Crosby"
+      person_id: "80610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dare"
+      person_id: "80624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Goodman"
+      person_id: "80736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Hare"
+      person_id: "80762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Johnson"
+      person_id: "80807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Pleadwell"
+      person_id: "80970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Relda"
+      person_id: "80994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ballantyne"
+      person_id: "82060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Bissel"
+      person_id: "82074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Bower"
+      person_id: "82083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Cotsworth"
+      person_id: "82144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Hampshire"
+      person_id: "82277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Jacobson"
+      person_id: "82312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marks"
+      person_id: "82386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Pollock"
+      person_id: "82458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Sacks"
+      person_id: "82502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Scourby"
+      person_id: "82519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Valentis"
+      person_id: "82586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Wilkes"
+      person_id: "82618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Digweed"
+      performer: "Nelson Welch"
+      person_id: "84407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joshua Reynolds"
+      performer: "Paul Leyssac"
+      person_id: "87781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Austen"
+      performer: "Richard Waring"
+      person_id: "93241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Lefroy"
+      performer: "Robert F Ross"
+      person_id: "94079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Boswell"
+      performer: "Robert H Gordon"
+      person_id: "94187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Russel Mitford"
+      performer: "Ruth Russell"
+      person_id: "97393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Edgeworth"
+      performer: "Walter Beck"
+      person_id: "108930"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Eva Le Gallienne"
+      person_id: "32623"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Dear Jane
@@ -34,8 +393,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 11 |
-| Theatre | Civic Repertory Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Civic Repertory Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,10 +408,26 @@ sources:
 | --- | --- |
 | Cassandra Austen | Eva Le Gallienne |
 | Charles Powlett | Harold Moulton |
-| Dancer | Ballantyne, Beck, Campbell, Cotsworth, Crosby, Dare, Goodman, Marks, Wilkes |
+| Dancer | Beck |
+| Dancer | Campbell |
+| Dancer | Crosby |
+| Dancer | Dare |
+| Dancer | Goodman |
+| Dancer | Ballantyne |
+| Dancer | Cotsworth |
+| Dancer | Marks |
+| Dancer | Wilkes |
 | David Garrick | Joseph Kramm |
 | Dr. Samuel Johnson | Howard Da Silva |
-| Guest | Bissel, Bower, Hare, Jacobson, M Leonard, Pleadwell, Pollock, Sacks, Valentis |
+| Guest | M Leonard |
+| Guest | Hare |
+| Guest | Pleadwell |
+| Guest | Bissel |
+| Guest | Bower |
+| Guest | Jacobson |
+| Guest | Pollock |
+| Guest | Sacks |
+| Guest | Valentis |
 | Henry Austen | Richard Waring |
 | Hickson | David Turk |
 | James Austen | Donald Cameron |
@@ -54,18 +435,28 @@ sources:
 | James Digweed | Nelson Welch |
 | Jane Austen | Josephine Hutchinson |
 | Joshua Reynolds | Paul Leyssac |
-| Maid | Johnson, Relda |
+| Maid | Johnson |
+| Maid | Relda |
 | Mary Russel Mitford | Ruth Russell |
 | Milliner | Beatrice De Neergaard |
 | Mr. Edgeworth | Walter Beck |
 | Mrs. Austen | "ii" Beatrice Terry |
 | Mrs. Mitford | Margaret Love |
 | Mrs. Powlett | Leona Roberts |
-| Servant | Hampshire, Scourby |
+| Servant | Hampshire |
+| Servant | Scourby |
 | Sir John Evelyn | Joseph Schildkraut |
 | Tom Lefroy | Robert F Ross |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -73,25 +464,58 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Eva Le Gallienne |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Eleanor Holmes Hinkley |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

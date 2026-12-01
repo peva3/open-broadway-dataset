@@ -1,30 +1,194 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315911"
 title: "The Happy Husband"
 slug: "the-happy-husband-1928"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1928-05-07"
-closing_date: null
-preview_date: null
-performances: 72
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Empire Theatre"
-  city: "New York"
-  id: "7233"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-05-07"
+  closing: null
+counts:
+  previews: null
+  performances: 72
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Empire Theatre"
+      city: "New York"
+      start: "1928-05-07"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Harvey Townsend"
+      performer: "A E Matthews"
+      person_id: "171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ada"
+      performer: "Alice Moffat"
+      person_id: "3396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dot Rendell"
+      performer: "Billie Burke"
+      person_id: "11349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Tolhurst"
+      performer: "George Thorpe"
+      person_id: "39480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Consuelo Pratt"
+      performer: "Ilka Chase"
+      person_id: "48140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stella Tolhurst"
+      performer: "Irene Browne"
+      person_id: "48402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burglar"
+      performer: "John Williams"
+      person_id: "58840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Rendell"
+      performer: "Lawrence Grossmith"
+      person_id: "65305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Sosso\" Stephens"
+      performer: "MacKenzie Ward"
+      person_id: "71173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvia Fullerton"
+      performer: "Nancy Ryan"
+      person_id: "83585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank K. Pratt"
+      performer: "Walter Connolly"
+      person_id: "108990"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "A E Matthews"
+      person_id: "171"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  producers:
+    - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Happy Husband"
+  url: "https://en.wikipedia.org/wiki/The_Happy_Husband"
+  pageid: 71983899
+  match_score: 7
+  summary: "The Happy Husband is a comedy play by the British-based Australian author Harrison Owen. It premiered at the Theatre Royal, Portsmouth before transferring to the Criterion Theatre in London's West End where it ran for 109 performances between 15 June and 17 September 1927. The London cast included Madge Titheradge, Stella Arbenina, A.E. Matthews, Charles Laughton, Lawrence Grossmith, David Hawthorne, Carl Harbord in his West End debut, Marda Vanne and Ann Trevor. It was produced by Basil Dean. It was staged at the Empire Theatre on Broadway the following year, running for 72 performances."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Happy Husband
 
 *Original play · opened 07 May 1928 at the Empire Theatre, New York*
+
+## Summary
+
+The Happy Husband is a comedy play by the British-based Australian author Harrison Owen. It premiered at the Theatre Royal, Portsmouth before transferring to the Criterion Theatre in London's West End where it ran for 109 performances between 15 June and 17 September 1927. The London cast included Madge Titheradge, Stella Arbenina, A.E. Matthews, Charles Laughton, Lawrence Grossmith, David Hawthorne, Carl Harbord in his West End debut, Marda Vanne and Ann Trevor. It was produced by Basil Dean. It was staged at the Empire Theatre on Broadway the following year, running for 72 performances.
 
 ## Run
 
@@ -34,8 +198,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 72 |
-| Theatre | Empire Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Empire Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +223,15 @@ sources:
 | Stella Tolhurst | Irene Browne |
 | Sylvia Fullerton | Nancy Ryan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -73,25 +251,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Gilbert Miller |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Harrison Owen |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Happy Husband](https://en.wikipedia.org/wiki/The_Happy_Husband) (CC BY-SA).

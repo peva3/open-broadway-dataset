@@ -1,30 +1,516 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7515"
 title: "This Is the Army"
 slug: "this-is-the-army-1942"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1942-07-04"
-closing_date: "1942-09-26"
-preview_date: null
-performances: 113
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1942-07-04"
+  closing: "1942-09-26"
+counts:
+  previews: null
+  performances: 113
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "1942-07-04"
+      end: "1942-09-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Alan Anderson"
+      person_id: "1747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Alan Manson"
+      person_id: "1875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Arthur Atkins"
+      person_id: "6828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Burl Ives"
+      person_id: "13505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yip, Yip, Yaphanker"
+      performer: "Dan Healy"
+      person_id: "20660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Derek Fairman"
+      person_id: "23113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dick Bernie"
+      person_id: "23441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Earl Oxford"
+      person_id: "26421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eugene Leander Berg"
+      person_id: "32380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Fred Kelly"
+      person_id: "36493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gary Merrill"
+      person_id: "37742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Hank Henry"
+      person_id: "43048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yip, Yip, Yaphanker"
+      performer: "Harold J Kennedy"
+      person_id: "43324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Hayden Rorke"
+      person_id: "44673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Irving Berlin"
+      person_id: "48723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yip, Yip, Yaphanker"
+      performer: "Jack Riano"
+      person_id: "50599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "James McColl"
+      person_id: "51885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joe Bush"
+      person_id: "56257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joe Cook Jr."
+      person_id: "56280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yip, Yip, Yaphanker"
+      performer: "John Murphy"
+      person_id: "58214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Louis Salmon"
+      person_id: "69248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marion Brown"
+      person_id: "73977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Norman Van Emburgh"
+      person_id: "85514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yip, Yip, Yaphanker"
+      performer: "Peter J Burns"
+      person_id: "89238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yip, Yip, Yaphanker"
+      performer: "Peter O'Neill"
+      person_id: "89363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Anthony Ross"
+      person_id: "89513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Philip Truex"
+      person_id: "89864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Belmonte Cristiani"
+      person_id: "90490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Claude Watson"
+      person_id: "90493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gary Merrill"
+      person_id: "90501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Howard Brooks"
+      person_id: "90509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jules Oshins"
+      person_id: "90524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Juss Addiss"
+      person_id: "90526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Larry Weeks"
+      person_id: "90528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leonard Berchman"
+      person_id: "90529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pinkie Mitchell"
+      person_id: "90535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ralph Margelssen"
+      person_id: "90536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ray Goss"
+      person_id: "90537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Kinne"
+      person_id: "90542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Samuel Carr"
+      person_id: "90545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Stewart Churchill"
+      person_id: "90546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Pillich"
+      person_id: "90553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Wykoff"
+      person_id: "90554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Richard Irving"
+      person_id: "92842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Richard Reeves"
+      person_id: "93078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Moore"
+      person_id: "94564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Shanley"
+      person_id: "94798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ross Elliott"
+      person_id: "96390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Arthur Steiner"
+      person_id: "99411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ezra Stone"
+      person_id: "99419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Mendes"
+      person_id: "99435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Sidney"
+      person_id: "99439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Allon Trio"
+      person_id: "103669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tileston Perry"
+      person_id: "104904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Home"
+      person_id: "110869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Roerick"
+      person_id: "111408"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "musical director"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Koenig"
+      person_id: "90520"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "This Is the Army"
+  url: "https://en.wikipedia.org/wiki/This_Is_the_Army"
+  pageid: 590234
+  match_score: 9
+  summary: "This Is the Army is a 1943 American wartime musical comedy film produced by Jack L. Warner and Hal B. Wallis and directed by Michael Curtiz, adapted from the wartime stage musical of the same name, designed to boost morale in the U.S. during World War II, directed by Ezra Stone. The screenplay by Casey Robinson and Claude Binyon was based on the 1942 Broadway musical written by James McColl and Irving Berlin, with music and lyrics by Berlin.  Berlin composed the film's 19 songs, and sang one of them.\nThe movie stars George Murphy, Joan Leslie, George Tobias, Ronald Reagan and Alan Hale, and features a large ensemble cast including Charles Butterworth, Dolores Costello, Una Merkel, Stanley Ridges, Rosemary de Camp, Ruth Donnelly, Dorothy Peterson, Frances Langford, Gertrude Niesen, Kate Smith, and Joe Louis. The cast of both the film, and the stage play on which it was based, included soldiers of the U.S. Army who were actors and performers in civilian life, including Reagan and Louis."
+  plot: "In 1917 New York City, actor and dancer Jerry Jones is drafted into the US Army, where he is encouraged by his superiors at nearby Camp Upton to stage a musical revue for boosting morale. The production, Yip Yip Yaphank, which features an all-soldier cast, is a rousing success, but one night orders are received to leave immediately for France; instead of the finale, the troops march up the aisles through the audience, out the theater's main entrance and into a convoy of waiting trucks. Among the teary, last-minute goodbyes, Jerry kisses his newlywed bride Ethel farewell.\nOverseas, in the trenches of France, several cast members from the production are killed or wounded by shrapnel from a German artillery barrage. Jerry is wounded in the leg and is forced to walk with a cane, prematurely ending his career as a dancer. Nevertheless, he is resolved to find something useful to do with his life, especially after being informed that he is now the father of a son, and eventually establishes a theatrical agency. Eddie Dibble, the troop bugler, is also among the survivors.\nTwenty-five years later, World War II is raging in Europe. Jerry's son Johnny P. Jones, previously his father's assistant, enlists in the Army shortly after Pearl Harbor. He informs his sweetheart, Eddie's daughter, Eileen Dibble, that they cannot marry until he returns, as he has recently visited the family of soldier Blake Nelson, who was killed during the attack, and is unwilling to make her a widow.\nMany of the World War I veterans, including Jerry, Eddie and their friend Maxie Twardofsky, visit Camp Upton, discovering that their old instructor, Sergeant McGee, is still training soldiers. The older men decide to put on another show, entitled This Is the Army, to raise money for the Army Relief Fund. Johnny reluctantly agrees to stage it. The show becomes massively popular, goes on tour throughout the United States, and eventually plays in Washington, D.C., in front of President Franklin Delano Roosevelt. During the show, it is announced that this is the final performance. The soldiers in the production learn that they have been ordered back to their combat units.\nHaving recently joined the Red Cross auxiliary, Eileen appears backstage and confesses to Johnny that she finally understands the risks of marrying a soldier. On stage, the former stars of Yip Yip Yaphank perform a song-and-dance number, with Jerry appearing with them despite his injured leg. During an intermission in the show she brings a minister and persuades Johnny that they should marry immediately; they proceed to do so in the alley behind the theater, with their fathers acting as witnesses. At the end of the show, the men simulate marching off to the front as their fathers did before them."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # This Is the Army
 
 *Original revue · opened 04 July 1942 at the Broadway Theatre (Broadway), New York*
+
+## Summary
+
+This Is the Army is a 1943 American wartime musical comedy film produced by Jack L. Warner and Hal B. Wallis and directed by Michael Curtiz, adapted from the wartime stage musical of the same name, designed to boost morale in the U.S. during World War II, directed by Ezra Stone. The screenplay by Casey Robinson and Claude Binyon was based on the 1942 Broadway musical written by James McColl and Irving Berlin, with music and lyrics by Berlin.  Berlin composed the film's 19 songs, and sang one of them.
+The movie stars George Murphy, Joan Leslie, George Tobias, Ronald Reagan and Alan Hale, and features a large ensemble cast including Charles Butterworth, Dolores Costello, Una Merkel, Stanley Ridges, Rosemary de Camp, Ruth Donnelly, Dorothy Peterson, Frances Langford, Gertrude Niesen, Kate Smith, and Joe Louis. The cast of both the film, and the stage play on which it was based, included soldiers of the U.S. Army who were actors and performers in civilian life, including Reagan and Louis.
 
 ## Run
 
@@ -34,17 +520,82 @@ sources:
 | Previewed from | — |
 | Closed | 1942-09-26 |
 | Performances | 113 |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Alan Anderson, Alan Manson, Anthony Ross, Arthur Atkins, Arthur Steiner, Belmonte Cristiani, Burl Ives, Claude Watson, Derek Fairman, Dick Bernie, Earl Oxford, Eugene Leander Berg, Ezra Stone, Fred Kelly, Gary Merrill, Gary Merrill, Hank Henry, Hayden Rorke, Howard Brooks, Irving Berlin, James McColl, Joe Bush, Joe Cook Jr., John Mendes, Jules Oshins, Juss Addiss, Larry Weeks, Leonard Berchman, Louis Salmon, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Marion Brown, Norman Van Emburgh, Philip Truex, Pinkie Mitchell, Ralph Margelssen, Ray Goss, Richard Irving, Richard Reeves, Robert Kinne, Robert Moore, Robert Shanley, Robert Sidney, Ross Elliott, Samuel Carr, Stewart Churchill, The Allon Trio, Tileston Perry, William Home, William Pillich, William Roerick, William Wykoff |
-| Yip, Yip, Yaphanker | Dan Healy, Harold J Kennedy, Jack Riano, John Murphy, Peter J Burns, Peter O'Neill |
+| Performer | The Allon Trio |
+| Performer | Tileston Perry |
+| Performer | William Home |
+| Performer | William Roerick |
+| Performer | Burl Ives |
+| Performer | Alan Anderson |
+| Performer | Alan Manson |
+| Performer | Derek Fairman |
+| Performer | Dick Bernie |
+| Performer | Earl Oxford |
+| Performer | Eugene Leander Berg |
+| Performer | Fred Kelly |
+| Performer | Gary Merrill |
+| Performer | Hank Henry |
+| Performer | Hayden Rorke |
+| Performer | Irving Berlin |
+| Performer | James McColl |
+| Performer | Joe Bush |
+| Performer | Joe Cook Jr. |
+| Performer | Arthur Atkins |
+| Performer | Louis Salmon |
+| Performer | Marion Brown |
+| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | Norman Van Emburgh |
+| Performer | Anthony Ross |
+| Performer | Philip Truex |
+| Performer | Belmonte Cristiani |
+| Performer | Claude Watson |
+| Performer | Gary Merrill |
+| Performer | Howard Brooks |
+| Performer | Jules Oshins |
+| Performer | Juss Addiss |
+| Performer | Larry Weeks |
+| Performer | Leonard Berchman |
+| Performer | Pinkie Mitchell |
+| Performer | Ralph Margelssen |
+| Performer | Ray Goss |
+| Performer | Robert Kinne |
+| Performer | Samuel Carr |
+| Performer | Stewart Churchill |
+| Performer | William Pillich |
+| Performer | William Wykoff |
+| Performer | Richard Irving |
+| Performer | Richard Reeves |
+| Performer | Robert Moore |
+| Performer | Robert Shanley |
+| Performer | Ross Elliott |
+| Performer | Arthur Steiner |
+| Performer | Ezra Stone |
+| Performer | John Mendes |
+| Performer | Robert Sidney |
+| Yip, Yip, Yaphanker | Dan Healy |
+| Yip, Yip, Yaphanker | Harold J Kennedy |
+| Yip, Yip, Yaphanker | Jack Riano |
+| Yip, Yip, Yaphanker | John Murphy |
+| Yip, Yip, Yaphanker | Peter J Burns |
+| Yip, Yip, Yaphanker | Peter O'Neill |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -53,11 +604,27 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | composer | Irving Berlin |
 | musical director | Milton Rosenstock |
 
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
 ## Design
 
 | Role | Person |
 | --- | --- |
 | scenic designer | John Koenig |
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -65,18 +632,39 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | bookwriter | Jack Mendelsohn |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In 1917 New York City, actor and dancer Jerry Jones is drafted into the US Army, where he is encouraged by his superiors at nearby Camp Upton to stage a musical revue for boosting morale. The production, Yip Yip Yaphank, which features an all-soldier cast, is a rousing success, but one night orders are received to leave immediately for France; instead of the finale, the troops march up the aisles through the audience, out the theater's main entrance and into a convoy of waiting trucks. Among the teary, last-minute goodbyes, Jerry kisses his newlywed bride Ethel farewell.
+Overseas, in the trenches of France, several cast members from the production are killed or wounded by shrapnel from a German artillery barrage. Jerry is wounded in the leg and is forced to walk with a cane, prematurely ending his career as a dancer. Nevertheless, he is resolved to find something useful to do with his life, especially after being informed that he is now the father of a son, and eventually establishes a theatrical agency. Eddie Dibble, the troop bugler, is also among the survivors.
+Twenty-five years later, World War II is raging in Europe. Jerry's son Johnny P. Jones, previously his father's assistant, enlists in the Army shortly after Pearl Harbor. He informs his sweetheart, Eddie's daughter, Eileen Dibble, that they cannot marry until he returns, as he has recently visited the family of soldier Blake Nelson, who was killed during the attack, and is unwilling to make her a widow.
+Many of the World War I veterans, including Jerry, Eddie and their friend Maxie Twardofsky, visit Camp Upton, discovering that their old instructor, Sergeant McGee, is still training soldiers. The older men decide to put on another show, entitled This Is the Army, to raise money for the Army Relief Fund. Johnny reluctantly agrees to stage it. The show becomes massively popular, goes on tour throughout the United States, and eventually plays in Washington, D.C., in front of President Franklin Delano Roosevelt. During the show, it is announced that this is the final performance. The soldiers in the production learn that they have been ordered back to their combat units.
+Having recently joined the Red Cross auxiliary, Eileen appears backstage and confesses to Johnny that she finally understands the risks of marrying a soldier. On stage, the former stars of Yip Yip Yaphank perform a song-and-dance number, with Jerry appearing with them despite his injured leg. During an intermission in the show she brings a minister and persuades Johnny that they should marry immediately; they proceed to do so in the alley behind the theater, with their fathers acting as witnesses. At the end of the show, the men simulate marching off to the front as their fathers did before them.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [This Is the Army](https://en.wikipedia.org/wiki/This_Is_the_Army) (CC BY-SA).

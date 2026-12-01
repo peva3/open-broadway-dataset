@@ -1,26 +1,417 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2504"
 title: "Hold It!"
 slug: "hold-it-1948"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1948-05-05"
-closing_date: "1948-06-12"
-preview_date: null
-performances: 46
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "National Theatre"
-  city: "Washington"
-  id: "5259"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1948-05-05"
+  closing: "1948-06-12"
+counts:
+  previews: null
+  performances: 46
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "National Theatre"
+        city: "Washington"
+        start: "1948-05-05"
+        end: "1948-06-12"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Millie Henderson"
+      performer: "Ada Lynne"
+      person_id: "700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Barbara McCutcheon"
+      person_id: "8316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernie"
+      performer: "Bob Bernard"
+      person_id: "11934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rodney Trent"
+      performer: "Bob Shawley"
+      person_id: "12148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Buddy Rogers"
+      person_id: "13438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Monopolis"
+      performer: "Douglas Chandler"
+      person_id: "25647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Headwaiter"
+      performer: "Douglas Rutherford"
+      person_id: "25743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Elena Salamatova"
+      person_id: "29257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Frank Stevens"
+      person_id: "35984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Gloria Benson"
+      person_id: "41024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Helen Kramer"
+      person_id: "45338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Blandish"
+      performer: "Helen Wenzel"
+      person_id: "45691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Helena Schurgot"
+      person_id: "45753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jack Claus"
+      person_id: "50142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack"
+      performer: "Jack Warner"
+      person_id: "50730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Janet Bethel"
+      person_id: "52834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessica Dale"
+      performer: "Jet McDonald"
+      person_id: "55326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "John Beggs"
+      person_id: "56880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Felix Dexter"
+      performer: "John Kane"
+      person_id: "57858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby Manville"
+      performer: "Johnny Downs"
+      person_id: "58926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Usherette"
+      performer: "Kathryne Mylroie"
+      person_id: "62702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Judge\" Rogers"
+      performer: "Kenny Buffett"
+      person_id: "63494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Sarge\" Denton"
+      performer: "Larry Douglas"
+      person_id: "64682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Margit DeKova"
+      person_id: "72844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin"
+      performer: "Martin Kraft"
+      person_id: "75293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Onna White"
+      person_id: "86080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pamela Scott"
+      performer: "Patrice Wymore"
+      person_id: "86911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Blake"
+      performer: "Patrick McVey"
+      person_id: "87231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Paul Lyday"
+      person_id: "87794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Jenkins"
+      performer: "Paul Reed"
+      person_id: "87933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Penny"
+      performer: "Penny Carroll"
+      person_id: "88772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Dinky\" Bennett"
+      performer: "Red Buttons"
+      person_id: "90539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Robert Cadwallader"
+      person_id: "93840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Robert Evans"
+      person_id: "94070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Jollop"
+      performer: "Ruth Saville"
+      person_id: "97402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "O'Brien"
+      performer: "Scott Lewis"
+      person_id: "99013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Sid Lawson"
+      person_id: "100032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Tom Bowman"
+      person_id: "105303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Vernon Lusby"
+      person_id: "107011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Usherette"
+      performer: "Wana Allison"
+      person_id: "109385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Yvonne Tibor"
+      person_id: "112445"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Clay Warnick"
+      person_id: "18917"
+    - department: "music"
+      role: "composer"
+      name: "Gerald Marks"
+      person_id: "39906"
+    - department: "music"
+      role: "orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "lyricist"
+      name: "Samuel M Lerner"
+      person_id: "98386"
+    - department: "direction"
+      role: "choreographer"
+      name: "Michael Kidd"
+      person_id: "78848"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Robert E Perry"
+      person_id: "94032"
+    - department: "design"
+      role: "scenic designer"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "costume designer"
+      name: "Julia Sze"
+      person_id: "61037"
+  producers:
+    - role: "producer"
+      name: "Sammy Lambert"
+      person_id: "98280"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Hold It!
@@ -35,8 +426,18 @@ sources:
 | Previewed from | — |
 | Closed | 1948-06-12 |
 | Performances | 46 |
-| Theatre | National Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| National Theatre | Washington | 1948-05-05 | 1948-06-12 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -48,7 +449,19 @@ sources:
 | Bernie | Bob Bernard |
 | Bobby Manville | Johnny Downs |
 | Charlie Blake | Patrick McVey |
-| Dancer | Barbara McCutcheon, Elena Salamatova, Helen Kramer, Jack Claus, Janet Bethel, John Beggs, Margit DeKova, Onna White, Paul Lyday, Robert Cadwallader, Robert Evans, Vernon Lusby, Yvonne Tibor |
+| Dancer | Vernon Lusby |
+| Dancer | Yvonne Tibor |
+| Dancer | Elena Salamatova |
+| Dancer | Helen Kramer |
+| Dancer | Jack Claus |
+| Dancer | Janet Bethel |
+| Dancer | John Beggs |
+| Dancer | Margit DeKova |
+| Dancer | Barbara McCutcheon |
+| Dancer | Onna White |
+| Dancer | Paul Lyday |
+| Dancer | Robert Cadwallader |
+| Dancer | Robert Evans |
 | Felix Dexter | John Kane |
 | George Monopolis | Douglas Chandler |
 | Headwaiter | Douglas Rutherford |
@@ -63,10 +476,20 @@ sources:
 | Pamela Scott | Patrice Wymore |
 | Penny | Penny Carroll |
 | Rodney Trent | Bob Shawley |
-| Singer | Buddy Rogers, Frank Stevens, Gloria Benson, Helena Schurgot, Sid Lawson, Tom Bowman |
-| Usherette | Kathryne Mylroie, Wana Allison |
+| Singer | Sid Lawson |
+| Singer | Tom Bowman |
+| Singer | Buddy Rogers |
+| Singer | Frank Stevens |
+| Singer | Gloria Benson |
+| Singer | Helena Schurgot |
+| Usherette | Wana Allison |
+| Usherette | Kathryne Mylroie |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -97,6 +520,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Sammy Lambert |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -104,19 +535,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Matt Brooks |
 | dance captain | Onna White |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Listed theatre is in Washington, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

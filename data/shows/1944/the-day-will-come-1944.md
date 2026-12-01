@@ -1,25 +1,418 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320851"
 title: "The Day Will Come"
 slug: "the-day-will-come-1944"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1944-09-07"
-closing_date: "1944-09-23"
-preview_date: null
-performances: 20
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "National Theatre"
-  city: "New York"
-  id: "7050"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1944-09-07"
+  closing: "1944-09-23"
+counts:
+  previews: null
+  performances: 20
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1944-09-07"
+      end: "1944-09-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Agnes McCarthy"
+      person_id: "1349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alma Larsen"
+      person_id: "3944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Arthur Villars"
+      person_id: "7364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Von Bruck"
+      performer: "Arthur Vinton"
+      person_id: "7366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Von Bruck"
+      performer: "Arthur Winton"
+      person_id: "7401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Barbara Brooks"
+      person_id: "8153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Ziemsen"
+      performer: "Bernard Pate"
+      person_id: "9661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adolf Hitler"
+      performer: "Brandon Peters"
+      person_id: "12669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Artamon"
+      performer: "Bruce Halsey"
+      person_id: "13179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Parasha"
+      performer: "Camila Ashland"
+      person_id: "14056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Chiquita Gomez"
+      person_id: "17641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baranova"
+      performer: "D J Thompson"
+      person_id: "20342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David L Green"
+      person_id: "21943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Doris Deane"
+      person_id: "24651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Francis Ballard"
+      person_id: "34956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frederic Faber"
+      person_id: "36798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karl"
+      performer: "Frederick Coe"
+      person_id: "36892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harold Wagenheim"
+      person_id: "43465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Avrum Dovid"
+      performer: "Harry Green"
+      person_id: "44003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helene Fenwick"
+      person_id: "45785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Inez Spear"
+      person_id: "48268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shura"
+      performer: "James Dobson"
+      person_id: "51412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marpha"
+      performer: "Jan Sherwood"
+      person_id: "52431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joan Lovinger"
+      person_id: "55959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Alexanderson"
+      person_id: "56759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nikita"
+      performer: "John F Hamilton"
+      person_id: "57412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Hewitt"
+      person_id: "57715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fyodor Semionitch"
+      performer: "John Paul"
+      person_id: "58315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Zack"
+      person_id: "58879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anushka"
+      performer: "Lenore Thomas"
+      person_id: "66024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lizzie Cubitt"
+      person_id: "68176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Martin Pierce"
+      person_id: "75334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mike Carter"
+      person_id: "79576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Olga Alexander"
+      person_id: "85717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peter Barbier"
+      person_id: "89009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Renee Renay"
+      person_id: "92219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franz"
+      performer: "Richard Bolton"
+      person_id: "92540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Roland Green"
+      person_id: "95498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Birkenbach"
+      performer: "Ronald Alexander"
+      person_id: "95721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kolya"
+      performer: "Ronnie Jacoby"
+      person_id: "95862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Gensler"
+      performer: "Stephen Roberts"
+      person_id: "101387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moshko"
+      performer: "Sterling Mace"
+      person_id: "101455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vera Alexander"
+      person_id: "106818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant"
+      performer: "William Forrest"
+      person_id: "110621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Von Hoff"
+      performer: "William Pringle"
+      person_id: "111337"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Lee Elmore"
+      person_id: "65608"
+    - department: "design"
+      role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+  producers:
+    - role: "producer"
+      name: "Harry Green"
+      person_id: "44003"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Day Will Come
@@ -34,8 +427,14 @@ sources:
 | Previewed from | — |
 | Closed | 1944-09-23 |
 | Performances | 20 |
-| Theatre | National Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | National Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,11 +446,35 @@ sources:
 | Avrum Dovid | Harry Green |
 | Baranova | D J Thompson |
 | Captain Birkenbach | Ronald Alexander |
-| Ensemble | Agnes McCarthy, Alma Larsen, Arthur Villars, Barbara Brooks, Chiquita Gomez, David L Green, Doris Deane, Francis Ballard, Frederic Faber, Harold Wagenheim, Helene Fenwick, Inez Spear, Joan Lovinger, John Alexanderson, John Hewitt, John Zack, Lizzie Cubitt, Martin Pierce, Mike Carter, Olga Alexander, Peter Barbier, Renee Renay, Roland Green, Vera Alexander |
+| Ensemble | Vera Alexander |
+| Ensemble | Agnes McCarthy |
+| Ensemble | Chiquita Gomez |
+| Ensemble | David L Green |
+| Ensemble | Doris Deane |
+| Ensemble | Francis Ballard |
+| Ensemble | Frederic Faber |
+| Ensemble | Alma Larsen |
+| Ensemble | Harold Wagenheim |
+| Ensemble | Helene Fenwick |
+| Ensemble | Inez Spear |
+| Ensemble | Joan Lovinger |
+| Ensemble | John Alexanderson |
+| Ensemble | John Hewitt |
+| Ensemble | John Zack |
+| Ensemble | Lizzie Cubitt |
+| Ensemble | Arthur Villars |
+| Ensemble | Martin Pierce |
+| Ensemble | Mike Carter |
+| Ensemble | Barbara Brooks |
+| Ensemble | Olga Alexander |
+| Ensemble | Peter Barbier |
+| Ensemble | Renee Renay |
+| Ensemble | Roland Green |
 | Franz | Richard Bolton |
 | Fyodor Semionitch | John Paul |
 | General Gensler | Stephen Roberts |
-| General Von Bruck | Arthur Vinton, Arthur Winton |
+| General Von Bruck | Arthur Vinton |
+| General Von Bruck | Arthur Winton |
 | General Von Hoff | William Pringle |
 | General Ziemsen | Bernard Pate |
 | Karl | Frederick Coe |
@@ -63,7 +486,15 @@ sources:
 | Sergeant | William Forrest |
 | Shura | James Dobson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,24 +514,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Harry Green |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Leo Birinski |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

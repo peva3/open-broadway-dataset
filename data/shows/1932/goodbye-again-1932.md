@@ -1,25 +1,185 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315879"
 title: "Goodbye Again"
 slug: "goodbye-again-1932"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1932-12-28"
-closing_date: null
-preview_date: null
-performances: 216
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Theatre Masque"
-  city: "New York"
-  id: "7044"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1932-12-28"
+  closing: null
+counts:
+  previews: null
+  performances: 216
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Theatre Masque"
+      city: "New York"
+      start: "1932-12-28"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mr. Clayton"
+      performer: "Alfred Dalrymple"
+      person_id: "2904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth Clochessy"
+      performer: "Dortha Duckworth"
+      person_id: "25521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Harold Bassage"
+      person_id: "43210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Westlake"
+      performer: "Hugh Rennie"
+      person_id: "47727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Clayton"
+      performer: "Jackie Kelk"
+      person_id: "50813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chauffeur"
+      performer: "James Stewart"
+      person_id: "52180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julia Wilson"
+      performer: "Katherine Squire"
+      person_id: "62391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harvey Wilson"
+      performer: "Leslie Adams"
+      person_id: "66637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellboy"
+      performer: "Myron McCormick"
+      person_id: "83160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Nell Burt"
+      person_id: "84200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kenneth Bixby"
+      performer: "Osgood Perkins"
+      person_id: "86282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne Rogers"
+      performer: "Sally Bates"
+      person_id: "97888"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Arthur J Beckhard"
+      person_id: "7085"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Goodbye Again
@@ -34,8 +194,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 216 |
-| Theatre | Theatre Masque |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Theatre Masque, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,10 +216,19 @@ sources:
 | Julia Wilson | Katherine Squire |
 | Kenneth Bixby | Osgood Perkins |
 | Maid | Nell Burt |
-| Mr. Clayton | Alfred Dalrymple, Jackie Kelk |
+| Mr. Clayton | Alfred Dalrymple |
+| Mr. Clayton | Jackie Kelk |
 | Waiter | Harold Bassage |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -67,25 +242,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Tom Adrian Cracraft |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | "ii" Allan Scott |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

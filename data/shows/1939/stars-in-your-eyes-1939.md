@@ -1,30 +1,514 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2373"
 title: "Stars in Your Eyes"
 slug: "stars-in-your-eyes-1939"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1939-02-09"
-closing_date: "1939-05-27"
-preview_date: null
-performances: 127
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Majestic Theatre"
-  city: "New York"
-  id: "5052"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1939-02-09"
+  closing: "1939-05-27"
+counts:
+  previews: null
+  performances: 127
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Majestic Theatre (Broadway)"
+      city: "New York"
+      start: "1939-02-09"
+      end: "1939-05-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lady of the Ballet"
+      performer: "Alicia Alonso"
+      person_id: "3522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "German Consul"
+      performer: "Ambrose Costello"
+      person_id: "4234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ballet"
+      performer: "Anthony Albert"
+      person_id: "6113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Audrey Reynolds"
+      person_id: "7641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ballet"
+      performer: "Basil Galahoff"
+      person_id: "8657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilder"
+      performer: "Clinton Sundberg"
+      person_id: "19176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fifth Assistant Director"
+      performer: "Dan Dailey"
+      person_id: "20625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carpenter"
+      performer: "David Morris"
+      person_id: "22079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Davis Cunningham"
+      person_id: "22461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Babe"
+      performer: "Dawn Roland"
+      person_id: "22493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Consul"
+      performer: "Dwight Godwin"
+      person_id: "25979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Edward Kane"
+      person_id: "28032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeanette Adair"
+      performer: "Ethel Merman"
+      person_id: "32134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Italian Consul"
+      performer: "Fernando Alonso"
+      person_id: "33705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Frances Rands"
+      person_id: "34791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Gail Grant"
+      person_id: "37519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ballet"
+      performer: "George Kiddon"
+      person_id: "38965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Script Girl"
+      performer: "Gloria Clare"
+      person_id: "41039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Jane Everett"
+      person_id: "52561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ballet"
+      performer: "Jerome Robbins"
+      person_id: "54836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill"
+      performer: "Jimmy Durante"
+      person_id: "55655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Johanne Hoven"
+      person_id: "56704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Kathryn Mayfield"
+      person_id: "62658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Margaret Vasilieff"
+      person_id: "72695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Maria De Galanta"
+      person_id: "73076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Maria Karniloff"
+      person_id: "73098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Marion Haynes"
+      person_id: "74088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Marjorie Johnstone"
+      person_id: "74419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Mary Jane Williams"
+      person_id: "75912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice Coach"
+      performer: "Mary Wickes"
+      person_id: "76337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bess"
+      performer: "Mildred Natwick"
+      person_id: "79839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Girl"
+      performer: "Nancy Wiman"
+      person_id: "83622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sixth Girl"
+      performer: "Natasha Dana"
+      person_id: "83876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ballet"
+      performer: "Newcombe Rice"
+      person_id: "84491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Nora Kaye"
+      person_id: "85195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Olga Suarez"
+      person_id: "85802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ballet"
+      performer: "Paul Alvin"
+      person_id: "87421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Peggy Conrad"
+      person_id: "88513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fifth Girl"
+      performer: "Phyllis Roque"
+      person_id: "90104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soundman"
+      performer: "Rennie McEvoy"
+      person_id: "92248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dawson"
+      performer: "Richard Barbee"
+      person_id: "92494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Blake"
+      performer: "Richard Carlson"
+      person_id: "92579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ballet"
+      performer: "Richard Reed"
+      person_id: "93077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Darrow"
+      performer: "Robert Ross"
+      person_id: "94755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fourth Assistant Director"
+      performer: "Robert Shanley"
+      person_id: "94798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sixth Assistant Director"
+      performer: "Roger Stearns"
+      person_id: "95466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Russian Consul"
+      performer: "Russel Protopoff"
+      person_id: "96918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cameraman"
+      performer: "Sandy Dietz"
+      person_id: "98537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ballet"
+      performer: "Savva Andreieff"
+      person_id: "98890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tata"
+      performer: "Tamara Toumanova"
+      person_id: "102996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Director"
+      performer: "Ted Gary"
+      person_id: "103207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ballet"
+      performer: "Thekla Horn"
+      person_id: "104006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Walter Cassel"
+      person_id: "108973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cameraman"
+      performer: "Walter Wagner"
+      person_id: "109352"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Donald J Walker"
+      person_id: "24283"
+    - department: "direction"
+      role: "choreographer"
+      name: "Carl Randall"
+      person_id: "14360"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "costume designer"
+      name: "John Hambleton"
+      person_id: "57643"
+    - department: "design"
+      role: "assistant to dwight deere wiman"
+      name: "Lina Abarbanell"
+      person_id: "67695"
+  producers:
+    - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+  crew:
+    - role: "stage manager"
+      name: "Andy Anderson"
+      person_id: "4854"
+    - role: "associate stage manager"
+      name: "Dave Weinstein"
+      person_id: "21458"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Stars in Your Eyes"
+  url: "https://en.wikipedia.org/wiki/Stars_in_Your_Eyes"
+  pageid: 28928397
+  match_score: 4
+  summary: "Stars in Your Eyes is a 1956 British musical film directed by Maurice Elvey and starring Nat Jackley, Pat Kirkwood and Bonar Colleano. It was written by Hubert Gregg and Talbot Rothwell from a story by Francis Miller."
+  plot: "As the world of vaudeville gradually loses its attraction, more and more entertainers are losing their jobs. In hopes of fixing their financial problems, a group of entertainers band together and buy a run-down theatre to attract customers by showcasing their various talents on the grand opening night. Along the way their show is threatened by a gang of crooks but the show finishes successfully with each entertainer given a happy ending."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Stars in Your Eyes
 
 *Original musical · opened 09 February 1939 at the Majestic Theatre (Broadway), New York*
+
+## Summary
+
+Stars in Your Eyes is a 1956 British musical film directed by Maurice Elvey and starring Nat Jackley, Pat Kirkwood and Bonar Colleano. It was written by Hubert Gregg and Talbot Rothwell from a story by Francis Miller.
 
 ## Run
 
@@ -34,8 +518,14 @@ sources:
 | Previewed from | — |
 | Closed | 1939-05-27 |
 | Performances | 127 |
-| Theatre | Majestic Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Majestic Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,7 +535,8 @@ sources:
 | Babe | Dawn Roland |
 | Bess | Mildred Natwick |
 | Bill | Jimmy Durante |
-| Cameraman | Sandy Dietz, Walter Wagner |
+| Cameraman | Walter Wagner |
+| Cameraman | Sandy Dietz |
 | Carpenter | David Morris |
 | Dancing Girl | Nora Kaye |
 | Darrow | Robert Ross |
@@ -54,14 +545,37 @@ sources:
 | Fifth Girl | Phyllis Roque |
 | Fourth Assistant Director | Robert Shanley |
 | French Consul | Dwight Godwin |
-| Gentleman of the Ballet | Anthony Albert, Basil Galahoff, George Kiddon, Jerome Robbins, Newcombe Rice, Paul Alvin, Richard Reed, Savva Andreieff |
+| Gentleman of the Ballet | George Kiddon |
+| Gentleman of the Ballet | Jerome Robbins |
+| Gentleman of the Ballet | Anthony Albert |
+| Gentleman of the Ballet | Newcombe Rice |
+| Gentleman of the Ballet | Basil Galahoff |
+| Gentleman of the Ballet | Paul Alvin |
+| Gentleman of the Ballet | Richard Reed |
+| Gentleman of the Ballet | Savva Andreieff |
 | German Consul | Ambrose Costello |
 | Italian Consul | Fernando Alonso |
 | Jeanette Adair | Ethel Merman |
 | John Blake | Richard Carlson |
-| Lady of the Ballet | Alicia Alonso, Audrey Reynolds, Frances Rands, Gail Grant, Jane Everett, Johanne Hoven, Margaret Vasilieff, Maria De Galanta, Maria Karniloff, Marion Haynes, Marjorie Johnstone, Mary Jane Williams, Olga Suarez, Peggy Conrad, Thekla Horn |
+| Lady of the Ballet | Thekla Horn |
+| Lady of the Ballet | Frances Rands |
+| Lady of the Ballet | Alicia Alonso |
+| Lady of the Ballet | Gail Grant |
+| Lady of the Ballet | Jane Everett |
+| Lady of the Ballet | Johanne Hoven |
+| Lady of the Ballet | Margaret Vasilieff |
+| Lady of the Ballet | Maria De Galanta |
+| Lady of the Ballet | Maria Karniloff |
+| Lady of the Ballet | Marion Haynes |
+| Lady of the Ballet | Marjorie Johnstone |
+| Lady of the Ballet | Mary Jane Williams |
+| Lady of the Ballet | Audrey Reynolds |
+| Lady of the Ballet | Olga Suarez |
+| Lady of the Ballet | Peggy Conrad |
 | Maid | Kathryn Mayfield |
-| Photographer | Davis Cunningham, Edward Kane, Walter Cassel |
+| Photographer | Walter Cassel |
+| Photographer | Davis Cunningham |
+| Photographer | Edward Kane |
 | Russian Consul | Russel Protopoff |
 | Script Girl | Gloria Clare |
 | Sixth Assistant Director | Roger Stearns |
@@ -72,7 +586,11 @@ sources:
 | Voice Coach | Mary Wickes |
 | Wilder | Clinton Sundberg |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -112,6 +630,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | associate stage manager | Dave Weinstein |
 | stage manager | Andy Anderson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -122,17 +644,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | JP McEvoy |
 | theatre owner / operator | Select Operating Corporation |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+As the world of vaudeville gradually loses its attraction, more and more entertainers are losing their jobs. In hopes of fixing their financial problems, a group of entertainers band together and buy a run-down theatre to attract customers by showcasing their various talents on the grand opening night. Along the way their show is threatened by a gang of crooks but the show finishes successfully with each entertainer given a happy ending.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Stars in Your Eyes](https://en.wikipedia.org/wiki/Stars_in_Your_Eyes) (CC BY-SA).

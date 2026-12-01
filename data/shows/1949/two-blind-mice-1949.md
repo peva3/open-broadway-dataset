@@ -1,30 +1,245 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321067"
 title: "Two Blind Mice"
 slug: "two-blind-mice-1949"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1949-03-02"
-closing_date: "1949-07-16"
-preview_date: null
-performances: 157
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1949-03-02"
+  closing: "1949-07-16"
+counts:
+  previews: null
+  performances: 157
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1949-03-02"
+      end: "1949-07-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Simon"
+      performer: "Alonzo Bosan"
+      person_id: "4012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensign Jamison"
+      performer: "Elliott Reid"
+      person_id: "30083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Kruger"
+      performer: "Frank Tweddell"
+      person_id: "36030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilbur F. Threadwaite"
+      performer: "Geoffrey Lumb"
+      person_id: "38209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mailman"
+      performer: "Howard Fischer"
+      person_id: "47406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Brenner"
+      performer: "Howard St John"
+      person_id: "47543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karen Norwood"
+      performer: "Jan Sterling"
+      person_id: "52432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Johnson"
+      performer: "Jane Hoffman"
+      person_id: "52617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Letitia Turnbull"
+      performer: "Laura Pierpont"
+      person_id: "64995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Crystal Hower"
+      performer: "Mabel Paige"
+      person_id: "71070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy Thurston"
+      performer: "Melvyn Douglas"
+      person_id: "78186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major John Groh"
+      performer: "Raymond Bramley"
+      person_id: "91677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Henry McGill"
+      performer: "Richard Kendrick"
+      person_id: "92874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Visitor"
+      performer: "Robert P Lieb"
+      person_id: "94631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commander Thomas Jellico"
+      performer: "Robert Pike"
+      person_id: "94669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant"
+      performer: "Robert Webber"
+      person_id: "94975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Murray"
+      performer: "Roland Wood"
+      person_id: "95529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Colonel Robbins"
+      performer: "Walter Brooke"
+      person_id: "108953"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Sam Spewack"
+      person_id: "98206"
+    - department: "design"
+      role: "scenic designer"
+      name: "Albert Johnson"
+      person_id: "2129"
+    - department: "design"
+      role: "costume designer"
+      name: "Natalie Barth Walker"
+      person_id: "83782"
+  producers:
+    - role: "producer"
+      name: "Harrison Woodhull"
+      person_id: "43695"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Two Blind Mice"
+  url: "https://en.wikipedia.org/wiki/Two_Blind_Mice"
+  pageid: 23656299
+  match_score: 9
+  summary: "Two Blind Mice was a 1949 comedy play by Samuel and Bella Spewack. The play ran on Broadway at the Cort Theatre for 157 performances, from March 2, 1949 to July 16, 1949, and thereafter had a lengthy provincial tour. The play starred Melvyn Douglas as Tommy Thurston, newspaper reporter and was produced by Archer King and Harrison Woodhull. The play was selected as one of the best plays of 1948-1949, with an excerpted version published in \"The Burns Mantle Best Plays of 1948-1949.\""
+  plot: "The plot revolves around the Office of Medicinal Herbs, a fictitious U.S. government bureau abolished by Congress four years before the setting of the play. Its two elderly officials have refused to accept the closing – they feel it is their lives' work – and they keep it running quietly. Deprived of funding, they make ends meet by renting out rooms and running a parking lot on the front lawn. To avoid problems with what remains of the government, they never answer the phone.\nThurston discovers the office and sets out to aid the workers. Through an elaborate series of practical jokes, he involves the Armed Forces and the State Department, eventually winning the day for the elderly ladies. In the process, he also wins back his former wife."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Two Blind Mice
 
 *Original play · opened 02 March 1949 at the Cort Theatre (Broadway), New York*
+
+## Summary
+
+Two Blind Mice was a 1949 comedy play by Samuel and Bella Spewack. The play ran on Broadway at the Cort Theatre for 157 performances, from March 2, 1949 to July 16, 1949, and thereafter had a lengthy provincial tour. The play starred Melvyn Douglas as Tommy Thurston, newspaper reporter and was produced by Archer King and Harrison Woodhull. The play was selected as one of the best plays of 1948-1949, with an excerpted version published in "The Burns Mantle Best Plays of 1948-1949."
 
 ## Run
 
@@ -34,8 +249,14 @@ sources:
 | Previewed from | — |
 | Closed | 1949-07-16 |
 | Performances | 157 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -60,7 +281,15 @@ sources:
 | Visitor | Robert P Lieb |
 | Wilbur F. Threadwaite | Geoffrey Lumb |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -81,24 +310,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Harrison Woodhull |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Sam Spewack |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The plot revolves around the Office of Medicinal Herbs, a fictitious U.S. government bureau abolished by Congress four years before the setting of the play. Its two elderly officials have refused to accept the closing – they feel it is their lives' work – and they keep it running quietly. Deprived of funding, they make ends meet by renting out rooms and running a parking lot on the front lawn. To avoid problems with what remains of the government, they never answer the phone.
+Thurston discovers the office and sets out to aid the workers. Through an elaborate series of practical jokes, he involves the Armed Forces and the State Department, eventually winning the day for the elderly ladies. In the process, he also wins back his former wife.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Two Blind Mice](https://en.wikipedia.org/wiki/Two_Blind_Mice) (CC BY-SA).

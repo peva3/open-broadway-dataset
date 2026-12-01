@@ -1,25 +1,223 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320806"
 title: "South Pacific"
 slug: "south-pacific-1943"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1943-12-29"
-closing_date: "1944-01-01"
-preview_date: null
-performances: 5
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1943-12-29"
+  closing: "1944-01-01"
+counts:
+  previews: null
+  performances: 5
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1943-12-29"
+      end: "1944-01-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sam Johnson"
+      performer: "Canada Lee"
+      person_id: "14113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Native Child"
+      performer: "Clyde Goines"
+      person_id: "19211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liliboi"
+      performer: "Danny Johnson"
+      person_id: "21180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Native Child"
+      performer: "Emanuel Gillard"
+      person_id: "30529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Luluai"
+      performer: "Frank Wilson"
+      person_id: "36095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Native"
+      performer: "George Fisher"
+      person_id: "38721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Native Child"
+      performer: "Gloria Robinson"
+      person_id: "41128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Native"
+      performer: "Gordon Heath"
+      person_id: "41292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Native Child"
+      performer: "James Reason"
+      person_id: "52075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Japanese Voice"
+      performer: "Kaie Deei"
+      person_id: "61694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Native Child"
+      performer: "Ledia Rosa"
+      person_id: "65542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. John"
+      performer: "Louis Sharp"
+      person_id: "69263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Native"
+      performer: "Ruby Dee"
+      person_id: "96720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daniel"
+      performer: "Rudolph Whitaker"
+      person_id: "96809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Dunlap"
+      performer: "Wendell K Phillips"
+      person_id: "109671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth"
+      performer: "Wini Johnson"
+      person_id: "111929"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Paul Bowles"
+      person_id: "87470"
+    - department: "music"
+      role: "choral director"
+      name: "\"iii\" Robert Shaw"
+      person_id: "94805"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Lee Strasberg"
+      person_id: "65741"
+    - department: "design"
+      role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+  producers:
+    - role: "producer"
+      name: "David Lowe"
+      person_id: "22009"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # South Pacific
@@ -34,8 +232,14 @@ sources:
 | Previewed from | — |
 | Closed | 1944-01-01 |
 | Performances | 5 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,13 +250,23 @@ sources:
 | Dr. John | Louis Sharp |
 | Japanese Voice | Kaie Deei |
 | Liliboi | Danny Johnson |
-| Native | George Fisher, Gordon Heath, Ruby Dee |
-| Native Child | Clyde Goines, Emanuel Gillard, Gloria Robinson, James Reason, Ledia Rosa |
+| Native | George Fisher |
+| Native | Gordon Heath |
+| Native | Ruby Dee |
+| Native Child | Clyde Goines |
+| Native Child | Emanuel Gillard |
+| Native Child | Gloria Robinson |
+| Native Child | James Reason |
+| Native Child | Ledia Rosa |
 | Ruth | Wini Johnson |
 | Sam Johnson | Canada Lee |
 | The Luluai | Frank Wilson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -79,6 +293,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | David Lowe |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -86,18 +308,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Howard Rigsby |
 | production supervisor | W Horace Schmidlapp |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

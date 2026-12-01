@@ -1,31 +1,245 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2484"
 title: "Park Avenue"
 slug: "park-avenue-1946"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1946-11-04"
-closing_date: "1947-01-04"
-preview_date: null
-performances: 72
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Colonial Theatre"
-  city: "Boston"
-  id: "5567"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1946-11-04"
+  closing: "1947-01-04"
+counts:
+  previews: null
+  performances: 72
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Colonial Theatre"
+        city: "Boston"
+        start: "1946-11-04"
+        end: "1947-01-04"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Arthur Margetson"
+      person_id: "7170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carlton"
+      performer: "Byron Russell"
+      person_id: "13654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reggie Fox"
+      performer: "Charles Purcell"
+      person_id: "16861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Meachem"
+      performer: "David Wayne"
+      person_id: "22407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Laura Woods"
+      performer: "Dorothy Bird"
+      person_id: "24881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ted Woods"
+      performer: "Harold Mattox"
+      person_id: "43363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joan Mann"
+      person_id: "55969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Sybil Bennett"
+      performer: "Leonora Corbett"
+      person_id: "66519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Elsa Crowell"
+      performer: "Martha Errolle"
+      person_id: "75075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madge Bennett"
+      performer: "Martha Stewart"
+      person_id: "75165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mary Wickes"
+      person_id: "76337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ned Scott"
+      performer: "Ray McDonald"
+      person_id: "91578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Raymond Walburn"
+      person_id: "91818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Chisholm"
+      person_id: "93877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ruth Matteson"
+      person_id: "97306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carole Benswanger"
+      performer: "Virginia Gordon"
+      person_id: "107883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Meredith"
+      performer: "William Skipper"
+      person_id: "111509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freddie Coleman"
+      performer: "Wilson Smith"
+      person_id: "111897"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Charles Sanford"
+      person_id: "16946"
+    - department: "direction"
+      role: "director (staging)"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "design"
+      role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Park Avenue (musical)"
+  url: "https://en.wikipedia.org/wiki/Park_Avenue_%28musical%29"
+  pageid: 22324288
+  match_score: 11
+  summary: "Park Avenue is a musical with a book by George S. Kaufman and Nunnally Johnson, music by Arthur Schwartz and lyrics by Ira Gershwin. It was produced by Max Gordon with costumes by Tina Leser.  The plot focused on the many divorces and marriages of the rich and \"black tie\" set. The production performed poorly and was Gershwin's last work for Broadway."
+  plot: "The preparations for the wedding of young lovers Madge Bennett and Ned Scott are proceeding at the Long Island summer home of her mother Sybil and her 4th husband Ogden. The guests are the rich habitués of Park Avenue, who divorce and remarry so often that their lawyer, Mr. Meachem, becomes confused as to who is married to whom. Between husbands, the women discuss what to do with their time (\"Don't Be A Woman if You Can\"), listing their choices over clothing and nail polish.  Mrs. Bennett and Mr. Meachem praise the \"divorce capitol\", \"Sweet Nevada\", as they waltz.  Madge and Ned see the crumbled marriages around them and decide to call off their wedding plans (\"Goodbye to All That\")."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Park Avenue
 
 *Original musical · opened 04 November 1946 at the Colonial Theatre, Boston*
+
+## Summary
+
+Park Avenue is a musical with a book by George S. Kaufman and Nunnally Johnson, music by Arthur Schwartz and lyrics by Ira Gershwin. It was produced by Max Gordon with costumes by Tina Leser.  The plot focused on the many divorces and marriages of the rich and "black tie" set. The production performed poorly and was Gershwin's last work for Broadway.
 
 ## Run
 
@@ -35,8 +249,18 @@ sources:
 | Previewed from | — |
 | Closed | 1947-01-04 |
 | Performances | 72 |
-| Theatre | Colonial Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Colonial Theatre | Boston | 1946-11-04 | 1947-01-04 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -52,11 +276,20 @@ sources:
 | Mrs. Laura Woods | Dorothy Bird |
 | Mrs. Sybil Bennett | Leonora Corbett |
 | Ned Scott | Ray McDonald |
-| Performer | Arthur Margetson, Joan Mann, Mary Wickes, Raymond Walburn, Robert Chisholm, Ruth Matteson |
+| Performer | Joan Mann |
+| Performer | Arthur Margetson |
+| Performer | Mary Wickes |
+| Performer | Raymond Walburn |
+| Performer | Robert Chisholm |
+| Performer | Ruth Matteson |
 | Reggie Fox | Charles Purcell |
 | Ted Woods | Harold Mattox |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -76,25 +309,55 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Donald Oenslager |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | production supervisor | Arnold Saint Subber |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The preparations for the wedding of young lovers Madge Bennett and Ned Scott are proceeding at the Long Island summer home of her mother Sybil and her 4th husband Ogden. The guests are the rich habitués of Park Avenue, who divorce and remarry so often that their lawyer, Mr. Meachem, becomes confused as to who is married to whom. Between husbands, the women discuss what to do with their time ("Don't Be A Woman if You Can"), listing their choices over clothing and nail polish.  Mrs. Bennett and Mr. Meachem praise the "divorce capitol", "Sweet Nevada", as they waltz.  Madge and Ned see the crumbled marriages around them and decide to call off their wedding plans ("Goodbye to All That").
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Listed theatre is in Boston, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Park Avenue (musical)](https://en.wikipedia.org/wiki/Park_Avenue_%28musical%29) (CC BY-SA).

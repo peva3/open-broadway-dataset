@@ -1,30 +1,160 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323119"
 title: "The Owl and the Pussycat"
 slug: "the-owl-and-the-pussycat-1964"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1964-11-18"
-closing_date: "1965-11-27"
-preview_date: "1964-11-12"
-performances: 427
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "ANTA Washington Square Theatre"
-  city: "New York"
-  id: "5387"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "1964-11-12"
+  opening: "1964-11-18"
+  closing: "1965-11-27"
+counts:
+  previews: null
+  performances: 427
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "ANTA Washington Square Theatre"
+      city: "New York"
+      start: "1964-11-18"
+      end: "1965-11-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "F. Sherman"
+      performer: "Alan Alda"
+      person_id: "1743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doris W."
+      performer: "Diana Sands"
+      person_id: "23316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "F. Sherman"
+      performer: "Robert Moore"
+      person_id: "94564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doris W."
+      performer: "Rose Gregorio"
+      person_id: "96120"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger"
+      name: "Mark L Productions"
+      person_id: "74693"
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Mark Lawrence"
+      person_id: "74701"
+    - department: "direction"
+      role: "director"
+      name: "Arthur Storch"
+      person_id: "7327"
+    - department: "design"
+      role: "costume designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "associate designer"
+      name: "Paul Trautvetter"
+      person_id: "88050"
+  producers:
+    - role: "producer"
+      name: "Philip Rose"
+      person_id: "89832"
+  crew:
+    - role: "production stage manager"
+      name: "Leonard Auerbach"
+      person_id: "66337"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Owl and the Pussycat (film)"
+  url: "https://en.wikipedia.org/wiki/The_Owl_and_the_Pussycat_%28film%29"
+  pageid: 5996977
+  match_score: 7
+  summary: "The Owl and the Pussycat is a 1970 American romantic comedy film directed by Herbert Ross from a screenplay by Buck Henry, based on the 1964 play of the same name by Bill Manhoff. The film follows Doris (Barbra Streisand), a somewhat uneducated actress, model, and part-time sex worker who moves in temporarily with her neighbor Felix (George Segal), an intellectual aspiring writer. Despite their many obvious differences, the two begin to admire each other over time. Comedian and actor Robert Klein appears in a supporting role."
+  plot: "Felix Sherman, a meek book clerk and aspiring novelist, struggles to maintain peace and quiet in his walkup New York City apartment. When he reports to his landlord that his brash, uneducated neighbor Doris is working as a prostitute, she is suddenly evicted. Doris immediately confronts Felix in the middle of the night. Felix, who had not intended for Doris to be evicted, reluctantly allows her to stay at his apartment temporarily.\nLater that same night, Doris dares Felix to disrobe, to which she reacts with a laughing fit that gives her a furious case of the hiccups. She asks Felix to scare her so that she stop hiccuping. He obliges, dressing up in a skeleton Halloween costume and jumping at her suddenly. She instinctively acts in self-defense, and the noise of their scuffle causes the landlord (and several neighbors) to barge in and evict both.\nIn the middle of the night, Felix and Doris relocate to the apartment of Felix's friend and co-worker, Barney. The two very different personalities continue to clash throughout the night as Felix tries in vain to maintain his routine and to try to get some sleep. The TV-loving Doris becomes upset after Felix reads her an excerpt from his novel, which she vehemently dislikes, and the noise from their argument causes Barney and his girlfriend to leave. Nevertheless, as Felix and Doris get to know each other better, discussing topics such as Doris' various stage names, they grow to like each other and they have sex. However, in the morning, their fighting resumes and Doris leaves in anger.\nFelix and Doris return to their separate lives and both struggle in their careers. Felix passes a theater showing an adult film starring Doris and decides to watch it out of curiosity. He becomes uncomfortable and leaves midway through the film. Now a week after Doris had left, one of Doris' friends, Eleanor, goes to the bookstore where Felix works and mistakenly confronts Barney instead of him. Eleanor then tells Felix that Doris is at a cafe, where Felix goes to meet her. They two walk around the city near Lincoln Center, now clearly drawn to each other and Felix is impressed by how Doris has been working on expanding her vocabulary. However, their night is interrupted when they have to run away from a group of violent youths.\nThey then go to an upscale townhouse where Felix is staying, and discovers more details about Doris' past that make him uncomfortable, while Doris discovers that Felix is actually engaged to be married. When Felix is feverish, Doris puts him in bed and tells him that she is planning to move to Los Angeles and that she has thought about the excerpt from his novel that he had read to her before and now really likes it. He kisses her and they have sex again. They then get stoned and continue to bond. Suddenly, Felix's fiancée and her parents return and discover Felix and Doris both stoned in the bathtub.\nKicked out of the townhouse and no longer high, Doris and a frustrated Felix, carrying his typewriter, walk together in Central Park that morning. They start to argue and Felix cruelly ridicules Doris on top of Cedar Hill. She starts to cry and a regretful Felix kisses her hand before she smacks him. Felix admits to her that his actual name is Fred and he tosses his typewriter down the hill. Doris reveals that her full name is Doris Wilgus. Without any pretensions between each other, they walk away together as a happy couple."
+  awards_text: "Barbra Streisand received a nomination for the Golden Globe Award for Best Actress – Motion Picture Musical or Comedy, her 3rd in this category. She also ranked 2nd place in Laurel Award for Best Comedy Performance, Female. George Segal also ranked 2nd place in National Society of Film Critics Award for Best Actor. Buck Henry was also nominated for Writers Guild of America Award for Best Comedy Adapted from Another Medium."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Owl and the Pussycat
 
 *Original play · opened 18 November 1964 at the ANTA Washington Square Theatre, New York*
+
+## Summary
+
+The Owl and the Pussycat is a 1970 American romantic comedy film directed by Herbert Ross from a screenplay by Buck Henry, based on the 1964 play of the same name by Bill Manhoff. The film follows Doris (Barbra Streisand), a somewhat uneducated actress, model, and part-time sex worker who moves in temporarily with her neighbor Felix (George Segal), an intellectual aspiring writer. Despite their many obvious differences, the two begin to admire each other over time. Comedian and actor Robert Klein appears in a supporting role.
 
 ## Run
 
@@ -34,17 +164,29 @@ sources:
 | Previewed from | 1964-11-12 |
 | Closed | 1965-11-27 |
 | Performances | 427 |
-| Theatre | ANTA Washington Square Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | ANTA Washington Square Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Doris W. | Diana Sands, Rose Gregorio |
-| F. Sherman | Alan Alda, Robert Moore |
+| Doris W. | Diana Sands |
+| Doris W. | Rose Gregorio |
+| F. Sherman | Alan Alda |
+| F. Sherman | Robert Moore |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -82,6 +224,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Leonard Auerbach |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -89,16 +235,38 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Bill Manhoff |
 | theatre owner / operator | Inc. Anta |
 
-## Data gaps
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Felix Sherman, a meek book clerk and aspiring novelist, struggles to maintain peace and quiet in his walkup New York City apartment. When he reports to his landlord that his brash, uneducated neighbor Doris is working as a prostitute, she is suddenly evicted. Doris immediately confronts Felix in the middle of the night. Felix, who had not intended for Doris to be evicted, reluctantly allows her to stay at his apartment temporarily.
+Later that same night, Doris dares Felix to disrobe, to which she reacts with a laughing fit that gives her a furious case of the hiccups. She asks Felix to scare her so that she stop hiccuping. He obliges, dressing up in a skeleton Halloween costume and jumping at her suddenly. She instinctively acts in self-defense, and the noise of their scuffle causes the landlord (and several neighbors) to barge in and evict both.
+In the middle of the night, Felix and Doris relocate to the apartment of Felix's friend and co-worker, Barney. The two very different personalities continue to clash throughout the night as Felix tries in vain to maintain his routine and to try to get some sleep. The TV-loving Doris becomes upset after Felix reads her an excerpt from his novel, which she vehemently dislikes, and the noise from their argument causes Barney and his girlfriend to leave. Nevertheless, as Felix and Doris get to know each other better, discussing topics such as Doris' various stage names, they grow to like each other and they have sex. However, in the morning, their fighting resumes and Doris leaves in anger.
+Felix and Doris return to their separate lives and both struggle in their careers. Felix passes a theater showing an adult film starring Doris and decides to watch it out of curiosity. He becomes uncomfortable and leaves midway through the film. Now a week after Doris had left, one of Doris' friends, Eleanor, goes to the bookstore where Felix works and mistakenly confronts Barney instead of him. Eleanor then tells Felix that Doris is at a cafe, where Felix goes to meet her. They two walk around the city near Lincoln Center, now clearly drawn to each other and Felix is impressed by how Doris has been working on expanding her vocabulary. However, their night is interrupted when they have to run away from a group of violent youths.
+They then go to an upscale townhouse where Felix is staying, and discovers more details about Doris' past that make him uncomfortable, while Doris discovers that Felix is actually engaged to be married. When Felix is feverish, Doris puts him in bed and tells him that she is planning to move to Los Angeles and that she has thought about the excerpt from his novel that he had read to her before and now really likes it. He kisses her and they have sex again. They then get stoned and continue to bond. Suddenly, Felix's fiancée and her parents return and discover Felix and Doris both stoned in the bathtub.
+Kicked out of the townhouse and no longer high, Doris and a frustrated Felix, carrying his typewriter, walk together in Central Park that morning. They start to argue and Felix cruelly ridicules Doris on top of Cedar Hill. She starts to cry and a regretful Felix kisses her hand before she smacks him. Felix admits to her that his actual name is Fred and he tosses his typewriter down the hill. Doris reveals that her full name is Doris Wilgus. Without any pretensions between each other, they walk away together as a happy couple.
+
+## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Owl and the Pussycat (film)](https://en.wikipedia.org/wiki/The_Owl_and_the_Pussycat_%28film%29) (CC BY-SA).

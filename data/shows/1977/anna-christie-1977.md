@@ -1,30 +1,219 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323585"
 title: "Anna Christie"
 slug: "anna-christie-1977"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1977-04-14"
-closing_date: "1977-07-30"
-preview_date: null
-performances: 124
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Imperial Theatre"
-  city: "New York"
-  id: "5042"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1977-04-14"
+  closing: "1977-07-30"
+counts:
+  previews: null
+  performances: 124
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Imperial Theatre (Broadway)"
+      city: "New York"
+      start: "1977-04-14"
+      end: "1977-07-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "A Longshoreman"
+      performer: "Alan Coleridge"
+      person_id: "1787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Longshoreman"
+      performer: "Edwin J McDonough"
+      person_id: "28512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marthy Owen"
+      performer: "Elsa Raven"
+      person_id: "30262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Postman"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mat Burke"
+      performer: "John Lithgow"
+      person_id: "57989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Ken Harrison"
+      person_id: "63161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Christopherson"
+      performer: "Liv Ullmann"
+      person_id: "68117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marthy Owen"
+      performer: "Mary McCarty"
+      person_id: "76080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny-the-Priest"
+      performer: "Richard Hamilton"
+      person_id: "92792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chris Christopherson"
+      performer: "Robert Donley"
+      person_id: "93992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Vic Polizos"
+      person_id: "107078"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Ben Levit"
+      person_id: "9242"
+    - department: "direction"
+      role: "director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "make-up designer"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "poster designer"
+      name: "Jim McMullan"
+      person_id: "55517"
+  producers:
+    - role: "producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "producer (by arrangement with)"
+      name: "Edward L Schuman"
+      person_id: "28056"
+    - role: "producer (co-producer)"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+  crew:
+    - role: "stage manager"
+      name: "Alan Coleridge"
+      person_id: "1787"
+    - role: "production stage manager"
+      name: "George Martin"
+      person_id: "39096"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Anna Christie"
+  url: "https://en.wikipedia.org/wiki/Anna_Christie"
+  pageid: 175032
+  match_score: 7
+  summary: "Anna Christie is a play in four acts by Eugene O'Neill. It made its Broadway debut at the Vanderbilt Theatre on November 2, 1921. O'Neill received the 1922 Pulitzer Prize for Drama for this work. According to historian Paul Avrich, the character of Anna Christie was based on Christine Ell, an anarchist cook in Greenwich Village, who was the lover of Edward Mylius, a Belgian-born radical living in England who libeled the British king George V."
+  plot: "Anna Christie is the story of a former prostitute who falls in love, but runs into difficulty in turning her life around."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Anna Christie
 
 *Revival play · opened 14 April 1977 at the Imperial Theatre (Broadway), New York*
+
+## Summary
+
+Anna Christie is a play in four acts by Eugene O'Neill. It made its Broadway debut at the Vanderbilt Theatre on November 2, 1921. O'Neill received the 1922 Pulitzer Prize for Drama for this work. According to historian Paul Avrich, the character of Anna Christie was based on Christine Ell, an anarchist cook in Greenwich Village, who was the lover of Edward Mylius, a Belgian-born radical living in England who libeled the British king George V.
 
 ## Run
 
@@ -34,23 +223,40 @@ sources:
 | Previewed from | — |
 | Closed | 1977-07-30 |
 | Performances | 124 |
-| Theatre | Imperial Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Imperial Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| A Longshoreman | Alan Coleridge, Edwin J McDonough |
+| A Longshoreman | Alan Coleridge |
+| A Longshoreman | Edwin J McDonough |
 | A Postman | Jack Davidson |
 | Anna Christopherson | Liv Ullmann |
 | Chris Christopherson | Robert Donley |
 | Johnny-the-Priest | Richard Hamilton |
-| Marthy Owen | Elsa Raven, Mary McCarty |
+| Marthy Owen | Elsa Raven |
+| Marthy Owen | Mary McCarty |
 | Mat Burke | John Lithgow |
-| Sailor | Ken Harrison, Vic Polizos |
+| Sailor | Vic Polizos |
+| Sailor | Ken Harrison |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -88,6 +294,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | George Martin |
 | stage manager | Alan Coleridge |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -99,17 +309,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Anna Christie is the story of a former prostitute who falls in love, but runs into difficulty in turning her life around.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Anna Christie](https://en.wikipedia.org/wiki/Anna_Christie) (CC BY-SA).

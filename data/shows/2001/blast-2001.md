@@ -1,30 +1,706 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3563"
 title: "Blast!"
 slug: "blast-2001"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "2001-04-17"
-closing_date: "2001-09-23"
-preview_date: null
-performances: 180
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2001-04-17"
+  closing: "2001-09-23"
+counts:
+  previews: null
+  performances: 180
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "2001-04-17"
+      end: "2001-09-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "\"Otto\" Alan Compton"
+      person_id: "1740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Andrew James Toth"
+      person_id: "4725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Andrew Schnieders"
+      person_id: "4793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Andy Smart"
+      person_id: "4906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Anthony F Leps"
+      person_id: "6166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Benjamin Raymond Handel"
+      person_id: "9438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Benjamin Taber Griffin"
+      person_id: "9448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Benjamin W Harloff"
+      person_id: "9455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bradley Kerr Green"
+      person_id: "12614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Brandon J Epperson"
+      person_id: "12656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Brian Mayle"
+      person_id: "12909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bryan Anthony Sutton"
+      person_id: "13288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Casey Marshall Gooding"
+      person_id: "15242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Chris Rasmussen"
+      person_id: "17762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Christopher Eric Rutt"
+      person_id: "18064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Christopher J Schletter"
+      person_id: "18097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Darren M Hazlett"
+      person_id: "21329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dave Millen"
+      person_id: "21430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "David Nash"
+      person_id: "22093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dayne Delahoussaye"
+      person_id: "22508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Douglas Raines"
+      person_id: "25736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Freddy Hernandez Jr."
+      person_id: "36769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "George Hester"
+      person_id: "38890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Greg Seale"
+      person_id: "41909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "J Derek Gipson"
+      person_id: "49363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jack Mansager"
+      person_id: "50462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jamie L Roscoe"
+      person_id: "52351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jean Marie Mallicoat"
+      person_id: "53649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jeffrey A Queen"
+      person_id: "54265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jennifer Ross"
+      person_id: "54596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jeremiah Todd Huber"
+      person_id: "54708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jesus Cantu Jr."
+      person_id: "55320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jim Moore"
+      person_id: "55520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "\"ii\" Jim Moore"
+      person_id: "55522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jodina Rosario Carey"
+      person_id: "56200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joe Haworth"
+      person_id: "56341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Elrod"
+      person_id: "57387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jonathan Schwartz"
+      person_id: "59193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joni Paige Viertel"
+      person_id: "59232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joseph J Reinhart"
+      person_id: "59690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Karen Duggan"
+      person_id: "61773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kenneth Frisby"
+      person_id: "63342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kimberly Beth Baron"
+      person_id: "63841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kristin Whiting"
+      person_id: "64170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mark Burroughs"
+      person_id: "74595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Martin A Hughes"
+      person_id: "75203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Matthew A Banks"
+      person_id: "76651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Naoki Ishikawa"
+      person_id: "83657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nicholas E Angelis"
+      person_id: "84561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rachel J Anderson"
+      person_id: "90850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Radiah Y Stewart"
+      person_id: "90897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ray Linkous"
+      person_id: "91567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Carmical"
+      person_id: "93854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sanford R Jones"
+      person_id: "98577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sean Terrell"
+      person_id: "99175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Stacy J Johnson"
+      person_id: "100765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tim Heasley"
+      person_id: "104952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Trevor Lee Gooch"
+      person_id: "106143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Trey Alligood III"
+      person_id: "106150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Trey Alligood III"
+      person_id: "106151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Wesley Bullock"
+      person_id: "109743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Westley Morehead"
+      person_id: "109773"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "James Prime"
+      person_id: "52036"
+    - department: "direction"
+      role: "choreographer"
+      name: "Jonathan Vanderkolff"
+      person_id: "59212"
+    - department: "design"
+      role: "lighting designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "scenic designer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "sound designer"
+      name: "Tom Morse"
+      person_id: "105525"
+  producers:
+    - role: "executive producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Cook Group Incorporated"
+      person_id: "19662"
+    - role: "associate producer"
+      name: "Donnie Vandoren"
+      person_id: "24500"
+  crew:
+    - role: "stage manager"
+      name: "Victor Lukas"
+      person_id: "107201"
+    - role: "production stage manager"
+      name: "William Coiner"
+      person_id: "110402"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2001-04-08"
+  last_week: "2001-09-23"
+  weeks: 25
+  total_gross: 8169127
+  total_attendance: 203655
+  total_performances: 180
+  average_ticket: 40.11
+  average_capacity_pct: 62.0
+  best_week: "2001-05-27"
+  best_week_gross: 424603
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2001-04-08"
+      gross: 174610
+      attendance: 4699
+      capacity_pct: 56.01
+      performances: 0
+    - week: "2001-04-15"
+      gross: 376313
+      attendance: 10006
+      capacity_pct: 74.54
+      performances: 0
+    - week: "2001-04-22"
+      gross: 415214
+      attendance: 10129
+      capacity_pct: 75.45
+      performances: 8
+    - week: "2001-04-29"
+      gross: 375798
+      attendance: 8978
+      capacity_pct: 66.88
+      performances: 8
+    - week: "2001-05-06"
+      gross: 295794
+      attendance: 6140
+      capacity_pct: 45.74
+      performances: 8
+    - week: "2001-05-13"
+      gross: 292635
+      attendance: 6682
+      capacity_pct: 49.78
+      performances: 8
+    - week: "2001-05-20"
+      gross: 380529
+      attendance: 8725
+      capacity_pct: 65.0
+      performances: 8
+    - week: "2001-05-27"
+      gross: 424603
+      attendance: 10214
+      capacity_pct: 76.09
+      performances: 8
+    - week: "2001-06-03"
+      gross: 410011
+      attendance: 10246
+      capacity_pct: 76.33
+      performances: 8
+    - week: "2001-06-10"
+      gross: 408078
+      attendance: 10212
+      capacity_pct: 76.07
+      performances: 8
+    - week: "2001-06-17"
+      gross: 280014
+      attendance: 6865
+      capacity_pct: 51.14
+      performances: 8
+    - week: "2001-06-24"
+      gross: 306008
+      attendance: 7831
+      capacity_pct: 58.34
+      performances: 8
+    - week: "2001-07-01"
+      gross: 298461
+      attendance: 7880
+      capacity_pct: 58.7
+      performances: 8
+    - week: "2001-07-08"
+      gross: 293141
+      attendance: 7637
+      capacity_pct: 56.89
+      performances: 8
+    - week: "2001-07-15"
+      gross: 331271
+      attendance: 8926
+      capacity_pct: 66.49
+      performances: 8
+    - week: "2001-07-22"
+      gross: 328406
+      attendance: 8759
+      capacity_pct: 65.25
+      performances: 8
+    - week: "2001-07-29"
+      gross: 363682
+      attendance: 9417
+      capacity_pct: 70.15
+      performances: 8
+    - week: "2001-08-05"
+      gross: 351495
+      attendance: 8505
+      capacity_pct: 63.36
+      performances: 8
+    - week: "2001-08-12"
+      gross: 371241
+      attendance: 9015
+      capacity_pct: 67.16
+      performances: 8
+    - week: "2001-08-19"
+      gross: 381143
+      attendance: 9586
+      capacity_pct: 71.41
+      performances: 8
+    - week: "2001-08-26"
+      gross: 382411
+      attendance: 9464
+      capacity_pct: 70.5
+      performances: 8
+    - week: "2001-09-02"
+      gross: 391278
+      attendance: 9770
+      capacity_pct: 72.78
+      performances: 8
+    - week: "2001-09-09"
+      gross: 232820
+      attendance: 5897
+      capacity_pct: 43.93
+      performances: 8
+    - week: "2001-09-16"
+      gross: 52433
+      attendance: 1757
+      capacity_pct: 26.18
+      performances: 4
+    - week: "2001-09-23"
+      gross: 251738
+      attendance: 6315
+      capacity_pct: 47.04
+      performances: 8
+wikipedia:
+  title: "Blast! (musical)"
+  url: "https://en.wikipedia.org/wiki/Blast%21_%28musical%29"
+  pageid: 2911323
+  match_score: 11
+  summary: "Blast! is a Broadway production created by James Mason for Cook Group Incorporated, the director and organization formerly operating the Star of Indiana Drum and Bugle Corps. \nIt was the 2001 winner of the Tony Award for Best Special Theatrical Event, and simultaneously received an Emmy Award nomination for and won the 2001 Primetime Emmy Award for Outstanding Choreography.\nBlast!'s instrumentation is exclusively brass and percussion, a nod to the show's roots in the drum and bugle corps activity. Blast!'s performers use trumpets, flugelhorns, mellophones, baritone horns, tubas, and a full complement of percussion instruments including snare drums, tenor drums, bass drums, xylophones, vibraphones, marimbas, timpani, and other standard percussion equipment. In addition, Blast! adds instruments not normally found in drum corps, such as French horns, concert euphoniums, trombones (including one on a unicycle during \"Gee, Officer Krupke\") and bass trombones, didgeridoos and synthesizers. \nBlast! II Shockwave was written to include woodwind instruments, such as flute and saxophone. Accompanying the wind and percussion is the Visual Ensemble (or VE), a group of dancers who manipulate a …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Blast!
 
 *Original revue · opened 17 April 2001 at the Broadway Theatre (Broadway), New York*
+
+## Summary
+
+Blast! is a Broadway production created by James Mason for Cook Group Incorporated, the director and organization formerly operating the Star of Indiana Drum and Bugle Corps. 
+It was the 2001 winner of the Tony Award for Best Special Theatrical Event, and simultaneously received an Emmy Award nomination for and won the 2001 Primetime Emmy Award for Outstanding Choreography.
+Blast!'s instrumentation is exclusively brass and percussion, a nod to the show's roots in the drum and bugle corps activity. Blast!'s performers use trumpets, flugelhorns, mellophones, baritone horns, tubas, and a full complement of percussion instruments including snare drums, tenor drums, bass drums, xylophones, vibraphones, marimbas, timpani, and other standard percussion equipment. In addition, Blast! adds instruments not normally found in drum corps, such as French horns, concert euphoniums, trombones (including one on a unicycle during "Gee, Officer Krupke") and bass trombones, didgeridoos and synthesizers. 
+Blast! II Shockwave was written to include woodwind instruments, such as flute and saxophone. Accompanying the wind and percussion is the Visual Ensemble (or VE), a group of dancers who manipulate a …
 
 ## Run
 
@@ -34,16 +710,87 @@ sources:
 | Previewed from | — |
 | Closed | 2001-09-23 |
 | Performances | 180 |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | "Otto" Alan Compton, "ii" Jim Moore, Andrew James Toth, Andrew Schnieders, Andy Smart, Anthony F Leps, Benjamin Raymond Handel, Benjamin Taber Griffin, Benjamin W Harloff, Bradley Kerr Green, Brandon J Epperson, Brian Mayle, Bryan Anthony Sutton, Casey Marshall Gooding, Chris Rasmussen, Christopher Eric Rutt, Christopher J Schletter, Darren M Hazlett, Dave Millen, David Nash, Dayne Delahoussaye, Douglas Raines, Freddy Hernandez Jr., George Hester, Greg Seale, J Derek Gipson, Jack Mansager, Jamie L Roscoe, Jean Marie Mallicoat, Jeffrey A Queen, Jennifer Ross, Jeremiah Todd Huber, Jesus Cantu Jr., Jim Moore, Jodina Rosario Carey, Joe Haworth, John Elrod, Jonathan Schwartz, Joni Paige Viertel, Joseph J Reinhart, Karen Duggan, Kenneth Frisby, Kimberly Beth Baron, Kristin Whiting, Mark Burroughs, Martin A Hughes, Matthew A Banks, Naoki Ishikawa, Nicholas E Angelis, Rachel J Anderson, Radiah Y Stewart, Ray Linkous, Robert Carmical, Sanford R Jones, Sean Terrell, Stacy J Johnson, Tim Heasley, Trevor Lee Gooch, Trey Alligood III, Trey Alligood III, Wesley Bullock, Westley Morehead |
+| Performer | Stacy J Johnson |
+| Performer | Tim Heasley |
+| Performer | Trevor Lee Gooch |
+| Performer | Trey Alligood III |
+| Performer | Trey Alligood III |
+| Performer | Wesley Bullock |
+| Performer | Westley Morehead |
+| Performer | Bradley Kerr Green |
+| Performer | Brandon J Epperson |
+| Performer | Brian Mayle |
+| Performer | Bryan Anthony Sutton |
+| Performer | Casey Marshall Gooding |
+| Performer | "Otto" Alan Compton |
+| Performer | Chris Rasmussen |
+| Performer | Christopher Eric Rutt |
+| Performer | Christopher J Schletter |
+| Performer | Darren M Hazlett |
+| Performer | Dave Millen |
+| Performer | David Nash |
+| Performer | Dayne Delahoussaye |
+| Performer | Douglas Raines |
+| Performer | Freddy Hernandez Jr. |
+| Performer | George Hester |
+| Performer | Greg Seale |
+| Performer | Andrew James Toth |
+| Performer | Andrew Schnieders |
+| Performer | Andy Smart |
+| Performer | J Derek Gipson |
+| Performer | Jack Mansager |
+| Performer | Jamie L Roscoe |
+| Performer | Jean Marie Mallicoat |
+| Performer | Jeffrey A Queen |
+| Performer | Jennifer Ross |
+| Performer | Jeremiah Todd Huber |
+| Performer | Jesus Cantu Jr. |
+| Performer | Jim Moore |
+| Performer | "ii" Jim Moore |
+| Performer | Jodina Rosario Carey |
+| Performer | Joe Haworth |
+| Performer | John Elrod |
+| Performer | Jonathan Schwartz |
+| Performer | Joni Paige Viertel |
+| Performer | Joseph J Reinhart |
+| Performer | Anthony F Leps |
+| Performer | Karen Duggan |
+| Performer | Kenneth Frisby |
+| Performer | Kimberly Beth Baron |
+| Performer | Kristin Whiting |
+| Performer | Mark Burroughs |
+| Performer | Martin A Hughes |
+| Performer | Matthew A Banks |
+| Performer | Naoki Ishikawa |
+| Performer | Nicholas E Angelis |
+| Performer | Rachel J Anderson |
+| Performer | Radiah Y Stewart |
+| Performer | Ray Linkous |
+| Performer | Robert Carmical |
+| Performer | Benjamin Raymond Handel |
+| Performer | Benjamin Taber Griffin |
+| Performer | Benjamin W Harloff |
+| Performer | Sanford R Jones |
+| Performer | Sean Terrell |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -87,6 +834,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | William Coiner |
 | stage manager | Victor Lukas |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -94,17 +845,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 25 |
+| First report | 2001-04-08 |
+| Last report | 2001-09-23 |
+| Total gross | $8,169,127 |
+| Paid attendance | 203,655 |
+| Reported performances | 180 |
+| Average ticket | $40.11 |
+| Average capacity | 62.0% |
+| Best week | 2001-05-27 · $424,603 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Blast! (musical)](https://en.wikipedia.org/wiki/Blast%21_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

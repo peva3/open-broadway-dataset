@@ -1,30 +1,569 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4892"
 title: "Grand Hotel"
 slug: "grand-hotel-1989"
+aliases:
+  - "The Grand (working title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1989-11-12"
-closing_date: "1992-04-25"
-preview_date: null
-performances: 1017
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1989-11-12"
+  closing: "1992-04-25"
+counts:
+  previews: null
+  performances: 1017
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1989-11-12"
+      end: "1992-04-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "The Chauffeur"
+      performer: "Ben George"
+      person_id: "9188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Erik"
+      performer: "Bob Stillman"
+      person_id: "12160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Doorman"
+      performer: "Charles Mandracchia"
+      person_id: "16690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Jimmys"
+      performer: "Danny Strayhorn"
+      person_id: "21210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Felix Von Gaigern"
+      performer: "David Carroll"
+      person_id: "21604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Werner Holst"
+      performer: "David Elledge"
+      person_id: "21701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of The Jimmys"
+      performer: "David Jackson"
+      person_id: "21882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hanns Bittner"
+      performer: "Gerrit de Beer"
+      person_id: "40093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Glenn Turner"
+      person_id: "41003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zinnowitz"
+      performer: "Hal Robinson"
+      person_id: "42930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernst Schmidt"
+      performer: "Henry Grossman"
+      person_id: "46158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willibald"
+      performer: "J J Jepson"
+      person_id: "49537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willibald"
+      performer: "JJ Jepson"
+      person_id: "49931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flaemmchen"
+      performer: "Jane Krakowski"
+      person_id: "52646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trudie"
+      performer: "Jennifer Lee Andrews"
+      person_id: "54561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Doctor Otternschlag"
+      performer: "John Wylie"
+      person_id: "58867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Raffaela"
+      performer: "Karen Akers"
+      person_id: "61749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Peepee"
+      performer: "Kathi Moss"
+      person_id: "62425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Keith Crowningshield"
+      person_id: "62971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georg Strunk"
+      performer: "Ken Jennings"
+      person_id: "63174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizaveta Grushinskaya"
+      performer: "Liliane Montevecchi"
+      person_id: "67246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizaveta Grushinskaya"
+      performer: "Lilianne Montevecchi"
+      person_id: "67249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wolfe Bratts"
+      performer: "Lynnette Perry"
+      person_id: "70523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Doctor Otternschlag"
+      performer: "Mark Jacoby"
+      person_id: "74675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael DeVries"
+      person_id: "78598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Otto Kringelein"
+      performer: "Michael Jeter"
+      person_id: "78815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Witt"
+      performer: "Michel Moinot"
+      person_id: "79357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandor"
+      performer: "Mitchell Jason"
+      person_id: "81198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Niki Harris"
+      person_id: "84835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizaveta Grushinskaya"
+      performer: "Penny Worth"
+      person_id: "88791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Gigolo"
+      performer: "Pierre Dulaine"
+      person_id: "90167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rohna"
+      performer: "Rex D Hays"
+      person_id: "92314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Roles"
+      performer: "Suzanne Henderson"
+      person_id: "102342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Director Preysing, Saxonia Mills"
+      performer: "Timothy Jerome"
+      person_id: "105071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gunther Gustafsson"
+      performer: "Walter Willison"
+      person_id: "109369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Detective"
+      performer: "William Ryall"
+      person_id: "111426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Countess"
+      performer: "Yvonne Marceau"
+      person_id: "112427"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Jack Lee"
+      person_id: "50412"
+    - department: "music"
+      role: "composer/lyricist (additional)"
+      name: "Maury Yeston"
+      person_id: "77278"
+    - department: "music"
+      role: "composer (additional music)"
+      name: "Maury Yeston"
+      person_id: "77278"
+    - department: "music"
+      role: "orchestrator"
+      name: "Peter Matz"
+      person_id: "89326"
+    - department: "music"
+      role: "lyricist"
+      name: "Robert Wright"
+      person_id: "95017"
+    - department: "music"
+      role: "composer/lyricist"
+      name: "Robert Wright"
+      person_id: "95018"
+    - department: "music"
+      role: "musical supervisor"
+      name: "Wally Harper"
+      person_id: "108876"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Ken Tosti"
+      person_id: "63237"
+    - department: "direction"
+      role: "choreographer"
+      name: "Tommy Tune"
+      person_id: "105772"
+    - department: "direction"
+      role: "choreographer (ballroom choreography)"
+      name: "Yvonne Marceau"
+      person_id: "112427"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Ann Sheffield"
+      person_id: "5418"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Ellen Ryba"
+      person_id: "30001"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "sound designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "costume designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Stephan Olson"
+      person_id: "101110"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "hair designer"
+      name: "Werner Sherer"
+      person_id: "109731"
+  producers:
+    - role: "associate producer"
+      name: "Kim Poster"
+      person_id: "63814"
+    - role: "producer"
+      name: "Martin Richards"
+      person_id: "75342"
+    - role: "producer (in association with)"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "producer (by arrangement with)"
+      name: "Turner Entertainment Co"
+      person_id: "106319"
+  crew:
+    - role: "stage manager"
+      name: "David Wolfe"
+      person_id: "22432"
+  orchestra:
+    - instrument: "bass trombone"
+      performer: "Alan Ralph"
+      person_id: "1913"
+      chair: null
+    - instrument: "keyboards"
+      performer: "Alex Rybeck"
+      person_id: "2542"
+      chair: null
+    - instrument: "cello"
+      performer: "Anne Callahan"
+      person_id: "5787"
+      chair: null
+    - instrument: "trombone"
+      performer: "Arthur Baron"
+      person_id: "6843"
+      chair: null
+    - instrument: "percussion"
+      performer: "Beth Ravin"
+      person_id: "10335"
+      chair: null
+    - instrument: "woodwinds"
+      performer: "Edward Zulhke"
+      person_id: "28409"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Greg Ruvolo"
+      person_id: "41906"
+      chair: null
+    - instrument: "violin"
+      performer: "Marion Guest"
+      person_id: "74074"
+      chair: null
+    - instrument: "bass"
+      performer: "Ray Kilday"
+      person_id: "91552"
+      chair: null
+    - instrument: "viola"
+      performer: "Richard Spencer"
+      person_id: "93164"
+      chair: null
+    - instrument: "drums"
+      performer: "Ronald Zito"
+      person_id: "95830"
+      chair: null
+    - instrument: "french horn"
+      performer: "Sharon Moe"
+      person_id: "99538"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1989-11-19"
+  last_week: "1992-04-26"
+  weeks: 13
+  total_gross: 3605114
+  total_attendance: 111677
+  total_performances: 104
+  average_ticket: 32.28
+  average_capacity_pct: 68.8
+  best_week: "1989-11-19"
+  best_week_gross: 335686
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1989-11-19"
+      gross: 335686
+      attendance: 8280
+      capacity_pct: 80.11
+      performances: 8
+    - week: "1990-01-21"
+      gross: 294164
+      attendance: 7477
+      capacity_pct: 72.34
+      performances: 8
+    - week: "1990-02-11"
+      gross: 286100
+      attendance: 7234
+      capacity_pct: 69.99
+      performances: 8
+    - week: "1990-02-25"
+      gross: 312856
+      attendance: 8237
+      capacity_pct: 79.69
+      performances: 8
+    - week: "1990-03-11"
+      gross: 295803
+      attendance: 7481
+      capacity_pct: 72.38
+      performances: 8
+    - week: "1990-04-01"
+      gross: 307843
+      attendance: 8079
+      capacity_pct: 78.16
+      performances: 8
+    - week: "1991-06-02"
+      gross: 264741
+      attendance: 7050
+      capacity_pct: 68.21
+      performances: 8
+    - week: "1992-02-09"
+      gross: 240326
+      attendance: 8901
+      capacity_pct: 57.56
+      performances: 8
+    - week: "1992-03-29"
+      gross: 288088
+      attendance: 11259
+      capacity_pct: 72.81
+      performances: 8
+    - week: "1992-04-05"
+      gross: 229632
+      attendance: 9955
+      capacity_pct: 64.38
+      performances: 8
+    - week: "1992-04-12"
+      gross: 237430
+      attendance: 8140
+      capacity_pct: 52.64
+      performances: 8
+    - week: "1992-04-19"
+      gross: 235321
+      attendance: 8366
+      capacity_pct: 54.1
+      performances: 8
+    - week: "1992-04-26"
+      gross: 277124
+      attendance: 11218
+      capacity_pct: 72.54
+      performances: 8
+wikipedia:
+  title: "Grand Hotel (musical)"
+  url: "https://en.wikipedia.org/wiki/Grand_Hotel_%28musical%29"
+  pageid: 1018204
+  match_score: 13
+  summary: "Grand Hotel is a musical in two acts with a book by Luther Davis, music and lyrics by Robert Wright and George Forrest, and additional music and lyrics by Maury Yeston.\nThe musical is based on Vicki Baum's 1929 novel, its eponymous spin-off play Menschen im Hotel (People in a Hotel), and the subsequent 1932 MGM feature film. It focuses on events taking place over the course of a weekend in an elegant hotel in 1928 Berlin and the intersecting stories of the eccentric guests of the hotel, including a fading prima ballerina, a fatally ill Jewish bookkeeper who wants to spend his final days living in luxury, a young and handsome but destitute Baron, a cynical doctor, an honest businessman gone bad, and a typist dreaming of Hollywood success.\nThe show's 1989 Broadway production garnered 12 Tony Award nominations and won five, including best direction and choreography for Tommy Tune. Big-name cast replacements, including Cyd Charisse and Zina Bethune, helped the show become the first American musical since 1985's Big River to top 1,000 performances on Broadway."
+  plot: "The roaring '20s are still in high gear, and Berlin is the center of high life. Guests come and go at the opulent Grand Hotel, as cynical Doctor Otternschlag, who still suffers from World War I wounds, injects his morphine. Assistant concierge Erik, busy at the front desk, waits to hear of his son's birth; his wife is having a difficult labor. Baron Felix Von Gaigern, young, good-looking, and destitute, uses his charisma to help him secure a room in the overbooked hotel while stiffing a tough gangster who pretends to be a chauffeur. Aging Russian prima ballerina Elizaveta Grushinskaya arrives with her entourage, who tries to persuade her that she still can and must dance. Her confidante and dresser, Raffaela, knows that they would have to come up with a lot of money if the dancer failed to show up for her contracted engagements. Raffaela has feelings for Elizaveta.\nJewish bookkeeper Otto Kringelein, who is fatally ill, wants to spend his life's savings to live his final days at the hotel in the lap of luxury. The Baron helps him secure a room. Meanwhile, Hermann Preysing, the general manager of a failing textile mill, hears that the merger with a Boston company has been called off, spelling financial ruin; he does not want to lie to his stockholders but gives in to the pressure. He plans to go to Boston to try to revive the merger and presses his temporary secretary, Flaemmchen, to accompany him and \"take care of him\". She dreams of Hollywood stardom and fears she might be pregnant, but flirts with the Baron. She also agrees to a dance, at the Baron's suggestion, with the surprised and delighted Otto. Elizaveta suffers through another unsuccessful dance performance and rushes back to the hotel. She bursts into her room to find the Baron as he is about to steal her diamond necklace to pay back the gangster, but he pretends to be her biggest fan. The two fall in love and spend the night together. He agrees to go with her to Vienna so she can fulfill her dancing engagements, and they plan to marry; they will meet at the train station.\nTwo African-American entertainers, the Jimmys, sing at the bar and dance with Flaemmchen. Erik tries to get out of work so that he can join his wife at the hospital, but the unpleasant hotel manager, Rohna, refuses to give him any time off. The Baron has persuaded Otto to invest in the stock market, and Otto has made a killing in the market overnight. But Otto is not feeling well, and the Baron helps him to his room, resisting the temptation to steal his wallet. Otto rewards the Baron with some cash. The gangster confronts the Baron and directs him to steal Preysing's wallet; he gives the Baron a gun. Preysing has cornered Flaemmchen in their adjoining rooms and pressures her for sex. The Baron, who was in Preysing's room trying to steal his wallet, hears Flaemmchen's cries next door and walks into her room to defend her while still holding Preysing's wallet. After a struggle, Preysing kills the Baron with the gangster's gun. Preysing is arrested. Raffaela struggles with how to tell Grushinskaya that her lover is dead and ultimately decides not to, leaving Grushinskaya ecstatic to see him at the train station when she leaves.\nOtto offers to take Flaemmchen to Paris; he has plenty of money now, so they can enjoy the good life for as long as he has left, and she realizes she is fond of him. Erik has a son and learns that his wife gave birth just fine. Doctor Otternschlag observes: \"Grand Hotel, Berlin. Always the same – people come, people go – One life ends while another begins – one heart breaks while another beats faster – one man goes to jail while another goes to Paris – always the same. ... I'll stay – one more day.\""
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Grand Hotel
 
 *Original musical · opened 12 November 1989 at the Martin Beck Theatre, New York*
+
+## Summary
+
+Grand Hotel is a musical in two acts with a book by Luther Davis, music and lyrics by Robert Wright and George Forrest, and additional music and lyrics by Maury Yeston.
+The musical is based on Vicki Baum's 1929 novel, its eponymous spin-off play Menschen im Hotel (People in a Hotel), and the subsequent 1932 MGM feature film. It focuses on events taking place over the course of a weekend in an elegant hotel in 1928 Berlin and the intersecting stories of the eccentric guests of the hotel, including a fading prima ballerina, a fatally ill Jewish bookkeeper who wants to spend his final days living in luxury, a young and handsome but destitute Baron, a cynical doctor, an honest businessman gone bad, and a typist dreaming of Hollywood success.
+The show's 1989 Broadway production garnered 12 Tony Award nominations and won five, including best direction and choreography for Tommy Tune. Big-name cast replacements, including Cyd Charisse and Zina Bethune, helped the show become the first American musical since 1985's Big River to top 1,000 performances on Broadway.
 
 ## Run
 
@@ -34,15 +573,24 @@ sources:
 | Previewed from | — |
 | Closed | 1992-04-25 |
 | Performances | 1,017 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Colonel Doctor Otternschlag | John Wylie, Mark Jacoby |
-| Elizaveta Grushinskaya | Liliane Montevecchi, Lilianne Montevecchi, Penny Worth |
+| Colonel Doctor Otternschlag | John Wylie |
+| Colonel Doctor Otternschlag | Mark Jacoby |
+| Elizaveta Grushinskaya | Liliane Montevecchi |
+| Elizaveta Grushinskaya | Lilianne Montevecchi |
+| Elizaveta Grushinskaya | Penny Worth |
 | Erik | Bob Stillman |
 | Ernst Schmidt | Henry Grossman |
 | Felix Von Gaigern | David Carroll |
@@ -55,7 +603,9 @@ sources:
 | One of The Jimmys | David Jackson |
 | Other Roles | Suzanne Henderson |
 | Otto Kringelein | Michael Jeter |
-| Performer | Glenn Turner, Michael DeVries, Niki Harris |
+| Performer | Glenn Turner |
+| Performer | Michael DeVries |
+| Performer | Niki Harris |
 | Raffaela | Karen Akers |
 | Rohna | Rex D Hays |
 | Sandor | Mitchell Jason |
@@ -68,12 +618,17 @@ sources:
 | Trudie | Jennifer Lee Andrews |
 | Unnamed role | Keith Crowningshield |
 | Werner Holst | David Elledge |
-| Willibald | J J Jepson, JJ Jepson |
+| Willibald | J J Jepson |
+| Willibald | JJ Jepson |
 | Witt | Michel Moinot |
 | Wolfe Bratts | Lynnette Perry |
 | Zinnowitz | Hal Robinson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -160,16 +715,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on play) | Vicki Baum |
 | source material (by arrangement with) | Turner Entertainment Co |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 13 |
+| First report | 1989-11-19 |
+| Last report | 1992-04-26 |
+| Total gross | $3,605,114 |
+| Paid attendance | 111,677 |
+| Reported performances | 104 |
+| Average ticket | $32.28 |
+| Average capacity | 68.8% |
+| Best week | 1989-11-19 · $335,686 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The roaring '20s are still in high gear, and Berlin is the center of high life. Guests come and go at the opulent Grand Hotel, as cynical Doctor Otternschlag, who still suffers from World War I wounds, injects his morphine. Assistant concierge Erik, busy at the front desk, waits to hear of his son's birth; his wife is having a difficult labor. Baron Felix Von Gaigern, young, good-looking, and destitute, uses his charisma to help him secure a room in the overbooked hotel while stiffing a tough gangster who pretends to be a chauffeur. Aging Russian prima ballerina Elizaveta Grushinskaya arrives with her entourage, who tries to persuade her that she still can and must dance. Her confidante and dresser, Raffaela, knows that they would have to come up with a lot of money if the dancer failed to show up for her contracted engagements. Raffaela has feelings for Elizaveta.
+Jewish bookkeeper Otto Kringelein, who is fatally ill, wants to spend his life's savings to live his final days at the hotel in the lap of luxury. The Baron helps him secure a room. Meanwhile, Hermann Preysing, the general manager of a failing textile mill, hears that the merger with a Boston company has been called off, spelling financial ruin; he does not want to lie to his stockholders but gives in to the pressure. He plans to go to Boston to try to revive the merger and presses his temporary secretary, Flaemmchen, to accompany him and "take care of him". She dreams of Hollywood stardom and fears she might be pregnant, but flirts with the Baron. She also agrees to a dance, at the Baron's suggestion, with the surprised and delighted Otto. Elizaveta suffers through another unsuccessful dance performance and rushes back to the hotel. She bursts into her room to find the Baron as he is about to steal her diamond necklace to pay back the gangster, but he pretends to be her biggest fan. The two fall in love and spend the night together. He agrees to go with her to Vienna so she can fulfill her dancing engagements, and they plan to marry; they will meet at the train station.
+Two African-American entertainers, the Jimmys, sing at the bar and dance with Flaemmchen. Erik tries to get out of work so that he can join his wife at the hospital, but the unpleasant hotel manager, Rohna, refuses to give him any time off. The Baron has persuaded Otto to invest in the stock market, and Otto has made a killing in the market overnight. But Otto is not feeling well, and the Baron helps him to his room, resisting the temptation to steal his wallet. Otto rewards the Baron with some cash. The gangster confronts the Baron and directs him to steal Preysing's wallet; he gives the Baron a gun. Preysing has cornered Flaemmchen in their adjoining rooms and pressures her for sex. The Baron, who was in Preysing's room trying to steal his wallet, hears Flaemmchen's cries next door and walks into her room to defend her while still holding Preysing's wallet. After a struggle, Preysing kills the Baron with the gangster's gun. Preysing is arrested. Raffaela struggles with how to tell Grushinskaya that her lover is dead and ultimately decides not to, leaving Grushinskaya ecstatic to see him at the train station when she leaves.
+Otto offers to take Flaemmchen to Paris; he has plenty of money now, so they can enjoy the good life for as long as he has left, and she realizes she is fond of him. Erik has a son and learns that his wife gave birth just fine. Doctor Otternschlag observes: "Grand Hotel, Berlin. Always the same – people come, people go – One life ends while another begins – one heart breaks while another beats faster – one man goes to jail while another goes to Paris – always the same. ... I'll stay – one more day."
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Grand Hotel (musical)](https://en.wikipedia.org/wiki/Grand_Hotel_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

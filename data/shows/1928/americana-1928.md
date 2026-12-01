@@ -1,30 +1,245 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3174"
 title: "Americana"
 slug: "americana-1928"
+aliases: []
 show_type: "revue"
 production_type: "revival"
-opening_date: "1928-10-30"
-closing_date: null
-preview_date: null
-performances: 12
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Lew Fields' Mansfield Theatre"
-  city: "New York"
-  id: "7038"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-10-30"
+  closing: null
+counts:
+  previews: null
+  performances: 12
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lew Fields' Mansfield Theatre"
+      city: "New York"
+      start: "1928-10-30"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Baby Banks"
+      person_id: "8054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Batchelor Octette"
+      person_id: "8690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Doris Carson"
+      person_id: "24634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Douglas Burley"
+      person_id: "25639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Frances Gershwin"
+      person_id: "34639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "George Stamper"
+      person_id: "39433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "George Tapps"
+      person_id: "39468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Harlem Dancers"
+      person_id: "43180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joe Donahue"
+      person_id: "56296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Hamilton"
+      person_id: "57646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mary Stauber"
+      person_id: "76266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Olive McClure"
+      person_id: "85883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Roger Kahn Orchestra"
+      person_id: "95404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rosamond Johnson"
+      person_id: "96006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Stella Seager"
+      person_id: "101091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Thomas Burton"
+      person_id: "104376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Wanda Valle"
+      person_id: "109413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Williams Sisters"
+      person_id: "111745"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Henry Souvaine"
+      person_id: "46393"
+    - department: "music"
+      role: "lyricist"
+      name: "Irving Caesar"
+      person_id: "48728"
+    - department: "direction"
+      role: "director"
+      name: "J P McEvoy"
+      person_id: "49670"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Americana (revue)"
+  url: "https://en.wikipedia.org/wiki/Americana_%28revue%29"
+  pageid: 48936000
+  match_score: 7
+  summary: "Americana is a musical revue in two parts, with book and lyrics by J. P. McEvoy, and music by Con Conrad with additional numbers by George Gershwin, Ira Gershwin, Philip Charig, James Hanley, B. G. DeSylva, Morrie Ryskind, Arthur Schwartz, Theo Goodwin, Joe Young, and Sam Lewis. The show was presented by Richard Herndon at the Belmont Theatre (121 W. 48th Street, New York, NY), and, after many postponements, opened July 26, 1926.  The show was staged by Allan Dinehart with dance numbers by Larry Ceballos. The production was designed by John Held, Jr. It ran for 224 performances, closing in February 1927.  The cast headlined Lew Brice, Roy Atwell, Betty Compton, Charles Butterworth and the Eddie Elkins Orchestra. The New York Times review called it a \"witty, ingenious and sophisticated evening of fun-making, it made up in its abundant humor for more than it lacked in some other departments.\" The other departments referred to were lack of chorus girls and opulent settings.\nThe revue was revived on October 30, 1928, at Lew Fields’ Mansfield Theatre for 12 performances, closing November 3, 1928.  It had music by Roger Wolfe Kahn and lyrics by J. P. McEvoy and Irving Caesar.  The cast …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Americana
 
 *Revival revue · opened 30 October 1928 at the Lew Fields' Mansfield Theatre, New York*
+
+## Summary
+
+Americana is a musical revue in two parts, with book and lyrics by J. P. McEvoy, and music by Con Conrad with additional numbers by George Gershwin, Ira Gershwin, Philip Charig, James Hanley, B. G. DeSylva, Morrie Ryskind, Arthur Schwartz, Theo Goodwin, Joe Young, and Sam Lewis. The show was presented by Richard Herndon at the Belmont Theatre (121 W. 48th Street, New York, NY), and, after many postponements, opened July 26, 1926.  The show was staged by Allan Dinehart with dance numbers by Larry Ceballos. The production was designed by John Held, Jr. It ran for 224 performances, closing in February 1927.  The cast headlined Lew Brice, Roy Atwell, Betty Compton, Charles Butterworth and the Eddie Elkins Orchestra. The New York Times review called it a "witty, ingenious and sophisticated evening of fun-making, it made up in its abundant humor for more than it lacked in some other departments." The other departments referred to were lack of chorus girls and opulent settings.
+The revue was revived on October 30, 1928, at Lew Fields’ Mansfield Theatre for 12 performances, closing November 3, 1928.  It had music by Roger Wolfe Kahn and lyrics by J. P. McEvoy and Irving Caesar.  The cast …
 
 ## Run
 
@@ -34,16 +249,43 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 12 |
-| Theatre | Lew Fields' Mansfield Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Lew Fields' Mansfield Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Baby Banks, Batchelor Octette, Doris Carson, Douglas Burley, Frances Gershwin, George Stamper, George Tapps, Harlem Dancers, Joe Donahue, John Hamilton, Mary Stauber, Olive McClure, Roger Kahn Orchestra, Rosamond Johnson, Stella Seager, Thomas Burton, Wanda Valle, Williams Sisters |
+| Performer | Stella Seager |
+| Performer | Thomas Burton |
+| Performer | Wanda Valle |
+| Performer | Williams Sisters |
+| Performer | Doris Carson |
+| Performer | Douglas Burley |
+| Performer | Frances Gershwin |
+| Performer | George Stamper |
+| Performer | George Tapps |
+| Performer | Harlem Dancers |
+| Performer | Joe Donahue |
+| Performer | John Hamilton |
+| Performer | Mary Stauber |
+| Performer | Baby Banks |
+| Performer | Olive McClure |
+| Performer | Batchelor Octette |
+| Performer | Roger Kahn Orchestra |
+| Performer | Rosamond Johnson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -58,25 +300,59 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | J P McEvoy |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | J P McEvoy |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Americana (revue)](https://en.wikipedia.org/wiki/Americana_%28revue%29) (CC BY-SA).

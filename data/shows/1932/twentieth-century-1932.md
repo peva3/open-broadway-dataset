@@ -1,30 +1,288 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322567"
 title: "Twentieth Century"
 slug: "twentieth-century-1932"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1932-12-29"
-closing_date: "1933-05-20"
-preview_date: null
-performances: 152
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1932-12-29"
+  closing: "1933-05-20"
+counts:
+  previews: null
+  performances: 152
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1932-12-29"
+      end: "1933-05-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Flannagan"
+      performer: "Alfred Webster"
+      person_id: "3074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Charles Wagenheim"
+      person_id: "17109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Johnson"
+      performer: "Clare Woodbury"
+      person_id: "18591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "Cliffman Jewel"
+      person_id: "19053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anita Highland"
+      performer: "Dennie Moore"
+      person_id: "22993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Beard"
+      performer: "Edward La Roche"
+      person_id: "28061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Ernest Hunter"
+      person_id: "31519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matthew Clark"
+      performer: "Etienne Girardot"
+      person_id: "32270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lily Garland"
+      performer: "Eugenie Leontovich"
+      person_id: "32508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sadie"
+      performer: "Florence Edney"
+      person_id: "34018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter"
+      performer: "Frank Badham"
+      person_id: "35198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conductor"
+      performer: "Granville Bates"
+      person_id: "41840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Beard"
+      performer: "Hans Hamsa"
+      person_id: "43102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max Jacobs"
+      performer: "Henry Sherwood"
+      person_id: "46379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Detective"
+      performer: "J Ascher Smith"
+      person_id: "49260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grover Lockwood"
+      performer: "James Spottswood"
+      person_id: "52168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Detective"
+      performer: "Joseph Crehan"
+      person_id: "59512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oliver Webb"
+      performer: "Matt Briggs"
+      person_id: "76555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar Jaffe"
+      performer: "Moffat Johnston"
+      person_id: "81463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gateman"
+      performer: "Robert Sloane"
+      person_id: "94823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Train Secretary"
+      performer: "Ross Hertz"
+      person_id: "96397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Smith"
+      performer: "Roy Roberts"
+      person_id: "96616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Owen O'Malley"
+      performer: "William Frawley"
+      person_id: "110635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pullman Conductor"
+      performer: "William Worth"
+      person_id: "111728"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "design"
+      role: "scenic designer"
+      name: "Cirker  Robbins"
+      person_id: "18277"
+  producers:
+    - role: "producer"
+      name: "Philip Dunning"
+      person_id: "89708"
+  crew:
+    - role: "assistant stage manager"
+      name: "J Ascher Smith"
+      person_id: "49260"
+    - role: "stage manager"
+      name: "Joseph Crehan"
+      person_id: "59512"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Twentieth Century (play)"
+  url: "https://en.wikipedia.org/wiki/Twentieth_Century_%28play%29"
+  pageid: 5921630
+  match_score: 13
+  summary: "Twentieth Century is a 1932 play by Ben Hecht and Charles MacArthur based on the unproduced play Napoleon of Broadway by Charles B. Millholland, inspired by his experience working for the eccentric Broadway impresario David Belasco."
+  plot: "The Hecht-MacArthur comedy is set in the observation car of the 20th Century Limited, travelling from Chicago to New York's Grand Central Terminal. Aboard the luxury train are egomaniacal theatre producer Oscar Jaffe, desperately in need of a hit, and his former paramour and protégé, temperamental actress Lily Garland (born Mildred Plotka), who abandoned him for a Hollywood career. Oscar is determined to sign her for his new show, and Lily is just as determined to ignore his advances, both professional and personal."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Twentieth Century
 
 *Original play · opened 29 December 1932 at the Broadhurst Theatre, New York*
+
+## Summary
+
+Twentieth Century is a 1932 play by Ben Hecht and Charles MacArthur based on the unproduced play Napoleon of Broadway by Charles B. Millholland, inspired by his experience working for the eccentric Broadway impresario David Belasco.
 
 ## Run
 
@@ -34,8 +292,14 @@ sources:
 | Previewed from | — |
 | Closed | 1933-05-20 |
 | Performances | 152 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -66,7 +330,15 @@ sources:
 | Train Secretary | Ross Hertz |
 | Waiter | Ernest Hunter |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -95,6 +367,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | J Ascher Smith |
 | stage manager | Joseph Crehan |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -103,17 +379,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on play) | Charles B Milholland |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The Hecht-MacArthur comedy is set in the observation car of the 20th Century Limited, travelling from Chicago to New York's Grand Central Terminal. Aboard the luxury train are egomaniacal theatre producer Oscar Jaffe, desperately in need of a hit, and his former paramour and protégé, temperamental actress Lily Garland (born Mildred Plotka), who abandoned him for a Hollywood career. Oscar is determined to sign her for his new show, and Lily is just as determined to ignore his advances, both professional and personal.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Twentieth Century (play)](https://en.wikipedia.org/wiki/Twentieth_Century_%28play%29) (CC BY-SA).

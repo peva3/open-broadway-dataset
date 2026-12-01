@@ -1,25 +1,204 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323340"
 title: "Something Old, Something New"
 slug: "something-old-something-new-1977"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1977-01-01"
-closing_date: "1977-01-01"
-preview_date: null
-performances: 1
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1977-01-01"
+  closing: "1977-01-01"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1977-01-01"
+      end: "1977-01-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Bruce Morse"
+      performer: "Ahvi Spindell"
+      person_id: "1413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angela"
+      performer: "Cynthia Bostick"
+      person_id: "20181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike Curtis"
+      performer: "Dick Patterson"
+      person_id: "23510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Arthur Morse"
+      performer: "Frank Bara"
+      person_id: "35204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samuel Jonas"
+      performer: "Hans Conried"
+      person_id: "43095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cynthia Morse"
+      performer: "Holland Taylor"
+      person_id: "47123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bruce Morse"
+      performer: "Ken Sherber"
+      person_id: "63231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eleanor Curtis"
+      performer: "Lois Markle"
+      person_id: "68354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eleanor Curtis"
+      performer: "Lynn MacLaren"
+      person_id: "70452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Arthur Morse"
+      performer: "Matthew Tobin"
+      person_id: "76785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura Curtis"
+      performer: "Molly Picon"
+      person_id: "81557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura Curtis"
+      performer: "Rose Lischner"
+      person_id: "96162"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Robert H Livingston"
+      person_id: "94190"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "B Ursula Belden"
+      person_id: "7976"
+    - department: "design"
+      role: "lighting designer"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Donna Tomas"
+      person_id: "24486"
+    - department: "design"
+      role: "costume designer"
+      name: "Michael H Yeargan"
+      person_id: "78740"
+  producers:
+    - role: "producer"
+      name: "Adela Holzer"
+      person_id: "875"
+  crew:
+    - role: "assistant stage manager"
+      name: "Ken Sherber"
+      person_id: "63231"
+    - role: "production stage manager"
+      name: "Martha Knight"
+      person_id: "75109"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Something Old, Something New
@@ -34,23 +213,41 @@ sources:
 | Previewed from | — |
 | Closed | 1977-01-01 |
 | Performances | 1 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Angela | Cynthia Bostick |
-| Bruce Morse | Ahvi Spindell, Ken Sherber |
+| Bruce Morse | Ahvi Spindell |
+| Bruce Morse | Ken Sherber |
 | Cynthia Morse | Holland Taylor |
-| Dr. Arthur Morse | Frank Bara, Matthew Tobin |
-| Eleanor Curtis | Lois Markle, Lynn MacLaren |
-| Laura Curtis | Molly Picon, Rose Lischner |
+| Dr. Arthur Morse | Frank Bara |
+| Dr. Arthur Morse | Matthew Tobin |
+| Eleanor Curtis | Lois Markle |
+| Eleanor Curtis | Lynn MacLaren |
+| Laura Curtis | Molly Picon |
+| Laura Curtis | Rose Lischner |
 | Mike Curtis | Dick Patterson |
 | Samuel Jonas | Hans Conried |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,6 +283,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Ken Sherber |
 | production stage manager | Martha Knight |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -93,17 +294,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Henry Denker |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

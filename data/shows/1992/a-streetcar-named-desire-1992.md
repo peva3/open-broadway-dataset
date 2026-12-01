@@ -1,30 +1,370 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11541"
 title: "A Streetcar Named Desire"
 slug: "a-streetcar-named-desire-1992"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1992-04-12"
-closing_date: "1992-08-09"
-preview_date: null
-performances: 137
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1992-04-12"
+  closing: "1992-08-09"
+counts:
+  previews: null
+  performances: 137
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1992-04-12"
+      end: "1992-08-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Eunice Hubbell"
+      performer: "Aida Turturro"
+      person_id: "1426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanley Kowalski"
+      performer: "Alec Baldwin"
+      person_id: "2379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stella Kowalski"
+      performer: "Amy Madigan"
+      person_id: "4400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stella Kowalski"
+      performer: "Deborah La Coy"
+      person_id: "22693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve Hubbell"
+      performer: "Don Yesso"
+      person_id: "24141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Woman"
+      performer: "Edwina Lewis"
+      person_id: "28616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve Hubbell"
+      performer: "James Gandolfini"
+      person_id: "51546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blanche Du Bois"
+      performer: "Jessica Lange"
+      person_id: "55176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pablo Gonzales"
+      performer: "Lazaro Perez"
+      person_id: "65431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blanche Du Bois"
+      performer: "Leslie C Hendrix"
+      person_id: "66663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blanche Du Bois"
+      performer: "Leslie Hendrix"
+      person_id: "66697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Collector"
+      performer: "Matt McGrath"
+      person_id: "76607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Collector"
+      performer: "Michael P Connor"
+      person_id: "79036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "Richard Thomsen"
+      person_id: "93196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flower Vendor"
+      performer: "Sol Echeverria"
+      person_id: "100463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Susan Aston"
+      person_id: "102025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harold Mitchell"
+      performer: "Timothy Carhart"
+      person_id: "105039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "William Cain"
+      person_id: "110345"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Gregory Mosher"
+      person_id: "41996"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Donna Riley"
+      person_id: "24475"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Howard Werner"
+      person_id: "47564"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kevin Rigdon"
+      person_id: "63705"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Patricia Woodbridge"
+      person_id: "87131"
+    - department: "design"
+      role: "sound designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+  producers: []
+  crew:
+    - role: "production stage manager"
+      name: "Michael F Ritchie"
+      person_id: "78646"
+    - role: "stage manager"
+      name: "Sally J Jacobs"
+      person_id: "97938"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1992-03-22"
+  last_week: "1992-08-09"
+  weeks: 21
+  total_gross: 5947347
+  total_attendance: 146568
+  total_performances: 137
+  average_ticket: 40.58
+  average_capacity_pct: 79.6
+  best_week: "1992-04-26"
+  best_week_gross: 368407
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1992-03-22"
+      gross: 321851
+      attendance: 7849
+      capacity_pct: 89.52
+      performances: 0
+    - week: "1992-03-29"
+      gross: 338536
+      attendance: 8333
+      capacity_pct: 95.04
+      performances: 0
+    - week: "1992-04-05"
+      gross: 313611
+      attendance: 7774
+      capacity_pct: 88.66
+      performances: 0
+    - week: "1992-04-12"
+      gross: 314028
+      attendance: 7656
+      capacity_pct: 87.32
+      performances: 1
+    - week: "1992-04-19"
+      gross: 354794
+      attendance: 8381
+      capacity_pct: 95.59
+      performances: 8
+    - week: "1992-04-26"
+      gross: 368407
+      attendance: 8663
+      capacity_pct: 98.8
+      performances: 8
+    - week: "1992-05-03"
+      gross: 332830
+      attendance: 7875
+      capacity_pct: 89.82
+      performances: 8
+    - week: "1992-05-10"
+      gross: 293613
+      attendance: 7070
+      capacity_pct: 80.63
+      performances: 8
+    - week: "1992-05-17"
+      gross: 328716
+      attendance: 7673
+      capacity_pct: 87.51
+      performances: 8
+    - week: "1992-05-24"
+      gross: 289457
+      attendance: 6958
+      capacity_pct: 79.36
+      performances: 8
+    - week: "1992-05-31"
+      gross: 249238
+      attendance: 6062
+      capacity_pct: 69.14
+      performances: 8
+    - week: "1992-06-07"
+      gross: 250416
+      attendance: 6059
+      capacity_pct: 69.1
+      performances: 8
+    - week: "1992-06-14"
+      gross: 248778
+      attendance: 6142
+      capacity_pct: 70.05
+      performances: 8
+    - week: "1992-06-21"
+      gross: 243197
+      attendance: 6111
+      capacity_pct: 69.7
+      performances: 8
+    - week: "1992-06-28"
+      gross: 242339
+      attendance: 6009
+      capacity_pct: 68.53
+      performances: 8
+    - week: "1992-07-05"
+      gross: 177043
+      attendance: 4612
+      capacity_pct: 52.6
+      performances: 8
+    - week: "1992-07-12"
+      gross: 236411
+      attendance: 6065
+      capacity_pct: 69.17
+      performances: 8
+    - week: "1992-07-19"
+      gross: 226232
+      attendance: 5996
+      capacity_pct: 68.39
+      performances: 8
+    - week: "1992-07-26"
+      gross: 241848
+      attendance: 6570
+      capacity_pct: 74.93
+      performances: 8
+    - week: "1992-08-02"
+      gross: 263971
+      attendance: 6874
+      capacity_pct: 78.4
+      performances: 8
+    - week: "1992-08-09"
+      gross: 312031
+      attendance: 7836
+      capacity_pct: 89.37
+      performances: 8
+wikipedia:
+  title: "A Streetcar Named Desire"
+  url: "https://en.wikipedia.org/wiki/A_Streetcar_Named_Desire"
+  pageid: 42863
+  match_score: 7
+  summary: "A Streetcar Named Desire is a play written by Tennessee Williams which was first performed on Broadway on December 3, 1947. The play dramatizes the experiences of Blanche DuBois, a former Southern belle who, after encountering a series of personal losses, leaves her once-prosperous situation to move into a shabby apartment in the French Quarter of New Orleans rented by her younger sister Stella Kowalski and brother-in-law Stanley Kowalski.\nA Streetcar Named Desire is one of Williams' most influential plays. It still ranks among his most performed and has inspired many adaptations in other forms, most notably a 1951 film adaptation directed by Elia Kazan."
+  plot: "After the loss of her family home to creditors, Blanche DuBois travels from Laurel, Mississippi, to the French Quarter of New Orleans to live with her younger married sister, Stella, and Stella's husband, Stanley Kowalski. She is in her thirties and, with no money, has nowhere else to go.\nBlanche tells Stella that she has taken a leave of absence from her English-teaching position because of her nerves (which is later revealed to be a lie). Blanche laments the shabbiness of her sister's two-room flat. She finds Stanley loud and rough, eventually referring to him as \"common.\" Stanley, in return, is suspicious of Blanche, does not care for her manners and resents her presence which is already interfering with his regimented but hedonistic lifestyle.\nFrom the first scene, Blanche is nervous and jittery. She is reluctant to be seen in the glare of light and seems to have a drinking problem. She is also deceptive and is critical of her sister and brother-in-law.\nStanley later questions Blanche about her earlier marriage. Blanche had married when she was very young, but her husband committed suicide. Stanley, worried that he has been cheated out of an inheritance, demands to know what happened to Belle Reve, once a large plantation and the DuBois family home. He tells Stella about the Napoleonic Code, stating that with it a husband had control over his wife's financial affairs. Blanche hands over all the documents pertaining to Belle Reve. While looking at the papers, Stanley notices a bundle of letters that Blanche emotionally proclaims are personal love letters from her dead husband. For a moment, Stanley seems caught off guard over her proclaimed feelings. Afterwards, he informs Blanche that Stella is pregnant.\nThe night after Blanche's arrival, during one of Stanley's poker games, Blanche meets Mitch, one of Stanley's poker player buddies. His courteous manner sets him apart from the other men. Their chat becomes flirtatious and friendly, and Blanche easily charms him; they like each other. Suddenly becoming upset over repeated interruptions, Stanley explodes in a drunken rage and strikes Stella. Blanche and Stella take refuge with their upstairs neighbor, Eunice Hubbell. When Stanley recovers, he cries out from the courtyard below for Stella to come back until she comes down and allows herself to be carried off to bed. After Stella returns to Stanley, Blanche and Mitch sit at the bottom of the steps in the courtyard, where Mitch apologizes for Stanley's coarse behavior.\nThe next morning, Blanche rushes to Stella and describes Stanley as subhuman, though Stella assures Blanche that she and Stanley are fine. Stanley overhears the conversation but keeps silent. When Stanley comes in, Stella hugs and kisses him.\nAs the weeks pass, the friction between Blanche and Stanley continues to grow. Blanche has hope in Mitch, and tells Stella that she wants to go away with him and not be anyone's problem. During a meeting between the two, Blanche confesses to Mitch that once she was married to a young man, Allan Grey, whom she later discovered in a sexual encounter with an older man. Grey later killed himself when Blanche told him she was disgusted with him. The story touches Mitch, who tells Blanche that they need each other. Mitch also has lost someone and seems to have empathy with Blanche's situation.\nLater, Stanley repeats gossip to Stella from a seedy salesman with contacts in Laurel that Blanche was fired from her teaching job for sleeping with an underage student and that she had  lived at a hotel known for prostitution afterwards. Stella erupts in anger over Stanley's cruelty after he reveals he has already told Mitch. Later that evening, at Blanche's birthday party, there is an empty seat at the table for Mitch. Stanley gives Blanche a birthday \"present\", a one-way ticket back to Laurel by Greyhound bus. An argument ensues between Stella and Stanley, but is cut short as Stella goes into unexpected labor and is taken by her husband …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # A Streetcar Named Desire
 
 *Revival play · opened 12 April 1992 at the Ethel Barrymore Theatre, New York*
+
+## Summary
+
+A Streetcar Named Desire is a play written by Tennessee Williams which was first performed on Broadway on December 3, 1947. The play dramatizes the experiences of Blanche DuBois, a former Southern belle who, after encountering a series of personal losses, leaves her once-prosperous situation to move into a shabby apartment in the French Quarter of New Orleans rented by her younger sister Stella Kowalski and brother-in-law Stanley Kowalski.
+A Streetcar Named Desire is one of Williams' most influential plays. It still ranks among his most performed and has inspired many adaptations in other forms, most notably a 1951 film adaptation directed by Elia Kazan.
 
 ## Run
 
@@ -34,15 +374,24 @@ sources:
 | Previewed from | — |
 | Closed | 1992-08-09 |
 | Performances | 137 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Blanche Du Bois | Jessica Lange, Leslie C Hendrix, Leslie Hendrix |
-| Doctor | Richard Thomsen, William Cain |
+| Blanche Du Bois | Jessica Lange |
+| Blanche Du Bois | Leslie C Hendrix |
+| Blanche Du Bois | Leslie Hendrix |
+| Doctor | William Cain |
+| Doctor | Richard Thomsen |
 | Eunice Hubbell | Aida Turturro |
 | Flower Vendor | Sol Echeverria |
 | Harold Mitchell | Timothy Carhart |
@@ -50,11 +399,22 @@ sources:
 | Nurse | Susan Aston |
 | Pablo Gonzales | Lazaro Perez |
 | Stanley Kowalski | Alec Baldwin |
-| Stella Kowalski | Amy Madigan, Deborah La Coy |
-| Steve Hubbell | Don Yesso, James Gandolfini |
-| Young Collector | Matt McGrath, Michael P Connor |
+| Stella Kowalski | Deborah La Coy |
+| Stella Kowalski | Amy Madigan |
+| Steve Hubbell | Don Yesso |
+| Steve Hubbell | James Gandolfini |
+| Young Collector | Matt McGrath |
+| Young Collector | Michael P Connor |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,6 +449,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Michael F Ritchie |
 | stage manager | Sally J Jacobs |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -96,17 +460,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | music consultant | Michael Barrett |
 | playwright | Tennessee Williams |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 21 |
+| First report | 1992-03-22 |
+| Last report | 1992-08-09 |
+| Total gross | $5,947,347 |
+| Paid attendance | 146,568 |
+| Reported performances | 137 |
+| Average ticket | $40.58 |
+| Average capacity | 79.6% |
+| Best week | 1992-04-26 · $368,407 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+After the loss of her family home to creditors, Blanche DuBois travels from Laurel, Mississippi, to the French Quarter of New Orleans to live with her younger married sister, Stella, and Stella's husband, Stanley Kowalski. She is in her thirties and, with no money, has nowhere else to go.
+Blanche tells Stella that she has taken a leave of absence from her English-teaching position because of her nerves (which is later revealed to be a lie). Blanche laments the shabbiness of her sister's two-room flat. She finds Stanley loud and rough, eventually referring to him as "common." Stanley, in return, is suspicious of Blanche, does not care for her manners and resents her presence which is already interfering with his regimented but hedonistic lifestyle.
+From the first scene, Blanche is nervous and jittery. She is reluctant to be seen in the glare of light and seems to have a drinking problem. She is also deceptive and is critical of her sister and brother-in-law.
+Stanley later questions Blanche about her earlier marriage. Blanche had married when she was very young, but her husband committed suicide. Stanley, worried that he has been cheated out of an inheritance, demands to know what happened to Belle Reve, once a large plantation and the DuBois family home. He tells Stella about the Napoleonic Code, stating that with it a husband had control over his wife's financial affairs. Blanche hands over all the documents pertaining to Belle Reve. While looking at the papers, Stanley notices a bundle of letters that Blanche emotionally proclaims are personal love letters from her dead husband. For a moment, Stanley seems caught off guard over her proclaimed feelings. Afterwards, he informs Blanche that Stella is pregnant.
+The night after Blanche's arrival, during one of Stanley's poker games, Blanche meets Mitch, one of Stanley's poker player buddies. His courteous manner sets him apart from the other men. Their chat becomes flirtatious and friendly, and Blanche easily charms him; they like each other. Suddenly becoming upset over repeated interruptions, Stanley explodes in a drunken rage and strikes Stella. Blanche and Stella take refuge with their upstairs neighbor, Eunice Hubbell. When Stanley recovers, he cries out from the courtyard below for Stella to come back until she comes down and allows herself to be carried off to bed. After Stella returns to Stanley, Blanche and Mitch sit at the bottom of the steps in the courtyard, where Mitch apologizes for Stanley's coarse behavior.
+The next morning, Blanche rushes to Stella and describes Stanley as subhuman, though Stella assures Blanche that she and Stanley are fine. Stanley overhears the conversation but keeps silent. When Stanley comes in, Stella hugs and kisses him.
+As the weeks pass, the friction between Blanche and Stanley continues to grow. Blanche has hope in Mitch, and tells Stella that she wants to go away with him and not be anyone's problem. During a meeting between the two, Blanche confesses to Mitch that once she was married to a young man, Allan Grey, whom she later discovered in a sexual encounter with an older man. Grey later killed himself when Blanche told him she was disgusted with him. The story touches Mitch, who tells Blanche that they need each other. Mitch also has lost someone and seems to have empathy with Blanche's situation.
+Later, Stanley repeats gossip to Stella from a seedy salesman with contacts in Laurel that Blanche was fired from her teaching job for sleeping with an underage student and that she had  lived at a hotel known for prostitution afterwards. Stella erupts in anger over Stanley's cruelty after he reveals he has already told Mitch. Later that evening, at Blanche's birthday party, there is an empty seat at the table for Mitch. Stanley gives Blanche a birthday "present", a one-way ticket back to Laurel by Greyhound bus. An argument ensues between Stella and Stanley, but is cut short as Stella goes into unexpected labor and is taken by her husband …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Streetcar Named Desire](https://en.wikipedia.org/wiki/A_Streetcar_Named_Desire) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,311 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-329956"
 title: "The Normal Heart"
 slug: "the-normal-heart-2011"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2011-04-27"
-closing_date: "2011-07-10"
-preview_date: "2011-04-19"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2011-04-19"
+  opening: "2011-04-27"
+  closing: "2011-07-10"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "2011-04-27"
+      end: "2011-07-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dr. Emma Brookner"
+      performer: "Ellen Barkin"
+      person_id: "29896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy Boatwright"
+      performer: "Jim Parsons"
+      person_id: "55535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ned Weeks"
+      performer: "Joe Mantello"
+      person_id: "56401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Felix Turner"
+      performer: "John Benjamin Hickey"
+      person_id: "56887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ned Weeks"
+      performer: "Jon Levenson"
+      person_id: "59043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Emma Brookner"
+      performer: "Jordan Baker"
+      person_id: "59243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy Boatwright"
+      performer: "Lee Aaron Rosen"
+      person_id: "65546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bruce Niles"
+      performer: "Lee Pace"
+      person_id: "65695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grady"
+      performer: "Luke MacFarlane"
+      person_id: "70167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Weeks"
+      performer: "Mark Harelik"
+      person_id: "74653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mickey Marcus"
+      performer: "Patrick Breen"
+      person_id: "87152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hiram Keebler"
+      performer: "Richard Topol"
+      person_id: "93205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Felix Turner"
+      performer: "Wayne Wilcox"
+      person_id: "109629"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "design"
+      role: "projection designer"
+      name: "Inc. Batwin & Robin Productions"
+      person_id: "8693"
+    - department: "design"
+      role: "associate projection designer"
+      name: "Bob Peterson"
+      person_id: "12116"
+    - department: "design"
+      role: "associate costume designer"
+      name: "David Kaley"
+      person_id: "21897"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "associate sound designer"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "sound designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "lighting designer"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "costume designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Michael P Jones"
+      person_id: "79038"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+  producers:
+    - role: "producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "producer (in association with)"
+      name: "Gregory Rae"
+      person_id: "42001"
+  crew:
+    - role: "production stage manager"
+      name: "Karen Armstrong"
+      person_id: "61756"
+    - role: "stage manager"
+      name: "Matthew Farrell"
+      person_id: "76688"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2011-04-24"
+  last_week: "2011-07-10"
+  weeks: 12
+  total_gross: 4237705
+  total_attendance: 67970
+  total_performances: 86
+  average_ticket: 62.35
+  average_capacity_pct: 88.1
+  best_week: "2011-07-10"
+  best_week_gross: 610431
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2011-04-24"
+      gross: 130853
+      attendance: 5623
+      capacity_pct: 87.42
+      performances: 0
+    - week: "2011-05-01"
+      gross: 184396
+      attendance: 5600
+      capacity_pct: 87.06
+      performances: 6
+    - week: "2011-05-08"
+      gross: 246447
+      attendance: 5363
+      capacity_pct: 83.38
+      performances: 8
+    - week: "2011-05-15"
+      gross: 279850
+      attendance: 4866
+      capacity_pct: 75.65
+      performances: 8
+    - week: "2011-05-22"
+      gross: 339443
+      attendance: 5117
+      capacity_pct: 79.56
+      performances: 8
+    - week: "2011-05-29"
+      gross: 302624
+      attendance: 5339
+      capacity_pct: 83.01
+      performances: 8
+    - week: "2011-06-05"
+      gross: 275314
+      attendance: 4861
+      capacity_pct: 75.58
+      performances: 8
+    - week: "2011-06-12"
+      gross: 367589
+      attendance: 5775
+      capacity_pct: 89.79
+      performances: 8
+    - week: "2011-06-19"
+      gross: 454764
+      attendance: 6374
+      capacity_pct: 99.1
+      performances: 8
+    - week: "2011-06-26"
+      gross: 514206
+      attendance: 6282
+      capacity_pct: 97.67
+      performances: 8
+    - week: "2011-07-03"
+      gross: 531788
+      attendance: 6358
+      capacity_pct: 98.85
+      performances: 8
+    - week: "2011-07-10"
+      gross: 610431
+      attendance: 6412
+      capacity_pct: 99.69
+      performances: 8
+wikipedia:
+  title: "The Normal Heart"
+  url: "https://en.wikipedia.org/wiki/The_Normal_Heart"
+  pageid: 3223450
+  match_score: 9
+  summary: "The Normal Heart is a largely autobiographical play by Larry Kramer. It focuses on the rise of the HIV/AIDS epidemic in New York City between 1981 and 1984, as seen through the eyes of writer/activist Ned Weeks, the gay founder of a prominent HIV advocacy group. The play's title comes from W. H. Auden's poem, \"September 1, 1939\".\nAfter a successful 1985 off-Broadway production at The Public Theater, the play was staged in Los Angeles and London. It was revived off-Broadway in 2004, and finally made its Broadway debut in 2011. The play was first published by Plume in the US, and by Drama Editor Nick Hern for Methuen in the UK to coincide with the 1986 British première at London's Royal Court Theatre. He then reissued it in his own imprint Nick Hern Books in 2011 when first staged on Broadway, and again in a tie-in edition alongside the National Theatre revival in 2021."
+  plot: "During the early 1980s, Jewish-American writer and gay activist Ned Weeks struggles to pull together an organization focused on raising awareness about the fact that an unidentified disease is killing off a specific group of people: gay men, largely in New York City. Dr. Emma Brookner, a physician and survivor of polio (as a consequence of which she is using a wheelchair), has the most experience with this strange new disease. She bemoans the lack of medical knowledge about the illness, and encourages gay men to practice abstinence for their own safety, since it is still unknown how the disease is spread. Ned, a patient and friend of Brookner's, calls upon his lawyer brother, Ben, to help fund his crisis organization; however, Ben's attitude toward his brother is one of merely passive support, which ultimately exposes his homophobia. For the first time in his life, meanwhile, Ned falls in love, beginning a relationship with New York Times writer Felix Turner.\nThe increasing death toll raises the unknown illness, by this time correctly believed to be caused by a virus, to the status of an epidemic, though the press remains largely silent on the issue. A sense of urgency guides Ned, who realizes that Ben is more interested in buying a two-million-dollar house than in backing Ned's activism. Ned explosively breaks off ties with his brother, not wanting further interaction until Ben can fully accept Ned's homosexuality. Ned next looks to Mayor Ed Koch's administration for help in financing research about the epidemic, which has now killed hundreds of gay men, including some of Ned's personal friends.\nNed's organization elects as its president Bruce Niles, who is described as the \"good cop\" of gay activism in implicit comparison to Ned: while Bruce is cautious, polite, deferential, and closeted, Ned is vociferous, confrontational, incendiary, openly gay, and supportive only of direct action. Tensions between the two are clear, though they must work together to effectively promote their organization. Felix, meanwhile, reveals to Ned his belief that he is now infected with the mysterious virus.\nAlthough he continues to try to strengthen interactions with the mayor, Ned ruins his chances when his relentless and fiery personality appalls a representative sent by the mayor. Dr. Brookner gradually takes on the role of activist herself, and notes the epidemic's appearance in other countries and among heterosexuals. Although she desperately seeks government funding for further research, her request is denied; the rejection prompts her to unleash a passionate tirade against those who allow the persistence of an epidemic that is taking the lives of homosexuals, who are already marginalized by the government. In the meantime, Ned's conflict with Bruce comes to a head, and their organization's board of directors ultimately expels Ned from the group, believing his unstable vehemence to be a threat to the group's attempts to engage in calmer diplomacy.\nAs Felix's condition worsens, he visits Ben in order to make his will, and in the hope of effecting a reconciliation between Ben and his brother. All of them, along with Emma, meet at Felix's deathbed. Emma unofficially weds Felix and Ned, and Felix dies immediately after. Ned blames himself for his lover's death, lamenting that he did not fight hard enough to make his voice heard. The play ends with Ned and Ben embracing. As the stage fades to black, the rate of mortality from HIV/AIDS is shown to be continuing to increase."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Normal Heart
 
 *Original play · opened 27 April 2011 at the John Golden Theatre, New York*
+
+## Summary
+
+The Normal Heart is a largely autobiographical play by Larry Kramer. It focuses on the rise of the HIV/AIDS epidemic in New York City between 1981 and 1984, as seen through the eyes of writer/activist Ned Weeks, the gay founder of a prominent HIV advocacy group. The play's title comes from W. H. Auden's poem, "September 1, 1939".
+After a successful 1985 off-Broadway production at The Public Theater, the play was staged in Los Angeles and London. It was revived off-Broadway in 2004, and finally made its Broadway debut in 2011. The play was first published by Plume in the US, and by Drama Editor Nick Hern for Methuen in the UK to coincide with the 1986 British première at London's Royal Court Theatre. He then reissued it in his own imprint Nick Hern Books in 2011 when first staged on Broadway, and again in a tie-in edition alongside the National Theatre revival in 2021.
 
 ## Run
 
@@ -34,8 +315,14 @@ sources:
 | Previewed from | 2011-04-19 |
 | Closed | 2011-07-10 |
 | Performances | unknown |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,15 +330,27 @@ sources:
 | --- | --- |
 | Ben Weeks | Mark Harelik |
 | Bruce Niles | Lee Pace |
-| Dr. Emma Brookner | Ellen Barkin, Jordan Baker |
-| Felix Turner | John Benjamin Hickey, Wayne Wilcox |
+| Dr. Emma Brookner | Ellen Barkin |
+| Dr. Emma Brookner | Jordan Baker |
+| Felix Turner | Wayne Wilcox |
+| Felix Turner | John Benjamin Hickey |
 | Grady | Luke MacFarlane |
 | Hiram Keebler | Richard Topol |
 | Mickey Marcus | Patrick Breen |
-| Ned Weeks | Joe Mantello, Jon Levenson |
-| Tommy Boatwright | Jim Parsons, Lee Aaron Rosen |
+| Ned Weeks | Joe Mantello |
+| Ned Weeks | Jon Levenson |
+| Tommy Boatwright | Jim Parsons |
+| Tommy Boatwright | Lee Aaron Rosen |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -93,6 +392,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Karen Armstrong |
 | stage manager | Matthew Farrell |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -102,17 +405,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 2011-04-24 |
+| Last report | 2011-07-10 |
+| Total gross | $4,237,705 |
+| Paid attendance | 67,970 |
+| Reported performances | 86 |
+| Average ticket | $62.35 |
+| Average capacity | 88.1% |
+| Best week | 2011-07-10 · $610,431 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+During the early 1980s, Jewish-American writer and gay activist Ned Weeks struggles to pull together an organization focused on raising awareness about the fact that an unidentified disease is killing off a specific group of people: gay men, largely in New York City. Dr. Emma Brookner, a physician and survivor of polio (as a consequence of which she is using a wheelchair), has the most experience with this strange new disease. She bemoans the lack of medical knowledge about the illness, and encourages gay men to practice abstinence for their own safety, since it is still unknown how the disease is spread. Ned, a patient and friend of Brookner's, calls upon his lawyer brother, Ben, to help fund his crisis organization; however, Ben's attitude toward his brother is one of merely passive support, which ultimately exposes his homophobia. For the first time in his life, meanwhile, Ned falls in love, beginning a relationship with New York Times writer Felix Turner.
+The increasing death toll raises the unknown illness, by this time correctly believed to be caused by a virus, to the status of an epidemic, though the press remains largely silent on the issue. A sense of urgency guides Ned, who realizes that Ben is more interested in buying a two-million-dollar house than in backing Ned's activism. Ned explosively breaks off ties with his brother, not wanting further interaction until Ben can fully accept Ned's homosexuality. Ned next looks to Mayor Ed Koch's administration for help in financing research about the epidemic, which has now killed hundreds of gay men, including some of Ned's personal friends.
+Ned's organization elects as its president Bruce Niles, who is described as the "good cop" of gay activism in implicit comparison to Ned: while Bruce is cautious, polite, deferential, and closeted, Ned is vociferous, confrontational, incendiary, openly gay, and supportive only of direct action. Tensions between the two are clear, though they must work together to effectively promote their organization. Felix, meanwhile, reveals to Ned his belief that he is now infected with the mysterious virus.
+Although he continues to try to strengthen interactions with the mayor, Ned ruins his chances when his relentless and fiery personality appalls a representative sent by the mayor. Dr. Brookner gradually takes on the role of activist herself, and notes the epidemic's appearance in other countries and among heterosexuals. Although she desperately seeks government funding for further research, her request is denied; the rejection prompts her to unleash a passionate tirade against those who allow the persistence of an epidemic that is taking the lives of homosexuals, who are already marginalized by the government. In the meantime, Ned's conflict with Bruce comes to a head, and their organization's board of directors ultimately expels Ned from the group, believing his unstable vehemence to be a threat to the group's attempts to engage in calmer diplomacy.
+As Felix's condition worsens, he visits Ben in order to make his will, and in the hope of effecting a reconciliation between Ben and his brother. All of them, along with Emma, meet at Felix's deathbed. Emma unofficially weds Felix and Ned, and Felix dies immediately after. Ned blames himself for his lover's death, lamenting that he did not fight hard enough to make his voice heard. The play ends with Ned and Ben embracing. As the stage fades to black, the rate of mortality from HIV/AIDS is shown to be continuing to increase.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Normal Heart](https://en.wikipedia.org/wiki/The_Normal_Heart) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

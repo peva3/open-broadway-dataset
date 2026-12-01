@@ -1,25 +1,156 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314657"
 title: "Made in France"
 slug: "made-in-france-1930"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1930-11-11"
-closing_date: null
-preview_date: null
-performances: 5
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1930-11-11"
+  closing: null
+counts:
+  previews: null
+  performances: 5
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1930-11-11"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Morton"
+      performer: "Arthur Stenning"
+      person_id: "7324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ada Hawley"
+      performer: "Ethel Intropidi"
+      person_id: "32077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Tuttle"
+      performer: "Harland Tucker"
+      person_id: "43178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Hawley"
+      performer: "Hobart Cavanaugh"
+      person_id: "47101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flora Richmond"
+      performer: "Joan Blair"
+      person_id: "55833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James"
+      performer: "Leslie Denison"
+      person_id: "66674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yvette"
+      performer: "Lya De Putti"
+      person_id: "70270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donald Colby"
+      performer: "Stanley Ridges"
+      person_id: "100942"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Dickson Morgan"
+      person_id: "23558"
+  producers:
+    - role: "producer"
+      name: "Laura D Wilck"
+      person_id: "64885"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Made in France
@@ -34,8 +165,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 5 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +187,15 @@ sources:
 | Tom Hawley | Hobart Cavanaugh |
 | Yvette | Lya De Putti |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -58,25 +203,58 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Dickson Morgan |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Laura D Wilck |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

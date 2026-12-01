@@ -1,30 +1,310 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11367"
 title: "Deuce"
 slug: "deuce-2007"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2007-05-06"
-closing_date: "2007-08-19"
-preview_date: null
-performances: 121
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2007-05-06"
+  closing: "2007-08-19"
+counts:
+  previews: null
+  performances: 121
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "2007-05-06"
+      end: "2007-08-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Leona Mullen"
+      performer: "Angela Lansbury"
+      person_id: "4963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ryan Becker"
+      performer: "Brian Haley"
+      person_id: "12863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leona Mullen"
+      performer: "Diane Kagan"
+      person_id: "23386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Midge Barker"
+      performer: "Jennifer Harmon"
+      person_id: "54538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kelly Short"
+      performer: "Joanna P Adler"
+      person_id: "56097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kelly Short"
+      performer: "Linda Marie Larson"
+      person_id: "67788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Midge Barker"
+      performer: "Marian Seldes"
+      person_id: "73238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Admirer"
+      performer: "Michael Mulheren"
+      person_id: "79006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ryan Becker"
+      performer: "Robert Emmet Lunney"
+      person_id: "94057"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant director"
+      name: "Kim Weild"
+      person_id: "63830"
+    - department: "direction"
+      role: "director"
+      name: "Michael Blakemore"
+      person_id: "78471"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "lighting designer"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Michelle Matland"
+      person_id: "79433"
+    - department: "design"
+      role: "sound designer"
+      name: "Paul Charlier"
+      person_id: "87511"
+    - department: "design"
+      role: "scenic designer"
+      name: "Peter J Davison"
+      person_id: "89239"
+    - department: "design"
+      role: "video and projection designer"
+      name: "Sven Ortel"
+      person_id: "102425"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Walter Trarbach"
+      person_id: "109339"
+  producers:
+    - role: "producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+  crew:
+    - role: "production manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "stage manager"
+      name: "\"i\" Mary Macleod"
+      person_id: "76036"
+    - role: "production stage manager"
+      name: "Steve Beckler"
+      person_id: "101480"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2007-04-15"
+  last_week: "2007-08-19"
+  weeks: 19
+  total_gross: 5361739
+  total_attendance: 86895
+  total_performances: 121
+  average_ticket: 61.7
+  average_capacity_pct: 58.5
+  best_week: "2007-05-20"
+  best_week_gross: 447039
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2007-04-15"
+      gross: 145912
+      attendance: 2809
+      capacity_pct: 69.6
+      performances: 0
+    - week: "2007-04-22"
+      gross: 401553
+      attendance: 6240
+      capacity_pct: 77.3
+      performances: 0
+    - week: "2007-04-29"
+      gross: 424075
+      attendance: 6225
+      capacity_pct: 77.12
+      performances: 0
+    - week: "2007-05-06"
+      gross: 397045
+      attendance: 6075
+      capacity_pct: 75.26
+      performances: 1
+    - week: "2007-05-13"
+      gross: 426532
+      attendance: 6011
+      capacity_pct: 74.47
+      performances: 8
+    - week: "2007-05-20"
+      gross: 447039
+      attendance: 6368
+      capacity_pct: 78.89
+      performances: 8
+    - week: "2007-05-27"
+      gross: 384772
+      attendance: 5716
+      capacity_pct: 70.81
+      performances: 8
+    - week: "2007-06-03"
+      gross: 306259
+      attendance: 4761
+      capacity_pct: 58.98
+      performances: 8
+    - week: "2007-06-10"
+      gross: 331314
+      attendance: 4917
+      capacity_pct: 60.91
+      performances: 8
+    - week: "2007-06-17"
+      gross: 304830
+      attendance: 4621
+      capacity_pct: 57.25
+      performances: 8
+    - week: "2007-06-24"
+      gross: 285729
+      attendance: 4557
+      capacity_pct: 56.45
+      performances: 8
+    - week: "2007-07-01"
+      gross: 233648
+      attendance: 3969
+      capacity_pct: 49.17
+      performances: 8
+    - week: "2007-07-08"
+      gross: 185260
+      attendance: 3582
+      capacity_pct: 44.38
+      performances: 8
+    - week: "2007-07-15"
+      gross: 193561
+      attendance: 3494
+      capacity_pct: 43.29
+      performances: 8
+    - week: "2007-07-22"
+      gross: 178253
+      attendance: 3411
+      capacity_pct: 42.26
+      performances: 8
+    - week: "2007-07-29"
+      gross: 165085
+      attendance: 3247
+      capacity_pct: 40.23
+      performances: 8
+    - week: "2007-08-05"
+      gross: 180315
+      attendance: 3512
+      capacity_pct: 43.51
+      performances: 8
+    - week: "2007-08-12"
+      gross: 168945
+      attendance: 3380
+      capacity_pct: 41.87
+      performances: 8
+    - week: "2007-08-19"
+      gross: 201612
+      attendance: 4000
+      capacity_pct: 49.55
+      performances: 8
+wikipedia:
+  title: "Deuce (play)"
+  url: "https://en.wikipedia.org/wiki/Deuce_%28play%29"
+  pageid: 11350560
+  match_score: 13
+  summary: "Deuce is a play by Terrence McNally which ran on Broadway in 2007."
+  plot: "Two former successful tennis partners, now retired, reunite to be honored at a women's quarterfinals match at the US Open. As the two women watch the match, they reminisce about athletes including Althea Gibson and Babe Didrikson Zaharias and complain about the lack of form and scanty dress of the players, while commentators Kelly Short and Ryan Becker share patter, and a starstruck middle-aged fan offers soliloquies about his idols."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Deuce
 
 *Original play · opened 06 May 2007 at the Music Box Theatre, New York*
+
+## Summary
+
+Deuce is a play by Terrence McNally which ran on Broadway in 2007.
 
 ## Run
 
@@ -34,20 +314,38 @@ sources:
 | Previewed from | — |
 | Closed | 2007-08-19 |
 | Performances | 121 |
-| Theatre | Music Box Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | An Admirer | Michael Mulheren |
-| Kelly Short | Joanna P Adler, Linda Marie Larson |
-| Leona Mullen | Angela Lansbury, Diane Kagan |
-| Midge Barker | Jennifer Harmon, Marian Seldes |
-| Ryan Becker | Brian Haley, Robert Emmet Lunney |
+| Kelly Short | Joanna P Adler |
+| Kelly Short | Linda Marie Larson |
+| Leona Mullen | Diane Kagan |
+| Leona Mullen | Angela Lansbury |
+| Midge Barker | Jennifer Harmon |
+| Midge Barker | Marian Seldes |
+| Ryan Becker | Brian Haley |
+| Ryan Becker | Robert Emmet Lunney |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,6 +387,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Steve Beckler |
 | stage manager | "i" Mary Macleod |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +399,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Michal Daniel |
 | theatre owner / operator | Irving Berlin |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 19 |
+| First report | 2007-04-15 |
+| Last report | 2007-08-19 |
+| Total gross | $5,361,739 |
+| Paid attendance | 86,895 |
+| Reported performances | 121 |
+| Average ticket | $61.70 |
+| Average capacity | 58.5% |
+| Best week | 2007-05-20 · $447,039 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Two former successful tennis partners, now retired, reunite to be honored at a women's quarterfinals match at the US Open. As the two women watch the match, they reminisce about athletes including Althea Gibson and Babe Didrikson Zaharias and complain about the lack of form and scanty dress of the players, while commentators Kelly Short and Ryan Becker share patter, and a starstruck middle-aged fan offers soliloquies about his idols.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Deuce (play)](https://en.wikipedia.org/wiki/Deuce_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

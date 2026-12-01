@@ -1,31 +1,461 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4128"
 title: "Courtin' Time"
 slug: "courtin-time-1951"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1951-06-14"
-closing_date: "1951-07-14"
-preview_date: null
-performances: 37
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "National Theatre"
-  city: "Washington"
-  id: "5259"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1951-06-14"
+  closing: "1951-07-14"
+counts:
+  previews: null
+  performances: 37
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "National Theatre"
+        city: "Washington"
+        start: "1951-06-14"
+        end: "1951-07-14"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Dancing Ensemble"
+      performer: "Audrey Keane"
+      person_id: "7621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Betty Jane Cocho"
+      person_id: "10652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Araminta"
+      performer: "Billie Worth"
+      person_id: "11441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theresa Tapper"
+      performer: "Carmen Mathews"
+      person_id: "14632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Charles Rule"
+      person_id: "16922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Charles Zulkeski"
+      person_id: "17184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Lawson"
+      performer: "David E Thomas"
+      person_id: "21690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry Walton"
+      performer: "Earl William"
+      person_id: "26455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Edward Andrews"
+      person_id: "27663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harriet Hearn"
+      performer: "Effie Afton"
+      person_id: "28672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Elsa Van+Home"
+      person_id: "30274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Elsa Van Horne"
+      person_id: "30275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Frances Sorenson"
+      person_id: "34827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cathy Rilling"
+      performer: "Gloria Hamilton"
+      person_id: "41075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nell Rilling"
+      performer: "Gloria Patrice"
+      person_id: "41124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Glynn Hill"
+      person_id: "41182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Hubert Bland"
+      person_id: "47594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Joan Keenan"
+      person_id: "55943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samuel Rilling"
+      performer: "Joe E Brown"
+      person_id: "56307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "John Michael King"
+      person_id: "58158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "John Taliaferro"
+      person_id: "58663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Hearn"
+      performer: "Joseph Sweeney"
+      person_id: "60048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louisa Windeatt"
+      performer: "Katherine Anderson"
+      person_id: "62192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Lawrence Weber"
+      person_id: "65399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Lou Yeller"
+      person_id: "68954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Lou Yetter"
+      person_id: "68955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Mary Martinet"
+      person_id: "76067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura"
+      performer: "Mary O'Falion"
+      person_id: "76152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Mary O'Fallon"
+      person_id: "76153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polly"
+      performer: "May Muth"
+      person_id: "77741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Michael Kingsley"
+      person_id: "78852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Michael T Carolan"
+      person_id: "79221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Pat Poole"
+      person_id: "86853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Patricia Casey"
+      person_id: "86945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Patricia Poole"
+      person_id: "87087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Peggy Gavan"
+      person_id: "88563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Mullins"
+      performer: "Peter Conlow"
+      person_id: "89075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Peter Deign"
+      person_id: "89108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Robert Strobel"
+      person_id: "94858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sadie"
+      performer: "Rosemary Kuhlman"
+      person_id: "96287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sadie"
+      performer: "Rosemary Kuhlmann"
+      person_id: "96288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Teddy Tavenner"
+      person_id: "103358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Millie"
+      performer: "Teddy Taverner"
+      person_id: "103359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl Stevens"
+      performer: "Theodor Uppman"
+      person_id: "104096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Walter Brandin"
+      person_id: "108946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "William Maguire"
+      person_id: "111114"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Bill Jonson"
+      person_id: "11171"
+    - department: "music"
+      role: "lyricist"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Alfred Drake"
+      person_id: "2918"
+    - department: "direction"
+      role: "choreographer"
+      name: "George Balanchine"
+      person_id: "38332"
+    - department: "design"
+      role: "lighting designer"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+  producers:
+    - role: "producer (in association with)"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+  crew:
+    - role: "stage manager"
+      name: "James Gelb"
+      person_id: "51555"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Courtin' Time"
+  url: "https://en.wikipedia.org/wiki/Courtin%27_Time"
+  pageid: 56105605
+  match_score: 9
+  summary: "Courtin' Time is a musical adapted by William Roos from Eden Phillpotts's 1916 play The Farmer's Wife, with lyrics and music by Jack Lawrence and Don Walker.\nSet in the state of Maine in the year 1898, the musical centers around the character of the widower Samuel Rilling who asks his long time housekeeper, Araminta, to aid him in finding a new wife. Araminta herself loves Samuel, but agrees to help him. After several potential candidates all end in failure for a variety of reasons, Rilling discovers that the ideal candidate is in fact Araminta.\nCourtin' Time premiered on Broadway at the National Theatre on June 13, 1951 in a production directed by Alfred Drake with choreography by George Balanchine. Ralph Alswang was the production's lighting and scenic designer, and Saul Bolasni designed the costumes. The cast was led by Joe E. Brown as Samuel Rilling and Billie Worth as Araminta. Other cast members included Carmen Mathews as Theresa Tapper, Rosemary Kuhlmann as Sadie, and Joseph Sweeney as Mr. Hearn. In mid run the production moved to the Royale Theatre where it closed on July 14, 1951 after 37 performances."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Courtin' Time
 
 *Original musical · opened 14 June 1951 at the National Theatre, Washington*
+
+## Summary
+
+Courtin' Time is a musical adapted by William Roos from Eden Phillpotts's 1916 play The Farmer's Wife, with lyrics and music by Jack Lawrence and Don Walker.
+Set in the state of Maine in the year 1898, the musical centers around the character of the widower Samuel Rilling who asks his long time housekeeper, Araminta, to aid him in finding a new wife. Araminta herself loves Samuel, but agrees to help him. After several potential candidates all end in failure for a variety of reasons, Rilling discovers that the ideal candidate is in fact Araminta.
+Courtin' Time premiered on Broadway at the National Theatre on June 13, 1951 in a production directed by Alfred Drake with choreography by George Balanchine. Ralph Alswang was the production's lighting and scenic designer, and Saul Bolasni designed the costumes. The cast was led by Joe E. Brown as Samuel Rilling and Billie Worth as Araminta. Other cast members included Carmen Mathews as Theresa Tapper, Rosemary Kuhlmann as Sadie, and Joseph Sweeney as Mr. Hearn. In mid run the production moved to the Royale Theatre where it closed on July 14, 1951 after 37 performances.
 
 ## Run
 
@@ -35,8 +465,18 @@ sources:
 | Previewed from | — |
 | Closed | 1951-07-14 |
 | Performances | 37 |
-| Theatre | National Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| National Theatre | Washington | 1951-06-14 | 1951-07-14 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -45,7 +485,21 @@ sources:
 | Araminta | Billie Worth |
 | Carl Stevens | Theodor Uppman |
 | Cathy Rilling | Gloria Hamilton |
-| Dancing Ensemble | Audrey Keane, Charles Zulkeski, Edward Andrews, Elsa Van Horne, Elsa Van+Home, Frances Sorenson, Hubert Bland, Lou Yeller, Lou Yetter, Mary Martinet, Pat Poole, Patricia Casey, Patricia Poole, Peter Deign, William Maguire |
+| Dancing Ensemble | William Maguire |
+| Dancing Ensemble | Charles Zulkeski |
+| Dancing Ensemble | Edward Andrews |
+| Dancing Ensemble | Elsa Van+Home |
+| Dancing Ensemble | Elsa Van Horne |
+| Dancing Ensemble | Frances Sorenson |
+| Dancing Ensemble | Hubert Bland |
+| Dancing Ensemble | Lou Yeller |
+| Dancing Ensemble | Lou Yetter |
+| Dancing Ensemble | Mary Martinet |
+| Dancing Ensemble | Audrey Keane |
+| Dancing Ensemble | Pat Poole |
+| Dancing Ensemble | Patricia Casey |
+| Dancing Ensemble | Patricia Poole |
+| Dancing Ensemble | Peter Deign |
 | Fred Lawson | David E Thomas |
 | George Mullins | Peter Conlow |
 | Harriet Hearn | Effie Afton |
@@ -56,12 +510,30 @@ sources:
 | Mr. Hearn | Joseph Sweeney |
 | Nell Rilling | Gloria Patrice |
 | Polly | May Muth |
-| Sadie | Rosemary Kuhlman, Rosemary Kuhlmann |
+| Sadie | Rosemary Kuhlman |
+| Sadie | Rosemary Kuhlmann |
 | Samuel Rilling | Joe E Brown |
-| Singing Ensemble | Betty Jane Cocho, Charles Rule, Glynn Hill, Joan Keenan, John Michael King, John Taliaferro, Lawrence Weber, Mary O'Fallon, Michael Kingsley, Michael T Carolan, Peggy Gavan, Robert Strobel, Teddy Tavenner, Walter Brandin |
+| Singing Ensemble | Teddy Tavenner |
+| Singing Ensemble | Betty Jane Cocho |
+| Singing Ensemble | Walter Brandin |
+| Singing Ensemble | Charles Rule |
+| Singing Ensemble | Glynn Hill |
+| Singing Ensemble | Joan Keenan |
+| Singing Ensemble | John Michael King |
+| Singing Ensemble | John Taliaferro |
+| Singing Ensemble | Lawrence Weber |
+| Singing Ensemble | Mary O'Fallon |
+| Singing Ensemble | Michael Kingsley |
+| Singing Ensemble | Michael T Carolan |
+| Singing Ensemble | Peggy Gavan |
+| Singing Ensemble | Robert Strobel |
 | Theresa Tapper | Carmen Mathews |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -96,6 +568,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | James Gelb |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -105,18 +581,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on play) | Eden Philpotts |
 | vocal/incidental arrangements | Don Walker |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is in Washington, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Courtin' Time](https://en.wikipedia.org/wiki/Courtin%27_Time) (CC BY-SA).

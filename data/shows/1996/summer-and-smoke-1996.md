@@ -1,30 +1,367 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324441"
 title: "Summer and Smoke"
 slug: "summer-and-smoke-1996"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1996-09-05"
-closing_date: "1996-10-20"
-preview_date: null
-performances: 53
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Criterion Center Stage Right"
-  city: "New York"
-  id: "5271"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1996-09-05"
+  closing: "1996-10-20"
+counts:
+  previews: null
+  performances: 53
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Criterion Center Stage Right"
+      city: "New York"
+      start: "1996-09-05"
+      end: "1996-10-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Roger Doremus"
+      performer: "Adam LeFevre"
+      person_id: "803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Reverend Winemiller"
+      performer: "Bernie McInerney"
+      person_id: "9789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carl D'Amore"
+      person_id: "14249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Bassett"
+      performer: "Celia Weston"
+      person_id: "15740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young John"
+      performer: "Chad Aaron"
+      person_id: "15761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Reilly"
+      person_id: "22191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pearl"
+      performer: "Elizabeth Zambetti"
+      person_id: "29818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Papa Gonzales"
+      performer: "Emilio Del Pozo"
+      person_id: "30655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Geoffrey Dawe"
+      person_id: "38190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Buchanan, Jr."
+      performer: "Harry Hamlin"
+      person_id: "44030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nellie Ewell"
+      performer: "Hayley Sparks"
+      person_id: "44690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Buchanan"
+      performer: "James T Pritchett"
+      person_id: "52205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nellie Ewell"
+      performer: "Jessica Ferrarone"
+      person_id: "55160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young John"
+      performer: "Jessie Eisenberg"
+      person_id: "55250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Alma"
+      performer: "Karina LaGravinese"
+      person_id: "61869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Reverend Winemiller"
+      performer: "Ken Jenkins"
+      person_id: "63173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosa Gonzales"
+      performer: "Lisa Leguillou"
+      person_id: "68013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alma Winemiller"
+      performer: "Mary McDonnell"
+      person_id: "76085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Alma"
+      performer: "Nathalie Paulding"
+      person_id: "83903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alma Winemiller"
+      performer: "Rebecca Finnegan"
+      person_id: "91866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Winemiller"
+      performer: "Roberta Maxwell"
+      person_id: "95070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Todd Lawson"
+      person_id: "105240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archie Kramer"
+      performer: "Todd Weeks"
+      person_id: "105259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Will McCormack"
+      person_id: "110011"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "director"
+      name: "David Warren"
+      person_id: "22402"
+    - department: "direction"
+      role: "roundabout director of development / public affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "technical director"
+      name: "Michael Curry"
+      person_id: "78568"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "scenic designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "costume designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "hair designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Julie Baldauff"
+      person_id: "61136"
+    - role: "production stage manager"
+      name: "Roy Harris"
+      person_id: "96547"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1996-08-18"
+  last_week: "1996-10-20"
+  weeks: 10
+  total_gross: 1194418
+  total_attendance: 36681
+  total_performances: 53
+  average_ticket: 32.56
+  average_capacity_pct: 97.1
+  best_week: "1996-10-13"
+  best_week_gross: 142645
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1996-08-18"
+      gross: 41900
+      attendance: 1258
+      capacity_pct: 84.03
+      performances: 0
+    - week: "1996-08-25"
+      gross: 112072
+      attendance: 3689
+      capacity_pct: 92.41
+      performances: 0
+    - week: "1996-09-01"
+      gross: 116245
+      attendance: 3977
+      capacity_pct: 99.62
+      performances: 0
+    - week: "1996-09-08"
+      gross: 111825
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 5
+    - week: "1996-09-15"
+      gross: 133828
+      attendance: 3860
+      capacity_pct: 96.69
+      performances: 8
+    - week: "1996-09-22"
+      gross: 132880
+      attendance: 3991
+      capacity_pct: 99.97
+      performances: 8
+    - week: "1996-09-29"
+      gross: 136877
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1996-10-06"
+      gross: 135645
+      attendance: 3986
+      capacity_pct: 99.85
+      performances: 8
+    - week: "1996-10-13"
+      gross: 142645
+      attendance: 3944
+      capacity_pct: 98.8
+      performances: 8
+    - week: "1996-10-20"
+      gross: 130501
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
+wikipedia:
+  title: "Summer and Smoke"
+  url: "https://en.wikipedia.org/wiki/Summer_and_Smoke"
+  pageid: 206718
+  match_score: 7
+  summary: "Summer and Smoke is a two-part, thirteen-scene play by Tennessee Williams, completed in 1948. He began working on the play in 1945 as Chart of Anatomy, derived from his short stories \"Oriflamme\" and \"Yellow Bird\", the latter still a work-in-progress. The phrase \"summer and smoke\" probably comes from the Hart Crane poem \"Emblems of Conduct\" in the 1926 collection White Buildings. After a disappointing Broadway run in 1948, the play was a hit Off-Broadway in 1952. Williams continued to revise Summer and Smoke in the 1950s, and in 1964 he rewrote the play as The Eccentricities of a Nightingale."
+  plot: "Summer and Smoke is set in Glorious Hill, Mississippi, from the \"turn of the century through 1916\", and centers on Alma Winemiller, a highly strung, unmarried minister's daughter, and the spiritual romance that nearly blossoms between her and John Buchanan Jr., a  young doctor who grew up next door. She, ineffably refined, identifies with the Gothic cathedral, \"reaching up to something beyond attainment\"; her name, as Williams makes clear during the play, means \"soul\" in Spanish; by contrast Buchanan, a doctor and sensualist, defies her with the soulless anatomy chart.\nBy the play's end, Buchanan and Alma have traded places philosophically. She has been transformed. She throws herself at him, saying \"she doesn't exist any more, she died last summer — suffocated in smoke from something on fire inside her\". But he has changed, he is engaged to marry a respectable, younger girl, and as he tries to convince Alma that their relationship was indeed a \"spiritual bond\", she realizes that it is too late to rescue it. In the final scene, Alma accosts a young traveling salesman in the park and follows him to enjoy the entertainment at Moon Lake Casino."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Summer and Smoke
 
 *Revival play · opened 05 September 1996 at the Criterion Center Stage Right, New York*
+
+## Summary
+
+Summer and Smoke is a two-part, thirteen-scene play by Tennessee Williams, completed in 1948. He began working on the play in 1945 as Chart of Anatomy, derived from his short stories "Oriflamme" and "Yellow Bird", the latter still a work-in-progress. The phrase "summer and smoke" probably comes from the Hart Crane poem "Emblems of Conduct" in the 1926 collection White Buildings. After a disappointing Broadway run in 1948, the play was a hit Off-Broadway in 1952. Williams continued to revise Summer and Smoke in the 1950s, and in 1964 he rewrote the play as The Eccentricities of a Nightingale.
 
 ## Run
 
@@ -34,30 +371,49 @@ sources:
 | Previewed from | — |
 | Closed | 1996-10-20 |
 | Performances | 53 |
-| Theatre | Criterion Center Stage Right |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Criterion Center Stage Right, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Alma Winemiller | Mary McDonnell, Rebecca Finnegan |
+| Alma Winemiller | Mary McDonnell |
+| Alma Winemiller | Rebecca Finnegan |
 | Archie Kramer | Todd Weeks |
 | Dr. Buchanan | James T Pritchett |
-| Ensemble | Carl D'Amore, David Reilly, Geoffrey Dawe, Todd Lawson, Will McCormack |
+| Ensemble | Todd Lawson |
+| Ensemble | Will McCormack |
+| Ensemble | Carl D'Amore |
+| Ensemble | David Reilly |
+| Ensemble | Geoffrey Dawe |
 | John Buchanan, Jr. | Harry Hamlin |
 | Mrs. Bassett | Celia Weston |
 | Mrs. Winemiller | Roberta Maxwell |
-| Nellie Ewell | Hayley Sparks, Jessica Ferrarone |
+| Nellie Ewell | Hayley Sparks |
+| Nellie Ewell | Jessica Ferrarone |
 | Papa Gonzales | Emilio Del Pozo |
 | Pearl | Elizabeth Zambetti |
 | Roger Doremus | Adam LeFevre |
 | Rosa Gonzales | Lisa Leguillou |
-| The Reverend Winemiller | Bernie McInerney, Ken Jenkins |
-| Young Alma | Karina LaGravinese, Nathalie Paulding |
-| Young John | Chad Aaron, Jessie Eisenberg |
+| The Reverend Winemiller | Ken Jenkins |
+| The Reverend Winemiller | Bernie McInerney |
+| Young Alma | Karina LaGravinese |
+| Young Alma | Nathalie Paulding |
+| Young John | Chad Aaron |
+| Young John | Jessie Eisenberg |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -100,6 +456,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Roy Harris |
 | stage manager | Julie Baldauff |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -110,17 +470,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | roundabout artistic associate | Jim Carnahan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 10 |
+| First report | 1996-08-18 |
+| Last report | 1996-10-20 |
+| Total gross | $1,194,418 |
+| Paid attendance | 36,681 |
+| Reported performances | 53 |
+| Average ticket | $32.56 |
+| Average capacity | 97.1% |
+| Best week | 1996-10-13 · $142,645 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Summer and Smoke is set in Glorious Hill, Mississippi, from the "turn of the century through 1916", and centers on Alma Winemiller, a highly strung, unmarried minister's daughter, and the spiritual romance that nearly blossoms between her and John Buchanan Jr., a  young doctor who grew up next door. She, ineffably refined, identifies with the Gothic cathedral, "reaching up to something beyond attainment"; her name, as Williams makes clear during the play, means "soul" in Spanish; by contrast Buchanan, a doctor and sensualist, defies her with the soulless anatomy chart.
+By the play's end, Buchanan and Alma have traded places philosophically. She has been transformed. She throws herself at him, saying "she doesn't exist any more, she died last summer — suffocated in smoke from something on fire inside her". But he has changed, he is engaged to marry a respectable, younger girl, and as he tries to convince Alma that their relationship was indeed a "spiritual bond", she realizes that it is too late to rescue it. In the final scene, Alma accosts a young traveling salesman in the park and follows him to enjoy the entertainment at Moon Lake Casino.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Summer and Smoke](https://en.wikipedia.org/wiki/Summer_and_Smoke) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

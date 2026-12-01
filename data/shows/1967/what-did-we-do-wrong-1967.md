@@ -1,30 +1,174 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321595"
 title: "What Did We Do Wrong?"
 slug: "what-did-we-do-wrong-1967"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1967-10-22"
-closing_date: "1967-12-02"
-preview_date: null
-performances: 48
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hayes Theatre"
-  city: "New York"
-  id: "5236"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1967-10-22"
+  closing: "1967-12-02"
+counts:
+  previews: null
+  performances: 48
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hayes Theatre"
+      city: "New York"
+      start: "1967-10-22"
+      end: "1967-12-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Enid Markey"
+      person_id: "31035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gregory Rozakis"
+      person_id: "42005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Hugh Franklin"
+      person_id: "47666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Paul Ford"
+      person_id: "87607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Philippa Bevans"
+      person_id: "89881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Russell Horton"
+      person_id: "96964"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Paul Martin"
+      person_id: "87816"
+    - department: "direction"
+      role: "director"
+      name: "Sherwood Arthur"
+      person_id: "99843"
+    - department: "design"
+      role: "scenic designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "costume designer"
+      name: "Jack Edwards"
+      person_id: "50220"
+    - department: "design"
+      role: "lighting designer"
+      name: "Leo B Meyer"
+      person_id: "66033"
+  producers:
+    - role: "producer"
+      name: "Michael Myerberg"
+      person_id: "79007"
+  crew:
+    - role: "production stage manager"
+      name: "Herman Magidson"
+      person_id: "46818"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "What Did We Do Wrong?"
+  url: "https://en.wikipedia.org/wiki/What_Did_We_Do_Wrong%3F"
+  pageid: 39682885
+  match_score: 7
+  summary: "What Did We Do Wrong? is a comedy play about a businessman who turns hippie. The original Broadway production starred Paul Ford and cost $75,000. It only had a short run, lasting 48 performances.\nThe play was profiled in the William Goldman book The Season: A Candid Look at Broadway which noted it had a nearly identical plot to another play that season, Peter Ustinov's Halfway up the Tree. Goldman wrote \"Sitting through one play with this plot is punishment enough for one season: sitting through two is enemy action...  There were two plays with the same story because, like good news, bad ideas travel fast. And what was so bad? Basically, the overpoweringly simpleminded solutions that the plays offer. At a time when students from Columbia to Paris are losing blood because, from where they are, the world looks rotten, it is simply false to suggest that if only a mirror were held up to them they would all quickly hop back into their Brooks Brothers costumes.\"\nProducer Michael Myerberg said the play \"was a hit until the day we opened in New York.\" The entire investment of $75,000 as lost. \"It was a boulevard comedy,\" said Myerbeg. \"Just for entertainment, no messages, but funny. That …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # What Did We Do Wrong?
 
 *Original play · opened 22 October 1967 at the Hayes Theatre, New York*
+
+## Summary
+
+What Did We Do Wrong? is a comedy play about a businessman who turns hippie. The original Broadway production starred Paul Ford and cost $75,000. It only had a short run, lasting 48 performances.
+The play was profiled in the William Goldman book The Season: A Candid Look at Broadway which noted it had a nearly identical plot to another play that season, Peter Ustinov's Halfway up the Tree. Goldman wrote "Sitting through one play with this plot is punishment enough for one season: sitting through two is enemy action...  There were two plays with the same story because, like good news, bad ideas travel fast. And what was so bad? Basically, the overpoweringly simpleminded solutions that the plays offer. At a time when students from Columbia to Paris are losing blood because, from where they are, the world looks rotten, it is simply false to suggest that if only a mirror were held up to them they would all quickly hop back into their Brooks Brothers costumes."
+Producer Michael Myerberg said the play "was a hit until the day we opened in New York." The entire investment of $75,000 as lost. "It was a boulevard comedy," said Myerbeg. "Just for entertainment, no messages, but funny. That …
 
 ## Run
 
@@ -34,16 +178,31 @@ sources:
 | Previewed from | — |
 | Closed | 1967-12-02 |
 | Performances | 48 |
-| Theatre | Hayes Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hayes Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Enid Markey, Gregory Rozakis, Hugh Franklin, Paul Ford, Philippa Bevans, Russell Horton |
+| Performer | Enid Markey |
+| Performer | Gregory Rozakis |
+| Performer | Hugh Franklin |
+| Performer | Paul Ford |
+| Performer | Philippa Bevans |
+| Performer | Russell Horton |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -78,23 +237,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Herman Magidson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Henry Denker |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [What Did We Do Wrong?](https://en.wikipedia.org/wiki/What_Did_We_Do_Wrong%3F) (CC BY-SA).

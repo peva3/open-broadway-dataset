@@ -1,30 +1,258 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323037"
 title: "Midgie Purvis"
 slug: "midgie-purvis-1961"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1961-02-01"
-closing_date: "1961-02-18"
-preview_date: null
-performances: 21
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1961-02-01"
+  closing: "1961-02-18"
+counts:
+  previews: null
+  performances: 21
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1961-02-01"
+      end: "1961-02-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dorothy Plunkett"
+      performer: "Alice Pearce"
+      person_id: "3422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Monroe Sidensticker"
+      performer: "Clinton Sundberg"
+      person_id: "19176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emma Pasternack"
+      performer: "Jane Van Duser"
+      person_id: "52787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vivian Stubbs"
+      performer: "Janice Mars"
+      person_id: "52993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Babe Jensen"
+      performer: "Jean Bruno"
+      person_id: "53453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luther Plunkett"
+      performer: "John Cecil Holm"
+      person_id: "57104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry"
+      performer: "Joseph Grassi"
+      person_id: "59628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother"
+      performer: "Kip McArdle"
+      person_id: "63900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Durkee"
+      performer: "Mary Farrell"
+      person_id: "75758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Althea Malone"
+      performer: "Nydia Westman"
+      person_id: "85584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wesley"
+      performer: "Paul Mace"
+      person_id: "87803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cleo June"
+      performer: "Pia Zadora"
+      person_id: "90136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Lomax"
+      performer: "Red Granger"
+      person_id: "91926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis Kronfeldt"
+      performer: "Richard Prahl"
+      person_id: "93054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edwin Gilroy Purvis"
+      performer: "Russell Hardie"
+      person_id: "96956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Midgie Purvis"
+      performer: "Tallulah Bankhead"
+      person_id: "102964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Feddersen"
+      performer: "William Callan"
+      person_id: "110349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Canfield Purvis"
+      performer: "William Redfield"
+      person_id: "111368"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Sol Kaplan"
+      person_id: "100470"
+    - department: "direction"
+      role: "director"
+      name: "Meredith"
+      person_id: "13490"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "costume designer"
+      name: "Guy Kent"
+      person_id: "42343"
+  producers:
+    - role: "producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "producer (in association with)"
+      name: "Roger L Stevens"
+      person_id: "95407"
+  crew:
+    - role: "production stage manager"
+      name: "Edmund Baylies"
+      person_id: "27278"
+    - role: "stage manager"
+      name: "William Callan"
+      person_id: "110349"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Midgie Purvis"
+  url: "https://en.wikipedia.org/wiki/Midgie_Purvis"
+  pageid: 79817772
+  match_score: 9
+  summary: "Midgie Purvis is a comedic stage play written by American playwright Mary Chase. The show premiered on Broadway in 1961 and starred Tallulah Bankhead as the titular character. For her performance, Bankhead was nominated for the Tony Award for Best Actress in a Play. The play tells the story of a socialite who becomes bored with her life and decides to go to work as a nanny, altering her outlook on life in the process."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Midgie Purvis
 
 *Original play · opened 01 February 1961 at the Martin Beck Theatre, New York*
+
+## Summary
+
+Midgie Purvis is a comedic stage play written by American playwright Mary Chase. The show premiered on Broadway in 1961 and starred Tallulah Bankhead as the titular character. For her performance, Bankhead was nominated for the Tony Award for Best Actress in a Play. The play tells the story of a socialite who becomes bored with her life and decides to go to work as a nanny, altering her outlook on life in the process.
 
 ## Run
 
@@ -34,8 +262,14 @@ sources:
 | Previewed from | — |
 | Closed | 1961-02-18 |
 | Performances | 21 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -60,7 +294,11 @@ sources:
 | Vivian Stubbs | Janice Mars |
 | Wesley | Paul Mace |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -96,23 +334,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Edmund Baylies |
 | stage manager | William Callan |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Mary Chase |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Midgie Purvis](https://en.wikipedia.org/wiki/Midgie_Purvis) (CC BY-SA).

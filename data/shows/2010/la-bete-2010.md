@@ -1,30 +1,325 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-329765"
 title: "La Bete"
 slug: "la-bete-2010"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2010-10-14"
-closing_date: "2011-01-09"
-preview_date: null
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2010-10-14"
+  closing: "2011-01-09"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "2010-10-14"
+      end: "2011-01-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Elomire"
+      performer: "David Hyde Pierce"
+      person_id: "21872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marquise - Theresa Du Parc"
+      performer: "Deanne Lorette"
+      person_id: "22619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorine"
+      performer: "Greta Lee"
+      person_id: "42043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Princess"
+      performer: "Joanna Lumley"
+      person_id: "56089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marquise - Theresa Du Parc"
+      performer: "Lisa Joyce"
+      person_id: "68004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catherine De Brie"
+      performer: "Liza Sadovy"
+      person_id: "68160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valere"
+      performer: "Mark Rylance"
+      person_id: "74783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "De Brie"
+      performer: "Michael Milligan"
+      person_id: "78989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rene Du Parc"
+      performer: "Robert Lonsdale"
+      person_id: "94443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madeleine Bejart"
+      performer: "Sally Wingert"
+      person_id: "98004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bejart"
+      performer: "Stephen Ouimette"
+      person_id: "101359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "De Brie"
+      performer: "Steve Routman"
+      person_id: "101582"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Claire van+Kampen"
+      person_id: "18437"
+    - department: "direction"
+      role: "associate director"
+      name: "Beatrice Terry"
+      person_id: "8899"
+    - department: "direction"
+      role: "director"
+      name: "Matthew Warchus"
+      person_id: "76790"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Barry Doss"
+      person_id: "8525"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Campbell Young"
+      person_id: "14109"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Chris Cronin"
+      person_id: "17689"
+    - department: "design"
+      role: "lighting designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "scenic designer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "sound designer"
+      name: "Simon N Baker"
+      person_id: "100293"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Ted Mather"
+      person_id: "103246"
+  producers:
+    - role: "producer"
+      name: "Bud Martin"
+      person_id: "13380"
+    - role: "producer (in association with)"
+      name: "Richard Winkler"
+      person_id: "93268"
+  crew:
+    - role: "production stage manager"
+      name: "Ira Mont"
+      person_id: "48368"
+    - role: "stage manager"
+      name: "Matthew Lacey"
+      person_id: "76722"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2010-09-26"
+  last_week: "2011-01-09"
+  weeks: 16
+  total_gross: 4382858
+  total_attendance: 73042
+  total_performances: 101
+  average_ticket: 60.0
+  average_capacity_pct: 58.7
+  best_week: "2010-10-03"
+  best_week_gross: 355030
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2010-09-26"
+      gross: 217164
+      attendance: 4455
+      capacity_pct: 88.48
+      performances: 0
+    - week: "2010-10-03"
+      gross: 355030
+      attendance: 6948
+      capacity_pct: 86.25
+      performances: 0
+    - week: "2010-10-10"
+      gross: 325141
+      attendance: 7095
+      capacity_pct: 88.07
+      performances: 0
+    - week: "2010-10-17"
+      gross: 306375
+      attendance: 5803
+      capacity_pct: 72.03
+      performances: 5
+    - week: "2010-10-24"
+      gross: 344685
+      attendance: 5248
+      capacity_pct: 65.14
+      performances: 8
+    - week: "2010-10-31"
+      gross: 277989
+      attendance: 4256
+      capacity_pct: 52.83
+      performances: 8
+    - week: "2010-11-07"
+      gross: 267537
+      attendance: 4057
+      capacity_pct: 50.36
+      performances: 8
+    - week: "2010-11-14"
+      gross: 302309
+      attendance: 4478
+      capacity_pct: 55.59
+      performances: 8
+    - week: "2010-11-21"
+      gross: 214454
+      attendance: 3697
+      capacity_pct: 45.89
+      performances: 8
+    - week: "2010-11-28"
+      gross: 242441
+      attendance: 3755
+      capacity_pct: 46.61
+      performances: 8
+    - week: "2010-12-05"
+      gross: 216038
+      attendance: 3253
+      capacity_pct: 40.38
+      performances: 8
+    - week: "2010-12-12"
+      gross: 253079
+      attendance: 3770
+      capacity_pct: 46.8
+      performances: 8
+    - week: "2010-12-19"
+      gross: 232383
+      attendance: 3420
+      capacity_pct: 42.45
+      performances: 8
+    - week: "2010-12-26"
+      gross: 184011
+      attendance: 2879
+      capacity_pct: 40.84
+      performances: 7
+    - week: "2011-01-02"
+      gross: 308549
+      attendance: 4483
+      capacity_pct: 49.46
+      performances: 9
+    - week: "2011-01-09"
+      gross: 335673
+      attendance: 5445
+      capacity_pct: 67.59
+      performances: 8
+wikipedia:
+  title: "La Bête (play)"
+  url: "https://en.wikipedia.org/wiki/La_B%C3%AAte_%28play%29"
+  pageid: 8628282
+  match_score: 8
+  summary: "La Bête is a 1991 comedy play by American playwright David Hirson. Written in rhymed couplets of iambic pentameter, the Molière-inspired story, set in 17th-century France, pits dignified, stuffy Elomire, the head of the royal court-sponsored theatre troupe, against the foppish, frivolous street entertainer Valere, whom the troupe's patron, Prince Conti, wishes them to bring aboard. Despite Elomire's violent objections, the company is forced to perform one of Valere's own plays, which results in dramatic changes to the future of Elomire, Valere, and the company itself."
+  plot: null
+  awards_text: "Awards\n1991 Outer Critics Circle Award for Best New Playwright\n1992 Olivier Award for Best Comedy of the Year\nNominations\nTony Award for Best Actor in Play (McGowan)\nTony Award for Best Featured Actor in a Play (Baker)\nTony Award for Best Scenic Design\nTony Award for Best Lighting Design\nTony Award for Best Direction of a Play\nDrama Desk Award for Outstanding New Play\nDrama Desk Award for Outstanding Actor in a Play (McGowan)\nDrama Desk Award for Outstanding Featured Actor in a Play (Baker)\nDrama Desk Award for Outstanding Director of a Play\nDrama Desk Award for Outstanding Costumes\nDrama Desk Award for Outstanding Set Design"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # La Bete
 
 *Revival play · opened 14 October 2010 at the Music Box Theatre, New York*
+
+## Summary
+
+La Bête is a 1991 comedy play by American playwright David Hirson. Written in rhymed couplets of iambic pentameter, the Molière-inspired story, set in 17th-century France, pits dignified, stuffy Elomire, the head of the royal court-sponsored theatre troupe, against the foppish, frivolous street entertainer Valere, whom the troupe's patron, Prince Conti, wishes them to bring aboard. Despite Elomire's violent objections, the company is forced to perform one of Valere's own plays, which results in dramatic changes to the future of Elomire, Valere, and the company itself.
 
 ## Run
 
@@ -34,8 +329,14 @@ sources:
 | Previewed from | — |
 | Closed | 2011-01-09 |
 | Performances | unknown |
-| Theatre | Music Box Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,16 +344,22 @@ sources:
 | --- | --- |
 | Bejart | Stephen Ouimette |
 | Catherine De Brie | Liza Sadovy |
-| De Brie | Michael Milligan, Steve Routman |
+| De Brie | Steve Routman |
+| De Brie | Michael Milligan |
 | Dorine | Greta Lee |
 | Elomire | David Hyde Pierce |
 | Madeleine Bejart | Sally Wingert |
-| Marquise - Theresa Du Parc | Deanne Lorette, Lisa Joyce |
+| Marquise - Theresa Du Parc | Deanne Lorette |
+| Marquise - Theresa Du Parc | Lisa Joyce |
 | Rene Du Parc | Robert Lonsdale |
 | The Princess | Joanna Lumley |
 | Valere | Mark Rylance |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -103,6 +410,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Ira Mont |
 | stage manager | Matthew Lacey |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -113,18 +424,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 16 |
+| First report | 2010-09-26 |
+| Last report | 2011-01-09 |
+| Total gross | $4,382,858 |
+| Paid attendance | 73,042 |
+| Reported performances | 101 |
+| Average ticket | $60.00 |
+| Average capacity | 58.7% |
+| Best week | 2010-10-03 · $355,030 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [La Bête (play)](https://en.wikipedia.org/wiki/La_B%C3%AAte_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

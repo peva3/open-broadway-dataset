@@ -1,30 +1,435 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324055"
 title: "Moon Over Buffalo"
 slug: "moon-over-buffalo-1995"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1995-10-01"
-closing_date: "1996-06-30"
-preview_date: null
-performances: 309
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1995-10-01"
+  closing: "1996-06-30"
+counts:
+  previews: null
+  performances: 309
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1995-10-01"
+      end: "1996-06-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Howard"
+      performer: "Andy Taylor"
+      person_id: "4909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte Hay"
+      performer: "Carol Burnett"
+      person_id: "14680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howard"
+      performer: "David Beach"
+      person_id: "21527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul"
+      performer: "Dennis Ryan"
+      person_id: "23078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Maynard"
+      performer: "James Valentine"
+      person_id: "52240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ethel"
+      performer: "Jane Connell"
+      person_id: "52516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ethel"
+      performer: "Jane Trese"
+      person_id: "52783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eileen"
+      performer: "Kate Miller"
+      person_id: "62089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eileen"
+      performer: "Lannyl Stephens"
+      person_id: "64604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Hay"
+      performer: "Philip Bosco"
+      person_id: "89670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosalind"
+      performer: "Randy Graff"
+      person_id: "91366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Hay"
+      performer: "Richard Poe"
+      person_id: "93046"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "fight director"
+      name: "B H Barry"
+      person_id: "7920"
+    - department: "direction"
+      role: "director"
+      name: "Tom Moore"
+      person_id: "105521"
+    - department: "design"
+      role: "costume designer"
+      name: "Bob Mackie"
+      person_id: "12077"
+    - department: "design"
+      role: "scenic designer"
+      name: "Heidi Landesman"
+      person_id: "44929"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "sound designer"
+      name: "Tony Meola"
+      person_id: "105935"
+  producers:
+    - role: "producer"
+      name: "Elizabeth Williams"
+      person_id: "29807"
+    - role: "associate producer"
+      name: "James J Jundt"
+      person_id: "51693"
+  crew:
+    - role: "production manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "stage manager"
+      name: "Tom Capps"
+      person_id: "105321"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1995-09-17"
+  last_week: "1996-06-30"
+  weeks: 42
+  total_gross: 11370536
+  total_attendance: 317122
+  total_performances: 309
+  average_ticket: 35.86
+  average_capacity_pct: 74.1
+  best_week: "1995-12-31"
+  best_week_gross: 497723
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1995-09-17"
+      gross: 203836
+      attendance: 8376
+      capacity_pct: 92.47
+      performances: 0
+    - week: "1995-09-24"
+      gross: 208659
+      attendance: 7198
+      capacity_pct: 69.53
+      performances: 0
+    - week: "1995-10-01"
+      gross: 274274
+      attendance: 10311
+      capacity_pct: 99.6
+      performances: 1
+    - week: "1995-10-08"
+      gross: 355142
+      attendance: 9704
+      capacity_pct: 93.74
+      performances: 8
+    - week: "1995-10-15"
+      gross: 438178
+      attendance: 9394
+      capacity_pct: 90.75
+      performances: 8
+    - week: "1995-10-22"
+      gross: 416123
+      attendance: 9543
+      capacity_pct: 92.19
+      performances: 8
+    - week: "1995-10-29"
+      gross: 428099
+      attendance: 9680
+      capacity_pct: 93.51
+      performances: 8
+    - week: "1995-11-05"
+      gross: 392449
+      attendance: 9036
+      capacity_pct: 87.29
+      performances: 8
+    - week: "1995-11-12"
+      gross: 377616
+      attendance: 8504
+      capacity_pct: 82.15
+      performances: 8
+    - week: "1995-11-19"
+      gross: 370784
+      attendance: 8100
+      capacity_pct: 78.25
+      performances: 8
+    - week: "1995-11-26"
+      gross: 393236
+      attendance: 8281
+      capacity_pct: 79.99
+      performances: 8
+    - week: "1995-12-03"
+      gross: 424950
+      attendance: 8827
+      capacity_pct: 85.27
+      performances: 8
+    - week: "1995-12-10"
+      gross: 431974
+      attendance: 9234
+      capacity_pct: 89.2
+      performances: 8
+    - week: "1995-12-17"
+      gross: 331404
+      attendance: 7397
+      capacity_pct: 71.45
+      performances: 8
+    - week: "1995-12-24"
+      gross: 215880
+      attendance: 5764
+      capacity_pct: 55.68
+      performances: 8
+    - week: "1995-12-31"
+      gross: 497723
+      attendance: 10412
+      capacity_pct: 100.58
+      performances: 8
+    - week: "1996-01-07"
+      gross: 221610
+      attendance: 6098
+      capacity_pct: 58.91
+      performances: 8
+    - week: "1996-01-14"
+      gross: 257843
+      attendance: 6765
+      capacity_pct: 65.35
+      performances: 8
+    - week: "1996-01-21"
+      gross: 249240
+      attendance: 7177
+      capacity_pct: 69.33
+      performances: 8
+    - week: "1996-01-28"
+      gross: 247413
+      attendance: 7506
+      capacity_pct: 72.51
+      performances: 8
+    - week: "1996-02-04"
+      gross: 228653
+      attendance: 7336
+      capacity_pct: 70.87
+      performances: 8
+    - week: "1996-02-11"
+      gross: 268017
+      attendance: 7789
+      capacity_pct: 75.24
+      performances: 8
+    - week: "1996-02-18"
+      gross: 324933
+      attendance: 8893
+      capacity_pct: 85.91
+      performances: 8
+    - week: "1996-02-25"
+      gross: 344589
+      attendance: 9328
+      capacity_pct: 90.11
+      performances: 8
+    - week: "1996-03-03"
+      gross: 358084
+      attendance: 9628
+      capacity_pct: 93.01
+      performances: 8
+    - week: "1996-03-10"
+      gross: 120619
+      attendance: 5845
+      capacity_pct: 56.46
+      performances: 8
+    - week: "1996-03-17"
+      gross: 139832
+      attendance: 6963
+      capacity_pct: 67.26
+      performances: 8
+    - week: "1996-03-24"
+      gross: 175418
+      attendance: 7078
+      capacity_pct: 68.37
+      performances: 8
+    - week: "1996-03-31"
+      gross: 160237
+      attendance: 6852
+      capacity_pct: 66.19
+      performances: 8
+    - week: "1996-04-07"
+      gross: 119004
+      attendance: 4395
+      capacity_pct: 42.46
+      performances: 8
+    - week: "1996-04-14"
+      gross: 172631
+      attendance: 6466
+      capacity_pct: 62.46
+      performances: 8
+    - week: "1996-04-21"
+      gross: 164196
+      attendance: 6072
+      capacity_pct: 58.66
+      performances: 8
+    - week: "1996-04-28"
+      gross: 175621
+      attendance: 5537
+      capacity_pct: 53.49
+      performances: 8
+    - week: "1996-05-05"
+      gross: 162193
+      attendance: 5253
+      capacity_pct: 50.74
+      performances: 8
+    - week: "1996-05-12"
+      gross: 199444
+      attendance: 5651
+      capacity_pct: 54.59
+      performances: 8
+    - week: "1996-05-19"
+      gross: 244102
+      attendance: 7062
+      capacity_pct: 68.22
+      performances: 8
+    - week: "1996-05-26"
+      gross: 230903
+      attendance: 6532
+      capacity_pct: 63.1
+      performances: 8
+    - week: "1996-06-02"
+      gross: 189079
+      attendance: 5980
+      capacity_pct: 57.77
+      performances: 8
+    - week: "1996-06-09"
+      gross: 200145
+      attendance: 6149
+      capacity_pct: 67.88
+      performances: 7
+    - week: "1996-06-16"
+      gross: 198057
+      attendance: 5951
+      capacity_pct: 65.7
+      performances: 7
+    - week: "1996-06-23"
+      gross: 229073
+      attendance: 7538
+      capacity_pct: 83.22
+      performances: 7
+    - week: "1996-06-30"
+      gross: 229273
+      attendance: 7517
+      capacity_pct: 82.99
+      performances: 7
+wikipedia:
+  title: "Moon Over Buffalo"
+  url: "https://en.wikipedia.org/wiki/Moon_Over_Buffalo"
+  pageid: 3118991
+  match_score: 9
+  summary: "Moon Over Buffalo is a 1995 comic play by Ken Ludwig set in Buffalo, New York in 1953. This play marked the return, after a 30-year absence, of Carol Burnett to the Broadway stage."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Moon Over Buffalo
 
 *Original play · opened 01 October 1995 at the Martin Beck Theatre, New York*
+
+## Summary
+
+Moon Over Buffalo is a 1995 comic play by Ken Ludwig set in Buffalo, New York in 1953. This play marked the return, after a 30-year absence, of Carol Burnett to the Broadway stage.
 
 ## Run
 
@@ -34,23 +439,41 @@ sources:
 | Previewed from | — |
 | Closed | 1996-06-30 |
 | Performances | 309 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Charlotte Hay | Carol Burnett |
-| Eileen | Kate Miller, Lannyl Stephens |
-| Ethel | Jane Connell, Jane Trese |
-| George Hay | Philip Bosco, Richard Poe |
-| Howard | Andy Taylor, David Beach |
+| Eileen | Kate Miller |
+| Eileen | Lannyl Stephens |
+| Ethel | Jane Connell |
+| Ethel | Jane Trese |
+| George Hay | Philip Bosco |
+| George Hay | Richard Poe |
+| Howard | David Beach |
+| Howard | Andy Taylor |
 | Paul | Dennis Ryan |
 | Richard Maynard | James Valentine |
 | Rosalind | Randy Graff |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,6 +509,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production manager | Peter Fulbright |
 | stage manager | Tom Capps |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -94,17 +521,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Steven Beckler |
 | promotions | Scott Walton |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 42 |
+| First report | 1995-09-17 |
+| Last report | 1996-06-30 |
+| Total gross | $11,370,536 |
+| Paid attendance | 317,122 |
+| Reported performances | 309 |
+| Average ticket | $35.86 |
+| Average capacity | 74.1% |
+| Best week | 1995-12-31 · $497,723 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Moon Over Buffalo](https://en.wikipedia.org/wiki/Moon_Over_Buffalo) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

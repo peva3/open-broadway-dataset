@@ -1,25 +1,184 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315122"
 title: "The Anatomist"
 slug: "the-anatomist-1932"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1932-10-24"
-closing_date: null
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Bijou Theatre"
-  city: "New York"
-  id: "7145"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1932-10-24"
+  closing: null
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Bijou Theatre"
+      city: "New York"
+      start: "1932-10-24"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Amelia Dishart"
+      performer: "Audrey Ridgwell"
+      person_id: "7643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Landlord of the Three Tuns"
+      performer: "Barlowe Borland"
+      person_id: "8448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janet"
+      performer: "Bernard Ostertag"
+      person_id: "9659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Augustus Raby"
+      performer: "Denis Gurnsy"
+      person_id: "22938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Belle Dishart"
+      performer: "Eunice Osborne"
+      person_id: "32554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Knox, M.D."
+      performer: "Frank Conroy"
+      person_id: "35321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Davie Paterson"
+      performer: "George Tawde"
+      person_id: "39469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Burke"
+      performer: "Jack McGraw"
+      person_id: "50488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Anderson"
+      performer: "Leslie Barrie"
+      person_id: "66652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessie Ann"
+      performer: "Molly Pearson"
+      person_id: "81555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Paterson"
+      performer: "Paula Bauersmith"
+      person_id: "88116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Burke"
+      performer: "Ralph Cullinan"
+      person_id: "91036"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Thomas Wood Stevens"
+      person_id: "104825"
+  producers:
+    - role: "producer"
+      name: "Frank Conroy"
+      person_id: "35321"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Anatomist
@@ -34,8 +193,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 8 |
-| Theatre | Bijou Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Bijou Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,9 +216,18 @@ sources:
 | Mary Paterson | Paula Bauersmith |
 | Robert Knox, M.D. | Frank Conroy |
 | Walter Anderson | Leslie Barrie |
-| William Burke | Jack McGraw, Ralph Cullinan |
+| William Burke | Jack McGraw |
+| William Burke | Ralph Cullinan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -61,11 +235,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Thomas Wood Stevens |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Frank Conroy |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -73,19 +259,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | James Bridie |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

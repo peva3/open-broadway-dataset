@@ -1,30 +1,200 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323246"
 title: "The Prisoner of Second Avenue"
 slug: "the-prisoner-of-second-avenue-1971"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1971-11-11"
-closing_date: "1973-09-29"
-preview_date: null
-performances: 798
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Eugene O'Neill Theatre"
-  city: "New York"
-  id: "5032"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1971-11-11"
+  closing: "1973-09-29"
+counts:
+  previews: null
+  performances: 798
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Eugene O'Neill Theatre"
+      city: "New York"
+      start: "1971-11-11"
+      end: "1973-09-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Pearl"
+      performer: "Carol Morley"
+      person_id: "14785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pauline"
+      performer: "Dena Dietrich"
+      person_id: "22920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pearl"
+      performer: "Florence Stanley"
+      person_id: "34264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edna Edison"
+      performer: "Lee Grant"
+      person_id: "65619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Edison"
+      performer: "Mitchell Jason"
+      person_id: "81198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mel Edison"
+      performer: "Peter Falk"
+      person_id: "89135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessie"
+      performer: "Tresa Hughes"
+      person_id: "106122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Edison"
+      performer: "Vincent Gardenia"
+      person_id: "107424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roger Keating"
+      performer: "Wisner Washam"
+      person_id: "112058"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "publicity director"
+      name: "Lee Solters"
+      person_id: "65735"
+    - department: "direction"
+      role: "director"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Tom Porter"
+      person_id: "105566"
+    - department: "design"
+      role: "costume designer"
+      name: "Anthea Sylbert"
+      person_id: "6110"
+    - department: "design"
+      role: "hair designer"
+      name: "John Quaglia"
+      person_id: "58371"
+    - department: "design"
+      role: "scenic designer"
+      name: "Richard Sylbert"
+      person_id: "93185"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "producer"
+      name: "Subber"
+      person_id: "97825"
+  crew:
+    - role: "stage manager"
+      name: "Wisner Washam"
+      person_id: "112058"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Prisoner of Second Avenue"
+  url: "https://en.wikipedia.org/wiki/The_Prisoner_of_Second_Avenue"
+  pageid: 1629120
+  match_score: 9
+  summary: "The Prisoner of Second Avenue is a 1975 American black comedy film written by Neil Simon, directed and produced by Melvin Frank and starring Jack Lemmon and Anne Bancroft. Neil Simon adapted the screenplay from his 1971 Broadway play."
+  plot: "The story revolves around the escalating problems of a middle-aged couple living on Second Avenue on the Upper East Side of Manhattan, New York City.  Mel Edison has just lost his job after 22 years of faithful service, and now has to cope with being unemployed at middle age during an economic recession. The action occurs during an intense summer heat wave and a prolonged garbage strike, which exacerbates Edison's plight as he and his wife Edna deal with noisy and argumentative neighbors, loud sounds emanating from Manhattan streets up to their apartment, and even a broad-daylight burglary of their apartment. Mel can't find a job, so Edna goes back to work. Mel eventually suffers a nervous breakdown, and it is up to the loving care of his brother Harry, his sisters, and, mostly, Edna, to try to restore him to a new reality."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Prisoner of Second Avenue
 
 *Original play · opened 11 November 1971 at the Eugene O'Neill Theatre, New York*
+
+## Summary
+
+The Prisoner of Second Avenue is a 1975 American black comedy film written by Neil Simon, directed and produced by Melvin Frank and starring Jack Lemmon and Anne Bancroft. Neil Simon adapted the screenplay from his 1971 Broadway play.
 
 ## Run
 
@@ -34,22 +204,38 @@ sources:
 | Previewed from | — |
 | Closed | 1973-09-29 |
 | Performances | 798 |
-| Theatre | Eugene O'Neill Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Eugene O'Neill Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Edna Edison | Lee Grant |
-| Harry Edison | Mitchell Jason, Vincent Gardenia |
+| Harry Edison | Vincent Gardenia |
+| Harry Edison | Mitchell Jason |
 | Jessie | Tresa Hughes |
 | Mel Edison | Peter Falk |
 | Pauline | Dena Dietrich |
-| Pearl | Carol Morley, Florence Stanley |
+| Pearl | Carol Morley |
+| Pearl | Florence Stanley |
 | Roger Keating | Wisner Washam |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,6 +271,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Wisner Washam |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -93,17 +283,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Neil Simon |
 | theatre owner / operator | Inc. Nancy Enterprises |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The story revolves around the escalating problems of a middle-aged couple living on Second Avenue on the Upper East Side of Manhattan, New York City.  Mel Edison has just lost his job after 22 years of faithful service, and now has to cope with being unemployed at middle age during an economic recession. The action occurs during an intense summer heat wave and a prolonged garbage strike, which exacerbates Edison's plight as he and his wife Edna deal with noisy and argumentative neighbors, loud sounds emanating from Manhattan streets up to their apartment, and even a broad-daylight burglary of their apartment. Mel can't find a job, so Edna goes back to work. Mel eventually suffers a nervous breakdown, and it is up to the loving care of his brother Harry, his sisters, and, mostly, Edna, to try to restore him to a new reality.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Prisoner of Second Avenue](https://en.wikipedia.org/wiki/The_Prisoner_of_Second_Avenue) (CC BY-SA).

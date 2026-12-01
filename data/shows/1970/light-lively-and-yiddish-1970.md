@@ -1,25 +1,275 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2737"
 title: "Light, Lively and Yiddish"
 slug: "light-lively-and-yiddish-1970"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1970-10-27"
-closing_date: "1971-01-09"
-preview_date: null
-performances: 87
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1970-10-27"
+  closing: "1971-01-09"
+counts:
+  previews: null
+  performances: 87
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1970-10-27"
+      end: "1971-01-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Hershele"
+      performer: "Ben Bonn"
+      person_id: "9145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hershele of Ostropolie"
+      performer: "Ben Bonus"
+      person_id: "9146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kvas Seller"
+      performer: "David Carey"
+      person_id: "21601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Narrator"
+      performer: "David Ellin"
+      person_id: "21702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gitele"
+      performer: "Diane Cypkin"
+      person_id: "23358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Eileen McCabe"
+      person_id: "28774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Harry Endicott"
+      person_id: "43937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Helen Butleroff"
+      person_id: "45044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jack Dyville"
+      person_id: "50213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joseph Tripolino"
+      person_id: "60068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rag Seller"
+      performer: "Leon Liebgold"
+      person_id: "66238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bagel Woman"
+      performer: "Lili Liliana"
+      person_id: "67224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Maggie Masullo"
+      person_id: "71640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marcia Brooks"
+      person_id: "72145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zelde"
+      performer: "Mina Bern"
+      person_id: "80204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sosye"
+      performer: "Miriam Kressyn"
+      person_id: "80411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dumpling Woman/Innkeeper"
+      performer: "Reizi Bozyk"
+      person_id: "92093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Innkeeper"
+      performer: "Reizl Bozyk"
+      person_id: "92094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Robyn Kessler"
+      person_id: "95218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nokhem"
+      performer: "Seymour Rexite"
+      person_id: "99390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Toni Masuilo"
+      person_id: "105805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Tony Masullo"
+      person_id: "105930"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Eli Rubinstein"
+      person_id: "29301"
+    - department: "music"
+      role: "conductor"
+      name: "Renee Solomon"
+      person_id: "92231"
+    - department: "music"
+      role: "bookwriter/lyricist"
+      name: "Sylvia Younin"
+      person_id: "102739"
+    - department: "direction"
+      role: "choreographer"
+      name: "Felix Fibich"
+      person_id: "33612"
+    - department: "direction"
+      role: "director"
+      name: "Mina Bern"
+      person_id: "80204"
+    - department: "design"
+      role: "costume designer"
+      name: "Sylvia Friedlander"
+      person_id: "102652"
+  producers:
+    - role: "producer"
+      name: "Sol Dickstein"
+      person_id: "100461"
+  crew:
+    - role: "stage manager"
+      name: "Bernard Sauer"
+      person_id: "9683"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Light, Lively and Yiddish
@@ -34,15 +284,30 @@ sources:
 | Previewed from | — |
 | Closed | 1971-01-09 |
 | Performances | 87 |
-| Theatre | Belasco Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Bagel Woman | Lili Liliana |
-| Dancer | Eileen McCabe, Harry Endicott, Helen Butleroff, Jack Dyville, Joseph Tripolino, Maggie Masullo, Marcia Brooks, Robyn Kessler, Toni Masuilo, Tony Masullo |
+| Dancer | Toni Masuilo |
+| Dancer | Tony Masullo |
+| Dancer | Eileen McCabe |
+| Dancer | Harry Endicott |
+| Dancer | Helen Butleroff |
+| Dancer | Jack Dyville |
+| Dancer | Joseph Tripolino |
+| Dancer | Maggie Masullo |
+| Dancer | Marcia Brooks |
+| Dancer | Robyn Kessler |
 | Dumpling Woman/Innkeeper | Reizi Bozyk |
 | English Narrator | David Ellin |
 | Gitele | Diane Cypkin |
@@ -55,7 +320,11 @@ sources:
 | Sosye | Miriam Kressyn |
 | Zelde | Mina Bern |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -92,6 +361,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Bernard Sauer |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -100,17 +373,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | additional material | M Gershenson |
 | settings | Josef Ijaky |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

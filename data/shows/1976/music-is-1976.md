@@ -1,30 +1,370 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6127"
 title: "Music Is"
 slug: "music-is-1976"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1976-12-20"
-closing_date: "1976-12-26"
-preview_date: null
-performances: 8
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "St. James Theatre"
-  city: "New York"
-  id: "5077"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1976-12-20"
+  closing: "1976-12-26"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "St. James Theatre (Broadway)"
+      city: "New York"
+      start: "1976-12-20"
+      end: "1976-12-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Cupid"
+      performer: "Ann Crowley"
+      person_id: "5230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Court"
+      performer: "Carolann Page"
+      person_id: "14854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Viola"
+      performer: "Catherine Cox"
+      person_id: "15349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Malvolio"
+      performer: "Christopher Hewett"
+      person_id: "18091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Court"
+      performer: "Dana Kyle"
+      person_id: "20796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Shakespeare"
+      performer: "Daniel Ben Zali"
+      person_id: "20865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer #1"
+      performer: "David Brummel"
+      person_id: "21567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke Orsino"
+      performer: "David Holliday"
+      person_id: "21854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Toby Belch"
+      performer: "David Sabin"
+      person_id: "22242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Court"
+      performer: "Dawn Herbert"
+      person_id: "22482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Court"
+      performer: "Dennis Daniels"
+      person_id: "23023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier"
+      performer: "Denny Shearer"
+      person_id: "23098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Musician (Reeds)"
+      performer: "Donald Hettinger"
+      person_id: "24270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier"
+      performer: "Doug Carfrae"
+      person_id: "25575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier"
+      performer: "Helena Andreyko"
+      person_id: "45718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Court"
+      performer: "Jason McAuliffe"
+      person_id: "53160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier"
+      performer: "Jim Corti"
+      person_id: "55464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Andrew Aguecheek"
+      performer: "Joe Ponazecki"
+      person_id: "56470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sebastian"
+      performer: "Joel Higgins"
+      person_id: "56584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria"
+      performer: "Laura Waterbury"
+      person_id: "65033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antonio"
+      performer: "Marc Jordan"
+      person_id: "72013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier"
+      performer: "Melanie Vaughan"
+      person_id: "78051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier"
+      performer: "Mimi B Wallace"
+      person_id: "80165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain"
+      performer: "Paul Michael"
+      person_id: "87844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olivia"
+      performer: "Sherry Mathis"
+      person_id: "99827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Musician (Guitar)"
+      performer: "Steve Uscher"
+      person_id: "101605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Court"
+      performer: "Susan Elizabeth Scott"
+      person_id: "102081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Court"
+      performer: "Wayne Mattson"
+      person_id: "109610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valentine"
+      performer: "William McClary"
+      person_id: "111142"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "musical director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "composer"
+      name: "Richard Adler"
+      person_id: "92460"
+    - department: "music"
+      role: "lyricist"
+      name: "Will Holt"
+      person_id: "109980"
+    - department: "music"
+      role: "dance/vocal arrangements"
+      name: "William Cox"
+      person_id: "110437"
+    - department: "direction"
+      role: "director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "assistant director"
+      name: "Judith Abbott"
+      person_id: "60666"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "design"
+      role: "scenic designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "lighting designer"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "costume designer"
+      name: "Lewis D Rampino"
+      person_id: "67008"
+  producers:
+    - role: "producer"
+      name: "Edward R. Downe Jr."
+      person_id: "28228"
+  crew:
+    - role: "production stage manager"
+      name: "Bob D Bernard"
+      person_id: "11969"
+    - role: "assistant stage manager"
+      name: "Christopher Adler"
+      person_id: "18001"
+    - role: "stage manager"
+      name: "Elise Warner"
+      person_id: "29447"
+  orchestra:
+    - instrument: "reeds"
+      performer: "Donald Hettinger"
+      person_id: "24270"
+      chair: null
+    - instrument: "guitar"
+      performer: "Steve Uscher"
+      person_id: "101605"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Music Is"
+  url: "https://en.wikipedia.org/wiki/Music_Is"
+  pageid: 24398218
+  match_score: 4
+  summary: "Music Is is a musical with a book by George Abbott, music by Richard Adler, and lyrics by Will Holt. It is the second musical adaptation of the William Shakespeare play Twelfth Night, following Your Own Thing in 1968."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Music Is
 
 *Original musical · opened 20 December 1976 at the St. James Theatre (Broadway), New York*
+
+## Summary
+
+Music Is is a musical with a book by George Abbott, music by Richard Adler, and lyrics by Will Holt. It is the second musical adaptation of the William Shakespeare play Twelfth Night, following Your Own Thing in 1968.
 
 ## Run
 
@@ -34,8 +374,14 @@ sources:
 | Previewed from | — |
 | Closed | 1976-12-26 |
 | Performances | 8 |
-| Theatre | St. James Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | St. James Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,12 +391,23 @@ sources:
 | Captain | Paul Michael |
 | Court Musician (Guitar) | Steve Uscher |
 | Court Musician (Reeds) | Donald Hettinger |
-| Courtier | Denny Shearer, Doug Carfrae, Helena Andreyko, Jim Corti, Melanie Vaughan, Mimi B Wallace |
+| Courtier | Denny Shearer |
+| Courtier | Doug Carfrae |
+| Courtier | Helena Andreyko |
+| Courtier | Jim Corti |
+| Courtier | Melanie Vaughan |
+| Courtier | Mimi B Wallace |
 | Cupid | Ann Crowley |
 | Duke Orsino | David Holliday |
 | Malvolio | Christopher Hewett |
 | Maria | Laura Waterbury |
-| Member of the Court | Carolann Page, Dana Kyle, Dawn Herbert, Dennis Daniels, Jason McAuliffe, Susan Elizabeth Scott, Wayne Mattson |
+| Member of the Court | Susan Elizabeth Scott |
+| Member of the Court | Wayne Mattson |
+| Member of the Court | Carolann Page |
+| Member of the Court | Dana Kyle |
+| Member of the Court | Dawn Herbert |
+| Member of the Court | Dennis Daniels |
+| Member of the Court | Jason McAuliffe |
 | Officer #1 | David Brummel |
 | Olivia | Sherry Mathis |
 | Sebastian | Joel Higgins |
@@ -60,7 +417,11 @@ sources:
 | Viola | Catherine Cox |
 | William Shakespeare | Daniel Ben Zali |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -123,16 +484,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on play) | William Shakespeare |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Music Is](https://en.wikipedia.org/wiki/Music_Is) (CC BY-SA).

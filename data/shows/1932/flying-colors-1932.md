@@ -1,30 +1,563 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4582"
 title: "Flying Colors"
 slug: "flying-colors-1932"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1932-09-15"
-closing_date: "1933-01-25"
-preview_date: null
-performances: 188
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Imperial Theatre"
-  city: "New York"
-  id: "5042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1932-09-15"
+  closing: "1933-01-25"
+counts:
+  previews: null
+  performances: 188
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Imperial Theatre (Broadway)"
+      city: "New York"
+      start: "1932-09-15"
+      end: "1933-01-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Aida Conkey"
+      person_id: "1416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Albertina Vitak"
+      person_id: "2328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Louisiana Hayride\" Performer"
+      performer: "Alfreda Allman"
+      person_id: "3086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Louisiana Hayride\" Performer"
+      performer: "Billie Yarbo"
+      person_id: "11442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Louisiana Hayride\" Performer"
+      performer: "Bobby Johns"
+      person_id: "12296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Shine On Your Shoes\" Performer"
+      performer: "Buddy Ebsen"
+      person_id: "13419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mother Told Me So\" Performer"
+      performer: "Carol Renwick"
+      person_id: "14810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Harvey Woofter Five Point Plan\" Performer"
+      performer: "Charles Butterworth"
+      person_id: "16030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mein Kleine Akrobat\" Performer"
+      performer: "Clifton Webb"
+      person_id: "19138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Louisiana Hayride\" Performer"
+      performer: "Consuello Harris"
+      person_id: "19638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "David Johns"
+      person_id: "21891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dolores Townsend"
+      person_id: "23840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dora White"
+      person_id: "24558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mother Told Me So\" Performer"
+      performer: "Dorothy Dodd"
+      person_id: "25024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Louisiana Hayride\" Performer"
+      performer: "Elida Webb"
+      person_id: "29317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Louisiana Hayride\" Performer"
+      performer: "Elsie Burrows"
+      person_id: "30304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Enez Early"
+      person_id: "31015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Evelyn Monte"
+      person_id: "32958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mother Told Me So\" Performer"
+      performer: "Florence Chumbecos"
+      person_id: "33977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Frances Nevins"
+      person_id: "34771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Christmas Card\" Performer"
+      performer: "George Kirk"
+      person_id: "38970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Christmas Card\" Performer"
+      performer: "George Magis"
+      person_id: "39080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "George Raymond"
+      person_id: "39297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mama"
+      performer: "Helen Carrington"
+      person_id: "45055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"It Was Never Like This\" Performer"
+      performer: "Imogene Coca"
+      person_id: "48186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mother Told Me So\" Performer"
+      performer: "Irene McBride"
+      person_id: "48506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Louisiana Hayride\" Performer"
+      performer: "Jackie Godfrey"
+      person_id: "50798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mother Told Me So\" Performer"
+      performer: "Janet Carver"
+      person_id: "52844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jay Wilson"
+      person_id: "53368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Alone Together\" Singer"
+      performer: "Jean Sargent"
+      person_id: "53740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Christmas Card\" Performer"
+      performer: "John Walsh"
+      person_id: "58778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "\"i\" John Walsh"
+      person_id: "58779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine"
+      performer: "June Blossom"
+      person_id: "61383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Katherine Laughlin"
+      person_id: "62312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Katherine Mullowny"
+      person_id: "62348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Shine On Your Shoes\" Performer"
+      performer: "Larry Adler"
+      person_id: "64634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Louisiana Hayride\" Performer"
+      performer: "Leonore Cox"
+      person_id: "66542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mother Told Me So\" Performer"
+      performer: "Lillian Duncan"
+      person_id: "67351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Christmas Card\" Performer"
+      performer: "Lloyd Ericson"
+      person_id: "68226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lucille Cole"
+      person_id: "69863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Louisiana Hayride\" Performer"
+      performer: "Lucille Wilson"
+      person_id: "69972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Maxine Darrow"
+      person_id: "77475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mildred Davenport"
+      person_id: "79734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Shine On Your Shoes\" Performer"
+      performer: "Monette Moore"
+      person_id: "81638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Morrie Siegel"
+      person_id: "81838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Muriel Cook"
+      person_id: "82912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Louisiana Hayride\" Performer"
+      performer: "Myrtle Quinland"
+      person_id: "83216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mother Told Me So\" Performer"
+      performer: "Nancy Dolin"
+      person_id: "83463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Patsy Kelly"
+      person_id: "87307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Sister Act\" Performer"
+      performer: "Philip Loeb"
+      person_id: "89777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Phyllis Cameron"
+      person_id: "90018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rosalie Trego"
+      person_id: "95963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mother Told Me So\" Performer"
+      performer: "Ruth Gormley"
+      person_id: "97179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Now That The Party is Over\" Performer"
+      performer: "Tamara Geva"
+      person_id: "102987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mother Told Me So\" Performer"
+      performer: "Teddy West"
+      person_id: "103366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Vera Bracken"
+      person_id: "106827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Oliver"
+      performer: "Vilma Ebsen"
+      person_id: "107364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Virginia Whitmore"
+      person_id: "108076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Louisiana Hayride\" Performer"
+      performer: "Wilhelmina Gray"
+      person_id: "109905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Christmas Card\" Performer"
+      performer: "William Miley"
+      person_id: "111184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Wilma Roeloff"
+      person_id: "111854"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Arthur Schwartz"
+      person_id: "7290"
+    - department: "direction"
+      role: "choreographer"
+      name: "Albertina Rasch"
+      person_id: "2325"
+    - department: "direction"
+      role: "director"
+      name: "Charles Sherman"
+      person_id: "16977"
+    - department: "design"
+      role: "lighting designer"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
+      role: "costume designer"
+      name: "Thomas Dennis Williams"
+      person_id: "104428"
+  producers:
+    - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+  crew:
+    - role: "assistant stage manager"
+      name: "Albert Wyart"
+      person_id: "2294"
+    - role: "stage manager"
+      name: "Frank Hall"
+      person_id: "35527"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Flying Colors (musical)"
+  url: "https://en.wikipedia.org/wiki/Flying_Colors_%28musical%29"
+  pageid: 10639850
+  match_score: 13
+  summary: "Flying Colors is a musical revue with a book, lyrics, and music by Arthur Schwartz and Howard Dietz and sketch contributions by George S. Kaufman, Corey Ford, and Charles Sherman.\nThe Broadway production opened on September 15, 1932, at the Imperial Theatre, closing on January 25, 1933, after 188 performances.\nDirected by Dietz and choreographed by Albertina Rasch, \nthe cast included Clifton Webb, Patsy Kelly, Imogene Coca, Larry Adler, Charles Butterworth, Tamara Geva, Buddy and Vilma Ebsen, and Billie Yarbo."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Flying Colors
 
 *Original revue · opened 15 September 1932 at the Imperial Theatre (Broadway), New York*
+
+## Summary
+
+Flying Colors is a musical revue with a book, lyrics, and music by Arthur Schwartz and Howard Dietz and sketch contributions by George S. Kaufman, Corey Ford, and Charles Sherman.
+The Broadway production opened on September 15, 1932, at the Imperial Theatre, closing on January 25, 1933, after 188 performances.
+Directed by Dietz and choreographed by Albertina Rasch, 
+the cast included Clifton Webb, Patsy Kelly, Imogene Coca, Larry Adler, Charles Butterworth, Tamara Geva, Buddy and Vilma Ebsen, and Billie Yarbo.
 
 ## Run
 
@@ -34,29 +567,86 @@ sources:
 | Previewed from | — |
 | Closed | 1933-01-25 |
 | Performances | 188 |
-| Theatre | Imperial Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Imperial Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| "A Christmas Card" Performer | George Kirk, George Magis, John Walsh, Lloyd Ericson, William Miley |
-| "A Shine On Your Shoes" Performer | Buddy Ebsen, Larry Adler, Monette Moore |
+| "A Christmas Card" Performer | William Miley |
+| "A Christmas Card" Performer | George Kirk |
+| "A Christmas Card" Performer | George Magis |
+| "A Christmas Card" Performer | John Walsh |
+| "A Christmas Card" Performer | Lloyd Ericson |
+| "A Shine On Your Shoes" Performer | Buddy Ebsen |
+| "A Shine On Your Shoes" Performer | Larry Adler |
+| "A Shine On Your Shoes" Performer | Monette Moore |
 | "Alone Together" Singer | Jean Sargent |
 | "It Was Never Like This" Performer | Imogene Coca |
-| "Louisiana Hayride" Performer | Alfreda Allman, Billie Yarbo, Bobby Johns, Consuello Harris, Elida Webb, Elsie Burrows, Jackie Godfrey, Leonore Cox, Lucille Wilson, Myrtle Quinland, Wilhelmina Gray |
+| "Louisiana Hayride" Performer | Wilhelmina Gray |
+| "Louisiana Hayride" Performer | Billie Yarbo |
+| "Louisiana Hayride" Performer | Bobby Johns |
+| "Louisiana Hayride" Performer | Consuello Harris |
+| "Louisiana Hayride" Performer | Elida Webb |
+| "Louisiana Hayride" Performer | Elsie Burrows |
+| "Louisiana Hayride" Performer | Alfreda Allman |
+| "Louisiana Hayride" Performer | Jackie Godfrey |
+| "Louisiana Hayride" Performer | Leonore Cox |
+| "Louisiana Hayride" Performer | Lucille Wilson |
+| "Louisiana Hayride" Performer | Myrtle Quinland |
 | "Mein Kleine Akrobat" Performer | Clifton Webb |
-| "Mother Told Me So" Performer | Carol Renwick, Dorothy Dodd, Florence Chumbecos, Irene McBride, Janet Carver, Lillian Duncan, Nancy Dolin, Ruth Gormley, Teddy West |
+| "Mother Told Me So" Performer | Teddy West |
+| "Mother Told Me So" Performer | Carol Renwick |
+| "Mother Told Me So" Performer | Dorothy Dodd |
+| "Mother Told Me So" Performer | Florence Chumbecos |
+| "Mother Told Me So" Performer | Irene McBride |
+| "Mother Told Me So" Performer | Janet Carver |
+| "Mother Told Me So" Performer | Lillian Duncan |
+| "Mother Told Me So" Performer | Nancy Dolin |
+| "Mother Told Me So" Performer | Ruth Gormley |
 | "Now That The Party is Over" Performer | Tamara Geva |
 | "Sister Act" Performer | Philip Loeb |
 | "The Harvey Woofter Five Point Plan" Performer | Charles Butterworth |
 | Katherine | June Blossom |
 | Mama | Helen Carrington |
 | Mrs. Oliver | Vilma Ebsen |
-| Performer | "i" John Walsh, Aida Conkey, Albertina Vitak, David Johns, Dolores Townsend, Dora White, Enez Early, Evelyn Monte, Frances Nevins, George Raymond, Jay Wilson, Katherine Laughlin, Katherine Mullowny, Lucille Cole, Maxine Darrow, Mildred Davenport, Morrie Siegel, Muriel Cook, Patsy Kelly, Phyllis Cameron, Rosalie Trego, Vera Bracken, Virginia Whitmore, Wilma Roeloff |
+| Performer | Vera Bracken |
+| Performer | Virginia Whitmore |
+| Performer | Wilma Roeloff |
+| Performer | Aida Conkey |
+| Performer | David Johns |
+| Performer | Albertina Vitak |
+| Performer | Dolores Townsend |
+| Performer | Dora White |
+| Performer | Enez Early |
+| Performer | Evelyn Monte |
+| Performer | Frances Nevins |
+| Performer | George Raymond |
+| Performer | Jay Wilson |
+| Performer | "i" John Walsh |
+| Performer | Katherine Laughlin |
+| Performer | Katherine Mullowny |
+| Performer | Lucille Cole |
+| Performer | Maxine Darrow |
+| Performer | Mildred Davenport |
+| Performer | Morrie Siegel |
+| Performer | Muriel Cook |
+| Performer | Patsy Kelly |
+| Performer | Phyllis Cameron |
+| Performer | Rosalie Trego |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -93,23 +683,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Albert Wyart |
 | stage manager | Frank Hall |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | settings/lighting | Norman Bel Geddes |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Flying Colors (musical)](https://en.wikipedia.org/wiki/Flying_Colors_%28musical%29) (CC BY-SA).

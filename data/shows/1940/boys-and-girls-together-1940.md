@@ -1,25 +1,503 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3673"
 title: "Boys and Girls Together"
 slug: "boys-and-girls-together-1940"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1940-10-01"
-closing_date: "1941-03-15"
-preview_date: null
-performances: 191
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1940-10-01"
+  closing: "1941-03-15"
+counts:
+  previews: null
+  performances: 191
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1940-10-01"
+      end: "1941-03-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Adair Dollar"
+      person_id: "748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Al Baron"
+      person_id: "1535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Betty Bartley"
+      person_id: "10476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Down Mexico Way\" Girl"
+      performer: "Billie Bernice"
+      person_id: "11343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One Boy"
+      performer: "Dave Apollon"
+      person_id: "21382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Davenie Watson"
+      person_id: "21462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dell Parker"
+      person_id: "22849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Helping Boy"
+      performer: "Dick Remy"
+      person_id: "23516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy Koster"
+      person_id: "25208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Stout Girl"
+      performer: "Dot Remy"
+      person_id: "25540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Drucilla Strain"
+      person_id: "25850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herself"
+      performer: "Ebe Willy"
+      person_id: "26505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Boy"
+      performer: "Ed Wynn"
+      person_id: "26649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Sun Will Be Up in the Morning\" Dancer"
+      performer: "Edna Sedgewick"
+      person_id: "27544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Edna Sedgwick"
+      person_id: "27545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Eleanor Brown"
+      person_id: "28990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Girl"
+      performer: "Eleanore Marek"
+      person_id: "29227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Himself"
+      performer: "Ersilio Willy"
+      person_id: "31683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moving Boy"
+      performer: "Eugene Willy"
+      person_id: "32477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Latin in Me\" Dancer"
+      performer: "Florence Foster"
+      person_id: "34040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Boy"
+      performer: "Frank La Varre"
+      person_id: "35654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Down Mexico Way\" Girl"
+      performer: "Georgia Jarvis"
+      person_id: "39728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Gloria Costa"
+      person_id: "41041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gloria Gaffey"
+      person_id: "41063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Down Mexico Way\" Girl"
+      performer: "Hazel Nevin"
+      person_id: "44790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Helen Devlin"
+      person_id: "45130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herself"
+      performer: "Hermina Willy"
+      person_id: "46871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss \"Rainbow Room\""
+      performer: "Ione Smith"
+      person_id: "48343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss \"Monte Carlo\""
+      performer: "Iris Marshall"
+      person_id: "48623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Call Boy"
+      performer: "Jack Connover"
+      person_id: "50156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Down Mexico Way\" Girl"
+      performer: "Jane Petri"
+      person_id: "52716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Catsup on the Moon\" Singer"
+      performer: "Jane Pickens"
+      person_id: "52719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jerry Cooper"
+      person_id: "54906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John McManus"
+      person_id: "58129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Girl"
+      performer: "Kay Paulsen"
+      person_id: "62873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kay Paulson"
+      person_id: "62874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lucienne  Ashour"
+      person_id: "69807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A French Girl and Boy"
+      performer: "Lucienne and Ashour"
+      person_id: "69815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss \"Stork Club\""
+      performer: "Lynn Lawrence"
+      person_id: "70448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Tom Boy"
+      performer: "Marjorie Knapp"
+      person_id: "74426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Mary Ann Parker"
+      person_id: "75550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wynnsome Dancing Girl"
+      performer: "Mary Joan Martin"
+      person_id: "75927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Maude Carroll"
+      person_id: "76942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mira Stephans"
+      person_id: "80358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Patricia Deering"
+      person_id: "86964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Paul La Varre"
+      person_id: "87767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Phyllis Colt"
+      person_id: "90023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Latin in Me\" Dancer"
+      performer: "Renee De Marco"
+      person_id: "92182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Dancing Girl"
+      performer: "Sally Craven"
+      person_id: "97910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Six Willys"
+      person_id: "103914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charming Boy"
+      performer: "Tony De+Marco"
+      person_id: "105872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Down Mexico Way\" Girl"
+      performer: "Trudy Burke"
+      person_id: "106248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Walter Long"
+      person_id: "109179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Himself"
+      performer: "Willie Willy"
+      person_id: "111788"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "lyricist"
+      name: "Jack Yellen"
+      person_id: "50770"
+    - department: "direction"
+      role: "choreographer"
+      name: "Albertina Rasch"
+      person_id: "2325"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Ed Wynn"
+      person_id: "26649"
+    - department: "direction"
+      role: "choreographer (additional choreography)"
+      name: "Tony De+Marco"
+      person_id: "105872"
+    - department: "design"
+      role: "costume designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "scenic designer"
+      name: "Oden Waller"
+      person_id: "85665"
+  producers: []
+  crew:
+    - role: "general stage manager"
+      name: "Al Baron"
+      person_id: "1535"
+    - role: "stage manager"
+      name: "Herbert Burns"
+      person_id: "46544"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Boys and Girls Together
@@ -34,16 +512,27 @@ sources:
 | Previewed from | — |
 | Closed | 1941-03-15 |
 | Performances | 191 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | "Catsup on the Moon" Singer | Jane Pickens |
-| "Down Mexico Way" Girl | Billie Bernice, Georgia Jarvis, Hazel Nevin, Jane Petri, Trudy Burke |
-| "The Latin in Me" Dancer | Florence Foster, Renee De Marco |
+| "Down Mexico Way" Girl | Trudy Burke |
+| "Down Mexico Way" Girl | Billie Bernice |
+| "Down Mexico Way" Girl | Georgia Jarvis |
+| "Down Mexico Way" Girl | Hazel Nevin |
+| "Down Mexico Way" Girl | Jane Petri |
+| "The Latin in Me" Dancer | Florence Foster |
+| "The Latin in Me" Dancer | Renee De Marco |
 | "The Sun Will Be Up in the Morning" Dancer | Edna Sedgewick |
 | A Call Boy | Jack Connover |
 | A Dancing Girl | Sally Craven |
@@ -54,19 +543,48 @@ sources:
 | Another Boy | Frank La Varre |
 | Another Girl | Kay Paulsen |
 | Charming Boy | Tony De+Marco |
-| Herself | Ebe Willy, Hermina Willy |
-| Himself | Ersilio Willy, Willie Willy |
+| Herself | Ebe Willy |
+| Herself | Hermina Willy |
+| Himself | Willie Willy |
+| Himself | Ersilio Willy |
 | Miss "Monte Carlo" | Iris Marshall |
 | Miss "Rainbow Room" | Ione Smith |
 | Miss "Stork Club" | Lynn Lawrence |
 | Moving Boy | Eugene Willy |
 | One Boy | Dave Apollon |
 | Other Girl | Eleanore Marek |
-| Performer | Adair Dollar, Al Baron, Dell Parker, Dorothy Koster, Drucilla Strain, Edna Sedgwick, Gloria Gaffey, Jerry Cooper, John McManus, Kay Paulson, Lucienne  Ashour, Maude Carroll, Mira Stephans, Patricia Deering, Paul La Varre, Phyllis Colt, The Six Willys, Walter Long |
+| Performer | The Six Willys |
+| Performer | Walter Long |
+| Performer | Al Baron |
+| Performer | Dell Parker |
+| Performer | Dorothy Koster |
+| Performer | Drucilla Strain |
+| Performer | Edna Sedgwick |
+| Performer | Gloria Gaffey |
+| Performer | Jerry Cooper |
+| Performer | John McManus |
+| Performer | Kay Paulson |
+| Performer | Lucienne  Ashour |
+| Performer | Adair Dollar |
+| Performer | Maude Carroll |
+| Performer | Mira Stephans |
+| Performer | Patricia Deering |
+| Performer | Paul La Varre |
+| Performer | Phyllis Colt |
 | The Boy | Ed Wynn |
-| Wynnsome Dancing Girl | Betty Bartley, Davenie Watson, Eleanor Brown, Gloria Costa, Helen Devlin, Mary Ann Parker, Mary Joan Martin |
+| Wynnsome Dancing Girl | Betty Bartley |
+| Wynnsome Dancing Girl | Davenie Watson |
+| Wynnsome Dancing Girl | Eleanor Brown |
+| Wynnsome Dancing Girl | Gloria Costa |
+| Wynnsome Dancing Girl | Helen Devlin |
+| Wynnsome Dancing Girl | Mary Ann Parker |
+| Wynnsome Dancing Girl | Mary Joan Martin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -105,6 +623,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general stage manager | Al Baron |
 | stage manager | Herbert Burns |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -114,17 +636,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | music arrangements (additional) | Don Walker |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

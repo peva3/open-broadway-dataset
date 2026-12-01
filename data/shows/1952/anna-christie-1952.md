@@ -1,30 +1,194 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322022"
 title: "Anna Christie"
 slug: "anna-christie-1952"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1952-01-23"
-closing_date: "1952-02-02"
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1952-01-23"
+  closing: "1952-02-02"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1952-01-23"
+      end: "1952-02-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Chris Christopherson"
+      performer: "Art Smith"
+      person_id: "6795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Postman"
+      performer: "Arthur O'Connell"
+      person_id: "7210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Christopherson"
+      performer: "Celeste Holm"
+      person_id: "15706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Longshoreman"
+      performer: "Ely Segall"
+      person_id: "30515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny-the-Priest"
+      performer: "Frank Rowan"
+      person_id: "35911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marthy Owen"
+      performer: "Grace Valentine"
+      person_id: "41712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry"
+      performer: "Jerry Paris"
+      person_id: "55003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mat Burke"
+      performer: "Kevin McCarthy"
+      person_id: "63676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Lou Gilbert"
+      person_id: "68887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Longshoreman"
+      performer: "Matt Resnick"
+      person_id: "76619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnson"
+      performer: "Robert Anderson"
+      person_id: "93693"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Michael Gordon"
+      person_id: "78712"
+    - department: "design"
+      role: "costume designer"
+      name: "Emeline C Roche"
+      person_id: "30543"
+  producers:
+    - role: "producer"
+      name: "Harald Bromley"
+      person_id: "43151"
+  crew:
+    - role: "production manager"
+      name: "Billy Matthews"
+      person_id: "11573"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Anna Christie"
+  url: "https://en.wikipedia.org/wiki/Anna_Christie"
+  pageid: 175032
+  match_score: 7
+  summary: "Anna Christie is a play in four acts by Eugene O'Neill. It made its Broadway debut at the Vanderbilt Theatre on November 2, 1921. O'Neill received the 1922 Pulitzer Prize for Drama for this work. According to historian Paul Avrich, the character of Anna Christie was based on Christine Ell, an anarchist cook in Greenwich Village, who was the lover of Edward Mylius, a Belgian-born radical living in England who libeled the British king George V."
+  plot: "Anna Christie is the story of a former prostitute who falls in love, but runs into difficulty in turning her life around."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Anna Christie
 
 *Revival play · opened 23 January 1952 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+Anna Christie is a play in four acts by Eugene O'Neill. It made its Broadway debut at the Vanderbilt Theatre on November 2, 1921. O'Neill received the 1922 Pulitzer Prize for Drama for this work. According to historian Paul Avrich, the character of Anna Christie was based on Christine Ell, an anarchist cook in Greenwich Village, who was the lover of Edward Mylius, a Belgian-born radical living in England who libeled the British king George V.
 
 ## Run
 
@@ -34,14 +198,21 @@ sources:
 | Previewed from | — |
 | Closed | 1952-02-02 |
 | Performances | 8 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| A Longshoreman | Ely Segall, Matt Resnick |
+| A Longshoreman | Ely Segall |
+| A Longshoreman | Matt Resnick |
 | A Postman | Arthur O'Connell |
 | Anna Christopherson | Celeste Holm |
 | Chris Christopherson | Art Smith |
@@ -52,7 +223,15 @@ sources:
 | Mat Burke | Kevin McCarthy |
 | Sailor | Lou Gilbert |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -78,23 +257,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production manager | Billy Matthews |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Eugene O'Neill |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Anna Christie is the story of a former prostitute who falls in love, but runs into difficulty in turning her life around.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Anna Christie](https://en.wikipedia.org/wiki/Anna_Christie) (CC BY-SA).

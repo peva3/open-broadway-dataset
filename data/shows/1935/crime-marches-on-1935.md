@@ -1,25 +1,328 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314078"
 title: "Crime Marches On"
 slug: "crime-marches-on-1935"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1935-10-23"
-closing_date: null
-preview_date: null
-performances: 45
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1935-10-23"
+  closing: null
+counts:
+  previews: null
+  performances: 45
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1935-10-23"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Editor Fitch"
+      performer: "Arling Alcine"
+      person_id: "6621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Bruce Evans"
+      person_id: "13164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J.J. Smith"
+      performer: "Charles D Brown"
+      person_id: "16136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horace P. Swan"
+      performer: "Charles Halton"
+      person_id: "16434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claribel Gibbons"
+      performer: "Claribel Bressel"
+      person_id: "18673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "B. Wellington Carlisle"
+      performer: "Donald Randolph"
+      person_id: "24356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Woman"
+      performer: "Edith Shayne"
+      person_id: "27190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bus Guide"
+      performer: "Edward Emerson"
+      person_id: "27847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orchestra Leader"
+      performer: "Edward Lissman"
+      person_id: "28084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magnolia"
+      performer: "Elaine Ivans"
+      person_id: "28887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Russell Gibbons"
+      performer: "Elisha Cook Jr."
+      person_id: "29452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolan"
+      performer: "F Charles Keane"
+      person_id: "33160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tenant"
+      performer: "Foster J Williams"
+      person_id: "34466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Husband"
+      performer: "Frank Watts"
+      person_id: "36073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace"
+      performer: "Gay Seabrook"
+      person_id: "37836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Finkelstein"
+      performer: "Grace Mills"
+      person_id: "41637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk"
+      performer: "Henry Brooks"
+      person_id: "46026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Whetmore"
+      performer: "Jean Shelby"
+      person_id: "53748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Gibbons"
+      performer: "John Kries"
+      person_id: "57907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Radio Actor"
+      performer: "John M James"
+      person_id: "58018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Business Man"
+      performer: "Karl Kohrs"
+      person_id: "61905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lenore Gibbons"
+      performer: "Lenore Lonergan"
+      person_id: "66012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lester Gibbons"
+      performer: "Lester Lonergan III"
+      person_id: "66845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phyllis"
+      performer: "Mary Rogers"
+      person_id: "76225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milly"
+      performer: "May Marshal"
+      person_id: "77717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Woman"
+      performer: "Minna Watts"
+      person_id: "80271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Woman"
+      performer: "Minnette Barrett"
+      person_id: "80276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nonnie Gibbons"
+      performer: "Nonnie Edwards"
+      person_id: "85164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Fiore"
+      performer: "Paul Huber"
+      person_id: "87705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bud Gibbons"
+      performer: "R Birrell Rawls"
+      person_id: "90627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Wheeler"
+      performer: "Robert E Perry"
+      person_id: "94032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elevator Starter"
+      performer: "Walter Wagner"
+      person_id: "109352"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Root"
+      person_id: "58457"
+  producers:
+    - role: "producer"
+      name: "John Tuerk"
+      person_id: "58702"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Crime Marches On
@@ -34,8 +337,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 45 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -74,7 +383,15 @@ sources:
 | Tenant | Foster J Williams |
 | Third Woman | Minnette Barrett |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -94,25 +411,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | John Tuerk |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Bertrand Robinson |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,246 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323804"
 title: "Whodunnit"
 slug: "whodunnit-1982"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1982-12-30"
-closing_date: "1983-05-15"
-preview_date: null
-performances: 157
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Biltmore Theatre"
-  city: "New York"
-  id: "5199"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1982-12-30"
+  closing: "1983-05-15"
+counts:
+  previews: null
+  performances: 157
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Biltmore Theatre"
+      city: "New York"
+      start: "1982-12-30"
+      end: "1983-05-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lady Tremurrain"
+      performer: "Barbara Baxley"
+      person_id: "8128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inspector Bowden"
+      performer: "Fred Gwynne"
+      person_id: "36426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andreas Capodistriou"
+      performer: "George Hearn"
+      person_id: "38879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archibald Perkins"
+      performer: "Gordon Chater"
+      person_id: "41254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dame Edith Runcible"
+      performer: "Hermione Baddeley"
+      person_id: "46873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant"
+      performer: "Jeffrey Alan Chandler"
+      person_id: "54267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Silas Bazeby"
+      performer: "Jerome Dempsey"
+      person_id: "54795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lavinia Hargreaves"
+      performer: "Johanna Leister"
+      person_id: "56695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roger Dashwell"
+      performer: "John Glover"
+      person_id: "57566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rear-Admiral Knatchbull Folliatt"
+      performer: "John Hallow"
+      person_id: "57641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lavinia Hargreaves"
+      performer: "Lauren Thompson"
+      person_id: "65100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Tremurrain"
+      performer: "Patricia Gage"
+      person_id: "86986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant"
+      performer: "Robert Nadir"
+      person_id: "94582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rear-Admiral Knatchbull Folliatt"
+      performer: "Ronald Drake"
+      person_id: "95746"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Michael Kahn"
+      person_id: "78828"
+    - department: "design"
+      role: "scenic designer"
+      name: "Andrew Jackness"
+      person_id: "4724"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Lawrence Metzler"
+      person_id: "65355"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "costume designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "make-up designer"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Randy Drake"
+      person_id: "91362"
+    - department: "design"
+      role: "sound designer"
+      name: "Richard Fitzgerald"
+      person_id: "92720"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Whitney Blausen"
+      person_id: "109802"
+  producers:
+    - role: "producer"
+      name: "Douglas Urbanski"
+      person_id: "25757"
+  crew:
+    - role: "production stage manager"
+      name: "Frank Marino"
+      person_id: "35723"
+    - role: "stage manager"
+      name: "Judith Binus"
+      person_id: "60673"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Whodunnit (play)"
+  url: "https://en.wikipedia.org/wiki/Whodunnit_%28play%29"
+  pageid: 12739075
+  match_score: 8
+  summary: "Whodunnit? is a play written by Anthony Shaffer in 1977, originally called The Case of the Oily Levantine."
+  plot: "Whodunnit? is a comedy / mystery play.  The first act follows the traditional conventions of a country house mystery with an assortment of suspects, but in the second act it becomes apparent that nobody is truly what they seem."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Whodunnit
 
 *Original play · opened 30 December 1982 at the Biltmore Theatre, New York*
+
+## Summary
+
+Whodunnit? is a play written by Anthony Shaffer in 1977, originally called The Case of the Oily Levantine.
 
 ## Run
 
@@ -34,8 +250,14 @@ sources:
 | Previewed from | — |
 | Closed | 1983-05-15 |
 | Performances | 157 |
-| Theatre | Biltmore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Biltmore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,14 +267,26 @@ sources:
 | Archibald Perkins | Gordon Chater |
 | Dame Edith Runcible | Hermione Baddeley |
 | Inspector Bowden | Fred Gwynne |
-| Lady Tremurrain | Barbara Baxley, Patricia Gage |
-| Lavinia Hargreaves | Johanna Leister, Lauren Thompson |
-| Rear-Admiral Knatchbull Folliatt | John Hallow, Ronald Drake |
+| Lady Tremurrain | Barbara Baxley |
+| Lady Tremurrain | Patricia Gage |
+| Lavinia Hargreaves | Johanna Leister |
+| Lavinia Hargreaves | Lauren Thompson |
+| Rear-Admiral Knatchbull Folliatt | John Hallow |
+| Rear-Admiral Knatchbull Folliatt | Ronald Drake |
 | Roger Dashwell | John Glover |
-| Sergeant | Jeffrey Alan Chandler, Robert Nadir |
+| Sergeant | Jeffrey Alan Chandler |
+| Sergeant | Robert Nadir |
 | Silas Bazeby | Jerome Dempsey |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -91,6 +325,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Frank Marino |
 | stage manager | Judith Binus |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -102,17 +340,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre operator | The Messrs Nederlander |
 | theatre owner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Whodunnit? is a comedy / mystery play.  The first act follows the traditional conventions of a country house mystery with an assortment of suspects, but in the second act it becomes apparent that nobody is truly what they seem.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Whodunnit (play)](https://en.wikipedia.org/wiki/Whodunnit_%28play%29) (CC BY-SA).

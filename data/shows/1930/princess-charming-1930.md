@@ -1,30 +1,909 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2184"
 title: "Princess Charming"
 slug: "princess-charming-1930"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1930-10-13"
-closing_date: null
-preview_date: null
-performances: 56
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Imperial Theatre"
-  city: "New York"
-  id: "5042"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1930-10-13"
+  closing: null
+counts:
+  previews: null
+  performances: 56
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Imperial Theatre (Broadway)"
+      city: "New York"
+      start: "1930-10-13"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Adeline Bendon"
+      person_id: "1059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Agatha Johann"
+      person_id: "1266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Albert Leroy"
+      person_id: "2144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Andor Keller"
+      person_id: "4514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ann Hardman"
+      person_id: "5288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Anne Goddard"
+      person_id: "5826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Arduino Muzzie"
+      person_id: "6504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bart Schilling"
+      person_id: "8621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Basil Rallis"
+      person_id: "8677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Beatrice Lauri"
+      person_id: "8822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie"
+      performer: "Betty Gallagher"
+      person_id: "10599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Billy Sallier"
+      person_id: "11613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Brian Davis"
+      person_id: "12835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carola Taylor"
+      person_id: "14851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Donald Gordon"
+      person_id: "24253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Donald Plover"
+      person_id: "24353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lulu"
+      performer: "Dorothea James"
+      person_id: "24808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Nodine"
+      person_id: "25308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivanoff"
+      performer: "Douglass Dumbrille"
+      person_id: "25769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page"
+      performer: "Mchale"
+      person_id: "25906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edna Bunte"
+      person_id: "27392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edouard Grobe"
+      person_id: "27599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edward Young"
+      person_id: "28405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elsie Kain"
+      person_id: "30369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Erle Danley"
+      person_id: "31403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Lieutenant"
+      performer: "Ernest McChesney"
+      person_id: "31544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Evelyn Dallas"
+      person_id: "32847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Elaine of Novia"
+      performer: "Evelyn Herbert"
+      person_id: "32903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Evelyn Monte"
+      person_id: "32958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anastasia"
+      performer: "Frances Markey"
+      person_id: "34742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frances Wise"
+      person_id: "34881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Fred Barry"
+      person_id: "36302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Fred Brook"
+      person_id: "36323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christian II of Elyria"
+      performer: "George Grossmith"
+      person_id: "38821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Howard Johnson"
+      person_id: "47445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aide de Camp to the King"
+      performer: "Howard St John"
+      person_id: "47543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ilus de Pongo"
+      person_id: "48165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colette"
+      performer: "Irene Bostick"
+      person_id: "48399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Israfel Weinstein"
+      person_id: "49066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack Henry James"
+      person_id: "50329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack Lister"
+      person_id: "50429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack Stevens"
+      person_id: "50683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack Var"
+      person_id: "50716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Dowling"
+      person_id: "51419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jeanette Bradley"
+      person_id: "53861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wanda Navarro"
+      performer: "Jeanne Aubert"
+      person_id: "53928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joanna Parker"
+      person_id: "56098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Fulco"
+      person_id: "57499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant of the Elyria"
+      performer: "John Kane"
+      person_id: "57858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Krikoff"
+      person_id: "57908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Mangum"
+      person_id: "58058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Walsh"
+      person_id: "58778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joseph Carey"
+      person_id: "59472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Josephine Wolfe"
+      person_id: "60279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "June English"
+      person_id: "61419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kay Burnell"
+      person_id: "62815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lee Nugent"
+      person_id: "65691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Leo Tatzin"
+      person_id: "66145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Leon Dunar"
+      person_id: "66199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Leon Nash"
+      person_id: "66251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Leslie Ostrander"
+      person_id: "66743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lewis Moore"
+      person_id: "67045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Louise Allen"
+      person_id: "69337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Louise Hansen"
+      person_id: "69471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mabel Potter"
+      person_id: "71079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marguerite Slattery"
+      person_id: "73009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marie Grimaldi"
+      person_id: "73495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marion Santre"
+      person_id: "74194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Martha Wilbert"
+      person_id: "75183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Maurice Siegel"
+      person_id: "77228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Merrit Moore"
+      person_id: "78296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mildred Turner"
+      person_id: "79913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nona Otero"
+      person_id: "85152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Norma Nash"
+      person_id: "85324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pam Sweeny"
+      person_id: "86604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pat Quinton"
+      person_id: "86855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Patricia Whitney"
+      person_id: "87127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Patty Hastings"
+      person_id: "87393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attorney General"
+      performer: "Paul Huber"
+      person_id: "87705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peggy Dolan"
+      person_id: "88535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peggy Sickle"
+      person_id: "88689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Portia Grafton"
+      person_id: "90354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Chamberlain to the King"
+      performer: "Raoul De Tisne"
+      person_id: "91405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ray Covert"
+      person_id: "91495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Regina Kovale"
+      person_id: "91994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Torrelli of the Cruiser Elyria"
+      performer: "Robert Halliday"
+      person_id: "94201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Marco"
+      person_id: "94495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Saidler"
+      person_id: "94774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron Sigman"
+      performer: "Roy Gordon"
+      person_id: "96541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ruth Cook"
+      person_id: "97105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ruth Hayden"
+      person_id: "97214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ruth Sproul"
+      person_id: "97425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Serge Ury"
+      person_id: "99292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stella Kehr"
+      person_id: "101064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tessie Pearson"
+      person_id: "103615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Thomas Bourke"
+      person_id: "104365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tom Kelly"
+      person_id: "105465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irving Huff"
+      performer: "Victor Moore"
+      person_id: "107209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Virginia Allen"
+      person_id: "107778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Walter Asmus"
+      person_id: "108921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Walter Wandell"
+      person_id: "109356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Hagen"
+      person_id: "110785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Leon"
+      person_id: "111065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Prevost"
+      person_id: "111334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Ritter"
+      person_id: "111396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Ruppel"
+      person_id: "111424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wilma Kaye"
+      person_id: "111849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marguerite"
+      performer: "Wilma Roeloff"
+      person_id: "111854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wynne Ralph"
+      person_id: "112174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Veronique"
+      performer: "Yvonne Grey"
+      person_id: "112415"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Alfred Goodman"
+      person_id: "2946"
+    - department: "music"
+      role: "composer"
+      name: "Arthur Swartz"
+      person_id: "7337"
+    - department: "music"
+      role: "lyricist"
+      name: "Arthur Wimperis"
+      person_id: "7399"
+    - department: "direction"
+      role: "director"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
+    - department: "design"
+      role: "costume designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "scenic designer"
+      name: "Joseph Urban"
+      person_id: "60074"
+  producers:
+    - role: "producer"
+      name: "Arthur Swanstrom"
+      person_id: "7336"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Princess Charming"
+  url: "https://en.wikipedia.org/wiki/Princess_Charming"
+  pageid: 69312446
+  match_score: 4
+  summary: "Princess Charming may refer to:\n\nPrincess Charming (operetta), an operetta by Albert Szirmai\nPrincess Charming (film), a 1934 British musical comedy film, based on the operetta\nPrincess Charming (Philippine TV series), a 2007 Philippine television drama series\nPrincess Charming (German TV series), a 2021 German reality dating show\n\"Princess Charming\", a song by Pussy Riot from Matriarchy Now"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Princess Charming
 
 *Original musical · opened 13 October 1930 at the Imperial Theatre (Broadway), New York*
+
+## Summary
+
+Princess Charming may refer to:
+
+Princess Charming (operetta), an operetta by Albert Szirmai
+Princess Charming (film), a 1934 British musical comedy film, based on the operetta
+Princess Charming (Philippine TV series), a 2007 Philippine television drama series
+Princess Charming (German TV series), a 2021 German reality dating show
+"Princess Charming", a song by Pussy Riot from Matriarchy Now
 
 ## Run
 
@@ -34,8 +913,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 56 |
-| Theatre | Imperial Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Imperial Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,7 +933,97 @@ sources:
 | Captain Torrelli of the Cruiser Elyria | Robert Halliday |
 | Christian II of Elyria | George Grossmith |
 | Colette | Irene Bostick |
-| Ensemble | Adeline Bendon, Agatha Johann, Albert Leroy, Andor Keller, Ann Hardman, Anne Goddard, Arduino Muzzie, Bart Schilling, Basil Rallis, Beatrice Lauri, Billy Sallier, Brian Davis, Carola Taylor, Donald Gordon, Donald Plover, Dorothy Nodine, Edna Bunte, Edouard Grobe, Edward Young, Elsie Kain, Erle Danley, Evelyn Dallas, Evelyn Monte, Frances Wise, Fred Barry, Fred Brook, Howard Johnson, Ilus de Pongo, Israfel Weinstein, Jack Henry James, Jack Lister, Jack Stevens, Jack Var, James Dowling, Jeanette Bradley, Joanna Parker, John Fulco, John Krikoff, John Mangum, John Walsh, Joseph Carey, Josephine Wolfe, June English, Kay Burnell, Lee Nugent, Leo Tatzin, Leon Dunar, Leon Nash, Leslie Ostrander, Lewis Moore, Louise Allen, Louise Hansen, Mabel Potter, Marguerite Slattery, Marie Grimaldi, Marion Santre, Martha Wilbert, Maurice Siegel, Merrit Moore, Mildred Turner, Nona Otero, Norma Nash, Pam Sweeny, Pat Quinton, Patricia Whitney, Patty Hastings, Peggy Dolan, Peggy Sickle, Portia Grafton, Ray Covert, Regina Kovale, Robert Marco, Robert Saidler, Ruth Cook, Ruth Hayden, Ruth Sproul, Serge Ury, Stella Kehr, Tessie Pearson, Thomas Bourke, Tom Kelly, Virginia Allen, Walter Asmus, Walter Wandell, William Hagen, William Leon, William Prevost, William Ritter, William Ruppel, Wilma Kaye, Wynne Ralph |
+| Ensemble | Stella Kehr |
+| Ensemble | Tessie Pearson |
+| Ensemble | Thomas Bourke |
+| Ensemble | Tom Kelly |
+| Ensemble | Adeline Bendon |
+| Ensemble | Virginia Allen |
+| Ensemble | Walter Asmus |
+| Ensemble | Walter Wandell |
+| Ensemble | William Hagen |
+| Ensemble | William Leon |
+| Ensemble | William Prevost |
+| Ensemble | William Ritter |
+| Ensemble | William Ruppel |
+| Ensemble | Wilma Kaye |
+| Ensemble | Wynne Ralph |
+| Ensemble | Billy Sallier |
+| Ensemble | Agatha Johann |
+| Ensemble | Brian Davis |
+| Ensemble | Carola Taylor |
+| Ensemble | Albert Leroy |
+| Ensemble | Donald Gordon |
+| Ensemble | Donald Plover |
+| Ensemble | Dorothy Nodine |
+| Ensemble | Edna Bunte |
+| Ensemble | Edouard Grobe |
+| Ensemble | Edward Young |
+| Ensemble | Elsie Kain |
+| Ensemble | Erle Danley |
+| Ensemble | Evelyn Dallas |
+| Ensemble | Evelyn Monte |
+| Ensemble | Frances Wise |
+| Ensemble | Fred Barry |
+| Ensemble | Fred Brook |
+| Ensemble | Andor Keller |
+| Ensemble | Howard Johnson |
+| Ensemble | Ilus de Pongo |
+| Ensemble | Israfel Weinstein |
+| Ensemble | Jack Henry James |
+| Ensemble | Jack Lister |
+| Ensemble | Jack Stevens |
+| Ensemble | Jack Var |
+| Ensemble | James Dowling |
+| Ensemble | Ann Hardman |
+| Ensemble | Jeanette Bradley |
+| Ensemble | Joanna Parker |
+| Ensemble | John Fulco |
+| Ensemble | John Krikoff |
+| Ensemble | John Mangum |
+| Ensemble | Anne Goddard |
+| Ensemble | John Walsh |
+| Ensemble | Joseph Carey |
+| Ensemble | Josephine Wolfe |
+| Ensemble | June English |
+| Ensemble | Kay Burnell |
+| Ensemble | Arduino Muzzie |
+| Ensemble | Lee Nugent |
+| Ensemble | Leo Tatzin |
+| Ensemble | Leon Dunar |
+| Ensemble | Leon Nash |
+| Ensemble | Leslie Ostrander |
+| Ensemble | Lewis Moore |
+| Ensemble | Louise Allen |
+| Ensemble | Louise Hansen |
+| Ensemble | Mabel Potter |
+| Ensemble | Marguerite Slattery |
+| Ensemble | Marie Grimaldi |
+| Ensemble | Marion Santre |
+| Ensemble | Martha Wilbert |
+| Ensemble | Maurice Siegel |
+| Ensemble | Merrit Moore |
+| Ensemble | Mildred Turner |
+| Ensemble | Nona Otero |
+| Ensemble | Norma Nash |
+| Ensemble | Bart Schilling |
+| Ensemble | Pam Sweeny |
+| Ensemble | Basil Rallis |
+| Ensemble | Pat Quinton |
+| Ensemble | Patricia Whitney |
+| Ensemble | Patty Hastings |
+| Ensemble | Beatrice Lauri |
+| Ensemble | Peggy Dolan |
+| Ensemble | Peggy Sickle |
+| Ensemble | Portia Grafton |
+| Ensemble | Ray Covert |
+| Ensemble | Regina Kovale |
+| Ensemble | Robert Marco |
+| Ensemble | Robert Saidler |
+| Ensemble | Ruth Cook |
+| Ensemble | Ruth Hayden |
+| Ensemble | Ruth Sproul |
+| Ensemble | Serge Ury |
 | Irving Huff | Victor Moore |
 | Ivanoff | Douglass Dumbrille |
 | Lieutenant of the Elyria | John Kane |
@@ -62,7 +1037,11 @@ sources:
 | Veronique | Yvonne Grey |
 | Wanda Navarro | Jeanne Aubert |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -91,25 +1070,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Arthur Swanstrom |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Laurie Wylie |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Princess Charming](https://en.wikipedia.org/wiki/Princess_Charming) (CC BY-SA).

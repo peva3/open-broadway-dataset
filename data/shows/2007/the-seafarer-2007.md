@@ -1,30 +1,316 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11359"
 title: "The Seafarer"
 slug: "the-seafarer-2007"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2007-12-06"
-closing_date: "2008-03-30"
-preview_date: null
-performances: 133
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2007-12-06"
+  closing: "2008-03-30"
+counts:
+  previews: null
+  performances: 133
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "2007-12-06"
+      end: "2008-03-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mr. Lockhart"
+      performer: "CiarÃ¡n Hinds"
+      person_id: "18248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivan Curry"
+      performer: "Conleth Hill"
+      person_id: "19427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James \"Sharky\" Harkin"
+      performer: "David Morse"
+      person_id: "22080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicky Giblin"
+      performer: "Declan Mooney"
+      person_id: "22755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Harkin"
+      performer: "Jim Norton"
+      person_id: "55529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Harkin"
+      performer: "Peter Rogan"
+      person_id: "89404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicky Giblin"
+      performer: "\"i\" Sean Mahon"
+      person_id: "99148"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Conor McPherson"
+      person_id: "19490"
+    - department: "direction"
+      role: "associate director"
+      name: "Mark Schneider"
+      person_id: "74792"
+    - department: "direction"
+      role: "fight director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Barry Doss"
+      person_id: "8525"
+    - department: "design"
+      role: "sound designer"
+      name: "Matthew Smethurst Evans"
+      person_id: "76776"
+    - department: "design"
+      role: "lighting designer"
+      name: "Neil Austin"
+      person_id: "84098"
+    - department: "design"
+      role: "scenic designer"
+      name: "Rae Smith"
+      person_id: "90933"
+    - department: "design"
+      role: "website designer"
+      name: "Situation Marketing"
+      person_id: "100363"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+  crew:
+    - role: "production stage manager"
+      name: "Barclay Stiff"
+      person_id: "8440"
+    - role: "stage manager"
+      name: "Mary Kathryn Flynt"
+      person_id: "75948"
+    - role: "production manager"
+      name: "Rose Palombo"
+      person_id: "96204"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2007-11-04"
+  last_week: "2008-03-30"
+  weeks: 22
+  total_gross: 4512348
+  total_attendance: 76919
+  total_performances: 133
+  average_ticket: 58.66
+  average_capacity_pct: 63.2
+  best_week: "2008-03-30"
+  best_week_gross: 322073
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2007-11-04"
+      gross: 91379
+      attendance: 1999
+      capacity_pct: 36.61
+      performances: 0
+    - week: "2007-11-11"
+      gross: 62157
+      attendance: 1404
+      capacity_pct: 45.0
+      performances: 0
+    - week: "2007-11-18"
+      gross: 0
+      attendance: 0
+      capacity_pct: 0.0
+      performances: 0
+    - week: "2007-11-25"
+      gross: 0
+      attendance: 0
+      capacity_pct: 0.0
+      performances: 0
+    - week: "2007-12-02"
+      gross: 62149
+      attendance: 1235
+      capacity_pct: 31.67
+      performances: 0
+    - week: "2007-12-09"
+      gross: 136727
+      attendance: 2405
+      capacity_pct: 38.54
+      performances: 5
+    - week: "2007-12-16"
+      gross: 238605
+      attendance: 4590
+      capacity_pct: 73.56
+      performances: 8
+    - week: "2007-12-23"
+      gross: 274489
+      attendance: 4892
+      capacity_pct: 78.4
+      performances: 8
+    - week: "2007-12-30"
+      gross: 309393
+      attendance: 4426
+      capacity_pct: 70.93
+      performances: 8
+    - week: "2008-01-06"
+      gross: 240757
+      attendance: 3721
+      capacity_pct: 59.63
+      performances: 8
+    - week: "2008-01-13"
+      gross: 297402
+      attendance: 4740
+      capacity_pct: 75.96
+      performances: 8
+    - week: "2008-01-20"
+      gross: 316212
+      attendance: 4995
+      capacity_pct: 79.24
+      performances: 8
+    - week: "2008-01-27"
+      gross: 266206
+      attendance: 4348
+      capacity_pct: 68.97
+      performances: 8
+    - week: "2008-02-03"
+      gross: 235698
+      attendance: 4067
+      capacity_pct: 64.51
+      performances: 8
+    - week: "2008-02-10"
+      gross: 243080
+      attendance: 4106
+      capacity_pct: 65.13
+      performances: 8
+    - week: "2008-02-17"
+      gross: 260751
+      attendance: 4364
+      capacity_pct: 69.23
+      performances: 8
+    - week: "2008-02-24"
+      gross: 240954
+      attendance: 4301
+      capacity_pct: 68.23
+      performances: 8
+    - week: "2008-03-02"
+      gross: 214188
+      attendance: 3744
+      capacity_pct: 59.39
+      performances: 8
+    - week: "2008-03-09"
+      gross: 216724
+      attendance: 3919
+      capacity_pct: 62.17
+      performances: 8
+    - week: "2008-03-16"
+      gross: 232524
+      attendance: 4217
+      capacity_pct: 66.89
+      performances: 8
+    - week: "2008-03-23"
+      gross: 250880
+      attendance: 4374
+      capacity_pct: 69.38
+      performances: 8
+    - week: "2008-03-30"
+      gross: 322073
+      attendance: 5072
+      capacity_pct: 80.46
+      performances: 8
+wikipedia:
+  title: "The Seafarer (play)"
+  url: "https://en.wikipedia.org/wiki/The_Seafarer_%28play%29"
+  pageid: 14116365
+  match_score: 8
+  summary: "The Seafarer is a 2006 play by Irish playwright Conor McPherson. It is set on Christmas Eve in Baldoyle, a coastal suburb north of Dublin city. The play centres on James \"Sharky\" Harkin, an alcoholic who has recently returned to live with his blind, ageing brother, Richard Harkin. As Sharky attempts to stay off the bottle during the holidays, he contends with the hard-drinking, irascible Richard and his own haunted conscience. It was nominated for multiple Tony Awards as well as the Olivier Award and Evening Standard Award for Best Play.\nThe name of the play links it to the Anglo-Saxon poem The Seafarer."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Seafarer
 
 *Original play · opened 06 December 2007 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+The Seafarer is a 2006 play by Irish playwright Conor McPherson. It is set on Christmas Eve in Baldoyle, a coastal suburb north of Dublin city. The play centres on James "Sharky" Harkin, an alcoholic who has recently returned to live with his blind, ageing brother, Richard Harkin. As Sharky attempts to stay off the bottle during the holidays, he contends with the hard-drinking, irascible Richard and his own haunted conscience. It was nominated for multiple Tony Awards as well as the Olivier Award and Evening Standard Award for Best Play.
+The name of the play links it to the Anglo-Saxon poem The Seafarer.
 
 ## Run
 
@@ -34,8 +320,14 @@ sources:
 | Previewed from | — |
 | Closed | 2008-03-30 |
 | Performances | 133 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,10 +336,20 @@ sources:
 | Ivan Curry | Conleth Hill |
 | James "Sharky" Harkin | David Morse |
 | Mr. Lockhart | CiarÃ¡n Hinds |
-| Nicky Giblin | "i" Sean Mahon, Declan Mooney |
-| Richard Harkin | Jim Norton, Peter Rogan |
+| Nicky Giblin | Declan Mooney |
+| Nicky Giblin | "i" Sean Mahon |
+| Richard Harkin | Jim Norton |
+| Richard Harkin | Peter Rogan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,6 +391,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Barclay Stiff |
 | stage manager | Mary Kathryn Flynt |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +403,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | David Benken |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 22 |
+| First report | 2007-11-04 |
+| Last report | 2008-03-30 |
+| Total gross | $4,512,348 |
+| Paid attendance | 76,919 |
+| Reported performances | 133 |
+| Average ticket | $58.66 |
+| Average capacity | 63.2% |
+| Best week | 2008-03-30 · $322,073 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Seafarer (play)](https://en.wikipedia.org/wiki/The_Seafarer_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

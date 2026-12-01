@@ -1,25 +1,203 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321254"
 title: "Little Glass Clock"
 slug: "little-glass-clock-1956"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1956-03-26"
-closing_date: "1956-03-31"
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1956-03-26"
+  closing: "1956-03-31"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1956-03-26"
+      end: "1956-03-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Gisele"
+      performer: "Angela Thornton"
+      person_id: "4992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marechal Francios de Sevres"
+      performer: "Bramwell Fletcher"
+      person_id: "12634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julien"
+      performer: "Donald Somers"
+      person_id: "24376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Armand"
+      performer: "Douglas Watson"
+      person_id: "25763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabrielle"
+      performer: "Eva Gabor"
+      person_id: "32604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Drummer Boy"
+      performer: "Fred Baker"
+      person_id: "36298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "His Majesty Louis XV"
+      performer: "George Curzon"
+      person_id: "38563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General de Courcelles"
+      performer: "John McGiver"
+      person_id: "58117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hyppolite"
+      performer: "Norman Barrs"
+      person_id: "85358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abbe Matignon"
+      performer: "Reginald Gardiner"
+      person_id: "92040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cardinal Pio Di Amadori"
+      performer: "Richard Longman"
+      person_id: "92928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lieutenant"
+      performer: "Robert Carroll"
+      person_id: "93858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Soldier"
+      performer: "Theodore George"
+      person_id: "104137"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "design"
+      role: "scenic designer"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "lighting designer"
+      name: "Charles Lisanby"
+      person_id: "16650"
+  producers:
+    - role: "producer (in association with)"
+      name: "Julius Fleischmann"
+      person_id: "61341"
+    - role: "producer"
+      name: "Richard Meyers"
+      person_id: "92984"
+  crew:
+    - role: "stage manager"
+      name: "Elliot Martin"
+      person_id: "30057"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Little Glass Clock
@@ -34,8 +212,14 @@ sources:
 | Previewed from | — |
 | Closed | 1956-03-31 |
 | Performances | 8 |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -55,7 +239,15 @@ sources:
 | Julien | Donald Somers |
 | Marechal Francios de Sevres | Bramwell Fletcher |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,23 +275,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Elliot Martin |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Hugh Mills |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

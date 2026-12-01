@@ -4,11 +4,18 @@ from __future__ import annotations
 
 import argparse
 from collections import Counter
+from datetime import date
 from pathlib import Path
 
-from .obd import Dataset
+from .discover import build as build_discovered
+from .grosses import BoxOffice, load_corgis, load_playbill, match, merge
+from .obd import Dataset, Show
+from .playbill import fetch_range
 from .render import file_slug, render_show
 from .roles import department
+from .wikipedia import load_index, resolve_all
+
+DEFAULT_CACHE = Path("data/cache/wikipedia")
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -21,56 +28,150 @@ def main(argv: list[str] | None = None) -> int:
     gen.add_argument("--min-year", type=int, default=1927)
     gen.add_argument("--limit", type=int, default=0)
     gen.add_argument("--id", dest="show_id", default=None, help="render a single production id")
+    gen.add_argument(
+        "--wiki", type=Path, default=DEFAULT_CACHE / "index.json",
+        help="Wikipedia match index written by the enrich command",
+    )
+    gen.add_argument(
+        "--grosses", type=Path, default=Path("data/raw/corgis/broadway.csv"),
+        help="CORGIS weekly gross CSV (fallback when Playbill cache is absent)",
+    )
+    gen.add_argument(
+        "--playbill", type=Path, default=Path("data/cache/playbill"),
+        help="Playbill weekly gross cache written by the boxoffice command",
+    )
+    gen.add_argument(
+        "--no-discover", action="store_true",
+        help="do not add runs found in the box-office cache but missing from the seed",
+    )
+
+    enrich = sub.add_parser("enrich", help="resolve productions to Wikipedia articles")
+    enrich.add_argument("--data", type=Path, default=Path("data/raw/obd"))
+    enrich.add_argument("--cache", type=Path, default=DEFAULT_CACHE / "index.json")
+    enrich.add_argument("--pages", type=Path, default=DEFAULT_CACHE / "pages")
+    enrich.add_argument("--min-year", type=int, default=1927)
+    enrich.add_argument("--min-performances", type=int, default=0)
+    enrich.add_argument("--limit", type=int, default=0)
+    enrich.add_argument("--refresh", action="store_true")
+
+    box = sub.add_parser("boxoffice", help="fetch Playbill weekly gross reports")
+    box.add_argument("--start", type=date.fromisoformat, default=date(1985, 6, 9))
+    box.add_argument("--end", type=date.fromisoformat, default=date.today())
+    box.add_argument("--cache", type=Path, default=Path("data/cache/playbill"))
+    box.add_argument("--delay", type=float, default=0.15)
+    box.add_argument("--workers", type=int, default=4)
 
     stats = sub.add_parser("stats", help="report coverage of the seed dataset")
     stats.add_argument("--data", type=Path, default=Path("data/raw/obd"))
     stats.add_argument("--min-year", type=int, default=1927)
 
     args = parser.parse_args(argv)
+    if args.command == "boxoffice":
+        return _boxoffice(args)
     dataset = Dataset.load(args.data)
     if args.command == "generate":
         return _generate(dataset, args)
+    if args.command == "enrich":
+        return _enrich(dataset, args)
     return _stats(dataset, args.min_year)
+
+
+def _selected(dataset: Dataset, min_year: int) -> list[Show]:
+    return sorted(
+        (
+            show
+            for show in dataset.shows.values()
+            if (show.opening_date and show.opening_year and show.opening_year >= min_year)
+            or (show.opening_date is None and (show.never_opened or show.discovered))
+        ),
+        key=lambda show: (show.opening_date or date.min, show.id),
+    )
+
+
+def _folder(show: Show, box_office: BoxOffice | None) -> str:
+    if show.never_opened:
+        return "undated"
+    if show.opening_year:
+        return str(show.opening_year)
+    if box_office:
+        return str(box_office.first_week.year)
+    return "undated"
 
 
 def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
     if args.show_id:
         shows = [dataset.shows[args.show_id]]
     else:
-        shows = sorted(
-            (
-                show
-                for show in dataset.shows.values()
-                if show.opening_date and show.opening_year and show.opening_year >= args.min_year
-            ),
-            key=lambda show: (show.opening_date, show.id),
-        )
+        shows = _selected(dataset, args.min_year)
     if args.limit:
         shows = shows[: args.limit]
 
-    used: set[str] = set()
+    wiki_index = load_index(args.wiki) if args.wiki.is_file() else {}
+    datasets = []
+    if args.playbill.is_dir() and any(args.playbill.glob("*.json.gz")):
+        datasets.append(load_playbill(args.playbill))
+    if args.grosses.is_file():
+        datasets.append(load_corgis(args.grosses))
+    grosses = merge(datasets[0], datasets[1]) if len(datasets) == 2 else (datasets[0] if datasets else None)
+
+    if not args.no_discover and args.playbill.is_dir() and any(args.playbill.glob("*.json.gz")):
+        discovered, new_theatres = build_discovered(dataset, args.playbill)
+        dataset.shows.update(discovered)
+        dataset.theatres.update(new_theatres)
+        if discovered:
+            print(f"discovered {len(discovered)} runs missing from the seed dataset")
+            shows = _selected(dataset, args.min_year)
+
+    used: set[tuple[str, str]] = set()
     written = 0
+    matched_wiki = matched_box = 0
     for show in shows:
+        wiki = wiki_index.get(show.id)
+        if wiki and not wiki.pageid:
+            wiki = None
+        box_office = match(show, grosses) if grosses and not show.never_opened else None
+        matched_wiki += bool(wiki)
+        matched_box += bool(box_office)
+        directory = args.out / _folder(show, box_office)
         slug = file_slug(show)
-        if slug in used:
+        if (str(directory), slug) in used:
             slug = f"{slug}-{show.id}"
-        used.add(slug)
-        directory = args.out / str(show.opening_year)
+        used.add((str(directory), slug))
         directory.mkdir(parents=True, exist_ok=True)
         (directory / f"{slug}.md").write_text(
-            render_show(show, dataset.people, dataset.theatres), encoding="utf-8"
+            render_show(show, dataset.people, dataset.theatres, wiki=wiki, box_office=box_office),
+            encoding="utf-8",
         )
         written += 1
-    print(f"wrote {written} files under {args.out}")
+    print(
+        f"wrote {written} files under {args.out} "
+        f"(wikipedia {matched_wiki}, box office {matched_box})"
+    )
+    return 0
+
+
+def _enrich(dataset: Dataset, args: argparse.Namespace) -> int:
+    shows = _selected(dataset, args.min_year)
+    if args.min_performances:
+        shows = [show for show in shows if (show.performances or 0) >= args.min_performances]
+    if args.limit:
+        shows = shows[: args.limit]
+    print(f"resolving {len(shows)} productions against Wikipedia")
+    matches = resolve_all(shows, args.cache, args.pages, refresh=args.refresh)
+    with_plot = sum(1 for match in matches.values() if match.plot)
+    print(f"matched {len(matches)} articles ({with_plot} with a plot section)")
+    return 0
+
+
+def _boxoffice(args: argparse.Namespace) -> int:
+    print(f"fetching Playbill weeks {args.start} to {args.end} into {args.cache}")
+    fetched = fetch_range(args.start, args.end, args.cache, delay=args.delay, workers=args.workers)
+    print(f"downloaded {fetched} weeks")
     return 0
 
 
 def _stats(dataset: Dataset, min_year: int) -> int:
-    shows = [
-        show
-        for show in dataset.shows.values()
-        if show.opening_date and show.opening_year and show.opening_year >= min_year
-    ]
+    shows = _selected(dataset, min_year)
     total = len(shows)
     departments: Counter[str] = Counter()
     for show in shows:
@@ -80,7 +181,7 @@ def _stats(dataset: Dataset, min_year: int) -> int:
     def pct(count: int) -> str:
         return f"{count / total * 100:5.1f}%" if total else "  0.0%"
 
-    print(f"productions with an opening date since {min_year}: {total}")
+    print(f"productions selected since {min_year}: {total}")
     print(f"  with closing date      {pct(sum(1 for s in shows if s.closing_date))}")
     print(f"  with preview date      {pct(sum(1 for s in shows if s.preview_date))}")
     print(f"  with performance count {pct(sum(1 for s in shows if s.performances))}")

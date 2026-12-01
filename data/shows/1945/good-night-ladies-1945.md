@@ -1,25 +1,205 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320877"
 title: "Good Night, Ladies"
 slug: "good-night-ladies-1945"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1945-01-17"
-closing_date: "1945-03-24"
-preview_date: null
-performances: 78
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1945-01-17"
+  closing: "1945-03-24"
+counts:
+  previews: null
+  performances: 78
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1945-01-17"
+      end: "1945-03-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Blanche O'Brien"
+      performer: "Ann Fortney"
+      person_id: "5266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policewoman"
+      performer: "Beatrice Newport"
+      person_id: "8851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prof. John Matthews"
+      performer: "James Ellison"
+      person_id: "51477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Theresa Tarleton"
+      performer: "Kathryn Givney"
+      person_id: "62621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eve La Bouche"
+      performer: "Lana Holmes"
+      person_id: "64546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myrtle Shea"
+      performer: "Louise Jarvis"
+      person_id: "69499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna"
+      performer: "Lucille Benson"
+      person_id: "69852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alicia Blake"
+      performer: "Marlo Dwyer"
+      person_id: "74888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Blake"
+      performer: "Max Hoffmann Jr."
+      person_id: "77352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dodie Tarleton"
+      performer: "Randee Sanford"
+      person_id: "91311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike Bonner"
+      performer: "\"Skeets\" Richard Gallagher"
+      person_id: "92448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie"
+      performer: "Rosemary Bertrand"
+      person_id: "96270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kittie Bonner"
+      performer: "Sunnie O'Dea"
+      person_id: "101991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fireman"
+      performer: "Wendell Ates"
+      person_id: "109669"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
+    - department: "design"
+      role: "costume designer"
+      name: "Billy Livingston"
+      person_id: "11564"
+    - department: "design"
+      role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+  producers:
+    - role: "producer"
+      name: "Al Rosen"
+      person_id: "1666"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Good Night, Ladies
@@ -34,8 +214,14 @@ sources:
 | Previewed from | — |
 | Closed | 1945-03-24 |
 | Performances | 78 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +242,15 @@ sources:
 | Policewoman | Beatrice Newport |
 | Prof. John Matthews | James Ellison |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -77,24 +271,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Al Rosen |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Cyrus Wood |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

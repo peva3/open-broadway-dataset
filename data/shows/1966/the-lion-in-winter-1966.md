@@ -1,30 +1,208 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321548"
 title: "The Lion in Winter"
 slug: "the-lion-in-winter-1966"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1966-03-03"
-closing_date: "1966-05-21"
-preview_date: null
-performances: 92
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ambassador Theatre"
-  city: "New York"
-  id: "6987"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1966-03-03"
+  closing: "1966-05-21"
+counts:
+  previews: null
+  performances: 92
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "1966-03-03"
+      end: "1966-05-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Henry II"
+      performer: "Bruce Glover"
+      person_id: "13171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John"
+      performer: "Bruce Scott"
+      person_id: "13245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philip"
+      performer: "Christopher Walken"
+      person_id: "18170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geoffrey"
+      performer: "Dennis Cooney"
+      person_id: "23018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Lionheart"
+      performer: "James Rado"
+      person_id: "52060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alais"
+      performer: "Leslie Vega"
+      person_id: "66787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eleanor"
+      performer: "Ludi Claire"
+      person_id: "70071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry II"
+      performer: "Robert Preston"
+      person_id: "94680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eleanor"
+      performer: "Rosemary Harris"
+      person_id: "96280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alais"
+      performer: "Suzanne Grossman"
+      person_id: "102340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geoffrey"
+      performer: "Ty McConnell"
+      person_id: "106334"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Thomas Wagner"
+      person_id: "104803"
+    - department: "direction"
+      role: "director"
+      name: "Noel Willman"
+      person_id: "85116"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "costume designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+  producers:
+    - role: "producer"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+  crew:
+    - role: "production manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "stage manager"
+      name: "Roger Johnson Jr."
+      person_id: "95402"
+    - role: "assistant stage manager"
+      name: "Ty McConnell"
+      person_id: "106334"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Lion in Winter"
+  url: "https://en.wikipedia.org/wiki/The_Lion_in_Winter"
+  pageid: 60878
+  match_score: 9
+  summary: "The Lion in Winter is a 1966 play by James Goldman, depicting the personal and political conflicts of Henry II of England, his wife Eleanor of Aquitaine, their children and their guests during Christmas 1183. It premiered on Broadway at the Ambassador Theatre on March 3, 1966, starring Robert Preston and Rosemary Harris, who won a Tony Award for her portrayal of Eleanor. It was adapted by Goldman into an Academy Award-winning 1968 film of the same name, starring Peter O'Toole and Katharine Hepburn. The play has been produced numerous times, including Broadway and West End revivals."
+  plot: "Set during Christmas 1183 at Henry II of England's castle in Chinon, Anjou, Angevin Empire, the play opens with the arrival of Henry's wife Eleanor of Aquitaine, whom he has had imprisoned since 1173. The story concerns the gamesmanship between Henry, Eleanor, their three surviving sons Richard, Geoffrey, and John, and their Christmas Court guest, the King of France, Philip II Augustus (French: Philippe Auguste), who was the son of Eleanor's ex-husband, Louis VII of France (by his third wife, Adelaide). Also involved is Philip's half-sister Alais (by Louis VII's second wife Constance), who has been at court since she was betrothed to Richard at age eight, but has since become Henry's mistress."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Lion in Winter
 
 *Original play · opened 03 March 1966 at the Ambassador Theatre, New York*
+
+## Summary
+
+The Lion in Winter is a 1966 play by James Goldman, depicting the personal and political conflicts of Henry II of England, his wife Eleanor of Aquitaine, their children and their guests during Christmas 1183. It premiered on Broadway at the Ambassador Theatre on March 3, 1966, starring Robert Preston and Rosemary Harris, who won a Tony Award for her portrayal of Eleanor. It was adapted by Goldman into an Academy Award-winning 1968 film of the same name, starring Peter O'Toole and Katharine Hepburn. The play has been produced numerous times, including Broadway and West End revivals.
 
 ## Run
 
@@ -34,22 +212,36 @@ sources:
 | Previewed from | — |
 | Closed | 1966-05-21 |
 | Performances | 92 |
-| Theatre | Ambassador Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Alais | Leslie Vega, Suzanne Grossman |
-| Eleanor | Ludi Claire, Rosemary Harris |
-| Geoffrey | Dennis Cooney, Ty McConnell |
-| Henry II | Bruce Glover, Robert Preston |
+| Alais | Suzanne Grossman |
+| Alais | Leslie Vega |
+| Eleanor | Ludi Claire |
+| Eleanor | Rosemary Harris |
+| Geoffrey | Ty McConnell |
+| Geoffrey | Dennis Cooney |
+| Henry II | Bruce Glover |
+| Henry II | Robert Preston |
 | John | Bruce Scott |
 | Philip | Christopher Walken |
 | Richard Lionheart | James Rado |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -88,6 +280,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production manager | Jose Véga |
 | stage manager | Roger Johnson Jr. |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +293,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | James Goldman |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Set during Christmas 1183 at Henry II of England's castle in Chinon, Anjou, Angevin Empire, the play opens with the arrival of Henry's wife Eleanor of Aquitaine, whom he has had imprisoned since 1173. The story concerns the gamesmanship between Henry, Eleanor, their three surviving sons Richard, Geoffrey, and John, and their Christmas Court guest, the King of France, Philip II Augustus (French: Philippe Auguste), who was the son of Eleanor's ex-husband, Louis VII of France (by his third wife, Adelaide). Also involved is Philip's half-sister Alais (by Louis VII's second wife Constance), who has been at court since she was betrothed to Richard at age eight, but has since become Henry's mistress.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Lion in Winter](https://en.wikipedia.org/wiki/The_Lion_in_Winter) (CC BY-SA).

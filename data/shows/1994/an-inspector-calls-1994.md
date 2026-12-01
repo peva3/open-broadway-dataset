@@ -1,30 +1,657 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311787"
 title: "An Inspector Calls"
 slug: "an-inspector-calls-1994"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1994-04-27"
-closing_date: "1995-05-28"
-preview_date: null
-performances: 454
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1994-04-27"
+  closing: "1995-05-28"
+counts:
+  previews: null
+  performances: 454
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1994-04-27"
+      end: "1995-05-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Gerald Croft"
+      performer: "Aden Gillett"
+      person_id: "1086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crowd"
+      performer: "Blaire Stauffer"
+      person_id: "11703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edna"
+      performer: "Catherine Wolf"
+      person_id: "15486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Christopher Marquette"
+      person_id: "18114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crowd"
+      performer: "Connie Roderick"
+      person_id: "19468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crowd"
+      performer: "David E Cantler"
+      person_id: "21688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crowd"
+      performer: "David Sitler"
+      person_id: "22293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Birling"
+      performer: "George Morfogen"
+      person_id: "39150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gerald Croft"
+      performer: "Harry Carnahan"
+      person_id: "43826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crowd"
+      performer: "James Heilman"
+      person_id: "51640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edna"
+      performer: "Jan Owen"
+      person_id: "52425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheila Birling"
+      performer: "Jane Adams"
+      person_id: "52449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crowd"
+      performer: "Jenny Conroy"
+      person_id: "54643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crowd"
+      performer: "Jimmy Noonan"
+      person_id: "55687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crowd"
+      performer: "Joe Ambrose"
+      person_id: "56216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inspector Goole"
+      performer: "John Lantz"
+      person_id: "57946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crowd"
+      performer: "Judy Baird"
+      person_id: "60761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crowd"
+      performer: "June Miller"
+      person_id: "61478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inspector Goole"
+      performer: "Kenneth Cranham"
+      person_id: "63317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eric Birling"
+      performer: "Marcus D'Amico"
+      person_id: "72222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crowd"
+      performer: "Mary Ellen Cravens"
+      person_id: "75737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crowd"
+      performer: "Maryellen Conroy"
+      person_id: "76389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crowd"
+      performer: "Milton Carney"
+      person_id: "80060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Birling"
+      performer: "Philip Bosco"
+      person_id: "89670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sybil Birling"
+      performer: "Rosemary Harris"
+      person_id: "96280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheila Birling"
+      performer: "Susannah Hoffmann"
+      person_id: "102238"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Stephen Warbeck"
+      person_id: "101431"
+    - department: "music"
+      role: "conductor"
+      name: "Terry Farrow"
+      person_id: "103536"
+    - department: "direction"
+      role: "fight director"
+      name: "B H Barry"
+      person_id: "7920"
+    - department: "direction"
+      role: "associate director"
+      name: "Chris Barton"
+      person_id: "17674"
+    - department: "direction"
+      role: "director"
+      name: "Stephen Daldry"
+      person_id: "101237"
+    - department: "design"
+      role: "logo designer"
+      name: "Frank Verlizzo"
+      person_id: "36044"
+    - department: "design"
+      role: "special effects designer"
+      name: "Gregory Meeh"
+      person_id: "41991"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ian MacNeil"
+      person_id: "47936"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Mark Nayden"
+      person_id: "74747"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Michael Baldassari"
+      person_id: "78436"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "lighting designer"
+      name: "Rick Fisher"
+      person_id: "93320"
+    - department: "design"
+      role: "sound designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (in association with)"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "producer"
+      name: "Noel Pearson"
+      person_id: "85104"
+    - role: "associate producer"
+      name: "PW Productions Ltd"
+      person_id: "86528"
+  crew:
+    - role: "stage manager"
+      name: "Judith Binus"
+      person_id: "60673"
+    - role: "production stage manager"
+      name: "Sally Jacobs"
+      person_id: "97939"
+  orchestra:
+    - instrument: "trumpet"
+      performer: "Chuck Olsen"
+      person_id: "18225"
+      chair: null
+    - instrument: "percussion"
+      performer: "Jim Baker"
+      person_id: "55434"
+      chair: null
+    - instrument: "cello"
+      performer: "Stephanie Cummins"
+      person_id: "101128"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1994-04-17"
+  last_week: "1995-05-28"
+  weeks: 57
+  total_gross: 14138626
+  total_attendance: 336004
+  total_performances: 440
+  average_ticket: 42.08
+  average_capacity_pct: 71.8
+  best_week: "1995-01-01"
+  best_week_gross: 402142
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1994-04-17"
+      gross: 96821
+      attendance: 2944
+      capacity_pct: 71.11
+      performances: 0
+    - week: "1994-04-24"
+      gross: 207239
+      attendance: 6408
+      capacity_pct: 77.39
+      performances: 0
+    - week: "1994-05-08"
+      gross: 269979
+      attendance: 7508
+      capacity_pct: 90.68
+      performances: 8
+    - week: "1994-05-15"
+      gross: 290180
+      attendance: 6936
+      capacity_pct: 83.77
+      performances: 8
+    - week: "1994-05-22"
+      gross: 285811
+      attendance: 6766
+      capacity_pct: 81.71
+      performances: 8
+    - week: "1994-05-29"
+      gross: 275317
+      attendance: 6460
+      capacity_pct: 78.02
+      performances: 8
+    - week: "1994-06-05"
+      gross: 249280
+      attendance: 5827
+      capacity_pct: 70.37
+      performances: 8
+    - week: "1994-06-12"
+      gross: 266317
+      attendance: 5634
+      capacity_pct: 68.04
+      performances: 8
+    - week: "1994-06-19"
+      gross: 298700
+      attendance: 6242
+      capacity_pct: 75.39
+      performances: 8
+    - week: "1994-06-26"
+      gross: 331551
+      attendance: 7059
+      capacity_pct: 85.25
+      performances: 8
+    - week: "1994-07-03"
+      gross: 308579
+      attendance: 6509
+      capacity_pct: 78.61
+      performances: 8
+    - week: "1994-07-10"
+      gross: 241944
+      attendance: 5113
+      capacity_pct: 61.75
+      performances: 8
+    - week: "1994-07-17"
+      gross: 268589
+      attendance: 5685
+      capacity_pct: 68.66
+      performances: 8
+    - week: "1994-07-24"
+      gross: 260736
+      attendance: 5546
+      capacity_pct: 66.98
+      performances: 8
+    - week: "1994-07-31"
+      gross: 259783
+      attendance: 5598
+      capacity_pct: 67.61
+      performances: 8
+    - week: "1994-08-07"
+      gross: 247224
+      attendance: 5341
+      capacity_pct: 64.5
+      performances: 8
+    - week: "1994-08-21"
+      gross: 262956
+      attendance: 5708
+      capacity_pct: 68.94
+      performances: 8
+    - week: "1994-08-28"
+      gross: 231806
+      attendance: 5061
+      capacity_pct: 61.12
+      performances: 8
+    - week: "1994-09-04"
+      gross: 234572
+      attendance: 5558
+      capacity_pct: 67.13
+      performances: 8
+    - week: "1994-09-11"
+      gross: 220637
+      attendance: 5592
+      capacity_pct: 67.54
+      performances: 8
+    - week: "1994-09-18"
+      gross: 229162
+      attendance: 5767
+      capacity_pct: 69.65
+      performances: 8
+    - week: "1994-09-25"
+      gross: 272094
+      attendance: 6755
+      capacity_pct: 81.58
+      performances: 8
+    - week: "1994-10-02"
+      gross: 273776
+      attendance: 6649
+      capacity_pct: 80.3
+      performances: 8
+    - week: "1994-10-09"
+      gross: 316073
+      attendance: 7416
+      capacity_pct: 89.57
+      performances: 8
+    - week: "1994-10-16"
+      gross: 275449
+      attendance: 6729
+      capacity_pct: 81.27
+      performances: 8
+    - week: "1994-10-23"
+      gross: 288433
+      attendance: 6895
+      capacity_pct: 83.27
+      performances: 8
+    - week: "1994-10-30"
+      gross: 271190
+      attendance: 6326
+      capacity_pct: 76.4
+      performances: 8
+    - week: "1994-11-06"
+      gross: 277070
+      attendance: 6538
+      capacity_pct: 78.96
+      performances: 8
+    - week: "1994-11-13"
+      gross: 293208
+      attendance: 6807
+      capacity_pct: 82.21
+      performances: 8
+    - week: "1994-11-20"
+      gross: 275257
+      attendance: 6487
+      capacity_pct: 78.35
+      performances: 8
+    - week: "1994-11-27"
+      gross: 326664
+      attendance: 7146
+      capacity_pct: 86.3
+      performances: 8
+    - week: "1994-12-04"
+      gross: 274936
+      attendance: 6247
+      capacity_pct: 75.45
+      performances: 8
+    - week: "1994-12-11"
+      gross: 293610
+      attendance: 6735
+      capacity_pct: 81.34
+      performances: 8
+    - week: "1994-12-18"
+      gross: 252403
+      attendance: 6095
+      capacity_pct: 73.61
+      performances: 8
+    - week: "1994-12-25"
+      gross: 219879
+      attendance: 5529
+      capacity_pct: 66.78
+      performances: 8
+    - week: "1995-01-01"
+      gross: 402142
+      attendance: 8053
+      capacity_pct: 97.26
+      performances: 8
+    - week: "1995-01-08"
+      gross: 259803
+      attendance: 6384
+      capacity_pct: 77.1
+      performances: 8
+    - week: "1995-01-15"
+      gross: 271354
+      attendance: 6654
+      capacity_pct: 80.36
+      performances: 8
+    - week: "1995-01-22"
+      gross: 248973
+      attendance: 6100
+      capacity_pct: 73.67
+      performances: 8
+    - week: "1995-01-29"
+      gross: 247913
+      attendance: 6260
+      capacity_pct: 75.6
+      performances: 8
+    - week: "1995-02-05"
+      gross: 185337
+      attendance: 4742
+      capacity_pct: 57.27
+      performances: 8
+    - week: "1995-02-12"
+      gross: 189338
+      attendance: 4753
+      capacity_pct: 57.4
+      performances: 8
+    - week: "1995-02-19"
+      gross: 249954
+      attendance: 6020
+      capacity_pct: 72.71
+      performances: 8
+    - week: "1995-02-26"
+      gross: 256753
+      attendance: 6746
+      capacity_pct: 81.47
+      performances: 8
+    - week: "1995-03-05"
+      gross: 185506
+      attendance: 4861
+      capacity_pct: 58.71
+      performances: 8
+    - week: "1995-03-12"
+      gross: 206040
+      attendance: 5230
+      capacity_pct: 63.16
+      performances: 8
+    - week: "1995-03-19"
+      gross: 220067
+      attendance: 5718
+      capacity_pct: 69.06
+      performances: 8
+    - week: "1995-03-26"
+      gross: 242748
+      attendance: 6199
+      capacity_pct: 74.87
+      performances: 8
+    - week: "1995-04-02"
+      gross: 183131
+      attendance: 4655
+      capacity_pct: 56.22
+      performances: 8
+    - week: "1995-04-09"
+      gross: 174049
+      attendance: 4135
+      capacity_pct: 49.94
+      performances: 8
+    - week: "1995-04-16"
+      gross: 172910
+      attendance: 4330
+      capacity_pct: 52.29
+      performances: 8
+    - week: "1995-04-23"
+      gross: 241478
+      attendance: 6049
+      capacity_pct: 73.06
+      performances: 8
+    - week: "1995-04-30"
+      gross: 172398
+      attendance: 4251
+      capacity_pct: 51.34
+      performances: 8
+    - week: "1995-05-07"
+      gross: 175059
+      attendance: 4255
+      capacity_pct: 51.39
+      performances: 8
+    - week: "1995-05-14"
+      gross: 157674
+      attendance: 3931
+      capacity_pct: 47.48
+      performances: 8
+    - week: "1995-05-21"
+      gross: 195312
+      attendance: 4720
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1995-05-28"
+      gross: 253462
+      attendance: 6342
+      capacity_pct: 76.59
+      performances: 8
+wikipedia:
+  title: "An Inspector Calls"
+  url: "https://en.wikipedia.org/wiki/An_Inspector_Calls"
+  pageid: 58888
+  match_score: 4
+  summary: "An Inspector Calls is a modern morality play and drawing room play written by English dramatist J. B. Priestley. It was first performed in the Soviet Union in May 1945 and at the New Theatre in London the following year. It is one of Priestley's best-known works for the stage and is considered to be one of the classics of mid-20th century English theatre. The play's success and reputation were boosted by a successful revival by English director Stephen Daldry for the National Theatre in 1992 and a tour of the UK in 2011–2012.\nThe play is a three-act drama which takes place on a single night in 1912. The play focuses on the prosperous upper-middle-class Birling family, who live in a comfortable home in the fictional town of Brumley, \"an industrial city in the north Midlands.\" The family is visited by a man calling himself Inspector Goole, who questions the family about the suicide of a working-class woman in her mid-twenties. The play is notable amongst students as many British and international schools study it as a prescribed text for the GCSE and IGCSE English Literature courses."
+  plot: "The play is set in 1912 at the Birlings' large home in the fictional industrial town of Brumley. Arthur Birling, a wealthy factory owner, magistrate and local politician, celebrates his daughter Sheila's engagement to Gerald Croft, son of a rival magnate. Also present are Birling's wife Sybil and their son Eric (whose drinking problem the family discreetly ignores). After dinner, Sheila and Sybil leave the dining room to go into the drawing room, while Birling lectures the young men on the importance of self-reliance and looking after one's own, and talks of the bright future that awaits them (which, he believes, will include a knighthood for himself in the next honours list).\nThe evening is interrupted when the maid Edna announces the arrival of a man calling himself Inspector Goole, who explains that earlier that day he had seen the dead body of a young woman named Eva Smith, who had died by drinking disinfectant. He has been given the \"duty\" of investigating her death and the Birlings' involvement in it. He has seen her diary, which mentions members of the Birling family.\nGoole produces a photograph of Smith and shows it to Birling, who confirms that she worked in one of his factories. He reveals he dismissed her for leading a strike action demanding higher wages. Despite acknowledging that he left Smith without a job, Birling denies any responsibility for her death.\nSheila, having been sent by her mother to bring Birling, Eric and Gerald to the drawing room, is shown a photograph of Smith. She explains that once, when she was out shopping with her mother, Sheila saw a dress she liked and tried it on, even though her mother and an assistant thought it was not right for her. Smith, now employed at this shop, also helped with the trying-on. Sheila realised that the dress did not suit her; Smith held the dress against herself, and Sheila could see that it looked much better on her. Seeing Smith smiling at the other assistant, Sheila took umbrage and angrily ordered the manager of the department store to fire her. Sheila's real motivation, which she ashamedly confesses, was the jealousy that she felt towards Smith, perceiving her as prettier than herself. Eric leaves the dining room.\nSybil enters the dining room. The inspector mentions that Smith subsequently used the name Daisy Renton.\n\nGerald is noticeably startled and admits to having met a woman named Daisy Renton in the Palace Bar, where Smith had resorted to prostitution to sustain herself. Seeing that Smith was hungry and struggling to cope financially, and was out of place there, Gerald gave her money and arranged for her to move temporarily into a vacant flat belonging to one of his friends. Gerald reveals that he began a relationship with Smith over the summer but parted with her after a few months. Sheila, disheartened, returns her engagement ring to Gerald, who leaves the house, saying he will return.\nThe inspector turns his attention to Sybil, a patron of a charity that helps women in difficult situations, which Smith, by then pregnant and destitute, had turned to for help, using the name \"Mrs. Birling\". Sybil, seeing this as a deliberate mockery of herself, convinced the committee to deny her a grant. She argued that Smith had been irresponsible and suggested that she find the father and get him to face his responsibilities; Smith said that she had refused to accept any more money from the father once she knew it had been stolen. Despite vigorous cross-examination from the inspector, Sybil denies any wrongdoing. Goole plays his final card, forcing Sybil to lay the blame on the \"drunken young man\" who had got Smith pregnant. It slowly dawns on the rest of the family, except Sybil, that Eric is the young man in question, and \"Mrs. Birling\" was the first name that had come to Smith's mind because he had fathered her child.\n\nEric enters, and after brief questioning from Goole, breaks down and admits responsibility for the pregnancy: he had raped Smith after a …"
+  awards_text: "1993 Laurence Olivier Award for Best Revival (also won Best director for Stephen Daldry, Best Set Designer for Ian MacNeil and Best Actress in a Supporting Role for Barbara Leigh-Hunt as Sybil Birling))\n1994 Drama Desk Award for Outstanding Revival of a Play (also won Outstanding Director of a Play, Outstanding Music in a Play, Outstanding Set Design, Outstanding Lighting Design, Outstanding Special Effects and Outstanding Supporting Actress in a Play (Jane Adams as Sheila Birling))\n1994 Tony Award for Best Revival of a Play (also won Best Director of a Play, Best Lighting and Best Featured Actress in a Play (Jane Adams))"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # An Inspector Calls
 
 *Revival play · opened 27 April 1994 at the Royale Theatre, New York*
+
+## Summary
+
+An Inspector Calls is a modern morality play and drawing room play written by English dramatist J. B. Priestley. It was first performed in the Soviet Union in May 1945 and at the New Theatre in London the following year. It is one of Priestley's best-known works for the stage and is considered to be one of the classics of mid-20th century English theatre. The play's success and reputation were boosted by a successful revival by English director Stephen Daldry for the National Theatre in 1992 and a tour of the UK in 2011–2012.
+The play is a three-act drama which takes place on a single night in 1912. The play focuses on the prosperous upper-middle-class Birling family, who live in a comfortable home in the fictional town of Brumley, "an industrial city in the north Midlands." The family is visited by a man calling himself Inspector Goole, who questions the family about the suicide of a working-class woman in her mid-twenties. The play is notable amongst students as many British and international schools study it as a prescribed text for the GCSE and IGCSE English Literature courses.
 
 ## Run
 
@@ -34,24 +661,51 @@ sources:
 | Previewed from | — |
 | Closed | 1995-05-28 |
 | Performances | 454 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Arthur Birling | George Morfogen, Philip Bosco |
+| Arthur Birling | George Morfogen |
+| Arthur Birling | Philip Bosco |
 | Boy | Christopher Marquette |
-| Crowd | Blaire Stauffer, Connie Roderick, David E Cantler, David Sitler, James Heilman, Jenny Conroy, Jimmy Noonan, Joe Ambrose, Judy Baird, June Miller, Mary Ellen Cravens, Maryellen Conroy, Milton Carney |
-| Edna | Catherine Wolf, Jan Owen |
+| Crowd | Blaire Stauffer |
+| Crowd | Connie Roderick |
+| Crowd | David E Cantler |
+| Crowd | David Sitler |
+| Crowd | James Heilman |
+| Crowd | Jenny Conroy |
+| Crowd | Jimmy Noonan |
+| Crowd | Joe Ambrose |
+| Crowd | Judy Baird |
+| Crowd | June Miller |
+| Crowd | Mary Ellen Cravens |
+| Crowd | Maryellen Conroy |
+| Crowd | Milton Carney |
+| Edna | Catherine Wolf |
+| Edna | Jan Owen |
 | Eric Birling | Marcus D'Amico |
-| Gerald Croft | Aden Gillett, Harry Carnahan |
-| Inspector Goole | John Lantz, Kenneth Cranham |
-| Sheila Birling | Jane Adams, Susannah Hoffmann |
+| Gerald Croft | Aden Gillett |
+| Gerald Croft | Harry Carnahan |
+| Inspector Goole | John Lantz |
+| Inspector Goole | Kenneth Cranham |
+| Sheila Birling | Susannah Hoffmann |
+| Sheila Birling | Jane Adams |
 | Sybil Birling | Rosemary Harris |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -126,16 +780,55 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 57 |
+| First report | 1994-04-17 |
+| Last report | 1995-05-28 |
+| Total gross | $14,138,626 |
+| Paid attendance | 336,004 |
+| Reported performances | 440 |
+| Average ticket | $42.08 |
+| Average capacity | 71.8% |
+| Best week | 1995-01-01 · $402,142 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is set in 1912 at the Birlings' large home in the fictional industrial town of Brumley. Arthur Birling, a wealthy factory owner, magistrate and local politician, celebrates his daughter Sheila's engagement to Gerald Croft, son of a rival magnate. Also present are Birling's wife Sybil and their son Eric (whose drinking problem the family discreetly ignores). After dinner, Sheila and Sybil leave the dining room to go into the drawing room, while Birling lectures the young men on the importance of self-reliance and looking after one's own, and talks of the bright future that awaits them (which, he believes, will include a knighthood for himself in the next honours list).
+The evening is interrupted when the maid Edna announces the arrival of a man calling himself Inspector Goole, who explains that earlier that day he had seen the dead body of a young woman named Eva Smith, who had died by drinking disinfectant. He has been given the "duty" of investigating her death and the Birlings' involvement in it. He has seen her diary, which mentions members of the Birling family.
+Goole produces a photograph of Smith and shows it to Birling, who confirms that she worked in one of his factories. He reveals he dismissed her for leading a strike action demanding higher wages. Despite acknowledging that he left Smith without a job, Birling denies any responsibility for her death.
+Sheila, having been sent by her mother to bring Birling, Eric and Gerald to the drawing room, is shown a photograph of Smith. She explains that once, when she was out shopping with her mother, Sheila saw a dress she liked and tried it on, even though her mother and an assistant thought it was not right for her. Smith, now employed at this shop, also helped with the trying-on. Sheila realised that the dress did not suit her; Smith held the dress against herself, and Sheila could see that it looked much better on her. Seeing Smith smiling at the other assistant, Sheila took umbrage and angrily ordered the manager of the department store to fire her. Sheila's real motivation, which she ashamedly confesses, was the jealousy that she felt towards Smith, perceiving her as prettier than herself. Eric leaves the dining room.
+Sybil enters the dining room. The inspector mentions that Smith subsequently used the name Daisy Renton.
+
+Gerald is noticeably startled and admits to having met a woman named Daisy Renton in the Palace Bar, where Smith had resorted to prostitution to sustain herself. Seeing that Smith was hungry and struggling to cope financially, and was out of place there, Gerald gave her money and arranged for her to move temporarily into a vacant flat belonging to one of his friends. Gerald reveals that he began a relationship with Smith over the summer but parted with her after a few months. Sheila, disheartened, returns her engagement ring to Gerald, who leaves the house, saying he will return.
+The inspector turns his attention to Sybil, a patron of a charity that helps women in difficult situations, which Smith, by then pregnant and destitute, had turned to for help, using the name "Mrs. Birling". Sybil, seeing this as a deliberate mockery of herself, convinced the committee to deny her a grant. She argued that Smith had been irresponsible and suggested that she find the father and get him to face his responsibilities; Smith said that she had refused to accept any more money from the father once she knew it had been stolen. Despite vigorous cross-examination from the inspector, Sybil denies any wrongdoing. Goole plays his final card, forcing Sybil to lay the blame on the "drunken young man" who had got Smith pregnant. It slowly dawns on the rest of the family, except Sybil, that Eric is the young man in question, and "Mrs. Birling" was the first name that had come to Smith's mind because he had fathered her child.
+
+Eric enters, and after brief questioning from Goole, breaks down and admits responsibility for the pregnancy: he had raped Smith after a …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [An Inspector Calls](https://en.wikipedia.org/wiki/An_Inspector_Calls) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,1061 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7575"
 title: "Titanic"
 slug: "titanic-1997"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1997-04-23"
-closing_date: "1999-03-21"
-preview_date: null
-performances: 804
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Lunt-Fontanne Theatre"
-  city: "New York"
-  id: "5047"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1997-04-23"
+  closing: "1999-03-21"
+counts:
+  previews: null
+  performances: 804
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lunt-Fontanne Theatre"
+      city: "New York"
+      start: "1997-04-23"
+      end: "1999-03-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Bandsman Bricoux"
+      performer: "Adam Alexi Malle"
+      person_id: "751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Etches"
+      performer: "Allan Corduner"
+      person_id: "3657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ida Straus"
+      performer: "Alma Cuervo"
+      person_id: "3922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "4th Officer Joseph Boxhall"
+      performer: "Andy Taylor"
+      person_id: "4909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger"
+      performer: "Becky Ann Baker"
+      person_id: "8971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edgar Beane"
+      performer: "Bill Buell"
+      person_id: "11058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederick Barrett"
+      performer: "Brian d'Arcy James"
+      person_id: "12974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger"
+      performer: "Charles McAteer"
+      person_id: "16714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Farrell"
+      performer: "Clarke Thorell"
+      person_id: "18741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Class Passenger"
+      performer: "David Costabile"
+      person_id: "21640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Class Passenger"
+      performer: "David Elder"
+      person_id: "21698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. Bruce Ismay"
+      performer: "David Garrison"
+      person_id: "21761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Clarke"
+      performer: "Don Stephenson"
+      person_id: "24111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Drew McVety"
+      person_id: "25827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate Mullins"
+      performer: "Erin Hill"
+      person_id: "31379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger"
+      performer: "Henry Stram"
+      person_id: "46402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Class Passenger"
+      performer: "Jennifer Piech"
+      person_id: "54584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger"
+      performer: "Jody Gelb"
+      person_id: "56203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Class Passenger"
+      performer: "John Bolton"
+      person_id: "56925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. E. J. Smith"
+      performer: "John Cunningham"
+      person_id: "57197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Jellison"
+      person_id: "57838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jonathan Brody"
+      person_id: "59103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger"
+      performer: "Joseph Kolinski"
+      person_id: "59737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caroline Neville"
+      performer: "Judith Blazer"
+      person_id: "60675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kay Walbye"
+      person_id: "62899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger"
+      performer: "Kimberly Hester"
+      person_id: "63852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger"
+      performer: "Larry Keith"
+      person_id: "64732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger"
+      performer: "Lisa Datz"
+      person_id: "67972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger"
+      performer: "Mara Stephens"
+      person_id: "71960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harold Bride"
+      performer: "Martin Moran"
+      person_id: "75325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Officer Herbert J. Pitman"
+      performer: "Matthew Bennett"
+      person_id: "76661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Melissa Bell"
+      person_id: "78088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas Andrews"
+      performer: "Michael Cerveris"
+      person_id: "78530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger"
+      performer: "Michael Mulheren"
+      person_id: "79006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stewardess Robinson"
+      performer: "Michele Ragusa"
+      person_id: "79392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith Corse Evans"
+      performer: "Mindy Cooper"
+      person_id: "80227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John B. Thayer"
+      performer: "Peter Kapetan"
+      person_id: "89261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Class Passenger"
+      performer: "Robin Irwin"
+      person_id: "95143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stewardess Hutchinson"
+      performer: "Stephanie Park"
+      person_id: "101160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Engineer Joseph Bell"
+      performer: "Ted Sperling"
+      person_id: "103286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Class Passenger"
+      performer: "Theresa McCarthy"
+      person_id: "104252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Beane"
+      performer: "Victoria Clark"
+      person_id: "107276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. J. Astor"
+      performer: "William Youmans"
+      person_id: "111739"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "musical supervisor"
+      name: "Kevin Stites"
+      person_id: "63724"
+    - department: "music"
+      role: "associate conductor"
+      name: "Matthew Sklar"
+      person_id: "76775"
+    - department: "music"
+      role: "composer"
+      name: "Maury Yeston"
+      person_id: "77278"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Zina Goldrich"
+      person_id: "112594"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Lisa Shriver"
+      person_id: "68054"
+    - department: "direction"
+      role: "choreographer"
+      name: "Lynne Taylor Corbett"
+      person_id: "70519"
+    - department: "direction"
+      role: "assistant director"
+      name: "Michael Sexton"
+      person_id: "79164"
+    - department: "direction"
+      role: "director"
+      name: "Richard Jones"
+      person_id: "92858"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Guy Nicholson"
+      person_id: "42362"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Laurie A Churba"
+      person_id: "65171"
+    - department: "design"
+      role: "lighting designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Paul Miller"
+      person_id: "87847"
+    - department: "design"
+      role: "wig designer"
+      name: "Ray Marston"
+      person_id: "91575"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "sound designer"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "scenic designer"
+      name: "Stewart Laing"
+      person_id: "101755"
+  producers:
+    - role: "producer"
+      name: "Richard S Pechter"
+      person_id: "93111"
+  crew:
+    - role: "production stage manager"
+      name: "Jane Grey"
+      person_id: "52593"
+    - role: "substitute stage manager"
+      name: "R Wade Jackson"
+      person_id: "90763"
+    - role: "assistant stage manager"
+      name: "Richard Rauscher"
+      person_id: "93074"
+    - role: "stage manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+  orchestra:
+    - instrument: "percussion"
+      performer: "Dave Ratajczak"
+      person_id: "21438"
+      chair: null
+    - instrument: "bass"
+      performer: "Gregg August"
+      person_id: "41928"
+      chair: null
+    - instrument: "woodwinds"
+      performer: "Les Scott"
+      person_id: "66611"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Raymond Riccomini"
+      person_id: "91787"
+      chair: null
+    - instrument: "viola"
+      performer: "Sally Shumway"
+      person_id: "97985"
+      chair: null
+    - instrument: "cello"
+      performer: "Sarah J Seiver"
+      person_id: "98741"
+      chair: null
+    - instrument: "french horn"
+      performer: "Theresa MacDonnell"
+      person_id: "104246"
+      chair: null
+    - instrument: "trombone"
+      performer: "Timothy Sessions"
+      person_id: "105100"
+      chair: null
+    - instrument: "violin"
+      performer: "Xin Zhou"
+      person_id: "112195"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1997-03-30"
+  last_week: "1999-03-28"
+  weeks: 105
+  total_gross: 57150546
+  total_attendance: 1065828
+  total_performances: 804
+  average_ticket: 53.62
+  average_capacity_pct: 87.1
+  best_week: "1998-01-04"
+  best_week_gross: 782287
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1997-03-30"
+      gross: 61129
+      attendance: 1416
+      capacity_pct: 96.0
+      performances: 0
+    - week: "1997-04-06"
+      gross: 337497
+      attendance: 8185
+      capacity_pct: 69.36
+      performances: 0
+    - week: "1997-04-13"
+      gross: 273329
+      attendance: 6785
+      capacity_pct: 65.71
+      performances: 0
+    - week: "1997-04-20"
+      gross: 291567
+      attendance: 9118
+      capacity_pct: 77.27
+      performances: 0
+    - week: "1997-04-27"
+      gross: 279050
+      attendance: 8427
+      capacity_pct: 81.62
+      performances: 5
+    - week: "1997-05-04"
+      gross: 320355
+      attendance: 7358
+      capacity_pct: 71.26
+      performances: 7
+    - week: "1997-05-11"
+      gross: 396925
+      attendance: 8633
+      capacity_pct: 73.16
+      performances: 8
+    - week: "1997-05-18"
+      gross: 448573
+      attendance: 10567
+      capacity_pct: 89.55
+      performances: 8
+    - week: "1997-05-25"
+      gross: 443198
+      attendance: 10601
+      capacity_pct: 89.84
+      performances: 8
+    - week: "1997-06-01"
+      gross: 419327
+      attendance: 10382
+      capacity_pct: 87.98
+      performances: 8
+    - week: "1997-06-08"
+      gross: 588664
+      attendance: 11556
+      capacity_pct: 97.93
+      performances: 8
+    - week: "1997-06-15"
+      gross: 616801
+      attendance: 11697
+      capacity_pct: 99.13
+      performances: 8
+    - week: "1997-06-22"
+      gross: 654858
+      attendance: 11699
+      capacity_pct: 99.14
+      performances: 8
+    - week: "1997-06-29"
+      gross: 665745
+      attendance: 11568
+      capacity_pct: 98.03
+      performances: 8
+    - week: "1997-07-06"
+      gross: 619080
+      attendance: 11376
+      capacity_pct: 96.41
+      performances: 8
+    - week: "1997-07-13"
+      gross: 642182
+      attendance: 11375
+      capacity_pct: 96.4
+      performances: 8
+    - week: "1997-07-20"
+      gross: 676507
+      attendance: 11758
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1997-07-27"
+      gross: 690588
+      attendance: 11777
+      capacity_pct: 99.81
+      performances: 8
+    - week: "1997-08-03"
+      gross: 712088
+      attendance: 11786
+      capacity_pct: 99.88
+      performances: 8
+    - week: "1997-08-10"
+      gross: 713806
+      attendance: 11759
+      capacity_pct: 99.65
+      performances: 8
+    - week: "1997-08-17"
+      gross: 728094
+      attendance: 11799
+      capacity_pct: 99.99
+      performances: 8
+    - week: "1997-08-24"
+      gross: 715126
+      attendance: 11771
+      capacity_pct: 99.75
+      performances: 8
+    - week: "1997-08-31"
+      gross: 710292
+      attendance: 11797
+      capacity_pct: 99.97
+      performances: 8
+    - week: "1997-09-07"
+      gross: 630266
+      attendance: 11242
+      capacity_pct: 95.27
+      performances: 8
+    - week: "1997-09-14"
+      gross: 670083
+      attendance: 11557
+      capacity_pct: 97.94
+      performances: 8
+    - week: "1997-09-21"
+      gross: 696425
+      attendance: 11757
+      capacity_pct: 99.64
+      performances: 8
+    - week: "1997-09-28"
+      gross: 690307
+      attendance: 11572
+      capacity_pct: 98.07
+      performances: 8
+    - week: "1997-10-05"
+      gross: 679469
+      attendance: 11438
+      capacity_pct: 96.93
+      performances: 8
+    - week: "1997-10-12"
+      gross: 705103
+      attendance: 11756
+      capacity_pct: 99.63
+      performances: 8
+    - week: "1997-10-19"
+      gross: 716852
+      attendance: 11814
+      capacity_pct: 100.12
+      performances: 8
+    - week: "1997-10-26"
+      gross: 715135
+      attendance: 11771
+      capacity_pct: 99.75
+      performances: 8
+    - week: "1997-11-02"
+      gross: 684405
+      attendance: 11521
+      capacity_pct: 97.64
+      performances: 8
+    - week: "1997-11-09"
+      gross: 682043
+      attendance: 11320
+      capacity_pct: 95.93
+      performances: 8
+    - week: "1997-11-16"
+      gross: 690909
+      attendance: 11400
+      capacity_pct: 96.61
+      performances: 8
+    - week: "1997-11-23"
+      gross: 699324
+      attendance: 11702
+      capacity_pct: 99.17
+      performances: 8
+    - week: "1997-11-30"
+      gross: 740462
+      attendance: 11800
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1997-12-07"
+      gross: 721842
+      attendance: 11786
+      capacity_pct: 99.88
+      performances: 8
+    - week: "1997-12-14"
+      gross: 723185
+      attendance: 11773
+      capacity_pct: 99.77
+      performances: 8
+    - week: "1997-12-21"
+      gross: 712269
+      attendance: 11735
+      capacity_pct: 99.45
+      performances: 8
+    - week: "1997-12-28"
+      gross: 751322
+      attendance: 11769
+      capacity_pct: 99.74
+      performances: 8
+    - week: "1998-01-04"
+      gross: 782287
+      attendance: 11798
+      capacity_pct: 99.98
+      performances: 8
+    - week: "1998-01-11"
+      gross: 662929
+      attendance: 11617
+      capacity_pct: 98.45
+      performances: 8
+    - week: "1998-01-18"
+      gross: 637521
+      attendance: 11156
+      capacity_pct: 94.54
+      performances: 8
+    - week: "1998-01-25"
+      gross: 607363
+      attendance: 10886
+      capacity_pct: 92.25
+      performances: 8
+    - week: "1998-02-01"
+      gross: 606556
+      attendance: 10886
+      capacity_pct: 92.25
+      performances: 8
+    - week: "1998-02-08"
+      gross: 555939
+      attendance: 10132
+      capacity_pct: 85.86
+      performances: 8
+    - week: "1998-02-15"
+      gross: 616839
+      attendance: 10853
+      capacity_pct: 91.97
+      performances: 8
+    - week: "1998-02-22"
+      gross: 661193
+      attendance: 11297
+      capacity_pct: 95.74
+      performances: 8
+    - week: "1998-03-01"
+      gross: 620599
+      attendance: 10983
+      capacity_pct: 93.08
+      performances: 8
+    - week: "1998-03-08"
+      gross: 605414
+      attendance: 10571
+      capacity_pct: 89.58
+      performances: 8
+    - week: "1998-03-15"
+      gross: 630820
+      attendance: 11052
+      capacity_pct: 93.66
+      performances: 8
+    - week: "1998-03-22"
+      gross: 685254
+      attendance: 11726
+      capacity_pct: 99.37
+      performances: 8
+    - week: "1998-03-29"
+      gross: 657040
+      attendance: 11241
+      capacity_pct: 95.26
+      performances: 8
+    - week: "1998-04-05"
+      gross: 613604
+      attendance: 10450
+      capacity_pct: 88.56
+      performances: 8
+    - week: "1998-04-12"
+      gross: 708374
+      attendance: 11619
+      capacity_pct: 98.47
+      performances: 8
+    - week: "1998-04-19"
+      gross: 720500
+      attendance: 11727
+      capacity_pct: 99.38
+      performances: 8
+    - week: "1998-04-26"
+      gross: 661077
+      attendance: 11093
+      capacity_pct: 94.01
+      performances: 8
+    - week: "1998-05-03"
+      gross: 628443
+      attendance: 10716
+      capacity_pct: 90.81
+      performances: 8
+    - week: "1998-05-10"
+      gross: 589190
+      attendance: 10333
+      capacity_pct: 87.57
+      performances: 8
+    - week: "1998-05-17"
+      gross: 600939
+      attendance: 10440
+      capacity_pct: 88.47
+      performances: 8
+    - week: "1998-05-24"
+      gross: 626053
+      attendance: 10892
+      capacity_pct: 92.31
+      performances: 8
+    - week: "1998-05-31"
+      gross: 499055
+      attendance: 9434
+      capacity_pct: 79.95
+      performances: 8
+    - week: "1998-06-07"
+      gross: 528578
+      attendance: 9663
+      capacity_pct: 81.89
+      performances: 8
+    - week: "1998-06-14"
+      gross: 586011
+      attendance: 10627
+      capacity_pct: 90.06
+      performances: 8
+    - week: "1998-06-21"
+      gross: 576161
+      attendance: 10516
+      capacity_pct: 89.12
+      performances: 8
+    - week: "1998-06-28"
+      gross: 577836
+      attendance: 10781
+      capacity_pct: 91.36
+      performances: 8
+    - week: "1998-07-05"
+      gross: 457872
+      attendance: 9494
+      capacity_pct: 80.46
+      performances: 8
+    - week: "1998-07-12"
+      gross: 512822
+      attendance: 9844
+      capacity_pct: 83.42
+      performances: 8
+    - week: "1998-07-19"
+      gross: 508080
+      attendance: 9854
+      capacity_pct: 83.51
+      performances: 8
+    - week: "1998-07-26"
+      gross: 496729
+      attendance: 9784
+      capacity_pct: 82.92
+      performances: 8
+    - week: "1998-08-02"
+      gross: 496087
+      attendance: 9763
+      capacity_pct: 82.74
+      performances: 8
+    - week: "1998-08-09"
+      gross: 551107
+      attendance: 10792
+      capacity_pct: 91.46
+      performances: 8
+    - week: "1998-08-16"
+      gross: 536446
+      attendance: 10374
+      capacity_pct: 87.92
+      performances: 8
+    - week: "1998-08-23"
+      gross: 472668
+      attendance: 9281
+      capacity_pct: 78.65
+      performances: 8
+    - week: "1998-08-30"
+      gross: 425034
+      attendance: 8455
+      capacity_pct: 71.65
+      performances: 8
+    - week: "1998-09-06"
+      gross: 398225
+      attendance: 7843
+      capacity_pct: 66.47
+      performances: 8
+    - week: "1998-09-13"
+      gross: 372625
+      attendance: 7076
+      capacity_pct: 59.97
+      performances: 8
+    - week: "1998-09-20"
+      gross: 412306
+      attendance: 8110
+      capacity_pct: 68.73
+      performances: 8
+    - week: "1998-09-27"
+      gross: 410131
+      attendance: 7919
+      capacity_pct: 67.11
+      performances: 8
+    - week: "1998-10-04"
+      gross: 434188
+      attendance: 8588
+      capacity_pct: 72.78
+      performances: 8
+    - week: "1998-10-11"
+      gross: 514743
+      attendance: 10075
+      capacity_pct: 85.38
+      performances: 8
+    - week: "1998-10-18"
+      gross: 508751
+      attendance: 10113
+      capacity_pct: 85.7
+      performances: 8
+    - week: "1998-10-25"
+      gross: 463374
+      attendance: 9365
+      capacity_pct: 79.36
+      performances: 8
+    - week: "1998-11-01"
+      gross: 359829
+      attendance: 7854
+      capacity_pct: 66.56
+      performances: 8
+    - week: "1998-11-08"
+      gross: 430337
+      attendance: 8585
+      capacity_pct: 72.75
+      performances: 8
+    - week: "1998-11-15"
+      gross: 488145
+      attendance: 9698
+      capacity_pct: 82.19
+      performances: 8
+    - week: "1998-11-22"
+      gross: 434320
+      attendance: 8494
+      capacity_pct: 71.98
+      performances: 8
+    - week: "1998-11-29"
+      gross: 554156
+      attendance: 9357
+      capacity_pct: 79.3
+      performances: 8
+    - week: "1998-12-06"
+      gross: 485517
+      attendance: 8784
+      capacity_pct: 74.44
+      performances: 8
+    - week: "1998-12-13"
+      gross: 458469
+      attendance: 9172
+      capacity_pct: 77.73
+      performances: 8
+    - week: "1998-12-20"
+      gross: 390287
+      attendance: 8195
+      capacity_pct: 69.45
+      performances: 8
+    - week: "1998-12-27"
+      gross: 424457
+      attendance: 7423
+      capacity_pct: 62.91
+      performances: 8
+    - week: "1999-01-03"
+      gross: 595713
+      attendance: 9905
+      capacity_pct: 83.94
+      performances: 8
+    - week: "1999-01-10"
+      gross: 361971
+      attendance: 8713
+      capacity_pct: 73.84
+      performances: 8
+    - week: "1999-01-17"
+      gross: 410311
+      attendance: 9810
+      capacity_pct: 83.14
+      performances: 8
+    - week: "1999-01-24"
+      gross: 350723
+      attendance: 8830
+      capacity_pct: 74.83
+      performances: 8
+    - week: "1999-01-31"
+      gross: 335062
+      attendance: 8777
+      capacity_pct: 74.38
+      performances: 8
+    - week: "1999-02-07"
+      gross: 308560
+      attendance: 7824
+      capacity_pct: 66.31
+      performances: 8
+    - week: "1999-02-14"
+      gross: 424648
+      attendance: 9627
+      capacity_pct: 81.58
+      performances: 8
+    - week: "1999-02-21"
+      gross: 388017
+      attendance: 9678
+      capacity_pct: 82.02
+      performances: 8
+    - week: "1999-02-28"
+      gross: 322311
+      attendance: 8194
+      capacity_pct: 69.44
+      performances: 8
+    - week: "1999-03-07"
+      gross: 309733
+      attendance: 7682
+      capacity_pct: 65.1
+      performances: 8
+    - week: "1999-03-14"
+      gross: 353809
+      attendance: 8683
+      capacity_pct: 73.58
+      performances: 8
+    - week: "1999-03-21"
+      gross: 413358
+      attendance: 10108
+      capacity_pct: 85.66
+      performances: 8
+    - week: "1999-03-28"
+      gross: 419868
+      attendance: 10313
+      capacity_pct: 87.4
+      performances: 8
+wikipedia:
+  title: "Titanic (musical)"
+  url: "https://en.wikipedia.org/wiki/Titanic_%28musical%29"
+  pageid: 22665741
+  match_score: 13
+  summary: "Titanic is a musical with music and lyrics by Maury Yeston and a book by Peter Stone. It is based on the story of the RMS Titanic which sank on its maiden voyage on April 15, 1912.\nThe musical opened on Broadway on April 23, 1997, in a production directed by Richard Jones; it won five Tony Awards, including Best Musical, and ran for 804 performances. It is not related to the 1997 film of the same name."
+  plot: "Titanic's designer, Thomas Andrews marvels at the wondrous things mankind has accomplished (\"In Every Age\"); with the R.M.S. Titanic becoming the newest feat once thought impossible. Stoker Fred Barrett arrives at the dock in Southampton, amazed by the feat of engineering (\"How Did They Build Titanic?\").  He is joined by Lookout Frederick Fleet and wireless telegraph operator Harold Bride, and they gaze in awe at the \"Ship of Dreams\" (\"There She Is\") as the crew arrives. Bruce Ismay, Andrews, and Captain Edward Smith congratulate each other on being the owner, designer, and captain of \"The Largest Moving Object\" in the world.  The ship's passengers arrive; the Third and Second Class passengers feel privileged to be aboard the maiden voyage of the grandest ship ever to sail (\"I Must Get on that Ship\").  The First Class passengers arrive; their names and achievements are narrated by Second Class passenger Alice Beane (\"1st Class Roster\").  The Titanic sets sail, and the assembled company wishes her a safe crossing (\"Godspeed Titanic\").\n\nNow at sea, Ismay arrives on the bridge to inform Smith that he plans for the Titanic to arrive in New York on Tuesday afternoon rather than Wednesday morning, while Andrews insists that the maiden voyage be a safe one.  As they've cleared land, Smith allows her speed to be increased slightly.  Barrett, in the boiler room, disagrees with the order on such a new ship, but nonetheless complies (\"Barrett's Song\").\nAs the voyage continues, Ismay demands increasingly more speed, so the ship can build an impressive reputation. Smith complies despite Andrews' objections and warnings of icebergs in their course.\nIn Second Class, Alice Beane longs for the grandeur that is First Class, while her husband Edgar, a successful hardware store owner, is content with their station.  Charles Clarke, who is traveling to America to become a journalist, is accompanied by his fiancée Caroline Neville. Caroline's father doesn't approve of the engagement, so they are eloping to America.\nMeanwhile, in First Class, the titans of industry recount the accomplishments that man has recently achieved, with the Titanic becoming the pinnacle. (\"What a Remarkable Age This Is!\").\nOn the bridge, Smith hails 1st Officer Murdoch's qualities, deeming him ready to assume a command of his own, but Murdoch feels he is not yet ready to handle the responsibilities of the job (\"To Be a Captain\").\nIn steerage, three Irish lasses—each named Kate—dream with the rest of Third Class of the opportunities that await them in America (\"Lady's Maid\").  Kate McGowan is smitten with a young man traveling with them, Jim Farrell.\nIn the wireless room, Bride is overwhelmed by the passengers' personal messages to be sent, though he finds time to handle Barrett's proposal to his girlfriend (\"The Proposal/The Night Was Alive\").\nOn Sunday morning, the First Class attends religious services (\"God Lift Me Up\"), then dances on deck to \"The Latest Rag\".  Alice Beane has managed to infiltrate their ranks, though she is turned away several times by an alert steward.  Edgar finds her and the two argue over their lifestyle choices (\"I Have Danced\").  As evening draws near, the temperature drops, and lookout Fleet finds the weather conditions difficult for spotting icebergs (\"No Moon\").  On deck, Kate McGowan tells Farrell that she needs to marry as she is carrying the child of a married man, and he accepts.  Elderly passengers Isidor and Ida Straus discuss their plans for the years to come while Charlotte Drake Cardoza scandalizes the First Class men by joining them for cards in the First Class Smoke Room (\"Autumn\").\nSuddenly, Fleet spots an iceberg and alerts the bridge.  Murdoch, who's the senior officer on the bridge, takes evasive action, but the Titanic strikes the iceberg.\n\nThe stewards begin waking the confused passengers, while they themselves do not have much information (\"Wake Up, Wake Up\").  Capt. Smith arrives on the bridge and is briefed on the …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Titanic
 
 *Original musical · opened 23 April 1997 at the Lunt-Fontanne Theatre, New York*
+
+## Summary
+
+Titanic is a musical with music and lyrics by Maury Yeston and a book by Peter Stone. It is based on the story of the RMS Titanic which sank on its maiden voyage on April 15, 1912.
+The musical opened on Broadway on April 23, 1997, in a production directed by Richard Jones; it won five Tony Awards, including Best Musical, and ran for 804 performances. It is not related to the 1997 film of the same name.
 
 ## Run
 
@@ -34,16 +1065,35 @@ sources:
 | Previewed from | — |
 | Closed | 1999-03-21 |
 | Performances | 804 |
-| Theatre | Lunt-Fontanne Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Lunt-Fontanne Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| 1st Class Passenger | David Elder, Jennifer Piech, Theresa McCarthy |
-| 2nd Class Passenger | David Costabile, John Bolton |
-| 3rd Class Passenger | Becky Ann Baker, Charles McAteer, Henry Stram, Jody Gelb, Joseph Kolinski, Kimberly Hester, Larry Keith, Lisa Datz, Mara Stephens, Michael Mulheren, Robin Irwin |
+| 1st Class Passenger | Theresa McCarthy |
+| 1st Class Passenger | David Elder |
+| 1st Class Passenger | Jennifer Piech |
+| 2nd Class Passenger | David Costabile |
+| 2nd Class Passenger | John Bolton |
+| 3rd Class Passenger | Charles McAteer |
+| 3rd Class Passenger | Henry Stram |
+| 3rd Class Passenger | Jody Gelb |
+| 3rd Class Passenger | Joseph Kolinski |
+| 3rd Class Passenger | Kimberly Hester |
+| 3rd Class Passenger | Larry Keith |
+| 3rd Class Passenger | Lisa Datz |
+| 3rd Class Passenger | Mara Stephens |
+| 3rd Class Passenger | Michael Mulheren |
+| 3rd Class Passenger | Becky Ann Baker |
+| 3rd Class Passenger | Robin Irwin |
 | 3rd Officer Herbert J. Pitman | Matthew Bennett |
 | 4th Officer Joseph Boxhall | Andy Taylor |
 | Alice Beane | Victoria Clark |
@@ -63,12 +1113,20 @@ sources:
 | Jim Farrell | Clarke Thorell |
 | John B. Thayer | Peter Kapetan |
 | Kate Mullins | Erin Hill |
-| Performer | Drew McVety, John Jellison, Jonathan Brody, Kay Walbye, Melissa Bell |
+| Performer | Drew McVety |
+| Performer | John Jellison |
+| Performer | Jonathan Brody |
+| Performer | Kay Walbye |
+| Performer | Melissa Bell |
 | Stewardess Hutchinson | Stephanie Park |
 | Stewardess Robinson | Michele Ragusa |
 | Thomas Andrews | Michael Cerveris |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -161,16 +1219,58 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 105 |
+| First report | 1997-03-30 |
+| Last report | 1999-03-28 |
+| Total gross | $57,150,546 |
+| Paid attendance | 1,065,828 |
+| Reported performances | 804 |
+| Average ticket | $53.62 |
+| Average capacity | 87.1% |
+| Best week | 1998-01-04 · $782,287 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Titanic's designer, Thomas Andrews marvels at the wondrous things mankind has accomplished ("In Every Age"); with the R.M.S. Titanic becoming the newest feat once thought impossible. Stoker Fred Barrett arrives at the dock in Southampton, amazed by the feat of engineering ("How Did They Build Titanic?").  He is joined by Lookout Frederick Fleet and wireless telegraph operator Harold Bride, and they gaze in awe at the "Ship of Dreams" ("There She Is") as the crew arrives. Bruce Ismay, Andrews, and Captain Edward Smith congratulate each other on being the owner, designer, and captain of "The Largest Moving Object" in the world.  The ship's passengers arrive; the Third and Second Class passengers feel privileged to be aboard the maiden voyage of the grandest ship ever to sail ("I Must Get on that Ship").  The First Class passengers arrive; their names and achievements are narrated by Second Class passenger Alice Beane ("1st Class Roster").  The Titanic sets sail, and the assembled company wishes her a safe crossing ("Godspeed Titanic").
+
+Now at sea, Ismay arrives on the bridge to inform Smith that he plans for the Titanic to arrive in New York on Tuesday afternoon rather than Wednesday morning, while Andrews insists that the maiden voyage be a safe one.  As they've cleared land, Smith allows her speed to be increased slightly.  Barrett, in the boiler room, disagrees with the order on such a new ship, but nonetheless complies ("Barrett's Song").
+As the voyage continues, Ismay demands increasingly more speed, so the ship can build an impressive reputation. Smith complies despite Andrews' objections and warnings of icebergs in their course.
+In Second Class, Alice Beane longs for the grandeur that is First Class, while her husband Edgar, a successful hardware store owner, is content with their station.  Charles Clarke, who is traveling to America to become a journalist, is accompanied by his fiancée Caroline Neville. Caroline's father doesn't approve of the engagement, so they are eloping to America.
+Meanwhile, in First Class, the titans of industry recount the accomplishments that man has recently achieved, with the Titanic becoming the pinnacle. ("What a Remarkable Age This Is!").
+On the bridge, Smith hails 1st Officer Murdoch's qualities, deeming him ready to assume a command of his own, but Murdoch feels he is not yet ready to handle the responsibilities of the job ("To Be a Captain").
+In steerage, three Irish lasses—each named Kate—dream with the rest of Third Class of the opportunities that await them in America ("Lady's Maid").  Kate McGowan is smitten with a young man traveling with them, Jim Farrell.
+In the wireless room, Bride is overwhelmed by the passengers' personal messages to be sent, though he finds time to handle Barrett's proposal to his girlfriend ("The Proposal/The Night Was Alive").
+On Sunday morning, the First Class attends religious services ("God Lift Me Up"), then dances on deck to "The Latest Rag".  Alice Beane has managed to infiltrate their ranks, though she is turned away several times by an alert steward.  Edgar finds her and the two argue over their lifestyle choices ("I Have Danced").  As evening draws near, the temperature drops, and lookout Fleet finds the weather conditions difficult for spotting icebergs ("No Moon").  On deck, Kate McGowan tells Farrell that she needs to marry as she is carrying the child of a married man, and he accepts.  Elderly passengers Isidor and Ida Straus discuss their plans for the years to come while Charlotte Drake Cardoza scandalizes the First Class men by joining them for cards in the First Class Smoke Room ("Autumn").
+Suddenly, Fleet spots an iceberg and alerts the bridge.  Murdoch, who's the senior officer on the bridge, takes evasive action, but the Titanic strikes the iceberg.
+
+The stewards begin waking the confused passengers, while they themselves do not have much information ("Wake Up, Wake Up").  Capt. Smith arrives on the bridge and is briefed on the …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Titanic (musical)](https://en.wikipedia.org/wiki/Titanic_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

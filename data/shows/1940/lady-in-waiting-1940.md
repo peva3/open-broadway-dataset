@@ -1,25 +1,204 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320600"
 title: "Lady in Waiting"
 slug: "lady-in-waiting-1940"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1940-03-27"
-closing_date: "1940-06-08"
-preview_date: null
-performances: 87
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1940-03-27"
+  closing: "1940-06-08"
+counts:
+  previews: null
+  performances: 87
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1940-03-27"
+      end: "1940-06-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sir William Warring"
+      performer: "Alan Napier"
+      person_id: "1896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bert Genocchio"
+      performer: "Albert Allen"
+      person_id: "1996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Griffin"
+      performer: "Anita Bolster"
+      person_id: "5086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Packett"
+      performer: "Carol Curtis Brown"
+      person_id: "14701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Ma\" Genocchio"
+      performer: "Ethel Morrison"
+      person_id: "32141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julia Packett"
+      performer: "Gladys George"
+      person_id: "40776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rogers"
+      performer: "Guy Spaull"
+      person_id: "42378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Genocchio"
+      performer: "James Decker"
+      person_id: "51403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Packett"
+      performer: "Lenore Chippendale"
+      person_id: "66003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Genocchio"
+      performer: "Leonard Penn"
+      person_id: "66433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esme Bellingham"
+      performer: "Mary Heberden"
+      person_id: "75857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anthelmine"
+      performer: "Michelette Burani"
+      person_id: "79404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burns"
+      performer: "Paul Foley"
+      person_id: "87606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bryan Relton"
+      performer: "Stephen Ker Appleby"
+      person_id: "101311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willie Genocchio"
+      performer: "Walter Moore"
+      person_id: "109210"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "scenic designer"
+      name: "John Root"
+      person_id: "58457"
+  producers:
+    - role: "producer"
+      name: "Brock Pemberton"
+      person_id: "13045"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Lady in Waiting
@@ -34,8 +213,14 @@ sources:
 | Previewed from | — |
 | Closed | 1940-06-08 |
 | Performances | 87 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +242,19 @@ sources:
 | Susan Packett | Carol Curtis Brown |
 | Willie Genocchio | Walter Moore |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -71,24 +268,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Brock Pemberton |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Margery Sharp |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

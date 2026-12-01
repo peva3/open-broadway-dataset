@@ -1,30 +1,214 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11345"
 title: "The Diary of Anne Frank"
 slug: "the-diary-of-anne-frank-1955"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1955-10-05"
-closing_date: "1957-06-22"
-preview_date: null
-performances: 717
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1955-10-05"
+  closing: "1957-06-22"
+counts:
+  previews: null
+  performances: 717
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1955-10-05"
+      end: "1957-06-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mr. Kraler"
+      performer: "Clinton Sundberg"
+      person_id: "19176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Van Daan"
+      performer: "David Levin"
+      person_id: "21987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Van Daan"
+      performer: "Dennie Moore"
+      person_id: "22993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margot Frank"
+      performer: "Eva Rubinstein"
+      person_id: "32667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miep Gies"
+      performer: "Gloria Jones"
+      person_id: "41084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith Frank"
+      performer: "Gusti Huber"
+      person_id: "42298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Dussel"
+      performer: "Jack Gilford"
+      person_id: "50271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Otto Frank"
+      performer: "Joseph Schildkraut"
+      person_id: "60000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Van Daan"
+      performer: "Lou Jacobi"
+      person_id: "68898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne Frank"
+      performer: "Susan Strasberg"
+      person_id: "102200"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Kip Good"
+      person_id: "63896"
+    - department: "design"
+      role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "make-up consultant for mr. schildkraut"
+      name: "Eddie Senz"
+      person_id: "26816"
+    - department: "design"
+      role: "costume designer"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "lighting designer"
+      name: "Leland Watson"
+      person_id: "65897"
+    - department: "design"
+      role: "sound designer"
+      name: "Saki Oura"
+      person_id: "97827"
+  producers:
+    - role: "producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+  crew:
+    - role: "production manager"
+      name: "Hal Gerson"
+      person_id: "42889"
+    - role: "stage manager"
+      name: "Walter Neal"
+      person_id: "109225"
+    - role: "production stage manager"
+      name: "William Hammerstein"
+      person_id: "110796"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Diary of Anne Frank (play)"
+  url: "https://en.wikipedia.org/wiki/The_Diary_of_Anne_Frank_%28play%29"
+  pageid: 7900445
+  match_score: 11
+  summary: "The Diary of Anne Frank is a stage adaptation of the posthumously published 1947 book The Diary of a Young Girl by Anne Frank. It premiered on Broadway at the Cort Theatre in 1955. Its script also primarily formed the basis of the Academy Award-winning 1959 film adaptation."
+  plot: null
+  awards_text: "The play received the Tony Award for Best Play and was nominated for Best Actress (Susan Strasberg), Best Scenic Design (Boris Aronson), Best Costume Design (Helene Pons), Best Director (Garson Kanin). The play received the Pulitzer Prize for Drama for Albert Hackett and Frances Goodrich. Susan Strasberg won the 1956 Theatre World Award. The play received the 1956 New York Drama Critics Circle award for best play."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Diary of Anne Frank
 
 *Original play · opened 05 October 1955 at the Cort Theatre (Broadway), New York*
+
+## Summary
+
+The Diary of Anne Frank is a stage adaptation of the posthumously published 1947 book The Diary of a Young Girl by Anne Frank. It premiered on Broadway at the Cort Theatre in 1955. Its script also primarily formed the basis of the Academy Award-winning 1959 film adaptation.
 
 ## Run
 
@@ -34,8 +218,14 @@ sources:
 | Previewed from | — |
 | Closed | 1957-06-22 |
 | Performances | 717 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +242,15 @@ sources:
 | Otto Frank | Joseph Schildkraut |
 | Peter Van Daan | David Levin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,6 +287,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | William Hammerstein |
 | stage manager | Walter Neal |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -99,17 +301,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | story and play department | Anne Gordon |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Diary of Anne Frank (play)](https://en.wikipedia.org/wiki/The_Diary_of_Anne_Frank_%28play%29) (CC BY-SA).

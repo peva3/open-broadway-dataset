@@ -1,30 +1,512 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3062"
 title: "The Adventures of Tom Sawyer"
 slug: "the-adventures-of-tom-sawyer-2001"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2001-04-26"
-closing_date: "2001-05-13"
-preview_date: null
-performances: 21
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Minskoff Theatre"
-  city: "New York"
-  id: "7393"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2001-04-26"
+  closing: "2001-05-13"
+counts:
+  previews: null
+  performances: 21
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Minskoff Theatre"
+      city: "New York"
+      start: "2001-04-26"
+      end: "2001-05-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lucinda Rogers"
+      performer: "Amy Jo Phillips"
+      person_id: "4382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amy Lawrence"
+      performer: "Ann Whitlow Brown"
+      person_id: "5463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lyle Bellamy"
+      performer: "Blake Hackler"
+      person_id: "11713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sereny Harper"
+      performer: "Donna Lee Marshall"
+      person_id: "24455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Elise Santora"
+      person_id: "29440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Harper"
+      performer: "Erik J McCormack"
+      person_id: "31343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Widow Douglas"
+      performer: "Jane Connell"
+      person_id: "52516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Huckleberry Finn"
+      performer: "Jim Poulos"
+      person_id: "55537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Bellamy"
+      performer: "Joe Gallagher"
+      person_id: "56322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lemuel Dobbins"
+      performer: "John Christopher Jones"
+      person_id: "57120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Thatcher"
+      performer: "John Dossett"
+      person_id: "57296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Herrera"
+      person_id: "57712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Sawyer"
+      performer: "Joshua Park"
+      person_id: "60367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kate Reinders"
+      person_id: "62115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Injun Joe"
+      performer: "Kevin Serge Durand"
+      person_id: "63715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Becky Thatcher"
+      performer: "Kristen Bell"
+      person_id: "64128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Polly"
+      performer: "Linda Purl"
+      person_id: "67809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sid Sawyer"
+      performer: "Marshall Pailet"
+      person_id: "74994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy Harper"
+      performer: "Mekenzie Rosen Stone"
+      person_id: "77994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael Burton"
+      person_id: "78507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sabina Temple"
+      performer: "Nikki M James"
+      person_id: "84847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Patrick Boll"
+      person_id: "87149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfred Temple"
+      performer: "Pierce Cravens"
+      person_id: "90141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gideon Temple"
+      performer: "Ric Stoneback"
+      person_id: "92406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lanyard Bellamy"
+      performer: "Richard Poe"
+      person_id: "93046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Naomi Temple"
+      performer: "Sally Wilfert"
+      person_id: "98002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally Bellamy"
+      performer: "Stacia Fernandez"
+      person_id: "100755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pap"
+      performer: "Stephen Lee Anderson"
+      person_id: "101322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Muff Potter"
+      performer: "Tom Aldredge"
+      person_id: "105275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Rogers"
+      performer: "Tommar Wilson"
+      person_id: "105700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Sprague"
+      performer: "Tommy Hollis"
+      person_id: "105732"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Don Schlitz"
+      person_id: "24100"
+    - department: "music"
+      role: "orchestrator"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "associate conductor"
+      name: "Nicholas Archer"
+      person_id: "84531"
+    - department: "music"
+      role: "musical director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "direction"
+      role: "assistant director"
+      name: "Darren Katz"
+      person_id: "21326"
+    - department: "direction"
+      role: "choreographer"
+      name: "David Marques"
+      person_id: "22039"
+    - department: "direction"
+      role: "choreographer (additional choreography)"
+      name: "Jodi Moccia"
+      person_id: "56192"
+    - department: "direction"
+      role: "fight director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Rommy Sandhu"
+      person_id: "95588"
+    - department: "direction"
+      role: "director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "design"
+      role: "costume designer"
+      name: "\"i\" Anthony Powell"
+      person_id: "6242"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Charles Vorce"
+      person_id: "17086"
+    - department: "design"
+      role: "special effects designer"
+      name: "Chic Silber"
+      person_id: "17592"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Cory Ching"
+      person_id: "19853"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Curtis Wallin"
+      person_id: "20147"
+    - department: "design"
+      role: "hair designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Douglas Cox"
+      person_id: "25653"
+    - department: "design"
+      role: "scenic designer"
+      name: "Heidi Ettinger"
+      person_id: "44926"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "sound designer"
+      name: "Lew Mead"
+      person_id: "66960"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Michele Disco"
+      person_id: "79377"
+    - department: "design"
+      role: "make-up designer"
+      name: "Randy Mercer"
+      person_id: "91382"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Scott Traugott"
+      person_id: "99074"
+  producers:
+    - role: "producer"
+      name: "WattDobie Productions"
+      person_id: "109572"
+  crew:
+    - role: "production manager"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "stage manager"
+      name: "David Hyslop"
+      person_id: "21874"
+    - role: "assistant stage manager"
+      name: "Scott Rollison"
+      person_id: "99049"
+  orchestra:
+    - instrument: "percussion"
+      performer: "Charles Descarfino"
+      person_id: "16169"
+      chair: null
+    - instrument: "trombone"
+      performer: "Dean Plank"
+      person_id: "22588"
+      chair: null
+    - instrument: "cello"
+      performer: "Deborah Assaael"
+      person_id: "22661"
+      chair: null
+    - instrument: "guitar"
+      performer: "Greg Utzig"
+      person_id: "41919"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Hiro Noguchi"
+      person_id: "47088"
+      chair: null
+    - instrument: "bass"
+      performer: "Kermit Driscoll"
+      person_id: "63553"
+      chair: null
+    - instrument: "drums"
+      performer: "Larry Lelli"
+      person_id: "64743"
+      chair: null
+    - instrument: "french horn"
+      performer: "Lawrence DiBello"
+      person_id: "65282"
+      chair: null
+    - instrument: "violin"
+      performer: "Marilyn Reynolds"
+      person_id: "73871"
+      chair: null
+    - instrument: "piano"
+      performer: "Paul Ford"
+      person_id: "87607"
+      chair: null
+    - instrument: "woodwind"
+      performer: "Scott Shachter"
+      person_id: "99058"
+      chair: null
+    - instrument: "viola"
+      performer: "Shelly Holland Moritz"
+      person_id: "99734"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2001-04-01"
+  last_week: "2001-05-13"
+  weeks: 7
+  total_gross: 2211829
+  total_attendance: 64852
+  total_performances: 21
+  average_ticket: 34.11
+  average_capacity_pct: 69.2
+  best_week: "2001-04-15"
+  best_week_gross: 461696
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2001-04-01"
+      gross: 254883
+      attendance: 8774
+      capacity_pct: 64.44
+      performances: 0
+    - week: "2001-04-08"
+      gross: 224831
+      attendance: 7751
+      capacity_pct: 65.06
+      performances: 0
+    - week: "2001-04-15"
+      gross: 461696
+      attendance: 10795
+      capacity_pct: 79.28
+      performances: 0
+    - week: "2001-04-22"
+      gross: 424406
+      attendance: 11280
+      capacity_pct: 82.84
+      performances: 0
+    - week: "2001-04-29"
+      gross: 289202
+      attendance: 10685
+      capacity_pct: 78.47
+      performances: 5
+    - week: "2001-05-06"
+      gross: 276798
+      attendance: 7525
+      capacity_pct: 55.27
+      performances: 8
+    - week: "2001-05-13"
+      gross: 280013
+      attendance: 8042
+      capacity_pct: 59.06
+      performances: 8
+wikipedia:
+  title: "The Adventures of Tom Sawyer (musical)"
+  url: "https://en.wikipedia.org/wiki/The_Adventures_of_Tom_Sawyer_%28musical%29"
+  pageid: 9676503
+  match_score: 11
+  summary: "The Adventures of Tom Sawyer is a musical comedy based on the 1876 novel by Mark Twain conceived and written by Ken Ludwig, with music and lyrics by Don Schlitz.\nThe musical is the story of a fourteen-year-old boy growing up in the heartland of America. This Broadway musical version of Mark Twain's novel is set in 1840 in St. Petersburg, Missouri, a bustling town on the banks of the Mississippi River. In the course of the story, Tom matches wits with his stern Aunt Polly, falls in love with the beautiful, feisty Becky Thatcher, and goes on the adventure of his life with Becky and Huckleberry Finn. Along the way he meets a terrifying villain named Injun Joe, Tom's bratty half-brother Sid, and all the other boys and girls in the village."
+  plot: "In 1840, Tom Sawyer is fishing outside St. Petersburg, Missouri as his friends arrive, and the children play a game of Robin Hood (\"Hey, Tom Sawyer\"). Tom's Aunt Polly sends him to school, where he tricks the schoolmaster, Mr. Dobbins, into letting the class have the day off. Aunt Polly, Mr. Dobbins and the preacher, Reverend Sprague, lament that they \"can’t do a thing about the boy.\"\nThat Saturday, Aunt Polly orders Tom to whitewash a fence in front of their house, and Tom's half-brother, Sid, is happy. Frustrated, Tom plans to run away (\"Here's My Plan\").\nAs Tom procrastinates, he meets beautiful newcomer Becky Thatcher, and they are mutually attracted. The town's outcast and Tom's best friend Huckleberry Finn appears and arranges for the two of them to meet at the local graveyard that night so that Huck can \"cure his warts.\" Huck remarks that painting the fence looks like fun, and Tom then swindles his friends into painting the fence for him after having them trade their valuables. (\"Smart Like That\").\nThat night, Tom and Huck visit the local graveyard and see Doc Robinson, Muff Potter, and Injun Joe, a \"half-breed\" troublemaker, robbing a man's grave (\"Hands All Clean\"). After a scuffle about ownership of the dead man's watch, Joe murders Doc Robinson and frames Muff for it. The boys run away and swear in blood to \"keep mum forever\" about what they saw (\"The Vow\"). \nOn the way to church, single parents Aunt Polly and Judge Thatcher lament about \"Raising A Child By Yourself.\" In church, Tom tries to impress Becky by fooling Reverend Sprague into giving him the \"Bible Prize\" (\"It’s In The Bible\").\nTom tries to convince a fearful Huck to learn to read. When Huck saves old Widow Douglas from the advances of the town drunk, she offers to teach him to read and to live in her home. However, Huck declines (\"It Just Ain’t Me\").\nThat day in school, the girls are gossiping over a book of poetry that Becky found belonging to Mr. Dobbins, the teacher. When Mr. Dobbins enters, the girls panic and drop the book. When Mr. Dobbins is teaching, he discovers the book on the ground and angrily interrogates the students about who took it. When he is about to get Becky to confess, Tom lies and says he took the book. Before Tom can be punished, the Sheriff calls Dobbins away, needing a coroner after discovering Doc Robinson's body. Tom and Becky proclaim their undying love for each other (\"To Hear You Say My Name\").\nMuff Potter is arrested for murder, and he pleads with Injun Joe to save him from hanging. Joe agrees to help, but in return, he wants a map that Muff has found: a map leading to a treasure, Murrell's Gold (\"Murrel's Gold\"). After Joe leaves and Muff is taken away, Tom expresses his wish to tell everyone what really happened in the graveyard, but Huck says that if he does, they'll both surely be killed by Injun Joe, and Tom would be breaking their vow (\"Murrell's Gold (Reprise)\").\nAt Muff Potter's trial, Tom goes through with his plan to testify. He tells the truth and swears that Injun Joe committed the murder. Injun Joe yells \"You are dead, boy!\", throws a knife at Tom, and runs from the courtroom chased by the Sheriff (\"The Testimony\").\n\nAs school ends for the summer, the children celebrate, but their parents remind them that they have chores and that they \"can't just sit and twiddle [their] thumbs\" (\"Ain’t Life Fine\"). Huck tells Tom that Injun Joe has returned, and Tom tells Aunt Polly that he won't be attending the annual town picnic. Aunt Polly tries to convince him to go, and then tells him she'll still love him (\"This Time Tomorrow\"). After weeks of secret tutoring by Widow Douglas, Huck finally learns how to read and they celebrate (\"I Can Read\").\nAt the annual town picnic the festivities start with the exploration of McDougal's Cave. As the town people go to the cave, Injun Joe makes his presence known to Muff, wanting to know where he found the map. After a violent interrogation, Muff reveals to Joe that the map came …"
+  awards_text: "Theatre World Award Winner\n2001 Outstanding New Performer (Joshua Park)\nTony Award Nominees\nLighting Designer (Kenneth Posner)\nScenic Designer (Heidi Ettinger)\nDrama Desk Award nominees\nOutstanding Orchestrations (Michael Starobin)\nOutstanding Set Design of a Musical (Heidi Ettinger)\nOutstanding Costume Design (Anthony Powell)\nOutstanding Lighting Design (Kenneth Posner)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Adventures of Tom Sawyer
 
 *Original musical · opened 26 April 2001 at the Minskoff Theatre, New York*
+
+## Summary
+
+The Adventures of Tom Sawyer is a musical comedy based on the 1876 novel by Mark Twain conceived and written by Ken Ludwig, with music and lyrics by Don Schlitz.
+The musical is the story of a fourteen-year-old boy growing up in the heartland of America. This Broadway musical version of Mark Twain's novel is set in 1840 in St. Petersburg, Missouri, a bustling town on the banks of the Mississippi River. In the course of the story, Tom matches wits with his stern Aunt Polly, falls in love with the beautiful, feisty Becky Thatcher, and goes on the adventure of his life with Becky and Huckleberry Finn. Along the way he meets a terrifying villain named Injun Joe, Tom's bratty half-brother Sid, and all the other boys and girls in the village.
 
 ## Run
 
@@ -34,8 +516,14 @@ sources:
 | Previewed from | — |
 | Closed | 2001-05-13 |
 | Performances | 21 |
-| Theatre | Minskoff Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Minskoff Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -60,7 +548,11 @@ sources:
 | Muff Potter | Tom Aldredge |
 | Naomi Temple | Sally Wilfert |
 | Pap | Stephen Lee Anderson |
-| Performer | Elise Santora, John Herrera, Kate Reinders, Michael Burton, Patrick Boll |
+| Performer | Elise Santora |
+| Performer | John Herrera |
+| Performer | Kate Reinders |
+| Performer | Michael Burton |
+| Performer | Patrick Boll |
 | Reverend Sprague | Tommy Hollis |
 | Sabina Temple | Nikki M James |
 | Sally Bellamy | Stacia Fernandez |
@@ -69,7 +561,11 @@ sources:
 | Tom Sawyer | Joshua Park |
 | Widow Douglas | Jane Connell |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -163,16 +659,57 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on novel) | Mark Twain |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 2001-04-01 |
+| Last report | 2001-05-13 |
+| Total gross | $2,211,829 |
+| Paid attendance | 64,852 |
+| Reported performances | 21 |
+| Average ticket | $34.11 |
+| Average capacity | 69.2% |
+| Best week | 2001-04-15 · $461,696 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In 1840, Tom Sawyer is fishing outside St. Petersburg, Missouri as his friends arrive, and the children play a game of Robin Hood ("Hey, Tom Sawyer"). Tom's Aunt Polly sends him to school, where he tricks the schoolmaster, Mr. Dobbins, into letting the class have the day off. Aunt Polly, Mr. Dobbins and the preacher, Reverend Sprague, lament that they "can’t do a thing about the boy."
+That Saturday, Aunt Polly orders Tom to whitewash a fence in front of their house, and Tom's half-brother, Sid, is happy. Frustrated, Tom plans to run away ("Here's My Plan").
+As Tom procrastinates, he meets beautiful newcomer Becky Thatcher, and they are mutually attracted. The town's outcast and Tom's best friend Huckleberry Finn appears and arranges for the two of them to meet at the local graveyard that night so that Huck can "cure his warts." Huck remarks that painting the fence looks like fun, and Tom then swindles his friends into painting the fence for him after having them trade their valuables. ("Smart Like That").
+That night, Tom and Huck visit the local graveyard and see Doc Robinson, Muff Potter, and Injun Joe, a "half-breed" troublemaker, robbing a man's grave ("Hands All Clean"). After a scuffle about ownership of the dead man's watch, Joe murders Doc Robinson and frames Muff for it. The boys run away and swear in blood to "keep mum forever" about what they saw ("The Vow"). 
+On the way to church, single parents Aunt Polly and Judge Thatcher lament about "Raising A Child By Yourself." In church, Tom tries to impress Becky by fooling Reverend Sprague into giving him the "Bible Prize" ("It’s In The Bible").
+Tom tries to convince a fearful Huck to learn to read. When Huck saves old Widow Douglas from the advances of the town drunk, she offers to teach him to read and to live in her home. However, Huck declines ("It Just Ain’t Me").
+That day in school, the girls are gossiping over a book of poetry that Becky found belonging to Mr. Dobbins, the teacher. When Mr. Dobbins enters, the girls panic and drop the book. When Mr. Dobbins is teaching, he discovers the book on the ground and angrily interrogates the students about who took it. When he is about to get Becky to confess, Tom lies and says he took the book. Before Tom can be punished, the Sheriff calls Dobbins away, needing a coroner after discovering Doc Robinson's body. Tom and Becky proclaim their undying love for each other ("To Hear You Say My Name").
+Muff Potter is arrested for murder, and he pleads with Injun Joe to save him from hanging. Joe agrees to help, but in return, he wants a map that Muff has found: a map leading to a treasure, Murrell's Gold ("Murrel's Gold"). After Joe leaves and Muff is taken away, Tom expresses his wish to tell everyone what really happened in the graveyard, but Huck says that if he does, they'll both surely be killed by Injun Joe, and Tom would be breaking their vow ("Murrell's Gold (Reprise)").
+At Muff Potter's trial, Tom goes through with his plan to testify. He tells the truth and swears that Injun Joe committed the murder. Injun Joe yells "You are dead, boy!", throws a knife at Tom, and runs from the courtroom chased by the Sheriff ("The Testimony").
+
+As school ends for the summer, the children celebrate, but their parents remind them that they have chores and that they "can't just sit and twiddle [their] thumbs" ("Ain’t Life Fine"). Huck tells Tom that Injun Joe has returned, and Tom tells Aunt Polly that he won't be attending the annual town picnic. Aunt Polly tries to convince him to go, and then tells him she'll still love him ("This Time Tomorrow"). After weeks of secret tutoring by Widow Douglas, Huck finally learns how to read and they celebrate ("I Can Read").
+At the annual town picnic the festivities start with the exploration of McDougal's Cave. As the town people go to the cave, Injun Joe makes his presence known to Muff, wanting to know where he found the map. After a violent interrogation, Muff reveals to Joe that the map came …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Adventures of Tom Sawyer (musical)](https://en.wikipedia.org/wiki/The_Adventures_of_Tom_Sawyer_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

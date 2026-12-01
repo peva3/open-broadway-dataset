@@ -1,25 +1,375 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320457"
 title: "Gypsy Blonde"
 slug: "gypsy-blonde-1934"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1934-06-25"
-closing_date: "1934-07-14"
-preview_date: null
-performances: 24
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyric Theatre"
-  city: "New York"
-  id: "7358"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1934-06-25"
+  closing: "1934-07-14"
+counts:
+  previews: null
+  performances: 24
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyric Theatre (Broadway)"
+      city: "New York"
+      start: "1934-06-25"
+      end: "1934-07-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Florrie"
+      performer: "Arthur Page"
+      person_id: "7225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Dancer"
+      performer: "Belle Didjah"
+      person_id: "9073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man"
+      performer: "Bernard Warren"
+      person_id: "9708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Betty Blake"
+      person_id: "10488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Betty Gravier"
+      person_id: "10619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Beulah Blake"
+      person_id: "10889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man"
+      performer: "Carl Robertson"
+      person_id: "14367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man"
+      performer: "Dan Meduri"
+      person_id: "20703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Diane Demler"
+      person_id: "23365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man"
+      performer: "Earl Mason"
+      person_id: "26411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Elizabeth Kerr"
+      person_id: "29642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man"
+      performer: "Elvin Howland"
+      person_id: "30481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Evelyn Wycoff"
+      person_id: "33046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man"
+      performer: "Frank Grinnell"
+      person_id: "35513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trusty"
+      performer: "George Trabert"
+      person_id: "39495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Grace Gillern"
+      person_id: "41519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baba"
+      performer: "Helen Arden"
+      person_id: "44974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Helen Barricklow"
+      person_id: "44995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Helen Ecklund"
+      person_id: "45158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arline"
+      performer: "Isabel Henderson"
+      person_id: "48900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Devilshoof"
+      performer: "John Dunsmure"
+      person_id: "57330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philip Arnheim"
+      performer: "John Hendricks"
+      person_id: "57696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man"
+      performer: "Leon Sabater"
+      person_id: "66269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lotti Tilsen"
+      person_id: "68813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Madeline MacDonald"
+      person_id: "71338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Marie Falica"
+      person_id: "73445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Marla Forbes"
+      person_id: "74865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Maudeline Smith"
+      person_id: "77042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mildred Hamilton"
+      person_id: "79770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Myra Scott"
+      person_id: "83139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Nell Gebest"
+      person_id: "84212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Butler"
+      performer: "Simeon Greer"
+      person_id: "100260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Suzanne Cort"
+      person_id: "102326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Vera Beaumont"
+      person_id: "106822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Virginia Vallance"
+      person_id: "108052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Zabelle Thall"
+      person_id: "112452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man"
+      performer: "Zachary Carr"
+      person_id: "112470"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Frank Gabrielson"
+      person_id: "35470"
+    - department: "music"
+      role: "musical director"
+      name: "Fred Hoff"
+      person_id: "36452"
+    - department: "music"
+      role: "composer"
+      name: "Michael Balfe"
+      person_id: "78438"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Dmitri Ostrov"
+      person_id: "23673"
+    - department: "direction"
+      role: "choreographer"
+      name: "Vaughn Godfrey"
+      person_id: "106761"
+    - department: "design"
+      role: "scenic designer"
+      name: "Karl Amend"
+      person_id: "61876"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Gypsy Blonde
@@ -34,8 +384,14 @@ sources:
 | Previewed from | — |
 | Closed | 1934-07-14 |
 | Performances | 24 |
-| Theatre | Lyric Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyric Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,15 +401,45 @@ sources:
 | A Dancer | Belle Didjah |
 | Arline | Isabel Henderson |
 | Baba | Helen Arden |
-| Dancer | Betty Blake, Diane Demler, Grace Gillern, Helen Ecklund, Madeline MacDonald, Mildred Hamilton, Myra Scott, Suzanne Cort, Zabelle Thall |
+| Dancer | Suzanne Cort |
+| Dancer | Betty Blake |
+| Dancer | Zabelle Thall |
+| Dancer | Diane Demler |
+| Dancer | Grace Gillern |
+| Dancer | Helen Ecklund |
+| Dancer | Madeline MacDonald |
+| Dancer | Mildred Hamilton |
+| Dancer | Myra Scott |
 | Devilshoof | John Dunsmure |
 | Florrie | Arthur Page |
-| Man | Bernard Warren, Carl Robertson, Dan Meduri, Earl Mason, Elvin Howland, Frank Grinnell, Leon Sabater, Zachary Carr |
+| Man | Zachary Carr |
+| Man | Carl Robertson |
+| Man | Dan Meduri |
+| Man | Earl Mason |
+| Man | Elvin Howland |
+| Man | Frank Grinnell |
+| Man | Leon Sabater |
+| Man | Bernard Warren |
 | Philip Arnheim | John Hendricks |
-| Singer | Betty Gravier, Beulah Blake, Elizabeth Kerr, Evelyn Wycoff, Helen Barricklow, Lotti Tilsen, Marie Falica, Marla Forbes, Maudeline Smith, Nell Gebest, Vera Beaumont, Virginia Vallance |
+| Singer | Betty Gravier |
+| Singer | Vera Beaumont |
+| Singer | Virginia Vallance |
+| Singer | Beulah Blake |
+| Singer | Elizabeth Kerr |
+| Singer | Evelyn Wycoff |
+| Singer | Helen Barricklow |
+| Singer | Lotti Tilsen |
+| Singer | Marie Falica |
+| Singer | Marla Forbes |
+| Singer | Maudeline Smith |
+| Singer | Nell Gebest |
 | Trusty | George Trabert |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -76,24 +462,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Karl Amend |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Kenneth Johns |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

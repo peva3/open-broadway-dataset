@@ -1,25 +1,224 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321196"
 title: "End as a Man"
 slug: "end-as-a-man-1953"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1953-10-14"
-closing_date: "1954-01-16"
-preview_date: null
-performances: 105
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vanderbilt Theatre"
-  city: "New York"
-  id: "5086"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1953-10-14"
+  closing: "1954-01-16"
+counts:
+  previews: null
+  performances: 105
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vanderbilt Theatre"
+      city: "New York"
+      start: "1953-10-14"
+      end: "1954-01-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Roger Gatt"
+      performer: "Albert Salmi"
+      person_id: "2231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Starkson"
+      performer: "Anthony Franciosa"
+      person_id: "6169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maurice Maynall Simmons"
+      performer: "Arthur Storch"
+      person_id: "7327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jocko de Paris"
+      performer: "Ben Gazzara"
+      person_id: "9187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Orderly"
+      performer: "Eli Rill"
+      person_id: "29300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Draughton"
+      performer: "Frank M Thomas"
+      person_id: "35706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet Officer"
+      performer: "Harry Guardino"
+      person_id: "44010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larrence Corger"
+      performer: "Marc Richman"
+      person_id: "72046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet Officer"
+      performer: "Martin Greenlee"
+      person_id: "75264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harold Koble"
+      performer: "Pat Hingle"
+      person_id: "86807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Perrin McKee"
+      performer: "Paul E Richards"
+      person_id: "87577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet Officer"
+      performer: "Richard Heimann"
+      person_id: "92808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet Officer"
+      performer: "Richard Vogel"
+      person_id: "93226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet Officer"
+      performer: "Robert Dirk"
+      person_id: "93986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet Officer"
+      performer: "Steven Ross"
+      person_id: "101701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Orderly"
+      performer: "Warren Slocum"
+      person_id: "109549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Marquales"
+      performer: "William Smithers"
+      person_id: "111514"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Jack Garfein"
+      person_id: "50260"
+    - department: "design"
+      role: "production designer"
+      name: "Melvin Bourne"
+      person_id: "78164"
+  producers:
+    - role: "producer"
+      name: "Claire Heller"
+      person_id: "18357"
+  crew:
+    - role: "stage manager"
+      name: "Irving Buchman"
+      person_id: "48726"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # End as a Man
@@ -34,14 +233,25 @@ sources:
 | Previewed from | — |
 | Closed | 1954-01-16 |
 | Performances | 105 |
-| Theatre | Vanderbilt Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vanderbilt Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Cadet Officer | Harry Guardino, Martin Greenlee, Richard Heimann, Richard Vogel, Robert Dirk, Steven Ross |
+| Cadet Officer | Steven Ross |
+| Cadet Officer | Harry Guardino |
+| Cadet Officer | Martin Greenlee |
+| Cadet Officer | Richard Heimann |
+| Cadet Officer | Richard Vogel |
+| Cadet Officer | Robert Dirk |
 | First Orderly | Eli Rill |
 | General Draughton | Frank M Thomas |
 | Harold Koble | Pat Hingle |
@@ -54,7 +264,15 @@ sources:
 | Second Orderly | Warren Slocum |
 | Starkson | Anthony Franciosa |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,23 +298,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Irving Buchman |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Calder Willingham |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

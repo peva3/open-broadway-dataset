@@ -1,30 +1,342 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6831"
 title: "Raisin"
 slug: "raisin-1973"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1973-10-18"
-closing_date: "1975-12-07"
-preview_date: null
-performances: 847
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "46th Street Theatre"
-  city: "New York"
-  id: "6906"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1973-10-18"
+  closing: "1975-12-07"
+counts:
+  previews: null
+  performances: 847
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "46th Street Theatre"
+      city: "New York"
+      start: "1973-10-18"
+      end: "1975-12-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Pusher"
+      performer: "Al Perryman"
+      person_id: "1654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "African Drummer"
+      performer: "Bey"
+      person_id: "17609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Southside"
+      performer: "Chuck Thorpe"
+      person_id: "18233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beneatha Younger"
+      performer: "Deborah Allen"
+      person_id: "22658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beneatha Younger"
+      performer: "\"i\" Deborah Allen"
+      person_id: "22659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Southside"
+      performer: "Don Jay"
+      person_id: "23996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Southside"
+      performer: "Elaine Beener"
+      person_id: "28848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth Younger"
+      performer: "Ernestine Jackson"
+      person_id: "31617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Southside"
+      performer: "Eugene Little"
+      person_id: "32385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Southside"
+      performer: "Glenn Brooks"
+      person_id: "40951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Southside"
+      performer: "Gloria Turner"
+      person_id: "41148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Johnson"
+      performer: "Helen Martin"
+      person_id: "45420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pastor"
+      performer: "Herb Downer"
+      person_id: "46487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Lee Younger"
+      performer: "Joe Morton"
+      person_id: "56436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Southside"
+      performer: "Karen Burke"
+      person_id: "61762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victim"
+      performer: "Loretta Abbott"
+      person_id: "68579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Southside"
+      performer: "Marenda Perry"
+      person_id: "72257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Southside"
+      performer: "Marilyn Hamilton"
+      person_id: "73837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Southside"
+      performer: "Paul Carrington"
+      person_id: "87501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Travis Younger"
+      performer: "Ralph Carter"
+      person_id: "91026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Southside"
+      performer: "Renne Rose"
+      person_id: "92246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karl Linder"
+      performer: "Richard Sanders"
+      person_id: "93116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph Asagai"
+      performer: "Robert Jackson"
+      person_id: "94297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobo Jones"
+      performer: "Ted Ross"
+      person_id: "103269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lena Younger"
+      performer: "Virginia Capers"
+      person_id: "107822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willie Harris"
+      performer: "Walter P Brown"
+      person_id: "109239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Southside"
+      performer: "Zelda Pulliam"
+      person_id: "112543"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Dorothea Freitag"
+      person_id: "24805"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Howard A Roberts"
+      person_id: "47344"
+    - department: "music"
+      role: "musical director"
+      name: "Howard Roberts"
+      person_id: "47522"
+    - department: "music"
+      role: "composer"
+      name: "Judd Woldin"
+      person_id: "60647"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Judd Woldin"
+      person_id: "60647"
+    - department: "music"
+      role: "lyricist"
+      name: "Robert Brittan"
+      person_id: "93803"
+    - department: "music"
+      role: "orchestrator"
+      name: "Robert M Freedman"
+      person_id: "94468"
+    - department: "direction"
+      role: "director/choreographer"
+      name: "Donald McKayle"
+      person_id: "24327"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robert U Taylor"
+      person_id: "94914"
+    - department: "design"
+      role: "lighting designer"
+      name: "William Mintzer"
+      person_id: "111188"
+  producers:
+    - role: "producer"
+      name: "Robert Nemiroff"
+      person_id: "94588"
+    - role: "associate producer"
+      name: "Sydney Lewis"
+      person_id: "102549"
+  crew:
+    - role: "production stage manager"
+      name: "Helaine Head"
+      person_id: "44958"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Raisin (musical)"
+  url: "https://en.wikipedia.org/wiki/Raisin_%28musical%29"
+  pageid: 2195523
+  match_score: 13
+  summary: "Raisin is a musical with music by Judd Woldin, lyrics by Robert Brittan, and a book by Robert Nemiroff and Charlotte Zaltzberg. It is an adaptation of the Lorraine Hansberry play A Raisin in the Sun; the musical's book was co-written by Hansberry's husband, Robert Nemiroff. Ernestine Jackson participated also in the Raisin musical in 1973, she originated the role of Ruth Younger.   \nThe story concerns an African-American family in Chicago in 1951. The musical was nominated for nine Tony Awards, winning two, including Best Musical, and the Broadway production ran for 847 performances."
+  plot: "In Chicago in 1951, an African-American family – Ruth Younger, her husband Walter Lee Younger, their son Travis, and Walter's mother Mama Lena – are living in a cramped apartment. Walter is a chauffeur but thinks that his father's life insurance policy proceeds will buy a way to a better life. He plans on buying a liquor store, but his mother is against the selling of liquor. Tensions arise as Walter tries to convince Mama Lena to forget her dream of buying the family its own small house (\"A Whole Lotta Sunlight\").\nWalter decides to make the deal for the liquor store and signs the papers with his partners Bobo Jones and Willie Harris. Beneatha, Walter's sister, is in college and is romantically involved with an African exchange student, Asagai. When Walter comes home drunk he joins Beneatha in a celebratory dance, picturing himself as a chieftain (\"African Dance\"). Ruth and Walter fight about their future but they reconcile (\"Sweet Time\"). Mama arrives to announce that she has bought a house in the white neighborhood of Clybourne Park, and Walter leaves in anger (\"You Done Right\").\nWalter has not returned home and Mama finds him in a bar. She apologizes and gives him an envelope filled with money. She asks him to deposit $3,000 for Beneatha's college education, and tells him the rest is for him. As the family packs to move, a representative of Clybourne Park, Karl Lindner, arrives and offers to buy back the house. Walter, Ruth and Beneatha mockingly tell Mama of the enlightened attitude of their new neighbors. Just then Bobo arrives to tell the family the bad news that Willie has run off with the money. This forces Walter to contact Lindner and accept the offer to buy back the house. Although Beneatha berates her brother for not standing up for principles, Mama shows compassion and understanding (\"Measure the Valleys\").\nWhen Lindner arrives, Walter announces that the family will, after all, move to the new house."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Raisin
 
 *Original musical · opened 18 October 1973 at the 46th Street Theatre, New York*
+
+## Summary
+
+Raisin is a musical with music by Judd Woldin, lyrics by Robert Brittan, and a book by Robert Nemiroff and Charlotte Zaltzberg. It is an adaptation of the Lorraine Hansberry play A Raisin in the Sun; the musical's book was co-written by Hansberry's husband, Robert Nemiroff. Ernestine Jackson participated also in the Raisin musical in 1973, she originated the role of Ruth Younger.   
+The story concerns an African-American family in Chicago in 1951. The musical was nominated for nine Tony Awards, winning two, including Best Musical, and the Broadway production ran for 847 performances.
 
 ## Run
 
@@ -34,22 +346,40 @@ sources:
 | Previewed from | — |
 | Closed | 1975-12-07 |
 | Performances | 847 |
-| Theatre | 46th Street Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | 46th Street Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | African Drummer | Bey |
-| Beneatha Younger | "i" Deborah Allen, Deborah Allen |
+| Beneatha Younger | Deborah Allen |
+| Beneatha Younger | "i" Deborah Allen |
 | Bobo Jones | Ted Ross |
 | Joseph Asagai | Robert Jackson |
 | Karl Linder | Richard Sanders |
 | Lena Younger | Virginia Capers |
 | Mrs. Johnson | Helen Martin |
 | Pastor | Herb Downer |
-| People of the Southside | Chuck Thorpe, Don Jay, Elaine Beener, Eugene Little, Glenn Brooks, Gloria Turner, Karen Burke, Marenda Perry, Marilyn Hamilton, Paul Carrington, Renne Rose, Zelda Pulliam |
+| People of the Southside | Zelda Pulliam |
+| People of the Southside | Chuck Thorpe |
+| People of the Southside | Don Jay |
+| People of the Southside | Elaine Beener |
+| People of the Southside | Eugene Little |
+| People of the Southside | Glenn Brooks |
+| People of the Southside | Gloria Turner |
+| People of the Southside | Karen Burke |
+| People of the Southside | Marenda Perry |
+| People of the Southside | Marilyn Hamilton |
+| People of the Southside | Paul Carrington |
+| People of the Southside | Renne Rose |
 | Pusher | Al Perryman |
 | Ruth Younger | Ernestine Jackson |
 | Travis Younger | Ralph Carter |
@@ -57,7 +387,11 @@ sources:
 | Walter Lee Younger | Joe Morton |
 | Willie Harris | Walter P Brown |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -99,6 +433,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Helaine Head |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -106,17 +444,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Charlotte Zaltzberg |
 | source material (based on play) | Lorraine Hansberry |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In Chicago in 1951, an African-American family – Ruth Younger, her husband Walter Lee Younger, their son Travis, and Walter's mother Mama Lena – are living in a cramped apartment. Walter is a chauffeur but thinks that his father's life insurance policy proceeds will buy a way to a better life. He plans on buying a liquor store, but his mother is against the selling of liquor. Tensions arise as Walter tries to convince Mama Lena to forget her dream of buying the family its own small house ("A Whole Lotta Sunlight").
+Walter decides to make the deal for the liquor store and signs the papers with his partners Bobo Jones and Willie Harris. Beneatha, Walter's sister, is in college and is romantically involved with an African exchange student, Asagai. When Walter comes home drunk he joins Beneatha in a celebratory dance, picturing himself as a chieftain ("African Dance"). Ruth and Walter fight about their future but they reconcile ("Sweet Time"). Mama arrives to announce that she has bought a house in the white neighborhood of Clybourne Park, and Walter leaves in anger ("You Done Right").
+Walter has not returned home and Mama finds him in a bar. She apologizes and gives him an envelope filled with money. She asks him to deposit $3,000 for Beneatha's college education, and tells him the rest is for him. As the family packs to move, a representative of Clybourne Park, Karl Lindner, arrives and offers to buy back the house. Walter, Ruth and Beneatha mockingly tell Mama of the enlightened attitude of their new neighbors. Just then Bobo arrives to tell the family the bad news that Willie has run off with the money. This forces Walter to contact Lindner and accept the offer to buy back the house. Although Beneatha berates her brother for not standing up for principles, Mama shows compassion and understanding ("Measure the Valleys").
+When Lindner arrives, Walter announces that the family will, after all, move to the new house.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Raisin (musical)](https://en.wikipedia.org/wiki/Raisin_%28musical%29) (CC BY-SA).

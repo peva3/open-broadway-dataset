@@ -1,30 +1,358 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320454"
 title: "Dodsworth"
 slug: "dodsworth-1934"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1934-02-24"
-closing_date: "1934-06-30"
-preview_date: null
-performances: 147
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1934-02-24"
+  closing: "1934-06-30"
+counts:
+  previews: null
+  performances: 147
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1934-02-24"
+      end: "1934-06-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "A Sales Manager"
+      performer: "Arthur Uttry"
+      person_id: "7354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An American Lady"
+      performer: "Beatrice Maude"
+      person_id: "8839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Passenger"
+      performer: "Bert Gardner"
+      person_id: "9858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Secretary"
+      performer: "Betty Van Auken"
+      person_id: "10839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Steward"
+      performer: "Charles Christensen"
+      person_id: "16080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry E. Hazzard"
+      performer: "Charles Halton"
+      person_id: "16434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Junior\""
+      performer: "Charles Powers"
+      person_id: "16847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baroness von Obersdorf"
+      performer: "Dorothy Raymond"
+      person_id: "25349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emily McKee"
+      performer: "Ethel Hampton"
+      person_id: "32053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Pearson"
+      performer: "Ethel Jackson"
+      person_id: "32080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fran Dodsworth"
+      performer: "Fay Bainter"
+      person_id: "33496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teresa"
+      performer: "Flora Fransioli"
+      person_id: "33870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tourist's Wife"
+      performer: "Frances Tannehill"
+      person_id: "34842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Tourist"
+      performer: "Frank W Taylor"
+      person_id: "36064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arnold Israel"
+      performer: "Frederic Worlock"
+      person_id: "36845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Mother's Daughter"
+      performer: "Georgette Spelvin"
+      person_id: "39683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A.B. Hurd"
+      performer: "Hal K Dawson"
+      person_id: "42906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas J. Pearson"
+      performer: "Harlan Briggs"
+      person_id: "43169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Steward"
+      performer: "Ivan Miller"
+      person_id: "49121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Cashier"
+      performer: "JH Kingsbury"
+      person_id: "49915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Barman"
+      performer: "Jay Wilson"
+      person_id: "53368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clyde Lockert"
+      performer: "John Williams"
+      person_id: "58840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kurt von Obersdorf"
+      performer: "Kent Smith"
+      person_id: "63525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Renee De Penable"
+      performer: "Leonore Harris"
+      person_id: "66544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passenger's Wife"
+      performer: "Lucille Fenton"
+      person_id: "69882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An American Mother"
+      performer: "Marie Falls"
+      person_id: "73446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Second Tourist"
+      performer: "Marie Mallon"
+      person_id: "73594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry McKee"
+      performer: "Mervin Williams"
+      person_id: "78314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith Cortright"
+      performer: "Nan Sunderland"
+      person_id: "83380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Traveling Gentleman"
+      performer: "\"ii\" Nick Adams"
+      person_id: "84635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Publicity Man"
+      performer: "Nolan Leary"
+      person_id: "85137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Information Clerk"
+      performer: "Ralph Simone"
+      person_id: "91179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samuel Dodsworth"
+      performer: "Walter Huston"
+      person_id: "109124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Traveling Gentleman"
+      performer: "William Morris"
+      person_id: "111205"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Robert B Sinclair"
+      person_id: "93721"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+  crew:
+    - role: "assistant stage manager"
+      name: "Albert Wyart"
+      person_id: "2294"
+    - role: "stage manager"
+      name: "Paul Porter"
+      person_id: "87919"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Dodsworth (play)"
+  url: "https://en.wikipedia.org/wiki/Dodsworth_%28play%29"
+  pageid: 14577058
+  match_score: 8
+  summary: "Dodsworth is a three-act play by Sidney Howard based on the 1929 novel by Sinclair Lewis. Through the title character, it examines the differences between American and European intellect, manners, and morals."
+  plot: "Middle-aged Samuel Dodsworth is the head of Revelation Motor Company, an automobile manufacturing firm. His wife Fran, a shallow and vain woman obsessed with the notion of growing old, convinces her spouse Sam to sell his interest in the company and take her to Europe. Before long, Fran begins to view herself as a sophisticated world traveler and Sam as boring and unimaginative. Searching for excitement in her life, she begins spending time with other men and eventually informs Sam that she's leaving him for a member of royalty. While in Italy, Sam reunites with Edith Cortright, a widow he first met while en route to Europe via ship, and the two fall in love. Without warning, he breaks off their relationship, then realizes just how much he cares for her."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Dodsworth
 
 *Original play · opened 24 February 1934 at the Shubert Theatre (Broadway), New York*
+
+## Summary
+
+Dodsworth is a three-act play by Sidney Howard based on the 1929 novel by Sinclair Lewis. Through the title character, it examines the differences between American and European intellect, manners, and morals.
 
 ## Run
 
@@ -34,8 +362,14 @@ sources:
 | Previewed from | — |
 | Closed | 1934-06-30 |
 | Performances | 147 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -73,9 +407,18 @@ sources:
 | Teresa | Flora Fransioli |
 | Thomas J. Pearson | Harlan Briggs |
 | Tourist's Wife | Frances Tannehill |
-| Traveling Gentleman | "ii" Nick Adams, William Morris |
+| Traveling Gentleman | William Morris |
+| Traveling Gentleman | "ii" Nick Adams |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -105,6 +448,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Albert Wyart |
 | stage manager | Paul Porter |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -112,17 +459,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Sidney Howard |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Middle-aged Samuel Dodsworth is the head of Revelation Motor Company, an automobile manufacturing firm. His wife Fran, a shallow and vain woman obsessed with the notion of growing old, convinces her spouse Sam to sell his interest in the company and take her to Europe. Before long, Fran begins to view herself as a sophisticated world traveler and Sam as boring and unimaginative. Searching for excitement in her life, she begins spending time with other men and eventually informs Sam that she's leaving him for a member of royalty. While in Italy, Sam reunites with Edith Cortright, a widow he first met while en route to Europe via ship, and the two fall in love. Without warning, he breaks off their relationship, then realizes just how much he cares for her.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Dodsworth (play)](https://en.wikipedia.org/wiki/Dodsworth_%28play%29) (CC BY-SA).

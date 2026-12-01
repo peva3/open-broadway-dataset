@@ -1,30 +1,478 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317835"
 title: "You Can't Take It With You"
 slug: "you-can-t-take-it-with-you-1967"
+aliases: []
 show_type: "play"
 production_type: null
-opening_date: "1967-02-10"
-closing_date: null
-preview_date: null
-performances: 16
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1967-02-10"
+  closing: null
+counts:
+  previews: null
+  performances: 16
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1967-02-10"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "G-Man"
+      performer: "Alan Fudge"
+      person_id: "1820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Penelope Sycamore"
+      performer: "Anita Dangler"
+      person_id: "5098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olga"
+      performer: "Anne Francine"
+      person_id: "5820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Kirby"
+      performer: "Betty Miller"
+      person_id: "10739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Essie"
+      performer: "Christine Pickles"
+      person_id: "17966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony Kirby"
+      performer: "Clayton Corzatte"
+      person_id: "18929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "G-Man"
+      performer: "Dan Bly"
+      person_id: "20601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Penelope Sycamore"
+      performer: "Dee Victor"
+      person_id: "22779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin Vanderhof"
+      performer: "Donald Moffat"
+      person_id: "24336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boris Kolenkhov"
+      performer: "Ellis Rabb"
+      person_id: "30110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed Carmichael"
+      performer: "George Pentecost"
+      person_id: "39236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Kirby"
+      performer: "Gordon Gould"
+      person_id: "41282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gay Wellington"
+      performer: "Gwyda DonHowe"
+      person_id: "42465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Sycamore"
+      performer: "James Greene"
+      person_id: "51580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "G-Man"
+      performer: "James Storm"
+      person_id: "52182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Essie"
+      performer: "Jennifer Harmon"
+      person_id: "54538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilbur C. Henderson"
+      performer: "Joel Stuart"
+      person_id: "56621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin Vanderhof"
+      performer: "Joseph Bird"
+      person_id: "59426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boris Kolenkhov"
+      performer: "Keene Curtis"
+      person_id: "62943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony Kirby"
+      performer: "Marco St John"
+      person_id: "72211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "G-Man"
+      performer: "Michael Alan MacDonald"
+      person_id: "78408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donald"
+      performer: "Nat Simmons"
+      person_id: "83753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boris Kolenkhov"
+      performer: "Nicholas Martin"
+      person_id: "84592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "G-Man"
+      performer: "Nikos Kafkalis"
+      person_id: "84878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gay Wellington"
+      performer: "Olivia Cole"
+      person_id: "86013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Sycamore"
+      performer: "Patricia Conolly"
+      person_id: "86953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rheba"
+      performer: "Paulette Waters"
+      person_id: "88211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Kirby"
+      performer: "Richard Woods"
+      person_id: "93271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Sycamore"
+      performer: "Rosemary Harris"
+      person_id: "96280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "G-Man"
+      performer: "Stephen Peters"
+      person_id: "101367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Sycamore"
+      performer: "Sydney Walker"
+      person_id: "102585"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Ellis Rabb"
+      person_id: "30110"
+    - department: "direction"
+      role: "assistant director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "design"
+      role: "lighting designer"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
+    - department: "design"
+      role: "scenic designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "costume designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+  producers:
+    - role: "producer"
+      name: "APA Phoenix Repertory Company"
+      person_id: "450"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2014-08-31"
+  last_week: "2015-02-22"
+  weeks: 26
+  total_gross: 13227324
+  total_attendance: 160368
+  total_performances: 169
+  average_ticket: 82.48
+  average_capacity_pct: 71.9
+  best_week: "2014-10-19"
+  best_week_gross: 680921
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2014-08-31"
+      gross: 519102
+      attendance: 7929
+      capacity_pct: 92.37
+      performances: 0
+    - week: "2014-09-07"
+      gross: 490887
+      attendance: 6871
+      capacity_pct: 80.04
+      performances: 0
+    - week: "2014-09-14"
+      gross: 542918
+      attendance: 7481
+      capacity_pct: 87.15
+      performances: 0
+    - week: "2014-09-21"
+      gross: 532217
+      attendance: 6831
+      capacity_pct: 79.58
+      performances: 0
+    - week: "2014-09-28"
+      gross: 381328
+      attendance: 7384
+      capacity_pct: 86.02
+      performances: 1
+    - week: "2014-10-05"
+      gross: 571079
+      attendance: 7048
+      capacity_pct: 82.11
+      performances: 8
+    - week: "2014-10-12"
+      gross: 671178
+      attendance: 7529
+      capacity_pct: 87.71
+      performances: 8
+    - week: "2014-10-19"
+      gross: 680921
+      attendance: 7506
+      capacity_pct: 87.44
+      performances: 8
+    - week: "2014-10-26"
+      gross: 653711
+      attendance: 7107
+      capacity_pct: 82.79
+      performances: 8
+    - week: "2014-11-02"
+      gross: 512339
+      attendance: 5656
+      capacity_pct: 65.89
+      performances: 8
+    - week: "2014-11-09"
+      gross: 562949
+      attendance: 6082
+      capacity_pct: 70.85
+      performances: 8
+    - week: "2014-11-16"
+      gross: 544105
+      attendance: 5708
+      capacity_pct: 66.5
+      performances: 8
+    - week: "2014-11-23"
+      gross: 467067
+      attendance: 5057
+      capacity_pct: 58.91
+      performances: 8
+    - week: "2014-11-30"
+      gross: 548572
+      attendance: 5479
+      capacity_pct: 63.83
+      performances: 8
+    - week: "2014-12-07"
+      gross: 519282
+      attendance: 5451
+      capacity_pct: 63.5
+      performances: 8
+    - week: "2014-12-14"
+      gross: 498935
+      attendance: 5317
+      capacity_pct: 61.94
+      performances: 8
+    - week: "2014-12-21"
+      gross: 486341
+      attendance: 5386
+      capacity_pct: 62.74
+      performances: 8
+    - week: "2014-12-28"
+      gross: 650249
+      attendance: 6873
+      capacity_pct: 80.07
+      performances: 8
+    - week: "2015-01-04"
+      gross: 610186
+      attendance: 6681
+      capacity_pct: 77.83
+      performances: 8
+    - week: "2015-01-11"
+      gross: 392715
+      attendance: 5262
+      capacity_pct: 61.3
+      performances: 8
+    - week: "2015-01-18"
+      gross: 445041
+      attendance: 5883
+      capacity_pct: 68.53
+      performances: 8
+    - week: "2015-01-25"
+      gross: 441995
+      attendance: 5613
+      capacity_pct: 65.39
+      performances: 8
+    - week: "2015-02-01"
+      gross: 354139
+      attendance: 4986
+      capacity_pct: 58.08
+      performances: 8
+    - week: "2015-02-08"
+      gross: 334244
+      attendance: 4507
+      capacity_pct: 52.5
+      performances: 8
+    - week: "2015-02-15"
+      gross: 412057
+      attendance: 5167
+      capacity_pct: 60.19
+      performances: 8
+    - week: "2015-02-22"
+      gross: 403767
+      attendance: 5574
+      capacity_pct: 64.93
+      performances: 8
+wikipedia:
+  title: "You Can't Take It with You (play)"
+  url: "https://en.wikipedia.org/wiki/You_Can%27t_Take_It_with_You_%28play%29"
+  pageid: 64594
+  match_score: 11
+  summary: "You Can't Take It with You is a comedic play in three acts by George S. Kaufman and Moss Hart.  The original production of the play premiered at the Chestnut Street Opera House in Philadelphia, on November 30, 1936. The production then transferred to Broadway's Booth Theatre on December 14, 1936, where it played for 838 performances.\nThe play won the 1937 Pulitzer Prize for Drama, and was adapted for the screen as You Can't Take It with You in 1938, which won the Academy Award for Best Picture and Best Director.\nThe play is popular among theater programs of high school institutions, and has been one of the 10 most-produced school plays every year since amateur rights became available in 1939."
+  plot: "The story takes place entirely in the home of the Sycamores, a slightly odd New York City family. \nGrandpa Vanderhof, the family patriarch, is a whimsical old man who keeps pet snakes and hasn’t worked a day in thirty-five years. His daughter, Penny, is a writer of racy melodrama plays. Penny’s husband, Paul Sycamore, manufactures fireworks in the basement with the help of his assistant, Mr. De Pinna, who used to be the family's iceman. Paul and Penny have two daughters: Essie, a candy maker who dreams of being a ballerina, even though she is a terrible dancer, and Alice, an office worker who is relatively “normal” compared to the rest of the family. Also living in the house are Essie’s husband Ed Carmichael, the family’s maid Rheba, and her boyfriend Donald, who works as the family’s handyman.\nEssie tells Grandpa that some letters have arrived for him from the United States Government, but that she misplaced them. Shortly afterwards, Alice comes home and announces that she has fallen in love with Tony Kirby, vice-president of Kirby & Co. and the son of her boss. Alice tells her family that Tony will be coming over shortly to take her on a date and goes upstairs to change clothes.\nThe doorbell rings. Penny answers the door and greets the visitor, thinking he must be Tony. The man at the door clarifies that his name is Wilbur C. Henderson, and he is investigating Grandpa for his evasion of income tax for the last twenty-four years. Grandpa refuses to pay, stating he never believed in it, and that the government would not know what to do with the money if he did pay it, angering Henderson. Henderson spots Grandpa's pet snakes and flees the house in fear, but not before promising Grandpa that he will be hearing from the United States government.\nThe real Tony Kirby arrives, and Alice is nervous that her family will scare him away. As they attempt to leave for their date, Mr. Boris Kolenkhov, Essie's eccentric Russian ballet instructor, arrives and complains to the family about the Revolution. During this discussion, Alice and Tony make their escape. The rest of the family sit down for dinner.\nLater that night, Tony and Alice return to the Sycamore house. They are deeply in love, but Tony’s attempts to propose are repeatedly interrupted by the various members of the family. Finally, Tony and Alice become engaged to marry.\n\nSeveral days later, Alice has invited Tony and his parents over for dinner the next evening. Alice implores her family to act as normal as possible to make a good impression. \nPenny has brought actress Gay Wellington over to read over her latest play, but Gay becomes very drunk and passes out on the living room couch. Essie asks Ed to help deliver her candies around the neighborhood, but he is reluctant as he believes he was followed the last time. Mr. De Pinna comes up from the cellar carrying a painting that Penny had started of him as a discus thrower. He asks Penny to finish it and she agrees. She puts on her painting smock and Mr. De Pinna puts on a toga costume. Mr. Kolenkhov arrives and begins Essie's ballet lesson. Ed provides accompanying music on the xylophone. Rheba runs in and out of the kitchen cleaning.\nIn the midst of the chaos, Tony, having forgotten for which night the dinner was planned, appears in the doorway with Mr. and Mrs. Kirby. Alice is incredibly embarrassed. Penny tells Alice not to worry, and insists that the Kirbys stay for dinner. Grandpa tries to keep the party under control for the sake of his granddaughter. Mr. Kirby, a straitlaced businessman, is unamused by Paul’s childish interests. Mrs. Kirby mentions her passion for spiritualism, which Penny derides. During a discussion of hobbies, Mr. Kolenkhov brings up that the Romans' hobby was wrestling, and demonstrates by throwing Mr. Kirby to the floor, angering him.\nTo break the tension, Penny suggests they play a free association game and instructs everyone to write down \"the first thing that pops into their heads\" after she says …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # You Can't Take It With You
 
 *Play · opened 10 February 1967 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+You Can't Take It with You is a comedic play in three acts by George S. Kaufman and Moss Hart.  The original production of the play premiered at the Chestnut Street Opera House in Philadelphia, on November 30, 1936. The production then transferred to Broadway's Booth Theatre on December 14, 1936, where it played for 838 performances.
+The play won the 1937 Pulitzer Prize for Drama, and was adapted for the screen as You Can't Take It with You in 1938, which won the Academy Award for Best Picture and Best Director.
+The play is popular among theater programs of high school institutions, and has been one of the 10 most-produced school plays every year since amateur rights became available in 1939.
 
 ## Run
 
@@ -34,31 +482,60 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 16 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Alice Sycamore | Patricia Conolly, Rosemary Harris |
-| Boris Kolenkhov | Ellis Rabb, Keene Curtis, Nicholas Martin |
+| Alice Sycamore | Patricia Conolly |
+| Alice Sycamore | Rosemary Harris |
+| Boris Kolenkhov | Ellis Rabb |
+| Boris Kolenkhov | Keene Curtis |
+| Boris Kolenkhov | Nicholas Martin |
 | Donald | Nat Simmons |
 | Ed Carmichael | George Pentecost |
-| Essie | Christine Pickles, Jennifer Harmon |
-| G-Man | Alan Fudge, Dan Bly, James Storm, Michael Alan MacDonald, Nikos Kafkalis, Stephen Peters |
-| Gay Wellington | Gwyda DonHowe, Olivia Cole |
-| Martin Vanderhof | Donald Moffat, Joseph Bird |
-| Mr. Kirby | Gordon Gould, Richard Woods |
+| Essie | Christine Pickles |
+| Essie | Jennifer Harmon |
+| G-Man | Stephen Peters |
+| G-Man | Alan Fudge |
+| G-Man | Dan Bly |
+| G-Man | James Storm |
+| G-Man | Michael Alan MacDonald |
+| G-Man | Nikos Kafkalis |
+| Gay Wellington | Gwyda DonHowe |
+| Gay Wellington | Olivia Cole |
+| Martin Vanderhof | Donald Moffat |
+| Martin Vanderhof | Joseph Bird |
+| Mr. Kirby | Gordon Gould |
+| Mr. Kirby | Richard Woods |
 | Mrs. Kirby | Betty Miller |
 | Olga | Anne Francine |
-| Paul Sycamore | James Greene, Sydney Walker |
-| Penelope Sycamore | Anita Dangler, Dee Victor |
+| Paul Sycamore | Sydney Walker |
+| Paul Sycamore | James Greene |
+| Penelope Sycamore | Dee Victor |
+| Penelope Sycamore | Anita Dangler |
 | Rheba | Paulette Waters |
-| Tony Kirby | Clayton Corzatte, Marco St John |
+| Tony Kirby | Clayton Corzatte |
+| Tony Kirby | Marco St John |
 | Wilbur C. Henderson | Joel Stuart |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -81,25 +558,73 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | APA Phoenix Repertory Company |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | George S Kaufman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 26 |
+| First report | 2014-08-31 |
+| Last report | 2015-02-22 |
+| Total gross | $13,227,324 |
+| Paid attendance | 160,368 |
+| Reported performances | 169 |
+| Average ticket | $82.48 |
+| Average capacity | 71.9% |
+| Best week | 2014-10-19 · $680,921 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The story takes place entirely in the home of the Sycamores, a slightly odd New York City family. 
+Grandpa Vanderhof, the family patriarch, is a whimsical old man who keeps pet snakes and hasn’t worked a day in thirty-five years. His daughter, Penny, is a writer of racy melodrama plays. Penny’s husband, Paul Sycamore, manufactures fireworks in the basement with the help of his assistant, Mr. De Pinna, who used to be the family's iceman. Paul and Penny have two daughters: Essie, a candy maker who dreams of being a ballerina, even though she is a terrible dancer, and Alice, an office worker who is relatively “normal” compared to the rest of the family. Also living in the house are Essie’s husband Ed Carmichael, the family’s maid Rheba, and her boyfriend Donald, who works as the family’s handyman.
+Essie tells Grandpa that some letters have arrived for him from the United States Government, but that she misplaced them. Shortly afterwards, Alice comes home and announces that she has fallen in love with Tony Kirby, vice-president of Kirby & Co. and the son of her boss. Alice tells her family that Tony will be coming over shortly to take her on a date and goes upstairs to change clothes.
+The doorbell rings. Penny answers the door and greets the visitor, thinking he must be Tony. The man at the door clarifies that his name is Wilbur C. Henderson, and he is investigating Grandpa for his evasion of income tax for the last twenty-four years. Grandpa refuses to pay, stating he never believed in it, and that the government would not know what to do with the money if he did pay it, angering Henderson. Henderson spots Grandpa's pet snakes and flees the house in fear, but not before promising Grandpa that he will be hearing from the United States government.
+The real Tony Kirby arrives, and Alice is nervous that her family will scare him away. As they attempt to leave for their date, Mr. Boris Kolenkhov, Essie's eccentric Russian ballet instructor, arrives and complains to the family about the Revolution. During this discussion, Alice and Tony make their escape. The rest of the family sit down for dinner.
+Later that night, Tony and Alice return to the Sycamore house. They are deeply in love, but Tony’s attempts to propose are repeatedly interrupted by the various members of the family. Finally, Tony and Alice become engaged to marry.
+
+Several days later, Alice has invited Tony and his parents over for dinner the next evening. Alice implores her family to act as normal as possible to make a good impression. 
+Penny has brought actress Gay Wellington over to read over her latest play, but Gay becomes very drunk and passes out on the living room couch. Essie asks Ed to help deliver her candies around the neighborhood, but he is reluctant as he believes he was followed the last time. Mr. De Pinna comes up from the cellar carrying a painting that Penny had started of him as a discus thrower. He asks Penny to finish it and she agrees. She puts on her painting smock and Mr. De Pinna puts on a toga costume. Mr. Kolenkhov arrives and begins Essie's ballet lesson. Ed provides accompanying music on the xylophone. Rheba runs in and out of the kitchen cleaning.
+In the midst of the chaos, Tony, having forgotten for which night the dinner was planned, appears in the doorway with Mr. and Mrs. Kirby. Alice is incredibly embarrassed. Penny tells Alice not to worry, and insists that the Kirbys stay for dinner. Grandpa tries to keep the party under control for the sake of his granddaughter. Mr. Kirby, a straitlaced businessman, is unamused by Paul’s childish interests. Mrs. Kirby mentions her passion for spiritualism, which Penny derides. During a discussion of hobbies, Mr. Kolenkhov brings up that the Romans' hobby was wrestling, and demonstrates by throwing Mr. Kirby to the floor, angering him.
+To break the tension, Penny suggests they play a free association game and instructs everyone to write down "the first thing that pops into their heads" after she says …
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [You Can't Take It with You (play)](https://en.wikipedia.org/wiki/You_Can%27t_Take_It_with_You_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

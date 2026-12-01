@@ -1,30 +1,202 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322653"
 title: "Tomorrow the World"
 slug: "tomorrow-the-world-1943"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1943-04-14"
-closing_date: "1944-06-17"
-preview_date: null
-performances: 500
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1943-04-14"
+  closing: "1944-06-17"
+counts:
+  previews: null
+  performances: 500
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1943-04-14"
+      end: "1944-06-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Tommy"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frieda"
+      performer: "Edith Angold"
+      person_id: "26991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patricia Frame"
+      performer: "Joan Shepard"
+      person_id: "56020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patricia Frame"
+      performer: "Joyce Van+Patten"
+      person_id: "60565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessie Frame"
+      performer: "Kathryn Givney"
+      person_id: "62621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patricia Frame"
+      performer: "Nancy Nugent"
+      person_id: "83555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael Frame"
+      performer: "Ralph Bellamy"
+      person_id: "91001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Miller"
+      performer: "Richard Taber"
+      person_id: "93187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler"
+      performer: "Richard Tyler"
+      person_id: "93214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leona Richards"
+      performer: "Shirley Booth"
+      person_id: "99891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emil Bruchner"
+      performer: "Skippy Homeier"
+      person_id: "100395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dennis"
+      performer: "Walter Kelly"
+      person_id: "109147"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Elliott Nugent"
+      person_id: "30081"
+    - department: "design"
+      role: "production designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "producer"
+      name: "Theron Bamberger"
+      person_id: "104292"
+  crew:
+    - role: "stage manager"
+      name: "Paul Porter"
+      person_id: "87919"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Tomorrow, the World!"
+  url: "https://en.wikipedia.org/wiki/Tomorrow%2C_the_World%21"
+  pageid: 30497863
+  match_score: 9
+  summary: "Tomorrow, the World! is a 1944 American black-and-white film directed by Leslie Fenton and starring Fredric March, Betty Field, and Agnes Moorehead, about a young German boy (Skip Homeier) who had been active in the Hitler Youth who comes to live with his uncle in the United States, who tries to teach him to reject Nazism. It was based on the successful 1943 Broadway play.\nThe title comes from Hitler's threat: \"Today Germany; tomorrow the world.\""
+  plot: "Emil Bruckner (Skip Homeier), a young German orphan, comes to live in the United States with his American uncle (Fredric March). Although the American family reaches out to the boy, trying to make him part of their lives, he has been heavily indoctrinated in Nazi propaganda from his years in the Hitler Youth.\nHis uncle is a \"gently liberal university professor,\" while the young boy—even though he is an orphan with a father who was anti-Nazi—has become a parrot for the Third Reich, denouncing his late father as a traitor and being as nasty as possible to the professor's Jewish fiancée (Field).\nEmil's father, Karl Bruckner, had died after being sent to a concentration camp for opposing the Nazi regime. His uncle, Mike Frame, holds Karl in the highest regard for his ideas, commitment to the ideas of universal peace, and his courage.  The Nazis, however, have taught Emil that his father was a coward, a traitor to the state, and committed suicide.  Emil believes the lies and mutilates a highly prized painting of his father.\nAll the characters have their unique perspectives and reactions in response to Emil's display of Third Reich sensibilities and most want to find the good in the boy—especially his cousin Pat (Joan Carroll). Emil, however, has other ideas, donning a Nazi armband soon after his arrival.\nEmil refuses to make friends, spouts propaganda he learned in the Hitler Youth, and seeks to act as a Nazi agent on enemy soil, even attempting to recruit the Frames' German maid to his cause. He's horrified to find out that he's going to be mixing with kids of all backgrounds that he's been taught are inferior and that his teacher, Leona Richards—soon to be his aunt—is a Jew.  He goes out of his way to mock a Polish boy and later ridicules the boy when he finds him hanging laundry. After first avoiding a fight, he pushes the boy into the mud from behind, and then slices the laundry line so that the clean linen will fall into the mud as well. When a shy girl sees what he has done he terrifies her into silence with the knowledge that her father is a prisoner of war in Germany, and threatens to have her father hurt.  In an ironic moment, Emil is the one who exposes the incident to his teacher: unaware of the American custom of not squealing, he seeks to get his version on the record first and accuse others of lying.  The resulting confrontation ends with Emil fleeing the school and scrawling antisemitic graffiti against his teacher, Miss Richards, on the sidewalk.\nSeeking to break the engagement between his teacher and his Uncle Mike, Emil finally provokes her into slapping him (by calling her a \"Jewish tramp\") and then attempts to manipulate his Aunt Jessie, whose jealousy of the relationship he had perceived, into an alliance to this purpose, but only forces her to confront her own guilt.\nJust before his birthday party is due to begin, Emil's cousin—Mike's daughter, Pat—catches him trying to break into a desk where he hopes to find classified documents. Following her to the basement, he attacks her with a fire iron and leaves her badly injured before fleeing the house.  His schoolmates eventually apprehend him and bring him home to face the police.  Before their arrival, he provokes his Uncle Mike with another threat against Pat, and Leona Richards intervenes to keep Mike from killing him.\nAlone with Emil, Leona forces him to open one of his birthday presents. Seeing his cousin Pat's gift for him triggers Emil's first experience of remorse and guilt. Leona urges Mike to offer compassion and understanding rather than send Emil away. As Emil confronts his feelings about his father's death and his treatment at the hands of the Nazis, he begins to show remorse and remains with his new family."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Tomorrow the World
 
 *Original play · opened 14 April 1943 at the Ethel Barrymore Theatre, New York*
+
+## Summary
+
+Tomorrow, the World! is a 1944 American black-and-white film directed by Leslie Fenton and starring Fredric March, Betty Field, and Agnes Moorehead, about a young German boy (Skip Homeier) who had been active in the Hitler Youth who comes to live with his uncle in the United States, who tries to teach him to reject Nazism. It was based on the successful 1943 Broadway play.
+The title comes from Hitler's threat: "Today Germany; tomorrow the world."
 
 ## Run
 
@@ -34,8 +206,14 @@ sources:
 | Previewed from | — |
 | Closed | 1944-06-17 |
 | Performances | 500 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,10 +227,20 @@ sources:
 | Jessie Frame | Kathryn Givney |
 | Leona Richards | Shirley Booth |
 | Michael Frame | Ralph Bellamy |
-| Patricia Frame | Joan Shepard, Joyce Van+Patten, Nancy Nugent |
+| Patricia Frame | Joan Shepard |
+| Patricia Frame | Joyce Van+Patten |
+| Patricia Frame | Nancy Nugent |
 | Tommy | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,6 +268,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Paul Porter |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -89,17 +281,41 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre operator | Barrymore Theatre Corporation |
 | theatre owner | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Emil Bruckner (Skip Homeier), a young German orphan, comes to live in the United States with his American uncle (Fredric March). Although the American family reaches out to the boy, trying to make him part of their lives, he has been heavily indoctrinated in Nazi propaganda from his years in the Hitler Youth.
+His uncle is a "gently liberal university professor," while the young boy—even though he is an orphan with a father who was anti-Nazi—has become a parrot for the Third Reich, denouncing his late father as a traitor and being as nasty as possible to the professor's Jewish fiancée (Field).
+Emil's father, Karl Bruckner, had died after being sent to a concentration camp for opposing the Nazi regime. His uncle, Mike Frame, holds Karl in the highest regard for his ideas, commitment to the ideas of universal peace, and his courage.  The Nazis, however, have taught Emil that his father was a coward, a traitor to the state, and committed suicide.  Emil believes the lies and mutilates a highly prized painting of his father.
+All the characters have their unique perspectives and reactions in response to Emil's display of Third Reich sensibilities and most want to find the good in the boy—especially his cousin Pat (Joan Carroll). Emil, however, has other ideas, donning a Nazi armband soon after his arrival.
+Emil refuses to make friends, spouts propaganda he learned in the Hitler Youth, and seeks to act as a Nazi agent on enemy soil, even attempting to recruit the Frames' German maid to his cause. He's horrified to find out that he's going to be mixing with kids of all backgrounds that he's been taught are inferior and that his teacher, Leona Richards—soon to be his aunt—is a Jew.  He goes out of his way to mock a Polish boy and later ridicules the boy when he finds him hanging laundry. After first avoiding a fight, he pushes the boy into the mud from behind, and then slices the laundry line so that the clean linen will fall into the mud as well. When a shy girl sees what he has done he terrifies her into silence with the knowledge that her father is a prisoner of war in Germany, and threatens to have her father hurt.  In an ironic moment, Emil is the one who exposes the incident to his teacher: unaware of the American custom of not squealing, he seeks to get his version on the record first and accuse others of lying.  The resulting confrontation ends with Emil fleeing the school and scrawling antisemitic graffiti against his teacher, Miss Richards, on the sidewalk.
+Seeking to break the engagement between his teacher and his Uncle Mike, Emil finally provokes her into slapping him (by calling her a "Jewish tramp") and then attempts to manipulate his Aunt Jessie, whose jealousy of the relationship he had perceived, into an alliance to this purpose, but only forces her to confront her own guilt.
+Just before his birthday party is due to begin, Emil's cousin—Mike's daughter, Pat—catches him trying to break into a desk where he hopes to find classified documents. Following her to the basement, he attacks her with a fire iron and leaves her badly injured before fleeing the house.  His schoolmates eventually apprehend him and bring him home to face the police.  Before their arrival, he provokes his Uncle Mike with another threat against Pat, and Leona Richards intervenes to keep Mike from killing him.
+Alone with Emil, Leona forces him to open one of his birthday presents. Seeing his cousin Pat's gift for him triggers Emil's first experience of remorse and guilt. Leona urges Mike to offer compassion and understanding rather than send Emil away. As Emil confronts his feelings about his father's death and his treatment at the hands of the Nazis, he begins to show remorse and remains with his new family.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Tomorrow, the World!](https://en.wikipedia.org/wiki/Tomorrow%2C_the_World%21) (CC BY-SA).

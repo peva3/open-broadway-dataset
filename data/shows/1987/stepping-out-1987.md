@@ -1,30 +1,324 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323886"
 title: "Stepping Out"
 slug: "stepping-out-1987"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1987-01-11"
-closing_date: "1987-03-15"
-preview_date: null
-performances: 73
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1987-01-11"
+  closing: "1987-03-15"
+counts:
+  previews: null
+  performances: 73
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1987-01-11"
+      end: "1987-03-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mavis"
+      performer: "Candace Tovar"
+      person_id: "14124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose"
+      performer: "Carol Woods"
+      person_id: "14844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maxine"
+      performer: "Carole Shelley"
+      person_id: "14880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lynne"
+      performer: "Cherry Jones"
+      person_id: "17485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geoffrey"
+      performer: "David Doty"
+      person_id: "21676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geoffrey"
+      performer: "Don Amendolia"
+      person_id: "23900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose"
+      performer: "Gwen Shepherd"
+      person_id: "42417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andy"
+      performer: "Janet Eilber"
+      person_id: "52855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorothy"
+      performer: "Marcell Rosenblatt"
+      person_id: "72107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vera"
+      performer: "Meagan Fay"
+      person_id: "77927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vera"
+      performer: "Nancy Callman"
+      person_id: "83437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mavis"
+      performer: "Pamela Sousa"
+      person_id: "86686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Fraser"
+      performer: "Roo Brown"
+      person_id: "95886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvia"
+      performer: "Sheryl Sciro"
+      person_id: "99849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lynne"
+      performer: "Susanna Frazer"
+      person_id: "102230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Fraser"
+      performer: "Victoria Boothby"
+      person_id: "107275"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "direction"
+      role: "director"
+      name: "Tommy Tune"
+      person_id: "105772"
+    - department: "design"
+      role: "lighting designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "special effects designer"
+      name: "Chic Silber"
+      person_id: "17592"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Craig Miller"
+      person_id: "19981"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "hair designer"
+      name: "Kelvin R Trahan"
+      person_id: "63126"
+    - department: "design"
+      role: "costume designer"
+      name: "Neil Spisak"
+      person_id: "84167"
+    - department: "design"
+      role: "sound designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+  producers:
+    - role: "producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "associate producer"
+      name: "Stanley A Glickman"
+      person_id: "100831"
+  crew:
+    - role: "production stage manager"
+      name: "Bruce Lumpkin"
+      person_id: "13209"
+    - role: "stage manager"
+      name: "David Wolfe"
+      person_id: "22432"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1986-12-28"
+  last_week: "1987-03-15"
+  weeks: 12
+  total_gross: 1006542
+  total_attendance: 46054
+  total_performances: 73
+  average_ticket: 21.86
+  average_capacity_pct: 61.1
+  best_week: "1987-02-15"
+  best_week_gross: 107970
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1986-12-28"
+      gross: 54305
+      attendance: 2883
+      capacity_pct: 59.99
+      performances: 0
+    - week: "1987-01-04"
+      gross: 72629
+      attendance: 3499
+      capacity_pct: 54.6
+      performances: 0
+    - week: "1987-01-11"
+      gross: 54075
+      attendance: 2488
+      capacity_pct: 38.83
+      performances: 1
+    - week: "1987-01-18"
+      gross: 103067
+      attendance: 4665
+      capacity_pct: 72.8
+      performances: 8
+    - week: "1987-01-25"
+      gross: 101348
+      attendance: 4611
+      capacity_pct: 71.96
+      performances: 8
+    - week: "1987-02-01"
+      gross: 76128
+      attendance: 3577
+      capacity_pct: 55.82
+      performances: 8
+    - week: "1987-02-08"
+      gross: 76916
+      attendance: 3454
+      capacity_pct: 53.9
+      performances: 8
+    - week: "1987-02-15"
+      gross: 107970
+      attendance: 4190
+      capacity_pct: 65.39
+      performances: 8
+    - week: "1987-02-22"
+      gross: 95264
+      attendance: 4116
+      capacity_pct: 64.23
+      performances: 8
+    - week: "1987-03-01"
+      gross: 83306
+      attendance: 3986
+      capacity_pct: 62.2
+      performances: 8
+    - week: "1987-03-08"
+      gross: 91931
+      attendance: 4459
+      capacity_pct: 69.58
+      performances: 8
+    - week: "1987-03-15"
+      gross: 89603
+      attendance: 4126
+      capacity_pct: 64.39
+      performances: 8
+wikipedia:
+  title: "Stepping Out (play)"
+  url: "https://en.wikipedia.org/wiki/Stepping_Out_%28play%29"
+  pageid: 12736222
+  match_score: 11
+  summary: "Stepping Out is a play written by Richard Harris in 1984. It was produced in the West End, London, where it received the Evening Standard Comedy of the Year Award, and on Broadway, New York."
+  plot: "The play concerns eight individuals from disparate backgrounds and with differing motivations who attend the same weekly tap dancing class in a dingy North London church hall. Despite the students at first treating the classes as social occasions, and showing little co-ordination, they later develop a level of skill and cohesiveness. The dance routines are the background for the focus of the play, the relationship and interaction of different people."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Stepping Out
 
 *Original play · opened 11 January 1987 at the John Golden Theatre, New York*
+
+## Summary
+
+Stepping Out is a play written by Richard Harris in 1984. It was produced in the West End, London, where it received the Evening Standard Comedy of the Year Award, and on Broadway, New York.
 
 ## Run
 
@@ -34,8 +328,14 @@ sources:
 | Previewed from | — |
 | Closed | 1987-03-15 |
 | Performances | 73 |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,16 +343,26 @@ sources:
 | --- | --- |
 | Andy | Janet Eilber |
 | Dorothy | Marcell Rosenblatt |
-| Geoffrey | David Doty, Don Amendolia |
-| Lynne | Cherry Jones, Susanna Frazer |
-| Mavis | Candace Tovar, Pamela Sousa |
+| Geoffrey | David Doty |
+| Geoffrey | Don Amendolia |
+| Lynne | Susanna Frazer |
+| Lynne | Cherry Jones |
+| Mavis | Candace Tovar |
+| Mavis | Pamela Sousa |
 | Maxine | Carole Shelley |
-| Mrs. Fraser | Roo Brown, Victoria Boothby |
-| Rose | Carol Woods, Gwen Shepherd |
+| Mrs. Fraser | Victoria Boothby |
+| Mrs. Fraser | Roo Brown |
+| Rose | Carol Woods |
+| Rose | Gwen Shepherd |
 | Sylvia | Sheryl Sciro |
-| Vera | Meagan Fay, Nancy Callman |
+| Vera | Meagan Fay |
+| Vera | Nancy Callman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -96,6 +406,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Bruce Lumpkin |
 | stage manager | David Wolfe |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -103,17 +417,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | dialect consultant | Elizabeth Smith |
 | playwright | Richard Harris |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 1986-12-28 |
+| Last report | 1987-03-15 |
+| Total gross | $1,006,542 |
+| Paid attendance | 46,054 |
+| Reported performances | 73 |
+| Average ticket | $21.86 |
+| Average capacity | 61.1% |
+| Best week | 1987-02-15 · $107,970 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play concerns eight individuals from disparate backgrounds and with differing motivations who attend the same weekly tap dancing class in a dingy North London church hall. Despite the students at first treating the classes as social occasions, and showing little co-ordination, they later develop a level of skill and cohesiveness. The dance routines are the background for the focus of the play, the relationship and interaction of different people.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Stepping Out (play)](https://en.wikipedia.org/wiki/Stepping_Out_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

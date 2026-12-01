@@ -1,30 +1,325 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4698"
 title: "A Funny Thing Happened on the Way to the Forum"
 slug: "a-funny-thing-happened-on-the-way-to-the-forum-1962"
+aliases:
+  - "The Plautus Project (working title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1962-05-08"
-closing_date: "1964-08-29"
-preview_date: null
-performances: 964
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Alvin Theatre"
-  city: "New York"
-  id: "6905"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1962-05-08"
+  closing: "1964-08-29"
+counts:
+  previews: null
+  performances: 964
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1962-05-08"
+      end: "1964-08-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Hero"
+      performer: "Brian Davies"
+      person_id: "12834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Erronius"
+      performer: "Coley Worth"
+      person_id: "19294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senex"
+      performer: "David Burns"
+      person_id: "21575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Protean"
+      performer: "\"ii\" David Evans"
+      person_id: "21714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Protean"
+      performer: "Eddie Phillips"
+      person_id: "26799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Protean"
+      performer: "George Martin"
+      person_id: "39096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Protean"
+      performer: "George Reeder"
+      person_id: "39301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gymnasia"
+      performer: "Gloria Kristy"
+      person_id: "41089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hysterium"
+      performer: "Jack Gilford"
+      person_id: "50271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lycus"
+      performer: "John Carradine"
+      person_id: "57087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geminae"
+      performer: "Judy Alexander"
+      person_id: "60760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Domina"
+      performer: "Julia Ross"
+      person_id: "61022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geminae"
+      performer: "Lisa James"
+      person_id: "68002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Panacea"
+      performer: "Lucienne Bridou"
+      person_id: "69809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philia"
+      performer: "Marie Santell"
+      person_id: "73687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vibrata"
+      performer: "Myrna White"
+      person_id: "83153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philia"
+      performer: "Preshy Marker"
+      person_id: "90380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Erronius"
+      performer: "Raymond Walburn"
+      person_id: "91818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tintinabula"
+      performer: "Roberta Keith"
+      person_id: "95062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miles Gloriosus"
+      performer: "Ron Holgate"
+      person_id: "95631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Domina"
+      performer: "Ruth Kobart"
+      person_id: "97255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pseudolus"
+      performer: "Zero Mostel"
+      person_id: "112582"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Arthur Wagner"
+      person_id: "7374"
+    - department: "music"
+      role: "dance music (additional)"
+      name: "Betty Walberg"
+      person_id: "10844"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Hal Schaefer"
+      person_id: "42935"
+    - department: "music"
+      role: "musical director"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Herb Schutz"
+      person_id: "46500"
+    - department: "music"
+      role: "orchestrator"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "direction"
+      role: "director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "George Martin"
+      person_id: "39096"
+    - department: "direction"
+      role: "choreographer"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "design"
+      role: "wig designer"
+      name: "Bob Kelly"
+      person_id: "12050"
+    - department: "design"
+      role: "hair designer"
+      name: "D Rusty Bonaccorso"
+      person_id: "20367"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tony Walton"
+      person_id: "105987"
+  producers:
+    - role: "producer"
+      name: "Harold Prince"
+      person_id: "43400"
+  crew:
+    - role: "stage manager"
+      name: "James Bronson"
+      person_id: "51256"
+    - role: "production stage manager"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "A Funny Thing Happened on the Way to the Forum"
+  url: "https://en.wikipedia.org/wiki/A_Funny_Thing_Happened_on_the_Way_to_the_Forum"
+  pageid: 3032
+  match_score: 9
+  summary: "A Funny Thing Happened on the Way to the Forum is a musical with music and lyrics by Stephen Sondheim and book by Burt Shevelove and Larry Gelbart.\nInspired by the farces of the ancient Roman playwright Plautus (254–184 BC), specifically Poenulus, Curculio, Pseudolus, Miles Gloriosus, and Mostellaria, the musical tells the bawdy story of a slave named Pseudolus and his attempts to win his freedom by helping his young master woo the girl next door. The plot displays many classic elements of farce, including puns, the slamming of doors, comedy of mistaken identity (frequently involving characters disguising themselves as one another), and satirical comments on social class. The working title was A Roman Comedy but was later rewritten to include the standup comic's traditional ramp-up \"A funny thing happened on the way to\" to suggest the play's comedic nature without being too direct. Additionally, \"Forum\" was chosen to complete the title so audience members would immediately think of Rome.\nThe musical's original 1962 Broadway run won several Tony Awards, including Best Musical and Best Author (Musical). A Funny Thing has enjoyed several Broadway and West End revivals and was made …"
+  plot: "In ancient Rome live three sets of neighbors in adjacent houses. In the center is the house of Senex, his wife Domina, son Hero, and several slaves, including head slave Hysterium and the musical's main character Pseudolus. A slave belonging to Hero, Pseudolus wishes to buy, win, or steal his freedom. One of their neighboring homes is the brothel of Marcus Lycus, a procurer of beautiful women; the other belongs to the ancient Erronius, who is abroad searching for his long-lost children, stolen in infancy by pirates.\nSenex and Domina go on a trip and leave Pseudolus in charge of Hero. Hero confides in Pseudolus that he is in love with the lovely Philia, one of the courtesans in the House of Lycus who is nevertheless still a virgin. Pseudolus promises to help him win Philia's love in exchange for his own freedom. Unfortunately, when they visit Lycus, they learn that Philia has been sold to the renowned warrior Captain Miles Gloriosus, who is expected to claim her very soon. Pseudolus, an excellent liar, uses Philia's cheery disposition to convince Lycus that she has picked up a plague from Crete, which causes its victims to smile endlessly in its terminal stages. By offering to isolate her in Senex's house, he is able to give Philia and Hero some time alone together, and the two fall in love. But Philia insists that, even though she is in love with Hero, she must honor her contract with the captain, for \"that is the way of a courtesan.\" To appease her, he tells her to wait (\"that's what virgins do best, isn't it?\") inside, and that he will have the captain knock three times when he arrives. Pseudolus comes up with a plan to slip Philia a sleeping potion. He will then tell Lycus that she has died of the Cretan plague and offer to remove the body. Hero will stow away with Philia on a ship headed for Greece. Pseudolus steals Hysterium's book of potions and has Hero read him the recipe for the sleeping potion; the only ingredient he lacks is a cup of mare's sweat, and Pseudolus goes to search for it.\nSenex returns home early from his trip, and knocks three times on his own door. Philia comes out of the house, and, thinking that Senex is the captain, offers herself up to him. Surprised but game, Senex instructs Philia to wait in the house for him, and she does. Hysterium arrives and nervously tells Senex that Philia is the new maid that he has hired. Pseudolus returns, having procured the mare's sweat; seeing that Senex has returned and grasping the need to keep him out of the way, Pseudolus discreetly sprinkles some of the horse sweat onto him, then suggests that the road trip has left Senex in dire need of a bath. Taking the bait, Senex instructs Hysterium to draw him a bath in the long-empty house of Erronius. But while this is happening, Erronius returns home, finally having given up the search for his long-lost children. Hysterium, desperate to keep him out of the house where his master is bathing, tells the old man that his house has become haunted – a story seemingly confirmed by the sound of Senex singing in his bath. Erronius immediately decides to have a soothsayer come and banish the spirit from his house, and Pseudolus obligingly poses as one, telling Erronius that, in order to banish the spirit, he must travel seven times around the seven hills of Rome, thus keeping him occupied and out of the way for quite a while.\nWhen Miles Gloriosus arrives to claim his courtesan-bride, Pseudolus hides Philia on the roof of Senex's house; told that she has escaped, Lycus is terrified to face the captain's wrath. Pseudolus offers to impersonate Lycus and talk his way out of the mess but, his ingenuity flagging, he ends up merely telling the captain that Philia has disappeared, and that he, \"Lycus\", will search for her. Displeased and suspicious, Miles insists that his soldiers accompany Pseudolus, who uses his wiles and loses them in Rome's winding streets.\nDomina also returns from her trip early, suspicious that Senex is \"up to …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # A Funny Thing Happened on the Way to the Forum
 
 *Original musical · opened 08 May 1962 at the Alvin Theatre, New York*
+
+## Summary
+
+A Funny Thing Happened on the Way to the Forum is a musical with music and lyrics by Stephen Sondheim and book by Burt Shevelove and Larry Gelbart.
+Inspired by the farces of the ancient Roman playwright Plautus (254–184 BC), specifically Poenulus, Curculio, Pseudolus, Miles Gloriosus, and Mostellaria, the musical tells the bawdy story of a slave named Pseudolus and his attempts to win his freedom by helping his young master woo the girl next door. The plot displays many classic elements of farce, including puns, the slamming of doors, comedy of mistaken identity (frequently involving characters disguising themselves as one another), and satirical comments on social class. The working title was A Roman Comedy but was later rewritten to include the standup comic's traditional ramp-up "A funny thing happened on the way to" to suggest the play's comedic nature without being too direct. Additionally, "Forum" was chosen to complete the title so audience members would immediately think of Rome.
+The musical's original 1962 Broadway run won several Tony Awards, including Best Musical and Best Author (Musical). A Funny Thing has enjoyed several Broadway and West End revivals and was made …
 
 ## Run
 
@@ -34,30 +329,47 @@ sources:
 | Previewed from | — |
 | Closed | 1964-08-29 |
 | Performances | 964 |
-| Theatre | Alvin Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Domina | Julia Ross, Ruth Kobart |
-| Erronius | Coley Worth, Raymond Walburn |
-| Geminae | Judy Alexander, Lisa James |
+| Domina | Julia Ross |
+| Domina | Ruth Kobart |
+| Erronius | Coley Worth |
+| Erronius | Raymond Walburn |
+| Geminae | Judy Alexander |
+| Geminae | Lisa James |
 | Gymnasia | Gloria Kristy |
 | Hero | Brian Davies |
 | Hysterium | Jack Gilford |
 | Lycus | John Carradine |
 | Miles Gloriosus | Ron Holgate |
 | Panacea | Lucienne Bridou |
-| Philia | Marie Santell, Preshy Marker |
-| Protean | "ii" David Evans, Eddie Phillips, George Martin, George Reeder |
+| Philia | Marie Santell |
+| Philia | Preshy Marker |
+| Protean | "ii" David Evans |
+| Protean | Eddie Phillips |
+| Protean | George Martin |
+| Protean | George Reeder |
 | Pseudolus | Zero Mostel |
 | Senex | David Burns |
 | Tintinabula | Roberta Keith |
 | Vibrata | Myrna White |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -105,6 +417,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Ruth Mitchell |
 | stage manager | James Bronson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -115,17 +431,38 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production assistant to jean rosenthal | Marian Kinsella |
 | source material (based on plays) | Plautus |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In ancient Rome live three sets of neighbors in adjacent houses. In the center is the house of Senex, his wife Domina, son Hero, and several slaves, including head slave Hysterium and the musical's main character Pseudolus. A slave belonging to Hero, Pseudolus wishes to buy, win, or steal his freedom. One of their neighboring homes is the brothel of Marcus Lycus, a procurer of beautiful women; the other belongs to the ancient Erronius, who is abroad searching for his long-lost children, stolen in infancy by pirates.
+Senex and Domina go on a trip and leave Pseudolus in charge of Hero. Hero confides in Pseudolus that he is in love with the lovely Philia, one of the courtesans in the House of Lycus who is nevertheless still a virgin. Pseudolus promises to help him win Philia's love in exchange for his own freedom. Unfortunately, when they visit Lycus, they learn that Philia has been sold to the renowned warrior Captain Miles Gloriosus, who is expected to claim her very soon. Pseudolus, an excellent liar, uses Philia's cheery disposition to convince Lycus that she has picked up a plague from Crete, which causes its victims to smile endlessly in its terminal stages. By offering to isolate her in Senex's house, he is able to give Philia and Hero some time alone together, and the two fall in love. But Philia insists that, even though she is in love with Hero, she must honor her contract with the captain, for "that is the way of a courtesan." To appease her, he tells her to wait ("that's what virgins do best, isn't it?") inside, and that he will have the captain knock three times when he arrives. Pseudolus comes up with a plan to slip Philia a sleeping potion. He will then tell Lycus that she has died of the Cretan plague and offer to remove the body. Hero will stow away with Philia on a ship headed for Greece. Pseudolus steals Hysterium's book of potions and has Hero read him the recipe for the sleeping potion; the only ingredient he lacks is a cup of mare's sweat, and Pseudolus goes to search for it.
+Senex returns home early from his trip, and knocks three times on his own door. Philia comes out of the house, and, thinking that Senex is the captain, offers herself up to him. Surprised but game, Senex instructs Philia to wait in the house for him, and she does. Hysterium arrives and nervously tells Senex that Philia is the new maid that he has hired. Pseudolus returns, having procured the mare's sweat; seeing that Senex has returned and grasping the need to keep him out of the way, Pseudolus discreetly sprinkles some of the horse sweat onto him, then suggests that the road trip has left Senex in dire need of a bath. Taking the bait, Senex instructs Hysterium to draw him a bath in the long-empty house of Erronius. But while this is happening, Erronius returns home, finally having given up the search for his long-lost children. Hysterium, desperate to keep him out of the house where his master is bathing, tells the old man that his house has become haunted – a story seemingly confirmed by the sound of Senex singing in his bath. Erronius immediately decides to have a soothsayer come and banish the spirit from his house, and Pseudolus obligingly poses as one, telling Erronius that, in order to banish the spirit, he must travel seven times around the seven hills of Rome, thus keeping him occupied and out of the way for quite a while.
+When Miles Gloriosus arrives to claim his courtesan-bride, Pseudolus hides Philia on the roof of Senex's house; told that she has escaped, Lycus is terrified to face the captain's wrath. Pseudolus offers to impersonate Lycus and talk his way out of the mess but, his ingenuity flagging, he ends up merely telling the captain that Philia has disappeared, and that he, "Lycus", will search for her. Displeased and suspicious, Miles insists that his soldiers accompany Pseudolus, who uses his wiles and loses them in Rome's winding streets.
+Domina also returns from her trip early, suspicious that Senex is "up to …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Funny Thing Happened on the Way to the Forum](https://en.wikipedia.org/wiki/A_Funny_Thing_Happened_on_the_Way_to_the_Forum) (CC BY-SA).

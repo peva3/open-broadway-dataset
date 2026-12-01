@@ -1,25 +1,287 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317423"
 title: "The Pure in Heart"
 slug: "the-pure-in-heart-1934"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1934-03-20"
-closing_date: null
-preview_date: null
-performances: 7
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1934-03-20"
+  closing: null
+counts:
+  previews: null
+  performances: 7
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "1934-03-20"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Albertina Rasch Girl"
+      performer: "Amalie Ideal"
+      person_id: "4164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edwina Raleigh"
+      performer: "Ara Gerald"
+      person_id: "6426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Otto Bauer"
+      performer: "CH Davis"
+      person_id: "13908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Homer Edwards"
+      performer: "Charles C Leatherbee"
+      person_id: "16036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Charles S Howard"
+      person_id: "16935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annabel Sparks"
+      performer: "Dorothy Hall"
+      person_id: "25125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Singer"
+      performer: "Frances Langford"
+      person_id: "34712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matt Swann"
+      performer: "Harold Vermilyea"
+      person_id: "43458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry Goshen"
+      performer: "James Bell"
+      person_id: "51211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ma Sparks"
+      performer: "Janet Young"
+      person_id: "52967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James B. Mellon"
+      performer: "Joaquin Souther"
+      person_id: "56152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pa Sparks"
+      performer: "Joseph Allenton"
+      person_id: "59385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hinkle"
+      performer: "Larry Bolton"
+      person_id: "64652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albertina Rasch Girl"
+      performer: "Mary Mascher"
+      person_id: "76068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albertina Rasch Girl"
+      performer: "Mary Philips"
+      person_id: "76179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Detective"
+      performer: "Michael Gray"
+      person_id: "78726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iceman"
+      performer: "Owen Martin"
+      person_id: "86422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albertina Rasch Girl"
+      performer: "Patti Heaton"
+      person_id: "87349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albertina Rasch Girl"
+      performer: "Peggy Dell"
+      person_id: "88532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnnie Sparks"
+      performer: "Peter Donald Jr."
+      person_id: "89114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albertina Rasch Girl"
+      performer: "Rita Horgan"
+      person_id: "93486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albertina Rasch Girl"
+      performer: "Ruth Bond"
+      person_id: "97063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Postman"
+      performer: "Scott Moore"
+      person_id: "99028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Martin Goshen"
+      performer: "Tom Powers"
+      person_id: "105570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Faith McCarthy"
+      performer: "Zelma Tiden"
+      person_id: "112562"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Richard Myers"
+      person_id: "92998"
+    - department: "direction"
+      role: "choreographer"
+      name: "Albertina Rasch"
+      person_id: "2325"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Edward Massey"
+      person_id: "28119"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "producer"
+      name: "Richard Aldrich"
+      person_id: "92464"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Pure in Heart
@@ -34,8 +296,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 7 |
-| Theatre | Longacre Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +311,13 @@ sources:
 | --- | --- |
 | 1st Detective | Michael Gray |
 | A Singer | Frances Langford |
-| Albertina Rasch Girl | Amalie Ideal, Mary Mascher, Mary Philips, Patti Heaton, Peggy Dell, Rita Horgan, Ruth Bond |
+| Albertina Rasch Girl | Amalie Ideal |
+| Albertina Rasch Girl | Mary Mascher |
+| Albertina Rasch Girl | Mary Philips |
+| Albertina Rasch Girl | Patti Heaton |
+| Albertina Rasch Girl | Peggy Dell |
+| Albertina Rasch Girl | Rita Horgan |
+| Albertina Rasch Girl | Ruth Bond |
 | Annabel Sparks | Dorothy Hall |
 | Dr. Martin Goshen | Tom Powers |
 | Edwina Raleigh | Ara Gerald |
@@ -61,7 +335,11 @@ sources:
 | Pa Sparks | Joseph Allenton |
 | Postman | Scott Moore |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -88,25 +366,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Richard Aldrich |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | John Howard Lawson |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

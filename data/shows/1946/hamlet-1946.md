@@ -1,30 +1,261 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321938"
 title: "Hamlet"
 slug: "hamlet-1946"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1946-06-03"
-closing_date: "1946-06-15"
-preview_date: null
-performances: 16
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "City Center"
-  city: "New York"
-  id: "7191"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1946-06-03"
+  closing: "1946-06-15"
+counts:
+  previews: null
+  performances: 16
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "City Center"
+      city: "New York"
+      start: "1946-06-03"
+      end: "1946-06-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Player Villian"
+      performer: "Alan Dreeben"
+      person_id: "1803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcellus"
+      performer: "Alexander Lockwood"
+      person_id: "2656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Player Queen"
+      performer: "Blanche Collins"
+      person_id: "11757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guildenstern"
+      performer: "Booth Colman"
+      person_id: "12461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laertes"
+      performer: "Emmett Rogers"
+      person_id: "30968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ophelia"
+      performer: "Frances Reid"
+      person_id: "34794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polonius"
+      performer: "Harry Sheppard"
+      person_id: "44394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosencrantz"
+      performer: "Howard Morris"
+      person_id: "47490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Player Prologue"
+      performer: "Howard Otway"
+      person_id: "47500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fortinbras"
+      performer: "Leon Shaw"
+      person_id: "66274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gertrude"
+      performer: "Lili Darvas"
+      person_id: "67220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hamlet"
+      performer: "Maurice Evans"
+      person_id: "77141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Osric"
+      performer: "Richard Newton"
+      person_id: "93007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francisco"
+      performer: "Robert Berger"
+      person_id: "93765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claudius"
+      performer: "Thomas Gomez"
+      person_id: "104488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reynaldo"
+      performer: "Victor Rendina"
+      person_id: "107226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost"
+      performer: "Victor Thorley"
+      person_id: "107252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horatio"
+      performer: "Whitfield Connor"
+      person_id: "109793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Player King"
+      performer: "William LeMassena"
+      person_id: "111054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernardo"
+      performer: "William Weber"
+      person_id: "111691"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "George Schaefer"
+      person_id: "39374"
+    - department: "design"
+      role: "scenic designer"
+      name: "Frederick Stover"
+      person_id: "37059"
+    - department: "design"
+      role: "costume designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+  producers:
+    - role: "producer"
+      name: "Michael Todd"
+      person_id: "79229"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Hamlet"
+  url: "https://en.wikipedia.org/wiki/Hamlet"
+  pageid: 13554
+  match_score: 4
+  summary: "Hamlet () is a tragedy written by William Shakespeare sometime between 1599 and 1601. It is Shakespeare's longest play. Set in Denmark, the play depicts Prince Hamlet and his attempts to exact revenge against his uncle, Claudius, who has murdered Hamlet's father in order to seize his throne and marry Hamlet's mother.\nHamlet is considered among the \"most powerful and influential tragedies in the English language\", with a story capable of \"seemingly endless retelling and adaptation by others\". It is widely considered one of the greatest plays of all time. Three different early versions of the play are extant: the First Quarto (Q1, 1603); the Second Quarto (Q2, 1604); and the First Folio (F1, 1623). Each version includes lines and passages missing from the others. Many works have been pointed to as possible sources for Shakespeare's play, from ancient Greek tragedies to Elizabethan dramas.\nHamlet is one of the world's most frequently performed plays, with a rich and diverse performance history from the seventeenth to twenty-first centuries, and has influenced a wide range of derivative works in multiple media."
+  plot: "Prince Hamlet of Denmark is the son of the recently deceased King Hamlet and nephew of King Claudius, his father's brother and successor. Claudius married King Hamlet's widow and Prince Hamlet's mother, Gertrude. Denmark has a long-standing feud with neighbouring Norway; Denmark fears an invasion led by the Norwegian king's son, Fortinbras.\nPrince Hamlet's friend Horatio, and two sentries, witness the ghost of King Hamlet and resolve to tell Prince Hamlet. The court gathers the next day and Claudius berates Hamlet for continuing to grieve for his father. Hamlet bemoans his father's death and his mother's hasty remarriage. Learning of the ghost from Horatio, Hamlet resolves to see it himself.\n\nOphelia has been wooed by Hamlet. Her brother Laertes, who is leaving for France, warns her against returning Hamlet's affection, and then her father Polonius orders her to reject Hamlet's advances. That night, the ghost appears to Hamlet and tells him that he was murdered by Claudius: demanding that Hamlet avenge him, which Hamlet vows to do. The prince confides to Horatio that he plans to act as though he has gone mad and swears Horatio and the sentries to secrecy. Hamlet remains uncertain of the ghost's reliability.\n\nOphelia tells Polonius that Hamlet had appeared at her chamber and behaved erratically; Polonius concludes that Hamlet's madness is due to love. Meanwhile Fortinbras has been ordered by Norway to abandon an invasion of Denmark but requests passage through Denmark for a march on Poland.\nPolonius speaks to Hamlet and the latter feigns madness. Rosencrantz and Guildenstern, two of Hamlet's friends, arrive; Hamlet discerns that they are there to spy on him. Rosencrantz and Guildenstern tell Hamlet that they have brought a troupe of actors. Hamlet asks the actors to stage The Murder of Gonzago, a play featuring a death in the style of his father's murder. Hamlet intends to study Claudius's reaction to the play and determine the truth of the ghost's story.\n\nPolonius orders Ophelia to return Hamlet's love tokens, while he and Claudius secretly watch to evaluate Hamlet's reaction. Hamlet accuses Ophelia of immodesty, denying he ever loved her, convincing Claudius that Hamlet is not mad for love. The court assembles to watch the play Hamlet has commissioned, and Claudius abruptly rises and runs from the room which, for Hamlet, proves his uncle's guilt.\n\nClaudius tries to pray, but cannot repent. Hamlet sneaks behind Claudius but does not kill him, reasoning that killing him at prayer will send him to heaven. In the queen's bedchamber, Hamlet and Gertrude fight. Polonius, who is spying on the conversation behind an arras, calls for help and Hamlet stabs wildly, killing Polonius. Hamlet brutally insults his mother, but the ghost enters and reprimands Hamlet for his harsh words. Unable to see or hear the ghost, Gertrude takes Hamlet's conversation as further evidence of madness.\n\nThe king sends Rosencrantz and Guildenstern to accompany Hamlet to England with a sealed letter to the English king requesting that Hamlet be executed. Ophelia is driven mad by her father's death. Laertes arrives back from France, enraged, and witnesses Ophelia's madness. Claudius convinces Laertes that Hamlet is responsible. A letter arrives indicating that Hamlet has returned to Denmark. Claudius proposes a fencing match between Laertes and Hamlet. Laertes will be given a poison-tipped foil, and, if that fails, Claudius will offer Hamlet poisoned wine. Gertrude arrives with news that Ophelia has drowned.\n\nHamlet and Horatio happen upon Ophelia's funeral, and Laertes and Hamlet fight. Back at the castle, Hamlet agrees to the fencing challenge from Laertes. Gertrude raises a toast to him using the poisoned wine. Claudius tries to stop her but she drinks. Laertes then slashes Hamlet with his poisoned blade. In the ensuing scuffle, they switch weapons, and Hamlet wounds Laertes. Gertrude dies and Laertes reveals Claudius's plan. Hamlet kills Claudius. Hamlet …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Hamlet
 
 *Revival play · opened 03 June 1946 at the City Center, New York*
+
+## Summary
+
+Hamlet () is a tragedy written by William Shakespeare sometime between 1599 and 1601. It is Shakespeare's longest play. Set in Denmark, the play depicts Prince Hamlet and his attempts to exact revenge against his uncle, Claudius, who has murdered Hamlet's father in order to seize his throne and marry Hamlet's mother.
+Hamlet is considered among the "most powerful and influential tragedies in the English language", with a story capable of "seemingly endless retelling and adaptation by others". It is widely considered one of the greatest plays of all time. Three different early versions of the play are extant: the First Quarto (Q1, 1603); the Second Quarto (Q2, 1604); and the First Folio (F1, 1623). Each version includes lines and passages missing from the others. Many works have been pointed to as possible sources for Shakespeare's play, from ancient Greek tragedies to Elizabethan dramas.
+Hamlet is one of the world's most frequently performed plays, with a rich and diverse performance history from the seventeenth to twenty-first centuries, and has influenced a wide range of derivative works in multiple media.
 
 ## Run
 
@@ -34,8 +265,14 @@ sources:
 | Previewed from | — |
 | Closed | 1946-06-15 |
 | Performances | 16 |
-| Theatre | City Center |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | City Center, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -62,7 +299,15 @@ sources:
 | Reynaldo | Victor Rendina |
 | Rosencrantz | Howard Morris |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,24 +328,63 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Michael Todd |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | William Shakespeare |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Prince Hamlet of Denmark is the son of the recently deceased King Hamlet and nephew of King Claudius, his father's brother and successor. Claudius married King Hamlet's widow and Prince Hamlet's mother, Gertrude. Denmark has a long-standing feud with neighbouring Norway; Denmark fears an invasion led by the Norwegian king's son, Fortinbras.
+Prince Hamlet's friend Horatio, and two sentries, witness the ghost of King Hamlet and resolve to tell Prince Hamlet. The court gathers the next day and Claudius berates Hamlet for continuing to grieve for his father. Hamlet bemoans his father's death and his mother's hasty remarriage. Learning of the ghost from Horatio, Hamlet resolves to see it himself.
+
+Ophelia has been wooed by Hamlet. Her brother Laertes, who is leaving for France, warns her against returning Hamlet's affection, and then her father Polonius orders her to reject Hamlet's advances. That night, the ghost appears to Hamlet and tells him that he was murdered by Claudius: demanding that Hamlet avenge him, which Hamlet vows to do. The prince confides to Horatio that he plans to act as though he has gone mad and swears Horatio and the sentries to secrecy. Hamlet remains uncertain of the ghost's reliability.
+
+Ophelia tells Polonius that Hamlet had appeared at her chamber and behaved erratically; Polonius concludes that Hamlet's madness is due to love. Meanwhile Fortinbras has been ordered by Norway to abandon an invasion of Denmark but requests passage through Denmark for a march on Poland.
+Polonius speaks to Hamlet and the latter feigns madness. Rosencrantz and Guildenstern, two of Hamlet's friends, arrive; Hamlet discerns that they are there to spy on him. Rosencrantz and Guildenstern tell Hamlet that they have brought a troupe of actors. Hamlet asks the actors to stage The Murder of Gonzago, a play featuring a death in the style of his father's murder. Hamlet intends to study Claudius's reaction to the play and determine the truth of the ghost's story.
+
+Polonius orders Ophelia to return Hamlet's love tokens, while he and Claudius secretly watch to evaluate Hamlet's reaction. Hamlet accuses Ophelia of immodesty, denying he ever loved her, convincing Claudius that Hamlet is not mad for love. The court assembles to watch the play Hamlet has commissioned, and Claudius abruptly rises and runs from the room which, for Hamlet, proves his uncle's guilt.
+
+Claudius tries to pray, but cannot repent. Hamlet sneaks behind Claudius but does not kill him, reasoning that killing him at prayer will send him to heaven. In the queen's bedchamber, Hamlet and Gertrude fight. Polonius, who is spying on the conversation behind an arras, calls for help and Hamlet stabs wildly, killing Polonius. Hamlet brutally insults his mother, but the ghost enters and reprimands Hamlet for his harsh words. Unable to see or hear the ghost, Gertrude takes Hamlet's conversation as further evidence of madness.
+
+The king sends Rosencrantz and Guildenstern to accompany Hamlet to England with a sealed letter to the English king requesting that Hamlet be executed. Ophelia is driven mad by her father's death. Laertes arrives back from France, enraged, and witnesses Ophelia's madness. Claudius convinces Laertes that Hamlet is responsible. A letter arrives indicating that Hamlet has returned to Denmark. Claudius proposes a fencing match between Laertes and Hamlet. Laertes will be given a poison-tipped foil, and, if that fails, Claudius will offer Hamlet poisoned wine. Gertrude arrives with news that Ophelia has drowned.
+
+Hamlet and Horatio happen upon Ophelia's funeral, and Laertes and Hamlet fight. Back at the castle, Hamlet agrees to the fencing challenge from Laertes. Gertrude raises a toast to him using the poisoned wine. Claudius tries to stop her but she drinks. Laertes then slashes Hamlet with his poisoned blade. In the ensuing scuffle, they switch weapons, and Hamlet wounds Laertes. Gertrude dies and Laertes reveals Claudius's plan. Hamlet kills Claudius. Hamlet …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Hamlet](https://en.wikipedia.org/wiki/Hamlet) (CC BY-SA).

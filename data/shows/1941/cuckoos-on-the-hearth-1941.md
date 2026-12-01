@@ -1,25 +1,188 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322623"
 title: "Cuckoos on the Hearth"
 slug: "cuckoos-on-the-hearth-1941"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1941-09-16"
-closing_date: "1942-01-03"
-preview_date: null
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1941-09-16"
+  closing: "1942-01-03"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1941-09-16"
+      end: "1942-01-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "A State Trooper"
+      performer: "Arthur Hughes"
+      person_id: "7078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donald Carlton"
+      performer: "Carleton Young"
+      person_id: "14461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Professor"
+      performer: "Frederic Tozere"
+      person_id: "36840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Doc\" Ferris"
+      performer: "George Mathews"
+      person_id: "39098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Gordon"
+      performer: "Henry Levin"
+      person_id: "46242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zadoc Grimes"
+      performer: "Howard Freeman"
+      person_id: "47408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Rev. Dr. Clarence Underhill"
+      performer: "Howard St John"
+      person_id: "47543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peck"
+      performer: "James Coots"
+      person_id: "51359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lulu Pung"
+      performer: "Janet Fox"
+      person_id: "52859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte Carlton"
+      performer: "Margaret Callahan"
+      person_id: "72328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff Preble"
+      performer: "Percy Kilbride"
+      person_id: "88870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amos Rodnick"
+      performer: "Walter O Hill"
+      person_id: "109235"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "scenic designer"
+      name: "John Root"
+      person_id: "58457"
+  producers:
+    - role: "producer"
+      name: "Brock Pemberton"
+      person_id: "13045"
+  crew:
+    - role: "assistant stage manager"
+      name: "Arthur Hughes"
+      person_id: "7078"
+    - role: "stage manager"
+      name: "Henry Levin"
+      person_id: "46242"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Cuckoos on the Hearth
@@ -34,8 +197,14 @@ sources:
 | Previewed from | — |
 | Closed | 1942-01-03 |
 | Performances | unknown |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -54,7 +223,19 @@ sources:
 | The Rev. Dr. Clarence Underhill | Howard St John |
 | Zadoc Grimes | Howard Freeman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -76,18 +257,42 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Arthur Hughes |
 | stage manager | Henry Levin |
 
-## Data gaps
+## Orchestra
 
-- No preview date recorded.
-- No performance count recorded.
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

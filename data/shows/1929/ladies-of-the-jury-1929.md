@@ -1,30 +1,266 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318386"
 title: "Ladies of the Jury"
 slug: "ladies-of-the-jury-1929"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1929-10-21"
-closing_date: null
-preview_date: null
-performances: 88
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Erlanger's Theatre"
-  city: "New York"
-  id: "7000"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-10-21"
+  closing: null
+counts:
+  previews: null
+  performances: 88
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Erlanger's Theatre"
+      city: "New York"
+      start: "1929-10-21"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Rutherford Dale"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Art Dobbs"
+      performer: "Al Roberts"
+      person_id: "1665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lily Pratt"
+      performer: "Claire Grenville"
+      person_id: "18351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Halsey Van Stye"
+      performer: "Dudley Hawley"
+      person_id: "25883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk of the Court"
+      performer: "Edward Powell"
+      person_id: "28218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Dace"
+      performer: "Elsie Keene"
+      person_id: "30372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cynthia Tate"
+      performer: "Eunice Osborne"
+      person_id: "32554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jay J. Pressley"
+      performer: "George Farren"
+      person_id: "38707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew MacKaig"
+      performer: "George Tawde"
+      person_id: "39469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Gordon"
+      performer: "Germaine Giroux"
+      person_id: "40069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayme Mixter"
+      performer: "Hallie Manning"
+      person_id: "42996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alonzo Beal"
+      performer: "JH Stoddart"
+      person_id: "49920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evelyn Snow"
+      performer: "June Mullin"
+      person_id: "61481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Maguire"
+      performer: "Marie Hunt"
+      person_id: "73523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Livingston Baldwin Crane"
+      performer: "Fiske"
+      person_id: "82701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spencer B. Dazey"
+      performer: "Sardis Lawrence"
+      person_id: "98833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susanne"
+      performer: "Vanda Curci"
+      person_id: "106699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony Theodophulus"
+      performer: "Vincent James"
+      person_id: "107438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Reporter"
+      performer: "Virginia Murray"
+      person_id: "107977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve Bromm"
+      performer: "Walter Kinsella"
+      person_id: "109156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Quincy Adams James, Jr."
+      performer: "William Lorenz"
+      person_id: "111090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Fish"
+      performer: "Wilton Lackaye"
+      person_id: "111909"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Harrison Grey Fiske"
+      person_id: "43681"
+  producers:
+    - role: "producer"
+      name: "George C Tyler"
+      person_id: "38477"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Ladies of the Jury"
+  url: "https://en.wikipedia.org/wiki/Ladies_of_the_Jury"
+  pageid: 43715639
+  match_score: 6
+  summary: "Ladies of the Jury is a 1932 American pre-Code comedy film directed by Lowell Sherman and written by Marion Dix, Edward Salisbury Field and Eddie Welch based on the 1929 play of the same name by John Frederick Ballard. The film stars Edna May Oliver, Jill Esmond, Ken Murray, Roscoe Ates and Kitty Kelly. It was released on February 5, 1932 by RKO Pictures."
+  plot: "Middle-aged Mrs. Livingston Baldwin Crane is selected to serve on a jury for the murder trial of French ex-showgirl Yvette Gordon, who is accused of killing her rich, much older husband. The prosecutor calls only two witnesses, a doctor and Mrs. Gordon's maid, Evelyn Snow. Snow testifies that after she found Mrs. Gordon kneeling beside the body of her husband holding the gun, her employer offered to pay her to attest that Mr. Gordon committed suicide. Mrs. Gordon claims that Snow had demanded money to tell the police that story. On the witness stand, Mrs. Gordon claims that she had gone away for a week but returned to her angry, suspicious husband who threatened her with a gun. She states that they struggled and the gun fired accidentally. During the testimony, Mrs. Crane asks several questions of the witnesses, which annoys judge Henry Fish. She discovers that Snow was recommended to Mrs. Gordon by Chauncey Gordon, Mr. Crane's nephew, sole relative and heir.\nWhen the jury retires to consider a verdict, Mrs. Crane casts the sole not guilty vote. When asked why, she replies, \"Woman's intuition.\" After much deliberation, the count is ten to two in favor of acquittal. During the deliberations, Mrs. Crane illegally passes a note to her maid Suzanne instructing her to hire a detective agency to investigate further.\nWhen Mrs. Crane overhears jurors debating whether to switch their votes back to guilty, she recommends that they reenact the death scene. In the Gordon mansion, Chauncey Gordon refuses to pay Snow any more money until after Mrs. Gordon is found guilty. When they see the jury approaching, Snow hides Chauncey in a secret compartment. However, the jurors find him in the secret compartment by chance. A telegram arrives stating that the detective agency has discovered that Chauncey paid Snow $10,000. As a result, the jury finds Mrs. Gordon not guilty."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Ladies of the Jury
 
 *Original play · opened 21 October 1929 at the Erlanger's Theatre, New York*
+
+## Summary
+
+Ladies of the Jury is a 1932 American pre-Code comedy film directed by Lowell Sherman and written by Marion Dix, Edward Salisbury Field and Eddie Welch based on the 1929 play of the same name by John Frederick Ballard. The film stars Edna May Oliver, Jill Esmond, Ken Murray, Roscoe Ates and Kitty Kelly. It was released on February 5, 1932 by RKO Pictures.
 
 ## Run
 
@@ -34,8 +270,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 88 |
-| Theatre | Erlanger's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Erlanger's Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -64,7 +306,15 @@ sources:
 | Susanne | Vanda Curci |
 | Tony Theodophulus | Vincent James |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -72,25 +322,60 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Harrison Grey Fiske |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | George C Tyler |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Middle-aged Mrs. Livingston Baldwin Crane is selected to serve on a jury for the murder trial of French ex-showgirl Yvette Gordon, who is accused of killing her rich, much older husband. The prosecutor calls only two witnesses, a doctor and Mrs. Gordon's maid, Evelyn Snow. Snow testifies that after she found Mrs. Gordon kneeling beside the body of her husband holding the gun, her employer offered to pay her to attest that Mr. Gordon committed suicide. Mrs. Gordon claims that Snow had demanded money to tell the police that story. On the witness stand, Mrs. Gordon claims that she had gone away for a week but returned to her angry, suspicious husband who threatened her with a gun. She states that they struggled and the gun fired accidentally. During the testimony, Mrs. Crane asks several questions of the witnesses, which annoys judge Henry Fish. She discovers that Snow was recommended to Mrs. Gordon by Chauncey Gordon, Mr. Crane's nephew, sole relative and heir.
+When the jury retires to consider a verdict, Mrs. Crane casts the sole not guilty vote. When asked why, she replies, "Woman's intuition." After much deliberation, the count is ten to two in favor of acquittal. During the deliberations, Mrs. Crane illegally passes a note to her maid Suzanne instructing her to hire a detective agency to investigate further.
+When Mrs. Crane overhears jurors debating whether to switch their votes back to guilty, she recommends that they reenact the death scene. In the Gordon mansion, Chauncey Gordon refuses to pay Snow any more money until after Mrs. Gordon is found guilty. When they see the jury approaching, Snow hides Chauncey in a secret compartment. However, the jurors find him in the secret compartment by chance. A telegram arrives stating that the detective agency has discovered that Chauncey paid Snow $10,000. As a result, the jury finds Mrs. Gordon not guilty.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Ladies of the Jury](https://en.wikipedia.org/wiki/Ladies_of_the_Jury) (CC BY-SA).

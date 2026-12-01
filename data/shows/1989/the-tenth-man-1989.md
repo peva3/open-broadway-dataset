@@ -1,30 +1,327 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324374"
 title: "The Tenth Man"
 slug: "the-tenth-man-1989"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1989-12-10"
-closing_date: "1990-01-14"
-preview_date: null
-performances: 41
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1989-12-10"
+  closing: "1990-01-14"
+counts:
+  previews: null
+  performances: 41
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "1989-12-10"
+      end: "1990-01-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Foreman"
+      performer: "Alan Manson"
+      person_id: "1875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hirschman"
+      performer: "Ben Kapen"
+      person_id: "9228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schlissel"
+      performer: "Bob Dishy"
+      person_id: "11974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evelyn Foreman"
+      performer: "Cara Buono"
+      person_id: "14170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harris"
+      performer: "Carl Don"
+      person_id: "14259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Dan Daily"
+      person_id: "20626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elder Kessler"
+      performer: "David Berman"
+      person_id: "21543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "David Pittu"
+      person_id: "22143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zitorsky"
+      performer: "Jack Weston"
+      person_id: "50744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hirschman"
+      performer: "Joseph Wiseman"
+      person_id: "60114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Younger Kessler"
+      performer: "Kenny Morris"
+      person_id: "63504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rabbi"
+      performer: "Michael Mantell"
+      person_id: "78935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Brooks"
+      performer: "Peter Friedman"
+      person_id: "89159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evelyn Foreman"
+      performer: "Phoebe Cates"
+      person_id: "89960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alper"
+      performer: "Ron Rifkin"
+      person_id: "95681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sexton"
+      performer: "Sidney Armus"
+      person_id: "100058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alper"
+      performer: "Stan Lachow"
+      person_id: "100796"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "lct director of development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Judy Goldman"
+      person_id: "60785"
+    - department: "direction"
+      role: "lct director of marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "director"
+      name: "Ulu Grosbard"
+      person_id: "106405"
+    - department: "design"
+      role: "sound designer"
+      name: "Daniel Schreier"
+      person_id: "21057"
+    - department: "design"
+      role: "lighting designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "scenic designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "assistant stage manager"
+      name: "David Pittu"
+      person_id: "22143"
+    - role: "stage manager"
+      name: "Fredric H Orner"
+      person_id: "37120"
+    - role: "lct production manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "production stage manager"
+      name: "Maureen F Gibson"
+      person_id: "77067"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1989-11-12"
+  last_week: "1990-01-14"
+  weeks: 10
+  total_gross: 714838
+  total_attendance: 47284
+  total_performances: 41
+  average_ticket: 15.12
+  average_capacity_pct: 57.9
+  best_week: "1989-12-03"
+  best_week_gross: 91600
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1989-11-12"
+      gross: 41951
+      attendance: 3084
+      capacity_pct: 70.86
+      performances: 0
+    - week: "1989-11-19"
+      gross: 83484
+      attendance: 6610
+      capacity_pct: 75.94
+      performances: 0
+    - week: "1989-11-26"
+      gross: 72458
+      attendance: 4609
+      capacity_pct: 52.95
+      performances: 0
+    - week: "1989-12-03"
+      gross: 91600
+      attendance: 6657
+      capacity_pct: 76.48
+      performances: 0
+    - week: "1989-12-10"
+      gross: 73940
+      attendance: 5581
+      capacity_pct: 64.12
+      performances: 1
+    - week: "1989-12-17"
+      gross: 73463
+      attendance: 4985
+      capacity_pct: 57.27
+      performances: 8
+    - week: "1989-12-24"
+      gross: 43282
+      attendance: 2311
+      capacity_pct: 26.55
+      performances: 8
+    - week: "1989-12-31"
+      gross: 73497
+      attendance: 3303
+      capacity_pct: 37.95
+      performances: 8
+    - week: "1990-01-07"
+      gross: 72076
+      attendance: 4530
+      capacity_pct: 52.05
+      performances: 8
+    - week: "1990-01-14"
+      gross: 89087
+      attendance: 5614
+      capacity_pct: 64.5
+      performances: 8
+wikipedia:
+  title: "The Tenth Man"
+  url: "https://en.wikipedia.org/wiki/The_Tenth_Man"
+  pageid: 27319017
+  match_score: 4
+  summary: "The Tenth Man may refer to:\n\nThe Tenth Man (1936 film), a British drama film based on a play by Somerset Maugham\nThe Tenth Man (Chayefsky play), a 1959 play by Paddy Chayefsky\nThe Tenth Man (novel), a 1985 novel by Graham Greene\nThe Tenth Man (1988 film), a television film based on Greene's novel\nThe Tenth Man (2016 film), an Argentine drama film"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Tenth Man
 
 *Revival play · opened 10 December 1989 at the Vivian Beaumont Theatre, New York*
+
+## Summary
+
+The Tenth Man may refer to:
+
+The Tenth Man (1936 film), a British drama film based on a play by Somerset Maugham
+The Tenth Man (Chayefsky play), a 1959 play by Paddy Chayefsky
+The Tenth Man (novel), a 1985 novel by Graham Greene
+The Tenth Man (1988 film), a television film based on Greene's novel
+The Tenth Man (2016 film), an Argentine drama film
 
 ## Run
 
@@ -34,28 +331,46 @@ sources:
 | Previewed from | — |
 | Closed | 1990-01-14 |
 | Performances | 41 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Alper | Ron Rifkin, Stan Lachow |
+| Alper | Stan Lachow |
+| Alper | Ron Rifkin |
 | Arthur Brooks | Peter Friedman |
 | Elder Kessler | David Berman |
-| Evelyn Foreman | Cara Buono, Phoebe Cates |
+| Evelyn Foreman | Cara Buono |
+| Evelyn Foreman | Phoebe Cates |
 | Foreman | Alan Manson |
 | Harris | Carl Don |
-| Hirschman | Ben Kapen, Joseph Wiseman |
-| Policeman | Dan Daily, David Pittu |
+| Hirschman | Joseph Wiseman |
+| Hirschman | Ben Kapen |
+| Policeman | Dan Daily |
+| Policeman | David Pittu |
 | Rabbi | Michael Mantell |
 | Schlissel | Bob Dishy |
 | Sexton | Sidney Armus |
 | Younger Kessler | Kenny Morris |
 | Zitorsky | Jack Weston |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -92,6 +407,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Maureen F Gibson |
 | stage manager | Fredric H Orner |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -99,17 +418,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | lct dramaturg | Steven C Callahan |
 | playwright | Paddy Chayefsky |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 10 |
+| First report | 1989-11-12 |
+| Last report | 1990-01-14 |
+| Total gross | $714,838 |
+| Paid attendance | 47,284 |
+| Reported performances | 41 |
+| Average ticket | $15.12 |
+| Average capacity | 57.9% |
+| Best week | 1989-12-03 · $91,600 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Tenth Man](https://en.wikipedia.org/wiki/The_Tenth_Man) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

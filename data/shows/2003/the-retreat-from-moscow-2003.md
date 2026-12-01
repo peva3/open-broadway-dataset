@@ -1,30 +1,310 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11473"
 title: "The Retreat From Moscow"
 slug: "the-retreat-from-moscow-2003"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2003-10-23"
-closing_date: "2004-02-29"
-preview_date: null
-performances: 148
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2003-10-23"
+  closing: "2004-02-29"
+counts:
+  previews: null
+  performances: 148
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "2003-10-23"
+      end: "2004-02-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jamie"
+      performer: "Ben Chaplin"
+      person_id: "9156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward"
+      performer: "Edmond Genest"
+      person_id: "27253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice"
+      performer: "Eileen Atkins"
+      person_id: "28717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward"
+      performer: "John Lithgow"
+      person_id: "57989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jamie"
+      performer: "Mark Saturno"
+      person_id: "74790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice"
+      performer: "Sandra Shipley"
+      person_id: "98513"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant director"
+      name: "Jeremy Lewit"
+      person_id: "54742"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "sound designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "assistant to the lighting designer"
+      name: "Rachel Eichorn"
+      person_id: "90838"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Sten Severson"
+      person_id: "101103"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Wade Laboissonniere"
+      person_id: "108752"
+  producers:
+    - role: "associate producer"
+      name: "McGhee Entertainment Inc"
+      person_id: "77913"
+    - role: "producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+  crew:
+    - role: "stage manager"
+      name: "Denise Yaney"
+      person_id: "22988"
+    - role: "production manager"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - role: "production stage manager"
+      name: "Roy Harris"
+      person_id: "96547"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2003-10-05"
+  last_week: "2004-02-29"
+  weeks: 22
+  total_gross: 4496405
+  total_attendance: 89666
+  total_performances: 147
+  average_ticket: 50.15
+  average_capacity_pct: 66.8
+  best_week: "2003-11-09"
+  best_week_gross: 303658
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2003-10-05"
+      gross: 140023
+      attendance: 2697
+      capacity_pct: 85.46
+      performances: 0
+    - week: "2003-10-12"
+      gross: 256162
+      attendance: 5246
+      capacity_pct: 83.11
+      performances: 0
+    - week: "2003-10-19"
+      gross: 264757
+      attendance: 5074
+      capacity_pct: 80.39
+      performances: 0
+    - week: "2003-10-26"
+      gross: 251689
+      attendance: 4712
+      capacity_pct: 74.65
+      performances: 4
+    - week: "2003-11-02"
+      gross: 263058
+      attendance: 4757
+      capacity_pct: 75.36
+      performances: 8
+    - week: "2003-11-09"
+      gross: 303658
+      attendance: 5517
+      capacity_pct: 87.4
+      performances: 8
+    - week: "2003-11-16"
+      gross: 289136
+      attendance: 5250
+      capacity_pct: 83.17
+      performances: 8
+    - week: "2003-11-23"
+      gross: 288095
+      attendance: 5213
+      capacity_pct: 82.59
+      performances: 8
+    - week: "2003-11-30"
+      gross: 199473
+      attendance: 3541
+      capacity_pct: 56.1
+      performances: 8
+    - week: "2003-12-07"
+      gross: 211442
+      attendance: 3653
+      capacity_pct: 57.87
+      performances: 8
+    - week: "2003-12-14"
+      gross: 194361
+      attendance: 3611
+      capacity_pct: 57.21
+      performances: 8
+    - week: "2003-12-21"
+      gross: 158231
+      attendance: 3183
+      capacity_pct: 50.43
+      performances: 8
+    - week: "2003-12-28"
+      gross: 167437
+      attendance: 3139
+      capacity_pct: 56.84
+      performances: 7
+    - week: "2004-01-04"
+      gross: 179051
+      attendance: 3381
+      capacity_pct: 53.56
+      performances: 8
+    - week: "2004-01-11"
+      gross: 164786
+      attendance: 3468
+      capacity_pct: 54.94
+      performances: 8
+    - week: "2004-01-18"
+      gross: 175282
+      attendance: 3643
+      capacity_pct: 57.72
+      performances: 8
+    - week: "2004-01-25"
+      gross: 160287
+      attendance: 3535
+      capacity_pct: 56.0
+      performances: 8
+    - week: "2004-02-01"
+      gross: 134253
+      attendance: 3367
+      capacity_pct: 53.34
+      performances: 8
+    - week: "2004-02-08"
+      gross: 137926
+      attendance: 3498
+      capacity_pct: 55.42
+      performances: 8
+    - week: "2004-02-15"
+      gross: 180164
+      attendance: 4239
+      capacity_pct: 67.16
+      performances: 8
+    - week: "2004-02-22"
+      gross: 188925
+      attendance: 4580
+      capacity_pct: 72.56
+      performances: 8
+    - week: "2004-02-29"
+      gross: 188209
+      attendance: 4362
+      capacity_pct: 69.11
+      performances: 8
+wikipedia:
+  title: "The Retreat from Moscow"
+  url: "https://en.wikipedia.org/wiki/The_Retreat_from_Moscow"
+  pageid: 7780353
+  match_score: 9
+  summary: "The Retreat from Moscow is a play written by William Nicholson.\nThe play is about the end of a three-decade marriage and the subsequent emotional fallout.  The title is taken from Napoleon's costly invasion of Moscow and the subsequent retreat.  It was first performed at the Chichester Festival Theatre in October, 1999.  It was eventually produced in New York on Broadway at the Booth Theatre, on October 23, 2003 with John Lithgow, Eileen Atkins and Ben Chaplin, under the direction of Daniel Sullivan.\nIn 2019 the play was adapted by Nicholson into the feature film Hope Gap with Annette Bening, Bill Nighy and Josh O'Connor."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Retreat From Moscow
 
 *Original play · opened 23 October 2003 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+The Retreat from Moscow is a play written by William Nicholson.
+The play is about the end of a three-decade marriage and the subsequent emotional fallout.  The title is taken from Napoleon's costly invasion of Moscow and the subsequent retreat.  It was first performed at the Chichester Festival Theatre in October, 1999.  It was eventually produced in New York on Broadway at the Booth Theatre, on October 23, 2003 with John Lithgow, Eileen Atkins and Ben Chaplin, under the direction of Daniel Sullivan.
+In 2019 the play was adapted by Nicholson into the feature film Hope Gap with Annette Bening, Bill Nighy and Josh O'Connor.
 
 ## Run
 
@@ -34,18 +314,35 @@ sources:
 | Previewed from | — |
 | Closed | 2004-02-29 |
 | Performances | 148 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Alice | Eileen Atkins, Sandra Shipley |
-| Edward | Edmond Genest, John Lithgow |
-| Jamie | Ben Chaplin, Mark Saturno |
+| Alice | Eileen Atkins |
+| Alice | Sandra Shipley |
+| Edward | Edmond Genest |
+| Edward | John Lithgow |
+| Jamie | Mark Saturno |
+| Jamie | Ben Chaplin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,6 +383,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +398,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal consultant | Elizabeth Smith |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 22 |
+| First report | 2003-10-05 |
+| Last report | 2004-02-29 |
+| Total gross | $4,496,405 |
+| Paid attendance | 89,666 |
+| Reported performances | 147 |
+| Average ticket | $50.15 |
+| Average capacity | 66.8% |
+| Best week | 2003-11-09 · $303,658 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Retreat from Moscow](https://en.wikipedia.org/wiki/The_Retreat_from_Moscow) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

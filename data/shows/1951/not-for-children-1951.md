@@ -1,30 +1,220 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321127"
 title: "Not for Children"
 slug: "not-for-children-1951"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1951-02-13"
-closing_date: "1951-02-17"
-preview_date: null
-performances: 7
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Walter Kerr Theatre"
-  city: "New York"
-  id: "5537"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1951-02-13"
+  closing: "1951-02-17"
+counts:
+  previews: null
+  performances: 7
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Walter Kerr Theatre"
+      city: "New York"
+      start: "1951-02-13"
+      end: "1951-02-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Clarence Orth"
+      performer: "Alexander Clark"
+      person_id: "2597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prudence Dearborn"
+      performer: "Ann Thomas"
+      person_id: "5445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theodora Effington"
+      performer: "Betty Field"
+      person_id: "10582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pianist"
+      performer: "Budd Gregg"
+      person_id: "13396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ambrose Atwater"
+      performer: "Elliott Nugent"
+      person_id: "30081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pensacola Crawford"
+      performer: "Frances Tannehill"
+      person_id: "34842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hugh McHugh"
+      performer: "Fredd Wayne"
+      person_id: "36742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Old Gentleman"
+      performer: "Gar Moore"
+      person_id: "37576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timothy Forrest"
+      performer: "J Edward Bromberg"
+      person_id: "49387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evangeline Orth"
+      performer: "Joan Copeland"
+      person_id: "55873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hitch Imborg"
+      performer: "John Garstad"
+      person_id: "57532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elijah Silverhammer"
+      performer: "Keene Crockett"
+      person_id: "62942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irma Orth"
+      performer: "Natalie Core"
+      person_id: "83796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Digby Walsh"
+      performer: "Phil Arthur"
+      person_id: "89547"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Robert Emmett Dolan"
+      person_id: "94059"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Root"
+      person_id: "58457"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Scott Jackson"
+      person_id: "98998"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Not for Children"
+  url: "https://en.wikipedia.org/wiki/Not_for_Children"
+  pageid: 22354147
+  match_score: 9
+  summary: "Not for Children is a 1934 play by Elmer Rice. It was premiered in 1935 at the Fortune Theatre in the West End of London. The work was performed for the first time on Broadway on February 13, 1951 at the Coronet Theatre; closing four days later after only seven performances. Incidental music was composer by Robert Emmett Dolan. The production starred Elliott Nugent as Ambrose Atwater, Betty Field as Theodora Effington, J. Edward Bromberg as Timothy Forrest, Ann Thomas as Prudence Dearborn, Keene Crockett as Elijah Silverhammer, Alexander Clark as Clarence Orth, and Joan Copeland as Evangeline Orth."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Not for Children
 
 *Original play · opened 13 February 1951 at the Walter Kerr Theatre, New York*
+
+## Summary
+
+Not for Children is a 1934 play by Elmer Rice. It was premiered in 1935 at the Fortune Theatre in the West End of London. The work was performed for the first time on Broadway on February 13, 1951 at the Coronet Theatre; closing four days later after only seven performances. Incidental music was composer by Robert Emmett Dolan. The production starred Elliott Nugent as Ambrose Atwater, Betty Field as Theodora Effington, J. Edward Bromberg as Timothy Forrest, Ann Thomas as Prudence Dearborn, Keene Crockett as Elijah Silverhammer, Alexander Clark as Clarence Orth, and Joan Copeland as Evangeline Orth.
 
 ## Run
 
@@ -34,8 +224,14 @@ sources:
 | Previewed from | — |
 | Closed | 1951-02-17 |
 | Performances | 7 |
-| Theatre | Walter Kerr Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Walter Kerr Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,13 +252,21 @@ sources:
 | Theodora Effington | Betty Field |
 | Timothy Forrest | J Edward Bromberg |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
 | composer | Robert Emmett Dolan |
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -83,23 +287,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Scott Jackson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Elmer Rice |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Not for Children](https://en.wikipedia.org/wiki/Not_for_Children) (CC BY-SA).

@@ -1,30 +1,228 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320831"
 title: "Sheppey"
 slug: "sheppey-1944"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1944-04-18"
-closing_date: "1944-05-06"
-preview_date: null
-performances: 23
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Playhouse Theatre"
-  city: "New York"
-  id: "5301"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1944-04-18"
+  closing: "1944-05-06"
+counts:
+  previews: null
+  performances: 23
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Playhouse Theatre"
+      city: "New York"
+      start: "1944-04-18"
+      end: "1944-05-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mr. Bolton"
+      performer: "Alexander Clark Jr."
+      person_id: "2598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernest Turner"
+      performer: "Anthony Kemble Cooper"
+      person_id: "6194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Miller"
+      performer: "Barbara Everest"
+      person_id: "8211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Grange"
+      performer: "Cathleen Cordell"
+      person_id: "15498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Reporter"
+      performer: "Cledge Roberts"
+      person_id: "18949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie Legros"
+      performer: "Doris Patston"
+      person_id: "24739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheppey"
+      performer: "Edmund Gwenn"
+      person_id: "27308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florrie"
+      performer: "Frances Heflin"
+      person_id: "34661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bradley"
+      performer: "Gerald Savory"
+      person_id: "39939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albert"
+      performer: "Harry Sothern"
+      person_id: "44411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Jervis"
+      performer: "Horace Cooper"
+      person_id: "47270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Strange Woman"
+      performer: "Katherine Anderson"
+      person_id: "62192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Customer"
+      performer: "Oswald Marshall"
+      person_id: "86302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss James"
+      performer: "Vera Fuller Mellish"
+      person_id: "106862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cooper"
+      performer: "Victor Beecroft"
+      person_id: "107131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Customer"
+      performer: "Wallace Widdecombe"
+      person_id: "108855"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Cedric Hardwicke"
+      person_id: "100346"
+    - department: "design"
+      role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Sheppey (play)"
+  url: "https://en.wikipedia.org/wiki/Sheppey_%28play%29"
+  pageid: 3728341
+  match_score: 8
+  summary: "Sheppey (1933) was William Somerset Maugham's last play, written at the age of 59 and after he had reached distinction as a novelist and playwright. Maugham dedicated the book to Sir John Gielgud.\nIt is the story about the change of fortune of hairdresser Joseph Miller who was born on the Isle of Sheppey, Kent and nicknamed \"Sheppey.\" The play is set in the 1930s. Sheppey, a hard worker at the same establishment for 15 years, wins a subsidiary prize in the Irish Lottery of £8,500 but does not take to his win with the same style that most others would – and to which most, including his boss, his wife or his daughter and her fiancé (a teacher given to believing that he is more educated than most) – expect him to.\nThe play was written in 1932 and first produced at the Wyndham's Theatre London on 14 September 1933 with a cast that included Ralph Richardson, then aged 31, and Laura Cowie who had been a star of the silent movies.\nFollowing the production of Sheppey, Maugham publicly declared that he would write no more plays, a promise he kept until his death in 1965. Nevertheless, he continued to write numerous short stories, novels, articles, and other works."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Sheppey
 
 *Original play · opened 18 April 1944 at the Playhouse Theatre, New York*
+
+## Summary
+
+Sheppey (1933) was William Somerset Maugham's last play, written at the age of 59 and after he had reached distinction as a novelist and playwright. Maugham dedicated the book to Sir John Gielgud.
+It is the story about the change of fortune of hairdresser Joseph Miller who was born on the Isle of Sheppey, Kent and nicknamed "Sheppey." The play is set in the 1930s. Sheppey, a hard worker at the same establishment for 15 years, wins a subsidiary prize in the Irish Lottery of £8,500 but does not take to his win with the same style that most others would – and to which most, including his boss, his wife or his daughter and her fiancé (a teacher given to believing that he is more educated than most) – expect him to.
+The play was written in 1932 and first produced at the Wyndham's Theatre London on 14 September 1933 with a cast that included Ralph Richardson, then aged 31, and Laura Cowie who had been a star of the silent movies.
+Following the production of Sheppey, Maugham publicly declared that he would write no more plays, a promise he kept until his death in 1965. Nevertheless, he continued to write numerous short stories, novels, articles, and other works.
 
 ## Run
 
@@ -34,8 +232,14 @@ sources:
 | Previewed from | — |
 | Closed | 1944-05-06 |
 | Performances | 23 |
-| Theatre | Playhouse Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Playhouse Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -58,7 +262,15 @@ sources:
 | Second Customer | Oswald Marshall |
 | Sheppey | Edmund Gwenn |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -72,6 +284,18 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Watson Barratt |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -79,18 +303,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | W Somerset Maugham |
 | presenter | Jacques Chambrun |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Sheppey (play)](https://en.wikipedia.org/wiki/Sheppey_%28play%29) (CC BY-SA).

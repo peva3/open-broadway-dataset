@@ -1,30 +1,228 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323595"
 title: "A Touch of the Poet"
 slug: "a-touch-of-the-poet-1977"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1977-12-28"
-closing_date: "1978-04-30"
-preview_date: null
-performances: 141
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hayes Theatre"
-  city: "New York"
-  id: "5236"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1977-12-28"
+  closing: "1978-04-30"
+counts:
+  previews: null
+  performances: 141
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hayes Theatre"
+      city: "New York"
+      start: "1977-12-28"
+      end: "1978-04-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mickey Maloy"
+      performer: "Barry Snider"
+      person_id: "8594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deborah"
+      performer: "Betty Miller"
+      person_id: "10739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paddy O'Dowd"
+      performer: "Dermot McNamara"
+      person_id: "23147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicholas Gadsby"
+      performer: "George Ede"
+      person_id: "38666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nora Melody"
+      performer: "Geraldine Fitzgerald"
+      person_id: "39981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cornelius Melody"
+      performer: "Jason Robards"
+      person_id: "53178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paddy O'Dowd"
+      performer: "John Handy"
+      person_id: "57653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sara Melody"
+      performer: "Kathryn Walker"
+      person_id: "62694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sara Melody"
+      performer: "Linda Martin"
+      person_id: "67790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deborah"
+      performer: "Louisa Horton"
+      person_id: "69322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jamie Cregan"
+      performer: "Milo O'Shea"
+      person_id: "80035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patch Riley"
+      performer: "Richard Hamilton"
+      person_id: "92792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patch Riley"
+      performer: "Wally Peterson"
+      person_id: "108881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dan Roche"
+      performer: "Walter Flanagan"
+      person_id: "109057"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+  crew:
+    - role: "stage manager"
+      name: "John Handy"
+      person_id: "57653"
+    - role: "production stage manager"
+      name: "Mitch Erickson"
+      person_id: "81165"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "A Touch of the Poet"
+  url: "https://en.wikipedia.org/wiki/A_Touch_of_the_Poet"
+  pageid: 2875670
+  match_score: 7
+  summary: "A Touch of the Poet is a play by Eugene O'Neill completed in 1942 but not performed until 1958, after his death.\nIt and its sequel, More Stately Mansions, were intended to be part of a nine-play cycle entitled A Tale of Possessors Self-Dispossessed. Set in the dining room of Melody's Tavern, located in a village a few miles from Boston, it centers on ageing pub owner Major Cornelius (\"Con\") Melody, a braggart, social climber, and victim of the American class system in 1828 Massachusetts.\nThe play has been produced on Broadway four times. The original production, directed by Harold Clurman, opened on October 2, 1958, at the Helen Hayes Theatre (at the time, called The Little Theatre), where it ran for 284 performances. The cast included Helen Hayes, Eric Portman, Betty Field, and Kim Stanley. Both the play and Stanley earned Tony Award nominations."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # A Touch of the Poet
 
 *Revival play · opened 28 December 1977 at the Hayes Theatre, New York*
+
+## Summary
+
+A Touch of the Poet is a play by Eugene O'Neill completed in 1942 but not performed until 1958, after his death.
+It and its sequel, More Stately Mansions, were intended to be part of a nine-play cycle entitled A Tale of Possessors Self-Dispossessed. Set in the dining room of Melody's Tavern, located in a village a few miles from Boston, it centers on ageing pub owner Major Cornelius ("Con") Melody, a braggart, social climber, and victim of the American class system in 1828 Massachusetts.
+The play has been produced on Broadway four times. The original production, directed by Harold Clurman, opened on October 2, 1958, at the Helen Hayes Theatre (at the time, called The Little Theatre), where it ran for 284 performances. The cast included Helen Hayes, Eric Portman, Betty Field, and Kim Stanley. Both the play and Stanley earned Tony Award nominations.
 
 ## Run
 
@@ -34,8 +232,14 @@ sources:
 | Previewed from | — |
 | Closed | 1978-04-30 |
 | Performances | 141 |
-| Theatre | Hayes Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hayes Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,16 +247,28 @@ sources:
 | --- | --- |
 | Cornelius Melody | Jason Robards |
 | Dan Roche | Walter Flanagan |
-| Deborah | Betty Miller, Louisa Horton |
+| Deborah | Betty Miller |
+| Deborah | Louisa Horton |
 | Jamie Cregan | Milo O'Shea |
 | Mickey Maloy | Barry Snider |
 | Nicholas Gadsby | George Ede |
 | Nora Melody | Geraldine Fitzgerald |
-| Paddy O'Dowd | Dermot McNamara, John Handy |
-| Patch Riley | Richard Hamilton, Wally Peterson |
-| Sara Melody | Kathryn Walker, Linda Martin |
+| Paddy O'Dowd | Dermot McNamara |
+| Paddy O'Dowd | John Handy |
+| Patch Riley | Wally Peterson |
+| Patch Riley | Richard Hamilton |
+| Sara Melody | Kathryn Walker |
+| Sara Melody | Linda Martin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,23 +303,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Mitch Erickson |
 | stage manager | John Handy |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Eugene O'Neill |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Touch of the Poet](https://en.wikipedia.org/wiki/A_Touch_of_the_Poet) (CC BY-SA).

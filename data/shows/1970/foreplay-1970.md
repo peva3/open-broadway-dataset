@@ -1,30 +1,125 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321680"
 title: "Foreplay"
 slug: "foreplay-1970"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1970-12-11"
-closing_date: "1971-01-10"
-preview_date: null
-performances: 38
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Bijou Theatre"
-  city: "New York"
-  id: "7145"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1970-12-11"
+  closing: "1971-01-10"
+counts:
+  previews: null
+  performances: 38
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Bijou Theatre"
+      city: "New York"
+      start: "1970-12-11"
+      end: "1971-01-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Sam Stoneburner"
+      person_id: "98210"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Nicholas Rock"
+      person_id: "84607"
+    - department: "design"
+      role: "scenic designer"
+      name: "Leo B Meyer"
+      person_id: "66033"
+  producers:
+    - role: "producer"
+      name: "Ltd. Sweet Alice"
+      person_id: "102439"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Foreplay"
+  url: "https://en.wikipedia.org/wiki/Foreplay"
+  pageid: 102306
+  match_score: 4
+  summary: "Foreplay is a set of \nemotionally and physically intimate acts between one or more people meant to create sexual arousal and desire for sexual activity. Although foreplay is typically understood as physical sexual activity, nonphysical activities, such as mental or verbal acts, may in some contexts be foreplay. This is typically the reason why foreplay tends to be an ambiguous term and means different things to different people. It can consist of various sexual practices such as kissing, sexual touching, removing clothes, oral sex, manual sex, sexual games, and sexual roleplay.\nIt serves as a critical phase in sexual encounters that heightens emotional intimacy and physical pleasure, making the sexual experience more fulfilling and satisfying. Foreplay has been found to be positively associated with female orgasm."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Foreplay
 
 *Original play · opened 11 December 1970 at the Bijou Theatre, New York*
+
+## Summary
+
+Foreplay is a set of 
+emotionally and physically intimate acts between one or more people meant to create sexual arousal and desire for sexual activity. Although foreplay is typically understood as physical sexual activity, nonphysical activities, such as mental or verbal acts, may in some contexts be foreplay. This is typically the reason why foreplay tends to be an ambiguous term and means different things to different people. It can consist of various sexual practices such as kissing, sexual touching, removing clothes, oral sex, manual sex, sexual games, and sexual roleplay.
+It serves as a critical phase in sexual encounters that heightens emotional intimacy and physical pleasure, making the sexual experience more fulfilling and satisfying. Foreplay has been found to be positively associated with female orgasm.
 
 ## Run
 
@@ -34,8 +129,14 @@ sources:
 | Previewed from | — |
 | Closed | 1971-01-10 |
 | Performances | 38 |
-| Theatre | Bijou Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Bijou Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +144,15 @@ sources:
 | --- | --- |
 | Performer | Sam Stoneburner |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -63,24 +172,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. Sweet Alice |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Robert Lane |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Foreplay](https://en.wikipedia.org/wiki/Foreplay) (CC BY-SA).

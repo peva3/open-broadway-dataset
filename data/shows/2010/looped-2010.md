@@ -1,30 +1,226 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-329646"
 title: "Looped"
 slug: "looped-2010"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2010-03-14"
-closing_date: "2010-04-11"
-preview_date: null
-performances: 33
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2010-03-14"
+  closing: "2010-04-11"
+counts:
+  previews: null
+  performances: 33
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "2010-03-14"
+      end: "2010-04-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Danny"
+      performer: "Brian Hutchison"
+      person_id: "12876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tallulah Bankhead"
+      performer: "Glynis Bell"
+      person_id: "41177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve"
+      performer: "Michael Mulheren"
+      person_id: "79006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danny"
+      performer: "Timothy Altmeyer"
+      person_id: "105032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tallulah Bankhead"
+      performer: "Valerie Harper"
+      person_id: "106598"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant director"
+      name: "Nick Eilerman"
+      person_id: "84662"
+    - department: "direction"
+      role: "director"
+      name: "Rob Ruggiero"
+      person_id: "93624"
+    - department: "design"
+      role: "scenic designer"
+      name: "Adrian W Jones"
+      person_id: "1180"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "wig designer"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "sound designer"
+      name: "Michael Hooker"
+      person_id: "78776"
+    - department: "design"
+      role: "costume designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+  producers:
+    - role: "producer (world premiere)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "producer"
+      name: "Lawrence S Toppall"
+      person_id: "65381"
+  crew:
+    - role: "stage manager"
+      name: "Ana M Garcia"
+      person_id: "4466"
+    - role: "production stage manager"
+      name: "Bess Marie Glorioso"
+      person_id: "10148"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2010-02-21"
+  last_week: "2010-04-11"
+  weeks: 8
+  total_gross: 1262525
+  total_attendance: 31207
+  total_performances: 33
+  average_ticket: 40.46
+  average_capacity_pct: 56.9
+  best_week: "2010-04-11"
+  best_week_gross: 184514
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2010-02-21"
+      gross: 94462
+      attendance: 2190
+      capacity_pct: 59.77
+      performances: 0
+    - week: "2010-02-28"
+      gross: 139174
+      attendance: 3499
+      capacity_pct: 47.75
+      performances: 0
+    - week: "2010-03-07"
+      gross: 167023
+      attendance: 4747
+      capacity_pct: 64.78
+      performances: 0
+    - week: "2010-03-14"
+      gross: 151549
+      attendance: 4714
+      capacity_pct: 64.33
+      performances: 1
+    - week: "2010-03-21"
+      gross: 180830
+      attendance: 3929
+      capacity_pct: 53.62
+      performances: 8
+    - week: "2010-03-28"
+      gross: 176622
+      attendance: 4059
+      capacity_pct: 55.39
+      performances: 8
+    - week: "2010-04-04"
+      gross: 168351
+      attendance: 3730
+      capacity_pct: 50.79
+      performances: 8
+    - week: "2010-04-11"
+      gross: 184514
+      attendance: 4339
+      capacity_pct: 59.08
+      performances: 8
+wikipedia:
+  title: "Looped"
+  url: "https://en.wikipedia.org/wiki/Looped"
+  pageid: 25980636
+  match_score: 9
+  summary: "Looped is a play by Matthew Lombardo about an event surrounding actress Tallulah Bankhead. It had a Broadway run in 2010, after two previous productions in 2008 and 2009, all three of them featuring Valerie Harper."
+  plot: "Based on a real event, Looped takes place in the summer of 1965, when an inebriated Tallulah Bankhead needed eight hours to redub, or \"loop\", one line of dialogue for her last movie, Die! Die! My Darling!: \"And so Patricia, as I was telling you, that deluded rector has in literal effect closed the church to me.\" Though Bankhead's outsized personality dominates the play, the sub-story involves her battle of wills with a film editor named Danny Miller, who has been selected to work that particular sound editing session."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Looped
 
 *Original play · opened 14 March 2010 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+Looped is a play by Matthew Lombardo about an event surrounding actress Tallulah Bankhead. It had a Broadway run in 2010, after two previous productions in 2008 and 2009, all three of them featuring Valerie Harper.
 
 ## Run
 
@@ -34,18 +230,34 @@ sources:
 | Previewed from | — |
 | Closed | 2010-04-11 |
 | Performances | 33 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Danny | Brian Hutchison, Timothy Altmeyer |
+| Danny | Timothy Altmeyer |
+| Danny | Brian Hutchison |
 | Steve | Michael Mulheren |
-| Tallulah Bankhead | Glynis Bell, Valerie Harper |
+| Tallulah Bankhead | Valerie Harper |
+| Tallulah Bankhead | Glynis Bell |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,6 +297,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Bess Marie Glorioso |
 | stage manager | Ana M Garcia |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -94,17 +310,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Patrick Sullivan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 8 |
+| First report | 2010-02-21 |
+| Last report | 2010-04-11 |
+| Total gross | $1,262,525 |
+| Paid attendance | 31,207 |
+| Reported performances | 33 |
+| Average ticket | $40.46 |
+| Average capacity | 56.9% |
+| Best week | 2010-04-11 · $184,514 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Based on a real event, Looped takes place in the summer of 1965, when an inebriated Tallulah Bankhead needed eight hours to redub, or "loop", one line of dialogue for her last movie, Die! Die! My Darling!: "And so Patricia, as I was telling you, that deluded rector has in literal effect closed the church to me." Though Bankhead's outsized personality dominates the play, the sub-story involves her battle of wills with a film editor named Danny Miller, who has been selected to work that particular sound editing session.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Looped](https://en.wikipedia.org/wiki/Looped) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

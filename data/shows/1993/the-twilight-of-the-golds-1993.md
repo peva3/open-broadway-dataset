@@ -1,30 +1,227 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324012"
 title: "The Twilight of the Golds"
 slug: "the-twilight-of-the-golds-1993"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1993-10-21"
-closing_date: "1993-11-14"
-preview_date: null
-performances: 29
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1993-10-21"
+  closing: "1993-11-14"
+counts:
+  previews: null
+  performances: 29
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1993-10-21"
+      end: "1993-11-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Suzanne Gold-Stein"
+      performer: "Dani Klein"
+      person_id: "20846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Gold"
+      performer: "David Groh"
+      person_id: "21799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rob Stein"
+      performer: "Dean Fortunato"
+      person_id: "22568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Suzanne Gold-Stein"
+      performer: "Jennifer Grey"
+      person_id: "54532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phyllis Gold"
+      performer: "Judith Scarpone"
+      person_id: "60735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phyllis Gold"
+      performer: "Maggie Burke"
+      person_id: "71618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rob Stein"
+      performer: "Michael Spound"
+      person_id: "79196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Gold"
+      performer: "Raphael Sbarge"
+      person_id: "91420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Gold"
+      performer: "Richard Reicheg"
+      person_id: "93079"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Arvin Brown"
+      person_id: "7444"
+    - department: "design"
+      role: "costume designer"
+      name: "Jeanne Button"
+      person_id: "53941"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Iacovelli"
+      person_id: "57778"
+    - department: "design"
+      role: "sound designer"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+  producers:
+    - role: "producer"
+      name: "Fox Theatricals"
+      person_id: "34476"
+  crew:
+    - role: "production stage manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "stage manager"
+      name: "Daniel Munson"
+      person_id: "21015"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1993-10-10"
+  last_week: "1993-11-14"
+  weeks: 6
+  total_gross: 496355
+  total_attendance: 22655
+  total_performances: 29
+  average_ticket: 21.91
+  average_capacity_pct: 63.6
+  best_week: "1993-10-17"
+  best_week_gross: 102787
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1993-10-10"
+      gross: 43948
+      attendance: 1964
+      capacity_pct: 60.92
+      performances: 0
+    - week: "1993-10-17"
+      gross: 102787
+      attendance: 4877
+      capacity_pct: 75.64
+      performances: 0
+    - week: "1993-10-24"
+      gross: 96092
+      attendance: 4408
+      capacity_pct: 68.36
+      performances: 5
+    - week: "1993-10-31"
+      gross: 71274
+      attendance: 3210
+      capacity_pct: 49.78
+      performances: 8
+    - week: "1993-11-07"
+      gross: 83760
+      attendance: 3761
+      capacity_pct: 58.33
+      performances: 8
+    - week: "1993-11-14"
+      gross: 98494
+      attendance: 4435
+      capacity_pct: 68.78
+      performances: 8
+wikipedia:
+  title: "The Twilight of the Golds"
+  url: "https://en.wikipedia.org/wiki/The_Twilight_of_the_Golds"
+  pageid: 11053771
+  match_score: 9
+  summary: "The Twilight of the Golds is a play by Jonathan Tolins and produced by Charles H. Duggan that premiered at the Pasadena Playhouse on January 17, 1993. Strong reviews propelled it to theatres across the country including a stop at The Kennedy Center. After fifteen previews, the Broadway theatre production, directed by Arvin Brown, opened on October 21, 1993 at the Booth Theatre, where it ran for 29 performances. The cast included Jennifer Grey as Suzanne, Raphael Sbarge as David, David Groh as Walter, Judith Scarpone as Phyllis and Michael Spound as Rob. The play had received strong reviews across the country but was \"largely clobbered\" when it reached Broadway.\nTolins adapted his play for a television movie, The Twilight of the Golds, with a \"completely different ending\"."
+  plot: "The controversial dramedy tackles the issue of fictional genetic testing that would determine the sexual orientation of an unborn child. When Suzanne Gold-Stein discovers her son is destined to be gay, she considers aborting the fetus, much to the dismay of her gay brother David, whose sexual orientation has never been fully accepted by his conservative family.  In the stage version, she has the abortion late in the pregnancy, resulting in her inability to bear any more children, as well as David's estrangement from the family. In the film version, Suzanne chooses to have the baby, though this leads to a break-up with her husband, who does not wish to raise a gay son."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Twilight of the Golds
 
 *Original play · opened 21 October 1993 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+The Twilight of the Golds is a play by Jonathan Tolins and produced by Charles H. Duggan that premiered at the Pasadena Playhouse on January 17, 1993. Strong reviews propelled it to theatres across the country including a stop at The Kennedy Center. After fifteen previews, the Broadway theatre production, directed by Arvin Brown, opened on October 21, 1993 at the Booth Theatre, where it ran for 29 performances. The cast included Jennifer Grey as Suzanne, Raphael Sbarge as David, David Groh as Walter, Judith Scarpone as Phyllis and Michael Spound as Rob. The play had received strong reviews across the country but was "largely clobbered" when it reached Broadway.
+Tolins adapted his play for a television movie, The Twilight of the Golds, with a "completely different ending".
 
 ## Run
 
@@ -34,20 +231,38 @@ sources:
 | Previewed from | — |
 | Closed | 1993-11-14 |
 | Performances | 29 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | David Gold | Raphael Sbarge |
-| Phyllis Gold | Judith Scarpone, Maggie Burke |
-| Rob Stein | Dean Fortunato, Michael Spound |
-| Suzanne Gold-Stein | Dani Klein, Jennifer Grey |
-| Walter Gold | David Groh, Richard Reicheg |
+| Phyllis Gold | Judith Scarpone |
+| Phyllis Gold | Maggie Burke |
+| Rob Stein | Dean Fortunato |
+| Rob Stein | Michael Spound |
+| Suzanne Gold-Stein | Dani Klein |
+| Suzanne Gold-Stein | Jennifer Grey |
+| Walter Gold | David Groh |
+| Walter Gold | Richard Reicheg |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,6 +298,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Arthur Gaffin |
 | stage manager | Daniel Munson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -92,17 +311,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Thomas Ware |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 6 |
+| First report | 1993-10-10 |
+| Last report | 1993-11-14 |
+| Total gross | $496,355 |
+| Paid attendance | 22,655 |
+| Reported performances | 29 |
+| Average ticket | $21.91 |
+| Average capacity | 63.6% |
+| Best week | 1993-10-17 · $102,787 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The controversial dramedy tackles the issue of fictional genetic testing that would determine the sexual orientation of an unborn child. When Suzanne Gold-Stein discovers her son is destined to be gay, she considers aborting the fetus, much to the dismay of her gay brother David, whose sexual orientation has never been fully accepted by his conservative family.  In the stage version, she has the abortion late in the pregnancy, resulting in her inability to bear any more children, as well as David's estrangement from the family. In the film version, Suzanne chooses to have the baby, though this leads to a break-up with her husband, who does not wish to raise a gay son.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Twilight of the Golds](https://en.wikipedia.org/wiki/The_Twilight_of_the_Golds) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

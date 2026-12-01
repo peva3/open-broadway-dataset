@@ -1,25 +1,219 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317508"
 title: "Katerina"
 slug: "katerina-1929"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1929-02-25"
-closing_date: null
-preview_date: null
-performances: 19
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Civic Repertory Theatre"
-  city: "New York"
-  id: "7091"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-02-25"
+  closing: null
+counts:
+  previews: null
+  performances: 19
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Civic Repertory Theatre"
+      city: "New York"
+      start: "1929-02-25"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Nurse"
+      performer: "Agnes McCarthy"
+      person_id: "1349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katerina Ivanovna"
+      performer: "Alla Nazimova"
+      person_id: "3641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tatyana Andreyevna"
+      performer: "Alma Kruger"
+      person_id: "3942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Koromisslov"
+      performer: "Donald Cameron"
+      person_id: "24197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governess"
+      performer: "Frances Williams"
+      person_id: "34878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Francoise Du Moulin"
+      person_id: "35150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zhura"
+      performer: "Glesca Marshall"
+      person_id: "41012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacob Teplovsky"
+      performer: "Harold Moulton"
+      person_id: "43381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ludwig"
+      performer: "J Blake Scott"
+      person_id: "49286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Toropets"
+      performer: "J Edward Bromberg"
+      person_id: "49387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fomin"
+      performer: "John Eldredge"
+      person_id: "57378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vera Ignatyevna"
+      performer: "Leona Roberts"
+      person_id: "66327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Maid"
+      performer: "Paula Miller"
+      person_id: "88162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liza"
+      performer: "Ria Mooney"
+      person_id: "92401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arcady Mentikov"
+      performer: "Robert H Gordon"
+      person_id: "94187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alexey"
+      performer: "Robert Ross"
+      person_id: "94755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Stibelev"
+      performer: "Walter Beck"
+      person_id: "108930"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Eva Le Gallienne"
+      person_id: "32623"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Katerina
@@ -34,8 +228,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 19 |
-| Theatre | Civic Repertory Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Civic Repertory Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,7 +259,15 @@ sources:
 | Vera Ignatyevna | Leona Roberts |
 | Zhura | Glesca Marshall |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -67,11 +275,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Eva Le Gallienne |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -79,19 +299,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Leonid Andreyev |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

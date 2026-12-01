@@ -1,30 +1,412 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-329807"
 title: "Bloody Bloody Andrew Jackson"
 slug: "bloody-bloody-andrew-jackson-2010"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2010-10-13"
-closing_date: "2011-01-02"
-preview_date: null
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Bernard B. Jacobs Theatre"
-  city: "New York"
-  id: "5934"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2010-10-13"
+  closing: "2011-01-02"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Bernard B. Jacobs Theatre"
+      city: "New York"
+      start: "2010-10-13"
+      end: "2011-01-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lyncoya"
+      performer: "Aiden Eyrick"
+      person_id: "1441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Monroe"
+      performer: "Ben Steinfeld"
+      person_id: "9309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew Jackson"
+      performer: "Benjamin Walker"
+      person_id: "9456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Black Fox"
+      performer: "Bryce Pinkham"
+      person_id: "13335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lyncoya"
+      performer: "Cameron Ocasio"
+      person_id: "14051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew Sr."
+      performer: "Darren Goldstein"
+      person_id: "21324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eli James"
+      person_id: "29298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Naomi"
+      performer: "Emily Young"
+      person_id: "30812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Erin Felgar"
+      person_id: "31376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Red Eagle"
+      performer: "Greg Hildreth"
+      person_id: "41885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Heath Calvert"
+      person_id: "44839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen"
+      performer: "James Barry"
+      person_id: "51204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cobbler"
+      performer: "Jeff Hiller"
+      person_id: "54184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joe Jung"
+      person_id: "56358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Erica"
+      performer: "Kate Cullen Roberts"
+      person_id: "62014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Storyteller"
+      performer: "Kristine Nielsen"
+      person_id: "64183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keokuk"
+      performer: "Lucas Near Verbrugghe"
+      person_id: "69743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florida Woman"
+      performer: "Maria Elena Ramirez"
+      person_id: "73082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Maria Christina Oliveras"
+      person_id: "73171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman"
+      performer: "Nadia Quinn"
+      person_id: "83298"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Justin Levine"
+      person_id: "61580"
+    - department: "music"
+      role: "composer"
+      name: "Michael Friedman"
+      person_id: "78676"
+    - department: "direction"
+      role: "director"
+      name: "Alex Timbers"
+      person_id: "2555"
+    - department: "direction"
+      role: "assistant director"
+      name: "Andrew Scoville"
+      person_id: "4796"
+    - department: "direction"
+      role: "choreographer"
+      name: "Danny Mefford"
+      person_id: "21194"
+    - department: "direction"
+      role: "fight director"
+      name: "Jacob Grigolia Rosenbaum"
+      person_id: "50872"
+    - department: "design"
+      role: "sound designer"
+      name: "Bart Fasbender"
+      person_id: "8616"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Carl Faber"
+      person_id: "14269"
+    - department: "design"
+      role: "associate sound designer"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "scenic designer"
+      name: "Donyale Werle"
+      person_id: "24510"
+    - department: "design"
+      role: "costume designer"
+      name: "Emily Rebholz"
+      person_id: "30770"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Greg Bloxham"
+      person_id: "41876"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Jon Collins"
+      person_id: "59017"
+    - department: "design"
+      role: "lighting designer"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Sarah Laux"
+      person_id: "98756"
+  producers:
+    - role: "producer (original)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "executive producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "associate producer"
+      name: "SD Wagner"
+      person_id: "97695"
+  crew:
+    - role: "assistant stage manager"
+      name: "Alaina Taylor"
+      person_id: "1735"
+    - role: "production stage manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "stage manager"
+      name: "Jamie Greathouse"
+      person_id: "52342"
+  orchestra:
+    - instrument: "bass"
+      performer: "Charlie Rosen"
+      person_id: "17233"
+      chair: null
+    - instrument: "drums"
+      performer: "Kevin Garcia"
+      person_id: "63638"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2010-09-26"
+  last_week: "2011-01-02"
+  weeks: 15
+  total_gross: 5629559
+  total_attendance: 91636
+  total_performances: 94
+  average_ticket: 61.43
+  average_capacity_pct: 73.9
+  best_week: "2011-01-02"
+  best_week_gross: 697839
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2010-09-26"
+      gross: 281383
+      attendance: 5809
+      capacity_pct: 67.36
+      performances: 0
+    - week: "2010-10-03"
+      gross: 284719
+      attendance: 6843
+      capacity_pct: 83.05
+      performances: 0
+    - week: "2010-10-10"
+      gross: 290378
+      attendance: 6891
+      capacity_pct: 83.63
+      performances: 0
+    - week: "2010-10-17"
+      gross: 290198
+      attendance: 6545
+      capacity_pct: 79.43
+      performances: 6
+    - week: "2010-10-24"
+      gross: 388676
+      attendance: 5852
+      capacity_pct: 71.02
+      performances: 8
+    - week: "2010-10-31"
+      gross: 313668
+      attendance: 5075
+      capacity_pct: 61.59
+      performances: 8
+    - week: "2010-11-07"
+      gross: 335276
+      attendance: 5658
+      capacity_pct: 68.67
+      performances: 8
+    - week: "2010-11-14"
+      gross: 358813
+      attendance: 5912
+      capacity_pct: 71.75
+      performances: 8
+    - week: "2010-11-21"
+      gross: 342435
+      attendance: 5578
+      capacity_pct: 67.69
+      performances: 8
+    - week: "2010-11-28"
+      gross: 442113
+      attendance: 5332
+      capacity_pct: 64.71
+      performances: 8
+    - week: "2010-12-05"
+      gross: 315796
+      attendance: 4845
+      capacity_pct: 58.8
+      performances: 8
+    - week: "2010-12-12"
+      gross: 367783
+      attendance: 5543
+      capacity_pct: 67.27
+      performances: 8
+    - week: "2010-12-19"
+      gross: 419303
+      attendance: 6561
+      capacity_pct: 79.62
+      performances: 8
+    - week: "2010-12-26"
+      gross: 501179
+      attendance: 6955
+      capacity_pct: 84.41
+      performances: 8
+    - week: "2011-01-02"
+      gross: 697839
+      attendance: 8237
+      capacity_pct: 99.96
+      performances: 8
+wikipedia:
+  title: "Bloody Bloody Andrew Jackson"
+  url: "https://en.wikipedia.org/wiki/Bloody_Bloody_Andrew_Jackson"
+  pageid: 14139934
+  match_score: 4
+  summary: "Bloody Bloody Andrew Jackson is a satirical historical rock musical with music and lyrics written by Michael Friedman and a book written by its director Alex Timbers.\nThe show is about the founding of the Democratic Party. It redefines Andrew Jackson, America's seventh President, as an emo rock star and focuses on populism, the Indian Removal Act, and his relationship with his wife Rachel."
+  plot: "The show opens when the cast, dressed as 19th-century American cowboys and prostitutes, take the stage.  They are led by Andrew Jackson.  They sing about their eagerness to strip the English, Spanish, French, and, most importantly, the Native Americans, of their land in North America, and their desire to bring political power back to the public and away from the elite (\"Populism, Yea Yea\"). This section also introduces the Storyteller, a historian who tells the audience what his legacy was after certain notable events.\nJackson's childhood is shown in the Tennessee hills during the late 18th century.   His family and the local shoe cobbler die of cholera and an Indian attack.  This leads him to join the military, where he is imprisoned by the British.  Jackson begins to express his disdain for the U.S. government's lack of involvement with the people of the frontier and how he wishes someone would stand up to them (\"I'm Not That Guy\").\nJackson is then shown as a young adult, regaling local tavern goers with his short meeting with George Washington.  He is interrupted and attacked by several Spaniards.  Jackson defeats them, but is injured in the process.  A woman named Rachel helps him to recover from his injuries.  They bond over a shared habit of self-harm, playing on emo music's frequent glorification of pain, and reference Illness as Metaphor by Susan Sontag as a way to ground their fantasies. Jackson and Rachel eventually marry, though Rachel is not yet divorced from her current husband (\"Illness as a Metaphor\").  At the end of the song, news comes that British, Indian, and Spanish forces are making advances into American territory.  Meanwhile, the U.S. government continues to do nothing to stop the attacks. Jackson realizes that if he wants this cycle to end, he must change things himself and takes a stand, shooting the Storyteller in the neck and saying that he'll take it from there (\"I'm So That Guy\").\nJackson organizes a militia to drive Indian nations out of the Southeast (\"Ten Little Indians\"). In the aftermath of a battle, he adopts a young Native American child called Lyncoya.  John Quincy Adams, Henry Clay, John Calhoun, and Martin Van Buren are introduced as they express their concern over Jackson's unauthorized territorial expansion. Jackson rebuffs their pleas, explaining how he has driven out the French and the Spanish, while acquiring more land than Thomas Jefferson.\nThe Battle of New Orleans transforms Jackson into a national hero. He becomes Governor of Florida and decides to run for United States President in 1824. Although he receives the most popular and Electoral votes, he does not have a majority, leading to a loss in the subsequent contingent election in the House of Representatives. (\"The Corrupt Bargain\"). Jackson spends the four years after the election at his home, The Hermitage.  He returns from political exile and forms the Democratic Party.  During the presidential election of 1828, Andrew Jackson becomes a surprise candidate and mocks the others for not being able to handle the pressure of politics (\"Rock Star\"). However, his campaign is grueling both publicly and personally to Jackson and his family.  Rachel dislikes not having a private life, feels as though she has been making more compromises in their relationship than he has, and questions Andrew's devotion to her versus the American People (\"The Great Compromise\").\nDays before the election, a Senate panel led by Clay investigates Jackson's past wrongdoings and slings accusations, including accusing Rachel of bigamy.  Jackson wins the election despite this and becomes the 7th President of the United States.  However, the accusation of his rivals, along with the stress of the election, leads to Rachel dying of grief.  He vows to use both his presidency and his wife's death as a mandate to \"take this country back\" (\"Public Life\").\nOnce in office, Jackson is faced with a plethora of problems, ranging from the National Bank to questions …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Bloody Bloody Andrew Jackson
 
 *Original musical · opened 13 October 2010 at the Bernard B. Jacobs Theatre, New York*
+
+## Summary
+
+Bloody Bloody Andrew Jackson is a satirical historical rock musical with music and lyrics written by Michael Friedman and a book written by its director Alex Timbers.
+The show is about the founding of the Democratic Party. It redefines Andrew Jackson, America's seventh President, as an emo rock star and focuses on populism, the Indian Removal Act, and his relationship with his wife Rachel.
 
 ## Run
 
@@ -34,8 +416,14 @@ sources:
 | Previewed from | — |
 | Closed | 2011-01-02 |
 | Performances | unknown |
-| Theatre | Bernard B. Jacobs Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Bernard B. Jacobs Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,14 +438,23 @@ sources:
 | Florida Woman | Maria Elena Ramirez |
 | James Monroe | Ben Steinfeld |
 | Keokuk | Lucas Near Verbrugghe |
-| Lyncoya | Aiden Eyrick, Cameron Ocasio |
+| Lyncoya | Cameron Ocasio |
+| Lyncoya | Aiden Eyrick |
 | Naomi | Emily Young |
-| Performer | Eli James, Erin Felgar, Heath Calvert, Joe Jung, Maria Christina Oliveras |
+| Performer | Eli James |
+| Performer | Erin Felgar |
+| Performer | Heath Calvert |
+| Performer | Joe Jung |
+| Performer | Maria Christina Oliveras |
 | Red Eagle | Greg Hildreth |
 | The Storyteller | Kristine Nielsen |
 | Woman | Nadia Quinn |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -132,17 +529,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 15 |
+| First report | 2010-09-26 |
+| Last report | 2011-01-02 |
+| Total gross | $5,629,559 |
+| Paid attendance | 91,636 |
+| Reported performances | 94 |
+| Average ticket | $61.43 |
+| Average capacity | 73.9% |
+| Best week | 2011-01-02 · $697,839 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The show opens when the cast, dressed as 19th-century American cowboys and prostitutes, take the stage.  They are led by Andrew Jackson.  They sing about their eagerness to strip the English, Spanish, French, and, most importantly, the Native Americans, of their land in North America, and their desire to bring political power back to the public and away from the elite ("Populism, Yea Yea"). This section also introduces the Storyteller, a historian who tells the audience what his legacy was after certain notable events.
+Jackson's childhood is shown in the Tennessee hills during the late 18th century.   His family and the local shoe cobbler die of cholera and an Indian attack.  This leads him to join the military, where he is imprisoned by the British.  Jackson begins to express his disdain for the U.S. government's lack of involvement with the people of the frontier and how he wishes someone would stand up to them ("I'm Not That Guy").
+Jackson is then shown as a young adult, regaling local tavern goers with his short meeting with George Washington.  He is interrupted and attacked by several Spaniards.  Jackson defeats them, but is injured in the process.  A woman named Rachel helps him to recover from his injuries.  They bond over a shared habit of self-harm, playing on emo music's frequent glorification of pain, and reference Illness as Metaphor by Susan Sontag as a way to ground their fantasies. Jackson and Rachel eventually marry, though Rachel is not yet divorced from her current husband ("Illness as a Metaphor").  At the end of the song, news comes that British, Indian, and Spanish forces are making advances into American territory.  Meanwhile, the U.S. government continues to do nothing to stop the attacks. Jackson realizes that if he wants this cycle to end, he must change things himself and takes a stand, shooting the Storyteller in the neck and saying that he'll take it from there ("I'm So That Guy").
+Jackson organizes a militia to drive Indian nations out of the Southeast ("Ten Little Indians"). In the aftermath of a battle, he adopts a young Native American child called Lyncoya.  John Quincy Adams, Henry Clay, John Calhoun, and Martin Van Buren are introduced as they express their concern over Jackson's unauthorized territorial expansion. Jackson rebuffs their pleas, explaining how he has driven out the French and the Spanish, while acquiring more land than Thomas Jefferson.
+The Battle of New Orleans transforms Jackson into a national hero. He becomes Governor of Florida and decides to run for United States President in 1824. Although he receives the most popular and Electoral votes, he does not have a majority, leading to a loss in the subsequent contingent election in the House of Representatives. ("The Corrupt Bargain"). Jackson spends the four years after the election at his home, The Hermitage.  He returns from political exile and forms the Democratic Party.  During the presidential election of 1828, Andrew Jackson becomes a surprise candidate and mocks the others for not being able to handle the pressure of politics ("Rock Star"). However, his campaign is grueling both publicly and personally to Jackson and his family.  Rachel dislikes not having a private life, feels as though she has been making more compromises in their relationship than he has, and questions Andrew's devotion to her versus the American People ("The Great Compromise").
+Days before the election, a Senate panel led by Clay investigates Jackson's past wrongdoings and slings accusations, including accusing Rachel of bigamy.  Jackson wins the election despite this and becomes the 7th President of the United States.  However, the accusation of his rivals, along with the stress of the election, leads to Rachel dying of grief.  He vows to use both his presidency and his wife's death as a mandate to "take this country back" ("Public Life").
+Once in office, Jackson is faced with a plethora of problems, ranging from the National Bank to questions …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Bloody Bloody Andrew Jackson](https://en.wikipedia.org/wiki/Bloody_Bloody_Andrew_Jackson) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

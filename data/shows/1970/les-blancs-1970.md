@@ -1,30 +1,281 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321677"
 title: "Les Blancs"
 slug: "les-blancs-1970"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1970-11-16"
-closing_date: "1970-12-19"
-preview_date: null
-performances: 40
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1970-11-16"
+  closing: "1970-12-19"
+counts:
+  previews: null
+  performances: 40
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "1970-11-16"
+      end: "1970-12-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Drummers"
+      performer: "Butch Jackson"
+      person_id: "13605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Morris"
+      performer: "Cameron Mitchell"
+      person_id: "14050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third African"
+      performer: "Charles Briggs"
+      person_id: "16006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Warrior"
+      performer: "Charles Moore"
+      person_id: "16759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drummers"
+      performer: "Charles Payne"
+      person_id: "16826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "Clebert Ford"
+      person_id: "18946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First African"
+      performer: "Dennis Tate"
+      person_id: "23086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abioseh Matoseh"
+      performer: "Earle Hyman"
+      person_id: "26475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Soldier"
+      performer: "Garry Mitchell"
+      person_id: "37656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second African"
+      performer: "George Fairley"
+      person_id: "38703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "African Child"
+      performer: "Gregory Beyer"
+      person_id: "41949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Soldier"
+      performer: "Gwyllum Evans"
+      person_id: "42466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eric"
+      performer: "Harold Scott"
+      person_id: "43423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Willy Dekoven"
+      performer: "Humbert Allen Astredo"
+      person_id: "47790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tshembe Matoseh"
+      performer: "James Earl Jones"
+      person_id: "51464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Witch Doctor"
+      performer: "Joan Derby"
+      person_id: "55883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drummers"
+      performer: "Ladji Camara"
+      person_id: "64496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Neilsen"
+      performer: "Lili Darvas"
+      person_id: "67220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Marta Gotterling"
+      performer: "Marie Andrews"
+      person_id: "73312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major George Rice"
+      performer: "Ralph Purdom"
+      person_id: "91151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third African"
+      performer: "William Ware"
+      person_id: "111680"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "\"i\" John Berry"
+      person_id: "56898"
+    - department: "design"
+      role: "sound designer"
+      name: "Jack Shearing"
+      person_id: "50650"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "lighting designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "scenic designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+  producers:
+    - role: "producer"
+      name: "Konrad Matthaei"
+      person_id: "64098"
+  crew:
+    - role: "stage manager"
+      name: "Charles Briggs"
+      person_id: "16006"
+    - role: "production stage manager"
+      name: "Martin Gold"
+      person_id: "75259"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Les Blancs"
+  url: "https://en.wikipedia.org/wiki/Les_Blancs"
+  pageid: 37442484
+  match_score: 9
+  summary: "Les Blancs (\"The Whites\") is an English-language play by American playwright Lorraine Hansberry. It debuted on Broadway on November 15, 1970 and ran until December 19, 1970. The play was Lorraine Hansberry’s final work and she considered it her most important, as it depicts the plights of colonialism in the late 19th and early 20th centuries. It is her only play that takes place in Africa, and it uses both dance and music as signifiers of black and African cultures, a concept called the Black Aesthetic.\nThe play is about the experience of settlers, natives, and an American journalist in an unnamed African country in the waning days of colonial control.\nThe title is an echo reference to Jean Genet's 1959 play Les Negres (The Blacks), which Hansberry saw, and critically reviewed, during its 1960 U.S. premiere run."
+  plot: "A white American journalist, Charlie Morris, arrives at the mission – a remote and very rustic Protestant medical missionary outpost in Africa. He meets the idealistic and slightly naive young Dr. Marta Gotterling and the cynical much older Dr. Willy DeKoven. He also meets a wise and kindly old now-blind Norwegian woman, Madame Neilsen, the wife of Reverend Torvald Neilsen, who is currently away performing baptisms and a funeral across the river. The Neilsens have been at the mission for 40 years, and Madame Neilsen knows and loves the Africans and understands their traditions – but tells Charlie that for many years now \"the trouble\" has distanced the Africans from the Neilsens.\nMajor George Rice appears, dragging a young African man by a noose a young African man and possible terrorist he refers to as \"it\", and informs Charlie of the ongoing conflict between the Colonial Reserve and terrorist members of the African resistance. After leaving the mission, the Major shoots the young man off-stage. Charlie and Dr. DeKoven discuss Amos Kumalo, the leader of the non-violent independence movement, who has been in Europe negotiating and has returned to the country.\nTshembe Matoseh, a former villager who has become a world-travelled businessman with a white wife and biracial son, returns from his home in London to the village only one day too late to see his dying father, Old Abioseh. Tshembe tells his much younger, biracial half-brother Eric, whom he hasn't seen in seven years, of his family in England, and they discuss the struggle for independence. Their oldest brother Abioseh Matoseh returns to the village from a Catholic educational institution, St Cyprian's, wearing clerical garb, and reveals that he is in the process of being ordained as a priest. Tshembe rejects Abioseh's capitulation to Roman Catholicism, and Abioseh rejects the traditional African funeral ceremony being held for their father, creating a conflict of cultures between the two brothers.\nCharlie is attempting to convince Dr. Gotterling to join him for a walk when Major Rice arrives and tells them of a peaceful white family nearby that has just been murdered by terrorists. Tshembe arrives to renew his friendship with Madame Neilsen, but Major Rice calls him a \"kaffir\" before he identifies himself, and afterwards searches him for the tattoo sign of the terrorist group. He continues to belittle Tshembe, calling him \"boy\", and asking him why \"you educated chaps\" don't \"talk sense\" to the terrorists.\nIn a conversation full of tension, Charlie expresses to Tshembe a desire to transcend ingrained race relations and to deeply understand and possibly publicize the Africans and their struggle, but Tshembe points up Charlie's unspoken paternalism, his unconscious internalized superiority, and his and other whites' need to find salvation or fulfillment at Africa's expense.\nTshembe confronts his confused, directionless, and misguided biracial teenage half-brother Eric about wearing makeup given to him by Dr. DeKoven and \"turning into a white woman\", and about his excessive drinking. Tshembe wants to take Eric to live with him in London, but Abioseh wants him to go to the boarding school at St Cyprian's.\nTshembe learns that Peter (who goes by his birth name Ntali in the village), the African longtime head servant at the medical mission, is part of the terrorist group. He also learns that his own father, the now-deceased Old Abioseh, had started the resistance movement several years previously. Peter, along with a militant villager named Ngago, try to recruit Tshembe to the terrorist group, but he tells Peter that Kumalo has returned to the country for negotiations and that he will go to Kumalo and deliver the people's messages to him, instead. Peter believes that strategy to be ineffectual and says the terrorists are determined to rule by whatever means necessary. Tshembe is distraught and reminds himself, \"I have renounced all spears!\"\n\nCharlie questions Dr. Gotterling about …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Les Blancs
 
 *Original play · opened 16 November 1970 at the Longacre Theatre, New York*
+
+## Summary
+
+Les Blancs ("The Whites") is an English-language play by American playwright Lorraine Hansberry. It debuted on Broadway on November 15, 1970 and ran until December 19, 1970. The play was Lorraine Hansberry’s final work and she considered it her most important, as it depicts the plights of colonialism in the late 19th and early 20th centuries. It is her only play that takes place in Africa, and it uses both dance and music as signifiers of black and African cultures, a concept called the Black Aesthetic.
+The play is about the experience of settlers, natives, and an American journalist in an unnamed African country in the waning days of colonial control.
+The title is an echo reference to Jean Genet's 1959 play Les Negres (The Blacks), which Hansberry saw, and critically reviewed, during its 1960 U.S. premiere run.
 
 ## Run
 
@@ -34,8 +285,14 @@ sources:
 | Previewed from | — |
 | Closed | 1970-12-19 |
 | Performances | 40 |
-| Theatre | Longacre Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +303,9 @@ sources:
 | Charlie Morris | Cameron Mitchell |
 | Dr. Marta Gotterling | Marie Andrews |
 | Dr. Willy Dekoven | Humbert Allen Astredo |
-| Drummers | Butch Jackson, Charles Payne, Ladji Camara |
+| Drummers | Butch Jackson |
+| Drummers | Charles Payne |
+| Drummers | Ladji Camara |
 | Eric | Harold Scott |
 | First African | Dennis Tate |
 | First Soldier | Garry Mitchell |
@@ -55,12 +314,21 @@ sources:
 | Peter | Clebert Ford |
 | Second African | George Fairley |
 | Second Soldier | Gwyllum Evans |
-| Third African | Charles Briggs, William Ware |
+| Third African | William Ware |
+| Third African | Charles Briggs |
 | Tshembe Matoseh | James Earl Jones |
 | Warrior | Charles Moore |
 | Witch Doctor | Joan Derby |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -93,6 +361,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Martin Gold |
 | stage manager | Charles Briggs |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -100,17 +372,42 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Lorraine Hansberry |
 | staff associate | Stephanie Bass |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A white American journalist, Charlie Morris, arrives at the mission – a remote and very rustic Protestant medical missionary outpost in Africa. He meets the idealistic and slightly naive young Dr. Marta Gotterling and the cynical much older Dr. Willy DeKoven. He also meets a wise and kindly old now-blind Norwegian woman, Madame Neilsen, the wife of Reverend Torvald Neilsen, who is currently away performing baptisms and a funeral across the river. The Neilsens have been at the mission for 40 years, and Madame Neilsen knows and loves the Africans and understands their traditions – but tells Charlie that for many years now "the trouble" has distanced the Africans from the Neilsens.
+Major George Rice appears, dragging a young African man by a noose a young African man and possible terrorist he refers to as "it", and informs Charlie of the ongoing conflict between the Colonial Reserve and terrorist members of the African resistance. After leaving the mission, the Major shoots the young man off-stage. Charlie and Dr. DeKoven discuss Amos Kumalo, the leader of the non-violent independence movement, who has been in Europe negotiating and has returned to the country.
+Tshembe Matoseh, a former villager who has become a world-travelled businessman with a white wife and biracial son, returns from his home in London to the village only one day too late to see his dying father, Old Abioseh. Tshembe tells his much younger, biracial half-brother Eric, whom he hasn't seen in seven years, of his family in England, and they discuss the struggle for independence. Their oldest brother Abioseh Matoseh returns to the village from a Catholic educational institution, St Cyprian's, wearing clerical garb, and reveals that he is in the process of being ordained as a priest. Tshembe rejects Abioseh's capitulation to Roman Catholicism, and Abioseh rejects the traditional African funeral ceremony being held for their father, creating a conflict of cultures between the two brothers.
+Charlie is attempting to convince Dr. Gotterling to join him for a walk when Major Rice arrives and tells them of a peaceful white family nearby that has just been murdered by terrorists. Tshembe arrives to renew his friendship with Madame Neilsen, but Major Rice calls him a "kaffir" before he identifies himself, and afterwards searches him for the tattoo sign of the terrorist group. He continues to belittle Tshembe, calling him "boy", and asking him why "you educated chaps" don't "talk sense" to the terrorists.
+In a conversation full of tension, Charlie expresses to Tshembe a desire to transcend ingrained race relations and to deeply understand and possibly publicize the Africans and their struggle, but Tshembe points up Charlie's unspoken paternalism, his unconscious internalized superiority, and his and other whites' need to find salvation or fulfillment at Africa's expense.
+Tshembe confronts his confused, directionless, and misguided biracial teenage half-brother Eric about wearing makeup given to him by Dr. DeKoven and "turning into a white woman", and about his excessive drinking. Tshembe wants to take Eric to live with him in London, but Abioseh wants him to go to the boarding school at St Cyprian's.
+Tshembe learns that Peter (who goes by his birth name Ntali in the village), the African longtime head servant at the medical mission, is part of the terrorist group. He also learns that his own father, the now-deceased Old Abioseh, had started the resistance movement several years previously. Peter, along with a militant villager named Ngago, try to recruit Tshembe to the terrorist group, but he tells Peter that Kumalo has returned to the country for negotiations and that he will go to Kumalo and deliver the people's messages to him, instead. Peter believes that strategy to be ineffectual and says the terrorists are determined to rule by whatever means necessary. Tshembe is distraught and reminds himself, "I have renounced all spears!"
+
+Charlie questions Dr. Gotterling about …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Les Blancs](https://en.wikipedia.org/wiki/Les_Blancs) (CC BY-SA).

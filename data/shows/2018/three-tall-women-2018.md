@@ -1,30 +1,265 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-332100"
 title: "Three Tall Women"
 slug: "three-tall-women-2018"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2018-03-29"
-closing_date: "2018-06-24"
-preview_date: "2018-03-01"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2018-03-01"
+  opening: "2018-03-29"
+  closing: "2018-06-24"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "2018-03-29"
+      end: "2018-06-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "C"
+      performer: "Alison Pill"
+      person_id: "3603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "C"
+      performer: "Bronte England Nelson"
+      person_id: "13060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A"
+      performer: "Glenda Jackson"
+      person_id: "40943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "B"
+      performer: "Laurie Metcalf"
+      person_id: "65196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "B"
+      performer: "Mary Gordon Murray"
+      person_id: "75813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A"
+      performer: "Maureen Anderman"
+      person_id: "77056"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "hair & makeup designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "sound designer"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "scenic designer"
+      name: "Miriam Buether"
+      person_id: "80375"
+  producers:
+    - role: "associate producer"
+      name: "Jillian Robbins"
+      person_id: "55428"
+    - role: "producer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - role: "executive producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2018-03-04"
+  last_week: "2018-06-24"
+  weeks: 17
+  total_gross: 13906146
+  total_attendance: 102982
+  total_performances: 102
+  average_ticket: 135.03
+  average_capacity_pct: 98.9
+  best_week: "2018-06-24"
+  best_week_gross: 1275918
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2018-03-04"
+      gross: 283296
+      attendance: 2889
+      capacity_pct: 91.77
+      performances: 0
+    - week: "2018-03-11"
+      gross: 497065
+      attendance: 5179
+      capacity_pct: 94.01
+      performances: 0
+    - week: "2018-03-18"
+      gross: 622411
+      attendance: 6242
+      capacity_pct: 99.14
+      performances: 0
+    - week: "2018-03-25"
+      gross: 601577
+      attendance: 6033
+      capacity_pct: 95.82
+      performances: 0
+    - week: "2018-04-01"
+      gross: 599626
+      attendance: 6296
+      capacity_pct: 100.0
+      performances: 5
+    - week: "2018-04-08"
+      gross: 779655
+      attendance: 6296
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2018-04-15"
+      gross: 812600
+      attendance: 6296
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2018-04-22"
+      gross: 853774
+      attendance: 6296
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2018-04-29"
+      gross: 871551
+      attendance: 6296
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2018-05-06"
+      gross: 908888
+      attendance: 6296
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2018-05-13"
+      gross: 923374
+      attendance: 6296
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2018-05-20"
+      gross: 908568
+      attendance: 6296
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2018-05-27"
+      gross: 940362
+      attendance: 6296
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2018-06-03"
+      gross: 955304
+      attendance: 6298
+      capacity_pct: 100.03
+      performances: 8
+    - week: "2018-06-10"
+      gross: 994258
+      attendance: 6296
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2018-06-17"
+      gross: 1077919
+      attendance: 6298
+      capacity_pct: 100.03
+      performances: 8
+    - week: "2018-06-24"
+      gross: 1275918
+      attendance: 7083
+      capacity_pct: 100.0
+      performances: 9
+wikipedia:
+  title: "Three Tall Women"
+  url: "https://en.wikipedia.org/wiki/Three_Tall_Women"
+  pageid: 1612492
+  match_score: 9
+  summary: "Three Tall Women is a two-act play by Edward Albee that premiered at Vienna's English Theatre in 1991. The three unnamed women, one in her 90s, one in her 50s, and one in her 20s, are referred to in the script as A, B, and C. The character of A, the oldest woman, is based in part on Albee's mother. In the first act, B is the caretaker and C is the lawyer for A, while in the second act they become personifications of A from earlier in her life.\nAn off-Broadway production of Three Tall Women in 1994 won numerous awards, including the Pulitzer Prize for Drama, Albee's third Pulitzer. Critics widely considered the play a return to form for Albee, after a string of critically derided plays in the 1980s. Three Tall Women premiered on Broadway in 2018, again earning significant acclaim, including star Glenda Jackson winning the Tony Award for Best Actress."
+  plot: "The play opens with the three major characters together in A's bedroom. Throughout the scene, A does most of the talking, frequently reminiscing and telling stories about her life. B humors her, while helping her do everyday things that have become difficult to do alone (sitting down, going to the bathroom, getting into bed). C, while getting a rare word in edgewise about the duties she is there to accomplish, is most often deterred by A's slipping into long-winded storytelling. C often challenges A's contradictory and nonsensical statements, but she is discouraged by B, who is clearly used to A and her habits. Act 1 ends when A, in the middle of one of her stories, has a stroke.\n\nThe play picks up with a mannequin of A lying in a bed. A, B, and C are no longer the separate entities of Act 1, but represent A at different times in her life (their ages corresponding to those of A, B, and C in Act 1). Since A, B, and C in this act are all very coherent (unlike the senile A of Act 1), the audience gets a much clearer insight into the woman's past.\nAt one point, the son comes in to sit by the mannequin. A and B (who are invisible to him) are not happy to see him, because of the rift between them. C (also unseen by the son) is none the wiser, because she is from a period in the woman's life before her marriage. He says nothing throughout, and leaves before the end of the play.\nThe play ends with A, B, and C debating about the happiest moment in their life. A has the last word, saying, \"That's the happiest moment. When it's all done. When we stop. When we can stop.\""
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Three Tall Women
 
 *Original play · opened 29 March 2018 at the John Golden Theatre, New York*
+
+## Summary
+
+Three Tall Women is a two-act play by Edward Albee that premiered at Vienna's English Theatre in 1991. The three unnamed women, one in her 90s, one in her 50s, and one in her 20s, are referred to in the script as A, B, and C. The character of A, the oldest woman, is based in part on Albee's mother. In the first act, B is the caretaker and C is the lawyer for A, while in the second act they become personifications of A from earlier in her life.
+An off-Broadway production of Three Tall Women in 1994 won numerous awards, including the Pulitzer Prize for Drama, Albee's third Pulitzer. Critics widely considered the play a return to form for Albee, after a string of critically derided plays in the 1980s. Three Tall Women premiered on Broadway in 2018, again earning significant acclaim, including star Glenda Jackson winning the Tony Award for Best Actress.
 
 ## Run
 
@@ -34,18 +269,35 @@ sources:
 | Previewed from | 2018-03-01 |
 | Closed | 2018-06-24 |
 | Performances | unknown |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| A | Glenda Jackson, Maureen Anderman |
-| B | Laurie Metcalf, Mary Gordon Murray |
-| C | Alison Pill, Bronte England Nelson |
+| A | Glenda Jackson |
+| A | Maureen Anderman |
+| B | Laurie Metcalf |
+| B | Mary Gordon Murray |
+| C | Bronte England Nelson |
+| C | Alison Pill |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -72,18 +324,63 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general manager | Joey+Parnes+Productions |
 | producer | Richard Winkler |
 
-## Data gaps
+## Stage Crew
 
-- No performance count recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+| Field | Value |
+| --- | --- |
+| Reported weeks | 17 |
+| First report | 2018-03-04 |
+| Last report | 2018-06-24 |
+| Total gross | $13,906,146 |
+| Paid attendance | 102,982 |
+| Reported performances | 102 |
+| Average ticket | $135.03 |
+| Average capacity | 98.9% |
+| Best week | 2018-06-24 · $1,275,918 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play opens with the three major characters together in A's bedroom. Throughout the scene, A does most of the talking, frequently reminiscing and telling stories about her life. B humors her, while helping her do everyday things that have become difficult to do alone (sitting down, going to the bathroom, getting into bed). C, while getting a rare word in edgewise about the duties she is there to accomplish, is most often deterred by A's slipping into long-winded storytelling. C often challenges A's contradictory and nonsensical statements, but she is discouraged by B, who is clearly used to A and her habits. Act 1 ends when A, in the middle of one of her stories, has a stroke.
+
+The play picks up with a mannequin of A lying in a bed. A, B, and C are no longer the separate entities of Act 1, but represent A at different times in her life (their ages corresponding to those of A, B, and C in Act 1). Since A, B, and C in this act are all very coherent (unlike the senile A of Act 1), the audience gets a much clearer insight into the woman's past.
+At one point, the son comes in to sit by the mannequin. A and B (who are invisible to him) are not happy to see him, because of the rift between them. C (also unseen by the son) is none the wiser, because she is from a period in the woman's life before her marriage. He says nothing throughout, and leaves before the end of the play.
+The play ends with A, B, and C debating about the happiest moment in their life. A has the last word, saying, "That's the happiest moment. When it's all done. When we stop. When we can stop."
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Three Tall Women](https://en.wikipedia.org/wiki/Three_Tall_Women) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

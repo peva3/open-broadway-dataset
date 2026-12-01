@@ -1,30 +1,276 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2803"
 title: "Going Up"
 slug: "going-up-1976"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1976-09-19"
-closing_date: "1976-10-31"
-preview_date: null
-performances: 49
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1976-09-19"
+  closing: "1976-10-31"
+counts:
+  previews: null
+  performances: 49
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1976-09-19"
+      end: "1976-10-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mollie"
+      performer: "Barbara McKinley"
+      person_id: "8318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Street"
+      performer: "Brad Blaisdell"
+      person_id: "12559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alex"
+      performer: "Calvin McRae"
+      person_id: "14022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Faye"
+      performer: "Deborah Crowe"
+      person_id: "22674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dwayne"
+      performer: "James Bontempo"
+      person_id: "51233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace Douglas"
+      performer: "Kimberly Farr"
+      person_id: "63846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gus"
+      performer: "Larry Hyman"
+      person_id: "64726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "F. H. Douglas"
+      performer: "Lee H Doyle"
+      person_id: "65623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madeline Manners"
+      performer: "Maureen Brennan"
+      person_id: "77059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howell"
+      performer: "Michael Gallagher"
+      person_id: "78685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jules Gaillard"
+      performer: "Michael Tartel"
+      person_id: "79225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Brooks"
+      performer: "Noel Craig"
+      person_id: "85088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Zonne"
+      performer: "Pat Lysinger"
+      person_id: "86820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Robinson"
+      performer: "Ronn Robinson"
+      person_id: "95844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Gordon"
+      performer: "\"ii\" Stephen Bray"
+      person_id: "101211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ennis"
+      performer: "Teri Gill"
+      person_id: "103472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hopkinson Brown"
+      performer: "Walter Bobbie"
+      person_id: "108942"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Lynn Crigler"
+      person_id: "70421"
+    - department: "music"
+      role: "lyricist"
+      name: "Otto Harbach"
+      person_id: "86350"
+    - department: "music"
+      role: "music arranger"
+      name: "Russell Warner"
+      person_id: "97010"
+    - department: "direction"
+      role: "director"
+      name: "Bill Gile"
+      person_id: "11133"
+    - department: "direction"
+      role: "choreographer"
+      name: "Dan Siretta"
+      person_id: "20749"
+    - department: "design"
+      role: "costume designer"
+      name: "David Toser"
+      person_id: "22355"
+    - department: "design"
+      role: "scenic designer"
+      name: "Edward Haynes"
+      person_id: "27962"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peter M Ehrhardt"
+      person_id: "89306"
+  producers:
+    - role: "associate producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Ashton Springer"
+      person_id: "7500"
+    - role: "producer (in association with)"
+      name: "Irwin Meyer"
+      person_id: "48836"
+  crew:
+    - role: "assistant stage manager"
+      name: "Larry McMillian"
+      person_id: "64751"
+    - role: "production stage manager"
+      name: "Marnel Sumner"
+      person_id: "74908"
+    - role: "stage manager"
+      name: "Ron Abbott"
+      person_id: "95595"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Going Up (musical)"
+  url: "https://en.wikipedia.org/wiki/Going_Up_%28musical%29"
+  pageid: 7257214
+  match_score: 11
+  summary: "Going Up is a musical comedy in three acts with music by Louis Hirsch and book and lyrics by Otto Harbach and James Montgomery. Set in the US city of Lenox, Massachusetts, at the end of World War I, the musical tells the story of a writer turned aviator who wins the hand of the high society girl that he loves by his daring handling of the joystick of a biplane.  Popular songs included \"Hip Hooray\", \"If You Look in Her Eyes\", \"Kiss Me\", \"Going Up\", \"Do It for Me\", \"The Tickle Toe\", and \"Down! Up! Left! Right!\".\nThe musical was a hit on Broadway in 1917 and again the following year in London.  Revivals and a film adaptation followed."
+  plot: "At the Gordon Inn in Lenox, Massachusetts, bestselling author Robert Street is very popular and has an ego to match, pretending that writing a book about flying makes one a pilot; he has never been in a plane.  His agent thinks it would be a great idea for him to go up in an airplane as a publicity stunt.  His girlfriend Grace, whose parents would rather see her marry French flying ace Jules Gaillard, also thinks this is a good idea, as it would impress her father.  Jules thinks so too: he challenges Robert to an air race!  A mechanician, Sam Robinson, is sent for; but when he arrives, he is too stout to go up in the airplane, so Robert goes alone.  The flight is successful: Robert wins the race and lands in one piece.  He happily marries Grace."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Going Up
 
 *Revival musical · opened 19 September 1976 at the John Golden Theatre, New York*
+
+## Summary
+
+Going Up is a musical comedy in three acts with music by Louis Hirsch and book and lyrics by Otto Harbach and James Montgomery. Set in the US city of Lenox, Massachusetts, at the end of World War I, the musical tells the story of a writer turned aviator who wins the hand of the high society girl that he loves by his daring handling of the joystick of a biplane.  Popular songs included "Hip Hooray", "If You Look in Her Eyes", "Kiss Me", "Going Up", "Do It for Me", "The Tickle Toe", and "Down! Up! Left! Right!".
+The musical was a hit on Broadway in 1917 and again the following year in London.  Revivals and a film adaptation followed.
 
 ## Run
 
@@ -34,8 +280,14 @@ sources:
 | Previewed from | — |
 | Closed | 1976-10-31 |
 | Performances | 49 |
-| Theatre | John Golden Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,7 +311,11 @@ sources:
 | Robert Street | Brad Blaisdell |
 | Sam Robinson | Ronn Robinson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -106,23 +362,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Marnel Sumner |
 | stage manager | Ron Abbott |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+At the Gordon Inn in Lenox, Massachusetts, bestselling author Robert Street is very popular and has an ego to match, pretending that writing a book about flying makes one a pilot; he has never been in a plane.  His agent thinks it would be a great idea for him to go up in an airplane as a publicity stunt.  His girlfriend Grace, whose parents would rather see her marry French flying ace Jules Gaillard, also thinks this is a good idea, as it would impress her father.  Jules thinks so too: he challenges Robert to an air race!  A mechanician, Sam Robinson, is sent for; but when he arrives, he is too stout to go up in the airplane, so Robert goes alone.  The flight is successful: Robert wins the race and lands in one piece.  He happily marries Grace.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Going Up (musical)](https://en.wikipedia.org/wiki/Going_Up_%28musical%29) (CC BY-SA).

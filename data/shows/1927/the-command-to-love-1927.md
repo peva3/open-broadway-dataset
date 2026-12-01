@@ -1,25 +1,175 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317042"
 title: "The Command to Love"
 slug: "the-command-to-love-1927"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1927-09-20"
-closing_date: null
-preview_date: null
-performances: 247
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-09-20"
+  closing: null
+counts:
+  previews: null
+  performances: 247
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "1927-09-20"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Emile Ardillot"
+      performer: "Anthony Kemble Cooper"
+      person_id: "6194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gaston, Marquis du Saint-Lac"
+      performer: "Basil Rathbone"
+      person_id: "8678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The French Foreign Minister"
+      performer: "David Glassford"
+      person_id: "21772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Spanish War Minister"
+      performer: "Ferdinand Gottschalk"
+      person_id: "33665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The French Ambassador to Spain"
+      performer: "Henry Stephenson"
+      person_id: "46396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manuela"
+      performer: "Mary Nash"
+      person_id: "76140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Tomas Martinez"
+      performer: "Percy Hemus"
+      person_id: "88864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Pedro Munaterra"
+      performer: "Thomas Louden"
+      person_id: "104614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie-Anne"
+      performer: "Violet Kemble Cooper"
+      person_id: "107680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lackey"
+      performer: "Walter Colligan"
+      person_id: "108988"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Lester Lonergan"
+      person_id: "66844"
+  producers:
+    - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "producer (in association with)"
+      name: "John Tuerk"
+      person_id: "58702"
+  crew:
+    - role: "stage manager"
+      name: "Walter Colligan"
+      person_id: "108988"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Command to Love
@@ -34,8 +184,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 247 |
-| Theatre | Longacre Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,13 +208,25 @@ sources:
 | The French Foreign Minister | David Glassford |
 | The Spanish War Minister | Ferdinand Gottschalk |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
 | director (staging) | Lester Lonergan |
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -74,6 +242,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Walter Colligan |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -81,18 +253,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Rudolf Lothar |
 | theatre owner / operator | L Lawrence Weber |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

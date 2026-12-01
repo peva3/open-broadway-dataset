@@ -1,30 +1,556 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-319350"
 title: "Earl Carroll's Sketch Book [1929]"
 slug: "earl-carroll-s-sketch-book-1929-1929"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1929-07-01"
-closing_date: "1930-06-07"
-preview_date: null
-performances: 392
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Earl Carroll Theatre"
-  city: "New York"
-  id: "7211"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1929-07-01"
+  closing: "1930-06-07"
+counts:
+  previews: null
+  performances: 392
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Earl Carroll Theatre"
+      city: "New York"
+      start: "1929-07-01"
+      end: "1930-06-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Angeline Hassel"
+      person_id: "5014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ann Faye"
+      person_id: "5264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bert Jason"
+      person_id: "9875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Beryl Wallace"
+      person_id: "10131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Blanche Reeves"
+      person_id: "11844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bob Geraghty"
+      person_id: "12001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bob Robson"
+      person_id: "12133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carlton Emmy"
+      person_id: "14563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Catherine Clark"
+      person_id: "15341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Catherine O'Neil"
+      person_id: "15437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Collette Francis"
+      person_id: "19367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Coly Worth"
+      person_id: "19397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Diana White"
+      person_id: "23332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Don Howard"
+      person_id: "23993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothea Frank"
+      person_id: "24803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Britton"
+      person_id: "24899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Carroll"
+      person_id: "24924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eileen Healy"
+      person_id: "28758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eileen Wenzel"
+      person_id: "28818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eleanor Ahren"
+      person_id: "28968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elsie Connor"
+      person_id: "30317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Estelle Fratus"
+      person_id: "31762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Etna Ross"
+      person_id: "32272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Evelyn Crowell"
+      person_id: "32844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Faith Bacon"
+      person_id: "33372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Flo Ward"
+      person_id: "33848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frances Delacy"
+      person_id: "34592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frances Joyce"
+      person_id: "34691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Givot"
+      person_id: "38788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Grace Du Faye"
+      person_id: "41476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gracie Worth"
+      person_id: "41746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harry Blue"
+      person_id: "43773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Henrietta Kay"
+      person_id: "45943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Irene Ahlberg"
+      person_id: "48382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Irma Philbin"
+      person_id: "48684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Janet Currie"
+      person_id: "52847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Louise Garnett"
+      person_id: "69455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Margaret Joyce"
+      person_id: "72485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marian Carew"
+      person_id: "73188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marion Harcke"
+      person_id: "74078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marion O'Day"
+      person_id: "74166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Masher"
+      person_id: "76069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Maryjo Engers"
+      person_id: "76391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nancy Decker"
+      person_id: "83458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nelda Kincaid"
+      person_id: "84189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Odessa Morgan"
+      person_id: "85666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Patsy Kelly"
+      person_id: "87307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peggy Purcell"
+      person_id: "88666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Phelps Twins"
+      person_id: "89542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Renee Johnson"
+      person_id: "92201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rita Stone"
+      person_id: "93544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sammy Duncan"
+      person_id: "98274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Slim Cavanaugh"
+      person_id: "100414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Three Sailors"
+      person_id: "104856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vera Milton"
+      person_id: "106905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Violet Arnold"
+      person_id: "107616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vivian Wilson"
+      person_id: "108221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Will Mahoney"
+      person_id: "110004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Demarest"
+      person_id: "110488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Winifred Starr"
+      person_id: "111981"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Domenico Savino"
+      person_id: "23862"
+    - department: "music"
+      role: "composer"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "music"
+      role: "conductor"
+      name: "Ray Kavanaugh"
+      person_id: "91551"
+    - department: "direction"
+      role: "director"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "choreographer"
+      name: "Leroy J Prinz"
+      person_id: "66588"
+    - department: "design"
+      role: "costume designer"
+      name: "Florence Weber"
+      person_id: "34299"
+    - department: "design"
+      role: "scenic designer"
+      name: "Hugh Willoughby"
+      person_id: "47753"
+  producers:
+    - role: "producer"
+      name: "Earl Carroll"
+      person_id: "26358"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Earl Carroll's Sketch Book"
+  url: "https://en.wikipedia.org/wiki/Earl_Carroll%27s_Sketch_Book"
+  pageid: 84439910
+  match_score: 9
+  summary: "Earl Carroll's Sketch Book, sometimes given as Earl Carroll's Sketchbook, was a musical revue produced and conceived by Earl Carroll that ran in two separate iterations on Broadway; one in 1929-1930 and the other in 1935."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Earl Carroll's Sketch Book [1929]
 
 *Original musical · opened 01 July 1929 at the Earl Carroll Theatre, New York*
+
+## Summary
+
+Earl Carroll's Sketch Book, sometimes given as Earl Carroll's Sketchbook, was a musical revue produced and conceived by Earl Carroll that ran in two separate iterations on Broadway; one in 1929-1930 and the other in 1935.
 
 ## Run
 
@@ -34,16 +560,85 @@ sources:
 | Previewed from | — |
 | Closed | 1930-06-07 |
 | Performances | 392 |
-| Theatre | Earl Carroll Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Earl Carroll Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Ensemble | Angeline Hassel, Ann Faye, Bert Jason, Beryl Wallace, Blanche Reeves, Bob Geraghty, Bob Robson, Carlton Emmy, Catherine Clark, Catherine O'Neil, Collette Francis, Coly Worth, Diana White, Don Howard, Dorothea Frank, Dorothy Britton, Dorothy Carroll, Eileen Healy, Eileen Wenzel, Eleanor Ahren, Elsie Connor, Estelle Fratus, Etna Ross, Evelyn Crowell, Faith Bacon, Flo Ward, Frances Delacy, Frances Joyce, George Givot, Grace Du Faye, Gracie Worth, Harry Blue, Henrietta Kay, Irene Ahlberg, Irma Philbin, Janet Currie, Louise Garnett, Margaret Joyce, Marian Carew, Marion Harcke, Marion O'Day, Mary Masher, Maryjo Engers, Nancy Decker, Nelda Kincaid, Odessa Morgan, Patsy Kelly, Peggy Purcell, Phelps Twins, Renee Johnson, Rita Stone, Sammy Duncan, Slim Cavanaugh, Three Sailors, Vera Milton, Violet Arnold, Vivian Wilson, Will Mahoney, William Demarest, Winifred Starr |
+| Ensemble | Slim Cavanaugh |
+| Ensemble | Beryl Wallace |
+| Ensemble | Three Sailors |
+| Ensemble | Vera Milton |
+| Ensemble | Violet Arnold |
+| Ensemble | Vivian Wilson |
+| Ensemble | Will Mahoney |
+| Ensemble | William Demarest |
+| Ensemble | Winifred Starr |
+| Ensemble | Blanche Reeves |
+| Ensemble | Bob Geraghty |
+| Ensemble | Bob Robson |
+| Ensemble | Carlton Emmy |
+| Ensemble | Catherine Clark |
+| Ensemble | Catherine O'Neil |
+| Ensemble | Collette Francis |
+| Ensemble | Coly Worth |
+| Ensemble | Diana White |
+| Ensemble | Don Howard |
+| Ensemble | Dorothea Frank |
+| Ensemble | Dorothy Britton |
+| Ensemble | Dorothy Carroll |
+| Ensemble | Eileen Healy |
+| Ensemble | Eileen Wenzel |
+| Ensemble | Eleanor Ahren |
+| Ensemble | Elsie Connor |
+| Ensemble | Estelle Fratus |
+| Ensemble | Etna Ross |
+| Ensemble | Evelyn Crowell |
+| Ensemble | Faith Bacon |
+| Ensemble | Flo Ward |
+| Ensemble | Frances Delacy |
+| Ensemble | Frances Joyce |
+| Ensemble | George Givot |
+| Ensemble | Grace Du Faye |
+| Ensemble | Gracie Worth |
+| Ensemble | Harry Blue |
+| Ensemble | Henrietta Kay |
+| Ensemble | Irene Ahlberg |
+| Ensemble | Irma Philbin |
+| Ensemble | Angeline Hassel |
+| Ensemble | Ann Faye |
+| Ensemble | Janet Currie |
+| Ensemble | Louise Garnett |
+| Ensemble | Margaret Joyce |
+| Ensemble | Marian Carew |
+| Ensemble | Marion Harcke |
+| Ensemble | Marion O'Day |
+| Ensemble | Mary Masher |
+| Ensemble | Maryjo Engers |
+| Ensemble | Nancy Decker |
+| Ensemble | Nelda Kincaid |
+| Ensemble | Odessa Morgan |
+| Ensemble | Patsy Kelly |
+| Ensemble | Peggy Purcell |
+| Ensemble | Phelps Twins |
+| Ensemble | Renee Johnson |
+| Ensemble | Rita Stone |
+| Ensemble | Sammy Duncan |
+| Ensemble | Bert Jason |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -73,24 +668,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Earl Carroll |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Sidney Skolsky |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Earl Carroll's Sketch Book](https://en.wikipedia.org/wiki/Earl_Carroll%27s_Sketch_Book) (CC BY-SA).

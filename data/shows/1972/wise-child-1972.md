@@ -1,30 +1,174 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321702"
 title: "Wise Child"
 slug: "wise-child-1972"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1972-01-27"
-closing_date: "1972-01-29"
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hayes Theatre"
-  city: "New York"
-  id: "5236"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1972-01-27"
+  closing: "1972-01-29"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hayes Theatre"
+      city: "New York"
+      start: "1972-01-27"
+      end: "1972-01-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jerry"
+      performer: "Bud Cort"
+      person_id: "13372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Artminster"
+      performer: "Donald Pleasence"
+      person_id: "24352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Booker"
+      performer: "George Rose"
+      person_id: "39328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janice"
+      performer: "Lauren Jones"
+      person_id: "65075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janice"
+      performer: "Peggy Kirkpatrick"
+      person_id: "88606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Artminster"
+      performer: "Richard Neilson"
+      person_id: "93004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry"
+      performer: "Tobias Haller"
+      person_id: "105182"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "James Hammerstein"
+      person_id: "51616"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "lighting designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "scenic designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+  producers:
+    - role: "producer"
+      name: "Paul Alter"
+      person_id: "87420"
+  crew:
+    - role: "production stage manager"
+      name: "Robert Vandergriff"
+      person_id: "94924"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Wise Child"
+  url: "https://en.wikipedia.org/wiki/Wise_Child"
+  pageid: 12250551
+  match_score: 4
+  summary: "Wise Child is a 1967 play by English playwright Simon Gray."
+  plot: "The play concerns orphaned Jerry Artminster, who blackmails a criminal named Jock Masters by promising he will not reveal his identity if Jock agrees to impersonate the boy's mother in the Reading, Berkshire, (England) hotel where the boy lives. Others involved are Mr. Booker, the gay hotel manager who fancies the boy, and Janice, a black woman who works in the hotel."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Wise Child
 
 *Original play · opened 27 January 1972 at the Hayes Theatre, New York*
+
+## Summary
+
+Wise Child is a 1967 play by English playwright Simon Gray.
 
 ## Run
 
@@ -34,19 +178,36 @@ sources:
 | Previewed from | — |
 | Closed | 1972-01-29 |
 | Performances | 4 |
-| Theatre | Hayes Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hayes Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Janice | Lauren Jones, Peggy Kirkpatrick |
-| Jerry | Bud Cort, Tobias Haller |
+| Janice | Lauren Jones |
+| Janice | Peggy Kirkpatrick |
+| Jerry | Tobias Haller |
+| Jerry | Bud Cort |
 | Mr. Booker | George Rose |
-| Mrs. Artminster | Donald Pleasence, Richard Neilson |
+| Mrs. Artminster | Donald Pleasence |
+| Mrs. Artminster | Richard Neilson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -75,23 +236,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Robert Vandergriff |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Simon Gray |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play concerns orphaned Jerry Artminster, who blackmails a criminal named Jock Masters by promising he will not reveal his identity if Jock agrees to impersonate the boy's mother in the Reading, Berkshire, (England) hotel where the boy lives. Others involved are Mr. Booker, the gay hotel manager who fancies the boy, and Janice, a black woman who works in the hotel.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Wise Child](https://en.wikipedia.org/wiki/Wise_Child) (CC BY-SA).

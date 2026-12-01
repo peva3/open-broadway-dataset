@@ -1,30 +1,192 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318372"
 title: "Alison's House"
 slug: "alison-s-house-1930"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1930-12-01"
-closing_date: null
-preview_date: null
-performances: 41
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Civic Repertory Theatre"
-  city: "New York"
-  id: "7091"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1930-12-01"
+  closing: null
+counts:
+  previews: null
+  performances: 41
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Civic Repertory Theatre"
+      city: "New York"
+      start: "1930-12-01"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Miss Agatha"
+      performer: "Alma Kruger"
+      person_id: "3942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eben"
+      performer: "Donald Cameron"
+      person_id: "24197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsa"
+      performer: "Eva Le Gallienne"
+      person_id: "32623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Leslie"
+      performer: "Florida Friebus"
+      person_id: "34345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ted Stanhope"
+      performer: "Herbert Shapiro"
+      person_id: "46719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hodges"
+      performer: "Howard Da Silva"
+      person_id: "47388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise"
+      performer: "Josephine Hutchinson"
+      person_id: "60205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jennie"
+      performer: "Leona Roberts"
+      person_id: "66327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Hodges"
+      performer: "Mary Ward"
+      person_id: "76325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Knowles"
+      performer: "Robert Ross"
+      person_id: "94755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Stanhope"
+      performer: "Walter Beck"
+      person_id: "108930"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Eva Le Gallienne"
+      person_id: "32623"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Alison's House"
+  url: "https://en.wikipedia.org/wiki/Alison%27s_House"
+  pageid: 18404512
+  match_score: 6
+  summary: "Alison's House is a drama play in three acts by American playwright Susan Glaspell.\nIt was first produced at Eva Le Gallienne's Civic Repertory Theatre on 14th Street, New York, on 1 December 1930, where it was given 25 performances in the regular repertory season. It was awarded the Pulitzer Prize for Drama in 1931. In May 1931 the production was transferred uptown to the Ritz Theatre, but it received indifferent reviews and closed after two weeks.\nIt is 18 years since Alison Stanhope, the country's foremost poet, died. Now the house she lived in must be sold, but it holds secrets. Did Alison sacrifice the man she loved for the sake of her family's reputation? And whom do such sacrifices benefit? The play's struggles are set in 1899, on the cusp of the 20th century, in which very different values will come to prevail. Inspired by the life and work of the American poet Emily Dickinson, Glaspell set the play in her native Iowa."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Alison's House
 
 *Original play · opened 01 December 1930 at the Civic Repertory Theatre, New York*
+
+## Summary
+
+Alison's House is a drama play in three acts by American playwright Susan Glaspell.
+It was first produced at Eva Le Gallienne's Civic Repertory Theatre on 14th Street, New York, on 1 December 1930, where it was given 25 performances in the regular repertory season. It was awarded the Pulitzer Prize for Drama in 1931. In May 1931 the production was transferred uptown to the Ritz Theatre, but it received indifferent reviews and closed after two weeks.
+It is 18 years since Alison Stanhope, the country's foremost poet, died. Now the house she lived in must be sold, but it holds secrets. Did Alison sacrifice the man she loved for the sake of her family's reputation? And whom do such sacrifices benefit? The play's struggles are set in 1899, on the cusp of the 20th century, in which very different values will come to prevail. Inspired by the life and work of the American poet Emily Dickinson, Glaspell set the play in her native Iowa.
 
 ## Run
 
@@ -34,8 +196,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 41 |
-| Theatre | Civic Repertory Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Civic Repertory Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +221,15 @@ sources:
 | Richard Knowles | Robert Ross |
 | Ted Stanhope | Herbert Shapiro |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -61,11 +237,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Eva Le Gallienne |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -73,19 +261,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Susan Glaspell |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Alison's House](https://en.wikipedia.org/wiki/Alison%27s_House) (CC BY-SA).

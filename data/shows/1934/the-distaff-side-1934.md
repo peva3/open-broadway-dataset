@@ -1,30 +1,208 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317876"
 title: "The Distaff Side"
 slug: "the-distaff-side-1934"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1934-09-25"
-closing_date: null
-preview_date: null
-performances: 177
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1934-09-25"
+  closing: null
+counts:
+  previews: null
+  performances: 177
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1934-09-25"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Gilbert Baize"
+      performer: "Austin Fairman"
+      person_id: "7782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roland"
+      performer: "Bretaigne Windust"
+      person_id: "12773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christopher Venables"
+      performer: "Charles Bryant"
+      person_id: "16017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Hubbard"
+      performer: "Charles Campbell"
+      person_id: "16044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Toby Chegwidden"
+      performer: "Clifford Evans"
+      person_id: "19075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Millward"
+      performer: "Sybil Thorndike"
+      person_id: "20572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose"
+      performer: "Doris Hall"
+      person_id: "24687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Frobisher"
+      performer: "Estelle Winwood"
+      person_id: "31823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Spicer"
+      performer: "Hilda Plowright"
+      person_id: "47019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Therese Venables"
+      performer: "Lillian Brennard Tonge"
+      person_id: "67295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Venables"
+      performer: "Mildred Natwick"
+      person_id: "79839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alex"
+      performer: "Viola Keats"
+      person_id: "107575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Fletcher"
+      performer: "Viola Roache"
+      person_id: "107596"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Auriol Lee"
+      person_id: "7767"
+    - department: "design"
+      role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Distaff Side"
+  url: "https://en.wikipedia.org/wiki/The_Distaff_Side"
+  pageid: 60319491
+  match_score: 6
+  summary: "The Distaff Side is a 1933 comedy play by the British writer John Van Druten. It premiered at the King's Theatre, Edinburgh before beginning a 102-performance run at the Apollo Theatre in London between 5 September and 2 December 1933. It was produced by Gilbert Miller. The original cast included Sybil Thorndike, Martita Hunt, Clifford Evans, Edgar Norfolk and Viola Keats. Its New York run began in September 1934 and lasted for 177 performances at the Booth Theatre."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Distaff Side
 
 *Original play · opened 25 September 1934 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+The Distaff Side is a 1933 comedy play by the British writer John Van Druten. It premiered at the King's Theatre, Edinburgh before beginning a 102-performance run at the Apollo Theatre in London between 5 September and 2 December 1933. It was produced by Gilbert Miller. The original cast included Sybil Thorndike, Martita Hunt, Clifford Evans, Edgar Norfolk and Viola Keats. Its New York run began in September 1934 and lasted for 177 performances at the Booth Theatre.
 
 ## Run
 
@@ -34,8 +212,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 177 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -55,7 +239,15 @@ sources:
 | Therese Venables | Lillian Brennard Tonge |
 | Toby Chegwidden | Clifford Evans |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -75,25 +267,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Dwight Deere Wiman |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | John Van+Druten |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Distaff Side](https://en.wikipedia.org/wiki/The_Distaff_Side) (CC BY-SA).

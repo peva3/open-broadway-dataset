@@ -1,30 +1,266 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320622"
 title: "Johnny Belinda"
 slug: "johnny-belinda-1940"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1940-09-18"
-closing_date: "1941-06-21"
-preview_date: null
-performances: 321
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1940-09-18"
+  closing: "1941-06-21"
+counts:
+  previews: null
+  performances: 321
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1940-09-18"
+      end: "1941-06-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Andy McPhearson"
+      performer: "Beau Tilden"
+      person_id: "8943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. McKee"
+      performer: "Bertha Belmore"
+      person_id: "9963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk of the Court"
+      performer: "Blaney Harris"
+      person_id: "11891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Att'y General McKnight"
+      performer: "Bram Nossen"
+      person_id: "12631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie McDonald"
+      performer: "Clare Woodbury"
+      person_id: "18591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hector McGuffy"
+      performer: "Edward Craig"
+      person_id: "27790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fergus McGuiggan"
+      performer: "Frank Delmar"
+      person_id: "35381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belinda McDonald"
+      performer: "Helen Craig"
+      person_id: "45099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Judge"
+      performer: "Henry Mowbray"
+      person_id: "46292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Jack Davidson"
+      performer: "Horace McNally"
+      person_id: "47293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Tidmarsh"
+      performer: "Jack Lynds"
+      person_id: "50440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stella Maguire"
+      performer: "Jane Bancroft"
+      person_id: "52471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Floyd McGuiggan"
+      performer: "John Delmar"
+      person_id: "57258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pacquet"
+      performer: "Jules Epailly"
+      person_id: "60852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Lutz"
+      performer: "Leslie Bingham"
+      person_id: "66656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Black McDonald"
+      performer: "Louis Hector"
+      person_id: "69118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lizzie Gordon"
+      performer: "Margaret Cherry"
+      person_id: "72338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy Dingwell"
+      performer: "Ralph Cullinan"
+      person_id: "91036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace Peters"
+      performer: "Valentine Vernon"
+      person_id: "106568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matron"
+      performer: "Vickey Delmar"
+      person_id: "107084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Locky McCormick"
+      performer: "Willard Parker"
+      person_id: "110118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Defense Counsel McVail"
+      performer: "William Chambers"
+      person_id: "110378"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
+    - department: "design"
+      role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Johnny Belinda (play)"
+  url: "https://en.wikipedia.org/wiki/Johnny_Belinda_%28play%29"
+  pageid: 55503586
+  match_score: 13
+  summary: "Johnny Belinda is a 1940 play by Elmer Blaney Harris, dealing with the then shocking subjects of rape, murder, bastardy, abuse of a deaf-mute, bigotry and gossip in a small community. It ran for 321 performances on Broadway from September 18, 1940 to June 21, 1941, and has been repeatedly adapted for film, radio, television, and as a musical. The sets for the original production were designed by Frederick Fox."
+  plot: "Set in Souris East, Prince Edward Island, and Charlottetown at the end of the 19th century, the isolated deaf-mute Belinda lives with her father and aunt in the remote farming and fishing community northwest of Nova Scotia.\nBelinda is universally referred to as 'the Dummy' until the newly arrived doctor sees her potential and begins teaching her sign language. As her personality emerges from the silence her appearance also changes. She is raped by a local lad and gives birth to a son she names Johnny Belinda. The community assumes the child is the doctor's and shuns him and her family in moral outrage.\nMatters come to a head when the biological father attempts to take his infant son from Belinda by force, and she kills him. At the ensuing trial all but the doctor are prepared to condemn Belinda for murder until the truth unexpectedly emerges: that she was acting in self-defense. She is set free with her baby and the doctor's good name is restored."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Johnny Belinda
 
 *Original play · opened 18 September 1940 at the Belasco Theatre, New York*
+
+## Summary
+
+Johnny Belinda is a 1940 play by Elmer Blaney Harris, dealing with the then shocking subjects of rape, murder, bastardy, abuse of a deaf-mute, bigotry and gossip in a small community. It ran for 321 performances on Broadway from September 18, 1940 to June 21, 1941, and has been repeatedly adapted for film, radio, television, and as a musical. The sets for the original production were designed by Frederick Fox.
 
 ## Run
 
@@ -34,8 +270,14 @@ sources:
 | Previewed from | — |
 | Closed | 1941-06-21 |
 | Performances | 321 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -64,7 +306,15 @@ sources:
 | Stella Maguire | Jane Bancroft |
 | The Judge | Henry Mowbray |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -78,24 +328,55 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Frederick Fox |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Elmer Harris |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Set in Souris East, Prince Edward Island, and Charlottetown at the end of the 19th century, the isolated deaf-mute Belinda lives with her father and aunt in the remote farming and fishing community northwest of Nova Scotia.
+Belinda is universally referred to as 'the Dummy' until the newly arrived doctor sees her potential and begins teaching her sign language. As her personality emerges from the silence her appearance also changes. She is raped by a local lad and gives birth to a son she names Johnny Belinda. The community assumes the child is the doctor's and shuns him and her family in moral outrage.
+Matters come to a head when the biological father attempts to take his infant son from Belinda by force, and she kills him. At the ensuing trial all but the doctor are prepared to condemn Belinda for murder until the truth unexpectedly emerges: that she was acting in self-defense. She is set free with her baby and the doctor's good name is restored.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Johnny Belinda (play)](https://en.wikipedia.org/wiki/Johnny_Belinda_%28play%29) (CC BY-SA).

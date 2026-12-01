@@ -1,30 +1,165 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5178"
 title: "I Do! I Do!"
 slug: "i-do-i-do-1966"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1966-12-05"
-closing_date: "1968-06-15"
-preview_date: null
-performances: 560
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "46th Street Theatre"
-  city: "New York"
-  id: "6906"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1966-12-05"
+  closing: "1968-06-15"
+counts:
+  previews: null
+  performances: 560
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "46th Street Theatre"
+      city: "New York"
+      start: "1966-12-05"
+      end: "1968-06-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "She (Agnes)"
+      performer: "Mary Martin"
+      person_id: "76066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "He (Michael)"
+      performer: "Robert Preston"
+      person_id: "94680"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Harvey Schmidt"
+      person_id: "44594"
+    - department: "music"
+      role: "musical director"
+      name: "John Lesko"
+      person_id: "57977"
+    - department: "music"
+      role: "orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "lyricist"
+      name: "Tom Jones"
+      person_id: "105459"
+    - department: "direction"
+      role: "director"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "46th street theatre managing director"
+      name: "Lester Osterman"
+      person_id: "66856"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - department: "design"
+      role: "costume designer"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+  producers:
+    - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+  crew:
+    - role: "assistant stage manager"
+      name: "Patricia Drylie"
+      person_id: "86970"
+    - role: "stage manager"
+      name: "Wade Miller"
+      person_id: "108754"
+  orchestra:
+    - instrument: "piano"
+      performer: "Albert Mello"
+      person_id: "2171"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "I Do! I Do!"
+  url: "https://en.wikipedia.org/wiki/I_Do%21_I_Do%21"
+  pageid: 3559599
+  match_score: 4
+  summary: "I Do! I Do! is a musical with a book and lyrics by Tom Jones and music by Harvey Schmidt which is based on the Jan de Hartog play The Fourposter. The two-character story spans 50 years, from 1895 to 1945, as it focuses on the ups and downs experienced by Agnes and Michael throughout their marriage. The set consists solely of their bedroom, dominated by the large fourposter bed in the center of the room."
+  plot: "Act One\nA bedroom, complete with four-poster bed, chaise longue and easy chair. There are two dressing tables downstage on either side. Michael and Agnes sit at the tables, getting dressed for their wedding. They finish their makeup and don their wedding apparel. They move through the ceremony, complete with Agnes throwing the flowers and the two going out into the audience to shake hands and welcome guests. Finally, Michael carries Agnes back across the threshold and they fall into the bed (\"Prologue\").\nAgnes' feet hurt. Michael removes her shoe and kisses her foot. Agnes protests; a little drunk, a little weepy and very nervous. Michael professes his belief that they were married in a former life, and his sweetness makes her cry. We get a glimpse of the Michael that we will soon get to know when he ruins her happy moment by pointing out to her that she should go ahead and cry, as her youth is over. They nervously and elaborately prepare for the wedding night. They climb clumsily into bed and pull the covers back to find, to their horror, a pillow embroidered with the words, \"God Is Love.\" Michael awkwardly turns out the light. They say goodnight to each other, and Agnes admits that she's never seen a naked man (\"Goodnight\"). There is an uncomfortable silence. Finally, they kiss and embrace passionately.\nA spotlight comes up on Michael, sitting on the lip of the stage. He stretches and smiles and tells the audience a surprising secret: contrary to conventional wisdom, he actually loves his wife (\"I Love My Wife\"). He wakes her and they dance together. He falls asleep, and she puts the \"God Is Love\" pillow under his head, tucks him in and kisses him. The music becomes soft and tender as Agnes straightens the room. She folds his clothes and puts them away, gets the robe that is hanging at her dressing area and slips into a new outfit. We see that she is very, very pregnant. She ruminates on impending motherhood (\"Something Has Happened\").\nIn the following blackout, we hear an old-fashioned, hand-rung bell as Michael calls for Agnes. He is in bed with a washcloth on his head as she enters – still hugely pregnant – pushing a bassinet. Michael is having sympathetic labor pains and is very needy and upset. He already feels displaced by the baby to come. Sitting on his lap, Agnes goes into labor. As Michael goes for the doctor, they promise to each other that they will never let anything happen to their relationship.\nLights come up on Michael pacing, worrying and praying that his wife and baby survive (\"The Waiting Room\"). All is well; Michael has a son. He tosses cigars into the audience. Agnes enters, pulling a clothesline strung with diapers and baby clothes. Michael now realizes that he has a family for whom he needs to provide (\"Love Isn't Everything\"). Agnes then has a girl. Now Michael knows that he really needs to make money. Despite the stress, love isn't everything... but makes it all worth it. The tension between Agnes and Michael starts to become palpable. Michael has become very self-involved and self-important about his work and success as a novelist. He treats her as a lowly domestic as he lectures the audience on writers and writing, themes and works. She interrupts him in the middle of his diatribe and calls his work dull. He corrects her grammar, criticizes her cooking and habitual lateness, insisting that she accompany him to literary parties at which she feels uncomfortable. She counters that she also has a list of irritating habits (\"Nobody's Perfect\").\nThey return from the party and argue bitterly. He admits to having an ongoing affair with a younger woman. He blames Agnes for driving him away. He also points out that everyone knows that men get better with age and women get worse (\"A Well Known Fact\"). Agnes exits in disgust, and Michael finishes the song, making a fast, showy exit, a matinee idol in all his glory. In response to Michael having criticized her shopping habits, Agnes starts parading the …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # I Do! I Do!
 
 *Original musical · opened 05 December 1966 at the 46th Street Theatre, New York*
+
+## Summary
+
+I Do! I Do! is a musical with a book and lyrics by Tom Jones and music by Harvey Schmidt which is based on the Jan de Hartog play The Fourposter. The two-character story spans 50 years, from 1895 to 1945, as it focuses on the ups and downs experienced by Agnes and Michael throughout their marriage. The set consists solely of their bedroom, dominated by the large fourposter bed in the center of the room.
 
 ## Run
 
@@ -34,8 +169,14 @@ sources:
 | Previewed from | — |
 | Closed | 1968-06-15 |
 | Performances | 560 |
-| Theatre | 46th Street Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | 46th Street Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +185,11 @@ sources:
 | He (Michael) | Robert Preston |
 | She (Agnes) | Mary Martin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -109,16 +254,39 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | staff associate | Juliet Taylor |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act One
+A bedroom, complete with four-poster bed, chaise longue and easy chair. There are two dressing tables downstage on either side. Michael and Agnes sit at the tables, getting dressed for their wedding. They finish their makeup and don their wedding apparel. They move through the ceremony, complete with Agnes throwing the flowers and the two going out into the audience to shake hands and welcome guests. Finally, Michael carries Agnes back across the threshold and they fall into the bed ("Prologue").
+Agnes' feet hurt. Michael removes her shoe and kisses her foot. Agnes protests; a little drunk, a little weepy and very nervous. Michael professes his belief that they were married in a former life, and his sweetness makes her cry. We get a glimpse of the Michael that we will soon get to know when he ruins her happy moment by pointing out to her that she should go ahead and cry, as her youth is over. They nervously and elaborately prepare for the wedding night. They climb clumsily into bed and pull the covers back to find, to their horror, a pillow embroidered with the words, "God Is Love." Michael awkwardly turns out the light. They say goodnight to each other, and Agnes admits that she's never seen a naked man ("Goodnight"). There is an uncomfortable silence. Finally, they kiss and embrace passionately.
+A spotlight comes up on Michael, sitting on the lip of the stage. He stretches and smiles and tells the audience a surprising secret: contrary to conventional wisdom, he actually loves his wife ("I Love My Wife"). He wakes her and they dance together. He falls asleep, and she puts the "God Is Love" pillow under his head, tucks him in and kisses him. The music becomes soft and tender as Agnes straightens the room. She folds his clothes and puts them away, gets the robe that is hanging at her dressing area and slips into a new outfit. We see that she is very, very pregnant. She ruminates on impending motherhood ("Something Has Happened").
+In the following blackout, we hear an old-fashioned, hand-rung bell as Michael calls for Agnes. He is in bed with a washcloth on his head as she enters – still hugely pregnant – pushing a bassinet. Michael is having sympathetic labor pains and is very needy and upset. He already feels displaced by the baby to come. Sitting on his lap, Agnes goes into labor. As Michael goes for the doctor, they promise to each other that they will never let anything happen to their relationship.
+Lights come up on Michael pacing, worrying and praying that his wife and baby survive ("The Waiting Room"). All is well; Michael has a son. He tosses cigars into the audience. Agnes enters, pulling a clothesline strung with diapers and baby clothes. Michael now realizes that he has a family for whom he needs to provide ("Love Isn't Everything"). Agnes then has a girl. Now Michael knows that he really needs to make money. Despite the stress, love isn't everything... but makes it all worth it. The tension between Agnes and Michael starts to become palpable. Michael has become very self-involved and self-important about his work and success as a novelist. He treats her as a lowly domestic as he lectures the audience on writers and writing, themes and works. She interrupts him in the middle of his diatribe and calls his work dull. He corrects her grammar, criticizes her cooking and habitual lateness, insisting that she accompany him to literary parties at which she feels uncomfortable. She counters that she also has a list of irritating habits ("Nobody's Perfect").
+They return from the party and argue bitterly. He admits to having an ongoing affair with a younger woman. He blames Agnes for driving him away. He also points out that everyone knows that men get better with age and women get worse ("A Well Known Fact"). Agnes exits in disgust, and Michael finishes the song, making a fast, showy exit, a matinee idol in all his glory. In response to Michael having criticized her shopping habits, Agnes starts parading the …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [I Do! I Do!](https://en.wikipedia.org/wiki/I_Do%21_I_Do%21) (CC BY-SA).

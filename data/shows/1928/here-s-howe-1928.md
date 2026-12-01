@@ -1,30 +1,489 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2100"
 title: "Here's Howe"
 slug: "here-s-howe-1928"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1928-05-01"
-closing_date: null
-preview_date: null
-performances: 71
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-05-01"
+  closing: null
+counts:
+  previews: null
+  performances: 71
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1928-05-01"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Pelham"
+      performer: "\"Fuzzy\" Knight"
+      person_id: "8"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Adeline Ogilvie"
+      person_id: "1070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Al Siegel"
+      person_id: "1680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alan Crane"
+      person_id: "1791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alan Hale"
+      person_id: "1833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Howe"
+      performer: "Allen Kearns"
+      person_id: "3778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edwin Treadwell"
+      performer: "Arthur Hartley"
+      person_id: "7055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dan Dabney"
+      performer: "Ben Bernie"
+      person_id: "9142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Beryl Wallace"
+      person_id: "10131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Betty Clark"
+      person_id: "10538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Billie Blake"
+      person_id: "11345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles McClelland"
+      person_id: "16717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles Scott"
+      person_id: "16963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claudette Pernier"
+      performer: "Colette D'Arville"
+      person_id: "19285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cora Stephens"
+      person_id: "19701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilbur"
+      performer: "Dillon Ober"
+      person_id: "23583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Douglas R Carter"
+      person_id: "25733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edith Hayward"
+      person_id: "27091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elsie Connor"
+      person_id: "30317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elsie Neal"
+      person_id: "30407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Basil Carraway"
+      performer: "Eric Blore"
+      person_id: "31115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Evelyn Ellsmore"
+      person_id: "32863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Evelyn Kirmin"
+      person_id: "32926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Florence Allen"
+      person_id: "33905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Florence Ward"
+      person_id: "34292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gene Brady"
+      person_id: "37904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gladys Pender"
+      person_id: "40853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Toni Treadwell"
+      performer: "Helen Carrington"
+      person_id: "45055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helene Sheldon"
+      person_id: "45832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Howard Stuart"
+      person_id: "47548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ingrid Aakesson"
+      person_id: "48295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joyce Baxter"
+      performer: "Irene Delroy"
+      person_id: "48428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack Miller"
+      person_id: "50505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack Stevens"
+      person_id: "50683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jacques Stone"
+      person_id: "51042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary"
+      performer: "June O'Dea"
+      person_id: "61484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kay Smythe"
+      person_id: "62883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kendall Northrop"
+      person_id: "63260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lee Stockton"
+      person_id: "65740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Madeline Janis"
+      person_id: "71321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marion Bonnell"
+      person_id: "73971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polly"
+      performer: "Mary Horan"
+      person_id: "75877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nesha Medwin"
+      person_id: "84423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nitza Andre"
+      person_id: "85041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cora Bibby"
+      performer: "Peggy Chamberlin"
+      person_id: "88509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peggy Hart"
+      person_id: "88579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Polly Luce"
+      person_id: "90294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ralph Chaterdon"
+      person_id: "91030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ray Hall"
+      person_id: "91527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Petrie"
+      performer: "Ross Himes"
+      person_id: "96398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sylvia Shawn"
+      person_id: "102719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Toplis"
+      performer: "William Frawley"
+      person_id: "110635"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Paul Lannin"
+      person_id: "87772"
+    - department: "direction"
+      role: "choreographer"
+      name: "Sammy Lee"
+      person_id: "98282"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Wenger"
+      person_id: "58811"
+  producers:
+    - role: "producer"
+      name: "Vinton Freedley"
+      person_id: "107518"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Here's Howe"
+  url: "https://en.wikipedia.org/wiki/Here%27s_Howe"
+  pageid: 67822305
+  match_score: 4
+  summary: "Here's Howe! is a musical in two acts with music by Roger Wolfe Kahn and Joseph Meyer and lyrics by Irving Caesar. The swing music standard \"Crazy Rhythm\" was written for this show. The work's musical book was written by Fred Thompson and Paul Gerard Smith. The musical is set mainly in Boston, Massachusetts at the Tredwell Motor Company where the play's central characters work; but with additional scenes in Havana, Cuba when the characters take a trip abroad."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Here's Howe
 
 *Original musical · opened 01 May 1928 at the Broadhurst Theatre, New York*
+
+## Summary
+
+Here's Howe! is a musical in two acts with music by Roger Wolfe Kahn and Joseph Meyer and lyrics by Irving Caesar. The swing music standard "Crazy Rhythm" was written for this show. The work's musical book was written by Fred Thompson and Paul Gerard Smith. The musical is set mainly in Boston, Massachusetts at the Tredwell Motor Company where the play's central characters work; but with additional scenes in Havana, Cuba when the characters take a trip abroad.
 
 ## Run
 
@@ -34,8 +493,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 71 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +511,44 @@ sources:
 | Cora Bibby | Peggy Chamberlin |
 | Dan Dabney | Ben Bernie |
 | Edwin Treadwell | Arthur Hartley |
-| Ensemble | Adeline Ogilvie, Al Siegel, Alan Crane, Alan Hale, Beryl Wallace, Betty Clark, Billie Blake, Charles McClelland, Charles Scott, Cora Stephens, Douglas R Carter, Edith Hayward, Elsie Connor, Elsie Neal, Evelyn Ellsmore, Evelyn Kirmin, Florence Allen, Florence Ward, Gene Brady, Gladys Pender, Helene Sheldon, Howard Stuart, Ingrid Aakesson, Jack Miller, Jack Stevens, Jacques Stone, Kay Smythe, Kendall Northrop, Lee Stockton, Madeline Janis, Marion Bonnell, Nesha Medwin, Nitza Andre, Peggy Hart, Polly Luce, Ralph Chaterdon, Ray Hall, Sylvia Shawn |
+| Ensemble | Beryl Wallace |
+| Ensemble | Sylvia Shawn |
+| Ensemble | Betty Clark |
+| Ensemble | Adeline Ogilvie |
+| Ensemble | Billie Blake |
+| Ensemble | Charles McClelland |
+| Ensemble | Al Siegel |
+| Ensemble | Charles Scott |
+| Ensemble | Alan Crane |
+| Ensemble | Alan Hale |
+| Ensemble | Cora Stephens |
+| Ensemble | Douglas R Carter |
+| Ensemble | Edith Hayward |
+| Ensemble | Elsie Connor |
+| Ensemble | Elsie Neal |
+| Ensemble | Evelyn Ellsmore |
+| Ensemble | Evelyn Kirmin |
+| Ensemble | Florence Allen |
+| Ensemble | Florence Ward |
+| Ensemble | Gene Brady |
+| Ensemble | Gladys Pender |
+| Ensemble | Helene Sheldon |
+| Ensemble | Howard Stuart |
+| Ensemble | Ingrid Aakesson |
+| Ensemble | Jack Miller |
+| Ensemble | Jack Stevens |
+| Ensemble | Jacques Stone |
+| Ensemble | Kay Smythe |
+| Ensemble | Kendall Northrop |
+| Ensemble | Lee Stockton |
+| Ensemble | Madeline Janis |
+| Ensemble | Marion Bonnell |
+| Ensemble | Nesha Medwin |
+| Ensemble | Nitza Andre |
+| Ensemble | Peggy Hart |
+| Ensemble | Polly Luce |
+| Ensemble | Ralph Chaterdon |
+| Ensemble | Ray Hall |
 | Joyce Baxter | Irene Delroy |
 | Mary | June O'Dea |
 | Mr. Petrie | Ross Himes |
@@ -57,7 +559,11 @@ sources:
 | Toplis | William Frawley |
 | Wilbur | Dillon Ober |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -84,25 +590,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Vinton Freedley |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Paul Gerard Smith |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Here's Howe](https://en.wikipedia.org/wiki/Here%27s_Howe) (CC BY-SA).

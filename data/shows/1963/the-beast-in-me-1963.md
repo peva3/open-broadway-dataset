@@ -1,25 +1,178 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2636"
 title: "The Beast in Me"
 slug: "the-beast-in-me-1963"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1963-05-14"
-closing_date: "1963-05-18"
-preview_date: null
-performances: 4
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1963-05-14"
+  closing: "1963-05-18"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1963-05-14"
+      end: "1963-05-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Allyn Ann McLerie"
+      person_id: "3894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bert Convy"
+      person_id: "9834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "James Costigan"
+      person_id: "51364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kaye Ballard"
+      person_id: "62903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nancy Haywood"
+      person_id: "83497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Richard Hayes"
+      person_id: "92805"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Bill Byers"
+      person_id: "11063"
+    - department: "music"
+      role: "composer"
+      name: "Don Elliott"
+      person_id: "23954"
+    - department: "music"
+      role: "bookwriter/lyricist"
+      name: "James Costigan"
+      person_id: "51364"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Judd Woldin"
+      person_id: "60647"
+    - department: "music"
+      role: "musical director"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "direction"
+      role: "choreographer"
+      name: "John Butler"
+      person_id: "57004"
+    - department: "direction"
+      role: "director"
+      name: "John Lehne"
+      person_id: "57968"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "costume designer"
+      name: "Leo Van Witsen"
+      person_id: "66148"
+  producers:
+    - role: "producer"
+      name: "Bonard Productions"
+      person_id: "12371"
+  crew:
+    - role: "stage manager"
+      name: "Joseph Dooley"
+      person_id: "59549"
+    - role: "production stage manager"
+      name: "Warren Crane"
+      person_id: "109491"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Beast in Me
@@ -34,16 +187,31 @@ sources:
 | Previewed from | — |
 | Closed | 1963-05-18 |
 | Performances | 4 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Allyn Ann McLerie, Bert Convy, James Costigan, Kaye Ballard, Nancy Haywood, Richard Hayes |
+| Performer | Allyn Ann McLerie |
+| Performer | James Costigan |
+| Performer | Kaye Ballard |
+| Performer | Nancy Haywood |
+| Performer | Richard Hayes |
+| Performer | Bert Convy |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -82,23 +250,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Warren Crane |
 | stage manager | Joseph Dooley |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | conceiver | Haila Stoddard |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

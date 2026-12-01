@@ -1,30 +1,381 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11484"
 title: "Jumpers"
 slug: "jumpers-2004"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2004-04-25"
-closing_date: "2004-07-11"
-preview_date: null
-performances: 89
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2004-04-25"
+  closing: "2004-07-11"
+counts:
+  previews: null
+  performances: 89
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "2004-04-25"
+      end: "2004-07-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jumper Swing"
+      performer: "Aaron Vexler"
+      person_id: "507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jumper"
+      performer: "Andrew Asnes"
+      person_id: "4639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jumper"
+      performer: "Clark Scott Carmichael"
+      person_id: "18730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dotty"
+      performer: "Crista Moore"
+      person_id: "20047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jumper"
+      performer: "Don Johanson"
+      person_id: "23998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary"
+      performer: "Eliza Lumley"
+      person_id: "29469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dotty"
+      performer: "Essie Davis"
+      person_id: "31712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jumper (McFee)"
+      performer: "Hillel Meltzer"
+      person_id: "47066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "John Curless"
+      person_id: "57198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crouch"
+      performer: "John Rogan"
+      person_id: "58453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jumper"
+      performer: "Joseph P McDonnell"
+      person_id: "59901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crouch"
+      performer: "Julian Gamble"
+      person_id: "61074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jumper Swing"
+      performer: "Karl Christian"
+      person_id: "61885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jumper"
+      performer: "Michael Arnold"
+      person_id: "78423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jumper (Greystoke)"
+      performer: "Michael Hollick"
+      person_id: "78773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bones"
+      performer: "Nicholas Woodeson"
+      person_id: "84628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archie"
+      performer: "Nicky Henson"
+      person_id: "84738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "Simon Russell Beale"
+      person_id: "100303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jumper"
+      performer: "Tom Hildebrand"
+      person_id: "105442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archie"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Corin Buckeridge"
+      person_id: "19759"
+    - department: "music"
+      role: "conductor"
+      name: "Tim Weil"
+      person_id: "105010"
+    - department: "direction"
+      role: "choreographer"
+      name: "Aidan Treays"
+      person_id: "1437"
+    - department: "direction"
+      role: "director"
+      name: "David Leveaux"
+      person_id: "21986"
+    - department: "direction"
+      role: "associate director"
+      name: "Matt Wilde"
+      person_id: "76643"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "video designer"
+      name: "Dick Straker"
+      person_id: "23529"
+    - department: "design"
+      role: "sound designer"
+      name: "John Leonard"
+      person_id: "57972"
+    - department: "design"
+      role: "costume designer"
+      name: "Nicky Gillibrand"
+      person_id: "84737"
+    - department: "design"
+      role: "lighting designer"
+      name: "Paule Constable"
+      person_id: "88198"
+    - department: "design"
+      role: "scenic designer"
+      name: "Vicki Mortimer"
+      person_id: "107102"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Boyett Ostar Productions"
+      person_id: "12551"
+  crew:
+    - role: "production stage manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "stage manager"
+      name: "Laurie Goldfeder"
+      person_id: "65188"
+  orchestra:
+    - instrument: "drums"
+      performer: "James Saporito"
+      person_id: "52129"
+      chair: null
+    - instrument: "bass"
+      performer: "Richard Sarpola"
+      person_id: "93119"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2004-04-11"
+  last_week: "2004-07-11"
+  weeks: 14
+  total_gross: 3957158
+  total_attendance: 78865
+  total_performances: 89
+  average_ticket: 50.18
+  average_capacity_pct: 72.7
+  best_week: "2004-05-23"
+  best_week_gross: 363125
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2004-04-11"
+      gross: 269048
+      attendance: 6298
+      capacity_pct: 81.24
+      performances: 0
+    - week: "2004-04-18"
+      gross: 299146
+      attendance: 5760
+      capacity_pct: 74.3
+      performances: 0
+    - week: "2004-04-25"
+      gross: 239573
+      attendance: 6884
+      capacity_pct: 88.8
+      performances: 1
+    - week: "2004-05-02"
+      gross: 328305
+      attendance: 5850
+      capacity_pct: 75.46
+      performances: 8
+    - week: "2004-05-09"
+      gross: 358378
+      attendance: 5921
+      capacity_pct: 76.38
+      performances: 8
+    - week: "2004-05-16"
+      gross: 360342
+      attendance: 6131
+      capacity_pct: 79.09
+      performances: 8
+    - week: "2004-05-23"
+      gross: 363125
+      attendance: 6089
+      capacity_pct: 78.55
+      performances: 8
+    - week: "2004-05-30"
+      gross: 318505
+      attendance: 5481
+      capacity_pct: 70.7
+      performances: 8
+    - week: "2004-06-06"
+      gross: 306919
+      attendance: 5255
+      capacity_pct: 67.79
+      performances: 8
+    - week: "2004-06-13"
+      gross: 234595
+      attendance: 4311
+      capacity_pct: 55.61
+      performances: 8
+    - week: "2004-06-20"
+      gross: 234900
+      attendance: 4497
+      capacity_pct: 58.01
+      performances: 8
+    - week: "2004-06-27"
+      gross: 234928
+      attendance: 5081
+      capacity_pct: 65.54
+      performances: 8
+    - week: "2004-07-04"
+      gross: 184024
+      attendance: 5167
+      capacity_pct: 66.65
+      performances: 8
+    - week: "2004-07-11"
+      gross: 225370
+      attendance: 6140
+      capacity_pct: 79.21
+      performances: 8
+wikipedia:
+  title: "Jumpers (play)"
+  url: "https://en.wikipedia.org/wiki/Jumpers_%28play%29"
+  pageid: 2875695
+  match_score: 8
+  summary: "Jumpers is a play by Tom Stoppard which was first performed in 1972. It explores and satirises the field of academic philosophy by likening it to a less-than-skilful competitive gymnastics display. Jumpers raises questions such as \"What do we know?\" and \"Where do values come from?\" It is set in an alternative reality in which some British astronauts have landed on the Moon and \"Radical Liberals\" (read pragmatists and relativists) have taken over the British government (the play seems to suggest that pragmatists and relativists would be immoral since Archie says that murder is not wrong, merely \"antisocial\"). It was inspired by the notion that a crewed Moon landing would ruin the Moon as a poetic trope and possibly lead to a collapse of moral values. It has been said that Jumpers is \"a play often dismissed as too clever by half\", but a number of other writers have listed it among Stoppard's highest achievements."
+  plot: "A significant element of the play is George's unavailing efforts to define 'Good' and other philosophical abstractions in which he demonstrates his foolishness and lack of connection with the real world.\nThe bathetic climax comes when George, firing an arrow to demonstrate Zeno's paradox, accidentally shoots dead a pet hare that he uses to model the fable of The Hare and the Tortoise. Blinded by grief, he steps on and crushes the tortoise, which forms the other part of the demonstration.\nThe British Moon landing parodies the 1910–1913 Terra Nova expedition to the South Pole led by Robert Falcon Scott since the astronauts, rather than dying together, turn on one another in adversity."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Jumpers
 
 *Revival play · opened 25 April 2004 at the Brooks Atkinson Theatre, New York*
+
+## Summary
+
+Jumpers is a play by Tom Stoppard which was first performed in 1972. It explores and satirises the field of academic philosophy by likening it to a less-than-skilful competitive gymnastics display. Jumpers raises questions such as "What do we know?" and "Where do values come from?" It is set in an alternative reality in which some British astronauts have landed on the Moon and "Radical Liberals" (read pragmatists and relativists) have taken over the British government (the play seems to suggest that pragmatists and relativists would be immoral since Archie says that murder is not wrong, merely "antisocial"). It was inspired by the notion that a crewed Moon landing would ruin the Moon as a poetic trope and possibly lead to a collapse of moral values. It has been said that Jumpers is "a play often dismissed as too clever by half", but a number of other writers have listed it among Stoppard's highest achievements.
 
 ## Run
 
@@ -34,25 +385,45 @@ sources:
 | Previewed from | — |
 | Closed | 2004-07-11 |
 | Performances | 89 |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Archie | Nicky Henson, Tony Carlin |
+| Archie | Tony Carlin |
+| Archie | Nicky Henson |
 | Bones | Nicholas Woodeson |
-| Crouch | John Rogan, Julian Gamble |
-| Dotty | Crista Moore, Essie Davis |
-| George | John Curless, Simon Russell Beale |
-| Jumper | Andrew Asnes, Clark Scott Carmichael, Don Johanson, Joseph P McDonnell, Michael Arnold, Tom Hildebrand |
+| Crouch | John Rogan |
+| Crouch | Julian Gamble |
+| Dotty | Crista Moore |
+| Dotty | Essie Davis |
+| George | Simon Russell Beale |
+| George | John Curless |
+| Jumper | Tom Hildebrand |
+| Jumper | Clark Scott Carmichael |
+| Jumper | Don Johanson |
+| Jumper | Andrew Asnes |
+| Jumper | Joseph P McDonnell |
+| Jumper | Michael Arnold |
 | Jumper (Greystoke) | Michael Hollick |
 | Jumper (McFee) | Hillel Meltzer |
-| Jumper Swing | Aaron Vexler, Karl Christian |
+| Jumper Swing | Aaron Vexler |
+| Jumper Swing | Karl Christian |
 | Secretary | Eliza Lumley |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -121,16 +492,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | David Benken |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 14 |
+| First report | 2004-04-11 |
+| Last report | 2004-07-11 |
+| Total gross | $3,957,158 |
+| Paid attendance | 78,865 |
+| Reported performances | 89 |
+| Average ticket | $50.18 |
+| Average capacity | 72.7% |
+| Best week | 2004-05-23 · $363,125 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A significant element of the play is George's unavailing efforts to define 'Good' and other philosophical abstractions in which he demonstrates his foolishness and lack of connection with the real world.
+The bathetic climax comes when George, firing an arrow to demonstrate Zeno's paradox, accidentally shoots dead a pet hare that he uses to model the fable of The Hare and the Tortoise. Blinded by grief, he steps on and crushes the tortoise, which forms the other part of the demonstration.
+The British Moon landing parodies the 1910–1913 Terra Nova expedition to the South Pole led by Robert Falcon Scott since the astronauts, rather than dying together, turn on one another in adversity.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Jumpers (play)](https://en.wikipedia.org/wiki/Jumpers_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

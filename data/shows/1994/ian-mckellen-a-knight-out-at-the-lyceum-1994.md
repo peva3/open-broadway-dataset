@@ -1,25 +1,121 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324024"
 title: "Ian McKellen: A Knight Out at the Lyceum"
 slug: "ian-mckellen-a-knight-out-at-the-lyceum-1994"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1994-06-22"
-closing_date: "1994-06-25"
-preview_date: "1994-06-21"
-performances: 5
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "1994-06-21"
+  opening: "1994-06-22"
+  closing: "1994-06-25"
+counts:
+  previews: null
+  performances: 5
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1994-06-22"
+      end: "1994-06-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Ian McKellen"
+      person_id: "47943"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "sound designer"
+      name: "Cynthia J Hawkins"
+      person_id: "20209"
+    - department: "design"
+      role: "scenic designer"
+      name: "Norbert U Kolb"
+      person_id: "85247"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Winkler"
+      person_id: "93268"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1994-06-26"
+  last_week: "1994-06-26"
+  weeks: 1
+  total_gross: 192571
+  total_attendance: 3794
+  total_performances: 5
+  average_ticket: 50.76
+  average_capacity_pct: 87.2
+  best_week: "1994-06-26"
+  best_week_gross: 192571
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1994-06-26"
+      gross: 192571
+      attendance: 3794
+      capacity_pct: 87.22
+      performances: 5
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Ian McKellen: A Knight Out at the Lyceum
@@ -34,8 +130,14 @@ sources:
 | Previewed from | 1994-06-21 |
 | Closed | 1994-06-25 |
 | Performances | 5 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +145,19 @@ sources:
 | --- | --- |
 | Performer | Ian McKellen |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -69,6 +183,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Patrick Horrigan |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -76,16 +194,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Christopher C Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
+
+| Field | Value |
+| --- | --- |
+| Reported weeks | 1 |
+| First report | 1994-06-26 |
+| Last report | 1994-06-26 |
+| Total gross | $192,571 |
+| Paid attendance | 3,794 |
+| Reported performances | 5 |
+| Average ticket | $50.76 |
+| Average capacity | 87.2% |
+| Best week | 1994-06-26 · $192,571 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

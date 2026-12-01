@@ -1,30 +1,287 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323904"
 title: "Serious Money"
 slug: "serious-money-1988"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1988-02-09"
-closing_date: "1988-02-20"
-preview_date: null
-performances: 15
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1988-02-09"
+  closing: "1988-02-20"
+counts:
+  previews: null
+  performances: 15
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1988-02-09"
+      end: "1988-02-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Billy Corman"
+      performer: "Alec Baldwin"
+      person_id: "2379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soat"
+      performer: "Allan Corduner"
+      person_id: "3657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "LIFFE Member and Trader"
+      performer: "Christine Dunford"
+      person_id: "17915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacinta Condor"
+      performer: "Cordelia González"
+      person_id: "19723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "LIFFE Member and Trader"
+      performer: "Gregory Jbara"
+      person_id: "41982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "LIFFE Member and Trader"
+      performer: "Harold J Surratt"
+      person_id: "43328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zackerman"
+      performer: "John Pankow"
+      person_id: "58297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Etherington"
+      performer: "Kate Nelligan"
+      person_id: "62097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "LIFFE Member and Trader"
+      performer: "Liann Pattison"
+      person_id: "67130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scilla Todd"
+      performer: "Melinda Mullins"
+      person_id: "78080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "LIFFE Member and Trader"
+      performer: "Michael Rudko"
+      person_id: "79133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frosby"
+      performer: "Michael Wincott"
+      person_id: "79299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "LIFFE Member and Trader"
+      performer: "Olivia Negrón"
+      person_id: "86020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "LIFFE Member and Trader"
+      performer: "Stephen Rowe"
+      person_id: "101391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "LIFFE Member and Trader"
+      performer: "Valerie Bahakel"
+      person_id: "106576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "T. K."
+      performer: "Wendell Pierce"
+      person_id: "109677"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "choral director"
+      name: "Allan Corduner"
+      person_id: "3657"
+    - department: "music"
+      role: "music arranger"
+      name: "Colin Sell"
+      person_id: "19339"
+    - department: "direction"
+      role: "assistant to the director (new york)"
+      name: "Bonnie Mark"
+      person_id: "12432"
+    - department: "direction"
+      role: "assistant to the director (london)"
+      name: "Hettie Macdonald"
+      person_id: "46922"
+    - department: "direction"
+      role: "director"
+      name: "Max Stafford Clark"
+      person_id: "77418"
+    - department: "design"
+      role: "scenic designer"
+      name: "Peter Hartwell"
+      person_id: "89212"
+    - department: "design"
+      role: "lighting designer"
+      name: "Rick Fisher"
+      person_id: "93320"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate producer"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
+    - role: "producer"
+      name: "Joseph Papp"
+      person_id: "59906"
+  crew:
+    - role: "production stage manager"
+      name: "James Bernardi"
+      person_id: "51218"
+    - role: "stage manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1988-01-24"
+  last_week: "1988-02-21"
+  weeks: 5
+  total_gross: 413435
+  total_attendance: 18856
+  total_performances: 15
+  average_ticket: 21.93
+  average_capacity_pct: 50.2
+  best_week: "1988-01-31"
+  best_week_gross: 100182
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1988-01-24"
+      gross: 55764
+      attendance: 2549
+      capacity_pct: 59.78
+      performances: 0
+    - week: "1988-01-31"
+      gross: 100182
+      attendance: 5018
+      capacity_pct: 58.84
+      performances: 0
+    - week: "1988-02-07"
+      gross: 78264
+      attendance: 3651
+      capacity_pct: 42.81
+      performances: 0
+    - week: "1988-02-14"
+      gross: 89421
+      attendance: 3501
+      capacity_pct: 41.05
+      performances: 7
+    - week: "1988-02-21"
+      gross: 89804
+      attendance: 4137
+      capacity_pct: 48.51
+      performances: 8
+wikipedia:
+  title: "Serious Money"
+  url: "https://en.wikipedia.org/wiki/Serious_Money"
+  pageid: 5348821
+  match_score: 4
+  summary: "Serious Money is a satirical play written by Caryl Churchill first staged in London in 1987. Its subject is the British stock market, specifically the London International Financial Futures and Options Exchange (LIFFE).  Often considered one of Churchill's finest plays along with Cloud 9 (1979) and Top Girls (1982), it is notable for being largely written in rhyming couplets."
+  plot: "The plot follows Scilla and Jake who are enjoying the pleasures and the comforts of the upper class. But the story climaxes when Jake Todd turns up murdered during the first few scenes due to his underground trading.\nScilla takes it upon herself to find her brother's killer and the money he was dealing. She later finds out that he was being investigated by the Department of Trade and Industry. Though she does not find the killer, she finds the American business woman Marylou Banes with whom Jake was dealing. Marylou Banes offers her a fresh start. The story takes place around the stock market troubles in Britain.\nAside from that a second story follows Billy Corman's and Zac Zackerman's attempt to take over the Albion company from Duckett. In between this takeover Corman attempts to get Jacinta Condor and Nigel Ajibala [who are the foreigners with an interest in his takeover] to buy shares in his company. They support Corman but decide to give their bid to Duckett in the end.\nThe plot ends with Greville Todd in jail, Corman appointed as a Lord, and Scilla happily working for Marylou Banes."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Serious Money
 
 *Original play · opened 09 February 1988 at the Royale Theatre, New York*
+
+## Summary
+
+Serious Money is a satirical play written by Caryl Churchill first staged in London in 1987. Its subject is the British stock market, specifically the London International Financial Futures and Options Exchange (LIFFE).  Often considered one of Churchill's finest plays along with Cloud 9 (1979) and Top Girls (1982), it is notable for being largely written in rhyming couplets.
 
 ## Run
 
@@ -34,8 +291,14 @@ sources:
 | Previewed from | — |
 | Closed | 1988-02-20 |
 | Performances | 15 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,14 +307,25 @@ sources:
 | Billy Corman | Alec Baldwin |
 | Frosby | Michael Wincott |
 | Jacinta Condor | Cordelia González |
-| LIFFE Member and Trader | Christine Dunford, Gregory Jbara, Harold J Surratt, Liann Pattison, Michael Rudko, Olivia Negrón, Stephen Rowe, Valerie Bahakel |
+| LIFFE Member and Trader | Stephen Rowe |
+| LIFFE Member and Trader | Valerie Bahakel |
+| LIFFE Member and Trader | Christine Dunford |
+| LIFFE Member and Trader | Gregory Jbara |
+| LIFFE Member and Trader | Harold J Surratt |
+| LIFFE Member and Trader | Liann Pattison |
+| LIFFE Member and Trader | Michael Rudko |
+| LIFFE Member and Trader | Olivia Negrón |
 | Mrs. Etherington | Kate Nelligan |
 | Scilla Todd | Melinda Mullins |
 | Soat | Allan Corduner |
 | T. K. | Wendell Pierce |
 | Zackerman | John Pankow |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -97,6 +371,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | James Bernardi |
 | stage manager | Pat Sosnow |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -106,17 +384,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 5 |
+| First report | 1988-01-24 |
+| Last report | 1988-02-21 |
+| Total gross | $413,435 |
+| Paid attendance | 18,856 |
+| Reported performances | 15 |
+| Average ticket | $21.93 |
+| Average capacity | 50.2% |
+| Best week | 1988-01-31 · $100,182 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The plot follows Scilla and Jake who are enjoying the pleasures and the comforts of the upper class. But the story climaxes when Jake Todd turns up murdered during the first few scenes due to his underground trading.
+Scilla takes it upon herself to find her brother's killer and the money he was dealing. She later finds out that he was being investigated by the Department of Trade and Industry. Though she does not find the killer, she finds the American business woman Marylou Banes with whom Jake was dealing. Marylou Banes offers her a fresh start. The story takes place around the stock market troubles in Britain.
+Aside from that a second story follows Billy Corman's and Zac Zackerman's attempt to take over the Albion company from Duckett. In between this takeover Corman attempts to get Jacinta Condor and Nigel Ajibala [who are the foreigners with an interest in his takeover] to buy shares in his company. They support Corman but decide to give their bid to Duckett in the end.
+The plot ends with Greville Todd in jail, Corman appointed as a Lord, and Scilla happily working for Marylou Banes.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Serious Money](https://en.wikipedia.org/wiki/Serious_Money) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

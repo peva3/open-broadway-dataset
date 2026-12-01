@@ -1,30 +1,300 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323361"
 title: "The Merchant"
 slug: "the-merchant-1977"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1977-11-16"
-closing_date: "1977-11-20"
-preview_date: null
-performances: 6
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1977-11-16"
+  closing: "1977-11-20"
+counts:
+  previews: null
+  performances: 6
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1977-11-16"
+      end: "1977-11-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Rebecca da Mendes"
+      performer: "Angela Wood"
+      person_id: "4996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abtalion da Modena"
+      performer: "Boris Tumarin"
+      person_id: "12506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Venetian"
+      performer: "Brian Meister"
+      person_id: "12913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lorenzo Pisani"
+      performer: "Everett McGill"
+      person_id: "33071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nerissa"
+      performer: "Gloria Gifford"
+      person_id: "41065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Venetian"
+      performer: "James David Cromar"
+      person_id: "51396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solomon Usque"
+      performer: "Jeffrey Horowitz"
+      person_id: "54306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antonio Querini"
+      performer: "John Clements"
+      person_id: "57136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tubal di Ponti"
+      performer: "John Seitz"
+      person_id: "58530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Venetian"
+      performer: "John Tyrrell"
+      person_id: "58709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shylock Kolner"
+      performer: "Joseph Leon"
+      person_id: "59762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessica Kolner"
+      performer: "Julie Garfield"
+      person_id: "61172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moses of Castelazzo"
+      performer: "Leib Lensky"
+      person_id: "65793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rivka Kolner"
+      performer: "Marian Seldes"
+      person_id: "73238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Venetian"
+      performer: "Mark Blum"
+      person_id: "74587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bassanio Visconti"
+      performer: "Nicolas Surovy"
+      person_id: "84763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rebecca da Mendes"
+      performer: "Pat DeRousie"
+      person_id: "86784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Venetian"
+      performer: "Philip Carroll"
+      person_id: "89682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Rebecca Malka"
+      person_id: "91883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Graziano Sanudo"
+      performer: "Riggs O'Hara"
+      person_id: "93400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Portia Contarini"
+      performer: "Roberta Maxwell"
+      person_id: "95070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Venetian"
+      performer: "Russ Banham"
+      person_id: "96897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girolamo Priuli"
+      performer: "William Roerick"
+      person_id: "111408"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "John Dexter"
+      person_id: "57270"
+    - department: "design"
+      role: "lighting designer"
+      name: "Andy Phillips"
+      person_id: "4894"
+    - department: "design"
+      role: "costume designer"
+      name: "Jocelyn Herbert"
+      person_id: "56168"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+  producers:
+    - role: "producer"
+      name: "Eddie Kulukundis"
+      person_id: "26769"
+    - role: "producer (in association with)"
+      name: "Ltd. Sro Productions"
+      person_id: "97729"
+  crew:
+    - role: "production stage manager"
+      name: "Brent Peek"
+      person_id: "12761"
+    - role: "assistant stage manager"
+      name: "Brian Meister"
+      person_id: "12913"
+    - role: "stage manager"
+      name: "Pat DeRousie"
+      person_id: "86784"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Merchant (play)"
+  url: "https://en.wikipedia.org/wiki/The_Merchant_%28play%29"
+  pageid: 58501166
+  match_score: 13
+  summary: "The Merchant is a 1976 play in two acts by the English dramatist Arnold Wesker. It is based on William Shakespeare's The Merchant of Venice, and focuses on the Jewish Shylock character, that play's principal antagonist.\nWesker began writing the play after seeing a 1973 performance by Laurence Olivier. It premiered in Stockholm in 1976 and was later renamed Shylock.\nA Broadway production was planned for fall 1977, with Zero Mostel in the lead, following a pre-Broadway tryout at the Forrest Theatre in Philadelphia and the Kennedy Center in Washington, D.C. John Dexter served as director. The production played one preview on Friday, September 2, 1977, after which Mostel fell ill and was taken to the hospital. Performances were canceled until he could return, however Mostel died on September 8 from cardiac arrest.\nThe remainder of the Philadelphia engagement of The Merchant was canceled. The production played the Kennedy Center's Eisenhower Theatre, with Mostel's understudy, Joseph Leon, in the leading role of Shylock Kolner. Previews began on September 28, the play opened on September 30 and closed November 5.\nThe Merchant moved to Broadway, beginning previews on November 9 and …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Merchant
 
 *Original play · opened 16 November 1977 at the Plymouth Theatre, New York*
+
+## Summary
+
+The Merchant is a 1976 play in two acts by the English dramatist Arnold Wesker. It is based on William Shakespeare's The Merchant of Venice, and focuses on the Jewish Shylock character, that play's principal antagonist.
+Wesker began writing the play after seeing a 1973 performance by Laurence Olivier. It premiered in Stockholm in 1976 and was later renamed Shylock.
+A Broadway production was planned for fall 1977, with Zero Mostel in the lead, following a pre-Broadway tryout at the Forrest Theatre in Philadelphia and the Kennedy Center in Washington, D.C. John Dexter served as director. The production played one preview on Friday, September 2, 1977, after which Mostel fell ill and was taken to the hospital. Performances were canceled until he could return, however Mostel died on September 8 from cardiac arrest.
+The remainder of the Philadelphia engagement of The Merchant was canceled. The production played the Kennedy Center's Eisenhower Theatre, with Mostel's understudy, Joseph Leon, in the leading role of Shylock Kolner. Previews began on September 28, the play opened on September 30 and closed November 5.
+The Merchant moved to Broadway, beginning previews on November 9 and …
 
 ## Run
 
@@ -34,8 +304,14 @@ sources:
 | Previewed from | — |
 | Closed | 1977-11-20 |
 | Performances | 6 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,15 +327,29 @@ sources:
 | Moses of Castelazzo | Leib Lensky |
 | Nerissa | Gloria Gifford |
 | Portia Contarini | Roberta Maxwell |
-| Rebecca da Mendes | Angela Wood, Pat DeRousie |
+| Rebecca da Mendes | Angela Wood |
+| Rebecca da Mendes | Pat DeRousie |
 | Rivka Kolner | Marian Seldes |
 | Servant | Rebecca Malka |
 | Shylock Kolner | Joseph Leon |
 | Solomon Usque | Jeffrey Horowitz |
 | Tubal di Ponti | John Seitz |
-| Venetian | Brian Meister, James David Cromar, John Tyrrell, Mark Blum, Philip Carroll, Russ Banham |
+| Venetian | Brian Meister |
+| Venetian | James David Cromar |
+| Venetian | John Tyrrell |
+| Venetian | Mark Blum |
+| Venetian | Philip Carroll |
+| Venetian | Russ Banham |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -95,6 +385,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Brent Peek |
 | stage manager | Pat DeRousie |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -104,17 +398,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Martha Swope |
 | sound consultant | Otts Munderloh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Merchant (play)](https://en.wikipedia.org/wiki/The_Merchant_%28play%29) (CC BY-SA).

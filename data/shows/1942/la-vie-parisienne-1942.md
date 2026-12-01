@@ -1,25 +1,501 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2424"
 title: "La Vie Parisienne"
 slug: "la-vie-parisienne-1942"
+aliases: []
 show_type: "opera"
 production_type: "original"
-opening_date: "1942-11-10"
-closing_date: null
-preview_date: null
-performances: 17
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1942-11-10"
+  closing: null
+counts:
+  previews: null
+  performances: 17
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "1942-11-10"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Chorus"
+      performer: "Alice Philipp"
+      person_id: "3426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabrielle"
+      performer: "Andzia Kuzak"
+      person_id: "4921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet"
+      performer: "Arlene Garver"
+      person_id: "6571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet"
+      performer: "Baret Cummings"
+      person_id: "8444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet"
+      performer: "Beatrice Tompkins"
+      person_id: "8904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Bertram Briess"
+      person_id: "10077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Boris Brown"
+      person_id: "12480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Carol York"
+      person_id: "14846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Metella"
+      performer: "Carolina Segrera"
+      person_id: "14887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Carter Farriss"
+      person_id: "15195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Cynthia Rose"
+      person_id: "20233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Comte Raoul de Gardefu"
+      performer: "Donald Burr"
+      person_id: "24188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Elsa Fiore"
+      person_id: "30236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Elton Plowman"
+      person_id: "30470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Eric Rautens"
+      person_id: "31231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet"
+      performer: "Francisco Moncion"
+      person_id: "35118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Franz George"
+      person_id: "36248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Freda Starr"
+      person_id: "36739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet"
+      performer: "Georgia Hiden"
+      person_id: "39725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Premiere Dansueuse"
+      performer: "Gisella Caccialanza"
+      person_id: "40675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Hans Kuhn"
+      person_id: "43114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Hutchinson"
+      performer: "Hugh Thompson"
+      person_id: "47743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet"
+      performer: "Jane Ward"
+      person_id: "52795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Josephine Griffin"
+      person_id: "60189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Julia Beoletto"
+      person_id: "60909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Louise Fearney"
+      person_id: "69439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Ludlow White"
+      person_id: "70074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Margaret Ormos"
+      person_id: "72603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet"
+      performer: "Margit DeKova"
+      person_id: "72844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Maria Orleos"
+      person_id: "73131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Marie Fox"
+      person_id: "73463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Marion Ross"
+      person_id: "74188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tradesperson"
+      performer: "Mary Davis"
+      person_id: "75698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet"
+      performer: "Mary Jane Shea"
+      person_id: "75907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Meta Hartof"
+      person_id: "78345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet"
+      performer: "Miriam Oreck"
+      person_id: "80433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Nathaniel Sprinzena"
+      person_id: "83976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet"
+      performer: "Nicholas Magallanes"
+      person_id: "84589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet"
+      performer: "Nora White"
+      person_id: "85225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Patricia Neway"
+      person_id: "87069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gontran"
+      performer: "Paul Kwartin"
+      person_id: "87765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jackson"
+      performer: "Paul Reed"
+      person_id: "87933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet"
+      performer: "Pauline Goddard"
+      person_id: "88257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Raymond Pach"
+      person_id: "91777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Roger Hill"
+      person_id: "95394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Romeo Rim"
+      person_id: "95585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Sam Adams"
+      person_id: "98024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Sebastian Engelberg"
+      person_id: "99188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Revolutionary"
+      performer: "Stanley Carlson"
+      person_id: "100851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet"
+      performer: "Stanley Zompakos"
+      person_id: "100987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Tony Gardell"
+      person_id: "105890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evelyn"
+      performer: "Virginia Card"
+      person_id: "107823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Walter Graf"
+      person_id: "109080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron Bobinet"
+      performer: "Wilbur Evans"
+      person_id: "109838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Zadah Guerian"
+      person_id: "112493"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Jacques Offenbach"
+      person_id: "51033"
+    - department: "music"
+      role: "lyricist"
+      name: "Marion Farquhar"
+      person_id: "74043"
+    - department: "music"
+      role: "musical director"
+      name: "Paul Breisach"
+      person_id: "87475"
+    - department: "direction"
+      role: "director"
+      name: "Felix Brentano"
+      person_id: "33602"
+    - department: "design"
+      role: "costume designer"
+      name: "Marco Montedoro"
+      person_id: "72204"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # La Vie Parisienne
@@ -34,16 +510,64 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 17 |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Ballet | Arlene Garver, Baret Cummings, Beatrice Tompkins, Francisco Moncion, Georgia Hiden, Jane Ward, Margit DeKova, Mary Jane Shea, Miriam Oreck, Nicholas Magallanes, Nora White, Pauline Goddard, Stanley Zompakos |
+| Ballet | Stanley Zompakos |
+| Ballet | Francisco Moncion |
+| Ballet | Georgia Hiden |
+| Ballet | Jane Ward |
+| Ballet | Arlene Garver |
+| Ballet | Margit DeKova |
+| Ballet | Mary Jane Shea |
+| Ballet | Miriam Oreck |
+| Ballet | Baret Cummings |
+| Ballet | Nicholas Magallanes |
+| Ballet | Nora White |
+| Ballet | Pauline Goddard |
+| Ballet | Beatrice Tompkins |
 | Baron Bobinet | Wilbur Evans |
-| Chorus | Alice Philipp, Bertram Briess, Boris Brown, Carol York, Carter Farriss, Cynthia Rose, Elsa Fiore, Elton Plowman, Eric Rautens, Franz George, Freda Starr, Hans Kuhn, Josephine Griffin, Julia Beoletto, Louise Fearney, Ludlow White, Margaret Ormos, Maria Orleos, Marie Fox, Marion Ross, Meta Hartof, Nathaniel Sprinzena, Patricia Neway, Raymond Pach, Roger Hill, Romeo Rim, Sam Adams, Sebastian Engelberg, Tony Gardell, Walter Graf, Zadah Guerian |
+| Chorus | Bertram Briess |
+| Chorus | Tony Gardell |
+| Chorus | Walter Graf |
+| Chorus | Zadah Guerian |
+| Chorus | Boris Brown |
+| Chorus | Carol York |
+| Chorus | Carter Farriss |
+| Chorus | Cynthia Rose |
+| Chorus | Elsa Fiore |
+| Chorus | Elton Plowman |
+| Chorus | Eric Rautens |
+| Chorus | Alice Philipp |
+| Chorus | Franz George |
+| Chorus | Freda Starr |
+| Chorus | Hans Kuhn |
+| Chorus | Josephine Griffin |
+| Chorus | Julia Beoletto |
+| Chorus | Louise Fearney |
+| Chorus | Ludlow White |
+| Chorus | Margaret Ormos |
+| Chorus | Maria Orleos |
+| Chorus | Marie Fox |
+| Chorus | Marion Ross |
+| Chorus | Meta Hartof |
+| Chorus | Nathaniel Sprinzena |
+| Chorus | Patricia Neway |
+| Chorus | Raymond Pach |
+| Chorus | Roger Hill |
+| Chorus | Romeo Rim |
+| Chorus | Sam Adams |
+| Chorus | Sebastian Engelberg |
 | Comte Raoul de Gardefu | Donald Burr |
 | Evelyn | Virginia Card |
 | Gabrielle | Andzia Kuzak |
@@ -55,7 +579,11 @@ sources:
 | Revolutionary | Stanley Carlson |
 | Tradesperson | Mary Davis |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -83,25 +611,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Frank Torloff |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

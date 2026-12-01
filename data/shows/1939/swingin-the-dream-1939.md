@@ -1,25 +1,841 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2378"
 title: "Swingin' The Dream"
 slug: "swingin-the-dream-1939"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1939-11-29"
-closing_date: "1939-12-09"
-preview_date: null
-performances: 13
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Center Theatre"
-  city: "New York"
-  id: "5024"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1939-11-29"
+  closing: "1939-12-09"
+counts:
+  previews: null
+  performances: 13
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Center Theatre"
+      city: "New York"
+      start: "1939-11-29"
+      end: "1939-12-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Snug/Lion"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Al Bledger"
+      person_id: "1543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peaceful Pearl"
+      performer: "Alberta Perkins"
+      person_id: "2319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Alice Coles"
+      person_id: "3207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbugger"
+      performer: "Arlyne Evans"
+      person_id: "6625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbugger"
+      performer: "Beatrice Elam"
+      person_id: "8781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Belle Powell"
+      person_id: "9100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Bernice Willis"
+      person_id: "9775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cupid"
+      performer: "Bill Bailey"
+      person_id: "11030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbugger"
+      performer: "Billy Williams"
+      person_id: "11636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alexander"
+      performer: "Boyd Crawford"
+      person_id: "12536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Puck"
+      performer: "Butterfly McQueen"
+      person_id: "13611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Carol Wright"
+      person_id: "14845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crimson"
+      performer: "Catheryn Laughlin"
+      person_id: "15491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Celestine Fuller"
+      person_id: "15709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Charles Ford"
+      person_id: "16291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Charles Willis"
+      person_id: "17163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Clemie Collinwood"
+      person_id: "18981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Cleo Law"
+      person_id: "18995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Clifford E Johnson"
+      person_id: "19074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helena"
+      performer: "Dorothy McGuire"
+      person_id: "25281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbugger"
+      performer: "Dottiemae Johnson"
+      person_id: "25562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Eadie Edwards"
+      person_id: "26332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Edith Hurd"
+      person_id: "27102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Edward Ware"
+      person_id: "28371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria"
+      performer: "Eleanor Lynn"
+      person_id: "29106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Elizabeth Dozier"
+      person_id: "29546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Elwood Robinson"
+      person_id: "30505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbugger"
+      performer: "Emily McCloud"
+      person_id: "30745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Emmet Matthews"
+      person_id: "30947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ersalyn Hayes"
+      person_id: "31682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ethel Harper"
+      person_id: "32056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Pixie"
+      performer: "Etta Dandridge"
+      person_id: "32278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbugger"
+      performer: "Frances Jones"
+      person_id: "34687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Frank Bell"
+      person_id: "35216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbugger"
+      performer: "Frank Manning"
+      person_id: "35717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbugger"
+      performer: "George Greenridge"
+      person_id: "38811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "George Lawson"
+      person_id: "39011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Egbert"
+      performer: "George Le Soir"
+      person_id: "39015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "George W Nixon"
+      person_id: "39563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Gladys Madden"
+      person_id: "40829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Harry Douglas"
+      person_id: "43918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Hazel Ferguson"
+      person_id: "44748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Herbert Sumpter"
+      person_id: "46735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Majordomo"
+      performer: "Herman Green"
+      person_id: "46788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbugger"
+      performer: "Hilda Bess"
+      person_id: "46971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Irene Johnson"
+      person_id: "48479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quince"
+      performer: "Jackie Mabley"
+      person_id: "50819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbugger"
+      performer: "James Outlaw"
+      person_id: "52004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "James Sparks"
+      person_id: "52163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jean Daniels"
+      person_id: "53504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jessie Zachary"
+      person_id: "55317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbugger"
+      performer: "Joe Riddick"
+      person_id: "56487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Garth III"
+      person_id: "57534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbugger"
+      performer: "Joseph Daniels"
+      person_id: "59526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theodore"
+      performer: "Joseph Holland"
+      person_id: "59675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Josephine Ortego"
+      person_id: "60240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbugger"
+      performer: "Joyce Boyd"
+      person_id: "60488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbugger"
+      performer: "Joyce James"
+      person_id: "60521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oberon"
+      performer: "Juan Hernandez"
+      person_id: "60588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Kelsey Pharr"
+      person_id: "63123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Johnson"
+      person_id: "63881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Laura Duncan"
+      person_id: "64895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Lawaune Kennard"
+      person_id: "65240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbugger"
+      performer: "Leroy Jones"
+      person_id: "66589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Lloyd Storey"
+      person_id: "68265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbugger"
+      performer: "Lonnie Jenkins"
+      person_id: "68489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Lora Pierre"
+      person_id: "68507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bottom/Pyramus"
+      performer: "Louis Armstrong"
+      person_id: "68986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbugger"
+      performer: "Lucille Middleton"
+      person_id: "69923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lyn Murray Singers"
+      person_id: "70364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Martin Logan"
+      person_id: "75306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Titania"
+      performer: "Maxine Sullivan"
+      person_id: "77514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Muriel Cook"
+      person_id: "82912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Muriel Rahn"
+      person_id: "82979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Naomi Waller"
+      person_id: "83692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbugger"
+      performer: "Norma Miller"
+      person_id: "85321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ollie Simmons"
+      person_id: "86040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flute/Thisbe"
+      performer: "Oscar Polk"
+      person_id: "86258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Priscilla Richshard"
+      person_id: "90439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Randolph Willis"
+      person_id: "91343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Raymond Harrison"
+      person_id: "91718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Raymond Saunders"
+      person_id: "91793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbugger"
+      performer: "Richard Bess"
+      person_id: "92522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ruby Richards"
+      person_id: "96754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polly"
+      performer: "Ruth Ford"
+      person_id: "97154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbugger"
+      performer: "Samuel Pierce"
+      person_id: "98401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drummer Boy"
+      performer: "Sunny Payne"
+      person_id: "101997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Sylvester Taylor"
+      person_id: "102604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Dandridge Sisters"
+      person_id: "103727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Rhythmettes"
+      person_id: "103894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cornelius"
+      performer: "Thomas Coley"
+      person_id: "104399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbugger"
+      performer: "Thomas Washington"
+      person_id: "104808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbugger"
+      performer: "Tommy Lee"
+      person_id: "105744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snout/Wall"
+      performer: "Troy Brown"
+      person_id: "106227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Vernon Gardner"
+      person_id: "107000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Pixie"
+      performer: "Vivian Dandridge"
+      person_id: "108135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Warren Coleman"
+      person_id: "109485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbugger"
+      performer: "Wihelmina Moore"
+      person_id: "109817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbugger"
+      performer: "Wilda Crawford"
+      person_id: "109852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jitterbugger"
+      performer: "William Downes"
+      person_id: "110515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Winnie Scott"
+      person_id: "112017"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical supervisor"
+      name: "Don Voorhees"
+      person_id: "24131"
+    - department: "music"
+      role: "composer"
+      name: "Jimmy Van+Heusen"
+      person_id: "55714"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Lyn Murray"
+      person_id: "70363"
+    - department: "music"
+      role: "orchestrator"
+      name: "Phil Wall"
+      person_id: "89636"
+    - department: "music"
+      role: "lyricist"
+      name: "Willie Spotswood"
+      person_id: "111780"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Erik Charell"
+      person_id: "31334"
+    - department: "direction"
+      role: "director (dialogue director)"
+      name: "Philip Loeb"
+      person_id: "89777"
+    - department: "design"
+      role: "scenic designer"
+      name: "Walter Jagemann"
+      person_id: "109134"
+  producers:
+    - role: "producer (in association with)"
+      name: "Jean Rodney"
+      person_id: "53728"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Swingin' The Dream
@@ -34,8 +850,14 @@ sources:
 | Previewed from | — |
 | Closed | 1939-12-09 |
 | Performances | 13 |
-| Theatre | Center Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Center Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,33 +865,112 @@ sources:
 | --- | --- |
 | Alexander | Boyd Crawford |
 | Bottom/Pyramus | Louis Armstrong |
-| Child | Alice Coles, Celestine Fuller, Clifford E Johnson, Eadie Edwards, Elizabeth Dozier, Elwood Robinson, Hazel Ferguson, Herbert Sumpter, Priscilla Richshard, Randolph Willis, Raymond Harrison, Sylvester Taylor |
+| Child | Sylvester Taylor |
+| Child | Celestine Fuller |
+| Child | Clifford E Johnson |
+| Child | Eadie Edwards |
+| Child | Elizabeth Dozier |
+| Child | Elwood Robinson |
+| Child | Alice Coles |
+| Child | Hazel Ferguson |
+| Child | Herbert Sumpter |
+| Child | Priscilla Richshard |
+| Child | Randolph Willis |
+| Child | Raymond Harrison |
 | Cornelius | Thomas Coley |
 | Crimson | Catheryn Laughlin |
 | Cupid | Bill Bailey |
-| Dancer | Al Bledger, Bernice Willis, Clemie Collinwood, Cleo Law, Edith Hurd, Frank Bell, Johnson, Lawaune Kennard, Lloyd Storey, Lora Pierre, Martin Logan, Muriel Cook, Naomi Waller, Ollie Simmons, Raymond Saunders, Ruby Richards |
+| Dancer | Al Bledger |
+| Dancer | Clemie Collinwood |
+| Dancer | Cleo Law |
+| Dancer | Edith Hurd |
+| Dancer | Frank Bell |
+| Dancer | Johnson |
+| Dancer | Lawaune Kennard |
+| Dancer | Lloyd Storey |
+| Dancer | Lora Pierre |
+| Dancer | Martin Logan |
+| Dancer | Muriel Cook |
+| Dancer | Naomi Waller |
+| Dancer | Ollie Simmons |
+| Dancer | Raymond Saunders |
+| Dancer | Ruby Richards |
+| Dancer | Bernice Willis |
 | Drummer Boy | Sunny Payne |
 | Egbert | George Le Soir |
 | First Pixie | Vivian Dandridge |
 | Flute/Thisbe | Oscar Polk |
 | Gloria | Eleanor Lynn |
 | Helena | Dorothy McGuire |
-| Jitterbugger | Arlyne Evans, Beatrice Elam, Billy Williams, Dottiemae Johnson, Emily McCloud, Frances Jones, Frank Manning, George Greenridge, Hilda Bess, James Outlaw, Joe Riddick, Joseph Daniels, Joyce Boyd, Joyce James, Leroy Jones, Lonnie Jenkins, Lucille Middleton, Norma Miller, Richard Bess, Samuel Pierce, Thomas Washington, Tommy Lee, Wihelmina Moore, Wilda Crawford, William Downes |
+| Jitterbugger | Thomas Washington |
+| Jitterbugger | Tommy Lee |
+| Jitterbugger | Wihelmina Moore |
+| Jitterbugger | Wilda Crawford |
+| Jitterbugger | William Downes |
+| Jitterbugger | Billy Williams |
+| Jitterbugger | Dottiemae Johnson |
+| Jitterbugger | Emily McCloud |
+| Jitterbugger | Frances Jones |
+| Jitterbugger | Frank Manning |
+| Jitterbugger | George Greenridge |
+| Jitterbugger | Hilda Bess |
+| Jitterbugger | James Outlaw |
+| Jitterbugger | Joe Riddick |
+| Jitterbugger | Joseph Daniels |
+| Jitterbugger | Joyce Boyd |
+| Jitterbugger | Joyce James |
+| Jitterbugger | Arlyne Evans |
+| Jitterbugger | Leroy Jones |
+| Jitterbugger | Lonnie Jenkins |
+| Jitterbugger | Lucille Middleton |
+| Jitterbugger | Norma Miller |
+| Jitterbugger | Beatrice Elam |
+| Jitterbugger | Richard Bess |
+| Jitterbugger | Samuel Pierce |
 | Majordomo | Herman Green |
 | Oberon | Juan Hernandez |
 | Peaceful Pearl | Alberta Perkins |
-| Performer | Lyn Murray Singers, The Dandridge Sisters, The Rhythmettes |
+| Performer | The Dandridge Sisters |
+| Performer | The Rhythmettes |
+| Performer | Lyn Murray Singers |
 | Polly | Ruth Ford |
 | Puck | Butterfly McQueen |
 | Quince | Jackie Mabley |
-| Singer | Belle Powell, Carol Wright, Charles Ford, Charles Willis, Edward Ware, Emmet Matthews, Ersalyn Hayes, Ethel Harper, George Lawson, George W Nixon, Gladys Madden, Harry Douglas, Irene Johnson, James Sparks, Jean Daniels, Jessie Zachary, John Garth III, Josephine Ortego, Kelsey Pharr, Laura Duncan, Muriel Rahn, Vernon Gardner, Warren Coleman, Winnie Scott |
+| Singer | Vernon Gardner |
+| Singer | Warren Coleman |
+| Singer | Winnie Scott |
+| Singer | Carol Wright |
+| Singer | Charles Ford |
+| Singer | Charles Willis |
+| Singer | Edward Ware |
+| Singer | Emmet Matthews |
+| Singer | Ersalyn Hayes |
+| Singer | Ethel Harper |
+| Singer | George Lawson |
+| Singer | George W Nixon |
+| Singer | Gladys Madden |
+| Singer | Harry Douglas |
+| Singer | Irene Johnson |
+| Singer | James Sparks |
+| Singer | Jean Daniels |
+| Singer | Jessie Zachary |
+| Singer | John Garth III |
+| Singer | Josephine Ortego |
+| Singer | Kelsey Pharr |
+| Singer | Laura Duncan |
+| Singer | Muriel Rahn |
+| Singer | Belle Powell |
 | Snout/Wall | Troy Brown |
 | Snug/Lion | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Theodore | Joseph Holland |
 | Third Pixie | Etta Dandridge |
 | Titania | Maxine Sullivan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -100,24 +1001,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer (in association with) | Jean Rodney |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | musician | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

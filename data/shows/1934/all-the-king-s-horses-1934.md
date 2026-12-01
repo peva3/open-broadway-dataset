@@ -1,30 +1,356 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3140"
 title: "All the King's Horses"
 slug: "all-the-king-s-horses-1934"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1934-01-30"
-closing_date: "1934-05-12"
-preview_date: null
-performances: 120
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1934-01-30"
+  closing: "1934-05-12"
+counts:
+  previews: null
+  performances: 120
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1934-01-30"
+      end: "1934-05-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Con Conley"
+      performer: "Andrew Tombes"
+      person_id: "4808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albert"
+      performer: "Arthur F Otto"
+      person_id: "6986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess Putkammer"
+      performer: "Betty Starbuck"
+      person_id: "10821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Spinster"
+      performer: "Blanche Lytell"
+      person_id: "11815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in Waiting"
+      performer: "Doris Anderson"
+      person_id: "24612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sherry Shannon"
+      performer: "Doris Patston"
+      person_id: "24739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in Waiting"
+      performer: "Dorothy Koster"
+      person_id: "25208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Mother"
+      performer: "Edna West"
+      person_id: "27581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant"
+      performer: "Einar Holt"
+      person_id: "28824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in Waiting"
+      performer: "Etna Ross"
+      person_id: "32272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Loli"
+      performer: "Frances Thress"
+      person_id: "34846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant"
+      performer: "Frank Augustyn"
+      person_id: "35186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron Koritz"
+      performer: "Frank Greene"
+      person_id: "35505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in Waiting"
+      performer: "Gertrude Hogan"
+      person_id: "40263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donald McArthur"
+      performer: "Guy Robertson"
+      person_id: "42372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant"
+      performer: "Harold Freeman"
+      person_id: "43281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in Waiting"
+      performer: "Helen Ryan"
+      person_id: "45570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Father"
+      performer: "Howard Morgan"
+      person_id: "47489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Rudolph of Langenstein"
+      performer: "Jack Edwards"
+      person_id: "50220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in Waiting"
+      performer: "Joan Orner"
+      person_id: "55999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in Waiting"
+      performer: "June Tempest"
+      person_id: "61512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant"
+      performer: "Leonard Rogall"
+      person_id: "66439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph"
+      performer: "Louis Morrell"
+      person_id: "69200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Patron"
+      performer: "Manart Kippen"
+      person_id: "71844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in Waiting"
+      performer: "Mora Vordkin"
+      person_id: "81771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in Waiting"
+      performer: "Naida Pahl"
+      person_id: "83328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queen Erna of Langenstein"
+      performer: "Nancy McCord"
+      person_id: "83540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kessel"
+      performer: "Robert O'Conner"
+      person_id: "94608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Ergard Regitard Batthy"
+      performer: "Russell Hicks"
+      person_id: "96961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in Waiting"
+      performer: "Virginia Davies"
+      person_id: "107847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in Waiting"
+      performer: "Winnie Duncan"
+      person_id: "111999"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Edward A Horan"
+      person_id: "27642"
+    - department: "music"
+      role: "orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "musical director"
+      name: "Oscar Bradley"
+      person_id: "86209"
+    - department: "direction"
+      role: "director (staging)"
+      name: "José Ruben"
+      person_id: "60423"
+    - department: "direction"
+      role: "choreographer"
+      name: "Theodore Adolphus"
+      person_id: "104110"
+    - department: "design"
+      role: "scenic designer"
+      name: "Herbert Ward"
+      person_id: "46750"
+    - department: "design"
+      role: "costume designer"
+      name: "John Booth Jr."
+      person_id: "56931"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "E Steuart Tavant"
+      person_id: "26229"
+    - role: "producer"
+      name: "Harry L Cort"
+      person_id: "44141"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "All the King's Horses (film)"
+  url: "https://en.wikipedia.org/wiki/All_the_King%27s_Horses_%28film%29"
+  pageid: 31245516
+  match_score: 10
+  summary: "All the Kings Horses is a 1935 American comedy musical film adapted from the 1934 Broadway musical of the same name by Frederick Herendeen (musical book and lyricist) and Edward A. Horan (music composer) which was in turn based on the play Carlo Rocco by Lawrence Clarke and Max Giersberg. The film was directed by Frank Tuttle and starring Carl Brisson and Mary Ellis. The film tells the story of a film actor who changes places with a Ruritanian prince. The screenplay is based on a play by Lawrence Clark, Max Giersberg, Frederik Herendeen and Edward Horan.\nThe film was nominated by the Academy of Motion Picture Arts and Sciences for Best Dance Direction."
+  plot: "King Rudolf XIV of Langenstein battles with his wife Elaine, Queen of Langenstein over his beard; she hates it, he feels pressured to keep it by his cohorts who desire it, feeling it makes the young King appear more mature. She leaves him.\nRenown singer Carlo Rocco, a former resident of Langenstein and his manager Con return to his home country. The King invites the pair for a special audience where they sing together. When the King sheds his beard, they discover that Carlo is his identical twin.\nCarlo agrees to impersonate His Majesty whilst he has a secret holiday in another nation. The situation deteriorates when the King's friend Count Josef von Schlapstaat wishes the incognito King to stay with him for his own financial benefit using Miss Mimi to seduce him and the Queen returns to the palace."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # All the King's Horses
 
 *Original musical · opened 30 January 1934 at the Shubert Theatre (Broadway), New York*
+
+## Summary
+
+All the Kings Horses is a 1935 American comedy musical film adapted from the 1934 Broadway musical of the same name by Frederick Herendeen (musical book and lyricist) and Edward A. Horan (music composer) which was in turn based on the play Carlo Rocco by Lawrence Clarke and Max Giersberg. The film was directed by Frank Tuttle and starring Carl Brisson and Mary Ellis. The film tells the story of a film actor who changes places with a Ruritanian prince. The screenplay is based on a play by Lawrence Clark, Max Giersberg, Frederik Herendeen and Edward Horan.
+The film was nominated by the Academy of Motion Picture Arts and Sciences for Best Dance Direction.
 
 ## Run
 
@@ -34,8 +360,14 @@ sources:
 | Previewed from | — |
 | Closed | 1934-05-12 |
 | Performances | 120 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -54,13 +386,30 @@ sources:
 | Joseph | Louis Morrell |
 | Kessel | Robert O'Conner |
 | King Rudolph of Langenstein | Jack Edwards |
-| Lady in Waiting | Doris Anderson, Dorothy Koster, Etna Ross, Gertrude Hogan, Helen Ryan, Joan Orner, June Tempest, Mora Vordkin, Naida Pahl, Virginia Davies, Winnie Duncan |
+| Lady in Waiting | Virginia Davies |
+| Lady in Waiting | Winnie Duncan |
+| Lady in Waiting | Doris Anderson |
+| Lady in Waiting | Dorothy Koster |
+| Lady in Waiting | Etna Ross |
+| Lady in Waiting | Gertrude Hogan |
+| Lady in Waiting | Helen Ryan |
+| Lady in Waiting | Joan Orner |
+| Lady in Waiting | June Tempest |
+| Lady in Waiting | Mora Vordkin |
+| Lady in Waiting | Naida Pahl |
 | Loli | Frances Thress |
-| Peasant | Einar Holt, Frank Augustyn, Harold Freeman, Leonard Rogall |
+| Peasant | Einar Holt |
+| Peasant | Frank Augustyn |
+| Peasant | Harold Freeman |
+| Peasant | Leonard Rogall |
 | Queen Erna of Langenstein | Nancy McCord |
 | Sherry Shannon | Doris Patston |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -91,24 +440,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Harry L Cort |
 | producer (by arrangement with) | E Steuart Tavant |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Frederick Herendeen |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+King Rudolf XIV of Langenstein battles with his wife Elaine, Queen of Langenstein over his beard; she hates it, he feels pressured to keep it by his cohorts who desire it, feeling it makes the young King appear more mature. She leaves him.
+Renown singer Carlo Rocco, a former resident of Langenstein and his manager Con return to his home country. The King invites the pair for a special audience where they sing together. When the King sheds his beard, they discover that Carlo is his identical twin.
+Carlo agrees to impersonate His Majesty whilst he has a secret holiday in another nation. The situation deteriorates when the King's friend Count Josef von Schlapstaat wishes the incognito King to stay with him for his own financial benefit using Miss Mimi to seduce him and the Queen returns to the palace.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [All the King's Horses (film)](https://en.wikipedia.org/wiki/All_the_King%27s_Horses_%28film%29) (CC BY-SA).

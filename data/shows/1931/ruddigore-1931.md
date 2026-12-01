@@ -1,25 +1,364 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2218"
 title: "Ruddigore"
 slug: "ruddigore-1931"
+aliases:
+  - "Ruddigore, or, the Witch's Curse (full title)"
 show_type: "opera"
 production_type: "revival"
-opening_date: "1931-08-10"
-closing_date: null
-preview_date: null
-performances: 16
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Erlanger's Theatre"
-  city: "New York"
-  id: "7000"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-08-10"
+  closing: null
+counts:
+  previews: null
+  performances: 16
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Erlanger's Theatre"
+      city: "New York"
+      start: "1931-08-10"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Adele Story"
+      person_id: "1048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Allan Ware"
+      person_id: "3726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mad Margaret"
+      performer: "Ann Carey"
+      person_id: "5213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Bernard Lane"
+      person_id: "9634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Bert Melrose"
+      person_id: "9895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Dauntless"
+      performer: "Craig Campbell"
+      person_id: "19957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose Maybud"
+      performer: "Ethel Clark"
+      person_id: "31967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost of Sir Lionel Murgatroyd"
+      performer: "Felix Noonan"
+      person_id: "33630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth"
+      performer: "Frances Baviello"
+      person_id: "34543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zorah"
+      performer: "Frances Moore"
+      person_id: "34760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost of Sir Gilbert Murgatroyd"
+      performer: "Francis Clark"
+      person_id: "34977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Frank Dowling"
+      person_id: "35398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robin Oakapple"
+      performer: "Frank Moulan"
+      person_id: "35793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Frank Murray"
+      person_id: "35797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Gertrude Waldon"
+      person_id: "40387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Harriet Gottlieb"
+      person_id: "43535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost of Sir Conrad Murgatroyd"
+      performer: "Harrison Fuller"
+      person_id: "43679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost of Sir Roderic Murgatroyd"
+      performer: "Herbert L Waterous"
+      person_id: "46652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost of Sir Rupert Murgatroyd"
+      performer: "Hobson Young"
+      person_id: "47107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Isabel Norwood"
+      person_id: "48928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Officers, Ancestors, Professional Brides"
+      performer: "John Cardini"
+      person_id: "57075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Katherine Calle"
+      person_id: "62219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Lillian Koniver"
+      person_id: "67435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Mabel Thompson"
+      person_id: "71117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Marie Kelley"
+      person_id: "73540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Martin Lilienfield"
+      person_id: "75304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Mary Harper"
+      person_id: "75839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Mary Joe Matthews"
+      person_id: "75928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Marynia Apel"
+      person_id: "76408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Olga Schumacher"
+      person_id: "85797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Patricia Clark"
+      person_id: "86947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Patrick Quinton"
+      person_id: "87249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Rosa Rubenstein"
+      person_id: "95926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Officers, Ancestors, Professional Brides"
+      performer: "Rosalyn Shaw"
+      person_id: "96001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Adam Goodheart"
+      performer: "Sano Marco"
+      person_id: "98584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dame Hannah"
+      performer: "Sarah Edwards"
+      person_id: "98713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Despard Murgatroyd"
+      performer: "William Danforth"
+      person_id: "110467"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "bookwriter/lyricist"
+      name: "William S Gilbert"
+      person_id: "111432"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Milton Aborn"
+      person_id: "80047"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Ruddigore
@@ -34,14 +373,42 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 16 |
-| Theatre | Erlanger's Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Erlanger's Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Chorus of Officers, Ancestors, Professional Brides | Adele Story, Allan Ware, Bernard Lane, Bert Melrose, Frank Dowling, Frank Murray, Gertrude Waldon, Harriet Gottlieb, Isabel Norwood, John Cardini, Katherine Calle, Lillian Koniver, Mabel Thompson, Marie Kelley, Martin Lilienfield, Mary Harper, Mary Joe Matthews, Marynia Apel, Olga Schumacher, Patricia Clark, Patrick Quinton, Rosa Rubenstein, Rosalyn Shaw |
+| Chorus of Officers, Ancestors, Professional Brides | Adele Story |
+| Chorus of Officers, Ancestors, Professional Brides | Frank Dowling |
+| Chorus of Officers, Ancestors, Professional Brides | Frank Murray |
+| Chorus of Officers, Ancestors, Professional Brides | Allan Ware |
+| Chorus of Officers, Ancestors, Professional Brides | Gertrude Waldon |
+| Chorus of Officers, Ancestors, Professional Brides | Harriet Gottlieb |
+| Chorus of Officers, Ancestors, Professional Brides | Isabel Norwood |
+| Chorus of Officers, Ancestors, Professional Brides | John Cardini |
+| Chorus of Officers, Ancestors, Professional Brides | Katherine Calle |
+| Chorus of Officers, Ancestors, Professional Brides | Lillian Koniver |
+| Chorus of Officers, Ancestors, Professional Brides | Mabel Thompson |
+| Chorus of Officers, Ancestors, Professional Brides | Marie Kelley |
+| Chorus of Officers, Ancestors, Professional Brides | Martin Lilienfield |
+| Chorus of Officers, Ancestors, Professional Brides | Mary Harper |
+| Chorus of Officers, Ancestors, Professional Brides | Mary Joe Matthews |
+| Chorus of Officers, Ancestors, Professional Brides | Marynia Apel |
+| Chorus of Officers, Ancestors, Professional Brides | Olga Schumacher |
+| Chorus of Officers, Ancestors, Professional Brides | Patricia Clark |
+| Chorus of Officers, Ancestors, Professional Brides | Patrick Quinton |
+| Chorus of Officers, Ancestors, Professional Brides | Rosa Rubenstein |
+| Chorus of Officers, Ancestors, Professional Brides | Rosalyn Shaw |
+| Chorus of Officers, Ancestors, Professional Brides | Bernard Lane |
+| Chorus of Officers, Ancestors, Professional Brides | Bert Melrose |
 | Dame Hannah | Sarah Edwards |
 | Ghost of Sir Conrad Murgatroyd | Harrison Fuller |
 | Ghost of Sir Gilbert Murgatroyd | Francis Clark |
@@ -57,7 +424,11 @@ sources:
 | Sir Despard Murgatroyd | William Danforth |
 | Zorah | Frances Moore |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -71,11 +442,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Milton Aborn |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -83,19 +466,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | librettist | W S Gilbert |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

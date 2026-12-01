@@ -1,30 +1,259 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323553"
 title: "Ah, Wilderness!"
 slug: "ah-wilderness-1975"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1975-09-18"
-closing_date: "1975-11-23"
-preview_date: null
-performances: 85
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Circle in the Square"
-  city: "New York"
-  id: "5230"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1975-09-18"
+  closing: "1975-11-23"
+counts:
+  previews: null
+  performances: 85
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Circle in the Square (Broadway)"
+      city: "New York"
+      start: "1975-09-18"
+      end: "1975-11-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Norah"
+      performer: "Alexandra Stoddart"
+      person_id: "2766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mildred Miller"
+      performer: "Christina Whitmore"
+      person_id: "17883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Salesman"
+      performer: "Don Gantry"
+      person_id: "23967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Essie Miller"
+      performer: "Geraldine Fitzgerald"
+      person_id: "39981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy Miller"
+      performer: "Glenn Zachar"
+      person_id: "41007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sid Davis"
+      performer: "John Braden"
+      person_id: "56950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norah"
+      performer: "Linda Hunt"
+      person_id: "67768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Miller"
+      performer: "Paul Rudd"
+      person_id: "87956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David McComber"
+      performer: "Ralph Drischell"
+      person_id: "91046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Miller"
+      performer: "Richard Backus"
+      person_id: "92486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wint Selby"
+      performer: "Sean G Griffin"
+      person_id: "99132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lily Miller"
+      performer: "Shirley Bryan"
+      person_id: "99893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender"
+      performer: "Stephen Mendillo"
+      person_id: "101346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belle"
+      performer: "Suzanne Lederer"
+      person_id: "102356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Muriel McComber"
+      performer: "Swoosie Kurtz"
+      person_id: "102441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lily Miller"
+      performer: "Teresa Wright"
+      person_id: "103458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wint Selby"
+      performer: "Thomas Leopold"
+      person_id: "104606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nat Miller"
+      performer: "William Swetland"
+      person_id: "111562"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Arvin Brown"
+      person_id: "7444"
+    - department: "design"
+      role: "costume designer"
+      name: "Bill Walker"
+      person_id: "11312"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ronald Wallace"
+      person_id: "95820"
+    - department: "design"
+      role: "scenic designer"
+      name: "Steven Rubin"
+      person_id: "101702"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "James Bernardi"
+      person_id: "51218"
+    - role: "production stage manager"
+      name: "Nina Seely"
+      person_id: "84976"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Ah, Wilderness!"
+  url: "https://en.wikipedia.org/wiki/Ah%2C_Wilderness%21"
+  pageid: 1616818
+  match_score: 7
+  summary: "Ah, Wilderness! is a comedy play by American playwright Eugene O'Neill that premiered on Broadway at the Guild Theatre on October 2, 1933. It differs from a typical O'Neill play in its happy ending for the central character, and depiction of a happy family in turn-of-the-century America.  It is O'Neill's only well-known comedy.\nThe play was successful in its first Broadway production and the touring production that followed. It has since become a staple of community repertory."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Ah, Wilderness!
 
 *Revival play · opened 18 September 1975 at the Circle in the Square (Broadway), New York*
+
+## Summary
+
+Ah, Wilderness! is a comedy play by American playwright Eugene O'Neill that premiered on Broadway at the Guild Theatre on October 2, 1933. It differs from a typical O'Neill play in its happy ending for the central character, and depiction of a happy family in turn-of-the-century America.  It is O'Neill's only well-known comedy.
+The play was successful in its first Broadway production and the touring production that followed. It has since become a staple of community repertory.
 
 ## Run
 
@@ -34,8 +263,14 @@ sources:
 | Previewed from | — |
 | Closed | 1975-11-23 |
 | Performances | 85 |
-| Theatre | Circle in the Square (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Circle in the Square (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,18 +281,29 @@ sources:
 | Belle | Suzanne Lederer |
 | David McComber | Ralph Drischell |
 | Essie Miller | Geraldine Fitzgerald |
-| Lily Miller | Shirley Bryan, Teresa Wright |
+| Lily Miller | Teresa Wright |
+| Lily Miller | Shirley Bryan |
 | Mildred Miller | Christina Whitmore |
 | Muriel McComber | Swoosie Kurtz |
 | Nat Miller | William Swetland |
-| Norah | Alexandra Stoddart, Linda Hunt |
+| Norah | Alexandra Stoddart |
+| Norah | Linda Hunt |
 | Richard Miller | Richard Backus |
 | Salesman | Don Gantry |
 | Sid Davis | John Braden |
 | Tommy Miller | Glenn Zachar |
-| Wint Selby | Sean G Griffin, Thomas Leopold |
+| Wint Selby | Thomas Leopold |
+| Wint Selby | Sean G Griffin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -91,6 +337,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Nina Seely |
 | stage manager | James Bernardi |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,17 +348,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Eugene O'Neill |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Ah, Wilderness!](https://en.wikipedia.org/wiki/Ah%2C_Wilderness%21) (CC BY-SA).

@@ -1,30 +1,211 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11546"
 title: "A Streetcar Named Desire"
 slug: "a-streetcar-named-desire-1947"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1947-12-03"
-closing_date: "1949-12-17"
-preview_date: null
-performances: 855
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1947-12-03"
+  closing: "1949-12-17"
+counts:
+  previews: null
+  performances: 855
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1947-12-03"
+      end: "1949-12-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Strange Woman"
+      performer: "Ann Dere"
+      person_id: "5245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mexican Woman"
+      performer: "Edna Thomas"
+      person_id: "27563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negro Woman"
+      performer: "Gee Gee James"
+      person_id: "37869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blanche Du Bois"
+      performer: "Jessica Tandy"
+      person_id: "55206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howard Mitchell \"Mitch\""
+      performer: "Karl Malden"
+      person_id: "61916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stella Kowalski"
+      performer: "Kim Hunter"
+      person_id: "63800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanley Kowalski"
+      performer: "Marlon Brando"
+      person_id: "74890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pablo Gonzales"
+      performer: "Nick Dennis"
+      person_id: "84660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eunice Hubbell"
+      performer: "Peg Hillias"
+      person_id: "88449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Strange Man"
+      performer: "Richard Garrick"
+      person_id: "92754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve Hubbell"
+      performer: "Rudy Bond"
+      person_id: "96815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Collector"
+      performer: "Vito Christi"
+      person_id: "108099"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "costume designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+  producers:
+    - role: "producer"
+      name: "Irene M Selznick"
+      person_id: "48497"
+    - role: "assistant to the producer"
+      name: "Irving Schneider"
+      person_id: "48802"
+  crew:
+    - role: "stage manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "production stage manager"
+      name: "Robert Downing"
+      person_id: "93998"
+    - role: "assistant stage manager"
+      name: "Wright King"
+      person_id: "112136"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "A Streetcar Named Desire"
+  url: "https://en.wikipedia.org/wiki/A_Streetcar_Named_Desire"
+  pageid: 42863
+  match_score: 9
+  summary: "A Streetcar Named Desire is a play written by Tennessee Williams which was first performed on Broadway on December 3, 1947. The play dramatizes the experiences of Blanche DuBois, a former Southern belle who, after encountering a series of personal losses, leaves her once-prosperous situation to move into a shabby apartment in the French Quarter of New Orleans rented by her younger sister Stella Kowalski and brother-in-law Stanley Kowalski.\nA Streetcar Named Desire is one of Williams' most influential plays. It still ranks among his most performed and has inspired many adaptations in other forms, most notably a 1951 film adaptation directed by Elia Kazan."
+  plot: "After the loss of her family home to creditors, Blanche DuBois travels from Laurel, Mississippi, to the French Quarter of New Orleans to live with her younger married sister, Stella, and Stella's husband, Stanley Kowalski. She is in her thirties and, with no money, has nowhere else to go.\nBlanche tells Stella that she has taken a leave of absence from her English-teaching position because of her nerves (which is later revealed to be a lie). Blanche laments the shabbiness of her sister's two-room flat. She finds Stanley loud and rough, eventually referring to him as \"common.\" Stanley, in return, is suspicious of Blanche, does not care for her manners and resents her presence which is already interfering with his regimented but hedonistic lifestyle.\nFrom the first scene, Blanche is nervous and jittery. She is reluctant to be seen in the glare of light and seems to have a drinking problem. She is also deceptive and is critical of her sister and brother-in-law.\nStanley later questions Blanche about her earlier marriage. Blanche had married when she was very young, but her husband committed suicide. Stanley, worried that he has been cheated out of an inheritance, demands to know what happened to Belle Reve, once a large plantation and the DuBois family home. He tells Stella about the Napoleonic Code, stating that with it a husband had control over his wife's financial affairs. Blanche hands over all the documents pertaining to Belle Reve. While looking at the papers, Stanley notices a bundle of letters that Blanche emotionally proclaims are personal love letters from her dead husband. For a moment, Stanley seems caught off guard over her proclaimed feelings. Afterwards, he informs Blanche that Stella is pregnant.\nThe night after Blanche's arrival, during one of Stanley's poker games, Blanche meets Mitch, one of Stanley's poker player buddies. His courteous manner sets him apart from the other men. Their chat becomes flirtatious and friendly, and Blanche easily charms him; they like each other. Suddenly becoming upset over repeated interruptions, Stanley explodes in a drunken rage and strikes Stella. Blanche and Stella take refuge with their upstairs neighbor, Eunice Hubbell. When Stanley recovers, he cries out from the courtyard below for Stella to come back until she comes down and allows herself to be carried off to bed. After Stella returns to Stanley, Blanche and Mitch sit at the bottom of the steps in the courtyard, where Mitch apologizes for Stanley's coarse behavior.\nThe next morning, Blanche rushes to Stella and describes Stanley as subhuman, though Stella assures Blanche that she and Stanley are fine. Stanley overhears the conversation but keeps silent. When Stanley comes in, Stella hugs and kisses him.\nAs the weeks pass, the friction between Blanche and Stanley continues to grow. Blanche has hope in Mitch, and tells Stella that she wants to go away with him and not be anyone's problem. During a meeting between the two, Blanche confesses to Mitch that once she was married to a young man, Allan Grey, whom she later discovered in a sexual encounter with an older man. Grey later killed himself when Blanche told him she was disgusted with him. The story touches Mitch, who tells Blanche that they need each other. Mitch also has lost someone and seems to have empathy with Blanche's situation.\nLater, Stanley repeats gossip to Stella from a seedy salesman with contacts in Laurel that Blanche was fired from her teaching job for sleeping with an underage student and that she had  lived at a hotel known for prostitution afterwards. Stella erupts in anger over Stanley's cruelty after he reveals he has already told Mitch. Later that evening, at Blanche's birthday party, there is an empty seat at the table for Mitch. Stanley gives Blanche a birthday \"present\", a one-way ticket back to Laurel by Greyhound bus. An argument ensues between Stella and Stanley, but is cut short as Stella goes into unexpected labor and is taken by her husband …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # A Streetcar Named Desire
 
 *Original play · opened 03 December 1947 at the Ethel Barrymore Theatre, New York*
+
+## Summary
+
+A Streetcar Named Desire is a play written by Tennessee Williams which was first performed on Broadway on December 3, 1947. The play dramatizes the experiences of Blanche DuBois, a former Southern belle who, after encountering a series of personal losses, leaves her once-prosperous situation to move into a shabby apartment in the French Quarter of New Orleans rented by her younger sister Stella Kowalski and brother-in-law Stanley Kowalski.
+A Streetcar Named Desire is one of Williams' most influential plays. It still ranks among his most performed and has inspired many adaptations in other forms, most notably a 1951 film adaptation directed by Elia Kazan.
 
 ## Run
 
@@ -34,8 +215,14 @@ sources:
 | Previewed from | — |
 | Closed | 1949-12-17 |
 | Performances | 855 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -54,7 +241,19 @@ sources:
 | Strange Woman | Ann Dere |
 | Young Collector | Vito Christi |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -81,6 +280,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Robert Downing |
 | stage manager | Jose Véga |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -93,17 +296,41 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre operator | Barrymore Theatre Corporation |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+After the loss of her family home to creditors, Blanche DuBois travels from Laurel, Mississippi, to the French Quarter of New Orleans to live with her younger married sister, Stella, and Stella's husband, Stanley Kowalski. She is in her thirties and, with no money, has nowhere else to go.
+Blanche tells Stella that she has taken a leave of absence from her English-teaching position because of her nerves (which is later revealed to be a lie). Blanche laments the shabbiness of her sister's two-room flat. She finds Stanley loud and rough, eventually referring to him as "common." Stanley, in return, is suspicious of Blanche, does not care for her manners and resents her presence which is already interfering with his regimented but hedonistic lifestyle.
+From the first scene, Blanche is nervous and jittery. She is reluctant to be seen in the glare of light and seems to have a drinking problem. She is also deceptive and is critical of her sister and brother-in-law.
+Stanley later questions Blanche about her earlier marriage. Blanche had married when she was very young, but her husband committed suicide. Stanley, worried that he has been cheated out of an inheritance, demands to know what happened to Belle Reve, once a large plantation and the DuBois family home. He tells Stella about the Napoleonic Code, stating that with it a husband had control over his wife's financial affairs. Blanche hands over all the documents pertaining to Belle Reve. While looking at the papers, Stanley notices a bundle of letters that Blanche emotionally proclaims are personal love letters from her dead husband. For a moment, Stanley seems caught off guard over her proclaimed feelings. Afterwards, he informs Blanche that Stella is pregnant.
+The night after Blanche's arrival, during one of Stanley's poker games, Blanche meets Mitch, one of Stanley's poker player buddies. His courteous manner sets him apart from the other men. Their chat becomes flirtatious and friendly, and Blanche easily charms him; they like each other. Suddenly becoming upset over repeated interruptions, Stanley explodes in a drunken rage and strikes Stella. Blanche and Stella take refuge with their upstairs neighbor, Eunice Hubbell. When Stanley recovers, he cries out from the courtyard below for Stella to come back until she comes down and allows herself to be carried off to bed. After Stella returns to Stanley, Blanche and Mitch sit at the bottom of the steps in the courtyard, where Mitch apologizes for Stanley's coarse behavior.
+The next morning, Blanche rushes to Stella and describes Stanley as subhuman, though Stella assures Blanche that she and Stanley are fine. Stanley overhears the conversation but keeps silent. When Stanley comes in, Stella hugs and kisses him.
+As the weeks pass, the friction between Blanche and Stanley continues to grow. Blanche has hope in Mitch, and tells Stella that she wants to go away with him and not be anyone's problem. During a meeting between the two, Blanche confesses to Mitch that once she was married to a young man, Allan Grey, whom she later discovered in a sexual encounter with an older man. Grey later killed himself when Blanche told him she was disgusted with him. The story touches Mitch, who tells Blanche that they need each other. Mitch also has lost someone and seems to have empathy with Blanche's situation.
+Later, Stanley repeats gossip to Stella from a seedy salesman with contacts in Laurel that Blanche was fired from her teaching job for sleeping with an underage student and that she had  lived at a hotel known for prostitution afterwards. Stella erupts in anger over Stanley's cruelty after he reveals he has already told Mitch. Later that evening, at Blanche's birthday party, there is an empty seat at the table for Mitch. Stanley gives Blanche a birthday "present", a one-way ticket back to Laurel by Greyhound bus. An argument ensues between Stella and Stanley, but is cut short as Stella goes into unexpected labor and is taken by her husband …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Streetcar Named Desire](https://en.wikipedia.org/wiki/A_Streetcar_Named_Desire) (CC BY-SA).

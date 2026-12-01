@@ -1,30 +1,225 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323505"
 title: "Strange Interlude"
 slug: "strange-interlude-1963"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1963-03-11"
-closing_date: "1963-06-29"
-preview_date: null
-performances: 97
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hudson Theatre"
-  city: "New York"
-  id: "6076"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1963-03-11"
+  closing: "1963-06-29"
+counts:
+  previews: null
+  performances: 97
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hudson Theatre (Broadway)"
+      city: "New York"
+      start: "1963-03-11"
+      end: "1963-06-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Edmund Darrell"
+      performer: "Ben Gazzara"
+      person_id: "9187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Amos Evans"
+      performer: "Betty Field"
+      person_id: "10582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gordon Evans"
+      performer: "Donald Moreland"
+      person_id: "24337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Henry Leeds"
+      performer: "Franchot Tone"
+      person_id: "34934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gordon Evans"
+      performer: "Geoffrey Horne"
+      person_id: "38200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nina Leeds"
+      performer: "Geraldine Page"
+      person_id: "40003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Evans"
+      performer: "James Noble"
+      person_id: "51975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madeline Arnold"
+      performer: "Jane Fonda"
+      person_id: "52571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nina Leeds"
+      performer: "Nancy Marchand"
+      person_id: "83537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Evans"
+      performer: "Pat Hingle"
+      person_id: "86807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gordon Evans (as a child)"
+      performer: "Richard Thomas"
+      person_id: "93194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Amos Evans"
+      performer: "Sally Alex"
+      person_id: "97877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Marsden"
+      performer: "William Prince"
+      person_id: "111336"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "design"
+      role: "lighting designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "costume designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "hair designer"
+      name: "Ronald De Mann"
+      person_id: "95742"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "D S Wilson"
+      person_id: "20369"
+    - role: "assistant stage manager"
+      name: "Donald Moreland"
+      person_id: "24337"
+    - role: "production stage manager"
+      name: "Richard Blofson"
+      person_id: "92533"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Strange Interlude"
+  url: "https://en.wikipedia.org/wiki/Strange_Interlude"
+  pageid: 7805024
+  match_score: 7
+  summary: "Strange Interlude is an experimental play in nine acts by  American playwright Eugene O'Neill. It won the 1928 Pulitzer Prize for Drama. Strange Interlude is one of the few modern plays to make extensive use of a soliloquy technique, in which the characters speak their inner thoughts to the audience.\nO'Neill began work on it as early as 1923 and developed its scenario in 1925. He wrote the play between May 1926 and the summer of 1927, and completed its text for publication in January 1928, during the final rehearsals for its premiere performance. Strange Interlude opened on Broadway on January 30, 1928, with Lynn Fontanne in the central role of Nina Leeds. It was also produced in London at the Lyric Theatre in 1931. It was included in Burns Mantle's The Best Plays of 1927-1928.\nBecause of its length, around five to six hours if uncut, the play has sometimes been produced with a dinner break or on consecutive evenings. The play's themes – a woman's sexual affairs, mental illness, abortion, and deception over \npaternity – were controversial in the 1920s. It was censored or banned in many cities outside New York."
+  plot: "The plot centers on Nina Leeds, the daughter of a classics professor at a college in New England, who is devastated when her adored fiancé is killed in World War I, before they have a chance to consummate their passion. Ignoring the unconditional love of the novelist Charles Marsden, Nina embarks on a series of sordid affairs before determining to marry an amiable fool, Sam Evans. While Nina is pregnant with Sam's child, she learns a horrifying secret known only to Sam's mother: insanity runs in the Evans family and could be inherited by any child of Sam's. Realizing that a child is essential to her own and to Sam's happiness, Nina decides on a \"scientific\" solution. She will abort Sam's child and conceive a child with the physician Ned Darrell, letting Sam believe that it is his. The plan backfires when Nina and Ned's intimacy leads to their falling passionately in love. Twenty years later, Sam and Nina's son Gordon Evans is approaching manhood, with only Nina and Ned aware of the boy's true parentage. In the final act, Sam dies of a stroke without learning the truth. This leaves Nina free to marry Ned Darrell, but she declines, choosing instead to marry the long-suffering Charlie Marsden, who proclaims that he now has \"all the luck at last.\"\nThe meaning of the title is suggested by the aging Nina in a speech near the end of the play: \"Our lives are merely strange dark interludes in the electrical display of God the Father!\""
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Strange Interlude
 
 *Revival play · opened 11 March 1963 at the Hudson Theatre (Broadway), New York*
+
+## Summary
+
+Strange Interlude is an experimental play in nine acts by  American playwright Eugene O'Neill. It won the 1928 Pulitzer Prize for Drama. Strange Interlude is one of the few modern plays to make extensive use of a soliloquy technique, in which the characters speak their inner thoughts to the audience.
+O'Neill began work on it as early as 1923 and developed its scenario in 1925. He wrote the play between May 1926 and the summer of 1927, and completed its text for publication in January 1928, during the final rehearsals for its premiere performance. Strange Interlude opened on Broadway on January 30, 1928, with Lynn Fontanne in the central role of Nina Leeds. It was also produced in London at the Lyric Theatre in 1931. It was included in Burns Mantle's The Best Plays of 1927-1928.
+Because of its length, around five to six hours if uncut, the play has sometimes been produced with a dinner break or on consecutive evenings. The play's themes – a woman's sexual affairs, mental illness, abortion, and deception over 
+paternity – were controversial in the 1920s. It was censored or banned in many cities outside New York.
 
 ## Run
 
@@ -34,8 +229,14 @@ sources:
 | Previewed from | — |
 | Closed | 1963-06-29 |
 | Performances | 97 |
-| Theatre | Hudson Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hudson Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,15 +244,27 @@ sources:
 | --- | --- |
 | Charles Marsden | William Prince |
 | Edmund Darrell | Ben Gazzara |
-| Gordon Evans | Donald Moreland, Geoffrey Horne |
+| Gordon Evans | Donald Moreland |
+| Gordon Evans | Geoffrey Horne |
 | Gordon Evans (as a child) | Richard Thomas |
 | Madeline Arnold | Jane Fonda |
-| Mrs. Amos Evans | Betty Field, Sally Alex |
-| Nina Leeds | Geraldine Page, Nancy Marchand |
+| Mrs. Amos Evans | Betty Field |
+| Mrs. Amos Evans | Sally Alex |
+| Nina Leeds | Geraldine Page |
+| Nina Leeds | Nancy Marchand |
 | Professor Henry Leeds | Franchot Tone |
-| Sam Evans | James Noble, Pat Hingle |
+| Sam Evans | James Noble |
+| Sam Evans | Pat Hingle |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,6 +298,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Richard Blofson |
 | stage manager | D S Wilson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -94,17 +311,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | speech consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The plot centers on Nina Leeds, the daughter of a classics professor at a college in New England, who is devastated when her adored fiancé is killed in World War I, before they have a chance to consummate their passion. Ignoring the unconditional love of the novelist Charles Marsden, Nina embarks on a series of sordid affairs before determining to marry an amiable fool, Sam Evans. While Nina is pregnant with Sam's child, she learns a horrifying secret known only to Sam's mother: insanity runs in the Evans family and could be inherited by any child of Sam's. Realizing that a child is essential to her own and to Sam's happiness, Nina decides on a "scientific" solution. She will abort Sam's child and conceive a child with the physician Ned Darrell, letting Sam believe that it is his. The plan backfires when Nina and Ned's intimacy leads to their falling passionately in love. Twenty years later, Sam and Nina's son Gordon Evans is approaching manhood, with only Nina and Ned aware of the boy's true parentage. In the final act, Sam dies of a stroke without learning the truth. This leaves Nina free to marry Ned Darrell, but she declines, choosing instead to marry the long-suffering Charlie Marsden, who proclaims that he now has "all the luck at last."
+The meaning of the title is suggested by the aging Nina in a speech near the end of the play: "Our lives are merely strange dark interludes in the electrical display of God the Father!"
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Strange Interlude](https://en.wikipedia.org/wiki/Strange_Interlude) (CC BY-SA).

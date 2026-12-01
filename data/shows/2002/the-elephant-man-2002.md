@@ -1,30 +1,290 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311837"
 title: "The Elephant Man"
 slug: "the-elephant-man-2002"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2002-04-14"
-closing_date: "2002-06-02"
-preview_date: null
-performances: 57
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2002-04-14"
+  closing: "2002-06-02"
+counts:
+  previews: null
+  performances: 57
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "2002-04-14"
+      end: "2002-06-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "John Merrick"
+      performer: "Billy Crudup"
+      person_id: "11488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belgian Policeman"
+      performer: "Christopher Duva"
+      person_id: "18061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belgian Policeman"
+      performer: "Edmond Genest"
+      person_id: "27253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ross"
+      performer: "Jack Gilpin"
+      person_id: "50273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pinhead Manager"
+      performer: "James Riordan"
+      person_id: "52091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchess"
+      performer: "Jenna Stern"
+      person_id: "54421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belgian Policeman"
+      performer: "Joe Vincent"
+      person_id: "56534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pinhead"
+      performer: "Kate Burton"
+      person_id: "62001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pinhead"
+      performer: "Lynn Wright"
+      person_id: "70484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "London Policeman"
+      performer: "Nick Toren"
+      person_id: "84721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederick Treves"
+      performer: "Rupert Graves"
+      person_id: "96876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederick Treves"
+      performer: "Stevie Ray Dallimore"
+      person_id: "101739"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Philip Glass"
+      person_id: "89724"
+    - department: "direction"
+      role: "director"
+      name: "Sean Mathias"
+      person_id: "99150"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Cherie Trotter"
+      person_id: "17478"
+    - department: "design"
+      role: "sound designer"
+      name: "David Shapiro"
+      person_id: "22269"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "George Cardin"
+      person_id: "38489"
+    - department: "design"
+      role: "lighting designer"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "projection designer"
+      name: "Michael Clark"
+      person_id: "78539"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Robert Charles Vallance"
+      person_id: "95034"
+    - department: "design"
+      role: "costume designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+  producers:
+    - role: "associate producer"
+      name: "Alexander Fraser"
+      person_id: "2620"
+    - role: "producer (in association with)"
+      name: "Helen Ward"
+      person_id: "45680"
+    - role: "producer"
+      name: "Joan Stein"
+      person_id: "56028"
+  crew:
+    - role: "production stage manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "stage manager"
+      name: "David Sugarman"
+      person_id: "22327"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2002-03-31"
+  last_week: "2002-06-02"
+  weeks: 10
+  total_gross: 1574221
+  total_attendance: 44594
+  total_performances: 57
+  average_ticket: 35.3
+  average_capacity_pct: 51.7
+  best_week: "2002-04-28"
+  best_week_gross: 195757
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2002-03-31"
+      gross: 136693
+      attendance: 3966
+      capacity_pct: 45.99
+      performances: 0
+    - week: "2002-04-07"
+      gross: 148985
+      attendance: 4332
+      capacity_pct: 50.23
+      performances: 0
+    - week: "2002-04-14"
+      gross: 128537
+      attendance: 3448
+      capacity_pct: 39.98
+      performances: 1
+    - week: "2002-04-21"
+      gross: 177159
+      attendance: 4530
+      capacity_pct: 52.53
+      performances: 8
+    - week: "2002-04-28"
+      gross: 195757
+      attendance: 5153
+      capacity_pct: 59.75
+      performances: 8
+    - week: "2002-05-05"
+      gross: 162678
+      attendance: 5072
+      capacity_pct: 58.81
+      performances: 8
+    - week: "2002-05-12"
+      gross: 142008
+      attendance: 3934
+      capacity_pct: 45.62
+      performances: 8
+    - week: "2002-05-19"
+      gross: 159741
+      attendance: 4479
+      capacity_pct: 51.94
+      performances: 8
+    - week: "2002-05-26"
+      gross: 153426
+      attendance: 4537
+      capacity_pct: 52.61
+      performances: 8
+    - week: "2002-06-02"
+      gross: 169237
+      attendance: 5143
+      capacity_pct: 59.64
+      performances: 8
+wikipedia:
+  title: "The Elephant Man (play)"
+  url: "https://en.wikipedia.org/wiki/The_Elephant_Man_%28play%29"
+  pageid: 3457639
+  match_score: 13
+  summary: "The Elephant Man is a play by Bernard Pomerance. Originally co-produced by Hampstead Theatre under Artistic Director Michael Rudman and Foco Novo under Roland Rees, the play premiered at Nuffield Studio, Lancaster, 24 October 1977 and transferred to Hampstead the following month, opening in London 7 November 1977. Rees directed.  The play was remounted in 1980 with Rees directing and some of the original cast reprising their roles at the National Theatre. The Elephant Man began its New York career off-Broadway at The Theatre of St. Peter's, moving to Broadway at the Booth Theatre in 1979, produced by Richmond Crinkley and Nelle Nugent and directed by Jack Hofsiss. David Bowie took over the lead as Merrick for several months in late 1980. The play closed in 1981 after eight previews and 916 regular performances, with revivals in 2002 and 2014.\nThe story is based on the life of Joseph Merrick, referred to in the script as John Merrick, who lived in Victorian London and is known for the extreme deformity of his body. The lead role of Merrick was originated by David Schofield, in a definitive performance. Subsequent productions starred actors including Philip Anglim, David Bowie, Mark …"
+  plot: "The Elephant Man opens with Frederick Treves, an up-and-coming surgeon, meeting his new employer Francis Carr-Gomm, the administrator of the London Hospital.\nRoss, the manager of a freak show, invites a crowd on Whitechapel Road to come view John Merrick, the Elephant Man.  Treves happens upon the freak show and is intrigued by Merrick's disorder.  He insists that he must study Merrick further; Ross agrees, for a fee. Ross then gives a lecture on Merrick's anatomy, making Merrick stand on display while Treves describes his condition to the audience.\nThe freak show travels to Brussels after being driven out of London by the police.  Merrick tries to converse with three freak show \"pinheads\", or people suffering from microcephaly and mental retardation.  The \"pinheads\" go onstage to sing \"We Are the Queens of the Congo\", but the police will not allow Merrick to perform, because they consider his condition \"indecent\".  Ross decides that Merrick is more trouble than he is worth, steals his savings, and sends him back to London.\nWhen Merrick arrives in London, his appearance incites a crowd to riot. The train's conductor and a policeman are able to fetch Treves to calm the situation. Treves takes Merrick to the London Hospital and interviews a woman, Nurse Sandwich, for the position of Merrick's caretaker.  Sandwich assures Treves that she has cared for lepers in Africa and is quite prepared for anything.  However, when she sees Merrick taking a bath, she bolts from the room and refuses to take the job.\nBishop How visits Merrick and declares him a \"true Christian in the rough\". He tells Treves he would like to educate Merrick in religion. Carr-Gomm argues with Bishop How about the importance of science versus the importance of religion. Carr-Gomm announces that, due to a letter he had printed in The Times, the people of London have donated enough money to allow Merrick to live at the hospital for life. Treves tells Gomm that he is glad Merrick now has a place where he can stay without being stared at, and is determined that Merrick should lead a normal life.\nWhen two attendants, Will and Snork, are caught peeking into Merrick's room, Will is fired and Snork is given a severe warning. Treves believes that it is important to enforce these rules, but Merrick worries what will happen to Will and his family. Merrick grew up in the workhouses, and wishes that no one had to suffer that fate. Treves says that it is just the way things are.\nJohn Merrick has a visitor by the name of Madge Kendal, an actress who came across Carr-Gomm's section in the newspaper. When Mrs. Kendal meets Merrick, she requires all of her self-control in order to disguise her horror at Merrick’s appearance. After several minutes of strained conversation, Merrick mentions he is reading Romeo and Juliet, and Mrs. Kendal shares her experience in the role of Juliet. Merrick amazes Mrs. Kendal with his thoughtful and sensitive views on Romeo and the nature of love. Mrs. Kendal says that she will bring some of her friends to meet Merrick, then shakes his hand and tells him how truly pleased she is to meet him.  Merrick dissolves into tears as Treves tells Mrs. Kendal that it is the first time a woman has ever shaken his hand.\nMrs. Kendal's high society friends visit Merrick and bring him gifts while he builds a model of St. Phillip's church with his one good hand. He tells Mrs. Kendal that St. Phillip’s Church is an imitation of grace, and his model is therefore an imitation of an imitation. When Treves comments that all of humanity is a mere illusion of heaven, Merrick says that God should have used both hands.  Merrick's new friends—Bishop How, Gomm, the Duchess, Princess Alexandra, Treves, and Mrs. Kendal—all comment upon how, in different ways, they see themselves reflected in him.  However, Treves notes that even though Merrick has become popular, his condition is worsening with time.\nMerrick tells Mrs. Kendal that he needs a mistress and suggests that he would …"
+  awards_text: "The first New York City production was off-Broadway, from January to March 1979 (73 shows). It transferred to Broadway in April 1979.\n\nHonor\n1979 Selection, The Burns Mantle Theater Yearbook, The Best Plays of 1978-1979"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Elephant Man
 
 *Revival play · opened 14 April 2002 at the Royale Theatre, New York*
+
+## Summary
+
+The Elephant Man is a play by Bernard Pomerance. Originally co-produced by Hampstead Theatre under Artistic Director Michael Rudman and Foco Novo under Roland Rees, the play premiered at Nuffield Studio, Lancaster, 24 October 1977 and transferred to Hampstead the following month, opening in London 7 November 1977. Rees directed.  The play was remounted in 1980 with Rees directing and some of the original cast reprising their roles at the National Theatre. The Elephant Man began its New York career off-Broadway at The Theatre of St. Peter's, moving to Broadway at the Booth Theatre in 1979, produced by Richmond Crinkley and Nelle Nugent and directed by Jack Hofsiss. David Bowie took over the lead as Merrick for several months in late 1980. The play closed in 1981 after eight previews and 916 regular performances, with revivals in 2002 and 2014.
+The story is based on the life of Joseph Merrick, referred to in the script as John Merrick, who lived in Victorian London and is known for the extreme deformity of his body. The lead role of Merrick was originated by David Schofield, in a definitive performance. Subsequent productions starred actors including Philip Anglim, David Bowie, Mark …
 
 ## Run
 
@@ -34,23 +294,37 @@ sources:
 | Previewed from | — |
 | Closed | 2002-06-02 |
 | Performances | 57 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Belgian Policeman | Christopher Duva, Edmond Genest, Joe Vincent |
+| Belgian Policeman | Christopher Duva |
+| Belgian Policeman | Edmond Genest |
+| Belgian Policeman | Joe Vincent |
 | Duchess | Jenna Stern |
-| Frederick Treves | Rupert Graves, Stevie Ray Dallimore |
+| Frederick Treves | Stevie Ray Dallimore |
+| Frederick Treves | Rupert Graves |
 | John Merrick | Billy Crudup |
 | London Policeman | Nick Toren |
-| Pinhead | Kate Burton, Lynn Wright |
+| Pinhead | Kate Burton |
+| Pinhead | Lynn Wright |
 | Pinhead Manager | James Riordan |
 | Ross | Jack Gilpin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -99,6 +373,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Arthur Gaffin |
 | stage manager | David Sugarman |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -110,17 +388,55 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 10 |
+| First report | 2002-03-31 |
+| Last report | 2002-06-02 |
+| Total gross | $1,574,221 |
+| Paid attendance | 44,594 |
+| Reported performances | 57 |
+| Average ticket | $35.30 |
+| Average capacity | 51.7% |
+| Best week | 2002-04-28 · $195,757 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The Elephant Man opens with Frederick Treves, an up-and-coming surgeon, meeting his new employer Francis Carr-Gomm, the administrator of the London Hospital.
+Ross, the manager of a freak show, invites a crowd on Whitechapel Road to come view John Merrick, the Elephant Man.  Treves happens upon the freak show and is intrigued by Merrick's disorder.  He insists that he must study Merrick further; Ross agrees, for a fee. Ross then gives a lecture on Merrick's anatomy, making Merrick stand on display while Treves describes his condition to the audience.
+The freak show travels to Brussels after being driven out of London by the police.  Merrick tries to converse with three freak show "pinheads", or people suffering from microcephaly and mental retardation.  The "pinheads" go onstage to sing "We Are the Queens of the Congo", but the police will not allow Merrick to perform, because they consider his condition "indecent".  Ross decides that Merrick is more trouble than he is worth, steals his savings, and sends him back to London.
+When Merrick arrives in London, his appearance incites a crowd to riot. The train's conductor and a policeman are able to fetch Treves to calm the situation. Treves takes Merrick to the London Hospital and interviews a woman, Nurse Sandwich, for the position of Merrick's caretaker.  Sandwich assures Treves that she has cared for lepers in Africa and is quite prepared for anything.  However, when she sees Merrick taking a bath, she bolts from the room and refuses to take the job.
+Bishop How visits Merrick and declares him a "true Christian in the rough". He tells Treves he would like to educate Merrick in religion. Carr-Gomm argues with Bishop How about the importance of science versus the importance of religion. Carr-Gomm announces that, due to a letter he had printed in The Times, the people of London have donated enough money to allow Merrick to live at the hospital for life. Treves tells Gomm that he is glad Merrick now has a place where he can stay without being stared at, and is determined that Merrick should lead a normal life.
+When two attendants, Will and Snork, are caught peeking into Merrick's room, Will is fired and Snork is given a severe warning. Treves believes that it is important to enforce these rules, but Merrick worries what will happen to Will and his family. Merrick grew up in the workhouses, and wishes that no one had to suffer that fate. Treves says that it is just the way things are.
+John Merrick has a visitor by the name of Madge Kendal, an actress who came across Carr-Gomm's section in the newspaper. When Mrs. Kendal meets Merrick, she requires all of her self-control in order to disguise her horror at Merrick’s appearance. After several minutes of strained conversation, Merrick mentions he is reading Romeo and Juliet, and Mrs. Kendal shares her experience in the role of Juliet. Merrick amazes Mrs. Kendal with his thoughtful and sensitive views on Romeo and the nature of love. Mrs. Kendal says that she will bring some of her friends to meet Merrick, then shakes his hand and tells him how truly pleased she is to meet him.  Merrick dissolves into tears as Treves tells Mrs. Kendal that it is the first time a woman has ever shaken his hand.
+Mrs. Kendal's high society friends visit Merrick and bring him gifts while he builds a model of St. Phillip's church with his one good hand. He tells Mrs. Kendal that St. Phillip’s Church is an imitation of grace, and his model is therefore an imitation of an imitation. When Treves comments that all of humanity is a mere illusion of heaven, Merrick says that God should have used both hands.  Merrick's new friends—Bishop How, Gomm, the Duchess, Princess Alexandra, Treves, and Mrs. Kendal—all comment upon how, in different ways, they see themselves reflected in him.  However, Treves notes that even though Merrick has become popular, his condition is worsening with time.
+Merrick tells Mrs. Kendal that he needs a mistress and suggests that he would …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Elephant Man (play)](https://en.wikipedia.org/wiki/The_Elephant_Man_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,25 +1,172 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322684"
 title: "Foolish Notion"
 slug: "foolish-notion-1945"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1945-03-13"
-closing_date: "1945-06-09"
-preview_date: null
-performances: 103
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1945-03-13"
+  closing: "1945-06-09"
+counts:
+  previews: null
+  performances: 103
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1945-03-13"
+      end: "1945-06-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Horatio Wing"
+      performer: "Aubrey Mather"
+      person_id: "7570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flora"
+      performer: "Barbara Kent"
+      person_id: "8275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gordon Roark"
+      performer: "Donald Cook"
+      person_id: "24209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Hapgood"
+      performer: "Henry Hull"
+      person_id: "46191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Happy Hapgood"
+      performer: "Joan H Shepard"
+      person_id: "55917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsie"
+      performer: "Maria Manton"
+      person_id: "73113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose"
+      performer: "Mildred Dunnock"
+      person_id: "79744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sophie Wang"
+      performer: "Tallulah Bankhead"
+      person_id: "102964"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Arthur Norris"
+      person_id: "7206"
+    - department: "music"
+      role: "music arranger"
+      name: "Arthur Norris"
+      person_id: "7206"
+    - department: "direction"
+      role: "director"
+      name: "John C Wilson"
+      person_id: "57054"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "producer"
+      name: "Guild"
+      person_id: "103933"
+  crew:
+    - role: "assistant stage manager"
+      name: "Frances Harison"
+      person_id: "34654"
+    - role: "general stage manager"
+      name: "Karl Nielsen"
+      person_id: "61921"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Foolish Notion
@@ -34,8 +181,14 @@ sources:
 | Previewed from | — |
 | Closed | 1945-06-09 |
 | Performances | 103 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +203,11 @@ sources:
 | Rose | Mildred Dunnock |
 | Sophie Wang | Tallulah Bankhead |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -87,6 +244,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Frances Harison |
 | general stage manager | Karl Nielsen |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -96,17 +257,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Philip Barry |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

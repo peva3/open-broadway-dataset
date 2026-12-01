@@ -1,30 +1,307 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-329763"
 title: "Mrs. Warren's Profession"
 slug: "mrs-warren-s-profession-2010"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2010-10-03"
-closing_date: "2010-11-28"
-preview_date: "2010-09-03"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "American Airlines Theatre"
-  city: "New York"
-  id: "5013"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: "2010-09-03"
+  opening: "2010-10-03"
+  closing: "2010-11-28"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "American Airlines Theatre"
+      city: "New York"
+      start: "2010-10-03"
+      end: "2010-11-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Frank Gardner"
+      performer: "Adam Driver"
+      person_id: "771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Gardner"
+      performer: "Cary Donaldson"
+      person_id: "15206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Kitty Warren"
+      performer: "Charlotte Maier"
+      person_id: "17345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Kitty Warren"
+      performer: "Cherry Jones"
+      person_id: "17485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Praed"
+      performer: "Edward Hibbert"
+      person_id: "27970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir George Crofts"
+      performer: "Mark Harelik"
+      person_id: "74653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Samuel Gardner"
+      performer: "Michael Siberry"
+      person_id: "79178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Samuel Gardner"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vivie Warren"
+      performer: "Sally Hawkins"
+      person_id: "97931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vivie Warren"
+      performer: "Stephanie Janssen"
+      person_id: "101144"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant director"
+      name: "Alexander Greenfield"
+      person_id: "2630"
+    - department: "direction"
+      role: "roundabout director of marketing and sales promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "director"
+      name: "Doug Hughes"
+      person_id: "25587"
+    - department: "direction"
+      role: "roundabout director of development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "roundabout associate artistic director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "design"
+      role: "costume designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "sound designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Nicole Moody"
+      person_id: "84789"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Peter Hoerburger"
+      person_id: "89225"
+    - department: "design"
+      role: "scenic designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "associate sound designer"
+      name: "brandon wolcott"
+      person_id: "112665"
+  producers: []
+  crew:
+    - role: "production manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "stage manager"
+      name: "Bryce McDonald"
+      person_id: "13334"
+    - role: "production stage manager"
+      name: "James FitzSimmons"
+      person_id: "51515"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2010-09-05"
+  last_week: "2010-11-28"
+  weeks: 13
+  total_gross: 2917482
+  total_attendance: 56201
+  total_performances: 65
+  average_ticket: 51.91
+  average_capacity_pct: 76.3
+  best_week: "2010-11-14"
+  best_week_gross: 266849
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2010-09-05"
+      gross: 134547
+      attendance: 3230
+      capacity_pct: 87.3
+      performances: 0
+    - week: "2010-09-12"
+      gross: 179981
+      attendance: 4167
+      capacity_pct: 80.44
+      performances: 0
+    - week: "2010-09-19"
+      gross: 219233
+      attendance: 4267
+      capacity_pct: 72.08
+      performances: 0
+    - week: "2010-09-26"
+      gross: 230352
+      attendance: 4222
+      capacity_pct: 71.32
+      performances: 0
+    - week: "2010-10-03"
+      gross: 205714
+      attendance: 5390
+      capacity_pct: 91.05
+      performances: 1
+    - week: "2010-10-10"
+      gross: 246629
+      attendance: 4383
+      capacity_pct: 74.04
+      performances: 8
+    - week: "2010-10-17"
+      gross: 251376
+      attendance: 4368
+      capacity_pct: 73.78
+      performances: 8
+    - week: "2010-10-24"
+      gross: 252797
+      attendance: 4392
+      capacity_pct: 74.19
+      performances: 8
+    - week: "2010-10-31"
+      gross: 238874
+      attendance: 4041
+      capacity_pct: 68.26
+      performances: 8
+    - week: "2010-11-07"
+      gross: 225904
+      attendance: 3971
+      capacity_pct: 67.08
+      performances: 8
+    - week: "2010-11-14"
+      gross: 266849
+      attendance: 4574
+      capacity_pct: 77.26
+      performances: 8
+    - week: "2010-11-21"
+      gross: 261305
+      attendance: 4682
+      capacity_pct: 79.09
+      performances: 8
+    - week: "2010-11-28"
+      gross: 203921
+      attendance: 4514
+      capacity_pct: 76.25
+      performances: 8
+wikipedia:
+  title: "Mrs. Warren's Profession"
+  url: "https://en.wikipedia.org/wiki/Mrs._Warren%27s_Profession"
+  pageid: 1562296
+  match_score: 4
+  summary: "Mrs Warren's Profession is a 1893 play by George Bernard Shaw, first performed in London in 1902. It was included in Shaw's 1898 collection Plays Unpleasant, alongside The Philanderer and Widowers' Houses. The story concerns a former prostitute, now a madam (brothel proprietor), who attempts to come to terms with her disapproving daughter. It is a problem play, offering social commentary to argue that prostitution was not caused by moral failure but by economic necessity. Shaw borrowed several elements from his own 1882 novel Cashel Byron's Profession, about a man who becomes a boxer due to limited employment opportunities."
+  plot: "Vivie Warren, a thoroughly modern young woman, has just graduated from the University of Cambridge with high honours in Mathematics (equal Third Wrangler). Her mother, Mrs Warren, who has been a distant figure during Vivie's childhood in boarding schools and college, arranges for her to meet her friend Mr Praed, a middle-aged, handsome architect, at the house where Vivie is staying. Mrs Warren arrives with her business partner, Sir George Crofts, who is attracted to Vivie despite their 25-year age difference. Vivie flirts with the youthful waster Frank Gardner. Frank's father, the Reverend Samuel Gardner, has a past history with Vivie's mother; indeed, he may be Vivie's out-of-wedlock father, making Vivie and Frank half-siblings. \nMrs Warren tells her daughter that following a destitute childhood she had gone into her profession due to absolute economic necessity. Having eventually saved enough money to buy into a business, she helped develop and run a chain of brothels across Europe. By her self-respect and self-control, she says, she pulled herself out of the gutter and lived a life of independence, able to provide her daughter with a first-rate education. Vivie is at first repulsed by the revelation of her mother's past, but then lauds her as a wonderful woman, \"stronger than all England\".\nHowever, her opinion changes when Vivie discovers that her mother continues to own and operate the business with Sir George Crofts, despite now being wealthy and no longer in financial need. She is appalled to learn that her mother takes pleasure in her work and has no intention of giving it up. Vivie takes an office job in the city and breaks off her relationship with Frank, vowing she will never marry. She disowns her mother, leaving Mrs Warren heartbroken."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Mrs. Warren's Profession
 
 *Revival play · opened 03 October 2010 at the American Airlines Theatre, New York*
+
+## Summary
+
+Mrs Warren's Profession is a 1893 play by George Bernard Shaw, first performed in London in 1902. It was included in Shaw's 1898 collection Plays Unpleasant, alongside The Philanderer and Widowers' Houses. The story concerns a former prostitute, now a madam (brothel proprietor), who attempts to come to terms with her disapproving daughter. It is a problem play, offering social commentary to argue that prostitution was not caused by moral failure but by economic necessity. Shaw borrowed several elements from his own 1882 novel Cashel Byron's Profession, about a man who becomes a boxer due to limited employment opportunities.
 
 ## Run
 
@@ -34,21 +311,39 @@ sources:
 | Previewed from | 2010-09-03 |
 | Closed | 2010-11-28 |
 | Performances | unknown |
-| Theatre | American Airlines Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | American Airlines Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Frank Gardner | Adam Driver, Cary Donaldson |
+| Frank Gardner | Cary Donaldson |
+| Frank Gardner | Adam Driver |
 | Mr. Praed | Edward Hibbert |
-| Mrs. Kitty Warren | Charlotte Maier, Cherry Jones |
-| Reverend Samuel Gardner | Michael Siberry, Peter Bradbury |
+| Mrs. Kitty Warren | Charlotte Maier |
+| Mrs. Kitty Warren | Cherry Jones |
+| Reverend Samuel Gardner | Michael Siberry |
+| Reverend Samuel Gardner | Peter Bradbury |
 | Sir George Crofts | Mark Harelik |
-| Vivie Warren | Sally Hawkins, Stephanie Janssen |
+| Vivie Warren | Stephanie Janssen |
+| Vivie Warren | Sally Hawkins |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -94,6 +389,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | James FitzSimmons |
 | stage manager | Bryce McDonald |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -103,17 +402,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Carol Rosegg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 13 |
+| First report | 2010-09-05 |
+| Last report | 2010-11-28 |
+| Total gross | $2,917,482 |
+| Paid attendance | 56,201 |
+| Reported performances | 65 |
+| Average ticket | $51.91 |
+| Average capacity | 76.3% |
+| Best week | 2010-11-14 · $266,849 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Vivie Warren, a thoroughly modern young woman, has just graduated from the University of Cambridge with high honours in Mathematics (equal Third Wrangler). Her mother, Mrs Warren, who has been a distant figure during Vivie's childhood in boarding schools and college, arranges for her to meet her friend Mr Praed, a middle-aged, handsome architect, at the house where Vivie is staying. Mrs Warren arrives with her business partner, Sir George Crofts, who is attracted to Vivie despite their 25-year age difference. Vivie flirts with the youthful waster Frank Gardner. Frank's father, the Reverend Samuel Gardner, has a past history with Vivie's mother; indeed, he may be Vivie's out-of-wedlock father, making Vivie and Frank half-siblings. 
+Mrs Warren tells her daughter that following a destitute childhood she had gone into her profession due to absolute economic necessity. Having eventually saved enough money to buy into a business, she helped develop and run a chain of brothels across Europe. By her self-respect and self-control, she says, she pulled herself out of the gutter and lived a life of independence, able to provide her daughter with a first-rate education. Vivie is at first repulsed by the revelation of her mother's past, but then lauds her as a wonderful woman, "stronger than all England".
+However, her opinion changes when Vivie discovers that her mother continues to own and operate the business with Sir George Crofts, despite now being wealthy and no longer in financial need. She is appalled to learn that her mother takes pleasure in her work and has no intention of giving it up. Vivie takes an office job in the city and breaks off her relationship with Frank, vowing she will never marry. She disowns her mother, leaving Mrs Warren heartbroken.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Mrs. Warren's Profession](https://en.wikipedia.org/wiki/Mrs._Warren%27s_Profession) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

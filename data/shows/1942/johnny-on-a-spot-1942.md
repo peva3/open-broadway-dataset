@@ -1,25 +1,278 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320702"
 title: "Johnny on a Spot"
 slug: "johnny-on-a-spot-1942"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1942-01-08"
-closing_date: "1942-01-10"
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1942-01-08"
+  closing: "1942-01-10"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1942-01-08"
+      end: "1942-01-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "McClure"
+      performer: "Arthur Marlowe"
+      person_id: "7171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Warden"
+      performer: "Ben Roberts"
+      person_id: "9279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chronicle Cameraman"
+      performer: "Burton Mallory"
+      person_id: "13581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor Lovett"
+      performer: "Charles Olcott"
+      person_id: "16803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pearl Lamonte"
+      performer: "Dennie Moore"
+      person_id: "22993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julie Glynn"
+      performer: "Edith Atwater"
+      person_id: "26998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara Webster"
+      performer: "Florence Sundstrom"
+      person_id: "34270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief of Police"
+      performer: "G Swayne Gordon"
+      person_id: "37377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dapper"
+      performer: "Garney Wilson"
+      person_id: "37621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flanagan"
+      performer: "Harry Meehan"
+      person_id: "44236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cameraman"
+      performer: "Jack Brainard"
+      person_id: "50099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Salesman"
+      performer: "Jack McCauley"
+      person_id: "50477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant of State Troopers"
+      performer: "John O'Malley"
+      person_id: "58259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Webster"
+      performer: "Joseph Sweeney"
+      person_id: "60048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicky Allen"
+      performer: "\"i\" Keenan Wynn"
+      person_id: "62941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Wigmore"
+      performer: "Michaell Harris"
+      person_id: "79323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucius"
+      performer: "Olvester Polk"
+      person_id: "86051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Kusick"
+      performer: "Paul Huber"
+      person_id: "87705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain of State Troopers"
+      performer: "Phil Sheridan"
+      person_id: "89627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chronicle Reporter"
+      performer: "Richard Karlan"
+      person_id: "92864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Creeper"
+      performer: "Sanford Bickert"
+      person_id: "98570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pepi Pisano"
+      performer: "Tito Vuolo"
+      person_id: "105171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heeler"
+      performer: "Tom Morrison"
+      person_id: "105524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doc Blossom"
+      performer: "Will Geer"
+      person_id: "109957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danny"
+      performer: "William Foran"
+      person_id: "110616"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Charles MacArthur"
+      person_id: "16673"
+    - department: "design"
+      role: "costume designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+  producers:
+    - role: "producer"
+      name: "John Shubert"
+      person_id: "58555"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Johnny on a Spot
@@ -34,8 +287,14 @@ sources:
 | Previewed from | — |
 | Closed | 1942-01-10 |
 | Performances | 4 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -67,7 +326,15 @@ sources:
 | Sergeant of State Troopers | John O'Malley |
 | Warden | Ben Roberts |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,24 +354,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | John Shubert |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Charles MacArthur |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

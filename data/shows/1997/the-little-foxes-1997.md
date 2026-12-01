@@ -1,30 +1,327 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324450"
 title: "The Little Foxes"
 slug: "the-little-foxes-1997"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1997-04-27"
-closing_date: "1997-06-15"
-preview_date: null
-performances: 57
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1997-04-27"
+  closing: "1997-06-15"
+counts:
+  previews: null
+  performances: 57
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "1997-04-27"
+      end: "1997-06-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Leo Hubbard"
+      performer: "Aaron Harpold"
+      person_id: "478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cal"
+      performer: "Allie Woods"
+      person_id: "3852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar Hubbard"
+      performer: "Brian Kerwin"
+      person_id: "12889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benjamin Hubbard"
+      performer: "Brian Murray"
+      person_id: "12918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cal"
+      performer: "Charles Turner"
+      person_id: "17067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar Hubbard"
+      performer: "Daniel Ahearn"
+      person_id: "20856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Addie"
+      performer: "Ethel Ayler"
+      person_id: "31933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Birdie Hubbard"
+      performer: "Frances Conroy"
+      person_id: "34578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leo Hubbard"
+      performer: "Frederick Weller"
+      person_id: "37094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benjamin Hubbard"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alexandra Giddens"
+      performer: "Jennifer Dundas"
+      person_id: "54515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Birdie Hubbard"
+      performer: "Jennifer Harmon"
+      person_id: "54538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horace Giddens"
+      performer: "Kenneth Welsh"
+      person_id: "63475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Addie"
+      performer: "Marjorie Johnson"
+      person_id: "74418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Marshall"
+      performer: "Richard E Council"
+      person_id: "92681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alexandra Giddens"
+      performer: "Stina Nielsen"
+      person_id: "101774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Regina Giddens"
+      performer: "Stockard Channing"
+      person_id: "101777"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Bob James"
+      person_id: "12039"
+    - department: "direction"
+      role: "lct director of development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Philip Schneidman"
+      person_id: "89844"
+    - department: "direction"
+      role: "lct director of marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "design"
+      role: "sound designer"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+  producers: []
+  crew:
+    - role: "lct production manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "stage manager"
+      name: "Jeff Lee"
+      person_id: "54195"
+    - role: "assistant stage manager"
+      name: "Julie Baldauff"
+      person_id: "61136"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1997-04-06"
+  last_week: "1997-06-15"
+  weeks: 11
+  total_gross: 1759936
+  total_attendance: 65952
+  total_performances: 57
+  average_ticket: 26.69
+  average_capacity_pct: 72.1
+  best_week: "1997-04-20"
+  best_week_gross: 182091
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1997-04-06"
+      gross: 88021
+      attendance: 3868
+      capacity_pct: 87.83
+      performances: 0
+    - week: "1997-04-13"
+      gross: 168984
+      attendance: 7630
+      capacity_pct: 86.63
+      performances: 0
+    - week: "1997-04-20"
+      gross: 182091
+      attendance: 7700
+      capacity_pct: 87.42
+      performances: 0
+    - week: "1997-04-27"
+      gross: 173555
+      attendance: 7111
+      capacity_pct: 80.73
+      performances: 1
+    - week: "1997-05-04"
+      gross: 175297
+      attendance: 6553
+      capacity_pct: 74.4
+      performances: 8
+    - week: "1997-05-11"
+      gross: 177219
+      attendance: 5859
+      capacity_pct: 66.52
+      performances: 8
+    - week: "1997-05-18"
+      gross: 172237
+      attendance: 5706
+      capacity_pct: 64.78
+      performances: 8
+    - week: "1997-05-25"
+      gross: 159433
+      attendance: 5291
+      capacity_pct: 60.07
+      performances: 8
+    - week: "1997-06-01"
+      gross: 146701
+      attendance: 5211
+      capacity_pct: 59.16
+      performances: 8
+    - week: "1997-06-08"
+      gross: 161384
+      attendance: 5764
+      capacity_pct: 65.44
+      performances: 8
+    - week: "1997-06-15"
+      gross: 155014
+      attendance: 5259
+      capacity_pct: 59.71
+      performances: 8
+wikipedia:
+  title: "The Little Foxes"
+  url: "https://en.wikipedia.org/wiki/The_Little_Foxes"
+  pageid: 66627
+  match_score: 4
+  summary: "The Little Foxes is a 1939 play by Lillian Hellman, considered a classic of 20th century drama. Its title comes from Chapter 2, Verse 15, of the Song of Solomon in the King James version of the Bible, which reads, \"Take us the foxes, the little foxes, that spoil the vines: for our vines have tender grapes.\"  Set in a small town in Alabama in 1900, it focuses on the struggle for control of a family business. Tallulah Bankhead starred in the original production as Regina Hubbard Giddens."
+  plot: "The play's focus is Southerner Regina Hubbard Giddens, who struggles for wealth and freedom within the confines of an early 20th-century society where fathers considered only sons as their legal heirs. As a result of this practice, while her two avaricious brothers have wielded the family inheritance into two independently substantial fortunes, she has had to rely upon her manipulation of her cautious, timid, browbeaten husband, Horace.  He is no businessman, just her financial support; although he is pliable enough for her ambition, that ambition has driven him into becoming merely the tool of her insatiable greed.\nHer brother Oscar married Birdie, his much-maligned alcoholic wife, solely to acquire her family's plantation and cotton fields. Oscar now wants to join forces with his brother, Benjamin, to construct a cotton mill. They need an additional $75,000 and approach Regina, asking her to invest in the project. Oscar initially proposes marriage between his son Leo and Regina's daughter Alexandra—first cousins—as a means of getting Horace's money, but Horace and Alexandra are repulsed by the suggestion, as is Birdie. Horace refuses when Regina asks him outright for the money, so Leo, a bank teller, is pressured into stealing Horace's railroad bonds from the bank's safe deposit box.\nHorace, after discovering this, tells Regina he is going to change his will in favor of their daughter, and also claim he gave Leo the bonds as a loan, thereby cutting Regina out of the deal completely. When he has a heart attack during this chat, she makes no effort to help him. He dies within hours, without anyone knowing his plan and before changing his will. This leaves Regina free to blackmail her brothers by threatening to report Leo's theft unless they give her 75% ownership in the cotton mill. (It is, in Regina's mind, a fair exchange for the stolen bonds.) The price Regina ultimately pays for her evil deeds is the loss of her daughter's love and respect. Regina's actions cause Alexandra to finally understand the importance of not idly watching people do evil. She tells Regina she will not watch her be \"one who eats the earth,\" and abandons her. Having let her husband die, alienated her brothers, and driven away her only child, Regina is left wealthy but completely alone."
+  awards_text: "Tallulah Bankhead won Variety magazine's citation as best actress of the 1938–39 Broadway season."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Little Foxes
 
 *Revival play · opened 27 April 1997 at the Vivian Beaumont Theatre, New York*
+
+## Summary
+
+The Little Foxes is a 1939 play by Lillian Hellman, considered a classic of 20th century drama. Its title comes from Chapter 2, Verse 15, of the Song of Solomon in the King James version of the Bible, which reads, "Take us the foxes, the little foxes, that spoil the vines: for our vines have tender grapes."  Set in a small town in Alabama in 1900, it focuses on the struggle for control of a family business. Tallulah Bankhead starred in the original production as Regina Hubbard Giddens.
 
 ## Run
 
@@ -34,25 +331,42 @@ sources:
 | Previewed from | — |
 | Closed | 1997-06-15 |
 | Performances | 57 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Addie | Ethel Ayler, Marjorie Johnson |
-| Alexandra Giddens | Jennifer Dundas, Stina Nielsen |
-| Benjamin Hubbard | Brian Murray, Jack Davidson |
-| Birdie Hubbard | Frances Conroy, Jennifer Harmon |
-| Cal | Allie Woods, Charles Turner |
+| Addie | Ethel Ayler |
+| Addie | Marjorie Johnson |
+| Alexandra Giddens | Stina Nielsen |
+| Alexandra Giddens | Jennifer Dundas |
+| Benjamin Hubbard | Brian Murray |
+| Benjamin Hubbard | Jack Davidson |
+| Birdie Hubbard | Frances Conroy |
+| Birdie Hubbard | Jennifer Harmon |
+| Cal | Charles Turner |
+| Cal | Allie Woods |
 | Horace Giddens | Kenneth Welsh |
-| Leo Hubbard | Aaron Harpold, Frederick Weller |
-| Oscar Hubbard | Brian Kerwin, Daniel Ahearn |
+| Leo Hubbard | Frederick Weller |
+| Leo Hubbard | Aaron Harpold |
+| Oscar Hubbard | Brian Kerwin |
+| Oscar Hubbard | Daniel Ahearn |
 | Regina Giddens | Stockard Channing |
 | William Marshall | Richard E Council |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -97,6 +411,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | lct production manager | Jeff Hamlin |
 | stage manager | Jeff Lee |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -106,17 +424,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production consultant | Joan Houseman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 1997-04-06 |
+| Last report | 1997-06-15 |
+| Total gross | $1,759,936 |
+| Paid attendance | 65,952 |
+| Reported performances | 57 |
+| Average ticket | $26.69 |
+| Average capacity | 72.1% |
+| Best week | 1997-04-20 · $182,091 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play's focus is Southerner Regina Hubbard Giddens, who struggles for wealth and freedom within the confines of an early 20th-century society where fathers considered only sons as their legal heirs. As a result of this practice, while her two avaricious brothers have wielded the family inheritance into two independently substantial fortunes, she has had to rely upon her manipulation of her cautious, timid, browbeaten husband, Horace.  He is no businessman, just her financial support; although he is pliable enough for her ambition, that ambition has driven him into becoming merely the tool of her insatiable greed.
+Her brother Oscar married Birdie, his much-maligned alcoholic wife, solely to acquire her family's plantation and cotton fields. Oscar now wants to join forces with his brother, Benjamin, to construct a cotton mill. They need an additional $75,000 and approach Regina, asking her to invest in the project. Oscar initially proposes marriage between his son Leo and Regina's daughter Alexandra—first cousins—as a means of getting Horace's money, but Horace and Alexandra are repulsed by the suggestion, as is Birdie. Horace refuses when Regina asks him outright for the money, so Leo, a bank teller, is pressured into stealing Horace's railroad bonds from the bank's safe deposit box.
+Horace, after discovering this, tells Regina he is going to change his will in favor of their daughter, and also claim he gave Leo the bonds as a loan, thereby cutting Regina out of the deal completely. When he has a heart attack during this chat, she makes no effort to help him. He dies within hours, without anyone knowing his plan and before changing his will. This leaves Regina free to blackmail her brothers by threatening to report Leo's theft unless they give her 75% ownership in the cotton mill. (It is, in Regina's mind, a fair exchange for the stolen bonds.) The price Regina ultimately pays for her evil deeds is the loss of her daughter's love and respect. Regina's actions cause Alexandra to finally understand the importance of not idly watching people do evil. She tells Regina she will not watch her be "one who eats the earth," and abandons her. Having let her husband die, alienated her brothers, and driven away her only child, Regina is left wealthy but completely alone.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Little Foxes](https://en.wikipedia.org/wiki/The_Little_Foxes) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

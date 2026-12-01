@@ -1,30 +1,404 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318304"
 title: "Valley Forge"
 slug: "valley-forge-1934"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1934-12-10"
-closing_date: null
-preview_date: null
-performances: 58
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Guild Theatre"
-  city: "New York"
-  id: "7024"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1934-12-10"
+  closing: null
+counts:
+  previews: null
+  performances: 58
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Guild Theatre"
+      city: "New York"
+      start: "1934-12-10"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "First Soldier"
+      performer: "Alan Bandler"
+      person_id: "1755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spad"
+      performer: "Alan Bunce"
+      person_id: "1775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marty"
+      performer: "Alexander Mirsky"
+      person_id: "2672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Charles Drummond"
+      person_id: "16197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mason"
+      performer: "Charles Ellis"
+      person_id: "16250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Conway"
+      performer: "Charles Francis"
+      person_id: "16301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Cora Burlar"
+      person_id: "19674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Cynthia Sherwood"
+      person_id: "20234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marquis de Lafayette"
+      performer: "Edward Trevor"
+      person_id: "28345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Eleanor Eckstein"
+      person_id: "29026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Folsom"
+      performer: "Erskine Sanford"
+      person_id: "31685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Auntie"
+      performer: "Florence Gerald"
+      person_id: "34054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tavis"
+      performer: "Frances Sage"
+      person_id: "34813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Cutting"
+      performer: "George Coulouris"
+      person_id: "38546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Civilian"
+      performer: "George Spaulding"
+      person_id: "39420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teague"
+      performer: "Grover Burgess"
+      person_id: "42123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar"
+      performer: "Hans Hansen"
+      person_id: "43103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Stirling"
+      performer: "Harold Elliott"
+      person_id: "43264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Varnum"
+      performer: "Harold Gould"
+      person_id: "43290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Harvie"
+      performer: "Harold Tucker"
+      person_id: "43456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minto"
+      performer: "Harry Hermsen"
+      person_id: "44046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neil"
+      performer: "Hendrik Booraem"
+      person_id: "45877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Jean Sennott"
+      person_id: "53745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jock"
+      performer: "Jock McGraw"
+      person_id: "56178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Hoysradt"
+      person_id: "57760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rafe"
+      performer: "John Sennott"
+      person_id: "58532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Katherine Standing"
+      person_id: "62392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Philipse"
+      performer: "Margalo Gillmore"
+      person_id: "72266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Maurice Sackett"
+      person_id: "77221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Max Weiser"
+      person_id: "77434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Nicolai Pesce"
+      person_id: "84754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Captain"
+      performer: "Philip Foster"
+      person_id: "89716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General George Washington"
+      performer: "Philip Merivale"
+      person_id: "89793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Soldier"
+      performer: "Philip Robinson"
+      person_id: "89828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir William Howe"
+      performer: "Reginald Mason"
+      person_id: "92051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick"
+      performer: "Robert Thomsen"
+      person_id: "94895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieut. Col. Lucifer Tench"
+      performer: "Stanley Ridges"
+      person_id: "100942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fielding"
+      performer: "Stephen Appleby"
+      person_id: "101191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew"
+      performer: "Thaddeus Clancy"
+      person_id: "103635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alcock"
+      performer: "Victor Killian"
+      person_id: "107191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Soldier"
+      performer: "Wallace Acton"
+      person_id: "108807"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "John Houseman"
+      person_id: "57753"
+    - department: "design"
+      role: "scenic designer"
+      name: "Kate Drain Lawson"
+      person_id: "62023"
+  producers:
+    - role: "producer"
+      name: "Guild"
+      person_id: "103933"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Valley Forge (play)"
+  url: "https://en.wikipedia.org/wiki/Valley_Forge_%28play%29"
+  pageid: 6954299
+  match_score: 13
+  summary: "Valley Forge is a 1934 three-act historical play by Maxwell Anderson, about the winter that George Washington spent in Valley Forge. It has four settings, a large cast, and slow pacing. It concerns Washington's struggle to keep faith with his soldiers amidst intrigue from General Howe and the British Army in Philadelphia, and despite little support and outright treachery from the Continental Congress. Like the playwright's earlier historical dramas, Elizabeth the Queen and Mary of Scotland, the play's action, though set in historical circumstances, is fictional.\nThe play was produced by the Theatre Guild and staged by Herbert Biberman and John Houseman. A minuet dance within the play was choreographed by Martha Graham, and had music arranged by Max Weiser. The settings were designed by Kate Drain Lawson and costumes by Carroll French. The original production starred Philip Merivale as George Washington. The play has had no Broadway revival, but was adapted for television on several occasions, starting in 1950."
+  plot: "The play opens with the interior of a one-room bunkhouse in Valley Forge. A dozen ragged Continental soldiers call it home, but not for long. Hunger, illness, the cold and lack of supplies are driving them to drift away, back to their real homes. When General Washington comes by with the Marquis de Lafayette to inspect the encampment, the men tell him of their wants and fear that Congress will neither pay nor supply them. They need to go home to hunt food for their families. Washington, though he shares their concern about Congress, implores them to stay despite their sufferings. If you leave now, he tells them, there will be no revolution left when you return.\nMeanwhile, at a ballroom in Philadelphia where British officers are being entertained by loyalist families, General Howe meets Mary Philipse, now Mistress Morris, who was once close to a young George Washington. Howe decides to propose negotiations to Washington, using Mary as initial go between. He has heard that France is close to signing a Treaty of Alliance with America, and is anxious to negotiate before Washington hears the news. At first reluctant, she agrees to visit Washington at his camp, bringing Howe's offer with her. The next evening Mary meets with Washington. Though a committed loyalist she is ambivalent about persuading him to meet with Howe. Later, Washington and his staff discuss the proposal and he decides to accept the offer to meet.\nThe next morning, the bunkhouse soldiers argue about General Conway. He has made disparaging remarks about Washington to other senior officers. Conway has also met with two representatives of Congress in the camp, from a group trying to surrender to the British in order to restore trade. Washington confronts Conway and drives the two representatives out of camp. But he is concerned to alleviate the sufferings of his soldiers, which he feels can only be done by holding the army together to negotiate from strength.\nWashington meets with Howe in a barn on Hay Island in the Delaware River. Howe warns Washington that his own tenure as commander of British forces in North America is ending, and the next general sent out may well be harder to deal with. Washington is torn by doubt, but his soldiers and aides shout to him not to give in, that they want liberty more than food or clothing. Washington breaks off the negotiations and reassures his men that their joint cause will continue its struggle. He observes to his men that \"This liberty will look easy by and by when nobody dies to get it.\""
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Valley Forge
 
 *Original play · opened 10 December 1934 at the Guild Theatre, New York*
+
+## Summary
+
+Valley Forge is a 1934 three-act historical play by Maxwell Anderson, about the winter that George Washington spent in Valley Forge. It has four settings, a large cast, and slow pacing. It concerns Washington's struggle to keep faith with his soldiers amidst intrigue from General Howe and the British Army in Philadelphia, and despite little support and outright treachery from the Continental Congress. Like the playwright's earlier historical dramas, Elizabeth the Queen and Mary of Scotland, the play's action, though set in historical circumstances, is fictional.
+The play was produced by the Theatre Guild and staged by Herbert Biberman and John Houseman. A minuet dance within the play was choreographed by Martha Graham, and had music arranged by Max Weiser. The settings were designed by Kate Drain Lawson and costumes by Carroll French. The original production starred Philip Merivale as George Washington. The play has had no Broadway revival, but was adapted for television on several occasions, starting in 1950.
 
 ## Run
 
@@ -34,8 +408,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 58 |
-| Theatre | Guild Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Guild Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +433,11 @@ sources:
 | General Stirling | Harold Elliott |
 | General Varnum | Harold Gould |
 | Jock | Jock McGraw |
-| Lady | Cora Burlar, Cynthia Sherwood, Eleanor Eckstein, Jean Sennott, Katherine Standing |
+| Lady | Cora Burlar |
+| Lady | Cynthia Sherwood |
+| Lady | Eleanor Eckstein |
+| Lady | Jean Sennott |
+| Lady | Katherine Standing |
 | Lieut. Col. Lucifer Tench | Stanley Ridges |
 | Lieutenant Cutting | George Coulouris |
 | Marquis de Lafayette | Edward Trevor |
@@ -63,7 +447,9 @@ sources:
 | Minto | Harry Hermsen |
 | Mr. Folsom | Erskine Sanford |
 | Mr. Harvie | Harold Tucker |
-| Musician | Maurice Sackett, Max Weiser, Nicolai Pesce |
+| Musician | Maurice Sackett |
+| Musician | Max Weiser |
+| Musician | Nicolai Pesce |
 | Neil | Hendrik Booraem |
 | Nick | Robert Thomsen |
 | Oscar | Hans Hansen |
@@ -74,9 +460,18 @@ sources:
 | Tavis | Frances Sage |
 | Teague | Grover Burgess |
 | Third Soldier | Wallace Acton |
-| Unnamed role | Charles Drummond, John Hoysradt |
+| Unnamed role | Charles Drummond |
+| Unnamed role | John Hoysradt |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -96,25 +491,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Guild |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Maxwell Anderson |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play opens with the interior of a one-room bunkhouse in Valley Forge. A dozen ragged Continental soldiers call it home, but not for long. Hunger, illness, the cold and lack of supplies are driving them to drift away, back to their real homes. When General Washington comes by with the Marquis de Lafayette to inspect the encampment, the men tell him of their wants and fear that Congress will neither pay nor supply them. They need to go home to hunt food for their families. Washington, though he shares their concern about Congress, implores them to stay despite their sufferings. If you leave now, he tells them, there will be no revolution left when you return.
+Meanwhile, at a ballroom in Philadelphia where British officers are being entertained by loyalist families, General Howe meets Mary Philipse, now Mistress Morris, who was once close to a young George Washington. Howe decides to propose negotiations to Washington, using Mary as initial go between. He has heard that France is close to signing a Treaty of Alliance with America, and is anxious to negotiate before Washington hears the news. At first reluctant, she agrees to visit Washington at his camp, bringing Howe's offer with her. The next evening Mary meets with Washington. Though a committed loyalist she is ambivalent about persuading him to meet with Howe. Later, Washington and his staff discuss the proposal and he decides to accept the offer to meet.
+The next morning, the bunkhouse soldiers argue about General Conway. He has made disparaging remarks about Washington to other senior officers. Conway has also met with two representatives of Congress in the camp, from a group trying to surrender to the British in order to restore trade. Washington confronts Conway and drives the two representatives out of camp. But he is concerned to alleviate the sufferings of his soldiers, which he feels can only be done by holding the army together to negotiate from strength.
+Washington meets with Howe in a barn on Hay Island in the Delaware River. Howe warns Washington that his own tenure as commander of British forces in North America is ending, and the next general sent out may well be harder to deal with. Washington is torn by doubt, but his soldiers and aides shout to him not to give in, that they want liberty more than food or clothing. Washington breaks off the negotiations and reassures his men that their joint cause will continue its struggle. He observes to his men that "This liberty will look easy by and by when nobody dies to get it."
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Valley Forge (play)](https://en.wikipedia.org/wiki/Valley_Forge_%28play%29) (CC BY-SA).

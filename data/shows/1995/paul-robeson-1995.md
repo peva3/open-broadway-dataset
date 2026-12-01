@@ -1,30 +1,164 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-9304"
 title: "Paul Robeson"
 slug: "paul-robeson-1995"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1995-12-20"
-closing_date: "1995-12-31"
-preview_date: null
-performances: 14
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1995-12-20"
+  closing: "1995-12-31"
+counts:
+  previews: null
+  performances: 14
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "1995-12-20"
+      end: "1995-12-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Paul Robeson"
+      performer: "Avery Brooks"
+      person_id: "7828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lawrence Brown"
+      performer: "Ernie Scott"
+      person_id: "31653"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger"
+      name: "Ernie Scott"
+      person_id: "31653"
+    - department: "music"
+      role: "orchestrator"
+      name: "Eva C Brooks"
+      person_id: "32580"
+    - department: "direction"
+      role: "choreographer"
+      name: "Dianne McIntyre"
+      person_id: "23428"
+    - department: "direction"
+      role: "director"
+      name: "Harold Scott"
+      person_id: "43423"
+    - department: "design"
+      role: "lighting designer"
+      name: "Shirley Prendergast"
+      person_id: "99946"
+    - department: "design"
+      role: "sound designer"
+      name: "Tom Gould"
+      person_id: "105413"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Anne Strickland Squadron"
+      person_id: "5922"
+  crew:
+    - role: "production stage manager"
+      name: "Doug Hosney"
+      person_id: "25586"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1995-12-24"
+  last_week: "1995-12-31"
+  weeks: 2
+  total_gross: 324843
+  total_attendance: 9735
+  total_performances: 14
+  average_ticket: 33.37
+  average_capacity_pct: 75.6
+  best_week: "1995-12-31"
+  best_week_gross: 215968
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1995-12-24"
+      gross: 108875
+      attendance: 3628
+      capacity_pct: 56.34
+      performances: 6
+    - week: "1995-12-31"
+      gross: 215968
+      attendance: 6107
+      capacity_pct: 94.83
+      performances: 8
+wikipedia:
+  title: "Paul Robeson"
+  url: "https://en.wikipedia.org/wiki/Paul_Robeson"
+  pageid: 23229
+  match_score: 4
+  summary: "Paul Leroy Robeson ( ROHB-sən; April 9, 1898 – January 23, 1976) was an American bass-baritone concert artist, actor, professional football player, and activist who became famous both for his cultural accomplishments and for his political stances.\nIn 1915, Robeson won an academic scholarship to Rutgers College in New Brunswick, New Jersey, where he was the only African-American student. While at Rutgers, he was twice named a consensus All-American in football and was elected class valedictorian. He earned his LLB degree from Columbia Law School while playing in the National Football League (NFL). After graduation, he became a figure in the Harlem Renaissance, with performances in Eugene O'Neill's The Emperor Jones and All God's Chillun Got Wings.\nRobeson performed in Britain in the touring melodrama Voodoo in 1922, and in Emperor Jones in 1925. In 1928, he scored a major success in the London premiere of Show Boat. Living in London for several years with his wife Eslanda, Robeson continued to establish himself as a concert artist, and he starred in a London production of Othello, the first of three productions of the play over the course of his career. He also gained attention in …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Paul Robeson
 
 *Revival play · opened 20 December 1995 at the Longacre Theatre, New York*
+
+## Summary
+
+Paul Leroy Robeson ( ROHB-sən; April 9, 1898 – January 23, 1976) was an American bass-baritone concert artist, actor, professional football player, and activist who became famous both for his cultural accomplishments and for his political stances.
+In 1915, Robeson won an academic scholarship to Rutgers College in New Brunswick, New Jersey, where he was the only African-American student. While at Rutgers, he was twice named a consensus All-American in football and was elected class valedictorian. He earned his LLB degree from Columbia Law School while playing in the National Football League (NFL). After graduation, he became a figure in the Harlem Renaissance, with performances in Eugene O'Neill's The Emperor Jones and All God's Chillun Got Wings.
+Robeson performed in Britain in the touring melodrama Voodoo in 1922, and in Emperor Jones in 1925. In 1928, he scored a major success in the London premiere of Show Boat. Living in London for several years with his wife Eslanda, Robeson continued to establish himself as a concert artist, and he starred in a London production of Othello, the first of three productions of the play over the course of his career. He also gained attention in …
 
 ## Run
 
@@ -34,8 +168,14 @@ sources:
 | Previewed from | — |
 | Closed | 1995-12-31 |
 | Performances | 14 |
-| Theatre | Longacre Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +184,11 @@ sources:
 | Lawrence Brown | Ernie Scott |
 | Paul Robeson | Avery Brooks |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -84,6 +228,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Doug Hosney |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -92,17 +240,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Philip Hayes Dean |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 2 |
+| First report | 1995-12-24 |
+| Last report | 1995-12-31 |
+| Total gross | $324,843 |
+| Paid attendance | 9,735 |
+| Reported performances | 14 |
+| Average ticket | $33.37 |
+| Average capacity | 75.6% |
+| Best week | 1995-12-31 · $215,968 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Paul Robeson](https://en.wikipedia.org/wiki/Paul_Robeson) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

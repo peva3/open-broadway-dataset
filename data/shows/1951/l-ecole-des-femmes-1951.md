@@ -1,25 +1,181 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321134"
 title: "L'Ecole Des Femmes"
 slug: "l-ecole-des-femmes-1951"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1951-03-18"
-closing_date: "1951-04-03"
-preview_date: null
-performances: 22
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "ANTA Washington Square Theatre"
-  city: "New York"
-  id: "5387"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1951-03-18"
+  closing: "1951-04-03"
+counts:
+  previews: null
+  performances: 22
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "ANTA Washington Square Theatre"
+      city: "New York"
+      start: "1951-03-18"
+      end: "1951-04-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Agnes"
+      performer: "Dominique Blanchar"
+      person_id: "23884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alain"
+      performer: "Fernand Rene"
+      person_id: "33698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Enrique"
+      performer: "Georges Riquier"
+      person_id: "39665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horace"
+      performer: "Jean Richard"
+      person_id: "53721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chrysalde"
+      performer: "Leo Lapara"
+      person_id: "66101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arnolphe"
+      performer: "Louis Jouvet"
+      person_id: "69143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Notary"
+      performer: "Michel Etcheverry"
+      person_id: "79339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgette"
+      performer: "Monique Melinand"
+      person_id: "81678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oronte"
+      performer: "Pierre Renoir"
+      person_id: "90182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Notary's Clerk"
+      performer: "Rene Besson"
+      person_id: "92143"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Vittorio Rieti"
+      person_id: "108105"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Louis Jouvet"
+      person_id: "69143"
+    - department: "direction"
+      role: "director"
+      name: "Marthe Herlin"
+      person_id: "75189"
+    - department: "design"
+      role: "costume designer"
+      name: "Christian Berard"
+      person_id: "17806"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # L'Ecole Des Femmes
@@ -34,8 +190,14 @@ sources:
 | Previewed from | — |
 | Closed | 1951-04-03 |
 | Performances | 22 |
-| Theatre | ANTA Washington Square Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | ANTA Washington Square Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +214,11 @@ sources:
 | The Notary | Michel Etcheverry |
 | The Notary's Clerk | Rene Besson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -79,24 +245,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Molière |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,25 +1,206 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314588"
 title: "The World Waits"
 slug: "the-world-waits-1933"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1933-10-25"
-closing_date: null
-preview_date: null
-performances: 30
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Little Theatre"
-  city: "New York"
-  id: "7027"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1933-10-25"
+  closing: null
+counts:
+  previews: null
+  performances: 30
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Little Theatre"
+      city: "New York"
+      start: "1933-10-25"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Hartley"
+      performer: "Blaine Cordner"
+      person_id: "11686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McGregor"
+      performer: "Charles Gerrard"
+      person_id: "16344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hawkins"
+      performer: "Charles Quigley"
+      person_id: "16866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kelly"
+      performer: "Donald Gallaher"
+      person_id: "24249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Williams"
+      performer: "Eric Kalkhurst"
+      person_id: "31179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frensen"
+      performer: "Hans Sandquist"
+      person_id: "43121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johansen"
+      performer: "John Fredrik"
+      person_id: "57490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McKenzie"
+      performer: "Joseph King"
+      person_id: "59727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burroughs"
+      performer: "Millard Mitchell"
+      person_id: "79956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hellman"
+      performer: "Mitchell Harris"
+      person_id: "81196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Collins"
+      performer: "Neil McFee"
+      person_id: "84148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royce"
+      performer: "Philip E Truex"
+      person_id: "89709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brice"
+      performer: "Reed Brown Jr."
+      person_id: "91941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donahue"
+      performer: "Russell Morrison"
+      person_id: "96982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenks"
+      performer: "Victor Beecroft"
+      person_id: "107131"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Frank Merlin"
+      person_id: "35770"
+    - department: "design"
+      role: "scenic designer"
+      name: "Arne Lundborg"
+      person_id: "6682"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The World Waits
@@ -34,8 +215,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 30 |
-| Theatre | Little Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Little Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +244,15 @@ sources:
 | Royce | Philip E Truex |
 | Williams | Eric Kalkhurst |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -71,25 +266,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Arne Lundborg |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | George F Hummel |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

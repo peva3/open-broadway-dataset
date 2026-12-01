@@ -1,30 +1,155 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323469"
 title: "The Green Bay Tree"
 slug: "the-green-bay-tree-1951"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1951-02-01"
-closing_date: "1951-02-17"
-preview_date: null
-performances: 20
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1951-02-01"
+  closing: "1951-02-17"
+counts:
+  previews: null
+  performances: 20
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1951-02-01"
+      end: "1951-02-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Leonora Yale"
+      performer: "Anne Crawford"
+      person_id: "5794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julian"
+      performer: "Denholm Elliott"
+      person_id: "22928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trump"
+      performer: "Francis Compton"
+      person_id: "34979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Dulcimer"
+      performer: "Joseph Schildkraut"
+      person_id: "60000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Owen"
+      performer: "Mercer McLeod"
+      person_id: "78222"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Shepard Traube"
+      person_id: "99749"
+    - department: "design"
+      role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers: []
+  crew:
+    - role: "stage manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "assistant stage manager"
+      name: "Bob Myerson"
+      person_id: "12103"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Green Bay Tree"
+  url: "https://en.wikipedia.org/wiki/The_Green_Bay_Tree"
+  pageid: 40423556
+  match_score: 9
+  summary: "The Green Bay Tree is a 1933 three-act drama written by Mordaunt Shairp that explores a \"half-suggested homosexual relationship\" between a man and his protégé or, in the words of one critic \"a rich hot-house sybarite\" and someone \"he adopted at a tender age and has reared in emasculating luxury\". It was included in Burns Mantle's The Best Plays of 1933-1934.\nThe play premiered at St Martin's Theatre in London's West End on 25 January 1933 and had a highly successful run of 217 performances, closing on 19 August 1933. It was directed by Marguerite Rea and the cast included Hugh Williams (the author's stepson) as Julian, Catherine Lacey as Leonora, Frank Vosper as Mr. Dulcimer, Herbert Lomas as Mr. Owen and Henry Hewitt as Trump.\nIts Broadway premiere was produced and staged by Jed Harris with scenic design by Robert Edmond Jones. The play was a hit, running for 166 performances from 20 October 1933 to March 1934 at the Cort Theatre. Laurence Olivier appeared as Julian, Jill Esmond as Leonora, James Dale as Mr. Dulcimer, O. P. Heggie as Mr Owen and Leo G. Carroll as Trump. It was Heggie's final Broadway role. Harris's direction was lauded for its subtlety. Decades later, Olivier …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Green Bay Tree
 
 *Revival play · opened 01 February 1951 at the John Golden Theatre, New York*
+
+## Summary
+
+The Green Bay Tree is a 1933 three-act drama written by Mordaunt Shairp that explores a "half-suggested homosexual relationship" between a man and his protégé or, in the words of one critic "a rich hot-house sybarite" and someone "he adopted at a tender age and has reared in emasculating luxury". It was included in Burns Mantle's The Best Plays of 1933-1934.
+The play premiered at St Martin's Theatre in London's West End on 25 January 1933 and had a highly successful run of 217 performances, closing on 19 August 1933. It was directed by Marguerite Rea and the cast included Hugh Williams (the author's stepson) as Julian, Catherine Lacey as Leonora, Frank Vosper as Mr. Dulcimer, Herbert Lomas as Mr. Owen and Henry Hewitt as Trump.
+Its Broadway premiere was produced and staged by Jed Harris with scenic design by Robert Edmond Jones. The play was a hit, running for 166 performances from 20 October 1933 to March 1934 at the Cort Theatre. Laurence Olivier appeared as Julian, Jill Esmond as Leonora, James Dale as Mr. Dulcimer, O. P. Heggie as Mr Owen and Leo G. Carroll as Trump. It was Heggie's final Broadway role. Harris's direction was lauded for its subtlety. Decades later, Olivier …
 
 ## Run
 
@@ -34,8 +159,14 @@ sources:
 | Previewed from | — |
 | Closed | 1951-02-17 |
 | Performances | 20 |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,7 +178,15 @@ sources:
 | Mr. Owen | Mercer McLeod |
 | Trump | Francis Compton |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,23 +215,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Bob Myerson |
 | stage manager | Bill Ross |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Mordaunt Shairp |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Green Bay Tree](https://en.wikipedia.org/wiki/The_Green_Bay_Tree) (CC BY-SA).

@@ -1,25 +1,655 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320024"
 title: "Cherry Blossoms"
 slug: "cherry-blossoms-1927"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1927-03-28"
-closing_date: "1927-05-14"
-preview_date: null
-performances: 56
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "44th Street Theatre"
-  city: "New York"
-  id: "7488"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1927-03-28"
+  closing: "1927-05-14"
+counts:
+  previews: null
+  performances: 56
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "44th Street Theatre"
+      city: "New York"
+      start: "1927-03-28"
+      end: "1927-05-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "A Geisha Dancer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ada Grae"
+      person_id: "680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Adele Arleon"
+      person_id: "955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Albert Fontaine"
+      person_id: "2078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alice Bussee"
+      person_id: "3182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stella Maywood"
+      performer: "Ann Milburn"
+      person_id: "5363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Arthur Schnitzer"
+      person_id: "7287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Washington Goto"
+      performer: "Bernard Gorcey"
+      person_id: "9604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bobby Bliss"
+      person_id: "12246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Camille Griffith"
+      person_id: "14082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carlyle Lyndel"
+      person_id: "14589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles V Maynard"
+      person_id: "17070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Coleman Ashe"
+      person_id: "19276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dale Grigsby"
+      person_id: "20517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dan Douglas"
+      person_id: "20635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yo-San"
+      performer: "Desiree Ellinger"
+      person_id: "23167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Diane D'Arle"
+      person_id: "23359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy White"
+      person_id: "25483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Efim Vitis"
+      person_id: "28698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elena Meade"
+      person_id: "29252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elsie Golden"
+      person_id: "30348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Emily Wentz"
+      person_id: "30805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ethel Daniels"
+      person_id: "31990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Evelyn Chambers"
+      person_id: "32833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Florence Tyner"
+      person_id: "34284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nogo"
+      performer: "Frank Davenport"
+      person_id: "35357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shimamura"
+      performer: "Frank Greene"
+      person_id: "35505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frank Pandoffi"
+      person_id: "35836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kamaru"
+      performer: "Fred Harper"
+      person_id: "36435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Imaru"
+      performer: "Frederick Kaufman"
+      person_id: "36954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gerald Gehlert"
+      person_id: "39874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Temple"
+      performer: "Gladys Baxter"
+      person_id: "40719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "O-San Dam"
+      performer: "Goodie Galloway"
+      person_id: "41221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Bonze"
+      performer: "Harold Kravitt"
+      person_id: "43338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helen Dmitrieff"
+      person_id: "45133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "\"i\" Helen Murray"
+      person_id: "45477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "O-Yuki-San"
+      performer: "Helen Norde"
+      person_id: "45490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helene Cunihan"
+      person_id: "45774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helene Padresco"
+      person_id: "45819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Henry Clay"
+      person_id: "46051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Howard Deighton"
+      person_id: "47390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ned Hamilton"
+      performer: "Howard Marsh"
+      person_id: "47480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack Baker"
+      person_id: "50059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeffrey Fuller"
+      performer: "James Marshall"
+      person_id: "51869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jean Spiro"
+      person_id: "53756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jennie Beach"
+      person_id: "54435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Francis Roche"
+      person_id: "57480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Fredericks"
+      person_id: "57486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joseph Polasy"
+      person_id: "59922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Karl Kreisel"
+      person_id: "61908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Katrina Trask"
+      person_id: "62789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lenora Wilder"
+      person_id: "65998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Louis Sears"
+      person_id: "69257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Margaret Speaks"
+      person_id: "72667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marie Laval"
+      person_id: "73562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kiku San"
+      performer: "Mario Keeler"
+      person_id: "73924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marion Macy"
+      person_id: "74134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marjorie Sutter"
+      person_id: "74505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marjory Tell"
+      person_id: "74547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Maurice Warner"
+      person_id: "77248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Muriel Seely"
+      person_id: "82990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Naan Lane"
+      person_id: "83278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nadine Rushanova"
+      person_id: "83314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peggy E South"
+      person_id: "88539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Polly Shaw"
+      person_id: "90313"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ray Mace"
+      person_id: "91573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rolland Carpenter"
+      person_id: "95545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ronnie Madison"
+      person_id: "95869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rosalind Rensing"
+      person_id: "95987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sally King"
+      person_id: "97945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sylvia Peterson"
+      person_id: "102706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Violet Code"
+      person_id: "107635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry Fuller"
+      performer: "Walter Tenney"
+      person_id: "109328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Willard Fry"
+      person_id: "110095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tomotado"
+      performer: "William Pringle"
+      person_id: "111337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Yvette Reals"
+      person_id: "112383"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Alfred Goodman"
+      person_id: "2946"
+    - department: "music"
+      role: "lyricist"
+      name: "Harry B Smith"
+      person_id: "43738"
+    - department: "music"
+      role: "composer"
+      name: "Sigmund Romberg"
+      person_id: "100216"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Lew Morton"
+      person_id: "66964"
+    - department: "direction"
+      role: "choreographer"
+      name: "Ralph Reader"
+      person_id: "91157"
+    - department: "design"
+      role: "costume designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
+    - department: "design"
+      role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Cherry Blossoms
@@ -34,15 +664,79 @@ sources:
 | Previewed from | — |
 | Closed | 1927-05-14 |
 | Performances | 56 |
-| Theatre | 44th Street Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | 44th Street Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | A Geisha Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| Ensemble | "i" Helen Murray, Ada Grae, Adele Arleon, Albert Fontaine, Alice Bussee, Arthur Schnitzer, Bobby Bliss, Camille Griffith, Carlyle Lyndel, Charles V Maynard, Coleman Ashe, Dale Grigsby, Dan Douglas, Diane D'Arle, Dorothy White, Efim Vitis, Elena Meade, Elsie Golden, Emily Wentz, Ethel Daniels, Evelyn Chambers, Florence Tyner, Frank Pandoffi, Gerald Gehlert, Helen Dmitrieff, Helene Cunihan, Helene Padresco, Henry Clay, Howard Deighton, Jack Baker, Jean Spiro, Jennie Beach, John Francis Roche, John Fredericks, Joseph Polasy, Karl Kreisel, Katrina Trask, Lenora Wilder, Louis Sears, Margaret Speaks, Marie Laval, Marion Macy, Marjorie Sutter, Marjory Tell, Maurice Warner, Muriel Seely, Naan Lane, Nadine Rushanova, Peggy E South, Polly Shaw, Ray Mace, Rolland Carpenter, Ronnie Madison, Rosalind Rensing, Sally King, Sylvia Peterson, Violet Code, Willard Fry, Yvette Reals |
+| Ensemble | Sylvia Peterson |
+| Ensemble | Violet Code |
+| Ensemble | Willard Fry |
+| Ensemble | Yvette Reals |
+| Ensemble | Bobby Bliss |
+| Ensemble | Camille Griffith |
+| Ensemble | Carlyle Lyndel |
+| Ensemble | Charles V Maynard |
+| Ensemble | Coleman Ashe |
+| Ensemble | Dale Grigsby |
+| Ensemble | Dan Douglas |
+| Ensemble | Albert Fontaine |
+| Ensemble | Diane D'Arle |
+| Ensemble | Dorothy White |
+| Ensemble | Efim Vitis |
+| Ensemble | Elena Meade |
+| Ensemble | Elsie Golden |
+| Ensemble | Emily Wentz |
+| Ensemble | Alice Bussee |
+| Ensemble | Ethel Daniels |
+| Ensemble | Evelyn Chambers |
+| Ensemble | Florence Tyner |
+| Ensemble | Frank Pandoffi |
+| Ensemble | Gerald Gehlert |
+| Ensemble | Helen Dmitrieff |
+| Ensemble | "i" Helen Murray |
+| Ensemble | Helene Cunihan |
+| Ensemble | Helene Padresco |
+| Ensemble | Henry Clay |
+| Ensemble | Howard Deighton |
+| Ensemble | Jack Baker |
+| Ensemble | Jean Spiro |
+| Ensemble | Jennie Beach |
+| Ensemble | John Francis Roche |
+| Ensemble | John Fredericks |
+| Ensemble | Joseph Polasy |
+| Ensemble | Karl Kreisel |
+| Ensemble | Katrina Trask |
+| Ensemble | Lenora Wilder |
+| Ensemble | Ada Grae |
+| Ensemble | Louis Sears |
+| Ensemble | Margaret Speaks |
+| Ensemble | Arthur Schnitzer |
+| Ensemble | Marie Laval |
+| Ensemble | Marion Macy |
+| Ensemble | Marjorie Sutter |
+| Ensemble | Marjory Tell |
+| Ensemble | Maurice Warner |
+| Ensemble | Muriel Seely |
+| Ensemble | Naan Lane |
+| Ensemble | Nadine Rushanova |
+| Ensemble | Peggy E South |
+| Ensemble | Polly Shaw |
+| Ensemble | Ray Mace |
+| Ensemble | Adele Arleon |
+| Ensemble | Rolland Carpenter |
+| Ensemble | Ronnie Madison |
+| Ensemble | Rosalind Rensing |
+| Ensemble | Sally King |
 | George Washington Goto | Bernard Gorcey |
 | Imaru | Frederick Kaufman |
 | Jeffrey Fuller | James Marshall |
@@ -60,7 +754,11 @@ sources:
 | Tomotado | William Pringle |
 | Yo-San | Desiree Ellinger |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -90,18 +788,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,300 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2926"
 title: "Late Nite Comic"
 slug: "late-nite-comic-1987"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1987-10-15"
-closing_date: "1987-10-17"
-preview_date: null
-performances: 4
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Ritz Theatre"
-  city: "New York"
-  id: "7057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1987-10-15"
+  closing: "1987-10-17"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ritz Theatre"
+      city: "New York"
+      start: "1987-10-15"
+      end: "1987-10-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Delilah"
+      performer: "Aja Major"
+      person_id: "1519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Barry Finkel"
+      person_id: "8530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Danielle P Connell"
+      person_id: "21127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Don Stitt"
+      person_id: "24113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Judine Hawkins"
+      person_id: "60659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kim Freshwater"
+      person_id: "63793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenny/Hooker"
+      performer: "Lauren Goler"
+      person_id: "65070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender"
+      performer: "Mason Roberts"
+      person_id: "76429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Club Owner"
+      performer: "Michael McAssey"
+      person_id: "78953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan"
+      performer: "Pamela Blasetti"
+      person_id: "86613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Patrick Hamilton"
+      person_id: "87188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecil/Club Owner/Voice of God/Krazy Korn Emcee"
+      performer: "\"ii\" Patrick Hamilton"
+      person_id: "87190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Ackerman"
+      performer: "Robert LuPone"
+      person_id: "94456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hooker"
+      performer: "Sharon Moore"
+      person_id: "99539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara/Hooker"
+      performer: "Susan Santoro"
+      person_id: "102182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabrielle"
+      performer: "Teresa Tracy"
+      person_id: "103456"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Brian Gari"
+      person_id: "12856"
+    - department: "music"
+      role: "conductor"
+      name: "Gregory J Dlugos"
+      person_id: "41981"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "James Raitt"
+      person_id: "52064"
+    - department: "music"
+      role: "orchestrator"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Danielle P Connell"
+      person_id: "21127"
+    - department: "direction"
+      role: "choreographer"
+      name: "Dennis Dennehy"
+      person_id: "23027"
+    - department: "direction"
+      role: "director"
+      name: "Tony Stevens"
+      person_id: "105971"
+    - department: "design"
+      role: "sound designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "projection coordinator"
+      name: "Barbara Tumarkin Dunham"
+      person_id: "8405"
+    - department: "design"
+      role: "scenic designer"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "costume designer"
+      name: "Gail Cooper Hecht"
+      person_id: "37510"
+    - department: "design"
+      role: "hair designer"
+      name: "Howard Leonard"
+      person_id: "47468"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "John McKernon"
+      person_id: "58124"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ken Billington"
+      person_id: "63139"
+  producers:
+    - role: "producer"
+      name: "Rory Rosegarten"
+      person_id: "95898"
+  crew:
+    - role: "stage manager"
+      name: "Brian A Kaufman"
+      person_id: "12792"
+    - role: "assistant stage manager"
+      name: "Lorna Littleway"
+      person_id: "68690"
+    - role: "production stage manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1987-10-04"
+  last_week: "1987-10-18"
+  weeks: 3
+  total_gross: 97657
+  total_attendance: 8456
+  total_performances: 4
+  average_ticket: 11.55
+  average_capacity_pct: 51.2
+  best_week: "1987-10-18"
+  best_week_gross: 42687
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1987-10-04"
+      gross: 21371
+      attendance: 2135
+      capacity_pct: 59.44
+      performances: 0
+    - week: "1987-10-11"
+      gross: 33599
+      attendance: 3075
+      capacity_pct: 48.92
+      performances: 0
+    - week: "1987-10-18"
+      gross: 42687
+      attendance: 3246
+      capacity_pct: 45.18
+      performances: 4
+wikipedia:
+  title: "Late Nite Comic"
+  url: "https://en.wikipedia.org/wiki/Late_Nite_Comic"
+  pageid: 25643101
+  match_score: 9
+  summary: "Late Night Comic is a  stage musical, written by playwright (Allan Knee) and composer/lyricist (Brian Gari). The musical ran for 17 performances on Broadway, in 1987."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Late Nite Comic
 
 *Original musical · opened 15 October 1987 at the Ritz Theatre, New York*
+
+## Summary
+
+Late Night Comic is a  stage musical, written by playwright (Allan Knee) and composer/lyricist (Brian Gari). The musical ran for 17 performances on Broadway, in 1987.
 
 ## Run
 
@@ -34,8 +304,14 @@ sources:
 | Previewed from | — |
 | Closed | 1987-10-17 |
 | Performances | 4 |
-| Theatre | Ritz Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Ritz Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,14 +323,22 @@ sources:
 | Club Owner | Michael McAssey |
 | David Ackerman | Robert LuPone |
 | Delilah | Aja Major |
-| Ensemble | Don Stitt, Judine Hawkins, Kim Freshwater, Patrick Hamilton |
+| Ensemble | Don Stitt |
+| Ensemble | Judine Hawkins |
+| Ensemble | Kim Freshwater |
+| Ensemble | Patrick Hamilton |
 | Gabrielle | Teresa Tracy |
 | Hooker | Sharon Moore |
 | Jenny/Hooker | Lauren Goler |
-| Performer | Barry Finkel, Danielle P Connell |
+| Performer | Danielle P Connell |
+| Performer | Barry Finkel |
 | Susan | Pamela Blasetti |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -103,6 +387,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Mortimer Halpern |
 | stage manager | Brian A Kaufman |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -112,17 +400,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1987-10-04 |
+| Last report | 1987-10-18 |
+| Total gross | $97,657 |
+| Paid attendance | 8,456 |
+| Reported performances | 4 |
+| Average ticket | $11.55 |
+| Average capacity | 51.2% |
+| Best week | 1987-10-18 · $42,687 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Late Nite Comic](https://en.wikipedia.org/wiki/Late_Nite_Comic) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,257 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314531"
 title: "Good Hunting"
 slug: "good-hunting-1938"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1938-11-21"
-closing_date: null
-preview_date: null
-performances: 2
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hudson Theatre"
-  city: "New York"
-  id: "6076"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1938-11-21"
+  closing: null
+counts:
+  previews: null
+  performances: 2
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hudson Theatre (Broadway)"
+      city: "New York"
+      start: "1938-11-21"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "General Liebfrau"
+      performer: "Alfred Kappeler"
+      person_id: "2986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brigadier General Hargreaves"
+      performer: "Aubrey Mather"
+      person_id: "7570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Fitzsimmons, M.C."
+      performer: "Ben Smith"
+      person_id: "9302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal Thompson"
+      performer: "Dennis Gurney"
+      person_id: "23038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Lieut. Gerald Forsyte"
+      performer: "Derek Williams"
+      person_id: "23136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Stuart Stewart, the Laird of Kilbrecht"
+      performer: "Edward Harvey"
+      person_id: "27957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace Hargreaves"
+      performer: "Estelle Winwood"
+      person_id: "31823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel von Shimmelpfenig"
+      performer: "George Brandt"
+      person_id: "38414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hank Russo"
+      performer: "George Tobias"
+      person_id: "39484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willliam Lewis"
+      performer: "Guy Spaull"
+      person_id: "42378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major General Sir Arthur Reynolds, D.S.O."
+      performer: "Horace Sinclair"
+      person_id: "47303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal Bowker"
+      performer: "J P Wilson"
+      person_id: "49675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courier"
+      performer: "James Larmore"
+      person_id: "51787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Max von Auster"
+      performer: "Jess Thomassen"
+      person_id: "55090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Ram Singh, the Nizam of Ladore"
+      performer: "John Barrington"
+      person_id: "56849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monsieur Jervais"
+      performer: "Le Roi Operti"
+      person_id: "65439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Frenique"
+      performer: "Marcel Journet"
+      person_id: "72083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Colonel Jarvis, D.S.O."
+      performer: "Nicholas Joy"
+      person_id: "84581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie"
+      performer: "Susi Lanner"
+      person_id: "102261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Ras Mahamoud"
+      performer: "Tracey D Rutledge"
+      person_id: "106044"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Jerome Mayer"
+      person_id: "54825"
+    - department: "design"
+      role: "scenic designer"
+      name: "Norris Houghton"
+      person_id: "85540"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Good Hunting"
+  url: "https://en.wikipedia.org/wiki/Good_Hunting"
+  pageid: 5141785
+  match_score: 4
+  summary: "Good Hunting may refer to:\n\nGood Hunting, a play written by Nathanael West, in collaboration with Joseph Schrank\nEarlier title of short story \"Red Dog\" by Rudyard Kipling (also frequently used phrase in Kipling's The Jungle Book and The Second Jungle Book)"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Good Hunting
 
 *Unknown · opened 21 November 1938 at the Hudson Theatre (Broadway), New York*
+
+## Summary
+
+Good Hunting may refer to:
+
+Good Hunting, a play written by Nathanael West, in collaboration with Joseph Schrank
+Earlier title of short story "Red Dog" by Rudyard Kipling (also frequently used phrase in Kipling's The Jungle Book and The Second Jungle Book)
 
 ## Run
 
@@ -34,8 +261,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 2 |
-| Theatre | Hudson Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hudson Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -62,7 +295,15 @@ sources:
 | Monsieur Jervais | Le Roi Operti |
 | Willliam Lewis | Guy Spaull |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,25 +317,55 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Norris Houghton |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Nathanael West |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Good Hunting](https://en.wikipedia.org/wiki/Good_Hunting) (CC BY-SA).

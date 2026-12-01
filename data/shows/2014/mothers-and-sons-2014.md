@@ -1,30 +1,274 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330823"
 title: "Mothers and Sons"
 slug: "mothers-and-sons-2014"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2014-03-24"
-closing_date: "2014-06-22"
-preview_date: "2014-02-23"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2014-02-23"
+  opening: "2014-03-24"
+  closing: "2014-06-22"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "2014-03-24"
+      end: "2014-06-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Bud Ogden-Porter"
+      performer: "Alex Ammerman"
+      person_id: "2450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Will Ogden"
+      performer: "Bobby Steggert"
+      person_id: "12340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katharine Gerard"
+      performer: "Caitlin O'Connell"
+      person_id: "13981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Will Ogden"
+      performer: "David Christopher Wells"
+      person_id: "21617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cal Porter"
+      performer: "Frederick Weller"
+      person_id: "37094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bud Ogden-Porter"
+      performer: "Grayson Taylor"
+      person_id: "41858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katharine Gerard"
+      performer: "Tyne Daly"
+      person_id: "106355"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "producer (producing director, bucks county playhouse)"
+      name: "Jed Bernstein"
+      person_id: "54121"
+    - department: "direction"
+      role: "director"
+      name: "Sheryl Kaller"
+      person_id: "99846"
+    - department: "direction"
+      role: "assistant director"
+      name: "Sr?a Vasiljevi?"
+      person_id: "100722"
+    - department: "design"
+      role: "lighting design"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "costume design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "scenic design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "sound design"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+  producers:
+    - role: "producer"
+      name: "Paula Wagner"
+      person_id: "88193"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2014-02-23"
+  last_week: "2014-06-22"
+  weeks: 18
+  total_gross: 3558406
+  total_attendance: 60704
+  total_performances: 104
+  average_ticket: 58.62
+  average_capacity_pct: 55.5
+  best_week: "2014-06-22"
+  best_week_gross: 253788
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2014-02-23"
+      gross: 29638
+      attendance: 485
+      capacity_pct: 60.47
+      performances: 0
+    - week: "2014-03-02"
+      gross: 211660
+      attendance: 4112
+      capacity_pct: 64.09
+      performances: 0
+    - week: "2014-03-09"
+      gross: 235662
+      attendance: 5200
+      capacity_pct: 81.05
+      performances: 0
+    - week: "2014-03-16"
+      gross: 222265
+      attendance: 4278
+      capacity_pct: 66.68
+      performances: 0
+    - week: "2014-03-23"
+      gross: 248821
+      attendance: 4909
+      capacity_pct: 76.51
+      performances: 0
+    - week: "2014-03-30"
+      gross: 228669
+      attendance: 4518
+      capacity_pct: 70.42
+      performances: 8
+    - week: "2014-04-06"
+      gross: 221430
+      attendance: 3214
+      capacity_pct: 50.09
+      performances: 8
+    - week: "2014-04-13"
+      gross: 238128
+      attendance: 3412
+      capacity_pct: 53.18
+      performances: 8
+    - week: "2014-04-20"
+      gross: 187192
+      attendance: 3355
+      capacity_pct: 52.29
+      performances: 8
+    - week: "2014-04-27"
+      gross: 192942
+      attendance: 3210
+      capacity_pct: 50.03
+      performances: 8
+    - week: "2014-05-04"
+      gross: 172916
+      attendance: 2743
+      capacity_pct: 42.75
+      performances: 8
+    - week: "2014-05-11"
+      gross: 203679
+      attendance: 3194
+      capacity_pct: 49.78
+      performances: 8
+    - week: "2014-05-18"
+      gross: 198925
+      attendance: 2815
+      capacity_pct: 43.87
+      performances: 8
+    - week: "2014-05-25"
+      gross: 198844
+      attendance: 3064
+      capacity_pct: 47.76
+      performances: 8
+    - week: "2014-06-01"
+      gross: 159811
+      attendance: 2659
+      capacity_pct: 41.44
+      performances: 8
+    - week: "2014-06-08"
+      gross: 197920
+      attendance: 2815
+      capacity_pct: 43.87
+      performances: 8
+    - week: "2014-06-15"
+      gross: 156116
+      attendance: 2818
+      capacity_pct: 43.92
+      performances: 8
+    - week: "2014-06-22"
+      gross: 253788
+      attendance: 3903
+      capacity_pct: 60.83
+      performances: 8
+wikipedia:
+  title: "Mothers and Sons (play)"
+  url: "https://en.wikipedia.org/wiki/Mothers_and_Sons_%28play%29"
+  pageid: 42480617
+  match_score: 13
+  summary: "Mothers and Sons is a play by Terrence McNally, which is a follow-up to his previous play, Andre's Mother about a mother who lost her son to AIDS. The play premiered in 2013 at Bucks County Playhouse, before opening on Broadway in 2014. The play was nominated for the 2014 Tony Award for Best Play."
+  plot: "The play takes place 20 years after the events in McNally's 1990 television play Andre's Mother. Katharine Gerard lost her son to AIDS 20 years ago, and now Katherine visits her son's partner, Cal, who has married Will. The two attempt to reconcile."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Mothers and Sons
 
 *Original play · opened 24 March 2014 at the John Golden Theatre, New York*
+
+## Summary
+
+Mothers and Sons is a play by Terrence McNally, which is a follow-up to his previous play, Andre's Mother about a mother who lost her son to AIDS. The play premiered in 2013 at Bucks County Playhouse, before opening on Broadway in 2014. The play was nominated for the 2014 Tony Award for Best Play.
 
 ## Run
 
@@ -34,19 +278,36 @@ sources:
 | Previewed from | 2014-02-23 |
 | Closed | 2014-06-22 |
 | Performances | unknown |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Bud Ogden-Porter | Alex Ammerman, Grayson Taylor |
+| Bud Ogden-Porter | Alex Ammerman |
+| Bud Ogden-Porter | Grayson Taylor |
 | Cal Porter | Frederick Weller |
-| Katharine Gerard | Caitlin O'Connell, Tyne Daly |
-| Will Ogden | Bobby Steggert, David Christopher Wells |
+| Katharine Gerard | Tyne Daly |
+| Katharine Gerard | Caitlin O'Connell |
+| Will Ogden | Bobby Steggert |
+| Will Ogden | David Christopher Wells |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -74,6 +335,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | press representative | OM Co |
 | producer | Paula Wagner |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -81,18 +350,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Terrence McNally |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 18 |
+| First report | 2014-02-23 |
+| Last report | 2014-06-22 |
+| Total gross | $3,558,406 |
+| Paid attendance | 60,704 |
+| Reported performances | 104 |
+| Average ticket | $58.62 |
+| Average capacity | 55.5% |
+| Best week | 2014-06-22 · $253,788 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play takes place 20 years after the events in McNally's 1990 television play Andre's Mother. Katharine Gerard lost her son to AIDS 20 years ago, and now Katherine visits her son's partner, Cal, who has married Will. The two attempt to reconcile.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Mothers and Sons (play)](https://en.wikipedia.org/wiki/Mothers_and_Sons_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

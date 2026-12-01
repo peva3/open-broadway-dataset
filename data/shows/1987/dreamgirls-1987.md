@@ -1,30 +1,427 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4325"
 title: "Dreamgirls"
 slug: "dreamgirls-1987"
+aliases:
+  - "Big Dreams (working title)"
 show_type: "musical"
 production_type: "revival"
-opening_date: "1987-06-28"
-closing_date: "1987-11-29"
-preview_date: null
-performances: 177
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Ambassador Theatre"
-  city: "New York"
-  id: "6987"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1987-06-28"
+  closing: "1987-11-29"
+counts:
+  previews: null
+  performances: 177
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "1987-06-28"
+      end: "1987-11-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "James Thunder Early"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deena Jones"
+      performer: "Alisa Gyse"
+      person_id: "3574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lorrell Robinson"
+      performer: "Arnetia Walker"
+      person_id: "6684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of \"Little Albert and the Tru-Tones\""
+      performer: "Bobby Daye"
+      person_id: "12268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Brenda Braxton"
+      person_id: "12704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Darryl Eric Tribble"
+      person_id: "21343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of \"The James Early Band\""
+      performer: "David Thomé"
+      person_id: "22343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edna Burke"
+      performer: "Fuschia Walker"
+      person_id: "37244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Germaine Edwards"
+      person_id: "40067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Graciela Simpson"
+      person_id: "41749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Albert & The Tru-Tones"
+      performer: "Harold Perrineau"
+      person_id: "43396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "C.C. White"
+      performer: "Kevyn Morrow"
+      person_id: "63734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry"
+      performer: "Leonard Piggee"
+      person_id: "66435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Effie Melody White"
+      performer: "Lillias White"
+      person_id: "67599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of \"The Sweethearts\""
+      performer: "Loraine Velez"
+      person_id: "68518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave & The Sweethearts"
+      performer: "Lorraine Velez"
+      person_id: "68764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joanne"
+      performer: "Lynda McConnell"
+      person_id: "70379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Five Tuxedos"
+      performer: "Matthew Dickens"
+      person_id: "76681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wayne"
+      performer: "Milton Craig Nealy"
+      person_id: "80065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Phillip Gilmore"
+      person_id: "89911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Stepp Sisters"
+      performer: "R Lachanze Sapp"
+      person_id: "90707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of \"The Stepp Sisters\""
+      performer: "Rhetta Hughes"
+      person_id: "92368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of \"Little Albert and the Tru-Tones\""
+      performer: "Robert Clater"
+      person_id: "93887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The James Early Band"
+      performer: "Robert Fowler"
+      person_id: "94118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marty"
+      performer: "Roy L Jones"
+      person_id: "96563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Shirley Tripp"
+      person_id: "99960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave & The Sweethearts"
+      performer: "Stephen Bourneuf"
+      person_id: "101208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Film Executive"
+      performer: "Stephen Terrell"
+      person_id: "101415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Stepp Sisters"
+      performer: "Susan Beaubian"
+      person_id: "102028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank"
+      performer: "Tim Cassidy"
+      person_id: "104928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vernon Spencer"
+      person_id: "107018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Curtis Taylor, Jr."
+      performer: "Weyman Thompson"
+      person_id: "109780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlene"
+      performer: "Yvette Louise Cason"
+      person_id: "112381"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "assistant conductor"
+      name: "Beth Fremgen"
+      person_id: "10300"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Cleavant Derricks"
+      person_id: "18944"
+    - department: "music"
+      role: "composer"
+      name: "Henry Krieger"
+      person_id: "46221"
+    - department: "direction"
+      role: "choreographer"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "direction"
+      role: "choreographer (co-choreographer)"
+      name: "Michael Peters"
+      person_id: "79062"
+    - department: "design"
+      role: "sound designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "costume designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+  producers:
+    - role: "producer"
+      name: "Irving Siders"
+      person_id: "48805"
+  crew:
+    - role: "production stage manager"
+      name: "Peter B Mumford"
+      person_id: "89005"
+    - role: "stage manager"
+      name: "Robert B Gould"
+      person_id: "93713"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1987-08-02"
+  last_week: "1987-11-22"
+  weeks: 9
+  total_gross: 1672597
+  total_attendance: 54881
+  total_performances: 72
+  average_ticket: 30.48
+  average_capacity_pct: 70.3
+  best_week: "1987-08-02"
+  best_week_gross: 271732
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1987-08-02"
+      gross: 271732
+      attendance: 8242
+      capacity_pct: 94.95
+      performances: 8
+    - week: "1987-08-30"
+      gross: 225284
+      attendance: 7602
+      capacity_pct: 87.58
+      performances: 8
+    - week: "1987-10-11"
+      gross: 188982
+      attendance: 6107
+      capacity_pct: 70.36
+      performances: 8
+    - week: "1987-10-18"
+      gross: 173217
+      attendance: 5681
+      capacity_pct: 65.45
+      performances: 8
+    - week: "1987-10-25"
+      gross: 175680
+      attendance: 6209
+      capacity_pct: 71.53
+      performances: 8
+    - week: "1987-11-01"
+      gross: 126470
+      attendance: 4377
+      capacity_pct: 50.43
+      performances: 8
+    - week: "1987-11-08"
+      gross: 164650
+      attendance: 5233
+      capacity_pct: 60.29
+      performances: 8
+    - week: "1987-11-15"
+      gross: 171831
+      attendance: 5579
+      capacity_pct: 64.27
+      performances: 8
+    - week: "1987-11-22"
+      gross: 174751
+      attendance: 5851
+      capacity_pct: 67.41
+      performances: 8
+wikipedia:
+  title: "Dreamgirls"
+  url: "https://en.wikipedia.org/wiki/Dreamgirls"
+  pageid: 1637452
+  match_score: 7
+  summary: "Dreamgirls is a Broadway musical, with music by Henry Krieger and lyrics and book by Tom Eyen. It is based on the show business aspirations and successes of R&B acts such as The Shirelles, James Brown, Jackie Wilson, and others, and particularly The Supremes, as the musical follows the story of a young Black female singing trio from Chicago, Illinois  called \"The Dreams\", who become music superstars.\nStaged with a mostly African-American cast and originally starring Jennifer Holliday, Sheryl Lee Ralph, Loretta Devine, Ben Harney, Cleavant Derricks, Vondie Curtis-Hall, and Obba Babatundé, the musical opened on December 20, 1981, at the Imperial Theatre on Broadway. The musical  was then nominated for 13 Tony Awards, including the Tony Award for Best Musical, and won six. It was later adapted into a motion picture from DreamWorks and Paramount Pictures in 2006, starring Jamie Foxx, Beyoncé, Eddie Murphy, Jennifer Hudson, Danny Glover, Anika Noni Rose, and Keith Robinson."
+  plot: "In 1962, The Dreamettes, a hopeful teenage Black girl group from Chicago, enter the famous Amateur Night talent competition at the Apollo Theater in Harlem, New York (\"I'm Looking for Something\", \"Goin' Downtown\", \"Takin' the Long Way Home\"). The group is composed of full-figured lead singer Effie White and her best friends, Deena Jones and Lorrell Robinson. For the contest, the Dreamettes sing \"Move (You're Steppin' on My Heart)\", a song written by Effie's brother, C.C., who accompanies them to the talent show. Unfortunately, they lose the talent show, but backstage, the girls and C.C. meet Curtis Taylor Jr., a former car salesman who offers to manage them.\nCurtis convinces James (Jimmy) \"Thunder\" Early, a popular R&B star, and his manager, Marty, to hire The Dreamettes as backup singers. Though Jimmy Early and the Dreamettes' first performance together is successful (\"Fake Your Way to the Top\"), Jimmy is desperate for new material. Curtis convinces Jimmy and Marty that they should venture beyond traditional rhythm and blues and soul audiences and aim for the pop market. C.C. composes \"Cadillac Car\" for Jimmy and the Dreamettes, who tour (\"Cadillac Car (Reprise)\") and record the single upon their return (\"Cadillac Car (Second Reprise)\"). \"Cadillac Car\" makes its way up the pop charts, but a cover version by white pop singers Dave and the Sweethearts (\"Cadillac Car\" (Third Reprise)) steals the original recording's thunder. Angered by \"Cadillac Car\"'s usurpation, Curtis, C.C., and Jimmy's producer, Wayne, resort to payola, bribing DJs across the nation to play Jimmy Early and the Dreamettes' next single, \"Steppin' to the Bad Side\". As a result, the record becomes a major pop hit. \nConflict arises between Marty and Curtis when Curtis moves in on Marty's turf, Jimmy Early. Curtis tries to convince Marty to change Jimmy's image and sound to appeal to the white audience and make Jimmy more successful, and suggests Jimmy play in Miami's Atlantic Hotel, a place that refuses to hire non-white performers; Marty rebuffs and tells Curtis to back off his client. Later, on Lorrell's 18th birthday party, Curtis, referring to himself as Jimmy's manager, calls the Atlantic Hotel's manager to discuss hiring Jimmy Early as a performer; at the same time, Effie and Curtis start a relationship, and Jimmy, a married man, starts an affair with Lorrell. Curtis then succeeds in getting Jimmy to perform in the Atlantic Hotel, which everyone celebrates (\"Party, Party\").\nStrongly determined to make his Black singers household names, Curtis transforms Jimmy Early into a Perry Como-esque pop singer through his performance at the Atlantic Hotel with the Dreamettes (\"I Want You Baby\"), and later, concentrates on establishing the Dreamettes as their own act, renaming them The Dreams, changing their act to give them a more sophisticated and pop-friendly look and sound. The most crucial of these changes is the establishment of Deena as lead singer, instead of Effie. Effie is resentful of her change in status within the group. C.C. convinces her to go along with Curtis's plan (\"Family\"). After a fight between Marty and Curtis, Marty quits as Jimmy's manager and Curtis takes over. The Dreams make their club debut in the Crystal Room in Cleveland, singing their first single (\"Dreamgirls\"). After a triumphant show, the press is eager to meet the newly minted stars (\"Press Conference\"). Curtis declares to Deena, \"I'm going to make you the most famous woman who's ever lived,\" as the slighted Effie asks \"What about me?\" (\"Only the Beginning\"). Over the next few years, the Dreams become a mainstream success with hit singles. As Deena is increasingly feted as a star and Curtis continuously fixates on her, Effie becomes temperamental and unpredictable, suspecting that Curtis and Deena may be having an affair. Effie and Deena quarrel, while Lorrell attempts to keep peace between her bandmates. As Effie continues to disrupt performances and squabble with Deena, Curtis …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Dreamgirls
 
 *Revival musical · opened 28 June 1987 at the Ambassador Theatre, New York*
+
+## Summary
+
+Dreamgirls is a Broadway musical, with music by Henry Krieger and lyrics and book by Tom Eyen. It is based on the show business aspirations and successes of R&B acts such as The Shirelles, James Brown, Jackie Wilson, and others, and particularly The Supremes, as the musical follows the story of a young Black female singing trio from Chicago, Illinois  called "The Dreams", who become music superstars.
+Staged with a mostly African-American cast and originally starring Jennifer Holliday, Sheryl Lee Ralph, Loretta Devine, Ben Harney, Cleavant Derricks, Vondie Curtis-Hall, and Obba Babatundé, the musical opened on December 20, 1981, at the Imperial Theatre on Broadway. The musical  was then nominated for 13 Tony Awards, including the Tony Award for Best Musical, and won six. It was later adapted into a motion picture from DreamWorks and Paramount Pictures in 2006, starring Jamie Foxx, Beyoncé, Eddie Murphy, Jennifer Hudson, Danny Glover, Anika Noni Rose, and Keith Robinson.
 
 ## Run
 
@@ -34,8 +431,14 @@ sources:
 | Previewed from | — |
 | Closed | 1987-11-29 |
 | Performances | 177 |
-| Theatre | Ambassador Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,11 +447,14 @@ sources:
 | C.C. White | Kevyn Morrow |
 | Charlene | Yvette Louise Cason |
 | Curtis Taylor, Jr. | Weyman Thompson |
-| Dave & The Sweethearts | Lorraine Velez, Stephen Bourneuf |
+| Dave & The Sweethearts | Stephen Bourneuf |
+| Dave & The Sweethearts | Lorraine Velez |
 | Deena Jones | Alisa Gyse |
 | Edna Burke | Fuschia Walker |
 | Effie Melody White | Lillias White |
-| Ensemble | Germaine Edwards, Shirley Tripp, Vernon Spencer |
+| Ensemble | Vernon Spencer |
+| Ensemble | Germaine Edwards |
+| Ensemble | Shirley Tripp |
 | Film Executive | Stephen Terrell |
 | Frank | Tim Cassidy |
 | James Thunder Early | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -57,17 +463,26 @@ sources:
 | Little Albert & The Tru-Tones | Harold Perrineau |
 | Lorrell Robinson | Arnetia Walker |
 | Marty | Roy L Jones |
-| One of "Little Albert and the Tru-Tones" | Bobby Daye, Robert Clater |
+| One of "Little Albert and the Tru-Tones" | Bobby Daye |
+| One of "Little Albert and the Tru-Tones" | Robert Clater |
 | One of "The James Early Band" | David Thomé |
 | One of "The Stepp Sisters" | Rhetta Hughes |
 | One of "The Sweethearts" | Loraine Velez |
-| Performer | Brenda Braxton, Darryl Eric Tribble, Graciela Simpson, Phillip Gilmore |
+| Performer | Brenda Braxton |
+| Performer | Darryl Eric Tribble |
+| Performer | Graciela Simpson |
+| Performer | Phillip Gilmore |
 | The Five Tuxedos | Matthew Dickens |
 | The James Early Band | Robert Fowler |
-| The Stepp Sisters | R Lachanze Sapp, Susan Beaubian |
+| The Stepp Sisters | Susan Beaubian |
+| The Stepp Sisters | R Lachanze Sapp |
 | Wayne | Milton Craig Nealy |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -110,6 +525,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Peter B Mumford |
 | stage manager | Robert B Gould |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -121,17 +540,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 9 |
+| First report | 1987-08-02 |
+| Last report | 1987-11-22 |
+| Total gross | $1,672,597 |
+| Paid attendance | 54,881 |
+| Reported performances | 72 |
+| Average ticket | $30.48 |
+| Average capacity | 70.3% |
+| Best week | 1987-08-02 · $271,732 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In 1962, The Dreamettes, a hopeful teenage Black girl group from Chicago, enter the famous Amateur Night talent competition at the Apollo Theater in Harlem, New York ("I'm Looking for Something", "Goin' Downtown", "Takin' the Long Way Home"). The group is composed of full-figured lead singer Effie White and her best friends, Deena Jones and Lorrell Robinson. For the contest, the Dreamettes sing "Move (You're Steppin' on My Heart)", a song written by Effie's brother, C.C., who accompanies them to the talent show. Unfortunately, they lose the talent show, but backstage, the girls and C.C. meet Curtis Taylor Jr., a former car salesman who offers to manage them.
+Curtis convinces James (Jimmy) "Thunder" Early, a popular R&B star, and his manager, Marty, to hire The Dreamettes as backup singers. Though Jimmy Early and the Dreamettes' first performance together is successful ("Fake Your Way to the Top"), Jimmy is desperate for new material. Curtis convinces Jimmy and Marty that they should venture beyond traditional rhythm and blues and soul audiences and aim for the pop market. C.C. composes "Cadillac Car" for Jimmy and the Dreamettes, who tour ("Cadillac Car (Reprise)") and record the single upon their return ("Cadillac Car (Second Reprise)"). "Cadillac Car" makes its way up the pop charts, but a cover version by white pop singers Dave and the Sweethearts ("Cadillac Car" (Third Reprise)) steals the original recording's thunder. Angered by "Cadillac Car"'s usurpation, Curtis, C.C., and Jimmy's producer, Wayne, resort to payola, bribing DJs across the nation to play Jimmy Early and the Dreamettes' next single, "Steppin' to the Bad Side". As a result, the record becomes a major pop hit. 
+Conflict arises between Marty and Curtis when Curtis moves in on Marty's turf, Jimmy Early. Curtis tries to convince Marty to change Jimmy's image and sound to appeal to the white audience and make Jimmy more successful, and suggests Jimmy play in Miami's Atlantic Hotel, a place that refuses to hire non-white performers; Marty rebuffs and tells Curtis to back off his client. Later, on Lorrell's 18th birthday party, Curtis, referring to himself as Jimmy's manager, calls the Atlantic Hotel's manager to discuss hiring Jimmy Early as a performer; at the same time, Effie and Curtis start a relationship, and Jimmy, a married man, starts an affair with Lorrell. Curtis then succeeds in getting Jimmy to perform in the Atlantic Hotel, which everyone celebrates ("Party, Party").
+Strongly determined to make his Black singers household names, Curtis transforms Jimmy Early into a Perry Como-esque pop singer through his performance at the Atlantic Hotel with the Dreamettes ("I Want You Baby"), and later, concentrates on establishing the Dreamettes as their own act, renaming them The Dreams, changing their act to give them a more sophisticated and pop-friendly look and sound. The most crucial of these changes is the establishment of Deena as lead singer, instead of Effie. Effie is resentful of her change in status within the group. C.C. convinces her to go along with Curtis's plan ("Family"). After a fight between Marty and Curtis, Marty quits as Jimmy's manager and Curtis takes over. The Dreams make their club debut in the Crystal Room in Cleveland, singing their first single ("Dreamgirls"). After a triumphant show, the press is eager to meet the newly minted stars ("Press Conference"). Curtis declares to Deena, "I'm going to make you the most famous woman who's ever lived," as the slighted Effie asks "What about me?" ("Only the Beginning"). Over the next few years, the Dreams become a mainstream success with hit singles. As Deena is increasingly feted as a star and Curtis continuously fixates on her, Effie becomes temperamental and unpredictable, suspecting that Curtis and Deena may be having an affair. Effie and Deena quarrel, while Lorrell attempts to keep peace between her bandmates. As Effie continues to disrupt performances and squabble with Deena, Curtis …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Dreamgirls](https://en.wikipedia.org/wiki/Dreamgirls) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

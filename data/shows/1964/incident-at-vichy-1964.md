@@ -1,30 +1,273 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321511"
 title: "Incident at Vichy"
 slug: "incident-at-vichy-1964"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1964-12-03"
-closing_date: "1965-05-07"
-preview_date: null
-performances: 32
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "ANTA Washington Square Theatre"
-  city: "New York"
-  id: "5387"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1964-12-03"
+  closing: "1965-05-07"
+counts:
+  previews: null
+  performances: 32
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "ANTA Washington Square Theatre"
+      city: "New York"
+      start: "1964-12-03"
+      end: "1965-05-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "First Detective"
+      performer: "Alek Primrose"
+      person_id: "2418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Guard"
+      performer: "C Thomas Blackwell"
+      person_id: "13845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hoffman"
+      performer: "Clinton Kimbrough"
+      person_id: "19166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monceau"
+      performer: "David J Stewart"
+      person_id: "21880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Von Berg"
+      performer: "David Wayne"
+      person_id: "22407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ferrand"
+      performer: "Graham Jarvis"
+      person_id: "41777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major"
+      performer: "Hal Holbrook"
+      person_id: "42902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy"
+      performer: "Harold Scott"
+      person_id: "43423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "\"ii\" Ira Lewis"
+      person_id: "48365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Jack Waltzer"
+      person_id: "50728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Detective"
+      performer: "James Dukas"
+      person_id: "51430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Captain"
+      performer: "James Greene"
+      person_id: "51580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prisoner"
+      performer: "John Vari"
+      person_id: "58729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "LeDuc"
+      performer: "Joseph Wiseman"
+      person_id: "60114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "LeBeau"
+      performer: "Michael Strong"
+      person_id: "79214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marchand"
+      performer: "Paul Mann"
+      person_id: "87809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prisoner"
+      performer: "Pierre Epstein"
+      person_id: "90168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bayard"
+      performer: "Stanley Beck"
+      person_id: "100842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prisoner"
+      performer: "Stephen Peters"
+      person_id: "101367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prisoner"
+      performer: "Tony Lo Bianco"
+      person_id: "105918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Jew"
+      performer: "Will Lee"
+      person_id: "109996"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "design"
+      role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Incident at Vichy"
+  url: "https://en.wikipedia.org/wiki/Incident_at_Vichy"
+  pageid: 7325461
+  match_score: 9
+  summary: "Incident at Vichy is a one-act play written in 1964 by American dramatist Arthur Miller. It depicts a group of men who have been detained in Vichy France in 1942; they are being held for their \"racial\" inspection by German military officers and Vichy French police. The play focuses on the subjects of human nature, guilt, fear, and complicity and examines how the Nazis were able to perpetrate the Holocaust with so little resistance. Miller said of Incident at Vichy, \"What is dark if not unknown is the relationship between those who side with justice and their implication in the evil they oppose. [...] The good and the evil are not compartments but two elements of a transaction.\"\nThe play premiered on Broadway on December 3, 1964, at the ANTA Washington Square Theatre in New York City. The production closed on May 7, 1965, after 32 performances. The cast included Michael Strong as LeBeau, Stanley Beck as Bayard, Paul Mann as Marchand, and David J. Stewart as Monceau. A London production in 1966 at the Phoenix Theatre starred Alec Guinness, Anthony Quayle and Nigel Davenport.\nMiller adapted the play for a 1973 television production directed by Stacy Keach and starring Andy Robinson, …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Incident at Vichy
 
 *Original play · opened 03 December 1964 at the ANTA Washington Square Theatre, New York*
+
+## Summary
+
+Incident at Vichy is a one-act play written in 1964 by American dramatist Arthur Miller. It depicts a group of men who have been detained in Vichy France in 1942; they are being held for their "racial" inspection by German military officers and Vichy French police. The play focuses on the subjects of human nature, guilt, fear, and complicity and examines how the Nazis were able to perpetrate the Holocaust with so little resistance. Miller said of Incident at Vichy, "What is dark if not unknown is the relationship between those who side with justice and their implication in the evil they oppose. [...] The good and the evil are not compartments but two elements of a transaction."
+The play premiered on Broadway on December 3, 1964, at the ANTA Washington Square Theatre in New York City. The production closed on May 7, 1965, after 32 performances. The cast included Michael Strong as LeBeau, Stanley Beck as Bayard, Paul Mann as Marchand, and David J. Stewart as Monceau. A London production in 1966 at the Phoenix Theatre starred Alec Guinness, Anthony Quayle and Nigel Davenport.
+Miller adapted the play for a 1973 television production directed by Stacy Keach and starring Andy Robinson, …
 
 ## Run
 
@@ -34,8 +277,14 @@ sources:
 | Previewed from | — |
 | Closed | 1965-05-07 |
 | Performances | 32 |
-| Theatre | ANTA Washington Square Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | ANTA Washington Square Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -55,12 +304,23 @@ sources:
 | Old Jew | Will Lee |
 | Police Captain | James Greene |
 | Police Guard | C Thomas Blackwell |
-| Prisoner | John Vari, Pierre Epstein, Stephen Peters, Tony Lo Bianco |
+| Prisoner | Stephen Peters |
+| Prisoner | Tony Lo Bianco |
+| Prisoner | John Vari |
+| Prisoner | Pierre Epstein |
 | Second Detective | James Dukas |
 | Von Berg | David Wayne |
 | Waiter | Jack Waltzer |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,6 +343,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | press representative | Barry Hyams |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -90,18 +358,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Arthur Miller |
 | theatre operated (for anta) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Incident at Vichy](https://en.wikipedia.org/wiki/Incident_at_Vichy) (CC BY-SA).

@@ -1,30 +1,171 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315502"
 title: "No Time for Comedy"
 slug: "no-time-for-comedy-1939"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1939-04-17"
-closing_date: null
-preview_date: null
-performances: 185
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1939-04-17"
+  closing: null
+counts:
+  previews: null
+  performances: 185
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1939-04-17"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Clementine"
+      performer: "Gee Gee James"
+      person_id: "37869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philo Smith"
+      performer: "John Williams"
+      person_id: "58840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Linda Easterbrook"
+      performer: "Katharine Cornell"
+      person_id: "62156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gaylord Easterbrook"
+      performer: "Laurence Olivier"
+      person_id: "65137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amanda Smith"
+      performer: "Margalo Gillmore"
+      person_id: "72266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert"
+      performer: "Peter Robinson"
+      person_id: "89403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Makepeace Lovell"
+      performer: "Robert Flemyng"
+      person_id: "94107"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "producer"
+      name: "Katharine Cornell"
+      person_id: "62156"
+  crew:
+    - role: "stage manager"
+      name: "James Neilson"
+      person_id: "51964"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "No Time for Comedy"
+  url: "https://en.wikipedia.org/wiki/No_Time_for_Comedy"
+  pageid: 14411179
+  match_score: 4
+  summary: "No Time for Comedy is a 1940 American comedy-drama film based on the play of the same name by S. N. Behrman, starring James Stewart, Rosalind Russell, Genevieve Tobin and Charlie Ruggles."
+  plot: "Gaylord Esterbrook, a reporter from Redfield, Minnesota (pop. 786, including livestock), writes a play about Park Avenue high society, even though he has never been to New York City. The play is being staged, but needs rewriting, so the producers bring Gaylord to New York. He meets the leading lady, Linda Paige, who initially mistakes him for an usher. The producer eventually loses faith in the play, but Linda persuades the other actors to continue on a cooperative basis. It becomes a success, and Gaylord and Linda get married. Gaylord proceeds to have four hits in four years, all starring Linda.\nAfter his most recent hit, Gaylord meets Amanda Swift at a party. She feels that his talents are being wasted writing comedies. At her urging, he writes a tragedy about immortality called The Way of the World. The play has no part for Linda. Gaylord eventually decides to divorce Linda and marry Amanda.  Linda then decides to marry Amanda's husband, Philo.\nThe Way of the World is a flop, with audiences laughing at unintentionally funny lines, prompting Amanda to drop Gaylord. However, Linda supports Gaylord in his time of need and they reconcile. She gets the idea for a comedy about smug, contemptible, callous stuffed shirts who think that dictators are inevitable and the average man is bloodthirsty and contemptible. Gaylord and Linda decide to start over, and even act out their initial meeting: Gaylord offers to buy Linda cigarettes as if he were an usher."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # No Time for Comedy
 
 *Unknown · opened 17 April 1939 at the Ethel Barrymore Theatre, New York*
+
+## Summary
+
+No Time for Comedy is a 1940 American comedy-drama film based on the play of the same name by S. N. Behrman, starring James Stewart, Rosalind Russell, Genevieve Tobin and Charlie Ruggles.
 
 ## Run
 
@@ -34,8 +175,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 185 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,7 +196,15 @@ sources:
 | Philo Smith | John Williams |
 | Robert | Peter Robinson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,6 +234,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | James Neilson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -86,18 +245,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | SN Behrman |
 | theatre owner / operator | Barrymore Theatre Corporation |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Gaylord Esterbrook, a reporter from Redfield, Minnesota (pop. 786, including livestock), writes a play about Park Avenue high society, even though he has never been to New York City. The play is being staged, but needs rewriting, so the producers bring Gaylord to New York. He meets the leading lady, Linda Paige, who initially mistakes him for an usher. The producer eventually loses faith in the play, but Linda persuades the other actors to continue on a cooperative basis. It becomes a success, and Gaylord and Linda get married. Gaylord proceeds to have four hits in four years, all starring Linda.
+After his most recent hit, Gaylord meets Amanda Swift at a party. She feels that his talents are being wasted writing comedies. At her urging, he writes a tragedy about immortality called The Way of the World. The play has no part for Linda. Gaylord eventually decides to divorce Linda and marry Amanda.  Linda then decides to marry Amanda's husband, Philo.
+The Way of the World is a flop, with audiences laughing at unintentionally funny lines, prompting Amanda to drop Gaylord. However, Linda supports Gaylord in his time of need and they reconcile. She gets the idea for a comedy about smug, contemptible, callous stuffed shirts who think that dictators are inevitable and the average man is bloodthirsty and contemptible. Gaylord and Linda decide to start over, and even act out their initial meeting: Gaylord offers to buy Linda cigarettes as if he were an usher.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [No Time for Comedy](https://en.wikipedia.org/wiki/No_Time_for_Comedy) (CC BY-SA).

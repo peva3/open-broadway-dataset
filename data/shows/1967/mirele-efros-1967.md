@@ -1,30 +1,132 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321594"
 title: "Mirele Efros"
 slug: "mirele-efros-1967"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1967-10-19"
-closing_date: "1967-12-17"
-preview_date: null
-performances: 42
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Billy Rose Theatre"
-  city: "New York"
-  id: "7049"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1967-10-19"
+  closing: "1967-12-17"
+counts:
+  previews: null
+  performances: 42
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Billy Rose Theatre"
+      city: "New York"
+      start: "1967-10-19"
+      end: "1967-12-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Ida Kaminska"
+      person_id: "48036"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Ida Kaminska"
+      person_id: "48036"
+    - department: "design"
+      role: "lighting designer"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "scenic designer"
+      name: "Marian Stanczak"
+      person_id: "73245"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Harold Leventhal"
+      person_id: "43349"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Mirele Efros"
+  url: "https://en.wikipedia.org/wiki/Mirele_Efros"
+  pageid: 1534373
+  match_score: 4
+  summary: "Mirele Efros (Yiddish: מירעלע אפֿרת; also anglicised as Mireleh Efros) was an 1898 Yiddish play by Jacob Gordin. Some have called it \"the Jewish Queen Lear\".\nThe title character is a powerful matriarch who becomes bitterly estranged from her own family. Lulla Rosenfeld, in her commentary to Jacob Adler's memoir, describes the central character as part of a tradition running at least from Solomon Ettinger's Serkele (1825) to Clifford Odets' Awake and Sing (1935).\nThe title role was, according to Rosenfeld, \"performed by every leading Yiddish actress\". It was originally played by Keni Liptzin, during the first heyday of Yiddish theater in New York City. It was also notably played by Polish actress Esther Rachel Kaminska, who performed the part in New York in 1912. The Liptzin production had David Kessler as Mirele's son and Dinah Feinman (the former wife of Jacob Adler) as her daughter-in-law Shaindl.\nA silent Yiddish film based on the play was produced in Warsaw, in 1912, directed by Andrzej Marek (Mark Arnstein) and starring Esther Rachel Kaminska, along with her daughter Ida Kaminska. A film adaptation of the play was made in the United States in 1939. It was directed by Josef …"
+  plot: "The title character, Mirele, is a fifty-year-old widow when the play begins who, over the last several decades, salvaged her late husband's failing business. Honest, hardworking, and astute, but also autocratic, her authority is challenged by her daughter-in-law Shaindl, who insists that it is time that her husband, Mirele's son, inherit the business. The inheritance is given—the house as well—but grudgingly, in such a manner as to cut off Mirele from her family. She takes refuge with her faithful steward, Kalman, towards whom she continues to behave as an autocrat.\nTen years later Shaindl, her marriage and the business both going poorly, attempts to heal the breach in time for her son's bar mitzvah. Mirele refuses, but after Shaindl's departure she collapses in grief. Ultimately, the boy successfully approaches her on the day of his bar mitzvah and convinces her to come. Despite its tragic, Shakespearean tone, the play, atypically for Gordin, ends happily, with song and dance."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Mirele Efros
 
 *Original play · opened 19 October 1967 at the Billy Rose Theatre, New York*
+
+## Summary
+
+Mirele Efros (Yiddish: מירעלע אפֿרת; also anglicised as Mireleh Efros) was an 1898 Yiddish play by Jacob Gordin. Some have called it "the Jewish Queen Lear".
+The title character is a powerful matriarch who becomes bitterly estranged from her own family. Lulla Rosenfeld, in her commentary to Jacob Adler's memoir, describes the central character as part of a tradition running at least from Solomon Ettinger's Serkele (1825) to Clifford Odets' Awake and Sing (1935).
+The title role was, according to Rosenfeld, "performed by every leading Yiddish actress". It was originally played by Keni Liptzin, during the first heyday of Yiddish theater in New York City. It was also notably played by Polish actress Esther Rachel Kaminska, who performed the part in New York in 1912. The Liptzin production had David Kessler as Mirele's son and Dinah Feinman (the former wife of Jacob Adler) as her daughter-in-law Shaindl.
+A silent Yiddish film based on the play was produced in Warsaw, in 1912, directed by Andrzej Marek (Mark Arnstein) and starring Esther Rachel Kaminska, along with her daughter Ida Kaminska. A film adaptation of the play was made in the United States in 1939. It was directed by Josef …
 
 ## Run
 
@@ -34,8 +136,14 @@ sources:
 | Previewed from | — |
 | Closed | 1967-12-17 |
 | Performances | 42 |
-| Theatre | Billy Rose Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Billy Rose Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +151,15 @@ sources:
 | --- | --- |
 | Performer | Ida Kaminska |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -65,24 +181,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Harold Leventhal |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Jacob Gordin |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The title character, Mirele, is a fifty-year-old widow when the play begins who, over the last several decades, salvaged her late husband's failing business. Honest, hardworking, and astute, but also autocratic, her authority is challenged by her daughter-in-law Shaindl, who insists that it is time that her husband, Mirele's son, inherit the business. The inheritance is given—the house as well—but grudgingly, in such a manner as to cut off Mirele from her family. She takes refuge with her faithful steward, Kalman, towards whom she continues to behave as an autocrat.
+Ten years later Shaindl, her marriage and the business both going poorly, attempts to heal the breach in time for her son's bar mitzvah. Mirele refuses, but after Shaindl's departure she collapses in grief. Ultimately, the boy successfully approaches her on the day of his bar mitzvah and convinces her to come. Despite its tragic, Shakespearean tone, the play, atypically for Gordin, ends happily, with song and dance.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Mirele Efros](https://en.wikipedia.org/wiki/Mirele_Efros) (CC BY-SA).

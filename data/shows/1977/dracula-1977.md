@@ -1,30 +1,218 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323592"
 title: "Dracula"
 slug: "dracula-1977"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1977-10-20"
-closing_date: "1980-01-06"
-preview_date: null
-performances: 925
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1977-10-20"
+  closing: "1980-01-06"
+counts:
+  previews: null
+  performances: 925
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1977-10-20"
+      end: "1980-01-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jonathan Harker"
+      performer: "Alan Coates"
+      person_id: "1784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy Seward"
+      performer: "Ann Sachs"
+      person_id: "5408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butterworth"
+      performer: "Baxter Harris"
+      person_id: "8697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abraham Van Helsing"
+      performer: "Charles Kindl"
+      person_id: "16567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Seward"
+      performer: "Dillon Evans"
+      person_id: "23581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Dracula"
+      performer: "Frank Langella"
+      person_id: "35664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Wells"
+      performer: "Gretchen Oehler"
+      person_id: "42080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abraham Van Helsing"
+      performer: "Jerome Dempsey"
+      person_id: "54795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abraham Van Helsing"
+      performer: "Louis Beachner"
+      person_id: "68994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butterworth"
+      performer: "Malcolm Stewart"
+      person_id: "71789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "R. M. Renfield"
+      performer: "Richard Kavanaugh"
+      person_id: "92867"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Dennis Rosa"
+      person_id: "23076"
+    - department: "design"
+      role: "special effects designer"
+      name: "Chic Silber"
+      person_id: "17592"
+    - department: "design"
+      role: "costume designer"
+      name: "Edward Gorey"
+      person_id: "27922"
+    - department: "design"
+      role: "make-up consultant"
+      name: "Robert O'Bradovich"
+      person_id: "94606"
+    - department: "design"
+      role: "lighting designer"
+      name: "Roger Morgan"
+      person_id: "95434"
+  producers:
+    - role: "producer"
+      name: "John Wulp"
+      person_id: "58865"
+  crew:
+    - role: "stage manager"
+      name: "Bill Dodds"
+      person_id: "11103"
+    - role: "production stage manager"
+      name: "Charles Kindl"
+      person_id: "16567"
+    - role: "assistant stage manager"
+      name: "Tandy Cronyn"
+      person_id: "103034"
+  orchestra:
+    - instrument: "assistant to mr. morgan"
+      performer: "Robby Monk"
+      person_id: "93655"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Dracula (1924 play)"
+  url: "https://en.wikipedia.org/wiki/Dracula_%281924_play%29"
+  pageid: 9365326
+  match_score: 10
+  summary: "Dracula is a stage play written by the Irish actor and playwright Hamilton Deane in 1924, then revised by  the American writer John L. Balderston in 1927. It was the first authorized adaptation of Bram Stoker's 1897 novel Dracula. After touring in England, the original version of the play appeared at London's Little Theatre in July 1927, where it was seen by the American producer Horace Liveright. Liveright asked Balderston to revise the play for a Broadway production that opened at the Fulton Theatre in October 1927. This production starred Bela Lugosi in his first major English-speaking role.\nIn the revised story, Abraham Van Helsing investigates the mysterious illness of a young woman, Lucy Seward, with the help of her father and fiancé. He discovers she is the victim of Count Dracula, a powerful vampire who is feeding on her blood. The men follow one of Dracula's servants to the vampire's hiding place, where they kill him with a stake to the heart.\nThe revised version of the play went on a national tour of the United States and replaced the original version in London. It influenced many subsequent adaptations, including the popular 1931 film adaptation starring Lugosi. A 1977 …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Dracula
 
 *Revival play · opened 20 October 1977 at the Martin Beck Theatre, New York*
+
+## Summary
+
+Dracula is a stage play written by the Irish actor and playwright Hamilton Deane in 1924, then revised by  the American writer John L. Balderston in 1927. It was the first authorized adaptation of Bram Stoker's 1897 novel Dracula. After touring in England, the original version of the play appeared at London's Little Theatre in July 1927, where it was seen by the American producer Horace Liveright. Liveright asked Balderston to revise the play for a Broadway production that opened at the Fulton Theatre in October 1927. This production starred Bela Lugosi in his first major English-speaking role.
+In the revised story, Abraham Van Helsing investigates the mysterious illness of a young woman, Lucy Seward, with the help of her father and fiancé. He discovers she is the victim of Count Dracula, a powerful vampire who is feeding on her blood. The men follow one of Dracula's servants to the vampire's hiding place, where they kill him with a stake to the heart.
+The revised version of the play went on a national tour of the United States and replaced the original version in London. It influenced many subsequent adaptations, including the popular 1931 film adaptation starring Lugosi. A 1977 …
 
 ## Run
 
@@ -34,15 +222,24 @@ sources:
 | Previewed from | — |
 | Closed | 1980-01-06 |
 | Performances | 925 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Abraham Van Helsing | Charles Kindl, Jerome Dempsey, Louis Beachner |
-| Butterworth | Baxter Harris, Malcolm Stewart |
+| Abraham Van Helsing | Charles Kindl |
+| Abraham Van Helsing | Jerome Dempsey |
+| Abraham Van Helsing | Louis Beachner |
+| Butterworth | Malcolm Stewart |
+| Butterworth | Baxter Harris |
 | Count Dracula | Frank Langella |
 | Dr. Seward | Dillon Evans |
 | Jonathan Harker | Alan Coates |
@@ -50,7 +247,15 @@ sources:
 | Miss Wells | Gretchen Oehler |
 | R. M. Renfield | Richard Kavanaugh |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -104,16 +309,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on novel) | Bram Stoker |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Dracula (1924 play)](https://en.wikipedia.org/wiki/Dracula_%281924_play%29) (CC BY-SA).

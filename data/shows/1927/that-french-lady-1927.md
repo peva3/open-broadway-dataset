@@ -1,30 +1,170 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317053"
 title: "That French Lady"
 slug: "that-french-lady-1927"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1927-03-15"
-closing_date: null
-preview_date: null
-performances: 47
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Central Theatre"
-  city: "New York"
-  id: "5525"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-03-15"
+  closing: null
+counts:
+  previews: null
+  performances: 47
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Central Theatre"
+      city: "New York"
+      start: "1927-03-15"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Michael Maloney"
+      performer: "Brandon Tynan"
+      person_id: "12673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Nina de Poulet"
+      performer: "Clara Lipman"
+      person_id: "18507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Toinette"
+      performer: "Jeanne La Motte"
+      person_id: "53995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karl Kraft"
+      performer: "Louis Mann"
+      person_id: "69186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stella Kraft"
+      performer: "Marian Stokes"
+      person_id: "73246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha"
+      performer: "Marie Reichardt"
+      person_id: "73670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gertrude Kraft"
+      performer: "Mary Loane"
+      person_id: "75999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Kraft"
+      performer: "Robert Williams"
+      person_id: "95003"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Louis Mann"
+      person_id: "69186"
+  producers:
+    - role: "producer"
+      name: "A L Jones"
+      person_id: "254"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "That French Lady"
+  url: "https://en.wikipedia.org/wiki/That_French_Lady"
+  pageid: 56243105
+  match_score: 7
+  summary: "That French Lady is a lost 1924 American silent romance drama film directed by Edmund Mortimer  and starring Shirley Mason. It was produced and distributed by Fox Film Corporation.\nIt was based on a play by William Hurlbut, The Strange Woman and was played on Broadway in 1913 by Elsie Ferguson."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # That French Lady
 
 *Original play · opened 15 March 1927 at the Central Theatre, New York*
+
+## Summary
+
+That French Lady is a lost 1924 American silent romance drama film directed by Edmund Mortimer  and starring Shirley Mason. It was produced and distributed by Fox Film Corporation.
+It was based on a play by William Hurlbut, The Strange Woman and was played on Broadway in 1913 by Elsie Ferguson.
 
 ## Run
 
@@ -34,8 +174,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 47 |
-| Theatre | Central Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Central Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +196,15 @@ sources:
 | Stella Kraft | Marian Stokes |
 | Toinette | Jeanne La Motte |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -58,11 +212,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Louis Mann |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | A L Jones |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -70,19 +236,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Neil Twomey |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [That French Lady](https://en.wikipedia.org/wiki/That_French_Lady) (CC BY-SA).

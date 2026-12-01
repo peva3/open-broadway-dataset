@@ -1,25 +1,172 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321233"
 title: "Once Upon A Tailor"
 slug: "once-upon-a-tailor-1955"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1955-05-23"
-closing_date: "1955-05-28"
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1955-05-23"
+  closing: "1955-05-28"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1955-05-23"
+      end: "1955-05-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Chana Bayle"
+      performer: "Adelaide Klein"
+      person_id: "910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheindel"
+      performer: "Anita Cooper"
+      person_id: "5095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sorelle"
+      performer: "Anne Hegira"
+      person_id: "5833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leibel"
+      performer: "Jimmy Oster"
+      person_id: "55688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mechel"
+      performer: "Milton Selzer"
+      person_id: "80136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frenzl"
+      performer: "Oscar Karlweis"
+      person_id: "86233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertzi"
+      performer: "Peter Fernandez"
+      person_id: "89141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elka"
+      performer: "Rebecca Darke"
+      person_id: "91858"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Sol Kaplan"
+      person_id: "100470"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Joseph Anthony"
+      person_id: "59389"
+    - department: "design"
+      role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "lighting designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+  producers:
+    - role: "producer"
+      name: "George Boroff"
+      person_id: "38404"
+  crew:
+    - role: "production stage manager"
+      name: "James Gelb"
+      person_id: "51555"
+    - role: "stage manager"
+      name: "Theodore Mann"
+      person_id: "104166"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Once Upon A Tailor
@@ -34,8 +181,14 @@ sources:
 | Previewed from | — |
 | Closed | 1955-05-28 |
 | Performances | 8 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +203,11 @@ sources:
 | Sheindel | Anita Cooper |
 | Sorelle | Anne Hegira |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -84,23 +241,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | James Gelb |
 | stage manager | Theodore Mann |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Baruch Lumet |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

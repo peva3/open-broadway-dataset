@@ -1,25 +1,207 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5898"
 title: "Marlene"
 slug: "marlene-1999"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1999-04-11"
-closing_date: "1999-05-02"
-preview_date: null
-performances: 25
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1999-04-11"
+  closing: "1999-05-02"
+counts:
+  previews: null
+  performances: 25
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1999-04-11"
+      end: "1999-05-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mutti"
+      performer: "Becky London"
+      person_id: "8984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newsreader Voiceover"
+      performer: "Edward Hibbert"
+      person_id: "27970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marlene Dietrich"
+      performer: "Lucy Martin"
+      person_id: "70037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vivian"
+      performer: "Margaret Whitton"
+      person_id: "72720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mutti"
+      performer: "Mary Diveny"
+      person_id: "75704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marlene Dietrich"
+      performer: "Siân Phillips"
+      person_id: "100367"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Kevin Amos"
+      person_id: "63580"
+    - department: "music"
+      role: "composer (additional music)"
+      name: "Terry Gilkyson"
+      person_id: "103541"
+    - department: "direction"
+      role: "director"
+      name: "Sean Mathias"
+      person_id: "99150"
+    - department: "direction"
+      role: "assistant director"
+      name: "Thierry Harcourt"
+      person_id: "104297"
+    - department: "design"
+      role: "costume designer"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "lighting designer"
+      name: "Mark Jonathan"
+      person_id: "74678"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
+  producers:
+    - role: "associate producer"
+      name: "Alice Chebba Walsh"
+      person_id: "3197"
+    - role: "producer"
+      name: "Ric Wanetik"
+      person_id: "92407"
+  crew:
+    - role: "production stage manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "stage manager"
+      name: "David Sugarman"
+      person_id: "22327"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1999-04-04"
+  last_week: "1999-05-02"
+  weeks: 5
+  total_gross: 681313
+  total_attendance: 21342
+  total_performances: 25
+  average_ticket: 31.92
+  average_capacity_pct: 49.4
+  best_week: "1999-04-04"
+  best_week_gross: 156789
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1999-04-04"
+      gross: 156789
+      attendance: 5410
+      capacity_pct: 62.67
+      performances: 0
+    - week: "1999-04-11"
+      gross: 117449
+      attendance: 3957
+      capacity_pct: 45.84
+      performances: 1
+    - week: "1999-04-18"
+      gross: 150883
+      attendance: 4856
+      capacity_pct: 56.26
+      performances: 8
+    - week: "1999-04-25"
+      gross: 123155
+      attendance: 3331
+      capacity_pct: 38.59
+      performances: 8
+    - week: "1999-05-02"
+      gross: 133037
+      attendance: 3788
+      capacity_pct: 43.88
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Marlene
@@ -34,19 +216,31 @@ sources:
 | Previewed from | — |
 | Closed | 1999-05-02 |
 | Performances | 25 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Marlene Dietrich | Lucy Martin, Siân Phillips |
-| Mutti | Becky London, Mary Diveny |
+| Marlene Dietrich | Siân Phillips |
+| Marlene Dietrich | Lucy Martin |
+| Mutti | Mary Diveny |
+| Mutti | Becky London |
 | Newsreader Voiceover | Edward Hibbert |
 | Vivian | Margaret Whitton |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -92,6 +286,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Arthur Gaffin |
 | stage manager | David Sugarman |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -100,17 +298,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 5 |
+| First report | 1999-04-04 |
+| Last report | 1999-05-02 |
+| Total gross | $681,313 |
+| Paid attendance | 21,342 |
+| Reported performances | 25 |
+| Average ticket | $31.92 |
+| Average capacity | 49.4% |
+| Best week | 1999-04-04 · $156,789 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

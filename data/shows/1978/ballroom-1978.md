@@ -1,30 +1,441 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2824"
 title: "Ballroom"
 slug: "ballroom-1978"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1978-12-14"
-closing_date: "1979-03-24"
-preview_date: null
-performances: 116
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Majestic Theatre"
-  city: "New York"
-  id: "5052"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1978-12-14"
+  closing: "1979-03-24"
+counts:
+  previews: null
+  performances: 116
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Majestic Theatre (Broadway)"
+      city: "New York"
+      start: "1978-12-14"
+      end: "1979-03-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Marie"
+      performer: "Adriana Keathley"
+      person_id: "1185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alfred Karl"
+      person_id: "2987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha"
+      performer: "Barbara Erwin"
+      person_id: "8209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nathan Bricker"
+      performer: "Bernie Knee"
+      person_id: "9786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bud Fleming"
+      person_id: "13375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kathy"
+      performer: "Carol Flemming"
+      person_id: "14717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Scooter\""
+      performer: "Danny Carroll"
+      person_id: "21153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl"
+      performer: "\"iv\" David Evans"
+      person_id: "21715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dick Corrigan"
+      person_id: "23451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy D Lister"
+      person_id: "24977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diane"
+      performer: "Dorothy Danner"
+      person_id: "24987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy Loudon"
+      person_id: "25242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frank Pietri"
+      person_id: "35858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Petey"
+      performer: "Gene Kelton"
+      person_id: "37971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny \"Lightfeet\""
+      performer: "Howard Parker"
+      person_id: "47503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pauline Krim"
+      performer: "Janet Stewart White"
+      person_id: "52953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eleanor"
+      performer: "Jayne Turner"
+      person_id: "53395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joe Milan"
+      person_id: "56430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack"
+      performer: "John Hallow"
+      person_id: "57641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John J Martin"
+      person_id: "57809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kathie Dalton"
+      person_id: "62427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ken Urmston"
+      person_id: "63242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shirley"
+      performer: "Liz Sheridan"
+      person_id: "68144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lynn Roberts"
+      person_id: "70468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Natalie"
+      performer: "Marilyn Cooper"
+      person_id: "73822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emily"
+      performer: "Mary Ann Niles"
+      person_id: "75546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret"
+      performer: "Mavis Ray"
+      person_id: "77282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul"
+      performer: "Michael Vita"
+      person_id: "79264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mickey Gunnerson"
+      person_id: "79485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angie"
+      performer: "Patricia Drylie"
+      person_id: "86970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David"
+      performer: "Peter Alzado"
+      person_id: "88998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas"
+      performer: "Peter Gladke"
+      person_id: "89170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Estelle"
+      performer: "Roberta Haze"
+      person_id: "95059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill"
+      performer: "Rudy Tronto"
+      person_id: "96830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen"
+      performer: "Sally Jane Heit"
+      person_id: "98005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anitra"
+      performer: "Svetlana McLee Grody"
+      person_id: "102433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mario"
+      performer: "Terry Violino"
+      person_id: "103590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry \"The Noodle\""
+      performer: "Victor Griffin"
+      person_id: "107166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfred Rossi"
+      performer: "Vincent Gardenia"
+      person_id: "107424"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Alan Bergman"
+      person_id: "1763"
+    - department: "music"
+      role: "composer"
+      name: "Billy Goldenberg"
+      person_id: "11523"
+    - department: "music"
+      role: "musical director"
+      name: "Don Jennings"
+      person_id: "23997"
+    - department: "music"
+      role: "orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Les Scott"
+      person_id: "66611"
+    - department: "direction"
+      role: "choreographer (co-choreographer)"
+      name: "Bob Avian"
+      person_id: "11920"
+    - department: "direction"
+      role: "choreographer"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "T Michael Reed"
+      person_id: "102819"
+    - department: "design"
+      role: "sound designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "hair designer"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "costume designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+  producers:
+    - role: "producer (co-producer)"
+      name: "Susan MacNair"
+      person_id: "102138"
+  crew:
+    - role: "stage manager"
+      name: "David Taylor"
+      person_id: "22335"
+    - role: "production stage manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "assistant stage manager"
+      name: "Pat Trott"
+      person_id: "86876"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Ballroom (musical)"
+  url: "https://en.wikipedia.org/wiki/Ballroom_%28musical%29"
+  pageid: 7987353
+  match_score: 13
+  summary: "Ballroom is a stage musical with a book by Jerome Kass and music by Billy Goldenberg and lyrics by Alan and Marilyn Bergman. Debuting on Broadway in 1978, it was nominated for the Tony Award for Best Musical. \nBased on Kass's teleplay for the 1975 Emmy Award-winning television drama Queen of the Stardust Ballroom starring Maureen Stapleton, the plot focuses on lonely widow Bea Asher, who becomes romantically involved with Alfred Rossi, a mail carrier she meets at the local dance hall. Her dream of a happily-ever-after relationship is shattered when she discovers Alfred hasn't been as honest about his personal life as she thought."
+  plot: "Bea Asher has been widowed for a year, but while her family has virtually enshrined her late husband, Bea won't accept \"widow\" as her designation for the rest of her life. She has opened a thrift shop that amounts to an ongoing garage sale of her own belongings. When her friend Angie urges her to get out of the shop and start living again and suggests that she visit a local dance hall, the Stardust Ballroom, Bea agrees. Outside the hall that night, Bea summons her courage and goes in. The Stardust represents the American ballroom-dancing tradition that thrived in an earlier era; time seems to have flattened out. There are no young people here to carry on the tradition — but the Stardust regulars will keep the flame burning.\nOn the Stardust floor, a foxtrot is in progress featuring the house band and singers. One spectacular dance succeeds another as Bea is drawn into the excitement. She meets Al Rossi, a mailman (\"I'm in the government\"). Like the other regulars, Al shakes off the tedium and the fear of daily life by dancing, and he spins Bea through cha-cha, merengue, waltz and, finally, a foxtrot. Bea hasn't felt this way in years. Al asks to drive her home, but Bea demurs; she goes home happy, however, and proud.\nHelen, sister of Bea's late husband, waits for her to return home, thinking something terrible has happened. When she discovers that Bea has been out enjoying herself, she becomes outraged at the insult to her brother's memory. A moment after Helen furiously departs, Al phones Bea to say what a fine time he had and how much he hopes to see her again. Bea asks Al to phone again — but at the shop, not at home.\nA month later, the ballroom regulars are in the middle of the Tango. Tonight, Bea lets Al take her home and invites him in for coffee. Haltingly, Al tries to tell her how he feels about her, and Bea has what she feared she would never have again, the feeling of being loved. But the next day, her family again intrudes. At the junk shop, Bea realises her plans to go back to the Stardust that evening conflict with an earlier promise to baby-sit for her daughter, Diane. Bea tries to get her sister-in-law to help, with no luck, then offers to pay for a sitter. When Diane tries to insist, Bea makes it clear that she has begun a new chapter in her life and that the ballroom will take priority.\nThat night, Al again waits for Bea at the Stardust. When she appears, she is no longer gray-haired and simply dressed, but has dyed her hair red and wears a beautiful gown. The transformation is Bea's brightest moment, and Al takes her around the floor in celebration. Al and Bea return to her home, obviously very much in love, and it appears Bea's fairy tale has reached its happy conclusion, but Al can no longer keep back the truth: he is married, and while he and his wife do not love each other, he will never end the union. This is all of Al that Bea will ever have, and the scene ends as she tries to come to terms with that.\nThe next week at the Stardust, the regulars learn the \"new\" dance craze, the hustle; tonight, also, the dancers will nominate candidates for a new Queen of the Stardust Ballroom. Angie nominates Bea, but Bea is distracted because Al isn't there. Finally, as everyone departs, Al arrives, all apologies, but even though Bea thinks she has accepted that this is how things must be, she feels afraid and vulnerable. She runs off, with Al watching her go. She returns home to find her family waiting for her: her sister-in-law has summoned Bea's son, David, from California to help them talk Bea out of her new way of life. Everyone except David attacks her, but Bea remains unshaken in her resolve: \"Have you ever been in this house alone? Have you ever been everywhere alone?\" Finally, Bea throws them all out. Left alone again, Bea confronts her situation and accepts her relationship with Al for what it is. \nThe ballroom holds the biggest night of the year. All the regulars wear tuxedos and gowns. When a drum roll …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Ballroom
 
 *Original musical · opened 14 December 1978 at the Majestic Theatre (Broadway), New York*
+
+## Summary
+
+Ballroom is a stage musical with a book by Jerome Kass and music by Billy Goldenberg and lyrics by Alan and Marilyn Bergman. Debuting on Broadway in 1978, it was nominated for the Tony Award for Best Musical. 
+Based on Kass's teleplay for the 1975 Emmy Award-winning television drama Queen of the Stardust Ballroom starring Maureen Stapleton, the plot focuses on lonely widow Bea Asher, who becomes romantically involved with Alfred Rossi, a mail carrier she meets at the local dance hall. Her dream of a happily-ever-after relationship is shattered when she discovers Alfred hasn't been as honest about his personal life as she thought.
 
 ## Run
 
@@ -34,8 +445,14 @@ sources:
 | Previewed from | — |
 | Closed | 1979-03-24 |
 | Performances | 116 |
-| Theatre | Majestic Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Majestic Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +468,14 @@ sources:
 | Diane | Dorothy Danner |
 | Eleanor | Jayne Turner |
 | Emily | Mary Ann Niles |
-| Ensemble | Alfred Karl, Bud Fleming, Dick Corrigan, Dorothy D Lister, Frank Pietri, Joe Milan, John J Martin, Mickey Gunnerson |
+| Ensemble | Bud Fleming |
+| Ensemble | Dick Corrigan |
+| Ensemble | Dorothy D Lister |
+| Ensemble | Alfred Karl |
+| Ensemble | Frank Pietri |
+| Ensemble | Joe Milan |
+| Ensemble | John J Martin |
+| Ensemble | Mickey Gunnerson |
 | Estelle | Roberta Haze |
 | Harry "The Noodle" | Victor Griffin |
 | Helen | Sally Jane Heit |
@@ -66,12 +490,19 @@ sources:
 | Nathan Bricker | Bernie Knee |
 | Paul | Michael Vita |
 | Pauline Krim | Janet Stewart White |
-| Performer | Dorothy Loudon, Kathie Dalton, Ken Urmston, Lynn Roberts |
+| Performer | Dorothy Loudon |
+| Performer | Kathie Dalton |
+| Performer | Ken Urmston |
+| Performer | Lynn Roberts |
 | Petey | Gene Kelton |
 | Shirley | Liz Sheridan |
 | Thomas | Peter Gladke |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -121,6 +552,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Jeff Hamlin |
 | stage manager | David Taylor |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -130,17 +565,40 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Bea Asher has been widowed for a year, but while her family has virtually enshrined her late husband, Bea won't accept "widow" as her designation for the rest of her life. She has opened a thrift shop that amounts to an ongoing garage sale of her own belongings. When her friend Angie urges her to get out of the shop and start living again and suggests that she visit a local dance hall, the Stardust Ballroom, Bea agrees. Outside the hall that night, Bea summons her courage and goes in. The Stardust represents the American ballroom-dancing tradition that thrived in an earlier era; time seems to have flattened out. There are no young people here to carry on the tradition — but the Stardust regulars will keep the flame burning.
+On the Stardust floor, a foxtrot is in progress featuring the house band and singers. One spectacular dance succeeds another as Bea is drawn into the excitement. She meets Al Rossi, a mailman ("I'm in the government"). Like the other regulars, Al shakes off the tedium and the fear of daily life by dancing, and he spins Bea through cha-cha, merengue, waltz and, finally, a foxtrot. Bea hasn't felt this way in years. Al asks to drive her home, but Bea demurs; she goes home happy, however, and proud.
+Helen, sister of Bea's late husband, waits for her to return home, thinking something terrible has happened. When she discovers that Bea has been out enjoying herself, she becomes outraged at the insult to her brother's memory. A moment after Helen furiously departs, Al phones Bea to say what a fine time he had and how much he hopes to see her again. Bea asks Al to phone again — but at the shop, not at home.
+A month later, the ballroom regulars are in the middle of the Tango. Tonight, Bea lets Al take her home and invites him in for coffee. Haltingly, Al tries to tell her how he feels about her, and Bea has what she feared she would never have again, the feeling of being loved. But the next day, her family again intrudes. At the junk shop, Bea realises her plans to go back to the Stardust that evening conflict with an earlier promise to baby-sit for her daughter, Diane. Bea tries to get her sister-in-law to help, with no luck, then offers to pay for a sitter. When Diane tries to insist, Bea makes it clear that she has begun a new chapter in her life and that the ballroom will take priority.
+That night, Al again waits for Bea at the Stardust. When she appears, she is no longer gray-haired and simply dressed, but has dyed her hair red and wears a beautiful gown. The transformation is Bea's brightest moment, and Al takes her around the floor in celebration. Al and Bea return to her home, obviously very much in love, and it appears Bea's fairy tale has reached its happy conclusion, but Al can no longer keep back the truth: he is married, and while he and his wife do not love each other, he will never end the union. This is all of Al that Bea will ever have, and the scene ends as she tries to come to terms with that.
+The next week at the Stardust, the regulars learn the "new" dance craze, the hustle; tonight, also, the dancers will nominate candidates for a new Queen of the Stardust Ballroom. Angie nominates Bea, but Bea is distracted because Al isn't there. Finally, as everyone departs, Al arrives, all apologies, but even though Bea thinks she has accepted that this is how things must be, she feels afraid and vulnerable. She runs off, with Al watching her go. She returns home to find her family waiting for her: her sister-in-law has summoned Bea's son, David, from California to help them talk Bea out of her new way of life. Everyone except David attacks her, but Bea remains unshaken in her resolve: "Have you ever been in this house alone? Have you ever been everywhere alone?" Finally, Bea throws them all out. Left alone again, Bea confronts her situation and accepts her relationship with Al for what it is. 
+The ballroom holds the biggest night of the year. All the regulars wear tuxedos and gowns. When a drum roll …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Ballroom (musical)](https://en.wikipedia.org/wiki/Ballroom_%28musical%29) (CC BY-SA).

@@ -1,30 +1,423 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314198"
 title: "Peter Pan"
 slug: "peter-pan-1928"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1928-11-26"
-closing_date: null
-preview_date: null
-performances: 28
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Civic Repertory Theatre"
-  city: "New York"
-  id: "7091"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-11-26"
+  closing: null
+counts:
+  previews: null
+  performances: 28
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Civic Repertory Theatre"
+      city: "New York"
+      start: "1928-11-26"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Curly"
+      performer: "Alfred Corn"
+      person_id: "2897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liza"
+      performer: "Beatrice De Neergaard"
+      person_id: "8772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Napoleon Darling"
+      performer: "Charles McCarthy"
+      person_id: "16716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Twin"
+      performer: "David Vivian"
+      person_id: "22383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Darling"
+      performer: "Donald Cameron"
+      person_id: "24197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Hook"
+      performer: "Egon Brecher"
+      person_id: "28710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Pan"
+      performer: "Eva Le Gallienne"
+      person_id: "32623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Redskin"
+      performer: "Georgiana Brand"
+      person_id: "39764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crocodile"
+      performer: "Gladys Meyer"
+      person_id: "40834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tootles"
+      performer: "Glesca Marshall"
+      person_id: "41012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wolf"
+      performer: "Gundrun Hurja"
+      person_id: "42162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecco"
+      performer: "Harold Moulton"
+      person_id: "43381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Twin"
+      performer: "Henry Melvin"
+      person_id: "46274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jukes"
+      performer: "Herbert Shapiro"
+      person_id: "46719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Great Big Little Panther"
+      performer: "J Blake Scott"
+      person_id: "49286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nana"
+      performer: "J Edward Bromberg"
+      person_id: "49387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tiger Lilly"
+      performer: "Jocelyn Gordon"
+      person_id: "56167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Smee"
+      performer: "John Eldridge"
+      person_id: "57379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wendy Moira Angela Darling"
+      performer: "Josephine Hutchinson"
+      person_id: "60205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slightly"
+      performer: "Landon Herrick"
+      person_id: "64569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nibs"
+      performer: "Lester Salkow"
+      person_id: "66867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate"
+      performer: "Lewis Leverett"
+      person_id: "67038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wolf"
+      performer: "Margaret Hart"
+      person_id: "72452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Darling"
+      performer: "Mary Ward"
+      person_id: "76325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wolf"
+      performer: "Norma Bergere"
+      person_id: "85270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Redskin"
+      performer: "Paula Miller"
+      person_id: "88162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Tramp"
+      performer: "Robert H Gordon"
+      person_id: "94187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Cabman"
+      performer: "Robert Ross"
+      person_id: "94755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman Starkey"
+      performer: "Sayre Crawley"
+      person_id: "98901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Redskin"
+      performer: "Ted Fetter"
+      person_id: "103202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wolf"
+      performer: "Thelma Frankel"
+      person_id: "104028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael Nicolas Darling"
+      performer: "Vernon Jones"
+      person_id: "107008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noodles"
+      performer: "Walter Beck"
+      person_id: "108930"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "dance music arranger"
+      name: "J Blake Scott"
+      person_id: "49286"
+    - department: "music"
+      role: "composer/lyricist"
+      name: "John Crook"
+      person_id: "57190"
+    - department: "direction"
+      role: "fight director"
+      name: "George Santelli"
+      person_id: "39366"
+    - department: "design"
+      role: "costume designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "assistant stage manager"
+      name: "Francoise Du Moulin"
+      person_id: "35150"
+    - role: "stage manager"
+      name: "Walter Tupper Jones"
+      person_id: "109341"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1990-12-16"
+  last_week: "1992-01-05"
+  weeks: 12
+  total_gross: 4313482
+  total_attendance: 108963
+  total_performances: 93
+  average_ticket: 39.59
+  average_capacity_pct: 72.9
+  best_week: "1991-12-29"
+  best_week_gross: 532630
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1990-12-16"
+      gross: 300982
+      attendance: 8414
+      capacity_pct: 70.49
+      performances: 5
+    - week: "1990-12-23"
+      gross: 322921
+      attendance: 8144
+      capacity_pct: 68.23
+      performances: 8
+    - week: "1990-12-30"
+      gross: 168592
+      attendance: 4953
+      capacity_pct: 41.5
+      performances: 8
+    - week: "1991-01-06"
+      gross: 404548
+      attendance: 9800
+      capacity_pct: 82.1
+      performances: 8
+    - week: "1991-01-13"
+      gross: 377605
+      attendance: 9397
+      capacity_pct: 78.73
+      performances: 8
+    - week: "1991-01-20"
+      gross: 426694
+      attendance: 11798
+      capacity_pct: 98.84
+      performances: 8
+    - week: "1991-12-01"
+      gross: 320890
+      attendance: 8806
+      capacity_pct: 67.91
+      performances: 8
+    - week: "1991-12-08"
+      gross: 320013
+      attendance: 8431
+      capacity_pct: 65.01
+      performances: 8
+    - week: "1991-12-15"
+      gross: 321380
+      attendance: 8161
+      capacity_pct: 62.93
+      performances: 8
+    - week: "1991-12-22"
+      gross: 354596
+      attendance: 8770
+      capacity_pct: 67.63
+      performances: 8
+    - week: "1991-12-29"
+      gross: 532630
+      attendance: 11781
+      capacity_pct: 90.85
+      performances: 8
+    - week: "1992-01-05"
+      gross: 462631
+      attendance: 10508
+      capacity_pct: 81.03
+      performances: 8
+wikipedia:
+  title: "Peter Pan (play and novel)"
+  url: "https://en.wikipedia.org/wiki/Peter_Pan_%28play_and_novel%29"
+  pageid: 18960109
+  match_score: 10
+  summary: "Peter Pan; or, The Boy Who Wouldn't Grow Up, often known simply as Peter Pan, is a work by Scottish novelist J. M. Barrie, in the form of a 1904 play and a 1911 novel titled Peter and Wendy. Both versions tell the story of Peter Pan, a mischievous little boy who can fly, and has many adventures on the island of Neverland that is inhabited by mermaids, fairies, Native Americans and pirates. The Peter Pan stories also involve the characters Wendy Darling and her two younger brothers John and Michael, Peter's fairy Tinker Bell, the Lost Boys, and the pirate Captain Hook. The play and novel were inspired by Barrie's friendship with the Llewelyn Davies family. \nThe play debuted at the Duke of York's Theatre in London on 27 December 1904 with Nina Boucicault, daughter of the playwright Dion Boucicault, in the title role. A Broadway production was mounted in 1905 starring Maude Adams. It was later revived with such actresses as Marilyn Miller and Eva Le Gallienne. Barrie continued to revise the play for years after its debut until publication of the play script in 1928, under the name Peter Pan; or, The Boy Who Would Not Grow Up.\nPrior to the publication of Barrie's novel, the play was …"
+  plot: "The play and its novelisation differ in some details of the story, but have much in common. In both versions, Peter Pan makes night-time calls on the Darlings' house in Bloomsbury, listening in on Mrs. Mary Darling's bedtime stories by the open window. One night Peter is spotted and, while trying to escape, he loses his shadow. On returning to claim it, Peter accidentally wakes Mary's daughter, Wendy. She succeeds in re-attaching his shadow to him using thread and needle, and Peter learns that she knows many bedtime stories. He invites her to Neverland to be a mother to his gang, the Lost Boys, children who were lost when they fell out of their prams. Wendy agrees, and her younger brothers John and Michael go along.\nAfter their magical flight to Neverland, the children are blown out of the air by a pirate cannon. Wendy is nearly shot and killed by the Lost Boy Tootles because Peter's fairy companion, Tinker Bell, is jealous of her and tricks him into thinking that she is a bird. The only reason that Wendy is spared is because she is protected by an acorn pendant she wears around her neck given to Wendy by Peter in exchange for a \"kiss\" (actually a thimble) she gave him. Peter and the Lost Boys build a little house for Wendy to live in while she recuperates. Soon John and Michael adopt the ways of the Lost Boys and all three of the Darling siblings begin to forget their parents and home.\n\nPeter welcomes Wendy to his underground home, and she assumes the role of mother figure. Peter takes the Darlings on several adventures. At Mermaids' Lagoon, Peter and the Lost Boys save the Redskin Chief's daughter, Tiger Lily, from Marooner's Rock and become involved in a battle with the pirates, including Captain Hook, Peter's nemesis. He is named after the hook that replaced his right hand that Peter cut off in a fight. From thereon, Hook has been hunted by the crocodile which ate his hand after it fell into the water and now wants to eat the rest of him. The crocodile also swallowed a ticking clock, so Hook is wary of all ticking sounds. Peter is wounded when Hook claws him. He believes he will die, as the tide rises and Marooner's Rock will become submerged. However, \"the Neverbird\", a nearby mother bird, allows him to use her nest as a boat and Peter sails home.\nIn gratitude for Peter saving Tiger Lily, her tribe guards his home from the next imminent pirate attack. Meanwhile, Wendy begins to fall in love with Peter and asks him what kind of feelings he has for her. Peter says that he has \"those of a devoted son\", disappointing Wendy. One day, while telling stories to the Lost Boys and her brothers, Wendy recalls her parents and decides to return to England. Unbeknownst to Peter, Wendy and the boys are captured by Captain Hook, who massacres the Redskins and poisons Peter's \"medicine\" while the boy is asleep. When Peter awakes, he learns from Tinker Bell that Wendy has been kidnapped – in an effort to please Wendy, he goes to drink his medicine. Peter does not believe Tink about the poison (as he is confident the pirate could not have entered their secret lair without him noticing), so instead she drinks it herself, causing her near death. Tink says that she could be saved if children believed in fairies. In the play, Peter turns to the audience and begs those who believe in fairies to clap their hands. In the novel, Peter speaks to all the children currently asleep and dreaming of the Neverland.\nEn route to the ship, Peter encounters the crocodile, which is silent and Peter concludes the clock must have run down; Peter decides to copy the creature's tick, so any animals will recognise it and leave him unharmed. He does not realise that he is still mimicking the ticking as he boards the ship, where Hook and his crew cower, mistaking him for the crocodile. While the pirates search for the creature, Peter sneaks into the cabin to steal the keys and frees the Lost Boys. When the pirates investigate a noise in the cabin, Peter defeats …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Peter Pan
 
 *Revival play · opened 26 November 1928 at the Civic Repertory Theatre, New York*
+
+## Summary
+
+Peter Pan; or, The Boy Who Wouldn't Grow Up, often known simply as Peter Pan, is a work by Scottish novelist J. M. Barrie, in the form of a 1904 play and a 1911 novel titled Peter and Wendy. Both versions tell the story of Peter Pan, a mischievous little boy who can fly, and has many adventures on the island of Neverland that is inhabited by mermaids, fairies, Native Americans and pirates. The Peter Pan stories also involve the characters Wendy Darling and her two younger brothers John and Michael, Peter's fairy Tinker Bell, the Lost Boys, and the pirate Captain Hook. The play and novel were inspired by Barrie's friendship with the Llewelyn Davies family. 
+The play debuted at the Duke of York's Theatre in London on 27 December 1904 with Nina Boucicault, daughter of the playwright Dion Boucicault, in the title role. A Broadway production was mounted in 1905 starring Maude Adams. It was later revived with such actresses as Marilyn Miller and Eva Le Gallienne. Barrie continued to revise the play for years after its debut until publication of the play script in 1928, under the name Peter Pan; or, The Boy Who Would Not Grow Up.
+Prior to the publication of Barrie's novel, the play was …
 
 ## Run
 
@@ -34,8 +427,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 28 |
-| Theatre | Civic Repertory Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Civic Repertory Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -61,16 +460,25 @@ sources:
 | Noodles | Walter Beck |
 | Peter Pan | Eva Le Gallienne |
 | Pirate | Lewis Leverett |
-| Redskin | Georgiana Brand, Paula Miller, Ted Fetter |
+| Redskin | Ted Fetter |
+| Redskin | Georgiana Brand |
+| Redskin | Paula Miller |
 | Second Twin | Henry Melvin |
 | Slightly | Landon Herrick |
 | Smee | John Eldridge |
 | Tiger Lilly | Jocelyn Gordon |
 | Tootles | Glesca Marshall |
 | Wendy Moira Angela Darling | Josephine Hutchinson |
-| Wolf | Gundrun Hurja, Margaret Hart, Norma Bergere, Thelma Frankel |
+| Wolf | Thelma Frankel |
+| Wolf | Gundrun Hurja |
+| Wolf | Margaret Hart |
+| Wolf | Norma Bergere |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -105,6 +513,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Francoise Du Moulin |
 | stage manager | Walter Tupper Jones |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -112,18 +524,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to aline bernstein | Irene Sharaff |
 | bookwriter | James M Barrie |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 1990-12-16 |
+| Last report | 1992-01-05 |
+| Total gross | $4,313,482 |
+| Paid attendance | 108,963 |
+| Reported performances | 93 |
+| Average ticket | $39.59 |
+| Average capacity | 72.9% |
+| Best week | 1991-12-29 · $532,630 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play and its novelisation differ in some details of the story, but have much in common. In both versions, Peter Pan makes night-time calls on the Darlings' house in Bloomsbury, listening in on Mrs. Mary Darling's bedtime stories by the open window. One night Peter is spotted and, while trying to escape, he loses his shadow. On returning to claim it, Peter accidentally wakes Mary's daughter, Wendy. She succeeds in re-attaching his shadow to him using thread and needle, and Peter learns that she knows many bedtime stories. He invites her to Neverland to be a mother to his gang, the Lost Boys, children who were lost when they fell out of their prams. Wendy agrees, and her younger brothers John and Michael go along.
+After their magical flight to Neverland, the children are blown out of the air by a pirate cannon. Wendy is nearly shot and killed by the Lost Boy Tootles because Peter's fairy companion, Tinker Bell, is jealous of her and tricks him into thinking that she is a bird. The only reason that Wendy is spared is because she is protected by an acorn pendant she wears around her neck given to Wendy by Peter in exchange for a "kiss" (actually a thimble) she gave him. Peter and the Lost Boys build a little house for Wendy to live in while she recuperates. Soon John and Michael adopt the ways of the Lost Boys and all three of the Darling siblings begin to forget their parents and home.
+
+Peter welcomes Wendy to his underground home, and she assumes the role of mother figure. Peter takes the Darlings on several adventures. At Mermaids' Lagoon, Peter and the Lost Boys save the Redskin Chief's daughter, Tiger Lily, from Marooner's Rock and become involved in a battle with the pirates, including Captain Hook, Peter's nemesis. He is named after the hook that replaced his right hand that Peter cut off in a fight. From thereon, Hook has been hunted by the crocodile which ate his hand after it fell into the water and now wants to eat the rest of him. The crocodile also swallowed a ticking clock, so Hook is wary of all ticking sounds. Peter is wounded when Hook claws him. He believes he will die, as the tide rises and Marooner's Rock will become submerged. However, "the Neverbird", a nearby mother bird, allows him to use her nest as a boat and Peter sails home.
+In gratitude for Peter saving Tiger Lily, her tribe guards his home from the next imminent pirate attack. Meanwhile, Wendy begins to fall in love with Peter and asks him what kind of feelings he has for her. Peter says that he has "those of a devoted son", disappointing Wendy. One day, while telling stories to the Lost Boys and her brothers, Wendy recalls her parents and decides to return to England. Unbeknownst to Peter, Wendy and the boys are captured by Captain Hook, who massacres the Redskins and poisons Peter's "medicine" while the boy is asleep. When Peter awakes, he learns from Tinker Bell that Wendy has been kidnapped – in an effort to please Wendy, he goes to drink his medicine. Peter does not believe Tink about the poison (as he is confident the pirate could not have entered their secret lair without him noticing), so instead she drinks it herself, causing her near death. Tink says that she could be saved if children believed in fairies. In the play, Peter turns to the audience and begs those who believe in fairies to clap their hands. In the novel, Peter speaks to all the children currently asleep and dreaming of the Neverland.
+En route to the ship, Peter encounters the crocodile, which is silent and Peter concludes the clock must have run down; Peter decides to copy the creature's tick, so any animals will recognise it and leave him unharmed. He does not realise that he is still mimicking the ticking as he boards the ship, where Hook and his crew cower, mistaking him for the crocodile. While the pirates search for the creature, Peter sneaks into the cabin to steal the keys and frees the Lost Boys. When the pirates investigate a noise in the cabin, Peter defeats …
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Peter Pan (play and novel)](https://en.wikipedia.org/wiki/Peter_Pan_%28play_and_novel%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

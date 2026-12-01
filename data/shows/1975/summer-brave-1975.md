@@ -1,30 +1,257 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323299"
 title: "Summer Brave"
 slug: "summer-brave-1975"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1975-10-26"
-closing_date: "1975-11-09"
-preview_date: null
-performances: 18
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "ANTA Washington Square Theatre"
-  city: "New York"
-  id: "5387"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1975-10-26"
+  closing: "1975-11-09"
+counts:
+  previews: null
+  performances: 18
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "ANTA Washington Square Theatre"
+      city: "New York"
+      start: "1975-10-26"
+      end: "1975-11-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Rosemary Sydney"
+      performer: "Alexis Smith"
+      person_id: "2821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christine Schoenwalder"
+      performer: "Alice Drummond"
+      person_id: "3232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newsboy"
+      performer: "Bill Barrett"
+      person_id: "11033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hal Carter"
+      performer: "Ernest Thompson"
+      person_id: "31595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howard Bevans"
+      performer: "FJ O'Neil"
+      person_id: "33335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newsboy"
+      performer: "Jason La Padura"
+      person_id: "53147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madge Owens"
+      performer: "Jill Eikenberry"
+      person_id: "55380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howard Bevans"
+      performer: "Joe Ponazecki"
+      person_id: "56470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bomber"
+      performer: "Mark Kologi"
+      person_id: "74688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Helen Potts"
+      performer: "Martha Greenhouse"
+      person_id: "75093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beano"
+      performer: "Miles Chapin"
+      person_id: "79933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flo Owens"
+      performer: "Nan Martin"
+      person_id: "83367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irma Kronkite"
+      performer: "Patricia O'Connell"
+      person_id: "87074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alan Seymour"
+      performer: "Peter Weller"
+      person_id: "89471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alan Seymour"
+      performer: "Richard DeFabees"
+      person_id: "92652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Millie Owens"
+      performer: "Sheila K Adams"
+      person_id: "99641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christine Schoenwalder"
+      performer: "Stephanie Kurz"
+      person_id: "101151"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Michael Montel"
+      person_id: "78997"
+    - department: "design"
+      role: "lighting designer"
+      name: "David Segal"
+      person_id: "22259"
+    - department: "design"
+      role: "costume designer"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "scenic designer"
+      name: "Stuart Wurtzel"
+      person_id: "101883"
+  producers:
+    - role: "producer (original producer)"
+      name: "American Bicentennial Theatre"
+      person_id: "4290"
+    - role: "producer (in association with)"
+      name: "Robert V Straus"
+      person_id: "94920"
+    - role: "producer"
+      name: "Sally Sears"
+      person_id: "97982"
+  crew:
+    - role: "assistant stage manager"
+      name: "Bill Barrett"
+      person_id: "11033"
+    - role: "production stage manager"
+      name: "Dyanne Hochman"
+      person_id: "25996"
+    - role: "stage manager"
+      name: "Jason La Padura"
+      person_id: "53147"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Summer Brave"
+  url: "https://en.wikipedia.org/wiki/Summer_Brave"
+  pageid: 19557304
+  match_score: 4
+  summary: "Summer Brave is a play by William Inge, a revision of his Pulitzer Prize-winning 1953 play Picnic. Set in Independence, Kansas, a small town in Kansas in the early 1950s, it focuses on Hal Carter, an attractive young stranger who drifts into town just before the annual Labor Day celebration and sets off a chain of events that prompts various residents to reflect on the present and contemplate an unpromising future."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Summer Brave
 
 *Original play · opened 26 October 1975 at the ANTA Washington Square Theatre, New York*
+
+## Summary
+
+Summer Brave is a play by William Inge, a revision of his Pulitzer Prize-winning 1953 play Picnic. Set in Independence, Kansas, a small town in Kansas in the early 1950s, it focuses on Hal Carter, an attractive young stranger who drifts into town just before the annual Labor Day celebration and sets off a chain of events that prompts various residents to reflect on the present and contemplate an unpromising future.
 
 ## Run
 
@@ -34,28 +261,46 @@ sources:
 | Previewed from | — |
 | Closed | 1975-11-09 |
 | Performances | 18 |
-| Theatre | ANTA Washington Square Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | ANTA Washington Square Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Alan Seymour | Peter Weller, Richard DeFabees |
+| Alan Seymour | Peter Weller |
+| Alan Seymour | Richard DeFabees |
 | Beano | Miles Chapin |
 | Bomber | Mark Kologi |
-| Christine Schoenwalder | Alice Drummond, Stephanie Kurz |
+| Christine Schoenwalder | Stephanie Kurz |
+| Christine Schoenwalder | Alice Drummond |
 | Flo Owens | Nan Martin |
 | Hal Carter | Ernest Thompson |
-| Howard Bevans | FJ O'Neil, Joe Ponazecki |
+| Howard Bevans | FJ O'Neil |
+| Howard Bevans | Joe Ponazecki |
 | Irma Kronkite | Patricia O'Connell |
 | Madge Owens | Jill Eikenberry |
 | Millie Owens | Sheila K Adams |
 | Mrs. Helen Potts | Martha Greenhouse |
-| Newsboy | Bill Barrett, Jason La Padura |
+| Newsboy | Bill Barrett |
+| Newsboy | Jason La Padura |
 | Rosemary Sydney | Alexis Smith |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -92,6 +337,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Dyanne Hochman |
 | stage manager | Jason La Padura |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -100,17 +349,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | William Inge |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Summer Brave](https://en.wikipedia.org/wiki/Summer_Brave) (CC BY-SA).

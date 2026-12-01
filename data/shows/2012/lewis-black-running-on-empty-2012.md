@@ -1,25 +1,109 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330438"
 title: "Lewis Black: Running on Empty"
 slug: "lewis-black-running-on-empty-2012"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2012-10-09"
-closing_date: "2012-10-20"
-preview_date: "2012-10-09"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Richard Rodgers Theatre"
-  city: "New York"
-  id: "6994"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2012-10-09"
+  opening: "2012-10-09"
+  closing: "2012-10-20"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Richard Rodgers Theatre"
+      city: "New York"
+      start: "2012-10-09"
+      end: "2012-10-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Lewis Black"
+      person_id: "66996"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative: []
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2012-10-14"
+  last_week: "2012-10-21"
+  weeks: 2
+  total_gross: 997676
+  total_attendance: 11120
+  total_performances: 8
+  average_ticket: 89.72
+  average_capacity_pct: 100.5
+  best_week: "2012-10-14"
+  best_week_gross: 742860
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2012-10-14"
+      gross: 742860
+      attendance: 8319
+      capacity_pct: 100.04
+      performances: 6
+    - week: "2012-10-21"
+      gross: 254816
+      attendance: 2801
+      capacity_pct: 101.05
+      performances: 2
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Lewis Black: Running on Empty
@@ -34,8 +118,14 @@ sources:
 | Previewed from | 2012-10-09 |
 | Closed | 2012-10-20 |
 | Performances | unknown |
-| Theatre | Richard Rodgers Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Richard Rodgers Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +133,35 @@ sources:
 | --- | --- |
 | Performer | Lewis Black |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -51,18 +169,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | creator | Lewis Black |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 2 |
+| First report | 2012-10-14 |
+| Last report | 2012-10-21 |
+| Total gross | $997,676 |
+| Paid attendance | 11,120 |
+| Reported performances | 8 |
+| Average ticket | $89.72 |
+| Average capacity | 100.5% |
+| Best week | 2012-10-14 · $742,860 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,385 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4896"
 title: "The Grand Tour"
 slug: "the-grand-tour-1979"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1979-01-11"
-closing_date: "1979-03-04"
-preview_date: null
-performances: 61
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Palace Theatre"
-  city: "New York"
-  id: "5060"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1979-01-11"
+  closing: "1979-03-04"
+counts:
+  previews: null
+  performances: 61
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Palace Theatre (Broadway)"
+      city: "New York"
+      start: "1979-01-11"
+      end: "1979-03-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Bjarne Buchtrup"
+      person_id: "11673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bob Morrisey"
+      person_id: "12099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bonnie Young"
+      person_id: "12456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swing Dancer"
+      performer: "Bronna Lipton"
+      person_id: "13056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carol Dorian"
+      person_id: "14709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "S. L. Jacobowsky"
+      performer: "Charles Abbott"
+      person_id: "15879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Manzoni"
+      performer: "Chevi Colton"
+      person_id: "17579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Debra Lyman"
+      person_id: "22736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marianne"
+      performer: "Florence Lacey"
+      person_id: "34118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conductor"
+      performer: "Gene Varrone"
+      person_id: "38047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Meuller"
+      performer: "George Reinholt"
+      person_id: "39305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Bouffier"
+      performer: "Grace Keagy"
+      person_id: "41581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cziesno"
+      performer: "Jack Karcher"
+      person_id: "50367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jay Pierce"
+      person_id: "53335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man with Flower in His Lapel"
+      performer: "Jay Stuart"
+      person_id: "53355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swing Dancer"
+      performer: "Jeff Richards"
+      person_id: "54216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jeff Veazey"
+      person_id: "54237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jo Speros"
+      person_id: "55779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "S. L. Jacobowsky"
+      performer: "Joel Grey"
+      person_id: "56581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bargeman"
+      performer: "Kenneth Kantor"
+      person_id: "63371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Linda Poser"
+      person_id: "67807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Groom"
+      performer: "Mark Waldrop"
+      person_id: "74833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bride"
+      performer: "Michelle Marshall"
+      person_id: "79432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Paul Solen"
+      person_id: "88001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Tadeusz Boleslav Stjerbinsky"
+      performer: "Ron Holgate"
+      person_id: "95631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peddler"
+      performer: "Stan Page"
+      person_id: "100800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Szabuniewicz"
+      performer: "Stephen Vinovich"
+      person_id: "101427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Theresa Rakov"
+      person_id: "104259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tina Paul"
+      person_id: "105142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Marville"
+      performer: "Travis Hudson"
+      person_id: "106102"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "composer"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "vocal music arranger (additional arrangements)"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "music"
+      role: "orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Rod Derefinko"
+      person_id: "95255"
+    - department: "music"
+      role: "musical director"
+      name: "Wally Harper"
+      person_id: "108876"
+    - department: "direction"
+      role: "choreographer"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "director"
+      name: "Gerald Freedman"
+      person_id: "39870"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Mercedes Ellington"
+      person_id: "78205"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "costume designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "make-up designer"
+      name: "Vincenzo Prestia"
+      person_id: "107497"
+  producers:
+    - role: "producer (in association with)"
+      name: "Carole J Shorenstein"
+      person_id: "14867"
+    - role: "producer"
+      name: "Diana Shumlin"
+      person_id: "23320"
+  crew:
+    - role: "assistant stage manager"
+      name: "Marc Schlackman"
+      person_id: "72054"
+    - role: "production stage manager"
+      name: "Mary Porter Hall"
+      person_id: "76188"
+    - role: "stage manager"
+      name: "Richard Elkow"
+      person_id: "92689"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Grand Tour (musical)"
+  url: "https://en.wikipedia.org/wiki/The_Grand_Tour_%28musical%29"
+  pageid: 6117082
+  match_score: 8
+  summary: "The Grand Tour is a musical with a book by Michael Stewart and Mark Bramble and music and lyrics by Jerry Herman.\nBased on S. N. Behrman's adaptation of the 1944 play Jakobowsky und der Oberst (Jacobowsky and the Colonel) by Franz Werfel, the story concerns an unlikely pair. S.L. Jacobowsky, a Polish-Jewish intellectual, has purchased a car he cannot drive. Stjerbinsky, an aristocratic, antisemitic colonel, knows how to drive but has no car. When the two men meet at a Paris hotel, they agree to join forces in order to escape the approaching Nazis. Together with the Colonel's girlfriend, Marianne, they experience many adventures while on the road, but trouble ensues when Jacobowsky falls in love with the young girl."
+  plot: "Act I\nS. L. Jacobowsky relates that his incurable optimism has guided him well through a life of flight from one country to another in search of his place in the world (\"I'll Be Here Tomorrow\"). We are in Paris in the spring of 1940. The Germans are advancing rapidly, and Jacobowsky calmly waits outside a hotel for a man with a car for sale, by which he hopes to leave the capital. We meet two other hotel guests, a stiff-necked Polish aristocrat, Colonel Tadeusz Boleslav Stjerbinsky and his orderly, Szabuniewicz. The Colonel has a list of undercover agents in occupied Poland and is to meet a man with a flower in his lapel in the café of Papa Clairon in the French coastal village of St. Nazaire. The man will arrange passage for him to England so he can turn the papers over to the Polish government in exile. Jacobowsky buys the car but as he cannot drive and has overheard the Colonel's plans, proposes that he and the Colonel travel together. The Colonel will have no part of it, but Jacobowsky finally persuades him to do it for Poland (\"For Poland\"), and their Grand Tour begins.\nIn St. Cyrille the two meet Marianne, a lovely young French woman to whom the Colonel has promised to return. Mme Vauclain tries to persuade Marianne to leave St. Cyrille before the Germans come, but she will do nothing of the kind (\"I Belong Here\"). Late that night the car bearing Jacobowsky, the Colonel, and Szabuniewicz arrives outside Marianne's house, gives a final gasp, and expires. The Colonel wakens Marianne with music (\"Marianne\"), and although she is reluctant to leave St. Cyrille, Jacobowsky persuades Marianne that the best way to fight for her home is by leaving and remaining free. As she sews the Colonel's papers into her hat for safekeeping, they hurry to catch a local train heading west (\"We're Almost There\").\nThe train is halted by a bombed-out rail section and the group moves on to its next mode of transport, the caravan of the traveling Carnival Manzoni. Jacobowsky and Marianne talk, and we see that he is slowly falling in love with her. When the Carnival stops, Jacobowsky sets up a picnic at the side of the road and entertains Marianne while the Colonel glowers jealously in the background (\"More and More / Less and Less\"). The furious Colonel challenges Jacobowsky to a duel, and they are only stopped from shooting each other by the sudden arrival of an SS Captain. To save themselves, the four masquerade as performers in the Carnival: The Colonel and Szabuniewicz as two clowns, Jacobowsky as the human cannonball, and Marianne as his assistant (\"One Extraordinary Thing\"). Jacobowsky is about to climb into the cannon when the Colonel inadvertently gives the game away and they are forced to fire the cannon and make their escape under cover of its smoke and confusion.\nThey meet several hours later. Jacobowsky has arranged for a truck hauling nets to take them to the coast, but he will not go. It is time for him to head south to Spain and safety. But in his rush the Colonel has left the papers behind. Moments too late, Jacobowsky finds the papers and inspired by duty and the thought of seeing Marianne once more, he starts off to find her and the Colonel in St. Nazaire.\n\nAct II\nJacobowsky, on his way to St. Nazaire aboard a small barge, reflects on the one person who has never been a part of his life (\"Mrs. S. L. Jacobowsky\"). When he arrives at Papa Clairon's café, his friends have not yet shown up. But a wedding is about to take place, and he momentarily mistakes the boutonniered bride's father for the underground contact with the flower in his lapel. The guests are overjoyed to learn that Jacobowsky's father taught biblical history and that he can perform the wedding (\"Wedding Conversation / Mazeltov\"). As the ceremony is concluded, the guests barely have time to scramble to safety as the Nazis enter. A man who remains behind is revealed to the Nazis as a Gestapo agent, but in fact, he is the Colonel's contact. Realizing that the café is no …"
+  awards_text: "Source: Playbill\n\n1979 Nominee - Tony Award for Best Original Score\n1979 Nominee - Tony Award for Best Leading Actor in a Musical (Grey)\n1979 Nominee - Tony Award for Best Featured Actor in a Musical (Holgate)\n1979 Nominee - Drama Desk Award for Outstanding Actor in a Musical (Grey)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Grand Tour
 
 *Original musical · opened 11 January 1979 at the Palace Theatre (Broadway), New York*
+
+## Summary
+
+The Grand Tour is a musical with a book by Michael Stewart and Mark Bramble and music and lyrics by Jerry Herman.
+Based on S. N. Behrman's adaptation of the 1944 play Jakobowsky und der Oberst (Jacobowsky and the Colonel) by Franz Werfel, the story concerns an unlikely pair. S.L. Jacobowsky, a Polish-Jewish intellectual, has purchased a car he cannot drive. Stjerbinsky, an aristocratic, antisemitic colonel, knows how to drive but has no car. When the two men meet at a Paris hotel, they agree to join forces in order to escape the approaching Nazis. Together with the Colonel's girlfriend, Marianne, they experience many adventures while on the road, but trouble ensues when Jacobowsky falls in love with the young girl.
 
 ## Run
 
@@ -34,8 +389,14 @@ sources:
 | Previewed from | — |
 | Closed | 1979-03-04 |
 | Performances | 61 |
-| Theatre | Palace Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Palace Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,7 +408,18 @@ sources:
 | Colonel Tadeusz Boleslav Stjerbinsky | Ron Holgate |
 | Conductor | Gene Varrone |
 | Cziesno | Jack Karcher |
-| Ensemble | Bjarne Buchtrup, Bob Morrisey, Bonnie Young, Carol Dorian, Debra Lyman, Jay Pierce, Jeff Veazey, Jo Speros, Linda Poser, Paul Solen, Theresa Rakov, Tina Paul |
+| Ensemble | Theresa Rakov |
+| Ensemble | Tina Paul |
+| Ensemble | Bjarne Buchtrup |
+| Ensemble | Bob Morrisey |
+| Ensemble | Bonnie Young |
+| Ensemble | Carol Dorian |
+| Ensemble | Debra Lyman |
+| Ensemble | Jay Pierce |
+| Ensemble | Jeff Veazey |
+| Ensemble | Jo Speros |
+| Ensemble | Linda Poser |
+| Ensemble | Paul Solen |
 | Groom | Mark Waldrop |
 | Man with Flower in His Lapel | Jay Stuart |
 | Marianne | Florence Lacey |
@@ -55,11 +427,17 @@ sources:
 | Mme. Manzoni | Chevi Colton |
 | Mme. Marville | Travis Hudson |
 | Peddler | Stan Page |
-| S. L. Jacobowsky | Charles Abbott, Joel Grey |
-| Swing Dancer | Bronna Lipton, Jeff Richards |
+| S. L. Jacobowsky | Charles Abbott |
+| S. L. Jacobowsky | Joel Grey |
+| Swing Dancer | Bronna Lipton |
+| Swing Dancer | Jeff Richards |
 | Szabuniewicz | Stephen Vinovich |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -110,6 +488,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Mary Porter Hall |
 | stage manager | Richard Elkow |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -119,17 +501,41 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on play) | Franz Werfel |
 | theatre owner / operator | The Messrs Nederlander |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act I
+S. L. Jacobowsky relates that his incurable optimism has guided him well through a life of flight from one country to another in search of his place in the world ("I'll Be Here Tomorrow"). We are in Paris in the spring of 1940. The Germans are advancing rapidly, and Jacobowsky calmly waits outside a hotel for a man with a car for sale, by which he hopes to leave the capital. We meet two other hotel guests, a stiff-necked Polish aristocrat, Colonel Tadeusz Boleslav Stjerbinsky and his orderly, Szabuniewicz. The Colonel has a list of undercover agents in occupied Poland and is to meet a man with a flower in his lapel in the café of Papa Clairon in the French coastal village of St. Nazaire. The man will arrange passage for him to England so he can turn the papers over to the Polish government in exile. Jacobowsky buys the car but as he cannot drive and has overheard the Colonel's plans, proposes that he and the Colonel travel together. The Colonel will have no part of it, but Jacobowsky finally persuades him to do it for Poland ("For Poland"), and their Grand Tour begins.
+In St. Cyrille the two meet Marianne, a lovely young French woman to whom the Colonel has promised to return. Mme Vauclain tries to persuade Marianne to leave St. Cyrille before the Germans come, but she will do nothing of the kind ("I Belong Here"). Late that night the car bearing Jacobowsky, the Colonel, and Szabuniewicz arrives outside Marianne's house, gives a final gasp, and expires. The Colonel wakens Marianne with music ("Marianne"), and although she is reluctant to leave St. Cyrille, Jacobowsky persuades Marianne that the best way to fight for her home is by leaving and remaining free. As she sews the Colonel's papers into her hat for safekeeping, they hurry to catch a local train heading west ("We're Almost There").
+The train is halted by a bombed-out rail section and the group moves on to its next mode of transport, the caravan of the traveling Carnival Manzoni. Jacobowsky and Marianne talk, and we see that he is slowly falling in love with her. When the Carnival stops, Jacobowsky sets up a picnic at the side of the road and entertains Marianne while the Colonel glowers jealously in the background ("More and More / Less and Less"). The furious Colonel challenges Jacobowsky to a duel, and they are only stopped from shooting each other by the sudden arrival of an SS Captain. To save themselves, the four masquerade as performers in the Carnival: The Colonel and Szabuniewicz as two clowns, Jacobowsky as the human cannonball, and Marianne as his assistant ("One Extraordinary Thing"). Jacobowsky is about to climb into the cannon when the Colonel inadvertently gives the game away and they are forced to fire the cannon and make their escape under cover of its smoke and confusion.
+They meet several hours later. Jacobowsky has arranged for a truck hauling nets to take them to the coast, but he will not go. It is time for him to head south to Spain and safety. But in his rush the Colonel has left the papers behind. Moments too late, Jacobowsky finds the papers and inspired by duty and the thought of seeing Marianne once more, he starts off to find her and the Colonel in St. Nazaire.
+
+Act II
+Jacobowsky, on his way to St. Nazaire aboard a small barge, reflects on the one person who has never been a part of his life ("Mrs. S. L. Jacobowsky"). When he arrives at Papa Clairon's café, his friends have not yet shown up. But a wedding is about to take place, and he momentarily mistakes the boutonniered bride's father for the underground contact with the flower in his lapel. The guests are overjoyed to learn that Jacobowsky's father taught biblical history and that he can perform the wedding ("Wedding Conversation / Mazeltov"). As the ceremony is concluded, the guests barely have time to scramble to safety as the Nazis enter. A man who remains behind is revealed to the Nazis as a Gestapo agent, but in fact, he is the Colonel's contact. Realizing that the café is no …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Grand Tour (musical)](https://en.wikipedia.org/wiki/The_Grand_Tour_%28musical%29) (CC BY-SA).

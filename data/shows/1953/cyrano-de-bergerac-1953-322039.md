@@ -1,30 +1,294 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322039"
 title: "Cyrano de Bergerac"
 slug: "cyrano-de-bergerac-1953"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1953-11-19"
-closing_date: "1953-12-12"
-preview_date: null
-performances: 31
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1953-11-19"
+  closing: "1953-12-12"
+counts:
+  previews: null
+  performances: 31
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1953-11-19"
+      end: "1953-12-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "A Mendez"
+      person_id: "292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Alejandro Ulloa"
+      person_id: "2416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carmen Pradillo"
+      person_id: "14639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Emilio Menendez"
+      person_id: "30658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Enrique Cerro"
+      person_id: "31062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Francisca Ferrandiz"
+      person_id: "35109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Francisco Camacho"
+      person_id: "35114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "José Poveda"
+      person_id: "60420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Laura Bove"
+      person_id: "64861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leonor Hernandez"
+      person_id: "66513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Luis Calvo"
+      person_id: "70124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Luis Garcia"
+      person_id: "70129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Luis Rosson"
+      person_id: "70142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Luis Torner"
+      person_id: "70146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Luis Vinas"
+      person_id: "70149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Manuel Alvarez"
+      person_id: "71902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Manuel Calzada"
+      person_id: "71904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Manuel Sanchez"
+      person_id: "71929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Maria Rollan"
+      person_id: "73144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Miguel Garcia"
+      person_id: "79551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pedro Calis"
+      person_id: "88430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pedro Gil"
+      person_id: "88435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pilar Olivar"
+      person_id: "90216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rafael Calvo"
+      person_id: "90937"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Alejandro Ulloa"
+      person_id: "2416"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ramon Batlle"
+      person_id: "91241"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Pedro Cadiz"
+      person_id: "88429"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Cyrano de Bergerac (play)"
+  url: "https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29"
+  pageid: 1506060
+  match_score: 8
+  summary: "Cyrano de Bergerac ( SIRR-ə-noh də BUR-zhə-rak, – BAIR-, French: [siʁano d(ə) bɛʁʒəʁak]) is a French play written in 1897 by Edmond Rostand. The play  includes elements of the life of the 17th-century novelist and playwright Cyrano de Bergerac, along with elements of invention and myth. Cyrano's large nose is based on reality (see the accompanying portrait)  but in performance of the play is usually exaggerated.\nThe entire play is written in verse, in rhyming couplets of twelve syllables per line, very close to the classical alexandrine form, but the verses sometimes lack a caesura. It is also meticulously researched, down to the names of the members of the Académie française and the dames précieuses glimpsed before the performance in the first scene.\nThe play has been translated and performed many times, and it is responsible for introducing the word panache into the English language. The character of Cyrano himself makes reference to \"my panache\" in the play. The most famous English translations are those by Brian Hooker, Anthony Burgess, and Louis Untermeyer."
+  plot: "Hercule Savinien de Cyrano de Bergerac, a cadet (nobleman serving as a soldier) in the French Army, is a brash, strong-willed man of many talents. In addition to being a remarkable duelist, he is a gifted, joyful poet who also plays music. However, he has an obnoxiously large nose, which causes him to doubt himself. This doubt prevents him from expressing his love for his distant cousin, the beautiful and intellectual Roxane, as he believes that his ugliness would bar him from the \"dream of being loved by even an ugly woman.\"  Roxane loves the fair Christian de Neuvillette, who is too tongue-tied to romance her.  Cyrano famously writes love letters to Roxane, pretending to be Christian."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Cyrano de Bergerac
 
 *Revival play · opened 19 November 1953 at the Broadhurst Theatre, New York*
+
+## Summary
+
+Cyrano de Bergerac ( SIRR-ə-noh də BUR-zhə-rak, – BAIR-, French: [siʁano d(ə) bɛʁʒəʁak]) is a French play written in 1897 by Edmond Rostand. The play  includes elements of the life of the 17th-century novelist and playwright Cyrano de Bergerac, along with elements of invention and myth. Cyrano's large nose is based on reality (see the accompanying portrait)  but in performance of the play is usually exaggerated.
+The entire play is written in verse, in rhyming couplets of twelve syllables per line, very close to the classical alexandrine form, but the verses sometimes lack a caesura. It is also meticulously researched, down to the names of the members of the Académie française and the dames précieuses glimpsed before the performance in the first scene.
+The play has been translated and performed many times, and it is responsible for introducing the word panache into the English language. The character of Cyrano himself makes reference to "my panache" in the play. The most famous English translations are those by Brian Hooker, Anthony Burgess, and Louis Untermeyer.
 
 ## Run
 
@@ -34,16 +298,54 @@ sources:
 | Previewed from | — |
 | Closed | 1953-12-12 |
 | Performances | 31 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | A Mendez, Alejandro Ulloa, Carmen Pradillo, Emilio Menendez, Enrique Cerro, Francisca Ferrandiz, Francisco Camacho, José Poveda, Laura Bove, Leonor Hernandez, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Luis Calvo, Luis Garcia, Luis Rosson, Luis Torner, Luis Vinas, Manuel Alvarez, Manuel Calzada, Manuel Sanchez, Maria Rollan, Miguel Garcia, Pedro Calis, Pedro Gil, Pilar Olivar, Rafael Calvo |
+| Performer | Carmen Pradillo |
+| Performer | Alejandro Ulloa |
+| Performer | A Mendez |
+| Performer | Emilio Menendez |
+| Performer | Enrique Cerro |
+| Performer | Francisca Ferrandiz |
+| Performer | Francisco Camacho |
+| Performer | José Poveda |
+| Performer | Laura Bove |
+| Performer | Leonor Hernandez |
+| Performer | Luis Calvo |
+| Performer | Luis Garcia |
+| Performer | Luis Rosson |
+| Performer | Luis Torner |
+| Performer | Luis Vinas |
+| Performer | Manuel Alvarez |
+| Performer | Manuel Calzada |
+| Performer | Manuel Sanchez |
+| Performer | Maria Rollan |
+| Performer | Miguel Garcia |
+| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | Pedro Calis |
+| Performer | Pedro Gil |
+| Performer | Pilar Olivar |
+| Performer | Rafael Calvo |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -69,23 +371,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Pedro Cadiz |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Edmond Rostand |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Hercule Savinien de Cyrano de Bergerac, a cadet (nobleman serving as a soldier) in the French Army, is a brash, strong-willed man of many talents. In addition to being a remarkable duelist, he is a gifted, joyful poet who also plays music. However, he has an obnoxiously large nose, which causes him to doubt himself. This doubt prevents him from expressing his love for his distant cousin, the beautiful and intellectual Roxane, as he believes that his ugliness would bar him from the "dream of being loved by even an ugly woman."  Roxane loves the fair Christian de Neuvillette, who is too tongue-tied to romance her.  Cyrano famously writes love letters to Roxane, pretending to be Christian.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Cyrano de Bergerac (play)](https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29) (CC BY-SA).

@@ -1,30 +1,204 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320582"
 title: "The Male Animal"
 slug: "the-male-animal-1940"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1940-01-09"
-closing_date: "1940-08-03"
-preview_date: null
-performances: 243
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1940-01-09"
+  closing: "1940-08-03"
+counts:
+  previews: null
+  performances: 243
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1940-01-09"
+      end: "1940-08-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Cleota"
+      performer: "Amanda Randolph"
+      person_id: "4196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wally Myers"
+      performer: "Don DeFore"
+      person_id: "23943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy Turner"
+      performer: "Elliott Nugent"
+      person_id: "30081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patricia Stanley"
+      performer: "Gene Tierney"
+      person_id: "38042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dean Frederick Damon"
+      performer: "Ivan Simpson"
+      person_id: "49133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newspaper Reporter"
+      performer: "John Boruff"
+      person_id: "56933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Ferguson"
+      performer: "Leon Ames"
+      person_id: "66165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed Keller"
+      performer: "Matt Briggs"
+      person_id: "76555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Blanche Damon"
+      performer: "Minna Phillips"
+      person_id: "80269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myrtle Keller"
+      performer: "Regina Wallace"
+      person_id: "92012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Nutsy\" Miller"
+      performer: "Richard Beckhard"
+      person_id: "92510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael Barnes"
+      performer: "Robert Scott"
+      person_id: "94790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellen Turner"
+      performer: "Ruth Matteson"
+      person_id: "97306"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - department: "design"
+      role: "scenic designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Male Animal"
+  url: "https://en.wikipedia.org/wiki/The_Male_Animal"
+  pageid: 8947921
+  match_score: 9
+  summary: "The Male Animal is a 1942 American comedy-drama film produced by Warner Bros. Pictures, starring Henry Fonda, Olivia de Havilland and Joan Leslie.\nThe film was based on a hit 1940 Broadway play of the same name written by James Thurber and Elliott Nugent. The screenplay was written by Stephen Morehouse Avery, Julius J. Epstein, and Philip G. Epstein, based on Nugent and Thurber's play. The film was also directed by Elliott Nugent."
+  plot: "Tommy Turner is an English teacher at football-crazed Midwestern University. Although he is uninvolved with the politics of the day, Tommy suddenly finds himself the center of a free-speech debate on campus. An editorial in a student magazine praises him for planning to read Bartolomeo Vanzetti's sentencing statement to his class as an example of eloquent composition, even in broken English composed by a non-professional.\nThe school's conservative trustees, led by Ed Keller, threaten to fire Tommy if he doesn't withdraw the reading from his lecture. The subject of free speech and Tommy's dilemma of conscience anchor the dramatic subplot's social significance. The lighter comic triangle plot concerns a return visit to attend the big football game by Joe Ferguson, a former football hero and one-time love interest of Turner's wife Ellen. Joe is recently divorced and he rekindles Ellen's romantic notions at the very moment when her marriage to Tommy is being tested by the events on campus."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Male Animal
 
 *Original play · opened 09 January 1940 at the Cort Theatre (Broadway), New York*
+
+## Summary
+
+The Male Animal is a 1942 American comedy-drama film produced by Warner Bros. Pictures, starring Henry Fonda, Olivia de Havilland and Joan Leslie.
+The film was based on a hit 1940 Broadway play of the same name written by James Thurber and Elliott Nugent. The screenplay was written by Stephen Morehouse Avery, Julius J. Epstein, and Philip G. Epstein, based on Nugent and Thurber's play. The film was also directed by Elliott Nugent.
 
 ## Run
 
@@ -34,8 +208,14 @@ sources:
 | Previewed from | — |
 | Closed | 1940-08-03 |
 | Performances | 243 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -55,7 +235,15 @@ sources:
 | Tommy Turner | Elliott Nugent |
 | Wally Myers | Don DeFore |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -69,24 +257,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Aline Bernstein |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | James Thurber |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Tommy Turner is an English teacher at football-crazed Midwestern University. Although he is uninvolved with the politics of the day, Tommy suddenly finds himself the center of a free-speech debate on campus. An editorial in a student magazine praises him for planning to read Bartolomeo Vanzetti's sentencing statement to his class as an example of eloquent composition, even in broken English composed by a non-professional.
+The school's conservative trustees, led by Ed Keller, threaten to fire Tommy if he doesn't withdraw the reading from his lecture. The subject of free speech and Tommy's dilemma of conscience anchor the dramatic subplot's social significance. The lighter comic triangle plot concerns a return visit to attend the big football game by Joe Ferguson, a former football hero and one-time love interest of Turner's wife Ellen. Joe is recently divorced and he rekindles Ellen's romantic notions at the very moment when her marriage to Tommy is being tested by the events on campus.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Male Animal](https://en.wikipedia.org/wiki/The_Male_Animal) (CC BY-SA).

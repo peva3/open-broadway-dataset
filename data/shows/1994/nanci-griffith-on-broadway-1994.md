@@ -1,25 +1,129 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324029"
 title: "Nanci Griffith on Broadway"
 slug: "nanci-griffith-on-broadway-1994"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1994-11-02"
-closing_date: "1994-11-05"
-preview_date: null
-performances: 6
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Richard Rodgers Theatre"
-  city: "New York"
-  id: "6994"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1994-11-02"
+  closing: "1994-11-05"
+counts:
+  previews: null
+  performances: 6
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Richard Rodgers Theatre"
+      city: "New York"
+      start: "1994-11-02"
+      end: "1994-11-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer - Vocals, Guitar"
+      performer: "Nanci Griffith"
+      person_id: "83401"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative: []
+  producers:
+    - role: "producer"
+      name: "\"i\" John Scher"
+      person_id: "58511"
+  crew: []
+  orchestra:
+    - instrument: "bass, cello, vocals"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      chair: null
+    - instrument: "electric guitar"
+      performer: "Doug Lancio"
+      person_id: "25593"
+      chair: null
+    - instrument: "drums"
+      performer: "Fran Breen"
+      person_id: "34485"
+      chair: null
+    - instrument: "keyboards, vocals"
+      performer: "James Hooker"
+      person_id: "51660"
+      chair: null
+    - instrument: "guitar, mando, vocals"
+      performer: "Lee Satterfield"
+      person_id: "65723"
+      chair: null
+    - instrument: "guitar, vocals"
+      performer: "Nanci Griffith"
+      person_id: "83401"
+      chair: null
+    - instrument: "percussion"
+      performer: "Pat McInerney"
+      person_id: "86833"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Nanci Griffith on Broadway
@@ -34,8 +138,14 @@ sources:
 | Previewed from | — |
 | Closed | 1994-11-05 |
 | Performances | 6 |
-| Theatre | Richard Rodgers Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Richard Rodgers Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +153,23 @@ sources:
 | --- | --- |
 | Performer - Vocals, Guitar | Nanci Griffith |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -51,6 +177,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | general manager | Elizabeth I McCann |
 | producer | "i" John Scher |
+
+## Stage Crew
+
+No stage crew credits recorded.
 
 ## Orchestra
 
@@ -70,17 +200,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

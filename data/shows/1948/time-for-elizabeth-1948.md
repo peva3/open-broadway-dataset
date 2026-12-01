@@ -1,30 +1,215 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321049"
 title: "Time for Elizabeth"
 slug: "time-for-elizabeth-1948"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1948-09-27"
-closing_date: "1948-10-02"
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Fulton Theatre"
-  city: "New York"
-  id: "7238"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1948-09-27"
+  closing: "1948-10-02"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Fulton Theatre"
+      city: "New York"
+      start: "1948-09-27"
+      end: "1948-10-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Richard Coburn"
+      performer: "Dick Hogan"
+      person_id: "23476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Zwilling"
+      performer: "Edward Clark"
+      person_id: "27769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Greene"
+      performer: "Eleanor Lawson"
+      person_id: "29096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Jasper"
+      performer: "Harlan Briggs"
+      person_id: "43169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harrison Oglethorpe"
+      performer: "John L Arthur"
+      person_id: "57918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kay Davis"
+      performer: "Katherine Alexander"
+      person_id: "62190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Robinson"
+      performer: "Kenneth Patterson"
+      person_id: "63416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lily Schaeffer"
+      performer: "Leila Bliss"
+      person_id: "65833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. McPherson"
+      performer: "Leonard Mudie"
+      person_id: "66423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne Davis"
+      performer: "Ottilie Kruger"
+      person_id: "86335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed Davis"
+      performer: "Otto Kruger"
+      person_id: "86360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter P. Schaeffer"
+      performer: "Russell Hicks"
+      person_id: "96961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vivian Morgan"
+      performer: "Sheila Bromley"
+      person_id: "99617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amy Zwilling"
+      performer: "Theresa Lyon"
+      person_id: "104245"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Norman Krasna"
+      person_id: "85428"
+    - department: "design"
+      role: "scenic designer"
+      name: "George Jenkins"
+      person_id: "38939"
+  producers:
+    - role: "producer"
+      name: "Howard Young"
+      person_id: "47575"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Time for Elizabeth"
+  url: "https://en.wikipedia.org/wiki/Time_for_Elizabeth"
+  pageid: 37801406
+  match_score: 6
+  summary: "Time for Elizabeth is a 1948 play written by Norman Krasna and Groucho Marx.\nKrasna and Marx were good friends and Krasna says writing it took 10 to 15 years. There is no character named Elizabeth in Time for Elizabeth; it refers to Elizabeth, New Jersey, where one of the characters will retire: \"It's time for Elizabeth.\"\nThe cast was studded with veteran stage and screen actors: Otto Kruger in the lead, Katherine Alexander as his wife, and Russell Hicks, Lela Bliss, Johnny Arthur, Leonard Mudie, and Harlan Briggs in support."
+  plot: "Mr. MacPherson, longtime employee of the Snow-Drift Washing Machine Company, receives a gold watch upon his retirement and looks forward to an idyllic life of leisure in Elizabeth, New Jersey. Ed Davis, vice president of the company, is intrigued by Mr. MacPherson's plans. Davis becomes angry with company president Walter P. Schaeffer and quits his job. Davis retires to Florida with his wife Kay, and has to cope with boredom, new neighbors, and living on a retirement income. When Davis loses his nest egg, he can't stand his new life anymore. Fortunately his old boss Schaeffer begs him to come back to the company in New York, at a higher salary."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Time for Elizabeth
 
 *Original play · opened 27 September 1948 at the Fulton Theatre, New York*
+
+## Summary
+
+Time for Elizabeth is a 1948 play written by Norman Krasna and Groucho Marx.
+Krasna and Marx were good friends and Krasna says writing it took 10 to 15 years. There is no character named Elizabeth in Time for Elizabeth; it refers to Elizabeth, New Jersey, where one of the characters will retire: "It's time for Elizabeth."
+The cast was studded with veteran stage and screen actors: Otto Kruger in the lead, Katherine Alexander as his wife, and Russell Hicks, Lela Bliss, Johnny Arthur, Leonard Mudie, and Harlan Briggs in support.
 
 ## Run
 
@@ -34,8 +219,14 @@ sources:
 | Previewed from | — |
 | Closed | 1948-10-02 |
 | Performances | 8 |
-| Theatre | Fulton Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Fulton Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +247,15 @@ sources:
 | Vivian Morgan | Sheila Bromley |
 | Walter P. Schaeffer | Russell Hicks |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,24 +275,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Howard Young |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Groucho Marx |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Mr. MacPherson, longtime employee of the Snow-Drift Washing Machine Company, receives a gold watch upon his retirement and looks forward to an idyllic life of leisure in Elizabeth, New Jersey. Ed Davis, vice president of the company, is intrigued by Mr. MacPherson's plans. Davis becomes angry with company president Walter P. Schaeffer and quits his job. Davis retires to Florida with his wife Kay, and has to cope with boredom, new neighbors, and living on a retirement income. When Davis loses his nest egg, he can't stand his new life anymore. Fortunately his old boss Schaeffer begs him to come back to the company in New York, at a higher salary.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Time for Elizabeth](https://en.wikipedia.org/wiki/Time_for_Elizabeth) (CC BY-SA).

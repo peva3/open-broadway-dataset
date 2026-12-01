@@ -1,30 +1,259 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321586"
 title: "The Unknown Soldier and His Wife"
 slug: "the-unknown-soldier-and-his-wife-1967"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1967-07-06"
-closing_date: "1967-11-12"
-preview_date: null
-performances: 148
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1967-07-06"
+  closing: "1967-11-12"
+counts:
+  previews: null
+  performances: 148
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "1967-07-06"
+      end: "1967-11-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Enemy Leader"
+      performer: "Alan Mixon"
+      person_id: "1884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "14768"
+      performer: "Andrew Johns"
+      person_id: "4728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reinforcement"
+      performer: "Andrew R Amic Angelo"
+      person_id: "4777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reinforcement"
+      performer: "BJ DeSimone"
+      person_id: "7999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inventor"
+      performer: "Bob Dishy"
+      person_id: "11974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General"
+      performer: "Brian Bedford"
+      person_id: "12802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unknown Soldier"
+      performer: "Christopher Walken"
+      person_id: "18170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "35914"
+      performer: "Don Scardino"
+      person_id: "24099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reinforcement"
+      performer: "Gary Barton"
+      person_id: "37672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archbishop"
+      performer: "Howard Da Silva"
+      person_id: "47388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "94343"
+      performer: "James Storm"
+      person_id: "52182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman"
+      performer: "Kathleen Dabney"
+      person_id: "62460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reinforcement"
+      performer: "Larry Swanson"
+      person_id: "64814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman"
+      performer: "M'el Dowd"
+      person_id: "70546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rebel"
+      performer: "Marco St John"
+      person_id: "72211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wife"
+      performer: "Melissa C Murphy"
+      person_id: "78092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant"
+      performer: "WB Brydon"
+      person_id: "108649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "71696"
+      performer: "William Dolive"
+      person_id: "110505"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "David Shire"
+      person_id: "22282"
+    - department: "direction"
+      role: "director"
+      name: "John Dexter"
+      person_id: "57270"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+  producers:
+    - role: "producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "associate producer"
+      name: "Hildy Parks"
+      person_id: "47057"
+  crew:
+    - role: "production stage manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "stage manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Unknown Soldier and His Wife"
+  url: "https://en.wikipedia.org/wiki/The_Unknown_Soldier_and_His_Wife"
+  pageid: 39683387
+  match_score: 9
+  summary: "The Unknown Soldier and His Wife is a 1967 play by Peter Ustinov. The play opened at the Vivian Beaumont Theater on July 6, 1967, after being previewed the week before. The play's initial run of 148 performances was directed by John Dexter and had its scenery and costumes designed by the Motley Theatre Design Group.\nThe play was profiled in the William Goldman book The Season: A Candid Look at Broadway."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Unknown Soldier and His Wife
 
 *Original play · opened 06 July 1967 at the Vivian Beaumont Theatre, New York*
+
+## Summary
+
+The Unknown Soldier and His Wife is a 1967 play by Peter Ustinov. The play opened at the Vivian Beaumont Theater on July 6, 1967, after being previewed the week before. The play's initial run of 148 performances was directed by John Dexter and had its scenery and costumes designed by the Motley Theatre Design Group.
+The play was profiled in the William Goldman book The Season: A Candid Look at Broadway.
 
 ## Run
 
@@ -34,8 +263,14 @@ sources:
 | Previewed from | — |
 | Closed | 1967-11-12 |
 | Performances | 148 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,13 +285,21 @@ sources:
 | General | Brian Bedford |
 | Inventor | Bob Dishy |
 | Rebel | Marco St John |
-| Reinforcement | Andrew R Amic Angelo, BJ DeSimone, Gary Barton, Larry Swanson |
+| Reinforcement | Gary Barton |
+| Reinforcement | Andrew R Amic Angelo |
+| Reinforcement | Larry Swanson |
+| Reinforcement | BJ DeSimone |
 | Sergeant | WB Brydon |
 | Unknown Soldier | Christopher Walken |
 | Wife | Melissa C Murphy |
-| Woman | Kathleen Dabney, M'el Dowd |
+| Woman | Kathleen Dabney |
+| Woman | M'el Dowd |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -93,6 +336,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Ben Janney |
 | stage manager | Robert L Borod |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,17 +348,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production assistant | Theodore S Chapin |
 | production supervisor | Jerry Adler |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Unknown Soldier and His Wife](https://en.wikipedia.org/wiki/The_Unknown_Soldier_and_His_Wife) (CC BY-SA).

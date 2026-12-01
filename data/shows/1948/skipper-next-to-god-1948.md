@@ -1,30 +1,290 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322728"
 title: "Skipper Next to God"
 slug: "skipper-next-to-god-1948"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1948-01-04"
-closing_date: "1948-03-27"
-preview_date: null
-performances: 93
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Maxine Elliott's Theatre"
-  city: "New York"
-  id: "5622"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1948-01-04"
+  closing: "1948-03-27"
+counts:
+  previews: null
+  performances: 93
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Maxine Elliott's Theatre"
+      city: "New York"
+      start: "1948-01-04"
+      end: "1948-03-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Passenger"
+      performer: "Allan Frank"
+      person_id: "3668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passenger"
+      performer: "Bill Lazarus"
+      person_id: "11185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer of South American Military Police"
+      performer: "Carmen Costi"
+      person_id: "14608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passenger"
+      performer: "Edwin Ross"
+      person_id: "28572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passenger"
+      performer: "Florence Aquino"
+      person_id: "33908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passenger"
+      performer: "Frances Gaar"
+      person_id: "34636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Clergyman"
+      performer: "Harry Irvine"
+      person_id: "44079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bruinsma"
+      performer: "Jabez Gray"
+      person_id: "50030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passenger"
+      performer: "Joe Bernard"
+      person_id: "56232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meyer"
+      performer: "John Becher"
+      person_id: "56874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joris Kuiper"
+      performer: "John Garfield"
+      person_id: "57526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passenger"
+      performer: "John Marley"
+      person_id: "58062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Chief\" Davelaar"
+      performer: "John Shellie"
+      person_id: "58545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richters"
+      performer: "Joseph Anthony"
+      person_id: "59389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Jew"
+      performer: "Michael Lewin"
+      person_id: "78897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passenger"
+      performer: "Nola Chilton"
+      person_id: "85131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passenger"
+      performer: "Paul Wilson"
+      person_id: "88093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Jew"
+      performer: "Peter Kass"
+      person_id: "89262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Naval Officer"
+      performer: "Richard Coogan"
+      person_id: "92612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henky"
+      performer: "Robert White"
+      person_id: "94991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passenger"
+      performer: "Ruth K Hill"
+      person_id: "97247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willemse"
+      performer: "Si Oakland"
+      person_id: "100009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "South American Consul"
+      performer: "Wallace Acton"
+      person_id: "108807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rabbi"
+      performer: "Wolfe Barzell"
+      person_id: "112077"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Lee Strasberg"
+      person_id: "65741"
+    - department: "design"
+      role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+  producers:
+    - role: "producer"
+      name: "Blevins Davis"
+      person_id: "11894"
+  crew:
+    - role: "assistant stage manager"
+      name: "Abe Newborn"
+      person_id: "568"
+    - role: "stage manager"
+      name: "Harry Davis"
+      person_id: "43893"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Skipper Next to God (play)"
+  url: "https://en.wikipedia.org/wiki/Skipper_Next_to_God_%28play%29"
+  pageid: 82604334
+  match_score: 13
+  summary: "Skipper Next to God is a 1940s play written by Dutch author Jan de Hartog. It is a melodrama with three acts, a single setting, and fifteen characters. The action of the play spans two months time during 1938. The story concerns the captain of a Dutch merchant ship who has taken on 146 Jewish refugee passengers from Hamburg, and struggles to find a port in the New World that will accept them.\nThe play was first performed for underground audiences during the German occupation of the Netherlands. Its first public and English-language performance was at Windsor, England during July 1945. It was revived in London by Anthony Hawtrey during November 1945, and had its Australian premiere in Melbourne during April 1947. \nCheryl Crawford then sponsored the play in Manhattan in early January 1948 as a non-commercial production for The Experimental Theatre. The play was staged by Lee Strasberg with the single setting by Boris Aronson. The star was John Garfield, who took on the role for the same pay as the other actors. Originally meant for a one-week engagement, Skipper Next to God proved so popular with audiences that it was extended three weeks then converted to a commercial Broadway …"
+  plot: "This synopsis is compiled from contemporary newspaper and magazine reviews.\nAct I (Interior of Captain Kuiper's cabin, while docked in a South American port.) Captain Kuiper has taken aboard 146 Jewish emigrants at Hamburg on a merchant ship not designed for so many passengers. Their papers are in order, but the authorities in this South American port have sent a military police officer to prevent their disembarking. Richters is concerned for the health of passengers and crew in such crowded conditions. He is being aided by Willemse, who has been sent to the Young Nelly by Bruinsma. Chief Davelaar and Meyer argue with Captain Kuiper about continuing the voyage, and trying to find a safe port for the passengers. The Dutch Consul comes aboard to advise Kuiper on how the passengers might be smuggled ashore, which Kuiper rejects, as it will leave them exposed to arrest and immediate deportation. (Curtain)\nAct II (Same as Act I, but while laying offshore of Long Island, New York.) Kuiper has tried three times to enter US ports, but has been blocked by the US Navy and Coast Guard. A US Naval officer boards the Young Nelly to express admiration for Kuiper's cause, but advises him not to try grounding his ship on American soil. Kuiper appeals to his own government, but a Dutch Naval Officer quotes regulations that prohibit such help. A religious man, Kuiper next asks a minister from his own faith for advice. The clergyman matches Kuiper scriptural quote for quote in disclaiming church involvement in the refugee question. (Curtain)\nAct III (Same as Act II.) With his officers and crew overwhelmed and rebellious, and the passengers themselves despairing and ready to give up, Kuiper decides on a drastic course of action. An international yacht regatta is occurring in nearby waters. Kuiper will put all his crew and passengers into lifeboats and scuttle his family's ship, forcing the yachts to pick them up. As distressed mariners, they will then automatically be given free entry to the nearest port, succor denied them as refugees. (Curtain)"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Skipper Next to God
 
 *Original play · opened 04 January 1948 at the Maxine Elliott's Theatre, New York*
+
+## Summary
+
+Skipper Next to God is a 1940s play written by Dutch author Jan de Hartog. It is a melodrama with three acts, a single setting, and fifteen characters. The action of the play spans two months time during 1938. The story concerns the captain of a Dutch merchant ship who has taken on 146 Jewish refugee passengers from Hamburg, and struggles to find a port in the New World that will accept them.
+The play was first performed for underground audiences during the German occupation of the Netherlands. Its first public and English-language performance was at Windsor, England during July 1945. It was revived in London by Anthony Hawtrey during November 1945, and had its Australian premiere in Melbourne during April 1947. 
+Cheryl Crawford then sponsored the play in Manhattan in early January 1948 as a non-commercial production for The Experimental Theatre. The play was staged by Lee Strasberg with the single setting by Boris Aronson. The star was John Garfield, who took on the role for the same pay as the other actors. Originally meant for a one-week engagement, Skipper Next to God proved so popular with audiences that it was extended three weeks then converted to a commercial Broadway …
 
 ## Run
 
@@ -34,8 +294,14 @@ sources:
 | Previewed from | — |
 | Closed | 1948-03-27 |
 | Performances | 93 |
-| Theatre | Maxine Elliott's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Maxine Elliott's Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,7 +315,16 @@ sources:
 | Joris Kuiper | John Garfield |
 | Meyer | John Becher |
 | Officer of South American Military Police | Carmen Costi |
-| Passenger | Allan Frank, Bill Lazarus, Edwin Ross, Florence Aquino, Frances Gaar, Joe Bernard, John Marley, Nola Chilton, Paul Wilson, Ruth K Hill |
+| Passenger | Bill Lazarus |
+| Passenger | Edwin Ross |
+| Passenger | Florence Aquino |
+| Passenger | Frances Gaar |
+| Passenger | Allan Frank |
+| Passenger | Joe Bernard |
+| Passenger | John Marley |
+| Passenger | Nola Chilton |
+| Passenger | Paul Wilson |
+| Passenger | Ruth K Hill |
 | Rabbi | Wolfe Barzell |
 | Richters | Joseph Anthony |
 | Second Jew | Peter Kass |
@@ -57,7 +332,15 @@ sources:
 | The Clergyman | Harry Irvine |
 | Willemse | Si Oakland |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,6 +370,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Abe Newborn |
 | stage manager | Harry Davis |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +382,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Jan De+Hartog |
 | production supervisor | Cheryl Crawford |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+This synopsis is compiled from contemporary newspaper and magazine reviews.
+Act I (Interior of Captain Kuiper's cabin, while docked in a South American port.) Captain Kuiper has taken aboard 146 Jewish emigrants at Hamburg on a merchant ship not designed for so many passengers. Their papers are in order, but the authorities in this South American port have sent a military police officer to prevent their disembarking. Richters is concerned for the health of passengers and crew in such crowded conditions. He is being aided by Willemse, who has been sent to the Young Nelly by Bruinsma. Chief Davelaar and Meyer argue with Captain Kuiper about continuing the voyage, and trying to find a safe port for the passengers. The Dutch Consul comes aboard to advise Kuiper on how the passengers might be smuggled ashore, which Kuiper rejects, as it will leave them exposed to arrest and immediate deportation. (Curtain)
+Act II (Same as Act I, but while laying offshore of Long Island, New York.) Kuiper has tried three times to enter US ports, but has been blocked by the US Navy and Coast Guard. A US Naval officer boards the Young Nelly to express admiration for Kuiper's cause, but advises him not to try grounding his ship on American soil. Kuiper appeals to his own government, but a Dutch Naval Officer quotes regulations that prohibit such help. A religious man, Kuiper next asks a minister from his own faith for advice. The clergyman matches Kuiper scriptural quote for quote in disclaiming church involvement in the refugee question. (Curtain)
+Act III (Same as Act II.) With his officers and crew overwhelmed and rebellious, and the passengers themselves despairing and ready to give up, Kuiper decides on a drastic course of action. An international yacht regatta is occurring in nearby waters. Kuiper will put all his crew and passengers into lifeboats and scuttle his family's ship, forcing the yachts to pick them up. As distressed mariners, they will then automatically be given free entry to the nearest port, succor denied them as refugees. (Curtain)
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Skipper Next to God (play)](https://en.wikipedia.org/wiki/Skipper_Next_to_God_%28play%29) (CC BY-SA).

@@ -1,30 +1,260 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323974"
 title: "I Hate Hamlet"
 slug: "i-hate-hamlet-1991"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1991-04-08"
-closing_date: "1991-06-22"
-preview_date: null
-performances: 88
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Walter Kerr Theatre"
-  city: "New York"
-  id: "5537"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1991-04-08"
+  closing: "1991-06-22"
+counts:
+  previews: null
+  performances: 88
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Walter Kerr Theatre"
+      city: "New York"
+      start: "1991-04-08"
+      end: "1991-06-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Gary Peter Lefkowitz"
+      performer: "Adam Arkin"
+      person_id: "753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Felicia Dantine"
+      performer: "Caroline Aaron"
+      person_id: "14889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lillian Troy"
+      performer: "Celeste Holm"
+      person_id: "15706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew Rally"
+      performer: "Evan Handler"
+      person_id: "32707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deirdre McDavey"
+      performer: "Jane Adams"
+      person_id: "52449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Barrymore"
+      performer: "Nicol Williamson"
+      person_id: "84746"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Kim Sherman"
+      person_id: "63821"
+    - department: "direction"
+      role: "fight director"
+      name: "B H Barry"
+      person_id: "7920"
+    - department: "direction"
+      role: "director"
+      name: "Michael Engler"
+      person_id: "78636"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "lighting designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "sound designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tony Straiges"
+      person_id: "105972"
+  producers:
+    - role: "producer"
+      name: "Robert G Perkins"
+      person_id: "94132"
+    - role: "associate producer"
+      name: "William P Wingate"
+      person_id: "111284"
+  crew:
+    - role: "stage manager"
+      name: "Eric S Osbun"
+      person_id: "31240"
+    - role: "production stage manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1991-03-24"
+  last_week: "1991-06-23"
+  weeks: 14
+  total_gross: 1373609
+  total_attendance: 73124
+  total_performances: 88
+  average_ticket: 18.78
+  average_capacity_pct: 69.1
+  best_week: "1991-04-21"
+  best_week_gross: 123571
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1991-03-24"
+      gross: 82022
+      attendance: 4943
+      capacity_pct: 65.38
+      performances: 0
+    - week: "1991-03-31"
+      gross: 78321
+      attendance: 4505
+      capacity_pct: 59.59
+      performances: 0
+    - week: "1991-04-07"
+      gross: 105262
+      attendance: 6146
+      capacity_pct: 81.3
+      performances: 0
+    - week: "1991-04-14"
+      gross: 101314
+      attendance: 5403
+      capacity_pct: 71.47
+      performances: 8
+    - week: "1991-04-21"
+      gross: 123571
+      attendance: 6170
+      capacity_pct: 81.61
+      performances: 8
+    - week: "1991-04-28"
+      gross: 89816
+      attendance: 4124
+      capacity_pct: 54.55
+      performances: 8
+    - week: "1991-05-05"
+      gross: 101893
+      attendance: 4605
+      capacity_pct: 60.91
+      performances: 8
+    - week: "1991-05-12"
+      gross: 98551
+      attendance: 4876
+      capacity_pct: 64.5
+      performances: 8
+    - week: "1991-05-19"
+      gross: 114469
+      attendance: 6044
+      capacity_pct: 79.95
+      performances: 8
+    - week: "1991-05-26"
+      gross: 108233
+      attendance: 5878
+      capacity_pct: 77.75
+      performances: 8
+    - week: "1991-06-02"
+      gross: 83788
+      attendance: 4772
+      capacity_pct: 63.12
+      performances: 8
+    - week: "1991-06-09"
+      gross: 83893
+      attendance: 4294
+      capacity_pct: 56.8
+      performances: 8
+    - week: "1991-06-16"
+      gross: 86546
+      attendance: 5011
+      capacity_pct: 66.28
+      performances: 8
+    - week: "1991-06-23"
+      gross: 115930
+      attendance: 6353
+      capacity_pct: 84.03
+      performances: 8
+wikipedia:
+  title: "I Hate Hamlet"
+  url: "https://en.wikipedia.org/wiki/I_Hate_Hamlet"
+  pageid: 12568112
+  match_score: 4
+  summary: "I Hate Hamlet is a comedy-drama written in 1991 by Paul Rudnick."
+  plot: "Set in John Barrymore's old apartment in New York City – at the time, the author's real-life home – the play follows successful television actor Andrew Rally as he struggles with taking on the dream role of Hamlet, dealing with a girlfriend who is keeping a firm grip on her chastity, and playing host to the ghost of John Barrymore, who, clothed as Hamlet, has come back to earth for the sole purpose of convincing Rally to play the part. Real estate agent Felicia Dantine convinces Rally to stay in the apartment and hold a seance.\nBarrymore proves to be very convincing (challenging Andrew to a sword fight in the middle of the New York loft), and Andrew decides to play Hamlet.  But when a Hollywood friend shows up offering Andrew a new role in a television pilot, with a potentially large salary and fame, Andrew is forced to choose between Shakespeare, whom his girlfriend loves, or television, where he is loved by millions."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # I Hate Hamlet
 
 *Original play · opened 08 April 1991 at the Walter Kerr Theatre, New York*
+
+## Summary
+
+I Hate Hamlet is a comedy-drama written in 1991 by Paul Rudnick.
 
 ## Run
 
@@ -34,8 +264,14 @@ sources:
 | Previewed from | — |
 | Closed | 1991-06-22 |
 | Performances | 88 |
-| Theatre | Walter Kerr Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Walter Kerr Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,7 +284,11 @@ sources:
 | John Barrymore | Nicol Williamson |
 | Lillian Troy | Celeste Holm |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -92,6 +332,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Pat Sosnow |
 | stage manager | Eric S Osbun |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -99,17 +343,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Paul Rudnick |
 | technical supervisor | Peter Fulbright |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 14 |
+| First report | 1991-03-24 |
+| Last report | 1991-06-23 |
+| Total gross | $1,373,609 |
+| Paid attendance | 73,124 |
+| Reported performances | 88 |
+| Average ticket | $18.78 |
+| Average capacity | 69.1% |
+| Best week | 1991-04-21 · $123,571 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Set in John Barrymore's old apartment in New York City – at the time, the author's real-life home – the play follows successful television actor Andrew Rally as he struggles with taking on the dream role of Hamlet, dealing with a girlfriend who is keeping a firm grip on her chastity, and playing host to the ghost of John Barrymore, who, clothed as Hamlet, has come back to earth for the sole purpose of convincing Rally to play the part. Real estate agent Felicia Dantine convinces Rally to stay in the apartment and hold a seance.
+Barrymore proves to be very convincing (challenging Andrew to a sword fight in the middle of the New York loft), and Andrew decides to play Hamlet.  But when a Hollywood friend shows up offering Andrew a new role in a television pilot, with a potentially large salary and fame, Andrew is forced to choose between Shakespeare, whom his girlfriend loves, or television, where he is loved by millions.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [I Hate Hamlet](https://en.wikipedia.org/wiki/I_Hate_Hamlet) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,25 +1,232 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2245"
 title: "Tell Her the Truth"
 slug: "tell-her-the-truth-1932"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1932-10-28"
-closing_date: null
-preview_date: null
-performances: 11
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1932-10-28"
+  closing: null
+counts:
+  previews: null
+  performances: 11
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1932-10-28"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mr. Ralston"
+      performer: "Andrew Tombes"
+      person_id: "4808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha"
+      performer: "Berta Donn"
+      person_id: "9946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Special Vocalization"
+      performer: "Dorothy Essig"
+      person_id: "25065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen"
+      performer: "Edith Davis"
+      person_id: "27047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maclean"
+      performer: "Hobart Cavanaugh"
+      person_id: "47101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobbie"
+      performer: "John Sheehan"
+      person_id: "58544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gwen"
+      performer: "Lillian Emerson"
+      person_id: "67358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Office Boy"
+      performer: "Lou Parker"
+      person_id: "68921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ethel"
+      performer: "Louise Kirtland"
+      person_id: "69509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ralston"
+      performer: "Margaret Dumont"
+      person_id: "72388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Special Vocalization"
+      performer: "May Muth"
+      person_id: "77741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Molly O'Doherty"
+      person_id: "81554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Special Vocalization"
+      performer: "Muriel Muth"
+      person_id: "82973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick"
+      performer: "Ray Walburn"
+      person_id: "91645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polly"
+      performer: "Thelma White"
+      person_id: "104076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Parkin"
+      performer: "William Frawley"
+      person_id: "110635"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Gene Salzer"
+      person_id: "38032"
+    - department: "music"
+      role: "lyricist"
+      name: "R P Weston"
+      person_id: "90731"
+    - department: "music"
+      role: "bookwriter/lyricist"
+      name: "RP Weston"
+      person_id: "90802"
+    - department: "direction"
+      role: "director"
+      name: "Henry Thomas"
+      person_id: "46414"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "Joseph Teichner Studios"
+      person_id: "60053"
+  producers:
+    - role: "producer"
+      name: "Tillie Leblang"
+      person_id: "104911"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Tell Her the Truth
@@ -34,8 +241,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 11 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -54,9 +267,15 @@ sources:
 | Office Boy | Lou Parker |
 | Performer | Molly O'Doherty |
 | Polly | Thelma White |
-| Special Vocalization | Dorothy Essig, May Muth, Muriel Muth |
+| Special Vocalization | Dorothy Essig |
+| Special Vocalization | May Muth |
+| Special Vocalization | Muriel Muth |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -85,25 +304,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Tillie Leblang |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | R P Weston |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

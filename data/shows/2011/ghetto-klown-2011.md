@@ -1,25 +1,253 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-329907"
 title: "Ghetto Klown"
 slug: "ghetto-klown-2011"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2011-03-22"
-closing_date: "2011-07-10"
-preview_date: "2011-02-21"
-performances: 95
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2011-02-21"
+  opening: "2011-03-22"
+  closing: "2011-07-10"
+counts:
+  previews: null
+  performances: 95
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "2011-03-22"
+      end: "2011-07-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "John Leguizamo"
+      person_id: "57967"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Fisher Stevens"
+      person_id: "33789"
+    - department: "direction"
+      role: "assistant director"
+      name: "Micah Frank"
+      person_id: "78393"
+    - department: "design"
+      role: "projection designer"
+      name: "Aaron Gonzalez"
+      person_id: "475"
+    - department: "design"
+      role: "projection consultant"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "assistant projection designer"
+      name: "Eric T Sutton"
+      person_id: "31263"
+    - department: "design"
+      role: "scenic designer"
+      name: "Happy Massee"
+      person_id: "43146"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jennifer Schriever"
+      person_id: "54603"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Megan Henninger"
+      person_id: "77960"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Peter Hoerburger"
+      person_id: "89225"
+  producers:
+    - role: "executive producer"
+      name: "Arnold Engelman"
+      person_id: "6706"
+    - role: "associate producer"
+      name: "Kenneth Teaton"
+      person_id: "63456"
+    - role: "producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+  crew:
+    - role: "production stage manager"
+      name: "Arabella Powell"
+      person_id: "6431"
+    - role: "stage manager"
+      name: "Chelsea Antrim"
+      person_id: "17458"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2011-02-27"
+  last_week: "2011-07-10"
+  weeks: 20
+  total_gross: 6179540
+  total_attendance: 84440
+  total_performances: 95
+  average_ticket: 73.18
+  average_capacity_pct: 76.6
+  best_week: "2011-07-10"
+  best_week_gross: 390333
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2011-02-27"
+      gross: 384100
+      attendance: 4855
+      capacity_pct: 87.76
+      performances: 0
+    - week: "2011-03-06"
+      gross: 328933
+      attendance: 4854
+      capacity_pct: 87.74
+      performances: 0
+    - week: "2011-03-13"
+      gross: 322961
+      attendance: 4552
+      capacity_pct: 82.28
+      performances: 0
+    - week: "2011-03-20"
+      gross: 312078
+      attendance: 4343
+      capacity_pct: 78.51
+      performances: 0
+    - week: "2011-03-27"
+      gross: 322533
+      attendance: 4801
+      capacity_pct: 86.79
+      performances: 5
+    - week: "2011-04-03"
+      gross: 348447
+      attendance: 4257
+      capacity_pct: 76.95
+      performances: 6
+    - week: "2011-04-10"
+      gross: 336676
+      attendance: 4055
+      capacity_pct: 73.3
+      performances: 6
+    - week: "2011-04-17"
+      gross: 327469
+      attendance: 3941
+      capacity_pct: 71.24
+      performances: 6
+    - week: "2011-04-24"
+      gross: 362376
+      attendance: 4559
+      capacity_pct: 82.41
+      performances: 6
+    - week: "2011-05-01"
+      gross: 317798
+      attendance: 4177
+      capacity_pct: 75.51
+      performances: 6
+    - week: "2011-05-08"
+      gross: 308002
+      attendance: 3993
+      capacity_pct: 72.18
+      performances: 6
+    - week: "2011-05-15"
+      gross: 311450
+      attendance: 3840
+      capacity_pct: 69.41
+      performances: 6
+    - week: "2011-05-22"
+      gross: 291473
+      attendance: 3977
+      capacity_pct: 71.89
+      performances: 6
+    - week: "2011-05-29"
+      gross: 253846
+      attendance: 3817
+      capacity_pct: 69.0
+      performances: 6
+    - week: "2011-06-05"
+      gross: 274380
+      attendance: 4288
+      capacity_pct: 66.44
+      performances: 7
+    - week: "2011-06-12"
+      gross: 182653
+      attendance: 3004
+      capacity_pct: 65.16
+      performances: 5
+    - week: "2011-06-19"
+      gross: 261623
+      attendance: 3800
+      capacity_pct: 69.83
+      performances: 6
+    - week: "2011-06-26"
+      gross: 252835
+      attendance: 3891
+      capacity_pct: 71.5
+      performances: 6
+    - week: "2011-07-03"
+      gross: 289574
+      attendance: 4455
+      capacity_pct: 81.86
+      performances: 6
+    - week: "2011-07-10"
+      gross: 390333
+      attendance: 4981
+      capacity_pct: 91.53
+      performances: 6
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Ghetto Klown
@@ -34,8 +262,14 @@ sources:
 | Previewed from | 2011-02-21 |
 | Closed | 2011-07-10 |
 | Performances | 95 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +277,15 @@ sources:
 | --- | --- |
 | Performer | John Leguizamo |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,6 +327,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Arabella Powell |
 | stage manager | Chelsea Antrim |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -96,16 +342,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Hudson Theatrical Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
+
+| Field | Value |
+| --- | --- |
+| Reported weeks | 20 |
+| First report | 2011-02-27 |
+| Last report | 2011-07-10 |
+| Total gross | $6,179,540 |
+| Paid attendance | 84,440 |
+| Reported performances | 95 |
+| Average ticket | $73.18 |
+| Average capacity | 76.6% |
+| Best week | 2011-07-10 · $390,333 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

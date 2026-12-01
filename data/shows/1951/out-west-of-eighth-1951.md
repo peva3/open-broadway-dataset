@@ -1,25 +1,266 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321143"
 title: "Out West of Eighth"
 slug: "out-west-of-eighth-1951"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1951-09-20"
-closing_date: "1951-09-22"
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1951-09-20"
+  closing: "1951-09-22"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1951-09-20"
+      end: "1951-09-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lyman Stack"
+      performer: "Alan Jay Schnapier"
+      person_id: "1850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virginia Beamer"
+      performer: "Barbara Baxley"
+      person_id: "8128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skeeter Roach"
+      performer: "Bill McCutcheon"
+      person_id: "11204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Booger Lowry"
+      performer: "Charles Thompson"
+      person_id: "17048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delbert Moon"
+      performer: "Charles Windell"
+      person_id: "17168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horace MacNamara"
+      performer: "Cliff Dunstan"
+      person_id: "19029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virgil Lavendar"
+      performer: "Dennis Weaver"
+      person_id: "23089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr.Ogilbie"
+      performer: "Donald Bain"
+      person_id: "24170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Crummitt"
+      performer: "Donald McClelland"
+      person_id: "24323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dad Offutt"
+      performer: "Earl Jay Gilbert"
+      person_id: "26398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lottie Vogel"
+      performer: "Edna Preston"
+      person_id: "27529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecil Wulliver"
+      performer: "Gene Darfler"
+      person_id: "37923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rita Crummitt"
+      performer: "Irene Cowan"
+      person_id: "48420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Varro"
+      performer: "Jim Moreno"
+      person_id: "55523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gale Rambo"
+      performer: "Margaret Hill"
+      person_id: "72462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony Demopolis"
+      performer: "Martin Greene"
+      person_id: "75263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ginger Hornick"
+      performer: "Mary Carver"
+      person_id: "75654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Otis Stack"
+      performer: "Mary Perry"
+      person_id: "76175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peaches Gomez"
+      performer: "Patricia John Canty"
+      person_id: "87016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie Todd"
+      performer: "Richard Carlyle"
+      person_id: "92580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lash Castro"
+      performer: "Robert Keith Jr."
+      person_id: "94338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clovis Garrett"
+      performer: "Texas Jim Robertson"
+      person_id: "103627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blaine Rambo"
+      performer: "Tommy Allen"
+      person_id: "105709"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+  producers:
+    - role: "producer"
+      name: "Malcolm L Pearson"
+      person_id: "71769"
+  crew:
+    - role: "stage manager"
+      name: "Charles Durand"
+      person_id: "16204"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Out West of Eighth
@@ -34,8 +275,14 @@ sources:
 | Previewed from | — |
 | Closed | 1951-09-22 |
 | Performances | 4 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -65,7 +312,19 @@ sources:
 | Virgil Lavendar | Dennis Weaver |
 | Virginia Beamer | Barbara Baxley |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -86,23 +345,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Charles Durand |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Kenyon Nicholson |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,225 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315138"
 title: "The Last Mile"
 slug: "the-last-mile-1930"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1930-02-13"
-closing_date: null
-preview_date: null
-performances: 289
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Sam H. Harris Theatre"
-  city: "New York"
-  id: "6152"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1930-02-13"
+  closing: null
+counts:
+  previews: null
+  performances: 289
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Sam H. Harris Theatre"
+      city: "New York"
+      start: "1930-02-13"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Brooks"
+      performer: "Albert West"
+      person_id: "2283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frost"
+      performer: "Bruce MacFarlane"
+      person_id: "13212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evangelist"
+      performer: "Clarence Chase"
+      person_id: "18601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drake"
+      performer: "Don Costello"
+      person_id: "23929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vincent Jackson"
+      performer: "Ernest Whitman"
+      person_id: "31601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie Werner"
+      performer: "George Leach"
+      person_id: "39017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Red Kirby"
+      performer: "Hale Norcross"
+      person_id: "42962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father O'Connors"
+      performer: "Henry O'Neill"
+      person_id: "46305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "O'Flaherty"
+      performer: "Herbert Heywood"
+      person_id: "46630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Mayor"
+      performer: "Howard Phillips"
+      person_id: "47509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Walters"
+      performer: "James Bell"
+      person_id: "51211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom D'Amoro"
+      performer: "Joseph Spurin Calleia"
+      person_id: "60037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peddie"
+      performer: "Orville Harris"
+      person_id: "86182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal Keeper Callahan"
+      performer: "Ralph Theodore"
+      person_id: "91205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harris"
+      performer: "Richard Abbott"
+      person_id: "92457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Mears"
+      performer: "Spencer Tracy"
+      person_id: "100693"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Chester Erskin"
+      person_id: "17538"
+  producers:
+    - role: "producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Last Mile (play)"
+  url: "https://en.wikipedia.org/wiki/The_Last_Mile_%28play%29"
+  pageid: 25193408
+  match_score: 13
+  summary: "The Last Mile is a Broadway play by John Wexley that ran for 289 performances from February 13, 1930, to October 1930 at the Sam H. Harris Theatre. It was produced by Herman Shumlin and staged by Chester Erskine. It is set in the death row wing of a prison. The lead role of John \"Killer\" Mears was first played by Spencer Tracy, and it was the role that brought him to the attention of Hollywood. It was later played for a time by Clark Gable on tour. The play was adapted into a 1932 film starring Preston Foster and into a 1959 film starring Mickey Rooney."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Last Mile
 
 *Original play · opened 13 February 1930 at the Sam H. Harris Theatre, New York*
+
+## Summary
+
+The Last Mile is a Broadway play by John Wexley that ran for 289 performances from February 13, 1930, to October 1930 at the Sam H. Harris Theatre. It was produced by Herman Shumlin and staged by Chester Erskine. It is set in the death row wing of a prison. The lead role of John "Killer" Mears was first played by Spencer Tracy, and it was the role that brought him to the attention of Hollywood. It was later played for a time by Clark Gable on tour. The play was adapted into a 1932 film starring Preston Foster and into a 1959 film starring Mickey Rooney.
 
 ## Run
 
@@ -34,8 +229,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 289 |
-| Theatre | Sam H. Harris Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Sam H. Harris Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -58,7 +259,15 @@ sources:
 | Tom D'Amoro | Joseph Spurin Calleia |
 | Vincent Jackson | Ernest Whitman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -66,11 +275,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Chester Erskin |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Herman Shumlin |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -78,19 +299,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | John Wexley |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Last Mile (play)](https://en.wikipedia.org/wiki/The_Last_Mile_%28play%29) (CC BY-SA).

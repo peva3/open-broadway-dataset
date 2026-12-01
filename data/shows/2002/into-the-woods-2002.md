@@ -1,30 +1,621 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5227"
 title: "Into the Woods"
 slug: "into-the-woods-2002"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "2002-04-30"
-closing_date: "2002-12-29"
-preview_date: null
-performances: 279
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2002-04-30"
+  closing: "2002-12-29"
+counts:
+  previews: null
+  performances: 279
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "2002-04-30"
+      end: "2002-12-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Steward"
+      performer: "Adam Brazier"
+      person_id: "759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack"
+      performer: "Adam Wylie"
+      person_id: "839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucinda"
+      performer: "Amanda Naughton"
+      person_id: "4191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milky White"
+      performer: "Chad Kimball"
+      person_id: "15769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wolf"
+      performer: "Christopher Sieber"
+      person_id: "18151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cinderella's Father"
+      performer: "Dennis Kelly"
+      person_id: "23045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wolf"
+      performer: "Gregg Edelman"
+      person_id: "41933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horse"
+      performer: "Jennifer Malenke"
+      person_id: "54566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Narrator"
+      performer: "John McMartin"
+      person_id: "58130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giant"
+      performer: "Judi Dench"
+      person_id: "60654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rapunzel"
+      performer: "Kate Reinders"
+      person_id: "62115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baker's Wife"
+      performer: "Kerry O'Malley"
+      person_id: "63566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cinderella's Stepmother"
+      performer: "Kristin Carbone"
+      person_id: "64150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cinderella"
+      performer: "Laura Benanti"
+      person_id: "64856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack's Mother"
+      performer: "Linda Mugleston"
+      person_id: "67801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack's Mother"
+      performer: "Marylouise Burke"
+      person_id: "76402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rapunzel"
+      performer: "Melissa Dye"
+      person_id: "78096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Red Riding Hood"
+      performer: "Molly Ephraim"
+      person_id: "81532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cinderella's Stepmother"
+      performer: "Pamela Myers"
+      person_id: "86664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cinderella's Father"
+      performer: "Stephen Berger"
+      person_id: "101200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baker"
+      performer: "Stephen DeRosa"
+      person_id: "101242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florinda"
+      performer: "Tracy Nicole Chapman"
+      person_id: "106083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steward"
+      performer: "Trent Armand Kendall"
+      person_id: "106116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Witch"
+      performer: "Vanessa Williams"
+      person_id: "106717"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "assistant conductor"
+      name: "Dan Riddle"
+      person_id: "20735"
+    - department: "music"
+      role: "orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "musical director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "direction"
+      role: "director"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "direction"
+      role: "choreographer"
+      name: "John Carrafa"
+      person_id: "57088"
+    - department: "direction"
+      role: "assistant director"
+      name: "John Maloney"
+      person_id: "58055"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Lisa Shriver"
+      person_id: "68054"
+    - department: "direction"
+      role: "fight director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Amanda Whidden"
+      person_id: "4208"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "scenic design assistant"
+      name: "Chad Owens"
+      person_id: "15775"
+    - department: "design"
+      role: "sound designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "assistant to the scenic designer"
+      name: "Douglas R Rogers"
+      person_id: "25734"
+    - department: "design"
+      role: "scenic designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "projection designer"
+      name: "Elaine J McCarthy"
+      person_id: "28888"
+    - department: "design"
+      role: "assistant to the costume designer"
+      name: "Elizabeth Niemczyk"
+      person_id: "29696"
+    - department: "design"
+      role: "special effects designer"
+      name: "Gregory Meeh"
+      person_id: "41991"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Michael Sharpe"
+      person_id: "79166"
+    - department: "design"
+      role: "assistant projection designer"
+      name: "Randolph S Briggs"
+      person_id: "91337"
+    - department: "design"
+      role: "costume designer"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+  producers:
+    - role: "executive producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Joop Van+Den+Ende"
+      person_id: "59240"
+    - role: "associate producer"
+      name: "Lauren Mitchell"
+      person_id: "65083"
+  crew:
+    - role: "stage manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
+    - role: "assistant stage manager"
+      name: "Scott Taylor Rollison"
+      person_id: "99072"
+  orchestra:
+    - instrument: "clarinet"
+      performer: "Amy Zoloto"
+      person_id: "4459"
+      chair: null
+    - instrument: "keyboard 1"
+      performer: "Annbritt duChateau"
+      person_id: "5767"
+      chair: null
+    - instrument: "cello"
+      performer: "Deborah Assael Migliore"
+      person_id: "22663"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Dominic Derasse"
+      person_id: "23873"
+      chair: null
+    - instrument: "bass"
+      performer: "John Beal"
+      person_id: "56869"
+      chair: null
+    - instrument: "bassoon"
+      performer: "John Campo"
+      person_id: "57068"
+      chair: null
+    - instrument: "flute"
+      performer: "Les Scott"
+      person_id: "66611"
+      chair: null
+    - instrument: "violin 2"
+      performer: "Mineko Yajima"
+      person_id: "80233"
+      chair: null
+    - instrument: "french horn 2"
+      performer: "Nancy Billman"
+      person_id: "83427"
+      chair: null
+    - instrument: "percussion"
+      performer: "Paul Pizutti"
+      person_id: "87913"
+      chair: null
+    - instrument: "viola 1"
+      performer: "Richard Brice"
+      person_id: "92553"
+      chair: null
+    - instrument: "viola 2"
+      performer: "Shelley Holland Moritz"
+      person_id: "99715"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2002-04-14"
+  last_week: "2002-12-29"
+  weeks: 38
+  total_gross: 14731618
+  total_attendance: 233472
+  total_performances: 279
+  average_ticket: 63.1
+  average_capacity_pct: 68.9
+  best_week: "2002-06-23"
+  best_week_gross: 510592
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2002-04-14"
+      gross: 102278
+      attendance: 1256
+      capacity_pct: 55.33
+      performances: 0
+    - week: "2002-04-21"
+      gross: 322931
+      attendance: 5120
+      capacity_pct: 56.39
+      performances: 0
+    - week: "2002-04-28"
+      gross: 295641
+      attendance: 4950
+      capacity_pct: 54.52
+      performances: 0
+    - week: "2002-05-05"
+      gross: 379204
+      attendance: 6029
+      capacity_pct: 66.4
+      performances: 8
+    - week: "2002-05-12"
+      gross: 431714
+      attendance: 6902
+      capacity_pct: 76.01
+      performances: 8
+    - week: "2002-05-19"
+      gross: 460070
+      attendance: 7099
+      capacity_pct: 78.18
+      performances: 8
+    - week: "2002-05-26"
+      gross: 480215
+      attendance: 7555
+      capacity_pct: 83.2
+      performances: 8
+    - week: "2002-06-02"
+      gross: 429883
+      attendance: 7050
+      capacity_pct: 77.64
+      performances: 8
+    - week: "2002-06-09"
+      gross: 472005
+      attendance: 7488
+      capacity_pct: 82.47
+      performances: 8
+    - week: "2002-06-16"
+      gross: 475695
+      attendance: 6509
+      capacity_pct: 71.69
+      performances: 8
+    - week: "2002-06-23"
+      gross: 510592
+      attendance: 6987
+      capacity_pct: 76.95
+      performances: 8
+    - week: "2002-06-30"
+      gross: 472597
+      attendance: 6237
+      capacity_pct: 68.69
+      performances: 8
+    - week: "2002-07-07"
+      gross: 441036
+      attendance: 6984
+      capacity_pct: 76.92
+      performances: 8
+    - week: "2002-07-14"
+      gross: 404128
+      attendance: 5585
+      capacity_pct: 61.51
+      performances: 8
+    - week: "2002-07-21"
+      gross: 486527
+      attendance: 7684
+      capacity_pct: 84.63
+      performances: 8
+    - week: "2002-07-28"
+      gross: 486688
+      attendance: 7549
+      capacity_pct: 83.14
+      performances: 8
+    - week: "2002-08-04"
+      gross: 442321
+      attendance: 6897
+      capacity_pct: 75.96
+      performances: 8
+    - week: "2002-08-11"
+      gross: 493118
+      attendance: 7531
+      capacity_pct: 82.94
+      performances: 8
+    - week: "2002-08-18"
+      gross: 408077
+      attendance: 6248
+      capacity_pct: 68.81
+      performances: 8
+    - week: "2002-08-25"
+      gross: 393426
+      attendance: 6263
+      capacity_pct: 68.98
+      performances: 8
+    - week: "2002-09-01"
+      gross: 434537
+      attendance: 6894
+      capacity_pct: 75.93
+      performances: 8
+    - week: "2002-09-08"
+      gross: 172925
+      attendance: 2910
+      capacity_pct: 32.05
+      performances: 8
+    - week: "2002-09-15"
+      gross: 182700
+      attendance: 3022
+      capacity_pct: 38.04
+      performances: 7
+    - week: "2002-09-22"
+      gross: 276487
+      attendance: 4763
+      capacity_pct: 52.46
+      performances: 8
+    - week: "2002-09-29"
+      gross: 300145
+      attendance: 5438
+      capacity_pct: 59.89
+      performances: 8
+    - week: "2002-10-06"
+      gross: 319109
+      attendance: 5604
+      capacity_pct: 61.72
+      performances: 8
+    - week: "2002-10-13"
+      gross: 388973
+      attendance: 6439
+      capacity_pct: 70.91
+      performances: 8
+    - week: "2002-10-20"
+      gross: 396001
+      attendance: 7166
+      capacity_pct: 78.92
+      performances: 8
+    - week: "2002-10-27"
+      gross: 373639
+      attendance: 6739
+      capacity_pct: 74.22
+      performances: 8
+    - week: "2002-11-03"
+      gross: 323603
+      attendance: 5832
+      capacity_pct: 64.23
+      performances: 8
+    - week: "2002-11-10"
+      gross: 344916
+      attendance: 6100
+      capacity_pct: 67.18
+      performances: 8
+    - week: "2002-11-17"
+      gross: 285211
+      attendance: 5071
+      capacity_pct: 55.85
+      performances: 8
+    - week: "2002-11-24"
+      gross: 331516
+      attendance: 5792
+      capacity_pct: 63.79
+      performances: 8
+    - week: "2002-12-01"
+      gross: 482682
+      attendance: 7004
+      capacity_pct: 77.14
+      performances: 8
+    - week: "2002-12-08"
+      gross: 408543
+      attendance: 6502
+      capacity_pct: 71.61
+      performances: 8
+    - week: "2002-12-15"
+      gross: 394298
+      attendance: 6740
+      capacity_pct: 74.23
+      performances: 8
+    - week: "2002-12-22"
+      gross: 417784
+      attendance: 6300
+      capacity_pct: 69.38
+      performances: 8
+    - week: "2002-12-29"
+      gross: 510403
+      attendance: 7233
+      capacity_pct: 79.66
+      performances: 8
+wikipedia:
+  title: "Into the Woods"
+  url: "https://en.wikipedia.org/wiki/Into_the_Woods"
+  pageid: 15341
+  match_score: 9
+  summary: "Into the Woods is a 1986 musical with music and lyrics by Stephen Sondheim and book by James Lapine. The musical intertwines the plots of several Brothers Grimm fairy tales, exploring the consequences of the characters' wishes and quests. The main characters are taken from \"Little Red Riding Hood\" (spelled \"Ridinghood\" in the published vocal score), \"Jack and the Beanstalk\", \"Rapunzel\", \"Cinderella\", and several others. The musical is tied together by a story involving a childless baker and his wife and their quest to begin a family (the original beginning of the Grimm Brothers' \"Rapunzel\"), their interaction with a witch who has placed a curse on them and encounters with other storybook characters during their journey.\nThe second collaboration between Sondheim and Lapine after Sunday in the Park with George (1984), Into the Woods premiered in San Diego, California, at the Old Globe Theatre in 1986 and transferred to Broadway on November 5, 1987, where it won three 1988 Tony Awards (Best Score, Best Book, and Best Actress in a Musical for Joanna Gleason). The musical has since been produced many times, including a 1988 U.S. national tour, a 1990 West End production, a 2002 …"
+  plot: "The Narrator introduces the main characters in the story. Cinderella wishes to attend a festival held by the king, but her Stepmother refuses. Jack wishes his cow, Milky White, would give milk, and his Mother wishes that Jack would sell Milky White. A Baker and his Wife wish to have a child, and Little Red Riding Hood wishes for bread to bring to her ill Grandmother. Little Red obtains bread from the Baker, who then is visited by his neighbor, an ugly old Witch. She reveals that the Baker and his Wife cannot have children because, when the Baker's father stole vegetables from her garden, she cursed his family tree to \"be a barren one\" and took the couple's other child, Rapunzel. If the Witch is brought four items – \"the cow as white as milk, the cape as red as blood, the hair as yellow as corn, and the slipper as pure as gold\" – in three days time, she will lift the curse. All begin their journey into the woods: Jack to sell Milky White, Cinderella to visit her mother's grave after her family left for the festival without her, Little Red to visit her Grandmother, and the Baker – refusing his wife's help – to find the ingredients (\"Into the Woods\"). \nCinderella receives a gown and golden slippers from her mother's spirit (\"Cinderella at the Grave\"). A Mysterious Man mocks Jack for valuing his cow more than a \"sack of beans\". Little Red meets a hungry Wolf who intends to eat her (\"Hello, Little Girl\"), which The Baker sees, and notices her cape. His Wife follows him; they meet Jack and convince him to trade Milky White for beans found in the Baker's jacket after lying and saying they're magic. Jack bids a tearful goodbye to Milky White (\"I Guess This Is Goodbye\"). The Baker regrets lying, but his Wife reassures him (\"Maybe They're Magic\").\nThe Witch has raised Rapunzel in a tall tower accessible only by climbing Rapunzel's long, golden hair (\"Our Little World\"), and a Prince spies Rapunzel, falling in love. Little Red and her Grandmother are eaten by the Wolf, but the Baker, in pursuit of the cape, saves them and kills the wolf. To thank the Baker, Little Red gifts him the cape (\"I Know Things Now\"). Jack returns to his Mother with the beans, which she angrily throws on the ground. After attending the festival, Cinderella flees from a Prince who has fallen in love with her. She meets the Baker's Wife who helps her hide (\"A Very Nice Prince\"). The Baker's Wife tries to grab one of Cinderella's slippers, but loses Milky White. As the day ends, the characters recall their morals from the day (\"First Midnight\").\nJack describes his adventure climbing a beanstalk the beans sprouted and meeting a giant couple (\"Giants in The Sky\"). Having stolen money from the giants, he tries to buy Milky White back, though the Baker refuses. After Jack returns up the beanstalk to get more treasure, the Mysterious Man takes the money from the Baker. Cinderella and Rapunzel's Princes, who are brothers, compare their maidens (\"Agony\"). The Baker's Wife, hearing of a girl with golden hair, finds Rapunzel, fools her into letting down her hair, and plucks some strands. The Mysterious Man finds Milky White and returns her to the Baker, and the Baker's Wife again fails to take Cinderella's slippers. The Baker admits they must work together (\"It Takes Two\"). Jack arrives with a hen that lays golden eggs, but Milky White keels over dead as midnight chimes (\"Second Midnight\").\nThe Witch discovers the Prince's visits to Rapunzel and demands she stay sheltered from the world. Rapunzel refuses, and the Witch cuts off her hair and banishes her to a remote desert (\"Stay with Me\"). The Mysterious Man gives the Baker money to buy another cow. Jack meets Little Red, now sporting a cape made from the wolf skin, and she goads him into stealing more from the giants. Torn between staying with her Prince or escaping, Cinderella leaves him a slipper as a clue (\"On the Steps of the Palace\") and trades shoes with the Baker's Wife. The Baker buys a new cow, and the two find …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Into the Woods
 
 *Revival musical · opened 30 April 2002 at the Broadhurst Theatre, New York*
+
+## Summary
+
+Into the Woods is a 1986 musical with music and lyrics by Stephen Sondheim and book by James Lapine. The musical intertwines the plots of several Brothers Grimm fairy tales, exploring the consequences of the characters' wishes and quests. The main characters are taken from "Little Red Riding Hood" (spelled "Ridinghood" in the published vocal score), "Jack and the Beanstalk", "Rapunzel", "Cinderella", and several others. The musical is tied together by a story involving a childless baker and his wife and their quest to begin a family (the original beginning of the Grimm Brothers' "Rapunzel"), their interaction with a witch who has placed a curse on them and encounters with other storybook characters during their journey.
+The second collaboration between Sondheim and Lapine after Sunday in the Park with George (1984), Into the Woods premiered in San Diego, California, at the Old Globe Theatre in 1986 and transferred to Broadway on November 5, 1987, where it won three 1988 Tony Awards (Best Score, Best Book, and Best Actress in a Musical for Joanna Gleason). The musical has since been produced many times, including a 1988 U.S. national tour, a 1990 West End production, a 2002 …
 
 ## Run
 
@@ -34,8 +625,14 @@ sources:
 | Previewed from | — |
 | Closed | 2002-12-29 |
 | Performances | 279 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,23 +641,33 @@ sources:
 | Baker | Stephen DeRosa |
 | Baker's Wife | Kerry O'Malley |
 | Cinderella | Laura Benanti |
-| Cinderella's Father | Dennis Kelly, Stephen Berger |
-| Cinderella's Stepmother | Kristin Carbone, Pamela Myers |
+| Cinderella's Father | Stephen Berger |
+| Cinderella's Father | Dennis Kelly |
+| Cinderella's Stepmother | Kristin Carbone |
+| Cinderella's Stepmother | Pamela Myers |
 | Florinda | Tracy Nicole Chapman |
 | Giant | Judi Dench |
 | Horse | Jennifer Malenke |
 | Jack | Adam Wylie |
-| Jack's Mother | Linda Mugleston, Marylouise Burke |
+| Jack's Mother | Linda Mugleston |
+| Jack's Mother | Marylouise Burke |
 | Little Red Riding Hood | Molly Ephraim |
 | Lucinda | Amanda Naughton |
 | Milky White | Chad Kimball |
 | Narrator | John McMartin |
-| Rapunzel | Kate Reinders, Melissa Dye |
-| Steward | Adam Brazier, Trent Armand Kendall |
+| Rapunzel | Kate Reinders |
+| Rapunzel | Melissa Dye |
+| Steward | Trent Armand Kendall |
+| Steward | Adam Brazier |
 | Witch | Vanessa Williams |
-| Wolf | Christopher Sieber, Gregg Edelman |
+| Wolf | Christopher Sieber |
+| Wolf | Gregg Edelman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -157,16 +764,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 38 |
+| First report | 2002-04-14 |
+| Last report | 2002-12-29 |
+| Total gross | $14,731,618 |
+| Paid attendance | 233,472 |
+| Reported performances | 279 |
+| Average ticket | $63.10 |
+| Average capacity | 68.9% |
+| Best week | 2002-06-23 · $510,592 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The Narrator introduces the main characters in the story. Cinderella wishes to attend a festival held by the king, but her Stepmother refuses. Jack wishes his cow, Milky White, would give milk, and his Mother wishes that Jack would sell Milky White. A Baker and his Wife wish to have a child, and Little Red Riding Hood wishes for bread to bring to her ill Grandmother. Little Red obtains bread from the Baker, who then is visited by his neighbor, an ugly old Witch. She reveals that the Baker and his Wife cannot have children because, when the Baker's father stole vegetables from her garden, she cursed his family tree to "be a barren one" and took the couple's other child, Rapunzel. If the Witch is brought four items – "the cow as white as milk, the cape as red as blood, the hair as yellow as corn, and the slipper as pure as gold" – in three days time, she will lift the curse. All begin their journey into the woods: Jack to sell Milky White, Cinderella to visit her mother's grave after her family left for the festival without her, Little Red to visit her Grandmother, and the Baker – refusing his wife's help – to find the ingredients ("Into the Woods"). 
+Cinderella receives a gown and golden slippers from her mother's spirit ("Cinderella at the Grave"). A Mysterious Man mocks Jack for valuing his cow more than a "sack of beans". Little Red meets a hungry Wolf who intends to eat her ("Hello, Little Girl"), which The Baker sees, and notices her cape. His Wife follows him; they meet Jack and convince him to trade Milky White for beans found in the Baker's jacket after lying and saying they're magic. Jack bids a tearful goodbye to Milky White ("I Guess This Is Goodbye"). The Baker regrets lying, but his Wife reassures him ("Maybe They're Magic").
+The Witch has raised Rapunzel in a tall tower accessible only by climbing Rapunzel's long, golden hair ("Our Little World"), and a Prince spies Rapunzel, falling in love. Little Red and her Grandmother are eaten by the Wolf, but the Baker, in pursuit of the cape, saves them and kills the wolf. To thank the Baker, Little Red gifts him the cape ("I Know Things Now"). Jack returns to his Mother with the beans, which she angrily throws on the ground. After attending the festival, Cinderella flees from a Prince who has fallen in love with her. She meets the Baker's Wife who helps her hide ("A Very Nice Prince"). The Baker's Wife tries to grab one of Cinderella's slippers, but loses Milky White. As the day ends, the characters recall their morals from the day ("First Midnight").
+Jack describes his adventure climbing a beanstalk the beans sprouted and meeting a giant couple ("Giants in The Sky"). Having stolen money from the giants, he tries to buy Milky White back, though the Baker refuses. After Jack returns up the beanstalk to get more treasure, the Mysterious Man takes the money from the Baker. Cinderella and Rapunzel's Princes, who are brothers, compare their maidens ("Agony"). The Baker's Wife, hearing of a girl with golden hair, finds Rapunzel, fools her into letting down her hair, and plucks some strands. The Mysterious Man finds Milky White and returns her to the Baker, and the Baker's Wife again fails to take Cinderella's slippers. The Baker admits they must work together ("It Takes Two"). Jack arrives with a hen that lays golden eggs, but Milky White keels over dead as midnight chimes ("Second Midnight").
+The Witch discovers the Prince's visits to Rapunzel and demands she stay sheltered from the world. Rapunzel refuses, and the Witch cuts off her hair and banishes her to a remote desert ("Stay with Me"). The Mysterious Man gives the Baker money to buy another cow. Jack meets Little Red, now sporting a cape made from the wolf skin, and she goads him into stealing more from the giants. Torn between staying with her Prince or escaping, Cinderella leaves him a slipper as a clue ("On the Steps of the Palace") and trades shoes with the Baker's Wife. The Baker buys a new cow, and the two find …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Into the Woods](https://en.wikipedia.org/wiki/Into_the_Woods) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

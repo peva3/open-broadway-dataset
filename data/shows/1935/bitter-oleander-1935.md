@@ -1,25 +1,272 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317407"
 title: "Bitter Oleander"
 slug: "bitter-oleander-1935"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1935-02-11"
-closing_date: null
-preview_date: null
-performances: 24
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1935-02-11"
+  closing: null
+counts:
+  previews: null
+  performances: 24
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1935-02-11"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Neighbor"
+      performer: "Alice Ann Baker"
+      person_id: "3127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woodcutter"
+      performer: "Arthur Singer"
+      person_id: "7308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spinning Girl"
+      performer: "Beatrice St Ives"
+      person_id: "8893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Girl"
+      performer: "Dazma Minty"
+      person_id: "22513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Girl"
+      performer: "Dora Southern"
+      person_id: "24553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Novio"
+      performer: "Edgar Barrier"
+      person_id: "26877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Effie Shannon"
+      person_id: "28691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woodcutter"
+      performer: "Eric Kelton"
+      person_id: "31181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Novia"
+      performer: "Eugenie Leontovich"
+      person_id: "32508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonardo's Wife's Mother"
+      performer: "Genevieve Belasco"
+      person_id: "38083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fourth Girl"
+      performer: "Gertrude Stone"
+      person_id: "40372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spinning Girl"
+      performer: "Grace Carey"
+      person_id: "41433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Girl"
+      performer: "Jane Haverhill"
+      person_id: "52609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Man"
+      performer: "Jerome Thor"
+      person_id: "54856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonardo's Wife"
+      performer: "Louise Glover"
+      person_id: "69461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman"
+      performer: "Ludmilla Toretzka"
+      person_id: "70082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spinning Girl"
+      performer: "Marian Barnes"
+      person_id: "73182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother"
+      performer: "Nance O'Neil"
+      person_id: "83396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Man"
+      performer: "Paul Mann"
+      person_id: "87809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Rose Lieder"
+      person_id: "96158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fifth Girl"
+      performer: "Sana Martin"
+      person_id: "98437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Novio's Father"
+      performer: "Thomas Coffin Cooke"
+      person_id: "104398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonardo"
+      performer: "William Lawson"
+      person_id: "111048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woodcutter"
+      performer: "Yisrol Libman"
+      person_id: "112274"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Irene Lewisohn"
+      person_id: "48494"
+    - department: "design"
+      role: "scenic designer"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+  producers:
+    - role: "producer"
+      name: "The Neighborhood Playhouse"
+      person_id: "103853"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Bitter Oleander
@@ -34,8 +281,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 24 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,12 +310,24 @@ sources:
 | Second Girl | Jane Haverhill |
 | Second Man | Paul Mann |
 | Servant | Effie Shannon |
-| Spinning Girl | Beatrice St Ives, Grace Carey, Marian Barnes |
+| Spinning Girl | Grace Carey |
+| Spinning Girl | Marian Barnes |
+| Spinning Girl | Beatrice St Ives |
 | Third Girl | Dora Southern |
 | Woman | Ludmilla Toretzka |
-| Woodcutter | Arthur Singer, Eric Kelton, Yisrol Libman |
+| Woodcutter | Yisrol Libman |
+| Woodcutter | Eric Kelton |
+| Woodcutter | Arthur Singer |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -82,25 +347,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | The Neighborhood Playhouse |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Frederico Garcia Lorca |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

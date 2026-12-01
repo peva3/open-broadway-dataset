@@ -1,25 +1,212 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322681"
 title: "Sophie"
 slug: "sophie-1944"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1944-12-25"
-closing_date: "1944-12-30"
-preview_date: null
-performances: 9
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Playhouse Theatre"
-  city: "New York"
-  id: "5301"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1944-12-25"
+  closing: "1944-12-30"
+counts:
+  previews: null
+  performances: 9
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Playhouse Theatre"
+      city: "New York"
+      start: "1944-12-25"
+      end: "1944-12-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Annie Halenczik"
+      performer: "Ann Shepherd"
+      person_id: "5420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frankie Halenczik"
+      performer: "Donald Buka"
+      person_id: "24186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irene Halenczik"
+      performer: "Donna Keath"
+      person_id: "24453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Scudder"
+      performer: "Doris Rich"
+      person_id: "24744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsie"
+      performer: "Eda Reiss Merin"
+      person_id: "26668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joey"
+      performer: "Jerry Boyar"
+      person_id: "54894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Odanos"
+      performer: "John Harmon"
+      person_id: "57661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chet Blanchard"
+      performer: "John McGovern"
+      person_id: "58118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sophie Halenczik"
+      performer: "Katina Paxinou"
+      person_id: "62779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Parker"
+      performer: "Kurt Richards"
+      person_id: "64232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anton Halenczik"
+      performer: "Louis Sorin"
+      person_id: "69274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marge Nelson"
+      performer: "Marguerite Clifton"
+      person_id: "72930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Blanchard"
+      performer: "Richard Deane"
+      person_id: "92654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. Thornton Scudder"
+      performer: "Ronald Alexander"
+      person_id: "95721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernest Hopkins"
+      performer: "Will Geer"
+      person_id: "109957"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Michael Gordon"
+      person_id: "78712"
+    - department: "design"
+      role: "costume designer"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "scenic designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+  producers:
+    - role: "producer"
+      name: "George Ross"
+      person_id: "39330"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Sophie
@@ -34,8 +221,14 @@ sources:
 | Previewed from | — |
 | Closed | 1944-12-30 |
 | Performances | 9 |
-| Theatre | Playhouse Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Playhouse Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +250,15 @@ sources:
 | Sophie Halenczik | Katina Paxinou |
 | Tom Blanchard | Richard Deane |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -78,24 +279,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | George Ross |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | George Ross |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

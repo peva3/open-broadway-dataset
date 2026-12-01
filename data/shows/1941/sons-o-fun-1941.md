@@ -1,30 +1,656 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322631"
 title: "Sons o' Fun"
 slug: "sons-o-fun-1941"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1941-12-01"
-closing_date: "1943-08-29"
-preview_date: null
-performances: 742
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Winter Garden Theatre"
-  city: "New York"
-  id: "7070"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1941-12-01"
+  closing: "1943-08-29"
+counts:
+  previews: null
+  performances: 742
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Winter Garden Theatre (Broadway)"
+      city: "New York"
+      start: "1941-12-01"
+      end: "1943-08-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "\"Los Chavalillos\" Performer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Those Sons O' Fun\" Performer"
+      performer: "Al Ganz"
+      person_id: "1581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pitchman"
+      performer: "Al Meyers"
+      person_id: "1638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Albert Ruiz"
+      person_id: "2223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Amelia Gentry"
+      person_id: "4255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Barbara Hull"
+      person_id: "8257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Ben Beri"
+      person_id: "9139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Biltmorette"
+      performer: "Beverly Sweet"
+      person_id: "10966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Those Sons O' Fun\" Performer"
+      performer: "Bill Moran"
+      person_id: "11218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Happy In Love\" Performer"
+      performer: "Blackburn Twins"
+      person_id: "11683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Those Sons O' Fun\" Performer"
+      performer: "Bruce Evans"
+      person_id: "13164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carl Trees"
+      person_id: "14404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Carmen Miranda"
+      person_id: "14633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carol Murphy"
+      person_id: "14787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Carter  Bowie"
+      person_id: "15190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lena"
+      performer: "Catherine Johnson"
+      person_id: "15397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Poopdeck"
+      performer: "Chic Johnson"
+      person_id: "17590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Happy In Love\" Performer"
+      performer: "Crystal Twins"
+      person_id: "20083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Couple"
+      performer: "Diane Sinclair"
+      person_id: "23410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paw"
+      performer: "Don Gautier"
+      person_id: "23969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scrubladies"
+      performer: "Don Tompkins"
+      person_id: "24124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Happy In Love\" Performer"
+      performer: "Eddie Davis"
+      person_id: "26719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Biltmorette"
+      performer: "Edna Isenburg"
+      person_id: "27460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eileen Shirley"
+      person_id: "28809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Those Sons O' Fun\" Performer"
+      performer: "Eleanor Parr"
+      person_id: "29128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Ella Logan"
+      person_id: "29853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valet"
+      performer: "Ernie D'Amato"
+      person_id: "31640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Head Usher"
+      performer: "Frank Libuse"
+      person_id: "35680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Those Sons O' Fun\" Performer"
+      performer: "Gene Winchester"
+      person_id: "38057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Georgia Francis"
+      person_id: "39715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Some More Fun In One\" Performer"
+      performer: "Gloria Crystal"
+      person_id: "41043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gloria Koster"
+      person_id: "41088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"More Fun In One\" Performer"
+      performer: "Helen Magna"
+      person_id: "45403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Henning Irgens"
+      person_id: "45885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Ivan Kirov"
+      person_id: "49114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack McClendon"
+      person_id: "50479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Happy In Love\" Performer"
+      performer: "Jack Whitney"
+      person_id: "50750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant"
+      performer: "James Little"
+      person_id: "51819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Dancer"
+      performer: "Jean Moorehead"
+      person_id: "53675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Biltmorette"
+      performer: "Joan Baker"
+      person_id: "55815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joan Martin"
+      person_id: "55978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Those Umbrella Men\" Performer"
+      performer: "Joe Besser"
+      person_id: "56235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Those Sons O' Fun\" Performer"
+      performer: "John Howes"
+      person_id: "57759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Some More Fun In One\" Performer"
+      performer: "John Keno"
+      person_id: "57876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kay Lazell"
+      person_id: "62848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Kitty Murray"
+      person_id: "64038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Daffy Auctioneer"
+      performer: "Lionel Kaye"
+      person_id: "67917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Margaret Gairaud"
+      person_id: "72425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soloist"
+      performer: "Margot Brander"
+      person_id: "72871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Those Sons O' Fun\" Performer"
+      performer: "Martha Rawlins"
+      person_id: "75153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Black Mike"
+      performer: "Milton Charleston"
+      person_id: "80063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prospector"
+      performer: "Moran  Wiser"
+      person_id: "81772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Happy In Love\" Performer"
+      performer: "Mullen Twins"
+      person_id: "82874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman Jim"
+      performer: "Ole Olsen"
+      person_id: "85708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Olive Nicholson"
+      person_id: "85893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Parker  Porthole"
+      person_id: "86732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Those Sons O' Fun\" Performer"
+      performer: "Paul Walton"
+      person_id: "88074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peter Nielson"
+      person_id: "89358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Phil Clavadetscher"
+      person_id: "89556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Singer"
+      performer: "Richard Craig"
+      person_id: "92627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ronda Dale"
+      person_id: "95833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Divorcee"
+      performer: "Shannon Dean"
+      person_id: "99487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mexican Pete"
+      performer: "Shorty Renna"
+      person_id: "99995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Stanley Ross"
+      person_id: "100946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Happy In Love\" Performer"
+      performer: "Statler Twins"
+      person_id: "101007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tony Barrett"
+      person_id: "105839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Trudy Burke"
+      person_id: "106248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Vilma Josey"
+      person_id: "107366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Virginia McCurdy"
+      person_id: "107962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal"
+      performer: "Watson  O'Rourke"
+      person_id: "109568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Hawley"
+      person_id: "110828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Winifred Seeley"
+      person_id: "111979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Happy In Love\" Performer"
+      performer: "Wynn Murray"
+      person_id: "112162"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger"
+      name: "Domenico Savino"
+      person_id: "23862"
+    - department: "music"
+      role: "lyricist"
+      name: "Jack Yellen"
+      person_id: "50770"
+    - department: "music"
+      role: "composer (additional music)"
+      name: "Jay Levison"
+      person_id: "53307"
+    - department: "music"
+      role: "musical director"
+      name: "John McManus"
+      person_id: "58129"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Pembroke Davenport"
+      person_id: "88741"
+    - department: "direction"
+      role: "director (stage director)"
+      name: "Dennis Murray"
+      person_id: "23058"
+    - department: "direction"
+      role: "choreographer"
+      name: "Robert Alton"
+      person_id: "93688"
+    - department: "design"
+      role: "scenic designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "assistant stage manager"
+      name: "Donald Irving Green"
+      person_id: "24279"
+    - role: "stage manager"
+      name: "Milton Stern"
+      person_id: "80149"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Sons o' Fun"
+  url: "https://en.wikipedia.org/wiki/Sons_o%27_Fun"
+  pageid: 38586492
+  match_score: 9
+  summary: "Sons o' Fun is a musical revue written by the comedy team of Olsen and Johnson, consisting of John \"Ole\" Olsen and Harold \"Chic\" Johnson, also starring Ella Logan and Carmen Miranda, with music and lyrics by Sammy Fain and Jack Yellen. The revue ran on Broadway from December 1, 1941, through August 29, 1943."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Sons o' Fun
 
 *Original musical · opened 01 December 1941 at the Winter Garden Theatre (Broadway), New York*
+
+## Summary
+
+Sons o' Fun is a musical revue written by the comedy team of Olsen and Johnson, consisting of John "Ole" Olsen and Harold "Chic" Johnson, also starring Ella Logan and Carmen Miranda, with music and lyrics by Sammy Fain and Jack Yellen. The revue ran on Broadway from December 1, 1941, through August 29, 1943.
 
 ## Run
 
@@ -34,8 +660,14 @@ sources:
 | Previewed from | — |
 | Closed | 1943-08-29 |
 | Performances | 742 |
-| Theatre | Winter Garden Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Winter Garden Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,17 +675,54 @@ sources:
 | --- | --- |
 | "Finale" Dancer | Jean Moorehead |
 | "Finale" Singer | Richard Craig |
-| "Happy In Love" Performer | Blackburn Twins, Crystal Twins, Eddie Davis, Jack Whitney, Mullen Twins, Statler Twins, Wynn Murray |
+| "Happy In Love" Performer | Statler Twins |
+| "Happy In Love" Performer | Wynn Murray |
+| "Happy In Love" Performer | Blackburn Twins |
+| "Happy In Love" Performer | Crystal Twins |
+| "Happy In Love" Performer | Eddie Davis |
+| "Happy In Love" Performer | Jack Whitney |
+| "Happy In Love" Performer | Mullen Twins |
 | "Los Chavalillos" Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | "More Fun In One" Performer | Helen Magna |
-| "Some More Fun In One" Performer | Gloria Crystal, John Keno |
-| "Those Sons O' Fun" Performer | Al Ganz, Bill Moran, Bruce Evans, Eleanor Parr, Gene Winchester, John Howes, Martha Rawlins, Paul Walton |
+| "Some More Fun In One" Performer | Gloria Crystal |
+| "Some More Fun In One" Performer | John Keno |
+| "Those Sons O' Fun" Performer | Bill Moran |
+| "Those Sons O' Fun" Performer | Bruce Evans |
+| "Those Sons O' Fun" Performer | Al Ganz |
+| "Those Sons O' Fun" Performer | Eleanor Parr |
+| "Those Sons O' Fun" Performer | Gene Winchester |
+| "Those Sons O' Fun" Performer | John Howes |
+| "Those Sons O' Fun" Performer | Martha Rawlins |
+| "Those Sons O' Fun" Performer | Paul Walton |
 | "Those Umbrella Men" Performer | Joe Besser |
-| Biltmorette | Beverly Sweet, Edna Isenburg, Joan Baker |
+| Biltmorette | Beverly Sweet |
+| Biltmorette | Edna Isenburg |
+| Biltmorette | Joan Baker |
 | Black Mike | Milton Charleston |
 | Couple | Diane Sinclair |
 | Divorcee | Shannon Dean |
-| Ensemble | Albert Ruiz, Amelia Gentry, Barbara Hull, Carl Trees, Carol Murphy, Eileen Shirley, Georgia Francis, Gloria Koster, Henning Irgens, Jack McClendon, Joan Martin, Kay Lazell, Margaret Gairaud, Olive Nicholson, Peter Nielson, Phil Clavadetscher, Ronda Dale, Tony Barrett, Trudy Burke, Virginia McCurdy, William Hawley, Winifred Seeley |
+| Ensemble | Tony Barrett |
+| Ensemble | Trudy Burke |
+| Ensemble | Virginia McCurdy |
+| Ensemble | William Hawley |
+| Ensemble | Winifred Seeley |
+| Ensemble | Carl Trees |
+| Ensemble | Carol Murphy |
+| Ensemble | Albert Ruiz |
+| Ensemble | Eileen Shirley |
+| Ensemble | Georgia Francis |
+| Ensemble | Gloria Koster |
+| Ensemble | Amelia Gentry |
+| Ensemble | Henning Irgens |
+| Ensemble | Jack McClendon |
+| Ensemble | Joan Martin |
+| Ensemble | Kay Lazell |
+| Ensemble | Margaret Gairaud |
+| Ensemble | Barbara Hull |
+| Ensemble | Olive Nicholson |
+| Ensemble | Peter Nielson |
+| Ensemble | Phil Clavadetscher |
+| Ensemble | Ronda Dale |
 | Gentleman Jim | Ole Olsen |
 | Head Usher | Frank Libuse |
 | Lena | Catherine Johnson |
@@ -62,7 +731,15 @@ sources:
 | Paw | Don Gautier |
 | Pitchman | Al Meyers |
 | Poopdeck | Chic Johnson |
-| Principal | Ben Beri, Carmen Miranda, Carter  Bowie, Ella Logan, Ivan Kirov, Parker  Porthole, Stanley Ross, Vilma Josey, Watson  O'Rourke |
+| Principal | Stanley Ross |
+| Principal | Vilma Josey |
+| Principal | Watson  O'Rourke |
+| Principal | Carmen Miranda |
+| Principal | Carter  Bowie |
+| Principal | Ella Logan |
+| Principal | Ivan Kirov |
+| Principal | Parker  Porthole |
+| Principal | Ben Beri |
 | Prospector | Moran  Wiser |
 | Scrubladies | Don Tompkins |
 | Sergeant | James Little |
@@ -70,7 +747,11 @@ sources:
 | The Daffy Auctioneer | Lionel Kaye |
 | Valet | Ernie D'Amato |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -111,6 +792,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Donald Irving Green |
 | stage manager | Milton Stern |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -122,17 +807,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Harry Kaufman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Sons o' Fun](https://en.wikipedia.org/wiki/Sons_o%27_Fun) (CC BY-SA).

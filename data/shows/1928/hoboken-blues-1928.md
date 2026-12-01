@@ -1,25 +1,240 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317523"
 title: "Hoboken Blues"
 slug: "hoboken-blues-1928"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1928-02-17"
-closing_date: null
-preview_date: null
-performances: 35
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "New Playwrights Theatre"
-  city: "New York"
-  id: "7186"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-02-17"
+  closing: null
+counts:
+  previews: null
+  performances: 35
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "New Playwrights Theatre"
+      city: "New York"
+      start: "1928-02-17"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Harlemites"
+      performer: "Albert Gilman"
+      person_id: "2090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Edith Frisbee"
+      person_id: "27068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Pickens"
+      performer: "George Bratt"
+      person_id: "38417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Rosewater"
+      performer: "George N Price"
+      person_id: "39172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Jazz Dancer"
+      performer: "Harold Boardley"
+      person_id: "43219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally Pickens"
+      performer: "Hazel Mason"
+      person_id: "44784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Butler"
+      performer: "Herbert T Bergman"
+      person_id: "46738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harlemites"
+      performer: "Isobel Jones"
+      person_id: "49046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Dancer"
+      performer: "Jack Robinson"
+      person_id: "50608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amelia Wineglass"
+      performer: "Jane Barry"
+      person_id: "52473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chill McGregor"
+      performer: "Lawrence Bolton"
+      person_id: "65253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Granny Pickens"
+      performer: "Mary Doerr"
+      person_id: "75705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lil Joe"
+      performer: "Mona Lewis"
+      person_id: "81607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jo"
+      performer: "Montague Ash"
+      person_id: "81726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hoboken Policemen"
+      performer: "Murray Franklin"
+      person_id: "83033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "Paul Morton"
+      person_id: "87856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike"
+      performer: "Philip Epstein"
+      person_id: "89711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bum"
+      performer: "Ross Matthews"
+      person_id: "96407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Honey Lou"
+      performer: "Sheba Strunsky"
+      person_id: "99605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hoboken Policemen"
+      performer: "Thomas Kilmartin"
+      person_id: "104587"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Edward Massey"
+      person_id: "28119"
+  producers:
+    - role: "producer"
+      name: "New Playwrights Theatre"
+      person_id: "84485"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Hoboken Blues
@@ -34,8 +249,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 35 |
-| Theatre | New Playwrights Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | New Playwrights Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,8 +269,10 @@ sources:
 | Chill McGregor | Lawrence Bolton |
 | Doctor | Paul Morton |
 | Granny Pickens | Mary Doerr |
-| Harlemites | Albert Gilman, Isobel Jones |
-| Hoboken Policemen | Murray Franklin, Thomas Kilmartin |
+| Harlemites | Albert Gilman |
+| Harlemites | Isobel Jones |
+| Hoboken Policemen | Thomas Kilmartin |
+| Hoboken Policemen | Murray Franklin |
 | Honey Lou | Sheba Strunsky |
 | Jo | Montague Ash |
 | Lil Joe | Mona Lewis |
@@ -60,7 +283,15 @@ sources:
 | Sally Pickens | Hazel Mason |
 | Sam Pickens | George Bratt |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -68,11 +299,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Edward Massey |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | New Playwrights Theatre |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -80,19 +323,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | bookwriter | Michael Gold |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

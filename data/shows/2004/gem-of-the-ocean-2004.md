@@ -1,30 +1,303 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11458"
 title: "Gem of the Ocean"
 slug: "gem-of-the-ocean-2004"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2004-12-06"
-closing_date: "2005-02-06"
-preview_date: null
-performances: 72
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Walter Kerr Theatre"
-  city: "New York"
-  id: "5537"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2004-12-06"
+  closing: "2005-02-06"
+counts:
+  previews: null
+  performances: 72
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Walter Kerr Theatre"
+      city: "New York"
+      start: "2004-12-06"
+      end: "2005-02-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Solly Two Kings"
+      performer: "Anthony Chisholm"
+      person_id: "6146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen Barlow"
+      performer: "Billy Eugene Jones"
+      person_id: "11507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Ester"
+      performer: "Ebony Jo Ann"
+      person_id: "26511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eli"
+      performer: "\"iv\" Eugene Lee"
+      person_id: "32382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Black Mary"
+      performer: "Heather Alicia Simms"
+      person_id: "44844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen Barlow"
+      performer: "John Earl Jelks"
+      person_id: "57362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Black Mary"
+      performer: "Lisa Gay Hamilton"
+      person_id: "67985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Ester"
+      performer: "Phylicia Rashad"
+      person_id: "89991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rutherford Selig"
+      performer: "Raynor Scheine"
+      person_id: "91833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solly Two Kings"
+      performer: "Ron Cephas Jones"
+      person_id: "95605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caesar"
+      performer: "Ruben Santiago Hudson"
+      person_id: "96701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rutherford Selig"
+      performer: "Tuck Mulligan"
+      person_id: "106292"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant director"
+      name: "Derrick Sanders"
+      person_id: "23159"
+    - department: "direction"
+      role: "fight director"
+      name: "J Allen Suddeth"
+      person_id: "49245"
+    - department: "direction"
+      role: "director"
+      name: "Kenny Leon"
+      person_id: "63500"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Asaki Oda"
+      person_id: "7452"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Carolyn Wong"
+      person_id: "15072"
+    - department: "design"
+      role: "costume designer"
+      name: "Constanza Romero"
+      person_id: "19637"
+    - department: "design"
+      role: "sound designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "associate sound designer"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "lighting designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+  producers:
+    - role: "producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "associate producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
+  crew:
+    - role: "production stage manager"
+      name: "Narda Alcorn"
+      person_id: "83699"
+    - role: "stage manager"
+      name: "Neveen Mahmoud"
+      person_id: "84467"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2004-11-28"
+  last_week: "2005-02-06"
+  weeks: 11
+  total_gross: 2577530
+  total_attendance: 54245
+  total_performances: 72
+  average_ticket: 47.52
+  average_capacity_pct: 66.4
+  best_week: "2005-01-02"
+  best_week_gross: 311520
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2004-11-28"
+      gross: 194516
+      attendance: 4113
+      capacity_pct: 62.57
+      performances: 0
+    - week: "2004-12-05"
+      gross: 220138
+      attendance: 4977
+      capacity_pct: 66.25
+      performances: 0
+    - week: "2004-12-12"
+      gross: 229804
+      attendance: 4804
+      capacity_pct: 63.95
+      performances: 8
+    - week: "2004-12-19"
+      gross: 225471
+      attendance: 4702
+      capacity_pct: 62.59
+      performances: 8
+    - week: "2004-12-26"
+      gross: 205342
+      attendance: 4125
+      capacity_pct: 54.91
+      performances: 8
+    - week: "2005-01-02"
+      gross: 311520
+      attendance: 5845
+      capacity_pct: 77.81
+      performances: 8
+    - week: "2005-01-09"
+      gross: 253924
+      attendance: 5350
+      capacity_pct: 71.22
+      performances: 8
+    - week: "2005-01-16"
+      gross: 232617
+      attendance: 4838
+      capacity_pct: 64.4
+      performances: 8
+    - week: "2005-01-23"
+      gross: 185270
+      attendance: 4068
+      capacity_pct: 54.15
+      performances: 8
+    - week: "2005-01-30"
+      gross: 223547
+      attendance: 5146
+      capacity_pct: 68.5
+      performances: 8
+    - week: "2005-02-06"
+      gross: 295381
+      attendance: 6277
+      capacity_pct: 83.56
+      performances: 8
+wikipedia:
+  title: "Gem of the Ocean"
+  url: "https://en.wikipedia.org/wiki/Gem_of_the_Ocean"
+  pageid: 5264448
+  match_score: 4
+  summary: "Gem of the Ocean (2003) is a play by American playwright August Wilson. Although the ninth play produced, chronologically it is the first installment of his decade-by-decade, ten-play chronicle, The Pittsburgh Cycle, dramatizing the African-American experience in the twentieth century. At the time, only the 1990s remained unrepresented by a play."
+  plot: "The play is set in 1904 at 1839 Wylie Avenue in Pittsburgh's Hill District. Aunt Ester, the drama's 285-year-old fiery matriarch, welcomes into her home Solly Two Kings, who was born into slavery and scouted for the Union Army, and Citizen Barlow, a young man from Alabama searching for a new life and in search of redemption. Aunt Ester is not too old to practice healing; she guides Barlow on a soaring, lyrical journey of spiritual awakening to the City of Bones."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Gem of the Ocean
 
 *Original play · opened 06 December 2004 at the Walter Kerr Theatre, New York*
+
+## Summary
+
+Gem of the Ocean (2003) is a play by American playwright August Wilson. Although the ninth play produced, chronologically it is the first installment of his decade-by-decade, ten-play chronicle, The Pittsburgh Cycle, dramatizing the African-American experience in the twentieth century. At the time, only the 1990s remained unrepresented by a play.
 
 ## Run
 
@@ -34,22 +307,41 @@ sources:
 | Previewed from | — |
 | Closed | 2005-02-06 |
 | Performances | 72 |
-| Theatre | Walter Kerr Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Walter Kerr Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Aunt Ester | Ebony Jo Ann, Phylicia Rashad |
-| Black Mary | Heather Alicia Simms, Lisa Gay Hamilton |
+| Aunt Ester | Ebony Jo Ann |
+| Aunt Ester | Phylicia Rashad |
+| Black Mary | Heather Alicia Simms |
+| Black Mary | Lisa Gay Hamilton |
 | Caesar | Ruben Santiago Hudson |
-| Citizen Barlow | Billy Eugene Jones, John Earl Jelks |
+| Citizen Barlow | Billy Eugene Jones |
+| Citizen Barlow | John Earl Jelks |
 | Eli | "iv" Eugene Lee |
-| Rutherford Selig | Raynor Scheine, Tuck Mulligan |
-| Solly Two Kings | Anthony Chisholm, Ron Cephas Jones |
+| Rutherford Selig | Tuck Mulligan |
+| Rutherford Selig | Raynor Scheine |
+| Solly Two Kings | Anthony Chisholm |
+| Solly Two Kings | Ron Cephas Jones |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -94,6 +386,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Narda Alcorn |
 | stage manager | Neveen Mahmoud |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -104,17 +400,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | T Charles Erickson |
 | production supervisor | Gene O'Donovan |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 2004-11-28 |
+| Last report | 2005-02-06 |
+| Total gross | $2,577,530 |
+| Paid attendance | 54,245 |
+| Reported performances | 72 |
+| Average ticket | $47.52 |
+| Average capacity | 66.4% |
+| Best week | 2005-01-02 · $311,520 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is set in 1904 at 1839 Wylie Avenue in Pittsburgh's Hill District. Aunt Ester, the drama's 285-year-old fiery matriarch, welcomes into her home Solly Two Kings, who was born into slavery and scouted for the Union Army, and Citizen Barlow, a young man from Alabama searching for a new life and in search of redemption. Aunt Ester is not too old to practice healing; she guides Barlow on a soaring, lyrical journey of spiritual awakening to the City of Bones.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Gem of the Ocean](https://en.wikipedia.org/wiki/Gem_of_the_Ocean) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

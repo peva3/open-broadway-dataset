@@ -1,30 +1,250 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321739"
 title: "The River Niger"
 slug: "the-river-niger-1973"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1973-03-27"
-closing_date: "1973-11-24"
-preview_date: null
-performances: 162
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1973-03-27"
+  closing: "1973-11-24"
+counts:
+  previews: null
+  performances: 162
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "1973-03-27"
+      end: "1973-11-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Arthur French"
+      person_id: "7004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Barbara Clarke"
+      person_id: "8177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skeeter"
+      performer: "Charles Weldon"
+      person_id: "17137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al"
+      performer: "Dean Irby"
+      person_id: "22573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny Williams"
+      performer: "Douglas Turner Ward"
+      person_id: "25756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandma Wilhelmina Brown"
+      performer: "Frances Foster"
+      person_id: "34630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Dudley Stanton"
+      performer: "\"I\" Graham Brown"
+      person_id: "41766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Vanderguild"
+      performer: "Horace Whitaker"
+      person_id: "47309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bass Player"
+      performer: "Jothan Callins"
+      person_id: "60425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chips"
+      performer: "Lennal Wainwright"
+      person_id: "65967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeff Williams"
+      performer: "Les Roberts"
+      person_id: "66608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Louise Heath"
+      person_id: "69476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mo"
+      performer: "Neville Richen"
+      person_id: "84478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mattie Williams"
+      performer: "Roxie Roker"
+      person_id: "96471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gail"
+      performer: "Saundra McClain"
+      person_id: "98879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Taurean Blacque"
+      person_id: "103127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice of Lt. Staples"
+      performer: "Wyatt Davis"
+      person_id: "112142"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Dorothy Dinroe"
+      person_id: "25022"
+    - department: "direction"
+      role: "director"
+      name: "Douglas Turner Ward"
+      person_id: "25756"
+    - department: "design"
+      role: "costume designer"
+      name: "Edna Watson"
+      person_id: "27578"
+    - department: "design"
+      role: "scenic designer"
+      name: "Gary James Wheeler"
+      person_id: "37718"
+    - department: "design"
+      role: "lighting designer"
+      name: "Shirley Prendergast"
+      person_id: "99946"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "Garland Lee Thompson"
+      person_id: "37613"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The River Niger"
+  url: "https://en.wikipedia.org/wiki/The_River_Niger"
+  pageid: 12559264
+  match_score: 9
+  summary: "The River Niger is a play by Joseph A. Walker, first performed by New York City's Negro Ensemble Company off-Broadway in 1972. The production made its Broadway debut with a transfer to the Brooks Atkinson Theatre on March 27, 1973, for a run of 162 performances. \nCritically acclaimed, The River Niger won the Tony Award for Best Play in 1974, and was adapted into a film starring James Earl Jones and Cicely Tyson in 1976."
+  plot: null
+  awards_text: "Awards\n\n1973 Drama Desk Award for Most Promising Playwright – Joseph A. Walker\n1973 Obie Award for Best American Play\n1974 Tony Award for Best Play\nNominations\n\n1974 Tony Award for Best Featured Actor in a Play – Douglas Turner Ward\n1974 Tony Award for Best Featured Actress in a Play – Roxie Roker"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The River Niger
 
 *Original play · opened 27 March 1973 at the Brooks Atkinson Theatre, New York*
+
+## Summary
+
+The River Niger is a play by Joseph A. Walker, first performed by New York City's Negro Ensemble Company off-Broadway in 1972. The production made its Broadway debut with a transfer to the Brooks Atkinson Theatre on March 27, 1973, for a run of 162 performances. 
+Critically acclaimed, The River Niger won the Tony Award for Best Play in 1974, and was adapted into a film starring James Earl Jones and Cicely Tyson in 1976.
 
 ## Run
 
@@ -34,8 +254,14 @@ sources:
 | Previewed from | — |
 | Closed | 1973-11-24 |
 | Performances | 162 |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,11 +278,18 @@ sources:
 | Johnny Williams | Douglas Turner Ward |
 | Mattie Williams | Roxie Roker |
 | Mo | Neville Richen |
-| Performer | Arthur French, Barbara Clarke, Louise Heath, Taurean Blacque |
+| Performer | Taurean Blacque |
+| Performer | Louise Heath |
+| Performer | Arthur French |
+| Performer | Barbara Clarke |
 | Skeeter | Charles Weldon |
 | Voice of Lt. Staples | Wyatt Davis |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -91,6 +324,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Garland Lee Thompson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,17 +335,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | costume supervisor | Edward Burbridge |
 | playwright | Joseph A Walker |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The River Niger](https://en.wikipedia.org/wiki/The_River_Niger) (CC BY-SA).

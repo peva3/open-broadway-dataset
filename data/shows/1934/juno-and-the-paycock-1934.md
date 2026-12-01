@@ -1,30 +1,202 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314584"
 title: "Juno and the Paycock"
 slug: "juno-and-the-paycock-1934"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1934-11-23"
-closing_date: null
-preview_date: null
-performances: 9
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1934-11-23"
+  closing: null
+counts:
+  previews: null
+  performances: 9
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1934-11-23"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mary Boyle"
+      performer: "Aideen O'Connor"
+      person_id: "1439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny Boyle"
+      performer: "Arthur Shields"
+      person_id: "7300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Jack Boyle"
+      performer: "Barry Fitzgerald"
+      person_id: "8532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Irregular Mobilizer"
+      performer: "Denis O'Dea"
+      person_id: "22946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juno Boyle"
+      performer: "Eileen Crowe"
+      person_id: "28736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joxer Daly"
+      performer: "FJ McCormick"
+      person_id: "33334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maisie Madigan"
+      performer: "Maureen Delany"
+      person_id: "77064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Tancred"
+      performer: "May Craig"
+      person_id: "77600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Bentham"
+      performer: "Michael J Dolan"
+      person_id: "78788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry Devine"
+      performer: "PJ Carolan"
+      person_id: "86509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Needle Nugent"
+      performer: "Udolphus Wright"
+      person_id: "106384"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative: []
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1988-06-19"
+  last_week: "1988-07-03"
+  weeks: 3
+  total_gross: 312358
+  total_attendance: 11723
+  total_performances: 12
+  average_ticket: 26.64
+  average_capacity_pct: 78.2
+  best_week: "1988-07-03"
+  best_week_gross: 158892
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1988-06-19"
+      gross: 47393
+      attendance: 2027
+      capacity_pct: 50.36
+      performances: 0
+    - week: "1988-06-26"
+      gross: 106073
+      attendance: 4126
+      capacity_pct: 85.42
+      performances: 5
+    - week: "1988-07-03"
+      gross: 158892
+      attendance: 5570
+      capacity_pct: 98.85
+      performances: 7
+wikipedia:
+  title: "Juno and the Paycock"
+  url: "https://en.wikipedia.org/wiki/Juno_and_the_Paycock"
+  pageid: 1624212
+  match_score: 4
+  summary: "Juno and the Paycock is a play by Seán O'Casey. Highly regarded and often performed in Ireland, it was first staged at the Abbey Theatre in Dublin in 1924. It is set in the working-class tenements of Dublin in the early 1920s, during the Irish Civil War period. The word paycock is a colloquial Irish pronunciation of \"peacock\", which is what Juno accuses her husband of being.\nIt is the second of his \"Dublin Trilogy\" – the other two plays being The Shadow of a Gunman (1923) and The Plough and the Stars (1926)."
+  plot: "Juno and the Paycock takes place in the tenements of Dublin in 1922, just after the outbreak of the Irish Civil War, and revolves around the misfortunes of the dysfunctional Boyle family. The father, \"Captain\" Jack (so called because of his propensity for telling greatly exaggerated stories of his short career as a merchant seaman), is a loafer who claims to be unable to work because of pains in his legs, which mysteriously appear whenever someone mentions work. Despite his family's poverty, Jack spends  all his time and money at the pub with Joxer Daly, his ne'er-do-well \"butty,\" instead of looking for a job. The mother, Juno (so called because all of the important events in her life took place in June), is the only member of the family currently working, as daughter Mary is on strike and son Johnny is disabled, having lost his arm in the War of Independence. Mary feels guilty about dumping her boyfriend and fellow striker, Jerry Devine, who feels more strongly for her than she does for him. Meanwhile, Johnny agonises over his betrayal of his friend Robbie Tancred, a neighbour and former comrade in the IRA, who was subsequently murdered by Free State supporters; Johnny is terrified that the IRA will execute him as punishment for being an informant. Near the end of the act, one of Jack's relatives dies, and a schoolteacher, Charles Bentham, brings news that the Boyles have come into a large inheritance; Bentham notes aloud that the will names \"John Boyle, [my] first cousin, of Dublin\" as one of the beneficiaries. Overjoyed with the news, Jack vows to Juno to end his friendship with Joxer and change his ways.\n\nA mere two days after receiving Mr Bentham's news, Jack has already begun flaunting his newfound wealth by purchasing a new suit, new furniture, a gramophone, and other luxuries on credit, in anticipation of receiving the inheritance. The Boyles throw a party and invite Bentham, who is courting Mary. Joxer is present, Jack having already forgotten his vow to break off contact with him, and Mrs Maisie Madigan, a neighbour to whom Jack owes money, shows up after having been invited in Act I.  During the party, Robbie Tancred's funeral procession passes the tenement, but the Boyles and their guests halt their carousing only when Tancred's grieving mother stops at their door. Juno goes out to offer support to Mrs Tancred, who delivers a monologue mourning the loss of her son and praying for an end to the war, but Jack selfishly ignores her suffering.\n\nTwo months later, Bentham abruptly ceases all contact with the family and abandons Mary, who, it is revealed, is secretly carrying his child out of wedlock. While Jack is sleeping, Juno takes Mary to the doctor. Soon after they leave, Needle Nugent, the local tailor, storms into the flat and repossesses Jack's suit. Then Mrs Madigan arrives, demanding repayment of the loan she gave Jack; when he refuses to pay, she takes the gramophone as recompense. Joxer (who was present for both incidents, and did nothing to help) needles Jack about rumours that the inheritance is not forthcoming; this soon devolves into an argument during which Joxer openly mocks Jack's fortune as fraudulent. While Johnny upbraids his father for embarrassing the family, Juno returns alone and delivers the news of Mary's pregnancy. As Juno pleads with Jack to use the leftover money from the inheritance to move the family to a different city, he angrily reveals that they will receive nothing due to an error Bentham made while drafting the will (he failed to include the beneficiaries' names, referring to Jack only as \"[my] first cousin\"). As a result, numerous relations are claiming the inheritance, which is rapidly being eaten up by legal costs; to make matters worse, Bentham has apparently fled the country out of shame. Johnny berates his father for his shortsightedness and avarice. Unable to cope with the stress of the situation, Jack disowns Mary and retreats to the pub to drink with Joxer. Johnny …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Juno and the Paycock
 
 *Revival play · opened 23 November 1934 at the John Golden Theatre, New York*
+
+## Summary
+
+Juno and the Paycock is a play by Seán O'Casey. Highly regarded and often performed in Ireland, it was first staged at the Abbey Theatre in Dublin in 1924. It is set in the working-class tenements of Dublin in the early 1920s, during the Irish Civil War period. The word paycock is a colloquial Irish pronunciation of "peacock", which is what Juno accuses her husband of being.
+It is the second of his "Dublin Trilogy" – the other two plays being The Shadow of a Gunman (1923) and The Plough and the Stars (1926).
 
 ## Run
 
@@ -34,8 +206,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 9 |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +231,23 @@ sources:
 | Mrs. Tancred | May Craig |
 | Needle Nugent | Udolphus Wright |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -61,25 +255,67 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | presenter | Elbert A Wickes |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1988-06-19 |
+| Last report | 1988-07-03 |
+| Total gross | $312,358 |
+| Paid attendance | 11,723 |
+| Reported performances | 12 |
+| Average ticket | $26.64 |
+| Average capacity | 78.2% |
+| Best week | 1988-07-03 · $158,892 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Juno and the Paycock takes place in the tenements of Dublin in 1922, just after the outbreak of the Irish Civil War, and revolves around the misfortunes of the dysfunctional Boyle family. The father, "Captain" Jack (so called because of his propensity for telling greatly exaggerated stories of his short career as a merchant seaman), is a loafer who claims to be unable to work because of pains in his legs, which mysteriously appear whenever someone mentions work. Despite his family's poverty, Jack spends  all his time and money at the pub with Joxer Daly, his ne'er-do-well "butty," instead of looking for a job. The mother, Juno (so called because all of the important events in her life took place in June), is the only member of the family currently working, as daughter Mary is on strike and son Johnny is disabled, having lost his arm in the War of Independence. Mary feels guilty about dumping her boyfriend and fellow striker, Jerry Devine, who feels more strongly for her than she does for him. Meanwhile, Johnny agonises over his betrayal of his friend Robbie Tancred, a neighbour and former comrade in the IRA, who was subsequently murdered by Free State supporters; Johnny is terrified that the IRA will execute him as punishment for being an informant. Near the end of the act, one of Jack's relatives dies, and a schoolteacher, Charles Bentham, brings news that the Boyles have come into a large inheritance; Bentham notes aloud that the will names "John Boyle, [my] first cousin, of Dublin" as one of the beneficiaries. Overjoyed with the news, Jack vows to Juno to end his friendship with Joxer and change his ways.
+
+A mere two days after receiving Mr Bentham's news, Jack has already begun flaunting his newfound wealth by purchasing a new suit, new furniture, a gramophone, and other luxuries on credit, in anticipation of receiving the inheritance. The Boyles throw a party and invite Bentham, who is courting Mary. Joxer is present, Jack having already forgotten his vow to break off contact with him, and Mrs Maisie Madigan, a neighbour to whom Jack owes money, shows up after having been invited in Act I.  During the party, Robbie Tancred's funeral procession passes the tenement, but the Boyles and their guests halt their carousing only when Tancred's grieving mother stops at their door. Juno goes out to offer support to Mrs Tancred, who delivers a monologue mourning the loss of her son and praying for an end to the war, but Jack selfishly ignores her suffering.
+
+Two months later, Bentham abruptly ceases all contact with the family and abandons Mary, who, it is revealed, is secretly carrying his child out of wedlock. While Jack is sleeping, Juno takes Mary to the doctor. Soon after they leave, Needle Nugent, the local tailor, storms into the flat and repossesses Jack's suit. Then Mrs Madigan arrives, demanding repayment of the loan she gave Jack; when he refuses to pay, she takes the gramophone as recompense. Joxer (who was present for both incidents, and did nothing to help) needles Jack about rumours that the inheritance is not forthcoming; this soon devolves into an argument during which Joxer openly mocks Jack's fortune as fraudulent. While Johnny upbraids his father for embarrassing the family, Juno returns alone and delivers the news of Mary's pregnancy. As Juno pleads with Jack to use the leftover money from the inheritance to move the family to a different city, he angrily reveals that they will receive nothing due to an error Bentham made while drafting the will (he failed to include the beneficiaries' names, referring to Jack only as "[my] first cousin"). As a result, numerous relations are claiming the inheritance, which is rapidly being eaten up by legal costs; to make matters worse, Bentham has apparently fled the country out of shame. Johnny berates his father for his shortsightedness and avarice. Unable to cope with the stress of the situation, Jack disowns Mary and retreats to the pub to drink with Joxer. Johnny …
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Juno and the Paycock](https://en.wikipedia.org/wiki/Juno_and_the_Paycock) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

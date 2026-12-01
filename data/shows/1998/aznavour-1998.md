@@ -1,25 +1,132 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3327"
 title: "Aznavour"
 slug: "aznavour-1998"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1998-10-21"
-closing_date: "1998-11-15"
-preview_date: null
-performances: 23
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Marquis Theatre"
-  city: "New York"
-  id: "7040"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1998-10-21"
+  closing: "1998-11-15"
+counts:
+  previews: null
+  performances: 23
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Marquis Theatre"
+      city: "New York"
+      start: "1998-10-21"
+      end: "1998-11-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Charles Aznavour"
+      person_id: "15919"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Russell Kassoff"
+      person_id: "96969"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Lévon Sayan"
+      person_id: "70544"
+    - role: "producer"
+      name: "Inc. Sfx Entertainment"
+      person_id: "97724"
+  crew:
+    - role: "production manager"
+      name: "Michel Quesnel"
+      person_id: "79360"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1998-10-25"
+  last_week: "1998-11-15"
+  weeks: 4
+  total_gross: 1331285
+  total_attendance: 24766
+  total_performances: 23
+  average_ticket: 53.75
+  average_capacity_pct: 64.9
+  best_week: "1998-11-01"
+  best_week_gross: 360106
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1998-10-25"
+      gross: 323538
+      attendance: 7050
+      capacity_pct: 73.9
+      performances: 5
+    - week: "1998-11-01"
+      gross: 360106
+      attendance: 5787
+      capacity_pct: 60.66
+      performances: 6
+    - week: "1998-11-08"
+      gross: 290084
+      attendance: 5308
+      capacity_pct: 55.64
+      performances: 6
+    - week: "1998-11-15"
+      gross: 357557
+      attendance: 6621
+      capacity_pct: 69.4
+      performances: 6
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Aznavour
@@ -34,8 +141,14 @@ sources:
 | Previewed from | — |
 | Closed | 1998-11-15 |
 | Performances | 23 |
-| Theatre | Marquis Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Marquis Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,13 +156,25 @@ sources:
 | --- | --- |
 | Performer | Charles Aznavour |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
 | musical director | Russell Kassoff |
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -67,6 +192,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production manager | Michel Quesnel |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -74,17 +203,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Ellis Island Entertainment |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 4 |
+| First report | 1998-10-25 |
+| Last report | 1998-11-15 |
+| Total gross | $1,331,285 |
+| Paid attendance | 24,766 |
+| Reported performances | 23 |
+| Average ticket | $53.75 |
+| Average capacity | 64.9% |
+| Best week | 1998-11-01 · $360,106 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

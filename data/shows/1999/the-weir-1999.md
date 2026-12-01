@@ -1,30 +1,361 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311873"
 title: "The Weir"
 slug: "the-weir-1999"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1999-04-01"
-closing_date: "1999-11-28"
-preview_date: null
-performances: 277
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Walter Kerr Theatre"
-  city: "New York"
-  id: "5537"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1999-04-01"
+  closing: "1999-11-28"
+counts:
+  previews: null
+  performances: 277
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Walter Kerr Theatre"
+      city: "New York"
+      start: "1999-04-01"
+      end: "1999-11-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Brendan"
+      performer: "Brendan Coyle"
+      person_id: "12736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Finbar"
+      performer: "Dermot Crowley"
+      person_id: "23145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valerie"
+      performer: "Fiana Toibin"
+      person_id: "33740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Finbar"
+      performer: "Gerald Doyle"
+      person_id: "39863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack"
+      performer: "Jim Norton"
+      person_id: "55529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim"
+      performer: "Kieran Ahern"
+      person_id: "63757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valerie"
+      performer: "Michelle Fairley"
+      person_id: "79420"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Ian Rickson"
+      person_id: "47954"
+    - department: "design"
+      role: "sound designer"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "lighting designer"
+      name: "Paule Constable"
+      person_id: "88198"
+    - department: "design"
+      role: "costume designer"
+      name: "Rae Smith"
+      person_id: "90933"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate producer"
+      name: "James D Stern"
+      person_id: "51385"
+    - role: "producer"
+      name: "Thomas Viertel"
+      person_id: "104792"
+  crew:
+    - role: "production stage manager"
+      name: "Brian Meister"
+      person_id: "12913"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1999-03-28"
+  last_week: "1999-11-28"
+  weeks: 36
+  total_gross: 6874875
+  total_attendance: 179837
+  total_performances: 277
+  average_ticket: 38.23
+  average_capacity_pct: 66.2
+  best_week: "1999-04-11"
+  best_week_gross: 273565
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1999-03-28"
+      gross: 173926
+      attendance: 5048
+      capacity_pct: 76.15
+      performances: 0
+    - week: "1999-04-04"
+      gross: 168466
+      attendance: 4013
+      capacity_pct: 52.97
+      performances: 5
+    - week: "1999-04-11"
+      gross: 273565
+      attendance: 6963
+      capacity_pct: 91.91
+      performances: 8
+    - week: "1999-04-18"
+      gross: 271672
+      attendance: 6870
+      capacity_pct: 90.68
+      performances: 8
+    - week: "1999-04-25"
+      gross: 263279
+      attendance: 6646
+      capacity_pct: 87.72
+      performances: 8
+    - week: "1999-05-02"
+      gross: 252145
+      attendance: 6428
+      capacity_pct: 84.85
+      performances: 8
+    - week: "1999-05-09"
+      gross: 240447
+      attendance: 6193
+      capacity_pct: 81.74
+      performances: 8
+    - week: "1999-05-16"
+      gross: 260112
+      attendance: 6130
+      capacity_pct: 80.91
+      performances: 8
+    - week: "1999-05-23"
+      gross: 255877
+      attendance: 5566
+      capacity_pct: 73.47
+      performances: 8
+    - week: "1999-05-30"
+      gross: 218725
+      attendance: 5133
+      capacity_pct: 67.75
+      performances: 8
+    - week: "1999-06-06"
+      gross: 204035
+      attendance: 5065
+      capacity_pct: 66.86
+      performances: 8
+    - week: "1999-06-13"
+      gross: 217348
+      attendance: 5425
+      capacity_pct: 71.61
+      performances: 8
+    - week: "1999-06-20"
+      gross: 211793
+      attendance: 5486
+      capacity_pct: 72.41
+      performances: 8
+    - week: "1999-06-27"
+      gross: 231346
+      attendance: 6227
+      capacity_pct: 82.19
+      performances: 8
+    - week: "1999-07-04"
+      gross: 206516
+      attendance: 5997
+      capacity_pct: 79.16
+      performances: 8
+    - week: "1999-07-11"
+      gross: 204766
+      attendance: 5630
+      capacity_pct: 74.31
+      performances: 8
+    - week: "1999-07-18"
+      gross: 181080
+      attendance: 5270
+      capacity_pct: 69.56
+      performances: 8
+    - week: "1999-07-25"
+      gross: 178566
+      attendance: 5268
+      capacity_pct: 69.54
+      performances: 8
+    - week: "1999-08-01"
+      gross: 144509
+      attendance: 4069
+      capacity_pct: 53.71
+      performances: 8
+    - week: "1999-08-08"
+      gross: 155606
+      attendance: 4381
+      capacity_pct: 57.83
+      performances: 8
+    - week: "1999-08-15"
+      gross: 164598
+      attendance: 4670
+      capacity_pct: 61.64
+      performances: 8
+    - week: "1999-08-22"
+      gross: 167187
+      attendance: 4555
+      capacity_pct: 60.12
+      performances: 8
+    - week: "1999-08-29"
+      gross: 168268
+      attendance: 4930
+      capacity_pct: 65.07
+      performances: 8
+    - week: "1999-09-05"
+      gross: 181367
+      attendance: 5264
+      capacity_pct: 69.48
+      performances: 8
+    - week: "1999-09-12"
+      gross: 120605
+      attendance: 3450
+      capacity_pct: 45.54
+      performances: 8
+    - week: "1999-09-19"
+      gross: 126719
+      attendance: 3435
+      capacity_pct: 45.34
+      performances: 8
+    - week: "1999-09-26"
+      gross: 144746
+      attendance: 3860
+      capacity_pct: 50.95
+      performances: 8
+    - week: "1999-10-03"
+      gross: 128792
+      attendance: 3674
+      capacity_pct: 48.5
+      performances: 8
+    - week: "1999-10-10"
+      gross: 168203
+      attendance: 4624
+      capacity_pct: 61.03
+      performances: 8
+    - week: "1999-10-17"
+      gross: 173378
+      attendance: 4799
+      capacity_pct: 63.34
+      performances: 8
+    - week: "1999-10-24"
+      gross: 168052
+      attendance: 4377
+      capacity_pct: 57.77
+      performances: 8
+    - week: "1999-10-31"
+      gross: 126698
+      attendance: 3214
+      capacity_pct: 42.42
+      performances: 8
+    - week: "1999-11-07"
+      gross: 146738
+      attendance: 3619
+      capacity_pct: 47.77
+      performances: 8
+    - week: "1999-11-14"
+      gross: 194650
+      attendance: 4733
+      capacity_pct: 62.47
+      performances: 8
+    - week: "1999-11-21"
+      gross: 176466
+      attendance: 4244
+      capacity_pct: 56.02
+      performances: 8
+    - week: "1999-11-28"
+      gross: 204629
+      attendance: 4581
+      capacity_pct: 60.47
+      performances: 8
+wikipedia:
+  title: "The Weir"
+  url: "https://en.wikipedia.org/wiki/The_Weir"
+  pageid: 11266125
+  match_score: 9
+  summary: "The Weir is a play written by Conor McPherson in 1997. It was first produced at The Royal Court Theatre Upstairs in London, England, on 4 July 1997. It opened on Broadway at the Walter Kerr Theatre on 1 April 1999. As well as several other locations in the UK and the U.S., the play has been performed in Ireland, Germany, the Czech Republic, Slovenia, Australia and Canada."
+  plot: "The play opens in a County Leitrim pub with Brendan, the publican, and Jack, a car mechanic and garage owner. These two begin to discuss their respective days and are soon joined by Jim. The three then discuss Valerie, a pretty young woman from Dublin who has just rented an old house in the area.\nFinbar, a businessman, arrives with Valerie, and the play revolves around reminiscences and banter. After a few drinks, the group begin telling stories with a supernatural slant, related to their own experience or those of others in the area, and which arise out of the popular preoccupations of  Irish folklore: ghosts, fairies and mysterious happenings.\nAfter each man (except Brendan) has told a story, Valerie tells her own: the reason why she has left Dublin. Valerie's story is melancholy and undoubtedly true, with a ghostly twist which echoes the earlier tales, and shocks the men who become softer, kinder, and more real. There is the hint that the story may lead to salvation and, eventually, a happy ending for two of the characters. Finbar and Jim leave, and in the last part of the play, Jack's final monologue is a story of personal loss which, he comments, is at least not a ghostly tale but in some ways is nonetheless about a haunting.\nThe building of a hydroelectric dam, or weir, on a local waterway many years before is mentioned early in the conversation."
+  awards_text: "1999 Laurence Olivier Award for Best New Play"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Weir
 
 *Original play · opened 01 April 1999 at the Walter Kerr Theatre, New York*
+
+## Summary
+
+The Weir is a play written by Conor McPherson in 1997. It was first produced at The Royal Court Theatre Upstairs in London, England, on 4 July 1997. It opened on Broadway at the Walter Kerr Theatre on 1 April 1999. As well as several other locations in the UK and the U.S., the play has been performed in Ireland, Germany, the Czech Republic, Slovenia, Australia and Canada.
 
 ## Run
 
@@ -34,20 +365,36 @@ sources:
 | Previewed from | — |
 | Closed | 1999-11-28 |
 | Performances | 277 |
-| Theatre | Walter Kerr Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Walter Kerr Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Brendan | Brendan Coyle |
-| Finbar | Dermot Crowley, Gerald Doyle |
+| Finbar | Dermot Crowley |
+| Finbar | Gerald Doyle |
 | Jack | Jim Norton |
 | Jim | Kieran Ahern |
-| Valerie | Fiana Toibin, Michelle Fairley |
+| Valerie | Fiana Toibin |
+| Valerie | Michelle Fairley |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -82,6 +429,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Brian Meister |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -90,17 +441,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | promotions | Seth L Schapiro |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 36 |
+| First report | 1999-03-28 |
+| Last report | 1999-11-28 |
+| Total gross | $6,874,875 |
+| Paid attendance | 179,837 |
+| Reported performances | 277 |
+| Average ticket | $38.23 |
+| Average capacity | 66.2% |
+| Best week | 1999-04-11 · $273,565 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play opens in a County Leitrim pub with Brendan, the publican, and Jack, a car mechanic and garage owner. These two begin to discuss their respective days and are soon joined by Jim. The three then discuss Valerie, a pretty young woman from Dublin who has just rented an old house in the area.
+Finbar, a businessman, arrives with Valerie, and the play revolves around reminiscences and banter. After a few drinks, the group begin telling stories with a supernatural slant, related to their own experience or those of others in the area, and which arise out of the popular preoccupations of  Irish folklore: ghosts, fairies and mysterious happenings.
+After each man (except Brendan) has told a story, Valerie tells her own: the reason why she has left Dublin. Valerie's story is melancholy and undoubtedly true, with a ghostly twist which echoes the earlier tales, and shocks the men who become softer, kinder, and more real. There is the hint that the story may lead to salvation and, eventually, a happy ending for two of the characters. Finbar and Jim leave, and in the last part of the play, Jack's final monologue is a story of personal loss which, he comments, is at least not a ghostly tale but in some ways is nonetheless about a haunting.
+The building of a hydroelectric dam, or weir, on a local waterway many years before is mentioned early in the conversation.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Weir](https://en.wikipedia.org/wiki/The_Weir) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

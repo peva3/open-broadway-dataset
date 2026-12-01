@@ -1,30 +1,171 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323658"
 title: "The Flying Karamazov Brothers"
 slug: "the-flying-karamazov-brothers-1983"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1983-05-10"
-closing_date: "1983-06-12"
-preview_date: null
-performances: 47
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ritz Theatre"
-  city: "New York"
-  id: "7057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1983-05-10"
+  closing: "1983-06-12"
+counts:
+  previews: null
+  performances: 47
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ritz Theatre"
+      city: "New York"
+      start: "1983-05-10"
+      end: "1983-06-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performing Cat"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivan"
+      performer: "Howard Jay Patterson"
+      person_id: "47443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dmitri"
+      performer: "Paul David Magid"
+      person_id: "87539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alyosha"
+      performer: "Randy Nelson"
+      person_id: "91385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Smerdyakov"
+      performer: "Sam Williams"
+      person_id: "98233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fyodor"
+      performer: "Timothy Daniel Furst"
+      person_id: "105046"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "lighting designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "costume designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "sound designer"
+      name: "Robert Kerzman"
+      person_id: "94346"
+  producers:
+    - role: "associate producer"
+      name: "Harold Thau"
+      person_id: "43450"
+    - role: "producer"
+      name: "Mace Neufeld"
+      person_id: "71179"
+  crew:
+    - role: "stage manager"
+      name: "Amy Richards"
+      person_id: "4423"
+    - role: "production stage manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Flying Karamazov Brothers"
+  url: "https://en.wikipedia.org/wiki/The_Flying_Karamazov_Brothers"
+  pageid: 2386812
+  match_score: 5
+  summary: "The Flying Karamazov Brothers (FKB) are a juggling and comedy troupe that has been performing since 1973. They learned their trade busking as street artists starting in Santa Cruz, California, eventually going on to perform nationally and internationally, including on Broadway stages.\nThe \"brothers\" took their act's name from the Fyodor Dostoevsky novel The Brothers Karamazov, drawing parallels between themselves and the novel's characters. Though they refer to themselves onstage as \"brothers\", none are actually blood relatives. The current troupe is led by co-founder Paul David Magid (Dmitri), who is its director and producer and sole remaining original member."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Flying Karamazov Brothers
 
 *Original production · opened 10 May 1983 at the Ritz Theatre, New York*
+
+## Summary
+
+The Flying Karamazov Brothers (FKB) are a juggling and comedy troupe that has been performing since 1973. They learned their trade busking as street artists starting in Santa Cruz, California, eventually going on to perform nationally and internationally, including on Broadway stages.
+The "brothers" took their act's name from the Fyodor Dostoevsky novel The Brothers Karamazov, drawing parallels between themselves and the novel's characters. Though they refer to themselves onstage as "brothers", none are actually blood relatives. The current troupe is led by co-founder Paul David Magid (Dmitri), who is its director and producer and sole remaining original member.
 
 ## Run
 
@@ -34,8 +175,14 @@ sources:
 | Previewed from | — |
 | Closed | 1983-06-12 |
 | Performances | 47 |
-| Theatre | Ritz Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ritz Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,7 +195,19 @@ sources:
 | Performing Cat | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Smerdyakov | Sam Williams |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -78,6 +237,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Phil Friedman |
 | stage manager | Amy Richards |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -89,17 +252,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | public relations consultant | Inc. Zarem |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Flying Karamazov Brothers](https://en.wikipedia.org/wiki/The_Flying_Karamazov_Brothers) (CC BY-SA).

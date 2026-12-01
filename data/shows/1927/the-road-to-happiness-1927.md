@@ -1,25 +1,215 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316530"
 title: "The Road to Happiness"
 slug: "the-road-to-happiness-1927"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1927-05-02"
-closing_date: null
-preview_date: null
-performances: 16
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Forrest Theatre"
-  city: "New York"
-  id: "7006"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-05-02"
+  closing: null
+counts:
+  previews: null
+  performances: 16
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Forrest Theatre"
+      city: "New York"
+      start: "1927-05-02"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "First Gypsy"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pericanta"
+      performer: "A G Alonso"
+      person_id: "189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Wanderer"
+      performer: "A Tudela"
+      person_id: "354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cayetana"
+      performer: "C Fernandez"
+      person_id: "13735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blanca Rosa"
+      performer: "Catalina Barcena"
+      person_id: "15293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Melchoro"
+      performer: "F Fernandez"
+      person_id: "33180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Wagon Driver"
+      performer: "J Alburquerque"
+      person_id: "49241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ignacia"
+      performer: "L Alvarez"
+      person_id: "64299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Faquirre"
+      performer: "L Garcia Ortega"
+      person_id: "64342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Damian"
+      performer: "L Manrique"
+      person_id: "64367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Aviator"
+      performer: "M Collado"
+      person_id: "70600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Casilda"
+      performer: "M Larrabeiti"
+      person_id: "70715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sibila"
+      performer: "M Leal"
+      person_id: "70718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mechanic"
+      performer: "R Mazo"
+      person_id: "90717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catita"
+      performer: "R Satorres"
+      person_id: "90748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Gypsy"
+      performer: "T Fernandez"
+      person_id: "102780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Farmer"
+      performer: "V Plasencia"
+      person_id: "106506"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative: []
+  producers:
+    - role: "producer"
+      name: "Crosby Gaige"
+      person_id: "20060"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Road to Happiness
@@ -34,8 +224,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 16 |
-| Theatre | Forrest Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Forrest Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,7 +255,23 @@ sources:
 | The Aviator | M Collado |
 | The Mechanic | R Mazo |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -67,25 +279,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Crosby Gaige |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Martinez Sierra |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

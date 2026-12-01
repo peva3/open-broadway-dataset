@@ -1,30 +1,170 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320737"
 title: "The Morning Star"
 slug: "the-morning-star-1942"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1942-09-14"
-closing_date: "1942-10-03"
-preview_date: null
-performances: 24
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1942-09-14"
+  closing: "1942-10-03"
+counts:
+  previews: null
+  performances: 24
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1942-09-14"
+      end: "1942-10-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Lane"
+      performer: "Brenda Forbes"
+      person_id: "12713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Datcher"
+      performer: "Cecil Humphreys"
+      person_id: "15591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Parrilow"
+      performer: "Gladys Cooper"
+      person_id: "40751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cliff Parrilow"
+      performer: "Gregory Peck"
+      person_id: "41998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alison Parrilow"
+      performer: "Jill Esmond"
+      person_id: "55381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Leo Alvers"
+      performer: "Nicholas Joy"
+      person_id: "84581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brimbo Watkyn"
+      performer: "Rhys Williams"
+      person_id: "92400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wanda Baring"
+      performer: "Wendy Barrie"
+      person_id: "109682"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - department: "design"
+      role: "scenic designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Morning Star (play)"
+  url: "https://en.wikipedia.org/wiki/The_Morning_Star_%28play%29"
+  pageid: 77847798
+  match_score: 13
+  summary: "The Morning Star is a 1941 play by the British actor and writer Emlyn Williams. It portrayed life in wartime London during The Blitz and featured the simulation of an air raid. It take place in a drawing room of a house in Chelsea.\nIt premiered at the Royal Court Theatre in Liverpool before transferring to the Globe Theatre in London's West End where it ran for 475 performances between 10 December 1941 and 12 December 1942. The London cast included Williams, Frederick Lloyd, Roddy Hughes, Gladys Henson, Elliott Mason, Angela Baddeley, Ambrosine Phillpotts and Betty Ann Davies. In 1942 it appeared at the Morosco Theatre on Broadway. The Broadway version starred Gregory Peck alongside Gladys Cooper, Jill Esmond, Wendy Barrie and Rhys Williams."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Morning Star
 
 *Original play · opened 14 September 1942 at the Morosco Theatre, New York*
+
+## Summary
+
+The Morning Star is a 1941 play by the British actor and writer Emlyn Williams. It portrayed life in wartime London during The Blitz and featured the simulation of an air raid. It take place in a drawing room of a house in Chelsea.
+It premiered at the Royal Court Theatre in Liverpool before transferring to the Globe Theatre in London's West End where it ran for 475 performances between 10 December 1941 and 12 December 1942. The London cast included Williams, Frederick Lloyd, Roddy Hughes, Gladys Henson, Elliott Mason, Angela Baddeley, Ambrosine Phillpotts and Betty Ann Davies. In 1942 it appeared at the Morosco Theatre on Broadway. The Broadway version starred Gregory Peck alongside Gladys Cooper, Jill Esmond, Wendy Barrie and Rhys Williams.
 
 ## Run
 
@@ -34,8 +174,14 @@ sources:
 | Previewed from | — |
 | Closed | 1942-10-03 |
 | Performances | 24 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +196,15 @@ sources:
 | Sir Leo Alvers | Nicholas Joy |
 | Wanda Baring | Wendy Barrie |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -64,24 +218,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Stewart Chaney |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Emlyn Williams |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Morning Star (play)](https://en.wikipedia.org/wiki/The_Morning_Star_%28play%29) (CC BY-SA).

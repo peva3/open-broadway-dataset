@@ -1,25 +1,394 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320195"
 title: "Belmont Varieties"
 slug: "belmont-varieties-1932"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1932-09-28"
-closing_date: "1932-10-01"
-preview_date: null
-performances: 6
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belmont Theatre"
-  city: "New York"
-  id: "5624"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1932-09-28"
+  closing: "1932-10-01"
+counts:
+  previews: null
+  performances: 6
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belmont Theatre"
+      city: "New York"
+      start: "1932-09-28"
+      end: "1932-10-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Baroness Erzi"
+      person_id: "8483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bert Prival"
+      person_id: "9903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Blanche Collins"
+      person_id: "11757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carol Holmes"
+      person_id: "14739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Charles Kenny"
+      person_id: "16562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Diane Andre"
+      person_id: "23336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eddie Leslie"
+      person_id: "26773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Edith Reinhardt"
+      person_id: "27174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eleanore Wood"
+      person_id: "29232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gordon Clarke"
+      person_id: "41257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Grace Sherman"
+      person_id: "41697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gustavo Carrasco"
+      person_id: "42290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Harriette Wesley"
+      person_id: "43636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Henry Lloyd"
+      person_id: "46246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "James Kelly"
+      person_id: "51743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jane Dudley"
+      person_id: "52543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jeanette Leland"
+      person_id: "53891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Josette Tapie"
+      person_id: "60282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leo Henning"
+      person_id: "66085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lilyan Astaire"
+      person_id: "67680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lita Lopez"
+      person_id: "68093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Louis Polansky"
+      person_id: "69228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lucien La Riviere"
+      person_id: "69800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "M Maurice"
+      person_id: "70744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Margie Barrett"
+      person_id: "72808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marion Young"
+      person_id: "74252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marjorie Enters"
+      person_id: "74374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Martha Merrill"
+      person_id: "75132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Maryon Dale"
+      person_id: "76409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mauricette Ducret"
+      person_id: "77257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mura Dehn"
+      person_id: "82883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Philippe Borgia"
+      person_id: "89884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pierce O'Hearn"
+      person_id: "90145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ray Lee"
+      person_id: "91563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Burke"
+      person_id: "93822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Roslyn Harvey"
+      person_id: "96366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Roy Benson"
+      person_id: "96489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Shawni Lani"
+      person_id: "99599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ted Allen"
+      person_id: "103165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Virginia Mortimer"
+      person_id: "107976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Sunderman"
+      person_id: "111559"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger"
+      name: "Bernabe Roxas Solis"
+      person_id: "9557"
+    - department: "music"
+      role: "composer"
+      name: "Serge Walter"
+      person_id: "99295"
+    - department: "direction"
+      role: "director"
+      name: "Max Scheck"
+      person_id: "77403"
+  producers:
+    - role: "producer"
+      name: "Richard Herndon"
+      person_id: "92815"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Belmont Varieties
@@ -34,16 +403,66 @@ sources:
 | Previewed from | — |
 | Closed | 1932-10-01 |
 | Performances | 6 |
-| Theatre | Belmont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belmont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Baroness Erzi, Bert Prival, Blanche Collins, Carol Holmes, Charles Kenny, Diane Andre, Eddie Leslie, Edith Reinhardt, Eleanore Wood, Gordon Clarke, Grace Sherman, Gustavo Carrasco, Harriette Wesley, Henry Lloyd, James Kelly, Jane Dudley, Jeanette Leland, Josette Tapie, Leo Henning, Lilyan Astaire, Lita Lopez, Louis Polansky, Lucien La Riviere, M Maurice, Margie Barrett, Marion Young, Marjorie Enters, Martha Merrill, Maryon Dale, Mauricette Ducret, Mura Dehn, Philippe Borgia, Pierce O'Hearn, Ray Lee, Robert Burke, Roslyn Harvey, Roy Benson, Shawni Lani, Ted Allen, Virginia Mortimer, William Sunderman |
+| Performer | Ted Allen |
+| Performer | Virginia Mortimer |
+| Performer | William Sunderman |
+| Performer | Blanche Collins |
+| Performer | Carol Holmes |
+| Performer | Charles Kenny |
+| Performer | Diane Andre |
+| Performer | Eddie Leslie |
+| Performer | Edith Reinhardt |
+| Performer | Eleanore Wood |
+| Performer | Gordon Clarke |
+| Performer | Grace Sherman |
+| Performer | Gustavo Carrasco |
+| Performer | Harriette Wesley |
+| Performer | Henry Lloyd |
+| Performer | James Kelly |
+| Performer | Jane Dudley |
+| Performer | Jeanette Leland |
+| Performer | Josette Tapie |
+| Performer | Leo Henning |
+| Performer | Lilyan Astaire |
+| Performer | Lita Lopez |
+| Performer | Louis Polansky |
+| Performer | Lucien La Riviere |
+| Performer | M Maurice |
+| Performer | Margie Barrett |
+| Performer | Marion Young |
+| Performer | Marjorie Enters |
+| Performer | Martha Merrill |
+| Performer | Maryon Dale |
+| Performer | Mauricette Ducret |
+| Performer | Mura Dehn |
+| Performer | Baroness Erzi |
+| Performer | Philippe Borgia |
+| Performer | Pierce O'Hearn |
+| Performer | Ray Lee |
+| Performer | Robert Burke |
+| Performer | Roslyn Harvey |
+| Performer | Roy Benson |
+| Performer | Bert Prival |
+| Performer | Shawni Lani |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -58,11 +477,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Max Scheck |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Richard Herndon |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -70,18 +501,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | bookwriter | Nolan Leary |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

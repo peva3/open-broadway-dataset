@@ -1,30 +1,400 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11428"
 title: "The History Boys"
 slug: "the-history-boys-2006"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2006-04-23"
-closing_date: "2006-10-01"
-preview_date: null
-performances: 185
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2006-04-23"
+  closing: "2006-10-01"
+counts:
+  previews: null
+  performances: 185
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "2006-04-23"
+      end: "2006-10-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Lintott"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lockwood"
+      performer: "Andrew Knott"
+      person_id: "4738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Headmaster"
+      performer: "Clive Merrison"
+      person_id: "19188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "TV Director"
+      performer: "Colin Haigh"
+      person_id: "19316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dakin"
+      performer: "Dominic Cooper"
+      person_id: "23870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timms"
+      performer: "James Corden"
+      person_id: "51360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scripps"
+      performer: "Jamie Parker"
+      person_id: "52357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Boy"
+      performer: "Joseph Attenborough"
+      person_id: "59394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Make-up Lady"
+      performer: "Pamela Merrick"
+      person_id: "86661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hector"
+      performer: "Richard Griffiths"
+      person_id: "92780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Boy"
+      performer: "Rudi Dharmalingam"
+      person_id: "96767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rudge"
+      performer: "Russell Tovey"
+      person_id: "97005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Akthar"
+      performer: "Sacha Dhawan"
+      person_id: "97743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crowther"
+      performer: "Samuel Anderson"
+      person_id: "98297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Posner"
+      performer: "Samuel Barnett"
+      person_id: "98301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irwin"
+      performer: "Stephen Campbell Moore"
+      person_id: "101218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Boy"
+      performer: "Tom Attwood"
+      person_id: "105281"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (original music)"
+      name: "Richard Sisson"
+      person_id: "93154"
+    - department: "music"
+      role: "musical director (uk)"
+      name: "Tom Attwood"
+      person_id: "105281"
+    - department: "direction"
+      role: "video director"
+      name: "Ben Taylor"
+      person_id: "9317"
+    - department: "direction"
+      role: "movement director"
+      name: "Jack Murphy"
+      person_id: "50521"
+    - department: "direction"
+      role: "director"
+      name: "Nicholas Hytner"
+      person_id: "84579"
+    - department: "design"
+      role: "scenic designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "sound designer"
+      name: "Colin Pink"
+      person_id: "19334"
+    - department: "design"
+      role: "lighting designer"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "website designer"
+      name: "Situation Marketing"
+      person_id: "100363"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+  crew:
+    - role: "associate production manager (uk)"
+      name: "Andy Ward"
+      person_id: "4916"
+    - role: "stage manager"
+      name: "Charlie Underhill"
+      person_id: "17244"
+    - role: "production stage manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2006-04-16"
+  last_week: "2006-10-01"
+  weeks: 25
+  total_gross: 16775002
+  total_attendance: 216917
+  total_performances: 185
+  average_ticket: 77.33
+  average_capacity_pct: 96.5
+  best_week: "2006-10-01"
+  best_week_gross: 799293
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2006-04-16"
+      gross: 211041
+      attendance: 2978
+      capacity_pct: 85.57
+      performances: 0
+    - week: "2006-04-23"
+      gross: 459057
+      attendance: 7074
+      capacity_pct: 76.23
+      performances: 1
+    - week: "2006-04-30"
+      gross: 573009
+      attendance: 8431
+      capacity_pct: 90.85
+      performances: 8
+    - week: "2006-05-07"
+      gross: 607030
+      attendance: 8981
+      capacity_pct: 96.78
+      performances: 8
+    - week: "2006-05-14"
+      gross: 615402
+      attendance: 8890
+      capacity_pct: 95.8
+      performances: 8
+    - week: "2006-05-21"
+      gross: 647118
+      attendance: 9074
+      capacity_pct: 97.78
+      performances: 8
+    - week: "2006-05-28"
+      gross: 672519
+      attendance: 9130
+      capacity_pct: 98.38
+      performances: 8
+    - week: "2006-06-04"
+      gross: 656450
+      attendance: 9097
+      capacity_pct: 98.03
+      performances: 8
+    - week: "2006-06-11"
+      gross: 760502
+      attendance: 9080
+      capacity_pct: 97.84
+      performances: 8
+    - week: "2006-06-18"
+      gross: 772220
+      attendance: 9220
+      capacity_pct: 99.35
+      performances: 8
+    - week: "2006-06-25"
+      gross: 765600
+      attendance: 9289
+      capacity_pct: 101.5
+      performances: 8
+    - week: "2006-07-02"
+      gross: 730846
+      attendance: 9263
+      capacity_pct: 101.21
+      performances: 8
+    - week: "2006-07-09"
+      gross: 703239
+      attendance: 9049
+      capacity_pct: 98.87
+      performances: 8
+    - week: "2006-07-16"
+      gross: 748812
+      attendance: 9163
+      capacity_pct: 100.12
+      performances: 8
+    - week: "2006-07-23"
+      gross: 714464
+      attendance: 8733
+      capacity_pct: 95.42
+      performances: 8
+    - week: "2006-07-30"
+      gross: 717652
+      attendance: 8729
+      capacity_pct: 95.38
+      performances: 8
+    - week: "2006-08-06"
+      gross: 691188
+      attendance: 8881
+      capacity_pct: 97.04
+      performances: 8
+    - week: "2006-08-13"
+      gross: 705501
+      attendance: 9003
+      capacity_pct: 98.37
+      performances: 8
+    - week: "2006-08-20"
+      gross: 697987
+      attendance: 8999
+      capacity_pct: 98.33
+      performances: 8
+    - week: "2006-08-27"
+      gross: 707204
+      attendance: 9237
+      capacity_pct: 100.93
+      performances: 8
+    - week: "2006-09-03"
+      gross: 728678
+      attendance: 9359
+      capacity_pct: 102.26
+      performances: 8
+    - week: "2006-09-10"
+      gross: 644734
+      attendance: 8130
+      capacity_pct: 88.83
+      performances: 8
+    - week: "2006-09-17"
+      gross: 731895
+      attendance: 8974
+      capacity_pct: 98.06
+      performances: 8
+    - week: "2006-09-24"
+      gross: 713561
+      attendance: 8869
+      capacity_pct: 96.91
+      performances: 8
+    - week: "2006-10-01"
+      gross: 799293
+      attendance: 9284
+      capacity_pct: 101.44
+      performances: 8
+wikipedia:
+  title: "The History Boys"
+  url: "https://en.wikipedia.org/wiki/The_History_Boys"
+  pageid: 2315955
+  match_score: 9
+  summary: "The History Boys is a play by the British playwright Alan Bennett. The play premiered at the Royal National Theatre in London's West End on 18 May 2004. Its Broadway debut was on 23 April 2006 at the Broadhurst Theatre where 185 performances were staged before it closed on 1 October 2006.\nThe play won multiple awards, including the 2005 Laurence Olivier Award for Best New Play and the 2006 Tony Award for Best Play."
+  plot: "The play opens in Cutlers' Grammar School, Sheffield, a fictional boys' grammar school in the north of England. Set in the mid-late 1980s, the play follows a group of history pupils preparing for the Oxford and Cambridge entrance examinations under the guidance of three teachers (Hector, Irwin, and Lintott) with contrasting styles.\nHector, an eccentric teacher, delights in knowledge for its own sake but his ambitious headmaster wants the school to move up the academic league table and hires Irwin, a supply teacher, to introduce a rather more cynical and ruthless style of teaching. Hector is discovered sexually fondling a boy and later Irwin's latent homosexual inclinations emerge."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The History Boys
 
 *Original play · opened 23 April 2006 at the Broadhurst Theatre, New York*
+
+## Summary
+
+The History Boys is a play by the British playwright Alan Bennett. The play premiered at the Royal National Theatre in London's West End on 18 May 2004. Its Broadway debut was on 23 April 2006 at the Broadhurst Theatre where 185 performances were staged before it closed on 1 October 2006.
+The play won multiple awards, including the 2005 Laurence Olivier Award for Best New Play and the 2006 Tony Award for Best Play.
 
 ## Run
 
@@ -34,8 +404,14 @@ sources:
 | Previewed from | — |
 | Closed | 2006-10-01 |
 | Performances | 185 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,14 +426,20 @@ sources:
 | Lockwood | Andrew Knott |
 | Make-up Lady | Pamela Merrick |
 | Mrs. Lintott | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| Other Boy | Joseph Attenborough, Rudi Dharmalingam, Tom Attwood |
+| Other Boy | Tom Attwood |
+| Other Boy | Joseph Attenborough |
+| Other Boy | Rudi Dharmalingam |
 | Posner | Samuel Barnett |
 | Rudge | Russell Tovey |
 | Scripps | Jamie Parker |
-| TV Director | Colin Haigh |
 | Timms | James Corden |
+| TV Director | Colin Haigh |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -105,6 +487,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Michael J Passaro |
 | stage manager | Charlie Underhill |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -114,17 +500,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | David Benken |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 25 |
+| First report | 2006-04-16 |
+| Last report | 2006-10-01 |
+| Total gross | $16,775,002 |
+| Paid attendance | 216,917 |
+| Reported performances | 185 |
+| Average ticket | $77.33 |
+| Average capacity | 96.5% |
+| Best week | 2006-10-01 · $799,293 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play opens in Cutlers' Grammar School, Sheffield, a fictional boys' grammar school in the north of England. Set in the mid-late 1980s, the play follows a group of history pupils preparing for the Oxford and Cambridge entrance examinations under the guidance of three teachers (Hector, Irwin, and Lintott) with contrasting styles.
+Hector, an eccentric teacher, delights in knowledge for its own sake but his ambitious headmaster wants the school to move up the academic league table and hires Irwin, a supply teacher, to introduce a rather more cynical and ruthless style of teaching. Hector is discovered sexually fondling a boy and later Irwin's latent homosexual inclinations emerge.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The History Boys](https://en.wikipedia.org/wiki/The_History_Boys) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

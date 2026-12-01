@@ -1,25 +1,352 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316368"
 title: "All the Living"
 slug: "all-the-living-1938"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1938-03-24"
-closing_date: null
-preview_date: null
-performances: 53
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Fulton Theatre"
-  city: "New York"
-  id: "7238"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1938-03-24"
+  closing: null
+counts:
+  previews: null
+  performances: 53
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Fulton Theatre"
+      city: "New York"
+      start: "1938-03-24"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Alec Jenkins"
+      performer: "Alfred Ryder"
+      person_id: "3046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Jenkins"
+      performer: "Alice John"
+      person_id: "3322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Jessie Travis"
+      performer: "Ann Dunnigan"
+      person_id: "5254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Superintendent Henry Burns, M.D."
+      performer: "Charles Dingle"
+      person_id: "16179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rip"
+      performer: "Donald Lawder Jr."
+      person_id: "24299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steward"
+      performer: "Edward Downes"
+      person_id: "27823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Stalling, R.N."
+      performer: "Elizabeth Young"
+      person_id: "29816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor Davis"
+      performer: "Ernest Rowan"
+      person_id: "31572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gimmie"
+      performer: "Esther Owen"
+      person_id: "31876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hallboy"
+      performer: "Frank Wilson"
+      person_id: "36095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Keyes, R.N."
+      performer: "Grace Coppin"
+      person_id: "41450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patient"
+      performer: "Gretchen Comegys"
+      person_id: "42060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newton"
+      performer: "Harry D Southard"
+      person_id: "43885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Preacher"
+      performer: "Herschel Cropper"
+      person_id: "46891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Cole, M.D."
+      performer: "Irving Morrow"
+      person_id: "48787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Student Nurse"
+      performer: "Jean Rodney"
+      person_id: "53728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Grosh, M.D."
+      performer: "Joaquin Souther"
+      person_id: "56152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas Jefferson Gardy"
+      performer: "John Alexander"
+      person_id: "56758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Man Adams"
+      performer: "John McKee"
+      person_id: "58121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Monopoly Player"
+      performer: "Judah Bleich"
+      person_id: "60641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patient"
+      performer: "Julia Lathrop"
+      person_id: "60983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patient"
+      performer: "Katharine Bard"
+      person_id: "62151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patient"
+      performer: "Kurt Keller"
+      person_id: "64224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Merritt, M.D."
+      performer: "Leif Erickson"
+      person_id: "65796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Student Nurse"
+      performer: "Lois Montgomery"
+      person_id: "68364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor Piazza"
+      performer: "Louis Polan"
+      person_id: "69227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorty"
+      performer: "Marion Willis"
+      person_id: "74246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Monopoly Player"
+      performer: "Michael Snider"
+      person_id: "79190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Kate Selks"
+      performer: "Ruth Yorke"
+      person_id: "97496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gilbert Kromer, M.D."
+      performer: "Sanford Meisner"
+      person_id: "98576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Edisto"
+      performer: "Sarah Winfree"
+      person_id: "98826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hazel Webb"
+      performer: "Sheila Trent"
+      person_id: "99656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernest M. Vogel, M.D."
+      performer: "Thomas Coffin Cooke"
+      person_id: "104398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mildred Welch"
+      performer: "Virginia Stevens"
+      person_id: "108036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Selks"
+      performer: "William Franklin"
+      person_id: "110632"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Lee Strasberg"
+      person_id: "65741"
+    - department: "design"
+      role: "scenic designer"
+      name: "Harry Horner"
+      person_id: "44060"
+  producers:
+    - role: "producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - role: "producer (in association with)"
+      name: "John Stillman Jr."
+      person_id: "58611"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # All the Living
@@ -34,8 +361,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 53 |
-| Theatre | Fulton Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Fulton Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -62,7 +395,10 @@ sources:
 | Mrs. Kate Selks | Ruth Yorke |
 | Newton | Harry D Southard |
 | Old Man Adams | John McKee |
-| Patient | Gretchen Comegys, Julia Lathrop, Katharine Bard, Kurt Keller |
+| Patient | Gretchen Comegys |
+| Patient | Julia Lathrop |
+| Patient | Katharine Bard |
+| Patient | Kurt Keller |
 | Preacher | Herschel Cropper |
 | Rip | Donald Lawder Jr. |
 | Robert Cole, M.D. | Irving Morrow |
@@ -74,7 +410,15 @@ sources:
 | Thomas Jefferson Gardy | John Alexander |
 | Victor Piazza | Louis Polan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -95,25 +439,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Cheryl Crawford |
 | producer (in association with) | John Stillman Jr. |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Hardie Albright |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

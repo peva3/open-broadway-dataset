@@ -1,30 +1,292 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322126"
 title: "Captain Brassbound's Conversion"
 slug: "captain-brassbound-s-conversion-1972"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1972-04-17"
-closing_date: "1972-04-29"
-preview_date: null
-performances: 16
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1972-04-17"
+  closing: "1972-04-29"
+counts:
+  previews: null
+  performances: 16
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1972-04-17"
+      end: "1972-04-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Albert Sanders"
+      person_id: "2233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Bluejacket"
+      performer: "Ben Masters"
+      person_id: "9254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Armed Guard"
+      performer: "Calvin Culver"
+      person_id: "14012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Howard Hallam"
+      performer: "Eric Berry"
+      person_id: "31111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drinkwater"
+      performer: "Geoff Garland"
+      person_id: "38168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Emch"
+      person_id: "38679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Cicely Waynflete"
+      performer: "Ingrid Bergman"
+      person_id: "48296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnson"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. Kearney, U.S.N."
+      performer: "Jay Garner"
+      person_id: "53274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joe Zaloom"
+      person_id: "56558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Pavelko"
+      person_id: "58321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Scanlan"
+      person_id: "58506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rankin"
+      performer: "Leo Leyden"
+      person_id: "66104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Osman"
+      performer: "Leroy Lessane"
+      person_id: "66590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Cadi"
+      performer: "Louis Guss"
+      person_id: "69103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sidi El Assif"
+      performer: "Manu Tupou"
+      person_id: "71900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Diamond"
+      person_id: "78604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Brassbound"
+      performer: "Pernell Roberts"
+      person_id: "88916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Bowden"
+      person_id: "92546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Redbrook"
+      performer: "Richard Cox"
+      person_id: "92626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Steven Rosenthal"
+      person_id: "101700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hassan"
+      performer: "Yusef Bulos"
+      person_id: "112356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marzo"
+      performer: "Zito Kozan"
+      person_id: "112608"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "design"
+      role: "scenic designer"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "costume designer"
+      name: "Sara Brook"
+      person_id: "98610"
+    - department: "design"
+      role: "lighting designer"
+      name: "William H Batchelder"
+      person_id: "110724"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Ltd. H.m. Tennent"
+      person_id: "42811"
+    - role: "producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+  crew:
+    - role: "production stage manager"
+      name: "Bert Wood"
+      person_id: "9941"
+    - role: "stage manager"
+      name: "David Taylor"
+      person_id: "22335"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Captain Brassbound's Conversion"
+  url: "https://en.wikipedia.org/wiki/Captain_Brassbound%27s_Conversion"
+  pageid: 1637016
+  match_score: 4
+  summary: "Captain Brassbound's Conversion (1900) is a play by G. Bernard Shaw. It was published in Shaw's 1901 collection Three Plays for Puritans (with Caesar and Cleopatra, and The Devil's Disciple). The first American production of the play starred Ellen Terry in 1907. The play explores the relationship between the law, justice, revenge and forgiveness."
+  plot: "ACT I, Mogador, Morocco. Sir Howard Hallam, a judge, and his sister-in-law, Lady Cicely Waynflete, a well-known explorer, are at the home of Rankin, a Presbyterian minister. Rankin knows Sir Howard as the brother of an old friend, Miles Hallam, who moved to Brazil after marrying a local woman. Sir Howard tells Rankin that his widow's family illicitly seized his brother's property after his death, but Sir Howard has now recovered it. Lady Cicely decides to explore Morocco with Sir Howard. They are advised to take an armed escort. This can be organised by Captain Brassbound, a smuggler who owns a ship called Thanksgiving. When Brassbound arrives, he warns Sir Howard that justice is ruled by codes of honour, not law courts in the mountain country.\nACT II, A Moorish castle occupied by Brassbound. An Italian Brassbound crew member, Marzo, has been wounded in a feud. Lady Cicely is tending to him, initially to Brassbound's irritation, but she wins him over. Sir Howard complains that Brassbound behaves more like a jailer than a host; Brassbound says Sir Howard is his prisoner. Brassbound explains that he is the son of Sir Howard's deceased brother, Miles. He blames Sir Howard for the death of his mother and for tricking him out of his inheritance by legal technicalities. He intends to hand over Sir Howard to a fanatical Islamist Sheik. He tells Sir Howard that he presides over an unfair justice system that punishes the poor and weak. Now that Sir Howard is powerless, he will receive the justice for revenge. Lady Cicely intercedes and argues with Brassbound that his code of honour is at least as brutal as the legal system he condemns. Brassbound wavers and eventually agrees to give up revenge. When the Sheik arrives, he offers to buy back Sir Howard, but the Sheik will only accept one price – Lady Cicely. Cicely agrees, but the local ruler appears at this point, having learned of the transaction. He frees Sir Howard and arrests Brassbound.\nACT III, Rankin's house. Commander Kearney is to preside over a court of inquiry into Brassbound's actions. Sir Howard says he cannot interfere, but Lady Cicely persuades him to let her tell the court all that happened on the trip. She uses all her powers of persuasion to convince Commander Kearney that Brassbound is innocent of any crime. Kearney agrees to release Brassbound. The liberated Brassbound declares his devotion to Lady Cicely and wishes to marry her. Lady Cicely is powerfully drawn to Brassbound and fears she may succumb to his charisma. As she is about to agree, a gunshot is heard. It is the signal from Brassbound's crew that his ship is ready to depart. He leaves immediately, leaving Lady Cicely to say, \"What an escape!\""
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Captain Brassbound's Conversion
 
 *Revival play · opened 17 April 1972 at the Ethel Barrymore Theatre, New York*
+
+## Summary
+
+Captain Brassbound's Conversion (1900) is a play by G. Bernard Shaw. It was published in Shaw's 1901 collection Three Plays for Puritans (with Caesar and Cleopatra, and The Devil's Disciple). The first American production of the play starred Ellen Terry in 1907. The play explores the relationship between the law, justice, revenge and forgiveness.
 
 ## Run
 
@@ -34,8 +296,14 @@ sources:
 | Previewed from | — |
 | Closed | 1972-04-29 |
 | Performances | 16 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +314,14 @@ sources:
 | Capt. Kearney, U.S.N. | Jay Garner |
 | Captain Brassbound | Pernell Roberts |
 | Drinkwater | Geoff Garland |
-| Ensemble | Albert Sanders, George Emch, Joe Zaloom, John Pavelko, John Scanlan, Michael Diamond, Richard Bowden, Steven Rosenthal |
+| Ensemble | Steven Rosenthal |
+| Ensemble | Albert Sanders |
+| Ensemble | George Emch |
+| Ensemble | Joe Zaloom |
+| Ensemble | John Pavelko |
+| Ensemble | John Scanlan |
+| Ensemble | Michael Diamond |
+| Ensemble | Richard Bowden |
 | Hassan | Yusef Bulos |
 | Johnson | Jack Davidson |
 | Lady Cicely Waynflete | Ingrid Bergman |
@@ -58,7 +333,15 @@ sources:
 | Sir Howard Hallam | Eric Berry |
 | The Cadi | Louis Guss |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,23 +372,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Bert Wood |
 | stage manager | David Taylor |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | George Bernard Shaw |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+ACT I, Mogador, Morocco. Sir Howard Hallam, a judge, and his sister-in-law, Lady Cicely Waynflete, a well-known explorer, are at the home of Rankin, a Presbyterian minister. Rankin knows Sir Howard as the brother of an old friend, Miles Hallam, who moved to Brazil after marrying a local woman. Sir Howard tells Rankin that his widow's family illicitly seized his brother's property after his death, but Sir Howard has now recovered it. Lady Cicely decides to explore Morocco with Sir Howard. They are advised to take an armed escort. This can be organised by Captain Brassbound, a smuggler who owns a ship called Thanksgiving. When Brassbound arrives, he warns Sir Howard that justice is ruled by codes of honour, not law courts in the mountain country.
+ACT II, A Moorish castle occupied by Brassbound. An Italian Brassbound crew member, Marzo, has been wounded in a feud. Lady Cicely is tending to him, initially to Brassbound's irritation, but she wins him over. Sir Howard complains that Brassbound behaves more like a jailer than a host; Brassbound says Sir Howard is his prisoner. Brassbound explains that he is the son of Sir Howard's deceased brother, Miles. He blames Sir Howard for the death of his mother and for tricking him out of his inheritance by legal technicalities. He intends to hand over Sir Howard to a fanatical Islamist Sheik. He tells Sir Howard that he presides over an unfair justice system that punishes the poor and weak. Now that Sir Howard is powerless, he will receive the justice for revenge. Lady Cicely intercedes and argues with Brassbound that his code of honour is at least as brutal as the legal system he condemns. Brassbound wavers and eventually agrees to give up revenge. When the Sheik arrives, he offers to buy back Sir Howard, but the Sheik will only accept one price – Lady Cicely. Cicely agrees, but the local ruler appears at this point, having learned of the transaction. He frees Sir Howard and arrests Brassbound.
+ACT III, Rankin's house. Commander Kearney is to preside over a court of inquiry into Brassbound's actions. Sir Howard says he cannot interfere, but Lady Cicely persuades him to let her tell the court all that happened on the trip. She uses all her powers of persuasion to convince Commander Kearney that Brassbound is innocent of any crime. Kearney agrees to release Brassbound. The liberated Brassbound declares his devotion to Lady Cicely and wishes to marry her. Lady Cicely is powerfully drawn to Brassbound and fears she may succumb to his charisma. As she is about to agree, a gunshot is heard. It is the signal from Brassbound's crew that his ship is ready to depart. He leaves immediately, leaving Lady Cicely to say, "What an escape!"
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Captain Brassbound's Conversion](https://en.wikipedia.org/wiki/Captain_Brassbound%27s_Conversion) (CC BY-SA).

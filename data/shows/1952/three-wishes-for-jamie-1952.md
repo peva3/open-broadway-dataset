@@ -1,30 +1,519 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7543"
 title: "Three Wishes for Jamie"
 slug: "three-wishes-for-jamie-1952"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1952-03-21"
-closing_date: "1952-06-07"
-preview_date: null
-performances: 92
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Mark Hellinger Theatre"
-  city: "New York"
-  id: "5053"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1952-03-21"
+  closing: "1952-06-07"
+counts:
+  previews: null
+  performances: 92
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Mark Hellinger Theatre"
+      city: "New York"
+      start: "1952-03-21"
+      end: "1952-06-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Child"
+      performer: "Alfred Catal"
+      person_id: "2892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ann Deasy"
+      person_id: "5240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ann Richards"
+      person_id: "5394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maeve Harrigan"
+      performer: "Anne Jeffreys"
+      person_id: "5841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Owen Roe Tavish"
+      performer: "Bert Wheeler"
+      person_id: "9934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kevin"
+      performer: "Billy Chapin"
+      person_id: "11481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Buddy Bryan"
+      person_id: "13406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tirsa Shanahan"
+      performer: "Charlotte Rae"
+      person_id: "17365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Clifford Fearl"
+      person_id: "19076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff Haines"
+      performer: "Dick Foote"
+      person_id: "23466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Don Driver"
+      person_id: "23951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Donald Thrall"
+      person_id: "24388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Donn Driver"
+      person_id: "24423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Doris Atkinson"
+      person_id: "24615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Elizabeth Logue"
+      person_id: "29656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Estelle Aza"
+      person_id: "31742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "George Foster"
+      person_id: "38739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Bid"
+      performer: "Grania O'Malley"
+      person_id: "41800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Greg O'Brien"
+      person_id: "41900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny Finley (Child)"
+      performer: "Jack Scholle"
+      person_id: "50638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "James Capp"
+      person_id: "51308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Janet Sayers"
+      person_id: "52941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Randal Devlin"
+      performer: "Jeff Morrow"
+      person_id: "54206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jerry Cardoni"
+      person_id: "54899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jerry Newby"
+      person_id: "54996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joan Kibrig"
+      person_id: "55946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joan Kilbrig"
+      person_id: "55947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joe Stember"
+      person_id: "56519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jamie McRuin"
+      performer: "John Raitt"
+      person_id: "58393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "June Reimer"
+      person_id: "61495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Leigh Allen"
+      person_id: "65798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shiel Harrigan"
+      performer: "Malcolm Keen"
+      person_id: "71768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Marian Baird"
+      person_id: "73181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Marie Gibson"
+      person_id: "73478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Marion Baird"
+      person_id: "73954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Patrick (Child)"
+      performer: "Martin Walker"
+      person_id: "75387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mary Haywood"
+      person_id: "75853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nora"
+      performer: "Michele Burke"
+      person_id: "79375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mildred Ann Mauldin"
+      person_id: "79699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Nancy Price"
+      person_id: "83571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dennis O'Ryan"
+      performer: "Peter Conlow"
+      person_id: "89075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kenneth Francis (Child)"
+      performer: "Pud Flanagan"
+      person_id: "90472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Kerrigan"
+      performer: "Ralph Morgan"
+      person_id: "91132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Richard Scott"
+      person_id: "93130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Richard Vine"
+      person_id: "93223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Baird"
+      person_id: "93731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tim Shanahan"
+      performer: "Robert Halliday"
+      person_id: "94201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Lament"
+      person_id: "94380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Lamont"
+      person_id: "94381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Robert St Clair"
+      person_id: "94833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jess Proddy"
+      performer: "Dano"
+      person_id: "96662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Principal Dancer"
+      performer: "Sandra Zeil"
+      person_id: "98523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sandra Zell"
+      person_id: "98524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Tafi Towers"
+      person_id: "102931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Power O'Malley"
+      performer: "Walter Burke"
+      person_id: "108960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McCaffrey"
+      performer: "Wilton Clary"
+      person_id: "111905"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Ralph Blane"
+      person_id: "91008"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "William Ellfeldt"
+      person_id: "110564"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Abe Burrows"
+      person_id: "554"
+    - department: "direction"
+      role: "choreographer"
+      name: "Herbert Ross"
+      person_id: "46704"
+  producers:
+    - role: "producer"
+      name: "Arthur Lewis"
+      person_id: "7145"
+  crew:
+    - role: "stage manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Three Wishes for Jamie"
+  url: "https://en.wikipedia.org/wiki/Three_Wishes_for_Jamie"
+  pageid: 10555680
+  match_score: 4
+  summary: "Three Wishes for Jamie is a musical with a book by Charles O'Neal and Abe Burrows and music and lyrics by Ralph Blane. \nBased on O'Neal's 1949 novel The Three Wishes of Jamie McRuin, the fantasy focuses on the title character, a young Irishman who, when offered three wishes by the Queen of the Fairies, chooses travel, a bride, and a son who can speak Gaelic. The granting of the first brings him to Atlanta, Georgia, where the second is fulfilled in the form of Maeve Harrigan. But the third will prove to be more difficult to enjoy when it is discovered his new wife is unable to conceive and the couple adopts a mute boy."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Three Wishes for Jamie
 
 *Original musical · opened 21 March 1952 at the Mark Hellinger Theatre, New York*
+
+## Summary
+
+Three Wishes for Jamie is a musical with a book by Charles O'Neal and Abe Burrows and music and lyrics by Ralph Blane. 
+Based on O'Neal's 1949 novel The Three Wishes of Jamie McRuin, the fantasy focuses on the title character, a young Irishman who, when offered three wishes by the Queen of the Fairies, chooses travel, a bride, and a son who can speak Gaelic. The granting of the first brings him to Atlanta, Georgia, where the second is fulfilled in the form of Maeve Harrigan. But the third will prove to be more difficult to enjoy when it is discovered his new wife is unable to conceive and the couple adopts a mute boy.
 
 ## Run
 
@@ -34,8 +523,14 @@ sources:
 | Previewed from | — |
 | Closed | 1952-06-07 |
 | Performances | 92 |
-| Theatre | Mark Hellinger Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Mark Hellinger Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +538,23 @@ sources:
 | --- | --- |
 | Aunt Bid | Grania O'Malley |
 | Child | Alfred Catal |
-| Dancer | Ann Deasy, Buddy Bryan, Don Driver, Donn Driver, Doris Atkinson, Elizabeth Logue, Estelle Aza, George Foster, Greg O'Brien, James Capp, Janet Sayers, Jerry Newby, Joe Stember, Mary Haywood, Mildred Ann Mauldin, Robert St Clair, Sandra Zell |
+| Dancer | Buddy Bryan |
+| Dancer | Don Driver |
+| Dancer | Donn Driver |
+| Dancer | Doris Atkinson |
+| Dancer | Elizabeth Logue |
+| Dancer | Estelle Aza |
+| Dancer | George Foster |
+| Dancer | Greg O'Brien |
+| Dancer | James Capp |
+| Dancer | Ann Deasy |
+| Dancer | Janet Sayers |
+| Dancer | Jerry Newby |
+| Dancer | Joe Stember |
+| Dancer | Mary Haywood |
+| Dancer | Mildred Ann Mauldin |
+| Dancer | Robert St Clair |
+| Dancer | Sandra Zell |
 | Dennis O'Ryan | Peter Conlow |
 | Father Kerrigan | Ralph Morgan |
 | Jamie McRuin | John Raitt |
@@ -61,11 +572,32 @@ sources:
 | Randal Devlin | Jeff Morrow |
 | Sheriff Haines | Dick Foote |
 | Shiel Harrigan | Malcolm Keen |
-| Singer | Ann Richards, Clifford Fearl, Donald Thrall, Jerry Cardoni, Joan Kibrig, Joan Kilbrig, June Reimer, Leigh Allen, Marian Baird, Marie Gibson, Marion Baird, Nancy Price, Richard Scott, Richard Vine, Robert Baird, Robert Lament, Robert Lamont, Tafi Towers |
+| Singer | Tafi Towers |
+| Singer | Clifford Fearl |
+| Singer | Donald Thrall |
+| Singer | Ann Richards |
+| Singer | Jerry Cardoni |
+| Singer | Joan Kibrig |
+| Singer | Joan Kilbrig |
+| Singer | June Reimer |
+| Singer | Leigh Allen |
+| Singer | Marian Baird |
+| Singer | Marie Gibson |
+| Singer | Marion Baird |
+| Singer | Nancy Price |
+| Singer | Richard Scott |
+| Singer | Richard Vine |
+| Singer | Robert Baird |
+| Singer | Robert Lament |
+| Singer | Robert Lamont |
 | Tim Shanahan | Robert Halliday |
 | Tirsa Shanahan | Charlotte Rae |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -81,6 +613,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | choreographer | Herbert Ross |
 | director (staging) | Abe Burrows |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
@@ -93,23 +629,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Phil Friedman |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | theatre owner / operator | Anthony Brady Farrell |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Three Wishes for Jamie](https://en.wikipedia.org/wiki/Three_Wishes_for_Jamie) (CC BY-SA).

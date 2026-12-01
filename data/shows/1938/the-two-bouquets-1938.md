@@ -1,25 +1,300 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320420"
 title: "The Two Bouquets"
 slug: "the-two-bouquets-1938"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1938-05-31"
-closing_date: "1938-07-16"
-preview_date: null
-performances: 55
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Windsor Theatre"
-  city: "New York"
-  id: "7095"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1938-05-31"
+  closing: "1938-07-16"
+counts:
+  previews: null
+  performances: 55
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Windsor Theatre"
+      city: "New York"
+      start: "1938-05-31"
+      end: "1938-07-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Albert Porter"
+      performer: "Alfred Drake"
+      person_id: "2918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Burr Crandall"
+      person_id: "13528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Doris Moore"
+      person_id: "24726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elsie Eyre"
+      person_id: "30333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amelia"
+      performer: "Enid Markey"
+      person_id: "31035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Erika Zaranova"
+      person_id: "31364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patty Moss"
+      performer: "Gabrielle Brune"
+      person_id: "37458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harriette Henning"
+      person_id: "43629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helen Carroll"
+      person_id: "45057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James F Burrell"
+      person_id: "51486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flora Grantley"
+      performer: "Jane Archer"
+      person_id: "52462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bella Manchester"
+      performer: "Joan Wetmore"
+      person_id: "56059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Tyers"
+      person_id: "58707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Gill"
+      performer: "Leo G Carroll"
+      person_id: "66074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Gill"
+      performer: "Leslie French"
+      person_id: "66686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate Gill"
+      performer: "Marcy Wescott"
+      person_id: "72243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Margaret Stewart"
+      person_id: "72673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura Rivers"
+      performer: "Patricia Morison"
+      person_id: "87062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Arnold"
+      person_id: "93703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "Robert Chisholm"
+      person_id: "93877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Rounseville"
+      person_id: "94758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ronnie Raymond"
+      person_id: "95873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sanders Draper"
+      person_id: "98447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tom Scott"
+      person_id: "105604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tony Kraber"
+      person_id: "105912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Gill"
+      performer: "Viola Roache"
+      person_id: "107596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julian Bromley"
+      performer: "Winston O'Keefe"
+      person_id: "112045"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Macklin Morrow"
+      person_id: "71210"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Marc Connelly"
+      person_id: "71990"
+    - department: "design"
+      role: "costume designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robert Barnhart"
+      person_id: "93741"
+  producers:
+    - role: "producer (in association with)"
+      name: "Bela Blau"
+      person_id: "9015"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Two Bouquets
@@ -34,8 +309,14 @@ sources:
 | Previewed from | — |
 | Closed | 1938-07-16 |
 | Performances | 55 |
-| Theatre | Windsor Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Windsor Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,7 +326,21 @@ sources:
 | Amelia | Enid Markey |
 | Bella Manchester | Joan Wetmore |
 | Edward Gill | Leslie French |
-| Ensemble | Burr Crandall, Doris Moore, Elsie Eyre, Erika Zaranova, Harriette Henning, Helen Carroll, James F Burrell, John Tyers, Margaret Stewart, Robert Arnold, Robert Rounseville, Ronnie Raymond, Sanders Draper, Tom Scott, Tony Kraber |
+| Ensemble | Tom Scott |
+| Ensemble | Tony Kraber |
+| Ensemble | Burr Crandall |
+| Ensemble | Doris Moore |
+| Ensemble | Elsie Eyre |
+| Ensemble | Erika Zaranova |
+| Ensemble | Harriette Henning |
+| Ensemble | Helen Carroll |
+| Ensemble | James F Burrell |
+| Ensemble | John Tyers |
+| Ensemble | Margaret Stewart |
+| Ensemble | Robert Arnold |
+| Ensemble | Robert Rounseville |
+| Ensemble | Ronnie Raymond |
+| Ensemble | Sanders Draper |
 | Flora Grantley | Jane Archer |
 | George | Robert Chisholm |
 | Julian Bromley | Winston O'Keefe |
@@ -55,7 +350,11 @@ sources:
 | Mrs. Gill | Viola Roache |
 | Patty Moss | Gabrielle Brune |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -82,24 +381,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer (in association with) | Bela Blau |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Eleanor Farjeon |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

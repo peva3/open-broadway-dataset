@@ -1,25 +1,531 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320532"
 title: "Prologue to Glory"
 slug: "prologue-to-glory-1938"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1938-03-17"
-closing_date: "1938-11-05"
-preview_date: null
-performances: 161
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Maxine Elliott's Theatre"
-  city: "New York"
-  id: "5622"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1938-03-17"
+  closing: "1938-11-05"
+counts:
+  previews: null
+  performances: 161
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Maxine Elliott's Theatre"
+      city: "New York"
+      start: "1938-03-17"
+      end: "1938-11-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Al Durand"
+      person_id: "1563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Mayes Rutledge"
+      performer: "Ann Rutledge"
+      person_id: "5406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Arthur W Shackett"
+      person_id: "7373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Blanche Newcomb"
+      person_id: "11832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carl Robinson"
+      person_id: "14368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles Burrows"
+      person_id: "16027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles Henderson"
+      person_id: "16465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles Leeper"
+      person_id: "16638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Granny Rutledge"
+      performer: "Clara Marsh"
+      person_id: "18514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edith Ansley"
+      person_id: "26993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edwin Platt"
+      person_id: "28563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elizabeth Bilencova"
+      person_id: "29500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elizabeth Widmer"
+      person_id: "29805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frank Eldred"
+      person_id: "35429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frank McKinney"
+      person_id: "35761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frank Norton"
+      person_id: "35812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Averill"
+      person_id: "38312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Cowell"
+      person_id: "38549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gordon Hamilton"
+      person_id: "41287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Rutledge"
+      performer: "Gustave Gordon"
+      person_id: "42272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harlan E Knight"
+      person_id: "43171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harry Mathias"
+      person_id: "44220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Allen"
+      performer: "Henry Buckler"
+      person_id: "46029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Herbert Jelley"
+      person_id: "46640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Isabel Keightley"
+      person_id: "48911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Bradleigh"
+      person_id: "51243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Kennedy"
+      person_id: "51746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James P Houston"
+      person_id: "52009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jean Nelson"
+      person_id: "53685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denny"
+      performer: "Jimmie Lydon"
+      person_id: "55619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carrie"
+      performer: "Joan Flicker"
+      person_id: "55903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John McNulty"
+      person_id: "58132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Lincoln"
+      performer: "John West"
+      person_id: "58819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Josephine Fox"
+      person_id: "60185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "June Victor"
+      person_id: "61513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Polly Green"
+      performer: "Kitty Cosgriff"
+      person_id: "63994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lawrence O'Brien"
+      person_id: "65363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Leon Colker"
+      person_id: "66187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah Lincoln"
+      performer: "Lida Snow"
+      person_id: "67164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Rutledge"
+      performer: "Lillian Shrewsbury"
+      person_id: "67543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Louis Hallett"
+      person_id: "69107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Patricia Ramsey"
+      person_id: "87093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denton Offut"
+      performer: "Paul Byron"
+      person_id: "87491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Phillip C Jones"
+      person_id: "89900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mentor Graham"
+      performer: "Robert Lowe"
+      person_id: "94453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Rutledge"
+      performer: "Robert Miller"
+      person_id: "94546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emory Potter"
+      performer: "Robert Robson"
+      person_id: "94744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Toms"
+      person_id: "94902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Armstrong"
+      performer: "Roderick Maybee"
+      person_id: "95287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Samuel Van Dyke"
+      person_id: "98428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Seymour Malmude"
+      person_id: "99382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sharon Stephens"
+      person_id: "99551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sidney Williams"
+      person_id: "100193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abe Lincoln"
+      performer: "Stephen Courtleigh"
+      person_id: "101230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tom Greenway"
+      person_id: "105418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Squire Bowlin Green"
+      performer: "Tom Morrison"
+      person_id: "105524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Violette Villiers"
+      person_id: "107752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wilbur Cox"
+      person_id: "109830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Onstott"
+      performer: "William Phelps"
+      person_id: "111311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Winifred Crawford"
+      person_id: "111944"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Hans Bruno Meyer"
+      person_id: "43092"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Leo Bulgakov"
+      person_id: "66044"
+    - department: "design"
+      role: "costume designer"
+      name: "Mary Merrill"
+      person_id: "76110"
+    - department: "design"
+      role: "scenic designer"
+      name: "Walter Walden"
+      person_id: "109354"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Prologue to Glory
@@ -34,8 +540,14 @@ sources:
 | Previewed from | — |
 | Closed | 1938-11-05 |
 | Performances | 161 |
-| Theatre | Maxine Elliott's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Maxine Elliott's Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +563,48 @@ sources:
 | Denton Offut | Paul Byron |
 | Dr. Allen | Henry Buckler |
 | Emory Potter | Robert Robson |
-| Ensemble | Al Durand, Arthur W Shackett, Blanche Newcomb, Carl Robinson, Charles Burrows, Charles Henderson, Charles Leeper, Edith Ansley, Edwin Platt, Elizabeth Bilencova, Elizabeth Widmer, Frank Eldred, Frank McKinney, Frank Norton, George Averill, George Cowell, Gordon Hamilton, Harlan E Knight, Harry Mathias, Herbert Jelley, Isabel Keightley, James Bradleigh, James Kennedy, James P Houston, Jean Nelson, John McNulty, Josephine Fox, June Victor, Lawrence O'Brien, Leon Colker, Louis Hallett, Patricia Ramsey, Phillip C Jones, Robert Toms, Samuel Van Dyke, Seymour Malmude, Sharon Stephens, Sidney Williams, Tom Greenway, Violette Villiers, Wilbur Cox, Winifred Crawford |
+| Ensemble | Sidney Williams |
+| Ensemble | Tom Greenway |
+| Ensemble | Violette Villiers |
+| Ensemble | Wilbur Cox |
+| Ensemble | Winifred Crawford |
+| Ensemble | Blanche Newcomb |
+| Ensemble | Carl Robinson |
+| Ensemble | Al Durand |
+| Ensemble | Charles Burrows |
+| Ensemble | Charles Henderson |
+| Ensemble | Charles Leeper |
+| Ensemble | Edith Ansley |
+| Ensemble | Edwin Platt |
+| Ensemble | Elizabeth Bilencova |
+| Ensemble | Elizabeth Widmer |
+| Ensemble | Frank Eldred |
+| Ensemble | Frank McKinney |
+| Ensemble | Frank Norton |
+| Ensemble | George Averill |
+| Ensemble | George Cowell |
+| Ensemble | Gordon Hamilton |
+| Ensemble | Harlan E Knight |
+| Ensemble | Harry Mathias |
+| Ensemble | Herbert Jelley |
+| Ensemble | Isabel Keightley |
+| Ensemble | James Bradleigh |
+| Ensemble | James Kennedy |
+| Ensemble | James P Houston |
+| Ensemble | Jean Nelson |
+| Ensemble | John McNulty |
+| Ensemble | Josephine Fox |
+| Ensemble | June Victor |
+| Ensemble | Lawrence O'Brien |
+| Ensemble | Leon Colker |
+| Ensemble | Louis Hallett |
+| Ensemble | Arthur W Shackett |
+| Ensemble | Patricia Ramsey |
+| Ensemble | Phillip C Jones |
+| Ensemble | Robert Toms |
+| Ensemble | Samuel Van Dyke |
+| Ensemble | Seymour Malmude |
+| Ensemble | Sharon Stephens |
 | Granny Rutledge | Clara Marsh |
 | Henry Onstott | William Phelps |
 | Jack Armstrong | Roderick Maybee |
@@ -61,7 +614,11 @@ sources:
 | Squire Bowlin Green | Tom Morrison |
 | Tom Lincoln | John West |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -88,6 +645,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,18 +660,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Ellsworth Prouty Conkle |
 | production supervisor | Morris Ankrum |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

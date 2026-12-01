@@ -1,30 +1,244 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4097"
 title: "Company"
 slug: "company-1993"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1993-04-11"
-closing_date: "1993-04-12"
-preview_date: null
-performances: 2
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1993-04-11"
+  closing: "1993-04-12"
+counts:
+  previews: null
+  performances: 2
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "1993-04-11"
+      end: "1993-04-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sarah"
+      performer: "Barbara Barrie"
+      person_id: "8126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amy"
+      performer: "Beth Howland"
+      person_id: "10309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry"
+      performer: "Charles Kimbrough"
+      person_id: "16566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert"
+      performer: "Dean Jones"
+      person_id: "22576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kathy"
+      performer: "Donna McKechnie"
+      person_id: "24465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joanne"
+      performer: "Elaine Stritch"
+      person_id: "28929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David"
+      performer: "George Coe"
+      person_id: "38527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "John Cunningham"
+      person_id: "57197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan"
+      performer: "Merle Louise"
+      person_id: "78268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marta"
+      performer: "Pamela Myers"
+      person_id: "86664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Host"
+      performer: "Patti LuPone"
+      person_id: "87355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry"
+      performer: "Stanley Grover"
+      person_id: "100885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul"
+      performer: "Steve Elmore"
+      person_id: "101510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "April"
+      performer: "Susan Browning"
+      person_id: "102044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenny"
+      performer: "Teri Ralston"
+      person_id: "103477"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "John McDaniel"
+      person_id: "58107"
+    - department: "music"
+      role: "orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "direction"
+      role: "director"
+      name: "Barry Brown"
+      person_id: "8513"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "George Martin"
+      person_id: "39096"
+    - department: "design"
+      role: "sound designer"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "lighting designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "scenic designer"
+      name: "Thomas Lynch"
+      person_id: "104615"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Company (musical)"
+  url: "https://en.wikipedia.org/wiki/Company_%28musical%29"
+  pageid: 93096
+  match_score: 8
+  summary: "Company is a musical with music and lyrics by Stephen Sondheim and book by George Furth. The original 1970 production was nominated for a record-setting 14 Tony Awards, winning six. Company was among the first book musicals to deal with contemporary dating, marriage, and divorce, and is a notable example of a concept musical lacking a linear plot. In a series of vignettes, Company follows bachelor Bobby interacting with his married friends, who throw a party for his 35th birthday."
+  plot: "In the early 1990s, Furth and Sondheim revised the libretto, cutting and altering dialogue that had become dated and rewriting the end of act one. This synopsis is based on the revised libretto."
+  awards_text: "Source: Internet Broadway database\n\nSource: Internet Broadway Database\n\nDue to a performer only being allowed to win the Drama League Award for Distinguished Performance once in their lifetime, LuPone wasn't able to be officially nominated again; she was however given an honorable mention for her work in Company."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Company
 
 *Revival musical · opened 11 April 1993 at the Vivian Beaumont Theatre, New York*
+
+## Summary
+
+Company is a musical with music and lyrics by Stephen Sondheim and book by George Furth. The original 1970 production was nominated for a record-setting 14 Tony Awards, winning six. Company was among the first book musicals to deal with contemporary dating, marriage, and divorce, and is a notable example of a concept musical lacking a linear plot. In a series of vignettes, Company follows bachelor Bobby interacting with his married friends, who throw a party for his 35th birthday.
 
 ## Run
 
@@ -34,8 +248,14 @@ sources:
 | Previewed from | — |
 | Closed | 1993-04-12 |
 | Performances | 2 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +277,11 @@ sources:
 | Sarah | Barbara Barrie |
 | Susan | Merle Louise |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -88,6 +312,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -96,18 +328,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | presenter | New York Magazine |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In the early 1990s, Furth and Sondheim revised the libretto, cutting and altering dialogue that had become dated and rewriting the end of act one. This synopsis is based on the revised libretto.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Company (musical)](https://en.wikipedia.org/wiki/Company_%28musical%29) (CC BY-SA).

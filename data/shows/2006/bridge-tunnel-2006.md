@@ -1,25 +1,293 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11432"
 title: "Bridge & Tunnel"
 slug: "bridge-tunnel-2006"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2006-01-26"
-closing_date: "2006-08-06"
-preview_date: null
-performances: 213
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hayes Theatre"
-  city: "New York"
-  id: "5236"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2006-01-26"
+  closing: "2006-08-06"
+counts:
+  previews: null
+  performances: 213
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hayes Theatre"
+      city: "New York"
+      start: "2006-01-26"
+      end: "2006-08-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Sarah Jones"
+      person_id: "98748"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant director"
+      name: "Steve Colman"
+      person_id: "101501"
+    - department: "direction"
+      role: "director"
+      name: "Tony Taccone"
+      person_id: "105977"
+    - department: "design"
+      role: "sound designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "lighting designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Lawrence Hutcheson"
+      person_id: "65319"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Sarah Maines"
+      person_id: "98763"
+  producers:
+    - role: "producer"
+      name: "Boyett Ostar Productions"
+      person_id: "12551"
+    - role: "producer (original producer)"
+      name: "The Culture Project"
+      person_id: "103726"
+    - role: "associate producer"
+      name: "Tom Wirtshafter"
+      person_id: "105678"
+  crew:
+    - role: "production stage manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2006-01-15"
+  last_week: "2006-08-06"
+  weeks: 30
+  total_gross: 6135555
+  total_attendance: 102454
+  total_performances: 213
+  average_ticket: 59.89
+  average_capacity_pct: 76.7
+  best_week: "2006-03-12"
+  best_week_gross: 296677
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2006-01-15"
+      gross: 144400
+      attendance: 2744
+      capacity_pct: 78.04
+      performances: 0
+    - week: "2006-01-22"
+      gross: 172353
+      attendance: 3300
+      capacity_pct: 70.39
+      performances: 0
+    - week: "2006-01-29"
+      gross: 193070
+      attendance: 3211
+      capacity_pct: 68.49
+      performances: 6
+    - week: "2006-02-05"
+      gross: 221390
+      attendance: 3769
+      capacity_pct: 80.4
+      performances: 8
+    - week: "2006-02-12"
+      gross: 232683
+      attendance: 3653
+      capacity_pct: 77.92
+      performances: 8
+    - week: "2006-02-19"
+      gross: 278767
+      attendance: 4122
+      capacity_pct: 87.93
+      performances: 8
+    - week: "2006-02-26"
+      gross: 284135
+      attendance: 4262
+      capacity_pct: 90.91
+      performances: 8
+    - week: "2006-03-05"
+      gross: 264151
+      attendance: 3774
+      capacity_pct: 80.5
+      performances: 8
+    - week: "2006-03-12"
+      gross: 296677
+      attendance: 4246
+      capacity_pct: 90.57
+      performances: 8
+    - week: "2006-03-19"
+      gross: 119496
+      attendance: 2072
+      capacity_pct: 88.4
+      performances: 4
+    - week: "2006-03-26"
+      gross: 221582
+      attendance: 3998
+      capacity_pct: 85.28
+      performances: 8
+    - week: "2006-04-02"
+      gross: 204718
+      attendance: 3630
+      capacity_pct: 77.43
+      performances: 8
+    - week: "2006-04-09"
+      gross: 199437
+      attendance: 3455
+      capacity_pct: 73.7
+      performances: 8
+    - week: "2006-04-16"
+      gross: 212827
+      attendance: 3707
+      capacity_pct: 79.07
+      performances: 8
+    - week: "2006-04-23"
+      gross: 210251
+      attendance: 3314
+      capacity_pct: 70.69
+      performances: 8
+    - week: "2006-04-30"
+      gross: 189921
+      attendance: 3008
+      capacity_pct: 64.16
+      performances: 8
+    - week: "2006-05-07"
+      gross: 183288
+      attendance: 3069
+      capacity_pct: 65.47
+      performances: 8
+    - week: "2006-05-14"
+      gross: 221650
+      attendance: 3628
+      capacity_pct: 77.39
+      performances: 8
+    - week: "2006-05-21"
+      gross: 171816
+      attendance: 2921
+      capacity_pct: 62.31
+      performances: 8
+    - week: "2006-05-28"
+      gross: 183172
+      attendance: 3268
+      capacity_pct: 69.71
+      performances: 8
+    - week: "2006-06-04"
+      gross: 136578
+      attendance: 2508
+      capacity_pct: 53.5
+      performances: 8
+    - week: "2006-06-11"
+      gross: 170114
+      attendance: 2831
+      capacity_pct: 60.39
+      performances: 8
+    - week: "2006-06-18"
+      gross: 190540
+      attendance: 3320
+      capacity_pct: 70.82
+      performances: 8
+    - week: "2006-06-25"
+      gross: 207936
+      attendance: 3636
+      capacity_pct: 77.56
+      performances: 8
+    - week: "2006-07-02"
+      gross: 209408
+      attendance: 3816
+      capacity_pct: 81.4
+      performances: 8
+    - week: "2006-07-09"
+      gross: 166776
+      attendance: 3053
+      capacity_pct: 74.43
+      performances: 7
+    - week: "2006-07-16"
+      gross: 178540
+      attendance: 3234
+      capacity_pct: 78.84
+      performances: 7
+    - week: "2006-07-23"
+      gross: 194412
+      attendance: 3376
+      capacity_pct: 82.3
+      performances: 7
+    - week: "2006-07-30"
+      gross: 214110
+      attendance: 3723
+      capacity_pct: 90.76
+      performances: 7
+    - week: "2006-08-06"
+      gross: 261357
+      attendance: 3806
+      capacity_pct: 92.78
+      performances: 7
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Bridge & Tunnel
@@ -34,8 +302,14 @@ sources:
 | Previewed from | — |
 | Closed | 2006-08-06 |
 | Performances | 213 |
-| Theatre | Hayes Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hayes Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +317,15 @@ sources:
 | --- | --- |
 | Performer | Sarah Jones |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -81,6 +363,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Beverly Jenkins |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -90,17 +376,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Aurora Productions |
 | theatre owner / operator | Donald Tick |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 30 |
+| First report | 2006-01-15 |
+| Last report | 2006-08-06 |
+| Total gross | $6,135,555 |
+| Paid attendance | 102,454 |
+| Reported performances | 213 |
+| Average ticket | $59.89 |
+| Average capacity | 76.7% |
+| Best week | 2006-03-12 · $296,677 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

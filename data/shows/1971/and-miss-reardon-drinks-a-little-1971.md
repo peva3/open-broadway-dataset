@@ -1,30 +1,182 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323239"
 title: "And Miss Reardon Drinks a Little"
 slug: "and-miss-reardon-drinks-a-little-1971"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1971-02-25"
-closing_date: "1971-05-29"
-preview_date: null
-performances: 108
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1971-02-25"
+  closing: "1971-05-29"
+counts:
+  previews: null
+  performances: 108
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1971-02-25"
+      end: "1971-05-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Bob Stein"
+      performer: "Bill Macy"
+      person_id: "11198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catherine Reardon"
+      performer: "Estelle Parsons"
+      person_id: "31796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Reardon"
+      performer: "Julie Harris"
+      person_id: "61183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ceil Adams"
+      performer: "Nancy Marchand"
+      person_id: "83537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delivery Boy"
+      performer: "Paul Lieber"
+      person_id: "87783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fleur Stein"
+      performer: "Rae Allen"
+      person_id: "90908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Pentrano"
+      performer: "Virginia Payne"
+      person_id: "107988"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Barry Grove"
+      person_id: "8536"
+    - department: "direction"
+      role: "director"
+      name: "Melvin Bernhardt"
+      person_id: "78163"
+    - department: "design"
+      role: "scenic designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "costume designer"
+      name: "Sara Brook"
+      person_id: "98610"
+  producers:
+    - role: "producer (in association with)"
+      name: "Gordon Crowe"
+      person_id: "41262"
+    - role: "producer"
+      name: "Kenneth Waissman"
+      person_id: "63471"
+    - role: "assistant to the producer"
+      name: "Linda Ford"
+      person_id: "67745"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "And Miss Reardon Drinks a Little"
+  url: "https://en.wikipedia.org/wiki/And_Miss_Reardon_Drinks_a_Little"
+  pageid: 6516973
+  match_score: 4
+  summary: "And Miss Reardon Drinks a Little is an American play written by Paul Zindel. The story involves three sisters: Catherine, an alcoholic; Anna, a hypochondriac; and Ceil, an attention-starved socialite."
+  plot: "Paul Zindel's dark comedy explores the relationship among three very different sisters after the death of their mother in the early 1960s. Having been abandoned by their father in early childhood, Catherine, Ceil, and Anna Reardon were raised in a small apartment by their mother. The three ladies are educated and become members of their local school community. Anna Reardon becomes a chemistry teacher, Catherine Reardon the assistant principal, and Ceil (Reardon) Adams is the superintendent of schools.\nThe scene of the play is in the Reardon family apartment sisters Catherine and Anna are living following the death of their mother. Several months of caring for her sick mother only to see her pass has left Anna suffering a severe nervous breakdown. She has become a complete hypochondriac, obsessed with animals and rabies. She is also on an extended break from school for allegedly molesting a male student. Catherine's reaction to both her mother's death and her sister's ailment has been to drink \"a little\". She is consistently drunk throughout the show. Ceil did not have any sort of contact with the family while her mother was suffering, but rather ran off to marry her sister Catherine's boyfriend, Edward Adams (who never appears on stage).\nCeil has come to the Reardon home to coax Catherine into having Anna committed. Neither Anna nor Catherine is interested in anything their sister has to say. Halfway through dinner, which consists of zucchini and kiwi, Fleur Stein invades the family conversation. Fleur works in guidance at Anna and Catherine's school, and wishes to butter up Mrs. Adams in attempt to gain a better salary. She is very colorful and somewhat obnoxious, which her husband, Bob, makes perfectly clear once he arrives.\nAfter a humorous, but often bitter evening, Ceil demands that Anna be locked up. Catherine refuses this demand, and Ceil essentially abandons the two women to take care of each other."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # And Miss Reardon Drinks a Little
 
 *Original play · opened 25 February 1971 at the Morosco Theatre, New York*
+
+## Summary
+
+And Miss Reardon Drinks a Little is an American play written by Paul Zindel. The story involves three sisters: Catherine, an alcoholic; Anna, a hypochondriac; and Ceil, an attention-starved socialite.
 
 ## Run
 
@@ -34,8 +186,14 @@ sources:
 | Previewed from | — |
 | Closed | 1971-05-29 |
 | Performances | 108 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,7 +207,15 @@ sources:
 | Fleur Stein | Rae Allen |
 | Mrs. Pentrano | Virginia Payne |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -78,6 +244,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Kenneth Waissman |
 | producer (in association with) | Gordon Crowe |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -85,18 +259,38 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to mr. aronstein | Larry Metzler |
 | playwright | Paul Zindel |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Paul Zindel's dark comedy explores the relationship among three very different sisters after the death of their mother in the early 1960s. Having been abandoned by their father in early childhood, Catherine, Ceil, and Anna Reardon were raised in a small apartment by their mother. The three ladies are educated and become members of their local school community. Anna Reardon becomes a chemistry teacher, Catherine Reardon the assistant principal, and Ceil (Reardon) Adams is the superintendent of schools.
+The scene of the play is in the Reardon family apartment sisters Catherine and Anna are living following the death of their mother. Several months of caring for her sick mother only to see her pass has left Anna suffering a severe nervous breakdown. She has become a complete hypochondriac, obsessed with animals and rabies. She is also on an extended break from school for allegedly molesting a male student. Catherine's reaction to both her mother's death and her sister's ailment has been to drink "a little". She is consistently drunk throughout the show. Ceil did not have any sort of contact with the family while her mother was suffering, but rather ran off to marry her sister Catherine's boyfriend, Edward Adams (who never appears on stage).
+Ceil has come to the Reardon home to coax Catherine into having Anna committed. Neither Anna nor Catherine is interested in anything their sister has to say. Halfway through dinner, which consists of zucchini and kiwi, Fleur Stein invades the family conversation. Fleur works in guidance at Anna and Catherine's school, and wishes to butter up Mrs. Adams in attempt to gain a better salary. She is very colorful and somewhat obnoxious, which her husband, Bob, makes perfectly clear once he arrives.
+After a humorous, but often bitter evening, Ceil demands that Anna be locked up. Catherine refuses this demand, and Ceil essentially abandons the two women to take care of each other.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [And Miss Reardon Drinks a Little](https://en.wikipedia.org/wiki/And_Miss_Reardon_Drinks_a_Little) (CC BY-SA).

@@ -1,25 +1,411 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321041"
 title: "Sleepy Hollow"
 slug: "sleepy-hollow-1948"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1948-06-03"
-closing_date: "1948-06-12"
-preview_date: null
-performances: 12
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "St. James Theatre"
-  city: "New York"
-  id: "5077"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1948-06-03"
+  closing: "1948-06-12"
+counts:
+  previews: null
+  performances: 12
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "St. James Theatre (Broadway)"
+      city: "New York"
+      start: "1948-06-03"
+      end: "1948-06-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Hans Van Ripper"
+      performer: "Alan Shay"
+      person_id: "1929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenny"
+      performer: "Ann Dunbar"
+      person_id: "5253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Van Brunt"
+      performer: "Bert Wilcox"
+      person_id: "9936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katrina Van Tassel"
+      performer: "Betty Jane Watson"
+      person_id: "10660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacob Van Tassel"
+      performer: "Bobby White"
+      person_id: "12352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teena"
+      performer: "Doreen Lane"
+      person_id: "24579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Lady from New Haven"
+      performer: "Dorothy Bird"
+      person_id: "24881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilhelmina"
+      performer: "Ellen Repp"
+      person_id: "29994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick"
+      performer: "Franklin Wagner"
+      person_id: "36203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ichabod Crane"
+      performer: "Gil Lamb"
+      person_id: "40441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brom \"Bones\" Van Brunt"
+      performer: "Hayes Gordon"
+      person_id: "44682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walt"
+      performer: "James Starbuck"
+      person_id: "52174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Van Ripper"
+      performer: "Jean Handzlik"
+      person_id: "53581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret"
+      performer: "Jo Sullivan"
+      person_id: "55782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joost"
+      performer: "John Russell"
+      person_id: "58467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chris"
+      performer: "John Ward"
+      person_id: "58785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth"
+      performer: "Kaja Sumsten"
+      person_id: "61707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Van Hooten"
+      performer: "Ken Foley"
+      person_id: "63157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian"
+      performer: "Kenneth Remo"
+      person_id: "63426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roelf"
+      performer: "Larry Robbins"
+      person_id: "64783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Van Brunt"
+      performer: "Laura Pierpont"
+      person_id: "64995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stuyveling Van Doorn"
+      performer: "Lewis Scholle"
+      person_id: "67058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertha"
+      performer: "Margaret Ritter"
+      person_id: "72624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie"
+      performer: "Margery Oldroyd"
+      person_id: "72789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eva"
+      performer: "Mary McCarty"
+      person_id: "76080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Van Ripper"
+      performer: "Morley Evans"
+      person_id: "81829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lena"
+      performer: "Peggy Ferris"
+      person_id: "88549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Balt"
+      performer: "Ray Drakeley"
+      person_id: "91505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin Van Horsen"
+      performer: "Richard Rhoades"
+      person_id: "93082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hilda"
+      performer: "Robin Sloan"
+      person_id: "95179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luther"
+      performer: "Russell George"
+      person_id: "96944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Van Tassel"
+      performer: "Ruth McDevitt"
+      person_id: "97314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Piet"
+      performer: "Shaun O'Brien"
+      person_id: "99573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greta"
+      performer: "Sylvia Lane"
+      person_id: "102673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Van Tassel"
+      performer: "Thomas Hoier"
+      person_id: "104534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conscience"
+      performer: "Tyrone Kearney"
+      person_id: "106372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willie Van Twiller"
+      performer: "Walter Butterworth"
+      person_id: "108962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hendrick"
+      performer: "Ward Garner"
+      person_id: "109434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ike"
+      performer: "William Ferguson"
+      person_id: "110606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cotton Mather"
+      performer: "William Mende"
+      person_id: "111170"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Elie Siegmaster"
+      person_id: "29319"
+    - department: "music"
+      role: "composer"
+      name: "George Lessner"
+      person_id: "39033"
+    - department: "music"
+      role: "orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "conductor"
+      name: "Irving Actman"
+      person_id: "48714"
+    - department: "music"
+      role: "lyricist"
+      name: "Russell Maloney"
+      person_id: "96976"
+    - department: "direction"
+      role: "choreographer"
+      name: "Anna Sokolow"
+      person_id: "5696"
+    - department: "direction"
+      role: "director"
+      name: "John O'Shaughnessy"
+      person_id: "58264"
+    - department: "design"
+      role: "costume designer"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "producer"
+      name: "Lorraine Lester"
+      person_id: "68745"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Sleepy Hollow
@@ -34,8 +420,14 @@ sources:
 | Previewed from | — |
 | Closed | 1948-06-12 |
 | Performances | 12 |
-| Theatre | St. James Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | St. James Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -82,7 +474,11 @@ sources:
 | Wilhelmina | Ellen Repp |
 | Willie Van Twiller | Walter Butterworth |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -114,18 +510,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Lorraine Lester |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

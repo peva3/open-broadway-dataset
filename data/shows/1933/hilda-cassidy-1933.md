@@ -1,25 +1,251 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316423"
 title: "Hilda Cassidy"
 slug: "hilda-cassidy-1933"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1933-05-04"
-closing_date: null
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1933-05-04"
+  closing: null
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1933-05-04"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Leo O'Brien (Act II)"
+      performer: "Bobbie Thomas"
+      person_id: "12232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danny Sheridan"
+      performer: "Charles Moyer"
+      person_id: "16767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leo O'Brien (Act III)"
+      performer: "David Morris"
+      person_id: "22079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claire Cassidy (Act II)"
+      performer: "Edna Hagan"
+      person_id: "27444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marty O'Brien (Act III)"
+      performer: "Edward Emerson"
+      person_id: "27847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nevins"
+      performer: "Fred Knight"
+      person_id: "36500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Miller"
+      performer: "Frieda Altman"
+      person_id: "37158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max Holman"
+      performer: "George Greenberg"
+      person_id: "38809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruffo"
+      performer: "George Spelvin"
+      person_id: "39424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francis Foley"
+      performer: "Gregory Deane"
+      person_id: "41958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Connie Dugan"
+      performer: "Harry Hanlon"
+      person_id: "44033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Cassidy"
+      performer: "Howard Phillips"
+      person_id: "47509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marty O'Brien (Act II)"
+      performer: "Jackie Clark"
+      person_id: "50790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. O'Brien"
+      performer: "Jeanne Wardley"
+      person_id: "54052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony"
+      performer: "Joseph Olney"
+      person_id: "59894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Kimmel"
+      performer: "Josephine Deffry"
+      person_id: "60170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claire Cassidy (Act III)"
+      performer: "Margaret Barker"
+      person_id: "72287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herman Bauer"
+      performer: "Max Beck"
+      person_id: "77296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hilda Cassidy"
+      performer: "Stella Adler"
+      person_id: "101030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mamie Kimmel"
+      performer: "Sylvia Field"
+      person_id: "102649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kelly"
+      performer: "William B Mercer"
+      person_id: "110207"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Marcel Strauss"
+      person_id: "72094"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
+  producers:
+    - role: "producer"
+      name: "Inc. Robert Stephens"
+      person_id: "94845"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Hilda Cassidy
@@ -34,8 +260,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 4 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -63,7 +295,15 @@ sources:
 | Tom Cassidy | Howard Phillips |
 | Tony | Joseph Olney |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,25 +323,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Inc. Robert Stephens |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Henry Lieferant |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

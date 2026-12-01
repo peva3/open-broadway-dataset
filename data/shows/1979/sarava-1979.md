@@ -1,25 +1,360 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7018"
 title: "Sarava"
 slug: "sarava-1979"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1979-02-12"
-closing_date: "1979-06-17"
-preview_date: null
-performances: 101
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Mark Hellinger Theatre"
-  city: "New York"
-  id: "5053"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1979-02-12"
+  closing: "1979-06-17"
+counts:
+  previews: null
+  performances: 101
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Mark Hellinger Theatre"
+      city: "New York"
+      start: "1979-02-12"
+      end: "1979-06-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Adrienne Frimet"
+      person_id: "1219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antonio"
+      performer: "Alan Abrams"
+      person_id: "1741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dona Paiva"
+      performer: "Betty Walker"
+      person_id: "10847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Brenda Garratt"
+      person_id: "12716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dionisia"
+      performer: "Carol Jean Lewis"
+      person_id: "14744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Kottke"
+      person_id: "21930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Costas"
+      performer: "Doncharles Manning"
+      person_id: "24417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Donna Cyrus"
+      person_id: "24435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frank Cruz"
+      person_id: "35339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Freida Ann Williams"
+      person_id: "37142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gaetan Young"
+      person_id: "37491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ivson Polk"
+      person_id: "49166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack Neubeck"
+      person_id: "50530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jane Judge"
+      person_id: "52636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senhor Baldez"
+      performer: "John Brigleb"
+      person_id: "56967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Leslie Wolfe"
+      person_id: "57980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Casino Owner"
+      performer: "Ken Waller"
+      person_id: "63244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Lloyd Sannes"
+      person_id: "68264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marlène Danielle"
+      person_id: "74903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teo"
+      performer: "Michael Ingram"
+      person_id: "78783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michelle Stubbs"
+      person_id: "79452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vadinho"
+      performer: "P J Benjamin"
+      person_id: "86460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosalia"
+      performer: "Randy Graff"
+      person_id: "91366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arigof"
+      performer: "Roderick Spencer Sibert"
+      person_id: "95290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Steve J. Ace"
+      person_id: "101529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Thelma Anne Nevitt"
+      person_id: "104010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flor"
+      performer: "Tovah Feldshuh"
+      person_id: "106033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Trudie Green"
+      person_id: "106245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wilfredo Suarez"
+      person_id: "109889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wynonna Smith"
+      person_id: "112176"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Daniel Troob"
+      person_id: "21081"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Dom Salvador"
+      person_id: "23857"
+    - department: "music"
+      role: "composer"
+      name: "Mitch Leigh"
+      person_id: "81171"
+    - department: "music"
+      role: "bookwriter/lyricist"
+      name: "N Richard Nash"
+      person_id: "83265"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Peter Larson"
+      person_id: "89288"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Joseph Pugliese"
+      person_id: "59930"
+    - department: "direction"
+      role: "director"
+      name: "Rick Atwell"
+      person_id: "93308"
+    - department: "design"
+      role: "lighting designer"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "sound designer"
+      name: "Robert Kerzman"
+      person_id: "94346"
+    - department: "design"
+      role: "scenic designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "hair designer"
+      name: "Vincent Tucker"
+      person_id: "107479"
+  producers:
+    - role: "producer"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "producer (original producer)"
+      name: "Mitch Leigh"
+      person_id: "81171"
+  crew:
+    - role: "stage manager"
+      name: "Douglas F Goodman"
+      person_id: "25659"
+    - role: "assistant stage manager"
+      name: "John Brigleb"
+      person_id: "56967"
+    - role: "production manager"
+      name: "Nicholas Russiyan"
+      person_id: "84610"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Sarava
@@ -34,8 +369,14 @@ sources:
 | Previewed from | — |
 | Closed | 1979-06-17 |
 | Performances | 101 |
-| Theatre | Mark Hellinger Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Mark Hellinger Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,7 +388,24 @@ sources:
 | Costas | Doncharles Manning |
 | Dionisia | Carol Jean Lewis |
 | Dona Paiva | Betty Walker |
-| Ensemble | Adrienne Frimet, Brenda Garratt, David Kottke, Donna Cyrus, Frank Cruz, Freida Ann Williams, Gaetan Young, Ivson Polk, Jack Neubeck, Jane Judge, John Leslie Wolfe, Marlène Danielle, Michelle Stubbs, Steve J. Ace, Thelma Anne Nevitt, Trudie Green, Wilfredo Suarez, Wynonna Smith |
+| Ensemble | Steve J. Ace |
+| Ensemble | Thelma Anne Nevitt |
+| Ensemble | Trudie Green |
+| Ensemble | Wilfredo Suarez |
+| Ensemble | Wynonna Smith |
+| Ensemble | Adrienne Frimet |
+| Ensemble | Brenda Garratt |
+| Ensemble | David Kottke |
+| Ensemble | Donna Cyrus |
+| Ensemble | Frank Cruz |
+| Ensemble | Freida Ann Williams |
+| Ensemble | Gaetan Young |
+| Ensemble | Ivson Polk |
+| Ensemble | Jack Neubeck |
+| Ensemble | Jane Judge |
+| Ensemble | John Leslie Wolfe |
+| Ensemble | Marlène Danielle |
+| Ensemble | Michelle Stubbs |
 | Flor | Tovah Feldshuh |
 | Policeman | Lloyd Sannes |
 | Rosalia | Randy Graff |
@@ -55,7 +413,11 @@ sources:
 | Teo | Michael Ingram |
 | Vadinho | P J Benjamin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -102,6 +464,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production manager | Nicholas Russiyan |
 | stage manager | Douglas F Goodman |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -111,17 +477,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on novel) | Jorge Amado |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

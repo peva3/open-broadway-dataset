@@ -1,30 +1,377 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314050"
 title: "Victoria Regina"
 slug: "victoria-regina-1938"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1938-10-03"
-closing_date: null
-preview_date: null
-performances: 87
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1938-10-03"
+  closing: null
+counts:
+  previews: null
+  performances: 87
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1938-10-03"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Second Queen's Gentleman"
+      performer: "A. C. Fothringham Lysons"
+      person_id: "138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benjamin Disraeli"
+      performer: "Abraham Sofaer"
+      person_id: "628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Richards"
+      performer: "Albert Froome"
+      person_id: "2082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Ernest"
+      performer: "Alexander Clark"
+      person_id: "2597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Maidservant"
+      performer: "Augusta Roeland"
+      person_id: "7704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchess of Kent"
+      performer: "Babette Feist"
+      person_id: "8038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady-in-Waiting"
+      performer: "Beatrice Moreland"
+      person_id: "8846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Melbourne"
+      performer: "Charles Francis"
+      person_id: "16301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Princess"
+      performer: "Edith Carew"
+      person_id: "27030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Queen's Gentleman"
+      performer: "Edward Jones"
+      person_id: "28026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Court Usher"
+      performer: "Edward Martyn"
+      person_id: "28118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Princess"
+      performer: "Elsie Grant"
+      person_id: "30350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queen's Grandson"
+      performer: "Eugene Schiel"
+      person_id: "32439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchess of Sutherland"
+      performer: "Eva Leonard Boyne"
+      person_id: "32626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Imperial Highness"
+      performer: "Felix Brown"
+      person_id: "33604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fourth Princess"
+      performer: "Frances Hunt"
+      person_id: "34678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Foreign Prince"
+      performer: "George Denham"
+      person_id: "38598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Queen's Gentleman"
+      performer: "Guy Moneypenny"
+      person_id: "42358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archbishop of Canterbury"
+      performer: "Harry Plimmer"
+      person_id: "44308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victoria"
+      performer: "\"i\" Helen Hayes"
+      person_id: "45267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Arthur Bigge"
+      performer: "Herschel Martin"
+      person_id: "46892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queen's Attendant"
+      performer: "Hitous Gray"
+      person_id: "47094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Foreign Prince"
+      performer: "Ian Maple"
+      person_id: "47938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Grace"
+      performer: "Izetta Jewel"
+      person_id: "49204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Oakley"
+      performer: "James Bedford"
+      person_id: "51210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Brown"
+      performer: "James Gibson"
+      person_id: "51560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Jane"
+      performer: "Kate Warriner"
+      person_id: "62138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Princess"
+      performer: "Merryl Boyden"
+      person_id: "78307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Anson"
+      performer: "Oswald Marshall"
+      person_id: "86302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Muriel"
+      performer: "Pamela Henry May"
+      person_id: "86641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Footman"
+      performer: "Raymond Johnson"
+      person_id: "91737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Footman"
+      performer: "Robert Von Rigel"
+      person_id: "94935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queen's Granddaughter"
+      performer: "Shirley Poirier"
+      person_id: "99944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Grey"
+      performer: "Tom Woods"
+      person_id: "105681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Conyngham"
+      performer: "Wallace Widdecombe"
+      person_id: "108855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Albert"
+      performer: "Werner Bateman"
+      person_id: "109725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Footman"
+      performer: "William Bishop"
+      person_id: "110259"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (stage director)"
+      name: "Peter Mather"
+      person_id: "89324"
+  producers:
+    - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+  crew:
+    - role: "assistant stage manager"
+      name: "David Gray Jr."
+      person_id: "21791"
+    - role: "stage manager"
+      name: "Tom Woods"
+      person_id: "105681"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Victoria Regina (play)"
+  url: "https://en.wikipedia.org/wiki/Victoria_Regina_%28play%29"
+  pageid: 38502245
+  match_score: 11
+  summary: "Victoria Regina is a 1934 play by Laurence Housman about Queen Victoria, staged privately in London in 1935, produced on Broadway in 1935, and given its British public premiere in 1937."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Victoria Regina
 
 *Revival play · opened 03 October 1938 at the Martin Beck Theatre, New York*
+
+## Summary
+
+Victoria Regina is a 1934 play by Laurence Housman about Queen Victoria, staged privately in London in 1935, produced on Broadway in 1935, and given its British public premiere in 1937.
 
 ## Run
 
@@ -34,15 +381,22 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 87 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | A Court Usher | Edward Martyn |
-| A Footman | Raymond Johnson, Robert Von Rigel |
+| A Footman | Raymond Johnson |
+| A Footman | Robert Von Rigel |
 | A Maidservant | Augusta Roeland |
 | An Imperial Highness | Felix Brown |
 | Archbishop of Canterbury | Harry Plimmer |
@@ -70,20 +424,33 @@ sources:
 | Queen's Grandson | Eugene Schiel |
 | Royal Footman | William Bishop |
 | Second Foreign Prince | George Denham |
-| Second Princess | Edith Carew, Elsie Grant |
+| Second Princess | Edith Carew |
+| Second Princess | Elsie Grant |
 | Second Queen's Gentleman | A. C. Fothringham Lysons |
 | Sir Arthur Bigge | Herschel Martin |
 | Third Foreign Prince | Ian Maple |
 | Third Queen's Gentleman | Edward Jones |
 | Victoria | "i" Helen Hayes |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
 | director (stage director) | Peter Mather |
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -101,24 +468,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | David Gray Jr. |
 | stage manager | Tom Woods |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Laurence Housman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Victoria Regina (play)](https://en.wikipedia.org/wiki/Victoria_Regina_%28play%29) (CC BY-SA).

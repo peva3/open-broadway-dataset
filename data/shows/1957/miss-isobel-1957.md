@@ -1,30 +1,180 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321311"
 title: "Miss Isobel"
 slug: "miss-isobel-1957"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1957-12-26"
-closing_date: "1958-02-08"
-preview_date: null
-performances: 53
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1957-12-26"
+  closing: "1958-02-08"
+counts:
+  previews: null
+  performances: 53
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1957-12-26"
+      end: "1958-02-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Nurse"
+      performer: "Dinnie Smith"
+      person_id: "23606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ling"
+      performer: "Edith King"
+      person_id: "27110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howard"
+      performer: "John Randolph"
+      person_id: "58402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellen"
+      performer: "Kathleen McGuire"
+      person_id: "62522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miriam Ackroyd"
+      performer: "Nancy Marchand"
+      person_id: "83537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robin"
+      performer: "Peter Lazer"
+      person_id: "89292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew McNeil"
+      performer: "Robert Duke"
+      person_id: "94012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ackroyd"
+      performer: "Shirley Booth"
+      person_id: "99891"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Cedric Hardwicke"
+      person_id: "15686"
+    - department: "design"
+      role: "lighting designer"
+      name: "Lee Watson"
+      person_id: "65761"
+    - department: "design"
+      role: "scenic designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+  producers:
+    - role: "producer"
+      name: "Leonard Sillman"
+      person_id: "66451"
+  crew:
+    - role: "production stage manager"
+      name: "Morty Halpern"
+      person_id: "81961"
+    - role: "stage manager"
+      name: "William Krot"
+      person_id: "111014"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Miss Isobel"
+  url: "https://en.wikipedia.org/wiki/Miss_Isobel"
+  pageid: 63851749
+  match_score: 6
+  summary: "Miss Isobel is a 1957 play by Michael Plant and Dennis Webb."
+  plot: "An elderly lady regresses to her childhood."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Miss Isobel
 
 *Original play · opened 26 December 1957 at the Royale Theatre, New York*
+
+## Summary
+
+Miss Isobel is a 1957 play by Michael Plant and Dennis Webb.
 
 ## Run
 
@@ -34,8 +184,14 @@ sources:
 | Previewed from | — |
 | Closed | 1958-02-08 |
 | Performances | 53 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +206,15 @@ sources:
 | Nurse | Dinnie Smith |
 | Robin | Peter Lazer |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,6 +243,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Morty Halpern |
 | stage manager | William Krot |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -86,17 +254,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Denis Webb |
 | production associate | Jacqueline Adams |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+An elderly lady regresses to her childhood.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Miss Isobel](https://en.wikipedia.org/wiki/Miss_Isobel) (CC BY-SA).

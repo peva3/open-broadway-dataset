@@ -1,31 +1,202 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323506"
 title: "Too True to Be Good"
 slug: "too-true-to-be-good-1963"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1963-03-12"
-closing_date: "1963-06-01"
-preview_date: null
-performances: 94
-intermissions: 0
-run_minutes: null
-theatre:
-  name: null
-  city: null
-  id: "0"
-  verified: false
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1963-03-12"
+  closing: "1963-06-01"
+counts:
+  previews: null
+  performances: 94
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "The Elder"
+      performer: "Cedric Hardwicke"
+      person_id: "15686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Meek"
+      performer: "Charles Gerald"
+      person_id: "16342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Tallboys"
+      performer: "Cyril Ritchard"
+      person_id: "20275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Meek"
+      performer: "David Wayne"
+      person_id: "22407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Mopply"
+      performer: "DeAnn Mears"
+      person_id: "22523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Nurse"
+      performer: "Eileen Heckart"
+      person_id: "28759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Patient"
+      performer: "Glynis Johns"
+      person_id: "41178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Mopply"
+      performer: "Lillian Gish"
+      person_id: "67383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Tallboys"
+      performer: "Ramon Bieri"
+      person_id: "91242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Fielding"
+      performer: "Ray Middleton"
+      person_id: "91582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Burglar"
+      performer: "Robert Preston"
+      person_id: "94680"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Mitch Leigh"
+      person_id: "81171"
+    - department: "direction"
+      role: "director"
+      name: "Albert Marre"
+      person_id: "2158"
+    - department: "design"
+      role: "costume designer"
+      name: "Edith Lutyens"
+      person_id: "27129"
+    - department: "design"
+      role: "lighting designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+  producers:
+    - role: "associate producer"
+      name: "Robert M Newsom"
+      person_id: "94472"
+  crew:
+    - role: "stage manager"
+      name: "Ian Cadenhead"
+      person_id: "47901"
+    - role: "production stage manager"
+      name: "James S Gelb"
+      person_id: "52116"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Too True to Be Good"
+  url: "https://en.wikipedia.org/wiki/Too_True_to_Be_Good"
+  pageid: 26261765
+  match_score: 4
+  summary: "Too True to Be Good (1932) is a comedy written by playwright George Bernard Shaw at the age of 76. Subtitled \"A Collection of Stage Sermons by a Fellow of the Royal Society of Literature\", it moves from surreal allegory to the \"stage sermons\" in which characters discuss political, scientific and other developments of the day. The second act of the play contains a character based on Shaw's friend T. E. Lawrence."
+  plot: "A talking Microbe complains that he is beginning to feel ill, since he has become infected by the sick Patient whom he himself infects. The Patient is the daughter of Mrs Mopply, whose children have been dying of the illness one by one. The Patient feels that her life is empty and pointless. When her nurse Susan and the nurse's boyfriend Aubrey are  discovered attempting to steal the Patient's jewels, the Patient is delighted. She suggests that they should sell the jewels and pretend to kidnap her so that she can experience life away from her stifling home. The three leave. The Microbe tells the audience that the actual plot of the play is now over, and that the rest will just be a lot of talking.\nThe three escapees arrive at a fort in a jungle, at an outpost of the British Empire governed by Colonel Tallboys. Susan pretends to be a Countess, arriving with her brother and maid. They soon discover that the real ruler of the area is the seemingly diffident Private Napoleon Alexander Trotsky Meek. When rebellious natives attack the fort, the Colonel merely paints a watercolour, leaving Meek to confront them. The trio now find that they too are infected by boredom, as life in the wild tropics is as empty as it was back in Britain.\nMrs Mopply and Aubrey's father, The Elder, come to the fort looking for the missing trio. The characters engage in lengthy philosophical discussions about science, religion and politics. The Elder, an atheist, debates religion with Sergeant Fielding, a soldier undergoing a crisis of faith. After the Colonel hits Mrs Mopply on the head with an umbrella, she fails to recognise her own daughter. As a result, she and the Patient become friends for the first time and leave together. Left alone, Aubrey concludes that \"we have outgrown our religion, outgrown our political system, outgrown our own strength of mind and character”."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "theatre-unknown"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Too True to Be Good
 
-*Revival play · opened 12 March 1963 at the *
+*Revival play · opened 12 March 1963 at the venue unknown*
+
+## Summary
+
+Too True to Be Good (1932) is a comedy written by playwright George Bernard Shaw at the age of 76. Subtitled "A Collection of Stage Sermons by a Fellow of the Royal Society of Literature", it moves from surreal allegory to the "stage sermons" in which characters discuss political, scientific and other developments of the day. The second act of the play contains a character based on Shaw's friend T. E. Lawrence.
 
 ## Run
 
@@ -35,23 +206,36 @@ sources:
 | Previewed from | — |
 | Closed | 1963-06-01 |
 | Performances | 94 |
-| Theatre |  |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | unknown |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Colonel Tallboys | Cyril Ritchard, Ramon Bieri |
-| Mrs. Mopply | DeAnn Mears, Lillian Gish |
-| Private Meek | Charles Gerald, David Wayne |
+| Colonel Tallboys | Cyril Ritchard |
+| Colonel Tallboys | Ramon Bieri |
+| Mrs. Mopply | DeAnn Mears |
+| Mrs. Mopply | Lillian Gish |
+| Private Meek | Charles Gerald |
+| Private Meek | David Wayne |
 | Sergeant Fielding | Ray Middleton |
 | The Burglar | Robert Preston |
 | The Elder | Cedric Hardwicke |
 | The Nurse | Eileen Heckart |
 | The Patient | Glynis Johns |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -87,6 +271,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | James S Gelb |
 | stage manager | Ian Cadenhead |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,18 +283,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | George Bernard Shaw |
 | production assistant | Jerry Zafer |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A talking Microbe complains that he is beginning to feel ill, since he has become infected by the sick Patient whom he himself infects. The Patient is the daughter of Mrs Mopply, whose children have been dying of the illness one by one. The Patient feels that her life is empty and pointless. When her nurse Susan and the nurse's boyfriend Aubrey are  discovered attempting to steal the Patient's jewels, the Patient is delighted. She suggests that they should sell the jewels and pretend to kidnap her so that she can experience life away from her stifling home. The three leave. The Microbe tells the audience that the actual plot of the play is now over, and that the rest will just be a lot of talking.
+The three escapees arrive at a fort in a jungle, at an outpost of the British Empire governed by Colonel Tallboys. Susan pretends to be a Countess, arriving with her brother and maid. They soon discover that the real ruler of the area is the seemingly diffident Private Napoleon Alexander Trotsky Meek. When rebellious natives attack the fort, the Colonel merely paints a watercolour, leaving Meek to confront them. The trio now find that they too are infected by boredom, as life in the wild tropics is as empty as it was back in Britain.
+Mrs Mopply and Aubrey's father, The Elder, come to the fort looking for the missing trio. The characters engage in lengthy philosophical discussions about science, religion and politics. The Elder, an atheist, debates religion with Sergeant Fielding, a soldier undergoing a crisis of faith. After the Colonel hits Mrs Mopply on the head with an umbrella, she fails to recognise her own daughter. As a result, she and the Patient become friends for the first time and leave together. Left alone, Aubrey concludes that "we have outgrown our religion, outgrown our political system, outgrown our own strength of mind and character”.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is not in the theatre reference table.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `theatre-unknown`, `no-understudies`
+Flags: `theatre-unknown`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Too True to Be Good](https://en.wikipedia.org/wiki/Too_True_to_Be_Good) (CC BY-SA).

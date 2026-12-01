@@ -1,30 +1,424 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2201"
 title: "Everybody's Welcome"
 slug: "everybody-s-welcome-1931"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1931-10-13"
-closing_date: null
-preview_date: null
-performances: 139
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-10-13"
+  closing: null
+counts:
+  previews: null
+  performances: 139
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1931-10-13"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Buddy Hill"
+      performer: "Andrew Carr"
+      person_id: "4669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louella Carroll"
+      performer: "Ann Pennington"
+      person_id: "5385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albertina Rasch Girl"
+      performer: "Beatrice Lauri"
+      person_id: "8822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace"
+      performer: "Bernice Lee"
+      person_id: "9752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carl Duart"
+      person_id: "14261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Kent"
+      performer: "Cecil Lean"
+      person_id: "15600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles Garland"
+      person_id: "16334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles McClelland"
+      person_id: "16717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Clark Leston"
+      person_id: "18721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Donald Gordon"
+      person_id: "24253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Koster"
+      person_id: "25208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen"
+      performer: "Edna Hedin"
+      person_id: "27448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edwin Murray"
+      person_id: "28554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elsie Duffy"
+      person_id: "30326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Etna Ross"
+      person_id: "32272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Evan Ritter"
+      person_id: "32724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polly Bascom"
+      performer: "Frances Williams"
+      person_id: "34878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gladys Carter"
+      person_id: "40741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Cathway"
+      performer: "Harriette Lake"
+      person_id: "43632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Hazzard Newberry"
+      person_id: "44836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helen Hawkins"
+      person_id: "45264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack Barratt"
+      person_id: "50064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack Moore"
+      person_id: "50513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kelly"
+      performer: "Jack Ross"
+      person_id: "50618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Biny Hatfield"
+      performer: "Jack Sheehan"
+      person_id: "50651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Geroge Kent"
+      performer: "Jean Newcombe"
+      person_id: "53688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Dancer"
+      performer: "Louise Carr"
+      person_id: "69384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albertina Rasch Girl"
+      performer: "Louise Hansen"
+      person_id: "69471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Platt"
+      performer: "Lucille Osborne"
+      person_id: "69933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Brooks"
+      person_id: "75629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trixie"
+      performer: "Naida Pahl"
+      person_id: "83328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve Merrick"
+      performer: "Oscar Shaw"
+      person_id: "86270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty"
+      performer: "Phoebe Wallace"
+      person_id: "89982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gilbert Morrell"
+      performer: "Roy Roberts"
+      person_id: "96616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albertina Rasch Girl"
+      performer: "Ruth Cook"
+      person_id: "97105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sally Lynne"
+      person_id: "97954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laundryman"
+      performer: "Spencer Barnes"
+      person_id: "100670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albertina Rasch Girl"
+      performer: "Tesha Pearson"
+      person_id: "103592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Drunk"
+      performer: "Thomas Harty"
+      person_id: "104520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albertina Rasch Girl"
+      performer: "Una Ralph"
+      person_id: "106420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Virginia Davis"
+      person_id: "107848"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Irving Kahal"
+      person_id: "48765"
+    - department: "music"
+      role: "composer (additional music)"
+      name: "Manning Sherwin"
+      person_id: "71878"
+    - department: "music"
+      role: "musical director"
+      name: "\"ii\" Tom Jones"
+      person_id: "105460"
+    - department: "direction"
+      role: "choreographer"
+      name: "William Holbrook"
+      person_id: "110863"
+    - department: "direction"
+      role: "director"
+      name: "William Mollison"
+      person_id: "111192"
+    - department: "design"
+      role: "costume designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
+    - department: "design"
+      role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Everybody's Welcome"
+  url: "https://en.wikipedia.org/wiki/Everybody%27s_Welcome"
+  pageid: 23662173
+  match_score: 6
+  summary: "Everybody's Welcome is a musical comedy with a book by Lambert Carroll, lyrics by Irving Kahal, and music by Sammy Fain. The musical has two acts and a prologue. Based on Up Pops the Devil by Frances Goodrich and Albert Hackett, the musical's plot centers on an un-married couple, Ann Cathway and Steve Merrick, living in Greenwich Village. The musical is best known for originating the song \"As Time Goes By\", with music and lyrics by Herman Hupfeld. The song was part of the \"additional material\" provided for the musical by songwriters other than Kahal and Fain. It is the only music from this work that has not been lost.\nThe musical ran at the Shubert Theater in New York City from October 31, 1931, to February 13, 1932, for a total of 139 performances.  The musical starred Harriette Lake as Ann Cathway, Oscar Shaw as Steve Merrick, Ann Pennington as Louella Carroll, Jack Sheehan as Biny Hatfield and Frances Williams as Polly Bascom.  It was directed by William Mollison and choreographed by William Holbrook."
+  plot: "Setting: The rehearsal hall in \"Biny\" Hatfield's Dancing Academy, New York City; a studio apartment in Greenwich Village; and Proxy's Theatre, Broadway.\nSteve, an aspiring novelist, is suffering from writer's block. His live-in girlfriend Ann is a former chorus girl who decides to go back to work on the stage in order to give her partner space to work on his writing. Both eventually come to suspect the other of having an affair. Eventually their problems resolve after Ann announces she is pregnant with their child."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Everybody's Welcome
 
 *Original musical · opened 13 October 1931 at the Shubert Theatre (Broadway), New York*
+
+## Summary
+
+Everybody's Welcome is a musical comedy with a book by Lambert Carroll, lyrics by Irving Kahal, and music by Sammy Fain. The musical has two acts and a prologue. Based on Up Pops the Devil by Frances Goodrich and Albert Hackett, the musical's plot centers on an un-married couple, Ann Cathway and Steve Merrick, living in Greenwich Village. The musical is best known for originating the song "As Time Goes By", with music and lyrics by Herman Hupfeld. The song was part of the "additional material" provided for the musical by songwriters other than Kahal and Fain. It is the only music from this work that has not been lost.
+The musical ran at the Shubert Theater in New York City from October 31, 1931, to February 13, 1932, for a total of 139 performances.  The musical starred Harriette Lake as Ann Cathway, Oscar Shaw as Steve Merrick, Ann Pennington as Louella Carroll, Jack Sheehan as Biny Hatfield and Frances Williams as Polly Bascom.  It was directed by William Mollison and choreographed by William Holbrook.
 
 ## Run
 
@@ -34,20 +428,47 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 139 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | A Drunk | Thomas Harty |
-| Albertina Rasch Girl | Beatrice Lauri, Louise Hansen, Ruth Cook, Tesha Pearson, Una Ralph |
+| Albertina Rasch Girl | Tesha Pearson |
+| Albertina Rasch Girl | Una Ralph |
+| Albertina Rasch Girl | Louise Hansen |
+| Albertina Rasch Girl | Beatrice Lauri |
+| Albertina Rasch Girl | Ruth Cook |
 | Ann Cathway | Harriette Lake |
 | Betty | Phoebe Wallace |
 | Biny Hatfield | Jack Sheehan |
 | Buddy Hill | Andrew Carr |
-| Ensemble | Carl Duart, Charles Garland, Charles McClelland, Clark Leston, Donald Gordon, Dorothy Koster, Edwin Murray, Elsie Duffy, Etna Ross, Evan Ritter, Gladys Carter, Hazzard Newberry, Helen Hawkins, Jack Barratt, Jack Moore, Mary Brooks, Sally Lynne, Virginia Davis |
+| Ensemble | Virginia Davis |
+| Ensemble | Carl Duart |
+| Ensemble | Charles Garland |
+| Ensemble | Charles McClelland |
+| Ensemble | Clark Leston |
+| Ensemble | Donald Gordon |
+| Ensemble | Dorothy Koster |
+| Ensemble | Edwin Murray |
+| Ensemble | Elsie Duffy |
+| Ensemble | Etna Ross |
+| Ensemble | Evan Ritter |
+| Ensemble | Gladys Carter |
+| Ensemble | Hazzard Newberry |
+| Ensemble | Helen Hawkins |
+| Ensemble | Jack Barratt |
+| Ensemble | Jack Moore |
+| Ensemble | Mary Brooks |
+| Ensemble | Sally Lynne |
 | George Kent | Cecil Lean |
 | Gilbert Morrell | Roy Roberts |
 | Grace | Bernice Lee |
@@ -62,7 +483,11 @@ sources:
 | Steve Merrick | Oscar Shaw |
 | Trixie | Naida Pahl |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -92,25 +517,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Lambert Carroll |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Setting: The rehearsal hall in "Biny" Hatfield's Dancing Academy, New York City; a studio apartment in Greenwich Village; and Proxy's Theatre, Broadway.
+Steve, an aspiring novelist, is suffering from writer's block. His live-in girlfriend Ann is a former chorus girl who decides to go back to work on the stage in order to give her partner space to work on his writing. Both eventually come to suspect the other of having an affair. Eventually their problems resolve after Ann announces she is pregnant with their child.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Everybody's Welcome](https://en.wikipedia.org/wiki/Everybody%27s_Welcome) (CC BY-SA).

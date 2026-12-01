@@ -1,30 +1,146 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321607"
 title: "Before You Go"
 slug: "before-you-go-1968"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1968-01-11"
-closing_date: "1968-02-03"
-preview_date: null
-performances: 29
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Henry Miller's Theatre"
-  city: "New York"
-  id: "5039"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1968-01-11"
+  closing: "1968-02-03"
+counts:
+  previews: null
+  performances: 29
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Henry Miller's Theatre"
+      city: "New York"
+      start: "1968-01-11"
+      end: "1968-02-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Man"
+      performer: "Gene Trobnic"
+      person_id: "38044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman"
+      performer: "Marian Seldes"
+      person_id: "73238"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Mark Gordon"
+      person_id: "74640"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "costume designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+  producers:
+    - role: "associate producer"
+      name: "Inc. Peregrine Prods"
+      person_id: "88908"
+    - role: "producer"
+      name: "Peter Moreau"
+      person_id: "89343"
+  crew:
+    - role: "stage manager"
+      name: "Gill Dennis"
+      person_id: "40548"
+    - role: "production stage manager"
+      name: "Stephen Gardner"
+      person_id: "101271"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Before You Go (play)"
+  url: "https://en.wikipedia.org/wiki/Before_You_Go_%28play%29"
+  pageid: 39683851
+  match_score: 13
+  summary: "Before You Go is a 1968 comedy play by Lawrence Holofcener about the relationship between an actress and a sculptor.\nThe original Broadway production starred Marian Seldes and Gene Troobnick."
+  plot: "A sculptor is invited to a room by an actress."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Before You Go
 
 *Original play · opened 11 January 1968 at the Henry Miller's Theatre, New York*
+
+## Summary
+
+Before You Go is a 1968 comedy play by Lawrence Holofcener about the relationship between an actress and a sculptor.
+The original Broadway production starred Marian Seldes and Gene Troobnick.
 
 ## Run
 
@@ -34,8 +150,14 @@ sources:
 | Previewed from | — |
 | Closed | 1968-02-03 |
 | Performances | 29 |
-| Theatre | Henry Miller's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Henry Miller's Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +166,15 @@ sources:
 | Man | Gene Trobnic |
 | Woman | Marian Seldes |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -74,23 +204,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Stephen Gardner |
 | stage manager | Gill Dennis |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Lawrence Holofcener |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A sculptor is invited to a room by an actress.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Before You Go (play)](https://en.wikipedia.org/wiki/Before_You_Go_%28play%29) (CC BY-SA).

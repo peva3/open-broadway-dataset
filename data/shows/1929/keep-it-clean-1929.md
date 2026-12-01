@@ -1,30 +1,241 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320406"
 title: "Keep It Clean"
 slug: "keep-it-clean-1929"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1929-06-24"
-closing_date: "1929-07-06"
-preview_date: null
-performances: 16
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Selwyn Theatre"
-  city: "New York"
-  id: "7063"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1929-06-24"
+  closing: "1929-07-06"
+counts:
+  previews: null
+  performances: 16
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Selwyn Theatre"
+      city: "New York"
+      start: "1929-06-24"
+      end: "1929-07-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Don Kennelly"
+      person_id: "24009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Douglas Stanbury"
+      person_id: "25746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edith Murray"
+      person_id: "27151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frank Farnam"
+      person_id: "35442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helen Gleason"
+      person_id: "45220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jim Harkins"
+      person_id: "55485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jimmie O'Brien"
+      person_id: "55621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jimmy Carr's Orchestra"
+      person_id: "55647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jimmy Duffy"
+      person_id: "55654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Karol Kane"
+      person_id: "61952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mae Dailey"
+      person_id: "71525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Market Dancers"
+      person_id: "74857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Midgie Miller"
+      person_id: "79520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Amerique"
+      person_id: "81251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pauline Gaskins"
+      person_id: "88254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rosemary Ryder"
+      person_id: "96304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ted Marcel"
+      person_id: "103244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Will Morrissey"
+      person_id: "110018"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Homer Violinsky"
+      person_id: "47194"
+    - department: "direction"
+      role: "director"
+      name: "William Morrissey"
+      person_id: "111207"
+  producers:
+    - role: "producer"
+      name: "John Hickey Jr."
+      person_id: "57718"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Keep It Clean"
+  url: "https://en.wikipedia.org/wiki/Keep_It_Clean"
+  pageid: 30501412
+  match_score: 4
+  summary: "Keep It Clean is a 1956 British black-and-white comedy film directed by David Paltenghi and starring Ronald Shiner and Joan Sims. The screenplay was by Carl Nystrom and R. F. Delderfield."
+  plot: "Advertising agent Bert Lane plans to market his brother-in-law Peter's new miracle cleaning machine. However, Bert's boss Mr. Bouncenboy wants him to advertise Mrs Anstey's famous crumpets, but Bert's cheesecake advertising slogans incur the wrath of Mrs Anstey and her Purity League, as well as that of his boss."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Keep It Clean
 
 *Unknown · opened 24 June 1929 at the Selwyn Theatre, New York*
+
+## Summary
+
+Keep It Clean is a 1956 British black-and-white comedy film directed by David Paltenghi and starring Ronald Shiner and Joan Sims. The screenplay was by Carl Nystrom and R. F. Delderfield.
 
 ## Run
 
@@ -34,16 +245,43 @@ sources:
 | Previewed from | — |
 | Closed | 1929-07-06 |
 | Performances | 16 |
-| Theatre | Selwyn Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Selwyn Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Ensemble | Amerique, Don Kennelly, Douglas Stanbury, Edith Murray, Frank Farnam, Helen Gleason, Jim Harkins, Jimmie O'Brien, Jimmy Carr's Orchestra, Jimmy Duffy, Karol Kane, Mae Dailey, Market Dancers, Midgie Miller, Pauline Gaskins, Rosemary Ryder, Ted Marcel, Will Morrissey |
+| Ensemble | Ted Marcel |
+| Ensemble | Will Morrissey |
+| Ensemble | Don Kennelly |
+| Ensemble | Douglas Stanbury |
+| Ensemble | Edith Murray |
+| Ensemble | Frank Farnam |
+| Ensemble | Helen Gleason |
+| Ensemble | Jim Harkins |
+| Ensemble | Jimmie O'Brien |
+| Ensemble | Jimmy Carr's Orchestra |
+| Ensemble | Jimmy Duffy |
+| Ensemble | Karol Kane |
+| Ensemble | Mae Dailey |
+| Ensemble | Market Dancers |
+| Ensemble | Midgie Miller |
+| Ensemble | Amerique |
+| Ensemble | Pauline Gaskins |
+| Ensemble | Rosemary Ryder |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -57,11 +295,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | William Morrissey |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | John Hickey Jr. |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -69,18 +319,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | bookwriter | Will Morrissey |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Advertising agent Bert Lane plans to market his brother-in-law Peter's new miracle cleaning machine. However, Bert's boss Mr. Bouncenboy wants him to advertise Mrs Anstey's famous crumpets, but Bert's cheesecake advertising slogans incur the wrath of Mrs Anstey and her Purity League, as well as that of his boss.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Keep It Clean](https://en.wikipedia.org/wiki/Keep_It_Clean) (CC BY-SA).

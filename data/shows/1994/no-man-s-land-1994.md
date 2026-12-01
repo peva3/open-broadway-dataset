@@ -1,30 +1,239 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324408"
 title: "No Man's Land"
 slug: "no-man-s-land-1994"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1994-01-27"
-closing_date: "1994-03-20"
-preview_date: null
-performances: 61
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Criterion Center Stage Right"
-  city: "New York"
-  id: "5271"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1994-01-27"
+  closing: "1994-03-20"
+counts:
+  previews: null
+  performances: 61
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Criterion Center Stage Right"
+      city: "New York"
+      start: "1994-01-27"
+      end: "1994-03-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Spooner"
+      performer: "Christopher Plummer"
+      person_id: "18134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hirst"
+      performer: "Jason Robards"
+      person_id: "53178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Briggs"
+      performer: "John Seitz"
+      person_id: "58530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Briggs"
+      performer: "Kevin McClarnon"
+      person_id: "63677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Foster"
+      performer: "Robert Carin"
+      person_id: "93850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Foster"
+      performer: "Tom Wood"
+      person_id: "105680"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "director"
+      name: "David Jones"
+      person_id: "21893"
+    - department: "direction"
+      role: "roundabout director of planning and development"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "sound designer"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Charles Kindl"
+      person_id: "16567"
+    - role: "production stage manager"
+      name: "Jay Adler"
+      person_id: "53230"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1994-01-09"
+  last_week: "1994-03-20"
+  weeks: 11
+  total_gross: 1278139
+  total_attendance: 39175
+  total_performances: 61
+  average_ticket: 32.63
+  average_capacity_pct: 94.2
+  best_week: "1994-03-20"
+  best_week_gross: 153376
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1994-01-09"
+      gross: 41120
+      attendance: 1311
+      capacity_pct: 87.58
+      performances: 0
+    - week: "1994-01-16"
+      gross: 115690
+      attendance: 3642
+      capacity_pct: 91.23
+      performances: 0
+    - week: "1994-01-23"
+      gross: 110926
+      attendance: 3772
+      capacity_pct: 94.49
+      performances: 0
+    - week: "1994-01-30"
+      gross: 100687
+      attendance: 3575
+      capacity_pct: 89.55
+      performances: 5
+    - week: "1994-02-06"
+      gross: 117089
+      attendance: 3826
+      capacity_pct: 95.84
+      performances: 8
+    - week: "1994-02-13"
+      gross: 107363
+      attendance: 3455
+      capacity_pct: 86.55
+      performances: 8
+    - week: "1994-02-20"
+      gross: 131517
+      attendance: 3935
+      capacity_pct: 98.57
+      performances: 8
+    - week: "1994-02-27"
+      gross: 127823
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1994-03-06"
+      gross: 133391
+      attendance: 3956
+      capacity_pct: 99.1
+      performances: 8
+    - week: "1994-03-13"
+      gross: 139157
+      attendance: 3921
+      capacity_pct: 98.22
+      performances: 8
+    - week: "1994-03-20"
+      gross: 153376
+      attendance: 3790
+      capacity_pct: 94.94
+      performances: 8
+wikipedia:
+  title: "No Man's Land (play)"
+  url: "https://en.wikipedia.org/wiki/No_Man%27s_Land_%28play%29"
+  pageid: 994504
+  match_score: 8
+  summary: "No Man's Land is a play by Harold Pinter written in 1974 and first produced and published in 1975. Its original production was at the Old Vic theatre in London by the National Theatre on 23 April 1975, and it later transferred to Wyndham's Theatre, July 1975 – January 1976, the Lyttelton Theatre April–May 1976, and New York's Longacre Theatre from October – December 1976. It returned to the Lyttelton from January – February 1977. It is a two-act play."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # No Man's Land
 
 *Revival play · opened 27 January 1994 at the Criterion Center Stage Right, New York*
+
+## Summary
+
+No Man's Land is a play by Harold Pinter written in 1974 and first produced and published in 1975. Its original production was at the Old Vic theatre in London by the National Theatre on 23 April 1975, and it later transferred to Wyndham's Theatre, July 1975 – January 1976, the Lyttelton Theatre April–May 1976, and New York's Longacre Theatre from October – December 1976. It returned to the Lyttelton from January – February 1977. It is a two-act play.
 
 ## Run
 
@@ -34,19 +243,35 @@ sources:
 | Previewed from | — |
 | Closed | 1994-03-20 |
 | Performances | 61 |
-| Theatre | Criterion Center Stage Right |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Criterion Center Stage Right, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Briggs | John Seitz, Kevin McClarnon |
-| Foster | Robert Carin, Tom Wood |
+| Briggs | John Seitz |
+| Briggs | Kevin McClarnon |
+| Foster | Tom Wood |
+| Foster | Robert Carin |
 | Hirst | Jason Robards |
 | Spooner | Christopher Plummer |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,6 +308,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Jay Adler |
 | stage manager | Charles Kindl |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -93,17 +322,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 1994-01-09 |
+| Last report | 1994-03-20 |
+| Total gross | $1,278,139 |
+| Paid attendance | 39,175 |
+| Reported performances | 61 |
+| Average ticket | $32.63 |
+| Average capacity | 94.2% |
+| Best week | 1994-03-20 · $153,376 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [No Man's Land (play)](https://en.wikipedia.org/wiki/No_Man%27s_Land_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

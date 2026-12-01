@@ -1,30 +1,448 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6852"
 title: "Redhead"
 slug: "redhead-1959"
+aliases:
+  - "La pelirroja (Spanish title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1959-02-05"
-closing_date: "1960-03-19"
-preview_date: null
-performances: 452
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "46th Street Theatre"
-  city: "New York"
-  id: "6906"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1959-02-05"
+  closing: "1960-03-19"
+counts:
+  previews: null
+  performances: 452
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "46th Street Theatre"
+      city: "New York"
+      start: "1959-02-05"
+      end: "1960-03-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Essie Whimple"
+      performer: "Allyn Ann McLerie"
+      person_id: "3894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Alton Ruff"
+      person_id: "4060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inez"
+      performer: "Bette Graham"
+      person_id: "10416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Bob Dixon"
+      person_id: "11975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jailer"
+      performer: "Buzz Miller"
+      person_id: "13616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Clifford Fearl"
+      person_id: "19076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maude Simpson"
+      performer: "Cynthia Latham"
+      person_id: "20213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dale Moreda"
+      person_id: "20534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "David Goldstein"
+      person_id: "21778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dean Taliaferro"
+      person_id: "22598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Dee Harless"
+      person_id: "22767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah Simpson"
+      performer: "Doris Rich"
+      person_id: "24744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Elaine King"
+      person_id: "28893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Street Performer"
+      performer: "Elizabeth Kerr"
+      person_id: "29642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Street Performer"
+      performer: "Elizabeth Kerr"
+      person_id: "29643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Essie Whimple"
+      performer: "Gwen Verdon"
+      person_id: "42421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Harvey Hohnecker"
+      person_id: "44572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Janie Janvier"
+      person_id: "53015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Baxter"
+      performer: "Jerry LaZarre"
+      person_id: "54960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joan Fagan"
+      person_id: "55900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "John Aristides"
+      person_id: "56786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Lankston"
+      person_id: "57944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "May"
+      performer: "Joy Nichols"
+      person_id: "60463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Kasimir Kokich"
+      person_id: "61972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Kelley Stephens"
+      person_id: "63051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Kevin Carlisle"
+      person_id: "63606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Larry Mitchell"
+      person_id: "64755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfy"
+      performer: "Lee Krieger"
+      person_id: "65646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Poppett"
+      performer: "Leonard Stone"
+      person_id: "66461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Liane Plane"
+      person_id: "67129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lydia Fredericks"
+      person_id: "70294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Margery Beddow"
+      person_id: "72765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Noel Parenti"
+      person_id: "85103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Pat Ferrier"
+      person_id: "86791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Charles Willingham"
+      performer: "Patrick Horgan"
+      person_id: "87200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Patti Karr"
+      person_id: "87352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inspector White"
+      performer: "Ralph Sumpter"
+      person_id: "91200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Reby Howells"
+      person_id: "91921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Baxter"
+      performer: "Richard Kiley"
+      person_id: "92876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Shev Rodgers"
+      person_id: "99853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Shirley de Burgh"
+      person_id: "99974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Stan Page"
+      person_id: "100800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howard Cavanaugh"
+      performer: "William LeMassena"
+      person_id: "111054"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Albert Hague"
+      person_id: "2098"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Roger Adams"
+      person_id: "95337"
+    - department: "direction"
+      role: "director/choreographer"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Donald McKayle"
+      person_id: "24327"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+  producers:
+    - role: "associate producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Robert Fryer"
+      person_id: "94126"
+  crew:
+    - role: "production manager"
+      name: "Robert Linden"
+      person_id: "94425"
+    - role: "stage manager"
+      name: "Ross Bowman"
+      person_id: "96385"
+    - role: "assistant stage manager"
+      name: "Walter Rinner"
+      person_id: "109282"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Redhead (musical)"
+  url: "https://en.wikipedia.org/wiki/Redhead_%28musical%29"
+  pageid: 2776216
+  match_score: 8
+  summary: "Redhead is a musical with music composed by Albert Hague and lyrics by Dorothy Fields, who with her brother, Herbert, along with Sidney Sheldon and David Shaw wrote the book/libretto. Set in London in the 1880s, around the time of Jack the Ripper, the musical is a murder mystery in the setting of a wax museum."
+  plot: "In Victorian London, the plain Essie Whimple works in the Simpson Sisters Wax Museum, run by her two aunts, Aunt Sarah and Aunt Maude. They show the murder of Ruth LaRue, an American chorus girl, at the museum. They are visited by the murdered women's co-workers and by Inspector White of Scotland Yard. Notable among them is Tom Baxter, a \"Strong Man.\" Essie, attracted to Tom, makes up a story about knowing who the killer is, and fakes an attempt on her life. She hides in Tom's show, and is turned into a \"Redhead.\""
+  awards_text: "The original cast album also tied with that of Gypsy: A Musical Fable for Best Broadway Show Album at the Grammy Awards for 1959 releases."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Redhead
 
 *Original musical · opened 05 February 1959 at the 46th Street Theatre, New York*
+
+## Summary
+
+Redhead is a musical with music composed by Albert Hague and lyrics by Dorothy Fields, who with her brother, Herbert, along with Sidney Sheldon and David Shaw wrote the book/libretto. Set in London in the 1880s, around the time of Jack the Ripper, the musical is a murder mystery in the setting of a wax museum.
 
 ## Run
 
@@ -34,16 +452,38 @@ sources:
 | Previewed from | — |
 | Closed | 1960-03-19 |
 | Performances | 452 |
-| Theatre | 46th Street Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | 46th Street Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Alfy | Lee Krieger |
-| Dancer | Alton Ruff, Dale Moreda, David Goldstein, Dean Taliaferro, Elaine King, Harvey Hohnecker, John Aristides, Kasimir Kokich, Kevin Carlisle, Liane Plane, Margery Beddow, Noel Parenti, Pat Ferrier, Patti Karr, Reby Howells, Shirley de Burgh |
-| Essie Whimple | Allyn Ann McLerie, Gwen Verdon |
+| Dancer | Dale Moreda |
+| Dancer | David Goldstein |
+| Dancer | Dean Taliaferro |
+| Dancer | Elaine King |
+| Dancer | Alton Ruff |
+| Dancer | Harvey Hohnecker |
+| Dancer | John Aristides |
+| Dancer | Kasimir Kokich |
+| Dancer | Kevin Carlisle |
+| Dancer | Liane Plane |
+| Dancer | Margery Beddow |
+| Dancer | Noel Parenti |
+| Dancer | Pat Ferrier |
+| Dancer | Patti Karr |
+| Dancer | Reby Howells |
+| Dancer | Shirley de Burgh |
+| Essie Whimple | Allyn Ann McLerie |
+| Essie Whimple | Gwen Verdon |
 | George Poppett | Leonard Stone |
 | Howard Cavanaugh | William LeMassena |
 | Inez | Bette Graham |
@@ -52,12 +492,28 @@ sources:
 | Maude Simpson | Cynthia Latham |
 | May | Joy Nichols |
 | Sarah Simpson | Doris Rich |
-| Singer | Bob Dixon, Clifford Fearl, Dee Harless, Janie Janvier, Joan Fagan, John Lankston, Kelley Stephens, Larry Mitchell, Lydia Fredericks, Shev Rodgers, Stan Page |
+| Singer | Stan Page |
+| Singer | Bob Dixon |
+| Singer | Clifford Fearl |
+| Singer | Dee Harless |
+| Singer | Janie Janvier |
+| Singer | Joan Fagan |
+| Singer | John Lankston |
+| Singer | Kelley Stephens |
+| Singer | Larry Mitchell |
+| Singer | Lydia Fredericks |
+| Singer | Shev Rodgers |
 | Sir Charles Willingham | Patrick Horgan |
-| Street Performer | Elizabeth Kerr, Elizabeth Kerr |
-| Tom Baxter | Jerry LaZarre, Richard Kiley |
+| Street Performer | Elizabeth Kerr |
+| Street Performer | Elizabeth Kerr |
+| Tom Baxter | Jerry LaZarre |
+| Tom Baxter | Richard Kiley |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -100,6 +556,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production manager | Robert Linden |
 | stage manager | Ross Bowman |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -112,17 +572,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production assistant to jean rosenthal | Marian Kinsella |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In Victorian London, the plain Essie Whimple works in the Simpson Sisters Wax Museum, run by her two aunts, Aunt Sarah and Aunt Maude. They show the murder of Ruth LaRue, an American chorus girl, at the museum. They are visited by the murdered women's co-workers and by Inspector White of Scotland Yard. Notable among them is Tom Baxter, a "Strong Man." Essie, attracted to Tom, makes up a story about knowing who the killer is, and fakes an attempt on her life. She hides in Tom's show, and is turned into a "Redhead."
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Redhead (musical)](https://en.wikipedia.org/wiki/Redhead_%28musical%29) (CC BY-SA).

@@ -1,30 +1,301 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321410"
 title: "Daughter of Silence"
 slug: "daughter-of-silence-1961"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1961-11-30"
-closing_date: "1961-12-30"
-preview_date: null
-performances: 36
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1961-11-30"
+  closing: "1961-12-30"
+counts:
+  previews: null
+  performances: 36
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1961-11-30"
+      end: "1961-12-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Antonio"
+      performer: "Al Viola"
+      person_id: "1699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge"
+      performer: "Allan Frank"
+      person_id: "3668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maddalena Barone"
+      performer: "Barbara Hayes"
+      person_id: "8248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louisa"
+      performer: "Barbara Scaasi"
+      person_id: "8376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "Daniel Ades"
+      person_id: "20855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francesco"
+      performer: "Dino Terranova"
+      person_id: "23619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ascolini"
+      performer: "Emlyn Williams"
+      person_id: "30817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant to the Defense"
+      performer: "Frank Savino"
+      person_id: "35936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Prosecutor"
+      performer: "Frederic Tozere"
+      person_id: "36840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "President of the Court"
+      performer: "Geoffrey Lumb"
+      person_id: "38209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Albertini"
+      performer: "Janet Margolin"
+      person_id: "52904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carrese"
+      performer: "Jeremiah Morris"
+      person_id: "54706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valeria"
+      performer: "Joanne Linville"
+      person_id: "56132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Emilio Galuzzi"
+      performer: "Joe De Santis"
+      person_id: "56289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "Lynn Morris"
+      person_id: "70460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giambattista Rosati"
+      performer: "Norman Shelly"
+      person_id: "85494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deodato"
+      performer: "Paul Rufo"
+      person_id: "87958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carlo"
+      performer: "Rip Torn"
+      person_id: "93428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "Robert J Lance"
+      person_id: "94289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria Rosati"
+      performer: "Ruth Volner"
+      person_id: "97466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "Sal Lombardo"
+      person_id: "97831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk of the Court"
+      performer: "VD Hughe"
+      person_id: "106511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luigi"
+      performer: "Vince Baggetta"
+      person_id: "107375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Manzoni"
+      performer: "Vincent Gardenia"
+      person_id: "107424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fra Bonifacio"
+      performer: "William Hansen"
+      person_id: "110801"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Vincent J Donehue"
+      person_id: "107437"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "scenic designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+  producers:
+    - role: "producer"
+      name: "Richard Halliday"
+      person_id: "92791"
+  crew:
+    - role: "stage manager"
+      name: "Paul Bertelsen"
+      person_id: "87459"
+    - role: "production stage manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Daughter of Silence"
+  url: "https://en.wikipedia.org/wiki/Daughter_of_Silence"
+  pageid: 51337801
+  match_score: 6
+  summary: "Daughter of Silence (1961) is a crime novel by Australian author Morris West.\nThe book was a best seller in Australia and was adapted into a play."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Daughter of Silence
 
 *Original play · opened 30 November 1961 at the Music Box Theatre, New York*
+
+## Summary
+
+Daughter of Silence (1961) is a crime novel by Australian author Morris West.
+The book was a best seller in Australia and was adapted into a play.
 
 ## Run
 
@@ -34,8 +305,14 @@ sources:
 | Previewed from | — |
 | Closed | 1961-12-30 |
 | Performances | 36 |
-| Theatre | Music Box Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -62,9 +339,20 @@ sources:
 | Sergeant Manzoni | Vincent Gardenia |
 | The Prosecutor | Frederic Tozere |
 | Valeria | Joanne Linville |
-| Villager | Daniel Ades, Lynn Morris, Robert J Lance, Sal Lombardo |
+| Villager | Daniel Ades |
+| Villager | Lynn Morris |
+| Villager | Robert J Lance |
+| Villager | Sal Lombardo |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -93,23 +381,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Randall Brooks |
 | stage manager | Paul Bertelsen |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Morris L West |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Daughter of Silence](https://en.wikipedia.org/wiki/Daughter_of_Silence) (CC BY-SA).

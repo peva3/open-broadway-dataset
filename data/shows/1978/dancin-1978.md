@@ -1,30 +1,320 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4173"
 title: "Dancin'"
 slug: "dancin-1978"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1978-03-27"
-closing_date: "1982-06-27"
-preview_date: null
-performances: 1774
-intermissions: 2
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1978-03-27"
+  closing: "1982-06-27"
+counts:
+  previews: null
+  performances: 1774
+  intermissions: 2
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1978-03-27"
+      end: "1982-06-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Ann Reinking"
+      person_id: "5393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Blane Savage"
+      person_id: "11890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Charles Ward"
+      person_id: "17122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Alternate"
+      performer: "Christine Colby"
+      person_id: "17902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Christopher Chadman"
+      person_id: "18039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Edward Love"
+      person_id: "28090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gail Benedict"
+      person_id: "37504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gregory B Drotar"
+      person_id: "41948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jill Cook"
+      person_id: "55375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Mineo"
+      person_id: "58173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Karen G Burke"
+      person_id: "61781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Linda Haberman"
+      person_id: "67755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "René Ceballos"
+      person_id: "92260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Richard Korthaze"
+      person_id: "92889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sandahl Bergman"
+      person_id: "98440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Vicki Frederick"
+      person_id: "107097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Wayne Cilento"
+      person_id: "109592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Alternate"
+      performer: "William Whitener"
+      person_id: "111706"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer/lyricist"
+      name: "Cynthia Weil"
+      person_id: "20241"
+    - department: "music"
+      role: "composer"
+      name: "Harry Warren"
+      person_id: "44499"
+    - department: "music"
+      role: "lyricist"
+      name: "Mike Stoller"
+      person_id: "79646"
+    - department: "music"
+      role: "associate conductor"
+      name: "Nicholas Archer"
+      person_id: "84531"
+    - department: "music"
+      role: "orchestrator"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "direction"
+      role: "director"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "choreographer (additional choreography)"
+      name: "Christopher Chadman"
+      person_id: "18039"
+    - department: "design"
+      role: "sound designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "scenic designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "hair designer"
+      name: "Romaine Green"
+      person_id: "95573"
+    - department: "design"
+      role: "costume designer"
+      name: "Willa Kim"
+      person_id: "110069"
+  producers:
+    - role: "producer"
+      name: "Columbia Pictures"
+      person_id: "19394"
+    - role: "executive producer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - role: "associate producer"
+      name: "Patty Grubman"
+      person_id: "87392"
+  crew:
+    - role: "stage manager"
+      name: "Perry Cline"
+      person_id: "88933"
+    - role: "production stage manager"
+      name: "Peter B Mumford"
+      person_id: "89005"
+    - role: "assistant stage manager"
+      name: "Richard Korthaze"
+      person_id: "92889"
+  orchestra:
+    - instrument: "drums"
+      performer: "Allen Herman"
+      person_id: "3773"
+      chair: null
+    - instrument: "trombone"
+      performer: "Art Baron"
+      person_id: "6775"
+      chair: null
+    - instrument: "bass"
+      performer: "David Moore"
+      person_id: "22077"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Lew Soloff"
+      person_id: "66975"
+      chair: null
+    - instrument: "keyboard 2"
+      performer: "Myles Chase"
+      person_id: "83101"
+      chair: null
+    - instrument: "piano"
+      performer: "Peter Phillips"
+      person_id: "89381"
+      chair: null
+    - instrument: "clarinet"
+      performer: "William Shadel"
+      person_id: "111482"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Dancin'"
+  url: "https://en.wikipedia.org/wiki/Dancin%27"
+  pageid: 8726704
+  match_score: 9
+  summary: "Dancin' is a musical revue created, directed, and choreographed by Bob Fosse and originally produced on Broadway in 1978. The plotless, dance-driven revue is a tribute to the art of dance, matched with a wide variety of music styles, from classical to jazz to American pop songs. The original production received seven 1978 Tony Award nominations, with Fosse winning for best choreography.\nOriginal cast member Wayne Cilento helmed the first Broadway revival in 2023."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Dancin'
 
 *Original revue · opened 27 March 1978 at the Broadhurst Theatre, New York*
+
+## Summary
+
+Dancin' is a musical revue created, directed, and choreographed by Bob Fosse and originally produced on Broadway in 1978. The plotless, dance-driven revue is a tribute to the art of dance, matched with a wide variety of music styles, from classical to jazz to American pop songs. The original production received seven 1978 Tony Award nominations, with Fosse winning for best choreography.
+Original cast member Wayne Cilento helmed the first Broadway revival in 2023.
 
 ## Run
 
@@ -34,18 +324,43 @@ sources:
 | Previewed from | — |
 | Closed | 1982-06-27 |
 | Performances | 1,774 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 2 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Dance Alternate | Christine Colby, William Whitener |
-| Performer | Ann Reinking, Blane Savage, Charles Ward, Christopher Chadman, Edward Love, Gail Benedict, Gregory B Drotar, Jill Cook, John Mineo, Karen G Burke, Linda Haberman, René Ceballos, Richard Korthaze, Sandahl Bergman, Vicki Frederick |
+| Dance Alternate | William Whitener |
+| Dance Alternate | Christine Colby |
+| Performer | Vicki Frederick |
+| Performer | Blane Savage |
+| Performer | Charles Ward |
+| Performer | Christopher Chadman |
+| Performer | Edward Love |
+| Performer | Gail Benedict |
+| Performer | Gregory B Drotar |
+| Performer | Ann Reinking |
+| Performer | Jill Cook |
+| Performer | John Mineo |
+| Performer | Karen G Burke |
+| Performer | Linda Haberman |
+| Performer | René Ceballos |
+| Performer | Richard Korthaze |
+| Performer | Sandahl Bergman |
 | Singer | Wayne Cilento |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -119,16 +434,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Dancin'](https://en.wikipedia.org/wiki/Dancin%27) (CC BY-SA).

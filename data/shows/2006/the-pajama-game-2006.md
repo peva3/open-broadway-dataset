@@ -1,30 +1,505 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6502"
 title: "The Pajama Game"
 slug: "the-pajama-game-2006"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "2006-02-23"
-closing_date: "2006-06-17"
-preview_date: null
-performances: 129
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "American Airlines Theatre"
-  city: "New York"
-  id: "5013"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2006-02-23"
+  closing: "2006-06-17"
+counts:
+  previews: null
+  performances: 129
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "American Airlines Theatre"
+      city: "New York"
+      start: "2006-02-23"
+      end: "2006-06-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Amber Stone"
+      person_id: "4227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carmen"
+      performer: "Bianca Marroquin"
+      person_id: "10992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virginia"
+      performer: "Bridget Berger"
+      person_id: "12983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lewie"
+      performer: "David Eggers"
+      person_id: "21695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shirley"
+      performer: "Debra Walton"
+      person_id: "22748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Devin Richards"
+      person_id: "23204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sid Sorokin"
+      performer: "Harry Connick Jr."
+      person_id: "43851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph"
+      performer: "Jeffrey Howard Schecter"
+      person_id: "54307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Poopsie"
+      performer: "Jennifer Cody"
+      person_id: "54509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mae"
+      performer: "Joyce Chittick"
+      person_id: "60497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha"
+      performer: "Kate Chapman"
+      person_id: "62007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Babe Williams"
+      performer: "Kelli O'Hara"
+      person_id: "63060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gladys"
+      performer: "Megan Lawrence"
+      person_id: "77963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cyrus"
+      performer: "Michael Evan Halling"
+      person_id: "78640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pop"
+      performer: "Michael McCormick"
+      person_id: "78958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hines"
+      performer: "Michael McKean"
+      person_id: "78974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael O'Donnell"
+      person_id: "79020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brenda"
+      performer: "Paula Leggett Chase"
+      person_id: "88150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prez"
+      performer: "Peter Benson"
+      person_id: "89024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hasler"
+      performer: "Richard Poe"
+      person_id: "93046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mabel"
+      performer: "Roz Ryan"
+      person_id: "96688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie"
+      performer: "Stephen Berger"
+      person_id: "101200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake"
+      performer: "Vince Pesce"
+      person_id: "107385"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "musical supervisor"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "lyricist"
+      name: "Jerry Ross"
+      person_id: "55013"
+    - department: "music"
+      role: "musical director"
+      name: "Rob Berman"
+      person_id: "93584"
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "roundabout director of artistic development / casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "director"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "direction"
+      role: "associate director"
+      name: "Marc Bruni"
+      person_id: "71986"
+    - department: "direction"
+      role: "roundabout associate artistic director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Vince Pesce"
+      person_id: "107385"
+    - department: "design"
+      role: "sound designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "scenic designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Jennifer Schriever"
+      person_id: "54603"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "costume designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Martin T Lopez"
+      person_id: "75374"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Mike Creason"
+      person_id: "79579"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Shoko Kambara"
+      person_id: "99984"
+  producers:
+    - role: "producer"
+      name: "James Fuld Jr."
+      person_id: "51533"
+    - role: "producer (by special arrangement with)"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+  crew:
+    - role: "production stage manager"
+      name: "David John O'Brien"
+      person_id: "21889"
+    - role: "assistant stage manager"
+      name: "Leslie C Lyter"
+      person_id: "66664"
+  orchestra:
+    - instrument: "cello"
+      performer: "Beth Sturdevant"
+      person_id: "10347"
+      chair: null
+    - instrument: "piano"
+      performer: "Chris Fenwick"
+      person_id: "17703"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Christian Jaudes"
+      person_id: "17826"
+      chair: null
+    - instrument: "guitar"
+      performer: "Jim Hershman"
+      person_id: "55488"
+      chair: null
+    - instrument: "trombone"
+      performer: "Joe Barati"
+      person_id: "56222"
+      chair: null
+    - instrument: "reeds"
+      performer: "John Winder"
+      person_id: "58848"
+      chair: null
+    - instrument: "violin"
+      performer: "Marilyn Reynolds"
+      person_id: "73871"
+      chair: null
+    - instrument: "bass"
+      performer: "Neil Caine"
+      person_id: "84108"
+      chair: null
+    - instrument: "drums"
+      performer: "Paul Pizutti"
+      person_id: "87913"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2006-01-22"
+  last_week: "2006-06-18"
+  weeks: 22
+  total_gross: 8885204
+  total_attendance: 120528
+  total_performances: 129
+  average_ticket: 73.72
+  average_capacity_pct: 97.9
+  best_week: "2006-04-30"
+  best_week_gross: 477030
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2006-01-22"
+      gross: 383326
+      attendance: 4130
+      capacity_pct: 95.07
+      performances: 0
+    - week: "2006-01-29"
+      gross: 425266
+      attendance: 5242
+      capacity_pct: 90.5
+      performances: 0
+    - week: "2006-02-05"
+      gross: 401640
+      attendance: 5232
+      capacity_pct: 90.33
+      performances: 0
+    - week: "2006-02-12"
+      gross: 404834
+      attendance: 5447
+      capacity_pct: 94.04
+      performances: 0
+    - week: "2006-02-19"
+      gross: 393501
+      attendance: 5271
+      capacity_pct: 91.0
+      performances: 0
+    - week: "2006-02-26"
+      gross: 301859
+      attendance: 4550
+      capacity_pct: 78.56
+      performances: 5
+    - week: "2006-03-05"
+      gross: 391711
+      attendance: 5864
+      capacity_pct: 101.24
+      performances: 8
+    - week: "2006-03-12"
+      gross: 394386
+      attendance: 5873
+      capacity_pct: 101.4
+      performances: 8
+    - week: "2006-03-19"
+      gross: 399289
+      attendance: 5853
+      capacity_pct: 101.05
+      performances: 8
+    - week: "2006-03-26"
+      gross: 402449
+      attendance: 5759
+      capacity_pct: 99.43
+      performances: 8
+    - week: "2006-04-02"
+      gross: 328808
+      attendance: 4407
+      capacity_pct: 101.45
+      performances: 6
+    - week: "2006-04-09"
+      gross: 398819
+      attendance: 5817
+      capacity_pct: 100.43
+      performances: 8
+    - week: "2006-04-16"
+      gross: 442869
+      attendance: 5861
+      capacity_pct: 101.19
+      performances: 8
+    - week: "2006-04-23"
+      gross: 404763
+      attendance: 5884
+      capacity_pct: 101.59
+      performances: 8
+    - week: "2006-04-30"
+      gross: 477030
+      attendance: 6592
+      capacity_pct: 101.17
+      performances: 9
+    - week: "2006-05-07"
+      gross: 368637
+      attendance: 5854
+      capacity_pct: 101.07
+      performances: 8
+    - week: "2006-05-14"
+      gross: 437193
+      attendance: 6587
+      capacity_pct: 101.09
+      performances: 9
+    - week: "2006-05-21"
+      gross: 434390
+      attendance: 5883
+      capacity_pct: 101.57
+      performances: 8
+    - week: "2006-05-28"
+      gross: 442180
+      attendance: 5875
+      capacity_pct: 101.43
+      performances: 8
+    - week: "2006-06-04"
+      gross: 475184
+      attendance: 5856
+      capacity_pct: 101.1
+      performances: 8
+    - week: "2006-06-11"
+      gross: 412546
+      attendance: 5102
+      capacity_pct: 100.67
+      performances: 7
+    - week: "2006-06-18"
+      gross: 364524
+      attendance: 3589
+      capacity_pct: 99.42
+      performances: 5
+wikipedia:
+  title: "The Pajama Game"
+  url: "https://en.wikipedia.org/wiki/The_Pajama_Game"
+  pageid: 538002
+  match_score: 9
+  summary: "The Pajama Game is a musical based on the 1953 novel 7½ Cents by Richard Bissell.\nThe book is by George Abbott and Richard Bissell; the music and lyrics are by Richard Adler and Jerry Ross. Dances were staged by Bob Fosse in his choreography debut. The story deals with labor troubles and romance in a pajama factory.\nThe original Broadway production opened on May 13, 1954, at the St. James Theatre, and ran for 1,063 performances, with a brief stop at the Shubert Theatre at the end of the run. It was revived in 1973, and again in 2006 by The Roundabout Theatre Company. The original production, produced by Frederick Brisson, Robert E. Griffith and Harold S. Prince, won a Tony Award for Best Musical. The 2006 Broadway revival won a Tony Award for Best Revival of a Musical.  The musical is a popular choice for community and school group productions.\nThe original West End production opened at the London Coliseum on October 13, 1955, where it ran for 588 performances."
+  plot: "Act I\nVernon Hines, the efficiency expert at the Sleep-Tite Pajama Factory in Cedar Rapids, Iowa, breaks the fourth wall to introduce the story (\"The Pajama Game Opening\"). Inside the factory, workers churn out pajamas at a backbreaking pace (\"Racing with the Clock\"). In the middle of this, Sid Sorokin has come from out of town to work in the factory as the new superintendent (\"A New Town Is a Blue Town\"). The union, led by Prez, is seeking a wage raise of seven-and-a-half cents an hour, though the company president, Myron Hasler, refuses to give way. Katherine \"Babe\" Williams is the leader of the Union Grievance Committee. Sid and Babe are in opposite camps, yet romantic interest is sparked at their first encounter. Despite cajoling from her fellow garment workers, Babe appears to reject Sid (\"I'm Not At All in Love\"). Meanwhile, Hines is in love with Gladys Hotchkiss, the company president's secretary, but is pushing her away with his jealous behavior. After witnessing a fight between the couple, Sid's secretary, Mabel, tries to help Hines break from his jealous ways (\"I'll Never Be Jealous Again\"). Meanwhile, Sid, rejected again by Babe, is forced to confide his feelings to a dictaphone (\"Hey There\").\nDuring the annual company picnic, kicked off with the official Sleep-Tite Company Anthem (\"Sleep-Tite\"), Hines demonstrates his knife throwing act while intoxicated, almost striking Babe while attempting to knock an apple off her head. Prez chases after Gladys, who rejects his advances (\"Her Is\"). Babe warms up to Sid, and they turn the entire picnic into a celebratory dance (\"Once a Year Day\"). As the picnic-goers head home, Prez turns his attentions to Mae, who responds in the positive far more quickly and aggressively than he'd expected (\"Her Is (Reprise)\"). At Babe's home, Sid's romantic overtures are deflected by Babe, who makes casual conversation on tangential subjects (\"Small Talk\"). Eventually the walls come down between the two, who admit their love for one another (\"There Once Was a Man\"), but their estrangement is reinforced when they return to the factory. A slow-down is staged by the union, strongly supported by Babe (\"Racing with the Clock (Reprise)\"). Sid, as factory superintendent, demands an \"honest day's work\" and threatens to fire slackers. Babe, however, is still determined to fight for their cause, and intentionally jams the factory line, causing a breakdown, and Sid reluctantly fires her. As she leaves, he begins to wonder again whether a romance with her is a mistake (\"Hey There (Reprise)\").\nAct II\nAt the Union meeting, after a rallying speech by Prez, Gladys (Mae in the 2006 revival) performs for the rest of the union, with \"the boys from the cutting room floor\" (\"Steam Heat\"). After the main meeting, the Grievance Committee meets at Babe's house, to discuss further tactics, such as mismatching sizes of pajamas and sewing the fly-buttons onto the bottoms such that they are likely to come off and leave their wearer pants-less. At the meeting, as Prez and Mae's relationship is waning, Sid arrives and tries to smooth things over with Babe. Despite her feelings for Sid, she pushes him away (\"Hey There (Reprise)\").\nBack at the factory, the girls reassure Hines, who is personally offended by the slow down, that he is doing nothing wrong (\"Think of the Time I Save\"). Hasler has a meeting in his office with Max, one of the company's traveling salesmen, about an incident that occurred in Peoria, Illinois. Hines is called in to try on pajama pants, which fall down in front of everybody just as Gladys walks in. Believing that he is fooling around, she angrily dismisses him. Sid, now convinced that Babe's championship of the union is justified, takes Gladys out for the evening to a night club, Hernando's Hideaway (\"Hernando's Hideaway\"), where he wheedles the key to the company's books from her. Hines and Babe each discover the pair and assume they are becoming romantically involved. Babe storms out, and Hines …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Pajama Game
 
 *Revival musical · opened 23 February 2006 at the American Airlines Theatre, New York*
+
+## Summary
+
+The Pajama Game is a musical based on the 1953 novel 7½ Cents by Richard Bissell.
+The book is by George Abbott and Richard Bissell; the music and lyrics are by Richard Adler and Jerry Ross. Dances were staged by Bob Fosse in his choreography debut. The story deals with labor troubles and romance in a pajama factory.
+The original Broadway production opened on May 13, 1954, at the St. James Theatre, and ran for 1,063 performances, with a brief stop at the Shubert Theatre at the end of the run. It was revived in 1973, and again in 2006 by The Roundabout Theatre Company. The original production, produced by Frederick Brisson, Robert E. Griffith and Harold S. Prince, won a Tony Award for Best Musical. The 2006 Broadway revival won a Tony Award for Best Revival of a Musical.  The musical is a popular choice for community and school group productions.
+The original West End production opened at the London Coliseum on October 13, 1955, where it ran for 588 performances.
 
 ## Run
 
@@ -34,8 +509,14 @@ sources:
 | Previewed from | — |
 | Closed | 2006-06-17 |
 | Performances | 129 |
-| Theatre | American Airlines Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | American Airlines Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -55,7 +536,8 @@ sources:
 | Mabel | Roz Ryan |
 | Mae | Joyce Chittick |
 | Martha | Kate Chapman |
-| Performer | Amber Stone, Michael O'Donnell |
+| Performer | Amber Stone |
+| Performer | Michael O'Donnell |
 | Poopsie | Jennifer Cody |
 | Pop | Michael McCormick |
 | Prez | Peter Benson |
@@ -64,7 +546,11 @@ sources:
 | Sid Sorokin | Harry Connick Jr. |
 | Virginia | Bridget Berger |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -145,16 +631,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on novel) | Richard Bissell |
 | synthesizer programmer | Andrew Barrett |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 22 |
+| First report | 2006-01-22 |
+| Last report | 2006-06-18 |
+| Total gross | $8,885,204 |
+| Paid attendance | 120,528 |
+| Reported performances | 129 |
+| Average ticket | $73.72 |
+| Average capacity | 97.9% |
+| Best week | 2006-04-30 · $477,030 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act I
+Vernon Hines, the efficiency expert at the Sleep-Tite Pajama Factory in Cedar Rapids, Iowa, breaks the fourth wall to introduce the story ("The Pajama Game Opening"). Inside the factory, workers churn out pajamas at a backbreaking pace ("Racing with the Clock"). In the middle of this, Sid Sorokin has come from out of town to work in the factory as the new superintendent ("A New Town Is a Blue Town"). The union, led by Prez, is seeking a wage raise of seven-and-a-half cents an hour, though the company president, Myron Hasler, refuses to give way. Katherine "Babe" Williams is the leader of the Union Grievance Committee. Sid and Babe are in opposite camps, yet romantic interest is sparked at their first encounter. Despite cajoling from her fellow garment workers, Babe appears to reject Sid ("I'm Not At All in Love"). Meanwhile, Hines is in love with Gladys Hotchkiss, the company president's secretary, but is pushing her away with his jealous behavior. After witnessing a fight between the couple, Sid's secretary, Mabel, tries to help Hines break from his jealous ways ("I'll Never Be Jealous Again"). Meanwhile, Sid, rejected again by Babe, is forced to confide his feelings to a dictaphone ("Hey There").
+During the annual company picnic, kicked off with the official Sleep-Tite Company Anthem ("Sleep-Tite"), Hines demonstrates his knife throwing act while intoxicated, almost striking Babe while attempting to knock an apple off her head. Prez chases after Gladys, who rejects his advances ("Her Is"). Babe warms up to Sid, and they turn the entire picnic into a celebratory dance ("Once a Year Day"). As the picnic-goers head home, Prez turns his attentions to Mae, who responds in the positive far more quickly and aggressively than he'd expected ("Her Is (Reprise)"). At Babe's home, Sid's romantic overtures are deflected by Babe, who makes casual conversation on tangential subjects ("Small Talk"). Eventually the walls come down between the two, who admit their love for one another ("There Once Was a Man"), but their estrangement is reinforced when they return to the factory. A slow-down is staged by the union, strongly supported by Babe ("Racing with the Clock (Reprise)"). Sid, as factory superintendent, demands an "honest day's work" and threatens to fire slackers. Babe, however, is still determined to fight for their cause, and intentionally jams the factory line, causing a breakdown, and Sid reluctantly fires her. As she leaves, he begins to wonder again whether a romance with her is a mistake ("Hey There (Reprise)").
+Act II
+At the Union meeting, after a rallying speech by Prez, Gladys (Mae in the 2006 revival) performs for the rest of the union, with "the boys from the cutting room floor" ("Steam Heat"). After the main meeting, the Grievance Committee meets at Babe's house, to discuss further tactics, such as mismatching sizes of pajamas and sewing the fly-buttons onto the bottoms such that they are likely to come off and leave their wearer pants-less. At the meeting, as Prez and Mae's relationship is waning, Sid arrives and tries to smooth things over with Babe. Despite her feelings for Sid, she pushes him away ("Hey There (Reprise)").
+Back at the factory, the girls reassure Hines, who is personally offended by the slow down, that he is doing nothing wrong ("Think of the Time I Save"). Hasler has a meeting in his office with Max, one of the company's traveling salesmen, about an incident that occurred in Peoria, Illinois. Hines is called in to try on pajama pants, which fall down in front of everybody just as Gladys walks in. Believing that he is fooling around, she angrily dismisses him. Sid, now convinced that Babe's championship of the union is justified, takes Gladys out for the evening to a night club, Hernando's Hideaway ("Hernando's Hideaway"), where he wheedles the key to the company's books from her. Hines and Babe each discover the pair and assume they are becoming romantically involved. Babe storms out, and Hines …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Pajama Game](https://en.wikipedia.org/wiki/The_Pajama_Game) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

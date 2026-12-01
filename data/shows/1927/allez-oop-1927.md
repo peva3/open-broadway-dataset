@@ -1,25 +1,266 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3148"
 title: "Allez-Oop!"
 slug: "allez-oop-1927"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1927-08-02"
-closing_date: null
-preview_date: null
-performances: 120
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Earl Carroll Theatre"
-  city: "New York"
-  id: "7211"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-08-02"
+  closing: null
+counts:
+  previews: null
+  performances: 120
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Earl Carroll Theatre"
+      city: "New York"
+      start: "1927-08-02"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Alan Moran"
+      person_id: "1885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bobby Watson"
+      person_id: "12350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Catherine Crandall"
+      person_id: "15351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Charles Butterworth"
+      person_id: "16030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Cliff O'Rourke"
+      person_id: "19043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lea"
+      person_id: "25796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Edgar Gardiner"
+      person_id: "26900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Esther Howard"
+      person_id: "31853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Evelyn Bennett"
+      person_id: "32808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "George Sisters"
+      person_id: "39408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gladys Yates"
+      person_id: "40897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Herman  Seamon"
+      person_id: "46770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Herman Bandes"
+      person_id: "46774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joan Karr"
+      person_id: "55941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joyce Booth"
+      person_id: "60486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lillian Burke"
+      person_id: "67302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lon Hascall"
+      person_id: "68463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Madeleine Fairbanks"
+      person_id: "71253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sydney Reynolds"
+      person_id: "102569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Valodia Vestoff"
+      person_id: "106658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Victor Moore"
+      person_id: "107209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Walter Feldkamp"
+      person_id: "109049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Wanda Valle"
+      person_id: "109413"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Charig Myers"
+      person_id: "15823"
+    - department: "music"
+      role: "lyricist"
+      name: "Leo Robin"
+      person_id: "66134"
+    - department: "direction"
+      role: "director"
+      name: "Carl Hemmer"
+      person_id: "14296"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Allez-Oop!
@@ -34,16 +275,48 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 120 |
-| Theatre | Earl Carroll Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Earl Carroll Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Alan Moran, Bobby Watson, Catherine Crandall, Charles Butterworth, Cliff O'Rourke, Edgar Gardiner, Esther Howard, Evelyn Bennett, George Sisters, Gladys Yates, Herman  Seamon, Herman Bandes, Joan Karr, Joyce Booth, Lea, Lillian Burke, Lon Hascall, Madeleine Fairbanks, Sydney Reynolds, Valodia Vestoff, Victor Moore, Walter Feldkamp, Wanda Valle |
+| Performer | Sydney Reynolds |
+| Performer | Valodia Vestoff |
+| Performer | Victor Moore |
+| Performer | Walter Feldkamp |
+| Performer | Wanda Valle |
+| Performer | Bobby Watson |
+| Performer | Catherine Crandall |
+| Performer | Charles Butterworth |
+| Performer | Alan Moran |
+| Performer | Cliff O'Rourke |
+| Performer | Lea |
+| Performer | Edgar Gardiner |
+| Performer | Esther Howard |
+| Performer | Evelyn Bennett |
+| Performer | George Sisters |
+| Performer | Gladys Yates |
+| Performer | Herman  Seamon |
+| Performer | Herman Bandes |
+| Performer | Joan Karr |
+| Performer | Joyce Booth |
+| Performer | Lillian Burke |
+| Performer | Lon Hascall |
+| Performer | Madeleine Fairbanks |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -58,25 +331,58 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Carl Hemmer |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | J P McEvoy |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,650 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324718"
 title: "Promises, Promises"
 slug: "promises-promises-2010"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "2010-04-25"
-closing_date: "2011-01-02"
-preview_date: null
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2010-04-25"
+  closing: "2011-01-02"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "2010-04-25"
+      end: "2011-01-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Eugene"
+      performer: "Adam Perry"
+      person_id: "814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Kreplinski"
+      performer: "Ashley Amber"
+      person_id: "7463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karl Kubelik"
+      performer: "Brian O'Brien"
+      person_id: "12922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Dobitch"
+      performer: "Brooks Ashmanskas"
+      person_id: "13086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ginger"
+      performer: "Cameron Adams"
+      person_id: "14034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orchestra Voice"
+      performer: "Chelsea Krombach"
+      person_id: "17459"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Dreyfuss"
+      performer: "Dick Latessa"
+      person_id: "23494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Olson"
+      performer: "Helen Anker"
+      person_id: "44971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marge MacDougall"
+      performer: "Katie Finneran"
+      person_id: "62755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie Roth"
+      performer: "Keith Kühl"
+      person_id: "62993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jesse Vanderhof"
+      performer: "Ken Land"
+      person_id: "63182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orchestra Voice"
+      performer: "Kristen Beth Williams"
+      person_id: "64129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fran Kubelik"
+      performer: "Kristin Chenoweth"
+      person_id: "64152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lum Ding Waiter"
+      performer: "Matt Loehr"
+      person_id: "76600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Matt Wall"
+      person_id: "76639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vivien"
+      performer: "Mayumi Miguel"
+      person_id: "77873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Polanski"
+      performer: "Megan Sikora"
+      person_id: "77974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nathan Balser"
+      person_id: "83910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara"
+      performer: "Nikki Renee Daniels"
+      person_id: "84849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike Kirkeby"
+      performer: "Peter Benson"
+      person_id: "89024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Night Watchman"
+      performer: "Ryan Watkinson"
+      person_id: "97572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kathy"
+      performer: "Sarah Jane Everman"
+      person_id: "98742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sarah O'Gleby"
+      person_id: "98778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chuck Baxter"
+      performer: "Sean Hayes"
+      person_id: "99137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Eichelberger"
+      performer: "Sean Martin Hingston"
+      person_id: "99149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J.D. Sheldrake"
+      performer: "Tony Goldwyn"
+      person_id: "105898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Wendi Bergamini"
+      person_id: "109679"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Burt Bacharach"
+      person_id: "13537"
+    - department: "music"
+      role: "dance music arranger"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "lyricist"
+      name: "Hal David"
+      person_id: "42875"
+    - department: "music"
+      role: "orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "conductor"
+      name: "Phil Reno"
+      person_id: "89615"
+    - department: "direction"
+      role: "associate director"
+      name: "Christopher Bailey"
+      person_id: "18008"
+    - department: "direction"
+      role: "director"
+      name: "Rob Ashford"
+      person_id: "93578"
+    - department: "direction"
+      role: "assistant director"
+      name: "Stephen Sposito"
+      person_id: "101407"
+    - department: "direction"
+      role: "fight director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "design"
+      role: "sound designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "costume designer"
+      name: "Bruce Pask"
+      person_id: "13230"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Carolyn Wong"
+      person_id: "15072"
+    - department: "design"
+      role: "lighting designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Jessica Pabst"
+      person_id: "55189"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Joanna Lynne Staub"
+      person_id: "56090"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "scenic designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Tom Watson"
+      person_id: "105667"
+  producers:
+    - role: "executive producer"
+      name: "Beth Williams"
+      person_id: "10352"
+    - role: "producer"
+      name: "Craig Zadan"
+      person_id: "20012"
+    - role: "producer (by arrangement with)"
+      name: "MGM On Stage"
+      person_id: "70891"
+    - role: "associate producer"
+      name: "Michael McCabeJoseph Smith"
+      person_id: "78955"
+  crew:
+    - role: "assistant stage manager"
+      name: "Alex Lyu Volckhausen"
+      person_id: "2514"
+    - role: "production manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "production stage manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "stage manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+  orchestra:
+    - instrument: "percussion"
+      performer: "Bill Hayes"
+      person_id: "11148"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Dan Urness"
+      person_id: "20761"
+      chair: null
+    - instrument: "guitar"
+      performer: "Ed Hamilton"
+      person_id: "26571"
+      chair: null
+    - instrument: "violin"
+      performer: "Elizabeth Lim Dutton"
+      person_id: "29655"
+      chair: null
+    - instrument: "trombone"
+      performer: "Jason Jackson"
+      person_id: "53139"
+      chair: null
+    - instrument: "cello"
+      performer: "Laura Bontrager"
+      person_id: "64859"
+      chair: null
+    - instrument: "reeds"
+      performer: "Les Scott"
+      person_id: "66611"
+      chair: null
+    - instrument: "viola"
+      performer: "Liuh Wen Ting"
+      person_id: "68115"
+      chair: null
+    - instrument: "keyboard 2"
+      performer: "Mat Eisenstein"
+      person_id: "76504"
+      chair: null
+    - instrument: "keyboard 1"
+      performer: "Matthew Perri"
+      person_id: "76752"
+      chair: null
+    - instrument: "bass"
+      performer: "Michael Kuennen"
+      person_id: "78867"
+      chair: null
+    - instrument: "drums"
+      performer: "Perry Cavari"
+      person_id: "88932"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2010-03-28"
+  last_week: "2011-01-02"
+  weeks: 41
+  total_gross: 42951936
+  total_attendance: 475458
+  total_performances: 289
+  average_ticket: 90.34
+  average_capacity_pct: 85.7
+  best_week: "2011-01-02"
+  best_week_gross: 1336579
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2010-03-28"
+      gross: 190790
+      attendance: 1747
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2010-04-04"
+      gross: 987073
+      attendance: 12001
+      capacity_pct: 98.14
+      performances: 0
+    - week: "2010-04-11"
+      gross: 842540
+      attendance: 12060
+      capacity_pct: 98.62
+      performances: 0
+    - week: "2010-04-18"
+      gross: 988313
+      attendance: 12050
+      capacity_pct: 86.22
+      performances: 0
+    - week: "2010-04-25"
+      gross: 912885
+      attendance: 13603
+      capacity_pct: 97.33
+      performances: 1
+    - week: "2010-05-02"
+      gross: 1097916
+      attendance: 13044
+      capacity_pct: 93.33
+      performances: 8
+    - week: "2010-05-09"
+      gross: 1175789
+      attendance: 13024
+      capacity_pct: 93.19
+      performances: 8
+    - week: "2010-05-16"
+      gross: 1218857
+      attendance: 13761
+      capacity_pct: 98.46
+      performances: 8
+    - week: "2010-05-23"
+      gross: 1189588
+      attendance: 12791
+      capacity_pct: 91.52
+      performances: 8
+    - week: "2010-05-30"
+      gross: 1065628
+      attendance: 11578
+      capacity_pct: 82.84
+      performances: 8
+    - week: "2010-06-06"
+      gross: 1028626
+      attendance: 11284
+      capacity_pct: 80.74
+      performances: 8
+    - week: "2010-06-13"
+      gross: 1104126
+      attendance: 12332
+      capacity_pct: 88.24
+      performances: 8
+    - week: "2010-06-20"
+      gross: 1237426
+      attendance: 13589
+      capacity_pct: 97.23
+      performances: 8
+    - week: "2010-06-27"
+      gross: 1311246
+      attendance: 13699
+      capacity_pct: 98.02
+      performances: 8
+    - week: "2010-07-04"
+      gross: 1116060
+      attendance: 13022
+      capacity_pct: 93.17
+      performances: 8
+    - week: "2010-07-11"
+      gross: 1179139
+      attendance: 13098
+      capacity_pct: 93.72
+      performances: 8
+    - week: "2010-07-18"
+      gross: 1202446
+      attendance: 13166
+      capacity_pct: 94.2
+      performances: 8
+    - week: "2010-07-25"
+      gross: 1219812
+      attendance: 13548
+      capacity_pct: 96.94
+      performances: 8
+    - week: "2010-08-01"
+      gross: 1162007
+      attendance: 13202
+      capacity_pct: 94.46
+      performances: 8
+    - week: "2010-08-08"
+      gross: 1148946
+      attendance: 12972
+      capacity_pct: 92.82
+      performances: 8
+    - week: "2010-08-15"
+      gross: 1093510
+      attendance: 12340
+      capacity_pct: 88.29
+      performances: 8
+    - week: "2010-08-22"
+      gross: 966150
+      attendance: 10901
+      capacity_pct: 78.0
+      performances: 8
+    - week: "2010-08-29"
+      gross: 985433
+      attendance: 11158
+      capacity_pct: 79.84
+      performances: 8
+    - week: "2010-09-05"
+      gross: 1006844
+      attendance: 10943
+      capacity_pct: 78.3
+      performances: 8
+    - week: "2010-09-12"
+      gross: 825154
+      attendance: 8962
+      capacity_pct: 64.12
+      performances: 8
+    - week: "2010-09-19"
+      gross: 902890
+      attendance: 10064
+      capacity_pct: 72.01
+      performances: 8
+    - week: "2010-09-26"
+      gross: 981598
+      attendance: 10474
+      capacity_pct: 74.94
+      performances: 8
+    - week: "2010-10-03"
+      gross: 995858
+      attendance: 11020
+      capacity_pct: 78.85
+      performances: 8
+    - week: "2010-10-10"
+      gross: 1116639
+      attendance: 11646
+      capacity_pct: 83.33
+      performances: 8
+    - week: "2010-10-17"
+      gross: 976880
+      attendance: 11644
+      capacity_pct: 83.31
+      performances: 8
+    - week: "2010-10-24"
+      gross: 991306
+      attendance: 11036
+      capacity_pct: 78.96
+      performances: 8
+    - week: "2010-10-31"
+      gross: 839883
+      attendance: 9482
+      capacity_pct: 67.84
+      performances: 8
+    - week: "2010-11-07"
+      gross: 906892
+      attendance: 9631
+      capacity_pct: 68.91
+      performances: 8
+    - week: "2010-11-14"
+      gross: 1073888
+      attendance: 11061
+      capacity_pct: 79.14
+      performances: 8
+    - week: "2010-11-21"
+      gross: 1006158
+      attendance: 10718
+      capacity_pct: 76.69
+      performances: 8
+    - week: "2010-11-28"
+      gross: 1077802
+      attendance: 11245
+      capacity_pct: 80.46
+      performances: 8
+    - week: "2010-12-05"
+      gross: 1154614
+      attendance: 11337
+      capacity_pct: 81.12
+      performances: 8
+    - week: "2010-12-12"
+      gross: 1239949
+      attendance: 12383
+      capacity_pct: 88.6
+      performances: 8
+    - week: "2010-12-19"
+      gross: 1117422
+      attendance: 11665
+      capacity_pct: 83.46
+      performances: 8
+    - week: "2010-12-26"
+      gross: 977274
+      attendance: 10098
+      capacity_pct: 72.25
+      performances: 8
+    - week: "2011-01-02"
+      gross: 1336579
+      attendance: 12079
+      capacity_pct: 86.43
+      performances: 8
+wikipedia:
+  title: "Promises, Promises (musical)"
+  url: "https://en.wikipedia.org/wiki/Promises%2C_Promises_%28musical%29"
+  pageid: 904910
+  match_score: 11
+  summary: "Promises, Promises is a musical with music by Burt Bacharach, lyrics by Hal David and a book by Neil Simon. It is based on the 1960 film The Apartment, written by Billy Wilder and I. A. L. Diamond. The story concerns a junior executive at an insurance company who seeks to climb the corporate ladder by allowing his apartment to be used by his married superiors for trysts.\nThe musical premiered in 1968 on Broadway with choreography by Michael Bennett and direction by Robert Moore. It starred Jerry Orbach as Chuck Baxter and Jill O'Hara as Fran Kubelik. It closed after 1,281 performances. A West End production opened in 1969 featuring Tony Roberts and Betty Buckley. The cast album was nominated for the Grammy Award for Best Musical Theater Album, and two songs from the show (the title tune and \"I'll Never Fall in Love Again\") became hit singles for Dionne Warwick."
+  plot: "Chuck Baxter is an ambitious bachelor and junior executive for a large insurance company, Consolidated Life, who expresses his frustrations and hopes for career advancement (\"Half as Big as Life\"). To curry favor with higher-ups in the company, he allows his apartment to be used for their romantic trysts in return for promises of promotion (\"Upstairs\"). Chuck has his own eye set on Fran Kubelik, a waitress in the company cafeteria whom he's always admired from a distance. While talking together she wonders if she will ever find someone to share her life with. Chuck hopes that she might notice him (\"You'll Think of Someone\").\nJ.D. Sheldrake, the company's powerful personnel director, notices the glowing reviews written by Chuck's superiors and deduces the reason for them.  He requests sole use of the apartment for his affairs in exchange for Chuck's long-awaited promotion and tickets to a basketball game (\"Our Little Secret\"). (In the 2010 revival, the song \"I Say a Little Prayer For You\" was added for a scene in which Fran tells female workmates about flowers she has received from a new \"mystery individual\".) Chuck asks Fran to attend the basketball game with him, and she agrees to meet him there after first having a drink with her soon-to-be ex-lover (\"She Likes Basketball\").\nFran's lover turns out to be the married Sheldrake. Fran wants to end the relationship, but Sheldrake talks her into spending the evening with him (\"Knowing When to Leave\"). Though Fran stands him up, Chuck forgives her. When he informs the other executives that his apartment is no longer available for their use, they express dismay (\"Where Can You Take a Girl?\"). Meanwhile,  Sheldrake wonders why he is drawn to affairs (\"Wanting Things\"). The scene shifts to the company Christmas party, where everyone is enjoying themselves (\"Turkey Lurkey Time\"). Miss Olsen, Sheldrake's secretary, reveals to Fran that she is simply the latest in a long line of Sheldrake's mistresses. The first-act curtain falls as Fran is driven to misery (\"A House is Not a Home\" in the 2010 revival), and Chuck discovers that Fran is the one Sheldrake has been taking to his apartment.\n\nA despondent Chuck spends Christmas Eve trying to drink away his troubles at a bar, where he meets another tipsy lonelyheart, Marge MacDougall, who agrees to come back to his apartment (\"A Fact Can Be a Beautiful Thing\"). In the meantime, at Chuck's apartment, Fran confronts Mr. Sheldrake about his earlier affairs. While he admits to the affairs, he declares his love for Fran, but tells her that he must leave in order to catch his train home to spend Christmas Eve with his family. A despairing Fran discovers Chuck's sleeping pills and takes the whole bottle (\"Whoever You Are\").\nWhen Chuck arrives with Marge, he discovers Fran on his bed.  After quickly disposing of Marge, a frantic Chuck gets his neighbor, Dr. Dreyfuss, to come over and together they save her life.  The next morning Chuck calls Sheldrake to let him know what happened. Sheldrake says he can't leave for the city without his wife knowing and asks Chuck to take care of Fran (\"Christmas Day\").\nOver the next few days Chuck and Dreyfuss try to keep Fran's spirits up to prevent a relapse into suicidal behavior (\"A Young Pretty Girl Like You\"). Chuck and Fran play gin rummy and discuss their problems, growing closer (\"I'll Never Fall In Love Again\"). Mr. Kirkeby, one of Chuck's former 'clients', discovers that Fran has been staying at Chuck's apartment, so as revenge for cutting him and the others off from using the apartment he tells Fran's overly protective brother where she has been staying.  Karl Kubelik then comes to the apartment to collect her, and believing that Chuck is the cause of her current state he punches Chuck.\nMiss Olsen soon discovers that Sheldrake's actions led to Fran almost killing herself. She quits her job and tells Mrs. Sheldrake all about her husband's affairs. She leaves him, resulting in his desperation to woo Fran …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Promises, Promises
 
 *Revival musical · opened 25 April 2010 at the Broadway Theatre (Broadway), New York*
+
+## Summary
+
+Promises, Promises is a musical with music by Burt Bacharach, lyrics by Hal David and a book by Neil Simon. It is based on the 1960 film The Apartment, written by Billy Wilder and I. A. L. Diamond. The story concerns a junior executive at an insurance company who seeks to climb the corporate ladder by allowing his apartment to be used by his married superiors for trysts.
+The musical premiered in 1968 on Broadway with choreography by Michael Bennett and direction by Robert Moore. It starred Jerry Orbach as Chuck Baxter and Jill O'Hara as Fran Kubelik. It closed after 1,281 performances. A West End production opened in 1969 featuring Tony Roberts and Betty Buckley. The cast album was nominated for the Grammy Award for Best Musical Theater Album, and two songs from the show (the title tune and "I'll Never Fall in Love Again") became hit singles for Dionne Warwick.
 
 ## Run
 
@@ -34,8 +654,14 @@ sources:
 | Previewed from | — |
 | Closed | 2011-01-02 |
 | Performances | unknown |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -61,11 +687,19 @@ sources:
 | Mr. Dobitch | Brooks Ashmanskas |
 | Mr. Eichelberger | Sean Martin Hingston |
 | Night Watchman | Ryan Watkinson |
-| Orchestra Voice | Chelsea Krombach, Kristen Beth Williams |
-| Performer | Matt Wall, Nathan Balser, Sarah O'Gleby, Wendi Bergamini |
+| Orchestra Voice | Chelsea Krombach |
+| Orchestra Voice | Kristen Beth Williams |
+| Performer | Wendi Bergamini |
+| Performer | Matt Wall |
+| Performer | Nathan Balser |
+| Performer | Sarah O'Gleby |
 | Vivien | Mayumi Miguel |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -160,17 +794,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | synthesizer programmer | Bruce Samuels |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 41 |
+| First report | 2010-03-28 |
+| Last report | 2011-01-02 |
+| Total gross | $42,951,936 |
+| Paid attendance | 475,458 |
+| Reported performances | 289 |
+| Average ticket | $90.34 |
+| Average capacity | 85.7% |
+| Best week | 2011-01-02 · $1,336,579 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Chuck Baxter is an ambitious bachelor and junior executive for a large insurance company, Consolidated Life, who expresses his frustrations and hopes for career advancement ("Half as Big as Life"). To curry favor with higher-ups in the company, he allows his apartment to be used for their romantic trysts in return for promises of promotion ("Upstairs"). Chuck has his own eye set on Fran Kubelik, a waitress in the company cafeteria whom he's always admired from a distance. While talking together she wonders if she will ever find someone to share her life with. Chuck hopes that she might notice him ("You'll Think of Someone").
+J.D. Sheldrake, the company's powerful personnel director, notices the glowing reviews written by Chuck's superiors and deduces the reason for them.  He requests sole use of the apartment for his affairs in exchange for Chuck's long-awaited promotion and tickets to a basketball game ("Our Little Secret"). (In the 2010 revival, the song "I Say a Little Prayer For You" was added for a scene in which Fran tells female workmates about flowers she has received from a new "mystery individual".) Chuck asks Fran to attend the basketball game with him, and she agrees to meet him there after first having a drink with her soon-to-be ex-lover ("She Likes Basketball").
+Fran's lover turns out to be the married Sheldrake. Fran wants to end the relationship, but Sheldrake talks her into spending the evening with him ("Knowing When to Leave"). Though Fran stands him up, Chuck forgives her. When he informs the other executives that his apartment is no longer available for their use, they express dismay ("Where Can You Take a Girl?"). Meanwhile,  Sheldrake wonders why he is drawn to affairs ("Wanting Things"). The scene shifts to the company Christmas party, where everyone is enjoying themselves ("Turkey Lurkey Time"). Miss Olsen, Sheldrake's secretary, reveals to Fran that she is simply the latest in a long line of Sheldrake's mistresses. The first-act curtain falls as Fran is driven to misery ("A House is Not a Home" in the 2010 revival), and Chuck discovers that Fran is the one Sheldrake has been taking to his apartment.
+
+A despondent Chuck spends Christmas Eve trying to drink away his troubles at a bar, where he meets another tipsy lonelyheart, Marge MacDougall, who agrees to come back to his apartment ("A Fact Can Be a Beautiful Thing"). In the meantime, at Chuck's apartment, Fran confronts Mr. Sheldrake about his earlier affairs. While he admits to the affairs, he declares his love for Fran, but tells her that he must leave in order to catch his train home to spend Christmas Eve with his family. A despairing Fran discovers Chuck's sleeping pills and takes the whole bottle ("Whoever You Are").
+When Chuck arrives with Marge, he discovers Fran on his bed.  After quickly disposing of Marge, a frantic Chuck gets his neighbor, Dr. Dreyfuss, to come over and together they save her life.  The next morning Chuck calls Sheldrake to let him know what happened. Sheldrake says he can't leave for the city without his wife knowing and asks Chuck to take care of Fran ("Christmas Day").
+Over the next few days Chuck and Dreyfuss try to keep Fran's spirits up to prevent a relapse into suicidal behavior ("A Young Pretty Girl Like You"). Chuck and Fran play gin rummy and discuss their problems, growing closer ("I'll Never Fall In Love Again"). Mr. Kirkeby, one of Chuck's former 'clients', discovers that Fran has been staying at Chuck's apartment, so as revenge for cutting him and the others off from using the apartment he tells Fran's overly protective brother where she has been staying.  Karl Kubelik then comes to the apartment to collect her, and believing that Chuck is the cause of her current state he punches Chuck.
+Miss Olsen soon discovers that Sheldrake's actions led to Fran almost killing herself. She quits her job and tells Mrs. Sheldrake all about her husband's affairs. She leaves him, resulting in his desperation to woo Fran …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Promises, Promises (musical)](https://en.wikipedia.org/wiki/Promises%2C_Promises_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

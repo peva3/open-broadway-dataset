@@ -1,25 +1,248 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2562"
 title: "Hayride"
 slug: "hayride-1954"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1954-09-13"
-closing_date: "1954-10-02"
-preview_date: null
-performances: 24
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "48th Street Theatre"
-  city: "New York"
-  id: "7094"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1954-09-13"
+  closing: "1954-10-02"
+counts:
+  previews: null
+  performances: 24
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "48th Street Theatre"
+      city: "New York"
+      start: "1954-09-13"
+      end: "1954-10-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Black Eyed Susan"
+      person_id: "11679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Curly Sechler"
+      person_id: "20097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Earl Scruggs"
+      person_id: "26437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eddy Smith"
+      person_id: "26852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eugene Jenkins"
+      person_id: "32368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Fiddlin' Irving"
+      person_id: "33743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jake Tulloch"
+      person_id: "51106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jody Carver"
+      person_id: "56202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joe Maphis"
+      person_id: "56402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Johnny Newton"
+      person_id: "58963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lester Flatt"
+      person_id: "66825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lilly May"
+      person_id: "67633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mary Klick"
+      person_id: "75963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Paul Warren"
+      person_id: "88077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Quincy Snodgrass"
+      person_id: "90600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ray Smith"
+      person_id: "91625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Roy Horton"
+      person_id: "96552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sonny Day"
+      person_id: "100561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sunshine Sue"
+      person_id: "102011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Zeb Robinson"
+      person_id: "112532"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "scenic designer"
+      name: "Jack Woodson"
+      person_id: "50766"
+  producers:
+    - role: "producer"
+      name: "Jack Stone"
+      person_id: "50685"
+  crew:
+    - role: "stage manager"
+      name: "Daniel Pennell"
+      person_id: "21036"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Hayride
@@ -34,16 +257,54 @@ sources:
 | Previewed from | — |
 | Closed | 1954-10-02 |
 | Performances | 24 |
-| Theatre | 48th Street Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | 48th Street Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Black Eyed Susan, Curly Sechler, Earl Scruggs, Eddy Smith, Eugene Jenkins, Fiddlin' Irving, Jake Tulloch, Jody Carver, Joe Maphis, Johnny Newton, Lester Flatt, Lilly May, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Mary Klick, Paul Warren, Quincy Snodgrass, Ray Smith, Roy Horton, Sonny Day, Sunshine Sue, Zeb Robinson |
+| Performer | Sonny Day |
+| Performer | Sunshine Sue |
+| Performer | Zeb Robinson |
+| Performer | Black Eyed Susan |
+| Performer | Curly Sechler |
+| Performer | Earl Scruggs |
+| Performer | Eddy Smith |
+| Performer | Eugene Jenkins |
+| Performer | Fiddlin' Irving |
+| Performer | Jake Tulloch |
+| Performer | Jody Carver |
+| Performer | Joe Maphis |
+| Performer | Johnny Newton |
+| Performer | Lester Flatt |
+| Performer | Lilly May |
+| Performer | Mary Klick |
+| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | Paul Warren |
+| Performer | Quincy Snodgrass |
+| Performer | Ray Smith |
+| Performer | Roy Horton |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -63,17 +324,42 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Daniel Pennell |
 
-## Data gaps
+## Orchestra
 
-- No preview date recorded.
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

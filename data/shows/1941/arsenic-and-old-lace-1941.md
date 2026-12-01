@@ -1,30 +1,220 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322616"
 title: "Arsenic and Old Lace"
 slug: "arsenic-and-old-lace-1941"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1941-01-10"
-closing_date: "1944-06-17"
-preview_date: null
-performances: 1444
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Fulton Theatre"
-  city: "New York"
-  id: "7238"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1941-01-10"
+  closing: "1944-06-17"
+counts:
+  previews: null
+  performances: 1444
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Fulton Theatre"
+      city: "New York"
+      start: "1941-01-10"
+      end: "1944-06-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mortimer Brewster"
+      performer: "Allan Joslyn"
+      person_id: "3681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer O'Hara"
+      performer: "Anthony Ross"
+      person_id: "6256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jonathan Brewster"
+      performer: "Boris Karloff"
+      person_id: "12486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Klein"
+      performer: "Bruce Gordon"
+      person_id: "13173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Einstein"
+      performer: "Edgar Stehli"
+      person_id: "26954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elaine Harper"
+      performer: "Helen Brooks"
+      person_id: "45034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Gibbs"
+      performer: "Henry Herbert"
+      person_id: "46180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha Brewster"
+      performer: "Jean Adair"
+      person_id: "53404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teddy Brewster"
+      performer: "John Alexander"
+      person_id: "56758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Brophy"
+      performer: "John Quigg"
+      person_id: "58373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abby Brewster"
+      performer: "Josephine Hull"
+      person_id: "60202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Rooney"
+      performer: "Victor Sutherland"
+      person_id: "107249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Witherspoon"
+      performer: "William Parke"
+      person_id: "111292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Rev. Dr. Harper"
+      performer: "Wyrley Birch"
+      person_id: "112177"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Bretaigne Windust"
+      person_id: "12773"
+    - department: "design"
+      role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "producer"
+      name: "Howard Lindsay"
+      person_id: "47471"
+  crew:
+    - role: "assistant stage manager"
+      name: "Gordon Peters"
+      person_id: "41337"
+    - role: "stage manager"
+      name: "Walter Wagner"
+      person_id: "109352"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Arsenic and Old Lace (play)"
+  url: "https://en.wikipedia.org/wiki/Arsenic_and_Old_Lace_%28play%29"
+  pageid: 1484388
+  match_score: 13
+  summary: "Arsenic and Old Lace is a play by American playwright Joseph Kesselring, written in 1939. It has become best known through the 1944 film adaptation starring Cary Grant and directed by Frank Capra.\nThe play was produced by Lindsay and Crouse and directed by Bretaigne Windust, and opened on Broadway at the Fulton Theatre on January 10, 1941. On September 25, 1943, the play moved to the Hudson Theatre, closing there on June 17, 1944, having played 1,444 performances. The West End production – directed by Marcel Varnel and produced at London's Strand Theatre – enjoyed a similarly long run. Opening on December 23, 1942, and closing on March 2, 1946, it totalled 1,337 performances.\nOf the 12 plays written by Kesselring, Arsenic and Old Lace was by far the most successful. According to the opening night review in The New York Times, the play was \"so funny that none of us will ever forget it.\""
+  plot: "The play is a farcical black comedy revolving around the Brewster family, descended from Mayflower settlers but now composed of maniacs, many of them homicidal.\nAct 1\nTwo elderly sisters, Abby and Martha Brewster, live in the old family home in Brooklyn. Their father was a doctor who made a fortune selling patent medicine, and their nephew Teddy, who lives with them, believes he is President Theodore Roosevelt, much to the consternation of the neighbours. Teddy's brother Mortimer, a theatre-hating drama critic, is seeing Elaine, daughter of the minister who lives next door. The other Brewster brother, Jonathan, left home years ago and has not been heard from since.\nMortimer proposes to Elaine, much to the delight of his aunts, but is worried he'll inherit the family madness. After Elaine leaves, Mortimer is shocked to discover a dead body hidden in the window seat. He's even more horrified when his aunts glibly confess to killing the man. They've taken to murdering lonely old men by poisoning them with a glass of home-made elderberry wine laced with arsenic, strychnine, and \"just a pinch\" of cyanide. They've killed a dozen men. Teddy digs graves for them in the cellar, convinced he's digging locks for the Panama Canal and that the dead men all died of yellow fever. Mortimer is horrified, especially when he narrowly prevents them from poisoning another man. He breaks off his engagement without explanation. Later, Jonathan returns to the home, having escaped from prison in Indiana. He's accompanied by an alcoholic accomplice, Dr. Herman Einstein (a character based on real-life gangland surgeon Joseph Moran), who has performed plastic surgery on him to conceal his identity, and now looks like horror-film actor Boris Karloff (a self-referential joke — the part was originally played on Broadway by Karloff). They're looking for a hideout and a place to dispose of their own murder victim.\nAct 2\nMortimer and the aunts are not pleased to see Jonathan, but reluctantly agree to let him spend the night. Jonathan and Dr. Einstein plan to turn Grandfather Brewster's old lab into an illicit plastic surgery clinic for criminals who want to hide their identities. Mortimer and the aunts try to hide their body from the intruders, while Jonathan and Dr. Einstein try to bury their body in the cellar. They're interrupted by Elaine, who wants to know why Mortimer broke off the engagement, and local police officer O'Hara, who wants Mortimer to help him write a play. Mortimer threatens to tell O'Hara about Jonathan's murder victim, but Jonathan, who is alerted to the corpse in the cellar by Dr. Einstein, threatens Mortimer in kind. After getting rid of Elaine and O'Hara, the aunts tell Jonathan about their own murders. Jonathan is angry that the aunts have killed the same number of people as he has, and is determined to beat them.\nAct 3\nJonathan plans to kill Mortimer and Teddy, though Dr. Einstein is reluctant. The criminals tie up Mortimer, but are interrupted by O'Hara, who returns to work on the play and is oblivious to Mortimer's predicament. Elaine returns and rescues Mortimer. The police, led by surly Lt. Rooney, raid the house and recognize Jonathan as a fugitive. Jonathan, Teddy, and the aunts insist that there are thirteen bodies in the cellar, but the police think they are all crazy. Lt. Rooney orders Teddy to be committed to a sanitarium. The aunts refuse to abandon Teddy and insist they be committed as well. They leave the house to Mortimer, but confess that he is actually the illegitimate son of their old cook, and therefore not a Brewster by blood. This delights Mortimer, who feels he can now marry Elaine. Dr. Einstein glibly walks out the front door, unnoticed by the police. Jonathan is arrested and taken away, but taunts the aunts that he's still killed as many people as they have. The play ends with the aunts offering the superintendent of the sanitarium a nice glass of elderberry wine."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Arsenic and Old Lace
 
 *Original play · opened 10 January 1941 at the Fulton Theatre, New York*
+
+## Summary
+
+Arsenic and Old Lace is a play by American playwright Joseph Kesselring, written in 1939. It has become best known through the 1944 film adaptation starring Cary Grant and directed by Frank Capra.
+The play was produced by Lindsay and Crouse and directed by Bretaigne Windust, and opened on Broadway at the Fulton Theatre on January 10, 1941. On September 25, 1943, the play moved to the Hudson Theatre, closing there on June 17, 1944, having played 1,444 performances. The West End production – directed by Marcel Varnel and produced at London's Strand Theatre – enjoyed a similarly long run. Opening on December 23, 1942, and closing on March 2, 1946, it totalled 1,337 performances.
+Of the 12 plays written by Kesselring, Arsenic and Old Lace was by far the most successful. According to the opening night review in The New York Times, the play was "so funny that none of us will ever forget it."
 
 ## Run
 
@@ -34,8 +224,14 @@ sources:
 | Previewed from | — |
 | Closed | 1944-06-17 |
 | Performances | 1,444 |
-| Theatre | Fulton Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Fulton Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +252,15 @@ sources:
 | Teddy Brewster | John Alexander |
 | The Rev. Dr. Harper | Wyrley Birch |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,17 +289,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Gordon Peters |
 | stage manager | Walter Wagner |
 
-## Data gaps
+## Orchestra
 
-- No preview date recorded.
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is a farcical black comedy revolving around the Brewster family, descended from Mayflower settlers but now composed of maniacs, many of them homicidal.
+Act 1
+Two elderly sisters, Abby and Martha Brewster, live in the old family home in Brooklyn. Their father was a doctor who made a fortune selling patent medicine, and their nephew Teddy, who lives with them, believes he is President Theodore Roosevelt, much to the consternation of the neighbours. Teddy's brother Mortimer, a theatre-hating drama critic, is seeing Elaine, daughter of the minister who lives next door. The other Brewster brother, Jonathan, left home years ago and has not been heard from since.
+Mortimer proposes to Elaine, much to the delight of his aunts, but is worried he'll inherit the family madness. After Elaine leaves, Mortimer is shocked to discover a dead body hidden in the window seat. He's even more horrified when his aunts glibly confess to killing the man. They've taken to murdering lonely old men by poisoning them with a glass of home-made elderberry wine laced with arsenic, strychnine, and "just a pinch" of cyanide. They've killed a dozen men. Teddy digs graves for them in the cellar, convinced he's digging locks for the Panama Canal and that the dead men all died of yellow fever. Mortimer is horrified, especially when he narrowly prevents them from poisoning another man. He breaks off his engagement without explanation. Later, Jonathan returns to the home, having escaped from prison in Indiana. He's accompanied by an alcoholic accomplice, Dr. Herman Einstein (a character based on real-life gangland surgeon Joseph Moran), who has performed plastic surgery on him to conceal his identity, and now looks like horror-film actor Boris Karloff (a self-referential joke — the part was originally played on Broadway by Karloff). They're looking for a hideout and a place to dispose of their own murder victim.
+Act 2
+Mortimer and the aunts are not pleased to see Jonathan, but reluctantly agree to let him spend the night. Jonathan and Dr. Einstein plan to turn Grandfather Brewster's old lab into an illicit plastic surgery clinic for criminals who want to hide their identities. Mortimer and the aunts try to hide their body from the intruders, while Jonathan and Dr. Einstein try to bury their body in the cellar. They're interrupted by Elaine, who wants to know why Mortimer broke off the engagement, and local police officer O'Hara, who wants Mortimer to help him write a play. Mortimer threatens to tell O'Hara about Jonathan's murder victim, but Jonathan, who is alerted to the corpse in the cellar by Dr. Einstein, threatens Mortimer in kind. After getting rid of Elaine and O'Hara, the aunts tell Jonathan about their own murders. Jonathan is angry that the aunts have killed the same number of people as he has, and is determined to beat them.
+Act 3
+Jonathan plans to kill Mortimer and Teddy, though Dr. Einstein is reluctant. The criminals tie up Mortimer, but are interrupted by O'Hara, who returns to work on the play and is oblivious to Mortimer's predicament. Elaine returns and rescues Mortimer. The police, led by surly Lt. Rooney, raid the house and recognize Jonathan as a fugitive. Jonathan, Teddy, and the aunts insist that there are thirteen bodies in the cellar, but the police think they are all crazy. Lt. Rooney orders Teddy to be committed to a sanitarium. The aunts refuse to abandon Teddy and insist they be committed as well. They leave the house to Mortimer, but confess that he is actually the illegitimate son of their old cook, and therefore not a Brewster by blood. This delights Mortimer, who feels he can now marry Elaine. Dr. Einstein glibly walks out the front door, unnoticed by the police. Jonathan is arrested and taken away, but taunts the aunts that he's still killed as many people as they have. The play ends with the aunts offering the superintendent of the sanitarium a nice glass of elderberry wine.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Arsenic and Old Lace (play)](https://en.wikipedia.org/wiki/Arsenic_and_Old_Lace_%28play%29) (CC BY-SA).

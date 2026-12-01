@@ -1,30 +1,172 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320938"
 title: "Little Brown Jug"
 slug: "little-brown-jug-1946"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1946-03-06"
-closing_date: "1946-03-09"
-preview_date: null
-performances: 5
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1946-03-06"
+  closing: "1946-03-09"
+counts:
+  previews: null
+  performances: 5
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1946-03-06"
+      end: "1946-03-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Michael Andrews"
+      performer: "Arthur Kranz"
+      person_id: "7120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norman Barlow"
+      performer: "Arthur Margetson"
+      person_id: "7170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lydia"
+      performer: "Frieda Altman"
+      person_id: "37158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irene Haskell"
+      performer: "Katherine Alexander"
+      person_id: "62190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carol Barlow"
+      performer: "Marjorie Lord"
+      person_id: "74435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ira"
+      performer: "Percy Kilbride"
+      person_id: "88870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Barlow"
+      performer: "Ronald Alexander"
+      person_id: "95721"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Gerald Savory"
+      person_id: "39939"
+    - department: "design"
+      role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+  producers:
+    - role: "producer"
+      name: "Courtney Burr"
+      person_id: "19901"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Little Brown Jug"
+  url: "https://en.wikipedia.org/wiki/Little_Brown_Jug"
+  pageid: 6949146
+  match_score: 4
+  summary: "Little Brown Jug may refer to:\n\n\"Little Brown Jug\" (song), an 1869 song by Joseph Winner\nLittle Brown Jug (college football trophy), an American award dating to 1892\nLittle Brown Jug (horse racing), an American harness race for Standardbreds first run in 1946, or its namesake horse\nLittle Brown Jug (actor) or Don Reynolds (1937–2019), American child performer\nLittle Brown Jug (plant) or  Hexastylis arifolia, a wildflower found in southeast United States\nLittle Brown Jug, a 1941 painting by American Thomas Hart Benton"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Little Brown Jug
 
 *Original play · opened 06 March 1946 at the Martin Beck Theatre, New York*
+
+## Summary
+
+Little Brown Jug may refer to:
+
+"Little Brown Jug" (song), an 1869 song by Joseph Winner
+Little Brown Jug (college football trophy), an American award dating to 1892
+Little Brown Jug (horse racing), an American harness race for Standardbreds first run in 1946, or its namesake horse
+Little Brown Jug (actor) or Don Reynolds (1937–2019), American child performer
+Little Brown Jug (plant) or  Hexastylis arifolia, a wildflower found in southeast United States
+Little Brown Jug, a 1941 painting by American Thomas Hart Benton
 
 ## Run
 
@@ -34,8 +176,14 @@ sources:
 | Previewed from | — |
 | Closed | 1946-03-09 |
 | Performances | 5 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,7 +197,15 @@ sources:
 | Michael Andrews | Arthur Kranz |
 | Norman Barlow | Arthur Margetson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -69,24 +225,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Courtney Burr |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Marie Baumer |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Little Brown Jug](https://en.wikipedia.org/wiki/Little_Brown_Jug) (CC BY-SA).

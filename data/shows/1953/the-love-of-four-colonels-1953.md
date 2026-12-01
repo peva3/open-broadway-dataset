@@ -1,30 +1,183 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322838"
 title: "The Love of Four Colonels"
 slug: "the-love-of-four-colonels-1953"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1953-01-15"
-closing_date: "1953-05-16"
-preview_date: null
-performances: 141
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1953-01-15"
+  closing: "1953-05-16"
+counts:
+  previews: null
+  performances: 141
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1953-01-15"
+      end: "1953-05-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Colonel Aime Frappot"
+      performer: "George Voskovec"
+      person_id: "39529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Wesley Breitenspiegel"
+      performer: "Larry Gates"
+      person_id: "64701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donovan"
+      performer: "Leueen MacGrath"
+      person_id: "66904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beauty"
+      performer: "Lilli Palmer"
+      person_id: "67261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mayor of Herzogenberg"
+      performer: "Reginald Mason"
+      person_id: "92051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Man"
+      performer: "Rex Harrison"
+      person_id: "92321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Desmond De S. Rinder-Sparrow"
+      performer: "Robert Coote"
+      person_id: "93910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Alexander Ikonenko"
+      performer: "Stefan Schnabel"
+      person_id: "101018"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Peter Capell"
+      person_id: "89058"
+    - department: "direction"
+      role: "director"
+      name: "Rex Harrison"
+      person_id: "92321"
+    - department: "design"
+      role: "costume designer"
+      name: "Rolf Gerard"
+      person_id: "95537"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "assistant stage manager"
+      name: "Haim Winant"
+      person_id: "42852"
+    - role: "production stage manager"
+      name: "Karl Nielsen"
+      person_id: "61921"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Love of Four Colonels"
+  url: "https://en.wikipedia.org/wiki/The_Love_of_Four_Colonels"
+  pageid: 69582635
+  match_score: 9
+  summary: "The Love of Four Colonels is a play by the British writer Peter Ustinov, first performed in 1951. It is a fantasy set around military officers from the four Allied Occupation Powers (American, British, French and Soviet) of postwar Germany.\nIt premiered at The Alexandra, Birmingham before transferring to London's West End where it ran for 816 performances between 23 June 1951 and 9 May 1953, initially at Wyndham's Theatre before transferring to the Winter Garden Theare.The original West End cast included Ustinov, Moira Lister, Alan Gifford, Colin Gordon, Eugene Deckers, Theodore Bikel, Paul Hardtmuth, Patricia Jessel and Mary Hignett. Due to the length of the run, a number of replacements took the roles of original cast members including Cyril Luckham, Clifford Mollison, Ruth Trouncer.\nIt subsequently ran for 141 performances at the Shubert Theatre on Broadway in 1953 with a cast that included Rex Harrison and Lilli Palmer. That year it was chosen as the Best Foreign Play by the New York Drama Critics' Circle and won a Donaldson Award."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Love of Four Colonels
 
 *Original play · opened 15 January 1953 at the Shubert Theatre (Broadway), New York*
+
+## Summary
+
+The Love of Four Colonels is a play by the British writer Peter Ustinov, first performed in 1951. It is a fantasy set around military officers from the four Allied Occupation Powers (American, British, French and Soviet) of postwar Germany.
+It premiered at The Alexandra, Birmingham before transferring to London's West End where it ran for 816 performances between 23 June 1951 and 9 May 1953, initially at Wyndham's Theatre before transferring to the Winter Garden Theare.The original West End cast included Ustinov, Moira Lister, Alan Gifford, Colin Gordon, Eugene Deckers, Theodore Bikel, Paul Hardtmuth, Patricia Jessel and Mary Hignett. Due to the length of the run, a number of replacements took the roles of original cast members including Cyril Luckham, Clifford Mollison, Ruth Trouncer.
+It subsequently ran for 141 performances at the Shubert Theatre on Broadway in 1953 with a cast that included Rex Harrison and Lilli Palmer. That year it was chosen as the Best Foreign Play by the New York Drama Critics' Circle and won a Donaldson Award.
 
 ## Run
 
@@ -34,8 +187,14 @@ sources:
 | Previewed from | — |
 | Closed | 1953-05-16 |
 | Performances | 141 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +209,15 @@ sources:
 | The Man | Rex Harrison |
 | The Mayor of Herzogenberg | Reginald Mason |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -82,6 +249,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Haim Winant |
 | production stage manager | Karl Nielsen |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -91,17 +262,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production assistant | Prudence Truesdell |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Love of Four Colonels](https://en.wikipedia.org/wiki/The_Love_of_Four_Colonels) (CC BY-SA).

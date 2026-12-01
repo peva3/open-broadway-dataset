@@ -1,30 +1,453 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5060"
 title: "Henry, Sweet Henry"
 slug: "henry-sweet-henry-1967"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1967-10-23"
-closing_date: "1967-12-31"
-preview_date: null
-performances: 80
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Palace Theatre"
-  city: "New York"
-  id: "5060"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1967-10-23"
+  closing: "1967-12-31"
+counts:
+  previews: null
+  performances: 80
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Palace Theatre (Broadway)"
+      city: "New York"
+      start: "1967-10-23"
+      end: "1967-12-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Kafritz"
+      performer: "Alice Playten"
+      person_id: "3428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norton School Student"
+      performer: "Baayork Lee"
+      person_id: "8018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Cooney"
+      performer: "Barbara Beck"
+      person_id: "8130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Boyd"
+      performer: "Carol Bruce"
+      person_id: "14679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Charles Rule"
+      person_id: "16922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norton School Student"
+      performer: "Chris Bocchino"
+      person_id: "17677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Knickerbocker Grey"
+      performer: "Craig Wineline"
+      person_id: "20009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Orient"
+      performer: "Don Ameche"
+      person_id: "23899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adult Ensemble"
+      performer: "Gene Castle"
+      person_id: "37912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Knickerbocker Grey"
+      performer: "George NeJame"
+      person_id: "39176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adult Ensemble"
+      performer: "Gerard Brentte"
+      person_id: "40026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norton School Student"
+      performer: "Gina Page"
+      person_id: "40595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norton School Student"
+      performer: "Ilene Schatz"
+      person_id: "48132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Knickerbocker Grey"
+      performer: "Joe Mazzello"
+      person_id: "56414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Russ"
+      performer: "John Mineo"
+      person_id: "58173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Orient"
+      performer: "Joseph Leon"
+      person_id: "59762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norton School Student"
+      performer: "Joy Stark"
+      person_id: "60470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norton School Student"
+      performer: "Joyce James"
+      person_id: "60521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Usherette"
+      performer: "Julie Sargant"
+      person_id: "61239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adult Ensemble"
+      performer: "Julie Sargent"
+      person_id: "61240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Val"
+      performer: "K C Townsend"
+      person_id: "61645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Knickerbocker Grey"
+      performer: "Kim Milford"
+      person_id: "63808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adult Ensemble"
+      performer: "Laried Montgomery"
+      person_id: "64621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adult Ensemble"
+      performer: "Lee Lund"
+      person_id: "65658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stella"
+      performer: "Leila Martin"
+      person_id: "65848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norton School Student"
+      performer: "Lori Cesar"
+      person_id: "68639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stella"
+      performer: "Louise Lasser"
+      person_id: "69517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adult Ensemble"
+      performer: "Marvin Goodis"
+      person_id: "75465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adult Ensemble"
+      performer: "Mary Ann Snow"
+      person_id: "75553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adult Ensemble"
+      performer: "Maryann Kerrick"
+      person_id: "76375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Boyd"
+      performer: "Milo Boulton"
+      person_id: "80032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adult Ensemble"
+      performer: "Neil Jones"
+      person_id: "84135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marian Gilbert"
+      performer: "Neva Small"
+      person_id: "84463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Knickerbocker Grey"
+      performer: "Paul Charles"
+      person_id: "87510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norton School Student"
+      performer: "Pia Zadora"
+      person_id: "90136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adult Ensemble"
+      performer: "Priscilla Lopez"
+      person_id: "90430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norton School Student"
+      performer: "Rebecca Urich"
+      person_id: "91906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adult Ensemble"
+      performer: "Robert Avian"
+      person_id: "93709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adult Ensemble"
+      performer: "Robert Fitch"
+      person_id: "94102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hal"
+      performer: "Robert Iscove"
+      person_id: "94285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valerie Boyd"
+      performer: "Robin Wilson"
+      person_id: "95195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norton School Student"
+      performer: "Terry Forman"
+      person_id: "103539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adult Ensemble"
+      performer: "Trudy Wallace"
+      person_id: "106259"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Bob Merrill"
+      person_id: "12091"
+    - department: "music"
+      role: "orchestrator"
+      name: "Eddie Sauter"
+      person_id: "26814"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Marvin Hamlisch"
+      person_id: "75467"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Shepard Coleman"
+      person_id: "99747"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Charlene Mehl"
+      person_id: "15842"
+    - department: "direction"
+      role: "director"
+      name: "George Roy Hill"
+      person_id: "39335"
+    - department: "direction"
+      role: "choreographer"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "design"
+      role: "costume designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+  producers:
+    - role: "associate producer"
+      name: "Joseph H Shoctor"
+      person_id: "59640"
+    - role: "producer"
+      name: "Norman Twain"
+      person_id: "85512"
+  crew:
+    - role: "stage manager"
+      name: "\"i\" Harry Clark"
+      person_id: "43840"
+    - role: "assistant stage manager"
+      name: "Neil Jones"
+      person_id: "84135"
+    - role: "production stage manager"
+      name: "William Dodds"
+      person_id: "110504"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Henry, Sweet Henry"
+  url: "https://en.wikipedia.org/wiki/Henry%2C_Sweet_Henry"
+  pageid: 8614444
+  match_score: 4
+  summary: "Henry, Sweet Henry is a musical with a book by Nunnally Johnson and music and lyrics by Bob Merrill.\nBased on the 1964 novel The World of Henry Orient by Johnson's daughter Nora and the subsequent film of the same name, the plot focuses on Valerie and Marian, two wealthy, love-struck teenagers who stalk an avant-garde composer and aging philanderer."
+  plot: null
+  awards_text: "Source: Playbill\n\nTony Award for Best Featured Actress in a Musical (Playten, nominee)\nTony Award for Best Choreography (Bennett, nominee)\nTheatre World Award (Playten, winner)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Henry, Sweet Henry
 
 *Original musical · opened 23 October 1967 at the Palace Theatre (Broadway), New York*
+
+## Summary
+
+Henry, Sweet Henry is a musical with a book by Nunnally Johnson and music and lyrics by Bob Merrill.
+Based on the 1964 novel The World of Henry Orient by Johnson's daughter Nora and the subsequent film of the same name, the plot focuses on Valerie and Marian, two wealthy, love-struck teenagers who stalk an avant-garde composer and aging philanderer.
 
 ## Run
 
@@ -34,31 +457,68 @@ sources:
 | Previewed from | — |
 | Closed | 1967-12-31 |
 | Performances | 80 |
-| Theatre | Palace Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Palace Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Adult Ensemble | Gene Castle, Gerard Brentte, Julie Sargent, Laried Montgomery, Lee Lund, Marvin Goodis, Mary Ann Snow, Maryann Kerrick, Neil Jones, Priscilla Lopez, Robert Avian, Robert Fitch, Trudy Wallace |
+| Adult Ensemble | Trudy Wallace |
+| Adult Ensemble | Gene Castle |
+| Adult Ensemble | Gerard Brentte |
+| Adult Ensemble | Julie Sargent |
+| Adult Ensemble | Laried Montgomery |
+| Adult Ensemble | Lee Lund |
+| Adult Ensemble | Marvin Goodis |
+| Adult Ensemble | Mary Ann Snow |
+| Adult Ensemble | Maryann Kerrick |
+| Adult Ensemble | Neil Jones |
+| Adult Ensemble | Priscilla Lopez |
+| Adult Ensemble | Robert Avian |
+| Adult Ensemble | Robert Fitch |
 | Big Val | K C Townsend |
 | Hal | Robert Iscove |
-| Henry Orient | Don Ameche, Joseph Leon |
+| Henry Orient | Don Ameche |
+| Henry Orient | Joseph Leon |
 | Kafritz | Alice Playten |
-| Knickerbocker Grey | Craig Wineline, George NeJame, Joe Mazzello, Kim Milford, Paul Charles |
+| Knickerbocker Grey | Craig Wineline |
+| Knickerbocker Grey | George NeJame |
+| Knickerbocker Grey | Joe Mazzello |
+| Knickerbocker Grey | Kim Milford |
+| Knickerbocker Grey | Paul Charles |
 | Marian Gilbert | Neva Small |
 | Miss Cooney | Barbara Beck |
 | Mr. Boyd | Milo Boulton |
 | Mrs. Boyd | Carol Bruce |
-| Norton School Student | Baayork Lee, Chris Bocchino, Gina Page, Ilene Schatz, Joy Stark, Joyce James, Lori Cesar, Pia Zadora, Rebecca Urich, Terry Forman |
+| Norton School Student | Terry Forman |
+| Norton School Student | Chris Bocchino |
+| Norton School Student | Gina Page |
+| Norton School Student | Ilene Schatz |
+| Norton School Student | Joy Stark |
+| Norton School Student | Joyce James |
+| Norton School Student | Lori Cesar |
+| Norton School Student | Baayork Lee |
+| Norton School Student | Pia Zadora |
+| Norton School Student | Rebecca Urich |
 | Policeman | Charles Rule |
 | Russ | John Mineo |
-| Stella | Leila Martin, Louise Lasser |
+| Stella | Leila Martin |
+| Stella | Louise Lasser |
 | Usherette | Julie Sargant |
 | Valerie Boyd | Robin Wilson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -103,6 +563,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | William Dodds |
 | stage manager | "i" Harry Clark |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -112,17 +576,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on novel) | Nora Johnson |
 | theatre owner / operator | The Messrs Nederlander |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Henry, Sweet Henry](https://en.wikipedia.org/wiki/Henry%2C_Sweet_Henry) (CC BY-SA).

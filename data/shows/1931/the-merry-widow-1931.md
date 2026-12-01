@@ -1,31 +1,417 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5996"
 title: "The Merry Widow"
 slug: "the-merry-widow-1931"
+aliases:
+  - "Die Lustige Witwe (German title)"
 show_type: "musical"
 production_type: "revival"
-opening_date: "1931-09-07"
-closing_date: null
-preview_date: null
-performances: 32
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Erlanger Theatre"
-  city: "Philadelphia"
-  id: "5187"
-  verified: false
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-09-07"
+  closing: null
+counts:
+  previews: null
+  performances: 32
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Erlanger Theatre"
+        city: "Philadelphia"
+        start: "1931-09-07"
+        end: null
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Sonia"
+      performer: "Alice MacKenzie"
+      person_id: "3367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "August Loring"
+      person_id: "7673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Cryilla Tuite"
+      person_id: "20067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dean Dickens"
+      person_id: "22565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zu-Zu"
+      performer: "Dhenise Delehante"
+      person_id: "23228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Donald Brian"
+      person_id: "24180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frou-Frou"
+      performer: "Dorothy Duncan"
+      person_id: "25046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Dorothy Watson"
+      person_id: "25475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Khadja"
+      performer: "Edward Orchard"
+      person_id: "28185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Frances Baldwin"
+      person_id: "34540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Frances Baviello"
+      person_id: "34543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Frances Moore"
+      person_id: "34760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Hal Forde"
+      person_id: "42885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Irene Hubert"
+      person_id: "48475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "June Yorkin"
+      person_id: "61527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Kathryn Curl"
+      person_id: "62606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Lloyd Ericsson"
+      person_id: "68227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Manilla Powers"
+      person_id: "71865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Marie Dolan"
+      person_id: "73426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Mario Pichler"
+      person_id: "73934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Mary Adeline Moss"
+      person_id: "75506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margot"
+      performer: "Mary Moss"
+      person_id: "76132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Mary Rysz"
+      person_id: "76236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Raoul de St. Brioche"
+      performer: "Milton Tully"
+      person_id: "80155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Olga Schumacher"
+      person_id: "85797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Otis Holwerk"
+      person_id: "86317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Roy Cropper"
+      person_id: "96504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Rudy Glaisek"
+      person_id: "96819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Natalie"
+      performer: "Ruth Altman"
+      person_id: "97036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sano Marco"
+      person_id: "98584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Serge Ury"
+      person_id: "99292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Siegfried Langer"
+      person_id: "100202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Sigmund Glukoff"
+      person_id: "100214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Sylvia Gans"
+      person_id: "102653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Theo Van Tassell"
+      person_id: "104090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Therese Hyle"
+      person_id: "104278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Thomas Green"
+      person_id: "104493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Vera Muller"
+      person_id: "106909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest, Servant, Marsovian Dancing Men, Marsovian T"
+      performer: "Walter Franklyn"
+      person_id: "109064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nish"
+      performer: "Will Philbrick"
+      person_id: "110028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William White"
+      person_id: "111704"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Adrian Ross"
+      person_id: "1173"
+    - department: "music"
+      role: "composer"
+      name: "Franz Lehár"
+      person_id: "36252"
+    - department: "music"
+      role: "musical director"
+      name: "Louis Kroll"
+      person_id: "69156"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - department: "design"
+      role: "scenic designer"
+      name: "Brooks Costume Company"
+      person_id: "13092"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Merry Widow"
+  url: "https://en.wikipedia.org/wiki/The_Merry_Widow"
+  pageid: 560587
+  match_score: 4
+  summary: "The Merry Widow (German: Die lustige Witwe [diː ˈlʊstɪɡə ˈvɪtvə]) is an operetta by the Austro-Hungarian composer Franz Lehár. The librettists, Viktor Léon and Leo Stein, based the story – concerning a rich widow, and her countrymen's attempt to keep her money in the principality by finding her the right husband – on an 1861 comedy play, L'attaché d'ambassade (The Embassy Attaché) by Henri Meilhac.\nThe operetta has enjoyed extraordinary international success since its 1905 premiere in Vienna and continues to be frequently revived and recorded. Film and other adaptations have also been made. Famous standards from the score include the \"Vilja Song\", \"Da geh' ich zu Maxim\" (\"You'll Find Me at Maxim's\"), and the \"Merry Widow Waltz\" (lyricized as \"Lippen schweigen\", or \"Lips are silent\")."
+  plot: "The operetta originally had no overture. Lehár wrote one for the 400th performance, and though the Vienna Philharmonic performed it at his 70th birthday concert in April 1940, it is rarely used in productions of the operetta, as the original short introduction is preferred by most musical directors. Lehár made changes for a Berlin production in the 1920s, but the definitive version of the score is generally that of the original production."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Merry Widow
 
 *Revival musical · opened 07 September 1931 at the Erlanger Theatre, Philadelphia*
+
+## Summary
+
+The Merry Widow (German: Die lustige Witwe [diː ˈlʊstɪɡə ˈvɪtvə]) is an operetta by the Austro-Hungarian composer Franz Lehár. The librettists, Viktor Léon and Leo Stein, based the story – concerning a rich widow, and her countrymen's attempt to keep her money in the principality by finding her the right husband – on an 1861 comedy play, L'attaché d'ambassade (The Embassy Attaché) by Henri Meilhac.
+The operetta has enjoyed extraordinary international success since its 1905 premiere in Vienna and continues to be frequently revived and recorded. Film and other adaptations have also been made. Famous standards from the score include the "Vilja Song", "Da geh' ich zu Maxim" ("You'll Find Me at Maxim's"), and the "Merry Widow Waltz" (lyricized as "Lippen schweigen", or "Lips are silent").
 
 ## Run
 
@@ -35,25 +421,70 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 32 |
-| Theatre | Erlanger Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | open-ended |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Erlanger Theatre | Philadelphia | 1931-09-07 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Frou-Frou | Dorothy Duncan |
-| Guest, Servant, Marsovian Dancing Men, Marsovian T | August Loring, Cryilla Tuite, Dorothy Watson, Frances Baldwin, Frances Baviello, Frances Moore, Irene Hubert, June Yorkin, Kathryn Curl, Lloyd Ericsson, Marie Dolan, Mario Pichler, Mary Adeline Moss, Mary Rysz, Olga Schumacher, Otis Holwerk, Rudy Glaisek, Serge Ury, Siegfried Langer, Sigmund Glukoff, Sylvia Gans, Theo Van Tassell, Thomas Green, Vera Muller, Walter Franklyn |
+| Guest, Servant, Marsovian Dancing Men, Marsovian T | Siegfried Langer |
+| Guest, Servant, Marsovian Dancing Men, Marsovian T | Sigmund Glukoff |
+| Guest, Servant, Marsovian Dancing Men, Marsovian T | Sylvia Gans |
+| Guest, Servant, Marsovian Dancing Men, Marsovian T | Theo Van Tassell |
+| Guest, Servant, Marsovian Dancing Men, Marsovian T | Thomas Green |
+| Guest, Servant, Marsovian Dancing Men, Marsovian T | Vera Muller |
+| Guest, Servant, Marsovian Dancing Men, Marsovian T | Walter Franklyn |
+| Guest, Servant, Marsovian Dancing Men, Marsovian T | Cryilla Tuite |
+| Guest, Servant, Marsovian Dancing Men, Marsovian T | Dorothy Watson |
+| Guest, Servant, Marsovian Dancing Men, Marsovian T | Frances Baldwin |
+| Guest, Servant, Marsovian Dancing Men, Marsovian T | Frances Baviello |
+| Guest, Servant, Marsovian Dancing Men, Marsovian T | Frances Moore |
+| Guest, Servant, Marsovian Dancing Men, Marsovian T | Irene Hubert |
+| Guest, Servant, Marsovian Dancing Men, Marsovian T | June Yorkin |
+| Guest, Servant, Marsovian Dancing Men, Marsovian T | Kathryn Curl |
+| Guest, Servant, Marsovian Dancing Men, Marsovian T | Lloyd Ericsson |
+| Guest, Servant, Marsovian Dancing Men, Marsovian T | Marie Dolan |
+| Guest, Servant, Marsovian Dancing Men, Marsovian T | Mario Pichler |
+| Guest, Servant, Marsovian Dancing Men, Marsovian T | Mary Adeline Moss |
+| Guest, Servant, Marsovian Dancing Men, Marsovian T | Mary Rysz |
+| Guest, Servant, Marsovian Dancing Men, Marsovian T | August Loring |
+| Guest, Servant, Marsovian Dancing Men, Marsovian T | Olga Schumacher |
+| Guest, Servant, Marsovian Dancing Men, Marsovian T | Otis Holwerk |
+| Guest, Servant, Marsovian Dancing Men, Marsovian T | Rudy Glaisek |
+| Guest, Servant, Marsovian Dancing Men, Marsovian T | Serge Ury |
 | Khadja | Edward Orchard |
 | Margot | Mary Moss |
 | Natalie | Ruth Altman |
 | Nish | Will Philbrick |
-| Performer | Dean Dickens, Donald Brian, Hal Forde, Manilla Powers, Roy Cropper, Sano Marco, Therese Hyle, William White |
+| Performer | Therese Hyle |
+| Performer | William White |
+| Performer | Dean Dickens |
+| Performer | Donald Brian |
+| Performer | Hal Forde |
+| Performer | Manilla Powers |
+| Performer | Roy Cropper |
+| Performer | Sano Marco |
 | Raoul de St. Brioche | Milton Tully |
 | Sonia | Alice MacKenzie |
 | Zu-Zu | Dhenise Delehante |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -75,6 +506,18 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Brooks Costume Company |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -82,20 +525,38 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Leo Stein |
 | lyrics (english) | Adrian Ross |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The operetta originally had no overture. Lehár wrote one for the 400th performance, and though the Vienna Philharmonic performed it at his 70th birthday concert in April 1940, it is rarely used in productions of the operetta, as the original short introduction is preferred by most musical directors. Lehár made changes for a Berlin production in the 1920s, but the definitive version of the score is generally that of the original production.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Listed theatre is in Philadelphia, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Merry Widow](https://en.wikipedia.org/wiki/The_Merry_Widow) (CC BY-SA).

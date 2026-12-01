@@ -1,30 +1,217 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315158"
 title: "Soldiers and Women"
 slug: "soldiers-and-women-1929"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1929-09-02"
-closing_date: null
-preview_date: null
-performances: 64
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ritz Theatre"
-  city: "New York"
-  id: "7057"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-09-02"
+  closing: null
+counts:
+  previews: null
+  performances: 64
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ritz Theatre"
+      city: "New York"
+      start: "1929-09-02"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lieutenant Donaldson"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gerneral Sir Charles Conant, K.C.B., K.C.S.I., D.S.O."
+      performer: "A E Anson"
+      person_id: "164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trooper Wilson"
+      performer: "Basil Hanbury"
+      person_id: "8661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Surgeon-Major Reynolds"
+      performer: "Clifford Walker"
+      person_id: "19123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Clive Branch"
+      performer: "Derek Glynne"
+      person_id: "23116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hendrich Rathje"
+      performer: "Edward Fielding"
+      person_id: "27878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Khitmagars"
+      performer: "Frank De Silva"
+      person_id: "35368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Luke Arnold"
+      performer: "Leonard Mudie"
+      person_id: "66423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel John Ritchie"
+      performer: "Montague Shaw"
+      person_id: "81730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Mason"
+      performer: "Reginald Sheffield"
+      person_id: "92061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trooper Delehanty"
+      performer: "Robert Bunce Williams"
+      person_id: "93820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marta"
+      performer: "Ruth Rickaby"
+      person_id: "97380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Khitmagars"
+      performer: "Sarat Lahiri"
+      person_id: "98832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Arnold"
+      performer: "Verree Teasdale"
+      person_id: "107050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brenda Ritchie"
+      performer: "Violet Heming"
+      person_id: "107662"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Joseph H Graham"
+      person_id: "59637"
+  producers:
+    - role: "producer"
+      name: "Lew Cantor"
+      person_id: "66924"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Soldiers and Women"
+  url: "https://en.wikipedia.org/wiki/Soldiers_and_Women"
+  pageid: 47190766
+  match_score: 6
+  summary: "Soldiers and Women is a 1930 American pre-Code mystery crime film directed by Edward Sloman and starring Aileen Pringle, Grant Withers and Walter McGrail. Produced by Columbia Pictures, it is based on a 1929 stage play by Paul Hervey Fox and George Tilton. A print is preserved by the Library of Congress."
+  plot: "As described in a film review, Captain Clive Branch of the United States Marine Corps is stationed with the garrison in Haiti, where he is conducting affairs with the wives of two fellow officers. When one of the husbands, after threatening to expose Branch, is mysteriously murdered in the dark, he comes under suspicion of the killing. However, the audience is led to believe that one of the wives is the murderer and the wrong man will pay the penalty. General Mitchell arrives to investigate, and blunders his way from one clue to another, each suggesting a motive indicating one person and then another. Finally, the clues show that the general's own daughter was the jealous person who fired the shot to save exposure from her own love affair. The kindly but sometimes dumb general, holds steadfast to justice and redeems his character."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Soldiers and Women
 
 *Original play · opened 02 September 1929 at the Ritz Theatre, New York*
+
+## Summary
+
+Soldiers and Women is a 1930 American pre-Code mystery crime film directed by Edward Sloman and starring Aileen Pringle, Grant Withers and Walter McGrail. Produced by Columbia Pictures, it is based on a 1929 stage play by Paul Hervey Fox and George Tilton. A print is preserved by the Library of Congress.
 
 ## Run
 
@@ -34,8 +221,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 64 |
-| Theatre | Ritz Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ritz Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,7 +241,8 @@ sources:
 | Gerneral Sir Charles Conant, K.C.B., K.C.S.I., D.S.O. | A E Anson |
 | Helen Arnold | Verree Teasdale |
 | Hendrich Rathje | Edward Fielding |
-| Khitmagars | Frank De Silva, Sarat Lahiri |
+| Khitmagars | Frank De Silva |
+| Khitmagars | Sarat Lahiri |
 | Lieutenant Donaldson | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Lieutenant Mason | Reginald Sheffield |
 | Marta | Ruth Rickaby |
@@ -56,7 +250,15 @@ sources:
 | Trooper Delehanty | Robert Bunce Williams |
 | Trooper Wilson | Basil Hanbury |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -64,11 +266,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Joseph H Graham |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Lew Cantor |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -76,19 +290,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | George Tilton |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+As described in a film review, Captain Clive Branch of the United States Marine Corps is stationed with the garrison in Haiti, where he is conducting affairs with the wives of two fellow officers. When one of the husbands, after threatening to expose Branch, is mysteriously murdered in the dark, he comes under suspicion of the killing. However, the audience is led to believe that one of the wives is the murderer and the wrong man will pay the penalty. General Mitchell arrives to investigate, and blunders his way from one clue to another, each suggesting a motive indicating one person and then another. Finally, the clues show that the general's own daughter was the jealous person who fired the shot to save exposure from her own love affair. The kindly but sometimes dumb general, holds steadfast to justice and redeems his character.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Soldiers and Women](https://en.wikipedia.org/wiki/Soldiers_and_Women) (CC BY-SA).

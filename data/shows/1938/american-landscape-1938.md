@@ -1,25 +1,251 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318243"
 title: "American Landscape"
 slug: "american-landscape-1938"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1938-12-03"
-closing_date: null
-preview_date: null
-performances: 43
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1938-12-03"
+  closing: null
+counts:
+  previews: null
+  performances: 43
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1938-12-03"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Nils Karenson"
+      performer: "Aage Steenshorne"
+      person_id: "454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Klaus Stillgebauer"
+      performer: "Alfred A Hesse"
+      person_id: "2855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Samuel Dale"
+      performer: "Charles Dingle"
+      person_id: "16179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Frank Dale"
+      performer: "Charles Waldron"
+      person_id: "17114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Heinrich Kleinschmidt"
+      performer: "Con MacSunday"
+      person_id: "19411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gerald Spinner"
+      performer: "Donald Cook"
+      person_id: "24209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Jasper Washington"
+      performer: "Emory Richardson"
+      person_id: "30991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abby Kutno"
+      performer: "Ethel Intropidi"
+      person_id: "32077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Anthony Dale"
+      performer: "George Macready"
+      person_id: "39077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Fiske"
+      performer: "Howard Miller"
+      person_id: "47488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moll Flanders"
+      performer: "Isobel Elsom"
+      person_id: "49043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrick O'Brien"
+      performer: "J Hammond Dailey"
+      person_id: "49494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Kutno"
+      performer: "Jules Bennett"
+      person_id: "60843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harriet Beecher Stowe"
+      performer: "Lillian Foster"
+      person_id: "67368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty Kutno"
+      performer: "Patricia Palmer"
+      person_id: "87079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abraham Cohen"
+      performer: "Philip Singer"
+      person_id: "89849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carlotta Dale"
+      performer: "Phoebe Foster"
+      person_id: "89968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henri Dupont"
+      performer: "Pierre D'Ennery"
+      person_id: "90159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frances Dale Spinner"
+      performer: "Rachel Hartzell"
+      person_id: "90843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constance Dale"
+      performer: "Sylvia Weld"
+      person_id: "102735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Kutno"
+      performer: "Theodore Newton"
+      person_id: "104174"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Elmer Rice"
+      person_id: "30168"
+    - department: "design"
+      role: "scenic designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # American Landscape
@@ -34,8 +260,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 43 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -63,7 +295,15 @@ sources:
 | Reverend Jasper Washington | Emory Richardson |
 | William Fiske | Howard Miller |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,25 +323,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Elmer Rice |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

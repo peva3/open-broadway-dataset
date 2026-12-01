@@ -1,25 +1,348 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314614"
 title: "The Constant Sinner"
 slug: "the-constant-sinner-1931"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1931-09-14"
-closing_date: null
-preview_date: null
-performances: 64
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-09-14"
+  closing: null
+counts:
+  previews: null
+  performances: 64
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1931-09-14"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Adele Gilbert"
+      person_id: "990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Allen Cohen"
+      person_id: "3749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man-in-the-Booth"
+      performer: "Bernard Thornton"
+      person_id: "9701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Billy Kohut"
+      person_id: "11559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Billy Rapp"
+      person_id: "11603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Christine Wagner"
+      person_id: "17986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cora Olsen"
+      person_id: "19696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry"
+      performer: "Donald Kirke"
+      person_id: "24294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Florence Lee"
+      person_id: "34126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Bloom"
+      person_id: "38392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Bush"
+      person_id: "38446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Money Johnson"
+      performer: "George Givot"
+      person_id: "38788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Williams"
+      person_id: "39613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Grey Patrick"
+      person_id: "42112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harry Owens"
+      person_id: "44282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Henry Matthews"
+      person_id: "46270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Hubert Brown"
+      person_id: "47595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lou"
+      performer: "Jack McKee"
+      person_id: "50489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellhop"
+      performer: "James Dunmore"
+      person_id: "51432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective-Sergeant"
+      performer: "Joseph Holicky"
+      person_id: "59674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annette"
+      performer: "Leona Love"
+      person_id: "66310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Headwaiter"
+      performer: "Lorenzo Tucker"
+      person_id: "68572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Babe Gordon"
+      performer: "Mae West"
+      person_id: "71596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marie Remsen"
+      person_id: "73671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Moe Howard"
+      person_id: "81457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara"
+      performer: "Ollie Burgoyne"
+      person_id: "86034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Defense Attorney"
+      performer: "Paul Huber"
+      person_id: "87705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Entertainer"
+      performer: "Paul Meers"
+      person_id: "87839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buck"
+      performer: "Ralph Sanford"
+      person_id: "91172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liverlips"
+      performer: "Robert Rains"
+      person_id: "94700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Gay"
+      performer: "Rudolph Toombs"
+      person_id: "96804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bearcat Delaney"
+      performer: "Russell Hardie"
+      person_id: "96956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liza"
+      performer: "Trixie Smith"
+      person_id: "106216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Malone"
+      performer: "Walter Glass"
+      person_id: "109078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wayne Baldwin"
+      performer: "Walter Petrie"
+      person_id: "109254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barry Washburn"
+      performer: "William Daly"
+      person_id: "110464"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative: []
+  producers:
+    - role: "producer"
+      name: "Inc. Constant Productions"
+      person_id: "19625"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Constant Sinner
@@ -34,8 +357,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 64 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +379,21 @@ sources:
 | Clara | Ollie Burgoyne |
 | Defense Attorney | Paul Huber |
 | Detective-Sergeant | Joseph Holicky |
-| Ensemble | Adele Gilbert, Allen Cohen, Billy Kohut, Billy Rapp, Christine Wagner, Cora Olsen, Florence Lee, George Bloom, George Bush, George Williams, Grey Patrick, Harry Owens, Henry Matthews, Marie Remsen, Moe Howard |
+| Ensemble | Billy Kohut |
+| Ensemble | Billy Rapp |
+| Ensemble | Christine Wagner |
+| Ensemble | Cora Olsen |
+| Ensemble | Florence Lee |
+| Ensemble | Allen Cohen |
+| Ensemble | George Bloom |
+| Ensemble | George Bush |
+| Ensemble | George Williams |
+| Ensemble | Grey Patrick |
+| Ensemble | Harry Owens |
+| Ensemble | Henry Matthews |
+| Ensemble | Marie Remsen |
+| Ensemble | Moe Howard |
+| Ensemble | Adele Gilbert |
 | Entertainer | Paul Meers |
 | Harry | Donald Kirke |
 | Headwaiter | Lorenzo Tucker |
@@ -64,7 +407,23 @@ sources:
 | Waiter | Hubert Brown |
 | Wayne Baldwin | Walter Petrie |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -72,25 +431,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Inc. Constant Productions |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Mae West |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

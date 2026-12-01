@@ -1,30 +1,342 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322643"
 title: "The Skin of Our Teeth"
 slug: "the-skin-of-our-teeth-1942"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1942-11-18"
-closing_date: "1943-09-25"
-preview_date: null
-performances: 359
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1942-11-18"
+  closing: "1943-09-25"
+counts:
+  previews: null
+  performances: 359
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1942-11-18"
+      end: "1943-09-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mammoth"
+      performer: "Andrew Ratousheff"
+      person_id: "4781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "Arthur Griffin"
+      person_id: "7034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conveener"
+      performer: "Aubrey Fassett"
+      person_id: "7564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chair Pusher"
+      performer: "Carroll Clark"
+      person_id: "15161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Telegraph Boy"
+      performer: "Dickie Van Patten"
+      person_id: "23553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Fitzpatrick"
+      performer: "E G Marshall"
+      person_id: "26089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chair Pusher"
+      performer: "Earl Sydnor"
+      person_id: "26444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss E. Muse"
+      performer: "Edith Faversham"
+      person_id: "27059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Elizabeth Scott"
+      person_id: "29747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss T. Muse"
+      performer: "Emily Lorraine"
+      person_id: "30733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hester"
+      performer: "Eulabelle Moore"
+      person_id: "32524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss M. Muse"
+      performer: "Eva Mudge Nelson"
+      person_id: "32652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Antrobus"
+      performer: "Florence Eldridge"
+      person_id: "34019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fortune Teller"
+      performer: "Florence Reed"
+      person_id: "34224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gladys"
+      performer: "Frances Heflin"
+      person_id: "34661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Antrobus"
+      performer: "Fredric March"
+      person_id: "37122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Usher"
+      performer: "\"i\" Harry Clark"
+      person_id: "43840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge"
+      performer: "Joseph Smiley"
+      person_id: "60029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry"
+      performer: "Montgomery Clift"
+      person_id: "81750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer"
+      performer: "Morton Da Costa"
+      person_id: "81929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Patricia Riordan"
+      person_id: "87101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Homer"
+      performer: "Ralph Cullinan"
+      person_id: "91036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor"
+      performer: "Ralph Kellard"
+      person_id: "91096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dinosaur"
+      performer: "Remo Bufano"
+      person_id: "92106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dinosaur"
+      performer: "Remo Buffano"
+      person_id: "92107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conveener"
+      performer: "Seumas Flynn"
+      person_id: "99354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conveener"
+      performer: "Stanley Prager"
+      person_id: "100933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conveener"
+      performer: "Stanley Weede"
+      person_id: "100974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conveener"
+      performer: "Stephan Cole"
+      person_id: "101106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sabina"
+      performer: "Tallulah Bankhead"
+      person_id: "102964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivy"
+      performer: "Viola Dean"
+      person_id: "107545"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - department: "design"
+      role: "scenic designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "costume designer"
+      name: "Mary Percy Schenck"
+      person_id: "76173"
+  producers:
+    - role: "producer"
+      name: "Michael Myerberg"
+      person_id: "79007"
+  crew:
+    - role: "stage manager"
+      name: "BD Kranz"
+      person_id: "7987"
+    - role: "assistant stage manager"
+      name: "Stanley Prager"
+      person_id: "100933"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Skin of Our Teeth"
+  url: "https://en.wikipedia.org/wiki/The_Skin_of_Our_Teeth"
+  pageid: 1234535
+  match_score: 9
+  summary: "The Skin of Our Teeth is a play by Thornton Wilder that won the Pulitzer Prize for Drama. It opened on October 15, 1942, at the Shubert Theatre in New Haven, Connecticut, before moving to the Plymouth Theatre on Broadway on November 18, 1942. It was produced by Michael Myerberg and directed by Elia Kazan with costumes by Mary Percy Schenck. The play is a three-part allegory about the life of mankind, centering on the Antrobus family of the fictional town of Excelsior, New Jersey. The epic comedy-drama is noted as among the most heterodox of classic American comedies, as it breaks nearly every established convention of theatrical performances that was in effect when Wilder wrote it.\nThe phrase used as the title comes from the King James Bible, Job 19:20: \"My bone cleaveth to my skin and to my flesh, and I am escaped with the skin of my teeth.\""
+  plot: "Act I is an amalgam of early 20th century New Jersey and the dawn of the Ice Age. The father is inventing things such as the lever, the wheel, the alphabet, and multiplication tables. The family and the entire Northeastern U.S. face extinction by a wall of ice moving southward from Canada. The story is introduced by a narrator and further expanded by the family maid, Sabina. There are unsettling parallels between the members of the Antrobus family and various characters from the Bible. In addition, time is compressed and scrambled to such an extent that the refugees who arrive at the Antrobus house seeking food and fire include the Old Testament prophet Moses, the ancient Greek poet Homer, and women who are identified as Muses.\n\nAct II takes place on the Boardwalk at Atlantic City, New Jersey, where the Antrobuses are present for George's swearing-in as president of the Ancient and Honorable Order of Mammals, Subdivision Humans. Sabina is present, also, in the guise of a scheming beauty queen, who tries to steal George's affection from his wife and family. The conventioneers are rowdy and party furiously, but there is an undercurrent of foreboding, as a fortune teller warns of an impending storm. The weather soon transforms from summery sunshine to hurricane to deluge. Gladys and Henry attempt their individual rebellions and are brought back into line by the family. The act ends with the family members reconciled and, paralleling the biblical story of Noah's Ark, directing pairs of animals to safety on a large boat, where they survive the storm and the end of the world.\n\nAct III takes place in the ruins of the Antrobuses' former home.  A devastating war has occurred; Maggie and Gladys have survived by hiding in a cellar.  When they come out of the cellar, Gladys is seen to have a baby. Sabina joins them and is \"dressed as a Napoleonic camp-follower.\" George has been away at the front lines leading an army. Henry also fought, on the opposite side, and returns as a general. The family members discuss the ability of the human race to rebuild and continue after continually destroying itself. The question is raised: \"Is there any accomplishment or attribute of the human race of enough value that its civilization should be rebuilt?\"\nThe stage manager interrupts the play-within-the-play to explain that several members of their company cannot perform their parts, possibly from food poisoning (as the actress playing Sabina saw blue mold on the lemon meringue pie at dinner). The stage manager drafts a janitor, a dresser, and other non-actors to fill their parts, which involve quoting philosophers such as Plato and Aristotle to mark the passing of time within the play.\nThe alternate history action ends where it began, with Sabina dusting the living room and worrying about George's arrival from the office. Her final acts are to address the audience and to turn over the responsibility of continuing the action, or life, to them."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Skin of Our Teeth
 
 *Original play · opened 18 November 1942 at the Plymouth Theatre, New York*
+
+## Summary
+
+The Skin of Our Teeth is a play by Thornton Wilder that won the Pulitzer Prize for Drama. It opened on October 15, 1942, at the Shubert Theatre in New Haven, Connecticut, before moving to the Plymouth Theatre on Broadway on November 18, 1942. It was produced by Michael Myerberg and directed by Elia Kazan with costumes by Mary Percy Schenck. The play is a three-part allegory about the life of mankind, centering on the Antrobus family of the fictional town of Excelsior, New Jersey. The epic comedy-drama is noted as among the most heterodox of classic American comedies, as it breaks nearly every established convention of theatrical performances that was in effect when Wilder wrote it.
+The phrase used as the title comes from the King James Bible, Job 19:20: "My bone cleaveth to my skin and to my flesh, and I am escaped with the skin of my teeth."
 
 ## Run
 
@@ -34,20 +346,33 @@ sources:
 | Previewed from | — |
 | Closed | 1943-09-25 |
 | Performances | 359 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Announcer | Morton Da Costa |
-| Chair Pusher | Carroll Clark, Earl Sydnor |
-| Conveener | Aubrey Fassett, Seumas Flynn, Stanley Prager, Stanley Weede, Stephan Cole |
-| Dinosaur | Remo Bufano, Remo Buffano |
+| Chair Pusher | Carroll Clark |
+| Chair Pusher | Earl Sydnor |
+| Conveener | Stanley Prager |
+| Conveener | Stanley Weede |
+| Conveener | Stephan Cole |
+| Conveener | Aubrey Fassett |
+| Conveener | Seumas Flynn |
+| Dinosaur | Remo Bufano |
+| Dinosaur | Remo Buffano |
 | Doctor | Arthur Griffin |
 | Fortune Teller | Florence Reed |
-| Girl | Elizabeth Scott, Patricia Riordan |
+| Girl | Elizabeth Scott |
+| Girl | Patricia Riordan |
 | Gladys | Frances Heflin |
 | Henry | Montgomery Clift |
 | Hester | Eulabelle Moore |
@@ -66,7 +391,15 @@ sources:
 | Telegraph Boy | Dickie Van Patten |
 | Usher | "i" Harry Clark |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -96,6 +429,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Stanley Prager |
 | stage manager | BD Kranz |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -103,17 +440,40 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Thornton Wilder |
 | theatre owner / operator | Plymouth Theatre Corporation |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act I is an amalgam of early 20th century New Jersey and the dawn of the Ice Age. The father is inventing things such as the lever, the wheel, the alphabet, and multiplication tables. The family and the entire Northeastern U.S. face extinction by a wall of ice moving southward from Canada. The story is introduced by a narrator and further expanded by the family maid, Sabina. There are unsettling parallels between the members of the Antrobus family and various characters from the Bible. In addition, time is compressed and scrambled to such an extent that the refugees who arrive at the Antrobus house seeking food and fire include the Old Testament prophet Moses, the ancient Greek poet Homer, and women who are identified as Muses.
+
+Act II takes place on the Boardwalk at Atlantic City, New Jersey, where the Antrobuses are present for George's swearing-in as president of the Ancient and Honorable Order of Mammals, Subdivision Humans. Sabina is present, also, in the guise of a scheming beauty queen, who tries to steal George's affection from his wife and family. The conventioneers are rowdy and party furiously, but there is an undercurrent of foreboding, as a fortune teller warns of an impending storm. The weather soon transforms from summery sunshine to hurricane to deluge. Gladys and Henry attempt their individual rebellions and are brought back into line by the family. The act ends with the family members reconciled and, paralleling the biblical story of Noah's Ark, directing pairs of animals to safety on a large boat, where they survive the storm and the end of the world.
+
+Act III takes place in the ruins of the Antrobuses' former home.  A devastating war has occurred; Maggie and Gladys have survived by hiding in a cellar.  When they come out of the cellar, Gladys is seen to have a baby. Sabina joins them and is "dressed as a Napoleonic camp-follower." George has been away at the front lines leading an army. Henry also fought, on the opposite side, and returns as a general. The family members discuss the ability of the human race to rebuild and continue after continually destroying itself. The question is raised: "Is there any accomplishment or attribute of the human race of enough value that its civilization should be rebuilt?"
+The stage manager interrupts the play-within-the-play to explain that several members of their company cannot perform their parts, possibly from food poisoning (as the actress playing Sabina saw blue mold on the lemon meringue pie at dinner). The stage manager drafts a janitor, a dresser, and other non-actors to fill their parts, which involve quoting philosophers such as Plato and Aristotle to mark the passing of time within the play.
+The alternate history action ends where it began, with Sabina dusting the living room and worrying about George's arrival from the office. Her final acts are to address the audience and to turn over the responsibility of continuing the action, or life, to them.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Skin of Our Teeth](https://en.wikipedia.org/wiki/The_Skin_of_Our_Teeth) (CC BY-SA).

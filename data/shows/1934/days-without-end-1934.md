@@ -1,30 +1,183 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314571"
 title: "Days Without End"
 slug: "days-without-end-1934"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1934-01-08"
-closing_date: null
-preview_date: null
-performances: 57
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Henry Miller's Theatre"
-  city: "New York"
-  id: "5039"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1934-01-08"
+  closing: null
+counts:
+  previews: null
+  performances: 57
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Henry Miller's Theatre"
+      city: "New York"
+      start: "1934-01-08"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Margaret"
+      performer: "Caroline Newcombe"
+      person_id: "14940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John"
+      performer: "Earle Larimore"
+      person_id: "26476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herbert Stillwell"
+      performer: "Frederick Forrester"
+      person_id: "36918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy Hillman"
+      performer: "Ilka Chase"
+      person_id: "48140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Margaret Swope"
+      person_id: "72680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Elliott"
+      performer: "Richard Barbee"
+      person_id: "92494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Baird"
+      performer: "Robert Loraine"
+      person_id: "94446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsa"
+      performer: "Selena Royle"
+      person_id: "99225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Loving"
+      performer: "Stanley Ridges"
+      person_id: "100942"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Philip Moeller"
+      person_id: "89798"
+    - department: "design"
+      role: "scenic designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+  producers:
+    - role: "producer"
+      name: "Guild"
+      person_id: "103933"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Days Without End"
+  url: "https://en.wikipedia.org/wiki/Days_Without_End"
+  pageid: 25168562
+  match_score: 4
+  summary: "Days Without End may refer to:\n\nDays Without End (play), a 1933 play by Eugene O'Neill\nDays Without End (novel), a 2016 novel by Sebastian Barry"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Days Without End
 
 *Original play · opened 08 January 1934 at the Henry Miller's Theatre, New York*
+
+## Summary
+
+Days Without End may refer to:
+
+Days Without End (play), a 1933 play by Eugene O'Neill
+Days Without End (novel), a 2016 novel by Sebastian Barry
 
 ## Run
 
@@ -34,8 +187,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 57 |
-| Theatre | Henry Miller's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Henry Miller's Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +210,15 @@ sources:
 | Nurse | Margaret Swope |
 | William Elliott | Richard Barbee |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -71,25 +238,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Guild |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Eugene O'Neill |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Days Without End](https://en.wikipedia.org/wiki/Days_Without_End) (CC BY-SA).

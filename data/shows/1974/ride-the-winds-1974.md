@@ -1,25 +1,240 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2782"
 title: "Ride the Winds"
 slug: "ride-the-winds-1974"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1974-05-16"
-closing_date: "1974-05-18"
-preview_date: null
-performances: 3
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Bijou Theatre"
-  city: "New York"
-  id: "7145"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1974-05-16"
+  closing: "1974-05-18"
+counts:
+  previews: null
+  performances: 3
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Bijou Theatre"
+      city: "New York"
+      start: "1974-05-16"
+      end: "1974-05-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Oda"
+      performer: "Alexander Orfaly"
+      person_id: "2683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inari"
+      performer: "Chip Zien"
+      person_id: "17640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lan"
+      performer: "Elaine Petricoff"
+      person_id: "28917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sensei Takuan"
+      performer: "Ernesto Gonzales"
+      person_id: "31629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ya Ta"
+      performer: "Fanny Cerito Assoulta"
+      person_id: "33437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musashi"
+      performer: "Irving Lee"
+      person_id: "48777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Gorrin"
+      person_id: "57577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ken Mitchell"
+      person_id: "63200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kenneth Frett"
+      person_id: "63341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teller"
+      performer: "Laura May Lewis"
+      person_id: "64968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Toki"
+      performer: "Marion Jim"
+      person_id: "74101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joshu"
+      performer: "Nate Barnett"
+      person_id: "83883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Loreto"
+      person_id: "92930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yamada"
+      performer: "Sab Shimono"
+      person_id: "97731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Banzo"
+      performer: "Tom Matsusaka"
+      person_id: "105503"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "John Driver"
+      person_id: "57314"
+    - department: "music"
+      role: "bookwriter/composer/lyricist"
+      name: "John Driver"
+      person_id: "57315"
+    - department: "music"
+      role: "orchestrator"
+      name: "Robert Brandzel"
+      person_id: "93792"
+    - department: "direction"
+      role: "choreographer"
+      name: "Jay Norman"
+      person_id: "53328"
+    - department: "direction"
+      role: "director"
+      name: "Lee D Sankowich"
+      person_id: "65592"
+    - department: "design"
+      role: "lighting designer"
+      name: "\"ii\" Jeff Davis"
+      person_id: "54164"
+    - department: "design"
+      role: "hair designer"
+      name: "Mario Marozzi"
+      person_id: "73930"
+    - department: "design"
+      role: "scenic designer"
+      name: "Samuel C Ball"
+      person_id: "98314"
+  producers:
+    - role: "producer"
+      name: "Berta Walker"
+      person_id: "9952"
+  crew:
+    - role: "assistant stage manager"
+      name: "Nate Barnett"
+      person_id: "83883"
+    - role: "stage manager"
+      name: "SL Smith"
+      person_id: "97726"
+    - role: "production stage manager"
+      name: "Victor Straus"
+      person_id: "107248"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Ride the Winds
@@ -34,15 +249,24 @@ sources:
 | Previewed from | — |
 | Closed | 1974-05-18 |
 | Performances | 3 |
-| Theatre | Bijou Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Bijou Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Banzo | Tom Matsusaka |
-| Ensemble | John Gorrin, Ken Mitchell, Kenneth Frett, Richard Loreto |
+| Ensemble | John Gorrin |
+| Ensemble | Ken Mitchell |
+| Ensemble | Kenneth Frett |
+| Ensemble | Richard Loreto |
 | Inari | Chip Zien |
 | Joshu | Nate Barnett |
 | Lan | Elaine Petricoff |
@@ -54,7 +278,11 @@ sources:
 | Ya Ta | Fanny Cerito Assoulta |
 | Yamada | Sab Shimono |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -95,6 +323,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Victor Straus |
 | stage manager | SL Smith |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -102,17 +334,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production coordinator | Lowell Sherman |
 | technical supervisor | Sensei Yoshiteru Otani |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

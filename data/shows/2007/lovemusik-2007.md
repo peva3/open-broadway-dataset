@@ -1,30 +1,386 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-10719"
 title: "LoveMusik"
 slug: "lovemusik-2007"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2007-05-03"
-closing_date: "2007-06-24"
-preview_date: null
-performances: 60
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Biltmore Theatre"
-  city: "New York"
-  id: "5199"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2007-05-03"
+  closing: "2007-06-24"
+counts:
+  previews: null
+  performances: 60
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Biltmore Theatre"
+      city: "New York"
+      start: "2007-05-03"
+      end: "2007-06-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Brecht's Woman"
+      performer: "Ann Morrison"
+      person_id: "5369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertolt Brecht"
+      performer: "David Pittu"
+      person_id: "22143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lotte Lenya"
+      performer: "Donna Murphy"
+      person_id: "24471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Edwin Cahill"
+      person_id: "28451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Handyman"
+      performer: "Erik Liberman"
+      person_id: "31345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Allen Lake"
+      performer: "Graham Rowat"
+      person_id: "41786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magistrate/Judge"
+      performer: "Herndon Lackey"
+      person_id: "46885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jessica Wright"
+      person_id: "55216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Davis"
+      performer: "John Scherer"
+      person_id: "58512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tilly Losch"
+      performer: "Judith Blazer"
+      person_id: "60675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kurt Weill"
+      performer: "Michael Cerveris"
+      person_id: "78530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Auditioner"
+      performer: "Rachel Ulanet"
+      person_id: "90883"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist (additional lyrics)"
+      name: "Elmer Rice"
+      person_id: "30168"
+    - department: "music"
+      role: "orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "musical supervisor"
+      name: "Kristen Blodgette"
+      person_id: "64130"
+    - department: "music"
+      role: "composer"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "vocal music arranger (additional arrangements)"
+      name: "Milton Granger"
+      person_id: "80078"
+    - department: "music"
+      role: "conductor"
+      name: "Nicholas Archer"
+      person_id: "84531"
+    - department: "music"
+      role: "associate conductor"
+      name: "Stan Tucker"
+      person_id: "100815"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Deanna Dys"
+      person_id: "22616"
+    - department: "direction"
+      role: "mtc director of marketing"
+      name: "Debra A Waxman"
+      person_id: "22722"
+    - department: "direction"
+      role: "director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "mtc director of development"
+      name: "Jill Turner Lloyd"
+      person_id: "55412"
+    - department: "direction"
+      role: "mtc director of artistic operations"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - department: "direction"
+      role: "mtc director of artistic development"
+      name: "Paige Evans"
+      person_id: "86564"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "design"
+      role: "make-up designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "scenic designer"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "sound designer"
+      name: "Duncan Edwards"
+      person_id: "25927"
+    - department: "design"
+      role: "lighting designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Jessie Moore"
+      person_id: "55281"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Jo Winiarski"
+      person_id: "55792"
+    - department: "design"
+      role: "costume designer"
+      name: "Judith Dolan"
+      person_id: "60683"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Nathaniel Hare"
+      person_id: "83967"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Rebecca Lustig"
+      person_id: "91882"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (by arrangement with)"
+      name: "Ted Snowdon"
+      person_id: "103282"
+  crew:
+    - role: "stage manager"
+      name: "Jason Brouillard"
+      person_id: "53109"
+    - role: "production stage manager"
+      name: "Joshua Halperin"
+      person_id: "60355"
+    - role: "production manager"
+      name: "Ryan McMahon"
+      person_id: "97548"
+  orchestra:
+    - instrument: "drums/percussion"
+      performer: "Billy Miller"
+      person_id: "11581"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Christian Jaudes"
+      person_id: "17826"
+      chair: null
+    - instrument: "viola"
+      performer: "David Blinn"
+      person_id: "21553"
+      chair: null
+    - instrument: "bass"
+      performer: "Jeff Cooper"
+      person_id: "54157"
+      chair: null
+    - instrument: "woodwinds"
+      performer: "John Winder"
+      person_id: "58848"
+      chair: null
+    - instrument: "cello"
+      performer: "Mairi Dorman"
+      person_id: "71706"
+      chair: null
+    - instrument: "violin"
+      performer: "Suzy Perelman"
+      person_id: "102417"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2007-04-15"
+  last_week: "2007-06-24"
+  weeks: 11
+  total_gross: 2494723
+  total_attendance: 41203
+  total_performances: 60
+  average_ticket: 60.55
+  average_capacity_pct: 79.0
+  best_week: "2007-06-10"
+  best_week_gross: 269880
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2007-04-15"
+      gross: 128930
+      attendance: 2163
+      capacity_pct: 69.89
+      performances: 0
+    - week: "2007-04-22"
+      gross: 228794
+      attendance: 3801
+      capacity_pct: 76.76
+      performances: 0
+    - week: "2007-04-29"
+      gross: 217708
+      attendance: 3656
+      capacity_pct: 73.83
+      performances: 0
+    - week: "2007-05-06"
+      gross: 211464
+      attendance: 3382
+      capacity_pct: 68.3
+      performances: 5
+    - week: "2007-05-13"
+      gross: 224097
+      attendance: 3600
+      capacity_pct: 83.08
+      performances: 7
+    - week: "2007-05-20"
+      gross: 237982
+      attendance: 3832
+      capacity_pct: 77.38
+      performances: 8
+    - week: "2007-05-27"
+      gross: 258701
+      attendance: 4205
+      capacity_pct: 84.92
+      performances: 8
+    - week: "2007-06-03"
+      gross: 251855
+      attendance: 4245
+      capacity_pct: 85.72
+      performances: 8
+    - week: "2007-06-10"
+      gross: 269880
+      attendance: 4402
+      capacity_pct: 88.89
+      performances: 8
+    - week: "2007-06-17"
+      gross: 267192
+      attendance: 4369
+      capacity_pct: 88.23
+      performances: 8
+    - week: "2007-06-24"
+      gross: 198120
+      attendance: 3548
+      capacity_pct: 71.65
+      performances: 8
+wikipedia:
+  title: "LoveMusik"
+  url: "https://en.wikipedia.org/wiki/LoveMusik"
+  pageid: 10938434
+  match_score: 4
+  summary: "LoveMusik is a musical written by Alfred Uhry, using a selection of music by Kurt Weill. The story explores the romance and lives of Kurt Weill and Lotte Lenya, based on Speak Low (When You Speak Love): The Letters of Kurt Weill and Lotte Lenya, edited and translated by Lys Symonette and Kim H. Kowalke. Harold Prince had read Speak Low and suggested the idea for a musical to Uhry. Uhry and Prince worked on LoveMusik for four years to develop it into a stage work. The story spans over 25 years, from the first meeting of Lenya and Weill as struggling young artists, to their popularity in Europe and America, to Weill's death from a heart attack at age 50."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # LoveMusik
 
 *Original musical · opened 03 May 2007 at the Biltmore Theatre, New York*
+
+## Summary
+
+LoveMusik is a musical written by Alfred Uhry, using a selection of music by Kurt Weill. The story explores the romance and lives of Kurt Weill and Lotte Lenya, based on Speak Low (When You Speak Love): The Letters of Kurt Weill and Lotte Lenya, edited and translated by Lys Symonette and Kim H. Kowalke. Harold Prince had read Speak Low and suggested the idea for a musical to Uhry. Uhry and Prince worked on LoveMusik for four years to develop it into a stage work. The story spans over 25 years, from the first meeting of Lenya and Weill as struggling young artists, to their popularity in Europe and America, to Weill's death from a heart attack at age 50.
 
 ## Run
 
@@ -34,8 +390,14 @@ sources:
 | Previewed from | — |
 | Closed | 2007-06-24 |
 | Performances | 60 |
-| Theatre | Biltmore Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Biltmore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,10 +412,15 @@ sources:
 | Kurt Weill | Michael Cerveris |
 | Lotte Lenya | Donna Murphy |
 | Magistrate/Judge | Herndon Lackey |
-| Performer | Edwin Cahill, Jessica Wright |
+| Performer | Edwin Cahill |
+| Performer | Jessica Wright |
 | Tilly Losch | Judith Blazer |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -140,16 +507,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | musical coordinator | "Red" Seymour Press |
 | production photographer | Joan Marcus |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 2007-04-15 |
+| Last report | 2007-06-24 |
+| Total gross | $2,494,723 |
+| Paid attendance | 41,203 |
+| Reported performances | 60 |
+| Average ticket | $60.55 |
+| Average capacity | 79.0% |
+| Best week | 2007-06-10 · $269,880 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [LoveMusik](https://en.wikipedia.org/wiki/LoveMusik) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,25 +1,238 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321370"
 title: "The Good Soup"
 slug: "the-good-soup-1960"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1960-03-02"
-closing_date: "1960-03-19"
-preview_date: null
-performances: 21
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1960-03-02"
+  closing: "1960-03-19"
+counts:
+  previews: null
+  performances: 21
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1960-03-02"
+      end: "1960-03-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "The Chambermaid"
+      performer: "Barbara Lou Mattes"
+      person_id: "8299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Fourth Patron"
+      performer: "Bill Becker"
+      person_id: "11037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacquot"
+      performer: "Charles Robinson"
+      person_id: "16905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie-Paule II"
+      performer: "Diane Cilento"
+      person_id: "23352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Thonnard"
+      performer: "Dorothy Whitney"
+      person_id: "25487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph"
+      performer: "Ernest Truex"
+      person_id: "31597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Other Man"
+      performer: "George S Irving"
+      person_id: "39347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mauricette"
+      performer: "Hilda Brawner"
+      person_id: "46973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Armand"
+      performer: "John Myhers"
+      person_id: "58217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Croupier"
+      performer: "Jules Munshin"
+      person_id: "60879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lecasse"
+      performer: "Lou Antonio"
+      person_id: "68867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Armand's Mother"
+      performer: "Mildred Natwick"
+      person_id: "79839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mollard"
+      performer: "Morgan Sterne"
+      person_id: "81812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeannine"
+      performer: "Nicola Lubitsch"
+      person_id: "84749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Second Tough"
+      performer: "Pat Harrington"
+      person_id: "86803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie-Paule I"
+      performer: "Ruth Gordon"
+      person_id: "97178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Odilon"
+      performer: "Sam Levene"
+      person_id: "98139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irma"
+      performer: "Sasha Von Scherler"
+      person_id: "98856"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "design"
+      role: "lighting designer"
+      name: "Albert Alloy"
+      person_id: "1997"
+    - department: "design"
+      role: "costume designer"
+      name: "Jacques Noel"
+      person_id: "51032"
+  producers:
+    - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+  crew:
+    - role: "stage manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "production stage manager"
+      name: "Neil Hartley"
+      person_id: "84128"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Good Soup
@@ -34,8 +247,14 @@ sources:
 | Previewed from | — |
 | Closed | 1960-03-19 |
 | Performances | 21 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -60,7 +279,15 @@ sources:
 | The Other Man | George S Irving |
 | The Second Tough | Pat Harrington |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,23 +316,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Neil Hartley |
 | stage manager | Ben Janney |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Félicien Marceau |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

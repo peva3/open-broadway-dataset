@@ -1,30 +1,249 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2889"
 title: "Is there life after high school?"
 slug: "is-there-life-after-high-school-1982"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1982-05-07"
-closing_date: "1982-05-16"
-preview_date: null
-performances: 12
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1982-05-07"
+  closing: "1982-05-16"
+counts:
+  previews: null
+  performances: 12
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1982-05-07"
+      end: "1982-05-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Alma Cuervo"
+      person_id: "3922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Cynthia Carle"
+      person_id: "20187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "David Patrick Kelly"
+      person_id: "22122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Harry Groener"
+      person_id: "44009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "James Widdoes"
+      person_id: "52300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lauren White"
+      person_id: "65104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marcus Olson"
+      person_id: "72232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Maureen Silliman"
+      person_id: "77090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Maureen Sillman"
+      person_id: "77091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Philip Hoffman"
+      person_id: "89746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "\"ii\" Philip Hoffman"
+      person_id: "89747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Raymond Baker"
+      person_id: "91665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sandy Faison"
+      person_id: "98541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Scott Bakula"
+      person_id: "98929"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Craig Carnelia"
+      person_id: "19958"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "direction"
+      role: "director"
+      name: "Robert Nigro"
+      person_id: "94596"
+    - department: "design"
+      role: "lighting designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "costume designer"
+      name: "Carol Oditz"
+      person_id: "14791"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "sound designer"
+      name: "Tom Morse"
+      person_id: "105525"
+  producers:
+    - role: "producer"
+      name: "Francois de Menil"
+      person_id: "35148"
+    - role: "associate producer"
+      name: "Robert Feiden"
+      person_id: "94091"
+  crew:
+    - role: "assistant stage manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "stage manager"
+      name: "Bernard Pollock"
+      person_id: "9667"
+    - role: "production stage manager"
+      name: "Robert D Currie"
+      person_id: "93951"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Is There Life After High School?"
+  url: "https://en.wikipedia.org/wiki/Is_There_Life_After_High_School%3F"
+  pageid: 13007362
+  match_score: 9
+  summary: "Is There Life After High School? is a musical with a book by Jeffrey Kindley and music and lyrics by Craig Carnelia. It is loosely inspired by Ralph Keyes' best-selling book of the same name.\nThe show uses songs and monologues to recall the joys, terrors, envies, hates, and loves that most teenagers experience throughout their four years of high school.\nThe world premiere was mounted by the Hartford Stage Company in Hartford, Connecticut. The Broadway production was staged by Robert Nigro and choreographed by Larry Fuller. It had a long preview period of 48 performances before opening on May 7, 1982, at the Ethel Barrymore Theatre. It closed after 17 performances. The cast included Sandy Faison, Harry Groener, David Patrick Kelly, Alma Cuervo, and James Widdoes, who won the Theatre World Award for his performance. Scott Bakula was one of the understudies.\nAn original cast album was released on the Original Cast label, and was re-issued on CD by the same company in 1995, with bonus tracks sung by the composer/lyricist.\nProducer and director Robert Neal Marshall produced the critically acclaimed London West End debut at the Donmar Warehouse in the Summer of 1986 as a special limited …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Is there life after high school?
 
 *Original musical · opened 07 May 1982 at the Ethel Barrymore Theatre, New York*
+
+## Summary
+
+Is There Life After High School? is a musical with a book by Jeffrey Kindley and music and lyrics by Craig Carnelia. It is loosely inspired by Ralph Keyes' best-selling book of the same name.
+The show uses songs and monologues to recall the joys, terrors, envies, hates, and loves that most teenagers experience throughout their four years of high school.
+The world premiere was mounted by the Hartford Stage Company in Hartford, Connecticut. The Broadway production was staged by Robert Nigro and choreographed by Larry Fuller. It had a long preview period of 48 performances before opening on May 7, 1982, at the Ethel Barrymore Theatre. It closed after 17 performances. The cast included Sandy Faison, Harry Groener, David Patrick Kelly, Alma Cuervo, and James Widdoes, who won the Theatre World Award for his performance. Scott Bakula was one of the understudies.
+An original cast album was released on the Original Cast label, and was re-issued on CD by the same company in 1995, with bonus tracks sung by the composer/lyricist.
+Producer and director Robert Neal Marshall produced the critically acclaimed London West End debut at the Donmar Warehouse in the Summer of 1986 as a special limited …
 
 ## Run
 
@@ -34,16 +253,39 @@ sources:
 | Previewed from | — |
 | Closed | 1982-05-16 |
 | Performances | 12 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | "ii" Philip Hoffman, Alma Cuervo, Cynthia Carle, David Patrick Kelly, Harry Groener, James Widdoes, Lauren White, Marcus Olson, Maureen Silliman, Maureen Sillman, Philip Hoffman, Raymond Baker, Sandy Faison, Scott Bakula |
+| Performer | Cynthia Carle |
+| Performer | David Patrick Kelly |
+| Performer | Alma Cuervo |
+| Performer | Harry Groener |
+| Performer | James Widdoes |
+| Performer | Lauren White |
+| Performer | Marcus Olson |
+| Performer | Maureen Silliman |
+| Performer | Maureen Sillman |
+| Performer | Philip Hoffman |
+| Performer | "ii" Philip Hoffman |
+| Performer | Raymond Baker |
+| Performer | Sandy Faison |
+| Performer | Scott Bakula |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -87,6 +329,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Robert D Currie |
 | stage manager | Bernard Pollock |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +343,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on book) | Ralph Keyes |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Is There Life After High School?](https://en.wikipedia.org/wiki/Is_There_Life_After_High_School%3F) (CC BY-SA).

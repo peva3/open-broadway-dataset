@@ -1,30 +1,305 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316439"
 title: "Blessed Event"
 slug: "blessed-event-1932"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1932-02-12"
-closing_date: null
-preview_date: null
-performances: 115
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1932-02-12"
+  closing: null
+counts:
+  previews: null
+  performances: 115
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "1932-02-12"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Frankie Wells"
+      performer: "Allen Jenkins"
+      person_id: "3775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Moxely"
+      performer: "Charles D Brown"
+      person_id: "16136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis Demarco"
+      performer: "David Leonard"
+      person_id: "21982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Baumann"
+      performer: "Dorothea Petgen"
+      person_id: "24817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Office Boy"
+      performer: "Eddie Lynch"
+      person_id: "26777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reilly"
+      performer: "Frank Rowan"
+      person_id: "35911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hanson"
+      performer: "George Greenberg"
+      person_id: "38809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Henry Shelvey"
+      person_id: "46375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Pasquali"
+      performer: "Herbert Duffy"
+      person_id: "46580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Herman J Mankiewicz"
+      person_id: "46803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvester"
+      performer: "Herman Jones"
+      person_id: "46804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorothy Lane"
+      performer: "Isabel Jewell"
+      person_id: "48907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Roberts"
+      performer: "Jean Adair"
+      person_id: "53404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective"
+      performer: "John Morrissey"
+      person_id: "58200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emil"
+      performer: "John Robb"
+      person_id: "58440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cooper"
+      performer: "Kenneth Dana"
+      person_id: "63324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gladys Price"
+      performer: "Lee Patrick"
+      person_id: "65699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herbert Flint"
+      performer: "Lynn Root"
+      person_id: "70469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Gobel"
+      performer: "Matt Briggs"
+      person_id: "76555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Stevens"
+      performer: "Mildred Wall"
+      person_id: "79916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Moskowitz"
+      performer: "Milton Wallace"
+      person_id: "80157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Fleurette"
+      performer: "Ollie Burgoyne"
+      person_id: "86034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis Miller"
+      performer: "Ralph Locke"
+      person_id: "91111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellboy"
+      performer: "Robert Allen"
+      person_id: "93685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alvin Roberts"
+      performer: "Roger Pryor"
+      person_id: "95449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amelia Romond"
+      performer: "Thelma Tipson"
+      person_id: "104072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ulysses"
+      performer: "Verman Jones"
+      person_id: "106960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boldt"
+      performer: "Walter Kinsella"
+      person_id: "109156"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Harlan Thompson"
+      person_id: "43176"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Blessed Event"
+  url: "https://en.wikipedia.org/wiki/Blessed_Event"
+  pageid: 15716323
+  match_score: 4
+  summary: "Blessed Event is a 1932 American pre-Code comedy-drama film directed by Roy Del Ruth and starring Lee Tracy as a newspaper gossip columnist who becomes entangled with a gangster. The Tracy character (Alvin Roberts) was reportedly patterned after Walter Winchell, famous gossip columnist of the era. The film marked Dick Powell's film debut."
+  plot: "Alvin Roberts feuds with singer Bunny Harmon. Roberts reports on society people who are expecting a \"blessed event\", i.e. going to have a child. One such report antagonizes a gangster in a delicate situation, who sends over a henchman to threaten him. Roberts manages to turn the tables on the gangster.\nThe character of Bunny Harmon is a parody of Rudy Vallee, as both of them sing and play saxophone, and Vallee's band was called the Connecticut Yankees, while Harmon's is the Green Mountain Boys, a reference to another New England state, Vermont. The feud between Roberts and Harmon is a parody of the real-life (contrived) feud between Walter Winchell and bandleader Ben Bernie."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Blessed Event
 
 *Original play · opened 12 February 1932 at the Longacre Theatre, New York*
+
+## Summary
+
+Blessed Event is a 1932 American pre-Code comedy-drama film directed by Roy Del Ruth and starring Lee Tracy as a newspaper gossip columnist who becomes entangled with a gangster. The Tracy character (Alvin Roberts) was reportedly patterned after Walter Winchell, famous gossip columnist of the era. The film marked Dick Powell's film debut.
 
 ## Run
 
@@ -34,8 +309,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 115 |
-| Theatre | Longacre Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -70,7 +351,15 @@ sources:
 | Ulysses | Verman Jones |
 | Waiter | Herman J Mankiewicz |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -78,25 +367,59 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Harlan Thompson |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Forrest Wilson |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Alvin Roberts feuds with singer Bunny Harmon. Roberts reports on society people who are expecting a "blessed event", i.e. going to have a child. One such report antagonizes a gangster in a delicate situation, who sends over a henchman to threaten him. Roberts manages to turn the tables on the gangster.
+The character of Bunny Harmon is a parody of Rudy Vallee, as both of them sing and play saxophone, and Vallee's band was called the Connecticut Yankees, while Harmon's is the Green Mountain Boys, a reference to another New England state, Vermont. The feud between Roberts and Harmon is a parody of the real-life (contrived) feud between Walter Winchell and bandleader Ben Bernie.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Blessed Event](https://en.wikipedia.org/wiki/Blessed_Event) (CC BY-SA).

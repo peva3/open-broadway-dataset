@@ -1,30 +1,216 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314097"
 title: "All Rights Reserved"
 slug: "all-rights-reserved-1934"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1934-11-06"
-closing_date: null
-preview_date: null
-performances: 31
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ritz Theatre"
-  city: "New York"
-  id: "7057"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1934-11-06"
+  closing: null
+counts:
+  previews: null
+  performances: 31
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ritz Theatre"
+      city: "New York"
+      start: "1934-11-06"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "A Young Man"
+      performer: "Allan Dailey"
+      person_id: "3661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Expressman"
+      performer: "C Ellsworth Smith"
+      person_id: "13731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mae"
+      performer: "Helene Dumas"
+      person_id: "45781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Bradley"
+      performer: "Calder"
+      person_id: "63878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Percival Lockwood"
+      performer: "Louis Jean Heydt"
+      person_id: "69137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minnie"
+      performer: "Ollie Burgoyne"
+      person_id: "86034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Spinster"
+      performer: "Rowena Aubert"
+      person_id: "96442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Old Man"
+      performer: "Russell Thayer"
+      person_id: "97004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Girl"
+      performer: "Ruth Sheppard"
+      person_id: "97416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Tobison"
+      performer: "Shirley Gale"
+      person_id: "99910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Woman"
+      performer: "Shirley Gibbs"
+      person_id: "99912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Huffaker"
+      performer: "Thurston Hall"
+      person_id: "104866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josie Frampton"
+      performer: "Violet Heming"
+      person_id: "107662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philip Frampton"
+      performer: "William Harrigan"
+      person_id: "110814"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Melville Burke"
+      person_id: "78147"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tom Adrian Cracraft"
+      person_id: "105272"
+  producers:
+    - role: "producer"
+      name: "Joseph Pollak"
+      person_id: "59923"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "All Rights Reserved (play)"
+  url: "https://en.wikipedia.org/wiki/All_Rights_Reserved_%28play%29"
+  pageid: 63600206
+  match_score: 8
+  summary: "All Rights Reserved is a 1935 comedy play by the British writer N.C. Hunter.\nIt was first performed at the King's Theatre in Hammersmith. It then transferred to the Criterion Theatre, where it ran for 86 performances between 30 April and 13 July 1935. The cast included Nora Swinburne, Ronald Squire, Edmund Breon and Esma Cannon."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # All Rights Reserved
 
 *Original play · opened 06 November 1934 at the Ritz Theatre, New York*
+
+## Summary
+
+All Rights Reserved is a 1935 comedy play by the British writer N.C. Hunter.
+It was first performed at the King's Theatre in Hammersmith. It then transferred to the Criterion Theatre, where it ran for 86 performances between 30 April and 13 July 1935. The cast included Nora Swinburne, Ronald Squire, Edmund Breon and Esma Cannon.
 
 ## Run
 
@@ -34,8 +220,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 31 |
-| Theatre | Ritz Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ritz Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +248,15 @@ sources:
 | Philip Frampton | William Harrigan |
 | Robert Bradley | Calder |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,25 +276,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Joseph Pollak |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Irving Kaye Davis |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [All Rights Reserved (play)](https://en.wikipedia.org/wiki/All_Rights_Reserved_%28play%29) (CC BY-SA).

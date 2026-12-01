@@ -1,30 +1,605 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330767"
 title: "Hedwig and the Angry Inch"
 slug: "hedwig-and-the-angry-inch-2014"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2014-04-22"
-closing_date: "2015-09-13"
-preview_date: "2014-03-29"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2014-03-29"
+  opening: "2014-04-22"
+  closing: "2015-09-13"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "2014-04-22"
+      end: "2015-09-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Vocals, Guitar, Keyboards"
+      performer: "Justin Craig"
+      person_id: "61564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yitzhak"
+      performer: "Lena Hall"
+      person_id: "65940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocals, Bass, Guitar, Keyboard"
+      performer: "Matt Duncan"
+      person_id: "76575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hedwig"
+      performer: "Neil Patrick Harris"
+      person_id: "84158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocals and Drums"
+      performer: "Peter Yanowitz"
+      person_id: "89491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocals and Guitar"
+      performer: "Tim Mislock"
+      person_id: "104973"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical supervisor"
+      name: "Ethan Popp"
+      person_id: "31920"
+    - department: "music"
+      role: "musical director"
+      name: "Justin Craig"
+      person_id: "61564"
+    - department: "music"
+      role: "lyricist"
+      name: "Stephen Trask"
+      person_id: "101421"
+    - department: "direction"
+      role: "associate director"
+      name: "Johanna McKeon"
+      person_id: "56696"
+    - department: "direction"
+      role: "director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Spencer Liff"
+      person_id: "100685"
+    - department: "design"
+      role: "costume designer"
+      name: "Arianne Phillips"
+      person_id: "6527"
+    - department: "design"
+      role: "scenic designer"
+      name: "Julian Crouch"
+      person_id: "61062"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "hair designer"
+      name: "Mike Potter"
+      person_id: "79632"
+    - department: "design"
+      role: "sound designer"
+      name: "Timothy O'Heir"
+      person_id: "105088"
+  producers:
+    - role: "executive producer"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
+    - role: "producer"
+      name: "Barbara Whitman"
+      person_id: "8419"
+    - role: "associate producer"
+      name: "Mark Berger"
+      person_id: "74581"
+  crew: []
+  orchestra:
+    - instrument: "bass"
+      performer: "Matt Duncan"
+      person_id: "76575"
+      chair: null
+    - instrument: "drums"
+      performer: "Peter Yanowitz"
+      person_id: "89491"
+      chair: null
+    - instrument: "producer (chairman, the shubert organization)"
+      performer: "Philip J Smith"
+      person_id: "89752"
+      chair: null
+    - instrument: "producer (president, the shubert organization)"
+      performer: "Robert E Wankel"
+      person_id: "94036"
+      chair: null
+    - instrument: "guitar"
+      performer: "Tim Mislock"
+      person_id: "104973"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2014-03-30"
+  last_week: "2015-09-13"
+  weeks: 77
+  total_gross: 50259435
+  total_attendance: 459696
+  total_performances: 507
+  average_ticket: 109.33
+  average_capacity_pct: 86.5
+  best_week: "2014-08-17"
+  best_week_gross: 1139903
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2014-03-30"
+      gross: 144194
+      attendance: 1016
+      capacity_pct: 101.4
+      performances: 0
+    - week: "2014-04-06"
+      gross: 772606
+      attendance: 5968
+      capacity_pct: 99.27
+      performances: 0
+    - week: "2014-04-13"
+      gross: 884092
+      attendance: 7048
+      capacity_pct: 100.59
+      performances: 0
+    - week: "2014-04-20"
+      gross: 815295
+      attendance: 7116
+      capacity_pct: 100.95
+      performances: 0
+    - week: "2014-04-27"
+      gross: 725517
+      attendance: 7200
+      capacity_pct: 102.14
+      performances: 6
+    - week: "2014-05-04"
+      gross: 993474
+      attendance: 7215
+      capacity_pct: 102.36
+      performances: 7
+    - week: "2014-05-11"
+      gross: 971988
+      attendance: 7210
+      capacity_pct: 102.28
+      performances: 7
+    - week: "2014-05-18"
+      gross: 983206
+      attendance: 7214
+      capacity_pct: 102.34
+      performances: 7
+    - week: "2014-05-25"
+      gross: 982475
+      attendance: 7210
+      capacity_pct: 102.28
+      performances: 7
+    - week: "2014-06-01"
+      gross: 979243
+      attendance: 7212
+      capacity_pct: 102.31
+      performances: 7
+    - week: "2014-06-08"
+      gross: 1021708
+      attendance: 7220
+      capacity_pct: 102.43
+      performances: 7
+    - week: "2014-06-15"
+      gross: 1071625
+      attendance: 7216
+      capacity_pct: 102.37
+      performances: 7
+    - week: "2014-06-22"
+      gross: 1069433
+      attendance: 7210
+      capacity_pct: 102.28
+      performances: 7
+    - week: "2014-06-29"
+      gross: 1069004
+      attendance: 7212
+      capacity_pct: 102.31
+      performances: 7
+    - week: "2014-07-06"
+      gross: 1023210
+      attendance: 7214
+      capacity_pct: 102.34
+      performances: 7
+    - week: "2014-07-13"
+      gross: 1072311
+      attendance: 7213
+      capacity_pct: 102.33
+      performances: 7
+    - week: "2014-07-20"
+      gross: 1088660
+      attendance: 7214
+      capacity_pct: 102.34
+      performances: 7
+    - week: "2014-07-27"
+      gross: 1068441
+      attendance: 7212
+      capacity_pct: 102.31
+      performances: 7
+    - week: "2014-08-03"
+      gross: 1061754
+      attendance: 7214
+      capacity_pct: 102.34
+      performances: 7
+    - week: "2014-08-10"
+      gross: 1087988
+      attendance: 7218
+      capacity_pct: 102.4
+      performances: 7
+    - week: "2014-08-17"
+      gross: 1139903
+      attendance: 7177
+      capacity_pct: 101.82
+      performances: 7
+    - week: "2014-08-24"
+      gross: 648738
+      attendance: 6175
+      capacity_pct: 87.6
+      performances: 7
+    - week: "2014-08-31"
+      gross: 635445
+      attendance: 6560
+      capacity_pct: 93.06
+      performances: 7
+    - week: "2014-09-07"
+      gross: 514411
+      attendance: 5622
+      capacity_pct: 69.79
+      performances: 8
+    - week: "2014-09-14"
+      gross: 524687
+      attendance: 5705
+      capacity_pct: 70.82
+      performances: 8
+    - week: "2014-09-21"
+      gross: 572955
+      attendance: 6127
+      capacity_pct: 86.92
+      performances: 7
+    - week: "2014-09-28"
+      gross: 498220
+      attendance: 5271
+      capacity_pct: 74.78
+      performances: 7
+    - week: "2014-10-05"
+      gross: 528099
+      attendance: 5639
+      capacity_pct: 80.0
+      performances: 7
+    - week: "2014-10-12"
+      gross: 662552
+      attendance: 6576
+      capacity_pct: 93.29
+      performances: 7
+    - week: "2014-10-19"
+      gross: 544166
+      attendance: 5552
+      capacity_pct: 91.89
+      performances: 6
+    - week: "2014-10-26"
+      gross: 600961
+      attendance: 6161
+      capacity_pct: 87.4
+      performances: 7
+    - week: "2014-11-02"
+      gross: 498001
+      attendance: 5413
+      capacity_pct: 76.79
+      performances: 7
+    - week: "2014-11-09"
+      gross: 624148
+      attendance: 6370
+      capacity_pct: 90.37
+      performances: 7
+    - week: "2014-11-16"
+      gross: 607949
+      attendance: 6308
+      capacity_pct: 89.49
+      performances: 7
+    - week: "2014-11-23"
+      gross: 548527
+      attendance: 5590
+      capacity_pct: 79.3
+      performances: 7
+    - week: "2014-11-30"
+      gross: 653674
+      attendance: 6135
+      capacity_pct: 87.03
+      performances: 7
+    - week: "2014-12-07"
+      gross: 610431
+      attendance: 6002
+      capacity_pct: 85.15
+      performances: 7
+    - week: "2014-12-14"
+      gross: 640340
+      attendance: 6242
+      capacity_pct: 88.55
+      performances: 7
+    - week: "2014-12-21"
+      gross: 592551
+      attendance: 6013
+      capacity_pct: 85.3
+      performances: 7
+    - week: "2014-12-28"
+      gross: 733393
+      attendance: 6502
+      capacity_pct: 92.24
+      performances: 7
+    - week: "2015-01-04"
+      gross: 777340
+      attendance: 6717
+      capacity_pct: 95.29
+      performances: 7
+    - week: "2015-01-11"
+      gross: 626117
+      attendance: 6322
+      capacity_pct: 89.69
+      performances: 7
+    - week: "2015-01-18"
+      gross: 692620
+      attendance: 6633
+      capacity_pct: 94.1
+      performances: 7
+    - week: "2015-01-25"
+      gross: 609617
+      attendance: 5268
+      capacity_pct: 87.19
+      performances: 6
+    - week: "2015-02-01"
+      gross: 604410
+      attendance: 5704
+      capacity_pct: 80.92
+      performances: 7
+    - week: "2015-02-08"
+      gross: 473945
+      attendance: 4507
+      capacity_pct: 74.59
+      performances: 6
+    - week: "2015-02-15"
+      gross: 635303
+      attendance: 5656
+      capacity_pct: 80.24
+      performances: 7
+    - week: "2015-02-22"
+      gross: 541166
+      attendance: 5403
+      capacity_pct: 76.65
+      performances: 7
+    - week: "2015-03-01"
+      gross: 585799
+      attendance: 5374
+      capacity_pct: 76.24
+      performances: 7
+    - week: "2015-03-08"
+      gross: 537064
+      attendance: 5152
+      capacity_pct: 73.09
+      performances: 7
+    - week: "2015-03-15"
+      gross: 604849
+      attendance: 5961
+      capacity_pct: 84.57
+      performances: 7
+    - week: "2015-03-22"
+      gross: 421691
+      attendance: 4631
+      capacity_pct: 65.7
+      performances: 7
+    - week: "2015-03-29"
+      gross: 506395
+      attendance: 5908
+      capacity_pct: 83.81
+      performances: 7
+    - week: "2015-04-05"
+      gross: 493136
+      attendance: 5454
+      capacity_pct: 77.37
+      performances: 7
+    - week: "2015-04-12"
+      gross: 437941
+      attendance: 4711
+      capacity_pct: 66.83
+      performances: 7
+    - week: "2015-04-19"
+      gross: 491112
+      attendance: 5390
+      capacity_pct: 76.46
+      performances: 7
+    - week: "2015-04-26"
+      gross: 702944
+      attendance: 6363
+      capacity_pct: 90.27
+      performances: 7
+    - week: "2015-05-03"
+      gross: 418702
+      attendance: 4203
+      capacity_pct: 69.56
+      performances: 6
+    - week: "2015-05-10"
+      gross: 425224
+      attendance: 5147
+      capacity_pct: 73.02
+      performances: 7
+    - week: "2015-05-17"
+      gross: 448280
+      attendance: 5207
+      capacity_pct: 73.87
+      performances: 7
+    - week: "2015-05-24"
+      gross: 478538
+      attendance: 5321
+      capacity_pct: 75.49
+      performances: 7
+    - week: "2015-05-31"
+      gross: 390177
+      attendance: 4306
+      capacity_pct: 61.09
+      performances: 7
+    - week: "2015-06-07"
+      gross: 457557
+      attendance: 4912
+      capacity_pct: 69.68
+      performances: 7
+    - week: "2015-06-14"
+      gross: 456585
+      attendance: 4858
+      capacity_pct: 68.92
+      performances: 7
+    - week: "2015-06-21"
+      gross: 479292
+      attendance: 5024
+      capacity_pct: 71.27
+      performances: 7
+    - week: "2015-06-28"
+      gross: 538365
+      attendance: 5594
+      capacity_pct: 79.36
+      performances: 7
+    - week: "2015-07-05"
+      gross: 475996
+      attendance: 5763
+      capacity_pct: 81.76
+      performances: 7
+    - week: "2015-07-12"
+      gross: 533938
+      attendance: 5539
+      capacity_pct: 78.58
+      performances: 7
+    - week: "2015-07-19"
+      gross: 681087
+      attendance: 6552
+      capacity_pct: 92.95
+      performances: 7
+    - week: "2015-07-26"
+      gross: 405108
+      attendance: 5576
+      capacity_pct: 92.29
+      performances: 6
+    - week: "2015-08-02"
+      gross: 390829
+      attendance: 5286
+      capacity_pct: 74.99
+      performances: 7
+    - week: "2015-08-09"
+      gross: 396374
+      attendance: 5118
+      capacity_pct: 72.61
+      performances: 7
+    - week: "2015-08-16"
+      gross: 400061
+      attendance: 5303
+      capacity_pct: 75.23
+      performances: 7
+    - week: "2015-08-23"
+      gross: 409679
+      attendance: 5299
+      capacity_pct: 75.17
+      performances: 7
+    - week: "2015-08-30"
+      gross: 394709
+      attendance: 5087
+      capacity_pct: 72.17
+      performances: 7
+    - week: "2015-09-06"
+      gross: 446951
+      attendance: 5697
+      capacity_pct: 80.82
+      performances: 7
+    - week: "2015-09-13"
+      gross: 625159
+      attendance: 7058
+      capacity_pct: 100.13
+      performances: 7
+wikipedia:
+  title: "Hedwig and the Angry Inch (musical)"
+  url: "https://en.wikipedia.org/wiki/Hedwig_and_the_Angry_Inch_%28musical%29"
+  pageid: 15780326
+  match_score: 13
+  summary: "Hedwig and the Angry Inch is a rock musical with music and lyrics by Stephen Trask and a book by John Cameron Mitchell. The musical follows Hedwig Robinson, the genderqueer East German singer of a fictional rock and roll band. The story draws on Mitchell's life as the child of a U.S. Army major general who once commanded the U.S. sector of occupied West Berlin. The character of Hedwig was inspired by a German divorced U.S. Army wife who was Mitchell's family babysitter and moonlighted as a sex worker at her trailer park home in Junction City, Kansas. The music is steeped in the androgynous 1970s glam rock style of David Bowie (who co-produced the Los Angeles production of the show), as well as the work of John Lennon and early punk performers Lou Reed and Iggy Pop.\nThe musical opened off-Broadway in 1998, and won the Obie Award and Outer Critics Circle Award for Best Off-Broadway Musical. The production ran for two years, and was remounted with various casts by the original creative team in other US cities. Following a West End production in 2000, the musical was produced throughout the world in hundreds of stage productions.\nThe show's first Broadway incarnation, opening April …"
+  plot: "The concept of the stage production is that the audience is watching genderqueer rock singer Hedwig Robinson's musical act as she follows rockstar Tommy Gnosis' (much more successful) tour around the country. Occasionally Hedwig opens a door onstage to listen to Gnosis's concert, which is playing in an adjoining venue. Gnosis is recovering from an incident that nearly ruined his career, having crashed his car into a school bus while high and receiving oral sex from none other than Hedwig. Capitalizing on her notoriety from the incident, Hedwig determines to tell the audience her story (\"Tear Me Down\").\nShe is aided and hindered by her assistant, back-up singer and husband, Yitzhak. A Jewish drag queen from Zagreb, Yitzhak has an unhealthy, codependent relationship with Hedwig. Hedwig verbally abuses him throughout the evening, and it becomes clear that she is threatened by his natural talent, which eclipses her own. She describes how she agreed to marry him only after extracting a promise from him to never perform as a woman again, and he bitterly resents her treatment of him. (To further the musical's theme of blurred gender lines, Yitzhak is often played by a female actor.)\nHedwig tells her life story, which began when she was Hansel Schmidt, a \"slip of a girlyboy\" growing up in East Berlin. Raised by an emotionally distant single mother after her father, an American soldier, abandoned the family, Hansel takes solace in her love of western rock music. She becomes fascinated with a story called \"The Origin of Love\", based on Aristophanes's speech in Plato's Symposium. It explains that three sexes of human beings once existed: \"children of the Sun\" (man and man attached), \"children of the Earth\" (woman and woman attached), and \"children of the Moon\" (man and woman attached). Each were once round, two-headed, four-armed, and four-legged beings. Angry gods split these early humans in two, leaving the separated people with a lifelong yearning for their other half. Hansel is determined to search for her other half, but is convinced she will have to travel to the West to do so.\nThis becomes possible when, in her 20s, she meets Luther Robinson, an American soldier (\"Sugar Daddy\") who convinces her to begin dressing in drag. Luther falls in love with Hansel and the two decide to marry. This plan will allow Hansel to leave communist East Germany for the capitalist West. Hansel's mother, Hedwig, gives Hansel her name and passport and finds a doctor to perform a genital reassignment surgery. However, the operation is botched, and Hansel's surgically constructed vagina heals closed, leaving Hedwig with a dysfunctional one-inch mound of flesh between her legs, \"with a scar running down it like a sideways grimace on an eyeless face\" (\"Angry Inch\").\nHedwig goes to live in Junction City, Kansas, as Luther's wife. On their first wedding anniversary, Luther leaves Hedwig for a man. That same day, it is announced that the Berlin Wall has fallen and Germany will reunite, meaning Hedwig's sacrifice was for nothing. Hedwig recovers from the separation by creating a more glamorous, feminine identity for herself (\"Wig in a Box\") and forming a rock band she calls The Angry Inch.\nHedwig befriends the brother of a child she babysits, shy and misunderstood Christian teenager Tommy Speck, who is fascinated by a song she writes with him in mind (\"Wicked Little Town\").  They collaborate on songs and begin a relationship. Their songs are a success, and Hedwig gives him the stage name Tommy Gnosis. Hedwig believes that Tommy is her soulmate and that she cannot be whole without him, but he is disgusted when he discovers her \"inch\" and abandons her (\"The Long Grift\"). He goes on to become a wildly successful rock star with the songs Hedwig wrote alone and with him. The \"internationally ignored\" Hedwig and her band the Angry Inch are forced to support themselves by playing coffee bars and dives.\nHedwig grows more erratic and unstable as the evening progresses, …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Hedwig and the Angry Inch
 
 *Original musical · opened 22 April 2014 at the Belasco Theatre, New York*
+
+## Summary
+
+Hedwig and the Angry Inch is a rock musical with music and lyrics by Stephen Trask and a book by John Cameron Mitchell. The musical follows Hedwig Robinson, the genderqueer East German singer of a fictional rock and roll band. The story draws on Mitchell's life as the child of a U.S. Army major general who once commanded the U.S. sector of occupied West Berlin. The character of Hedwig was inspired by a German divorced U.S. Army wife who was Mitchell's family babysitter and moonlighted as a sex worker at her trailer park home in Junction City, Kansas. The music is steeped in the androgynous 1970s glam rock style of David Bowie (who co-produced the Los Angeles production of the show), as well as the work of John Lennon and early punk performers Lou Reed and Iggy Pop.
+The musical opened off-Broadway in 1998, and won the Obie Award and Outer Critics Circle Award for Best Off-Broadway Musical. The production ran for two years, and was remounted with various casts by the original creative team in other US cities. Following a West End production in 2000, the musical was produced throughout the world in hundreds of stage productions.
+The show's first Broadway incarnation, opening April …
 
 ## Run
 
@@ -34,8 +609,14 @@ sources:
 | Previewed from | 2014-03-29 |
 | Closed | 2015-09-13 |
 | Performances | unknown |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,7 +629,11 @@ sources:
 | Vocals, Guitar, Keyboards | Justin Craig |
 | Yitzhak | Lena Hall |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -86,6 +671,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | press representative | Boneau  Bryan Brown |
 | producer | Barbara Whitman |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
 ## Orchestra
 
 | Role | Person |
@@ -104,17 +693,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal supervisor | Liz Caplan |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 77 |
+| First report | 2014-03-30 |
+| Last report | 2015-09-13 |
+| Total gross | $50,259,435 |
+| Paid attendance | 459,696 |
+| Reported performances | 507 |
+| Average ticket | $109.33 |
+| Average capacity | 86.5% |
+| Best week | 2014-08-17 · $1,139,903 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The concept of the stage production is that the audience is watching genderqueer rock singer Hedwig Robinson's musical act as she follows rockstar Tommy Gnosis' (much more successful) tour around the country. Occasionally Hedwig opens a door onstage to listen to Gnosis's concert, which is playing in an adjoining venue. Gnosis is recovering from an incident that nearly ruined his career, having crashed his car into a school bus while high and receiving oral sex from none other than Hedwig. Capitalizing on her notoriety from the incident, Hedwig determines to tell the audience her story ("Tear Me Down").
+She is aided and hindered by her assistant, back-up singer and husband, Yitzhak. A Jewish drag queen from Zagreb, Yitzhak has an unhealthy, codependent relationship with Hedwig. Hedwig verbally abuses him throughout the evening, and it becomes clear that she is threatened by his natural talent, which eclipses her own. She describes how she agreed to marry him only after extracting a promise from him to never perform as a woman again, and he bitterly resents her treatment of him. (To further the musical's theme of blurred gender lines, Yitzhak is often played by a female actor.)
+Hedwig tells her life story, which began when she was Hansel Schmidt, a "slip of a girlyboy" growing up in East Berlin. Raised by an emotionally distant single mother after her father, an American soldier, abandoned the family, Hansel takes solace in her love of western rock music. She becomes fascinated with a story called "The Origin of Love", based on Aristophanes's speech in Plato's Symposium. It explains that three sexes of human beings once existed: "children of the Sun" (man and man attached), "children of the Earth" (woman and woman attached), and "children of the Moon" (man and woman attached). Each were once round, two-headed, four-armed, and four-legged beings. Angry gods split these early humans in two, leaving the separated people with a lifelong yearning for their other half. Hansel is determined to search for her other half, but is convinced she will have to travel to the West to do so.
+This becomes possible when, in her 20s, she meets Luther Robinson, an American soldier ("Sugar Daddy") who convinces her to begin dressing in drag. Luther falls in love with Hansel and the two decide to marry. This plan will allow Hansel to leave communist East Germany for the capitalist West. Hansel's mother, Hedwig, gives Hansel her name and passport and finds a doctor to perform a genital reassignment surgery. However, the operation is botched, and Hansel's surgically constructed vagina heals closed, leaving Hedwig with a dysfunctional one-inch mound of flesh between her legs, "with a scar running down it like a sideways grimace on an eyeless face" ("Angry Inch").
+Hedwig goes to live in Junction City, Kansas, as Luther's wife. On their first wedding anniversary, Luther leaves Hedwig for a man. That same day, it is announced that the Berlin Wall has fallen and Germany will reunite, meaning Hedwig's sacrifice was for nothing. Hedwig recovers from the separation by creating a more glamorous, feminine identity for herself ("Wig in a Box") and forming a rock band she calls The Angry Inch.
+Hedwig befriends the brother of a child she babysits, shy and misunderstood Christian teenager Tommy Speck, who is fascinated by a song she writes with him in mind ("Wicked Little Town").  They collaborate on songs and begin a relationship. Their songs are a success, and Hedwig gives him the stage name Tommy Gnosis. Hedwig believes that Tommy is her soulmate and that she cannot be whole without him, but he is disgusted when he discovers her "inch" and abandons her ("The Long Grift"). He goes on to become a wildly successful rock star with the songs Hedwig wrote alone and with him. The "internationally ignored" Hedwig and her band the Angry Inch are forced to support themselves by playing coffee bars and dives.
+Hedwig grows more erratic and unstable as the evening progresses, …
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Hedwig and the Angry Inch (musical)](https://en.wikipedia.org/wiki/Hedwig_and_the_Angry_Inch_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

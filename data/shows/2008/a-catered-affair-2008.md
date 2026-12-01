@@ -1,30 +1,415 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11391"
 title: "A Catered Affair"
 slug: "a-catered-affair-2008"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2008-04-17"
-closing_date: "2008-07-27"
-preview_date: null
-performances: 116
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Walter Kerr Theatre"
-  city: "New York"
-  id: "5537"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2008-04-17"
+  closing: "2008-07-27"
+counts:
+  previews: null
+  performances: 116
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Walter Kerr Theatre"
+      city: "New York"
+      start: "2008-04-17"
+      end: "2008-07-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jane Hurley"
+      performer: "Britta Ollman"
+      person_id: "13020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aggie Hurley"
+      performer: "Faith Prince"
+      person_id: "33387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle Winston"
+      performer: "Harvey Fierstein"
+      person_id: "44564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolores"
+      performer: "Heather MacRae"
+      person_id: "44875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myra"
+      performer: "Jennifer Allen"
+      person_id: "54496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Army Sergeant"
+      performer: "Katie Klaus"
+      person_id: "62764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wedding Dress Saleswoman"
+      performer: "Kristine Zbornik"
+      person_id: "64184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane Hurley"
+      performer: "Leslie Kritzer"
+      person_id: "66715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pasha"
+      performer: "Lori Wilner"
+      person_id: "68659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Hurley"
+      performer: "Mark Zimmerman"
+      person_id: "74853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph Halloran"
+      performer: "Matt Cavenaugh"
+      person_id: "76560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph Halloran"
+      performer: "Matthew Scott"
+      person_id: "76768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Philip Hoffman"
+      person_id: "89746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Hurley"
+      performer: "Tom Wopat"
+      person_id: "105682"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger"
+      name: "Constantine Kitsopoulos"
+      person_id: "19631"
+    - department: "music"
+      role: "associate conductor"
+      name: "Ethyl Will"
+      person_id: "32267"
+    - department: "music"
+      role: "composer"
+      name: "John Bucchino"
+      person_id: "56985"
+    - department: "music"
+      role: "orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "design"
+      role: "make-up designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "associate projection designer"
+      name: "Austin Switser"
+      person_id: "7802"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "sound designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "associate sound designer"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "hair designer"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "assistant hair designer"
+      name: "Jeannette Harrington"
+      person_id: "54083"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Jennifer Schriever"
+      person_id: "54603"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Josh Zangen"
+      person_id: "60336"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Peter Hoerburger"
+      person_id: "89225"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Sidney Shannon"
+      person_id: "100167"
+    - department: "design"
+      role: "projection designer"
+      name: "Zachary G Borovay"
+      person_id: "112474"
+  producers:
+    - role: "producer (in association with)"
+      name: "Rick Steiner"
+      person_id: "93364"
+    - role: "producer"
+      name: "Ricky Stevens"
+      person_id: "93387"
+    - role: "associate producer"
+      name: "Stacey Mindich"
+      person_id: "100745"
+  crew:
+    - role: "production stage manager"
+      name: "Adam John Hunter"
+      person_id: "794"
+    - role: "stage manager"
+      name: "Claudia Lynch"
+      person_id: "18849"
+    - role: "assistant stage manager"
+      name: "Heather Weiss"
+      person_id: "44891"
+    - role: "production manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+  orchestra:
+    - instrument: "violin 1/concertmaster"
+      performer: "Dale Stuckenbruck"
+      person_id: "20546"
+      chair: null
+    - instrument: "timpani/drum set/mallet/toys"
+      performer: "Dean Witten"
+      person_id: "22605"
+      chair: null
+    - instrument: "violin 2"
+      performer: "Elizabeth Lim Dutton"
+      person_id: "29655"
+      chair: null
+    - instrument: "acoustic bass"
+      performer: "John Arbo"
+      person_id: "56780"
+      chair: null
+    - instrument: "viola"
+      performer: "Kenneth Burward Hoy"
+      person_id: "63303"
+      chair: null
+    - instrument: "trumpet/flugelhorn"
+      performer: "Neil Balm"
+      person_id: "84100"
+      chair: null
+    - instrument: "cello"
+      performer: "Susannah Chapman"
+      person_id: "102236"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2008-03-30"
+  last_week: "2008-07-27"
+  weeks: 18
+  total_gross: 6453273
+  total_attendance: 95542
+  total_performances: 116
+  average_ticket: 67.54
+  average_capacity_pct: 72.8
+  best_week: "2008-05-18"
+  best_week_gross: 439329
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2008-03-30"
+      gross: 400926
+      attendance: 5742
+      capacity_pct: 87.92
+      performances: 0
+    - week: "2008-04-06"
+      gross: 384265
+      attendance: 5308
+      capacity_pct: 81.27
+      performances: 0
+    - week: "2008-04-13"
+      gross: 371887
+      attendance: 5294
+      capacity_pct: 81.06
+      performances: 0
+    - week: "2008-04-20"
+      gross: 341232
+      attendance: 4944
+      capacity_pct: 66.24
+      performances: 4
+    - week: "2008-04-27"
+      gross: 424552
+      attendance: 5811
+      capacity_pct: 77.85
+      performances: 8
+    - week: "2008-05-04"
+      gross: 431151
+      attendance: 6179
+      capacity_pct: 82.78
+      performances: 8
+    - week: "2008-05-11"
+      gross: 423688
+      attendance: 5897
+      capacity_pct: 79.01
+      performances: 8
+    - week: "2008-05-18"
+      gross: 439329
+      attendance: 6040
+      capacity_pct: 80.92
+      performances: 8
+    - week: "2008-05-25"
+      gross: 420055
+      attendance: 5991
+      capacity_pct: 80.27
+      performances: 8
+    - week: "2008-06-01"
+      gross: 386287
+      attendance: 5475
+      capacity_pct: 73.35
+      performances: 8
+    - week: "2008-06-08"
+      gross: 412446
+      attendance: 5787
+      capacity_pct: 77.53
+      performances: 8
+    - week: "2008-06-15"
+      gross: 378899
+      attendance: 5539
+      capacity_pct: 74.21
+      performances: 8
+    - week: "2008-06-22"
+      gross: 292792
+      attendance: 4475
+      capacity_pct: 59.95
+      performances: 8
+    - week: "2008-06-29"
+      gross: 298085
+      attendance: 4600
+      capacity_pct: 61.63
+      performances: 8
+    - week: "2008-07-06"
+      gross: 244651
+      attendance: 4448
+      capacity_pct: 59.59
+      performances: 8
+    - week: "2008-07-13"
+      gross: 244548
+      attendance: 4051
+      capacity_pct: 54.27
+      performances: 8
+    - week: "2008-07-20"
+      gross: 267198
+      attendance: 4692
+      capacity_pct: 62.86
+      performances: 8
+    - week: "2008-07-27"
+      gross: 291282
+      attendance: 5269
+      capacity_pct: 70.59
+      performances: 8
+wikipedia:
+  title: "A Catered Affair"
+  url: "https://en.wikipedia.org/wiki/A_Catered_Affair"
+  pageid: 11640269
+  match_score: 7
+  summary: "The article is about the stage musical. For the 1956 film, see The Catered Affair.\n\nA Catered Affair is a musical with a book by Harvey Fierstein and music and lyrics by John Bucchino. It is based on both the 1956 film The Catered Affair written by Gore Vidal and the original 1955 teleplay from Goodyear Television Playhouse by Paddy Chayefsky, set in 1953 in the Bronx. This is the first of Bucchino's scores produced on Broadway."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # A Catered Affair
 
 *Original musical · opened 17 April 2008 at the Walter Kerr Theatre, New York*
+
+## Summary
+
+The article is about the stage musical. For the 1956 film, see The Catered Affair.
+
+A Catered Affair is a musical with a book by Harvey Fierstein and music and lyrics by John Bucchino. It is based on both the 1956 film The Catered Affair written by Gore Vidal and the original 1955 teleplay from Goodyear Television Playhouse by Paddy Chayefsky, set in 1953 in the Bronx. This is the first of Bucchino's scores produced on Broadway.
 
 ## Run
 
@@ -34,8 +419,14 @@ sources:
 | Previewed from | — |
 | Closed | 2008-07-27 |
 | Performances | 116 |
-| Theatre | Walter Kerr Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Walter Kerr Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,16 +435,23 @@ sources:
 | Aggie Hurley | Faith Prince |
 | Army Sergeant | Katie Klaus |
 | Dolores | Heather MacRae |
-| Jane Hurley | Britta Ollman, Leslie Kritzer |
+| Jane Hurley | Britta Ollman |
+| Jane Hurley | Leslie Kritzer |
 | Myra | Jennifer Allen |
 | Pasha | Lori Wilner |
-| Ralph Halloran | Matt Cavenaugh, Matthew Scott |
+| Ralph Halloran | Matt Cavenaugh |
+| Ralph Halloran | Matthew Scott |
 | Sam | Philip Hoffman |
-| Tom Hurley | Mark Zimmerman, Tom Wopat |
+| Tom Hurley | Tom Wopat |
+| Tom Hurley | Mark Zimmerman |
 | Uncle Winston | Harvey Fierstein |
 | Wedding Dress Saleswoman | Kristine Zbornik |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -63,6 +461,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | composer | John Bucchino |
 | music arranger | Constantine Kitsopoulos |
 | orchestrator | Jonathan Tunick |
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -134,16 +536,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (original teleplay) | Paddy Chayefsky |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 18 |
+| First report | 2008-03-30 |
+| Last report | 2008-07-27 |
+| Total gross | $6,453,273 |
+| Paid attendance | 95,542 |
+| Reported performances | 116 |
+| Average ticket | $67.54 |
+| Average capacity | 72.8% |
+| Best week | 2008-05-18 · $439,329 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Catered Affair](https://en.wikipedia.org/wiki/A_Catered_Affair) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

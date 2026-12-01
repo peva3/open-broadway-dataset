@@ -1,30 +1,309 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-331700"
 title: "Indecent"
 slug: "indecent-2017"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2017-04-18"
-closing_date: "2017-08-06"
-preview_date: "2017-04-01"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2017-04-01"
+  opening: "2017-04-18"
+  closing: "2017-08-06"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "2017-04-18"
+      end: "2017-08-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Rifkele"
+      performer: "Adina Verson"
+      person_id: "1095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Andrea Goss"
+      person_id: "4579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ben Cherry"
+      person_id: "9157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eleanor Reissa"
+      person_id: "29144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Menke"
+      performer: "Katrina Lenk"
+      person_id: "62785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Asch"
+      performer: "Max Gordon Moore"
+      person_id: "77338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esther"
+      performer: "Mimi Lieber"
+      person_id: "80181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lemml"
+      performer: "Richard Topol"
+      person_id: "93205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nakhmen"
+      performer: "Steven Rattazzi"
+      person_id: "101699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tom Nelis"
+      person_id: "105533"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "co-composer/co-music director"
+      name: "Aaron Halva"
+      person_id: "477"
+    - department: "direction"
+      role: "choreographer"
+      name: "David Dorfman"
+      person_id: "21674"
+    - department: "direction"
+      role: "director/co-creator"
+      name: "Rebecca Taichman"
+      person_id: "91902"
+    - department: "direction"
+      role: "fight director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "design"
+      role: "lighting designer"
+      name: "Chris Akerlind"
+      person_id: "17667"
+    - department: "design"
+      role: "costume designer"
+      name: "Emily Rebholz"
+      person_id: "30770"
+    - department: "design"
+      role: "sound designer"
+      name: "Matt Hubbs"
+      person_id: "76591"
+    - department: "design"
+      role: "scenic designer"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
+      role: "projection designer"
+      name: "Tal Yarden"
+      person_id: "102950"
+  producers:
+    - role: "producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "associate producer"
+      name: "Actors Theatre"
+      person_id: "83982"
+  crew:
+    - role: "production stage manager"
+      name: "James Latus"
+      person_id: "51788"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2017-04-09"
+  last_week: "2017-08-06"
+  weeks: 18
+  total_gross: 6159145
+  total_attendance: 104281
+  total_performances: 128
+  average_ticket: 59.06
+  average_capacity_pct: 67.9
+  best_week: "2017-08-06"
+  best_week_gross: 739170
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2017-04-09"
+      gross: 166511
+      attendance: 4373
+      capacity_pct: 58.22
+      performances: 0
+    - week: "2017-04-16"
+      gross: 186187
+      attendance: 5927
+      capacity_pct: 69.05
+      performances: 0
+    - week: "2017-04-23"
+      gross: 221481
+      attendance: 5429
+      capacity_pct: 63.25
+      performances: 8
+    - week: "2017-04-30"
+      gross: 241757
+      attendance: 4544
+      capacity_pct: 52.94
+      performances: 8
+    - week: "2017-05-07"
+      gross: 254338
+      attendance: 4538
+      capacity_pct: 52.87
+      performances: 8
+    - week: "2017-05-14"
+      gross: 255288
+      attendance: 4603
+      capacity_pct: 53.62
+      performances: 8
+    - week: "2017-05-21"
+      gross: 291234
+      attendance: 5268
+      capacity_pct: 61.37
+      performances: 8
+    - week: "2017-05-28"
+      gross: 261761
+      attendance: 5037
+      capacity_pct: 58.68
+      performances: 8
+    - week: "2017-06-04"
+      gross: 227045
+      attendance: 4412
+      capacity_pct: 51.4
+      performances: 8
+    - week: "2017-06-11"
+      gross: 277394
+      attendance: 4919
+      capacity_pct: 57.3
+      performances: 8
+    - week: "2017-06-18"
+      gross: 377789
+      attendance: 6007
+      capacity_pct: 69.98
+      performances: 8
+    - week: "2017-06-25"
+      gross: 606136
+      attendance: 8157
+      capacity_pct: 95.03
+      performances: 8
+    - week: "2017-07-02"
+      gross: 313029
+      attendance: 5794
+      capacity_pct: 67.5
+      performances: 8
+    - week: "2017-07-09"
+      gross: 334409
+      attendance: 6177
+      capacity_pct: 71.96
+      performances: 8
+    - week: "2017-07-16"
+      gross: 389687
+      attendance: 6209
+      capacity_pct: 72.33
+      performances: 8
+    - week: "2017-07-23"
+      gross: 482574
+      attendance: 7187
+      capacity_pct: 83.73
+      performances: 8
+    - week: "2017-07-30"
+      gross: 533355
+      attendance: 7417
+      capacity_pct: 86.4
+      performances: 8
+    - week: "2017-08-06"
+      gross: 739170
+      attendance: 8283
+      capacity_pct: 96.49
+      performances: 8
+wikipedia:
+  title: "Indecent (play)"
+  url: "https://en.wikipedia.org/wiki/Indecent_%28play%29"
+  pageid: 53919649
+  match_score: 13
+  summary: "Indecent is a 2015 American play by Paula Vogel. It recounts the controversy surrounding the play God of Vengeance by Sholem Asch, which was produced on Broadway in 1923, and for which the producer and cast were arrested and convicted on the grounds of obscenity.\nIndecent was first produced in 2015. It had an Off-Broadway run in 2016, followed by a Broadway run in 2017 at the Cort Theatre. The play was nominated for three Tony Awards and won Best Direction of a Play for Rebecca Taichman and Lighting Design in a Play for Christopher Akerlind."
+  plot: "Lemml, the stage manager, introduces the troupe of actors and musicians who will be telling the story of a play that changed his life, playing many different parts in a retelling interspersed with songs. As the actors arrive on stage, ash pours out of their clothing.\nIn 1906, Polish-Jewish playwright Sholem Asch writes a play in Yiddish, The God of Vengeance, which concerns the love between a prostitute (Manke) and the daughter of the brothel's owner (Rifkele). His wife, Madje, is impressed. He holds a reading of the play in a local salon run by the influential I. L. Peretz, receiving mixed reactions from the participants. Some are appalled by the lesbian storyline and the throwing of a Torah across the room, and Peretz, concerned the play perpetuates antisemitic stereotypes, advises Asch to burn the manuscript. Asch's only support comes from Lemml, a naive young tailor, who is moved to tears by the play. The play is eventually produced in Berlin, with Lemml as stage manager, starring the famous actor Rudolph Schildkraut. The play is successful throughout Europe and Lemml emigrates to America to stage-manage the first performances in New York in the Yiddish Theatre.\nIn 1922, the play seeks a more commercial run, prompting an English translation. The actresses playing Rifkele and Manke, Reina and Dine, are in a romantic relationship offstage as well as on. Their relationship is tested when Reina is fired due to her problems learning English and is replaced by an inexperienced American actress. The play is transferred to Broadway, but Dine and Lemml are outraged when the producer alters the play, removing the love between the two women and suggesting instead that Manke seduces Rifkele to also become a  prostitute. Asch returns from a visit to Europe, where he witnesses the rise of antisemitism, leaving him in a deep depression. He becomes a recluse in his Staten Island home. The play premieres on Broadway, but the entire cast is arrested for obscenity due to the content of the play. Asch is convinced this is an antisemitic plot, but the charges are revealed to have been organized by an American Rabbi scandalized by the play. The play is closed, but Reina and Dine reconcile.\nAsch, still depressed, refuses to testify in the actors' obscenity trial, ashamed and unwilling to admit that he approved the cuts without reading them due to his inability to speak English. Eugene O'Neill, an admirer of the play, attempts to testify for the defense but is turned away on a technicality, and the company is found guilty in a verdict that frames the play as \"eastern exoticism\" and a threat to American morality. A heartbroken Lemml condemns Asch for his inaction and returns to Europe, taking the play's Yiddish manuscript with him. Over the next 20 years, Asch remains in America and begins to receive letters from friends as they attempt to escape the Holocaust. In 1943, Lemml leads a tiny, starving troupe of actors in a performance of the play's second act in a tiny attic in the Łódź Ghetto. The performance is interrupted by the arrival of the Nazis. In his last moments before the troupe is presumably executed, Lemml slips into a fantasy that Manke and Rifkele have escaped.\nIn 1952, Asch and Madje are packing up their house in Staten Island to relocate to England since Asch is being persecuted by the House Unamerican Activities Committee. A young Jewish-American theater student (played by the same actor who played Asch as a young man) visits Asch to receive permission to have a new translation of the God of Vengeance performed by his theatre group at Yale. Asch refuses, traumatized by the Holocaust and convinced the play's time is done, and echoes the advice Peretz gave him at the play's first reading to burn the manuscript. But the young man refuses to accept defeat and promises to one day produce the play. As Asch stands in his empty living room, he sees a vision of Manke and Rifkele falling in love as they dance in the rain."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Indecent
 
 *Original play · opened 18 April 2017 at the Cort Theatre (Broadway), New York*
+
+## Summary
+
+Indecent is a 2015 American play by Paula Vogel. It recounts the controversy surrounding the play God of Vengeance by Sholem Asch, which was produced on Broadway in 1923, and for which the producer and cast were arrested and convicted on the grounds of obscenity.
+Indecent was first produced in 2015. It had an Off-Broadway run in 2016, followed by a Broadway run in 2017 at the Cort Theatre. The play was nominated for three Tony Awards and won Best Direction of a Play for Rebecca Taichman and Lighting Design in a Play for Christopher Akerlind.
 
 ## Run
 
@@ -34,8 +313,14 @@ sources:
 | Previewed from | 2017-04-01 |
 | Closed | 2017-08-06 |
 | Performances | unknown |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,10 +331,17 @@ sources:
 | Lemml | Richard Topol |
 | Menke | Katrina Lenk |
 | Nakhmen | Steven Rattazzi |
-| Performer | Andrea Goss, Ben Cherry, Eleanor Reissa, Tom Nelis |
+| Performer | Tom Nelis |
+| Performer | Eleanor Reissa |
+| Performer | Andrea Goss |
+| Performer | Ben Cherry |
 | Rifkele | Adina Verson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -89,6 +381,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | James Latus |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +393,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | co-creator | Rebecca Taichman |
 | technical supervisor | Theatersmith Associates LLC |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 18 |
+| First report | 2017-04-09 |
+| Last report | 2017-08-06 |
+| Total gross | $6,159,145 |
+| Paid attendance | 104,281 |
+| Reported performances | 128 |
+| Average ticket | $59.06 |
+| Average capacity | 67.9% |
+| Best week | 2017-08-06 · $739,170 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Lemml, the stage manager, introduces the troupe of actors and musicians who will be telling the story of a play that changed his life, playing many different parts in a retelling interspersed with songs. As the actors arrive on stage, ash pours out of their clothing.
+In 1906, Polish-Jewish playwright Sholem Asch writes a play in Yiddish, The God of Vengeance, which concerns the love between a prostitute (Manke) and the daughter of the brothel's owner (Rifkele). His wife, Madje, is impressed. He holds a reading of the play in a local salon run by the influential I. L. Peretz, receiving mixed reactions from the participants. Some are appalled by the lesbian storyline and the throwing of a Torah across the room, and Peretz, concerned the play perpetuates antisemitic stereotypes, advises Asch to burn the manuscript. Asch's only support comes from Lemml, a naive young tailor, who is moved to tears by the play. The play is eventually produced in Berlin, with Lemml as stage manager, starring the famous actor Rudolph Schildkraut. The play is successful throughout Europe and Lemml emigrates to America to stage-manage the first performances in New York in the Yiddish Theatre.
+In 1922, the play seeks a more commercial run, prompting an English translation. The actresses playing Rifkele and Manke, Reina and Dine, are in a romantic relationship offstage as well as on. Their relationship is tested when Reina is fired due to her problems learning English and is replaced by an inexperienced American actress. The play is transferred to Broadway, but Dine and Lemml are outraged when the producer alters the play, removing the love between the two women and suggesting instead that Manke seduces Rifkele to also become a  prostitute. Asch returns from a visit to Europe, where he witnesses the rise of antisemitism, leaving him in a deep depression. He becomes a recluse in his Staten Island home. The play premieres on Broadway, but the entire cast is arrested for obscenity due to the content of the play. Asch is convinced this is an antisemitic plot, but the charges are revealed to have been organized by an American Rabbi scandalized by the play. The play is closed, but Reina and Dine reconcile.
+Asch, still depressed, refuses to testify in the actors' obscenity trial, ashamed and unwilling to admit that he approved the cuts without reading them due to his inability to speak English. Eugene O'Neill, an admirer of the play, attempts to testify for the defense but is turned away on a technicality, and the company is found guilty in a verdict that frames the play as "eastern exoticism" and a threat to American morality. A heartbroken Lemml condemns Asch for his inaction and returns to Europe, taking the play's Yiddish manuscript with him. Over the next 20 years, Asch remains in America and begins to receive letters from friends as they attempt to escape the Holocaust. In 1943, Lemml leads a tiny, starving troupe of actors in a performance of the play's second act in a tiny attic in the Łódź Ghetto. The performance is interrupted by the arrival of the Nazis. In his last moments before the troupe is presumably executed, Lemml slips into a fantasy that Manke and Rifkele have escaped.
+In 1952, Asch and Madje are packing up their house in Staten Island to relocate to England since Asch is being persecuted by the House Unamerican Activities Committee. A young Jewish-American theater student (played by the same actor who played Asch as a young man) visits Asch to receive permission to have a new translation of the God of Vengeance performed by his theatre group at Yale. Asch refuses, traumatized by the Holocaust and convinced the play's time is done, and echoes the advice Peretz gave him at the play's first reading to burn the manuscript. But the young man refuses to accept defeat and promises to one day produce the play. As Asch stands in his empty living room, he sees a vision of Manke and Rifkele falling in love as they dance in the rain.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Indecent (play)](https://en.wikipedia.org/wiki/Indecent_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

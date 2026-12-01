@@ -1,30 +1,258 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11499"
 title: "Death of a Salesman"
 slug: "death-of-a-salesman-1984"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1984-03-29"
-closing_date: "1984-07-01"
-preview_date: null
-performances: 97
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1984-03-29"
+  closing: "1984-07-01"
+counts:
+  previews: null
+  performances: 97
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1984-03-29"
+      end: "1984-07-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Happy"
+      performer: "Andrew Bloch"
+      person_id: "4649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary"
+      performer: "Anne McIntosh"
+      person_id: "5870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanley"
+      performer: "Bruce Kirby"
+      person_id: "13198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernard"
+      performer: "David Chandler"
+      person_id: "21611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charley"
+      performer: "David Huddleston"
+      person_id: "21864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willy Loman"
+      performer: "Dustin Hoffman"
+      person_id: "25953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Biff"
+      performer: "John Malkovich"
+      person_id: "58053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howard Wagner"
+      performer: "Jon Polito"
+      person_id: "59057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Letta"
+      performer: "Karen Needle"
+      person_id: "61821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Linda"
+      performer: "Kate Reid"
+      person_id: "62113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman from Boston"
+      performer: "Kathy Rossetter"
+      person_id: "62733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Forsythe"
+      performer: "Linda Kozlowski"
+      person_id: "67777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle Ben"
+      performer: "Louis Zorich"
+      person_id: "69312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Michael Quinlan"
+      person_id: "79083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary"
+      performer: "Patricia Fay"
+      person_id: "86976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Happy"
+      performer: "Stephen Lang"
+      person_id: "101319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanley"
+      performer: "Tom Signorelli"
+      person_id: "105616"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Michael Rudman"
+      person_id: "79134"
+    - department: "design"
+      role: "hair designer"
+      name: "Alan D'Angerio"
+      person_id: "1795"
+    - department: "design"
+      role: "make-up designer"
+      name: "Ann Belsky"
+      person_id: "5196"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "costume designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "lighting designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+  producers:
+    - role: "producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+  crew:
+    - role: "stage manager"
+      name: "Charles Kindl"
+      person_id: "16567"
+    - role: "assistant stage manager"
+      name: "Patricia Fay"
+      person_id: "86976"
+    - role: "production stage manager"
+      name: "Thomas A Kelly"
+      person_id: "104325"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Death of a Salesman"
+  url: "https://en.wikipedia.org/wiki/Death_of_a_Salesman"
+  pageid: 156620
+  match_score: 7
+  summary: "Death of a Salesman is a 1949 stage play written by the American playwright Arthur Miller. The play premiered on Broadway on February 10, 1949, running for 742 performances. It is a two-act tragedy—the subtitle of the play is \"Certain Private Conversations in Two Acts and a Requiem\"—set in late 1940s Brooklyn and told through a montage of memories, dreams, and arguments of the protagonist Willy Loman, a traveling salesman who is despondent with his life and appears to be slipping into senility. The play addresses a variety of themes, such as the American Dream, the anatomy of truth, and infidelity. It won the 1949 Pulitzer Prize for Drama and Tony Award for Best Play. Since its premiere, the play has been revived on Broadway five times, winning an unprecedented four Tony Awards for Best Revival. It has been adapted for the cinema ten times. In 1999, New Yorker drama critic John Lahr said that with 11 million copies sold, it was \"probably the most successful modern play ever published.\""
+  plot: "The play takes place in 1949. The setting is the Loman home in Brooklyn, located amidst a typical row of urban apartment buildings."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Death of a Salesman
 
 *Revival play · opened 29 March 1984 at the Broadhurst Theatre, New York*
+
+## Summary
+
+Death of a Salesman is a 1949 stage play written by the American playwright Arthur Miller. The play premiered on Broadway on February 10, 1949, running for 742 performances. It is a two-act tragedy—the subtitle of the play is "Certain Private Conversations in Two Acts and a Requiem"—set in late 1940s Brooklyn and told through a montage of memories, dreams, and arguments of the protagonist Willy Loman, a traveling salesman who is despondent with his life and appears to be slipping into senility. The play addresses a variety of themes, such as the American Dream, the anatomy of truth, and infidelity. It won the 1949 Pulitzer Prize for Drama and Tony Award for Best Play. Since its premiere, the play has been revived on Broadway five times, winning an unprecedented four Tony Awards for Best Revival. It has been adapted for the cinema ten times. In 1999, New Yorker drama critic John Lahr said that with 11 million copies sold, it was "probably the most successful modern play ever published."
 
 ## Run
 
@@ -34,8 +262,14 @@ sources:
 | Previewed from | — |
 | Closed | 1984-07-01 |
 | Performances | 97 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,19 +278,30 @@ sources:
 | Bernard | David Chandler |
 | Biff | John Malkovich |
 | Charley | David Huddleston |
-| Happy | Andrew Bloch, Stephen Lang |
+| Happy | Stephen Lang |
+| Happy | Andrew Bloch |
 | Howard Wagner | Jon Polito |
 | Letta | Karen Needle |
 | Linda | Kate Reid |
 | Miss Forsythe | Linda Kozlowski |
-| Secretary | Anne McIntosh, Patricia Fay |
-| Stanley | Bruce Kirby, Tom Signorelli |
+| Secretary | Anne McIntosh |
+| Secretary | Patricia Fay |
+| Stanley | Tom Signorelli |
+| Stanley | Bruce Kirby |
 | Uncle Ben | Louis Zorich |
 | Waiter | Michael Quinlan |
 | Willy Loman | Dustin Hoffman |
 | Woman from Boston | Kathy Rossetter |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -93,6 +338,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Thomas A Kelly |
 | stage manager | Charles Kindl |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -102,17 +351,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Inge Morath |
 | sound consultant | Tom Morse |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play takes place in 1949. The setting is the Loman home in Brooklyn, located amidst a typical row of urban apartment buildings.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Death of a Salesman](https://en.wikipedia.org/wiki/Death_of_a_Salesman) (CC BY-SA).

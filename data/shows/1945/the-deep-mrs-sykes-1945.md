@@ -1,25 +1,201 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320891"
 title: "The Deep Mrs. Sykes"
 slug: "the-deep-mrs-sykes-1945"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1945-03-19"
-closing_date: "1945-05-19"
-preview_date: null
-performances: 72
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1945-03-19"
+  closing: "1945-05-19"
+counts:
+  previews: null
+  performances: 72
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1945-03-19"
+      end: "1945-05-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Sykes"
+      performer: "Catherine Willard"
+      person_id: "15483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "May"
+      performer: "Charlotte Keane"
+      person_id: "17324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Taylor"
+      performer: "Grandon Rhodes"
+      person_id: "41797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ethel"
+      performer: "Gwen Anderson"
+      person_id: "42394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Fentriss"
+      performer: "Jean Dixon"
+      person_id: "53521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Taylor"
+      performer: "Katherine Anderson"
+      person_id: "62192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myrtle Weaver"
+      performer: "Margaret Bannerman"
+      person_id: "72285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ada"
+      performer: "Mary Forbes"
+      person_id: "75772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adeline"
+      performer: "Mary Gildea"
+      person_id: "75806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Sykes"
+      performer: "Neil Hamilton"
+      person_id: "84127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy"
+      performer: "Ralph Glover"
+      person_id: "91069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph"
+      performer: "Richard Martin"
+      person_id: "92961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cyril"
+      performer: "Romney Brent"
+      person_id: "95589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Manzoni"
+      performer: "Tom McElhany"
+      person_id: "105507"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "George Kelly"
+      person_id: "38959"
+    - department: "design"
+      role: "scenic designer"
+      name: "Eleanor Farrington"
+      person_id: "29038"
+  producers:
+    - role: "producer"
+      name: "Barbara Payne"
+      person_id: "8349"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Deep Mrs. Sykes
@@ -34,8 +210,14 @@ sources:
 | Previewed from | — |
 | Closed | 1945-05-19 |
 | Performances | 72 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +238,15 @@ sources:
 | Ralph | Richard Martin |
 | Roy | Ralph Glover |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,24 +266,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Barbara Payne |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | George Kelly |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,594 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3870"
 title: "Carousel"
 slug: "carousel-1945"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1945-04-19"
-closing_date: "1947-05-24"
-preview_date: null
-performances: 890
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Majestic Theatre"
-  city: "New York"
-  id: "5052"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1945-04-19"
+  closing: "1947-05-24"
+counts:
+  previews: null
+  performances: 890
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Majestic Theatre (Broadway)"
+      city: "New York"
+      start: "1945-04-19"
+      end: "1947-05-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dancer"
+      performer: "Andrea Downing"
+      person_id: "4575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hannah Bentley"
+      performer: "Annabelle Lyon"
+      person_id: "5756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Anne Calvert"
+      person_id: "5788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise"
+      performer: "Bambi Linn"
+      person_id: "8095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Beatrice Miller"
+      person_id: "8843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Blake Ritter"
+      person_id: "11715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Charles Leighton"
+      person_id: "16639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nettie Fowler"
+      performer: "Christine Johnson"
+      person_id: "17931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Connie Baxter"
+      person_id: "19434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "David Ahdar"
+      person_id: "21482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Diane Chadwick"
+      person_id: "23349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Elena Salamatova"
+      person_id: "29257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Enoch Snow"
+      performer: "Eric Mattson"
+      person_id: "31202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ernest Richman"
+      person_id: "31569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Fern Whitney"
+      person_id: "33693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Frank Marasco"
+      person_id: "35721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Bascombe"
+      performer: "Franklyn Fox"
+      person_id: "36218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virginia Frazer"
+      performer: "Ginna Moise"
+      person_id: "40629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Glory Wills"
+      person_id: "41173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Gordon Taylor"
+      person_id: "41360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Iva Withers"
+      person_id: "49087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julie Jordan"
+      performer: "Jan Clayton"
+      person_id: "52384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Heavenly Friend"
+      performer: "Jay Velie"
+      person_id: "53364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Mullin"
+      performer: "Jean Casto"
+      person_id: "53473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carrie Pipperidge"
+      performer: "Jean Darling"
+      person_id: "53505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessie"
+      performer: "Jimsey Somers"
+      person_id: "55724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joan Keenan"
+      person_id: "55943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Harrold"
+      person_id: "57665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Bigelow"
+      performer: "John Raitt"
+      person_id: "58393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Josephine Collins"
+      person_id: "60163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise's Friends"
+      performer: "Kathleen Comegys"
+      person_id: "62455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Kenneth LeRoy"
+      person_id: "63387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Larry Evers"
+      person_id: "64688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Lee Lauterbur"
+      person_id: "65649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lester Freedman"
+      person_id: "66828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juggler"
+      performer: "Lew Foldes"
+      person_id: "66937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Louis Freed"
+      person_id: "69078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Lynn Joelson"
+      person_id: "70442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Margaret Cuddy"
+      person_id: "72356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Margaretta De+Valera"
+      person_id: "72739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Penny Sinclair"
+      performer: "Marilyn Merkt"
+      person_id: "73860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marjory Svetlik"
+      person_id: "74546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Martha Carver"
+      person_id: "75054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie"
+      performer: "Mimi Strongin"
+      person_id: "80195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jigger Craigin"
+      performer: "Murvyn Vye"
+      person_id: "83085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Neil Chirico"
+      person_id: "84111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "June Girl"
+      performer: "Pearl Lang"
+      person_id: "88388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boatswain"
+      performer: "Peter Birch"
+      person_id: "89028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Polly Welch"
+      person_id: "90323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Enoch Snow, Jr."
+      performer: "Ralph Linn"
+      person_id: "91110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise's Friends"
+      performer: "Ralph Tucker"
+      person_id: "91210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Richard H Gordon"
+      person_id: "92783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Policeman"
+      performer: "Robert Byrn"
+      person_id: "93829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carnival Boy"
+      performer: "Robert Pagent"
+      person_id: "94634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Starkeeper/Dr. Seldon"
+      performer: "Russell Collins"
+      person_id: "96932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ruth Miller"
+      person_id: "97324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sonia Joroff"
+      person_id: "100525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Peters"
+      performer: "Suzanne Tafel"
+      person_id: "102394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Tom Duffey"
+      person_id: "105368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heavenly Friend"
+      performer: "Tom McDuffie"
+      person_id: "105506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Verlyn Webb"
+      person_id: "106959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "William Lundi"
+      person_id: "111099"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "musical director"
+      name: "Joseph Littau"
+      person_id: "59774"
+    - department: "music"
+      role: "assistant to the composer"
+      name: "Margot Hopkins"
+      person_id: "72880"
+    - department: "music"
+      role: "lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Trude Rittman"
+      person_id: "106238"
+    - department: "direction"
+      role: "choreographer"
+      name: "Agnes De Mille"
+      person_id: "1295"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Robert Pagent"
+      person_id: "94634"
+    - department: "direction"
+      role: "director"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "costume designer"
+      name: "Miles White"
+      person_id: "79944"
+  producers:
+    - role: "producer"
+      name: "Guild"
+      person_id: "103933"
+  crew:
+    - role: "general stage manager"
+      name: "Andy Anderson"
+      person_id: "4854"
+    - role: "stage manager"
+      name: "John Fearnley"
+      person_id: "57436"
+    - role: "assistant stage manager"
+      name: "Verlyn Webb"
+      person_id: "106959"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Carousel (musical)"
+  url: "https://en.wikipedia.org/wiki/Carousel_%28musical%29"
+  pageid: 7566
+  match_score: 13
+  summary: "Carousel is the second musical by the team of Richard Rodgers (music) and Oscar Hammerstein II (book and lyrics). The 1945 work was adapted from Ferenc Molnár's 1909 play Liliom, transplanting its Budapest setting to the Maine coastline. The story revolves around carousel barker Billy Bigelow, whose romance with millworker Julie Jordan comes at the price of both their jobs. He participates in a robbery to provide for Julie and their unborn child; after it goes tragically wrong, he is given a chance to make things right. A secondary plot line deals with millworker Carrie Pipperidge and her romance with ambitious fisherman Enoch Snow. The show includes the songs \"If I Loved You\", \"June Is Bustin' Out All Over\" and \"You'll Never Walk Alone\". Richard Rodgers later wrote that Carousel was his favorite of all his musicals.\nFollowing the spectacular success of the first Rodgers and Hammerstein musical, Oklahoma! (1943), the pair sought to collaborate on another piece, knowing that any resulting work would be compared with Oklahoma!, most likely unfavorably. They were initially reluctant to seek the rights to Liliom; Molnár had refused permission for the work to be adapted in the past, …"
+  plot: "Two young female millworkers in 1873 Maine visit the town's carousel after work. One of them, Julie Jordan, attracts the attention of the barker, Billy Bigelow (\"The Carousel Waltz\"). When Julie lets Billy put his arm around her during the ride, Mrs. Mullin, the widowed owner of the carousel, tells Julie never to return. Julie and her friend, Carrie Pipperidge, argue with Mrs. Mullin.  Billy arrives and, seeing that Mrs. Mullin is jealous, mocks her; he is fired from his job. Billy, unconcerned, invites Julie to join him for a drink. As he goes to get his belongings, Carrie presses Julie about her feelings toward him, but Julie is evasive (\"You're a Queer One, Julie Jordan\"). Carrie has a beau too, fisherman Enoch Snow (\"(When I Marry) Mister Snow\"), to whom she is newly engaged.  Billy returns for Julie as the departing Carrie warns that staying out late means the loss of Julie's job. Mr. Bascombe, owner of the mill, happens by along with a policeman, and offers to escort Julie to her home, but she refuses and is fired. Left alone, she and Billy talk about what life might be like if they were in love, but neither quite confesses to the growing attraction they feel for each other (\"If I Loved You\").\n\nOver a month passes, and preparations for the summer clambake are under way (\"June Is Bustin' Out All Over\"). Julie and Billy, now married, live at Julie's cousin Nettie's spa.  Julie confides in Carrie that Billy, frustrated over being unemployed, hit her. Carrie has happier news—she is engaged to Enoch, who enters as she discusses him (\"(When I Marry) Mister Snow (reprise))\".  Billy arrives with his ne'er-do-well whaler friend, Jigger.  Billy is openly rude to Enoch and Julie, then leaves with Jigger, followed by a distraught Julie.  Enoch tells Carrie that he expects to become rich selling herring and to have a large family, larger perhaps than Carrie is comfortable having (\"When the Children Are Asleep\").\nJigger and his shipmates, joined by Billy, then sing about life on the sea (\"Blow High, Blow Low\").  The whaler tries to recruit Billy to help with a robbery, but Billy declines, as the victim—Julie's former boss, Mr. Bascombe—might have to be killed.  Mrs. Mullin enters and tries to tempt Billy back to the carousel (and to her).  He would have to abandon Julie; a married barker cannot evoke the same sexual tension as one who is single. Billy reluctantly mulls it over as Julie arrives and the others leave.  She tells him that she is pregnant, and Billy is overwhelmed with happiness, ending all thoughts of returning to the carousel.  Once alone, Billy imagines the fun he will have with Bill Jr., until he realizes that his child might be a girl and reflects soberly that \"you've got to be a father to a girl\" (\"Soliloquy\"). Determined to provide financially for his future child, whatever the means, Billy decides to be Jigger's accomplice.\nThe whole town leaves for the clambake. Billy, who had earlier refused to go, agrees to join in, to Julie's delight, as he realizes that being seen at the clambake is integral to his and Jigger's alibi (\"Act I Finale\").\n\nEveryone reminisces about the huge meal and much fun (\"This Was a Real Nice Clambake\").  Jigger tries to seduce Carrie; Enoch walks in at the wrong moment, and declares that he is finished with her (\"Geraniums In the Winder\"), as Jigger jeers (\"There's Nothin' So Bad for a Woman\"). The girls try to comfort Carrie, but for Julie all that matters is that \"he's your feller and you love him\" (\"What's the Use of Wond'rin'?\"). Julie sees Billy trying to sneak away with Jigger and, trying to stop him, feels the knife hidden in his shirt. She begs him to give it to her, but he refuses and leaves to commit the robbery.\nAs they wait, Jigger and Billy gamble with cards. They stake their shares of the anticipated robbery spoils. Billy loses: his participation is now pointless. Unknown to Billy and Jigger, Mr. Bascombe, the intended victim, has already deposited the mill's money.  The …"
+  awards_text: "Note: The Tony Awards were not established until 1947, and so Carousel was not eligible to win any Tonys for the original Broadway production."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Carousel
 
 *Original musical · opened 19 April 1945 at the Majestic Theatre (Broadway), New York*
+
+## Summary
+
+Carousel is the second musical by the team of Richard Rodgers (music) and Oscar Hammerstein II (book and lyrics). The 1945 work was adapted from Ferenc Molnár's 1909 play Liliom, transplanting its Budapest setting to the Maine coastline. The story revolves around carousel barker Billy Bigelow, whose romance with millworker Julie Jordan comes at the price of both their jobs. He participates in a robbery to provide for Julie and their unborn child; after it goes tragically wrong, he is given a chance to make things right. A secondary plot line deals with millworker Carrie Pipperidge and her romance with ambitious fisherman Enoch Snow. The show includes the songs "If I Loved You", "June Is Bustin' Out All Over" and "You'll Never Walk Alone". Richard Rodgers later wrote that Carousel was his favorite of all his musicals.
+Following the spectacular success of the first Rodgers and Hammerstein musical, Oklahoma! (1943), the pair sought to collaborate on another piece, knowing that any resulting work would be compared with Oklahoma!, most likely unfavorably. They were initially reluctant to seek the rights to Liliom; Molnár had refused permission for the work to be adapted in the past, …
 
 ## Run
 
@@ -34,8 +598,14 @@ sources:
 | Previewed from | — |
 | Closed | 1947-05-24 |
 | Performances | 890 |
-| Theatre | Majestic Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Majestic Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,7 +618,24 @@ sources:
 | Boatswain | Peter Birch |
 | Carnival Boy | Robert Pagent |
 | Carrie Pipperidge | Jean Darling |
-| Dancer | Andrea Downing, David Ahdar, Diane Chadwick, Elena Salamatova, Ernest Richman, Fern Whitney, Frank Marasco, Kenneth LeRoy, Larry Evers, Lee Lauterbur, Lynn Joelson, Margaret Cuddy, Margaretta De+Valera, Marjory Svetlik, Polly Welch, Ruth Miller, Sonia Joroff, William Lundi |
+| Dancer | Sonia Joroff |
+| Dancer | William Lundi |
+| Dancer | David Ahdar |
+| Dancer | Diane Chadwick |
+| Dancer | Elena Salamatova |
+| Dancer | Ernest Richman |
+| Dancer | Fern Whitney |
+| Dancer | Frank Marasco |
+| Dancer | Andrea Downing |
+| Dancer | Kenneth LeRoy |
+| Dancer | Larry Evers |
+| Dancer | Lee Lauterbur |
+| Dancer | Lynn Joelson |
+| Dancer | Margaret Cuddy |
+| Dancer | Margaretta De+Valera |
+| Dancer | Marjory Svetlik |
+| Dancer | Polly Welch |
+| Dancer | Ruth Miller |
 | David Bascombe | Franklyn Fox |
 | Enoch Snow | Eric Mattson |
 | Enoch Snow, Jr. | Ralph Linn |
@@ -60,16 +647,38 @@ sources:
 | Julie Jordan | Jan Clayton |
 | June Girl | Pearl Lang |
 | Louise | Bambi Linn |
-| Louise's Friends | Kathleen Comegys, Ralph Tucker |
+| Louise's Friends | Kathleen Comegys |
+| Louise's Friends | Ralph Tucker |
 | Mrs. Mullin | Jean Casto |
 | Nettie Fowler | Christine Johnson |
 | Penny Sinclair | Marilyn Merkt |
-| Singer | Anne Calvert, Beatrice Miller, Blake Ritter, Charles Leighton, Connie Baxter, Glory Wills, Gordon Taylor, Iva Withers, Joan Keenan, John Harrold, Josephine Collins, Lester Freedman, Louis Freed, Martha Carver, Neil Chirico, Richard H Gordon, Tom Duffey, Verlyn Webb |
+| Singer | Tom Duffey |
+| Singer | Verlyn Webb |
+| Singer | Blake Ritter |
+| Singer | Charles Leighton |
+| Singer | Connie Baxter |
+| Singer | Glory Wills |
+| Singer | Gordon Taylor |
+| Singer | Iva Withers |
+| Singer | Joan Keenan |
+| Singer | John Harrold |
+| Singer | Anne Calvert |
+| Singer | Josephine Collins |
+| Singer | Lester Freedman |
+| Singer | Louis Freed |
+| Singer | Martha Carver |
+| Singer | Neil Chirico |
+| Singer | Beatrice Miller |
+| Singer | Richard H Gordon |
 | Starkeeper/Dr. Seldon | Russell Collins |
 | Susan Peters | Suzanne Tafel |
 | Virginia Frazer | Ginna Moise |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -114,6 +723,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general stage manager | Andy Anderson |
 | stage manager | John Fearnley |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -126,17 +739,41 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (translation) | Benjamin F Glazer |
 | theatre operator | Magoro Operating Corporation |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Two young female millworkers in 1873 Maine visit the town's carousel after work. One of them, Julie Jordan, attracts the attention of the barker, Billy Bigelow ("The Carousel Waltz"). When Julie lets Billy put his arm around her during the ride, Mrs. Mullin, the widowed owner of the carousel, tells Julie never to return. Julie and her friend, Carrie Pipperidge, argue with Mrs. Mullin.  Billy arrives and, seeing that Mrs. Mullin is jealous, mocks her; he is fired from his job. Billy, unconcerned, invites Julie to join him for a drink. As he goes to get his belongings, Carrie presses Julie about her feelings toward him, but Julie is evasive ("You're a Queer One, Julie Jordan"). Carrie has a beau too, fisherman Enoch Snow ("(When I Marry) Mister Snow"), to whom she is newly engaged.  Billy returns for Julie as the departing Carrie warns that staying out late means the loss of Julie's job. Mr. Bascombe, owner of the mill, happens by along with a policeman, and offers to escort Julie to her home, but she refuses and is fired. Left alone, she and Billy talk about what life might be like if they were in love, but neither quite confesses to the growing attraction they feel for each other ("If I Loved You").
+
+Over a month passes, and preparations for the summer clambake are under way ("June Is Bustin' Out All Over"). Julie and Billy, now married, live at Julie's cousin Nettie's spa.  Julie confides in Carrie that Billy, frustrated over being unemployed, hit her. Carrie has happier news—she is engaged to Enoch, who enters as she discusses him ("(When I Marry) Mister Snow (reprise))".  Billy arrives with his ne'er-do-well whaler friend, Jigger.  Billy is openly rude to Enoch and Julie, then leaves with Jigger, followed by a distraught Julie.  Enoch tells Carrie that he expects to become rich selling herring and to have a large family, larger perhaps than Carrie is comfortable having ("When the Children Are Asleep").
+Jigger and his shipmates, joined by Billy, then sing about life on the sea ("Blow High, Blow Low").  The whaler tries to recruit Billy to help with a robbery, but Billy declines, as the victim—Julie's former boss, Mr. Bascombe—might have to be killed.  Mrs. Mullin enters and tries to tempt Billy back to the carousel (and to her).  He would have to abandon Julie; a married barker cannot evoke the same sexual tension as one who is single. Billy reluctantly mulls it over as Julie arrives and the others leave.  She tells him that she is pregnant, and Billy is overwhelmed with happiness, ending all thoughts of returning to the carousel.  Once alone, Billy imagines the fun he will have with Bill Jr., until he realizes that his child might be a girl and reflects soberly that "you've got to be a father to a girl" ("Soliloquy"). Determined to provide financially for his future child, whatever the means, Billy decides to be Jigger's accomplice.
+The whole town leaves for the clambake. Billy, who had earlier refused to go, agrees to join in, to Julie's delight, as he realizes that being seen at the clambake is integral to his and Jigger's alibi ("Act I Finale").
+
+Everyone reminisces about the huge meal and much fun ("This Was a Real Nice Clambake").  Jigger tries to seduce Carrie; Enoch walks in at the wrong moment, and declares that he is finished with her ("Geraniums In the Winder"), as Jigger jeers ("There's Nothin' So Bad for a Woman"). The girls try to comfort Carrie, but for Julie all that matters is that "he's your feller and you love him" ("What's the Use of Wond'rin'?"). Julie sees Billy trying to sneak away with Jigger and, trying to stop him, feels the knife hidden in his shirt. She begs him to give it to her, but he refuses and leaves to commit the robbery.
+As they wait, Jigger and Billy gamble with cards. They stake their shares of the anticipated robbery spoils. Billy loses: his participation is now pointless. Unknown to Billy and Jigger, Mr. Bascombe, the intended victim, has already deposited the mill's money.  The …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Carousel (musical)](https://en.wikipedia.org/wiki/Carousel_%28musical%29) (CC BY-SA).

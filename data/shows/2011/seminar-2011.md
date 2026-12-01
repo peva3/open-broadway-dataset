@@ -1,30 +1,323 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-329989"
 title: "Seminar"
 slug: "seminar-2011"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2011-11-20"
-closing_date: "2012-05-06"
-preview_date: null
-performances: 191
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2011-11-20"
+  closing: "2012-05-06"
+counts:
+  previews: null
+  performances: 191
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "2011-11-20"
+      end: "2012-05-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Leonard"
+      performer: "Alan Rickman"
+      person_id: "1917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Izzy"
+      performer: "Christina Pumariega"
+      person_id: "17873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin"
+      performer: "Hamish Linklater"
+      person_id: "43023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Izzy"
+      performer: "Hettienne Park"
+      person_id: "46927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Douglas"
+      performer: "Jerry O'Connell"
+      person_id: "54999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "Lily Rabe"
+      person_id: "67666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Douglas"
+      performer: "Matthew Greer"
+      person_id: "76699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonard"
+      performer: "Rocco Sisto"
+      person_id: "95228"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (original music)"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "direction"
+      role: "director"
+      name: "Sam Gold"
+      person_id: "98086"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "costume designer"
+      name: "David Zinn"
+      person_id: "22451"
+  producers:
+    - role: "associate producer"
+      name: "Charles Stone"
+      person_id: "17011"
+    - role: "producer"
+      name: "James Spry"
+      person_id: "52171"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2011-10-30"
+  last_week: "2012-05-06"
+  weeks: 28
+  total_gross: 9819692
+  total_attendance: 132687
+  total_performances: 191
+  average_ticket: 74.01
+  average_capacity_pct: 76.6
+  best_week: "2012-01-01"
+  best_week_gross: 600422
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2011-10-30"
+      gross: 143850
+      attendance: 2004
+      capacity_pct: 83.08
+      performances: 0
+    - week: "2011-11-06"
+      gross: 308019
+      attendance: 5008
+      capacity_pct: 77.86
+      performances: 0
+    - week: "2011-11-13"
+      gross: 369949
+      attendance: 5961
+      capacity_pct: 92.68
+      performances: 0
+    - week: "2011-11-20"
+      gross: 249503
+      attendance: 4746
+      capacity_pct: 84.33
+      performances: 1
+    - week: "2011-11-27"
+      gross: 420181
+      attendance: 5202
+      capacity_pct: 80.88
+      performances: 8
+    - week: "2011-12-04"
+      gross: 420882
+      attendance: 5436
+      capacity_pct: 84.51
+      performances: 8
+    - week: "2011-12-11"
+      gross: 455072
+      attendance: 5533
+      capacity_pct: 86.02
+      performances: 8
+    - week: "2011-12-18"
+      gross: 442160
+      attendance: 5308
+      capacity_pct: 82.52
+      performances: 8
+    - week: "2011-12-25"
+      gross: 317482
+      attendance: 3971
+      capacity_pct: 70.56
+      performances: 7
+    - week: "2012-01-01"
+      gross: 600422
+      attendance: 5859
+      capacity_pct: 80.97
+      performances: 9
+    - week: "2012-01-08"
+      gross: 484127
+      attendance: 5975
+      capacity_pct: 92.89
+      performances: 8
+    - week: "2012-01-15"
+      gross: 460423
+      attendance: 5323
+      capacity_pct: 82.76
+      performances: 8
+    - week: "2012-01-22"
+      gross: 408410
+      attendance: 5005
+      capacity_pct: 77.81
+      performances: 8
+    - week: "2012-01-29"
+      gross: 380321
+      attendance: 4993
+      capacity_pct: 77.63
+      performances: 8
+    - week: "2012-02-05"
+      gross: 380701
+      attendance: 5161
+      capacity_pct: 80.24
+      performances: 8
+    - week: "2012-02-12"
+      gross: 358861
+      attendance: 4594
+      capacity_pct: 71.42
+      performances: 8
+    - week: "2012-02-19"
+      gross: 419806
+      attendance: 4967
+      capacity_pct: 77.22
+      performances: 8
+    - week: "2012-02-26"
+      gross: 390421
+      attendance: 4973
+      capacity_pct: 77.32
+      performances: 8
+    - week: "2012-03-04"
+      gross: 357973
+      attendance: 4585
+      capacity_pct: 71.28
+      performances: 8
+    - week: "2012-03-11"
+      gross: 388397
+      attendance: 4856
+      capacity_pct: 75.5
+      performances: 8
+    - week: "2012-03-18"
+      gross: 433956
+      attendance: 5328
+      capacity_pct: 82.84
+      performances: 8
+    - week: "2012-03-25"
+      gross: 380204
+      attendance: 4614
+      capacity_pct: 81.98
+      performances: 7
+    - week: "2012-04-01"
+      gross: 426562
+      attendance: 5014
+      capacity_pct: 89.09
+      performances: 7
+    - week: "2012-04-08"
+      gross: 178977
+      attendance: 3994
+      capacity_pct: 62.1
+      performances: 8
+    - week: "2012-04-15"
+      gross: 192234
+      attendance: 3683
+      capacity_pct: 57.26
+      performances: 8
+    - week: "2012-04-22"
+      gross: 166557
+      attendance: 3298
+      capacity_pct: 51.27
+      performances: 8
+    - week: "2012-04-29"
+      gross: 134207
+      attendance: 3656
+      capacity_pct: 56.84
+      performances: 8
+    - week: "2012-05-06"
+      gross: 150035
+      attendance: 3640
+      capacity_pct: 56.59
+      performances: 8
+wikipedia:
+  title: "Seminar (play)"
+  url: "https://en.wikipedia.org/wiki/Seminar_%28play%29"
+  pageid: 34878016
+  match_score: 13
+  summary: "Seminar is a play by Theresa Rebeck which premiered on Broadway in 2011."
+  plot: "Set in present-day New York City, Seminar follows four young writers — Kate, Martin, Douglas, and Izzy — and their professor, Leonard. Each student has paid Leonard $5,000 for a ten-week writing seminar to be held in Kate's Upper West Side apartment. As tensions arise and romance falls, they clash over their writing, their relations, and their futures."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Seminar
 
 *Original play · opened 20 November 2011 at the John Golden Theatre, New York*
+
+## Summary
+
+Seminar is a play by Theresa Rebeck which premiered on Broadway in 2011.
 
 ## Run
 
@@ -34,20 +327,33 @@ sources:
 | Previewed from | — |
 | Closed | 2012-05-06 |
 | Performances | 191 |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Douglas | Jerry O'Connell, Matthew Greer |
-| Izzy | Christina Pumariega, Hettienne Park |
+| Douglas | Jerry O'Connell |
+| Douglas | Matthew Greer |
+| Izzy | Christina Pumariega |
+| Izzy | Hettienne Park |
 | Kate | Lily Rabe |
-| Leonard | Alan Rickman, Rocco Sisto |
+| Leonard | Alan Rickman |
+| Leonard | Rocco Sisto |
 | Martin | Hamish Linklater |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -75,24 +381,62 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | associate producer | Charles Stone |
 | producer | James Spry |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Theresa Rebeck |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 28 |
+| First report | 2011-10-30 |
+| Last report | 2012-05-06 |
+| Total gross | $9,819,692 |
+| Paid attendance | 132,687 |
+| Reported performances | 191 |
+| Average ticket | $74.01 |
+| Average capacity | 76.6% |
+| Best week | 2012-01-01 · $600,422 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Set in present-day New York City, Seminar follows four young writers — Kate, Martin, Douglas, and Izzy — and their professor, Leonard. Each student has paid Leonard $5,000 for a ten-week writing seminar to be held in Kate's Upper West Side apartment. As tensions arise and romance falls, they clash over their writing, their relations, and their futures.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Seminar (play)](https://en.wikipedia.org/wiki/Seminar_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

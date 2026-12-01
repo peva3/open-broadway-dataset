@@ -1,30 +1,313 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323107"
 title: "Blues for Mister Charlie"
 slug: "blues-for-mister-charlie-1964"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1964-04-23"
-closing_date: "1964-08-29"
-preview_date: null
-performances: 148
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "ANTA Washington Square Theatre"
-  city: "New York"
-  id: "5387"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1964-04-23"
+  closing: "1964-08-29"
+counts:
+  previews: null
+  performances: 148
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "ANTA Washington Square Theatre"
+      city: "New York"
+      start: "1964-04-23"
+      end: "1964-08-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Richard Henry"
+      performer: "Al Freeman Jr."
+      person_id: "1579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lillian"
+      performer: "Ann Hennessey"
+      person_id: "5293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jo Britten"
+      performer: "Ann Wedgeworth"
+      person_id: "5458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Bill Moor"
+      person_id: "11217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Billie Allen"
+      person_id: "11336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur"
+      performer: "Clyde Williams"
+      person_id: "19233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juanita"
+      performer: "Diana Sands"
+      person_id: "23316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The State"
+      performer: "Dick Bradford"
+      person_id: "23444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drummer"
+      performer: "\"Downbeat\" Frankie Brown"
+      person_id: "36124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Grachan Moncur III"
+      person_id: "41738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother Henry"
+      performer: "Hilda Haynes"
+      person_id: "46991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellis"
+      performer: "Joe Don Baker"
+      person_id: "56295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Papa D"
+      performer: "John McCurry"
+      person_id: "58106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pete"
+      performer: "Lincoln Kilpatrick"
+      person_id: "67709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Counsel for the Beareaved"
+      performer: "Otis Young"
+      person_id: "86329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Pat Corley"
+      person_id: "86780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Parnell"
+      performer: "Pat Hingle"
+      person_id: "86807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hazel"
+      performer: "Pat Randall"
+      person_id: "86856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan"
+      performer: "Patricia Quinn"
+      person_id: "87090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Pearl Reynolds"
+      person_id: "88403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Meridian Henry"
+      performer: "Percy Rodrigues"
+      person_id: "88887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph"
+      performer: "Ralph Waite"
+      person_id: "91216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Meridian Henry"
+      performer: "Richard Ward"
+      person_id: "93240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lyle Britten"
+      performer: "Rip Torn"
+      person_id: "93428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother Henry"
+      performer: "Rosetta LeNoire"
+      person_id: "96322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom"
+      performer: "Wayne Grice"
+      person_id: "109602"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Meredith"
+      person_id: "13490"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Ira Cirker"
+      person_id: "48352"
+    - department: "design"
+      role: "sound designer"
+      name: "Ferris Goodson"
+      person_id: "33728"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "The Actors Studio"
+      person_id: "103662"
+  crew:
+    - role: "production stage manager"
+      name: "John Strasberg"
+      person_id: "58617"
+    - role: "stage manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "assistant stage manager"
+      name: "Otis Young"
+      person_id: "86329"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Blues for Mister Charlie"
+  url: "https://en.wikipedia.org/wiki/Blues_for_Mister_Charlie"
+  pageid: 14527065
+  match_score: 6
+  summary: "Blues for Mister Charlie is the second play by American writer James Baldwin, a social commentary drama in three acts. It was first produced and published in 1964. The play's program notes declared it was \"dedicated to the memory of Medgar Evers, his widow and children, and to the memory of the dead children of Birmingham.\" Civil rights activist Evers was murdered in 1963, the same year that saw four girls killed in Birmingham's 16th Street Baptist Church bombing; both crimes were committed by members of white supremacist groups opposed to racial integration and equal rights for African-Americans.\nThe play is loosely based on the Emmett Till murder that occurred in Money, Mississippi, before the Civil Rights Movement began."
+  plot: "Act I opens up with the Reverend Meridian Henry coaching negro students through their lines. They are interrupted by Parnell James, who brings them the news that Lyle Britten will be arrested for the murder of Richard Henry. When he leaves to inform Britten about his future arrest, the students talk amongst themselves about the struggles they face as black people.\nThe scene shifts to Lyle and his wife, Jo Britten, in their store. His wife brings up the death of Richard, fearful that her husband may go to jail because of a past transgression he had with another black man who died as a result of the confrontation. Lyle defends himself by claiming self-defense. When Parnell James arrives, Lyle assures both of them that they need not worry.\nThe scene shifts into a flashback with Richard and his grandmother, Mother Henry. He confronts her about the death of his mother whom he believes was pushed down the stairs, though Mother Henry claims she fell down by accident. Richard swears that he will protect himself from the white man at all costs, showing her a gun. Before she leaves, his grandmother pleads with him to get rid of the gun, but he takes it with him.\nSoon after, Pete and Juanita, arrive to take Richard out to Papa D.’s bar. Richard brags to Pete, Juanita, and Papa D. about his exploits with white women showing them nude photos of the white women he supposedly slept with.  They tell him to hide the photos so as not to cause trouble.  Richard puts them away.  Later, he confides in Juanita about his time up north and how he became a drug addict, hit rock bottom, and then became clean. Lyle arrives and asks Papa D. to make some change.  He watches Juanita and Richard dancing, and on his way out he \"jostles\" Juanita.  Richard and Lyle exchange words before Lyle leaves. Later that night, Richard returns home to talk with his father, the reverend, about taking the nonviolent route and hands over his gun.\nThe flashback ends, and the scene opens with Parnell returning to the church to reassure Reverend Meridian Henry that Lyle will be taken to court. But he also makes a point of saying that Lyle will not be convicted. Parnell tells the reverend to let the matter go. The scene ends as he departs.\n\nAct II opens with Jo Britten and the white townspeople in her home. They discuss how frightened they have become of the black townspeople lately. Soon Parnell James arrives and gets into a debate with the white men over his paper and his place in the black community. Lyle arrives some time later, and the others continue to tease Parnell as he proposes to put black people in the jury at Lyle’s trial. The white townspeople soon leave, with only the Brittens and Parnell in the house. Lyle leaves to take a shower.\nWhen Jo and Parnell are alone, she confronts him about her husband, Lyle, sleeping with Willa Mae who was the wife of Old Bill, the black man that Lyle had killed some years before. Parnell refuses to discuss it.  Jo asks Parnell if he had ever loved a black woman. When he says yes, Jo says that it is possible that Lyle had loved Willa Mae and that he had killed Old Bill out of spite. She continues, saying that if it is possible that Lyle killed Old Bill, it is also possible that he killed Richard. Lyle returns with his son and passes him to Jo.\nThe scene changes to Lyle and Parnell in the store talking about Lyle’s relationship with Willa Mae. They also discuss the first time Lyle met Richard. Again, Lyle denies killing Richard. Jo arrives with their son, ending the discussion.\nAnother flashback occurs, showing Richard entering Brittens’ store despite Lorenzo telling him not to. Richard goes to buy two cokes for 20 cents, but only has a $20 bill.  He has an awkward exchange with Jo Britten, she feels threatened, and Lyle, who had been in the backroom, enters and tells Richard to leave.  Lorenzo, who did not enter the store, shouts for Richard to leave.  Richard and Lyle continue to argue, and Richard knocks Lyle to the ground during …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Blues for Mister Charlie
 
 *Original play · opened 23 April 1964 at the ANTA Washington Square Theatre, New York*
+
+## Summary
+
+Blues for Mister Charlie is the second play by American writer James Baldwin, a social commentary drama in three acts. It was first produced and published in 1964. The play's program notes declared it was "dedicated to the memory of Medgar Evers, his widow and children, and to the memory of the dead children of Birmingham." Civil rights activist Evers was murdered in 1963, the same year that saw four girls killed in Birmingham's 16th Street Baptist Church bombing; both crimes were committed by members of white supremacist groups opposed to racial integration and equal rights for African-Americans.
+The play is loosely based on the Emmett Till murder that occurred in Money, Mississippi, before the Civil Rights Movement began.
 
 ## Run
 
@@ -34,8 +317,14 @@ sources:
 | Previewed from | — |
 | Closed | 1964-08-29 |
 | Performances | 148 |
-| Theatre | ANTA Washington Square Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | ANTA Washington Square Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,19 +339,33 @@ sources:
 | Juanita | Diana Sands |
 | Lillian | Ann Hennessey |
 | Lyle Britten | Rip Torn |
-| Mother Henry | Hilda Haynes, Rosetta LeNoire |
+| Mother Henry | Hilda Haynes |
+| Mother Henry | Rosetta LeNoire |
 | Papa D | John McCurry |
 | Parnell | Pat Hingle |
 | Pete | Lincoln Kilpatrick |
 | Ralph | Ralph Waite |
-| Rev. Meridian Henry | Percy Rodrigues, Richard Ward |
+| Rev. Meridian Henry | Percy Rodrigues |
+| Rev. Meridian Henry | Richard Ward |
 | Richard Henry | Al Freeman Jr. |
 | Susan | Patricia Quinn |
 | The State | Dick Bradford |
 | Tom | Wayne Grice |
-| Townsperson | Bill Moor, Billie Allen, Grachan Moncur III, Pat Corley, Pearl Reynolds |
+| Townsperson | Bill Moor |
+| Townsperson | Billie Allen |
+| Townsperson | Grachan Moncur III |
+| Townsperson | Pat Corley |
+| Townsperson | Pearl Reynolds |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -99,6 +402,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | John Strasberg |
 | stage manager | Martin Gold |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -108,17 +415,43 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | James Baldwin |
 | theatre owner / operator | Inc. Anta |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act I opens up with the Reverend Meridian Henry coaching negro students through their lines. They are interrupted by Parnell James, who brings them the news that Lyle Britten will be arrested for the murder of Richard Henry. When he leaves to inform Britten about his future arrest, the students talk amongst themselves about the struggles they face as black people.
+The scene shifts to Lyle and his wife, Jo Britten, in their store. His wife brings up the death of Richard, fearful that her husband may go to jail because of a past transgression he had with another black man who died as a result of the confrontation. Lyle defends himself by claiming self-defense. When Parnell James arrives, Lyle assures both of them that they need not worry.
+The scene shifts into a flashback with Richard and his grandmother, Mother Henry. He confronts her about the death of his mother whom he believes was pushed down the stairs, though Mother Henry claims she fell down by accident. Richard swears that he will protect himself from the white man at all costs, showing her a gun. Before she leaves, his grandmother pleads with him to get rid of the gun, but he takes it with him.
+Soon after, Pete and Juanita, arrive to take Richard out to Papa D.’s bar. Richard brags to Pete, Juanita, and Papa D. about his exploits with white women showing them nude photos of the white women he supposedly slept with.  They tell him to hide the photos so as not to cause trouble.  Richard puts them away.  Later, he confides in Juanita about his time up north and how he became a drug addict, hit rock bottom, and then became clean. Lyle arrives and asks Papa D. to make some change.  He watches Juanita and Richard dancing, and on his way out he "jostles" Juanita.  Richard and Lyle exchange words before Lyle leaves. Later that night, Richard returns home to talk with his father, the reverend, about taking the nonviolent route and hands over his gun.
+The flashback ends, and the scene opens with Parnell returning to the church to reassure Reverend Meridian Henry that Lyle will be taken to court. But he also makes a point of saying that Lyle will not be convicted. Parnell tells the reverend to let the matter go. The scene ends as he departs.
+
+Act II opens with Jo Britten and the white townspeople in her home. They discuss how frightened they have become of the black townspeople lately. Soon Parnell James arrives and gets into a debate with the white men over his paper and his place in the black community. Lyle arrives some time later, and the others continue to tease Parnell as he proposes to put black people in the jury at Lyle’s trial. The white townspeople soon leave, with only the Brittens and Parnell in the house. Lyle leaves to take a shower.
+When Jo and Parnell are alone, she confronts him about her husband, Lyle, sleeping with Willa Mae who was the wife of Old Bill, the black man that Lyle had killed some years before. Parnell refuses to discuss it.  Jo asks Parnell if he had ever loved a black woman. When he says yes, Jo says that it is possible that Lyle had loved Willa Mae and that he had killed Old Bill out of spite. She continues, saying that if it is possible that Lyle killed Old Bill, it is also possible that he killed Richard. Lyle returns with his son and passes him to Jo.
+The scene changes to Lyle and Parnell in the store talking about Lyle’s relationship with Willa Mae. They also discuss the first time Lyle met Richard. Again, Lyle denies killing Richard. Jo arrives with their son, ending the discussion.
+Another flashback occurs, showing Richard entering Brittens’ store despite Lorenzo telling him not to. Richard goes to buy two cokes for 20 cents, but only has a $20 bill.  He has an awkward exchange with Jo Britten, she feels threatened, and Lyle, who had been in the backroom, enters and tells Richard to leave.  Lorenzo, who did not enter the store, shouts for Richard to leave.  Richard and Lyle continue to argue, and Richard knocks Lyle to the ground during …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Blues for Mister Charlie](https://en.wikipedia.org/wiki/Blues_for_Mister_Charlie) (CC BY-SA).

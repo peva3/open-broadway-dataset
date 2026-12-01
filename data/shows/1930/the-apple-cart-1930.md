@@ -1,30 +1,220 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-313055"
 title: "The Apple Cart"
 slug: "the-apple-cart-1930"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1930-02-24"
-closing_date: null
-preview_date: null
-performances: 88
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Alvin Theatre"
-  city: "New York"
-  id: "6905"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1930-02-24"
+  closing: null
+counts:
+  previews: null
+  performances: 88
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1930-02-24"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Princess Alice"
+      performer: "Audrey Ridgewell"
+      person_id: "7642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph Proteus"
+      performer: "Claude Rains"
+      person_id: "18802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Boanerges"
+      performer: "Ernest Cossart"
+      person_id: "31472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amanda"
+      performer: "Eva Leonard Boyne"
+      person_id: "32626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vanhattan"
+      performer: "Frederick Truesdell"
+      person_id: "37073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crassus"
+      performer: "George Graham"
+      person_id: "38803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lysistrata"
+      performer: "Helen Westley"
+      person_id: "45693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pliny"
+      performer: "John Dunn"
+      person_id: "57328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queen Jemima"
+      performer: "Marjorie Marquis"
+      person_id: "74442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicobar"
+      performer: "Morris Carnovsky"
+      person_id: "81845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sempronius"
+      performer: "Rex O'Malley"
+      person_id: "92329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pamphilius"
+      performer: "Thomas A Braidon"
+      person_id: "104320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Magnus"
+      performer: "Tom Powers"
+      person_id: "105570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orinthia"
+      performer: "Violet Kemble Cooper"
+      person_id: "107680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Balbus"
+      performer: "William H Sams"
+      person_id: "110773"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Philip Moeller"
+      person_id: "89798"
+  producers:
+    - role: "producer"
+      name: "Guild"
+      person_id: "103933"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Apple Cart"
+  url: "https://en.wikipedia.org/wiki/The_Apple_Cart"
+  pageid: 1639817
+  match_score: 4
+  summary: "The Apple Cart: A Political Extravaganza is a 1928 play by Bernard Shaw. It is a satirical comedy about several political philosophies which are expounded by the characters, often in lengthy monologues. The plot follows the fictional English King Magnus as he spars with, and ultimately outwits, his Prime Minister, Proteus, and his cabinet, who seek to strip the monarchy of its remaining political influence. Magnus opposes the corporation \"Breakages, Limited\", which controls politicians and impedes technical progress. Shaw's preface describes the play as:\n\nThe play was completed in December 1928 and first performed in Warsaw (in Polish) the following June. Its English première was at the first Malvern Drama Festival in August 1929."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Apple Cart
 
 *Original play · opened 24 February 1930 at the Alvin Theatre, New York*
+
+## Summary
+
+The Apple Cart: A Political Extravaganza is a 1928 play by Bernard Shaw. It is a satirical comedy about several political philosophies which are expounded by the characters, often in lengthy monologues. The plot follows the fictional English King Magnus as he spars with, and ultimately outwits, his Prime Minister, Proteus, and his cabinet, who seek to strip the monarchy of its remaining political influence. Magnus opposes the corporation "Breakages, Limited", which controls politicians and impedes technical progress. Shaw's preface describes the play as:
+
+The play was completed in December 1928 and first performed in Warsaw (in Polish) the following June. Its English première was at the first Malvern Drama Festival in August 1929.
 
 ## Run
 
@@ -34,8 +224,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 88 |
-| Theatre | Alvin Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +253,15 @@ sources:
 | Sempronius | Rex O'Malley |
 | Vanhattan | Frederick Truesdell |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -65,11 +269,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Philip Moeller |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Guild |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -77,19 +293,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | George Bernard Shaw |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Apple Cart](https://en.wikipedia.org/wiki/The_Apple_Cart) (CC BY-SA).

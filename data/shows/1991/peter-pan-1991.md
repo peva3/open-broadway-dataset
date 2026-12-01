@@ -1,30 +1,382 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6598"
 title: "Peter Pan"
 slug: "peter-pan-1991"
+aliases:
+  - "Peter Pan, or The Boy Who Wouldn’t Grow Up (full title)"
 show_type: "musical"
 production_type: "revival"
-opening_date: "1991-11-26"
-closing_date: "1992-01-05"
-preview_date: null
-performances: 48
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Minskoff Theatre"
-  city: "New York"
-  id: "7393"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1991-11-26"
+  closing: "1992-01-05"
+counts:
+  previews: null
+  performances: 48
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Minskoff Theatre"
+      city: "New York"
+      start: "1991-11-26"
+      end: "1992-01-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Curly"
+      performer: "Alon Williams"
+      person_id: "4010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian"
+      performer: "Andy Ferrara"
+      person_id: "4864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liza"
+      performer: "Anne McVey"
+      person_id: "5874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate"
+      performer: "Barry Ramsey"
+      person_id: "8586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nana"
+      performer: "Bill Bateman"
+      person_id: "11036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate"
+      performer: "Calvin Smith"
+      person_id: "14024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman Starkey"
+      performer: "Carl Packard"
+      person_id: "14352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Pan"
+      performer: "Cathy Rigby"
+      person_id: "15527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate/Indian"
+      performer: "Charlie Marcus"
+      person_id: "17222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slightly"
+      performer: "Christopher Ayres"
+      person_id: "18007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane"
+      performer: "Cindy Robinson"
+      person_id: "18268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2d Twin"
+      performer: "Courtney Wyn"
+      person_id: "19916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Darling"
+      performer: "David Burdick"
+      person_id: "21572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian"
+      performer: "David Thomé"
+      person_id: "22343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Smee"
+      performer: "Don Potter"
+      person_id: "24074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Hook/Mr. Darling"
+      performer: "J K Simmons"
+      person_id: "49568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Twin"
+      performer: "Janet Kay Higgins"
+      person_id: "52886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jim Alexander"
+      person_id: "55431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael Darling"
+      performer: "Joey Cee"
+      person_id: "56648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate/Indian"
+      performer: "John Wilkerson"
+      person_id: "58833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate/Indian"
+      performer: "Joseph Savant"
+      person_id: "59995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tootles"
+      performer: "Julian Brightman"
+      person_id: "61057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wendy (Grown Up)"
+      performer: "Lauren Thompson"
+      person_id: "65100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tiger Lily"
+      performer: "Michelle Schumacher"
+      person_id: "79450"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist (additional)"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "music"
+      role: "conductor"
+      name: "Brian Tidwell"
+      person_id: "12964"
+    - department: "music"
+      role: "lyricist"
+      name: "Carolyn Leigh"
+      person_id: "15036"
+    - department: "music"
+      role: "composer (additional)"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "composer (additional music)"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "music arranger (additional arrangements)"
+      name: "M Michael Fauss"
+      person_id: "70754"
+    - department: "music"
+      role: "composer"
+      name: "Mark Charlap"
+      person_id: "74601"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Mark Mitchell"
+      person_id: "74734"
+    - department: "direction"
+      role: "director"
+      name: "Fran Soeder"
+      person_id: "34499"
+    - department: "direction"
+      role: "choreographer"
+      name: "Marilyn Magness"
+      person_id: "73855"
+    - department: "design"
+      role: "costume designer"
+      name: "Mariann Verheyen"
+      person_id: "73266"
+    - department: "design"
+      role: "lighting designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
+    - department: "design"
+      role: "wig designer"
+      name: "Rick Geyer"
+      person_id: "93323"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (in association with)"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "producer"
+      name: "Keith Stava"
+      person_id: "63024"
+  crew:
+    - role: "stage manager"
+      name: "Eric Insko"
+      person_id: "31169"
+    - role: "production stage manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - role: "assistant stage manager"
+      name: "Jim Dawson"
+      person_id: "55470"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1991-12-01"
+  last_week: "1992-01-05"
+  weeks: 6
+  total_gross: 2312140
+  total_attendance: 56457
+  total_performances: 48
+  average_ticket: 40.95
+  average_capacity_pct: 72.6
+  best_week: "1991-12-29"
+  best_week_gross: 532630
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1991-12-01"
+      gross: 320890
+      attendance: 8806
+      capacity_pct: 67.91
+      performances: 8
+    - week: "1991-12-08"
+      gross: 320013
+      attendance: 8431
+      capacity_pct: 65.01
+      performances: 8
+    - week: "1991-12-15"
+      gross: 321380
+      attendance: 8161
+      capacity_pct: 62.93
+      performances: 8
+    - week: "1991-12-22"
+      gross: 354596
+      attendance: 8770
+      capacity_pct: 67.63
+      performances: 8
+    - week: "1991-12-29"
+      gross: 532630
+      attendance: 11781
+      capacity_pct: 90.85
+      performances: 8
+    - week: "1992-01-05"
+      gross: 462631
+      attendance: 10508
+      capacity_pct: 81.03
+      performances: 8
+wikipedia:
+  title: "Peter Pan"
+  url: "https://en.wikipedia.org/wiki/Peter_Pan"
+  pageid: 1363820
+  match_score: 4
+  summary: "Peter Pan commonly refers to:\n\nPeter Pan (character), a fictional boy who refuses to grow up, created by Scottish author J. M. Barrie\nPeter Pan (play and novel) (1904), the play that first popularised the character\nPeter Pan may also refer to:"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Peter Pan
 
 *Revival musical · opened 26 November 1991 at the Minskoff Theatre, New York*
+
+## Summary
+
+Peter Pan commonly refers to:
+
+Peter Pan (character), a fictional boy who refuses to grow up, created by Scottish author J. M. Barrie
+Peter Pan (play and novel) (1904), the play that first popularised the character
+Peter Pan may also refer to:
 
 ## Run
 
@@ -34,8 +386,14 @@ sources:
 | Previewed from | — |
 | Closed | 1992-01-05 |
 | Performances | 48 |
-| Theatre | Minskoff Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Minskoff Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +404,8 @@ sources:
 | Captain Hook/Mr. Darling | J K Simmons |
 | Curly | Alon Williams |
 | Gentleman Starkey | Carl Packard |
-| Indian | Andy Ferrara, David Thomé |
+| Indian | David Thomé |
+| Indian | Andy Ferrara |
 | Jane | Cindy Robinson |
 | John Darling | David Burdick |
 | Liza | Anne McVey |
@@ -55,14 +414,21 @@ sources:
 | Nana | Bill Bateman |
 | Performer | Jim Alexander |
 | Peter Pan | Cathy Rigby |
-| Pirate | Barry Ramsey, Calvin Smith |
-| Pirate/Indian | Charlie Marcus, John Wilkerson, Joseph Savant |
+| Pirate | Calvin Smith |
+| Pirate | Barry Ramsey |
+| Pirate/Indian | Charlie Marcus |
+| Pirate/Indian | John Wilkerson |
+| Pirate/Indian | Joseph Savant |
 | Slightly | Christopher Ayres |
 | Tiger Lily | Michelle Schumacher |
 | Tootles | Julian Brightman |
 | Wendy (Grown Up) | Lauren Thompson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -112,6 +478,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Frank Hartenstein |
 | stage manager | Eric Insko |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -123,17 +493,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | neverland scenery designed by | Gary Leonard Bell |
 | theatre owner / operator | Minskoff Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 6 |
+| First report | 1991-12-01 |
+| Last report | 1992-01-05 |
+| Total gross | $2,312,140 |
+| Paid attendance | 56,457 |
+| Reported performances | 48 |
+| Average ticket | $40.95 |
+| Average capacity | 72.6% |
+| Best week | 1991-12-29 · $532,630 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Peter Pan](https://en.wikipedia.org/wiki/Peter_Pan) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

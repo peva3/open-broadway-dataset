@@ -1,25 +1,247 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317955"
 title: "Joseph"
 slug: "joseph-1930"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1930-02-12"
-closing_date: null
-preview_date: null
-performances: 13
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Liberty Theatre"
-  city: "New York"
-  id: "5250"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1930-02-12"
+  closing: null
+counts:
+  previews: null
+  performances: 13
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Liberty Theatre"
+      city: "New York"
+      start: "1930-02-12"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Deborah"
+      performer: "Ann Teeman"
+      person_id: "5442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neris"
+      performer: "Ara Gerald"
+      person_id: "6426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thetis"
+      performer: "Catherine Cooper"
+      person_id: "15347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ashtahoolum"
+      performer: "Curtis Jenkins"
+      person_id: "20137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pharaoh"
+      performer: "Douglass Dumbrille"
+      person_id: "25769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Potiphar"
+      performer: "Ferdinand Gottschalk"
+      person_id: "33665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Guard"
+      performer: "George Ertell"
+      person_id: "38684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph"
+      performer: "George Jessel"
+      person_id: "38940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Slave Dealer"
+      performer: "HH McCullum"
+      person_id: "42800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Old Slave"
+      performer: "Harold Hartsell"
+      person_id: "43303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Guard"
+      performer: "John J Cameron"
+      person_id: "57792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Jailer"
+      performer: "Julian Noa"
+      person_id: "61096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Prison Slave"
+      performer: "Lackaye Grant"
+      person_id: "64486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slave Girl"
+      performer: "Lois Hazzard"
+      person_id: "68332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pharaoh's Guard"
+      performer: "Michael Markham"
+      person_id: "78937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Jailer"
+      performer: "Robert Burton"
+      person_id: "93826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prison Superintendent"
+      performer: "Seldon Bennett"
+      person_id: "99219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jezra"
+      performer: "Sidney Murray"
+      person_id: "100138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King's Butler"
+      performer: "Ted Athey"
+      person_id: "103169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Guard"
+      performer: "Thomas Lewis"
+      person_id: "104607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King's Baker"
+      performer: "\"i\" Tom Post"
+      person_id: "105567"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "George S Kaufman"
+      person_id: "39348"
+  producers:
+    - role: "producer"
+      name: "John Golden"
+      person_id: "57569"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Joseph
@@ -34,8 +256,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 13 |
-| Theatre | Liberty Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Liberty Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,12 +285,21 @@ sources:
 | Pharaoh's Guard | Michael Markham |
 | Potiphar | Ferdinand Gottschalk |
 | Prison Superintendent | Seldon Bennett |
-| Second Guard | John J Cameron, Thomas Lewis |
+| Second Guard | Thomas Lewis |
+| Second Guard | John J Cameron |
 | Second Jailer | Robert Burton |
 | Slave Girl | Lois Hazzard |
 | Thetis | Catherine Cooper |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -70,11 +307,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | George S Kaufman |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | John Golden |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -82,19 +331,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Bertram Bloch |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

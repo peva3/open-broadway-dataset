@@ -1,25 +1,445 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320096"
 title: "Bomboola"
 slug: "bomboola-1929"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1929-06-26"
-closing_date: "1929-07-18"
-preview_date: null
-performances: 27
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1929-06-26"
+  closing: "1929-07-18"
+counts:
+  previews: null
+  performances: 27
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1929-06-26"
+      end: "1929-07-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Adelaide Marshall"
+      person_id: "921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alice Bowen"
+      person_id: "3163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Arthur Oliver"
+      person_id: "7213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myrtle Wyms, the Soubrette"
+      performer: "Billie Cortez"
+      person_id: "11358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. Quentin Creech, the star"
+      performer: "Billy Andrews"
+      person_id: "11448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Gin, \"The Chief Comedian\""
+      performer: "Brevard Burnett"
+      person_id: "12787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carmen Lopez"
+      person_id: "14629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Catherine Upshur"
+      person_id: "15474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles Banks"
+      person_id: "15945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ned"
+      performer: "Charles Lawrence"
+      person_id: "16627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Clara Howard"
+      person_id: "18493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred"
+      performer: "Claude Lawson"
+      person_id: "18791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Dusty\""
+      performer: "\"Dusty\" Clinton Fletcher"
+      person_id: "19150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna's Maid"
+      performer: "Cora Merano"
+      person_id: "19692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Derby Wilson"
+      person_id: "23109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dominick Mendez"
+      person_id: "23882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edna Scarez"
+      person_id: "27543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ernest Creanshaw"
+      person_id: "31475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ernestine McLain"
+      person_id: "31619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Estella Finley"
+      person_id: "31737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Fannie Cotton"
+      person_id: "33411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frank Davis"
+      person_id: "35359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ludlow Bassom"
+      performer: "George Randol"
+      person_id: "39292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Georgette Spelvin"
+      person_id: "39683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shelia Nesoit"
+      performer: "Hilda Perleno"
+      person_id: "47016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Frost"
+      performer: "Isabell Washington"
+      person_id: "48957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jenny Salmons"
+      person_id: "54671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Bragg"
+      person_id: "56952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sambo"
+      performer: "John Mason"
+      person_id: "58075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Josephine McLain"
+      person_id: "60229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kenneth Harris"
+      person_id: "63354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mabel Hopkins"
+      person_id: "71019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marion L Tyler"
+      person_id: "74114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rhodendra Frost"
+      performer: "Mercedes Gilbert"
+      person_id: "78207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lije Frost"
+      performer: "Monte Hawley"
+      person_id: "81737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeb"
+      performer: "Oliver Foster"
+      person_id: "85963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ollie Schoonmaker"
+      person_id: "86039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pearl Howell"
+      person_id: "88382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samson Frost"
+      performer: "Percy Winters"
+      person_id: "88903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Preacher"
+      performer: "Ray Giles"
+      person_id: "91517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Song Bird\""
+      performer: "Revella Hughes"
+      person_id: "92304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eb"
+      performer: "Robert Ecton"
+      person_id: "94041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ruth Krygar"
+      person_id: "97261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Thomas Schriner"
+      person_id: "104745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Timoney Gladstone"
+      person_id: "105027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Violet Fisher"
+      person_id: "107650"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Arthur Johnston"
+      person_id: "7101"
+    - department: "music"
+      role: "music arranger"
+      name: "Carl F Williams"
+      person_id: "14268"
+    - department: "music"
+      role: "lyricist"
+      name: "D Frank Marcus"
+      person_id: "20324"
+    - department: "direction"
+      role: "choreographer"
+      name: "Allie Ross"
+      person_id: "3849"
+    - department: "direction"
+      role: "director"
+      name: "Sam Rose"
+      person_id: "98182"
+    - department: "design"
+      role: "electrical effects designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "Theatrical Art Studios"
+      person_id: "104000"
+  producers:
+    - role: "producer"
+      name: "Irving Cooper"
+      person_id: "48733"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Bomboola
@@ -34,8 +454,14 @@ sources:
 | Previewed from | — |
 | Closed | 1929-07-18 |
 | Performances | 27 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +472,34 @@ sources:
 | Anna Frost | Isabell Washington |
 | Anna's Maid | Cora Merano |
 | Eb | Robert Ecton |
-| Ensemble | Adelaide Marshall, Alice Bowen, Arthur Oliver, Carmen Lopez, Catherine Upshur, Charles Banks, Clara Howard, Derby Wilson, Dominick Mendez, Edna Scarez, Ernest Creanshaw, Ernestine McLain, Estella Finley, Fannie Cotton, Frank Davis, Georgette Spelvin, Jenny Salmons, John Bragg, Josephine McLain, Kenneth Harris, Mabel Hopkins, Marion L Tyler, Ollie Schoonmaker, Pearl Howell, Ruth Krygar, Thomas Schriner, Timoney Gladstone, Violet Fisher |
+| Ensemble | Thomas Schriner |
+| Ensemble | Timoney Gladstone |
+| Ensemble | Violet Fisher |
+| Ensemble | Carmen Lopez |
+| Ensemble | Catherine Upshur |
+| Ensemble | Charles Banks |
+| Ensemble | Clara Howard |
+| Ensemble | Derby Wilson |
+| Ensemble | Dominick Mendez |
+| Ensemble | Edna Scarez |
+| Ensemble | Ernest Creanshaw |
+| Ensemble | Ernestine McLain |
+| Ensemble | Alice Bowen |
+| Ensemble | Estella Finley |
+| Ensemble | Fannie Cotton |
+| Ensemble | Frank Davis |
+| Ensemble | Georgette Spelvin |
+| Ensemble | Jenny Salmons |
+| Ensemble | John Bragg |
+| Ensemble | Josephine McLain |
+| Ensemble | Kenneth Harris |
+| Ensemble | Mabel Hopkins |
+| Ensemble | Arthur Oliver |
+| Ensemble | Marion L Tyler |
+| Ensemble | Ollie Schoonmaker |
+| Ensemble | Pearl Howell |
+| Ensemble | Adelaide Marshall |
+| Ensemble | Ruth Krygar |
 | Fred | Claude Lawson |
 | J. Quentin Creech, the star | Billy Andrews |
 | Jeb | Oliver Foster |
@@ -61,7 +514,11 @@ sources:
 | The Preacher | Ray Giles |
 | Tom Gin, "The Chief Comedian" | Brevard Burnett |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -91,18 +548,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Irving Cooper |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

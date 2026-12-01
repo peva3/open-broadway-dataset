@@ -1,30 +1,195 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321521"
 title: "And Things That Go Bump in the Night"
 slug: "and-things-that-go-bump-in-the-night-1965"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1965-04-26"
-closing_date: "1965-05-08"
-preview_date: null
-performances: 16
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1965-04-26"
+  closing: "1965-05-08"
+counts:
+  previews: null
+  performances: 16
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1965-04-26"
+      end: "1965-05-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Grandfa"
+      performer: "Bert Conway"
+      person_id: "9835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruby"
+      performer: "Carolyn Coates"
+      person_id: "14994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fa"
+      performer: "Clifton James"
+      person_id: "19130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruby"
+      performer: "Eileen Heckart"
+      person_id: "28759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandfa"
+      performer: "Ferdi Hoffman"
+      person_id: "33661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lakme"
+      performer: "Lois Unger"
+      person_id: "68386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarence"
+      performer: "Marco St John"
+      person_id: "72211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sigfrid"
+      performer: "Robert Drivas"
+      person_id: "94004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarence"
+      performer: "Scott Hylands"
+      person_id: "98994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lakme"
+      performer: "Susan Anspach"
+      person_id: "102023"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Michael Cacoyannis"
+      person_id: "78515"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "costume designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+  producers:
+    - role: "producer"
+      name: "Katzka Berne Productions"
+      person_id: "62801"
+  crew:
+    - role: "production stage manager"
+      name: "Ben Janney"
+      person_id: "9220"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "And Things That Go Bump in the Night"
+  url: "https://en.wikipedia.org/wiki/And_Things_That_Go_Bump_in_the_Night"
+  pageid: 42485250
+  match_score: 9
+  summary: "And Things That Go Bump in the Night is a play by Terrence McNally.  It premiered on February 4, 1964, at the Guthrie Theater in Minneapolis and ran on Broadway in 1965 for 16 performances. McNally was awarded a Rockefeller Foundation grant to write this play."
+  plot: "The play depicts a vaguely apocalyptic and futuristic family transformed by fear, living in their basement, and treating each other with suspicion, threats, and contempt. Family loyalty has been destroyed and everyone engages in dark and disturbing games. The mother Ruby, a faded opera diva, is egotistical and manipulative. Thirteen-year-old daughter Lakme engages in malicious sibling rivalry with her brother Sigfrid, charming but unfeeling. The father Fa spends most of his time sleeping in his chair ignoring the chaos around him.  Into this mix a friend named Clarence visits for the evening. Since Clarence is hopeful and idealistic, the family feels compelled to destroy him. Clarence fights a losing battle against the culture of fear surrounding him aided sometimes by crotchety Grandfa who remembers when the family was not ruled by fear."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # And Things That Go Bump in the Night
 
 *Original play · opened 26 April 1965 at the Royale Theatre, New York*
+
+## Summary
+
+And Things That Go Bump in the Night is a play by Terrence McNally.  It premiered on February 4, 1964, at the Guthrie Theater in Minneapolis and ran on Broadway in 1965 for 16 performances. McNally was awarded a Rockefeller Foundation grant to write this play.
 
 ## Run
 
@@ -34,21 +199,39 @@ sources:
 | Previewed from | — |
 | Closed | 1965-05-08 |
 | Performances | 16 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Clarence | Marco St John, Scott Hylands |
+| Clarence | Marco St John |
+| Clarence | Scott Hylands |
 | Fa | Clifton James |
-| Grandfa | Bert Conway, Ferdi Hoffman |
-| Lakme | Lois Unger, Susan Anspach |
-| Ruby | Carolyn Coates, Eileen Heckart |
+| Grandfa | Ferdi Hoffman |
+| Grandfa | Bert Conway |
+| Lakme | Susan Anspach |
+| Lakme | Lois Unger |
+| Ruby | Carolyn Coates |
+| Ruby | Eileen Heckart |
 | Sigfrid | Robert Drivas |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -77,23 +260,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Ben Janney |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Terrence McNally |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play depicts a vaguely apocalyptic and futuristic family transformed by fear, living in their basement, and treating each other with suspicion, threats, and contempt. Family loyalty has been destroyed and everyone engages in dark and disturbing games. The mother Ruby, a faded opera diva, is egotistical and manipulative. Thirteen-year-old daughter Lakme engages in malicious sibling rivalry with her brother Sigfrid, charming but unfeeling. The father Fa spends most of his time sleeping in his chair ignoring the chaos around him.  Into this mix a friend named Clarence visits for the evening. Since Clarence is hopeful and idealistic, the family feels compelled to destroy him. Clarence fights a losing battle against the culture of fear surrounding him aided sometimes by crotchety Grandfa who remembers when the family was not ruled by fear.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [And Things That Go Bump in the Night](https://en.wikipedia.org/wiki/And_Things_That_Go_Bump_in_the_Night) (CC BY-SA).

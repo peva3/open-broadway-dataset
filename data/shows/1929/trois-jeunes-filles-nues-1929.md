@@ -1,25 +1,294 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320088"
 title: "Trois Jeunes Filles Nues"
 slug: "trois-jeunes-filles-nues-1929"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1929-03-04"
-closing_date: "1929-04-06"
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Jolson's 59th Street Theatre"
-  city: "New York"
-  id: "7316"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1929-03-04"
+  closing: "1929-04-06"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Jolson's 59th Street Theatre"
+      city: "New York"
+      start: "1929-03-04"
+      end: "1929-04-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lulu"
+      performer: "Alice Penven"
+      person_id: "3424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patara"
+      performer: "Andre Fadeuilhe"
+      person_id: "4531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcel"
+      performer: "Gaston Garchery"
+      person_id: "37795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacques"
+      performer: "George Foix"
+      person_id: "38732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lilette"
+      performer: "Ginia Barty"
+      person_id: "40626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hegesippe"
+      performer: "Hans Servatius"
+      person_id: "43124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ducros"
+      performer: "Jane De Poumayrac"
+      person_id: "52533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Director"
+      performer: "Jose Daufy"
+      person_id: "59302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Opener"
+      performer: "Luce Lucior"
+      person_id: "69749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Lobster Woman"
+      performer: "Mado Thys"
+      person_id: "71494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tapsy"
+      performer: "Marion Gaillard"
+      person_id: "74056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Girl"
+      performer: "Henriette"
+      person_id: "81387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Gardener"
+      performer: "Darcy"
+      person_id: "82158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Author"
+      performer: "Decart"
+      person_id: "82165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Delivery Man"
+      performer: "Gardet"
+      person_id: "82236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Sailor"
+      performer: "Georges"
+      person_id: "82240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Sailor"
+      performer: "Henry"
+      person_id: "82289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Cresson"
+      performer: "Jose"
+      person_id: "82324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mailman"
+      performer: "Jules"
+      person_id: "82326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maurice"
+      performer: "Laurenzo"
+      person_id: "82361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Compere"
+      performer: "Luguet"
+      person_id: "82375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Commander"
+      performer: "Pazzi-Preval"
+      person_id: "82449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lotte"
+      performer: "Sonia Alny"
+      person_id: "100517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girls from the Folies Bergere"
+      performer: "The Terry Girls"
+      person_id: "103932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lola"
+      performer: "Yvette Herbaux"
+      person_id: "112378"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Albert Willemetz"
+      person_id: "2287"
+    - department: "music"
+      role: "musical director"
+      name: "J Clemande"
+      person_id: "49329"
+    - department: "music"
+      role: "composer"
+      name: "Raoul Moretti"
+      person_id: "91408"
+    - department: "direction"
+      role: "director"
+      name: "Pazzi-Preval"
+      person_id: "82449"
+    - department: "design"
+      role: "scenic designer"
+      name: "Emile Bertin"
+      person_id: "30604"
+    - department: "design"
+      role: "costume designer"
+      name: "Max Weldy"
+      person_id: "77436"
+  producers:
+    - role: "producer"
+      name: "J A Gauvin"
+      person_id: "49216"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Trois Jeunes Filles Nues
@@ -34,8 +303,14 @@ sources:
 | Previewed from | — |
 | Closed | 1929-04-06 |
 | Performances | 8 |
-| Theatre | Jolson's 59th Street Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Jolson's 59th Street Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -67,7 +342,11 @@ sources:
 | The Mailman | Jules |
 | The Opener | Luce Lucior |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -96,18 +375,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | J A Gauvin |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

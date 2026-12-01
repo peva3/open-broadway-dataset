@@ -1,30 +1,430 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323426"
 title: "Liliom"
 slug: "liliom-1940"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1940-03-25"
-closing_date: "1940-05-11"
-preview_date: null
-performances: 56
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "44th Street Theatre"
-  city: "New York"
-  id: "7488"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1940-03-25"
+  closing: "1940-05-11"
+counts:
+  previews: null
+  performances: 56
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "44th Street Theatre"
+      city: "New York"
+      start: "1940-03-25"
+      end: "1940-05-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Servant Girl"
+      performer: "Ann Holahan"
+      person_id: "5300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Muskat"
+      performer: "Ann Mason"
+      person_id: "5352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Magistrate"
+      performer: "Arnold Korff"
+      person_id: "6715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant Girl"
+      performer: "Beatrice Pearson"
+      person_id: "8861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liliom"
+      performer: "Meredith"
+      person_id: "13490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Doctor"
+      performer: "Chet Bree"
+      person_id: "17568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant, Townsperson, etc."
+      performer: "Constance Dowling"
+      person_id: "19547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Juggler"
+      performer: "Edwin George"
+      person_id: "28485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Eileen Murphy"
+      person_id: "28783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant Girl"
+      performer: "Elaine Perry"
+      person_id: "28916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant, Townsperson, etc."
+      performer: "Eleanor Prentiss"
+      person_id: "29136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ficzur"
+      performer: "Elia Kazan"
+      person_id: "29305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant Girl"
+      performer: "Evelyn Moser"
+      person_id: "32960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant, Townsperson, etc."
+      performer: "Florence Earle"
+      person_id: "34017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Policeman of the Beyond"
+      performer: "Francis De Sales"
+      person_id: "34986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Suburban Policeman"
+      performer: "Frank Vincent"
+      person_id: "36046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant, Townsperson, etc."
+      performer: "Gail Drexel"
+      person_id: "37515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Carpenter"
+      performer: "Gibbs Penrose"
+      person_id: "40418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant, Townsperson, etc."
+      performer: "Gigi Gilpin"
+      person_id: "40431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Haldor deBecker"
+      person_id: "42955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie"
+      performer: "Helen Shields"
+      person_id: "45594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Howard Freeman"
+      person_id: "47408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julie"
+      performer: "Ingrid Bergman"
+      person_id: "48296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant, Townsperson, etc."
+      performer: "James Russo"
+      person_id: "52109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant Girl"
+      performer: "Jane Amar"
+      person_id: "52457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise"
+      performer: "Joan Tetzel"
+      person_id: "56037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "John Cushman"
+      person_id: "57200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wolf Beifeld"
+      performer: "John Emery"
+      person_id: "57390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Linzman"
+      performer: "Joseph Kramm"
+      person_id: "59738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Policeman of the Beyond"
+      performer: "Joseph Macauley"
+      person_id: "59802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant, Townsperson, etc."
+      performer: "Joyce Haywood"
+      person_id: "60516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Hollunder"
+      performer: "Kenneth Bates"
+      person_id: "63283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Mounted Policeman"
+      performer: "Lee Berkman"
+      person_id: "65565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother Hollunder"
+      performer: "Margaret Wycherly"
+      person_id: "72729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Marilyn Jolie"
+      person_id: "73847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant, Townsperson, etc."
+      performer: "Mary Gildea"
+      person_id: "75806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant, Townsperson, etc."
+      performer: "Patricia Harris"
+      person_id: "87004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Peggy Romano"
+      person_id: "88675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Old Guard"
+      performer: "R Henry Handon"
+      person_id: "90680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Poorly Dressed Man"
+      performer: "Richard Mackay"
+      person_id: "92942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Strong Man"
+      performer: "Richard Vimtour"
+      person_id: "93222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant, Townsperson, etc."
+      performer: "Sonny Wright"
+      person_id: "100575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant, Townsperson, etc."
+      performer: "William Robertson"
+      person_id: "111400"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Deems Taylor"
+      person_id: "22783"
+    - department: "music"
+      role: "musical director"
+      name: "Max Weiser"
+      person_id: "77434"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Benno Schneider"
+      person_id: "9491"
+    - department: "direction"
+      role: "director (stage director)"
+      name: "Harry Howell"
+      person_id: "44065"
+    - department: "design"
+      role: "lighting designer"
+      name: "Nat Karson"
+      person_id: "83728"
+  producers:
+    - role: "producer"
+      name: "Vinton Freedley"
+      person_id: "107518"
+  crew:
+    - role: "stage manager"
+      name: "Henry Ephron"
+      person_id: "46109"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Liliom"
+  url: "https://en.wikipedia.org/wiki/Liliom"
+  pageid: 8299445
+  match_score: 4
+  summary: "Liliom is a 1909 play by the Hungarian playwright Ferenc Molnár. It was well known in its own right during the early to mid-20th century, but is best known today as the basis for the Rodgers and Hammerstein 1945 musical Carousel."
+  plot: "The play takes place partly in Budapest, Hungary, and partly in a waiting area just outside Heaven. The story concerns Liliom, a tough, cocky carousel barker who falls in love with Julie, a young woman who works as a maid. When both lose their jobs, Liliom begins mistreating Julie out of bitterness—even slapping her once—although he loves her. When she discovers she is pregnant, he is deliriously happy, but, unbeknownst to Julie, he agrees to participate with his friend Ficsur, a criminal, in a holdup to obtain money to provide for the child. Liliom is unwilling to leave Julie and return to his jealous former employer, the carousel owner Mrs. Muskat, and feels the robbery is his only way to obtain financial security. The holdup is a disaster, but Ficsur escapes, and Liliom kills himself to avoid capture. He is sent to a fiery place, presumably Purgatory. Sixteen years later, he is allowed to return to Earth for one day to do a good deed for his now teenage daughter, Louise, whom he has never met. If he succeeds, he will be allowed to enter Heaven. He fails in the attempt, and is presumably sent to Hell. The ending, though, focuses on Julie, who remembers Liliom fondly.\nA contrasting subplot involves Julie's friend, Marie, and Wolf Beifeld, a rather pompous hotel porter who marries Marie and finally becomes the wealthy owner of the hotel at which he once worked. The two eventually have seven children, who do not appear onstage. A carpenter is also in unrequited love with Julie, and, unlike Liliom, has a stable job."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Liliom
 
 *Revival play · opened 25 March 1940 at the 44th Street Theatre, New York*
+
+## Summary
+
+Liliom is a 1909 play by the Hungarian playwright Ferenc Molnár. It was well known in its own right during the early to mid-20th century, but is best known today as the basis for the Rodgers and Hammerstein 1945 musical Carousel.
 
 ## Run
 
@@ -34,14 +434,24 @@ sources:
 | Previewed from | — |
 | Closed | 1940-05-11 |
 | Performances | 56 |
-| Theatre | 44th Street Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | 44th Street Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Child | Eileen Murphy, Haldor deBecker, John Cushman, Marilyn Jolie, Peggy Romano |
+| Child | Eileen Murphy |
+| Child | Haldor deBecker |
+| Child | John Cushman |
+| Child | Marilyn Jolie |
+| Child | Peggy Romano |
 | Ficzur | Elia Kazan |
 | First Policeman of the Beyond | Joseph Macauley |
 | Julie | Ingrid Bergman |
@@ -51,11 +461,25 @@ sources:
 | Marie | Helen Shields |
 | Mother Hollunder | Margaret Wycherly |
 | Mrs. Muskat | Ann Mason |
-| Peasant, Townsperson, etc. | Constance Dowling, Eleanor Prentiss, Florence Earle, Gail Drexel, Gigi Gilpin, James Russo, Joyce Haywood, Mary Gildea, Patricia Harris, Sonny Wright, William Robertson |
+| Peasant, Townsperson, etc. | Sonny Wright |
+| Peasant, Townsperson, etc. | William Robertson |
+| Peasant, Townsperson, etc. | Constance Dowling |
+| Peasant, Townsperson, etc. | Eleanor Prentiss |
+| Peasant, Townsperson, etc. | Florence Earle |
+| Peasant, Townsperson, etc. | Gail Drexel |
+| Peasant, Townsperson, etc. | Gigi Gilpin |
+| Peasant, Townsperson, etc. | James Russo |
+| Peasant, Townsperson, etc. | Joyce Haywood |
+| Peasant, Townsperson, etc. | Mary Gildea |
+| Peasant, Townsperson, etc. | Patricia Harris |
 | Policeman | Howard Freeman |
 | Second Mounted Policeman | Lee Berkman |
 | Second Policeman of the Beyond | Francis De Sales |
-| Servant Girl | Ann Holahan, Beatrice Pearson, Elaine Perry, Evelyn Moser, Jane Amar |
+| Servant Girl | Elaine Perry |
+| Servant Girl | Evelyn Moser |
+| Servant Girl | Jane Amar |
+| Servant Girl | Ann Holahan |
+| Servant Girl | Beatrice Pearson |
 | Suburban Policeman | Frank Vincent |
 | The Carpenter | Gibbs Penrose |
 | The Doctor | Chet Bree |
@@ -67,7 +491,11 @@ sources:
 | Wolf Beifeld | John Emery |
 | Young Hollunder | Kenneth Bates |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -103,23 +531,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Henry Ephron |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Ferenc Molnár |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play takes place partly in Budapest, Hungary, and partly in a waiting area just outside Heaven. The story concerns Liliom, a tough, cocky carousel barker who falls in love with Julie, a young woman who works as a maid. When both lose their jobs, Liliom begins mistreating Julie out of bitterness—even slapping her once—although he loves her. When she discovers she is pregnant, he is deliriously happy, but, unbeknownst to Julie, he agrees to participate with his friend Ficsur, a criminal, in a holdup to obtain money to provide for the child. Liliom is unwilling to leave Julie and return to his jealous former employer, the carousel owner Mrs. Muskat, and feels the robbery is his only way to obtain financial security. The holdup is a disaster, but Ficsur escapes, and Liliom kills himself to avoid capture. He is sent to a fiery place, presumably Purgatory. Sixteen years later, he is allowed to return to Earth for one day to do a good deed for his now teenage daughter, Louise, whom he has never met. If he succeeds, he will be allowed to enter Heaven. He fails in the attempt, and is presumably sent to Hell. The ending, though, focuses on Julie, who remembers Liliom fondly.
+A contrasting subplot involves Julie's friend, Marie, and Wolf Beifeld, a rather pompous hotel porter who marries Marie and finally becomes the wealthy owner of the hotel at which he once worked. The two eventually have seven children, who do not appear onstage. A carpenter is also in unrequited love with Julie, and, unlike Liliom, has a stable job.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Liliom](https://en.wikipedia.org/wiki/Liliom) (CC BY-SA).

@@ -1,30 +1,385 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5506"
 title: "Lady in the Dark"
 slug: "lady-in-the-dark-1941"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1941-09-02"
-closing_date: "1942-05-30"
-preview_date: null
-performances: 305
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Alvin Theatre"
-  city: "New York"
-  id: "6905"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1941-09-02"
+  closing: "1942-05-30"
+counts:
+  previews: null
+  performances: 305
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1941-09-02"
+      end: "1942-05-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Alberta Rasch Group Dancer"
+      performer: "Andre Charise"
+      person_id: "4524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Anne Bracken"
+      person_id: "5778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alberta Rasch Group Dancer"
+      performer: "Audrey Costello"
+      person_id: "7605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alberta Rasch Group Dancer"
+      performer: "Beth Nichols"
+      person_id: "10329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Carol Deis"
+      person_id: "14703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Catherine Conrad"
+      person_id: "15345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Butler"
+      performer: "Dan Harden"
+      person_id: "20657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Brooks"
+      performer: "Donald Randolph"
+      person_id: "24356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Foster"
+      performer: "Evelyn Wyckoff"
+      person_id: "33045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alberta Rasch Group Dancer"
+      performer: "Fred Hearn"
+      person_id: "36440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Gedda Petry"
+      person_id: "37866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alberta Rasch Group Dancer"
+      performer: "George Bockman"
+      person_id: "38395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "George Ward"
+      person_id: "39586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liza Elliott"
+      performer: "Gertrude Lawrence"
+      person_id: "40282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liza's Father"
+      performer: "H Robert Edwards"
+      person_id: "42706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Jacqueline MacMillan"
+      person_id: "50970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jean Cumming"
+      person_id: "53498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Bowers"
+      performer: "Jeanne Shelby"
+      person_id: "54031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alberta Rasch Group Dancer"
+      performer: "June MacLaren"
+      person_id: "61460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "June Rutherford"
+      person_id: "61500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Kenneth Casey"
+      person_id: "63309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Len Frank"
+      person_id: "65924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Lois Volkman"
+      person_id: "68388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie Grant"
+      performer: "Margaret Dale"
+      person_id: "72361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcia"
+      performer: "Margaret Westberg"
+      person_id: "72715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alison Du Bois"
+      performer: "Natalie Schafer"
+      person_id: "83850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alberta Rasch Group Dancer"
+      performer: "Patricia Deering"
+      person_id: "86964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Sally Ferguson"
+      person_id: "97917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen"
+      performer: "Virginia Peine"
+      person_id: "107991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alberta Rasch Group Dancer"
+      performer: "Wana Wenerholm"
+      person_id: "109386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Ward Tallmon"
+      person_id: "109443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "William Marel"
+      person_id: "111123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "William Welch"
+      person_id: "111693"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "orchestrator"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "musical director"
+      name: "Maurice Abravanel"
+      person_id: "77094"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Agnes Roy"
+      person_id: "1375"
+    - department: "direction"
+      role: "choreographer"
+      name: "Albertina Rasch"
+      person_id: "2325"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "design"
+      role: "scenic designer"
+      name: "Harry Horner"
+      person_id: "44060"
+    - department: "design"
+      role: "costume designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+  producers:
+    - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+  crew:
+    - role: "stage manager"
+      name: "Bernard Hart"
+      person_id: "9612"
+    - role: "general stage manager"
+      name: "John Kennedy"
+      person_id: "57874"
+    - role: "assistant stage manager"
+      name: "Ward Tallmon"
+      person_id: "109443"
+  orchestra:
+    - instrument: "assistant to mr. horner"
+      performer: "Lester Polakov"
+      person_id: "66863"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Lady in the Dark"
+  url: "https://en.wikipedia.org/wiki/Lady_in_the_Dark"
+  pageid: 1154954
+  match_score: 9
+  summary: "Lady in the Dark is a musical with music by Kurt Weill, lyrics by Ira Gershwin and book and direction by Moss Hart. It was produced by Sam Harris. The protagonist, Liza Elliott, is the unhappy editor of a fashion magazine who is undergoing psychoanalysis. The musical ran on Broadway in 1941, and in the United Kingdom in 1981. A film version was released in 1944, and a live television special followed in 1954."
+  plot: "Liza Elliott finds herself constantly plagued by indecision in her professional and personal life. She is courted by two men, the already-married publisher Kendall Nesbitt who is trying to divorce his wife for Liza, and the film star Randy Curtis, and cannot decide whom to choose. When she begins seeing a psychologist, she delves into her dreams and memories of her unhappy childhood, and is haunted by the melody of a song she cannot recall. In one dream, she believes she is being put on trial for her indecision in a circus setting, with her marketing manager Charley Johnson acting as prosecutor, Kendall as chief witness, and Randy as her defense attorney, in which she defends her refusal to make up her mind (\"The Saga of Jenny\"). She eventually comes to realize that the root of her trauma is having been repeatedly rejected in her youth due to her plain appearance; as she makes this breakthrough, she remembers the mysterious song (\"My Ship\"). She realizes that Kendall and Randy both relate to her only on a superficial level, and finds true partnership with Charley, who sees her as an equal."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Lady in the Dark
 
 *Original musical · opened 02 September 1941 at the Alvin Theatre, New York*
+
+## Summary
+
+Lady in the Dark is a musical with music by Kurt Weill, lyrics by Ira Gershwin and book and direction by Moss Hart. It was produced by Sam Harris. The protagonist, Liza Elliott, is the unhappy editor of a fashion magazine who is undergoing psychoanalysis. The musical ran on Broadway in 1941, and in the United Kingdom in 1981. A film version was released in 1944, and a live television special followed in 1954.
 
 ## Run
 
@@ -34,17 +389,36 @@ sources:
 | Previewed from | — |
 | Closed | 1942-05-30 |
 | Performances | 305 |
-| Theatre | Alvin Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Alberta Rasch Group Dancer | Andre Charise, Audrey Costello, Beth Nichols, Fred Hearn, George Bockman, June MacLaren, Patricia Deering, Wana Wenerholm |
+| Alberta Rasch Group Dancer | Beth Nichols |
+| Alberta Rasch Group Dancer | Wana Wenerholm |
+| Alberta Rasch Group Dancer | Fred Hearn |
+| Alberta Rasch Group Dancer | George Bockman |
+| Alberta Rasch Group Dancer | Andre Charise |
+| Alberta Rasch Group Dancer | June MacLaren |
+| Alberta Rasch Group Dancer | Audrey Costello |
+| Alberta Rasch Group Dancer | Patricia Deering |
 | Alison Du Bois | Natalie Schafer |
 | Ben Butler | Dan Harden |
-| Child | Anne Bracken, George Ward, Jacqueline MacMillan, Kenneth Casey, Lois Volkman, Sally Ferguson, William Welch |
+| Child | William Welch |
+| Child | George Ward |
+| Child | Jacqueline MacMillan |
+| Child | Anne Bracken |
+| Child | Kenneth Casey |
+| Child | Lois Volkman |
+| Child | Sally Ferguson |
 | Dr. Brooks | Donald Randolph |
 | Helen | Virginia Peine |
 | Joe | Ward Tallmon |
@@ -54,9 +428,19 @@ sources:
 | Marcia | Margaret Westberg |
 | Miss Bowers | Jeanne Shelby |
 | Miss Foster | Evelyn Wyckoff |
-| Singer | Carol Deis, Catherine Conrad, Gedda Petry, Jean Cumming, June Rutherford, Len Frank, William Marel |
+| Singer | William Marel |
+| Singer | Carol Deis |
+| Singer | Catherine Conrad |
+| Singer | Gedda Petry |
+| Singer | Jean Cumming |
+| Singer | June Rutherford |
+| Singer | Len Frank |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -113,16 +497,33 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | bookwriter | Moss Hart |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Liza Elliott finds herself constantly plagued by indecision in her professional and personal life. She is courted by two men, the already-married publisher Kendall Nesbitt who is trying to divorce his wife for Liza, and the film star Randy Curtis, and cannot decide whom to choose. When she begins seeing a psychologist, she delves into her dreams and memories of her unhappy childhood, and is haunted by the melody of a song she cannot recall. In one dream, she believes she is being put on trial for her indecision in a circus setting, with her marketing manager Charley Johnson acting as prosecutor, Kendall as chief witness, and Randy as her defense attorney, in which she defends her refusal to make up her mind ("The Saga of Jenny"). She eventually comes to realize that the root of her trauma is having been repeatedly rejected in her youth due to her plain appearance; as she makes this breakthrough, she remembers the mysterious song ("My Ship"). She realizes that Kendall and Randy both relate to her only on a superficial level, and finds true partnership with Charley, who sees her as an equal.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Lady in the Dark](https://en.wikipedia.org/wiki/Lady_in_the_Dark) (CC BY-SA).

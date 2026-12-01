@@ -1,30 +1,224 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315147"
 title: "Nine Till Six"
 slug: "nine-till-six-1930"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1930-09-27"
-closing_date: null
-preview_date: null
-performances: 25
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ritz Theatre"
-  city: "New York"
-  id: "7057"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1930-09-27"
+  closing: null
+counts:
+  previews: null
+  performances: 25
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ritz Theatre"
+      city: "New York"
+      start: "1930-09-27"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Bridget Penarth"
+      performer: "Ann MacGregor"
+      person_id: "5347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Violet"
+      performer: "Audrey Cameron"
+      person_id: "7601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Pembroke"
+      performer: "Auriol Lee"
+      person_id: "7767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carry"
+      performer: "Edith Harcourt"
+      person_id: "27084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "M'selle"
+      performer: "Eliz Gergely"
+      person_id: "29466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Abbot"
+      performer: "Elwyn Harvey"
+      person_id: "30511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Avonlaye"
+      performer: "Estelle Thebaud"
+      person_id: "31816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Roberts"
+      performer: "Gwendolyn Hammond"
+      person_id: "42438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judy"
+      performer: "Jeanne Stuart"
+      person_id: "54037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daisy"
+      performer: "Merle Tottenham"
+      person_id: "78274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freda"
+      performer: "Norah Balfour"
+      person_id: "85227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen"
+      performer: "Petra Charpentier"
+      person_id: "89501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gracie Abbot"
+      performer: "Prunella Page"
+      person_id: "90470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gwladys"
+      performer: "Sybil Davidson"
+      person_id: "102464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clare Pembroke"
+      performer: "Viola Lyel"
+      person_id: "107582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beatrice"
+      performer: "Wyn Clare"
+      person_id: "112156"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Auriol Lee"
+      person_id: "7767"
+  producers:
+    - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Nine till Six"
+  url: "https://en.wikipedia.org/wiki/Nine_till_Six"
+  pageid: 28763809
+  match_score: 6
+  summary: "Nine till Six is a 1932 British drama film directed by Basil Dean and starring Louise Hampton, Elizabeth Allan and Florence Desmond. It was written by John Paddy Carstairs, Beverley Nichols and Alma Reville based on the 1930 play of the same title by Aimée Stuart and Philip Stuart. Produced by Basil Dean's Associated Talking Pictures as a quota quickie, it was the first film made at Ealing Studios after the facility had been converted to sound."
+  plot: "Two women of different social backgrounds work together in a dressmaker's."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Nine Till Six
 
 *Original play · opened 27 September 1930 at the Ritz Theatre, New York*
+
+## Summary
+
+Nine till Six is a 1932 British drama film directed by Basil Dean and starring Louise Hampton, Elizabeth Allan and Florence Desmond. It was written by John Paddy Carstairs, Beverley Nichols and Alma Reville based on the 1930 play of the same title by Aimée Stuart and Philip Stuart. Produced by Basil Dean's Associated Talking Pictures as a quota quickie, it was the first film made at Ealing Studios after the facility had been converted to sound.
 
 ## Run
 
@@ -34,8 +228,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 25 |
-| Theatre | Ritz Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ritz Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -58,7 +258,15 @@ sources:
 | Mrs. Pembroke | Auriol Lee |
 | Violet | Audrey Cameron |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -66,11 +274,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Auriol Lee |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Lee Shubert |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -78,19 +298,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Aimee Stuart |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Two women of different social backgrounds work together in a dressmaker's.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Nine till Six](https://en.wikipedia.org/wiki/Nine_till_Six) (CC BY-SA).

@@ -1,30 +1,218 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321686"
 title: "All Over"
 slug: "all-over-1971"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1971-03-28"
-closing_date: "1971-05-01"
-preview_date: null
-performances: 40
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1971-03-28"
+  closing: "1971-05-01"
+counts:
+  previews: null
+  performances: 40
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1971-03-28"
+      end: "1971-05-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Newspaperman"
+      performer: "Allen Williams"
+      person_id: "3831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Nurse"
+      performer: "Betty Field"
+      person_id: "10582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Wife"
+      performer: "Carolyn Coates"
+      person_id: "14994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newspaperman"
+      performer: "Charles Kindl"
+      person_id: "16567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mistress"
+      performer: "Colleen Dewhurst"
+      person_id: "19352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mistress"
+      performer: "Frances Sternhagen"
+      person_id: "34832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Te Best Friend"
+      performer: "George Voskovec"
+      person_id: "39529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Son"
+      performer: "James Ray"
+      person_id: "52071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Wife"
+      performer: "Jessica Tandy"
+      person_id: "55206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newspaperman"
+      performer: "John Gerstad"
+      person_id: "57545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Daughter"
+      performer: "Madeleine Sherwood"
+      person_id: "71277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Doctor"
+      performer: "Neil Fitzgerald"
+      person_id: "84121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Doctor"
+      performer: "Wyman Pendleton"
+      person_id: "112153"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "John Gielgud"
+      person_id: "57551"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "scenic designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "assistant to the producer"
+      name: "Jack Custer"
+      person_id: "50173"
+  crew:
+    - role: "production stage manager"
+      name: "Bruce A Hoover"
+      person_id: "13111"
+    - role: "stage manager"
+      name: "Charles Kindl"
+      person_id: "16567"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "All Over"
+  url: "https://en.wikipedia.org/wiki/All_Over"
+  pageid: 28961505
+  match_score: 4
+  summary: "All Over is a two-act play written in 1970 by Edward Albee. He had originally developed it in 1967 as a short play entitled Death, the second half of a projected double bill with another play called Life (which later became Seascape)."
+  plot: "A wife and mistress are waiting for the death of the man they both love. Their great love is a man who is wealthy and famous. The wife and mistress form an alliance in a ritual of the death watch."
+  awards_text: "Tony Award, Best Actress in a Play\nColleen Dewhurst (nominee)\nDrama Desk Award, Outstanding Performance\nColleen Dewhurst (winner)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # All Over
 
 *Original play · opened 28 March 1971 at the Martin Beck Theatre, New York*
+
+## Summary
+
+All Over is a two-act play written in 1970 by Edward Albee. He had originally developed it in 1967 as a short play entitled Death, the second half of a projected double bill with another play called Life (which later became Seascape).
 
 ## Run
 
@@ -34,23 +222,42 @@ sources:
 | Previewed from | — |
 | Closed | 1971-05-01 |
 | Performances | 40 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Newspaperman | Allen Williams, Charles Kindl, John Gerstad |
+| Newspaperman | Charles Kindl |
+| Newspaperman | Allen Williams |
+| Newspaperman | John Gerstad |
 | Te Best Friend | George Voskovec |
 | The Daughter | Madeleine Sherwood |
-| The Doctor | Neil Fitzgerald, Wyman Pendleton |
-| The Mistress | Colleen Dewhurst, Frances Sternhagen |
+| The Doctor | Wyman Pendleton |
+| The Doctor | Neil Fitzgerald |
+| The Mistress | Colleen Dewhurst |
+| The Mistress | Frances Sternhagen |
 | The Nurse | Betty Field |
 | The Son | James Ray |
-| The Wife | Carolyn Coates, Jessica Tandy |
+| The Wife | Carolyn Coates |
+| The Wife | Jessica Tandy |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -82,23 +289,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Bruce A Hoover |
 | stage manager | Charles Kindl |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | production assistant | Drew Kalter |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A wife and mistress are waiting for the death of the man they both love. Their great love is a man who is wealthy and famous. The wife and mistress form an alliance in a ritual of the death watch.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [All Over](https://en.wikipedia.org/wiki/All_Over) (CC BY-SA).

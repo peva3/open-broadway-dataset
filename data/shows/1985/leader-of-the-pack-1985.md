@@ -1,30 +1,344 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2907"
 title: "Leader of the Pack"
 slug: "leader-of-the-pack-1985"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1985-04-08"
-closing_date: "1985-07-21"
-preview_date: null
-performances: 120
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Ambassador Theatre"
-  city: "New York"
-  id: "6987"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1985-04-08"
+  closing: "1985-07-21"
+counts:
+  previews: null
+  performances: 120
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "1985-04-08"
+      end: "1985-07-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Annie Golden"
+      person_id: "6040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shelley"
+      performer: "Barbara Yeager"
+      person_id: "8429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Christopher Gregory"
+      person_id: "18083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Danny Herman"
+      person_id: "21174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Darlene Love"
+      person_id: "21297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dennis Bailey"
+      person_id: "22998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dinah Manoff"
+      person_id: "23598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellie Greenwich (1980's)"
+      performer: "Ellie Greenwich"
+      person_id: "30036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gina"
+      performer: "Gina Taylor"
+      person_id: "40605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jodi Moccia"
+      person_id: "56192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joey Sheck"
+      person_id: "56670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Keith McDaniel"
+      person_id: "63001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kevyn Morrow"
+      person_id: "63734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lisa Grant"
+      person_id: "67988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lon Hoyt"
+      person_id: "68464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeff Barry"
+      performer: "Patrick Cassidy"
+      person_id: "87156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lounge Singer"
+      performer: "Pattie Darcy"
+      person_id: "87373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "D.J. Voice"
+      performer: "Peter Neptune"
+      person_id: "89353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Couple - Woman"
+      performer: "Shirley Black Brown"
+      person_id: "99890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosie"
+      performer: "Zora Rasmussen"
+      person_id: "112637"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "associate conductor"
+      name: "Daryl Waters"
+      person_id: "21371"
+    - department: "music"
+      role: "conductor"
+      name: "Jimmy Vivino"
+      person_id: "55716"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Marc Shaiman"
+      person_id: "72057"
+    - department: "music"
+      role: "composer/lyricist"
+      name: "Phil Spector"
+      person_id: "89629"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Timothy Graphenreed"
+      person_id: "105058"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Geneva Burke"
+      person_id: "38066"
+    - department: "direction"
+      role: "director"
+      name: "Michael Peters"
+      person_id: "79062"
+    - department: "design"
+      role: "sound designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "special effects designer"
+      name: "Chic Silber"
+      person_id: "17592"
+    - department: "design"
+      role: "lighting designer"
+      name: "Pamela Cooper"
+      person_id: "86623"
+    - department: "design"
+      role: "hair designer"
+      name: "Phyllis Della"
+      person_id: "90032"
+    - department: "design"
+      role: "costume designer"
+      name: "Robert De Mora"
+      person_id: "93968"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tony Walton"
+      person_id: "105987"
+  producers:
+    - role: "producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+  crew:
+    - role: "assistant stage manager"
+      name: "Christopher Gregory"
+      person_id: "18083"
+    - role: "stage manager"
+      name: "Kenneth Hanson"
+      person_id: "63352"
+    - role: "production stage manager"
+      name: "William Dodds"
+      person_id: "110504"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1985-06-09"
+  last_week: "1985-07-21"
+  weeks: 7
+  total_gross: 768389
+  total_attendance: 33860
+  total_performances: 56
+  average_ticket: 22.69
+  average_capacity_pct: 55.8
+  best_week: "1985-06-16"
+  best_week_gross: 123752
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1985-06-09"
+      gross: 122005
+      attendance: 5210
+      capacity_pct: 60.13
+      performances: 8
+    - week: "1985-06-16"
+      gross: 123752
+      attendance: 4996
+      capacity_pct: 57.66
+      performances: 8
+    - week: "1985-06-23"
+      gross: 122722
+      attendance: 5090
+      capacity_pct: 58.75
+      performances: 8
+    - week: "1985-06-30"
+      gross: 115667
+      attendance: 4594
+      capacity_pct: 53.02
+      performances: 8
+    - week: "1985-07-07"
+      gross: 81304
+      attendance: 4123
+      capacity_pct: 47.59
+      performances: 8
+    - week: "1985-07-14"
+      gross: 94973
+      attendance: 4851
+      capacity_pct: 55.99
+      performances: 8
+    - week: "1985-07-21"
+      gross: 107966
+      attendance: 4996
+      capacity_pct: 57.66
+      performances: 8
+wikipedia:
+  title: "Leader of the Pack (musical)"
+  url: "https://en.wikipedia.org/wiki/Leader_of_the_Pack_%28musical%29"
+  pageid: 9429641
+  match_score: 13
+  summary: "Leader of the Pack is a 1984 American jukebox musical based on the life and music of singer/songwriter Ellie Greenwich. The musical tells the story of Greenwich's career and personal life from the 1950s to the 1980s, using songs written or co-written by Greenwich, along with Jeff Barry, Phil Spector, George \"Shadow\" Morton, Jeff Kent, and Ellen Foley. The musical was based on an original concept by Melanie Mintz, and the book (referred to as the \"liner notes\") was written by Anne Beatts, with additional material by Jack Heifner.\nThe musical had a brief off-Broadway run in 1984, followed by a 120-performance Broadway run in 1985. The Broadway production had a lengthy preview period, during which the musical was retooled and much of the spoken dialogue was cut, turning Leader of the Pack into more of a revue. In both productions, the young Ellie was played by Dinah Manoff, while Greenwich herself appeared as the older Ellie. Annie Golden and Darlene Love, both of them Greenwich's real-life friends and collaborators, also appeared as themselves; Love was the original 1960s recording artist of some of the songs heard in the musical."
+  plot: "Darlene Love, serving as a narrator, welcomes us to the 1980s and the still-present popularity of songs from the 1960s (\"Be My Baby\"). Darlene then takes us back to a simpler time, the 1960s, and the music of that period as well (\"Wait 'til My Bobby Gets Home\"). Enter Ellie Greenwich, a teenage girl living in Levittown, New York. She dreams of her own musical success, but is sidelined by her mother who wishes for her to pursue a degree in education. (\"A…My Name Is Ellie\"). In Ellie's spare time, she formed a trio with her two best friends, Shelley and Mickey, called the Jivettes. The Jivettes are given a chance to record a single at the Brill Building, which they believe could be their big break. (\"Jivette Boogie Beat\") Fast forward a few years later where Ellie, now finished with school, attempts to get job writing at the Brill Building. There she meets a fellow writer, Jeff Barry, and Gus Sharkey, a music producer (in the vein of Phil Spector). Despite skepticism from Gus, Ellie writes and records her first hit single. (\"Why Do Lovers Break Each Other's Hearts?\") At an office party celebrating her hit single, Ellie and Jeff meet again and begin flirting with each other. (\"Today I Met The Boy I'm Gonna Marry\") The office party culminates into a huge dance party, with each side singing about the opposite sex (\"I Wanna Love Him So Bad/Do Wah Diddy\"). Ellie and her friends reflect on Ellie's first date with Jeff and what their future holds. (\"And Then He Kissed Me\") On their second date, Ellie believes her and Jeff are going all the way, but Jeff's intention was only to co-write music with her. (\"Hanky Panky\") Jeff and Ellie get engaged despite objections, (\"Not Too Young To Get Married\") and they elope a few months later. (\"Chapel Of Love\").\nJeff and Ellie are now romantically involved as well as professionally, and they are an unstoppable team of songwriters. They continue to crank out hit songs for Darlene Love, The Crystals, The Shangri-Las, and Connie Francis, with much success. (\"Songwriting Medley\") and produce a new song for The Ronettes that nets the pair much acclaim. (\"Baby, I Love You\"). Jeff and Ellie are enjoying their newfound fame and wealth, but things begin to take a rocky turn when Jeff begins to venture off and working solo and not with Ellie, and tensions rise between the two. (\"Leader Of The Pack\")\n\nJeff and Ellie are in the midst of receiving numerous awards for their work, but it has become obvious their marriage is on the rocks. Jeff wishes to settle down while they are at the top and start a family, while Ellie wishes to continue working. This culminates into Jeff breaking off the marriage since he and Ellie want different things. (\"Look Of Love\") Ellie, still in love with Jeff and heartbroken over the separation, refuses to let anybody know that the marriage dissolved. (\"Christmas (Baby, Please Come Home)\"). A few years have passed and Ellie is still writing music. She happens upon Jeff in the Brill Building one day when he arrives from Los Angeles on business. Ellie candidly admits how she misses him and wants to reconcile. However, Jeff is already engaged and settled in Los Angeles, much to Ellie’s shock. (\"I Can Hear Music\") Not being able to cope with her personal tragedies, Ellie spirals into a nervous breakdown. (\"Rock Of Rages\")\nAfter a brief flash-forward into the 1980s, we see a renewed adult Ellie Greenwich who is in control of her life. (\"Keep It Confidential\") As she teaches a master class, she reflects back on some of her most famous work. (\"Da Doo Ron Ron\") However, she is also reminded of her former life and husband when telling about another one of her works. (\"What A Guy\")  Ellie realizes that she and Jeff's issues are a thing of the past and that her life is more successful than ever before. (\"Maybe I Know\") Ellie reunites with her equally successful friends, Darlene Love and Annie Golden, and gives Darlene a chance to sing a song that was originally hers, but reassigned to Tina …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Leader of the Pack
 
 *Original musical · opened 08 April 1985 at the Ambassador Theatre, New York*
+
+## Summary
+
+Leader of the Pack is a 1984 American jukebox musical based on the life and music of singer/songwriter Ellie Greenwich. The musical tells the story of Greenwich's career and personal life from the 1950s to the 1980s, using songs written or co-written by Greenwich, along with Jeff Barry, Phil Spector, George "Shadow" Morton, Jeff Kent, and Ellen Foley. The musical was based on an original concept by Melanie Mintz, and the book (referred to as the "liner notes") was written by Anne Beatts, with additional material by Jack Heifner.
+The musical had a brief off-Broadway run in 1984, followed by a 120-performance Broadway run in 1985. The Broadway production had a lengthy preview period, during which the musical was retooled and much of the spoken dialogue was cut, turning Leader of the Pack into more of a revue. In both productions, the young Ellie was played by Dinah Manoff, while Greenwich herself appeared as the older Ellie. Annie Golden and Darlene Love, both of them Greenwich's real-life friends and collaborators, also appeared as themselves; Love was the original 1960s recording artist of some of the songs heard in the musical.
 
 ## Run
 
@@ -34,8 +348,14 @@ sources:
 | Previewed from | — |
 | Closed | 1985-07-21 |
 | Performances | 120 |
-| Theatre | Ambassador Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,15 +364,29 @@ sources:
 | D.J. Voice | Peter Neptune |
 | Dance Couple - Woman | Shirley Black Brown |
 | Ellie Greenwich (1980's) | Ellie Greenwich |
-| Ensemble | Christopher Gregory, Danny Herman, Jodi Moccia, Joey Sheck, Keith McDaniel, Kevyn Morrow, Lisa Grant, Lon Hoyt |
+| Ensemble | Christopher Gregory |
+| Ensemble | Danny Herman |
+| Ensemble | Jodi Moccia |
+| Ensemble | Joey Sheck |
+| Ensemble | Keith McDaniel |
+| Ensemble | Kevyn Morrow |
+| Ensemble | Lisa Grant |
+| Ensemble | Lon Hoyt |
 | Gina | Gina Taylor |
 | Jeff Barry | Patrick Cassidy |
 | Lounge Singer | Pattie Darcy |
-| Performer | Annie Golden, Darlene Love, Dennis Bailey, Dinah Manoff |
+| Performer | Darlene Love |
+| Performer | Dennis Bailey |
+| Performer | Dinah Manoff |
+| Performer | Annie Golden |
 | Rosie | Zora Rasmussen |
 | Shelley | Barbara Yeager |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -102,6 +436,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | William Dodds |
 | stage manager | Kenneth Hanson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -114,17 +452,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 1985-06-09 |
+| Last report | 1985-07-21 |
+| Total gross | $768,389 |
+| Paid attendance | 33,860 |
+| Reported performances | 56 |
+| Average ticket | $22.69 |
+| Average capacity | 55.8% |
+| Best week | 1985-06-16 · $123,752 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Darlene Love, serving as a narrator, welcomes us to the 1980s and the still-present popularity of songs from the 1960s ("Be My Baby"). Darlene then takes us back to a simpler time, the 1960s, and the music of that period as well ("Wait 'til My Bobby Gets Home"). Enter Ellie Greenwich, a teenage girl living in Levittown, New York. She dreams of her own musical success, but is sidelined by her mother who wishes for her to pursue a degree in education. ("A…My Name Is Ellie"). In Ellie's spare time, she formed a trio with her two best friends, Shelley and Mickey, called the Jivettes. The Jivettes are given a chance to record a single at the Brill Building, which they believe could be their big break. ("Jivette Boogie Beat") Fast forward a few years later where Ellie, now finished with school, attempts to get job writing at the Brill Building. There she meets a fellow writer, Jeff Barry, and Gus Sharkey, a music producer (in the vein of Phil Spector). Despite skepticism from Gus, Ellie writes and records her first hit single. ("Why Do Lovers Break Each Other's Hearts?") At an office party celebrating her hit single, Ellie and Jeff meet again and begin flirting with each other. ("Today I Met The Boy I'm Gonna Marry") The office party culminates into a huge dance party, with each side singing about the opposite sex ("I Wanna Love Him So Bad/Do Wah Diddy"). Ellie and her friends reflect on Ellie's first date with Jeff and what their future holds. ("And Then He Kissed Me") On their second date, Ellie believes her and Jeff are going all the way, but Jeff's intention was only to co-write music with her. ("Hanky Panky") Jeff and Ellie get engaged despite objections, ("Not Too Young To Get Married") and they elope a few months later. ("Chapel Of Love").
+Jeff and Ellie are now romantically involved as well as professionally, and they are an unstoppable team of songwriters. They continue to crank out hit songs for Darlene Love, The Crystals, The Shangri-Las, and Connie Francis, with much success. ("Songwriting Medley") and produce a new song for The Ronettes that nets the pair much acclaim. ("Baby, I Love You"). Jeff and Ellie are enjoying their newfound fame and wealth, but things begin to take a rocky turn when Jeff begins to venture off and working solo and not with Ellie, and tensions rise between the two. ("Leader Of The Pack")
+
+Jeff and Ellie are in the midst of receiving numerous awards for their work, but it has become obvious their marriage is on the rocks. Jeff wishes to settle down while they are at the top and start a family, while Ellie wishes to continue working. This culminates into Jeff breaking off the marriage since he and Ellie want different things. ("Look Of Love") Ellie, still in love with Jeff and heartbroken over the separation, refuses to let anybody know that the marriage dissolved. ("Christmas (Baby, Please Come Home)"). A few years have passed and Ellie is still writing music. She happens upon Jeff in the Brill Building one day when he arrives from Los Angeles on business. Ellie candidly admits how she misses him and wants to reconcile. However, Jeff is already engaged and settled in Los Angeles, much to Ellie’s shock. ("I Can Hear Music") Not being able to cope with her personal tragedies, Ellie spirals into a nervous breakdown. ("Rock Of Rages")
+After a brief flash-forward into the 1980s, we see a renewed adult Ellie Greenwich who is in control of her life. ("Keep It Confidential") As she teaches a master class, she reflects back on some of her most famous work. ("Da Doo Ron Ron") However, she is also reminded of her former life and husband when telling about another one of her works. ("What A Guy")  Ellie realizes that she and Jeff's issues are a thing of the past and that her life is more successful than ever before. ("Maybe I Know") Ellie reunites with her equally successful friends, Darlene Love and Annie Golden, and gives Darlene a chance to sing a song that was originally hers, but reassigned to Tina …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Leader of the Pack (musical)](https://en.wikipedia.org/wiki/Leader_of_the_Pack_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

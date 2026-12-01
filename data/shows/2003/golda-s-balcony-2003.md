@@ -1,30 +1,502 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11472"
 title: "Golda's Balcony"
 slug: "golda-s-balcony-2003"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2003-10-15"
-closing_date: "2005-01-02"
-preview_date: null
-performances: 493
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hayes Theatre"
-  city: "New York"
-  id: "5236"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2003-10-15"
+  closing: "2005-01-02"
+counts:
+  previews: null
+  performances: 493
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hayes Theatre"
+      city: "New York"
+      start: "2003-10-15"
+      end: "2005-01-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Golda Meir"
+      performer: "Tovah Feldshuh"
+      person_id: "106033"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "manhattan ensemble theater creative director"
+      name: "Kevin J Gillespie"
+      person_id: "63648"
+    - department: "direction"
+      role: "assistant director"
+      name: "Nell Balaban"
+      person_id: "84194"
+    - department: "design"
+      role: "scenic designer"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Donyale Werle"
+      person_id: "24510"
+    - department: "design"
+      role: "associate projection designer"
+      name: "Eric Suquet"
+      person_id: "31261"
+    - department: "design"
+      role: "lighting designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "costume designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "golda meir makeup"
+      name: "John Caglione Jr."
+      person_id: "57057"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Rob White"
+      person_id: "93632"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Robert Kaplowitz"
+      person_id: "94328"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Todd Potter"
+      person_id: "105247"
+  producers:
+    - role: "associate producer"
+      name: "Morton Swinsky"
+      person_id: "81952"
+    - role: "producer"
+      name: "Randall L Wreghitt"
+      person_id: "91297"
+    - role: "producer (original producer)"
+      name: "Shakespeare  Company"
+      person_id: "99458"
+  crew:
+    - role: "production stage manager"
+      name: "Charles M. Turner III"
+      person_id: "16671"
+    - role: "production manager"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - role: "wardrobe supervisor"
+      name: "Trevor McGinness"
+      person_id: "106144"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2003-10-05"
+  last_week: "2005-01-02"
+  weeks: 65
+  total_gross: 9309657
+  total_attendance: 180557
+  total_performances: 493
+  average_ticket: 51.56
+  average_capacity_pct: 60.4
+  best_week: "2003-10-26"
+  best_week_gross: 281333
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2003-10-05"
+      gross: 103665
+      attendance: 1644
+      capacity_pct: 69.78
+      performances: 0
+    - week: "2003-10-12"
+      gross: 254095
+      attendance: 4057
+      capacity_pct: 86.1
+      performances: 0
+    - week: "2003-10-19"
+      gross: 60343
+      attendance: 967
+      capacity_pct: 54.73
+      performances: 1
+    - week: "2003-10-26"
+      gross: 281333
+      attendance: 4431
+      capacity_pct: 94.04
+      performances: 8
+    - week: "2003-11-02"
+      gross: 241110
+      attendance: 3825
+      capacity_pct: 81.18
+      performances: 8
+    - week: "2003-11-09"
+      gross: 275831
+      attendance: 4348
+      capacity_pct: 92.28
+      performances: 8
+    - week: "2003-11-16"
+      gross: 272255
+      attendance: 4276
+      capacity_pct: 90.75
+      performances: 8
+    - week: "2003-11-23"
+      gross: 262847
+      attendance: 4114
+      capacity_pct: 87.31
+      performances: 8
+    - week: "2003-11-30"
+      gross: 226585
+      attendance: 3253
+      capacity_pct: 69.04
+      performances: 8
+    - week: "2003-12-07"
+      gross: 223709
+      attendance: 3363
+      capacity_pct: 71.37
+      performances: 8
+    - week: "2003-12-14"
+      gross: 220996
+      attendance: 3485
+      capacity_pct: 73.96
+      performances: 8
+    - week: "2003-12-21"
+      gross: 172106
+      attendance: 2828
+      capacity_pct: 60.02
+      performances: 8
+    - week: "2003-12-28"
+      gross: 211383
+      attendance: 3441
+      capacity_pct: 73.03
+      performances: 8
+    - week: "2004-01-04"
+      gross: 200039
+      attendance: 3747
+      capacity_pct: 79.52
+      performances: 8
+    - week: "2004-01-11"
+      gross: 181582
+      attendance: 3371
+      capacity_pct: 71.54
+      performances: 8
+    - week: "2004-01-18"
+      gross: 183396
+      attendance: 3269
+      capacity_pct: 69.38
+      performances: 8
+    - week: "2004-01-25"
+      gross: 170892
+      attendance: 3122
+      capacity_pct: 66.26
+      performances: 8
+    - week: "2004-02-01"
+      gross: 142020
+      attendance: 2710
+      capacity_pct: 57.51
+      performances: 8
+    - week: "2004-02-08"
+      gross: 136147
+      attendance: 2717
+      capacity_pct: 57.66
+      performances: 8
+    - week: "2004-02-15"
+      gross: 164608
+      attendance: 3167
+      capacity_pct: 67.21
+      performances: 8
+    - week: "2004-02-22"
+      gross: 148487
+      attendance: 2947
+      capacity_pct: 62.54
+      performances: 8
+    - week: "2004-02-29"
+      gross: 142001
+      attendance: 2830
+      capacity_pct: 60.06
+      performances: 8
+    - week: "2004-03-07"
+      gross: 116683
+      attendance: 2401
+      capacity_pct: 50.96
+      performances: 8
+    - week: "2004-03-14"
+      gross: 128303
+      attendance: 2813
+      capacity_pct: 59.7
+      performances: 8
+    - week: "2004-03-28"
+      gross: 151080
+      attendance: 2951
+      capacity_pct: 62.63
+      performances: 8
+    - week: "2004-04-04"
+      gross: 121667
+      attendance: 2428
+      capacity_pct: 51.53
+      performances: 8
+    - week: "2004-04-11"
+      gross: 137062
+      attendance: 3052
+      capacity_pct: 64.77
+      performances: 8
+    - week: "2004-04-18"
+      gross: 150951
+      attendance: 2954
+      capacity_pct: 62.69
+      performances: 8
+    - week: "2004-04-25"
+      gross: 156590
+      attendance: 3143
+      capacity_pct: 66.7
+      performances: 8
+    - week: "2004-05-02"
+      gross: 155776
+      attendance: 3123
+      capacity_pct: 66.28
+      performances: 8
+    - week: "2004-05-09"
+      gross: 136455
+      attendance: 2770
+      capacity_pct: 58.79
+      performances: 8
+    - week: "2004-05-16"
+      gross: 124384
+      attendance: 2487
+      capacity_pct: 52.78
+      performances: 8
+    - week: "2004-05-23"
+      gross: 135096
+      attendance: 2734
+      capacity_pct: 58.02
+      performances: 8
+    - week: "2004-05-30"
+      gross: 127331
+      attendance: 2707
+      capacity_pct: 57.45
+      performances: 8
+    - week: "2004-06-06"
+      gross: 125834
+      attendance: 2624
+      capacity_pct: 55.69
+      performances: 8
+    - week: "2004-06-13"
+      gross: 122159
+      attendance: 2519
+      capacity_pct: 53.46
+      performances: 8
+    - week: "2004-06-20"
+      gross: 125664
+      attendance: 2580
+      capacity_pct: 54.75
+      performances: 8
+    - week: "2004-06-27"
+      gross: 136729
+      attendance: 2856
+      capacity_pct: 60.61
+      performances: 8
+    - week: "2004-07-04"
+      gross: 99917
+      attendance: 2347
+      capacity_pct: 49.81
+      performances: 8
+    - week: "2004-07-11"
+      gross: 107071
+      attendance: 2335
+      capacity_pct: 49.55
+      performances: 8
+    - week: "2004-07-18"
+      gross: 122773
+      attendance: 2763
+      capacity_pct: 58.64
+      performances: 8
+    - week: "2004-07-25"
+      gross: 114316
+      attendance: 2693
+      capacity_pct: 57.15
+      performances: 8
+    - week: "2004-08-01"
+      gross: 111821
+      attendance: 2631
+      capacity_pct: 55.84
+      performances: 8
+    - week: "2004-08-08"
+      gross: 118822
+      attendance: 2703
+      capacity_pct: 57.36
+      performances: 8
+    - week: "2004-08-15"
+      gross: 107042
+      attendance: 2641
+      capacity_pct: 56.05
+      performances: 8
+    - week: "2004-08-22"
+      gross: 105100
+      attendance: 2754
+      capacity_pct: 58.45
+      performances: 8
+    - week: "2004-08-29"
+      gross: 83281
+      attendance: 2328
+      capacity_pct: 49.41
+      performances: 8
+    - week: "2004-09-05"
+      gross: 71154
+      attendance: 1753
+      capacity_pct: 49.6
+      performances: 6
+    - week: "2004-09-12"
+      gross: 81178
+      attendance: 1845
+      capacity_pct: 39.16
+      performances: 8
+    - week: "2004-09-19"
+      gross: 66135
+      attendance: 1404
+      capacity_pct: 29.8
+      performances: 8
+    - week: "2004-09-26"
+      gross: 77364
+      attendance: 1948
+      capacity_pct: 41.34
+      performances: 8
+    - week: "2004-10-03"
+      gross: 98816
+      attendance: 2400
+      capacity_pct: 50.93
+      performances: 8
+    - week: "2004-10-10"
+      gross: 105698
+      attendance: 2444
+      capacity_pct: 51.87
+      performances: 8
+    - week: "2004-10-17"
+      gross: 105853
+      attendance: 2309
+      capacity_pct: 49.0
+      performances: 8
+    - week: "2004-10-24"
+      gross: 115140
+      attendance: 2439
+      capacity_pct: 51.76
+      performances: 8
+    - week: "2004-10-31"
+      gross: 91671
+      attendance: 2050
+      capacity_pct: 43.51
+      performances: 8
+    - week: "2004-11-07"
+      gross: 82652
+      attendance: 1799
+      capacity_pct: 43.63
+      performances: 7
+    - week: "2004-11-14"
+      gross: 116485
+      attendance: 2698
+      capacity_pct: 57.26
+      performances: 8
+    - week: "2004-11-21"
+      gross: 106635
+      attendance: 2644
+      capacity_pct: 56.11
+      performances: 8
+    - week: "2004-11-28"
+      gross: 118445
+      attendance: 2374
+      capacity_pct: 50.38
+      performances: 8
+    - week: "2004-12-05"
+      gross: 114320
+      attendance: 2441
+      capacity_pct: 51.8
+      performances: 8
+    - week: "2004-12-12"
+      gross: 86768
+      attendance: 1890
+      capacity_pct: 45.84
+      performances: 7
+    - week: "2004-12-19"
+      gross: 117817
+      attendance: 2403
+      capacity_pct: 51.0
+      performances: 8
+    - week: "2004-12-26"
+      gross: 138445
+      attendance: 2594
+      capacity_pct: 55.05
+      performances: 8
+    - week: "2005-01-02"
+      gross: 217744
+      attendance: 3873
+      capacity_pct: 82.19
+      performances: 8
+wikipedia:
+  title: "Golda's Balcony"
+  url: "https://en.wikipedia.org/wiki/Golda%27s_Balcony"
+  pageid: 9546162
+  match_score: 6
+  summary: "Golda's Balcony is a play by William Gibson. It premiered in 2003, starring Tovah Feldshuh, and received nominations for several awards, including the Tony Award for Best Actress in a Play."
+  plot: "The play follows the trajectory of the life of Golda Meir from Russian immigrant to American schoolteacher to a leader of international politics as the fourth Prime Minister of Israel. Much of its focus is on the period surrounding the 1973 Yom Kippur War, when Israel's forces in the Golan Heights and Sinai were attacked by Egypt and Syria. Gibson's drama suggests Meir threatened Richard Nixon and Henry Kissinger with the launch of nuclear weapons against her enemies, conceivably starting World War III, unless the U.S. came to her country's aid.\nThe term \"Golda's Balcony\" refers to the nickname given to an area inside the secretive Dimona nuclear weapons facility from which visiting VIPs can observe some of the activity taking place in the underground portion of the facility."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Golda's Balcony
 
 *Original play · opened 15 October 2003 at the Hayes Theatre, New York*
+
+## Summary
+
+Golda's Balcony is a play by William Gibson. It premiered in 2003, starring Tovah Feldshuh, and received nominations for several awards, including the Tony Award for Best Actress in a Play.
 
 ## Run
 
@@ -34,8 +506,14 @@ sources:
 | Previewed from | — |
 | Closed | 2005-01-02 |
 | Performances | 493 |
-| Theatre | Hayes Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hayes Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +521,15 @@ sources:
 | --- | --- |
 | Golda Meir | Tovah Feldshuh |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,6 +575,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Charles M. Turner III |
 | wardrobe supervisor | Trevor McGinness |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,17 +591,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | properties artisan | Kathy Fabian |
 | theatre owner / operator | Donald Tick |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 65 |
+| First report | 2003-10-05 |
+| Last report | 2005-01-02 |
+| Total gross | $9,309,657 |
+| Paid attendance | 180,557 |
+| Reported performances | 493 |
+| Average ticket | $51.56 |
+| Average capacity | 60.4% |
+| Best week | 2003-10-26 · $281,333 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play follows the trajectory of the life of Golda Meir from Russian immigrant to American schoolteacher to a leader of international politics as the fourth Prime Minister of Israel. Much of its focus is on the period surrounding the 1973 Yom Kippur War, when Israel's forces in the Golan Heights and Sinai were attacked by Egypt and Syria. Gibson's drama suggests Meir threatened Richard Nixon and Henry Kissinger with the launch of nuclear weapons against her enemies, conceivably starting World War III, unless the U.S. came to her country's aid.
+The term "Golda's Balcony" refers to the nickname given to an area inside the secretive Dimona nuclear weapons facility from which visiting VIPs can observe some of the activity taking place in the underground portion of the facility.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Golda's Balcony](https://en.wikipedia.org/wiki/Golda%27s_Balcony) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

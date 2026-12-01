@@ -1,30 +1,899 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4706"
 title: "A Funny Thing Happened on the Way to the Forum"
 slug: "a-funny-thing-happened-on-the-way-to-the-forum-1996"
+aliases:
+  - "The Plautus Project (working title)"
 show_type: "musical"
 production_type: "revival"
-opening_date: "1996-04-18"
-closing_date: "1998-01-04"
-preview_date: null
-performances: 715
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "St. James Theatre"
-  city: "New York"
-  id: "5077"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1996-04-18"
+  closing: "1998-01-04"
+counts:
+  previews: null
+  performances: 715
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "St. James Theatre (Broadway)"
+      city: "New York"
+      start: "1996-04-18"
+      end: "1998-01-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Prologus"
+      performer: "Bob Amaral"
+      person_id: "11917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Protean"
+      performer: "Brad Aspel"
+      person_id: "12557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Protean"
+      performer: "Cory English"
+      person_id: "19854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miles Gloriosus"
+      performer: "Cris Groenendaal"
+      person_id: "20037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lycus"
+      performer: "Ernie Sabella"
+      person_id: "31652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philia"
+      performer: "Jennifer Rosin"
+      person_id: "54595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philia"
+      performer: "Jessica Boevers"
+      person_id: "55149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hero"
+      performer: "Jim Stanek"
+      person_id: "55562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senex"
+      performer: "Kenneth Kantor"
+      person_id: "63371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kevin Kraft"
+      person_id: "63657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kristin Willits"
+      person_id: "64171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Panacea"
+      performer: "Leigh Zimmerman"
+      person_id: "65815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senex"
+      performer: "Lewis J Stadlen"
+      person_id: "67033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geminae"
+      performer: "Lori Werner"
+      person_id: "68658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Erronius"
+      performer: "MacIntyre Dixon"
+      person_id: "71171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hysterium"
+      performer: "Mark Linn Baker"
+      person_id: "74710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vibrata"
+      performer: "Mary Ann Lamb"
+      person_id: "75541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Domina"
+      performer: "Mary Testa"
+      person_id: "76296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael Arnold"
+      person_id: "78423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pseudolus"
+      performer: "Nathan Lane"
+      person_id: "83930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tintinabula"
+      performer: "Pamela Everett"
+      person_id: "86631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Erronius"
+      performer: "Patrick Garner"
+      person_id: "87180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Protean"
+      performer: "Ray Roderick"
+      person_id: "91607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Domina"
+      performer: "Ruth Gottschall"
+      person_id: "97182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gymnasia"
+      performer: "Stephanie Pope"
+      person_id: "101163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geminae"
+      performer: "Susan Misner"
+      person_id: "102150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Erronius"
+      performer: "William Duell"
+      person_id: "110523"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "dance music arranger"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "conductor"
+      name: "Edward Strauss"
+      person_id: "28320"
+    - department: "music"
+      role: "orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "direction"
+      role: "assistant director"
+      name: "BT McNicholl"
+      person_id: "8013"
+    - department: "direction"
+      role: "director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "choreographer"
+      name: "Rob Marshall"
+      person_id: "93609"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Sarah Miles"
+      person_id: "98774"
+    - department: "design"
+      role: "hair designer"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Julie Duro"
+      person_id: "61166"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Larry Gruber"
+      person_id: "64710"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Marie Renee Foucher"
+      person_id: "73672"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Mike Fagin"
+      person_id: "79590"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Nan Young"
+      person_id: "83384"
+    - department: "design"
+      role: "lighting designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Sharon Sprague"
+      person_id: "99550"
+    - department: "design"
+      role: "sound designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tony Walton"
+      person_id: "105987"
+  producers:
+    - role: "associate producer"
+      name: "Marc Routh"
+      person_id: "72048"
+    - role: "producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+  crew:
+    - role: "production stage manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "assistant stage manager"
+      name: "John F Sullivan"
+      person_id: "57424"
+    - role: "stage manager"
+      name: "Michael Pule"
+      person_id: "79082"
+    - role: "production manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+  orchestra:
+    - instrument: "violin"
+      performer: "Alexander Vselensky"
+      person_id: "2721"
+      chair: null
+    - instrument: "harp"
+      performer: "Beth Robinson"
+      person_id: "10338"
+      chair: null
+    - instrument: "woodwind"
+      performer: "Edward Zuhlke"
+      person_id: "28408"
+      chair: null
+    - instrument: "percussion"
+      performer: "Eric Kivnick"
+      person_id: "31182"
+      chair: null
+    - instrument: "trombone"
+      performer: "Jack Schatz"
+      person_id: "50633"
+      chair: null
+    - instrument: "cello"
+      performer: "Jeffrey Szabo"
+      person_id: "54360"
+      chair: null
+    - instrument: "keyboard"
+      performer: "Lawrence Yurman"
+      person_id: "65415"
+      chair: null
+    - instrument: "bass"
+      performer: "Lou Bruno"
+      person_id: "68871"
+      chair: null
+    - instrument: "french horn"
+      performer: "Paul Riggio"
+      person_id: "87942"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Stu Satalof"
+      person_id: "101802"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1996-03-24"
+  last_week: "1998-01-04"
+  weeks: 94
+  total_gross: 48856284
+  total_attendance: 924216
+  total_performances: 715
+  average_ticket: 52.86
+  average_capacity_pct: 76.2
+  best_week: "1996-12-29"
+  best_week_gross: 745757
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1996-03-24"
+      gross: 456395
+      attendance: 9241
+      capacity_pct: 71.44
+      performances: 0
+    - week: "1996-03-31"
+      gross: 445677
+      attendance: 8779
+      capacity_pct: 77.56
+      performances: 0
+    - week: "1996-04-07"
+      gross: 482619
+      attendance: 9281
+      capacity_pct: 71.75
+      performances: 0
+    - week: "1996-04-14"
+      gross: 570047
+      attendance: 10435
+      capacity_pct: 80.67
+      performances: 0
+    - week: "1996-04-21"
+      gross: 466752
+      attendance: 8588
+      capacity_pct: 66.39
+      performances: 4
+    - week: "1996-04-28"
+      gross: 580998
+      attendance: 10092
+      capacity_pct: 78.01
+      performances: 8
+    - week: "1996-05-05"
+      gross: 598550
+      attendance: 10285
+      capacity_pct: 79.51
+      performances: 8
+    - week: "1996-05-12"
+      gross: 622545
+      attendance: 10616
+      capacity_pct: 82.07
+      performances: 8
+    - week: "1996-05-19"
+      gross: 635556
+      attendance: 11007
+      capacity_pct: 85.09
+      performances: 8
+    - week: "1996-05-26"
+      gross: 652304
+      attendance: 11292
+      capacity_pct: 87.29
+      performances: 8
+    - week: "1996-06-02"
+      gross: 599347
+      attendance: 10250
+      capacity_pct: 79.24
+      performances: 8
+    - week: "1996-06-09"
+      gross: 658588
+      attendance: 11258
+      capacity_pct: 87.03
+      performances: 8
+    - week: "1996-06-16"
+      gross: 662608
+      attendance: 11175
+      capacity_pct: 86.39
+      performances: 8
+    - week: "1996-06-23"
+      gross: 670897
+      attendance: 11498
+      capacity_pct: 88.88
+      performances: 8
+    - week: "1996-06-30"
+      gross: 684534
+      attendance: 11638
+      capacity_pct: 89.97
+      performances: 8
+    - week: "1996-07-07"
+      gross: 581108
+      attendance: 9793
+      capacity_pct: 75.7
+      performances: 8
+    - week: "1996-07-14"
+      gross: 617951
+      attendance: 10440
+      capacity_pct: 80.71
+      performances: 8
+    - week: "1996-07-21"
+      gross: 572352
+      attendance: 10065
+      capacity_pct: 77.81
+      performances: 8
+    - week: "1996-07-28"
+      gross: 619496
+      attendance: 10562
+      capacity_pct: 81.65
+      performances: 8
+    - week: "1996-08-04"
+      gross: 583441
+      attendance: 9949
+      capacity_pct: 76.91
+      performances: 8
+    - week: "1996-08-11"
+      gross: 632374
+      attendance: 10860
+      capacity_pct: 83.95
+      performances: 8
+    - week: "1996-08-18"
+      gross: 645421
+      attendance: 11104
+      capacity_pct: 85.84
+      performances: 8
+    - week: "1996-08-25"
+      gross: 605529
+      attendance: 10227
+      capacity_pct: 79.06
+      performances: 8
+    - week: "1996-09-01"
+      gross: 574586
+      attendance: 9657
+      capacity_pct: 74.65
+      performances: 8
+    - week: "1996-09-08"
+      gross: 215790
+      attendance: 4526
+      capacity_pct: 34.99
+      performances: 8
+    - week: "1996-09-15"
+      gross: 455218
+      attendance: 7843
+      capacity_pct: 60.63
+      performances: 8
+    - week: "1996-09-22"
+      gross: 528175
+      attendance: 9457
+      capacity_pct: 73.11
+      performances: 8
+    - week: "1996-09-29"
+      gross: 516568
+      attendance: 9481
+      capacity_pct: 73.29
+      performances: 8
+    - week: "1996-10-06"
+      gross: 558473
+      attendance: 10127
+      capacity_pct: 78.29
+      performances: 8
+    - week: "1996-10-13"
+      gross: 615869
+      attendance: 10994
+      capacity_pct: 84.99
+      performances: 8
+    - week: "1996-10-20"
+      gross: 640827
+      attendance: 11625
+      capacity_pct: 89.87
+      performances: 8
+    - week: "1996-10-27"
+      gross: 616055
+      attendance: 10898
+      capacity_pct: 84.25
+      performances: 8
+    - week: "1996-11-03"
+      gross: 528286
+      attendance: 9400
+      capacity_pct: 72.67
+      performances: 8
+    - week: "1996-11-10"
+      gross: 600783
+      attendance: 10763
+      capacity_pct: 83.2
+      performances: 8
+    - week: "1996-11-17"
+      gross: 614156
+      attendance: 11114
+      capacity_pct: 85.92
+      performances: 8
+    - week: "1996-11-24"
+      gross: 614472
+      attendance: 11057
+      capacity_pct: 85.47
+      performances: 8
+    - week: "1996-12-01"
+      gross: 744319
+      attendance: 12747
+      capacity_pct: 98.54
+      performances: 8
+    - week: "1996-12-08"
+      gross: 662138
+      attendance: 11745
+      capacity_pct: 90.79
+      performances: 8
+    - week: "1996-12-15"
+      gross: 657108
+      attendance: 11799
+      capacity_pct: 91.21
+      performances: 8
+    - week: "1996-12-22"
+      gross: 609722
+      attendance: 10893
+      capacity_pct: 84.21
+      performances: 8
+    - week: "1996-12-29"
+      gross: 745757
+      attendance: 12685
+      capacity_pct: 98.06
+      performances: 8
+    - week: "1997-01-05"
+      gross: 735570
+      attendance: 11737
+      capacity_pct: 90.73
+      performances: 8
+    - week: "1997-01-12"
+      gross: 647956
+      attendance: 11292
+      capacity_pct: 87.29
+      performances: 8
+    - week: "1997-01-19"
+      gross: 637981
+      attendance: 11309
+      capacity_pct: 87.42
+      performances: 8
+    - week: "1997-01-26"
+      gross: 643824
+      attendance: 11004
+      capacity_pct: 85.06
+      performances: 8
+    - week: "1997-02-02"
+      gross: 625179
+      attendance: 11351
+      capacity_pct: 87.75
+      performances: 8
+    - week: "1997-02-09"
+      gross: 679808
+      attendance: 11678
+      capacity_pct: 90.28
+      performances: 8
+    - week: "1997-02-16"
+      gross: 568715
+      attendance: 10262
+      capacity_pct: 79.33
+      performances: 8
+    - week: "1997-02-23"
+      gross: 551372
+      attendance: 11230
+      capacity_pct: 86.81
+      performances: 8
+    - week: "1997-03-02"
+      gross: 475120
+      attendance: 9398
+      capacity_pct: 72.65
+      performances: 8
+    - week: "1997-03-09"
+      gross: 474957
+      attendance: 8207
+      capacity_pct: 63.44
+      performances: 8
+    - week: "1997-03-16"
+      gross: 598502
+      attendance: 10242
+      capacity_pct: 79.17
+      performances: 8
+    - week: "1997-03-23"
+      gross: 639676
+      attendance: 10881
+      capacity_pct: 84.11
+      performances: 8
+    - week: "1997-03-30"
+      gross: 714450
+      attendance: 12569
+      capacity_pct: 97.16
+      performances: 8
+    - week: "1997-04-06"
+      gross: 603638
+      attendance: 10398
+      capacity_pct: 80.38
+      performances: 8
+    - week: "1997-04-13"
+      gross: 587479
+      attendance: 10043
+      capacity_pct: 77.64
+      performances: 8
+    - week: "1997-04-20"
+      gross: 618502
+      attendance: 10534
+      capacity_pct: 81.43
+      performances: 8
+    - week: "1997-04-27"
+      gross: 686543
+      attendance: 12073
+      capacity_pct: 93.33
+      performances: 8
+    - week: "1997-05-04"
+      gross: 587358
+      attendance: 10569
+      capacity_pct: 81.7
+      performances: 8
+    - week: "1997-05-11"
+      gross: 566493
+      attendance: 9905
+      capacity_pct: 76.57
+      performances: 8
+    - week: "1997-05-18"
+      gross: 563324
+      attendance: 10344
+      capacity_pct: 79.96
+      performances: 8
+    - week: "1997-05-25"
+      gross: 626218
+      attendance: 11356
+      capacity_pct: 87.79
+      performances: 8
+    - week: "1997-06-01"
+      gross: 468204
+      attendance: 8795
+      capacity_pct: 67.99
+      performances: 8
+    - week: "1997-06-08"
+      gross: 523107
+      attendance: 9948
+      capacity_pct: 76.9
+      performances: 8
+    - week: "1997-06-15"
+      gross: 528129
+      attendance: 10477
+      capacity_pct: 80.99
+      performances: 8
+    - week: "1997-06-22"
+      gross: 601539
+      attendance: 12110
+      capacity_pct: 93.61
+      performances: 8
+    - week: "1997-06-29"
+      gross: 609347
+      attendance: 11811
+      capacity_pct: 91.3
+      performances: 8
+    - week: "1997-07-06"
+      gross: 537533
+      attendance: 10927
+      capacity_pct: 96.54
+      performances: 7
+    - week: "1997-07-13"
+      gross: 618165
+      attendance: 11995
+      capacity_pct: 92.73
+      performances: 8
+    - week: "1997-07-20"
+      gross: 247949
+      attendance: 5923
+      capacity_pct: 45.79
+      performances: 8
+    - week: "1997-07-27"
+      gross: 296934
+      attendance: 7669
+      capacity_pct: 59.28
+      performances: 8
+    - week: "1997-08-03"
+      gross: 350477
+      attendance: 9017
+      capacity_pct: 69.7
+      performances: 8
+    - week: "1997-08-10"
+      gross: 357009
+      attendance: 9475
+      capacity_pct: 73.25
+      performances: 8
+    - week: "1997-08-17"
+      gross: 400218
+      attendance: 10259
+      capacity_pct: 79.31
+      performances: 8
+    - week: "1997-08-24"
+      gross: 369677
+      attendance: 9692
+      capacity_pct: 74.92
+      performances: 8
+    - week: "1997-08-31"
+      gross: 397440
+      attendance: 9974
+      capacity_pct: 77.1
+      performances: 8
+    - week: "1997-09-07"
+      gross: 227912
+      attendance: 5730
+      capacity_pct: 44.29
+      performances: 8
+    - week: "1997-09-14"
+      gross: 259207
+      attendance: 6609
+      capacity_pct: 51.09
+      performances: 8
+    - week: "1997-09-21"
+      gross: 307676
+      attendance: 8063
+      capacity_pct: 62.33
+      performances: 8
+    - week: "1997-09-28"
+      gross: 301362
+      attendance: 7884
+      capacity_pct: 60.95
+      performances: 8
+    - week: "1997-10-05"
+      gross: 268402
+      attendance: 6490
+      capacity_pct: 50.17
+      performances: 8
+    - week: "1997-10-12"
+      gross: 310762
+      attendance: 7652
+      capacity_pct: 59.15
+      performances: 8
+    - week: "1997-10-19"
+      gross: 335841
+      attendance: 9348
+      capacity_pct: 72.26
+      performances: 8
+    - week: "1997-10-26"
+      gross: 339356
+      attendance: 8786
+      capacity_pct: 67.92
+      performances: 8
+    - week: "1997-11-02"
+      gross: 239853
+      attendance: 6497
+      capacity_pct: 50.22
+      performances: 8
+    - week: "1997-11-09"
+      gross: 301708
+      attendance: 7437
+      capacity_pct: 57.49
+      performances: 8
+    - week: "1997-11-16"
+      gross: 291869
+      attendance: 7487
+      capacity_pct: 57.88
+      performances: 8
+    - week: "1997-11-23"
+      gross: 258109
+      attendance: 5451
+      capacity_pct: 42.14
+      performances: 8
+    - week: "1997-11-30"
+      gross: 405292
+      attendance: 8513
+      capacity_pct: 65.81
+      performances: 8
+    - week: "1997-12-07"
+      gross: 325976
+      attendance: 7162
+      capacity_pct: 55.36
+      performances: 8
+    - week: "1997-12-14"
+      gross: 310821
+      attendance: 7251
+      capacity_pct: 56.05
+      performances: 8
+    - week: "1997-12-21"
+      gross: 250295
+      attendance: 5967
+      capacity_pct: 46.13
+      performances: 8
+    - week: "1997-12-28"
+      gross: 411405
+      attendance: 8876
+      capacity_pct: 68.61
+      performances: 8
+    - week: "1998-01-04"
+      gross: 428654
+      attendance: 9313
+      capacity_pct: 71.99
+      performances: 8
+wikipedia:
+  title: "A Funny Thing Happened on the Way to the Forum"
+  url: "https://en.wikipedia.org/wiki/A_Funny_Thing_Happened_on_the_Way_to_the_Forum"
+  pageid: 3032
+  match_score: 7
+  summary: "A Funny Thing Happened on the Way to the Forum is a musical with music and lyrics by Stephen Sondheim and book by Burt Shevelove and Larry Gelbart.\nInspired by the farces of the ancient Roman playwright Plautus (254–184 BC), specifically Poenulus, Curculio, Pseudolus, Miles Gloriosus, and Mostellaria, the musical tells the bawdy story of a slave named Pseudolus and his attempts to win his freedom by helping his young master woo the girl next door. The plot displays many classic elements of farce, including puns, the slamming of doors, comedy of mistaken identity (frequently involving characters disguising themselves as one another), and satirical comments on social class. The working title was A Roman Comedy but was later rewritten to include the standup comic's traditional ramp-up \"A funny thing happened on the way to\" to suggest the play's comedic nature without being too direct. Additionally, \"Forum\" was chosen to complete the title so audience members would immediately think of Rome.\nThe musical's original 1962 Broadway run won several Tony Awards, including Best Musical and Best Author (Musical). A Funny Thing has enjoyed several Broadway and West End revivals and was made …"
+  plot: "In ancient Rome live three sets of neighbors in adjacent houses. In the center is the house of Senex, his wife Domina, son Hero, and several slaves, including head slave Hysterium and the musical's main character Pseudolus. A slave belonging to Hero, Pseudolus wishes to buy, win, or steal his freedom. One of their neighboring homes is the brothel of Marcus Lycus, a procurer of beautiful women; the other belongs to the ancient Erronius, who is abroad searching for his long-lost children, stolen in infancy by pirates.\nSenex and Domina go on a trip and leave Pseudolus in charge of Hero. Hero confides in Pseudolus that he is in love with the lovely Philia, one of the courtesans in the House of Lycus who is nevertheless still a virgin. Pseudolus promises to help him win Philia's love in exchange for his own freedom. Unfortunately, when they visit Lycus, they learn that Philia has been sold to the renowned warrior Captain Miles Gloriosus, who is expected to claim her very soon. Pseudolus, an excellent liar, uses Philia's cheery disposition to convince Lycus that she has picked up a plague from Crete, which causes its victims to smile endlessly in its terminal stages. By offering to isolate her in Senex's house, he is able to give Philia and Hero some time alone together, and the two fall in love. But Philia insists that, even though she is in love with Hero, she must honor her contract with the captain, for \"that is the way of a courtesan.\" To appease her, he tells her to wait (\"that's what virgins do best, isn't it?\") inside, and that he will have the captain knock three times when he arrives. Pseudolus comes up with a plan to slip Philia a sleeping potion. He will then tell Lycus that she has died of the Cretan plague and offer to remove the body. Hero will stow away with Philia on a ship headed for Greece. Pseudolus steals Hysterium's book of potions and has Hero read him the recipe for the sleeping potion; the only ingredient he lacks is a cup of mare's sweat, and Pseudolus goes to search for it.\nSenex returns home early from his trip, and knocks three times on his own door. Philia comes out of the house, and, thinking that Senex is the captain, offers herself up to him. Surprised but game, Senex instructs Philia to wait in the house for him, and she does. Hysterium arrives and nervously tells Senex that Philia is the new maid that he has hired. Pseudolus returns, having procured the mare's sweat; seeing that Senex has returned and grasping the need to keep him out of the way, Pseudolus discreetly sprinkles some of the horse sweat onto him, then suggests that the road trip has left Senex in dire need of a bath. Taking the bait, Senex instructs Hysterium to draw him a bath in the long-empty house of Erronius. But while this is happening, Erronius returns home, finally having given up the search for his long-lost children. Hysterium, desperate to keep him out of the house where his master is bathing, tells the old man that his house has become haunted – a story seemingly confirmed by the sound of Senex singing in his bath. Erronius immediately decides to have a soothsayer come and banish the spirit from his house, and Pseudolus obligingly poses as one, telling Erronius that, in order to banish the spirit, he must travel seven times around the seven hills of Rome, thus keeping him occupied and out of the way for quite a while.\nWhen Miles Gloriosus arrives to claim his courtesan-bride, Pseudolus hides Philia on the roof of Senex's house; told that she has escaped, Lycus is terrified to face the captain's wrath. Pseudolus offers to impersonate Lycus and talk his way out of the mess but, his ingenuity flagging, he ends up merely telling the captain that Philia has disappeared, and that he, \"Lycus\", will search for her. Displeased and suspicious, Miles insists that his soldiers accompany Pseudolus, who uses his wiles and loses them in Rome's winding streets.\nDomina also returns from her trip early, suspicious that Senex is \"up to …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # A Funny Thing Happened on the Way to the Forum
 
 *Revival musical · opened 18 April 1996 at the St. James Theatre (Broadway), New York*
+
+## Summary
+
+A Funny Thing Happened on the Way to the Forum is a musical with music and lyrics by Stephen Sondheim and book by Burt Shevelove and Larry Gelbart.
+Inspired by the farces of the ancient Roman playwright Plautus (254–184 BC), specifically Poenulus, Curculio, Pseudolus, Miles Gloriosus, and Mostellaria, the musical tells the bawdy story of a slave named Pseudolus and his attempts to win his freedom by helping his young master woo the girl next door. The plot displays many classic elements of farce, including puns, the slamming of doors, comedy of mistaken identity (frequently involving characters disguising themselves as one another), and satirical comments on social class. The working title was A Roman Comedy but was later rewritten to include the standup comic's traditional ramp-up "A funny thing happened on the way to" to suggest the play's comedic nature without being too direct. Additionally, "Forum" was chosen to complete the title so audience members would immediately think of Rome.
+The musical's original 1962 Broadway run won several Tony Awards, including Best Musical and Best Author (Musical). A Funny Thing has enjoyed several Broadway and West End revivals and was made …
 
 ## Run
 
@@ -34,32 +903,52 @@ sources:
 | Previewed from | — |
 | Closed | 1998-01-04 |
 | Performances | 715 |
-| Theatre | St. James Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | St. James Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Domina | Mary Testa, Ruth Gottschall |
-| Erronius | MacIntyre Dixon, Patrick Garner, William Duell |
-| Geminae | Lori Werner, Susan Misner |
+| Domina | Mary Testa |
+| Domina | Ruth Gottschall |
+| Erronius | William Duell |
+| Erronius | MacIntyre Dixon |
+| Erronius | Patrick Garner |
+| Geminae | Susan Misner |
+| Geminae | Lori Werner |
 | Gymnasia | Stephanie Pope |
 | Hero | Jim Stanek |
 | Hysterium | Mark Linn Baker |
 | Lycus | Ernie Sabella |
 | Miles Gloriosus | Cris Groenendaal |
 | Panacea | Leigh Zimmerman |
-| Performer | Kevin Kraft, Kristin Willits, Michael Arnold |
-| Philia | Jennifer Rosin, Jessica Boevers |
+| Performer | Kevin Kraft |
+| Performer | Kristin Willits |
+| Performer | Michael Arnold |
+| Philia | Jennifer Rosin |
+| Philia | Jessica Boevers |
 | Prologus | Bob Amaral |
-| Protean | Brad Aspel, Cory English, Ray Roderick |
+| Protean | Brad Aspel |
+| Protean | Cory English |
+| Protean | Ray Roderick |
 | Pseudolus | Nathan Lane |
-| Senex | Kenneth Kantor, Lewis J Stadlen |
+| Senex | Kenneth Kantor |
+| Senex | Lewis J Stadlen |
 | Tintinabula | Pamela Everett |
 | Vibrata | Mary Ann Lamb |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -145,16 +1034,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on plays) | Plautus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 94 |
+| First report | 1996-03-24 |
+| Last report | 1998-01-04 |
+| Total gross | $48,856,284 |
+| Paid attendance | 924,216 |
+| Reported performances | 715 |
+| Average ticket | $52.86 |
+| Average capacity | 76.2% |
+| Best week | 1996-12-29 · $745,757 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In ancient Rome live three sets of neighbors in adjacent houses. In the center is the house of Senex, his wife Domina, son Hero, and several slaves, including head slave Hysterium and the musical's main character Pseudolus. A slave belonging to Hero, Pseudolus wishes to buy, win, or steal his freedom. One of their neighboring homes is the brothel of Marcus Lycus, a procurer of beautiful women; the other belongs to the ancient Erronius, who is abroad searching for his long-lost children, stolen in infancy by pirates.
+Senex and Domina go on a trip and leave Pseudolus in charge of Hero. Hero confides in Pseudolus that he is in love with the lovely Philia, one of the courtesans in the House of Lycus who is nevertheless still a virgin. Pseudolus promises to help him win Philia's love in exchange for his own freedom. Unfortunately, when they visit Lycus, they learn that Philia has been sold to the renowned warrior Captain Miles Gloriosus, who is expected to claim her very soon. Pseudolus, an excellent liar, uses Philia's cheery disposition to convince Lycus that she has picked up a plague from Crete, which causes its victims to smile endlessly in its terminal stages. By offering to isolate her in Senex's house, he is able to give Philia and Hero some time alone together, and the two fall in love. But Philia insists that, even though she is in love with Hero, she must honor her contract with the captain, for "that is the way of a courtesan." To appease her, he tells her to wait ("that's what virgins do best, isn't it?") inside, and that he will have the captain knock three times when he arrives. Pseudolus comes up with a plan to slip Philia a sleeping potion. He will then tell Lycus that she has died of the Cretan plague and offer to remove the body. Hero will stow away with Philia on a ship headed for Greece. Pseudolus steals Hysterium's book of potions and has Hero read him the recipe for the sleeping potion; the only ingredient he lacks is a cup of mare's sweat, and Pseudolus goes to search for it.
+Senex returns home early from his trip, and knocks three times on his own door. Philia comes out of the house, and, thinking that Senex is the captain, offers herself up to him. Surprised but game, Senex instructs Philia to wait in the house for him, and she does. Hysterium arrives and nervously tells Senex that Philia is the new maid that he has hired. Pseudolus returns, having procured the mare's sweat; seeing that Senex has returned and grasping the need to keep him out of the way, Pseudolus discreetly sprinkles some of the horse sweat onto him, then suggests that the road trip has left Senex in dire need of a bath. Taking the bait, Senex instructs Hysterium to draw him a bath in the long-empty house of Erronius. But while this is happening, Erronius returns home, finally having given up the search for his long-lost children. Hysterium, desperate to keep him out of the house where his master is bathing, tells the old man that his house has become haunted – a story seemingly confirmed by the sound of Senex singing in his bath. Erronius immediately decides to have a soothsayer come and banish the spirit from his house, and Pseudolus obligingly poses as one, telling Erronius that, in order to banish the spirit, he must travel seven times around the seven hills of Rome, thus keeping him occupied and out of the way for quite a while.
+When Miles Gloriosus arrives to claim his courtesan-bride, Pseudolus hides Philia on the roof of Senex's house; told that she has escaped, Lycus is terrified to face the captain's wrath. Pseudolus offers to impersonate Lycus and talk his way out of the mess but, his ingenuity flagging, he ends up merely telling the captain that Philia has disappeared, and that he, "Lycus", will search for her. Displeased and suspicious, Miles insists that his soldiers accompany Pseudolus, who uses his wiles and loses them in Rome's winding streets.
+Domina also returns from her trip early, suspicious that Senex is "up to …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Funny Thing Happened on the Way to the Forum](https://en.wikipedia.org/wiki/A_Funny_Thing_Happened_on_the_Way_to_the_Forum) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

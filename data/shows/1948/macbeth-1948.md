@@ -1,30 +1,365 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321975"
 title: "Macbeth"
 slug: "macbeth-1948"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1948-03-31"
-closing_date: "1948-04-24"
-preview_date: null
-performances: 29
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "National Theatre"
-  city: "New York"
-  id: "7050"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1948-03-31"
+  closing: "1948-04-24"
+counts:
+  previews: null
+  performances: 29
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1948-03-31"
+      end: "1948-04-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Alan McKirdy"
+      person_id: "1879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Witch"
+      performer: "Anne Hegira"
+      person_id: "5833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Arthur Keegan"
+      person_id: "7106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Macduff"
+      performer: "Beatrice Straight"
+      person_id: "8895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Man"
+      performer: "Blair Cutting"
+      person_id: "11694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dan Barton"
+      person_id: "20598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Malcolm"
+      performer: "Elliott Reid"
+      person_id: "30083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Macbeth"
+      performer: "Flora Robson"
+      person_id: "33894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Banquo"
+      performer: "Geoffrey Toone"
+      person_id: "38227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Witch"
+      performer: "Gillian Webb"
+      person_id: "40567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Three"
+      performer: "Harry Hess"
+      person_id: "44047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ross"
+      performer: "Hector MacGregor"
+      person_id: "44906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lennox"
+      performer: "John Cromwell"
+      person_id: "57187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Siward"
+      performer: "John McQuade"
+      person_id: "58133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angus"
+      performer: "John Straub"
+      person_id: "58619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Macduff's Son"
+      performer: "Judson Rees"
+      person_id: "60757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Witch"
+      performer: "Julie Harris"
+      person_id: "61183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bleeding Child"
+      performer: "Ken Raymond"
+      person_id: "63219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ken Sutton"
+      person_id: "63235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lamont Johnson"
+      person_id: "64539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marcia Marcus"
+      person_id: "72175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Three"
+      performer: "Martin Balsam"
+      person_id: "75212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Macbeth"
+      performer: "Michael Redgrave"
+      person_id: "79100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Watchman at Dunsinane"
+      performer: "Michael Reilly"
+      person_id: "79105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Murderer"
+      performer: "Paul Mann"
+      person_id: "87809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentlewoman"
+      performer: "Penelope Potter"
+      person_id: "88756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messenger"
+      performer: "Robinson Stone"
+      person_id: "95208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "Russell Collins"
+      person_id: "96932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sonny Curven"
+      person_id: "100560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duncan"
+      performer: "Stephen Courtleigh"
+      person_id: "101230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caithness"
+      performer: "Thomas Palmer"
+      person_id: "104694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Whit Vernon"
+      person_id: "109786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Macduff"
+      performer: "Whitfield Connor"
+      person_id: "109793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Skelton"
+      person_id: "111508"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Alan Bush"
+      person_id: "1776"
+    - department: "music"
+      role: "musical director"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Norris Houghton"
+      person_id: "85540"
+    - department: "design"
+      role: "costume designer"
+      name: "Paul Sherriff"
+      person_id: "87981"
+  producers:
+    - role: "producer (in association with)"
+      name: "Brian Doherty"
+      person_id: "12839"
+    - role: "producer"
+      name: "Guild"
+      person_id: "103933"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Macbeth (1948 film)"
+  url: "https://en.wikipedia.org/wiki/Macbeth_%281948_film%29"
+  pageid: 1966825
+  match_score: 5
+  summary: "Macbeth is a 1948 American film adaptation of William Shakespeare's tragedy, written, co-produced, and directed by Orson Welles. It stars Welles in the titular role, along with Jeanette Nolan (in her feature film debut) as Lady Macbeth, Dan O'Herlihy as Macduff, and Roddy McDowall as Malcolm. The film tells the story of the Scottish general who becomes the King of Scotland through treachery and murder.\nProduced and distributed by poverty row studio Republic Pictures, Macbeth utilized stylized expressionist and atmospheric production design to help compensate for its low-budget. The film's initial critical failure led Republic to re-edit the film against Welles' wishes, his original director's cut was eventually restored and released in 1980. Retrospective reviews have been far more positive, with Turner Classic Movies describing it as a \"unique cinematic treasure.\""
+  plot: "In the Middle Ages, Macbeth and Banquo are approached by the Three Witches. They address Macbeth, hailing him as the \"Thane of Cawdor\" and the future king of Scotland. King Duncan's men arrive and congratulate Macbeth of his victory, awarding him the title of Thane of Cawdor. Macbeth sends a letter to his wife about the Three Witches' prophecy, in which she questions whether Macbeth is capable of murdering Duncan.\nDuncan welcomes and praises Macbeth, declaring he will spend the night at Macbeth's castle. Later that night, Macbeth expresses discomfort with killing Duncan. Lady Macbeth overrides her husband's objections by challenging his manhood and persuades him to kill Duncan. Offscreen, Macbeth murders Duncan but returns back to his wife with the daggers. When Duncan is found dead, Macbeth frames Duncan's two servants by placing the bloody daggers on them. Remembering the prophecy, Banquo is suspicious of Macbeth's potential role in murdering Duncan. Returning to his wife, Macbeth expresses his guilt and he proclaims he will never be able to sleep again.\nDuncan's sons Malcolm and Donalbain have fled, in which Macbeth is crowned the new king of Scotland. Worried that Banquo's descendants would rule Scotland, Macbeth invites Banquo to a royal banquet. He sends two men to successfully murder Banquo, but his son Fleance escapes. At the banquet, Macbeth becomes haunted after seeing Banquo's ghost. The others panic at Macbeth raging at an empty chair, until a desperate Lady Macbeth tells them that her husband is merely afflicted with a harmless malady.\nEnraged, Macbeth is warned by the Three Witches to beware of Macduff, who has fled to England. Macbeth frames Macduff as a traitor and sends soldiers to kill him. When the soldiers arrive at Macduff's castle, everyone is put to death, including Lady Macduff and their young son. Back in England, Ross informs Macduff that his family has been killed, to which Macduff swears revenge. Together, with Malcolm and Donalbain, they return to Scotland with a massive army to wage war against Macbeth.\nBack in Scotland, Macbeth learns of the approaching English army and has a doctor tend to Lady Macbeth, who is suffering from hallucinations. Wracked with guilt over the murders, Lady Macbeth sleepwalks throughout the castle and falls over a steep cliff to her death. Shortly after, the English army invade, covering themselves by cutting down tree branches. They storm the castle, where Macduff battles Macbeth in a sword fight. Macduff beheads Macbeth, and Ross presents the crown to Malcolm."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Macbeth
 
 *Revival play · opened 31 March 1948 at the National Theatre, New York*
+
+## Summary
+
+Macbeth is a 1948 American film adaptation of William Shakespeare's tragedy, written, co-produced, and directed by Orson Welles. It stars Welles in the titular role, along with Jeanette Nolan (in her feature film debut) as Lady Macbeth, Dan O'Herlihy as Macduff, and Roddy McDowall as Malcolm. The film tells the story of the Scottish general who becomes the King of Scotland through treachery and murder.
+Produced and distributed by poverty row studio Republic Pictures, Macbeth utilized stylized expressionist and atmospheric production design to help compensate for its low-budget. The film's initial critical failure led Republic to re-edit the film against Welles' wishes, his original director's cut was eventually restored and released in 1980. Retrospective reviews have been far more positive, with Turner Classic Movies describing it as a "unique cinematic treasure."
 
 ## Run
 
@@ -34,8 +369,14 @@ sources:
 | Previewed from | — |
 | Closed | 1948-04-24 |
 | Performances | 29 |
-| Theatre | National Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | National Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,7 +388,13 @@ sources:
 | Caithness | Thomas Palmer |
 | Doctor | Russell Collins |
 | Duncan | Stephen Courtleigh |
-| Ensemble | Alan McKirdy, Dan Barton, Ken Sutton, Marcia Marcus, Sonny Curven, Whit Vernon, William Skelton |
+| Ensemble | Sonny Curven |
+| Ensemble | Whit Vernon |
+| Ensemble | William Skelton |
+| Ensemble | Alan McKirdy |
+| Ensemble | Dan Barton |
+| Ensemble | Ken Sutton |
+| Ensemble | Marcia Marcus |
 | Gentlewoman | Penelope Potter |
 | Lady Macbeth | Flora Robson |
 | Lady Macduff | Beatrice Straight |
@@ -59,15 +406,22 @@ sources:
 | Messenger | Robinson Stone |
 | Murderer | Paul Mann |
 | Old Man | Blair Cutting |
-| One of the Three | Harry Hess, Martin Balsam |
+| One of the Three | Harry Hess |
+| One of the Three | Martin Balsam |
 | Performer | Lamont Johnson |
 | Ross | Hector MacGregor |
 | Singer | Arthur Keegan |
 | Siward | John McQuade |
 | Watchman at Dunsinane | Michael Reilly |
-| Witch | Anne Hegira, Gillian Webb, Julie Harris |
+| Witch | Gillian Webb |
+| Witch | Anne Hegira |
+| Witch | Julie Harris |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -95,24 +449,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Guild |
 | producer (in association with) | Brian Doherty |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | William Shakespeare |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In the Middle Ages, Macbeth and Banquo are approached by the Three Witches. They address Macbeth, hailing him as the "Thane of Cawdor" and the future king of Scotland. King Duncan's men arrive and congratulate Macbeth of his victory, awarding him the title of Thane of Cawdor. Macbeth sends a letter to his wife about the Three Witches' prophecy, in which she questions whether Macbeth is capable of murdering Duncan.
+Duncan welcomes and praises Macbeth, declaring he will spend the night at Macbeth's castle. Later that night, Macbeth expresses discomfort with killing Duncan. Lady Macbeth overrides her husband's objections by challenging his manhood and persuades him to kill Duncan. Offscreen, Macbeth murders Duncan but returns back to his wife with the daggers. When Duncan is found dead, Macbeth frames Duncan's two servants by placing the bloody daggers on them. Remembering the prophecy, Banquo is suspicious of Macbeth's potential role in murdering Duncan. Returning to his wife, Macbeth expresses his guilt and he proclaims he will never be able to sleep again.
+Duncan's sons Malcolm and Donalbain have fled, in which Macbeth is crowned the new king of Scotland. Worried that Banquo's descendants would rule Scotland, Macbeth invites Banquo to a royal banquet. He sends two men to successfully murder Banquo, but his son Fleance escapes. At the banquet, Macbeth becomes haunted after seeing Banquo's ghost. The others panic at Macbeth raging at an empty chair, until a desperate Lady Macbeth tells them that her husband is merely afflicted with a harmless malady.
+Enraged, Macbeth is warned by the Three Witches to beware of Macduff, who has fled to England. Macbeth frames Macduff as a traitor and sends soldiers to kill him. When the soldiers arrive at Macduff's castle, everyone is put to death, including Lady Macduff and their young son. Back in England, Ross informs Macduff that his family has been killed, to which Macduff swears revenge. Together, with Malcolm and Donalbain, they return to Scotland with a massive army to wage war against Macbeth.
+Back in Scotland, Macbeth learns of the approaching English army and has a doctor tend to Lady Macbeth, who is suffering from hallucinations. Wracked with guilt over the murders, Lady Macbeth sleepwalks throughout the castle and falls over a steep cliff to her death. Shortly after, the English army invade, covering themselves by cutting down tree branches. They storm the castle, where Macduff battles Macbeth in a sword fight. Macduff beheads Macbeth, and Ross presents the crown to Malcolm.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Macbeth (1948 film)](https://en.wikipedia.org/wiki/Macbeth_%281948_film%29) (CC BY-SA).

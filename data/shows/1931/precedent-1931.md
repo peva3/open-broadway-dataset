@@ -1,25 +1,247 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315531"
 title: "Precedent"
 slug: "precedent-1931"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1931-04-14"
-closing_date: null
-preview_date: null
-performances: 184
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Provincetown Playhouse"
-  city: "New York"
-  id: "7439"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-04-14"
+  closing: null
+counts:
+  previews: null
+  performances: 184
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Provincetown Playhouse"
+      city: "New York"
+      start: "1931-04-14"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Governor"
+      performer: "Ben Roberts"
+      person_id: "9279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Callahan"
+      performer: "Charles Harrison"
+      person_id: "16449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Travers"
+      performer: "Charles Newsom"
+      person_id: "16786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fremont"
+      performer: "Clyde Franklin"
+      person_id: "19209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Delaney"
+      performer: "Ellen Hall"
+      person_id: "29937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Compton"
+      performer: "Elwyn Harvey"
+      person_id: "30511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stewart"
+      performer: "Frank Ford"
+      person_id: "35457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Hunter"
+      performer: "George Farren"
+      person_id: "38707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ketcham"
+      performer: "George Price"
+      person_id: "39260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim"
+      performer: "Ira Silver"
+      person_id: "48373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Officer"
+      performer: "James Wright"
+      person_id: "52312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Harris"
+      performer: "Jess Sidney"
+      person_id: "55088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rossman"
+      performer: "John Bennett"
+      person_id: "56889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge McInerny"
+      performer: "Kirk Brown Jr."
+      person_id: "63923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Preston's Secretary"
+      performer: "Lee Nugent"
+      person_id: "65691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maybelle Jones"
+      performer: "Louise White"
+      person_id: "69658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Evans"
+      performer: "Nell Harrison"
+      person_id: "84216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delaney"
+      performer: "Dana Tracey"
+      person_id: "96660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Preston"
+      performer: "Walter Green"
+      person_id: "109082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riley"
+      performer: "William Bonelli"
+      person_id: "110274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Graham"
+      performer: "William Gregory"
+      person_id: "110710"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Walter Hart"
+      person_id: "109097"
+  producers:
+    - role: "producer"
+      name: "Sidney Harmon"
+      person_id: "100106"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Precedent
@@ -34,8 +256,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 184 |
-| Theatre | Provincetown Playhouse |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Provincetown Playhouse, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -63,7 +291,15 @@ sources:
 | Stewart | Frank Ford |
 | Travers | Charles Newsom |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -71,11 +307,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Walter Hart |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Sidney Harmon |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -83,19 +331,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | IJ Golden |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

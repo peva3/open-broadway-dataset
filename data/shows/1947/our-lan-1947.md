@@ -1,25 +1,345 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321004"
 title: "Our Lan'"
 slug: "our-lan-1947"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1947-09-27"
-closing_date: "1947-11-01"
-preview_date: null
-performances: 41
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1947-09-27"
+  closing: "1947-11-01"
+counts:
+  previews: null
+  performances: 41
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1947-09-27"
+      end: "1947-11-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Joe Ross"
+      performer: "Augustus Smith"
+      person_id: "7743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minnie"
+      performer: "Blanche Christopher"
+      person_id: "11754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hank Saunders"
+      performer: "Charles Lillienthal"
+      person_id: "16646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lem"
+      performer: "Chauncey Reynolds"
+      person_id: "17444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beulah"
+      performer: "Dolores Woodward"
+      person_id: "23843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dosia"
+      performer: "Edith Atuka Reid"
+      person_id: "26997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chester"
+      performer: "Edmund Cambridge"
+      person_id: "27282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Setlow"
+      performer: "Emory Richardson"
+      person_id: "30991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah"
+      performer: "Estelle Rolle Evans"
+      person_id: "31808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabe Peltier"
+      performer: "Ferman Phillips"
+      person_id: "33678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Burkhardt"
+      performer: "Frank Tweddell"
+      person_id: "36030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Stewart"
+      performer: "Gene O'Donnell"
+      person_id: "38002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cotton Broker"
+      performer: "Graham Velsey"
+      person_id: "41789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James"
+      performer: "Harold Conklin"
+      person_id: "43240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edgar Price"
+      performer: "Irving Barnes"
+      person_id: "48719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Bryant"
+      performer: "Jack Becker"
+      person_id: "50070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oliver Webster"
+      performer: "James Harwood"
+      person_id: "51628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Taggart"
+      performer: "Jay Brooks"
+      person_id: "53252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Libeth Arbarbanel"
+      performer: "Julie Haydon"
+      person_id: "61185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emanuel Price"
+      performer: "Louis Peterson"
+      person_id: "69224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roxanna"
+      performer: "Margo Washington"
+      person_id: "72863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth"
+      performer: "Martha Evans"
+      person_id: "75076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice"
+      performer: "Mary Lucy McBride"
+      person_id: "76025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Rebel Soldier"
+      performer: "Michael Higgins"
+      person_id: "78763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delphine"
+      performer: "Muriel Smith"
+      person_id: "82993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Rebel Soldier"
+      performer: "Nathan Adler"
+      person_id: "83907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha"
+      performer: "Paula Oliver"
+      person_id: "88165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ollie Webster"
+      performer: "Richard Angarola"
+      person_id: "92474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daddy Sykes"
+      performer: "Service Bell"
+      person_id: "99326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yank Sergeant"
+      performer: "Stuart Hoover"
+      person_id: "101837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patsy Ross"
+      performer: "Theresa Merritt"
+      person_id: "104254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellen"
+      performer: "Valerie Black"
+      person_id: "106580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgana"
+      performer: "Virginia Chapman"
+      person_id: "107827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Veasey"
+      person_id: "111639"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Joshua Lee"
+      person_id: "60362"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Edward R Mitchell"
+      person_id: "28231"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+  producers:
+    - role: "producer"
+      name: "Louis J Singer"
+      person_id: "69132"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Our Lan'
@@ -34,8 +354,14 @@ sources:
 | Previewed from | — |
 | Closed | 1947-11-01 |
 | Performances | 41 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -76,7 +402,11 @@ sources:
 | Tom Taggart | Jay Brooks |
 | Yank Sergeant | Stuart Hoover |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -102,24 +432,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Louis J Singer |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Theodore Ward |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

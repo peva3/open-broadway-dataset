@@ -1,25 +1,247 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320638"
 title: "Delicate Story"
 slug: "delicate-story-1940"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1940-12-04"
-closing_date: "1940-12-28"
-preview_date: null
-performances: 29
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Henry Miller's Theatre"
-  city: "New York"
-  id: "5039"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1940-12-04"
+  closing: "1940-12-28"
+counts:
+  previews: null
+  performances: 29
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Henry Miller's Theatre"
+      city: "New York"
+      start: "1940-12-04"
+      end: "1940-12-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Tony"
+      performer: "Alfred Etcheverry"
+      person_id: "2926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron"
+      performer: "Arnold Korff"
+      person_id: "6715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Benard"
+      performer: "Carlotta Nillson"
+      person_id: "14556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Cristof"
+      performer: "Edna Best"
+      person_id: "27382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Clermont"
+      performer: "Florence Fair"
+      person_id: "34025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Office Attendant"
+      performer: "Gordon Nelson"
+      person_id: "41329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Cristof Child"
+      performer: "Haldor deBecker"
+      person_id: "42955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Captain"
+      performer: "Harry Gribbon"
+      person_id: "44006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Physician"
+      performer: "Harry Irvine"
+      person_id: "44079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant Girl"
+      performer: "Jacqueline Clarke"
+      person_id: "50938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Cristof"
+      performer: "Jay Fassett"
+      person_id: "53269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oliver Odry"
+      performer: "John Craven"
+      person_id: "57182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Lacroix"
+      performer: "Katherine Grey"
+      person_id: "62266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Summons Server"
+      performer: "Leslie King"
+      person_id: "66712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Gola"
+      performer: "May Thomas"
+      person_id: "77792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank"
+      performer: "Milton Neil"
+      person_id: "80113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "College Girl"
+      performer: "Natalie Thompson"
+      person_id: "83854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Cristof Child"
+      performer: "Norma Clerc"
+      person_id: "85276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pip"
+      performer: "Norman Tokar"
+      person_id: "85508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Girl"
+      performer: "Patsy O'Shea"
+      person_id: "87314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laborer"
+      performer: "Thomas Brown"
+      person_id: "104372"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - department: "design"
+      role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Delicate Story
@@ -34,8 +256,14 @@ sources:
 | Previewed from | — |
 | Closed | 1940-12-28 |
 | Performances | 29 |
-| Theatre | Henry Miller's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Henry Miller's Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -63,7 +291,15 @@ sources:
 | Summons Server | Leslie King |
 | Tony | Alfred Etcheverry |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -77,24 +313,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Raymond Sovey |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Ferenc Molnár |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

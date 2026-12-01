@@ -1,25 +1,209 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314197"
 title: "The Royal Box"
 slug: "the-royal-box-1928"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1928-11-20"
-closing_date: null
-preview_date: null
-performances: 39
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belmont Theatre"
-  city: "New York"
-  id: "5624"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-11-20"
+  closing: null
+counts:
+  previews: null
+  performances: 39
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belmont Theatre"
+      city: "New York"
+      start: "1928-11-20"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Footman"
+      performer: "A Syms"
+      person_id: "347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Davis"
+      performer: "Alexander F Frank"
+      person_id: "2613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Call Boy"
+      performer: "Carl Vose"
+      person_id: "14407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Robert"
+      performer: "Catherine Proctor"
+      person_id: "15444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Bassett"
+      performer: "Charles Penman"
+      person_id: "16827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Baker"
+      performer: "Daisy Belmore"
+      person_id: "20437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ebba"
+      performer: "Don Currie"
+      person_id: "23937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailiff Tips"
+      performer: "Elwyn Eaton"
+      person_id: "30510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Celia Pryse"
+      performer: "Franc Hale"
+      person_id: "34507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy Widgetts"
+      performer: "Frank Henderson"
+      person_id: "35555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "H.R.H. the Prince of Wales"
+      performer: "Hugh Huntley"
+      person_id: "47679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess Helen Felsen"
+      performer: "Lulu Mae Hubbard"
+      person_id: "70206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Felsen"
+      performer: "Manart Kippen"
+      person_id: "71844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stage Manager"
+      performer: "Richard Ranier"
+      person_id: "93072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Clarence"
+      performer: "Walker Whiteside"
+      person_id: "108803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rickards"
+      performer: "William Dunne"
+      person_id: "110530"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Walter Whiteside"
+      person_id: "109366"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Royal Box
@@ -34,8 +218,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 39 |
-| Theatre | Belmont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belmont Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -58,7 +248,15 @@ sources:
 | Stage Manager | Richard Ranier |
 | Tommy Widgetts | Frank Henderson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -66,25 +264,58 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Walter Whiteside |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Charles Coghlan |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

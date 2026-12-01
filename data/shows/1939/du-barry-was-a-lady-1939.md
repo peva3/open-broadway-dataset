@@ -1,30 +1,574 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4334"
 title: "Du Barry Was A Lady"
 slug: "du-barry-was-a-lady-1939"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1939-12-06"
-closing_date: "1940-12-12"
-preview_date: null
-performances: 408
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "46th Street Theatre"
-  city: "New York"
-  id: "6906"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1939-12-06"
+  closing: "1940-12-12"
+counts:
+  previews: null
+  performances: 408
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "46th Street Theatre"
+      city: "New York"
+      start: "1939-12-06"
+      end: "1940-12-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble/Other Roles"
+      performer: "Adele Jergens"
+      person_id: "1004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Anne Graham"
+      person_id: "5828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Arlyne Varden"
+      person_id: "6627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cosette"
+      performer: "Audrey Palmer"
+      person_id: "7637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Barbara Pond"
+      person_id: "8356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charley/His Royal Highness, The Dauphin of France"
+      performer: "Benny Baker"
+      person_id: "9492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "His Most Royal Majesty, The King of France"
+      performer: "Bert Lahr"
+      person_id: "9880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. La Marquise du Pont L'Eveque"
+      performer: "Betty Allen"
+      person_id: "10454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Barton"
+      performer: "Betty Grable"
+      person_id: "10615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Beverly Hosier"
+      person_id: "10936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Boris Butleroff"
+      person_id: "12481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Carl Nicholas"
+      person_id: "14348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Charles Walter"
+      person_id: "17118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Norton"
+      performer: "Charles Walters"
+      person_id: "17119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "David Shelly"
+      person_id: "22277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Don Liberto"
+      person_id: "24022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Dorothea Jackson"
+      person_id: "24807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Douglas Hawkins"
+      person_id: "25684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Edith Turgell"
+      person_id: "27220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "May Daly"
+      performer: "Ethel Merman"
+      person_id: "32134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Evelyn Bonefine"
+      person_id: "32813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Frances Krell"
+      person_id: "34708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Gene Ashley"
+      person_id: "37894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Todd"
+      performer: "Geraldine Spreckels"
+      person_id: "40012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Gloria Arden"
+      person_id: "41020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Gloria Martin"
+      person_id: "41105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Harold Cromer"
+      person_id: "43243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Helen Bennett"
+      person_id: "45003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Hugh Cameron"
+      person_id: "47644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An International"
+      performer: "Jack Stanton"
+      person_id: "50678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Baronne de Brie"
+      performer: "Jacqueline Franc"
+      person_id: "50952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Jane Sproule"
+      person_id: "52761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Jane Sprowl"
+      person_id: "52762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Le Princesse Gruyere"
+      performer: "Janice Carter"
+      person_id: "52977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. La Duchesse de Villardel"
+      performer: "Jean Moorehead"
+      person_id: "53675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Joel Friend"
+      person_id: "56578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henri"
+      performer: "Johnny Barnes"
+      person_id: "58905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Kay Sutton"
+      person_id: "62888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Lewis Turner"
+      person_id: "67068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Gray"
+      performer: "Marguerite Benton"
+      person_id: "72917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Marie Vannemen"
+      person_id: "73738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Marion Harvey"
+      person_id: "74085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Mary Daniels"
+      person_id: "75695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Mel Kacher"
+      person_id: "78014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Nancy Knott"
+      person_id: "83517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Nina Wayler"
+      person_id: "84992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Patricia Knight"
+      person_id: "87029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Paul Thorne"
+      person_id: "88043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An International"
+      performer: "Peter Holliday"
+      person_id: "89227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Ronald Graham"
+      person_id: "95760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Ronda Gale"
+      person_id: "95834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Roy Ross"
+      person_id: "96621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Russell Georgiev"
+      person_id: "96945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Ruth Bond"
+      person_id: "97063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Stanley Grill"
+      person_id: "100883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Stella Clauson"
+      person_id: "101049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Tilda Getze"
+      person_id: "104901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Tito Renaldo"
+      person_id: "105170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Virginia Cheneval"
+      person_id: "107830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Kelly"
+      performer: "Walter Armin"
+      person_id: "108917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "William Vaux"
+      person_id: "111638"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "music arranger (additional arrangements)"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Edgar McGregor"
+      person_id: "26932"
+    - department: "direction"
+      role: "orchestra director"
+      name: "Gene Salzer"
+      person_id: "38032"
+    - department: "direction"
+      role: "choreographer"
+      name: "\"i\" Robert Alton"
+      person_id: "93689"
+    - department: "design"
+      role: "lighting designer"
+      name: "Albert A Ostrander"
+      person_id: "1992"
+    - department: "design"
+      role: "scenic designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+  producers:
+    - role: "producer"
+      name: "BG DeSylva"
+      person_id: "7993"
+  crew:
+    - role: "stage manager"
+      name: "Dan Brennan"
+      person_id: "20602"
+    - role: "general stage manager"
+      name: "Sam Ledner"
+      person_id: "98134"
+    - role: "assistant stage manager"
+      name: "William Torpey"
+      person_id: "111612"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Du Barry Was a Lady"
+  url: "https://en.wikipedia.org/wiki/Du_Barry_Was_a_Lady"
+  pageid: 2160436
+  match_score: 7
+  summary: "Du Barry Was a Lady is a Broadway musical, with music and lyrics by Cole Porter, and the book by Herbert Fields and Buddy DeSylva. The musical starred Bert Lahr, Ethel Merman and Betty Grable, and the song \"Friendship\" was one of the highlights. The musical was made into the 1943 Technicolor film Du Barry Was a Lady, starring Red Skelton, Lucille Ball, Gene Kelly, and Tommy Dorsey and his orchestra."
+  plot: "A washroom attendant, Louis Blore, has won a sweepstakes, and subsequently quits his job. He is in love with the nightclub singer May Daly, but she is in love with Alex Barton.  Alex is the brother of her friend Alice, who is in love with Harry Norton. Meanwhile, Alex is unhappily married to Ann. Charley, Louis's replacement, suggests that Louis slip Alex a Mickey Finn. While trying to do so, Louis inadvertently drinks the Mickey Finn, falls asleep, and dreams he is King Louis XV of France, and that May is Madame du Barry.\nIn his dream, Charley becomes the Dauphin (later Louis XVI) and Harry becomes the captain of the guard, with Ann as Du Barry's lady-in-waiting, and Alex as a peasant who wrote a rude song about The King and Du Barry (the title song: \"Du Barry Was a Lady\"). Eventually after various entanglements (including the Dauphin's shooting the King in the posterior with a bow and arrow), Louis wakes up and realizes that Alex is the man for May. He uses the last of his winnings to pay for Alex's divorce from Ann, and (with Charley having just quit his job) goes back to being a washroom attendant."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Du Barry Was A Lady
 
 *Original musical · opened 06 December 1939 at the 46th Street Theatre, New York*
+
+## Summary
+
+Du Barry Was a Lady is a Broadway musical, with music and lyrics by Cole Porter, and the book by Herbert Fields and Buddy DeSylva. The musical starred Bert Lahr, Ethel Merman and Betty Grable, and the song "Friendship" was one of the highlights. The musical was made into the 1943 Technicolor film Du Barry Was a Lady, starring Red Skelton, Lucille Ball, Gene Kelly, and Tommy Dorsey and his orchestra.
 
 ## Run
 
@@ -34,22 +578,71 @@ sources:
 | Previewed from | — |
 | Closed | 1940-12-12 |
 | Performances | 408 |
-| Theatre | 46th Street Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | 46th Street Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Alice Barton | Betty Grable |
-| An International | Jack Stanton, Peter Holliday |
+| An International | Jack Stanton |
+| An International | Peter Holliday |
 | Ann Todd | Geraldine Spreckels |
 | Bill Kelly | Walter Armin |
 | Charley/His Royal Highness, The Dauphin of France | Benny Baker |
 | Cosette | Audrey Palmer |
-| Dancing Boy | Boris Butleroff, Mel Kacher, Paul Thorne, Stanley Grill, Tito Renaldo, William Vaux |
-| Dancing Girl | Beverly Hosier, Dorothea Jackson, Edith Turgell, Evelyn Bonefine, Gloria Martin, Jane Sproule, Jane Sprowl, Marion Harvey, Mary Daniels, Nancy Knott, Patricia Knight, Ruth Bond, Tilda Getze |
-| Ensemble/Other Roles | Adele Jergens, Anne Graham, Arlyne Varden, Barbara Pond, Carl Nicholas, Charles Walter, David Shelly, Don Liberto, Douglas Hawkins, Frances Krell, Gene Ashley, Gloria Arden, Harold Cromer, Helen Bennett, Hugh Cameron, Joel Friend, Kay Sutton, Lewis Turner, Marie Vannemen, Nina Wayler, Ronald Graham, Ronda Gale, Roy Ross, Russell Georgiev, Stella Clauson, Virginia Cheneval |
+| Dancing Boy | Stanley Grill |
+| Dancing Boy | Tito Renaldo |
+| Dancing Boy | William Vaux |
+| Dancing Boy | Boris Butleroff |
+| Dancing Boy | Mel Kacher |
+| Dancing Boy | Paul Thorne |
+| Dancing Girl | Tilda Getze |
+| Dancing Girl | Beverly Hosier |
+| Dancing Girl | Dorothea Jackson |
+| Dancing Girl | Edith Turgell |
+| Dancing Girl | Evelyn Bonefine |
+| Dancing Girl | Gloria Martin |
+| Dancing Girl | Jane Sproule |
+| Dancing Girl | Jane Sprowl |
+| Dancing Girl | Marion Harvey |
+| Dancing Girl | Mary Daniels |
+| Dancing Girl | Nancy Knott |
+| Dancing Girl | Patricia Knight |
+| Dancing Girl | Ruth Bond |
+| Ensemble/Other Roles | Adele Jergens |
+| Ensemble/Other Roles | Stella Clauson |
+| Ensemble/Other Roles | Virginia Cheneval |
+| Ensemble/Other Roles | Carl Nicholas |
+| Ensemble/Other Roles | Charles Walter |
+| Ensemble/Other Roles | David Shelly |
+| Ensemble/Other Roles | Don Liberto |
+| Ensemble/Other Roles | Douglas Hawkins |
+| Ensemble/Other Roles | Frances Krell |
+| Ensemble/Other Roles | Gene Ashley |
+| Ensemble/Other Roles | Gloria Arden |
+| Ensemble/Other Roles | Harold Cromer |
+| Ensemble/Other Roles | Helen Bennett |
+| Ensemble/Other Roles | Hugh Cameron |
+| Ensemble/Other Roles | Joel Friend |
+| Ensemble/Other Roles | Anne Graham |
+| Ensemble/Other Roles | Kay Sutton |
+| Ensemble/Other Roles | Arlyne Varden |
+| Ensemble/Other Roles | Lewis Turner |
+| Ensemble/Other Roles | Marie Vannemen |
+| Ensemble/Other Roles | Barbara Pond |
+| Ensemble/Other Roles | Nina Wayler |
+| Ensemble/Other Roles | Ronald Graham |
+| Ensemble/Other Roles | Ronda Gale |
+| Ensemble/Other Roles | Roy Ross |
+| Ensemble/Other Roles | Russell Georgiev |
 | Harry Norton | Charles Walters |
 | Henri | Johnny Barnes |
 | His Most Royal Majesty, The King of France | Bert Lahr |
@@ -60,7 +653,11 @@ sources:
 | Mme. La Marquise du Pont L'Eveque | Betty Allen |
 | Mme. Le Princesse Gruyere | Janice Carter |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -101,6 +698,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general stage manager | Sam Ledner |
 | stage manager | Dan Brennan |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -110,17 +711,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Herbert Fields |
 | music contractor | Sol Gusikoff |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A washroom attendant, Louis Blore, has won a sweepstakes, and subsequently quits his job. He is in love with the nightclub singer May Daly, but she is in love with Alex Barton.  Alex is the brother of her friend Alice, who is in love with Harry Norton. Meanwhile, Alex is unhappily married to Ann. Charley, Louis's replacement, suggests that Louis slip Alex a Mickey Finn. While trying to do so, Louis inadvertently drinks the Mickey Finn, falls asleep, and dreams he is King Louis XV of France, and that May is Madame du Barry.
+In his dream, Charley becomes the Dauphin (later Louis XVI) and Harry becomes the captain of the guard, with Ann as Du Barry's lady-in-waiting, and Alex as a peasant who wrote a rude song about The King and Du Barry (the title song: "Du Barry Was a Lady"). Eventually after various entanglements (including the Dauphin's shooting the King in the posterior with a bow and arrow), Louis wakes up and realizes that Alex is the man for May. He uses the last of his winnings to pay for Alex's divorce from Ann, and (with Charley having just quit his job) goes back to being a washroom attendant.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Du Barry Was a Lady](https://en.wikipedia.org/wiki/Du_Barry_Was_a_Lady) (CC BY-SA).

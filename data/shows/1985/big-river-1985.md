@@ -1,30 +1,976 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3516"
 title: "Big River"
 slug: "big-river-1985"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1985-04-25"
-closing_date: "1987-09-20"
-preview_date: null
-performances: 1005
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Eugene O'Neill Theatre"
-  city: "New York"
-  id: "5032"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1985-04-25"
+  closing: "1987-09-20"
+counts:
+  previews: null
+  performances: 1005
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Eugene O'Neill Theatre"
+      city: "New York"
+      start: "1985-04-25"
+      end: "1987-09-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Joanna Wilkes"
+      performer: "Andi Henig"
+      person_id: "4510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Andrew Hill Newman"
+      person_id: "4719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Aramis Estevez"
+      person_id: "6433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The King"
+      performer: "Bob Gunton"
+      person_id: "12012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice"
+      performer: "Carol Dennis"
+      person_id: "14706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Huckleberry Finn"
+      performer: "Daniel H Jenkins"
+      person_id: "20937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man on a Skiff"
+      performer: "Elmore James"
+      person_id: "30179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Watson"
+      performer: "Evalyn Baron"
+      person_id: "32691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill"
+      performer: "Franz Jones"
+      person_id: "36249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "George Merritt"
+      person_id: "39130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "Gordon Connell"
+      person_id: "41258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jennifer Leigh Warren"
+      person_id: "54563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hired Hand"
+      performer: "John Goodman"
+      person_id: "57573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Sawyer"
+      performer: "John Short"
+      person_id: "58554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andy"
+      performer: "Michael Brian Dunn"
+      person_id: "78491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Jane Wilkes"
+      performer: "Patti Cohenour"
+      person_id: "87339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Wilkes"
+      performer: "Peggy Harmon"
+      person_id: "88578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Silas Phelps"
+      performer: "Ralph Byers"
+      person_id: "91024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man on a Skiff"
+      performer: "Reathel Bean"
+      person_id: "91845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Duke"
+      performer: "René Auberjonois"
+      person_id: "92259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim"
+      performer: "Ron Richardson"
+      person_id: "95680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Widow Douglas"
+      performer: "Susan Browning"
+      person_id: "102044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hank"
+      performer: "William Youmans"
+      person_id: "111739"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical supervisor"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Kenneth Kosek"
+      person_id: "63378"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Linda Twine"
+      person_id: "67833"
+    - department: "music"
+      role: "lyricist"
+      name: "Roger Miller"
+      person_id: "95426"
+    - department: "direction"
+      role: "fight director"
+      name: "B H Barry"
+      person_id: "7920"
+    - department: "direction"
+      role: "associate director"
+      name: "Coy Middlebrook"
+      person_id: "19919"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Dan Dinero"
+      person_id: "20634"
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "choreographer"
+      name: "Janet Watson"
+      person_id: "52962"
+    - department: "direction"
+      role: "roundabout director of artistic development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "roundabout associate artistic director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "design"
+      role: "hair designer"
+      name: "Angela Gari"
+      person_id: "4952"
+    - department: "design"
+      role: "make-up designer"
+      name: "Ann Belsky"
+      person_id: "5196"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Caroline Quiroga"
+      person_id: "14954"
+    - department: "design"
+      role: "costume designer"
+      name: "David R Zyla"
+      person_id: "22173"
+    - department: "design"
+      role: "scenic designer"
+      name: "Heidi Landesman"
+      person_id: "44929"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Janet Smith"
+      person_id: "52948"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "assistant hair and wig designer"
+      name: "Joyce Ann Litrell"
+      person_id: "60479"
+    - department: "design"
+      role: "sound designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Randall Parsons"
+      person_id: "91301"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Riddell"
+      person_id: "93084"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "\"iv\" Robert Shaw"
+      person_id: "94806"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Deaf West Theatre"
+      person_id: "22553"
+    - role: "associate producer"
+      name: "Fred Mayerson"
+      person_id: "36542"
+  crew:
+    - role: "stage manager"
+      name: "C Scott Crawford"
+      person_id: "13838"
+    - role: "production stage manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - role: "assistant stage manager"
+      name: "Marianne Cane"
+      person_id: "73274"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1985-06-09"
+  last_week: "1987-09-20"
+  weeks: 120
+  total_gross: 25918125
+  total_attendance: 783628
+  total_performances: 960
+  average_ticket: 33.07
+  average_capacity_pct: 80.2
+  best_week: "1985-12-29"
+  best_week_gross: 325070
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1985-06-09"
+      gross: 255386
+      attendance: 7992
+      capacity_pct: 98.13
+      performances: 8
+    - week: "1985-06-16"
+      gross: 264247
+      attendance: 7952
+      capacity_pct: 97.64
+      performances: 8
+    - week: "1985-06-23"
+      gross: 273593
+      attendance: 8071
+      capacity_pct: 99.1
+      performances: 8
+    - week: "1985-06-30"
+      gross: 292678
+      attendance: 8205
+      capacity_pct: 100.75
+      performances: 8
+    - week: "1985-07-07"
+      gross: 267335
+      attendance: 7874
+      capacity_pct: 96.68
+      performances: 8
+    - week: "1985-07-14"
+      gross: 285309
+      attendance: 8169
+      capacity_pct: 100.31
+      performances: 8
+    - week: "1985-07-21"
+      gross: 282254
+      attendance: 8206
+      capacity_pct: 100.76
+      performances: 8
+    - week: "1985-07-28"
+      gross: 296883
+      attendance: 8206
+      capacity_pct: 100.76
+      performances: 8
+    - week: "1985-08-04"
+      gross: 292503
+      attendance: 8120
+      capacity_pct: 99.71
+      performances: 8
+    - week: "1985-08-11"
+      gross: 300266
+      attendance: 8146
+      capacity_pct: 100.02
+      performances: 8
+    - week: "1985-08-18"
+      gross: 307622
+      attendance: 8152
+      capacity_pct: 100.1
+      performances: 8
+    - week: "1985-08-25"
+      gross: 306577
+      attendance: 8134
+      capacity_pct: 99.88
+      performances: 8
+    - week: "1985-09-01"
+      gross: 303347
+      attendance: 8140
+      capacity_pct: 99.95
+      performances: 8
+    - week: "1985-09-08"
+      gross: 252347
+      attendance: 7342
+      capacity_pct: 90.15
+      performances: 8
+    - week: "1985-09-15"
+      gross: 272763
+      attendance: 7692
+      capacity_pct: 94.45
+      performances: 8
+    - week: "1985-09-22"
+      gross: 259864
+      attendance: 7455
+      capacity_pct: 91.54
+      performances: 8
+    - week: "1985-09-29"
+      gross: 265438
+      attendance: 7639
+      capacity_pct: 93.8
+      performances: 8
+    - week: "1985-10-06"
+      gross: 286174
+      attendance: 7782
+      capacity_pct: 95.56
+      performances: 8
+    - week: "1985-10-13"
+      gross: 303231
+      attendance: 8110
+      capacity_pct: 99.58
+      performances: 8
+    - week: "1985-10-20"
+      gross: 297818
+      attendance: 8073
+      capacity_pct: 99.13
+      performances: 8
+    - week: "1985-10-27"
+      gross: 300103
+      attendance: 8085
+      capacity_pct: 99.28
+      performances: 8
+    - week: "1985-11-03"
+      gross: 280332
+      attendance: 7788
+      capacity_pct: 95.63
+      performances: 8
+    - week: "1985-11-10"
+      gross: 294612
+      attendance: 8141
+      capacity_pct: 99.96
+      performances: 8
+    - week: "1985-11-17"
+      gross: 288633
+      attendance: 7879
+      capacity_pct: 96.75
+      performances: 8
+    - week: "1985-11-24"
+      gross: 295406
+      attendance: 8151
+      capacity_pct: 100.09
+      performances: 8
+    - week: "1985-12-01"
+      gross: 319253
+      attendance: 8206
+      capacity_pct: 100.76
+      performances: 8
+    - week: "1985-12-08"
+      gross: 311713
+      attendance: 8203
+      capacity_pct: 100.72
+      performances: 8
+    - week: "1985-12-15"
+      gross: 288933
+      attendance: 7963
+      capacity_pct: 97.78
+      performances: 8
+    - week: "1985-12-22"
+      gross: 273729
+      attendance: 7358
+      capacity_pct: 90.35
+      performances: 8
+    - week: "1985-12-29"
+      gross: 325070
+      attendance: 8216
+      capacity_pct: 100.88
+      performances: 8
+    - week: "1986-01-05"
+      gross: 305798
+      attendance: 7703
+      capacity_pct: 94.58
+      performances: 8
+    - week: "1986-01-12"
+      gross: 226715
+      attendance: 6521
+      capacity_pct: 80.07
+      performances: 8
+    - week: "1986-01-19"
+      gross: 234974
+      attendance: 6956
+      capacity_pct: 85.41
+      performances: 8
+    - week: "1986-01-26"
+      gross: 185532
+      attendance: 5820
+      capacity_pct: 71.46
+      performances: 8
+    - week: "1986-02-02"
+      gross: 178404
+      attendance: 5751
+      capacity_pct: 70.62
+      performances: 8
+    - week: "1986-02-09"
+      gross: 172743
+      attendance: 5331
+      capacity_pct: 65.46
+      performances: 8
+    - week: "1986-02-16"
+      gross: 228091
+      attendance: 6594
+      capacity_pct: 80.97
+      performances: 8
+    - week: "1986-02-23"
+      gross: 213565
+      attendance: 6870
+      capacity_pct: 84.36
+      performances: 8
+    - week: "1986-03-02"
+      gross: 181186
+      attendance: 5835
+      capacity_pct: 71.65
+      performances: 8
+    - week: "1986-03-09"
+      gross: 190201
+      attendance: 6016
+      capacity_pct: 73.87
+      performances: 8
+    - week: "1986-03-16"
+      gross: 234356
+      attendance: 6926
+      capacity_pct: 85.04
+      performances: 8
+    - week: "1986-03-23"
+      gross: 229115
+      attendance: 6432
+      capacity_pct: 78.98
+      performances: 8
+    - week: "1986-03-30"
+      gross: 288438
+      attendance: 7944
+      capacity_pct: 97.54
+      performances: 8
+    - week: "1986-04-06"
+      gross: 261661
+      attendance: 7366
+      capacity_pct: 90.45
+      performances: 8
+    - week: "1986-04-13"
+      gross: 208047
+      attendance: 5850
+      capacity_pct: 71.83
+      performances: 8
+    - week: "1986-04-20"
+      gross: 221448
+      attendance: 6233
+      capacity_pct: 76.53
+      performances: 8
+    - week: "1986-04-27"
+      gross: 231870
+      attendance: 6522
+      capacity_pct: 80.08
+      performances: 8
+    - week: "1986-05-04"
+      gross: 216962
+      attendance: 6135
+      capacity_pct: 75.33
+      performances: 8
+    - week: "1986-05-11"
+      gross: 201338
+      attendance: 5844
+      capacity_pct: 71.76
+      performances: 8
+    - week: "1986-05-18"
+      gross: 214359
+      attendance: 6232
+      capacity_pct: 76.52
+      performances: 8
+    - week: "1986-05-25"
+      gross: 212044
+      attendance: 6331
+      capacity_pct: 77.74
+      performances: 8
+    - week: "1986-06-01"
+      gross: 173470
+      attendance: 5396
+      capacity_pct: 66.26
+      performances: 8
+    - week: "1986-06-08"
+      gross: 195811
+      attendance: 5860
+      capacity_pct: 71.95
+      performances: 8
+    - week: "1986-06-15"
+      gross: 199685
+      attendance: 6344
+      capacity_pct: 77.9
+      performances: 8
+    - week: "1986-06-22"
+      gross: 225947
+      attendance: 6967
+      capacity_pct: 85.55
+      performances: 8
+    - week: "1986-06-29"
+      gross: 209237
+      attendance: 6524
+      capacity_pct: 80.11
+      performances: 8
+    - week: "1986-07-06"
+      gross: 220552
+      attendance: 6368
+      capacity_pct: 78.19
+      performances: 8
+    - week: "1986-07-13"
+      gross: 226816
+      attendance: 7469
+      capacity_pct: 91.71
+      performances: 8
+    - week: "1986-07-20"
+      gross: 217225
+      attendance: 7107
+      capacity_pct: 87.27
+      performances: 8
+    - week: "1986-07-27"
+      gross: 210658
+      attendance: 6844
+      capacity_pct: 84.04
+      performances: 8
+    - week: "1986-08-03"
+      gross: 215921
+      attendance: 6924
+      capacity_pct: 85.02
+      performances: 8
+    - week: "1986-08-10"
+      gross: 242468
+      attendance: 7449
+      capacity_pct: 91.47
+      performances: 8
+    - week: "1986-08-17"
+      gross: 227026
+      attendance: 7273
+      capacity_pct: 89.31
+      performances: 8
+    - week: "1986-08-24"
+      gross: 210586
+      attendance: 7015
+      capacity_pct: 86.14
+      performances: 8
+    - week: "1986-08-31"
+      gross: 221802
+      attendance: 7218
+      capacity_pct: 88.63
+      performances: 8
+    - week: "1986-09-07"
+      gross: 106481
+      attendance: 2655
+      capacity_pct: 32.6
+      performances: 8
+    - week: "1986-09-14"
+      gross: 144713
+      attendance: 4523
+      capacity_pct: 55.54
+      performances: 8
+    - week: "1986-09-21"
+      gross: 153904
+      attendance: 4845
+      capacity_pct: 59.49
+      performances: 8
+    - week: "1986-09-28"
+      gross: 154138
+      attendance: 4705
+      capacity_pct: 57.77
+      performances: 8
+    - week: "1986-10-05"
+      gross: 136936
+      attendance: 4251
+      capacity_pct: 52.2
+      performances: 8
+    - week: "1986-10-12"
+      gross: 158200
+      attendance: 4800
+      capacity_pct: 58.94
+      performances: 8
+    - week: "1986-10-19"
+      gross: 197419
+      attendance: 6001
+      capacity_pct: 73.69
+      performances: 8
+    - week: "1986-10-26"
+      gross: 196903
+      attendance: 6389
+      capacity_pct: 78.45
+      performances: 8
+    - week: "1986-11-02"
+      gross: 155925
+      attendance: 4931
+      capacity_pct: 60.55
+      performances: 8
+    - week: "1986-11-09"
+      gross: 205818
+      attendance: 6367
+      capacity_pct: 78.18
+      performances: 8
+    - week: "1986-11-16"
+      gross: 192228
+      attendance: 6036
+      capacity_pct: 74.12
+      performances: 8
+    - week: "1986-11-23"
+      gross: 182010
+      attendance: 5784
+      capacity_pct: 71.02
+      performances: 8
+    - week: "1986-11-30"
+      gross: 271925
+      attendance: 7410
+      capacity_pct: 90.99
+      performances: 8
+    - week: "1986-12-07"
+      gross: 236613
+      attendance: 6948
+      capacity_pct: 85.31
+      performances: 8
+    - week: "1986-12-14"
+      gross: 213329
+      attendance: 6373
+      capacity_pct: 78.25
+      performances: 8
+    - week: "1986-12-21"
+      gross: 155551
+      attendance: 4929
+      capacity_pct: 60.52
+      performances: 8
+    - week: "1986-12-28"
+      gross: 240565
+      attendance: 6515
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1987-01-04"
+      gross: 238276
+      attendance: 7187
+      capacity_pct: 88.25
+      performances: 8
+    - week: "1987-01-11"
+      gross: 143411
+      attendance: 4723
+      capacity_pct: 57.99
+      performances: 8
+    - week: "1987-01-18"
+      gross: 178847
+      attendance: 5761
+      capacity_pct: 70.74
+      performances: 8
+    - week: "1987-01-25"
+      gross: 113274
+      attendance: 3797
+      capacity_pct: 46.62
+      performances: 8
+    - week: "1987-02-01"
+      gross: 115579
+      attendance: 3588
+      capacity_pct: 44.06
+      performances: 8
+    - week: "1987-02-08"
+      gross: 114721
+      attendance: 3581
+      capacity_pct: 43.97
+      performances: 8
+    - week: "1987-02-15"
+      gross: 171257
+      attendance: 5195
+      capacity_pct: 63.79
+      performances: 8
+    - week: "1987-02-22"
+      gross: 159100
+      attendance: 5413
+      capacity_pct: 66.47
+      performances: 8
+    - week: "1987-03-01"
+      gross: 121026
+      attendance: 4129
+      capacity_pct: 50.7
+      performances: 8
+    - week: "1987-03-08"
+      gross: 134981
+      attendance: 4606
+      capacity_pct: 56.56
+      performances: 8
+    - week: "1987-03-15"
+      gross: 172751
+      attendance: 5905
+      capacity_pct: 72.51
+      performances: 8
+    - week: "1987-03-22"
+      gross: 197767
+      attendance: 6529
+      capacity_pct: 80.17
+      performances: 8
+    - week: "1987-03-29"
+      gross: 200204
+      attendance: 6733
+      capacity_pct: 82.67
+      performances: 8
+    - week: "1987-04-05"
+      gross: 174520
+      attendance: 5881
+      capacity_pct: 72.21
+      performances: 8
+    - week: "1987-04-12"
+      gross: 176984
+      attendance: 5800
+      capacity_pct: 71.22
+      performances: 8
+    - week: "1987-04-19"
+      gross: 227038
+      attendance: 7267
+      capacity_pct: 89.23
+      performances: 8
+    - week: "1987-04-26"
+      gross: 218871
+      attendance: 7230
+      capacity_pct: 88.78
+      performances: 8
+    - week: "1987-05-03"
+      gross: 184678
+      attendance: 6138
+      capacity_pct: 75.37
+      performances: 8
+    - week: "1987-05-10"
+      gross: 176303
+      attendance: 6016
+      capacity_pct: 73.87
+      performances: 8
+    - week: "1987-05-17"
+      gross: 196410
+      attendance: 6437
+      capacity_pct: 79.04
+      performances: 8
+    - week: "1987-05-24"
+      gross: 195770
+      attendance: 6559
+      capacity_pct: 80.54
+      performances: 8
+    - week: "1987-05-31"
+      gross: 167225
+      attendance: 5970
+      capacity_pct: 73.31
+      performances: 8
+    - week: "1987-06-07"
+      gross: 181330
+      attendance: 6445
+      capacity_pct: 79.14
+      performances: 8
+    - week: "1987-06-14"
+      gross: 202450
+      attendance: 7280
+      capacity_pct: 89.39
+      performances: 8
+    - week: "1987-06-21"
+      gross: 190756
+      attendance: 6520
+      capacity_pct: 80.06
+      performances: 8
+    - week: "1987-06-28"
+      gross: 191719
+      attendance: 6561
+      capacity_pct: 80.56
+      performances: 8
+    - week: "1987-07-05"
+      gross: 133044
+      attendance: 5161
+      capacity_pct: 63.37
+      performances: 8
+    - week: "1987-07-12"
+      gross: 163726
+      attendance: 4550
+      capacity_pct: 55.87
+      performances: 8
+    - week: "1987-07-19"
+      gross: 163867
+      attendance: 5238
+      capacity_pct: 64.32
+      performances: 8
+    - week: "1987-07-26"
+      gross: 165463
+      attendance: 6105
+      capacity_pct: 74.96
+      performances: 8
+    - week: "1987-08-02"
+      gross: 162782
+      attendance: 5600
+      capacity_pct: 68.76
+      performances: 8
+    - week: "1987-08-09"
+      gross: 190905
+      attendance: 6392
+      capacity_pct: 78.49
+      performances: 8
+    - week: "1987-08-16"
+      gross: 183166
+      attendance: 6257
+      capacity_pct: 76.83
+      performances: 8
+    - week: "1987-08-23"
+      gross: 178988
+      attendance: 6063
+      capacity_pct: 74.45
+      performances: 8
+    - week: "1987-08-30"
+      gross: 187893
+      attendance: 6385
+      capacity_pct: 78.4
+      performances: 8
+    - week: "1987-09-06"
+      gross: 162467
+      attendance: 5786
+      capacity_pct: 71.05
+      performances: 8
+    - week: "1987-09-13"
+      gross: 150224
+      attendance: 5979
+      capacity_pct: 73.42
+      performances: 8
+    - week: "1987-09-20"
+      gross: 150224
+      attendance: 5979
+      capacity_pct: 73.42
+      performances: 8
+wikipedia:
+  title: "Big River (musical)"
+  url: "https://en.wikipedia.org/wiki/Big_River_%28musical%29"
+  pageid: 1206731
+  match_score: 13
+  summary: "Big River: The Adventures of Huckleberry Finn is a musical with music and lyrics by Roger Miller, and a book by William Hauptman.\nBased on Mark Twain's classic 1884 novel, Adventures of Huckleberry Finn, it features music in the bluegrass and country styles in keeping with the setting of the novel. The 1985 Broadway production ran for more than 1,000 performances and remained one of the few very successful American musicals in the mid-1980s among the emerging successes coming from Great Britain. Big River won seven Tony Awards, including Best Musical."
+  plot: "In pre-Civil War Missouri, near St. Petersburg, the vagabond child Huckleberry Finn describes the events by which Tom Sawyer and he had discovered a fortune. Huck has been adopted by the Widow Douglas and her unmarried sister Miss Watson, and his guardians, Judge Thatcher, Huck's best friend Tom Sawyer, and practically the entire town informs Huck that he needs to learn to read and write and read the Bible if he ever hopes to go to Heaven (\"Do Ya Wanna Go To Heaven?\"). The only one who does not attempt to pass judgment on Huck is Miss Watson's slave, Jim, who predicts that he will lead a life of \"considerable trouble and considerable joy\". Exasperated with the constraints on his daily life, Huck escapes his bedtime and steals away to Tom Sawyer's \"hideout\", an old cave. In the cave, Tom, Huck, and a group of their friends plan to form a band of robbers who will rampage around the countryside (\"The Boys\").\nHuck, on his way home, thinks about the confines of his life and his wish that he will find meaning in his life (\"Waitin' For the Light To Shine\"). Huck returns home in the darkness to find his Pap, a violent drunk waiting for him, who drags him off to his cabin in the woods. In his drunkenness, Pap swings from tomfoolery to extreme violence as he rails against a government that would take his son (and his son's money) away from him (\"Guv'ment\"). Pap attempts to kill Huck, hallucinating that he is the Angel of Death, but passes out in an inebriated mess.  The next day, Pap goes off to trade and Huck takes the opportunity to escape. He kills a pig and scatters the blood and gore around the cabin to make it appear as if he hss been murdered. Huck reflects that this is just the sort of thing Tom Sawyer would do, and Tom appears to sing a vaudeville-style turn about the usefulness of hogs (\"Hand for the Hog\").\nHuck flees to the nearby Jackson's Island, where he, alone, asserts his self-assurance (\"I, Huckleberry, Me\"), but Huck is not alone; Miss Watson's slave, Jim, is there, as well. He has run away to avoid being sold down the river to New Orleans. Despite his unease with the concept of abolitionism, Huck offers to help Jim reach freedom in the North. A posse is after Jim; with only moments to spare, they find a raft and get it afloat in the mighty Mississippi River (\"Muddy Water\").\nJim and Huck travel only at night and do not get far from Jackson's Island before they are reminded of the seriousness of their actions; a boat carrying runaway slaves back to their masters passes them in the night (\"The Crossing\"). The days are long as the two forge their way up the river.  They pass a flooded house, and a dead man floating in the water that Jim will not let Huck look at. As they sing of the beauty of the river (\"River in the Rain\") in a fog, they sail past the mouth of the Ohio — their path to freedom. Soon after, they pick up two drifters who commandeer the small raft as they escape the latest mob on their tail. The con men claim to be a Duke and a King, the long-lost heirs to the Duchy of Bridgewater and the French throne. Huck is intrigued by the delinquent \"royals\". The King and the Duke commandeer the raft and plot to sell Jim back into slavery for their own profit, unbeknownst to Huck (\"When the Sun Goes Down in the South\").\n\nHuck, Jim, the Duke, and the King wash ashore in Bricktown, Arkansas, and attempt to fleece the rubes they find. The Duke and King come up with a scheme to make money (\"The Royal Nonesuch\"), tricking the townspeople. By the end of the evening, Huck can appreciate a new way of life — the three are now several hundred dollars richer. When he returns to the raft, Huck plays a horrible trick on Jim by assuming the guise of a slave hunter. Unamused, Jim rebukes Huck for the first time. After some thought, Huck realizes that Jim, though a slave, is still a human being and deserves an apology (\"Worlds Apart\").\nThe King and Duke reappear to dragoon Huck into their next escapade. While Jim is, again, left …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Big River
 
 *Original musical · opened 25 April 1985 at the Eugene O'Neill Theatre, New York*
+
+## Summary
+
+Big River: The Adventures of Huckleberry Finn is a musical with music and lyrics by Roger Miller, and a book by William Hauptman.
+Based on Mark Twain's classic 1884 novel, Adventures of Huckleberry Finn, it features music in the bluegrass and country styles in keeping with the setting of the novel. The 1985 Broadway production ran for more than 1,000 performances and remained one of the few very successful American musicals in the mid-1980s among the emerging successes coming from Great Britain. Big River won seven Tony Awards, including Best Musical.
 
 ## Run
 
@@ -34,8 +980,14 @@ sources:
 | Previewed from | — |
 | Closed | 1987-09-20 |
 | Performances | 1,005 |
-| Theatre | Eugene O'Neill Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Eugene O'Neill Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,16 +997,19 @@ sources:
 | Andy | Michael Brian Dunn |
 | Bill | Franz Jones |
 | Doctor | Gordon Connell |
-| Ensemble | Aramis Estevez, Jennifer Leigh Warren |
+| Ensemble | Jennifer Leigh Warren |
+| Ensemble | Aramis Estevez |
 | Hank | William Youmans |
 | Hired Hand | John Goodman |
 | Huckleberry Finn | Daniel H Jenkins |
 | Jim | Ron Richardson |
 | Joanna Wilkes | Andi Henig |
-| Man on a Skiff | Elmore James, Reathel Bean |
+| Man on a Skiff | Elmore James |
+| Man on a Skiff | Reathel Bean |
 | Mary Jane Wilkes | Patti Cohenour |
 | Miss Watson | Evalyn Baron |
-| Performer | Andrew Hill Newman, George Merritt |
+| Performer | George Merritt |
+| Performer | Andrew Hill Newman |
 | Silas Phelps | Ralph Byers |
 | Susan Wilkes | Peggy Harmon |
 | The Duke | René Auberjonois |
@@ -62,7 +1017,11 @@ sources:
 | Tom Sawyer | John Short |
 | Widow Douglas | Susan Browning |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -127,6 +1086,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Frank Hartenstein |
 | stage manager | C Scott Crawford |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -143,17 +1106,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal coach | Marge Rivingston |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 120 |
+| First report | 1985-06-09 |
+| Last report | 1987-09-20 |
+| Total gross | $25,918,125 |
+| Paid attendance | 783,628 |
+| Reported performances | 960 |
+| Average ticket | $33.07 |
+| Average capacity | 80.2% |
+| Best week | 1985-12-29 · $325,070 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In pre-Civil War Missouri, near St. Petersburg, the vagabond child Huckleberry Finn describes the events by which Tom Sawyer and he had discovered a fortune. Huck has been adopted by the Widow Douglas and her unmarried sister Miss Watson, and his guardians, Judge Thatcher, Huck's best friend Tom Sawyer, and practically the entire town informs Huck that he needs to learn to read and write and read the Bible if he ever hopes to go to Heaven ("Do Ya Wanna Go To Heaven?"). The only one who does not attempt to pass judgment on Huck is Miss Watson's slave, Jim, who predicts that he will lead a life of "considerable trouble and considerable joy". Exasperated with the constraints on his daily life, Huck escapes his bedtime and steals away to Tom Sawyer's "hideout", an old cave. In the cave, Tom, Huck, and a group of their friends plan to form a band of robbers who will rampage around the countryside ("The Boys").
+Huck, on his way home, thinks about the confines of his life and his wish that he will find meaning in his life ("Waitin' For the Light To Shine"). Huck returns home in the darkness to find his Pap, a violent drunk waiting for him, who drags him off to his cabin in the woods. In his drunkenness, Pap swings from tomfoolery to extreme violence as he rails against a government that would take his son (and his son's money) away from him ("Guv'ment"). Pap attempts to kill Huck, hallucinating that he is the Angel of Death, but passes out in an inebriated mess.  The next day, Pap goes off to trade and Huck takes the opportunity to escape. He kills a pig and scatters the blood and gore around the cabin to make it appear as if he hss been murdered. Huck reflects that this is just the sort of thing Tom Sawyer would do, and Tom appears to sing a vaudeville-style turn about the usefulness of hogs ("Hand for the Hog").
+Huck flees to the nearby Jackson's Island, where he, alone, asserts his self-assurance ("I, Huckleberry, Me"), but Huck is not alone; Miss Watson's slave, Jim, is there, as well. He has run away to avoid being sold down the river to New Orleans. Despite his unease with the concept of abolitionism, Huck offers to help Jim reach freedom in the North. A posse is after Jim; with only moments to spare, they find a raft and get it afloat in the mighty Mississippi River ("Muddy Water").
+Jim and Huck travel only at night and do not get far from Jackson's Island before they are reminded of the seriousness of their actions; a boat carrying runaway slaves back to their masters passes them in the night ("The Crossing"). The days are long as the two forge their way up the river.  They pass a flooded house, and a dead man floating in the water that Jim will not let Huck look at. As they sing of the beauty of the river ("River in the Rain") in a fog, they sail past the mouth of the Ohio — their path to freedom. Soon after, they pick up two drifters who commandeer the small raft as they escape the latest mob on their tail. The con men claim to be a Duke and a King, the long-lost heirs to the Duchy of Bridgewater and the French throne. Huck is intrigued by the delinquent "royals". The King and the Duke commandeer the raft and plot to sell Jim back into slavery for their own profit, unbeknownst to Huck ("When the Sun Goes Down in the South").
+
+Huck, Jim, the Duke, and the King wash ashore in Bricktown, Arkansas, and attempt to fleece the rubes they find. The Duke and King come up with a scheme to make money ("The Royal Nonesuch"), tricking the townspeople. By the end of the evening, Huck can appreciate a new way of life — the three are now several hundred dollars richer. When he returns to the raft, Huck plays a horrible trick on Jim by assuming the guise of a slave hunter. Unamused, Jim rebukes Huck for the first time. After some thought, Huck realizes that Jim, though a slave, is still a human being and deserves an apology ("Worlds Apart").
+The King and Duke reappear to dragoon Huck into their next escapade. While Jim is, again, left …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Big River (musical)](https://en.wikipedia.org/wiki/Big_River_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

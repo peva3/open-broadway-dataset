@@ -1,30 +1,248 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322805"
 title: "Remains to Be Seen"
 slug: "remains-to-be-seen-1951"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1951-10-03"
-closing_date: "1952-03-22"
-preview_date: null
-performances: 199
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1951-10-03"
+  closing: "1952-03-22"
+counts:
+  previews: null
+  performances: 199
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1951-10-03"
+      end: "1952-03-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Detective Davis"
+      performer: "Alexander Lockwood"
+      person_id: "2656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Bright"
+      performer: "Edith Bell"
+      person_id: "27008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony Minetti"
+      performer: "Frank Campanella"
+      person_id: "35276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hideo Hayakawa"
+      performer: "Harry Shaw Lowe"
+      person_id: "44392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benjamin Goodman"
+      performer: "Howard Lindsay"
+      person_id: "47471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Clark"
+      performer: "Hugh Rennie"
+      person_id: "47727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waldo Walton"
+      performer: "Jackie Cooper"
+      person_id: "50791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jody Revere"
+      performer: "Janis Paige"
+      person_id: "53032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrolman Johnson"
+      performer: "John Bouie"
+      person_id: "56937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Fleming"
+      performer: "Joseph Latham"
+      person_id: "59750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Miller"
+      performer: "Karl Lukas"
+      person_id: "61914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Casey"
+      performer: "Kirk Brown Jr."
+      person_id: "63923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective Weiner"
+      performer: "Lew Herbert"
+      person_id: "66946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valeska Chauvel"
+      performer: "Madeleine Morka"
+      person_id: "71269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al"
+      performer: "Ossie Davis"
+      person_id: "86291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morris Rosenberg"
+      performer: "Paul Lipson"
+      person_id: "87786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Chester Delapp"
+      performer: "Ross Hertz"
+      person_id: "96397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Charles Gresham"
+      performer: "Warner Anderson"
+      person_id: "109455"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Bretaigne Windust"
+      person_id: "12773"
+    - department: "design"
+      role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "producer"
+      name: "Leland Hayward"
+      person_id: "65886"
+  crew:
+    - role: "stage manager"
+      name: "Hugh Rennie"
+      person_id: "47727"
+    - role: "production stage manager"
+      name: "Walter Wagner"
+      person_id: "109352"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Remains to Be Seen (play)"
+  url: "https://en.wikipedia.org/wiki/Remains_to_Be_Seen_%28play%29"
+  pageid: 72707650
+  match_score: 13
+  summary: "Remains to Be Seen is a play written by Howard Lindsay and Russel Crouse. Producer Leland Hayward opened it on Broadway at the Morosco Theatre on October 3, 1951. Bretaigne Windust directed the production, which ran for 199 performances.\nThe play is a comedy about the investigation of the murder of an anti-pornography crusader. Following his death, various characters gather at his Park Avenue apartment, including his niece Jody, his attorney, his butler, the apartment building's young janitor, and a doctor. In the process, the attorney falls in love with Jody, but she chooses to leave with the janitor instead."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Remains to Be Seen
 
 *Original play · opened 03 October 1951 at the Morosco Theatre, New York*
+
+## Summary
+
+Remains to Be Seen is a play written by Howard Lindsay and Russel Crouse. Producer Leland Hayward opened it on Broadway at the Morosco Theatre on October 3, 1951. Bretaigne Windust directed the production, which ran for 199 performances.
+The play is a comedy about the investigation of the murder of an anti-pornography crusader. Following his death, various characters gather at his Park Avenue apartment, including his niece Jody, his attorney, his butler, the apartment building's young janitor, and a doctor. In the process, the attorney falls in love with Jody, but she chooses to leave with the janitor instead.
 
 ## Run
 
@@ -34,8 +252,14 @@ sources:
 | Previewed from | — |
 | Closed | 1952-03-22 |
 | Performances | 199 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -60,7 +284,15 @@ sources:
 | Valeska Chauvel | Madeleine Morka |
 | Waldo Walton | Jackie Cooper |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -91,6 +323,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Walter Wagner |
 | stage manager | Hugh Rennie |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,17 +334,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Howard Lindsay |
 | production assistant | Alexander Fedoroff |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Remains to Be Seen (play)](https://en.wikipedia.org/wiki/Remains_to_Be_Seen_%28play%29) (CC BY-SA).

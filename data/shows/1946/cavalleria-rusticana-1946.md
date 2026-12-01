@@ -1,30 +1,146 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321930"
 title: "Cavalleria Rusticana"
 slug: "cavalleria-rusticana-1946"
+aliases: []
 show_type: null
 production_type: "revival"
-opening_date: "1946-05-08"
-closing_date: "1946-05-08"
-preview_date: null
-performances: 1
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Center Theatre"
-  city: "New York"
-  id: "5024"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1946-05-08"
+  closing: "1946-05-08"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Center Theatre"
+      city: "New York"
+      start: "1946-05-08"
+      end: "1946-05-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Dorothy Hartigan"
+      person_id: "25135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ernice Lawrence"
+      person_id: "31636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gertrude Ribla"
+      person_id: "40347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Loraine Calcagno"
+      person_id: "68513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Stephan Ballarini"
+      person_id: "101105"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Pietro Mascagni"
+      person_id: "90205"
+  producers:
+    - role: "producer"
+      name: "Fortune Gallo"
+      person_id: "34460"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Cavalleria rusticana"
+  url: "https://en.wikipedia.org/wiki/Cavalleria_rusticana"
+  pageid: 23977262
+  match_score: 4
+  summary: "Cavalleria rusticana (pronounced [kavalleˈriːa rustiˈkaːna]; Italian for 'Rustic Chivalry') is an opera in one act by Pietro Mascagni to an Italian libretto by Giovanni Targioni-Tozzetti and Guido Menasci, adapted from an 1880 short story of the same name and subsequent play by Giovanni Verga. Considered one of the classic verismo operas, it premiered on 17 May 1890 at the Teatro Costanzi in Rome. Since 1893, it has often been performed in a so-called \"Cav/Pag\" double-bill with Pagliacci by Ruggero Leoncavallo."
+  plot: "Place: A 19th-century Sicilian village\nTime: Easter morning\nBefore the action takes place, the young villager Turiddu returns from military service to find out that his fiancée, Lola, has married the carter Alfio while he was away. In revenge, Turiddu seduced Santuzza, a young woman in the village. As the opera begins, Lola, overcome by her jealousy of Santuzza, has begun an adulterous affair with Turiddu.\nThe main square of the village\nOffstage, Turiddu is heard singing a siciliana, \"O Lola ch'ai di latti la cammisa\" (\"O Lola, you whose blouse is as white as milk,\" commonly rendered in English as \"O Lola! like the snow, pure in thy whiteness!\"). To one side is the church; to the other is Lucia's wine shop and the house where she lives with her son, Turiddu. The villagers move about the square, singing of the beautiful spring day, \"Gli aranci olezzano sui verdi margini\" (literally, \"Oranges smell good on the green edges,\" rendered as \"The air is sweet with orange blossoms\" in the English libretto) and a hymn to the Blessed Virgin Mary. Some villagers enter the church, and others wander off still singing.\nSantuzza, having slept with Turiddu and suspecting that he has betrayed her for Lola, is distraught and approaches Lucia as she comes out of her house. Santuzza asks for Turiddu, but Lucia replies that he has gone to another town to fetch some wine. Santuzza tells her that he was seen during the night in the village. Lucia asks her inside to talk, but just at that moment, Alfio arrives on his wagon, accompanied by the villagers. He praises the joys of a teamster's life and the beauty of Lola his bride. Alfio asks Lucia for some of her fine old wine. She tells him it has run out and Turiddu has gone away to buy more. Alfio replies that he had seen Turiddu early that morning near his cottage. Lucia starts to express surprise, but Santuzza stops her.\nAlfio leaves. The choir inside the church is heard singing the \"Regina coeli\". Outside, the villagers sing an Easter Hymn, \"Inneggiamo, il Signor non è morto\" (\"Let us sing hymns, the Lord is not dead,\" or \"We rejoice that our Saviour is living!\" in the English version) joined by Santuzza. The villagers enter the church, while Santuzza and Lucia remain outside. Lucia asks Santuzza why she signalled her to remain silent when Alfio said that he had seen Turiddu that morning. Santuzza exclaims, \"Voi lo sapete\" (\"You well know\") and tells Lucia the story of her seduction by Turiddu and his affair with Lola. Lucia pities Santuzza, who feels dishonoured, having been seduced by Turiddu only to be abandoned by him for his old flame, Lola. Santuzza feels she cannot enter the church, but begs Lucia to go inside herself and pray for her. Santuzza stays behind to try to plead with Turiddu to leave Lola and return to her.\n\nTuriddu arrives. Santuzza upbraids him for pretending to have gone away, when he was actually seeing Lola. Lola enters the square singing. She mocks Santuzza and goes inside the church. Turiddu turns to follow Lola, but Santuzza begs him to stay. Turiddu pushes her away. She clings to him. He loosens her hands, throws her to the ground, and enters the church. Alfio arrives looking for Lola. Santuzza tells him that his wife has betrayed him with Turiddu. Alfio swears to take vendetta (revenge) which causes Santuzza to repent for having disclosed the affair and begs Alfio to stop, but to no avail.\n\nThe square is empty as the orchestra plays the famous Intermezzo.\n\nThe villagers come out of the church. Turiddu is in high spirits because he is with Lola, and Santuzza appears to have gone. He invites his friends to his mother's wine shop where he sings a drinking song, \"Viva, il vino spumeggiante\" (\"Hail to the bubbling wine!\"). Alfio joins them. Turiddu offers him wine, but he refuses it. All understand that trouble is in the air. The women leave, taking Lola with them. In a brief exchange of words, Alfio challenges Turiddu to a duel. Following Sicilian custom, the two men …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Cavalleria Rusticana
 
 *Revival production · opened 08 May 1946 at the Center Theatre, New York*
+
+## Summary
+
+Cavalleria rusticana (pronounced [kavalleˈriːa rustiˈkaːna]; Italian for 'Rustic Chivalry') is an opera in one act by Pietro Mascagni to an Italian libretto by Giovanni Targioni-Tozzetti and Guido Menasci, adapted from an 1880 short story of the same name and subsequent play by Giovanni Verga. Considered one of the classic verismo operas, it premiered on 17 May 1890 at the Teatro Costanzi in Rome. Since 1893, it has often been performed in a so-called "Cav/Pag" double-bill with Pagliacci by Ruggero Leoncavallo.
 
 ## Run
 
@@ -34,16 +150,30 @@ sources:
 | Previewed from | — |
 | Closed | 1946-05-08 |
 | Performances | 1 |
-| Theatre | Center Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Center Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Dorothy Hartigan, Ernice Lawrence, Gertrude Ribla, Loraine Calcagno, Stephan Ballarini |
+| Performer | Stephan Ballarini |
+| Performer | Dorothy Hartigan |
+| Performer | Ernice Lawrence |
+| Performer | Gertrude Ribla |
+| Performer | Loraine Calcagno |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -51,11 +181,27 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | composer | Pietro Mascagni |
 
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Fortune Gallo |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -63,18 +209,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | librettist | Giovanni Targioni Tozzetti |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Place: A 19th-century Sicilian village
+Time: Easter morning
+Before the action takes place, the young villager Turiddu returns from military service to find out that his fiancée, Lola, has married the carter Alfio while he was away. In revenge, Turiddu seduced Santuzza, a young woman in the village. As the opera begins, Lola, overcome by her jealousy of Santuzza, has begun an adulterous affair with Turiddu.
+The main square of the village
+Offstage, Turiddu is heard singing a siciliana, "O Lola ch'ai di latti la cammisa" ("O Lola, you whose blouse is as white as milk," commonly rendered in English as "O Lola! like the snow, pure in thy whiteness!"). To one side is the church; to the other is Lucia's wine shop and the house where she lives with her son, Turiddu. The villagers move about the square, singing of the beautiful spring day, "Gli aranci olezzano sui verdi margini" (literally, "Oranges smell good on the green edges," rendered as "The air is sweet with orange blossoms" in the English libretto) and a hymn to the Blessed Virgin Mary. Some villagers enter the church, and others wander off still singing.
+Santuzza, having slept with Turiddu and suspecting that he has betrayed her for Lola, is distraught and approaches Lucia as she comes out of her house. Santuzza asks for Turiddu, but Lucia replies that he has gone to another town to fetch some wine. Santuzza tells her that he was seen during the night in the village. Lucia asks her inside to talk, but just at that moment, Alfio arrives on his wagon, accompanied by the villagers. He praises the joys of a teamster's life and the beauty of Lola his bride. Alfio asks Lucia for some of her fine old wine. She tells him it has run out and Turiddu has gone away to buy more. Alfio replies that he had seen Turiddu early that morning near his cottage. Lucia starts to express surprise, but Santuzza stops her.
+Alfio leaves. The choir inside the church is heard singing the "Regina coeli". Outside, the villagers sing an Easter Hymn, "Inneggiamo, il Signor non è morto" ("Let us sing hymns, the Lord is not dead," or "We rejoice that our Saviour is living!" in the English version) joined by Santuzza. The villagers enter the church, while Santuzza and Lucia remain outside. Lucia asks Santuzza why she signalled her to remain silent when Alfio said that he had seen Turiddu that morning. Santuzza exclaims, "Voi lo sapete" ("You well know") and tells Lucia the story of her seduction by Turiddu and his affair with Lola. Lucia pities Santuzza, who feels dishonoured, having been seduced by Turiddu only to be abandoned by him for his old flame, Lola. Santuzza feels she cannot enter the church, but begs Lucia to go inside herself and pray for her. Santuzza stays behind to try to plead with Turiddu to leave Lola and return to her.
+
+Turiddu arrives. Santuzza upbraids him for pretending to have gone away, when he was actually seeing Lola. Lola enters the square singing. She mocks Santuzza and goes inside the church. Turiddu turns to follow Lola, but Santuzza begs him to stay. Turiddu pushes her away. She clings to him. He loosens her hands, throws her to the ground, and enters the church. Alfio arrives looking for Lola. Santuzza tells him that his wife has betrayed him with Turiddu. Alfio swears to take vendetta (revenge) which causes Santuzza to repent for having disclosed the affair and begs Alfio to stop, but to no avail.
+
+The square is empty as the orchestra plays the famous Intermezzo.
+
+The villagers come out of the church. Turiddu is in high spirits because he is with Lola, and Santuzza appears to have gone. He invites his friends to his mother's wine shop where he sings a drinking song, "Viva, il vino spumeggiante" ("Hail to the bubbling wine!"). Alfio joins them. Turiddu offers him wine, but he refuses it. All understand that trouble is in the air. The women leave, taking Lola with them. In a brief exchange of words, Alfio challenges Turiddu to a duel. Following Sicilian custom, the two men …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Cavalleria rusticana](https://en.wikipedia.org/wiki/Cavalleria_rusticana) (CC BY-SA).

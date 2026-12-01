@@ -1,30 +1,236 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323378"
 title: "First Monday in October"
 slug: "first-monday-in-october-1978"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1978-10-03"
-closing_date: "1978-12-09"
-preview_date: null
-performances: 79
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Majestic Theatre"
-  city: "New York"
-  id: "5052"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1978-10-03"
+  closing: "1978-12-09"
+counts:
+  previews: null
+  performances: 79
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Majestic Theatre (Broadway)"
+      city: "New York"
+      start: "1978-10-03"
+      end: "1978-12-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Associate Justice Ambrose Quincy"
+      performer: "Alexander Reed"
+      person_id: "2687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Birnbaum"
+      performer: "Carol Mayo Jenkins"
+      person_id: "14782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Associate Justice Josiah Clewes"
+      performer: "Earl Sydnor"
+      person_id: "26444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Associate Justice Richard Carey"
+      performer: "Eugene Stuckmann"
+      person_id: "32454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Associate Justice Daniel Snow"
+      performer: "Henry Fonda"
+      person_id: "46122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Ruth Loomis"
+      performer: "Jane Alexander"
+      person_id: "52452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Marshall"
+      performer: "John Newton"
+      person_id: "58236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Custodian"
+      performer: "John Stewart"
+      person_id: "58610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Associate Justice Harold Webb"
+      performer: "John Wardwell"
+      person_id: "58786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Justice James Jefferson Crawford"
+      performer: "Larry Gates"
+      person_id: "64701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Associate Justice Waldo Thompson"
+      performer: "Maurice Copeland"
+      person_id: "77122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Custodian"
+      performer: "P J Sidney"
+      person_id: "86467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Associate Justice Christopher Halloran"
+      performer: "Patrick McCullough"
+      person_id: "87228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blake"
+      performer: "Ron Faber"
+      person_id: "95620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mason Woods"
+      performer: "Tom Stechschulte"
+      person_id: "105624"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Edwin Sherin"
+      person_id: "28576"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "scenic designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "lighting designer"
+      name: "Roger Morgan"
+      person_id: "95434"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "assistant stage manager"
+      name: "Eugene Stuckmann"
+      person_id: "32454"
+    - role: "production stage manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "stage manager"
+      name: "Robert Crawley"
+      person_id: "93930"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "First Monday in October"
+  url: "https://en.wikipedia.org/wiki/First_Monday_in_October"
+  pageid: 8300402
+  match_score: 6
+  summary: "First Monday in October is a 1978 play by Jerome Lawrence and Robert E. Lee.  The title refers to the day on which the United States Supreme Court traditionally convenes following its summer recess."
+  plot: "The play begins after the death of Stanley Moorehead, an Associate Justice of the United States Supreme Court.  The remaining justices speculate about whom the President of the United States will appoint to fill the vacancy, with jokes among the justices that the appointee may be a black man, or a woman.  While playing tennis, Ruth Loomis, a staunch conservative judge from the United States Court of Appeals for the Ninth Circuit in California, learns that she is to be the nominee.  Associate Justice Daniel Snow is appalled to learn this, as her conservative views are strongly in conflict with his own liberal thinking.\nLoomis testifies before the United States Senate, and is questioned about the business ties of her late husband.  The Senate confirms her, and she is the first woman appointed to the US Supreme Court.  On the court, Loomis and Snow immediately clash on their opposing legal and philosophical viewpoints, on such matters as freedom of speech and individual rights vs. the rights of society as a whole.  One case concerns a fictional pornographic film, The Naked Nymphomaniac.\nAlthough Snow and Loomis never concur on any of the issues before the Court, they learn to develop a respect and affection for one another with the passing of time."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # First Monday in October
 
 *Original play · opened 03 October 1978 at the Majestic Theatre (Broadway), New York*
+
+## Summary
+
+First Monday in October is a 1978 play by Jerome Lawrence and Robert E. Lee.  The title refers to the day on which the United States Supreme Court traditionally convenes following its summer recess.
 
 ## Run
 
@@ -34,8 +240,14 @@ sources:
 | Previewed from | — |
 | Closed | 1978-12-09 |
 | Performances | 79 |
-| Theatre | Majestic Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Majestic Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,13 +262,22 @@ sources:
 | Associate Justice Waldo Thompson | Maurice Copeland |
 | Blake | Ron Faber |
 | Chief Justice James Jefferson Crawford | Larry Gates |
-| Custodian | John Stewart, P J Sidney |
+| Custodian | John Stewart |
+| Custodian | P J Sidney |
 | Judge Ruth Loomis | Jane Alexander |
 | Mason Woods | Tom Stechschulte |
 | Miss Birnbaum | Carol Mayo Jenkins |
 | The Marshall | John Newton |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -91,6 +312,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Frederic de Wilde |
 | stage manager | Robert Crawley |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,17 +323,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Robert E Lee |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play begins after the death of Stanley Moorehead, an Associate Justice of the United States Supreme Court.  The remaining justices speculate about whom the President of the United States will appoint to fill the vacancy, with jokes among the justices that the appointee may be a black man, or a woman.  While playing tennis, Ruth Loomis, a staunch conservative judge from the United States Court of Appeals for the Ninth Circuit in California, learns that she is to be the nominee.  Associate Justice Daniel Snow is appalled to learn this, as her conservative views are strongly in conflict with his own liberal thinking.
+Loomis testifies before the United States Senate, and is questioned about the business ties of her late husband.  The Senate confirms her, and she is the first woman appointed to the US Supreme Court.  On the court, Loomis and Snow immediately clash on their opposing legal and philosophical viewpoints, on such matters as freedom of speech and individual rights vs. the rights of society as a whole.  One case concerns a fictional pornographic film, The Naked Nymphomaniac.
+Although Snow and Loomis never concur on any of the issues before the Court, they learn to develop a respect and affection for one another with the passing of time.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [First Monday in October](https://en.wikipedia.org/wiki/First_Monday_in_October) (CC BY-SA).

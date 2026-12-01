@@ -1,30 +1,248 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315124"
 title: "The Great Lover"
 slug: "the-great-lover-1932"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1932-10-11"
-closing_date: null
-preview_date: null
-performances: 23
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Waldorf Theatre"
-  city: "New York"
-  id: "7483"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1932-10-11"
+  closing: null
+counts:
+  previews: null
+  performances: 23
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Waldorf Theatre"
+      city: "New York"
+      start: "1932-10-11"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Posansky"
+      performer: "Alexis Polianov"
+      person_id: "2817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Van Ness"
+      performer: "Alice Frost"
+      person_id: "3272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Mueller"
+      performer: "Clyde Veaux"
+      person_id: "19228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl Losseck"
+      performer: "Curtis Karpe"
+      person_id: "20138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Trellerbeinbrich"
+      performer: "Elsa Leon"
+      person_id: "30251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carlo Sonio"
+      performer: "Grant Gordon"
+      person_id: "41811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ward"
+      performer: "Gustav Bowhan"
+      person_id: "42248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ethel Warren"
+      performer: "Ilse Marvenga"
+      person_id: "48162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Schuyler"
+      performer: "Julia Johnson"
+      person_id: "60973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bianca Souio"
+      performer: "June Mullin"
+      person_id: "61481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kartzag"
+      performer: "Le Roi Operti"
+      person_id: "65439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Stapleton"
+      performer: "Leo Kennedy"
+      person_id: "66097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sparapani"
+      performer: "Leo Leone"
+      person_id: "66103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jean Paurel"
+      performer: "Lou Tellegen"
+      person_id: "68939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giulia Sabittini"
+      performer: "Marguerita Sylva"
+      person_id: "72907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Stetson"
+      performer: "Maurice Morris"
+      person_id: "77201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Faranald"
+      performer: "Richard K Keith"
+      person_id: "92860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maestro Cereale"
+      performer: "William Ricciardi"
+      person_id: "111388"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Gustav Bowhan"
+      person_id: "42248"
+  producers:
+    - role: "producer"
+      name: "O E Wee"
+      person_id: "85604"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Great Lover"
+  url: "https://en.wikipedia.org/wiki/The_Great_Lover"
+  pageid: 16956209
+  match_score: 7
+  summary: "The Great Lover may refer to:\n\nnickname of actor Rudolph Valentino\nnickname of John Gilbert\nThe Great Lover (play), a 1915 Broadway play\nThe Great Lover (1920 film), an American film directed by Frank Lloyd\nThe Great Lover (1931 film), an American film featuring Adolphe Menjou and Irene Dunne\nThe Great Lover (1949 film), an American comedy film starring Bob Hope and Rhonda Fleming\n\"The Great Lover\", a poem by Rupert Brooke\nThe Great Lover (novel), a novel by Jill Dawson inspired by the Brooke poem"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Great Lover
 
 *Revival play · opened 11 October 1932 at the Waldorf Theatre, New York*
+
+## Summary
+
+The Great Lover may refer to:
+
+nickname of actor Rudolph Valentino
+nickname of John Gilbert
+The Great Lover (play), a 1915 Broadway play
+The Great Lover (1920 film), an American film directed by Frank Lloyd
+The Great Lover (1931 film), an American film featuring Adolphe Menjou and Irene Dunne
+The Great Lover (1949 film), an American comedy film starring Bob Hope and Rhonda Fleming
+"The Great Lover", a poem by Rupert Brooke
+The Great Lover (novel), a novel by Jill Dawson inspired by the Brooke poem
 
 ## Run
 
@@ -34,8 +252,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 23 |
-| Theatre | Waldorf Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Waldorf Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -60,7 +284,15 @@ sources:
 | Sparapani | Leo Leone |
 | Ward | Gustav Bowhan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -68,11 +300,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Gustav Bowhan |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | O E Wee |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -80,19 +324,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Frederic Hatton |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Great Lover](https://en.wikipedia.org/wiki/The_Great_Lover) (CC BY-SA).

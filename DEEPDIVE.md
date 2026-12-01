@@ -10,23 +10,44 @@ production. Everything downstream — JSON exports, SQLite, the infographic site
 the Docker image — is derived and disposable.
 
 ```
-third-party extracts          pipeline                     outputs
-─────────────────────         ─────────────────            ─────────────────────────
-OBD CSV export      ──▶  obd.Dataset (in memory)  ──▶  data/shows/<year>/<slug>.md
-(Wikipedia, later)    ──▶  roles.classify           ──▶  entity files (planned)
-(grosses, later)      ──▶  render.render_show       ──▶  SQLite / JSON (planned)
+third-party extracts              pipeline                        outputs
+────────────────────────          ───────────────────────         ────────────────────────
+OBD CSV export            ──▶  obd.Dataset (in memory)   ──▶  data/shows/<year>/<slug>.md
+Wikipedia API             ──▶  wikipedia.resolve_all    ──┐
+Playbill weekly grosses   ──▶  grosses.load_playbill    ──┼─▶  render.render_show
+CORGIS weekly grosses     ──▶  grosses.load_corgis      ──┘
+                                                          │
+data/cache/ (gitignored) ◀──  Wikipedia page cache    ◀──┘
 ```
 
 ## Data flow
 
-1. `scripts/fetch_sources.py` downloads a pinned archive, verifies SHA-256, and
-   extracts CSVs to `data/raw/` (gitignored).
-2. `obd.Dataset.load()` joins the five tables into `Show`, `Person`, `Theatre`
-   and `Credit` records. Role names are joined from `role.csv`.
-3. `render.render_show()` splits credits into cast (grouped by character) and
-   departments (music, direction, design, production, crew, orchestra,
-   understudies), then writes front matter plus tables.
-4. Files land at `data/shows/<opening-year>/<slug>-<year>.md`.
+1. `scripts/fetch_sources.py` downloads each pinned source, verifies SHA-256, and
+   writes it to `data/raw/` (gitignored). The OBD zip is extracted; the CORGIS
+   CSV is written directly.
+2. `obd.Dataset.load()` joins the five OBD tables into `Show`, `Person`,
+   `Theatre` and `Credit` records. Role names are joined from `role.csv`.
+3. `wikipedia.resolve_all()` resolves each production to one English Wikipedia
+   article, caches the lead/plot/awards per page under `data/cache/wikipedia/`,
+   and writes an index keyed by production id. Candidates are title-qualified
+   (`(musical)`, `(play)`, `(year musical)`) and scored; anything below the
+   acceptance threshold is left unmatched rather than attached to the wrong show.
+4. `grosses.load_playbill()` groups the cached weekly reports by normalised
+   title; `grosses.load_corgis()` does the same for the pinned 1990–2016
+   fallback. `grosses.merge()` unions them, preferring Playbill per week.
+   `grosses.match()` then selects the weeks inside the production's run window,
+   which separates an original from a revival of the same title.
+5. `discover.candidates()` scans the same weekly reports for titles whose runs
+   start after 2020 and do not overlap any seed production, then
+   `discover.build()` turns each into a `Show` (`pb-…` ids). Titles that match a
+   recently closed production are marked return engagements; older matches are
+   revivals. Opening dates are extracted from Wikipedia article text only when a
+   dated sentence names a Broadway opening or first preview.
+6. `render.render_show()` splits credits into cast (grouped by character) and
+   departments, separates the New York house from any pre-Broadway venue, and
+   writes front matter plus tables.
+7. Files land at `data/shows/<opening-year>/<slug>-<year>.md`; undated runs use
+   `data/shows/undated/`.
 
 ## Key decisions
 
@@ -37,19 +58,68 @@ later. Keeping markdown canonical means the git history *is* the dataset
 history, diffs are reviewable per show, and contributors can fix one show
 without a migration. The relational export is a build artefact.
 
-### 2026-12-01 — Seed with Open Broadway Data, publish nothing yet
+### 2026-12-01 — Seed with Open Broadway Data, record provenance per file
 
 IBDB blocks automated access and its data is not openly licensed. Open Broadway
-Data is an IBDB-derived snapshot with no stated licence. Using it as a seed is
-defensible for internal structuring; claiming the output is "open source" is not
-until Phase 1 resolves it. Every file therefore records its source id, and the
-README states the licence is unsettled.
+Data is an IBDB-derived snapshot with no stated licence. The owner directed that
+the build proceed across mixed sources without waiting for a single licence, so
+the seed is used and every file records its source ids. This is a build-time
+decision, not a claim that the compiled dataset carries one open licence.
+
+### 2026-12-01 — Every field exists before the data does
+
+The front matter is schema-complete from day one: box office, awards, source
+material, adaptations, recordings, understudies, replacements and pre-Broadway
+engagements all have a place even when the current sources cannot fill them.
+This lets trade papers, newspapers and programme scans be added later without a
+schema migration, and keeps the renderer's contract stable for the site.
+
+### 2026-12-01 — Broadway is the run; pre-Broadway is a separate block
+
+A production's core identity is its New York run. When the seed records only a
+non-New-York venue (a tryout house such as the National Theatre in Washington),
+the renderer moves that engagement to `venues.pre_broadway`, leaves
+`venues.broadway` empty, and flags `non-new-york-venue`. It does not silently
+rewrite the venue or invent a Broadway opening date. Real pre-Broadway data,
+when a source supplies it, appends to the same block without displacing the
+Broadway run.
+
+### 2026-12-01 — Conservative Wikipedia matching
+
+Titles are ambiguous ("Company", "Chicago", "Rent"), and a wrong article is
+worse than no article. The resolver tries qualified titles first, scores each
+candidate against the production's year, type and Broadway context, rejects
+person/list/disambiguation pages, and requires a minimum score. Unmatched shows
+carry `no-wikipedia-match` and an explicit gap instead of a guessed summary.
+
+### 2026-12-01 — Box office is weekly, not a lifetime total
+
+Playbill publishes one row per production per week from 1985 to the present,
+and CORGIS republishes the League's 1990–2016 tables. Storing the weekly series
+preserves attendance, capacity and performance counts and lets the site chart a
+run rather than print one number. Matching uses title plus run dates; a revival
+and an original of the same title are separated by their dates. Playbill is
+primary because it is current and includes the theatre; CORGIS remains a pinned
+fallback and cross-check.
+
+### 2026-12-01 — Discovery fills the seed's 2020 cutoff
+
+The seed ends in 2020, so `discover.py` reads the weekly Playbill reports
+directly: any title with a run after 2020 that does not overlap a seed
+production becomes a candidate. This found 160 runs (122 new productions, 38
+revivals), including 11 return engagements of shows that had closed within
+three years. The mechanism is deliberately conservative — a title that is a
+substring variant of a known show, or whose dates overlap a seed run, is not
+duplicated. Discovered records carry `discovered-from-box-office` and no seed
+credits; their opening date is only filled when a dated Wikipedia sentence
+confirms it (24 of 160).
 
 ### 2026-12-01 — Gaps are data, not omissions
 
-A section with no data is dropped from the body and named under `## Data gaps`,
-with machine-readable `flags` in front matter. This prevents the most common
-dataset failure mode: a blank that a chart renders as zero.
+Missing data is named under `## Data gaps` with machine-readable `flags` in
+front matter, while the section itself still renders a placeholder. This
+prevents the most common dataset failure mode: a blank that a chart renders as
+zero.
 
 ### 2026-12-01 — Scope starts at *Show Boat*, 1927-12-27
 
@@ -61,8 +131,8 @@ and the pre-1927 rows stay available in the raw extract for a later decision.
 
 - **Tryout theatres.** The seed sometimes files the pre-Broadway tryout venue as
   the Broadway house. *Show Boat* 1927 is filed at the National Theatre in
-  Washington DC. The renderer flags any non-New-York city rather than silently
-  correcting it.
+  Washington DC. The renderer moves it to `venues.pre_broadway` and flags it
+  rather than silently correcting it.
 - **Lowercased source names.** Person names are lowercase in the CSVs; the
   display name is recovered from the person URL, with a title-case fallback.
   Hyphenated surnames lose their hyphen when the URL is used.
@@ -75,11 +145,18 @@ and the pre-1927 rows stay available in the raw extract for a later decision.
   added before the site can claim to be current.
 - **Understudies are a real gap, not a bug.** The seed has no understudy/swing
   coverage. Do not paper over it with guesses.
+- **Wikipedia rate limits.** The search API throttles after bursts. The resolver
+  uses batched title lookups and an on-disk cache instead of search.
+- **Playbill is the box-office spine; CORGIS is the fallback.** Weekly Playbill
+  pages are cached from 1985-06-09 onward, and the pinned CORGIS extract
+  (1990–2016) fills any week Playbill misses. If a series still stops early, the
+  file says so under Box Office; it does not imply the run ended.
 
 ## Failure modes to watch
 
-- Treating IBDB-derived data as openly licensed.
+- Treating the compiled dataset as if it carried one blanket open licence.
 - Generating "information-rich" files by padding empty sections with template
   text.
 - Entity resolution by name string instead of credit overlap.
 - Charting a missing gross as `$0`.
+- Attaching a Wikipedia article on title alone.

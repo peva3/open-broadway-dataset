@@ -1,30 +1,190 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-8456"
 title: "Butterflies Are Free"
 slug: "butterflies-are-free-1969"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1969-10-21"
-closing_date: "1972-07-02"
-preview_date: null
-performances: 1128
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1969-10-21"
+  closing: "1972-07-02"
+counts:
+  previews: null
+  performances: 1128
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1969-10-21"
+      end: "1972-07-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jill Tanner"
+      performer: "Blythe Danner"
+      person_id: "11908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Baker"
+      performer: "Eileen Heckart"
+      person_id: "28759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Baker"
+      performer: "Jan Miner"
+      person_id: "52417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Baker"
+      performer: "Keir Dullea"
+      person_id: "62951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph Austin"
+      performer: "Kipp Osborne"
+      person_id: "63905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph Austin"
+      performer: "Michael Glaser"
+      person_id: "78700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jill Tanner"
+      performer: "Pamela Kingsley"
+      person_id: "86656"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer/lyricist"
+      name: "Stephen Schwartz"
+      person_id: "101397"
+    - department: "direction"
+      role: "director"
+      name: "Milton Katselas"
+      person_id: "80091"
+    - department: "design"
+      role: "hair designer"
+      name: "Joe Tubens"
+      person_id: "56528"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "scenic designer"
+      name: "Richard Seger"
+      person_id: "93137"
+    - department: "design"
+      role: "costume designer"
+      name: "\"ii\" Robert Mackintosh"
+      person_id: "94480"
+  producers:
+    - role: "producer"
+      name: "Arthur Whitelaw"
+      person_id: "7390"
+    - role: "associate producer"
+      name: "Ruth Bailey"
+      person_id: "97047"
+  crew:
+    - role: "production stage manager"
+      name: "Elizabeth Caldwell"
+      person_id: "29513"
+    - role: "assistant stage manager"
+      name: "Preston Fischer"
+      person_id: "90385"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Butterflies Are Free"
+  url: "https://en.wikipedia.org/wiki/Butterflies_Are_Free"
+  pageid: 1397198
+  match_score: 6
+  summary: "Butterflies Are Free is a 1972 American comedy-drama film directed by Milton Katselas from a screenplay by Leonard Gershe, based on Gershe's 1969 play. The film stars Goldie Hawn, Eileen Heckart, and Edward Albert. It follows Jill Tanner (Hawn), a free-spirited young woman who becomes romantically involved with her new next-door neighbor, a blind man named Don Baker (Albert), who has recently moved out to live on his own. However, Don's overly protective mother (Heckart) tries to end their romance, fearing that Jill will break her son's heart.\nThe film was released in the United States on July 6, 1972 by Columbia Pictures. It received mostly positive reviews from critics, with particular praise for the performances of Hawn, Heckart, and Albert as well as Leonard Gershe's screenplay. It was a box-office success, grossing roughly $6.7 million on a $1.2 million budget. While the original play was set in East Village, Manhattan, the screenplay written for the film was set in the 1355, 1355A, 1357, 1359 Grant Avenue building in North Beach, San Francisco.\nAt the 30th Golden Globe Awards, the film received five nominations including Best Motion Picture – Musical or Comedy, Best Actress …"
+  plot: "In the bohemian San Francisco of the early 1970s, 19-year-old Jill Tanner rents an apartment to discover her next-door neighbor, 20-year-old aspiring singer-songwriter Don Baker, peering through a window. The next day, through their paper-thin walls, she overhears him arguing with his overprotective mother Florence on the phone. Intrigued, Jill introduces herself to Don.\nDon explains that he has made a pact with Florence, allowing him to live independently for two months without her interference. Jill, who had a six-day marriage at the age of 16, reveals that she has sworn off commitments to avoid hurting people. When she learns that Don is blind, he tells her that he possesses \"shadow vision\", which gives him the ability to sense obstacles in front of him and thus avoid potential accidents.\nJill, who has a strong desire for freedom, shares her favorite quote with Don, which she misattributes to Mark Twain. Don informs her that the quote is from Charles Dickens' Bleak House: \"I only ask to be free. The butterflies are free. Mankind will surely not deny to Harold Skimpole what it concedes to the butterflies.\" Don incorporates the quote into a song he is writing, naming it \"Butterflies Are Free\".\nJill encourages Don to wear stylish clothes instead of the clothes his mother bought him. As they walk together to a bohemian clothing store on Union Street, Jill tells Don about her upcoming audition with theater director Ralph Santore, who wishes to marry her. At Jill's suggestion, Don purchases a bold outfit that makes him look like a musician.\nBack at his apartment, Don discusses Florence's children's books featuring the character Donnie Dark, a young blind superhero. Despite his mother's intentions to inspire him, Don felt inadequate under her high expectations. Jill proposes that they unlock the door connecting their apartments so they can become closer. She offers for Don to touch her face, allowing him to \"see\" her, and they eventually sleep together.\nThe next morning, Jill expresses her joy over their intimacy and shares her keepsake box's secrets with Don. They are interrupted when Florence arrives unexpectedly, appalled by Don's living conditions and Jill's presence in her underwear. Don and Jill arrange to have dinner together that evening, and she returns to her apartment to prepare for her audition. Florence questions Jill's suitability and persistently tries to convince Don to come home with her, but he refuses and leaves to go shopping for dinner.\nIn Don's absence, Florence invites Jill to lunch, hoping to persuade her to leave Don. Florence discusses his previous involvement with a woman who motivated him to leave home, and with whom he fell in love, but who ultimately broke his heart. She insists that Don needs a woman who can commit to him, citing Jill's inability to sustain a long-term relationship. Despite admitting she might not be the ideal woman for Don, Jill argues that Florence is the one stunting his growth and self-confidence.\nThat night, while awaiting Jill's return, Don scolds Florence for secretly talking to Jill earlier. When Jill finally arrives with Ralph, she reveals that she has been given a minor role in the play, which will include a nude scene. Jill announces her decision to move in with Ralph, which devastates Don. After Jill and Ralph leave, Don tearfully implores Florence to take him back home. Florence shares that the motivation behind the Donnie Dark books was to help Don confront his fears. She admits that she struggles to accept that she is no longer needed, but leaves after embracing her son.\nAs Jill returns to Don's apartment to say goodbye, he deduces that she does not love Ralph. She reaffirms her freedom to leave whenever she wants and reveals that she fears hurting Don. He accuses her of being emotionally crippled because of her refusal to commit to a relationship. Jill leaves to meet Ralph, and Don has a breakdown while listening to \"Butterflies Are Free\". Shortly afterwards, Jill …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Butterflies Are Free
 
 *Original production · opened 21 October 1969 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+Butterflies Are Free is a 1972 American comedy-drama film directed by Milton Katselas from a screenplay by Leonard Gershe, based on Gershe's 1969 play. The film stars Goldie Hawn, Eileen Heckart, and Edward Albert. It follows Jill Tanner (Hawn), a free-spirited young woman who becomes romantically involved with her new next-door neighbor, a blind man named Don Baker (Albert), who has recently moved out to live on his own. However, Don's overly protective mother (Heckart) tries to end their romance, fearing that Jill will break her son's heart.
+The film was released in the United States on July 6, 1972 by Columbia Pictures. It received mostly positive reviews from critics, with particular praise for the performances of Hawn, Heckart, and Albert as well as Leonard Gershe's screenplay. It was a box-office success, grossing roughly $6.7 million on a $1.2 million budget. While the original play was set in East Village, Manhattan, the screenplay written for the film was set in the 1355, 1355A, 1357, 1359 Grant Avenue building in North Beach, San Francisco.
+At the 30th Golden Globe Awards, the film received five nominations including Best Motion Picture – Musical or Comedy, Best Actress …
 
 ## Run
 
@@ -34,19 +194,32 @@ sources:
 | Previewed from | — |
 | Closed | 1972-07-02 |
 | Performances | 1,128 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Don Baker | Keir Dullea |
-| Jill Tanner | Blythe Danner, Pamela Kingsley |
-| Mrs. Baker | Eileen Heckart, Jan Miner |
-| Ralph Austin | Kipp Osborne, Michael Glaser |
+| Jill Tanner | Blythe Danner |
+| Jill Tanner | Pamela Kingsley |
+| Mrs. Baker | Eileen Heckart |
+| Mrs. Baker | Jan Miner |
+| Ralph Austin | Kipp Osborne |
+| Ralph Austin | Michael Glaser |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -89,6 +262,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Preston Fischer |
 | production stage manager | Elizabeth Caldwell |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -96,17 +273,42 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Leonard Gershe |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In the bohemian San Francisco of the early 1970s, 19-year-old Jill Tanner rents an apartment to discover her next-door neighbor, 20-year-old aspiring singer-songwriter Don Baker, peering through a window. The next day, through their paper-thin walls, she overhears him arguing with his overprotective mother Florence on the phone. Intrigued, Jill introduces herself to Don.
+Don explains that he has made a pact with Florence, allowing him to live independently for two months without her interference. Jill, who had a six-day marriage at the age of 16, reveals that she has sworn off commitments to avoid hurting people. When she learns that Don is blind, he tells her that he possesses "shadow vision", which gives him the ability to sense obstacles in front of him and thus avoid potential accidents.
+Jill, who has a strong desire for freedom, shares her favorite quote with Don, which she misattributes to Mark Twain. Don informs her that the quote is from Charles Dickens' Bleak House: "I only ask to be free. The butterflies are free. Mankind will surely not deny to Harold Skimpole what it concedes to the butterflies." Don incorporates the quote into a song he is writing, naming it "Butterflies Are Free".
+Jill encourages Don to wear stylish clothes instead of the clothes his mother bought him. As they walk together to a bohemian clothing store on Union Street, Jill tells Don about her upcoming audition with theater director Ralph Santore, who wishes to marry her. At Jill's suggestion, Don purchases a bold outfit that makes him look like a musician.
+Back at his apartment, Don discusses Florence's children's books featuring the character Donnie Dark, a young blind superhero. Despite his mother's intentions to inspire him, Don felt inadequate under her high expectations. Jill proposes that they unlock the door connecting their apartments so they can become closer. She offers for Don to touch her face, allowing him to "see" her, and they eventually sleep together.
+The next morning, Jill expresses her joy over their intimacy and shares her keepsake box's secrets with Don. They are interrupted when Florence arrives unexpectedly, appalled by Don's living conditions and Jill's presence in her underwear. Don and Jill arrange to have dinner together that evening, and she returns to her apartment to prepare for her audition. Florence questions Jill's suitability and persistently tries to convince Don to come home with her, but he refuses and leaves to go shopping for dinner.
+In Don's absence, Florence invites Jill to lunch, hoping to persuade her to leave Don. Florence discusses his previous involvement with a woman who motivated him to leave home, and with whom he fell in love, but who ultimately broke his heart. She insists that Don needs a woman who can commit to him, citing Jill's inability to sustain a long-term relationship. Despite admitting she might not be the ideal woman for Don, Jill argues that Florence is the one stunting his growth and self-confidence.
+That night, while awaiting Jill's return, Don scolds Florence for secretly talking to Jill earlier. When Jill finally arrives with Ralph, she reveals that she has been given a minor role in the play, which will include a nude scene. Jill announces her decision to move in with Ralph, which devastates Don. After Jill and Ralph leave, Don tearfully implores Florence to take him back home. Florence shares that the motivation behind the Donnie Dark books was to help Don confront his fears. She admits that she struggles to accept that she is no longer needed, but leaves after embracing her son.
+As Jill returns to Don's apartment to say goodbye, he deduces that she does not love Ralph. She reaffirms her freedom to leave whenever she wants and reveals that she fears hurting Don. He accuses her of being emotionally crippled because of her refusal to commit to a relationship. Jill leaves to meet Ralph, and Don has a breakdown while listening to "Butterflies Are Free". Shortly afterwards, Jill …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Butterflies Are Free](https://en.wikipedia.org/wiki/Butterflies_Are_Free) (CC BY-SA).

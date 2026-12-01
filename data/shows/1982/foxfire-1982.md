@@ -1,25 +1,191 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-8454"
 title: "Foxfire"
 slug: "foxfire-1982"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1982-11-11"
-closing_date: "1983-05-15"
-preview_date: null
-performances: 213
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1982-11-11"
+  closing: "1983-05-15"
+counts:
+  previews: null
+  performances: 213
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1982-11-11"
+      end: "1983-05-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Holly Burrell"
+      performer: "Bess Gatewood"
+      person_id: "10142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hector Nations"
+      performer: "Hume Cronyn"
+      person_id: "47793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "James Greene"
+      person_id: "51580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie Nations"
+      performer: "Jessica Tandy"
+      person_id: "55206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Holly Burrell"
+      performer: "Katherine Cortez"
+      person_id: "62229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dillard Nations"
+      performer: "Keith Carradine"
+      person_id: "62967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "Terrance O'Quinn"
+      person_id: "103484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Carpenter"
+      performer: "Trey Wilson"
+      person_id: "106158"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Jonathan Holtzman"
+      person_id: "59150"
+    - department: "music"
+      role: "musical director"
+      name: "Jonathan Holtzman"
+      person_id: "59150"
+    - department: "direction"
+      role: "director"
+      name: "David Trainer"
+      person_id: "22356"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "costume designer"
+      name: "Linda Fisher"
+      person_id: "67744"
+    - department: "design"
+      role: "sound designer"
+      name: "Louis Shapiro"
+      person_id: "69262"
+  producers:
+    - role: "producer"
+      name: "Robert Lussier"
+      person_id: "94460"
+  crew:
+    - role: "stage manager"
+      name: "James M Arnemann"
+      person_id: "51832"
+    - role: "production stage manager"
+      name: "Martha Knight"
+      person_id: "75109"
+  orchestra:
+    - instrument: "banjo"
+      performer: "Marc Horowitz"
+      person_id: "72008"
+      chair: null
+    - instrument: "bass"
+      performer: "Roger Mason"
+      person_id: "95419"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Foxfire
@@ -34,8 +200,14 @@ sources:
 | Previewed from | — |
 | Closed | 1983-05-15 |
 | Performances | 213 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,12 +215,18 @@ sources:
 | --- | --- |
 | Annie Nations | Jessica Tandy |
 | Dillard Nations | Keith Carradine |
-| Doctor | James Greene, Terrance O'Quinn |
+| Doctor | Terrance O'Quinn |
+| Doctor | James Greene |
 | Hector Nations | Hume Cronyn |
-| Holly Burrell | Bess Gatewood, Katherine Cortez |
+| Holly Burrell | Bess Gatewood |
+| Holly Burrell | Katherine Cortez |
 | Prince Carpenter | Trey Wilson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -109,16 +287,33 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Zoë Dominic |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

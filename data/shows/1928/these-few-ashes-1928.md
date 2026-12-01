@@ -1,25 +1,170 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314186"
 title: "These Few Ashes"
 slug: "these-few-ashes-1928"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1928-10-30"
-closing_date: null
-preview_date: null
-performances: 39
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-10-30"
+  closing: null
+counts:
+  previews: null
+  performances: 39
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1928-10-30"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mme. de Seguin"
+      performer: "Ellis Baker"
+      person_id: "30095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcel Bonnard"
+      performer: "Georges Romain"
+      person_id: "39666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oki"
+      performer: "Goo Chong"
+      person_id: "41219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsa von Glahn"
+      performer: "Henrietta Goodwin"
+      person_id: "45936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kenneth Vail"
+      performer: "Hugh Sinclair"
+      person_id: "47733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor Duprees"
+      performer: "James Meighan"
+      person_id: "51912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olga Bukarov"
+      performer: "Leni Stengel"
+      person_id: "65962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith Major"
+      performer: "Natalie Schafer"
+      person_id: "83850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pierre de Seguin"
+      performer: "Ralph J Locke"
+      person_id: "91092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Whitney"
+      performer: "Wallis Clark"
+      person_id: "108865"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Clifford Brooke"
+      person_id: "19059"
+  producers:
+    - role: "producer"
+      name: "Inc. Shaw-Nathan Productions"
+      person_id: "99583"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # These Few Ashes
@@ -34,8 +179,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 39 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +203,15 @@ sources:
 | Pierre de Seguin | Ralph J Locke |
 | Victor Duprees | James Meighan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -60,11 +219,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Clifford Brooke |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Inc. Shaw-Nathan Productions |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -72,19 +243,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Leonard Ide |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

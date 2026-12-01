@@ -1,30 +1,248 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-333112"
 title: "The Sound Inside"
 slug: "the-sound-inside-2019"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2019-10-17"
-closing_date: "2020-01-12"
-preview_date: "2019-09-14"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Studio 54"
-  city: "New York"
-  id: "5132"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2019-09-14"
+  opening: "2019-10-17"
+  closing: "2020-01-12"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Studio 54"
+      city: "New York"
+      start: "2019-10-17"
+      end: "2020-01-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Christopher"
+      performer: "Joshua Chessin Yudin"
+      person_id: "60345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bella"
+      performer: "Mary Louise Parker"
+      person_id: "76018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bella"
+      performer: "Monette Magrath"
+      person_id: "81636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christopher"
+      performer: "William Hochman"
+      person_id: "110858"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "David Cromer"
+      person_id: "21645"
+    - department: "design"
+      role: "projection designer"
+      name: "Aaron Rhyne"
+      person_id: "497"
+    - department: "design"
+      role: "scenic designer"
+      name: "Alexander Woodward"
+      person_id: "2724"
+    - department: "design"
+      role: "sound designer"
+      name: "Daniel Kluger"
+      person_id: "20970"
+    - department: "design"
+      role: "costume designer"
+      name: "David Hyman"
+      person_id: "21873"
+    - department: "design"
+      role: "lighting designer"
+      name: "Heather Gilbert"
+      person_id: "44856"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2019-09-15"
+  last_week: "2020-01-12"
+  weeks: 18
+  total_gross: 8329308
+  total_attendance: 96171
+  total_performances: 100
+  average_ticket: 86.61
+  average_capacity_pct: 71.2
+  best_week: "2020-01-12"
+  best_week_gross: 630651
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2019-09-15"
+      gross: 152426
+      attendance: 1808
+      capacity_pct: 90.58
+      performances: 0
+    - week: "2019-09-22"
+      gross: 412733
+      attendance: 5644
+      capacity_pct: 70.69
+      performances: 0
+    - week: "2019-09-29"
+      gross: 395519
+      attendance: 5427
+      capacity_pct: 67.97
+      performances: 0
+    - week: "2019-10-06"
+      gross: 412475
+      attendance: 5337
+      capacity_pct: 66.85
+      performances: 0
+    - week: "2019-10-13"
+      gross: 428406
+      attendance: 5596
+      capacity_pct: 70.09
+      performances: 0
+    - week: "2019-10-20"
+      gross: 489909
+      attendance: 6436
+      capacity_pct: 80.61
+      performances: 5
+    - week: "2019-10-27"
+      gross: 544698
+      attendance: 5710
+      capacity_pct: 71.52
+      performances: 8
+    - week: "2019-11-03"
+      gross: 514428
+      attendance: 5332
+      capacity_pct: 66.78
+      performances: 8
+    - week: "2019-11-10"
+      gross: 589439
+      attendance: 5840
+      capacity_pct: 73.15
+      performances: 8
+    - week: "2019-11-17"
+      gross: 524606
+      attendance: 5231
+      capacity_pct: 65.52
+      performances: 8
+    - week: "2019-11-24"
+      gross: 472832
+      attendance: 5062
+      capacity_pct: 63.4
+      performances: 8
+    - week: "2019-12-01"
+      gross: 395880
+      attendance: 4678
+      capacity_pct: 66.96
+      performances: 7
+    - week: "2019-12-08"
+      gross: 537392
+      attendance: 5665
+      capacity_pct: 70.95
+      performances: 8
+    - week: "2019-12-15"
+      gross: 500060
+      attendance: 5405
+      capacity_pct: 67.7
+      performances: 8
+    - week: "2019-12-22"
+      gross: 400572
+      attendance: 5153
+      capacity_pct: 64.54
+      performances: 8
+    - week: "2019-12-29"
+      gross: 479366
+      attendance: 5665
+      capacity_pct: 70.95
+      performances: 8
+    - week: "2020-01-05"
+      gross: 447916
+      attendance: 5511
+      capacity_pct: 69.03
+      performances: 8
+    - week: "2020-01-12"
+      gross: 630651
+      attendance: 6671
+      capacity_pct: 83.55
+      performances: 8
+wikipedia:
+  title: "The Sound Inside (play)"
+  url: "https://en.wikipedia.org/wiki/The_Sound_Inside_%28play%29"
+  pageid: 65593967
+  match_score: 13
+  summary: "The Sound Inside is a play written by Adam Rapp. The play premiered at the Williamstown Theatre Festival, running from June 27 to July 8, 2018. The production was directed by David Cromer and starred Mary-Louise Parker and Will Hochman. The play premiered on Broadway at Studio 54 with the same cast and creative team, premiering in previews on September 14, 2019 and officially on October 17. It closed on January 12, 2020. The play received six Tony Award nominations, including for Best Play; Parker won the Tony Award for Best Actress in a Play.\nInternational stagings include a 2025 production at Circa Theatre in Wellington New Zealand, directed by Stella Reid and starring Dulcie Smart and Kieran Charnock. Broadway World described the performances as a masterclass in subtlety and emotional precision. The production won in 5 categories at the 2025 Wellington Theatre Awards including Director of the Year for Stella Reid, Outstanding Performance for Dulcie Smart and Set Designer of the Year for Meg Rollandi."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Sound Inside
 
 *Original play · opened 17 October 2019 at the Studio 54, New York*
+
+## Summary
+
+The Sound Inside is a play written by Adam Rapp. The play premiered at the Williamstown Theatre Festival, running from June 27 to July 8, 2018. The production was directed by David Cromer and starred Mary-Louise Parker and Will Hochman. The play premiered on Broadway at Studio 54 with the same cast and creative team, premiering in previews on September 14, 2019 and officially on October 17. It closed on January 12, 2020. The play received six Tony Award nominations, including for Best Play; Parker won the Tony Award for Best Actress in a Play.
+International stagings include a 2025 production at Circa Theatre in Wellington New Zealand, directed by Stella Reid and starring Dulcie Smart and Kieran Charnock. Broadway World described the performances as a masterclass in subtlety and emotional precision. The production won in 5 categories at the 2025 Wellington Theatre Awards including Director of the Year for Stella Reid, Outstanding Performance for Dulcie Smart and Set Designer of the Year for Meg Rollandi.
 
 ## Run
 
@@ -34,17 +252,33 @@ sources:
 | Previewed from | 2019-09-14 |
 | Closed | 2020-01-12 |
 | Performances | unknown |
-| Theatre | Studio 54 |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Studio 54, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Bella | Mary Louise Parker, Monette Magrath |
-| Christopher | Joshua Chessin Yudin, William Hochman |
+| Bella | Mary Louise Parker |
+| Bella | Monette Magrath |
+| Christopher | William Hochman |
+| Christopher | Joshua Chessin Yudin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -62,24 +296,66 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | scenic designer | Alexander Woodward |
 | sound designer | Daniel Kluger |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Adam Rapp |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 18 |
+| First report | 2019-09-15 |
+| Last report | 2020-01-12 |
+| Total gross | $8,329,308 |
+| Paid attendance | 96,171 |
+| Reported performances | 100 |
+| Average ticket | $86.61 |
+| Average capacity | 71.2% |
+| Best week | 2020-01-12 · $630,651 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Sound Inside (play)](https://en.wikipedia.org/wiki/The_Sound_Inside_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,310 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6986"
 title: "Rumple"
 slug: "rumple-1957"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1957-11-06"
-closing_date: "1957-12-14"
-preview_date: null
-performances: 45
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Alvin Theatre"
-  city: "New York"
-  id: "6905"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1957-11-06"
+  closing: "1957-12-14"
+counts:
+  previews: null
+  performances: 45
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1957-11-06"
+      end: "1957-12-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Anna"
+      performer: "Barbara Perry"
+      person_id: "8353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bill Carter"
+      person_id: "11075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judy's Friend"
+      performer: "Bonnie West"
+      person_id: "12454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Claire Gunderman"
+      person_id: "18352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief of Oblivia"
+      performer: "Clayton Coots"
+      person_id: "18927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Weird One"
+      performer: "Doris Lorenz"
+      person_id: "24715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rumple"
+      performer: "Eddie Foy Jr."
+      person_id: "26731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "Eddie Weston"
+      person_id: "26832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Weird One"
+      performer: "Elliott Gould"
+      person_id: "30074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Weird One"
+      performer: "Gail Kuhr"
+      person_id: "37525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Dissenter"
+      performer: "George Martin"
+      person_id: "39096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ginny"
+      performer: "Ginny Perlowin"
+      person_id: "40636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate Drew"
+      performer: "Gretchen Wyler"
+      person_id: "42091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barney"
+      performer: "Jackie Warner"
+      person_id: "50838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Janyce Wagner"
+      person_id: "53049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Wellington Winslow"
+      performer: "Jerome Cowan"
+      person_id: "54791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Mallory"
+      performer: "Ken Harvey"
+      person_id: "63162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Larry Howard"
+      person_id: "64724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Larry Stevens"
+      person_id: "64807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl on a Bench"
+      performer: "Lila Popper"
+      person_id: "67207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judy Marlowe"
+      performer: "Lois O'Brien"
+      person_id: "68367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. B. Conway"
+      performer: "Milo Boulton"
+      person_id: "80032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Weird One"
+      performer: "Patricia White"
+      person_id: "87126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Roy Palmer"
+      person_id: "96596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judy's Friend"
+      performer: "Sally Wile"
+      person_id: "98001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sari Clymas"
+      person_id: "98836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nelson Crandal"
+      performer: "Stephen Douglass"
+      person_id: "101249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Weird One"
+      performer: "William Milié"
+      person_id: "111185"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "lighting designer"
+      name: "George Jenkins"
+      person_id: "38939"
+  producers: []
+  crew:
+    - role: "stage manager"
+      name: "Chet O'Brien"
+      person_id: "17575"
+    - role: "production stage manager"
+      name: "Edward Padula"
+      person_id: "28192"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Rumple (musical)"
+  url: "https://en.wikipedia.org/wiki/Rumple_%28musical%29"
+  pageid: 61777277
+  match_score: 13
+  summary: "Rumple is a comedy-musical with a book by Irving Phillips, music by Ernest G. Schweikert, and lyrics by Frank Reardon. The story, based on Phillips' 1955 play The Funnyman, concerns a comic strip creator and his character, Rumple, who resists the discontinuation of the strip.\nIt was produced on Broadway in 1957."
+  plot: "Nelson Crandal, a cartoonist, has been traumatized by an accident and is unable to draw. He decides to discontinue his newspaper feature called Mr. Rumple, but the Rumple character comes to life and objects to being canceled and condemned to Oblivia (the land of forgotten cartoon characters). Rumple has 48 hours to persuade his creator to continue his existence and uses magical tricks on the humans. Anna is another character in the comic strip, Rumple's dumb-blonde girlfriend, who is trying to avoid Oblivia. The humans other than Nelson cannot see Rumple or Anna (so that when Nelson is talking to them, he appears insane), but the comic strip characters can see and hear the humans. Judy is Nelson's fiancé; Kate is a man-hunting gag writer who pens the stories for Crandal's strip. Dr. Winslow is an understanding psychiatrist. When Rumple is forced by the police to draw a picture of his girl for the missing-person investigation, the two comic strip characters are saved from Oblivia."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Rumple
 
 *Original musical · opened 06 November 1957 at the Alvin Theatre, New York*
+
+## Summary
+
+Rumple is a comedy-musical with a book by Irving Phillips, music by Ernest G. Schweikert, and lyrics by Frank Reardon. The story, based on Phillips' 1955 play The Funnyman, concerns a comic strip creator and his character, Rumple, who resists the discontinuation of the strip.
+It was produced on Broadway in 1957.
 
 ## Run
 
@@ -34,8 +314,14 @@ sources:
 | Previewed from | — |
 | Closed | 1957-12-14 |
 | Performances | 45 |
-| Theatre | Alvin Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,21 +331,44 @@ sources:
 | Barney | Jackie Warner |
 | Chief of Oblivia | Clayton Coots |
 | Dr. Wellington Winslow | Jerome Cowan |
-| Ensemble | Bill Carter, Claire Gunderman, Janyce Wagner, Larry Howard, Larry Stevens, Roy Palmer, Sari Clymas |
+| Ensemble | Bill Carter |
+| Ensemble | Claire Gunderman |
+| Ensemble | Janyce Wagner |
+| Ensemble | Larry Howard |
+| Ensemble | Larry Stevens |
+| Ensemble | Roy Palmer |
+| Ensemble | Sari Clymas |
 | Ginny | Ginny Perlowin |
 | Girl on a Bench | Lila Popper |
 | J. B. Conway | Milo Boulton |
 | Judy Marlowe | Lois O'Brien |
-| Judy's Friend | Bonnie West, Sally Wile |
+| Judy's Friend | Bonnie West |
+| Judy's Friend | Sally Wile |
 | Kate Drew | Gretchen Wyler |
 | Lt. Mallory | Ken Harvey |
 | Nelson Crandal | Stephen Douglass |
 | Reporter | Eddie Weston |
 | Rumple | Eddie Foy Jr. |
 | The Dissenter | George Martin |
-| Weird One | Doris Lorenz, Elliott Gould, Gail Kuhr, Patricia White, William Milié |
+| Weird One | William Milié |
+| Weird One | Doris Lorenz |
+| Weird One | Elliott Gould |
+| Weird One | Gail Kuhr |
+| Weird One | Patricia White |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -80,17 +389,42 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Edward Padula |
 | stage manager | Chet O'Brien |
 
-## Data gaps
+## Orchestra
 
-- No preview date recorded.
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Nelson Crandal, a cartoonist, has been traumatized by an accident and is unable to draw. He decides to discontinue his newspaper feature called Mr. Rumple, but the Rumple character comes to life and objects to being canceled and condemned to Oblivia (the land of forgotten cartoon characters). Rumple has 48 hours to persuade his creator to continue his existence and uses magical tricks on the humans. Anna is another character in the comic strip, Rumple's dumb-blonde girlfriend, who is trying to avoid Oblivia. The humans other than Nelson cannot see Rumple or Anna (so that when Nelson is talking to them, he appears insane), but the comic strip characters can see and hear the humans. Judy is Nelson's fiancé; Kate is a man-hunting gag writer who pens the stories for Crandal's strip. Dr. Winslow is an understanding psychiatrist. When Rumple is forced by the police to draw a picture of his girl for the missing-person investigation, the two comic strip characters are saved from Oblivia.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Rumple (musical)](https://en.wikipedia.org/wiki/Rumple_%28musical%29) (CC BY-SA).

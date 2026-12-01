@@ -1,25 +1,240 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11483"
 title: "Sixteen Wounded"
 slug: "sixteen-wounded-2004"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2004-04-15"
-closing_date: "2004-04-25"
-preview_date: null
-performances: 12
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Walter Kerr Theatre"
-  city: "New York"
-  id: "5537"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2004-04-15"
+  closing: "2004-04-25"
+counts:
+  previews: null
+  performances: 12
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Walter Kerr Theatre"
+      city: "New York"
+      start: "2004-04-15"
+      end: "2004-04-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sonya"
+      performer: "Jan Maxwell"
+      person_id: "52411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mahmoud"
+      performer: "Jonathan Hova"
+      person_id: "59151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hans"
+      performer: "Judd Hirsch"
+      person_id: "60644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nora"
+      performer: "Martha Plimpton"
+      person_id: "75148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hans"
+      performer: "Martin Rayner"
+      person_id: "75340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sonya"
+      performer: "Natacha Roi"
+      person_id: "83769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mahmoud"
+      performer: "Omar Metwally"
+      person_id: "86065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ashraf"
+      performer: "Waleed F Zuaiter"
+      person_id: "108790"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "direction"
+      role: "director"
+      name: "Garry Hynes"
+      person_id: "37653"
+    - department: "direction"
+      role: "assistant director"
+      name: "Jacob Witlen"
+      person_id: "50908"
+    - department: "design"
+      role: "make-up designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Anthony Stephen Terry"
+      person_id: "6269"
+    - department: "design"
+      role: "costume designer"
+      name: "Francis O'Connor"
+      person_id: "35061"
+    - department: "design"
+      role: "special effects designer"
+      name: "Gregory Meeh"
+      person_id: "41991"
+    - department: "design"
+      role: "lighting designer"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Penny Beasley"
+      person_id: "88771"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Peter R Feuchtwanger"
+      person_id: "89389"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Stan Severson"
+      person_id: "100809"
+  producers:
+    - role: "associate producer"
+      name: "Jerry Meyer"
+      person_id: "54990"
+    - role: "producer (in association with)"
+      name: "Michael Watt"
+      person_id: "79281"
+    - role: "producer"
+      name: "Producers Four"
+      person_id: "90446"
+  crew:
+    - role: "production stage manager"
+      name: "David Hyslop"
+      person_id: "21874"
+    - role: "stage manager"
+      name: "Deirdre McCrane"
+      person_id: "22803"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2004-03-28"
+  last_week: "2004-04-25"
+  weeks: 5
+  total_gross: 509381
+  total_attendance: 13482
+  total_performances: 12
+  average_ticket: 37.78
+  average_capacity_pct: 35.9
+  best_week: "2004-04-25"
+  best_week_gross: 121830
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2004-03-28"
+      gross: 92197
+      attendance: 2415
+      capacity_pct: 32.15
+      performances: 0
+    - week: "2004-04-04"
+      gross: 88388
+      attendance: 2373
+      capacity_pct: 31.59
+      performances: 0
+    - week: "2004-04-11"
+      gross: 103920
+      attendance: 2704
+      capacity_pct: 36.0
+      performances: 0
+    - week: "2004-04-18"
+      gross: 103046
+      attendance: 2712
+      capacity_pct: 36.1
+      performances: 4
+    - week: "2004-04-25"
+      gross: 121830
+      attendance: 3278
+      capacity_pct: 43.64
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Sixteen Wounded
@@ -34,20 +249,33 @@ sources:
 | Previewed from | — |
 | Closed | 2004-04-25 |
 | Performances | 12 |
-| Theatre | Walter Kerr Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Walter Kerr Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Ashraf | Waleed F Zuaiter |
-| Hans | Judd Hirsch, Martin Rayner |
-| Mahmoud | Jonathan Hova, Omar Metwally |
+| Hans | Judd Hirsch |
+| Hans | Martin Rayner |
+| Mahmoud | Jonathan Hova |
+| Mahmoud | Omar Metwally |
 | Nora | Martha Plimpton |
-| Sonya | Jan Maxwell, Natacha Roi |
+| Sonya | Jan Maxwell |
+| Sonya | Natacha Roi |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -99,6 +327,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | David Hyslop |
 | stage manager | Deirdre McCrane |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -111,17 +343,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 5 |
+| First report | 2004-03-28 |
+| Last report | 2004-04-25 |
+| Total gross | $509,381 |
+| Paid attendance | 13,482 |
+| Reported performances | 12 |
+| Average ticket | $37.78 |
+| Average capacity | 35.9% |
+| Best week | 2004-04-25 · $121,830 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

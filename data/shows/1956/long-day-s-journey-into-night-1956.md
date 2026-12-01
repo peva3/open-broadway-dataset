@@ -1,30 +1,182 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322929"
 title: "Long Day's Journey Into Night"
 slug: "long-day-s-journey-into-night-1956"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1956-11-07"
-closing_date: "1958-03-29"
-preview_date: null
-performances: 390
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hayes Theatre"
-  city: "New York"
-  id: "5236"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1956-11-07"
+  closing: "1958-03-29"
+counts:
+  previews: null
+  performances: 390
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hayes Theatre"
+      city: "New York"
+      start: "1956-11-07"
+      end: "1958-03-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Edmund Tyrone"
+      performer: "Albert Morgenstern"
+      person_id: "2179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edmund Tyrone"
+      performer: "Bradford Dillman"
+      person_id: "12596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Cavan Tyrone"
+      performer: "Florence Eldridge"
+      person_id: "34019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Tyrone"
+      performer: "Ford Rainey"
+      person_id: "34418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Tyrone"
+      performer: "Fredric March"
+      person_id: "37122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Tyrone, Jr."
+      performer: "Jason Robards Jr."
+      person_id: "53179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cathleen"
+      performer: "Katherine Ross"
+      person_id: "62375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Cavan Tyrone"
+      performer: "Ruth Nelson"
+      person_id: "97338"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "producer"
+      name: "José Quintero"
+      person_id: "60421"
+  crew:
+    - role: "production stage manager"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "stage manager"
+      name: "George Petrarca"
+      person_id: "39241"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Long Day's Journey into Night"
+  url: "https://en.wikipedia.org/wiki/Long_Day%27s_Journey_into_Night"
+  pageid: 206731
+  match_score: 9
+  summary: "Long Day's Journey into Night is a play in four acts written by American playwright Eugene O'Neill in 1939–1941 and first published posthumously in 1956. It is widely regarded as his magnum opus and one of the great American plays of the 20th century. It premiered in Sweden in February 1956 and then opened on Broadway in November 1956, winning the Tony Award for Best Play. O'Neill received the 1957 Pulitzer Prize for Drama posthumously for Long Day's Journey into Night. The work is openly autobiographical in nature. The \"long day\" in the title refers to the setting of the play, which takes place during one day.\nIt has been called the finest work of American theater, by critic Pauline Kael. \nA Moon for the Misbegotten is a sequel to the play."
+  plot: "Living-room of the Tyrones' summer home, 8:30 am on a day in August, 1912\nJames Tyrone is a 65-year-old actor who has long relied on a single successful role for his financial stability. He is financially comfortable but has been limited in his career opportunities due to being strongly identified with this one character. He is careful with money, as his assets are tied up in property despite facing financial difficulties. His appearance shows signs of his current circumstances, though he maintains the attire of a classical actor.a 65-year-old actor who had long ago bought a \"vehicle\" play for himself and had established his reputation based on this one role in which he had toured for years. Although that \"vehicle\" had served him well financially, he is now resentful that his having become so identified with this character has limited his scope and opportunities as a classical actor. He is a wealthy but somewhat miserly man. His money is all tied up in property, which he hangs onto despite impending financial hardship. His dress and appearance are showing signs of his strained financial circumstances, but he retains many of the mixed affectations of a classical actor in spite of his classic attire.\nHis wife Mary recently returned from treatment for morphine addiction and has put on some much-needed weight as a result. (Mary's troubles are alluded to, but not made clear until much later in the play.) She is looking much healthier than the family has been accustomed to, and they remark frequently on her improved appearance. However, she still retains the haggard facial features of a long-time addict. As a recovering addict, she is restless and anxious. She also suffers from insomnia. When Edmund, her younger son, hears her moving around at night and entering the spare bedroom, he becomes alarmed, thinking she is succumbing to her addiction. He questions her about it indirectly, but she reassures him that she just wanted to get away from her husband's snoring.\nIn addition to Mary's problems, the family is burdened by Edmund's coughing; they fear that he might have consumption (tuberculosis), and are anxiously awaiting a doctor's diagnosis. Edmund is more concerned about the effect a positive diagnosis might have on his mother than on himself. The constant possibility that she might relapse worries him still further.\n\nThe same, around 12:45 pm; and about a half-hour later\nJamie and Edmund taunt each other about stealing their father's alcohol and watering it down so he won't notice. They speak about Mary's conduct. Jamie berates Edmund for leaving their mother unsupervised. Edmund berates Jamie for being suspicious. Both, however, are deeply worried that their mother's addiction may have resurfaced. Jamie points out to Edmund that they had concealed their mother's addiction from him for ten years, explaining that his naiveté about the nature of the disease was understandable but deluded. They discuss the upcoming results of Edmund's tests for tuberculosis, and Jamie tells him to prepare for the worst.\nMary appears. She is distraught about Edmund's coughing, which he tries to suppress so as not to alarm her, fearing anything that might trigger her addiction again. When Edmund accepts his mother's excuse that she had been upstairs so long because she had been \"lying down\", Jamie looks at them both contemptuously. Mary notices and starts becoming defensive and belligerent, berating Jamie for his cynicism and disrespect for his parents. Jamie is quick to point out that the only reason he has survived as an actor is through his father's influence in the business.\nMary speaks of her frustration with their summer home, its impermanence and shabbiness, and her husband's indifference to his surroundings. With irony, she alludes to her belief that this air of detachment might be the very reason he has tolerated her addiction for so long. Finally, unable to tolerate the way Jamie is looking at her, Mary asks him angrily why he is doing it. …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Long Day's Journey Into Night
 
 *Original play · opened 07 November 1956 at the Hayes Theatre, New York*
+
+## Summary
+
+Long Day's Journey into Night is a play in four acts written by American playwright Eugene O'Neill in 1939–1941 and first published posthumously in 1956. It is widely regarded as his magnum opus and one of the great American plays of the 20th century. It premiered in Sweden in February 1956 and then opened on Broadway in November 1956, winning the Tony Award for Best Play. O'Neill received the 1957 Pulitzer Prize for Drama posthumously for Long Day's Journey into Night. The work is openly autobiographical in nature. The "long day" in the title refers to the setting of the play, which takes place during one day.
+It has been called the finest work of American theater, by critic Pauline Kael. 
+A Moon for the Misbegotten is a sequel to the play.
 
 ## Run
 
@@ -34,20 +186,41 @@ sources:
 | Previewed from | — |
 | Closed | 1958-03-29 |
 | Performances | 390 |
-| Theatre | Hayes Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hayes Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Cathleen | Katherine Ross |
-| Edmund Tyrone | Albert Morgenstern, Bradford Dillman |
-| James Tyrone | Ford Rainey, Fredric March |
+| Edmund Tyrone | Bradford Dillman |
+| Edmund Tyrone | Albert Morgenstern |
+| James Tyrone | Ford Rainey |
+| James Tyrone | Fredric March |
 | James Tyrone, Jr. | Jason Robards Jr. |
-| Mary Cavan Tyrone | Florence Eldridge, Ruth Nelson |
+| Mary Cavan Tyrone | Florence Eldridge |
+| Mary Cavan Tyrone | Ruth Nelson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -73,23 +246,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Elliot Martin |
 | stage manager | George Petrarca |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Eugene O'Neill |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Living-room of the Tyrones' summer home, 8:30 am on a day in August, 1912
+James Tyrone is a 65-year-old actor who has long relied on a single successful role for his financial stability. He is financially comfortable but has been limited in his career opportunities due to being strongly identified with this one character. He is careful with money, as his assets are tied up in property despite facing financial difficulties. His appearance shows signs of his current circumstances, though he maintains the attire of a classical actor.a 65-year-old actor who had long ago bought a "vehicle" play for himself and had established his reputation based on this one role in which he had toured for years. Although that "vehicle" had served him well financially, he is now resentful that his having become so identified with this character has limited his scope and opportunities as a classical actor. He is a wealthy but somewhat miserly man. His money is all tied up in property, which he hangs onto despite impending financial hardship. His dress and appearance are showing signs of his strained financial circumstances, but he retains many of the mixed affectations of a classical actor in spite of his classic attire.
+His wife Mary recently returned from treatment for morphine addiction and has put on some much-needed weight as a result. (Mary's troubles are alluded to, but not made clear until much later in the play.) She is looking much healthier than the family has been accustomed to, and they remark frequently on her improved appearance. However, she still retains the haggard facial features of a long-time addict. As a recovering addict, she is restless and anxious. She also suffers from insomnia. When Edmund, her younger son, hears her moving around at night and entering the spare bedroom, he becomes alarmed, thinking she is succumbing to her addiction. He questions her about it indirectly, but she reassures him that she just wanted to get away from her husband's snoring.
+In addition to Mary's problems, the family is burdened by Edmund's coughing; they fear that he might have consumption (tuberculosis), and are anxiously awaiting a doctor's diagnosis. Edmund is more concerned about the effect a positive diagnosis might have on his mother than on himself. The constant possibility that she might relapse worries him still further.
+
+The same, around 12:45 pm; and about a half-hour later
+Jamie and Edmund taunt each other about stealing their father's alcohol and watering it down so he won't notice. They speak about Mary's conduct. Jamie berates Edmund for leaving their mother unsupervised. Edmund berates Jamie for being suspicious. Both, however, are deeply worried that their mother's addiction may have resurfaced. Jamie points out to Edmund that they had concealed their mother's addiction from him for ten years, explaining that his naiveté about the nature of the disease was understandable but deluded. They discuss the upcoming results of Edmund's tests for tuberculosis, and Jamie tells him to prepare for the worst.
+Mary appears. She is distraught about Edmund's coughing, which he tries to suppress so as not to alarm her, fearing anything that might trigger her addiction again. When Edmund accepts his mother's excuse that she had been upstairs so long because she had been "lying down", Jamie looks at them both contemptuously. Mary notices and starts becoming defensive and belligerent, berating Jamie for his cynicism and disrespect for his parents. Jamie is quick to point out that the only reason he has survived as an actor is through his father's influence in the business.
+Mary speaks of her frustration with their summer home, its impermanence and shabbiness, and her husband's indifference to his surroundings. With irony, she alludes to her belief that this air of detachment might be the very reason he has tolerated her addiction for so long. Finally, unable to tolerate the way Jamie is looking at her, Mary asks him angrily why he is doing it. …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Long Day's Journey into Night](https://en.wikipedia.org/wiki/Long_Day%27s_Journey_into_Night) (CC BY-SA).

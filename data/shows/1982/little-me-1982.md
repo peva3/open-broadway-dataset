@@ -1,30 +1,355 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5642"
 title: "Little Me"
 slug: "little-me-1982"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1982-01-21"
-closing_date: "1982-02-21"
-preview_date: null
-performances: 36
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Eugene O'Neill Theatre"
-  city: "New York"
-  id: "5032"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1982-01-21"
+  closing: "1982-02-21"
+counts:
+  previews: null
+  performances: 36
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Eugene O'Neill Theatre"
+      city: "New York"
+      start: "1982-01-21"
+      end: "1982-02-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Red Cross Nurse"
+      performer: "Andrea Green"
+      person_id: "4580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bebe Neuwirth"
+      person_id: "8957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain"
+      performer: "Bob Freschi"
+      person_id: "11993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Brian Quinn"
+      person_id: "12932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Cahn"
+      person_id: "21589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frankie Polo"
+      performer: "Don Correia"
+      person_id: "23927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boom Boom Girl"
+      performer: "Gail Pennington"
+      person_id: "37532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gary Mendelson"
+      person_id: "37740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer, Attorney, Bandleader, Preacher, German Soldier, General"
+      performer: "Gibby Brand"
+      person_id: "40419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Drake, Greensleeves, Town Spokesman"
+      performer: "Henry Sutton"
+      person_id: "46407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pinchley Junior"
+      performer: "James Brennan"
+      person_id: "51252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flo Eggleston"
+      performer: "James Coco"
+      person_id: "51342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Poitrine, Today"
+      performer: "Jessica James"
+      person_id: "55172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Hillner"
+      person_id: "57727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pharaoh I"
+      performer: "Kevin Brooks Winkler"
+      person_id: "63600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Director, Croupier Henry Sutton; Pharaoh I"
+      performer: "Kevin Winkler"
+      person_id: "63729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ms. Kepplewhite"
+      performer: "Maris Clement"
+      person_id: "74258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor II"
+      performer: "Mark McGrath"
+      person_id: "74724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary C Holton"
+      person_id: "75640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belle"
+      performer: "Mary Gordon Murray"
+      person_id: "75813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Momma"
+      performer: "Mary Small"
+      person_id: "76257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Meredith Murray"
+      person_id: "78239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Blevins"
+      person_id: "78474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Sean Murphy"
+      person_id: "99158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant"
+      performer: "Stephen Berger"
+      person_id: "101200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Susan Powers"
+      person_id: "102165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noble Junior"
+      performer: "Victor Garber"
+      person_id: "107161"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Carolyn Leigh"
+      person_id: "15036"
+    - department: "music"
+      role: "composer"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "dance/vocal arrangements"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "musical director"
+      name: "Donald York"
+      person_id: "24412"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Nancy Simon"
+      person_id: "83591"
+    - department: "direction"
+      role: "choreographer"
+      name: "Peter Gennaro"
+      person_id: "89167"
+    - department: "direction"
+      role: "director"
+      name: "Robert Drivas"
+      person_id: "94004"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Wisa D'Orso"
+      person_id: "112056"
+    - department: "design"
+      role: "lighting designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "John D Quaglia"
+      person_id: "57215"
+    - department: "design"
+      role: "sound designer"
+      name: "Tom Morse"
+      person_id: "105525"
+    - department: "design"
+      role: "costume designer"
+      name: "Tony Walton"
+      person_id: "105987"
+  producers:
+    - role: "producer"
+      name: "Wayne Rogers"
+      person_id: "109619"
+  crew:
+    - role: "2nd assistant stage manager"
+      name: "John Hillner"
+      person_id: "57727"
+    - role: "assistant stage manager"
+      name: "Lani Sundsten"
+      person_id: "64597"
+    - role: "production manager"
+      name: "Martin Herzer"
+      person_id: "75273"
+    - role: "stage manager"
+      name: "Robert LoBianco"
+      person_id: "94434"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Little Me (musical)"
+  url: "https://en.wikipedia.org/wiki/Little_Me_%28musical%29"
+  pageid: 13076596
+  match_score: 11
+  summary: "Little Me is a musical written by Neil Simon, with music by Cy Coleman and lyrics by Carolyn Leigh. The original 1962 Broadway production featured Sid Caesar in multiple roles with multiple stage accents, playing all of the heroine's husbands and lovers. One of the better-known songs from the musical is \"I've Got Your Number\"."
+  plot: "Note: This summary is based on the original Broadway production. The libretto was revised heavily for both of the subsequent revivals, with songs cut, added, or moved (most notably \"Little Me\").\n\nAct I\nBelle Poitrine (née Schlumpfert) writes her autobiography with the help of Patrick Dennis (\"The Truth\"). As a child from Venezuela, Illinois, she lived in Drifter's Row, the poor side of town and dreamed of living on The Bluff, the rich part of town (\"The Other Side of the Tracks\"). Then she meets Noble Eggleston, from the \"right\" side of the tracks, and they feel an instant connection due to the presence of their \"I Love You Theme\" that plays whenever they touch. He invites her to his Sweet Sixteen party, and she agrees to go. At the party, Noble's friends all try to out-snob each other (\"The Rich Kid Rag\"). Noble's mother discovers that Belle lives in Drifter's Row and demands that Belle be sent away. Belle and Noble profess their love (\"I Love You\"), and Belle agrees to find wealth, culture, and social position to become equal to Noble so they can be together. She begins her journey, ignoring her friend George, who tells her it will only lead to her \"getting kicked in the heart\" (\"The Other Side of the Tracks (Reprise)\").\nHer first conquest is old, rich banker Mr. Pinchley, who is the \"meanest, nastiest, and stingiest man in town\" who refuses to help the poor. After Belle gets him to look at himself, Mr. Pinchley decides he no longer wants to be hated. Belle agrees to help him, and he wins the love of his son, and the citizens of Drifter's Row due to his generosity (\"Deep Down Inside\"). He shows her a gun, telling her that he was going to kill himself for his birthday, and that now, because of her, he won't. He asks Belle to marry him, and, as it will award her with wealth, culture, and social position, she accepts. When she gives him a hug, the gun accidentally goes off, killing him. Arrested and put on trial for murder, she meets theatrical producers Benny and Bernie Buchsbaum and they advise her to become a star (\"Be a Performer\"). With Noble (who is now attending Harvard and Yale) helping her, she is acquitted and becomes a famous vaudeville performer with her own signature number (\"Dimples\") and no talent.\nBenny and Bernie fire her when they get a new star, and she is forced to become a camera girl at a club. There, she discovers Noble's mother is forcing him to marry Ramona, his wealthy friend. Devastated, she runs off. Then, the grand Val du Val makes his entrance and performs his sexually implicit song (\"Boom-Boom\") with his \"Val du Val-ettes\". Deciding she has nothing left to live for, she prepares to jump off the roof. Val du Val notices this and prevents her from jumping, and leaves her in the hands of the club's owner. The owner is revealed to be George, who charms her (\"I've Got Your Number\") and gets her pregnant.\nAt a party during World War I, she meets and marries near-sighted soldier Fred Poitrine, who mistakes her pregnant condition for excess weight (\"Real Live Girl\"). Fred is shipped off to France immediately after they marry, and soon dies in action from a serious digit wound after his finger gets caught in a typewriter. Belle has her baby and discovers that Noble is in trouble in France. She leaves the baby to her mother, quickly travels to France and, after failing to find Noble, stays to cheer up the troops with the help of some willing girls (\"Real Live Girl (Reprise)\"). She then finds Val du Val has been left by his lover and now has amnesia. Belle uses the \"booms\" of the cannons to help him remember (\"Boom-Boom (Reprise)\"). His memory returns and they decide to marry. However, Noble has also arrived and Belle decides to marry him instead. When Val returns, she informs him of this, but he believes she \"jilted\" him like his old girlfriend and loses his memory again. Remembering how Val saved her life, she marries Val and tells Noble she no longer loves him (\"Finale Act I: Boom-Boom\").\n\nAct II\nFive …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Little Me
 
 *Revival musical · opened 21 January 1982 at the Eugene O'Neill Theatre, New York*
+
+## Summary
+
+Little Me is a musical written by Neil Simon, with music by Cy Coleman and lyrics by Carolyn Leigh. The original 1962 Broadway production featured Sid Caesar in multiple roles with multiple stage accents, playing all of the heroine's husbands and lovers. One of the better-known songs from the musical is "I've Got Your Number".
 
 ## Run
 
@@ -34,8 +359,14 @@ sources:
 | Previewed from | — |
 | Closed | 1982-02-21 |
 | Performances | 36 |
-| Theatre | Eugene O'Neill Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Eugene O'Neill Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,7 +378,13 @@ sources:
 | Boom Boom Girl | Gail Pennington |
 | Captain | Bob Freschi |
 | Charlie Drake, Greensleeves, Town Spokesman | Henry Sutton |
-| Ensemble | Bebe Neuwirth, Brian Quinn, David Cahn, Gary Mendelson, Mary C Holton, Michael Blevins, Susan Powers |
+| Ensemble | Susan Powers |
+| Ensemble | Brian Quinn |
+| Ensemble | David Cahn |
+| Ensemble | Gary Mendelson |
+| Ensemble | Mary C Holton |
+| Ensemble | Michael Blevins |
+| Ensemble | Bebe Neuwirth |
 | Flo Eggleston | James Coco |
 | Frankie Polo | Don Correia |
 | Miss Poitrine, Today | Jessica James |
@@ -55,14 +392,19 @@ sources:
 | Ms. Kepplewhite | Maris Clement |
 | Noble Junior | Victor Garber |
 | Nurse | Sean Murphy |
-| Performer | John Hillner, Meredith Murray |
+| Performer | John Hillner |
+| Performer | Meredith Murray |
 | Pharaoh I | Kevin Brooks Winkler |
 | Pinchley Junior | James Brennan |
 | Red Cross Nurse | Andrea Green |
 | Sailor II | Mark McGrath |
 | Sergeant | Stephen Berger |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -111,6 +453,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production manager | Martin Herzer |
 | stage manager | Robert LoBianco |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -123,17 +469,43 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Inc. Nancy Enterprises |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Note: This summary is based on the original Broadway production. The libretto was revised heavily for both of the subsequent revivals, with songs cut, added, or moved (most notably "Little Me").
+
+Act I
+Belle Poitrine (née Schlumpfert) writes her autobiography with the help of Patrick Dennis ("The Truth"). As a child from Venezuela, Illinois, she lived in Drifter's Row, the poor side of town and dreamed of living on The Bluff, the rich part of town ("The Other Side of the Tracks"). Then she meets Noble Eggleston, from the "right" side of the tracks, and they feel an instant connection due to the presence of their "I Love You Theme" that plays whenever they touch. He invites her to his Sweet Sixteen party, and she agrees to go. At the party, Noble's friends all try to out-snob each other ("The Rich Kid Rag"). Noble's mother discovers that Belle lives in Drifter's Row and demands that Belle be sent away. Belle and Noble profess their love ("I Love You"), and Belle agrees to find wealth, culture, and social position to become equal to Noble so they can be together. She begins her journey, ignoring her friend George, who tells her it will only lead to her "getting kicked in the heart" ("The Other Side of the Tracks (Reprise)").
+Her first conquest is old, rich banker Mr. Pinchley, who is the "meanest, nastiest, and stingiest man in town" who refuses to help the poor. After Belle gets him to look at himself, Mr. Pinchley decides he no longer wants to be hated. Belle agrees to help him, and he wins the love of his son, and the citizens of Drifter's Row due to his generosity ("Deep Down Inside"). He shows her a gun, telling her that he was going to kill himself for his birthday, and that now, because of her, he won't. He asks Belle to marry him, and, as it will award her with wealth, culture, and social position, she accepts. When she gives him a hug, the gun accidentally goes off, killing him. Arrested and put on trial for murder, she meets theatrical producers Benny and Bernie Buchsbaum and they advise her to become a star ("Be a Performer"). With Noble (who is now attending Harvard and Yale) helping her, she is acquitted and becomes a famous vaudeville performer with her own signature number ("Dimples") and no talent.
+Benny and Bernie fire her when they get a new star, and she is forced to become a camera girl at a club. There, she discovers Noble's mother is forcing him to marry Ramona, his wealthy friend. Devastated, she runs off. Then, the grand Val du Val makes his entrance and performs his sexually implicit song ("Boom-Boom") with his "Val du Val-ettes". Deciding she has nothing left to live for, she prepares to jump off the roof. Val du Val notices this and prevents her from jumping, and leaves her in the hands of the club's owner. The owner is revealed to be George, who charms her ("I've Got Your Number") and gets her pregnant.
+At a party during World War I, she meets and marries near-sighted soldier Fred Poitrine, who mistakes her pregnant condition for excess weight ("Real Live Girl"). Fred is shipped off to France immediately after they marry, and soon dies in action from a serious digit wound after his finger gets caught in a typewriter. Belle has her baby and discovers that Noble is in trouble in France. She leaves the baby to her mother, quickly travels to France and, after failing to find Noble, stays to cheer up the troops with the help of some willing girls ("Real Live Girl (Reprise)"). She then finds Val du Val has been left by his lover and now has amnesia. Belle uses the "booms" of the cannons to help him remember ("Boom-Boom (Reprise)"). His memory returns and they decide to marry. However, Noble has also arrived and Belle decides to marry him instead. When Val returns, she informs him of this, but he believes she "jilted" him like his old girlfriend and loses his memory again. Remembering how Val saved her life, she marries Val and tells Noble she no longer loves him ("Finale Act I: Boom-Boom").
+
+Act II
+Five …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Little Me (musical)](https://en.wikipedia.org/wiki/Little_Me_%28musical%29) (CC BY-SA).

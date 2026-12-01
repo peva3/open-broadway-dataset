@@ -1,25 +1,215 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320778"
 title: "The Snark Was a Boojum"
 slug: "the-snark-was-a-boojum-1943"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1943-09-01"
-closing_date: "1943-09-04"
-preview_date: null
-performances: 5
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "48th Street Theatre"
-  city: "New York"
-  id: "7094"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1943-09-01"
+  closing: "1943-09-04"
+counts:
+  previews: null
+  performances: 5
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "48th Street Theatre"
+      city: "New York"
+      start: "1943-09-01"
+      end: "1943-09-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Aunt Adeline"
+      performer: "Ann Dere"
+      person_id: "5245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sidney"
+      performer: "Ben Lackland"
+      person_id: "9238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Wilson Wilson"
+      performer: "Catherine Willard"
+      person_id: "15483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elwood"
+      performer: "Dickie Van Patten"
+      person_id: "23553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry"
+      performer: "Fleming Ward"
+      person_id: "33804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maybelle"
+      performer: "Florence MacMichael"
+      person_id: "34142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ward McKay"
+      performer: "Francis Compton"
+      person_id: "34979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rodney Shilly"
+      performer: "Frank Lovejoy"
+      person_id: "35693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Mortice"
+      performer: "Frank Wilcox"
+      person_id: "36090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosie"
+      performer: "Grania O'Malley"
+      person_id: "41800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daybreak"
+      performer: "Harold Waldrige"
+      person_id: "43467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandy Gate"
+      performer: "Jane Huszagh"
+      person_id: "52625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Millie Smith"
+      performer: "Joan Banks"
+      person_id: "55816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin"
+      performer: "Mervyn Nelson"
+      person_id: "78319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vivian"
+      performer: "Phyllis Adams"
+      person_id: "89995"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Alexander Kirkland"
+      person_id: "2649"
+    - department: "design"
+      role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "costume designer"
+      name: "Michael Paul"
+      person_id: "79054"
+  producers:
+    - role: "producer"
+      name: "Alexander Yokel"
+      person_id: "2729"
+    - role: "producer (in association with)"
+      name: "Jay Faggen"
+      person_id: "53268"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Snark Was a Boojum
@@ -34,8 +224,14 @@ sources:
 | Previewed from | — |
 | Closed | 1943-09-04 |
 | Performances | 5 |
-| Theatre | 48th Street Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | 48th Street Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +253,15 @@ sources:
 | Vivian | Phyllis Adams |
 | Ward McKay | Francis Compton |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,24 +283,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Alexander Yokel |
 | producer (in association with) | Jay Faggen |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Owen Davis |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

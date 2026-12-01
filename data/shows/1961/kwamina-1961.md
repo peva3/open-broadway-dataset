@@ -1,30 +1,545 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5491"
 title: "Kwamina"
 slug: "kwamina-1961"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1961-10-23"
-closing_date: "1961-11-18"
-preview_date: null
-performances: 32
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "54th Street Theatre"
-  city: "New York"
-  id: "6983"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1961-10-23"
+  closing: "1961-11-18"
+counts:
+  previews: null
+  performances: 32
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "54th Street Theatre"
+      city: "New York"
+      start: "1961-10-23"
+      end: "1961-11-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Kojo"
+      performer: "Ainsley Sigmond"
+      person_id: "1509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Altovise Gore"
+      person_id: "4066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Arthur Wright"
+      person_id: "7410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Barbara Ann Teer"
+      person_id: "8112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Obitsebi"
+      performer: "Brock Peters"
+      person_id: "13046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Camile Yarborough"
+      person_id: "14059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Charles Moore"
+      person_id: "16759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Charles Queenan"
+      person_id: "16865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Clark Morgan"
+      person_id: "18724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Doreese DuQuan"
+      person_id: "24589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Doris deMendez"
+      person_id: "24778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Edward Thomas"
+      person_id: "28339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eve"
+      performer: "Elizabeth Hubbard"
+      person_id: "29614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Naii"
+      performer: "Ethel Ayler"
+      person_id: "31933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Frank Glass"
+      person_id: "35492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "George Tipton"
+      person_id: "39483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Glory Van Scott"
+      person_id: "41172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Gordon Watkins"
+      person_id: "41366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Helen Phillips"
+      person_id: "45517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Hope Clarke"
+      person_id: "47230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Issa Arnal"
+      person_id: "49067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "James Lowe"
+      person_id: "51825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joan Peters"
+      person_id: "56004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fonga"
+      performer: "Joan Seabrook"
+      person_id: "56017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Miles"
+      person_id: "58163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Akufo"
+      performer: "Joseph Attles"
+      person_id: "59395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joseph Crawford"
+      person_id: "59511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Julius Fields"
+      person_id: "61340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lee Hooper"
+      person_id: "65631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mammy Trader"
+      performer: "Lillian Hayman"
+      person_id: "67406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Louis Johnson"
+      person_id: "69140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Lucinda Ransom"
+      person_id: "69976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Mal Scott"
+      person_id: "71733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Mary Louise"
+      person_id: "76012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mike Quashie"
+      person_id: "79634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Minnie Marshall"
+      person_id: "80309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drummer"
+      performer: "Montego Joe"
+      person_id: "81747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fonga"
+      performer: "Myrna White"
+      person_id: "83153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blair"
+      performer: "Norman Barrs"
+      person_id: "85358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Pepsi Bethel"
+      person_id: "88809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Phillip Stamps"
+      person_id: "89936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Rawn Spearman"
+      person_id: "91458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Renaye Fubler"
+      person_id: "92141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nana Mwalla"
+      performer: "Rex Ingram"
+      person_id: "92325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drummer"
+      performer: "Robert Crowder"
+      person_id: "93935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ako"
+      performer: "Robert Guillaume"
+      person_id: "94181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Ronald Platts"
+      person_id: "95793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Rosalie Maxwell"
+      person_id: "95953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eve"
+      performer: "Sally Ann Howes"
+      person_id: "97881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Scott Gibson"
+      person_id: "98978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kwamina (Peter)"
+      performer: "Terry Carter"
+      person_id: "103524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Vaughn Fubler"
+      person_id: "106760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Victoria Harrison"
+      person_id: "107287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Wanza L King"
+      person_id: "109422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blair"
+      performer: "William Weaver"
+      person_id: "111687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Zebedee Collins"
+      person_id: "112533"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Colin Romoff"
+      person_id: "19336"
+    - department: "music"
+      role: "assistant conductor"
+      name: "John Berkman"
+      person_id: "56897"
+    - department: "music"
+      role: "lyricist"
+      name: "Richard Adler"
+      person_id: "92460"
+    - department: "music"
+      role: "orchestrator"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "direction"
+      role: "choreographer"
+      name: "Agnes De Mille"
+      person_id: "1295"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Judd Mathison"
+      person_id: "60646"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Mavis Ray"
+      person_id: "77282"
+    - department: "direction"
+      role: "director"
+      name: "Robert Lewis"
+      person_id: "94419"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "wig designer"
+      name: "Bob Kelly"
+      person_id: "12050"
+    - department: "design"
+      role: "scenic designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "James E Wall"
+      person_id: "51458"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Kwamina"
+  url: "https://en.wikipedia.org/wiki/Kwamina"
+  pageid: 8709651
+  match_score: 4
+  summary: "Kwamina is a musical with the libretto by Robert Alan Aurthur and music and lyrics by Richard Adler."
+  plot: "The son of an African tribal chief returns home after attending medical school in London and finds his modern methods conflict with his village's traditions. He also butts heads with the village's white female doctor, but he ultimately falls in love with her."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Kwamina
 
 *Original musical · opened 23 October 1961 at the 54th Street Theatre, New York*
+
+## Summary
+
+Kwamina is a musical with the libretto by Robert Alan Aurthur and music and lyrics by Richard Adler.
 
 ## Run
 
@@ -34,8 +549,14 @@ sources:
 | Previewed from | — |
 | Closed | 1961-11-18 |
 | Performances | 32 |
-| Theatre | 54th Street Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | 54th Street Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,22 +564,66 @@ sources:
 | --- | --- |
 | Ako | Robert Guillaume |
 | Akufo | Joseph Attles |
-| Blair | Norman Barrs, William Weaver |
-| Child | Renaye Fubler, Vaughn Fubler |
-| Dancer | Altovise Gore, Barbara Ann Teer, Camile Yarborough, Charles Moore, Charles Queenan, Doris deMendez, Frank Glass, Glory Van Scott, Hope Clarke, Joan Peters, Julius Fields, Louis Johnson, Lucinda Ransom, Mike Quashie, Minnie Marshall, Pepsi Bethel, Phillip Stamps, Zebedee Collins |
-| Drummer | Montego Joe, Robert Crowder |
-| Eve | Elizabeth Hubbard, Sally Ann Howes |
-| Fonga | Joan Seabrook, Myrna White |
+| Blair | William Weaver |
+| Blair | Norman Barrs |
+| Child | Vaughn Fubler |
+| Child | Renaye Fubler |
+| Dancer | Zebedee Collins |
+| Dancer | Camile Yarborough |
+| Dancer | Charles Moore |
+| Dancer | Charles Queenan |
+| Dancer | Doris deMendez |
+| Dancer | Frank Glass |
+| Dancer | Altovise Gore |
+| Dancer | Glory Van Scott |
+| Dancer | Hope Clarke |
+| Dancer | Joan Peters |
+| Dancer | Julius Fields |
+| Dancer | Louis Johnson |
+| Dancer | Lucinda Ransom |
+| Dancer | Mike Quashie |
+| Dancer | Minnie Marshall |
+| Dancer | Barbara Ann Teer |
+| Dancer | Pepsi Bethel |
+| Dancer | Phillip Stamps |
+| Drummer | Montego Joe |
+| Drummer | Robert Crowder |
+| Eve | Elizabeth Hubbard |
+| Eve | Sally Ann Howes |
+| Fonga | Joan Seabrook |
+| Fonga | Myrna White |
 | Kojo | Ainsley Sigmond |
 | Kwamina (Peter) | Terry Carter |
 | Mammy Trader | Lillian Hayman |
 | Naii | Ethel Ayler |
 | Nana Mwalla | Rex Ingram |
 | Obitsebi | Brock Peters |
-| Policeman | Edward Thomas, Ronald Platts |
-| Singer | Arthur Wright, Clark Morgan, Doreese DuQuan, George Tipton, Gordon Watkins, Helen Phillips, Issa Arnal, James Lowe, John Miles, Joseph Crawford, Lee Hooper, Mal Scott, Mary Louise, Rawn Spearman, Rosalie Maxwell, Scott Gibson, Victoria Harrison, Wanza L King |
+| Policeman | Edward Thomas |
+| Policeman | Ronald Platts |
+| Singer | Victoria Harrison |
+| Singer | Wanza L King |
+| Singer | Clark Morgan |
+| Singer | Doreese DuQuan |
+| Singer | George Tipton |
+| Singer | Gordon Watkins |
+| Singer | Helen Phillips |
+| Singer | Issa Arnal |
+| Singer | James Lowe |
+| Singer | John Miles |
+| Singer | Joseph Crawford |
+| Singer | Lee Hooper |
+| Singer | Mal Scott |
+| Singer | Arthur Wright |
+| Singer | Mary Louise |
+| Singer | Rawn Spearman |
+| Singer | Rosalie Maxwell |
+| Singer | Scott Gibson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -102,6 +667,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | James E Wall |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -115,17 +684,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical consultant (courtesy of the government of ghana) | Albert Opoku |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The son of an African tribal chief returns home after attending medical school in London and finds his modern methods conflict with his village's traditions. He also butts heads with the village's white female doctor, but he ultimately falls in love with her.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Kwamina](https://en.wikipedia.org/wiki/Kwamina) (CC BY-SA).

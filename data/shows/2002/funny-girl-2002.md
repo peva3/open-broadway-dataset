@@ -1,30 +1,648 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4696"
 title: "Funny Girl"
 slug: "funny-girl-2002"
+aliases:
+  - "My Man (working title)"
 show_type: "musical"
 production_type: "revival"
-opening_date: "2002-09-23"
-closing_date: "2002-09-23"
-preview_date: null
-performances: 1
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "New Amsterdam Theatre"
-  city: "New York"
-  id: "5169"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2002-09-23"
+  closing: "2002-09-23"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "New Amsterdam Theatre"
+      city: "New York"
+      start: "2002-09-23"
+      end: "2002-09-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Emma"
+      performer: "Adriane Lenox"
+      person_id: "1188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Adrienne Lennox"
+      person_id: "1233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Alan Souza"
+      person_id: "1936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanny Brice"
+      performer: "Alice Playten"
+      person_id: "3428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanny Brice"
+      performer: "Ana Gasteyer"
+      person_id: "4464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanny Brice"
+      performer: "Andrea Martin"
+      person_id: "4593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanny Brice"
+      performer: "Bebe Neuwirth"
+      person_id: "8957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Bill Burns"
+      person_id: "11061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Brad Musgrove"
+      person_id: "12579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul"
+      performer: "Brad Oscar"
+      person_id: "12580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanny Brice"
+      performer: "Carolee Carmello"
+      person_id: "14884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Christine Pedi"
+      person_id: "17963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Damian Keenan"
+      person_id: "20574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David McKeown"
+      person_id: "22053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Debra Denys Smith"
+      person_id: "22727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keeney Girl"
+      performer: "Deidre Goodwin"
+      person_id: "22795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eileen Tepper"
+      person_id: "28814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Farah Alvin"
+      person_id: "33473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Keeney"
+      performer: "Gary Beach"
+      person_id: "37674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Gay Willis"
+      person_id: "37837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanny Brice"
+      performer: "Idina Menzel"
+      person_id: "48089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Jamie Harris"
+      person_id: "52344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanny Brice"
+      performer: "Jane Krakowski"
+      person_id: "52646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ziegfeld Tenor"
+      performer: "Jason Danieley"
+      person_id: "53113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Jenny Sandler"
+      person_id: "54672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Jermaine R Rembert"
+      person_id: "54771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Jessica Perizzo"
+      person_id: "55194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John"
+      performer: "John Bolton"
+      person_id: "56925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Actor"
+      performer: "John Paul Almon"
+      person_id: "58316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie Ryan"
+      performer: "John Scherer"
+      person_id: "58512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanny Brice"
+      performer: "Judy Kuhn"
+      person_id: "60797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanny Brice"
+      performer: "Julia Murney"
+      person_id: "61005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Kate Chapman"
+      person_id: "62007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Brice"
+      performer: "Kaye Ballard"
+      person_id: "62903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanny Brice"
+      performer: "Kristin Chenoweth"
+      person_id: "64152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. O'Malley"
+      performer: "Kristine Zbornik"
+      person_id: "64184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanny Brice"
+      performer: "LaChanze"
+      person_id: "64465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keeney Girl"
+      performer: "Laurie Gamache"
+      person_id: "65186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florenz Ziegfeld Jr."
+      performer: "Len Cariou"
+      person_id: "65919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanny Brice"
+      performer: "Lillias White"
+      person_id: "67599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Introduction"
+      performer: "Liz Smith"
+      person_id: "68145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Strakosh"
+      performer: "Marcia Lewis Bryan"
+      person_id: "72168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Mary Ann Hu"
+      person_id: "75538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Birdsong"
+      person_id: "75602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "MaryAnn Hu"
+      person_id: "76367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Summer Bride"
+      performer: "Michael Benjamin Washington"
+      person_id: "78459"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Serapiglia"
+      person_id: "79160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keeney Girl"
+      performer: "Michelle Potterf"
+      person_id: "79444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of Two Stunning Showgirls"
+      performer: "Naomi Kakuk"
+      person_id: "83673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Paul Castree"
+      person_id: "87505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick Arnstein"
+      performer: "Peter Gallagher"
+      person_id: "89164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Peter Gregus"
+      person_id: "89190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Ric Ryder"
+      person_id: "92405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Richard Kind"
+      person_id: "92878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanny Brice"
+      performer: "Ricki Lake"
+      person_id: "93373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Fowler"
+      person_id: "94118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Robin Byrd"
+      person_id: "95122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Rusty Reynolds"
+      person_id: "97020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Henry Street\" Featured Singer"
+      performer: "Sam Harris"
+      person_id: "98102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keeney Girl"
+      performer: "Sara Lepere"
+      person_id: "98644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanny Brice"
+      performer: "Spencer Kayden"
+      person_id: "100682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Stacey Todd Holt"
+      person_id: "100750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Henry Street\" Featured Singer"
+      performer: "Stephanie Mills"
+      person_id: "101157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Autumn Bride"
+      performer: "Steven Brinberg"
+      person_id: "101631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanny Brice"
+      performer: "Sutton Foster"
+      person_id: "102288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "The Rockettes"
+      person_id: "103900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Trisha Rapier"
+      person_id: "106194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Winter Bride"
+      performer: "Varla Jean Merman"
+      person_id: "106732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanny Brice"
+      performer: "Whoopi Goldberg"
+      person_id: "109812"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Bob Merrill"
+      person_id: "12091"
+    - department: "music"
+      role: "composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "orchestrator"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "orchesorchestratortrations"
+      name: "Ryan Shore"
+      person_id: "97561"
+    - department: "direction"
+      role: "director"
+      name: "Peter Flynn"
+      person_id: "89150"
+    - department: "direction"
+      role: "choreographer"
+      name: "Robert Tatad"
+      person_id: "94880"
+    - department: "design"
+      role: "sound designer"
+      name: "Cynthia J Hawkins"
+      person_id: "20209"
+    - department: "design"
+      role: "costume designer"
+      name: "Jeff Johnson Doherty"
+      person_id: "54186"
+    - department: "design"
+      role: "make-up consultant"
+      name: "MAC Cosmetics"
+      person_id: "70888"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Vreeland"
+      person_id: "75385"
+    - department: "design"
+      role: "scenic designer"
+      name: "Rob Bissinger"
+      person_id: "93588"
+  producers:
+    - role: "coordinating producer"
+      name: "Andrew Kato"
+      person_id: "4730"
+    - role: "executive producer"
+      name: "Catherine Cooke"
+      person_id: "15346"
+    - role: "artistic producer"
+      name: "Seth Rudetsky"
+      person_id: "99346"
+  crew:
+    - role: "stage manager"
+      name: "Kimberly Russell"
+      person_id: "63860"
+    - role: "production stage manager"
+      name: "Lisa Iacucci"
+      person_id: "67999"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Funny Girl (musical)"
+  url: "https://en.wikipedia.org/wiki/Funny_Girl_%28musical%29"
+  pageid: 99020
+  match_score: 11
+  summary: "Funny Girl is a musical with score by Jule Styne, lyrics by Bob Merrill, and book by Isobel Lennart, that first opened on Broadway in 1964. The semi-biographical plot is based on the life and career of comedian and Broadway star Fanny Brice, featuring her stormy relationship with entrepreneur and gambler Nicky Arnstein.\nBarbra Streisand starred in the original Broadway musical, produced by Brice's son-in-law Ray Stark. The production received eight nominations at the 18th Tony Awards. The original cast recording of Funny Girl was inducted into the Grammy Hall of Fame in 2004.\nA Broadway revival opened April 24, 2022, starring Beanie Feldstein as Brice and Ramin Karimloo as Arnstein. Lea Michele stepped into the lead role that September, with rave reviews prompting a new Broadway cast recording two months later."
+  plot: "The musical is set in and around New York City just before and following World War I. Ziegfeld Follies star Fanny Brice, awaiting the return of her husband Nicky Arnstein from prison, reflects on their life together, and their story is told as a flashback."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Funny Girl
 
 *Revival musical · opened 23 September 2002 at the New Amsterdam Theatre, New York*
+
+## Summary
+
+Funny Girl is a musical with score by Jule Styne, lyrics by Bob Merrill, and book by Isobel Lennart, that first opened on Broadway in 1964. The semi-biographical plot is based on the life and career of comedian and Broadway star Fanny Brice, featuring her stormy relationship with entrepreneur and gambler Nicky Arnstein.
+Barbra Streisand starred in the original Broadway musical, produced by Brice's son-in-law Ray Stark. The production received eight nominations at the 18th Tony Awards. The original cast recording of Funny Girl was inducted into the Grammy Hall of Fame in 2004.
+A Broadway revival opened April 24, 2022, starring Beanie Feldstein as Brice and Ramin Karimloo as Arnstein. Lea Michele stepped into the lead role that September, with rave reviews prompting a new Broadway cast recording two months later.
 
 ## Run
 
@@ -34,24 +652,77 @@ sources:
 | Previewed from | — |
 | Closed | 2002-09-23 |
 | Performances | 1 |
-| Theatre | New Amsterdam Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | New Amsterdam Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| "Henry Street" Featured Singer | Sam Harris, Stephanie Mills |
+| "Henry Street" Featured Singer | Stephanie Mills |
+| "Henry Street" Featured Singer | Sam Harris |
 | An Actor | John Paul Almon |
 | Eddie Ryan | John Scherer |
 | Emma | Adriane Lenox |
-| Ensemble | David McKeown, Debra Denys Smith, Eileen Tepper, Mary Birdsong, MaryAnn Hu, Michael Serapiglia, Robert Fowler, The Rockettes, Trisha Rapier |
-| Ensemble/Other Roles | Adrienne Lennox, Alan Souza, Bill Burns, Brad Musgrove, Christine Pedi, Damian Keenan, Farah Alvin, Gay Willis, Jamie Harris, Jenny Sandler, Jermaine R Rembert, Jessica Perizzo, Kate Chapman, Mary Ann Hu, Paul Castree, Peter Gregus, Ric Ryder, Richard Kind, Robin Byrd, Rusty Reynolds, Stacey Todd Holt |
-| Fanny Brice | Alice Playten, Ana Gasteyer, Andrea Martin, Bebe Neuwirth, Carolee Carmello, Idina Menzel, Jane Krakowski, Judy Kuhn, Julia Murney, Kristin Chenoweth, LaChanze, Lillias White, Ricki Lake, Spencer Kayden, Sutton Foster, Whoopi Goldberg |
+| Ensemble | The Rockettes |
+| Ensemble | Trisha Rapier |
+| Ensemble | David McKeown |
+| Ensemble | Debra Denys Smith |
+| Ensemble | Eileen Tepper |
+| Ensemble | Mary Birdsong |
+| Ensemble | MaryAnn Hu |
+| Ensemble | Michael Serapiglia |
+| Ensemble | Robert Fowler |
+| Ensemble/Other Roles | Stacey Todd Holt |
+| Ensemble/Other Roles | Bill Burns |
+| Ensemble/Other Roles | Adrienne Lennox |
+| Ensemble/Other Roles | Brad Musgrove |
+| Ensemble/Other Roles | Christine Pedi |
+| Ensemble/Other Roles | Alan Souza |
+| Ensemble/Other Roles | Damian Keenan |
+| Ensemble/Other Roles | Farah Alvin |
+| Ensemble/Other Roles | Gay Willis |
+| Ensemble/Other Roles | Jamie Harris |
+| Ensemble/Other Roles | Jenny Sandler |
+| Ensemble/Other Roles | Jermaine R Rembert |
+| Ensemble/Other Roles | Jessica Perizzo |
+| Ensemble/Other Roles | Kate Chapman |
+| Ensemble/Other Roles | Mary Ann Hu |
+| Ensemble/Other Roles | Paul Castree |
+| Ensemble/Other Roles | Peter Gregus |
+| Ensemble/Other Roles | Ric Ryder |
+| Ensemble/Other Roles | Richard Kind |
+| Ensemble/Other Roles | Robin Byrd |
+| Ensemble/Other Roles | Rusty Reynolds |
+| Fanny Brice | Spencer Kayden |
+| Fanny Brice | Sutton Foster |
+| Fanny Brice | Whoopi Goldberg |
+| Fanny Brice | Carolee Carmello |
+| Fanny Brice | Alice Playten |
+| Fanny Brice | Ana Gasteyer |
+| Fanny Brice | Andrea Martin |
+| Fanny Brice | Idina Menzel |
+| Fanny Brice | Jane Krakowski |
+| Fanny Brice | Judy Kuhn |
+| Fanny Brice | Julia Murney |
+| Fanny Brice | Kristin Chenoweth |
+| Fanny Brice | LaChanze |
+| Fanny Brice | Lillias White |
+| Fanny Brice | Bebe Neuwirth |
+| Fanny Brice | Ricki Lake |
 | Florenz Ziegfeld Jr. | Len Cariou |
 | Introduction | Liz Smith |
 | John | John Bolton |
-| Keeney Girl | Deidre Goodwin, Laurie Gamache, Michelle Potterf, Sara Lepere |
+| Keeney Girl | Deidre Goodwin |
+| Keeney Girl | Laurie Gamache |
+| Keeney Girl | Michelle Potterf |
+| Keeney Girl | Sara Lepere |
 | Mrs. Brice | Kaye Ballard |
 | Mrs. O'Malley | Kristine Zbornik |
 | Mrs. Strakosh | Marcia Lewis Bryan |
@@ -64,7 +735,11 @@ sources:
 | Tom Keeney | Gary Beach |
 | Ziegfeld Tenor | Jason Danieley |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -109,6 +784,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Lisa Iacucci |
 | stage manager | Kimberly Russell |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -118,17 +797,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | rehearsal pianist | Steve Marzullo |
 | source material (based on story) | Isobel Lennart |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The musical is set in and around New York City just before and following World War I. Ziegfeld Follies star Fanny Brice, awaiting the return of her husband Nicky Arnstein from prison, reflects on their life together, and their story is told as a flashback.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Funny Girl (musical)](https://en.wikipedia.org/wiki/Funny_Girl_%28musical%29) (CC BY-SA).

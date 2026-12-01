@@ -1,30 +1,335 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323045"
 title: "Becket"
 slug: "becket-1961"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1961-05-08"
-closing_date: "1961-05-27"
-preview_date: null
-performances: 27
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hudson Theatre"
-  city: "New York"
-  id: "6076"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1961-05-08"
+  closing: "1961-05-27"
+counts:
+  previews: null
+  performances: 27
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hudson Theatre (Broadway)"
+      city: "New York"
+      start: "1961-05-08"
+      end: "1961-05-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "A Servant"
+      performer: "Al Rand"
+      person_id: "1659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas Becket"
+      performer: "Arthur Kennedy"
+      person_id: "7110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Monk"
+      performer: "Brian Crowe"
+      person_id: "12828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry's Elder Son"
+      performer: "Dennis Rosa"
+      person_id: "23076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cardinal Zambelli"
+      performer: "Dino Terranova"
+      person_id: "23619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gilbert Folliot"
+      performer: "Earl Montgomery"
+      person_id: "26418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A French Girl"
+      performer: "Edith Lebok"
+      person_id: "27120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fourth English Baron"
+      performer: "Ferdi Hoffman"
+      person_id: "33661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "His Daughter"
+      performer: "Hilary Beckett"
+      person_id: "46950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Monk from Hastings"
+      performer: "James Frawley"
+      person_id: "51530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gwendolen"
+      performer: "Joanna Merlin"
+      person_id: "56093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry's Younger Son"
+      performer: "Kit Culkin"
+      person_id: "63956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry II"
+      performer: "Laurence Olivier"
+      person_id: "65137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First English Baron"
+      performer: "Louis Zorich"
+      person_id: "69312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Queen"
+      performer: "Margaret Hall"
+      person_id: "72445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Queen Mother"
+      performer: "Marie Powers"
+      person_id: "73659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Servant"
+      performer: "Marshall Breeden"
+      person_id: "74975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third English Baron"
+      performer: "Mel Berger"
+      person_id: "78000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Saxon Peasant"
+      performer: "Nat Burns"
+      person_id: "83706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Duke of Arundel"
+      performer: "Nicolas Coster"
+      person_id: "84758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry's Page"
+      performer: "Robert Duke"
+      person_id: "94012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis"
+      performer: "Robert Eckles"
+      person_id: "94040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second English Baron"
+      performer: "Ronald Weyand"
+      person_id: "95822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gwendolen"
+      performer: "Rose Ostro"
+      person_id: "96201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Archbishop of Canterbury"
+      performer: "Sydney Walker"
+      person_id: "102585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Monk"
+      performer: "Tom Leith"
+      person_id: "105484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Bishop of York"
+      performer: "Victor Thorley"
+      person_id: "107252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First French Baron"
+      performer: "Will Hussung"
+      person_id: "109982"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Laurence Rosenthal"
+      person_id: "65140"
+    - department: "direction"
+      role: "casting director"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Peter Glenville"
+      person_id: "89174"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "scenic designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+  producers:
+    - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+  crew:
+    - role: "stage manager"
+      name: "Frank Dudley"
+      person_id: "35402"
+    - role: "production stage manager"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - role: "assistant stage manager"
+      name: "Val Wrenne"
+      person_id: "106543"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Becket"
+  url: "https://en.wikipedia.org/wiki/Becket"
+  pageid: 84104
+  match_score: 4
+  summary: "Becket or The Honour of God (French: Becket ou l'honneur de Dieu), often shortened to Becket, is a 1959 stage play written in French by Jean Anouilh. It is a depiction of the conflict between Thomas Becket and King Henry II of England leading to Becket's assassination in 1170. It contains many historical inaccuracies, which the author acknowledged."
+  plot: "The play is a re-enactment of the conflicts between King Henry II and Thomas Becket, which take place as the latter (Henry's best friend) ascends to power. Becket begins as a clever, but hedonistic, companion; as a result of being created Archbishop of Canterbury, he is transformed into an ascetic who does his best to preserve the rights of the church against the king's power.\nUltimately, Becket is slaughtered by several of the king's nobles; and lastly we find the king thrust into penance for the episcopicide."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Becket
 
 *Original play · opened 08 May 1961 at the Hudson Theatre (Broadway), New York*
+
+## Summary
+
+Becket or The Honour of God (French: Becket ou l'honneur de Dieu), often shortened to Becket, is a 1959 stage play written in French by Jean Anouilh. It is a depiction of the conflict between Thomas Becket and King Henry II of England leading to Becket's assassination in 1170. It contains many historical inaccuracies, which the author acknowledged.
 
 ## Run
 
@@ -34,8 +339,14 @@ sources:
 | Previewed from | — |
 | Closed | 1961-05-27 |
 | Performances | 27 |
-| Theatre | Hudson Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hudson Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +362,8 @@ sources:
 | First French Baron | Will Hussung |
 | Fourth English Baron | Ferdi Hoffman |
 | Gilbert Folliot | Earl Montgomery |
-| Gwendolen | Joanna Merlin, Rose Ostro |
+| Gwendolen | Joanna Merlin |
+| Gwendolen | Rose Ostro |
 | Henry II | Laurence Olivier |
 | Henry's Elder Son | Dennis Rosa |
 | Henry's Page | Robert Duke |
@@ -69,7 +381,11 @@ sources:
 | Third English Baron | Mel Berger |
 | Thomas Becket | Arthur Kennedy |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -109,6 +425,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Lucia Victor |
 | stage manager | Frank Dudley |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -116,17 +436,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Jean Anouilh |
 | production supervisor | Neil Hartley |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is a re-enactment of the conflicts between King Henry II and Thomas Becket, which take place as the latter (Henry's best friend) ascends to power. Becket begins as a clever, but hedonistic, companion; as a result of being created Archbishop of Canterbury, he is transformed into an ascetic who does his best to preserve the rights of the church against the king's power.
+Ultimately, Becket is slaughtered by several of the king's nobles; and lastly we find the king thrust into penance for the episcopicide.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Becket](https://en.wikipedia.org/wiki/Becket) (CC BY-SA).

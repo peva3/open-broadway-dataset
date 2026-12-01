@@ -1,30 +1,295 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311766"
 title: "Aren't We All?"
 slug: "aren-t-we-all-1985"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1985-04-29"
-closing_date: "1985-07-21"
-preview_date: null
-performances: 93
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1985-04-29"
+  closing: "1985-07-21"
+counts:
+  previews: null
+  performances: 93
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "1985-04-29"
+      end: "1985-07-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Angela Lynton"
+      performer: "Betty Low"
+      person_id: "10710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angela Lynton"
+      performer: "Brenda Forbes"
+      person_id: "12713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Frinton"
+      performer: "Claudette Colbert"
+      person_id: "18818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roberts"
+      performer: "David Silber"
+      person_id: "22288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roberts"
+      performer: "George Ede"
+      person_id: "38666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Ernest Lynton"
+      performer: "George Rose"
+      person_id: "39328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hon. William Tatham"
+      performer: "Jeremy Brett"
+      person_id: "54715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin Steele"
+      performer: "John Patrick Hurley"
+      person_id: "58310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kitty Lake"
+      performer: "Leslie O'Hara"
+      person_id: "66739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hon. Mrs. W. Tatham"
+      performer: "Lynn Redgrave"
+      person_id: "70465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Willocks"
+      performer: "Ned Schmidtke"
+      person_id: "84065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morton"
+      performer: "Peter Pagan"
+      person_id: "89370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Grenham"
+      performer: "Rex Harrison"
+      person_id: "92321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Wells"
+      performer: "Steven Sutherland"
+      person_id: "101719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hon. Mrs. W. Tatham"
+      performer: "Sybil Lines"
+      person_id: "102477"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "David Filman"
+      person_id: "21730"
+    - department: "direction"
+      role: "director"
+      name: "Clifford Williams"
+      person_id: "19124"
+    - department: "design"
+      role: "hair designer"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "scenic designer"
+      name: "Finlay James"
+      person_id: "33768"
+    - department: "design"
+      role: "sound designer"
+      name: "Jan Nebozenko"
+      person_id: "52422"
+    - department: "design"
+      role: "costume designer"
+      name: "Judith Bland"
+      person_id: "60674"
+    - department: "design"
+      role: "lighting designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+  producers:
+    - role: "producer"
+      name: "Douglas Urbanski"
+      person_id: "25757"
+    - role: "producer (in association with)"
+      name: "Duncan C Weldon"
+      person_id: "25925"
+    - role: "associate producer"
+      name: "John Roberdeau"
+      person_id: "58441"
+  crew:
+    - role: "assistant stage manager"
+      name: "David Silber"
+      person_id: "22288"
+    - role: "production stage manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "stage manager"
+      name: "William Weaver"
+      person_id: "111687"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1985-06-09"
+  last_week: "1985-07-21"
+  weeks: 7
+  total_gross: 1505392
+  total_attendance: 46983
+  total_performances: 56
+  average_ticket: 32.04
+  average_capacity_pct: 77.1
+  best_week: "1985-06-09"
+  best_week_gross: 249272
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1985-06-09"
+      gross: 249272
+      attendance: 7386
+      capacity_pct: 84.86
+      performances: 8
+    - week: "1985-06-16"
+      gross: 203994
+      attendance: 6291
+      capacity_pct: 72.28
+      performances: 8
+    - week: "1985-06-23"
+      gross: 207292
+      attendance: 6376
+      capacity_pct: 73.25
+      performances: 8
+    - week: "1985-06-30"
+      gross: 210620
+      attendance: 6632
+      capacity_pct: 76.19
+      performances: 8
+    - week: "1985-07-07"
+      gross: 177952
+      attendance: 5953
+      capacity_pct: 68.39
+      performances: 8
+    - week: "1985-07-14"
+      gross: 213901
+      attendance: 6732
+      capacity_pct: 77.34
+      performances: 8
+    - week: "1985-07-21"
+      gross: 242361
+      attendance: 7613
+      capacity_pct: 87.47
+      performances: 8
+wikipedia:
+  title: "Aren't We All?"
+  url: "https://en.wikipedia.org/wiki/Aren%27t_We_All%3F"
+  pageid: 8826736
+  match_score: 7
+  summary: "Aren't We All? is a stage play in three acts by Frederick Lonsdale. The plot of this drawing room comedy concerns the Hon William Tatham, whose wife catches him kissing another woman at a party, but she had an extramarital kiss of her own; meanwhile a society lady works to secure the hand of William's father, Lord Grenham.\nThe play premiered in London in 1923, has been revived both in the West End and on Broadway, and has been adapted for film, radio and television."
+  plot: "The Hon Willie Tatham is at a dance at his own house, hosted by Lady Frinton. He is surprised by the return of his wife Margot from a long trip to Egypt. She catches the lonely Willie with Kitty Lake just at the moment when the former actress gives him a consoling kiss. There is a serious row, and Margot adopts the tone of a deeply injured wife. Fortunately for Willie, his widowed father, Lord Grenham, who has a roving eye and wide worldly experience, finds a young Australian, John Willcocks, who had a flirtation with Margot in Egypt more romantic and possibly more passionate than a casual kiss at a jazz supper party. Margot has fled Egypt to avoid further temptation. Grenham arranges for Willcocks, who has come to London in search of her, to have a chance of rekindling the Egyptian romance. Willocks proves a gentleman and abandons his pursuit. Mutual forgiveness is the result.\nMeanwhile, Lady Frinton manoeuvres to lure Lord Grenham into a marriage. Margot, irritated by Grenham's efforts regarding Willcocks, assists in this by placing an announcement of Grenham's engagement to Frinton in The Times. This is all observed closely by the vicar, Lynton, and his wife, who is Grenham's sister. The Lyntons learn something, however, from Grenham's flexible attitude toward life. With the young couple reconciled and Lady Frinton triumphant, the vicar reproaches Grenham for calling him \"a bloody old fool\". Grenham responds by putting his arm round the vicar's shoulders and says, \"But aren't we all, old friend?\"."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Aren't We All?
 
 *Revival play · opened 29 April 1985 at the Brooks Atkinson Theatre, New York*
+
+## Summary
+
+Aren't We All? is a stage play in three acts by Frederick Lonsdale. The plot of this drawing room comedy concerns the Hon William Tatham, whose wife catches him kissing another woman at a party, but she had an extramarital kiss of her own; meanwhile a society lady works to secure the hand of William's father, Lord Grenham.
+The play premiered in London in 1923, has been revived both in the West End and on Broadway, and has been adapted for film, radio and television.
 
 ## Run
 
@@ -34,16 +299,24 @@ sources:
 | Previewed from | — |
 | Closed | 1985-07-21 |
 | Performances | 93 |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Angela Lynton | Betty Low, Brenda Forbes |
+| Angela Lynton | Betty Low |
+| Angela Lynton | Brenda Forbes |
 | Arthur Wells | Steven Sutherland |
-| Hon. Mrs. W. Tatham | Lynn Redgrave, Sybil Lines |
+| Hon. Mrs. W. Tatham | Sybil Lines |
+| Hon. Mrs. W. Tatham | Lynn Redgrave |
 | Hon. William Tatham | Jeremy Brett |
 | John Willocks | Ned Schmidtke |
 | Kitty Lake | Leslie O'Hara |
@@ -52,9 +325,14 @@ sources:
 | Martin Steele | John Patrick Hurley |
 | Morton | Peter Pagan |
 | Reverend Ernest Lynton | George Rose |
-| Roberts | David Silber, George Ede |
+| Roberts | David Silber |
+| Roberts | George Ede |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -100,6 +378,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Warren Crane |
 | stage manager | William Weaver |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -107,17 +389,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Frederick Lonsdale |
 | theatre owner / operator | The Messrs Nederlander |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 1985-06-09 |
+| Last report | 1985-07-21 |
+| Total gross | $1,505,392 |
+| Paid attendance | 46,983 |
+| Reported performances | 56 |
+| Average ticket | $32.04 |
+| Average capacity | 77.1% |
+| Best week | 1985-06-09 · $249,272 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The Hon Willie Tatham is at a dance at his own house, hosted by Lady Frinton. He is surprised by the return of his wife Margot from a long trip to Egypt. She catches the lonely Willie with Kitty Lake just at the moment when the former actress gives him a consoling kiss. There is a serious row, and Margot adopts the tone of a deeply injured wife. Fortunately for Willie, his widowed father, Lord Grenham, who has a roving eye and wide worldly experience, finds a young Australian, John Willcocks, who had a flirtation with Margot in Egypt more romantic and possibly more passionate than a casual kiss at a jazz supper party. Margot has fled Egypt to avoid further temptation. Grenham arranges for Willcocks, who has come to London in search of her, to have a chance of rekindling the Egyptian romance. Willocks proves a gentleman and abandons his pursuit. Mutual forgiveness is the result.
+Meanwhile, Lady Frinton manoeuvres to lure Lord Grenham into a marriage. Margot, irritated by Grenham's efforts regarding Willcocks, assists in this by placing an announcement of Grenham's engagement to Frinton in The Times. This is all observed closely by the vicar, Lynton, and his wife, who is Grenham's sister. The Lyntons learn something, however, from Grenham's flexible attitude toward life. With the young couple reconciled and Lady Frinton triumphant, the vicar reproaches Grenham for calling him "a bloody old fool". Grenham responds by putting his arm round the vicar's shoulders and says, "But aren't we all, old friend?".
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Aren't We All?](https://en.wikipedia.org/wiki/Aren%27t_We_All%3F) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

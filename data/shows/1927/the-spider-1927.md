@@ -1,25 +1,299 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-312409"
 title: "The Spider"
 slug: "the-spider-1927"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1927-03-22"
-closing_date: null
-preview_date: null
-performances: 319
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Chanin's 46th Street Theatre"
-  city: "New York"
-  id: "6996"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-03-22"
+  closing: null
+counts:
+  previews: null
+  performances: 319
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Chanin's 46th Street Theatre"
+      city: "New York"
+      start: "1927-03-22"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "The Skating Marvels of The Century"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Casey"
+      performer: "Alfred Goldie"
+      person_id: "2945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick"
+      performer: "Anton Ascher"
+      person_id: "6312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Doctor"
+      performer: "Arthur Stuart Hull"
+      person_id: "7330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Jones"
+      performer: "Charles Hamlin"
+      person_id: "16435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Thornton"
+      performer: "Clifford Stone"
+      person_id: "19118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Dougherty"
+      performer: "D J Flanagan"
+      person_id: "20335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Man"
+      performer: "Donald MacKenzie"
+      person_id: "24310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry"
+      performer: "Edw Mann"
+      person_id: "27632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Girl"
+      performer: "Eleanor Griffith"
+      person_id: "29061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Estelle"
+      performer: "Germaine Giroux"
+      person_id: "40069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy"
+      performer: "H Yano"
+      person_id: "42753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Burke"
+      performer: "Harry Phillippi"
+      person_id: "44301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Burke"
+      performer: "Henry Phillippi"
+      person_id: "46321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill"
+      performer: "John Burkell"
+      person_id: "56996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chatrand, the Great"
+      performer: "John Halliday"
+      person_id: "57639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Shayne"
+      performer: "John Kelly"
+      person_id: "57872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Sergeant"
+      performer: "John O Hewitt"
+      person_id: "58266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Simpson"
+      performer: "John Rogers"
+      person_id: "58454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Chocolate Cake-Eaters"
+      performer: "Lytell  Fant"
+      person_id: "70538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Reporter"
+      performer: "Murray Alper"
+      person_id: "83017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Wimbleton"
+      performer: "Priscilla Knowles"
+      person_id: "90429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alexander, the Boy with the Radio Eyes"
+      performer: "Roy Hargrave"
+      person_id: "96546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Inspector"
+      performer: "Thomas Findlay"
+      person_id: "104467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Overture"
+      performer: "Tivoli Theatre Orchestra"
+      person_id: "105175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The House Leader"
+      performer: "Walter Travers"
+      person_id: "109340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Manager"
+      performer: "E. Morris"
+      person_id: "112062"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Ray Perkins"
+      person_id: "91595"
+    - department: "direction"
+      role: "director"
+      name: "Albert Lewis"
+      person_id: "2146"
+    - department: "design"
+      role: "scenic designer"
+      name: "William Oden Waller"
+      person_id: "111263"
+  producers: []
+  crew:
+    - role: "assistant stage manager"
+      name: "Edw Mann"
+      person_id: "27632"
+    - role: "stage manager"
+      name: "Jack Kingsbury"
+      person_id: "50384"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Spider
@@ -34,8 +308,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 319 |
-| Theatre | Chanin's 46th Street Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Chanin's 46th Street Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,7 +328,8 @@ sources:
 | Estelle | Germaine Giroux |
 | Harry | Edw Mann |
 | Mrs. Wimbleton | Priscilla Knowles |
-| Officer Burke | Harry Phillippi, Henry Phillippi |
+| Officer Burke | Harry Phillippi |
+| Officer Burke | Henry Phillippi |
 | Officer Casey | Alfred Goldie |
 | Officer Dougherty | D J Flanagan |
 | Officer Jones | Charles Hamlin |
@@ -68,7 +349,11 @@ sources:
 | The Skating Marvels of The Century | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Tommy | H Yano |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -102,24 +387,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Edw Mann |
 | stage manager | Jack Kingsbury |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Fulton Oursler |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

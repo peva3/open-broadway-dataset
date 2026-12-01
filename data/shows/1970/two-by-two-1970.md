@@ -1,30 +1,251 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7654"
 title: "Two By Two"
 slug: "two-by-two-1970"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1970-11-10"
-closing_date: "1971-09-11"
-preview_date: null
-performances: 343
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Imperial Theatre"
-  city: "New York"
-  id: "5042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1970-11-10"
+  closing: "1971-09-11"
+counts:
+  previews: null
+  performances: 343
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Imperial Theatre (Broadway)"
+      city: "New York"
+      start: "1970-11-10"
+      end: "1971-09-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Goldie"
+      performer: "Caryl Tenney"
+      person_id: "15223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noah"
+      performer: "Danny Kaye"
+      person_id: "21182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shem"
+      performer: "Harry Goz"
+      person_id: "44000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leah"
+      performer: "Janet McCall"
+      person_id: "52909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Japheth"
+      performer: "Jess Richards"
+      person_id: "55086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esther"
+      performer: "Joan Copeland"
+      person_id: "55873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shem"
+      performer: "John Davison"
+      person_id: "57238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goldie"
+      performer: "Madeline Kahn"
+      person_id: "71322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leah"
+      performer: "Marilyn Cooper"
+      person_id: "73822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ham"
+      performer: "Michael Karm"
+      person_id: "78833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shem"
+      performer: "Stephen Pearlman"
+      person_id: "101365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rachel"
+      performer: "Tricia O'Neil"
+      person_id: "106165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Japheth"
+      performer: "Walter Willison"
+      person_id: "109369"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Eddie Sauter"
+      person_id: "26814"
+    - department: "music"
+      role: "musical director"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "lyricist"
+      name: "Martin Charnin"
+      person_id: "75230"
+    - department: "music"
+      role: "associate conductor"
+      name: "Robert Stanley"
+      person_id: "94835"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Trude Rittman"
+      person_id: "106238"
+    - department: "direction"
+      role: "director"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "design"
+      role: "projection designer"
+      name: "Cris Alexander"
+      person_id: "20036"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "costume designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "lighting designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "projection consultant"
+      name: "William H Batchelder"
+      person_id: "110724"
+  producers: []
+  crew:
+    - role: "production stage manager"
+      name: "Harry Young"
+      person_id: "44530"
+    - role: "assistant stage manager"
+      name: "Jess Richards"
+      person_id: "55086"
+    - role: "stage manager"
+      name: "Phil King"
+      person_id: "89588"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Two by Two (musical)"
+  url: "https://en.wikipedia.org/wiki/Two_by_Two_%28musical%29"
+  pageid: 3715531
+  match_score: 13
+  summary: "Two By Two is a Broadway musical with a book by Peter Stone, lyrics by Martin Charnin, and music by Richard Rodgers.\nBased on Clifford Odets' play The Flowering Peach, it tells the story of Noah's preparations for the Great Flood and its aftermath.\nDirected by Joe Layton, the production opened on November 10, 1970 at the Imperial Theatre, where it ran for ten months. The opening night cast included Danny Kaye, Marilyn Cooper, Joan Copeland, Harry Goz, Madeline Kahn, \nMichael Karm, Tricia O'Neil, and Walter Willison."
+  plot: null
+  awards_text: "Kaye's lack of professionalism and Rodgers' public grousing about the liberties he took with the script allegedly ruined Kaye's chances for a Tony Award nomination. Willison was nominated for a Tony Award for Best Featured Actor in a Musical, and he and O'Neil received Theatre World Awards for their performances."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Two By Two
 
 *Original musical · opened 10 November 1970 at the Imperial Theatre (Broadway), New York*
+
+## Summary
+
+Two By Two is a Broadway musical with a book by Peter Stone, lyrics by Martin Charnin, and music by Richard Rodgers.
+Based on Clifford Odets' play The Flowering Peach, it tells the story of Noah's preparations for the Great Flood and its aftermath.
+Directed by Joe Layton, the production opened on November 10, 1970 at the Imperial Theatre, where it ran for ten months. The opening night cast included Danny Kaye, Marilyn Cooper, Joan Copeland, Harry Goz, Madeline Kahn, 
+Michael Karm, Tricia O'Neil, and Walter Willison.
 
 ## Run
 
@@ -34,23 +255,38 @@ sources:
 | Previewed from | — |
 | Closed | 1971-09-11 |
 | Performances | 343 |
-| Theatre | Imperial Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Imperial Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Esther | Joan Copeland |
-| Goldie | Caryl Tenney, Madeline Kahn |
+| Goldie | Caryl Tenney |
+| Goldie | Madeline Kahn |
 | Ham | Michael Karm |
-| Japheth | Jess Richards, Walter Willison |
-| Leah | Janet McCall, Marilyn Cooper |
+| Japheth | Walter Willison |
+| Japheth | Jess Richards |
+| Leah | Janet McCall |
+| Leah | Marilyn Cooper |
 | Noah | Danny Kaye |
 | Rachel | Tricia O'Neil |
-| Shem | Harry Goz, John Davison, Stephen Pearlman |
+| Shem | Stephen Pearlman |
+| Shem | Harry Goz |
+| Shem | John Davison |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -95,6 +331,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Harry Young |
 | stage manager | Phil King |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -111,17 +351,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on play) | Clifford Odets |
 | technical advisor | Mitch Miller |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Two by Two (musical)](https://en.wikipedia.org/wiki/Two_by_Two_%28musical%29) (CC BY-SA).

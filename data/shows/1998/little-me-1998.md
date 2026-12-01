@@ -1,30 +1,451 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5644"
 title: "Little Me"
 slug: "little-me-1998"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1998-11-12"
-closing_date: "1999-02-07"
-preview_date: null
-performances: 99
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Criterion Center Stage Right"
-  city: "New York"
-  id: "5271"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1998-11-12"
+  closing: "1999-02-07"
+counts:
+  previews: null
+  performances: 99
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Criterion Center Stage Right"
+      city: "New York"
+      start: "1998-11-12"
+      end: "1999-02-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ramona"
+      performer: "Andrea Chamberlain"
+      person_id: "4568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Director"
+      performer: "Brooks Ashmanskas"
+      person_id: "13086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary"
+      performer: "Christine Pedi"
+      person_id: "17963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Courtney Young"
+      person_id: "19917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cerine/Kitty"
+      performer: "Cynthia Onrubia"
+      person_id: "20226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chain Gang"
+      performer: "Denis Jones"
+      person_id: "22941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belle"
+      performer: "Faith Prince"
+      person_id: "33387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newsboy"
+      performer: "Jeffrey Hankinson"
+      person_id: "54298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belle"
+      performer: "Jennifer Allen"
+      person_id: "54496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Suzie"
+      performer: "Joanne McHugh"
+      person_id: "56137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joey Pizzi"
+      person_id: "56667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Josh Prince"
+      person_id: "60320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Kimberly Lyon"
+      person_id: "63856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Drunk"
+      performer: "Martin Short"
+      person_id: "75363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belle's Boys/Chain Gang"
+      performer: "Michael Arnold"
+      person_id: "78423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greensleeves"
+      performer: "Michael McEachran"
+      person_id: "78962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "German Soldier"
+      performer: "Michael McGrath"
+      person_id: "78970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucky"
+      performer: "Michael Park"
+      person_id: "79046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belle's Boys/Chain Gang"
+      performer: "Ned Hannah"
+      person_id: "84043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kleeg"
+      performer: "Peter Benson"
+      person_id: "89024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colette/Roxane"
+      performer: "Roxane Barlow"
+      person_id: "96457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Momma"
+      performer: "Ruth Williamson"
+      person_id: "97487"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Carolyn Leigh"
+      person_id: "15036"
+    - department: "music"
+      role: "composer"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "conductor"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "dance music arranger"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Cynthia Onrubia"
+      person_id: "20226"
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "assistant director"
+      name: "JV Mercanti"
+      person_id: "50004"
+    - department: "direction"
+      role: "roundabout director of casting and artistic associate"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "director/choreographer"
+      name: "Rob Marshall"
+      person_id: "93609"
+    - department: "direction"
+      role: "roundabout associate artistic director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "roundabout administrative director"
+      name: "Sydney Davolos"
+      person_id: "102532"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "sound designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "hair designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "projection designer"
+      name: "\"ii\" Jan Hartley"
+      person_id: "52393"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+  producers:
+    - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "stage manager"
+      name: "David Sugarman"
+      person_id: "22327"
+    - role: "production manager"
+      name: "Michael Curry"
+      person_id: "78568"
+    - role: "production stage manager"
+      name: "Perry Cline"
+      person_id: "88933"
+  orchestra:
+    - instrument: "woodwind"
+      performer: "Dan Willis"
+      person_id: "20772"
+      chair: null
+    - instrument: "percussion"
+      performer: "David Yee"
+      person_id: "22441"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Glenn Drewes"
+      person_id: "40962"
+      chair: null
+    - instrument: "trombone / tuba"
+      performer: "Jack Schatz"
+      person_id: "50633"
+      chair: null
+    - instrument: "bass"
+      performer: "Leon Maleson"
+      person_id: "66242"
+      chair: null
+    - instrument: "drums"
+      performer: "Raymond Grappone"
+      person_id: "91709"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1998-10-11"
+  last_week: "1999-02-07"
+  weeks: 18
+  total_gross: 3266231
+  total_attendance: 64069
+  total_performances: 99
+  average_ticket: 50.98
+  average_capacity_pct: 90.5
+  best_week: "1999-01-03"
+  best_week_gross: 261673
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1998-10-11"
+      gross: 145039
+      attendance: 2794
+      capacity_pct: 93.32
+      performances: 0
+    - week: "1998-10-18"
+      gross: 191328
+      attendance: 3781
+      capacity_pct: 94.71
+      performances: 0
+    - week: "1998-10-25"
+      gross: 182369
+      attendance: 3975
+      capacity_pct: 99.57
+      performances: 0
+    - week: "1998-11-01"
+      gross: 159352
+      attendance: 3421
+      capacity_pct: 85.7
+      performances: 0
+    - week: "1998-11-08"
+      gross: 165659
+      attendance: 3568
+      capacity_pct: 89.38
+      performances: 0
+    - week: "1998-11-15"
+      gross: 158330
+      attendance: 3111
+      capacity_pct: 77.93
+      performances: 3
+    - week: "1998-11-22"
+      gross: 159468
+      attendance: 3617
+      capacity_pct: 90.61
+      performances: 8
+    - week: "1998-11-29"
+      gross: 211275
+      attendance: 3979
+      capacity_pct: 99.67
+      performances: 8
+    - week: "1998-12-06"
+      gross: 150572
+      attendance: 3338
+      capacity_pct: 83.62
+      performances: 8
+    - week: "1998-12-13"
+      gross: 168301
+      attendance: 3787
+      capacity_pct: 94.86
+      performances: 8
+    - week: "1998-12-20"
+      gross: 168076
+      attendance: 3803
+      capacity_pct: 95.27
+      performances: 8
+    - week: "1998-12-27"
+      gross: 213381
+      attendance: 3439
+      capacity_pct: 86.15
+      performances: 8
+    - week: "1999-01-03"
+      gross: 261673
+      attendance: 3731
+      capacity_pct: 93.46
+      performances: 8
+    - week: "1999-01-10"
+      gross: 200882
+      attendance: 3787
+      capacity_pct: 94.86
+      performances: 8
+    - week: "1999-01-17"
+      gross: 177237
+      attendance: 3734
+      capacity_pct: 93.54
+      performances: 8
+    - week: "1999-01-24"
+      gross: 167341
+      attendance: 3463
+      capacity_pct: 86.75
+      performances: 8
+    - week: "1999-01-31"
+      gross: 183467
+      attendance: 3294
+      capacity_pct: 82.52
+      performances: 8
+    - week: "1999-02-07"
+      gross: 202481
+      attendance: 3447
+      capacity_pct: 86.35
+      performances: 8
+wikipedia:
+  title: "Little Me (musical)"
+  url: "https://en.wikipedia.org/wiki/Little_Me_%28musical%29"
+  pageid: 13076596
+  match_score: 11
+  summary: "Little Me is a musical written by Neil Simon, with music by Cy Coleman and lyrics by Carolyn Leigh. The original 1962 Broadway production featured Sid Caesar in multiple roles with multiple stage accents, playing all of the heroine's husbands and lovers. One of the better-known songs from the musical is \"I've Got Your Number\"."
+  plot: "Note: This summary is based on the original Broadway production. The libretto was revised heavily for both of the subsequent revivals, with songs cut, added, or moved (most notably \"Little Me\").\n\nAct I\nBelle Poitrine (née Schlumpfert) writes her autobiography with the help of Patrick Dennis (\"The Truth\"). As a child from Venezuela, Illinois, she lived in Drifter's Row, the poor side of town and dreamed of living on The Bluff, the rich part of town (\"The Other Side of the Tracks\"). Then she meets Noble Eggleston, from the \"right\" side of the tracks, and they feel an instant connection due to the presence of their \"I Love You Theme\" that plays whenever they touch. He invites her to his Sweet Sixteen party, and she agrees to go. At the party, Noble's friends all try to out-snob each other (\"The Rich Kid Rag\"). Noble's mother discovers that Belle lives in Drifter's Row and demands that Belle be sent away. Belle and Noble profess their love (\"I Love You\"), and Belle agrees to find wealth, culture, and social position to become equal to Noble so they can be together. She begins her journey, ignoring her friend George, who tells her it will only lead to her \"getting kicked in the heart\" (\"The Other Side of the Tracks (Reprise)\").\nHer first conquest is old, rich banker Mr. Pinchley, who is the \"meanest, nastiest, and stingiest man in town\" who refuses to help the poor. After Belle gets him to look at himself, Mr. Pinchley decides he no longer wants to be hated. Belle agrees to help him, and he wins the love of his son, and the citizens of Drifter's Row due to his generosity (\"Deep Down Inside\"). He shows her a gun, telling her that he was going to kill himself for his birthday, and that now, because of her, he won't. He asks Belle to marry him, and, as it will award her with wealth, culture, and social position, she accepts. When she gives him a hug, the gun accidentally goes off, killing him. Arrested and put on trial for murder, she meets theatrical producers Benny and Bernie Buchsbaum and they advise her to become a star (\"Be a Performer\"). With Noble (who is now attending Harvard and Yale) helping her, she is acquitted and becomes a famous vaudeville performer with her own signature number (\"Dimples\") and no talent.\nBenny and Bernie fire her when they get a new star, and she is forced to become a camera girl at a club. There, she discovers Noble's mother is forcing him to marry Ramona, his wealthy friend. Devastated, she runs off. Then, the grand Val du Val makes his entrance and performs his sexually implicit song (\"Boom-Boom\") with his \"Val du Val-ettes\". Deciding she has nothing left to live for, she prepares to jump off the roof. Val du Val notices this and prevents her from jumping, and leaves her in the hands of the club's owner. The owner is revealed to be George, who charms her (\"I've Got Your Number\") and gets her pregnant.\nAt a party during World War I, she meets and marries near-sighted soldier Fred Poitrine, who mistakes her pregnant condition for excess weight (\"Real Live Girl\"). Fred is shipped off to France immediately after they marry, and soon dies in action from a serious digit wound after his finger gets caught in a typewriter. Belle has her baby and discovers that Noble is in trouble in France. She leaves the baby to her mother, quickly travels to France and, after failing to find Noble, stays to cheer up the troops with the help of some willing girls (\"Real Live Girl (Reprise)\"). She then finds Val du Val has been left by his lover and now has amnesia. Belle uses the \"booms\" of the cannons to help him remember (\"Boom-Boom (Reprise)\"). His memory returns and they decide to marry. However, Noble has also arrived and Belle decides to marry him instead. When Val returns, she informs him of this, but he believes she \"jilted\" him like his old girlfriend and loses his memory again. Remembering how Val saved her life, she marries Val and tells Noble she no longer loves him (\"Finale Act I: Boom-Boom\").\n\nAct II\nFive …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Little Me
 
 *Revival musical · opened 12 November 1998 at the Criterion Center Stage Right, New York*
+
+## Summary
+
+Little Me is a musical written by Neil Simon, with music by Cy Coleman and lyrics by Carolyn Leigh. The original 1962 Broadway production featured Sid Caesar in multiple roles with multiple stage accents, playing all of the heroine's husbands and lovers. One of the better-known songs from the musical is "I've Got Your Number".
 
 ## Run
 
@@ -34,16 +455,24 @@ sources:
 | Previewed from | — |
 | Closed | 1999-02-07 |
 | Performances | 99 |
-| Theatre | Criterion Center Stage Right |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Criterion Center Stage Right, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Assistant Director | Brooks Ashmanskas |
-| Belle | Faith Prince, Jennifer Allen |
-| Belle's Boys/Chain Gang | Michael Arnold, Ned Hannah |
+| Belle | Faith Prince |
+| Belle | Jennifer Allen |
+| Belle's Boys/Chain Gang | Michael Arnold |
+| Belle's Boys/Chain Gang | Ned Hannah |
 | Cerine/Kitty | Cynthia Onrubia |
 | Chain Gang | Denis Jones |
 | Colette/Roxane | Roxane Barlow |
@@ -54,13 +483,19 @@ sources:
 | Momma | Ruth Williamson |
 | Newsboy | Jeffrey Hankinson |
 | Nurse | Kimberly Lyon |
-| Performer | Courtney Young, Joey Pizzi, Josh Prince |
+| Performer | Courtney Young |
+| Performer | Joey Pizzi |
+| Performer | Josh Prince |
 | Ramona | Andrea Chamberlain |
 | Secretary | Christine Pedi |
 | Suzie | Joanne McHugh |
 | The Drunk | Martin Short |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -133,16 +568,55 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on novel) | Patrick Dennis |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 18 |
+| First report | 1998-10-11 |
+| Last report | 1999-02-07 |
+| Total gross | $3,266,231 |
+| Paid attendance | 64,069 |
+| Reported performances | 99 |
+| Average ticket | $50.98 |
+| Average capacity | 90.5% |
+| Best week | 1999-01-03 · $261,673 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Note: This summary is based on the original Broadway production. The libretto was revised heavily for both of the subsequent revivals, with songs cut, added, or moved (most notably "Little Me").
+
+Act I
+Belle Poitrine (née Schlumpfert) writes her autobiography with the help of Patrick Dennis ("The Truth"). As a child from Venezuela, Illinois, she lived in Drifter's Row, the poor side of town and dreamed of living on The Bluff, the rich part of town ("The Other Side of the Tracks"). Then she meets Noble Eggleston, from the "right" side of the tracks, and they feel an instant connection due to the presence of their "I Love You Theme" that plays whenever they touch. He invites her to his Sweet Sixteen party, and she agrees to go. At the party, Noble's friends all try to out-snob each other ("The Rich Kid Rag"). Noble's mother discovers that Belle lives in Drifter's Row and demands that Belle be sent away. Belle and Noble profess their love ("I Love You"), and Belle agrees to find wealth, culture, and social position to become equal to Noble so they can be together. She begins her journey, ignoring her friend George, who tells her it will only lead to her "getting kicked in the heart" ("The Other Side of the Tracks (Reprise)").
+Her first conquest is old, rich banker Mr. Pinchley, who is the "meanest, nastiest, and stingiest man in town" who refuses to help the poor. After Belle gets him to look at himself, Mr. Pinchley decides he no longer wants to be hated. Belle agrees to help him, and he wins the love of his son, and the citizens of Drifter's Row due to his generosity ("Deep Down Inside"). He shows her a gun, telling her that he was going to kill himself for his birthday, and that now, because of her, he won't. He asks Belle to marry him, and, as it will award her with wealth, culture, and social position, she accepts. When she gives him a hug, the gun accidentally goes off, killing him. Arrested and put on trial for murder, she meets theatrical producers Benny and Bernie Buchsbaum and they advise her to become a star ("Be a Performer"). With Noble (who is now attending Harvard and Yale) helping her, she is acquitted and becomes a famous vaudeville performer with her own signature number ("Dimples") and no talent.
+Benny and Bernie fire her when they get a new star, and she is forced to become a camera girl at a club. There, she discovers Noble's mother is forcing him to marry Ramona, his wealthy friend. Devastated, she runs off. Then, the grand Val du Val makes his entrance and performs his sexually implicit song ("Boom-Boom") with his "Val du Val-ettes". Deciding she has nothing left to live for, she prepares to jump off the roof. Val du Val notices this and prevents her from jumping, and leaves her in the hands of the club's owner. The owner is revealed to be George, who charms her ("I've Got Your Number") and gets her pregnant.
+At a party during World War I, she meets and marries near-sighted soldier Fred Poitrine, who mistakes her pregnant condition for excess weight ("Real Live Girl"). Fred is shipped off to France immediately after they marry, and soon dies in action from a serious digit wound after his finger gets caught in a typewriter. Belle has her baby and discovers that Noble is in trouble in France. She leaves the baby to her mother, quickly travels to France and, after failing to find Noble, stays to cheer up the troops with the help of some willing girls ("Real Live Girl (Reprise)"). She then finds Val du Val has been left by his lover and now has amnesia. Belle uses the "booms" of the cannons to help him remember ("Boom-Boom (Reprise)"). His memory returns and they decide to marry. However, Noble has also arrived and Belle decides to marry him instead. When Val returns, she informs him of this, but he believes she "jilted" him like his old girlfriend and loses his memory again. Remembering how Val saved her life, she marries Val and tells Noble she no longer loves him ("Finale Act I: Boom-Boom").
+
+Act II
+Five …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Little Me (musical)](https://en.wikipedia.org/wiki/Little_Me_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

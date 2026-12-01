@@ -1,30 +1,137 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322807"
 title: "The Fourposter"
 slug: "the-fourposter-1951"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1951-10-24"
-closing_date: "1953-05-02"
-preview_date: null
-performances: 632
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1951-10-24"
+  closing: "1953-05-02"
+counts:
+  previews: null
+  performances: 632
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1951-10-24"
+      end: "1953-05-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Michael"
+      performer: "Hume Cronyn"
+      person_id: "47793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agnes"
+      performer: "Jessica Tandy"
+      person_id: "55206"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "José Ferrer"
+      person_id: "60417"
+    - department: "design"
+      role: "costume designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "scenic designer"
+      name: "S Syrjala"
+      person_id: "97679"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Marjorie Winfield"
+      person_id: "74522"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Fourposter"
+  url: "https://en.wikipedia.org/wiki/The_Fourposter"
+  pageid: 10327538
+  match_score: 9
+  summary: "The Fourposter is a play written by Jan de Hartog. The two-character story spans 35 years, from 1890 to 1925, as it focuses on the trials and tribulations, laughters and sorrows, and hopes and disappointments experienced by Agnes and Michael throughout their marriage. The set consists solely of their bedroom, dominated by the large, fourposter bed in the centre of the room. Among the couple's milestones are the consummation of their marriage, the birth of their first child, Michael's success as a writer, his extramarital affair, their daughter's wedding, and their preparations to move to smaller quarters and pass their home on to another newlywed couple.\nAfter a pre-London tour, it opened in the West End in 1950. A Broadway production followed in 1951, and the play has been adapted for film, television and musical theatre."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Fourposter
 
 *Original play · opened 24 October 1951 at the Ethel Barrymore Theatre, New York*
+
+## Summary
+
+The Fourposter is a play written by Jan de Hartog. The two-character story spans 35 years, from 1890 to 1925, as it focuses on the trials and tribulations, laughters and sorrows, and hopes and disappointments experienced by Agnes and Michael throughout their marriage. The set consists solely of their bedroom, dominated by the large, fourposter bed in the centre of the room. Among the couple's milestones are the consummation of their marriage, the birth of their first child, Michael's success as a writer, his extramarital affair, their daughter's wedding, and their preparations to move to smaller quarters and pass their home on to another newlywed couple.
+After a pre-London tour, it opened in the West End in 1950. A Broadway production followed in 1951, and the play has been adapted for film, television and musical theatre.
 
 ## Run
 
@@ -34,8 +141,14 @@ sources:
 | Previewed from | — |
 | Closed | 1953-05-02 |
 | Performances | 632 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +157,15 @@ sources:
 | Agnes | Jessica Tandy |
 | Michael | Hume Cronyn |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -74,6 +195,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Marjorie Winfield |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -84,17 +209,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre operator | Barrymore Theatre Corporation |
 | theatre owner | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Fourposter](https://en.wikipedia.org/wiki/The_Fourposter) (CC BY-SA).

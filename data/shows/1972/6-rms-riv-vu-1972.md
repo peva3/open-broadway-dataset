@@ -1,30 +1,196 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323255"
 title: "6 Rms Riv Vu"
 slug: "6-rms-riv-vu-1972"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1972-10-17"
-closing_date: "1973-05-19"
-preview_date: null
-performances: 247
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hayes Theatre"
-  city: "New York"
-  id: "5236"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1972-10-17"
+  closing: "1973-05-19"
+counts:
+  previews: null
+  performances: 247
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hayes Theatre"
+      city: "New York"
+      start: "1972-10-17"
+      end: "1973-05-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "The Pregnant Woman"
+      performer: "Anna Shaler"
+      person_id: "5693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Expectant Father"
+      performer: "Donegan Smith"
+      person_id: "24418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Expectant Father"
+      performer: "F Murray Abraham"
+      person_id: "33241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Woman in 4-A"
+      performer: "Francine Beers"
+      person_id: "34939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne Miller"
+      performer: "Jane Alexander"
+      person_id: "52452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janet Friedman"
+      performer: "Jennifer Warren"
+      person_id: "54622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Friedman"
+      performer: "Jerry Orbach"
+      person_id: "55001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Superintendant"
+      performer: "Jose Ocasio"
+      person_id: "59315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Woman in 4-A"
+      performer: "Lynda Myles"
+      person_id: "70380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Miller"
+      performer: "Ron Harper"
+      person_id: "95630"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Edwin Sherin"
+      person_id: "28576"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "lighting designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "scenic designer"
+      name: "William Ritman"
+      person_id: "111395"
+  producers:
+    - role: "producer"
+      name: "Bernard Delfont"
+      person_id: "9581"
+  crew:
+    - role: "stage manager"
+      name: "Alan Coleridge"
+      person_id: "1787"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "6 Rms Riv Vu"
+  url: "https://en.wikipedia.org/wiki/6_Rms_Riv_Vu"
+  pageid: 8282850
+  match_score: 4
+  summary: "6 Rms Riv Vu is a play by Bob Randall."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # 6 Rms Riv Vu
 
 *Original play · opened 17 October 1972 at the Hayes Theatre, New York*
+
+## Summary
+
+6 Rms Riv Vu is a play by Bob Randall.
 
 ## Run
 
@@ -34,8 +200,14 @@ sources:
 | Previewed from | — |
 | Closed | 1973-05-19 |
 | Performances | 247 |
-| Theatre | Hayes Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hayes Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,11 +218,21 @@ sources:
 | Paul Friedman | Jerry Orbach |
 | Richard Miller | Ron Harper |
 | Superintendant | Jose Ocasio |
-| The Expectant Father | Donegan Smith, F Murray Abraham |
+| The Expectant Father | Donegan Smith |
+| The Expectant Father | F Murray Abraham |
 | The Pregnant Woman | Anna Shaler |
-| The Woman in 4-A | Francine Beers, Lynda Myles |
+| The Woman in 4-A | Francine Beers |
+| The Woman in 4-A | Lynda Myles |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -81,6 +263,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Alan Coleridge |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -90,17 +276,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production associate | Hildy Parks |
 | production supervisor | Jerry Adler |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [6 Rms Riv Vu](https://en.wikipedia.org/wiki/6_Rms_Riv_Vu) (CC BY-SA).

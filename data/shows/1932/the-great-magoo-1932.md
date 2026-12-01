@@ -1,30 +1,342 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314130"
 title: "The Great Magoo"
 slug: "the-great-magoo-1932"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1932-12-02"
-closing_date: null
-preview_date: null
-performances: 11
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Selwyn Theatre"
-  city: "New York"
-  id: "7063"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1932-12-02"
+  closing: null
+counts:
+  previews: null
+  performances: 11
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Selwyn Theatre"
+      city: "New York"
+      start: "1932-12-02"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Weber's Band"
+      performer: "Al Gentile"
+      person_id: "1582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Weber's Band"
+      performer: "Al Savarese"
+      person_id: "1670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inspector"
+      performer: "Charles Henderson"
+      person_id: "16465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tante"
+      performer: "Charlotte Granville"
+      person_id: "17309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julie Raquel"
+      performer: "Claire Carleton"
+      person_id: "18331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy Dancer"
+      performer: "Della Lorraine"
+      person_id: "22865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jackie"
+      performer: "Dennie Moore"
+      person_id: "22993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Weber's Band"
+      performer: "Eddie Bergman"
+      person_id: "26691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Emil Hoch"
+      person_id: "30589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fatima Twin"
+      performer: "Evelyn Gaile"
+      person_id: "32880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Ritchie"
+      performer: "Gilbert Douglas"
+      person_id: "40469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moe Weber"
+      performer: "Harry Green"
+      person_id: "44003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Costello"
+      performer: "Jack Hazzard"
+      person_id: "50323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Jonas"
+      performer: "Joe Fields"
+      person_id: "56316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dummy Nolan"
+      performer: "Joe Ploski"
+      person_id: "56469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leo McCafferty"
+      performer: "John Butler"
+      person_id: "57004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Weber's Band"
+      performer: "John Porpora"
+      person_id: "58356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Weber's Band"
+      performer: "John Sylvester"
+      person_id: "58632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Aarons"
+      performer: "Joseph Greenwald"
+      person_id: "59632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mario"
+      performer: "Juan Varro"
+      person_id: "60600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. McGinnis"
+      performer: "Lloyd Pickney"
+      person_id: "68257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Weber's Band"
+      performer: "Louis Savarese"
+      person_id: "69251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rathskeller Girl"
+      performer: "Mildred Stansill"
+      person_id: "79890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Millard Mitchell"
+      person_id: "79956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pauline"
+      performer: "Muriel Campbell"
+      person_id: "82909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicky"
+      performer: "Paul Kelly"
+      person_id: "87745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hanratty"
+      performer: "Percy Kilbride"
+      person_id: "88870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wench"
+      performer: "Ronnie Madsen"
+      person_id: "95870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Weber's Band"
+      performer: "Vic Piemonte"
+      person_id: "107077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor Burke"
+      performer: "Victor Kilian"
+      person_id: "107189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dowager"
+      performer: "Violet Barney"
+      person_id: "107621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Weber's Band"
+      performer: "Wally Curtis"
+      person_id: "108872"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "design"
+      role: "scenic designer"
+      name: "Hermann Rosse"
+      person_id: "46866"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Great Magoo"
+  url: "https://en.wikipedia.org/wiki/The_Great_Magoo"
+  pageid: 63769967
+  match_score: 9
+  summary: "The Great Magoo was an unsuccessful 1932 Broadway play written by Ben Hecht and Gene Fowler.\nThe play follows Nicky, a songwriter, and Julie, a dancer, in a tumultuous relationship.\nThe Coney Island dancehall girl becomes, briefly, a celebrity as a singer on the radio with her boyfriend's song, \"It's Only a Paper Moon\". The song is frequently reprised by the voice of the leading lady. The song's music is by Harold Arlen and lyrics by Yip Harburg and Billy Rose.\nThe play debuted at the Selwyn Theatre on Broadway on December 2, 1932, produced by Billy Rose and directed by George Abbott, starring Claire Carleton and Paul Kelly but was not well received by critics and closed after 11 performances. Brooks Atkinson of The New York Times praised the director and the performers but called it \"rather stale and malodorous.\"\nThe play was filmed as Shoot the Works in 1934, directed by Wesley Ruggles and starring Jack Oakie, Ben Bernie and Dorothy Dell."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Great Magoo
 
 *Original play · opened 02 December 1932 at the Selwyn Theatre, New York*
+
+## Summary
+
+The Great Magoo was an unsuccessful 1932 Broadway play written by Ben Hecht and Gene Fowler.
+The play follows Nicky, a songwriter, and Julie, a dancer, in a tumultuous relationship.
+The Coney Island dancehall girl becomes, briefly, a celebrity as a singer on the radio with her boyfriend's song, "It's Only a Paper Moon". The song is frequently reprised by the voice of the leading lady. The song's music is by Harold Arlen and lyrics by Yip Harburg and Billy Rose.
+The play debuted at the Selwyn Theatre on Broadway on December 2, 1932, produced by Billy Rose and directed by George Abbott, starring Claire Carleton and Paul Kelly but was not well received by critics and closed after 11 performances. Brooks Atkinson of The New York Times praised the director and the performers but called it "rather stale and malodorous."
+The play was filmed as Shoot the Works in 1934, directed by Wesley Ruggles and starring Jack Oakie, Ben Bernie and Dorothy Dell.
 
 ## Run
 
@@ -34,8 +346,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 11 |
-| Theatre | Selwyn Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Selwyn Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -64,10 +382,25 @@ sources:
 | Sam | Millard Mitchell |
 | Tante | Charlotte Granville |
 | Waiter | Emil Hoch |
-| Weber's Band | Al Gentile, Al Savarese, Eddie Bergman, John Porpora, John Sylvester, Louis Savarese, Vic Piemonte, Wally Curtis |
+| Weber's Band | Vic Piemonte |
+| Weber's Band | Wally Curtis |
+| Weber's Band | Al Gentile |
+| Weber's Band | Al Savarese |
+| Weber's Band | Eddie Bergman |
+| Weber's Band | John Porpora |
+| Weber's Band | John Sylvester |
+| Weber's Band | Louis Savarese |
 | Wench | Ronnie Madsen |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -81,25 +414,55 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Hermann Rosse |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Ben Hecht |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Great Magoo](https://en.wikipedia.org/wiki/The_Great_Magoo) (CC BY-SA).

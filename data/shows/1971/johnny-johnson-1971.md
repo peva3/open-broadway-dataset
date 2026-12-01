@@ -1,30 +1,275 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2745"
 title: "Johnny Johnson"
 slug: "johnny-johnson-1971"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1971-04-11"
-closing_date: "1971-04-11"
-preview_date: null
-performances: 1
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Edison Theatre"
-  city: "New York"
-  id: "7136"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1971-04-11"
+  closing: "1971-04-11"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Edison Theatre"
+      city: "New York"
+      start: "1971-04-11"
+      end: "1971-04-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Recruiting Sergeant"
+      performer: "Alexander Orfaly"
+      person_id: "2683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minny Belle Tompkins"
+      performer: "Alice Cannon"
+      person_id: "3185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minny Belle Tompkins"
+      performer: "Alice Cannor"
+      person_id: "3186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer/Sniper"
+      performer: "Bob Lydiard"
+      person_id: "12073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister from the O.D.S.D.L.D."
+      performer: "Charlotte Jones"
+      person_id: "17320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anguish Howington, Jr."
+      performer: "Christopher Klein"
+      person_id: "18103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother George"
+      performer: "Clay Johns"
+      person_id: "18903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Harwood"
+      performer: "Gordon Minard"
+      person_id: "41323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Goldberger"
+      performer: "James Billings"
+      person_id: "51222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miz Smith/French Nurse"
+      performer: "June Helmen"
+      person_id: "61437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miz Smith"
+      performer: "June Helmers"
+      person_id: "61438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goddess of Liberty"
+      performer: "Nadine Lewis"
+      person_id: "83307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. Valentine"
+      performer: "Norman Chase"
+      person_id: "85374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Valentine"
+      performer: "Norman Michael Chase"
+      person_id: "85455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Major-General"
+      performer: "Norman Riggins"
+      person_id: "85479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor"
+      performer: "Paul Michael"
+      person_id: "87844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny Johnson"
+      performer: "Ralph Williams"
+      person_id: "91230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Robert Lydiard"
+      person_id: "94461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. McBray/Pvt. O'Day/Scottish Col./German Priest/Secretary"
+      performer: "Wayne Sherwood"
+      person_id: "109622"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Joseph Klein"
+      person_id: "59735"
+    - department: "music"
+      role: "orchestrator"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "bookwriter/lyricist"
+      name: "\"i\" Paul Green"
+      person_id: "87648"
+    - department: "direction"
+      role: "choreographer"
+      name: "Bertram Ross"
+      person_id: "10090"
+    - department: "direction"
+      role: "director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "design"
+      role: "scenic designer"
+      name: "Peter Harvey"
+      person_id: "89213"
+  producers:
+    - role: "producer (in association with)"
+      name: "Midge La Guardia"
+      person_id: "79513"
+    - role: "producer (in association with)"
+      name: "Midge LaGuardia"
+      person_id: "79514"
+    - role: "producer"
+      name: "Timothy Gray"
+      person_id: "105059"
+  crew:
+    - role: "production stage manager"
+      name: "Jamie Howard"
+      person_id: "52347"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Johnny Johnson (musical)"
+  url: "https://en.wikipedia.org/wiki/Johnny_Johnson_%28musical%29"
+  pageid: 1154922
+  match_score: 11
+  summary: "Johnny Johnson is a musical with a book and lyrics by Paul Green and music by Kurt Weill. It premiered in 1936 on  Broadway.\nBased on Jaroslav Hašek's 1921–1923 satiric novel The Good Soldier Švejk, the musical focuses on a naive and idealistic young man who, despite his pacifist views, leaves his sweetheart Minny Belle Tompkins to fight in Europe in World War I. He first tries to stop the war after meeting a young German sniper of the same name, who believes that the soldiers must unite. However, the commanders of the allied forces intend to use the discontent with the war among the German soldiers as a perfect time to advance in the war. Johnny then manages to bring the skirmish to a temporary halt by incapacitating a meeting of the generals with laughing gas, but once they recover they promptly reinstate the war, resulting in hundreds of thousands of fatalities. Meanwhile, Johnny finds himself committed to an asylum for ten years. He returns home to discover Minny Belle has married a capitalist, and he settles down as a toymaker who will create anything except tin soldiers, his personal gesture of peace in an increasingly warlike society.\nThe musical was written and composed by …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Johnny Johnson
 
 *Revival musical · opened 11 April 1971 at the Edison Theatre, New York*
+
+## Summary
+
+Johnny Johnson is a musical with a book and lyrics by Paul Green and music by Kurt Weill. It premiered in 1936 on  Broadway.
+Based on Jaroslav Hašek's 1921–1923 satiric novel The Good Soldier Švejk, the musical focuses on a naive and idealistic young man who, despite his pacifist views, leaves his sweetheart Minny Belle Tompkins to fight in Europe in World War I. He first tries to stop the war after meeting a young German sniper of the same name, who believes that the soldiers must unite. However, the commanders of the allied forces intend to use the discontent with the war among the German soldiers as a perfect time to advance in the war. Johnny then manages to bring the skirmish to a temporary halt by incapacitating a meeting of the generals with laughing gas, but once they recover they promptly reinstate the war, resulting in hundreds of thousands of fatalities. Meanwhile, Johnny finds himself committed to an asylum for ten years. He returns home to discover Minny Belle has married a capitalist, and he settles down as a toymaker who will create anything except tin soldiers, his personal gesture of peace in an increasingly warlike society.
+The musical was written and composed by …
 
 ## Run
 
@@ -34,8 +279,14 @@ sources:
 | Previewed from | — |
 | Closed | 1971-04-11 |
 | Performances | 1 |
-| Theatre | Edison Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Edison Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +301,8 @@ sources:
 | Goddess of Liberty | Nadine Lewis |
 | Johnny Johnson | Ralph Williams |
 | Mayor | Paul Michael |
-| Minny Belle Tompkins | Alice Cannon, Alice Cannor |
+| Minny Belle Tompkins | Alice Cannon |
+| Minny Belle Tompkins | Alice Cannor |
 | Miz Smith | June Helmers |
 | Miz Smith/French Nurse | June Helmen |
 | Photographer | Robert Lydiard |
@@ -60,7 +312,11 @@ sources:
 | Recruiting Sergeant | Alexander Orfaly |
 | Sister from the O.D.S.D.L.D. | Charlotte Jones |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -97,17 +353,43 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Jamie Howard |
 
-## Data gaps
+## Orchestra
 
-- No preview date recorded.
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Johnny Johnson (musical)](https://en.wikipedia.org/wiki/Johnny_Johnson_%28musical%29) (CC BY-SA).

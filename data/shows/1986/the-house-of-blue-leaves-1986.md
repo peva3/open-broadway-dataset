@@ -1,30 +1,382 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323647"
 title: "The House of Blue Leaves"
 slug: "the-house-of-blue-leaves-1986"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1986-04-29"
-closing_date: "1987-03-15"
-preview_date: null
-performances: 398
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1986-04-29"
+  closing: "1987-03-15"
+counts:
+  previews: null
+  performances: 398
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "1986-04-29"
+      end: "1987-03-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Little Nun"
+      performer: "Ann Talman"
+      person_id: "5440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ronnie Shaughnessy"
+      performer: "Ben Stiller"
+      person_id: "9310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "White Man"
+      performer: "Brian Evers"
+      person_id: "12849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Einhorn"
+      performer: "Danny Aiello"
+      person_id: "21141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "M.P."
+      performer: "Ian Blackman"
+      person_id: "47899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Nun"
+      performer: "Jane Cecil"
+      person_id: "52507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Artie Shaughnessy"
+      performer: "John Mahoney"
+      person_id: "58050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corrinna Stroller"
+      performer: "Julie Hagerty"
+      person_id: "61181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Nun"
+      performer: "Kathleen McKiernan"
+      person_id: "62523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corrinna Stroller"
+      performer: "Melodie Somers"
+      person_id: "78127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Head Nun"
+      performer: "Patricia Falkenhain"
+      person_id: "86975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "White Man"
+      performer: "Peter J Downing"
+      person_id: "89240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bunny Flingus"
+      performer: "Stockard Channing"
+      person_id: "101777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bananas Shaughnessy"
+      performer: "Swoosie Kurtz"
+      person_id: "102441"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "lct director of development"
+      name: "Barbara M Groves"
+      person_id: "8301"
+    - department: "direction"
+      role: "director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "sound designer"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "hair designer"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "poster designer"
+      name: "James McMullan"
+      person_id: "51906"
+    - department: "design"
+      role: "lighting designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tony Walton"
+      person_id: "105987"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "lct production manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "production stage manager"
+      name: "Kate Stewart"
+      person_id: "62131"
+    - role: "assistant stage manager"
+      name: "Peter J Downing"
+      person_id: "89240"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1986-05-11"
+  last_week: "1987-03-15"
+  weeks: 27
+  total_gross: 3481001
+  total_attendance: 162712
+  total_performances: 216
+  average_ticket: 21.39
+  average_capacity_pct: 71.4
+  best_week: "1987-01-04"
+  best_week_gross: 165834
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1986-05-11"
+      gross: 143107
+      attendance: 7210
+      capacity_pct: 82.84
+      performances: 8
+    - week: "1986-05-18"
+      gross: 149833
+      attendance: 7814
+      capacity_pct: 89.77
+      performances: 8
+    - week: "1986-06-01"
+      gross: 132244
+      attendance: 6822
+      capacity_pct: 78.38
+      performances: 8
+    - week: "1986-06-15"
+      gross: 160923
+      attendance: 8005
+      capacity_pct: 91.97
+      performances: 8
+    - week: "1986-06-29"
+      gross: 162696
+      attendance: 7921
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1986-07-13"
+      gross: 162691
+      attendance: 6708
+      capacity_pct: 77.07
+      performances: 8
+    - week: "1986-07-20"
+      gross: 162053
+      attendance: 8250
+      capacity_pct: 94.78
+      performances: 8
+    - week: "1986-08-03"
+      gross: 147287
+      attendance: 7781
+      capacity_pct: 89.4
+      performances: 8
+    - week: "1986-08-17"
+      gross: 141852
+      attendance: 7373
+      capacity_pct: 84.71
+      performances: 8
+    - week: "1986-08-31"
+      gross: 136519
+      attendance: 7192
+      capacity_pct: 82.63
+      performances: 8
+    - week: "1986-09-14"
+      gross: 115166
+      attendance: 6113
+      capacity_pct: 70.23
+      performances: 8
+    - week: "1986-10-19"
+      gross: 131749
+      attendance: 5516
+      capacity_pct: 67.27
+      performances: 8
+    - week: "1986-11-02"
+      gross: 118594
+      attendance: 4952
+      capacity_pct: 60.39
+      performances: 8
+    - week: "1986-11-16"
+      gross: 126862
+      attendance: 5291
+      capacity_pct: 64.52
+      performances: 8
+    - week: "1986-11-30"
+      gross: 149227
+      attendance: 5838
+      capacity_pct: 71.2
+      performances: 8
+    - week: "1986-12-07"
+      gross: 130786
+      attendance: 5695
+      capacity_pct: 69.45
+      performances: 8
+    - week: "1986-12-21"
+      gross: 91170
+      attendance: 4234
+      capacity_pct: 51.63
+      performances: 8
+    - week: "1986-12-28"
+      gross: 148933
+      attendance: 6105
+      capacity_pct: 74.45
+      performances: 8
+    - week: "1987-01-04"
+      gross: 165834
+      attendance: 6799
+      capacity_pct: 82.91
+      performances: 8
+    - week: "1987-01-11"
+      gross: 103011
+      attendance: 4274
+      capacity_pct: 52.12
+      performances: 8
+    - week: "1987-01-18"
+      gross: 128691
+      attendance: 5604
+      capacity_pct: 68.34
+      performances: 8
+    - week: "1987-01-25"
+      gross: 83457
+      attendance: 3922
+      capacity_pct: 47.83
+      performances: 8
+    - week: "1987-02-01"
+      gross: 88116
+      attendance: 3839
+      capacity_pct: 46.82
+      performances: 8
+    - week: "1987-02-08"
+      gross: 94746
+      attendance: 4542
+      capacity_pct: 55.39
+      performances: 8
+    - week: "1987-02-22"
+      gross: 95920
+      attendance: 4708
+      capacity_pct: 57.41
+      performances: 8
+    - week: "1987-03-01"
+      gross: 84775
+      attendance: 4272
+      capacity_pct: 52.1
+      performances: 8
+    - week: "1987-03-15"
+      gross: 124759
+      attendance: 5932
+      capacity_pct: 72.34
+      performances: 8
+wikipedia:
+  title: "The House of Blue Leaves"
+  url: "https://en.wikipedia.org/wiki/The_House_of_Blue_Leaves"
+  pageid: 8564349
+  match_score: 9
+  summary: "The House of Blue Leaves is a play by American playwright John Guare which premiered Off-Broadway in 1971, and was revived in 1986, both Off-Broadway and on Broadway, and was again revived on Broadway in 2011. The play won the Drama Critics' Circle Award for Best American Play and the Obie Award for Best American Play in 1971. The play is set in 1965, when Pope Paul VI visited New York City."
+  plot: null
+  awards_text: "New York Drama Critics' Circle Award for Best American Play (winner)\nObie Award for Best American Play (winner)\nClarence Derwent Award, Katherine Helmond (winner)\n\nTony Award for Best Play (nomination)\nTony Award Best Direction of a Play, Jerry Zaks (winner)\nTony Award Best Featured Actor in a Play, John Mahoney (winner)\nTony Award Best Featured Actress in a Play\nSwoosie Kurtz (winner)\nStockard Channing (nominee)\nTony Award Best Scenic Design, Tony Walton (winner)\nTony Award Best Costume Design, Ann Roth (nominee)\nTony Award Best Lighting Design, Paul Gallo (nominee)\nTheatre World Award, Julie Hagerty (winner)\nDrama Desk Award for Outstanding Revival (winner)\nDrama Desk, Outstanding Set Design, Tony Walton (winner)\nDrama Desk, Outstanding Director, Jarry Zaks (winner)\nObie Award, Best Performance, Swoosie Kurtz (winner)\nClarence Derwent Award, John Mahoney (winner)\nHenry Hewes Design Award, Tony Walton (winner)\n\nTony Award Best Featured Actress in a Play – Edie Falco (nominee)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The House of Blue Leaves
 
 *Original play · opened 29 April 1986 at the Vivian Beaumont Theatre, New York*
+
+## Summary
+
+The House of Blue Leaves is a play by American playwright John Guare which premiered Off-Broadway in 1971, and was revived in 1986, both Off-Broadway and on Broadway, and was again revived on Broadway in 2011. The play won the Drama Critics' Circle Award for Best American Play and the Obie Award for Best American Play in 1971. The play is set in 1965, when Pope Paul VI visited New York City.
 
 ## Run
 
@@ -34,8 +386,14 @@ sources:
 | Previewed from | — |
 | Closed | 1987-03-15 |
 | Performances | 398 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,15 +403,26 @@ sources:
 | Bananas Shaughnessy | Swoosie Kurtz |
 | Billy Einhorn | Danny Aiello |
 | Bunny Flingus | Stockard Channing |
-| Corrinna Stroller | Julie Hagerty, Melodie Somers |
+| Corrinna Stroller | Julie Hagerty |
+| Corrinna Stroller | Melodie Somers |
 | Head Nun | Patricia Falkenhain |
 | Little Nun | Ann Talman |
 | M.P. | Ian Blackman |
 | Ronnie Shaughnessy | Ben Stiller |
-| Second Nun | Jane Cecil, Kathleen McKiernan |
-| White Man | Brian Evers, Peter J Downing |
+| Second Nun | Jane Cecil |
+| Second Nun | Kathleen McKiernan |
+| White Man | Brian Evers |
+| White Man | Peter J Downing |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -93,23 +462,58 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | lct production manager | Jeff Hamlin |
 | production stage manager | Kate Stewart |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | John Guare |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 27 |
+| First report | 1986-05-11 |
+| Last report | 1987-03-15 |
+| Total gross | $3,481,001 |
+| Paid attendance | 162,712 |
+| Reported performances | 216 |
+| Average ticket | $21.39 |
+| Average capacity | 71.4% |
+| Best week | 1987-01-04 · $165,834 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The House of Blue Leaves](https://en.wikipedia.org/wiki/The_House_of_Blue_Leaves) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

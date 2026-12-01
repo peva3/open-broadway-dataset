@@ -1,30 +1,507 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5150"
 title: "How Now, Dow Jones"
 slug: "how-now-dow-jones-1967"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1967-12-07"
-closing_date: "1968-06-15"
-preview_date: null
-performances: 220
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Lunt-Fontanne Theatre"
-  city: "New York"
-  id: "5047"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1967-12-07"
+  closing: "1968-06-15"
+counts:
+  previews: null
+  performances: 220
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lunt-Fontanne Theatre"
+      city: "New York"
+      start: "1967-12-07"
+      end: "1968-06-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Wally"
+      performer: "Alexander Orfaly"
+      person_id: "2683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Anna Pagan"
+      person_id: "5664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charley"
+      performer: "Anthony Roberts"
+      person_id: "6253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A. K."
+      performer: "Arthur Hughes"
+      person_id: "7078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator McFetridge"
+      performer: "Barnard Hughes"
+      person_id: "8451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Bill Gibbens"
+      person_id: "11132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customers' Man"
+      performer: "Bob Gorman"
+      person_id: "12007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cynthia"
+      performer: "Brenda Vaccaro"
+      person_id: "12729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Millhauser"
+      performer: "Charlotte Jones"
+      person_id: "17320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Cyndi Howard"
+      person_id: "20172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Debra Lyman"
+      person_id: "22736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Diana Quijano"
+      person_id: "23310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Dixie Stewart"
+      person_id: "23668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customers' Man"
+      performer: "Doug Spingler"
+      person_id: "25611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Eileen Lawlor"
+      person_id: "28767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Klein"
+      performer: "Fran Stevens"
+      person_id: "34500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ragosa"
+      performer: "Francesca Smith"
+      person_id: "34919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Frank DeSal"
+      person_id: "35375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "George Ramos"
+      person_id: "39288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wingate"
+      performer: "Hiram Sherman"
+      person_id: "47087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jack Murray"
+      person_id: "50522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herbert"
+      performer: "James Congdon"
+      person_id: "51349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sue Ellen"
+      performer: "Jennifer Darling"
+      person_id: "54514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broker"
+      performer: "Joe McGrath"
+      person_id: "56420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joel Conrad"
+      person_id: "56568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tycoon"
+      performer: "John Joy"
+      person_id: "57849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Leigh Curran"
+      person_id: "65804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charley"
+      performer: "Lester James"
+      person_id: "66836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Linnea Chandler"
+      person_id: "67880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Lois Etelman"
+      person_id: "68318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Callahan"
+      performer: "Lucie Lancaster"
+      person_id: "69785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Mara Worth"
+      person_id: "71963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Maria Hero"
+      person_id: "73095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "Marlyn Mason"
+      person_id: "74895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jones"
+      performer: "Martin Ambrose"
+      person_id: "75209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Oscar Anthony"
+      person_id: "86202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Pat Trott"
+      person_id: "86876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Patricia Cope"
+      person_id: "86955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judy Evans"
+      performer: "Patti Davis"
+      person_id: "87344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bradbury"
+      performer: "Rex Everhart"
+      person_id: "92318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ron L Steinbeck"
+      person_id: "95640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ron Schwinn"
+      person_id: "95685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Harris"
+      performer: "Sally De May"
+      person_id: "97913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sally Ransone"
+      person_id: "97972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Gilman"
+      performer: "Sammy Smith"
+      person_id: "98286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dow"
+      performer: "Stanley Simmonds"
+      person_id: "100955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Tommy Tune"
+      person_id: "105772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Yanco Inone"
+      person_id: "112224"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Carolyn Leigh"
+      person_id: "15036"
+    - department: "music"
+      role: "composer"
+      name: "Elmer Bernstein"
+      person_id: "30145"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "music"
+      role: "orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "direction"
+      role: "director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "choreographer"
+      name: "Gillian Lynne"
+      person_id: "40560"
+    - department: "design"
+      role: "assistant to the costume designer"
+      name: "Herb Cole"
+      person_id: "46485"
+    - department: "design"
+      role: "hair designer"
+      name: "Joe Tubens"
+      person_id: "56528"
+    - department: "design"
+      role: "assistant to the lighting designer"
+      name: "Lawrence Metzler"
+      person_id: "65355"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "assistant to the scenic designer"
+      name: "Richard Burns"
+      person_id: "92565"
+    - department: "design"
+      role: "costume designer"
+      name: "\"ii\" Robert Mackintosh"
+      person_id: "94480"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "associate producer"
+      name: "Samuel Liff"
+      person_id: "98381"
+  crew:
+    - role: "production stage manager"
+      name: "Charles Blackwell"
+      person_id: "15985"
+    - role: "stage manager"
+      name: "Henry Velez"
+      person_id: "46426"
+    - role: "assistant stage manager"
+      name: "Kenneth Porter"
+      person_id: "63421"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "How Now, Dow Jones"
+  url: "https://en.wikipedia.org/wiki/How_Now%2C_Dow_Jones"
+  pageid: 4007508
+  match_score: 9
+  summary: "How Now, Dow Jones is a musical comedy by Academy Award winner Elmer Bernstein, Tony Award nominee Carolyn Leigh and Max Shulman. The original Broadway production opened in December 1967. A critically acclaimed revised version premiered off-Broadway in August 2009.\nHow Now, Dow Jones, set in Wall Street, follows Kate who announces the Dow Jones numbers. Her fiancé will not marry her until the Dow Jones Industrial Average hits 1,000."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # How Now, Dow Jones
 
 *Original musical · opened 07 December 1967 at the Lunt-Fontanne Theatre, New York*
+
+## Summary
+
+How Now, Dow Jones is a musical comedy by Academy Award winner Elmer Bernstein, Tony Award nominee Carolyn Leigh and Max Shulman. The original Broadway production opened in December 1967. A critically acclaimed revised version premiered off-Broadway in August 2009.
+How Now, Dow Jones, set in Wall Street, follows Kate who announces the Dow Jones numbers. Her fiancé will not marry her until the Dow Jones Industrial Average hits 1,000.
 
 ## Run
 
@@ -34,8 +511,14 @@ sources:
 | Previewed from | — |
 | Closed | 1968-06-15 |
 | Performances | 220 |
-| Theatre | Lunt-Fontanne Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Lunt-Fontanne Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,10 +527,27 @@ sources:
 | A. K. | Arthur Hughes |
 | Bradbury | Rex Everhart |
 | Broker | Joe McGrath |
-| Charley | Anthony Roberts, Lester James |
-| Customers' Man | Bob Gorman, Doug Spingler |
+| Charley | Anthony Roberts |
+| Charley | Lester James |
+| Customers' Man | Bob Gorman |
+| Customers' Man | Doug Spingler |
 | Cynthia | Brenda Vaccaro |
-| Dancer | Cyndi Howard, Debra Lyman, Diana Quijano, Eileen Lawlor, Frank DeSal, George Ramos, Joel Conrad, Linnea Chandler, Lois Etelman, Oscar Anthony, Pat Trott, Patricia Cope, Ron L Steinbeck, Ron Schwinn, Sally Ransone, Yanco Inone |
+| Dancer | Yanco Inone |
+| Dancer | Cyndi Howard |
+| Dancer | Debra Lyman |
+| Dancer | Diana Quijano |
+| Dancer | Eileen Lawlor |
+| Dancer | Frank DeSal |
+| Dancer | George Ramos |
+| Dancer | Joel Conrad |
+| Dancer | Linnea Chandler |
+| Dancer | Lois Etelman |
+| Dancer | Oscar Anthony |
+| Dancer | Pat Trott |
+| Dancer | Patricia Cope |
+| Dancer | Ron L Steinbeck |
+| Dancer | Ron Schwinn |
+| Dancer | Sally Ransone |
 | Dow | Stanley Simmonds |
 | Dr. Gilman | Sammy Smith |
 | Herbert | James Congdon |
@@ -60,14 +560,24 @@ sources:
 | Mrs. Millhauser | Charlotte Jones |
 | Mrs. Ragosa | Francesca Smith |
 | Senator McFetridge | Barnard Hughes |
-| Singer | Anna Pagan, Bill Gibbens, Dixie Stewart, Jack Murray, Leigh Curran, Mara Worth, Maria Hero |
+| Singer | Bill Gibbens |
+| Singer | Dixie Stewart |
+| Singer | Jack Murray |
+| Singer | Anna Pagan |
+| Singer | Leigh Curran |
+| Singer | Mara Worth |
+| Singer | Maria Hero |
 | Sue Ellen | Jennifer Darling |
 | Tycoon | John Joy |
 | Waiter | Tommy Tune |
 | Wally | Alexander Orfaly |
 | Wingate | Hiram Sherman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -118,6 +628,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Charles Blackwell |
 | stage manager | Henry Velez |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -128,17 +642,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | dance captain | Patricia Cope |
 | music contractor | Morris Stonzek |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [How Now, Dow Jones](https://en.wikipedia.org/wiki/How_Now%2C_Dow_Jones) (CC BY-SA).

@@ -1,30 +1,153 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321623"
 title: "The Only Game in Town"
 slug: "the-only-game-in-town-1968"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1968-05-20"
-closing_date: "1968-06-01"
-preview_date: null
-performances: 16
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1968-05-20"
+  closing: "1968-06-01"
+counts:
+  previews: null
+  performances: 16
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1968-05-20"
+      end: "1968-06-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Barry Nelson"
+      person_id: "8578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leo Genn"
+      person_id: "66076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tammy Grimes"
+      person_id: "103021"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Don Elliott"
+      person_id: "23954"
+    - department: "direction"
+      role: "director"
+      name: "Barry Nelson"
+      person_id: "8578"
+    - department: "design"
+      role: "scenic designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "costume designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+  producers:
+    - role: "producer"
+      name: "Edgar Lansbury"
+      person_id: "26920"
+    - role: "producer (in association with)"
+      name: "Inc. Tdj Prods"
+      person_id: "102911"
+  crew:
+    - role: "production stage manager"
+      name: "Ben D Kranz"
+      person_id: "9162"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Only Game in Town (play)"
+  url: "https://en.wikipedia.org/wiki/The_Only_Game_in_Town_%28play%29"
+  pageid: 63913139
+  match_score: 13
+  summary: "The Only Game in Town is a 1968 play written by Frank D. Gilroy. It originally opened on May 20, 1968, and closed on June 1, 1968. It was later adapted into the film of the same name in 1970, starring Elizabeth Taylor and Warren Beatty. The play was profiled in the William Goldman book The Season: A Candid Look at Broadway."
+  plot: "Fran, who lives just off the Las Vegas Strip, takes home Joe, who is a near compulsive gambler, and they decided to live together, no strings attached. He finds out that she is waiting for Thomas to return. Fran has a decision to make, does she stay and leave with Joe or leave with Thomas?"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Only Game in Town
 
 *Original play · opened 20 May 1968 at the Broadhurst Theatre, New York*
+
+## Summary
+
+The Only Game in Town is a 1968 play written by Frank D. Gilroy. It originally opened on May 20, 1968, and closed on June 1, 1968. It was later adapted into the film of the same name in 1970, starring Elizabeth Taylor and Warren Beatty. The play was profiled in the William Goldman book The Season: A Candid Look at Broadway.
 
 ## Run
 
@@ -34,16 +157,28 @@ sources:
 | Previewed from | — |
 | Closed | 1968-06-01 |
 | Performances | 16 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Barry Nelson, Leo Genn, Tammy Grimes |
+| Performer | Tammy Grimes |
+| Performer | Leo Genn |
+| Performer | Barry Nelson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -78,23 +213,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Ben D Kranz |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Frank D Gilroy |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Fran, who lives just off the Las Vegas Strip, takes home Joe, who is a near compulsive gambler, and they decided to live together, no strings attached. He finds out that she is waiting for Thomas to return. Fran has a decision to make, does she stay and leave with Joe or leave with Thomas?
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Only Game in Town (play)](https://en.wikipedia.org/wiki/The_Only_Game_in_Town_%28play%29) (CC BY-SA).

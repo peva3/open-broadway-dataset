@@ -1,30 +1,234 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323303"
 title: "Habeas Corpus"
 slug: "habeas-corpus-1975"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1975-11-25"
-closing_date: "1976-02-15"
-preview_date: null
-performances: 95
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1975-11-25"
+  closing: "1976-02-15"
+counts:
+  previews: null
+  performances: 95
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1975-11-25"
+      end: "1976-02-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lady Rumpers"
+      performer: "Celeste Holm"
+      person_id: "15706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Felicity Rumpers"
+      performer: "Constance Forslund"
+      person_id: "19555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Wicksteed"
+      performer: "Donald Sinden"
+      person_id: "24374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Felicity Rumpers"
+      performer: "Holly Villaire"
+      person_id: "47162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Percy Shorter"
+      performer: "Ian Trigger"
+      person_id: "47962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constance Wicksteed"
+      performer: "Jean Marsh"
+      person_id: "53650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Rumpers"
+      performer: "Joyce Worsley"
+      person_id: "60569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Swabb"
+      performer: "June Havoc"
+      person_id: "61434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dennis"
+      performer: "Kristoffer Tabori"
+      person_id: "64189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patient"
+      performer: "Leo Leyden"
+      person_id: "66104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Canon Throbbing"
+      performer: "Paxton Whitehead"
+      person_id: "88339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Wicksteed"
+      performer: "Rachel Roberts"
+      person_id: "90869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Shanks"
+      performer: "Richard Gere"
+      person_id: "92758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Purdue"
+      performer: "Stephen D Newman"
+      person_id: "101235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Shanks"
+      performer: "Tom Everett"
+      person_id: "105378"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Frank Dunlop"
+      person_id: "35405"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Riggs O'Hara"
+      person_id: "93400"
+    - department: "design"
+      role: "scenic designer"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+  producers:
+    - role: "producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+  crew:
+    - role: "production stage manager"
+      name: "Frank Bayer"
+      person_id: "35210"
+    - role: "stage manager"
+      name: "Louis Pulvino"
+      person_id: "69231"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Habeas Corpus (play)"
+  url: "https://en.wikipedia.org/wiki/Habeas_Corpus_%28play%29"
+  pageid: 10133224
+  match_score: 11
+  summary: "Habeas Corpus is a stage comedy in two acts by the English author Alan Bennett. It was first performed at the Lyric Theatre in London on 10 May 1973, with Alec Guinness in the central role. It ran, with cast changes, until 10 August 1974. The Broadway production that followed was less successful, running for less than three months. The play has been revived several times since then, in London and elsewhere.\nThe action revolves around the (generally) thwarted libidos of the principal characters. The title of the play is an old legal term habeas corpus, which translates from Latin as \"you may have the body\"."
+  plot: "The action takes place in and around the Wicksteeds' house in Hove, on the south coast of England.\nMrs Swabb, who combines the functions of cleaner and all-knowing Fate, introduces the main characters. Wicksteed is 53, has an eye for the ladies and lacks ambition; his wife, Muriel, is a more assertive figure; their son, Dennis, is a wimpish hypochondriac, frustrated at his lack of a girlfriend; Connie is a flat-chested spinster who secretly longs to be sexually alluring; Sir Percy Shorter, President of the British Medical Association, was once Muriel's sweetheart and he bears a grudge against Wicksteed for cutting him out; Lady Rumpers is a returning expatriate, concerned for the purity of her beautiful daughter Felicity; Canon Throbbing is anxious to abandon his celibate state, which he finds a strain to keep up.\nMeeting Felicity for the first time, Wicksteed is instantly consumed with lust for her, and attempts to arrange a tête-à-tête. Muriel finds her old feelings for Shorter rekindled and she too plots a rendezvous. A parcel arrives for Connie: it contains a pair of false breasts. Felicity makes a pass at Dennis and they go off together. Mr Shanks, the fitter from the false-breast manufacturer, arrives and mistaking Muriel for his client rhapsodises about and handles her substantial bust, until realising his mistake. Muriel, aroused to a predatory frenzy, pursues Shanks until interrupted by the arrival of Shorter, who misreading the situation injects Shanks with a powerful tranquilliser. Connie has put on her padded breasts, which make her feel suddenly attractive and confident to the point of brazenness. She mistakes Shorter for the fitter, and invites him to handle her bust. He is aroused and is discovered trouserless by Canon Throbbing, whom he attempts to tranquillise, pursuing him offstage with a hypodermic. Dennis and Felicity declare their intention to marry, but he is sent away by Wicksteed, who then attempts to seduce Felicity. Shorter catches him in the act and threatens to have him disciplined and barred from medical practice. Muriel joins in the denunciation and the uproar is increased by a suicide attempt by Wicksteed's patient Mr Purdue, who is trying to hang himself as Lady Rumpers enters.\nAct Two continues the action from the same point. Lady Rumpers removes Felicity, Muriel tells Wicksteed to leave the family home, Throbbing and Shorter argue about which of them is to marry Connie until she enters without her prominent false bust, at which Shorter renounces her. Muriel relents and allows Wicksteed to remain, provided he resumes his long-neglected conjugal duties. Shanks comes round from the tranquilliser administered by Shorter and denounces Muriel as a sex-maniac. Wicksteed tells her that it is now she who must leave the family home. Lady Rumpers arrives to remove Felicity, who has returned to find Dennis. It emerges that Felicity has just had sex with Dennis. She finds him repulsive, and has agreed to marry him only because she is already pregnant, wants an official father for her child, and has been led to believe that Dennis has a fatal illness that will soon leave her as a widow. Lady Rumpers is aghast and reveals that history is repeating itself: she was seduced when young and made a marriage of convenience to give Felicity a legal father. Shorter makes a casual comment that leads to the discovery that he was the seducer and is Felicity's father. Wicksteed, having the upper hand, forces Shorter to back down over his disciplinary threat. It emerges that Dennis's imagined fatal illness is real, and Felicity agrees to go ahead with the marriage. Shanks comes across Connie adjusting her padded breasts and they run off together. Throbbing is again left frustrated, and Wicksteed is left alone to reflect on the transience of human life and the importance of seizing sexual opportunities whenever possible: \"He whose lust lasts, lasts longest\". The stage goes dark; a spotlight plays on Wicksteed, who \"dances …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Habeas Corpus
 
 *Original play · opened 25 November 1975 at the Martin Beck Theatre, New York*
+
+## Summary
+
+Habeas Corpus is a stage comedy in two acts by the English author Alan Bennett. It was first performed at the Lyric Theatre in London on 10 May 1973, with Alec Guinness in the central role. It ran, with cast changes, until 10 August 1974. The Broadway production that followed was less successful, running for less than three months. The play has been revived several times since then, in London and elsewhere.
+The action revolves around the (generally) thwarted libidos of the principal characters. The title of the play is an old legal term habeas corpus, which translates from Latin as "you may have the body".
 
 ## Run
 
@@ -34,8 +238,14 @@ sources:
 | Previewed from | — |
 | Closed | 1976-02-15 |
 | Performances | 95 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,16 +255,27 @@ sources:
 | Canon Throbbing | Paxton Whitehead |
 | Constance Wicksteed | Jean Marsh |
 | Dennis | Kristoffer Tabori |
-| Felicity Rumpers | Constance Forslund, Holly Villaire |
-| Lady Rumpers | Celeste Holm, Joyce Worsley |
+| Felicity Rumpers | Constance Forslund |
+| Felicity Rumpers | Holly Villaire |
+| Lady Rumpers | Celeste Holm |
+| Lady Rumpers | Joyce Worsley |
 | Mr. Purdue | Stephen D Newman |
-| Mr. Shanks | Richard Gere, Tom Everett |
+| Mr. Shanks | Tom Everett |
+| Mr. Shanks | Richard Gere |
 | Mrs. Swabb | June Havoc |
 | Mrs. Wicksteed | Rachel Roberts |
 | Patient | Leo Leyden |
 | Sir Percy Shorter | Ian Trigger |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,6 +310,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Frank Bayer |
 | stage manager | Louis Pulvino |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,17 +323,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Alan Bennett |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The action takes place in and around the Wicksteeds' house in Hove, on the south coast of England.
+Mrs Swabb, who combines the functions of cleaner and all-knowing Fate, introduces the main characters. Wicksteed is 53, has an eye for the ladies and lacks ambition; his wife, Muriel, is a more assertive figure; their son, Dennis, is a wimpish hypochondriac, frustrated at his lack of a girlfriend; Connie is a flat-chested spinster who secretly longs to be sexually alluring; Sir Percy Shorter, President of the British Medical Association, was once Muriel's sweetheart and he bears a grudge against Wicksteed for cutting him out; Lady Rumpers is a returning expatriate, concerned for the purity of her beautiful daughter Felicity; Canon Throbbing is anxious to abandon his celibate state, which he finds a strain to keep up.
+Meeting Felicity for the first time, Wicksteed is instantly consumed with lust for her, and attempts to arrange a tête-à-tête. Muriel finds her old feelings for Shorter rekindled and she too plots a rendezvous. A parcel arrives for Connie: it contains a pair of false breasts. Felicity makes a pass at Dennis and they go off together. Mr Shanks, the fitter from the false-breast manufacturer, arrives and mistaking Muriel for his client rhapsodises about and handles her substantial bust, until realising his mistake. Muriel, aroused to a predatory frenzy, pursues Shanks until interrupted by the arrival of Shorter, who misreading the situation injects Shanks with a powerful tranquilliser. Connie has put on her padded breasts, which make her feel suddenly attractive and confident to the point of brazenness. She mistakes Shorter for the fitter, and invites him to handle her bust. He is aroused and is discovered trouserless by Canon Throbbing, whom he attempts to tranquillise, pursuing him offstage with a hypodermic. Dennis and Felicity declare their intention to marry, but he is sent away by Wicksteed, who then attempts to seduce Felicity. Shorter catches him in the act and threatens to have him disciplined and barred from medical practice. Muriel joins in the denunciation and the uproar is increased by a suicide attempt by Wicksteed's patient Mr Purdue, who is trying to hang himself as Lady Rumpers enters.
+Act Two continues the action from the same point. Lady Rumpers removes Felicity, Muriel tells Wicksteed to leave the family home, Throbbing and Shorter argue about which of them is to marry Connie until she enters without her prominent false bust, at which Shorter renounces her. Muriel relents and allows Wicksteed to remain, provided he resumes his long-neglected conjugal duties. Shanks comes round from the tranquilliser administered by Shorter and denounces Muriel as a sex-maniac. Wicksteed tells her that it is now she who must leave the family home. Lady Rumpers arrives to remove Felicity, who has returned to find Dennis. It emerges that Felicity has just had sex with Dennis. She finds him repulsive, and has agreed to marry him only because she is already pregnant, wants an official father for her child, and has been led to believe that Dennis has a fatal illness that will soon leave her as a widow. Lady Rumpers is aghast and reveals that history is repeating itself: she was seduced when young and made a marriage of convenience to give Felicity a legal father. Shorter makes a casual comment that leads to the discovery that he was the seducer and is Felicity's father. Wicksteed, having the upper hand, forces Shorter to back down over his disciplinary threat. It emerges that Dennis's imagined fatal illness is real, and Felicity agrees to go ahead with the marriage. Shanks comes across Connie adjusting her padded breasts and they run off together. Throbbing is again left frustrated, and Wicksteed is left alone to reflect on the transience of human life and the importance of seizing sexual opportunities whenever possible: "He whose lust lasts, lasts longest". The stage goes dark; a spotlight plays on Wicksteed, who "dances …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Habeas Corpus (play)](https://en.wikipedia.org/wiki/Habeas_Corpus_%28play%29) (CC BY-SA).

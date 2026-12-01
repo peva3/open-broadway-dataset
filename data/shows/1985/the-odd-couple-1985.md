@@ -1,30 +1,397 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11547"
 title: "The Odd Couple"
 slug: "the-odd-couple-1985"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1985-06-11"
-closing_date: "1986-02-23"
-preview_date: null
-performances: 295
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1985-06-11"
+  closing: "1986-02-23"
+counts:
+  previews: null
+  performances: 295
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1985-06-11"
+      end: "1986-02-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mickey"
+      performer: "Annette Miller"
+      person_id: "5990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manolo Costazuela"
+      performer: "David Ardao"
+      person_id: "21500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvie"
+      performer: "Jenny O'Hara"
+      person_id: "54667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Renee"
+      performer: "Kathleen Doyle"
+      person_id: "62468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manolo Costazuela"
+      performer: "Lewis J Stadlen"
+      person_id: "67033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vera"
+      performer: "Marilyn Cooper"
+      person_id: "73822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vera"
+      performer: "Marilyn Pasekoff"
+      person_id: "73866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mickey"
+      performer: "Mary Louise Wilson"
+      person_id: "76021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olive Madison"
+      performer: "Rita Moreno"
+      person_id: "93511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florence Ungar"
+      performer: "Sally Struthers"
+      person_id: "97992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jesus Costazuela"
+      performer: "Tony Shalhoub"
+      person_id: "105966"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "direction"
+      role: "assistant director"
+      name: "Philip Cusack"
+      person_id: "89695"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "producer"
+      name: "Wayne M Rogers"
+      person_id: "109608"
+  crew:
+    - role: "production stage manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "stage manager"
+      name: "Steven Shaw"
+      person_id: "101708"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1985-06-09"
+  last_week: "1986-02-23"
+  weeks: 38
+  total_gross: 5556919
+  total_attendance: 215658
+  total_performances: 295
+  average_ticket: 25.77
+  average_capacity_pct: 60.1
+  best_week: "1985-10-13"
+  best_week_gross: 199759
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1985-06-09"
+      gross: 91056
+      attendance: 3768
+      capacity_pct: 39.88
+      performances: 0
+    - week: "1985-06-16"
+      gross: 142402
+      attendance: 5505
+      capacity_pct: 58.27
+      performances: 7
+    - week: "1985-06-23"
+      gross: 184435
+      attendance: 7105
+      capacity_pct: 75.2
+      performances: 8
+    - week: "1985-06-30"
+      gross: 168628
+      attendance: 6525
+      capacity_pct: 69.06
+      performances: 8
+    - week: "1985-07-07"
+      gross: 141575
+      attendance: 6386
+      capacity_pct: 67.59
+      performances: 8
+    - week: "1985-07-14"
+      gross: 163507
+      attendance: 7100
+      capacity_pct: 75.15
+      performances: 8
+    - week: "1985-07-21"
+      gross: 165166
+      attendance: 7165
+      capacity_pct: 75.84
+      performances: 8
+    - week: "1985-07-28"
+      gross: 164469
+      attendance: 6456
+      capacity_pct: 68.33
+      performances: 8
+    - week: "1985-08-04"
+      gross: 160674
+      attendance: 6541
+      capacity_pct: 69.23
+      performances: 8
+    - week: "1985-08-11"
+      gross: 167553
+      attendance: 6529
+      capacity_pct: 69.1
+      performances: 8
+    - week: "1985-08-18"
+      gross: 188292
+      attendance: 7272
+      capacity_pct: 76.97
+      performances: 8
+    - week: "1985-08-25"
+      gross: 149422
+      attendance: 5999
+      capacity_pct: 63.49
+      performances: 8
+    - week: "1985-09-01"
+      gross: 157782
+      attendance: 6587
+      capacity_pct: 69.72
+      performances: 8
+    - week: "1985-09-08"
+      gross: 102730
+      attendance: 4033
+      capacity_pct: 42.69
+      performances: 8
+    - week: "1985-09-15"
+      gross: 157974
+      attendance: 5796
+      capacity_pct: 61.35
+      performances: 8
+    - week: "1985-09-22"
+      gross: 147614
+      attendance: 5373
+      capacity_pct: 56.87
+      performances: 8
+    - week: "1985-09-29"
+      gross: 137665
+      attendance: 5167
+      capacity_pct: 54.69
+      performances: 8
+    - week: "1985-10-06"
+      gross: 162622
+      attendance: 5999
+      capacity_pct: 63.49
+      performances: 8
+    - week: "1985-10-13"
+      gross: 199759
+      attendance: 7466
+      capacity_pct: 79.02
+      performances: 8
+    - week: "1985-10-20"
+      gross: 197925
+      attendance: 7638
+      capacity_pct: 80.84
+      performances: 8
+    - week: "1985-10-27"
+      gross: 190225
+      attendance: 7124
+      capacity_pct: 75.4
+      performances: 8
+    - week: "1985-11-03"
+      gross: 169216
+      attendance: 6498
+      capacity_pct: 68.78
+      performances: 8
+    - week: "1985-11-10"
+      gross: 191651
+      attendance: 7284
+      capacity_pct: 77.1
+      performances: 8
+    - week: "1985-11-17"
+      gross: 177401
+      attendance: 6662
+      capacity_pct: 70.51
+      performances: 8
+    - week: "1985-11-24"
+      gross: 140695
+      attendance: 5162
+      capacity_pct: 54.64
+      performances: 8
+    - week: "1985-12-01"
+      gross: 183272
+      attendance: 6290
+      capacity_pct: 66.57
+      performances: 8
+    - week: "1985-12-08"
+      gross: 182215
+      attendance: 6413
+      capacity_pct: 67.88
+      performances: 8
+    - week: "1985-12-15"
+      gross: 145212
+      attendance: 5035
+      capacity_pct: 53.29
+      performances: 8
+    - week: "1985-12-22"
+      gross: 86357
+      attendance: 3236
+      capacity_pct: 34.25
+      performances: 8
+    - week: "1985-12-29"
+      gross: 170823
+      attendance: 6477
+      capacity_pct: 68.55
+      performances: 8
+    - week: "1986-01-05"
+      gross: 123632
+      attendance: 4677
+      capacity_pct: 49.5
+      performances: 8
+    - week: "1986-01-12"
+      gross: 104091
+      attendance: 3744
+      capacity_pct: 39.63
+      performances: 8
+    - week: "1986-01-19"
+      gross: 105425
+      attendance: 3823
+      capacity_pct: 40.46
+      performances: 8
+    - week: "1986-01-26"
+      gross: 77747
+      attendance: 2803
+      capacity_pct: 29.67
+      performances: 8
+    - week: "1986-02-02"
+      gross: 71974
+      attendance: 2735
+      capacity_pct: 28.95
+      performances: 8
+    - week: "1986-02-09"
+      gross: 60991
+      attendance: 2226
+      capacity_pct: 23.56
+      performances: 8
+    - week: "1986-02-16"
+      gross: 112280
+      attendance: 4316
+      capacity_pct: 45.68
+      performances: 8
+    - week: "1986-02-23"
+      gross: 112462
+      attendance: 6743
+      capacity_pct: 71.37
+      performances: 8
+wikipedia:
+  title: "The Odd Couple (play)"
+  url: "https://en.wikipedia.org/wiki/The_Odd_Couple_%28play%29"
+  pageid: 476200
+  match_score: 13
+  summary: "The Odd Couple is a play by Neil Simon. Following its premiere on Broadway in 1965, the characters were revived in a successful 1968 film and 1970s television series, as well as several other derivative works and spin-offs.  The plot concerns two mismatched roommates: the neat, uptight Felix Ungar and the slovenly, easygoing Oscar Madison.  Simon adapted the play in 1985 to feature a pair of female roommates (Florence Ungar and Olive Madison) in The Female Odd Couple.  An updated version of the 1965 show appeared in 2002 with the title Oscar and Felix: A New Look at the Odd Couple."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Odd Couple
 
 *Revival play · opened 11 June 1985 at the Broadhurst Theatre, New York*
+
+## Summary
+
+The Odd Couple is a play by Neil Simon. Following its premiere on Broadway in 1965, the characters were revived in a successful 1968 film and 1970s television series, as well as several other derivative works and spin-offs.  The plot concerns two mismatched roommates: the neat, uptight Felix Ungar and the slovenly, easygoing Oscar Madison.  Simon adapted the play in 1985 to feature a pair of female roommates (Florence Ungar and Olive Madison) in The Female Odd Couple.  An updated version of the 1965 show appeared in 2002 with the title Oscar and Felix: A New Look at the Odd Couple.
 
 ## Run
 
@@ -34,8 +401,14 @@ sources:
 | Previewed from | — |
 | Closed | 1986-02-23 |
 | Performances | 295 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,14 +416,25 @@ sources:
 | --- | --- |
 | Florence Ungar | Sally Struthers |
 | Jesus Costazuela | Tony Shalhoub |
-| Manolo Costazuela | David Ardao, Lewis J Stadlen |
-| Mickey | Annette Miller, Mary Louise Wilson |
+| Manolo Costazuela | David Ardao |
+| Manolo Costazuela | Lewis J Stadlen |
+| Mickey | Annette Miller |
+| Mickey | Mary Louise Wilson |
 | Olive Madison | Rita Moreno |
 | Renee | Kathleen Doyle |
 | Sylvie | Jenny O'Hara |
-| Vera | Marilyn Cooper, Marilyn Pasekoff |
+| Vera | Marilyn Cooper |
+| Vera | Marilyn Pasekoff |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -84,6 +468,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Martin Gold |
 | stage manager | Steven Shaw |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -94,17 +482,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 38 |
+| First report | 1985-06-09 |
+| Last report | 1986-02-23 |
+| Total gross | $5,556,919 |
+| Paid attendance | 215,658 |
+| Reported performances | 295 |
+| Average ticket | $25.77 |
+| Average capacity | 60.1% |
+| Best week | 1985-10-13 · $199,759 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Odd Couple (play)](https://en.wikipedia.org/wiki/The_Odd_Couple_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

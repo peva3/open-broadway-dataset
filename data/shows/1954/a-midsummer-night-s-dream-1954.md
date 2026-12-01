@@ -1,30 +1,510 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323488"
 title: "A Midsummer Night's Dream"
 slug: "a-midsummer-night-s-dream-1954"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1954-09-21"
-closing_date: "1954-10-17"
-preview_date: null
-performances: 29
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Metropolitan Opera House"
-  city: "New York"
-  id: "5829"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1954-09-21"
+  closing: "1954-10-17"
+counts:
+  previews: null
+  performances: 29
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Metropolitan Opera House"
+      city: "New York"
+      start: "1954-09-21"
+      end: "1954-10-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Hermia"
+      performer: "Ann Walford"
+      person_id: "5453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theseus"
+      performer: "Anthony Nicholls"
+      person_id: "6223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Barbara Leigh Hunt"
+      person_id: "8289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Betty Shale"
+      person_id: "10806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robin Starveling"
+      performer: "Daniel Thorndike"
+      person_id: "21078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "David Harding"
+      person_id: "21817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "David Hurst"
+      person_id: "21870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "David Reynolds"
+      person_id: "22199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Rose"
+      person_id: "22210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Stevens"
+      person_id: "22316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Quince"
+      performer: "Eliot Makeham"
+      person_id: "29376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Elisabeth Wade"
+      person_id: "29405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gillian Neason"
+      person_id: "40561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Henry Naughton"
+      person_id: "46298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ivan Baptie"
+      person_id: "49095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Jane Shore"
+      person_id: "52756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jeremy Geidt"
+      person_id: "54727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helena"
+      performer: "Joan Benham"
+      person_id: "55825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Joan King"
+      person_id: "55948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Joanne Nisbet"
+      person_id: "56140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fairy"
+      performer: "Jocelyn Britton"
+      person_id: "56164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Egeus"
+      performer: "John Dearth"
+      person_id: "57255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Josephine Spaull"
+      person_id: "60265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Juliet Ellice"
+      person_id: "61274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kenneth Melville"
+      person_id: "63406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Lana Kassinova"
+      person_id: "64547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Louise Carley"
+      person_id: "69380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hippolyta"
+      performer: "Margaret Courtenay"
+      person_id: "72350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Margaret Knoesen"
+      person_id: "72504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Mary Brookes"
+      person_id: "75628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Mary Fenwick"
+      person_id: "75761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Hayes"
+      person_id: "78757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snug"
+      performer: "Michael Redington"
+      person_id: "79102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Titania"
+      performer: "Moira Shearer"
+      person_id: "81476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Nadia de Lichtenberg"
+      person_id: "83299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Snout"
+      performer: "Norman Rossington"
+      person_id: "85486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Demetrius"
+      performer: "Patrick MacNee"
+      person_id: "87221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philostrate"
+      performer: "Peter Johnson"
+      person_id: "89255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Puck"
+      performer: "Philip Guard"
+      person_id: "89732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francis Flute"
+      performer: "Philip Locke"
+      person_id: "89776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Phyllis Harcourt"
+      person_id: "90050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oberon"
+      performer: "Robert Helpmann"
+      person_id: "94237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rosemary Moore"
+      person_id: "96295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian Boy"
+      performer: "Rudolfo Cornejo"
+      person_id: "96781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Sheila Wright"
+      person_id: "99661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick Bottom"
+      performer: "Stanley Holloway"
+      person_id: "100894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Suzanne Steele"
+      person_id: "102391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sven van Zyl"
+      person_id: "102426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Tania d'Avray"
+      person_id: "103050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lysander"
+      performer: "Terence Longdon"
+      person_id: "103421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Valerie Adams"
+      person_id: "106575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vivienne Hetzel"
+      person_id: "108244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "William Martin"
+      person_id: "111129"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger"
+      name: "Gordon Jacob"
+      person_id: "41297"
+    - department: "music"
+      role: "composer"
+      name: "William Penn"
+      person_id: "111303"
+    - department: "direction"
+      role: "director"
+      name: "Michael Benthall"
+      person_id: "78461"
+    - department: "direction"
+      role: "director (stage director)"
+      name: "Mick Orr"
+      person_id: "79471"
+    - department: "direction"
+      role: "choreographer"
+      name: "Robert Helpmann"
+      person_id: "94237"
+    - department: "design"
+      role: "costume designer"
+      name: "Robin Ironside"
+      person_id: "95142"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (original producer)"
+      name: "Old Vic"
+      person_id: "85704"
+  crew:
+    - role: "stage manager"
+      name: "David Turnbull"
+      person_id: "22365"
+    - role: "assistant stage manager"
+      name: "Michael Bell"
+      person_id: "78458"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "A Midsummer Night's Dream"
+  url: "https://en.wikipedia.org/wiki/A_Midsummer_Night%27s_Dream"
+  pageid: 43206
+  match_score: 4
+  summary: "A Midsummer Night's Dream is a comedy play written by William Shakespeare between the years 1594 to 1596. The play is set in Athens, and consists of several subplots that revolve around the marriage of Theseus and Hippolyta. One subplot involves a conflict among four Athenian lovers. Another follows a group of six amateur actors rehearsing the play which they are to perform before the wedding. Both groups find themselves in a forest inhabited by fairies who manipulate the humans. The fairies themselves are also in conflict, as the King and Queen of Fairies argue over an Indian changeling boy. A Midsummer Night's Dream is one of Shakespeare's most popular and widely performed plays."
+  plot: "A Midsummer Night's Dream consists of several interconnecting plots, connected by a celebration of the wedding of Duke Theseus of Athens and the Amazon queen Hippolyta.\nMost of the action occurs in the woodland realm of Fairyland, under the light of the moon."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # A Midsummer Night's Dream
 
 *Revival play · opened 21 September 1954 at the Metropolitan Opera House, New York*
+
+## Summary
+
+A Midsummer Night's Dream is a comedy play written by William Shakespeare between the years 1594 to 1596. The play is set in Athens, and consists of several subplots that revolve around the marriage of Theseus and Hippolyta. One subplot involves a conflict among four Athenian lovers. Another follows a group of six amateur actors rehearsing the play which they are to perform before the wedding. Both groups find themselves in a forest inhabited by fairies who manipulate the humans. The fairies themselves are also in conflict, as the King and Queen of Fairies argue over an Indian changeling boy. A Midsummer Night's Dream is one of Shakespeare's most popular and widely performed plays.
 
 ## Run
 
@@ -34,17 +514,54 @@ sources:
 | Previewed from | — |
 | Closed | 1954-10-17 |
 | Performances | 29 |
-| Theatre | Metropolitan Opera House |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Metropolitan Opera House, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Corps de Ballet | David Harding, David Hurst, David Reynolds, Henry Naughton, Jane Shore, Joan King, Joanne Nisbet, Josephine Spaull, Juliet Ellice, Lana Kassinova, Louise Carley, Margaret Knoesen, Mary Brookes, Mary Fenwick, Nadia de Lichtenberg, Phyllis Harcourt, Sheila Wright, Tania d'Avray, Valerie Adams, William Martin |
+| Corps de Ballet | Tania d'Avray |
+| Corps de Ballet | Valerie Adams |
+| Corps de Ballet | William Martin |
+| Corps de Ballet | David Harding |
+| Corps de Ballet | David Hurst |
+| Corps de Ballet | David Reynolds |
+| Corps de Ballet | Henry Naughton |
+| Corps de Ballet | Jane Shore |
+| Corps de Ballet | Joan King |
+| Corps de Ballet | Joanne Nisbet |
+| Corps de Ballet | Josephine Spaull |
+| Corps de Ballet | Juliet Ellice |
+| Corps de Ballet | Lana Kassinova |
+| Corps de Ballet | Louise Carley |
+| Corps de Ballet | Margaret Knoesen |
+| Corps de Ballet | Mary Brookes |
+| Corps de Ballet | Mary Fenwick |
+| Corps de Ballet | Nadia de Lichtenberg |
+| Corps de Ballet | Phyllis Harcourt |
+| Corps de Ballet | Sheila Wright |
 | Demetrius | Patrick MacNee |
 | Egeus | John Dearth |
-| Ensemble | Barbara Leigh Hunt, Betty Shale, David Rose, David Stevens, Gillian Neason, Ivan Baptie, Jeremy Geidt, Kenneth Melville, Michael Hayes, Rosemary Moore, Suzanne Steele, Sven van Zyl, Vivienne Hetzel |
+| Ensemble | Suzanne Steele |
+| Ensemble | Sven van Zyl |
+| Ensemble | Betty Shale |
+| Ensemble | Vivienne Hetzel |
+| Ensemble | David Rose |
+| Ensemble | David Stevens |
+| Ensemble | Gillian Neason |
+| Ensemble | Ivan Baptie |
+| Ensemble | Jeremy Geidt |
+| Ensemble | Kenneth Melville |
+| Ensemble | Michael Hayes |
+| Ensemble | Barbara Leigh Hunt |
+| Ensemble | Rosemary Moore |
 | Fairy | Jocelyn Britton |
 | Francis Flute | Philip Locke |
 | Helena | Joan Benham |
@@ -64,7 +581,11 @@ sources:
 | Titania | Moira Shearer |
 | Tom Snout | Norman Rossington |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -104,6 +625,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Michael Bell |
 | stage manager | David Turnbull |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -114,17 +639,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | William Shakespeare |
 | presenter | S Hurok |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A Midsummer Night's Dream consists of several interconnecting plots, connected by a celebration of the wedding of Duke Theseus of Athens and the Amazon queen Hippolyta.
+Most of the action occurs in the woodland realm of Fairyland, under the light of the moon.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Midsummer Night's Dream](https://en.wikipedia.org/wiki/A_Midsummer_Night%27s_Dream) (CC BY-SA).

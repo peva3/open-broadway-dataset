@@ -1,30 +1,230 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323099"
 title: "The Chinese Prime Minister"
 slug: "the-chinese-prime-minister-1964"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1964-01-02"
-closing_date: "1964-04-04"
-preview_date: null
-performances: 108
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1964-01-02"
+  closing: "1964-04-04"
+counts:
+  previews: null
+  performances: 108
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1964-01-02"
+      end: "1964-04-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Bent"
+      performer: "Alan Webb"
+      person_id: "1955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roxane"
+      performer: "Bibi Besch"
+      person_id: "10999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "She"
+      performer: "Brook Byron"
+      person_id: "13062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice"
+      performer: "Diane Kagan"
+      person_id: "23386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tarver"
+      performer: "Douglas Watson"
+      person_id: "25763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bent"
+      performer: "Guy Spaull"
+      person_id: "42378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Red Gus Risko"
+      performer: "James Olson"
+      person_id: "51996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roxane"
+      performer: "Joanna Pettet"
+      person_id: "56100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Gregory"
+      performer: "John Williams"
+      person_id: "58840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Red Gus Risko"
+      performer: "Joseph Maher"
+      person_id: "59807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "She"
+      performer: "Margaret Leighton"
+      person_id: "72521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oliver"
+      performer: "Peter Donat"
+      person_id: "89115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oliver"
+      performer: "Roy R Scheider"
+      person_id: "96610"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Ann McIntosh"
+      person_id: "5355"
+    - department: "direction"
+      role: "director"
+      name: "Joseph Anthony"
+      person_id: "59389"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "scenic designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+  producers:
+    - role: "assistant to the producer"
+      name: "Martha Wadsworth"
+      person_id: "75177"
+    - role: "producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "associate producer"
+      name: "Victor Samrock"
+      person_id: "107230"
+  crew:
+    - role: "production stage manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "stage manager"
+      name: "Julian Barry"
+      person_id: "61052"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Chinese Prime Minister"
+  url: "https://en.wikipedia.org/wiki/The_Chinese_Prime_Minister"
+  pageid: 59272669
+  match_score: 7
+  summary: "The Chinese Prime Minister is a 1974 American TV film. It was an episode of Hollywood Television Theatre on PBS.\nIt was based on a play by Enid Bagnold. This was presented on Broadway in 1965 with Edith Evans."
+  plot: "A 70 year old actress has retired from the stage but not life."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Chinese Prime Minister
 
 *Original play · opened 02 January 1964 at the Royale Theatre, New York*
+
+## Summary
+
+The Chinese Prime Minister is a 1974 American TV film. It was an episode of Hollywood Television Theatre on PBS.
+It was based on a play by Enid Bagnold. This was presented on Broadway in 1965 with Edith Evans.
 
 ## Run
 
@@ -34,23 +234,42 @@ sources:
 | Previewed from | — |
 | Closed | 1964-04-04 |
 | Performances | 108 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Alice | Diane Kagan |
-| Bent | Alan Webb, Guy Spaull |
-| Oliver | Peter Donat, Roy R Scheider |
-| Red Gus Risko | James Olson, Joseph Maher |
-| Roxane | Bibi Besch, Joanna Pettet |
-| She | Brook Byron, Margaret Leighton |
+| Bent | Alan Webb |
+| Bent | Guy Spaull |
+| Oliver | Peter Donat |
+| Oliver | Roy R Scheider |
+| Red Gus Risko | James Olson |
+| Red Gus Risko | Joseph Maher |
+| Roxane | Bibi Besch |
+| Roxane | Joanna Pettet |
+| She | Brook Byron |
+| She | Margaret Leighton |
 | Sir Gregory | John Williams |
 | Tarver | Douglas Watson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,6 +306,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Bill Ross |
 | stage manager | Julian Barry |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +318,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Enid Bagnold |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A 70 year old actress has retired from the stage but not life.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Chinese Prime Minister](https://en.wikipedia.org/wiki/The_Chinese_Prime_Minister) (CC BY-SA).

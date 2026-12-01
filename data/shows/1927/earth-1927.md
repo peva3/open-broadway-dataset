@@ -1,25 +1,198 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317551"
 title: "Earth"
 slug: "earth-1927"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1927-03-09"
-closing_date: null
-preview_date: null
-performances: 24
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "52nd Street Theatre"
-  city: "New York"
-  id: "7099"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-03-09"
+  closing: null
+counts:
+  previews: null
+  performances: 24
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "52nd Street Theatre"
+      city: "New York"
+      start: "1927-03-09"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Brother Elijah"
+      performer: "Daniel L Haynes"
+      person_id: "20976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dinah"
+      performer: "Dannie Morgan"
+      person_id: "21140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Naomi"
+      performer: "Elsie Winslow"
+      person_id: "30450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Suzanna"
+      performer: "Geraldine Evans"
+      person_id: "39979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moses"
+      performer: "H Webster Elkins"
+      person_id: "42748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "Harold Des Verney"
+      person_id: "43251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abner"
+      performer: "Hayes Pryor"
+      person_id: "44685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barnabas"
+      performer: "Hemsley Winfield"
+      person_id: "45871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deborah"
+      performer: "Inez Clough"
+      person_id: "48241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mathias"
+      performer: "Jerome N Addison"
+      person_id: "54830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary"
+      performer: "Marie Young"
+      person_id: "73770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ebenezer"
+      performer: "McKinley Reeves"
+      person_id: "77922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sera"
+      performer: "Ruth Carr"
+      person_id: "97090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senon"
+      performer: "William Townsend"
+      person_id: "111616"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Russell Wright"
+      person_id: "97013"
+  producers:
+    - role: "producer"
+      name: "New Playwrights Theatre"
+      person_id: "84485"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Earth
@@ -34,8 +207,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 24 |
-| Theatre | 52nd Street Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | 52nd Street Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +235,15 @@ sources:
 | Sera | Ruth Carr |
 | Suzanna | Geraldine Evans |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -64,11 +251,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Russell Wright |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | New Playwrights Theatre |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -76,19 +275,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Emjo Basshe |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

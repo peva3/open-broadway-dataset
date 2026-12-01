@@ -1,25 +1,233 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-312094"
 title: "Camille"
 slug: "camille-1932"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1932-11-01"
-closing_date: null
-preview_date: null
-performances: 15
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1932-11-01"
+  closing: null
+counts:
+  previews: null
+  performances: 15
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1932-11-01"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Bartlett Robinson"
+      person_id: "8629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Betty Upthegrove"
+      person_id: "10834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prudence"
+      performer: "Cora Witherspoon"
+      person_id: "19708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anais"
+      performer: "Edna James"
+      person_id: "27462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron De Varville"
+      performer: "Frederic Worlock"
+      person_id: "36845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harriett Ingersoll"
+      person_id: "43616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olympe"
+      performer: "Helen Freeman"
+      person_id: "45193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gustave"
+      performer: "Ian Van Wolfe"
+      person_id: "47966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nichette"
+      performer: "Leona Boytel"
+      person_id: "66295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gaston Rieux"
+      performer: "Lewis Martin"
+      person_id: "67040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lillian Bronson"
+      person_id: "67297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marguerite Gautier"
+      performer: "Lillian Gish"
+      person_id: "67383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nanine"
+      performer: "Mary Morris"
+      person_id: "76129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "M. Duval"
+      performer: "Moffat Johnston"
+      person_id: "81463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur"
+      performer: "Paul Stephenson"
+      person_id: "88024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Armand Duval"
+      performer: "Raymond Hackett"
+      person_id: "91715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Kendrick"
+      person_id: "92874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Saint Gaudens"
+      performer: "Robert Le Seuer"
+      person_id: "94399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William James"
+      person_id: "110947"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+  producers:
+    - role: "producer"
+      name: "Inc. Delos Chappell"
+      person_id: "22895"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Camille
@@ -34,8 +242,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 15 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,7 +259,12 @@ sources:
 | Armand Duval | Raymond Hackett |
 | Arthur | Paul Stephenson |
 | Baron De Varville | Frederic Worlock |
-| Ensemble | Bartlett Robinson, Betty Upthegrove, Harriett Ingersoll, Lillian Bronson, Richard Kendrick, William James |
+| Ensemble | Betty Upthegrove |
+| Ensemble | William James |
+| Ensemble | Harriett Ingersoll |
+| Ensemble | Lillian Bronson |
+| Ensemble | Bartlett Robinson |
+| Ensemble | Richard Kendrick |
 | Gaston Rieux | Lewis Martin |
 | Gustave | Ian Van Wolfe |
 | M. Duval | Moffat Johnston |
@@ -56,7 +275,15 @@ sources:
 | Prudence | Cora Witherspoon |
 | Saint Gaudens | Robert Le Seuer |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -64,11 +291,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Robert Edmond Jones |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Inc. Delos Chappell |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -76,19 +315,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Fils Alexandre Dumas |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

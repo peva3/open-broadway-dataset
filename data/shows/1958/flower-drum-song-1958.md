@@ -1,30 +1,485 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4575"
 title: "Flower Drum Song"
 slug: "flower-drum-song-1958"
+aliases:
+  - "Flowers and Drums (working title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1958-12-01"
-closing_date: "1960-05-07"
-preview_date: null
-performances: 600
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "St. James Theatre"
-  city: "New York"
-  id: "5077"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1958-12-01"
+  closing: "1960-05-07"
+counts:
+  previews: null
+  performances: 600
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "St. James Theatre (Broadway)"
+      city: "New York"
+      start: "1958-12-01"
+      end: "1960-05-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mei-Li in the ballet"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Night Club Singer"
+      performer: "Anita Ellis"
+      person_id: "5106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Chao"
+      performer: "Arabella Hong"
+      person_id: "6430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing ensemble"
+      performer: "Baayork Lee"
+      person_id: "8018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing ensemble"
+      performer: "Betty Kawamura"
+      person_id: "10671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mei-Li"
+      performer: "Cely Carrillo"
+      person_id: "15746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Lu Fong"
+      performer: "Chao Li"
+      person_id: "15816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Li"
+      performer: "Conrad Yama"
+      person_id: "19516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing ensemble"
+      performer: "\"ii\" David Lober"
+      person_id: "22001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing ensemble"
+      performer: "David Toguri"
+      person_id: "22351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing ensemble"
+      performer: "Denise Quan"
+      person_id: "22979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wang Ta"
+      performer: "Ed Kenney"
+      person_id: "26585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madam Fong"
+      performer: "Eileen NaKamura"
+      person_id: "28787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing ensemble"
+      performer: "Fumi Akimoto"
+      person_id: "37240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing ensemble"
+      performer: "George Li"
+      person_id: "39038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing ensemble"
+      performer: "George Minami"
+      person_id: "39136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing ensemble"
+      performer: "George Young"
+      person_id: "39635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Lung"
+      performer: "Harry Shaw Lowe"
+      person_id: "44392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing ensemble"
+      performer: "Helen Funai"
+      person_id: "45197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frankie Wing"
+      performer: "Jack Soo"
+      person_id: "50667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Linda Low in the ballet"
+      performer: "Jo Anne Miya"
+      person_id: "55749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Huan"
+      performer: "\"ii\" Jon Lee"
+      person_id: "59041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing ensemble"
+      performer: "Jose Ahumada"
+      person_id: "59296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madam Liang"
+      performer: "Juanita Hall"
+      person_id: "60620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wang Chi Yang"
+      performer: "Keye Luke"
+      person_id: "63738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sammy Fong"
+      performer: "Larry Blyden"
+      person_id: "64651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Linda Ribuca"
+      person_id: "67812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Luis Robert Hernandez"
+      person_id: "70141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing ensemble"
+      performer: "Mabel Wing"
+      person_id: "71132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing ensemble"
+      performer: "Marion Jim"
+      person_id: "74101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing ensemble"
+      performer: "Mary Huie"
+      person_id: "75889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing ensemble"
+      performer: "Maureen Tiongco"
+      person_id: "77093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mei-Li"
+      performer: "Miyoshi Umeki"
+      person_id: "81246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing ensemble"
+      performer: "Pat Griffith"
+      person_id: "86801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Linda Low"
+      performer: "Pat Suzuki"
+      person_id: "86872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wang San"
+      performer: "Patrick Adiarte"
+      person_id: "87140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing ensemble"
+      performer: "Paula Chin"
+      person_id: "88120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Cheng"
+      performer: "Peter Chan"
+      person_id: "89065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing ensemble"
+      performer: "Robert Lorca"
+      person_id: "94447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liu Ma"
+      performer: "Rose Quong"
+      person_id: "96214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing ensemble"
+      performer: "Shawnee Smith"
+      person_id: "99597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Susan Lynn Kikuchi"
+      person_id: "102136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing ensemble"
+      performer: "Vicki Racimo"
+      person_id: "107106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing ensemble"
+      performer: "Victor Duntiere"
+      person_id: "107151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing ensemble"
+      performer: "Wonci Lui"
+      person_id: "112090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Yvonne Ribuca"
+      person_id: "112439"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "dance music arranger"
+      name: "Luther Henderson Jr."
+      person_id: "70251"
+    - department: "music"
+      role: "lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "musical director"
+      name: "Salvatore Dell'Isola"
+      person_id: "98017"
+    - department: "direction"
+      role: "choreographer"
+      name: "Carol Haney"
+      person_id: "14733"
+    - department: "direction"
+      role: "director"
+      name: "Gene Kelly"
+      person_id: "37970"
+    - department: "design"
+      role: "costume designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "scenic designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "hair designer"
+      name: "Ronald De Mann"
+      person_id: "95742"
+  producers:
+    - role: "producer (in association with)"
+      name: "Joseph Fields"
+      person_id: "59590"
+    - role: "producer"
+      name: "Rodgers  Hammerstein"
+      person_id: "95297"
+  crew:
+    - role: "stage manager"
+      name: "Fred Hearn"
+      person_id: "36440"
+    - role: "general stage manager"
+      name: "James Hammerstein"
+      person_id: "51616"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Flower Drum Song"
+  url: "https://en.wikipedia.org/wiki/Flower_Drum_Song"
+  pageid: 455616
+  match_score: 9
+  summary: "Flower Drum Song was the eighth musical by the team of Rodgers and Hammerstein. It is based on the 1957 novel, The Flower Drum Song, by Chinese-American author C. Y. Lee. It premiered on Broadway in 1958 and was then performed in the West End and on tour. It was adapted for a 1961 musical film.\nAfter their extraordinary early successes, beginning with Oklahoma! in 1943, Richard Rodgers and Oscar Hammerstein II had written two musicals in the 1950s that did not do well and sought a new hit to revive their fortunes. Lee's novel focuses on a father, Wang Chi-yang, a wealthy refugee from China, who clings to traditional values in San Francisco's Chinatown. Rodgers and Hammerstein shifted the focus of the musical to his son, Wang Ta, who is torn between his Chinese roots and assimilation into American culture. The team hired Gene Kelly to make his debut as a stage director with the musical and scoured the country for a suitable Asian – or at least, plausibly Asian-looking – cast. The musical, more light-hearted than Lee's novel, was profitable on Broadway and was followed by a national tour.\nAfter the release of the 1961 film version, the musical was rarely produced, as it presented …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Flower Drum Song
 
 *Original musical · opened 01 December 1958 at the St. James Theatre (Broadway), New York*
+
+## Summary
+
+Flower Drum Song was the eighth musical by the team of Rodgers and Hammerstein. It is based on the 1957 novel, The Flower Drum Song, by Chinese-American author C. Y. Lee. It premiered on Broadway in 1958 and was then performed in the West End and on tour. It was adapted for a 1961 musical film.
+After their extraordinary early successes, beginning with Oklahoma! in 1943, Richard Rodgers and Oscar Hammerstein II had written two musicals in the 1950s that did not do well and sought a new hit to revive their fortunes. Lee's novel focuses on a father, Wang Chi-yang, a wealthy refugee from China, who clings to traditional values in San Francisco's Chinatown. Rodgers and Hammerstein shifted the focus of the musical to his son, Wang Ta, who is torn between his Chinese roots and assimilation into American culture. The team hired Gene Kelly to make his debut as a stage director with the musical and scoured the country for a suitable Asian – or at least, plausibly Asian-looking – cast. The musical, more light-hearted than Lee's novel, was profitable on Broadway and was followed by a national tour.
+After the release of the 1961 film version, the musical was rarely produced, as it presented …
 
 ## Run
 
@@ -34,15 +489,45 @@ sources:
 | Previewed from | — |
 | Closed | 1960-05-07 |
 | Performances | 600 |
-| Theatre | St. James Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | St. James Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Child | Linda Ribuca, Luis Robert Hernandez, Susan Lynn Kikuchi, Yvonne Ribuca |
-| Dancing ensemble | "ii" David Lober, Baayork Lee, Betty Kawamura, David Toguri, Denise Quan, Fumi Akimoto, George Li, George Minami, George Young, Helen Funai, Jose Ahumada, Mabel Wing, Marion Jim, Mary Huie, Maureen Tiongco, Pat Griffith, Paula Chin, Robert Lorca, Shawnee Smith, Vicki Racimo, Victor Duntiere, Wonci Lui |
+| Child | Susan Lynn Kikuchi |
+| Child | Yvonne Ribuca |
+| Child | Linda Ribuca |
+| Child | Luis Robert Hernandez |
+| Dancing ensemble | Betty Kawamura |
+| Dancing ensemble | Vicki Racimo |
+| Dancing ensemble | Victor Duntiere |
+| Dancing ensemble | Wonci Lui |
+| Dancing ensemble | "ii" David Lober |
+| Dancing ensemble | David Toguri |
+| Dancing ensemble | Denise Quan |
+| Dancing ensemble | Fumi Akimoto |
+| Dancing ensemble | George Li |
+| Dancing ensemble | George Minami |
+| Dancing ensemble | George Young |
+| Dancing ensemble | Helen Funai |
+| Dancing ensemble | Jose Ahumada |
+| Dancing ensemble | Mabel Wing |
+| Dancing ensemble | Marion Jim |
+| Dancing ensemble | Mary Huie |
+| Dancing ensemble | Maureen Tiongco |
+| Dancing ensemble | Baayork Lee |
+| Dancing ensemble | Pat Griffith |
+| Dancing ensemble | Paula Chin |
+| Dancing ensemble | Robert Lorca |
+| Dancing ensemble | Shawnee Smith |
 | Dr. Li | Conrad Yama |
 | Dr. Lu Fong | Chao Li |
 | Frankie Wing | Jack Soo |
@@ -52,7 +537,8 @@ sources:
 | Liu Ma | Rose Quong |
 | Madam Fong | Eileen NaKamura |
 | Madam Liang | Juanita Hall |
-| Mei-Li | Cely Carrillo, Miyoshi Umeki |
+| Mei-Li | Cely Carrillo |
+| Mei-Li | Miyoshi Umeki |
 | Mei-Li in the ballet | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Mr. Huan | "ii" Jon Lee |
 | Mr. Lung | Harry Shaw Lowe |
@@ -63,7 +549,11 @@ sources:
 | Wang San | Patrick Adiarte |
 | Wang Ta | Ed Kenney |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -110,6 +600,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general stage manager | James Hammerstein |
 | stage manager | Fred Hearn |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -126,17 +620,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on novel) | C Y Lee |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Flower Drum Song](https://en.wikipedia.org/wiki/Flower_Drum_Song) (CC BY-SA).

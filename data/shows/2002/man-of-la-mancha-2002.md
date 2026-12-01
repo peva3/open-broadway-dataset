@@ -1,30 +1,645 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5864"
 title: "Man of La Mancha"
 slug: "man-of-la-mancha-2002"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "2002-12-05"
-closing_date: "2003-08-31"
-preview_date: null
-performances: 304
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2002-12-05"
+  closing: "2003-08-31"
+counts:
+  previews: null
+  performances: 304
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "2002-12-05"
+      end: "2003-08-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Prisoner"
+      performer: "Allyson Tucker"
+      person_id: "3907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quito"
+      performer: "Andy Blankenbuehler"
+      person_id: "4859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anselmo"
+      performer: "Bradley Dean"
+      person_id: "12611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Quixote (Cervantes)"
+      performer: "Brian Stokes Mitchell"
+      person_id: "12956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carlos Lopez"
+      person_id: "14517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paco"
+      performer: "Dennis Stowe"
+      person_id: "23085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Innkeeper"
+      performer: "Don Mayo"
+      person_id: "24034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sancho Panza"
+      performer: "Ernie Sabella"
+      person_id: "31652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain of the Inquisition"
+      performer: "Frederick B Owens"
+      person_id: "36860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pedro"
+      performer: "Gregory Mitchell"
+      person_id: "41993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jamie Karen"
+      person_id: "52349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Barber"
+      performer: "Jamie Torcellini"
+      person_id: "52365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "Jimmy Smagula"
+      person_id: "55706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "John Herrera"
+      person_id: "57712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fermina"
+      performer: "Lorin Latarro"
+      person_id: "68668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Padre"
+      performer: "Mark Jacoby"
+      person_id: "74675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aldonza (Dulcinea)"
+      performer: "Mary Elizabeth Mastrantonio"
+      person_id: "75727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria"
+      performer: "Michelle Marie Rios"
+      person_id: "79431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Housekeeper"
+      performer: "Michelle Rios"
+      person_id: "79448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria"
+      performer: "Michelle Ríos"
+      person_id: "79449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antonia"
+      performer: "Natascia Diaz"
+      person_id: "83873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Housekeeper"
+      performer: "Olga Merediz"
+      person_id: "85775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Richard Montoya"
+      person_id: "92989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Carrasco"
+      performer: "Stephen Bogardus"
+      person_id: "101205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juan"
+      performer: "Thom Sesma"
+      person_id: "104314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tenorio"
+      performer: "Timothy J Alex"
+      person_id: "105069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jose"
+      performer: "Wilson Mendieta"
+      person_id: "111889"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "dance music arranger"
+      name: "Brian Besterman"
+      person_id: "12804"
+    - department: "music"
+      role: "associate conductor"
+      name: "Cherie Rosen"
+      person_id: "17477"
+    - department: "music"
+      role: "dance music"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "conductor"
+      name: "Robert Billig"
+      person_id: "93771"
+    - department: "direction"
+      role: "director"
+      name: "Jonathan Kent"
+      person_id: "59155"
+    - department: "direction"
+      role: "assistant director"
+      name: "Jules Ochoa"
+      person_id: "60880"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Lloyd Culbreath"
+      person_id: "68225"
+    - department: "direction"
+      role: "choreographer"
+      name: "Luis Perez"
+      person_id: "70137"
+    - department: "direction"
+      role: "associate director"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Brian Webb"
+      person_id: "12969"
+    - department: "design"
+      role: "make-up designer"
+      name: "Christie Kelly"
+      person_id: "17849"
+    - department: "design"
+      role: "projection designer"
+      name: "Elaine J McCarthy"
+      person_id: "28888"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Mary Nemecek Peterson"
+      person_id: "76142"
+    - department: "design"
+      role: "costume designer"
+      name: "Paul Brown"
+      person_id: "87481"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Ryan Powers"
+      person_id: "97555"
+    - department: "design"
+      role: "sound designer"
+      name: "Tony Meola"
+      person_id: "105935"
+  producers:
+    - role: "producer (in association with)"
+      name: "Allen Spivak"
+      person_id: "3817"
+    - role: "producer (in association with)"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "executive producer"
+      name: "Nancy Nagel Gibbs"
+      person_id: "83548"
+    - role: "producer"
+      name: "USA OSTAR Theatricals"
+      person_id: "106380"
+  crew:
+    - role: "stage manager"
+      name: "Bernita Robinson"
+      person_id: "9805"
+    - role: "production stage manager"
+      name: "Mahlon Kruse"
+      person_id: "71668"
+    - role: "production manager"
+      name: "O'Donovan  Bradford"
+      person_id: "85592"
+  orchestra:
+    - instrument: "oboe"
+      performer: "Blair Tindall"
+      person_id: "11699"
+      chair: null
+    - instrument: "bassoon"
+      performer: "Braden Toan"
+      person_id: "12593"
+      chair: null
+    - instrument: "trombone"
+      performer: "Dale Kirkland"
+      person_id: "20526"
+      chair: null
+    - instrument: "percussion"
+      performer: "David Yee"
+      person_id: "22441"
+      chair: null
+    - instrument: "bass trombone"
+      performer: "Douglas Purviance"
+      person_id: "25732"
+      chair: null
+    - instrument: "trumpet"
+      performer: "John Dent"
+      person_id: "57263"
+      chair: null
+    - instrument: "flute"
+      performer: "Kathleen Nester"
+      person_id: "62537"
+      chair: null
+    - instrument: "clarinet"
+      performer: "Lino Gomez"
+      person_id: "67887"
+      chair: null
+    - instrument: "french horn"
+      performer: "Patrick Milando"
+      person_id: "87235"
+      chair: null
+    - instrument: "bass"
+      performer: "Randall Landau"
+      person_id: "91298"
+      chair: null
+    - instrument: "drums"
+      performer: "Steve Bartosik"
+      person_id: "101478"
+      chair: null
+    - instrument: "lead trumpet"
+      performer: "Wayne duMaine"
+      person_id: "109633"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2002-11-24"
+  last_week: "2003-08-31"
+  weeks: 41
+  total_gross: 22483426
+  total_attendance: 343317
+  total_performances: 304
+  average_ticket: 65.49
+  average_capacity_pct: 75.4
+  best_week: "2002-12-29"
+  best_week_gross: 976855
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2002-11-24"
+      gross: 340523
+      attendance: 5092
+      capacity_pct: 89.52
+      performances: 0
+    - week: "2002-12-01"
+      gross: 740193
+      attendance: 9716
+      capacity_pct: 85.41
+      performances: 0
+    - week: "2002-12-08"
+      gross: 610015
+      attendance: 8394
+      capacity_pct: 73.79
+      performances: 4
+    - week: "2002-12-15"
+      gross: 713207
+      attendance: 9663
+      capacity_pct: 84.94
+      performances: 8
+    - week: "2002-12-22"
+      gross: 705627
+      attendance: 9789
+      capacity_pct: 86.05
+      performances: 8
+    - week: "2002-12-29"
+      gross: 976855
+      attendance: 11954
+      capacity_pct: 93.41
+      performances: 9
+    - week: "2003-01-05"
+      gross: 663414
+      attendance: 9044
+      capacity_pct: 90.86
+      performances: 7
+    - week: "2003-01-12"
+      gross: 668113
+      attendance: 9593
+      capacity_pct: 84.33
+      performances: 8
+    - week: "2003-01-19"
+      gross: 621521
+      attendance: 8184
+      capacity_pct: 71.94
+      performances: 8
+    - week: "2003-01-26"
+      gross: 546803
+      attendance: 7265
+      capacity_pct: 63.86
+      performances: 8
+    - week: "2003-02-02"
+      gross: 514199
+      attendance: 6956
+      capacity_pct: 61.15
+      performances: 8
+    - week: "2003-02-09"
+      gross: 533623
+      attendance: 7954
+      capacity_pct: 69.92
+      performances: 8
+    - week: "2003-02-16"
+      gross: 585317
+      attendance: 8014
+      capacity_pct: 70.45
+      performances: 8
+    - week: "2003-02-23"
+      gross: 479390
+      attendance: 6652
+      capacity_pct: 58.47
+      performances: 8
+    - week: "2003-03-02"
+      gross: 449849
+      attendance: 6662
+      capacity_pct: 58.56
+      performances: 8
+    - week: "2003-03-09"
+      gross: 186097
+      attendance: 3316
+      capacity_pct: 58.3
+      performances: 4
+    - week: "2003-03-16"
+      gross: 492227
+      attendance: 7440
+      capacity_pct: 65.4
+      performances: 8
+    - week: "2003-03-23"
+      gross: 494148
+      attendance: 7533
+      capacity_pct: 66.22
+      performances: 8
+    - week: "2003-03-30"
+      gross: 428068
+      attendance: 6268
+      capacity_pct: 55.1
+      performances: 8
+    - week: "2003-04-06"
+      gross: 363110
+      attendance: 5106
+      capacity_pct: 44.88
+      performances: 8
+    - week: "2003-04-13"
+      gross: 475122
+      attendance: 7064
+      capacity_pct: 62.1
+      performances: 8
+    - week: "2003-04-20"
+      gross: 496401
+      attendance: 8001
+      capacity_pct: 70.33
+      performances: 8
+    - week: "2003-04-27"
+      gross: 602580
+      attendance: 9925
+      capacity_pct: 87.25
+      performances: 8
+    - week: "2003-05-04"
+      gross: 493693
+      attendance: 7542
+      capacity_pct: 66.3
+      performances: 8
+    - week: "2003-05-11"
+      gross: 527335
+      attendance: 8403
+      capacity_pct: 73.87
+      performances: 8
+    - week: "2003-05-18"
+      gross: 573371
+      attendance: 9185
+      capacity_pct: 80.74
+      performances: 8
+    - week: "2003-05-25"
+      gross: 584437
+      attendance: 9054
+      capacity_pct: 79.59
+      performances: 8
+    - week: "2003-06-01"
+      gross: 481070
+      attendance: 8028
+      capacity_pct: 70.57
+      performances: 8
+    - week: "2003-06-08"
+      gross: 498613
+      attendance: 8283
+      capacity_pct: 72.81
+      performances: 8
+    - week: "2003-06-15"
+      gross: 552104
+      attendance: 9122
+      capacity_pct: 80.19
+      performances: 8
+    - week: "2003-06-22"
+      gross: 594108
+      attendance: 9576
+      capacity_pct: 84.18
+      performances: 8
+    - week: "2003-06-29"
+      gross: 564743
+      attendance: 9365
+      capacity_pct: 82.32
+      performances: 8
+    - week: "2003-07-06"
+      gross: 472092
+      attendance: 9851
+      capacity_pct: 86.59
+      performances: 8
+    - week: "2003-07-13"
+      gross: 457496
+      attendance: 7487
+      capacity_pct: 65.81
+      performances: 8
+    - week: "2003-07-20"
+      gross: 513599
+      attendance: 8938
+      capacity_pct: 78.57
+      performances: 8
+    - week: "2003-07-27"
+      gross: 501937
+      attendance: 9000
+      capacity_pct: 79.11
+      performances: 8
+    - week: "2003-08-03"
+      gross: 506419
+      attendance: 8978
+      capacity_pct: 78.92
+      performances: 8
+    - week: "2003-08-10"
+      gross: 580719
+      attendance: 10133
+      capacity_pct: 89.07
+      performances: 8
+    - week: "2003-08-17"
+      gross: 501992
+      attendance: 8462
+      capacity_pct: 85.01
+      performances: 7
+    - week: "2003-08-24"
+      gross: 629914
+      attendance: 10169
+      capacity_pct: 89.39
+      performances: 8
+    - week: "2003-08-31"
+      gross: 763382
+      attendance: 12156
+      capacity_pct: 94.98
+      performances: 9
+wikipedia:
+  title: "Man of La Mancha"
+  url: "https://en.wikipedia.org/wiki/Man_of_La_Mancha"
+  pageid: 177860
+  match_score: 7
+  summary: "Man of La Mancha is a 1965 musical with a book by Dale Wasserman, music by Mitch Leigh, and lyrics by Joe Darion. It is adapted from Wasserman's non-musical 1959 teleplay I, Don Quixote, which was in turn inspired by Miguel de Cervantes and his 17th-century novel Don Quixote. It tells the story of the \"mad\" knight Don Quixote as a play within a play, performed by Cervantes and his fellow prisoners as he awaits a hearing with the Spanish Inquisition. \nThe work is not and does not pretend to be a faithful rendition of either Cervantes's life or Don Quixote. Wasserman complained repeatedly about people taking the work as a musical version of Don Quixote.\nThe original 1965 Broadway production ran for 2,328 performances and won five Tony Awards, including Best Musical. It has been revived four times on Broadway, becoming one of the most enduring works of musical theatre.\n\"The Impossible Dream\", the principal song in the show, became a standard. The musical has played in many other countries around the world, with productions in Croatian, Dutch, French (translation by Jacques Brel), German, Hebrew, Irish, Estonian, Japanese, Korean, Bengali, Gujarati, Uzbek, Bulgarian, Hungarian, …"
+  plot: "In the late sixteenth century, failed author-soldier-actor and tax collector Miguel de Cervantes has been thrown into a dungeon by the Spanish Inquisition, along with his manservant. They have been charged with foreclosing on a monastery. Their fellow prisoners attack them, eager to steal the contents of the large trunk Cervantes has brought with him. However, a sympathetic criminal known as \"the Governor\" suggests setting up a mock trial instead. Only if Cervantes is found guilty will he have to hand over his possessions. A cynical prisoner, known as \"the Duke,\" charges Cervantes with being an idealist and a bad poet. Cervantes pleads guilty, but then asks if he may offer a defense, in the form of a play, acted out by him and all the prisoners. The \"Governor\" agrees.\nCervantes takes out a makeup kit and costume from his trunk, and transforms himself into Alonso Quijano, an old gentleman who has read so many books of chivalry and thought so much about injustice that he has lost his mind and set out as a knight-errant. Quijano renames himself Don Quixote de La Mancha, and goes off to find adventures with his \"squire\", Sancho Panza. (\"Man of La Mancha (I, Don Quixote)\")\nDon Quixote warns Sancho that they are always in danger of being attacked by Quixote's mortal enemy, an evil magician known as the Enchanter. Suddenly he spots a windmill, mistakes it for a four-armed giant, attacks it, and receives a beating from the encounter. Quixote decides that he lost the battle because he was never properly knighted. He then mistakes a rundown inn for a castle and orders Sancho to announce their arrival by blowing his bugle.\nCervantes talks some prisoners into assuming the roles of the inn's serving wench and part-time prostitute Aldonza, and a group of muleteers who are propositioning her. Aldonza fends them off sarcastically (\"It's All The Same\"), but eventually deigns to accept their leader, Pedro, who pays in advance.\nDon Quixote enters with Sancho, asking for the lord of the castle. The Innkeeper (played by The Governor) humors Don Quixote as best he can. Quixote sees Aldonza and declares that she is his lady, Dulcinea, to whom he has sworn eternal loyalty (\"Dulcinea\"). Aldonza, used to rough treatment, is first flabbergasted and then annoyed at Quixote's kindness, and is further aggravated when the Muleteers turn Quixote's tender ballad into a mocking serenade.\nMeanwhile, Antonia, Don Quixote's niece, has gone with Quixote's housekeeper to seek advice from the local priest, who realizes that the two women are more concerned with the embarrassment Quixote's madness may bring them than with his actual welfare (\"I'm Only Thinking of Him\").\nCervantes chooses \"the Duke\" to play Dr. Sanson Carrasco, Antonia's fiancé, a man just as cynical and self-centered as the prisoner who is playing him. Carrasco is upset at the idea of marrying into the family of a madman, but the priest convinces Carrasco that it would be a worthy challenge to use his abilities to cure his prospective uncle-in-law. Carrasco and the priest set out to bring Don Quixote back home (\"I'm Only Thinking of Him [Reprise]\").\nBack at the inn, Sancho delivers a missive from Don Quixote to Aldonza courting her favor and asking for a token of her esteem. Aldonza provides the requested token: an old dishrag. She asks Sancho why he follows Quixote, but he can come up with no explanation other than \"I Really Like Him\". Alone, Aldonza ponders Quixote's behavior and her inability to laugh at him (\"What Do You Want of Me?\"). In the courtyard, the muleteers once again taunt Aldonza with a suggestive song (\"Little Bird, Little Bird\"). Pedro makes arrangements with her for an assignation later.\nThe priest and Dr. Carrasco arrive, but cannot reason with Don Quixote. Quixote becomes distracted by a barber who passes by the inn, wearing his shaving basin on his head to ward off the sun's heat (\"The Barber's Song\"). Quixote threatens the barber with a sword and snatches the basin, declaring …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Man of La Mancha
 
 *Revival musical · opened 05 December 2002 at the Martin Beck Theatre, New York*
+
+## Summary
+
+Man of La Mancha is a 1965 musical with a book by Dale Wasserman, music by Mitch Leigh, and lyrics by Joe Darion. It is adapted from Wasserman's non-musical 1959 teleplay I, Don Quixote, which was in turn inspired by Miguel de Cervantes and his 17th-century novel Don Quixote. It tells the story of the "mad" knight Don Quixote as a play within a play, performed by Cervantes and his fellow prisoners as he awaits a hearing with the Spanish Inquisition. 
+The work is not and does not pretend to be a faithful rendition of either Cervantes's life or Don Quixote. Wasserman complained repeatedly about people taking the work as a musical version of Don Quixote.
+The original 1965 Broadway production ran for 2,328 performances and won five Tony Awards, including Best Musical. It has been revived four times on Broadway, becoming one of the most enduring works of musical theatre.
+"The Impossible Dream", the principal song in the show, became a standard. The musical has played in many other countries around the world, with productions in Croatian, Dutch, French (translation by Jacques Brel), German, Hebrew, Irish, Estonian, Japanese, Korean, Bengali, Gujarati, Uzbek, Bulgarian, Hungarian, …
 
 ## Run
 
@@ -34,8 +649,14 @@ sources:
 | Previewed from | — |
 | Closed | 2003-08-31 |
 | Performances | 304 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,23 +669,32 @@ sources:
 | Don Quixote (Cervantes) | Brian Stokes Mitchell |
 | Dr. Carrasco | Stephen Bogardus |
 | Fermina | Lorin Latarro |
-| Guard | Jimmy Smagula, John Herrera |
+| Guard | Jimmy Smagula |
+| Guard | John Herrera |
 | Jose | Wilson Mendieta |
 | Juan | Thom Sesma |
-| Maria | Michelle Marie Rios, Michelle Ríos |
+| Maria | Michelle Marie Rios |
+| Maria | Michelle Ríos |
 | Paco | Dennis Stowe |
 | Pedro | Gregory Mitchell |
-| Performer | Carlos Lopez, Jamie Karen, Richard Montoya |
+| Performer | Carlos Lopez |
+| Performer | Jamie Karen |
+| Performer | Richard Montoya |
 | Prisoner | Allyson Tucker |
 | Quito | Andy Blankenbuehler |
 | Sancho Panza | Ernie Sabella |
 | Tenorio | Timothy J Alex |
 | The Barber | Jamie Torcellini |
-| The Housekeeper | Michelle Rios, Olga Merediz |
+| The Housekeeper | Michelle Rios |
+| The Housekeeper | Olga Merediz |
 | The Innkeeper | Don Mayo |
 | The Padre | Mark Jacoby |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -152,16 +782,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (suggested by life and works) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 41 |
+| First report | 2002-11-24 |
+| Last report | 2003-08-31 |
+| Total gross | $22,483,426 |
+| Paid attendance | 343,317 |
+| Reported performances | 304 |
+| Average ticket | $65.49 |
+| Average capacity | 75.4% |
+| Best week | 2002-12-29 · $976,855 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In the late sixteenth century, failed author-soldier-actor and tax collector Miguel de Cervantes has been thrown into a dungeon by the Spanish Inquisition, along with his manservant. They have been charged with foreclosing on a monastery. Their fellow prisoners attack them, eager to steal the contents of the large trunk Cervantes has brought with him. However, a sympathetic criminal known as "the Governor" suggests setting up a mock trial instead. Only if Cervantes is found guilty will he have to hand over his possessions. A cynical prisoner, known as "the Duke," charges Cervantes with being an idealist and a bad poet. Cervantes pleads guilty, but then asks if he may offer a defense, in the form of a play, acted out by him and all the prisoners. The "Governor" agrees.
+Cervantes takes out a makeup kit and costume from his trunk, and transforms himself into Alonso Quijano, an old gentleman who has read so many books of chivalry and thought so much about injustice that he has lost his mind and set out as a knight-errant. Quijano renames himself Don Quixote de La Mancha, and goes off to find adventures with his "squire", Sancho Panza. ("Man of La Mancha (I, Don Quixote)")
+Don Quixote warns Sancho that they are always in danger of being attacked by Quixote's mortal enemy, an evil magician known as the Enchanter. Suddenly he spots a windmill, mistakes it for a four-armed giant, attacks it, and receives a beating from the encounter. Quixote decides that he lost the battle because he was never properly knighted. He then mistakes a rundown inn for a castle and orders Sancho to announce their arrival by blowing his bugle.
+Cervantes talks some prisoners into assuming the roles of the inn's serving wench and part-time prostitute Aldonza, and a group of muleteers who are propositioning her. Aldonza fends them off sarcastically ("It's All The Same"), but eventually deigns to accept their leader, Pedro, who pays in advance.
+Don Quixote enters with Sancho, asking for the lord of the castle. The Innkeeper (played by The Governor) humors Don Quixote as best he can. Quixote sees Aldonza and declares that she is his lady, Dulcinea, to whom he has sworn eternal loyalty ("Dulcinea"). Aldonza, used to rough treatment, is first flabbergasted and then annoyed at Quixote's kindness, and is further aggravated when the Muleteers turn Quixote's tender ballad into a mocking serenade.
+Meanwhile, Antonia, Don Quixote's niece, has gone with Quixote's housekeeper to seek advice from the local priest, who realizes that the two women are more concerned with the embarrassment Quixote's madness may bring them than with his actual welfare ("I'm Only Thinking of Him").
+Cervantes chooses "the Duke" to play Dr. Sanson Carrasco, Antonia's fiancé, a man just as cynical and self-centered as the prisoner who is playing him. Carrasco is upset at the idea of marrying into the family of a madman, but the priest convinces Carrasco that it would be a worthy challenge to use his abilities to cure his prospective uncle-in-law. Carrasco and the priest set out to bring Don Quixote back home ("I'm Only Thinking of Him [Reprise]").
+Back at the inn, Sancho delivers a missive from Don Quixote to Aldonza courting her favor and asking for a token of her esteem. Aldonza provides the requested token: an old dishrag. She asks Sancho why he follows Quixote, but he can come up with no explanation other than "I Really Like Him". Alone, Aldonza ponders Quixote's behavior and her inability to laugh at him ("What Do You Want of Me?"). In the courtyard, the muleteers once again taunt Aldonza with a suggestive song ("Little Bird, Little Bird"). Pedro makes arrangements with her for an assignation later.
+The priest and Dr. Carrasco arrive, but cannot reason with Don Quixote. Quixote becomes distracted by a barber who passes by the inn, wearing his shaving basin on his head to ward off the sun's heat ("The Barber's Song"). Quixote threatens the barber with a sword and snatches the basin, declaring …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Man of La Mancha](https://en.wikipedia.org/wiki/Man_of_La_Mancha) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

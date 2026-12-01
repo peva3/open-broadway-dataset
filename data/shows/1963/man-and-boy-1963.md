@@ -1,30 +1,190 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321465"
 title: "Man and Boy"
 slug: "man-and-boy-1963"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1963-11-12"
-closing_date: "1963-12-28"
-preview_date: null
-performances: 54
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1963-11-12"
+  closing: "1963-12-28"
+counts:
+  previews: null
+  performances: 54
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "1963-11-12"
+      end: "1963-12-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mark L. Harris"
+      performer: "Austin Willis"
+      person_id: "7808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Basil Anthony"
+      performer: "Barry Justice"
+      person_id: "8547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess Antonescu"
+      performer: "Beverlee McKinsey"
+      person_id: "10912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gregor Antonescu"
+      performer: "Charles Boyer"
+      person_id: "15998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Beeston"
+      performer: "Eugene Stuckmann"
+      person_id: "32454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sven Johnson"
+      performer: "Geoffrey Keen"
+      person_id: "38204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess Antonescu"
+      performer: "Jane Downs"
+      person_id: "52541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Basil Anthony"
+      performer: "John Milligan"
+      person_id: "58167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carol Penn"
+      performer: "Louise Sorel"
+      person_id: "69626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Beeston"
+      performer: "William Smithers"
+      person_id: "111514"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Michael Benthall"
+      person_id: "78461"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+  producers:
+    - role: "producer (in association with)"
+      name: "Gabriel Katzka"
+      person_id: "37440"
+    - role: "producer"
+      name: "Ltd. H.m. Tennent"
+      person_id: "42811"
+  crew:
+    - role: "production stage manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Man and Boy (play)"
+  url: "https://en.wikipedia.org/wiki/Man_and_Boy_%28play%29"
+  pageid: 1754117
+  match_score: 13
+  summary: "Man and Boy is a play by Terence Rattigan. It was first performed at The Queen's Theatre, London, and Brooks Atkinson Theatre, New York, in 1963, with Charles Boyer starring as Gregor Antonescu. It had a Broadway revival in 2011 with Frank Langella and Adam Driver."
+  plot: "The play is a study of a ruthless, sociopathic businessman: his inability to love and the impact of this on others (notably, his son and his wife). The central character Gregor Antonescu was based on the lives of Ivar Kreuger, the Swedish Match King, and Samuel Insull the Anglo-American investor."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Man and Boy
 
 *Original play · opened 12 November 1963 at the Brooks Atkinson Theatre, New York*
+
+## Summary
+
+Man and Boy is a play by Terence Rattigan. It was first performed at The Queen's Theatre, London, and Brooks Atkinson Theatre, New York, in 1963, with Charles Boyer starring as Gregor Antonescu. It had a Broadway revival in 2011 with Frank Langella and Adam Driver.
 
 ## Run
 
@@ -34,22 +194,39 @@ sources:
 | Previewed from | — |
 | Closed | 1963-12-28 |
 | Performances | 54 |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Basil Anthony | Barry Justice, John Milligan |
+| Basil Anthony | John Milligan |
+| Basil Anthony | Barry Justice |
 | Carol Penn | Louise Sorel |
-| Countess Antonescu | Beverlee McKinsey, Jane Downs |
-| David Beeston | Eugene Stuckmann, William Smithers |
+| Countess Antonescu | Beverlee McKinsey |
+| Countess Antonescu | Jane Downs |
+| David Beeston | William Smithers |
+| David Beeston | Eugene Stuckmann |
 | Gregor Antonescu | Charles Boyer |
 | Mark L. Harris | Austin Willis |
 | Sven Johnson | Geoffrey Keen |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,23 +256,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Herman Shapiro |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Terence Rattigan |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is a study of a ruthless, sociopathic businessman: his inability to love and the impact of this on others (notably, his son and his wife). The central character Gregor Antonescu was based on the lives of Ivar Kreuger, the Swedish Match King, and Samuel Insull the Anglo-American investor.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Man and Boy (play)](https://en.wikipedia.org/wiki/Man_and_Boy_%28play%29) (CC BY-SA).

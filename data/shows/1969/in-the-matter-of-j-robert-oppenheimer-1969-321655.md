@@ -1,25 +1,244 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321655"
 title: "In the Matter of J. Robert Oppenheimer"
 slug: "in-the-matter-of-j-robert-oppenheimer-1969"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1969-06-26"
-closing_date: "1969-09-27"
-preview_date: null
-performances: 108
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1969-06-26"
+  closing: "1969-09-27"
+counts:
+  previews: null
+  performances: 108
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "1969-06-26"
+      end: "1969-09-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Thomas A. Morgan"
+      performer: "Ben Hammer"
+      person_id: "9201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franklin S. Hardiman"
+      performer: "Cec Linder"
+      person_id: "15542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stenographer, Security Guard"
+      performer: "Frank Bayer"
+      person_id: "35210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Teller"
+      performer: "Herbert Berghof"
+      person_id: "46528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gordon Gray"
+      performer: "John Beal"
+      person_id: "56869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stenographer, Security Guard"
+      performer: "Joseph Schroer"
+      person_id: "60003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stenographer, Security Guard"
+      performer: "Martin Herzer"
+      person_id: "75273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stenographer, Security Guard"
+      performer: "Patrick Horrigan"
+      person_id: "87201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. Robert Oppenheimer"
+      performer: "Paul Sparer"
+      person_id: "88007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Curtis Moffat Jr."
+      performer: "Philip Bosco"
+      person_id: "89670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aaron Stein"
+      performer: "Ralph Bell"
+      person_id: "91000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacob Lehmann"
+      performer: "Ray Fry"
+      person_id: "91512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Richard Woods"
+      person_id: "93271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Nicholas Radzi"
+      performer: "Robert Levine"
+      person_id: "94416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "H. Thomas Spaulding"
+      performer: "Robert Phalen"
+      person_id: "94663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ward V. Evans"
+      performer: "Robert Symonds"
+      person_id: "94863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walker Leroy Adams"
+      performer: "Ronald Weyand"
+      person_id: "95822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hans Bethe"
+      performer: "Sandor Szabo"
+      person_id: "98459"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Lansdale"
+      performer: "Stephen Elliott"
+      person_id: "101254"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Gordon Davidson"
+      person_id: "41263"
+    - department: "design"
+      role: "costume designer"
+      name: "Constance Ross"
+      person_id: "19602"
+    - department: "design"
+      role: "lighting designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "scenic designer"
+      name: "Peter Wexler"
+      person_id: "89474"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # In the Matter of J. Robert Oppenheimer
@@ -34,8 +253,14 @@ sources:
 | Previewed from | — |
 | Closed | 1969-09-27 |
 | Performances | 108 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,12 +278,23 @@ sources:
 | John Lansdale | Stephen Elliott |
 | Major Nicholas Radzi | Robert Levine |
 | Performer | Richard Woods |
-| Stenographer, Security Guard | Frank Bayer, Joseph Schroer, Martin Herzer, Patrick Horrigan |
+| Stenographer, Security Guard | Frank Bayer |
+| Stenographer, Security Guard | Joseph Schroer |
+| Stenographer, Security Guard | Martin Herzer |
+| Stenographer, Security Guard | Patrick Horrigan |
 | Thomas A. Morgan | Ben Hammer |
 | Walker Leroy Adams | Ronald Weyand |
 | Ward V. Evans | Robert Symonds |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,24 +316,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Heinar Kipphardt |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

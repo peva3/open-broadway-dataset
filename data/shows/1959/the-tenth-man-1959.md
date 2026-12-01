@@ -1,30 +1,250 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322998"
 title: "The Tenth Man"
 slug: "the-tenth-man-1959"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1959-11-05"
-closing_date: "1961-05-13"
-preview_date: null
-performances: 623
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1959-11-05"
+  closing: "1961-05-13"
+counts:
+  previews: null
+  performances: 623
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1959-11-05"
+      end: "1961-05-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Kessler Boy"
+      performer: "Alan Manson"
+      person_id: "1875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hirschman"
+      performer: "Arnold Marlé"
+      person_id: "6722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carl Don"
+      person_id: "14259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sexton"
+      performer: "David Vardi"
+      person_id: "22378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Landau"
+      performer: "Donald Harron"
+      person_id: "24264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rabbi"
+      performer: "Gene Saks"
+      person_id: "38031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alper"
+      performer: "George Voskovec"
+      person_id: "39529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zitorsky"
+      performer: "Jack Gilford"
+      person_id: "50271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Foreman"
+      performer: "Jacob Ben Ami"
+      person_id: "50863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schlissel"
+      performer: "Lou Jacobi"
+      person_id: "68898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harris"
+      performer: "Martin Garner"
+      person_id: "75256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Morris Strassberg"
+      person_id: "81886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kessler Boy"
+      performer: "Paul Marin"
+      person_id: "87811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Renee Haffner"
+      person_id: "92198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evelyn Foreman"
+      performer: "Risa Schwartz"
+      person_id: "93435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Tim Callaghan"
+      person_id: "104925"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Jack Merigold"
+      person_id: "50499"
+    - department: "direction"
+      role: "director"
+      name: "Tyrone Guthrie"
+      person_id: "106367"
+    - department: "design"
+      role: "lighting designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "costume designer"
+      name: "Frank Thompson"
+      person_id: "36014"
+  producers:
+    - role: "associate producer"
+      name: "Caroline Swann"
+      person_id: "14967"
+    - role: "producer"
+      name: "Subber"
+      person_id: "97825"
+  crew:
+    - role: "production stage manager"
+      name: "David Kanter"
+      person_id: "21898"
+    - role: "stage manager"
+      name: "Paul Leaf"
+      person_id: "87777"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Tenth Man"
+  url: "https://en.wikipedia.org/wiki/The_Tenth_Man"
+  pageid: 27319017
+  match_score: 6
+  summary: "The Tenth Man may refer to:\n\nThe Tenth Man (1936 film), a British drama film based on a play by Somerset Maugham\nThe Tenth Man (Chayefsky play), a 1959 play by Paddy Chayefsky\nThe Tenth Man (novel), a 1985 novel by Graham Greene\nThe Tenth Man (1988 film), a television film based on Greene's novel\nThe Tenth Man (2016 film), an Argentine drama film"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Tenth Man
 
 *Original play · opened 05 November 1959 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+The Tenth Man may refer to:
+
+The Tenth Man (1936 film), a British drama film based on a play by Somerset Maugham
+The Tenth Man (Chayefsky play), a 1959 play by Paddy Chayefsky
+The Tenth Man (novel), a 1985 novel by Graham Greene
+The Tenth Man (1988 film), a television film based on Greene's novel
+The Tenth Man (2016 film), an Argentine drama film
 
 ## Run
 
@@ -34,8 +254,14 @@ sources:
 | Previewed from | — |
 | Closed | 1961-05-13 |
 | Performances | 623 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,15 +273,26 @@ sources:
 | Foreman | Jacob Ben Ami |
 | Harris | Martin Garner |
 | Hirschman | Arnold Marlé |
-| Kessler Boy | Alan Manson, Paul Marin |
-| Performer | Carl Don, Morris Strassberg, Renee Haffner |
+| Kessler Boy | Alan Manson |
+| Kessler Boy | Paul Marin |
+| Performer | Carl Don |
+| Performer | Morris Strassberg |
+| Performer | Renee Haffner |
 | Policeman | Tim Callaghan |
 | Rabbi | Gene Saks |
 | Schlissel | Lou Jacobi |
 | Sexton | David Vardi |
 | Zitorsky | Jack Gilford |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -88,6 +325,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | David Kanter |
 | stage manager | Paul Leaf |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +338,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production assistant to david hays | Marshall Spiller |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Tenth Man](https://en.wikipedia.org/wiki/The_Tenth_Man) (CC BY-SA).

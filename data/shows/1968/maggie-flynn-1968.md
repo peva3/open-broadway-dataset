@@ -1,30 +1,463 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5813"
 title: "Maggie Flynn"
 slug: "maggie-flynn-1968"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1968-10-23"
-closing_date: "1969-01-05"
-preview_date: null
-performances: 82
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "ANTA Washington Square Theatre"
-  city: "New York"
-  id: "5387"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1968-10-23"
+  closing: "1969-01-05"
+counts:
+  previews: null
+  performances: 82
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "ANTA Washington Square Theatre"
+      city: "New York"
+      start: "1968-10-23"
+      end: "1969-01-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Donnelly"
+      performer: "Austin Colyer"
+      person_id: "7779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deaf Lady"
+      performer: "Betty Hyatt Linton"
+      person_id: "10650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Jefferson"
+      performer: "Bill Barrian"
+      person_id: "11034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. Piedmont"
+      performer: "Charles Rule"
+      person_id: "16922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chrysanthemum"
+      performer: "Cheri Welles"
+      person_id: "17471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William"
+      performer: "Clarence Espinosa"
+      person_id: "18608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier Ed Walters"
+      performer: "Dallas Johann"
+      person_id: "20559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mulligan Sergeant"
+      performer: "David Vosburgh"
+      person_id: "22386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Effram"
+      performer: "Derick Jones"
+      person_id: "23140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat"
+      performer: "Don Bonnell"
+      person_id: "23915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter"
+      performer: "Douglas Grant"
+      person_id: "25678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat"
+      performer: "George Bunt"
+      person_id: "38434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "O'Malley"
+      performer: "George Tregre"
+      person_id: "39500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew"
+      performer: "Giancarlo Esposito"
+      person_id: "40413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Molly"
+      performer: "Hazel Weber Steck"
+      person_id: "44827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iris"
+      performer: "Irene Cara"
+      person_id: "48404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phineas"
+      performer: "Jack Cassidy"
+      person_id: "50132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Soldier"
+      performer: "James Senn"
+      person_id: "52142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Opdyke"
+      performer: "Jeannette Seibert"
+      person_id: "54098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary O'Cleary"
+      performer: "Jennifer Darling"
+      person_id: "54514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hyacinth"
+      performer: "Jewel Hoston"
+      person_id: "55339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mick"
+      performer: "John Stanzel"
+      person_id: "58596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Lady"
+      performer: "June Eve Story"
+      person_id: "61420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Girl"
+      performer: "Kathleen Robey"
+      person_id: "62548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sprague Sergeant"
+      performer: "Larry Pool"
+      person_id: "64773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie Flynn"
+      performer: "Marilyn Child"
+      person_id: "73817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clancy"
+      performer: "Mario Maroze"
+      person_id: "73929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Will Jefferson"
+      performer: "Mitchell Taylor"
+      person_id: "81213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer O'Reilly"
+      performer: "Nick Malekos"
+      person_id: "84689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Effram"
+      performer: "Peter Oliver Norman"
+      person_id: "89365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Evening"
+      performer: "Reby Howells"
+      person_id: "91921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Col. John Farraday"
+      performer: "Robert Kaye"
+      person_id: "94332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellini"
+      performer: "Robert Mandan"
+      person_id: "94486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Atlas"
+      performer: "Robert Roman"
+      person_id: "94751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Soldier"
+      performer: "Roger Bigelow"
+      person_id: "95354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goliath"
+      performer: "Roy Barry"
+      person_id: "96488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Savage"
+      performer: "Sandie Fields"
+      person_id: "98455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Violet"
+      performer: "Sharon Brown"
+      person_id: "99516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie Flynn"
+      performer: "Shirley Jones"
+      person_id: "99921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Vanderhoff"
+      performer: "Sibyl Bowan"
+      person_id: "100017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "O'Brian"
+      performer: "Stanley Simmonds"
+      person_id: "100955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pansy"
+      performer: "Stephanie Mills"
+      person_id: "101157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Erasmus"
+      performer: "Vincent Esposito"
+      person_id: "107418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timmy"
+      performer: "William James"
+      person_id: "110947"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "bookwriter/composer/lyricist"
+      name: "George David Weiss"
+      person_id: "38578"
+    - department: "music"
+      role: "musical director"
+      name: "John Lesko"
+      person_id: "57977"
+    - department: "music"
+      role: "orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Trude Rittman"
+      person_id: "106238"
+    - department: "direction"
+      role: "choreographer"
+      name: "Brian Macdonald"
+      person_id: "12903"
+    - department: "design"
+      role: "hair designer"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "costume designer"
+      name: "W Robert LaVine"
+      person_id: "108582"
+    - department: "design"
+      role: "scenic designer"
+      name: "William Eckart"
+      person_id: "110556"
+  producers:
+    - role: "producer"
+      name: "John Bowab"
+      person_id: "56939"
+    - role: "producer (in association with)"
+      name: "Levin Townsend Enterprises"
+      person_id: "66915"
+  crew:
+    - role: "stage manager"
+      name: "Lee Murray"
+      person_id: "65687"
+    - role: "assistant stage manager"
+      name: "Nick Malekos"
+      person_id: "84689"
+    - role: "production stage manager"
+      name: "Terence Little"
+      person_id: "103420"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Maggie Flynn"
+  url: "https://en.wikipedia.org/wiki/Maggie_Flynn"
+  pageid: 10014422
+  match_score: 6
+  summary: "Maggie Flynn is a 1968 musical with a book by Morton DaCosta and music and lyrics by Hugo Peretti, Luigi Creatore, and George David Weiss.\nBased on an idea by John Flaxman, it was inspired by a true story set in the New York City draft riots of 1863. The title character, an Irish woman providing asylum for orphaned children of refugee slaves, is on the verge of marrying a Union Army colonel.  Her vagabond husband Phineas Flynn (who abandoned her to pursue a theatrical career and whom she had presumed was dead) returns to the scene.  The cast of characters includes Confederate insurgents, prostitutes and drunks, bigoted socialites, circus performers, and some African-American children endangered by the draft riots."
+  plot: "During the American Civil War, Maggie Flynn, a young Irish woman living in New York City, marries Phineas, a charming scoundrel who leaves her to join the circus. Maggie runs an orphanage for black orphans, and soon is engaged to Colonel John Farraday, a steady and faithful beau. However, Phineas, now called \"The Clown,\" returns to win back his wife.  They become caught up in the New York Draft Riots of 1863, and the orphanage is burned down."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Maggie Flynn
 
 *Original musical · opened 23 October 1968 at the ANTA Washington Square Theatre, New York*
+
+## Summary
+
+Maggie Flynn is a 1968 musical with a book by Morton DaCosta and music and lyrics by Hugo Peretti, Luigi Creatore, and George David Weiss.
+Based on an idea by John Flaxman, it was inspired by a true story set in the New York City draft riots of 1863. The title character, an Irish woman providing asylum for orphaned children of refugee slaves, is on the verge of marrying a Union Army colonel.  Her vagabond husband Phineas Flynn (who abandoned her to pursue a theatrical career and whom she had presumed was dead) returns to the scene.  The cast of characters includes Confederate insurgents, prostitutes and drunks, bigoted socialites, circus performers, and some African-American children endangered by the draft riots.
 
 ## Run
 
@@ -34,8 +467,14 @@ sources:
 | Previewed from | — |
 | Closed | 1969-01-05 |
 | Performances | 82 |
-| Theatre | ANTA Washington Square Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | ANTA Washington Square Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +483,8 @@ sources:
 | 1st Soldier | Roger Bigelow |
 | 2nd Lady | June Eve Story |
 | 2nd Soldier | James Senn |
-| Acrobat | Don Bonnell, George Bunt |
+| Acrobat | Don Bonnell |
+| Acrobat | George Bunt |
 | Andrew | Giancarlo Esposito |
 | Atlas | Robert Roman |
 | Bellini | Robert Mandan |
@@ -55,13 +495,15 @@ sources:
 | Col. John Farraday | Robert Kaye |
 | Deaf Lady | Betty Hyatt Linton |
 | Donnelly | Austin Colyer |
-| Effram | Derick Jones, Peter Oliver Norman |
+| Effram | Derick Jones |
+| Effram | Peter Oliver Norman |
 | Erasmus | Vincent Esposito |
 | Goliath | Roy Barry |
 | Hyacinth | Jewel Hoston |
 | Iris | Irene Cara |
 | Lady of the Evening | Reby Howells |
-| Maggie Flynn | Marilyn Child, Shirley Jones |
+| Maggie Flynn | Marilyn Child |
+| Maggie Flynn | Shirley Jones |
 | Mary O'Cleary | Jennifer Darling |
 | Mick | John Stanzel |
 | Molly | Hazel Weber Steck |
@@ -83,7 +525,11 @@ sources:
 | William | Clarence Espinosa |
 | Young Girl | Kathleen Robey |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -128,6 +574,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Terence Little |
 | stage manager | Lee Murray |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -137,17 +587,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | settings | Jean Eckart |
 | source material (based on idea) | John Flaxman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+During the American Civil War, Maggie Flynn, a young Irish woman living in New York City, marries Phineas, a charming scoundrel who leaves her to join the circus. Maggie runs an orphanage for black orphans, and soon is engaged to Colonel John Farraday, a steady and faithful beau. However, Phineas, now called "The Clown," returns to win back his wife.  They become caught up in the New York Draft Riots of 1863, and the orphanage is burned down.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Maggie Flynn](https://en.wikipedia.org/wiki/Maggie_Flynn) (CC BY-SA).

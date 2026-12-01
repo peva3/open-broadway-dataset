@@ -1,25 +1,243 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314537"
 title: "Places Please!"
 slug: "places-please-1937"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1937-11-12"
-closing_date: null
-preview_date: null
-performances: 3
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1937-11-12"
+  closing: null
+counts:
+  previews: null
+  performances: 3
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1937-11-12"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Arthur Silby"
+      person_id: "7306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roberta Farnum"
+      performer: "Bette Butterworth"
+      person_id: "10412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Rhoda Wheeler"
+      performer: "Claire Devine"
+      person_id: "18346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny Gibbons"
+      performer: "Donald Dillaway"
+      person_id: "24223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Agnes Elliott"
+      performer: "Eleanor Malcolm"
+      person_id: "29107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanley Lane"
+      performer: "Henry Hull Jr."
+      person_id: "46192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jane Slater"
+      person_id: "52759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvia O'Connor"
+      performer: "Jean Rodney"
+      person_id: "53728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carter"
+      performer: "John L Kearney"
+      person_id: "57925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Floy Farnum"
+      performer: "Lillian Emerson"
+      person_id: "67358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Louisa Wilcox"
+      performer: "Marie Falls"
+      person_id: "73446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alden Alexander Elliott"
+      performer: "Matthew Smith"
+      person_id: "76777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lida"
+      performer: "Olga Burgoyne"
+      person_id: "85732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Richard Hunter"
+      person_id: "92838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Selby"
+      performer: "Richard Stirling"
+      person_id: "93174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anthony Farnum"
+      performer: "Robert T Haines"
+      person_id: "94866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carolyn Page"
+      performer: "Rosalie Norman"
+      person_id: "95957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Cole Farnum"
+      performer: "Ruth Abbott"
+      person_id: "97027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sylvia Stuart"
+      person_id: "102729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tweedy Tinklefaugh"
+      person_id: "106325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monty"
+      performer: "Wilfred Henry"
+      person_id: "109873"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative: []
+  producers:
+    - role: "producer"
+      name: "Jack Curtis"
+      person_id: "50172"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Places Please!
@@ -34,8 +252,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 3 |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +270,10 @@ sources:
 | Carolyn Page | Rosalie Norman |
 | Carter | John L Kearney |
 | Doctor Selby | Richard Stirling |
-| Ensemble | Arthur Silby, Jane Slater, Sylvia Stuart, Tweedy Tinklefaugh |
+| Ensemble | Sylvia Stuart |
+| Ensemble | Tweedy Tinklefaugh |
+| Ensemble | Jane Slater |
+| Ensemble | Arthur Silby |
 | Floy Farnum | Lillian Emerson |
 | Johnny Gibbons | Donald Dillaway |
 | Lida | Olga Burgoyne |
@@ -60,7 +287,23 @@ sources:
 | Stanley Lane | Henry Hull Jr. |
 | Sylvia O'Connor | Jean Rodney |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -68,25 +311,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Jack Curtis |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Aurania Rouverol |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

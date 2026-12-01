@@ -1,30 +1,148 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322013"
 title: "Springtime for Henry"
 slug: "springtime-for-henry-1951"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1951-03-14"
-closing_date: "1951-04-28"
-preview_date: null
-performances: 53
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1951-03-14"
+  closing: "1951-04-28"
+counts:
+  previews: null
+  performances: 53
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1951-03-14"
+      end: "1951-04-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mr. Dewlip"
+      performer: "Edward Everett Horton"
+      person_id: "27854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Jelliwell"
+      performer: "Haila Stoddard"
+      person_id: "42849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Jelliwell"
+      performer: "Hugh Wakefield"
+      person_id: "47746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Smith"
+      performer: "Ursula Howells"
+      person_id: "106462"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "costume designer"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "scenic designer"
+      name: "HA Condell"
+      person_id: "42755"
+  producers:
+    - role: "producer"
+      name: "Harald Bromley"
+      person_id: "43151"
+    - role: "producer (in association with)"
+      name: "Richard Doscher"
+      person_id: "92671"
+  crew:
+    - role: "stage manager"
+      name: "James Hagerman"
+      person_id: "51609"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Springtime for Henry"
+  url: "https://en.wikipedia.org/wiki/Springtime_for_Henry"
+  pageid: 27254000
+  match_score: 7
+  summary: "Springtime for Henry is a 1934 American comedy film directed by Frank Tuttle and starring Otto Kruger, Nancy Carroll and Nigel Bruce. It was based on a play of the same name by the British writer Benn W. Levy which enjoyed an eight-month run on Broadway. The film was made on a budget of $250,000 and suffered a considerable loss, taking only $126,000 at the box office."
+  plot: "Henry Dewlip is the heir to his late father's prosperous automobile plant. He lets underlings run things while he indulges in wine, women and song, stringing women along. Julia Jelliwell is the latest woman to have the key to his apartment but there are problems, like her jealous husband, Johnny. Also the strait-laced Miss Smith, his latest secretary who secretly harbours a crush on him. She manages to spoil things with Julia and then to try to get him to take an interest in his car plant, spoiling a chance for Johnny to sell him a carburetor.\nThings fall flat when Henry finds that not only was Miss Smith previously married but she has a baby. This upsets Henry and the butler takes the chance to reinstate the old system that worked so well, so he calls Julia. At a mission for reforming souls, a fight ensues and both Henry and Julia end up in cells. Finally released, he now has a cold.\nLater he dictates to Miss Smith in a sharp voice and she says that her husband is dead. She shot him a year previously in Paris. Henry quickly falls out of love with her and goes back to Julia. Henry takes Johnny's carburetor business into his motor business and takes up with Julia. Meanwhile, Johnny has been smitten by Miss Smith."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Springtime for Henry
 
 *Revival play · opened 14 March 1951 at the John Golden Theatre, New York*
+
+## Summary
+
+Springtime for Henry is a 1934 American comedy film directed by Frank Tuttle and starring Otto Kruger, Nancy Carroll and Nigel Bruce. It was based on a play of the same name by the British writer Benn W. Levy which enjoyed an eight-month run on Broadway. The film was made on a budget of $250,000 and suffered a considerable loss, taking only $126,000 at the box office.
 
 ## Run
 
@@ -34,8 +152,14 @@ sources:
 | Previewed from | — |
 | Closed | 1951-04-28 |
 | Performances | 53 |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +170,19 @@ sources:
 | Mr. Jelliwell | Hugh Wakefield |
 | Mrs. Jelliwell | Haila Stoddard |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -68,23 +204,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | James Hagerman |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Benn W Levy |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Henry Dewlip is the heir to his late father's prosperous automobile plant. He lets underlings run things while he indulges in wine, women and song, stringing women along. Julia Jelliwell is the latest woman to have the key to his apartment but there are problems, like her jealous husband, Johnny. Also the strait-laced Miss Smith, his latest secretary who secretly harbours a crush on him. She manages to spoil things with Julia and then to try to get him to take an interest in his car plant, spoiling a chance for Johnny to sell him a carburetor.
+Things fall flat when Henry finds that not only was Miss Smith previously married but she has a baby. This upsets Henry and the butler takes the chance to reinstate the old system that worked so well, so he calls Julia. At a mission for reforming souls, a fight ensues and both Henry and Julia end up in cells. Finally released, he now has a cold.
+Later he dictates to Miss Smith in a sharp voice and she says that her husband is dead. She shot him a year previously in Paris. Henry quickly falls out of love with her and goes back to Julia. Henry takes Johnny's carburetor business into his motor business and takes up with Julia. Meanwhile, Johnny has been smitten by Miss Smith.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Springtime for Henry](https://en.wikipedia.org/wiki/Springtime_for_Henry) (CC BY-SA).

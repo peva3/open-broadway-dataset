@@ -1,25 +1,174 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316896"
 title: "The Flashing Stream"
 slug: "the-flashing-stream-1939"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1939-04-10"
-closing_date: null
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Biltmore Theatre"
-  city: "New York"
-  id: "5199"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1939-04-10"
+  closing: null
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Biltmore Theatre"
+      city: "New York"
+      start: "1939-04-10"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lieut-Commander Peter Brissing, R.N."
+      performer: "Anthony Ireland"
+      person_id: "6186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Rt. Hon. Walter Harrowby, P.C., M.P."
+      performer: "Felix Aylmer"
+      person_id: "33600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. Winter, D.S.C., R.N."
+      performer: "George Cross"
+      person_id: "38554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commander Edward Ferrers, R.N."
+      performer: "Godfrey Tearle"
+      person_id: "41197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieut-Commander Richard Sandford, R.N."
+      performer: "Laurier Lister"
+      person_id: "65211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commander Henry Carr, R.N."
+      performer: "Leo Genn"
+      person_id: "66076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karen Selby"
+      performer: "Margaret Rawlings"
+      person_id: "72620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rear Admiral Sir George Helston, Bart. C.B., R.N."
+      performer: "Patric Curwen"
+      person_id: "86900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Helston"
+      performer: "Patricia Godfrey"
+      person_id: "86992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal Denham, Royal Marines"
+      performer: "Roger Maxwell"
+      person_id: "95421"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Peter Cresswell"
+      person_id: "89085"
+    - department: "design"
+      role: "scenic designer"
+      name: "The Harkers"
+      person_id: "103790"
+  producers:
+    - role: "producer"
+      name: "Victor Payne Jennings"
+      person_id: "107218"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Flashing Stream
@@ -34,8 +183,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 8 |
-| Theatre | Biltmore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Biltmore Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +207,15 @@ sources:
 | Rear Admiral Sir George Helston, Bart. C.B., R.N. | Patric Curwen |
 | The Rt. Hon. Walter Harrowby, P.C., M.P. | Felix Aylmer |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -72,25 +235,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Victor Payne Jennings |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Charles Morgan |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

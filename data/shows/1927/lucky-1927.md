@@ -1,25 +1,845 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2061"
 title: "Lucky"
 slug: "lucky-1927"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1927-03-22"
-closing_date: null
-preview_date: null
-performances: 71
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "New Amsterdam Theatre"
-  city: "New York"
-  id: "5169"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-03-22"
+  closing: null
+counts:
+  previews: null
+  performances: 71
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "New Amsterdam Theatre"
+      city: "New York"
+      start: "1927-03-22"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Aili Halmenaa"
+      person_id: "1477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty"
+      performer: "Al Lynch"
+      person_id: "1632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Long Ling"
+      performer: "Al Ochs"
+      person_id: "1650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Albert Birk"
+      person_id: "2022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Waiter"
+      performer: "Albert Wyart"
+      person_id: "2294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alfred Arnold"
+      person_id: "2863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alfred Hall"
+      person_id: "2959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alma Drange"
+      person_id: "3925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Anna Rex"
+      person_id: "5680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Archibald Thompson"
+      person_id: "6456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ayres Tavitt"
+      person_id: "7880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Pearl Thief"
+      performer: "Bert Gould"
+      person_id: "9862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bessie Allison"
+      person_id: "10159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Betty Block"
+      person_id: "10489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Betty Keen"
+      person_id: "10673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bill O'Donnell"
+      person_id: "11232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Billie Cain"
+      person_id: "11353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bob Maxwell"
+      person_id: "12085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bob Morris"
+      person_id: "12098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles Bannister"
+      person_id: "15946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles Conkling"
+      person_id: "16111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page"
+      performer: "Charles Eaton"
+      person_id: "16242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The High Priest"
+      performer: "Charles Gibney"
+      person_id: "16349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shelbach"
+      performer: "Charles Mitchell"
+      person_id: "16756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cheri Pelham"
+      person_id: "17470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dick Bennett"
+      person_id: "23439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Don Oltarsh"
+      person_id: "24056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Donald Lee"
+      person_id: "24300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Bell"
+      person_id: "24866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Phillips"
+      person_id: "25329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Wyatt"
+      person_id: "25498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dulce Bentley"
+      person_id: "25910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eda Vittollo"
+      person_id: "26673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edna Locke"
+      person_id: "27484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eleanor Elden"
+      person_id: "29028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elida Webb"
+      person_id: "29317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elizabeth Ryder"
+      person_id: "29741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elvira Gomez"
+      person_id: "30485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mendicant Monk"
+      performer: "Emily Cote"
+      person_id: "30680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Emily Slater"
+      person_id: "30783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ethel Forrest"
+      person_id: "32028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Tourist"
+      performer: "Fred Lennox"
+      person_id: "36514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mendicant Monk"
+      performer: "Fred Wilson"
+      person_id: "36715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Waiter"
+      performer: "George Ferguson"
+      person_id: "38715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Vigouroux"
+      person_id: "39523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mendicant Monk"
+      performer: "Hal Clovis"
+      person_id: "42867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chuck Dugan"
+      performer: "Henry Mowbray"
+      person_id: "46292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer"
+      performer: "Hugh Francis Murphy"
+      person_id: "47665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Hugh Sorenson"
+      person_id: "47736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Hyacinth Curtis"
+      person_id: "47834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace Mansfield"
+      performer: "Ivy Sawyer"
+      person_id: "49188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack Hughes"
+      person_id: "50346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack Talbot"
+      person_id: "50696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack de Lys"
+      person_id: "50777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Tourist"
+      performer: "Jeanne Fonda"
+      person_id: "53972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Tourist"
+      performer: "Joan Clement"
+      person_id: "55864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Mansfield"
+      performer: "Joseph Santley"
+      person_id: "59992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Josephine Mostler"
+      person_id: "60236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Julia Brashkova"
+      person_id: "60915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kathleen Krosby"
+      person_id: "62504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kathryn Hamill"
+      person_id: "62628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kathryn Lambly"
+      person_id: "62647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty"
+      performer: "Keller Sisters"
+      person_id: "63045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cyngie"
+      performer: "Kumara Singha"
+      person_id: "64203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lenore Shearer"
+      person_id: "66020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Leonore Blair"
+      person_id: "66539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lillian Morehouse"
+      person_id: "67483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lily Kimari"
+      person_id: "67652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Louise Starck"
+      person_id: "69629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marian Dickson"
+      person_id: "73195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Martha Wilbert"
+      person_id: "75183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Finch"
+      performer: "Martin Berkeley"
+      person_id: "75215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Brady"
+      person_id: "75620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucky"
+      performer: "Mary Eaton"
+      person_id: "75723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Max Hugo"
+      person_id: "77353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Maxine Demmler"
+      person_id: "77476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Milton Halpern"
+      person_id: "80081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Myrtle Lane"
+      person_id: "83199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nickie Pittell"
+      person_id: "84735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nita Rosso"
+      person_id: "85038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Olga Marye"
+      person_id: "85772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Patricia Preston"
+      person_id: "87088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barlow"
+      performer: "Paul Everton"
+      person_id: "87589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pauline Hall"
+      person_id: "88262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peaches Tortoni"
+      person_id: "88344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pearl Bradley"
+      person_id: "88356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peggy Cunningham"
+      person_id: "88524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Phyllis Reynolds"
+      person_id: "90101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Strawberry"
+      performer: "White Deer"
+      person_id: "90418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ray Justus"
+      person_id: "91550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Regina Tuahinska"
+      person_id: "92010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teddy Travers"
+      performer: "\"Skeets\" Richard Gallagher"
+      person_id: "92448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilton"
+      performer: "Richard Farrell"
+      person_id: "92710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rose Gaillaird"
+      person_id: "96108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rosemary Farmer"
+      person_id: "96275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mazie Maxwell"
+      performer: "Ruby Keeler"
+      person_id: "96737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mendicant Monk"
+      performer: "Stanley McClelland"
+      person_id: "100922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Teddy Ward"
+      person_id: "103364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Trude Marr"
+      person_id: "106237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Virginia Clark"
+      person_id: "107832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vivian Harris"
+      person_id: "108157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Walter Arnold"
+      person_id: "108919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Simpson"
+      performer: "Walter Catlett"
+      person_id: "108974"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Gus Salzer"
+      person_id: "42211"
+    - department: "music"
+      role: "lyricist"
+      name: "Harry Ruby"
+      person_id: "44357"
+    - department: "music"
+      role: "composer (additional music)"
+      name: "Jack Norworth"
+      person_id: "50537"
+    - department: "music"
+      role: "orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "direction"
+      role: "choreographer"
+      name: "David Bennett"
+      person_id: "21537"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "costume designer"
+      name: "Mabel E Johnston"
+      person_id: "70978"
+  producers:
+    - role: "producer"
+      name: "Charles Dillingham"
+      person_id: "16177"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Lucky
@@ -34,8 +854,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 71 |
-| Theatre | New Amsterdam Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | New Amsterdam Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,28 +872,110 @@ sources:
 | Charlie Simpson | Walter Catlett |
 | Chuck Dugan | Henry Mowbray |
 | Cyngie | Kumara Singha |
-| Ensemble | Aili Halmenaa, Albert Birk, Alfred Arnold, Alfred Hall, Alma Drange, Anna Rex, Archibald Thompson, Ayres Tavitt, Bessie Allison, Betty Block, Betty Keen, Bill O'Donnell, Billie Cain, Bob Maxwell, Bob Morris, Charles Bannister, Charles Conkling, Cheri Pelham, Dick Bennett, Don Oltarsh, Donald Lee, Dorothy Bell, Dorothy Phillips, Dorothy Wyatt, Dulce Bentley, Eda Vittollo, Edna Locke, Eleanor Elden, Elida Webb, Elizabeth Ryder, Elvira Gomez, Emily Slater, Ethel Forrest, George Vigouroux, Hugh Sorenson, Hyacinth Curtis, Jack Hughes, Jack Talbot, Jack de Lys, Josephine Mostler, Julia Brashkova, Kathleen Krosby, Kathryn Hamill, Kathryn Lambly, Lenore Shearer, Leonore Blair, Lillian Morehouse, Lily Kimari, Louise Starck, Marian Dickson, Martha Wilbert, Mary Brady, Max Hugo, Maxine Demmler, Milton Halpern, Myrtle Lane, Nickie Pittell, Nita Rosso, Olga Marye, Patricia Preston, Pauline Hall, Peaches Tortoni, Pearl Bradley, Peggy Cunningham, Phyllis Reynolds, Ray Justus, Regina Tuahinska, Rose Gaillaird, Rosemary Farmer, Teddy Ward, Trude Marr, Virginia Clark, Vivian Harris, Walter Arnold |
+| Ensemble | Bessie Allison |
+| Ensemble | Teddy Ward |
+| Ensemble | Betty Block |
+| Ensemble | Trude Marr |
+| Ensemble | Betty Keen |
+| Ensemble | Virginia Clark |
+| Ensemble | Vivian Harris |
+| Ensemble | Walter Arnold |
+| Ensemble | Bill O'Donnell |
+| Ensemble | Billie Cain |
+| Ensemble | Bob Maxwell |
+| Ensemble | Bob Morris |
+| Ensemble | Aili Halmenaa |
+| Ensemble | Charles Bannister |
+| Ensemble | Charles Conkling |
+| Ensemble | Cheri Pelham |
+| Ensemble | Albert Birk |
+| Ensemble | Dick Bennett |
+| Ensemble | Don Oltarsh |
+| Ensemble | Donald Lee |
+| Ensemble | Dorothy Bell |
+| Ensemble | Dorothy Phillips |
+| Ensemble | Dorothy Wyatt |
+| Ensemble | Dulce Bentley |
+| Ensemble | Eda Vittollo |
+| Ensemble | Edna Locke |
+| Ensemble | Alfred Arnold |
+| Ensemble | Eleanor Elden |
+| Ensemble | Elida Webb |
+| Ensemble | Alfred Hall |
+| Ensemble | Elizabeth Ryder |
+| Ensemble | Elvira Gomez |
+| Ensemble | Emily Slater |
+| Ensemble | Ethel Forrest |
+| Ensemble | Alma Drange |
+| Ensemble | George Vigouroux |
+| Ensemble | Hugh Sorenson |
+| Ensemble | Hyacinth Curtis |
+| Ensemble | Jack Hughes |
+| Ensemble | Jack Talbot |
+| Ensemble | Jack de Lys |
+| Ensemble | Anna Rex |
+| Ensemble | Josephine Mostler |
+| Ensemble | Julia Brashkova |
+| Ensemble | Kathleen Krosby |
+| Ensemble | Kathryn Hamill |
+| Ensemble | Kathryn Lambly |
+| Ensemble | Archibald Thompson |
+| Ensemble | Lenore Shearer |
+| Ensemble | Leonore Blair |
+| Ensemble | Lillian Morehouse |
+| Ensemble | Lily Kimari |
+| Ensemble | Louise Starck |
+| Ensemble | Marian Dickson |
+| Ensemble | Martha Wilbert |
+| Ensemble | Mary Brady |
+| Ensemble | Max Hugo |
+| Ensemble | Maxine Demmler |
+| Ensemble | Ayres Tavitt |
+| Ensemble | Milton Halpern |
+| Ensemble | Myrtle Lane |
+| Ensemble | Nickie Pittell |
+| Ensemble | Nita Rosso |
+| Ensemble | Olga Marye |
+| Ensemble | Patricia Preston |
+| Ensemble | Pauline Hall |
+| Ensemble | Peaches Tortoni |
+| Ensemble | Pearl Bradley |
+| Ensemble | Peggy Cunningham |
+| Ensemble | Phyllis Reynolds |
+| Ensemble | Ray Justus |
+| Ensemble | Regina Tuahinska |
+| Ensemble | Rose Gaillaird |
+| Ensemble | Rosemary Farmer |
 | Finch | Martin Berkeley |
-| First Tourist | Fred Lennox, Joan Clement |
+| First Tourist | Fred Lennox |
+| First Tourist | Joan Clement |
 | Grace Mansfield | Ivy Sawyer |
 | Jack Mansfield | Joseph Santley |
 | Long Ling | Al Ochs |
 | Lucky | Mary Eaton |
 | Mazie Maxwell | Ruby Keeler |
-| Mendicant Monk | Emily Cote, Fred Wilson, Hal Clovis, Stanley McClelland |
+| Mendicant Monk | Stanley McClelland |
+| Mendicant Monk | Emily Cote |
+| Mendicant Monk | Fred Wilson |
+| Mendicant Monk | Hal Clovis |
 | Officer | Hugh Francis Murphy |
 | Page | Charles Eaton |
 | Second Tourist | Jeanne Fonda |
 | Second Waiter | George Ferguson |
 | Shelbach | Charles Mitchell |
-| Specialty | Al Lynch, Keller Sisters |
+| Specialty | Al Lynch |
+| Specialty | Keller Sisters |
 | Strawberry | White Deer |
 | Teddy Travers | "Skeets" Richard Gallagher |
 | The High Priest | Charles Gibney |
 | Third Waiter | Albert Wyart |
 | Wilton | Richard Farrell |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -97,25 +1005,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Charles Dillingham |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | musician | Paul Whiteman's Orchestra |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,290 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311684"
 title: "Vincent In Brixton"
 slug: "vincent-in-brixton-2003"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2003-03-06"
-closing_date: "2003-05-04"
-preview_date: null
-performances: 69
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2003-03-06"
+  closing: "2003-05-04"
+counts:
+  previews: null
+  performances: 69
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "2003-03-06"
+      end: "2003-05-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ursula Loyer"
+      performer: "Clare Higgins"
+      person_id: "18570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vincent Van Gogh"
+      performer: "Jochem ten Haaf"
+      person_id: "56174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Van Gogh"
+      performer: "Liesel Matthews"
+      person_id: "67172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vincent Van Gogh"
+      performer: "Louis Cancelmi"
+      person_id: "69015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eugenie Loyer"
+      performer: "Maggie Baisch"
+      person_id: "71615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Plowman"
+      performer: "Pete Starrett"
+      person_id: "88985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ursula Loyer"
+      performer: "Sandra Shipley"
+      person_id: "98513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eugenie Loyer"
+      performer: "Sarah Drew"
+      person_id: "98712"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Dominic Muldowney"
+      person_id: "23875"
+    - department: "direction"
+      role: "lct director of marketing"
+      name: "Andrew Flatt"
+      person_id: "4698"
+    - department: "direction"
+      role: "lct casting director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "lct director of development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "director"
+      name: "Richard Eyre"
+      person_id: "92701"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Bobby Harrell"
+      person_id: "12287"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Ilona Somogyi"
+      person_id: "48154"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Marc Salzberg"
+      person_id: "72053"
+    - department: "design"
+      role: "sound designer"
+      name: "Neil Alexander"
+      person_id: "84095"
+    - department: "design"
+      role: "associate projection designer"
+      name: "Paul Vbrshbow"
+      person_id: "88063"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peter Mumford"
+      person_id: "89348"
+    - department: "design"
+      role: "costume designer"
+      name: "Tim Hatley"
+      person_id: "104950"
+    - department: "design"
+      role: "projection designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (by arrangement with)"
+      name: "Incidental Colman Tod"
+      person_id: "48220"
+  crew:
+    - role: "lct production manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "assistant stage manager"
+      name: "Megan Barry"
+      person_id: "77953"
+    - role: "production stage manager"
+      name: "Michael Brunner"
+      person_id: "78496"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2003-02-16"
+  last_week: "2003-05-04"
+  weeks: 12
+  total_gross: 1915989
+  total_attendance: 50193
+  total_performances: 69
+  average_ticket: 38.17
+  average_capacity_pct: 67.9
+  best_week: "2003-03-23"
+  best_week_gross: 197245
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2003-02-16"
+      gross: 52471
+      attendance: 1679
+      capacity_pct: 52.73
+      performances: 0
+    - week: "2003-02-23"
+      gross: 120472
+      attendance: 3651
+      capacity_pct: 57.33
+      performances: 0
+    - week: "2003-03-02"
+      gross: 140241
+      attendance: 4116
+      capacity_pct: 64.64
+      performances: 0
+    - week: "2003-03-09"
+      gross: 168211
+      attendance: 4514
+      capacity_pct: 70.89
+      performances: 5
+    - week: "2003-03-16"
+      gross: 192682
+      attendance: 5254
+      capacity_pct: 82.51
+      performances: 8
+    - week: "2003-03-23"
+      gross: 197245
+      attendance: 4904
+      capacity_pct: 77.01
+      performances: 8
+    - week: "2003-03-30"
+      gross: 179408
+      attendance: 4518
+      capacity_pct: 70.95
+      performances: 8
+    - week: "2003-04-06"
+      gross: 177384
+      attendance: 4352
+      capacity_pct: 68.34
+      performances: 8
+    - week: "2003-04-13"
+      gross: 172976
+      attendance: 4200
+      capacity_pct: 65.95
+      performances: 8
+    - week: "2003-04-20"
+      gross: 140428
+      attendance: 3526
+      capacity_pct: 55.37
+      performances: 8
+    - week: "2003-04-27"
+      gross: 184665
+      attendance: 4746
+      capacity_pct: 74.53
+      performances: 8
+    - week: "2003-05-04"
+      gross: 189806
+      attendance: 4733
+      capacity_pct: 74.32
+      performances: 8
+wikipedia:
+  title: "Vincent in Brixton"
+  url: "https://en.wikipedia.org/wiki/Vincent_in_Brixton"
+  pageid: 4520680
+  match_score: 7
+  summary: "Vincent in Brixton is a 2002 play by Nicholas Wright. The play premiered at London's National Theatre with Jochum ten Haaf in the title role. It transferred to the Playhouse Theatre and later to Broadway.\nIt focuses on artist Vincent van Gogh's time in Brixton, London in 1873. In the play, which is largely fictional, he falls in love with an English widow. It was revived by The Original Theatre Company in 2009.\nVincent Van Gogh was played by Doro Surcel."
+  plot: null
+  awards_text: "Awards\n2003 Laurence Olivier Award for Best New Play\nNominations\n2003 Tony Award for Best Play"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Vincent In Brixton
 
 *Original play · opened 06 March 2003 at the John Golden Theatre, New York*
+
+## Summary
+
+Vincent in Brixton is a 2002 play by Nicholas Wright. The play premiered at London's National Theatre with Jochum ten Haaf in the title role. It transferred to the Playhouse Theatre and later to Broadway.
+It focuses on artist Vincent van Gogh's time in Brixton, London in 1873. In the play, which is largely fictional, he falls in love with an English widow. It was revived by The Original Theatre Company in 2009.
+Vincent Van Gogh was played by Doro Surcel.
 
 ## Run
 
@@ -34,20 +294,33 @@ sources:
 | Previewed from | — |
 | Closed | 2003-05-04 |
 | Performances | 69 |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Anna Van Gogh | Liesel Matthews |
-| Eugenie Loyer | Maggie Baisch, Sarah Drew |
+| Eugenie Loyer | Maggie Baisch |
+| Eugenie Loyer | Sarah Drew |
 | Sam Plowman | Pete Starrett |
-| Ursula Loyer | Clare Higgins, Sandra Shipley |
-| Vincent Van Gogh | Jochem ten Haaf, Louis Cancelmi |
+| Ursula Loyer | Clare Higgins |
+| Ursula Loyer | Sandra Shipley |
+| Vincent Van Gogh | Jochem ten Haaf |
+| Vincent Van Gogh | Louis Cancelmi |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -95,6 +368,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | lct production manager | Jeff Hamlin |
 | production stage manager | Michael Brunner |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -105,17 +382,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Neil Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 2003-02-16 |
+| Last report | 2003-05-04 |
+| Total gross | $1,915,989 |
+| Paid attendance | 50,193 |
+| Reported performances | 69 |
+| Average ticket | $38.17 |
+| Average capacity | 67.9% |
+| Best week | 2003-03-23 · $197,245 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Vincent in Brixton](https://en.wikipedia.org/wiki/Vincent_in_Brixton) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,285 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7817"
 title: "Where's Charley?"
 slug: "where-s-charley-1974"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1974-12-19"
-closing_date: "1975-02-23"
-preview_date: null
-performances: 78
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Circle in the Square"
-  city: "New York"
-  id: "5230"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1974-12-19"
+  closing: "1975-02-23"
+counts:
+  previews: null
+  performances: 78
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Circle in the Square (Broadway)"
+      city: "New York"
+      start: "1974-12-19"
+      end: "1975-02-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Kitty Verdun"
+      performer: "Carol Jo Lugenbeal"
+      person_id: "14746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Student"
+      performer: "Craig Sandquist"
+      person_id: "19993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Student"
+      performer: "David James Carroll"
+      person_id: "22454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reggie"
+      performer: "Dennis Cooley"
+      person_id: "23017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Student"
+      performer: "Jack Neubeck"
+      person_id: "50530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady"
+      performer: "Jacqueline Clark"
+      person_id: "50937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Chesney"
+      performer: "Jerry Lanning"
+      person_id: "54962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady"
+      performer: "Karen Jablons"
+      person_id: "61792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Student"
+      performer: "Leland Schwantes"
+      person_id: "65894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brassett"
+      performer: "Louis Beachner"
+      person_id: "68994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amy Spettigue"
+      performer: "Marcia McClain"
+      person_id: "72176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady"
+      performer: "Martha Deering"
+      person_id: "75060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady"
+      performer: "Miriam Welch"
+      person_id: "80452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady"
+      performer: "Pamela Burrell"
+      person_id: "86620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Francis Chesney"
+      performer: "Peter Walker"
+      person_id: "89464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charley Wykeham"
+      performer: "Raul Julia"
+      person_id: "91450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donna Lucia D'Alvadorez"
+      performer: "Taina Elg"
+      person_id: "102938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Spettigue"
+      performer: "Tom Aldredge"
+      person_id: "105275"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "musical director"
+      name: "Tom Pierson"
+      person_id: "105562"
+    - department: "direction"
+      role: "choreographer"
+      name: "Margo Sappington"
+      person_id: "72861"
+    - department: "direction"
+      role: "managing director"
+      name: "Paul Libin"
+      person_id: "87782"
+    - department: "direction"
+      role: "director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "design"
+      role: "costume designer"
+      name: "Arthur Boccia"
+      person_id: "6865"
+    - department: "design"
+      role: "scenic designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "lighting designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "James Bernardi"
+      person_id: "51218"
+    - role: "production stage manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+  orchestra:
+    - instrument: "cello"
+      performer: "David Everhart"
+      person_id: "21716"
+      chair: null
+    - instrument: "bass"
+      performer: "Donald Palma"
+      person_id: "24349"
+      chair: null
+    - instrument: "viola"
+      performer: "Hugh Loughran"
+      person_id: "47698"
+      chair: null
+    - instrument: "violin"
+      performer: "Vladimir Weisman"
+      person_id: "108279"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Where's Charley?"
+  url: "https://en.wikipedia.org/wiki/Where%27s_Charley%3F"
+  pageid: 990462
+  match_score: 7
+  summary: "Where's Charley? is a musical with music and lyrics by Frank Loesser and book by George Abbott. The story was based on the 1892 play Charley's Aunt by Brandon Thomas. The musical debuted on Broadway in 1948 and was revived on Broadway and in the West End. Ray Bolger starred, and sang the popular song \"Once in Love with Amy\"."
+  plot: "Act I\nThe setting is Oxford University in the year 1892 where a group of college seniors are bidding farewell to the years gone by (\"The Years Before Us\"). In his dorm room, graduating Jack Chesney is excitedly talking with his butler, Brassett, making sure that luncheon will be ready for later that afternoon. He is so excited because his roommate, Charley Wykeham, has gone to the train station to meet his aunt, Donna Lucia D'Alvadorez, who is coming in from Brazil for a visit. Having Charley's aunt there as chaperone will make it quite easy for their two girl friends, Kitty Verdun and Amy Spettigue, to come for a visit.\nCharley does return – but without his aunt. Apparently, she never was on the train. After reading her letter more carefully, Charley realizes that he made a mistake – she will be coming on a later one. Not having Charley's aunt there will make it impossible for the girls to stay – no decent girl would remain with two young men unchaperoned. The girls arrive early, and just as expected decide they must leave – not seeing Charley's Aunt Donna Lucia. (\"Better Get Out Of Here\"). Actually, they are more worried about being caught by their guardian, Mr. Spettigue, (Amy's uncle) who keeps a tight rein on the girls. The girls do leave.\nAfter the girls' departure, the boys are a bit depressed; nevertheless, they know that the girls will return when Charley's Aunt is there. In the meantime, Charley tries on his costume for the upcoming student production in which he is appearing. While Charley is doing this, Jack's father, Sir Francis Chesney, makes a surprise visit and informs his son that they are actually penniless. Jack suggests that possibly a wealthy marriage could alleviate their problems and suggests that Charley's rich widow Aunt Donna Lucia might just be the woman for his father to wed. All Sir Francis needs to do is charm her when she comes for lunch later that day. The plan seems to be perfect.\nAfter Jack's father leaves, Charley re-enters in costume rehearsing his lines for the school play. It appears that he will be playing a rather mature older woman – much like his Aunt Donna Lucia. Just then, he is informed by telegram that his aunt will not be arriving for lunch. Instead, she will surprise him at a later date. Jack is upset most of all because this will be his last chance to propose to Kitty – tomorrow she leaves for Scotland. The young ladies unexpectedly appear again assuming that a chaperone is there, and in a fit of desperation, Jack suggests that Charley pose as his aunt – anyway he's wearing the costume right now. Charley does pose as his aunt and fools the girls. They cover for Charley saying that he's not feeling well and has retired to his room.\nThe girls' guardian, Mr. Spettigue, comes looking for the girls, and everyone rushes out to hide from him – everyone except Charley who stays to tell Mr. Spettigue that she is \"the only young lady present.\" She finally hits him with her fan and says \"Be gone my good man and don't bother me any longer.\" Utterly baffled and confused, Mr. Spettigue leaves, and the girls and Jack return. Sir Francis then enters the scene and escorts Charley to lunch all ready to woo a rich woman into marriage. Just then, Mr. Spettigue re-enters and sees the girls there just as he suspected. He is quite angry until he learns that this \"woman/chaperone\" who dismissed him only a few moments earlier is actually the wealthy Donna Lucia D'Alvadorez from Brazil – \"where the nuts come from.\" He, too, is smitten by this rich available widow and is ready to make his move. Together, Sir Francis, Charley, and Mr. Spettigue go off to lunch. It's Charley's job to keep them occupied. Jack, Kitty, and Amy all go off to watch the parade and look for Charley.\nThe scene shifts to a street where the students' band is marching. Everyone is excited by what they hear and see. (\"The New Ashmolean Marching Society and Students' Conservatory Band\")\nIn a garden, Charley is returning from having …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Where's Charley?
 
 *Revival musical · opened 19 December 1974 at the Circle in the Square (Broadway), New York*
+
+## Summary
+
+Where's Charley? is a musical with music and lyrics by Frank Loesser and book by George Abbott. The story was based on the 1892 play Charley's Aunt by Brandon Thomas. The musical debuted on Broadway in 1948 and was revived on Broadway and in the West End. Ray Bolger starred, and sang the popular song "Once in Love with Amy".
 
 ## Run
 
@@ -34,8 +289,14 @@ sources:
 | Previewed from | — |
 | Closed | 1975-02-23 |
 | Performances | 78 |
-| Theatre | Circle in the Square (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Circle in the Square (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,10 +311,21 @@ sources:
 | Mr. Spettigue | Tom Aldredge |
 | Reggie | Dennis Cooley |
 | Sir Francis Chesney | Peter Walker |
-| Student | Craig Sandquist, David James Carroll, Jack Neubeck, Leland Schwantes |
-| Young Lady | Jacqueline Clark, Karen Jablons, Martha Deering, Miriam Welch, Pamela Burrell |
+| Student | Craig Sandquist |
+| Student | David James Carroll |
+| Student | Jack Neubeck |
+| Student | Leland Schwantes |
+| Young Lady | Jacqueline Clark |
+| Young Lady | Karen Jablons |
+| Young Lady | Martha Deering |
+| Young Lady | Miriam Welch |
+| Young Lady | Pamela Burrell |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -113,16 +385,40 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Martha Swope |
 | source material (based on play) | Brandon Thomas |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act I
+The setting is Oxford University in the year 1892 where a group of college seniors are bidding farewell to the years gone by ("The Years Before Us"). In his dorm room, graduating Jack Chesney is excitedly talking with his butler, Brassett, making sure that luncheon will be ready for later that afternoon. He is so excited because his roommate, Charley Wykeham, has gone to the train station to meet his aunt, Donna Lucia D'Alvadorez, who is coming in from Brazil for a visit. Having Charley's aunt there as chaperone will make it quite easy for their two girl friends, Kitty Verdun and Amy Spettigue, to come for a visit.
+Charley does return – but without his aunt. Apparently, she never was on the train. After reading her letter more carefully, Charley realizes that he made a mistake – she will be coming on a later one. Not having Charley's aunt there will make it impossible for the girls to stay – no decent girl would remain with two young men unchaperoned. The girls arrive early, and just as expected decide they must leave – not seeing Charley's Aunt Donna Lucia. ("Better Get Out Of Here"). Actually, they are more worried about being caught by their guardian, Mr. Spettigue, (Amy's uncle) who keeps a tight rein on the girls. The girls do leave.
+After the girls' departure, the boys are a bit depressed; nevertheless, they know that the girls will return when Charley's Aunt is there. In the meantime, Charley tries on his costume for the upcoming student production in which he is appearing. While Charley is doing this, Jack's father, Sir Francis Chesney, makes a surprise visit and informs his son that they are actually penniless. Jack suggests that possibly a wealthy marriage could alleviate their problems and suggests that Charley's rich widow Aunt Donna Lucia might just be the woman for his father to wed. All Sir Francis needs to do is charm her when she comes for lunch later that day. The plan seems to be perfect.
+After Jack's father leaves, Charley re-enters in costume rehearsing his lines for the school play. It appears that he will be playing a rather mature older woman – much like his Aunt Donna Lucia. Just then, he is informed by telegram that his aunt will not be arriving for lunch. Instead, she will surprise him at a later date. Jack is upset most of all because this will be his last chance to propose to Kitty – tomorrow she leaves for Scotland. The young ladies unexpectedly appear again assuming that a chaperone is there, and in a fit of desperation, Jack suggests that Charley pose as his aunt – anyway he's wearing the costume right now. Charley does pose as his aunt and fools the girls. They cover for Charley saying that he's not feeling well and has retired to his room.
+The girls' guardian, Mr. Spettigue, comes looking for the girls, and everyone rushes out to hide from him – everyone except Charley who stays to tell Mr. Spettigue that she is "the only young lady present." She finally hits him with her fan and says "Be gone my good man and don't bother me any longer." Utterly baffled and confused, Mr. Spettigue leaves, and the girls and Jack return. Sir Francis then enters the scene and escorts Charley to lunch all ready to woo a rich woman into marriage. Just then, Mr. Spettigue re-enters and sees the girls there just as he suspected. He is quite angry until he learns that this "woman/chaperone" who dismissed him only a few moments earlier is actually the wealthy Donna Lucia D'Alvadorez from Brazil – "where the nuts come from." He, too, is smitten by this rich available widow and is ready to make his move. Together, Sir Francis, Charley, and Mr. Spettigue go off to lunch. It's Charley's job to keep them occupied. Jack, Kitty, and Amy all go off to watch the parade and look for Charley.
+The scene shifts to a street where the students' band is marching. Everyone is excited by what they hear and see. ("The New Ashmolean Marching Society and Students' Conservatory Band")
+In a garden, Charley is returning from having …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Where's Charley?](https://en.wikipedia.org/wiki/Where%27s_Charley%3F) (CC BY-SA).

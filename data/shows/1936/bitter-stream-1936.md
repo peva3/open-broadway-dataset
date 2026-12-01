@@ -1,25 +1,321 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316387"
 title: "Bitter Stream"
 slug: "bitter-stream-1936"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1936-03-30"
-closing_date: null
-preview_date: null
-performances: 61
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Civic Repertory Theatre"
-  city: "New York"
-  id: "7091"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1936-03-30"
+  closing: null
+counts:
+  previews: null
+  performances: 61
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Civic Repertory Theatre"
+      city: "New York"
+      start: "1936-03-30"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Berardo"
+      performer: "Albert Van Dekker"
+      person_id: "2267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Billy Dunkley"
+      person_id: "11504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Santo"
+      performer: "Carlo Conte"
+      person_id: "14470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michel Zompa"
+      performer: "Charles Jordan"
+      person_id: "16536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teofilo"
+      performer: "David Hoffman"
+      person_id: "21852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edward Mann"
+      person_id: "28110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soreanera"
+      performer: "Frances Bavier"
+      person_id: "34544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baldissera"
+      performer: "Frank Conlan"
+      person_id: "35316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farmer From Sulmona"
+      performer: "Franklin Heller"
+      person_id: "36174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harry Davis"
+      person_id: "43893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goriano"
+      performer: "Harry Levian"
+      person_id: "44177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lisabetta"
+      performer: "Hester Sondergaard"
+      person_id: "46916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blackshirt"
+      performer: "Jerry Sylvan"
+      person_id: "55034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Stranger"
+      performer: "John Boruff"
+      person_id: "56933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Circonstantza"
+      performer: "Lee J Cobb"
+      person_id: "65634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elvira"
+      performer: "Lili Eisenlohr Valenty"
+      person_id: "67221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lizzie Cubitt"
+      person_id: "68176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Abacchio"
+      performer: "Malcolm Lee Beggs"
+      person_id: "71772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inspector"
+      performer: "Manart Kippen"
+      person_id: "71844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angelina"
+      performer: "Marjorie Wood"
+      person_id: "74525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Millicent Green"
+      person_id: "79983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farmer"
+      performer: "PA Xantho"
+      person_id: "86501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Paul Marian"
+      person_id: "87810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Regina Kahn"
+      person_id: "91992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Losurdo"
+      performer: "\"ii\" Robert Harris"
+      person_id: "94217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rolla Normund"
+      person_id: "95543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sam Gordon"
+      person_id: "98089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Promoter"
+      performer: "Sidney Packer"
+      person_id: "100141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fillipo"
+      performer: "Sydney Mason"
+      person_id: "102557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scarpone"
+      performer: "Vincent Sherman"
+      person_id: "107470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Della Croce"
+      performer: "Walter Beck"
+      person_id: "108930"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Charles Freidman"
+      person_id: "16309"
+    - department: "design"
+      role: "scenic designer"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+  producers:
+    - role: "producer"
+      name: "Union"
+      person_id: "103934"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Bitter Stream
@@ -34,8 +330,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 61 |
-| Theatre | Civic Repertory Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Civic Repertory Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,7 +351,14 @@ sources:
 | Don Abacchio | Malcolm Lee Beggs |
 | Don Circonstantza | Lee J Cobb |
 | Elvira | Lili Eisenlohr Valenty |
-| Ensemble | Billy Dunkley, Edward Mann, Harry Davis, Lizzie Cubitt, Paul Marian, Regina Kahn, Rolla Normund, Sam Gordon |
+| Ensemble | Billy Dunkley |
+| Ensemble | Edward Mann |
+| Ensemble | Harry Davis |
+| Ensemble | Lizzie Cubitt |
+| Ensemble | Paul Marian |
+| Ensemble | Regina Kahn |
+| Ensemble | Rolla Normund |
+| Ensemble | Sam Gordon |
 | Farmer | PA Xantho |
 | Farmer From Sulmona | Franklin Heller |
 | Fillipo | Sydney Mason |
@@ -66,7 +375,15 @@ sources:
 | Teofilo | David Hoffman |
 | The Stranger | John Boruff |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,25 +403,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Union |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Victor Wolfson |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,137 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11549"
 title: "On Golden Pond"
 slug: "on-golden-pond-1979"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1979-09-12"
-closing_date: "1980-04-20"
-preview_date: null
-performances: 256
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "New Apollo Theatre"
-  city: "New York"
-  id: "7133"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1979-09-12"
+  closing: "1980-04-20"
+counts:
+  previews: null
+  performances: 256
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "New Apollo Theatre"
+      city: "New York"
+      start: "1979-09-12"
+      end: "1980-04-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ethel Thayer"
+      performer: "Frances Sternhagen"
+      person_id: "34832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norman Thayer, Jr."
+      performer: "Tom Aldredge"
+      person_id: "105275"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "sound designer"
+      name: "David S Rapkin"
+      person_id: "22239"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (in association with)"
+      name: "Budd Block"
+      person_id: "13395"
+    - role: "producer"
+      name: "Frederick M Zollo"
+      person_id: "36981"
+  crew:
+    - role: "production stage manager"
+      name: "Daniel Morris"
+      person_id: "21012"
+    - role: "stage manager"
+      name: "Judith Elizabeth Lowry"
+      person_id: "60690"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "On Golden Pond (play)"
+  url: "https://en.wikipedia.org/wiki/On_Golden_Pond_%28play%29"
+  pageid: 106353
+  match_score: 10
+  summary: "On Golden Pond is a 1979 play by Ernest Thompson. It opened on February 28, 1979 at the New Apollo Theatre, where it ran for 126 performances.The plot focuses on an aging couple, Ethel and Norman Thayer, who spend each summer at their home on a lake called Golden Pond. During the year the story takes place, they are visited by their daughter, Chelsea, her fiancé, Billy Ray, and his son, Billy Ray Jr. The play explores Chelsea and Norman's turbulent relationship, and the difficulties faced by a couple in the twilight years of a long marriage.\nThe play was adapted into the 1981 award-winning film of the same name starring Henry Fonda, Katharine Hepburn, and Jane Fonda."
+  plot: "May\nNorman and Ethel arrive at the summer house, finding it in need of repairs. There are hints that Norman is having problems with his memory.\n\nJune\nTo Ethel's chagrin, Norman makes a nominal effort to find a job in the classified ads. The mailman, Charlie, stops by and reminisces about the Thayers' daughter, Chelsea, whom he used to date. A letter arrives from Chelsea saying that she is coming from California with her boyfriend, Bill Ray, to celebrate Norman's 80th birthday. It becomes clearer that Norman is struggling with memory loss, as he continues to forget names and places that should be familiar.\n\nJuly\nChelsea arrives with Bill and his 13-year-old son, Billy Ray Jr. Chelsea asks her parents if Billy Jr. can stay with them while she and Bill go to Europe. Ethel and a reluctant Norman agree to house Billy Jr. for the summer.\n\nAugust\nNorman and Billy Jr. have become friends, and spend much of their time fishing. Chelsea returns, and reveals that she and Bill are now married. Ethel shows her impatience with Chelsea's habit of bitterly harping on the past. Chelsea confronts her father about their troubled relationship, and the two have a reconciliation.\n\nSeptember\nNorman and Ethel are packing to leave for the winter. Chelsea calls, and they agree to go visit her in California. Norman seems to suffer a heart attack while picking up a box of his mother-in-law's heavy china, but recovers, and the pair leave their home on Golden Pond."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # On Golden Pond
 
 *Original play · opened 12 September 1979 at the New Apollo Theatre, New York*
+
+## Summary
+
+On Golden Pond is a 1979 play by Ernest Thompson. It opened on February 28, 1979 at the New Apollo Theatre, where it ran for 126 performances.The plot focuses on an aging couple, Ethel and Norman Thayer, who spend each summer at their home on a lake called Golden Pond. During the year the story takes place, they are visited by their daughter, Chelsea, her fiancé, Billy Ray, and his son, Billy Ray Jr. The play explores Chelsea and Norman's turbulent relationship, and the difficulties faced by a couple in the twilight years of a long marriage.
+The play was adapted into the 1981 award-winning film of the same name starring Henry Fonda, Katharine Hepburn, and Jane Fonda.
 
 ## Run
 
@@ -34,8 +141,14 @@ sources:
 | Previewed from | — |
 | Closed | 1980-04-20 |
 | Performances | 256 |
-| Theatre | New Apollo Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | New Apollo Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +157,19 @@ sources:
 | Ethel Thayer | Frances Sternhagen |
 | Norman Thayer, Jr. | Tom Aldredge |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -71,6 +196,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Daniel Morris |
 | stage manager | Judith Elizabeth Lowry |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -80,17 +209,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre operator | Midtown Theatre Corporation |
 | theatre owner | The Brandt Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+May
+Norman and Ethel arrive at the summer house, finding it in need of repairs. There are hints that Norman is having problems with his memory.
+
+June
+To Ethel's chagrin, Norman makes a nominal effort to find a job in the classified ads. The mailman, Charlie, stops by and reminisces about the Thayers' daughter, Chelsea, whom he used to date. A letter arrives from Chelsea saying that she is coming from California with her boyfriend, Bill Ray, to celebrate Norman's 80th birthday. It becomes clearer that Norman is struggling with memory loss, as he continues to forget names and places that should be familiar.
+
+July
+Chelsea arrives with Bill and his 13-year-old son, Billy Ray Jr. Chelsea asks her parents if Billy Jr. can stay with them while she and Bill go to Europe. Ethel and a reluctant Norman agree to house Billy Jr. for the summer.
+
+August
+Norman and Billy Jr. have become friends, and spend much of their time fishing. Chelsea returns, and reveals that she and Bill are now married. Ethel shows her impatience with Chelsea's habit of bitterly harping on the past. Chelsea confronts her father about their troubled relationship, and the two have a reconciliation.
+
+September
+Norman and Ethel are packing to leave for the winter. Chelsea calls, and they agree to go visit her in California. Norman seems to suffer a heart attack while picking up a box of his mother-in-law's heavy china, but recovers, and the pair leave their home on Golden Pond.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [On Golden Pond (play)](https://en.wikipedia.org/wiki/On_Golden_Pond_%28play%29) (CC BY-SA).

@@ -1,30 +1,215 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323080"
 title: "Never Too Late"
 slug: "never-too-late-1962"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1962-11-26"
-closing_date: "1965-04-24"
-preview_date: null
-performances: 1007
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Playhouse Theatre"
-  city: "New York"
-  id: "5301"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1962-11-26"
+  closing: "1965-04-24"
+counts:
+  previews: null
+  performances: 1007
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Playhouse Theatre"
+      city: "New York"
+      start: "1962-11-26"
+      end: "1965-04-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Policeman"
+      performer: "Ed Griffith"
+      person_id: "26569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "Fran Sharon"
+      person_id: "34498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. James Kimbrough"
+      performer: "House Jameson"
+      person_id: "47338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor Crane"
+      performer: "John Alexander"
+      person_id: "56758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace Kimbrough"
+      performer: "Leona Maricle"
+      person_id: "66311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace Kimbrough"
+      performer: "Lorraine MacMartin"
+      person_id: "68746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith Lambert"
+      performer: "Maureen O'Sullivan"
+      person_id: "77083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "Nancy Donohue"
+      person_id: "83464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie"
+      performer: "Orson Bean"
+      person_id: "86175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Lambert"
+      performer: "Paul Ford"
+      person_id: "87607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Foley"
+      performer: "Wallace Engelhardt"
+      person_id: "108820"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "direction"
+      role: "director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "choreographer"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "costume designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+  producers:
+    - role: "producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+  crew:
+    - role: "stage manager"
+      name: "Wallace Engelhardt"
+      person_id: "108820"
+    - role: "production stage manager"
+      name: "Wally Peterson"
+      person_id: "108881"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Never Too Late (play)"
+  url: "https://en.wikipedia.org/wiki/Never_Too_Late_%28play%29"
+  pageid: 38697171
+  match_score: 13
+  summary: "Never Too Late is a 1962 Broadway play by Sumner Arthur Long.\nNever Too Late starred Paul Ford and Maureen O'Sullivan as Harry and Edith Lambert, a middle-aged couple about to become parents once again. Starring as the couple's adult daughter Kate and her husband Charlie Clinton were Fran Sharon and Orson Bean, as well as Leona Maricle and House Jameson as Grace and James Kimbrough."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Never Too Late
 
 *Original play · opened 26 November 1962 at the Playhouse Theatre, New York*
+
+## Summary
+
+Never Too Late is a 1962 Broadway play by Sumner Arthur Long.
+Never Too Late starred Paul Ford and Maureen O'Sullivan as Harry and Edith Lambert, a middle-aged couple about to become parents once again. Starring as the couple's adult daughter Kate and her husband Charlie Clinton were Fran Sharon and Orson Bean, as well as Leona Maricle and House Jameson as Grace and James Kimbrough.
 
 ## Run
 
@@ -34,8 +219,14 @@ sources:
 | Previewed from | — |
 | Closed | 1965-04-24 |
 | Performances | 1,007 |
-| Theatre | Playhouse Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Playhouse Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,14 +235,20 @@ sources:
 | Charlie | Orson Bean |
 | Dr. James Kimbrough | House Jameson |
 | Edith Lambert | Maureen O'Sullivan |
-| Grace Kimbrough | Leona Maricle, Lorraine MacMartin |
+| Grace Kimbrough | Leona Maricle |
+| Grace Kimbrough | Lorraine MacMartin |
 | Harry Lambert | Paul Ford |
-| Kate | Fran Sharon, Nancy Donohue |
+| Kate | Fran Sharon |
+| Kate | Nancy Donohue |
 | Mayor Crane | John Alexander |
 | Mr. Foley | Wallace Engelhardt |
 | Policeman | Ed Griffith |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -91,6 +288,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Wally Peterson |
 | stage manager | Wallace Engelhardt |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,17 +299,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to mr. abbott | Judith Abbott |
 | playwright | Sumner Arthur Long |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Never Too Late (play)](https://en.wikipedia.org/wiki/Never_Too_Late_%28play%29) (CC BY-SA).

@@ -1,25 +1,195 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315066"
 title: "Mimie Scheller"
 slug: "mimie-scheller-1936"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1936-09-30"
-closing_date: null
-preview_date: null
-performances: 29
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ritz Theatre"
-  city: "New York"
-  id: "7057"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1936-09-30"
+  closing: null
+counts:
+  previews: null
+  performances: 29
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ritz Theatre"
+      city: "New York"
+      start: "1936-09-30"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Matron Winthrop"
+      performer: "Ann Williams"
+      person_id: "5465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mimie Scheller"
+      performer: "Ara Gerald"
+      person_id: "6426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Len Shay"
+      performer: "Bigelow Sayre"
+      person_id: "11016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Matthews"
+      performer: "Calvin Thomas"
+      person_id: "14026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hank Fisher"
+      performer: "Conrad Cantzen"
+      person_id: "19494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Healy"
+      performer: "Edward Blaine"
+      person_id: "27706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Williams"
+      performer: "Gordon McCracken"
+      person_id: "41314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Warden"
+      performer: "Herbert Warren"
+      person_id: "46752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chaplain"
+      performer: "John Davis"
+      person_id: "57236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy Warden"
+      performer: "John Vosburgh"
+      person_id: "58744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matron Marsh"
+      performer: "Marie Curtis"
+      person_id: "73402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike Pratt"
+      performer: "Morgan Conway"
+      person_id: "81789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prison Physician"
+      performer: "Richard Allen"
+      person_id: "92466"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Dickson Morgan"
+      person_id: "23558"
+    - department: "design"
+      role: "scenic designer"
+      name: "Cirker  Robbins"
+      person_id: "18277"
+  producers:
+    - role: "producer"
+      name: "Ned Jakobs"
+      person_id: "84046"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Mimie Scheller
@@ -34,8 +204,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 29 |
-| Theatre | Ritz Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ritz Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -55,7 +231,15 @@ sources:
 | Warden | Herbert Warren |
 | Williams | Gordon McCracken |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -75,19 +259,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ned Jakobs |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

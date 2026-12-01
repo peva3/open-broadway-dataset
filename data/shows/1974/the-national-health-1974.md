@@ -1,30 +1,305 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323612"
 title: "The National Health"
 slug: "the-national-health-1974"
+aliases: []
 show_type: null
 production_type: null
-opening_date: "1974-10-10"
-closing_date: "1974-11-23"
-preview_date: null
-performances: 53
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Circle in the Square"
-  city: "New York"
-  id: "5230"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1974-10-10"
+  closing: "1974-11-23"
+counts:
+  previews: null
+  performances: 53
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Circle in the Square (Broadway)"
+      city: "New York"
+      start: "1974-10-10"
+      end: "1974-11-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Nurses and Orderlies"
+      performer: "Alice Nagel"
+      person_id: "3401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurses and Orderlies"
+      performer: "Carlos Carrasco"
+      person_id: "14498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurses and Orderlies"
+      performer: "Christina Whitmore"
+      person_id: "17883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurses and Orderlies"
+      performer: "David Derosa"
+      person_id: "21669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chaplain"
+      performer: "David H Leary"
+      person_id: "21809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mackie"
+      performer: "Emery Battis"
+      person_id: "30564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Foster"
+      performer: "George Taylor"
+      person_id: "39470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Loach"
+      performer: "John Braden"
+      person_id: "56950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matron"
+      performer: "Joyce Ebert"
+      person_id: "60504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barnet"
+      performer: "Leonard Frey"
+      person_id: "66374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flagg"
+      performer: "Louis Beachner"
+      person_id: "68994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman"
+      performer: "Mary Fogarty"
+      person_id: "75771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse Lake"
+      performer: "Olivia Cole"
+      person_id: "86013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ken"
+      performer: "Paul Rudd"
+      person_id: "87956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Boyd"
+      performer: "Richard McKenzie"
+      person_id: "92975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ash"
+      performer: "Richard Venture"
+      person_id: "93218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Staff Nurse Norton"
+      performer: "Rita Moreno"
+      person_id: "93511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neil"
+      performer: "Sean G Griffin"
+      person_id: "99132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Bird"
+      performer: "Shirley Bryan"
+      person_id: "99893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tyler"
+      performer: "Stephen Mendillo"
+      person_id: "101346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse Sweet"
+      performer: "Suzanne Lederer"
+      person_id: "102356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "West Indian Student"
+      performer: "Tazewell Thompson"
+      person_id: "103148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister McPhee"
+      performer: "Veronica Castang"
+      person_id: "107031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rees"
+      performer: "William Swetland"
+      person_id: "111562"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Terrence Sherman"
+      person_id: "103498"
+    - department: "direction"
+      role: "director"
+      name: "Arvin Brown"
+      person_id: "7444"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ronald Wallace"
+      person_id: "95820"
+    - department: "design"
+      role: "scenic designer"
+      name: "Virginia Dancy Webb"
+      person_id: "107846"
+    - department: "design"
+      role: "costume designer"
+      name: "Whitney Blausen"
+      person_id: "109802"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "Anne Keefe"
+      person_id: "5847"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The National Health"
+  url: "https://en.wikipedia.org/wiki/The_National_Health"
+  pageid: 36216093
+  match_score: 4
+  summary: "The National Health may refer to:\n\nThe National Health (play), a 1969 British play written by Peter Nichols\nThe National Health (film), the 1973 movie adaptation of the play\nThe National Health (album), a 2012 album by English band Maxïmo Park\nNational Health, an English progressive rock band associated with the Canterbury scene\nNational Health (album), their debut album, 1978\n\"National Health\", a song by the Kinks from their 1979 album Low Budget"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The National Health
 
 *Production · opened 10 October 1974 at the Circle in the Square (Broadway), New York*
+
+## Summary
+
+The National Health may refer to:
+
+The National Health (play), a 1969 British play written by Peter Nichols
+The National Health (film), the 1973 movie adaptation of the play
+The National Health (album), a 2012 album by English band Maxïmo Park
+National Health, an English progressive rock band associated with the Canterbury scene
+National Health (album), their debut album, 1978
+"National Health", a song by the Kinks from their 1979 album Low Budget
 
 ## Run
 
@@ -34,8 +309,14 @@ sources:
 | Previewed from | — |
 | Closed | 1974-11-23 |
 | Performances | 53 |
-| Theatre | Circle in the Square (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Circle in the Square (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -55,7 +336,10 @@ sources:
 | Neil | Sean G Griffin |
 | Nurse Lake | Olivia Cole |
 | Nurse Sweet | Suzanne Lederer |
-| Nurses and Orderlies | Alice Nagel, Carlos Carrasco, Christina Whitmore, David Derosa |
+| Nurses and Orderlies | Carlos Carrasco |
+| Nurses and Orderlies | Christina Whitmore |
+| Nurses and Orderlies | David Derosa |
+| Nurses and Orderlies | Alice Nagel |
 | Rees | William Swetland |
 | Sister McPhee | Veronica Castang |
 | Staff Nurse Norton | Rita Moreno |
@@ -63,7 +347,11 @@ sources:
 | West Indian Student | Tazewell Thompson |
 | Woman | Mary Fogarty |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -101,6 +389,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Anne Keefe |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -109,17 +401,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Peter Nichols |
 | production photographer | Martha Swope |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The National Health](https://en.wikipedia.org/wiki/The_National_Health) (CC BY-SA).

@@ -1,25 +1,232 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323786"
 title: "The Queen and the Rebels"
 slug: "the-queen-and-the-rebels-1982"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1982-09-30"
-closing_date: "1982-11-07"
-preview_date: null
-performances: 45
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1982-09-30"
+  closing: "1982-11-07"
+counts:
+  previews: null
+  performances: 45
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1982-09-30"
+      end: "1982-11-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Maupa"
+      performer: "Anthony DeFonte"
+      person_id: "6158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabetta"
+      performer: "Betty Miller"
+      person_id: "10739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Campbell Scott"
+      person_id: "14108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Boy"
+      performer: "Christopher Garvin"
+      person_id: "18076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Biante"
+      performer: "Clarence Felder"
+      person_id: "18610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Argia"
+      performer: "Colleen Dewhurst"
+      person_id: "19352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Engineer"
+      performer: "Donald Gantry"
+      person_id: "24250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Traveller"
+      performer: "Etain O'Malley"
+      person_id: "31908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Traveller"
+      performer: "Fiddle Viracola"
+      person_id: "33742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Traveller"
+      performer: "Jack R Marks"
+      person_id: "50578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Traveller"
+      performer: "Jeffrey Holt Gardner"
+      person_id: "54305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Marek Johnson"
+      person_id: "72254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Traveller"
+      performer: "Peter Michael Goetz"
+      person_id: "89337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Raim"
+      performer: "Scott Hylands"
+      person_id: "98994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Porter"
+      performer: "Seán Griffin"
+      person_id: "99398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Stanley Tucci"
+      person_id: "100968"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "circle in the square pr director"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - department: "direction"
+      role: "director"
+      name: "Waris Hussein"
+      person_id: "109454"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "lighting designer"
+      name: "John McLain"
+      person_id: "58126"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (by special arrangement with)"
+      name: "Lita Starr"
+      person_id: "68095"
+  crew:
+    - role: "stage manager"
+      name: "Buzz Cohen"
+      person_id: "13614"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Queen and the Rebels
@@ -34,8 +241,14 @@ sources:
 | Previewed from | — |
 | Closed | 1982-11-07 |
 | Performances | 45 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,12 +261,25 @@ sources:
 | General Biante | Clarence Felder |
 | Maupa | Anthony DeFonte |
 | Raim | Scott Hylands |
-| Soldier | Campbell Scott, Marek Johnson, Stanley Tucci |
+| Soldier | Stanley Tucci |
+| Soldier | Campbell Scott |
+| Soldier | Marek Johnson |
 | The Boy | Christopher Garvin |
 | The Porter | Seán Griffin |
-| Traveller | Etain O'Malley, Fiddle Viracola, Jack R Marks, Jeffrey Holt Gardner |
+| Traveller | Etain O'Malley |
+| Traveller | Fiddle Viracola |
+| Traveller | Jack R Marks |
+| Traveller | Jeffrey Holt Gardner |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,6 +313,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Buzz Cohen |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +325,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Ugo Betti |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

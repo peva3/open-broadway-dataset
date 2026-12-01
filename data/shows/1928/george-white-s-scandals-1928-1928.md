@@ -1,31 +1,696 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4759"
 title: "George White's Scandals [1928]"
 slug: "george-white-s-scandals-1928-1928"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1928-07-02"
-closing_date: null
-preview_date: null
-performances: 240
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Apollo Theatre"
-  city: "London"
-  id: "5355"
-  verified: false
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-07-02"
+  closing: null
+counts:
+  previews: null
+  performances: 240
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Apollo Theatre"
+        city: "London"
+        start: "1928-07-02"
+        end: null
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Alice Lorraine"
+      person_id: "3361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Alvina Carson"
+      person_id: "4115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ann Hardman"
+      person_id: "5288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ann Pennington"
+      person_id: "5385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Arnol Johnson's Band"
+      person_id: "6692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Arthur Cardinal"
+      person_id: "6903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Arthur Page"
+      person_id: "7225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Barbara Bright"
+      person_id: "8149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Belle Osborne"
+      person_id: "9099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bernice  Emily"
+      person_id: "9723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Beryl Collinson"
+      person_id: "10112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Boots Mallory"
+      person_id: "12467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Catherine NaVarro"
+      person_id: "15433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Catherine Reynolds"
+      person_id: "15445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dolly Gilbert"
+      person_id: "23749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy Dawn"
+      person_id: "24996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy Stewart"
+      person_id: "25413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Edna Rabbe"
+      person_id: "27530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ednamay French"
+      person_id: "27592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Elise Gerndon"
+      person_id: "29423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Elm City Four"
+      person_id: "30129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Elsie Duffy"
+      person_id: "30326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Elsie St Clare"
+      person_id: "30434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eugene Howard"
+      person_id: "32365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Florence Robinson"
+      person_id: "34233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Frances Lyle"
+      person_id: "34728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Frances Williams"
+      person_id: "34878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "George White Girls"
+      person_id: "39605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Georgia Lerch"
+      person_id: "39735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Geraldine Wright"
+      person_id: "40020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gertrude Smith"
+      person_id: "40369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gladys Astor"
+      person_id: "40715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gloria Murray"
+      person_id: "41115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gloria O'Neil"
+      person_id: "41120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Harry Morrissey"
+      person_id: "44256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Harry Richman"
+      person_id: "44340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Hastings Twins"
+      person_id: "44617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Helen Howe"
+      person_id: "45294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Isabel Mohr"
+      person_id: "48924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ivena Hall"
+      person_id: "49148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ivy Gayner"
+      person_id: "49175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jacqueline Feeley"
+      person_id: "50950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "James Carty"
+      person_id: "51320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jean Cutler"
+      person_id: "53500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jo Navarro"
+      person_id: "55773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "June MacCloy"
+      person_id: "61459"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kathryn Cathcart"
+      person_id: "62596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Laverta McCormack"
+      person_id: "65223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lilyan Sabolis"
+      person_id: "67685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lois Eckhart"
+      person_id: "68316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Louise Newman"
+      person_id: "69567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mabel Hill"
+      person_id: "71015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Margaret Manners"
+      person_id: "72547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Margie O'Shea"
+      person_id: "72834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marie Cole"
+      person_id: "73392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marie Keve"
+      person_id: "73545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marion Cutler"
+      person_id: "74012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marion Dickson"
+      person_id: "74018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marion Martin"
+      person_id: "74139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marjorie Barley"
+      person_id: "74314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marjorie Gilbet"
+      person_id: "74396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mary Brown"
+      person_id: "75632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "May Slattery"
+      person_id: "77777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mildred Ott"
+      person_id: "79845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mitzi Hayes"
+      person_id: "81234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Muriel LeCount"
+      person_id: "82957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pearl Bradley"
+      person_id: "88356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Peggy Moseley"
+      person_id: "88639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rae Davis"
+      person_id: "90913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Renee Johnson"
+      person_id: "92201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rose Perfect"
+      person_id: "96207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Russell Markert Dancers"
+      person_id: "96978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ruth Goodwin"
+      person_id: "97177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sally Parsons"
+      person_id: "97969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Selma Freeman"
+      person_id: "99235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tom Patricola"
+      person_id: "105553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Violet Carson"
+      person_id: "107633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Blanche"
+      person_id: "110263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William O'Neal"
+      person_id: "111256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Willie Howard"
+      person_id: "111763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Wynne Lark"
+      person_id: "112172"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "B G DeSylva"
+      person_id: "7917"
+    - department: "music"
+      role: "musical director"
+      name: "William Daly"
+      person_id: "110464"
+    - department: "direction"
+      role: "art director"
+      name: "Gustave Weidhaus"
+      person_id: "42286"
+    - department: "design"
+      role: "costume designer"
+      name: "Charles Le Maire"
+      person_id: "16630"
+  producers:
+    - role: "producer"
+      name: "George White"
+      person_id: "39604"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "George White's Scandals"
+  url: "https://en.wikipedia.org/wiki/George_White%27s_Scandals"
+  pageid: 2477799
+  match_score: 5
+  summary: "George White's Scandals were a long-running string of Broadway revues produced by George White that ran from 1919–1939, modeled after the Ziegfeld Follies. The \"Scandals\" launched the careers of many entertainers, including W. C. Fields, the Three Stooges, Ray Bolger, Helen Morgan, Ethel Merman, Ann Miller, Eleanor Powell, Bert Lahr and Rudy Vallée. Louise Brooks, Dolores Costello,  Barbara Pepper, and Alice Faye got their show business start as lavishly (or scantily) dressed chorus girls strutting to the \"Scandal Walk\". The Black Bottom, danced by Ziegfeld Follies star Ann Pennington and Tom Patricola, touched off a national dance craze. \nSeveral dozen of George Gershwin's songs first appeared in the 1920–24 editions of Scandals, mostly with lyricists Arthur Jackson for the first two years and Buddy De Sylva and E. Ray Goetz thereafter. Two of these songs became standards: \"Stairway to Paradise\" (1922, lyrics by De Sylva and Ira Gershwin under his early pseudonym, \"Arthur Francis\") and \"Somebody Loves Me\" (1924, lyrics by Ballard MacDonald and De Sylva). George Gershwin and De Sylva's twenty-minute opera Blue Monday was first performed in the 1922 edition but dropped after …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # George White's Scandals [1928]
 
 *Original revue · opened 02 July 1928 at the Apollo Theatre, London*
+
+## Summary
+
+George White's Scandals were a long-running string of Broadway revues produced by George White that ran from 1919–1939, modeled after the Ziegfeld Follies. The "Scandals" launched the careers of many entertainers, including W. C. Fields, the Three Stooges, Ray Bolger, Helen Morgan, Ethel Merman, Ann Miller, Eleanor Powell, Bert Lahr and Rudy Vallée. Louise Brooks, Dolores Costello,  Barbara Pepper, and Alice Faye got their show business start as lavishly (or scantily) dressed chorus girls strutting to the "Scandal Walk". The Black Bottom, danced by Ziegfeld Follies star Ann Pennington and Tom Patricola, touched off a national dance craze. 
+Several dozen of George Gershwin's songs first appeared in the 1920–24 editions of Scandals, mostly with lyricists Arthur Jackson for the first two years and Buddy De Sylva and E. Ray Goetz thereafter. Two of these songs became standards: "Stairway to Paradise" (1922, lyrics by De Sylva and Ira Gershwin under his early pseudonym, "Arthur Francis") and "Somebody Loves Me" (1924, lyrics by Ballard MacDonald and De Sylva). George Gershwin and De Sylva's twenty-minute opera Blue Monday was first performed in the 1922 edition but dropped after …
 
 ## Run
 
@@ -35,16 +700,110 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 240 |
-| Theatre | Apollo Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | open-ended |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Apollo Theatre | London | 1928-07-02 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Alice Lorraine, Alvina Carson, Ann Hardman, Ann Pennington, Arnol Johnson's Band, Arthur Cardinal, Arthur Page, Barbara Bright, Belle Osborne, Bernice  Emily, Beryl Collinson, Boots Mallory, Catherine NaVarro, Catherine Reynolds, Dolly Gilbert, Dorothy Dawn, Dorothy Stewart, Edna Rabbe, Ednamay French, Elise Gerndon, Elm City Four, Elsie Duffy, Elsie St Clare, Eugene Howard, Florence Robinson, Frances Lyle, Frances Williams, George White Girls, Georgia Lerch, Geraldine Wright, Gertrude Smith, Gladys Astor, Gloria Murray, Gloria O'Neil, Harry Morrissey, Harry Richman, Hastings Twins, Helen Howe, Isabel Mohr, Ivena Hall, Ivy Gayner, Jacqueline Feeley, James Carty, Jean Cutler, Jo Navarro, June MacCloy, Kathryn Cathcart, Laverta McCormack, Lilyan Sabolis, Lois Eckhart, Louise Newman, Mabel Hill, Margaret Manners, Margie O'Shea, Marie Cole, Marie Keve, Marion Cutler, Marion Dickson, Marion Martin, Marjorie Barley, Marjorie Gilbet, Mary Brown, May Slattery, Mildred Ott, Mitzi Hayes, Muriel LeCount, Pearl Bradley, Peggy Moseley, Rae Davis, Renee Johnson, Rose Perfect, Russell Markert Dancers, Ruth Goodwin, Sally Parsons, Selma Freeman, Tom Patricola, Violet Carson, William Blanche, William O'Neal, Willie Howard, Wynne Lark |
+| Performer | Beryl Collinson |
+| Performer | Tom Patricola |
+| Performer | Violet Carson |
+| Performer | William Blanche |
+| Performer | William O'Neal |
+| Performer | Willie Howard |
+| Performer | Wynne Lark |
+| Performer | Boots Mallory |
+| Performer | Catherine NaVarro |
+| Performer | Catherine Reynolds |
+| Performer | Dolly Gilbert |
+| Performer | Dorothy Dawn |
+| Performer | Dorothy Stewart |
+| Performer | Edna Rabbe |
+| Performer | Ednamay French |
+| Performer | Elise Gerndon |
+| Performer | Elm City Four |
+| Performer | Elsie Duffy |
+| Performer | Elsie St Clare |
+| Performer | Eugene Howard |
+| Performer | Alice Lorraine |
+| Performer | Florence Robinson |
+| Performer | Frances Lyle |
+| Performer | Frances Williams |
+| Performer | George White Girls |
+| Performer | Georgia Lerch |
+| Performer | Geraldine Wright |
+| Performer | Gertrude Smith |
+| Performer | Gladys Astor |
+| Performer | Gloria Murray |
+| Performer | Gloria O'Neil |
+| Performer | Alvina Carson |
+| Performer | Harry Morrissey |
+| Performer | Harry Richman |
+| Performer | Hastings Twins |
+| Performer | Helen Howe |
+| Performer | Isabel Mohr |
+| Performer | Ivena Hall |
+| Performer | Ivy Gayner |
+| Performer | Jacqueline Feeley |
+| Performer | James Carty |
+| Performer | Ann Hardman |
+| Performer | Jean Cutler |
+| Performer | Ann Pennington |
+| Performer | Jo Navarro |
+| Performer | June MacCloy |
+| Performer | Kathryn Cathcart |
+| Performer | Laverta McCormack |
+| Performer | Arnol Johnson's Band |
+| Performer | Lilyan Sabolis |
+| Performer | Lois Eckhart |
+| Performer | Arthur Cardinal |
+| Performer | Louise Newman |
+| Performer | Mabel Hill |
+| Performer | Arthur Page |
+| Performer | Margaret Manners |
+| Performer | Margie O'Shea |
+| Performer | Marie Cole |
+| Performer | Marie Keve |
+| Performer | Marion Cutler |
+| Performer | Marion Dickson |
+| Performer | Marion Martin |
+| Performer | Marjorie Barley |
+| Performer | Marjorie Gilbet |
+| Performer | Mary Brown |
+| Performer | May Slattery |
+| Performer | Mildred Ott |
+| Performer | Mitzi Hayes |
+| Performer | Barbara Bright |
+| Performer | Muriel LeCount |
+| Performer | Pearl Bradley |
+| Performer | Peggy Moseley |
+| Performer | Rae Davis |
+| Performer | Belle Osborne |
+| Performer | Renee Johnson |
+| Performer | Rose Perfect |
+| Performer | Russell Markert Dancers |
+| Performer | Ruth Goodwin |
+| Performer | Bernice  Emily |
+| Performer | Sally Parsons |
+| Performer | Selma Freeman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -71,20 +830,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | George White |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Listed theatre is in London, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [George White's Scandals](https://en.wikipedia.org/wiki/George_White%27s_Scandals) (CC BY-SA).

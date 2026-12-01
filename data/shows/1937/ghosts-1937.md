@@ -1,31 +1,119 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-313902"
 title: "Ghosts"
 slug: "ghosts-1937"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1937-03-21"
-closing_date: null
-preview_date: null
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vanderbilt Theatre"
-  city: "New York"
-  id: "5086"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1937-03-21"
+  closing: null
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vanderbilt Theatre"
+      city: "New York"
+      start: "1937-03-21"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast: []
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Giuseppe Sterni"
+      person_id: "40698"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Ghosts (play)"
+  url: "https://en.wikipedia.org/wiki/Ghosts_%28play%29"
+  pageid: 555588
+  match_score: 8
+  summary: "Ghosts (Danish: Gengangere) is a play by the Norwegian playwright Henrik Ibsen. It was written in Danish and published in 1881, and first staged in 1882 in Chicago, Illinois, US, performed in Danish. \nLike many of Ibsen's plays, Ghosts is a scathing commentary on 19th-century morality. Because of its subject matter, which includes religion, venereal disease, incest, and euthanasia, it immediately generated strong controversy and adverse criticism. \nSince then, the play has come to be considered a \"great play\" that historically holds a position of \"immense importance\".\nTheater critic Maurice Valency wrote in 1963, \"From the standpoint of modern tragedy Ghosts strikes off in a new direction.... Regular tragedy dealt mainly with the unhappy consequences of breaking the moral code. Ghosts, on the contrary, deals with the consequences of not breaking it.\"\nIbsen disliked the English translator William Archer's use of the word \"Ghosts\" as the play's title, as the Danish or Norwegian Gengangere would be more accurately translated as \"The Revenants\", which literally means \"The Ones Who Return\"."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-cast"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No cast credits recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Ghosts
 
 *Revival play · opened 21 March 1937 at the Vanderbilt Theatre, New York*
+
+## Summary
+
+Ghosts (Danish: Gengangere) is a play by the Norwegian playwright Henrik Ibsen. It was written in Danish and published in 1881, and first staged in 1882 in Chicago, Illinois, US, performed in Danish. 
+Like many of Ibsen's plays, Ghosts is a scathing commentary on 19th-century morality. Because of its subject matter, which includes religion, venereal disease, incest, and euthanasia, it immediately generated strong controversy and adverse criticism. 
+Since then, the play has come to be considered a "great play" that historically holds a position of "immense importance".
+Theater critic Maurice Valency wrote in 1963, "From the standpoint of modern tragedy Ghosts strikes off in a new direction.... Regular tragedy dealt mainly with the unhappy consequences of breaking the moral code. Ghosts, on the contrary, deals with the consequences of not breaking it."
+Ibsen disliked the English translator William Archer's use of the word "Ghosts" as the play's title, as the Danish or Norwegian Gengangere would be more accurately translated as "The Revenants", which literally means "The Ones Who Return".
 
 ## Run
 
@@ -35,8 +123,26 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | unknown |
-| Theatre | Vanderbilt Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vanderbilt Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
+
+## Cast
+
+No cast credits recorded.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -44,11 +150,23 @@ sources:
 | --- | --- |
 | director | Giuseppe Sterni |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -56,21 +174,38 @@ sources:
 | --- | --- |
 | playwright | Henrik Ibsen |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
-- No performance count recorded.
+- No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-cast`, `no-understudies`
+Flags: `no-cast`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Ghosts (play)](https://en.wikipedia.org/wiki/Ghosts_%28play%29) (CC BY-SA).

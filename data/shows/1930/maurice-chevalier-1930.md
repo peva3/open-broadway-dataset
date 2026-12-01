@@ -1,30 +1,122 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2168"
 title: "Maurice Chevalier"
 slug: "maurice-chevalier-1930"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1930-03-30"
-closing_date: null
-preview_date: null
-performances: 18
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Fulton Theatre"
-  city: "New York"
-  id: "7238"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1930-03-30"
+  closing: null
+counts:
+  previews: null
+  performances: 18
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Fulton Theatre"
+      city: "New York"
+      start: "1930-03-30"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Maurice Chevalier"
+      person_id: "77118"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Irving Actman"
+      person_id: "48714"
+  producers:
+    - role: "producer"
+      name: "Charles Dillingham"
+      person_id: "16177"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Maurice Chevalier"
+  url: "https://en.wikipedia.org/wiki/Maurice_Chevalier"
+  pageid: 61159
+  match_score: 7
+  summary: "Maurice Auguste Chevalier (French: [mɔʁis ʃəvalje]; 12 September 1888 – 1 January 1972) was a French singer, actor, and entertainer. He is best known for his signature songs, including \"Livin' In The Sunlight\", \"Valentine\", \"Louise\", \"Mimi\", and \"Thank Heaven for Little Girls\", and for his films, including The Love Parade, The Big Pond, The Smiling Lieutenant, One Hour with You, and Love Me Tonight. His trademark attire was a boater hat and tuxedo.\nChevalier was born in Paris. He made his name as a star of musical comedy, appearing in public as a singer and dancer at an early age before working in menial jobs as a teenager. In 1909, he became the partner of the biggest female star in France at the time, Fréhel. Although their relationship was brief, she secured him his first major engagement, as a mimic and a singer in l'Alcazar in Marseille, for which he received critical acclaim by French theatre critics. In 1917, he discovered jazz and ragtime and went to London, where he found new success at the Palace Theatre.\nAfter this, he toured the United States, where he met the American composers George Gershwin and Irving Berlin and brought the operetta Dédé to Broadway in 1922. He …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Maurice Chevalier
 
 *Original production · opened 30 March 1930 at the Fulton Theatre, New York*
+
+## Summary
+
+Maurice Auguste Chevalier (French: [mɔʁis ʃəvalje]; 12 September 1888 – 1 January 1972) was a French singer, actor, and entertainer. He is best known for his signature songs, including "Livin' In The Sunlight", "Valentine", "Louise", "Mimi", and "Thank Heaven for Little Girls", and for his films, including The Love Parade, The Big Pond, The Smiling Lieutenant, One Hour with You, and Love Me Tonight. His trademark attire was a boater hat and tuxedo.
+Chevalier was born in Paris. He made his name as a star of musical comedy, appearing in public as a singer and dancer at an early age before working in menial jobs as a teenager. In 1909, he became the partner of the biggest female star in France at the time, Fréhel. Although their relationship was brief, she secured him his first major engagement, as a mimic and a singer in l'Alcazar in Marseille, for which he received critical acclaim by French theatre critics. In 1917, he discovered jazz and ragtime and went to London, where he found new success at the Palace Theatre.
+After this, he toured the United States, where he met the American composers George Gershwin and Irving Berlin and brought the operetta Dédé to Broadway in 1922. He …
 
 ## Run
 
@@ -34,8 +126,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 18 |
-| Theatre | Fulton Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Fulton Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +141,11 @@ sources:
 | --- | --- |
 | Performer | Maurice Chevalier |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -51,25 +153,63 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | composer | Irving Actman |
 
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Charles Dillingham |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Maurice Chevalier](https://en.wikipedia.org/wiki/Maurice_Chevalier) (CC BY-SA).

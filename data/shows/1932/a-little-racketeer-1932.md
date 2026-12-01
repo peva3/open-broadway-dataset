@@ -1,25 +1,443 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5672"
 title: "A Little Racketeer"
 slug: "a-little-racketeer-1932"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1932-01-18"
-closing_date: null
-preview_date: null
-performances: 48
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "44th Street Theatre"
-  city: "New York"
-  id: "7488"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1932-01-18"
+  closing: null
+counts:
+  previews: null
+  performances: 48
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "44th Street Theatre"
+      city: "New York"
+      start: "1932-01-18"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Yo Hay Tong"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Agatha Phillips"
+      person_id: "1268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "Al Berl"
+      person_id: "1541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alberta Lawrence"
+      performer: "Barbara Newberry"
+      person_id: "8340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Dancer"
+      performer: "Betty Wonder"
+      person_id: "10867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Billy Joy"
+      person_id: "11550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Bobby Hamilton"
+      person_id: "12286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donnie Parker"
+      performer: "Carl Randall"
+      person_id: "14360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Colleen Ward"
+      person_id: "19364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donovan"
+      performer: "Daniel J Sullivan"
+      person_id: "20952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Dorothy Drum"
+      person_id: "25044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Eleanor Arden"
+      person_id: "28971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Elsie St Clair"
+      person_id: "30433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "May"
+      performer: "Evelyn Reide"
+      person_id: "32989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Head Waiter"
+      performer: "George Del Rigo"
+      person_id: "38593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Leave"
+      performer: "George Marshall"
+      person_id: "39094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Gertrude Medwin"
+      person_id: "40314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ethel Pierson"
+      performer: "Grace Hayes"
+      person_id: "41550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry"
+      performer: "Hamtree Harrington"
+      person_id: "43030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "Harold Offer"
+      person_id: "43391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Inez Goetz"
+      person_id: "48251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Jerry Rogers"
+      person_id: "55012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "Jimmy Corke"
+      person_id: "55648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joan Abbey"
+      person_id: "55806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick Barrison"
+      performer: "John Garrick"
+      person_id: "57529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Knoblock"
+      performer: "John Perkins"
+      person_id: "58328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Julia Barker"
+      person_id: "60904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "Kai Hansen"
+      person_id: "61691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flossie"
+      performer: "Kay Simmons"
+      person_id: "62881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Ghost Priest"
+      performer: "Khalil Oglou Mazini"
+      person_id: "63745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Leone Sousa"
+      person_id: "66489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Amanda Snook"
+      performer: "Lorraine Weimar"
+      person_id: "68769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Madelyn Eubanks"
+      person_id: "71384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Marion Gillon"
+      person_id: "74064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marjorie Crane"
+      person_id: "74350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Martha Pacina"
+      person_id: "75144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "Marty Rhiele"
+      person_id: "75430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "Ned Lynn"
+      person_id: "84050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dixie"
+      performer: "Queenie Smith"
+      person_id: "90581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Snookie Gordon"
+      person_id: "100442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "Stanley Ledman"
+      person_id: "100911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "Steve Mikol"
+      person_id: "101556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Dancer"
+      performer: "Tommy Wonder"
+      person_id: "105778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grayson"
+      performer: "Walter Johnson"
+      person_id: "109141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jay Slump"
+      performer: "William Kent"
+      person_id: "110986"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (additional music)"
+      name: "Dmitri Tiomkin"
+      person_id: "23674"
+    - department: "music"
+      role: "lyricist"
+      name: "Edward Eliscu"
+      person_id: "27841"
+    - department: "music"
+      role: "composer"
+      name: "Haskell Brown"
+      person_id: "44611"
+    - department: "music"
+      role: "musical director"
+      name: "Maury Rubens"
+      person_id: "77275"
+    - department: "direction"
+      role: "choreographer"
+      name: "Albertina Rasch"
+      person_id: "2325"
+    - department: "direction"
+      role: "director"
+      name: "William Caryl"
+      person_id: "110370"
+    - department: "design"
+      role: "costume designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
+    - department: "design"
+      role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # A Little Racketeer
@@ -34,15 +452,30 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 48 |
-| Theatre | 44th Street Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | 44th Street Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Alberta Lawrence | Barbara Newberry |
-| Dancer | Billy Joy, Colleen Ward, Elsie St Clair, Gertrude Medwin, Inez Goetz, Joan Abbey, Madelyn Eubanks, Marjorie Crane, Martha Pacina, Snookie Gordon |
+| Dancer | Snookie Gordon |
+| Dancer | Billy Joy |
+| Dancer | Colleen Ward |
+| Dancer | Elsie St Clair |
+| Dancer | Gertrude Medwin |
+| Dancer | Inez Goetz |
+| Dancer | Joan Abbey |
+| Dancer | Madelyn Eubanks |
+| Dancer | Marjorie Crane |
+| Dancer | Martha Pacina |
 | Dick Barrison | John Garrick |
 | Dixie | Queenie Smith |
 | Donnie Parker | Carl Randall |
@@ -50,7 +483,14 @@ sources:
 | Ethel Pierson | Grace Hayes |
 | Flossie | Kay Simmons |
 | Frank Leave | George Marshall |
-| Gentleman | Al Berl, Harold Offer, Jimmy Corke, Kai Hansen, Marty Rhiele, Ned Lynn, Stanley Ledman, Steve Mikol |
+| Gentleman | Stanley Ledman |
+| Gentleman | Steve Mikol |
+| Gentleman | Al Berl |
+| Gentleman | Harold Offer |
+| Gentleman | Jimmy Corke |
+| Gentleman | Kai Hansen |
+| Gentleman | Marty Rhiele |
+| Gentleman | Ned Lynn |
 | Grayson | Walter Johnson |
 | Head Waiter | George Del Rigo |
 | Henry | Hamtree Harrington |
@@ -58,12 +498,24 @@ sources:
 | May | Evelyn Reide |
 | Mr. Knoblock | John Perkins |
 | Mrs. Amanda Snook | Lorraine Weimar |
-| Show Girl | Agatha Phillips, Bobby Hamilton, Dorothy Drum, Eleanor Arden, Jerry Rogers, Julia Barker, Leone Sousa, Marion Gillon |
-| Specialty Dancer | Betty Wonder, Tommy Wonder |
+| Show Girl | Bobby Hamilton |
+| Show Girl | Agatha Phillips |
+| Show Girl | Dorothy Drum |
+| Show Girl | Eleanor Arden |
+| Show Girl | Jerry Rogers |
+| Show Girl | Julia Barker |
+| Show Girl | Leone Sousa |
+| Show Girl | Marion Gillon |
+| Specialty Dancer | Tommy Wonder |
+| Specialty Dancer | Betty Wonder |
 | The Ghost Priest | Khalil Oglou Mazini |
 | Yo Hay Tong | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -94,25 +546,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | "i" Harry Clarke |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

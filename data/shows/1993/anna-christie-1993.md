@@ -1,30 +1,251 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311781"
 title: "Anna Christie"
 slug: "anna-christie-1993"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1993-01-14"
-closing_date: "1993-02-28"
-preview_date: null
-performances: 53
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Criterion Center Stage Right"
-  city: "New York"
-  id: "5271"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1993-01-14"
+  closing: "1993-02-28"
+counts:
+  previews: null
+  performances: 53
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Criterion Center Stage Right"
+      city: "New York"
+      start: "1993-01-14"
+      end: "1993-02-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Marthy Owen"
+      performer: "Angelica Torn"
+      person_id: "5005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marthy Owen"
+      performer: "Anne Meara"
+      person_id: "5876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry"
+      performer: "Barton Tinapp"
+      person_id: "8646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny-the-Priest"
+      performer: "Christopher Wynkoop"
+      person_id: "18180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry"
+      performer: "Jeffrey Shore"
+      person_id: "54350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mat Burke"
+      performer: "Liam Neeson"
+      person_id: "67111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Christopherson"
+      performer: "Natasha Richardson"
+      person_id: "83880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chris Christopherson"
+      performer: "Rip Torn"
+      person_id: "93428"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "director"
+      name: "David Leveaux"
+      person_id: "21986"
+    - department: "direction"
+      role: "roundabout director of planning and development"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "fight director"
+      name: "Steve Rankin"
+      person_id: "101574"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "lighting designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "costume designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "assistant stage manager"
+      name: "Bill McComb"
+      person_id: "11202"
+    - role: "production stage manager"
+      name: "Kathy J Faul"
+      person_id: "62721"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1992-12-27"
+  last_week: "1993-02-28"
+  weeks: 10
+  total_gross: 1138978
+  total_attendance: 37992
+  total_performances: 53
+  average_ticket: 29.98
+  average_capacity_pct: 98.9
+  best_week: "1993-01-03"
+  best_week_gross: 146869
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1992-12-27"
+      gross: 63191
+      attendance: 2495
+      capacity_pct: 100.0
+      performances: 0
+    - week: "1993-01-03"
+      gross: 146869
+      attendance: 3960
+      capacity_pct: 99.2
+      performances: 0
+    - week: "1993-01-10"
+      gross: 115639
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 0
+    - week: "1993-01-17"
+      gross: 108871
+      attendance: 3593
+      capacity_pct: 90.01
+      performances: 5
+    - week: "1993-01-24"
+      gross: 137443
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1993-01-31"
+      gross: 132336
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1993-02-07"
+      gross: 107387
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1993-02-14"
+      gross: 137593
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1993-02-21"
+      gross: 108855
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1993-02-28"
+      gross: 80794
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
+wikipedia:
+  title: "Anna Christie"
+  url: "https://en.wikipedia.org/wiki/Anna_Christie"
+  pageid: 175032
+  match_score: 7
+  summary: "Anna Christie is a play in four acts by Eugene O'Neill. It made its Broadway debut at the Vanderbilt Theatre on November 2, 1921. O'Neill received the 1922 Pulitzer Prize for Drama for this work. According to historian Paul Avrich, the character of Anna Christie was based on Christine Ell, an anarchist cook in Greenwich Village, who was the lover of Edward Mylius, a Belgian-born radical living in England who libeled the British king George V."
+  plot: "Anna Christie is the story of a former prostitute who falls in love, but runs into difficulty in turning her life around."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Anna Christie
 
 *Revival play · opened 14 January 1993 at the Criterion Center Stage Right, New York*
+
+## Summary
+
+Anna Christie is a play in four acts by Eugene O'Neill. It made its Broadway debut at the Vanderbilt Theatre on November 2, 1921. O'Neill received the 1922 Pulitzer Prize for Drama for this work. According to historian Paul Avrich, the character of Anna Christie was based on Christine Ell, an anarchist cook in Greenwich Village, who was the lover of Edward Mylius, a Belgian-born radical living in England who libeled the British king George V.
 
 ## Run
 
@@ -34,8 +255,14 @@ sources:
 | Previewed from | — |
 | Closed | 1993-02-28 |
 | Performances | 53 |
-| Theatre | Criterion Center Stage Right |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Criterion Center Stage Right, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,11 +271,17 @@ sources:
 | Anna Christopherson | Natasha Richardson |
 | Chris Christopherson | Rip Torn |
 | Johnny-the-Priest | Christopher Wynkoop |
-| Larry | Barton Tinapp, Jeffrey Shore |
-| Marthy Owen | Angelica Torn, Anne Meara |
+| Larry | Jeffrey Shore |
+| Larry | Barton Tinapp |
+| Marthy Owen | Angelica Torn |
+| Marthy Owen | Anne Meara |
 | Mat Burke | Liam Neeson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -90,6 +323,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Bill McComb |
 | production stage manager | Kathy J Faul |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -99,17 +336,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Sam Gossard |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 10 |
+| First report | 1992-12-27 |
+| Last report | 1993-02-28 |
+| Total gross | $1,138,978 |
+| Paid attendance | 37,992 |
+| Reported performances | 53 |
+| Average ticket | $29.98 |
+| Average capacity | 98.9% |
+| Best week | 1993-01-03 · $146,869 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Anna Christie is the story of a former prostitute who falls in love, but runs into difficulty in turning her life around.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Anna Christie](https://en.wikipedia.org/wiki/Anna_Christie) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

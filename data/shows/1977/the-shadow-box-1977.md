@@ -1,30 +1,194 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323349"
 title: "The Shadow Box"
 slug: "the-shadow-box-1977"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1977-03-31"
-closing_date: "1977-12-31"
-preview_date: null
-performances: 315
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1977-03-31"
+  closing: "1977-12-31"
+counts:
+  previews: null
+  performances: 315
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1977-03-31"
+      end: "1977-12-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Felicity"
+      performer: "Geraldine Fitzgerald"
+      person_id: "39981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Interviewer"
+      performer: "Josef Sommer"
+      person_id: "59351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie"
+      performer: "Joyce Ebert"
+      person_id: "60504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brian"
+      performer: "Laurence Luckinbill"
+      person_id: "65130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mark"
+      performer: "Mandy Patinkin"
+      person_id: "71856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beverly"
+      performer: "Patricia Elliott"
+      person_id: "86973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agnes"
+      performer: "Rose Gregorio"
+      person_id: "96120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Simon Oakland"
+      person_id: "100295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve"
+      performer: "Vincent Stewart"
+      person_id: "107476"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Gordon Davidson"
+      person_id: "41263"
+    - department: "design"
+      role: "costume designer"
+      name: "Bill Walker"
+      person_id: "11312"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ronald Wallace"
+      person_id: "95820"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate producer"
+      name: "Bernard Stuchin"
+      person_id: "9692"
+    - role: "producer"
+      name: "Leonard Soloway"
+      person_id: "66452"
+  crew:
+    - role: "production stage manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Shadow Box"
+  url: "https://en.wikipedia.org/wiki/The_Shadow_Box"
+  pageid: 8408251
+  match_score: 9
+  summary: "The Shadow Box is a play written by actor Michael Cristofer. The play made its Broadway debut on March 31, 1977. It is the winner of the 1977 Pulitzer Prize for Drama and Tony Award for Best Play. The play was made into a telefilm, directed by Paul Newman in 1980."
+  plot: "The play takes place over 24 hours in three separate cottages on the grounds of a large hospital in the United States. Within the three cabins are three patients: Joe, Brian and Felicity, who are to live with their respective families as they have reached the end of their treatment. They have agreed to be part of a psychological program where they live within the hospital grounds and have interviews with a psychiatrist.\n\nAct One\nIt is morning, and Joe is sitting in the interview area talking to the interviewer. We are introduced to the idea that he is dying and that his family is about to arrive, whom he hasn’t seen for most of his treatment. The interviewer acts as a tool for each of the patients and their families to relay their feelings about their situation; the characters speak bluntly to the interviewer. Each of the families is introduced in this section of the play. When Joe’s wife Maggie and son Steve arrive, it quickly becomes apparent that Maggie is avoiding dealing with the prospect of her future without Joe. She refuses to enter their cabin, and Steve has no idea of his father’s impending death.\nBrian takes an aloof approach to his illness; he wants to live each day until the last. Rather than skirt the issues, he confronts them with a dark humor. His young gay lover Mark is with him at the camp. Beverly, Brian's \"trashy but devoted ex-wife,\" arrives.\nThe third family is Felicity and her daughter Agnes. Felicity is \"an old woman who drifts between senility and combative lucidness.\" Her daughter Agnes is \"a mousy, browbeaten spinster who tries to keep her mother happy with fictional letters from a daughter who in fact is long dead.\"\nIt is a normal day for each of these characters; getting to learn their individuality is the heart of the play. The act flows between the serious and the humorous. The first act reveals that each of the three characters is radically different. They are connected by their futures, whether they are terminal or not. As the act ends, Joe and Maggie are beginning to talk, Agnes is struggling to connect to her mother, and Brian and Beverly are dancing.\n\nAct Two\nIt is nearing evening. Joe is still coaxing Maggie to come into the cabin, Brian and Beverly are reminiscing, Mark is becoming frustrated by his lover's jollity, and Agnes is beginning to talk to the interviewer. As the act continues, cracks are shown in Brian’s brutal forthrightness about his illness and Mark's feelings about his impending death. Beverly provides some raw insight within her seemingly scattered exterior. Joe and Maggie continue to struggle to have a deeper conversation about their future. Agnes reveals a secret about her sister Claire. We learn that she died some years ago in an accident in Louisiana. Over the past two years, Agnes has been writing letters to her mother from her sister, and the interviewer presents her with some hard questions. More is learned about the characters' lives before they became ill, material that makes their current situation more poignant. By the end of the act, no moral conclusions have been drawn, no one has died, and no one is going to live forever. The audience thinks not about each person's impending death but what to do with this \"moment\" that each has to live."
+  awards_text: "Source: PlaybillVault\n\nAwards\n1977 Tony Award for Best Play\n1977 Tony Award Direction of a Play (Gordon Davidson)\n1977 Pulitzer Prize for Drama\n1977 Clarence Derwent Award, Most Promising Female Performer (Rose Gregorio)\nNominations\n1977 Drama Desk Award for Outstanding New American Play\n1977 Drama Desk Award, Outstanding Featured Actress in a Play (Rose Gregorio, Joyce Ebert)\n1977 Tony Award, Featured Actor in a Play (Laurence Luckinbill)\n1977 Tony Award, Featured Actress in a Play (Rose Gregorio, Patricia Elliot)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Shadow Box
 
 *Original play · opened 31 March 1977 at the Morosco Theatre, New York*
+
+## Summary
+
+The Shadow Box is a play written by actor Michael Cristofer. The play made its Broadway debut on March 31, 1977. It is the winner of the 1977 Pulitzer Prize for Drama and Tony Award for Best Play. The play was made into a telefilm, directed by Paul Newman in 1980.
 
 ## Run
 
@@ -34,8 +198,14 @@ sources:
 | Previewed from | — |
 | Closed | 1977-12-31 |
 | Performances | 315 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +221,15 @@ sources:
 | Steve | Vincent Stewart |
 | The Interviewer | Josef Sommer |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -84,6 +262,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Franklin Keysar |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -91,17 +273,43 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Michael Cristofer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play takes place over 24 hours in three separate cottages on the grounds of a large hospital in the United States. Within the three cabins are three patients: Joe, Brian and Felicity, who are to live with their respective families as they have reached the end of their treatment. They have agreed to be part of a psychological program where they live within the hospital grounds and have interviews with a psychiatrist.
+
+Act One
+It is morning, and Joe is sitting in the interview area talking to the interviewer. We are introduced to the idea that he is dying and that his family is about to arrive, whom he hasn’t seen for most of his treatment. The interviewer acts as a tool for each of the patients and their families to relay their feelings about their situation; the characters speak bluntly to the interviewer. Each of the families is introduced in this section of the play. When Joe’s wife Maggie and son Steve arrive, it quickly becomes apparent that Maggie is avoiding dealing with the prospect of her future without Joe. She refuses to enter their cabin, and Steve has no idea of his father’s impending death.
+Brian takes an aloof approach to his illness; he wants to live each day until the last. Rather than skirt the issues, he confronts them with a dark humor. His young gay lover Mark is with him at the camp. Beverly, Brian's "trashy but devoted ex-wife," arrives.
+The third family is Felicity and her daughter Agnes. Felicity is "an old woman who drifts between senility and combative lucidness." Her daughter Agnes is "a mousy, browbeaten spinster who tries to keep her mother happy with fictional letters from a daughter who in fact is long dead."
+It is a normal day for each of these characters; getting to learn their individuality is the heart of the play. The act flows between the serious and the humorous. The first act reveals that each of the three characters is radically different. They are connected by their futures, whether they are terminal or not. As the act ends, Joe and Maggie are beginning to talk, Agnes is struggling to connect to her mother, and Brian and Beverly are dancing.
+
+Act Two
+It is nearing evening. Joe is still coaxing Maggie to come into the cabin, Brian and Beverly are reminiscing, Mark is becoming frustrated by his lover's jollity, and Agnes is beginning to talk to the interviewer. As the act continues, cracks are shown in Brian’s brutal forthrightness about his illness and Mark's feelings about his impending death. Beverly provides some raw insight within her seemingly scattered exterior. Joe and Maggie continue to struggle to have a deeper conversation about their future. Agnes reveals a secret about her sister Claire. We learn that she died some years ago in an accident in Louisiana. Over the past two years, Agnes has been writing letters to her mother from her sister, and the interviewer presents her with some hard questions. More is learned about the characters' lives before they became ill, material that makes their current situation more poignant. By the end of the act, no moral conclusions have been drawn, no one has died, and no one is going to live forever. The audience thinks not about each person's impending death but what to do with this "moment" that each has to live.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Shadow Box](https://en.wikipedia.org/wiki/The_Shadow_Box) (CC BY-SA).

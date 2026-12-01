@@ -1,25 +1,317 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317024"
 title: "Killers"
 slug: "killers-1928"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1928-03-13"
-closing_date: null
-preview_date: null
-performances: 23
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "49th Street Theatre"
-  city: "New York"
-  id: "6902"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-03-13"
+  closing: null
+counts:
+  previews: null
+  performances: 23
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "49th Street Theatre"
+      city: "New York"
+      start: "1928-03-13"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Conners"
+      performer: "AS Byron"
+      person_id: "431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Williams"
+      performer: "Alan Allyn"
+      person_id: "1745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim"
+      performer: "Albert Berg"
+      person_id: "2019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanny"
+      performer: "Beatrice Nichols"
+      person_id: "8852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Griggs"
+      performer: "Bernard Sobel"
+      person_id: "9689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy"
+      performer: "Charles Dingle"
+      person_id: "16179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Calepino"
+      performer: "Charles Seel"
+      person_id: "16968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phillpots"
+      performer: "Conway Washburne"
+      person_id: "19658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Harrington"
+      performer: "Cynthia Blake"
+      person_id: "20180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wheterall"
+      performer: "Donald Thompson"
+      person_id: "24387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Babe"
+      performer: "Earle Mayne"
+      person_id: "26479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "Ernest Howard"
+      person_id: "31517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace Palmer"
+      performer: "Ethlynne Bradford"
+      person_id: "32264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stearns"
+      performer: "Frank A Howson"
+      person_id: "35156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Harrington"
+      performer: "George Clarkson"
+      person_id: "38519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slant"
+      performer: "George J Williams"
+      person_id: "38933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carey"
+      performer: "George Saunders"
+      person_id: "39370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Todd"
+      performer: "HR Chase"
+      person_id: "42814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Jackson"
+      performer: "Hallam Bosworth"
+      person_id: "42982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pete"
+      performer: "Harold Vermilyea"
+      person_id: "43458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fisk"
+      performer: "Harry Clarens"
+      person_id: "43839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keeper Joe"
+      performer: "Harry Johnson"
+      person_id: "44097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James"
+      performer: "Harvey Hays"
+      person_id: "44570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Warden"
+      performer: "Jerry Ryan"
+      person_id: "55015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Warden"
+      performer: "Jethro Warner"
+      person_id: "55329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Watts"
+      performer: "Joseph Prosser"
+      person_id: "59928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abrams"
+      performer: "Mel Tyler"
+      person_id: "78028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mittlefinger"
+      performer: "Paul Rek"
+      person_id: "87936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blake"
+      performer: "Pennington Young"
+      person_id: "88766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McMahon"
+      performer: "Victor Shipley"
+      person_id: "107240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vandergriff"
+      performer: "William B Calhoun"
+      person_id: "110200"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Howard Merling"
+      person_id: "47486"
+  producers:
+    - role: "producer"
+      name: "Inc. Contemporary Theatre"
+      person_id: "19647"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Killers
@@ -34,8 +326,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 23 |
-| Theatre | 49th Street Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | 49th Street Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -67,12 +365,21 @@ sources:
 | Stearns | Frank A Howson |
 | Todd | HR Chase |
 | Vandergriff | William B Calhoun |
-| Warden | Jerry Ryan, Jethro Warner |
+| Warden | Jerry Ryan |
+| Warden | Jethro Warner |
 | Watts | Joseph Prosser |
 | Wheterall | Donald Thompson |
 | Williams | Alan Allyn |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,11 +387,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Howard Merling |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Inc. Contemporary Theatre |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -92,19 +411,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Howard Merling |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

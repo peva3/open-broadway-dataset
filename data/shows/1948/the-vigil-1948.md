@@ -1,25 +1,274 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321038"
 title: "The Vigil"
 slug: "the-vigil-1948"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1948-05-21"
-closing_date: "1948-05-29"
-preview_date: null
-performances: 11
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1948-05-21"
+  closing: "1948-05-29"
+counts:
+  previews: null
+  performances: 11
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1948-05-21"
+      end: "1948-05-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Assistant to the Prosecutor"
+      performer: "Andrew George"
+      person_id: "4704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susanna"
+      performer: "Ann Pearce"
+      person_id: "5383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prof. Thaddeus"
+      performer: "Daniel Reed"
+      person_id: "21049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucius"
+      performer: "Dennis King Jr."
+      person_id: "23047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge"
+      performer: "Edward Van Sloan"
+      person_id: "28350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pontius Pilate"
+      performer: "Guy Spaull"
+      person_id: "42378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beulah"
+      performer: "Helen Seamon"
+      person_id: "45586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prosecutor"
+      performer: "Henry Wilcoxon"
+      person_id: "46455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Counsel for Defense"
+      performer: "Ian MacDonald"
+      person_id: "47935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Pinchas"
+      performer: "Joe E Marks"
+      person_id: "56309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Woods"
+      performer: "John Davenport Seymour"
+      person_id: "57231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sadoc"
+      performer: "Donovan"
+      person_id: "63879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph of Arimathea"
+      performer: "Lauren Gilbert"
+      person_id: "65069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Stenographer"
+      performer: "Lee Baxter"
+      person_id: "65560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Violet"
+      performer: "Louise Jones"
+      person_id: "69501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Magdalene"
+      performer: "Maria Palmer"
+      person_id: "73135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esther"
+      performer: "Mary James"
+      person_id: "75898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Saul of Tarsus"
+      performer: "Milton Parsons"
+      person_id: "80117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Procula"
+      performer: "Muriel Hutchison"
+      person_id: "82947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtroom Guard"
+      performer: "Rand Elliot"
+      person_id: "91278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant to the Defense"
+      performer: "Tom Donovan"
+      person_id: "105361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Gardener"
+      performer: "Tom Fadden"
+      person_id: "105382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Clerk"
+      performer: "Tony Dowling"
+      person_id: "105877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon"
+      performer: "Walter J Palance"
+      person_id: "109130"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "scenic designer"
+      name: "Nicholas Yellenti"
+      person_id: "84631"
+    - department: "design"
+      role: "lighting designer"
+      name: "Nicholas Yellenti"
+      person_id: "84631"
+  producers:
+    - role: "producer"
+      name: "Alexander Markey"
+      person_id: "2664"
+    - role: "producer (by arrangement with)"
+      name: "George Jessel"
+      person_id: "38940"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Vigil
@@ -34,8 +283,14 @@ sources:
 | Previewed from | — |
 | Closed | 1948-05-29 |
 | Performances | 11 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -66,7 +321,19 @@ sources:
 | The Gardener | Tom Fadden |
 | Violet | Louise Jones |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -82,24 +349,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Alexander Markey |
 | producer (by arrangement with) | George Jessel |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Jarahal |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

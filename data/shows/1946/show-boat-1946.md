@@ -1,30 +1,1013 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7132"
 title: "Show Boat"
 slug: "show-boat-1946"
+aliases:
+  - "Showboat (alternate title)"
 show_type: "musical"
 production_type: "revival"
-opening_date: "1946-01-05"
-closing_date: "1947-01-04"
-preview_date: null
-performances: 418
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Ziegfeld Theatre"
-  city: "New York"
-  id: "7493"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1946-01-05"
+  closing: "1947-01-04"
+counts:
+  previews: null
+  performances: 418
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ziegfeld Theatre"
+      city: "New York"
+      start: "1946-01-05"
+      end: "1947-01-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Singers (Girls)"
+      performer: "Adah Friley"
+      person_id: "745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Agnes Sundgren"
+      person_id: "1385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singers (Boys)"
+      performer: "Albert McCary"
+      person_id: "2165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ata"
+      performer: "Alma Sutton"
+      person_id: "3977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kim (child)"
+      performer: "Alyce Mace"
+      person_id: "4134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Andrea Downing"
+      person_id: "4575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singers (Girls)"
+      performer: "Assota Marshall"
+      person_id: "7512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ethel"
+      performer: "Assotta Marshall"
+      person_id: "7513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greek (Congress of Beauties)"
+      performer: "Audrey Keane"
+      person_id: "7621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singers (Girls)"
+      performer: "Bettina Thayer"
+      person_id: "10444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Betty Barker"
+      person_id: "10471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Betty Jane Geiskopf"
+      person_id: "10653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Billy De Forest"
+      person_id: "11497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Billy O'Connor"
+      person_id: "11594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singers (Boys)"
+      performer: "Bowling H Mansfield"
+      person_id: "12528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank"
+      performer: "Buddy Ebsen"
+      person_id: "13419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singers (Girls)"
+      performer: "Carmine Alexandria"
+      person_id: "14651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julie"
+      performer: "Carol Bruce"
+      person_id: "14679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Carol Harriton"
+      person_id: "14735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Carol Lewis"
+      person_id: "14765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gaylord Ravenal"
+      performer: "Charles Fredericks"
+      person_id: "16308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy Craig"
+      performer: "Charles Tate"
+      person_id: "17040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Charlotte Junius"
+      person_id: "17323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singers (Boys)"
+      performer: "Clarence Redd"
+      person_id: "18645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singers (Girls)"
+      performer: "Clarise Crawford"
+      person_id: "18695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancers (Boys)"
+      performer: "Claude Marchant"
+      person_id: "18796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellie"
+      performer: "Colette Lyons"
+      person_id: "19288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singers (Boys)"
+      performer: "David Trimble"
+      person_id: "22359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Dolores Gamble"
+      person_id: "23804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeb"
+      performer: "Duncan Scott"
+      person_id: "25937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancers (Boys)"
+      performer: "Eddie Howland"
+      person_id: "26754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Edward Chappel"
+      person_id: "27759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Edward Hayes"
+      person_id: "27961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Elana Keller"
+      person_id: "28939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian"
+      performer: "Eleanor Boleyn"
+      person_id: "28985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancers (Girls)"
+      performer: "Elmira Jones Bey"
+      person_id: "30174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Erno Czako"
+      person_id: "31661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singers (Girls)"
+      performer: "Ethel Brown White"
+      person_id: "31955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Parthy Ann Hawks"
+      performer: "Ethel Owen"
+      person_id: "32151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Eugene Steiner"
+      person_id: "32451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Eulabel Riley"
+      person_id: "32523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singers (Girls)"
+      performer: "Evelyn Wick"
+      person_id: "33037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singers (Girls)"
+      performer: "Fannie Turner"
+      person_id: "33423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Frances Joslyn"
+      person_id: "34690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rubber Face"
+      performer: "Francis Mahoney"
+      person_id: "35050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rubber Face"
+      performer: "Francis X Mahoney"
+      person_id: "35106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancers (Boys)"
+      performer: "Francisco Xavier"
+      person_id: "35124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Lady on the Levee"
+      performer: "Frederica Slemons"
+      person_id: "36850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singers (Boys)"
+      performer: "George H Hall"
+      person_id: "38841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Gerard Leavitt"
+      person_id: "40039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Gilbert Adkins"
+      person_id: "40455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singers (Boys)"
+      performer: "Glenn Burris"
+      person_id: "40954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Grace Brenton"
+      person_id: "41418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Hayes Gordon"
+      person_id: "44682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queenie"
+      performer: "Helen Dowdy"
+      person_id: "45144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Henry Wessel"
+      person_id: "46450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Backwoodsman"
+      performer: "Howard Frank"
+      person_id: "47407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother Superior"
+      performer: "Iris Manley"
+      person_id: "48621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ivory Bass"
+      person_id: "49165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim"
+      performer: "Jack Daley"
+      person_id: "50176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singers (Boys)"
+      performer: "James Lapsley"
+      person_id: "51786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magnolia"
+      performer: "Jan Clayton"
+      person_id: "52384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French (Congress of Beauties)"
+      performer: "Janice Bodenhoff"
+      person_id: "52973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jean Jones"
+      person_id: "53603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fatima"
+      performer: "Jean Reeves"
+      person_id: "53718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fatima"
+      performer: "Jeane Reeves"
+      person_id: "53854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jeanne Reeves"
+      person_id: "54023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singers (Boys)"
+      performer: "Jerome Addison"
+      person_id: "54780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joe Nash"
+      person_id: "56442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singers (Boys)"
+      performer: "John Garth III"
+      person_id: "57534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancers (Boys)"
+      performer: "Joseph Nash"
+      person_id: "59877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Kenneth Spencer"
+      person_id: "63455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "La Verne French"
+      person_id: "64457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singers (Girls)"
+      performer: "Linda Mason"
+      person_id: "67792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly"
+      performer: "Lydia Fredericks"
+      person_id: "70294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Marion Hairston"
+      person_id: "74075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Marion Holaves"
+      person_id: "74092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singers (Girls)"
+      performer: "Marion Holvas"
+      person_id: "74094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marta Becket"
+      person_id: "75021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake"
+      performer: "Max Showalter"
+      person_id: "77410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Miriam Quinn"
+      person_id: "80437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lottie"
+      performer: "Nancy Kenyon"
+      person_id: "83514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancers (Boys)"
+      performer: "Nick Nadeau"
+      person_id: "84694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Russian (Congress of Beauties)"
+      performer: "Olga Lunick"
+      person_id: "85765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancers (Girls)"
+      performer: "Ora Leak"
+      person_id: "86103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drunk"
+      performer: "Paul Shiers"
+      person_id: "87982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Paula Kaye"
+      person_id: "88141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sal"
+      performer: "Pearl Primus"
+      person_id: "88397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vallon"
+      performer: "Ralph Chambers"
+      person_id: "91029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Andy"
+      performer: "Ralph Dumke"
+      person_id: "91047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Richard Di Silvera"
+      person_id: "92658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve"
+      performer: "Robert Allen"
+      person_id: "93685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Bulger"
+      person_id: "93819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singers (Boys)"
+      performer: "Robert Kimberly"
+      person_id: "94350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Rodester Timmons"
+      person_id: "95292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Roland Gamble"
+      person_id: "95496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Landlady"
+      performer: "Sara Floyd"
+      person_id: "98625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Windy"
+      performer: "Scott Moore"
+      person_id: "99028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pete"
+      performer: "Seldon Bennett"
+      person_id: "99219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister"
+      performer: "Sheila Hogan"
+      person_id: "99640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Stanley Simmons"
+      person_id: "100956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancers (Boys)"
+      performer: "\"ii\" Stanley Simmons"
+      person_id: "100958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Sybil Stocking"
+      person_id: "102483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bora"
+      performer: "Talley Beatty"
+      person_id: "102963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancers (Boys)"
+      performer: "Terry Dawson"
+      person_id: "103528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man with guitar"
+      performer: "Thomas Bowman"
+      person_id: "104366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singers (Boys)"
+      performer: "Thomas Jordan"
+      person_id: "104576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Show Boat Ensemble"
+      performer: "Thomas W Gomez"
+      person_id: "104797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Tom Bowman"
+      person_id: "105303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Vickie Henderson"
+      person_id: "107114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Viola Taylor"
+      person_id: "107601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancers (Girls)"
+      performer: "Vivian Cherry"
+      person_id: "108130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singers (Boys)"
+      performer: "Walter Mosby"
+      person_id: "109213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singers (Boys)"
+      performer: "William Bender"
+      person_id: "110247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "William C Smith"
+      person_id: "110339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singers (Boys)"
+      performer: "William Cole"
+      person_id: "110403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "William McDaniel"
+      person_id: "111146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "William Miller"
+      person_id: "111186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singers (Boys)"
+      performer: "William Sol"
+      person_id: "111520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancers (Boys)"
+      performer: "William Weber"
+      person_id: "111691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Sport"
+      performer: "Willie Torpey"
+      person_id: "111782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Yvonne Tibor"
+      person_id: "112445"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Edwin McArthur"
+      person_id: "28542"
+    - department: "music"
+      role: "composer"
+      name: "Jerome Kern"
+      person_id: "54814"
+    - department: "music"
+      role: "composer/lyricist (additional)"
+      name: "Joseph E Howard"
+      person_id: "59559"
+    - department: "music"
+      role: "lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "lyricist (additional)"
+      name: "P G Wodehouse"
+      person_id: "86454"
+    - department: "music"
+      role: "choral director"
+      name: "Pembroke Davenport"
+      person_id: "88741"
+    - department: "music"
+      role: "orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "choreographer"
+      name: "Helen Tamiris"
+      person_id: "45632"
+    - department: "design"
+      role: "scenic designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "costume designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+  producers:
+    - role: "producer"
+      name: "Jerome Kern"
+      person_id: "54814"
+  crew:
+    - role: "stage manager"
+      name: "William Hammerstein"
+      person_id: "110796"
+    - role: "assistant stage manager"
+      name: "William Torpey"
+      person_id: "111612"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Show Boat"
+  url: "https://en.wikipedia.org/wiki/Show_Boat"
+  pageid: 429885
+  match_score: 7
+  summary: "Show Boat is a musical with music by Jerome Kern and book and lyrics by Oscar Hammerstein II. It is based on Edna Ferber's best-selling 1926 novel of the same name. The musical follows the lives of the performers, stagehands and dock workers on the Cotton Blossom, a Mississippi River show boat, over 40 years from 1887 to 1927. Its themes include racial prejudice and tragic, enduring love. The musical contributed such classic songs as \"Ol' Man River\", \"Make Believe\", and \"Can't Help Lovin' Dat Man\".\n\nThe musical was first produced in 1927 by Florenz Ziegfeld. The premiere of Show Boat on Broadway was an important event in the history of American musical theatre. It \"was a radical departure in musical storytelling, marrying spectacle with seriousness\", compared with the trivial and unrealistic operettas, light musical comedies and \"Follies\"-type musical revues that defined Broadway in the 1890s and early 20th century. According to The Complete Book of Light Opera:Here we come to a completely new genre – the musical play as distinguished from musical comedy. Now … the play was the thing, and everything else was subservient to that play. Now … came complete integration of song, humor …"
+  plot: "Act I\nIn 1887, the show boat Cotton Blossom arrives at the river dock in Natchez, Mississippi. The Reconstruction era had ended a decade earlier, and white-dominated Southern legislatures have imposed racial segregation and Jim Crow rules. The boat's owner, Cap'n Andy Hawks, introduces his actors to the crowd on the levee. A fistfight breaks out between Steve Baker, the leading man of the troupe, and Pete, a rough engineer who had been making passes at Steve's wife, the leading lady Julie La Verne. Steve knocks Pete down, and Pete swears revenge, suggesting he knows a dark secret about Julie. Cap'n Andy pretends to the shocked crowd that the fight was a preview of one of the melodramas to be performed. The troupe exits with the showboat band, and the crowd follows.\nA handsome riverboat gambler, Gaylord Ravenal, appears on the levee and is taken with eighteen-year-old Magnolia (\"Nolie\") Hawks, an aspiring performer and the daughter of Cap'n Andy and his wife Parthenia Ann (\"Parthy\"). Magnolia is likewise smitten with Ravenal (\"Make Believe\"). She seeks advice from Joe, a Black dock worker aboard the boat, who has returned from buying flour for his wife Queenie, the ship's cook. He replies that he has \"seen a lot like [Ravenal] on the river.\" As Magnolia goes inside the boat to tell her friend Julie about the handsome stranger, Joe mutters that she ought to ask the river for advice. He and the other dock workers reflect on the wisdom and indifference of \"Ol' Man River\", who does not seem to care what the world's troubles are, but \"jes' keeps rollin' along\". Magnolia finds Julie inside and announces that she is in love. Julie cautions her that this stranger could be just a \"no-account river feller\". Magnolia says that if she found out he was \"no-account\", she would stop loving him. Julie warns her that it is not that easy to stop loving someone, explaining that she will always love Steve and singing a few lines of \"Can't Help Lovin' Dat Man\". Queenie overhears – she is surprised that Julie knows that song as she has only heard \"colored folks\" sing it. Magnolia remarks that Julie sings it all the time, and when Queenie asks if she can sing the entire song, Julie obliges.\nDuring the rehearsal for that evening, Julie and Steve learn that the town sheriff is coming to arrest them. Steve takes out a large pocket knife and makes a cut on the back of her hand, sucking the blood and swallowing it. Pete returns with the sheriff, who insists the show cannot proceed because Julie is a mulatto who has been passing as white and local law prohibits mixed marriages. Julie admits that her mother was Black, but Steve tells the sheriff that he also has \"black blood\" in him, so their marriage is legal in Mississippi. The troupe backs him up, boosted by the ship's pilot Windy McClain, a longtime friend of the sheriff. The couple have escaped the charge of miscegenation, but they still have to leave the show boat; identified as Black, they can no longer perform for the segregated white audience. Cap'n Andy fires Pete, but in spite of his sympathy for Julie and Steve, he cannot violate the law for them.\nRavenal returns and asks for passage on the boat. Andy hires him as the new leading man and assigns his daughter Magnolia as the new leading lady, over her mother's objections. As Magnolia and Ravenal begin to rehearse their roles and in the process, kiss for the first time (infuriating Parthy), Joe reprises the last few lines of \"Ol' Man River\". Weeks later, Magnolia and Ravenal have been a hit with the crowds and have fallen in love. As the levee workers hum \"Ol' Man River\" in the background, he proposes to Magnolia, and she accepts. The couple joyously sings \"You Are Love\". They make plans to marry the next day while Parthy, who disapproves, is out of town. Parthy has discovered that Ravenal once killed a man and arrives with the sheriff to interrupt the wedding festivities. The group learns that Ravenal was acquitted of murder. Cap'n Andy calls …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Show Boat
 
 *Revival musical · opened 05 January 1946 at the Ziegfeld Theatre, New York*
+
+## Summary
+
+Show Boat is a musical with music by Jerome Kern and book and lyrics by Oscar Hammerstein II. It is based on Edna Ferber's best-selling 1926 novel of the same name. The musical follows the lives of the performers, stagehands and dock workers on the Cotton Blossom, a Mississippi River show boat, over 40 years from 1887 to 1927. Its themes include racial prejudice and tragic, enduring love. The musical contributed such classic songs as "Ol' Man River", "Make Believe", and "Can't Help Lovin' Dat Man".
+
+The musical was first produced in 1927 by Florenz Ziegfeld. The premiere of Show Boat on Broadway was an important event in the history of American musical theatre. It "was a radical departure in musical storytelling, marrying spectacle with seriousness", compared with the trivial and unrealistic operettas, light musical comedies and "Follies"-type musical revues that defined Broadway in the 1890s and early 20th century. According to The Complete Book of Light Opera:Here we come to a completely new genre – the musical play as distinguished from musical comedy. Now … the play was the thing, and everything else was subservient to that play. Now … came complete integration of song, humor …
 
 ## Run
 
@@ -34,8 +1017,14 @@ sources:
 | Previewed from | — |
 | Closed | 1947-01-04 |
 | Performances | 418 |
-| Theatre | Ziegfeld Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Ziegfeld Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,15 +1034,49 @@ sources:
 | Backwoodsman | Howard Frank |
 | Bora | Talley Beatty |
 | Captain Andy | Ralph Dumke |
-| Child | Betty Barker, Billy De Forest, Billy O'Connor, Carol Lewis, Dolores Gamble, Edward Hayes, Eugene Steiner, Miriam Quinn, Roland Gamble, Sybil Stocking |
-| Dancer | Andrea Downing, Betty Jane Geiskopf, Carol Harriton, Elana Keller, Gerard Leavitt, Henry Wessel, Jeanne Reeves, Joe Nash, La Verne French, Marta Becket, Paula Kaye, Stanley Simmons, Vickie Henderson, Viola Taylor, William Miller, Yvonne Tibor |
-| Dancers (Boys) | "ii" Stanley Simmons, Claude Marchant, Eddie Howland, Francisco Xavier, Joseph Nash, Nick Nadeau, Terry Dawson, William Weber |
-| Dancers (Girls) | Elmira Jones Bey, Ora Leak, Vivian Cherry |
+| Child | Sybil Stocking |
+| Child | Betty Barker |
+| Child | Billy De Forest |
+| Child | Billy O'Connor |
+| Child | Carol Lewis |
+| Child | Dolores Gamble |
+| Child | Edward Hayes |
+| Child | Eugene Steiner |
+| Child | Miriam Quinn |
+| Child | Roland Gamble |
+| Dancer | Stanley Simmons |
+| Dancer | Betty Jane Geiskopf |
+| Dancer | Vickie Henderson |
+| Dancer | Viola Taylor |
+| Dancer | William Miller |
+| Dancer | Yvonne Tibor |
+| Dancer | Carol Harriton |
+| Dancer | Elana Keller |
+| Dancer | Gerard Leavitt |
+| Dancer | Andrea Downing |
+| Dancer | Henry Wessel |
+| Dancer | Jeanne Reeves |
+| Dancer | Joe Nash |
+| Dancer | La Verne French |
+| Dancer | Marta Becket |
+| Dancer | Paula Kaye |
+| Dancers (Boys) | "ii" Stanley Simmons |
+| Dancers (Boys) | Terry Dawson |
+| Dancers (Boys) | William Weber |
+| Dancers (Boys) | Claude Marchant |
+| Dancers (Boys) | Eddie Howland |
+| Dancers (Boys) | Francisco Xavier |
+| Dancers (Boys) | Joseph Nash |
+| Dancers (Boys) | Nick Nadeau |
+| Dancers (Girls) | Vivian Cherry |
+| Dancers (Girls) | Elmira Jones Bey |
+| Dancers (Girls) | Ora Leak |
 | Dolly | Lydia Fredericks |
 | Drunk | Paul Shiers |
 | Ellie | Colette Lyons |
 | Ethel | Assotta Marshall |
-| Fatima | Jean Reeves, Jeane Reeves |
+| Fatima | Jean Reeves |
+| Fatima | Jeane Reeves |
 | Frank | Buddy Ebsen |
 | French (Congress of Beauties) | Janice Bodenhoff |
 | Gaylord Ravenal | Charles Fredericks |
@@ -76,19 +1099,65 @@ sources:
 | Parthy Ann Hawks | Ethel Owen |
 | Pete | Seldon Bennett |
 | Queenie | Helen Dowdy |
-| Rubber Face | Francis Mahoney, Francis X Mahoney |
+| Rubber Face | Francis Mahoney |
+| Rubber Face | Francis X Mahoney |
 | Russian (Congress of Beauties) | Olga Lunick |
 | Sal | Pearl Primus |
-| Singer | Agnes Sundgren, Charlotte Junius, Edward Chappel, Erno Czako, Eulabel Riley, Frances Joslyn, Gilbert Adkins, Grace Brenton, Hayes Gordon, Ivory Bass, Jean Jones, Marion Hairston, Marion Holaves, Richard Di Silvera, Robert Bulger, Rodester Timmons, Tom Bowman, William C Smith, William McDaniel |
-| Singers (Boys) | Albert McCary, Bowling H Mansfield, Clarence Redd, David Trimble, George H Hall, Glenn Burris, James Lapsley, Jerome Addison, John Garth III, Robert Kimberly, Thomas Jordan, Walter Mosby, William Bender, William Cole, William Sol |
-| Singers (Girls) | Adah Friley, Assota Marshall, Bettina Thayer, Carmine Alexandria, Clarise Crawford, Ethel Brown White, Evelyn Wick, Fannie Turner, Linda Mason, Marion Holvas |
+| Singer | Tom Bowman |
+| Singer | William C Smith |
+| Singer | William McDaniel |
+| Singer | Agnes Sundgren |
+| Singer | Charlotte Junius |
+| Singer | Edward Chappel |
+| Singer | Erno Czako |
+| Singer | Eulabel Riley |
+| Singer | Frances Joslyn |
+| Singer | Gilbert Adkins |
+| Singer | Grace Brenton |
+| Singer | Hayes Gordon |
+| Singer | Ivory Bass |
+| Singer | Jean Jones |
+| Singer | Marion Hairston |
+| Singer | Marion Holaves |
+| Singer | Richard Di Silvera |
+| Singer | Robert Bulger |
+| Singer | Rodester Timmons |
+| Singers (Boys) | Thomas Jordan |
+| Singers (Boys) | Walter Mosby |
+| Singers (Boys) | William Bender |
+| Singers (Boys) | William Cole |
+| Singers (Boys) | William Sol |
+| Singers (Boys) | Bowling H Mansfield |
+| Singers (Boys) | Clarence Redd |
+| Singers (Boys) | Albert McCary |
+| Singers (Boys) | David Trimble |
+| Singers (Boys) | George H Hall |
+| Singers (Boys) | Glenn Burris |
+| Singers (Boys) | James Lapsley |
+| Singers (Boys) | Jerome Addison |
+| Singers (Boys) | John Garth III |
+| Singers (Boys) | Robert Kimberly |
+| Singers (Girls) | Bettina Thayer |
+| Singers (Girls) | Carmine Alexandria |
+| Singers (Girls) | Clarise Crawford |
+| Singers (Girls) | Ethel Brown White |
+| Singers (Girls) | Evelyn Wick |
+| Singers (Girls) | Fannie Turner |
+| Singers (Girls) | Linda Mason |
+| Singers (Girls) | Marion Holvas |
+| Singers (Girls) | Adah Friley |
+| Singers (Girls) | Assota Marshall |
 | Sister | Sheila Hogan |
 | Steve | Robert Allen |
 | The Show Boat Ensemble | Thomas W Gomez |
 | Vallon | Ralph Chambers |
 | Windy | Scott Moore |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -133,6 +1202,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | William Torpey |
 | stage manager | William Hammerstein |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -148,17 +1221,38 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on novel) | Edna Ferber |
 | theatre owner / operator | Florenz Ziegfeld Jr. |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act I
+In 1887, the show boat Cotton Blossom arrives at the river dock in Natchez, Mississippi. The Reconstruction era had ended a decade earlier, and white-dominated Southern legislatures have imposed racial segregation and Jim Crow rules. The boat's owner, Cap'n Andy Hawks, introduces his actors to the crowd on the levee. A fistfight breaks out between Steve Baker, the leading man of the troupe, and Pete, a rough engineer who had been making passes at Steve's wife, the leading lady Julie La Verne. Steve knocks Pete down, and Pete swears revenge, suggesting he knows a dark secret about Julie. Cap'n Andy pretends to the shocked crowd that the fight was a preview of one of the melodramas to be performed. The troupe exits with the showboat band, and the crowd follows.
+A handsome riverboat gambler, Gaylord Ravenal, appears on the levee and is taken with eighteen-year-old Magnolia ("Nolie") Hawks, an aspiring performer and the daughter of Cap'n Andy and his wife Parthenia Ann ("Parthy"). Magnolia is likewise smitten with Ravenal ("Make Believe"). She seeks advice from Joe, a Black dock worker aboard the boat, who has returned from buying flour for his wife Queenie, the ship's cook. He replies that he has "seen a lot like [Ravenal] on the river." As Magnolia goes inside the boat to tell her friend Julie about the handsome stranger, Joe mutters that she ought to ask the river for advice. He and the other dock workers reflect on the wisdom and indifference of "Ol' Man River", who does not seem to care what the world's troubles are, but "jes' keeps rollin' along". Magnolia finds Julie inside and announces that she is in love. Julie cautions her that this stranger could be just a "no-account river feller". Magnolia says that if she found out he was "no-account", she would stop loving him. Julie warns her that it is not that easy to stop loving someone, explaining that she will always love Steve and singing a few lines of "Can't Help Lovin' Dat Man". Queenie overhears – she is surprised that Julie knows that song as she has only heard "colored folks" sing it. Magnolia remarks that Julie sings it all the time, and when Queenie asks if she can sing the entire song, Julie obliges.
+During the rehearsal for that evening, Julie and Steve learn that the town sheriff is coming to arrest them. Steve takes out a large pocket knife and makes a cut on the back of her hand, sucking the blood and swallowing it. Pete returns with the sheriff, who insists the show cannot proceed because Julie is a mulatto who has been passing as white and local law prohibits mixed marriages. Julie admits that her mother was Black, but Steve tells the sheriff that he also has "black blood" in him, so their marriage is legal in Mississippi. The troupe backs him up, boosted by the ship's pilot Windy McClain, a longtime friend of the sheriff. The couple have escaped the charge of miscegenation, but they still have to leave the show boat; identified as Black, they can no longer perform for the segregated white audience. Cap'n Andy fires Pete, but in spite of his sympathy for Julie and Steve, he cannot violate the law for them.
+Ravenal returns and asks for passage on the boat. Andy hires him as the new leading man and assigns his daughter Magnolia as the new leading lady, over her mother's objections. As Magnolia and Ravenal begin to rehearse their roles and in the process, kiss for the first time (infuriating Parthy), Joe reprises the last few lines of "Ol' Man River". Weeks later, Magnolia and Ravenal have been a hit with the crowds and have fallen in love. As the levee workers hum "Ol' Man River" in the background, he proposes to Magnolia, and she accepts. The couple joyously sings "You Are Love". They make plans to marry the next day while Parthy, who disapproves, is out of town. Parthy has discovered that Ravenal once killed a man and arrives with the sheriff to interrupt the wedding festivities. The group learns that Ravenal was acquitted of murder. Cap'n Andy calls …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Show Boat](https://en.wikipedia.org/wiki/Show_Boat) (CC BY-SA).

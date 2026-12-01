@@ -1,25 +1,314 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317402"
 title: "Case of Clyde Griffiths"
 slug: "case-of-clyde-griffiths-1936"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1936-03-13"
-closing_date: null
-preview_date: null
-performances: 19
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1936-03-13"
+  closing: null
+counts:
+  previews: null
+  performances: 19
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1936-03-13"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Clyde Griffiths"
+      performer: "Alexander Kirkland"
+      person_id: "2649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Working Man"
+      performer: "Anthony Ross"
+      person_id: "6256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Titus Alden"
+      performer: "Art Smith"
+      person_id: "6795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Beatrice Cole"
+      person_id: "8758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Working Girl"
+      performer: "Dorothy Patten"
+      person_id: "25320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Working Man"
+      performer: "Elia Kazan"
+      person_id: "29305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Working Girl"
+      performer: "Eunice Stoddard"
+      person_id: "32557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josiah Babs"
+      performer: "Gerrit Kraber"
+      person_id: "40092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Working Man"
+      performer: "Grover Burgess"
+      person_id: "42123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Working Girl"
+      performer: "Helen Walpole"
+      person_id: "45677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Working Girl"
+      performer: "Illah Lange"
+      person_id: "48143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Jerome Thor"
+      person_id: "54856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Working Man"
+      performer: "Jules Garfield"
+      person_id: "60861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bella Griffiths"
+      performer: "Kay Laughlin"
+      person_id: "62845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "District Attorney"
+      performer: "Lewis Leverett"
+      person_id: "67038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "Luther Adler"
+      person_id: "70244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sondra Finchley"
+      performer: "Margaret Barker"
+      person_id: "72287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Speaker"
+      performer: "Morris Carnovsky"
+      person_id: "81845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Paul Morrison"
+      person_id: "87854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Working Girl"
+      performer: "Paula Miller"
+      person_id: "88162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roberta Alden"
+      performer: "Phoebe Brand"
+      person_id: "89957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orrin Short"
+      performer: "Robert Lewis"
+      person_id: "94418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samuel Griffiths"
+      performer: "Roman Bohnen"
+      person_id: "95579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Working Girl"
+      performer: "Ruth Nelson"
+      person_id: "97338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wiggham"
+      performer: "Sanford Meisner"
+      person_id: "98576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Samuel Griffiths"
+      performer: "Virginia Stevens"
+      person_id: "108036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gilbert Griffiths"
+      performer: "Walter Coy"
+      person_id: "108994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Wendell Phillips"
+      person_id: "109675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Whitney Bourne"
+      person_id: "109803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Working Man"
+      performer: "William Challee"
+      person_id: "110375"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Lee Strasberg"
+      person_id: "65741"
+    - department: "design"
+      role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+  producers:
+    - role: "producer"
+      name: "Theatre"
+      person_id: "103786"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Case of Clyde Griffiths
@@ -34,8 +323,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 19 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,17 +344,38 @@ sources:
 | Josiah Babs | Gerrit Kraber |
 | Mrs. Samuel Griffiths | Virginia Stevens |
 | Orrin Short | Robert Lewis |
-| Party Guest | Beatrice Cole, Jerome Thor, Paul Morrison, Wendell Phillips, Whitney Bourne |
+| Party Guest | Wendell Phillips |
+| Party Guest | Whitney Bourne |
+| Party Guest | Jerome Thor |
+| Party Guest | Beatrice Cole |
+| Party Guest | Paul Morrison |
 | Roberta Alden | Phoebe Brand |
 | Samuel Griffiths | Roman Bohnen |
 | Sondra Finchley | Margaret Barker |
 | Speaker | Morris Carnovsky |
 | Titus Alden | Art Smith |
 | Wiggham | Sanford Meisner |
-| Working Girl | Dorothy Patten, Eunice Stoddard, Helen Walpole, Illah Lange, Paula Miller, Ruth Nelson |
-| Working Man | Anthony Ross, Elia Kazan, Grover Burgess, Jules Garfield, William Challee |
+| Working Girl | Dorothy Patten |
+| Working Girl | Eunice Stoddard |
+| Working Girl | Helen Walpole |
+| Working Girl | Illah Lange |
+| Working Girl | Paula Miller |
+| Working Girl | Ruth Nelson |
+| Working Man | William Challee |
+| Working Man | Elia Kazan |
+| Working Man | Grover Burgess |
+| Working Man | Jules Garfield |
+| Working Man | Anthony Ross |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,25 +395,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Theatre |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Erwin Piscator |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

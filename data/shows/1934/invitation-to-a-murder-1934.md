@@ -1,25 +1,174 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315877"
 title: "Invitation to a Murder"
 slug: "invitation-to-a-murder-1934"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1934-05-17"
-closing_date: null
-preview_date: null
-performances: 53
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Theatre Masque"
-  city: "New York"
-  id: "7044"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1934-05-17"
+  closing: null
+counts:
+  previews: null
+  performances: 53
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Theatre Masque"
+      city: "New York"
+      start: "1934-05-17"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Estelle Channing"
+      performer: "Daphne Warren Wilson"
+      person_id: "21248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Dickson"
+      performer: "Edgar Charles"
+      person_id: "26887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lorinda Channing"
+      performer: "Gale Sondergaard"
+      person_id: "37550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horatio Channing"
+      performer: "Humphrey Bogart"
+      person_id: "47796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin"
+      performer: "James Shelburne"
+      person_id: "52146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pedro"
+      performer: "Juan Varro"
+      person_id: "60600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Thorne"
+      performer: "Sherling Oliver"
+      person_id: "99780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Linton"
+      performer: "Walter Abel"
+      person_id: "108909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective Sergeant Selbridge"
+      performer: "Walter Plinge"
+      person_id: "109260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Channing"
+      performer: "William Valentine"
+      person_id: "111632"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "AH Van Buren"
+      person_id: "407"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robert Barnhart"
+      person_id: "93741"
+  producers:
+    - role: "producer"
+      name: "Ben F Stein"
+      person_id: "9173"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Invitation to a Murder
@@ -34,8 +183,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 53 |
-| Theatre | Theatre Masque |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Theatre Masque, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +207,15 @@ sources:
 | Peter Thorne | Sherling Oliver |
 | Walter Channing | William Valentine |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -72,25 +235,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ben F Stein |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Rufus King |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

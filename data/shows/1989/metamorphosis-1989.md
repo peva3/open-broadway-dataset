@@ -1,25 +1,249 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323655"
 title: "Metamorphosis"
 slug: "metamorphosis-1989"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1989-03-06"
-closing_date: "1989-07-01"
-preview_date: null
-performances: 96
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1989-03-06"
+  closing: "1989-07-01"
+counts:
+  previews: null
+  performances: 96
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1989-03-06"
+      end: "1989-07-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Samsa"
+      performer: "Joanna Peled"
+      person_id: "56099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Larry Spivack"
+      person_id: "64804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Samsa"
+      performer: "Laura Esterman"
+      person_id: "64902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Louis Oddo"
+      person_id: "69214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greta"
+      performer: "Madeleine Potter"
+      person_id: "71271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gregor"
+      performer: "Mikhail Baryshnikov"
+      person_id: "79662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Clerk"
+      performer: "Mitch Kreindel"
+      person_id: "81170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Samsa"
+      performer: "René Auberjonois"
+      person_id: "92259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Lodger"
+      performer: "T J Meyers"
+      person_id: "102806"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Larry Spivack"
+      person_id: "64804"
+    - department: "direction"
+      role: "technical director"
+      name: "Jeremiah Harris"
+      person_id: "54702"
+    - department: "direction"
+      role: "director"
+      name: "Steven Berkoff"
+      person_id: "101622"
+    - department: "design"
+      role: "costume designer"
+      name: "Jacques Schmidt"
+      person_id: "51039"
+    - department: "design"
+      role: "hair designer"
+      name: "Michael Kriston"
+      person_id: "78864"
+  producers:
+    - role: "producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+  crew:
+    - role: "stage manager"
+      name: "Brian Meister"
+      person_id: "12913"
+    - role: "production stage manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1989-03-05"
+  last_week: "1989-07-02"
+  weeks: 13
+  total_gross: 2684265
+  total_attendance: 81045
+  total_performances: 96
+  average_ticket: 33.12
+  average_capacity_pct: 74.4
+  best_week: "1989-03-26"
+  best_week_gross: 288770
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1989-03-05"
+      gross: 165754
+      attendance: 5011
+      capacity_pct: 92.28
+      performances: 0
+    - week: "1989-03-12"
+      gross: 259264
+      attendance: 7250
+      capacity_pct: 83.45
+      performances: 8
+    - week: "1989-03-19"
+      gross: 284578
+      attendance: 8161
+      capacity_pct: 93.93
+      performances: 8
+    - week: "1989-03-26"
+      gross: 288770
+      attendance: 8136
+      capacity_pct: 93.65
+      performances: 8
+    - week: "1989-04-02"
+      gross: 251126
+      attendance: 7285
+      capacity_pct: 83.85
+      performances: 8
+    - week: "1989-04-09"
+      gross: 251126
+      attendance: 7285
+      capacity_pct: 83.85
+      performances: 8
+    - week: "1989-04-16"
+      gross: 210945
+      attendance: 5954
+      capacity_pct: 68.53
+      performances: 8
+    - week: "1989-04-23"
+      gross: 173700
+      attendance: 5255
+      capacity_pct: 60.49
+      performances: 8
+    - week: "1989-04-30"
+      gross: 159864
+      attendance: 4768
+      capacity_pct: 54.88
+      performances: 8
+    - week: "1989-05-07"
+      gross: 175819
+      attendance: 5284
+      capacity_pct: 60.82
+      performances: 8
+    - week: "1989-06-18"
+      gross: 169199
+      attendance: 5921
+      capacity_pct: 68.15
+      performances: 8
+    - week: "1989-06-25"
+      gross: 137700
+      attendance: 5196
+      capacity_pct: 59.81
+      performances: 8
+    - week: "1989-07-02"
+      gross: 156420
+      attendance: 5539
+      capacity_pct: 63.75
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Metamorphosis
@@ -34,8 +258,14 @@ sources:
 | Previewed from | — |
 | Closed | 1989-07-01 |
 | Performances | 96 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,11 +275,17 @@ sources:
 | Gregor | Mikhail Baryshnikov |
 | Greta | Madeleine Potter |
 | Mr. Samsa | René Auberjonois |
-| Mrs. Samsa | Joanna Peled, Laura Esterman |
-| Musician | Larry Spivack, Louis Oddo |
+| Mrs. Samsa | Joanna Peled |
+| Mrs. Samsa | Laura Esterman |
+| Musician | Larry Spivack |
+| Musician | Louis Oddo |
 | The Lodger | T J Meyers |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -90,6 +326,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Patrick Horrigan |
 | stage manager | Brian Meister |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,17 +341,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | sound consultant | Peter Fitzgerald |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 13 |
+| First report | 1989-03-05 |
+| Last report | 1989-07-02 |
+| Total gross | $2,684,265 |
+| Paid attendance | 81,045 |
+| Reported performances | 96 |
+| Average ticket | $33.12 |
+| Average capacity | 74.4% |
+| Best week | 1989-03-26 · $288,770 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,25 +1,301 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3014"
 title: "Minnelli on Minnelli"
 slug: "minnelli-on-minnelli-1999"
+aliases: []
 show_type: "concert"
 production_type: "original"
-opening_date: "1999-12-08"
-closing_date: null
-preview_date: null
-performances: 20
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Palace Theatre"
-  city: "New York"
-  id: "5060"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1999-12-08"
+  closing: null
+counts:
+  previews: null
+  performances: 20
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Palace Theatre (Broadway)"
+      city: "New York"
+      start: "1999-12-08"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Alec Timerman"
+      person_id: "2400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Billy Hartung"
+      person_id: "11531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jeffrey Broadhurst"
+      person_id: "54275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jim Newman"
+      person_id: "55527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Liza Minnelli"
+      person_id: "68158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sebastian LaCause"
+      person_id: "99191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Stephen Campanella"
+      person_id: "101217"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Bill LaVorgna"
+      person_id: "11181"
+    - department: "music"
+      role: "music arranger"
+      name: "Billy Stritch"
+      person_id: "11622"
+    - department: "music"
+      role: "dance music arranger"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "orchestrator"
+      name: "Torrie Zito"
+      person_id: "106016"
+    - department: "direction"
+      role: "director"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Joey Pizzi"
+      person_id: "56667"
+    - department: "direction"
+      role: "choreographer"
+      name: "John DeLuca"
+      person_id: "57249"
+    - department: "design"
+      role: "projection designer"
+      name: "Inc. Batwin & Robin Productions"
+      person_id: "8693"
+    - department: "design"
+      role: "costume designer"
+      name: "Bob Mackie"
+      person_id: "12077"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Brian Webb"
+      person_id: "12969"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Chad McCarver"
+      person_id: "15774"
+    - department: "design"
+      role: "lighting designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Patrick Wiley"
+      person_id: "87278"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
+  producers:
+    - role: "assistant to producer"
+      name: "Bonnie Comley"
+      person_id: "12408"
+    - role: "executive producer"
+      name: "Gary Labriola"
+      person_id: "37728"
+    - role: "producer"
+      name: "Scott Nederlander"
+      person_id: "99031"
+  crew:
+    - role: "production stage manager"
+      name: "Karl Lengel"
+      person_id: "61910"
+    - role: "stage manager"
+      name: "Sherry Cohen"
+      person_id: "99814"
+  orchestra:
+    - instrument: "percussion"
+      performer: "\"ii\" Bill Hayes"
+      person_id: "11149"
+      chair: null
+    - instrument: "drums"
+      performer: "Bill LaVorgna"
+      person_id: "11181"
+      chair: null
+    - instrument: "guitars"
+      performer: "Bill Washer"
+      person_id: "11314"
+      chair: null
+    - instrument: "trombones"
+      performer: "Clint Sharman"
+      person_id: "19147"
+      chair: null
+    - instrument: "trombone"
+      performer: "Dale Kirkland"
+      person_id: "20526"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Dave Stahl"
+      person_id: "21450"
+      chair: null
+    - instrument: "keyboards"
+      performer: "Dom Cicchetti"
+      person_id: "23853"
+      chair: null
+    - instrument: "reeds"
+      performer: "Ed Xiques"
+      person_id: "26650"
+      chair: null
+    - instrument: "violin"
+      performer: "Ethel Abelson"
+      person_id: "31923"
+      chair: null
+    - instrument: "bass trombone"
+      performer: "George Flynn"
+      person_id: "38730"
+      chair: null
+    - instrument: "viola"
+      performer: "John Dexter"
+      person_id: "57270"
+      chair: null
+    - instrument: "french horn"
+      performer: "Kaitilin Mahoney"
+      person_id: "61698"
+      chair: null
+    - instrument: "cello"
+      performer: "Monica LaVorgna"
+      person_id: "81658"
+      chair: null
+    - instrument: "piano/keyboards"
+      performer: "Russell Kassoff"
+      person_id: "96969"
+      chair: null
+    - instrument: "bass"
+      performer: "Sean Smith"
+      person_id: "99174"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1999-12-05"
+  last_week: "2000-01-02"
+  weeks: 5
+  total_gross: 2549836
+  total_attendance: 29519
+  total_performances: 20
+  average_ticket: 86.38
+  average_capacity_pct: 67.3
+  best_week: "2000-01-02"
+  best_week_gross: 630503
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1999-12-05"
+      gross: 435280
+      attendance: 4119
+      capacity_pct: 59.08
+      performances: 0
+    - week: "1999-12-12"
+      gross: 504713
+      attendance: 7332
+      capacity_pct: 84.13
+      performances: 4
+    - week: "1999-12-19"
+      gross: 558664
+      attendance: 6083
+      capacity_pct: 69.8
+      performances: 5
+    - week: "1999-12-26"
+      gross: 420676
+      attendance: 4641
+      capacity_pct: 53.25
+      performances: 5
+    - week: "2000-01-02"
+      gross: 630503
+      attendance: 7344
+      capacity_pct: 70.22
+      performances: 6
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Minnelli on Minnelli
@@ -34,16 +310,32 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 20 |
-| Theatre | Palace Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Palace Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Alec Timerman, Billy Hartung, Jeffrey Broadhurst, Jim Newman, Liza Minnelli, Sebastian LaCause, Stephen Campanella |
+| Performer | Stephen Campanella |
+| Performer | Billy Hartung |
+| Performer | Alec Timerman |
+| Performer | Jeffrey Broadhurst |
+| Performer | Jim Newman |
+| Performer | Liza Minnelli |
+| Performer | Sebastian LaCause |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -128,17 +420,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Neil Mazzella |
 | theatre owner / operator | Stewart F Lane |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 5 |
+| First report | 1999-12-05 |
+| Last report | 2000-01-02 |
+| Total gross | $2,549,836 |
+| Paid attendance | 29,519 |
+| Reported performances | 20 |
+| Average ticket | $86.38 |
+| Average capacity | 67.3% |
+| Best week | 2000-01-02 · $630,503 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

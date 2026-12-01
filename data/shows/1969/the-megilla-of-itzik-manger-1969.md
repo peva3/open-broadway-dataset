@@ -1,25 +1,145 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-9258"
 title: "The Megilla of Itzik Manger"
 slug: "the-megilla-of-itzik-manger-1969"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1969-04-19"
-closing_date: "1969-04-27"
-preview_date: null
-performances: 12
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1969-04-19"
+  closing: "1969-04-27"
+counts:
+  previews: null
+  performances: 12
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "1969-04-19"
+      end: "1969-04-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Vayzatha"
+      performer: "Ariel Furman"
+      person_id: "6535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Girl"
+      performer: "Evelyn Kingsley"
+      person_id: "32925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Various Mothers"
+      performer: "Lillian Lux"
+      person_id: "67458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Interlocutor"
+      performer: "Michael Burstein"
+      person_id: "78506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ahasueras"
+      performer: "Pesach Burstein"
+      person_id: "88958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Haman"
+      performer: "Zisha Gold"
+      person_id: "112602"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Dov Seltzer"
+      person_id: "25778"
+    - department: "direction"
+      role: "director"
+      name: "Shmuel Bunim"
+      person_id: "99980"
+  producers:
+    - role: "producer"
+      name: "Solomon Sagall"
+      person_id: "100499"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Megilla of Itzik Manger
@@ -34,8 +154,14 @@ sources:
 | Previewed from | — |
 | Closed | 1969-04-27 |
 | Performances | 12 |
-| Theatre | Longacre Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,7 +174,11 @@ sources:
 | Various Mothers | Lillian Lux |
 | Vayzatha | Ariel Furman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -62,24 +192,57 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Shmuel Bunim |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Solomon Sagall |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,846 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4683"
 title: "The Full Monty"
 slug: "the-full-monty-2000"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2000-10-26"
-closing_date: "2002-09-01"
-preview_date: null
-performances: 770
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Eugene O'Neill Theatre"
-  city: "New York"
-  id: "5032"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2000-10-26"
+  closing: "2002-09-01"
+counts:
+  previews: null
+  performances: 770
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Eugene O'Neill Theatre"
+      city: "New York"
+      start: "2000-10-26"
+      end: "2002-09-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Teddy Slaughter"
+      performer: "Angelo Fraboni"
+      person_id: "5022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgie Bukatinsky"
+      performer: "Annie Golden"
+      person_id: "6040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Sergeant"
+      performer: "C E Smith"
+      person_id: "13725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buddy \"Keno\" Walsh"
+      performer: "Denis Jones"
+      person_id: "22941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vicki Nichols"
+      performer: "Emily Skinner"
+      person_id: "30782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joanie Lish"
+      performer: "Jannie Jones"
+      person_id: "53040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Malcolm MacGregor"
+      performer: "Jason Danieley"
+      person_id: "53113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jason Opsahl"
+      person_id: "53167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minister"
+      performer: "Jay Douglas"
+      person_id: "53265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony Giordano"
+      performer: "Jimmy Smagula"
+      person_id: "55706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave Bukatinsky"
+      performer: "John Ellison+Conlee"
+      person_id: "57384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeanette Burmeister"
+      performer: "Kathleen Freeman"
+      person_id: "62482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Hershey"
+      performer: "Laura Marie Duncan"
+      person_id: "64966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pam Lukowski"
+      performer: "Lisa Datz"
+      person_id: "67972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Estelle Genovese"
+      performer: "Liz McConahay"
+      person_id: "68136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harold Nichols"
+      performer: "Marcus Neville"
+      person_id: "72231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Matthew Stocke"
+      person_id: "76780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nathan Lukowski"
+      performer: "Nicholas Cutro"
+      person_id: "84551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry Lukowski"
+      performer: "Patrick Wilson"
+      person_id: "87280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Molly MacGregor"
+      performer: "Patti Perkins"
+      person_id: "87362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ethan Girard"
+      performer: "Romain Frugé"
+      person_id: "95568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ronald Wyche"
+      person_id: "95826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sue Anne Morrow"
+      person_id: "101958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nathan Lukowski"
+      performer: "Thomas Michael Fiss"
+      person_id: "104655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reg Willoughby"
+      performer: "Todd Weeks"
+      person_id: "105259"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "David Yazbek"
+      person_id: "22440"
+    - department: "music"
+      role: "orchestrator"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "conductor"
+      name: "Kimberly Grigsby"
+      person_id: "63848"
+    - department: "music"
+      role: "musical director"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "music"
+      role: "associate conductor"
+      name: "Zane Mark"
+      person_id: "112516"
+    - department: "direction"
+      role: "director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "choreographer"
+      name: "Jerry Mitchell"
+      person_id: "54992"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Michele Lynch"
+      person_id: "79385"
+    - department: "direction"
+      role: "assistant director"
+      name: "Philip Schneidman"
+      person_id: "89844"
+    - department: "design"
+      role: "lighting designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "costume designer"
+      name: "Robert Morgan"
+      person_id: "94566"
+    - department: "design"
+      role: "sound designer"
+      name: "Tom Clark"
+      person_id: "105334"
+  producers:
+    - role: "producer"
+      name: "Fox Searchlight Pictures"
+      person_id: "34475"
+  crew:
+    - role: "assistant stage manager"
+      name: "Matthew Aaron Stern"
+      person_id: "76652"
+    - role: "production stage manager"
+      name: "Nancy Harrington"
+      person_id: "83494"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2000-10-01"
+  last_week: "2002-09-01"
+  weeks: 101
+  total_gross: 47862021
+  total_attendance: 764040
+  total_performances: 770
+  average_ticket: 62.64
+  average_capacity_pct: 87.1
+  best_week: "2000-12-31"
+  best_week_gross: 756073
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2000-10-01"
+      gross: 313756
+      attendance: 7090
+      capacity_pct: 83.53
+      performances: 0
+    - week: "2000-10-08"
+      gross: 372272
+      attendance: 6016
+      capacity_pct: 70.88
+      performances: 0
+    - week: "2000-10-15"
+      gross: 385034
+      attendance: 6644
+      capacity_pct: 78.28
+      performances: 0
+    - week: "2000-10-22"
+      gross: 468173
+      attendance: 7189
+      capacity_pct: 84.7
+      performances: 0
+    - week: "2000-10-29"
+      gross: 414625
+      attendance: 8325
+      capacity_pct: 98.08
+      performances: 5
+    - week: "2000-11-05"
+      gross: 505377
+      attendance: 7925
+      capacity_pct: 91.05
+      performances: 8
+    - week: "2000-11-12"
+      gross: 558937
+      attendance: 7998
+      capacity_pct: 91.89
+      performances: 8
+    - week: "2000-11-19"
+      gross: 576786
+      attendance: 8129
+      capacity_pct: 93.39
+      performances: 8
+    - week: "2000-11-26"
+      gross: 634823
+      attendance: 8162
+      capacity_pct: 93.77
+      performances: 8
+    - week: "2000-12-03"
+      gross: 596581
+      attendance: 7761
+      capacity_pct: 89.17
+      performances: 8
+    - week: "2000-12-10"
+      gross: 646977
+      attendance: 8444
+      capacity_pct: 97.01
+      performances: 8
+    - week: "2000-12-17"
+      gross: 628073
+      attendance: 8519
+      capacity_pct: 97.87
+      performances: 8
+    - week: "2000-12-24"
+      gross: 499917
+      attendance: 6769
+      capacity_pct: 88.88
+      performances: 7
+    - week: "2000-12-31"
+      gross: 756073
+      attendance: 10005
+      capacity_pct: 102.18
+      performances: 9
+    - week: "2001-01-07"
+      gross: 536046
+      attendance: 7697
+      capacity_pct: 88.43
+      performances: 8
+    - week: "2001-01-14"
+      gross: 542117
+      attendance: 7530
+      capacity_pct: 86.51
+      performances: 8
+    - week: "2001-01-21"
+      gross: 494491
+      attendance: 7102
+      capacity_pct: 81.59
+      performances: 8
+    - week: "2001-01-28"
+      gross: 508657
+      attendance: 7840
+      capacity_pct: 90.07
+      performances: 8
+    - week: "2001-02-04"
+      gross: 469370
+      attendance: 7302
+      capacity_pct: 83.89
+      performances: 8
+    - week: "2001-02-11"
+      gross: 491059
+      attendance: 7542
+      capacity_pct: 86.65
+      performances: 8
+    - week: "2001-02-18"
+      gross: 520405
+      attendance: 7721
+      capacity_pct: 88.71
+      performances: 8
+    - week: "2001-02-25"
+      gross: 518367
+      attendance: 7900
+      capacity_pct: 90.76
+      performances: 8
+    - week: "2001-03-04"
+      gross: 455206
+      attendance: 7330
+      capacity_pct: 84.21
+      performances: 8
+    - week: "2001-03-11"
+      gross: 491155
+      attendance: 7439
+      capacity_pct: 85.47
+      performances: 8
+    - week: "2001-03-18"
+      gross: 505893
+      attendance: 8146
+      capacity_pct: 93.59
+      performances: 8
+    - week: "2001-03-25"
+      gross: 508138
+      attendance: 7846
+      capacity_pct: 90.14
+      performances: 8
+    - week: "2001-04-01"
+      gross: 495870
+      attendance: 7729
+      capacity_pct: 88.8
+      performances: 8
+    - week: "2001-04-08"
+      gross: 464282
+      attendance: 7695
+      capacity_pct: 88.41
+      performances: 8
+    - week: "2001-04-15"
+      gross: 514402
+      attendance: 8345
+      capacity_pct: 95.88
+      performances: 8
+    - week: "2001-04-22"
+      gross: 544937
+      attendance: 8366
+      capacity_pct: 96.12
+      performances: 8
+    - week: "2001-04-29"
+      gross: 515527
+      attendance: 8228
+      capacity_pct: 94.53
+      performances: 8
+    - week: "2001-05-06"
+      gross: 496358
+      attendance: 8165
+      capacity_pct: 93.81
+      performances: 8
+    - week: "2001-05-13"
+      gross: 516685
+      attendance: 8208
+      capacity_pct: 94.3
+      performances: 8
+    - week: "2001-05-20"
+      gross: 540720
+      attendance: 8053
+      capacity_pct: 92.52
+      performances: 8
+    - week: "2001-05-27"
+      gross: 554762
+      attendance: 8431
+      capacity_pct: 96.86
+      performances: 8
+    - week: "2001-06-03"
+      gross: 491090
+      attendance: 7758
+      capacity_pct: 89.13
+      performances: 8
+    - week: "2001-06-10"
+      gross: 542074
+      attendance: 8252
+      capacity_pct: 94.81
+      performances: 8
+    - week: "2001-06-17"
+      gross: 562027
+      attendance: 8342
+      capacity_pct: 95.84
+      performances: 8
+    - week: "2001-06-24"
+      gross: 582282
+      attendance: 8407
+      capacity_pct: 96.59
+      performances: 8
+    - week: "2001-07-01"
+      gross: 554997
+      attendance: 7785
+      capacity_pct: 89.44
+      performances: 8
+    - week: "2001-07-08"
+      gross: 492110
+      attendance: 7615
+      capacity_pct: 87.49
+      performances: 8
+    - week: "2001-07-15"
+      gross: 559160
+      attendance: 7976
+      capacity_pct: 91.64
+      performances: 8
+    - week: "2001-07-22"
+      gross: 579774
+      attendance: 8182
+      capacity_pct: 94.0
+      performances: 8
+    - week: "2001-07-29"
+      gross: 577394
+      attendance: 8130
+      capacity_pct: 93.41
+      performances: 8
+    - week: "2001-08-05"
+      gross: 563894
+      attendance: 7967
+      capacity_pct: 91.53
+      performances: 8
+    - week: "2001-08-12"
+      gross: 543070
+      attendance: 7802
+      capacity_pct: 89.64
+      performances: 8
+    - week: "2001-08-19"
+      gross: 558816
+      attendance: 8072
+      capacity_pct: 92.74
+      performances: 8
+    - week: "2001-08-26"
+      gross: 519060
+      attendance: 7673
+      capacity_pct: 88.15
+      performances: 8
+    - week: "2001-09-02"
+      gross: 536403
+      attendance: 8185
+      capacity_pct: 94.04
+      performances: 8
+    - week: "2001-09-09"
+      gross: 487015
+      attendance: 7818
+      capacity_pct: 89.82
+      performances: 8
+    - week: "2001-09-16"
+      gross: 109492
+      attendance: 1821
+      capacity_pct: 33.47
+      performances: 5
+    - week: "2001-09-23"
+      gross: 371393
+      attendance: 5977
+      capacity_pct: 68.67
+      performances: 8
+    - week: "2001-09-30"
+      gross: 463037
+      attendance: 7336
+      capacity_pct: 84.28
+      performances: 8
+    - week: "2001-10-07"
+      gross: 523477
+      attendance: 8079
+      capacity_pct: 92.82
+      performances: 8
+    - week: "2001-10-14"
+      gross: 495773
+      attendance: 7757
+      capacity_pct: 89.12
+      performances: 8
+    - week: "2001-10-21"
+      gross: 515462
+      attendance: 8032
+      capacity_pct: 92.28
+      performances: 8
+    - week: "2001-10-28"
+      gross: 511858
+      attendance: 8599
+      capacity_pct: 98.79
+      performances: 8
+    - week: "2001-11-04"
+      gross: 451055
+      attendance: 7668
+      capacity_pct: 88.1
+      performances: 8
+    - week: "2001-11-11"
+      gross: 521016
+      attendance: 8104
+      capacity_pct: 93.11
+      performances: 8
+    - week: "2001-11-18"
+      gross: 480673
+      attendance: 7492
+      capacity_pct: 86.08
+      performances: 8
+    - week: "2001-11-25"
+      gross: 524674
+      attendance: 7952
+      capacity_pct: 91.36
+      performances: 8
+    - week: "2001-12-02"
+      gross: 492297
+      attendance: 7421
+      capacity_pct: 85.26
+      performances: 8
+    - week: "2001-12-09"
+      gross: 553970
+      attendance: 8259
+      capacity_pct: 94.89
+      performances: 8
+    - week: "2001-12-16"
+      gross: 485893
+      attendance: 7519
+      capacity_pct: 86.39
+      performances: 8
+    - week: "2001-12-23"
+      gross: 421223
+      attendance: 6835
+      capacity_pct: 78.53
+      performances: 8
+    - week: "2001-12-30"
+      gross: 726269
+      attendance: 9841
+      capacity_pct: 100.5
+      performances: 9
+    - week: "2002-01-06"
+      gross: 386127
+      attendance: 6413
+      capacity_pct: 84.2
+      performances: 7
+    - week: "2002-01-13"
+      gross: 451997
+      attendance: 7949
+      capacity_pct: 91.33
+      performances: 8
+    - week: "2002-01-20"
+      gross: 475728
+      attendance: 8259
+      capacity_pct: 94.89
+      performances: 8
+    - week: "2002-01-27"
+      gross: 449077
+      attendance: 7684
+      capacity_pct: 88.28
+      performances: 8
+    - week: "2002-02-03"
+      gross: 402660
+      attendance: 7381
+      capacity_pct: 84.8
+      performances: 8
+    - week: "2002-02-10"
+      gross: 424164
+      attendance: 7582
+      capacity_pct: 87.11
+      performances: 8
+    - week: "2002-02-17"
+      gross: 466017
+      attendance: 7625
+      capacity_pct: 87.6
+      performances: 8
+    - week: "2002-02-24"
+      gross: 484314
+      attendance: 8474
+      capacity_pct: 97.36
+      performances: 8
+    - week: "2002-03-03"
+      gross: 432443
+      attendance: 7891
+      capacity_pct: 90.66
+      performances: 8
+    - week: "2002-03-10"
+      gross: 468905
+      attendance: 8491
+      capacity_pct: 97.55
+      performances: 8
+    - week: "2002-03-17"
+      gross: 454532
+      attendance: 8095
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2002-03-24"
+      gross: 454605
+      attendance: 7564
+      capacity_pct: 86.9
+      performances: 8
+    - week: "2002-03-31"
+      gross: 466619
+      attendance: 8067
+      capacity_pct: 92.68
+      performances: 8
+    - week: "2002-04-07"
+      gross: 465674
+      attendance: 7966
+      capacity_pct: 91.52
+      performances: 8
+    - week: "2002-04-14"
+      gross: 368215
+      attendance: 6337
+      capacity_pct: 72.81
+      performances: 8
+    - week: "2002-04-21"
+      gross: 416439
+      attendance: 7067
+      capacity_pct: 81.19
+      performances: 8
+    - week: "2002-04-28"
+      gross: 416168
+      attendance: 7009
+      capacity_pct: 80.53
+      performances: 8
+    - week: "2002-05-05"
+      gross: 358068
+      attendance: 6106
+      capacity_pct: 70.15
+      performances: 8
+    - week: "2002-05-12"
+      gross: 319632
+      attendance: 5618
+      capacity_pct: 64.55
+      performances: 8
+    - week: "2002-05-19"
+      gross: 421869
+      attendance: 7002
+      capacity_pct: 80.45
+      performances: 8
+    - week: "2002-05-26"
+      gross: 378692
+      attendance: 6487
+      capacity_pct: 74.53
+      performances: 8
+    - week: "2002-06-02"
+      gross: 301253
+      attendance: 5290
+      capacity_pct: 60.78
+      performances: 8
+    - week: "2002-06-09"
+      gross: 346538
+      attendance: 6008
+      capacity_pct: 69.03
+      performances: 8
+    - week: "2002-06-16"
+      gross: 331947
+      attendance: 5543
+      capacity_pct: 63.68
+      performances: 8
+    - week: "2002-06-23"
+      gross: 392609
+      attendance: 7183
+      capacity_pct: 82.53
+      performances: 8
+    - week: "2002-06-30"
+      gross: 379773
+      attendance: 6936
+      capacity_pct: 79.69
+      performances: 8
+    - week: "2002-07-07"
+      gross: 295972
+      attendance: 5814
+      capacity_pct: 66.8
+      performances: 8
+    - week: "2002-07-14"
+      gross: 343791
+      attendance: 6558
+      capacity_pct: 75.34
+      performances: 8
+    - week: "2002-07-21"
+      gross: 335778
+      attendance: 6862
+      capacity_pct: 78.84
+      performances: 8
+    - week: "2002-07-28"
+      gross: 357950
+      attendance: 7375
+      capacity_pct: 84.73
+      performances: 8
+    - week: "2002-08-04"
+      gross: 327737
+      attendance: 6778
+      capacity_pct: 77.87
+      performances: 8
+    - week: "2002-08-11"
+      gross: 389284
+      attendance: 8064
+      capacity_pct: 92.65
+      performances: 8
+    - week: "2002-08-18"
+      gross: 392735
+      attendance: 7801
+      capacity_pct: 89.63
+      performances: 8
+    - week: "2002-08-25"
+      gross: 394528
+      attendance: 7840
+      capacity_pct: 90.07
+      performances: 8
+    - week: "2002-09-01"
+      gross: 471602
+      attendance: 8674
+      capacity_pct: 99.66
+      performances: 8
+wikipedia:
+  title: "The Full Monty (musical)"
+  url: "https://en.wikipedia.org/wiki/The_Full_Monty_%28musical%29"
+  pageid: 8202183
+  match_score: 8
+  summary: "The Full Monty is a musical with book by Terrence McNally and score by David Yazbek.\nIn this Americanized musical stage version adapted from the 1997 British film of the same name, six unemployed Buffalo steelworkers, low on both cash and prospects, decide to present a strip act at a local club after seeing their wives' enthusiasm for a touring company of Chippendales. As they prepare for the show, working through their fears, self-consciousness, and anxieties, they overcome their inner demons and find strength in their camaraderie."
+  plot: "While relocated to Buffalo, New York, the musical closely follows the film."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Full Monty
 
 *Original musical · opened 26 October 2000 at the Eugene O'Neill Theatre, New York*
+
+## Summary
+
+The Full Monty is a musical with book by Terrence McNally and score by David Yazbek.
+In this Americanized musical stage version adapted from the 1997 British film of the same name, six unemployed Buffalo steelworkers, low on both cash and prospects, decide to present a strip act at a local club after seeing their wives' enthusiasm for a touring company of Chippendales. As they prepare for the show, working through their fears, self-consciousness, and anxieties, they overcome their inner demons and find strength in their camaraderie.
 
 ## Run
 
@@ -34,8 +850,14 @@ sources:
 | Previewed from | — |
 | Closed | 2002-09-01 |
 | Performances | 770 |
-| Theatre | Eugene O'Neill Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Eugene O'Neill Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,9 +875,13 @@ sources:
 | Malcolm MacGregor | Jason Danieley |
 | Minister | Jay Douglas |
 | Molly MacGregor | Patti Perkins |
-| Nathan Lukowski | Nicholas Cutro, Thomas Michael Fiss |
+| Nathan Lukowski | Thomas Michael Fiss |
+| Nathan Lukowski | Nicholas Cutro |
 | Pam Lukowski | Lisa Datz |
-| Performer | Jason Opsahl, Matthew Stocke, Ronald Wyche, Sue Anne Morrow |
+| Performer | Sue Anne Morrow |
+| Performer | Jason Opsahl |
+| Performer | Matthew Stocke |
+| Performer | Ronald Wyche |
 | Police Sergeant | C E Smith |
 | Reg Willoughby | Todd Weeks |
 | Susan Hershey | Laura Marie Duncan |
@@ -63,7 +889,11 @@ sources:
 | Tony Giordano | Jimmy Smagula |
 | Vicki Nichols | Emily Skinner |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -111,6 +941,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Matthew Aaron Stern |
 | production stage manager | Nancy Harrington |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -123,17 +957,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on screenplay) | Simon Beaufoy |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 101 |
+| First report | 2000-10-01 |
+| Last report | 2002-09-01 |
+| Total gross | $47,862,021 |
+| Paid attendance | 764,040 |
+| Reported performances | 770 |
+| Average ticket | $62.64 |
+| Average capacity | 87.1% |
+| Best week | 2000-12-31 · $756,073 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+While relocated to Buffalo, New York, the musical closely follows the film.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Full Monty (musical)](https://en.wikipedia.org/wiki/The_Full_Monty_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

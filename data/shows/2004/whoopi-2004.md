@@ -1,26 +1,186 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11462"
 title: "Whoopi"
 slug: "whoopi-2004"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2004-11-17"
-closing_date: "2005-01-30"
-preview_date: null
-performances: 72
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "London"
-  id: "5194"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2004-11-17"
+  closing: "2005-01-30"
+counts:
+  previews: null
+  performances: 72
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Lyceum Theatre"
+        city: "London"
+        start: "2004-11-17"
+        end: "2005-01-30"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Whoopi Goldberg"
+      person_id: "109812"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "lighting designer"
+      name: "Benjamin Pearcy"
+      person_id: "9435"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Stephen Boulmetis"
+      person_id: "101207"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Wallace Florel"
+      person_id: "108823"
+  producers: []
+  crew:
+    - role: "production stage manager"
+      name: "Barclay Stiff"
+      person_id: "8440"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2004-11-07"
+  last_week: "2005-01-30"
+  weeks: 13
+  total_gross: 2584289
+  total_attendance: 50144
+  total_performances: 72
+  average_ticket: 51.54
+  average_capacity_pct: 65.1
+  best_week: "2005-01-02"
+  best_week_gross: 279222
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2004-11-07"
+      gross: 103879
+      attendance: 2250
+      capacity_pct: 61.01
+      performances: 0
+    - week: "2004-11-14"
+      gross: 187957
+      attendance: 4209
+      capacity_pct: 65.22
+      performances: 0
+    - week: "2004-11-21"
+      gross: 189248
+      attendance: 4158
+      capacity_pct: 64.43
+      performances: 6
+    - week: "2004-11-28"
+      gross: 226970
+      attendance: 4250
+      capacity_pct: 65.85
+      performances: 7
+    - week: "2004-12-05"
+      gross: 263743
+      attendance: 5370
+      capacity_pct: 83.2
+      performances: 7
+    - week: "2004-12-12"
+      gross: 105353
+      attendance: 2261
+      capacity_pct: 81.74
+      performances: 3
+    - week: "2004-12-19"
+      gross: 187895
+      attendance: 3272
+      capacity_pct: 50.7
+      performances: 7
+    - week: "2004-12-26"
+      gross: 142201
+      attendance: 2567
+      capacity_pct: 46.4
+      performances: 6
+    - week: "2005-01-02"
+      gross: 279222
+      attendance: 5116
+      capacity_pct: 69.36
+      performances: 8
+    - week: "2005-01-09"
+      gross: 199240
+      attendance: 3637
+      capacity_pct: 56.35
+      performances: 7
+    - week: "2005-01-16"
+      gross: 231438
+      attendance: 4572
+      capacity_pct: 70.84
+      performances: 7
+    - week: "2005-01-23"
+      gross: 189230
+      attendance: 3533
+      capacity_pct: 54.74
+      performances: 7
+    - week: "2005-01-30"
+      gross: 277913
+      attendance: 4949
+      capacity_pct: 76.68
+      performances: 7
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Whoopi
@@ -35,8 +195,18 @@ sources:
 | Previewed from | — |
 | Closed | 2005-01-30 |
 | Performances | 72 |
-| Theatre | Lyceum Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Lyceum Theatre | London | 2004-11-17 | 2005-01-30 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -44,7 +214,19 @@ sources:
 | --- | --- |
 | Performer | Whoopi Goldberg |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -69,6 +251,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Barclay Stiff |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -78,18 +264,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 13 |
+| First report | 2004-11-07 |
+| Last report | 2005-01-30 |
+| Total gross | $2,584,289 |
+| Paid attendance | 50,144 |
+| Reported performances | 72 |
+| Average ticket | $51.54 |
+| Average capacity | 65.1% |
+| Best week | 2005-01-02 · $279,222 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is in London, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

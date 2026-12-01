@@ -1,30 +1,341 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317387"
 title: "Stage Door"
 slug: "stage-door-1936"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1936-10-22"
-closing_date: null
-preview_date: null
-performances: 169
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1936-10-22"
+  closing: null
+counts:
+  previews: null
+  performances: 169
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1936-10-22"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jimmy Devereaux"
+      performer: "Alex Courtney"
+      person_id: "2471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Harper"
+      performer: "Beatrice Blinn"
+      person_id: "8746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise Mitchell"
+      performer: "Catheryn Laughlin"
+      person_id: "15491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mattie"
+      performer: "Dorothea Andrews"
+      person_id: "24790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony Gillette"
+      performer: "Draja Dryden"
+      person_id: "25798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lou Milhauser"
+      performer: "Edmund Dorsay"
+      person_id: "27290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kaye Hamilton"
+      performer: "Frances Fuller"
+      person_id: "34634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madeline Vauclain"
+      performer: "Grena Sloan"
+      person_id: "42023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Shaw"
+      performer: "Helen Ray"
+      person_id: "45539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Linda Shaw"
+      performer: "Jane Buchanan"
+      person_id: "52494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernice Niemeyer"
+      performer: "Janet Fox"
+      person_id: "52859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellen Fenwick"
+      performer: "Judith Russell"
+      person_id: "60732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby Melrose"
+      performer: "Juliet Forbes"
+      person_id: "61275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judith Canfield"
+      performer: "Lee Patrick"
+      person_id: "65699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Orcutt"
+      performer: "Leona Roberts"
+      person_id: "66327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Paige"
+      performer: "Lili Zehner"
+      person_id: "67229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Braddock"
+      performer: "Louise Chaffee"
+      person_id: "69386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Terry Randall"
+      performer: "Margaret Sullavan"
+      person_id: "72675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kendall Adams"
+      performer: "Margot Stevenson"
+      person_id: "72895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary McCune"
+      performer: "Mary Wickes"
+      person_id: "76337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Kingsley"
+      performer: "Onslow Stevens"
+      person_id: "86083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jean Maitland"
+      performer: "Phyllis Brooks"
+      person_id: "90012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Randall"
+      performer: "Priestly Morrison"
+      person_id: "90400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adolf Gretzl"
+      performer: "Ralph Locke"
+      person_id: "91111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keith Burgess"
+      performer: "Richard Kendrick"
+      person_id: "92874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Hastings"
+      performer: "Robert Thomsen"
+      person_id: "94895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olga Brandt"
+      performer: "Sylvia Lupas"
+      person_id: "102683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry Westcott"
+      performer: "Tom Ewell"
+      person_id: "105380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pat Devine"
+      performer: "Virginia Rousseau"
+      person_id: "108012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Powell"
+      performer: "Walter Davis"
+      person_id: "109007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank"
+      performer: "William Andrews"
+      person_id: "110179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy"
+      performer: "William Atlee"
+      person_id: "110193"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "design"
+      role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers:
+    - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Stage Door (play)"
+  url: "https://en.wikipedia.org/wiki/Stage_Door_%28play%29"
+  pageid: 64049025
+  match_score: 13
+  summary: "Stage Door is a 1936 stage play by Edna Ferber and George S. Kaufman about a group of struggling actresses who room at the Footlights Club, a fictitious theatrical boardinghouse in New York City modeled after the real-life Rehearsal Club. The three-act comedy opened on Broadway on October 22, 1936, at the Music Box Theatre and ran for 169 performances. The play was adapted into the 1937 film of the same name, and was also adapted for television."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Stage Door
 
 *Original play · opened 22 October 1936 at the Music Box Theatre, New York*
+
+## Summary
+
+Stage Door is a 1936 stage play by Edna Ferber and George S. Kaufman about a group of struggling actresses who room at the Footlights Club, a fictitious theatrical boardinghouse in New York City modeled after the real-life Rehearsal Club. The three-act comedy opened on Broadway on October 22, 1936, at the Music Box Theatre and ran for 169 performances. The play was adapted into the 1937 film of the same name, and was also adapted for television.
 
 ## Run
 
@@ -34,8 +345,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 169 |
-| Theatre | Music Box Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -74,7 +391,15 @@ sources:
 | Terry Randall | Margaret Sullavan |
 | Tony Gillette | Draja Dryden |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -94,25 +419,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Sam H Harris |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | George S Kaufman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Stage Door (play)](https://en.wikipedia.org/wiki/Stage_Door_%28play%29) (CC BY-SA).

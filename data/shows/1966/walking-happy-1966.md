@@ -1,30 +1,389 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7750"
 title: "Walking Happy"
 slug: "walking-happy-1966"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1966-11-26"
-closing_date: "1967-04-22"
-preview_date: null
-performances: 161
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Lunt-Fontanne Theatre"
-  city: "New York"
-  id: "5047"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1966-11-26"
+  closing: "1967-04-22"
+counts:
+  previews: null
+  performances: 161
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lunt-Fontanne Theatre"
+      city: "New York"
+      start: "1966-11-26"
+      end: "1967-04-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Al Lanti"
+      person_id: "1623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townswoman"
+      performer: "Anne Wallace"
+      person_id: "5939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thief"
+      performer: "Burt Bier"
+      person_id: "13539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Will Mossop"
+      performer: "Byron Mitchell"
+      person_id: "13647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carl Nicholas"
+      person_id: "14348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townman"
+      performer: "Casper Roos"
+      person_id: "15258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townman"
+      performer: "Chad Block"
+      person_id: "15763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dan Siretta"
+      person_id: "20749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townswoman"
+      performer: "Diane Blair"
+      person_id: "23343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townman"
+      performer: "Don Percassi"
+      person_id: "24063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Beenstock"
+      performer: "Ed Bakey"
+      person_id: "26526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer"
+      performer: "Eleanor Bergquist"
+      person_id: "28981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townswoman"
+      performer: "Ellen Graff"
+      person_id: "29934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Hepworth"
+      performer: "Emma Trekman"
+      person_id: "30913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townman"
+      performer: "Gene Gavin"
+      person_id: "37946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Horatio Hobson"
+      performer: "George Rose"
+      person_id: "39328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tubby Wadlow"
+      performer: "Gordon Dilworth"
+      person_id: "41266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vickie Hobson"
+      performer: "Gretchen Van Aken"
+      person_id: "42086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Figgins Brother"
+      performer: "Ian Garry"
+      person_id: "47916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albert Beenstock"
+      performer: "James B Spann"
+      person_id: "51186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townswoman"
+      performer: "Jane Laughlin"
+      person_id: "52651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie Hobson"
+      performer: "Louise Troy"
+      person_id: "69644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Figgins"
+      performer: "Lucille Benson"
+      person_id: "69852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townswoman"
+      performer: "Marian Haraldson"
+      person_id: "73208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marie Patrice O'Neill"
+      person_id: "73641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freddie Beenstock"
+      performer: "Michael Berkson"
+      person_id: "78464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heeler"
+      performer: "\"ii\" Michael Quinn"
+      person_id: "79084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nada Rowand"
+      person_id: "83288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Will Mossop"
+      performer: "Norman Wisdom"
+      person_id: "85527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beggar"
+      performer: "Richard Korthaze"
+      person_id: "92889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townman"
+      performer: "Richard Sederholm"
+      person_id: "93133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sandra Brewer"
+      person_id: "98466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Hobson"
+      performer: "Sharon Dierking"
+      person_id: "99523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Steve Jacobs"
+      person_id: "101530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minns"
+      performer: "Thomas Boyd"
+      person_id: "104367"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Herbert Grossman"
+      person_id: "46616"
+    - department: "music"
+      role: "composer"
+      name: "James Van+Heusen"
+      person_id: "52243"
+    - department: "music"
+      role: "orchestrator"
+      name: "Larry Wilcox"
+      person_id: "64826"
+    - department: "music"
+      role: "lyricist"
+      name: "Sammy Cahn"
+      person_id: "98270"
+    - department: "direction"
+      role: "director"
+      name: "Cy Feuer"
+      person_id: "20160"
+    - department: "direction"
+      role: "choreographer"
+      name: "Danny Daniels"
+      person_id: "21155"
+    - department: "design"
+      role: "costume designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+  producers:
+    - role: "producer"
+      name: "Ernest H Martin"
+      person_id: "31506"
+    - role: "producer (by arrangement with)"
+      name: "Lester Linsk"
+      person_id: "66843"
+  crew:
+    - role: "stage manager"
+      name: "Jack Leigh"
+      person_id: "50413"
+    - role: "production stage manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Walking Happy"
+  url: "https://en.wikipedia.org/wiki/Walking_Happy"
+  pageid: 956419
+  match_score: 4
+  summary: "Walking Happy is a musical with music by Jimmy Van Heusen, lyrics by Sammy Cahn and book by Roger O. Hirson and Ketti Frings. The story is based on the 1916 play Hobson's Choice by Harold Brighouse. The musical was nominated for six Tony Awards, including Best Musical."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Walking Happy
 
 *Original musical · opened 26 November 1966 at the Lunt-Fontanne Theatre, New York*
+
+## Summary
+
+Walking Happy is a musical with music by Jimmy Van Heusen, lyrics by Sammy Cahn and book by Roger O. Hirson and Ketti Frings. The story is based on the 1916 play Hobson's Choice by Harold Brighouse. The musical was nominated for six Tony Awards, including Best Musical.
 
 ## Run
 
@@ -34,8 +393,14 @@ sources:
 | Previewed from | — |
 | Closed | 1967-04-22 |
 | Performances | 161 |
-| Theatre | Lunt-Fontanne Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Lunt-Fontanne Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,7 +410,13 @@ sources:
 | Alice Hobson | Sharon Dierking |
 | Beggar | Richard Korthaze |
 | Customer | Eleanor Bergquist |
-| Ensemble | Al Lanti, Carl Nicholas, Dan Siretta, Marie Patrice O'Neill, Nada Rowand, Sandra Brewer, Steve Jacobs |
+| Ensemble | Steve Jacobs |
+| Ensemble | Carl Nicholas |
+| Ensemble | Al Lanti |
+| Ensemble | Dan Siretta |
+| Ensemble | Marie Patrice O'Neill |
+| Ensemble | Nada Rowand |
+| Ensemble | Sandra Brewer |
 | Figgins Brother | Ian Garry |
 | Freddie Beenstock | Michael Berkson |
 | George Beenstock | Ed Bakey |
@@ -56,13 +427,26 @@ sources:
 | Mrs. Figgins | Lucille Benson |
 | Mrs. Hepworth | Emma Trekman |
 | Thief | Burt Bier |
-| Townman | Casper Roos, Chad Block, Don Percassi, Gene Gavin, Richard Sederholm |
-| Townswoman | Anne Wallace, Diane Blair, Ellen Graff, Jane Laughlin, Marian Haraldson |
+| Townman | Casper Roos |
+| Townman | Chad Block |
+| Townman | Don Percassi |
+| Townman | Gene Gavin |
+| Townman | Richard Sederholm |
+| Townswoman | Diane Blair |
+| Townswoman | Ellen Graff |
+| Townswoman | Jane Laughlin |
+| Townswoman | Anne Wallace |
+| Townswoman | Marian Haraldson |
 | Tubby Wadlow | Gordon Dilworth |
 | Vickie Hobson | Gretchen Van Aken |
-| Will Mossop | Byron Mitchell, Norman Wisdom |
+| Will Mossop | Byron Mitchell |
+| Will Mossop | Norman Wisdom |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -101,6 +485,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Phil Friedman |
 | stage manager | Jack Leigh |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -108,17 +496,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Roger O Hirson |
 | source material (based on play) | Harold Brighouse |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Walking Happy](https://en.wikipedia.org/wiki/Walking_Happy) (CC BY-SA).

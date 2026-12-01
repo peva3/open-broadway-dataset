@@ -1,30 +1,177 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323777"
 title: "Deathtrap"
 slug: "deathtrap-1978"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1978-02-26"
-closing_date: "1982-06-13"
-preview_date: null
-performances: 1793
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1978-02-26"
+  closing: "1982-06-13"
+counts:
+  previews: null
+  performances: 1793
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1978-02-26"
+      end: "1982-06-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Clifford Anderson"
+      performer: "Ernie Townsend"
+      person_id: "31656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myra Bruhl"
+      performer: "Jan Farrand"
+      person_id: "52387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sidney Bruhl"
+      performer: "John Wood"
+      person_id: "58856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myra Bruhl"
+      performer: "Marian Seldes"
+      person_id: "73238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helga ten Dorp"
+      performer: "Marian Winters"
+      person_id: "73256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter Milgrim"
+      performer: "Richard Woods"
+      person_id: "93271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clifford Anderson"
+      performer: "Victor Garber"
+      person_id: "107161"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Robert Moore"
+      person_id: "94564"
+    - department: "design"
+      role: "lighting designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "costume designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "scenic designer"
+      name: "William Ritman"
+      person_id: "111395"
+  producers:
+    - role: "producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+  crew:
+    - role: "stage manager"
+      name: "Lani Sundsten"
+      person_id: "64597"
+    - role: "production stage manager"
+      name: "Philip Cusack"
+      person_id: "89695"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Deathtrap (play)"
+  url: "https://en.wikipedia.org/wiki/Deathtrap_%28play%29"
+  pageid: 5909618
+  match_score: 13
+  summary: "Deathtrap is a 1978 American play written by Ira Levin with multiple plot twists driving its play within a play story. It is in two acts with one set and five characters. It holds the record for the longest-running comedy-thriller on Broadway, and was nominated for four Tony Awards, including Best Play. Deathtrap was well received by many and has been frequently revived. It was adapted into a film starring Michael Caine, Christopher Reeve and Dyan Cannon in 1982."
+  plot: "Act I, Scene 1\nSidney Bruhl, a previously successful playwright, has had a series of box office flops and is having trouble writing. Sidney mimics reading a play that he tells his wife, Myra, he has received from a student of his, Clifford Anderson. Sidney asserts that the student's play is a certain hit. Interspersed with reassurances that he is only kidding, he frightens Myra with suggestions that he may kill Clifford in order to steal the script. Sidney telephones Clifford to invite him over to give him suggestions on improving the play. Clifford's play is, like the actual play itself, entitled Deathtrap, and is also a one set, five character thriller.\n\nScene 2\nSidney arrives back at his den, having picked up Clifford at the train station. After socializing briefly, Sidney determines that there are no other carbon copies or xeroxes of the play in existence and escalates the sense that he may kill Clifford. To Myra's horror, Sidney chokes the young man to death and drags him off to bury him.\n\nScene 3\nAs Sidney returns from disposing of Clifford's body, psychic Helga ten Dorp comes to the Bruhl home to warn Sidney and Myra that she is having visions of terrible pain coming from the Bruhl home. Helga wanders around the house revealing visions that appear to be only partially correct. Sidney, relieved that Helga has not accurately envisioned the murder, reassures Myra to the point that she admits her own secret wish that Sidney was going to go through with the murder to steal the script. As Sidney and Myra are about to go to bed, Clifford, covered in mud, snatches Sidney from behind, and apparently beats Sidney to death. Myra, shocked and terrified, collapses and dies from a heart attack. Clifford confirms Myra's death and exclaims to Sidney that their plan has been successful:  Clifford's murder had been staged to shock and kill Myra.\n\nAct II, Scene 1\nTwo weeks have elapsed, Clifford is working on his manuscript but Sidney continues to suffer from writer's block. Porter Milgrim, Sidney's attorney, throws suspicions on Clifford by alerting Sidney that he has seen Clifford locking his manuscript in his desk drawer. Sidney surreptitiously reads Clifford's manuscript and discovers that Clifford is writing a play called Deathtrap based directly on the plot that caused Myra's heart attack. Sidney confronts Clifford, who threatens to move out and write the play regardless of whether Sidney wants him to or not. Sidney agrees to help Clifford write his play.\n\nScene 2\nHelga comes again to warn Sidney that Clifford is going to attack him. Sidney tells Clifford that he has completed work on the second act but needs to see if what he has written will be believable. By \"trying out\" these bits, Sidney believes that he is laying the groundwork to make his intended murder of Clifford (to stop Clifford from actually writing the play about Myra's murder) look like self-defense. Clifford, however, is several steps ahead of Sidney. He has put blanks in Sidney's gun and now forces Sidney to handcuff himself to a chair. Sidney's attempt to kill Clifford has given Clifford the plot details he needs to complete his play. The handcuffs prove to be fake, and Sidney escapes and shoots Clifford with a crossbow. Sidney starts to telephone the police, but Clifford rises up behind him, pulls the arrow from his own body, and stabs Sidney. Both die.\n\nScene 3\nHelga and Porter return to Sidney's den. She envisions what has actually occurred and tells Porter. Both realize simultaneously that the story would make an excellent thriller and that the title Deathtrap is ideal, but immediately argue and threaten each other over whether they will share in the rewards their \"one set, five character\" play will undoubtedly reap."
+  awards_text: "Deathtrap was nominated for 1978 Tony Awards for Best Play, Featured Actor, Featured Actress, and Best Director. Deathtrap also won Levin his third Edgar Award in 1980 (Best Play), following his 1954 award for Best First Novel (A Kiss Before Dying) and his 1968 award for Best Novel (Rosemary's Baby)."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Deathtrap
 
 *Original play · opened 26 February 1978 at the Music Box Theatre, New York*
+
+## Summary
+
+Deathtrap is a 1978 American play written by Ira Levin with multiple plot twists driving its play within a play story. It is in two acts with one set and five characters. It holds the record for the longest-running comedy-thriller on Broadway, and was nominated for four Tony Awards, including Best Play. Deathtrap was well received by many and has been frequently revived. It was adapted into a film starring Michael Caine, Christopher Reeve and Dyan Cannon in 1982.
 
 ## Run
 
@@ -34,20 +181,36 @@ sources:
 | Previewed from | — |
 | Closed | 1982-06-13 |
 | Performances | 1,793 |
-| Theatre | Music Box Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Clifford Anderson | Ernie Townsend, Victor Garber |
+| Clifford Anderson | Victor Garber |
+| Clifford Anderson | Ernie Townsend |
 | Helga ten Dorp | Marian Winters |
-| Myra Bruhl | Jan Farrand, Marian Seldes |
+| Myra Bruhl | Jan Farrand |
+| Myra Bruhl | Marian Seldes |
 | Porter Milgrim | Richard Woods |
 | Sidney Bruhl | John Wood |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -81,6 +244,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Philip Cusack |
 | stage manager | Lani Sundsten |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -92,17 +259,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Sy Friedman |
 | theatre owner / operator | Select Theatres Corporation |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act I, Scene 1
+Sidney Bruhl, a previously successful playwright, has had a series of box office flops and is having trouble writing. Sidney mimics reading a play that he tells his wife, Myra, he has received from a student of his, Clifford Anderson. Sidney asserts that the student's play is a certain hit. Interspersed with reassurances that he is only kidding, he frightens Myra with suggestions that he may kill Clifford in order to steal the script. Sidney telephones Clifford to invite him over to give him suggestions on improving the play. Clifford's play is, like the actual play itself, entitled Deathtrap, and is also a one set, five character thriller.
+
+Scene 2
+Sidney arrives back at his den, having picked up Clifford at the train station. After socializing briefly, Sidney determines that there are no other carbon copies or xeroxes of the play in existence and escalates the sense that he may kill Clifford. To Myra's horror, Sidney chokes the young man to death and drags him off to bury him.
+
+Scene 3
+As Sidney returns from disposing of Clifford's body, psychic Helga ten Dorp comes to the Bruhl home to warn Sidney and Myra that she is having visions of terrible pain coming from the Bruhl home. Helga wanders around the house revealing visions that appear to be only partially correct. Sidney, relieved that Helga has not accurately envisioned the murder, reassures Myra to the point that she admits her own secret wish that Sidney was going to go through with the murder to steal the script. As Sidney and Myra are about to go to bed, Clifford, covered in mud, snatches Sidney from behind, and apparently beats Sidney to death. Myra, shocked and terrified, collapses and dies from a heart attack. Clifford confirms Myra's death and exclaims to Sidney that their plan has been successful:  Clifford's murder had been staged to shock and kill Myra.
+
+Act II, Scene 1
+Two weeks have elapsed, Clifford is working on his manuscript but Sidney continues to suffer from writer's block. Porter Milgrim, Sidney's attorney, throws suspicions on Clifford by alerting Sidney that he has seen Clifford locking his manuscript in his desk drawer. Sidney surreptitiously reads Clifford's manuscript and discovers that Clifford is writing a play called Deathtrap based directly on the plot that caused Myra's heart attack. Sidney confronts Clifford, who threatens to move out and write the play regardless of whether Sidney wants him to or not. Sidney agrees to help Clifford write his play.
+
+Scene 2
+Helga comes again to warn Sidney that Clifford is going to attack him. Sidney tells Clifford that he has completed work on the second act but needs to see if what he has written will be believable. By "trying out" these bits, Sidney believes that he is laying the groundwork to make his intended murder of Clifford (to stop Clifford from actually writing the play about Myra's murder) look like self-defense. Clifford, however, is several steps ahead of Sidney. He has put blanks in Sidney's gun and now forces Sidney to handcuff himself to a chair. Sidney's attempt to kill Clifford has given Clifford the plot details he needs to complete his play. The handcuffs prove to be fake, and Sidney escapes and shoots Clifford with a crossbow. Sidney starts to telephone the police, but Clifford rises up behind him, pulls the arrow from his own body, and stabs Sidney. Both die.
+
+Scene 3
+Helga and Porter return to Sidney's den. She envisions what has actually occurred and tells Porter. Both realize simultaneously that the story would make an excellent thriller and that the title Deathtrap is ideal, but immediately argue and threaten each other over whether they will share in the rewards their "one set, five character" play will undoubtedly reap.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Deathtrap (play)](https://en.wikipedia.org/wiki/Deathtrap_%28play%29) (CC BY-SA).

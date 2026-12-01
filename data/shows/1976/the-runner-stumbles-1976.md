@@ -1,30 +1,215 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323319"
 title: "The Runner Stumbles"
 slug: "the-runner-stumbles-1976"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1976-05-18"
-closing_date: "1978-10-30"
-preview_date: null
-performances: 396
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Little Theatre"
-  city: "New York"
-  id: "7027"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1976-05-18"
+  closing: "1978-10-30"
+counts:
+  previews: null
+  performances: 396
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Little Theatre"
+      city: "New York"
+      start: "1976-05-18"
+      end: "1978-10-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Prosecutor"
+      performer: "Craig Richard Nelson"
+      person_id: "19989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monsignor Nicholson"
+      performer: "David Lile"
+      person_id: "21993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Toby Felker"
+      performer: "James Noble"
+      person_id: "51975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monsignor Nicholson"
+      performer: "Joseph Mathewson"
+      person_id: "59825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Erna Prindle"
+      performer: "Katina Commings"
+      person_id: "62778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise"
+      performer: "Marilyn Pfeiffer"
+      person_id: "73868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise"
+      performer: "Monica Guglielmina"
+      person_id: "81652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amos"
+      performer: "Morrie Piersol"
+      person_id: "81836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Rita"
+      performer: "Nancy Donohue"
+      person_id: "83464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Rivard"
+      performer: "Robert James Doran"
+      person_id: "94299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Shandig"
+      performer: "Sloane Shelton"
+      person_id: "100420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Rivard"
+      performer: "Stephen Joyce"
+      person_id: "101303"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Austin Pendleton"
+      person_id: "7797"
+    - department: "design"
+      role: "lighting designer"
+      name: "Cheryl Thacker"
+      person_id: "17518"
+    - department: "design"
+      role: "costume designer"
+      name: "James Berton Harris"
+      person_id: "51220"
+    - department: "design"
+      role: "scenic designer"
+      name: "Patricia Woodbridge"
+      person_id: "87131"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Hartman Theatre Company"
+      person_id: "44540"
+    - role: "producer"
+      name: "Willard Morgan"
+      person_id: "110115"
+  crew:
+    - role: "assistant stage manager"
+      name: "David Lile"
+      person_id: "21993"
+    - role: "production stage manager"
+      name: "Peggy Peterson"
+      person_id: "88659"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Runner Stumbles"
+  url: "https://en.wikipedia.org/wiki/The_Runner_Stumbles"
+  pageid: 18130859
+  match_score: 7
+  summary: "The Runner Stumbles is a 1979 American drama film directed and produced by Stanley Kramer, based on the Broadway play by Milan Stitt. The film was the last of Kramer's long and distinguished career. It stars Dick Van Dyke, Kathleen Quinlan, Maureen Stapleton, Tammy Grimes, Beau Bridges, and Ray Bolger. This is Kramer's final film before his retirement in 1980 and death in 2001."
+  plot: "In 1911 at a Roman Catholic parish in the rural town of Isadore, Michigan, Sister Rita, a young nun, arrives at the parish to help run the church school. When the parish's two elderly nuns contract tuberculosis, Sister Rita is forced to move into the rectory that is home to Father Rivard, the parish priest. The close proximity between the two begins to set off gossip and suspicions, to the point that a monsignor from the diocese comes to give Father Rivard a talking-to. The gossip turns out to be correct, as the priest and the nun confess their love for each other. However, their declaration of emotion leads to tragedy."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Runner Stumbles
 
 *Original play · opened 18 May 1976 at the Little Theatre, New York*
+
+## Summary
+
+The Runner Stumbles is a 1979 American drama film directed and produced by Stanley Kramer, based on the Broadway play by Milan Stitt. The film was the last of Kramer's long and distinguished career. It stars Dick Van Dyke, Kathleen Quinlan, Maureen Stapleton, Tammy Grimes, Beau Bridges, and Ray Bolger. This is Kramer's final film before his retirement in 1980 and death in 2001.
 
 ## Run
 
@@ -34,8 +219,14 @@ sources:
 | Previewed from | — |
 | Closed | 1978-10-30 |
 | Performances | 396 |
-| Theatre | Little Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Little Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,15 +234,26 @@ sources:
 | --- | --- |
 | Amos | Morrie Piersol |
 | Erna Prindle | Katina Commings |
-| Father Rivard | Robert James Doran, Stephen Joyce |
-| Louise | Marilyn Pfeiffer, Monica Guglielmina |
-| Monsignor Nicholson | David Lile, Joseph Mathewson |
+| Father Rivard | Stephen Joyce |
+| Father Rivard | Robert James Doran |
+| Louise | Marilyn Pfeiffer |
+| Louise | Monica Guglielmina |
+| Monsignor Nicholson | David Lile |
+| Monsignor Nicholson | Joseph Mathewson |
 | Mrs. Shandig | Sloane Shelton |
 | Prosecutor | Craig Richard Nelson |
 | Sister Rita | Nancy Donohue |
 | Toby Felker | James Noble |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -84,6 +286,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | David Lile |
 | production stage manager | Peggy Peterson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -91,17 +297,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Milan Stitt |
 | production photographer | Bert Andrews |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In 1911 at a Roman Catholic parish in the rural town of Isadore, Michigan, Sister Rita, a young nun, arrives at the parish to help run the church school. When the parish's two elderly nuns contract tuberculosis, Sister Rita is forced to move into the rectory that is home to Father Rivard, the parish priest. The close proximity between the two begins to set off gossip and suspicions, to the point that a monsignor from the diocese comes to give Father Rivard a talking-to. The gossip turns out to be correct, as the priest and the nun confess their love for each other. However, their declaration of emotion leads to tragedy.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Runner Stumbles](https://en.wikipedia.org/wiki/The_Runner_Stumbles) (CC BY-SA).

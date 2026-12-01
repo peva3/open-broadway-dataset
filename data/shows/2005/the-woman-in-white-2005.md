@@ -1,30 +1,507 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7904"
 title: "The Woman in White"
 slug: "the-woman-in-white-2005"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2005-11-17"
-closing_date: "2006-02-19"
-preview_date: null
-performances: 109
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Marquis Theatre"
-  city: "New York"
-  id: "7040"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2005-11-17"
+  closing: "2006-02-19"
+counts:
+  previews: null
+  performances: 109
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Marquis Theatre"
+      city: "New York"
+      start: "2005-11-17"
+      end: "2006-02-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Walter Hartright"
+      performer: "Adam Brazier"
+      person_id: "759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne Catherick"
+      performer: "Angela Christian"
+      person_id: "4947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne Catherick"
+      performer: "Courtney Glass"
+      person_id: "19905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Daniel Marcus"
+      person_id: "20997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Daniel Torres"
+      person_id: "21079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elena Shaddow"
+      person_id: "29259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elizabeth Loyacano"
+      person_id: "29659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Greg Mills"
+      person_id: "41895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura Fairlie"
+      performer: "Jill Paice"
+      person_id: "55402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Fairlie's Servant"
+      performer: "John Dewar"
+      person_id: "57268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corn Dolly Girl"
+      performer: "Justis Bolding"
+      person_id: "61626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Laura Dekkers"
+      person_id: "64889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leah Horowitz"
+      person_id: "65497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lisa Brescia"
+      person_id: "67962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marian Halcombe"
+      performer: "Maria Friedman"
+      person_id: "73086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Fosco"
+      performer: "Michael Ball"
+      person_id: "78440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Shawn"
+      person_id: "79167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Norman Large"
+      person_id: "85432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Patty Goble"
+      person_id: "87390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Con Man"
+      performer: "Richard Todd Adams"
+      person_id: "93200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Roger DeWitt"
+      person_id: "95374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Roger E DeWitt"
+      person_id: "95377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Percival Glyde"
+      performer: "Ron Bohmer"
+      person_id: "95599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sean MacLaughlin"
+      person_id: "99147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Fairlie"
+      performer: "Walter Charles"
+      person_id: "108975"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "orchestration supervisor"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "orchestrator"
+      name: "David Cullen"
+      person_id: "21650"
+    - department: "music"
+      role: "lyricist"
+      name: "David Zippel"
+      person_id: "22452"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Mat Eisenstein"
+      person_id: "76504"
+    - department: "music"
+      role: "musical supervisor"
+      name: "Simon Lee"
+      person_id: "100288"
+    - department: "direction"
+      role: "u.k. fight director"
+      name: "Malcom Ranson"
+      person_id: "71795"
+    - department: "direction"
+      role: "u.s. fight director"
+      name: "Tom Schall"
+      person_id: "105601"
+    - department: "direction"
+      role: "director"
+      name: "Trevor Nunn"
+      person_id: "106147"
+    - department: "direction"
+      role: "choreographer"
+      name: "Wayne McGregor"
+      person_id: "109612"
+    - department: "design"
+      role: "u.k. associate lighting designer"
+      name: "David Howe"
+      person_id: "21861"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Jared Sayeg"
+      person_id: "53072"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Jeremy Lee"
+      person_id: "54741"
+    - department: "design"
+      role: "u.k. associate costume design"
+      name: "Margie Bailey"
+      person_id: "72806"
+    - department: "design"
+      role: "system designer"
+      name: "Mesmer"
+      person_id: "78333"
+    - department: "design"
+      role: "sound designer"
+      name: "Mick Potter"
+      person_id: "79472"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Paul Gatehouse"
+      person_id: "87626"
+    - department: "design"
+      role: "lighting designer"
+      name: "Paul Pyant"
+      person_id: "87923"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "u.s. associate costume designer"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "u.s. associate lighting designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "video designer"
+      name: "William Dudley"
+      person_id: "110522"
+  producers:
+    - role: "producer (in association with)"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
+    - role: "producer"
+      name: "Michael Speyer"
+      person_id: "79193"
+  crew:
+    - role: "assistant stage manager"
+      name: "Kevin Bertolacci"
+      person_id: "63593"
+    - role: "stage manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
+    - role: "production stage manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+  orchestra:
+    - instrument: "percussion"
+      performer: "Daniel Haskins"
+      person_id: "20943"
+      chair: null
+    - instrument: "oboe/english horn"
+      performer: "David Young"
+      person_id: "22448"
+      chair: null
+    - instrument: "viola"
+      performer: "Debra Shufelt Dine"
+      person_id: "22746"
+      chair: null
+    - instrument: "acoustic bass/electric bass"
+      performer: "Jeff Cooper"
+      person_id: "54157"
+      chair: null
+    - instrument: "flute/ piccolo/ alto flute/ bass flute"
+      performer: "Kathleen Nester"
+      person_id: "62537"
+      chair: null
+    - instrument: "keyboard"
+      performer: "Milton Granger"
+      person_id: "80078"
+      chair: null
+    - instrument: "clarinet/bass clarinet"
+      performer: "Paul Garment"
+      person_id: "87622"
+      chair: null
+    - instrument: "horn"
+      performer: "Russ Rizner"
+      person_id: "96907"
+      chair: null
+    - instrument: "cello"
+      performer: "Sarah J Seiver"
+      person_id: "98741"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2005-10-30"
+  last_week: "2006-02-19"
+  weeks: 17
+  total_gross: 10445368
+  total_attendance: 152490
+  total_performances: 109
+  average_ticket: 68.5
+  average_capacity_pct: 74.8
+  best_week: "2006-01-01"
+  best_week_gross: 930123
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2005-10-30"
+      gross: 351682
+      attendance: 4472
+      capacity_pct: 95.74
+      performances: 0
+    - week: "2005-11-06"
+      gross: 609586
+      attendance: 10062
+      capacity_pct: 92.32
+      performances: 0
+    - week: "2005-11-13"
+      gross: 778772
+      attendance: 11955
+      capacity_pct: 95.98
+      performances: 0
+    - week: "2005-11-20"
+      gross: 608396
+      attendance: 10962
+      capacity_pct: 100.58
+      performances: 5
+    - week: "2005-11-27"
+      gross: 772664
+      attendance: 9627
+      capacity_pct: 74.51
+      performances: 8
+    - week: "2005-12-04"
+      gross: 828873
+      attendance: 10621
+      capacity_pct: 82.21
+      performances: 8
+    - week: "2005-12-11"
+      gross: 856686
+      attendance: 11079
+      capacity_pct: 85.75
+      performances: 8
+    - week: "2005-12-18"
+      gross: 711198
+      attendance: 9406
+      capacity_pct: 72.8
+      performances: 8
+    - week: "2005-12-25"
+      gross: 435001
+      attendance: 5993
+      capacity_pct: 53.01
+      performances: 7
+    - week: "2006-01-01"
+      gross: 930123
+      attendance: 11191
+      capacity_pct: 76.99
+      performances: 9
+    - week: "2006-01-08"
+      gross: 542509
+      attendance: 9144
+      capacity_pct: 70.77
+      performances: 8
+    - week: "2006-01-15"
+      gross: 627664
+      attendance: 9462
+      capacity_pct: 73.24
+      performances: 8
+    - week: "2006-01-22"
+      gross: 518909
+      attendance: 7797
+      capacity_pct: 60.35
+      performances: 8
+    - week: "2006-01-29"
+      gross: 492691
+      attendance: 7549
+      capacity_pct: 58.43
+      performances: 8
+    - week: "2006-02-05"
+      gross: 389287
+      attendance: 7399
+      capacity_pct: 57.27
+      performances: 8
+    - week: "2006-02-12"
+      gross: 418639
+      attendance: 6817
+      capacity_pct: 52.76
+      performances: 8
+    - week: "2006-02-19"
+      gross: 572688
+      attendance: 8954
+      capacity_pct: 69.3
+      performances: 8
+wikipedia:
+  title: "The Woman in White (musical)"
+  url: "https://en.wikipedia.org/wiki/The_Woman_in_White_%28musical%29"
+  pageid: 5256126
+  match_score: 11
+  summary: "The Woman in White is a musical with music by Andrew Lloyd Webber, lyrics by David Zippel, and a book by Charlotte Jones. It is based on the 1860 novel by Wilkie Collins, as well as on elements of the 1866 short story \"The Signal-Man\" by Charles Dickens. \nIt ran for nineteen months in the West End and three months on Broadway, making it one of Lloyd Webber's shortest-running shows."
+  plot: "On a midnight train trip on the way to Limmeridge House as a drawing teacher, Walter Hartright sees a strange woman dressed entirely in white, apparently fleeing from someone and desperate to share a terrible secret with him. The signalman is scared because although he saw no-one, it was predicted a year earlier that in a 'year to this day', someone would be found dead on the railway track (\"Prologue\").\nWalter meets his new students: Marian Halcombe and her pretty half-sister Laura Fairlie, who is heir to the estate which includes Limmeridge House (\"I Hope You Like It Here\"). He tells them about his encounter, and they resolve to solve the mystery (\"Perspective\"). \nA love triangle develops as Walter and Laura quickly fall in love but Marian also falls for Walter and those feelings are not reciprocated (\"I’m Trying Not To Notice It\"/\"I Believe My Heart\"). The peasants on the Limmeridge Estate sing and dance to celebrate the harvest. A girl is excluded from the festival because her mother believes her to be 'telling tales'. She tells Hartright of a ghost of a woman in all white (\"Lammastide\"). Hartright goes to the graveyard where the child saw the 'ghost' and meets Anne Catherick, who tells him her name and the name of the man who she is scared of: \"Sir Percival Glyde\". Marian tells Walter that Laura is engaged to a man of 'titled property': Sir Percival Glyde. Later Glyde arrives at Limmeridge, pretending to be a long-standing friend to Marian. He suggests that they move the wedding up from spring to Christmas and Laura eventually agrees.\nCount Fosco, Glyde's friend and best man for the wedding, arrives and becomes attracted to Marian (\"You See I Am No Ghost\").\nWhen questioned by Walter about Anne Catherick, Glyde tells him that she is mad. He mentions that he tried to help her, and she thinks that he is her enemy. Laura is reluctant to marry Glyde, but Marian encourages her to honor her father's dying wish. Walter receives all this news angrily and leaves for London, but not before Laura returns a picture he drew of her (\"Gift For Living Well\"). Laura and Glyde are married. Anne Catherick decides to travel to Laura's side to help her, because she insists that Glyde 'knows no mercy'.\nMarian moves into Blackwater House, Glyde's estate. Laura becomes angry and distrustful of Marian because her advice led her to marry a man whom she discovers to be a physically abusive husband; he only wants her for her money, to pay off his debt (\"The Holy and the Ivy\"). Marian is determined to free Laura from this ill-fated marriage (\"All For Laura\").\nThe next day, Glyde presents Laura with a document to sign, but he will not tell her its contents. Laura is immediately suspicious, and refuses to sign something she knows nothing about. Glyde is furious, but cannot force her to sign the document (\"The Document\"). The girls go for a walk to calm down, and meet Anne Catherick. They witness Anne being taken back to the Asylum. They are then completely convinced that Glyde and his friend Fosco are villains. Laura and Anne realize how similar they are to each other (\"Act 1 Finale\").\nMarian eavesdrops on Sir Percival and Count Fosco, and overhears their evil plans to steal the Limmeridge Estate. She also overhears their plans for Anne Catherick, but Count Fosco figures out that he is being watched before he reveals anything important about the madwoman. He leaves the library to put Marian to bed (\"If I Could Only Dream This World Away\"). Marian, having gone to bed, starts to dream a montage of events that have occurred recently, mixed in with some noises. The noises, though not apparent to Marian, are actually Laura arguing and screaming (\"The Nightmare\").\nMarian shortly is woken up by Count Fosco, who tells her that Laura was walking in her sleep and fell out the window. Marian is quite shaken by the tragic news. Fosco, avoiding drama, heads off to his house in London. However, being infatuated with Marian, he gives her his address in case she needs …"
+  awards_text: "Olivier Award (2005)\nBest New Musical (Nominated)\nBest Actress in a Musical - Maria Friedman  (Nominated)\nBest Performance in a Supporting Role in a Musical - Michael Crawford  (Nominated)\nBest Set Design - William Dudley (Nominated)\nBest Sound Design (Win)\nWhats On Stage Awards (2005)\nBest Actress in a Musical - Maria Friedman (Win)\nBest Actor in a Musical - Martin Crewes (Nominated - Second place)\nBest Supporting Actress in a Musical - Angela Christian (Win)\nBest Supporting Actor in a Musical - Michael Crawford (Win)\nBest New Musical (Nominated - Second place)\nBest Director - London Calling - Trevor Nunn (Win)\nBest Set Designer - William Dudley (Win)\nPlanet Hollywood Theatrical Event of the Year (Nominated)\nTony Award\nBest Original Score (Nominated)\nOuter Critics Circle Award\nOutstanding New Broadway Musical (Nominated)\nOutstanding Costume Design - William Dudley (Nominated)\nOutstanding Featured Actor in a Musical - Michael Ball (Nominated)\nOutstanding Lighting Design - Paul Pyant (Nominated)\nOutstanding Set Design - William Dudley (Nominated)\nTheatre World Award\nMaria Friedman—Winner"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Woman in White
 
 *Original musical · opened 17 November 2005 at the Marquis Theatre, New York*
+
+## Summary
+
+The Woman in White is a musical with music by Andrew Lloyd Webber, lyrics by David Zippel, and a book by Charlotte Jones. It is based on the 1860 novel by Wilkie Collins, as well as on elements of the 1866 short story "The Signal-Man" by Charles Dickens. 
+It ran for nineteen months in the West End and three months on Broadway, making it one of Lloyd Webber's shortest-running shows.
 
 ## Run
 
@@ -34,28 +511,50 @@ sources:
 | Previewed from | — |
 | Closed | 2006-02-19 |
 | Performances | 109 |
-| Theatre | Marquis Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Marquis Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Anne Catherick | Angela Christian, Courtney Glass |
+| Anne Catherick | Courtney Glass |
+| Anne Catherick | Angela Christian |
 | Con Man | Richard Todd Adams |
 | Corn Dolly Girl | Justis Bolding |
 | Count Fosco | Michael Ball |
-| Ensemble | Daniel Marcus, Daniel Torres, Elena Shaddow, Elizabeth Loyacano, Greg Mills, Lisa Brescia, Michael Shawn, Norman Large |
+| Ensemble | Daniel Marcus |
+| Ensemble | Daniel Torres |
+| Ensemble | Elena Shaddow |
+| Ensemble | Elizabeth Loyacano |
+| Ensemble | Greg Mills |
+| Ensemble | Lisa Brescia |
+| Ensemble | Michael Shawn |
+| Ensemble | Norman Large |
 | Laura Fairlie | Jill Paice |
 | Marian Halcombe | Maria Friedman |
 | Mr. Fairlie | Walter Charles |
 | Mr. Fairlie's Servant | John Dewar |
 | Nurse | Patty Goble |
-| Performer | Laura Dekkers, Leah Horowitz, Roger DeWitt, Roger E DeWitt, Sean MacLaughlin |
+| Performer | Laura Dekkers |
+| Performer | Leah Horowitz |
+| Performer | Roger DeWitt |
+| Performer | Roger E DeWitt |
+| Performer | Sean MacLaughlin |
 | Sir Percival Glyde | Ron Bohmer |
 | Walter Hartright | Adam Brazier |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -143,16 +642,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | u.k. movement associate | Paul Kemble |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 17 |
+| First report | 2005-10-30 |
+| Last report | 2006-02-19 |
+| Total gross | $10,445,368 |
+| Paid attendance | 152,490 |
+| Reported performances | 109 |
+| Average ticket | $68.50 |
+| Average capacity | 74.8% |
+| Best week | 2006-01-01 · $930,123 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+On a midnight train trip on the way to Limmeridge House as a drawing teacher, Walter Hartright sees a strange woman dressed entirely in white, apparently fleeing from someone and desperate to share a terrible secret with him. The signalman is scared because although he saw no-one, it was predicted a year earlier that in a 'year to this day', someone would be found dead on the railway track ("Prologue").
+Walter meets his new students: Marian Halcombe and her pretty half-sister Laura Fairlie, who is heir to the estate which includes Limmeridge House ("I Hope You Like It Here"). He tells them about his encounter, and they resolve to solve the mystery ("Perspective"). 
+A love triangle develops as Walter and Laura quickly fall in love but Marian also falls for Walter and those feelings are not reciprocated ("I’m Trying Not To Notice It"/"I Believe My Heart"). The peasants on the Limmeridge Estate sing and dance to celebrate the harvest. A girl is excluded from the festival because her mother believes her to be 'telling tales'. She tells Hartright of a ghost of a woman in all white ("Lammastide"). Hartright goes to the graveyard where the child saw the 'ghost' and meets Anne Catherick, who tells him her name and the name of the man who she is scared of: "Sir Percival Glyde". Marian tells Walter that Laura is engaged to a man of 'titled property': Sir Percival Glyde. Later Glyde arrives at Limmeridge, pretending to be a long-standing friend to Marian. He suggests that they move the wedding up from spring to Christmas and Laura eventually agrees.
+Count Fosco, Glyde's friend and best man for the wedding, arrives and becomes attracted to Marian ("You See I Am No Ghost").
+When questioned by Walter about Anne Catherick, Glyde tells him that she is mad. He mentions that he tried to help her, and she thinks that he is her enemy. Laura is reluctant to marry Glyde, but Marian encourages her to honor her father's dying wish. Walter receives all this news angrily and leaves for London, but not before Laura returns a picture he drew of her ("Gift For Living Well"). Laura and Glyde are married. Anne Catherick decides to travel to Laura's side to help her, because she insists that Glyde 'knows no mercy'.
+Marian moves into Blackwater House, Glyde's estate. Laura becomes angry and distrustful of Marian because her advice led her to marry a man whom she discovers to be a physically abusive husband; he only wants her for her money, to pay off his debt ("The Holy and the Ivy"). Marian is determined to free Laura from this ill-fated marriage ("All For Laura").
+The next day, Glyde presents Laura with a document to sign, but he will not tell her its contents. Laura is immediately suspicious, and refuses to sign something she knows nothing about. Glyde is furious, but cannot force her to sign the document ("The Document"). The girls go for a walk to calm down, and meet Anne Catherick. They witness Anne being taken back to the Asylum. They are then completely convinced that Glyde and his friend Fosco are villains. Laura and Anne realize how similar they are to each other ("Act 1 Finale").
+Marian eavesdrops on Sir Percival and Count Fosco, and overhears their evil plans to steal the Limmeridge Estate. She also overhears their plans for Anne Catherick, but Count Fosco figures out that he is being watched before he reveals anything important about the madwoman. He leaves the library to put Marian to bed ("If I Could Only Dream This World Away"). Marian, having gone to bed, starts to dream a montage of events that have occurred recently, mixed in with some noises. The noises, though not apparent to Marian, are actually Laura arguing and screaming ("The Nightmare").
+Marian shortly is woken up by Count Fosco, who tells her that Laura was walking in her sleep and fell out the window. Marian is quite shaken by the tragic news. Fosco, avoiding drama, heads off to his house in London. However, being infatuated with Marian, he gives her his address in case she needs …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Woman in White (musical)](https://en.wikipedia.org/wiki/The_Woman_in_White_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,25 +1,196 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315978"
 title: "Kiss the Boys Good-bye"
 slug: "kiss-the-boys-good-bye-1938"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1938-09-28"
-closing_date: null
-preview_date: null
-performances: 286
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Henry Miller's Theatre"
-  city: "New York"
-  id: "5039"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1938-09-28"
+  closing: null
+counts:
+  previews: null
+  performances: 286
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Henry Miller's Theatre"
+      city: "New York"
+      start: "1938-09-28"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Myra Stanhope"
+      performer: "Benay Venuta"
+      person_id: "9355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leslie Rand"
+      performer: "Carmel White"
+      person_id: "14597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "B.J. Wickfield"
+      performer: "Edwin Nicander"
+      person_id: "28555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "Frank Wilson"
+      person_id: "36095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cindy Lou Bethany"
+      performer: "Helen Claire"
+      person_id: "45079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Top\" Rumson"
+      performer: "Hugh Marlowe"
+      person_id: "47704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madison Breed"
+      performer: "John Alexander"
+      person_id: "56758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar"
+      performer: "Lex Lindsay"
+      person_id: "67080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lloyd Lloyd"
+      performer: "Millard Mitchell"
+      person_id: "79956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maimie"
+      performer: "Ollie Burgoyne"
+      person_id: "86034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horace Rand"
+      performer: "Philip Ober"
+      person_id: "89808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herbert Z. Harner"
+      performer: "Sheldon Leonard"
+      person_id: "99683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conductor"
+      performer: "Wyman Holmes"
+      person_id: "112151"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "scenic designer"
+      name: "John Root"
+      person_id: "58457"
+  producers:
+    - role: "producer"
+      name: "Brock Pemberton"
+      person_id: "13045"
+  crew:
+    - role: "stage manager"
+      name: "Paul A Foley"
+      person_id: "87405"
+    - role: "assistant stage manager"
+      name: "Wyman Holmes"
+      person_id: "112151"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Kiss the Boys Good-bye
@@ -34,8 +205,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 286 |
-| Theatre | Henry Miller's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Henry Miller's Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -55,7 +232,19 @@ sources:
 | Myra Stanhope | Benay Venuta |
 | Oscar | Lex Lindsay |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -77,24 +266,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Wyman Holmes |
 | stage manager | Paul A Foley |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | theatre owner / operator | Gilbert Miller |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

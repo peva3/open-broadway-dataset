@@ -1,25 +1,340 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317371"
 title: "Father Malachy's Miracle"
 slug: "father-malachy-s-miracle-1937"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1937-11-17"
-closing_date: null
-preview_date: null
-performances: 125
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "St. James Theatre"
-  city: "New York"
-  id: "5077"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1937-11-17"
+  closing: null
+counts:
+  previews: null
+  performances: 125
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "St. James Theatre (Broadway)"
+      city: "New York"
+      start: "1937-11-17"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Father Malachy"
+      performer: "Al Shean"
+      person_id: "1678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Shyman Bell"
+      performer: "Anthony Blair"
+      person_id: "6128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Winner Gideon"
+      performer: "Audrey Ridgwell"
+      person_id: "7643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cardinal Vassena"
+      performer: "Benedict MacQuarrie"
+      person_id: "9361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Hicks"
+      performer: "Charles F O'Connor"
+      person_id: "16275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jock Worlock"
+      performer: "Charles Furcolowe"
+      person_id: "16322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Pamela Vickers"
+      performer: "Christy Tiffany"
+      person_id: "18190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Second Waiter"
+      performer: "Clement O'Loghlen"
+      person_id: "18970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nora MacDonald"
+      performer: "Connie Crowell"
+      person_id: "19440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew Gillespie"
+      performer: "Donald Beddoe"
+      person_id: "24174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phyllis Holt"
+      performer: "Elizabeth Royce"
+      person_id: "29739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Humphrey Hamilton"
+      performer: "Frank Greene"
+      person_id: "35505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir James Vickers"
+      performer: "Herbert Standing"
+      person_id: "46727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archie MacDonald"
+      performer: "Howard Clark"
+      person_id: "47380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greta Stacey"
+      performer: "Jeanne Gilmore"
+      person_id: "53977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Flaherty"
+      performer: "John Call"
+      person_id: "57060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mac"
+      performer: "John Robb"
+      person_id: "58440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. McNab"
+      performer: "Lillian Brennard Tonge"
+      person_id: "67295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peggy McNab"
+      performer: "Margaret Curtis"
+      person_id: "72358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Hicks"
+      performer: "Margot Sterling"
+      person_id: "72894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heather Blue"
+      performer: "Marian Miller"
+      person_id: "73229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie"
+      performer: "Mary Wickes"
+      person_id: "76337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie Blaine"
+      performer: "Maud Burnes"
+      person_id: "76853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timothy Battle"
+      performer: "Paul Porter"
+      person_id: "87919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "Ralph Cullinan"
+      person_id: "91036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Canon Geoghegan"
+      performer: "Robert S Harrison"
+      person_id: "94769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Gillespie, Bishop of Milothian"
+      performer: "St Clair Bayfield"
+      person_id: "100724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bert Cameron"
+      performer: "Stanley Grady"
+      person_id: "100879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable"
+      performer: "Thomas P Dillon"
+      person_id: "104688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Bleater"
+      performer: "Victor Beecroft"
+      person_id: "107131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Pamela Vickers"
+      performer: "Virginia Lomas"
+      person_id: "107940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gertie Gill"
+      performer: "Wauna Paull"
+      person_id: "109579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Waiter"
+      performer: "William H Malone"
+      person_id: "110758"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "C Worthington Miner"
+      person_id: "13876"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "producer"
+      name: "Delos Chappell"
+      person_id: "22894"
+  crew:
+    - role: "assistant stage manager"
+      name: "Charles F O'Connor"
+      person_id: "16275"
+    - role: "stage manager"
+      name: "Paul Porter"
+      person_id: "87919"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Father Malachy's Miracle
@@ -34,8 +349,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 125 |
-| Theatre | St. James Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | St. James Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,7 +380,8 @@ sources:
 | Heather Blue | Marian Miller |
 | James Shyman Bell | Anthony Blair |
 | Jock Worlock | Charles Furcolowe |
-| Lady Pamela Vickers | Christy Tiffany, Virginia Lomas |
+| Lady Pamela Vickers | Virginia Lomas |
+| Lady Pamela Vickers | Christy Tiffany |
 | Mac | John Robb |
 | Mrs. McNab | Lillian Brennard Tonge |
 | Nora MacDonald | Connie Crowell |
@@ -68,12 +390,21 @@ sources:
 | Phyllis Holt | Elizabeth Royce |
 | Reverend Humphrey Hamilton | Frank Greene |
 | Robert Gillespie, Bishop of Milothian | St Clair Bayfield |
-| Sam Hicks | Charles F O'Connor, Margot Sterling |
+| Sam Hicks | Charles F O'Connor |
+| Sam Hicks | Margot Sterling |
 | Sir James Vickers | Herbert Standing |
 | Timothy Battle | Paul Porter |
 | Winner Gideon | Audrey Ridgwell |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -102,6 +433,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Charles F O'Connor |
 | stage manager | Paul Porter |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -110,18 +445,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to mr. miner | Armina Marshall |
 | playwright | Brian Doherty |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

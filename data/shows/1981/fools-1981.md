@@ -1,30 +1,230 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323736"
 title: "Fools"
 slug: "fools-1981"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1981-04-06"
-closing_date: "1981-05-09"
-preview_date: null
-performances: 40
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Eugene O'Neill Theatre"
-  city: "New York"
-  id: "5032"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1981-04-06"
+  closing: "1981-05-09"
+counts:
+  previews: null
+  performances: 40
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Eugene O'Neill Theatre"
+      city: "New York"
+      start: "1981-04-06"
+      end: "1981-05-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Slovitch"
+      performer: "David Lipman"
+      person_id: "21996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sophia Zubritsky"
+      performer: "Deborah Allison"
+      person_id: "22660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yenchna"
+      performer: "Diaan Ainslee"
+      person_id: "23231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yenchna"
+      performer: "Florence Stanley"
+      person_id: "34264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magistrate"
+      performer: "Fred Stuthman"
+      person_id: "36655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snetsky"
+      performer: "Gerald Hiken"
+      person_id: "39893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Zubritsky"
+      performer: "Harold Gould"
+      person_id: "43290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leon Tolchinsky"
+      performer: "Jeff Abbott"
+      person_id: "54135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leon Tolchinsky"
+      performer: "John Rubinstein"
+      person_id: "58464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mishkin"
+      performer: "Joseph Leon"
+      person_id: "59762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lenya Zubritsky"
+      performer: "Mary Louise Wilson"
+      person_id: "76021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sophia Zubritsky"
+      performer: "Pamela Reed"
+      person_id: "86676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gregor Yousekevitch"
+      performer: "Richard B Shull"
+      person_id: "92483"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "John Rubinstein"
+      person_id: "58464"
+    - department: "direction"
+      role: "director"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "design"
+      role: "hair designer"
+      name: "John D Quaglia"
+      person_id: "57215"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "costume designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+  crew:
+    - role: "stage manager"
+      name: "Cathy B Blaser"
+      person_id: "15512"
+    - role: "assistant stage manager"
+      name: "Jeff Abbott"
+      person_id: "54135"
+    - role: "production stage manager"
+      name: "Martin Herzer"
+      person_id: "75273"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Fools (play)"
+  url: "https://en.wikipedia.org/wiki/Fools_%28play%29"
+  pageid: 2704297
+  match_score: 6
+  summary: "Fools is a comic fable by Neil Simon, set in the small village of Kulyenchikov, Ukraine, during the late 19th century. The story follows Leon Steponovich Tolchinsky, a schoolteacher who takes a new job educating Sophia, the daughter of Dr. Zubritsky and his wife, Lenya. Leon soon learns that there is a curse on the village that makes everyone stupid, but complications ensue when Leon falls in love with his pupil."
+  plot: "Leon Tolchinsky, an ambitious young schoolteacher, arrives in the Ukrainian village of Kulyenchikov in order to educate a doctor's daughter, Sophia Zubritsky. Upon arrival, Leon meets several of the locals: Snetsky the shepherd, Mishkin the postman, Slovitch the butcher, and Yenchna the vendor. All of them seem rather unintelligent and hold tedious and confusing conversations. Leon makes his way to the Zubritsky home, finding Dr. and Mrs. Zubritsky to be similarly dimwitted.\nLeon soon learns that the town's idiocy is the result of a curse: 200 years ago, the son of sorcerer Vladimir Yousekevitch fell in love with Sophia's ancestor, but her scholarly father married her to another man when he learned that the boy was illiterate. After his son committed suicide, Vladimir cursed the townspeople and their descendants to live as fools, forever trapped in Kulyenchikov. The curse can only be broken if Leon is able to educate Sophia, or if she marries a Yousekevitch. Count Gregor, the last surviving Yousekevitch, proposes to Sophia twice a day, but she always turns him down.\nLeon is introduced to Sophia and is immediately lovestruck. He asks her a few simple questions, but she responds idiotically. Nevertheless, Leon resolves to break the curse, especially after he learns that those cursed are incapable of love. Count Gregor arrives for his evening marriage proposal, and Leon confronts him. Count Gregor warns Leon that if he can't educate Sophia within 24 hours of his arrival in Kulyenchikov, he must either leave the village or fall victim to the curse himself. Leon meets with Sophia again, and she affirms her desire to be able to love him. Leon promises that she will love him the next day.\n\nThe next morning, Leon arrives at the Zubritsky home, eager to educate Sophia. He attempts and fails to teach her elementary mathematics, and the lesson soon spirals into a debate: Sophia tries to ask Leon questions to get to know him better, but he stubbornly insists on imparting her with knowledge, believing that students are not meant to ask questions, only answer them. As the deadline looms, Sophia urges Leon to leave Kulyenchikov before he too is cursed, but he resolves to stay with her and seemingly turns into a fool. The townspeople, who have gathered outside in hopes of seeing the curse broken, leave disappointed.\nOnce Leon and Sophia are alone, he reveals to her that he was merely pretending - the curse had no effect on him. Leon speculates that the curse is actually a psychological phenomenon which came about because the villagers have always been told they are stupid. Count Gregor enters, lamenting his villainous reputation. Leon convinces Gregor that he could be better liked if he adopted him and let him marry Sophia. This would break the curse in the eyes of the townspeople, as Sophia would technically be wed to a Yousekevitch. Count Gregor agrees, and Leon and Sophia are set to be wed. At the last minute, Count Gregor reveals that he tricked Leon into signing divorce papers instead of adoption papers, and forces Dr. Zubritsky to let him marry Sophia.\nLeon, in a flash of inspiration, asks Mishkin the postman for his urgent letter, which has been mentioned throughout the play. The letter supposedly reveals that Leon is a Yousekevitch through a distant relation, though Leon explains to the audience that it is actually a bill from his college in Moscow. Leon and Sophia are wed, and the \"curse\" of Kulyenchikov is broken. Leon then narrates what happened to all the characters afterwards, mentioning that he and Sophia are happily raising a child and constantly learning from one another."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Fools
 
 *Original play · opened 06 April 1981 at the Eugene O'Neill Theatre, New York*
+
+## Summary
+
+Fools is a comic fable by Neil Simon, set in the small village of Kulyenchikov, Ukraine, during the late 19th century. The story follows Leon Steponovich Tolchinsky, a schoolteacher who takes a new job educating Sophia, the daughter of Dr. Zubritsky and his wife, Lenya. Leon soon learns that there is a curse on the village that makes everyone stupid, but complications ensue when Leon falls in love with his pupil.
 
 ## Run
 
@@ -34,8 +234,14 @@ sources:
 | Previewed from | — |
 | Closed | 1981-05-09 |
 | Performances | 40 |
-| Theatre | Eugene O'Neill Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Eugene O'Neill Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,15 +250,22 @@ sources:
 | Doctor Zubritsky | Harold Gould |
 | Gregor Yousekevitch | Richard B Shull |
 | Lenya Zubritsky | Mary Louise Wilson |
-| Leon Tolchinsky | Jeff Abbott, John Rubinstein |
+| Leon Tolchinsky | Jeff Abbott |
+| Leon Tolchinsky | John Rubinstein |
 | Magistrate | Fred Stuthman |
 | Mishkin | Joseph Leon |
 | Slovitch | David Lipman |
 | Snetsky | Gerald Hiken |
-| Sophia Zubritsky | Deborah Allison, Pamela Reed |
-| Yenchna | Diaan Ainslee, Florence Stanley |
+| Sophia Zubritsky | Deborah Allison |
+| Sophia Zubritsky | Pamela Reed |
+| Yenchna | Diaan Ainslee |
+| Yenchna | Florence Stanley |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -94,6 +307,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Martin Herzer |
 | stage manager | Cathy B Blaser |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -104,17 +321,40 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Inc. Nancy Enterprises |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Leon Tolchinsky, an ambitious young schoolteacher, arrives in the Ukrainian village of Kulyenchikov in order to educate a doctor's daughter, Sophia Zubritsky. Upon arrival, Leon meets several of the locals: Snetsky the shepherd, Mishkin the postman, Slovitch the butcher, and Yenchna the vendor. All of them seem rather unintelligent and hold tedious and confusing conversations. Leon makes his way to the Zubritsky home, finding Dr. and Mrs. Zubritsky to be similarly dimwitted.
+Leon soon learns that the town's idiocy is the result of a curse: 200 years ago, the son of sorcerer Vladimir Yousekevitch fell in love with Sophia's ancestor, but her scholarly father married her to another man when he learned that the boy was illiterate. After his son committed suicide, Vladimir cursed the townspeople and their descendants to live as fools, forever trapped in Kulyenchikov. The curse can only be broken if Leon is able to educate Sophia, or if she marries a Yousekevitch. Count Gregor, the last surviving Yousekevitch, proposes to Sophia twice a day, but she always turns him down.
+Leon is introduced to Sophia and is immediately lovestruck. He asks her a few simple questions, but she responds idiotically. Nevertheless, Leon resolves to break the curse, especially after he learns that those cursed are incapable of love. Count Gregor arrives for his evening marriage proposal, and Leon confronts him. Count Gregor warns Leon that if he can't educate Sophia within 24 hours of his arrival in Kulyenchikov, he must either leave the village or fall victim to the curse himself. Leon meets with Sophia again, and she affirms her desire to be able to love him. Leon promises that she will love him the next day.
+
+The next morning, Leon arrives at the Zubritsky home, eager to educate Sophia. He attempts and fails to teach her elementary mathematics, and the lesson soon spirals into a debate: Sophia tries to ask Leon questions to get to know him better, but he stubbornly insists on imparting her with knowledge, believing that students are not meant to ask questions, only answer them. As the deadline looms, Sophia urges Leon to leave Kulyenchikov before he too is cursed, but he resolves to stay with her and seemingly turns into a fool. The townspeople, who have gathered outside in hopes of seeing the curse broken, leave disappointed.
+Once Leon and Sophia are alone, he reveals to her that he was merely pretending - the curse had no effect on him. Leon speculates that the curse is actually a psychological phenomenon which came about because the villagers have always been told they are stupid. Count Gregor enters, lamenting his villainous reputation. Leon convinces Gregor that he could be better liked if he adopted him and let him marry Sophia. This would break the curse in the eyes of the townspeople, as Sophia would technically be wed to a Yousekevitch. Count Gregor agrees, and Leon and Sophia are set to be wed. At the last minute, Count Gregor reveals that he tricked Leon into signing divorce papers instead of adoption papers, and forces Dr. Zubritsky to let him marry Sophia.
+Leon, in a flash of inspiration, asks Mishkin the postman for his urgent letter, which has been mentioned throughout the play. The letter supposedly reveals that Leon is a Yousekevitch through a distant relation, though Leon explains to the audience that it is actually a bill from his college in Moscow. Leon and Sophia are wed, and the "curse" of Kulyenchikov is broken. Leon then narrates what happened to all the characters afterwards, mentioning that he and Sophia are happily raising a child and constantly learning from one another.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Fools (play)](https://en.wikipedia.org/wiki/Fools_%28play%29) (CC BY-SA).

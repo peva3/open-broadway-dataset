@@ -1,30 +1,560 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311798"
 title: "A View From the Bridge"
 slug: "a-view-from-the-bridge-1997"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1997-12-14"
-closing_date: "1998-08-30"
-preview_date: null
-performances: 239
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Criterion Center Stage Right"
-  city: "New York"
-  id: "5271"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1997-12-14"
+  closing: "1998-08-30"
+counts:
+  previews: null
+  performances: 239
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Criterion Center Stage Right"
+      city: "New York"
+      start: "1997-12-14"
+      end: "1998-08-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Marco"
+      performer: "Adam Trese"
+      person_id: "834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beatrice"
+      performer: "Allison Janney"
+      person_id: "3868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "Anthony LaPaglia"
+      person_id: "6199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catherine"
+      performer: "Brittany Murphy"
+      person_id: "13028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Caren Browning"
+      person_id: "14188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Immigration Officer"
+      performer: "Christian Lincoln"
+      person_id: "17830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Crispin Freeman"
+      person_id: "20041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis"
+      performer: "Daniel Serafini Sauli"
+      person_id: "21060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Petrolle"
+      person_id: "22138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dayna Frongillo"
+      person_id: "22507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Debbie D'Amore"
+      person_id: "22630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Diana Marie Jensen"
+      person_id: "23301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dianna Mango"
+      person_id: "23422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elaine Formicola"
+      person_id: "28869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Faith Whitehall"
+      person_id: "33389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rodolpho"
+      performer: "Gabriel Olds"
+      person_id: "37442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Glenn Zarr"
+      person_id: "41008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gloria Kahn"
+      person_id: "41085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gregory Esposito"
+      person_id: "41964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Gunn"
+      person_id: "51588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jason Raftopoulos"
+      person_id: "53175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jerry Marino Jr."
+      person_id: "54980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jill Vinci"
+      person_id: "55414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Immigration Officer"
+      performer: "John Speredakos"
+      person_id: "58585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lea Pinsky"
+      person_id: "65476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lou Patane"
+      person_id: "68922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Maria Silverman"
+      person_id: "73147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike"
+      performer: "Mark Zeisler"
+      person_id: "74849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nick Gisonde"
+      person_id: "84666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Paul Krisikos"
+      person_id: "87764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfieri"
+      performer: "Stephen Spinella"
+      person_id: "101406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tricia Paoluccio"
+      person_id: "106166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vincent Pugliese"
+      person_id: "107460"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David Steffen"
+      person_id: "22312"
+    - department: "direction"
+      role: "fight director"
+      name: "J Steven White"
+      person_id: "49773"
+    - department: "direction"
+      role: "roundabout director of casting and artistic associate"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "roundabout director of development / public affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "direction"
+      role: "technical director"
+      name: "Peter Barbieri"
+      person_id: "89010"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "sound designer"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "costume designer"
+      name: "Michael Krass"
+      person_id: "78863"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "Nancy Harrington"
+      person_id: "83494"
+    - role: "stage manager"
+      name: "Shawn Senavinin"
+      person_id: "99595"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1997-11-30"
+  last_week: "1998-08-30"
+  weeks: 35
+  total_gross: 6475447
+  total_attendance: 188903
+  total_performances: 239
+  average_ticket: 34.28
+  average_capacity_pct: 75.7
+  best_week: "1998-07-19"
+  best_week_gross: 335550
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1997-11-30"
+      gross: 110282
+      attendance: 3225
+      capacity_pct: 80.79
+      performances: 0
+    - week: "1997-12-07"
+      gross: 121887
+      attendance: 3650
+      capacity_pct: 91.43
+      performances: 0
+    - week: "1997-12-14"
+      gross: 111957
+      attendance: 3212
+      capacity_pct: 80.46
+      performances: 1
+    - week: "1997-12-21"
+      gross: 159276
+      attendance: 3972
+      capacity_pct: 88.44
+      performances: 9
+    - week: "1997-12-28"
+      gross: 145859
+      attendance: 3175
+      capacity_pct: 90.9
+      performances: 7
+    - week: "1998-01-04"
+      gross: 175056
+      attendance: 3939
+      capacity_pct: 98.67
+      performances: 8
+    - week: "1998-01-11"
+      gross: 159248
+      attendance: 3977
+      capacity_pct: 99.62
+      performances: 8
+    - week: "1998-01-18"
+      gross: 155701
+      attendance: 3938
+      capacity_pct: 98.65
+      performances: 8
+    - week: "1998-01-25"
+      gross: 158029
+      attendance: 3950
+      capacity_pct: 98.95
+      performances: 8
+    - week: "1998-02-01"
+      gross: 160343
+      attendance: 3953
+      capacity_pct: 99.02
+      performances: 8
+    - week: "1998-02-08"
+      gross: 150155
+      attendance: 3709
+      capacity_pct: 92.91
+      performances: 8
+    - week: "1998-02-15"
+      gross: 166660
+      attendance: 3958
+      capacity_pct: 99.15
+      performances: 8
+    - week: "1998-02-22"
+      gross: 171449
+      attendance: 3870
+      capacity_pct: 96.94
+      performances: 8
+    - week: "1998-04-05"
+      gross: 59884
+      attendance: 1676
+      capacity_pct: 66.04
+      performances: 0
+    - week: "1998-04-12"
+      gross: 171621
+      attendance: 6063
+      capacity_pct: 59.72
+      performances: 0
+    - week: "1998-04-19"
+      gross: 249579
+      attendance: 8150
+      capacity_pct: 80.28
+      performances: 6
+    - week: "1998-04-26"
+      gross: 233136
+      attendance: 7027
+      capacity_pct: 69.22
+      performances: 8
+    - week: "1998-05-03"
+      gross: 224382
+      attendance: 6702
+      capacity_pct: 66.02
+      performances: 8
+    - week: "1998-05-10"
+      gross: 173014
+      attendance: 7226
+      capacity_pct: 71.18
+      performances: 8
+    - week: "1998-05-17"
+      gross: 191718
+      attendance: 6025
+      capacity_pct: 59.35
+      performances: 8
+    - week: "1998-05-24"
+      gross: 219092
+      attendance: 6016
+      capacity_pct: 59.26
+      performances: 8
+    - week: "1998-05-31"
+      gross: 150667
+      attendance: 5597
+      capacity_pct: 55.13
+      performances: 8
+    - week: "1998-06-07"
+      gross: 182826
+      attendance: 6502
+      capacity_pct: 64.05
+      performances: 8
+    - week: "1998-06-14"
+      gross: 203765
+      attendance: 5854
+      capacity_pct: 57.66
+      performances: 8
+    - week: "1998-06-21"
+      gross: 222797
+      attendance: 5914
+      capacity_pct: 58.25
+      performances: 8
+    - week: "1998-06-28"
+      gross: 251854
+      attendance: 6450
+      capacity_pct: 63.53
+      performances: 8
+    - week: "1998-07-05"
+      gross: 213375
+      attendance: 6053
+      capacity_pct: 59.62
+      performances: 8
+    - week: "1998-07-12"
+      gross: 266675
+      attendance: 7528
+      capacity_pct: 74.15
+      performances: 8
+    - week: "1998-07-19"
+      gross: 335550
+      attendance: 8696
+      capacity_pct: 85.66
+      performances: 8
+    - week: "1998-07-26"
+      gross: 171116
+      attendance: 6048
+      capacity_pct: 59.57
+      performances: 8
+    - week: "1998-08-02"
+      gross: 182627
+      attendance: 6515
+      capacity_pct: 64.17
+      performances: 8
+    - week: "1998-08-09"
+      gross: 199107
+      attendance: 6877
+      capacity_pct: 67.74
+      performances: 8
+    - week: "1998-08-16"
+      gross: 222112
+      attendance: 6930
+      capacity_pct: 68.26
+      performances: 8
+    - week: "1998-08-23"
+      gross: 191663
+      attendance: 5641
+      capacity_pct: 55.57
+      performances: 8
+    - week: "1998-08-30"
+      gross: 212985
+      attendance: 6885
+      capacity_pct: 67.82
+      performances: 8
+wikipedia:
+  title: "A View from the Bridge"
+  url: "https://en.wikipedia.org/wiki/A_View_from_the_Bridge"
+  pageid: 1281035
+  match_score: 7
+  summary: "A View from the Bridge is a play by American playwright Arthur Miller. It was first staged on September 29, 1955, as a one-act verse drama with A Memory of Two Mondays at the Coronet Theatre on Broadway. The run was unsuccessful, and Miller subsequently revised and extended the play to contain two acts; this version is the one with which audiences are most familiar. The two-act version premiered in the New Watergate theatre club in London's West End under the direction of Peter Brook on October 11, 1956.\nThe play is set in 1950s America, in an Italian-American neighborhood near the Brooklyn Bridge in New York. It employs a chorus and narrator in the character of Alfieri. Eddie, the tragic protagonist, has an improper love for, and almost an obsession with, Catherine, his wife Beatrice's orphaned niece, so he does not approve of her courtship of Beatrice's cousin Rodolpho. Miller's interest in writing about the world of the New York docks originated with an unproduced screenplay that he developed with Elia Kazan in the early 1950s (titled The Hook) that addressed corruption on the Brooklyn docks. Kazan later directed On the Waterfront, which dealt with the same subject."
+  plot: "The action is narrated by Alfieri, who was raised in 1900s Italy but is now working as an American lawyer, thereby representing the \"Bridge\" between the two cultures."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # A View From the Bridge
 
 *Revival play · opened 14 December 1997 at the Criterion Center Stage Right, New York*
+
+## Summary
+
+A View from the Bridge is a play by American playwright Arthur Miller. It was first staged on September 29, 1955, as a one-act verse drama with A Memory of Two Mondays at the Coronet Theatre on Broadway. The run was unsuccessful, and Miller subsequently revised and extended the play to contain two acts; this version is the one with which audiences are most familiar. The two-act version premiered in the New Watergate theatre club in London's West End under the direction of Peter Brook on October 11, 1956.
+The play is set in 1950s America, in an Italian-American neighborhood near the Brooklyn Bridge in New York. It employs a chorus and narrator in the character of Alfieri. Eddie, the tragic protagonist, has an improper love for, and almost an obsession with, Catherine, his wife Beatrice's orphaned niece, so he does not approve of her courtship of Beatrice's cousin Rodolpho. Miller's interest in writing about the world of the New York docks originated with an unproduced screenplay that he developed with Elia Kazan in the early 1950s (titled The Hook) that addressed corruption on the Brooklyn docks. Kazan later directed On the Waterfront, which dealt with the same subject.
 
 ## Run
 
@@ -34,8 +564,14 @@ sources:
 | Previewed from | — |
 | Closed | 1998-08-30 |
 | Performances | 239 |
-| Theatre | Criterion Center Stage Right |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Criterion Center Stage Right, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,7 +581,29 @@ sources:
 | Beatrice | Allison Janney |
 | Catherine | Brittany Murphy |
 | Eddie | Anthony LaPaglia |
-| Ensemble | Caren Browning, Crispin Freeman, David Petrolle, Dayna Frongillo, Debbie D'Amore, Diana Marie Jensen, Dianna Mango, Elaine Formicola, Faith Whitehall, Glenn Zarr, Gloria Kahn, Gregory Esposito, James Gunn, Jason Raftopoulos, Jerry Marino Jr., Jill Vinci, Lea Pinsky, Lou Patane, Maria Silverman, Nick Gisonde, Paul Krisikos, Tricia Paoluccio, Vincent Pugliese |
+| Ensemble | Tricia Paoluccio |
+| Ensemble | Vincent Pugliese |
+| Ensemble | Caren Browning |
+| Ensemble | Crispin Freeman |
+| Ensemble | David Petrolle |
+| Ensemble | Dayna Frongillo |
+| Ensemble | Debbie D'Amore |
+| Ensemble | Diana Marie Jensen |
+| Ensemble | Dianna Mango |
+| Ensemble | Elaine Formicola |
+| Ensemble | Faith Whitehall |
+| Ensemble | Glenn Zarr |
+| Ensemble | Gloria Kahn |
+| Ensemble | Gregory Esposito |
+| Ensemble | James Gunn |
+| Ensemble | Jason Raftopoulos |
+| Ensemble | Jerry Marino Jr. |
+| Ensemble | Jill Vinci |
+| Ensemble | Lea Pinsky |
+| Ensemble | Lou Patane |
+| Ensemble | Maria Silverman |
+| Ensemble | Nick Gisonde |
+| Ensemble | Paul Krisikos |
 | First Immigration Officer | John Speredakos |
 | Louis | Daniel Serafini Sauli |
 | Marco | Adam Trese |
@@ -53,7 +611,15 @@ sources:
 | Rodolpho | Gabriel Olds |
 | Second Immigration Officer | Christian Lincoln |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -93,6 +659,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Nancy Harrington |
 | stage manager | Shawn Senavinin |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -103,17 +673,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 35 |
+| First report | 1997-11-30 |
+| Last report | 1998-08-30 |
+| Total gross | $6,475,447 |
+| Paid attendance | 188,903 |
+| Reported performances | 239 |
+| Average ticket | $34.28 |
+| Average capacity | 75.7% |
+| Best week | 1998-07-19 · $335,550 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The action is narrated by Alfieri, who was raised in 1900s Italy but is now working as an American lawyer, thereby representing the "Bridge" between the two cultures.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A View from the Bridge](https://en.wikipedia.org/wiki/A_View_from_the_Bridge) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

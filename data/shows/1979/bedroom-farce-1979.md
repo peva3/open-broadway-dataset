@@ -1,30 +1,218 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323391"
 title: "Bedroom Farce"
 slug: "bedroom-farce-1979"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1979-03-29"
-closing_date: "1979-11-24"
-preview_date: null
-performances: 276
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1979-03-29"
+  closing: "1979-11-24"
+counts:
+  previews: null
+  performances: 276
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "1979-03-29"
+      end: "1979-11-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Susannah"
+      performer: "Delia Lindsay"
+      person_id: "22840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Malcolm"
+      performer: "Derek Newark"
+      person_id: "23128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jan"
+      performer: "Ellen Tobie"
+      person_id: "30017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susannah"
+      performer: "Jane House"
+      person_id: "52622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delia"
+      performer: "Joan Hickson"
+      person_id: "55929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "Judith Ivey"
+      person_id: "60704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernest"
+      performer: "Michael Gough"
+      person_id: "78718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick"
+      performer: "Michael Stroud"
+      person_id: "79215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jan"
+      performer: "Polly Adams"
+      person_id: "90272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick"
+      performer: "Richard Bey"
+      person_id: "92523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trevor"
+      performer: "Stephen Moore"
+      person_id: "101351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "Susan Littler"
+      person_id: "102129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Malcolm"
+      performer: "Wayne Carson"
+      person_id: "109591"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Peter Hall"
+      person_id: "89204"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peter Radmore"
+      person_id: "89391"
+    - department: "design"
+      role: "production designer"
+      name: "Timothy O'Brien"
+      person_id: "105087"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Frank Milton"
+      person_id: "35778"
+  crew:
+    - role: "production stage manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "stage manager"
+      name: "Wayne Carson"
+      person_id: "109591"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Bedroom Farce (play)"
+  url: "https://en.wikipedia.org/wiki/Bedroom_Farce_%28play%29"
+  pageid: 5937848
+  match_score: 8
+  summary: "Bedroom Farce is a 1975 play by British playwright Alan Ayckbourn. It had a London production at the National Theatre in 1977, transferring subsequently to the Prince of Wales Theatre."
+  plot: "The play takes place in three bedrooms during one night and the following morning. The cast consists of four married couples. At the beginning of the play, the oldest couple, Delia and Ernest, are getting ready to go out for a meal to celebrate their wedding anniversary; Malcolm and Kate, the youngest, are about to host a housewarming party, to which the other two couples, Jan and Nick and Susannah and Trevor (the only ones whose bedroom is not seen), have been invited. At the last minute Nick has hurt his back and is unable to go. The complicating factor is that Jan used to be Trevor's girlfriend, and after Susannah and Trevor have a blazing row, Susannah finds Trevor kissing Jan. As a result Susannah leaves the party and goes to visit Delia and Ernest, whose connection with the rest of the plot is that they are Trevor's parents; she ends up sharing Delia's bed, while Ernest is forced to sleep in the spare room. Meanwhile Trevor himself, feeling unable to go home, is also offered a bed in a spare room by Kate, but decides to go and \"straighten things out\" with Nick and Jan, leaving Kate waiting up for him. Eventually Trevor and Susannah seem to be reconciled."
+  awards_text: "1979 Selection, The Burns Mantle Theater Yearbook, The Best Plays of 1978-1979"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Bedroom Farce
 
 *Original play · opened 29 March 1979 at the Brooks Atkinson Theatre, New York*
+
+## Summary
+
+Bedroom Farce is a 1975 play by British playwright Alan Ayckbourn. It had a London production at the National Theatre in 1977, transferring subsequently to the Prince of Wales Theatre.
 
 ## Run
 
@@ -34,8 +222,14 @@ sources:
 | Previewed from | — |
 | Closed | 1979-11-24 |
 | Performances | 276 |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,14 +237,27 @@ sources:
 | --- | --- |
 | Delia | Joan Hickson |
 | Ernest | Michael Gough |
-| Jan | Ellen Tobie, Polly Adams |
-| Kate | Judith Ivey, Susan Littler |
-| Malcolm | Derek Newark, Wayne Carson |
-| Nick | Michael Stroud, Richard Bey |
-| Susannah | Delia Lindsay, Jane House |
+| Jan | Ellen Tobie |
+| Jan | Polly Adams |
+| Kate | Susan Littler |
+| Kate | Judith Ivey |
+| Malcolm | Wayne Carson |
+| Malcolm | Derek Newark |
+| Nick | Michael Stroud |
+| Nick | Richard Bey |
+| Susannah | Delia Lindsay |
+| Susannah | Jane House |
 | Trevor | Stephen Moore |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -84,6 +291,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Frederic de Wilde |
 | stage manager | Wayne Carson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -92,17 +303,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Richard Braaten Photography |
 | theatre owner / operator | The Nederlander Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play takes place in three bedrooms during one night and the following morning. The cast consists of four married couples. At the beginning of the play, the oldest couple, Delia and Ernest, are getting ready to go out for a meal to celebrate their wedding anniversary; Malcolm and Kate, the youngest, are about to host a housewarming party, to which the other two couples, Jan and Nick and Susannah and Trevor (the only ones whose bedroom is not seen), have been invited. At the last minute Nick has hurt his back and is unable to go. The complicating factor is that Jan used to be Trevor's girlfriend, and after Susannah and Trevor have a blazing row, Susannah finds Trevor kissing Jan. As a result Susannah leaves the party and goes to visit Delia and Ernest, whose connection with the rest of the plot is that they are Trevor's parents; she ends up sharing Delia's bed, while Ernest is forced to sleep in the spare room. Meanwhile Trevor himself, feeling unable to go home, is also offered a bed in a spare room by Kate, but decides to go and "straighten things out" with Nick and Jan, leaving Kate waiting up for him. Eventually Trevor and Susannah seem to be reconciled.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Bedroom Farce (play)](https://en.wikipedia.org/wiki/Bedroom_Farce_%28play%29) (CC BY-SA).

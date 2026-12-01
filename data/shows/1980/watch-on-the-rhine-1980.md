@@ -1,30 +1,212 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323605"
 title: "Watch on the Rhine"
 slug: "watch-on-the-rhine-1980"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1980-01-03"
-closing_date: "1980-02-03"
-preview_date: null
-performances: 36
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1980-01-03"
+  closing: "1980-02-03"
+counts:
+  previews: null
+  performances: 36
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1980-01-03"
+      end: "1980-02-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Bodo Muller"
+      performer: "Bobby Scott"
+      person_id: "12333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kurt Muller"
+      performer: "George Hearn"
+      person_id: "38879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teck de Brancovis"
+      performer: "Harris Yulin"
+      person_id: "43663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanny Farrelly"
+      performer: "Jan Miner"
+      person_id: "52417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marthe de Brancovis"
+      performer: "Jill Eikenberry"
+      person_id: "55380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Farrelly"
+      performer: "Joel Stedman"
+      person_id: "56620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sara Muller"
+      performer: "Joyce Ebert"
+      person_id: "60504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joshua Muller"
+      performer: "Mark McLaughlin"
+      person_id: "74727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anise"
+      performer: "Mary Fogarty"
+      person_id: "75771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Babette Muller"
+      performer: "Monica Snowden"
+      person_id: "81668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph"
+      performer: "Robert Judd"
+      person_id: "94320"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Arvin Brown"
+      person_id: "7444"
+    - department: "design"
+      role: "costume designer"
+      name: "Bill Walker"
+      person_id: "11312"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Jensen"
+      person_id: "57841"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ronald Wallace"
+      person_id: "95820"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Lester Osterman"
+      person_id: "66856"
+    - role: "producer (in association with)"
+      name: "Spencer H Berlin"
+      person_id: "100679"
+  crew:
+    - role: "assistant stage manager"
+      name: "Leon Gagliardi"
+      person_id: "66207"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Watch on the Rhine (play)"
+  url: "https://en.wikipedia.org/wiki/Watch_on_the_Rhine_%28play%29"
+  pageid: 37360963
+  match_score: 8
+  summary: "Watch on the Rhine is a 1941 American play by Lillian Hellman.  In an essay on World War II, a contributor to The Companion to Southern Literature (2002) wrote that the play's \"peculiar combination of drawing-room comedy in a genteel southern home with sinister corruption of the Nazi regime in Europe made for a unique and powerful drama, one strong enough to win the  New York Drama Critics' Circle Award.\""
+  plot: "It is 1940, in late spring. For the past 17 years, the German-born engineer Kurt Mueller and Sara, his American wife of 20 years, have lived modestly in Europe and raised three children. He has been deeply involved in anti-Fascist activities in Spain and Germany. The Muellers and their children Joshua, Babette, and Bodo are visiting Sara's wealthy relatives, the Farrellys, her brother David, and mother Fanny, in Washington, D.C. Sara tells the Farrellys she and her family hope to live peacefully in the U.S.\nThe Farrellys have another houseguest, Teck de Brancovis, an impoverished Romanian count \"with good manners and odious character\" who has been conspiring with the Germans while living in Washington. He searches the Muellers' bedroom and in a locked suitcase discovers a gun and $23,000 intended to finance underground operations in Germany.\nThe Muellers learn that Max Freidank, a member of the resistance, has been arrested in Germany. Because Freidank once rescued Kurt from the Gestapo, Kurt plans to return to Germany to assist Max and those arrested with him.\nTeck threatens to expose Kurt's plans to the Nazis unless they pay him $10,000 to keep silent. Kurt kills Teck. David and Fanny agree to help him escape capture by the American police. The play ends with Kurt saying goodbye to his wife and children and voicing his hope that they'll all be reunited someday in a freer, better Germany."
+  awards_text: "In April 1941, Watch on the Rhine received the New York Drama Critics' Circle Award for the Best American Play of the season."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Watch on the Rhine
 
 *Revival play · opened 03 January 1980 at the John Golden Theatre, New York*
+
+## Summary
+
+Watch on the Rhine is a 1941 American play by Lillian Hellman.  In an essay on World War II, a contributor to The Companion to Southern Literature (2002) wrote that the play's "peculiar combination of drawing-room comedy in a genteel southern home with sinister corruption of the Nazi regime in Europe made for a unique and powerful drama, one strong enough to win the  New York Drama Critics' Circle Award."
 
 ## Run
 
@@ -34,8 +216,14 @@ sources:
 | Previewed from | — |
 | Closed | 1980-02-03 |
 | Performances | 36 |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +241,15 @@ sources:
 | Sara Muller | Joyce Ebert |
 | Teck de Brancovis | Harris Yulin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,6 +283,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | assistant stage manager | Leon Gagliardi |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -96,17 +296,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Anne Keefe |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+It is 1940, in late spring. For the past 17 years, the German-born engineer Kurt Mueller and Sara, his American wife of 20 years, have lived modestly in Europe and raised three children. He has been deeply involved in anti-Fascist activities in Spain and Germany. The Muellers and their children Joshua, Babette, and Bodo are visiting Sara's wealthy relatives, the Farrellys, her brother David, and mother Fanny, in Washington, D.C. Sara tells the Farrellys she and her family hope to live peacefully in the U.S.
+The Farrellys have another houseguest, Teck de Brancovis, an impoverished Romanian count "with good manners and odious character" who has been conspiring with the Germans while living in Washington. He searches the Muellers' bedroom and in a locked suitcase discovers a gun and $23,000 intended to finance underground operations in Germany.
+The Muellers learn that Max Freidank, a member of the resistance, has been arrested in Germany. Because Freidank once rescued Kurt from the Gestapo, Kurt plans to return to Germany to assist Max and those arrested with him.
+Teck threatens to expose Kurt's plans to the Nazis unless they pay him $10,000 to keep silent. Kurt kills Teck. David and Fanny agree to help him escape capture by the American police. The play ends with Kurt saying goodbye to his wife and children and voicing his hope that they'll all be reunited someday in a freer, better Germany.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Watch on the Rhine (play)](https://en.wikipedia.org/wiki/Watch_on_the_Rhine_%28play%29) (CC BY-SA).

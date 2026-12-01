@@ -1,30 +1,211 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318398"
 title: "Up Pops the Devil"
 slug: "up-pops-the-devil-1930"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1930-09-01"
-closing_date: null
-preview_date: null
-performances: 148
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Theatre Masque"
-  city: "New York"
-  id: "7044"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1930-09-01"
+  closing: null
+counts:
+  previews: null
+  performances: 148
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Theatre Masque"
+      city: "New York"
+      start: "1930-09-01"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Biney"
+      performer: "Albert Hackett"
+      person_id: "2097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Kent"
+      performer: "Brian Donlevy"
+      person_id: "12841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Kent"
+      performer: "Florence Auer"
+      person_id: "33919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Platt"
+      performer: "George W Callahan"
+      person_id: "39536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drunken Man"
+      performer: "Henry Howard"
+      person_id: "46189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kelly"
+      performer: "Jack Klendon"
+      person_id: "50387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John"
+      performer: "James G Morton"
+      person_id: "51536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luella May Carroll"
+      performer: "Janet McLeay"
+      person_id: "52912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gilbert Morrell"
+      performer: "John Marston"
+      person_id: "58070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Platt"
+      performer: "Mabel Montgomery"
+      person_id: "71053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polly Griscom"
+      performer: "Mildred Wall"
+      person_id: "79916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve Merrick"
+      performer: "Roger Pryor"
+      person_id: "95449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne"
+      performer: "Sally Bates"
+      person_id: "97888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Laundryman"
+      performer: "Spencer Barnes"
+      person_id: "100670"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Worthington Miner"
+      person_id: "112130"
+  producers:
+    - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Up Pops the Devil"
+  url: "https://en.wikipedia.org/wiki/Up_Pops_the_Devil"
+  pageid: 12447558
+  match_score: 9
+  summary: "Up Pops the Devil is a 1931 American pre-Code comedy drama film directed by A. Edward Sutherland. The screenplay concerns an advertising man (Norman Foster) who quits his job to become a novelist, upsetting his wife (Carole Lombard) and straining their marriage.  The film was released by Paramount Pictures. The screenplay is based on a 3-act play of the same name written by Albert Hackett and Frances Goodrich; the play ran on Broadway for 148 performances from September 1930 to January 1931 at the Theatre Masque."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Up Pops the Devil
 
 *Original play · opened 01 September 1930 at the Theatre Masque, New York*
+
+## Summary
+
+Up Pops the Devil is a 1931 American pre-Code comedy drama film directed by A. Edward Sutherland. The screenplay concerns an advertising man (Norman Foster) who quits his job to become a novelist, upsetting his wife (Carole Lombard) and straining their marriage.  The film was released by Paramount Pictures. The screenplay is based on a 3-act play of the same name written by Albert Hackett and Frances Goodrich; the play ran on Broadway for 148 performances from September 1930 to January 1931 at the Theatre Masque.
 
 ## Run
 
@@ -34,8 +215,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 148 |
-| Theatre | Theatre Masque |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Theatre Masque, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +243,15 @@ sources:
 | Polly Griscom | Mildred Wall |
 | Steve Merrick | Roger Pryor |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -64,11 +259,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Worthington Miner |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Lee Shubert |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -76,19 +283,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Albert Hackett |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Up Pops the Devil](https://en.wikipedia.org/wiki/Up_Pops_the_Devil) (CC BY-SA).

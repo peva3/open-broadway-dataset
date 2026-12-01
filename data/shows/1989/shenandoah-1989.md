@@ -1,30 +1,408 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7113"
 title: "Shenandoah"
 slug: "shenandoah-1989"
+aliases:
+  - "Shenandoah, the Only Home I Know (original title)"
 show_type: "musical"
 production_type: "revival"
-opening_date: "1989-08-08"
-closing_date: "1989-09-02"
-preview_date: null
-performances: 32
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Virginia Theatre"
-  city: "New York"
-  id: "7020"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1989-08-08"
+  closing: "1989-09-02"
+counts:
+  previews: null
+  performances: 32
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Virginia Theatre"
+      city: "New York"
+      start: "1989-08-08"
+      end: "1989-09-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Brian Gow"
+      person_id: "12859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacob"
+      performer: "Burke Lawrence"
+      person_id: "13497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne"
+      performer: "Camilla Scott"
+      person_id: "14071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant"
+      performer: "Casper Roos"
+      person_id: "15258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James"
+      performer: "Christopher Martin"
+      person_id: "18115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Confederate Sniper"
+      performer: "David Connolly"
+      person_id: "21635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Byrd"
+      performer: "Donald Saunders"
+      person_id: "24367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Fernando Santos"
+      person_id: "33713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Confederate Sniper"
+      performer: "Gerhard Kruschke"
+      person_id: "40055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Henry Alessan"
+      person_id: "45984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert"
+      performer: "Jason Zimbler"
+      person_id: "53213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jennifer Griffin"
+      person_id: "54533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carol"
+      performer: "Jim Bearden"
+      person_id: "55439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jim Selman"
+      person_id: "55553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Anderson"
+      performer: "John Cullum"
+      person_id: "57195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lesley Corne"
+      person_id: "66621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mark Bernkoff"
+      person_id: "74583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mark Ferguson"
+      person_id: "74627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nathan"
+      performer: "Nigel Hamer"
+      person_id: "84814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Paul Mulloy"
+      person_id: "87859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tinkham"
+      performer: "Richard Liss"
+      person_id: "92923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Longo"
+      person_id: "94442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry"
+      performer: "Robin Blake"
+      person_id: "95120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabriel"
+      performer: "Roy McKay"
+      person_id: "96580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marauder"
+      performer: "Sam Mancuso"
+      person_id: "98152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John"
+      performer: "Stephen McIntyre"
+      person_id: "101342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal"
+      performer: "Stephen Simms"
+      person_id: "101401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Thomas Cavanagh"
+      person_id: "104392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Tom Cavanagh"
+      person_id: "105327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenny"
+      performer: "Tracey Moore"
+      person_id: "106050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabriel"
+      performer: "Z Wright"
+      person_id: "112449"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "assistant conductor"
+      name: "Charles Homewood"
+      person_id: "16483"
+    - department: "music"
+      role: "musical director"
+      name: "David Warrack"
+      person_id: "22401"
+    - department: "music"
+      role: "composer"
+      name: "Gary Geld"
+      person_id: "37699"
+    - department: "music"
+      role: "lyricist"
+      name: "Peter Udell"
+      person_id: "89451"
+    - department: "direction"
+      role: "technical director"
+      name: "Jeremiah Harris Associates"
+      person_id: "54703"
+    - department: "direction"
+      role: "director"
+      name: "Philip Rose"
+      person_id: "89832"
+    - department: "direction"
+      role: "choreographer"
+      name: "\"i\" Robert Tucker"
+      person_id: "94910"
+    - department: "design"
+      role: "special effects designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "costume designer"
+      name: "Guy Geoly"
+      person_id: "42333"
+    - department: "design"
+      role: "scenic designer"
+      name: "Reginald Bronskill"
+      person_id: "92025"
+    - department: "design"
+      role: "lighting designer"
+      name: "Stephen Ross"
+      person_id: "101390"
+  producers:
+    - role: "producer"
+      name: "Peter Ingster"
+      person_id: "89237"
+  crew:
+    - role: "assistant stage manager"
+      name: "Amelia Linden"
+      person_id: "4264"
+    - role: "stage manager"
+      name: "Jim Roe"
+      person_id: "55544"
+    - role: "production stage manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1989-07-30"
+  last_week: "1989-09-03"
+  weeks: 6
+  total_gross: 798610
+  total_attendance: 32251
+  total_performances: 32
+  average_ticket: 24.76
+  average_capacity_pct: 56.7
+  best_week: "1989-08-20"
+  best_week_gross: 163795
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1989-07-30"
+      gross: 89148
+      attendance: 4592
+      capacity_pct: 54.21
+      performances: 0
+    - week: "1989-08-06"
+      gross: 106446
+      attendance: 5593
+      capacity_pct: 57.78
+      performances: 0
+    - week: "1989-08-13"
+      gross: 139783
+      attendance: 6031
+      capacity_pct: 62.3
+      performances: 8
+    - week: "1989-08-20"
+      gross: 163795
+      attendance: 6229
+      capacity_pct: 64.35
+      performances: 8
+    - week: "1989-08-27"
+      gross: 159358
+      attendance: 5422
+      capacity_pct: 56.01
+      performances: 8
+    - week: "1989-09-03"
+      gross: 140080
+      attendance: 4384
+      capacity_pct: 45.29
+      performances: 8
+wikipedia:
+  title: "Shenandoah (musical)"
+  url: "https://en.wikipedia.org/wiki/Shenandoah_%28musical%29"
+  pageid: 4707829
+  match_score: 8
+  summary: "Shenandoah is a 1974 musical with music by Gary Geld, lyrics by Peter Udell, and book by Udell, Philip Rose, and James Lee Barrett. It is based on Barrett's original screenplay for the 1965 film Shenandoah."
+  plot: "Charlie Anderson, a widower, lives with his large family in the Shenandoah Valley in Virginia, during the American Civil War.  Anderson does not wish to be involved with the war because he doesn't consider it \"his\" war, but he is forced to take action when his youngest son Robert is taken prisoner by Union soldiers. In the course of searching for Robert, Charlie, his daughter Jenny, and some of his sons rescue Sam (Jenny's newlywed Confederate soldier husband) from a Yankee POW train. After enduring the tragedy of losing his eldest son Jacob (to a sniper) and his second eldest son James and James' wife Anne (to deserters), Charlie and the rest of the family return home, defeated. In his despair, Charlie is reminded to return to church, where he, at long last, is reunited with Robert once more."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Shenandoah
 
 *Revival musical · opened 08 August 1989 at the Virginia Theatre, New York*
+
+## Summary
+
+Shenandoah is a 1974 musical with music by Gary Geld, lyrics by Peter Udell, and book by Udell, Philip Rose, and James Lee Barrett. It is based on Barrett's original screenplay for the 1965 film Shenandoah.
 
 ## Run
 
@@ -34,8 +412,14 @@ sources:
 | Previewed from | — |
 | Closed | 1989-09-02 |
 | Performances | 32 |
-| Theatre | Virginia Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Virginia Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,10 +428,20 @@ sources:
 | Anne | Camilla Scott |
 | Carol | Jim Bearden |
 | Charlie Anderson | John Cullum |
-| Confederate Sniper | David Connolly, Gerhard Kruschke |
+| Confederate Sniper | David Connolly |
+| Confederate Sniper | Gerhard Kruschke |
 | Corporal | Stephen Simms |
-| Ensemble | Brian Gow, Fernando Santos, Henry Alessan, Jennifer Griffin, Jim Selman, Lesley Corne, Mark Bernkoff, Mark Ferguson, Robert Longo |
-| Gabriel | Roy McKay, Z Wright |
+| Ensemble | Brian Gow |
+| Ensemble | Fernando Santos |
+| Ensemble | Henry Alessan |
+| Ensemble | Jennifer Griffin |
+| Ensemble | Jim Selman |
+| Ensemble | Lesley Corne |
+| Ensemble | Mark Bernkoff |
+| Ensemble | Mark Ferguson |
+| Ensemble | Robert Longo |
+| Gabriel | Z Wright |
+| Gabriel | Roy McKay |
 | Henry | Robin Blake |
 | Jacob | Burke Lawrence |
 | James | Christopher Martin |
@@ -59,10 +453,15 @@ sources:
 | Performer | Paul Mulloy |
 | Reverend Byrd | Donald Saunders |
 | Robert | Jason Zimbler |
-| Sam | Thomas Cavanagh, Tom Cavanagh |
+| Sam | Thomas Cavanagh |
+| Sam | Tom Cavanagh |
 | Tinkham | Richard Liss |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -109,6 +508,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Mortimer Halpern |
 | stage manager | Jim Roe |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -119,17 +522,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on screenplay) | James Lee Barrett |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 6 |
+| First report | 1989-07-30 |
+| Last report | 1989-09-03 |
+| Total gross | $798,610 |
+| Paid attendance | 32,251 |
+| Reported performances | 32 |
+| Average ticket | $24.76 |
+| Average capacity | 56.7% |
+| Best week | 1989-08-20 · $163,795 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Charlie Anderson, a widower, lives with his large family in the Shenandoah Valley in Virginia, during the American Civil War.  Anderson does not wish to be involved with the war because he doesn't consider it "his" war, but he is forced to take action when his youngest son Robert is taken prisoner by Union soldiers. In the course of searching for Robert, Charlie, his daughter Jenny, and some of his sons rescue Sam (Jenny's newlywed Confederate soldier husband) from a Yankee POW train. After enduring the tragedy of losing his eldest son Jacob (to a sniper) and his second eldest son James and James' wife Anne (to deserters), Charlie and the rest of the family return home, defeated. In his despair, Charlie is reminded to return to church, where he, at long last, is reunited with Robert once more.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Shenandoah (musical)](https://en.wikipedia.org/wiki/Shenandoah_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

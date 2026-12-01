@@ -1,30 +1,594 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314533"
 title: "Our Town"
 slug: "our-town-1938"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1938-02-04"
-closing_date: null
-preview_date: null
-performances: 336
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1938-02-04"
+  closing: null
+counts:
+  previews: null
+  performances: 336
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1938-02-04"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Baseball Player"
+      performer: "Alfred Ryder"
+      person_id: "3046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "Alice Donaldson"
+      person_id: "3226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "Alida Stanley"
+      person_id: "3548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in the Box"
+      performer: "Aline McDermott"
+      person_id: "3566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "Ann Weston"
+      person_id: "5460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "Arthur Allen"
+      person_id: "6818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "Barbara Brown"
+      person_id: "8154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "Barbara Burton"
+      person_id: "8162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "Bernice Silver"
+      person_id: "9769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Si Crowell"
+      performer: "Billy Redfield"
+      person_id: "11606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman in the Balcony"
+      performer: "Carrie Weller"
+      person_id: "15147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "Charles Mellody"
+      person_id: "16738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "Charles Walters"
+      person_id: "17119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wally Webb"
+      performer: "Charles Wiley Jr."
+      person_id: "17157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "Charles Wiley Sr."
+      person_id: "17158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Soames"
+      performer: "Doro Merande"
+      person_id: "24786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "Dorothee Nolan"
+      person_id: "24826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "Dorothy Ryan"
+      person_id: "25369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable Warren"
+      performer: "E Irving Lock"
+      person_id: "26121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "Emily Boileau"
+      person_id: "30671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Gibbs"
+      performer: "Evelyn Varden"
+      person_id: "33020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Craig"
+      performer: "Francis G Cleveland"
+      person_id: "35006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stage Manager"
+      performer: "Frank Craven"
+      person_id: "35336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "Frank Howell"
+      person_id: "35582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Webb"
+      performer: "Helen Carew"
+      person_id: "45051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "James Malaidy"
+      person_id: "51857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Gibbs"
+      performer: "Jay Fassett"
+      person_id: "53269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "Jean Platt"
+      person_id: "53706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Gibbs"
+      performer: "John Craven"
+      person_id: "57182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "John Irving Finn"
+      person_id: "57784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "Katharine Raht"
+      person_id: "62174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "Leon Rose"
+      person_id: "66261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "Lyn Swann"
+      person_id: "70369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rebecca Gibbs"
+      performer: "Marilyn Erskine"
+      person_id: "73829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emily Webb"
+      performer: "Martha Scott"
+      person_id: "75159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "Mary Elizabeth Forbes"
+      person_id: "75726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "Max Beck"
+      person_id: "77296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon Stimson"
+      performer: "Philip Coolidge"
+      person_id: "89693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Crowell"
+      performer: "Raymond Roe"
+      person_id: "91790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "Shirley Osborn"
+      person_id: "99940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emily Webb"
+      performer: "Teresa Wright"
+      person_id: "103458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baseball Player"
+      performer: "Thomas Coley"
+      person_id: "104399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Stage Manager"
+      performer: "Thomas Morgan"
+      person_id: "104666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Webb"
+      performer: "Thomas W Ross"
+      person_id: "104801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howie Newsome"
+      performer: "Tom Fadden"
+      person_id: "105382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "Van Shem"
+      person_id: "106688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man in The Auditorium"
+      performer: "Walter O Hill"
+      person_id: "109235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "Willard Cary"
+      person_id: "110082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Stage Manager"
+      performer: "William Roehrick"
+      person_id: "111407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baseball Player"
+      performer: "William Roerick"
+      person_id: "111408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "People of the Town"
+      performer: "William Short"
+      person_id: "111497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Stoddard"
+      performer: "William Wadsworth"
+      person_id: "111660"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Jed Harris"
+      person_id: "54127"
+    - department: "direction"
+      role: "technical director"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "costume designer"
+      name: "Helene Pons"
+      person_id: "45824"
+  producers: []
+  crew:
+    - role: "stage manager"
+      name: "Thomas Morgan"
+      person_id: "104666"
+    - role: "assistant stage manager"
+      name: "William Roehrick"
+      person_id: "111407"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1988-11-13"
+  last_week: "1989-04-02"
+  weeks: 21
+  total_gross: 1625788
+  total_attendance: 91557
+  total_performances: 136
+  average_ticket: 17.76
+  average_capacity_pct: 63.6
+  best_week: "1989-01-15"
+  best_week_gross: 132868
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1988-11-13"
+      gross: 54632
+      attendance: 4278
+      capacity_pct: 79.66
+      performances: 0
+    - week: "1988-11-20"
+      gross: 66666
+      attendance: 5467
+      capacity_pct: 76.35
+      performances: 0
+    - week: "1988-11-27"
+      gross: 57007
+      attendance: 3624
+      capacity_pct: 57.85
+      performances: 0
+    - week: "1988-12-04"
+      gross: 62177
+      attendance: 4434
+      capacity_pct: 70.77
+      performances: 1
+    - week: "1988-12-11"
+      gross: 79194
+      attendance: 5465
+      capacity_pct: 76.33
+      performances: 8
+    - week: "1988-12-18"
+      gross: 95594
+      attendance: 6460
+      capacity_pct: 90.22
+      performances: 8
+    - week: "1988-12-25"
+      gross: 83180
+      attendance: 4371
+      capacity_pct: 61.05
+      performances: 8
+    - week: "1989-01-01"
+      gross: 128066
+      attendance: 5741
+      capacity_pct: 91.64
+      performances: 7
+    - week: "1989-01-08"
+      gross: 116452
+      attendance: 6367
+      capacity_pct: 88.92
+      performances: 8
+    - week: "1989-01-15"
+      gross: 132868
+      attendance: 6760
+      capacity_pct: 95.7
+      performances: 8
+    - week: "1989-01-22"
+      gross: 81666
+      attendance: 4275
+      capacity_pct: 60.52
+      performances: 8
+    - week: "1989-01-29"
+      gross: 86405
+      attendance: 4629
+      capacity_pct: 65.53
+      performances: 8
+    - week: "1989-02-05"
+      gross: 76088
+      attendance: 3743
+      capacity_pct: 52.99
+      performances: 8
+    - week: "1989-02-12"
+      gross: 76240
+      attendance: 4101
+      capacity_pct: 58.05
+      performances: 8
+    - week: "1989-02-19"
+      gross: 95338
+      attendance: 4576
+      capacity_pct: 64.78
+      performances: 8
+    - week: "1989-02-26"
+      gross: 68268
+      attendance: 3344
+      capacity_pct: 47.34
+      performances: 8
+    - week: "1989-03-05"
+      gross: 40198
+      attendance: 2244
+      capacity_pct: 31.77
+      performances: 8
+    - week: "1989-03-12"
+      gross: 48273
+      attendance: 2810
+      capacity_pct: 39.78
+      performances: 8
+    - week: "1989-03-19"
+      gross: 53574
+      attendance: 2703
+      capacity_pct: 38.26
+      performances: 8
+    - week: "1989-03-26"
+      gross: 55341
+      attendance: 2747
+      capacity_pct: 38.89
+      performances: 8
+    - week: "1989-04-02"
+      gross: 68561
+      attendance: 3418
+      capacity_pct: 48.39
+      performances: 8
+wikipedia:
+  title: "Our Town"
+  url: "https://en.wikipedia.org/wiki/Our_Town"
+  pageid: 62695
+  match_score: 9
+  summary: "Our Town is a three-act play written by American playwright Thornton Wilder in 1938. Described by Edward Albee as \"the greatest American play ever written\", it presents the fictional American town of Grover's Corners between 1901 and 1913 through the everyday lives of its citizens. \nWilder uses metatheatrical devices, setting the play in the actual theater where it is being performed. The main character is the stage manager of the theater who directly addresses the audience, brings in guest lecturers, fields questions from the audience, and fills in playing some of the roles. The play is performed without a set on a mostly bare stage. With a few exceptions, the actors mime actions without the use of props.\nThe first performance of Our Town was at the McCarter Theatre in Princeton, New Jersey, on January 22, 1938. It went on to success on Broadway and received the Pulitzer Prize for Drama, and remains popular today with frequent revivals."
+  plot: "The Stage Manager introduces the audience to the small town of Grover's Corners, New Hampshire, its geography and main buildings and institutions, as well as the people living there, as morning breaks on May 7, 1901. Joe Crowell delivers the paper to Doc Gibbs, Howie Newsome delivers the milk, and the Webb and Gibbs households send their children (Emily and Wally Webb, George and Rebecca Gibbs) off to school on a beautifully simple morning. \nThe Stage Manager introduces Professor Willard, who speaks to the audience about the history of the town. Next, Editor Webb speaks to the audience about the town's socioeconomic status, political and religious demographics, and the accessibility and proliferation (or lack thereof) of culture and art in Grover's Corners. The Stage Manager then leads the audience through a series of pivotal moments throughout the afternoon and evening, revealing the characters' relationships and challenges. \nSimon Stimson, an organist and choir director at the Congregational Church, is introduced. It is learned from Mrs. Louella Soames that Simon Stimson is an alcoholic when she, Mrs. Gibbs, and Mrs. Webb stop on the corner after choir practice and \"gossip like a bunch of old hens\", according to Doc Gibbs, discussing Simon's alcoholism. It seems to be a well known fact amongst everyone in town that Simon Stimson has a problem with alcohol; all the characters speak of his issue as if they are aware of it and his having \"seen a peck of trouble\", a phrase repeated by more than one character throughout the show. While the majority of townsfolk choose to \"look the other way\", including the town policeman, Constable Warren, it is Mrs. Gibbs who takes Simon's struggles with addiction to heart, and has a conversation with her husband, Doc Gibbs, about Simon's drinking.\nUnderneath a glowing full moon, Act I ends with siblings George and Rebecca, and Emily gazing out of their respective bedroom windows, enjoying the smell of heliotrope in the \"wonderful (or terrible) moonlight\", with the self-discovery of Emily and George liking each other, and the realization that they are both straining to grow up in their own way.\nThe audience is dismissed to the first intermission by the Stage Manager who quips, \"That's the end of the First Act, friends. You can go and smoke now, those that smoke.\"\n\nThe Stage Manager sets the scene by explaining three years have passed, and describing the many changes that can take place when \"the sun's come up over a thousand times\". The Stage Manager notes the themes of Acts I and II – daily life, then marriage – and adds with portent, \"There's another act coming after this: I reckon you can guess what that's about.\"\nGeorge and Emily prepare to wed. The day is filled with stress. Howie Newsome is delivering milk in the pouring rain while Si Crowell, younger brother of Joe, laments how George's baseball talents will be squandered. George pays an impulsive and awkward visit to his soon-to-be in-laws. \nHere, the Stage Manager interrupts the scene and takes the audience back a year, to the end of Emily and George's junior year. Emily confronts George about his pride and, over an ice cream soda, they discuss the future and confess their love for each other. George decides not to go to college, as he had planned, but to work and eventually take over his uncle's farm. \nBack in the present, George and Emily say that they are not ready to marry – George to his mother, Emily to her father – but they both calm down and happily go through with the wedding. The Stage Manager, as officiant of the wedding, delivers a monologue on the institution of marriage: \"people were made to live two by two\" – but concludes, \"I've married over two hundred couples in my day. Do I believe in it? I don't know.\"\nNonetheless, the wedding completes and George and Emily leave, ending Act II, as Mrs. Soames exclaims, \"I'm sure they'll be happy. I always say: happiness, that's the great thing! The important thing is to be …"
+  awards_text: "1938 Pulitzer Prize for Drama. On May 2, 1938, Thornton Wilder won the prize of $1,000 \"for the original American play ... which shall represent in marked fashion the educational value and power of the stage, preferably dealing with the American life\".\n1938 New York Drama Critics' Circle Award for Best American Play (runner-up)\n1989 Drama Desk Award for Outstanding Revival of a Play\n1989 Tony Award for Best Revival of a Play"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Our Town
 
 *Original play · opened 04 February 1938 at the Morosco Theatre, New York*
+
+## Summary
+
+Our Town is a three-act play written by American playwright Thornton Wilder in 1938. Described by Edward Albee as "the greatest American play ever written", it presents the fictional American town of Grover's Corners between 1901 and 1913 through the everyday lives of its citizens. 
+Wilder uses metatheatrical devices, setting the play in the actual theater where it is being performed. The main character is the stage manager of the theater who directly addresses the audience, brings in guest lecturers, fields questions from the audience, and fills in playing some of the roles. The play is performed without a set on a mostly bare stage. With a few exceptions, the actors mime actions without the use of props.
+The first performance of Our Town was at the McCarter Theatre in Princeton, New Jersey, on January 22, 1938. It went on to success on Broadway and received the Pulitzer Prize for Drama, and remains popular today with frequent revivals.
 
 ## Run
 
@@ -34,18 +598,28 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 336 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Assistant Stage Manager | Thomas Morgan, William Roehrick |
-| Baseball Player | Alfred Ryder, Thomas Coley, William Roerick |
+| Assistant Stage Manager | Thomas Morgan |
+| Assistant Stage Manager | William Roehrick |
+| Baseball Player | Thomas Coley |
+| Baseball Player | William Roerick |
+| Baseball Player | Alfred Ryder |
 | Constable Warren | E Irving Lock |
 | Dr. Gibbs | Jay Fassett |
-| Emily Webb | Martha Scott, Teresa Wright |
+| Emily Webb | Teresa Wright |
+| Emily Webb | Martha Scott |
 | George Gibbs | John Craven |
 | Howie Newsome | Tom Fadden |
 | Joe Crowell | Raymond Roe |
@@ -56,7 +630,32 @@ sources:
 | Mrs. Gibbs | Evelyn Varden |
 | Mrs. Soames | Doro Merande |
 | Mrs. Webb | Helen Carew |
-| People of the Town | Alice Donaldson, Alida Stanley, Ann Weston, Arthur Allen, Barbara Brown, Barbara Burton, Bernice Silver, Charles Mellody, Charles Walters, Charles Wiley Sr., Dorothee Nolan, Dorothy Ryan, Emily Boileau, Frank Howell, James Malaidy, Jean Platt, John Irving Finn, Katharine Raht, Leon Rose, Lyn Swann, Mary Elizabeth Forbes, Max Beck, Shirley Osborn, Van Shem, Willard Cary, William Short |
+| People of the Town | Van Shem |
+| People of the Town | Willard Cary |
+| People of the Town | William Short |
+| People of the Town | Charles Mellody |
+| People of the Town | Charles Walters |
+| People of the Town | Charles Wiley Sr. |
+| People of the Town | Dorothee Nolan |
+| People of the Town | Dorothy Ryan |
+| People of the Town | Emily Boileau |
+| People of the Town | Alice Donaldson |
+| People of the Town | Alida Stanley |
+| People of the Town | Frank Howell |
+| People of the Town | James Malaidy |
+| People of the Town | Jean Platt |
+| People of the Town | Ann Weston |
+| People of the Town | John Irving Finn |
+| People of the Town | Katharine Raht |
+| People of the Town | Leon Rose |
+| People of the Town | Arthur Allen |
+| People of the Town | Lyn Swann |
+| People of the Town | Mary Elizabeth Forbes |
+| People of the Town | Max Beck |
+| People of the Town | Barbara Brown |
+| People of the Town | Barbara Burton |
+| People of the Town | Bernice Silver |
+| People of the Town | Shirley Osborn |
 | Rebecca Gibbs | Marilyn Erskine |
 | Sam Craig | Francis G Cleveland |
 | Si Crowell | Billy Redfield |
@@ -65,7 +664,15 @@ sources:
 | Wally Webb | Charles Wiley Jr. |
 | Woman in the Balcony | Carrie Weller |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -95,24 +702,68 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | William Roehrick |
 | stage manager | Thomas Morgan |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Thornton Wilder |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 21 |
+| First report | 1988-11-13 |
+| Last report | 1989-04-02 |
+| Total gross | $1,625,788 |
+| Paid attendance | 91,557 |
+| Reported performances | 136 |
+| Average ticket | $17.76 |
+| Average capacity | 63.6% |
+| Best week | 1989-01-15 · $132,868 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The Stage Manager introduces the audience to the small town of Grover's Corners, New Hampshire, its geography and main buildings and institutions, as well as the people living there, as morning breaks on May 7, 1901. Joe Crowell delivers the paper to Doc Gibbs, Howie Newsome delivers the milk, and the Webb and Gibbs households send their children (Emily and Wally Webb, George and Rebecca Gibbs) off to school on a beautifully simple morning. 
+The Stage Manager introduces Professor Willard, who speaks to the audience about the history of the town. Next, Editor Webb speaks to the audience about the town's socioeconomic status, political and religious demographics, and the accessibility and proliferation (or lack thereof) of culture and art in Grover's Corners. The Stage Manager then leads the audience through a series of pivotal moments throughout the afternoon and evening, revealing the characters' relationships and challenges. 
+Simon Stimson, an organist and choir director at the Congregational Church, is introduced. It is learned from Mrs. Louella Soames that Simon Stimson is an alcoholic when she, Mrs. Gibbs, and Mrs. Webb stop on the corner after choir practice and "gossip like a bunch of old hens", according to Doc Gibbs, discussing Simon's alcoholism. It seems to be a well known fact amongst everyone in town that Simon Stimson has a problem with alcohol; all the characters speak of his issue as if they are aware of it and his having "seen a peck of trouble", a phrase repeated by more than one character throughout the show. While the majority of townsfolk choose to "look the other way", including the town policeman, Constable Warren, it is Mrs. Gibbs who takes Simon's struggles with addiction to heart, and has a conversation with her husband, Doc Gibbs, about Simon's drinking.
+Underneath a glowing full moon, Act I ends with siblings George and Rebecca, and Emily gazing out of their respective bedroom windows, enjoying the smell of heliotrope in the "wonderful (or terrible) moonlight", with the self-discovery of Emily and George liking each other, and the realization that they are both straining to grow up in their own way.
+The audience is dismissed to the first intermission by the Stage Manager who quips, "That's the end of the First Act, friends. You can go and smoke now, those that smoke."
+
+The Stage Manager sets the scene by explaining three years have passed, and describing the many changes that can take place when "the sun's come up over a thousand times". The Stage Manager notes the themes of Acts I and II – daily life, then marriage – and adds with portent, "There's another act coming after this: I reckon you can guess what that's about."
+George and Emily prepare to wed. The day is filled with stress. Howie Newsome is delivering milk in the pouring rain while Si Crowell, younger brother of Joe, laments how George's baseball talents will be squandered. George pays an impulsive and awkward visit to his soon-to-be in-laws. 
+Here, the Stage Manager interrupts the scene and takes the audience back a year, to the end of Emily and George's junior year. Emily confronts George about his pride and, over an ice cream soda, they discuss the future and confess their love for each other. George decides not to go to college, as he had planned, but to work and eventually take over his uncle's farm. 
+Back in the present, George and Emily say that they are not ready to marry – George to his mother, Emily to her father – but they both calm down and happily go through with the wedding. The Stage Manager, as officiant of the wedding, delivers a monologue on the institution of marriage: "people were made to live two by two" – but concludes, "I've married over two hundred couples in my day. Do I believe in it? I don't know."
+Nonetheless, the wedding completes and George and Emily leave, ending Act II, as Mrs. Soames exclaims, "I'm sure they'll be happy. I always say: happiness, that's the great thing! The important thing is to be …
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Our Town](https://en.wikipedia.org/wiki/Our_Town) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,25 +1,258 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-312410"
 title: "The Spider"
 slug: "the-spider-1928"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1928-02-27"
-closing_date: null
-preview_date: null
-performances: 16
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Century Theatre"
-  city: "New York"
-  id: "7180"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-02-27"
+  closing: null
+counts:
+  previews: null
+  performances: 16
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Century Theatre"
+      city: "New York"
+      start: "1928-02-27"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Officer Simpson"
+      performer: "AJ Howard"
+      person_id: "414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick"
+      performer: "Anton Ascher"
+      person_id: "6312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Doctor"
+      performer: "Arthur Stuart Hull"
+      person_id: "7330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Dougherty"
+      performer: "D J Flanagan"
+      person_id: "20335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Man"
+      performer: "Donald MacKenzie"
+      person_id: "24310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Girl"
+      performer: "Eleanor Griffith"
+      person_id: "29061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Reporter"
+      performer: "Frederick Smith"
+      person_id: "37051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Estelle"
+      performer: "Germaine Giroux"
+      person_id: "40069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy"
+      performer: "H Yano"
+      person_id: "42753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Casey"
+      performer: "J Gordon"
+      person_id: "49448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Burke"
+      performer: "J Romer"
+      person_id: "49739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Electrician"
+      performer: "Jack Bennett"
+      person_id: "50074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Thornton"
+      performer: "Jack Morgan"
+      person_id: "50514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill"
+      performer: "John Burkell"
+      person_id: "56996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Sergeant"
+      performer: "John F Morrissey"
+      person_id: "57420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chatrand, the Great"
+      performer: "John Halliday"
+      person_id: "57639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alexander, the Boy with the Radio Eyes"
+      performer: "Paul Nugent"
+      person_id: "87878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Wimbleton"
+      performer: "Priscilla Knowles"
+      person_id: "90429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The House Leader"
+      performer: "Ralph Stone"
+      person_id: "91195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Captain"
+      performer: "Thomas Findlay"
+      person_id: "104467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Jones"
+      performer: "W Plunkett"
+      person_id: "108569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Shayne"
+      performer: "Will Warner"
+      person_id: "110059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Manager"
+      performer: "William E Morris"
+      person_id: "110548"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Albert Lewis"
+      person_id: "2146"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Spider
@@ -34,8 +267,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 16 |
-| Theatre | Century Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Century Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -65,7 +304,15 @@ sources:
 | The Sergeant | John F Morrissey |
 | Tommy | H Yano |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -73,25 +320,58 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Albert Lewis |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Fulton Oursler |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

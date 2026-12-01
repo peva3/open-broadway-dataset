@@ -1,25 +1,279 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314577"
 title: "Jayhawker"
 slug: "jayhawker-1934"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1934-11-05"
-closing_date: null
-preview_date: null
-performances: 24
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1934-11-05"
+  closing: null
+counts:
+  previews: null
+  performances: 24
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1934-11-05"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Nettie Burdette"
+      performer: "Carol Stone"
+      person_id: "14831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed Ridley"
+      performer: "Clifford Heckinger"
+      person_id: "19082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Blevins"
+      performer: "David Andrada"
+      person_id: "21495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Artist"
+      performer: "Donald Smith"
+      person_id: "24375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wes"
+      performer: "Douglas McMullen"
+      person_id: "25714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matt Carson"
+      performer: "Edward Acuff"
+      person_id: "27653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luke Kildare"
+      performer: "Edward McNamara"
+      person_id: "28130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Asa \"Ace\" Burdette"
+      performer: "Fred Stone"
+      person_id: "36653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hawkins"
+      performer: "George Oliver Taylor"
+      person_id: "39201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Blevins"
+      performer: "Gretchen Winkler"
+      person_id: "42089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Russell"
+      performer: "Harry Worth"
+      person_id: "44528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mose"
+      performer: "Hayes Pryor"
+      person_id: "44685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Swan"
+      performer: "Katherine Rolin"
+      person_id: "62374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "O'Reilly"
+      performer: "Lawrence C O'Brien"
+      person_id: "65261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ridley"
+      performer: "Ludmilla Toretzka"
+      person_id: "70082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Carson"
+      performer: "Margaret O'Donnell"
+      person_id: "72598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eph Brown"
+      performer: "Martin Howe"
+      person_id: "75277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Confederate Soldier"
+      performer: "Milburn Stone"
+      person_id: "79692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Elkins"
+      performer: "Nancy Levering"
+      person_id: "83529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fresh Fish"
+      performer: "OZ Whitehead"
+      person_id: "85633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Will Starling"
+      performer: "Paul Guilfoyle"
+      person_id: "87655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Peavie"
+      performer: "Ralph Theodore"
+      person_id: "91205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ike Swan"
+      performer: "Tom Fadden"
+      person_id: "105382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vic Rousseau"
+      performer: "Walter Baldwin"
+      person_id: "108928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gen. Philemon Smallwood"
+      performer: "Walter C Kelly"
+      person_id: "108963"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Joe Losey"
+      person_id: "56388"
+    - department: "design"
+      role: "scenic designer"
+      name: "Walter Walden"
+      person_id: "109354"
+  producers:
+    - role: "producer"
+      name: "Inc. Henry Hammond"
+      person_id: "46170"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Jayhawker
@@ -34,8 +288,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 24 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -67,7 +327,15 @@ sources:
 | Wes | Douglas McMullen |
 | Will Starling | Paul Guilfoyle |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,25 +355,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Inc. Henry Hammond |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Lloyd Lewis |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

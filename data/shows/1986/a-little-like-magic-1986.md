@@ -1,25 +1,281 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311770"
 title: "A Little Like Magic"
 slug: "a-little-like-magic-1986"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1986-10-26"
-closing_date: "1986-12-07"
-preview_date: null
-performances: 49
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1986-10-26"
+  closing: "1986-12-07"
+counts:
+  previews: null
+  performances: 49
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1986-10-26"
+      end: "1986-12-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Alison Pounder"
+      person_id: "3604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Annastasia Danyliw"
+      person_id: "5766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Any Fitzpatrick"
+      person_id: "6400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Benny D'Onofrio"
+      person_id: "9494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Charlene Clarke"
+      person_id: "15838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Darlene Arsenault"
+      person_id: "21289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Debbie Lim"
+      person_id: "22635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Debbie Rossen"
+      person_id: "22641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Debra Camilleri"
+      person_id: "22725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gary Graham"
+      person_id: "37702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Greg Kozak"
+      person_id: "41891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ida Colalillo"
+      person_id: "47995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kim Hansen"
+      person_id: "63797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lenny Turner"
+      person_id: "65983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mary Thompson"
+      person_id: "76299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michelle Busby"
+      person_id: "79414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Neil Thompson"
+      person_id: "84170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Renato Marulli"
+      person_id: "92140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sandra Ciccone"
+      person_id: "98471"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "sound designer"
+      name: "Lewis Mead"
+      person_id: "67042"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1986-10-19"
+  last_week: "1986-12-07"
+  weeks: 8
+  total_gross: 265000
+  total_attendance: 21000
+  total_performances: 49
+  average_ticket: 12.62
+  average_capacity_pct: null
+  best_week: "1986-10-26"
+  best_week_gross: 35000
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1986-10-19"
+      gross: 20000
+      attendance: 2000
+      capacity_pct: 0.0
+      performances: 0
+    - week: "1986-10-26"
+      gross: 35000
+      attendance: 2000
+      capacity_pct: 0.0
+      performances: 1
+    - week: "1986-11-02"
+      gross: 35000
+      attendance: 2500
+      capacity_pct: 0.0
+      performances: 8
+    - week: "1986-11-09"
+      gross: 35000
+      attendance: 2500
+      capacity_pct: 0.0
+      performances: 8
+    - week: "1986-11-16"
+      gross: 35000
+      attendance: 3000
+      capacity_pct: 0.0
+      performances: 8
+    - week: "1986-11-23"
+      gross: 35000
+      attendance: 3000
+      capacity_pct: 0.0
+      performances: 8
+    - week: "1986-11-30"
+      gross: 35000
+      attendance: 3000
+      capacity_pct: 0.0
+      performances: 8
+    - week: "1986-12-07"
+      gross: 35000
+      attendance: 3000
+      capacity_pct: 0.0
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # A Little Like Magic
@@ -34,16 +290,48 @@ sources:
 | Previewed from | — |
 | Closed | 1986-12-07 |
 | Performances | 49 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Alison Pounder, Annastasia Danyliw, Any Fitzpatrick, Benny D'Onofrio, Charlene Clarke, Darlene Arsenault, Debbie Lim, Debbie Rossen, Debra Camilleri, Gary Graham, Greg Kozak, Ida Colalillo, Kim Hansen, Lenny Turner, Mary Thompson, Michelle Busby, Neil Thompson, Renato Marulli, Sandra Ciccone |
+| Performer | Charlene Clarke |
+| Performer | Darlene Arsenault |
+| Performer | Debbie Lim |
+| Performer | Debbie Rossen |
+| Performer | Debra Camilleri |
+| Performer | Alison Pounder |
+| Performer | Gary Graham |
+| Performer | Greg Kozak |
+| Performer | Ida Colalillo |
+| Performer | Annastasia Danyliw |
+| Performer | Kim Hansen |
+| Performer | Any Fitzpatrick |
+| Performer | Lenny Turner |
+| Performer | Mary Thompson |
+| Performer | Michelle Busby |
+| Performer | Neil Thompson |
+| Performer | Renato Marulli |
+| Performer | Benny D'Onofrio |
+| Performer | Sandra Ciccone |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -67,6 +355,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -75,18 +371,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Sam Ellis |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 8 |
+| First report | 1986-10-19 |
+| Last report | 1986-12-07 |
+| Total gross | $265,000 |
+| Paid attendance | 21,000 |
+| Reported performances | 49 |
+| Average ticket | $12.62 |
+| Average capacity | unknown |
+| Best week | 1986-10-26 · $35,000 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

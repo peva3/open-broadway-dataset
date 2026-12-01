@@ -1,25 +1,201 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321070"
 title: "The Ivy Green"
 slug: "the-ivy-green-1949"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1949-04-05"
-closing_date: "1949-04-09"
-preview_date: null
-performances: 7
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1949-04-05"
+  closing: "1949-04-09"
+counts:
+  previews: null
+  performances: 7
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1949-04-05"
+      end: "1949-04-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Martin"
+      performer: "Barnard Hughes"
+      person_id: "8451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgina Hogarth"
+      performer: "Carmen Mathews"
+      person_id: "14632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Dickens"
+      performer: "Daniel O'Herlihy"
+      person_id: "21024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Dickens, Jr."
+      performer: "Donald White"
+      person_id: "24404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Dickens"
+      performer: "Ernest Cossart"
+      person_id: "31472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Forster"
+      performer: "Hurd Hatfield"
+      person_id: "47819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Hogarth"
+      performer: "Joy Reese"
+      person_id: "60464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catherine Dickens"
+      performer: "Judith Evelyn"
+      person_id: "60692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellen Ternan"
+      performer: "June Dayton"
+      person_id: "61406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria Beadnell"
+      performer: "Leta Bonynge"
+      person_id: "66881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harriet"
+      performer: "Mary Lou Taylor"
+      person_id: "76009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baroness Angela Burdette-Coutts"
+      performer: "Neva Patterson"
+      person_id: "84461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daniel MacLise"
+      performer: "Oliver Cliff"
+      person_id: "85954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha Tripham"
+      performer: "Ruth White"
+      person_id: "97483"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Roy Hargrave"
+      person_id: "96546"
+    - department: "design"
+      role: "scenic designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+  producers:
+    - role: "producer"
+      name: "Hall Shelton"
+      person_id: "42980"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Ivy Green
@@ -34,8 +210,14 @@ sources:
 | Previewed from | — |
 | Closed | 1949-04-09 |
 | Performances | 7 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +238,15 @@ sources:
 | Martin | Barnard Hughes |
 | Mary Hogarth | Joy Reese |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,24 +266,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Hall Shelton |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Mervyn Nelson |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

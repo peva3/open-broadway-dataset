@@ -1,25 +1,318 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316906"
 title: "Dr. Faustus"
 slug: "dr-faustus-1937"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1937-01-08"
-closing_date: null
-preview_date: null
-performances: 128
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Maxine Elliott's Theatre"
-  city: "New York"
-  id: "5622"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1937-01-08"
+  closing: null
+counts:
+  previews: null
+  performances: 128
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Maxine Elliott's Theatre"
+      city: "New York"
+      start: "1937-01-08"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Baliol"
+      performer: "Archie Savage"
+      person_id: "6482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wagner"
+      performer: "Arthur Spencer"
+      person_id: "7316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valdes"
+      performer: "Bernard Savage"
+      person_id: "9684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evil Angel"
+      performer: "Blanche Collins"
+      person_id: "11757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Pope"
+      performer: "Charles Peyton"
+      person_id: "16835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belcher"
+      performer: "Clarence Yates"
+      person_id: "18668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Envy"
+      performer: "Cora Burlar"
+      person_id: "19674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gluttony"
+      performer: "Della Ford"
+      person_id: "22855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robin"
+      performer: "Edgerton Paul"
+      person_id: "26970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Friar"
+      performer: "Edward Hemmer"
+      person_id: "27965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pride"
+      performer: "Elizabeth Malone"
+      person_id: "29668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Man"
+      performer: "George Duthie"
+      person_id: "38636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vintner"
+      performer: "George Smithfield"
+      person_id: "39415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clown"
+      performer: "Harry McKee"
+      person_id: "44230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wrath"
+      performer: "Helena Rappaport"
+      person_id: "45750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Scholar"
+      performer: "Huntly Weston"
+      person_id: "47817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cardinal of Lorrain"
+      performer: "J Headley"
+      person_id: "49505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mephistopheles"
+      performer: "Jack Carter"
+      person_id: "50130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Covetousness"
+      performer: "Jane Hale"
+      person_id: "52597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Scholar"
+      performer: "Joseph Wooll"
+      person_id: "60118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lechery"
+      performer: "Lee Molnar"
+      person_id: "65679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cornelius"
+      performer: "Myron Paulson"
+      person_id: "83162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Good Angel"
+      performer: "Natalie Harris"
+      person_id: "83815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sloth"
+      performer: "Nina Salama"
+      person_id: "84970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Faustus"
+      performer: "Orson Welles"
+      person_id: "86176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spirit in the Shape of Helen of Troy"
+      performer: "Paula Laurence"
+      person_id: "88147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph"
+      performer: "Wallace Acton"
+      person_id: "108807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Scholar"
+      performer: "William Hitch"
+      person_id: "110855"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Edward Bowles"
+      person_id: "27719"
+    - department: "music"
+      role: "conductor"
+      name: "Joseph Klein"
+      person_id: "59735"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Orson Welles"
+      person_id: "86176"
+    - department: "design"
+      role: "puppet designer"
+      name: "Bil Baird"
+      person_id: "11019"
+    - department: "design"
+      role: "mask designer"
+      name: "James Cochrane"
+      person_id: "51341"
+    - department: "design"
+      role: "production designer"
+      name: "Kirk Glover"
+      person_id: "63925"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "general stage manager"
+      name: "William L Greenbaum"
+      person_id: "111020"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Dr. Faustus
@@ -34,8 +327,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 128 |
-| Theatre | Maxine Elliott's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Maxine Elliott's Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -70,7 +369,11 @@ sources:
 | Wagner | Arthur Spencer |
 | Wrath | Helena Rappaport |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -105,24 +408,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | general stage manager | William L Greenbaum |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Christopher Marlowe |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

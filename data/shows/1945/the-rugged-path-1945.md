@@ -1,30 +1,385 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322691"
 title: "The Rugged Path"
 slug: "the-rugged-path-1945"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1945-11-10"
-closing_date: "1946-01-19"
-preview_date: null
-performances: 81
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1945-11-10"
+  closing: "1946-01-19"
+counts:
+  previews: null
+  performances: 81
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1945-11-10"
+      end: "1946-01-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Annette Erlanger"
+      person_id: "5972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Rainsford"
+      performer: "Clay Clement Jr."
+      person_id: "18895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cleto M Oliveras"
+      person_id: "19005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Bowsmith"
+      performer: "Clinton Sundberg"
+      person_id: "19176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guffey"
+      performer: "\"ii\" David Stone"
+      person_id: "22322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Querin"
+      performer: "Edward Raquello"
+      person_id: "28238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gil Hartnick"
+      performer: "Efrem Zimbalist Jr."
+      person_id: "28702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eliseo Parrenas"
+      person_id: "29449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jamieson"
+      performer: "Emory Richardson"
+      person_id: "30991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major General MacGlorn"
+      performer: "Ernest Woodward"
+      person_id: "31608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Francisco Salvacion"
+      person_id: "35121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frank De Silva"
+      person_id: "35368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hal Fleury"
+      performer: "Gordon Nelson"
+      person_id: "41329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie"
+      performer: "Henry Lascoe"
+      person_id: "46228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Herbert Urbano"
+      person_id: "46741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ship's Doctor"
+      performer: "Howard Ferguson"
+      person_id: "47404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hazel"
+      performer: "Kay Loring"
+      person_id: "62852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leggatt Burt"
+      performer: "Lawrence Fletcher"
+      person_id: "65292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stapler"
+      performer: "Lynn Shubert"
+      person_id: "70472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mamerto Ventura"
+      person_id: "71821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith Bowsmith"
+      performer: "Margot Stevenson"
+      person_id: "72895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harriet Vinion"
+      performer: "Martha Sleeper"
+      person_id: "75163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred"
+      performer: "Nick Dennis"
+      person_id: "84660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nita De Sota"
+      person_id: "85028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albok"
+      performer: "Paul Alberts"
+      person_id: "87417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peggy Sanford"
+      person_id: "88679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pete Kenneally"
+      performer: "Ralph Cullinan"
+      person_id: "91036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robin Taylor"
+      person_id: "95183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kavanagh"
+      performer: "Sam Sweet"
+      person_id: "98214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dix"
+      performer: "Sandy Campbell"
+      person_id: "98533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Simeon Ochoco"
+      person_id: "100264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morey Vinion"
+      performer: "Spencer Tracy"
+      person_id: "100693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Theodora Racaza"
+      person_id: "104106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Firth"
+      performer: "Theodore Leavitt"
+      person_id: "104161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gregorio Felizardo"
+      performer: "Vito Christi"
+      person_id: "108099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Costanzo"
+      performer: "William Sands"
+      person_id: "111449"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "BD Kranz"
+      person_id: "7987"
+    - role: "assistant stage manager"
+      name: "Henry Lascoe"
+      person_id: "46228"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Rugged Path"
+  url: "https://en.wikipedia.org/wiki/The_Rugged_Path"
+  pageid: 56525807
+  match_score: 6
+  summary: "The Rugged Path is a 1945 play by Robert E. Sherwood.\nThe initial production marked a return to the stage by Spencer Tracy under the direction of Garson Kanin."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Rugged Path
 
 *Original play · opened 10 November 1945 at the Plymouth Theatre, New York*
+
+## Summary
+
+The Rugged Path is a 1945 play by Robert E. Sherwood.
+The initial production marked a return to the stage by Spencer Tracy under the direction of Garson Kanin.
 
 ## Run
 
@@ -34,8 +389,14 @@ sources:
 | Previewed from | — |
 | Closed | 1946-01-19 |
 | Performances | 81 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,7 +409,19 @@ sources:
 | Dix | Sandy Campbell |
 | Doctor Querin | Edward Raquello |
 | Edith Bowsmith | Margot Stevenson |
-| Ensemble | Annette Erlanger, Cleto M Oliveras, Eliseo Parrenas, Francisco Salvacion, Frank De Silva, Herbert Urbano, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Mamerto Ventura, Nita De Sota, Peggy Sanford, Robin Taylor, Simeon Ochoco, Theodora Racaza |
+| Ensemble | Simeon Ochoco |
+| Ensemble | Theodora Racaza |
+| Ensemble | Cleto M Oliveras |
+| Ensemble | Eliseo Parrenas |
+| Ensemble | Francisco Salvacion |
+| Ensemble | Frank De Silva |
+| Ensemble | Herbert Urbano |
+| Ensemble | Annette Erlanger |
+| Ensemble | Mamerto Ventura |
+| Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Ensemble | Nita De Sota |
+| Ensemble | Peggy Sanford |
+| Ensemble | Robin Taylor |
 | Firth | Theodore Leavitt |
 | Fred | Nick Dennis |
 | George Bowsmith | Clinton Sundberg |
@@ -67,7 +440,15 @@ sources:
 | Ship's Doctor | Howard Ferguson |
 | Stapler | Lynn Shubert |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -97,6 +478,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Henry Lascoe |
 | production stage manager | BD Kranz |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -104,17 +489,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to captain kanin | Don Richardson |
 | playwright | Robert E Sherwood |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Rugged Path](https://en.wikipedia.org/wiki/The_Rugged_Path) (CC BY-SA).

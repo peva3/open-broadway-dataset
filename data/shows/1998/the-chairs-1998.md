@@ -1,30 +1,217 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324086"
 title: "The Chairs"
 slug: "the-chairs-1998"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1998-04-01"
-closing_date: "1998-06-13"
-preview_date: null
-performances: 74
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1998-04-01"
+  closing: "1998-06-13"
+counts:
+  previews: null
+  performances: 74
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1998-04-01"
+      end: "1998-06-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Old Woman"
+      performer: "Geraldine McEwan"
+      person_id: "39999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orator"
+      performer: "Mick Barnfather"
+      person_id: "79469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Man"
+      performer: "Richard Briers"
+      person_id: "92554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Others"
+      performer: "Sarah Baxter"
+      person_id: "98685"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Simon McBurney"
+      person_id: "100290"
+    - department: "design"
+      role: "lighting designer"
+      name: "Paul Anderson"
+      person_id: "87424"
+    - department: "design"
+      role: "sound designer"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "costume designer"
+      name: "Quay Brothers"
+      person_id: "90563"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+  crew:
+    - role: "production stage manager"
+      name: "Cath Binks"
+      person_id: "15298"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1998-03-29"
+  last_week: "1998-06-14"
+  weeks: 12
+  total_gross: 1830517
+  total_attendance: 48303
+  total_performances: 74
+  average_ticket: 37.9
+  average_capacity_pct: 71.4
+  best_week: "1998-06-14"
+  best_week_gross: 235837
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1998-03-29"
+      gross: 85211
+      attendance: 2719
+      capacity_pct: 48.25
+      performances: 0
+    - week: "1998-04-05"
+      gross: 110059
+      attendance: 3433
+      capacity_pct: 60.92
+      performances: 4
+    - week: "1998-04-12"
+      gross: 112220
+      attendance: 3675
+      capacity_pct: 65.22
+      performances: 7
+    - week: "1998-04-19"
+      gross: 182166
+      attendance: 5021
+      capacity_pct: 89.1
+      performances: 7
+    - week: "1998-04-26"
+      gross: 140270
+      attendance: 3430
+      capacity_pct: 60.87
+      performances: 7
+    - week: "1998-05-03"
+      gross: 153980
+      attendance: 3928
+      capacity_pct: 69.71
+      performances: 7
+    - week: "1998-05-10"
+      gross: 171826
+      attendance: 4522
+      capacity_pct: 80.25
+      performances: 7
+    - week: "1998-05-17"
+      gross: 177271
+      attendance: 4540
+      capacity_pct: 80.57
+      performances: 7
+    - week: "1998-05-24"
+      gross: 167975
+      attendance: 4301
+      capacity_pct: 76.33
+      performances: 7
+    - week: "1998-05-31"
+      gross: 133630
+      attendance: 3250
+      capacity_pct: 57.68
+      performances: 7
+    - week: "1998-06-07"
+      gross: 160072
+      attendance: 4084
+      capacity_pct: 72.48
+      performances: 7
+    - week: "1998-06-14"
+      gross: 235837
+      attendance: 5400
+      capacity_pct: 95.83
+      performances: 7
+wikipedia:
+  title: "The Chairs"
+  url: "https://en.wikipedia.org/wiki/The_Chairs"
+  pageid: 8031947
+  match_score: 4
+  summary: "The Chairs (French: Les Chaises) is a one-act play by Eugène Ionesco, described as an absurdist \"tragic farce\". It was first performed in Paris in 1952."
+  plot: "An old married couple are alone waiting for guests to arrive. The Old Man tells a favourite story from their past, and the Old Woman, who seems to be both wife and mother, says he could have been much more in life than a caretaker. He says he has a great message for mankind, and has engaged an orator to deliver it to their guests. When the guests arrive, they are invisible to the audience, yet the couple bring chairs and engage them in conversation. They include the Old Man's former lover and a photographer with whom the Old Woman flirts. The old couple tell them contradictory stories about their past lives. They frantically arrange chairs for more and more invisible guests. The room appears to be packed and the couple act as ushers. They are very excited when the Emperor arrives, also invisible. The Old Man talks with increasing grandiosity about his life and the message that he hopes will save mankind. When the Orator arrives (a real person), the old couple leap from separate windows to their deaths. The Orator tries to speak but only makes the guttural sound of a deaf-mute. He writes a few jumbled words on a blackboard, and then exits leaving only the chairs and sounds of an invisible audience."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Chairs
 
 *Original production · opened 01 April 1998 at the John Golden Theatre, New York*
+
+## Summary
+
+The Chairs (French: Les Chaises) is a one-act play by Eugène Ionesco, described as an absurdist "tragic farce". It was first performed in Paris in 1952.
 
 ## Run
 
@@ -34,8 +221,14 @@ sources:
 | Previewed from | — |
 | Closed | 1998-06-13 |
 | Performances | 74 |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +239,15 @@ sources:
 | Orator | Mick Barnfather |
 | Others | Sarah Baxter |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,6 +280,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Cath Binks |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -87,17 +292,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 1998-03-29 |
+| Last report | 1998-06-14 |
+| Total gross | $1,830,517 |
+| Paid attendance | 48,303 |
+| Reported performances | 74 |
+| Average ticket | $37.90 |
+| Average capacity | 71.4% |
+| Best week | 1998-06-14 · $235,837 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+An old married couple are alone waiting for guests to arrive. The Old Man tells a favourite story from their past, and the Old Woman, who seems to be both wife and mother, says he could have been much more in life than a caretaker. He says he has a great message for mankind, and has engaged an orator to deliver it to their guests. When the guests arrive, they are invisible to the audience, yet the couple bring chairs and engage them in conversation. They include the Old Man's former lover and a photographer with whom the Old Woman flirts. The old couple tell them contradictory stories about their past lives. They frantically arrange chairs for more and more invisible guests. The room appears to be packed and the couple act as ushers. They are very excited when the Emperor arrives, also invisible. The Old Man talks with increasing grandiosity about his life and the message that he hopes will save mankind. When the Orator arrives (a real person), the old couple leap from separate windows to their deaths. The Orator tries to speak but only makes the guttural sound of a deaf-mute. He writes a few jumbled words on a blackboard, and then exits leaving only the chairs and sounds of an invisible audience.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Chairs](https://en.wikipedia.org/wiki/The_Chairs) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

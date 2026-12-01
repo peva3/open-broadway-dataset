@@ -1,30 +1,202 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311582"
 title: "Crimes of the Heart"
 slug: "crimes-of-the-heart-1981"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1981-11-04"
-closing_date: "1983-02-13"
-preview_date: null
-performances: 535
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1981-11-04"
+  closing: "1983-02-13"
+counts:
+  previews: null
+  performances: 535
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1981-11-04"
+      end: "1983-02-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lenny MaGrath"
+      performer: "Caryn West"
+      person_id: "15226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doc Porter"
+      performer: "Harley Venton"
+      person_id: "43189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lenny MaGrath"
+      performer: "Lizbeth MacKay"
+      person_id: "68167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meg MaGrath"
+      performer: "Mary Beth Hurt"
+      person_id: "75596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Babe Botrelle"
+      performer: "Mia Dillon"
+      person_id: "78374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barnette Lloyd"
+      performer: "Peter MacNicol"
+      person_id: "89310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doc Porter"
+      performer: "Raymond Baker"
+      person_id: "91665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chick Boyle"
+      performer: "Sharon Ullrick"
+      person_id: "99554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chick Boyle"
+      performer: "Susan Greenhill"
+      person_id: "102098"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Melvin Bernhardt"
+      person_id: "78163"
+    - department: "design"
+      role: "special effects designer"
+      name: "Chic Silber"
+      person_id: "17592"
+    - department: "design"
+      role: "lighting designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "sound designer"
+      name: "Lou Shapiro"
+      person_id: "68935"
+    - department: "design"
+      role: "costume designer"
+      name: "Patricia McGourty"
+      person_id: "87050"
+  producers:
+    - role: "associate producer"
+      name: "Ethel Watt"
+      person_id: "32225"
+    - role: "producer"
+      name: "Martin Richards"
+      person_id: "75342"
+  crew:
+    - role: "assistant stage manager"
+      name: "David Caine"
+      person_id: "21590"
+    - role: "production stage manager"
+      name: "James Pentecost"
+      person_id: "52023"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Crimes of the Heart"
+  url: "https://en.wikipedia.org/wiki/Crimes_of_the_Heart"
+  pageid: 246557
+  match_score: 6
+  summary: "Crimes of the Heart is a play by American playwright Beth Henley. It is set in Hazlehurst, Mississippi in the mid-20th century. The play won the 1981 Pulitzer Prize for Drama and was nominated for the Tony Award for Best Play. In 1986, the play was novelized and released as a book, written by Claudia Reilly."
+  plot: "The tragicomedy relates the story of the three Magrath sisters, Meg, Babe, and Lenny, who reunite at Old Granddaddy's home in Hazlehurst, Mississippi, after Babe shoots her abusive husband. The sisters were raised in a dysfunctional family with a penchant for ugly predicaments. Each has endured her share of hardship and misery. Past resentments bubble to the surface as the sisters are forced to deal with assorted relatives and past relationships while coping with Babe's latest incident. Each sister is forced to face the consequences of the \"crimes of the heart\" she has committed."
+  awards_text: "Awards\n1981 New York Drama Critics' Circle Award for Best American Play\n1981 Pulitzer Prize for Drama\n1982 Theatre World Award\nLizbeth MacKay\nPeter MacNicol\nNominations\n1982 Tony Award for Best Play\n1982 Tony Award, Best Featured Actress in a Play\nMia Dillon\nMary Beth Hurt\n1982 Tony Award, Best Direction of a Play (Melvin Bernhardt)\n1981 Drama Desk Award for Outstanding New Play\n1981 Drama Desk Award Outstanding Actress in a Play (Mary Beth Hurt)\n1981 Drama Desk Award Outstanding Director of a Play\n2002 Lucille Lortel Award, Outstanding Revival"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Crimes of the Heart
 
 *Original play · opened 04 November 1981 at the John Golden Theatre, New York*
+
+## Summary
+
+Crimes of the Heart is a play by American playwright Beth Henley. It is set in Hazlehurst, Mississippi in the mid-20th century. The play won the 1981 Pulitzer Prize for Drama and was nominated for the Tony Award for Best Play. In 1986, the play was novelized and released as a book, written by Claudia Reilly.
 
 ## Run
 
@@ -34,8 +206,14 @@ sources:
 | Previewed from | — |
 | Closed | 1983-02-13 |
 | Performances | 535 |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,12 +221,23 @@ sources:
 | --- | --- |
 | Babe Botrelle | Mia Dillon |
 | Barnette Lloyd | Peter MacNicol |
-| Chick Boyle | Sharon Ullrick, Susan Greenhill |
-| Doc Porter | Harley Venton, Raymond Baker |
-| Lenny MaGrath | Caryn West, Lizbeth MacKay |
+| Chick Boyle | Susan Greenhill |
+| Chick Boyle | Sharon Ullrick |
+| Doc Porter | Harley Venton |
+| Doc Porter | Raymond Baker |
+| Lenny MaGrath | Caryn West |
+| Lenny MaGrath | Lizbeth MacKay |
 | Meg MaGrath | Mary Beth Hurt |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,6 +276,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | David Caine |
 | production stage manager | James Pentecost |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +288,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The tragicomedy relates the story of the three Magrath sisters, Meg, Babe, and Lenny, who reunite at Old Granddaddy's home in Hazlehurst, Mississippi, after Babe shoots her abusive husband. The sisters were raised in a dysfunctional family with a penchant for ugly predicaments. Each has endured her share of hardship and misery. Past resentments bubble to the surface as the sisters are forced to deal with assorted relatives and past relationships while coping with Babe's latest incident. Each sister is forced to face the consequences of the "crimes of the heart" she has committed.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Crimes of the Heart](https://en.wikipedia.org/wiki/Crimes_of_the_Heart) (CC BY-SA).

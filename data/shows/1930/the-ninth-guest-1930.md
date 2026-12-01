@@ -1,30 +1,179 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315140"
 title: "The Ninth Guest"
 slug: "the-ninth-guest-1930"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1930-08-25"
-closing_date: null
-preview_date: null
-performances: 72
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Eltinge 42nd Street Theatre"
-  city: "New York"
-  id: "7230"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1930-08-25"
+  closing: null
+counts:
+  previews: null
+  performances: 72
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Eltinge 42nd Street Theatre"
+      city: "New York"
+      start: "1930-08-25"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Hank Abbott"
+      performer: "Alan Dinehart"
+      person_id: "1800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Murray Chalmers Reid"
+      performer: "Berton Churchill"
+      person_id: "10071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jean Trent"
+      performer: "Brenda Dahlen"
+      person_id: "12708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tim Salmon"
+      performer: "Frank Shannon"
+      person_id: "35945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvia Inglsby"
+      performer: "Grace Kern"
+      person_id: "41585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Daly"
+      performer: "Owen Davis Jr."
+      person_id: "86401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hawkins"
+      performer: "Robert Vivian"
+      person_id: "94934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Margaret Chisholm"
+      performer: "Thais Lawton"
+      person_id: "103640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jason Osgood"
+      performer: "William Courtleigh"
+      person_id: "110434"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Owen Davis"
+      person_id: "86400"
+  producers:
+    - role: "producer"
+      name: "A H Woods"
+      person_id: "211"
+    - role: "producer (by arrangement with)"
+      name: "S M Biddell"
+      person_id: "97644"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Ninth Guest"
+  url: "https://en.wikipedia.org/wiki/The_Ninth_Guest"
+  pageid: 45455255
+  match_score: 9
+  summary: "The Ninth Guest, sometimes abbreviated as The 9th Guest, is a 1934 American pre-Code horror mystery film directed by Roy William Neill and starring Donald Cook and Genevieve Tobin.\nThe film is an adaptation of the 1930 Broadway play The Ninth Guest by Owen Davis, which in turn is based on the 1930 novel, The Invisible Host, by Bruce Manning and Gwen Bristow. The book, play and film all predate Agatha Christie's extremely successful 1939 novel And Then There Were None, which has a similar plot."
+  plot: "A group of guests are invited by telegram to a party at a New Orleans penthouse by an anonymous caller. Among them are professor Murray Reid, campus radical Henry Abbott and his love interest Jean Trent, mob boss Jason Osgood, attorney Sylvia Inglesby, District Attorney Timothy Cronin, socialite Margaret Chisholm, and writer James Daley.\nUpon their convergence, the guests find that each are enemies of one another. At the instruction of the anonymous host, a radio broadcasts an announcement that the guests have been brought together for a game of wits that will end in with the \"ninth guest\" being death itself. Shortly after, the partygoers discover a corpse in a closet. Later in the night, Osgood dies after trying to poison the other guests.\nJean reveals that Margaret recently received a letter exposing her as a bigamist who had her husband wrongly committed to a psychiatric hospital. Margaret, distraught over the exposure, commits suicide at midnight. As the remaining guests argue, it is discovered that Timothy is brandishing a gun. Sylvia attempts to defend Timothy, but involuntary shoots him to death in the process before also killing herself by throwing her body against an electric gate.\nAt 2:00 a.m., the electricity is cut, leaving the residence in darkness. In the dark, Murray is shot and Henry seriously wounded. James binds the injured Henry, believing him to be the mastermind and killer. James alleges the corpse found in the closet was that of an electrician who wired the apartment for Henry, and surreptitiously allowed him control of the radio via a switch located in Henry's chair. Henry finally admits that he is in fact the mastermind and anonymous caller who brought the group together as part of a revenge plot against Margaret: Margaret's husband was Henry's brother, and Sylvia and the corrupt Timothy aided his brother's commitment to the psychiatric hospital.\nAfter his admission, Henry allows the surviving Jean and James to depart before electrocuting himself to death."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Ninth Guest
 
 *Original play · opened 25 August 1930 at the Eltinge 42nd Street Theatre, New York*
+
+## Summary
+
+The Ninth Guest, sometimes abbreviated as The 9th Guest, is a 1934 American pre-Code horror mystery film directed by Roy William Neill and starring Donald Cook and Genevieve Tobin.
+The film is an adaptation of the 1930 Broadway play The Ninth Guest by Owen Davis, which in turn is based on the 1930 novel, The Invisible Host, by Bruce Manning and Gwen Bristow. The book, play and film all predate Agatha Christie's extremely successful 1939 novel And Then There Were None, which has a similar plot.
 
 ## Run
 
@@ -34,8 +183,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 72 |
-| Theatre | Eltinge 42nd Street Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Eltinge 42nd Street Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,13 +206,25 @@ sources:
 | Sylvia Inglsby | Grace Kern |
 | Tim Salmon | Frank Shannon |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
 | director (staging) | Owen Davis |
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -66,25 +233,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | A H Woods |
 | producer (by arrangement with) | S M Biddell |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Owen Davis |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A group of guests are invited by telegram to a party at a New Orleans penthouse by an anonymous caller. Among them are professor Murray Reid, campus radical Henry Abbott and his love interest Jean Trent, mob boss Jason Osgood, attorney Sylvia Inglesby, District Attorney Timothy Cronin, socialite Margaret Chisholm, and writer James Daley.
+Upon their convergence, the guests find that each are enemies of one another. At the instruction of the anonymous host, a radio broadcasts an announcement that the guests have been brought together for a game of wits that will end in with the "ninth guest" being death itself. Shortly after, the partygoers discover a corpse in a closet. Later in the night, Osgood dies after trying to poison the other guests.
+Jean reveals that Margaret recently received a letter exposing her as a bigamist who had her husband wrongly committed to a psychiatric hospital. Margaret, distraught over the exposure, commits suicide at midnight. As the remaining guests argue, it is discovered that Timothy is brandishing a gun. Sylvia attempts to defend Timothy, but involuntary shoots him to death in the process before also killing herself by throwing her body against an electric gate.
+At 2:00 a.m., the electricity is cut, leaving the residence in darkness. In the dark, Murray is shot and Henry seriously wounded. James binds the injured Henry, believing him to be the mastermind and killer. James alleges the corpse found in the closet was that of an electrician who wired the apartment for Henry, and surreptitiously allowed him control of the radio via a switch located in Henry's chair. Henry finally admits that he is in fact the mastermind and anonymous caller who brought the group together as part of a revenge plot against Margaret: Margaret's husband was Henry's brother, and Sylvia and the corrupt Timothy aided his brother's commitment to the psychiatric hospital.
+After his admission, Henry allows the surviving Jean and James to depart before electrocuting himself to death.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Ninth Guest](https://en.wikipedia.org/wiki/The_Ninth_Guest) (CC BY-SA).

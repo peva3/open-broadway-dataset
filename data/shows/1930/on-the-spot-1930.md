@@ -1,30 +1,223 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317455"
 title: "On the Spot"
 slug: "on-the-spot-1930"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1930-10-29"
-closing_date: null
-preview_date: null
-performances: 167
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Forrest Theatre"
-  city: "New York"
-  id: "7006"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1930-10-29"
+  closing: null
+counts:
+  previews: null
+  performances: 167
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Forrest Theatre"
+      city: "New York"
+      start: "1930-10-29"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jimmy McGrath"
+      performer: "Alan Ward"
+      person_id: "1952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minn Lee"
+      performer: "Anna May Wong"
+      person_id: "5640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike Feeney"
+      performer: "Arthur R Vinton"
+      person_id: "7248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony Perrelli"
+      performer: "Crane Wilbur"
+      person_id: "20016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Con O'Hara"
+      performer: "George Drury Hart"
+      person_id: "38629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Ryan"
+      performer: "George Spelvin"
+      person_id: "39424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie Pouliski"
+      performer: "Glenda Farrell"
+      person_id: "40942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Nurse"
+      performer: "Jeanne Winters"
+      person_id: "54056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Interne"
+      performer: "John Adair"
+      person_id: "56736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angelo"
+      performer: "John Gallaudet"
+      person_id: "57517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective Commissioner John Kelly"
+      performer: "John M Kline"
+      person_id: "58022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Priest"
+      performer: "John Wheeler"
+      person_id: "58825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shaun O'Donnell"
+      performer: "Mike Sullivan"
+      person_id: "79647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. Harrigan"
+      performer: "Stanley Wood"
+      person_id: "100982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keriki"
+      performer: "Suezo Tckero"
+      person_id: "101960"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Carol Reed"
+      person_id: "14808"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (in association with)"
+      name: "Edgar Wallace"
+      person_id: "26960"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "On the Spot (play)"
+  url: "https://en.wikipedia.org/wiki/On_the_Spot_%28play%29"
+  pageid: 62099652
+  match_score: 10
+  summary: "On the Spot is a 1930 Chicago-set play by the British writer Edgar Wallace. Wallace was inspired by a visit to the United States and, in particular, the Saint Valentine's Day Massacre. Known as a prolific author, he reportedly dictated the manuscript for the play in just four days. It was his greatest theatrical success.\nIt lasted for 342 performances on its original West End run. Beginning at Wyndham's Theatre, it later transferred to the Cambridge Theatre. The lead role of a Capone-like gangster Tony Perelli was played by Charles Laughton with Emlyn Williams as his henchman and Gillian Lind playing Perelli's Chinese mistress. Other cast members included W ronin Wilson, Roy Emerton, Carol Reed, Dennis Wyndham and Gladys Frazin.\nIt transferred to America in October 1930, with Crane Wilbur as Perelli and Anna May Wong as Minn Lee, and ran for 167 performances at the Forrest Theatre in New York. In 1931, Wallace novelised the play using the same title."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # On the Spot
 
 *Original play · opened 29 October 1930 at the Forrest Theatre, New York*
+
+## Summary
+
+On the Spot is a 1930 Chicago-set play by the British writer Edgar Wallace. Wallace was inspired by a visit to the United States and, in particular, the Saint Valentine's Day Massacre. Known as a prolific author, he reportedly dictated the manuscript for the play in just four days. It was his greatest theatrical success.
+It lasted for 342 performances on its original West End run. Beginning at Wyndham's Theatre, it later transferred to the Cambridge Theatre. The lead role of a Capone-like gangster Tony Perelli was played by Charles Laughton with Emlyn Williams as his henchman and Gillian Lind playing Perelli's Chinese mistress. Other cast members included W ronin Wilson, Roy Emerton, Carol Reed, Dennis Wyndham and Gladys Frazin.
+It transferred to America in October 1930, with Crane Wilbur as Perelli and Anna May Wong as Minn Lee, and ran for 167 performances at the Forrest Theatre in New York. In 1931, Wallace novelised the play using the same title.
 
 ## Run
 
@@ -34,8 +227,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 167 |
-| Theatre | Forrest Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Forrest Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,13 +256,25 @@ sources:
 | Shaun O'Donnell | Mike Sullivan |
 | Tony Perrelli | Crane Wilbur |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
 | director | Carol Reed |
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -72,25 +283,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Edgar Wallace |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Edgar Wallace |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [On the Spot (play)](https://en.wikipedia.org/wiki/On_the_Spot_%28play%29) (CC BY-SA).

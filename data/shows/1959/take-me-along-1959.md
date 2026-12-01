@@ -1,30 +1,470 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7467"
 title: "Take Me Along"
 slug: "take-me-along-1959"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1959-10-22"
-closing_date: "1960-12-17"
-preview_date: null
-performances: 448
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1959-10-22"
+  closing: "1960-12-17"
+counts:
+  previews: null
+  performances: 448
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1959-10-22"
+      end: "1960-12-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Townsman"
+      performer: "Alvin Beam"
+      person_id: "4085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belle"
+      performer: "Arlene Golonka"
+      person_id: "6572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townswoman"
+      performer: "Barbara Doherty"
+      person_id: "8200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Salesman"
+      performer: "Bill McDonald"
+      person_id: "11205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsman"
+      performer: "Bill Richards"
+      person_id: "11253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsman"
+      performer: "Bill Starr"
+      person_id: "11289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsman"
+      performer: "Chad Block"
+      person_id: "15763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Charles Bolender"
+      person_id: "15990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Diana Hunter"
+      person_id: "23284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sid Davis"
+      performer: "Dort Clark"
+      person_id: "25519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lily Miller"
+      performer: "Eileen Herlie"
+      person_id: "28760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Elna Laun"
+      person_id: "30185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsman"
+      performer: "Frank Borgman"
+      person_id: "35235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Macomber"
+      performer: "Fred Miller"
+      person_id: "36557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsman"
+      performer: "Gene Varrone"
+      person_id: "38047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsman"
+      performer: "Harry Lee Rogers"
+      person_id: "44170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Henry Michel"
+      person_id: "46280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Jack Collins"
+      person_id: "50153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsman"
+      performer: "Jack Konzal"
+      person_id: "50392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Jack Murray"
+      person_id: "50522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sid Davis"
+      performer: "Jackie Gleason"
+      person_id: "50797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Miller"
+      performer: "James Cresson"
+      person_id: "51372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patron of the bar"
+      performer: "Janice Painchaud"
+      person_id: "52998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsman"
+      performer: "Jimmy Tarbutton"
+      person_id: "55710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsman"
+      performer: "John Carter"
+      person_id: "57094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "John Nola"
+      person_id: "58241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Katia Geleznova"
+      person_id: "62743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patron of the bar"
+      performer: "Lee Howard"
+      person_id: "65633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Luke Halpin"
+      person_id: "70165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Lyn Connorty"
+      person_id: "70354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Marc West"
+      person_id: "72067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townswoman"
+      performer: "Nancy Lynch"
+      person_id: "83533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Nicole Barth"
+      person_id: "84768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Pat Tolson"
+      person_id: "86875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Camille"
+      performer: "Paula Lloyd"
+      person_id: "88153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Peter Conlow"
+      person_id: "89075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townswoman"
+      performer: "Rae McLean"
+      person_id: "90923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Renee Byrns"
+      person_id: "92178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Miller"
+      performer: "Robert Morse"
+      person_id: "94569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lily Miller"
+      performer: "Ruth Warrick"
+      person_id: "97473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Muriel Macomber"
+      performer: "Susan Luckey"
+      person_id: "102134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Essie Miller"
+      performer: "Una Merkel"
+      person_id: "106417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townswoman"
+      performer: "Valerie Harper"
+      person_id: "106598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nat Miller"
+      performer: "Walter Pidgeon"
+      person_id: "109256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Walter Strauss"
+      person_id: "109324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mildred Miller"
+      performer: "Zeme North"
+      person_id: "112563"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Bob Merrill"
+      person_id: "12091"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "direction"
+      role: "choreographer"
+      name: "Onna White"
+      person_id: "86080"
+    - department: "direction"
+      role: "director"
+      name: "Peter Glenville"
+      person_id: "89174"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Tom Panko"
+      person_id: "105550"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "costume designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "production designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+  producers:
+    - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+  crew:
+    - role: "stage manager"
+      name: "Charles Blackwell"
+      person_id: "15985"
+    - role: "production stage manager"
+      name: "Lucia Victor"
+      person_id: "69772"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Take Me Along"
+  url: "https://en.wikipedia.org/wiki/Take_Me_Along"
+  pageid: 4576652
+  match_score: 6
+  summary: "Take Me Along is a 1959 musical based on the 1933 Eugene O'Neill play Ah, Wilderness!, with music and lyrics by Bob Merrill and book by Joseph Stein and Robert Russell."
+  plot: "In a small Connecticut town on July 4, 1906, Nat and Essie Miller head a middle class New England family with teenage children who are coming of age, falling in love, and desperately trying to stay out of trouble. Bob Merrill's score includes \"Staying Young,\" \"That's How It Starts,\" \"Promise Me A Rose,\" and the title song."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Take Me Along
 
 *Original musical · opened 22 October 1959 at the Shubert Theatre (Broadway), New York*
+
+## Summary
+
+Take Me Along is a 1959 musical based on the 1933 Eugene O'Neill play Ah, Wilderness!, with music and lyrics by Bob Merrill and book by Joseph Stein and Robert Russell.
 
 ## Run
 
@@ -34,8 +474,14 @@ sources:
 | Previewed from | — |
 | Closed | 1960-12-17 |
 | Performances | 448 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,20 +491,54 @@ sources:
 | Belle | Arlene Golonka |
 | Camille | Paula Lloyd |
 | David Macomber | Fred Miller |
-| Ensemble/Other Roles | Charles Bolender, Diana Hunter, Elna Laun, Henry Michel, Jack Collins, Jack Murray, John Nola, Katia Geleznova, Luke Halpin, Lyn Connorty, Marc West, Nicole Barth, Pat Tolson, Peter Conlow, Renee Byrns, Walter Strauss |
+| Ensemble/Other Roles | Walter Strauss |
+| Ensemble/Other Roles | Charles Bolender |
+| Ensemble/Other Roles | Diana Hunter |
+| Ensemble/Other Roles | Elna Laun |
+| Ensemble/Other Roles | Henry Michel |
+| Ensemble/Other Roles | Jack Collins |
+| Ensemble/Other Roles | Jack Murray |
+| Ensemble/Other Roles | John Nola |
+| Ensemble/Other Roles | Katia Geleznova |
+| Ensemble/Other Roles | Luke Halpin |
+| Ensemble/Other Roles | Lyn Connorty |
+| Ensemble/Other Roles | Marc West |
+| Ensemble/Other Roles | Nicole Barth |
+| Ensemble/Other Roles | Pat Tolson |
+| Ensemble/Other Roles | Peter Conlow |
+| Ensemble/Other Roles | Renee Byrns |
 | Essie Miller | Una Merkel |
-| Lily Miller | Eileen Herlie, Ruth Warrick |
+| Lily Miller | Eileen Herlie |
+| Lily Miller | Ruth Warrick |
 | Mildred Miller | Zeme North |
 | Muriel Macomber | Susan Luckey |
 | Nat Miller | Walter Pidgeon |
-| Patron of the bar | Janice Painchaud, Lee Howard |
+| Patron of the bar | Janice Painchaud |
+| Patron of the bar | Lee Howard |
 | Richard Miller | Robert Morse |
-| Sid Davis | Dort Clark, Jackie Gleason |
+| Sid Davis | Dort Clark |
+| Sid Davis | Jackie Gleason |
 | The Salesman | Bill McDonald |
-| Townsman | Alvin Beam, Bill Richards, Bill Starr, Chad Block, Frank Borgman, Gene Varrone, Harry Lee Rogers, Jack Konzal, Jimmy Tarbutton, John Carter |
-| Townswoman | Barbara Doherty, Nancy Lynch, Rae McLean, Valerie Harper |
+| Townsman | Bill Richards |
+| Townsman | Bill Starr |
+| Townsman | Chad Block |
+| Townsman | Frank Borgman |
+| Townsman | Gene Varrone |
+| Townsman | Alvin Beam |
+| Townsman | Harry Lee Rogers |
+| Townsman | Jack Konzal |
+| Townsman | Jimmy Tarbutton |
+| Townsman | John Carter |
+| Townswoman | Valerie Harper |
+| Townswoman | Barbara Doherty |
+| Townswoman | Nancy Lynch |
+| Townswoman | Rae McLean |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -102,6 +582,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Lucia Victor |
 | stage manager | Charles Blackwell |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -114,17 +598,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on play) | Eugene O'Neill |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In a small Connecticut town on July 4, 1906, Nat and Essie Miller head a middle class New England family with teenage children who are coming of age, falling in love, and desperately trying to stay out of trouble. Bob Merrill's score includes "Staying Young," "That's How It Starts," "Promise Me A Rose," and the title song.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Take Me Along](https://en.wikipedia.org/wiki/Take_Me_Along) (CC BY-SA).

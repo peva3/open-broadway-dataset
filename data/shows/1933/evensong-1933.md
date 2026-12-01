@@ -1,30 +1,437 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317911"
 title: "Evensong"
 slug: "evensong-1933"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1933-01-31"
-closing_date: null
-preview_date: null
-performances: 15
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Selwyn Theatre"
-  city: "New York"
-  id: "7063"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1933-01-31"
+  closing: null
+counts:
+  previews: null
+  performances: 15
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Selwyn Theatre"
+      city: "New York"
+      start: "1933-01-31"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dr. Campbell"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Freddie Parks"
+      performer: "A. C. Fothringham Lysons"
+      person_id: "138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Alice Griswold"
+      person_id: "3290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tremlowe"
+      performer: "Beatrix Fielden Kaye"
+      person_id: "8927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. Hon. Percy Bragge"
+      performer: "Brian Buchel"
+      person_id: "12809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Hope Martineau"
+      performer: "Christine Lindsay"
+      person_id: "17941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scott"
+      performer: "Claude Disney Roebuck"
+      person_id: "18766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pablo Sovino"
+      performer: "Dennis Val Norton"
+      person_id: "23087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Doris Crandall"
+      person_id: "24644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irela"
+      performer: "Edith Evans"
+      person_id: "27058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Florence Heller"
+      person_id: "34078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daphne Carruthers"
+      performer: "Florence Selwyn"
+      person_id: "34249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose Belcher"
+      performer: "Freda Gaye"
+      person_id: "36729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant at Opera"
+      performer: "Frederick Jordan"
+      person_id: "36951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archduke Theodore"
+      performer: "Frederick Leister"
+      person_id: "36969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Stephanie Rabnitz"
+      performer: "Gladys Hanson"
+      person_id: "40795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Harry Warwick"
+      person_id: "44500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Helen Judge"
+      person_id: "45314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse Phillips"
+      performer: "Hilda Sprong"
+      person_id: "47029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John"
+      performer: "Holland Bennett"
+      person_id: "47121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Kober"
+      performer: "Jacob Ben Ami"
+      person_id: "50863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Elderly Lady"
+      performer: "Jane Evans"
+      person_id: "52560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pauline Lacey"
+      performer: "Jane Wyatt"
+      person_id: "52810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Jean Howard"
+      person_id: "53597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Joan Hamilton"
+      person_id: "55919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Dennis Foss"
+      performer: "John Dunn"
+      person_id: "57328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leopoldo Gutierrez"
+      person_id: "66573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baba Letoile"
+      performer: "Leyla Georgie"
+      person_id: "67093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Luis Bruno"
+      person_id: "70123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Margot Stevenson"
+      person_id: "72895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchess of Rockstone"
+      performer: "Marjorie Chard"
+      person_id: "74340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Mary Melhado"
+      person_id: "76103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Mary Morrison"
+      person_id: "76131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Natalie Davis"
+      person_id: "83802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Natalie Hess"
+      person_id: "83818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Elderly Lady"
+      performer: "Nellie Malcolm"
+      person_id: "84313"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donald Gage"
+      performer: "Owen Davis Jr."
+      person_id: "86401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gen. Sir Ronald Hinchcliffe"
+      performer: "Reginald Carrington"
+      person_id: "92027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Ripples Swan"
+      person_id: "93432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura Payne"
+      performer: "Valerie Ziegler"
+      person_id: "106639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Virginia Ann Kaye"
+      person_id: "107781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julius Rosenberg"
+      performer: "Walter Armin"
+      person_id: "108917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Stamper"
+      performer: "Walter Fitzgerald"
+      person_id: "109056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom"
+      performer: "Willard Dashiell"
+      person_id: "110086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Geoffrey Filmer"
+      performer: "William J Tannen"
+      person_id: "110940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Zolya Talma"
+      person_id: "112632"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Paul Smythe"
+      person_id: "88000"
+  producers:
+    - role: "producer"
+      name: "Arch Selwyn"
+      person_id: "6442"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Evensong (play)"
+  url: "https://en.wikipedia.org/wiki/Evensong_%28play%29"
+  pageid: 63202453
+  match_score: 11
+  summary: "Evensong is a 1932 British play by the writers Beverley Nichols and Edward Knoblock. It is based on the novel of the same name by Nichols, based on the life of opera singer Nellie Melba.\nIt ran for 213 performances at London's Queen's Theatre between 30 June and 31 December 1932. The cast included Edith Evans, Henry Wilcoxon and Wilfrid Lawson. Ernest Irving worked as the film's musical director. The following year it transferred to the Selwyn Theatre on Broadway for a run of 15 performances.\nAlong with the original novel, the play provided inspiration for the 1934 film version directed by Victor Saville and starring Evelyn Laye."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Evensong
 
 *Original play · opened 31 January 1933 at the Selwyn Theatre, New York*
+
+## Summary
+
+Evensong is a 1932 British play by the writers Beverley Nichols and Edward Knoblock. It is based on the novel of the same name by Nichols, based on the life of opera singer Nellie Melba.
+It ran for 213 performances at London's Queen's Theatre between 30 June and 31 December 1932. The cast included Edith Evans, Henry Wilcoxon and Wilfrid Lawson. Ernest Irving worked as the film's musical director. The following year it transferred to the Selwyn Theatre on Broadway for a run of 15 performances.
+Along with the original novel, the play provided inspiration for the 1934 film version directed by Victor Saville and starring Evelyn Laye.
 
 ## Run
 
@@ -34,8 +441,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 15 |
-| Theatre | Selwyn Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Selwyn Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +466,20 @@ sources:
 | Dr. Campbell | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Duchess of Rockstone | Marjorie Chard |
 | Gen. Sir Ronald Hinchcliffe | Reginald Carrington |
-| Guest | Alice Griswold, Doris Crandall, Florence Heller, Harry Warwick, Helen Judge, Jean Howard, Joan Hamilton, Margot Stevenson, Mary Melhado, Mary Morrison, Natalie Davis, Natalie Hess, Ripples Swan, Virginia Ann Kaye |
+| Guest | Virginia Ann Kaye |
+| Guest | Doris Crandall |
+| Guest | Alice Griswold |
+| Guest | Florence Heller |
+| Guest | Harry Warwick |
+| Guest | Helen Judge |
+| Guest | Jean Howard |
+| Guest | Joan Hamilton |
+| Guest | Margot Stevenson |
+| Guest | Mary Melhado |
+| Guest | Mary Morrison |
+| Guest | Natalie Davis |
+| Guest | Natalie Hess |
+| Guest | Ripples Swan |
 | Irela | Edith Evans |
 | John | Holland Bennett |
 | Julius Rosenberg | Walter Armin |
@@ -71,9 +497,19 @@ sources:
 | Sir Geoffrey Filmer | William J Tannen |
 | Tom | Willard Dashiell |
 | Tremlowe | Beatrix Fielden Kaye |
-| Unnamed role | Leopoldo Gutierrez, Luis Bruno, Zolya Talma |
+| Unnamed role | Zolya Talma |
+| Unnamed role | Leopoldo Gutierrez |
+| Unnamed role | Luis Bruno |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -81,11 +517,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Paul Smythe |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Arch Selwyn |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -93,19 +541,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Beverley Nichols |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Evensong (play)](https://en.wikipedia.org/wiki/Evensong_%28play%29) (CC BY-SA).

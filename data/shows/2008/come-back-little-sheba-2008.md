@@ -1,30 +1,326 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11388"
 title: "Come Back, Little Sheba"
 slug: "come-back-little-sheba-2008"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2008-01-24"
-closing_date: "2008-03-16"
-preview_date: null
-performances: 58
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Biltmore Theatre"
-  city: "New York"
-  id: "5199"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2008-01-24"
+  closing: "2008-03-16"
+counts:
+  previews: null
+  performances: 58
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Biltmore Theatre"
+      city: "New York"
+      start: "2008-01-24"
+      end: "2008-03-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Coffman"
+      performer: "Brenda Wehle"
+      person_id: "12730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Turk"
+      performer: "Brian J Smith"
+      person_id: "12880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lola"
+      performer: "Caroline Stefanie Clay"
+      person_id: "14966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bruce"
+      performer: "Chad Hoeppner"
+      person_id: "15767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messenger"
+      performer: "Daniel Damon Joyce"
+      person_id: "20893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Coffman"
+      performer: "Darrie Lawrence"
+      person_id: "21336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elmo Huston"
+      performer: "Joseph Adams"
+      person_id: "59378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed Anderson"
+      performer: "Keith Randolph Smith"
+      person_id: "63014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doc"
+      performer: "Kevin Anderson"
+      person_id: "63581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Postman"
+      performer: "Lyle Kanouse"
+      person_id: "70340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milkman"
+      performer: "Matthew J Williamson"
+      person_id: "76715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Postman"
+      performer: "Phillip Clark"
+      person_id: "89904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lola"
+      performer: "S Epatha Merkerson"
+      person_id: "97603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie"
+      performer: "Zoe Kazan"
+      person_id: "112619"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (original music)"
+      name: "Peter Golub"
+      person_id: "89178"
+    - department: "direction"
+      role: "mtc director of marketing"
+      name: "Debra A Waxman"
+      person_id: "22722"
+    - department: "direction"
+      role: "fight director"
+      name: "J David Brimmer"
+      person_id: "49359"
+    - department: "direction"
+      role: "mtc director of development"
+      name: "Jill Turner Lloyd"
+      person_id: "55412"
+    - department: "direction"
+      role: "assistant director"
+      name: "Jose Zayas"
+      person_id: "59338"
+    - department: "direction"
+      role: "mtc associate artistic director/production"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - department: "direction"
+      role: "director"
+      name: "Michael Pressman"
+      person_id: "79077"
+    - department: "direction"
+      role: "mtc director of casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Ashley Hanson"
+      person_id: "7479"
+    - department: "design"
+      role: "scenic designer"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Josh Epstein"
+      person_id: "60299"
+    - department: "design"
+      role: "sound designer"
+      name: "Obadiah Eaves"
+      person_id: "85640"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Patrick Tennant"
+      person_id: "87262"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Suzanne Chesney"
+      person_id: "102317"
+  producers: []
+  crew:
+    - role: "stage manager"
+      name: "Bryce McDonald"
+      person_id: "13334"
+    - role: "production stage manager"
+      name: "James FitzSimmons"
+      person_id: "51515"
+    - role: "production manager"
+      name: "Kurt Gardner"
+      person_id: "64216"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2008-01-06"
+  last_week: "2008-03-16"
+  weeks: 11
+  total_gross: 2052427
+  total_attendance: 37416
+  total_performances: 58
+  average_ticket: 54.85
+  average_capacity_pct: 67.3
+  best_week: "2008-03-16"
+  best_week_gross: 244702
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2008-01-06"
+      gross: 87185
+      attendance: 1771
+      capacity_pct: 54.49
+      performances: 0
+    - week: "2008-01-13"
+      gross: 152027
+      attendance: 3083
+      capacity_pct: 59.29
+      performances: 0
+    - week: "2008-01-20"
+      gross: 150571
+      attendance: 3007
+      capacity_pct: 57.83
+      performances: 0
+    - week: "2008-01-27"
+      gross: 149607
+      attendance: 2807
+      capacity_pct: 53.98
+      performances: 2
+    - week: "2008-02-03"
+      gross: 205016
+      attendance: 3669
+      capacity_pct: 70.56
+      performances: 8
+    - week: "2008-02-10"
+      gross: 208047
+      attendance: 3644
+      capacity_pct: 70.08
+      performances: 8
+    - week: "2008-02-17"
+      gross: 218598
+      attendance: 3762
+      capacity_pct: 72.35
+      performances: 8
+    - week: "2008-02-24"
+      gross: 209450
+      attendance: 3681
+      capacity_pct: 70.79
+      performances: 8
+    - week: "2008-03-02"
+      gross: 222041
+      attendance: 3900
+      capacity_pct: 75.0
+      performances: 8
+    - week: "2008-03-09"
+      gross: 205183
+      attendance: 3662
+      capacity_pct: 70.42
+      performances: 8
+    - week: "2008-03-16"
+      gross: 244702
+      attendance: 4430
+      capacity_pct: 85.19
+      performances: 8
+wikipedia:
+  title: "Come Back, Little Sheba (play)"
+  url: "https://en.wikipedia.org/wiki/Come_Back%2C_Little_Sheba_%28play%29"
+  pageid: 444143
+  match_score: 8
+  summary: "Come Back, Little Sheba is a 1950 play by the American dramatist William Inge. Inge wrote the play while he was a teacher at Washington University in St. Louis."
+  plot: "Set in the Midwestern house of Lola and Doc Delaney, the plot centers on how their life is disrupted by the presence of a boarder, Marie, a college art student who has a keen interest in the young men around her.\nMiddle-aged Lola engages in mild flirtations with the milkman and the mailman. She sees in Marie a younger version of herself and encourages her pursuit of her hometown boyfriend, the wealthy Bruce, but also her classmate, the athletic Turk.\nDoc, a chiropractor, abandoned a different career in medicine when he married a pregnant Lola, who subsequently lost the baby.\nA recovering alcoholic, Doc maintains a precarious sobriety. To him, Marie represents youth and opportunities long gone; seeing her with Turk brings out resentments against Lola for ruining his life. Ultimately these feelings cause him to fall off the wagon, and act violently toward Lola. Frightened, she calls Doc's Alcoholics Anonymous sponsor, who comes to collect Doc and take him to a state asylum where he can be sobered up.  When he comes back four days later, Marie has married Bruce and left, and he and Lola reconcile.\nThe title refers to Lola's missing dog, who disappeared before the play's opening and remains gone throughout the story. Lola hopes for the puppy's return throughout the play by calling \"Come back, little Sheba\" daily from the front door, but eventually faces reality and gives up on Sheba's return."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Come Back, Little Sheba
 
 *Revival play · opened 24 January 2008 at the Biltmore Theatre, New York*
+
+## Summary
+
+Come Back, Little Sheba is a 1950 play by the American dramatist William Inge. Inge wrote the play while he was a teacher at Washington University in St. Louis.
 
 ## Run
 
@@ -34,8 +330,14 @@ sources:
 | Previewed from | — |
 | Closed | 2008-03-16 |
 | Performances | 58 |
-| Theatre | Biltmore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Biltmore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,15 +347,22 @@ sources:
 | Doc | Kevin Anderson |
 | Ed Anderson | Keith Randolph Smith |
 | Elmo Huston | Joseph Adams |
-| Lola | Caroline Stefanie Clay, S Epatha Merkerson |
+| Lola | Caroline Stefanie Clay |
+| Lola | S Epatha Merkerson |
 | Marie | Zoe Kazan |
 | Messenger | Daniel Damon Joyce |
 | Milkman | Matthew J Williamson |
-| Mrs. Coffman | Brenda Wehle, Darrie Lawrence |
-| Postman | Lyle Kanouse, Phillip Clark |
+| Mrs. Coffman | Brenda Wehle |
+| Mrs. Coffman | Darrie Lawrence |
+| Postman | Lyle Kanouse |
+| Postman | Phillip Clark |
 | Turk | Brian J Smith |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -104,6 +413,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | James FitzSimmons |
 | stage manager | Bryce McDonald |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -111,17 +424,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 2008-01-06 |
+| Last report | 2008-03-16 |
+| Total gross | $2,052,427 |
+| Paid attendance | 37,416 |
+| Reported performances | 58 |
+| Average ticket | $54.85 |
+| Average capacity | 67.3% |
+| Best week | 2008-03-16 · $244,702 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Set in the Midwestern house of Lola and Doc Delaney, the plot centers on how their life is disrupted by the presence of a boarder, Marie, a college art student who has a keen interest in the young men around her.
+Middle-aged Lola engages in mild flirtations with the milkman and the mailman. She sees in Marie a younger version of herself and encourages her pursuit of her hometown boyfriend, the wealthy Bruce, but also her classmate, the athletic Turk.
+Doc, a chiropractor, abandoned a different career in medicine when he married a pregnant Lola, who subsequently lost the baby.
+A recovering alcoholic, Doc maintains a precarious sobriety. To him, Marie represents youth and opportunities long gone; seeing her with Turk brings out resentments against Lola for ruining his life. Ultimately these feelings cause him to fall off the wagon, and act violently toward Lola. Frightened, she calls Doc's Alcoholics Anonymous sponsor, who comes to collect Doc and take him to a state asylum where he can be sobered up.  When he comes back four days later, Marie has married Bruce and left, and he and Lola reconcile.
+The title refers to Lola's missing dog, who disappeared before the play's opening and remains gone throughout the story. Lola hopes for the puppy's return throughout the play by calling "Come back, little Sheba" daily from the front door, but eventually faces reality and gives up on Sheba's return.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Come Back, Little Sheba (play)](https://en.wikipedia.org/wiki/Come_Back%2C_Little_Sheba_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

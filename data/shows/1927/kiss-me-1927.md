@@ -1,25 +1,298 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320035"
 title: "Kiss Me!"
 slug: "kiss-me-1927"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1927-07-18"
-closing_date: "1927-08-13"
-preview_date: null
-performances: 28
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyric Theatre"
-  city: "New York"
-  id: "7358"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1927-07-18"
+  closing: "1927-08-13"
+counts:
+  previews: null
+  performances: 28
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyric Theatre (Broadway)"
+      city: "New York"
+      start: "1927-07-18"
+      end: "1927-08-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Alice Blain"
+      person_id: "3159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Betty Andrews"
+      person_id: "10457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eugene Moreaux"
+      performer: "Charles Lawrence"
+      person_id: "16627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Crystal Moray"
+      person_id: "20080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doris Durant Dodo"
+      performer: "Desiree Ellinger"
+      person_id: "23167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Dawn"
+      person_id: "24996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Dixon"
+      person_id: "25023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Dodd"
+      person_id: "25024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Clerk"
+      performer: "Eddie Russell"
+      person_id: "26811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elvira Trego"
+      person_id: "30494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Talazada"
+      performer: "Enid Romany"
+      person_id: "31041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Travers"
+      performer: "Frederick Santley"
+      person_id: "37038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gladys Englander"
+      person_id: "40768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Hazel Stanley"
+      person_id: "44814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helen Thompson"
+      person_id: "45641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Hussein Dschahangie Mirza"
+      performer: "Joseph Macauley"
+      person_id: "59802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denise"
+      performer: "Julianne Boyd"
+      person_id: "61126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mona Fay"
+      person_id: "81597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Myra Blaine"
+      person_id: "83113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nettie Bennis"
+      person_id: "84440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Olga Borowska"
+      person_id: "85725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Warren"
+      performer: "Ralph Whitehead"
+      person_id: "91224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rosalie Trego"
+      person_id: "95963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ursula Murray"
+      person_id: "106468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billings"
+      performer: "William Sellery"
+      person_id: "111477"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Alfred Newman"
+      person_id: "3020"
+    - department: "music"
+      role: "lyricist"
+      name: "Derick Wulff"
+      person_id: "23142"
+    - department: "music"
+      role: "composer"
+      name: "Winthrop Cortelyou"
+      person_id: "112052"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Edward Elsner"
+      person_id: "27846"
+    - department: "direction"
+      role: "choreographer"
+      name: "M Senia Gluck"
+      person_id: "70813"
+    - department: "design"
+      role: "scenic designer"
+      name: "August Vimnera Studios"
+      person_id: "7677"
+    - department: "design"
+      role: "costume designer"
+      name: "Robert Stevenson"
+      person_id: "94848"
+  producers:
+    - role: "producer"
+      name: "J J Levinson"
+      person_id: "49541"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Kiss Me!
@@ -34,8 +307,14 @@ sources:
 | Previewed from | — |
 | Closed | 1927-08-13 |
 | Performances | 28 |
-| Theatre | Lyric Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyric Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,14 +324,33 @@ sources:
 | Billings | William Sellery |
 | Denise | Julianne Boyd |
 | Doris Durant Dodo | Desiree Ellinger |
-| Ensemble | Alice Blain, Betty Andrews, Crystal Moray, Dorothy Dawn, Dorothy Dixon, Dorothy Dodd, Elvira Trego, Gladys Englander, Hazel Stanley, Helen Thompson, Mona Fay, Myra Blaine, Nettie Bennis, Olga Borowska, Rosalie Trego, Ursula Murray |
+| Ensemble | Betty Andrews |
+| Ensemble | Ursula Murray |
+| Ensemble | Crystal Moray |
+| Ensemble | Dorothy Dawn |
+| Ensemble | Dorothy Dixon |
+| Ensemble | Dorothy Dodd |
+| Ensemble | Elvira Trego |
+| Ensemble | Alice Blain |
+| Ensemble | Gladys Englander |
+| Ensemble | Hazel Stanley |
+| Ensemble | Helen Thompson |
+| Ensemble | Mona Fay |
+| Ensemble | Myra Blaine |
+| Ensemble | Nettie Bennis |
+| Ensemble | Olga Borowska |
+| Ensemble | Rosalie Trego |
 | Eugene Moreaux | Charles Lawrence |
 | Paul Travers | Frederick Santley |
 | Prince Hussein Dschahangie Mirza | Joseph Macauley |
 | Talazada | Enid Romany |
 | Tom Warren | Ralph Whitehead |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -82,18 +380,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | J J Levinson |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

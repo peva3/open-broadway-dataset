@@ -1,25 +1,248 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320451"
 title: "Come of Age"
 slug: "come-of-age-1934"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1934-01-12"
-closing_date: "1934-02-10"
-preview_date: null
-performances: 35
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Maxine Elliott's Theatre"
-  city: "New York"
-  id: "5622"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1934-01-12"
+  closing: "1934-02-10"
+counts:
+  previews: null
+  performances: 35
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Maxine Elliott's Theatre"
+      city: "New York"
+      start: "1934-01-12"
+      end: "1934-02-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Friend of the Woman"
+      performer: "Alice Swanson"
+      person_id: "3470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friend of the Woman"
+      performer: "Clara Palmer"
+      person_id: "18522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friend of the Woman"
+      performer: "Dorothy Johnson"
+      person_id: "25174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friend of the Woman"
+      performer: "Edna James"
+      person_id: "27462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shadow of Death"
+      performer: "Frederick G Lewis"
+      person_id: "36922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friend of the Woman"
+      performer: "Harold Webster"
+      person_id: "43472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "River Music"
+      performer: "Helen Wills"
+      person_id: "45700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friend of the Woman"
+      performer: "Jeremy Bowman"
+      person_id: "54714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man"
+      performer: "John W Austin"
+      person_id: "58745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friend of the Woman"
+      performer: "Judd Carrel"
+      person_id: "60643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman"
+      performer: "Judith Anderson"
+      person_id: "60668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friend of the Woman"
+      performer: "Katherine Tracy"
+      person_id: "62401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friend of the Woman"
+      performer: "Mabel Gore"
+      person_id: "70999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friend of the Woman"
+      performer: "Malcolm Soltan"
+      person_id: "71788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Entertainer"
+      performer: "Muriel Rahn"
+      person_id: "82979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer for the Boy"
+      performer: "Ralph Stuart"
+      person_id: "91199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Stephen Haggard"
+      person_id: "101287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friend of the Woman"
+      performer: "Virginia Volland"
+      person_id: "108058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friend of the Woman"
+      performer: "Wheeler Dryden"
+      person_id: "109782"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Clemence Dane"
+      person_id: "18957"
+    - department: "music"
+      role: "musical director"
+      name: "Macklin Morrow"
+      person_id: "71210"
+    - department: "music"
+      role: "composer"
+      name: "Richard Addinsell"
+      person_id: "92459"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Clemence Dane"
+      person_id: "18957"
+    - department: "design"
+      role: "scenic designer"
+      name: "James Reynolds"
+      person_id: "52087"
+  producers:
+    - role: "producer"
+      name: "Delos Chappell"
+      person_id: "22894"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Come of Age
@@ -34,8 +257,14 @@ sources:
 | Previewed from | — |
 | Closed | 1934-02-10 |
 | Performances | 35 |
-| Theatre | Maxine Elliott's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Maxine Elliott's Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,14 +272,29 @@ sources:
 | --- | --- |
 | An Entertainer | Muriel Rahn |
 | Boy | Stephen Haggard |
-| Friend of the Woman | Alice Swanson, Clara Palmer, Dorothy Johnson, Edna James, Harold Webster, Jeremy Bowman, Judd Carrel, Katherine Tracy, Mabel Gore, Malcolm Soltan, Virginia Volland, Wheeler Dryden |
+| Friend of the Woman | Virginia Volland |
+| Friend of the Woman | Wheeler Dryden |
+| Friend of the Woman | Clara Palmer |
+| Friend of the Woman | Dorothy Johnson |
+| Friend of the Woman | Edna James |
+| Friend of the Woman | Alice Swanson |
+| Friend of the Woman | Harold Webster |
+| Friend of the Woman | Jeremy Bowman |
+| Friend of the Woman | Judd Carrel |
+| Friend of the Woman | Katherine Tracy |
+| Friend of the Woman | Mabel Gore |
+| Friend of the Woman | Malcolm Soltan |
 | Man | John W Austin |
 | River Music | Helen Wills |
 | Shadow of Death | Frederick G Lewis |
 | Singer for the Boy | Ralph Stuart |
 | Woman | Judith Anderson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -78,24 +322,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Delos Chappell |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | pianist | Bert Shefter |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

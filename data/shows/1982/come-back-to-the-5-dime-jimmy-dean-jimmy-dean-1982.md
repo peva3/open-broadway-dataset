@@ -1,25 +1,198 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323766"
 title: "Come Back to the 5 & Dime Jimmy Dean, Jimmy Dean"
 slug: "come-back-to-the-5-dime-jimmy-dean-jimmy-dean-1982"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1982-02-18"
-closing_date: "1982-04-04"
-preview_date: null
-performances: 52
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1982-02-18"
+  closing: "1982-04-04"
+counts:
+  previews: null
+  performances: 52
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1982-02-18"
+      end: "1982-04-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Martha"
+      performer: "Ann Risley"
+      person_id: "5395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Ann"
+      performer: "Dianne Turley Travis"
+      person_id: "23430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sue Ellen"
+      performer: "Gena Ramsel"
+      person_id: "37887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Joey Alan Phipps"
+      person_id: "56641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joanne"
+      performer: "Karen Black"
+      person_id: "61758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stella May"
+      performer: "Kathy Bates"
+      person_id: "62707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Mark Patton"
+      person_id: "74758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edna Louise"
+      performer: "Marta Heflin"
+      person_id: "75025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarissa"
+      performer: "Ruth Miller"
+      person_id: "97324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mona"
+      performer: "Sandy Dennis"
+      person_id: "98536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juanita"
+      performer: "Sudie Bond"
+      person_id: "101898"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Robert Altman"
+      person_id: "93687"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Gropman"
+      person_id: "21800"
+    - department: "design"
+      role: "hair designer"
+      name: "Gerry Leddy"
+      person_id: "40115"
+    - department: "design"
+      role: "lighting designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "sound designer"
+      name: "Richard Fitzgerald"
+      person_id: "92720"
+    - department: "design"
+      role: "costume designer"
+      name: "Scott Bushell"
+      person_id: "98943"
+  producers:
+    - role: "producer"
+      name: "Jack Lawrence"
+      person_id: "50406"
+  crew:
+    - role: "production stage manager"
+      name: "John Brigleb"
+      person_id: "56967"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Come Back to the 5 & Dime Jimmy Dean, Jimmy Dean
@@ -34,8 +207,14 @@ sources:
 | Previewed from | — |
 | Closed | 1982-04-04 |
 | Performances | 52 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,14 +224,23 @@ sources:
 | Clarissa | Ruth Miller |
 | Edna Louise | Marta Heflin |
 | Joanne | Karen Black |
-| Joe | Joey Alan Phipps, Mark Patton |
+| Joe | Joey Alan Phipps |
+| Joe | Mark Patton |
 | Juanita | Sudie Bond |
 | Martha | Ann Risley |
 | Mona | Sandy Dennis |
 | Stella May | Kathy Bates |
 | Sue Ellen | Gena Ramsel |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,6 +277,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | John Brigleb |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,17 +290,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

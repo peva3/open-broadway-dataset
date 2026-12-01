@@ -1,30 +1,256 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311820"
 title: "Medea"
 slug: "medea-1982"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1982-05-02"
-closing_date: "1982-06-27"
-preview_date: null
-performances: 65
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1982-05-02"
+  closing: "1982-06-27"
+counts:
+  previews: null
+  performances: 65
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1982-05-02"
+      end: "1982-06-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Handmaiden"
+      performer: "Amy Lovell"
+      person_id: "4398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Barbara Lester"
+      person_id: "8291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Christopher Garvin"
+      person_id: "18076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tutor"
+      performer: "Don McHenry"
+      person_id: "24041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Handmaiden"
+      performer: "Emily King"
+      person_id: "30727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Woman of Corinth"
+      performer: "Giulia Pagano"
+      person_id: "40687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Woman of Corinth"
+      performer: "Harriet Nichols"
+      person_id: "43579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Jason Kimmell"
+      person_id: "53144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Judith Anderson"
+      person_id: "60668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jason's Slave"
+      performer: "Lucien Douglas"
+      person_id: "69795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jason"
+      performer: "Mitchell Ryan"
+      person_id: "81210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Creon"
+      performer: "Paul Sparer"
+      person_id: "88007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Woman of Corinth"
+      performer: "Pauline Flanagan"
+      person_id: "88248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aegeus"
+      performer: "Peter Brandon"
+      person_id: "89044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant to Jason"
+      performer: "Ralph Roberts"
+      person_id: "91164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant to Jason"
+      performer: "Wayne Carson"
+      person_id: "109591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Medea"
+      performer: "Zoe Caldwell"
+      person_id: "112614"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "David Amram"
+      person_id: "21492"
+    - department: "direction"
+      role: "director"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (by arrangement with)"
+      name: "Bunny Austin"
+      person_id: "13464"
+  crew:
+    - role: "production stage manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "stage manager"
+      name: "Stephen Nasuta"
+      person_id: "101355"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Medea (play)"
+  url: "https://en.wikipedia.org/wiki/Medea_%28play%29"
+  pageid: 494587
+  match_score: 8
+  summary: "Medea (Ancient Greek: Μήδεια, Mēdeia) is a tragedy based on a myth, written by the ancient Greek playwright Euripides. It was first performed in 431 BC as part of a trilogy, the other plays of which have not survived. Its plot centers on the actions of Medea, a former princess of the kingdom of Colchis and the wife of Jason. She finds her position in the world threatened as Jason leaves her for a princess of Corinth and takes vengeance on him by murdering his new wife, his new father-in-law, and her own two sons. She then escapes to Athens to start a new life. \nEuripides's play has been retold and reinterpreted for centuries. Playwrights across the world have explored it in a variety of ways, offering political, psychoanalytical, feminist, and many other original readings of Medea, Jason, and the core themes of the play.\nMedea, along with three other plays, earned Euripides third prize in the City Dionysia. Some believe that this indicates a poor reception, but \"the competition that year was extraordinarily keen\"; Sophocles, often winning first prize, came second. The play was initially rediscovered with Rome's Augustan drama, and then again in the 16th century. It has remained …"
+  plot: "Medea is centered on Medea's calculated desire for revenge against her unfaithful husband. Medea is of divine descent and has the gift of prophecy. She married Jason and used her magic powers and advice to help him find and retrieve the golden fleece. The play is set in Corinth some time after Jason's quest for the Golden Fleece, where he met Medea. The play begins with Medea in a blind rage towards Jason for arranging to marry Glauce, the daughter of king Creon. The nurse, overhearing Medea's grief, fears what she might do to herself or her children.\nCreon, in anticipation of Medea's wrath, arrives and reveals his plans to send her into exile. Crouching at Creon's feet, Medea begs him in the name of her children to allow her one day's delay. At this Creon is moved and grants to her one more day in Corinth. Medea's unexpected power of persuasion or even of fascination lies in her change of attitude: instead of preaching to Creon about the unpopularity of the sophoi she plays the role of a desperate mother, needing one day to prepare for exile. Medea is aware of the humiliating quality of this tactic, but she justifies it on the grounds of a gain and of her need to remain in Corinth: \"Do you think that I would ever have flattered that man unless I had some gain to make or some device to execute? I wouldn't have even spoken or touched him with my hands\". In the next scene Jason arrives to explain his rationale for his apparent betrayal. He explains that he could not pass up the opportunity to marry a royal princess, as Medea is only a barbarian woman, but hopes to someday join the two families and keep Medea as his mistress. Medea, and the chorus of Corinthian women, do not believe him. She reminds him that she left her own people for him (\"I rescued you [...] I betrayed both my father and my house [...] now where should I go?\"), and that she saved him and slew the dragon. Jason promises to support her after his new marriage (\"If you wish me to give you or the children extra money for your trip into exile, tell me; I'm ready to give it with a lavish hand\"), but Medea spurns him: \"Go on, play the bridegroom! Perhaps [...] you've made a match you'll one day have cause to lament.\"\nIn the following scene Medea encounters Aegeus, king of Athens. He reveals to her that despite his marriage he is still without children. He visited the oracle who merely told him that he was instructed \"not to unstop the wineskin's neck\". Medea relays her current situation to him and begs for Aegeus to let her stay in Athens  if she gives him drugs to end his infertility. Aegeus, unaware of Medea's plans for revenge, agrees. \nMedea then returns to plotting the murders of Glauce and Creon. She decides to poison some golden robes (a family heirloom and gift from the sun god Helios, her grandfather) and a coronet, in hopes that the bride will not be able to resist wearing them, and consequently be poisoned. Medea resolves to kill her own children as well, not because the children have done anything wrong, but because she feels it is the best way to hurt Jason. She calls for Jason once more and, in an elaborate ruse, apologizes to him for overreacting to his decision to marry Glauce. When Jason appears fully convinced that she regrets her actions, Medea begins to cry in mourning of the exile. She convinces Jason to allow their two sons to give gifts to Glauce in hopes that Creon will lift the exile against the children. Eventually Jason agrees.\n\nForgive what I said in anger! I will yield to the decree, and only beg one favor, that my children may stay. They shall take to the princess a costly robe and a golden crown, and pray for her protection.\n\nIn the next scene a messenger recounts Glauce and Creon's deaths. When the children arrived with the robes and coronet, Glauce gleefully put them on and went to find her father. The poison overtook her and she fell to the floor, dying horribly and painfully. Creon clutched her tightly as he tried to save her and, …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Medea
 
 *Revival play · opened 02 May 1982 at the Cort Theatre (Broadway), New York*
+
+## Summary
+
+Medea (Ancient Greek: Μήδεια, Mēdeia) is a tragedy based on a myth, written by the ancient Greek playwright Euripides. It was first performed in 431 BC as part of a trilogy, the other plays of which have not survived. Its plot centers on the actions of Medea, a former princess of the kingdom of Colchis and the wife of Jason. She finds her position in the world threatened as Jason leaves her for a princess of Corinth and takes vengeance on him by murdering his new wife, his new father-in-law, and her own two sons. She then escapes to Athens to start a new life. 
+Euripides's play has been retold and reinterpreted for centuries. Playwrights across the world have explored it in a variety of ways, offering political, psychoanalytical, feminist, and many other original readings of Medea, Jason, and the core themes of the play.
+Medea, along with three other plays, earned Euripides third prize in the City Dionysia. Some believe that this indicates a poor reception, but "the competition that year was extraordinarily keen"; Sophocles, often winning first prize, came second. The play was initially rediscovered with Rome's Augustan drama, and then again in the 16th century. It has remained …
 
 ## Run
 
@@ -34,28 +260,42 @@ sources:
 | Previewed from | — |
 | Closed | 1982-06-27 |
 | Performances | 65 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Aegeus | Peter Brandon |
-| Attendant to Jason | Ralph Roberts, Wayne Carson |
-| Child | Christopher Garvin, Jason Kimmell |
+| Attendant to Jason | Wayne Carson |
+| Attendant to Jason | Ralph Roberts |
+| Child | Christopher Garvin |
+| Child | Jason Kimmell |
 | Creon | Paul Sparer |
 | First Woman of Corinth | Pauline Flanagan |
-| Handmaiden | Amy Lovell, Emily King |
+| Handmaiden | Emily King |
+| Handmaiden | Amy Lovell |
 | Jason | Mitchell Ryan |
 | Jason's Slave | Lucien Douglas |
 | Medea | Zoe Caldwell |
-| Nurse | Barbara Lester, Judith Anderson |
+| Nurse | Judith Anderson |
+| Nurse | Barbara Lester |
 | Second Woman of Corinth | Harriet Nichols |
 | Third Woman of Corinth | Giulia Pagano |
 | Tutor | Don McHenry |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -96,6 +336,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Mitchell Erickson |
 | stage manager | Stephen Nasuta |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -103,17 +347,41 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Jack Buxbaum |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Medea is centered on Medea's calculated desire for revenge against her unfaithful husband. Medea is of divine descent and has the gift of prophecy. She married Jason and used her magic powers and advice to help him find and retrieve the golden fleece. The play is set in Corinth some time after Jason's quest for the Golden Fleece, where he met Medea. The play begins with Medea in a blind rage towards Jason for arranging to marry Glauce, the daughter of king Creon. The nurse, overhearing Medea's grief, fears what she might do to herself or her children.
+Creon, in anticipation of Medea's wrath, arrives and reveals his plans to send her into exile. Crouching at Creon's feet, Medea begs him in the name of her children to allow her one day's delay. At this Creon is moved and grants to her one more day in Corinth. Medea's unexpected power of persuasion or even of fascination lies in her change of attitude: instead of preaching to Creon about the unpopularity of the sophoi she plays the role of a desperate mother, needing one day to prepare for exile. Medea is aware of the humiliating quality of this tactic, but she justifies it on the grounds of a gain and of her need to remain in Corinth: "Do you think that I would ever have flattered that man unless I had some gain to make or some device to execute? I wouldn't have even spoken or touched him with my hands". In the next scene Jason arrives to explain his rationale for his apparent betrayal. He explains that he could not pass up the opportunity to marry a royal princess, as Medea is only a barbarian woman, but hopes to someday join the two families and keep Medea as his mistress. Medea, and the chorus of Corinthian women, do not believe him. She reminds him that she left her own people for him ("I rescued you [...] I betrayed both my father and my house [...] now where should I go?"), and that she saved him and slew the dragon. Jason promises to support her after his new marriage ("If you wish me to give you or the children extra money for your trip into exile, tell me; I'm ready to give it with a lavish hand"), but Medea spurns him: "Go on, play the bridegroom! Perhaps [...] you've made a match you'll one day have cause to lament."
+In the following scene Medea encounters Aegeus, king of Athens. He reveals to her that despite his marriage he is still without children. He visited the oracle who merely told him that he was instructed "not to unstop the wineskin's neck". Medea relays her current situation to him and begs for Aegeus to let her stay in Athens  if she gives him drugs to end his infertility. Aegeus, unaware of Medea's plans for revenge, agrees. 
+Medea then returns to plotting the murders of Glauce and Creon. She decides to poison some golden robes (a family heirloom and gift from the sun god Helios, her grandfather) and a coronet, in hopes that the bride will not be able to resist wearing them, and consequently be poisoned. Medea resolves to kill her own children as well, not because the children have done anything wrong, but because she feels it is the best way to hurt Jason. She calls for Jason once more and, in an elaborate ruse, apologizes to him for overreacting to his decision to marry Glauce. When Jason appears fully convinced that she regrets her actions, Medea begins to cry in mourning of the exile. She convinces Jason to allow their two sons to give gifts to Glauce in hopes that Creon will lift the exile against the children. Eventually Jason agrees.
+
+Forgive what I said in anger! I will yield to the decree, and only beg one favor, that my children may stay. They shall take to the princess a costly robe and a golden crown, and pray for her protection.
+
+In the next scene a messenger recounts Glauce and Creon's deaths. When the children arrived with the robes and coronet, Glauce gleefully put them on and went to find her father. The poison overtook her and she fell to the floor, dying horribly and painfully. Creon clutched her tightly as he tried to save her and, …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Medea (play)](https://en.wikipedia.org/wiki/Medea_%28play%29) (CC BY-SA).

@@ -1,31 +1,429 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7092"
 title: "Shangri-La"
 slug: "shangri-la-1956"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1956-06-13"
-closing_date: "1956-06-30"
-preview_date: null
-performances: 21
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Winter Garden Theatre"
-  city: "London"
-  id: "5090"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1956-06-13"
+  closing: "1956-06-30"
+counts:
+  previews: null
+  performances: 21
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Winter Garden Theatre"
+        city: "London"
+        start: "1956-06-13"
+        end: "1956-06-30"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Miss Brinklow"
+      performer: "Alice Ghostley"
+      person_id: "3278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "High Lama"
+      performer: "Berry Kroeger"
+      person_id: "9810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Bob McClure"
+      person_id: "12090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arana"
+      performer: "Carol Lawrence"
+      person_id: "14759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "David McDaniel"
+      person_id: "22050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hugh Conway"
+      performer: "Dennis King"
+      person_id: "23046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Doris Wright"
+      person_id: "24773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dorothy Hill"
+      person_id: "25143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rimshi"
+      performer: "Ed Kenney"
+      person_id: "26585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ed Stroll"
+      person_id: "26639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Eddie Heim"
+      person_id: "26749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Edward Becker"
+      person_id: "27690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ti"
+      performer: "Edward Kim Ying"
+      person_id: "28041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Edward Stinnett"
+      person_id: "28315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Eileen Moran"
+      person_id: "28781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Elizabeth Burgess"
+      person_id: "29511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ellen Matthews"
+      person_id: "29972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "George Lenz"
+      person_id: "39027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Greb Lober"
+      person_id: "41866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Henderson"
+      performer: "Harold Lang"
+      person_id: "43345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Illona Murai"
+      person_id: "48144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Mallinson"
+      performer: "Jack Cassidy"
+      person_id: "50132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jack Rains"
+      person_id: "50583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jay Bacon"
+      person_id: "53238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joan Cherof"
+      person_id: "55860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rita Henderson"
+      performer: "Joan Holloway"
+      person_id: "55930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chao-Li"
+      performer: "Kaie Deei"
+      person_id: "61694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Little One"
+      performer: "Leland Mayforth"
+      person_id: "65888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Maggie Worth"
+      person_id: "71660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chang"
+      performer: "Martyn Green"
+      person_id: "75436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Marvin Zeller"
+      person_id: "75498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mary Ann Niles"
+      person_id: "75546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Michael De Marco"
+      person_id: "78594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ralph Beaumont"
+      person_id: "90999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ray Dorian"
+      person_id: "91504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Rico Riedl"
+      person_id: "93391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Dancer Perrault"
+      performer: "Robert Cohan"
+      person_id: "93892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Sara Bettis"
+      person_id: "98605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lo-Tsen"
+      performer: "Shirley Yamaguchi"
+      person_id: "99972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Sylvia Fabry"
+      person_id: "102646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ted Wills"
+      person_id: "103311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Teresa Montes"
+      person_id: "103450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Walter Farrell"
+      person_id: "109047"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "dance music (ballet)"
+      name: "Genevieve Pitot"
+      person_id: "38123"
+    - department: "music"
+      role: "vocal/incidental music"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Albert Marre"
+      person_id: "2158"
+    - department: "design"
+      role: "scenic designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+  producers: []
+  crew:
+    - role: "production manager"
+      name: "Robert Linden"
+      person_id: "94425"
+    - role: "stage manager"
+      name: "Ross Bowman"
+      person_id: "96385"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Shangri-La (musical)"
+  url: "https://en.wikipedia.org/wiki/Shangri-La_%28musical%29"
+  pageid: 8923283
+  match_score: 8
+  summary: "Shangri-La is a musical with a book and lyrics by James Hilton, Jerome Lawrence, and Robert E. Lee and music by Harry Warren."
+  plot: "Based on Hilton's classic 1933 novel Lost Horizon, it focuses on Hugh Conway, a veteran member of the British diplomatic service, who stumbles across a utopian lamasery high in the Himalayas in Tibet after surviving a plane crash in the mountainous terrain. When the dying High Lama asks him to take charge after his death, Conway must decide between embracing the inner peace, love, and sense of purpose he has discovered in this mysterious world or attempt to return to civilization as he knows it."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Shangri-La
 
 *Original musical · opened 13 June 1956 at the Winter Garden Theatre, London*
+
+## Summary
+
+Shangri-La is a musical with a book and lyrics by James Hilton, Jerome Lawrence, and Robert E. Lee and music by Harry Warren.
 
 ## Run
 
@@ -35,8 +433,18 @@ sources:
 | Previewed from | — |
 | Closed | 1956-06-30 |
 | Performances | 21 |
-| Theatre | Winter Garden Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Winter Garden Theatre | London | 1956-06-13 | 1956-06-30 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -46,7 +454,18 @@ sources:
 | Chang | Martyn Green |
 | Chao-Li | Kaie Deei |
 | Charles Mallinson | Jack Cassidy |
-| Dancer | Doris Wright, Dorothy Hill, Eddie Heim, Edward Stinnett, Ellen Matthews, Greb Lober, Illona Murai, Mary Ann Niles, Michael De Marco, Ralph Beaumont, Ray Dorian, Rico Riedl |
+| Dancer | Doris Wright |
+| Dancer | Dorothy Hill |
+| Dancer | Eddie Heim |
+| Dancer | Edward Stinnett |
+| Dancer | Ellen Matthews |
+| Dancer | Greb Lober |
+| Dancer | Illona Murai |
+| Dancer | Mary Ann Niles |
+| Dancer | Michael De Marco |
+| Dancer | Ralph Beaumont |
+| Dancer | Ray Dorian |
+| Dancer | Rico Riedl |
 | High Lama | Berry Kroeger |
 | Hugh Conway | Dennis King |
 | Lo-Tsen | Shirley Yamaguchi |
@@ -54,12 +473,32 @@ sources:
 | Rimshi | Ed Kenney |
 | Rita Henderson | Joan Holloway |
 | Robert Henderson | Harold Lang |
-| Singer | Bob McClure, David McDaniel, Ed Stroll, Edward Becker, Eileen Moran, Elizabeth Burgess, George Lenz, Jack Rains, Jay Bacon, Joan Cherof, Maggie Worth, Marvin Zeller, Sara Bettis, Sylvia Fabry, Ted Wills, Teresa Montes, Walter Farrell |
+| Singer | Sylvia Fabry |
+| Singer | Ted Wills |
+| Singer | Teresa Montes |
+| Singer | Walter Farrell |
+| Singer | Bob McClure |
+| Singer | David McDaniel |
+| Singer | Ed Stroll |
+| Singer | Edward Becker |
+| Singer | Eileen Moran |
+| Singer | Elizabeth Burgess |
+| Singer | George Lenz |
+| Singer | Jack Rains |
+| Singer | Jay Bacon |
+| Singer | Joan Cherof |
+| Singer | Maggie Worth |
+| Singer | Marvin Zeller |
+| Singer | Sara Bettis |
 | The Dancer Perrault | Robert Cohan |
 | The Little One | Leland Mayforth |
 | Ti | Edward Kim Ying |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -93,6 +532,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production manager | Robert Linden |
 | stage manager | Ross Bowman |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -103,18 +546,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | music arrangements | Philip J Lang |
 | source material (based on novel) | James Hilton |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Based on Hilton's classic 1933 novel Lost Horizon, it focuses on Hugh Conway, a veteran member of the British diplomatic service, who stumbles across a utopian lamasery high in the Himalayas in Tibet after surviving a plane crash in the mountainous terrain. When the dying High Lama asks him to take charge after his death, Conway must decide between embracing the inner peace, love, and sense of purpose he has discovered in this mysterious world or attempt to return to civilization as he knows it.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is in London, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Shangri-La (musical)](https://en.wikipedia.org/wiki/Shangri-La_%28musical%29) (CC BY-SA).

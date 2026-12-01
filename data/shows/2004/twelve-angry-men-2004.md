@@ -1,25 +1,436 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11465"
 title: "Twelve Angry Men"
 slug: "twelve-angry-men-2004"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2004-10-28"
-closing_date: "2005-05-15"
-preview_date: null
-performances: 228
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "American Airlines Theatre"
-  city: "New York"
-  id: "5013"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2004-10-28"
+  closing: "2005-05-15"
+counts:
+  previews: null
+  performances: 228
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "American Airlines Theatre"
+      city: "New York"
+      start: "2004-10-28"
+      end: "2005-05-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Juror #12"
+      performer: "Adam Trese"
+      person_id: "834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juror #8"
+      performer: "Boyd Gaines"
+      person_id: "12539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juror #5"
+      performer: "Guy Paul"
+      person_id: "42363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juror #4"
+      performer: "James Rebhorn"
+      person_id: "52076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juror #7"
+      performer: "John Pankow"
+      person_id: "58297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juror #1"
+      performer: "Karl Kenzler"
+      person_id: "61902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juror #2"
+      performer: "Kevin Geer"
+      person_id: "63639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juror #11"
+      performer: "Larry Bryggman"
+      person_id: "64657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juror #1"
+      performer: "Mark Blum"
+      person_id: "74587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "Matte Osian"
+      person_id: "76649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juror #5"
+      performer: "Michael Mastro"
+      person_id: "78943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juror #10"
+      performer: "Peter Friedman"
+      person_id: "89159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juror #3"
+      performer: "Philip Bosco"
+      person_id: "89670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juror #6"
+      performer: "Robert Clohessy"
+      person_id: "93889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice of the Judge"
+      performer: "Robert Prosky"
+      person_id: "94683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juror #3"
+      performer: "Terry Layman"
+      person_id: "103566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juror #9"
+      performer: "Tom Aldredge"
+      person_id: "105275"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "assistant director"
+      name: "Gwynn MacDonald"
+      person_id: "42475"
+    - department: "direction"
+      role: "roundabout associate artistic director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "design"
+      role: "scenic designer"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "sound designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Dale Knoth"
+      person_id: "20528"
+    - department: "design"
+      role: "poster designer"
+      name: "Frank Verlizzo"
+      person_id: "36044"
+    - department: "design"
+      role: "costume designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Mike Farfalla"
+      person_id: "79592"
+    - department: "design"
+      role: "lighting designer"
+      name: "Paul Palazzo"
+      person_id: "87894"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Warren Karp"
+      person_id: "109519"
+  producers:
+    - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "house manager"
+      name: "LaConya Robinson"
+      person_id: "64466"
+    - role: "stage manager"
+      name: "Leslie C Lyter"
+      person_id: "66664"
+    - role: "production stage manager"
+      name: "Roy Harris"
+      person_id: "96547"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2004-10-03"
+  last_week: "2005-05-15"
+  weeks: 33
+  total_gross: 9325569
+  total_attendance: 164852
+  total_performances: 228
+  average_ticket: 56.57
+  average_capacity_pct: 85.6
+  best_week: "2005-01-02"
+  best_week_gross: 408193
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2004-10-03"
+      gross: 143510
+      attendance: 2883
+      capacity_pct: 77.92
+      performances: 0
+    - week: "2004-10-10"
+      gross: 250663
+      attendance: 4763
+      capacity_pct: 80.46
+      performances: 0
+    - week: "2004-10-17"
+      gross: 294412
+      attendance: 5236
+      capacity_pct: 88.45
+      performances: 0
+    - week: "2004-10-24"
+      gross: 267980
+      attendance: 5028
+      capacity_pct: 84.93
+      performances: 0
+    - week: "2004-10-31"
+      gross: 272875
+      attendance: 4774
+      capacity_pct: 80.64
+      performances: 5
+    - week: "2004-11-07"
+      gross: 306259
+      attendance: 5358
+      capacity_pct: 90.51
+      performances: 8
+    - week: "2004-11-14"
+      gross: 327704
+      attendance: 5777
+      capacity_pct: 97.58
+      performances: 8
+    - week: "2004-11-21"
+      gross: 323824
+      attendance: 5549
+      capacity_pct: 93.73
+      performances: 8
+    - week: "2004-11-28"
+      gross: 341078
+      attendance: 5546
+      capacity_pct: 93.68
+      performances: 8
+    - week: "2004-12-05"
+      gross: 322110
+      attendance: 5608
+      capacity_pct: 94.73
+      performances: 8
+    - week: "2004-12-12"
+      gross: 324473
+      attendance: 5570
+      capacity_pct: 94.09
+      performances: 8
+    - week: "2004-12-19"
+      gross: 331217
+      attendance: 5475
+      capacity_pct: 92.48
+      performances: 8
+    - week: "2004-12-26"
+      gross: 323977
+      attendance: 4819
+      capacity_pct: 93.03
+      performances: 7
+    - week: "2005-01-02"
+      gross: 408193
+      attendance: 5772
+      capacity_pct: 97.5
+      performances: 8
+    - week: "2005-01-09"
+      gross: 352429
+      attendance: 5479
+      capacity_pct: 92.55
+      performances: 8
+    - week: "2005-01-16"
+      gross: 345446
+      attendance: 5527
+      capacity_pct: 93.36
+      performances: 8
+    - week: "2005-01-23"
+      gross: 291097
+      attendance: 5024
+      capacity_pct: 84.86
+      performances: 8
+    - week: "2005-01-30"
+      gross: 289960
+      attendance: 5163
+      capacity_pct: 87.21
+      performances: 8
+    - week: "2005-02-06"
+      gross: 273914
+      attendance: 4982
+      capacity_pct: 84.16
+      performances: 8
+    - week: "2005-02-13"
+      gross: 266251
+      attendance: 4860
+      capacity_pct: 82.09
+      performances: 8
+    - week: "2005-02-20"
+      gross: 295780
+      attendance: 5108
+      capacity_pct: 86.28
+      performances: 8
+    - week: "2005-02-27"
+      gross: 309786
+      attendance: 5548
+      capacity_pct: 93.72
+      performances: 8
+    - week: "2005-03-06"
+      gross: 248837
+      attendance: 4597
+      capacity_pct: 77.65
+      performances: 8
+    - week: "2005-03-13"
+      gross: 253685
+      attendance: 4761
+      capacity_pct: 80.42
+      performances: 8
+    - week: "2005-03-20"
+      gross: 275929
+      attendance: 5213
+      capacity_pct: 88.06
+      performances: 8
+    - week: "2005-03-27"
+      gross: 293279
+      attendance: 5237
+      capacity_pct: 88.46
+      performances: 8
+    - week: "2005-04-03"
+      gross: 259401
+      attendance: 4929
+      capacity_pct: 83.26
+      performances: 8
+    - week: "2005-04-10"
+      gross: 211094
+      attendance: 4067
+      capacity_pct: 68.7
+      performances: 8
+    - week: "2005-04-17"
+      gross: 200907
+      attendance: 4120
+      capacity_pct: 69.59
+      performances: 8
+    - week: "2005-04-24"
+      gross: 185409
+      attendance: 3648
+      capacity_pct: 61.62
+      performances: 8
+    - week: "2005-05-01"
+      gross: 238289
+      attendance: 4761
+      capacity_pct: 80.42
+      performances: 8
+    - week: "2005-05-08"
+      gross: 224293
+      attendance: 4390
+      capacity_pct: 74.16
+      performances: 8
+    - week: "2005-05-15"
+      gross: 271508
+      attendance: 5280
+      capacity_pct: 89.19
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Twelve Angry Men
@@ -34,29 +445,46 @@ sources:
 | Previewed from | — |
 | Closed | 2005-05-15 |
 | Performances | 228 |
-| Theatre | American Airlines Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | American Airlines Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Guard | Matte Osian |
-| Juror #1 | Karl Kenzler, Mark Blum |
+| Juror #1 | Karl Kenzler |
+| Juror #1 | Mark Blum |
 | Juror #10 | Peter Friedman |
 | Juror #11 | Larry Bryggman |
 | Juror #12 | Adam Trese |
 | Juror #2 | Kevin Geer |
-| Juror #3 | Philip Bosco, Terry Layman |
+| Juror #3 | Terry Layman |
+| Juror #3 | Philip Bosco |
 | Juror #4 | James Rebhorn |
-| Juror #5 | Guy Paul, Michael Mastro |
+| Juror #5 | Guy Paul |
+| Juror #5 | Michael Mastro |
 | Juror #6 | Robert Clohessy |
 | Juror #7 | John Pankow |
 | Juror #8 | Boyd Gaines |
 | Juror #9 | Tom Aldredge |
 | Voice of the Judge | Robert Prosky |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -100,6 +528,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Roy Harris |
 | stage manager | Leslie C Lyter |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -109,17 +541,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | roundabout technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 33 |
+| First report | 2004-10-03 |
+| Last report | 2005-05-15 |
+| Total gross | $9,325,569 |
+| Paid attendance | 164,852 |
+| Reported performances | 228 |
+| Average ticket | $56.57 |
+| Average capacity | 85.6% |
+| Best week | 2005-01-02 · $408,193 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

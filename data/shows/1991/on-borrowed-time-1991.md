@@ -1,30 +1,347 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324384"
 title: "On Borrowed Time"
 slug: "on-borrowed-time-1991"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1991-10-09"
-closing_date: "1992-01-05"
-preview_date: null
-performances: 101
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Circle in the Square"
-  city: "New York"
-  id: "5230"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1991-10-09"
+  closing: "1992-01-05"
+counts:
+  previews: null
+  performances: 101
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Circle in the Square (Broadway)"
+      city: "New York"
+      start: "1991-10-09"
+      end: "1992-01-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Betty"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcia Giles"
+      performer: "Alice Haining"
+      person_id: "3292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Pilbeam"
+      performer: "Allen Williams"
+      person_id: "3831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workman"
+      performer: "Arnie Mazer"
+      person_id: "6689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Demetria Riffle"
+      performer: "Bette Henritze"
+      person_id: "10418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julian Northrup"
+      performer: "Bill Severs"
+      person_id: "11270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Evans"
+      performer: "Conrad Bain"
+      person_id: "19492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pud"
+      performer: "Daniel Reifsnyder"
+      person_id: "21051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julian Northrup"
+      performer: "George C Scott"
+      person_id: "38473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Grimes"
+      performer: "George DiCenzo"
+      person_id: "38607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workman"
+      performer: "James Noah"
+      person_id: "51974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Tritt"
+      performer: "Jennie Ventriss"
+      person_id: "54488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Brink"
+      performer: "John LaGioia"
+      person_id: "57938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff"
+      performer: "Joseph Jamrog"
+      person_id: "59695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Tritt"
+      performer: "Katie Finneran"
+      person_id: "62755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy in Tree"
+      performer: "Matt White"
+      person_id: "76642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pud"
+      performer: "Matthew Porac"
+      person_id: "76756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Brink"
+      performer: "Nathan Lane"
+      person_id: "83930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nellie"
+      performer: "Teresa Wright"
+      person_id: "103458"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "George C Scott"
+      person_id: "38473"
+    - department: "design"
+      role: "costume designer"
+      name: "Holly Hynes"
+      person_id: "47151"
+    - department: "design"
+      role: "hair designer"
+      name: "Linda Rice"
+      person_id: "67813"
+    - department: "design"
+      role: "scenic designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "lighting designer"
+      name: "Mary Jo Dondlinger"
+      person_id: "75923"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "assistant stage manager"
+      name: "A Robert Scott"
+      person_id: "319"
+    - role: "production stage manager"
+      name: "Hare"
+      person_id: "112063"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1991-09-22"
+  last_week: "1992-01-05"
+  weeks: 16
+  total_gross: 1303639
+  total_attendance: 54810
+  total_performances: 101
+  average_ticket: 23.78
+  average_capacity_pct: 75.0
+  best_week: "1991-11-10"
+  best_week_gross: 100937
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1991-09-22"
+      gross: 43706
+      attendance: 2178
+      capacity_pct: 90.15
+      performances: 0
+    - week: "1991-09-29"
+      gross: 77336
+      attendance: 3829
+      capacity_pct: 79.24
+      performances: 0
+    - week: "1991-10-06"
+      gross: 82480
+      attendance: 4116
+      capacity_pct: 85.18
+      performances: 0
+    - week: "1991-10-13"
+      gross: 76036
+      attendance: 3101
+      capacity_pct: 73.34
+      performances: 6
+    - week: "1991-10-20"
+      gross: 94930
+      attendance: 3921
+      capacity_pct: 81.15
+      performances: 8
+    - week: "1991-10-27"
+      gross: 89769
+      attendance: 3620
+      capacity_pct: 74.92
+      performances: 8
+    - week: "1991-11-03"
+      gross: 78726
+      attendance: 3228
+      capacity_pct: 66.8
+      performances: 8
+    - week: "1991-11-10"
+      gross: 100937
+      attendance: 4339
+      capacity_pct: 89.8
+      performances: 8
+    - week: "1991-11-17"
+      gross: 88123
+      attendance: 3558
+      capacity_pct: 73.63
+      performances: 8
+    - week: "1991-11-24"
+      gross: 73025
+      attendance: 2995
+      capacity_pct: 61.98
+      performances: 8
+    - week: "1991-12-01"
+      gross: 80622
+      attendance: 2922
+      capacity_pct: 60.47
+      performances: 8
+    - week: "1991-12-08"
+      gross: 99397
+      attendance: 4013
+      capacity_pct: 83.05
+      performances: 8
+    - week: "1991-12-15"
+      gross: 78614
+      attendance: 3244
+      capacity_pct: 67.14
+      performances: 8
+    - week: "1991-12-22"
+      gross: 59286
+      attendance: 2533
+      capacity_pct: 52.42
+      performances: 8
+    - week: "1991-12-29"
+      gross: 90689
+      attendance: 3545
+      capacity_pct: 73.37
+      performances: 8
+    - week: "1992-01-05"
+      gross: 89963
+      attendance: 3668
+      capacity_pct: 86.75
+      performances: 7
+wikipedia:
+  title: "On Borrowed Time"
+  url: "https://en.wikipedia.org/wiki/On_Borrowed_Time"
+  pageid: 8308697
+  match_score: 7
+  summary: "On Borrowed Time is a 1939 drama film produced by Metro-Goldwyn-Mayer starring Lionel Barrymore, with Cedric Hardwicke, Beulah Bondi, Una Merkel, and Bobs Watson in support.  Produced by Sidney Franklin and\ndirected by Harold S. Bucquet, it is adapted from Paul Osborn's 1938 Broadway hit play. The play, based on a novel by Lawrence Edward Watkin, has been revived twice on Broadway since its original run."
+  plot: "Mr. Brink, the elegant and aloof personification of death, takes Pud Northrup's parents in an auto wreck. Pud's wheelchair-using Gramps gives generously to the minister who delivered the eulogy, and Pud tells Gramps that because he has done a good deed, he can make a wish. Boys are constantly stealing Gramps' apples. He and Pud chase the latest perpetrator away, and he wishes that anyone who climbs up the tree will have to stay there until he permits them to climb down. Later, Pud inadvertently tests the wish, letting go of a branch only when Gramps says he can.\nPud's blue-nosed busybody Aunt Demetria, known to Gramps and Pud as a \"pismire\" (\"the meanest ant there is\"), has designs on Pud and his inheritance. Her condoling drives the boy to tears and Gramps to a near-fatal heart attack. While Pud fetches a glass of water, Mr. Brink comes for Gramps, saying it is time to go \"where the woodbine twineth\", the words Gramps used to tell Pud about death. Gramps refuses, as Pud needs him. Mr. Brink vanishes when Miss Nellie calls. Pud returns and asks who the stranger was.\nMiss Nellie feels her age and worries about Gramps' influence on Pud. They quarrel, and Mr. Brink takes her peacefully, just before Gramps comes in to apologize. He is inconsolable until their housekeeper, Marcia, tells him Miss Nellie's last words: \"Always see that Julian has his pipe.\" Reinvigorated, Gramps sees a lawyer about picking a future guardian for Pud, only to learn that Demetria is going to court to adopt the boy now.\nWhen Mr. Brink returns for Gramps, the old man knows who it is and, to Pud's delight, tricks Mr. Brink into fetching an apple. While stuck in the tree, he cannot take Gramps—or anyone else. The only way anything can die is by touching the tree. When their beloved dog, Betty, does so, Gramps has a fence put up around the deadly tree.\nDemetria plots to have Gramps committed to a psychiatric hospital when he claims that Death, now invisible, is trapped in his apple tree. Only Pud and Gramps can hear him. Gramps proves his story by holding a gun on his friend, Dr. Evans, and Grimes the orderly, who has come to take him to the asylum. Gramps demands that the doctor kill a fly, but he can't. Gramps shoots Grimes, who wakes up in the hospital hungry instead of dead. Elsewhere in the hospital, three patients are \"on the brink, but they're holding their own.\"\nDr. Evans becomes a believer, but tries to convince Gramps to let Death down so suffering people can find release. Gramps refuses, so the doctor arranges for the sheriff to commit him. Pud is to be delivered to Demetria. Gramps, realizing that sooner or later he will have to give in, tries to say goodbye to a distraught Pud, who runs away.\nA bird flies into the tree and dies. With Marcia's help, and over Mr. Brink's protests, Gramps tricks Demetria and the Sheriff into believing they are scheduled to go with Mr. Brink. They beg Gramps to convince Mr. Brink otherwise, and Demetria vows never to bother Gramps or Pud again. Marcia and Gramps search for Pud to tell him the good news.\nMr. Brink sees Pud in the yard and dares him to look him in the eye. Pud climbs to the top of the fence and falls. His agonizing injuries would be fatal, if Death were there to take him. Holding Pud in his lap, Gramps asks Mr. Brink to come down from the tree and take them both. They find they can walk again, and walk together up a beautiful country lane. They hear Miss Nellie calling to them from beyond a brilliant light, and Betty runs, barking, to meet them.\nThe closing text reads: \"And so they lived happily for all eternity—which, as Gramps would say, is a right smart piece of time.\""
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # On Borrowed Time
 
 *Revival play · opened 09 October 1991 at the Circle in the Square (Broadway), New York*
+
+## Summary
+
+On Borrowed Time is a 1939 drama film produced by Metro-Goldwyn-Mayer starring Lionel Barrymore, with Cedric Hardwicke, Beulah Bondi, Una Merkel, and Bobs Watson in support.  Produced by Sidney Franklin and
+directed by Harold S. Bucquet, it is adapted from Paul Osborn's 1938 Broadway hit play. The play, based on a novel by Lawrence Edward Watkin, has been revived twice on Broadway since its original run.
 
 ## Run
 
@@ -34,8 +351,14 @@ sources:
 | Previewed from | — |
 | Closed | 1992-01-05 |
 | Performances | 101 |
-| Theatre | Circle in the Square (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Circle in the Square (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,18 +368,31 @@ sources:
 | Boy in Tree | Matt White |
 | Demetria Riffle | Bette Henritze |
 | Dr. Evans | Conrad Bain |
-| Julian Northrup | Bill Severs, George C Scott |
+| Julian Northrup | Bill Severs |
+| Julian Northrup | George C Scott |
 | Marcia Giles | Alice Haining |
-| Mr. Brink | John LaGioia, Nathan Lane |
+| Mr. Brink | John LaGioia |
+| Mr. Brink | Nathan Lane |
 | Mr. Grimes | George DiCenzo |
 | Mr. Pilbeam | Allen Williams |
-| Mrs. Tritt | Jennie Ventriss, Katie Finneran |
+| Mrs. Tritt | Jennie Ventriss |
+| Mrs. Tritt | Katie Finneran |
 | Nellie | Teresa Wright |
-| Pud | Daniel Reifsnyder, Matthew Porac |
+| Pud | Daniel Reifsnyder |
+| Pud | Matthew Porac |
 | Sheriff | Joseph Jamrog |
-| Workman | Arnie Mazer, James Noah |
+| Workman | James Noah |
+| Workman | Arnie Mazer |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -90,23 +426,65 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | A Robert Scott |
 | production stage manager | Hare |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Paul Osborn |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 16 |
+| First report | 1991-09-22 |
+| Last report | 1992-01-05 |
+| Total gross | $1,303,639 |
+| Paid attendance | 54,810 |
+| Reported performances | 101 |
+| Average ticket | $23.78 |
+| Average capacity | 75.0% |
+| Best week | 1991-11-10 · $100,937 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Mr. Brink, the elegant and aloof personification of death, takes Pud Northrup's parents in an auto wreck. Pud's wheelchair-using Gramps gives generously to the minister who delivered the eulogy, and Pud tells Gramps that because he has done a good deed, he can make a wish. Boys are constantly stealing Gramps' apples. He and Pud chase the latest perpetrator away, and he wishes that anyone who climbs up the tree will have to stay there until he permits them to climb down. Later, Pud inadvertently tests the wish, letting go of a branch only when Gramps says he can.
+Pud's blue-nosed busybody Aunt Demetria, known to Gramps and Pud as a "pismire" ("the meanest ant there is"), has designs on Pud and his inheritance. Her condoling drives the boy to tears and Gramps to a near-fatal heart attack. While Pud fetches a glass of water, Mr. Brink comes for Gramps, saying it is time to go "where the woodbine twineth", the words Gramps used to tell Pud about death. Gramps refuses, as Pud needs him. Mr. Brink vanishes when Miss Nellie calls. Pud returns and asks who the stranger was.
+Miss Nellie feels her age and worries about Gramps' influence on Pud. They quarrel, and Mr. Brink takes her peacefully, just before Gramps comes in to apologize. He is inconsolable until their housekeeper, Marcia, tells him Miss Nellie's last words: "Always see that Julian has his pipe." Reinvigorated, Gramps sees a lawyer about picking a future guardian for Pud, only to learn that Demetria is going to court to adopt the boy now.
+When Mr. Brink returns for Gramps, the old man knows who it is and, to Pud's delight, tricks Mr. Brink into fetching an apple. While stuck in the tree, he cannot take Gramps—or anyone else. The only way anything can die is by touching the tree. When their beloved dog, Betty, does so, Gramps has a fence put up around the deadly tree.
+Demetria plots to have Gramps committed to a psychiatric hospital when he claims that Death, now invisible, is trapped in his apple tree. Only Pud and Gramps can hear him. Gramps proves his story by holding a gun on his friend, Dr. Evans, and Grimes the orderly, who has come to take him to the asylum. Gramps demands that the doctor kill a fly, but he can't. Gramps shoots Grimes, who wakes up in the hospital hungry instead of dead. Elsewhere in the hospital, three patients are "on the brink, but they're holding their own."
+Dr. Evans becomes a believer, but tries to convince Gramps to let Death down so suffering people can find release. Gramps refuses, so the doctor arranges for the sheriff to commit him. Pud is to be delivered to Demetria. Gramps, realizing that sooner or later he will have to give in, tries to say goodbye to a distraught Pud, who runs away.
+A bird flies into the tree and dies. With Marcia's help, and over Mr. Brink's protests, Gramps tricks Demetria and the Sheriff into believing they are scheduled to go with Mr. Brink. They beg Gramps to convince Mr. Brink otherwise, and Demetria vows never to bother Gramps or Pud again. Marcia and Gramps search for Pud to tell him the good news.
+Mr. Brink sees Pud in the yard and dares him to look him in the eye. Pud climbs to the top of the fence and falls. His agonizing injuries would be fatal, if Death were there to take him. Holding Pud in his lap, Gramps asks Mr. Brink to come down from the tree and take them both. They find they can walk again, and walk together up a beautiful country lane. They hear Miss Nellie calling to them from beyond a brilliant light, and Betty runs, barking, to meet them.
+The closing text reads: "And so they lived happily for all eternity—which, as Gramps would say, is a right smart piece of time."
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [On Borrowed Time](https://en.wikipedia.org/wiki/On_Borrowed_Time) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

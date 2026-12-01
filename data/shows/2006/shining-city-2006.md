@@ -1,30 +1,291 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11424"
 title: "Shining City"
 slug: "shining-city-2006"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2006-05-09"
-closing_date: "2006-07-16"
-preview_date: null
-performances: 80
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Biltmore Theatre"
-  city: "New York"
-  id: "5199"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2006-05-09"
+  closing: "2006-07-16"
+counts:
+  previews: null
+  performances: 80
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Biltmore Theatre"
+      city: "New York"
+      start: "2006-05-09"
+      end: "2006-07-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ian"
+      performer: "Brian F O'Byrne"
+      person_id: "12850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ian"
+      performer: "Chris Genebach"
+      person_id: "17707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neasa"
+      performer: "Fiana Toibin"
+      person_id: "33740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neasa"
+      performer: "Martha Plimpton"
+      person_id: "75148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John"
+      performer: "Oliver Platt"
+      person_id: "85987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laurence"
+      performer: "Peter Scanavino"
+      person_id: "89419"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "mtc director of marketing"
+      name: "Debra A Waxman"
+      person_id: "22722"
+    - department: "direction"
+      role: "assistant director"
+      name: "Henry Wishcamper"
+      person_id: "46464"
+    - department: "direction"
+      role: "mtc director of development"
+      name: "Jill Turner Lloyd"
+      person_id: "55412"
+    - department: "direction"
+      role: "mtc director of artistic operations"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - department: "direction"
+      role: "mtc director of artistic production"
+      name: "Michael Bush"
+      person_id: "78508"
+    - department: "direction"
+      role: "mtc director of artistic development"
+      name: "Paige Evans"
+      person_id: "86564"
+    - department: "direction"
+      role: "director"
+      name: "Robert Falls"
+      person_id: "94085"
+    - department: "design"
+      role: "lighting designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Jenny Sawyers"
+      person_id: "54673"
+    - department: "design"
+      role: "costume designer"
+      name: "Kaye Voyce"
+      person_id: "62912"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Mark Huang"
+      person_id: "74668"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Michael J Spadaro"
+      person_id: "78801"
+    - department: "design"
+      role: "sound designer"
+      name: "Obadiah Eaves"
+      person_id: "85640"
+    - department: "design"
+      role: "scenic designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Wilson Chin"
+      person_id: "111878"
+  producers:
+    - role: "producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "producer (by special arrangement with)"
+      name: "Scott Rudin"
+      person_id: "99051"
+  crew:
+    - role: "production stage manager"
+      name: "Barclay Stiff"
+      person_id: "8440"
+    - role: "stage manager"
+      name: "Francesca Russell"
+      person_id: "34916"
+    - role: "mtc production manager"
+      name: "Ryan McMahon"
+      person_id: "97548"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2006-04-23"
+  last_week: "2006-07-16"
+  weeks: 13
+  total_gross: 3217082
+  total_attendance: 57529
+  total_performances: 80
+  average_ticket: 55.92
+  average_capacity_pct: 87.5
+  best_week: "2006-07-16"
+  best_week_gross: 301046
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2006-04-23"
+      gross: 130711
+      attendance: 2697
+      capacity_pct: 82.98
+      performances: 0
+    - week: "2006-04-30"
+      gross: 197716
+      attendance: 4072
+      capacity_pct: 78.31
+      performances: 0
+    - week: "2006-05-07"
+      gross: 179925
+      attendance: 3591
+      capacity_pct: 69.06
+      performances: 0
+    - week: "2006-05-14"
+      gross: 220565
+      attendance: 3855
+      capacity_pct: 74.13
+      performances: 8
+    - week: "2006-05-21"
+      gross: 247884
+      attendance: 4234
+      capacity_pct: 81.42
+      performances: 8
+    - week: "2006-05-28"
+      gross: 285231
+      attendance: 4837
+      capacity_pct: 93.02
+      performances: 8
+    - week: "2006-06-04"
+      gross: 265706
+      attendance: 4704
+      capacity_pct: 90.46
+      performances: 8
+    - week: "2006-06-11"
+      gross: 283815
+      attendance: 4973
+      capacity_pct: 95.63
+      performances: 8
+    - week: "2006-06-18"
+      gross: 287129
+      attendance: 5038
+      capacity_pct: 96.88
+      performances: 8
+    - week: "2006-06-25"
+      gross: 291454
+      attendance: 5078
+      capacity_pct: 97.65
+      performances: 8
+    - week: "2006-07-02"
+      gross: 274982
+      attendance: 4842
+      capacity_pct: 93.12
+      performances: 8
+    - week: "2006-07-09"
+      gross: 250918
+      attendance: 4603
+      capacity_pct: 88.52
+      performances: 8
+    - week: "2006-07-16"
+      gross: 301046
+      attendance: 5005
+      capacity_pct: 96.25
+      performances: 8
+wikipedia:
+  title: "Shining City"
+  url: "https://en.wikipedia.org/wiki/Shining_City"
+  pageid: 5167345
+  match_score: 4
+  summary: "Shining City is a play by Conor McPherson, set in Dublin, which was first performed in the West End in 2004."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Shining City
 
 *Original play · opened 09 May 2006 at the Biltmore Theatre, New York*
+
+## Summary
+
+Shining City is a play by Conor McPherson, set in Dublin, which was first performed in the West End in 2004.
 
 ## Run
 
@@ -34,19 +295,35 @@ sources:
 | Previewed from | — |
 | Closed | 2006-07-16 |
 | Performances | 80 |
-| Theatre | Biltmore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Biltmore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Ian | Brian F O'Byrne, Chris Genebach |
+| Ian | Brian F O'Byrne |
+| Ian | Chris Genebach |
 | John | Oliver Platt |
 | Laurence | Peter Scanavino |
-| Neasa | Fiana Toibin, Martha Plimpton |
+| Neasa | Fiana Toibin |
+| Neasa | Martha Plimpton |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -95,6 +372,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Barclay Stiff |
 | stage manager | Francesca Russell |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -104,17 +385,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 13 |
+| First report | 2006-04-23 |
+| Last report | 2006-07-16 |
+| Total gross | $3,217,082 |
+| Paid attendance | 57,529 |
+| Reported performances | 80 |
+| Average ticket | $55.92 |
+| Average capacity | 87.5% |
+| Best week | 2006-07-16 · $301,046 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Shining City](https://en.wikipedia.org/wiki/Shining_City) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,233 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2797"
 title: "The Rocky Horror Show"
 slug: "the-rocky-horror-show-1975"
+aliases:
+  - "The Rocky Horror Picture Show (film title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1975-03-10"
-closing_date: "1975-04-05"
-preview_date: null
-performances: 45
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1975-03-10"
+  closing: "1975-04-05"
+counts:
+  previews: null
+  performances: 45
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1975-03-10"
+      end: "1975-04-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Janet Weiss"
+      performer: "Abigale Haness"
+      person_id: "593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brad Majors"
+      performer: "Bill Miller"
+      person_id: "11213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Columbia"
+      performer: "Boni Enten"
+      person_id: "12377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "David Patrick Kelly"
+      person_id: "22122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Narrator"
+      performer: "Graham Jarvis"
+      person_id: "41777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magenta"
+      performer: "Jamie Donnelly"
+      person_id: "52341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rocky"
+      performer: "Kim Milford"
+      person_id: "63808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "Meat Loaf"
+      person_id: "77930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janet Weiss"
+      performer: "Pamela Palluzzi"
+      person_id: "86666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riff Raff"
+      performer: "Ritz O'Brien"
+      person_id: "93563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rocky"
+      performer: "Robert Rhys"
+      person_id: "94729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank 'N' Furter"
+      performer: "Tim Curry"
+      person_id: "104936"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "D'Vaughn Pershing"
+      person_id: "20300"
+    - department: "music"
+      role: "music arranger"
+      name: "Richard Hartley"
+      person_id: "92801"
+    - department: "direction"
+      role: "director"
+      name: "Jim Sharman"
+      person_id: "55556"
+    - department: "direction"
+      role: "assistant director"
+      name: "Nina Faso"
+      person_id: "84924"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "sound designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "scenic designer"
+      name: "Brian Thomson"
+      person_id: "12963"
+    - department: "design"
+      role: "costume designer"
+      name: "Sue Blane"
+      person_id: "101909"
+  producers:
+    - role: "associate producer"
+      name: "John Beug"
+      person_id: "56903"
+    - role: "producer"
+      name: "Lou Adler"
+      person_id: "68862"
+    - role: "producer (original producer)"
+      name: "Michael White"
+      person_id: "79289"
+  crew:
+    - role: "production stage manager"
+      name: "David H Banks"
+      person_id: "21805"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Rocky Horror Show"
+  url: "https://en.wikipedia.org/wiki/The_Rocky_Horror_Show"
+  pageid: 157320
+  match_score: 9
+  summary: "The Rocky Horror Show is a musical with music, lyrics and book by Richard O'Brien. A humorous tribute to various B movies associated with the science fiction and horror genres from the 1930s to the early 1960s, the musical tells the story of a newly engaged couple getting caught in a storm and coming to the home of a mad transvestite scientist, Dr. Frank-N-Furter, unveiling his new creation, Rocky, a sort of Frankenstein-style monster in the form of an artificially made, fully grown, physically perfect muscle man.\nThe show was produced and directed by Jim Sharman. The original London production of the musical was premiered at the Royal Court Theatre (Upstairs) on 19 June 1973 (after two previews on 16 and 18 June 1973). It later moved to several other locations in London and closed on 13 September 1980. The show ran for a total of 2,960 performances in London and won the 1973 Standard Theatre Award for Best Musical. Songs in the musical include \"Time Warp\" and \"Sweet Transvestite\" (co-written by O'Brien and Richard Hartley), while the costumes were designed by Sue Blane. Its 1974 debut in the United States in Los Angeles had a successful nine-month run, but its 1975 Broadway debut …"
+  plot: "The Usherette, sometimes referred to as \"Trixie\", who works in a derelict cinema, introduces tonight's \"film\" (\"Science Fiction/Double Feature\").\nAfter attending the wedding of his best friend Ralph Hapschatt to Betty Munroe, Brad Majors confesses his love to Betty's friend Janet Weiss and the two become engaged (\"Dammit Janet\"). The Narrator explains that Brad and Janet are leaving Denton to visit Dr. Everett Scott, their former science tutor, while driving into a rainstorm. During the trip, their car has a flat tire and they are forced to walk through the rain to an old castle seeking a telephone (\"Over at the Frankenstein Place\"). The Narrator explains that Brad and Janet are feeling \"apprehensive and uneasy\". As they arrive rain-soaked, Riff Raff, the hunchbacked handyman and live-in butler, greets them with his sister Magenta, the maid. Riff Raff, Magenta and Columbia (a groupie) mention a delivery boy, Eddie, who fell victim to unfortunate circumstances after he botched a delivery; they then perform a vigorous dance number (\"Time Warp\"). Brad and Janet, alarmed, try to leave, but are stopped when Dr. Frank-N-Furter, a pansexual, cross-dressing mad scientist, makes an entrance. He introduces himself as \"a sweet transvestite from Transsexual, Transylvania\" and invites Brad and Janet up to his laboratory (\"Sweet Transvestite\"). Brad and Janet are stripped to their underwear to dry off.\nIn the laboratory, Frank-N-Furter gives Brad and Janet lab coats to wear. Frank announces that he has discovered the secret to creating life. He unveils his creation, a blond muscle man, Rocky, whom he brings to life. As his bandages are removed, Rocky appears anxious (\"The Sword of Damocles\"). Frank admires Rocky's physique in a tribute to bodybuilders (\"Charles Atlas Song\"/\"I Can Make You a Man\"). A Coca-Cola freezer in the laboratory opens to reveal Frank and Columbia's former lover, Eddie, a biker covered in surgical scars, who has been rendered a brain-damaged zombie. Intent on rescuing Columbia, Eddie rides crazily out of the freezer and causes extensive damage to Frank's laboratory (\"Hot Patootie – Bless My Soul\"). Frank panics, forces Eddie back into the freezer and hacks him to death with an axe. Frank tells Rocky – the recipient of half of Eddie's brain – that he prefers his physique to Eddie's, and so Eddie had to go (\"Charles Atlas Song\" (reprise)/\"I Can Make You a Man\" (reprise)). Brad and Janet, flustered after witnessing Eddie's brutal murder, are ushered to separate bedrooms.\n\nThe Narrator muses that Brad and Janet may be unsafe. Janet welcomes Brad's advances in her darkened bedroom before realising that it is Frank in disguise. He persuades Janet that pleasure is no crime; she asks him to promise not to tell Brad, and they resume making love. In Brad's darkened bedroom, Janet arrives to make love to Brad, who discovers that his lover is Frank in disguise. Frank promises not to tell Janet, and they resume, but Riff Raff interrupts on the television monitor with the message that Rocky has escaped. Janet searches for Brad in the laboratory and discovers Rocky hiding there. Checking the television monitor, Janet sees Brad in bed with Frank and seduces Rocky (\"Touch-a, Touch-a, Touch-a, Touch Me\"). The rest of the group discovers on the television monitor that Janet has slept with Rocky; Brad is hurt and angry (\"Once in a While\"). Riff Raff notifies Frank that there is another visitor entering the castle: Dr. Scott, the paraplegic science tutor whom Brad and Janet intended to visit.\nDr. Scott in a wheelchair is brought into the laboratory by Columbia, where Frank accuses him and Brad of spying on his castle, knowing that Dr. Scott has connections with the FBI. Dr. Scott assures him that he has come in search of his nephew, Eddie (\"Eddie's Teddy\"). Frank displays Eddie's corpse to the group and then uses a device to electronically anchor the three visitors and a rebellious Rocky to the floor (\"Planet Schmanet Janet\"); the …"
+  awards_text: "The original London production won the award for Best Musical of 1973 at the Standard Theatre Awards. All three Broadway productions have accrued both Tony and Drama Desk nominations."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Rocky Horror Show
 
 *Original musical · opened 10 March 1975 at the Belasco Theatre, New York*
+
+## Summary
+
+The Rocky Horror Show is a musical with music, lyrics and book by Richard O'Brien. A humorous tribute to various B movies associated with the science fiction and horror genres from the 1930s to the early 1960s, the musical tells the story of a newly engaged couple getting caught in a storm and coming to the home of a mad transvestite scientist, Dr. Frank-N-Furter, unveiling his new creation, Rocky, a sort of Frankenstein-style monster in the form of an artificially made, fully grown, physically perfect muscle man.
+The show was produced and directed by Jim Sharman. The original London production of the musical was premiered at the Royal Court Theatre (Upstairs) on 19 June 1973 (after two previews on 16 and 18 June 1973). It later moved to several other locations in London and closed on 13 September 1980. The show ran for a total of 2,960 performances in London and won the 1973 Standard Theatre Award for Best Musical. Songs in the musical include "Time Warp" and "Sweet Transvestite" (co-written by O'Brien and Richard Hartley), while the costumes were designed by Sue Blane. Its 1974 debut in the United States in Los Angeles had a successful nine-month run, but its 1975 Broadway debut …
 
 ## Run
 
@@ -34,8 +237,14 @@ sources:
 | Previewed from | — |
 | Closed | 1975-04-05 |
 | Performances | 45 |
-| Theatre | Belasco Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,15 +252,22 @@ sources:
 | --- | --- |
 | Brad Majors | Bill Miller |
 | Columbia | Boni Enten |
-| Eddie | David Patrick Kelly, Meat Loaf |
+| Eddie | David Patrick Kelly |
+| Eddie | Meat Loaf |
 | Frank 'N' Furter | Tim Curry |
-| Janet Weiss | Abigale Haness, Pamela Palluzzi |
+| Janet Weiss | Abigale Haness |
+| Janet Weiss | Pamela Palluzzi |
 | Magenta | Jamie Donnelly |
 | Narrator | Graham Jarvis |
 | Riff Raff | Ritz O'Brien |
-| Rocky | Kim Milford, Robert Rhys |
+| Rocky | Kim Milford |
+| Rocky | Robert Rhys |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -93,6 +309,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | David H Banks |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,17 +321,39 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | costume supervisor | Pearl Somner |
 | scenic supervisor | Peter Harvey |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The Usherette, sometimes referred to as "Trixie", who works in a derelict cinema, introduces tonight's "film" ("Science Fiction/Double Feature").
+After attending the wedding of his best friend Ralph Hapschatt to Betty Munroe, Brad Majors confesses his love to Betty's friend Janet Weiss and the two become engaged ("Dammit Janet"). The Narrator explains that Brad and Janet are leaving Denton to visit Dr. Everett Scott, their former science tutor, while driving into a rainstorm. During the trip, their car has a flat tire and they are forced to walk through the rain to an old castle seeking a telephone ("Over at the Frankenstein Place"). The Narrator explains that Brad and Janet are feeling "apprehensive and uneasy". As they arrive rain-soaked, Riff Raff, the hunchbacked handyman and live-in butler, greets them with his sister Magenta, the maid. Riff Raff, Magenta and Columbia (a groupie) mention a delivery boy, Eddie, who fell victim to unfortunate circumstances after he botched a delivery; they then perform a vigorous dance number ("Time Warp"). Brad and Janet, alarmed, try to leave, but are stopped when Dr. Frank-N-Furter, a pansexual, cross-dressing mad scientist, makes an entrance. He introduces himself as "a sweet transvestite from Transsexual, Transylvania" and invites Brad and Janet up to his laboratory ("Sweet Transvestite"). Brad and Janet are stripped to their underwear to dry off.
+In the laboratory, Frank-N-Furter gives Brad and Janet lab coats to wear. Frank announces that he has discovered the secret to creating life. He unveils his creation, a blond muscle man, Rocky, whom he brings to life. As his bandages are removed, Rocky appears anxious ("The Sword of Damocles"). Frank admires Rocky's physique in a tribute to bodybuilders ("Charles Atlas Song"/"I Can Make You a Man"). A Coca-Cola freezer in the laboratory opens to reveal Frank and Columbia's former lover, Eddie, a biker covered in surgical scars, who has been rendered a brain-damaged zombie. Intent on rescuing Columbia, Eddie rides crazily out of the freezer and causes extensive damage to Frank's laboratory ("Hot Patootie – Bless My Soul"). Frank panics, forces Eddie back into the freezer and hacks him to death with an axe. Frank tells Rocky – the recipient of half of Eddie's brain – that he prefers his physique to Eddie's, and so Eddie had to go ("Charles Atlas Song" (reprise)/"I Can Make You a Man" (reprise)). Brad and Janet, flustered after witnessing Eddie's brutal murder, are ushered to separate bedrooms.
+
+The Narrator muses that Brad and Janet may be unsafe. Janet welcomes Brad's advances in her darkened bedroom before realising that it is Frank in disguise. He persuades Janet that pleasure is no crime; she asks him to promise not to tell Brad, and they resume making love. In Brad's darkened bedroom, Janet arrives to make love to Brad, who discovers that his lover is Frank in disguise. Frank promises not to tell Janet, and they resume, but Riff Raff interrupts on the television monitor with the message that Rocky has escaped. Janet searches for Brad in the laboratory and discovers Rocky hiding there. Checking the television monitor, Janet sees Brad in bed with Frank and seduces Rocky ("Touch-a, Touch-a, Touch-a, Touch Me"). The rest of the group discovers on the television monitor that Janet has slept with Rocky; Brad is hurt and angry ("Once in a While"). Riff Raff notifies Frank that there is another visitor entering the castle: Dr. Scott, the paraplegic science tutor whom Brad and Janet intended to visit.
+Dr. Scott in a wheelchair is brought into the laboratory by Columbia, where Frank accuses him and Brad of spying on his castle, knowing that Dr. Scott has connections with the FBI. Dr. Scott assures him that he has come in search of his nephew, Eddie ("Eddie's Teddy"). Frank displays Eddie's corpse to the group and then uses a device to electronically anchor the three visitors and a rebellious Rocky to the floor ("Planet Schmanet Janet"); the …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Rocky Horror Show](https://en.wikipedia.org/wiki/The_Rocky_Horror_Show) (CC BY-SA).

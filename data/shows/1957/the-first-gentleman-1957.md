@@ -1,30 +1,337 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321290"
 title: "The First Gentleman"
 slug: "the-first-gentleman-1957"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1957-04-25"
-closing_date: "1957-05-18"
-preview_date: null
-performances: 28
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1957-04-25"
+  closing: "1957-05-18"
+counts:
+  previews: null
+  performances: 28
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1957-04-25"
+      end: "1957-05-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "The Bishop of Salisbury"
+      performer: "Clarence Derwent"
+      person_id: "18605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Footman"
+      performer: "Curt Lowens"
+      person_id: "20115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Footman"
+      performer: "Dario Barri"
+      person_id: "21271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Cornelia Knight"
+      performer: "Dorothy Sands"
+      person_id: "25374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Earl Simmons"
+      person_id: "26440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Footman"
+      performer: "Edmund Roney"
+      person_id: "27343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Edward Dunne"
+      person_id: "27829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Elizabeth"
+      performer: "Frances Greet"
+      person_id: "34650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Richard Croft"
+      performer: "Guy Spaull"
+      person_id: "42378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Conyngham"
+      performer: "Helen Burns"
+      person_id: "45042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Charlotte"
+      performer: "Inga Swenson"
+      person_id: "48277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caroline, Princess of Wales"
+      performer: "Isobel Elsom"
+      person_id: "49043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant to Caroline"
+      performer: "James Neylin"
+      person_id: "51971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William"
+      performer: "John Milligan"
+      person_id: "58167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Jon Wiley"
+      person_id: "59076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Mary"
+      performer: "Joyce Ballou"
+      person_id: "60481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Regent's Dresser"
+      performer: "Le Roi Operti"
+      person_id: "65439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Griffths"
+      performer: "Ludi Claire"
+      person_id: "70071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "MacGregor Gibb"
+      person_id: "71170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte, Queen of England"
+      performer: "Maud Scheerer"
+      person_id: "76913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Augusta"
+      performer: "Meg Wyllie"
+      person_id: "77951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Leopold"
+      performer: "Peter Donat"
+      person_id: "89115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant to Claremont House"
+      performer: "Phena Darner"
+      person_id: "89543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Footman"
+      performer: "Rex Partington"
+      person_id: "92330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Rossana San Marco"
+      person_id: "96424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Sally Kemp"
+      person_id: "97944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Prince Regent of England"
+      performer: "Walter Slezak"
+      person_id: "109314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward, Duke of Kent"
+      performer: "Wesley Addy"
+      person_id: "109740"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Tyrone Guthrie"
+      person_id: "106367"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "hair designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+  crew:
+    - role: "stage manager"
+      name: "Rex Partington"
+      person_id: "92330"
+  orchestra:
+    - instrument: "harpsicord"
+      performer: "Abba Bogin"
+      person_id: "513"
+      chair: null
+    - instrument: "clarinet"
+      performer: "Emory Davis"
+      person_id: "30988"
+      chair: null
+    - instrument: "violin"
+      performer: "Isidor Lateiner"
+      person_id: "49027"
+      chair: null
+    - instrument: "cello"
+      performer: "Madeline Foley"
+      person_id: "71312"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The First Gentleman (play)"
+  url: "https://en.wikipedia.org/wiki/The_First_Gentleman_%28play%29"
+  pageid: 58459402
+  match_score: 8
+  summary: "The First Gentleman is a 1945 historical play by the British writer Norman Ginsbury. It portrays the relationship between the future George IV, his daughter Princess Charlotte of Wales and her husband Leopold. It is set during the Regency era and features many other prominent figures of the time. It takes place between 1814 and 1819, set primarily at Carlton House and Brighton Pavilion.\nIts West End run lasted for 553 performances between 18 July 1945 and 16 November 1946, originally at the New Theatre before transferring to the Savoy. The cast included Robert Morley as Prince George, Wendy Hiller as Charlotte, Philip Friend as Leopold, Amy Frank as Caroline of Brunswick and Robert Beaumont as William, Prince of Orange. The music was by Herbert Griffiths."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The First Gentleman
 
 *Original play · opened 25 April 1957 at the Belasco Theatre, New York*
+
+## Summary
+
+The First Gentleman is a 1945 historical play by the British writer Norman Ginsbury. It portrays the relationship between the future George IV, his daughter Princess Charlotte of Wales and her husband Leopold. It is set during the Regency era and features many other prominent figures of the time. It takes place between 1814 and 1819, set primarily at Carlton House and Brighton Pavilion.
+Its West End run lasted for 553 performances between 18 July 1945 and 16 November 1946, originally at the New Theatre before transferring to the Savoy. The cast included Robert Morley as Prince George, Wendy Hiller as Charlotte, Philip Friend as Leopold, Amy Frank as Caroline of Brunswick and Robert Beaumont as William, Prince of Orange. The music was by Herbert Griffiths.
 
 ## Run
 
@@ -34,8 +341,14 @@ sources:
 | Previewed from | — |
 | Closed | 1957-05-18 |
 | Performances | 28 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,8 +357,16 @@ sources:
 | Caroline, Princess of Wales | Isobel Elsom |
 | Charlotte, Queen of England | Maud Scheerer |
 | Edward, Duke of Kent | Wesley Addy |
-| Footman | Curt Lowens, Dario Barri, Edmund Roney, Rex Partington |
-| Guest | Earl Simmons, Edward Dunne, Jon Wiley, MacGregor Gibb, Rossana San Marco, Sally Kemp |
+| Footman | Curt Lowens |
+| Footman | Dario Barri |
+| Footman | Edmund Roney |
+| Footman | Rex Partington |
+| Guest | Earl Simmons |
+| Guest | Edward Dunne |
+| Guest | Jon Wiley |
+| Guest | MacGregor Gibb |
+| Guest | Rossana San Marco |
+| Guest | Sally Kemp |
 | Lady Conyngham | Helen Burns |
 | Miss Cornelia Knight | Dorothy Sands |
 | Mrs. Griffths | Ludi Claire |
@@ -62,7 +383,15 @@ sources:
 | The Prince Regent of England | Walter Slezak |
 | William | John Milligan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -106,16 +435,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Norman Ginsbury |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The First Gentleman (play)](https://en.wikipedia.org/wiki/The_First_Gentleman_%28play%29) (CC BY-SA).

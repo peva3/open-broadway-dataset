@@ -1,30 +1,238 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315920"
 title: "The Woman of Bronze"
 slug: "the-woman-of-bronze-1927"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1927-06-15"
-closing_date: null
-preview_date: null
-performances: 30
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyric Theatre"
-  city: "New York"
-  id: "7358"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-06-15"
+  closing: null
+counts:
+  previews: null
+  performances: 30
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyric Theatre (Broadway)"
+      city: "New York"
+      start: "1927-06-15"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Tom Randall"
+      performer: "Carl Young"
+      person_id: "14417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellen"
+      performer: "Catherine Haydon"
+      person_id: "15381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reginald Morton"
+      performer: "Clarence Derwent"
+      person_id: "18605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorothy Barker"
+      performer: "Elma Roiton"
+      person_id: "30135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Byrd"
+      performer: "Hal Taggart"
+      person_id: "42940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Douglas Graham"
+      performer: "Harriet Sterling"
+      person_id: "43598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James"
+      performer: "Harry Barfoot"
+      person_id: "43745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "John Brewster"
+      person_id: "56965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maude Randall"
+      performer: "Lucille Morrison"
+      person_id: "69927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Papa Bonelli"
+      performer: "M Charles Palazzi"
+      person_id: "70595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vivian Hunt"
+      performer: "Margaret Anglin"
+      person_id: "72274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Courtney"
+      performer: "Marion Barney"
+      person_id: "73961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvia Morton"
+      performer: "Mary Fowler"
+      person_id: "75776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonard Hunt"
+      performer: "Pedro De Cordoba"
+      person_id: "88433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrick Griggs"
+      performer: "Ralph Morgan"
+      person_id: "91132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Douglas Graham"
+      performer: "Richard Temple"
+      person_id: "93190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Randall"
+      performer: "Virginia Chauvenet"
+      person_id: "107828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Strelsky"
+      performer: "Walter Tietjens"
+      person_id: "109334"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Cecil Owen"
+      person_id: "15609"
+  producers:
+    - role: "producer"
+      name: "Murray Phillips"
+      person_id: "83055"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Woman of Bronze"
+  url: "https://en.wikipedia.org/wiki/The_Woman_of_Bronze"
+  pageid: 14190400
+  match_score: 7
+  summary: "The Woman of Bronze is a 1923 American silent drama film directed by King Vidor and distributed through Metro Pictures. It is based on a 1920 Broadway play by Henry Kistemaeckers (adapted by Paul Kester) which starred Margaret Anglin, John Halliday, and Mary Fowler. The film version is considered to be lost."
+  plot: "Vivian, a long-suffering wife, endures her artist husband’s infidelity with Sylvia, his young model. Leonard redeems himself when he recognizes the spiritual character of his wife. Vidor considered the film “out of my line.”"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Woman of Bronze
 
 *Revival play · opened 15 June 1927 at the Lyric Theatre (Broadway), New York*
+
+## Summary
+
+The Woman of Bronze is a 1923 American silent drama film directed by King Vidor and distributed through Metro Pictures. It is based on a 1920 Broadway play by Henry Kistemaeckers (adapted by Paul Kester) which starred Margaret Anglin, John Halliday, and Mary Fowler. The film version is considered to be lost.
 
 ## Run
 
@@ -34,8 +242,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 30 |
-| Theatre | Lyric Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyric Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -60,7 +274,15 @@ sources:
 | Tom Randall | Carl Young |
 | Vivian Hunt | Margaret Anglin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -68,11 +290,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Cecil Owen |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Murray Phillips |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -80,19 +314,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Paul Kester |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Vivian, a long-suffering wife, endures her artist husband’s infidelity with Sylvia, his young model. Leonard redeems himself when he recognizes the spiritual character of his wife. Vidor considered the film “out of my line.”
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Woman of Bronze](https://en.wikipedia.org/wiki/The_Woman_of_Bronze) (CC BY-SA).

@@ -1,25 +1,187 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320924"
 title: "Marriage Is for Single People"
 slug: "marriage-is-for-single-people-1945"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1945-11-21"
-closing_date: "1945-11-24"
-preview_date: null
-performances: 6
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1945-11-21"
+  closing: "1945-11-24"
+counts:
+  previews: null
+  performances: 6
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1945-11-21"
+      end: "1945-11-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Reena Rowe"
+      performer: "Anne Francine"
+      person_id: "5820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lily Packer"
+      performer: "Florence Sundstrom"
+      person_id: "34270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cynthia Murdock"
+      performer: "Frank Otto"
+      person_id: "35824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lottie Disenhower"
+      performer: "Gertrude Beach"
+      person_id: "40169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kenneth Hecuba"
+      performer: "Joel Marson"
+      person_id: "56594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cynthia Murdock"
+      performer: "Marguerite Lewis"
+      person_id: "72973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Sibyl Hecuba"
+      performer: "Nana Bryant"
+      person_id: "83388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Una"
+      performer: "Nancie Halliwell Hobbes"
+      person_id: "83404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reginald Hecuba"
+      performer: "Nicholas Saunders"
+      person_id: "84612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spencer Shilling"
+      performer: "Robert Sully"
+      person_id: "94860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Expressman"
+      performer: "Sherman Lazarus"
+      person_id: "99793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Lady"
+      performer: "Vivian Mallah"
+      person_id: "108179"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Stanley Logan"
+      person_id: "100915"
+    - department: "design"
+      role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+  producers:
+    - role: "producer"
+      name: "Virginia Kronberg"
+      person_id: "107926"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Marriage Is for Single People
@@ -34,8 +196,14 @@ sources:
 | Previewed from | — |
 | Closed | 1945-11-24 |
 | Performances | 6 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +211,8 @@ sources:
 | --- | --- |
 | A Young Lady | Vivian Mallah |
 | An Expressman | Sherman Lazarus |
-| Cynthia Murdock | Frank Otto, Marguerite Lewis |
+| Cynthia Murdock | Frank Otto |
+| Cynthia Murdock | Marguerite Lewis |
 | Kenneth Hecuba | Joel Marson |
 | Lily Packer | Florence Sundstrom |
 | Lottie Disenhower | Gertrude Beach |
@@ -53,7 +222,15 @@ sources:
 | Spencer Shilling | Robert Sully |
 | Una | Nancie Halliwell Hobbes |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -73,24 +250,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Virginia Kronberg |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Stanley Richards |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

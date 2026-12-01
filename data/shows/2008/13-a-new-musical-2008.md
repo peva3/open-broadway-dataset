@@ -1,24 +1,335 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11347"
 title: "13, A New Musical"
 slug: "13-a-new-musical-2008"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2008-10-05"
-closing_date: "2009-01-04"
-preview_date: null
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Bernard B. Jacobs Theatre"
-  city: "New York"
-  id: "5934"
-  verified: true
-flags: []
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2008-10-05"
+  closing: "2009-01-04"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Bernard B. Jacobs Theatre"
+      city: "New York"
+      start: "2008-10-05"
+      end: "2009-01-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Archie"
+      performer: "Aaron Simon Gross"
+      person_id: "502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "Al Calderon"
+      person_id: "1546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrice"
+      performer: "Allie Trimm"
+      person_id: "3851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte"
+      performer: "Ariana Grande"
+      person_id: "6522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cassie"
+      performer: "Brynn Williams"
+      person_id: "13342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Molly"
+      performer: "Caitlin Gann"
+      person_id: "13973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evan"
+      performer: "Corey J Snide"
+      person_id: "19748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kendra"
+      performer: "Delaney Moro"
+      person_id: "22831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richie"
+      performer: "Eamon Foley"
+      person_id: "26337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy"
+      performer: "Elizabeth Egan Gillies"
+      person_id: "29555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brett"
+      performer: "Eric Nelsen"
+      person_id: "31213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evan"
+      performer: "Graham Phillips"
+      person_id: "41785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richie"
+      performer: "Henry Hodges"
+      person_id: "46185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon"
+      performer: "Joey LaVarco"
+      person_id: "56659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kendra"
+      performer: "Liana Ortiz"
+      person_id: "67121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Malcolm"
+      performer: "Malik Hammond"
+      person_id: "71801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrice"
+      performer: "Mary+Claire Miskell"
+      person_id: "75671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon"
+      performer: "Max Schneider"
+      person_id: "77405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon"
+      performer: "Riley Costello"
+      person_id: "93410"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "percussion (swing)"
+      performer: "Charlie Rosen"
+      person_id: "17233"
+      covers: null
+      start: null
+      end: null
+    - character: "swing keyboards"
+      performer: "Karl Mansfield"
+      person_id: "61917"
+      covers: null
+      start: null
+      end: null
+    - character: "keyboard (swing)"
+      performer: "Mat Eisenstein"
+      person_id: "76504"
+      covers: null
+      start: null
+      end: null
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Jason Robert Brown"
+      person_id: "53182"
+    - department: "music"
+      role: "conductor"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "direction"
+      role: "choreographer"
+      name: "Christopher Gattelli"
+      person_id: "18077"
+    - department: "direction"
+      role: "director"
+      name: "Jeremy Sams"
+      person_id: "54751"
+    - department: "direction"
+      role: "associate director"
+      name: "Mark Schneider"
+      person_id: "74792"
+    - department: "direction"
+      role: "fight director"
+      name: "Tom Schall"
+      person_id: "105601"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Farley"
+      person_id: "21723"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Jason Strangfeld"
+      person_id: "53194"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Jennifer Schriever"
+      person_id: "54603"
+    - department: "design"
+      role: "sound designer"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Josh Zangen"
+      person_id: "60336"
+    - department: "design"
+      role: "associate costume designer"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Michael Eisenberg"
+      person_id: "78629"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Peter Hoerburger"
+      person_id: "89225"
+  producers:
+    - role: "executive producer"
+      name: "Ltd. 101 Productions"
+      person_id: "79"
+    - role: "producer"
+      name: "Olympus Theatricals"
+      person_id: "86056"
+    - role: "associate producer"
+      name: "Shorenstein Hays Nederlander"
+      person_id: "99992"
+  crew:
+    - role: "assistant stage manager"
+      name: "Alex Libby"
+      person_id: "2510"
+    - role: "stage manager"
+      name: "Karen Armstrong"
+      person_id: "61756"
+    - role: "production stage manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+  orchestra:
+    - instrument: "keyboard ii"
+      performer: "Adam Michael Kaufman"
+      person_id: "806"
+      chair: null
+    - instrument: "guitar"
+      performer: "Chris Raymond"
+      person_id: "17763"
+      chair: null
+    - instrument: "bass"
+      performer: "Lexi Bodick"
+      person_id: "67085"
+      chair: null
+    - instrument: "percussion"
+      performer: "Zac Coe"
+      person_id: "112455"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
+flags:
+  - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # 13, A New Musical
@@ -33,8 +344,14 @@ sources:
 | Previewed from | — |
 | Closed | 2009-01-04 |
 | Performances | unknown |
-| Theatre | Bernard B. Jacobs Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Bernard B. Jacobs Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,24 +362,30 @@ sources:
 | Cassie | Brynn Williams |
 | Charlotte | Ariana Grande |
 | Eddie | Al Calderon |
-| Evan | Corey J Snide, Graham Phillips |
-| Kendra | Delaney Moro, Liana Ortiz |
+| Evan | Corey J Snide |
+| Evan | Graham Phillips |
+| Kendra | Delaney Moro |
+| Kendra | Liana Ortiz |
 | Lucy | Elizabeth Egan Gillies |
 | Malcolm | Malik Hammond |
 | Molly | Caitlin Gann |
-| Patrice | Allie Trimm, Mary+Claire Miskell |
-| Richie | Eamon Foley, Henry Hodges |
-| Simon | Joey LaVarco, Max Schneider, Riley Costello |
+| Patrice | Allie Trimm |
+| Patrice | Mary+Claire Miskell |
+| Richie | Eamon Foley |
+| Richie | Henry Hodges |
+| Simon | Joey LaVarco |
+| Simon | Max Schneider |
+| Simon | Riley Costello |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-| Role | Person |
-| --- | --- |
-| keyboard (swing) | Mat Eisenstein |
-| percussion (swing) | Charlie Rosen |
-| swing keyboards | Karl Mansfield |
+| Character | Performer | Credit |
+| --- | --- | --- |
+| keyboard (swing) | Mat Eisenstein | keyboard (swing) |
+| percussion (swing) | Charlie Rosen | percussion (swing) |
+| swing keyboards | Karl Mansfield | swing keyboards |
 
 ## Music
 
@@ -132,14 +455,33 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Peter Fulbright |
 | vocal coach | Liz Caplan |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No understudies, standbys or swings recorded.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

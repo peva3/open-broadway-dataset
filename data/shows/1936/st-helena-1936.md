@@ -1,25 +1,286 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314550"
 title: "St. Helena"
 slug: "st-helena-1936"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1936-10-06"
-closing_date: null
-preview_date: null
-performances: 63
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1936-10-06"
+  closing: null
+counts:
+  previews: null
+  performances: 63
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1936-10-06"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Count Las Cases"
+      performer: "Alan Wheatley"
+      person_id: "1958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Denis"
+      performer: "Barry Sullivan"
+      person_id: "8596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Sailor"
+      performer: "Charles F O'Connor"
+      person_id: "16275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Admiral Sir George Cockburn"
+      performer: "Edward Fielding"
+      person_id: "27878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Napoleon Bertrand"
+      performer: "Edward Ryan Jr."
+      person_id: "28263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Abbe Buonovita"
+      performer: "Francis Pierlot"
+      person_id: "35063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Abbe Vignali"
+      performer: "Harry Bellaver"
+      person_id: "43755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tristan Montholon"
+      performer: "Jack Kelly"
+      person_id: "50376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Antommarchi"
+      performer: "Joseph De Santis"
+      person_id: "59531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Baron Gourgaud"
+      performer: "Joseph Macaulay"
+      person_id: "59801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hortense Bertrand"
+      performer: "Joyce Walsh"
+      person_id: "60566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cipriani"
+      performer: "Jules Epailly"
+      person_id: "60852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess Montholon"
+      performer: "Kay Strozzi"
+      person_id: "62887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Marine"
+      performer: "Lewis Dayton"
+      person_id: "67009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marchand, Napoleon's Valet"
+      performer: "Marc Loebell"
+      person_id: "72028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Napoleon"
+      performer: "Maurice Evans"
+      person_id: "77141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orderly Officer"
+      performer: "Paul Adams"
+      person_id: "87411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Ship's Carpenter"
+      performer: "Paul Porter"
+      person_id: "87919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Hudson Lowe"
+      performer: "Percy Waram"
+      person_id: "88897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Count Betrand"
+      performer: "Reginald Mason"
+      person_id: "92051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Novarrez"
+      performer: "Robert Ansteth"
+      person_id: "93696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess Bertrand"
+      performer: "Rosamond Pinchot"
+      person_id: "96009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Sentry"
+      performer: "Samuel Danzig"
+      person_id: "98328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Nicholls"
+      performer: "Stephen Courtleigh"
+      person_id: "101230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Count Montholon"
+      performer: "Stephen Ker Appleby"
+      person_id: "101311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. O'Meara"
+      performer: "Whitford Kane"
+      person_id: "109795"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Robert B Sinclair"
+      person_id: "93721"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # St. Helena
@@ -34,8 +295,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 63 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -68,7 +335,15 @@ sources:
 | The Abbe Vignali | Harry Bellaver |
 | Tristan Montholon | Jack Kelly |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -88,25 +363,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Max Gordon |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | R C Sherriff |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

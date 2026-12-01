@@ -1,30 +1,312 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7225"
 title: "So Long, 174th Street"
 slug: "so-long-174th-street-1976"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1976-04-27"
-closing_date: "1976-05-09"
-preview_date: null
-performances: 16
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Harkness Theatre"
-  city: "New York"
-  id: "5542"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1976-04-27"
+  closing: "1976-05-09"
+counts:
+  previews: null
+  performances: 16
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Harkness Theatre"
+      city: "New York"
+      start: "1976-04-27"
+      end: "1976-05-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Barbara Lang"
+      person_id: "8283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Chuck Beard"
+      person_id: "18201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Claudia Asbury"
+      person_id: "18824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roosevelt"
+      performer: "David Berk"
+      person_id: "21542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Denis Mauthe"
+      person_id: "22945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Freda Soiffer"
+      person_id: "36738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barrymore"
+      performer: "Gene Varrone"
+      person_id: "38047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "George S Irving"
+      person_id: "39347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jack Magradey"
+      person_id: "50451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "James Brennan"
+      person_id: "51252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jill Cook"
+      person_id: "55375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stage Manager"
+      performer: "Joe Howard"
+      person_id: "56347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marvin"
+      performer: "Lawrence John Moss"
+      person_id: "65325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Papa"
+      performer: "Lee Goodman"
+      person_id: "65616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Loni Ackerman"
+      person_id: "68476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Meribeth Kisner"
+      person_id: "78250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Blue Aiken"
+      person_id: "78475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Foreman"
+      performer: "Mitchell Jason"
+      person_id: "81198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eleanor Roosevelt"
+      performer: "Nancy Killmer"
+      person_id: "83515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peabody"
+      performer: "Richard Marr"
+      person_id: "92958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rita Rudner"
+      person_id: "93539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pope"
+      performer: "Robert Barry"
+      person_id: "93745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Morse"
+      person_id: "94569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss B"
+      performer: "Sydney Blake"
+      person_id: "102518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Swiggard"
+      person_id: "111563"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "John Lesko"
+      person_id: "57977"
+    - department: "music"
+      role: "composer"
+      name: "Stan Daniels"
+      person_id: "100784"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Wally Harper"
+      person_id: "108876"
+    - department: "direction"
+      role: "director"
+      name: "Burt Shevelove"
+      person_id: "13562"
+    - department: "design"
+      role: "costume designer"
+      name: "Stanley Simmons"
+      person_id: "100957"
+  producers:
+    - role: "producer"
+      name: "Frederick Brisson"
+      person_id: "36879"
+    - role: "producer (in association with)"
+      name: "The Harkness Organization"
+      person_id: "103791"
+  crew:
+    - role: "stage manager"
+      name: "Bryan Young"
+      person_id: "13320"
+    - role: "production stage manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "So Long, 174th Street"
+  url: "https://en.wikipedia.org/wiki/So_Long%2C_174th_Street"
+  pageid: 8297555
+  match_score: 4
+  summary: "So Long, 174th Street is a musical with a book by Joseph Stein and lyrics and music by Stan Daniels.\nBased on Stein's play Enter Laughing, which had been adapted from the Carl Reiner book of the same name and served as the basis for a 1967 film, it focuses on the journey of David Kolowitz from factory helper to actor and from insecure adolescence to self-assured adulthood  in three whirlwind days in New York City in the late 1930s."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # So Long, 174th Street
 
 *Original musical · opened 27 April 1976 at the Harkness Theatre, New York*
+
+## Summary
+
+So Long, 174th Street is a musical with a book by Joseph Stein and lyrics and music by Stan Daniels.
+Based on Stein's play Enter Laughing, which had been adapted from the Carl Reiner book of the same name and served as the basis for a 1967 film, it focuses on the journey of David Kolowitz from factory helper to actor and from insecure adolescence to self-assured adulthood  in three whirlwind days in New York City in the late 1930s.
 
 ## Run
 
@@ -34,8 +316,14 @@ sources:
 | Previewed from | — |
 | Closed | 1976-05-09 |
 | Performances | 16 |
-| Theatre | Harkness Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Harkness Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,19 +331,35 @@ sources:
 | --- | --- |
 | Barrymore | Gene Varrone |
 | Eleanor Roosevelt | Nancy Killmer |
-| Ensemble | Chuck Beard, Denis Mauthe, Jill Cook, Meribeth Kisner, Michael Blue Aiken, Rita Rudner, William Swiggard |
+| Ensemble | William Swiggard |
+| Ensemble | Chuck Beard |
+| Ensemble | Denis Mauthe |
+| Ensemble | Jill Cook |
+| Ensemble | Meribeth Kisner |
+| Ensemble | Michael Blue Aiken |
+| Ensemble | Rita Rudner |
 | Girl | Freda Soiffer |
 | Marvin | Lawrence John Moss |
 | Miss B | Sydney Blake |
 | Mr. Foreman | Mitchell Jason |
 | Papa | Lee Goodman |
 | Peabody | Richard Marr |
-| Performer | Barbara Lang, Claudia Asbury, George S Irving, Jack Magradey, James Brennan, Loni Ackerman, Robert Morse |
+| Performer | Claudia Asbury |
+| Performer | George S Irving |
+| Performer | Jack Magradey |
+| Performer | James Brennan |
+| Performer | Loni Ackerman |
+| Performer | Barbara Lang |
+| Performer | Robert Morse |
 | Pope | Robert Barry |
 | Roosevelt | David Berk |
 | Stage Manager | Joe Howard |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -92,6 +396,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Mortimer Halpern |
 | stage manager | Bryan Young |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,17 +409,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | settings | James Riley |
 | source material (based on book) | Carl Reiner |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [So Long, 174th Street](https://en.wikipedia.org/wiki/So_Long%2C_174th_Street) (CC BY-SA).

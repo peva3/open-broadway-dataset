@@ -1,25 +1,307 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316397"
 title: "The Hook-up"
 slug: "the-hook-up-1935"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1935-05-07"
-closing_date: null
-preview_date: null
-performances: 21
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1935-05-07"
+  closing: null
+counts:
+  previews: null
+  performances: 21
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1935-05-07"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Seth"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Maestro\" Ciccolini"
+      performer: "Aristides de Leoni"
+      person_id: "6550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Radio Engineer"
+      performer: "Charles Engel"
+      person_id: "16255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hollis"
+      performer: "Douglas Gregory"
+      person_id: "25680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Bainbridge"
+      performer: "Edith Taliaferro"
+      person_id: "27214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Announcer"
+      performer: "Edward Ferguson"
+      person_id: "27872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Bridesmaid"
+      performer: "Elaine Blauvelt"
+      person_id: "28849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry"
+      performer: "Ernest Truex"
+      person_id: "31597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother Bryce"
+      performer: "Eva Condon"
+      person_id: "32587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop Thorndyke"
+      performer: "Frederick Graham"
+      person_id: "36926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grant"
+      performer: "Frederick Howard"
+      person_id: "36944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruby"
+      performer: "Georgette Harvey"
+      person_id: "39675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Blonde"
+      performer: "Gloria Castle"
+      person_id: "41035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Etta Lynch"
+      performer: "Grace Valentine"
+      person_id: "41712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A.J. Lamb"
+      performer: "Harold Moffet"
+      person_id: "43378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virginia Bryce"
+      performer: "Helen Lynd"
+      person_id: "45389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bridesmaid"
+      performer: "Margaret O'Donnell"
+      person_id: "72598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florence"
+      performer: "Mary Jane Barrett"
+      person_id: "75900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Hemingway"
+      performer: "Olive Miller"
+      person_id: "85888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty"
+      performer: "Patricia Peardon"
+      person_id: "87083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tappin"
+      performer: "Percy Helton"
+      person_id: "88862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roper"
+      performer: "Peter Powers"
+      person_id: "89383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bloomberg"
+      performer: "Philip Van Zandt"
+      person_id: "89867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Page Boy"
+      performer: "Richard Abert"
+      person_id: "92458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Page Boy"
+      performer: "Robert Elwyn"
+      person_id: "94054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lawrence"
+      performer: "Russell Morrison"
+      person_id: "96982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kay Palmer"
+      performer: "Ruth Fallows"
+      person_id: "97143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Misha"
+      performer: "Saul Z Martell"
+      person_id: "98878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry"
+      performer: "Wells Richardson"
+      person_id: "109657"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Frank Merlin"
+      person_id: "35770"
+    - department: "design"
+      role: "scenic designer"
+      name: "Nat Karson"
+      person_id: "83728"
+  producers:
+    - role: "producer"
+      name: "Leslie J Spiller"
+      person_id: "66705"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Hook-up
@@ -34,8 +316,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 21 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -71,7 +359,15 @@ sources:
 | Tappin | Percy Helton |
 | Virginia Bryce | Helen Lynd |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -91,25 +387,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Leslie J Spiller |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Jack Lait |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,25 +1,264 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320661"
 title: "Brooklyn Biarritz"
 slug: "brooklyn-biarritz-1941"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1941-02-27"
-closing_date: "1941-03-01"
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1941-02-27"
+  closing: "1941-03-01"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1941-02-27"
+      end: "1941-03-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Butch"
+      performer: "Angi O Poulos"
+      person_id: "5033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Natalie Valia"
+      performer: "Ann Loring"
+      person_id: "5341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ice Cream Vendor"
+      performer: "Arthur Marlowe"
+      person_id: "7171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Andrews"
+      performer: "Bertram Thorn"
+      person_id: "10094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosie Berger"
+      performer: "Clara Langsner"
+      person_id: "18503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Stone"
+      performer: "Dorothy Libaire"
+      person_id: "25233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Siggy"
+      performer: "Elvin Field"
+      person_id: "30479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mollie Floherty"
+      performer: "Guerita Donnelly"
+      person_id: "42143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milton Berger"
+      performer: "Herbert Ratner"
+      person_id: "46696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vincent Baretta"
+      performer: "James La Curto"
+      person_id: "51775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Stone"
+      performer: "James Todd"
+      person_id: "52224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josie"
+      performer: "Jean Ashworth"
+      person_id: "53422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herman"
+      performer: "Michael Artist"
+      person_id: "78427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blossom"
+      performer: "Mildred Price"
+      person_id: "79854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elliot Berger"
+      performer: "Milton Karol"
+      person_id: "80090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alec Thompson"
+      performer: "Owen Lamont"
+      person_id: "86418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Floherty"
+      performer: "Ralph W Chambers"
+      person_id: "91214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Life Guard"
+      performer: "Randolph Wade"
+      person_id: "91342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Solicitous Lady"
+      performer: "Ruth Conley"
+      person_id: "97104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mickey"
+      performer: "Sam Main"
+      person_id: "98151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Boyle"
+      performer: "Thomas Hume"
+      person_id: "104543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myrtle"
+      performer: "Victory Abbott"
+      person_id: "107330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pretzel Man"
+      performer: "Walter Rhodes"
+      person_id: "109278"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "JB Daniels"
+      person_id: "49857"
+    - department: "design"
+      role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+  producers:
+    - role: "producer"
+      name: "Clarence Taylor"
+      person_id: "18657"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Brooklyn Biarritz
@@ -34,8 +273,14 @@ sources:
 | Previewed from | — |
 | Closed | 1941-03-01 |
 | Performances | 4 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -65,7 +310,15 @@ sources:
 | Siggy | Elvin Field |
 | Vincent Baretta | James La Curto |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,24 +338,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Clarence Taylor |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Howard Newman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

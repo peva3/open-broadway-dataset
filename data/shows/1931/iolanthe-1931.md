@@ -1,25 +1,414 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2211"
 title: "Iolanthe"
 slug: "iolanthe-1931"
+aliases:
+  - "Iolanthe, or, the Peer and the Pen"
 show_type: "opera"
 production_type: "revival"
-opening_date: "1931-07-13"
-closing_date: null
-preview_date: null
-performances: 24
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Erlanger's Theatre"
-  city: "New York"
-  id: "7000"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-07-13"
+  closing: null
+counts:
+  previews: null
+  performances: 24
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Erlanger's Theatre"
+      city: "New York"
+      start: "1931-07-13"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Adele Story"
+      person_id: "1048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Allan Ware"
+      person_id: "3726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Bernard Lane"
+      person_id: "9634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Bert Melrose"
+      person_id: "9895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Carroll Godwin"
+      person_id: "15166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Charlotte La Rose"
+      person_id: "17332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iolanthe"
+      performer: "Dean Dickens"
+      person_id: "22565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Edith Artley"
+      person_id: "26996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Edward Taylor"
+      person_id: "28335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Eleanor Gilmore"
+      person_id: "29053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Felix Noonan"
+      person_id: "33630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Frances Baviello"
+      person_id: "34543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Francis Clark"
+      person_id: "34977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Frank Dowling"
+      person_id: "35398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Lord Chancellor"
+      performer: "Frank Moulan"
+      person_id: "35793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Frank Murray"
+      person_id: "35797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Mountararat"
+      performer: "Frederick Persson"
+      person_id: "37015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Celia"
+      performer: "Georgina Dieter"
+      person_id: "39821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Gertrude Waldon"
+      person_id: "40387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Harold Raymond"
+      person_id: "43407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Harrison Fuller"
+      person_id: "43679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Helen Hosp"
+      person_id: "45292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Willis"
+      performer: "Herbert Waterous"
+      person_id: "46754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Hobson Young"
+      person_id: "47107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Tolloler"
+      performer: "Howard Marsh"
+      person_id: "47480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Isabel Norwood"
+      person_id: "48928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "John Cardini"
+      person_id: "57075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Strephon"
+      performer: "Joseph Macaulay"
+      person_id: "59801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Julia Reid"
+      person_id: "61017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Lee Talbot"
+      person_id: "65746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Mabel Thompson"
+      person_id: "71117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Marie Pittman"
+      person_id: "73655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Martin Lilienfield"
+      person_id: "75304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Mary Jo Matthews"
+      person_id: "75925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Marynia Apel"
+      person_id: "76408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Olga Schumacher"
+      person_id: "85797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Patricia Clark"
+      person_id: "86947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Patrick Quinton"
+      person_id: "87249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Ramon Recalde"
+      person_id: "91252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Rosa Rubenstein"
+      person_id: "95926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
+      performer: "Rosalyn Shaw"
+      person_id: "96001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queen of the Fairies"
+      performer: "Vera Ross"
+      person_id: "106927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phyllis"
+      performer: "Vivian Hart"
+      person_id: "108158"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Louis Kroll"
+      person_id: "69156"
+    - department: "direction"
+      role: "art director"
+      name: "John C Baatz"
+      person_id: "57012"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - department: "design"
+      role: "scenic designer"
+      name: "Thompson"
+      person_id: "112104"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Iolanthe
@@ -34,15 +423,54 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 24 |
-| Theatre | Erlanger's Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Erlanger's Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Celia | Georgina Dieter |
-| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Adele Story, Allan Ware, Bernard Lane, Bert Melrose, Carroll Godwin, Charlotte La Rose, Edith Artley, Edward Taylor, Eleanor Gilmore, Felix Noonan, Frances Baviello, Francis Clark, Frank Dowling, Frank Murray, Gertrude Waldon, Harold Raymond, Harrison Fuller, Helen Hosp, Hobson Young, Isabel Norwood, John Cardini, Julia Reid, Lee Talbot, Mabel Thompson, Marie Pittman, Martin Lilienfield, Mary Jo Matthews, Marynia Apel, Olga Schumacher, Patricia Clark, Patrick Quinton, Ramon Recalde, Rosa Rubenstein, Rosalyn Shaw |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Adele Story |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Carroll Godwin |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Charlotte La Rose |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Edith Artley |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Edward Taylor |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Eleanor Gilmore |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Felix Noonan |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Frances Baviello |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Francis Clark |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Frank Dowling |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Frank Murray |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Allan Ware |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Gertrude Waldon |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Harold Raymond |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Harrison Fuller |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Helen Hosp |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Hobson Young |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Isabel Norwood |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | John Cardini |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Julia Reid |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Lee Talbot |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Mabel Thompson |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Marie Pittman |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Martin Lilienfield |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Mary Jo Matthews |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Marynia Apel |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Olga Schumacher |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Patricia Clark |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Patrick Quinton |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Ramon Recalde |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Rosa Rubenstein |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Rosalyn Shaw |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Bernard Lane |
+| Chorus of Fairies, Dukes, Marquises, Earls, Viscou | Bert Melrose |
 | Earl of Mountararat | Frederick Persson |
 | Iolanthe | Dean Dickens |
 | Lord Tolloler | Howard Marsh |
@@ -52,7 +480,11 @@ sources:
 | Strephon | Joseph Macaulay |
 | The Lord Chancellor | Frank Moulan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -79,6 +511,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -86,19 +526,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

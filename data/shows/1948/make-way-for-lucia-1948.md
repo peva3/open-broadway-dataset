@@ -1,30 +1,195 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321055"
 title: "Make Way for Lucia"
 slug: "make-way-for-lucia-1948"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1948-12-22"
-closing_date: "1949-01-15"
-preview_date: null
-performances: 29
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1948-12-22"
+  closing: "1949-01-15"
+counts:
+  previews: null
+  performances: 29
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1948-12-22"
+      end: "1949-01-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Miss Mapp"
+      performer: "Catherine Willard"
+      person_id: "15483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grosvenor"
+      performer: "Cherry Hardy"
+      person_id: "17483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgie Pillson"
+      performer: "Cyril Ritchard"
+      person_id: "20275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Bartlett"
+      performer: "Doreen Lang"
+      person_id: "24580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Wyse"
+      performer: "Essex Dane"
+      person_id: "31711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Kenneth Bartlett"
+      performer: "Guy Spaull"
+      person_id: "42378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Emmeline Lucas"
+      performer: "Isabel Jeans"
+      person_id: "48906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Wyse"
+      performer: "Ivan Simpson"
+      person_id: "49133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Signor Cortese"
+      performer: "Kurt Kasznar"
+      person_id: "64222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Benjamin Flint"
+      performer: "Philip Tonge"
+      person_id: "89862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Godiva Plaistow"
+      performer: "Viola Roache"
+      person_id: "107596"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "John Van+Druten"
+      person_id: "58724"
+    - department: "design"
+      role: "scenic designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+  producers:
+    - role: "producer"
+      name: "Armina Marshall"
+      person_id: "6666"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Make Way for Lucia"
+  url: "https://en.wikipedia.org/wiki/Make_Way_for_Lucia"
+  pageid: 63220070
+  match_score: 9
+  summary: "Make Way for Lucia is a 1948 comedy play by the British writer John Van Druten. It is based on the 1931 novel Mapp and Lucia by E. F. Benson. In a small town in between the wars England, a pretentious new arrival, Lucia, crosses sword with the local queen bee Miss Mapp.\nThe play ran for 29 performances at the Cort Theatre on Broadway from 22 December 1948 to 15 January 1949. The cast included Isabel Jeans, Catherine Willard as the two leads, with Cyril Ritchard, Ivan Simpson, Viola Roache and Philip Tonge.\nThe production featured sets and costumes by Lucinda Ballard."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Make Way for Lucia
 
 *Original play · opened 22 December 1948 at the Cort Theatre (Broadway), New York*
+
+## Summary
+
+Make Way for Lucia is a 1948 comedy play by the British writer John Van Druten. It is based on the 1931 novel Mapp and Lucia by E. F. Benson. In a small town in between the wars England, a pretentious new arrival, Lucia, crosses sword with the local queen bee Miss Mapp.
+The play ran for 29 performances at the Cort Theatre on Broadway from 22 December 1948 to 15 January 1949. The cast included Isabel Jeans, Catherine Willard as the two leads, with Cyril Ritchard, Ivan Simpson, Viola Roache and Philip Tonge.
+The production featured sets and costumes by Lucinda Ballard.
 
 ## Run
 
@@ -34,8 +199,14 @@ sources:
 | Previewed from | — |
 | Closed | 1949-01-15 |
 | Performances | 29 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +224,15 @@ sources:
 | Rev. Kenneth Bartlett | Guy Spaull |
 | Signor Cortese | Kurt Kasznar |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -73,24 +252,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Armina Marshall |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | John Van+Druten |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Make Way for Lucia](https://en.wikipedia.org/wiki/Make_Way_for_Lucia) (CC BY-SA).

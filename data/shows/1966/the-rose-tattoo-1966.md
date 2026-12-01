@@ -1,30 +1,302 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322081"
 title: "The Rose Tattoo"
 slug: "the-rose-tattoo-1966"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1966-11-09"
-closing_date: "1966-12-31"
-preview_date: null
-performances: 62
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Billy Rose Theatre"
-  city: "New York"
-  id: "7049"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1966-11-09"
+  closing: "1966-12-31"
+counts:
+  previews: null
+  performances: 62
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Billy Rose Theatre"
+      city: "New York"
+      start: "1966-11-09"
+      end: "1966-12-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mariella"
+      performer: "Anna Berger Malatzky"
+      person_id: "5500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Yorke"
+      performer: "Barbara Townsend"
+      person_id: "8403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Hunter"
+      performer: "Christopher Walken"
+      person_id: "18170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father De Leo"
+      performer: "Dino Terranova"
+      person_id: "23619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giovana"
+      performer: "Dorothy Raymond"
+      person_id: "25349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vivi"
+      performer: "Elena Christi"
+      person_id: "29240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Strega"
+      performer: "Georgia Simmons"
+      person_id: "39754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flora"
+      performer: "Gina Collens"
+      person_id: "40579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucia"
+      performer: "Gloria Tofano"
+      person_id: "41146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alvaro Mangiacavallo"
+      performer: "Harry Guardino"
+      person_id: "44010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teresa"
+      performer: "Honey Sanders"
+      person_id: "47205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peppina"
+      performer: "Jo Flores Chase"
+      person_id: "55755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Joanna Sandra Malatzky"
+      person_id: "56103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "Kevin O'Morrison"
+      person_id: "63690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Salesman"
+      performer: "LM Gibbons"
+      person_id: "64430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Estelle Hohengarten"
+      performer: "Marcie Hubert"
+      person_id: "72199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosa Delle Rose"
+      performer: "Maria Tucci"
+      person_id: "73163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Serafina Delle Rose"
+      performer: "Maureen Stapleton"
+      person_id: "77092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assunta"
+      performer: "Nina Varela"
+      person_id: "84985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie"
+      performer: "Peggy Pope"
+      person_id: "88664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bruno"
+      performer: "Peter Falzone"
+      person_id: "89136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giuseppina"
+      performer: "Rossetta Veneziani"
+      person_id: "96426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Violetta"
+      performer: "Ruth Manning"
+      person_id: "97292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Salvator"
+      performer: "Sonny Rocco"
+      person_id: "100567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Susan Carol Malatzky"
+      person_id: "102050"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Milton Katselas"
+      person_id: "80091"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "costume designer"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Ray Laine"
+      person_id: "91560"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Rose Tattoo"
+  url: "https://en.wikipedia.org/wiki/The_Rose_Tattoo"
+  pageid: 92576
+  match_score: 7
+  summary: "The Rose Tattoo  is a three-act play written by Tennessee Williams in 1949 and 1950; after its Chicago premiere on December 29, 1950, he made further revisions to the play for its Broadway premiere on February 2, 1951, and its publication by New Directions the following month. A film adaptation was released in 1955. The Rose Tattoo tells the story of an Italian-American widow in Mississippi who has withdrawn from the world after her husband's death and expects her daughter to do the same.\nThe setting is a place in proximity to Biloxi. Jacob Adler stated that the story is disconnected from the culture of the Southern United States as the plot \"has almost no Southern connections\"."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Rose Tattoo
 
 *Revival play · opened 09 November 1966 at the Billy Rose Theatre, New York*
+
+## Summary
+
+The Rose Tattoo  is a three-act play written by Tennessee Williams in 1949 and 1950; after its Chicago premiere on December 29, 1950, he made further revisions to the play for its Broadway premiere on February 2, 1951, and its publication by New Directions the following month. A film adaptation was released in 1955. The Rose Tattoo tells the story of an Italian-American widow in Mississippi who has withdrawn from the world after her husband's death and expects her daughter to do the same.
+The setting is a place in proximity to Biloxi. Jacob Adler stated that the story is disconnected from the culture of the Southern United States as the plot "has almost no Southern connections".
 
 ## Run
 
@@ -34,8 +306,14 @@ sources:
 | Previewed from | — |
 | Closed | 1966-12-31 |
 | Performances | 62 |
-| Theatre | Billy Rose Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Billy Rose Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,7 +323,8 @@ sources:
 | Assunta | Nina Varela |
 | Bessie | Peggy Pope |
 | Bruno | Peter Falzone |
-| Child | Joanna Sandra Malatzky, Susan Carol Malatzky |
+| Child | Susan Carol Malatzky |
+| Child | Joanna Sandra Malatzky |
 | Doctor | Kevin O'Morrison |
 | Estelle Hohengarten | Marcie Hubert |
 | Father De Leo | Dino Terranova |
@@ -66,7 +345,15 @@ sources:
 | Violetta | Ruth Manning |
 | Vivi | Elena Christi |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -95,23 +382,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Ray Laine |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Tennessee Williams |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Rose Tattoo](https://en.wikipedia.org/wiki/The_Rose_Tattoo) (CC BY-SA).

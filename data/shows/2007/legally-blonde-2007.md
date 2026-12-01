@@ -1,30 +1,883 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5556"
 title: "Legally Blonde"
 slug: "legally-blonde-2007"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2007-04-29"
-closing_date: "2008-10-19"
-preview_date: null
-performances: 595
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Orpheum Theatre"
-  city: "New York"
-  id: "7812"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2007-04-29"
+  closing: "2008-10-19"
+counts:
+  previews: null
+  performances: 595
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Orpheum Theatre"
+      city: "New York"
+      start: "2007-04-29"
+      end: "2008-10-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Amber Efé"
+      person_id: "4220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandmaster Chad"
+      performer: "Andy Karl"
+      person_id: "4877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margot"
+      performer: "Annaleigh Ashford"
+      person_id: "5763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kristine"
+      performer: "April Berry"
+      person_id: "6415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Becky Gulsvig"
+      person_id: "8982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Beth Curry"
+      person_id: "10287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emmett Forrest"
+      performer: "Christian Borle"
+      person_id: "17807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pilar"
+      performer: "DeQuina Moore"
+      person_id: "22536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gaelen Gilliland"
+      person_id: "37490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jason Gillman"
+      person_id: "53123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jason Patrick Sands"
+      person_id: "53172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vivienne Kensington"
+      performer: "Kate Shindle"
+      person_id: "62127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kate Wetherhead"
+      person_id: "62139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kevin Pariseau"
+      person_id: "63699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elle Woods"
+      performer: "Laura Bell Bundy"
+      person_id: "64855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Serena"
+      performer: "Leslie Kritzer"
+      person_id: "66715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lindsay Nicole Chambers"
+      person_id: "67861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nikos"
+      performer: "Manuel Herrera"
+      person_id: "71916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carlos"
+      performer: "Matthew Risch\\"
+      person_id: "76761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Callahan"
+      performer: "Michael Rupert"
+      person_id: "79135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "DA Joyce Riley"
+      performer: "Michelle Kittrell"
+      person_id: "79426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Veronica"
+      performer: "Natalie Joy Johnson"
+      person_id: "83822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nick Kenkel"
+      person_id: "84677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brooke Wyndam"
+      performer: "Nikki Snelson"
+      person_id: "84852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Noah Weisberg"
+      person_id: "85064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paulette"
+      performer: "Orfeh +"
+      person_id: "86125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Paul Canaan"
+      person_id: "87499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Warner Huntington III"
+      performer: "Richard H Blake"
+      person_id: "92782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rod Harrelson"
+      person_id: "95256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rusty Mowery"
+      person_id: "97018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tracy Jai Edwards"
+      person_id: "106075"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger (additional arrangements)"
+      name: "Alex Lacamoire"
+      person_id: "2509"
+    - department: "music"
+      role: "orchestrator"
+      name: "Christopher Jahnke"
+      person_id: "18099"
+    - department: "music"
+      role: "music arranger"
+      name: "James Sampliner"
+      person_id: "52125"
+    - department: "music"
+      role: "associate conductor"
+      name: "Jason DeBord"
+      person_id: "53114"
+    - department: "music"
+      role: "lyricist"
+      name: "Laurence O'Keefe"
+      person_id: "65135"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Denis Jones"
+      person_id: "22941"
+    - department: "direction"
+      role: "choreographer"
+      name: "Jerry Mitchell"
+      person_id: "54992"
+    - department: "direction"
+      role: "associate director"
+      name: "Marc Bruni"
+      person_id: "71986"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Nick Kenkel"
+      person_id: "84677"
+    - department: "direction"
+      role: "fight director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "design"
+      role: "sound designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Corrine Merrill"
+      person_id: "19844"
+    - department: "design"
+      role: "hair designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "costume designer"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "make-up designer"
+      name: "Justen M Brosnan"
+      person_id: "61554"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Sky Switser"
+      person_id: "100399"
+  producers:
+    - role: "associate producer"
+      name: "Adam Zotovich"
+      person_id: "841"
+    - role: "producer"
+      name: "Cheryl Wiesenfeld"
+      person_id: "17520"
+    - role: "producer (in association with)"
+      name: "Dean Stolber"
+      person_id: "22595"
+    - role: "producer (fox theatricals)"
+      name: "Mike Isaacson"
+      person_id: "79602"
+  crew:
+    - role: "assistant stage manager (vacation substitute)"
+      name: "Charlene Speyerer"
+      person_id: "15846"
+    - role: "assistant stage manager"
+      name: "Kelly Stillwell"
+      person_id: "63109"
+    - role: "stage manager"
+      name: "Kimberly Russell"
+      person_id: "63860"
+    - role: "production stage manager"
+      name: "Kristen Harris"
+      person_id: "64135"
+  orchestra:
+    - instrument: "violin 1/concertmaster"
+      performer: "Antoine Silverman"
+      person_id: "6293"
+      chair: null
+    - instrument: "trumpet 2/flugelhorn"
+      performer: "Bud Burridge"
+      person_id: "13367"
+      chair: null
+    - instrument: "reed 1 (alto sax, flute, piccolo, clarinet, penny whistle)"
+      performer: "Chuck Wilson"
+      person_id: "18236"
+      chair: null
+    - instrument: "reed 2 (tenor sax, clarinet, flute, oboe, english horn)"
+      performer: "Dan Willis"
+      person_id: "20772"
+      chair: null
+    - instrument: "lead trumpet"
+      performer: "Dave Trigg"
+      person_id: "21456"
+      chair: null
+    - instrument: "drums, percussion, synthesizer"
+      performer: "Greg Joseph"
+      person_id: "41888"
+      chair: null
+    - instrument: "electric/acoustic guitars, mandolin"
+      performer: "John Putnam"
+      person_id: "58368"
+      chair: null
+    - instrument: "viola"
+      performer: "Jonathan Dinklage"
+      person_id: "59119"
+      chair: null
+    - instrument: "trombone"
+      performer: "Keith O'Quinn"
+      person_id: "63007"
+      chair: null
+    - instrument: "bass"
+      performer: "Mark Vanderpoel"
+      person_id: "74830"
+      chair: null
+    - instrument: "percussion, mallets, timpani, latin, electronic"
+      performer: "Pablo Rieppi"
+      person_id: "86533"
+      chair: null
+    - instrument: "cello"
+      performer: "Peter Sachon"
+      person_id: "89408"
+      chair: null
+    - instrument: "french horn"
+      performer: "Roger Wendt"
+      person_id: "95471"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2007-04-08"
+  last_week: "2008-10-19"
+  weeks: 81
+  total_gross: 56338126
+  total_attendance: 814072
+  total_performances: 595
+  average_ticket: 69.21
+  average_capacity_pct: 77.1
+  best_week: "2007-12-30"
+  best_week_gross: 1219488
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2007-04-08"
+      gross: 794498
+      attendance: 12683
+      capacity_pct: 96.85
+      performances: 0
+    - week: "2007-04-15"
+      gross: 721513
+      attendance: 12663
+      capacity_pct: 96.69
+      performances: 0
+    - week: "2007-04-22"
+      gross: 667355
+      attendance: 11134
+      capacity_pct: 97.16
+      performances: 0
+    - week: "2007-04-29"
+      gross: 608904
+      attendance: 12597
+      capacity_pct: 96.19
+      performances: 1
+    - week: "2007-05-06"
+      gross: 755967
+      attendance: 12748
+      capacity_pct: 94.23
+      performances: 8
+    - week: "2007-05-13"
+      gross: 840383
+      attendance: 12537
+      capacity_pct: 92.67
+      performances: 8
+    - week: "2007-05-20"
+      gross: 864430
+      attendance: 12009
+      capacity_pct: 88.77
+      performances: 8
+    - week: "2007-05-27"
+      gross: 866237
+      attendance: 11824
+      capacity_pct: 87.4
+      performances: 8
+    - week: "2007-06-03"
+      gross: 803312
+      attendance: 10941
+      capacity_pct: 80.88
+      performances: 8
+    - week: "2007-06-10"
+      gross: 857738
+      attendance: 11835
+      capacity_pct: 87.49
+      performances: 8
+    - week: "2007-06-17"
+      gross: 923677
+      attendance: 11701
+      capacity_pct: 86.49
+      performances: 8
+    - week: "2007-06-24"
+      gross: 1003282
+      attendance: 12688
+      capacity_pct: 93.79
+      performances: 8
+    - week: "2007-07-01"
+      gross: 906422
+      attendance: 11439
+      capacity_pct: 84.56
+      performances: 8
+    - week: "2007-07-08"
+      gross: 885417
+      attendance: 11597
+      capacity_pct: 85.73
+      performances: 8
+    - week: "2007-07-15"
+      gross: 939285
+      attendance: 11351
+      capacity_pct: 83.91
+      performances: 8
+    - week: "2007-07-22"
+      gross: 946840
+      attendance: 11381
+      capacity_pct: 84.13
+      performances: 8
+    - week: "2007-07-29"
+      gross: 1006075
+      attendance: 12058
+      capacity_pct: 89.13
+      performances: 8
+    - week: "2007-08-05"
+      gross: 1003305
+      attendance: 11777
+      capacity_pct: 87.06
+      performances: 8
+    - week: "2007-08-12"
+      gross: 949783
+      attendance: 10911
+      capacity_pct: 80.65
+      performances: 8
+    - week: "2007-08-19"
+      gross: 973641
+      attendance: 11777
+      capacity_pct: 87.06
+      performances: 8
+    - week: "2007-08-26"
+      gross: 889060
+      attendance: 10950
+      capacity_pct: 80.94
+      performances: 8
+    - week: "2007-09-02"
+      gross: 900393
+      attendance: 11424
+      capacity_pct: 84.45
+      performances: 8
+    - week: "2007-09-09"
+      gross: 576675
+      attendance: 7961
+      capacity_pct: 58.85
+      performances: 8
+    - week: "2007-09-16"
+      gross: 573963
+      attendance: 8117
+      capacity_pct: 60.0
+      performances: 8
+    - week: "2007-09-23"
+      gross: 601088
+      attendance: 8242
+      capacity_pct: 60.93
+      performances: 8
+    - week: "2007-09-30"
+      gross: 642717
+      attendance: 8650
+      capacity_pct: 63.94
+      performances: 8
+    - week: "2007-10-07"
+      gross: 793882
+      attendance: 10685
+      capacity_pct: 78.98
+      performances: 8
+    - week: "2007-10-14"
+      gross: 807471
+      attendance: 10981
+      capacity_pct: 81.17
+      performances: 8
+    - week: "2007-10-21"
+      gross: 830605
+      attendance: 10757
+      capacity_pct: 79.52
+      performances: 8
+    - week: "2007-10-28"
+      gross: 790255
+      attendance: 10344
+      capacity_pct: 76.46
+      performances: 8
+    - week: "2007-11-04"
+      gross: 637707
+      attendance: 10532
+      capacity_pct: 77.85
+      performances: 8
+    - week: "2007-11-11"
+      gross: 334025
+      attendance: 4488
+      capacity_pct: 66.35
+      performances: 4
+    - week: "2007-11-18"
+      gross: 0
+      attendance: 0
+      capacity_pct: 0.0
+      performances: 0
+    - week: "2007-11-25"
+      gross: 0
+      attendance: 0
+      capacity_pct: 0.0
+      performances: 0
+    - week: "2007-12-02"
+      gross: 616161
+      attendance: 7648
+      capacity_pct: 75.38
+      performances: 6
+    - week: "2007-12-09"
+      gross: 738889
+      attendance: 9393
+      capacity_pct: 69.43
+      performances: 8
+    - week: "2007-12-16"
+      gross: 613438
+      attendance: 7988
+      capacity_pct: 59.05
+      performances: 8
+    - week: "2007-12-23"
+      gross: 687767
+      attendance: 8840
+      capacity_pct: 65.35
+      performances: 8
+    - week: "2007-12-30"
+      gross: 1219488
+      attendance: 12829
+      capacity_pct: 94.83
+      performances: 8
+    - week: "2008-01-06"
+      gross: 759972
+      attendance: 10599
+      capacity_pct: 78.35
+      performances: 8
+    - week: "2008-01-13"
+      gross: 530107
+      attendance: 7793
+      capacity_pct: 57.61
+      performances: 8
+    - week: "2008-01-20"
+      gross: 668409
+      attendance: 9551
+      capacity_pct: 70.6
+      performances: 8
+    - week: "2008-01-27"
+      gross: 500477
+      attendance: 7522
+      capacity_pct: 55.6
+      performances: 8
+    - week: "2008-02-03"
+      gross: 437635
+      attendance: 7901
+      capacity_pct: 58.4
+      performances: 8
+    - week: "2008-02-10"
+      gross: 554401
+      attendance: 8211
+      capacity_pct: 60.7
+      performances: 8
+    - week: "2008-02-17"
+      gross: 738942
+      attendance: 10929
+      capacity_pct: 80.79
+      performances: 8
+    - week: "2008-02-24"
+      gross: 657708
+      attendance: 10438
+      capacity_pct: 77.16
+      performances: 8
+    - week: "2008-03-02"
+      gross: 493050
+      attendance: 8153
+      capacity_pct: 60.27
+      performances: 8
+    - week: "2008-03-09"
+      gross: 542019
+      attendance: 8465
+      capacity_pct: 62.57
+      performances: 8
+    - week: "2008-03-16"
+      gross: 676540
+      attendance: 10592
+      capacity_pct: 78.3
+      performances: 8
+    - week: "2008-03-23"
+      gross: 857369
+      attendance: 12531
+      capacity_pct: 92.63
+      performances: 8
+    - week: "2008-03-30"
+      gross: 844515
+      attendance: 12058
+      capacity_pct: 89.13
+      performances: 8
+    - week: "2008-04-06"
+      gross: 658223
+      attendance: 9832
+      capacity_pct: 72.68
+      performances: 8
+    - week: "2008-04-13"
+      gross: 620326
+      attendance: 9401
+      capacity_pct: 69.49
+      performances: 8
+    - week: "2008-04-20"
+      gross: 585571
+      attendance: 8877
+      capacity_pct: 65.62
+      performances: 8
+    - week: "2008-04-27"
+      gross: 719455
+      attendance: 10852
+      capacity_pct: 80.22
+      performances: 8
+    - week: "2008-05-04"
+      gross: 531418
+      attendance: 8425
+      capacity_pct: 62.28
+      performances: 8
+    - week: "2008-05-11"
+      gross: 463246
+      attendance: 7340
+      capacity_pct: 54.26
+      performances: 8
+    - week: "2008-05-18"
+      gross: 588736
+      attendance: 9460
+      capacity_pct: 69.93
+      performances: 8
+    - week: "2008-05-25"
+      gross: 564553
+      attendance: 8923
+      capacity_pct: 65.96
+      performances: 8
+    - week: "2008-06-01"
+      gross: 447897
+      attendance: 7867
+      capacity_pct: 58.15
+      performances: 8
+    - week: "2008-06-08"
+      gross: 590753
+      attendance: 9443
+      capacity_pct: 69.8
+      performances: 8
+    - week: "2008-06-15"
+      gross: 623515
+      attendance: 9982
+      capacity_pct: 73.79
+      performances: 8
+    - week: "2008-06-22"
+      gross: 740957
+      attendance: 11659
+      capacity_pct: 86.18
+      performances: 8
+    - week: "2008-06-29"
+      gross: 786888
+      attendance: 12247
+      capacity_pct: 90.53
+      performances: 8
+    - week: "2008-07-06"
+      gross: 701302
+      attendance: 12139
+      capacity_pct: 89.73
+      performances: 8
+    - week: "2008-07-13"
+      gross: 772920
+      attendance: 11323
+      capacity_pct: 83.7
+      performances: 8
+    - week: "2008-07-20"
+      gross: 855990
+      attendance: 12368
+      capacity_pct: 91.43
+      performances: 8
+    - week: "2008-07-27"
+      gross: 851934
+      attendance: 12584
+      capacity_pct: 93.02
+      performances: 8
+    - week: "2008-08-03"
+      gross: 843435
+      attendance: 12273
+      capacity_pct: 90.72
+      performances: 8
+    - week: "2008-08-10"
+      gross: 872303
+      attendance: 12016
+      capacity_pct: 88.82
+      performances: 8
+    - week: "2008-08-17"
+      gross: 820017
+      attendance: 11403
+      capacity_pct: 84.29
+      performances: 8
+    - week: "2008-08-24"
+      gross: 703931
+      attendance: 9890
+      capacity_pct: 73.11
+      performances: 8
+    - week: "2008-08-31"
+      gross: 726423
+      attendance: 10344
+      capacity_pct: 76.46
+      performances: 8
+    - week: "2008-09-07"
+      gross: 355830
+      attendance: 6751
+      capacity_pct: 49.9
+      performances: 8
+    - week: "2008-09-14"
+      gross: 407965
+      attendance: 8400
+      capacity_pct: 62.09
+      performances: 8
+    - week: "2008-09-21"
+      gross: 432876
+      attendance: 8303
+      capacity_pct: 61.38
+      performances: 8
+    - week: "2008-09-28"
+      gross: 406527
+      attendance: 8308
+      capacity_pct: 61.41
+      performances: 8
+    - week: "2008-10-05"
+      gross: 511864
+      attendance: 9375
+      capacity_pct: 69.3
+      performances: 8
+    - week: "2008-10-12"
+      gross: 664583
+      attendance: 11002
+      capacity_pct: 81.33
+      performances: 8
+    - week: "2008-10-19"
+      gross: 655896
+      attendance: 11062
+      capacity_pct: 81.77
+      performances: 8
+wikipedia:
+  title: "Legally Blonde (musical)"
+  url: "https://en.wikipedia.org/wiki/Legally_Blonde_%28musical%29"
+  pageid: 7496906
+  match_score: 13
+  summary: "Legally Blonde is a 2007 musical with music and lyrics by Laurence O'Keefe and Nell Benjamin and a book by Heather Hach. It is based on the novel Legally Blonde by Amanda Brown and the 2001 film of the same name.\nThe show tells the story of Elle Woods, a sorority girl who enrolls at Harvard Law School to win back her ex-boyfriend Warner. She discovers how her knowledge of the law can help others, and she successfully defends exercise queen Brooke Wyndham in a murder trial. Throughout the show, very few characters have faith in Elle, with the exception of her aesthetician Paulette, but she manages to surprise them when she defies expectations while staying true to herself.\nLegally Blonde premiered in pre-Broadway tryouts in San Francisco, California. In April 2007 the show moved to Broadway, opening to mixed reviews and disappointing sales. Jerry Mitchell directed and choreographed. The original cast starred Laura Bell Bundy as Elle, Christian Borle as Emmett, and Richard H. Blake as Warner. It received seven Tony nominations and ten Drama Desk nominations but did not win any. The West End production opened in January 2010 at the Savoy Theatre. The West End production was nominated …"
+  plot: "The members of UCLA's sorority Delta Nu congratulate their president, Elle Woods; Elle is expecting her boyfriend, Warner Huntington III, to propose marriage to her later that night. Led by Margot, Serena, and Pilar, the girls help Elle find the perfect dress for the occasion (\"Omigod You Guys\"). However, when Elle goes on her dinner date with Warner, he tells her that he needs to date someone more \"serious\" to boost his reputation and achieve his dream of becoming a Senator, and breaks up with her (\"Serious\"). He also tells her that his brother is at Yale Law along with his new wife, who is a Vanderbilt.\nElle is devastated and stays in her room for twelve days (\"Daughter of Delta Nu\"), but decides to follow Warner to Harvard Law School to prove that she can be serious. With help from her Delta Nu sister Kate, Elle studies for the LSAT. Instead of writing a personal essay, Elle bursts into the Harvard admission offices backed up by a squad of cheerleaders and frat boys. She is accepted after revealing she is motivated by love (\"What You Want\").\nAt Harvard, Elle's highly achieved classmates disapprove of her attire and personality, and the only person who is willing to help her is teaching assistant Emmett Forrest (\"The Harvard Variations\"). Following a suggestion from Elle's classmate, Vivienne Kensington, the conniving Professor Callahan kicks Elle out of his class because she did not read the case he assigned, and Emmett is unable to help her (\"Blood in the Water\"). Afterwards, Elle finds out that Vivienne is Warner's new girlfriend. This \"tragedy\" summons the apparitions of the sisters of Delta Nu who, acting as a Greek chorus visible and audible only to Elle, encourage her to stay positive (\"Positive\").\nElle, believing that being blonde is the problem, decides to become a brunette. At the nearby Hair Affair salon, Elle meets beautician and Hair Affair owner, Paulette Buonufonte. Paulette tells Elle that all bad hair decisions are motivated by love and reveals her dreams of meeting a handsome Irishman. Paulette encourages Elle not to give up or downplay her personal qualities (\"Ireland\"). At the salon, Vivienne, who is discussing a party planned for next Friday, unexpectedly gives Elle an invitation, telling her it is a costume party. Paulette gives Elle a costume for the party and more words of encouragement (\"Ireland (Reprise)\").\nWalking into the party dressed as a Playboy Bunny, Elle soon realizes that she was tricked by Vivienne, as no one else is wearing a costume. Despite this, she still seeks out Warner in an effort to win him back, but he remains unimpressed, only caring about her looks (\"Serious (Reprise)\"). Elle runs from the party, only to meet Emmett, who struggles to understand Elle's romantic problems. Emmett helps Elle assess her priorities, and she realizes her obsession with Warner is preventing her from gaining his respect. Freed from her need to please Warner, she defeats him in a classroom debate (\"Chip On My Shoulder\"). Elle helps Paulette get custody of her dog back from her ex-boyfriend, using legal jargon and demonstrating that she is beginning to understand law (\"Run Rufus Run / Elle Reflects\").\nWarner, Vivienne, and Enid win three of Callahan's four coveted internship positions. Warner proposes to Vivienne on the spot in front of Elle, and Vivienne accepts. Elle is devastated, but Emmett shows her the internship list, revealing Elle got an internship position as well. Elle realizes that she does not need a man to feel accepted in the world, and that all she needs is to believe in herself. Overjoyed, she celebrates, and eagerly anticipates the trial (\"So Much Better\").\n\nCallahan, Elle, Emmett, Vivienne, Warner, and Enid watch a workout video made by fitness queen Brooke Wyndham and her fitness team, while Callahan tells the legal team that Brooke is accused of murdering her billionaire husband (\"Whipped Into Shape\"). At the jail, the legal team is unable to get Brooke to tell them her alibi and she …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Legally Blonde
 
 *Original musical · opened 29 April 2007 at the Orpheum Theatre, New York*
+
+## Summary
+
+Legally Blonde is a 2007 musical with music and lyrics by Laurence O'Keefe and Nell Benjamin and a book by Heather Hach. It is based on the novel Legally Blonde by Amanda Brown and the 2001 film of the same name.
+The show tells the story of Elle Woods, a sorority girl who enrolls at Harvard Law School to win back her ex-boyfriend Warner. She discovers how her knowledge of the law can help others, and she successfully defends exercise queen Brooke Wyndham in a murder trial. Throughout the show, very few characters have faith in Elle, with the exception of her aesthetician Paulette, but she manages to surprise them when she defies expectations while staying true to herself.
+Legally Blonde premiered in pre-Broadway tryouts in San Francisco, California. In April 2007 the show moved to Broadway, opening to mixed reviews and disappointing sales. Jerry Mitchell directed and choreographed. The original cast starred Laura Bell Bundy as Elle, Christian Borle as Emmett, and Richard H. Blake as Warner. It received seven Tony nominations and ten Drama Desk nominations but did not win any. The West End production opened in January 2010 at the Savoy Theatre. The West End production was nominated …
 
 ## Run
 
@@ -34,8 +887,14 @@ sources:
 | Previewed from | — |
 | Closed | 2008-10-19 |
 | Performances | 595 |
-| Theatre | Orpheum Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Orpheum Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,13 +905,26 @@ sources:
 | DA Joyce Riley | Michelle Kittrell |
 | Elle Woods | Laura Bell Bundy |
 | Emmett Forrest | Christian Borle |
-| Ensemble | Amber Efé, Becky Gulsvig, Beth Curry, Gaelen Gilliland, Jason Gillman, Jason Patrick Sands, Kate Wetherhead, Kevin Pariseau, Nick Kenkel, Noah Weisberg, Paul Canaan, Rod Harrelson |
+| Ensemble | Beth Curry |
+| Ensemble | Gaelen Gilliland |
+| Ensemble | Amber Efé |
+| Ensemble | Jason Gillman |
+| Ensemble | Jason Patrick Sands |
+| Ensemble | Kate Wetherhead |
+| Ensemble | Kevin Pariseau |
+| Ensemble | Nick Kenkel |
+| Ensemble | Noah Weisberg |
+| Ensemble | Paul Canaan |
+| Ensemble | Becky Gulsvig |
+| Ensemble | Rod Harrelson |
 | Grandmaster Chad | Andy Karl |
 | Kristine | April Berry |
 | Margot | Annaleigh Ashford |
 | Nikos | Manuel Herrera |
 | Paulette | Orfeh + |
-| Performer | Lindsay Nicole Chambers, Rusty Mowery, Tracy Jai Edwards |
+| Performer | Tracy Jai Edwards |
+| Performer | Lindsay Nicole Chambers |
+| Performer | Rusty Mowery |
 | Pilar | DeQuina Moore |
 | Professor Callahan | Michael Rupert |
 | Serena | Leslie Kritzer |
@@ -60,7 +932,11 @@ sources:
 | Vivienne Kensington | Kate Shindle |
 | Warner Huntington III | Richard H Blake |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -162,16 +1038,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | synthesizer programmer | Leland Music Co |
 | technical supervisor | Smitty |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 81 |
+| First report | 2007-04-08 |
+| Last report | 2008-10-19 |
+| Total gross | $56,338,126 |
+| Paid attendance | 814,072 |
+| Reported performances | 595 |
+| Average ticket | $69.21 |
+| Average capacity | 77.1% |
+| Best week | 2007-12-30 · $1,219,488 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The members of UCLA's sorority Delta Nu congratulate their president, Elle Woods; Elle is expecting her boyfriend, Warner Huntington III, to propose marriage to her later that night. Led by Margot, Serena, and Pilar, the girls help Elle find the perfect dress for the occasion ("Omigod You Guys"). However, when Elle goes on her dinner date with Warner, he tells her that he needs to date someone more "serious" to boost his reputation and achieve his dream of becoming a Senator, and breaks up with her ("Serious"). He also tells her that his brother is at Yale Law along with his new wife, who is a Vanderbilt.
+Elle is devastated and stays in her room for twelve days ("Daughter of Delta Nu"), but decides to follow Warner to Harvard Law School to prove that she can be serious. With help from her Delta Nu sister Kate, Elle studies for the LSAT. Instead of writing a personal essay, Elle bursts into the Harvard admission offices backed up by a squad of cheerleaders and frat boys. She is accepted after revealing she is motivated by love ("What You Want").
+At Harvard, Elle's highly achieved classmates disapprove of her attire and personality, and the only person who is willing to help her is teaching assistant Emmett Forrest ("The Harvard Variations"). Following a suggestion from Elle's classmate, Vivienne Kensington, the conniving Professor Callahan kicks Elle out of his class because she did not read the case he assigned, and Emmett is unable to help her ("Blood in the Water"). Afterwards, Elle finds out that Vivienne is Warner's new girlfriend. This "tragedy" summons the apparitions of the sisters of Delta Nu who, acting as a Greek chorus visible and audible only to Elle, encourage her to stay positive ("Positive").
+Elle, believing that being blonde is the problem, decides to become a brunette. At the nearby Hair Affair salon, Elle meets beautician and Hair Affair owner, Paulette Buonufonte. Paulette tells Elle that all bad hair decisions are motivated by love and reveals her dreams of meeting a handsome Irishman. Paulette encourages Elle not to give up or downplay her personal qualities ("Ireland"). At the salon, Vivienne, who is discussing a party planned for next Friday, unexpectedly gives Elle an invitation, telling her it is a costume party. Paulette gives Elle a costume for the party and more words of encouragement ("Ireland (Reprise)").
+Walking into the party dressed as a Playboy Bunny, Elle soon realizes that she was tricked by Vivienne, as no one else is wearing a costume. Despite this, she still seeks out Warner in an effort to win him back, but he remains unimpressed, only caring about her looks ("Serious (Reprise)"). Elle runs from the party, only to meet Emmett, who struggles to understand Elle's romantic problems. Emmett helps Elle assess her priorities, and she realizes her obsession with Warner is preventing her from gaining his respect. Freed from her need to please Warner, she defeats him in a classroom debate ("Chip On My Shoulder"). Elle helps Paulette get custody of her dog back from her ex-boyfriend, using legal jargon and demonstrating that she is beginning to understand law ("Run Rufus Run / Elle Reflects").
+Warner, Vivienne, and Enid win three of Callahan's four coveted internship positions. Warner proposes to Vivienne on the spot in front of Elle, and Vivienne accepts. Elle is devastated, but Emmett shows her the internship list, revealing Elle got an internship position as well. Elle realizes that she does not need a man to feel accepted in the world, and that all she needs is to believe in herself. Overjoyed, she celebrates, and eagerly anticipates the trial ("So Much Better").
+
+Callahan, Elle, Emmett, Vivienne, Warner, and Enid watch a workout video made by fitness queen Brooke Wyndham and her fitness team, while Callahan tells the legal team that Brooke is accused of murdering her billionaire husband ("Whipped Into Shape"). At the jail, the legal team is unable to get Brooke to tell them her alibi and she …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Legally Blonde (musical)](https://en.wikipedia.org/wiki/Legally_Blonde_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

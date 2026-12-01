@@ -1,25 +1,309 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320162"
 title: "Sideshow"
 slug: "sideshow-1931"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1931-05-15"
-closing_date: "1931-05-15"
-preview_date: null
-performances: 1
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Craig Theatre"
-  city: "New York"
-  id: "7202"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1931-05-15"
+  closing: "1931-05-15"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Craig Theatre"
+      city: "New York"
+      start: "1931-05-15"
+      end: "1931-05-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "First Sheik"
+      performer: "Arthur Forshaw"
+      person_id: "6997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie Baker"
+      performer: "Clinton E Lunt"
+      person_id: "19159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike"
+      performer: "Cyril Hardwicke"
+      person_id: "20263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dot"
+      performer: "Dorothy McDermid"
+      person_id: "25279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Southworth"
+      person_id: "25404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elizabeth K Towne"
+      person_id: "29631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mamie"
+      performer: "Elizabeth Sullivan"
+      person_id: "29765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Emily Francis"
+      person_id: "30699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally"
+      performer: "Esther Ostrom"
+      person_id: "31875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emma"
+      performer: "Ethel Dodds"
+      person_id: "32000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lulu"
+      performer: "Frances Vincent"
+      person_id: "34859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Young"
+      person_id: "39635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hal"
+      performer: "Harry Larson"
+      person_id: "44160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Henry Gently"
+      person_id: "46143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Balloon-Man"
+      performer: "Howard Jones"
+      person_id: "47448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pete"
+      performer: "Howard Stone"
+      person_id: "47546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Mack"
+      person_id: "51854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lois Baker"
+      performer: "Jane Miller"
+      person_id: "52692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Child"
+      performer: "Jean Zemmer"
+      person_id: "53815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kathryn Miller"
+      person_id: "62666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry Hogan"
+      performer: "Kenneth Henderson"
+      person_id: "63358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lillian White"
+      person_id: "67587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Woman"
+      performer: "Loretta Locher"
+      person_id: "68599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty"
+      performer: "Margaret Brooke Sullivan"
+      person_id: "72317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Child"
+      performer: "Marie Gustke"
+      person_id: "73497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slim"
+      performer: "Marvin LaDuc"
+      person_id: "75474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Baker"
+      performer: "Nell Jane Damon"
+      person_id: "84220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rose Gustke"
+      person_id: "96121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Roy Fuller"
+      person_id: "96531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Sheik"
+      performer: "Tom Sanders"
+      person_id: "105597"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Carl Beitell Smith"
+      person_id: "14226"
+  producers:
+    - role: "producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Sideshow
@@ -34,8 +318,14 @@ sources:
 | Previewed from | — |
 | Closed | 1931-05-15 |
 | Performances | 1 |
-| Theatre | Craig Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Craig Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,7 +337,16 @@ sources:
 | Dot | Dorothy McDermid |
 | Eddie Baker | Clinton E Lunt |
 | Emma | Ethel Dodds |
-| Ensemble | Dorothy Southworth, Elizabeth K Towne, Emily Francis, George Young, Henry Gently, James Mack, Kathryn Miller, Lillian White, Rose Gustke, Roy Fuller |
+| Ensemble | Dorothy Southworth |
+| Ensemble | Elizabeth K Towne |
+| Ensemble | Emily Francis |
+| Ensemble | George Young |
+| Ensemble | Henry Gently |
+| Ensemble | James Mack |
+| Ensemble | Kathryn Miller |
+| Ensemble | Lillian White |
+| Ensemble | Rose Gustke |
+| Ensemble | Roy Fuller |
 | First Child | Jean Zemmer |
 | First Sheik | Arthur Forshaw |
 | Hal | Harry Larson |
@@ -63,7 +362,15 @@ sources:
 | Second Sheik | Tom Sanders |
 | Slim | Marvin LaDuc |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -71,11 +378,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Carl Beitell Smith |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Walter Hartwig |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -83,18 +402,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Carl Beitell Smith |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,554 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311726"
 title: "Inherit the Wind"
 slug: "inherit-the-wind-1996"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1996-04-04"
-closing_date: "1996-05-12"
-preview_date: null
-performances: 45
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1996-04-04"
+  closing: "1996-05-12"
+counts:
+  previews: null
+  performances: 45
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1996-04-04"
+      end: "1996-05-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mother"
+      performer: "Alice Connorton"
+      person_id: "3208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Melinda"
+      performer: "Allie Calnan"
+      person_id: "3844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "E. K. Hornbeck"
+      performer: "Anthony Heald"
+      person_id: "6177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Brady"
+      performer: "Bette Henritze"
+      person_id: "10418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hurdy Gurdy Man"
+      performer: "Bill Corritore"
+      person_id: "11086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bill Corry"
+      person_id: "11087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Brad Fairbanks"
+      person_id: "12562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Brett LaRose"
+      person_id: "12779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matthew Harrison Brady"
+      performer: "Charles Durning"
+      person_id: "16205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles Prior"
+      person_id: "16858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Goodfellow"
+      performer: "Clement Fowler"
+      person_id: "18962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timmy"
+      performer: "Craig Lawlor"
+      person_id: "19975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Bannister"
+      performer: "David Dossey"
+      person_id: "21675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dawn Jamieson"
+      person_id: "22483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reuter's Man"
+      performer: "Dominic Cuskern"
+      person_id: "23872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dunlap"
+      performer: "Fred Burrell"
+      person_id: "36332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertram Cates"
+      performer: "Garret Dillahunt"
+      person_id: "37625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Drummond"
+      performer: "George C Scott"
+      person_id: "38473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Glenn Gehweiler"
+      person_id: "40968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Davenport"
+      performer: "Herndon Lackey"
+      person_id: "46885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Y. Esterbrook"
+      performer: "J R Horne"
+      person_id: "49706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jeff Berry"
+      person_id: "54139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joe Gioco"
+      person_id: "56329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sillers"
+      performer: "John Griesemer"
+      person_id: "57590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Kinsherf"
+      person_id: "57888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Lenartz"
+      person_id: "57970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Blair"
+      performer: "Joyce Lynn O'Connor"
+      person_id: "60530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Judith Stambler"
+      person_id: "60741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rachel Brown"
+      performer: "Kate Forbes"
+      person_id: "62031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Katherine De Boda"
+      person_id: "62233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cooper"
+      performer: "Kenneth P Strong"
+      person_id: "63412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Finney"
+      performer: "Kevin McClarnon"
+      person_id: "63677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mark C Tafoya"
+      person_id: "74597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Krebs"
+      performer: "Marylouise Burke"
+      person_id: "76402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Lehrer"
+      person_id: "78891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge"
+      performer: "Michael Lombard"
+      person_id: "78907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Platt"
+      performer: "Norman Snow"
+      person_id: "85496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howard"
+      performer: "Paul F Dano"
+      person_id: "87591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. McLain"
+      performer: "Prudence Wright Holmes"
+      person_id: "90467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor"
+      performer: "Reathel Bean"
+      person_id: "91845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rich Heraty"
+      person_id: "92439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vendor"
+      performer: "Robert Jiménez"
+      person_id: "94311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elijah"
+      performer: "Ronn K Smith"
+      person_id: "95843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "\"I\" Sam Andrew"
+      person_id: "98026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sewell Whitney"
+      person_id: "99364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Timothy Sozen"
+      person_id: "105105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Jeremiah Brown"
+      performer: "Tom Aldredge"
+      person_id: "105275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meeker"
+      performer: "Tom Stechschulte"
+      person_id: "105624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "E. K. Hornbeck"
+      performer: "Tony Randall"
+      person_id: "105952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William York Hyde"
+      person_id: "111738"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "John Tillinger"
+      person_id: "58682"
+    - department: "design"
+      role: "sound designer"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "David M Schulman"
+      person_id: "22019"
+    - department: "design"
+      role: "scenic designer"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "costume designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "John McKernon"
+      person_id: "58124"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Murrell Horton"
+      person_id: "83075"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "executive producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
+  crew:
+    - role: "stage manager"
+      name: "Jill Rendall"
+      person_id: "55404"
+    - role: "production stage manager"
+      name: "Hare"
+      person_id: "112063"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1996-03-03"
+  last_week: "1996-05-12"
+  weeks: 11
+  total_gross: 2883421
+  total_attendance: 65270
+  total_performances: 45
+  average_ticket: 44.18
+  average_capacity_pct: 71.2
+  best_week: "1996-04-14"
+  best_week_gross: 380867
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1996-03-03"
+      gross: 221249
+      attendance: 5661
+      capacity_pct: 76.73
+      performances: 0
+    - week: "1996-03-10"
+      gross: 257286
+      attendance: 6779
+      capacity_pct: 80.4
+      performances: 0
+    - week: "1996-03-17"
+      gross: 207756
+      attendance: 5178
+      capacity_pct: 61.41
+      performances: 0
+    - week: "1996-03-24"
+      gross: 262354
+      attendance: 5801
+      capacity_pct: 68.8
+      performances: 0
+    - week: "1996-03-31"
+      gross: 303727
+      attendance: 6666
+      capacity_pct: 79.06
+      performances: 0
+    - week: "1996-04-07"
+      gross: 307634
+      attendance: 6433
+      capacity_pct: 76.29
+      performances: 5
+    - week: "1996-04-14"
+      gross: 380867
+      attendance: 7984
+      capacity_pct: 94.69
+      performances: 8
+    - week: "1996-04-21"
+      gross: 291696
+      attendance: 6724
+      capacity_pct: 79.74
+      performances: 8
+    - week: "1996-04-28"
+      gross: 313772
+      attendance: 6816
+      capacity_pct: 80.83
+      performances: 8
+    - week: "1996-05-05"
+      gross: 252017
+      attendance: 5237
+      capacity_pct: 62.11
+      performances: 8
+    - week: "1996-05-12"
+      gross: 85063
+      attendance: 1991
+      capacity_pct: 23.61
+      performances: 8
+wikipedia:
+  title: "Inherit the Wind (play)"
+  url: "https://en.wikipedia.org/wiki/Inherit_the_Wind_%28play%29"
+  pageid: 22653185
+  match_score: 8
+  summary: "Inherit the Wind is an American play by Jerome Lawrence and Robert Edwin Lee, which debuted in Dallas under the direction of Margo Jones in 1955. The story fictionalizes the 1925 Scopes trial as a means to discuss the then-contemporary McCarthy trials."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Inherit the Wind
 
 *Revival play · opened 04 April 1996 at the Royale Theatre, New York*
+
+## Summary
+
+Inherit the Wind is an American play by Jerome Lawrence and Robert Edwin Lee, which debuted in Dallas under the direction of Margo Jones in 1955. The story fictionalizes the 1925 Scopes trial as a means to discuss the then-contemporary McCarthy trials.
 
 ## Run
 
@@ -34,8 +558,14 @@ sources:
 | Previewed from | — |
 | Closed | 1996-05-12 |
 | Performances | 45 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,9 +574,28 @@ sources:
 | Bertram Cates | Garret Dillahunt |
 | Cooper | Kenneth P Strong |
 | Dunlap | Fred Burrell |
-| E. K. Hornbeck | Anthony Heald, Tony Randall |
+| E. K. Hornbeck | Tony Randall |
+| E. K. Hornbeck | Anthony Heald |
 | Elijah | Ronn K Smith |
-| Ensemble | "I" Sam Andrew, Bill Corry, Brad Fairbanks, Brett LaRose, Charles Prior, Dawn Jamieson, Glenn Gehweiler, Jeff Berry, Joe Gioco, John Kinsherf, John Lenartz, Judith Stambler, Katherine De Boda, Mark C Tafoya, Michael Lehrer, Rich Heraty, Sewell Whitney, Timothy Sozen, William York Hyde |
+| Ensemble | Timothy Sozen |
+| Ensemble | Bill Corry |
+| Ensemble | William York Hyde |
+| Ensemble | Brad Fairbanks |
+| Ensemble | Brett LaRose |
+| Ensemble | Charles Prior |
+| Ensemble | Dawn Jamieson |
+| Ensemble | Glenn Gehweiler |
+| Ensemble | Jeff Berry |
+| Ensemble | Joe Gioco |
+| Ensemble | John Kinsherf |
+| Ensemble | John Lenartz |
+| Ensemble | Judith Stambler |
+| Ensemble | Katherine De Boda |
+| Ensemble | Mark C Tafoya |
+| Ensemble | Michael Lehrer |
+| Ensemble | Rich Heraty |
+| Ensemble | "I" Sam Andrew |
+| Ensemble | Sewell Whitney |
 | Finney | Kevin McClarnon |
 | Harry Y. Esterbrook | J R Horne |
 | Henry Drummond | George C Scott |
@@ -73,7 +622,15 @@ sources:
 | Tom Davenport | Herndon Lackey |
 | Vendor | Robert Jiménez |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -111,6 +668,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Hare |
 | stage manager | Jill Rendall |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -120,17 +681,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 1996-03-03 |
+| Last report | 1996-05-12 |
+| Total gross | $2,883,421 |
+| Paid attendance | 65,270 |
+| Reported performances | 45 |
+| Average ticket | $44.18 |
+| Average capacity | 71.2% |
+| Best week | 1996-04-14 · $380,867 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Inherit the Wind (play)](https://en.wikipedia.org/wiki/Inherit_the_Wind_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

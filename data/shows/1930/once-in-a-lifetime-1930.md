@@ -1,30 +1,379 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315539"
 title: "Once in a Lifetime"
 slug: "once-in-a-lifetime-1930"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1930-09-24"
-closing_date: null
-preview_date: null
-performances: 406
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1930-09-24"
+  closing: null
+counts:
+  previews: null
+  performances: 406
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1930-09-24"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "One of Three Scenario Writers"
+      performer: "Burton Mallory"
+      person_id: "13581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herman Glogauer"
+      performer: "Charles Halton"
+      person_id: "16434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Fontaine's Chauffer"
+      performer: "Charles Mack"
+      person_id: "16679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cigarette Girl"
+      performer: "Clara Waring"
+      person_id: "18549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Leigh's Maid"
+      performer: "Dorothy Talbot"
+      person_id: "25426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leading Man"
+      performer: "Edward Loud"
+      person_id: "28089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page"
+      performer: "Edwin Mills"
+      person_id: "28549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florabel Leigh"
+      performer: "Eugenie Frontai"
+      person_id: "32506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Walker"
+      performer: "Frances E Brandt"
+      person_id: "34607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid"
+      performer: "Frances Thress"
+      person_id: "34846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of Three Scenario Writers"
+      performer: "George Casselberry"
+      person_id: "38500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lawrence Vail"
+      performer: "George S Kaufman"
+      person_id: "39348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Script Girl"
+      performer: "Georgia MacKinnon"
+      person_id: "39738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry Hyland"
+      performer: "Grant Mills"
+      person_id: "41815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Flick"
+      performer: "Harold Grau"
+      person_id: "43292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Lewis"
+      performer: "Hugh O'Connell"
+      person_id: "47720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop"
+      performer: "Irving Morrow"
+      person_id: "48787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Electrician"
+      performer: "Jack Williams"
+      person_id: "50756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Voice Pupil"
+      performer: "Jane Buchanan"
+      person_id: "52494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phyllis Fontaine"
+      performer: "Janet Currie"
+      person_id: "52847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "May Daniels"
+      performer: "Jean Dixon"
+      person_id: "53521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Electrician"
+      performer: "John O Hewitt"
+      person_id: "58266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of Three Scenario Writers"
+      performer: "Kempton Race"
+      person_id: "63130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Leighton"
+      performer: "Leona Maricle"
+      person_id: "66311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Weisskopf"
+      performer: "Louis Cruger"
+      person_id: "69030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernest"
+      performer: "Marc Loebell"
+      person_id: "72028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Fontaine's Maid"
+      performer: "Marie Ferguson"
+      person_id: "73453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter"
+      performer: "Oscar Polk"
+      person_id: "86258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coat Check Girl"
+      performer: "Otis Schaefer"
+      person_id: "86321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellboy"
+      performer: "Payson Crane"
+      person_id: "88341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George's Secretary"
+      performer: "Robert Ryder"
+      person_id: "94765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Walker"
+      performer: "Sally Phipps"
+      person_id: "97970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Hobart"
+      performer: "Spring Byington"
+      person_id: "100710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page"
+      performer: "Stanley Fitzpatrick"
+      person_id: "100870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Chasen"
+      performer: "Virginia Hawkins"
+      person_id: "107897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rudolph Kammerling"
+      performer: "Walter Dreher"
+      person_id: "109023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meterstein"
+      performer: "William McFadden"
+      person_id: "111148"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "design"
+      role: "scenic designer"
+      name: "Cirker  Robbins"
+      person_id: "18277"
+  producers: []
+  crew:
+    - role: "assistant stage manager"
+      name: "Jack Williams"
+      person_id: "50756"
+    - role: "stage manager"
+      name: "Robert B Sinclair"
+      person_id: "93721"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Once in a Lifetime (play)"
+  url: "https://en.wikipedia.org/wiki/Once_in_a_Lifetime_%28play%29"
+  pageid: 20684325
+  match_score: 13
+  summary: "Once in a Lifetime is a 1930 play by Moss Hart and George S. Kaufman, the first of eight on which they collaborated in the 1930s.\nHart wrote the original three-act play in 1929. When he shopped it around, producer Sam Harris arranged for Kaufman to work with Hart on several revisions and rewrites.\nHart was a 25-year-old unknown at the time. Kaufman was quite renowned, and it was his name on the marquee which drew in the audiences. At the end of the Broadway opening night, a resounding success which received numerous curtain calls, Kaufman stepped forward and gave a one-line curtain speech, \"I would like this audience to know that eighty percent of this play is Moss Hart.\""
+  plot: "A satirical comedy, Once in a Lifetime focuses on the effect talking pictures have on the entertainment industry. When the New York City vaudevillean team of Jerry Hyland, May Daniels, and George Lewis find themselves in a faltering vaudeville act, they decide to head west and present themselves as elocution experts in the hope someone will hire them to train actors unaccustomed to speaking on screen. On the train they meet gossip columnist Helen Hobart, who introduces them to megalomaniac film mogul Herman Glogauer when they arrive in Hollywood.\nThe trio's misadventures include encounters with Lawrence Vail, a New York City playwright driven to distraction and eventually a sanatorium by studio bureaucracy and a lack of work to keep him busy; silent screen beauties Phyllis Fontaine and Florabel Leigh, whose voices sound like nails on a blackboard; two pages in 18th-century dress who periodically arrive carrying placards with announcements about Glogauer's latest doings; a ditzy receptionist who wears an evening gown to work; and aspiring actress (and proverbial dumb blonde) Susan Walker and her chaperoning stage mother.\nDimwitted George becomes a director who shoots the wrong script, forgets to turn on the soundstage lights, and audibly cracks nuts during filming, yet his movie is called a masterpiece and he is declared a genius by trend-conscious journalists who believe he is ahead of his time."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Once in a Lifetime
 
 *Original play · opened 24 September 1930 at the Music Box Theatre, New York*
+
+## Summary
+
+Once in a Lifetime is a 1930 play by Moss Hart and George S. Kaufman, the first of eight on which they collaborated in the 1930s.
+Hart wrote the original three-act play in 1929. When he shopped it around, producer Sam Harris arranged for Kaufman to work with Hart on several revisions and rewrites.
+Hart was a 25-year-old unknown at the time. Kaufman was quite renowned, and it was his name on the marquee which drew in the audiences. At the end of the Broadway opening night, a resounding success which received numerous curtain calls, Kaufman stepped forward and gave a one-line curtain speech, "I would like this audience to know that eighty percent of this play is Moss Hart."
 
 ## Run
 
@@ -34,8 +383,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 406 |
-| Theatre | Music Box Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,7 +402,8 @@ sources:
 | Bridesmaid | Frances Thress |
 | Cigarette Girl | Clara Waring |
 | Coat Check Girl | Otis Schaefer |
-| Electrician | Jack Williams, John O Hewitt |
+| Electrician | Jack Williams |
+| Electrician | John O Hewitt |
 | Ernest | Marc Loebell |
 | Florabel Leigh | Eugenie Frontai |
 | George Lewis | Hugh O'Connell |
@@ -66,8 +422,11 @@ sources:
 | Miss Leighton | Leona Maricle |
 | Mr. Flick | Harold Grau |
 | Mrs. Walker | Frances E Brandt |
-| One of Three Scenario Writers | Burton Mallory, George Casselberry, Kempton Race |
-| Page | Edwin Mills, Stanley Fitzpatrick |
+| One of Three Scenario Writers | Burton Mallory |
+| One of Three Scenario Writers | George Casselberry |
+| One of Three Scenario Writers | Kempton Race |
+| Page | Stanley Fitzpatrick |
+| Page | Edwin Mills |
 | Phyllis Fontaine | Janet Currie |
 | Porter | Oscar Polk |
 | Rudolph Kammerling | Walter Dreher |
@@ -75,7 +434,15 @@ sources:
 | Susan Walker | Sally Phipps |
 | Weisskopf | Louis Cruger |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -103,6 +470,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Jack Williams |
 | stage manager | Robert B Sinclair |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -110,18 +481,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | George S Kaufman |
 | theatre owner / operator | Sam H Harris |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A satirical comedy, Once in a Lifetime focuses on the effect talking pictures have on the entertainment industry. When the New York City vaudevillean team of Jerry Hyland, May Daniels, and George Lewis find themselves in a faltering vaudeville act, they decide to head west and present themselves as elocution experts in the hope someone will hire them to train actors unaccustomed to speaking on screen. On the train they meet gossip columnist Helen Hobart, who introduces them to megalomaniac film mogul Herman Glogauer when they arrive in Hollywood.
+The trio's misadventures include encounters with Lawrence Vail, a New York City playwright driven to distraction and eventually a sanatorium by studio bureaucracy and a lack of work to keep him busy; silent screen beauties Phyllis Fontaine and Florabel Leigh, whose voices sound like nails on a blackboard; two pages in 18th-century dress who periodically arrive carrying placards with announcements about Glogauer's latest doings; a ditzy receptionist who wears an evening gown to work; and aspiring actress (and proverbial dumb blonde) Susan Walker and her chaperoning stage mother.
+Dimwitted George becomes a director who shoots the wrong script, forgets to turn on the soundstage lights, and audibly cracks nuts during filming, yet his movie is called a masterpiece and he is declared a genius by trend-conscious journalists who believe he is ahead of his time.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Once in a Lifetime (play)](https://en.wikipedia.org/wiki/Once_in_a_Lifetime_%28play%29) (CC BY-SA).

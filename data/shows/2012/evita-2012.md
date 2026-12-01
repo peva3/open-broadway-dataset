@@ -1,30 +1,624 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-329799"
 title: "Evita"
 slug: "evita-2012"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "2012-04-05"
-closing_date: "2013-01-26"
-preview_date: "2012-03-12"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Marquis Theatre"
-  city: "New York"
-  id: "7040"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: "2012-03-12"
+  opening: "2012-04-05"
+  closing: "2013-01-26"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Marquis Theatre"
+      city: "New York"
+      start: "2012-04-05"
+      end: "2013-01-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Aleks Pevec"
+      person_id: "2420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alex Michael Stoll"
+      person_id: "2522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ashley Amber"
+      person_id: "7463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bahiyah Sayyed Gaines"
+      person_id: "8077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Brad Little"
+      person_id: "12575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bradley Dean"
+      person_id: "12611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eva Perón"
+      performer: "Christina DeCicco"
+      person_id: "17858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Colin Cunliffe"
+      person_id: "19308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Constantine Germanacos"
+      person_id: "19630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Daniel Torres"
+      person_id: "21079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eva Peron"
+      performer: "Elena Roger"
+      person_id: "29255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Emily Mechler"
+      person_id: "30748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eric L Christian"
+      person_id: "31185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Erica Mansfield"
+      person_id: "31305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Lee Andrews"
+      person_id: "39020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Isabela Moner"
+      person_id: "48954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jennie Ford"
+      person_id: "54457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jessica Lea Patty"
+      person_id: "55177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Johnny Stellard"
+      person_id: "58975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kristie Dale Sanders"
+      person_id: "64149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kristine Covillo"
+      person_id: "64180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Laurel Harris"
+      person_id: "65051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Margot de+la+Barre"
+      person_id: "72900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Matt Wall"
+      person_id: "76639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magaldi"
+      performer: "Max von Essen"
+      person_id: "77447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Melanie Field"
+      person_id: "78039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juan Peron"
+      performer: "Michael Cerveris"
+      person_id: "78530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michaeljon Slinger"
+      person_id: "79322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nick Kenkel"
+      person_id: "84677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mistress"
+      performer: "Rachel Potter"
+      person_id: "90864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Che"
+      performer: "Ricky Martin"
+      person_id: "93380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sydney Morton"
+      person_id: "102561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Timothy Shew"
+      person_id: "105103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wendi Bergamini"
+      person_id: "109679"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "orchestrator"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "dance arranger"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "music supervisory and director"
+      name: "Kristen Blodgette"
+      person_id: "64130"
+    - department: "direction"
+      role: "director"
+      name: "Michael Grandage"
+      person_id: "78724"
+    - department: "direction"
+      role: "choreographer"
+      name: "Rob Ashford"
+      person_id: "93578"
+    - department: "design"
+      role: "scenic and costume designer"
+      name: "Christopher Oram"
+      person_id: "18129"
+    - department: "design"
+      role: "sound designer"
+      name: "Mick Potter"
+      person_id: "79472"
+    - department: "design"
+      role: "lighting designer"
+      name: "Neil Austin"
+      person_id: "84098"
+    - department: "design"
+      role: "wig and hair designer"
+      name: "Richard Mawbey"
+      person_id: "92966"
+    - department: "design"
+      role: "projection designer"
+      name: "Zachary Spicer"
+      person_id: "112485"
+  producers:
+    - role: "producer"
+      name: "Adam Zotovich"
+      person_id: "841"
+    - role: "producer (thousand stars production)"
+      name: "Tony Marion"
+      person_id: "105927"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2012-03-18"
+  last_week: "2013-01-27"
+  weeks: 46
+  total_gross: 52678175
+  total_attendance: 474853
+  total_performances: 337
+  average_ticket: 110.94
+  average_capacity_pct: 81.5
+  best_week: "2012-05-20"
+  best_week_gross: 1586902
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2012-03-18"
+      gross: 1167685
+      attendance: 9282
+      capacity_pct: 98.91
+      performances: 0
+    - week: "2012-03-25"
+      gross: 1410635
+      attendance: 11483
+      capacity_pct: 91.78
+      performances: 0
+    - week: "2012-04-01"
+      gross: 1424700
+      attendance: 11936
+      capacity_pct: 95.4
+      performances: 0
+    - week: "2012-04-08"
+      gross: 1271544
+      attendance: 12429
+      capacity_pct: 99.34
+      performances: 4
+    - week: "2012-04-15"
+      gross: 1505759
+      attendance: 12541
+      capacity_pct: 97.25
+      performances: 8
+    - week: "2012-04-22"
+      gross: 1488498
+      attendance: 12027
+      capacity_pct: 93.26
+      performances: 8
+    - week: "2012-04-29"
+      gross: 1515746
+      attendance: 12086
+      capacity_pct: 93.72
+      performances: 8
+    - week: "2012-05-06"
+      gross: 1533055
+      attendance: 12275
+      capacity_pct: 95.18
+      performances: 8
+    - week: "2012-05-13"
+      gross: 1529144
+      attendance: 12125
+      capacity_pct: 94.02
+      performances: 8
+    - week: "2012-05-20"
+      gross: 1586902
+      attendance: 12515
+      capacity_pct: 97.05
+      performances: 8
+    - week: "2012-05-27"
+      gross: 1567080
+      attendance: 12362
+      capacity_pct: 95.86
+      performances: 8
+    - week: "2012-06-03"
+      gross: 1360168
+      attendance: 11069
+      capacity_pct: 85.83
+      performances: 8
+    - week: "2012-06-10"
+      gross: 1387065
+      attendance: 11492
+      capacity_pct: 89.11
+      performances: 8
+    - week: "2012-06-17"
+      gross: 1238442
+      attendance: 10262
+      capacity_pct: 79.58
+      performances: 8
+    - week: "2012-06-24"
+      gross: 1219699
+      attendance: 10222
+      capacity_pct: 79.26
+      performances: 8
+    - week: "2012-07-01"
+      gross: 1191200
+      attendance: 10361
+      capacity_pct: 80.34
+      performances: 8
+    - week: "2012-07-08"
+      gross: 643663
+      attendance: 8902
+      capacity_pct: 69.03
+      performances: 8
+    - week: "2012-07-15"
+      gross: 1212448
+      attendance: 11033
+      capacity_pct: 85.55
+      performances: 8
+    - week: "2012-07-22"
+      gross: 1039330
+      attendance: 9365
+      capacity_pct: 72.62
+      performances: 8
+    - week: "2012-07-29"
+      gross: 1253587
+      attendance: 11164
+      capacity_pct: 86.57
+      performances: 8
+    - week: "2012-08-05"
+      gross: 1020443
+      attendance: 9380
+      capacity_pct: 72.74
+      performances: 8
+    - week: "2012-08-12"
+      gross: 737920
+      attendance: 10002
+      capacity_pct: 77.56
+      performances: 8
+    - week: "2012-08-19"
+      gross: 1039196
+      attendance: 10102
+      capacity_pct: 78.33
+      performances: 8
+    - week: "2012-08-26"
+      gross: 1012152
+      attendance: 9834
+      capacity_pct: 76.26
+      performances: 8
+    - week: "2012-09-02"
+      gross: 1104048
+      attendance: 10235
+      capacity_pct: 79.37
+      performances: 8
+    - week: "2012-09-09"
+      gross: 1127304
+      attendance: 10893
+      capacity_pct: 84.47
+      performances: 8
+    - week: "2012-09-16"
+      gross: 1174627
+      attendance: 11467
+      capacity_pct: 88.92
+      performances: 8
+    - week: "2012-09-23"
+      gross: 1045494
+      attendance: 10058
+      capacity_pct: 77.99
+      performances: 8
+    - week: "2012-09-30"
+      gross: 1061157
+      attendance: 10152
+      capacity_pct: 78.72
+      performances: 8
+    - week: "2012-10-07"
+      gross: 1084321
+      attendance: 10281
+      capacity_pct: 79.72
+      performances: 8
+    - week: "2012-10-14"
+      gross: 1185495
+      attendance: 11138
+      capacity_pct: 86.37
+      performances: 8
+    - week: "2012-10-21"
+      gross: 1198969
+      attendance: 11206
+      capacity_pct: 86.9
+      performances: 8
+    - week: "2012-10-28"
+      gross: 1040801
+      attendance: 10003
+      capacity_pct: 77.57
+      performances: 8
+    - week: "2012-11-04"
+      gross: 642500
+      attendance: 6515
+      capacity_pct: 80.83
+      performances: 5
+    - week: "2012-11-11"
+      gross: 864021
+      attendance: 8221
+      capacity_pct: 63.75
+      performances: 8
+    - week: "2012-11-18"
+      gross: 828669
+      attendance: 8072
+      capacity_pct: 62.59
+      performances: 8
+    - week: "2012-11-25"
+      gross: 1012795
+      attendance: 8758
+      capacity_pct: 67.91
+      performances: 8
+    - week: "2012-12-02"
+      gross: 846483
+      attendance: 8087
+      capacity_pct: 62.71
+      performances: 8
+    - week: "2012-12-09"
+      gross: 920994
+      attendance: 8243
+      capacity_pct: 63.92
+      performances: 8
+    - week: "2012-12-16"
+      gross: 810297
+      attendance: 7671
+      capacity_pct: 59.48
+      performances: 8
+    - week: "2012-12-23"
+      gross: 774870
+      attendance: 7718
+      capacity_pct: 59.85
+      performances: 8
+    - week: "2012-12-30"
+      gross: 1548991
+      attendance: 11249
+      capacity_pct: 87.23
+      performances: 8
+    - week: "2013-01-06"
+      gross: 1091836
+      attendance: 11229
+      capacity_pct: 87.07
+      performances: 8
+    - week: "2013-01-13"
+      gross: 834914
+      attendance: 8931
+      capacity_pct: 69.25
+      performances: 8
+    - week: "2013-01-20"
+      gross: 1018693
+      attendance: 10289
+      capacity_pct: 79.78
+      performances: 8
+    - week: "2013-01-27"
+      gross: 1104835
+      attendance: 10188
+      capacity_pct: 79.0
+      performances: 8
+wikipedia:
+  title: "Evita (musical)"
+  url: "https://en.wikipedia.org/wiki/Evita_%28musical%29"
+  pageid: 199629
+  match_score: 13
+  summary: "Evita is a sung-through musical with music by Andrew Lloyd Webber and lyrics by Tim Rice. It covers the early life, rise to power, charity work, controversies and death of the Argentine political leader Eva Perón, the second wife of the Argentine president Juan Perón.\nThe musical began as a rock opera concept album released in 1976. Its success led to productions in London's West End in 1978, winning the Laurence Olivier Award for Best Musical, and on Broadway a year later, where it was the first British musical to receive the Tony Award for Best Musical.\nThis has been followed by a string of professional tours and worldwide productions and numerous cast albums, as well as a 1996 film adaptation. The musical was revived in London's West End in 2006, 2014, 2017, and 2025, and on Broadway in 2012, with a second revival scheduled for 2027."
+  plot: "Act I\nOn 26 July 1952, a crowd in a Buenos Aires, Argentina theatre is watching a movie (\"A Cinema in Buenos Aires, 26 July 1952\") that is interrupted when news breaks of the death of First Lady Eva Perón. Both the crowd and the nation go into a period of public mourning (\"Requiem for Evita\") as Che, a member of the public, marvels at the spectacle and promises to show how Eva did \"nothing for years\" (\"Oh What a Circus\").\nIn 1934, 15-year-old Eva Duarte lives in the city of Junín, and longs to seek a better life in Buenos Aires. Eva takes up with a tango singer-songwriter, Agustín Magaldi, after she meets him at one of his shows (\"On This Night of a Thousand Stars\"). Eva persuades an initially resistant Magaldi to take her with him to Buenos Aires (\"Eva, Beware of the City\"). Upon her arrival in the city, Eva sings about her hopes and ambitions of glory (\"Buenos Aires\").\nAfter her arrival, Eva is quick to leave Magaldi and pursue other romantic connections to climb up the social ladder (\"Goodnight and Thank You\"). Che tells of both a coup in 1943 and Eva's success, implying that Argentine politics and Eva's career may soon coincide. Che also makes a point to introduce the figure of Colonel Juan Domingo Perón, an ambitious army colonel making his way up the Argentine political ladder (\"The Lady's Got Potential\"). Perón and other military figures compete for power and exhibit their political strategy, with Perón rising above the pack (\"The Art of the Possible\").\nAfter a massive earthquake hits the town of San Juan, Perón organizes a charity concert at Luna Park to provide aid to the earthquake's victims, which Eva attends. Perón's rousing speech is well-received by the crowd (\"Charity Concert\"). Eva introduces herself to Perón and they share a secret rendezvous following the charity concert, where Eva hints that she could help Perón rise to power (\"I'd Be Surprisingly Good For You\"). Eva dismisses Perón's unnamed mistress, who ponders the rejection and her fate (\"Another Suitcase in Another Hall\").\nUpon moving in with Perón, Eva is introduced to high society only to be met with disdain from the upper classes and the Argentine Army (\"Perón's Latest Flame\"). In 1946, after launching his presidential bid, Perón discusses his chances of winning the election with Eva. After reassuring him of their chances of winning, Eva organizes rallies for the descamisados (shirtless ones) and gives them hope for a better future while Perón and his allies plot to dispose of anyone who stands in their way (\"A New Argentina\").\nAct II\nPerón is elected President in a sweeping victory in 1946. He stands \"On The Balcony of the Casa Rosada\" addressing his descamisados. Eva speaks from the balcony of the Presidential Palace to her adoring supporters, where she proclaims that despite her elevated status, her heart remains with the people of her country (\"Don't Cry for Me Argentina\"). Che analyses the price of fame as Eva dances at the Inaugural Ball with Perón, now the president-elect (\"High Flying, Adored\").\nEva insists on a glamorous image to impress the people of Argentina and promote Peronism. She prepares to tour Europe as she is dressed for success by her fashion consultants (\"Rainbow High\"). Her famous 1947 tour meets with mixed results (\"Rainbow Tour\"); Spaniards adore her, but the Italians liken her husband to Benito Mussolini. France is impressed, and the British snub her by inviting her to a country estate, rather than Buckingham Palace. Eva affirms her disdain for the upper class, while Che asks her to start helping those in need as she made a promise (\"The Actress Hasn't Learned the Lines (You'd Like to Hear)\"). Eva begins the Eva Perón Foundation to direct her charity work. Che describes Eva's controversial charitable work and possible money laundering (\"And the Money Kept Rolling In (And Out)\").\nEva appears at a church to take the sacrament in front of her adoring supporters (\"Santa Evita\"), but passes out suddenly, and while unconscious, …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Evita
 
 *Revival musical · opened 05 April 2012 at the Marquis Theatre, New York*
+
+## Summary
+
+Evita is a sung-through musical with music by Andrew Lloyd Webber and lyrics by Tim Rice. It covers the early life, rise to power, charity work, controversies and death of the Argentine political leader Eva Perón, the second wife of the Argentine president Juan Perón.
+The musical began as a rock opera concept album released in 1976. Its success led to productions in London's West End in 1978, winning the Laurence Olivier Award for Best Musical, and on Broadway a year later, where it was the first British musical to receive the Tony Award for Best Musical.
+This has been followed by a string of professional tours and worldwide productions and numerous cast albums, as well as a 1996 film adaptation. The musical was revived in London's West End in 2006, 2014, 2017, and 2025, and on Broadway in 2012, with a second revival scheduled for 2027.
 
 ## Run
 
@@ -34,8 +628,14 @@ sources:
 | Previewed from | 2012-03-12 |
 | Closed | 2013-01-26 |
 | Performances | unknown |
-| Theatre | Marquis Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Marquis Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,14 +643,44 @@ sources:
 | --- | --- |
 | Che | Ricky Martin |
 | Child | Isabela Moner |
-| Ensemble | Aleks Pevec, Alex Michael Stoll, Ashley Amber, Bahiyah Sayyed Gaines, Brad Little, Bradley Dean, Colin Cunliffe, Constantine Germanacos, Daniel Torres, Emily Mechler, Eric L Christian, Erica Mansfield, George Lee Andrews, Jennie Ford, Jessica Lea Patty, Johnny Stellard, Kristie Dale Sanders, Kristine Covillo, Laurel Harris, Margot de+la+Barre, Matt Wall, Melanie Field, Michaeljon Slinger, Nick Kenkel, Sydney Morton, Timothy Shew, Wendi Bergamini |
+| Ensemble | Sydney Morton |
+| Ensemble | Timothy Shew |
+| Ensemble | Wendi Bergamini |
+| Ensemble | Brad Little |
+| Ensemble | Bradley Dean |
+| Ensemble | Colin Cunliffe |
+| Ensemble | Constantine Germanacos |
+| Ensemble | Daniel Torres |
+| Ensemble | Aleks Pevec |
+| Ensemble | Alex Michael Stoll |
+| Ensemble | Emily Mechler |
+| Ensemble | Eric L Christian |
+| Ensemble | Erica Mansfield |
+| Ensemble | George Lee Andrews |
+| Ensemble | Jennie Ford |
+| Ensemble | Jessica Lea Patty |
+| Ensemble | Johnny Stellard |
+| Ensemble | Kristie Dale Sanders |
+| Ensemble | Kristine Covillo |
+| Ensemble | Laurel Harris |
+| Ensemble | Margot de+la+Barre |
+| Ensemble | Ashley Amber |
+| Ensemble | Matt Wall |
+| Ensemble | Melanie Field |
+| Ensemble | Michaeljon Slinger |
+| Ensemble | Bahiyah Sayyed Gaines |
+| Ensemble | Nick Kenkel |
 | Eva Peron | Elena Roger |
 | Eva Perón | Christina DeCicco |
 | Juan Peron | Michael Cerveris |
 | Magaldi | Max von Essen |
 | The Mistress | Rachel Potter |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -86,24 +716,70 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Adam Zotovich |
 | producer (thousand stars production) | Tony Marion |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Tim Rice |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 46 |
+| First report | 2012-03-18 |
+| Last report | 2013-01-27 |
+| Total gross | $52,678,175 |
+| Paid attendance | 474,853 |
+| Reported performances | 337 |
+| Average ticket | $110.94 |
+| Average capacity | 81.5% |
+| Best week | 2012-05-20 · $1,586,902 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act I
+On 26 July 1952, a crowd in a Buenos Aires, Argentina theatre is watching a movie ("A Cinema in Buenos Aires, 26 July 1952") that is interrupted when news breaks of the death of First Lady Eva Perón. Both the crowd and the nation go into a period of public mourning ("Requiem for Evita") as Che, a member of the public, marvels at the spectacle and promises to show how Eva did "nothing for years" ("Oh What a Circus").
+In 1934, 15-year-old Eva Duarte lives in the city of Junín, and longs to seek a better life in Buenos Aires. Eva takes up with a tango singer-songwriter, Agustín Magaldi, after she meets him at one of his shows ("On This Night of a Thousand Stars"). Eva persuades an initially resistant Magaldi to take her with him to Buenos Aires ("Eva, Beware of the City"). Upon her arrival in the city, Eva sings about her hopes and ambitions of glory ("Buenos Aires").
+After her arrival, Eva is quick to leave Magaldi and pursue other romantic connections to climb up the social ladder ("Goodnight and Thank You"). Che tells of both a coup in 1943 and Eva's success, implying that Argentine politics and Eva's career may soon coincide. Che also makes a point to introduce the figure of Colonel Juan Domingo Perón, an ambitious army colonel making his way up the Argentine political ladder ("The Lady's Got Potential"). Perón and other military figures compete for power and exhibit their political strategy, with Perón rising above the pack ("The Art of the Possible").
+After a massive earthquake hits the town of San Juan, Perón organizes a charity concert at Luna Park to provide aid to the earthquake's victims, which Eva attends. Perón's rousing speech is well-received by the crowd ("Charity Concert"). Eva introduces herself to Perón and they share a secret rendezvous following the charity concert, where Eva hints that she could help Perón rise to power ("I'd Be Surprisingly Good For You"). Eva dismisses Perón's unnamed mistress, who ponders the rejection and her fate ("Another Suitcase in Another Hall").
+Upon moving in with Perón, Eva is introduced to high society only to be met with disdain from the upper classes and the Argentine Army ("Perón's Latest Flame"). In 1946, after launching his presidential bid, Perón discusses his chances of winning the election with Eva. After reassuring him of their chances of winning, Eva organizes rallies for the descamisados (shirtless ones) and gives them hope for a better future while Perón and his allies plot to dispose of anyone who stands in their way ("A New Argentina").
+Act II
+Perón is elected President in a sweeping victory in 1946. He stands "On The Balcony of the Casa Rosada" addressing his descamisados. Eva speaks from the balcony of the Presidential Palace to her adoring supporters, where she proclaims that despite her elevated status, her heart remains with the people of her country ("Don't Cry for Me Argentina"). Che analyses the price of fame as Eva dances at the Inaugural Ball with Perón, now the president-elect ("High Flying, Adored").
+Eva insists on a glamorous image to impress the people of Argentina and promote Peronism. She prepares to tour Europe as she is dressed for success by her fashion consultants ("Rainbow High"). Her famous 1947 tour meets with mixed results ("Rainbow Tour"); Spaniards adore her, but the Italians liken her husband to Benito Mussolini. France is impressed, and the British snub her by inviting her to a country estate, rather than Buckingham Palace. Eva affirms her disdain for the upper class, while Che asks her to start helping those in need as she made a promise ("The Actress Hasn't Learned the Lines (You'd Like to Hear)"). Eva begins the Eva Perón Foundation to direct her charity work. Che describes Eva's controversial charitable work and possible money laundering ("And the Money Kept Rolling In (And Out)").
+Eva appears at a church to take the sacrament in front of her adoring supporters ("Santa Evita"), but passes out suddenly, and while unconscious, …
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Evita (musical)](https://en.wikipedia.org/wiki/Evita_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

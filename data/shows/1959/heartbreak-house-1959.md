@@ -1,30 +1,199 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-312473"
 title: "Heartbreak House"
 slug: "heartbreak-house-1959"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1959-10-18"
-closing_date: "1960-01-23"
-preview_date: null
-performances: 112
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Billy Rose Theatre"
-  city: "New York"
-  id: "7049"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1959-10-18"
+  closing: "1960-01-23"
+counts:
+  previews: null
+  performances: 112
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Billy Rose Theatre"
+      city: "New York"
+      start: "1959-10-18"
+      end: "1960-01-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mazzini Dunn"
+      performer: "Alan Webb"
+      person_id: "1955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hector Hushabye"
+      performer: "Dennis Price"
+      person_id: "23072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hesione Hushabye"
+      performer: "Diana Wynyard"
+      person_id: "23333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellie Dunn"
+      performer: "Diane Cilento"
+      person_id: "23352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse Guinness"
+      performer: "Jane Rose"
+      person_id: "52739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Shotover"
+      performer: "Maurice Evans"
+      person_id: "77141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Utterword"
+      performer: "Pamela Brown"
+      person_id: "86617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Randall Utterword"
+      performer: "Patrick Horgan"
+      person_id: "87200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boss Mangan"
+      performer: "Sam Levene"
+      person_id: "98139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burglar"
+      performer: "Sorrell Booke"
+      person_id: "100643"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "costume designer"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "wig designer"
+      name: "Ira Senz"
+      person_id: "48371"
+  producers:
+    - role: "producer"
+      name: "Robert L Joseph"
+      person_id: "94368"
+  crew:
+    - role: "production stage manager"
+      name: "Harry Young"
+      person_id: "44530"
+    - role: "assistant stage manager"
+      name: "Joanne Taylor"
+      person_id: "56142"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Heartbreak House"
+  url: "https://en.wikipedia.org/wiki/Heartbreak_House"
+  pageid: 1963245
+  match_score: 4
+  summary: "Heartbreak House: A Fantasia in the Russian Manner on English Themes is a play written by Bernard Shaw during the First World War, published in 1919 and first performed in November 1920 at the Garrick Theatre, New York, followed by a West End production the following year.\nThe play reflects Shaw's disillusion with post-war Britain. It contrasts cultured but self-absorbed and politically irresponsible people on the one hand and aggressive philistines on the other. Heartbreak House contains a self-mocking depiction of Shaw himself in the central character, Captain Shotover."
+  plot: "Ellie Dunn, her father, and her fiancé are invited to one of Hesione Hushabye's infamous dinner parties, to be held at the house of her father, the eccentric Captain Shotover, an inventor in his late eighties who is trying to create a \"psychic ray\" that will destroy dynamite. The house is built in the shape of the stern of a ship. Ariadne, Lady Utterword, Shotover's other daughter, arrives from Australia, but he pretends not to recognise her. Hesione says they are running out of money. Shotover needs to invent a weapon of mass destruction. His last invention, a lifeboat, did not bring in much cash. Ellie intends to marry a businessman, Boss Mangan, but she really loves a man she met in the National Gallery. Her fiancé is a ruthless scoundrel, her father is a bumbling prig, and it turns out that the man she is in love with is Hector, Hesione's husband, who spends his time telling romantic lies to women. Marriage to Mangan will be the sensible choice.\nA burglar is captured. They say they do not want to prosecute him, but he insists he will turn himself in unless they pay him not to. It turns out that the burglar is one of Shotover's old crewmen. He confesses that he is not a real burglar. He deliberately gets himself captured to get charitable assistance from his victims. Shotover laments that the younger generation have lost their romance. Ellie suggests that she should marry Shotover, but he says he is already married to a black Jamaican wife, though it is possible she is now dead.\nAriadne says that everything will be put to rights if only they get some horses. Every English family should have horses. Mangan announces that the prime minister has asked him to join the Government \"without even going through the nonsense of an election, as the dictator of a great public department\". Ellie suddenly declares that she cannot marry him as she is now Shotover's \"white wife\". Shotover predicts that the ship of England will founder, as the captain is incapable and the crew are irresponsible:\n\nA servant enters with news that an air-raid is about to happen. The lights are switched off, but Hector switches them back on to demonstrate his lack of concern about the threat. A bomb lands in the garden, blowing up Shotover's store of dynamite and killing Mangan and the burglar who were hiding there. When it is over everyone says how bored they are. They hope the bombs will come again tomorrow."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Heartbreak House
 
 *Revival play · opened 18 October 1959 at the Billy Rose Theatre, New York*
+
+## Summary
+
+Heartbreak House: A Fantasia in the Russian Manner on English Themes is a play written by Bernard Shaw during the First World War, published in 1919 and first performed in November 1920 at the Garrick Theatre, New York, followed by a West End production the following year.
+The play reflects Shaw's disillusion with post-war Britain. It contrasts cultured but self-absorbed and politically irresponsible people on the one hand and aggressive philistines on the other. Heartbreak House contains a self-mocking depiction of Shaw himself in the central character, Captain Shotover.
 
 ## Run
 
@@ -34,8 +203,14 @@ sources:
 | Previewed from | — |
 | Closed | 1960-01-23 |
 | Performances | 112 |
-| Theatre | Billy Rose Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Billy Rose Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +227,15 @@ sources:
 | Nurse Guinness | Jane Rose |
 | Randall Utterword | Patrick Horgan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,6 +268,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Joanne Taylor |
 | production stage manager | Harry Young |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -93,17 +280,38 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production assistant | Marianne MacKay |
 | theatre manager | Saul Abraham |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Ellie Dunn, her father, and her fiancé are invited to one of Hesione Hushabye's infamous dinner parties, to be held at the house of her father, the eccentric Captain Shotover, an inventor in his late eighties who is trying to create a "psychic ray" that will destroy dynamite. The house is built in the shape of the stern of a ship. Ariadne, Lady Utterword, Shotover's other daughter, arrives from Australia, but he pretends not to recognise her. Hesione says they are running out of money. Shotover needs to invent a weapon of mass destruction. His last invention, a lifeboat, did not bring in much cash. Ellie intends to marry a businessman, Boss Mangan, but she really loves a man she met in the National Gallery. Her fiancé is a ruthless scoundrel, her father is a bumbling prig, and it turns out that the man she is in love with is Hector, Hesione's husband, who spends his time telling romantic lies to women. Marriage to Mangan will be the sensible choice.
+A burglar is captured. They say they do not want to prosecute him, but he insists he will turn himself in unless they pay him not to. It turns out that the burglar is one of Shotover's old crewmen. He confesses that he is not a real burglar. He deliberately gets himself captured to get charitable assistance from his victims. Shotover laments that the younger generation have lost their romance. Ellie suggests that she should marry Shotover, but he says he is already married to a black Jamaican wife, though it is possible she is now dead.
+Ariadne says that everything will be put to rights if only they get some horses. Every English family should have horses. Mangan announces that the prime minister has asked him to join the Government "without even going through the nonsense of an election, as the dictator of a great public department". Ellie suddenly declares that she cannot marry him as she is now Shotover's "white wife". Shotover predicts that the ship of England will founder, as the captain is incapable and the crew are irresponsible:
+
+A servant enters with news that an air-raid is about to happen. The lights are switched off, but Hector switches them back on to demonstrate his lack of concern about the threat. A bomb lands in the garden, blowing up Shotover's store of dynamite and killing Mangan and the burglar who were hiding there. When it is over everyone says how bored they are. They hope the bombs will come again tomorrow.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Heartbreak House](https://en.wikipedia.org/wiki/Heartbreak_House) (CC BY-SA).

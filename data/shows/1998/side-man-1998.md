@@ -1,30 +1,585 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311884"
 title: "Side Man"
 slug: "side-man-1998"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1998-06-25"
-closing_date: "1999-10-31"
-preview_date: null
-performances: 517
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Criterion Center Stage Right"
-  city: "New York"
-  id: "5271"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1998-06-25"
+  closing: "1999-10-31"
+counts:
+  previews: null
+  performances: 517
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Criterion Center Stage Right"
+      city: "New York"
+      start: "1998-06-25"
+      end: "1999-10-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Patsy"
+      performer: "Angelica Torn"
+      person_id: "5005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gene"
+      performer: "Frank Wood"
+      person_id: "36102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ziggy"
+      performer: "Jeff Binder"
+      person_id: "54141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jonesy"
+      performer: "Jeffrey P Cantor"
+      person_id: "54333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al"
+      performer: "Joseph Lyle Taylor"
+      person_id: "59785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jonesy"
+      performer: "Kevin Geer"
+      person_id: "63639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patsy"
+      performer: "Marissa Matrone"
+      person_id: "74281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ziggy"
+      performer: "Michael Mastro"
+      person_id: "78943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clifford"
+      performer: "Robert Sella"
+      person_id: "94792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Terry"
+      performer: "Wendy Makkena"
+      person_id: "109701"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David Steffen"
+      person_id: "22312"
+    - department: "direction"
+      role: "assistant director"
+      name: "Hayley Finn"
+      person_id: "44688"
+    - department: "direction"
+      role: "roundabout director of casting and artistic associate"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "roundabout director of development / public affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "direction"
+      role: "roundabout administrative director"
+      name: "Sydney Davolos"
+      person_id: "102532"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Bobby H Grayson"
+      person_id: "12285"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "David Gilman"
+      person_id: "21770"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Martin Vreeland"
+      person_id: "75385"
+    - department: "design"
+      role: "scenic designer"
+      name: "Neil Patel"
+      person_id: "84157"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Nina Depalma"
+      person_id: "84913"
+    - department: "design"
+      role: "sound designer"
+      name: "Raymond D Schilke"
+      person_id: "91695"
+    - department: "design"
+      role: "costume designer"
+      name: "Tom Broecker"
+      person_id: "105310"
+  producers:
+    - role: "producer"
+      name: "Joan Stein"
+      person_id: "56028"
+    - role: "producer (original producer)"
+      name: "Powerhouse Theatre"
+      person_id: "90369"
+  crew:
+    - role: "production stage manager"
+      name: "Andrea J Testani"
+      person_id: "4585"
+    - role: "stage manager"
+      name: "Brendan Smith"
+      person_id: "12744"
+    - role: "production manager"
+      name: "Michael Curry"
+      person_id: "78568"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1998-06-07"
+  last_week: "1999-10-31"
+  weeks: 68
+  total_gross: 9808327
+  total_attendance: 276876
+  total_performances: 517
+  average_ticket: 35.42
+  average_capacity_pct: 70.4
+  best_week: "1999-01-03"
+  best_week_gross: 230127
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1998-06-07"
+      gross: 99417
+      attendance: 3029
+      capacity_pct: 75.88
+      performances: 0
+    - week: "1998-06-14"
+      gross: 116791
+      attendance: 3342
+      capacity_pct: 83.72
+      performances: 0
+    - week: "1998-06-21"
+      gross: 139729
+      attendance: 3681
+      capacity_pct: 92.21
+      performances: 0
+    - week: "1998-06-28"
+      gross: 127714
+      attendance: 3209
+      capacity_pct: 80.39
+      performances: 5
+    - week: "1998-07-05"
+      gross: 155097
+      attendance: 3689
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1998-07-12"
+      gross: 160374
+      attendance: 3886
+      capacity_pct: 97.34
+      performances: 8
+    - week: "1998-07-19"
+      gross: 161527
+      attendance: 3924
+      capacity_pct: 98.3
+      performances: 8
+    - week: "1998-08-02"
+      gross: 160173
+      attendance: 3955
+      capacity_pct: 99.07
+      performances: 8
+    - week: "1998-08-09"
+      gross: 158107
+      attendance: 3834
+      capacity_pct: 96.04
+      performances: 8
+    - week: "1998-08-16"
+      gross: 159985
+      attendance: 3739
+      capacity_pct: 93.66
+      performances: 8
+    - week: "1998-08-23"
+      gross: 157700
+      attendance: 3791
+      capacity_pct: 94.96
+      performances: 8
+    - week: "1998-08-30"
+      gross: 160514
+      attendance: 3684
+      capacity_pct: 92.28
+      performances: 8
+    - week: "1998-09-06"
+      gross: 155620
+      attendance: 3774
+      capacity_pct: 94.54
+      performances: 8
+    - week: "1998-09-13"
+      gross: 159094
+      attendance: 3646
+      capacity_pct: 91.33
+      performances: 8
+    - week: "1998-10-25"
+      gross: 124281
+      attendance: 3973
+      capacity_pct: 61.69
+      performances: 8
+    - week: "1998-11-01"
+      gross: 123534
+      attendance: 4071
+      capacity_pct: 63.21
+      performances: 8
+    - week: "1998-11-08"
+      gross: 134830
+      attendance: 4351
+      capacity_pct: 67.56
+      performances: 8
+    - week: "1998-11-15"
+      gross: 180186
+      attendance: 5102
+      capacity_pct: 79.22
+      performances: 8
+    - week: "1998-11-22"
+      gross: 169888
+      attendance: 4889
+      capacity_pct: 75.92
+      performances: 8
+    - week: "1998-11-29"
+      gross: 194111
+      attendance: 4481
+      capacity_pct: 69.58
+      performances: 8
+    - week: "1998-12-06"
+      gross: 189632
+      attendance: 4958
+      capacity_pct: 76.99
+      performances: 8
+    - week: "1998-12-13"
+      gross: 191460
+      attendance: 5045
+      capacity_pct: 78.34
+      performances: 8
+    - week: "1998-12-20"
+      gross: 162854
+      attendance: 4531
+      capacity_pct: 70.36
+      performances: 8
+    - week: "1998-12-27"
+      gross: 160576
+      attendance: 3956
+      capacity_pct: 61.43
+      performances: 8
+    - week: "1999-01-03"
+      gross: 230127
+      attendance: 5856
+      capacity_pct: 90.93
+      performances: 8
+    - week: "1999-01-10"
+      gross: 170664
+      attendance: 5175
+      capacity_pct: 80.36
+      performances: 8
+    - week: "1999-01-17"
+      gross: 170240
+      attendance: 5039
+      capacity_pct: 78.25
+      performances: 8
+    - week: "1999-01-24"
+      gross: 166829
+      attendance: 5119
+      capacity_pct: 79.49
+      performances: 8
+    - week: "1999-01-31"
+      gross: 131398
+      attendance: 3999
+      capacity_pct: 62.1
+      performances: 8
+    - week: "1999-02-07"
+      gross: 118719
+      attendance: 3663
+      capacity_pct: 56.88
+      performances: 8
+    - week: "1999-02-14"
+      gross: 152769
+      attendance: 4399
+      capacity_pct: 68.31
+      performances: 8
+    - week: "1999-02-21"
+      gross: 157828
+      attendance: 5187
+      capacity_pct: 80.54
+      performances: 8
+    - week: "1999-02-28"
+      gross: 157327
+      attendance: 5047
+      capacity_pct: 78.37
+      performances: 8
+    - week: "1999-03-07"
+      gross: 103027
+      attendance: 3397
+      capacity_pct: 52.75
+      performances: 8
+    - week: "1999-03-14"
+      gross: 122885
+      attendance: 4147
+      capacity_pct: 64.39
+      performances: 8
+    - week: "1999-03-21"
+      gross: 124382
+      attendance: 4172
+      capacity_pct: 64.78
+      performances: 8
+    - week: "1999-03-28"
+      gross: 117444
+      attendance: 3833
+      capacity_pct: 59.52
+      performances: 8
+    - week: "1999-04-04"
+      gross: 84684
+      attendance: 2540
+      capacity_pct: 39.44
+      performances: 8
+    - week: "1999-04-11"
+      gross: 104473
+      attendance: 3532
+      capacity_pct: 54.84
+      performances: 8
+    - week: "1999-04-18"
+      gross: 78892
+      attendance: 2630
+      capacity_pct: 40.84
+      performances: 8
+    - week: "1999-04-25"
+      gross: 73490
+      attendance: 2251
+      capacity_pct: 34.95
+      performances: 8
+    - week: "1999-05-02"
+      gross: 66645
+      attendance: 2374
+      capacity_pct: 36.86
+      performances: 8
+    - week: "1999-05-09"
+      gross: 76247
+      attendance: 2521
+      capacity_pct: 39.15
+      performances: 8
+    - week: "1999-05-16"
+      gross: 85906
+      attendance: 2746
+      capacity_pct: 42.64
+      performances: 8
+    - week: "1999-05-23"
+      gross: 78132
+      attendance: 2468
+      capacity_pct: 38.32
+      performances: 8
+    - week: "1999-05-30"
+      gross: 93077
+      attendance: 3018
+      capacity_pct: 46.86
+      performances: 8
+    - week: "1999-06-06"
+      gross: 79618
+      attendance: 2355
+      capacity_pct: 36.57
+      performances: 8
+    - week: "1999-06-13"
+      gross: 153380
+      attendance: 4547
+      capacity_pct: 70.61
+      performances: 8
+    - week: "1999-06-20"
+      gross: 163511
+      attendance: 4945
+      capacity_pct: 76.79
+      performances: 8
+    - week: "1999-06-27"
+      gross: 189449
+      attendance: 5373
+      capacity_pct: 83.43
+      performances: 8
+    - week: "1999-07-04"
+      gross: 187708
+      attendance: 5706
+      capacity_pct: 88.6
+      performances: 8
+    - week: "1999-07-11"
+      gross: 172881
+      attendance: 5206
+      capacity_pct: 80.84
+      performances: 8
+    - week: "1999-07-18"
+      gross: 217688
+      attendance: 5655
+      capacity_pct: 87.81
+      performances: 8
+    - week: "1999-07-25"
+      gross: 153337
+      attendance: 4413
+      capacity_pct: 68.52
+      performances: 8
+    - week: "1999-08-01"
+      gross: 156664
+      attendance: 4552
+      capacity_pct: 70.68
+      performances: 8
+    - week: "1999-08-08"
+      gross: 151382
+      attendance: 4441
+      capacity_pct: 68.96
+      performances: 8
+    - week: "1999-08-15"
+      gross: 159854
+      attendance: 4599
+      capacity_pct: 71.41
+      performances: 8
+    - week: "1999-08-22"
+      gross: 154278
+      attendance: 4377
+      capacity_pct: 67.97
+      performances: 8
+    - week: "1999-08-29"
+      gross: 150567
+      attendance: 4530
+      capacity_pct: 70.34
+      performances: 8
+    - week: "1999-09-05"
+      gross: 168110
+      attendance: 4626
+      capacity_pct: 71.83
+      performances: 8
+    - week: "1999-09-12"
+      gross: 106437
+      attendance: 2894
+      capacity_pct: 44.94
+      performances: 8
+    - week: "1999-09-19"
+      gross: 119687
+      attendance: 3178
+      capacity_pct: 49.35
+      performances: 8
+    - week: "1999-09-26"
+      gross: 153245
+      attendance: 4550
+      capacity_pct: 70.65
+      performances: 8
+    - week: "1999-10-03"
+      gross: 143316
+      attendance: 4123
+      capacity_pct: 64.02
+      performances: 8
+    - week: "1999-10-10"
+      gross: 181703
+      attendance: 5223
+      capacity_pct: 81.1
+      performances: 8
+    - week: "1999-10-17"
+      gross: 174669
+      attendance: 4595
+      capacity_pct: 71.35
+      performances: 8
+    - week: "1999-10-24"
+      gross: 165705
+      attendance: 4037
+      capacity_pct: 62.69
+      performances: 8
+    - week: "1999-10-31"
+      gross: 136759
+      attendance: 3298
+      capacity_pct: 51.21
+      performances: 8
+wikipedia:
+  title: "Side Man"
+  url: "https://en.wikipedia.org/wiki/Side_Man"
+  pageid: 9651089
+  match_score: 4
+  summary: "Side Man is a memory play by Warren Leight. His inspiration was his father Donald, who worked as a sideman, in jazz parlance a musician for hire who can blend in with the band or star as a solo performer, according to what is required by the gig."
+  plot: "The play starts in the 1950s and follows the family through the next 35 years. The play's narrator is Clifford Glimmer, the only son of Gene, a talented but self-absorbed jazz trumpeter, and his alcoholic wife Terry, who describes the tumultuous relationship his parents shared and the haphazard career journey Gene followed over the course of three decades. Dedicated more to his music than his family, he refuses to accept a regular job to support them, and their home life gradually unravels. Clifford eventually assumes the role of breadwinner his father has forsaken and offers his mother the emotional support Gene cannot. Scenes alternate between the family's Spartan New York City apartment and the smoke-filled nightclubs and cabarets of another era."
+  awards_text: "2000 Helen Hayes Award, Outstanding Lead Actress (Angelica Torn, winner)\n1999 Pulitzer Prize for Drama (finalist)\n1999 Tony Award for Best Play (winner)\n1999 Tony Award, Featured Actor in a Play (Frank Wood, winner)\n1999 Drama League, Distinguished Production of a Play (nominee)\n1999 Friends of New York Theater Award, Best Play (winner)\n1999 Friends of New York Theater Award, Outstanding Supporting Actress in a Play (Angelica Torn, winner)\n1998 Drama Desk Award for Outstanding New Play (nominee)\n1998 Drama Desk Award, Outstanding Actress in a Play (Edie Falco, nominee)\n1998 Outer Critics Circle Award for Outstanding New Play (nominee)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Side Man
 
 *Original production · opened 25 June 1998 at the Criterion Center Stage Right, New York*
+
+## Summary
+
+Side Man is a memory play by Warren Leight. His inspiration was his father Donald, who worked as a sideman, in jazz parlance a musician for hire who can blend in with the band or star as a solo performer, according to what is required by the gig.
 
 ## Run
 
@@ -34,8 +589,14 @@ sources:
 | Previewed from | — |
 | Closed | 1999-10-31 |
 | Performances | 517 |
-| Theatre | Criterion Center Stage Right |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Criterion Center Stage Right, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,12 +605,23 @@ sources:
 | Al | Joseph Lyle Taylor |
 | Clifford | Robert Sella |
 | Gene | Frank Wood |
-| Jonesy | Jeffrey P Cantor, Kevin Geer |
-| Patsy | Angelica Torn, Marissa Matrone |
+| Jonesy | Jeffrey P Cantor |
+| Jonesy | Kevin Geer |
+| Patsy | Angelica Torn |
+| Patsy | Marissa Matrone |
 | Terry | Wendy Makkena |
-| Ziggy | Jeff Binder, Michael Mastro |
+| Ziggy | Jeff Binder |
+| Ziggy | Michael Mastro |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -96,6 +668,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Andrea J Testani |
 | stage manager | Brendan Smith |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -105,17 +681,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 68 |
+| First report | 1998-06-07 |
+| Last report | 1999-10-31 |
+| Total gross | $9,808,327 |
+| Paid attendance | 276,876 |
+| Reported performances | 517 |
+| Average ticket | $35.42 |
+| Average capacity | 70.4% |
+| Best week | 1999-01-03 · $230,127 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play starts in the 1950s and follows the family through the next 35 years. The play's narrator is Clifford Glimmer, the only son of Gene, a talented but self-absorbed jazz trumpeter, and his alcoholic wife Terry, who describes the tumultuous relationship his parents shared and the haphazard career journey Gene followed over the course of three decades. Dedicated more to his music than his family, he refuses to accept a regular job to support them, and their home life gradually unravels. Clifford eventually assumes the role of breadwinner his father has forsaken and offers his mother the emotional support Gene cannot. Scenes alternate between the family's Spartan New York City apartment and the smoke-filled nightclubs and cabarets of another era.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Side Man](https://en.wikipedia.org/wiki/Side_Man) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

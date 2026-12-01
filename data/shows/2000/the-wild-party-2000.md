@@ -1,30 +1,488 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7858"
 title: "The Wild Party"
 slug: "the-wild-party-2000"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2000-04-13"
-closing_date: "2000-06-11"
-preview_date: null
-performances: 68
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Virginia Theatre"
-  city: "New York"
-  id: "7020"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2000-04-13"
+  closing: "2000-06-11"
+counts:
+  previews: null
+  performances: 68
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Virginia Theatre"
+      city: "New York"
+      start: "2000-04-13"
+      end: "2000-06-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Gold"
+      performer: "Adam Grupper"
+      person_id: "783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie Mackrel"
+      performer: "Adrian Bailey"
+      person_id: "1153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nadine"
+      performer: "Brooke Sunny Moriber"
+      person_id: "13076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolores"
+      performer: "Ching Valdes Aran"
+      person_id: "17625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burrs"
+      performer: "David Masenheimer"
+      person_id: "22043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "Dominique Plaisant"
+      person_id: "23892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolores"
+      performer: "Eartha Kitt"
+      person_id: "26495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madelaine True"
+      performer: "Jane Summerhays"
+      person_id: "52771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goldberg"
+      performer: "Jeff Gardner"
+      person_id: "54175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "Jennifer Frankel"
+      person_id: "54524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally"
+      performer: "Jennifer Hall"
+      person_id: "54535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mae"
+      performer: "Leah Hocking"
+      person_id: "65494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burrs"
+      performer: "Mandy Patinkin"
+      person_id: "71856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jackie"
+      performer: "Marc Kudisch"
+      person_id: "72019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar D'Armano"
+      performer: "Michael McElroy"
+      person_id: "78963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phil D'Armano"
+      performer: "Nathan Lee Graham"
+      person_id: "83932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queenie"
+      performer: "Nicole Van Giesen"
+      person_id: "84798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie Mackrel"
+      performer: "Norm Lewis"
+      person_id: "85263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Black"
+      performer: "René Millán"
+      person_id: "92265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally"
+      performer: "Sally Murphy"
+      person_id: "97961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goldberg"
+      performer: "Stuart Zagnit"
+      person_id: "101884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queenie"
+      performer: "Toni Collette"
+      person_id: "105789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "Tonya Pinkins"
+      person_id: "105998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Black"
+      performer: "Yancey Arias"
+      person_id: "112223"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "music"
+      role: "associate conductor"
+      name: "Linda Twine"
+      person_id: "67833"
+    - department: "music"
+      role: "composer"
+      name: "Michael John LaChiusa"
+      person_id: "78818"
+    - department: "music"
+      role: "musical director"
+      name: "Todd Ellison"
+      person_id: "105223"
+    - department: "direction"
+      role: "director"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "direction"
+      role: "choreographer"
+      name: "Joey McKneely"
+      person_id: "56662"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Joy Tomasko"
+      person_id: "60474"
+    - department: "direction"
+      role: "fight director"
+      name: "Luis Perez"
+      person_id: "70137"
+    - department: "direction"
+      role: "nysf senior director, external affairs"
+      name: "Margaret M Lioi"
+      person_id: "72538"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Marisha Ploski"
+      person_id: "74269"
+    - department: "direction"
+      role: "nysf managing director"
+      name: "Mark Litvin"
+      person_id: "74711"
+    - department: "direction"
+      role: "assistant director"
+      name: "Robert Castro"
+      person_id: "93865"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Bobby Harrell"
+      person_id: "12287"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Bonnie McCoy"
+      person_id: "12435"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "David Peterson"
+      person_id: "22136"
+    - department: "design"
+      role: "hair designer"
+      name: "Jeffrey Frank"
+      person_id: "54294"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "costume designer"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "sound designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Veronica Worts"
+      person_id: "107047"
+  producers:
+    - role: "producer"
+      name: "Elizabeth Williams"
+      person_id: "29807"
+    - role: "nysf artistic producer"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
+    - role: "nysf associate producer"
+      name: "Wiley Hausam"
+      person_id: "109858"
+  crew:
+    - role: "production stage manager"
+      name: "Gwendolyn M Gilliam"
+      person_id: "42443"
+    - role: "assistant stage manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
+    - role: "stage manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+  orchestra:
+    - instrument: "bass"
+      performer: "Benjamin Franklin Brown"
+      person_id: "9396"
+      chair: null
+    - instrument: "drums"
+      performer: "Brian Grice"
+      person_id: "12861"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Brian O'Flaherty"
+      person_id: "12923"
+      chair: null
+    - instrument: "percussion"
+      performer: "Bruce Doctor"
+      person_id: "13156"
+      chair: null
+    - instrument: "violin"
+      performer: "Lesa Terry"
+      person_id: "66618"
+      chair: null
+    - instrument: "woodwind"
+      performer: "Roger Rosenberg"
+      person_id: "95458"
+      chair: null
+    - instrument: "guitar"
+      performer: "Steve Bargonetti"
+      person_id: "101475"
+      chair: null
+    - instrument: "trombone"
+      performer: "Tim Sessions"
+      person_id: "104998"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2000-03-12"
+  last_week: "2000-06-11"
+  weeks: 14
+  total_gross: 3919522
+  total_attendance: 79170
+  total_performances: 68
+  average_ticket: 49.51
+  average_capacity_pct: 63.1
+  best_week: "2000-06-11"
+  best_week_gross: 339247
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2000-03-12"
+      gross: 188517
+      attendance: 3901
+      capacity_pct: 79.55
+      performances: 0
+    - week: "2000-03-19"
+      gross: 303565
+      attendance: 6721
+      capacity_pct: 78.32
+      performances: 0
+    - week: "2000-03-26"
+      gross: 255129
+      attendance: 6000
+      capacity_pct: 69.91
+      performances: 0
+    - week: "2000-04-02"
+      gross: 287765
+      attendance: 6453
+      capacity_pct: 75.19
+      performances: 0
+    - week: "2000-04-09"
+      gross: 276063
+      attendance: 5900
+      capacity_pct: 68.75
+      performances: 0
+    - week: "2000-04-16"
+      gross: 291799
+      attendance: 5854
+      capacity_pct: 59.69
+      performances: 4
+    - week: "2000-04-23"
+      gross: 274418
+      attendance: 4934
+      capacity_pct: 50.31
+      performances: 8
+    - week: "2000-04-30"
+      gross: 276303
+      attendance: 4894
+      capacity_pct: 49.9
+      performances: 8
+    - week: "2000-05-07"
+      gross: 271705
+      attendance: 5114
+      capacity_pct: 52.14
+      performances: 8
+    - week: "2000-05-14"
+      gross: 291553
+      attendance: 5201
+      capacity_pct: 53.03
+      performances: 8
+    - week: "2000-05-21"
+      gross: 285403
+      attendance: 5200
+      capacity_pct: 53.02
+      performances: 8
+    - week: "2000-05-28"
+      gross: 317712
+      attendance: 6369
+      capacity_pct: 64.94
+      performances: 8
+    - week: "2000-06-04"
+      gross: 260343
+      attendance: 5201
+      capacity_pct: 53.03
+      performances: 8
+    - week: "2000-06-11"
+      gross: 339247
+      attendance: 7428
+      capacity_pct: 75.73
+      performances: 8
+wikipedia:
+  title: "The Wild Party"
+  url: "https://en.wikipedia.org/wiki/The_Wild_Party"
+  pageid: 4821578
+  match_score: 7
+  summary: "The Wild Party may refer to:\n\nThe Wild Party (poem), a 1928 epic poem by Joseph Moncure March\nThe Wild Party (1923 film), a film with cinematography by Clyde De Vinna\nThe Wild Party (1929 film), a film based on the novel Unforbidden Fruit by Samuel Hopkins Adams\nThe Wild Party (1956 film), a film starring Anthony Quinn\nThe Wild Party (1975 film), a Merchant-Ivory film starring James Coco and Raquel Welch, based on March's poem\nThe Wild Party (LaChiusa musical), a 2000 Broadway musical based on March's poem\nThe Wild Party (Lippa musical), a 2000 off-Broadway musical based on March's poem"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Wild Party
 
 *Original musical · opened 13 April 2000 at the Virginia Theatre, New York*
+
+## Summary
+
+The Wild Party may refer to:
+
+The Wild Party (poem), a 1928 epic poem by Joseph Moncure March
+The Wild Party (1923 film), a film with cinematography by Clyde De Vinna
+The Wild Party (1929 film), a film based on the novel Unforbidden Fruit by Samuel Hopkins Adams
+The Wild Party (1956 film), a film starring Anthony Quinn
+The Wild Party (1975 film), a Merchant-Ivory film starring James Coco and Raquel Welch, based on March's poem
+The Wild Party (LaChiusa musical), a 2000 Broadway musical based on March's poem
+The Wild Party (Lippa musical), a 2000 off-Broadway musical based on March's poem
 
 ## Run
 
@@ -34,30 +492,49 @@ sources:
 | Previewed from | — |
 | Closed | 2000-06-11 |
 | Performances | 68 |
-| Theatre | Virginia Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Virginia Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Black | René Millán, Yancey Arias |
-| Burrs | David Masenheimer, Mandy Patinkin |
-| Dolores | Ching Valdes Aran, Eartha Kitt |
-| Eddie Mackrel | Adrian Bailey, Norm Lewis |
+| Black | Yancey Arias |
+| Black | René Millán |
+| Burrs | David Masenheimer |
+| Burrs | Mandy Patinkin |
+| Dolores | Ching Valdes Aran |
+| Dolores | Eartha Kitt |
+| Eddie Mackrel | Adrian Bailey |
+| Eddie Mackrel | Norm Lewis |
 | Gold | Adam Grupper |
-| Goldberg | Jeff Gardner, Stuart Zagnit |
+| Goldberg | Stuart Zagnit |
+| Goldberg | Jeff Gardner |
 | Jackie | Marc Kudisch |
-| Kate | Dominique Plaisant, Jennifer Frankel, Tonya Pinkins |
+| Kate | Tonya Pinkins |
+| Kate | Dominique Plaisant |
+| Kate | Jennifer Frankel |
 | Madelaine True | Jane Summerhays |
 | Mae | Leah Hocking |
 | Nadine | Brooke Sunny Moriber |
 | Oscar D'Armano | Michael McElroy |
 | Phil D'Armano | Nathan Lee Graham |
-| Queenie | Nicole Van Giesen, Toni Collette |
-| Sally | Jennifer Hall, Sally Murphy |
+| Queenie | Toni Collette |
+| Queenie | Nicole Van Giesen |
+| Sally | Jennifer Hall |
+| Sally | Sally Murphy |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -147,16 +624,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | David Benken |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 14 |
+| First report | 2000-03-12 |
+| Last report | 2000-06-11 |
+| Total gross | $3,919,522 |
+| Paid attendance | 79,170 |
+| Reported performances | 68 |
+| Average ticket | $49.51 |
+| Average capacity | 63.1% |
+| Best week | 2000-06-11 · $339,247 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Wild Party](https://en.wikipedia.org/wiki/The_Wild_Party) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

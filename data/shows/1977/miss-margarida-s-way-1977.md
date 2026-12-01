@@ -1,30 +1,161 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323354"
 title: "Miss Margarida's Way"
 slug: "miss-margarida-s-way-1977"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1977-09-27"
-closing_date: "1978-01-01"
-preview_date: null
-performances: 98
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ambassador Theatre"
-  city: "New York"
-  id: "6987"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1977-09-27"
+  closing: "1978-01-01"
+counts:
+  previews: null
+  performances: 98
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "1977-09-27"
+      end: "1978-01-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "One of Her Students"
+      performer: "Colin Garrey"
+      person_id: "19313"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Margarida"
+      performer: "Estelle Parsons"
+      person_id: "31796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Rest of Her Students"
+      performer: "The Audience"
+      person_id: "103675"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Roberto Athayde"
+      person_id: "95094"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Tudor"
+      person_id: "75379"
+    - department: "design"
+      role: "scenic designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "producer (by arrangement with)"
+      name: "James Goldie"
+      person_id: "51568"
+    - role: "producer"
+      name: "Joseph Papp"
+      person_id: "59906"
+  crew:
+    - role: "nysf production manager"
+      name: "Andrew Mihok"
+      person_id: "4766"
+    - role: "assistant stage manager"
+      name: "Colin Garrey"
+      person_id: "19313"
+    - role: "stage manager"
+      name: "Penny Gebhard"
+      person_id: "88780"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Miss Margarida's Way"
+  url: "https://en.wikipedia.org/wiki/Miss_Margarida%27s_Way"
+  pageid: 12554560
+  match_score: 9
+  summary: "Miss Margarida's Way (Portuguese: Apareceu a Margarida) is a satirical play written by Brazilian playwright Roberto Athayde in 1971 as a satire on abuse of power based on the dictatorship in his country, Brazil. It was first performed in the United States at the American Contemporary Theatre in San Francisco on 4 March 1975. It became well known when Estelle Parsons played in the performance on Broadway in 1977/8.\nThe play is set in what looks like a school classroom. The play's cast typically consists of only two people: Miss Margarida, a school teacher, and a male student. This \"student\" often sits among the audience members, whom the \"teacher\" addresses and treats as if they were real school children.\nIn many productions, the audience is encouraged to behave like a group of naughty, unruly 13- to 14-year-old students in a classroom. Frequently, there is a blackboard on stage, along with chalk that audience members can use to write or draw whatever they wish. The actress playing Miss Margarida has a great deal of power to improvise, and can deliver jokes or rants inspired by audience members.\nPlaywright Athayde intended Miss Margarida to represent power: the power of government, …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Miss Margarida's Way
 
 *Original play · opened 27 September 1977 at the Ambassador Theatre, New York*
+
+## Summary
+
+Miss Margarida's Way (Portuguese: Apareceu a Margarida) is a satirical play written by Brazilian playwright Roberto Athayde in 1971 as a satire on abuse of power based on the dictatorship in his country, Brazil. It was first performed in the United States at the American Contemporary Theatre in San Francisco on 4 March 1975. It became well known when Estelle Parsons played in the performance on Broadway in 1977/8.
+The play is set in what looks like a school classroom. The play's cast typically consists of only two people: Miss Margarida, a school teacher, and a male student. This "student" often sits among the audience members, whom the "teacher" addresses and treats as if they were real school children.
+In many productions, the audience is encouraged to behave like a group of naughty, unruly 13- to 14-year-old students in a classroom. Frequently, there is a blackboard on stage, along with chalk that audience members can use to write or draw whatever they wish. The actress playing Miss Margarida has a great deal of power to improvise, and can deliver jokes or rants inspired by audience members.
+Playwright Athayde intended Miss Margarida to represent power: the power of government, …
 
 ## Run
 
@@ -34,8 +165,14 @@ sources:
 | Previewed from | — |
 | Closed | 1978-01-01 |
 | Performances | 98 |
-| Theatre | Ambassador Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,7 +182,15 @@ sources:
 | One of Her Students | Colin Garrey |
 | The Rest of Her Students | The Audience |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -81,6 +226,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | nysf production manager | Andrew Mihok |
 | stage manager | Penny Gebhard |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -89,17 +238,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Roberto Athayde |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Miss Margarida's Way](https://en.wikipedia.org/wiki/Miss_Margarida%27s_Way) (CC BY-SA).

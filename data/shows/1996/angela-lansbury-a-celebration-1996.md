@@ -1,25 +1,464 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311795"
 title: "Angela Lansbury - A Celebration"
 slug: "angela-lansbury-a-celebration-1996"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1996-11-17"
-closing_date: "1996-11-17"
-preview_date: null
-performances: 1
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Majestic Theatre"
-  city: "New York"
-  id: "5052"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1996-11-17"
+  closing: "1996-11-17"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Majestic Theatre (Broadway)"
+      city: "New York"
+      start: "1996-11-17"
+      end: "1996-11-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Singer"
+      performer: "Adam Hunter"
+      person_id: "787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mame\" Performer"
+      performer: "Andrea Andresakis"
+      person_id: "4563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Broadway\" dancer"
+      performer: "Andrew Currie"
+      person_id: "4681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Barbara Cook"
+      person_id: "8186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bea Arthur"
+      person_id: "8709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Broadway\" dancer"
+      performer: "Bill Burns"
+      person_id: "11061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Broadway\" dancer"
+      performer: "Brad Aspel"
+      person_id: "12557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Chita Rivera"
+      person_id: "17643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mame\" Performer"
+      performer: "Christiane Farr Wersinger"
+      person_id: "17841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Davis Gaines"
+      person_id: "22463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Deborah Magid"
+      person_id: "22699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Broadway\" dancer"
+      performer: "Dennis Daniels"
+      person_id: "23023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broadway Dancer"
+      performer: "Dennis Karr"
+      person_id: "23044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mame\" Performer"
+      performer: "Diana Brownstone"
+      person_id: "23253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Elaine Stritch"
+      person_id: "28929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Fred Rose"
+      person_id: "36619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "George Hearn"
+      person_id: "38879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Me and My Town\" dancer"
+      performer: "Gregg Burge"
+      person_id: "41931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jane Connell"
+      person_id: "52516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jennifer Holliday"
+      person_id: "54542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Me and My Town\" dancer"
+      performer: "Joel Blum"
+      person_id: "56565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Halmi"
+      person_id: "57642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mame\" Performer"
+      performer: "John Sheridan"
+      person_id: "58547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mame\" Performer"
+      performer: "Joseph Rich"
+      person_id: "59961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "JulieHera DeStefano"
+      person_id: "61258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mame"
+      performer: "Karen Ziemba"
+      person_id: "61855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lauren Bacall"
+      person_id: "65059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Len Cariou"
+      person_id: "65919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mame\" Performer"
+      performer: "Linda Bowen"
+      person_id: "67721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lisa Datz"
+      person_id: "67972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Liz Smith"
+      person_id: "68145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Broadway\" dancer"
+      performer: "Mark Santoro"
+      person_id: "74789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mame\" Performer"
+      performer: "Marlena Marshall Abaza"
+      person_id: "74874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mame\" Performer"
+      performer: "Melissa Rouse"
+      person_id: "78114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Me and My Town\" dancer"
+      performer: "Michael Gruber"
+      person_id: "78736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Nancy Opel"
+      person_id: "83558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Host"
+      performer: "Nathan Lane"
+      person_id: "83930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nell Carter"
+      person_id: "84203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Patrice Pickering"
+      person_id: "86909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mame\" Performer"
+      performer: "Peggy A Taphorn"
+      person_id: "88465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Phyllis Newman"
+      person_id: "90088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mame\" Performer"
+      performer: "Robert Wersinger"
+      person_id: "94984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sam Harris"
+      person_id: "98102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Sarah Knapp"
+      person_id: "98751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beauregard"
+      performer: "Scott T Stevens"
+      person_id: "99070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Me and My Town\" dancer"
+      performer: "Scott Wise"
+      person_id: "99089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mame\" Performer"
+      performer: "Stephanie Lang"
+      person_id: "101152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ted Keegan"
+      person_id: "103228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Toni Stanton"
+      person_id: "105813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tyne Daly"
+      person_id: "106355"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Jack Gaughan"
+      person_id: "50263"
+    - department: "music"
+      role: "assistant musical director"
+      name: "Janet Aycock"
+      person_id: "52829"
+    - department: "design"
+      role: "sound designer"
+      name: "David Gotwald"
+      person_id: "21784"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jason Kantrowitz"
+      person_id: "53142"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Barry Brown"
+      person_id: "8513"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Angela Lansbury - A Celebration
@@ -34,24 +473,75 @@ sources:
 | Previewed from | — |
 | Closed | 1996-11-17 |
 | Performances | 1 |
-| Theatre | Majestic Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Majestic Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| "Broadway" dancer | Andrew Currie, Bill Burns, Brad Aspel, Dennis Daniels, Mark Santoro |
-| "Mame" Performer | Andrea Andresakis, Christiane Farr Wersinger, Diana Brownstone, John Sheridan, Joseph Rich, Linda Bowen, Marlena Marshall Abaza, Melissa Rouse, Peggy A Taphorn, Robert Wersinger, Stephanie Lang |
-| "Me and My Town" dancer | Gregg Burge, Joel Blum, Michael Gruber, Scott Wise |
+| "Broadway" dancer | Bill Burns |
+| "Broadway" dancer | Brad Aspel |
+| "Broadway" dancer | Dennis Daniels |
+| "Broadway" dancer | Andrew Currie |
+| "Broadway" dancer | Mark Santoro |
+| "Mame" Performer | Stephanie Lang |
+| "Mame" Performer | Christiane Farr Wersinger |
+| "Mame" Performer | Diana Brownstone |
+| "Mame" Performer | Andrea Andresakis |
+| "Mame" Performer | John Sheridan |
+| "Mame" Performer | Joseph Rich |
+| "Mame" Performer | Linda Bowen |
+| "Mame" Performer | Marlena Marshall Abaza |
+| "Mame" Performer | Melissa Rouse |
+| "Mame" Performer | Peggy A Taphorn |
+| "Mame" Performer | Robert Wersinger |
+| "Me and My Town" dancer | Gregg Burge |
+| "Me and My Town" dancer | Joel Blum |
+| "Me and My Town" dancer | Michael Gruber |
+| "Me and My Town" dancer | Scott Wise |
 | Beauregard | Scott T Stevens |
 | Broadway Dancer | Dennis Karr |
 | Host | Nathan Lane |
 | Mame | Karen Ziemba |
-| Performer | Barbara Cook, Bea Arthur, Chita Rivera, Davis Gaines, Elaine Stritch, George Hearn, Jane Connell, Jennifer Holliday, Lauren Bacall, Len Cariou, Liz Smith, Nell Carter, Phyllis Newman, Sam Harris, Tyne Daly |
-| Singer | Adam Hunter, Deborah Magid, Fred Rose, John Halmi, JulieHera DeStefano, Lisa Datz, Nancy Opel, Patrice Pickering, Sarah Knapp, Ted Keegan, Toni Stanton |
+| Performer | Tyne Daly |
+| Performer | Chita Rivera |
+| Performer | Davis Gaines |
+| Performer | Elaine Stritch |
+| Performer | George Hearn |
+| Performer | Jane Connell |
+| Performer | Jennifer Holliday |
+| Performer | Lauren Bacall |
+| Performer | Len Cariou |
+| Performer | Liz Smith |
+| Performer | Barbara Cook |
+| Performer | Nell Carter |
+| Performer | Bea Arthur |
+| Performer | Phyllis Newman |
+| Performer | Sam Harris |
+| Singer | Ted Keegan |
+| Singer | Toni Stanton |
+| Singer | Deborah Magid |
+| Singer | Fred Rose |
+| Singer | John Halmi |
+| Singer | JulieHera DeStefano |
+| Singer | Lisa Datz |
+| Singer | Adam Hunter |
+| Singer | Nancy Opel |
+| Singer | Patrice Pickering |
+| Singer | Sarah Knapp |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -59,6 +549,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | assistant musical director | Janet Aycock |
 | musical director | Jack Gaughan |
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -75,6 +569,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Barry Brown |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -84,18 +586,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

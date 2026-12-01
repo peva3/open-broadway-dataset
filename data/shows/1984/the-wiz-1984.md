@@ -1,30 +1,378 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7893"
 title: "The Wiz"
 slug: "the-wiz-1984"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1984-05-24"
-closing_date: "1984-06-03"
-preview_date: null
-performances: 13
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Lunt-Fontanne Theatre"
-  city: "New York"
-  id: "5047"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1984-05-24"
+  closing: "1984-06-03"
+counts:
+  previews: null
+  performances: 13
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lunt-Fontanne Theatre"
+      city: "New York"
+      start: "1984-05-24"
+      end: "1984-06-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sunflower"
+      performer: "Ada Dyer"
+      person_id: "672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yellow Brick Road"
+      performer: "Alfred L Dove"
+      person_id: "2995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Glinda"
+      performer: "Ann Duquesnay"
+      person_id: "5255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Wiz"
+      performer: "Carl Hall"
+      person_id: "14286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen"
+      performer: "Carla Earle"
+      person_id: "14421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stranger"
+      performer: "Carol Dennis"
+      person_id: "14706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scarecrow"
+      performer: "Charles Valentino"
+      person_id: "17073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tornado"
+      performer: "Daryl Richardson"
+      person_id: "21366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen"
+      performer: "David Robertson"
+      person_id: "22201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sunflower"
+      performer: "David Weatherspoon"
+      person_id: "22408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen"
+      performer: "Dwight Leon"
+      person_id: "25981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evillene"
+      performer: "Ella Mitchell"
+      person_id: "29861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eugene Little"
+      person_id: "32385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen"
+      performer: "Germaine Edwards"
+      person_id: "40067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kalidah"
+      performer: "Gigi Hunter"
+      person_id: "40432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lion"
+      performer: "Gregg Baker"
+      person_id: "41929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tinman"
+      performer: "Howard Porter"
+      person_id: "47511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Addaperle"
+      performer: "Juanita Fleming"
+      person_id: "60617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Field Mouse"
+      performer: "Lawrence Hamilton"
+      person_id: "65307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kalidah"
+      performer: "Martial Roumain"
+      person_id: "75201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crow"
+      performer: "Marvin Engran"
+      person_id: "75462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Poppy"
+      performer: "Paula Anita Brown"
+      person_id: "88112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Em"
+      performer: "Peggie Blue"
+      person_id: "88462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kalidah"
+      performer: "Raymond C Harris"
+      person_id: "91683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen"
+      performer: "Roslyn Burrough"
+      person_id: "96362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Munchkin"
+      performer: "Sam Harkness"
+      person_id: "98101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Poppy"
+      performer: "Sharon Brooks"
+      person_id: "99515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sheri Moore"
+      person_id: "99764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorothy"
+      performer: "Stephanie Mills"
+      person_id: "101157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen"
+      performer: "Tanya Gibson"
+      person_id: "103061"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Charles H Coleman"
+      person_id: "16392"
+    - department: "music"
+      role: "lyricist"
+      name: "Charlie Smalls"
+      person_id: "17239"
+    - department: "music"
+      role: "assistant musical director"
+      name: "John Simmons"
+      person_id: "58559"
+    - department: "music"
+      role: "composer (additional)"
+      name: "Luther Vandross"
+      person_id: "70260"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Timothy Graphenreed"
+      person_id: "105058"
+    - department: "direction"
+      role: "director"
+      name: "Geoffrey Holder"
+      person_id: "38199"
+    - department: "direction"
+      role: "choreographer"
+      name: "George Faison"
+      person_id: "38704"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Leo Holder"
+      person_id: "66089"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Roumel Reaux"
+      person_id: "96435"
+    - department: "design"
+      role: "sound designer"
+      name: "Gary M Stocker"
+      person_id: "37735"
+    - department: "design"
+      role: "costume designer"
+      name: "Geoffrey Holder"
+      person_id: "38199"
+    - department: "design"
+      role: "make-up designer"
+      name: "Joseph McDevitt"
+      person_id: "59835"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Ray Iagnocco"
+      person_id: "91545"
+  producers:
+    - role: "producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+  crew:
+    - role: "production stage manager"
+      name: "Jack Welles"
+      person_id: "50740"
+    - role: "stage manager"
+      name: "Luis Montero"
+      person_id: "70135"
+    - role: "assistant stage manager"
+      name: "Nate Barnett"
+      person_id: "83883"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Wiz"
+  url: "https://en.wikipedia.org/wiki/The_Wiz"
+  pageid: 418934
+  match_score: 7
+  summary: "The Wiz: The Super Soul Musical \"Wonderful Wizard of Oz\" is a musical with music and lyrics by Charlie Smalls (and others) and book by William F. Brown. It is a retelling of L. Frank Baum's children's novel The Wonderful Wizard of Oz in the context of contemporary African-American culture. It opened on October 21, 1974, at the Morris A. Mechanic Theatre in Baltimore, and moved to Broadway's Majestic Theatre with a new cast on January 5, 1975.\nThe 1975 Broadway production was nominated for eight Tony Awards winning seven including Best Musical. It was an early example of Broadway's mainstream acceptance of works with an all-Black cast. It has had revivals in New York, London, San Diego, and the Netherlands, and a limited-run revival was presented by Encores! at New York City Center in June 2009. A big-budget film adaptation of the same name was released in 1978, with Ted Ross and Mabel King reprising their stage roles. The Wiz Live!, a television production of the stage musical, was broadcast on NBC in December 2015."
+  plot: "Teenaged Dorothy Gale lives with her Aunt Em, Uncle Henry, and dog, Toto, on their farm in Kansas. Though her work there keeps her busy, she often gets distracted in her boredom with farm life, choosing instead to play with Toto and dream of someday seeing far-off lands. Aunt Em, however, has little patience for her daydreaming, believing that dawdling is contrary to their way of life. After an argument, Aunt Em apologizes to her for an unintentionally hurtful remark. She explains that she only scolds because she wants Dorothy to be the best she can be, and fears that she will not be prepared for the responsibilities life will soon put upon her. Aunt Em loves her dearly and hopes they will always be as close as they were when she was younger (\"The Feeling We Once Had\").\n\nWhen an approaching storm turns out to be a tornado, Dorothy takes shelter in the farmhouse as Aunt Em and Uncle Henry do so in the storm cellar. As the tornado hits the farm, the house, with Dorothy inside, is lifted into the air and flies for miles, with the wind represented by dancers (\"Tornado\"). The house finally comes to rest with a bump in the middle of a field covered with flowers. There Dorothy is met by the Munchkins, all of whom are dressed in blue, and Addaperle, the Good Witch of the North, who tells her that she is in the Land of Oz. Furthermore, her house has fallen on Evamean, the Wicked Witch of the East, and killed her, freeing the Munchkins from her evil powers. Dorothy, distressed and confused, wants only to return home. With her magic unable to take Dorothy beyond the country boundaries, Addaperle decides Dorothy's best chance for assistance is to follow the Yellow Brick Road to the Emerald City in the center of Oz, to see the great and powerful Wizard of Oz, or \"The Wiz\" for short (\"He's the Wizard\"). She gives her Evamean's silver shoes, and tells her not to take them off before she reaches home, for they hold a mysterious, but very powerful charm that will keep her safe.\nDorothy sets off down the Yellow Brick Road, full of doubt and fear at what lies ahead (\"Soon As I Get Home\"). Stopping to rest by a cornfield, she is startled when a scarecrow hanging on a pole strikes up a conversation with her (\"I Was Born on the Day Before Yesterday\"). He tells her of his longing for brains so that he can be like other people, and she invites him to accompany her to see if the Wizard can help him. (\"Ease On Down the Road #1\").\nThe Yellow Brick Road leads them into a great forest where they discover a man made of tin, rusted solid. They oil his joints (\"Slide Some Oil To Me\") and he tells them how Evamean put a spell on his axe so that it began to cut off parts of his body. Each time it happened, a tinsmith replaced each missing part with one made of tin until he was entirely made of it. The one thing the tinsmith forgot was a heart, and he has longed for one ever since. Dorothy and the Scarecrow invite him on their journey to see the Wizard with the hope that he may give him one (\"Ease On Down the Road #2\").\nThey continue following the Yellow Brick Road deeper into the forest, where they are attacked by a large lion (\"I'm a Mean Ole Lion\"). However, he is quickly revealed to be a coward hiding behind bravado as Dorothy stands up for her friends. When he learns where they are going, he apologizes and asks if he may accompany them to ask the Wizard for some courage. They agree and the trio becomes a quartet (\"Ease On Down the Road #3\"), but face a new danger when they are attacked by an evil tribe of forest monsters called Kalidahs (\"Kalidah Battle\"). After a great fight and harrowing escape, they stop by the road to rest. The Lion is embarrassed by his cowardice in the battle, but is comforted by Dorothy's kind words (\"Be a Lion\").\nSeeing a green glow in the distance, they continue their journey to the Emerald City, and wander into a field of poppies who blow opium dust on them.  Dorothy recalls that Addaperle warned her of these poppies, and runs …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Wiz
 
 *Revival musical · opened 24 May 1984 at the Lunt-Fontanne Theatre, New York*
+
+## Summary
+
+The Wiz: The Super Soul Musical "Wonderful Wizard of Oz" is a musical with music and lyrics by Charlie Smalls (and others) and book by William F. Brown. It is a retelling of L. Frank Baum's children's novel The Wonderful Wizard of Oz in the context of contemporary African-American culture. It opened on October 21, 1974, at the Morris A. Mechanic Theatre in Baltimore, and moved to Broadway's Majestic Theatre with a new cast on January 5, 1975.
+The 1975 Broadway production was nominated for eight Tony Awards winning seven including Best Musical. It was an early example of Broadway's mainstream acceptance of works with an all-Black cast. It has had revivals in New York, London, San Diego, and the Netherlands, and a limited-run revival was presented by Encores! at New York City Center in June 2009. A big-budget film adaptation of the same name was released in 1978, with Ted Ross and Mabel King reprising their stage roles. The Wiz Live!, a television production of the stage musical, was broadcast on NBC in December 2015.
 
 ## Run
 
@@ -34,8 +382,14 @@ sources:
 | Previewed from | — |
 | Closed | 1984-06-03 |
 | Performances | 13 |
-| Theatre | Lunt-Fontanne Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Lunt-Fontanne Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,24 +399,38 @@ sources:
 | Aunt Em | Peggie Blue |
 | Crow | Marvin Engran |
 | Dorothy | Stephanie Mills |
-| Emerald City Citizen | Carla Earle, David Robertson, Dwight Leon, Germaine Edwards, Roslyn Burrough, Tanya Gibson |
+| Emerald City Citizen | Tanya Gibson |
+| Emerald City Citizen | Carla Earle |
+| Emerald City Citizen | David Robertson |
+| Emerald City Citizen | Dwight Leon |
+| Emerald City Citizen | Germaine Edwards |
+| Emerald City Citizen | Roslyn Burrough |
 | Evillene | Ella Mitchell |
 | Field Mouse | Lawrence Hamilton |
 | Glinda | Ann Duquesnay |
-| Kalidah | Gigi Hunter, Martial Roumain, Raymond C Harris |
+| Kalidah | Gigi Hunter |
+| Kalidah | Martial Roumain |
+| Kalidah | Raymond C Harris |
 | Lion | Gregg Baker |
 | Munchkin | Sam Harkness |
-| Performer | Eugene Little, Sheri Moore |
-| Poppy | Paula Anita Brown, Sharon Brooks |
+| Performer | Eugene Little |
+| Performer | Sheri Moore |
+| Poppy | Paula Anita Brown |
+| Poppy | Sharon Brooks |
 | Scarecrow | Charles Valentino |
 | Stranger | Carol Dennis |
-| Sunflower | Ada Dyer, David Weatherspoon |
+| Sunflower | David Weatherspoon |
+| Sunflower | Ada Dyer |
 | The Wiz | Carl Hall |
 | Tinman | Howard Porter |
 | Tornado | Daryl Richardson |
 | Yellow Brick Road | Alfred L Dove |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -110,6 +478,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Jack Welles |
 | stage manager | Luis Montero |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -122,17 +494,40 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on novel) | L Frank Baum |
 | theatre owner / operator | The Messrs Nederlander |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Teenaged Dorothy Gale lives with her Aunt Em, Uncle Henry, and dog, Toto, on their farm in Kansas. Though her work there keeps her busy, she often gets distracted in her boredom with farm life, choosing instead to play with Toto and dream of someday seeing far-off lands. Aunt Em, however, has little patience for her daydreaming, believing that dawdling is contrary to their way of life. After an argument, Aunt Em apologizes to her for an unintentionally hurtful remark. She explains that she only scolds because she wants Dorothy to be the best she can be, and fears that she will not be prepared for the responsibilities life will soon put upon her. Aunt Em loves her dearly and hopes they will always be as close as they were when she was younger ("The Feeling We Once Had").
+
+When an approaching storm turns out to be a tornado, Dorothy takes shelter in the farmhouse as Aunt Em and Uncle Henry do so in the storm cellar. As the tornado hits the farm, the house, with Dorothy inside, is lifted into the air and flies for miles, with the wind represented by dancers ("Tornado"). The house finally comes to rest with a bump in the middle of a field covered with flowers. There Dorothy is met by the Munchkins, all of whom are dressed in blue, and Addaperle, the Good Witch of the North, who tells her that she is in the Land of Oz. Furthermore, her house has fallen on Evamean, the Wicked Witch of the East, and killed her, freeing the Munchkins from her evil powers. Dorothy, distressed and confused, wants only to return home. With her magic unable to take Dorothy beyond the country boundaries, Addaperle decides Dorothy's best chance for assistance is to follow the Yellow Brick Road to the Emerald City in the center of Oz, to see the great and powerful Wizard of Oz, or "The Wiz" for short ("He's the Wizard"). She gives her Evamean's silver shoes, and tells her not to take them off before she reaches home, for they hold a mysterious, but very powerful charm that will keep her safe.
+Dorothy sets off down the Yellow Brick Road, full of doubt and fear at what lies ahead ("Soon As I Get Home"). Stopping to rest by a cornfield, she is startled when a scarecrow hanging on a pole strikes up a conversation with her ("I Was Born on the Day Before Yesterday"). He tells her of his longing for brains so that he can be like other people, and she invites him to accompany her to see if the Wizard can help him. ("Ease On Down the Road #1").
+The Yellow Brick Road leads them into a great forest where they discover a man made of tin, rusted solid. They oil his joints ("Slide Some Oil To Me") and he tells them how Evamean put a spell on his axe so that it began to cut off parts of his body. Each time it happened, a tinsmith replaced each missing part with one made of tin until he was entirely made of it. The one thing the tinsmith forgot was a heart, and he has longed for one ever since. Dorothy and the Scarecrow invite him on their journey to see the Wizard with the hope that he may give him one ("Ease On Down the Road #2").
+They continue following the Yellow Brick Road deeper into the forest, where they are attacked by a large lion ("I'm a Mean Ole Lion"). However, he is quickly revealed to be a coward hiding behind bravado as Dorothy stands up for her friends. When he learns where they are going, he apologizes and asks if he may accompany them to ask the Wizard for some courage. They agree and the trio becomes a quartet ("Ease On Down the Road #3"), but face a new danger when they are attacked by an evil tribe of forest monsters called Kalidahs ("Kalidah Battle"). After a great fight and harrowing escape, they stop by the road to rest. The Lion is embarrassed by his cowardice in the battle, but is comforted by Dorothy's kind words ("Be a Lion").
+Seeing a green glow in the distance, they continue their journey to the Emerald City, and wander into a field of poppies who blow opium dust on them.  Dorothy recalls that Addaperle warned her of these poppies, and runs …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Wiz](https://en.wikipedia.org/wiki/The_Wiz) (CC BY-SA).

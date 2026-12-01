@@ -1,25 +1,409 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-329801"
 title: "Elf - The Musical"
 slug: "elf-the-musical-2010"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2010-11-14"
-closing_date: "2011-01-02"
-preview_date: "2010-11-02"
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Al Hirschfeld Theatre"
-  city: "New York"
-  id: "5007"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2010-11-02"
+  opening: "2010-11-14"
+  closing: "2011-01-02"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Al Hirschfeld Theatre"
+      city: "New York"
+      start: "2010-11-14"
+      end: "2011-01-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jovie"
+      performer: "Amy Spanger"
+      person_id: "4439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Asmeret Ghebremichael"
+      person_id: "7506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emily"
+      performer: "Beth Leavel"
+      person_id: "10312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chadwick"
+      performer: "Blake Hammond"
+      person_id: "11714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Callie Carter"
+      person_id: "14009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Cara Cooper"
+      person_id: "14171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Emily Hsu"
+      person_id: "30721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Santa"
+      performer: "George Wendt"
+      person_id: "39597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jenny Hill"
+      person_id: "54656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kirsten Wyatt"
+      person_id: "63947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lee A Wilkins"
+      person_id: "65545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lisa Gadja"
+      person_id: "67983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marc Kessler"
+      person_id: "72015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter"
+      performer: "Mark Jacoby"
+      person_id: "74675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matthews"
+      performer: "Matt Loehr"
+      person_id: "76600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael"
+      performer: "Matthew Gumley"
+      person_id: "76701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael"
+      performer: "Matthew Schechter"
+      person_id: "76766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael James Scott"
+      person_id: "78809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Macy's Manager"
+      performer: "Michael Mandell"
+      person_id: "78933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Greenway"
+      performer: "Michael McCormick"
+      person_id: "78958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Claus"
+      performer: "Nancy Johnston"
+      person_id: "83509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Noah Weisberg"
+      person_id: "85064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buddy"
+      performer: "Sebastian Arcelus"
+      person_id: "99182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peformer"
+      performer: "Stacey Todd Holt"
+      person_id: "100750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fake Santa"
+      performer: "Timothy J Alex"
+      person_id: "105069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deb"
+      performer: "Valerie Wright"
+      person_id: "106637"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Chad Beguelin"
+      person_id: "15762"
+    - department: "music"
+      role: "dance music arranger"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "orchestrator"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "composer"
+      name: "Matthew Sklar"
+      person_id: "76775"
+    - department: "music"
+      role: "musical director"
+      name: "Phil Reno"
+      person_id: "89615"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Brian J Marcum"
+      person_id: "12879"
+    - department: "direction"
+      role: "associate director"
+      name: "Casey Hushion"
+      person_id: "15237"
+    - department: "direction"
+      role: "director"
+      name: "Casey Nicholaw"
+      person_id: "15244"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "assistant projection designer"
+      name: "Driscoll Otto"
+      person_id: "25845"
+    - department: "design"
+      role: "costume designer"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "hair designer"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Kathleen Dobbins"
+      person_id: "62466"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Keith Caggiano"
+      person_id: "62966"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "lighting designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Peter Hoerburger"
+      person_id: "89225"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Sky Switser"
+      person_id: "100399"
+    - department: "design"
+      role: "projection designer"
+      name: "Zachary G Borovay"
+      person_id: "112474"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "executive producer"
+      name: "Mark Kaufman"
+      person_id: "74684"
+    - role: "producer (in association with)"
+      name: "Unique Features"
+      person_id: "106428"
+  crew:
+    - role: "assistant stage manager"
+      name: "Brian Bogin"
+      person_id: "12805"
+    - role: "production stage manager"
+      name: "Karen Moore"
+      person_id: "61815"
+    - role: "stage manager"
+      name: "Rachel S McCutchen"
+      person_id: "90873"
+  orchestra:
+    - instrument: "violin"
+      performer: "Belinda Whitney"
+      person_id: "9025"
+      chair: null
+    - instrument: "percussion"
+      performer: "Charles Descarfino"
+      person_id: "16169"
+      chair: null
+    - instrument: "trumpets"
+      performer: "Craig Johnson"
+      person_id: "19972"
+      chair: null
+    - instrument: "trombones"
+      performer: "Jeff Nelson"
+      person_id: "54210"
+      chair: null
+    - instrument: "woodwinds"
+      performer: "Mark Thrasher"
+      person_id: "74822"
+      chair: null
+    - instrument: "bass"
+      performer: "Michael Kuennen"
+      person_id: "78867"
+      chair: null
+    - instrument: "drums"
+      performer: "Perry Cavari"
+      person_id: "88932"
+      chair: null
+    - instrument: "cello"
+      performer: "Sarah Hewitt Roth"
+      person_id: "98734"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Elf - The Musical
@@ -34,8 +418,14 @@ sources:
 | Previewed from | 2010-11-02 |
 | Closed | 2011-01-02 |
 | Performances | unknown |
-| Theatre | Al Hirschfeld Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Al Hirschfeld Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,20 +435,34 @@ sources:
 | Chadwick | Blake Hammond |
 | Deb | Valerie Wright |
 | Emily | Beth Leavel |
-| Ensemble | Asmeret Ghebremichael, Emily Hsu, Jenny Hill, Kirsten Wyatt, Lee A Wilkins, Lisa Gadja, Michael James Scott, Noah Weisberg |
+| Ensemble | Emily Hsu |
+| Ensemble | Jenny Hill |
+| Ensemble | Kirsten Wyatt |
+| Ensemble | Lee A Wilkins |
+| Ensemble | Lisa Gadja |
+| Ensemble | Asmeret Ghebremichael |
+| Ensemble | Michael James Scott |
+| Ensemble | Noah Weisberg |
 | Fake Santa | Timothy J Alex |
 | Jovie | Amy Spanger |
 | Macy's Manager | Michael Mandell |
 | Matthews | Matt Loehr |
-| Michael | Matthew Gumley, Matthew Schechter |
+| Michael | Matthew Gumley |
+| Michael | Matthew Schechter |
 | Mr. Greenway | Michael McCormick |
 | Mrs. Claus | Nancy Johnston |
 | Peformer | Stacey Todd Holt |
-| Performer | Callie Carter, Cara Cooper, Marc Kessler |
+| Performer | Callie Carter |
+| Performer | Cara Cooper |
+| Performer | Marc Kessler |
 | Santa | George Wendt |
 | Walter | Mark Jacoby |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -148,16 +552,32 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Chris Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

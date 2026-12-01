@@ -1,25 +1,505 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321248"
 title: "Tamburlaine the Great"
 slug: "tamburlaine-the-great-1956"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1956-01-19"
-closing_date: "1956-02-04"
-preview_date: null
-performances: 20
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Winter Garden Theatre"
-  city: "New York"
-  id: "7070"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1956-01-19"
+  closing: "1956-02-04"
+counts:
+  previews: null
+  performances: 20
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Winter Garden Theatre (Broadway)"
+      city: "New York"
+      start: "1956-01-19"
+      end: "1956-02-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "Adam Petroski"
+      person_id: "815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philemus"
+      performer: "Alan Wilkinson"
+      person_id: "1961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "Alex de Naszody"
+      person_id: "2564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "Allan Zielonka"
+      person_id: "3732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tamburlaine"
+      performer: "Anthony Quayle"
+      person_id: "6243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "Arne Markussen"
+      person_id: "6683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zenocrate"
+      performer: "Barbara Chilcott"
+      person_id: "8172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Turkish Concubine"
+      performer: "Barbara Kay"
+      person_id: "8273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "Barney Johnston"
+      person_id: "8466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "Beverley Wilson"
+      person_id: "10918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Physician"
+      performer: "Bruce Swerdfager"
+      person_id: "13252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Turkish Concubine"
+      performer: "Colleen Dewhurst"
+      person_id: "19352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zabina"
+      performer: "Coral Browne"
+      person_id: "19713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orcanes"
+      performer: "David Gardner"
+      person_id: "21756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anippe"
+      performer: "Deborah Cass"
+      person_id: "22670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agydas"
+      performer: "Donald Davis"
+      person_id: "24219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Almeda"
+      performer: "Douglas Rain"
+      person_id: "25735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King of Argier"
+      performer: "Edward K Holmes"
+      person_id: "28031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Physician"
+      performer: "Eric House"
+      person_id: "31165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virgin of Memphis"
+      performer: "Fay Tracey"
+      person_id: "33535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "George Blackwell"
+      person_id: "38387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "Gordon Hilstad"
+      person_id: "41294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "Gordon Shearer"
+      person_id: "41347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "Guy Belanger"
+      person_id: "42309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "Harry McGirt"
+      person_id: "44228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virgin of Memphis"
+      performer: "Jacqueline Cecil"
+      person_id: "50935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "James Manser"
+      person_id: "51862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "Jay Gerber"
+      person_id: "53276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "John Carter"
+      person_id: "57094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Citizen"
+      performer: "John Hayes"
+      person_id: "57679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "Julian Flett"
+      person_id: "61072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "Ken Ayers"
+      person_id: "63134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldan of Egypt"
+      performer: "Lloyd Bochner"
+      person_id: "68214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "Louis Negin"
+      person_id: "69207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ebea"
+      performer: "Margaret Braidwood"
+      person_id: "72310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virgin of Memphis"
+      performer: "Margot Hartman"
+      person_id: "72878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "Murray Vines"
+      person_id: "83070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Turkish Concubine"
+      performer: "Myrna Aaron"
+      person_id: "83147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "Neil Vipond"
+      person_id: "84174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "Norman Wigutow"
+      person_id: "85524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "Orest Ulan"
+      person_id: "86120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "Peter Henderson"
+      person_id: "89218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Citizen"
+      performer: "Peter Perehinczuk"
+      person_id: "89378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "Peter Wylde"
+      person_id: "89488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Egyptian Messenger"
+      performer: "Richard Howard"
+      person_id: "92830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theridamas"
+      performer: "Robert Christie"
+      person_id: "93880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor of Babylon"
+      performer: "Robert Goodier"
+      person_id: "94161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "Roland Bull"
+      person_id: "95484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "Ted Follows"
+      person_id: "103204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "Thor Arngrim"
+      person_id: "104840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King of Soria"
+      performer: "Tony Van Bridge"
+      person_id: "105984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Egyptian Captain"
+      performer: "William Cole"
+      person_id: "110403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Techelles"
+      performer: "William Hutt"
+      person_id: "110891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scythians, Persians, Egyptians..."
+      performer: "William Nuss"
+      person_id: "111251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Usumcasane"
+      performer: "William Shatner"
+      person_id: "111486"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "John Gardner"
+      person_id: "57525"
+    - department: "music"
+      role: "musical director"
+      name: "Louis Applebaum"
+      person_id: "68985"
+    - department: "direction"
+      role: "director"
+      name: "Tyrone Guthrie"
+      person_id: "106367"
+    - department: "design"
+      role: "scenic designer"
+      name: "Leslie Hurry"
+      person_id: "66703"
+    - department: "design"
+      role: "lighting designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "The Producers Theatre"
+      person_id: "103880"
+  crew:
+    - role: "production stage manager"
+      name: "Seymour Milbert"
+      person_id: "99384"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Tamburlaine the Great
@@ -34,8 +514,14 @@ sources:
 | Previewed from | — |
 | Closed | 1956-02-04 |
 | Performances | 20 |
-| Theatre | Winter Garden Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Winter Garden Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -54,20 +540,54 @@ sources:
 | King of Soria | Tony Van Bridge |
 | Orcanes | David Gardner |
 | Philemus | Alan Wilkinson |
-| Scythians, Persians, Egyptians... | Adam Petroski, Alex de Naszody, Allan Zielonka, Arne Markussen, Barney Johnston, Beverley Wilson, George Blackwell, Gordon Hilstad, Gordon Shearer, Guy Belanger, Harry McGirt, James Manser, Jay Gerber, John Carter, Julian Flett, Ken Ayers, Louis Negin, Murray Vines, Neil Vipond, Norman Wigutow, Orest Ulan, Peter Henderson, Peter Wylde, Roland Bull, Ted Follows, Thor Arngrim, William Nuss |
+| Scythians, Persians, Egyptians... | Ted Follows |
+| Scythians, Persians, Egyptians... | Thor Arngrim |
+| Scythians, Persians, Egyptians... | Beverley Wilson |
+| Scythians, Persians, Egyptians... | William Nuss |
+| Scythians, Persians, Egyptians... | Alex de Naszody |
+| Scythians, Persians, Egyptians... | Allan Zielonka |
+| Scythians, Persians, Egyptians... | George Blackwell |
+| Scythians, Persians, Egyptians... | Gordon Hilstad |
+| Scythians, Persians, Egyptians... | Gordon Shearer |
+| Scythians, Persians, Egyptians... | Guy Belanger |
+| Scythians, Persians, Egyptians... | Harry McGirt |
+| Scythians, Persians, Egyptians... | James Manser |
+| Scythians, Persians, Egyptians... | Jay Gerber |
+| Scythians, Persians, Egyptians... | John Carter |
+| Scythians, Persians, Egyptians... | Julian Flett |
+| Scythians, Persians, Egyptians... | Ken Ayers |
+| Scythians, Persians, Egyptians... | Arne Markussen |
+| Scythians, Persians, Egyptians... | Louis Negin |
+| Scythians, Persians, Egyptians... | Adam Petroski |
+| Scythians, Persians, Egyptians... | Murray Vines |
+| Scythians, Persians, Egyptians... | Neil Vipond |
+| Scythians, Persians, Egyptians... | Barney Johnston |
+| Scythians, Persians, Egyptians... | Norman Wigutow |
+| Scythians, Persians, Egyptians... | Orest Ulan |
+| Scythians, Persians, Egyptians... | Peter Henderson |
+| Scythians, Persians, Egyptians... | Peter Wylde |
+| Scythians, Persians, Egyptians... | Roland Bull |
 | Second Citizen | John Hayes |
 | Second Physician | Eric House |
 | Soldan of Egypt | Lloyd Bochner |
 | Tamburlaine | Anthony Quayle |
 | Techelles | William Hutt |
 | Theridamas | Robert Christie |
-| Turkish Concubine | Barbara Kay, Colleen Dewhurst, Myrna Aaron |
+| Turkish Concubine | Colleen Dewhurst |
+| Turkish Concubine | Barbara Kay |
+| Turkish Concubine | Myrna Aaron |
 | Usumcasane | William Shatner |
-| Virgin of Memphis | Fay Tracey, Jacqueline Cecil, Margot Hartman |
+| Virgin of Memphis | Fay Tracey |
+| Virgin of Memphis | Jacqueline Cecil |
+| Virgin of Memphis | Margot Hartman |
 | Zabina | Coral Browne |
 | Zenocrate | Barbara Chilcott |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -102,23 +622,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Seymour Milbert |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Christopher Marlowe |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

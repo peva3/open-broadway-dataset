@@ -1,30 +1,257 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311809"
 title: "A View From the Bridge"
 slug: "a-view-from-the-bridge-1983"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1983-02-03"
-closing_date: "1983-06-12"
-preview_date: null
-performances: 149
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ambassador Theatre"
-  city: "New York"
-  id: "6987"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1983-02-03"
+  closing: "1983-06-12"
+counts:
+  previews: null
+  performances: 149
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "1983-02-03"
+      end: "1983-06-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Marco"
+      performer: "Alan Feinstein"
+      person_id: "1810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rodolpho"
+      performer: "James Hayden"
+      person_id: "51632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Immigration Officer"
+      performer: "James Vitale"
+      person_id: "52251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike"
+      performer: "John Shepard"
+      person_id: "58546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second \"Submarine\""
+      performer: "Joseph Adams"
+      person_id: "59378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "Michael Baseleon"
+      person_id: "78452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Lipari"
+      performer: "Mitchell Jason"
+      person_id: "81198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony"
+      performer: "Paul Perri"
+      person_id: "87904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Immigration Officer"
+      performer: "Ramón Ramos"
+      person_id: "91273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfieri"
+      performer: "Robert Prosky"
+      person_id: "94683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Lipari"
+      performer: "Rose Arrick"
+      person_id: "96046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beatrice"
+      performer: "Rose Gregorio"
+      person_id: "96120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catherine"
+      performer: "Saundra Santiago"
+      person_id: "98881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis"
+      performer: "Stephen Mendillo"
+      person_id: "101346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First \"Submarine\""
+      performer: "Tom Nardini"
+      person_id: "105530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "Tony Lo Bianco"
+      person_id: "105918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catherine"
+      performer: "Yolanda Lloyd"
+      person_id: "112289"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Arvin Brown"
+      person_id: "7444"
+    - department: "design"
+      role: "costume designer"
+      name: "Bill Walker"
+      person_id: "11312"
+    - department: "design"
+      role: "scenic designer"
+      name: "Hugh Landwehr"
+      person_id: "47695"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ronald Wallace"
+      person_id: "95820"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate producer"
+      name: "Barbara Livitz"
+      person_id: "8294"
+    - role: "executive producer"
+      name: "M Bufman"
+      person_id: "70583"
+    - role: "producer"
+      name: "Sidney Shlenker"
+      person_id: "100172"
+  crew:
+    - role: "assistant stage manager"
+      name: "Barbara Schneider"
+      person_id: "8380"
+    - role: "production stage manager"
+      name: "James Harker"
+      person_id: "51619"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "A View from the Bridge"
+  url: "https://en.wikipedia.org/wiki/A_View_from_the_Bridge"
+  pageid: 1281035
+  match_score: 7
+  summary: "A View from the Bridge is a play by American playwright Arthur Miller. It was first staged on September 29, 1955, as a one-act verse drama with A Memory of Two Mondays at the Coronet Theatre on Broadway. The run was unsuccessful, and Miller subsequently revised and extended the play to contain two acts; this version is the one with which audiences are most familiar. The two-act version premiered in the New Watergate theatre club in London's West End under the direction of Peter Brook on October 11, 1956.\nThe play is set in 1950s America, in an Italian-American neighborhood near the Brooklyn Bridge in New York. It employs a chorus and narrator in the character of Alfieri. Eddie, the tragic protagonist, has an improper love for, and almost an obsession with, Catherine, his wife Beatrice's orphaned niece, so he does not approve of her courtship of Beatrice's cousin Rodolpho. Miller's interest in writing about the world of the New York docks originated with an unproduced screenplay that he developed with Elia Kazan in the early 1950s (titled The Hook) that addressed corruption on the Brooklyn docks. Kazan later directed On the Waterfront, which dealt with the same subject."
+  plot: "The action is narrated by Alfieri, who was raised in 1900s Italy but is now working as an American lawyer, thereby representing the \"Bridge\" between the two cultures."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # A View From the Bridge
 
 *Original play · opened 03 February 1983 at the Ambassador Theatre, New York*
+
+## Summary
+
+A View from the Bridge is a play by American playwright Arthur Miller. It was first staged on September 29, 1955, as a one-act verse drama with A Memory of Two Mondays at the Coronet Theatre on Broadway. The run was unsuccessful, and Miller subsequently revised and extended the play to contain two acts; this version is the one with which audiences are most familiar. The two-act version premiered in the New Watergate theatre club in London's West End under the direction of Peter Brook on October 11, 1956.
+The play is set in 1950s America, in an Italian-American neighborhood near the Brooklyn Bridge in New York. It employs a chorus and narrator in the character of Alfieri. Eddie, the tragic protagonist, has an improper love for, and almost an obsession with, Catherine, his wife Beatrice's orphaned niece, so he does not approve of her courtship of Beatrice's cousin Rodolpho. Miller's interest in writing about the world of the New York docks originated with an unproduced screenplay that he developed with Elia Kazan in the early 1950s (titled The Hook) that addressed corruption on the Brooklyn docks. Kazan later directed On the Waterfront, which dealt with the same subject.
 
 ## Run
 
@@ -34,8 +261,14 @@ sources:
 | Previewed from | — |
 | Closed | 1983-06-12 |
 | Performances | 149 |
-| Theatre | Ambassador Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,8 +276,10 @@ sources:
 | --- | --- |
 | Alfieri | Robert Prosky |
 | Beatrice | Rose Gregorio |
-| Catherine | Saundra Santiago, Yolanda Lloyd |
-| Eddie | Michael Baseleon, Tony Lo Bianco |
+| Catherine | Yolanda Lloyd |
+| Catherine | Saundra Santiago |
+| Eddie | Tony Lo Bianco |
+| Eddie | Michael Baseleon |
 | First "Submarine" | Tom Nardini |
 | First Immigration Officer | Ramón Ramos |
 | Louis | Stephen Mendillo |
@@ -57,7 +292,15 @@ sources:
 | Second Immigration Officer | James Vitale |
 | Tony | Paul Perri |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -96,6 +339,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Barbara Schneider |
 | production stage manager | James Harker |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -106,17 +353,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The action is narrated by Alfieri, who was raised in 1900s Italy but is now working as an American lawyer, thereby representing the "Bridge" between the two cultures.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A View from the Bridge](https://en.wikipedia.org/wiki/A_View_from_the_Bridge) (CC BY-SA).

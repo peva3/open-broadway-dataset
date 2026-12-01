@@ -1,30 +1,181 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323455"
 title: "The First Mrs. Fraser"
 slug: "the-first-mrs-fraser-1947"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1947-11-05"
-closing_date: "1947-12-09"
-preview_date: null
-performances: 38
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1947-11-05"
+  closing: "1947-12-09"
+counts:
+  previews: null
+  performances: 38
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1947-11-05"
+      end: "1947-12-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Alice Fraser"
+      performer: "Emily Lawrence"
+      person_id: "30730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsie Fraser"
+      performer: "Frances Tannehill"
+      person_id: "34842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mabel"
+      performer: "Hazel Jones"
+      person_id: "44770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Fraser"
+      performer: "Henry Daniell"
+      person_id: "46073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janet Fraser"
+      performer: "Jane Cowl"
+      person_id: "52523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Murdo Fraser"
+      performer: "Kendall Clark"
+      person_id: "63257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ninian Fraser"
+      performer: "Lex Richards"
+      person_id: "67083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philip Logan"
+      performer: "Reginald Mason"
+      person_id: "92051"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Harold Young"
+      person_id: "43491"
+    - department: "design"
+      role: "scenic designer"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "costume designer"
+      name: "Natalie Barth Walker"
+      person_id: "83782"
+  producers:
+    - role: "producer"
+      name: "Gant Gaither"
+      person_id: "37574"
+    - role: "assistant to the producer"
+      name: "Margaret Perry"
+      person_id: "72609"
+  crew:
+    - role: "production stage manager"
+      name: "Hugh Rennie"
+      person_id: "47727"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The First Mrs. Fraser (play)"
+  url: "https://en.wikipedia.org/wiki/The_First_Mrs._Fraser_%28play%29"
+  pageid: 46462061
+  match_score: 8
+  summary: "The First Mrs. Fraser is a 1929 play by the Irish writer St. John Ervine. After his second wife leaves him for somebody else, a man returns to his true love - his first wife. The play has been revived a number of times and is one of Ervine's best-known works."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The First Mrs. Fraser
 
 *Revival play · opened 05 November 1947 at the Shubert Theatre (Broadway), New York*
+
+## Summary
+
+The First Mrs. Fraser is a 1929 play by the Irish writer St. John Ervine. After his second wife leaves him for somebody else, a man returns to his true love - his first wife. The play has been revived a number of times and is one of Ervine's best-known works.
 
 ## Run
 
@@ -34,8 +185,14 @@ sources:
 | Previewed from | — |
 | Closed | 1947-12-09 |
 | Performances | 38 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +207,15 @@ sources:
 | Ninian Fraser | Lex Richards |
 | Philip Logan | Reginald Mason |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,23 +245,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Hugh Rennie |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | St John Ervine |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The First Mrs. Fraser (play)](https://en.wikipedia.org/wiki/The_First_Mrs._Fraser_%28play%29) (CC BY-SA).

@@ -1,25 +1,421 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2493"
 title: "Louisiana Lady"
 slug: "louisiana-lady-1947"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1947-06-02"
-closing_date: "1947-06-04"
-preview_date: null
-performances: 4
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "New Century Theatre"
-  city: "New York"
-  id: "5223"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1947-06-02"
+  closing: "1947-06-04"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "New Century Theatre"
+      city: "New York"
+      start: "1947-06-02"
+      end: "1947-06-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ballet Ensemble"
+      performer: "Aleta Buttignol"
+      person_id: "2439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Angela Carabella"
+      person_id: "4943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Ann Lay"
+      person_id: "5326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yvonne"
+      performer: "Ann Viola"
+      person_id: "5451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Ensemble"
+      performer: "Anzia Kubicek"
+      person_id: "6405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Morgan"
+      performer: "Bert Wilcox"
+      person_id: "9936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Celeste"
+      performer: "Bertha Powell"
+      person_id: "10025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Berton Davis"
+      person_id: "10072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alphonse"
+      performer: "Charles Judels"
+      person_id: "16537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Ensemble"
+      performer: "Daniel Buberniak"
+      person_id: "20873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie-Louise"
+      performer: "Edith Fellows"
+      person_id: "27060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janet"
+      performer: "Frances Keyes"
+      person_id: "34703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merluche"
+      performer: "George Baxter"
+      person_id: "38355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drunk"
+      performer: "George Roberts"
+      person_id: "39319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Gerald Griffin Jr."
+      person_id: "39885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pierre"
+      performer: "Gil Cass"
+      person_id: "40435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Ensemble"
+      performer: "Helen Osborne"
+      person_id: "45507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charley"
+      performer: "Howard Blaine"
+      person_id: "47360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geneveive"
+      performer: "Isabella Wilson"
+      person_id: "48963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Ensemble"
+      performer: "Karlyn DeBoer"
+      person_id: "61947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Ken Emery"
+      person_id: "63156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Ensemble"
+      performer: "Kenneth Davis"
+      person_id: "63327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hugo"
+      performer: "Lee Kerry"
+      person_id: "65640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Lou Wills Jr."
+      person_id: "68952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Ensemble"
+      performer: "Louise Harris"
+      person_id: "69473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Michael Landau"
+      person_id: "78874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Corday"
+      performer: "Monica Moore"
+      person_id: "81665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Ensemble"
+      performer: "Nancy Milton"
+      person_id: "83545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Patrick Meany"
+      person_id: "87232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Patti Hall"
+      person_id: "87347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Suzanne"
+      performer: "Patti Kingsley"
+      person_id: "87353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Ensemble"
+      performer: "Ralph Williams"
+      person_id: "91230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Ensemble"
+      performer: "Raoul Celeda"
+      person_id: "91403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "El Gato"
+      performer: "Ray Jacquemot"
+      person_id: "91547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Ensemble"
+      performer: "Robert DeVoye"
+      person_id: "93974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marquet"
+      performer: "Robert Kimberly"
+      person_id: "94350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Ensemble"
+      performer: "Ruth Ostrander"
+      person_id: "97349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Ensemble"
+      performer: "Terry Miele"
+      person_id: "103574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Tina Prescott"
+      person_id: "105143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Ensemble"
+      performer: "Tony Matthews"
+      person_id: "105932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michel"
+      performer: "Val Buttignol"
+      person_id: "106524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Golondrina"
+      performer: "Victoria Cordova"
+      person_id: "107277"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Alma M Sanders"
+      person_id: "3948"
+    - department: "music"
+      role: "orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "musical director"
+      name: "Hilding Anderson"
+      person_id: "47050"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "choreographer"
+      name: "Felicia Sorel"
+      person_id: "33588"
+    - department: "design"
+      role: "costume designer"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "lighting designer"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+  producers:
+    - role: "producer"
+      name: "Hall Shelton"
+      person_id: "42980"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Louisiana Lady
@@ -34,15 +430,34 @@ sources:
 | Previewed from | — |
 | Closed | 1947-06-04 |
 | Performances | 4 |
-| Theatre | New Century Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | New Century Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Alphonse | Charles Judels |
-| Ballet Ensemble | Aleta Buttignol, Anzia Kubicek, Daniel Buberniak, Helen Osborne, Karlyn DeBoer, Kenneth Davis, Louise Harris, Nancy Milton, Ralph Williams, Raoul Celeda, Robert DeVoye, Ruth Ostrander, Terry Miele, Tony Matthews |
+| Ballet Ensemble | Terry Miele |
+| Ballet Ensemble | Tony Matthews |
+| Ballet Ensemble | Daniel Buberniak |
+| Ballet Ensemble | Aleta Buttignol |
+| Ballet Ensemble | Helen Osborne |
+| Ballet Ensemble | Karlyn DeBoer |
+| Ballet Ensemble | Kenneth Davis |
+| Ballet Ensemble | Anzia Kubicek |
+| Ballet Ensemble | Louise Harris |
+| Ballet Ensemble | Nancy Milton |
+| Ballet Ensemble | Ralph Williams |
+| Ballet Ensemble | Raoul Celeda |
+| Ballet Ensemble | Robert DeVoye |
+| Ballet Ensemble | Ruth Ostrander |
 | Celeste | Bertha Powell |
 | Charley | Howard Blaine |
 | Drunk | George Roberts |
@@ -59,11 +474,23 @@ sources:
 | Merluche | George Baxter |
 | Michel | Val Buttignol |
 | Pierre | Gil Cass |
-| Singing Ensemble | Angela Carabella, Ann Lay, Berton Davis, Gerald Griffin Jr., Ken Emery, Michael Landau, Patrick Meany, Patti Hall, Tina Prescott |
+| Singing Ensemble | Berton Davis |
+| Singing Ensemble | Tina Prescott |
+| Singing Ensemble | Gerald Griffin Jr. |
+| Singing Ensemble | Angela Carabella |
+| Singing Ensemble | Ann Lay |
+| Singing Ensemble | Ken Emery |
+| Singing Ensemble | Michael Landau |
+| Singing Ensemble | Patrick Meany |
+| Singing Ensemble | Patti Hall |
 | Suzanne | Patti Kingsley |
 | Yvonne | Ann Viola |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -94,24 +521,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Hall Shelton |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Isaac Green Jr. |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

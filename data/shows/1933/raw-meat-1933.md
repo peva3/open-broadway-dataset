@@ -1,25 +1,173 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320441"
 title: "Raw Meat"
 slug: "raw-meat-1933"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1933-03-22"
-closing_date: "1933-03-22"
-preview_date: null
-performances: 1
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Provincetown Playhouse"
-  city: "New York"
-  id: "7439"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1933-03-22"
+  closing: "1933-03-22"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Provincetown Playhouse"
+      city: "New York"
+      start: "1933-03-22"
+      end: "1933-03-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Fergus"
+      performer: "Alfred Jenkin"
+      person_id: "2983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Babs Walker"
+      performer: "Betty Upthegrove"
+      person_id: "10834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hiram Hall"
+      performer: "Hal Don"
+      person_id: "42879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Birbal"
+      performer: "James Dunmore"
+      person_id: "51432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Drake"
+      performer: "Jean Clarendon"
+      person_id: "53479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lenny O'Neil"
+      performer: "John Clymer"
+      person_id: "57141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl Bonaparte"
+      performer: "Lawrence Menkin"
+      person_id: "65354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Drake"
+      performer: "Margaret Hatfield"
+      person_id: "72454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann"
+      performer: "May Marshall"
+      person_id: "77718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Junior"
+      performer: "Thomas Beck"
+      person_id: "104358"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "William A Williams"
+      person_id: "110164"
+    - department: "design"
+      role: "scenic designer"
+      name: "Hugh Mason"
+      person_id: "47706"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Raw Meat
@@ -34,8 +182,14 @@ sources:
 | Previewed from | — |
 | Closed | 1933-03-22 |
 | Performances | 1 |
-| Theatre | Provincetown Playhouse |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Provincetown Playhouse, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +206,15 @@ sources:
 | Lenny O'Neil | John Clymer |
 | Peter Drake | Jean Clarendon |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -72,24 +234,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Homer Little |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

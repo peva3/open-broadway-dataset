@@ -1,25 +1,343 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311694"
 title: "Frankie And Johnny In The Clair De Lune"
 slug: "frankie-and-johnny-in-the-clair-de-lune-2002"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2002-08-08"
-closing_date: "2003-03-09"
-preview_date: null
-performances: 243
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2002-08-08"
+  closing: "2003-03-09"
+counts:
+  previews: null
+  performances: 243
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "2002-08-08"
+      end: "2003-03-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Frankie"
+      performer: "Edie Falco"
+      person_id: "26977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frankie"
+      performer: "Lisa Leguillou"
+      person_id: "68013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny"
+      performer: "Stanley Tucci"
+      person_id: "100968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny"
+      performer: "Tim Cummings"
+      person_id: "104935"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Bobby Tilley"
+      person_id: "12345"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "costume designer"
+      name: "Laura Bauer"
+      person_id: "64853"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Marc Salzberg"
+      person_id: "72053"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "sound designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+  producers:
+    - role: "associate producer"
+      name: "Clint Bond Jr."
+      person_id: "19141"
+    - role: "producer (in association with)"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "producer"
+      name: "USA OSTAR Theatricals"
+      person_id: "106380"
+  crew:
+    - role: "production stage manager"
+      name: "Andrea J Testani"
+      person_id: "4585"
+    - role: "stage manager"
+      name: "Bess Marie Glorioso"
+      person_id: "10148"
+    - role: "production manager"
+      name: "Kai Brothers"
+      person_id: "61690"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2002-07-28"
+  last_week: "2003-03-09"
+  weeks: 33
+  total_gross: 11458493
+  total_attendance: 195423
+  total_performances: 243
+  average_ticket: 58.63
+  average_capacity_pct: 73.0
+  best_week: "2002-12-29"
+  best_week_gross: 528274
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2002-07-28"
+      gross: 132374
+      attendance: 2733
+      capacity_pct: 65.7
+      performances: 0
+    - week: "2002-08-04"
+      gross: 267834
+      attendance: 5532
+      capacity_pct: 66.49
+      performances: 0
+    - week: "2002-08-11"
+      gross: 312121
+      attendance: 5846
+      capacity_pct: 70.26
+      performances: 5
+    - week: "2002-08-18"
+      gross: 386265
+      attendance: 6741
+      capacity_pct: 81.02
+      performances: 8
+    - week: "2002-08-25"
+      gross: 415496
+      attendance: 7211
+      capacity_pct: 86.67
+      performances: 8
+    - week: "2002-09-01"
+      gross: 444329
+      attendance: 7640
+      capacity_pct: 91.83
+      performances: 8
+    - week: "2002-09-08"
+      gross: 386365
+      attendance: 6429
+      capacity_pct: 77.27
+      performances: 8
+    - week: "2002-09-15"
+      gross: 417255
+      attendance: 7183
+      capacity_pct: 86.33
+      performances: 8
+    - week: "2002-09-22"
+      gross: 457073
+      attendance: 7099
+      capacity_pct: 85.32
+      performances: 8
+    - week: "2002-09-29"
+      gross: 469313
+      attendance: 7472
+      capacity_pct: 89.81
+      performances: 8
+    - week: "2002-10-06"
+      gross: 474685
+      attendance: 7359
+      capacity_pct: 88.45
+      performances: 8
+    - week: "2002-10-13"
+      gross: 478825
+      attendance: 7475
+      capacity_pct: 89.84
+      performances: 8
+    - week: "2002-10-20"
+      gross: 479940
+      attendance: 7279
+      capacity_pct: 87.49
+      performances: 8
+    - week: "2002-10-27"
+      gross: 471575
+      attendance: 7022
+      capacity_pct: 84.4
+      performances: 8
+    - week: "2002-11-03"
+      gross: 434464
+      attendance: 6687
+      capacity_pct: 80.37
+      performances: 8
+    - week: "2002-11-10"
+      gross: 453739
+      attendance: 6889
+      capacity_pct: 82.8
+      performances: 8
+    - week: "2002-11-17"
+      gross: 450011
+      attendance: 7091
+      capacity_pct: 85.23
+      performances: 8
+    - week: "2002-11-24"
+      gross: 463009
+      attendance: 7036
+      capacity_pct: 84.57
+      performances: 8
+    - week: "2002-12-01"
+      gross: 470134
+      attendance: 6852
+      capacity_pct: 82.36
+      performances: 8
+    - week: "2002-12-08"
+      gross: 474162
+      attendance: 7211
+      capacity_pct: 86.67
+      performances: 8
+    - week: "2002-12-15"
+      gross: 475445
+      attendance: 7257
+      capacity_pct: 87.22
+      performances: 8
+    - week: "2002-12-22"
+      gross: 462487
+      attendance: 7017
+      capacity_pct: 84.34
+      performances: 8
+    - week: "2002-12-29"
+      gross: 528274
+      attendance: 7672
+      capacity_pct: 94.48
+      performances: 8
+    - week: "2003-01-05"
+      gross: 133280
+      attendance: 3649
+      capacity_pct: 59.92
+      performances: 6
+    - week: "2003-01-12"
+      gross: 148456
+      attendance: 3833
+      capacity_pct: 47.2
+      performances: 8
+    - week: "2003-01-19"
+      gross: 187127
+      attendance: 4532
+      capacity_pct: 55.81
+      performances: 8
+    - week: "2003-01-26"
+      gross: 152468
+      attendance: 3844
+      capacity_pct: 47.34
+      performances: 8
+    - week: "2003-02-02"
+      gross: 157558
+      attendance: 3869
+      capacity_pct: 47.65
+      performances: 8
+    - week: "2003-02-09"
+      gross: 158888
+      attendance: 3859
+      capacity_pct: 47.52
+      performances: 8
+    - week: "2003-02-16"
+      gross: 218730
+      attendance: 4715
+      capacity_pct: 58.07
+      performances: 8
+    - week: "2003-02-23"
+      gross: 143223
+      attendance: 3136
+      capacity_pct: 38.62
+      performances: 8
+    - week: "2003-03-02"
+      gross: 147012
+      attendance: 3028
+      capacity_pct: 37.29
+      performances: 8
+    - week: "2003-03-09"
+      gross: 206576
+      attendance: 4225
+      capacity_pct: 52.03
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Frankie And Johnny In The Clair De Lune
@@ -34,17 +352,33 @@ sources:
 | Previewed from | — |
 | Closed | 2003-03-09 |
 | Performances | 243 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Frankie | Edie Falco, Lisa Leguillou |
-| Johnny | Stanley Tucci, Tim Cummings |
+| Frankie | Edie Falco |
+| Frankie | Lisa Leguillou |
+| Johnny | Stanley Tucci |
+| Johnny | Tim Cummings |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,6 +419,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Andrea J Testani |
 | stage manager | Bess Marie Glorioso |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -92,17 +430,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 33 |
+| First report | 2002-07-28 |
+| Last report | 2003-03-09 |
+| Total gross | $11,458,493 |
+| Paid attendance | 195,423 |
+| Reported performances | 243 |
+| Average ticket | $58.63 |
+| Average capacity | 73.0% |
+| Best week | 2002-12-29 · $528,274 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

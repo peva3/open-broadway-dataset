@@ -1,30 +1,207 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2908"
 title: "Mayor"
 slug: "mayor-1985"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1985-10-23"
-closing_date: "1986-01-05"
-preview_date: null
-performances: 70
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Latin Quarter"
-  city: "New York"
-  id: "6102"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1985-10-23"
+  closing: "1986-01-05"
+counts:
+  previews: null
+  performances: 70
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Latin Quarter"
+      city: "New York"
+      start: "1985-10-23"
+      end: "1986-01-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Douglas Bernstein"
+      person_id: "25633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leona Helmsley"
+      performer: "Ilene Kristen"
+      person_id: "48131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Sloman"
+      person_id: "58569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kathryn McAteer"
+      person_id: "62659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ken Jennings"
+      person_id: "63174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Krista Neumann"
+      person_id: "64124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor Koch"
+      performer: "Lenny Wolpe"
+      person_id: "65986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marion J Caffey"
+      person_id: "74100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nancy Giles"
+      person_id: "83487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor Koch"
+      performer: "Scott Robertson"
+      person_id: "99047"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Christopher Bankey"
+      person_id: "18010"
+    - department: "music"
+      role: "musical director"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "direction"
+      role: "choreographer"
+      name: "Barbara Siman"
+      person_id: "8387"
+    - department: "direction"
+      role: "director"
+      name: "Jeffrey B Moss"
+      person_id: "54272"
+    - department: "design"
+      role: "costume designer"
+      name: "Randy Barcelo"
+      person_id: "91349"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Winkler"
+      person_id: "93268"
+  producers:
+    - role: "producer"
+      name: "Martin Richards"
+      person_id: "75342"
+    - role: "associate producer"
+      name: "Sam Crothers"
+      person_id: "98065"
+  crew:
+    - role: "production stage manager"
+      name: "Marc Schlackman"
+      person_id: "72054"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Mayor (musical)"
+  url: "https://en.wikipedia.org/wiki/Mayor_%28musical%29"
+  pageid: 13079972
+  match_score: 13
+  summary: "Mayor is a musical with a book by Warren Leight and music  and lyrics by Charles Strouse. It is based on the  memoir by former New York City Mayor Ed Koch and depicts a single day in the life of the city's mayor. The musical ran on Broadway in 1985 after an Off-Broadway run."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Mayor
 
 *Original musical · opened 23 October 1985 at the Latin Quarter, New York*
+
+## Summary
+
+Mayor is a musical with a book by Warren Leight and music  and lyrics by Charles Strouse. It is based on the  memoir by former New York City Mayor Ed Koch and depicts a single day in the life of the city's mayor. The musical ran on Broadway in 1985 after an Off-Broadway run.
 
 ## Run
 
@@ -34,19 +211,35 @@ sources:
 | Previewed from | — |
 | Closed | 1986-01-05 |
 | Performances | 70 |
-| Theatre | Latin Quarter |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Latin Quarter, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Ensemble | John Sloman, Krista Neumann, Marion J Caffey |
+| Ensemble | John Sloman |
+| Ensemble | Krista Neumann |
+| Ensemble | Marion J Caffey |
 | Leona Helmsley | Ilene Kristen |
-| Mayor Koch | Lenny Wolpe, Scott Robertson |
-| Performer | Douglas Bernstein, Kathryn McAteer, Ken Jennings, Nancy Giles |
+| Mayor Koch | Lenny Wolpe |
+| Mayor Koch | Scott Robertson |
+| Performer | Douglas Bernstein |
+| Performer | Kathryn McAteer |
+| Performer | Ken Jennings |
+| Performer | Nancy Giles |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -83,23 +276,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Marc Schlackman |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | source material (based on book) | Edward I Koch |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Mayor (musical)](https://en.wikipedia.org/wiki/Mayor_%28musical%29) (CC BY-SA).

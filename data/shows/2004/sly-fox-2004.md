@@ -1,30 +1,414 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11489"
 title: "Sly Fox"
 slug: "sly-fox-2004"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2004-04-01"
-closing_date: "2004-08-29"
-preview_date: null
-performances: 173
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2004-04-01"
+  closing: "2004-08-29"
+counts:
+  previews: null
+  performances: 173
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "2004-04-01"
+      end: "2004-08-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Abner Truckle"
+      performer: "Bob Dishy"
+      person_id: "11974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lawyer Craven"
+      performer: "Bronson Pinchot"
+      person_id: "13059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sly's Servant"
+      performer: "Charles Antalosky"
+      person_id: "15900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Truckle"
+      performer: "Elizabeth Berkley"
+      person_id: "29498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon Able"
+      performer: "Eric Stoltz"
+      person_id: "31259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Policeman"
+      performer: "Gordon Joseph Weiss"
+      person_id: "41302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crouch's Servant"
+      performer: "\"i\" Jason Ma"
+      person_id: "53156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Policeman"
+      performer: "Jeff Talbott"
+      person_id: "54233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sly's Servant"
+      performer: "Jeremy Hollingworth"
+      person_id: "54731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sly's Servant"
+      performer: "Linda Halaska"
+      person_id: "67757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Crouch"
+      performer: "Nicholas Wyman"
+      person_id: "84630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Chief of Police"
+      performer: "Peter Scolari"
+      person_id: "89426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Clerk"
+      performer: "Irwin Corey"
+      person_id: "90450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Fancy"
+      performer: "Rachel York"
+      person_id: "90887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jethro Crouch"
+      performer: "René Auberjonois"
+      person_id: "92259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Foxwell J. Sly"
+      performer: "Richard Dreyfuss"
+      person_id: "92675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Policeman"
+      performer: "Robert LaVelle"
+      person_id: "94377"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Arthur Penn"
+      person_id: "7233"
+    - department: "direction"
+      role: "fight staging"
+      name: "BH Barry"
+      person_id: "7994"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Jessica Brickman"
+      person_id: "55150"
+    - department: "design"
+      role: "costume designer"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "2nd assistant lighting designer"
+      name: "George Gountas"
+      person_id: "38799"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jesse Poleshuck"
+      person_id: "55127"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "John Sloan III"
+      person_id: "58568"
+    - department: "design"
+      role: "hair supervisor"
+      name: "Marty Kopulsky"
+      person_id: "75418"
+    - department: "design"
+      role: "associate costume designer"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "lighting designer"
+      name: "Phil Monat"
+      person_id: "89603"
+    - department: "design"
+      role: "sound designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Andrew Braunsberg"
+      person_id: "4654"
+    - role: "producer"
+      name: "Ben Sprecher"
+      person_id: "9303"
+    - role: "associate producer"
+      name: "Peter Mayer"
+      person_id: "89328"
+  crew:
+    - role: "stage manager"
+      name: "Andrew Neal"
+      person_id: "4769"
+    - role: "production stage manager"
+      name: "Marybeth Abel"
+      person_id: "76381"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2004-03-14"
+  last_week: "2004-08-29"
+  weeks: 25
+  total_gross: 8121077
+  total_attendance: 141591
+  total_performances: 173
+  average_ticket: 57.36
+  average_capacity_pct: 69.0
+  best_week: "2004-04-18"
+  best_week_gross: 441825
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2004-03-14"
+      gross: 181434
+      attendance: 2650
+      capacity_pct: 83.49
+      performances: 0
+    - week: "2004-03-21"
+      gross: 379230
+      attendance: 6439
+      capacity_pct: 76.08
+      performances: 0
+    - week: "2004-03-28"
+      gross: 318100
+      attendance: 4811
+      capacity_pct: 64.96
+      performances: 0
+    - week: "2004-04-04"
+      gross: 389321
+      attendance: 5782
+      capacity_pct: 60.72
+      performances: 5
+    - week: "2004-04-11"
+      gross: 415908
+      attendance: 6362
+      capacity_pct: 75.17
+      performances: 8
+    - week: "2004-04-18"
+      gross: 441825
+      attendance: 6781
+      capacity_pct: 80.12
+      performances: 8
+    - week: "2004-04-25"
+      gross: 425999
+      attendance: 6924
+      capacity_pct: 81.81
+      performances: 8
+    - week: "2004-05-02"
+      gross: 318726
+      attendance: 5060
+      capacity_pct: 59.78
+      performances: 8
+    - week: "2004-05-09"
+      gross: 331376
+      attendance: 5423
+      capacity_pct: 64.07
+      performances: 8
+    - week: "2004-05-16"
+      gross: 333734
+      attendance: 5407
+      capacity_pct: 63.88
+      performances: 8
+    - week: "2004-05-23"
+      gross: 374107
+      attendance: 6330
+      capacity_pct: 74.79
+      performances: 8
+    - week: "2004-05-30"
+      gross: 325765
+      attendance: 5809
+      capacity_pct: 68.63
+      performances: 8
+    - week: "2004-06-06"
+      gross: 335218
+      attendance: 6138
+      capacity_pct: 72.52
+      performances: 8
+    - week: "2004-06-13"
+      gross: 352640
+      attendance: 6650
+      capacity_pct: 78.57
+      performances: 8
+    - week: "2004-06-20"
+      gross: 354884
+      attendance: 6740
+      capacity_pct: 79.63
+      performances: 8
+    - week: "2004-06-27"
+      gross: 382468
+      attendance: 7254
+      capacity_pct: 85.7
+      performances: 8
+    - week: "2004-07-04"
+      gross: 285937
+      attendance: 6058
+      capacity_pct: 71.57
+      performances: 8
+    - week: "2004-07-11"
+      gross: 254498
+      attendance: 4945
+      capacity_pct: 58.42
+      performances: 8
+    - week: "2004-07-18"
+      gross: 338500
+      attendance: 6460
+      capacity_pct: 76.32
+      performances: 8
+    - week: "2004-07-25"
+      gross: 359903
+      attendance: 6708
+      capacity_pct: 79.25
+      performances: 8
+    - week: "2004-08-01"
+      gross: 339617
+      attendance: 6156
+      capacity_pct: 72.73
+      performances: 8
+    - week: "2004-08-08"
+      gross: 330674
+      attendance: 5902
+      capacity_pct: 69.73
+      performances: 8
+    - week: "2004-08-15"
+      gross: 324800
+      attendance: 5826
+      capacity_pct: 68.83
+      performances: 8
+    - week: "2004-08-22"
+      gross: 137594
+      attendance: 2924
+      capacity_pct: 34.55
+      performances: 8
+    - week: "2004-08-29"
+      gross: 88819
+      attendance: 2052
+      capacity_pct: 24.24
+      performances: 8
+wikipedia:
+  title: "Sly Fox"
+  url: "https://en.wikipedia.org/wiki/Sly_Fox"
+  pageid: 975496
+  match_score: 9
+  summary: "Sly Fox is a comedic play by Larry Gelbart, based on Ben Jonson's Volpone (The Fox), updating the setting from Renaissance Venice to 19th century San Francisco, and changing the tone from satire to farce.\nThe play revolves around the character of the very wealthy Foxwell J. Sly, and his indentured servant Simon Able. Sly has the town duped into believing that he is dying, and four citizens vie for his inheritance. Jethro Crouch is willing to will away his son’s inheritance to Sly on the promise that he receives Sly’s money after Sly has died; Abner Truckle solicits his wife to Sly under the impression that it will sway Sly to name him as his heir; Lawyer Craven defends the dignity of Sly in court after the Captain discovers him molesting Mrs. Truckle, for the same promise of riches; Merrilee Fancy, the most popular harlot in the bay town, finds herself in the family way and hopes to marry Sly for his wealth. None of them realize the trick, and even Able, Sly’s closest confidant and student, is unable to outfox the master of deception.\nIt premiered on Broadway December 14, 1976 at the Broadhurst Theatre. Directed by Arthur Penn, the play featured George C. Scott, Bob Dishy, Hector …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Sly Fox
 
 *Revival play · opened 01 April 2004 at the Ethel Barrymore Theatre, New York*
+
+## Summary
+
+Sly Fox is a comedic play by Larry Gelbart, based on Ben Jonson's Volpone (The Fox), updating the setting from Renaissance Venice to 19th century San Francisco, and changing the tone from satire to farce.
+The play revolves around the character of the very wealthy Foxwell J. Sly, and his indentured servant Simon Able. Sly has the town duped into believing that he is dying, and four citizens vie for his inheritance. Jethro Crouch is willing to will away his son’s inheritance to Sly on the promise that he receives Sly’s money after Sly has died; Abner Truckle solicits his wife to Sly under the impression that it will sway Sly to name him as his heir; Lawyer Craven defends the dignity of Sly in court after the Captain discovers him molesting Mrs. Truckle, for the same promise of riches; Merrilee Fancy, the most popular harlot in the bay town, finds herself in the family way and hopes to marry Sly for his wealth. None of them realize the trick, and even Able, Sly’s closest confidant and student, is unable to outfox the master of deception.
+It premiered on Broadway December 14, 1976 at the Broadhurst Theatre. Directed by Arthur Penn, the play featured George C. Scott, Bob Dishy, Hector …
 
 ## Run
 
@@ -34,8 +418,14 @@ sources:
 | Previewed from | — |
 | Closed | 2004-08-29 |
 | Performances | 173 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -54,10 +444,20 @@ sources:
 | Miss Fancy | Rachel York |
 | Mrs. Truckle | Elizabeth Berkley |
 | Simon Able | Eric Stoltz |
-| Sly's Servant | Charles Antalosky, Jeremy Hollingworth, Linda Halaska |
+| Sly's Servant | Charles Antalosky |
+| Sly's Servant | Jeremy Hollingworth |
+| Sly's Servant | Linda Halaska |
 | The Chief of Police | Peter Scolari |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -102,6 +502,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Marybeth Abel |
 | stage manager | Andrew Neal |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -114,17 +518,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Inc. Teckeneally |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 25 |
+| First report | 2004-03-14 |
+| Last report | 2004-08-29 |
+| Total gross | $8,121,077 |
+| Paid attendance | 141,591 |
+| Reported performances | 173 |
+| Average ticket | $57.36 |
+| Average capacity | 69.0% |
+| Best week | 2004-04-18 · $441,825 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Sly Fox](https://en.wikipedia.org/wiki/Sly_Fox) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

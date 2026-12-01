@@ -1,31 +1,580 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2496"
 title: "Music In My Heart"
 slug: "music-in-my-heart-1947"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1947-10-02"
-closing_date: "1948-01-24"
-preview_date: null
-performances: 124
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Adelphi Theatre"
-  city: "London"
-  id: "5006"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1947-10-02"
+  closing: "1948-01-24"
+counts:
+  previews: null
+  performances: 124
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Adelphi Theatre"
+        city: "London"
+        start: "1947-10-02"
+        end: "1948-01-24"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Stage Doorman"
+      performer: "Allan Lowell"
+      person_id: "3692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Dancer"
+      performer: "Ann Hubbell"
+      person_id: "5305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Anne Marie Biggs"
+      person_id: "5862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Audrey Dearden"
+      person_id: "7610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Dancer"
+      performer: "Barbara Cole"
+      person_id: "8184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Barbara Weaver"
+      person_id: "8415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Bernie Koveler"
+      person_id: "9787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Dancer"
+      performer: "Carol Nelson"
+      person_id: "14789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Dancer"
+      performer: "Charles Dickson"
+      person_id: "16174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. Nicholas Gregorovitch"
+      performer: "Charles Fredericks"
+      person_id: "16308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Dancer"
+      performer: "Charles L Grasse"
+      person_id: "16593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Dancer"
+      performer: "Clara Knox"
+      person_id: "18501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Dancer"
+      performer: "Connie Wege"
+      person_id: "19479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Katherine Dolgoruki"
+      performer: "Della Lind"
+      person_id: "22864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Dorothea Berthelsen"
+      person_id: "24793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Dancer"
+      performer: "Dorothy Bauer"
+      person_id: "24859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Natuscha"
+      performer: "Dorothy Etheridge"
+      person_id: "25067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messenger of the Tsar"
+      performer: "Edward White"
+      person_id: "28383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Eleanor Burrow"
+      person_id: "28997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Dancer"
+      performer: "Francy Falk"
+      person_id: "35154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Frank Whitmore"
+      person_id: "36089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mischa"
+      performer: "George Lambrose"
+      person_id: "39003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Harold Norman"
+      person_id: "43387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Dancer"
+      performer: "Iris Burton"
+      person_id: "48607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Jack Cassidy"
+      person_id: "50132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Dancer"
+      performer: "Jack Miller"
+      person_id: "50505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Dancer"
+      performer: "James Barron"
+      person_id: "51202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivan Petrofski"
+      performer: "James Starbuck"
+      person_id: "52174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maurice Cabanne"
+      performer: "Jan Murray"
+      person_id: "52420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Jane Flynn"
+      person_id: "52570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy"
+      performer: "Jean Handzlik"
+      person_id: "53581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sonya"
+      performer: "Jeanne Shelby"
+      person_id: "54031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Joan Kibrig"
+      person_id: "55946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "John Vanderhoof"
+      person_id: "58728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Joyce Homire"
+      person_id: "60520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Kathleen Zaranova"
+      person_id: "62569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Dancer"
+      performer: "Kenneth Davis"
+      person_id: "63327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Dancer"
+      performer: "Marjorie Winters"
+      person_id: "74523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in Waiting"
+      performer: "Martha Flynn"
+      person_id: "75080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Desiree Artot"
+      performer: "Martha Wright"
+      person_id: "75188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Dancer"
+      performer: "Mary Haywood"
+      person_id: "75853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Maryde Buscher"
+      person_id: "76387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stage Hand, Footman, Claque, etc."
+      performer: "Michael Risk"
+      person_id: "79111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Dancer"
+      performer: "Nanon Millis"
+      person_id: "83651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Premier Danseur"
+      performer: "Nicholas Magallanes"
+      person_id: "84589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Dancer"
+      performer: "Nicolai Polajenko"
+      person_id: "84755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Dancer"
+      performer: "Nina Popova"
+      person_id: "84964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prima Ballerina"
+      performer: "Olga Suarez"
+      person_id: "85802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Dancer"
+      performer: "Patricia Jennings"
+      person_id: "87014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olga"
+      performer: "Pauline Goddard"
+      person_id: "88257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stage Hand, Footman, Claque, etc."
+      performer: "Peter Hagen"
+      person_id: "89201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Chamberlain"
+      performer: "Ralph Glover"
+      person_id: "91069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Dancer"
+      performer: "Robert Cadwallader"
+      person_id: "93840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Ilych Tchaikovsky"
+      performer: "Robert Carroll"
+      person_id: "93858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph"
+      performer: "Robert Hayden"
+      person_id: "94229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stage Hand, Footman, Claque, etc."
+      performer: "Robert Rippy"
+      person_id: "94737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Dancer"
+      performer: "Ronald Chetwood"
+      person_id: "95734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Dancer"
+      performer: "Sheila Lawrence"
+      person_id: "99643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tatiana Kerskaya"
+      performer: "Vivienne Segal"
+      person_id: "108251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Dancer"
+      performer: "Yvonne Tibor"
+      person_id: "112445"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Forman Brown"
+      person_id: "34429"
+    - department: "music"
+      role: "musical director"
+      name: "Franz Steininger"
+      person_id: "36256"
+    - department: "music"
+      role: "composer (additional music)"
+      name: "Gioacchino Rossini"
+      person_id: "40649"
+    - department: "music"
+      role: "orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "composer"
+      name: "Peter Ilyich Tchaikovsky"
+      person_id: "89236"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Charles L Grasse"
+      person_id: "16593"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "choreographer"
+      name: "Ruth Page"
+      person_id: "97350"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "William Strahlman"
+      person_id: "111546"
+    - department: "design"
+      role: "wig designer"
+      name: "Alfred Barris"
+      person_id: "2867"
+    - department: "design"
+      role: "costume designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+  producers:
+    - role: "producer"
+      name: "Henry Duffy"
+      person_id: "46097"
+  crew:
+    - role: "stage manager"
+      name: "Eddie Dimond"
+      person_id: "26721"
+    - role: "assistant stage manager"
+      name: "John Scott"
+      person_id: "58522"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Music in My Heart"
+  url: "https://en.wikipedia.org/wiki/Music_in_My_Heart"
+  pageid: 42439092
+  match_score: 4
+  summary: "Music in My Heart is a 1940 Columbia Pictures romantic musical starring Tony Martin and Rita Hayworth. Hayworth's first musical for the studio, the film was recognized with an Academy Award nomination for the song, \"It's a Blue World\", performed by Martin and Andre Kostelanetz and His Orchestra."
+  plot: null
+  awards_text: "\"It's a Blue World\", a song by Chet Forrest and Bob Wright, was nominated as Best Original Song at the 13th Academy Awards. The song is performed in the film by Tony Martin and Andre Kostelanetz and His Orchestra."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Music In My Heart
 
 *Original musical · opened 02 October 1947 at the Adelphi Theatre, London*
+
+## Summary
+
+Music in My Heart is a 1940 Columbia Pictures romantic musical starring Tony Martin and Rita Hayworth. Hayworth's first musical for the studio, the film was recognized with an Academy Award nomination for the song, "It's a Blue World", performed by Martin and Andre Kostelanetz and His Orchestra.
 
 ## Run
 
@@ -35,14 +584,46 @@ sources:
 | Previewed from | — |
 | Closed | 1948-01-24 |
 | Performances | 124 |
-| Theatre | Adelphi Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Adelphi Theatre | London | 1947-10-02 | 1948-01-24 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Ballet Dancer | Ann Hubbell, Barbara Cole, Carol Nelson, Charles Dickson, Charles L Grasse, Clara Knox, Connie Wege, Dorothy Bauer, Francy Falk, Iris Burton, Jack Miller, James Barron, Kenneth Davis, Marjorie Winters, Mary Haywood, Nanon Millis, Nicolai Polajenko, Nina Popova, Patricia Jennings, Robert Cadwallader, Ronald Chetwood, Sheila Lawrence, Yvonne Tibor |
+| Ballet Dancer | Yvonne Tibor |
+| Ballet Dancer | Carol Nelson |
+| Ballet Dancer | Charles Dickson |
+| Ballet Dancer | Charles L Grasse |
+| Ballet Dancer | Clara Knox |
+| Ballet Dancer | Connie Wege |
+| Ballet Dancer | Dorothy Bauer |
+| Ballet Dancer | Francy Falk |
+| Ballet Dancer | Iris Burton |
+| Ballet Dancer | Jack Miller |
+| Ballet Dancer | James Barron |
+| Ballet Dancer | Ann Hubbell |
+| Ballet Dancer | Kenneth Davis |
+| Ballet Dancer | Marjorie Winters |
+| Ballet Dancer | Mary Haywood |
+| Ballet Dancer | Barbara Cole |
+| Ballet Dancer | Nanon Millis |
+| Ballet Dancer | Nicolai Polajenko |
+| Ballet Dancer | Nina Popova |
+| Ballet Dancer | Patricia Jennings |
+| Ballet Dancer | Robert Cadwallader |
+| Ballet Dancer | Ronald Chetwood |
+| Ballet Dancer | Sheila Lawrence |
 | Capt. Nicholas Gregorovitch | Charles Fredericks |
 | Desiree Artot | Martha Wright |
 | Gypsy | Jean Handzlik |
@@ -61,11 +642,31 @@ sources:
 | Princess Katherine Dolgoruki | Della Lind |
 | Sonya | Jeanne Shelby |
 | Stage Doorman | Allan Lowell |
-| Stage Hand, Footman, Claque, etc. | Michael Risk, Peter Hagen, Robert Rippy |
+| Stage Hand, Footman, Claque, etc. | Michael Risk |
+| Stage Hand, Footman, Claque, etc. | Peter Hagen |
+| Stage Hand, Footman, Claque, etc. | Robert Rippy |
 | Tatiana Kerskaya | Vivienne Segal |
-| Vocal Ensemble | Anne Marie Biggs, Audrey Dearden, Barbara Weaver, Bernie Koveler, Dorothea Berthelsen, Eleanor Burrow, Frank Whitmore, Harold Norman, Jack Cassidy, Jane Flynn, Joan Kibrig, John Vanderhoof, Joyce Homire, Kathleen Zaranova, Maryde Buscher |
+| Vocal Ensemble | Dorothea Berthelsen |
+| Vocal Ensemble | Eleanor Burrow |
+| Vocal Ensemble | Frank Whitmore |
+| Vocal Ensemble | Harold Norman |
+| Vocal Ensemble | Jack Cassidy |
+| Vocal Ensemble | Jane Flynn |
+| Vocal Ensemble | Joan Kibrig |
+| Vocal Ensemble | Anne Marie Biggs |
+| Vocal Ensemble | John Vanderhoof |
+| Vocal Ensemble | Joyce Homire |
+| Vocal Ensemble | Kathleen Zaranova |
+| Vocal Ensemble | Audrey Dearden |
+| Vocal Ensemble | Maryde Buscher |
+| Vocal Ensemble | Barbara Weaver |
+| Vocal Ensemble | Bernie Koveler |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -109,24 +710,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | John Scott |
 | stage manager | Eddie Dimond |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Patsy Ruth Miller |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is in London, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Music in My Heart](https://en.wikipedia.org/wiki/Music_in_My_Heart) (CC BY-SA).

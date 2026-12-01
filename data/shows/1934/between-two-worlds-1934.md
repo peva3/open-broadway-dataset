@@ -1,25 +1,395 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314574"
 title: "Between Two Worlds"
 slug: "between-two-worlds-1934"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1934-10-25"
-closing_date: null
-preview_date: null
-performances: 32
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1934-10-25"
+  closing: null
+counts:
+  previews: null
+  performances: 32
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1934-10-25"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "The Deck-steward"
+      performer: "Alfred A Hesse"
+      person_id: "2855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matilda Mason"
+      performer: "Anne Tonetti"
+      person_id: "5933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Eddington"
+      performer: "Buddy Farley"
+      person_id: "13420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Newspaper Vendor"
+      performer: "Buddy Proctor"
+      person_id: "13436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Purser Charles Holaday"
+      performer: "Cledge Roberts"
+      person_id: "18949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain John Whalley"
+      performer: "Clyde Fillmore"
+      person_id: "19205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rita Dodd"
+      performer: "Constance McKay"
+      person_id: "19585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederick Dodd"
+      performer: "Conway Washburne"
+      person_id: "19658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hilda Bowen"
+      performer: "Diantha Pattison"
+      person_id: "23433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Nun"
+      performer: "Edilou Bailhe"
+      person_id: "26980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. David MacKnight"
+      performer: "Elmer Brown"
+      person_id: "30147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Maynard"
+      performer: "Eric Wollencott"
+      person_id: "31288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Smoke-room Steward"
+      performer: "Francis Compton"
+      person_id: "34979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giuseppe Moretti"
+      performer: "\"ii\" Frank Marino"
+      person_id: "35724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louberta Allenby"
+      performer: "Gladys Feldman"
+      person_id: "40770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harold Powers"
+      performer: "Jack Leslie"
+      person_id: "50420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Ferguson"
+      performer: "James Spottswood"
+      person_id: "52168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Englishwoman"
+      performer: "Janet Fox"
+      person_id: "52859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Page-Boy"
+      performer: "Joe Brown Jr."
+      person_id: "56251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Assistant Deck-steward"
+      performer: "John Cambridge"
+      person_id: "57063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "N.N. Kovolev"
+      performer: "Joseph Schildkraut"
+      person_id: "60000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vivienne Sinclair"
+      performer: "Josephine Dunn"
+      person_id: "60176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Neilson"
+      performer: "Lee Ellsworth"
+      person_id: "65607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henri Deschamps"
+      performer: "Leonard Penn"
+      person_id: "66433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Junior Eddington"
+      performer: "Lester Lonergan III"
+      person_id: "66845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elena Mikhailovna Golitzin"
+      performer: "Margaret Waller"
+      person_id: "72707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lloyd Arthur"
+      performer: "Maurice Wells"
+      person_id: "77249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A News-Photographer"
+      performer: "Ned Glass"
+      person_id: "84041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eleanor Massey"
+      performer: "Nelly Malcolm"
+      person_id: "84379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose Henneford"
+      performer: "Osceola Archer"
+      person_id: "86280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Nun"
+      performer: "Polly De Loos"
+      person_id: "90283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Englishwoman"
+      performer: "R Birrell Rawls"
+      person_id: "90627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret Bowen"
+      performer: "Rachel Hartzell"
+      person_id: "90843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chester Cooper"
+      performer: "Ralph Sanford"
+      person_id: "91172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eunice Stafford"
+      performer: "Rose Burdick"
+      person_id: "96067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Eddington"
+      performer: "Ruth Tomlinson"
+      person_id: "97450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Photographer's Assistant"
+      performer: "Samuel Bonnell"
+      person_id: "98307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara Roberts"
+      performer: "Sara Peyton"
+      person_id: "98654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daisy Cooper"
+      performer: "Sue Moore"
+      person_id: "101938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Roberts"
+      performer: "Thomas H Manning"
+      person_id: "104506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christine Massey"
+      performer: "Tucker Maguire"
+      person_id: "106293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edgar Howell"
+      performer: "Wells Richardson"
+      person_id: "109657"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Elmer Rice"
+      person_id: "30168"
+    - department: "design"
+      role: "scenic designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Between Two Worlds
@@ -34,8 +404,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 32 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,10 +419,12 @@ sources:
 | --- | --- |
 | A News-Photographer | Ned Glass |
 | A Newspaper Vendor | Buddy Proctor |
-| A Nun | Edilou Bailhe, Polly De Loos |
+| A Nun | Edilou Bailhe |
+| A Nun | Polly De Loos |
 | A Page-Boy | Joe Brown Jr. |
 | An Assistant Deck-steward | John Cambridge |
-| An Englishwoman | Janet Fox, R Birrell Rawls |
+| An Englishwoman | Janet Fox |
+| An Englishwoman | R Birrell Rawls |
 | Assistant Purser Charles Holaday | Cledge Roberts |
 | Billy Eddington | Buddy Farley |
 | Captain John Whalley | Clyde Fillmore |
@@ -82,7 +460,15 @@ sources:
 | The Smoke-room Steward | Francis Compton |
 | Vivienne Sinclair | Josephine Dunn |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -96,25 +482,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Aline Bernstein |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Elmer Rice |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

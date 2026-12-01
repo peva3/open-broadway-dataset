@@ -1,30 +1,182 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316509"
 title: "The Outsider"
 slug: "the-outsider-1928"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1928-04-09"
-closing_date: null
-preview_date: null
-performances: 56
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ambassador Theatre"
-  city: "New York"
-  id: "6987"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-04-09"
+  closing: null
+counts:
+  previews: null
+  performances: 56
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "1928-04-09"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mr. Jasper Sturdee, M.S."
+      performer: "Albert Bruning"
+      person_id: "2028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Montagu Tollemach, F.R.C.S."
+      performer: "Beresford Lovett"
+      person_id: "9531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Nathan Israel, F.R.C.S."
+      performer: "Charles Angelo"
+      person_id: "15897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Klost"
+      performer: "Fernanda Eliscu"
+      person_id: "33700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Vincent Helmore, F.R.C.S."
+      performer: "Gilbert Douglas"
+      person_id: "40469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lalage Sturdee"
+      performer: "Isobel Elsom"
+      person_id: "49043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pritchard"
+      performer: "Jessamine Newcombe"
+      person_id: "55094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anton Ragatzy"
+      performer: "Lionel Atwill"
+      person_id: "67895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Basil Owen"
+      performer: "Vernon Kelso"
+      person_id: "107009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Frederick Ladd, F.R.C.S."
+      performer: "Wallace Erskine"
+      person_id: "108821"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Lionel Atwill"
+      person_id: "67895"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Outsider (play)"
+  url: "https://en.wikipedia.org/wiki/The_Outsider_%28play%29"
+  pageid: 62153350
+  match_score: 8
+  summary: "The Outsider is a play by the British writer Dorothy Brandon. It portrays the struggle of an unorthodox medical practitioner to gain acceptance by the medical establishment. It was subsequently revised to show the unconventional triumphing over the conventional, whereas the play had originally had the opposite ending.\nIt premiered at the Pleasure Gardens Theatre in Folkestone in April 1923, before transferring to the St James's Theatre for a West End run lasting for 107 performances between May and September the same year. The cast included Leslie Faber, Charles Kenyon and Isobel Elsom. A New York run in 1924 played at the 49th Street Theatre, produced by William Harris Jr. The cast included Lionel Atwill as Anton, Katharine Cornell as Lalage, Fernanda Eliscu as Madame Klost, Whitford Kane as Frederick and Pat Somerset as Basil.\nIt has had a number of revivals. In 1931 a run at London's Apollo Theatre lasted for 66 performances. The cast featured Harold Huth in the title role along with Annie Esmond and Sebastian Shaw. Isobel Elsom reprised her role from the original production."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Outsider
 
 *Revival play · opened 09 April 1928 at the Ambassador Theatre, New York*
+
+## Summary
+
+The Outsider is a play by the British writer Dorothy Brandon. It portrays the struggle of an unorthodox medical practitioner to gain acceptance by the medical establishment. It was subsequently revised to show the unconventional triumphing over the conventional, whereas the play had originally had the opposite ending.
+It premiered at the Pleasure Gardens Theatre in Folkestone in April 1923, before transferring to the St James's Theatre for a West End run lasting for 107 performances between May and September the same year. The cast included Leslie Faber, Charles Kenyon and Isobel Elsom. A New York run in 1924 played at the 49th Street Theatre, produced by William Harris Jr. The cast included Lionel Atwill as Anton, Katharine Cornell as Lalage, Fernanda Eliscu as Madame Klost, Whitford Kane as Frederick and Pat Somerset as Basil.
+It has had a number of revivals. In 1931 a run at London's Apollo Theatre lasted for 66 performances. The cast featured Harold Huth in the title role along with Annie Esmond and Sebastian Shaw. Isobel Elsom reprised her role from the original production.
 
 ## Run
 
@@ -34,8 +186,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 56 |
-| Theatre | Ambassador Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +210,15 @@ sources:
 | Sir Montagu Tollemach, F.R.C.S. | Beresford Lovett |
 | Sir Nathan Israel, F.R.C.S. | Charles Angelo |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -60,25 +226,59 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Lionel Atwill |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Dorothy Brandon |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Outsider (play)](https://en.wikipedia.org/wiki/The_Outsider_%28play%29) (CC BY-SA).

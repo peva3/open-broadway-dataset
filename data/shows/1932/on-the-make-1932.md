@@ -1,25 +1,209 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316031"
 title: "On the Make"
 slug: "on-the-make-1932"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1932-05-23"
-closing_date: null
-preview_date: null
-performances: 32
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "48th Street Theatre"
-  city: "New York"
-  id: "7094"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1932-05-23"
+  closing: null
+counts:
+  previews: null
+  performances: 32
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "48th Street Theatre"
+      city: "New York"
+      start: "1932-05-23"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Christine Schroeder"
+      performer: "Alice Cavanaugh"
+      person_id: "3192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duncan"
+      performer: "Arthur J Wood"
+      person_id: "7095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve"
+      performer: "Billy Barrows"
+      person_id: "11456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Gibson"
+      performer: "Charles Hammond"
+      person_id: "16437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike Caccio"
+      performer: "Clyde Veaux"
+      person_id: "19228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agatha Schroeder"
+      performer: "Diana Croye"
+      person_id: "23260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Larrimore"
+      performer: "Emmett Shackelford"
+      person_id: "30969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danny Martin"
+      performer: "George Sweet"
+      person_id: "39454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Asa Sears"
+      performer: "Harry Short"
+      person_id: "44397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vangie Ryan"
+      performer: "Jeanette Fox Lee"
+      person_id: "53880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conroy"
+      performer: "Jerome Daley"
+      person_id: "54793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bert Gibson"
+      performer: "John A Willard"
+      person_id: "56731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilson"
+      performer: "Joseph Burton"
+      person_id: "59449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doyle"
+      performer: "Phil Hughes"
+      person_id: "89582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eva Dupont"
+      performer: "Ruth Fallows"
+      person_id: "97143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar Stubbs"
+      performer: "Worthington L Romaine"
+      person_id: "112129"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Homer B Mason"
+      person_id: "47172"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # On the Make
@@ -34,8 +218,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 32 |
-| Theatre | 48th Street Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | 48th Street Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -58,7 +248,15 @@ sources:
 | Vangie Ryan | Jeanette Fox Lee |
 | Wilson | Joseph Burton |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -66,25 +264,58 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Homer B Mason |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Roger Gray |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

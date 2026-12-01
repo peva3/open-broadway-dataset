@@ -1,30 +1,174 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321753"
 title: "The Freedom of the City"
 slug: "the-freedom-of-the-city-1974"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1974-02-17"
-closing_date: "1974-02-24"
-preview_date: null
-performances: 9
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Alvin Theatre"
-  city: "New York"
-  id: "6905"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1974-02-17"
+  closing: "1974-02-24"
+counts:
+  previews: null
+  performances: 9
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1974-02-17"
+      end: "1974-02-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Gordon Gould"
+      person_id: "41282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Henderson Forsythe"
+      person_id: "45874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joe Ponazecki"
+      person_id: "56470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kate Reid"
+      person_id: "62113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lenny Baker"
+      person_id: "65976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Reno Roop"
+      person_id: "92251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Bogert"
+      person_id: "110270"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "William Woodman"
+      person_id: "111725"
+    - department: "design"
+      role: "costume designer"
+      name: "Alicia Finkel"
+      person_id: "3526"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "lighting designer"
+      name: "F Mitchell Dana"
+      person_id: "33240"
+  producers:
+    - role: "producer"
+      name: "Konrad Matthaei"
+      person_id: "64098"
+  crew:
+    - role: "production stage manager"
+      name: "Warren Crane"
+      person_id: "109491"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Freedom of the City"
+  url: "https://en.wikipedia.org/wiki/The_Freedom_of_the_City"
+  pageid: 23217170
+  match_score: 4
+  summary: "The Freedom of the City is a 1973 play written by Irish playwright Brian Friel. The play is set in Derry, Northern Ireland in 1970 during the Troubles, and follows three civil rights protestors who mistakenly find themselves in the Mayor of Derry's parlour in the Guildhall after attending a Northern Ireland Civil Rights Association march. Their presence in the Guildhall is mistakenly interpreted as an occupation, and the play depicts the protestor's final hours in the Guildhall, a failed escape attempt which leads to their killing at the hands of the British security forces and the resulting tribunal into their deaths. Friel had originally intended on writing a play set in Derry after moving to the city in 1968, and changed its contents after being present at the Bloody Sunday massacre in January 1972."
+  plot: "In Derry, Northern Ireland in 1970, the play interweaves the present (a tribunal into the deaths of three civil rights protestors at the hands of the British security forces and the reaction of the city's populace to the killings) and the past (the final hours of the three protestors who have mistakenly found themselves in the Mayor of Derry's parlour in the Guildhall after attending a Northern Ireland Civil Rights Association march). The protestors, who stumbled into the parlour after the march was targeted with tear gas by the security forces, discuss their personal stories as they attempt to wait out the violence in order to go home.\nThey are gradually revealed as Lily, a 43-year-old mother of eleven, Michael, a 22-year-old unemployed man, and \"Skinner\", a 21-year-old jobless man who signs himself as 'Freeman of the City' in the Guildhall's guestbook. Their presence in the building is mistakenly interpreted as an occupation, and the three eventually attempt to escape from the Guildhall, but are shot and killed by three soldiers after surrendering. The tribunal concludes with the judge finding the soldiers innocent of any criminal charges, based on fictional eyewitness accounts which stated that Lily and Michael were armed."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Freedom of the City
 
 *Original play · opened 17 February 1974 at the Alvin Theatre, New York*
+
+## Summary
+
+The Freedom of the City is a 1973 play written by Irish playwright Brian Friel. The play is set in Derry, Northern Ireland in 1970 during the Troubles, and follows three civil rights protestors who mistakenly find themselves in the Mayor of Derry's parlour in the Guildhall after attending a Northern Ireland Civil Rights Association march. Their presence in the Guildhall is mistakenly interpreted as an occupation, and the play depicts the protestor's final hours in the Guildhall, a failed escape attempt which leads to their killing at the hands of the British security forces and the resulting tribunal into their deaths. Friel had originally intended on writing a play set in Derry after moving to the city in 1968, and changed its contents after being present at the Bloody Sunday massacre in January 1972.
 
 ## Run
 
@@ -34,16 +178,36 @@ sources:
 | Previewed from | — |
 | Closed | 1974-02-24 |
 | Performances | 9 |
-| Theatre | Alvin Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Gordon Gould, Henderson Forsythe, Joe Ponazecki, Kate Reid, Lenny Baker, Reno Roop, William Bogert |
+| Performer | William Bogert |
+| Performer | Gordon Gould |
+| Performer | Henderson Forsythe |
+| Performer | Joe Ponazecki |
+| Performer | Kate Reid |
+| Performer | Lenny Baker |
+| Performer | Reno Roop |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -73,23 +237,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Warren Crane |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Brian Friel |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In Derry, Northern Ireland in 1970, the play interweaves the present (a tribunal into the deaths of three civil rights protestors at the hands of the British security forces and the reaction of the city's populace to the killings) and the past (the final hours of the three protestors who have mistakenly found themselves in the Mayor of Derry's parlour in the Guildhall after attending a Northern Ireland Civil Rights Association march). The protestors, who stumbled into the parlour after the march was targeted with tear gas by the security forces, discuss their personal stories as they attempt to wait out the violence in order to go home.
+They are gradually revealed as Lily, a 43-year-old mother of eleven, Michael, a 22-year-old unemployed man, and "Skinner", a 21-year-old jobless man who signs himself as 'Freeman of the City' in the Guildhall's guestbook. Their presence in the building is mistakenly interpreted as an occupation, and the three eventually attempt to escape from the Guildhall, but are shot and killed by three soldiers after surrendering. The tribunal concludes with the judge finding the soldiers innocent of any criminal charges, based on fictional eyewitness accounts which stated that Lily and Michael were armed.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Freedom of the City](https://en.wikipedia.org/wiki/The_Freedom_of_the_City) (CC BY-SA).

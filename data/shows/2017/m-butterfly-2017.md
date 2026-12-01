@@ -1,30 +1,326 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-331818"
 title: "M. Butterfly"
 slug: "m-butterfly-2017"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2017-10-26"
-closing_date: "2017-12-17"
-preview_date: "2017-10-07"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: "2017-10-07"
+  opening: "2017-10-26"
+  closing: "2017-12-17"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "2017-10-26"
+      end: "2017-12-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Celeste Den"
+      person_id: "15702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Renee"
+      performer: "Clea Alsip"
+      person_id: "18941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rene Gallimard"
+      performer: "Clive Owen"
+      person_id: "19189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Cole Horibe"
+      person_id: "19270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Emmanuel Brown"
+      person_id: "30931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agnes"
+      performer: "Enid Graham"
+      person_id: "31029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Erica Sweany"
+      person_id: "31311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Erica Wong"
+      person_id: "31314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jake Manabat"
+      person_id: "51098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jason Ignacio"
+      person_id: "53137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jess Fry"
+      person_id: "55076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Song Liling"
+      performer: "Jin Ha"
+      person_id: "55725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Leonard Thompson"
+      person_id: "57974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kristen Faith Oei"
+      person_id: "64133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge"
+      performer: "Michael Countryman"
+      person_id: "78549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Murray Bartlett"
+      person_id: "83018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Scott Weber"
+      person_id: "99081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Thomas Michael Hammond"
+      person_id: "104656"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Julie Taymor"
+      person_id: "61244"
+    - department: "direction"
+      role: "choreographer"
+      name: "Ma Cong"
+      person_id: "70903"
+    - department: "design"
+      role: "costume designer"
+      name: "Constance Hoffman"
+      person_id: "19564"
+    - department: "design"
+      role: "wig and hair designer"
+      name: "Dave Bova"
+      person_id: "21389"
+    - department: "design"
+      role: "lighting designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "makeup designer"
+      name: "Judy Chin"
+      person_id: "60770"
+    - department: "design"
+      role: "scenic designer"
+      name: "Paul Steinberg"
+      person_id: "88021"
+    - department: "design"
+      role: "sound designer"
+      name: "Will Pickens"
+      person_id: "110030"
+  producers:
+    - role: "associate producer"
+      name: "Cecilia Herbert"
+      person_id: "15667"
+    - role: "producer (in association with)"
+      name: "Jeffrey Sosnick"
+      person_id: "54354"
+    - role: "producer"
+      name: "Steve Traxler"
+      person_id: "101604"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2017-10-08"
+  last_week: "2017-12-17"
+  weeks: 11
+  total_gross: 5248142
+  total_attendance: 60311
+  total_performances: 61
+  average_ticket: 87.02
+  average_capacity_pct: 72.9
+  best_week: "2017-11-12"
+  best_week_gross: 661467
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2017-10-08"
+      gross: 199627
+      attendance: 2021
+      capacity_pct: 95.6
+      performances: 0
+    - week: "2017-10-15"
+      gross: 521365
+      attendance: 6145
+      capacity_pct: 83.05
+      performances: 0
+    - week: "2017-10-22"
+      gross: 640097
+      attendance: 7489
+      capacity_pct: 88.56
+      performances: 0
+    - week: "2017-10-29"
+      gross: 528964
+      attendance: 6624
+      capacity_pct: 88.85
+      performances: 5
+    - week: "2017-11-05"
+      gross: 577879
+      attendance: 6614
+      capacity_pct: 77.63
+      performances: 8
+    - week: "2017-11-12"
+      gross: 661467
+      attendance: 6808
+      capacity_pct: 79.91
+      performances: 8
+    - week: "2017-11-19"
+      gross: 564702
+      attendance: 6195
+      capacity_pct: 72.71
+      performances: 8
+    - week: "2017-11-26"
+      gross: 382056
+      attendance: 4000
+      capacity_pct: 46.95
+      performances: 8
+    - week: "2017-12-03"
+      gross: 409934
+      attendance: 4555
+      capacity_pct: 53.46
+      performances: 8
+    - week: "2017-12-10"
+      gross: 391625
+      attendance: 4820
+      capacity_pct: 56.57
+      performances: 8
+    - week: "2017-12-17"
+      gross: 370426
+      attendance: 5040
+      capacity_pct: 59.15
+      performances: 8
+wikipedia:
+  title: "M. Butterfly"
+  url: "https://en.wikipedia.org/wiki/M._Butterfly"
+  pageid: 33742897
+  match_score: 7
+  summary: "M. Butterfly is a play by David Henry Hwang. The story is inspired by the opera Madama Butterfly and on the real-life relationship between French diplomat Bernard Boursicot and Shi Pei Pu, a Beijing opera singer. The play premiered on Broadway in 1988 and won the 1988 Tony Award for Best Play. In addition, it was a Pulitzer Prize for Drama finalist in 1989."
+  plot: "The first act introduces the main character, René Gallimard, a civil servant attached to the French embassy in China. In a prison, Gallimard is serving a sentence for treason. Through a series of flashbacks and imagined conversations, Gallimard tells an audience his story about a woman that he loved and lost. He falls in love with a beautiful Chinese opera singer, Song Liling. Gallimard is unaware that all female roles in traditional Beijing opera were actually played by men, as women were banned from the stage. The first act ends with Gallimard returning to France in shame and living alone after he asks his wife, Helga, for a divorce, admitting to her that he's had a mistress.\nIt is revealed in act 2 that Song had been acting as a spy for the Chinese government, and she is actually a man who has disguised himself as a woman to seduce Gallimard and extract information from him. They stay together for 20 years until the truth is revealed, and Gallimard is convicted of treason and imprisoned. Unable to face the fact that his \"perfect woman\" is a man, he retreats deep within himself and his memories. The action of the play is depicted as his disordered, distorted recollection of the events surrounding their affair.\nIn act three, Song reveals himself to the audience as a man, without makeup and dressed in men's clothing. Gallimard claims he only loved the idea of Butterfly, never Song himself. Gallimard throws Song and his clothing off the stage, but holds onto Butterfly's kimono. In scene three, the setting returns to Gallimard's prison cell, as he puts on makeup and Butterfly's wig and kimono. Then he stabs himself, committing suicide just as Butterfly does in the opera."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # M. Butterfly
 
 *Revival play · opened 26 October 2017 at the Cort Theatre (Broadway), New York*
+
+## Summary
+
+M. Butterfly is a play by David Henry Hwang. The story is inspired by the opera Madama Butterfly and on the real-life relationship between French diplomat Bernard Boursicot and Shi Pei Pu, a Beijing opera singer. The play premiered on Broadway in 1988 and won the 1988 Tony Award for Best Play. In addition, it was a Pulitzer Prize for Drama finalist in 1989.
 
 ## Run
 
@@ -34,22 +330,47 @@ sources:
 | Previewed from | 2017-10-07 |
 | Closed | 2017-12-17 |
 | Performances | unknown |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Agnes | Enid Graham |
-| Ensemble | Celeste Den, Jason Ignacio, Jess Fry, Kristen Faith Oei, Murray Bartlett, Scott Weber |
+| Ensemble | Celeste Den |
+| Ensemble | Jason Ignacio |
+| Ensemble | Jess Fry |
+| Ensemble | Kristen Faith Oei |
+| Ensemble | Murray Bartlett |
+| Ensemble | Scott Weber |
 | Judge | Michael Countryman |
-| Performer | Cole Horibe, Emmanuel Brown, Erica Sweany, Erica Wong, Jake Manabat, John Leonard Thompson, Thomas Michael Hammond |
+| Performer | Thomas Michael Hammond |
+| Performer | Cole Horibe |
+| Performer | Emmanuel Brown |
+| Performer | Erica Sweany |
+| Performer | Erica Wong |
+| Performer | Jake Manabat |
+| Performer | John Leonard Thompson |
 | Rene Gallimard | Clive Owen |
 | Renee | Clea Alsip |
 | Song Liling | Jin Ha |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,6 +400,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Steve Traxler |
 | producer (in association with) | Jeffrey Sosnick |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -86,18 +415,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | original music | Elliot Goldenthal |
 | playwright | David Henry Hwang |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 2017-10-08 |
+| Last report | 2017-12-17 |
+| Total gross | $5,248,142 |
+| Paid attendance | 60,311 |
+| Reported performances | 61 |
+| Average ticket | $87.02 |
+| Average capacity | 72.9% |
+| Best week | 2017-11-12 · $661,467 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The first act introduces the main character, René Gallimard, a civil servant attached to the French embassy in China. In a prison, Gallimard is serving a sentence for treason. Through a series of flashbacks and imagined conversations, Gallimard tells an audience his story about a woman that he loved and lost. He falls in love with a beautiful Chinese opera singer, Song Liling. Gallimard is unaware that all female roles in traditional Beijing opera were actually played by men, as women were banned from the stage. The first act ends with Gallimard returning to France in shame and living alone after he asks his wife, Helga, for a divorce, admitting to her that he's had a mistress.
+It is revealed in act 2 that Song had been acting as a spy for the Chinese government, and she is actually a man who has disguised himself as a woman to seduce Gallimard and extract information from him. They stay together for 20 years until the truth is revealed, and Gallimard is convicted of treason and imprisoned. Unable to face the fact that his "perfect woman" is a man, he retreats deep within himself and his memories. The action of the play is depicted as his disordered, distorted recollection of the events surrounding their affair.
+In act three, Song reveals himself to the audience as a man, without makeup and dressed in men's clothing. Gallimard claims he only loved the idea of Butterfly, never Song himself. Gallimard throws Song and his clothing off the stage, but holds onto Butterfly's kimono. In scene three, the setting returns to Gallimard's prison cell, as he puts on makeup and Butterfly's wig and kimono. Then he stabs himself, committing suicide just as Butterfly does in the opera.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [M. Butterfly](https://en.wikipedia.org/wiki/M._Butterfly) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

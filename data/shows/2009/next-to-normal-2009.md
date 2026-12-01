@@ -1,30 +1,764 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324615"
 title: "Next to Normal"
 slug: "next-to-normal-2009"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2009-04-15"
-closing_date: "2011-01-16"
-preview_date: null
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2009-04-15"
+  closing: "2011-01-16"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "2009-04-15"
+      end: "2011-01-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Gabe"
+      performer: "Aaron Tveit"
+      person_id: "506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry"
+      performer: "Adam Chanler Berat"
+      person_id: "764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diana"
+      performer: "Alice Ripley"
+      person_id: "3444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dan"
+      performer: "J Robert Spencer"
+      person_id: "49736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Natalie"
+      performer: "Jennifer Damiano"
+      person_id: "54513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diana"
+      performer: "Jessica Phillips"
+      person_id: "55196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Madden/Dr. Fine"
+      performer: "Louis Hobson"
+      person_id: "69123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Natalie"
+      performer: "Meghann Fahy"
+      person_id: "77986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dan"
+      performer: "Michael Berry"
+      person_id: "78467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabe"
+      performer: "Tim Young"
+      person_id: "105014"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "vocal music arranger"
+      name: "AnnMarie Milazzo"
+      person_id: "5475"
+    - department: "music"
+      role: "lyricist"
+      name: "Brian Yorkey"
+      person_id: "12971"
+    - department: "music"
+      role: "conductor"
+      name: "Charlie Alterman"
+      person_id: "17195"
+    - department: "music"
+      role: "assistant musical director"
+      name: "Mat Eisenstein"
+      person_id: "76504"
+    - department: "music"
+      role: "orchestrator"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "composer"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Dontee Kiehn"
+      person_id: "24509"
+    - department: "direction"
+      role: "assistant director"
+      name: "Laura Pietropinto"
+      person_id: "64996"
+    - department: "direction"
+      role: "director"
+      name: "Michael Greif"
+      person_id: "78731"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Sergio Trujillo"
+      person_id: "99320"
+    - department: "design"
+      role: "sound designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "associate sound designer"
+      name: "David Stollings"
+      person_id: "22320"
+    - department: "design"
+      role: "costume designer"
+      name: "Jeff Mahshie"
+      person_id: "54199"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Joel Silver"
+      person_id: "56617"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "scenic designer"
+      name: "Mark Wendland"
+      person_id: "74837"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Paul Tobin"
+      person_id: "88047"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Rachel Nemec"
+      person_id: "90860"
+  producers:
+    - role: "producer (world premiere)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (subsequent presenter)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Barbara Whitman"
+      person_id: "8419"
+  crew:
+    - role: "production stage manager"
+      name: "Judith Schoenfeld"
+      person_id: "60736"
+    - role: "stage manager"
+      name: "Martha Donaldson"
+      person_id: "75062"
+    - role: "assistant stage manager"
+      name: "Sally Sibson"
+      person_id: "97986"
+  orchestra:
+    - instrument: "cello"
+      performer: "Ben Kalb"
+      person_id: "9227"
+      chair: null
+    - instrument: "guitars"
+      performer: "Eric Davis"
+      person_id: "31139"
+      chair: null
+    - instrument: "music arranger (additional guitar arrangements)"
+      performer: "Michael Aarons"
+      person_id: "78404"
+      chair: null
+    - instrument: "bass"
+      performer: "Michael Blanco"
+      person_id: "78472"
+      chair: null
+    - instrument: "drums/percussion"
+      performer: "Shannon Ford"
+      person_id: "99491"
+      chair: null
+    - instrument: "violin/keyboard"
+      performer: "Yuiko Kamakari"
+      person_id: "112335"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2009-03-29"
+  last_week: "2011-01-16"
+  weeks: 95
+  total_gross: 31764486
+  total_attendance: 473884
+  total_performances: 734
+  average_ticket: 67.03
+  average_capacity_pct: 81.4
+  best_week: "2011-01-16"
+  best_week_gross: 552653
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2009-03-29"
+      gross: 124188
+      attendance: 2435
+      capacity_pct: 78.85
+      performances: 0
+    - week: "2009-04-05"
+      gross: 206466
+      attendance: 4381
+      capacity_pct: 70.94
+      performances: 0
+    - week: "2009-04-12"
+      gross: 176309
+      attendance: 3670
+      capacity_pct: 67.91
+      performances: 0
+    - week: "2009-04-19"
+      gross: 216807
+      attendance: 4175
+      capacity_pct: 67.6
+      performances: 7
+    - week: "2009-04-26"
+      gross: 207775
+      attendance: 4079
+      capacity_pct: 66.05
+      performances: 8
+    - week: "2009-05-03"
+      gross: 225683
+      attendance: 4461
+      capacity_pct: 72.23
+      performances: 8
+    - week: "2009-05-10"
+      gross: 278881
+      attendance: 5322
+      capacity_pct: 86.17
+      performances: 8
+    - week: "2009-05-17"
+      gross: 310451
+      attendance: 5320
+      capacity_pct: 86.14
+      performances: 8
+    - week: "2009-05-24"
+      gross: 337306
+      attendance: 5557
+      capacity_pct: 89.98
+      performances: 8
+    - week: "2009-05-31"
+      gross: 357110
+      attendance: 5680
+      capacity_pct: 91.97
+      performances: 8
+    - week: "2009-06-07"
+      gross: 363464
+      attendance: 5357
+      capacity_pct: 99.13
+      performances: 7
+    - week: "2009-06-14"
+      gross: 437252
+      attendance: 5840
+      capacity_pct: 94.56
+      performances: 8
+    - week: "2009-06-21"
+      gross: 450901
+      attendance: 5935
+      capacity_pct: 96.1
+      performances: 8
+    - week: "2009-06-28"
+      gross: 480535
+      attendance: 6039
+      capacity_pct: 97.78
+      performances: 8
+    - week: "2009-07-05"
+      gross: 418644
+      attendance: 5974
+      capacity_pct: 96.73
+      performances: 8
+    - week: "2009-07-12"
+      gross: 431704
+      attendance: 5650
+      capacity_pct: 91.48
+      performances: 8
+    - week: "2009-07-19"
+      gross: 445512
+      attendance: 5626
+      capacity_pct: 91.09
+      performances: 8
+    - week: "2009-07-26"
+      gross: 453285
+      attendance: 5796
+      capacity_pct: 93.85
+      performances: 8
+    - week: "2009-08-02"
+      gross: 456333
+      attendance: 5736
+      capacity_pct: 92.88
+      performances: 8
+    - week: "2009-08-09"
+      gross: 480366
+      attendance: 5873
+      capacity_pct: 95.09
+      performances: 8
+    - week: "2009-08-16"
+      gross: 468436
+      attendance: 5690
+      capacity_pct: 92.13
+      performances: 8
+    - week: "2009-08-23"
+      gross: 456273
+      attendance: 5582
+      capacity_pct: 90.38
+      performances: 8
+    - week: "2009-08-30"
+      gross: 403524
+      attendance: 5249
+      capacity_pct: 84.99
+      performances: 8
+    - week: "2009-09-06"
+      gross: 459872
+      attendance: 5813
+      capacity_pct: 94.12
+      performances: 8
+    - week: "2009-09-13"
+      gross: 410645
+      attendance: 5400
+      capacity_pct: 87.44
+      performances: 8
+    - week: "2009-09-20"
+      gross: 360964
+      attendance: 5495
+      capacity_pct: 88.97
+      performances: 8
+    - week: "2009-09-27"
+      gross: 399553
+      attendance: 5497
+      capacity_pct: 89.01
+      performances: 8
+    - week: "2009-10-04"
+      gross: 393100
+      attendance: 5316
+      capacity_pct: 86.08
+      performances: 8
+    - week: "2009-10-11"
+      gross: 461060
+      attendance: 5640
+      capacity_pct: 91.32
+      performances: 8
+    - week: "2009-10-18"
+      gross: 468405
+      attendance: 5714
+      capacity_pct: 92.52
+      performances: 8
+    - week: "2009-10-25"
+      gross: 420824
+      attendance: 5341
+      capacity_pct: 86.48
+      performances: 8
+    - week: "2009-11-01"
+      gross: 311150
+      attendance: 4644
+      capacity_pct: 75.19
+      performances: 8
+    - week: "2009-11-08"
+      gross: 381407
+      attendance: 4881
+      capacity_pct: 79.03
+      performances: 8
+    - week: "2009-11-15"
+      gross: 394504
+      attendance: 5060
+      capacity_pct: 81.93
+      performances: 8
+    - week: "2009-11-22"
+      gross: 341883
+      attendance: 4619
+      capacity_pct: 74.79
+      performances: 8
+    - week: "2009-11-29"
+      gross: 375858
+      attendance: 4676
+      capacity_pct: 75.71
+      performances: 8
+    - week: "2009-12-06"
+      gross: 340204
+      attendance: 4471
+      capacity_pct: 72.39
+      performances: 8
+    - week: "2009-12-13"
+      gross: 323136
+      attendance: 4502
+      capacity_pct: 72.9
+      performances: 8
+    - week: "2009-12-20"
+      gross: 315524
+      attendance: 4554
+      capacity_pct: 73.74
+      performances: 8
+    - week: "2009-12-27"
+      gross: 380820
+      attendance: 4487
+      capacity_pct: 83.03
+      performances: 7
+    - week: "2010-01-03"
+      gross: 550409
+      attendance: 6406
+      capacity_pct: 92.2
+      performances: 9
+    - week: "2010-01-10"
+      gross: 373468
+      attendance: 5710
+      capacity_pct: 92.45
+      performances: 8
+    - week: "2010-01-17"
+      gross: 394536
+      attendance: 5735
+      capacity_pct: 92.86
+      performances: 8
+    - week: "2010-01-24"
+      gross: 344852
+      attendance: 5486
+      capacity_pct: 88.83
+      performances: 8
+    - week: "2010-01-31"
+      gross: 315058
+      attendance: 5220
+      capacity_pct: 84.52
+      performances: 8
+    - week: "2010-02-07"
+      gross: 276875
+      attendance: 4854
+      capacity_pct: 78.59
+      performances: 8
+    - week: "2010-02-14"
+      gross: 340961
+      attendance: 5183
+      capacity_pct: 83.92
+      performances: 8
+    - week: "2010-02-21"
+      gross: 353909
+      attendance: 5690
+      capacity_pct: 92.13
+      performances: 8
+    - week: "2010-02-28"
+      gross: 283894
+      attendance: 4778
+      capacity_pct: 77.36
+      performances: 8
+    - week: "2010-03-07"
+      gross: 262037
+      attendance: 4490
+      capacity_pct: 72.7
+      performances: 8
+    - week: "2010-03-14"
+      gross: 311720
+      attendance: 5076
+      capacity_pct: 82.19
+      performances: 8
+    - week: "2010-03-21"
+      gross: 343932
+      attendance: 5402
+      capacity_pct: 87.47
+      performances: 8
+    - week: "2010-03-28"
+      gross: 303705
+      attendance: 4974
+      capacity_pct: 80.54
+      performances: 8
+    - week: "2010-04-04"
+      gross: 344081
+      attendance: 5312
+      capacity_pct: 86.01
+      performances: 8
+    - week: "2010-04-11"
+      gross: 336895
+      attendance: 4927
+      capacity_pct: 79.78
+      performances: 8
+    - week: "2010-04-18"
+      gross: 322117
+      attendance: 5088
+      capacity_pct: 82.38
+      performances: 8
+    - week: "2010-04-25"
+      gross: 331749
+      attendance: 5117
+      capacity_pct: 82.85
+      performances: 8
+    - week: "2010-05-02"
+      gross: 279111
+      attendance: 4338
+      capacity_pct: 70.24
+      performances: 8
+    - week: "2010-05-09"
+      gross: 276686
+      attendance: 4445
+      capacity_pct: 71.97
+      performances: 8
+    - week: "2010-05-16"
+      gross: 328332
+      attendance: 4914
+      capacity_pct: 79.57
+      performances: 8
+    - week: "2010-05-23"
+      gross: 308824
+      attendance: 4948
+      capacity_pct: 80.12
+      performances: 8
+    - week: "2010-05-30"
+      gross: 304364
+      attendance: 4789
+      capacity_pct: 77.54
+      performances: 8
+    - week: "2010-06-06"
+      gross: 258248
+      attendance: 4184
+      capacity_pct: 67.75
+      performances: 8
+    - week: "2010-06-13"
+      gross: 309536
+      attendance: 4752
+      capacity_pct: 76.94
+      performances: 8
+    - week: "2010-06-20"
+      gross: 282213
+      attendance: 4517
+      capacity_pct: 73.14
+      performances: 8
+    - week: "2010-06-27"
+      gross: 322673
+      attendance: 4823
+      capacity_pct: 78.09
+      performances: 8
+    - week: "2010-07-04"
+      gross: 287392
+      attendance: 4784
+      capacity_pct: 77.46
+      performances: 8
+    - week: "2010-07-11"
+      gross: 321740
+      attendance: 4999
+      capacity_pct: 80.94
+      performances: 8
+    - week: "2010-07-18"
+      gross: 386491
+      attendance: 5042
+      capacity_pct: 81.64
+      performances: 8
+    - week: "2010-07-25"
+      gross: 276145
+      attendance: 4670
+      capacity_pct: 75.62
+      performances: 8
+    - week: "2010-08-01"
+      gross: 285890
+      attendance: 4728
+      capacity_pct: 76.55
+      performances: 8
+    - week: "2010-08-08"
+      gross: 307709
+      attendance: 4946
+      capacity_pct: 80.08
+      performances: 8
+    - week: "2010-08-15"
+      gross: 278266
+      attendance: 4717
+      capacity_pct: 76.38
+      performances: 8
+    - week: "2010-08-22"
+      gross: 298132
+      attendance: 4903
+      capacity_pct: 79.39
+      performances: 8
+    - week: "2010-08-29"
+      gross: 285421
+      attendance: 4828
+      capacity_pct: 78.17
+      performances: 8
+    - week: "2010-09-05"
+      gross: 296154
+      attendance: 4902
+      capacity_pct: 79.37
+      performances: 8
+    - week: "2010-09-12"
+      gross: 236417
+      attendance: 4107
+      capacity_pct: 66.5
+      performances: 8
+    - week: "2010-09-19"
+      gross: 198017
+      attendance: 3575
+      capacity_pct: 57.89
+      performances: 8
+    - week: "2010-09-26"
+      gross: 231635
+      attendance: 4289
+      capacity_pct: 69.45
+      performances: 8
+    - week: "2010-10-03"
+      gross: 257506
+      attendance: 4594
+      capacity_pct: 74.38
+      performances: 8
+    - week: "2010-10-10"
+      gross: 295236
+      attendance: 4935
+      capacity_pct: 79.91
+      performances: 8
+    - week: "2010-10-17"
+      gross: 271060
+      attendance: 4640
+      capacity_pct: 75.13
+      performances: 8
+    - week: "2010-10-24"
+      gross: 281899
+      attendance: 4731
+      capacity_pct: 76.6
+      performances: 8
+    - week: "2010-10-31"
+      gross: 206297
+      attendance: 3852
+      capacity_pct: 62.37
+      performances: 8
+    - week: "2010-11-07"
+      gross: 244431
+      attendance: 4285
+      capacity_pct: 69.38
+      performances: 8
+    - week: "2010-11-14"
+      gross: 277060
+      attendance: 4633
+      capacity_pct: 75.02
+      performances: 8
+    - week: "2010-11-21"
+      gross: 241611
+      attendance: 4189
+      capacity_pct: 67.83
+      performances: 8
+    - week: "2010-11-28"
+      gross: 234290
+      attendance: 3642
+      capacity_pct: 58.97
+      performances: 8
+    - week: "2010-12-05"
+      gross: 234199
+      attendance: 4154
+      capacity_pct: 67.26
+      performances: 8
+    - week: "2010-12-12"
+      gross: 283836
+      attendance: 4682
+      capacity_pct: 75.81
+      performances: 8
+    - week: "2010-12-19"
+      gross: 308859
+      attendance: 5296
+      capacity_pct: 85.75
+      performances: 8
+    - week: "2010-12-26"
+      gross: 312046
+      attendance: 4916
+      capacity_pct: 79.6
+      performances: 8
+    - week: "2011-01-02"
+      gross: 434859
+      attendance: 5941
+      capacity_pct: 96.19
+      performances: 8
+    - week: "2011-01-09"
+      gross: 452936
+      attendance: 6255
+      capacity_pct: 101.28
+      performances: 8
+    - week: "2011-01-16"
+      gross: 552653
+      attendance: 5954
+      capacity_pct: 96.41
+      performances: 8
+wikipedia:
+  title: "Next to Normal"
+  url: "https://en.wikipedia.org/wiki/Next_to_Normal"
+  pageid: 4616525
+  match_score: 9
+  summary: "Next to Normal is a 2008 American rock musical with book and lyrics by Brian Yorkey and music by Tom Kitt. The story centers on a mother who struggles with worsening bipolar disorder and the effects that managing her illness has on her family. The musical addresses grief, depression, suicide, drug abuse, ethics in modern psychiatry, and the underbelly of suburban life.\nBefore its Off-Broadway debut, Next to Normal received several workshop performances and won the Outer Critics Circle Award for Outstanding New Score and received Drama Desk Awards nominations for Outstanding Actress (Alice Ripley) and Outstanding Score. After its Off-Broadway run, the show played from November 2008 to January 2009 at the Arena Stage while the theater was in its temporary venue in Virginia.\nThe musical opened on Broadway in April 2009. It was nominated for eleven Tony Awards that year and won three: Best Original Score, Best Orchestration, and Best Performance by a Leading Actress in a Musical for Alice Ripley. It also won the 2010 Pulitzer Prize for Drama, becoming the eighth musical in history to receive the honor. In awarding the prize to Kitt and Yorkey, the Pulitzer Board called the show \"a …"
+  plot: "Diana Goodman, a suburban mother with bipolar disorder, waits for her teenage son to return home after he has broken curfew. Diana's daughter Natalie is also awake completing her homework. Her son returns home and Diana's husband Dan wakes up, and the family prepares for the day ahead until Diana, disoriented, prepares sandwiches on every surface in the kitchen, including the floor (\"Just Another Day\").\nNatalie, a pianist who hopes to attend the Yale School of Music, laments the stress of being an overachiever while practicing for an upcoming recital in the school music room (\"Everything Else\"). She runs into her classmate Henry and they bond over their shared love of music. Diana regularly visits her psychiatrist Dr. Fine, who prescribes a series of medications to treat her bipolar disorder that all cause unpleasant side effects. Dan, waiting in the car, mourns the current state of his life and his and Diana's relationship. When Diana says her new medication makes her feel numb and emotionless, Dr. Fine declares her stable (\"Who's Crazy?/My Psychopharmacologist and I\").\nHenry confesses his romantic feelings for Natalie and they start dating (\"Perfect for You\"). Diana mourns the full spectrum of emotions she once felt and flushes her medications at her son's urging (\"I Miss the Mountains\"). Henry joins the family for dinner (\"It's Gonna Be Good\"), but when Diana brings out a cake for her son's 18th birthday, Dan gently reminds her that he died as an infant and her visions of him are delusions (\"He's Not Here\"). Diana reveals to Dan that she stopped taking her medication and tells him he will never understand the pain she feels (\"You Don't Know\"). Dan begs her to help him understand, but Diana is torn between the comfort her delusion brings her and confronting the painful reality of his absence (\"I Am the One\"). Natalie vents to Henry about Diana's attachment to her firstborn child and their strained relationship (\"Superboy and the Invisible Girl\").\nDiana visits a new psychiatrist, Dr. Madden, who agrees to start with talk therapy. Her son reappears and reasserts his control over Diana's life; her delusions disturb her, but she is also comforted by his presence (\"I'm Alive\").  Diana later tries hypnotherapy with Dr. Madden; she opens up about her son's death and her relationship with Natalie, admitting she had Natalie to be a replacement child and Diana was unable to hold her in the hospital. Meanwhile, Natalie messes up her piano recital after realizing her parents are not there (\"Make Up Your Mind/Catch Me I'm Falling\"). Dr. Madden encourages Diana to begin getting rid of her son's things, and she has another vision of him (\"I Dreamed a Dance\"). The vision tells Diana the only way they can be reunited is if she is dead, and she attempts suicide (\"There's a World\").\nDiana survives the suicide attempt, and Dr. Madden tells Dan that due to the severity of Diana's condition, electroconvulsive therapy is among the last treatment options left. Dan reminisces about their relationship and how he has stood by her through everything (\"I've Been\"), while Diana is furious at the suggestion she undergo ECT (\"Didn't I See This Movie?\"), Dan convinces Diana that the treatment is a chance to get back to normal, and she reluctantly agrees (\"A Light in the Dark\").\n\nDiana undergoes ECT, while Natalie experiments with drugs and frequently goes clubbing. The two have a shared hallucination (\"Wish I Were Here\"). When Diana is released from the hospital, she reveals that she has lost her memories from the past 19 years, including her son and daughter. Dan remains optimistic that her memories will return, while Natalie is upset her mother agreed to the treatment in the first place (\"Song of Forgetting\"). Henry, worried about Natalie's substance use and self-destruction, asks her to the upcoming school dance and she declines (\"Hey #1\").\nDr. Madden assures Dan that Diana's memory loss from ECT is normal. Dan is hesitant to remind her about their late …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Next to Normal
 
 *Original musical · opened 15 April 2009 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+Next to Normal is a 2008 American rock musical with book and lyrics by Brian Yorkey and music by Tom Kitt. The story centers on a mother who struggles with worsening bipolar disorder and the effects that managing her illness has on her family. The musical addresses grief, depression, suicide, drug abuse, ethics in modern psychiatry, and the underbelly of suburban life.
+Before its Off-Broadway debut, Next to Normal received several workshop performances and won the Outer Critics Circle Award for Outstanding New Score and received Drama Desk Awards nominations for Outstanding Actress (Alice Ripley) and Outstanding Score. After its Off-Broadway run, the show played from November 2008 to January 2009 at the Arena Stage while the theater was in its temporary venue in Virginia.
+The musical opened on Broadway in April 2009. It was nominated for eleven Tony Awards that year and won three: Best Original Score, Best Orchestration, and Best Performance by a Leading Actress in a Musical for Alice Ripley. It also won the 2010 Pulitzer Prize for Drama, becoming the eighth musical in history to receive the honor. In awarding the prize to Kitt and Yorkey, the Pulitzer Board called the show "a …
 
 ## Run
 
@@ -34,21 +768,35 @@ sources:
 | Previewed from | — |
 | Closed | 2011-01-16 |
 | Performances | unknown |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Dan | J Robert Spencer, Michael Berry |
-| Diana | Alice Ripley, Jessica Phillips |
+| Dan | J Robert Spencer |
+| Dan | Michael Berry |
+| Diana | Alice Ripley |
+| Diana | Jessica Phillips |
 | Dr. Madden/Dr. Fine | Louis Hobson |
-| Gabe | Aaron Tveit, Tim Young |
+| Gabe | Tim Young |
+| Gabe | Aaron Tveit |
 | Henry | Adam Chanler Berat |
-| Natalie | Jennifer Damiano, Meghann Fahy |
+| Natalie | Jennifer Damiano |
+| Natalie | Meghann Fahy |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -128,17 +876,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 95 |
+| First report | 2009-03-29 |
+| Last report | 2011-01-16 |
+| Total gross | $31,764,486 |
+| Paid attendance | 473,884 |
+| Reported performances | 734 |
+| Average ticket | $67.03 |
+| Average capacity | 81.4% |
+| Best week | 2011-01-16 · $552,653 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Diana Goodman, a suburban mother with bipolar disorder, waits for her teenage son to return home after he has broken curfew. Diana's daughter Natalie is also awake completing her homework. Her son returns home and Diana's husband Dan wakes up, and the family prepares for the day ahead until Diana, disoriented, prepares sandwiches on every surface in the kitchen, including the floor ("Just Another Day").
+Natalie, a pianist who hopes to attend the Yale School of Music, laments the stress of being an overachiever while practicing for an upcoming recital in the school music room ("Everything Else"). She runs into her classmate Henry and they bond over their shared love of music. Diana regularly visits her psychiatrist Dr. Fine, who prescribes a series of medications to treat her bipolar disorder that all cause unpleasant side effects. Dan, waiting in the car, mourns the current state of his life and his and Diana's relationship. When Diana says her new medication makes her feel numb and emotionless, Dr. Fine declares her stable ("Who's Crazy?/My Psychopharmacologist and I").
+Henry confesses his romantic feelings for Natalie and they start dating ("Perfect for You"). Diana mourns the full spectrum of emotions she once felt and flushes her medications at her son's urging ("I Miss the Mountains"). Henry joins the family for dinner ("It's Gonna Be Good"), but when Diana brings out a cake for her son's 18th birthday, Dan gently reminds her that he died as an infant and her visions of him are delusions ("He's Not Here"). Diana reveals to Dan that she stopped taking her medication and tells him he will never understand the pain she feels ("You Don't Know"). Dan begs her to help him understand, but Diana is torn between the comfort her delusion brings her and confronting the painful reality of his absence ("I Am the One"). Natalie vents to Henry about Diana's attachment to her firstborn child and their strained relationship ("Superboy and the Invisible Girl").
+Diana visits a new psychiatrist, Dr. Madden, who agrees to start with talk therapy. Her son reappears and reasserts his control over Diana's life; her delusions disturb her, but she is also comforted by his presence ("I'm Alive").  Diana later tries hypnotherapy with Dr. Madden; she opens up about her son's death and her relationship with Natalie, admitting she had Natalie to be a replacement child and Diana was unable to hold her in the hospital. Meanwhile, Natalie messes up her piano recital after realizing her parents are not there ("Make Up Your Mind/Catch Me I'm Falling"). Dr. Madden encourages Diana to begin getting rid of her son's things, and she has another vision of him ("I Dreamed a Dance"). The vision tells Diana the only way they can be reunited is if she is dead, and she attempts suicide ("There's a World").
+Diana survives the suicide attempt, and Dr. Madden tells Dan that due to the severity of Diana's condition, electroconvulsive therapy is among the last treatment options left. Dan reminisces about their relationship and how he has stood by her through everything ("I've Been"), while Diana is furious at the suggestion she undergo ECT ("Didn't I See This Movie?"), Dan convinces Diana that the treatment is a chance to get back to normal, and she reluctantly agrees ("A Light in the Dark").
+
+Diana undergoes ECT, while Natalie experiments with drugs and frequently goes clubbing. The two have a shared hallucination ("Wish I Were Here"). When Diana is released from the hospital, she reveals that she has lost her memories from the past 19 years, including her son and daughter. Dan remains optimistic that her memories will return, while Natalie is upset her mother agreed to the treatment in the first place ("Song of Forgetting"). Henry, worried about Natalie's substance use and self-destruction, asks her to the upcoming school dance and she declines ("Hey #1").
+Dr. Madden assures Dan that Diana's memory loss from ECT is normal. Dan is hesitant to remind her about their late …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Next to Normal](https://en.wikipedia.org/wiki/Next_to_Normal) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

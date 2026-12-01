@@ -1,26 +1,311 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7034"
 title: "Say Hello to Harvey"
 slug: "say-hello-to-harvey-1981"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1981-09-14"
-closing_date: "1981-10-17"
-preview_date: null
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Royal Alexandra Theatre"
-  city: "Toronto"
-  id: "5581"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1981-09-14"
+  closing: "1981-10-17"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Royal Alexandra Theatre"
+        city: "Toronto"
+        start: "1981-09-14"
+        end: "1981-10-17"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Chumley"
+      performer: "Angela Fusco"
+      person_id: "4951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Bernard Cauchy"
+      person_id: "9575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Claudia Shell"
+      person_id: "18862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Cynthia Dale"
+      person_id: "20193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elwood P. Dowd"
+      performer: "Donald O'Connor"
+      person_id: "24341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Jacob Mark Hopkin"
+      person_id: "50887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Janet McCall"
+      person_id: "52909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Jim Betts"
+      person_id: "55441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. William Chumley"
+      performer: "Joe Silver"
+      person_id: "56509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Lyman Sanderson"
+      performer: "\"ii\" John Gardiner"
+      person_id: "57524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Natalie Egremont"
+      performer: "Judy Sabo"
+      person_id: "60812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Karen Giombetti"
+      person_id: "61783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Keith Curran"
+      person_id: "62973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Mark Esposito"
+      person_id: "74624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Mary Leigh Stahl"
+      person_id: "75989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ethel Chauvenet"
+      performer: "Maxine Miller"
+      person_id: "77501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse Kelly"
+      performer: "Patricia Arnell"
+      person_id: "86916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Veta Louise Simmons"
+      performer: "Patricia Routledge"
+      person_id: "87108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Rodney Freeze"
+      person_id: "95308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myrtle Mae Simmons"
+      performer: "Sheila McCarthy"
+      person_id: "99647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Sherry Lambert"
+      person_id: "99822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Gaffney"
+      performer: "Sidney Miller"
+      person_id: "100135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Terry Hawkes"
+      person_id: "103545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Tommy Breslin"
+      person_id: "105717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "William Gilinsky"
+      person_id: "110679"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Billy Byers"
+      person_id: "11476"
+    - department: "music"
+      role: "bookwriter/composer/lyricist"
+      name: "Leslie Bricusse"
+      person_id: "66657"
+    - department: "music"
+      role: "musical director"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "direction"
+      role: "choreographer"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "director"
+      name: "Mel Shapiro"
+      person_id: "78024"
+    - department: "design"
+      role: "sound designer"
+      name: "Jack Ralph"
+      person_id: "50584"
+    - department: "design"
+      role: "costume designer"
+      name: "Olga Dimitrov"
+      person_id: "85738"
+  producers:
+    - role: "producer"
+      name: "Ed Mirvish"
+      person_id: "26601"
+    - role: "producer (in association with)"
+      name: "Joyce Sloane"
+      person_id: "60559"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Say Hello to Harvey
@@ -35,14 +320,39 @@ sources:
 | Previewed from | — |
 | Closed | 1981-10-17 |
 | Performances | unknown |
-| Theatre | Royal Alexandra Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Royal Alexandra Theatre | Toronto | 1981-09-14 | 1981-10-17 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Chorus | Bernard Cauchy, Claudia Shell, Cynthia Dale, Jack Davidson, Jacob Mark Hopkin, Janet McCall, Jim Betts, Karen Giombetti, Keith Curran, Mark Esposito, Mary Leigh Stahl, Rodney Freeze, Sherry Lambert, Terry Hawkes, Tommy Breslin, William Gilinsky |
+| Chorus | Terry Hawkes |
+| Chorus | Tommy Breslin |
+| Chorus | William Gilinsky |
+| Chorus | Claudia Shell |
+| Chorus | Cynthia Dale |
+| Chorus | Jack Davidson |
+| Chorus | Jacob Mark Hopkin |
+| Chorus | Janet McCall |
+| Chorus | Jim Betts |
+| Chorus | Karen Giombetti |
+| Chorus | Keith Curran |
+| Chorus | Mark Esposito |
+| Chorus | Mary Leigh Stahl |
+| Chorus | Rodney Freeze |
+| Chorus | Bernard Cauchy |
+| Chorus | Sherry Lambert |
 | Dr. Lyman Sanderson | "ii" John Gardiner |
 | Dr. Natalie Egremont | Judy Sabo |
 | Dr. William Chumley | Joe Silver |
@@ -54,7 +364,11 @@ sources:
 | Nurse Kelly | Patricia Arnell |
 | Veta Louise Simmons | Patricia Routledge |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -85,6 +399,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Ed Mirvish |
 | producer (in association with) | Joyce Sloane |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -93,20 +415,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | scenery/lighting | Neil Peter Jampolis |
 | source material (based on play) | Mary Chase |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Listed theatre is in Toronto, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

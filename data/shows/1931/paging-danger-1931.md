@@ -1,25 +1,194 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317461"
 title: "Paging Danger"
 slug: "paging-danger-1931"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1931-02-26"
-closing_date: null
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-02-26"
+  closing: null
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1931-02-26"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Dawson"
+      performer: "Ann Dere"
+      person_id: "5245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Stafford"
+      performer: "Betty Blythe"
+      person_id: "10490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie"
+      performer: "Dolores De Monde"
+      person_id: "23795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Wellington Jones"
+      performer: "Edna Archer Crawford"
+      person_id: "27368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ronnie Van Horn"
+      performer: "Eric Dressler"
+      person_id: "31144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monsieur Picard"
+      performer: "George Le Soir"
+      person_id: "39015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shanley Jones"
+      performer: "Gordon Westcott"
+      person_id: "41370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dawson"
+      performer: "Henry Mortimer"
+      person_id: "46290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dominick"
+      performer: "Joseph Errico"
+      person_id: "59576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Maynard"
+      performer: "Natalie Norris"
+      person_id: "83838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kenneth Holden"
+      performer: "Ray Collins"
+      person_id: "91488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeanette"
+      performer: "Renee Cartier"
+      person_id: "92180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brant"
+      performer: "Ross Snow"
+      person_id: "96419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Parkinson"
+      performer: "William Dorbin"
+      person_id: "110510"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative: []
+  producers:
+    - role: "producer"
+      name: "Staton and McKay"
+      person_id: "101008"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Paging Danger
@@ -34,8 +203,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 4 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +231,23 @@ sources:
 | Ronnie Van Horn | Eric Dressler |
 | Shanley Jones | Gordon Westcott |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -64,25 +255,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Staton and McKay |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Leighton Osmun |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,308 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11446"
 title: "On Golden Pond"
 slug: "on-golden-pond-2005"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2005-04-07"
-closing_date: "2005-06-26"
-preview_date: null
-performances: 93
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2005-04-07"
+  closing: "2005-06-26"
+counts:
+  previews: null
+  performances: 93
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "2005-04-07"
+      end: "2005-06-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Billy Ray"
+      performer: "Alexander Mitchell"
+      person_id: "2673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norman Thayer, Jr."
+      performer: "Charles Turner"
+      person_id: "17067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Ray"
+      performer: "Cornell Womack"
+      person_id: "19835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Martin"
+      performer: "Craig Bockhorn"
+      person_id: "19954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norman Thayer, Jr."
+      performer: "James Earl Jones"
+      person_id: "51464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ethel Thayer"
+      performer: "Leslie Uggams"
+      person_id: "66785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chelsea Thayer Wayne"
+      performer: "Linda Powell"
+      person_id: "67808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chelsea Thayer Wayne"
+      performer: "Opal Alladin"
+      person_id: "86086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Ray"
+      performer: "Peter Francis James"
+      person_id: "89156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ethel Thayer"
+      performer: "Petronia Paley"
+      person_id: "89508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Ray"
+      performer: "Rydell Rollins"
+      person_id: "97576"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (original music)"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "direction"
+      role: "director"
+      name: "Leonard Foglia"
+      person_id: "66372"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Tyler Marchant"
+      person_id: "106347"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian Nason"
+      person_id: "12919"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "John Burkland"
+      person_id: "56997"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Phillip Peglow"
+      person_id: "89928"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Randall Parsons"
+      person_id: "91301"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ray Klausen"
+      person_id: "91556"
+    - department: "design"
+      role: "website designer"
+      name: "Situation Marketing"
+      person_id: "100363"
+  producers:
+    - role: "associate producer"
+      name: "Andy Sawyer"
+      person_id: "4901"
+    - role: "producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+  crew:
+    - role: "production stage manager"
+      name: "Kelley Kirkpatrick"
+      person_id: "63048"
+    - role: "stage manager"
+      name: "Marti McIntosh"
+      person_id: "75194"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2005-03-27"
+  last_week: "2005-06-26"
+  weeks: 14
+  total_gross: 2947551
+  total_attendance: 54757
+  total_performances: 93
+  average_ticket: 53.83
+  average_capacity_pct: 45.8
+  best_week: "2005-05-08"
+  best_week_gross: 268230
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2005-03-27"
+      gross: 179011
+      attendance: 3564
+      capacity_pct: 41.75
+      performances: 0
+    - week: "2005-04-03"
+      gross: 197446
+      attendance: 4147
+      capacity_pct: 48.58
+      performances: 0
+    - week: "2005-04-10"
+      gross: 169659
+      attendance: 3222
+      capacity_pct: 37.75
+      performances: 5
+    - week: "2005-04-17"
+      gross: 202823
+      attendance: 3723
+      capacity_pct: 43.62
+      performances: 8
+    - week: "2005-04-24"
+      gross: 231400
+      attendance: 4041
+      capacity_pct: 47.34
+      performances: 8
+    - week: "2005-05-01"
+      gross: 240835
+      attendance: 4361
+      capacity_pct: 51.09
+      performances: 8
+    - week: "2005-05-08"
+      gross: 268230
+      attendance: 4919
+      capacity_pct: 57.63
+      performances: 8
+    - week: "2005-05-15"
+      gross: 218918
+      attendance: 3912
+      capacity_pct: 45.83
+      performances: 8
+    - week: "2005-05-22"
+      gross: 258722
+      attendance: 4826
+      capacity_pct: 56.54
+      performances: 8
+    - week: "2005-05-29"
+      gross: 244945
+      attendance: 4531
+      capacity_pct: 53.08
+      performances: 8
+    - week: "2005-06-05"
+      gross: 220902
+      attendance: 4058
+      capacity_pct: 47.54
+      performances: 8
+    - week: "2005-06-12"
+      gross: 216695
+      attendance: 3967
+      capacity_pct: 46.47
+      performances: 8
+    - week: "2005-06-19"
+      gross: 162053
+      attendance: 3082
+      capacity_pct: 36.11
+      performances: 8
+    - week: "2005-06-26"
+      gross: 135912
+      attendance: 2404
+      capacity_pct: 28.16
+      performances: 8
+wikipedia:
+  title: "On Golden Pond (play)"
+  url: "https://en.wikipedia.org/wiki/On_Golden_Pond_%28play%29"
+  pageid: 106353
+  match_score: 8
+  summary: "On Golden Pond is a 1979 play by Ernest Thompson. It opened on February 28, 1979 at the New Apollo Theatre, where it ran for 126 performances.The plot focuses on an aging couple, Ethel and Norman Thayer, who spend each summer at their home on a lake called Golden Pond. During the year the story takes place, they are visited by their daughter, Chelsea, her fiancé, Billy Ray, and his son, Billy Ray Jr. The play explores Chelsea and Norman's turbulent relationship, and the difficulties faced by a couple in the twilight years of a long marriage.\nThe play was adapted into the 1981 award-winning film of the same name starring Henry Fonda, Katharine Hepburn, and Jane Fonda."
+  plot: "May\nNorman and Ethel arrive at the summer house, finding it in need of repairs. There are hints that Norman is having problems with his memory.\n\nJune\nTo Ethel's chagrin, Norman makes a nominal effort to find a job in the classified ads. The mailman, Charlie, stops by and reminisces about the Thayers' daughter, Chelsea, whom he used to date. A letter arrives from Chelsea saying that she is coming from California with her boyfriend, Bill Ray, to celebrate Norman's 80th birthday. It becomes clearer that Norman is struggling with memory loss, as he continues to forget names and places that should be familiar.\n\nJuly\nChelsea arrives with Bill and his 13-year-old son, Billy Ray Jr. Chelsea asks her parents if Billy Jr. can stay with them while she and Bill go to Europe. Ethel and a reluctant Norman agree to house Billy Jr. for the summer.\n\nAugust\nNorman and Billy Jr. have become friends, and spend much of their time fishing. Chelsea returns, and reveals that she and Bill are now married. Ethel shows her impatience with Chelsea's habit of bitterly harping on the past. Chelsea confronts her father about their troubled relationship, and the two have a reconciliation.\n\nSeptember\nNorman and Ethel are packing to leave for the winter. Chelsea calls, and they agree to go visit her in California. Norman seems to suffer a heart attack while picking up a box of his mother-in-law's heavy china, but recovers, and the pair leave their home on Golden Pond."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # On Golden Pond
 
 *Revival play · opened 07 April 2005 at the Cort Theatre (Broadway), New York*
+
+## Summary
+
+On Golden Pond is a 1979 play by Ernest Thompson. It opened on February 28, 1979 at the New Apollo Theatre, where it ran for 126 performances.The plot focuses on an aging couple, Ethel and Norman Thayer, who spend each summer at their home on a lake called Golden Pond. During the year the story takes place, they are visited by their daughter, Chelsea, her fiancé, Billy Ray, and his son, Billy Ray Jr. The play explores Chelsea and Norman's turbulent relationship, and the difficulties faced by a couple in the twilight years of a long marriage.
+The play was adapted into the 1981 award-winning film of the same name starring Henry Fonda, Katharine Hepburn, and Jane Fonda.
 
 ## Run
 
@@ -34,21 +312,36 @@ sources:
 | Previewed from | — |
 | Closed | 2005-06-26 |
 | Performances | 93 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Bill Ray | Cornell Womack, Peter Francis James |
-| Billy Ray | Alexander Mitchell, Rydell Rollins |
+| Bill Ray | Cornell Womack |
+| Bill Ray | Peter Francis James |
+| Billy Ray | Alexander Mitchell |
+| Billy Ray | Rydell Rollins |
 | Charlie Martin | Craig Bockhorn |
-| Chelsea Thayer Wayne | Linda Powell, Opal Alladin |
-| Ethel Thayer | Leslie Uggams, Petronia Paley |
-| Norman Thayer, Jr. | Charles Turner, James Earl Jones |
+| Chelsea Thayer Wayne | Linda Powell |
+| Chelsea Thayer Wayne | Opal Alladin |
+| Ethel Thayer | Leslie Uggams |
+| Ethel Thayer | Petronia Paley |
+| Norman Thayer, Jr. | Charles Turner |
+| Norman Thayer, Jr. | James Earl Jones |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -95,6 +388,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Kelley Kirkpatrick |
 | stage manager | Marti McIntosh |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -106,17 +403,60 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Christopher C Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 14 |
+| First report | 2005-03-27 |
+| Last report | 2005-06-26 |
+| Total gross | $2,947,551 |
+| Paid attendance | 54,757 |
+| Reported performances | 93 |
+| Average ticket | $53.83 |
+| Average capacity | 45.8% |
+| Best week | 2005-05-08 · $268,230 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+May
+Norman and Ethel arrive at the summer house, finding it in need of repairs. There are hints that Norman is having problems with his memory.
+
+June
+To Ethel's chagrin, Norman makes a nominal effort to find a job in the classified ads. The mailman, Charlie, stops by and reminisces about the Thayers' daughter, Chelsea, whom he used to date. A letter arrives from Chelsea saying that she is coming from California with her boyfriend, Bill Ray, to celebrate Norman's 80th birthday. It becomes clearer that Norman is struggling with memory loss, as he continues to forget names and places that should be familiar.
+
+July
+Chelsea arrives with Bill and his 13-year-old son, Billy Ray Jr. Chelsea asks her parents if Billy Jr. can stay with them while she and Bill go to Europe. Ethel and a reluctant Norman agree to house Billy Jr. for the summer.
+
+August
+Norman and Billy Jr. have become friends, and spend much of their time fishing. Chelsea returns, and reveals that she and Bill are now married. Ethel shows her impatience with Chelsea's habit of bitterly harping on the past. Chelsea confronts her father about their troubled relationship, and the two have a reconciliation.
+
+September
+Norman and Ethel are packing to leave for the winter. Chelsea calls, and they agree to go visit her in California. Norman seems to suffer a heart attack while picking up a box of his mother-in-law's heavy china, but recovers, and the pair leave their home on Golden Pond.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [On Golden Pond (play)](https://en.wikipedia.org/wiki/On_Golden_Pond_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

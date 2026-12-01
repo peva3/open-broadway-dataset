@@ -1,30 +1,156 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323738"
 title: "I Won't Dance"
 slug: "i-won-t-dance-1981"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1981-05-10"
-closing_date: "1981-05-10"
-preview_date: null
-performances: 1
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hayes Theatre"
-  city: "New York"
-  id: "5236"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1981-05-10"
+  closing: "1981-05-10"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hayes Theatre"
+      city: "New York"
+      start: "1981-05-10"
+      end: "1981-05-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Kay"
+      performer: "Arlene Golonka"
+      person_id: "6572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dom"
+      performer: "David Selby"
+      person_id: "22261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lil"
+      performer: "Gail Strickland"
+      person_id: "37534"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Tom O'Horgan"
+      person_id: "105542"
+    - department: "design"
+      role: "scenic designer"
+      name: "Bill Stabile"
+      person_id: "11286"
+    - department: "design"
+      role: "lighting designer"
+      name: "Craig Miller"
+      person_id: "19981"
+    - department: "design"
+      role: "costume designer"
+      name: "Marty Pakledinaz"
+      person_id: "75429"
+  producers:
+    - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "associate producer"
+      name: "Neal Du Brock"
+      person_id: "84008"
+  crew:
+    - role: "production stage manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "stage manager"
+      name: "Ruth E Rinklin"
+      person_id: "97133"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "I Won't Dance (play)"
+  url: "https://en.wikipedia.org/wiki/I_Won%27t_Dance_%28play%29"
+  pageid: 72452494
+  match_score: 13
+  summary: "I Won't Dance is a 1981 comedic play written by Oliver Hailey. The play follows a paraplegic man named Dom in the aftermath of the murders of his brother and sister-in-law.\nIt was first produced on Broadway and opened at the Helen Hayes Theatre on May 10, 1981. The Broadway production was directed by Tom O'Horgan, and starred David Selby as Dom, Gail Strickland as Lil, and Arlene Golonka as Kay. The production closed on the same day it opened, playing a total of 12 previews and one regular performance.\nA revival of the play was directed by Jean Hauser for the Gaslamp Quarter Theatre in San Diego in 1987. Another revival by the Rivoli Stage Company played at the Williams Center in Rutherford, New Jersey, in 1991.\nTheatre and disability has grown as a movement and portrayal of characters like these characters is subject to greater scrutiny, as disabled actors are more commonly authentically cast, reclaiming disabled stories, bringing authenticity, subtext and postmodern perspective of disability in performance."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # I Won't Dance
 
 *Original play · opened 10 May 1981 at the Hayes Theatre, New York*
+
+## Summary
+
+I Won't Dance is a 1981 comedic play written by Oliver Hailey. The play follows a paraplegic man named Dom in the aftermath of the murders of his brother and sister-in-law.
+It was first produced on Broadway and opened at the Helen Hayes Theatre on May 10, 1981. The Broadway production was directed by Tom O'Horgan, and starred David Selby as Dom, Gail Strickland as Lil, and Arlene Golonka as Kay. The production closed on the same day it opened, playing a total of 12 previews and one regular performance.
+A revival of the play was directed by Jean Hauser for the Gaslamp Quarter Theatre in San Diego in 1987. Another revival by the Rivoli Stage Company played at the Williams Center in Rutherford, New Jersey, in 1991.
+Theatre and disability has grown as a movement and portrayal of characters like these characters is subject to greater scrutiny, as disabled actors are more commonly authentically cast, reclaiming disabled stories, bringing authenticity, subtext and postmodern perspective of disability in performance.
 
 ## Run
 
@@ -34,8 +160,14 @@ sources:
 | Previewed from | — |
 | Closed | 1981-05-10 |
 | Performances | 1 |
-| Theatre | Hayes Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hayes Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,7 +177,15 @@ sources:
 | Kay | Arlene Golonka |
 | Lil | Gail Strickland |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -78,6 +218,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -85,17 +229,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Oliver Hailey |
 | theatre operator | Lester Osterman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [I Won't Dance (play)](https://en.wikipedia.org/wiki/I_Won%27t_Dance_%28play%29) (CC BY-SA).

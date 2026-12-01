@@ -1,30 +1,243 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2855"
 title: "Fearless Frank"
 slug: "fearless-frank-1980"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1980-06-15"
-closing_date: "1980-06-25"
-preview_date: null
-performances: 12
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Princess Theatre"
-  city: "New York"
-  id: "7334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1980-06-15"
+  closing: "1980-06-25"
+counts:
+  previews: null
+  performances: 12
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Princess Theatre"
+      city: "New York"
+      start: "1980-06-15"
+      end: "1980-06-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "French Waiter, Headmaster, Kendrick, Lord Folkenstone, Whistler"
+      performer: "Alex Wipf"
+      person_id: "2558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bootblack"
+      performer: "Ann Hodapp"
+      person_id: "5298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Mayhew"
+      performer: "Evalyn Baron"
+      person_id: "32691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nellie, Kate, Laura"
+      performer: "Kristen Meadows"
+      person_id: "64141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "Kristin Meadows"
+      person_id: "64163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Harris"
+      performer: "Niall Toibin"
+      person_id: "84520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy"
+      performer: "Oliver Pierre"
+      person_id: "85986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy, Carlyle, Mr. Clapton, de Maupassant, Dowson"
+      performer: "Olivier Pierre"
+      person_id: "86032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Folkestone"
+      performer: "Ralph Bruneau"
+      person_id: "91019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chapman"
+      performer: "Steve Burney"
+      person_id: "101491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Mayhew"
+      performer: "Susan Elizabeth Scott"
+      person_id: "102081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Topsy"
+      performer: "Valerie Beaman"
+      person_id: "106577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary"
+      performer: "Valerie Mahaffey"
+      person_id: "106613"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Andrew Davies"
+      person_id: "4684"
+    - department: "music"
+      role: "composer"
+      name: "Dave Brown"
+      person_id: "21391"
+    - department: "music"
+      role: "orchestrator"
+      name: "Michael Reed"
+      person_id: "79104"
+    - department: "music"
+      role: "music arranger (additional arrangements)"
+      name: "Michael Rose"
+      person_id: "79122"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Michael Vernon"
+      person_id: "79259"
+    - department: "design"
+      role: "scenic designer"
+      name: "Martin Tilley"
+      person_id: "75378"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ruth Roberts"
+      person_id: "97385"
+  producers:
+    - role: "associate producer"
+      name: "Michael A Riddell"
+      person_id: "78403"
+    - role: "producer (in association with)"
+      name: "Oscar Lewenstein"
+      person_id: "86241"
+    - role: "producer"
+      name: "Robert Fabian"
+      person_id: "94083"
+    - role: "producer (in association with)"
+      name: "Theodore P. Donahue Jr."
+      person_id: "104175"
+  crew:
+    - role: "production stage manager"
+      name: "Larry Forde"
+      person_id: "64695"
+    - role: "assistant stage manager"
+      name: "Ralph Bruneau"
+      person_id: "91019"
+    - role: "stage manager"
+      name: "Steven Beckler"
+      person_id: "101619"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Fearless Frank"
+  url: "https://en.wikipedia.org/wiki/Fearless_Frank"
+  pageid: 24158140
+  match_score: 4
+  summary: "Fearless Frank is a 1967 American fantasy comedy film written and directed by Philip Kaufman. It is notable as the film debut of Jon Voight. Voight plays a murdered drifter who gets reanimated and turned into a superhero by a scientist (Severn Darden).  Other notable cast members include Nelson Algren as a mobster named Needles, and Ken Nordine as the narrator, credited as \"The Stranger.\""
+  plot: "Frank is an unsophisticated country boy who journeys to Chicago to find his fortune. Upon arrival he crosses the path of Plethora, who is on the run from a gangster known only as The Boss. The Boss's henchmen arrive, take Plethora and shoot Frank dead.\nHis body is discovered by The Good Doctor and his servant Alfred. Claude uses his invention to create what he believes will be a \"brave new man\", resurrecting Frank. Claude trains Frank to become an educated and benevolent citizen, before revealing to his pupil that the latter has supernatural powers. Frank then begins his career as a crime-fighter, having many adventures and misadventures along the way."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Fearless Frank
 
 *Original musical · opened 15 June 1980 at the Princess Theatre, New York*
+
+## Summary
+
+Fearless Frank is a 1967 American fantasy comedy film written and directed by Philip Kaufman. It is notable as the film debut of Jon Voight. Voight plays a murdered drifter who gets reanimated and turned into a superhero by a scientist (Severn Darden).  Other notable cast members include Nelson Algren as a mobster named Needles, and Ken Nordine as the narrator, credited as "The Stranger."
 
 ## Run
 
@@ -34,8 +247,14 @@ sources:
 | Previewed from | — |
 | Closed | 1980-06-25 |
 | Performances | 12 |
-| Theatre | Princess Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Princess Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,12 +268,17 @@ sources:
 | French Waiter, Headmaster, Kendrick, Lord Folkenstone, Whistler | Alex Wipf |
 | Kate | Kristin Meadows |
 | Lord Folkestone | Ralph Bruneau |
-| Mrs. Mayhew | Evalyn Baron, Susan Elizabeth Scott |
+| Mrs. Mayhew | Susan Elizabeth Scott |
+| Mrs. Mayhew | Evalyn Baron |
 | Nellie, Kate, Laura | Kristen Meadows |
 | Secretary | Valerie Mahaffey |
 | Topsy | Valerie Beaman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -98,6 +322,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Larry Forde |
 | stage manager | Steven Beckler |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -107,17 +335,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Roger Greenawalt |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Frank is an unsophisticated country boy who journeys to Chicago to find his fortune. Upon arrival he crosses the path of Plethora, who is on the run from a gangster known only as The Boss. The Boss's henchmen arrive, take Plethora and shoot Frank dead.
+His body is discovered by The Good Doctor and his servant Alfred. Claude uses his invention to create what he believes will be a "brave new man", resurrecting Frank. Claude trains Frank to become an educated and benevolent citizen, before revealing to his pupil that the latter has supernatural powers. Frank then begins his career as a crime-fighter, having many adventures and misadventures along the way.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Fearless Frank](https://en.wikipedia.org/wiki/Fearless_Frank) (CC BY-SA).

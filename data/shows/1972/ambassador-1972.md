@@ -1,30 +1,414 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3161"
 title: "Ambassador"
 slug: "ambassador-1972"
+aliases:
+  - "Surprise! (working title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1972-11-19"
-closing_date: "1972-11-25"
-preview_date: null
-performances: 19
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Lunt-Fontanne Theatre"
-  city: "New York"
-  id: "5047"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1972-11-19"
+  closing: "1972-11-25"
+counts:
+  previews: null
+  performances: 19
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lunt-Fontanne Theatre"
+      city: "New York"
+      start: "1972-11-19"
+      end: "1972-11-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Porter"
+      performer: "Adam Petroski"
+      person_id: "815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Alexis Hoff"
+      person_id: "2809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeanne de Vionnet"
+      performer: "Andrea Marcovicci"
+      person_id: "4592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Betsy Ann Leadbetter"
+      person_id: "10375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloriani"
+      performer: "Carmen Mathews"
+      person_id: "14632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Charlie Goeddertz"
+      person_id: "17213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Chester Walker"
+      person_id: "17566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie de Vionnet"
+      performer: "Danielle Darrieux"
+      person_id: "21114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waymarsh"
+      performer: "David Sabin"
+      person_id: "22242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dean Russell"
+      person_id: "22591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dixie Stewart"
+      person_id: "23668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Douglas E Hunnikin"
+      person_id: "25658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dwight Arno"
+      person_id: "25967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ellie Smith"
+      person_id: "30041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Genette Lane"
+      person_id: "38065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gerald Haston"
+      person_id: "39891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lewis Lambert Strether"
+      performer: "Howard Keel"
+      person_id: "47452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guide"
+      performer: "Jack Trussel"
+      person_id: "50712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Janis Ansley"
+      person_id: "53026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Artist"
+      performer: "Larry Giroux"
+      person_id: "64705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Linda Lee MacArthur"
+      person_id: "67781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lynn Fitzpatrick"
+      person_id: "70431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amelia Newsome"
+      performer: "M'el Dowd"
+      person_id: "70546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Marcia Brooks"
+      person_id: "72145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie de Vionnet"
+      performer: "Margaret Moser"
+      person_id: "72585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Innkeeper's Wife"
+      performer: "Marsha Tamaroff"
+      person_id: "74959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bilham"
+      performer: "Michael Goodwin"
+      person_id: "78711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chad"
+      performer: "Michael Shannon"
+      person_id: "79165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nancy Lynch"
+      person_id: "83533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bell Boy"
+      performer: "Nikolas Dante"
+      person_id: "84875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Patricia Arnell"
+      person_id: "86916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Phillip Filiato"
+      person_id: "89907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Richard Dodd"
+      person_id: "92666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Robert L Hultman"
+      person_id: "94367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Salicia Saree"
+      person_id: "97846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lewis Lambert Strether"
+      performer: "Steve Arlen"
+      person_id: "101469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Suzanne Sponsler"
+      person_id: "102388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vito Durante"
+      person_id: "108100"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Don Gohman"
+      person_id: "23974"
+    - department: "music"
+      role: "lyricist"
+      name: "Hal Hackady"
+      person_id: "42895"
+    - department: "music"
+      role: "musical director"
+      name: "Herbert Grossman"
+      person_id: "46616"
+    - department: "music"
+      role: "orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Trude Rittman"
+      person_id: "106238"
+    - department: "direction"
+      role: "choreographer"
+      name: "Joyce Trisler"
+      person_id: "60564"
+    - department: "direction"
+      role: "director"
+      name: "Stone Widney"
+      person_id: "101784"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+  producers:
+    - role: "associate producer"
+      name: "Dan Rodden"
+      person_id: "20736"
+    - role: "producer"
+      name: "Nancy Levering"
+      person_id: "83529"
+  crew:
+    - role: "production stage manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "stage manager"
+      name: "Mary Porter Hall"
+      person_id: "76188"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Ambassador (musical)"
+  url: "https://en.wikipedia.org/wiki/Ambassador_%28musical%29"
+  pageid: 9542615
+  match_score: 8
+  summary: "Ambassador is a musical with a book by Don Ettlinger and Anna Marie Barlow, lyrics by Hal Hackady, and music by Don Gohman.  It is based on the 1903 Henry James novel The Ambassadors."
+  plot: "Lewis Lambert Strether experiences a clash of cultures when he journeys to 1906 Paris to find his fiancée's wayward son and bring him back to America to take his rightful place as heir to the family fortune. The strait-laced Strether's mission falls by the wayside when he finds the openness of the European lifestyle far more attractive than his stifling existence and comes to the realization the only rescue the young man requires is from the values of his manipulative mother."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Ambassador
 
 *Original musical · opened 19 November 1972 at the Lunt-Fontanne Theatre, New York*
+
+## Summary
+
+Ambassador is a musical with a book by Don Ettlinger and Anna Marie Barlow, lyrics by Hal Hackady, and music by Don Gohman.  It is based on the 1903 Henry James novel The Ambassadors.
 
 ## Run
 
@@ -34,8 +418,14 @@ sources:
 | Previewed from | — |
 | Closed | 1972-11-25 |
 | Performances | 19 |
-| Theatre | Lunt-Fontanne Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Lunt-Fontanne Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,19 +436,45 @@ sources:
 | Bell Boy | Nikolas Dante |
 | Bilham | Michael Goodwin |
 | Chad | Michael Shannon |
-| Ensemble | Betsy Ann Leadbetter, Chester Walker, Dean Russell, Dixie Stewart, Dwight Arno, Ellie Smith, Genette Lane, Gerald Haston, Janis Ansley, Linda Lee MacArthur, Lynn Fitzpatrick, Nancy Lynch, Patricia Arnell, Phillip Filiato, Suzanne Sponsler, Vito Durante |
+| Ensemble | Suzanne Sponsler |
+| Ensemble | Betsy Ann Leadbetter |
+| Ensemble | Vito Durante |
+| Ensemble | Chester Walker |
+| Ensemble | Dean Russell |
+| Ensemble | Dixie Stewart |
+| Ensemble | Dwight Arno |
+| Ensemble | Ellie Smith |
+| Ensemble | Genette Lane |
+| Ensemble | Gerald Haston |
+| Ensemble | Janis Ansley |
+| Ensemble | Linda Lee MacArthur |
+| Ensemble | Lynn Fitzpatrick |
+| Ensemble | Nancy Lynch |
+| Ensemble | Patricia Arnell |
+| Ensemble | Phillip Filiato |
 | Gloriani | Carmen Mathews |
 | Guide | Jack Trussel |
 | Innkeeper's Wife | Marsha Tamaroff |
 | Jeanne de Vionnet | Andrea Marcovicci |
-| Lewis Lambert Strether | Howard Keel, Steve Arlen |
-| Marie de Vionnet | Danielle Darrieux, Margaret Moser |
-| Person of Paris | Alexis Hoff, Charlie Goeddertz, Douglas E Hunnikin, Marcia Brooks, Richard Dodd, Salicia Saree |
+| Lewis Lambert Strether | Steve Arlen |
+| Lewis Lambert Strether | Howard Keel |
+| Marie de Vionnet | Danielle Darrieux |
+| Marie de Vionnet | Margaret Moser |
+| Person of Paris | Charlie Goeddertz |
+| Person of Paris | Douglas E Hunnikin |
+| Person of Paris | Alexis Hoff |
+| Person of Paris | Marcia Brooks |
+| Person of Paris | Richard Dodd |
+| Person of Paris | Salicia Saree |
 | Porter | Adam Petroski |
 | Waiter | Robert L Hultman |
 | Waymarsh | David Sabin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -98,6 +514,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Alan Hall |
 | stage manager | Mary Porter Hall |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -107,17 +527,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | settings/costumes | Peter Rice |
 | source material (based on novel) | Henry James |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Lewis Lambert Strether experiences a clash of cultures when he journeys to 1906 Paris to find his fiancée's wayward son and bring him back to America to take his rightful place as heir to the family fortune. The strait-laced Strether's mission falls by the wayside when he finds the openness of the European lifestyle far more attractive than his stifling existence and comes to the realization the only rescue the young man requires is from the values of his manipulative mother.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Ambassador (musical)](https://en.wikipedia.org/wiki/Ambassador_%28musical%29) (CC BY-SA).

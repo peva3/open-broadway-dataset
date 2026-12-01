@@ -1,30 +1,140 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321777"
 title: "The Island"
 slug: "the-island-1974"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1974-11-24"
-closing_date: "1975-05-18"
-preview_date: null
-performances: 52
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Edison Theatre"
-  city: "New York"
-  id: "7136"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1974-11-24"
+  closing: "1975-05-18"
+counts:
+  previews: null
+  performances: 52
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Edison Theatre"
+      city: "New York"
+      start: "1974-11-24"
+      end: "1975-05-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "John"
+      performer: "John Kani"
+      person_id: "57859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Winston"
+      performer: "Winston Ntshona"
+      person_id: "112044"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Athol Fugard"
+      person_id: "7539"
+    - department: "design"
+      role: "costume designer"
+      name: "Bill Walker"
+      person_id: "11312"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ronald Wallace"
+      person_id: "95820"
+    - department: "design"
+      role: "scenic designer"
+      name: "Stuart Wurtzel"
+      person_id: "101883"
+  producers:
+    - role: "producer"
+      name: "Michael White"
+      person_id: "79289"
+  crew:
+    - role: "production stage manager"
+      name: "Nina Seely"
+      person_id: "84976"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Island (play)"
+  url: "https://en.wikipedia.org/wiki/The_Island_%28play%29"
+  pageid: 10984546
+  match_score: 8
+  summary: "The Island is a play written by Athol Fugard, John Kani, and Winston Ntshona.\nThe apartheid-era drama, inspired by a true story, is set in an unnamed prison clearly based on South Africa's notorious Robben Island prison, where Nelson Mandela was held for twenty-seven years. The Island focuses on two cellmates, one whose successful appeal means that his release draws near and one who must remain in prison for many years to come. They spend their days performing futile physical labour and nights rehearsing in their cell for a performance of Sophocles' Antigone in front of the other prisoners. One takes the part of Antigone, who defies the laws of the state to bury her brother, and the other takes the part of her uncle Creon, who sentences her to die for her crime of conscience. The play draws parallels between Antigone's situation and the situation of black political prisoners. Tensions arise as the performance approaches, especially when one of the prisoners learns that he has won an early release and the men's friendship is tested."
+  plot: "John and Winston share a prison cell on an unnamed Island. After another day of hard labour and having been forced to run while shackled and then beaten, they return to their cell. They tend each other's wounds, share memories of times at the beach and rehearse for the prisoner-performed concert which is imminent. They are going to perform a scene from an abridged version of Antigone by Sophocles. John will play Creon and Winston will play Antigone.\nWhen he sees himself in his costume, Winston tries to pull out of playing a female role, fearing he will be humiliated. John is called to the governor's office. He returns with news that his appeal was successful and his ten-year sentence has been commuted to three years: he will be free in three months. Winston is happy for him. As they imagine what leaving prison and returning home will be like, Winston begins to unravel. He doubts why he ever made a stand against the regime, why he even exists. Having said it, he experiences a catharsis, and accepts that he must endure.\nThe final scene is their performance of Antigone. After John-as-Creon sentences Winston-as-Antigone to be walled up in a cave for having defied him and done her duty towards her dead brother, Winston pulls off Antigone's wig and yells \"Gods of Our Fathers! My Land! My Home! Time waits no longer. I go now to my living death, because I honored those things to which honour belongs\". The final image is of John and Winston, chained together once more, running hard as the siren wails."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Island
 
 *Original play · opened 24 November 1974 at the Edison Theatre, New York*
+
+## Summary
+
+The Island is a play written by Athol Fugard, John Kani, and Winston Ntshona.
+The apartheid-era drama, inspired by a true story, is set in an unnamed prison clearly based on South Africa's notorious Robben Island prison, where Nelson Mandela was held for twenty-seven years. The Island focuses on two cellmates, one whose successful appeal means that his release draws near and one who must remain in prison for many years to come. They spend their days performing futile physical labour and nights rehearsing in their cell for a performance of Sophocles' Antigone in front of the other prisoners. One takes the part of Antigone, who defies the laws of the state to bury her brother, and the other takes the part of her uncle Creon, who sentences her to die for her crime of conscience. The play draws parallels between Antigone's situation and the situation of black political prisoners. Tensions arise as the performance approaches, especially when one of the prisoners learns that he has won an early release and the men's friendship is tested.
 
 ## Run
 
@@ -34,8 +144,14 @@ sources:
 | Previewed from | — |
 | Closed | 1975-05-18 |
 | Performances | 52 |
-| Theatre | Edison Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Edison Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +160,15 @@ sources:
 | John | John Kani |
 | Winston | Winston Ntshona |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -73,23 +197,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Nina Seely |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Winston Ntshona |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+John and Winston share a prison cell on an unnamed Island. After another day of hard labour and having been forced to run while shackled and then beaten, they return to their cell. They tend each other's wounds, share memories of times at the beach and rehearse for the prisoner-performed concert which is imminent. They are going to perform a scene from an abridged version of Antigone by Sophocles. John will play Creon and Winston will play Antigone.
+When he sees himself in his costume, Winston tries to pull out of playing a female role, fearing he will be humiliated. John is called to the governor's office. He returns with news that his appeal was successful and his ten-year sentence has been commuted to three years: he will be free in three months. Winston is happy for him. As they imagine what leaving prison and returning home will be like, Winston begins to unravel. He doubts why he ever made a stand against the regime, why he even exists. Having said it, he experiences a catharsis, and accepts that he must endure.
+The final scene is their performance of Antigone. After John-as-Creon sentences Winston-as-Antigone to be walled up in a cave for having defied him and done her duty towards her dead brother, Winston pulls off Antigone's wig and yells "Gods of Our Fathers! My Land! My Home! Time waits no longer. I go now to my living death, because I honored those things to which honour belongs". The final image is of John and Winston, chained together once more, running hard as the siren wails.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Island (play)](https://en.wikipedia.org/wiki/The_Island_%28play%29) (CC BY-SA).

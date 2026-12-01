@@ -1,25 +1,258 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316917"
 title: "Lady Precious Stream"
 slug: "lady-precious-stream-1936"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1936-01-27"
-closing_date: null
-preview_date: null
-performances: 105
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1936-01-27"
+  closing: null
+counts:
+  previews: null
+  performances: 105
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1936-01-27"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ma Ta"
+      performer: "Albert Whitley"
+      person_id: "2285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hsieh Ping-Kuei"
+      performer: "Bramwell Fletcher"
+      person_id: "12634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "His Excellency Wang Yun, The Prime Minister"
+      performer: "Clarence Derwent"
+      person_id: "18605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wei, The Tiger General"
+      performer: "Detmar Poppen"
+      person_id: "23193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Executioner"
+      performer: "Gilbert Ralston"
+      person_id: "40497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Suitor"
+      performer: "Harry Selby"
+      person_id: "44383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Precious Stream"
+      performer: "Helen Chandler"
+      person_id: "45066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Golden Stream"
+      performer: "Helen Kimm"
+      person_id: "45329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Su, The Dragon General"
+      performer: "Henry Morrell"
+      person_id: "46289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Property Man"
+      performer: "Jesse Wynne"
+      person_id: "55144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid to the Princess"
+      performer: "Joan Adrian"
+      person_id: "55809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid to the Princess"
+      performer: "Joan Miller"
+      person_id: "55986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid to the Princess"
+      performer: "Lilian Dushell"
+      person_id: "67238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Honorable Reader"
+      performer: "Mai Mai Sze"
+      person_id: "71676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Silver Stream"
+      performer: "Marcella Abels"
+      person_id: "72108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madam Wang"
+      performer: "Molly Pearson"
+      person_id: "81555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Princess of the Western Regions"
+      performer: "Natalie Schafer"
+      person_id: "83850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Property Man"
+      performer: "Norman Stuart"
+      person_id: "85501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Suitor"
+      performer: "Preston Tuttle"
+      person_id: "90394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Precious' Maid"
+      performer: "Sally Fitzpatrick"
+      person_id: "97919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Suitor"
+      performer: "Slater Barkentin"
+      person_id: "100410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Minister of Foreign Affairs"
+      performer: "Will Claire"
+      person_id: "109935"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Hsiung"
+      person_id: "25791"
+    - department: "design"
+      role: "costume designer"
+      name: "Mei Lan Fang"
+      person_id: "77989"
+  producers:
+    - role: "producer"
+      name: "Morris Gest"
+      person_id: "81857"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Lady Precious Stream
@@ -34,8 +267,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 105 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,18 +287,31 @@ sources:
 | Hsieh Ping-Kuei | Bramwell Fletcher |
 | Ma Ta | Albert Whitley |
 | Madam Wang | Molly Pearson |
-| Maid to the Princess | Joan Adrian, Joan Miller, Lilian Dushell |
+| Maid to the Princess | Joan Adrian |
+| Maid to the Princess | Joan Miller |
+| Maid to the Princess | Lilian Dushell |
 | Precious Stream | Helen Chandler |
 | Precious' Maid | Sally Fitzpatrick |
-| Property Man | Jesse Wynne, Norman Stuart |
+| Property Man | Jesse Wynne |
+| Property Man | Norman Stuart |
 | Silver Stream | Marcella Abels |
 | Su, The Dragon General | Henry Morrell |
-| Suitor | Harry Selby, Preston Tuttle, Slater Barkentin |
+| Suitor | Slater Barkentin |
+| Suitor | Harry Selby |
+| Suitor | Preston Tuttle |
 | The Minister of Foreign Affairs | Will Claire |
 | The Princess of the Western Regions | Natalie Schafer |
 | Wei, The Tiger General | Detmar Poppen |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,25 +331,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Morris Gest |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | S I Hsiung |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

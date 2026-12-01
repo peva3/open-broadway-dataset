@@ -1,30 +1,264 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323716"
 title: "The Bacchae"
 slug: "the-bacchae-1980"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1980-10-02"
-closing_date: "1980-11-23"
-preview_date: null
-performances: 61
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Circle in the Square"
-  city: "New York"
-  id: "5230"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1980-10-02"
+  closing: "1980-11-23"
+counts:
+  previews: null
+  performances: 61
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Circle in the Square (Broadway)"
+      city: "New York"
+      start: "1980-10-02"
+      end: "1980-11-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Guard"
+      performer: "Alfred Karl"
+      person_id: "2987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Bacchae"
+      performer: "Catherine Lee Smith"
+      person_id: "15408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dionysus"
+      performer: "Christopher Richard"
+      person_id: "18142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Bacchae"
+      performer: "Elaine Graham"
+      person_id: "28876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Bacchae"
+      performer: "Ernestine Jackson"
+      person_id: "31617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "Gary Tacon"
+      person_id: "37776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agave"
+      performer: "Irene Papas"
+      person_id: "48524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Bacchae"
+      performer: "Jodi Long"
+      person_id: "56188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pentheus"
+      performer: "John Noah Hertzler"
+      person_id: "58239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Bacchae"
+      performer: "Karen Ludwig"
+      person_id: "61808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Bacchae"
+      performer: "Michele Denise Woods"
+      person_id: "79402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messenger"
+      performer: "Paul Perri"
+      person_id: "87904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "Peter Efthymiou"
+      person_id: "89125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadmus"
+      performer: "Philip Bosco"
+      person_id: "89670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herdsman"
+      performer: "Richard Kuss"
+      person_id: "92893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Bacchae"
+      performer: "Sheila Dabney"
+      person_id: "99624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Bacchae"
+      performer: "Socorro Santiago"
+      person_id: "100445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tiresias"
+      performer: "Tom Klunis"
+      person_id: "105471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Bacchae"
+      performer: "Valois Mickens"
+      person_id: "106659"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Theodore Antoniou"
+      person_id: "104111"
+    - department: "direction"
+      role: "circle in the square public relations director"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - department: "direction"
+      role: "director"
+      name: "Michael Cacoyannis"
+      person_id: "78515"
+    - department: "design"
+      role: "costume designer"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "lighting designer"
+      name: "Pat Collins"
+      person_id: "86779"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Bacchae"
+  url: "https://en.wikipedia.org/wiki/The_Bacchae"
+  pageid: 77238
+  match_score: 4
+  summary: "The Bacchae (; Ancient Greek: Βάκχαι, Bakkhai; also known as The Bacchantes ) is an ancient Greek tragedy, written by the Athenian playwright Euripides during his final years in Macedonia, at the court of Archelaus I of Macedon. It premiered posthumously at the Theatre of Dionysus in 405 BC as part of a tetralogy that also included Iphigeneia at Aulis and Alcmaeon in Corinth, and which Euripides' son or nephew is assumed to have directed. It won first prize in the City Dionysia festival competition.\nThe tragedy recounts the Greek myth of King Pentheus of Thebes and his mother Agave, who were punished by the god Dionysus (who is Pentheus's cousin) for rejecting his cult. The play opens with Dionysus proclaiming that he has arrived in Thebes with his votaries to avenge the slander, repeated by his aunts, that he is not the son of Zeus. Disguised as a foreign holy man, the god intends to introduce Dionysian rites into the city, but the Thebans reject his divinity and king Pentheus orders his arrest. \nEventually, Dionysus drives Pentheus insane, luring him to the mountains. The play ends with the women of Thebes, driven by Dionysus's orgiastic frenzy, tearing Pentheus apart, while his …"
+  plot: "The play begins before the palace at Thebes, with Dionysus telling the story of his birth and his reasons for visiting the city.  Dionysus explains he is the son of a mortal woman, Semele, and a god, Zeus. Some in Thebes, he notes, do not believe this story. In fact, Semele's sisters—Autonoë, Agave, and Ino—claim it is a lie intended to cover up the fact that Semele became pregnant by some mortal. Dionysus reveals that he has driven the women of the city mad, including his three aunts, and has led them into the mountains to observe his ritual festivities. He has disguised himself as a mortal for the time being, but he plans to vindicate his mother by appearing before all of Thebes as a god, the son of Zeus, and establishing his permanent cult of followers.\nDionysus exits to the mountains, and the chorus (composed of the titular Bacchae) enters. They perform a choral ode in praise of Dionysus. Then Tiresias, the blind and elderly seer, appears. He calls for Cadmus, the founder and former king of Thebes. The two old men start out to join the revelry in the mountains when Cadmus’ petulant young grandson Pentheus, the current king, enters. Disgusted to find the two old men in festival dress, he scolds them and orders his soldiers to arrest anyone engaging in Dionysian worship, including the mysterious \"foreigner\" who has introduced this worship. Pentheus intends to have him stoned to death.\nThe guards soon return with Dionysus himself in tow.  Pentheus questions him, both skeptical of and fascinated by the Dionysian rites. Dionysus's answers are cryptic. Infuriated, Pentheus has Dionysus taken away and chained to an angry bull in the palace stable, but the god shows his power. He breaks free and razes the palace with an earthquake and fire.\nDionysus and Pentheus are once again at odds when a herdsman arrives from the top of Mount Cithaeron, where he had been herding his grazing cattle. He reports that he found women on the mountain behaving strangely: wandering the forest, suckling animals, twining snakes in their hair, and performing miraculous feats. The herdsmen and the shepherds made a plan to capture one particular celebrant, Pentheus' mother.  But when they jumped out of hiding to grab her, the Bacchae became frenzied and pursued the men.\nThe men escaped, but their cattle were not so fortunate, as the women fell upon the animals, ripping them to shreds with their bare hands.  The women carried on, plundering two villages that were further down the mountain, stealing bronze, iron and even babies. When villagers attempted to fight back, the women drove them off using only their ceremonial staffs of fennel. They then returned to the mountain top and washed up, as snakes licked them clean.\n\nDionysus, still in disguise, persuades Pentheus to forgo his plan to defeat and massacre the women with an armed force. He says it would be better first to spy on them, while disguised as a female Maenad to avoid detection. Dressing Pentheus in this fashion, giving him a thyrsus and fawn skins, Dionysus leads him out of the house. At this point, Pentheus seems already crazed by the god's power, as he thinks he sees two suns in the sky, and believes he now has the strength to rip up mountains with his bare hands. He has also begun to see through Dionysus' mortal disguise, perceiving horns coming out of the god's head. They exit to Cithaeron.\nA messenger arrives to report that once the party reached Mount Cithaeron, Pentheus wants to climb an evergreen tree to get a better view and the stranger uses divine power to bend down the tall tree and place the king in its highest branches. Then Dionysus, revealing himself, calls out to his followers and points out the man in the tree. This drives the Maenads wild. Led by Agave, his mother, they force the trapped Pentheus down from the tree top, rip off his limbs and his head, and tear his body into pieces.\nAfter the messenger has relayed this news, Agave arrives, carrying her son's bloodied head. In …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Bacchae
 
 *Original play · opened 02 October 1980 at the Circle in the Square (Broadway), New York*
+
+## Summary
+
+The Bacchae (; Ancient Greek: Βάκχαι, Bakkhai; also known as The Bacchantes ) is an ancient Greek tragedy, written by the Athenian playwright Euripides during his final years in Macedonia, at the court of Archelaus I of Macedon. It premiered posthumously at the Theatre of Dionysus in 405 BC as part of a tetralogy that also included Iphigeneia at Aulis and Alcmaeon in Corinth, and which Euripides' son or nephew is assumed to have directed. It won first prize in the City Dionysia festival competition.
+The tragedy recounts the Greek myth of King Pentheus of Thebes and his mother Agave, who were punished by the god Dionysus (who is Pentheus's cousin) for rejecting his cult. The play opens with Dionysus proclaiming that he has arrived in Thebes with his votaries to avenge the slander, repeated by his aunts, that he is not the son of Zeus. Disguised as a foreign holy man, the god intends to introduce Dionysian rites into the city, but the Thebans reject his divinity and king Pentheus orders his arrest. 
+Eventually, Dionysus drives Pentheus insane, luring him to the mountains. The play ends with the women of Thebes, driven by Dionysus's orgiastic frenzy, tearing Pentheus apart, while his …
 
 ## Run
 
@@ -34,8 +268,14 @@ sources:
 | Previewed from | — |
 | Closed | 1980-11-23 |
 | Performances | 61 |
-| Theatre | Circle in the Square (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Circle in the Square (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,15 +283,29 @@ sources:
 | --- | --- |
 | Agave | Irene Papas |
 | Cadmus | Philip Bosco |
-| Chorus of Bacchae | Catherine Lee Smith, Elaine Graham, Ernestine Jackson, Jodi Long, Karen Ludwig, Michele Denise Woods, Sheila Dabney, Socorro Santiago, Valois Mickens |
+| Chorus of Bacchae | Socorro Santiago |
+| Chorus of Bacchae | Valois Mickens |
+| Chorus of Bacchae | Catherine Lee Smith |
+| Chorus of Bacchae | Elaine Graham |
+| Chorus of Bacchae | Ernestine Jackson |
+| Chorus of Bacchae | Jodi Long |
+| Chorus of Bacchae | Karen Ludwig |
+| Chorus of Bacchae | Michele Denise Woods |
+| Chorus of Bacchae | Sheila Dabney |
 | Dionysus | Christopher Richard |
-| Guard | Alfred Karl, Gary Tacon, Peter Efthymiou |
+| Guard | Alfred Karl |
+| Guard | Gary Tacon |
+| Guard | Peter Efthymiou |
 | Herdsman | Richard Kuss |
 | Messenger | Paul Perri |
 | Pentheus | John Noah Hertzler |
 | Tiresias | Tom Klunis |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -88,6 +342,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Randall Brooks |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +353,42 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play begins before the palace at Thebes, with Dionysus telling the story of his birth and his reasons for visiting the city.  Dionysus explains he is the son of a mortal woman, Semele, and a god, Zeus. Some in Thebes, he notes, do not believe this story. In fact, Semele's sisters—Autonoë, Agave, and Ino—claim it is a lie intended to cover up the fact that Semele became pregnant by some mortal. Dionysus reveals that he has driven the women of the city mad, including his three aunts, and has led them into the mountains to observe his ritual festivities. He has disguised himself as a mortal for the time being, but he plans to vindicate his mother by appearing before all of Thebes as a god, the son of Zeus, and establishing his permanent cult of followers.
+Dionysus exits to the mountains, and the chorus (composed of the titular Bacchae) enters. They perform a choral ode in praise of Dionysus. Then Tiresias, the blind and elderly seer, appears. He calls for Cadmus, the founder and former king of Thebes. The two old men start out to join the revelry in the mountains when Cadmus’ petulant young grandson Pentheus, the current king, enters. Disgusted to find the two old men in festival dress, he scolds them and orders his soldiers to arrest anyone engaging in Dionysian worship, including the mysterious "foreigner" who has introduced this worship. Pentheus intends to have him stoned to death.
+The guards soon return with Dionysus himself in tow.  Pentheus questions him, both skeptical of and fascinated by the Dionysian rites. Dionysus's answers are cryptic. Infuriated, Pentheus has Dionysus taken away and chained to an angry bull in the palace stable, but the god shows his power. He breaks free and razes the palace with an earthquake and fire.
+Dionysus and Pentheus are once again at odds when a herdsman arrives from the top of Mount Cithaeron, where he had been herding his grazing cattle. He reports that he found women on the mountain behaving strangely: wandering the forest, suckling animals, twining snakes in their hair, and performing miraculous feats. The herdsmen and the shepherds made a plan to capture one particular celebrant, Pentheus' mother.  But when they jumped out of hiding to grab her, the Bacchae became frenzied and pursued the men.
+The men escaped, but their cattle were not so fortunate, as the women fell upon the animals, ripping them to shreds with their bare hands.  The women carried on, plundering two villages that were further down the mountain, stealing bronze, iron and even babies. When villagers attempted to fight back, the women drove them off using only their ceremonial staffs of fennel. They then returned to the mountain top and washed up, as snakes licked them clean.
+
+Dionysus, still in disguise, persuades Pentheus to forgo his plan to defeat and massacre the women with an armed force. He says it would be better first to spy on them, while disguised as a female Maenad to avoid detection. Dressing Pentheus in this fashion, giving him a thyrsus and fawn skins, Dionysus leads him out of the house. At this point, Pentheus seems already crazed by the god's power, as he thinks he sees two suns in the sky, and believes he now has the strength to rip up mountains with his bare hands. He has also begun to see through Dionysus' mortal disguise, perceiving horns coming out of the god's head. They exit to Cithaeron.
+A messenger arrives to report that once the party reached Mount Cithaeron, Pentheus wants to climb an evergreen tree to get a better view and the stranger uses divine power to bend down the tall tree and place the king in its highest branches. Then Dionysus, revealing himself, calls out to his followers and points out the man in the tree. This drives the Maenads wild. Led by Agave, his mother, they force the trapped Pentheus down from the tree top, rip off his limbs and his head, and tear his body into pieces.
+After the messenger has relayed this news, Agave arrives, carrying her son's bloodied head. In …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Bacchae](https://en.wikipedia.org/wiki/The_Bacchae) (CC BY-SA).

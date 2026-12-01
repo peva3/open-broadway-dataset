@@ -1,30 +1,191 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323321"
 title: "California Suite"
 slug: "california-suite-1976"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1976-06-10"
-closing_date: "1977-07-02"
-preview_date: null
-performances: 445
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Eugene O'Neill Theatre"
-  city: "New York"
-  id: "5032"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1976-06-10"
+  closing: "1977-07-02"
+counts:
+  previews: null
+  performances: 445
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Eugene O'Neill Theatre"
+      city: "New York"
+      start: "1976-06-10"
+      end: "1977-07-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Beth Hollender"
+      performer: "Barbara Barrie"
+      person_id: "8126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Warren"
+      performer: "George Grizzard"
+      person_id: "38820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marvin Michaels"
+      performer: "Jack Weston"
+      person_id: "50744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gert Franklyn"
+      performer: "Joan Bassie"
+      person_id: "55821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stu Franklyn"
+      performer: "John Cunningham"
+      person_id: "57197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bunny"
+      performer: "Lani Sundsten"
+      person_id: "64597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bunny"
+      performer: "Leslie Easterbrook"
+      person_id: "66678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mort Hollender"
+      performer: "Michael Vale"
+      person_id: "79254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hannah Warren"
+      performer: "Tammy Grimes"
+      person_id: "103021"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "scenic designer"
+      name: "William Ritman"
+      person_id: "111395"
+  producers:
+    - role: "producer"
+      name: "Robert Fryer"
+      person_id: "94126"
+  crew:
+    - role: "stage manager"
+      name: "Lani Sundsten"
+      person_id: "64597"
+    - role: "production stage manager"
+      name: "Philip Cusack"
+      person_id: "89695"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "California Suite"
+  url: "https://en.wikipedia.org/wiki/California_Suite"
+  pageid: 917492
+  match_score: 6
+  summary: "California Suite is a 1976 play by Neil Simon. Similar in structure to his earlier Plaza Suite, the comedy is composed of four playlets set in Suite 203-04, which consists of a living room and an adjoining bedroom with an ensuite bath, in The Beverly Hills Hotel."
+  plot: "In \"Visitor from New York\", Hannah Warren is a Manhattan workaholic who flies to Los Angeles to retrieve her teenage daughter Jenny after she leaves home to live with her successful screenwriter father William. The bickering, divorced couple is forced to decide what living arrangements are best for the girl.\nConservative, middle-aged businessman Marvin Michaels is the \"Visitor from Philadelphia\", who awakens to discover a prostitute named Bunny unconscious in his bed after consuming a bottle of vodka. With his wife Millie on her way up to the suite, he must find a way to conceal all traces of his uncharacteristic indiscretion.\nThe \"Visitors from London\" are British actress Diana Nichols, a first-time nominee for the Academy Award for Best Actress, and her husband Sidney, a once-closeted antique dealer who increasingly has become indiscreet about his sexual orientation. The Oscar is an honor that could revive her faltering career, but Diana knows she doesn't have a chance of winning. She is in deep denial about the true nature of her marriage of convenience, and as she prepares for her moment in the spotlight, her mood fluctuates from hope to panic to despair.\nThe \"Visitors from Chicago\" are two affluent couples who are best friends. Stu Franklyn and his wife Gert and Mort Hollender and his wife Beth are taking a much-needed vacation together. Things begin to unravel quickly when Beth is hurt during a tennis match, and Mort accuses Stu of causing her injury."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # California Suite
 
 *Original play · opened 10 June 1976 at the Eugene O'Neill Theatre, New York*
+
+## Summary
+
+California Suite is a 1976 play by Neil Simon. Similar in structure to his earlier Plaza Suite, the comedy is composed of four playlets set in Suite 203-04, which consists of a living room and an adjoining bedroom with an ensuite bath, in The Beverly Hills Hotel.
 
 ## Run
 
@@ -34,15 +195,22 @@ sources:
 | Previewed from | — |
 | Closed | 1977-07-02 |
 | Performances | 445 |
-| Theatre | Eugene O'Neill Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Eugene O'Neill Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Beth Hollender | Barbara Barrie |
-| Bunny | Lani Sundsten, Leslie Easterbrook |
+| Bunny | Lani Sundsten |
+| Bunny | Leslie Easterbrook |
 | Gert Franklyn | Joan Bassie |
 | Hannah Warren | Tammy Grimes |
 | Marvin Michaels | Jack Weston |
@@ -50,7 +218,15 @@ sources:
 | Stu Franklyn | John Cunningham |
 | William Warren | George Grizzard |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,6 +259,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Philip Cusack |
 | stage manager | Lani Sundsten |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -93,17 +273,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Steven Keull |
 | theatre owner / operator | Neil Simon |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In "Visitor from New York", Hannah Warren is a Manhattan workaholic who flies to Los Angeles to retrieve her teenage daughter Jenny after she leaves home to live with her successful screenwriter father William. The bickering, divorced couple is forced to decide what living arrangements are best for the girl.
+Conservative, middle-aged businessman Marvin Michaels is the "Visitor from Philadelphia", who awakens to discover a prostitute named Bunny unconscious in his bed after consuming a bottle of vodka. With his wife Millie on her way up to the suite, he must find a way to conceal all traces of his uncharacteristic indiscretion.
+The "Visitors from London" are British actress Diana Nichols, a first-time nominee for the Academy Award for Best Actress, and her husband Sidney, a once-closeted antique dealer who increasingly has become indiscreet about his sexual orientation. The Oscar is an honor that could revive her faltering career, but Diana knows she doesn't have a chance of winning. She is in deep denial about the true nature of her marriage of convenience, and as she prepares for her moment in the spotlight, her mood fluctuates from hope to panic to despair.
+The "Visitors from Chicago" are two affluent couples who are best friends. Stu Franklyn and his wife Gert and Mort Hollender and his wife Beth are taking a much-needed vacation together. Things begin to unravel quickly when Beth is hurt during a tennis match, and Mort accuses Stu of causing her injury.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [California Suite](https://en.wikipedia.org/wiki/California_Suite) (CC BY-SA).

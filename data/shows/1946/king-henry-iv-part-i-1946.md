@@ -1,25 +1,311 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321927"
 title: "King Henry IV, Part I"
 slug: "king-henry-iv-part-i-1946"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1946-05-06"
-closing_date: "1946-06-22"
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "New Century Theatre"
-  city: "New York"
-  id: "5223"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1946-05-06"
+  closing: "1946-06-22"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "New Century Theatre"
+      city: "New York"
+      start: "1946-05-06"
+      end: "1946-06-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Carl James"
+      person_id: "14307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Walter Blunt"
+      performer: "Cecil Winter"
+      person_id: "15630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Mortimer"
+      performer: "David Kentish"
+      person_id: "21911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Mortimer"
+      performer: "Diana Maddox"
+      person_id: "23300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mistress Quickly"
+      performer: "Ena Burrill"
+      person_id: "31004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frank Duncan"
+      person_id: "35404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Cooper"
+      person_id: "38541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Worcester"
+      performer: "George Relph"
+      person_id: "39306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peto"
+      performer: "George Rose"
+      person_id: "39328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Owen Glendower"
+      performer: "Harry Andrews"
+      person_id: "43720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francis"
+      performer: "John Garley"
+      person_id: "57527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Reilly"
+      person_id: "58423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant to Hotspur"
+      performer: "Joseph James"
+      person_id: "59694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Warwick"
+      performer: "Kenneth Edwards"
+      person_id: "63332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Percy"
+      performer: "Laurence Olivier"
+      person_id: "65137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lawrence Carr"
+      person_id: "65265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Percy"
+      performer: "Margaret Leighton"
+      person_id: "72521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bardolph"
+      performer: "Michael Raghan"
+      person_id: "79091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry, Prince of Wales"
+      performer: "Michael Warre"
+      person_id: "79277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Northumberland"
+      performer: "Miles Malleson"
+      person_id: "79938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Henry IV"
+      performer: "Nicholas Hannen"
+      person_id: "84574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Westmoreland"
+      performer: "Peter Copley"
+      person_id: "89078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir John Falstaff"
+      performer: "Ralph Richardson"
+      person_id: "91161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John of Lancaster"
+      performer: "Robin Lloyd"
+      person_id: "95152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sandy Roe"
+      person_id: "98556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Poins"
+      performer: "Sidney Tafler"
+      person_id: "100184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archibald"
+      performer: "William Monk"
+      person_id: "111194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Traveler"
+      performer: "William Squire"
+      person_id: "111524"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Herbert Menges"
+      person_id: "46674"
+    - department: "direction"
+      role: "director"
+      name: "John Burrell"
+      person_id: "57000"
+    - department: "design"
+      role: "scenic designer"
+      name: "Gower Parks"
+      person_id: "41385"
+    - department: "design"
+      role: "lighting designer"
+      name: "John Sullivan"
+      person_id: "58623"
+    - department: "design"
+      role: "costume designer"
+      name: "Roger Furse"
+      person_id: "95381"
+  producers:
+    - role: "producer"
+      name: "Old Vic"
+      person_id: "85704"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # King Henry IV, Part I
@@ -34,8 +320,14 @@ sources:
 | Previewed from | — |
 | Closed | 1946-06-22 |
 | Performances | 8 |
-| Theatre | New Century Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | New Century Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,7 +340,12 @@ sources:
 | Earl of Warwick | Kenneth Edwards |
 | Earl of Westmoreland | Peter Copley |
 | Earl of Worcester | George Relph |
-| Ensemble | Carl James, Frank Duncan, George Cooper, John Reilly, Lawrence Carr, Sandy Roe |
+| Ensemble | Carl James |
+| Ensemble | Frank Duncan |
+| Ensemble | George Cooper |
+| Ensemble | John Reilly |
+| Ensemble | Lawrence Carr |
+| Ensemble | Sandy Roe |
 | Francis | John Garley |
 | Henry Percy | Laurence Olivier |
 | Henry, Prince of Wales | Michael Warre |
@@ -65,7 +362,11 @@ sources:
 | Sir John Falstaff | Ralph Richardson |
 | Sir Walter Blunt | Cecil Winter |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -93,24 +394,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Old Vic |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | William Shakespeare |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

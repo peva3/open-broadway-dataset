@@ -1,30 +1,237 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322757"
 title: "At War With the Army"
 slug: "at-war-with-the-army-1949"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1949-03-08"
-closing_date: "1949-07-16"
-preview_date: null
-performances: 151
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1949-03-08"
+  closing: "1949-07-16"
+counts:
+  previews: null
+  performances: 151
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1949-03-08"
+      end: "1949-07-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "A Soldier"
+      performer: "Al Leberfeld"
+      person_id: "1626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Jack Edwards"
+      performer: "Bernard Kates"
+      person_id: "9627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal Di Ruccio"
+      performer: "Ernest Sarracino"
+      person_id: "31575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Sergeant Robert Johnson"
+      performer: "Gary Merrill"
+      person_id: "37742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Staff Sergeant Krieger"
+      performer: "Jerry Jarrett"
+      person_id: "54951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Davies"
+      performer: "John Shellie"
+      person_id: "58545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Soldier"
+      performer: "Joseph Keen"
+      person_id: "59721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Lieutenant Davenport"
+      performer: "Kenneth Forbes"
+      person_id: "63337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Millie"
+      performer: "Maxine Stuart"
+      person_id: "77513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Staff Sergeant McVay"
+      performer: "Mike Kellin"
+      person_id: "79606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "T/5 Corporal Clark"
+      performer: "Mitchell Agruss"
+      person_id: "81184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Palmer"
+      performer: "Sally Gracie"
+      person_id: "97925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Caldwell"
+      performer: "Sara Seegar"
+      person_id: "98663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lost Private"
+      performer: "Tad Mosel"
+      person_id: "102923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Lieutenant William Terray"
+      performer: "\"i\" Ty Perry"
+      person_id: "106335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private First Class Alvin Hawkins"
+      performer: "William Lanteau"
+      person_id: "111040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Ernest Caldwell"
+      performer: "William Mendrek"
+      person_id: "111171"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Ezra Stone"
+      person_id: "33123"
+    - department: "design"
+      role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers:
+    - role: "producer (in association with)"
+      name: "Charles Ray McCallum"
+      person_id: "16883"
+    - role: "producer"
+      name: "Jerome E Rosenfeld"
+      person_id: "54796"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "At War with the Army"
+  url: "https://en.wikipedia.org/wiki/At_War_with_the_Army"
+  pageid: 5990251
+  match_score: 6
+  summary: "At War with the Army is a 1950 American musical comedy film directed by Hal Walker and released by Paramount Pictures. It stars the comedy team of Martin and Lewis and introduces Polly Bergen. Filmed from July through August 1949, the film premiered in San Francisco on New Year's Eve 1950 before opening nationwide on January 17, 1951. It was rereleased in 1958 by OMAT Pictures."
+  plot: "In a United States Army base in Kentucky at the end of 1944 during World War II, First Sergeant Vic Puccinelli and Private First Class Alvin Korwin, who were partners in a nightclub song-and-dance act, enlist.\nPuccinelli wants to be transferred from his dull job to active duty overseas, but he is refused transfer and is to be promoted to the rank of warrant officer. Korwin wants a pass to see his wife and new baby. In addition, they have to rehearse for the base talent show and avoid the wrath of Alvin's platoon sergeant McVey. They sing songs and perform an impression of Bing Crosby and Barry Fitzgerald by recreating a scene from Going My Way (1944) for the talent show."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # At War With the Army
 
 *Original play · opened 08 March 1949 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+At War with the Army is a 1950 American musical comedy film directed by Hal Walker and released by Paramount Pictures. It stars the comedy team of Martin and Lewis and introduces Polly Bergen. Filmed from July through August 1949, the film premiered in San Francisco on New Year's Eve 1950 before opening nationwide on January 17, 1951. It was rereleased in 1958 by OMAT Pictures.
 
 ## Run
 
@@ -34,8 +241,14 @@ sources:
 | Previewed from | — |
 | Closed | 1949-07-16 |
 | Performances | 151 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,7 +272,15 @@ sources:
 | Staff Sergeant McVay | Mike Kellin |
 | T/5 Corporal Clark | Mitchell Agruss |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -82,24 +303,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Jerome E Rosenfeld |
 | producer (in association with) | Charles Ray McCallum |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | James B Allardice |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In a United States Army base in Kentucky at the end of 1944 during World War II, First Sergeant Vic Puccinelli and Private First Class Alvin Korwin, who were partners in a nightclub song-and-dance act, enlist.
+Puccinelli wants to be transferred from his dull job to active duty overseas, but he is refused transfer and is to be promoted to the rank of warrant officer. Korwin wants a pass to see his wife and new baby. In addition, they have to rehearse for the base talent show and avoid the wrath of Alvin's platoon sergeant McVey. They sing songs and perform an impression of Bing Crosby and Barry Fitzgerald by recreating a scene from Going My Way (1944) for the talent show.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [At War with the Army](https://en.wikipedia.org/wiki/At_War_with_the_Army) (CC BY-SA).

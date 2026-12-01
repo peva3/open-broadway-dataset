@@ -1,30 +1,263 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321729"
 title: "The Last of Mrs. Lincoln"
 slug: "the-last-of-mrs-lincoln-1972"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1972-12-12"
-closing_date: "1973-02-04"
-preview_date: null
-performances: 63
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "ANTA Washington Square Theatre"
-  city: "New York"
-  id: "5387"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1972-12-12"
+  closing: "1973-02-04"
+counts:
+  previews: null
+  performances: 63
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "ANTA Washington Square Theatre"
+      city: "New York"
+      start: "1972-12-12"
+      end: "1973-02-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lewis Baker"
+      performer: "Brian Farrell"
+      person_id: "12852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Lincoln"
+      performer: "David Rounds"
+      person_id: "22222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Senator"
+      performer: "Dennis Cooney"
+      person_id: "23018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lizzie Keckley"
+      performer: "Dorothi Fox"
+      person_id: "24827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Keyes"
+      performer: "George Connolly"
+      person_id: "38537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man"
+      performer: "Joseph Attles"
+      person_id: "59395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Lincoln"
+      performer: "Julie Harris"
+      person_id: "61183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. McCullough"
+      performer: "Kate Wilkinson"
+      person_id: "62141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth Edwards"
+      performer: "Leora Dana"
+      person_id: "66575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth Edwards"
+      performer: "Lois De Banzie"
+      person_id: "68311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant"
+      performer: "Louis Schaefer"
+      person_id: "69252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "W.H. Brady"
+      performer: "Macon McCalman"
+      person_id: "71213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Harlan"
+      performer: "Madelon Thomas"
+      person_id: "71381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Marc Jefferson"
+      person_id: "72011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Harlan"
+      performer: "Maureen Anderman"
+      person_id: "77056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ninnian Edwards"
+      performer: "Ralph Clanton"
+      person_id: "91031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Austin"
+      performer: "Richard Woods"
+      person_id: "93271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tad Lincoln"
+      performer: "Tobias Haller"
+      person_id: "105182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lizzie Keckley"
+      performer: "Urylee Leonardos"
+      person_id: "106476"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "George Schaefer"
+      person_id: "39374"
+    - department: "design"
+      role: "costume designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "lighting designer"
+      name: "William Ritman"
+      person_id: "111395"
+  producers:
+    - role: "associate producer"
+      name: "Michael Kasdan"
+      person_id: "78834"
+    - role: "producer"
+      name: "1973"
+      person_id: "103975"
+  crew:
+    - role: "stage manager"
+      name: "Charles Kindl"
+      person_id: "16567"
+    - role: "production stage manager"
+      name: "Mark Wright"
+      person_id: "74847"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Last of Mrs. Lincoln"
+  url: "https://en.wikipedia.org/wiki/The_Last_of_Mrs._Lincoln"
+  pageid: 30864026
+  match_score: 9
+  summary: "The Last of Mrs. Lincoln is a play by James Prideaux depicting Mary Todd Lincoln in the 17 years following her husband's assassination.\nThe play ran on Broadway from December 12, 1972 to February 4, 1973, starring Julie Harris, with George Connolly, Kate Wilkinson, Tobias Haller, David Rounds, and Leora Dana. Harris and Dana won Tony awards for their performances on stage.\nHarris and Wilkinson reprised their roles in the 1976 television film adaptation of the play, which also featured Denver Pyle, for Hollywood Television Theatre on PBS."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Last of Mrs. Lincoln
 
 *Original play · opened 12 December 1972 at the ANTA Washington Square Theatre, New York*
+
+## Summary
+
+The Last of Mrs. Lincoln is a play by James Prideaux depicting Mary Todd Lincoln in the 17 years following her husband's assassination.
+The play ran on Broadway from December 12, 1972 to February 4, 1973, starring Julie Harris, with George Connolly, Kate Wilkinson, Tobias Haller, David Rounds, and Leora Dana. Harris and Dana won Tony awards for their performances on stage.
+Harris and Wilkinson reprised their roles in the 1976 television film adaptation of the play, which also featured Denver Pyle, for Hollywood Television Theatre on PBS.
 
 ## Run
 
@@ -34,8 +267,14 @@ sources:
 | Previewed from | — |
 | Closed | 1973-02-04 |
 | Performances | 63 |
-| Theatre | ANTA Washington Square Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | ANTA Washington Square Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,11 +282,14 @@ sources:
 | --- | --- |
 | Attendant | Louis Schaefer |
 | Boy | Marc Jefferson |
-| Elizabeth Edwards | Leora Dana, Lois De Banzie |
+| Elizabeth Edwards | Leora Dana |
+| Elizabeth Edwards | Lois De Banzie |
 | Lewis Baker | Brian Farrell |
-| Lizzie Keckley | Dorothi Fox, Urylee Leonardos |
+| Lizzie Keckley | Urylee Leonardos |
+| Lizzie Keckley | Dorothi Fox |
 | Man | Joseph Attles |
-| Mary Harlan | Madelon Thomas, Maureen Anderman |
+| Mary Harlan | Madelon Thomas |
+| Mary Harlan | Maureen Anderman |
 | Mary Lincoln | Julie Harris |
 | Mr. Keyes | George Connolly |
 | Mrs. McCullough | Kate Wilkinson |
@@ -58,7 +300,15 @@ sources:
 | W.H. Brady | Macon McCalman |
 | Young Senator | Dennis Cooney |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -88,23 +338,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Mark Wright |
 | stage manager | Charles Kindl |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | James Prideaux |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Last of Mrs. Lincoln](https://en.wikipedia.org/wiki/The_Last_of_Mrs._Lincoln) (CC BY-SA).

@@ -1,25 +1,200 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323784"
 title: "The Wake of Jamey Foster"
 slug: "the-wake-of-jamey-foster-1982"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1982-10-14"
-closing_date: "1982-10-23"
-preview_date: null
-performances: 12
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Eugene O'Neill Theatre"
-  city: "New York"
-  id: "5032"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1982-10-14"
+  closing: "1982-10-23"
+counts:
+  previews: null
+  performances: 12
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Eugene O'Neill Theatre"
+      city: "New York"
+      start: "1982-10-14"
+      end: "1982-10-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Katty Foster"
+      performer: "Annalee Jefferies"
+      person_id: "5762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wayne Foster"
+      performer: "Anthony Heald"
+      person_id: "6177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katty Foster"
+      performer: "Belita Moreno"
+      person_id: "9027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brocker Slade"
+      performer: "Bing Russell"
+      person_id: "11644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brocker Slade"
+      performer: "Brad Sullivan"
+      person_id: "12587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leon Darnell"
+      performer: "Gregory Grove"
+      person_id: "41974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pixrose Wilson"
+      performer: "Holly Hunter"
+      person_id: "47150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pixrose Wilson"
+      performer: "Mary Anne Dorward"
+      person_id: "75557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Collard Darnell"
+      performer: "Patricia Richardson"
+      person_id: "87099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leon Darnell"
+      performer: "Stephen Tobolowsky"
+      person_id: "101418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marshael Foster"
+      performer: "Susan Kingsley"
+      person_id: "102122"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant to the director"
+      name: "John Gilliss"
+      person_id: "57557"
+    - department: "design"
+      role: "sound designer"
+      name: "David Rapkin"
+      person_id: "22182"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "costume designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "scenic designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+  producers:
+    - role: "associate producer"
+      name: "Arla Sorkin Manson"
+      person_id: "6554"
+    - role: "producer"
+      name: "FDM Productions"
+      person_id: "33352"
+  crew:
+    - role: "production stage manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+    - role: "stage manager"
+      name: "Wendy Chapin"
+      person_id: "109688"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Wake of Jamey Foster
@@ -34,22 +209,40 @@ sources:
 | Previewed from | — |
 | Closed | 1982-10-23 |
 | Performances | 12 |
-| Theatre | Eugene O'Neill Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Eugene O'Neill Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Brocker Slade | Bing Russell, Brad Sullivan |
+| Brocker Slade | Bing Russell |
+| Brocker Slade | Brad Sullivan |
 | Collard Darnell | Patricia Richardson |
-| Katty Foster | Annalee Jefferies, Belita Moreno |
-| Leon Darnell | Gregory Grove, Stephen Tobolowsky |
+| Katty Foster | Annalee Jefferies |
+| Katty Foster | Belita Moreno |
+| Leon Darnell | Stephen Tobolowsky |
+| Leon Darnell | Gregory Grove |
 | Marshael Foster | Susan Kingsley |
-| Pixrose Wilson | Holly Hunter, Mary Anne Dorward |
+| Pixrose Wilson | Holly Hunter |
+| Pixrose Wilson | Mary Anne Dorward |
 | Wayne Foster | Anthony Heald |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,6 +278,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Franklin Keysar |
 | stage manager | Wendy Chapin |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -92,17 +289,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Beth Henley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

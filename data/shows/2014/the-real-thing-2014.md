@@ -1,30 +1,295 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330658"
 title: "The Real Thing"
 slug: "the-real-thing-2014"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2014-10-30"
-closing_date: "2015-01-04"
-preview_date: "2014-10-02"
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "American Airlines Theatre"
-  city: "New York"
-  id: "5013"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: "2014-10-02"
+  opening: "2014-10-30"
+  closing: "2015-01-04"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "American Airlines Theatre"
+      city: "New York"
+      start: "2014-10-30"
+      end: "2015-01-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Brodie"
+      performer: "Alex Breaux"
+      person_id: "2460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte"
+      performer: "Cynthia Nixon"
+      person_id: "20224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry"
+      performer: "Ewan McGregor"
+      person_id: "33101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max"
+      performer: "Josh Hamilton"
+      person_id: "60306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Debbie"
+      performer: "Madeline Weinstein"
+      person_id: "71371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie"
+      performer: "Maggie Gyllenhaal"
+      person_id: "71630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry"
+      performer: "Matthew Greer"
+      person_id: "76699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy"
+      performer: "Nick Dillenburg"
+      person_id: "84661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Debbie"
+      performer: "Rae Gray"
+      person_id: "90917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie"
+      performer: "Rebecca Brooksher"
+      person_id: "91854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy"
+      performer: "Ronan Raftery"
+      person_id: "95831"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "producer (managing director, roundabout theatre company)"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "producer (executive director, roundabout theatre company)"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "director"
+      name: "Sam Gold"
+      person_id: "98086"
+    - department: "direction"
+      role: "producer (artistic director, roundabout theatre company)"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "design"
+      role: "sound design"
+      name: "Bray Poor"
+      person_id: "12692"
+    - department: "design"
+      role: "costume design"
+      name: "Kaye Voyce"
+      person_id: "62912"
+    - department: "design"
+      role: "lighting design"
+      name: "Mark Barton"
+      person_id: "74573"
+    - department: "design"
+      role: "hair design"
+      name: "Tom Watson"
+      person_id: "105667"
+  producers:
+    - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "producer (general manager, roundabout theatre company)"
+      name: "Sydney Beers"
+      person_id: "102516"
+  crew:
+    - role: "production stage manager"
+      name: "Charles Means"
+      person_id: "16737"
+    - role: "props supervisor"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2014-10-05"
+  last_week: "2015-01-04"
+  weeks: 14
+  total_gross: 6214364
+  total_attendance: 75040
+  total_performances: 76
+  average_ticket: 82.81
+  average_capacity_pct: 93.9
+  best_week: "2014-11-09"
+  best_week_gross: 490862
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2014-10-05"
+      gross: 264607
+      attendance: 3362
+      capacity_pct: 90.86
+      performances: 0
+    - week: "2014-10-12"
+      gross: 462063
+      attendance: 5507
+      capacity_pct: 93.02
+      performances: 0
+    - week: "2014-10-19"
+      gross: 475917
+      attendance: 5620
+      capacity_pct: 94.93
+      performances: 0
+    - week: "2014-10-26"
+      gross: 446622
+      attendance: 5783
+      capacity_pct: 97.69
+      performances: 0
+    - week: "2014-11-02"
+      gross: 433827
+      attendance: 5765
+      capacity_pct: 97.38
+      performances: 5
+    - week: "2014-11-09"
+      gross: 490862
+      attendance: 5823
+      capacity_pct: 98.36
+      performances: 8
+    - week: "2014-11-16"
+      gross: 455145
+      attendance: 5512
+      capacity_pct: 93.11
+      performances: 8
+    - week: "2014-11-23"
+      gross: 475879
+      attendance: 5441
+      capacity_pct: 91.91
+      performances: 8
+    - week: "2014-11-30"
+      gross: 451370
+      attendance: 5220
+      capacity_pct: 88.18
+      performances: 8
+    - week: "2014-12-07"
+      gross: 458860
+      attendance: 5392
+      capacity_pct: 91.08
+      performances: 8
+    - week: "2014-12-14"
+      gross: 456725
+      attendance: 5509
+      capacity_pct: 93.06
+      performances: 8
+    - week: "2014-12-21"
+      gross: 445978
+      attendance: 5395
+      capacity_pct: 91.13
+      performances: 8
+    - week: "2014-12-28"
+      gross: 434148
+      attendance: 5530
+      capacity_pct: 93.41
+      performances: 8
+    - week: "2015-01-04"
+      gross: 462361
+      attendance: 5181
+      capacity_pct: 100.02
+      performances: 7
+wikipedia:
+  title: "The Real Thing (play)"
+  url: "https://en.wikipedia.org/wiki/The_Real_Thing_%28play%29"
+  pageid: 1434396
+  match_score: 8
+  summary: "The Real Thing is a play by Tom Stoppard that was first performed in 1982. The play focuses on the relationship between Henry and Annie, an actress and member of a group fighting to free Brodie, a Scottish soldier imprisoned for burning a memorial wreath during a protest.\nThe Real Thing examines the nature of honesty and uses various constructs, including a play within a play, to explore the theme of reality versus appearance. It has been described as one of Stoppard's \"most popular, enduring and autobiographical plays.\""
+  plot: "Setting: London in 1982"
+  awards_text: "Awards\n1982 Evening Standard Award for Best Play\n1984 Drama Desk Award for Outstanding New Play\n1984 New York Drama Critics' Circle Award for Best Play\n1984 Tony Award for Best Play\n2000 Drama Desk Award for Outstanding Revival of a Play\n2000 Tony Award for Best Revival of a Play"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Real Thing
 
 *Revival play · opened 30 October 2014 at the American Airlines Theatre, New York*
+
+## Summary
+
+The Real Thing is a play by Tom Stoppard that was first performed in 1982. The play focuses on the relationship between Henry and Annie, an actress and member of a group fighting to free Brodie, a Scottish soldier imprisoned for burning a memorial wreath during a protest.
+The Real Thing examines the nature of honesty and uses various constructs, including a play within a play, to explore the theme of reality versus appearance. It has been described as one of Stoppard's "most popular, enduring and autobiographical plays."
 
 ## Run
 
@@ -34,22 +299,40 @@ sources:
 | Previewed from | 2014-10-02 |
 | Closed | 2015-01-04 |
 | Performances | unknown |
-| Theatre | American Airlines Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | American Airlines Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Annie | Maggie Gyllenhaal, Rebecca Brooksher |
-| Billy | Nick Dillenburg, Ronan Raftery |
+| Annie | Maggie Gyllenhaal |
+| Annie | Rebecca Brooksher |
+| Billy | Nick Dillenburg |
+| Billy | Ronan Raftery |
 | Brodie | Alex Breaux |
 | Charlotte | Cynthia Nixon |
-| Debbie | Madeline Weinstein, Rae Gray |
-| Henry | Ewan McGregor, Matthew Greer |
+| Debbie | Madeline Weinstein |
+| Debbie | Rae Gray |
+| Henry | Ewan McGregor |
+| Henry | Matthew Greer |
 | Max | Josh Hamilton |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,6 +366,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Charles Means |
 | props supervisor | Kathy FabianPropstar |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -91,17 +378,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Tom Stoppard |
 | set design | David Zinn |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 14 |
+| First report | 2014-10-05 |
+| Last report | 2015-01-04 |
+| Total gross | $6,214,364 |
+| Paid attendance | 75,040 |
+| Reported performances | 76 |
+| Average ticket | $82.81 |
+| Average capacity | 93.9% |
+| Best week | 2014-11-09 · $490,862 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Setting: London in 1982
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Real Thing (play)](https://en.wikipedia.org/wiki/The_Real_Thing_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

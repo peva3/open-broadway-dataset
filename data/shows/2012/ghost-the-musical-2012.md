@@ -1,30 +1,445 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330044"
 title: "Ghost the Musical"
 slug: "ghost-the-musical-2012"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2012-04-23"
-closing_date: "2012-08-18"
-preview_date: null
-performances: 136
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Lunt-Fontanne Theatre"
-  city: "New York"
-  id: "5047"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2012-04-23"
+  closing: "2012-08-18"
+counts:
+  previews: null
+  performances: 136
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lunt-Fontanne Theatre"
+      city: "New York"
+      start: "2012-04-23"
+      end: "2012-08-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Afra Hines"
+      person_id: "1255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Albert Guerzon"
+      person_id: "2094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Alison Luff"
+      person_id: "3599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl Bruner"
+      performer: "Bryce Pinkham"
+      person_id: "13335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Molly Jensen"
+      performer: "Caissie Levy"
+      person_id: "13966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carly Hughes"
+      person_id: "14577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Constantine Rousouli"
+      person_id: "19635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oda Mae Brown"
+      performer: "Da'Vine Joy Randolph"
+      person_id: "20408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Daniel Watts"
+      person_id: "21092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "James Brown III"
+      person_id: "51260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jason Babinsky"
+      person_id: "53105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jennifer Noble"
+      person_id: "54578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jennifer Sanchez"
+      person_id: "54600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jeremy Davis"
+      person_id: "54724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jesse Wildman"
+      person_id: "55137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joe Aaron Reid"
+      person_id: "56212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Josh Franklin"
+      person_id: "60301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Karen Hyland"
+      person_id: "61791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lance Roberts"
+      person_id: "64562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael Balderrama"
+      person_id: "78437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Moya Angela"
+      person_id: "81992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Wheat"
+      performer: "Richard Fleeshman"
+      person_id: "92723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sharona D'Ornellas"
+      person_id: "99562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Stephen Carrasco"
+      person_id: "101219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tyler McGee"
+      person_id: "106349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Vasthy Mompoint"
+      person_id: "106747"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical supervisor"
+      name: "Christopher Nightingale"
+      person_id: "18125"
+    - department: "music"
+      role: "composer"
+      name: "Dave Stewart"
+      person_id: "21453"
+    - department: "direction"
+      role: "choreographer"
+      name: "Ashley Wallen"
+      person_id: "7493"
+    - department: "direction"
+      role: "director"
+      name: "Matthew Warchus"
+      person_id: "76790"
+    - department: "design"
+      role: "sound designer"
+      name: "Bobby Aitken"
+      person_id: "12236"
+    - department: "design"
+      role: "lighting designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "projection designer"
+      name: "Jon Driscoll"
+      person_id: "59025"
+    - department: "design"
+      role: "illusions designer"
+      name: "Paul Kieve"
+      person_id: "87752"
+    - department: "design"
+      role: "costume designer"
+      name: "Rob Howell"
+      person_id: "93602"
+  producers:
+    - role: "producer"
+      name: "Adam Silberman"
+      person_id: "827"
+    - role: "producer (in association with)"
+      name: "Tony Marion"
+      person_id: "105927"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2012-03-18"
+  last_week: "2012-08-19"
+  weeks: 23
+  total_gross: 13339472
+  total_attendance: 186851
+  total_performances: 136
+  average_ticket: 71.39
+  average_capacity_pct: 72.4
+  best_week: "2012-05-13"
+  best_week_gross: 704545
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2012-03-18"
+      gross: 381746
+      attendance: 4951
+      capacity_pct: 85.48
+      performances: 0
+    - week: "2012-03-25"
+      gross: 563006
+      attendance: 8878
+      capacity_pct: 87.59
+      performances: 0
+    - week: "2012-04-01"
+      gross: 574817
+      attendance: 8577
+      capacity_pct: 84.62
+      performances: 0
+    - week: "2012-04-08"
+      gross: 583194
+      attendance: 8822
+      capacity_pct: 87.04
+      performances: 0
+    - week: "2012-04-15"
+      gross: 633157
+      attendance: 9315
+      capacity_pct: 91.9
+      performances: 0
+    - week: "2012-04-22"
+      gross: 529927
+      attendance: 9126
+      capacity_pct: 90.04
+      performances: 0
+    - week: "2012-04-29"
+      gross: 667994
+      attendance: 10667
+      capacity_pct: 88.54
+      performances: 8
+    - week: "2012-05-06"
+      gross: 651134
+      attendance: 8616
+      capacity_pct: 71.56
+      performances: 8
+    - week: "2012-05-13"
+      gross: 704545
+      attendance: 8928
+      capacity_pct: 74.15
+      performances: 8
+    - week: "2012-05-20"
+      gross: 673005
+      attendance: 9238
+      capacity_pct: 76.73
+      performances: 8
+    - week: "2012-05-27"
+      gross: 579793
+      attendance: 8628
+      capacity_pct: 71.66
+      performances: 8
+    - week: "2012-06-03"
+      gross: 544943
+      attendance: 7112
+      capacity_pct: 59.07
+      performances: 8
+    - week: "2012-06-10"
+      gross: 600039
+      attendance: 8120
+      capacity_pct: 67.44
+      performances: 8
+    - week: "2012-06-17"
+      gross: 562010
+      attendance: 7401
+      capacity_pct: 61.47
+      performances: 8
+    - week: "2012-06-24"
+      gross: 560022
+      attendance: 6983
+      capacity_pct: 58.0
+      performances: 8
+    - week: "2012-07-01"
+      gross: 545312
+      attendance: 7188
+      capacity_pct: 59.7
+      performances: 8
+    - week: "2012-07-08"
+      gross: 578050
+      attendance: 8583
+      capacity_pct: 71.29
+      performances: 8
+    - week: "2012-07-15"
+      gross: 575956
+      attendance: 7978
+      capacity_pct: 66.26
+      performances: 8
+    - week: "2012-07-22"
+      gross: 528401
+      attendance: 6852
+      capacity_pct: 56.91
+      performances: 8
+    - week: "2012-07-29"
+      gross: 584172
+      attendance: 7637
+      capacity_pct: 63.43
+      performances: 8
+    - week: "2012-08-05"
+      gross: 502195
+      attendance: 6699
+      capacity_pct: 55.64
+      performances: 8
+    - week: "2012-08-12"
+      gross: 581473
+      attendance: 7925
+      capacity_pct: 65.82
+      performances: 8
+    - week: "2012-08-19"
+      gross: 634581
+      attendance: 8627
+      capacity_pct: 71.65
+      performances: 8
+wikipedia:
+  title: "Ghost (musical)"
+  url: "https://en.wikipedia.org/wiki/Ghost_%28musical%29"
+  pageid: 22460085
+  match_score: 5
+  summary: "Ghost is a musical with book and lyrics by Bruce Joel Rubin and music and lyrics by Dave Stewart and Glen Ballard. Based on the hit 1990 romantic fantasy thriller film of the same name, it centres on lovers Sam and Molly, who are attacked as they are returning to their apartment. When Sam dies he becomes caught between the real world and the next. Molly is in danger and Sam cannot leave her. A medium, Oda Mae Brown, helps Sam to get in touch with Molly to warn her.\nThe musical had its world premiere at the Manchester Opera House in Manchester in March 2011. Ghost then began its West End premiere in summer 2011, opening on 19 July. A Broadway transfer opened in April 2012. It toured the UK in 2013, after the London production closed in October 2012."
+  plot: "Sam Wheat and his long-time girlfriend, Molly Jensen, move into a loft apartment in Brooklyn together (\"Here Right Now\"). Sam is a banker and Molly a sculptor. Their friend Carl Bruner, one of Sam's co-workers, comes to help them settle in. The three of them are a tight-knit group. Although Sam and Molly are very much in love, Sam shies away from the word \"love\", which makes Molly visibly uncomfortable. She starts to address it, but soon stops herself. Sam distracts her with a rendition of \"Unchained Melody\", leaving her insecurities temporarily forgotten.\nAt work, Sam notices discrepancies with several accounts and is unwilling to let them go, even though he has a date with Molly that evening (\"More\"). He confides in Carl this discovery, who agrees to keep the findings a secret and also promises to investigate himself, so Sam can keep his date. Sam meets up with Molly, who confesses that she wants to marry him. Sam is taken aback and Molly asks why he never says that he loves her (\"Three Little Words\"); he assures Molly that while he may not say it in his words, he prefers to tell her in his actions. Molly tells him that she'd still like to hear it every now and again, but his reply reassures her nonetheless. After dinner, they're approached by an armed man that tries to steal Sam's wallet. Sam fights back instead of surrendering, and the two struggle for the gun. It goes off and Sam is fatally shot, leaving Molly to cry out for help. Sam dies. However, instead of following the light, Sam becomes a ghost and stays behind with Molly, invisible to her. He follows her to the hospital, and another ghost explains what he's become (\"Ball of Wax\"). A trapped Sam struggles to reach out to Molly (\"I Can't Breathe\").\nBack at the apartment, Carl helps Molly clear out some of Sam's old things. She and Sam both struggle to let go of the lives they led. Later when Molly is alone upstairs, Sam's killer sneaks in and begins to rob her. Sam, worried that his killer will hurt her, manages to spook the man and he flees. Needing to know who this man is, Sam pushes himself through the front door with great effort, and follows the man all the way back to his apartment. He finds out that the man's name is Willie Lopez, and that he'll eventually return to Molly's apartment, as he couldn't find what he was looking for. Desperate, Sam then seeks out a psychic, Oda Mae Brown, who seems to be a total fraud (\"Are You a Believer?\"). By some miracle, she actually hears Sam. He convinces her to go talk to Molly on his behalf - by singing '10,000 Bottles of Beer on the Wall' obnoxiously. In the meantime, Molly is grieving (\"With You\"). She gets a visit from Oda Mae, but Molly is hesitant to believe her. Sam then had Oda Mae starts parroting things that only Sam would know. Molly comes around, and agrees to listen. Through Oda Mae, Sam tells Molly that he was set up and murdered, urging her that she needs to go to the police. Oda Mae bails as soon as she hears the stakes of the situation. Molly goes to Carl, who tells her that it's crazy, but promises to check it out. She goes to the police, while Carl goes straight to Willie's place. There, Sam discovers the truth: Carl has been embezzling money through the accounts Sam noticed the discrepancies in, and that Carl hired Willie to rob him, which led to his murder. As Molly swears to suspend all disbelief, a drunken Carl wanders the streets trying to convince himself Sam's murder was not his fault (\"Suspend My Disbelief/I Had a Life\").\n\nAt the police station, Molly discovers Oda Mae has an extensive criminal record. Shaken and believing the psychic is a fraud, she loses hope and leaves, much to Sam's dismay (\"Rain/Hold On\"). At their apartment, Molly, in her anger, sits down to do some pottery and turns on the radio. Static is heard and Molly changes the station, but as she turns the dial, \"Unchained Melody\" suddenly plays. In shock, Molly quickly turns off the radio, but after a moment, she turns it back on …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Ghost the Musical
 
 *Original musical · opened 23 April 2012 at the Lunt-Fontanne Theatre, New York*
+
+## Summary
+
+Ghost is a musical with book and lyrics by Bruce Joel Rubin and music and lyrics by Dave Stewart and Glen Ballard. Based on the hit 1990 romantic fantasy thriller film of the same name, it centres on lovers Sam and Molly, who are attacked as they are returning to their apartment. When Sam dies he becomes caught between the real world and the next. Molly is in danger and Sam cannot leave her. A medium, Oda Mae Brown, helps Sam to get in touch with Molly to warn her.
+The musical had its world premiere at the Manchester Opera House in Manchester in March 2011. Ghost then began its West End premiere in summer 2011, opening on 19 July. A Broadway transfer opened in April 2012. It toured the UK in 2013, after the London production closed in October 2012.
 
 ## Run
 
@@ -34,8 +449,14 @@ sources:
 | Previewed from | — |
 | Closed | 2012-08-18 |
 | Performances | 136 |
-| Theatre | Lunt-Fontanne Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Lunt-Fontanne Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,10 +466,34 @@ sources:
 | Ensemble | Sharona D'Ornellas |
 | Molly Jensen | Caissie Levy |
 | Oda Mae Brown | Da'Vine Joy Randolph |
-| Performer | Afra Hines, Albert Guerzon, Alison Luff, Carly Hughes, Constantine Rousouli, Daniel Watts, James Brown III, Jason Babinsky, Jennifer Noble, Jennifer Sanchez, Jeremy Davis, Jesse Wildman, Joe Aaron Reid, Josh Franklin, Karen Hyland, Lance Roberts, Michael Balderrama, Moya Angela, Stephen Carrasco, Tyler McGee, Vasthy Mompoint |
+| Performer | Stephen Carrasco |
+| Performer | Tyler McGee |
+| Performer | Vasthy Mompoint |
+| Performer | Afra Hines |
+| Performer | Carly Hughes |
+| Performer | Constantine Rousouli |
+| Performer | Albert Guerzon |
+| Performer | Daniel Watts |
+| Performer | Alison Luff |
+| Performer | James Brown III |
+| Performer | Jason Babinsky |
+| Performer | Jennifer Noble |
+| Performer | Jennifer Sanchez |
+| Performer | Jeremy Davis |
+| Performer | Jesse Wildman |
+| Performer | Joe Aaron Reid |
+| Performer | Josh Franklin |
+| Performer | Karen Hyland |
+| Performer | Lance Roberts |
+| Performer | Michael Balderrama |
+| Performer | Moya Angela |
 | Sam Wheat | Richard Fleeshman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -81,6 +526,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Adam Silberman |
 | producer (in association with) | Tony Marion |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -88,18 +541,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Bruce Rubin |
 | video technician | Jason Lindahl |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 23 |
+| First report | 2012-03-18 |
+| Last report | 2012-08-19 |
+| Total gross | $13,339,472 |
+| Paid attendance | 186,851 |
+| Reported performances | 136 |
+| Average ticket | $71.39 |
+| Average capacity | 72.4% |
+| Best week | 2012-05-13 · $704,545 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Sam Wheat and his long-time girlfriend, Molly Jensen, move into a loft apartment in Brooklyn together ("Here Right Now"). Sam is a banker and Molly a sculptor. Their friend Carl Bruner, one of Sam's co-workers, comes to help them settle in. The three of them are a tight-knit group. Although Sam and Molly are very much in love, Sam shies away from the word "love", which makes Molly visibly uncomfortable. She starts to address it, but soon stops herself. Sam distracts her with a rendition of "Unchained Melody", leaving her insecurities temporarily forgotten.
+At work, Sam notices discrepancies with several accounts and is unwilling to let them go, even though he has a date with Molly that evening ("More"). He confides in Carl this discovery, who agrees to keep the findings a secret and also promises to investigate himself, so Sam can keep his date. Sam meets up with Molly, who confesses that she wants to marry him. Sam is taken aback and Molly asks why he never says that he loves her ("Three Little Words"); he assures Molly that while he may not say it in his words, he prefers to tell her in his actions. Molly tells him that she'd still like to hear it every now and again, but his reply reassures her nonetheless. After dinner, they're approached by an armed man that tries to steal Sam's wallet. Sam fights back instead of surrendering, and the two struggle for the gun. It goes off and Sam is fatally shot, leaving Molly to cry out for help. Sam dies. However, instead of following the light, Sam becomes a ghost and stays behind with Molly, invisible to her. He follows her to the hospital, and another ghost explains what he's become ("Ball of Wax"). A trapped Sam struggles to reach out to Molly ("I Can't Breathe").
+Back at the apartment, Carl helps Molly clear out some of Sam's old things. She and Sam both struggle to let go of the lives they led. Later when Molly is alone upstairs, Sam's killer sneaks in and begins to rob her. Sam, worried that his killer will hurt her, manages to spook the man and he flees. Needing to know who this man is, Sam pushes himself through the front door with great effort, and follows the man all the way back to his apartment. He finds out that the man's name is Willie Lopez, and that he'll eventually return to Molly's apartment, as he couldn't find what he was looking for. Desperate, Sam then seeks out a psychic, Oda Mae Brown, who seems to be a total fraud ("Are You a Believer?"). By some miracle, she actually hears Sam. He convinces her to go talk to Molly on his behalf - by singing '10,000 Bottles of Beer on the Wall' obnoxiously. In the meantime, Molly is grieving ("With You"). She gets a visit from Oda Mae, but Molly is hesitant to believe her. Sam then had Oda Mae starts parroting things that only Sam would know. Molly comes around, and agrees to listen. Through Oda Mae, Sam tells Molly that he was set up and murdered, urging her that she needs to go to the police. Oda Mae bails as soon as she hears the stakes of the situation. Molly goes to Carl, who tells her that it's crazy, but promises to check it out. She goes to the police, while Carl goes straight to Willie's place. There, Sam discovers the truth: Carl has been embezzling money through the accounts Sam noticed the discrepancies in, and that Carl hired Willie to rob him, which led to his murder. As Molly swears to suspend all disbelief, a drunken Carl wanders the streets trying to convince himself Sam's murder was not his fault ("Suspend My Disbelief/I Had a Life").
+
+At the police station, Molly discovers Oda Mae has an extensive criminal record. Shaken and believing the psychic is a fraud, she loses hope and leaves, much to Sam's dismay ("Rain/Hold On"). At their apartment, Molly, in her anger, sits down to do some pottery and turns on the radio. Static is heard and Molly changes the station, but as she turns the dial, "Unchained Melody" suddenly plays. In shock, Molly quickly turns off the radio, but after a moment, she turns it back on …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Ghost (musical)](https://en.wikipedia.org/wiki/Ghost_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

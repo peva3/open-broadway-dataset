@@ -1,30 +1,189 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321609"
 title: "Avanti!"
 slug: "avanti-1968"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1968-01-31"
-closing_date: "1968-02-17"
-preview_date: null
-performances: 21
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1968-01-31"
+  closing: "1968-02-17"
+counts:
+  previews: null
+  performances: 21
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1968-01-31"
+      end: "1968-02-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Helen Claiborne"
+      performer: "Betsy von Furstenberg"
+      person_id: "10407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Waiter"
+      performer: "Frank Nastasi"
+      person_id: "35803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alison Ames"
+      performer: "Jennifer Hilary"
+      person_id: "54540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baldassare Pantaleone"
+      performer: "Keith Baxter"
+      person_id: "62962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Porter"
+      performer: "Loreto Caringi"
+      person_id: "68578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Wesley"
+      performer: "Rik Pierce"
+      person_id: "93405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alexander Ben Claiborne"
+      performer: "Robert Reed"
+      person_id: "94717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Claiborne"
+      performer: "Susan Sullivan"
+      person_id: "102202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alexander Ben Claiborne"
+      performer: "Vince Carroll"
+      person_id: "107377"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Nigel Patrick"
+      person_id: "84823"
+    - department: "design"
+      role: "lighting designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "costume designer"
+      name: "Winn Morton"
+      person_id: "111991"
+  producers:
+    - role: "producer (in association with)"
+      name: "Jerome Whyte"
+      person_id: "54862"
+    - role: "producer"
+      name: "Morris Jacobs"
+      person_id: "81864"
+  crew:
+    - role: "stage manager"
+      name: "Steven Meyer"
+      person_id: "101689"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Avanti!"
+  url: "https://en.wikipedia.org/wiki/Avanti%21"
+  pageid: 2952485
+  match_score: 9
+  summary: "Avanti! (Italian interjection – 'come in!'; Italian: Che cosa è successo tra mio padre e tua madre?, lit. 'What Happened Between My Father and Your Mother?') is a 1972 comedy film produced and directed by Billy Wilder, and starring Jack Lemmon and Juliet Mills. The screenplay by Wilder and I. A. L. Diamond is based on Samuel A. Taylor's play, which had a short run for the 1968 Broadway season. The film follows an American businessman attempting to recover the body of his father from Italy, only to learn his seemingly-straightlaced father died alongside his mistress.\nThe film was an international co-production between the United States and Italy, and was co-produced by Wilder and Diamond's Phalanx Productions and Lemmon's Jalem Productions. Filming took place at various locations in Campania in Southern Italy, including the island of Ischia, Sorrento, Capri, and the Amalfi Coast.\nAvanti was released in the United States by United Artists on December 17, 1972. Lemmon's performance earned him a Golden Globe Award for Best Actor in a Motion Picture – Musical or Comedy—who set a record by winning his third Golden Globe in this particular category. The film was nominated in five other …"
+  plot: "Wendell Armbruster Jr. embarks on a journey to Ischia to claim his father's body, killed in an automobile accident during an annual trip to the resort island in the Bay of Naples. For the past decade, Baltimore industrialist Wendell Armbruster Sr. has spent a month each year at the Grand Hotel Excelsior, ostensibly for the therapeutic mud baths. On his way, Wendell Jr. encounters Pamela Piggott, a traveler from London who has come to Ischia to claim the body of her mother, Catherine. Wendell learns that his father and Pamela's mother died together in the same car accident. To Wendell's surprise, he discovers that his father (\"Willie\") had been having an affair with Pamela's mother (\"Kate\") throughout those ten years despite maintaining a marriage in Baltimore.\nAlready aware of this clandestine annual meeting between their parents, Pamela suggests burying them together on Ischia, a proposal that does not resonate with Wendell. Wendell wants to take his father's remains back home for a formal memorial, unrealistically scheduled in three days' time, to be broadcast to employees, the Coast Guard, and US dignitaries (including Henry Kissinger) as befits his status. As the hotel manager, Carlo Carlucci, plans a funeral and the transport of Wendell Sr.'s remains, the duo faces constant delays due to the bureaucratic hurdles and the leisurely pace of work inherent in Italian traditions. Arrogant and impatient of the red tape, Wendell acts out rudely to Pamela, the hotel staff, and Italian administrators.\nA complicated series of events unfolds. Their plans are disrupted when the bodies mysteriously vanish from the morgue. Wendell suspects Pamela initially, but they soon discover that the Trotta family, whose vineyard suffered damage in the car accident, has stolen the remains. The Trottas demand a hefty ransom of two million lire, revealing another \"Italian tradition\"―extortion. Simultaneously, the hotel valet, Bruno, deported from America and seeking to return, attempts blackmail using compromising photos of Willie and Kate.\nInitially, the boorish Wendell is ungallant with regard to Pamela's being about 20 pounds overweight, calling her \"Fat-Ass\" within earshot. As they re-create their parents' traditional activities together during their annual flings―prodded by the hotel staff who stage events in fond tribute to the popular deceased couple―Pamela’s caring nature mollifies Wendall's arrogance and they fall in love. Bruno's blackmail photos now also include naked photos of Wendell and Pamela as they bathed together in the bay. Bruno is shot dead by Anna, a pregnant chambermaid, when she learns that he wants to avoid marrying her and instead is plotting to return to the US with money raised by blackmail.\nDespite these complications, Wendell's wife back in the States, using her connections, expedites the situation by involving State Department Agent J.J. Blodgett. Growing sympathetic to the clandestine couple's long commitment to each other, Wendell accedes to Willie and Kate's being buried together in the Carlucci family's burial vault. This leaves the problem of sending a body back to be escorted by Blodgett. Ironically fulfilling blackmailer Bruno's wish of going back to America, they place his remains in a coffin marked as Wendell Senior's. After enjoying the mud baths, Blodgett appoints Wendell Sr. to an embassy post, cynically promoting \"Equal Opportunity Employment\" of the deceased―unaware of the doubly cynical ploy resulting in the coffin holding Bruno's remains. Blodgett then sends \"Wendell Sr.'s coffin\" to the US in a diplomatic pouch, where it will not be opened and is destined for a closed-casket ceremony.\nCarlucci assures Wendell and Pamela that their suite will be reserved for them during the same time next year, continuing their parents' tradition. Pamela assures Wendell that she will have lost the excess weight, to which he replies gallantly that if she loses even one pound, their liaison is off. Concluding their stay …"
+  awards_text: "Jack Lemmon's Golden Globe win set a record, winning his third Golden Globe in the Best Actor in a Motion Picture – Musical or Comedy category. Lemmon previously won the award for Some Like It Hot (1959) and The Apartment (1960). Coincidentally, both of them also directed by Billy Wilder and co-written with I. A. L. Diamond. Lemmon, who also received others including the prestigious Cecil B. DeMille Award, is currently tied for the most wins in this category alongside Robin Williams."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Avanti!
 
 *Original play · opened 31 January 1968 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+Avanti! (Italian interjection – 'come in!'; Italian: Che cosa è successo tra mio padre e tua madre?, lit. 'What Happened Between My Father and Your Mother?') is a 1972 comedy film produced and directed by Billy Wilder, and starring Jack Lemmon and Juliet Mills. The screenplay by Wilder and I. A. L. Diamond is based on Samuel A. Taylor's play, which had a short run for the 1968 Broadway season. The film follows an American businessman attempting to recover the body of his father from Italy, only to learn his seemingly-straightlaced father died alongside his mistress.
+The film was an international co-production between the United States and Italy, and was co-produced by Wilder and Diamond's Phalanx Productions and Lemmon's Jalem Productions. Filming took place at various locations in Campania in Southern Italy, including the island of Ischia, Sorrento, Capri, and the Amalfi Coast.
+Avanti was released in the United States by United Artists on December 17, 1972. Lemmon's performance earned him a Golden Globe Award for Best Actor in a Motion Picture – Musical or Comedy—who set a record by winning his third Golden Globe in this particular category. The film was nominated in five other …
 
 ## Run
 
@@ -34,8 +193,14 @@ sources:
 | Previewed from | — |
 | Closed | 1968-02-17 |
 | Performances | 21 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,13 +208,23 @@ sources:
 | --- | --- |
 | A Porter | Loreto Caringi |
 | A Waiter | Frank Nastasi |
-| Alexander Ben Claiborne | Robert Reed, Vince Carroll |
+| Alexander Ben Claiborne | Vince Carroll |
+| Alexander Ben Claiborne | Robert Reed |
 | Alison Ames | Jennifer Hilary |
 | Baldassare Pantaleone | Keith Baxter |
-| Helen Claiborne | Betsy von Furstenberg, Susan Sullivan |
+| Helen Claiborne | Susan Sullivan |
+| Helen Claiborne | Betsy von Furstenberg |
 | John Wesley | Rik Pierce |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -78,6 +253,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Steven Meyer |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -85,17 +264,39 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | costume consultant | Geoffrey Beene |
 | playwright | Samuel Taylor |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Wendell Armbruster Jr. embarks on a journey to Ischia to claim his father's body, killed in an automobile accident during an annual trip to the resort island in the Bay of Naples. For the past decade, Baltimore industrialist Wendell Armbruster Sr. has spent a month each year at the Grand Hotel Excelsior, ostensibly for the therapeutic mud baths. On his way, Wendell Jr. encounters Pamela Piggott, a traveler from London who has come to Ischia to claim the body of her mother, Catherine. Wendell learns that his father and Pamela's mother died together in the same car accident. To Wendell's surprise, he discovers that his father ("Willie") had been having an affair with Pamela's mother ("Kate") throughout those ten years despite maintaining a marriage in Baltimore.
+Already aware of this clandestine annual meeting between their parents, Pamela suggests burying them together on Ischia, a proposal that does not resonate with Wendell. Wendell wants to take his father's remains back home for a formal memorial, unrealistically scheduled in three days' time, to be broadcast to employees, the Coast Guard, and US dignitaries (including Henry Kissinger) as befits his status. As the hotel manager, Carlo Carlucci, plans a funeral and the transport of Wendell Sr.'s remains, the duo faces constant delays due to the bureaucratic hurdles and the leisurely pace of work inherent in Italian traditions. Arrogant and impatient of the red tape, Wendell acts out rudely to Pamela, the hotel staff, and Italian administrators.
+A complicated series of events unfolds. Their plans are disrupted when the bodies mysteriously vanish from the morgue. Wendell suspects Pamela initially, but they soon discover that the Trotta family, whose vineyard suffered damage in the car accident, has stolen the remains. The Trottas demand a hefty ransom of two million lire, revealing another "Italian tradition"―extortion. Simultaneously, the hotel valet, Bruno, deported from America and seeking to return, attempts blackmail using compromising photos of Willie and Kate.
+Initially, the boorish Wendell is ungallant with regard to Pamela's being about 20 pounds overweight, calling her "Fat-Ass" within earshot. As they re-create their parents' traditional activities together during their annual flings―prodded by the hotel staff who stage events in fond tribute to the popular deceased couple―Pamela’s caring nature mollifies Wendall's arrogance and they fall in love. Bruno's blackmail photos now also include naked photos of Wendell and Pamela as they bathed together in the bay. Bruno is shot dead by Anna, a pregnant chambermaid, when she learns that he wants to avoid marrying her and instead is plotting to return to the US with money raised by blackmail.
+Despite these complications, Wendell's wife back in the States, using her connections, expedites the situation by involving State Department Agent J.J. Blodgett. Growing sympathetic to the clandestine couple's long commitment to each other, Wendell accedes to Willie and Kate's being buried together in the Carlucci family's burial vault. This leaves the problem of sending a body back to be escorted by Blodgett. Ironically fulfilling blackmailer Bruno's wish of going back to America, they place his remains in a coffin marked as Wendell Senior's. After enjoying the mud baths, Blodgett appoints Wendell Sr. to an embassy post, cynically promoting "Equal Opportunity Employment" of the deceased―unaware of the doubly cynical ploy resulting in the coffin holding Bruno's remains. Blodgett then sends "Wendell Sr.'s coffin" to the US in a diplomatic pouch, where it will not be opened and is destined for a closed-casket ceremony.
+Carlucci assures Wendell and Pamela that their suite will be reserved for them during the same time next year, continuing their parents' tradition. Pamela assures Wendell that she will have lost the excess weight, to which he replies gallantly that if she loses even one pound, their liaison is off. Concluding their stay …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Avanti!](https://en.wikipedia.org/wiki/Avanti%21) (CC BY-SA).

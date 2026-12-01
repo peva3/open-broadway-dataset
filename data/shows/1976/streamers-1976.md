@@ -1,30 +1,231 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324604"
 title: "Streamers"
 slug: "streamers-1976"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1976-04-21"
-closing_date: "1977-06-05"
-preview_date: null
-performances: 478
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Mitzi E. Newhouse Theatre"
-  city: "New York"
-  id: "5056"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1976-04-21"
+  closing: "1977-06-05"
+counts:
+  previews: null
+  performances: 478
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Mitzi E. Newhouse Theatre"
+      city: "New York"
+      start: "1976-04-21"
+      end: "1977-06-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "M.P. Officer"
+      performer: "Arlen Dean Snyder"
+      person_id: "6559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sgt. Cokes"
+      performer: "Dolph Sweet"
+      person_id: "23848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carlyle"
+      performer: "Dorian Harewood"
+      person_id: "24599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sgt. Rooney"
+      performer: "Kenneth McMillan"
+      person_id: "63403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hinson, M.P."
+      performer: "Les Roberts"
+      person_id: "66608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clark, M.P."
+      performer: "Mark Metcalf"
+      person_id: "74730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin"
+      performer: "Michael Kell"
+      person_id: "78840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "M.P."
+      performer: "Miklos Horvath"
+      person_id: "79674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy"
+      performer: "Paul Rudd"
+      person_id: "87956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richie"
+      performer: "\"ii\" Peter Evans"
+      person_id: "89131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roger"
+      performer: "Terry Alexander"
+      person_id: "103514"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "nysf director of play development"
+      name: "Gail Merrifield"
+      person_id: "37529"
+    - department: "direction"
+      role: "nysf technical director"
+      name: "Mervyn Haines Jr."
+      person_id: "78318"
+    - department: "direction"
+      role: "director"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "direction"
+      role: "nysf casting director"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
+    - department: "design"
+      role: "costume designer"
+      name: "Bill Walker"
+      person_id: "11312"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ronald Wallace"
+      person_id: "95820"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "assistant to set designer"
+      name: "William Sohmer"
+      person_id: "111519"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "producer"
+      name: "Joseph Papp"
+      person_id: "59906"
+  crew:
+    - role: "nysf production manager"
+      name: "Andrew Mihok"
+      person_id: "4766"
+    - role: "assistant stage manager"
+      name: "Miklos Horvath"
+      person_id: "79674"
+    - role: "production stage manager"
+      name: "Nina Seely"
+      person_id: "84976"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Streamers (play)"
+  url: "https://en.wikipedia.org/wiki/Streamers_%28play%29"
+  pageid: 700805
+  match_score: 8
+  summary: "Streamers is a play by David Rabe. It was included by Harold Bloom in his list of works constituting the Western Canon."
+  plot: null
+  awards_text: "Source: Playbill Vault\n\nAwards\n1976 Drama Desk Award for Outstanding Play\n1976 New York Drama Critics' Circle Award for Best American Play\nNominations\n1977 Tony Award for Best Play\n1977 Tony Award, Direction of a Play (Mike Nichols)\n1976 Drama Desk Award, Outstanding Actor in a Play (Peter Evans)\n1976 Drama Desk Award, Outstanding Director of a Play (Mike Nichols)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Streamers
 
 *Original play · opened 21 April 1976 at the Mitzi E. Newhouse Theatre, New York*
+
+## Summary
+
+Streamers is a play by David Rabe. It was included by Harold Bloom in his list of works constituting the Western Canon.
 
 ## Run
 
@@ -34,8 +235,14 @@ sources:
 | Previewed from | — |
 | Closed | 1977-06-05 |
 | Performances | 478 |
-| Theatre | Mitzi E. Newhouse Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Mitzi E. Newhouse Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +260,15 @@ sources:
 | Sgt. Cokes | Dolph Sweet |
 | Sgt. Rooney | Kenneth McMillan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -93,6 +308,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | nysf production manager | Andrew Mihok |
 | production stage manager | Nina Seely |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,17 +320,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | David Rabe |
 | production photographer | George E Joseph |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Streamers (play)](https://en.wikipedia.org/wiki/Streamers_%28play%29) (CC BY-SA).

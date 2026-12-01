@@ -1,30 +1,280 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322818"
 title: "The Shrike"
 slug: "the-shrike-1952"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1952-01-15"
-closing_date: "1952-05-31"
-preview_date: null
-performances: 161
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1952-01-15"
+  closing: "1952-05-31"
+counts:
+  previews: null
+  performances: 161
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1952-01-15"
+      end: "1952-05-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Tom Blair"
+      performer: "Arthur Jarrett"
+      person_id: "7099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Schloss"
+      performer: "Billy M Greene"
+      person_id: "11567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Downs"
+      performer: "Edward Platt"
+      person_id: "28211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Barrow"
+      performer: "Isabel Bonner"
+      person_id: "48878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Perkins"
+      performer: "James Hawthorne Bay"
+      person_id: "51630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Hansen"
+      performer: "Jeanette Dowling"
+      person_id: "53875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Major"
+      performer: "Joseph Comadore"
+      person_id: "59498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Downs"
+      performer: "José Ferrer"
+      person_id: "60417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Downs"
+      performer: "Judith Evelyn"
+      person_id: "60692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Bellman"
+      performer: "Kendall Clark"
+      person_id: "63257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Carlisle"
+      performer: "Leigh Whipper"
+      person_id: "65813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George O'Brien"
+      performer: "Martin Newman"
+      person_id: "75328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Wingate"
+      performer: "Mary Bell"
+      person_id: "75590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Gregory"
+      performer: "Philip Huston"
+      person_id: "89749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Cardell"
+      performer: "Phyllis Hill"
+      person_id: "90053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Schlesinger"
+      performer: "Somer Alberg"
+      person_id: "100508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Kramer"
+      performer: "Stephen Elliott"
+      person_id: "101254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fleming"
+      performer: "Tom Reynolds"
+      person_id: "105576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patient"
+      performer: "Vincent Donahue"
+      person_id: "107412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Ankoritis"
+      performer: "Will Kuluva"
+      person_id: "109994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Tager"
+      performer: "Will Lee"
+      person_id: "109996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grossberg"
+      performer: "William Bush"
+      person_id: "110318"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "costume designer"
+      name: "Edith Lutyens"
+      person_id: "27129"
+    - department: "design"
+      role: "scenic designer"
+      name: "Howard Bay"
+      person_id: "47356"
+  producers:
+    - role: "producer"
+      name: "José Ferrer"
+      person_id: "60417"
+    - role: "producer (in association with)"
+      name: "Milton Baron"
+      person_id: "80052"
+  crew:
+    - role: "production stage manager"
+      name: "Buford Armitage"
+      person_id: "13456"
+    - role: "stage manager"
+      name: "Herman Magidson"
+      person_id: "46818"
+    - role: "assistant stage manager"
+      name: "Peter Zeisler"
+      person_id: "89495"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Shrike (play)"
+  url: "https://en.wikipedia.org/wiki/The_Shrike_%28play%29"
+  pageid: 12486001
+  match_score: 10
+  summary: "The Shrike is a play written by American dramatist Joseph Kramm. The play won the 1952 Pulitzer Prize for Drama."
+  plot: "The play, set in the mental ward of a city hospital, revolves around a theatrical director named Jim Downs, who has been driven to the verge of insanity and suicide by his estranged wife Ann.\nTo outsiders, Ann seems to epitomize sweetness, kindness and graciousness. In reality, she is a bitter, manipulative shrew. Like the shrike, a small predatory bird that kills and impales its prey, Ann seems harmless but her coercion of Jim incapacitates his free will and traps him under her control.\nAnn married Jim in hopes that he eventually would gain wealth and stardom, and so his lack of success galls her. Her mockery and nagging led Jim to a suicide attempt when he swallowed a bottle of sleeping pills. The play opens with Jim's being admitted to the hospital, where doctors manage to save his life. Upon waking, Jim discovers that he is legally trapped in the hospital because the psychiatrists deem him a threat to himself and others and are unwilling to release him.\nAnn regularly visits Jim at the hospital, supposedly to provide comfort and love, but really to continue her hectoring and manipulation of him. She is able to charm the doctors, who usually accede to her wishes and follow her advice as to what is best for Jim.\nJim comes to realize that the only way to secure his freedom is by cooperating with Ann, who has exploited the situation to regain power over her husband. In the end, Jim is released into Ann's care, thus moving from one type of prison to another."
+  awards_text: "Kramm received the 1952 Pulitzer Prize for Drama.\nJosé Ferrer won the 1952 Tony Award, Actor in a Play and Direction."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Shrike
 
 *Original play · opened 15 January 1952 at the Cort Theatre (Broadway), New York*
+
+## Summary
+
+The Shrike is a play written by American dramatist Joseph Kramm. The play won the 1952 Pulitzer Prize for Drama.
 
 ## Run
 
@@ -34,8 +284,14 @@ sources:
 | Previewed from | — |
 | Closed | 1952-05-31 |
 | Performances | 161 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -64,7 +320,19 @@ sources:
 | Tom Blair | Arthur Jarrett |
 | William Schloss | Billy M Greene |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -91,6 +359,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Buford Armitage |
 | stage manager | Herman Magidson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,17 +373,38 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play, set in the mental ward of a city hospital, revolves around a theatrical director named Jim Downs, who has been driven to the verge of insanity and suicide by his estranged wife Ann.
+To outsiders, Ann seems to epitomize sweetness, kindness and graciousness. In reality, she is a bitter, manipulative shrew. Like the shrike, a small predatory bird that kills and impales its prey, Ann seems harmless but her coercion of Jim incapacitates his free will and traps him under her control.
+Ann married Jim in hopes that he eventually would gain wealth and stardom, and so his lack of success galls her. Her mockery and nagging led Jim to a suicide attempt when he swallowed a bottle of sleeping pills. The play opens with Jim's being admitted to the hospital, where doctors manage to save his life. Upon waking, Jim discovers that he is legally trapped in the hospital because the psychiatrists deem him a threat to himself and others and are unwilling to release him.
+Ann regularly visits Jim at the hospital, supposedly to provide comfort and love, but really to continue her hectoring and manipulation of him. She is able to charm the doctors, who usually accede to her wishes and follow her advice as to what is best for Jim.
+Jim comes to realize that the only way to secure his freedom is by cooperating with Ann, who has exploited the situation to regain power over her husband. In the end, Jim is released into Ann's care, thus moving from one type of prison to another.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Shrike (play)](https://en.wikipedia.org/wiki/The_Shrike_%28play%29) (CC BY-SA).

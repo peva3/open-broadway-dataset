@@ -1,26 +1,151 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-9965"
 title: "The Blonde in the Thunderbird"
 slug: "the-blonde-in-the-thunderbird-2005"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2005-07-17"
-closing_date: "2005-07-23"
-preview_date: null
-performances: 9
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Princess of Wales Theatre"
-  city: "Toronto"
-  id: "5506"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2005-07-17"
+  closing: "2005-07-23"
+counts:
+  previews: null
+  performances: 9
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Princess of Wales Theatre"
+        city: "Toronto"
+        start: "2005-07-17"
+        end: "2005-07-23"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Suzanne Somers"
+      person_id: "102387"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Doug Walter"
+      person_id: "25622"
+    - department: "music"
+      role: "lyricist"
+      name: "Ken Welch"
+      person_id: "63247"
+    - department: "music"
+      role: "composer"
+      name: "Ken Welch"
+      person_id: "63247"
+    - department: "music"
+      role: "composer/lyricist (original)"
+      name: "Mitzie Welch"
+      person_id: "81244"
+    - department: "direction"
+      role: "director"
+      name: "Mitzie Welch"
+      person_id: "81244"
+    - department: "design"
+      role: "hair designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "sound designer"
+      name: "Robert Ludwig"
+      person_id: "94459"
+  producers:
+    - role: "producer"
+      name: "Alan Hamel"
+      person_id: "1835"
+  crew:
+    - role: "production stage manager"
+      name: "\"i\" Robert Bennett"
+      person_id: "93760"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2005-07-10"
+  last_week: "2005-07-24"
+  weeks: 3
+  total_gross: 191165
+  total_attendance: 15122
+  total_performances: 9
+  average_ticket: 12.64
+  average_capacity_pct: 75.5
+  best_week: "2005-07-24"
+  best_week_gross: 75860
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2005-07-10"
+      gross: 44132
+      attendance: 2264
+      capacity_pct: 72.36
+      performances: 0
+    - week: "2005-07-17"
+      gross: 71173
+      attendance: 6460
+      capacity_pct: 77.42
+      performances: 1
+    - week: "2005-07-24"
+      gross: 75860
+      attendance: 6398
+      capacity_pct: 76.68
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Blonde in the Thunderbird
@@ -35,8 +160,18 @@ sources:
 | Previewed from | — |
 | Closed | 2005-07-23 |
 | Performances | 9 |
-| Theatre | Princess of Wales Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Princess of Wales Theatre | Toronto | 2005-07-17 | 2005-07-23 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -44,7 +179,11 @@ sources:
 | --- | --- |
 | Performer | Suzanne Somers |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -83,6 +222,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | "i" Robert Bennett |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,18 +238,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Overlap Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 2005-07-10 |
+| Last report | 2005-07-24 |
+| Total gross | $191,165 |
+| Paid attendance | 15,122 |
+| Reported performances | 9 |
+| Average ticket | $12.64 |
+| Average capacity | 75.5% |
+| Best week | 2005-07-24 · $75,860 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is in Toronto, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

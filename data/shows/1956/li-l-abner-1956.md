@@ -1,31 +1,539 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5574"
 title: "Li'l Abner"
 slug: "li-l-abner-1956"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1956-11-15"
-closing_date: "1958-07-12"
-preview_date: null
-performances: 693
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "National Theatre"
-  city: "Washington"
-  id: "5259"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1956-11-15"
+  closing: "1958-07-12"
+counts:
+  previews: null
+  performances: 693
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "National Theatre"
+        city: "Washington"
+        start: "1956-11-15"
+        end: "1958-07-12"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Evil Eye Fleagle"
+      performer: "Al Nesor"
+      person_id: "1646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Aldo Ventura"
+      person_id: "2372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Anthony Mordente"
+      person_id: "6218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alf Scragg"
+      performer: "Anthony Saverino"
+      person_id: "6260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Barbara Klopfer"
+      person_id: "8278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earthquake McGoon"
+      performer: "Bern Hoffman"
+      person_id: "9553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pappy Yokum"
+      performer: "Bob Barry"
+      person_id: "11927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Bonnie Evans"
+      person_id: "12411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moonbeam McSwine"
+      performer: "Carmen Alvarez"
+      person_id: "14601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hairless Joe"
+      performer: "Chad Block"
+      person_id: "15763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mammy Yokum"
+      performer: "Charlotte Rae"
+      person_id: "17365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Christy Peterson"
+      person_id: "18186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wife"
+      performer: "Deedee Wood"
+      person_id: "22781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Don Braswell"
+      person_id: "23917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daisy Mae"
+      performer: "Edith Adams"
+      person_id: "26986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crony"
+      performer: "George Reeder"
+      person_id: "39301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "George Ritner"
+      person_id: "39317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Grover Dale"
+      person_id: "42124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Hope Holiday"
+      person_id: "47240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gen. Bulmoose"
+      performer: "Howard St John"
+      person_id: "47543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crony"
+      performer: "Jack Matthew"
+      person_id: "50472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "James Hurst"
+      person_id: "51675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler"
+      performer: "James J Jeffries"
+      person_id: "51692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jan Gunnar"
+      person_id: "52390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jane House"
+      person_id: "52622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jeanette Scovotti"
+      person_id: "53901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joan Cherof"
+      person_id: "55860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pappy Yokum"
+      performer: "Joe E Marks"
+      person_id: "56309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joyce Gladmond"
+      person_id: "60513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stupefyin' Jones"
+      performer: "Julie Newmar"
+      person_id: "61224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "State Department Man"
+      performer: "Lanier Davis"
+      person_id: "64599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Lillian D'Honau"
+      person_id: "67328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Louise Pearl"
+      person_id: "69575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lucky Kargo"
+      person_id: "69988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Romeo Scragg"
+      performer: "Marc Breaux"
+      person_id: "71984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Margaret Baxter"
+      person_id: "72291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mario Lamm"
+      person_id: "73925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Maureen Hopkins"
+      person_id: "77068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Oran Osburn"
+      person_id: "86105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Pat Creighton"
+      person_id: "86781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Li'l Abner"
+      performer: "Peter Palmer"
+      person_id: "89372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Krogmeyer"
+      performer: "Ralph Linn"
+      person_id: "91110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Rebecca Vorno"
+      person_id: "91907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Reed Morgan"
+      person_id: "91953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Government Man"
+      performer: "Richard Maitland"
+      person_id: "92944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Robert Karl"
+      person_id: "94329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary"
+      performer: "Robert McClure"
+      person_id: "94517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "\"i\" Robert Mcclure"
+      person_id: "94518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Weinsko"
+      person_id: "94980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sharon Shore"
+      person_id: "99549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Rasmussen T. Finsdale"
+      performer: "Stanley Simmonds"
+      person_id: "100955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marryin' Sam"
+      performer: "Stubby Kaye"
+      person_id: "101888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Phogbound"
+      performer: "Ted Thurston"
+      person_id: "103295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Appassionata Von Climax"
+      performer: "Tina Louise"
+      person_id: "105134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Tom Panko"
+      person_id: "105550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Available Jones"
+      performer: "William Lanteau"
+      person_id: "111040"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Gene de Paul"
+      person_id: "38062"
+    - department: "music"
+      role: "lyricist"
+      name: "Johnny Mercer"
+      person_id: "58958"
+    - department: "music"
+      role: "orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "direction"
+      role: "director"
+      name: "Michael Kidd"
+      person_id: "78848"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "costume designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Stanley Simmons"
+      person_id: "100956"
+  producers:
+    - role: "producer"
+      name: "Norman Panama"
+      person_id: "85468"
+  crew:
+    - role: "assistant stage manager"
+      name: "Lanier Davis"
+      person_id: "64599"
+    - role: "stage manager"
+      name: "Lawrence Kasha"
+      person_id: "65327"
+    - role: "production stage manager"
+      name: "Terence Little"
+      person_id: "103420"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Li'l Abner (musical)"
+  url: "https://en.wikipedia.org/wiki/Li%27l_Abner_%28musical%29"
+  pageid: 389419
+  match_score: 13
+  summary: "Li'l Abner is a 1956 musical with a book by Norman Panama and Melvin Frank, music by Gene De Paul, and lyrics by Johnny Mercer. Based on the comic strip Li'l Abner by Al Capp, the show is, on the surface, a broad spoof of hillbillies, but it is also a pointed satire on other topics, ranging from American politics and incompetence in the United States federal government to propriety and gender roles.\nAfter several other writers and composers considered musicalizing the comic strip, Al Capp finally made a deal in 1955 with the eventual creators for a musical to be financed by Paramount Pictures, which wanted to follow the stage version with a film musical. The Broadway production opened on November 15, 1956, and ran for a moderately successful 693 performances. The score and Michael Kidd's choreography received critical praise, but some critics felt that the book's adaptation lost the spirit of the comic strip. Kidd and Edie Adams, as Daisy Mae, won Tony Awards, while newcomer Peter Palmer, in the title role, won a Theatre World Award. Paramount released a film version with the same title in 1959, with most of the Broadway cast reprising their roles."
+  plot: "\"It's a Typical Day\" as the citizens of Dogpatch, U.S.A. go about their daily activities. As usual, sweet, curvaceous Daisy Mae Scragg is pursuing Li'l Abner Yokum who, despite being a strapping, handsome young man, isn't interested in girls or employment. Abner's domineering, diminutive Mammy sends Daisy Mae to tell Abner to come to the Cornpone Meetin' in the town square. At the fishing hole with his friends, Abner lazily reflects that if he could be anyone in the world, he'd rather be himself (\"If I had my Druthers\"). Daisy Mae tells the young men about the meeting, and they rush into town. Daisy is frustrated because Abner has failed to take any romantic interest in her (\"If I Had My Druthers\" (reprise)).\nThe townspeople assemble for the Cornpone Meetin', where parson Marryin' Sam leads a celebration of Dogpatch's founder, \"Jubilation T. Cornpone\", a bumbling Confederate general whose leadership was more beneficial to the North than to the South. Senator Fogbound, Dogpatch's U.S. congressman, tells the citizens that Congress has declared Dogpatch the most unnecessary town in the U.S., and so it must be evacuated to be used as a nuclear bomb test site to be overseen by Dr. Finsdale, a government scientist. Everyone is thrilled that Dogpatch has been picked out of the entire U.S. (\"Rag Offen the Bush\").\nBut Earthquake McGoon reminds them that if they leave Dogpatch, the annual Sadie Hawkins Day race won't take place: in Dogpatch, the only way anyone can be married is if a young woman catches a boy on Sadie Hawkins Day. Daisy Mae's sleazy unscrupulous relative, Romeo Scragg, gives Earthquake permission to marry Daisy Mae (in exchange for a $1 bribe). The townspeople decide to save Dogpatch and Sadie Hawkins Day by proving there is something necessary in the town. Daisy Mae asks Abner if he will let her catch him on Sadie Hawkins Day and tries to persuade him that he deserves to marry a girl like her, and Abner agrees that she should marry a boy like him (\"Namely You\"). The townspeople lament that their beloved home has been declared an \"Unnecessary Town\" as Dr. Finsdale declares all of their attempts to prove their worth were in vain.\n\nIt turns out that Mammy Yokum's Yokumberry Tonic, which she makes from the one-of-a-kind Yokumberry tree growing outside her home, is what has made Abner so strong and handsome.\nWhen a short, pudgy government scientist is given a spoonful, he turns into a tall, muscular man. Abner also agrees to go to Washington, accompanied by Marryin' Sam, to allow Dr. Finsdale and the government to test the tonic on the scrawny men of Dogpatch. There, greedy, tyrannical General Bullmoose wants to buy the formula for Yokumberry Tonic, and he is angry that Li'l Abner intends to turn the formula over to the government for free (\"What's Good for General Bullmoose\"). He hatches a dastardly scheme in which his girlfriend, femme fatale Appassionata Von Climax, will catch Abner on Sadie Hawkins Day. Once they're married, Bullmoose will kill Abner, and the formula will belong to his widow, Appassionata.\nAbner and Marryin' Sam return to Dogpatch with the happy news that \"The Country's In the Very Best of Hands\". On Sadie Hawkins Day, General Bullmoose and Appassionata arrive in Dogpatch. They hire Evil Eye Fleagle to help Appassionata catch Abner. The race begins, and the young women of Dogpatch pursue the young men (\"Sadie Hawkins Day\" ballet). Though Daisy Mae, with the help of Stupefyin' Jones (any man who looks at her freezes), almost succeeds in catching Abner, Evil Eye Fleagle uses his evil eye to freeze everyone in the race, and Appassionata calmly walks up to Abner and claims him as hers.\n\nIn Washington, Dr. Finsdale and the scientists testing Yokumberry Tonic dream of a time when life will be totally controlled by science (\"Oh Happy Day\"). In Dogpatch, Daisy Mae concludes that the reason she couldn't win Abner is that she, at age seventeen, is too old and no longer beautiful, and Marryin' Sam joins her …"
+  awards_text: "1957 Tony Awards\nTony Award for Best Featured Actress in a Musical - Edith Adams (winner)\nTony Award for Best Costume Design - Costume Design by Alvin Colt (nominee)\nTony Award for Best Choreography - Michael Kidd (winner)\nTheatre World Awards\n1957 Theatre World Award - Peter Palmer (winner)\n1958 Theatre World Award - Wynne Miller (winner)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Li'l Abner
 
 *Original musical · opened 15 November 1956 at the National Theatre, Washington*
+
+## Summary
+
+Li'l Abner is a 1956 musical with a book by Norman Panama and Melvin Frank, music by Gene De Paul, and lyrics by Johnny Mercer. Based on the comic strip Li'l Abner by Al Capp, the show is, on the surface, a broad spoof of hillbillies, but it is also a pointed satire on other topics, ranging from American politics and incompetence in the United States federal government to propriety and gender roles.
+After several other writers and composers considered musicalizing the comic strip, Al Capp finally made a deal in 1955 with the eventual creators for a musical to be financed by Paramount Pictures, which wanted to follow the stage version with a film musical. The Broadway production opened on November 15, 1956, and ran for a moderately successful 693 performances. The score and Michael Kidd's choreography received critical praise, but some critics felt that the book's adaptation lost the spirit of the comic strip. Kidd and Edie Adams, as Daisy Mae, won Tony Awards, while newcomer Peter Palmer, in the title role, won a Theatre World Award. Paramount released a film version with the same title in 1959, with most of the Broadway cast reprising their roles.
 
 ## Run
 
@@ -35,8 +543,18 @@ sources:
 | Previewed from | — |
 | Closed | 1958-07-12 |
 | Performances | 693 |
-| Theatre | National Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| National Theatre | Washington | 1956-11-15 | 1958-07-12 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -46,13 +564,29 @@ sources:
 | Appassionata Von Climax | Tina Louise |
 | Available Jones | William Lanteau |
 | Butler | James J Jeffries |
-| Crony | George Reeder, Jack Matthew |
+| Crony | George Reeder |
+| Crony | Jack Matthew |
 | Daisy Mae | Edith Adams |
-| Dancer | Anthony Mordente, Barbara Klopfer, Bonnie Evans, Christy Peterson, Grover Dale, Lillian D'Honau, Maureen Hopkins, Rebecca Vorno, Robert Karl, Sharon Shore, Tom Panko |
+| Dancer | Tom Panko |
+| Dancer | Bonnie Evans |
+| Dancer | Christy Peterson |
+| Dancer | Grover Dale |
+| Dancer | Anthony Mordente |
+| Dancer | Lillian D'Honau |
+| Dancer | Maureen Hopkins |
+| Dancer | Barbara Klopfer |
+| Dancer | Rebecca Vorno |
+| Dancer | Robert Karl |
+| Dancer | Sharon Shore |
 | Dr. Krogmeyer | Ralph Linn |
 | Dr. Rasmussen T. Finsdale | Stanley Simmonds |
 | Earthquake McGoon | Bern Hoffman |
-| Ensemble | Aldo Ventura, Jan Gunnar, Lucky Kargo, Mario Lamm, Reed Morgan, Robert Weinsko |
+| Ensemble | Aldo Ventura |
+| Ensemble | Jan Gunnar |
+| Ensemble | Lucky Kargo |
+| Ensemble | Mario Lamm |
+| Ensemble | Reed Morgan |
+| Ensemble | Robert Weinsko |
 | Evil Eye Fleagle | Al Nesor |
 | Gen. Bulmoose | Howard St John |
 | Government Man | Richard Maitland |
@@ -61,16 +595,33 @@ sources:
 | Mammy Yokum | Charlotte Rae |
 | Marryin' Sam | Stubby Kaye |
 | Moonbeam McSwine | Carmen Alvarez |
-| Pappy Yokum | Bob Barry, Joe E Marks |
+| Pappy Yokum | Bob Barry |
+| Pappy Yokum | Joe E Marks |
 | Romeo Scragg | Marc Breaux |
 | Secretary | Robert McClure |
 | Senator Phogbound | Ted Thurston |
-| Singer | "i" Robert Mcclure, Don Braswell, George Ritner, Hope Holiday, James Hurst, Jane House, Jeanette Scovotti, Joan Cherof, Joyce Gladmond, Louise Pearl, Margaret Baxter, Oran Osburn, Pat Creighton |
+| Singer | Don Braswell |
+| Singer | George Ritner |
+| Singer | Hope Holiday |
+| Singer | James Hurst |
+| Singer | Jane House |
+| Singer | Jeanette Scovotti |
+| Singer | Joan Cherof |
+| Singer | Joyce Gladmond |
+| Singer | Louise Pearl |
+| Singer | Margaret Baxter |
+| Singer | Oran Osburn |
+| Singer | Pat Creighton |
+| Singer | "i" Robert Mcclure |
 | State Department Man | Lanier Davis |
 | Stupefyin' Jones | Julie Newmar |
 | Wife | Deedee Wood |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -113,6 +664,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Terence Little |
 | stage manager | Lawrence Kasha |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -129,18 +684,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on characters) | Al Capp |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+"It's a Typical Day" as the citizens of Dogpatch, U.S.A. go about their daily activities. As usual, sweet, curvaceous Daisy Mae Scragg is pursuing Li'l Abner Yokum who, despite being a strapping, handsome young man, isn't interested in girls or employment. Abner's domineering, diminutive Mammy sends Daisy Mae to tell Abner to come to the Cornpone Meetin' in the town square. At the fishing hole with his friends, Abner lazily reflects that if he could be anyone in the world, he'd rather be himself ("If I had my Druthers"). Daisy Mae tells the young men about the meeting, and they rush into town. Daisy is frustrated because Abner has failed to take any romantic interest in her ("If I Had My Druthers" (reprise)).
+The townspeople assemble for the Cornpone Meetin', where parson Marryin' Sam leads a celebration of Dogpatch's founder, "Jubilation T. Cornpone", a bumbling Confederate general whose leadership was more beneficial to the North than to the South. Senator Fogbound, Dogpatch's U.S. congressman, tells the citizens that Congress has declared Dogpatch the most unnecessary town in the U.S., and so it must be evacuated to be used as a nuclear bomb test site to be overseen by Dr. Finsdale, a government scientist. Everyone is thrilled that Dogpatch has been picked out of the entire U.S. ("Rag Offen the Bush").
+But Earthquake McGoon reminds them that if they leave Dogpatch, the annual Sadie Hawkins Day race won't take place: in Dogpatch, the only way anyone can be married is if a young woman catches a boy on Sadie Hawkins Day. Daisy Mae's sleazy unscrupulous relative, Romeo Scragg, gives Earthquake permission to marry Daisy Mae (in exchange for a $1 bribe). The townspeople decide to save Dogpatch and Sadie Hawkins Day by proving there is something necessary in the town. Daisy Mae asks Abner if he will let her catch him on Sadie Hawkins Day and tries to persuade him that he deserves to marry a girl like her, and Abner agrees that she should marry a boy like him ("Namely You"). The townspeople lament that their beloved home has been declared an "Unnecessary Town" as Dr. Finsdale declares all of their attempts to prove their worth were in vain.
+
+It turns out that Mammy Yokum's Yokumberry Tonic, which she makes from the one-of-a-kind Yokumberry tree growing outside her home, is what has made Abner so strong and handsome.
+When a short, pudgy government scientist is given a spoonful, he turns into a tall, muscular man. Abner also agrees to go to Washington, accompanied by Marryin' Sam, to allow Dr. Finsdale and the government to test the tonic on the scrawny men of Dogpatch. There, greedy, tyrannical General Bullmoose wants to buy the formula for Yokumberry Tonic, and he is angry that Li'l Abner intends to turn the formula over to the government for free ("What's Good for General Bullmoose"). He hatches a dastardly scheme in which his girlfriend, femme fatale Appassionata Von Climax, will catch Abner on Sadie Hawkins Day. Once they're married, Bullmoose will kill Abner, and the formula will belong to his widow, Appassionata.
+Abner and Marryin' Sam return to Dogpatch with the happy news that "The Country's In the Very Best of Hands". On Sadie Hawkins Day, General Bullmoose and Appassionata arrive in Dogpatch. They hire Evil Eye Fleagle to help Appassionata catch Abner. The race begins, and the young women of Dogpatch pursue the young men ("Sadie Hawkins Day" ballet). Though Daisy Mae, with the help of Stupefyin' Jones (any man who looks at her freezes), almost succeeds in catching Abner, Evil Eye Fleagle uses his evil eye to freeze everyone in the race, and Appassionata calmly walks up to Abner and claims him as hers.
+
+In Washington, Dr. Finsdale and the scientists testing Yokumberry Tonic dream of a time when life will be totally controlled by science ("Oh Happy Day"). In Dogpatch, Daisy Mae concludes that the reason she couldn't win Abner is that she, at age seventeen, is too old and no longer beautiful, and Marryin' Sam joins her …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is in Washington, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Li'l Abner (musical)](https://en.wikipedia.org/wiki/Li%27l_Abner_%28musical%29) (CC BY-SA).

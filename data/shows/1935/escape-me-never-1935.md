@@ -1,30 +1,251 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316927"
 title: "Escape Me Never"
 slug: "escape-me-never-1935"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1935-01-21"
-closing_date: null
-preview_date: null
-performances: 96
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1935-01-21"
+  closing: null
+counts:
+  previews: null
+  performances: 96
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1935-01-21"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "3rd Man"
+      performer: "AJ Felix"
+      person_id: "413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Brown"
+      performer: "Ann Stephenson"
+      person_id: "5430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman Tourist"
+      performer: "Betty Lynne"
+      person_id: "10714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler"
+      performer: "Bruno Barnabe"
+      person_id: "13272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Tourist"
+      performer: "Cyril Horrocks"
+      person_id: "20264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gemma Jones"
+      performer: "Elisabeth Bergner"
+      person_id: "29392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fenella McClean"
+      performer: "Eve Turner"
+      person_id: "32787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caryl Sanger"
+      performer: "Griffith Jones"
+      person_id: "42120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sebastian Sanger"
+      performer: "Hugh Sinclair"
+      person_id: "47733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Jane Vaughan"
+      person_id: "52789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilson"
+      performer: "John Boxer"
+      person_id: "56944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady McClean"
+      performer: "Katie Johnson"
+      person_id: "62762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Ivor McClean"
+      performer: "Leon Quartermaine"
+      person_id: "66259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dresser"
+      performer: "Muriel Johnston"
+      person_id: "82949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Petrova"
+      performer: "Nina Bucknall"
+      person_id: "84903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Man"
+      performer: "Peter Bull"
+      person_id: "89050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messenger"
+      performer: "Susan Brown"
+      person_id: "102043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herr Heinrich"
+      performer: "William F Schoeller"
+      person_id: "110590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messenger"
+      performer: "William Mills"
+      person_id: "111187"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "scenic designer"
+      name: "Theodore Komisarjevsky"
+      person_id: "104156"
+  producers:
+    - role: "producer (in association with)"
+      name: "Charles B Cochran"
+      person_id: "15924"
+    - role: "producer"
+      name: "Guild"
+      person_id: "103933"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Escape Me Never (play)"
+  url: "https://en.wikipedia.org/wiki/Escape_Me_Never_%28play%29"
+  pageid: 177829
+  match_score: 13
+  summary: "Escape Me Never is a 1934 play written by Margaret Kennedy based upon her 1930 novel The Fool of the Family.\nSet in pre World War I Europe, it tells the story of two brothers (Caryl and Sebastian Durbok) who are composers, share a flat, and are both in love with two women—an heiress and a young innocent.\nThe original West End run of the play at the Apollo Theatre starred Elisabeth Bergner for whom the play was written. Bergner, in her Broadway debut, starred also in the play's 1935 production at the Shubert Theatre."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Escape Me Never
 
 *Original play · opened 21 January 1935 at the Shubert Theatre (Broadway), New York*
+
+## Summary
+
+Escape Me Never is a 1934 play written by Margaret Kennedy based upon her 1930 novel The Fool of the Family.
+Set in pre World War I Europe, it tells the story of two brothers (Caryl and Sebastian Durbok) who are composers, share a flat, and are both in love with two women—an heiress and a young innocent.
+The original West End run of the play at the Apollo Theatre starred Elisabeth Bergner for whom the play was written. Bergner, in her Broadway debut, starred also in the play's 1935 production at the Shubert Theatre.
 
 ## Run
 
@@ -34,8 +255,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 96 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +279,8 @@ sources:
 | Girl | Jane Vaughan |
 | Herr Heinrich | William F Schoeller |
 | Lady McClean | Katie Johnson |
-| Messenger | Susan Brown, William Mills |
+| Messenger | Susan Brown |
+| Messenger | William Mills |
 | Mrs. Brown | Ann Stephenson |
 | Petrova | Nina Bucknall |
 | Sebastian Sanger | Hugh Sinclair |
@@ -60,7 +288,19 @@ sources:
 | Wilson | John Boxer |
 | Woman Tourist | Betty Lynne |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -75,25 +315,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Guild |
 | producer (in association with) | Charles B Cochran |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Margaret Kennedy |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Escape Me Never (play)](https://en.wikipedia.org/wiki/Escape_Me_Never_%28play%29) (CC BY-SA).

@@ -1,25 +1,155 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6010"
 title: "Michael Feinstein in Concert: Piano and Voice"
 slug: "michael-feinstein-in-concert-piano-and-voice-1990"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1990-10-02"
-closing_date: "1990-10-28"
-preview_date: null
-performances: 30
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1990-10-02"
+  closing: "1990-10-28"
+counts:
+  previews: null
+  performances: 30
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1990-10-02"
+      end: "1990-10-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Michael Feinstein"
+      person_id: "78656"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Ian Finkel"
+      person_id: "47913"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Christopher Chadman"
+      person_id: "18039"
+    - department: "design"
+      role: "sound designer"
+      name: "Daryl Bornstein"
+      person_id: "21359"
+    - department: "design"
+      role: "lighting designer"
+      name: "David Agress"
+      person_id: "21480"
+  producers:
+    - role: "producer"
+      name: "Ron Delsener"
+      person_id: "95614"
+  crew:
+    - role: "production stage manager"
+      name: "Peter Glazer"
+      person_id: "89171"
+    - role: "production manager"
+      name: "Sam Ellis"
+      person_id: "98076"
+  orchestra:
+    - instrument: "guitar"
+      performer: "Bruce Uchitel"
+      person_id: "13255"
+      chair: null
+    - instrument: "bass"
+      performer: "David Finck"
+      person_id: "21731"
+      chair: null
+    - instrument: "drums"
+      performer: "Martin Fischer"
+      person_id: "75250"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1990-10-07"
+  last_week: "1990-10-28"
+  weeks: 4
+  total_gross: 599078
+  total_attendance: 19023
+  total_performances: 30
+  average_ticket: 31.49
+  average_capacity_pct: 80.1
+  best_week: "1990-10-21"
+  best_week_gross: 179523
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1990-10-07"
+      gross: 126946
+      attendance: 4209
+      capacity_pct: 66.35
+      performances: 8
+    - week: "1990-10-14"
+      gross: 126353
+      attendance: 3981
+      capacity_pct: 71.72
+      performances: 7
+    - week: "1990-10-21"
+      gross: 179523
+      attendance: 5674
+      capacity_pct: 89.44
+      performances: 8
+    - week: "1990-10-28"
+      gross: 166256
+      attendance: 5159
+      capacity_pct: 92.94
+      performances: 7
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Michael Feinstein in Concert: Piano and Voice
@@ -34,8 +164,14 @@ sources:
 | Previewed from | — |
 | Closed | 1990-10-28 |
 | Performances | 30 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +179,11 @@ sources:
 | --- | --- |
 | Performer | Michael Feinstein |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -94,16 +234,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 4 |
+| First report | 1990-10-07 |
+| Last report | 1990-10-28 |
+| Total gross | $599,078 |
+| Paid attendance | 19,023 |
+| Reported performances | 30 |
+| Average ticket | $31.49 |
+| Average capacity | 80.1% |
+| Best week | 1990-10-21 · $179,523 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

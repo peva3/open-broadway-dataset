@@ -1,30 +1,244 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322676"
 title: "The Late George Apley"
 slug: "the-late-george-apley-1944"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1944-11-21"
-closing_date: "1945-11-17"
-preview_date: null
-performances: 384
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1944-11-21"
+  closing: "1945-11-17"
+counts:
+  previews: null
+  performances: 384
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1944-11-21"
+      end: "1945-11-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Wilson"
+      performer: "Byron Russell"
+      person_id: "13654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane Willing"
+      performer: "Catherine Proctor"
+      person_id: "15444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Apley"
+      performer: "David McKay"
+      person_id: "22052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julian H. Dole"
+      performer: "Howard St John"
+      person_id: "47543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lydia Leyton"
+      performer: "Ivy Troutman"
+      person_id: "49196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catherine Apley"
+      performer: "Janet Beecher"
+      person_id: "52832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eleanor Apley"
+      performer: "Joan Chandler"
+      person_id: "55858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howard Boulder"
+      performer: "John Conway"
+      person_id: "57162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Apley"
+      performer: "Leo G Carroll"
+      person_id: "66074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emily Southworth"
+      performer: "Mabel Acker"
+      person_id: "70909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amelia Newcombe"
+      performer: "Margaret Dale"
+      person_id: "72361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agnes Willing"
+      performer: "Margaret Phillips"
+      person_id: "72612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret"
+      performer: "Priestly Morrison"
+      person_id: "82805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roger Newcombe"
+      performer: "Percy Waram"
+      person_id: "88897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horatio Willing"
+      performer: "Reynolds Evans"
+      person_id: "92347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry"
+      performer: "Sayre Crawley"
+      person_id: "98901"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "design"
+      role: "hair designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "lighting designer"
+      name: "Albert Alloy"
+      person_id: "1997"
+    - department: "design"
+      role: "wig designer"
+      name: "Alfred Barris"
+      person_id: "2867"
+    - department: "design"
+      role: "costume designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+  producers:
+    - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+  crew:
+    - role: "stage manager"
+      name: "Barbara Adams"
+      person_id: "8104"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Late George Apley"
+  url: "https://en.wikipedia.org/wiki/The_Late_George_Apley"
+  pageid: 9819325
+  match_score: 7
+  summary: "The Late George Apley is a 1937 novel by John Phillips Marquand. It is a satire of Boston's upper class in the late 19th and early 20th centuries. The title character is a Harvard University-educated WASP living on Beacon Hill in downtown Boston. The book is an epistolary novel, made up mostly of letters to and from the title character. It is subtitled \"A Novel in the Form of a Memoir\", because the letters and other personal documents are quoted by another character, Apley's biographer.\nThe book was acclaimed as the first \"serious\" work by Marquand, who had previously been known for his Mr. Moto spy novels and other popular fiction. It was a bestseller and won the Pulitzer Prize for the Novel in 1938. An article in The New Yorker decades later called the book the \"best-wrought fictional monument to the nation's Protestant elite that we know of.\"\nThe narrative begins in the early 1930s. Wealthy Bostonian John Apley engages a somewhat pompous literary man to produce a truthful book about his recently deceased father, George. This writer, named Willing, specializes in flowery, sanitized tributes to local luminaries, and he is disturbed by the young man's request for frankness, …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Late George Apley
 
 *Original play · opened 21 November 1944 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+The Late George Apley is a 1937 novel by John Phillips Marquand. It is a satire of Boston's upper class in the late 19th and early 20th centuries. The title character is a Harvard University-educated WASP living on Beacon Hill in downtown Boston. The book is an epistolary novel, made up mostly of letters to and from the title character. It is subtitled "A Novel in the Form of a Memoir", because the letters and other personal documents are quoted by another character, Apley's biographer.
+The book was acclaimed as the first "serious" work by Marquand, who had previously been known for his Mr. Moto spy novels and other popular fiction. It was a bestseller and won the Pulitzer Prize for the Novel in 1938. An article in The New Yorker decades later called the book the "best-wrought fictional monument to the nation's Protestant elite that we know of."
+The narrative begins in the early 1930s. Wealthy Bostonian John Apley engages a somewhat pompous literary man to produce a truthful book about his recently deceased father, George. This writer, named Willing, specializes in flowery, sanitized tributes to local luminaries, and he is disturbed by the young man's request for frankness, …
 
 ## Run
 
@@ -34,8 +248,14 @@ sources:
 | Previewed from | — |
 | Closed | 1945-11-17 |
 | Performances | 384 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -58,7 +278,15 @@ sources:
 | Roger Newcombe | Percy Waram |
 | Wilson | Byron Russell |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -91,23 +319,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Barbara Adams |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | John P Marquand |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Late George Apley](https://en.wikipedia.org/wiki/The_Late_George_Apley) (CC BY-SA).

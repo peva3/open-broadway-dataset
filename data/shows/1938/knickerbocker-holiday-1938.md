@@ -1,30 +1,372 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5481"
 title: "Knickerbocker Holiday"
 slug: "knickerbocker-holiday-1938"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1938-10-19"
-closing_date: "1939-03-11"
-preview_date: null
-performances: 168
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1938-10-19"
+  closing: "1939-03-11"
+counts:
+  previews: null
+  performances: 168
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1938-10-19"
+      end: "1939-03-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble/Other Roles"
+      performer: "Albert Allen"
+      person_id: "1996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Bruce Hamilton"
+      person_id: "13180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New Amsterdam"
+      performer: "Carol Dies"
+      person_id: "14707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Charles Arnt"
+      person_id: "15905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tenpin"
+      performer: "Clarence Nordstrom"
+      person_id: "18641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Poffenburgh"
+      performer: "Donald Black"
+      person_id: "24176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Dow Fonda"
+      person_id: "25781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Edit Angold"
+      person_id: "26984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mistress Schermerhorn"
+      performer: "Edith Angold"
+      person_id: "26991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New Amsterdam"
+      performer: "Erika Zaranova"
+      person_id: "31364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Francis Pierlot"
+      person_id: "35063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vanderbilt"
+      performer: "George Watts"
+      person_id: "39590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Harry Meehan"
+      person_id: "44236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Helen Carroll"
+      person_id: "45057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schermerhorn"
+      performer: "Howard Freeman"
+      person_id: "47408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Van Rensselaer"
+      performer: "James Phillips"
+      person_id: "52028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Jane Brotherton"
+      person_id: "52491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tina Tienhoven"
+      performer: "Jeanne Madden"
+      person_id: "54005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "DeVries"
+      performer: "John E Young"
+      person_id: "57359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Margaret MacLaren"
+      person_id: "72540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New Amsterdam"
+      performer: "Margaret Stewart"
+      person_id: "72673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tienhoven"
+      performer: "Mark Smith"
+      person_id: "74807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Matthias Ammann"
+      person_id: "76799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Washington Irving"
+      performer: "Ray Middleton"
+      person_id: "91582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Van Cortlandt, Jr."
+      performer: "Richard Cowdery"
+      person_id: "92625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brom Broeck"
+      performer: "Richard Kollmar"
+      person_id: "92886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New Amsterdam"
+      performer: "Robert Arnold"
+      person_id: "93703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New Amsterdam"
+      performer: "Robert Rounseville"
+      person_id: "94758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Rufus Smith"
+      person_id: "96853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Ruth Mamel"
+      person_id: "97289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pieter Stuyvesant"
+      performer: "Walter Huston"
+      person_id: "109124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Warde Peters"
+      person_id: "109450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "William Marel"
+      person_id: "111123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New Amsterdam"
+      performer: "William Wahlert"
+      person_id: "111662"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "music arranger"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "musical director"
+      name: "Maurice de+Abravanel"
+      person_id: "77256"
+    - department: "music"
+      role: "lyricist"
+      name: "Maxwell Anderson"
+      person_id: "77521"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Joshua Logan"
+      person_id: "60363"
+  producers:
+    - role: "producer"
+      name: "Playwrights' Company"
+      person_id: "90254"
+  crew:
+    - role: "stage manager"
+      name: "Alan Anderson"
+      person_id: "1747"
+    - role: "assistant stage manager"
+      name: "Amy Jane London"
+      person_id: "4380"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Knickerbocker Holiday"
+  url: "https://en.wikipedia.org/wiki/Knickerbocker_Holiday"
+  pageid: 1453152
+  match_score: 6
+  summary: "Knickerbocker Holiday is a 1938 musical written by Kurt Weill (music) and Maxwell Anderson (book and lyrics), based loosely on Washington Irving's Knickerbocker's History of New York about life in 17th-century New Netherland (old New York). The musical numbers include \"September Song\", now considered a pop standard.\n\nThe musical is set in 1647 Manhattan, at the time of the arrival of Peter Stuyvesant, the new Director-General of New Netherland. The local politician Tienhoven is selling brandy and firearms to the Indians, and his prospective son-in-law Brom Broeck is aware of his political corruption. Tienhoven arranges for Broeck to be executed by hanging, but Stuyvesant pardons the young man. Broeck and his new patron are both planning to marry the same woman."
+  plot: "The action is narrated by 19th-century author Washington Irving, who announces his intent to write a history of the original Dutch settlement of New Amsterdam. The story opens in Manhattan in 1647, where the colony awaits the arrival of its new Governor from Holland, Peter Stuyvesant. Irving selects the young Brom Broeck as his hero. Broeck is a brave but impulsive fellow who becomes enraged if anyone tries to give him orders. The narrator and his character reflect that this independent streak is characteristic of American citizens.\nBrom is in love with Tina Tienhoven, whose father heads the corrupt town council. Brom knows that Tienhoven is selling brandy and firearms to the Indians—a criminal offense. Tienhoven, with the support of his cronies, arranges to have Brom convicted and hanged. Brom survives by putting the noose around his waist instead of his neck just as Stuyvesant arrives on the scene. Impressed by the young man's ingenuity, the Governor pardons him.\nStuyvesant plans to marry Tina and to declare war as his first official act of governance. After many mishaps and recriminations, all ends happily when the narrator reminds Stuyvesant that history will not remember him kindly if he persists in his dictatorial actions. Brom and Tina are free to marry, and the musical ends as Stuyvesant reflects that perhaps he will make a good American, given his own independence and resistance to authority."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Knickerbocker Holiday
 
 *Original musical · opened 19 October 1938 at the Ethel Barrymore Theatre, New York*
+
+## Summary
+
+Knickerbocker Holiday is a 1938 musical written by Kurt Weill (music) and Maxwell Anderson (book and lyrics), based loosely on Washington Irving's Knickerbocker's History of New York about life in 17th-century New Netherland (old New York). The musical numbers include "September Song", now considered a pop standard.
+
+The musical is set in 1647 Manhattan, at the time of the arrival of Peter Stuyvesant, the new Director-General of New Netherland. The local politician Tienhoven is selling brandy and firearms to the Indians, and his prospective son-in-law Brom Broeck is aware of his political corruption. Tienhoven arranges for Broeck to be executed by hanging, but Stuyvesant pardons the young man. Broeck and his new patron are both planning to marry the same woman.
 
 ## Run
 
@@ -34,22 +376,46 @@ sources:
 | Previewed from | — |
 | Closed | 1939-03-11 |
 | Performances | 168 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Brom Broeck | Richard Kollmar |
-| Citizen of New Amsterdam | Carol Dies, Erika Zaranova, Margaret Stewart, Robert Arnold, Robert Rounseville, William Wahlert |
+| Citizen of New Amsterdam | William Wahlert |
+| Citizen of New Amsterdam | Carol Dies |
+| Citizen of New Amsterdam | Erika Zaranova |
+| Citizen of New Amsterdam | Margaret Stewart |
+| Citizen of New Amsterdam | Robert Arnold |
+| Citizen of New Amsterdam | Robert Rounseville |
 | DeVries | John E Young |
-| Ensemble/Other Roles | Albert Allen, Bruce Hamilton, Charles Arnt, Edit Angold, Francis Pierlot, Harry Meehan, Helen Carroll, Jane Brotherton, Margaret MacLaren, Rufus Smith, Ruth Mamel, Warde Peters, William Marel |
+| Ensemble/Other Roles | Warde Peters |
+| Ensemble/Other Roles | William Marel |
+| Ensemble/Other Roles | Bruce Hamilton |
+| Ensemble/Other Roles | Charles Arnt |
+| Ensemble/Other Roles | Albert Allen |
+| Ensemble/Other Roles | Edit Angold |
+| Ensemble/Other Roles | Francis Pierlot |
+| Ensemble/Other Roles | Harry Meehan |
+| Ensemble/Other Roles | Helen Carroll |
+| Ensemble/Other Roles | Jane Brotherton |
+| Ensemble/Other Roles | Margaret MacLaren |
+| Ensemble/Other Roles | Rufus Smith |
+| Ensemble/Other Roles | Ruth Mamel |
 | General Poffenburgh | Donald Black |
 | Mistress Schermerhorn | Edith Angold |
 | Pieter Stuyvesant | Walter Huston |
 | Schermerhorn | Howard Freeman |
-| Soldier | Dow Fonda, Matthias Ammann |
+| Soldier | Dow Fonda |
+| Soldier | Matthias Ammann |
 | Tenpin | Clarence Nordstrom |
 | Tienhoven | Mark Smith |
 | Tina Tienhoven | Jeanne Madden |
@@ -58,7 +424,11 @@ sources:
 | Vanderbilt | George Watts |
 | Washington Irving | Ray Middleton |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -74,6 +444,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | Role | Person |
 | --- | --- |
 | director (staging) | Joshua Logan |
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -91,17 +465,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Amy Jane London |
 | stage manager | Alan Anderson |
 
-## Data gaps
+## Orchestra
 
-- No preview date recorded.
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The action is narrated by 19th-century author Washington Irving, who announces his intent to write a history of the original Dutch settlement of New Amsterdam. The story opens in Manhattan in 1647, where the colony awaits the arrival of its new Governor from Holland, Peter Stuyvesant. Irving selects the young Brom Broeck as his hero. Broeck is a brave but impulsive fellow who becomes enraged if anyone tries to give him orders. The narrator and his character reflect that this independent streak is characteristic of American citizens.
+Brom is in love with Tina Tienhoven, whose father heads the corrupt town council. Brom knows that Tienhoven is selling brandy and firearms to the Indians—a criminal offense. Tienhoven, with the support of his cronies, arranges to have Brom convicted and hanged. Brom survives by putting the noose around his waist instead of his neck just as Stuyvesant arrives on the scene. Impressed by the young man's ingenuity, the Governor pardons him.
+Stuyvesant plans to marry Tina and to declare war as his first official act of governance. After many mishaps and recriminations, all ends happily when the narrator reminds Stuyvesant that history will not remember him kindly if he persists in his dictatorial actions. Brom and Tina are free to marry, and the musical ends as Stuyvesant reflects that perhaps he will make a good American, given his own independence and resistance to authority.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Knickerbocker Holiday](https://en.wikipedia.org/wiki/Knickerbocker_Holiday) (CC BY-SA).

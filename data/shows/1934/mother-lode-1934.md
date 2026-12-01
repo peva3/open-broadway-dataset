@@ -1,25 +1,433 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314106"
 title: "Mother Lode"
 slug: "mother-lode-1934"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1934-12-22"
-closing_date: null
-preview_date: null
-performances: 9
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1934-12-22"
+  closing: null
+counts:
+  previews: null
+  performances: 9
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1934-12-22"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Al Guin"
+      person_id: "1592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alice Dowd"
+      person_id: "3230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sing"
+      performer: "Arvid Paulson"
+      person_id: "7442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Barbara Brown"
+      person_id: "8154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Woman"
+      performer: "Barbara O'Neil"
+      person_id: "8345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Kate Hawkins"
+      performer: "Beulah Bondi"
+      person_id: "10890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Speed Jake"
+      performer: "C Russell Sage"
+      person_id: "13831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carolyn Hun"
+      person_id: "15022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Whiskey Truman"
+      performer: "Clifford Dempsey"
+      person_id: "19069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cynthia Dane"
+      person_id: "20194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothea Cadwallader"
+      person_id: "24796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Bayley"
+      person_id: "24862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Thomas Carter"
+      performer: "Edythe Elliott"
+      person_id: "28648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swede"
+      performer: "Einar Svalbe"
+      person_id: "28826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frank Baer"
+      person_id: "35199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas Carter"
+      performer: "Frank Camp"
+      person_id: "35275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frank Lambert"
+      person_id: "35660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Franklin Reber"
+      person_id: "36191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Curley"
+      performer: "George Lamar"
+      person_id: "39000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julia Musette"
+      performer: "Gertrude Flynn"
+      person_id: "40230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Lorska"
+      performer: "Helen Freeman"
+      person_id: "45193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hannah Hawkins"
+      performer: "Helen Gahagan"
+      person_id: "45198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yank"
+      performer: "Ivan Arbuckle"
+      person_id: "49093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "J James"
+      person_id: "49555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jean Marwood"
+      person_id: "53654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brutus"
+      performer: "John Troughton"
+      person_id: "58700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evelyn"
+      performer: "Kate Warriner"
+      person_id: "62138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarissa Ried"
+      performer: "Lenore Lonergan"
+      person_id: "66012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Man"
+      performer: "Lester Lonergan III"
+      person_id: "66845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother O'Brien"
+      performer: "Lida Kane"
+      person_id: "67158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Woman"
+      performer: "Lillian Walker"
+      person_id: "67577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Schiller"
+      performer: "Louise Beaudet"
+      person_id: "69356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Reilly"
+      person_id: "76205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carey Ried"
+      performer: "Melvyn Douglas"
+      person_id: "78186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irish Johnnie"
+      performer: "Orrin Burke"
+      person_id: "86166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Paul Porter"
+      person_id: "87919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Man"
+      performer: "Robert Kellard"
+      person_id: "94339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horace Fields"
+      performer: "Robert Shayne"
+      person_id: "94809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pious Pete"
+      performer: "Robert Thorne"
+      person_id: "94897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Berkeley Beresfield"
+      performer: "Roland Bottomley"
+      person_id: "95483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sam Worth"
+      person_id: "98236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Man"
+      performer: "Tex Ritter"
+      person_id: "103623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank O'Malley"
+      performer: "Thomas Chalmers"
+      person_id: "104395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Valerie Tempest"
+      person_id: "106630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cassius"
+      performer: "William Franklin"
+      person_id: "110632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Willis Duncan"
+      person_id: "111799"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Melvyn Douglas"
+      person_id: "78186"
+    - department: "design"
+      role: "scenic designer"
+      name: "Leigh Morrison"
+      person_id: "65809"
+  producers:
+    - role: "producer"
+      name: "John Tuerk"
+      person_id: "58702"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Mother Lode
@@ -34,8 +442,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 9 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +465,24 @@ sources:
 | Cassius | William Franklin |
 | Clarissa Ried | Lenore Lonergan |
 | Curley | George Lamar |
-| Ensemble | Al Guin, Alice Dowd, Barbara Brown, Carolyn Hun, Cynthia Dane, Dorothea Cadwallader, Dorothy Bayley, Frank Baer, Frank Lambert, Franklin Reber, J James, Jean Marwood, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Mary Reilly, Paul Porter, Sam Worth, Valerie Tempest, Willis Duncan |
+| Ensemble | Valerie Tempest |
+| Ensemble | Willis Duncan |
+| Ensemble | Carolyn Hun |
+| Ensemble | Al Guin |
+| Ensemble | Cynthia Dane |
+| Ensemble | Dorothea Cadwallader |
+| Ensemble | Dorothy Bayley |
+| Ensemble | Alice Dowd |
+| Ensemble | Frank Baer |
+| Ensemble | Frank Lambert |
+| Ensemble | Franklin Reber |
+| Ensemble | J James |
+| Ensemble | Jean Marwood |
+| Ensemble | Mary Reilly |
+| Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Ensemble | Barbara Brown |
+| Ensemble | Paul Porter |
+| Ensemble | Sam Worth |
 | Evelyn | Kate Warriner |
 | Frank O'Malley | Thomas Chalmers |
 | Hannah Hawkins | Helen Gahagan |
@@ -72,7 +503,15 @@ sources:
 | Whiskey Truman | Clifford Dempsey |
 | Yank | Ivan Arbuckle |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -92,25 +531,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | John Tuerk |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Dan Totheroh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

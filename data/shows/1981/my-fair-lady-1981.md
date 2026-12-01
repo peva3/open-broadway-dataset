@@ -1,30 +1,504 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6144"
 title: "My Fair Lady"
 slug: "my-fair-lady-1981"
+aliases:
+  - "Mi bella dama (Spanish title)"
 show_type: "musical"
 production_type: "revival"
-opening_date: "1981-08-18"
-closing_date: "1981-11-29"
-preview_date: null
-performances: 120
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Uris Theatre"
-  city: "New York"
-  id: "7068"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1981-08-18"
+  closing: "1981-11-29"
+counts:
+  previews: null
+  performances: 120
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Uris Theatre"
+      city: "New York"
+      start: "1981-08-18"
+      end: "1981-11-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Busker"
+      performer: "Alan Gilbert"
+      person_id: "1822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "\"ii\" Alan Gilbert"
+      person_id: "1824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Arlene Columbo"
+      person_id: "6565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry"
+      performer: "Ben Wrigley"
+      person_id: "9343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Higgins"
+      performer: "Cathleen Nesbitt"
+      person_id: "15502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hoxton Man"
+      performer: "Clifford Fearl"
+      person_id: "19076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Cynthia Sophiea"
+      person_id: "20235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major-Domo"
+      performer: "David Cale Johnson"
+      person_id: "21592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "David Miles"
+      person_id: "22065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Diana Lynne Drew"
+      person_id: "23298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Higgins's Maid"
+      performer: "Elizabeth Worthington"
+      person_id: "29812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Ellen McLain"
+      person_id: "29975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Eric Alderfer"
+      person_id: "31099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Frank Bouley"
+      person_id: "35236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Gail Lohla"
+      person_id: "37528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Selsey Man/Harry"
+      performer: "Gary Gage"
+      person_id: "37697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Eynsford-Hill"
+      performer: "Harriet Medin"
+      person_id: "43572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Pickering"
+      performer: "Jack Gwillim"
+      person_id: "50292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zoltan Karpathy"
+      performer: "Jack Sevier"
+      person_id: "50645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "James Boyd Parker"
+      person_id: "51240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fourth Cockney"
+      performer: "Jeffrey Calder"
+      person_id: "54279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Jeralyn Glass"
+      person_id: "54687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Footman"
+      performer: "John Caleb"
+      person_id: "57059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bystander"
+      performer: "Joseph Billone"
+      person_id: "59424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Judith Thiergaard"
+      person_id: "60743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Julie Ann Fogt"
+      person_id: "61131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Karen Paskow"
+      person_id: "61824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Karen Toto"
+      person_id: "61846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eliza Doolittle"
+      performer: "Kitty Sullivan"
+      person_id: "64048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Lisa Guignard"
+      person_id: "67989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Lynn Keeton"
+      person_id: "70443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Pearce"
+      performer: "Marian Baer"
+      person_id: "73180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Hopkins/Lady Boxington"
+      performer: "Mary O'Brien"
+      person_id: "76151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Higgins"
+      performer: "Michael Allinson"
+      person_id: "78410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Michael McGifford"
+      person_id: "78966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfred P. Doolittle"
+      performer: "Milo O'Shea"
+      person_id: "80035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eliza Doolittle"
+      performer: "Nancy Ringham"
+      person_id: "83581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bystander/2d Cockney"
+      performer: "Ned Coulter"
+      person_id: "84035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Footman"
+      performer: "Ned Peterson"
+      person_id: "84059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freddy Eynsford-Hill"
+      performer: "Nicholas Wyman"
+      person_id: "84630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Raul Gallyot"
+      person_id: "91448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Higgins"
+      performer: "Rex Harrison"
+      person_id: "92321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Boxington"
+      performer: "Richard Ammon"
+      person_id: "92470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Ron Crofoot"
+      person_id: "95610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Scott Harris"
+      person_id: "98989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queen of Transylvania"
+      performer: "Svetlana McLee Grody"
+      person_id: "102433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Terri Gervais"
+      person_id: "103502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eliza Doolittle"
+      performer: "Valerie Lee"
+      person_id: "106607"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "music"
+      role: "music arranger"
+      name: "Phil Lang"
+      person_id: "89592"
+    - department: "music"
+      role: "conductor"
+      name: "Robert Kreis"
+      person_id: "94359"
+    - department: "music"
+      role: "musical director"
+      name: "Theodore Saidenberg"
+      person_id: "104191"
+    - department: "direction"
+      role: "choreographer (recreation)"
+      name: "Crandall Diehl"
+      person_id: "20013"
+    - department: "direction"
+      role: "choreographer"
+      name: "Hanya Holm"
+      person_id: "43141"
+    - department: "direction"
+      role: "director"
+      name: "Patrick Garland"
+      person_id: "87179"
+    - department: "design"
+      role: "costume designer"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "costume designer (co-costume designer)"
+      name: "John David Ridge"
+      person_id: "57233"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+  producers:
+    - role: "associate producer"
+      name: "Dome  Cutler Herman"
+      person_id: "23860"
+    - role: "producer"
+      name: "Mike Merrick"
+      person_id: "79616"
+    - role: "assistant to the producer"
+      name: "Ruthann M Barshop"
+      person_id: "97502"
+  crew:
+    - role: "stage manager"
+      name: "Jack Welles"
+      person_id: "50740"
+    - role: "assistant stage manager"
+      name: "Paul Schneeberger"
+      person_id: "87973"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "My Fair Lady"
+  url: "https://en.wikipedia.org/wiki/My_Fair_Lady"
+  pageid: 19027
+  match_score: 7
+  summary: "My Fair Lady is a musical with a book and lyrics by Alan Jay Lerner and music by Frederick Loewe. The story, based on George Bernard Shaw's 1913 play Pygmalion and on the 1938 film adaptation of the play, concerns Eliza Doolittle, a Cockney flower girl who takes speech lessons from professor Henry Higgins, a phonetician, so that she may pass as a lady. Despite his cynical nature and difficulty understanding women, Higgins grows attached to her.\nThe musical's 1956 Broadway production was a notable critical and popular success, winning six Tony Awards, including Best Musical. It set a record for the longest run of any musical on Broadway up to that time and was followed by a hit London production. Rex Harrison and Julie Andrews starred in both productions. Many revivals have followed, and the 1964 film version won the Academy Award for Best Picture."
+  plot: "In Edwardian London, Eliza Doolittle is a flower girl with a thick Cockney accent. The noted phonetician Professor Henry Higgins encounters Eliza at Covent Garden and laments the vulgarity of her dialect (\"Why Can't the English?\"). Higgins also meets Colonel Pickering, another linguist, and invites him to stay as his houseguest. Eliza and her friends wonder what it would be like to live a comfortable life (\"Wouldn't It Be Loverly?\").\nEliza's dustman father, Alfred P. Doolittle, stops by the next morning searching for money for a drink (\"With a Little Bit of Luck\"). Soon after, Eliza comes to Higgins's house, seeking elocution lessons so that she can get a job as an assistant in a florist's shop. Higgins wagers Pickering that, within six months, by teaching Eliza to speak properly, he will enable her to pass for a proper lady.\nEliza becomes part of Higgins's household. Though Higgins sees himself as a kindhearted man who merely cannot get along with women (\"I'm an Ordinary Man\"), to others he appears self-absorbed and misogynistic. Eliza endures Higgins's tyrannical speech tutoring. Frustrated, she dreams of different ways to kill him (\"Just You Wait\"). Higgins's servants lament the stressful atmosphere (\"The Servants' Chorus\").\nJust as Higgins is about to give up on her, Eliza suddenly recites one of her diction exercises in perfect upper-class style (\"The Rain in Spain\"). Though Mrs Pearce, the housekeeper, insists that Eliza go to bed, she declares she is too excited to sleep (\"I Could Have Danced All Night\").\nFor her first public tryout, Higgins takes Eliza to his mother's box at Ascot Racecourse (\"Ascot Gavotte\"). Though Eliza shocks everyone when she forgets herself while watching a race and reverts to foul language, she does capture the heart of Freddy Eynsford-Hill. Freddy calls on Eliza that evening, and he declares that he will wait for her in the street outside Higgins' house (\"On the Street Where You Live\").\nEliza's final test requires her to pass as a lady at the Embassy Ball. After more weeks of preparation, she is ready. (\"Eliza's Entrance\"). All the ladies and gentlemen at the ball admire her, and the Queen of Transylvania invites her to dance with the prince (\"Embassy Waltz\"). A Hungarian phonetician, Zoltan Karpathy, attempts to discover Eliza's origins. Higgins allows Karpathy to dance with Eliza.\n\nThe ball is a success; Karpathy has declared Eliza to be a Hungarian princess. Pickering and Higgins revel in their triumph (\"You Did It\"), failing to pay attention to Eliza. Eliza is insulted at receiving no credit for her success, packing up and leaving the Higgins house. As she leaves she finds Freddy, who begins to tell her how much he loves her, but she tells him that she has heard enough words; if he really loves her, he should show it (\"Show Me\").\nEliza and Freddy return to Covent Garden but she finds she no longer feels at home there. Her father is there as well, and he tells her that he has received a surprise bequest from an American millionaire, which has raised him to middle-class respectability, and now must marry his lover. Doolittle and his friends have one last spree before the wedding (\"Get Me to the Church on Time\").\nHiggins awakens the next morning. He finds himself out of sorts without Eliza. He wonders why she left after the triumph at the ball and concludes that men (especially himself) are far superior to women (\"A Hymn to Him\"). Col. Pickering is concerned about Eliza's well-being, calling the police as well as contacting an old chum he believes will help them track her down.\nHiggins despondently visits his mother's house, where he finds Eliza. Eliza declares she no longer needs Higgins (\"Without You\"). As Higgins walks home, he realizes he's grown attached to Eliza (\"I've Grown Accustomed to Her Face\"). At home, he sentimentally reviews the recording he made the day Eliza first came to him for lessons, hearing his own harsh words. Eliza suddenly appears in his home. In suppressed joy at …"
+  awards_text: "Sources: BroadwayWorld TheatreWorldAwards DramaCritics.org\n\nSources: BroadwayWorld Drama Desk\n\nSource: Olivier Awards\n\nSource: BroadwayWorld\n\nSource: Drama Desk\n\nSource: Olivier Awards"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # My Fair Lady
 
 *Revival musical · opened 18 August 1981 at the Uris Theatre, New York*
+
+## Summary
+
+My Fair Lady is a musical with a book and lyrics by Alan Jay Lerner and music by Frederick Loewe. The story, based on George Bernard Shaw's 1913 play Pygmalion and on the 1938 film adaptation of the play, concerns Eliza Doolittle, a Cockney flower girl who takes speech lessons from professor Henry Higgins, a phonetician, so that she may pass as a lady. Despite his cynical nature and difficulty understanding women, Higgins grows attached to her.
+The musical's 1956 Broadway production was a notable critical and popular success, winning six Tony Awards, including Best Musical. It set a record for the longest run of any musical on Broadway up to that time and was followed by a hit London production. Rex Harrison and Julie Andrews starred in both productions. Many revivals have followed, and the 1964 film version won the Academy Award for Best Picture.
 
 ## Run
 
@@ -34,8 +508,14 @@ sources:
 | Previewed from | — |
 | Closed | 1981-11-29 |
 | Performances | 120 |
-| Theatre | Uris Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Uris Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,13 +526,28 @@ sources:
 | Bystander | Joseph Billone |
 | Bystander/2d Cockney | Ned Coulter |
 | Colonel Pickering | Jack Gwillim |
-| Dancing Ensemble | "ii" Alan Gilbert, Arlene Columbo, Eric Alderfer, Gail Lohla, James Boyd Parker, Karen Paskow, Karen Toto, Lisa Guignard, Lynn Keeton, Raul Gallyot, Ron Crofoot, Scott Harris |
-| Eliza Doolittle | Kitty Sullivan, Nancy Ringham, Valerie Lee |
-| Footman | John Caleb, Ned Peterson |
+| Dancing Ensemble | "ii" Alan Gilbert |
+| Dancing Ensemble | Eric Alderfer |
+| Dancing Ensemble | Gail Lohla |
+| Dancing Ensemble | James Boyd Parker |
+| Dancing Ensemble | Karen Paskow |
+| Dancing Ensemble | Karen Toto |
+| Dancing Ensemble | Arlene Columbo |
+| Dancing Ensemble | Lisa Guignard |
+| Dancing Ensemble | Lynn Keeton |
+| Dancing Ensemble | Raul Gallyot |
+| Dancing Ensemble | Ron Crofoot |
+| Dancing Ensemble | Scott Harris |
+| Eliza Doolittle | Valerie Lee |
+| Eliza Doolittle | Kitty Sullivan |
+| Eliza Doolittle | Nancy Ringham |
+| Footman | John Caleb |
+| Footman | Ned Peterson |
 | Fourth Cockney | Jeffrey Calder |
 | Freddy Eynsford-Hill | Nicholas Wyman |
 | Harry | Ben Wrigley |
-| Henry Higgins | Michael Allinson, Rex Harrison |
+| Henry Higgins | Michael Allinson |
+| Henry Higgins | Rex Harrison |
 | Hoxton Man | Clifford Fearl |
 | Lord Boxington | Richard Ammon |
 | Major-Domo | David Cale Johnson |
@@ -64,10 +559,22 @@ sources:
 | Queen of Transylvania | Svetlana McLee Grody |
 | Selsey Man/Harry | Gary Gage |
 | Servant | David Miles |
-| Singing Ensemble | Cynthia Sophiea, Diana Lynne Drew, Ellen McLain, Frank Bouley, Jeralyn Glass, Judith Thiergaard, Julie Ann Fogt, Michael McGifford, Terri Gervais |
+| Singing Ensemble | Terri Gervais |
+| Singing Ensemble | Cynthia Sophiea |
+| Singing Ensemble | Diana Lynne Drew |
+| Singing Ensemble | Ellen McLain |
+| Singing Ensemble | Frank Bouley |
+| Singing Ensemble | Jeralyn Glass |
+| Singing Ensemble | Judith Thiergaard |
+| Singing Ensemble | Julie Ann Fogt |
+| Singing Ensemble | Michael McGifford |
 | Zoltan Karpathy | Jack Sevier |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -118,6 +625,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Paul Schneeberger |
 | stage manager | Jack Welles |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -128,17 +639,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | The Nederlander Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In Edwardian London, Eliza Doolittle is a flower girl with a thick Cockney accent. The noted phonetician Professor Henry Higgins encounters Eliza at Covent Garden and laments the vulgarity of her dialect ("Why Can't the English?"). Higgins also meets Colonel Pickering, another linguist, and invites him to stay as his houseguest. Eliza and her friends wonder what it would be like to live a comfortable life ("Wouldn't It Be Loverly?").
+Eliza's dustman father, Alfred P. Doolittle, stops by the next morning searching for money for a drink ("With a Little Bit of Luck"). Soon after, Eliza comes to Higgins's house, seeking elocution lessons so that she can get a job as an assistant in a florist's shop. Higgins wagers Pickering that, within six months, by teaching Eliza to speak properly, he will enable her to pass for a proper lady.
+Eliza becomes part of Higgins's household. Though Higgins sees himself as a kindhearted man who merely cannot get along with women ("I'm an Ordinary Man"), to others he appears self-absorbed and misogynistic. Eliza endures Higgins's tyrannical speech tutoring. Frustrated, she dreams of different ways to kill him ("Just You Wait"). Higgins's servants lament the stressful atmosphere ("The Servants' Chorus").
+Just as Higgins is about to give up on her, Eliza suddenly recites one of her diction exercises in perfect upper-class style ("The Rain in Spain"). Though Mrs Pearce, the housekeeper, insists that Eliza go to bed, she declares she is too excited to sleep ("I Could Have Danced All Night").
+For her first public tryout, Higgins takes Eliza to his mother's box at Ascot Racecourse ("Ascot Gavotte"). Though Eliza shocks everyone when she forgets herself while watching a race and reverts to foul language, she does capture the heart of Freddy Eynsford-Hill. Freddy calls on Eliza that evening, and he declares that he will wait for her in the street outside Higgins' house ("On the Street Where You Live").
+Eliza's final test requires her to pass as a lady at the Embassy Ball. After more weeks of preparation, she is ready. ("Eliza's Entrance"). All the ladies and gentlemen at the ball admire her, and the Queen of Transylvania invites her to dance with the prince ("Embassy Waltz"). A Hungarian phonetician, Zoltan Karpathy, attempts to discover Eliza's origins. Higgins allows Karpathy to dance with Eliza.
+
+The ball is a success; Karpathy has declared Eliza to be a Hungarian princess. Pickering and Higgins revel in their triumph ("You Did It"), failing to pay attention to Eliza. Eliza is insulted at receiving no credit for her success, packing up and leaving the Higgins house. As she leaves she finds Freddy, who begins to tell her how much he loves her, but she tells him that she has heard enough words; if he really loves her, he should show it ("Show Me").
+Eliza and Freddy return to Covent Garden but she finds she no longer feels at home there. Her father is there as well, and he tells her that he has received a surprise bequest from an American millionaire, which has raised him to middle-class respectability, and now must marry his lover. Doolittle and his friends have one last spree before the wedding ("Get Me to the Church on Time").
+Higgins awakens the next morning. He finds himself out of sorts without Eliza. He wonders why she left after the triumph at the ball and concludes that men (especially himself) are far superior to women ("A Hymn to Him"). Col. Pickering is concerned about Eliza's well-being, calling the police as well as contacting an old chum he believes will help them track her down.
+Higgins despondently visits his mother's house, where he finds Eliza. Eliza declares she no longer needs Higgins ("Without You"). As Higgins walks home, he realizes he's grown attached to Eliza ("I've Grown Accustomed to Her Face"). At home, he sentimentally reviews the recording he made the day Eliza first came to him for lessons, hearing his own harsh words. Eliza suddenly appears in his home. In suppressed joy at …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [My Fair Lady](https://en.wikipedia.org/wiki/My_Fair_Lady) (CC BY-SA).

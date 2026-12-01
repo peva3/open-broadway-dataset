@@ -1,30 +1,220 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7238"
 title: "Something Wonderful"
 slug: "something-wonderful-1995"
+aliases: []
 show_type: "concert"
 production_type: "original"
-opening_date: "1995-07-12"
-closing_date: "1995-07-12"
-preview_date: null
-performances: 1
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Gershwin Theatre"
-  city: "New York"
-  id: "5035"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1995-07-12"
+  closing: "1995-07-12"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Gershwin Theatre"
+      city: "New York"
+      start: "1995-07-12"
+      end: "1995-07-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Audra McDonald"
+      person_id: "7581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy Stanley"
+      person_id: "25408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Remarks"
+      performer: "Garth H Drabinsky"
+      person_id: "37663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Oh, What a Beautiful Mornin'\" Performer"
+      performer: "Jesse Langston"
+      person_id: "55115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joel Blum"
+      person_id: "56565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"All the Things You Are\" Performer"
+      performer: "Jonathan Dokuchitz"
+      person_id: "59120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Liz Callaway"
+      person_id: "68128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A Cockeyed Optimist\" Performer"
+      performer: "Maureen McGovern"
+      person_id: "77072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Stan' Up and Fight\" Performer"
+      performer: "Michel Bell"
+      person_id: "79332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Can I Forget You?\" Performer"
+      performer: "Rebecca Luker"
+      person_id: "91881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Remarks"
+      performer: "Schuyler G Chapin"
+      person_id: "98912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Host"
+      performer: "Theodore S Chapin"
+      person_id: "104188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Remarks"
+      performer: "William Hammerstein"
+      person_id: "110796"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Eric Stern"
+      person_id: "31258"
+    - department: "music"
+      role: "composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+  producers:
+    - role: "producer"
+      name: "Bert Fink"
+      person_id: "9850"
+    - role: "producer (in association with)"
+      name: "\"U.S.\" Livent Inc."
+      person_id: "68119"
+    - role: "producer (in association with)"
+      name: "Inc. Livent"
+      person_id: "68120"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Something Wonderful"
+  url: "https://en.wikipedia.org/wiki/Something_Wonderful"
+  pageid: 3511961
+  match_score: 4
+  summary: "Something Wonderful may refer to:\n\n\"Something Wonderful\" (song), a show tune from the Rodgers and Hammerstein musical The King and I\nSomething Wonderful (Carmen McRae album), a 1963 album by Carmen McRae\nSomething Wonderful (Nancy Wilson album), a 1960 album by Nancy Wilson\nSomething Wonderful, a 1996 album by Bryn Terfel\nSomething Wonderful, a novel by Judith McNaught\n\"Something Wonderful\", a song on the Revolting Cocks album Beers, Steers, and Queers"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Something Wonderful
 
 *Original concert · opened 12 July 1995 at the Gershwin Theatre, New York*
+
+## Summary
+
+Something Wonderful may refer to:
+
+"Something Wonderful" (song), a show tune from the Rodgers and Hammerstein musical The King and I
+Something Wonderful (Carmen McRae album), a 1963 album by Carmen McRae
+Something Wonderful (Nancy Wilson album), a 1960 album by Nancy Wilson
+Something Wonderful, a 1996 album by Bryn Terfel
+Something Wonderful, a novel by Judith McNaught
+"Something Wonderful", a song on the Revolting Cocks album Beers, Steers, and Queers
 
 ## Run
 
@@ -34,8 +224,14 @@ sources:
 | Previewed from | — |
 | Closed | 1995-07-12 |
 | Performances | 1 |
-| Theatre | Gershwin Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Gershwin Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,10 +243,19 @@ sources:
 | "Oh, What a Beautiful Mornin'" Performer | Jesse Langston |
 | "Stan' Up and Fight" Performer | Michel Bell |
 | Host | Theodore S Chapin |
-| Performer | Audra McDonald, Dorothy Stanley, Joel Blum, Liz Callaway |
-| Remarks | Garth H Drabinsky, Schuyler G Chapin, William Hammerstein |
+| Performer | Dorothy Stanley |
+| Performer | Joel Blum |
+| Performer | Liz Callaway |
+| Performer | Audra McDonald |
+| Remarks | William Hammerstein |
+| Remarks | Garth H Drabinsky |
+| Remarks | Schuyler G Chapin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -59,6 +264,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | composer | Richard Rodgers |
 | musical director | Eric Stern |
 
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
@@ -66,24 +279,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Bert Fink |
 | producer (in association with) | "U.S." Livent Inc., Inc. Livent |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Something Wonderful](https://en.wikipedia.org/wiki/Something_Wonderful) (CC BY-SA).

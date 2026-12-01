@@ -1,25 +1,193 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320011"
 title: "The Fool's Errand"
 slug: "the-fool-s-errand-1927"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1927-05-02"
-closing_date: "1927-05-02"
-preview_date: null
-performances: 1
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Frolic Theatre"
-  city: "New York"
-  id: "7118"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1927-05-02"
+  closing: "1927-05-02"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Frolic Theatre"
+      city: "New York"
+      start: "1927-05-02"
+      end: "1927-05-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mom"
+      performer: "Ardelle Dabney"
+      person_id: "6494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maza"
+      performer: "Doralyne Spence"
+      person_id: "24562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cassie"
+      performer: "Ethel Bennett"
+      person_id: "31943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Lee"
+      person_id: "39018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Inez Bennett"
+      person_id: "48234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Parson Williams"
+      performer: "Iran Reid"
+      person_id: "48378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Levi Alexander"
+      person_id: "66912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Louise Robinson"
+      person_id: "69600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jud"
+      performer: "Malcolm Dodson"
+      person_id: "71754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Williams"
+      performer: "Marian King"
+      person_id: "73215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Minnie Brown"
+      person_id: "80281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Samuel Carthan"
+      person_id: "98316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freddie"
+      performer: "William Holly"
+      person_id: "110867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doug"
+      performer: "William Jackson"
+      person_id: "110945"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative: []
+  producers:
+    - role: "producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Fool's Errand
@@ -34,8 +202,14 @@ sources:
 | Previewed from | — |
 | Closed | 1927-05-02 |
 | Performances | 1 |
-| Theatre | Frolic Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Frolic Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +217,12 @@ sources:
 | --- | --- |
 | Cassie | Ethel Bennett |
 | Doug | William Jackson |
-| Ensemble | George Lee, Inez Bennett, Levi Alexander, Louise Robinson, Minnie Brown, Samuel Carthan |
+| Ensemble | George Lee |
+| Ensemble | Inez Bennett |
+| Ensemble | Levi Alexander |
+| Ensemble | Louise Robinson |
+| Ensemble | Minnie Brown |
+| Ensemble | Samuel Carthan |
 | Freddie | William Holly |
 | Jud | Malcolm Dodson |
 | Maza | Doralyne Spence |
@@ -51,7 +230,23 @@ sources:
 | Parson Williams | Iran Reid |
 | Sister Williams | Marian King |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -59,24 +254,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Walter Hartwig |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Eulalie Spence |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

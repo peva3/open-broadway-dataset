@@ -1,25 +1,205 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317023"
 title: "The Furies"
 slug: "the-furies-1928"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1928-03-07"
-closing_date: null
-preview_date: null
-performances: 45
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-03-07"
+  closing: null
+counts:
+  previews: null
+  performances: 45
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1928-03-07"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Oliver Bedloe"
+      performer: "A E Anson"
+      person_id: "164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alan Sands"
+      performer: "Alan Campbell"
+      person_id: "1779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "District Attorney"
+      performer: "Alfred Kappeler"
+      person_id: "2986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bedloe's Man"
+      performer: "Charles Henderson"
+      person_id: "16465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hayes"
+      performer: "Clarence Handyside"
+      person_id: "18616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bennett"
+      performer: "Ernest Stallard"
+      person_id: "31585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fern Andrews"
+      performer: "Estelle Winwood"
+      person_id: "31823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Owen MacDonald"
+      performer: "Frederic Worlock"
+      person_id: "36845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caroline Lee"
+      performer: "Greta Kemble Cooper"
+      person_id: "42041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Paul Hemmingway"
+      performer: "Ian Maclaren"
+      person_id: "47937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harvey Bell Smith"
+      performer: "John Cumberland"
+      person_id: "57196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Otis"
+      performer: "John Parrish"
+      person_id: "58303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fifi Sands"
+      performer: "Laurette Taylor"
+      person_id: "65164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theresa"
+      performer: "Maurine O'Moor"
+      person_id: "77267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bradley"
+      performer: "Ross Hertz"
+      person_id: "96397"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "George Cukor"
+      person_id: "38559"
+  producers:
+    - role: "producer"
+      name: "John Tuerk"
+      person_id: "58702"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Furies
@@ -34,8 +214,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 45 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +243,15 @@ sources:
 | Owen MacDonald | Frederic Worlock |
 | Theresa | Maurine O'Moor |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -65,11 +259,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | George Cukor |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | John Tuerk |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -77,19 +283,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Zoe Akins |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

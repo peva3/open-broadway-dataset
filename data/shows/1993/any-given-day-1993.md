@@ -1,25 +1,241 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311783"
 title: "Any Given Day"
 slug: "any-given-day-1993"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1993-11-16"
-closing_date: "1993-12-12"
-preview_date: null
-performances: 32
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1993-11-16"
+  closing: "1993-12-12"
+counts:
+  previews: null
+  performances: 32
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "1993-11-16"
+      end: "1993-12-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Carmen Benti"
+      performer: "Andrea Marcovicci"
+      person_id: "4592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gus Brower"
+      performer: "Andrew Robinson"
+      person_id: "4785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Cleary"
+      performer: "Bill Cwikowski"
+      person_id: "11093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timmy Cleary"
+      performer: "Gabriel Olds"
+      person_id: "37442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Benti"
+      performer: "Isa Thomas"
+      person_id: "48848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willis"
+      performer: "Justin Kirk"
+      person_id: "61576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nettie Cleary"
+      performer: "Lisa Eichhorn"
+      person_id: "67978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carmen Benti"
+      performer: "Mary Layne"
+      person_id: "75979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie Benti"
+      performer: "Nick Rodgers"
+      person_id: "84707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie Benti"
+      performer: "Peter Frechette"
+      person_id: "89157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Benti"
+      performer: "Sada Thompson"
+      person_id: "97752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Goldman"
+      performer: "Stephen Pearlman"
+      person_id: "101365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Cleary"
+      performer: "Victor Slezak"
+      person_id: "107241"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Paul Benedict"
+      person_id: "87452"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "lighting designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "scenic designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+  producers:
+    - role: "associate producer"
+      name: "David Young"
+      person_id: "22447"
+    - role: "producer"
+      name: "Edgar Lansbury"
+      person_id: "26920"
+  crew:
+    - role: "stage manager"
+      name: "Brian Kaufman"
+      person_id: "12885"
+    - role: "production stage manager"
+      name: "Pamela Singer"
+      person_id: "86685"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1993-11-07"
+  last_week: "1993-12-12"
+  weeks: 6
+  total_gross: 420620
+  total_attendance: 24691
+  total_performances: 32
+  average_ticket: 17.04
+  average_capacity_pct: 46.9
+  best_week: "1993-11-14"
+  best_week_gross: 109438
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1993-11-07"
+      gross: 94247
+      attendance: 5792
+      capacity_pct: 66.06
+      performances: 0
+    - week: "1993-11-14"
+      gross: 109438
+      attendance: 6529
+      capacity_pct: 74.46
+      performances: 0
+    - week: "1993-11-21"
+      gross: 83919
+      attendance: 5012
+      capacity_pct: 57.16
+      performances: 8
+    - week: "1993-11-28"
+      gross: 40129
+      attendance: 1881
+      capacity_pct: 21.45
+      performances: 8
+    - week: "1993-12-05"
+      gross: 51383
+      attendance: 2904
+      capacity_pct: 33.12
+      performances: 8
+    - week: "1993-12-12"
+      gross: 41504
+      attendance: 2573
+      capacity_pct: 29.35
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Any Given Day
@@ -34,24 +250,42 @@ sources:
 | Previewed from | — |
 | Closed | 1993-12-12 |
 | Performances | 32 |
-| Theatre | Longacre Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Carmen Benti | Andrea Marcovicci, Mary Layne |
+| Carmen Benti | Andrea Marcovicci |
+| Carmen Benti | Mary Layne |
 | Doctor Goldman | Stephen Pearlman |
-| Eddie Benti | Nick Rodgers, Peter Frechette |
+| Eddie Benti | Nick Rodgers |
+| Eddie Benti | Peter Frechette |
 | Gus Brower | Andrew Robinson |
-| John Cleary | Bill Cwikowski, Victor Slezak |
-| Mrs. Benti | Isa Thomas, Sada Thompson |
+| John Cleary | Victor Slezak |
+| John Cleary | Bill Cwikowski |
+| Mrs. Benti | Isa Thomas |
+| Mrs. Benti | Sada Thompson |
 | Nettie Cleary | Lisa Eichhorn |
 | Timmy Cleary | Gabriel Olds |
 | Willis | Justin Kirk |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,6 +321,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Pamela Singer |
 | stage manager | Brian Kaufman |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -94,17 +332,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Frank D Gilroy |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 6 |
+| First report | 1993-11-07 |
+| Last report | 1993-12-12 |
+| Total gross | $420,620 |
+| Paid attendance | 24,691 |
+| Reported performances | 32 |
+| Average ticket | $17.04 |
+| Average capacity | 46.9% |
+| Best week | 1993-11-14 · $109,438 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

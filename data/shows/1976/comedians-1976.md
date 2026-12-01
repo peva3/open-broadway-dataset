@@ -1,30 +1,235 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323334"
 title: "Comedians"
 slug: "comedians-1976"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1976-11-28"
-closing_date: "1977-04-03"
-preview_date: null
-performances: 145
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1976-11-28"
+  closing: "1977-04-03"
+counts:
+  previews: null
+  performances: 145
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1976-11-28"
+      end: "1977-04-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Teddy"
+      performer: "Armand Assante"
+      person_id: "6633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Patel"
+      performer: "Brian FAIZUL Khan"
+      person_id: "12851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sammy Samuels"
+      performer: "David Margulies"
+      person_id: "22036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mick Connor"
+      performer: "Jarlath Conroy"
+      person_id: "53078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Patel"
+      performer: "Jayant Blue"
+      person_id: "53371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phil Murray"
+      performer: "Jeffrey DeMunn"
+      person_id: "54288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caretaker"
+      performer: "John Clark"
+      person_id: "57127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ged Murray"
+      performer: "John Lithgow"
+      person_id: "57989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mick Connor"
+      performer: "Jonathan Hogan"
+      person_id: "59148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gethin Price"
+      performer: "Jonathan Pryce"
+      person_id: "59178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George McBrain"
+      performer: "Larry Lamb"
+      person_id: "64737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie Waters"
+      performer: "Milo O'Shea"
+      person_id: "80035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caretaker"
+      performer: "Norman Allen"
+      person_id: "85353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bert Challenor"
+      performer: "Rex Robbins"
+      person_id: "92332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Club Secretary - M.C."
+      performer: "Robert Gerringer"
+      person_id: "94146"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Gunter"
+      person_id: "57606"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ron Wallace"
+      person_id: "95705"
+  producers:
+    - role: "producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "producer (in association with)"
+      name: "Edward L Schuman"
+      person_id: "28056"
+    - role: "producer (co-producer)"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+  crew:
+    - role: "assistant stage manager"
+      name: "Brian FAIZUL Khan"
+      person_id: "12851"
+    - role: "production stage manager"
+      name: "Nina Seely"
+      person_id: "84976"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Comedians (play)"
+  url: "https://en.wikipedia.org/wiki/Comedians_%28play%29"
+  pageid: 11440982
+  match_score: 8
+  summary: "Comedians is a play by Trevor Griffiths, set in a Manchester evening class for aspiring working-class comedians. It was first performed at the Nottingham Playhouse on 20 February 1975, in a production directed by Richard Eyre. The cast included Jonathan Pryce as the main character, Gethin Price, Stephen Rea and the comedian and music hall performer Jimmy Jewel as the teacher. The play deals with political issues such as sexism and racism."
+  plot: "The play opens in a classroom on a rainy night, where the school caretaker is cleaning graffiti off a blackboard. Gethin Price, a young man, enters and begins to shave. One by one, Phil Murray, George McBrain, Sammy Samuels and Mick Connor file into the room, as they discuss their outfits for later that night. Eddie Waters, the teacher of their stand-up comedy evening class, comes in. Eventually Ged Murray completes the class, and they swap jokes and begin to warm up. Later on, they will perform in front of Bert Challenor, the president of the Comedy Federation, who has come up from London to scout for talent. Waters takes exception to a misogynistic rhyme told by Price, and takes the opportunity to denounce sexist, racist and other such forms of comedy, explaining that they feed on ignorance and \"starve the audience\". Mr Patel, an Asian man, walks into the room, having mistaken this class for a different one. Waters welcomes him and allows him to stay in the room. Waters then makes the stand-ups recount a serious story from their past, creating a tense and emotional atmosphere. Breaking into this, Challenor enters and greets the men who will perform for him tonight. He gives some words of advice about what he is looking for, in stark contradiction to the lessons Waters has been trying to teach, and leaves. In his wake, the men have frantic arguments over whether to change their act to please the scout.\n\nThe action moves to the club, the scene of the men's performances. First on is Mick Connor, who delivers a routine based on his identity as an Irishman in England, staying true to his previous stand-up. Next up is Sammy Samuels, who offers a fast-paced collection of jokes about women and sex, as well as satirising his Jewishness. He has sold out for a shot at fame. Thirdly, the brothers Ged and Phil Murray begin a chaotic performance in which they have an argument onstage about their act, resulting in a dismal failure. Then George McBrain tells a range of racist and sexist jokes. Lastly, Gethin Price comes carrying a tiny violin and bow, dressed in a bizarre mime-style outfit. After crushing the violin, he launches into a kata and other kung fu exercises. Two shop mannequins, a man and woman, are illuminated in the corner. Price begins a crazed conversation with the dummies before stabbing them and shouting a stream-of-consciousness monologue. He plays The Red Flag on another, unbroken violin, and leaves. The club secretary restarts the bingo.\n\nThe comedians are back in the classroom after the show. Samuels and McBrain attack Price for his surrealist routine, while Connor, Ged and Phil feel dejected after their performances. Challenor enters and assesses the men act by act. Connor and the Murray brothers are admonished, while Samuels and McBrain are praised for their stereotyped jokes that titillate the audience. He reserves the strongest condemnation for Price, who he describes as \"aggressively unfunny\" and \"repulsive\". After summarising, Challenor reveals that he will take Samuels and McBrain under his wing, and exits. Most of the men leave for the pub, and only Waters, Price and Mr Patel remain. Waters tells Price that his act was brilliant, and goes on to tell an emotionally charged anecdote about performing comedy during the Second World War in Bielefeld. Price leaves, the men parting on good terms. Finally, Mr Patel tells a joke to Waters, and they exit the classroom."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Comedians
 
 *Original play · opened 28 November 1976 at the Music Box Theatre, New York*
+
+## Summary
+
+Comedians is a play by Trevor Griffiths, set in a Manchester evening class for aspiring working-class comedians. It was first performed at the Nottingham Playhouse on 20 February 1975, in a production directed by Richard Eyre. The cast included Jonathan Pryce as the main character, Gethin Price, Stephen Rea and the comedian and music hall performer Jimmy Jewel as the teacher. The play deals with political issues such as sexism and racism.
 
 ## Run
 
@@ -34,27 +239,44 @@ sources:
 | Previewed from | — |
 | Closed | 1977-04-03 |
 | Performances | 145 |
-| Theatre | Music Box Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Bert Challenor | Rex Robbins |
-| Caretaker | John Clark, Norman Allen |
+| Caretaker | John Clark |
+| Caretaker | Norman Allen |
 | Club Secretary - M.C. | Robert Gerringer |
 | Eddie Waters | Milo O'Shea |
 | Ged Murray | John Lithgow |
 | George McBrain | Larry Lamb |
 | Gethin Price | Jonathan Pryce |
-| Mick Connor | Jarlath Conroy, Jonathan Hogan |
-| Mr. Patel | Brian FAIZUL Khan, Jayant Blue |
+| Mick Connor | Jarlath Conroy |
+| Mick Connor | Jonathan Hogan |
+| Mr. Patel | Brian FAIZUL Khan |
+| Mr. Patel | Jayant Blue |
 | Phil Murray | Jeffrey DeMunn |
 | Sammy Samuels | David Margulies |
 | Teddy | Armand Assante |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -88,6 +310,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Brian FAIZUL Khan |
 | production stage manager | Nina Seely |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,17 +324,38 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Trevor Griffiths |
 | theatre owner | Select Theatres Corporation |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play opens in a classroom on a rainy night, where the school caretaker is cleaning graffiti off a blackboard. Gethin Price, a young man, enters and begins to shave. One by one, Phil Murray, George McBrain, Sammy Samuels and Mick Connor file into the room, as they discuss their outfits for later that night. Eddie Waters, the teacher of their stand-up comedy evening class, comes in. Eventually Ged Murray completes the class, and they swap jokes and begin to warm up. Later on, they will perform in front of Bert Challenor, the president of the Comedy Federation, who has come up from London to scout for talent. Waters takes exception to a misogynistic rhyme told by Price, and takes the opportunity to denounce sexist, racist and other such forms of comedy, explaining that they feed on ignorance and "starve the audience". Mr Patel, an Asian man, walks into the room, having mistaken this class for a different one. Waters welcomes him and allows him to stay in the room. Waters then makes the stand-ups recount a serious story from their past, creating a tense and emotional atmosphere. Breaking into this, Challenor enters and greets the men who will perform for him tonight. He gives some words of advice about what he is looking for, in stark contradiction to the lessons Waters has been trying to teach, and leaves. In his wake, the men have frantic arguments over whether to change their act to please the scout.
+
+The action moves to the club, the scene of the men's performances. First on is Mick Connor, who delivers a routine based on his identity as an Irishman in England, staying true to his previous stand-up. Next up is Sammy Samuels, who offers a fast-paced collection of jokes about women and sex, as well as satirising his Jewishness. He has sold out for a shot at fame. Thirdly, the brothers Ged and Phil Murray begin a chaotic performance in which they have an argument onstage about their act, resulting in a dismal failure. Then George McBrain tells a range of racist and sexist jokes. Lastly, Gethin Price comes carrying a tiny violin and bow, dressed in a bizarre mime-style outfit. After crushing the violin, he launches into a kata and other kung fu exercises. Two shop mannequins, a man and woman, are illuminated in the corner. Price begins a crazed conversation with the dummies before stabbing them and shouting a stream-of-consciousness monologue. He plays The Red Flag on another, unbroken violin, and leaves. The club secretary restarts the bingo.
+
+The comedians are back in the classroom after the show. Samuels and McBrain attack Price for his surrealist routine, while Connor, Ged and Phil feel dejected after their performances. Challenor enters and assesses the men act by act. Connor and the Murray brothers are admonished, while Samuels and McBrain are praised for their stereotyped jokes that titillate the audience. He reserves the strongest condemnation for Price, who he describes as "aggressively unfunny" and "repulsive". After summarising, Challenor reveals that he will take Samuels and McBrain under his wing, and exits. Most of the men leave for the pub, and only Waters, Price and Mr Patel remain. Waters tells Price that his act was brilliant, and goes on to tell an emotionally charged anecdote about performing comedy during the Second World War in Bielefeld. Price leaves, the men parting on good terms. Finally, Mr Patel tells a joke to Waters, and they exit the classroom.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Comedians (play)](https://en.wikipedia.org/wiki/Comedians_%28play%29) (CC BY-SA).

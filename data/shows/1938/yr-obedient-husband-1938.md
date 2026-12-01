@@ -1,25 +1,223 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318265"
 title: "Yr. Obedient Husband"
 slug: "yr-obedient-husband-1938"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1938-01-10"
-closing_date: null
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1938-01-10"
+  closing: null
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1938-01-10"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Thomas Howe, M.P."
+      performer: "A J Herbert"
+      person_id: "233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mistress Binns"
+      performer: "Brenda Forbes"
+      person_id: "12713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Scurlock"
+      performer: "May Whitty"
+      person_id: "20571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Howe"
+      performer: "Ethel Morrison"
+      person_id: "32141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prue"
+      performer: "Florence Eldridge"
+      person_id: "34019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Steele"
+      performer: "Fredric March"
+      person_id: "37122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Podd"
+      performer: "Frieda Altman"
+      person_id: "37158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrick"
+      performer: "Harold Thomas"
+      person_id: "43452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Envil"
+      performer: "Helena Glenn"
+      person_id: "45733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph Addison"
+      performer: "J W Austin"
+      person_id: "49800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Gay"
+      performer: "John Pickard"
+      person_id: "58343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Warwick Mrs. Addison"
+      performer: "Katherine Stewart"
+      person_id: "62394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Envil"
+      performer: "Leslie Austen"
+      person_id: "66644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth"
+      performer: "Marilyn Jolie"
+      person_id: "73847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Partridge"
+      performer: "Martin Wolfson"
+      person_id: "75392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Finch"
+      performer: "Montgomery Clift"
+      person_id: "81750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Silas Pennyfield"
+      performer: "Walter Jones"
+      person_id: "109142"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "John Cromwell"
+      person_id: "57187"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "producer"
+      name: "Inc. Marwell Production"
+      person_id: "75502"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Yr. Obedient Husband
@@ -34,8 +232,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 8 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,7 +263,15 @@ sources:
 | Silas Pennyfield | Walter Jones |
 | Thomas Howe, M.P. | A J Herbert |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,25 +291,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Inc. Marwell Production |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Horace Jackson |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

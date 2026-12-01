@@ -1,30 +1,260 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321704"
 title: "Moonchildren"
 slug: "moonchildren-1972"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1972-02-21"
-closing_date: "1972-03-04"
-preview_date: null
-performances: 16
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1972-02-21"
+  closing: "1972-03-04"
+counts:
+  previews: null
+  performances: 16
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1972-02-21"
+      end: "1972-03-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Shelly"
+      performer: "Cara Duff MacCormick"
+      person_id: "14172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norman"
+      performer: "Christopher Guest"
+      person_id: "18085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph"
+      performer: "Donegan Smith"
+      person_id: "24418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cootie (Mel)"
+      performer: "Ed Hermann"
+      person_id: "26576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cootie's Father"
+      performer: "George Curley"
+      person_id: "38561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shelly"
+      performer: "Gretchen Corbett"
+      person_id: "42061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Rettie (Job)"
+      performer: "James Woods"
+      person_id: "52310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kathy"
+      performer: "Jill Eikenberry"
+      person_id: "55380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike"
+      performer: "Kevin Conway"
+      person_id: "63616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bream"
+      performer: "Louis Zorich"
+      person_id: "69312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth"
+      performer: "Maureen Anderman"
+      person_id: "77056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milkman"
+      performer: "Michael Tucker"
+      person_id: "79243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Effing"
+      performer: "Peter Alzado"
+      person_id: "88998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Willis"
+      performer: "Robert Prosky"
+      person_id: "94683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucky"
+      performer: "Ron McLarty"
+      person_id: "95650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle Murry"
+      performer: "Salem Ludwig"
+      person_id: "97843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick"
+      performer: "Stephen Collins"
+      person_id: "101227"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "design"
+      role: "costume designer"
+      name: "Marjorie Slaiman"
+      person_id: "74494"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "scenic designer"
+      name: "William Ritman"
+      person_id: "111395"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (in association with)"
+      name: "Byron Goldman"
+      person_id: "13634"
+    - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "producer (by arrangement with)"
+      name: "Martin Rosen"
+      person_id: "75345"
+    - role: "associate producer"
+      name: "Samuel Liff"
+      person_id: "98381"
+  crew:
+    - role: "production stage manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "stage manager"
+      name: "George Curley"
+      person_id: "38561"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Moonchildren"
+  url: "https://en.wikipedia.org/wiki/Moonchildren"
+  pageid: 21982300
+  match_score: 4
+  summary: "Moonchildren (originally titled Cancer) is a play by Brooklyn-based playwright Michael Weller.  The play chronicles a year in the life of the \"moonchildren\" referred to in the title: eight college students living communally together in an off-campus attic in the mid-1960s."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Moonchildren
 
 *Original play · opened 21 February 1972 at the Royale Theatre, New York*
+
+## Summary
+
+Moonchildren (originally titled Cancer) is a play by Brooklyn-based playwright Michael Weller.  The play chronicles a year in the life of the "moonchildren" referred to in the title: eight college students living communally together in an off-campus attic in the mid-1960s.
 
 ## Run
 
@@ -34,8 +264,14 @@ sources:
 | Previewed from | — |
 | Closed | 1972-03-04 |
 | Performances | 16 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -55,10 +291,19 @@ sources:
 | Norman | Christopher Guest |
 | Ralph | Donegan Smith |
 | Ruth | Maureen Anderman |
-| Shelly | Cara Duff MacCormick, Gretchen Corbett |
+| Shelly | Cara Duff MacCormick |
+| Shelly | Gretchen Corbett |
 | Uncle Murry | Salem Ludwig |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -92,23 +337,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Alan Hall |
 | stage manager | George Curley |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Michael Weller |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Moonchildren](https://en.wikipedia.org/wiki/Moonchildren) (CC BY-SA).

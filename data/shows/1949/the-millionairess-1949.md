@@ -1,31 +1,118 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321071"
 title: "The Millionairess"
 slug: "the-millionairess-1949"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1949-04-06"
-closing_date: "1949-04-17"
-preview_date: null
-performances: 13
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "President Theatre"
-  city: "New York"
-  id: "7220"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1949-04-06"
+  closing: "1949-04-17"
+counts:
+  previews: null
+  performances: 13
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "President Theatre"
+      city: "New York"
+      start: "1949-04-06"
+      end: "1949-04-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast: []
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Benno D Frank"
+      person_id: "9489"
+    - department: "design"
+      role: "scenic designer"
+      name: "Julian Casey"
+      person_id: "61058"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Millionairess (play)"
+  url: "https://en.wikipedia.org/wiki/The_Millionairess_%28play%29"
+  pageid: 34747833
+  match_score: 8
+  summary: "The Millionairess is a play written in 1936 by George Bernard Shaw. It tells the story of Epifania, a spoilt heiress, and her search for a suitor.\nShaw wrote the play in 1936 expressly for Edith Evans. Evans rejected the role, calling it \"too icy\".  However, she did act the part in 1940, in a pre-London production tour in the provinces."
+  plot: "Epifania Ognisanti di Parerga, the richest woman in England (and possibly Europe), barges into the offices of solicitor Julius Sagamore wanting him to draw out a will leaving everything to her husband Alistair Fitzfassenden (an amateur tennis and boxing champion), and states that after the will is signed, she intends to kill herself.  Sagamore manages to get her to calm down, and she explains her circumstances: before her father died and left her thirty million pounds, he had made her promise that if any man wanted to marry her, she was to give him one hundred fifty pounds and six months to turn it into fifty thousand; if the man failed, she was never to see him again.  Alistair succeeded (by co-producing a hit play), but the marriage has since imploded to the point where Alistair is having a relationship with Patricia Smith (nicknamed \"Polly Seedy-Stockings\") and Epifania is spending time with Adrian Blenderbland (a self-styled intellectual and inveterate gourmand). Alistair and Polly arrive at Sagamore's office while Epifania is there wanting to discuss a possible separation between Alistair and Epifania, and Blenderbland also turns up also wanting to consult Sagamore. After a confusing consultation in which nothing gets resolved, Epifania leaves with Blenderbland to have lunch somewhere in the country and Alistair and Polly leave together (with Polly telling Sagamore that she fully intends to have Alistair for her own).\n\nEpifania and Blenderbland are at a rather run-down riverside establishment having just finished lunch.  Epifania is cheerful, but Blenderbland is totally \"out of temper\" because of the horrible meal he has just had to endure.  His bad mood leads to harsh words between the two, and when Blenderbland makes disparaging remarks about Epifania's late father (whom she still worships), she uses her knowledge of and skill at judo to throw him not only all over the room but down the stairs, after which she collapses in hysterics. She is found in that condition by an Egyptian doctor, who, seeing that her fit has subsided, rushes to Blenderbland's aid instead of staying with her (much to her astonishment) and later returns to inform her that the landlord is taking Blenderbland to the local hospital in her car.  She becomes fascinated by the doctor and insists that he become her doctor, which he refuses. Her feminine wiles also have no effect on him, since \"Women are neither interesting nor attractive to me except when they are ill. I know too much about them, inside and out,\" and he is completely dedicated to his work; however, as a case she does interest him. As they talk, Epifania becomes extremely interested in the doctor and tells him point-blank that she wants to marry him, She starts to tell him about her father's test, but he interrupts her to inform her that his late mother had made him promise to impose a similar test on any woman who wanted to marry him: he is supposed to give the woman two hundred piastres (approximately thirty shillings or one and a half pounds) and she is to make her living for six months with only that money and the clothes she is currently wearing.  Epifania accepts the challenge (even though he has to borrow the two hundred piastres from her) and arranges for him to get the one hundred fifty pounds.  She departs, leaving the doctor to wonder if she's not one of Allah's jokes on humanity (and on himself in particular).\n\nEpifania tries to get work at a sweatshop somewhere in London, but the owner and his wife are scared that she’s really a labor Inspector and try to bribe her off.  In the course of their conversation, Epifania learns not only about the workings of the sweatshop but also the conditions most female workers have to exist under.  She begins to suggest certain ideas to cut out the middlemen that the owner and his wife have to deal with and how the operation can be upgraded to make it more profitable for everyone. Epifania leaves (not finding much of a challenge for her here) …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-cast"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No cast credits recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Millionairess
 
 *Original play · opened 06 April 1949 at the President Theatre, New York*
+
+## Summary
+
+The Millionairess is a play written in 1936 by George Bernard Shaw. It tells the story of Epifania, a spoilt heiress, and her search for a suitor.
+Shaw wrote the play in 1936 expressly for Edith Evans. Evans rejected the role, calling it "too icy".  However, she did act the part in 1940, in a pre-London production tour in the provinces.
 
 ## Run
 
@@ -35,8 +122,26 @@ sources:
 | Previewed from | — |
 | Closed | 1949-04-17 |
 | Performances | 13 |
-| Theatre | President Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | President Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
+
+## Cast
+
+No cast credits recorded.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -56,25 +161,54 @@ sources:
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | George Bernard Shaw |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Epifania Ognisanti di Parerga, the richest woman in England (and possibly Europe), barges into the offices of solicitor Julius Sagamore wanting him to draw out a will leaving everything to her husband Alistair Fitzfassenden (an amateur tennis and boxing champion), and states that after the will is signed, she intends to kill herself.  Sagamore manages to get her to calm down, and she explains her circumstances: before her father died and left her thirty million pounds, he had made her promise that if any man wanted to marry her, she was to give him one hundred fifty pounds and six months to turn it into fifty thousand; if the man failed, she was never to see him again.  Alistair succeeded (by co-producing a hit play), but the marriage has since imploded to the point where Alistair is having a relationship with Patricia Smith (nicknamed "Polly Seedy-Stockings") and Epifania is spending time with Adrian Blenderbland (a self-styled intellectual and inveterate gourmand). Alistair and Polly arrive at Sagamore's office while Epifania is there wanting to discuss a possible separation between Alistair and Epifania, and Blenderbland also turns up also wanting to consult Sagamore. After a confusing consultation in which nothing gets resolved, Epifania leaves with Blenderbland to have lunch somewhere in the country and Alistair and Polly leave together (with Polly telling Sagamore that she fully intends to have Alistair for her own).
+
+Epifania and Blenderbland are at a rather run-down riverside establishment having just finished lunch.  Epifania is cheerful, but Blenderbland is totally "out of temper" because of the horrible meal he has just had to endure.  His bad mood leads to harsh words between the two, and when Blenderbland makes disparaging remarks about Epifania's late father (whom she still worships), she uses her knowledge of and skill at judo to throw him not only all over the room but down the stairs, after which she collapses in hysterics. She is found in that condition by an Egyptian doctor, who, seeing that her fit has subsided, rushes to Blenderbland's aid instead of staying with her (much to her astonishment) and later returns to inform her that the landlord is taking Blenderbland to the local hospital in her car.  She becomes fascinated by the doctor and insists that he become her doctor, which he refuses. Her feminine wiles also have no effect on him, since "Women are neither interesting nor attractive to me except when they are ill. I know too much about them, inside and out," and he is completely dedicated to his work; however, as a case she does interest him. As they talk, Epifania becomes extremely interested in the doctor and tells him point-blank that she wants to marry him, She starts to tell him about her father's test, but he interrupts her to inform her that his late mother had made him promise to impose a similar test on any woman who wanted to marry him: he is supposed to give the woman two hundred piastres (approximately thirty shillings or one and a half pounds) and she is to make her living for six months with only that money and the clothes she is currently wearing.  Epifania accepts the challenge (even though he has to borrow the two hundred piastres from her) and arranges for him to get the one hundred fifty pounds.  She departs, leaving the doctor to wonder if she's not one of Allah's jokes on humanity (and on himself in particular).
+
+Epifania tries to get work at a sweatshop somewhere in London, but the owner and his wife are scared that she’s really a labor Inspector and try to bribe her off.  In the course of their conversation, Epifania learns not only about the workings of the sweatshop but also the conditions most female workers have to exist under.  She begins to suggest certain ideas to cut out the middlemen that the owner and his wife have to deal with and how the operation can be upgraded to make it more profitable for everyone. Epifania leaves (not finding much of a challenge for her here) …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-cast`, `no-understudies`
+Flags: `no-cast`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Millionairess (play)](https://en.wikipedia.org/wiki/The_Millionairess_%28play%29) (CC BY-SA).

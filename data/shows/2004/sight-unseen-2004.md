@@ -1,30 +1,271 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11475"
 title: "Sight Unseen"
 slug: "sight-unseen-2004"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2004-05-25"
-closing_date: "2004-07-25"
-preview_date: null
-performances: 70
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Biltmore Theatre"
-  city: "New York"
-  id: "5199"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2004-05-25"
+  closing: "2004-07-25"
+counts:
+  previews: null
+  performances: 70
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Biltmore Theatre"
+      city: "New York"
+      start: "2004-05-25"
+      end: "2004-07-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Grete"
+      performer: "Ana Reeder"
+      person_id: "4469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jonathan Waxman"
+      performer: "Ben Shenkman"
+      person_id: "9297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick"
+      performer: "Byron Jennings"
+      person_id: "13638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jonathan Waxman"
+      performer: "J Anthony Crane"
+      person_id: "49249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patricia"
+      performer: "Kate Forbes"
+      person_id: "62031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patricia"
+      performer: "Laura Linney"
+      person_id: "64959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick"
+      performer: "Paul DeBoy"
+      person_id: "87547"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "mtc director of development"
+      name: "Andrew D Hamingson"
+      person_id: "4683"
+    - department: "direction"
+      role: "mtc director of marketing"
+      name: "Debra A Waxman"
+      person_id: "22722"
+    - department: "direction"
+      role: "mtc production manager / director of capital projects"
+      name: "Michael R Moody"
+      person_id: "79086"
+    - department: "direction"
+      role: "mtc director of artistic development"
+      name: "Paige Evans"
+      person_id: "86564"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Chad Owens"
+      person_id: "15775"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "wig designer"
+      name: "Chuck LaPointe"
+      person_id: "18219"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "D M Wood"
+      person_id: "20355"
+    - department: "design"
+      role: "scenic designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "costume designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "sound designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Ryan Rumery"
+      person_id: "97556"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Denise Yaney"
+      person_id: "22988"
+    - role: "production stage manager"
+      name: "Roy Harris"
+      person_id: "96547"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2004-05-09"
+  last_week: "2004-07-25"
+  weeks: 12
+  total_gross: 2724614
+  total_attendance: 50622
+  total_performances: 70
+  average_ticket: 53.82
+  average_capacity_pct: 85.4
+  best_week: "2004-07-11"
+  best_week_gross: 268960
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2004-05-09"
+      gross: 119032
+      attendance: 2536
+      capacity_pct: 78.03
+      performances: 0
+    - week: "2004-05-16"
+      gross: 206267
+      attendance: 4305
+      capacity_pct: 82.79
+      performances: 0
+    - week: "2004-05-23"
+      gross: 202446
+      attendance: 4134
+      capacity_pct: 79.5
+      performances: 0
+    - week: "2004-05-30"
+      gross: 177792
+      attendance: 3292
+      capacity_pct: 63.31
+      performances: 8
+    - week: "2004-06-06"
+      gross: 233488
+      attendance: 4459
+      capacity_pct: 85.75
+      performances: 8
+    - week: "2004-06-13"
+      gross: 255931
+      attendance: 4645
+      capacity_pct: 89.33
+      performances: 8
+    - week: "2004-06-20"
+      gross: 262580
+      attendance: 4774
+      capacity_pct: 91.81
+      performances: 8
+    - week: "2004-06-27"
+      gross: 268246
+      attendance: 4871
+      capacity_pct: 93.67
+      performances: 8
+    - week: "2004-07-04"
+      gross: 259853
+      attendance: 4809
+      capacity_pct: 92.48
+      performances: 8
+    - week: "2004-07-11"
+      gross: 268960
+      attendance: 4889
+      capacity_pct: 94.02
+      performances: 8
+    - week: "2004-07-18"
+      gross: 215683
+      attendance: 3703
+      capacity_pct: 81.38
+      performances: 7
+    - week: "2004-07-25"
+      gross: 254336
+      attendance: 4205
+      capacity_pct: 92.42
+      performances: 7
+wikipedia:
+  title: "Sight Unseen (play)"
+  url: "https://en.wikipedia.org/wiki/Sight_Unseen_%28play%29"
+  pageid: 21135968
+  match_score: 13
+  summary: "Sight Unseen is a play by Donald Margulies. The play premiered at South Coast Repertory in 1991, and then was produced Off-Broadway in 1992 and on Broadway in 2004."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Sight Unseen
 
 *Original play · opened 25 May 2004 at the Biltmore Theatre, New York*
+
+## Summary
+
+Sight Unseen is a play by Donald Margulies. The play premiered at South Coast Repertory in 1991, and then was produced Off-Broadway in 1992 and on Broadway in 2004.
 
 ## Run
 
@@ -34,19 +275,36 @@ sources:
 | Previewed from | — |
 | Closed | 2004-07-25 |
 | Performances | 70 |
-| Theatre | Biltmore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Biltmore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Grete | Ana Reeder |
-| Jonathan Waxman | Ben Shenkman, J Anthony Crane |
-| Nick | Byron Jennings, Paul DeBoy |
-| Patricia | Kate Forbes, Laura Linney |
+| Jonathan Waxman | J Anthony Crane |
+| Jonathan Waxman | Ben Shenkman |
+| Nick | Byron Jennings |
+| Nick | Paul DeBoy |
+| Patricia | Kate Forbes |
+| Patricia | Laura Linney |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -88,6 +346,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +359,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 2004-05-09 |
+| Last report | 2004-07-25 |
+| Total gross | $2,724,614 |
+| Paid attendance | 50,622 |
+| Reported performances | 70 |
+| Average ticket | $53.82 |
+| Average capacity | 85.4% |
+| Best week | 2004-07-11 · $268,960 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Sight Unseen (play)](https://en.wikipedia.org/wiki/Sight_Unseen_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

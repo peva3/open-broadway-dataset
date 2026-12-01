@@ -1,30 +1,372 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3243"
 title: "Anything Goes"
 slug: "anything-goes-2002"
+aliases:
+  - "Bon Voyage (working title)"
 show_type: "musical"
 production_type: "revival"
-opening_date: "2002-04-01"
-closing_date: "2002-04-01"
-preview_date: null
-performances: 1
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2002-04-01"
+  closing: "2002-04-01"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "2002-04-01"
+      end: "2002-04-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble/Other Roles"
+      performer: "Allyson Tucker"
+      person_id: "3907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Evelyn Oakleigh"
+      performer: "Boyd Gaines"
+      person_id: "12539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Brad Anderson"
+      person_id: "12556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Brian O'Brien"
+      person_id: "12922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minister"
+      performer: "Bruce Dow"
+      person_id: "13158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Danette Holden"
+      person_id: "20841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Purser"
+      performer: "David Hibbard"
+      person_id: "21844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reno's Angel"
+      performer: "Debra Denys Smith"
+      person_id: "22727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Evangeline Harcourt"
+      performer: "Elizabeth Hubbard"
+      person_id: "29614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Eric Chan"
+      person_id: "31127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Crocker"
+      performer: "Howard McGillin"
+      person_id: "47485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Chantey Quartet"
+      performer: "Jeff Williams"
+      person_id: "54244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "\"ii\" Jeff Williams"
+      person_id: "54245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reno's Angel"
+      performer: "Jennifer Frankel"
+      person_id: "54524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reno's Angel"
+      performer: "Jennifer Paige Chambers"
+      person_id: "54580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elisha J. Whitney"
+      performer: "John Cunningham"
+      person_id: "57197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain"
+      performer: "John Jellison"
+      person_id: "57838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hope Harcourt"
+      performer: "Kaitlin Hopkins"
+      person_id: "61699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Chantey Quartet"
+      performer: "Kevyn Morrow"
+      person_id: "63734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ship's Passenger"
+      performer: "Kim Varhola"
+      person_id: "63828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Erma"
+      performer: "Linda Hart"
+      person_id: "67759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Marc Oka"
+      person_id: "72035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moonface Martin"
+      performer: "Michael McGrath"
+      person_id: "78970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reno Sweeney"
+      performer: "Patti LuPone"
+      person_id: "87355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Randy Bobish"
+      person_id: "91352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reno's Angel"
+      performer: "Renée Klapmeyer"
+      person_id: "92270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Rich Ceraulo"
+      person_id: "92434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "G-Man # 2"
+      performer: "Rod McCune"
+      person_id: "95264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ship's Passenger"
+      performer: "Sara Gettelfinger"
+      person_id: "98626"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "musical director"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "orchestrator"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Tom Fay"
+      person_id: "105383"
+    - department: "direction"
+      role: "lct director of development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "director"
+      name: "Robert Longbottom"
+      person_id: "94441"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Robert Tatad"
+      person_id: "94880"
+    - department: "direction"
+      role: "lct director of marketing & special projects"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "associate director"
+      name: "Tom Kosis"
+      person_id: "105474"
+    - department: "design"
+      role: "poster designer"
+      name: "James McMullan"
+      person_id: "51906"
+    - department: "design"
+      role: "lighting designer"
+      name: "Phil Monat"
+      person_id: "89603"
+    - department: "design"
+      role: "sound designer"
+      name: "Scott Stauffer"
+      person_id: "99066"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tony Walton"
+      person_id: "105987"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "assistant stage manager"
+      name: "Ilyse Bosch"
+      person_id: "48170"
+    - role: "lct production manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "production stage manager"
+      name: "Perry Cline"
+      person_id: "88933"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Anything Goes"
+  url: "https://en.wikipedia.org/wiki/Anything_Goes"
+  pageid: 393674
+  match_score: 7
+  summary: "Anything Goes is a musical with music and lyrics by Cole Porter. The original book was a collaborative effort by Guy Bolton and P. G. Wodehouse, revised considerably by the team of Howard Lindsay and Russel Crouse. The story concerns madcap antics aboard an ocean liner bound from New York to London. Billy Crocker is a stowaway in love with heiress Hope Harcourt, who is engaged to Lord Evelyn Oakleigh. Nightclub singer Reno Sweeney and Public Enemy Number 13, \"Moonface\" Martin, aid Billy in his quest to win Hope. Songs introduced that later became pop and jazz standards are \"Anything Goes\", \"You're the Top\", \"All Through the Night\", and \"I Get a Kick Out of You\".\nSince its November 21, 1934 debut at the Alvin Theatre (now known as the Neil Simon Theatre) on Broadway, the musical has been revived several times in the United States and Britain. It has been adapted for film three times (in 1936, 1956 and a filmed version of a stage production in 2021), and adapted for television also three times (in 1950, 1954 and 1962). The musical has long been a popular choice for school and community productions."
+  plot: "Five versions of the libretto of Anything Goes exist: the original 1934 libretto, the 1962 off-Broadway revival libretto, the 1987 revival libretto, the 2011 revival libretto, and the 2022 revised libretto. The story has been revised, though all involve similar romantic complications aboard the SS American and feature the same major characters. The score has been altered, with some songs cut and others reassigned to different scenes and characters, and augmented with various Porter songs from other shows."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Anything Goes
 
 *Revival musical · opened 01 April 2002 at the Vivian Beaumont Theatre, New York*
+
+## Summary
+
+Anything Goes is a musical with music and lyrics by Cole Porter. The original book was a collaborative effort by Guy Bolton and P. G. Wodehouse, revised considerably by the team of Howard Lindsay and Russel Crouse. The story concerns madcap antics aboard an ocean liner bound from New York to London. Billy Crocker is a stowaway in love with heiress Hope Harcourt, who is engaged to Lord Evelyn Oakleigh. Nightclub singer Reno Sweeney and Public Enemy Number 13, "Moonface" Martin, aid Billy in his quest to win Hope. Songs introduced that later became pop and jazz standards are "Anything Goes", "You're the Top", "All Through the Night", and "I Get a Kick Out of You".
+Since its November 21, 1934 debut at the Alvin Theatre (now known as the Neil Simon Theatre) on Broadway, the musical has been revived several times in the United States and Britain. It has been adapted for film three times (in 1936, 1956 and a filmed version of a stage production in 2021), and adapted for television also three times (in 1950, 1954 and 1962). The musical has long been a popular choice for school and community productions.
 
 ## Run
 
@@ -34,8 +376,14 @@ sources:
 | Previewed from | — |
 | Closed | 2002-04-01 |
 | Performances | 1 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,23 +392,38 @@ sources:
 | Billy Crocker | Howard McGillin |
 | Captain | John Jellison |
 | Elisha J. Whitney | John Cunningham |
-| Ensemble/Other Roles | "ii" Jeff Williams, Allyson Tucker, Eric Chan, Marc Oka, Randy Bobish |
+| Ensemble/Other Roles | Eric Chan |
+| Ensemble/Other Roles | Allyson Tucker |
+| Ensemble/Other Roles | "ii" Jeff Williams |
+| Ensemble/Other Roles | Marc Oka |
+| Ensemble/Other Roles | Randy Bobish |
 | Erma | Linda Hart |
 | G-Man # 2 | Rod McCune |
 | Girl | Danette Holden |
 | Hope Harcourt | Kaitlin Hopkins |
 | Lord Evelyn Oakleigh | Boyd Gaines |
-| Member of the Chantey Quartet | Jeff Williams, Kevyn Morrow |
+| Member of the Chantey Quartet | Jeff Williams |
+| Member of the Chantey Quartet | Kevyn Morrow |
 | Minister | Bruce Dow |
 | Moonface Martin | Michael McGrath |
 | Mrs. Evangeline Harcourt | Elizabeth Hubbard |
 | Purser | David Hibbard |
 | Reno Sweeney | Patti LuPone |
-| Reno's Angel | Debra Denys Smith, Jennifer Frankel, Jennifer Paige Chambers, Renée Klapmeyer |
-| Sailor | Brad Anderson, Brian O'Brien, Rich Ceraulo |
-| Ship's Passenger | Kim Varhola, Sara Gettelfinger |
+| Reno's Angel | Debra Denys Smith |
+| Reno's Angel | Jennifer Frankel |
+| Reno's Angel | Jennifer Paige Chambers |
+| Reno's Angel | Renée Klapmeyer |
+| Sailor | Brad Anderson |
+| Sailor | Brian O'Brien |
+| Sailor | Rich Ceraulo |
+| Ship's Passenger | Kim Varhola |
+| Ship's Passenger | Sara Gettelfinger |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -110,6 +473,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | lct production manager | Jeff Hamlin |
 | production stage manager | Perry Cline |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -120,17 +487,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter (revised book) | Howard Lindsay |
 | music contractor | "Red" Seymour Press |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Five versions of the libretto of Anything Goes exist: the original 1934 libretto, the 1962 off-Broadway revival libretto, the 1987 revival libretto, the 2011 revival libretto, and the 2022 revised libretto. The story has been revised, though all involve similar romantic complications aboard the SS American and feature the same major characters. The score has been altered, with some songs cut and others reassigned to different scenes and characters, and augmented with various Porter songs from other shows.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Anything Goes](https://en.wikipedia.org/wiki/Anything_Goes) (CC BY-SA).

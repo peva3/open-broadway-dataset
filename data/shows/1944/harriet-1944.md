@@ -1,25 +1,282 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321899"
 title: "Harriet"
 slug: "harriet-1944"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1944-09-27"
-closing_date: "1944-10-05"
-preview_date: null
-performances: 11
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "City Center"
-  city: "New York"
-  id: "7191"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1944-09-27"
+  closing: "1944-10-05"
+counts:
+  previews: null
+  performances: 11
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "City Center"
+      city: "New York"
+      start: "1944-09-27"
+      end: "1944-10-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Auntie Zeb"
+      performer: "Alberta Perkins"
+      person_id: "2319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas Beecher"
+      performer: "Archie Smith"
+      person_id: "6486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Haley"
+      performer: "Benedict MacQuarrie"
+      person_id: "9361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sukey"
+      performer: "Edna Thomas"
+      person_id: "27563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Wycherly"
+      performer: "Elmer Lehr"
+      person_id: "30162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabella Beecher"
+      performer: "Ethel Craft"
+      person_id: "31983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harriet Beecher Stowe"
+      performer: "\"i\" Helen Hayes"
+      person_id: "45267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Tuttle"
+      performer: "Henry Craig Neslo"
+      person_id: "46063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgie Stowe"
+      performer: "Jean Lewis"
+      person_id: "53630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Beecher"
+      performer: "John Hayes"
+      person_id: "57679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerusha Pantry"
+      performer: "John O'Connor"
+      person_id: "58250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eliza Stowe"
+      performer: "Lenore Wade"
+      person_id: "66026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Beecher Perkins"
+      performer: "Martha Jones"
+      person_id: "75107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Celestine"
+      performer: "Mildred Taswell"
+      person_id: "79902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Freddie Stowe"
+      performer: "Peter Griffith"
+      person_id: "89192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane"
+      performer: "Philippa Bevans"
+      person_id: "89881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hatty Stowe"
+      performer: "Phyllis Rene Campbell"
+      person_id: "90100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freddie Stowe"
+      performer: "Ralph Douglas"
+      person_id: "91045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Beecher"
+      performer: "Ralph Stantley"
+      person_id: "91190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Ward Beecher"
+      performer: "Richard Wilder"
+      person_id: "93264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Calvin Stowe"
+      performer: "Robert Emhardt"
+      person_id: "94055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Lyman Beecher"
+      performer: "Robert Harrison"
+      person_id: "94219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lowell Denton"
+      performer: "Robert North"
+      person_id: "94603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Beecher"
+      performer: "Val Wrenne"
+      person_id: "106543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Hobbes"
+      performer: "Virginia Dyer"
+      person_id: "107857"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - department: "design"
+      role: "costume designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "scenic designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+  producers:
+    - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Harriet
@@ -34,8 +291,14 @@ sources:
 | Previewed from | — |
 | Closed | 1944-10-05 |
 | Performances | 11 |
-| Theatre | City Center |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | City Center, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -67,7 +330,15 @@ sources:
 | William Beecher | John Hayes |
 | Young Freddie Stowe | Peter Griffith |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -88,24 +359,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Gilbert Miller |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Florence Ryerson |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

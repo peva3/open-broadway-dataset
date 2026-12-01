@@ -1,30 +1,294 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318302"
 title: "The Farmer Takes a Wife"
 slug: "the-farmer-takes-a-wife-1934"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1934-10-30"
-closing_date: null
-preview_date: null
-performances: 104
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "46th Street Theatre"
-  city: "New York"
-  id: "6906"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1934-10-30"
+  closing: null
+counts:
+  previews: null
+  performances: 104
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "46th Street Theatre"
+      city: "New York"
+      start: "1934-10-30"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Howard"
+      performer: "Bert J Norton"
+      person_id: "9874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Otway"
+      performer: "Charles F O'Connor"
+      person_id: "16275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sol Tinker"
+      performer: "Francis Pierlot"
+      person_id: "35063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Calder"
+      performer: "Frank Knight"
+      person_id: "35642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jotham Klore"
+      performer: "Gibbs Penrose"
+      person_id: "40418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dan Harrow"
+      performer: "Henry Fonda"
+      person_id: "46122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fortune Friendly"
+      performer: "Herb Williams"
+      person_id: "46506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Teetham"
+      performer: "James Francis Robertson"
+      person_id: "51527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yazey"
+      performer: "Jay Young"
+      person_id: "53370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riley"
+      performer: "Joe M Fields"
+      person_id: "56392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Fisher"
+      performer: "Joseph Sweeney"
+      person_id: "60048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Molly Larkins"
+      performer: "June Walker"
+      person_id: "61514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gammy Hennessy"
+      performer: "Kate Mayhew"
+      person_id: "62081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucas"
+      performer: "Larry Oliver"
+      person_id: "64766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luke"
+      performer: "Lewis Martin"
+      person_id: "67040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivy"
+      performer: "Mabel Kroman"
+      person_id: "71035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy Gurget"
+      performer: "Margaret Hamilton"
+      person_id: "72447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Della"
+      performer: "Mary McQuade"
+      person_id: "76099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Emory"
+      performer: "Morton L Stevens"
+      person_id: "81939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Weaver"
+      performer: "Ralph Riggs"
+      person_id: "91162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stark"
+      performer: "Robert Ross"
+      person_id: "94755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Howard"
+      performer: "Ruth Gillmore"
+      person_id: "97171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fry"
+      performer: "Walter Ayres"
+      person_id: "108923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conductor"
+      performer: "Wylie Adams"
+      person_id: "112150"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "technical director"
+      name: "Isaac Benesch"
+      person_id: "48851"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Marc Connelly"
+      person_id: "71990"
+    - department: "design"
+      role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers:
+    - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+  crew:
+    - role: "stage manager"
+      name: "Albert Cowles"
+      person_id: "2054"
+    - role: "assistant stage manager"
+      name: "Don Wayne"
+      person_id: "24136"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Farmer Takes a Wife"
+  url: "https://en.wikipedia.org/wiki/The_Farmer_Takes_a_Wife"
+  pageid: 2345689
+  match_score: 9
+  summary: "The Farmer Takes a Wife is a 1934 play by Frank B. Elser and Marc Connelly based on the 1929 novel Rome Haul by Walter D. Edmonds. It was well-received upon its opening night on Broadway on October 30, 1934, at the 46th Street Theatre. The production was directed by Marc Connelly, used set designs by Donald Oenslager, and starred Henry Fonda as Dan Harrow and June Walker as Molly Larkins. It ran for 104 performances, closing on January 16, 1935."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Farmer Takes a Wife
 
 *Original play · opened 30 October 1934 at the 46th Street Theatre, New York*
+
+## Summary
+
+The Farmer Takes a Wife is a 1934 play by Frank B. Elser and Marc Connelly based on the 1929 novel Rome Haul by Walter D. Edmonds. It was well-received upon its opening night on Broadway on October 30, 1934, at the 46th Street Theatre. The production was directed by Marc Connelly, used set designs by Donald Oenslager, and starred Henry Fonda as Dan Harrow and June Walker as Molly Larkins. It ran for 104 performances, closing on January 16, 1935.
 
 ## Run
 
@@ -34,8 +298,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 104 |
-| Theatre | 46th Street Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | 46th Street Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -66,7 +336,15 @@ sources:
 | Stark | Robert Ross |
 | Yazey | Jay Young |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -96,24 +374,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Don Wayne |
 | stage manager | Albert Cowles |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Frank B Elser |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Farmer Takes a Wife](https://en.wikipedia.org/wiki/The_Farmer_Takes_a_Wife) (CC BY-SA).

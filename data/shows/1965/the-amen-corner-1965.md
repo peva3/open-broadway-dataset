@@ -1,30 +1,226 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321520"
 title: "The Amen Corner"
 slug: "the-amen-corner-1965"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1965-04-15"
-closing_date: "1965-06-26"
-preview_date: "1965-04-08"
-performances: 84
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "1965-04-08"
+  opening: "1965-04-15"
+  closing: "1965-06-26"
+counts:
+  previews: null
+  performances: 84
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1965-04-15"
+      end: "1965-06-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "First Woman"
+      performer: "Amentha Dymally"
+      person_id: "4286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David"
+      performer: "Art Evans"
+      person_id: "6782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Margaret"
+      performer: "Bea Richards"
+      person_id: "8716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Moore"
+      performer: "Brunetta Barnett"
+      person_id: "13271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man"
+      performer: "CP Walker"
+      person_id: "13934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Sally"
+      performer: "Cynthia Belgrave"
+      person_id: "20178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luke"
+      performer: "Frank Silvera"
+      person_id: "35959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Odessa"
+      performer: "Gertrude Jeannette"
+      person_id: "40269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Douglas"
+      performer: "Helen Martin"
+      person_id: "45420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Moore"
+      performer: "Isabel Sanford"
+      person_id: "48941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Jackson"
+      performer: "Josie Dotson"
+      person_id: "60386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Boxer"
+      performer: "Juanita Moore"
+      person_id: "60624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Rice"
+      performer: "Toby Russ"
+      person_id: "105195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Boxer"
+      performer: "Whitman Mayo"
+      person_id: "109798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Woman"
+      performer: "Yvette Hawkins"
+      person_id: "112376"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Frank Silvera"
+      person_id: "35959"
+    - department: "design"
+      role: "scenic designer"
+      name: "Vantile Whitfield"
+      person_id: "106728"
+  producers:
+    - role: "producer"
+      name: "Nat Cole"
+      person_id: "82788"
+  crew:
+    - role: "stage manager"
+      name: "Ed Cambridge"
+      person_id: "26539"
+    - role: "production stage manager"
+      name: "James Gelb"
+      person_id: "51555"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Amen Corner"
+  url: "https://en.wikipedia.org/wiki/The_Amen_Corner"
+  pageid: 6164878
+  match_score: 9
+  summary: "The Amen Corner is a three-act play by James Baldwin. It was Baldwin's first work for the stage following the success of his novel Go Tell It on the Mountain. The drama was first published in 1954, and inspired a short-lived 1983 Broadway musical adaptation with the slightly truncated title, Amen Corner. In the UK, Anton Philips's production of the play at the Tricycle Theatre in 1987 was the first black-produced and directed play to transfer to the West End of London, staged at the Lyric Theatre in Shaftesbury Avenue (12 March – 30 May 1987). Phillips directed a revival of the play, again at The Tricycle, in 1999. The play was revived at the National Theatre in London in the summer of 2013.\nActress Juanita Moore was a friend of both Marlon Brando and Baldwin. She asked Brando to lend Baldwin $75 to write The Amen Corner. The Original Cambridge Players took a Los Angeles premiere of James Baldwin's The Amen Corner to Broadway at the Ethel Barrymore Theater in April 1965. Produced by Maria Cole, the production was directed by Frank Silvera, with Scenic Design by Vantile Whitfield.\nInternet Broadway Database(IBDB) Broadway Cast: Art Evans, Gertude Jeanette, Amentha Dymally, Whitman …"
+  plot: "The play addresses themes of the role of a church in an African-American family and the effect of a poverty born of racial prejudice on an African-American community.\nThe Amen Corner takes place in two settings: a \"corner\" church in Harlem and the apartment dwelling of Margaret Alexander, the church pastor, and of her son, David, and sister Odessa. After giving a fiery Sunday morning sermon, Margaret is confronted by the unexpected arrival of her long-estranged husband, Luke, who collapses from illness shortly thereafter. Their son, David, along with several elders of the congregation, learn from Luke that, while Margaret had led everyone to believe that he had abandoned her with their son years ago, it was in fact Margaret who had left a dysfunctional Luke and pursued a religious life. This information precipitates confrontations between Margaret and her son, her congregation, and her estranged husband, regarding what they perceive as the hypocritical nature of her religious convictions, and the breakup of her family.\nAfter an important conversation with his dying father, David informs Margaret that he is leaving home to pursue his calling as a jazz musician. On his deathbed, Luke declares to Margaret that he has always loved her, and that she should not have left him. Finally, Margaret’s congregation decides to oust her, based on their perception that she unjustly ruined her own family in the name of religion. Only after losing her son, her husband, and her congregation, does Margaret finally realize that she should not have used religion as an excuse to escape the struggles of life and love, but that \"To love the Lord is to love all His children—all of them, everyone!—and suffer with them and rejoice with them and never count the cost!\""
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Amen Corner
 
 *Original play · opened 15 April 1965 at the Ethel Barrymore Theatre, New York*
+
+## Summary
+
+The Amen Corner is a three-act play by James Baldwin. It was Baldwin's first work for the stage following the success of his novel Go Tell It on the Mountain. The drama was first published in 1954, and inspired a short-lived 1983 Broadway musical adaptation with the slightly truncated title, Amen Corner. In the UK, Anton Philips's production of the play at the Tricycle Theatre in 1987 was the first black-produced and directed play to transfer to the West End of London, staged at the Lyric Theatre in Shaftesbury Avenue (12 March – 30 May 1987). Phillips directed a revival of the play, again at The Tricycle, in 1999. The play was revived at the National Theatre in London in the summer of 2013.
+Actress Juanita Moore was a friend of both Marlon Brando and Baldwin. She asked Brando to lend Baldwin $75 to write The Amen Corner. The Original Cambridge Players took a Los Angeles premiere of James Baldwin's The Amen Corner to Broadway at the Ethel Barrymore Theater in April 1965. Produced by Maria Cole, the production was directed by Frank Silvera, with Scenic Design by Vantile Whitfield.
+Internet Broadway Database(IBDB) Broadway Cast: Art Evans, Gertude Jeanette, Amentha Dymally, Whitman …
 
 ## Run
 
@@ -34,8 +230,14 @@ sources:
 | Previewed from | 1965-04-08 |
 | Closed | 1965-06-26 |
 | Performances | 84 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,11 +254,20 @@ sources:
 | Sister Douglas | Helen Martin |
 | Sister Jackson | Josie Dotson |
 | Sister Margaret | Bea Richards |
-| Sister Moore | Brunetta Barnett, Isabel Sanford |
+| Sister Moore | Brunetta Barnett |
+| Sister Moore | Isabel Sanford |
 | Sister Rice | Toby Russ |
 | Sister Sally | Cynthia Belgrave |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -84,22 +295,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | James Gelb |
 | stage manager | Ed Cambridge |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | James Baldwin |
 
-## Data gaps
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play addresses themes of the role of a church in an African-American family and the effect of a poverty born of racial prejudice on an African-American community.
+The Amen Corner takes place in two settings: a "corner" church in Harlem and the apartment dwelling of Margaret Alexander, the church pastor, and of her son, David, and sister Odessa. After giving a fiery Sunday morning sermon, Margaret is confronted by the unexpected arrival of her long-estranged husband, Luke, who collapses from illness shortly thereafter. Their son, David, along with several elders of the congregation, learn from Luke that, while Margaret had led everyone to believe that he had abandoned her with their son years ago, it was in fact Margaret who had left a dysfunctional Luke and pursued a religious life. This information precipitates confrontations between Margaret and her son, her congregation, and her estranged husband, regarding what they perceive as the hypocritical nature of her religious convictions, and the breakup of her family.
+After an important conversation with his dying father, David informs Margaret that he is leaving home to pursue his calling as a jazz musician. On his deathbed, Luke declares to Margaret that he has always loved her, and that she should not have left him. Finally, Margaret’s congregation decides to oust her, based on their perception that she unjustly ruined her own family in the name of religion. Only after losing her son, her husband, and her congregation, does Margaret finally realize that she should not have used religion as an excuse to escape the struggles of life and love, but that "To love the Lord is to love all His children—all of them, everyone!—and suffer with them and rejoice with them and never count the cost!"
+
+## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Amen Corner](https://en.wikipedia.org/wiki/The_Amen_Corner) (CC BY-SA).

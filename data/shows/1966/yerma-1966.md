@@ -1,30 +1,231 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321567"
 title: "Yerma"
 slug: "yerma-1966"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1966-12-08"
-closing_date: "1967-01-28"
-preview_date: null
-performances: 60
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1966-12-08"
+  closing: "1967-01-28"
+counts:
+  previews: null
+  performances: 60
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "1966-12-08"
+      end: "1967-01-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Aline MacMahon"
+      person_id: "3564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Beatrice Manley"
+      person_id: "8837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Elizabeth Huddle"
+      person_id: "29616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Frank Langella"
+      person_id: "35664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gloria Foster"
+      person_id: "41058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Maria Tucci"
+      person_id: "73163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nancy Marchand"
+      person_id: "83537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nina Dova"
+      person_id: "84918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pamela Dunlap"
+      person_id: "86628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Peter Nyberg"
+      person_id: "89362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Priscilla Pointer"
+      person_id: "90438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Phalen"
+      person_id: "94663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ruth Attaway"
+      person_id: "97046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ruth Manning"
+      person_id: "97292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tom Rosqui"
+      person_id: "105591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Virgilia Chew"
+      person_id: "107773"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "John Hirsch"
+      person_id: "57730"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "costume designer"
+      name: "James Hart Stearns"
+      person_id: "51626"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Yerma"
+  url: "https://en.wikipedia.org/wiki/Yerma"
+  pageid: 1145524
+  match_score: 4
+  summary: "Yerma [ˈɟʝeɾma] is a play by the Spanish dramatist Federico García Lorca. It was written in 1934 and first performed that same year. García Lorca describes the play as \"a tragic poem.\" The play tells the story of a childless woman living in rural Spain. Her desperate desire for motherhood becomes an obsession that eventually drives her to commit a horrific crime."
+  plot: "Act 1, scene 1:\nYerma has been married two years. She wants to strengthen her husband, Juan, so he can give her children. Telling Yerma to stay at home, Juan goes back to his work in the olive groves, and Yerma talks and sings to the child she wishes she were carrying. Yerma fears that if she doesn't conceive soon, her blood will turn to poison. María, married five months and already pregnant, asks Yerma to sew for the baby. The couple's friend, Víctor, sees Yerma sewing and assumes she is pregnant. His advice when he learns the truth: Try harder.\n\nAct 1, scene 2:\nYerma has just taken Juan his dinner in the fields. On the road home, she encounters an old woman who insists that passion is the key to conception. Yerma admits a secret longing for Víctor but none for Juan. She then meets two girls whose attitudes astonish her. One has left her baby untended. The other is childless and glad of it, although her mother, Dolores, is giving her herbs for pregnancy. Next Víctor comes along, and the conversation between Víctor and Yerma becomes tense with unspoken thoughts and desires. Juan enters, worrying about what people will say if Yerma stays out chatting. He\ntells her he intends to work all night. Yerma will sleep alone.\n\nAct 2, scene 1:\nIt is three years later. Five laundresses gossip about a woman who still has no children, who has been looking at another man, and whose husband has brought in his sisters to keep an eye on her. We know they mean Yerma. The laundresses sing about husbands, sex, and babies.\n\nAct 2, scene 2:\nJuan's two sisters watch over Yerma\n. She refuses to stay at home, and people are talking. Without children in it, her house seems like a prison to her. Her marriage has turned bitter. María visits, but reluctantly since the sight of her baby always makes Yerma weep. The childless girl says her mother, Dolores, is expecting Yerma. Víctor comes in to say goodbye. Yerma is surprised and a little saddened by Víctor's announcement to go. When she asks him why he must go he answers along the lines of “things change.” Juan enters and it is later found out that Juan has bought Víctor's sheep. It would seem that Juan is one of the reasons why Víctor is leaving. Yerma is angered, and when Juan goes out with Víctor, Yerma makes her escape to see Dolores.\n\nAct 3, scene 1:\nYerma is found at Dolores's house. Dolores and the old woman have been praying over Yerma all night in the cemetery. Juan accuses Yerma of deceit, and she curses her blood, her body, and her father \n\"who gave me his blood, enough for a hundred children.\"\n\nAct 3, scene 2:\nThe scene begins near a hermitage high in the mountains, a place to which many barren women, including Yerma, have made a pilgrimage. Young men are there, hoping to father a child or to win a woman away from her husband. The old woman tells Yerma to leave Juan and take up with her son, who is \"made of blood,\" but Yerma holds to her sense of honor and dismisses that thought. Juan overhears and tells Yerma to give up wanting a child, to be content with what she has. Realizing that Juan never did and never will want a child, Yerma strangles him, thus killing her only hope of ever bearing a child. The play ends with Yerma saying, \"Don’t come near me, because I’ve killed my child. I’ve killed my child with my own hands!\""
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Yerma
 
 *Original play · opened 08 December 1966 at the Vivian Beaumont Theatre, New York*
+
+## Summary
+
+Yerma [ˈɟʝeɾma] is a play by the Spanish dramatist Federico García Lorca. It was written in 1934 and first performed that same year. García Lorca describes the play as "a tragic poem." The play tells the story of a childless woman living in rural Spain. Her desperate desire for motherhood becomes an obsession that eventually drives her to commit a horrific crime.
 
 ## Run
 
@@ -34,16 +235,45 @@ sources:
 | Previewed from | — |
 | Closed | 1967-01-28 |
 | Performances | 60 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Aline MacMahon, Beatrice Manley, Elizabeth Huddle, Frank Langella, Gloria Foster, Maria Tucci, Nancy Marchand, Nina Dova, Pamela Dunlap, Peter Nyberg, Priscilla Pointer, Robert Phalen, Ruth Attaway, Ruth Manning, Tom Rosqui, Virgilia Chew |
+| Performer | Tom Rosqui |
+| Performer | Virgilia Chew |
+| Performer | Elizabeth Huddle |
+| Performer | Aline MacMahon |
+| Performer | Frank Langella |
+| Performer | Gloria Foster |
+| Performer | Maria Tucci |
+| Performer | Nancy Marchand |
+| Performer | Nina Dova |
+| Performer | Pamela Dunlap |
+| Performer | Beatrice Manley |
+| Performer | Peter Nyberg |
+| Performer | Priscilla Pointer |
+| Performer | Robert Phalen |
+| Performer | Ruth Attaway |
+| Performer | Ruth Manning |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -64,24 +294,68 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Frederico Garcia Lorca |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act 1, scene 1:
+Yerma has been married two years. She wants to strengthen her husband, Juan, so he can give her children. Telling Yerma to stay at home, Juan goes back to his work in the olive groves, and Yerma talks and sings to the child she wishes she were carrying. Yerma fears that if she doesn't conceive soon, her blood will turn to poison. María, married five months and already pregnant, asks Yerma to sew for the baby. The couple's friend, Víctor, sees Yerma sewing and assumes she is pregnant. His advice when he learns the truth: Try harder.
+
+Act 1, scene 2:
+Yerma has just taken Juan his dinner in the fields. On the road home, she encounters an old woman who insists that passion is the key to conception. Yerma admits a secret longing for Víctor but none for Juan. She then meets two girls whose attitudes astonish her. One has left her baby untended. The other is childless and glad of it, although her mother, Dolores, is giving her herbs for pregnancy. Next Víctor comes along, and the conversation between Víctor and Yerma becomes tense with unspoken thoughts and desires. Juan enters, worrying about what people will say if Yerma stays out chatting. He
+tells her he intends to work all night. Yerma will sleep alone.
+
+Act 2, scene 1:
+It is three years later. Five laundresses gossip about a woman who still has no children, who has been looking at another man, and whose husband has brought in his sisters to keep an eye on her. We know they mean Yerma. The laundresses sing about husbands, sex, and babies.
+
+Act 2, scene 2:
+Juan's two sisters watch over Yerma
+. She refuses to stay at home, and people are talking. Without children in it, her house seems like a prison to her. Her marriage has turned bitter. María visits, but reluctantly since the sight of her baby always makes Yerma weep. The childless girl says her mother, Dolores, is expecting Yerma. Víctor comes in to say goodbye. Yerma is surprised and a little saddened by Víctor's announcement to go. When she asks him why he must go he answers along the lines of “things change.” Juan enters and it is later found out that Juan has bought Víctor's sheep. It would seem that Juan is one of the reasons why Víctor is leaving. Yerma is angered, and when Juan goes out with Víctor, Yerma makes her escape to see Dolores.
+
+Act 3, scene 1:
+Yerma is found at Dolores's house. Dolores and the old woman have been praying over Yerma all night in the cemetery. Juan accuses Yerma of deceit, and she curses her blood, her body, and her father 
+"who gave me his blood, enough for a hundred children."
+
+Act 3, scene 2:
+The scene begins near a hermitage high in the mountains, a place to which many barren women, including Yerma, have made a pilgrimage. Young men are there, hoping to father a child or to win a woman away from her husband. The old woman tells Yerma to leave Juan and take up with her son, who is "made of blood," but Yerma holds to her sense of honor and dismisses that thought. Juan overhears and tells Yerma to give up wanting a child, to be content with what she has. Realizing that Juan never did and never will want a child, Yerma strangles him, thus killing her only hope of ever bearing a child. The play ends with Yerma saying, "Don’t come near me, because I’ve killed my child. I’ve killed my child with my own hands!"
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Yerma](https://en.wikipedia.org/wiki/Yerma) (CC BY-SA).

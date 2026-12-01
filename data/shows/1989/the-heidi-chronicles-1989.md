@@ -1,30 +1,224 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323953"
 title: "The Heidi Chronicles"
 slug: "the-heidi-chronicles-1989"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1989-03-09"
-closing_date: "1990-09-01"
-preview_date: null
-performances: 622
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1989-03-09"
+  closing: "1990-09-01"
+counts:
+  previews: null
+  performances: 622
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1989-03-09"
+      end: "1990-09-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Clara"
+      performer: "Amanda Carlin"
+      person_id: "4170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jill"
+      performer: "Anne Lange"
+      person_id: "5852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Patrone"
+      performer: "Boyd Gaines"
+      person_id: "12539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Becky"
+      performer: "Cynthia Nixon"
+      person_id: "20224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "TV Attendant"
+      performer: "Drew McVety"
+      person_id: "25827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Johnston"
+      performer: "Ellen Parker"
+      person_id: "29989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heidi Holland"
+      performer: "Joan Allen"
+      person_id: "55811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "April"
+      performer: "Joanne Camp"
+      person_id: "56116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Johnston"
+      performer: "Laura Hicks"
+      person_id: "64927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scoop Rosenbaum"
+      performer: "Peter Friedman"
+      person_id: "89159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chris Boxer"
+      performer: "Stephen Stout"
+      person_id: "101409"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "assistant director"
+      name: "Leonard Foglia"
+      person_id: "66372"
+    - department: "design"
+      role: "costume designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "lighting designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "sound designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "scenic designer"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "projection designer"
+      name: "Wendall Harrington"
+      person_id: "109665"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "James Walsh"
+      person_id: "52272"
+  crew:
+    - role: "stage manager"
+      name: "Peter B Mumford"
+      person_id: "89005"
+    - role: "production stage manager"
+      name: "Roy Harris"
+      person_id: "96547"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Heidi Chronicles"
+  url: "https://en.wikipedia.org/wiki/The_Heidi_Chronicles"
+  pageid: 1838030
+  match_score: 6
+  summary: "The Heidi Chronicles is a 1988 play by Wendy Wasserstein. The play won the 1989 Pulitzer Prize for Drama."
+  plot: "The plot follows Heidi Holland from high school in the 1960s to her career as a successful art historian more than twenty years later.\nThe play's main themes deal with the changing role of women during this time period, describing both Heidi's ardent feminism during the 1970s and her eventual sense of betrayal during the 1980s.\nThough most of the characters are women, there are two important male characters; Peter Patrone, a gay pediatrician who is arguably Heidi's best friend, and Scoop Rosenbaum, a magazine editor who marries and has many affairs, and with whom Heidi has a tense friendship. Heidi meets Scoop at a Eugene McCarthy rally where he tries to woo her with knowledge and wit. She seems unenthused, but she realizes Scoop is a very intelligent, attractive man despite his egotistical ways. Although their romantic relationship is unsuccessful, the chemistry between Scoop and Heidi is undeniable, and they become lifelong friends.\nHeidi realizes that remaining unmarried does not mean she cannot be a mother, and she chooses to adopt a child on her own."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Heidi Chronicles
 
 *Original play · opened 09 March 1989 at the Plymouth Theatre, New York*
+
+## Summary
+
+The Heidi Chronicles is a 1988 play by Wendy Wasserstein. The play won the 1989 Pulitzer Prize for Drama.
 
 ## Run
 
@@ -34,8 +228,14 @@ sources:
 | Previewed from | — |
 | Closed | 1990-09-01 |
 | Performances | 622 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,10 +249,19 @@ sources:
 | Jill | Anne Lange |
 | Peter Patrone | Boyd Gaines |
 | Scoop Rosenbaum | Peter Friedman |
-| Susan Johnston | Ellen Parker, Laura Hicks |
+| Susan Johnston | Ellen Parker |
+| Susan Johnston | Laura Hicks |
 | TV Attendant | Drew McVety |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -90,6 +299,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Roy Harris |
 | stage manager | Peter B Mumford |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,17 +314,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Gerry Goodstein |
 | technical supervisor | Inc. Theatre Services |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The plot follows Heidi Holland from high school in the 1960s to her career as a successful art historian more than twenty years later.
+The play's main themes deal with the changing role of women during this time period, describing both Heidi's ardent feminism during the 1970s and her eventual sense of betrayal during the 1980s.
+Though most of the characters are women, there are two important male characters; Peter Patrone, a gay pediatrician who is arguably Heidi's best friend, and Scoop Rosenbaum, a magazine editor who marries and has many affairs, and with whom Heidi has a tense friendship. Heidi meets Scoop at a Eugene McCarthy rally where he tries to woo her with knowledge and wit. She seems unenthused, but she realizes Scoop is a very intelligent, attractive man despite his egotistical ways. Although their romantic relationship is unsuccessful, the chemistry between Scoop and Heidi is undeniable, and they become lifelong friends.
+Heidi realizes that remaining unmarried does not mean she cannot be a mother, and she chooses to adopt a child on her own.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Heidi Chronicles](https://en.wikipedia.org/wiki/The_Heidi_Chronicles) (CC BY-SA).

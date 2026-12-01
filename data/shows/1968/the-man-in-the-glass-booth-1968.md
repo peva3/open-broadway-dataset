@@ -1,30 +1,263 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321628"
 title: "The Man in the Glass Booth"
 slug: "the-man-in-the-glass-booth-1968"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1968-09-26"
-closing_date: "1969-05-17"
-preview_date: null
-performances: 264
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1968-09-26"
+  closing: "1969-05-17"
+counts:
+  previews: null
+  performances: 264
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1968-09-26"
+      end: "1969-05-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Landau"
+      performer: "Abe Vigoda"
+      person_id: "576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge"
+      performer: "Ben Kapen"
+      person_id: "9228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Presiding Judge"
+      performer: "Boris Tumarin"
+      person_id: "12506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant"
+      performer: "Clinton Atkinson"
+      person_id: "19153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Goldman"
+      performer: "Donald Pleasence"
+      person_id: "24352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rudin"
+      performer: "F Murray Abraham"
+      person_id: "33241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Levi"
+      performer: "Florence Tarlow"
+      person_id: "34273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "\"I\" Graham Brown"
+      person_id: "41766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prosecutor"
+      performer: "Jack Hollander"
+      person_id: "50337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flower Man"
+      performer: "John Coe"
+      person_id: "57144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Cohn"
+      performer: "Lawrence Pressman"
+      person_id: "65368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack"
+      performer: "Madison Arnold"
+      person_id: "71478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge"
+      performer: "Martin Rudy"
+      person_id: "75348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Durer"
+      performer: "Michael Ebert"
+      person_id: "78624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steiger"
+      performer: "Paul Manfred"
+      person_id: "87808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "Robert Anthony"
+      person_id: "93697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Rosen"
+      performer: "Ronnie L Gilbert"
+      person_id: "95865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Lehmann"
+      performer: "Tresa Hughes"
+      person_id: "106122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "Walter Allen"
+      person_id: "108913"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Harold Pinter"
+      person_id: "43398"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "costume designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+  producers:
+    - role: "producer (in association with)"
+      name: "Glasshouse Productions"
+      person_id: "40905"
+    - role: "producer"
+      name: "Leslie Ogden"
+      person_id: "66741"
+  crew:
+    - role: "production stage manager"
+      name: "John Drew Devereaux"
+      person_id: "57310"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Man in the Glass Booth"
+  url: "https://en.wikipedia.org/wiki/The_Man_in_the_Glass_Booth"
+  pageid: 163478
+  match_score: 6
+  summary: "The Man in the Glass Booth is a 1975 American drama film directed by Arthur Hiller and starring Maximilian Schell, Lois Nettleton and Lawrence Pressman. The screenplay was adapted from Robert Shaw's 1967 novel and 1968 stage play, both of the same name. The film was produced and released as part of the American Film Theatre, which adapted theatrical works for a subscription cinema series.\nThe plot was inspired by the kidnapping and trial of the German Nazi SS-Obersturmbannführer Adolf Eichmann, who was one of the major organizers of the Holocaust. It centers on Arthur Goldman (Schell), a wealthy Jewish American businessman who is accused of being a fugitive Nazi war criminal, and taken to Jerusalem to face trial for genocide.\nThe film was released on January 27, 1975. Schell was nominated for an Academy Award and a Golden Globe Award for Best Actor for his performance. Edward Anhalt's screenplay was nominated for a Writers Guild of America Award for Best Adapted Screenplay."
+  plot: "Arthur Goldman is Jewish and a Nazi death camp survivor. Now a rich industrialist, he lives in luxury in a Manhattan high-rise. He banters with his assistant Charlie, often shocking him with his outrageousness and irreverence about aspects of Jewish life. One day, Israeli Mossad agents kidnap Goldman and take him to Israel for trial on charges of being a Nazi war criminal. Goldman's trial forces his accusers to face not only his presumed guilt, but theirs as well.\nAt the end, it appears that Goldman is neither a Nazi nor a war criminal after all; he falsified the dental records which the Israelis used to identify him to bring about the trial. When the deception is revealed by the Israeli prosecutor, Goldman is left standing in the trial court's bulletproof glass box, a broken man. The stress shatters his mental health and he becomes catatonic. He then relives in his mind a Nazi firing squad execution and dies as those in the courtroom whisper the Jewish prayer, \"Sh'ma Yis'ra'eil Adonai Eloheinu Adonai echad\" (\"Hear, O Israel: The LORD is our God, the LORD is one\"). He is posed inside the glass box unmistakably as Christ was on the cross."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Man in the Glass Booth
 
 *Original play · opened 26 September 1968 at the Royale Theatre, New York*
+
+## Summary
+
+The Man in the Glass Booth is a 1975 American drama film directed by Arthur Hiller and starring Maximilian Schell, Lois Nettleton and Lawrence Pressman. The screenplay was adapted from Robert Shaw's 1967 novel and 1968 stage play, both of the same name. The film was produced and released as part of the American Film Theatre, which adapted theatrical works for a subscription cinema series.
+The plot was inspired by the kidnapping and trial of the German Nazi SS-Obersturmbannführer Adolf Eichmann, who was one of the major organizers of the Holocaust. It centers on Arthur Goldman (Schell), a wealthy Jewish American businessman who is accused of being a fugitive Nazi war criminal, and taken to Jerusalem to face trial for genocide.
+The film was released on January 27, 1975. Schell was nominated for an Academy Award and a Golden Globe Award for Best Actor for his performance. Edward Anhalt's screenplay was nominated for a Writers Guild of America Award for Best Adapted Screenplay.
 
 ## Run
 
@@ -34,8 +267,14 @@ sources:
 | Previewed from | — |
 | Closed | 1969-05-17 |
 | Performances | 264 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,9 +284,11 @@ sources:
 | Charlie Cohn | Lawrence Pressman |
 | Durer | Michael Ebert |
 | Flower Man | John Coe |
-| Guard | Robert Anthony, Walter Allen |
+| Guard | Walter Allen |
+| Guard | Robert Anthony |
 | Jack | Madison Arnold |
-| Judge | Ben Kapen, Martin Rudy |
+| Judge | Martin Rudy |
+| Judge | Ben Kapen |
 | Landau | Abe Vigoda |
 | Mrs. Lehmann | Tresa Hughes |
 | Mrs. Levi | Florence Tarlow |
@@ -59,7 +300,15 @@ sources:
 | Sergeant | Clinton Atkinson |
 | Steiger | Paul Manfred |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,23 +338,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | John Drew Devereaux |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | "ii" Robert Shaw |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Arthur Goldman is Jewish and a Nazi death camp survivor. Now a rich industrialist, he lives in luxury in a Manhattan high-rise. He banters with his assistant Charlie, often shocking him with his outrageousness and irreverence about aspects of Jewish life. One day, Israeli Mossad agents kidnap Goldman and take him to Israel for trial on charges of being a Nazi war criminal. Goldman's trial forces his accusers to face not only his presumed guilt, but theirs as well.
+At the end, it appears that Goldman is neither a Nazi nor a war criminal after all; he falsified the dental records which the Israelis used to identify him to bring about the trial. When the deception is revealed by the Israeli prosecutor, Goldman is left standing in the trial court's bulletproof glass box, a broken man. The stress shatters his mental health and he becomes catatonic. He then relives in his mind a Nazi firing squad execution and dies as those in the courtroom whisper the Jewish prayer, "Sh'ma Yis'ra'eil Adonai Eloheinu Adonai echad" ("Hear, O Israel: The LORD is our God, the LORD is one"). He is posed inside the glass box unmistakably as Christ was on the cross.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Man in the Glass Booth](https://en.wikipedia.org/wiki/The_Man_in_the_Glass_Booth) (CC BY-SA).

@@ -1,25 +1,446 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4639"
 title: "Four Saints in Three Acts"
 slug: "four-saints-in-three-acts-1934"
+aliases: []
 show_type: "opera"
 production_type: "original"
-opening_date: "1934-02-20"
-closing_date: "1934-04-14"
-preview_date: null
-performances: 48
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "44th Street Theatre"
-  city: "New York"
-  id: "5000"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1934-02-20"
+  closing: "1934-04-14"
+counts:
+  previews: null
+  performances: 48
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "44th Street Theatre"
+      city: "New York"
+      start: "1934-02-20"
+      end: "1934-04-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Compere"
+      performer: "Abner Dorsey"
+      person_id: "599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint"
+      performer: "Albert Moss"
+      person_id: "2181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Saint"
+      performer: "Alma Dickson"
+      person_id: "3923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commere"
+      performer: "Altonell Hines"
+      person_id: "4065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint"
+      performer: "Andrew Taylor"
+      person_id: "4806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Saint"
+      performer: "Assotta Marshall"
+      person_id: "7513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Theresa I"
+      performer: "Beatrice Robinson Wayne"
+      person_id: "8874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint"
+      performer: "Benhamin Parks"
+      person_id: "9366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Settlement"
+      performer: "Bertha Fitzhugh Baker"
+      person_id: "9987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Billie Smith"
+      person_id: "11416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Theresa II"
+      performer: "Bruce Howard"
+      person_id: "13187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Card Lyn Baker"
+      person_id: "14178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint"
+      performer: "Cecil Murray"
+      person_id: "15607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Anselmo"
+      performer: "Charles Spinnard"
+      person_id: "16996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Saint"
+      performer: "Charlotte Alford"
+      person_id: "17257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Saint"
+      performer: "Cordelia Patterson"
+      person_id: "19731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Stephen"
+      performer: "David Bethe"
+      person_id: "21546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Saint"
+      performer: "Dorothy Bronson"
+      person_id: "24900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Absalon"
+      performer: "Edward Batten"
+      person_id: "27687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Ignatius"
+      performer: "Edward Matthews"
+      person_id: "28121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Elizabeth Dickerson"
+      person_id: "29542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Saint"
+      performer: "Eva Vaughn Smith"
+      person_id: "32681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Answers"
+      performer: "Florence Hester"
+      person_id: "34083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Bernardine"
+      performer: "Flossie Roberts"
+      person_id: "34373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Eustace"
+      performer: "George Timbers"
+      person_id: "39482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint"
+      performer: "Harold Des Verney"
+      person_id: "43251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint"
+      performer: "Harold Slappy"
+      person_id: "43431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Saint"
+      performer: "Helen Moore"
+      person_id: "45469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Saint"
+      performer: "Jessie Swan"
+      person_id: "55304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Saint"
+      performer: "Josephine Gray"
+      person_id: "60188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Cecelia"
+      performer: "Kitty Mason"
+      person_id: "64032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint"
+      performer: "Lee Jenkins"
+      person_id: "65635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Saint"
+      performer: "Lena Halsey"
+      person_id: "65942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Ferdinand"
+      performer: "Leonard Franklin"
+      person_id: "66373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mabel Hart"
+      person_id: "71010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Sara"
+      performer: "Marguerite Perry"
+      person_id: "72999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Matthew Floyd Miller"
+      person_id: "76691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Maxwell Baird"
+      person_id: "77522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Saint"
+      performer: "Olga Maillard"
+      person_id: "85766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint"
+      performer: "Paul Smellie"
+      person_id: "87997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Plan"
+      performer: "Randolph Robinson"
+      person_id: "91336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Saint"
+      performer: "Sadie McGill"
+      person_id: "97783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Giuseppe"
+      performer: "Thomas Anderson"
+      person_id: "104339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint"
+      performer: "Thomas Bolden"
+      person_id: "104364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint"
+      performer: "William Holland"
+      person_id: "110866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint"
+      performer: "William O'Neill"
+      person_id: "111257"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Alexander Smallens"
+      person_id: "2701"
+    - department: "music"
+      role: "choral director"
+      name: "Eva Jessye"
+      person_id: "32612"
+    - department: "music"
+      role: "composer"
+      name: "Virgil Thomson"
+      person_id: "107771"
+    - department: "direction"
+      role: "choreographer"
+      name: "Frederick Ashton"
+      person_id: "36856"
+    - department: "design"
+      role: "lighting designer"
+      name: "Abe Feder"
+      person_id: "558"
+    - department: "design"
+      role: "scenic designer"
+      name: "Florine Stettheimer"
+      person_id: "34357"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Harry Moses"
+      person_id: "44258"
+  crew:
+    - role: "production stage manager"
+      name: "Ted Thomas"
+      person_id: "103293"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Four Saints in Three Acts
@@ -34,8 +455,14 @@ sources:
 | Previewed from | — |
 | Closed | 1934-04-14 |
 | Performances | 48 |
-| Theatre | 44th Street Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | 44th Street Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,9 +470,35 @@ sources:
 | --- | --- |
 | Commere | Altonell Hines |
 | Compere | Abner Dorsey |
-| Dancer | Billie Smith, Card Lyn Baker, Elizabeth Dickerson, Mabel Hart, Matthew Floyd Miller, Maxwell Baird |
-| Female Saint | Alma Dickson, Assotta Marshall, Charlotte Alford, Cordelia Patterson, Dorothy Bronson, Eva Vaughn Smith, Helen Moore, Jessie Swan, Josephine Gray, Lena Halsey, Olga Maillard, Sadie McGill |
-| Male Saint | Albert Moss, Andrew Taylor, Benhamin Parks, Cecil Murray, Harold Des Verney, Harold Slappy, Lee Jenkins, Paul Smellie, Thomas Bolden, William Holland, William O'Neill |
+| Dancer | Billie Smith |
+| Dancer | Card Lyn Baker |
+| Dancer | Elizabeth Dickerson |
+| Dancer | Mabel Hart |
+| Dancer | Matthew Floyd Miller |
+| Dancer | Maxwell Baird |
+| Female Saint | Charlotte Alford |
+| Female Saint | Cordelia Patterson |
+| Female Saint | Dorothy Bronson |
+| Female Saint | Eva Vaughn Smith |
+| Female Saint | Alma Dickson |
+| Female Saint | Helen Moore |
+| Female Saint | Jessie Swan |
+| Female Saint | Josephine Gray |
+| Female Saint | Lena Halsey |
+| Female Saint | Assotta Marshall |
+| Female Saint | Olga Maillard |
+| Female Saint | Sadie McGill |
+| Male Saint | Thomas Bolden |
+| Male Saint | William Holland |
+| Male Saint | William O'Neill |
+| Male Saint | Cecil Murray |
+| Male Saint | Albert Moss |
+| Male Saint | Harold Des Verney |
+| Male Saint | Harold Slappy |
+| Male Saint | Andrew Taylor |
+| Male Saint | Lee Jenkins |
+| Male Saint | Paul Smellie |
+| Male Saint | Benhamin Parks |
 | St. Absalon | Edward Batten |
 | St. Anselmo | Charles Spinnard |
 | St. Answers | Florence Hester |
@@ -62,7 +515,11 @@ sources:
 | St. Theresa I | Beatrice Robinson Wayne |
 | St. Theresa II | Bruce Howard |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -98,23 +555,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Ted Thomas |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | libretto | Gertrude Stein |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

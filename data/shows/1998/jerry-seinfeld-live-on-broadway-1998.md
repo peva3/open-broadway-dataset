@@ -1,25 +1,115 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311883"
 title: "Jerry Seinfeld: Live On Broadway"
 slug: "jerry-seinfeld-live-on-broadway-1998"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1998-08-05"
-closing_date: "1998-08-09"
-preview_date: null
-performances: 10
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1998-08-05"
+  closing: "1998-08-09"
+counts:
+  previews: null
+  performances: 10
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1998-08-05"
+      end: "1998-08-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Jerry Seinfeld"
+      person_id: "55020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Opening Comedian"
+      performer: "Kevin Meaney"
+      person_id: "63681"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative: []
+  producers:
+    - role: "producer"
+      name: "Inc. Contemporary Productions"
+      person_id: "19645"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1998-08-09"
+  last_week: "1998-08-09"
+  weeks: 1
+  total_gross: 774652
+  total_attendance: 11060
+  total_performances: 10
+  average_ticket: 70.04
+  average_capacity_pct: 99.9
+  best_week: "1998-08-09"
+  best_week_gross: 774652
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1998-08-09"
+      gross: 774652
+      attendance: 11060
+      capacity_pct: 99.91
+      performances: 10
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Jerry Seinfeld: Live On Broadway
@@ -34,8 +124,14 @@ sources:
 | Previewed from | — |
 | Closed | 1998-08-09 |
 | Performances | 10 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +140,23 @@ sources:
 | Opening Comedian | Kevin Meaney |
 | Performer | Jerry Seinfeld |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -55,6 +167,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general press representative | Merle Frimark Associates |
 | producer | Inc. Contemporary Productions |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -62,18 +182,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Jerry Seinfeld |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 1 |
+| First report | 1998-08-09 |
+| Last report | 1998-08-09 |
+| Total gross | $774,652 |
+| Paid attendance | 11,060 |
+| Reported performances | 10 |
+| Average ticket | $70.04 |
+| Average capacity | 99.9% |
+| Best week | 1998-08-09 · $774,652 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

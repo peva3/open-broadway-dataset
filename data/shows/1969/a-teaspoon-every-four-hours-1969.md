@@ -1,30 +1,196 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321653"
 title: "A Teaspoon Every Four Hours"
 slug: "a-teaspoon-every-four-hours-1969"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1969-06-14"
-closing_date: "1969-06-14"
-preview_date: null
-performances: 1
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "ANTA Washington Square Theatre"
-  city: "New York"
-  id: "5387"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1969-06-14"
+  closing: "1969-06-14"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "ANTA Washington Square Theatre"
+      city: "New York"
+      start: "1969-06-14"
+      end: "1969-06-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Bruce Weiss"
+      performer: "Barry Pearl"
+      person_id: "8583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lou Abrams"
+      performer: "Bernie West"
+      person_id: "9801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virginia"
+      performer: "Billie Allen"
+      person_id: "11336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nat Weiss"
+      performer: "Jackie Mason"
+      person_id: "50820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trixie"
+      performer: "Lee Meredith"
+      person_id: "65670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike"
+      performer: "Lee Wallace"
+      person_id: "65760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvia Rubin"
+      performer: "Marilyn Cooper"
+      person_id: "73822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Weiss"
+      performer: "Roger Morgan"
+      person_id: "95434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patty"
+      performer: "Vera Moore"
+      person_id: "106906"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Joe Raposo"
+      person_id: "56476"
+    - department: "direction"
+      role: "director"
+      name: "Jeremy Stevens"
+      person_id: "54756"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jay Moore"
+      person_id: "53326"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "costume designer"
+      name: "Winn Morton"
+      person_id: "111991"
+  producers:
+    - role: "producer"
+      name: "Bernard M Weber"
+      person_id: "9642"
+  crew:
+    - role: "stage manager"
+      name: "Leonard Auerbach"
+      person_id: "66337"
+    - role: "production stage manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "A Teaspoon Every Four Hours"
+  url: "https://en.wikipedia.org/wiki/A_Teaspoon_Every_Four_Hours"
+  pageid: 30801109
+  match_score: 9
+  summary: "A Teaspoon Every Four Hours is a comedy play written by Jackie Mason and Mike Mortman which was produced on Broadway in 1969. The play set a Broadway record by having 97 previews before its official opening. After its official opening, A Teaspoon Every Four Hours closed after only one performance.\nThe play became the subject of public attention once again in 2011, when the musical Spider-Man: Turn Off the Dark announced a delay to its official opening, which eventually resulted in its breaking A Teaspoon Every Four Hours′ record for the most previews ever by a Broadway show which officially opened. (In 1976, the sexually themed musical revue Let My People Come played 128 performances but never officially opened.)"
+  plot: "Nat Weiss (played by Mason himself in the Broadway production) is a Jewish widower who learns that his son is in love with a black woman. Eventually Nat himself falls in love with the woman's mother. The play's title is not explained in the play itself."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # A Teaspoon Every Four Hours
 
 *Original play · opened 14 June 1969 at the ANTA Washington Square Theatre, New York*
+
+## Summary
+
+A Teaspoon Every Four Hours is a comedy play written by Jackie Mason and Mike Mortman which was produced on Broadway in 1969. The play set a Broadway record by having 97 previews before its official opening. After its official opening, A Teaspoon Every Four Hours closed after only one performance.
+The play became the subject of public attention once again in 2011, when the musical Spider-Man: Turn Off the Dark announced a delay to its official opening, which eventually resulted in its breaking A Teaspoon Every Four Hours′ record for the most previews ever by a Broadway show which officially opened. (In 1976, the sexually themed musical revue Let My People Come played 128 performances but never officially opened.)
 
 ## Run
 
@@ -34,8 +200,14 @@ sources:
 | Previewed from | — |
 | Closed | 1969-06-14 |
 | Performances | 1 |
-| Theatre | ANTA Washington Square Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | ANTA Washington Square Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +223,11 @@ sources:
 | Trixie | Lee Meredith |
 | Virginia | Billie Allen |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -87,23 +263,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Mortimer Halpern |
 | stage manager | Leonard Auerbach |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Mike Mortman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Nat Weiss (played by Mason himself in the Broadway production) is a Jewish widower who learns that his son is in love with a black woman. Eventually Nat himself falls in love with the woman's mother. The play's title is not explained in the play itself.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Teaspoon Every Four Hours](https://en.wikipedia.org/wiki/A_Teaspoon_Every_Four_Hours) (CC BY-SA).

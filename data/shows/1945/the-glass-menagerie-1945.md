@@ -1,30 +1,152 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11540"
 title: "The Glass Menagerie"
 slug: "the-glass-menagerie-1945"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1945-03-31"
-closing_date: "1946-08-03"
-preview_date: null
-performances: 563
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Playhouse Theatre"
-  city: "New York"
-  id: "5301"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1945-03-31"
+  closing: "1946-08-03"
+counts:
+  previews: null
+  performances: 563
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Playhouse Theatre"
+      city: "New York"
+      start: "1945-03-31"
+      end: "1946-08-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "The Gentleman Caller"
+      performer: "Anthony Ross"
+      person_id: "6256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Daughter"
+      performer: "Betsy Blair"
+      person_id: "10379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Daughter"
+      performer: "Julie Haydon"
+      person_id: "61185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mother"
+      performer: "Laurette Taylor"
+      person_id: "65164"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Max Marlin"
+      person_id: "77367"
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Paul Bowles"
+      person_id: "87470"
+    - department: "direction"
+      role: "director"
+      name: "Margo Jones"
+      person_id: "72855"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "producer"
+      name: "Louis J Singer"
+      person_id: "69132"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Glass Menagerie"
+  url: "https://en.wikipedia.org/wiki/The_Glass_Menagerie"
+  pageid: 407775
+  match_score: 9
+  summary: "The Glass Menagerie is a memory play by Tennessee Williams that premiered in 1944 and made him famous. The play has strong autobiographical elements, featuring characters based on its author, his histrionic mother, and his mentally fragile sister. In writing the play, Williams drew on an earlier short story, as well as a screenplay he had written under the title of The Gentleman Caller.\nThe play premiered in Chicago on 26 December 1944. After a shaky start, it was championed by Chicago critics Ashton Stevens and Claudia Cassidy, whose enthusiasm helped build audiences so the producers could move the play to Broadway where it won the New York Drama Critics' Circle Award in 1945. The Glass Menagerie was Williams's first successful play; he went on to become one of America's most highly regarded playwrights."
+  plot: "The play is introduced to the audience by Tom, the narrator and protagonist, as a memory play based on his recollection of his mother Amanda and his sister Laura. Because the play is based on memory, Tom cautions the audience that what they see may not be precisely what happened.\nAmanda Wingfield, a faded Southern belle of middle age, shares a dingy St. Louis apartment with her son Tom, in his early 20s, and his slightly older sister, Laura. Although she is a survivor and a pragmatist, Amanda yearns for the comforts and admiration she remembers from her days as a fêted debutante. She worries especially about the future of her daughter Laura, a young woman with a limp caused by a childhood illness, possibly polio, and a tremulous insecurity about the outside world. Tom works in a shoe warehouse doing his best to support the family. He chafes under the banality and boredom of everyday life and struggles to write, while spending much of his spare time going to the movies — or so he says — at all hours of the night.\nAmanda is obsessed with finding a suitor — or, as she puts it, a \"gentleman caller\" — for Laura, whose crippling shyness and anxiety led her to drop out of both high school and a subsequent secretarial course and who spends much of her time polishing and arranging her collection of little glass animals. Pressured by his mother to help find a caller for Laura, Tom invites Jim, an acquaintance from work, home for dinner.\nThe delighted Amanda spruces up the apartment, prepares a special dinner, and converses coquettishly with Jim, almost reliving her youth when she had an abundance of suitors calling on her. Laura discovers that Jim is the boy she was attracted to in high school and has often thought of since, though the relationship between the shy Laura and the \"most likely to succeed\" Jim was never more than a distant, teasing acquaintanceship. Initially, Laura is so overcome by shyness that she is unable to join the others at dinner, and she claims to be ill. After dinner, however, Jim and Laura are left alone by candlelight in the living room, waiting for the electricity to be restored. (Tom has not paid the power bill, which hints to the audience that he is banking the bill money and preparing to leave the household.) \nAs the evening progresses, Jim recognizes Laura's feelings of inferiority and encourages her to think better of herself. He and Laura share a quiet dance, in which he accidentally brushes against her glass menagerie, knocking a glass unicorn to the floor and breaking off its horn. Jim then compliments Laura and kisses her. After Jim tells Laura that he is engaged to be married, Laura asks him to take the broken unicorn as a gift, and he then leaves. When Amanda learns that Jim is to be married, she turns her anger upon Tom and cruelly lashes out at him, although Tom did not know that Jim was engaged. Tom seems quite surprised by this, and it is possible that Jim was only making up the story of the engagement, as he felt that the family was trying to set him up with Laura and he had no romantic interest in her.\nThe play concludes with Tom saying that he left home soon afterward and never returned. He then bids farewell to his mother and sister and asks Laura to blow out the candles."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Glass Menagerie
 
 *Original play · opened 31 March 1945 at the Playhouse Theatre, New York*
+
+## Summary
+
+The Glass Menagerie is a memory play by Tennessee Williams that premiered in 1944 and made him famous. The play has strong autobiographical elements, featuring characters based on its author, his histrionic mother, and his mentally fragile sister. In writing the play, Williams drew on an earlier short story, as well as a screenplay he had written under the title of The Gentleman Caller.
+The play premiered in Chicago on 26 December 1944. After a shaky start, it was championed by Chicago critics Ashton Stevens and Claudia Cassidy, whose enthusiasm helped build audiences so the producers could move the play to Broadway where it won the New York Drama Critics' Circle Award in 1945. The Glass Menagerie was Williams's first successful play; he went on to become one of America's most highly regarded playwrights.
 
 ## Run
 
@@ -34,18 +156,29 @@ sources:
 | Previewed from | — |
 | Closed | 1946-08-03 |
 | Performances | 563 |
-| Theatre | Playhouse Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Playhouse Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| The Daughter | Betsy Blair, Julie Haydon |
+| The Daughter | Betsy Blair |
+| The Daughter | Julie Haydon |
 | The Gentleman Caller | Anthony Ross |
 | The Mother | Laurette Taylor |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -74,6 +207,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general manager | Alex Yokel |
 | producer | Louis J Singer |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -81,18 +222,40 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Tennessee Williams |
 | theatre owner / operator | Harry Fromkes |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is introduced to the audience by Tom, the narrator and protagonist, as a memory play based on his recollection of his mother Amanda and his sister Laura. Because the play is based on memory, Tom cautions the audience that what they see may not be precisely what happened.
+Amanda Wingfield, a faded Southern belle of middle age, shares a dingy St. Louis apartment with her son Tom, in his early 20s, and his slightly older sister, Laura. Although she is a survivor and a pragmatist, Amanda yearns for the comforts and admiration she remembers from her days as a fêted debutante. She worries especially about the future of her daughter Laura, a young woman with a limp caused by a childhood illness, possibly polio, and a tremulous insecurity about the outside world. Tom works in a shoe warehouse doing his best to support the family. He chafes under the banality and boredom of everyday life and struggles to write, while spending much of his spare time going to the movies — or so he says — at all hours of the night.
+Amanda is obsessed with finding a suitor — or, as she puts it, a "gentleman caller" — for Laura, whose crippling shyness and anxiety led her to drop out of both high school and a subsequent secretarial course and who spends much of her time polishing and arranging her collection of little glass animals. Pressured by his mother to help find a caller for Laura, Tom invites Jim, an acquaintance from work, home for dinner.
+The delighted Amanda spruces up the apartment, prepares a special dinner, and converses coquettishly with Jim, almost reliving her youth when she had an abundance of suitors calling on her. Laura discovers that Jim is the boy she was attracted to in high school and has often thought of since, though the relationship between the shy Laura and the "most likely to succeed" Jim was never more than a distant, teasing acquaintanceship. Initially, Laura is so overcome by shyness that she is unable to join the others at dinner, and she claims to be ill. After dinner, however, Jim and Laura are left alone by candlelight in the living room, waiting for the electricity to be restored. (Tom has not paid the power bill, which hints to the audience that he is banking the bill money and preparing to leave the household.) 
+As the evening progresses, Jim recognizes Laura's feelings of inferiority and encourages her to think better of herself. He and Laura share a quiet dance, in which he accidentally brushes against her glass menagerie, knocking a glass unicorn to the floor and breaking off its horn. Jim then compliments Laura and kisses her. After Jim tells Laura that he is engaged to be married, Laura asks him to take the broken unicorn as a gift, and he then leaves. When Amanda learns that Jim is to be married, she turns her anger upon Tom and cruelly lashes out at him, although Tom did not know that Jim was engaged. Tom seems quite surprised by this, and it is possible that Jim was only making up the story of the engagement, as he felt that the family was trying to set him up with Laura and he had no romantic interest in her.
+The play concludes with Tom saying that he left home soon afterward and never returned. He then bids farewell to his mother and sister and asks Laura to blow out the candles.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Glass Menagerie](https://en.wikipedia.org/wiki/The_Glass_Menagerie) (CC BY-SA).

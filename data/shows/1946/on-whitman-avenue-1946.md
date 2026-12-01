@@ -1,25 +1,234 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322702"
 title: "On Whitman Avenue"
 slug: "on-whitman-avenue-1946"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1946-05-08"
-closing_date: "1946-09-14"
-preview_date: null
-performances: 150
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1946-05-08"
+  closing: "1946-09-14"
+counts:
+  previews: null
+  performances: 150
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1946-05-08"
+      end: "1946-09-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Cora Bennett"
+      performer: "Abbie Mitchell"
+      person_id: "522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gramp Bennett"
+      performer: "Augustus Smith"
+      person_id: "7743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belle Hall"
+      performer: "Betty Greene Little"
+      person_id: "10621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Bennett"
+      performer: "Canada Lee"
+      person_id: "14113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate Tilden"
+      performer: "Ernestine Barrier"
+      person_id: "31610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aurie Anderson"
+      performer: "Hilda Vaughn"
+      person_id: "47034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellen Lund"
+      performer: "Jean Cleveland"
+      person_id: "53481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edna Reed"
+      performer: "Joanna Albus"
+      person_id: "56075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernie Lund"
+      performer: "Kenneth Terry"
+      person_id: "63457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnnie Tilden"
+      performer: "Martin Miller"
+      person_id: "75321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Toni Tilden"
+      performer: "Perry Wilson"
+      person_id: "88953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeff Hall"
+      performer: "Philip Clarke"
+      person_id: "89688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Owen Bennett"
+      performer: "Richard Williams"
+      person_id: "93265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Lund"
+      performer: "Robert Simon"
+      person_id: "94818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilbur Reed"
+      performer: "Stephen Roberts"
+      person_id: "101387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wini Bennett"
+      performer: "Vivian Baber"
+      person_id: "108118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed Tilden"
+      performer: "Will Geer"
+      person_id: "109957"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Paul Bowles"
+      person_id: "87470"
+    - department: "direction"
+      role: "director"
+      name: "Margo Jones"
+      person_id: "72855"
+    - department: "design"
+      role: "lighting designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers:
+    - role: "producer (in association with)"
+      name: "George McLain"
+      person_id: "39118"
+    - role: "producer"
+      name: "Mark Marvin"
+      person_id: "74722"
+  crew:
+    - role: "stage manager"
+      name: "Harry Altner"
+      person_id: "43717"
+    - role: "assistant stage manager"
+      name: "Joanna Albus"
+      person_id: "56075"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # On Whitman Avenue
@@ -34,8 +243,14 @@ sources:
 | Previewed from | — |
 | Closed | 1946-09-14 |
 | Performances | 150 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,7 +274,11 @@ sources:
 | Wilbur Reed | Stephen Roberts |
 | Wini Bennett | Vivian Baber |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -95,6 +314,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Joanna Albus |
 | stage manager | Harry Altner |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -102,17 +325,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to mr. oenslager | Charles Elson |
 | playwright | Maxine Wood |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

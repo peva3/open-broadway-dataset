@@ -1,30 +1,505 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6681"
 title: "Plain and Fancy"
 slug: "plain-and-fancy-1955"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1955-01-27"
-closing_date: "1956-03-03"
-preview_date: null
-performances: 461
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Mark Hellinger Theatre"
-  city: "New York"
-  id: "5053"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1955-01-27"
+  closing: "1956-03-03"
+counts:
+  previews: null
+  performances: 461
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Mark Hellinger Theatre"
+      city: "New York"
+      start: "1955-01-27"
+      end: "1956-03-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Isaac Miller"
+      performer: "Alan North"
+      person_id: "1900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ann Needham"
+      person_id: "5373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hilda Miller"
+      performer: "Barbara Cook"
+      person_id: "8186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth Winters"
+      performer: "Bea Arthur"
+      person_id: "8709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Beryl Towbin"
+      person_id: "10129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rebecca"
+      performer: "Betty McGuire"
+      person_id: "10728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Betty Zollinger"
+      person_id: "10875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Man"
+      performer: "\"ii\" Chris Robinson"
+      person_id: "17765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Crandall Diehl"
+      person_id: "20013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samuel Zook"
+      performer: "Daniel Nagrin"
+      person_id: "21019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Reber"
+      performer: "David Daniels"
+      person_id: "21655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "\"ii\" David Wood"
+      person_id: "22434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ezra Reber"
+      performer: "Douglas Fletcher Rodgers"
+      person_id: "25663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Edgar F Thompson"
+      person_id: "26896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Young Miller"
+      performer: "Elaine Lynn"
+      person_id: "28902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rachel"
+      performer: "Ethel May Cody"
+      person_id: "32126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie"
+      performer: "Faith Daltry"
+      person_id: "33378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katie Yoder"
+      performer: "Gloria Marlowe"
+      person_id: "41103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Amishman"
+      performer: "Herbert Surface"
+      person_id: "46736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Imelda De Martin"
+      person_id: "48175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ina Hahn"
+      person_id: "48205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jack Irwin"
+      person_id: "50352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "James S Moore"
+      person_id: "52120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "James Schlader"
+      person_id: "52135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Janet Hayes"
+      person_id: "52874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emma Miller"
+      performer: "Jo Hurt"
+      person_id: "55761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joan Darby"
+      person_id: "55879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Dennis"
+      person_id: "57261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Lucia Lambert"
+      person_id: "69762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marcia Howard"
+      person_id: "72157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Marilyn Bradley"
+      person_id: "73812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Muriel Shaw"
+      person_id: "82992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emma Miller"
+      performer: "Nancy Andrews"
+      person_id: "83413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Paul Brown"
+      person_id: "87481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "\"i\" Paul Brown"
+      person_id: "87482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Philip Nasta"
+      person_id: "89804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "State Trooper"
+      performer: "Ray Hyson"
+      person_id: "91544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greta"
+      performer: "Renee Orin"
+      person_id: "92215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dan King"
+      performer: "Richard Derr"
+      person_id: "92656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Papa Yoder"
+      performer: "Richard Sharretts"
+      person_id: "93140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Kole"
+      person_id: "94356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amishman"
+      performer: "Robert Lindgren"
+      person_id: "94426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Robert St Clair"
+      person_id: "94833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ronnie Lee"
+      person_id: "95868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Amant"
+      person_id: "97823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isaac Miller"
+      performer: "Sammy Smith"
+      person_id: "98286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sara Aman"
+      person_id: "98598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Miller"
+      performer: "Scotty Engel"
+      person_id: "99099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth Winters"
+      performer: "Shirl Conway"
+      person_id: "99871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Papa Yoder"
+      performer: "Stefan Schnabel"
+      person_id: "101018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esther"
+      performer: "Sybil Lamb"
+      person_id: "102475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Tao Strong"
+      person_id: "103070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Tim Worthington"
+      person_id: "105012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacob Yoder"
+      performer: "Will Able"
+      person_id: "109916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Levi Stolzfuss"
+      performer: "William Weslow"
+      person_id: "111698"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Frederick Dvonch"
+      person_id: "36905"
+  producers:
+    - role: "assistant to the producer"
+      name: "Edward Blum"
+      person_id: "27709"
+  crew:
+    - role: "assistant stage manager"
+      name: "Alan North"
+      person_id: "1900"
+    - role: "stage manager"
+      name: "Edward Strum"
+      person_id: "28321"
+    - role: "production stage manager"
+      name: "John Cornell"
+      person_id: "57168"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Plain and Fancy"
+  url: "https://en.wikipedia.org/wiki/Plain_and_Fancy"
+  pageid: 1962244
+  match_score: 9
+  summary: "Plain and Fancy is a musical comedy with a book by Joseph Stein and Will Glickman, lyrics by Arnold B. Horwitt, and music by Albert Hague. One of the first depictions of an Amish community in American popular culture, it includes a traditional barn raising and an old-fashioned country wedding. The musical ran on Broadway in 1955–56, and has been produced yearly at the Round Barn Theatre in Nappanee, Indiana since 1986."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Plain and Fancy
 
 *Original musical · opened 27 January 1955 at the Mark Hellinger Theatre, New York*
+
+## Summary
+
+Plain and Fancy is a musical comedy with a book by Joseph Stein and Will Glickman, lyrics by Arnold B. Horwitt, and music by Albert Hague. One of the first depictions of an Amish community in American popular culture, it includes a traditional barn raising and an old-fashioned country wedding. The musical ran on Broadway in 1955–56, and has been produced yearly at the Round Barn Theatre in Nappanee, Indiana since 1986.
 
 ## Run
 
@@ -34,8 +509,14 @@ sources:
 | Previewed from | — |
 | Closed | 1956-03-03 |
 | Performances | 461 |
-| Theatre | Mark Hellinger Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Mark Hellinger Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,32 +529,74 @@ sources:
 | Another Young Miller | Elaine Lynn |
 | Bessie | Faith Daltry |
 | Dan King | Richard Derr |
-| Dancer | "ii" David Wood, Amant, Ann Needham, Beryl Towbin, Crandall Diehl, Imelda De Martin, Ina Hahn, James S Moore, Joan Darby, Lucia Lambert, Marcia Howard, Philip Nasta, Robert St Clair, Ronnie Lee, Sara Aman, Tao Strong |
-| Emma Miller | Jo Hurt, Nancy Andrews |
+| Dancer | Beryl Towbin |
+| Dancer | Tao Strong |
+| Dancer | Crandall Diehl |
+| Dancer | "ii" David Wood |
+| Dancer | Imelda De Martin |
+| Dancer | Ina Hahn |
+| Dancer | James S Moore |
+| Dancer | Ann Needham |
+| Dancer | Joan Darby |
+| Dancer | Lucia Lambert |
+| Dancer | Marcia Howard |
+| Dancer | Philip Nasta |
+| Dancer | Robert St Clair |
+| Dancer | Ronnie Lee |
+| Dancer | Amant |
+| Dancer | Sara Aman |
+| Emma Miller | Jo Hurt |
+| Emma Miller | Nancy Andrews |
 | Esther | Sybil Lamb |
 | Ezra Reber | Douglas Fletcher Rodgers |
 | Greta | Renee Orin |
 | Hilda Miller | Barbara Cook |
-| Isaac Miller | Alan North, Sammy Smith |
+| Isaac Miller | Alan North |
+| Isaac Miller | Sammy Smith |
 | Jacob Yoder | Will Able |
 | Katie Yoder | Gloria Marlowe |
 | Levi Stolzfuss | William Weslow |
-| Papa Yoder | Richard Sharretts, Stefan Schnabel |
+| Papa Yoder | Stefan Schnabel |
+| Papa Yoder | Richard Sharretts |
 | Peter Reber | David Daniels |
 | Rachel | Ethel May Cody |
 | Rebecca | Betty McGuire |
-| Ruth Winters | Bea Arthur, Shirl Conway |
+| Ruth Winters | Bea Arthur |
+| Ruth Winters | Shirl Conway |
 | Samuel Zook | Daniel Nagrin |
-| Singer | "i" Paul Brown, Betty Zollinger, Edgar F Thompson, Jack Irwin, James Schlader, Janet Hayes, John Dennis, Marilyn Bradley, Muriel Shaw, Paul Brown, Robert Kole, Tim Worthington |
+| Singer | Tim Worthington |
+| Singer | Betty Zollinger |
+| Singer | Edgar F Thompson |
+| Singer | Jack Irwin |
+| Singer | James Schlader |
+| Singer | Janet Hayes |
+| Singer | John Dennis |
+| Singer | Marilyn Bradley |
+| Singer | Muriel Shaw |
+| Singer | Paul Brown |
+| Singer | "i" Paul Brown |
+| Singer | Robert Kole |
 | State Trooper | Ray Hyson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
 | musical director | Frederick Dvonch |
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -93,6 +616,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | John Cornell |
 | stage manager | Edward Strum |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,17 +628,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | settings/costumes | Raoul Pène+Du+Bois |
 | theatre owner / operator | Anthony Brady Farrell |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Plain and Fancy](https://en.wikipedia.org/wiki/Plain_and_Fancy) (CC BY-SA).

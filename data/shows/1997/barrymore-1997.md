@@ -1,25 +1,319 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324078"
 title: "Barrymore"
 slug: "barrymore-1997"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1997-03-25"
-closing_date: "1997-11-02"
-preview_date: null
-performances: 236
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1997-03-25"
+  closing: "1997-11-02"
+counts:
+  previews: null
+  performances: 236
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1997-03-25"
+      end: "1997-11-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "John Barrymore"
+      performer: "Christopher Plummer"
+      person_id: "18134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank"
+      performer: "Jim Semmelman"
+      person_id: "55554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank"
+      performer: "Michael Mastro"
+      person_id: "78943"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "design"
+      role: "hair designer"
+      name: "Michael Kriston"
+      person_id: "78864"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "lighting designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "associate designer"
+      name: "Peter Eastman"
+      person_id: "89124"
+    - department: "design"
+      role: "costume designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Inc. Livent"
+      person_id: "68120"
+  crew:
+    - role: "stage manager"
+      name: "Jim Semmelman"
+      person_id: "55554"
+    - role: "production stage manager"
+      name: "Susan Konynenburg"
+      person_id: "102124"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1997-03-16"
+  last_week: "1997-11-02"
+  weeks: 34
+  total_gross: 6566575
+  total_attendance: 174965
+  total_performances: 236
+  average_ticket: 37.53
+  average_capacity_pct: 70.3
+  best_week: "1997-10-19"
+  best_week_gross: 275859
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1997-03-16"
+      gross: 78472
+      attendance: 2570
+      capacity_pct: 63.61
+      performances: 0
+    - week: "1997-03-23"
+      gross: 161101
+      attendance: 5728
+      capacity_pct: 70.89
+      performances: 0
+    - week: "1997-03-30"
+      gross: 158564
+      attendance: 4338
+      capacity_pct: 53.69
+      performances: 8
+    - week: "1997-04-06"
+      gross: 193042
+      attendance: 4843
+      capacity_pct: 59.94
+      performances: 8
+    - week: "1997-04-13"
+      gross: 171877
+      attendance: 4406
+      capacity_pct: 54.53
+      performances: 8
+    - week: "1997-04-20"
+      gross: 161095
+      attendance: 3874
+      capacity_pct: 47.95
+      performances: 8
+    - week: "1997-04-27"
+      gross: 179788
+      attendance: 4182
+      capacity_pct: 51.76
+      performances: 8
+    - week: "1997-05-04"
+      gross: 165341
+      attendance: 4052
+      capacity_pct: 50.15
+      performances: 8
+    - week: "1997-05-11"
+      gross: 158336
+      attendance: 3657
+      capacity_pct: 45.26
+      performances: 8
+    - week: "1997-05-18"
+      gross: 192266
+      attendance: 4511
+      capacity_pct: 55.83
+      performances: 8
+    - week: "1997-05-25"
+      gross: 207456
+      attendance: 5230
+      capacity_pct: 64.73
+      performances: 8
+    - week: "1997-06-01"
+      gross: 176334
+      attendance: 4509
+      capacity_pct: 55.8
+      performances: 8
+    - week: "1997-06-08"
+      gross: 222572
+      attendance: 6064
+      capacity_pct: 75.05
+      performances: 8
+    - week: "1997-06-15"
+      gross: 220985
+      attendance: 6624
+      capacity_pct: 81.98
+      performances: 8
+    - week: "1997-06-22"
+      gross: 241354
+      attendance: 7407
+      capacity_pct: 91.67
+      performances: 8
+    - week: "1997-06-29"
+      gross: 240771
+      attendance: 7239
+      capacity_pct: 89.59
+      performances: 8
+    - week: "1997-07-06"
+      gross: 179275
+      attendance: 5047
+      capacity_pct: 71.39
+      performances: 7
+    - week: "1997-07-13"
+      gross: 213680
+      attendance: 5698
+      capacity_pct: 80.59
+      performances: 7
+    - week: "1997-07-20"
+      gross: 169976
+      attendance: 4617
+      capacity_pct: 65.3
+      performances: 7
+    - week: "1997-07-27"
+      gross: 178226
+      attendance: 4914
+      capacity_pct: 60.82
+      performances: 8
+    - week: "1997-08-03"
+      gross: 195007
+      attendance: 5286
+      capacity_pct: 65.42
+      performances: 8
+    - week: "1997-08-10"
+      gross: 167203
+      attendance: 4497
+      capacity_pct: 63.61
+      performances: 7
+    - week: "1997-08-17"
+      gross: 156701
+      attendance: 4177
+      capacity_pct: 59.08
+      performances: 7
+    - week: "1997-08-24"
+      gross: 169802
+      attendance: 4556
+      capacity_pct: 64.44
+      performances: 7
+    - week: "1997-08-31"
+      gross: 76408
+      attendance: 2176
+      capacity_pct: 71.82
+      performances: 3
+    - week: "1997-09-07"
+      gross: 164856
+      attendance: 4791
+      capacity_pct: 67.77
+      performances: 7
+    - week: "1997-09-14"
+      gross: 202091
+      attendance: 5601
+      capacity_pct: 79.22
+      performances: 7
+    - week: "1997-09-21"
+      gross: 231489
+      attendance: 6155
+      capacity_pct: 87.06
+      performances: 7
+    - week: "1997-09-28"
+      gross: 239350
+      attendance: 6342
+      capacity_pct: 89.7
+      performances: 7
+    - week: "1997-10-05"
+      gross: 249029
+      attendance: 6345
+      capacity_pct: 89.75
+      performances: 7
+    - week: "1997-10-12"
+      gross: 261821
+      attendance: 6525
+      capacity_pct: 92.29
+      performances: 7
+    - week: "1997-10-19"
+      gross: 275859
+      attendance: 6797
+      capacity_pct: 96.14
+      performances: 7
+    - week: "1997-10-26"
+      gross: 246029
+      attendance: 5934
+      capacity_pct: 83.93
+      performances: 7
+    - week: "1997-11-02"
+      gross: 260419
+      attendance: 6273
+      capacity_pct: 88.73
+      performances: 7
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Barrymore
@@ -34,17 +328,32 @@ sources:
 | Previewed from | — |
 | Closed | 1997-11-02 |
 | Performances | 236 |
-| Theatre | Music Box Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Frank | Jim Semmelman, Michael Mastro |
+| Frank | Jim Semmelman |
+| Frank | Michael Mastro |
 | John Barrymore | Christopher Plummer |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -81,6 +390,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Susan Konynenburg |
 | stage manager | Jim Semmelman |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -88,17 +401,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | William Luce |
 | theatre owner / operator | Irving Berlin |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 34 |
+| First report | 1997-03-16 |
+| Last report | 1997-11-02 |
+| Total gross | $6,566,575 |
+| Paid attendance | 174,965 |
+| Reported performances | 236 |
+| Average ticket | $37.53 |
+| Average capacity | 70.3% |
+| Best week | 1997-10-19 · $275,859 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

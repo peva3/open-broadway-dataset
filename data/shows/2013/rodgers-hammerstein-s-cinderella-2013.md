@@ -1,25 +1,488 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330230"
 title: "Rodgers + Hammerstein's Cinderella"
 slug: "rodgers-hammerstein-s-cinderella-2013"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2013-03-03"
-closing_date: "2015-01-03"
-preview_date: null
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2013-03-03"
+  closing: "2015-01-03"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "2013-03-03"
+      end: "2015-01-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Adam Jepsen"
+      person_id: "793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Alessa Neeck"
+      person_id: "2436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Andy Huntington Jones"
+      person_id: "4874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Footman"
+      performer: "Andy Mills"
+      person_id: "4891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte"
+      performer: "Ann Harada"
+      person_id: "5286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Branch Woodman"
+      person_id: "12637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cody Williams"
+      person_id: "19255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Drew Franklin"
+      person_id: "25818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jean-Michel"
+      performer: "Greg Hildreth"
+      person_id: "41885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame"
+      performer: "Harriet Harris"
+      person_id: "43544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fox"
+      performer: "Heidi Giberson"
+      person_id: "44927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jill Abramovitz"
+      person_id: "55361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kendal Hartse"
+      person_id: "63252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kevin Worley"
+      person_id: "63730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kirstin Tucker"
+      person_id: "63950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kristine Bendul"
+      person_id: "64179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Raccoon"
+      performer: "Laura Irion"
+      person_id: "64934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ella"
+      performer: "Laura Osnes"
+      person_id: "64988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Linda Mugleston"
+      person_id: "67801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabrielle"
+      performer: "Marla Mindelle"
+      person_id: "74866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nick Spangler"
+      person_id: "84716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sebastian"
+      performer: "Peter Bartlett"
+      person_id: "89015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peter Nelson"
+      person_id: "89352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Pinkleton"
+      performer: "Phumzile Sojola"
+      person_id: "89988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Hartwell"
+      person_id: "94223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Topher"
+      performer: "Santino Fontana"
+      person_id: "98588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Shonica Gooden"
+      person_id: "99990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stephanie Gibson"
+      person_id: "101137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie"
+      performer: "Victoria Clark"
+      person_id: "107276"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Andy Einhorn"
+      person_id: "4862"
+    - department: "music"
+      role: "orchestrator"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "music arranger"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "orchestrator (additional orchestrations)"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "direction"
+      role: "producer (producing director, center theatre group)"
+      name: "Douglas C Baker"
+      person_id: "25641"
+    - department: "direction"
+      role: "producer (managing director, center theatre group)"
+      name: "Edward L Rada"
+      person_id: "28055"
+    - department: "direction"
+      role: "associate director"
+      name: "Gina Rattan"
+      person_id: "40600"
+    - department: "direction"
+      role: "choreographer"
+      name: "Josh Rhodes"
+      person_id: "60323"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Kristine Bendul"
+      person_id: "64179"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Lee A Wilkins"
+      person_id: "65545"
+    - department: "direction"
+      role: "director"
+      name: "Mark Brokaw"
+      person_id: "74594"
+    - department: "direction"
+      role: "producer (artistic director, center theatre group)"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - department: "direction"
+      role: "fight director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Aimee B Dombo"
+      person_id: "1486"
+    - department: "design"
+      role: "make-up designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "scenic designer"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "David Withrow"
+      person_id: "22429"
+    - department: "design"
+      role: "associate hair designer"
+      name: "Ed Wilson"
+      person_id: "26646"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Hilary Noxon"
+      person_id: "46963"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "sound designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Nick Solyom"
+      person_id: "84715"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "assistant make-up designer"
+      name: "Robert Amodeo"
+      person_id: "93692"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Tom Beall"
+      person_id: "105292"
+    - department: "design"
+      role: "costume designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+  producers:
+    - role: "associate producer"
+      name: "Charles Salameno"
+      person_id: "16942"
+    - role: "producer"
+      name: "Edward Walson"
+      person_id: "28366"
+  crew:
+    - role: "stage manager"
+      name: "Alexis Shorter"
+      person_id: "2820"
+    - role: "assistant stage manager"
+      name: "Allison A Lee"
+      person_id: "3856"
+    - role: "production stage manager"
+      name: "Ira Mont"
+      person_id: "48368"
+  orchestra:
+    - instrument: "french horn"
+      performer: "Adam Krauthamer"
+      person_id: "800"
+      chair: null
+    - instrument: "percussion"
+      performer: "\"ii\" Bill Hayes"
+      person_id: "11149"
+      chair: null
+    - instrument: "bassoon/flute/clarinet"
+      performer: "\"iii\" Daniel Sullivan"
+      person_id: "21071"
+      chair: null
+    - instrument: "trumpet 1/fugelhorn/piccolo trumpet"
+      performer: "Dominic Derasse"
+      person_id: "23873"
+      chair: null
+    - instrument: "violin"
+      performer: "Emily Bruskin Yarbrough"
+      person_id: "30672"
+      chair: null
+    - instrument: "trumpet/fugelhorn"
+      performer: "Gareth Flowers"
+      person_id: "37591"
+      chair: null
+    - instrument: "viola"
+      performer: "JJ Johnson"
+      person_id: "49932"
+      chair: null
+    - instrument: "trombone/bass trombone"
+      performer: "John Allred"
+      person_id: "56766"
+      chair: null
+    - instrument: "clarinet/e flat clarinet/bass clarinet"
+      performer: "Jonathan Levine"
+      person_id: "59160"
+      chair: null
+    - instrument: "piccolo/flute/alto flute"
+      performer: "Katherine Fink"
+      person_id: "62253"
+      chair: null
+    - instrument: "oboe/english horn"
+      performer: "Lynne Cohen"
+      person_id: "70493"
+      chair: null
+    - instrument: "bass"
+      performer: "Mark Vanderpoel"
+      person_id: "74830"
+      chair: null
+    - instrument: "keyboard"
+      performer: "Matt Perri"
+      person_id: "76617"
+      chair: null
+    - instrument: "drums"
+      performer: "Richard Rosenzweig"
+      person_id: "93096"
+      chair: null
+    - instrument: "cello"
+      performer: "Sarah J Seiver"
+      person_id: "98741"
+      chair: null
+    - instrument: "harp"
+      performer: "Susan Jolles"
+      person_id: "102115"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Rodgers + Hammerstein's Cinderella
@@ -34,8 +497,14 @@ sources:
 | Previewed from | — |
 | Closed | 2015-01-03 |
 | Performances | unknown |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +512,19 @@ sources:
 | --- | --- |
 | Charlotte | Ann Harada |
 | Ella | Laura Osnes |
-| Ensemble | Andy Huntington Jones, Branch Woodman, Cody Williams, Jill Abramovitz, Kendal Hartse, Kevin Worley, Kristine Bendul, Linda Mugleston, Nick Spangler, Peter Nelson, Robert Hartwell, Shonica Gooden, Stephanie Gibson |
+| Ensemble | Stephanie Gibson |
+| Ensemble | Branch Woodman |
+| Ensemble | Cody Williams |
+| Ensemble | Andy Huntington Jones |
+| Ensemble | Jill Abramovitz |
+| Ensemble | Kendal Hartse |
+| Ensemble | Kevin Worley |
+| Ensemble | Kristine Bendul |
+| Ensemble | Linda Mugleston |
+| Ensemble | Nick Spangler |
+| Ensemble | Peter Nelson |
+| Ensemble | Robert Hartwell |
+| Ensemble | Shonica Gooden |
 | Footman | Andy Mills |
 | Fox | Heidi Giberson |
 | Gabrielle | Marla Mindelle |
@@ -51,12 +532,19 @@ sources:
 | Lord Pinkleton | Phumzile Sojola |
 | Madame | Harriet Harris |
 | Marie | Victoria Clark |
-| Performer | Adam Jepsen, Alessa Neeck, Drew Franklin, Kirstin Tucker |
+| Performer | Alessa Neeck |
+| Performer | Drew Franklin |
+| Performer | Kirstin Tucker |
+| Performer | Adam Jepsen |
 | Raccoon | Laura Irion |
 | Sebastian | Peter Bartlett |
 | Topher | Santino Fontana |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -158,17 +646,33 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Hudson Theatrical Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

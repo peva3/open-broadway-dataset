@@ -1,30 +1,330 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311863"
 title: "The Ride Down Mt. Morgan"
 slug: "the-ride-down-mt-morgan-2000"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2000-04-09"
-closing_date: "2000-07-23"
-preview_date: null
-performances: 121
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ambassador Theatre"
-  city: "New York"
-  id: "6987"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2000-04-09"
+  closing: "2000-07-23"
+counts:
+  previews: null
+  performances: 121
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "2000-04-09"
+      end: "2000-07-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Hospital Staff/Dream Figure"
+      performer: "Amy Ehrenberg"
+      person_id: "4358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theo"
+      performer: "Frances Conroy"
+      person_id: "34578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hospital Staff/Dream Figure"
+      performer: "Jennifer Piech"
+      person_id: "54584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom"
+      performer: "John C Vennema"
+      person_id: "57051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leah"
+      performer: "Katy Selverstone"
+      person_id: "62797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse Logan"
+      performer: "Oni Faida Lampley"
+      person_id: "86079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hospital Staff/Dream Figure"
+      performer: "Portia Johnson"
+      person_id: "90356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie"
+      performer: "Shannon Burkett"
+      person_id: "99486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hospital Staff/Dream Figure"
+      performer: "Sherry Skinker"
+      person_id: "99832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lyman"
+      performer: "Patrick Stewart"
+      person_id: "100354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hospital Staff/Dream Figure"
+      performer: "Terry Layman"
+      person_id: "103566"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "David Esbjornson"
+      person_id: "21711"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Catherine D Mardis"
+      person_id: "15353"
+    - department: "design"
+      role: "sound designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "David Kutos"
+      person_id: "21941"
+    - department: "design"
+      role: "costume designer"
+      name: "Elizabeth Hope Clancy"
+      person_id: "29609"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Jesse Poleshuck"
+      person_id: "55127"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Michael McDonald"
+      person_id: "78961"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Spring Sirkin"
+      person_id: "100712"
+  crew:
+    - role: "assistant stage manager"
+      name: "Amy Ehrenberg"
+      person_id: "4358"
+    - role: "production stage manager"
+      name: "Erica Schwartz"
+      person_id: "31308"
+    - role: "stage manager"
+      name: "Sally Jacobs"
+      person_id: "97939"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2000-03-26"
+  last_week: "2000-07-23"
+  weeks: 18
+  total_gross: 3948515
+  total_attendance: 99678
+  total_performances: 121
+  average_ticket: 39.61
+  average_capacity_pct: 62.4
+  best_week: "2000-04-23"
+  best_week_gross: 318514
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2000-03-26"
+      gross: 287941
+      attendance: 7140
+      capacity_pct: 80.48
+      performances: 0
+    - week: "2000-04-02"
+      gross: 285130
+      attendance: 7718
+      capacity_pct: 86.99
+      performances: 1
+    - week: "2000-04-09"
+      gross: 247310
+      attendance: 6636
+      capacity_pct: 74.8
+      performances: 0
+    - week: "2000-04-16"
+      gross: 309908
+      attendance: 8001
+      capacity_pct: 90.18
+      performances: 8
+    - week: "2000-04-23"
+      gross: 318514
+      attendance: 7795
+      capacity_pct: 87.86
+      performances: 8
+    - week: "2000-04-30"
+      gross: 293147
+      attendance: 6649
+      capacity_pct: 74.94
+      performances: 8
+    - week: "2000-05-07"
+      gross: 225338
+      attendance: 5104
+      capacity_pct: 57.53
+      performances: 8
+    - week: "2000-05-14"
+      gross: 212345
+      attendance: 4955
+      capacity_pct: 55.85
+      performances: 8
+    - week: "2000-05-21"
+      gross: 204473
+      attendance: 4842
+      capacity_pct: 54.58
+      performances: 8
+    - week: "2000-05-28"
+      gross: 205673
+      attendance: 4918
+      capacity_pct: 55.43
+      performances: 8
+    - week: "2000-06-04"
+      gross: 182138
+      attendance: 4541
+      capacity_pct: 51.18
+      performances: 8
+    - week: "2000-06-11"
+      gross: 180850
+      attendance: 4608
+      capacity_pct: 51.94
+      performances: 8
+    - week: "2000-06-18"
+      gross: 182279
+      attendance: 4856
+      capacity_pct: 54.73
+      performances: 8
+    - week: "2000-06-25"
+      gross: 160075
+      attendance: 4411
+      capacity_pct: 49.72
+      performances: 8
+    - week: "2000-07-02"
+      gross: 143049
+      attendance: 4205
+      capacity_pct: 47.4
+      performances: 8
+    - week: "2000-07-09"
+      gross: 127556
+      attendance: 3217
+      capacity_pct: 36.26
+      performances: 8
+    - week: "2000-07-16"
+      gross: 171945
+      attendance: 4574
+      capacity_pct: 51.56
+      performances: 8
+    - week: "2000-07-23"
+      gross: 210844
+      attendance: 5508
+      capacity_pct: 62.08
+      performances: 8
+wikipedia:
+  title: "The Ride Down Mt. Morgan"
+  url: "https://en.wikipedia.org/wiki/The_Ride_Down_Mt._Morgan"
+  pageid: 8566755
+  match_score: 4
+  summary: "The Ride Down Mt. Morgan is a play by Arthur Miller."
+  plot: "The play's central character is Lyman Felt, an insurance agent and bigamist who maintains families in New York City and Elmira in upstate New York. When he is hospitalized following a nearly fatal car crash on an icy mountain road, both wives—the prim and proper Theo, to whom he's been wed for more than thirty years, and the younger, more assertive Leah, whom he married nine years earlier—show up at his bedside. When confronted with his duplicity, Felt states that the two options in life are to be true to others (and to what he deems a hypocritical society) or to himself, and that he has chosen the latter. He justifies his actions to both shocked women by explaining he has given them good lives, has supported them financially and emotionally, and has been a good father. He goes on to say that the two women have been happier with this arrangement than they would have been if they had each been his only wife. As reasons for this he cites domestic boredom, routine, and the angst of being trapped in the same relationship forever. The play uses flashbacks to show previous situations both families have lived.\nDoubts linger about the crash having been an accident, and some characters start suspecting it was an attempted suicide, maybe motivated by Felt's growing discomfort about his unusual family arrangement. The flip side of the wives' ostensible faultless lifestyle is also presented, when it is suggested that Leah has been involved in another relationship, and Theo admits to having experienced long spells of being cold and sexless. Every character starts having to deal with their own hypocrisy, even Felt's outraged business partners who are later discovered to keep lovers."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Ride Down Mt. Morgan
 
 *Original play · opened 09 April 2000 at the Ambassador Theatre, New York*
+
+## Summary
+
+The Ride Down Mt. Morgan is a play by Arthur Miller.
 
 ## Run
 
@@ -34,22 +334,40 @@ sources:
 | Previewed from | — |
 | Closed | 2000-07-23 |
 | Performances | 121 |
-| Theatre | Ambassador Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Bessie | Shannon Burkett |
-| Hospital Staff/Dream Figure | Amy Ehrenberg, Jennifer Piech, Portia Johnson, Sherry Skinker, Terry Layman |
+| Hospital Staff/Dream Figure | Terry Layman |
+| Hospital Staff/Dream Figure | Amy Ehrenberg |
+| Hospital Staff/Dream Figure | Jennifer Piech |
+| Hospital Staff/Dream Figure | Portia Johnson |
+| Hospital Staff/Dream Figure | Sherry Skinker |
 | Leah | Katy Selverstone |
 | Lyman | Patrick Stewart |
 | Nurse Logan | Oni Faida Lampley |
 | Theo | Frances Conroy |
 | Tom | John C Vennema |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -93,6 +411,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Erica Schwartz |
 | stage manager | Sally Jacobs |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -103,17 +425,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Fred Gallo Jr. |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 18 |
+| First report | 2000-03-26 |
+| Last report | 2000-07-23 |
+| Total gross | $3,948,515 |
+| Paid attendance | 99,678 |
+| Reported performances | 121 |
+| Average ticket | $39.61 |
+| Average capacity | 62.4% |
+| Best week | 2000-04-23 · $318,514 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play's central character is Lyman Felt, an insurance agent and bigamist who maintains families in New York City and Elmira in upstate New York. When he is hospitalized following a nearly fatal car crash on an icy mountain road, both wives—the prim and proper Theo, to whom he's been wed for more than thirty years, and the younger, more assertive Leah, whom he married nine years earlier—show up at his bedside. When confronted with his duplicity, Felt states that the two options in life are to be true to others (and to what he deems a hypocritical society) or to himself, and that he has chosen the latter. He justifies his actions to both shocked women by explaining he has given them good lives, has supported them financially and emotionally, and has been a good father. He goes on to say that the two women have been happier with this arrangement than they would have been if they had each been his only wife. As reasons for this he cites domestic boredom, routine, and the angst of being trapped in the same relationship forever. The play uses flashbacks to show previous situations both families have lived.
+Doubts linger about the crash having been an accident, and some characters start suspecting it was an attempted suicide, maybe motivated by Felt's growing discomfort about his unusual family arrangement. The flip side of the wives' ostensible faultless lifestyle is also presented, when it is suggested that Leah has been involved in another relationship, and Theo admits to having experienced long spells of being cold and sexless. Every character starts having to deal with their own hypocrisy, even Felt's outraged business partners who are later discovered to keep lovers.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Ride Down Mt. Morgan](https://en.wikipedia.org/wiki/The_Ride_Down_Mt._Morgan) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

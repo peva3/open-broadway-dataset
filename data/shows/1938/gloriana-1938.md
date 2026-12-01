@@ -1,30 +1,377 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314524"
 title: "Gloriana"
 slug: "gloriana-1938"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1938-11-25"
-closing_date: null
-preview_date: null
-performances: 5
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Little Theatre"
-  city: "New York"
-  id: "7027"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1938-11-25"
+  closing: null
+counts:
+  previews: null
+  performances: 5
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Little Theatre"
+      city: "New York"
+      start: "1938-11-25"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "The Cardinal"
+      performer: "Ainsworth Arnold"
+      person_id: "1511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Ann"
+      performer: "Alice John"
+      person_id: "3322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Anthony Kemble Cooper"
+      person_id: "6194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spanish Grandee"
+      performer: "Arthur Davison"
+      person_id: "6946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in Waiting"
+      performer: "Beatrice Graham"
+      person_id: "8791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pater Mariana"
+      performer: "Benedict McQuarrie"
+      person_id: "9363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabella"
+      performer: "Betty Young"
+      person_id: "10874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth of England"
+      performer: "Blanche Yurka"
+      person_id: "11886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Essex"
+      performer: "Boyd Crawford"
+      person_id: "12536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Mary"
+      performer: "Celeste Holm"
+      person_id: "15706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spanish Grandee"
+      performer: "Conrad Cantzen"
+      person_id: "19494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spanish Soldier"
+      performer: "Edward Stanbury"
+      person_id: "28308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Archbishop"
+      performer: "Edwin Cushman"
+      person_id: "28462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Solider"
+      performer: "Eric Franson"
+      person_id: "31153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Tavern Singer"
+      performer: "Francis Swann"
+      person_id: "35087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Solider"
+      performer: "Frederick Ross"
+      person_id: "37033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tajo"
+      performer: "George Cotton"
+      person_id: "38545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philip of Spain"
+      performer: "Harold Vermilyea"
+      person_id: "43458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in Waiting"
+      performer: "Helen Edwards"
+      person_id: "45160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Solider"
+      performer: "Hugh Franklin"
+      person_id: "47666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Idiaquez"
+      performer: "John McKee"
+      person_id: "58121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Solider"
+      performer: "John Norton"
+      person_id: "58247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spanish Grandee"
+      performer: "Joseph R Mann"
+      person_id: "59941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spanish Soldier"
+      performer: "Kenneth Ferrel"
+      person_id: "63334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mountjoy"
+      performer: "Leslie Denison"
+      person_id: "66674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barmaid"
+      performer: "Marjorie Tas"
+      person_id: "74507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Tavern Wench"
+      performer: "Nancy Cushman"
+      person_id: "83450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spanish Grandee"
+      performer: "P J Rollow"
+      person_id: "86466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Plantagenet"
+      performer: "Philip Faversham"
+      person_id: "89713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Solider"
+      performer: "Philip Merrick"
+      person_id: "89794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Solider"
+      performer: "Randolph Wade"
+      person_id: "91342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Breen"
+      person_id: "93794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Solider"
+      performer: "Rompel"
+      person_id: "96668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecil"
+      performer: "Sayre Crawley"
+      person_id: "98901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Solider"
+      performer: "Stephen Deere"
+      person_id: "101243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bacon"
+      performer: "Tom Powers"
+      person_id: "105570"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Thomas Jefferson Scott"
+      person_id: "104573"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Tom Powers"
+      person_id: "105570"
+    - department: "design"
+      role: "scenic designer"
+      name: "Harry Horner"
+      person_id: "44060"
+  producers:
+    - role: "producer"
+      name: "Inc. Theatre House"
+      person_id: "103984"
+  crew:
+    - role: "production manager"
+      name: "Garret H Leverton"
+      person_id: "37626"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Gloriana (play)"
+  url: "https://en.wikipedia.org/wiki/Gloriana_%28play%29"
+  pageid: 68346149
+  match_score: 6
+  summary: "Gloriana; Or, The Court of Augustus Caesar is 1676 tragedy by the English writer Nathaniel Lee. It was first performed by the King's Company at the Theatre Royal, Drury Lane in London.\nThe original cast included Michael Mohun as Augustus Caesar, Charles Hart as Caesario, Edward Kynaston as Marcellus, Edward Lydall as Tiberius, William Cartwright as Agrippa, Philip Griffin as Mecaenas, Thomas Clark as  Ovid, Martin Powell as  Leander, Rebecca Marshall as Gloriana, Elizabeth James as Julia and Mary Corbett as Narcissa. The published play was dedicated to the Duchess of Portsmouth, mistress of Charles II.\nThe play is set in the Roman Empire during the reign of the first Roman Emperor Augustus. Amongst other things it portrays the Emperor's banishment of the poet Ovid from Rome."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Gloriana
 
 *Original play · opened 25 November 1938 at the Little Theatre, New York*
+
+## Summary
+
+Gloriana; Or, The Court of Augustus Caesar is 1676 tragedy by the English writer Nathaniel Lee. It was first performed by the King's Company at the Theatre Royal, Drury Lane in London.
+The original cast included Michael Mohun as Augustus Caesar, Charles Hart as Caesario, Edward Kynaston as Marcellus, Edward Lydall as Tiberius, William Cartwright as Agrippa, Philip Griffin as Mecaenas, Thomas Clark as  Ovid, Martin Powell as  Leander, Rebecca Marshall as Gloriana, Elizabeth James as Julia and Mary Corbett as Narcissa. The published play was dedicated to the Duchess of Portsmouth, mistress of Charles II.
+The play is set in the Roman Empire during the reign of the first Roman Emperor Augustus. Amongst other things it portrays the Emperor's banishment of the poet Ovid from Rome.
 
 ## Run
 
@@ -34,8 +381,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 5 |
-| Theatre | Little Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Little Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,25 +400,42 @@ sources:
 | Barmaid | Marjorie Tas |
 | Cecil | Sayre Crawley |
 | Elizabeth of England | Blanche Yurka |
-| English Solider | Eric Franson, Frederick Ross, Hugh Franklin, John Norton, Philip Merrick, Randolph Wade, Rompel, Stephen Deere |
+| English Solider | Stephen Deere |
+| English Solider | Eric Franson |
+| English Solider | Frederick Ross |
+| English Solider | Hugh Franklin |
+| English Solider | John Norton |
+| English Solider | Philip Merrick |
+| English Solider | Randolph Wade |
+| English Solider | Rompel |
 | Essex | Boyd Crawford |
 | Idiaquez | John McKee |
 | Isabella | Betty Young |
 | Lady Ann | Alice John |
+| Lady in Waiting | Helen Edwards |
+| Lady in Waiting | Beatrice Graham |
 | Lady Mary | Celeste Holm |
-| Lady in Waiting | Beatrice Graham, Helen Edwards |
 | Mountjoy | Leslie Denison |
 | Pater Mariana | Benedict McQuarrie |
-| Performer | Anthony Kemble Cooper, Robert Breen |
+| Performer | Anthony Kemble Cooper |
+| Performer | Robert Breen |
 | Philip of Spain | Harold Vermilyea |
 | Plantagenet | Philip Faversham |
-| Spanish Grandee | Arthur Davison, Conrad Cantzen, Joseph R Mann, P J Rollow |
-| Spanish Soldier | Edward Stanbury, Kenneth Ferrel |
+| Spanish Grandee | Conrad Cantzen |
+| Spanish Grandee | Joseph R Mann |
+| Spanish Grandee | Arthur Davison |
+| Spanish Grandee | P J Rollow |
+| Spanish Soldier | Edward Stanbury |
+| Spanish Soldier | Kenneth Ferrel |
 | Tajo | George Cotton |
 | The Archbishop | Edwin Cushman |
 | The Cardinal | Ainsworth Arnold |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -97,24 +467,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production manager | Garret H Leverton |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Ferdinand Bruckner |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Gloriana (play)](https://en.wikipedia.org/wiki/Gloriana_%28play%29) (CC BY-SA).

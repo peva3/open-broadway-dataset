@@ -1,30 +1,325 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324297"
 title: "The Man Who Came to Dinner"
 slug: "the-man-who-came-to-dinner-1980"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1980-06-26"
-closing_date: "1980-09-07"
-preview_date: null
-performances: 85
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Circle in the Square"
-  city: "New York"
-  id: "5230"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1980-06-26"
+  closing: "1980-09-07"
+counts:
+  previews: null
+  performances: 85
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Circle in the Square (Broadway)"
+      city: "New York"
+      start: "1980-06-26"
+      end: "1980-09-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "June Stanley"
+      performer: "Amanda Carlin"
+      person_id: "4170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Preen"
+      performer: "Anita Dangler"
+      person_id: "5098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John"
+      performer: "Bill McCutcheon"
+      person_id: "11204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lorraine Sheldon"
+      performer: "Carrie Nye"
+      person_id: "15131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Plainclothesman"
+      performer: "Charles Hardin"
+      person_id: "16445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of The Choir"
+      performer: "Dorothy Stinnette"
+      person_id: "25416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheridan Whiteside"
+      performer: "Ellis Rabb"
+      person_id: "30110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy"
+      performer: "George Spelvin"
+      person_id: "39424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lorraine Sheldon"
+      performer: "Gwyn Gilliss"
+      person_id: "42468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheridan Whiteside"
+      performer: "James Cahill"
+      person_id: "51301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandy"
+      performer: "Jamey Sheridan"
+      person_id: "52330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luncheon Guest"
+      performer: "Jason Jerrold"
+      person_id: "53140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luncheon Guest"
+      performer: "Jeffrey Rodman"
+      person_id: "54341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Expressman"
+      performer: "John Hallow"
+      person_id: "57641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Stanley"
+      performer: "Josh Clark"
+      person_id: "60295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harriet Stanley"
+      performer: "Kate Wilkinson"
+      person_id: "62141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Banjo"
+      performer: "Leonard Frey"
+      person_id: "66374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of The Choir"
+      performer: "Lilli Syng"
+      person_id: "67263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie Cutler"
+      performer: "Maureen Anderman"
+      person_id: "77056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Metz"
+      performer: "Nicholas Martin"
+      person_id: "84592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ernest W. Stanley"
+      performer: "Patricia O'Connell"
+      person_id: "87074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bert Jefferson"
+      performer: "Peter Coffield"
+      person_id: "89071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Stanley"
+      performer: "Richard Woods"
+      person_id: "93271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Bradley"
+      performer: "Robert Nichols"
+      person_id: "94594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Baker"
+      performer: "Robert O'Rourke"
+      person_id: "94616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beverly Carlton"
+      performer: "Roderick Cook"
+      person_id: "95283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah"
+      performer: "Yolanda Childress"
+      person_id: "112287"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical supervisor"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - department: "direction"
+      role: "circle in the square public relations director"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - department: "direction"
+      role: "director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "design"
+      role: "lighting designer"
+      name: "\"ii\" Jeff Davis"
+      person_id: "54164"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "costume designer"
+      name: "Zack Brown"
+      person_id: "112489"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Nicholas Russiyan"
+      person_id: "84610"
+    - role: "assistant stage manager"
+      name: "Robert O'Rourke"
+      person_id: "94616"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Man Who Came to Dinner"
+  url: "https://en.wikipedia.org/wiki/The_Man_Who_Came_to_Dinner"
+  pageid: 2018294
+  match_score: 4
+  summary: "The Man Who Came to Dinner is a comedy play by George S. Kaufman and Moss Hart. It debuted on October 16, 1939, at the Music Box Theatre in New York City, where it ran until 1941, closing after 739 performances. It then enjoyed a number of New York and London revivals. The first London production was staged at The Savoy Theatre starring Robert Morley and Coral Browne."
+  plot: "The play is set in the small town of Mesalia, Ohio in the weeks leading to Christmas in the late 1930s. The famously outlandish New York City radio wit Sheridan Whiteside ('Sherry' to his friends) is invited to dine at the house of the well-to-do factory owner Ernest W. Stanley and his family. But before Whiteside can enter the house, he slips on a patch of ice outside the Stanleys' front door and injures his hip. Confined to the Stanleys' home, Whiteside is looked after by several professionals: Dr. Bradley, the absent-minded town physician, Miss Preen, his frantic nurse, and Maggie Cutler, his faithful secretary.\nConfined to the house for a month, Whiteside drives his hosts mad by viciously insulting them, monopolizing their house and staff, running up large phone bills, and receiving many bizarre guests, including paroled convicts, and the eccentric Professor Metz, who brings him a glass-encased cockroach colony.  Although he earns the intense dislike of Mr. Stanley, Whiteside manages to befriend his adult children, June and Richard, as well as his wildly eccentric older sister, Harriet Stanley.\nHe also befriends local newspaperman and aspiring playwright Bert Jefferson but soon learns that Maggie has fallen in love with Bert, and plans to leave her job to marry him.  Unable to bear the thought of losing his secretary, Whiteside invites his friend, the glamorous and loose-living actress Lorraine Sheldon, to Mesalia to look at Bert's new play, hoping she can break up the marriage plans.  Dr. Bradley tells Whiteside he was mistaken in his diagnosis, and Whiteside is well enough to leave.  Whiteside buys the doctor's silence by pretending to want to work on a book with him, and for the rest of the play keeps brushing him off.\nWhiteside encourages June Stanley to elope with a young union organizer whom her father disapproves of, and Richard to run away and pursue his dream of becoming a photographer. Lorraine arrives, and Maggie instantly suspects Whiteside's efforts to interfere with her and Bert.  Whiteside and Maggie then receive a visit from their friend, noted British actor and playwright Beverly Carlton.  Maggie learns Beverly can do a great impression of Lord Bottomley, an English lord whom Lorraine is desperate to marry.  She gets Beverly to call Lorraine from the train station and pretend to be Lord Bottomley proposing, to get Lorraine to leave.  However, Whiteside soon sees through the ruse and when Lorraine realizes Maggie's involvement, she starts to seduce Bert as revenge.\nThe next day, Christmas, Bert is enthralled with Lorraine, and Maggie, hurt by Whiteside's betrayal, tells him she is quitting.  Feeling guilty, Sherry tries to think of a way to get Lorraine out of Mesalia.  He gets help from an unexpected visit by his friend, movie comedian Banjo.  Mr. Stanley, however, furious at Whiteside's interference with his family, has now ordered Sherry's eviction from the house and gives him fifteen minutes to leave.  All looks hopeless until an Egyptian mummy case is delivered to Whiteside (a Christmas gift from the Khedive of Egypt).  Whiteside and Banjo manage to trick Lorraine into the mummy case and shut her inside.  Sherry then sees a photo of Harriet Stanley when she was younger, and recognizes her as a famous axe murderer.  Using this information, he blackmails Mr. Stanley into helping them get the case onto Banjo's plane.\nWhiteside now stands, telling Maggie she is free to marry Bert and prepares to return to New York by train.  Unfortunately, as he is leaving the house, he slips on another patch of ice, injuring himself again.  He is carried back inside the house screaming as the curtain falls."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Man Who Came to Dinner
 
 *Revival play · opened 26 June 1980 at the Circle in the Square (Broadway), New York*
+
+## Summary
+
+The Man Who Came to Dinner is a comedy play by George S. Kaufman and Moss Hart. It debuted on October 16, 1939, at the Music Box Theatre in New York City, where it ran until 1941, closing after 739 performances. It then enjoyed a number of New York and London revivals. The first London production was staged at The Savoy Theatre starring Robert Morley and Coral Browne.
 
 ## Run
 
@@ -34,8 +329,14 @@ sources:
 | Previewed from | — |
 | Closed | 1980-09-07 |
 | Performances | 85 |
-| Theatre | Circle in the Square (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Circle in the Square (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,10 +351,13 @@ sources:
 | Harriet Stanley | Kate Wilkinson |
 | John | Bill McCutcheon |
 | June Stanley | Amanda Carlin |
-| Lorraine Sheldon | Carrie Nye, Gwyn Gilliss |
-| Luncheon Guest | Jason Jerrold, Jeffrey Rodman |
+| Lorraine Sheldon | Carrie Nye |
+| Lorraine Sheldon | Gwyn Gilliss |
+| Luncheon Guest | Jason Jerrold |
+| Luncheon Guest | Jeffrey Rodman |
 | Maggie Cutler | Maureen Anderman |
-| Member of The Choir | Dorothy Stinnette, Lilli Syng |
+| Member of The Choir | Dorothy Stinnette |
+| Member of The Choir | Lilli Syng |
 | Miss Preen | Anita Dangler |
 | Mr. Baker | Robert O'Rourke |
 | Mr. Stanley | Richard Woods |
@@ -63,9 +367,14 @@ sources:
 | Richard Stanley | Josh Clark |
 | Sandy | Jamey Sheridan |
 | Sarah | Yolanda Childress |
-| Sheridan Whiteside | Ellis Rabb, James Cahill |
+| Sheridan Whiteside | Ellis Rabb |
+| Sheridan Whiteside | James Cahill |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -104,6 +413,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Robert O'Rourke |
 | stage manager | Nicholas Russiyan |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -111,17 +424,39 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | George S Kaufman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is set in the small town of Mesalia, Ohio in the weeks leading to Christmas in the late 1930s. The famously outlandish New York City radio wit Sheridan Whiteside ('Sherry' to his friends) is invited to dine at the house of the well-to-do factory owner Ernest W. Stanley and his family. But before Whiteside can enter the house, he slips on a patch of ice outside the Stanleys' front door and injures his hip. Confined to the Stanleys' home, Whiteside is looked after by several professionals: Dr. Bradley, the absent-minded town physician, Miss Preen, his frantic nurse, and Maggie Cutler, his faithful secretary.
+Confined to the house for a month, Whiteside drives his hosts mad by viciously insulting them, monopolizing their house and staff, running up large phone bills, and receiving many bizarre guests, including paroled convicts, and the eccentric Professor Metz, who brings him a glass-encased cockroach colony.  Although he earns the intense dislike of Mr. Stanley, Whiteside manages to befriend his adult children, June and Richard, as well as his wildly eccentric older sister, Harriet Stanley.
+He also befriends local newspaperman and aspiring playwright Bert Jefferson but soon learns that Maggie has fallen in love with Bert, and plans to leave her job to marry him.  Unable to bear the thought of losing his secretary, Whiteside invites his friend, the glamorous and loose-living actress Lorraine Sheldon, to Mesalia to look at Bert's new play, hoping she can break up the marriage plans.  Dr. Bradley tells Whiteside he was mistaken in his diagnosis, and Whiteside is well enough to leave.  Whiteside buys the doctor's silence by pretending to want to work on a book with him, and for the rest of the play keeps brushing him off.
+Whiteside encourages June Stanley to elope with a young union organizer whom her father disapproves of, and Richard to run away and pursue his dream of becoming a photographer. Lorraine arrives, and Maggie instantly suspects Whiteside's efforts to interfere with her and Bert.  Whiteside and Maggie then receive a visit from their friend, noted British actor and playwright Beverly Carlton.  Maggie learns Beverly can do a great impression of Lord Bottomley, an English lord whom Lorraine is desperate to marry.  She gets Beverly to call Lorraine from the train station and pretend to be Lord Bottomley proposing, to get Lorraine to leave.  However, Whiteside soon sees through the ruse and when Lorraine realizes Maggie's involvement, she starts to seduce Bert as revenge.
+The next day, Christmas, Bert is enthralled with Lorraine, and Maggie, hurt by Whiteside's betrayal, tells him she is quitting.  Feeling guilty, Sherry tries to think of a way to get Lorraine out of Mesalia.  He gets help from an unexpected visit by his friend, movie comedian Banjo.  Mr. Stanley, however, furious at Whiteside's interference with his family, has now ordered Sherry's eviction from the house and gives him fifteen minutes to leave.  All looks hopeless until an Egyptian mummy case is delivered to Whiteside (a Christmas gift from the Khedive of Egypt).  Whiteside and Banjo manage to trick Lorraine into the mummy case and shut her inside.  Sherry then sees a photo of Harriet Stanley when she was younger, and recognizes her as a famous axe murderer.  Using this information, he blackmails Mr. Stanley into helping them get the case onto Banjo's plane.
+Whiteside now stands, telling Maggie she is free to marry Bert and prepares to return to New York by train.  Unfortunately, as he is leaving the house, he slips on another patch of ice, injuring himself again.  He is carried back inside the house screaming as the curtain falls.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Man Who Came to Dinner](https://en.wikipedia.org/wiki/The_Man_Who_Came_to_Dinner) (CC BY-SA).

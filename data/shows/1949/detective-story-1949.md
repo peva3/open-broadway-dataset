@@ -1,30 +1,369 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322758"
 title: "Detective Story"
 slug: "detective-story-1949"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1949-03-23"
-closing_date: "1950-08-12"
-preview_date: null
-performances: 581
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hudson Theatre"
-  city: "New York"
-  id: "6076"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1949-03-23"
+  closing: "1950-08-12"
+counts:
+  previews: null
+  performances: 581
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hudson Theatre (Broadway)"
+      city: "New York"
+      start: "1949-03-23"
+      end: "1950-08-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Tami Giacoppetti"
+      performer: "Alexander Scourby"
+      person_id: "2696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crumb-Bum"
+      performer: "Archie Benson"
+      person_id: "6459"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrolman Keough"
+      performer: "Byron C Halstead"
+      person_id: "13625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willy"
+      performer: "Carl Griscom"
+      person_id: "14280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrolman Barnes"
+      performer: "Earl Sydnor"
+      person_id: "26444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective Gallagher"
+      performer: "Edward Binns"
+      person_id: "27702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Gallantz"
+      performer: "Garney Wilson"
+      person_id: "37621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Schneider"
+      performer: "Harry Worth"
+      person_id: "44528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieut. Monoghan"
+      performer: "Horace McMahon"
+      person_id: "47292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indignant citizen"
+      performer: "Jacqueline Paige"
+      person_id: "50978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Pritchett"
+      performer: "James Maloney"
+      person_id: "51858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective Brody"
+      performer: "James Westerfield"
+      person_id: "52288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Farragut"
+      performer: "Jean Adair"
+      person_id: "53404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Feeney"
+      performer: "Jim Flynn"
+      person_id: "55479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Carmichael"
+      performer: "Joan Copeland"
+      person_id: "55873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrolman Baker"
+      performer: "Joe Roberts"
+      person_id: "56489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "John Alberts"
+      person_id: "56753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective O'Brien"
+      performer: "John Boyd"
+      person_id: "56945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Bagatelle"
+      performer: "Joseph Ancona"
+      person_id: "59387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st burglar (Charlie)"
+      performer: "Joseph Wiseman"
+      person_id: "60114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shoplifter"
+      performer: "Lee Grant"
+      person_id: "65619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Sims"
+      performer: "Les Tremayne"
+      person_id: "66614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Feinson"
+      performer: "Lou Gilbert"
+      person_id: "68887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Hatch"
+      performer: "Maureen Stapleton"
+      person_id: "77092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary McLeod"
+      performer: "Meg Mundy"
+      person_id: "77944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Michael Lewin"
+      person_id: "78897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd burglar (Lewis)"
+      performer: "Michael Strong"
+      person_id: "79214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Bagatelle"
+      performer: "Michelette Burani"
+      person_id: "79404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective Callahan"
+      performer: "Patrick McVey"
+      person_id: "87231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective McLeod"
+      performer: "Ralph Bellamy"
+      person_id: "91001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective Dakis"
+      performer: "Robert Strauss"
+      person_id: "94857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Ruth Storm"
+      person_id: "97431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Feeney"
+      performer: "Sarah Grable"
+      person_id: "98727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Kindred"
+      performer: "Warren Stevens"
+      person_id: "109552"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Sidney Kingsley"
+      person_id: "100116"
+    - department: "design"
+      role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "costume designer"
+      name: "Mildred Sutherland"
+      person_id: "79897"
+  producers:
+    - role: "producer"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - role: "associate producer"
+      name: "May Kirshner"
+      person_id: "77696"
+  crew:
+    - role: "stage manager"
+      name: "Arthur Hughes"
+      person_id: "7078"
+    - role: "production stage manager"
+      name: "David Gray Jr."
+      person_id: "21791"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Detective Story (play)"
+  url: "https://en.wikipedia.org/wiki/Detective_Story_%28play%29"
+  pageid: 22350042
+  match_score: 13
+  summary: "Detective Story is a 1949 play in three acts by American playwright Sidney Kingsley. The play opened on Broadway at the Hudson Theatre on March 23, 1949, where it played until the production moved to the Broadhurst Theatre on July 3, 1950. The production closed on August 12, 1950, after 581  performances. The cast notably included Lydia Clarke who won a Theatre World Award for her performance.\nOther cast members included Ralph Bellamy as Detective Jim McLeod, Meg Mundy  as Mary McLeod, James Westerfield as Detective Lou Brody, Joan Copeland as Susan Carmichael, Harry Worth as Dr. Kurt Schneider, and Maureen Stapleton as Miss Hatch.  The burglars were played by Joseph Wiseman and Michael Strong, who repeated their performance in the 1951 film version. Kingsley was awarded an Edgar from the Mystery Writers of America for Best Mystery Play.  The play was selected as one of the best plays of 1948–1949, with an excerpted version published in \"The Burns Mantle Best Plays of 1948-1949.\"\nIn April 1950 the play opened at London's Prince's Theatre. with George Margo, Ronan O'Casey and Douglass Montgomery.\nIn 1951, a short-lived production was staged at Harlem's Apollo Theater, with Sidney …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Detective Story
 
 *Original play · opened 23 March 1949 at the Hudson Theatre (Broadway), New York*
+
+## Summary
+
+Detective Story is a 1949 play in three acts by American playwright Sidney Kingsley. The play opened on Broadway at the Hudson Theatre on March 23, 1949, where it played until the production moved to the Broadhurst Theatre on July 3, 1950. The production closed on August 12, 1950, after 581  performances. The cast notably included Lydia Clarke who won a Theatre World Award for her performance.
+Other cast members included Ralph Bellamy as Detective Jim McLeod, Meg Mundy  as Mary McLeod, James Westerfield as Detective Lou Brody, Joan Copeland as Susan Carmichael, Harry Worth as Dr. Kurt Schneider, and Maureen Stapleton as Miss Hatch.  The burglars were played by Joseph Wiseman and Michael Strong, who repeated their performance in the 1951 film version. Kingsley was awarded an Edgar from the Mystery Writers of America for Best Mystery Play.  The play was selected as one of the best plays of 1948–1949, with an excerpted version published in "The Burns Mantle Best Plays of 1948-1949."
+In April 1950 the play opened at London's Prince's Theatre. with George Margo, Ronan O'Casey and Douglass Montgomery.
+In 1951, a short-lived production was staged at Harlem's Apollo Theater, with Sidney …
 
 ## Run
 
@@ -34,8 +373,14 @@ sources:
 | Previewed from | — |
 | Closed | 1950-08-12 |
 | Performances | 581 |
-| Theatre | Hudson Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hudson Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -76,7 +421,15 @@ sources:
 | Tami Giacoppetti | Alexander Scourby |
 | Willy | Carl Griscom |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -108,6 +461,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | David Gray Jr. |
 | stage manager | Arthur Hughes |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -115,17 +472,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to mr. aronson | Lisa Jalowetz |
 | production assistant | Miriam Doyle |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Detective Story (play)](https://en.wikipedia.org/wiki/Detective_Story_%28play%29) (CC BY-SA).

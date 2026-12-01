@@ -1,30 +1,149 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320773"
 title: "Those Endearing Young Charms"
 slug: "those-endearing-young-charms-1943"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1943-06-16"
-closing_date: "1943-08-07"
-preview_date: null
-performances: 53
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1943-06-16"
+  closing: "1943-08-07"
+counts:
+  previews: null
+  performances: 53
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1943-06-16"
+      end: "1943-08-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Brandt"
+      performer: "Blanche Sweet"
+      person_id: "11863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry"
+      performer: "Dean Harens"
+      person_id: "22572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen"
+      performer: "Virginia Gilmore"
+      person_id: "107880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieut. Hank Trosper"
+      performer: "Zachary Scott"
+      person_id: "112483"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Edward Chodorov"
+      person_id: "27765"
+    - department: "design"
+      role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+  producers:
+    - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Those Endearing Young Charms"
+  url: "https://en.wikipedia.org/wiki/Those_Endearing_Young_Charms"
+  pageid: 30667820
+  match_score: 6
+  summary: "Those Endearing Young Charms may refer to:\n\nBelieve Me, if All Those Endearing Young Charms, an Irish folk song\nThose Endearing Young Charms, a 1943 play by Jerome Chodorov\nThose Endearing Young Charms (film), a 1945 American film based on Chodorov's play\nThose Endearing Young Charms (TV series), a short-lived television series that aired in 1952"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Those Endearing Young Charms
 
 *Original play · opened 16 June 1943 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+Those Endearing Young Charms may refer to:
+
+Believe Me, if All Those Endearing Young Charms, an Irish folk song
+Those Endearing Young Charms, a 1943 play by Jerome Chodorov
+Those Endearing Young Charms (film), a 1945 American film based on Chodorov's play
+Those Endearing Young Charms (TV series), a short-lived television series that aired in 1952
 
 ## Run
 
@@ -34,8 +153,14 @@ sources:
 | Previewed from | — |
 | Closed | 1943-08-07 |
 | Performances | 53 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +171,15 @@ sources:
 | Lieut. Hank Trosper | Zachary Scott |
 | Mrs. Brandt | Blanche Sweet |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -66,24 +199,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Max Gordon |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Edward Chodorov |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Those Endearing Young Charms](https://en.wikipedia.org/wiki/Those_Endearing_Young_Charms) (CC BY-SA).

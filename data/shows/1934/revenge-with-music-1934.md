@@ -1,30 +1,549 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2292"
 title: "Revenge With Music"
 slug: "revenge-with-music-1934"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1934-11-28"
-closing_date: "1935-04-27"
-preview_date: null
-performances: 158
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "New Amsterdam Theatre"
-  city: "New York"
-  id: "5169"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1934-11-28"
+  closing: "1935-04-27"
+counts:
+  previews: null
+  performances: 158
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "New Amsterdam Theatre"
+      city: "New York"
+      start: "1934-11-28"
+      end: "1935-04-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dance Ensemble"
+      performer: "Ada Korvin"
+      person_id: "694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Andre Charise"
+      person_id: "4524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosalia"
+      performer: "Beatrice Berens"
+      person_id: "8742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juanita"
+      performer: "Berta Donn"
+      person_id: "9946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Bianca Volland"
+      person_id: "10997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Charles Scanlon"
+      person_id: "16952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Emilio"
+      performer: "Charles Winninger"
+      person_id: "17169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Cliff Whitcomb"
+      person_id: "19050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Cliff Whitcombe"
+      person_id: "19051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "David Friedkin"
+      person_id: "21745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miguel Rodriguez"
+      performer: "Detmar Poppen"
+      person_id: "23193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Earle MacVeigh"
+      person_id: "26478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Eleanor King"
+      person_id: "29087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Eleanor Walden"
+      person_id: "29186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Eleanor Waldon"
+      person_id: "29187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Ernestine Henoch"
+      person_id: "31615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Ernestone Henock"
+      person_id: "31633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Soloist"
+      performer: "Frances Farnsworth"
+      person_id: "34616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Frances Reid"
+      person_id: "34794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Frank Davenport"
+      person_id: "35357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Gene Martel"
+      person_id: "37987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eduardo"
+      performer: "George Kirk"
+      person_id: "38970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mule Driver"
+      performer: "George Thornton"
+      person_id: "39478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carlos"
+      performer: "Georges Metaxa"
+      person_id: "39662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Geraldine Bork"
+      person_id: "39962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Gertrude Berggren"
+      person_id: "40172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Harry Pick"
+      person_id: "44302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josefa"
+      performer: "Helen Arden"
+      person_id: "44974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Herman Weiner"
+      person_id: "46855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guitarist"
+      performer: "Hernandez Brothers"
+      person_id: "46884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Hyla Roberts"
+      person_id: "47838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dona Isabella"
+      performer: "Ilka Chase"
+      person_id: "48140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Consuela"
+      performer: "Ivy Scott"
+      person_id: "49190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monocle"
+      performer: "Jay Wilson"
+      person_id: "53368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "John Dunbar"
+      person_id: "57326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alonzo"
+      performer: "Joseph Macaulay"
+      person_id: "59801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria"
+      performer: "Libby Holman"
+      person_id: "67146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Madeline de Souter"
+      person_id: "71374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Marcus Blechman"
+      person_id: "72217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Margaret Daum"
+      person_id: "72366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margarita"
+      performer: "Margaret Lee"
+      person_id: "72519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Margaret de Anguera"
+      person_id: "72734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Marguerite De Anguera"
+      person_id: "72937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Marion Lawrence"
+      person_id: "74117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Molly Wood"
+      person_id: "81576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constantina"
+      performer: "Natali Danesi"
+      person_id: "83770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constantina"
+      performer: "Natalia Danesi"
+      person_id: "83771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Soloist"
+      performer: "Nunez de Polanco"
+      person_id: "85574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Soloist"
+      performer: "Omero Valencia"
+      person_id: "86067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Paul Mathis"
+      person_id: "87820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Paula Yasgour"
+      person_id: "88197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Raoul Fernandez"
+      person_id: "91406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pablo"
+      performer: "Rex O'Malley"
+      person_id: "92329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Soloist"
+      performer: "Rosita Ortega"
+      person_id: "96356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Rowan Tudor"
+      person_id: "96440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Sidney Stark"
+      person_id: "100180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Soloist"
+      performer: "Tamara Doriva"
+      person_id: "102982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Tom Long"
+      person_id: "105491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Salvador"
+      performer: "Walter Armin"
+      person_id: "108917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "William Elliott"
+      person_id: "110565"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Russell Bennett"
+      person_id: "96925"
+    - department: "direction"
+      role: "choreographer"
+      name: "Michael Mordkin"
+      person_id: "79001"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Theodore Komisarjevsky"
+      person_id: "104156"
+    - department: "direction"
+      role: "director"
+      name: "Worthington Miner"
+      person_id: "112130"
+  producers: []
+  crew:
+    - role: "assistant stage manager"
+      name: "George Kirk"
+      person_id: "38970"
+    - role: "stage manager"
+      name: "Gerald Phillips"
+      person_id: "39928"
+    - role: "production stage manager"
+      name: "Zeke Colvan"
+      person_id: "112538"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Revenge with Music"
+  url: "https://en.wikipedia.org/wiki/Revenge_with_Music"
+  pageid: 18420085
+  match_score: 9
+  summary: "Revenge with Music is a musical comedy with book and lyrics by Howard Dietz and music by Arthur Schwartz, that opened on Broadway in 1934. This was the first \"book\" musical by Dietz and Schwartz."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Revenge With Music
 
 *Original musical · opened 28 November 1934 at the New Amsterdam Theatre, New York*
+
+## Summary
+
+Revenge with Music is a musical comedy with book and lyrics by Howard Dietz and music by Arthur Schwartz, that opened on Broadway in 1934. This was the first "book" musical by Dietz and Schwartz.
 
 ## Run
 
@@ -34,8 +553,14 @@ sources:
 | Previewed from | — |
 | Closed | 1935-04-27 |
 | Performances | 158 |
-| Theatre | New Amsterdam Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | New Amsterdam Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,11 +568,37 @@ sources:
 | --- | --- |
 | Alonzo | Joseph Macaulay |
 | Carlos | Georges Metaxa |
-| Constantina | Natali Danesi, Natalia Danesi |
+| Constantina | Natali Danesi |
+| Constantina | Natalia Danesi |
 | Consuela | Ivy Scott |
-| Dance Ensemble | Ada Korvin, Bianca Volland, David Friedkin, Eleanor King, Ernestone Henock, Frances Reid, Herman Weiner, Margaret de Anguera, Paul Mathis, Tom Long, William Elliott |
-| Dancing Ensemble | Andre Charise, Ernestine Henoch, Gene Martel, Harry Pick, Hyla Roberts, John Dunbar, Marcus Blechman, Marguerite De Anguera, Marion Lawrence, Molly Wood, Paula Yasgour, Raoul Fernandez |
-| Dancing Soloist | Frances Farnsworth, Nunez de Polanco, Omero Valencia, Rosita Ortega, Tamara Doriva |
+| Dance Ensemble | Tom Long |
+| Dance Ensemble | Bianca Volland |
+| Dance Ensemble | William Elliott |
+| Dance Ensemble | David Friedkin |
+| Dance Ensemble | Eleanor King |
+| Dance Ensemble | Ernestone Henock |
+| Dance Ensemble | Frances Reid |
+| Dance Ensemble | Herman Weiner |
+| Dance Ensemble | Ada Korvin |
+| Dance Ensemble | Margaret de Anguera |
+| Dance Ensemble | Paul Mathis |
+| Dancing Ensemble | Ernestine Henoch |
+| Dancing Ensemble | Gene Martel |
+| Dancing Ensemble | Harry Pick |
+| Dancing Ensemble | Andre Charise |
+| Dancing Ensemble | Hyla Roberts |
+| Dancing Ensemble | John Dunbar |
+| Dancing Ensemble | Marcus Blechman |
+| Dancing Ensemble | Marguerite De Anguera |
+| Dancing Ensemble | Marion Lawrence |
+| Dancing Ensemble | Molly Wood |
+| Dancing Ensemble | Paula Yasgour |
+| Dancing Ensemble | Raoul Fernandez |
+| Dancing Soloist | Tamara Doriva |
+| Dancing Soloist | Frances Farnsworth |
+| Dancing Soloist | Nunez de Polanco |
+| Dancing Soloist | Omero Valencia |
+| Dancing Soloist | Rosita Ortega |
 | Don Emilio | Charles Winninger |
 | Dona Isabella | Ilka Chase |
 | Eduardo | George Kirk |
@@ -62,9 +613,25 @@ sources:
 | Pablo | Rex O'Malley |
 | Rosalia | Beatrice Berens |
 | Salvador | Walter Armin |
-| Vocal Ensemble | Charles Scanlon, Cliff Whitcomb, Cliff Whitcombe, Earle MacVeigh, Eleanor Walden, Eleanor Waldon, Frank Davenport, Geraldine Bork, Gertrude Berggren, Madeline de Souter, Margaret Daum, Rowan Tudor, Sidney Stark |
+| Vocal Ensemble | Sidney Stark |
+| Vocal Ensemble | Charles Scanlon |
+| Vocal Ensemble | Cliff Whitcomb |
+| Vocal Ensemble | Cliff Whitcombe |
+| Vocal Ensemble | Earle MacVeigh |
+| Vocal Ensemble | Eleanor Walden |
+| Vocal Ensemble | Eleanor Waldon |
+| Vocal Ensemble | Frank Davenport |
+| Vocal Ensemble | Geraldine Bork |
+| Vocal Ensemble | Gertrude Berggren |
+| Vocal Ensemble | Madeline de Souter |
+| Vocal Ensemble | Margaret Daum |
+| Vocal Ensemble | Rowan Tudor |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -79,6 +646,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | choreographer | Michael Mordkin |
 | director | Worthington Miner |
 | director (staging) | Theodore Komisarjevsky |
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -95,6 +666,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Zeke Colvan |
 | stage manager | Gerald Phillips |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -102,17 +677,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Howard Dietz |
 | source material (based on novel) | Pedro de Alarcon |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Revenge with Music](https://en.wikipedia.org/wiki/Revenge_with_Music) (CC BY-SA).

@@ -1,31 +1,129 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311826"
 title: "Oedipus Rex"
 slug: "oedipus-rex-1984"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1984-07-17"
-closing_date: "1984-07-22"
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1984-07-17"
+  closing: "1984-07-22"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "1984-07-17"
+      end: "1984-07-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast: []
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Minos Volanakis"
+      person_id: "80347"
+    - department: "design"
+      role: "costume designer"
+      name: "Dionysis Fotopoulos"
+      person_id: "23636"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robert D Mitchell"
+      person_id: "93952"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (original producer)"
+      name: "Greek National Theatre"
+      person_id: "41868"
+    - role: "producer"
+      name: "Mel Howard"
+      person_id: "78011"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Oedipus Rex"
+  url: "https://en.wikipedia.org/wiki/Oedipus_Rex"
+  pageid: 87770
+  match_score: 4
+  summary: "Oedipus Rex, also known by its Greek title, Oedipus Tyrannus (Ancient Greek: Οἰδίπους Τύραννος, pronounced [oidípuːs týrannos]), or Oedipus the King, is an Athenian tragedy written by Sophocles. The play is thought to have been first performed c. 429 BC, although this is highly uncertain. Although the play won only second place at its initial performance, it was later considered by Aristotle to be one of the greatest Greek tragedies, and is now widely considered one of the greatest plays of Western literature, and the most famous of all Greek tragedies.\nOedipus Rex is likely the fourth out of the seven surviving plays by Sophocles. It is one of three surviving plays that deal with the story of Oedipus and Thebes. Of the three, Oedipus Rex was the second to be written, following Antigone by about a dozen years. However, in terms of the chronology of events described by the plays, it comes first, followed by Oedipus at Colonus and then Antigone.\nPrior to the start of Oedipus Rex, Oedipus has become the king of Thebes while unwittingly fulfilling a prophecy that he would kill his father, Laius (the previous king), and marry his mother, Jocasta (whom Oedipus took as his queen after …"
+  plot: "Oedipus, King of Thebes, sends his brother-in-law, Creon, to ask the advice of the oracle at Delphi, concerning a plague ravaging Thebes. Creon returns to report that the plague is the result of religious pollution, since the murderer of their former king, Laius, has never been caught. Oedipus vows to find the murderer and curses him for causing the plague.\nOedipus summons the blind prophet Tiresias for help. Tiresias admits to knowing the answers to Oedipus's questions, but he refuses to speak, instead telling Oedipus to abandon his search. Angered by the seer's reply, Oedipus accuses him of complicity in Laius's murder. The offended Tiresias then reveals to the king that \"you yourself are the criminal you seek\". Oedipus does not understand how this could be, and supposes that Creon must have paid Tiresias to accuse him. The two argue vehemently, as Oedipus mocks Tiresias's lack of sight, and Tiresias retorts that Oedipus himself is blind. Eventually, the prophet leaves, muttering darkly that when the murderer is discovered, he shall be a native of Thebes, brother and father to his own children, and son and husband to his own mother.\nCreon arrives to face Oedipus's accusations. The King demands that Creon be executed; however, the chorus persuades him to let Creon live. Jocasta, wife of first Laius and then Oedipus, enters and attempts to comfort Oedipus, telling him he should take no notice of prophets. As proof, she recounts an incident in which she and Laius received an oracle which never came true. The prophecy stated that Laius would be killed by his own son; instead, Laius was killed by bandits, at a fork in the road (τριπλαῖς ἁμαξιτοῖς, triplais amaxitois).\nThe mention of the place causes Oedipus to pause and ask for more details. Jocasta specifies the branch to Daulis on the way to Delphi. Recalling Tiresias's words, he asks Jocasta to describe Laius. The king then sends for a shepherd, the only surviving witness of the attack, to be brought from his fields to the palace.\n\nConfused, Jocasta asks Oedipus what the matter is, and he tells her. Many years ago, at a banquet in Corinth, a man drunkenly accused Oedipus of not being his father's son. Oedipus went to Delphi and asked the oracle about his parentage. Instead of answering his question directly, the oracle prophesied that he would one day murder his father and sleep with his mother. Upon hearing this, Oedipus resolved never to return to Corinth. In his travels, he came to the very crossroads where Laius had been killed, and encountered a carriage that attempted to drive him off the road. An argument ensued, and Oedipus killed the travelers—including a man who matched Jocasta's description of Laius. However, Oedipus holds out hope that he was not Laius's killer, because Laius was said to have been murdered by several robbers. If the shepherd confirms that Laius was attacked by many men, then Oedipus will be in the clear.\nA man arrives from Corinth with the message that Polybus, who raised Oedipus as his son, has died. To the surprise of the messenger, Oedipus is overjoyed, because he can no longer kill his father, thus disproving half of the oracle's prophecy. However, he still fears that he might somehow commit incest with his mother.  Eager to set the king's mind at ease, the messenger tells him not to worry, because Merope is not his real mother.\nThe messenger explains that years earlier, while tending his flock on Mount Cithaeron, a shepherd from the household of Laius brought him an infant that he was instructed to dispose of. The messenger had then given the child to Polybus, who raised him. Oedipus asks the chorus if anyone knows the identity of the other shepherd, or where he might be now. They respond that he is the same shepherd who witnessed the murder of Laius, and whom Oedipus had already sent for. Jocasta, realizing the truth, desperately begs Oedipus to stop asking questions. When Oedipus refuses, the queen runs into the palace.\nWhen the shepherd …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-cast"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No cast credits recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Oedipus Rex
 
 *Revival play · opened 17 July 1984 at the Vivian Beaumont Theatre, New York*
+
+## Summary
+
+Oedipus Rex, also known by its Greek title, Oedipus Tyrannus (Ancient Greek: Οἰδίπους Τύραννος, pronounced [oidípuːs týrannos]), or Oedipus the King, is an Athenian tragedy written by Sophocles. The play is thought to have been first performed c. 429 BC, although this is highly uncertain. Although the play won only second place at its initial performance, it was later considered by Aristotle to be one of the greatest Greek tragedies, and is now widely considered one of the greatest plays of Western literature, and the most famous of all Greek tragedies.
+Oedipus Rex is likely the fourth out of the seven surviving plays by Sophocles. It is one of three surviving plays that deal with the story of Oedipus and Thebes. Of the three, Oedipus Rex was the second to be written, following Antigone by about a dozen years. However, in terms of the chronology of events described by the plays, it comes first, followed by Oedipus at Colonus and then Antigone.
+Prior to the start of Oedipus Rex, Oedipus has become the king of Thebes while unwittingly fulfilling a prophecy that he would kill his father, Laius (the previous king), and marry his mother, Jocasta (whom Oedipus took as his queen after …
 
 ## Run
 
@@ -35,8 +133,26 @@ sources:
 | Previewed from | — |
 | Closed | 1984-07-22 |
 | Performances | 8 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
+
+## Cast
+
+No cast credits recorded.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -59,25 +175,58 @@ sources:
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Greek National Theatre |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Oedipus, King of Thebes, sends his brother-in-law, Creon, to ask the advice of the oracle at Delphi, concerning a plague ravaging Thebes. Creon returns to report that the plague is the result of religious pollution, since the murderer of their former king, Laius, has never been caught. Oedipus vows to find the murderer and curses him for causing the plague.
+Oedipus summons the blind prophet Tiresias for help. Tiresias admits to knowing the answers to Oedipus's questions, but he refuses to speak, instead telling Oedipus to abandon his search. Angered by the seer's reply, Oedipus accuses him of complicity in Laius's murder. The offended Tiresias then reveals to the king that "you yourself are the criminal you seek". Oedipus does not understand how this could be, and supposes that Creon must have paid Tiresias to accuse him. The two argue vehemently, as Oedipus mocks Tiresias's lack of sight, and Tiresias retorts that Oedipus himself is blind. Eventually, the prophet leaves, muttering darkly that when the murderer is discovered, he shall be a native of Thebes, brother and father to his own children, and son and husband to his own mother.
+Creon arrives to face Oedipus's accusations. The King demands that Creon be executed; however, the chorus persuades him to let Creon live. Jocasta, wife of first Laius and then Oedipus, enters and attempts to comfort Oedipus, telling him he should take no notice of prophets. As proof, she recounts an incident in which she and Laius received an oracle which never came true. The prophecy stated that Laius would be killed by his own son; instead, Laius was killed by bandits, at a fork in the road (τριπλαῖς ἁμαξιτοῖς, triplais amaxitois).
+The mention of the place causes Oedipus to pause and ask for more details. Jocasta specifies the branch to Daulis on the way to Delphi. Recalling Tiresias's words, he asks Jocasta to describe Laius. The king then sends for a shepherd, the only surviving witness of the attack, to be brought from his fields to the palace.
+
+Confused, Jocasta asks Oedipus what the matter is, and he tells her. Many years ago, at a banquet in Corinth, a man drunkenly accused Oedipus of not being his father's son. Oedipus went to Delphi and asked the oracle about his parentage. Instead of answering his question directly, the oracle prophesied that he would one day murder his father and sleep with his mother. Upon hearing this, Oedipus resolved never to return to Corinth. In his travels, he came to the very crossroads where Laius had been killed, and encountered a carriage that attempted to drive him off the road. An argument ensued, and Oedipus killed the travelers—including a man who matched Jocasta's description of Laius. However, Oedipus holds out hope that he was not Laius's killer, because Laius was said to have been murdered by several robbers. If the shepherd confirms that Laius was attacked by many men, then Oedipus will be in the clear.
+A man arrives from Corinth with the message that Polybus, who raised Oedipus as his son, has died. To the surprise of the messenger, Oedipus is overjoyed, because he can no longer kill his father, thus disproving half of the oracle's prophecy. However, he still fears that he might somehow commit incest with his mother.  Eager to set the king's mind at ease, the messenger tells him not to worry, because Merope is not his real mother.
+The messenger explains that years earlier, while tending his flock on Mount Cithaeron, a shepherd from the household of Laius brought him an infant that he was instructed to dispose of. The messenger had then given the child to Polybus, who raised him. Oedipus asks the chorus if anyone knows the identity of the other shepherd, or where he might be now. They respond that he is the same shepherd who witnessed the murder of Laius, and whom Oedipus had already sent for. Jocasta, realizing the truth, desperately begs Oedipus to stop asking questions. When Oedipus refuses, the queen runs into the palace.
+When the shepherd …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-cast`, `no-understudies`
+Flags: `no-cast`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Oedipus Rex](https://en.wikipedia.org/wiki/Oedipus_Rex) (CC BY-SA).

@@ -1,25 +1,133 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330208"
 title: "Shatner's World: We Just Live In It"
 slug: "shatner-s-world-we-just-live-in-it-2012"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2012-02-16"
-closing_date: "2012-03-04"
-preview_date: "2012-02-14"
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2012-02-14"
+  opening: "2012-02-16"
+  closing: "2012-03-04"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "2012-02-16"
+      end: "2012-03-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "William Shatner"
+      person_id: "111486"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Scott Faris"
+      person_id: "98964"
+    - department: "design"
+      role: "scenic designer"
+      name: "Edward Hibbert"
+      person_id: "27970"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+  producers:
+    - role: "producer"
+      name: "Larry A Thompson Organization"
+      person_id: "64631"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2012-02-19"
+  last_week: "2012-03-04"
+  weeks: 3
+  total_gross: 914006
+  total_attendance: 13721
+  total_performances: 17
+  average_ticket: 66.61
+  average_capacity_pct: 72.3
+  best_week: "2012-02-26"
+  best_week_gross: 312767
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2012-02-19"
+      gross: 305705
+      attendance: 4907
+      capacity_pct: 81.05
+      performances: 4
+    - week: "2012-02-26"
+      gross: 312767
+      attendance: 4757
+      capacity_pct: 68.16
+      performances: 7
+    - week: "2012-03-04"
+      gross: 295534
+      attendance: 4057
+      capacity_pct: 67.82
+      performances: 6
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Shatner's World: We Just Live In It
@@ -34,8 +142,14 @@ sources:
 | Previewed from | 2012-02-14 |
 | Closed | 2012-03-04 |
 | Performances | unknown |
-| Theatre | Music Box Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +157,15 @@ sources:
 | --- | --- |
 | Performer | William Shatner |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -65,24 +187,61 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Larry A Thompson Organization |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | creator | William Shatner |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 2012-02-19 |
+| Last report | 2012-03-04 |
+| Total gross | $914,006 |
+| Paid attendance | 13,721 |
+| Reported performances | 17 |
+| Average ticket | $66.61 |
+| Average capacity | 72.3% |
+| Best week | 2012-02-26 · $312,767 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

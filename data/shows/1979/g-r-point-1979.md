@@ -1,30 +1,211 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323395"
 title: "G. R. Point"
 slug: "g-r-point-1979"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1979-04-16"
-closing_date: "1979-05-13"
-preview_date: null
-performances: 32
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Playhouse Theatre"
-  city: "New York"
-  id: "7900"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1979-04-16"
+  closing: "1979-05-13"
+counts:
+  previews: null
+  performances: 32
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Playhouse Theatre"
+      city: "New York"
+      start: "1979-04-16"
+      end: "1979-05-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Deacon"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mama-San"
+      performer: "Arlene Quiyou"
+      person_id: "6581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "K.P."
+      performer: "Brent Jennings"
+      person_id: "12757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnston"
+      performer: "Elliot Berk"
+      person_id: "30050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tito"
+      performer: "Lazaro Perez"
+      person_id: "65431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mama-San"
+      performer: "Lori Tan Chinn"
+      person_id: "68655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shoulders"
+      performer: "Mansoor Najee Ullah"
+      person_id: "71896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zan"
+      performer: "Mark Jenkins"
+      person_id: "74676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Straw"
+      performer: "Michael Jeter"
+      person_id: "78815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Micah"
+      performer: "Michael Moriarty"
+      person_id: "79002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnston"
+      performer: "Paul Espel"
+      person_id: "87588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Micah"
+      performer: "Robert Schenkkan"
+      person_id: "94784"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "William Devane"
+      person_id: "110490"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jane Reisman"
+      person_id: "52726"
+    - department: "design"
+      role: "scenic designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+  producers:
+    - role: "producer"
+      name: "Donald Warfield"
+      person_id: "24398"
+  crew:
+    - role: "assistant stage manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "production stage manager"
+      name: "Michael J Frank"
+      person_id: "78791"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "G. R. Point"
+  url: "https://en.wikipedia.org/wiki/G._R._Point"
+  pageid: 22126334
+  match_score: 4
+  summary: "G. R. Point is a play about the Vietnam War by the American playwright and Vietnam war veteran David Berry.\nThe G.R. in the title stands for \"Graves Registration\", with the play focusing on soldiers whose task it is to package the dead in black plastic bags for shipment back to the United States.\nG. R. Point, Berry's first play, won an Obie Award for Distinguished Playwriting and a Drama Desk Nomination for Best New American Play in 1977."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # G. R. Point
 
 *Original play · opened 16 April 1979 at the Playhouse Theatre, New York*
+
+## Summary
+
+G. R. Point is a play about the Vietnam War by the American playwright and Vietnam war veteran David Berry.
+The G.R. in the title stands for "Graves Registration", with the play focusing on soldiers whose task it is to package the dead in black plastic bags for shipment back to the United States.
+G. R. Point, Berry's first play, won an Obie Award for Distinguished Playwriting and a Drama Desk Nomination for Best New American Play in 1977.
 
 ## Run
 
@@ -34,24 +215,41 @@ sources:
 | Previewed from | — |
 | Closed | 1979-05-13 |
 | Performances | 32 |
-| Theatre | Playhouse Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Playhouse Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Deacon | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| Johnston | Elliot Berk, Paul Espel |
+| Johnston | Elliot Berk |
+| Johnston | Paul Espel |
 | K.P. | Brent Jennings |
-| Mama-San | Arlene Quiyou, Lori Tan Chinn |
-| Micah | Michael Moriarty, Robert Schenkkan |
+| Mama-San | Arlene Quiyou |
+| Mama-San | Lori Tan Chinn |
+| Micah | Michael Moriarty |
+| Micah | Robert Schenkkan |
 | Shoulders | Mansoor Najee Ullah |
 | Straw | Michael Jeter |
 | Tito | Lazaro Perez |
 | Zan | Mark Jenkins |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -82,6 +280,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Michael J Frank |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -92,17 +294,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Joe Golden |
 | theatre owner / operator | Paramount Pictures Corporation |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [G. R. Point](https://en.wikipedia.org/wiki/G._R._Point) (CC BY-SA).

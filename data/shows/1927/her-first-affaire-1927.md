@@ -1,30 +1,151 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314223"
 title: "Her First Affaire"
 slug: "her-first-affaire-1927"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1927-08-22"
-closing_date: null
-preview_date: null
-performances: 136
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Nora Bayes Theatre"
-  city: "New York"
-  id: "6108"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-08-22"
+  closing: null
+counts:
+  previews: null
+  performances: 136
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Nora Bayes Theatre"
+      city: "New York"
+      start: "1927-08-22"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Hildegarde Maxon"
+      performer: "Aline MacMahon"
+      person_id: "3564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brian Cutler"
+      performer: "Anderson Lawler"
+      person_id: "4504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vivian Leiter"
+      performer: "Ethel Wilson"
+      person_id: "32236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Hood"
+      performer: "Grace Voss"
+      person_id: "41720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carey Maxon"
+      performer: "Stanley Logan"
+      person_id: "100915"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Gustav Blum"
+      person_id: "42246"
+    - department: "design"
+      role: "scenic designer"
+      name: "Nicholas Yellenti"
+      person_id: "84631"
+  producers: []
+  crew:
+    - role: "stage manager"
+      name: "Madeleine Galbraith"
+      person_id: "71254"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Her First Affaire"
+  url: "https://en.wikipedia.org/wiki/Her_First_Affaire"
+  pageid: 73965931
+  match_score: 9
+  summary: "Her First Affaire is a play in three acts. Existing in two different versions, the original play was authored by Merrill Rogers and premiered on Broadway in 1927. The play was reworked for its United Kingdom staging in 1930 by playwright Frederick Jackson, and both Jackson and Rogers were credited as authors for this second version of the play which premiered at the Lewisham Hippodrome in 1930. This second version was the basis for the 1932 film Her First Affaire."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Her First Affaire
 
 *Original play · opened 22 August 1927 at the Nora Bayes Theatre, New York*
+
+## Summary
+
+Her First Affaire is a play in three acts. Existing in two different versions, the original play was authored by Merrill Rogers and premiered on Broadway in 1927. The play was reworked for its United Kingdom staging in 1930 by playwright Frederick Jackson, and both Jackson and Rogers were credited as authors for this second version of the play which premiered at the Lewisham Hippodrome in 1930. This second version was the basis for the 1932 film Her First Affaire.
 
 ## Run
 
@@ -34,8 +155,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 136 |
-| Theatre | Nora Bayes Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Nora Bayes Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,7 +174,15 @@ sources:
 | Hildegarde Maxon | Aline MacMahon |
 | Vivian Leiter | Ethel Wilson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -75,6 +210,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Madeleine Galbraith |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -82,18 +221,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Merrill Rogers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Her First Affaire](https://en.wikipedia.org/wiki/Her_First_Affaire) (CC BY-SA).

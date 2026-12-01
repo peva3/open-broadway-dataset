@@ -1,30 +1,337 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5221"
 title: "Into the Light"
 slug: "into-the-light-1986"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1986-10-22"
-closing_date: "1986-10-26"
-preview_date: null
-performances: 6
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Neil Simon Theatre"
-  city: "New York"
-  id: "6985"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1986-10-22"
+  closing: "1986-10-26"
+counts:
+  previews: null
+  performances: 6
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Neil Simon Theatre"
+      city: "New York"
+      start: "1986-10-22"
+      end: "1986-10-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Paul Cooper"
+      performer: "Alan Brasington"
+      person_id: "1770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friend"
+      performer: "Alan Mintz"
+      person_id: "1883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Cesare"
+      performer: "Casper Roos"
+      person_id: "15258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Cheri Butcher"
+      person_id: "17467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mathew Prescott"
+      performer: "Danny Gerard"
+      person_id: "21170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Young"
+      person_id: "22447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Prescott"
+      performer: "Dean Jones"
+      person_id: "22576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Deborah Carlson"
+      person_id: "22669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Signor Bocciarelli"
+      performer: "Gordon Stanley"
+      person_id: "41355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phyllis Terwilliger"
+      performer: "Kathryn McAteer"
+      person_id: "62659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Vonn"
+      performer: "Lenny Wolpe"
+      person_id: "65986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Duran"
+      person_id: "78614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mathew Prescott"
+      performer: "Michael Marona"
+      person_id: "78939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vijay Bannerjee"
+      performer: "Mitchell Greenberg"
+      person_id: "81192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nathan Gelb"
+      performer: "Peter Walker"
+      person_id: "89464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ron Chisholm"
+      person_id: "95606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate Prescott"
+      performer: "Susan Bigelow"
+      person_id: "102033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel"
+      performer: "Ted Forlow"
+      person_id: "103205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Terri Homberg"
+      person_id: "103503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archbishop Parisi"
+      performer: "Thomas Batten"
+      person_id: "104355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Valerie De Pena"
+      person_id: "106585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Frank Girella"
+      performer: "William Parry"
+      person_id: "111294"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "assistant conductor"
+      name: "Al Cavaliere"
+      person_id: "1549"
+    - department: "music"
+      role: "orchestrator"
+      name: "Ira Hearshen"
+      person_id: "48357"
+    - department: "music"
+      role: "lyricist"
+      name: "John Forster"
+      person_id: "57471"
+    - department: "music"
+      role: "composer"
+      name: "Lee Holdridge"
+      person_id: "65630"
+    - department: "music"
+      role: "musical director"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "music"
+      role: "musical supervisor"
+      name: "Stan Sheldone"
+      person_id: "100811"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Mary Dierson"
+      person_id: "75703"
+    - department: "direction"
+      role: "choreographer"
+      name: "Mary Jane Houdina"
+      person_id: "75904"
+    - department: "direction"
+      role: "director"
+      name: "Michael Maurer"
+      person_id: "78948"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Ron Chisholm"
+      person_id: "95606"
+    - department: "design"
+      role: "settings/projections"
+      name: "Hervig Libowitzky"
+      person_id: "46910"
+    - department: "design"
+      role: "costume designer"
+      name: "Karen Roston"
+      person_id: "61830"
+    - department: "design"
+      role: "special effects designer (laser effects)"
+      name: "Marilyn Lowey"
+      person_id: "73853"
+  producers:
+    - role: "producer"
+      name: "Jerrold Perenchio"
+      person_id: "54875"
+  crew:
+    - role: "assistant stage manager"
+      name: "Paul Reid Roman"
+      person_id: "87934"
+    - role: "stage manager"
+      name: "Steven Shaw"
+      person_id: "101708"
+    - role: "production stage manager"
+      name: "William Dodds"
+      person_id: "110504"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1986-10-12"
+  last_week: "1986-10-26"
+  weeks: 3
+  total_gross: 91153
+  total_attendance: 5969
+  total_performances: 6
+  average_ticket: 15.27
+  average_capacity_pct: 25.3
+  best_week: "1986-10-19"
+  best_week_gross: 35334
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1986-10-12"
+      gross: 23173
+      attendance: 1436
+      capacity_pct: 33.33
+      performances: 0
+    - week: "1986-10-19"
+      gross: 35334
+      attendance: 2702
+      capacity_pct: 25.32
+      performances: 0
+    - week: "1986-10-26"
+      gross: 32646
+      attendance: 1831
+      capacity_pct: 17.16
+      performances: 6
+wikipedia:
+  title: "Into the Light (musical)"
+  url: "https://en.wikipedia.org/wiki/Into_the_Light_%28musical%29"
+  pageid: 45224689
+  match_score: 8
+  summary: "Into the Light is a short-lived musical about a physicist who attempts to determine the truth behind the Shroud of Turin. His quest for the truth eventually takes a toll on his relationships with his wife and son."
+  plot: "A physicist from Los Alamos, James Prescott is attempting to prove (or disprove) the truth about the Shroud of Turin. James' obsession with this task strains his relationship with his wife (Kate) and his young son (Matthew). To compensate for his absent father, Matthew instead begins to trust his imaginary friend."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Into the Light
 
 *Original musical · opened 22 October 1986 at the Neil Simon Theatre, New York*
+
+## Summary
+
+Into the Light is a short-lived musical about a physicist who attempts to determine the truth behind the Shroud of Turin. His quest for the truth eventually takes a toll on his relationships with his wife and son.
 
 ## Run
 
@@ -34,8 +341,14 @@ sources:
 | Previewed from | — |
 | Closed | 1986-10-26 |
 | Performances | 6 |
-| Theatre | Neil Simon Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Neil Simon Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,21 +357,31 @@ sources:
 | Archbishop Parisi | Thomas Batten |
 | Colonel | Ted Forlow |
 | Don Cesare | Casper Roos |
-| Ensemble | David Young, Deborah Carlson, Michael Duran, Terri Homberg, Valerie De Pena |
+| Ensemble | Terri Homberg |
+| Ensemble | Valerie De Pena |
+| Ensemble | David Young |
+| Ensemble | Deborah Carlson |
+| Ensemble | Michael Duran |
 | Father Frank Girella | William Parry |
 | Friend | Alan Mintz |
 | James Prescott | Dean Jones |
 | Kate Prescott | Susan Bigelow |
-| Mathew Prescott | Danny Gerard, Michael Marona |
+| Mathew Prescott | Danny Gerard |
+| Mathew Prescott | Michael Marona |
 | Nathan Gelb | Peter Walker |
 | Paul Cooper | Alan Brasington |
-| Performer | Cheri Butcher, Ron Chisholm |
+| Performer | Cheri Butcher |
+| Performer | Ron Chisholm |
 | Peter Vonn | Lenny Wolpe |
 | Phyllis Terwilliger | Kathryn McAteer |
 | Signor Bocciarelli | Gordon Stanley |
 | Vijay Bannerjee | Mitchell Greenberg |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -107,6 +430,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | William Dodds |
 | stage manager | Steven Shaw |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -116,17 +443,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | The Messrs Nederlander |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1986-10-12 |
+| Last report | 1986-10-26 |
+| Total gross | $91,153 |
+| Paid attendance | 5,969 |
+| Reported performances | 6 |
+| Average ticket | $15.27 |
+| Average capacity | 25.3% |
+| Best week | 1986-10-19 · $35,334 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A physicist from Los Alamos, James Prescott is attempting to prove (or disprove) the truth about the Shroud of Turin. James' obsession with this task strains his relationship with his wife (Kate) and his young son (Matthew). To compensate for his absent father, Matthew instead begins to trust his imaginary friend.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Into the Light (musical)](https://en.wikipedia.org/wiki/Into_the_Light_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

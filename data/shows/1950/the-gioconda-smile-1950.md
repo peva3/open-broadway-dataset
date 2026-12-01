@@ -1,25 +1,161 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321110"
 title: "The Gioconda Smile"
 slug: "the-gioconda-smile-1950"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1950-10-07"
-closing_date: "1950-11-11"
-preview_date: null
-performances: 41
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1950-10-07"
+  closing: "1950-11-11"
+counts:
+  previews: null
+  performances: 41
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1950-10-07"
+      end: "1950-11-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Henry Hutton"
+      performer: "Basil Rathbone"
+      person_id: "8678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Spence"
+      performer: "Charles Francis"
+      person_id: "16301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Warder"
+      performer: "Charles Gerrard"
+      person_id: "16344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Emily Lawrence"
+      person_id: "30730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Libbard"
+      performer: "George Relph"
+      person_id: "39306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara"
+      performer: "Margaretta Warwick"
+      person_id: "72742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doris Mead"
+      performer: "Marian Russell"
+      person_id: "73237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse Braddock"
+      performer: "Mercia Swinburne"
+      person_id: "78226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janet Spence"
+      performer: "Valerie Taylor"
+      person_id: "106629"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Shepard Traube"
+      person_id: "99749"
+  producers: []
+  crew:
+    - role: "stage manager"
+      name: "Bill Ross"
+      person_id: "11259"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Gioconda Smile
@@ -34,8 +170,14 @@ sources:
 | Previewed from | — |
 | Closed | 1950-11-11 |
 | Performances | 41 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +193,15 @@ sources:
 | Nurse Braddock | Mercia Swinburne |
 | Warder | Charles Gerrard |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -59,11 +209,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Shepard Traube |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | stage manager | Bill Ross |
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -71,17 +233,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Aldous Huxley |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

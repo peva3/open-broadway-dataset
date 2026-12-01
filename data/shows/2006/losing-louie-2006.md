@@ -1,25 +1,275 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11401"
 title: "Losing Louie"
 slug: "losing-louie-2006"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2006-10-12"
-closing_date: "2006-11-26"
-preview_date: null
-performances: 53
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Biltmore Theatre"
-  city: "New York"
-  id: "5199"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2006-10-12"
+  closing: "2006-11-26"
+counts:
+  previews: null
+  performances: 53
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Biltmore Theatre"
+      city: "New York"
+      start: "2006-10-12"
+      end: "2006-11-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sheila Ellis"
+      performer: "Charlotte Maier"
+      person_id: "17345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bella Holland"
+      performer: "Jama Williamson"
+      person_id: "51116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony Ellis"
+      performer: "John Bolger"
+      person_id: "56924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bella Holland"
+      performer: "Julie Lauren"
+      person_id: "61207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony Ellis"
+      performer: "Mark Linn Baker"
+      person_id: "74710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reggie Ellis"
+      performer: "Matthew Arkin"
+      person_id: "76656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheila Ellis"
+      performer: "Michele Pawk"
+      person_id: "79390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth Ellis"
+      performer: "Patricia Kalember"
+      person_id: "87021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobbie Ellis"
+      performer: "Rebecca Creskoff"
+      person_id: "91857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louie Ellis"
+      performer: "Scott Cohen"
+      person_id: "98947"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "mtc director of marketing"
+      name: "Debra A Waxman"
+      person_id: "22722"
+    - department: "direction"
+      role: "director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "mtc director of development"
+      name: "Jill Turner Lloyd"
+      person_id: "55412"
+    - department: "direction"
+      role: "mtc director of artistic operations"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - department: "direction"
+      role: "assistant director"
+      name: "Michael Goldfried"
+      person_id: "78707"
+    - department: "direction"
+      role: "mtc director of artistic development"
+      name: "Paige Evans"
+      person_id: "86564"
+    - department: "design"
+      role: "sound designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Jennifer Robin Arnold"
+      person_id: "54592"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Ryan Rumery"
+      person_id: "97556"
+    - department: "design"
+      role: "costume designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (by special arrangement)"
+      name: "James L Nederlander"
+      person_id: "51770"
+  crew:
+    - role: "production stage manager"
+      name: "Barclay Stiff"
+      person_id: "8440"
+    - role: "stage manager"
+      name: "David H Lurie"
+      person_id: "21810"
+    - role: "mtc production manager"
+      name: "Ryan McMahon"
+      person_id: "97548"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2006-09-24"
+  last_week: "2006-11-26"
+  weeks: 10
+  total_gross: 1548011
+  total_attendance: 30824
+  total_performances: 53
+  average_ticket: 50.22
+  average_capacity_pct: 61.9
+  best_week: "2006-10-08"
+  best_week_gross: 183242
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2006-09-24"
+      gross: 101064
+      attendance: 2241
+      capacity_pct: 68.95
+      performances: 0
+    - week: "2006-10-01"
+      gross: 164098
+      attendance: 3481
+      capacity_pct: 66.94
+      performances: 0
+    - week: "2006-10-08"
+      gross: 183242
+      attendance: 3833
+      capacity_pct: 73.71
+      performances: 0
+    - week: "2006-10-15"
+      gross: 154624
+      attendance: 3076
+      capacity_pct: 59.15
+      performances: 5
+    - week: "2006-10-22"
+      gross: 170892
+      attendance: 3210
+      capacity_pct: 61.73
+      performances: 8
+    - week: "2006-10-29"
+      gross: 174040
+      attendance: 3330
+      capacity_pct: 64.04
+      performances: 8
+    - week: "2006-11-05"
+      gross: 162473
+      attendance: 3283
+      capacity_pct: 63.13
+      performances: 8
+    - week: "2006-11-12"
+      gross: 167098
+      attendance: 3192
+      capacity_pct: 61.38
+      performances: 8
+    - week: "2006-11-19"
+      gross: 149102
+      attendance: 2826
+      capacity_pct: 54.35
+      performances: 8
+    - week: "2006-11-26"
+      gross: 121378
+      attendance: 2352
+      capacity_pct: 45.23
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Losing Louie
@@ -34,22 +284,39 @@ sources:
 | Previewed from | — |
 | Closed | 2006-11-26 |
 | Performances | 53 |
-| Theatre | Biltmore Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Biltmore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Bella Holland | Jama Williamson, Julie Lauren |
+| Bella Holland | Jama Williamson |
+| Bella Holland | Julie Lauren |
 | Bobbie Ellis | Rebecca Creskoff |
 | Elizabeth Ellis | Patricia Kalember |
 | Louie Ellis | Scott Cohen |
 | Reggie Ellis | Matthew Arkin |
-| Sheila Ellis | Charlotte Maier, Michele Pawk |
-| Tony Ellis | John Bolger, Mark Linn Baker |
+| Sheila Ellis | Charlotte Maier |
+| Sheila Ellis | Michele Pawk |
+| Tony Ellis | John Bolger |
+| Tony Ellis | Mark Linn Baker |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -94,6 +361,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Barclay Stiff |
 | stage manager | David H Lurie |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -102,17 +373,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Joan Marcus |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 10 |
+| First report | 2006-09-24 |
+| Last report | 2006-11-26 |
+| Total gross | $1,548,011 |
+| Paid attendance | 30,824 |
+| Reported performances | 53 |
+| Average ticket | $50.22 |
+| Average capacity | 61.9% |
+| Best week | 2006-10-08 · $183,242 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

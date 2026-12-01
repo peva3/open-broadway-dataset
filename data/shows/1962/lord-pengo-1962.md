@@ -1,25 +1,196 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323079"
 title: "Lord Pengo"
 slug: "lord-pengo-1962"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1962-11-19"
-closing_date: "1963-04-20"
-preview_date: null
-performances: 175
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1962-11-19"
+  closing: "1963-04-20"
+counts:
+  previews: null
+  performances: 175
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1962-11-19"
+      end: "1963-04-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Miss Swanson"
+      performer: "Agnes Moorehead"
+      person_id: "1354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Winfield"
+      performer: "Betty Sinclair"
+      person_id: "10814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Derek Pengo"
+      performer: "Brian Bedford"
+      person_id: "12802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Pengo"
+      performer: "Charles Boyer"
+      person_id: "15998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvester Schmitt"
+      performer: "Cliff Hall"
+      person_id: "19036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Cannon Brink, III"
+      performer: "Edmon Ryan"
+      person_id: "27246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Enoch Drury"
+      performer: "Henry Daniell"
+      person_id: "46073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Filbert"
+      performer: "Laurie Main"
+      person_id: "65194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilfred Oliver"
+      performer: "Lee Richardson"
+      person_id: "65713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnson"
+      performer: "Reynolds Evans"
+      person_id: "92347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Primrose Drury"
+      performer: "Ruth White"
+      person_id: "97483"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Vincent J Donehue"
+      person_id: "107437"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "costume designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "scenic designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+  producers:
+    - role: "producer"
+      name: "Amy Lynn"
+      person_id: "4399"
+    - role: "producer (in association with)"
+      name: "Michael Parver"
+      person_id: "79049"
+  crew:
+    - role: "stage manager"
+      name: "Paul Bertelsen"
+      person_id: "87459"
+    - role: "production stage manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Lord Pengo
@@ -34,8 +205,14 @@ sources:
 | Previewed from | — |
 | Closed | 1963-04-20 |
 | Performances | 175 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +230,15 @@ sources:
 | Walter Cannon Brink, III | Edmon Ryan |
 | Wilfred Oliver | Lee Richardson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,6 +271,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Randall Brooks |
 | stage manager | Paul Bertelsen |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +286,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to mr. smith | Jack Brown |
 | playwright | SN Behrman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

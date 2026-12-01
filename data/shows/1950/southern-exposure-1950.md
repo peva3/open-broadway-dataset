@@ -1,30 +1,297 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321108"
 title: "Southern Exposure"
 slug: "southern-exposure-1950"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1950-09-26"
-closing_date: "1950-10-14"
-preview_date: null
-performances: 23
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Biltmore Theatre"
-  city: "New York"
-  id: "5199"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1950-09-26"
+  closing: "1950-10-14"
+counts:
+  previews: null
+  performances: 23
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Biltmore Theatre"
+      city: "New York"
+      start: "1950-09-26"
+      end: "1950-10-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Tourist"
+      performer: "Adele Fortin"
+      person_id: "986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benjamin Carter"
+      performer: "Alan Manson"
+      person_id: "1875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tourist"
+      performer: "Ben Yaffee"
+      person_id: "9344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Penelope Mayweather"
+      performer: "Betty Greene Little"
+      person_id: "10621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tourist"
+      performer: "Bruce Hall"
+      person_id: "13178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Salguod"
+      performer: "Cameron Mitchell"
+      person_id: "14050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tourist"
+      performer: "Clint Anderson"
+      person_id: "19139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tourist"
+      performer: "Courteen McVey"
+      person_id: "19889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emmeline Randall"
+      performer: "Dorothy Elder"
+      person_id: "25056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tourist"
+      performer: "Edwin Gifford"
+      person_id: "28486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Australia"
+      performer: "Evelyn Davis"
+      person_id: "32851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tourist"
+      performer: "Fay Sappington"
+      person_id: "33529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tourist"
+      performer: "Isobel Robins"
+      person_id: "49051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tourist"
+      performer: "John Denney"
+      person_id: "57260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tourist"
+      performer: "Leslie Paul"
+      person_id: "66747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tourist"
+      performer: "Lois Holmes"
+      person_id: "68334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tourist"
+      performer: "Mady Correll"
+      person_id: "71500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tourist"
+      performer: "Marion Randolph"
+      person_id: "74181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Belle Tucker"
+      performer: "Mary Finney"
+      person_id: "75765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carol Randall"
+      performer: "Pat Crowley"
+      person_id: "86782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tourist"
+      performer: "Ruth Chandler"
+      person_id: "97094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Avery Randall"
+      performer: "Victor Sutherland"
+      person_id: "107249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tourist"
+      performer: "Vincent Rourke"
+      person_id: "107465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tourist"
+      performer: "Wilhelmina Blake"
+      person_id: "109903"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Margo Jones"
+      person_id: "72855"
+    - department: "design"
+      role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "costume designer"
+      name: "Kenn Barr"
+      person_id: "63272"
+  producers: []
+  crew:
+    - role: "general stage manager"
+      name: "Spencer James"
+      person_id: "100681"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Southern Exposure"
+  url: "https://en.wikipedia.org/wiki/Southern_Exposure"
+  pageid: 14964065
+  match_score: 4
+  summary: "Southern Exposure may refer to:\n\nSouthern Exposure (album), a 1993 album by Maceo Parker\nSouthern Exposure, a 2007 album by Bill Leverty\nSouthern Exposure (art space), a San Francisco non-profit art space\nSouthern Exposure (festival), a three-day event, held annually in Greenville, South Carolina\nSouthern Exposure (film), a 1934 short film, a musical parody of Uncle Tom's Cabin\nSouthern Exposure (magazine), a political and cultural magazine published by the Institute for Southern Studies\nSouthern exposure (terminology)\nSouthern Exposure Seed Exchange, a seed company specializing in heirloom varieties\nDaffy's Southern Exposure, a 1942 short film"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Southern Exposure
 
 *Original play · opened 26 September 1950 at the Biltmore Theatre, New York*
+
+## Summary
+
+Southern Exposure may refer to:
+
+Southern Exposure (album), a 1993 album by Maceo Parker
+Southern Exposure, a 2007 album by Bill Leverty
+Southern Exposure (art space), a San Francisco non-profit art space
+Southern Exposure (festival), a three-day event, held annually in Greenville, South Carolina
+Southern Exposure (film), a 1934 short film, a musical parody of Uncle Tom's Cabin
+Southern Exposure (magazine), a political and cultural magazine published by the Institute for Southern Studies
+Southern exposure (terminology)
+Southern Exposure Seed Exchange, a seed company specializing in heirloom varieties
+Daffy's Southern Exposure, a 1942 short film
 
 ## Run
 
@@ -34,8 +301,14 @@ sources:
 | Previewed from | — |
 | Closed | 1950-10-14 |
 | Performances | 23 |
-| Theatre | Biltmore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Biltmore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,9 +322,32 @@ sources:
 | John Salguod | Cameron Mitchell |
 | Mary Belle Tucker | Mary Finney |
 | Miss Penelope Mayweather | Betty Greene Little |
-| Tourist | Adele Fortin, Ben Yaffee, Bruce Hall, Clint Anderson, Courteen McVey, Edwin Gifford, Fay Sappington, Isobel Robins, John Denney, Leslie Paul, Lois Holmes, Mady Correll, Marion Randolph, Ruth Chandler, Vincent Rourke, Wilhelmina Blake |
+| Tourist | Vincent Rourke |
+| Tourist | Wilhelmina Blake |
+| Tourist | Bruce Hall |
+| Tourist | Clint Anderson |
+| Tourist | Courteen McVey |
+| Tourist | Edwin Gifford |
+| Tourist | Fay Sappington |
+| Tourist | Isobel Robins |
+| Tourist | John Denney |
+| Tourist | Leslie Paul |
+| Tourist | Lois Holmes |
+| Tourist | Mady Correll |
+| Tourist | Marion Randolph |
+| Tourist | Ben Yaffee |
+| Tourist | Ruth Chandler |
+| Tourist | Adele Fortin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -66,11 +362,19 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | costume designer | Kenn Barr |
 | scenic designer | Frederick Fox |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | general stage manager | Spencer James |
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -78,17 +382,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Owen Crump |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Southern Exposure](https://en.wikipedia.org/wiki/Southern_Exposure) (CC BY-SA).

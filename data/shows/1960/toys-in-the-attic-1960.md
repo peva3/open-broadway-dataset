@@ -1,30 +1,241 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323012"
 title: "Toys in the Attic"
 slug: "toys-in-the-attic-1960"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1960-02-25"
-closing_date: "1961-04-08"
-preview_date: null
-performances: 456
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hudson Theatre"
-  city: "New York"
-  id: "6076"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1960-02-25"
+  closing: "1961-04-08"
+counts:
+  previews: null
+  performances: 456
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hudson Theatre (Broadway)"
+      city: "New York"
+      start: "1960-02-25"
+      end: "1961-04-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Anna Berniers"
+      performer: "Anne Revere"
+      person_id: "5901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gus"
+      performer: "Charles McRae"
+      person_id: "16735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moving Man"
+      performer: "Clifford Cothren"
+      person_id: "19065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lily Berniers"
+      performer: "Ellen Weston"
+      person_id: "30025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albertine Prine"
+      performer: "Irene Worth"
+      person_id: "48591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julian Berniers"
+      performer: "Jason Robards Jr."
+      person_id: "53179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carrie Berniers"
+      performer: "Maureen Stapleton"
+      person_id: "77092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moving Man"
+      performer: "Maurice Ellis"
+      person_id: "77138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Simpson"
+      performer: "Percy Rodrigues"
+      person_id: "88887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lily Berniers"
+      performer: "Rochelle Oliver"
+      person_id: "95235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julian Berniers"
+      performer: "Ryan McDonald"
+      person_id: "97547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carrie Berniers"
+      performer: "Sarah Cunningham"
+      person_id: "98710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moving Man"
+      performer: "Tom Manley"
+      person_id: "105498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Taxi Driver"
+      performer: "William Hawley"
+      person_id: "110828"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Arthur Penn"
+      person_id: "7233"
+    - department: "direction"
+      role: "casting director"
+      name: "Lillian Stein"
+      person_id: "67556"
+    - department: "design"
+      role: "scenic designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "costume designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+  producers:
+    - role: "producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+  crew:
+    - role: "stage manager"
+      name: "Clifford Cothren"
+      person_id: "19065"
+    - role: "production stage manager"
+      name: "Kermit Kegley"
+      person_id: "63554"
+    - role: "assistant stage manager"
+      name: "William Hawley"
+      person_id: "110828"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Toys in the Attic"
+  url: "https://en.wikipedia.org/wiki/Toys_in_the_Attic"
+  pageid: 4003684
+  match_score: 4
+  summary: "Toys in the Attic is a euphemism for insanity; it may also refer to:\n\nToys in the Attic (play), a play by Lillian Hellman\nToys in the Attic (1963 film), the film adaptation of the Hellman play\nToys in the Attic (2009 film), a stop-motion family film\nToys in the Attic (album), a 1975 album by American band Aerosmith\n\"Toys in the Attic\" (song), the title track from the album\n\"Toys in the attic\", a famous line from Pink Floyd song \"The Trial\"\n\"Toys in the Attic\", a song by the Dutch band Omnia\n\"Toys in the Attic\", an episode of Rugrats\n\"Toys in the Attic\", an episode of the anime series Cowboy Bebop\nThe Mask: Toys in the Attic, a 1998 comic book limited series published by Dark Horse Comics"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Toys in the Attic
 
 *Original play · opened 25 February 1960 at the Hudson Theatre (Broadway), New York*
+
+## Summary
+
+Toys in the Attic is a euphemism for insanity; it may also refer to:
+
+Toys in the Attic (play), a play by Lillian Hellman
+Toys in the Attic (1963 film), the film adaptation of the Hellman play
+Toys in the Attic (2009 film), a stop-motion family film
+Toys in the Attic (album), a 1975 album by American band Aerosmith
+"Toys in the Attic" (song), the title track from the album
+"Toys in the attic", a famous line from Pink Floyd song "The Trial"
+"Toys in the Attic", a song by the Dutch band Omnia
+"Toys in the Attic", an episode of Rugrats
+"Toys in the Attic", an episode of the anime series Cowboy Bebop
+The Mask: Toys in the Attic, a 1998 comic book limited series published by Dark Horse Comics
 
 ## Run
 
@@ -34,8 +245,14 @@ sources:
 | Previewed from | — |
 | Closed | 1961-04-08 |
 | Performances | 456 |
-| Theatre | Hudson Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hudson Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,15 +260,28 @@ sources:
 | --- | --- |
 | Albertine Prine | Irene Worth |
 | Anna Berniers | Anne Revere |
-| Carrie Berniers | Maureen Stapleton, Sarah Cunningham |
+| Carrie Berniers | Maureen Stapleton |
+| Carrie Berniers | Sarah Cunningham |
 | Gus | Charles McRae |
 | Henry Simpson | Percy Rodrigues |
-| Julian Berniers | Jason Robards Jr., Ryan McDonald |
-| Lily Berniers | Ellen Weston, Rochelle Oliver |
-| Moving Man | Clifford Cothren, Maurice Ellis, Tom Manley |
+| Julian Berniers | Jason Robards Jr. |
+| Julian Berniers | Ryan McDonald |
+| Lily Berniers | Ellen Weston |
+| Lily Berniers | Rochelle Oliver |
+| Moving Man | Tom Manley |
+| Moving Man | Clifford Cothren |
+| Moving Man | Maurice Ellis |
 | Taxi Driver | William Hawley |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,6 +316,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Kermit Kegley |
 | stage manager | Clifford Cothren |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -94,17 +328,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to mr. bay | Ellen Myers |
 | playwright | Lillian Hellman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Toys in the Attic](https://en.wikipedia.org/wiki/Toys_in_the_Attic) (CC BY-SA).

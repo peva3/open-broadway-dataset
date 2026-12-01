@@ -1,30 +1,238 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322697"
 title: "Born Yesterday"
 slug: "born-yesterday-1946"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1946-02-04"
-closing_date: "1949-12-31"
-preview_date: null
-performances: 1642
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1946-02-04"
+  closing: "1949-12-31"
+counts:
+  previews: null
+  performances: 1642
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1946-02-04"
+      end: "1949-12-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "A Waiter"
+      performer: "CL Burke"
+      person_id: "13924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Assistant Manager"
+      performer: "Carroll Ashburn"
+      person_id: "15156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen"
+      performer: "Ellen Hall"
+      person_id: "29937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie Brock"
+      performer: "Frank Otto"
+      person_id: "35824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Verrall"
+      performer: "Gary Merrill"
+      person_id: "37742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billie Dawn"
+      performer: "Judy Holliday"
+      person_id: "60792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Norval Hedges"
+      performer: "Larry Oliver"
+      person_id: "64766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Manicurist"
+      performer: "Mary Laslo"
+      person_id: "75972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Hedges"
+      performer: "Mona Bruns"
+      person_id: "81585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed Devery"
+      performer: "Otto Hulett"
+      person_id: "86355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bootblack"
+      performer: "Paris Morgan"
+      person_id: "86726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Brock"
+      performer: "Paul Douglas"
+      person_id: "87565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bellhop"
+      performer: "Rex King"
+      person_id: "92327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Barber"
+      performer: "Ted Mayer"
+      person_id: "103247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bellhop"
+      performer: "William Harmon"
+      person_id: "110810"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Hal Gerson"
+      person_id: "42889"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "costume designer"
+      name: "Ruth Kanin"
+      person_id: "97250"
+  producers:
+    - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+  crew:
+    - role: "stage manager"
+      name: "David M Pardoll"
+      person_id: "22017"
+    - role: "assistant stage manager"
+      name: "William Harmon"
+      person_id: "110810"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Born Yesterday (play)"
+  url: "https://en.wikipedia.org/wiki/Born_Yesterday_%28play%29"
+  pageid: 80934
+  match_score: 13
+  summary: "Born Yesterday is a play written by Garson Kanin which premiered on Broadway in 1946, starring Judy Holliday as Billie Dawn. The play was adapted into\na successful 1950 film of the same name."
+  plot: "An uncouth, corrupt rich junk dealer, Harry Brock, brings his showgirl mistress Billie Dawn with him to Washington, D.C. When Billie's ignorance becomes a liability to Brock's business dealings, he hires a journalist, Paul Verrall, to educate his girlfriend. In the process of learning, Billie Dawn realizes how corrupt Harry is and begins interfering with his plans to bribe a Congressman into passing legislation that would allow Brock's business to make more money."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Born Yesterday
 
 *Original play · opened 04 February 1946 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+Born Yesterday is a play written by Garson Kanin which premiered on Broadway in 1946, starring Judy Holliday as Billie Dawn. The play was adapted into
+a successful 1950 film of the same name.
 
 ## Run
 
@@ -34,15 +242,22 @@ sources:
 | Previewed from | — |
 | Closed | 1949-12-31 |
 | Performances | 1,642 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | A Barber | Ted Mayer |
-| A Bellhop | Rex King, William Harmon |
+| A Bellhop | William Harmon |
+| A Bellhop | Rex King |
 | A Bootblack | Paris Morgan |
 | A Manicurist | Mary Laslo |
 | A Waiter | CL Burke |
@@ -56,7 +271,15 @@ sources:
 | Senator Norval Hedges | Larry Oliver |
 | The Assistant Manager | Carroll Ashburn |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,6 +312,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | William Harmon |
 | stage manager | David M Pardoll |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -96,17 +323,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Garson Kanin |
 | theatre owner / operator | George S Kaufman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+An uncouth, corrupt rich junk dealer, Harry Brock, brings his showgirl mistress Billie Dawn with him to Washington, D.C. When Billie's ignorance becomes a liability to Brock's business dealings, he hires a journalist, Paul Verrall, to educate his girlfriend. In the process of learning, Billie Dawn realizes how corrupt Harry is and begins interfering with his plans to bribe a Congressman into passing legislation that would allow Brock's business to make more money.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Born Yesterday (play)](https://en.wikipedia.org/wiki/Born_Yesterday_%28play%29) (CC BY-SA).

@@ -1,30 +1,431 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-329640"
 title: "Lombardi"
 slug: "lombardi-2010"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2010-10-21"
-closing_date: "2011-05-22"
-preview_date: null
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Circle in the Square"
-  city: "New York"
-  id: "5230"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2010-10-21"
+  closing: "2011-05-22"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Circle in the Square (Broadway)"
+      city: "New York"
+      start: "2010-10-21"
+      end: "2011-05-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Paul Hornung"
+      performer: "Bill Dawes"
+      person_id: "11099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael McCormick"
+      performer: "Brad Schmidt"
+      person_id: "12583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Taylor"
+      performer: "Chris Sullivan"
+      person_id: "17776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vince Lombardi"
+      performer: "Dan Lauria"
+      person_id: "20681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie Lombardi"
+      performer: "Henny Russell"
+      person_id: "45887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave Robinson"
+      performer: "Javon Johnson"
+      person_id: "53225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vince Lombardi"
+      performer: "Jeff Still"
+      person_id: "54229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie Lombardi"
+      performer: "Judith Light"
+      person_id: "60713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael McCormick"
+      performer: "Keith Nobbs"
+      person_id: "63006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave Robinson"
+      performer: "Robert Christopher Riley"
+      person_id: "93881"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "technical director"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "direction"
+      role: "associate director"
+      name: "David Ruttura"
+      person_id: "22229"
+    - department: "direction"
+      role: "director"
+      name: "Thomas Kail"
+      person_id: "104579"
+    - department: "design"
+      role: "sound designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "hair designer"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "associate projection designer"
+      name: "Daniel Brodie"
+      person_id: "20870"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Daryl Stone"
+      person_id: "21369"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "lighting designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "make-up designer"
+      name: "Marilyn Jordan"
+      person_id: "73848"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Mark T Simpson"
+      person_id: "74817"
+    - department: "design"
+      role: "costume designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Valerie Marcus Ramshur"
+      person_id: "106616"
+    - department: "design"
+      role: "projection designer"
+      name: "Zachary G Borovay"
+      person_id: "112474"
+  producers:
+    - role: "associate producer"
+      name: "Lauren Stevens"
+      person_id: "65099"
+    - role: "producer (in association with)"
+      name: "Football League"
+      person_id: "83984"
+    - role: "executive producer"
+      name: "Red Awning"
+      person_id: "91923"
+    - role: "producer"
+      name: "Tony Ponturo"
+      person_id: "105948"
+  crew:
+    - role: "stage manager"
+      name: "Diane DiVita"
+      person_id: "23367"
+    - role: "production stage manager"
+      name: "Tripp Phillips"
+      person_id: "106182"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2010-09-26"
+  last_week: "2011-05-22"
+  weeks: 35
+  total_gross: 9313391
+  total_attendance: 147379
+  total_performances: 244
+  average_ticket: 63.19
+  average_capacity_pct: 67.9
+  best_week: "2011-01-16"
+  best_week_gross: 404096
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2010-09-26"
+      gross: 89427
+      attendance: 1748
+      capacity_pct: 73.76
+      performances: 0
+    - week: "2010-10-03"
+      gross: 188215
+      attendance: 4386
+      capacity_pct: 69.4
+      performances: 0
+    - week: "2010-10-10"
+      gross: 251920
+      attendance: 4861
+      capacity_pct: 76.91
+      performances: 0
+    - week: "2010-10-17"
+      gross: 170255
+      attendance: 4667
+      capacity_pct: 73.84
+      performances: 0
+    - week: "2010-10-24"
+      gross: 194649
+      attendance: 5374
+      capacity_pct: 85.03
+      performances: 4
+    - week: "2010-10-31"
+      gross: 290188
+      attendance: 5128
+      capacity_pct: 81.14
+      performances: 8
+    - week: "2010-11-07"
+      gross: 267558
+      attendance: 4130
+      capacity_pct: 65.35
+      performances: 8
+    - week: "2010-11-14"
+      gross: 373063
+      attendance: 5406
+      capacity_pct: 85.54
+      performances: 8
+    - week: "2010-11-21"
+      gross: 342017
+      attendance: 4890
+      capacity_pct: 77.37
+      performances: 8
+    - week: "2010-11-28"
+      gross: 277567
+      attendance: 3736
+      capacity_pct: 59.11
+      performances: 8
+    - week: "2010-12-05"
+      gross: 273956
+      attendance: 4218
+      capacity_pct: 66.74
+      performances: 8
+    - week: "2010-12-12"
+      gross: 290552
+      attendance: 4438
+      capacity_pct: 70.22
+      performances: 8
+    - week: "2010-12-19"
+      gross: 238737
+      attendance: 3789
+      capacity_pct: 59.95
+      performances: 8
+    - week: "2010-12-26"
+      gross: 228582
+      attendance: 3738
+      capacity_pct: 59.15
+      performances: 8
+    - week: "2011-01-02"
+      gross: 390654
+      attendance: 5145
+      capacity_pct: 81.41
+      performances: 8
+    - week: "2011-01-09"
+      gross: 329843
+      attendance: 4822
+      capacity_pct: 76.3
+      performances: 8
+    - week: "2011-01-16"
+      gross: 404096
+      attendance: 4957
+      capacity_pct: 78.43
+      performances: 8
+    - week: "2011-01-23"
+      gross: 316283
+      attendance: 4064
+      capacity_pct: 64.3
+      performances: 8
+    - week: "2011-01-30"
+      gross: 345672
+      attendance: 4858
+      capacity_pct: 76.87
+      performances: 8
+    - week: "2011-02-06"
+      gross: 274019
+      attendance: 4043
+      capacity_pct: 63.97
+      performances: 8
+    - week: "2011-02-13"
+      gross: 361387
+      attendance: 4452
+      capacity_pct: 70.44
+      performances: 8
+    - week: "2011-02-20"
+      gross: 391998
+      attendance: 5104
+      capacity_pct: 80.76
+      performances: 8
+    - week: "2011-02-27"
+      gross: 315490
+      attendance: 4597
+      capacity_pct: 72.74
+      performances: 8
+    - week: "2011-03-06"
+      gross: 264663
+      attendance: 3642
+      capacity_pct: 57.63
+      performances: 8
+    - week: "2011-03-13"
+      gross: 260959
+      attendance: 4258
+      capacity_pct: 67.37
+      performances: 8
+    - week: "2011-03-20"
+      gross: 263436
+      attendance: 4061
+      capacity_pct: 64.26
+      performances: 8
+    - week: "2011-03-27"
+      gross: 252334
+      attendance: 4017
+      capacity_pct: 63.56
+      performances: 8
+    - week: "2011-04-03"
+      gross: 221624
+      attendance: 3521
+      capacity_pct: 55.71
+      performances: 8
+    - week: "2011-04-10"
+      gross: 236010
+      attendance: 3594
+      capacity_pct: 56.87
+      performances: 8
+    - week: "2011-04-17"
+      gross: 182528
+      attendance: 2904
+      capacity_pct: 45.95
+      performances: 8
+    - week: "2011-04-24"
+      gross: 214627
+      attendance: 3620
+      capacity_pct: 57.28
+      performances: 8
+    - week: "2011-05-01"
+      gross: 155898
+      attendance: 3631
+      capacity_pct: 57.45
+      performances: 8
+    - week: "2011-05-08"
+      gross: 148752
+      attendance: 3086
+      capacity_pct: 48.83
+      performances: 8
+    - week: "2011-05-15"
+      gross: 210651
+      attendance: 3625
+      capacity_pct: 57.36
+      performances: 8
+    - week: "2011-05-22"
+      gross: 295781
+      attendance: 4869
+      capacity_pct: 77.04
+      performances: 8
+wikipedia:
+  title: "Lombardi (play)"
+  url: "https://en.wikipedia.org/wiki/Lombardi_%28play%29"
+  pageid: 28848782
+  match_score: 8
+  summary: "Lombardi is a play by Eric Simonson, based on the book When Pride Still Mattered: A Life of Vince Lombardi by Pulitzer Prize-winning author David Maraniss."
+  plot: "The play follows Green Bay Packers coach Vince Lombardi through a week in the 1965 NFL season as he attempts to lead his team to the championship. (The Packers won the NFL championship that year, which would be the last season before the introduction of the Super Bowl.) A \"Look Magazine\" reporter, Michael McCormick, wants to \"find out what makes Lombardi win\". However, players on the team refuse to be interviewed, wary of giving up information. He goes instead to Lombardi's wife, Marie, for answers. Meanwhile, in a flashback, Lombardi frets over his lack of promotion and contemplates quitting football. His wife reveals that the family had an emotional move to Green Bay, Wisconsin when Lombardi joined the Packers.\nLombardi ends up yelling at Michael in front of the team, prompting both to storm off. Linebacker and place kicker Dave Robinson comforts Michael at a local bar, sharing stories about his initial impressions of the coach, the \"honor of being barked at\" by Lombardi, and the equality established on the team. After more positive insight from running back, option quarterback and kicker Paul Hornung and fullback Jim Taylor, Michael decides to attend the next game. As he narrates what happened at the game, the Packers win.\nAfter he writes his news story, Michael reveals to Lombardi that he is quitting \"Look Magazine\" to form his own publishing company. Lombardi congratulates him on his move to independence and celebrates the win with Michael and Marie. Michael realizes that Lombardi is \"the most imperfect, perfect man\" he ever met."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Lombardi
 
 *Original play · opened 21 October 2010 at the Circle in the Square (Broadway), New York*
+
+## Summary
+
+Lombardi is a play by Eric Simonson, based on the book When Pride Still Mattered: A Life of Vince Lombardi by Pulitzer Prize-winning author David Maraniss.
 
 ## Run
 
@@ -34,21 +435,39 @@ sources:
 | Previewed from | — |
 | Closed | 2011-05-22 |
 | Performances | unknown |
-| Theatre | Circle in the Square (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Circle in the Square (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Dave Robinson | Javon Johnson, Robert Christopher Riley |
+| Dave Robinson | Javon Johnson |
+| Dave Robinson | Robert Christopher Riley |
 | Jim Taylor | Chris Sullivan |
-| Marie Lombardi | Henny Russell, Judith Light |
-| Michael McCormick | Brad Schmidt, Keith Nobbs |
+| Marie Lombardi | Henny Russell |
+| Marie Lombardi | Judith Light |
+| Michael McCormick | Brad Schmidt |
+| Michael McCormick | Keith Nobbs |
 | Paul Hornung | Bill Dawes |
-| Vince Lombardi | Dan Lauria, Jeff Still |
+| Vince Lombardi | Dan Lauria |
+| Vince Lombardi | Jeff Still |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -97,6 +516,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Tripp Phillips |
 | stage manager | Diane DiVita |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -110,18 +533,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 35 |
+| First report | 2010-09-26 |
+| Last report | 2011-05-22 |
+| Total gross | $9,313,391 |
+| Paid attendance | 147,379 |
+| Reported performances | 244 |
+| Average ticket | $63.19 |
+| Average capacity | 67.9% |
+| Best week | 2011-01-16 · $404,096 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play follows Green Bay Packers coach Vince Lombardi through a week in the 1965 NFL season as he attempts to lead his team to the championship. (The Packers won the NFL championship that year, which would be the last season before the introduction of the Super Bowl.) A "Look Magazine" reporter, Michael McCormick, wants to "find out what makes Lombardi win". However, players on the team refuse to be interviewed, wary of giving up information. He goes instead to Lombardi's wife, Marie, for answers. Meanwhile, in a flashback, Lombardi frets over his lack of promotion and contemplates quitting football. His wife reveals that the family had an emotional move to Green Bay, Wisconsin when Lombardi joined the Packers.
+Lombardi ends up yelling at Michael in front of the team, prompting both to storm off. Linebacker and place kicker Dave Robinson comforts Michael at a local bar, sharing stories about his initial impressions of the coach, the "honor of being barked at" by Lombardi, and the equality established on the team. After more positive insight from running back, option quarterback and kicker Paul Hornung and fullback Jim Taylor, Michael decides to attend the next game. As he narrates what happened at the game, the Packers win.
+After he writes his news story, Michael reveals to Lombardi that he is quitting "Look Magazine" to form his own publishing company. Lombardi congratulates him on his move to independence and celebrates the win with Michael and Marie. Michael realizes that Lombardi is "the most imperfect, perfect man" he ever met.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Lombardi (play)](https://en.wikipedia.org/wiki/Lombardi_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

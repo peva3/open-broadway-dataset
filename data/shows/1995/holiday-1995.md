@@ -1,30 +1,277 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324432"
 title: "Holiday"
 slug: "holiday-1995"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1995-12-03"
-closing_date: "1996-01-14"
-preview_date: null
-performances: 50
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Circle in the Square"
-  city: "New York"
-  id: "5230"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1995-12-03"
+  closing: "1996-01-14"
+counts:
+  previews: null
+  performances: 50
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Circle in the Square (Broadway)"
+      city: "New York"
+      start: "1995-12-03"
+      end: "1996-01-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Susan Potter"
+      performer: "Allison Daughterty"
+      person_id: "3863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Potter"
+      performer: "Anne Lange"
+      person_id: "5852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura Cram"
+      performer: "Becca Lish"
+      person_id: "8964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny Case"
+      performer: "Christopher Cousins"
+      person_id: "18045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry"
+      performer: "Jim Oyster"
+      person_id: "55533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julia Seton"
+      performer: "Kim Raver"
+      person_id: "63815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julia Seton"
+      performer: "Kim Sebastian"
+      person_id: "63819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Linda Seton"
+      performer: "Laura Linney"
+      person_id: "64959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick Potter"
+      performer: "Michael Countryman"
+      person_id: "78549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles"
+      performer: "Reese Madigan"
+      person_id: "91959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ned Seton"
+      performer: "Reg Rogers"
+      person_id: "91966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Seton Cram"
+      performer: "Rod McLachlan"
+      person_id: "95265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Seton"
+      performer: "Tom Lacy"
+      person_id: "105475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny Case"
+      performer: "Tony Goldwyn"
+      person_id: "105898"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "David Warren"
+      person_id: "22402"
+    - department: "direction"
+      role: "director of marketing"
+      name: "Stephen Adler"
+      person_id: "101186"
+    - department: "design"
+      role: "scenic designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "lighting designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "sound designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "costume designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Lori Lundquist"
+      person_id: "68646"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1995-11-19"
+  last_week: "1996-01-14"
+  weeks: 9
+  total_gross: 741050
+  total_attendance: 30364
+  total_performances: 50
+  average_ticket: 24.41
+  average_capacity_pct: 63.0
+  best_week: "1995-12-31"
+  best_week_gross: 140813
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1995-11-19"
+      gross: 21750
+      attendance: 968
+      capacity_pct: 66.85
+      performances: 0
+    - week: "1995-11-26"
+      gross: 70533
+      attendance: 3304
+      capacity_pct: 57.04
+      performances: 0
+    - week: "1995-12-03"
+      gross: 82841
+      attendance: 3822
+      capacity_pct: 65.99
+      performances: 1
+    - week: "1995-12-10"
+      gross: 111325
+      attendance: 4893
+      capacity_pct: 84.48
+      performances: 8
+    - week: "1995-12-17"
+      gross: 94595
+      attendance: 4082
+      capacity_pct: 70.48
+      performances: 8
+    - week: "1995-12-24"
+      gross: 72134
+      attendance: 3111
+      capacity_pct: 53.71
+      performances: 8
+    - week: "1995-12-31"
+      gross: 140813
+      attendance: 3666
+      capacity_pct: 56.26
+      performances: 9
+    - week: "1996-01-07"
+      gross: 57059
+      attendance: 2518
+      capacity_pct: 43.47
+      performances: 8
+    - week: "1996-01-14"
+      gross: 90000
+      attendance: 4000
+      capacity_pct: 69.06
+      performances: 8
+wikipedia:
+  title: "Holiday (play)"
+  url: "https://en.wikipedia.org/wiki/Holiday_%28play%29"
+  pageid: 27383072
+  match_score: 8
+  summary: "Holiday is a 1928 play by Philip Barry which was twice adapted to film. The original play opened in New York on November 26, 1928, at the Plymouth Theatre and closed in June 1929, after 229 performances. It was directed by Arthur Hopkins, set design by Robert Edmond Jones, and costume design by Margaret Pemberton."
+  plot: "The story follows Johnny Case, a corporate lawyer on Wall Street. He has abundant financial prospects but little social background. Before the start of the play, Julia, the eldest daughter of the Seton family, has met Johnny at Lake Placid. During the ten-day trip, they have fallen in love and are to be married. But there is one person who does not want the marriage this quickly: Julia's father, Edward, who questions Johnny's life's goal \"to retire early and work late.\"\nAfter Johnny makes $25,000, he plans to go away and enjoy life while he is still physically capable. The stock market being what it is in 1928, stocks keep climbing and climbing. Johnny achieves his goal and announces his plans even as Julia's father is announcing the engagement. Julia is upset at his decision; she wants a proper house in town and a place in the country. Now the woman Johnny met and fell in love with at Lake Placid is gone; she is just as materialistic as her father."
+  awards_text: "Holiday was included in Burns Mantle's The Best Plays of 1928–29."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Holiday
 
 *Revival play · opened 03 December 1995 at the Circle in the Square (Broadway), New York*
+
+## Summary
+
+Holiday is a 1928 play by Philip Barry which was twice adapted to film. The original play opened in New York on November 26, 1928, at the Plymouth Theatre and closed in June 1929, after 229 performances. It was directed by Arthur Hopkins, set design by Robert Edmond Jones, and costume design by Margaret Pemberton.
 
 ## Run
 
@@ -34,8 +281,14 @@ sources:
 | Previewed from | — |
 | Closed | 1996-01-14 |
 | Performances | 50 |
-| Theatre | Circle in the Square (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Circle in the Square (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,16 +297,27 @@ sources:
 | Charles | Reese Madigan |
 | Edward Seton | Tom Lacy |
 | Henry | Jim Oyster |
-| Johnny Case | Christopher Cousins, Tony Goldwyn |
-| Julia Seton | Kim Raver, Kim Sebastian |
+| Johnny Case | Tony Goldwyn |
+| Johnny Case | Christopher Cousins |
+| Julia Seton | Kim Raver |
+| Julia Seton | Kim Sebastian |
 | Laura Cram | Becca Lish |
 | Linda Seton | Laura Linney |
 | Ned Seton | Reg Rogers |
 | Nick Potter | Michael Countryman |
 | Seton Cram | Rod McLachlan |
-| Susan Potter | Allison Daughterty, Anne Lange |
+| Susan Potter | Allison Daughterty |
+| Susan Potter | Anne Lange |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,6 +351,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Lori Lundquist |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -94,17 +362,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Philip Barry |
 | production supervisor | Frank Marino |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 9 |
+| First report | 1995-11-19 |
+| Last report | 1996-01-14 |
+| Total gross | $741,050 |
+| Paid attendance | 30,364 |
+| Reported performances | 50 |
+| Average ticket | $24.41 |
+| Average capacity | 63.0% |
+| Best week | 1995-12-31 · $140,813 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The story follows Johnny Case, a corporate lawyer on Wall Street. He has abundant financial prospects but little social background. Before the start of the play, Julia, the eldest daughter of the Seton family, has met Johnny at Lake Placid. During the ten-day trip, they have fallen in love and are to be married. But there is one person who does not want the marriage this quickly: Julia's father, Edward, who questions Johnny's life's goal "to retire early and work late."
+After Johnny makes $25,000, he plans to go away and enjoy life while he is still physically capable. The stock market being what it is in 1928, stocks keep climbing and climbing. Johnny achieves his goal and announces his plans even as Julia's father is announcing the engagement. Julia is upset at his decision; she wants a proper house in town and a place in the country. Now the woman Johnny met and fell in love with at Lake Placid is gone; she is just as materialistic as her father.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Holiday (play)](https://en.wikipedia.org/wiki/Holiday_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

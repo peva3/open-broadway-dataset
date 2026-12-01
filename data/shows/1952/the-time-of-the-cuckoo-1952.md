@@ -1,30 +1,246 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322829"
 title: "The Time of the Cuckoo"
 slug: "the-time-of-the-cuckoo-1952"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1952-10-15"
-closing_date: "1953-05-30"
-preview_date: null
-performances: 263
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Empire Theatre"
-  city: "New York"
-  id: "7233"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1952-10-15"
+  closing: "1953-05-30"
+counts:
+  previews: null
+  performances: 263
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Empire Theatre"
+      city: "New York"
+      start: "1952-10-15"
+      end: "1953-05-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Signora Fiora"
+      performer: "Anne Hegira"
+      person_id: "5833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leona Samish"
+      performer: "Connie Sawyer"
+      person_id: "19471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. McIlhenny"
+      performer: "Daniel Reed"
+      person_id: "21049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Renato Di Rossi"
+      performer: "Dino DiLuca"
+      person_id: "23611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie Yaeger"
+      performer: "Donald Murphy"
+      person_id: "24338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "June Yaeger"
+      performer: "Geraldine Brooks"
+      person_id: "39964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. McIlhenny"
+      performer: "Howard C Fischer"
+      person_id: "47373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mauro"
+      performer: "James Lacirignola"
+      person_id: "51778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. McIlhenny"
+      performer: "Jane Rose"
+      person_id: "52739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "June Yaeger"
+      performer: "Janet De Gore"
+      person_id: "52851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mauro"
+      performer: "Jose Perez"
+      person_id: "59318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Signora Fiora"
+      performer: "Lydia St Clair"
+      person_id: "70320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Renato Di Rossi"
+      performer: "Rino Negri"
+      person_id: "93427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vito"
+      performer: "Ruggero Romor"
+      person_id: "96855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leona Samish"
+      performer: "Shirley Booth"
+      person_id: "99891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giovanna"
+      performer: "Silva Gaselli"
+      person_id: "100241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vito"
+      performer: "Stephen Pluta"
+      person_id: "101372"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "costume designer"
+      name: "Helene Pons"
+      person_id: "45824"
+  producers:
+    - role: "producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+  crew:
+    - role: "assistant stage manager"
+      name: "Howard H Fischer"
+      person_id: "47422"
+    - role: "stage manager"
+      name: "James Gelb"
+      person_id: "51555"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Time of the Cuckoo"
+  url: "https://en.wikipedia.org/wiki/The_Time_of_the_Cuckoo"
+  pageid: 15401621
+  match_score: 9
+  summary: "The Time of the Cuckoo is a play by American playwright Arthur Laurents. It focuses on the bittersweet romance between Leona Samish, a single American executive secretary vacationing in Europe and Renato Di Rossi, a shopkeeper she meets in Venice. Di Rossi, trapped in a loveless marriage, relentlessly pursues Leona, who initially is shocked by the thought of an illicit affair but eventually succumbs to the Italian's charms.\nThe Broadway production was directed by Harold Clurman. The play opened at the Empire Theater on October 15, 1952, and closed on May 30, 1953, after 263 performances. The theatre was demolished shortly after the play closed.\nThe play was adapted for the screen under the title Summertime (starring Katharine Hepburn and Rossano Brazzi) and titled in Great Britain as Summer Madness in 1955, directed by British director David Lean (Lawrence of Arabia, Doctor Zhivago). In 1965, it was adapted into the Broadway musical Do I Hear a Waltz? with a book by Laurents, music by Richard Rodgers and lyrics by Stephen Sondheim."
+  plot: null
+  awards_text: "Shirley Booth won the Tony Award for Best Performance by a Leading Actress in a Play."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Time of the Cuckoo
 
 *Original play · opened 15 October 1952 at the Empire Theatre, New York*
+
+## Summary
+
+The Time of the Cuckoo is a play by American playwright Arthur Laurents. It focuses on the bittersweet romance between Leona Samish, a single American executive secretary vacationing in Europe and Renato Di Rossi, a shopkeeper she meets in Venice. Di Rossi, trapped in a loveless marriage, relentlessly pursues Leona, who initially is shocked by the thought of an illicit affair but eventually succumbs to the Italian's charms.
+The Broadway production was directed by Harold Clurman. The play opened at the Empire Theater on October 15, 1952, and closed on May 30, 1953, after 263 performances. The theatre was demolished shortly after the play closed.
+The play was adapted for the screen under the title Summertime (starring Katharine Hepburn and Rossano Brazzi) and titled in Great Britain as Summer Madness in 1955, directed by British director David Lean (Lawrence of Arabia, Doctor Zhivago). In 1965, it was adapted into the Broadway musical Do I Hear a Waltz? with a book by Laurents, music by Richard Rodgers and lyrics by Stephen Sondheim.
 
 ## Run
 
@@ -34,8 +250,14 @@ sources:
 | Previewed from | — |
 | Closed | 1953-05-30 |
 | Performances | 263 |
-| Theatre | Empire Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Empire Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,16 +265,31 @@ sources:
 | --- | --- |
 | Eddie Yaeger | Donald Murphy |
 | Giovanna | Silva Gaselli |
-| June Yaeger | Geraldine Brooks, Janet De Gore |
-| Leona Samish | Connie Sawyer, Shirley Booth |
-| Mauro | James Lacirignola, Jose Perez |
-| Mr. McIlhenny | Daniel Reed, Howard C Fischer |
+| June Yaeger | Geraldine Brooks |
+| June Yaeger | Janet De Gore |
+| Leona Samish | Connie Sawyer |
+| Leona Samish | Shirley Booth |
+| Mauro | James Lacirignola |
+| Mauro | Jose Perez |
+| Mr. McIlhenny | Daniel Reed |
+| Mr. McIlhenny | Howard C Fischer |
 | Mrs. McIlhenny | Jane Rose |
-| Renato Di Rossi | Dino DiLuca, Rino Negri |
-| Signora Fiora | Anne Hegira, Lydia St Clair |
-| Vito | Ruggero Romor, Stephen Pluta |
+| Renato Di Rossi | Dino DiLuca |
+| Renato Di Rossi | Rino Negri |
+| Signora Fiora | Anne Hegira |
+| Signora Fiora | Lydia St Clair |
+| Vito | Stephen Pluta |
+| Vito | Ruggero Romor |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,6 +322,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Howard H Fischer |
 | stage manager | James Gelb |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +336,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | speech consultant | Simon Mitchneck |
 | theatre owner / operator | Al Hayman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Time of the Cuckoo](https://en.wikipedia.org/wiki/The_Time_of_the_Cuckoo) (CC BY-SA).

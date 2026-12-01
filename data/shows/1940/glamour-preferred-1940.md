@@ -1,25 +1,239 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320634"
 title: "Glamour Preferred"
 slug: "glamour-preferred-1940"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1940-11-15"
-closing_date: "1940-11-23"
-preview_date: null
-performances: 11
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1940-11-15"
+  closing: "1940-11-23"
+counts:
+  previews: null
+  performances: 11
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1940-11-15"
+      end: "1940-11-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lady Bonita Towyn"
+      performer: "Betty Lawford"
+      person_id: "10687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Silver-Fish Exterminator"
+      performer: "Charles Rains"
+      person_id: "16873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Strange Girl"
+      performer: "Elaine Perry"
+      person_id: "28916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Loula"
+      performer: "Elsie Mae Gordon"
+      person_id: "30393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lynn Eldridge"
+      performer: "Flora Campbell"
+      person_id: "33859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kerry Eldridge"
+      performer: "Glen Langan"
+      person_id: "40926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry"
+      performer: "Haskell Coffin"
+      person_id: "44612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amanda Beckett"
+      performer: "Helen Harmon"
+      person_id: "45259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karl Reinbeck"
+      performer: "Henry Levin"
+      person_id: "46242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Webster"
+      performer: "Henry Vincent"
+      person_id: "46428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angela Vaughn"
+      performer: "Irene Corlett"
+      person_id: "48418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Hanan"
+      performer: "James Gregory"
+      person_id: "51581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Homer Cox"
+      performer: "James O'Rear"
+      person_id: "51991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeff Potter"
+      performer: "Lex Lindsay"
+      person_id: "67080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max Musick"
+      performer: "Loring Smith"
+      person_id: "68673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernard C. Goldwater"
+      performer: "Louis Sorin"
+      person_id: "69274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Florinda Mott Pengilly"
+      performer: "Maidel Turner"
+      person_id: "71696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Hubert Towyn"
+      performer: "Robert Craven"
+      person_id: "93929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicholas Jorga"
+      performer: "Stefan Schnabel"
+      person_id: "101018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Silver-Fish Exterminator"
+      performer: "Thomas Babcock"
+      person_id: "104347"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "scenic designer"
+      name: "John Root"
+      person_id: "58457"
+  producers:
+    - role: "producer"
+      name: "Brock Pemberton"
+      person_id: "13045"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Glamour Preferred
@@ -34,8 +248,14 @@ sources:
 | Previewed from | — |
 | Closed | 1940-11-23 |
 | Performances | 11 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,11 +277,24 @@ sources:
 | Mrs. Florinda Mott Pengilly | Maidel Turner |
 | Nicholas Jorga | Stefan Schnabel |
 | Officer Hanan | James Gregory |
-| Silver-Fish Exterminator | Charles Rains, Thomas Babcock |
+| Silver-Fish Exterminator | Thomas Babcock |
+| Silver-Fish Exterminator | Charles Rains |
 | Sir Hubert Towyn | Robert Craven |
 | Webster | Henry Vincent |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -75,24 +308,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Brock Pemberton |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Florence Ryerson |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

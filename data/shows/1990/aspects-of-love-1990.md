@@ -1,30 +1,660 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3304"
 title: "Aspects of Love"
 slug: "aspects-of-love-1990"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1990-04-08"
-closing_date: "1991-03-02"
-preview_date: null
-performances: 377
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1990-04-08"
+  closing: "1991-03-02"
+counts:
+  previews: null
+  performances: 377
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1990-04-08"
+      end: "1991-03-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Rose Vibert"
+      performer: "Ann Crumb"
+      person_id: "5231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Anne Marie Runolfsson"
+      person_id: "5866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Brad Oscar"
+      person_id: "12580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenny Dillingham"
+      performer: "Brooke Sunny Moriber"
+      person_id: "13076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenny Dillingham [age 14]"
+      performer: "Danielle Du+Clos"
+      person_id: "21115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenny Dillingham, age 14"
+      performer: "Danielle DuClos"
+      person_id: "21116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenny Dillingham [age 12]"
+      performer: "Deanna Du Clos"
+      person_id: "22613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenny Dillingham, age 12"
+      performer: "Deanna DuClos"
+      person_id: "22614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Roles"
+      performer: "Don Goodspeed"
+      person_id: "23975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose's Friend"
+      performer: "Elinore O'Connell"
+      person_id: "29370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Barker"
+      performer: "Eric Johnson"
+      person_id: "31176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Gregory Mitchell"
+      person_id: "41993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Roles"
+      performer: "Jane Todd Baird"
+      person_id: "52779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Registrar"
+      performer: "John Dewar"
+      person_id: "57268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giulietta Trapani"
+      performer: "Kathleen Rowe McAllen"
+      person_id: "62552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Dillingham"
+      performer: "Kevin Colson"
+      person_id: "63614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Knife Thrower"
+      performer: "Kurt Johns"
+      person_id: "64219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girlfriend"
+      performer: "Lisa Vroman"
+      person_id: "68064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose's Friend"
+      performer: "Marcus Lovett"
+      person_id: "72228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alex Dillingham"
+      performer: "Michael Ball"
+      person_id: "78440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clown"
+      performer: "Philip Clayton"
+      person_id: "89689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose's Friend"
+      performer: "Suzanne Briar"
+      person_id: "102307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcel Richard"
+      performer: "Walter Charles"
+      person_id: "108975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Wiley Kidd"
+      person_id: "109859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose's Friend"
+      performer: "Wysandria Woolsey"
+      person_id: "112178"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "lyricist"
+      name: "Charles Hart"
+      person_id: "16450"
+    - department: "music"
+      role: "musical director"
+      name: "Paul Bogaev"
+      person_id: "87468"
+    - department: "direction"
+      role: "assistant director"
+      name: "Andrew MacBean"
+      person_id: "4754"
+    - department: "direction"
+      role: "choreographer"
+      name: "Gillian Lynne"
+      person_id: "40560"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Richard Stafford"
+      person_id: "93167"
+    - department: "direction"
+      role: "director"
+      name: "Trevor Nunn"
+      person_id: "106147"
+    - department: "design"
+      role: "lighting designer"
+      name: "Andrew Bridge"
+      person_id: "4655"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Graham Carmichael"
+      person_id: "41768"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Kim Davis"
+      person_id: "63790"
+    - department: "design"
+      role: "scenic designer"
+      name: "Maria BjÃ¶rnson"
+      person_id: "73058"
+    - department: "design"
+      role: "sound designer"
+      name: "Martin Levan"
+      person_id: "75302"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "\"ii\" Michael Miller"
+      person_id: "78987"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Richard Schurkamp"
+      person_id: "93127"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Ted Mather"
+      person_id: "103246"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Teresa Snider Stein"
+      person_id: "103454"
+  producers:
+    - role: "producer"
+      name: "Ltd. Really Useful Theatre Company"
+      person_id: "91843"
+  crew:
+    - role: "stage manager"
+      name: "Michael J Passaro"
+      person_id: "78797"
+    - role: "production stage manager"
+      name: "Perry Cline"
+      person_id: "88933"
+    - role: "production manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+  orchestra:
+    - instrument: "oboe/english horn"
+      performer: "Blair Tindall"
+      person_id: "11699"
+      chair: null
+    - instrument: "violin"
+      performer: "Dale Stuckenbruck"
+      person_id: "20546"
+      chair: null
+    - instrument: "bass"
+      performer: "Deb Spohnheimer"
+      person_id: "22623"
+      chair: null
+    - instrument: "flute/piccolo/alto flute"
+      performer: "Diva Goodfriend Koven"
+      person_id: "23645"
+      chair: null
+    - instrument: "harp"
+      performer: "Grace Paradise"
+      person_id: "41657"
+      chair: null
+    - instrument: "viola"
+      performer: "Jenny Hansen"
+      person_id: "54654"
+      chair: null
+    - instrument: "clarinet/bass clarinet"
+      performer: "Jon Manasse"
+      person_id: "59046"
+      chair: null
+    - instrument: "saxophone/clarinet/flute"
+      performer: "Lawrence Feldman"
+      person_id: "65291"
+      chair: null
+    - instrument: "percussion"
+      performer: "Louis Oddo"
+      person_id: "69214"
+      chair: null
+    - instrument: "cello"
+      performer: "Mark Shuman"
+      person_id: "74803"
+      chair: null
+    - instrument: "piano/celeste"
+      performer: "Paul Sportelli"
+      person_id: "88012"
+      chair: null
+    - instrument: "french horn"
+      performer: "Russell Rizner"
+      person_id: "96994"
+      chair: null
+    - instrument: "concertmaster"
+      performer: "Sanford Allen"
+      person_id: "98568"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1990-03-25"
+  last_week: "1991-03-03"
+  weeks: 50
+  total_gross: 16026804
+  total_attendance: 369318
+  total_performances: 377
+  average_ticket: 43.4
+  average_capacity_pct: 79.0
+  best_week: "1990-04-22"
+  best_week_gross: 425092
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1990-03-25"
+      gross: 307326
+      attendance: 6629
+      capacity_pct: 80.8
+      performances: 0
+    - week: "1990-04-01"
+      gross: 343708
+      attendance: 7784
+      capacity_pct: 83.02
+      performances: 0
+    - week: "1990-04-08"
+      gross: 318631
+      attendance: 7112
+      capacity_pct: 75.85
+      performances: 1
+    - week: "1990-04-15"
+      gross: 392103
+      attendance: 8403
+      capacity_pct: 89.62
+      performances: 8
+    - week: "1990-04-22"
+      gross: 425092
+      attendance: 9113
+      capacity_pct: 97.19
+      performances: 8
+    - week: "1990-04-29"
+      gross: 413884
+      attendance: 8903
+      capacity_pct: 94.96
+      performances: 8
+    - week: "1990-05-06"
+      gross: 419296
+      attendance: 8957
+      capacity_pct: 95.53
+      performances: 8
+    - week: "1990-05-13"
+      gross: 402654
+      attendance: 8529
+      capacity_pct: 90.97
+      performances: 8
+    - week: "1990-05-20"
+      gross: 421375
+      attendance: 8896
+      capacity_pct: 94.88
+      performances: 8
+    - week: "1990-05-27"
+      gross: 417356
+      attendance: 8749
+      capacity_pct: 93.31
+      performances: 8
+    - week: "1990-06-03"
+      gross: 386609
+      attendance: 8069
+      capacity_pct: 86.06
+      performances: 8
+    - week: "1990-06-10"
+      gross: 389973
+      attendance: 8689
+      capacity_pct: 92.67
+      performances: 8
+    - week: "1990-06-17"
+      gross: 407186
+      attendance: 8967
+      capacity_pct: 95.64
+      performances: 8
+    - week: "1990-06-24"
+      gross: 395843
+      attendance: 8813
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1990-07-01"
+      gross: 387445
+      attendance: 8913
+      capacity_pct: 95.06
+      performances: 8
+    - week: "1990-07-08"
+      gross: 326212
+      attendance: 7840
+      capacity_pct: 83.62
+      performances: 8
+    - week: "1990-07-15"
+      gross: 371856
+      attendance: 8726
+      capacity_pct: 93.07
+      performances: 8
+    - week: "1990-07-22"
+      gross: 328893
+      attendance: 8133
+      capacity_pct: 86.74
+      performances: 8
+    - week: "1990-07-29"
+      gross: 361949
+      attendance: 8598
+      capacity_pct: 91.7
+      performances: 8
+    - week: "1990-08-05"
+      gross: 307175
+      attendance: 7589
+      capacity_pct: 80.94
+      performances: 8
+    - week: "1990-08-12"
+      gross: 339609
+      attendance: 8302
+      capacity_pct: 88.55
+      performances: 8
+    - week: "1990-08-19"
+      gross: 326690
+      attendance: 8117
+      capacity_pct: 86.57
+      performances: 8
+    - week: "1990-08-26"
+      gross: 320278
+      attendance: 7887
+      capacity_pct: 84.12
+      performances: 8
+    - week: "1990-09-02"
+      gross: 286068
+      attendance: 7155
+      capacity_pct: 76.31
+      performances: 8
+    - week: "1990-09-09"
+      gross: 291565
+      attendance: 6852
+      capacity_pct: 73.08
+      performances: 8
+    - week: "1990-09-16"
+      gross: 341820
+      attendance: 8048
+      capacity_pct: 85.84
+      performances: 8
+    - week: "1990-09-23"
+      gross: 319451
+      attendance: 7709
+      capacity_pct: 82.22
+      performances: 8
+    - week: "1990-09-30"
+      gross: 327250
+      attendance: 7858
+      capacity_pct: 83.81
+      performances: 8
+    - week: "1990-10-07"
+      gross: 341542
+      attendance: 7901
+      capacity_pct: 84.27
+      performances: 8
+    - week: "1990-10-14"
+      gross: 343938
+      attendance: 7992
+      capacity_pct: 85.24
+      performances: 8
+    - week: "1990-10-21"
+      gross: 371294
+      attendance: 8494
+      capacity_pct: 90.59
+      performances: 8
+    - week: "1990-10-28"
+      gross: 351508
+      attendance: 8043
+      capacity_pct: 85.78
+      performances: 8
+    - week: "1990-11-04"
+      gross: 281599
+      attendance: 6526
+      capacity_pct: 69.6
+      performances: 8
+    - week: "1990-11-11"
+      gross: 298525
+      attendance: 6956
+      capacity_pct: 74.19
+      performances: 8
+    - week: "1990-11-18"
+      gross: 312675
+      attendance: 7129
+      capacity_pct: 76.03
+      performances: 8
+    - week: "1990-11-25"
+      gross: 295772
+      attendance: 6642
+      capacity_pct: 70.84
+      performances: 8
+    - week: "1990-12-02"
+      gross: 285008
+      attendance: 6322
+      capacity_pct: 67.43
+      performances: 8
+    - week: "1990-12-09"
+      gross: 348047
+      attendance: 7766
+      capacity_pct: 82.83
+      performances: 8
+    - week: "1990-12-16"
+      gross: 306031
+      attendance: 6920
+      capacity_pct: 73.81
+      performances: 8
+    - week: "1990-12-23"
+      gross: 210178
+      attendance: 5029
+      capacity_pct: 53.64
+      performances: 8
+    - week: "1990-12-30"
+      gross: 369440
+      attendance: 8702
+      capacity_pct: 92.81
+      performances: 8
+    - week: "1991-01-06"
+      gross: 248106
+      attendance: 5994
+      capacity_pct: 63.93
+      performances: 8
+    - week: "1991-01-13"
+      gross: 201626
+      attendance: 4743
+      capacity_pct: 50.59
+      performances: 8
+    - week: "1991-01-20"
+      gross: 196231
+      attendance: 5156
+      capacity_pct: 54.99
+      performances: 8
+    - week: "1991-01-27"
+      gross: 188311
+      attendance: 4537
+      capacity_pct: 48.39
+      performances: 8
+    - week: "1991-02-03"
+      gross: 176726
+      attendance: 4841
+      capacity_pct: 51.63
+      performances: 8
+    - week: "1991-02-10"
+      gross: 184792
+      attendance: 4520
+      capacity_pct: 48.21
+      performances: 8
+    - week: "1991-02-17"
+      gross: 237606
+      attendance: 5698
+      capacity_pct: 60.77
+      performances: 8
+    - week: "1991-02-24"
+      gross: 210913
+      attendance: 5404
+      capacity_pct: 57.64
+      performances: 8
+    - week: "1991-03-03"
+      gross: 189639
+      attendance: 4663
+      capacity_pct: 49.73
+      performances: 8
+wikipedia:
+  title: "Aspects of Love"
+  url: "https://en.wikipedia.org/wiki/Aspects_of_Love"
+  pageid: 309134
+  match_score: 4
+  summary: "Aspects of Love is a musical with music and book by Andrew Lloyd Webber, and lyrics by Don Black and Charles Hart. It is based on the 1955 novel by David Garnett.\nThe piece focuses on the romantic entanglements of actress Rose Vibert, her admiring fan Alex Dillingham, his underage cousin Jenny, his uncle George, and George's mistress, sculptor Giulietta Trapani, over a period of 17 years. The \"aspects\" of the title refers to the many forms that love takes in the show: love between couples, both as romantic infatuation and as married people; children and their parents; and hints of same-sex attraction (Giulietta and Rose).\nMost of the musical is sung, making the show sung-through with only minor amounts of dialogue.\nLloyd Webber was introduced to Aspects of Love in 1979, when he and Tim Rice were approached to write a few songs for a proposed film version. When nothing came of it, he suggested to Trevor Nunn that they collaborate on a stage adaptation. In 1983, they presented a cabaret of numbers they had written, but it was not until five years later that they tackled the project in earnest. The musical features the song \"Love Changes Everything\".\nAs with many of his shows, Lloyd …"
+  plot: "At a train station in Pau, France in 1964, 34-year-old Alex Dillingham reflects on his love life over the past 17 years (\"Love Changes Everything\"). A woman (Giulietta Trapani) replies to him that \"it's all in the past.\"\nFlashing to 1947, Rose Vibert, a 25-year-old actress, complains that their production of The Master Builder is a flop. The producer, Marcel, tries to placate Rose by introducing her to a fan, 17-year-old Alex (\"A Small Theatre in Montpellier\"). Alex and Rose have a brief tryst at his uncle George's villa in Pau (\"Seeing is Believing\", \"The House in Pau\"). George Dillingham, in Paris with his mistress, Giulietta Trapani, an Italian sculptor, returns to his villa to see for himself what Alex and Rose are doing (\"An Art Exhibition in Paris\", \"A Memory of a Happy Moment\"). Rose is attracted to George, who is overcome when he sees Rose dressed in a gown belonging to his beloved late wife, Delia, also an actress, and remarks how much Rose resembles Delia (\"In Many Rooms in the House at Pau\").\nHe advises Alex that all good things have to end, and that his interlude with Rose will be a memory. Alex insists that his relationship with Rose is real love (\"On the Terrace\"). George leaves, and Rose leaves to rejoin Marcel. Alex realizes that Rose had never taken him seriously (\"At the House at Pau\").\nTwo years later, Alex, now a soldier, visits his uncle in Paris, and is shocked to find that Rose is now George's mistress. He accuses her of chasing his uncle's money, but Rose protests that she really loves George. She admits that she did love Alex once, and the two, drawn to each other again, fall into bed (\"George's Flat in Paris\").\nThe next morning, an agitated Rose tells Alex to leave before George returns. Alex, enraged, pulls out his gun. Rose throws a candlestick at Alex, and the gun goes off, shooting Rose in the arm, and she faints (\"First Orchestral Interlude\"). After George arrives, he and Alex each try to convince the other that the other is the right man for Rose. George wins the debate, insisting that Alex should begin a new life with Rose, and Alex finally agrees (\"She'd Be Far Better Off With You\"). George then heads to Venice to see his former mistress, Giulietta. However, Rose orders Alex to leave, having chosen to stay with George. Alex leaves, and Rose and Marcel follow George to Venice. Rose intends to confront Giulietta and reclaim George. In Venice, Giulietta and Rose bond while discussing George's foibles. They both express surprise that the other woman is not at all what they'd imagined. George returns and says that he has lost most of his money (\"Stop. Wait. Please\").\nRose then asks George to marry her and he agrees. At the wedding, Giulietta shocks everyone by claiming her best man's rights and kissing Rose on the mouth. George, however, is delighted (\"A Registry Office\").\nAt \"A Military Camp in Malaya\", Alex receives a letter from Rose telling him that she married George, and they are expecting a child.\n\nTwelve years later at a theatre in Paris, Rose has risen to stardom and has a young lover, Hugo. Marcel and the rest of the cast celebrate the latest hit (A Month in the Country) (\"Leading Lady\"), but Rose insists that she must return to the villa at Pau and to her husband George and their 12-year-old daughter, Jenny. Marcel reintroduces her to the 32-year-old Alex (\"At the Stage Door\"). Rose is delighted and insists that he come with her to Pau. At the villa, Jenny is excited by the prospect of her mother's return. George is happy to see Alex, returning with Rose, and Jenny, who has heard much about him, meets him for the first time. Rose and George insist that Alex should stay with them (\"Other Pleasures\"). Meanwhile, in Venice, George's former mistress, Giulietta, ponders the meaning of stable, long-lasting love versus romantic infatuation (\"There Is More to Love\").\nTwo years later, Alex suggests that Jenny needs a Paris education, which upsets Rose, who suspects that her daughter has …"
+  awards_text: "Original Broadway production"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Aspects of Love
 
 *Original musical · opened 08 April 1990 at the Broadhurst Theatre, New York*
+
+## Summary
+
+Aspects of Love is a musical with music and book by Andrew Lloyd Webber, and lyrics by Don Black and Charles Hart. It is based on the 1955 novel by David Garnett.
+The piece focuses on the romantic entanglements of actress Rose Vibert, her admiring fan Alex Dillingham, his underage cousin Jenny, his uncle George, and George's mistress, sculptor Giulietta Trapani, over a period of 17 years. The "aspects" of the title refers to the many forms that love takes in the show: love between couples, both as romantic infatuation and as married people; children and their parents; and hints of same-sex attraction (Giulietta and Rose).
+Most of the musical is sung, making the show sung-through with only minor amounts of dialogue.
+Lloyd Webber was introduced to Aspects of Love in 1979, when he and Tim Rice were approached to write a few songs for a proposed film version. When nothing came of it, he suggested to Trevor Nunn that they collaborate on a stage adaptation. In 1983, they presented a cabaret of numbers they had written, but it was not until five years later that they tackled the project in earnest. The musical features the song "Love Changes Everything".
+As with many of his shows, Lloyd …
 
 ## Run
 
@@ -34,8 +664,14 @@ sources:
 | Previewed from | — |
 | Closed | 1991-03-02 |
 | Performances | 377 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -55,13 +691,23 @@ sources:
 | Jenny Dillingham, age 14 | Danielle DuClos |
 | Knife Thrower | Kurt Johns |
 | Marcel Richard | Walter Charles |
-| Other Roles | Don Goodspeed, Jane Todd Baird |
-| Performer | Anne Marie Runolfsson, Brad Oscar, Wiley Kidd |
+| Other Roles | Don Goodspeed |
+| Other Roles | Jane Todd Baird |
+| Performer | Wiley Kidd |
+| Performer | Brad Oscar |
+| Performer | Anne Marie Runolfsson |
 | Rose Vibert | Ann Crumb |
-| Rose's Friend | Elinore O'Connell, Marcus Lovett, Suzanne Briar, Wysandria Woolsey |
+| Rose's Friend | Suzanne Briar |
+| Rose's Friend | Wysandria Woolsey |
+| Rose's Friend | Elinore O'Connell |
+| Rose's Friend | Marcus Lovett |
 | Waiter | Gregory Mitchell |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -143,16 +789,55 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical coordinator | Alexander Fraser |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 50 |
+| First report | 1990-03-25 |
+| Last report | 1991-03-03 |
+| Total gross | $16,026,804 |
+| Paid attendance | 369,318 |
+| Reported performances | 377 |
+| Average ticket | $43.40 |
+| Average capacity | 79.0% |
+| Best week | 1990-04-22 · $425,092 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+At a train station in Pau, France in 1964, 34-year-old Alex Dillingham reflects on his love life over the past 17 years ("Love Changes Everything"). A woman (Giulietta Trapani) replies to him that "it's all in the past."
+Flashing to 1947, Rose Vibert, a 25-year-old actress, complains that their production of The Master Builder is a flop. The producer, Marcel, tries to placate Rose by introducing her to a fan, 17-year-old Alex ("A Small Theatre in Montpellier"). Alex and Rose have a brief tryst at his uncle George's villa in Pau ("Seeing is Believing", "The House in Pau"). George Dillingham, in Paris with his mistress, Giulietta Trapani, an Italian sculptor, returns to his villa to see for himself what Alex and Rose are doing ("An Art Exhibition in Paris", "A Memory of a Happy Moment"). Rose is attracted to George, who is overcome when he sees Rose dressed in a gown belonging to his beloved late wife, Delia, also an actress, and remarks how much Rose resembles Delia ("In Many Rooms in the House at Pau").
+He advises Alex that all good things have to end, and that his interlude with Rose will be a memory. Alex insists that his relationship with Rose is real love ("On the Terrace"). George leaves, and Rose leaves to rejoin Marcel. Alex realizes that Rose had never taken him seriously ("At the House at Pau").
+Two years later, Alex, now a soldier, visits his uncle in Paris, and is shocked to find that Rose is now George's mistress. He accuses her of chasing his uncle's money, but Rose protests that she really loves George. She admits that she did love Alex once, and the two, drawn to each other again, fall into bed ("George's Flat in Paris").
+The next morning, an agitated Rose tells Alex to leave before George returns. Alex, enraged, pulls out his gun. Rose throws a candlestick at Alex, and the gun goes off, shooting Rose in the arm, and she faints ("First Orchestral Interlude"). After George arrives, he and Alex each try to convince the other that the other is the right man for Rose. George wins the debate, insisting that Alex should begin a new life with Rose, and Alex finally agrees ("She'd Be Far Better Off With You"). George then heads to Venice to see his former mistress, Giulietta. However, Rose orders Alex to leave, having chosen to stay with George. Alex leaves, and Rose and Marcel follow George to Venice. Rose intends to confront Giulietta and reclaim George. In Venice, Giulietta and Rose bond while discussing George's foibles. They both express surprise that the other woman is not at all what they'd imagined. George returns and says that he has lost most of his money ("Stop. Wait. Please").
+Rose then asks George to marry her and he agrees. At the wedding, Giulietta shocks everyone by claiming her best man's rights and kissing Rose on the mouth. George, however, is delighted ("A Registry Office").
+At "A Military Camp in Malaya", Alex receives a letter from Rose telling him that she married George, and they are expecting a child.
+
+Twelve years later at a theatre in Paris, Rose has risen to stardom and has a young lover, Hugo. Marcel and the rest of the cast celebrate the latest hit (A Month in the Country) ("Leading Lady"), but Rose insists that she must return to the villa at Pau and to her husband George and their 12-year-old daughter, Jenny. Marcel reintroduces her to the 32-year-old Alex ("At the Stage Door"). Rose is delighted and insists that he come with her to Pau. At the villa, Jenny is excited by the prospect of her mother's return. George is happy to see Alex, returning with Rose, and Jenny, who has heard much about him, meets him for the first time. Rose and George insist that Alex should stay with them ("Other Pleasures"). Meanwhile, in Venice, George's former mistress, Giulietta, ponders the meaning of stable, long-lasting love versus romantic infatuation ("There Is More to Love").
+Two years later, Alex suggests that Jenny needs a Paris education, which upsets Rose, who suspects that her daughter has …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Aspects of Love](https://en.wikipedia.org/wiki/Aspects_of_Love) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

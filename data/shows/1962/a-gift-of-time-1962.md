@@ -1,25 +1,319 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323064"
 title: "A Gift of Time"
 slug: "a-gift-of-time-1962"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1962-02-22"
-closing_date: "1962-05-12"
-preview_date: null
-performances: 92
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1962-02-22"
+  closing: "1962-05-12"
+counts:
+  previews: null
+  performances: 92
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1962-02-22"
+      end: "1962-05-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Michel Etchegarry"
+      performer: "Alan Howard"
+      person_id: "1843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Monk"
+      performer: "Alex Easton"
+      person_id: "2479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Allen"
+      performer: "Ann Draper"
+      person_id: "5249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Wills"
+      performer: "Carol Joplin"
+      person_id: "14749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Sala"
+      performer: "Cliff Miller"
+      person_id: "19042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Monk"
+      performer: "Dan Henry"
+      person_id: "20661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Purser"
+      performer: "Daniel Evan"
+      person_id: "20909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christian Wertenbaker"
+      performer: "Gary Morgan"
+      person_id: "37747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Allen"
+      performer: "Guy Danfort"
+      person_id: "42326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Cartier"
+      performer: "Guy Sorel"
+      person_id: "42377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Christian Wertenbaker"
+      performer: "Henry Fonda"
+      person_id: "46122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Barcet"
+      performer: "John MacKay"
+      person_id: "58036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Orderly"
+      performer: "Jon Paul"
+      person_id: "59055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daniel Stein"
+      performer: "Joseph Campanella"
+      person_id: "59465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A News Vendor"
+      performer: "Kris Davis"
+      person_id: "64114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carlos"
+      performer: "Leo Bloom"
+      person_id: "66039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timberlake Wertenbaker"
+      performer: "Leslye Hunter"
+      person_id: "66798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Oyarzabel"
+      performer: "Lucretia Gould"
+      person_id: "69992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Loring"
+      performer: "Marian Seldes"
+      person_id: "73238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mirentchu Etchegarry"
+      performer: "Nicola Lubitsch"
+      person_id: "84749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lael Tucker Wertenbaker"
+      performer: "Olivia de Havilland"
+      person_id: "86030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Counterman"
+      performer: "Perry Kirk"
+      person_id: "88943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Martinez"
+      performer: "Peter Levin"
+      person_id: "89296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Ross"
+      performer: "Philip Huston"
+      person_id: "89749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. James Danielson"
+      performer: "Rufus Smith"
+      person_id: "96853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ginette Hirribarren"
+      performer: "Sindee Ann Richards"
+      person_id: "100330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Very Old Man"
+      performer: "Sol Frieder"
+      person_id: "100466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Ship's Nurse"
+      performer: "Virginia Downing"
+      person_id: "107854"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "direction"
+      role: "assistant director"
+      name: "Russell McCaig"
+      person_id: "96979"
+    - department: "design"
+      role: "production designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "costume designer"
+      name: "Edith Lutyens"
+      person_id: "27129"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+  producers:
+    - role: "producer (in association with)"
+      name: "David Shaber"
+      person_id: "22267"
+    - role: "producer"
+      name: "William Hammerstein"
+      person_id: "110796"
+  crew:
+    - role: "stage manager"
+      name: "Paul Leaf"
+      person_id: "87777"
+    - role: "assistant stage manager"
+      name: "Peter Levin"
+      person_id: "89296"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # A Gift of Time
@@ -34,15 +328,22 @@ sources:
 | Previewed from | — |
 | Closed | 1962-05-12 |
 | Performances | 92 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | A Counterman | Perry Kirk |
-| A Monk | Alex Easton, Dan Henry |
+| A Monk | Dan Henry |
+| A Monk | Alex Easton |
 | A News Vendor | Kris Davis |
 | A Very Old Man | Sol Frieder |
 | An Orderly | Jon Paul |
@@ -69,7 +370,15 @@ sources:
 | The Ship's Nurse | Virginia Downing |
 | Timberlake Wertenbaker | Leslye Hunter |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -106,6 +415,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Peter Levin |
 | stage manager | Paul Leaf |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -116,17 +429,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | David Pardoll |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

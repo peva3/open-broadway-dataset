@@ -1,30 +1,235 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322119"
 title: "An Enemy of the People"
 slug: "an-enemy-of-the-people-1971"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1971-03-11"
-closing_date: "1971-04-25"
-preview_date: null
-performances: 53
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1971-03-11"
+  closing: "1971-04-25"
+counts:
+  previews: null
+  performances: 53
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "1971-03-11"
+      end: "1971-04-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Stockmann"
+      performer: "Barbara Cason"
+      person_id: "8169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ejlif"
+      performer: "Barry Symonds"
+      person_id: "8597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aslaksen"
+      performer: "Conrad Bain"
+      person_id: "19492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hovstad"
+      performer: "David Birney"
+      person_id: "21549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Horster"
+      performer: "Don Plumley"
+      person_id: "24071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billing"
+      performer: "James Blendick"
+      person_id: "51227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "James Cook"
+      person_id: "51354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Drunk"
+      performer: "Macon McCalman"
+      person_id: "71213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morten"
+      performer: "Michael Meyers"
+      person_id: "78983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Stockmann"
+      performer: "Philip Bosco"
+      person_id: "89670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Thomas Stockmann"
+      performer: "Stephen Elliott"
+      person_id: "101254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Susan Sharkey"
+      person_id: "102187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morten Kiil"
+      performer: "Sydney Walker"
+      person_id: "102585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Petra"
+      performer: "Tandy Cronyn"
+      person_id: "103034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morten"
+      performer: "Timmy Ousey"
+      person_id: "105026"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Jules Irving"
+      person_id: "60865"
+    - department: "design"
+      role: "costume designer"
+      name: "Carrie Fishbein Robbins"
+      person_id: "15104"
+    - department: "design"
+      role: "scenic designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "lighting designer"
+      name: "John Gleason"
+      person_id: "57561"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
+    - role: "stage manager"
+      name: "Robert Benson"
+      person_id: "93761"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "An Enemy of the People"
+  url: "https://en.wikipedia.org/wiki/An_Enemy_of_the_People"
+  pageid: 374508
+  match_score: 4
+  summary: "An Enemy of the People (Norwegian: En folkefiende) is an 1882 play by Norwegian playwright Henrik Ibsen that explores the conflict between personal integrity and societal norms. The play centers on Dr. Thomas Stockmann, who discovers a serious contamination issue in his town's new spas, endangering public health. His courageous decision to expose this truth brings severe backlash from local leaders, including his brother Peter Stockmann, who is a powerful political figure in the town.\nSet against the backdrop of a community grappling with economic and environmental concerns, the play highlights the often harsh consequences faced by those who challenge established systems. Ibsen’s depiction of this struggle emphasizes the tension between truth and expediency. The character of Peter Stockmann is based on Ibsen’s own uncle, Christian Cornelius Paus, whose political influence and authoritative role in Ibsen's hometown of Skien parallel those of Peter in the play. Ibsen himself was uncertain about the play's classification, noting in a letter to his publisher that it contained both comedic and serious elements, reflecting his complex view of the protagonist's moral stance. This …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # An Enemy of the People
 
 *Revival play · opened 11 March 1971 at the Vivian Beaumont Theatre, New York*
+
+## Summary
+
+An Enemy of the People (Norwegian: En folkefiende) is an 1882 play by Norwegian playwright Henrik Ibsen that explores the conflict between personal integrity and societal norms. The play centers on Dr. Thomas Stockmann, who discovers a serious contamination issue in his town's new spas, endangering public health. His courageous decision to expose this truth brings severe backlash from local leaders, including his brother Peter Stockmann, who is a powerful political figure in the town.
+Set against the backdrop of a community grappling with economic and environmental concerns, the play highlights the often harsh consequences faced by those who challenge established systems. Ibsen’s depiction of this struggle emphasizes the tension between truth and expediency. The character of Peter Stockmann is based on Ibsen’s own uncle, Christian Cornelius Paus, whose political influence and authoritative role in Ibsen's hometown of Skien parallel those of Peter in the play. Ibsen himself was uncertain about the play's classification, noting in a letter to his publisher that it contained both comedic and serious elements, reflecting his complex view of the protagonist's moral stance. This …
 
 ## Run
 
@@ -34,8 +239,14 @@ sources:
 | Previewed from | — |
 | Closed | 1971-04-25 |
 | Performances | 53 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,15 +258,25 @@ sources:
 | Dr. Thomas Stockmann | Stephen Elliott |
 | Ejlif | Barry Symonds |
 | Hovstad | David Birney |
-| Morten | Michael Meyers, Timmy Ousey |
+| Morten | Timmy Ousey |
+| Morten | Michael Meyers |
 | Morten Kiil | Sydney Walker |
 | Mrs. Stockmann | Barbara Cason |
 | Peter Stockmann | Philip Bosco |
 | Petra | Tandy Cronyn |
 | The Drunk | Macon McCalman |
-| Townsperson | James Cook, Susan Sharkey |
+| Townsperson | Susan Sharkey |
+| Townsperson | James Cook |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -84,23 +305,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Barbara Mae Phillips |
 | stage manager | Robert Benson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Henrik Ibsen |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [An Enemy of the People](https://en.wikipedia.org/wiki/An_Enemy_of_the_People) (CC BY-SA).

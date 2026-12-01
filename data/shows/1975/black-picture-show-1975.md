@@ -1,30 +1,226 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2787"
 title: "Black Picture Show"
 slug: "black-picture-show-1975"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1975-01-06"
-closing_date: "1975-02-09"
-preview_date: null
-performances: 41
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1975-01-06"
+  closing: "1975-02-09"
+counts:
+  previews: null
+  performances: 41
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "1975-01-06"
+      end: "1975-02-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Alexander, J.D."
+      performer: "Bill Cobbs"
+      person_id: "11079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rita"
+      performer: "Carol Cole"
+      person_id: "14694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alexander"
+      performer: "Dick Anthony Williams"
+      person_id: "23437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hospital Attendant, Philippe"
+      performer: "Doug Rowe"
+      person_id: "25608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rita"
+      performer: "Ethel Ayler"
+      person_id: "31933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norman"
+      performer: "\"I\" Graham Brown"
+      person_id: "41766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane"
+      performer: "Hilary Beane"
+      person_id: "46949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jan"
+      performer: "Linda Miller"
+      person_id: "67799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hospital Attendant"
+      performer: "Marvin Beck"
+      person_id: "75458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philippe"
+      performer: "Paul David Richards"
+      person_id: "88109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocalist"
+      performer: "Sam Waymon"
+      person_id: "98228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J.D."
+      performer: "Tucker Smallwood"
+      person_id: "106296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hospital Attendant"
+      performer: "William Leet"
+      person_id: "111057"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Sam Waymon"
+      person_id: "98228"
+    - department: "music"
+      role: "composer/lyricist"
+      name: "Sam Waymon"
+      person_id: "98228"
+    - department: "direction"
+      role: "director"
+      name: "Bill Gunn"
+      person_id: "11139"
+    - department: "design"
+      role: "costume designer"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "scenic designer"
+      name: "Peter Harvey"
+      person_id: "89213"
+  producers:
+    - role: "associate producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "producer"
+      name: "Joseph Papp"
+      person_id: "59906"
+  crew:
+    - role: "production stage manager"
+      name: "Dyanne Hochman"
+      person_id: "25996"
+    - role: "stage manager"
+      name: "Osborne E. Scott Jr."
+      person_id: "86194"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Black Picture Show"
+  url: "https://en.wikipedia.org/wiki/Black_Picture_Show"
+  pageid: 68133262
+  match_score: 6
+  summary: "Black Picture Show is a play written by Bill Gunn at the height of the Black Arts Movement, in 1975. Clive Barnes of The New York Times described it as having \"brilliant writing\". The play deals with the conversations between an aging, mentally ill Black screenwriter, playwright, and poet and his son, also an artist. It was also published as a book."
+  plot: "Alexander, the father, is trying to create artwork that is both politically and artistically meaningful, while also being commercially successful. His son, J.D., is focused on making bold, unconventional art.\nThe clash between the father and son's approaches drives the story of Black Picture Show. The play has a poetic, absurdist style and uses techniques from film, turning a family drama into an avant-garde theatrical piece. The way Gunn's play is structured also explores the challenge Black artists face in deciding whether to make experimental or more mainstream work."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Black Picture Show
 
 *Original production · opened 06 January 1975 at the Vivian Beaumont Theatre, New York*
+
+## Summary
+
+Black Picture Show is a play written by Bill Gunn at the height of the Black Arts Movement, in 1975. Clive Barnes of The New York Times described it as having "brilliant writing". The play deals with the conversations between an aging, mentally ill Black screenwriter, playwright, and poet and his son, also an artist. It was also published as a book.
 
 ## Run
 
@@ -34,8 +230,14 @@ sources:
 | Previewed from | — |
 | Closed | 1975-02-09 |
 | Performances | 41 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,17 +245,23 @@ sources:
 | --- | --- |
 | Alexander | Dick Anthony Williams |
 | Alexander, J.D. | Bill Cobbs |
-| Hospital Attendant | Marvin Beck, William Leet |
+| Hospital Attendant | William Leet |
+| Hospital Attendant | Marvin Beck |
 | Hospital Attendant, Philippe | Doug Rowe |
 | J.D. | Tucker Smallwood |
 | Jan | Linda Miller |
 | Jane | Hilary Beane |
 | Norman | "I" Graham Brown |
 | Philippe | Paul David Richards |
-| Rita | Carol Cole, Ethel Ayler |
+| Rita | Carol Cole |
+| Rita | Ethel Ayler |
 | Vocalist | Sam Waymon |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -90,23 +298,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Dyanne Hochman |
 | stage manager | Osborne E. Scott Jr. |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | play | Bill Gunn |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Alexander, the father, is trying to create artwork that is both politically and artistically meaningful, while also being commercially successful. His son, J.D., is focused on making bold, unconventional art.
+The clash between the father and son's approaches drives the story of Black Picture Show. The play has a poetic, absurdist style and uses techniques from film, turning a family drama into an avant-garde theatrical piece. The way Gunn's play is structured also explores the challenge Black artists face in deciding whether to make experimental or more mainstream work.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Black Picture Show](https://en.wikipedia.org/wiki/Black_Picture_Show) (CC BY-SA).

@@ -1,30 +1,306 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-329979"
 title: "Man and Boy"
 slug: "man-and-boy-2011"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2011-10-09"
-closing_date: "2011-11-27"
-preview_date: "2011-09-09"
-performances: 57
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "American Airlines Theatre"
-  city: "New York"
-  id: "5013"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: "2011-09-09"
+  opening: "2011-10-09"
+  closing: "2011-11-27"
+counts:
+  previews: null
+  performances: 57
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "American Airlines Theatre"
+      city: "New York"
+      start: "2011-10-09"
+      end: "2011-11-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Basil Anthony"
+      performer: "Adam Driver"
+      person_id: "771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess Antonescu"
+      performer: "Allison Jean White"
+      person_id: "3869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Beeston"
+      performer: "Brian Hutchison"
+      person_id: "12876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess Antonescu"
+      performer: "Francesca Faridany"
+      person_id: "34904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gregor Antonescu"
+      performer: "Frank Langella"
+      person_id: "35664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mark Herries"
+      performer: "John Hickok"
+      person_id: "57719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sven Johnson"
+      performer: "Michael Siberry"
+      person_id: "79178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Basil Anthony"
+      performer: "Vayu O'Donnell"
+      person_id: "106766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carol Penn"
+      performer: "Virginia Kull"
+      person_id: "107927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mark Herries"
+      performer: "Zach Grenier"
+      person_id: "112460"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "roundabout director of marketing and sales promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "assistant director"
+      name: "GD Kimble"
+      person_id: "37403"
+    - department: "direction"
+      role: "roundabout director of development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "director"
+      name: "Maria Aitken"
+      person_id: "73049"
+    - department: "direction"
+      role: "roundabout associate artistic director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "design"
+      role: "scenic designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "make-up designer"
+      name: "Joe Dulude II"
+      person_id: "56305"
+    - department: "design"
+      role: "sound designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "costume designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Mathew Walsh"
+      person_id: "76520"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Pete Bragg"
+      person_id: "88966"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Shoko Kambara"
+      person_id: "99984"
+  producers: []
+  crew:
+    - role: "production manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "stage manager"
+      name: "Bryce McDonald"
+      person_id: "13334"
+    - role: "production stage manager"
+      name: "Nevin Hedley"
+      person_id: "84482"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2011-09-11"
+  last_week: "2011-11-27"
+  weeks: 12
+  total_gross: 3095607
+  total_attendance: 53701
+  total_performances: 57
+  average_ticket: 57.65
+  average_capacity_pct: 79.6
+  best_week: "2011-11-20"
+  best_week_gross: 336522
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2011-09-11"
+      gross: 98634
+      attendance: 2246
+      capacity_pct: 61.7
+      performances: 0
+    - week: "2011-09-18"
+      gross: 213069
+      attendance: 4060
+      capacity_pct: 79.67
+      performances: 0
+    - week: "2011-09-25"
+      gross: 229157
+      attendance: 4092
+      capacity_pct: 70.26
+      performances: 0
+    - week: "2011-10-02"
+      gross: 216636
+      attendance: 3987
+      capacity_pct: 68.46
+      performances: 0
+    - week: "2011-10-09"
+      gross: 194119
+      attendance: 4903
+      capacity_pct: 84.19
+      performances: 1
+    - week: "2011-10-16"
+      gross: 287334
+      attendance: 5207
+      capacity_pct: 89.41
+      performances: 8
+    - week: "2011-10-23"
+      gross: 306277
+      attendance: 4823
+      capacity_pct: 82.81
+      performances: 8
+    - week: "2011-10-30"
+      gross: 282979
+      attendance: 4509
+      capacity_pct: 77.42
+      performances: 8
+    - week: "2011-11-06"
+      gross: 298913
+      attendance: 4714
+      capacity_pct: 80.94
+      performances: 8
+    - week: "2011-11-13"
+      gross: 316952
+      attendance: 4914
+      capacity_pct: 84.38
+      performances: 8
+    - week: "2011-11-20"
+      gross: 336522
+      attendance: 5321
+      capacity_pct: 91.36
+      performances: 8
+    - week: "2011-11-27"
+      gross: 315015
+      attendance: 4925
+      capacity_pct: 84.56
+      performances: 8
+wikipedia:
+  title: "Man and Boy (play)"
+  url: "https://en.wikipedia.org/wiki/Man_and_Boy_%28play%29"
+  pageid: 1754117
+  match_score: 13
+  summary: "Man and Boy is a play by Terence Rattigan. It was first performed at The Queen's Theatre, London, and Brooks Atkinson Theatre, New York, in 1963, with Charles Boyer starring as Gregor Antonescu. It had a Broadway revival in 2011 with Frank Langella and Adam Driver."
+  plot: "The play is a study of a ruthless, sociopathic businessman: his inability to love and the impact of this on others (notably, his son and his wife). The central character Gregor Antonescu was based on the lives of Ivar Kreuger, the Swedish Match King, and Samuel Insull the Anglo-American investor."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Man and Boy
 
 *Revival play · opened 09 October 2011 at the American Airlines Theatre, New York*
+
+## Summary
+
+Man and Boy is a play by Terence Rattigan. It was first performed at The Queen's Theatre, London, and Brooks Atkinson Theatre, New York, in 1963, with Charles Boyer starring as Gregor Antonescu. It had a Broadway revival in 2011 with Frank Langella and Adam Driver.
 
 ## Run
 
@@ -34,22 +310,39 @@ sources:
 | Previewed from | 2011-09-09 |
 | Closed | 2011-11-27 |
 | Performances | 57 |
-| Theatre | American Airlines Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | American Airlines Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Basil Anthony | Adam Driver, Vayu O'Donnell |
+| Basil Anthony | Vayu O'Donnell |
+| Basil Anthony | Adam Driver |
 | Carol Penn | Virginia Kull |
-| Countess Antonescu | Allison Jean White, Francesca Faridany |
+| Countess Antonescu | Francesca Faridany |
+| Countess Antonescu | Allison Jean White |
 | David Beeston | Brian Hutchison |
 | Gregor Antonescu | Frank Langella |
-| Mark Herries | John Hickok, Zach Grenier |
+| Mark Herries | Zach Grenier |
+| Mark Herries | John Hickok |
 | Sven Johnson | Michael Siberry |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -97,6 +390,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Nevin Hedley |
 | stage manager | Bryce McDonald |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -106,16 +403,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
+
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 2011-09-11 |
+| Last report | 2011-11-27 |
+| Total gross | $3,095,607 |
+| Paid attendance | 53,701 |
+| Reported performances | 57 |
+| Average ticket | $57.65 |
+| Average capacity | 79.6% |
+| Best week | 2011-11-20 · $336,522 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is a study of a ruthless, sociopathic businessman: his inability to love and the impact of this on others (notably, his son and his wife). The central character Gregor Antonescu was based on the lives of Ivar Kreuger, the Swedish Match King, and Samuel Insull the Anglo-American investor.
+
+## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Man and Boy (play)](https://en.wikipedia.org/wiki/Man_and_Boy_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

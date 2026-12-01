@@ -1,30 +1,216 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324442"
 title: "Hughie"
 slug: "hughie-1996"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1996-08-22"
-closing_date: "1996-11-02"
-preview_date: null
-performances: 56
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Circle in the Square"
-  city: "New York"
-  id: "5230"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1996-08-22"
+  closing: "1996-11-02"
+counts:
+  previews: null
+  performances: 56
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Circle in the Square (Broadway)"
+      city: "New York"
+      start: "1996-08-22"
+      end: "1996-11-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "\"Erie\" Smith"
+      performer: "Al Pacino"
+      person_id: "1651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Night Clerk"
+      performer: "Paul Benedict"
+      person_id: "87452"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Al Pacino"
+      person_id: "1651"
+    - department: "design"
+      role: "costume designer"
+      name: "Candice Donnelly"
+      person_id: "14129"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "lighting designer"
+      name: "Donald Holder"
+      person_id: "24273"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "Jack Gianino"
+      person_id: "50267"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1996-07-28"
+  last_week: "1996-11-03"
+  weeks: 14
+  total_gross: 2673972
+  total_attendance: 51569
+  total_performances: 56
+  average_ticket: 51.85
+  average_capacity_pct: 101.6
+  best_week: "1996-08-04"
+  best_week_gross: 234410
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1996-07-28"
+      gross: 132945
+      attendance: 2421
+      capacity_pct: 100.21
+      performances: 0
+    - week: "1996-08-04"
+      gross: 234410
+      attendance: 4228
+      capacity_pct: 100.0
+      performances: 0
+    - week: "1996-08-11"
+      gross: 233008
+      attendance: 4264
+      capacity_pct: 100.85
+      performances: 0
+    - week: "1996-08-18"
+      gross: 233255
+      attendance: 4283
+      capacity_pct: 101.3
+      performances: 0
+    - week: "1996-08-25"
+      gross: 223238
+      attendance: 4325
+      capacity_pct: 102.29
+      performances: 4
+    - week: "1996-09-01"
+      gross: 232278
+      attendance: 4295
+      capacity_pct: 101.58
+      performances: 7
+    - week: "1996-09-08"
+      gross: 199957
+      attendance: 3673
+      capacity_pct: 101.35
+      performances: 6
+    - week: "1996-09-15"
+      gross: 233073
+      attendance: 4269
+      capacity_pct: 100.97
+      performances: 7
+    - week: "1996-09-22"
+      gross: 179804
+      attendance: 3692
+      capacity_pct: 101.88
+      performances: 6
+    - week: "1996-10-06"
+      gross: 178879
+      attendance: 3667
+      capacity_pct: 101.19
+      performances: 6
+    - week: "1996-10-13"
+      gross: 180744
+      attendance: 3708
+      capacity_pct: 102.32
+      performances: 6
+    - week: "1996-10-20"
+      gross: 83917
+      attendance: 1849
+      capacity_pct: 102.04
+      performances: 3
+    - week: "1996-10-27"
+      gross: 113801
+      attendance: 2472
+      capacity_pct: 102.32
+      performances: 4
+    - week: "1996-11-03"
+      gross: 214663
+      attendance: 4423
+      capacity_pct: 104.61
+      performances: 7
+wikipedia:
+  title: "Hughie"
+  url: "https://en.wikipedia.org/wiki/Hughie"
+  pageid: 9846186
+  match_score: 9
+  summary: "Hughie is a short two-character play by Eugene O'Neill set in the lobby of a small hotel on a West Side street in Midtown Manhattan, New York, during the summer of 1928. The play is essentially a long monologue delivered by a small-time hustler named Erie Smith to the hotel's new night clerk Charlie Hughes, lamenting how Smith's luck has gone bad since the death of Hughie, Hughes' predecessor. O'Neill wrote Hughie in 1942, although it did not receive its world premiere until 1958, when it was staged in Sweden at the Royal Dramatic Theatre with Bengt Eklund as Erie Smith. It was first staged in English at the Theatre Royal, Bath, in 1963 with Burgess Meredith as Erie.\nThe play was first presented on Broadway in 1964 starring Jason Robards as Erie and directed by José Quintero. Robards received a Tony Award nomination for his performance, and revived the production in 1975 in Berkeley, California, with Jack Dodson as Charlie Hughes. Robards and Dodson returned to perform it at the Hyde Park Festival Theatre in 1981 and with the Trinity Repertory Company in Providence, Rhode Island, in 1991, also televising their performances in 1984 for PBS.\nHughie has been produced on Broadway …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Hughie
 
 *Revival play · opened 22 August 1996 at the Circle in the Square (Broadway), New York*
+
+## Summary
+
+Hughie is a short two-character play by Eugene O'Neill set in the lobby of a small hotel on a West Side street in Midtown Manhattan, New York, during the summer of 1928. The play is essentially a long monologue delivered by a small-time hustler named Erie Smith to the hotel's new night clerk Charlie Hughes, lamenting how Smith's luck has gone bad since the death of Hughie, Hughes' predecessor. O'Neill wrote Hughie in 1942, although it did not receive its world premiere until 1958, when it was staged in Sweden at the Royal Dramatic Theatre with Bengt Eklund as Erie Smith. It was first staged in English at the Theatre Royal, Bath, in 1963 with Burgess Meredith as Erie.
+The play was first presented on Broadway in 1964 starring Jason Robards as Erie and directed by José Quintero. Robards received a Tony Award nomination for his performance, and revived the production in 1975 in Berkeley, California, with Jack Dodson as Charlie Hughes. Robards and Dodson returned to perform it at the Hyde Park Festival Theatre in 1981 and with the Trinity Repertory Company in Providence, Rhode Island, in 1991, also televising their performances in 1984 for PBS.
+Hughie has been produced on Broadway …
 
 ## Run
 
@@ -34,8 +220,14 @@ sources:
 | Previewed from | — |
 | Closed | 1996-11-02 |
 | Performances | 56 |
-| Theatre | Circle in the Square (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Circle in the Square (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +236,15 @@ sources:
 | "Erie" Smith | Al Pacino |
 | A Night Clerk | Paul Benedict |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -77,23 +277,58 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Jack Gianino |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Eugene O'Neill |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 14 |
+| First report | 1996-07-28 |
+| Last report | 1996-11-03 |
+| Total gross | $2,673,972 |
+| Paid attendance | 51,569 |
+| Reported performances | 56 |
+| Average ticket | $51.85 |
+| Average capacity | 101.6% |
+| Best week | 1996-08-04 · $234,410 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Hughie](https://en.wikipedia.org/wiki/Hughie) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

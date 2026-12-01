@@ -1,30 +1,367 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315145"
 title: "A Farewell to Arms"
 slug: "a-farewell-to-arms-1930"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1930-09-22"
-closing_date: null
-preview_date: null
-performances: 24
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "National Theatre"
-  city: "New York"
-  id: "7050"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1930-09-22"
+  closing: null
+counts:
+  previews: null
+  performances: 24
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1930-09-22"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sergeant Bonello"
+      performer: "Albert Ferro"
+      person_id: "2075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Britisher"
+      performer: "Albert Froome"
+      person_id: "2082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cavalcanti"
+      performer: "Alberto Calvo"
+      person_id: "2334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant of Infantry"
+      performer: "Antonio Berri"
+      person_id: "6354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "Armand Cortes"
+      person_id: "6636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Gaglairdi"
+      performer: "C Sager Czaja"
+      person_id: "13837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Walker"
+      performer: "Carrie Lowe"
+      person_id: "15124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rinaldi"
+      performer: "Crane Wilbur"
+      person_id: "20016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl Refugee"
+      performer: "Dorothy Paule"
+      person_id: "25323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catherine Barkley"
+      performer: "Elissa Landi"
+      person_id: "29456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Van Campen"
+      performer: "Florence Earle"
+      person_id: "34017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brundi"
+      performer: "Frank Coletti"
+      person_id: "35308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aymo"
+      performer: "Frank Farrara"
+      person_id: "35444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manager"
+      performer: "Fritz Ulm"
+      person_id: "37216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Frederick Henry"
+      performer: "Glenn Anders"
+      person_id: "40949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer of Carabinieri"
+      performer: "Harold Huber"
+      person_id: "43318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl Refugee"
+      performer: "Helen Kim"
+      person_id: "45328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Orderly"
+      performer: "Hendryk De Paule"
+      person_id: "45878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain"
+      performer: "Jack La Rue"
+      person_id: "50399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Gage"
+      performer: "Jane McKenzie"
+      person_id: "52686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant of Infantry"
+      performer: "John Genaro"
+      person_id: "57541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cesare"
+      performer: "Joseph Downing"
+      person_id: "59552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Orderly"
+      performer: "Joseph Kashioff"
+      person_id: "59715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Officer"
+      performer: "Joseph Scotti"
+      person_id: "60006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Medical Captain"
+      performer: "Juan Villasana"
+      person_id: "60602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Staff Colonel"
+      performer: "Jules David"
+      person_id: "60850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Ferguson"
+      performer: "Katherine Warren"
+      person_id: "62407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major"
+      performer: "Louis Veda"
+      person_id: "69296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valentini"
+      performer: "Mortimer Weldon"
+      person_id: "81922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter"
+      performer: "Paul Cremonesi"
+      person_id: "87530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Ralph Desmond"
+      person_id: "91044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priest"
+      performer: "Rene Roberti"
+      person_id: "92163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Medical Captain"
+      performer: "Ricardo Bengali"
+      person_id: "92414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stretcher Bearer"
+      performer: "Ricardo Calvo"
+      person_id: "92415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Piani"
+      performer: "Tino Valenti"
+      person_id: "105157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wounded Man"
+      performer: "Vati Don"
+      person_id: "106749"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
+  producers:
+    - role: "producer"
+      name: "A H Woods"
+      person_id: "211"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "A Farewell to Arms"
+  url: "https://en.wikipedia.org/wiki/A_Farewell_to_Arms"
+  pageid: 61069
+  match_score: 4
+  summary: "A Farewell to Arms is a novel by American writer Ernest Hemingway, set during the Italian campaign of World War I. First published in 1929, it is a first-person account of an American, Frederic Henry, serving as a lieutenant (Italian: tenente) in the ambulance corps of the Italian Army. The novel describes a love affair between the American expatriate and an English nurse, Catherine Barkley.\nIts publication ensured Hemingway's place as a modern American writer of considerable stature. The book became his first best-seller and has been called \"the premier American war novel from [...] World War I\". The title was taken from a 16th‑century poem of the same name by the English dramatist George Peele.\nThe novel has been adapted a number of times: initially for the stage in 1930; as a film in 1932, and again in 1957; and as a three-part television miniseries in 1966. The film In Love and War, made in 1996, depicts Hemingway's life in Italy as an ambulance driver in events prior to his writing of A Farewell to Arms.\nSince 2025, A Farewell to Arms has been in the public domain."
+  plot: "The novel is divided into five sections, or \"books\". Frederic Henry narrates the story in the first person."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # A Farewell to Arms
 
 *Original play · opened 22 September 1930 at the National Theatre, New York*
+
+## Summary
+
+A Farewell to Arms is a novel by American writer Ernest Hemingway, set during the Italian campaign of World War I. First published in 1929, it is a first-person account of an American, Frederic Henry, serving as a lieutenant (Italian: tenente) in the ambulance corps of the Italian Army. The novel describes a love affair between the American expatriate and an English nurse, Catherine Barkley.
+Its publication ensured Hemingway's place as a modern American writer of considerable stature. The book became his first best-seller and has been called "the premier American war novel from [...] World War I". The title was taken from a 16th‑century poem of the same name by the English dramatist George Peele.
+The novel has been adapted a number of times: initially for the stage in 1930; as a film in 1932, and again in 1957; and as a three-part television miniseries in 1966. The film In Love and War, made in 1996, depicts Hemingway's life in Italy as an ambulance driver in events prior to his writing of A Farewell to Arms.
+Since 2025, A Farewell to Arms has been in the public domain.
 
 ## Run
 
@@ -34,8 +371,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 24 |
-| Theatre | National Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | National Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,11 +394,13 @@ sources:
 | Colonel Gaglairdi | C Sager Czaja |
 | Doctor | Armand Cortes |
 | First Orderly | Hendryk De Paule |
-| Girl Refugee | Dorothy Paule, Helen Kim |
+| Girl Refugee | Dorothy Paule |
+| Girl Refugee | Helen Kim |
 | Lieutenant Frederick Henry | Glenn Anders |
 | Major | Louis Veda |
 | Manager | Fritz Ulm |
-| Medical Captain | Juan Villasana, Ricardo Bengali |
+| Medical Captain | Juan Villasana |
+| Medical Captain | Ricardo Bengali |
 | Miss Ferguson | Katherine Warren |
 | Miss Gage | Jane McKenzie |
 | Miss Van Campen | Florence Earle |
@@ -68,14 +413,23 @@ sources:
 | Second Officer | Joseph Scotti |
 | Second Orderly | Joseph Kashioff |
 | Sergeant Bonello | Albert Ferro |
-| Sergeant of Infantry | Antonio Berri, John Genaro |
+| Sergeant of Infantry | John Genaro |
+| Sergeant of Infantry | Antonio Berri |
 | Staff Colonel | Jules David |
 | Stretcher Bearer | Ricardo Calvo |
 | Valentini | Mortimer Weldon |
 | Waiter | Ralph Desmond |
 | Wounded Man | Vati Don |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,11 +437,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Rouben Mamoulian |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | A H Woods |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -95,19 +461,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Laurence Stallings |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The novel is divided into five sections, or "books". Frederic Henry narrates the story in the first person.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Farewell to Arms](https://en.wikipedia.org/wiki/A_Farewell_to_Arms) (CC BY-SA).

@@ -1,25 +1,359 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315053"
 title: "Madame Capet"
 slug: "madame-capet-1938"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1938-10-25"
-closing_date: null
-preview_date: null
-performances: 7
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1938-10-25"
+  closing: null
+counts:
+  previews: null
+  performances: 7
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1938-10-25"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Madame de Misery"
+      performer: "Alice John"
+      person_id: "3322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosalie"
+      performer: "Anne Baxter"
+      person_id: "5774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanette"
+      performer: "Barbara C Brown"
+      person_id: "8163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose Bertin"
+      performer: "Blanche Ring"
+      person_id: "11846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count de la Marck"
+      performer: "Bram Nossen"
+      person_id: "12631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvia"
+      performer: "Carol Evans"
+      person_id: "14714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie-Therese"
+      performer: "Charita Bauer"
+      person_id: "15825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bault"
+      performer: "\"ii\" Craig Williams"
+      person_id: "20008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Little Dauphin"
+      performer: "Diana Donnenwirth"
+      person_id: "23267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Market Woman"
+      performer: "Diane de Brett"
+      person_id: "23419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lamorliere"
+      performer: "Earle Mitchell"
+      person_id: "26481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Court Lady"
+      performer: "Elizabeth Dewing"
+      person_id: "29541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Market Woman"
+      performer: "Elizabeth Murray"
+      person_id: "29691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie Antoinette"
+      performer: "Eva Le Gallienne"
+      person_id: "32623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Lackey"
+      performer: "Fred Rendulic"
+      person_id: "36608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bailiff"
+      performer: "Fred Sears"
+      person_id: "36632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count de la Tour du Pin"
+      performer: "Frederic Tozere"
+      person_id: "36840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fouquier-Tinville"
+      performer: "George Baxter"
+      person_id: "38355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mirabeau"
+      performer: "George Coulouris"
+      person_id: "38546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count de Mercy"
+      performer: "Harold Gould"
+      person_id: "43290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Guard"
+      performer: "Harvey Welch"
+      person_id: "44607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Marie-Therese"
+      performer: "Helen Renee"
+      person_id: "45546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herman"
+      performer: "José Ruben"
+      person_id: "60423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonard"
+      performer: "Le Roi Operti"
+      person_id: "65439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon"
+      performer: "Louis Veda Quince"
+      person_id: "69297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Elizabeth"
+      performer: "Marion Evenson"
+      person_id: "74040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Duchesse de Polignac"
+      performer: "Mary Michael"
+      person_id: "76114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Brunier"
+      performer: "Merle Maddern"
+      person_id: "78269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "Nelson Welch"
+      person_id: "84407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Third Court Lady"
+      performer: "Phyllis Holden"
+      person_id: "90054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count de Vaudreuil"
+      performer: "Staats Cotsworth"
+      person_id: "100737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Deputy"
+      performer: "W J Hackett"
+      person_id: "108492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Dauphin"
+      performer: "Warren Miller"
+      person_id: "109534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Axel de Fersen"
+      performer: "William Post"
+      person_id: "111328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "William Webb Sanders"
+      person_id: "111690"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "direction"
+      role: "director (staging)"
+      name: "José Ruben"
+      person_id: "60423"
+    - department: "design"
+      role: "costume designer"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+  producers: []
+  crew:
+    - role: "assistant stage manager"
+      name: "Harvey Welch"
+      person_id: "44607"
+    - role: "stage manager"
+      name: "Whitfield Cook"
+      person_id: "109794"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Madame Capet
@@ -34,8 +368,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 7 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,19 +391,20 @@ sources:
 | Another Market Woman | Diane de Brett |
 | Bault | "ii" Craig Williams |
 | Count Axel de Fersen | William Post |
-| Count de Mercy | Harold Gould |
-| Count de Vaudreuil | Staats Cotsworth |
 | Count de la Marck | Bram Nossen |
 | Count de la Tour du Pin | Frederic Tozere |
+| Count de Mercy | Harold Gould |
+| Count de Vaudreuil | Staats Cotsworth |
 | Fanette | Barbara C Brown |
 | Fouquier-Tinville | George Baxter |
-| Guard | Nelson Welch, William Webb Sanders |
+| Guard | William Webb Sanders |
+| Guard | Nelson Welch |
 | Herman | José Ruben |
 | Lamorliere | Earle Mitchell |
 | Leonard | Le Roi Operti |
 | Madame Brunier | Merle Maddern |
-| Madame Elizabeth | Marion Evenson |
 | Madame de Misery | Alice John |
+| Madame Elizabeth | Marion Evenson |
 | Marie Antoinette | Eva Le Gallienne |
 | Marie-Therese | Charita Bauer |
 | Mirabeau | George Coulouris |
@@ -76,7 +417,11 @@ sources:
 | The Little Dauphin | Diana Donnenwirth |
 | Young Marie-Therese | Helen Renee |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -111,24 +456,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Harvey Welch |
 | stage manager | Whitfield Cook |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

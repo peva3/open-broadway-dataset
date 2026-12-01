@@ -1,30 +1,327 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4747"
 title: "Gentlemen Prefer Blondes"
 slug: "gentlemen-prefer-blondes-1995"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1995-04-10"
-closing_date: "1995-04-30"
-preview_date: null
-performances: 24
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1995-04-10"
+  closing: "1995-04-30"
+counts:
+  previews: null
+  performances: 24
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1995-04-10"
+      end: "1995-04-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Gus Esmond"
+      performer: "Allen Fitzpatrick"
+      person_id: "3761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Angela Bond"
+      person_id: "4941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bryan S Haynes"
+      person_id: "13311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Phyllis Beekman"
+      performer: "Carol Swarbrick"
+      person_id: "14832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Park Casino Trio"
+      performer: "Craig Waletzko"
+      person_id: "20004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Francis Beekman"
+      performer: "David Ponting"
+      person_id: "22150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Steward"
+      performer: "Dick Decareau"
+      person_id: "23456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Spofford"
+      performer: "George Dvorsky"
+      person_id: "38637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josephus Gage"
+      performer: "Jamie Ross"
+      person_id: "52360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Joe Bowerman"
+      person_id: "56246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "John Hoshko"
+      person_id: "57751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lorelei Lee"
+      performer: "KT Sullivan"
+      person_id: "61677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorothy Shaw"
+      performer: "Karen Prunzik"
+      person_id: "61829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ken Nagy"
+      person_id: "63204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tango Couple"
+      performer: "Lisa Hanna"
+      person_id: "67992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Lorinda Santos"
+      person_id: "68670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marty McDonough"
+      person_id: "75425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Melissa Bell"
+      person_id: "78088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Paula Grider"
+      person_id: "88134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tango Couple"
+      performer: "Richard Costa"
+      person_id: "92619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ella Spofford"
+      performer: "Susan Rush"
+      person_id: "102177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Wendy Roberts"
+      person_id: "109709"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Andrew Wilder"
+      person_id: "4822"
+    - department: "music"
+      role: "orchestrator"
+      name: "Douglas Besterman"
+      person_id: "25634"
+    - department: "music"
+      role: "dance music"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
+    - department: "music"
+      role: "composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "lyricist"
+      name: "Leo Robin"
+      person_id: "66134"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Michael O'Flaherty"
+      person_id: "79021"
+    - department: "direction"
+      role: "director"
+      name: "Charles Repole"
+      person_id: "16894"
+    - department: "direction"
+      role: "choreographer"
+      name: "Michael Lichtefeld"
+      person_id: "78900"
+    - department: "design"
+      role: "costume designer"
+      name: "Eduardo Sicangco"
+      person_id: "27628"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kirk Bookman"
+      person_id: "63921"
+    - department: "design"
+      role: "hair designer"
+      name: "Steven W Bryant"
+      person_id: "101727"
+    - department: "design"
+      role: "sound designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (in association with)"
+      name: "Goodspeed Opera House"
+      person_id: "41225"
+    - role: "executive producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "producer"
+      name: "Actors Theatre"
+      person_id: "83982"
+  crew:
+    - role: "production stage manager"
+      name: "Donna Cooper Hilton"
+      person_id: "24434"
+    - role: "stage manager"
+      name: "Kathy J Faul"
+      person_id: "62721"
+    - role: "production manager"
+      name: "Rhys Williams"
+      person_id: "92400"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Gentlemen Prefer Blondes (musical)"
+  url: "https://en.wikipedia.org/wiki/Gentlemen_Prefer_Blondes_%28musical%29"
+  pageid: 8637011
+  match_score: 13
+  summary: "Gentlemen Prefer Blondes is a musical with a book by Joseph Fields and Anita Loos, lyrics by Leo Robin, and music by Jule Styne, based on the best-selling 1925 novel of the same name by Loos. The story involves an American woman's voyage to Paris to perform in a nightclub.\nThe musical opened on Broadway in 1949 (running for 740 performances and introducing Carol Channing), a London production was mounted in 1962, and there was a Broadway revival in 1995. It was made into a 1953 film of the same name, starring Jane Russell and Marilyn Monroe. The popular songs \"Bye Bye Baby\" and \"Diamonds Are a Girl's Best Friend\" were introduced in this musical. An adaptation called Lorelei (also starring Carol Channing) was performed on Broadway in 1974."
+  plot: "Act I\nIn the 1920s, Lorelei Lee, a blonde from Little Rock, Arkansas, and her friend Dorothy Shaw board the ocean liner Ile de France, to embark for France (\"It's High Time\"). Lorelei and her boyfriend, Gus Esmond, are parting for a while (\"Bye, Bye Baby\"); Gus is going to Little Rock, and Dorothy is Lorelei's chaperone. On the ship, Lorelei has many admirers, including the rich Philadelphian Henry Spofford III, and an Englishman, Sir Francis (Piggy) Beekman. Lorelei is worried that Gus will find out about an old secret of hers and break off their engagement (\"I'm Just A Little Girl From Little Rock\"), and she is afraid to open a wire that she receives from him.\nMeanwhile, Dorothy flirts with a group of olympic sportsmen (\"I Love What I'm Doing (When I'm Doing It For Love)\"). Lorelei disapproves of this as the Olympians are poor; she is sure that Gus has broken up with her and tells Dorothy that they need to find some rich men. Lorelei chooses the zipper king, Josephus Gage. For Dorothy she chooses Henry Spofford. Lady Beekman is trying to sell her tiara to an American. Lorelei wishes to buy it, but does not have the money, so she decides to persuade Sir Francis to lend her the money (\"It's Delightful Down In Chile\").\nOn arrival in Paris, Dorothy and Henry are becoming attracted to each other (\"Sunshine\"). Two French detectives, Robert and Louie Lemanteur, are looking for Lorelei, trying to recover Lady Beekman's tiara. They don't speak much English, but they fall for the charms of the girls and offer to take them out. Josephus Gage arrives with Lorelei, wearing the first French dress to use a zipper. It is suggested that everyone have cocktails, to Mrs Spofford's delight, but Josephus does not drink, instead eating raw carrots (\"I'm a Tingle I'm Aglow\"). Henry, left alone with Dorothy, proposes marriage (\"You Say You Care\"), but she says that she is not good enough for him.\nGus arrives suddenly and discovers that Lorelei is dating Josephus. His father has always disapproved of Lorelei. Gus retaliates by dating Gloria Stark, a dancer, promising to make her a star.\n\nAct II\nEveryone is at a Paris club. Lady Beekman and the two detectives are still trying to recover her tiara. Sir Francis is there with two ladies. Lorelei and Dorothy are there with Josephus and Henry. Gus arrives and nearly comes to blows with Josephus. The floor show includes performances by Gloria (\"Mamie Is Mimi\") and Coquette. After Lorelei walks around the streets of Paris reflecting singing (\"Diamonds are a Girl's Best Friend\"). Gus tells Lorelei that he loves her so much that he would leave his father's business for her sake. She admits that she shot a man in Little Rock, but it was in self-defense (the man was attempting to rape her), so she was acquitted; they make up.\nThe Americans miss the United States (\"Homesick Blues\") and go home. Lorelei delays marrying Gus until his father accepts her. Mrs. Spofford gives Dorothy some advice (\"Keeping Cool with Coolidge\"). Gus's father, Mr. Esmond, arrives and finds that Lorelei is wearing a dress covered in his buttons and that she knows everything about his business (\"Button Up with Esmond\"). He is impressed and approves of the marriage."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Gentlemen Prefer Blondes
 
 *Revival musical · opened 10 April 1995 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+Gentlemen Prefer Blondes is a musical with a book by Joseph Fields and Anita Loos, lyrics by Leo Robin, and music by Jule Styne, based on the best-selling 1925 novel of the same name by Loos. The story involves an American woman's voyage to Paris to perform in a nightclub.
+The musical opened on Broadway in 1949 (running for 740 performances and introducing Carol Channing), a London production was mounted in 1962, and there was a Broadway revival in 1995. It was made into a 1953 film of the same name, starring Jane Russell and Marilyn Monroe. The popular songs "Bye Bye Baby" and "Diamonds Are a Girl's Best Friend" were introduced in this musical. An adaptation called Lorelei (also starring Carol Channing) was performed on Broadway in 1974.
 
 ## Run
 
@@ -34,8 +331,14 @@ sources:
 | Previewed from | — |
 | Closed | 1995-04-30 |
 | Performances | 24 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,8 +346,14 @@ sources:
 | --- | --- |
 | A Steward | Dick Decareau |
 | Dorothy Shaw | Karen Prunzik |
-| Ensemble | Angela Bond, Bryan S Haynes, Ken Nagy, Paula Grider |
-| Ensemble/Other Roles | Joe Bowerman, John Hoshko, Lorinda Santos, Wendy Roberts |
+| Ensemble | Bryan S Haynes |
+| Ensemble | Angela Bond |
+| Ensemble | Ken Nagy |
+| Ensemble | Paula Grider |
+| Ensemble/Other Roles | Wendy Roberts |
+| Ensemble/Other Roles | Joe Bowerman |
+| Ensemble/Other Roles | John Hoshko |
+| Ensemble/Other Roles | Lorinda Santos |
 | Gus Esmond | Allen Fitzpatrick |
 | Henry Spofford | George Dvorsky |
 | Josephus Gage | Jamie Ross |
@@ -52,11 +361,17 @@ sources:
 | Lorelei Lee | KT Sullivan |
 | Mrs. Ella Spofford | Susan Rush |
 | Park Casino Trio | Craig Waletzko |
-| Performer | Marty McDonough, Melissa Bell |
+| Performer | Marty McDonough |
+| Performer | Melissa Bell |
 | Sir Francis Beekman | David Ponting |
-| Tango Couple | Lisa Hanna, Richard Costa |
+| Tango Couple | Lisa Hanna |
+| Tango Couple | Richard Costa |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -105,6 +420,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Donna Cooper Hilton |
 | stage manager | Kathy J Faul |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -114,17 +433,42 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on novel) | Anita Loos |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act I
+In the 1920s, Lorelei Lee, a blonde from Little Rock, Arkansas, and her friend Dorothy Shaw board the ocean liner Ile de France, to embark for France ("It's High Time"). Lorelei and her boyfriend, Gus Esmond, are parting for a while ("Bye, Bye Baby"); Gus is going to Little Rock, and Dorothy is Lorelei's chaperone. On the ship, Lorelei has many admirers, including the rich Philadelphian Henry Spofford III, and an Englishman, Sir Francis (Piggy) Beekman. Lorelei is worried that Gus will find out about an old secret of hers and break off their engagement ("I'm Just A Little Girl From Little Rock"), and she is afraid to open a wire that she receives from him.
+Meanwhile, Dorothy flirts with a group of olympic sportsmen ("I Love What I'm Doing (When I'm Doing It For Love)"). Lorelei disapproves of this as the Olympians are poor; she is sure that Gus has broken up with her and tells Dorothy that they need to find some rich men. Lorelei chooses the zipper king, Josephus Gage. For Dorothy she chooses Henry Spofford. Lady Beekman is trying to sell her tiara to an American. Lorelei wishes to buy it, but does not have the money, so she decides to persuade Sir Francis to lend her the money ("It's Delightful Down In Chile").
+On arrival in Paris, Dorothy and Henry are becoming attracted to each other ("Sunshine"). Two French detectives, Robert and Louie Lemanteur, are looking for Lorelei, trying to recover Lady Beekman's tiara. They don't speak much English, but they fall for the charms of the girls and offer to take them out. Josephus Gage arrives with Lorelei, wearing the first French dress to use a zipper. It is suggested that everyone have cocktails, to Mrs Spofford's delight, but Josephus does not drink, instead eating raw carrots ("I'm a Tingle I'm Aglow"). Henry, left alone with Dorothy, proposes marriage ("You Say You Care"), but she says that she is not good enough for him.
+Gus arrives suddenly and discovers that Lorelei is dating Josephus. His father has always disapproved of Lorelei. Gus retaliates by dating Gloria Stark, a dancer, promising to make her a star.
+
+Act II
+Everyone is at a Paris club. Lady Beekman and the two detectives are still trying to recover her tiara. Sir Francis is there with two ladies. Lorelei and Dorothy are there with Josephus and Henry. Gus arrives and nearly comes to blows with Josephus. The floor show includes performances by Gloria ("Mamie Is Mimi") and Coquette. After Lorelei walks around the streets of Paris reflecting singing ("Diamonds are a Girl's Best Friend"). Gus tells Lorelei that he loves her so much that he would leave his father's business for her sake. She admits that she shot a man in Little Rock, but it was in self-defense (the man was attempting to rape her), so she was acquitted; they make up.
+The Americans miss the United States ("Homesick Blues") and go home. Lorelei delays marrying Gus until his father accepts her. Mrs. Spofford gives Dorothy some advice ("Keeping Cool with Coolidge"). Gus's father, Mr. Esmond, arrives and finds that Lorelei is wearing a dress covered in his buttons and that she knows everything about his business ("Button Up with Esmond"). He is impressed and approves of the marriage.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Gentlemen Prefer Blondes (musical)](https://en.wikipedia.org/wiki/Gentlemen_Prefer_Blondes_%28musical%29) (CC BY-SA).

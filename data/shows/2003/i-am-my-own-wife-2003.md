@@ -1,30 +1,406 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11480"
 title: "I Am My Own Wife"
 slug: "i-am-my-own-wife-2003"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2003-12-03"
-closing_date: "2004-10-31"
-preview_date: null
-performances: 360
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2003-12-03"
+  closing: "2004-10-31"
+counts:
+  previews: null
+  performances: 360
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "2003-12-03"
+      end: "2004-10-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Charlotte von Mahlsdorf"
+      performer: "Jefferson Mays"
+      person_id: "54255"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Moisés Kaufman"
+      person_id: "81481"
+    - department: "design"
+      role: "sound designer"
+      name: "Ben Sussman"
+      person_id: "9313"
+    - department: "design"
+      role: "lighting designer"
+      name: "\"iii\" David Lander"
+      person_id: "21955"
+    - department: "design"
+      role: "scenic designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "costume designer"
+      name: "Janice Pytel"
+      person_id: "53001"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Josh Bender Dubiel"
+      person_id: "60286"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Shoko Kambara"
+      person_id: "99984"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Delphi Productions"
+      person_id: "22899"
+    - role: "producer (in association with)"
+      name: "Playwrights Horizons"
+      person_id: "90253"
+  crew:
+    - role: "production stage manager"
+      name: "\"Spook\" Andrea Testani"
+      person_id: "4561"
+    - role: "assistant stage manager"
+      name: "Thea Bradshaw Gillies"
+      person_id: "103964"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2003-11-16"
+  last_week: "2004-10-31"
+  weeks: 50
+  total_gross: 8648562
+  total_attendance: 176011
+  total_performances: 360
+  average_ticket: 49.14
+  average_capacity_pct: 65.0
+  best_week: "2004-10-24"
+  best_week_gross: 294032
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2003-11-16"
+      gross: 93243
+      attendance: 2762
+      capacity_pct: 49.04
+      performances: 0
+    - week: "2003-11-23"
+      gross: 102395
+      attendance: 2892
+      capacity_pct: 51.35
+      performances: 0
+    - week: "2003-11-30"
+      gross: 67851
+      attendance: 1742
+      capacity_pct: 30.93
+      performances: 0
+    - week: "2003-12-07"
+      gross: 94859
+      attendance: 2113
+      capacity_pct: 42.88
+      performances: 5
+    - week: "2003-12-14"
+      gross: 148242
+      attendance: 3052
+      capacity_pct: 54.19
+      performances: 8
+    - week: "2003-12-21"
+      gross: 153362
+      attendance: 3442
+      capacity_pct: 61.12
+      performances: 8
+    - week: "2003-12-28"
+      gross: 204551
+      attendance: 4008
+      capacity_pct: 71.16
+      performances: 8
+    - week: "2004-01-04"
+      gross: 198140
+      attendance: 4178
+      capacity_pct: 74.18
+      performances: 8
+    - week: "2004-01-11"
+      gross: 186047
+      attendance: 4491
+      capacity_pct: 79.74
+      performances: 8
+    - week: "2004-01-18"
+      gross: 196115
+      attendance: 4484
+      capacity_pct: 79.62
+      performances: 8
+    - week: "2004-01-25"
+      gross: 174355
+      attendance: 4053
+      capacity_pct: 71.96
+      performances: 8
+    - week: "2004-02-01"
+      gross: 163576
+      attendance: 3876
+      capacity_pct: 68.82
+      performances: 8
+    - week: "2004-02-08"
+      gross: 159361
+      attendance: 3767
+      capacity_pct: 66.89
+      performances: 8
+    - week: "2004-02-15"
+      gross: 160848
+      attendance: 3698
+      capacity_pct: 75.04
+      performances: 7
+    - week: "2004-02-22"
+      gross: 151256
+      attendance: 3523
+      capacity_pct: 62.55
+      performances: 8
+    - week: "2004-02-29"
+      gross: 95252
+      attendance: 2076
+      capacity_pct: 58.98
+      performances: 5
+    - week: "2004-03-07"
+      gross: 149473
+      attendance: 3126
+      capacity_pct: 55.5
+      performances: 8
+    - week: "2004-03-14"
+      gross: 144977
+      attendance: 3120
+      capacity_pct: 63.31
+      performances: 7
+    - week: "2004-03-21"
+      gross: 152662
+      attendance: 3202
+      capacity_pct: 56.85
+      performances: 8
+    - week: "2004-03-28"
+      gross: 161887
+      attendance: 3513
+      capacity_pct: 62.38
+      performances: 8
+    - week: "2004-04-04"
+      gross: 121676
+      attendance: 2499
+      capacity_pct: 44.37
+      performances: 8
+    - week: "2004-04-11"
+      gross: 170337
+      attendance: 3344
+      capacity_pct: 59.38
+      performances: 8
+    - week: "2004-04-18"
+      gross: 140767
+      attendance: 2726
+      capacity_pct: 55.32
+      performances: 7
+    - week: "2004-04-25"
+      gross: 154591
+      attendance: 3029
+      capacity_pct: 53.78
+      performances: 8
+    - week: "2004-05-02"
+      gross: 150375
+      attendance: 3034
+      capacity_pct: 53.87
+      performances: 8
+    - week: "2004-05-09"
+      gross: 151736
+      attendance: 3191
+      capacity_pct: 56.66
+      performances: 8
+    - week: "2004-05-16"
+      gross: 163472
+      attendance: 3269
+      capacity_pct: 58.04
+      performances: 8
+    - week: "2004-05-23"
+      gross: 184076
+      attendance: 3678
+      capacity_pct: 65.31
+      performances: 8
+    - week: "2004-05-30"
+      gross: 148058
+      attendance: 3007
+      capacity_pct: 53.39
+      performances: 8
+    - week: "2004-06-06"
+      gross: 151099
+      attendance: 2995
+      capacity_pct: 53.18
+      performances: 8
+    - week: "2004-06-13"
+      gross: 228710
+      attendance: 4554
+      capacity_pct: 80.86
+      performances: 8
+    - week: "2004-06-20"
+      gross: 206545
+      attendance: 4172
+      capacity_pct: 84.66
+      performances: 7
+    - week: "2004-06-27"
+      gross: 247588
+      attendance: 4797
+      capacity_pct: 85.17
+      performances: 8
+    - week: "2004-07-04"
+      gross: 189542
+      attendance: 3674
+      capacity_pct: 65.23
+      performances: 8
+    - week: "2004-07-11"
+      gross: 200886
+      attendance: 3749
+      capacity_pct: 76.08
+      performances: 7
+    - week: "2004-07-18"
+      gross: 230620
+      attendance: 4304
+      capacity_pct: 76.42
+      performances: 8
+    - week: "2004-07-25"
+      gross: 238229
+      attendance: 4448
+      capacity_pct: 78.98
+      performances: 8
+    - week: "2004-08-01"
+      gross: 196935
+      attendance: 3549
+      capacity_pct: 63.01
+      performances: 8
+    - week: "2004-08-08"
+      gross: 170882
+      attendance: 3120
+      capacity_pct: 63.31
+      performances: 7
+    - week: "2004-08-15"
+      gross: 186347
+      attendance: 3324
+      capacity_pct: 59.02
+      performances: 8
+    - week: "2004-08-22"
+      gross: 165668
+      attendance: 3080
+      capacity_pct: 55.0
+      performances: 8
+    - week: "2004-08-29"
+      gross: 124937
+      attendance: 2350
+      capacity_pct: 41.73
+      performances: 8
+    - week: "2004-09-12"
+      gross: 182807
+      attendance: 3656
+      capacity_pct: 74.19
+      performances: 7
+    - week: "2004-09-19"
+      gross: 191114
+      attendance: 3601
+      capacity_pct: 63.94
+      performances: 8
+    - week: "2004-09-26"
+      gross: 185652
+      attendance: 3813
+      capacity_pct: 67.7
+      performances: 8
+    - week: "2004-10-03"
+      gross: 220626
+      attendance: 4162
+      capacity_pct: 73.9
+      performances: 8
+    - week: "2004-10-10"
+      gross: 245612
+      attendance: 4607
+      capacity_pct: 81.8
+      performances: 8
+    - week: "2004-10-17"
+      gross: 178000
+      attendance: 3288
+      capacity_pct: 93.41
+      performances: 5
+    - week: "2004-10-24"
+      gross: 294032
+      attendance: 5059
+      capacity_pct: 89.83
+      performances: 8
+    - week: "2004-10-31"
+      gross: 269191
+      attendance: 4814
+      capacity_pct: 85.48
+      performances: 8
+wikipedia:
+  title: "I Am My Own Wife"
+  url: "https://en.wikipedia.org/wiki/I_Am_My_Own_Wife"
+  pageid: 708280
+  match_score: 9
+  summary: "I Am My Own Wife is a play by Doug Wright based on his conversations with the German antiquarian Charlotte von Mahlsdorf. The one-person play premiered Off-Broadway in 2003 at Playwrights Horizons. It opened on Broadway later that year. The play was developed with Moisés Kaufman and his Tectonic Theater Project, and Kaufman also acted as director. Jefferson Mays starred in the Broadway and Off-Broadway productions, playing some forty roles. Wright received the 2004 Pulitzer Prize for Drama for the work.\nWith his play I Am My Own Wife, Wright tied in with the film I Am My Own Woman by avant-garde director Rosa von Praunheim (1992). Film and play are based on von Mahlsdorf's autobiography, first issued in 1992, translated in 1995."
+  plot: null
+  awards_text: "2004: Drama Desk Award for Best New Play\n2004: Drama League Award for Best Play\n2004: Lucille Lortel Awards Outstanding Solo Show\n2004: Pulitzer Prize for Drama\n2004: Tony Award for Best Play (Won)\n2004: Tony Award for Best Lead Actor in a Play (Jefferson Mays) (Won)\n2004: Tony Award for Best Direction of a Play\n2004: Lambda Literary Award for Drama"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # I Am My Own Wife
 
 *Original play · opened 03 December 2003 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+I Am My Own Wife is a play by Doug Wright based on his conversations with the German antiquarian Charlotte von Mahlsdorf. The one-person play premiered Off-Broadway in 2003 at Playwrights Horizons. It opened on Broadway later that year. The play was developed with Moisés Kaufman and his Tectonic Theater Project, and Kaufman also acted as director. Jefferson Mays starred in the Broadway and Off-Broadway productions, playing some forty roles. Wright received the 2004 Pulitzer Prize for Drama for the work.
+With his play I Am My Own Wife, Wright tied in with the film I Am My Own Woman by avant-garde director Rosa von Praunheim (1992). Film and play are based on von Mahlsdorf's autobiography, first issued in 1992, translated in 1995.
 
 ## Run
 
@@ -34,8 +410,14 @@ sources:
 | Previewed from | — |
 | Closed | 2004-10-31 |
 | Performances | 360 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +425,15 @@ sources:
 | --- | --- |
 | Charlotte von Mahlsdorf | Jefferson Mays |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,6 +469,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Thea Bradshaw Gillies |
 | production stage manager | "Spook" Andrea Testani |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -88,17 +482,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 50 |
+| First report | 2003-11-16 |
+| Last report | 2004-10-31 |
+| Total gross | $8,648,562 |
+| Paid attendance | 176,011 |
+| Reported performances | 360 |
+| Average ticket | $49.14 |
+| Average capacity | 65.0% |
+| Best week | 2004-10-24 · $294,032 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [I Am My Own Wife](https://en.wikipedia.org/wiki/I_Am_My_Own_Wife) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

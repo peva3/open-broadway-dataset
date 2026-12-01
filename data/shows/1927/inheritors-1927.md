@@ -1,30 +1,214 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317554"
 title: "Inheritors"
 slug: "inheritors-1927"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1927-03-15"
-closing_date: null
-preview_date: null
-performances: 17
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Civic Repertory Theatre"
-  city: "New York"
-  id: "7091"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-03-15"
+  closing: null
+counts:
+  previews: null
+  performances: 17
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Civic Repertory Theatre"
+      city: "New York"
+      start: "1927-03-15"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Felix"
+      performer: "Alan Birmingham"
+      person_id: "1765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Felix Fejevary, 1st"
+      performer: "Egon Brecher"
+      person_id: "28710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Isabel"
+      performer: "Eva Le Gallienne"
+      person_id: "32623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Smith"
+      performer: "Gordon Pascal"
+      person_id: "41336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry"
+      performer: "Harold Moulton"
+      person_id: "43381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Lewis"
+      performer: "J Edward Bromberg"
+      person_id: "49387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horace"
+      performer: "John Eldridge"
+      person_id: "57379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madeline Fejevary Morton"
+      performer: "Josephine Hutchinson"
+      person_id: "60205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandmother"
+      performer: "Leona Roberts"
+      person_id: "66327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fussie"
+      performer: "Oahlee Hubbard"
+      person_id: "85636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ira Morton"
+      performer: "Robert F Ross"
+      person_id: "94079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doris"
+      performer: "Ruth Wilton"
+      person_id: "97489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Holden"
+      performer: "Sayre Crawley"
+      person_id: "98901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emil Johnson"
+      performer: "Wesley John"
+      person_id: "109750"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Eva Le Gallienne"
+      person_id: "32623"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Inheritors (play)"
+  url: "https://en.wikipedia.org/wiki/Inheritors_%28play%29"
+  pageid: 6513277
+  match_score: 8
+  summary: "Inheritors is a four-act play written by the American dramatist Susan Glaspell, first performed in 1921 (1921).\nThe play concerns the legacy of an idealistic farmer who wills his highly coveted midwest farmland to the establishment of a college (Act I).  Forty years later, when his granddaughter stands up for the rights of Hindu nationals to protest at the college her grandfather founded, she jeopardizes funding for the college itself and sets herself against her own uncle, the president of the institution's trustees (Act II and III). Ultimately, she defies her family's wishes, and as a consequence is bound for prison herself (Act IV).\nThe play was a defense of free speech and an individual's ability to stand for his or her own ideal during a time of aggressive anti-Communist politics in the US.\nInheritors was first performed at Provincetown Playhouse on April 27, 1921. It was revived in New York City by Mirror Repertory in 1983 and Metropolitan Playhouse in 2005 and was also performed at the Orange Tree Theatre in Richmond, London in 1997."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Inheritors
 
 *Revival play · opened 15 March 1927 at the Civic Repertory Theatre, New York*
+
+## Summary
+
+Inheritors is a four-act play written by the American dramatist Susan Glaspell, first performed in 1921 (1921).
+The play concerns the legacy of an idealistic farmer who wills his highly coveted midwest farmland to the establishment of a college (Act I).  Forty years later, when his granddaughter stands up for the rights of Hindu nationals to protest at the college her grandfather founded, she jeopardizes funding for the college itself and sets herself against her own uncle, the president of the institution's trustees (Act II and III). Ultimately, she defies her family's wishes, and as a consequence is bound for prison herself (Act IV).
+The play was a defense of free speech and an individual's ability to stand for his or her own ideal during a time of aggressive anti-Communist politics in the US.
+Inheritors was first performed at Provincetown Playhouse on April 27, 1921. It was revived in New York City by Mirror Repertory in 1983 and Metropolitan Playhouse in 2005 and was also performed at the Orange Tree Theatre in Richmond, London in 1997.
 
 ## Run
 
@@ -34,8 +218,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 17 |
-| Theatre | Civic Repertory Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Civic Repertory Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +246,15 @@ sources:
 | Senator Lewis | J Edward Bromberg |
 | Smith | Gordon Pascal |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -64,11 +262,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Eva Le Gallienne |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -76,19 +286,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Susan Glaspell |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Inheritors (play)](https://en.wikipedia.org/wiki/Inheritors_%28play%29) (CC BY-SA).

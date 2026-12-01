@@ -1,30 +1,284 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323799"
 title: "Plenty"
 slug: "plenty-1983"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1983-01-06"
-closing_date: "1983-03-27"
-preview_date: null
-performances: 92
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1983-01-06"
+  closing: "1983-03-27"
+counts:
+  previews: null
+  performances: 92
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1983-01-06"
+      end: "1983-03-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Codename Lazar"
+      performer: "Ben Masters"
+      person_id: "9254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Andrew Charleson"
+      performer: "Bill Moor"
+      person_id: "11217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "M. Aung"
+      performer: "Conrad Yama"
+      person_id: "19516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mick"
+      performer: "Daniel Gerroll"
+      person_id: "20931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Raymond Brock"
+      performer: "Edward Herrmann"
+      person_id: "27968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorcas Frey"
+      performer: "Elizabeth Norment"
+      person_id: "29697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Park"
+      performer: "Ellen Parker"
+      person_id: "29989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonard Darwin"
+      performer: "George N Martin"
+      person_id: "39171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Aung"
+      performer: "Ginny Yang"
+      person_id: "40637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Begley"
+      performer: "Jeff Allin"
+      person_id: "54136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise"
+      performer: "Johann Carlo"
+      person_id: "56681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Traherne"
+      performer: "Kate Nelligan"
+      person_id: "62097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frenchman #1"
+      performer: "Ken Meseroll"
+      person_id: "63198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Aung"
+      performer: "Kiya Ann Joyce"
+      person_id: "64062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorcas Frey"
+      performer: "Madeleine Potter"
+      person_id: "71271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frenchman #2"
+      performer: "Pierre Epstein"
+      person_id: "90168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Traherne"
+      performer: "Randy Danson"
+      person_id: "91357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frenchman #1"
+      performer: "Robert Curtis Brown"
+      person_id: "93946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frenchman #2"
+      performer: "Tom Klunis"
+      person_id: "105471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "M. Aung"
+      performer: "Victor Wong"
+      person_id: "107266"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Nick Bicât"
+      person_id: "84644"
+    - department: "direction"
+      role: "director"
+      name: "David Hare"
+      person_id: "21818"
+    - department: "direction"
+      role: "nysf technical director"
+      name: "Mervyn Haines Jr."
+      person_id: "78318"
+    - department: "design"
+      role: "hair designer"
+      name: "Andrew Reese"
+      person_id: "4783"
+    - department: "design"
+      role: "lighting designer"
+      name: "Arden Fingerhut"
+      person_id: "6499"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Gunter"
+      person_id: "57606"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Joseph Papp"
+      person_id: "59906"
+  crew:
+    - role: "nysf production manager"
+      name: "Andrew Mihok"
+      person_id: "4766"
+    - role: "production stage manager"
+      name: "Michael Chambers"
+      person_id: "78531"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Plenty (play)"
+  url: "https://en.wikipedia.org/wiki/Plenty_%28play%29"
+  pageid: 8565164
+  match_score: 8
+  summary: "Plenty is a play by David Hare, first performed in 1978, about British post-war disillusion. The inspiration for Plenty came from the fact that 75 per cent of the women engaged in wartime SOE operations divorced in the immediate post-war years; the title is derived from the idea that the post-war era would be a time of \"plenty\", which proved untrue for most of England."
+  plot: null
+  awards_text: "Sources: Playbill; Lortel \n\n1983 Tony Award for Best Play (nominee)\n1983 Tony Award for Best Actor in a Play (Herrmann, nominee)\n1983 Tony Award for Best Actress in a Play (Nelligan, nominee)\n1983 Tony Award for Best Featured Actor in a Play (Martin, nominee)\n1983 New York Drama Critics' Circle Award for Best Foreign Play of the 1982–83 Season (winner)\n1983 Drama League Awards\nDistinguished Performance, Edward Herrmann (winner)\nDistinguished Performance, Kate Nelligan (winner)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Plenty
 
 *Original play · opened 06 January 1983 at the Plymouth Theatre, New York*
+
+## Summary
+
+Plenty is a play by David Hare, first performed in 1978, about British post-war disillusion. The inspiration for Plenty came from the fact that 75 per cent of the women engaged in wartime SOE operations divorced in the immediate post-war years; the title is derived from the idea that the post-war era would be a time of "plenty", which proved untrue for most of England.
 
 ## Run
 
@@ -34,8 +288,14 @@ sources:
 | Previewed from | — |
 | Closed | 1983-03-27 |
 | Performances | 92 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,20 +303,30 @@ sources:
 | --- | --- |
 | Alice Park | Ellen Parker |
 | Codename Lazar | Ben Masters |
-| Dorcas Frey | Elizabeth Norment, Madeleine Potter |
-| Frenchman #1 | Ken Meseroll, Robert Curtis Brown |
-| Frenchman #2 | Pierre Epstein, Tom Klunis |
+| Dorcas Frey | Elizabeth Norment |
+| Dorcas Frey | Madeleine Potter |
+| Frenchman #1 | Ken Meseroll |
+| Frenchman #1 | Robert Curtis Brown |
+| Frenchman #2 | Tom Klunis |
+| Frenchman #2 | Pierre Epstein |
 | John Begley | Jeff Allin |
 | Leonard Darwin | George N Martin |
 | Louise | Johann Carlo |
-| M. Aung | Conrad Yama, Victor Wong |
+| M. Aung | Victor Wong |
+| M. Aung | Conrad Yama |
 | Mick | Daniel Gerroll |
-| Mme. Aung | Ginny Yang, Kiya Ann Joyce |
+| Mme. Aung | Ginny Yang |
+| Mme. Aung | Kiya Ann Joyce |
 | Raymond Brock | Edward Herrmann |
 | Sir Andrew Charleson | Bill Moor |
-| Susan Traherne | Kate Nelligan, Randy Danson |
+| Susan Traherne | Kate Nelligan |
+| Susan Traherne | Randy Danson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -99,6 +369,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | nysf production manager | Andrew Mihok |
 | production stage manager | Michael Chambers |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -109,17 +383,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | sound consultant | William Dreisbach |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Plenty (play)](https://en.wikipedia.org/wiki/Plenty_%28play%29) (CC BY-SA).

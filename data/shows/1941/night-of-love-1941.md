@@ -1,25 +1,211 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2391"
 title: "Night of Love"
 slug: "night-of-love-1941"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1941-01-07"
-closing_date: null
-preview_date: null
-performances: 7
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Hudson Theatre"
-  city: "New York"
-  id: "6076"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1941-01-07"
+  closing: null
+counts:
+  previews: null
+  performances: 7
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hudson Theatre (Broadway)"
+      city: "New York"
+      start: "1941-01-07"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Cleo De Francine"
+      performer: "Dorothy Sargent"
+      person_id: "25375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rubero"
+      performer: "Frank Hornaday"
+      person_id: "35577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Call Boy"
+      performer: "George Spelvin"
+      person_id: "39424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rudig"
+      performer: "Harrison Dowd"
+      person_id: "43675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nella Vago"
+      performer: "Helen Gleason"
+      person_id: "45220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andor"
+      performer: "Jack Blair"
+      person_id: "50089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tilly"
+      performer: "Jann Moore"
+      person_id: "53036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Young Man"
+      performer: "John Lodge"
+      person_id: "57994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marchesa Sangiovani"
+      performer: "Marguerite Namara"
+      person_id: "72995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madi Linden"
+      performer: "Martha Errolle"
+      person_id: "75075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lisel"
+      performer: "Melissa Mason"
+      person_id: "78106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Noel Cravat"
+      person_id: "85089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Albert De Gronac"
+      performer: "Robert Chisholm"
+      person_id: "93877"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "George Lessner"
+      person_id: "39033"
+    - department: "music"
+      role: "musical director"
+      name: "Joseph Littau"
+      person_id: "59774"
+    - department: "music"
+      role: "composer"
+      name: "Robert Stolz"
+      person_id: "94853"
+    - department: "direction"
+      role: "director"
+      name: "Barrie O'Daniels"
+      person_id: "8498"
+    - department: "design"
+      role: "costume designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
+    - department: "design"
+      role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Night of Love
@@ -34,8 +220,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 7 |
-| Theatre | Hudson Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Hudson Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -55,7 +247,11 @@ sources:
 | Tilly | Jann Moore |
 | Waiter | Noel Cravat |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -84,25 +280,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Rowland Leigh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

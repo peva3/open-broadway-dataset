@@ -1,30 +1,376 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324385"
 title: "The Crucible"
 slug: "the-crucible-1991"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1991-12-10"
-closing_date: "1992-01-05"
-preview_date: null
-performances: 31
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1991-12-10"
+  closing: "1992-01-05"
+counts:
+  previews: null
+  performances: 31
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1991-12-10"
+      end: "1992-01-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Hopkins"
+      performer: "Andrew Hubatsek"
+      person_id: "4721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Samuel Parris"
+      performer: "Brian Reddy"
+      person_id: "12936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Hawthorne"
+      performer: "Bruce Katzman"
+      person_id: "13195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tituba"
+      performer: "Carol Woods"
+      person_id: "14844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mercy Lewis"
+      performer: "Danielle Ferland"
+      person_id: "21117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hopkins"
+      performer: "Doug Adair"
+      person_id: "25571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy-Governor Danforth"
+      performer: "Fritz Weaver"
+      person_id: "37218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty Parris"
+      performer: "Genia Michaela"
+      person_id: "38148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty Parris"
+      performer: "Genia Sewell Michaela"
+      person_id: "38149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giles Corey"
+      performer: "George N Martin"
+      person_id: "39171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Warren"
+      performer: "Jane Adams"
+      person_id: "52449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francis Nurse"
+      performer: "John Beal"
+      person_id: "56869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ezekiel Cheever"
+      performer: "John Fiedler"
+      person_id: "57448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah Good"
+      performer: "Lucille Patton"
+      person_id: "69937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abigail Williams"
+      performer: "Madeleine Potter"
+      person_id: "71271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rebecca Nurse"
+      performer: "Martha Scott"
+      person_id: "75159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy-Governor Danforth"
+      performer: "Martin Rudy"
+      person_id: "75348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Proctor"
+      performer: "Martin Sheen"
+      person_id: "75358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth Proctor"
+      performer: "Maryann Plunkett"
+      person_id: "76377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty Parris"
+      performer: "Melissa Joan Hart"
+      person_id: "78104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend John Hale"
+      performer: "Michael O'Hare"
+      person_id: "79023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend John Hale"
+      performer: "Michael York"
+      person_id: "79308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Putnam"
+      performer: "Molly Regan"
+      person_id: "81562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susanna Walcott"
+      performer: "Nell Balaban"
+      person_id: "84194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Willard"
+      performer: "Patrick Tull"
+      person_id: "87265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas Putnam"
+      performer: "Peter McRobbie"
+      person_id: "89334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah Good"
+      performer: "Priscilla Smith"
+      person_id: "90441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Proctor"
+      performer: "Richard Ferrone"
+      person_id: "92714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tituba"
+      performer: "Trazana Beverley"
+      person_id: "106111"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "direction"
+      role: "fight director"
+      name: "B H Barry"
+      person_id: "7920"
+    - department: "direction"
+      role: "technical director"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - department: "direction"
+      role: "director"
+      name: "Yossi Yzraely"
+      person_id: "112319"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "costume designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "hair designer"
+      name: "Robert Fama"
+      person_id: "94086"
+    - department: "design"
+      role: "sound designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "executive producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
+  crew:
+    - role: "stage manager"
+      name: "Donna A Drake"
+      person_id: "24428"
+    - role: "production stage manager"
+      name: "Glen Gardali"
+      person_id: "40919"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1991-12-01"
+  last_week: "1992-01-05"
+  weeks: 4
+  total_gross: 731393
+  total_attendance: 29972
+  total_performances: 24
+  average_ticket: 24.4
+  average_capacity_pct: 92.7
+  best_week: "1992-01-05"
+  best_week_gross: 191644
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1991-12-01"
+      gross: 165316
+      attendance: 7153
+      capacity_pct: 88.53
+      performances: 0
+    - week: "1991-12-22"
+      gross: 183033
+      attendance: 7874
+      capacity_pct: 97.45
+      performances: 8
+    - week: "1991-12-29"
+      gross: 191400
+      attendance: 7230
+      capacity_pct: 89.48
+      performances: 8
+    - week: "1992-01-05"
+      gross: 191644
+      attendance: 7715
+      capacity_pct: 95.48
+      performances: 8
+wikipedia:
+  title: "The Crucible"
+  url: "https://en.wikipedia.org/wiki/The_Crucible"
+  pageid: 199491
+  match_score: 7
+  summary: "The Crucible is a 1953 play by the American playwright Arthur Miller. It is a dramatized and partially fictionalized story of the Salem witch trials that took place in the Province of Massachusetts Bay from 1692 to 1693. Miller wrote the play as an allegory for McCarthyism, when the United States government persecuted people accused of being communists. Miller was later questioned by the House of Representatives' Committee on Un-American Activities in 1956 and convicted of contempt of Congress for refusing to identify others present at meetings he had attended.\nThe play was first performed at the Martin Beck Theatre on Broadway on January 22, 1953, starring E. G. Marshall, Beatrice Straight and Madeleine Sherwood. Miller felt that this production was too stylized and cold, and the reviews for it were largely hostile (although The New York Times noted \"a powerful play [in a] driving performance\"). The production won the 1953 Tony Award for Best Play. A year later, a new production succeeded and the play became a classic. It is regarded as a central work in the canon of American drama."
+  plot: "In Salem, Province of Massachusetts Bay, Puritan colonists lead an isolated theocracy in constant conflict with Native Americans. The story begins with Betty Parris lying motionless in an attic. The previous evening, her father Samuel Parris witnessed her, some other girls, and his slave Tituba dancing in the forest while naked. The village becomes rife with rumors of witchcraft. Parris is concerned that the event will cause him to be removed from his position as the town's preacher. He questions his niece and adopted daughter Abigail Williams. Abigail denies that her and the girls were engaged in witchcraft. Afterwards, Thomas Putnam and his wife Ann arrive. At the Putnams' urging, Parris reluctantly reveals that he has invited John Hale to investigate. Betty attempts to jump out of the window, and Abigail coerces the others to \"stick to their story\" of merely dancing in the woods. They comply out of fear of being labelled witches, despite trying to conjure a curse against Elizabeth Proctor that night. Betty then passes out. \nJohn Proctor, Elizabeth's husband, arrives and sends the other girls out and confronts Abigail, who denies allegations of witchcraft. It is revealed that Abigail once worked as a servant for the Proctors, and that she and John had an affair, for which she was fired. Abigail still harbors feelings for John and believes they are reciprocated, but John denies this. Abigail angrily mocks John for denying his true feelings for her. Meanwhile, Betty bolts upright and begins screaming. Parris runs back into the bedroom and various villagers arrive. Abigail, standing quietly in a corner, witnesses them bickering over witchcraft, Betty's health, and Parris' pay as minister.\nJohn Hale arrives and questions Parris, Abigail and Tituba over the girls' activities in the woods. Abigail claims Tituba forced her to drink blood; Tituba instead states that Abigail begged her to conjure a deadly curse. Parris threatens to whip Tituba to death if she does not confess to witchcraft. Tituba breaks down and falsely claims that the Devil is bewitching her and others in town and accuses Sarah Osborne and Sarah Good of witchcraft. Mrs. Putnam identifies Osborne as her former midwife and asserts that she must have killed her children. Abigail decides to play along with Tituba in order to prevent others from discovering her affair with Proctor. She leaps up, begins contorting wildly, and names Osborne, Good, and Bridget Bishop as having been \"dancing with the devil\". Betty suddenly rises and begins mimicking Abigail's movements and words, and accuses George Jacobs. The three continue with their accusations as Hale orders the arrest of the named people and sends for judges to try them.\n\nJohn and Elizabeth are incredulous that nearly forty people have been arrested for witchcraft. John knows that these allegations are untrue, as Abigail told him such, but is unsure of how to confess without revealing their affair. Elizabeth is disconcerted to learn her husband was alone with Abigail, who she believes still lusts after him. Mary Warren, the Proctors' servant, arrives at the Proctors' home and gives Elizabeth a poppet that she made while serving as a court witness. She reveals that 39 of the accused have been arrested so far, and might be hanged. She also reveals that Goody Osborne will be hanged, but Sarah Good's life is safe, as she confessed that she made a compact with Lucifer to torment Christians. Angered that Mary is neglecting her duties, John threatens to beat her. Mary retorts that she is now an official in the court, and that she must appear there on a daily basis. It is revealed that Elizabeth was to be arrested until Mary spoke in her defense. Mary refuses to identify Elizabeth's accuser, but Elizabeth surmises accurately that it was Abigail. She implores John to tell the court that the witchcraft allegations are false. John is reluctant, fearing that doing so will require him to reveal his affair.\nHale arrives at the …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Crucible
 
 *Revival play · opened 10 December 1991 at the Belasco Theatre, New York*
+
+## Summary
+
+The Crucible is a 1953 play by the American playwright Arthur Miller. It is a dramatized and partially fictionalized story of the Salem witch trials that took place in the Province of Massachusetts Bay from 1692 to 1693. Miller wrote the play as an allegory for McCarthyism, when the United States government persecuted people accused of being communists. Miller was later questioned by the House of Representatives' Committee on Un-American Activities in 1956 and convicted of contempt of Congress for refusing to identify others present at meetings he had attended.
+The play was first performed at the Martin Beck Theatre on Broadway on January 22, 1953, starring E. G. Marshall, Beatrice Straight and Madeleine Sherwood. Miller felt that this production was too stylized and cold, and the reviews for it were largely hostile (although The New York Times noted "a powerful play [in a] driving performance"). The production won the 1953 Tony Award for Best Play. A year later, a new production succeeded and the play became a classic. It is regarded as a central work in the canon of American drama.
 
 ## Run
 
@@ -34,8 +380,14 @@ sources:
 | Previewed from | — |
 | Closed | 1992-01-05 |
 | Performances | 31 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,27 +395,39 @@ sources:
 | --- | --- |
 | Abigail Williams | Madeleine Potter |
 | Ann Putnam | Molly Regan |
-| Betty Parris | Genia Michaela, Genia Sewell Michaela, Melissa Joan Hart |
-| Deputy-Governor Danforth | Fritz Weaver, Martin Rudy |
+| Betty Parris | Genia Michaela |
+| Betty Parris | Genia Sewell Michaela |
+| Betty Parris | Melissa Joan Hart |
+| Deputy-Governor Danforth | Fritz Weaver |
+| Deputy-Governor Danforth | Martin Rudy |
 | Elizabeth Proctor | Maryann Plunkett |
 | Ezekiel Cheever | John Fiedler |
 | Francis Nurse | John Beal |
 | Giles Corey | George N Martin |
-| Hopkins | Andrew Hubatsek, Doug Adair |
-| John Proctor | Martin Sheen, Richard Ferrone |
+| Hopkins | Doug Adair |
+| Hopkins | Andrew Hubatsek |
+| John Proctor | Martin Sheen |
+| John Proctor | Richard Ferrone |
 | John Willard | Patrick Tull |
 | Judge Hawthorne | Bruce Katzman |
 | Mary Warren | Jane Adams |
 | Mercy Lewis | Danielle Ferland |
 | Rebecca Nurse | Martha Scott |
-| Reverend John Hale | Michael O'Hare, Michael York |
+| Reverend John Hale | Michael O'Hare |
+| Reverend John Hale | Michael York |
 | Reverend Samuel Parris | Brian Reddy |
-| Sarah Good | Lucille Patton, Priscilla Smith |
+| Sarah Good | Lucille Patton |
+| Sarah Good | Priscilla Smith |
 | Susanna Walcott | Nell Balaban |
 | Thomas Putnam | Peter McRobbie |
-| Tituba | Carol Woods, Trazana Beverley |
+| Tituba | Trazana Beverley |
+| Tituba | Carol Woods |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -107,6 +471,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Glen Gardali |
 | stage manager | Donna A Drake |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -114,17 +482,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Thomas A Kelly |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 4 |
+| First report | 1991-12-01 |
+| Last report | 1992-01-05 |
+| Total gross | $731,393 |
+| Paid attendance | 29,972 |
+| Reported performances | 24 |
+| Average ticket | $24.40 |
+| Average capacity | 92.7% |
+| Best week | 1992-01-05 · $191,644 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In Salem, Province of Massachusetts Bay, Puritan colonists lead an isolated theocracy in constant conflict with Native Americans. The story begins with Betty Parris lying motionless in an attic. The previous evening, her father Samuel Parris witnessed her, some other girls, and his slave Tituba dancing in the forest while naked. The village becomes rife with rumors of witchcraft. Parris is concerned that the event will cause him to be removed from his position as the town's preacher. He questions his niece and adopted daughter Abigail Williams. Abigail denies that her and the girls were engaged in witchcraft. Afterwards, Thomas Putnam and his wife Ann arrive. At the Putnams' urging, Parris reluctantly reveals that he has invited John Hale to investigate. Betty attempts to jump out of the window, and Abigail coerces the others to "stick to their story" of merely dancing in the woods. They comply out of fear of being labelled witches, despite trying to conjure a curse against Elizabeth Proctor that night. Betty then passes out. 
+John Proctor, Elizabeth's husband, arrives and sends the other girls out and confronts Abigail, who denies allegations of witchcraft. It is revealed that Abigail once worked as a servant for the Proctors, and that she and John had an affair, for which she was fired. Abigail still harbors feelings for John and believes they are reciprocated, but John denies this. Abigail angrily mocks John for denying his true feelings for her. Meanwhile, Betty bolts upright and begins screaming. Parris runs back into the bedroom and various villagers arrive. Abigail, standing quietly in a corner, witnesses them bickering over witchcraft, Betty's health, and Parris' pay as minister.
+John Hale arrives and questions Parris, Abigail and Tituba over the girls' activities in the woods. Abigail claims Tituba forced her to drink blood; Tituba instead states that Abigail begged her to conjure a deadly curse. Parris threatens to whip Tituba to death if she does not confess to witchcraft. Tituba breaks down and falsely claims that the Devil is bewitching her and others in town and accuses Sarah Osborne and Sarah Good of witchcraft. Mrs. Putnam identifies Osborne as her former midwife and asserts that she must have killed her children. Abigail decides to play along with Tituba in order to prevent others from discovering her affair with Proctor. She leaps up, begins contorting wildly, and names Osborne, Good, and Bridget Bishop as having been "dancing with the devil". Betty suddenly rises and begins mimicking Abigail's movements and words, and accuses George Jacobs. The three continue with their accusations as Hale orders the arrest of the named people and sends for judges to try them.
+
+John and Elizabeth are incredulous that nearly forty people have been arrested for witchcraft. John knows that these allegations are untrue, as Abigail told him such, but is unsure of how to confess without revealing their affair. Elizabeth is disconcerted to learn her husband was alone with Abigail, who she believes still lusts after him. Mary Warren, the Proctors' servant, arrives at the Proctors' home and gives Elizabeth a poppet that she made while serving as a court witness. She reveals that 39 of the accused have been arrested so far, and might be hanged. She also reveals that Goody Osborne will be hanged, but Sarah Good's life is safe, as she confessed that she made a compact with Lucifer to torment Christians. Angered that Mary is neglecting her duties, John threatens to beat her. Mary retorts that she is now an official in the court, and that she must appear there on a daily basis. It is revealed that Elizabeth was to be arrested until Mary spoke in her defense. Mary refuses to identify Elizabeth's accuser, but Elizabeth surmises accurately that it was Abigail. She implores John to tell the court that the witchcraft allegations are false. John is reluctant, fearing that doing so will require him to reveal his affair.
+Hale arrives at the …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Crucible](https://en.wikipedia.org/wiki/The_Crucible) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

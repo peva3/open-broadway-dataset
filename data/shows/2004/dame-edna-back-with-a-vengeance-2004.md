@@ -1,25 +1,330 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11460"
 title: "Dame Edna: Back with a Vengeance"
 slug: "dame-edna-back-with-a-vengeance-2004"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2004-11-21"
-closing_date: "2005-05-01"
-preview_date: null
-performances: 163
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2004-11-21"
+  closing: "2005-05-01"
+counts:
+  previews: null
+  performances: 163
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "2004-11-21"
+      end: "2005-05-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dame Edna Everage"
+      performer: "Edna Everage"
+      person_id: "20570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Equally Gorgeous TestEdnarones"
+      performer: "Gerrard Carter"
+      person_id: "40081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dame Edna Everage"
+      performer: "Madge Allsop"
+      person_id: "71398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gorgeous Ednaette"
+      performer: "Michelle Pampena"
+      person_id: "79443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Equally Gorgeous TestEdnarones"
+      performer: "Randy Aaron"
+      person_id: "91346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gorgeous Ednaette"
+      performer: "Teri DiGianfelice"
+      person_id: "103468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Master of the Dame's Musick"
+      performer: "Wayne Barker"
+      person_id: "109587"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Wayne Barker"
+      person_id: "109587"
+    - department: "music"
+      role: "music arranger"
+      name: "Wayne Barker"
+      person_id: "109587"
+    - department: "direction"
+      role: "choreographer"
+      name: "Jason Gilkison"
+      person_id: "53122"
+    - department: "design"
+      role: "production designer"
+      name: "Brian Thomson"
+      person_id: "12963"
+    - department: "design"
+      role: "sound designer"
+      name: "Dan Scheivert"
+      person_id: "20741"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Josh Epstein"
+      person_id: "60299"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Matthew Elie"
+      person_id: "76686"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Nicholas Dare"
+      person_id: "84555"
+    - department: "design"
+      role: "costume designer"
+      name: "Will Goodwin"
+      person_id: "109960"
+  producers:
+    - role: "producer"
+      name: "Creative Battery"
+      person_id: "20024"
+    - role: "producer (by arrangement with)"
+      name: "Harley Medcalf"
+      person_id: "43187"
+  crew:
+    - role: "production stage manager"
+      name: "James W Gibbs"
+      person_id: "52258"
+    - role: "production manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "stage manager"
+      name: "Ruth Saunders"
+      person_id: "97401"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2004-11-07"
+  last_week: "2005-05-01"
+  weeks: 26
+  total_gross: 7021853
+  total_attendance: 110199
+  total_performances: 163
+  average_ticket: 63.72
+  average_capacity_pct: 61.3
+  best_week: "2005-01-02"
+  best_week_gross: 466781
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2004-11-07"
+      gross: 184729
+      attendance: 2757
+      capacity_pct: 68.99
+      performances: 0
+    - week: "2004-11-14"
+      gross: 316075
+      attendance: 5173
+      capacity_pct: 73.97
+      performances: 0
+    - week: "2004-11-21"
+      gross: 283200
+      attendance: 4470
+      capacity_pct: 63.92
+      performances: 1
+    - week: "2004-11-28"
+      gross: 382740
+      attendance: 5417
+      capacity_pct: 77.46
+      performances: 7
+    - week: "2004-12-05"
+      gross: 406822
+      attendance: 6196
+      capacity_pct: 88.6
+      performances: 7
+    - week: "2004-12-12"
+      gross: 383414
+      attendance: 5442
+      capacity_pct: 77.82
+      performances: 7
+    - week: "2004-12-19"
+      gross: 348180
+      attendance: 4729
+      capacity_pct: 67.62
+      performances: 7
+    - week: "2004-12-26"
+      gross: 335329
+      attendance: 4690
+      capacity_pct: 67.07
+      performances: 7
+    - week: "2005-01-02"
+      gross: 466781
+      attendance: 6419
+      capacity_pct: 80.32
+      performances: 8
+    - week: "2005-01-09"
+      gross: 313192
+      attendance: 4777
+      capacity_pct: 68.31
+      performances: 7
+    - week: "2005-01-16"
+      gross: 335307
+      attendance: 5050
+      capacity_pct: 72.22
+      performances: 7
+    - week: "2005-01-23"
+      gross: 250846
+      attendance: 3692
+      capacity_pct: 52.8
+      performances: 7
+    - week: "2005-01-30"
+      gross: 260753
+      attendance: 3997
+      capacity_pct: 57.16
+      performances: 7
+    - week: "2005-02-06"
+      gross: 230182
+      attendance: 3696
+      capacity_pct: 52.85
+      performances: 7
+    - week: "2005-02-13"
+      gross: 262235
+      attendance: 4277
+      capacity_pct: 61.16
+      performances: 7
+    - week: "2005-02-20"
+      gross: 295062
+      attendance: 4715
+      capacity_pct: 67.42
+      performances: 7
+    - week: "2005-02-27"
+      gross: 270348
+      attendance: 4470
+      capacity_pct: 63.92
+      performances: 7
+    - week: "2005-03-06"
+      gross: 214829
+      attendance: 3588
+      capacity_pct: 51.31
+      performances: 7
+    - week: "2005-03-13"
+      gross: 205274
+      attendance: 3425
+      capacity_pct: 48.98
+      performances: 7
+    - week: "2005-03-20"
+      gross: 181046
+      attendance: 3318
+      capacity_pct: 47.45
+      performances: 7
+    - week: "2005-03-27"
+      gross: 178879
+      attendance: 3249
+      capacity_pct: 46.46
+      performances: 7
+    - week: "2005-04-03"
+      gross: 190257
+      attendance: 3474
+      capacity_pct: 49.68
+      performances: 7
+    - week: "2005-04-10"
+      gross: 154330
+      attendance: 2672
+      capacity_pct: 38.21
+      performances: 7
+    - week: "2005-04-17"
+      gross: 166098
+      attendance: 2957
+      capacity_pct: 42.29
+      performances: 7
+    - week: "2005-04-24"
+      gross: 169598
+      attendance: 3111
+      capacity_pct: 44.49
+      performances: 7
+    - week: "2005-05-01"
+      gross: 236347
+      attendance: 4438
+      capacity_pct: 63.46
+      performances: 7
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Dame Edna: Back with a Vengeance
@@ -34,19 +339,32 @@ sources:
 | Previewed from | — |
 | Closed | 2005-05-01 |
 | Performances | 163 |
-| Theatre | Music Box Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Dame Edna Everage | Edna Everage, Madge Allsop |
-| Equally Gorgeous TestEdnarones | Gerrard Carter, Randy Aaron |
-| Gorgeous Ednaette | Michelle Pampena, Teri DiGianfelice |
+| Dame Edna Everage | Edna Everage |
+| Dame Edna Everage | Madge Allsop |
+| Equally Gorgeous TestEdnarones | Gerrard Carter |
+| Equally Gorgeous TestEdnarones | Randy Aaron |
+| Gorgeous Ednaette | Teri DiGianfelice |
+| Gorgeous Ednaette | Michelle Pampena |
 | Master of the Dame's Musick | Wayne Barker |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -92,6 +410,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | James W Gibbs |
 | stage manager | Ruth Saunders |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -102,17 +424,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Greg Gorman |
 | theatre owner / operator | Irving Berlin |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 26 |
+| First report | 2004-11-07 |
+| Last report | 2005-05-01 |
+| Total gross | $7,021,853 |
+| Paid attendance | 110,199 |
+| Reported performances | 163 |
+| Average ticket | $63.72 |
+| Average capacity | 61.3% |
+| Best week | 2005-01-02 · $466,781 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

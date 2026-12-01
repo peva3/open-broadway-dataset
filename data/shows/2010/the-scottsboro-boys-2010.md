@@ -1,30 +1,399 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-329768"
 title: "The Scottsboro Boys"
 slug: "the-scottsboro-boys-2010"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2010-10-31"
-closing_date: "2010-12-12"
-preview_date: "2010-10-07"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2010-10-07"
+  opening: "2010-10-31"
+  closing: "2010-12-12"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "2010-10-31"
+      end: "2010-12-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Victoria Price"
+      performer: "Christian Dante White"
+      person_id: "17813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Clinton Roane"
+      person_id: "19173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard Bones"
+      performer: "Colman Domingo"
+      person_id: "19386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andy Wright"
+      performer: "Derrick Cobey"
+      person_id: "23155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "E Clayton Cornelious"
+      person_id: "26059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy Tambo"
+      performer: "Forrest McClendon"
+      person_id: "34443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "J C Montgomery"
+      person_id: "49305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruby Bates"
+      performer: "James T Lane"
+      person_id: "52200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eugene Williams"
+      performer: "Jeremy Gumbs"
+      person_id: "54729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge"
+      performer: "John Cullum"
+      person_id: "57195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olen Montgomery"
+      performer: "Josh Breckenridge"
+      person_id: "60290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Haywood Patterson"
+      performer: "Joshua Henry"
+      person_id: "60359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy Wright"
+      performer: "Julius Thomas III"
+      person_id: "61364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willie Roberson"
+      performer: "Kendrick Jones"
+      person_id: "63265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Lady"
+      performer: "Robin S Walker"
+      person_id: "95176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Preacher"
+      performer: "Rodney Hicks"
+      person_id: "95312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Lady"
+      performer: "Sharon Washington"
+      person_id: "99557"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "vocal music arranger"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "lyricist"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "music"
+      role: "music arranger"
+      name: "Glen Kelly"
+      person_id: "40925"
+    - department: "music"
+      role: "lyricist (additional)"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "orchestrator"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Eric Santagata"
+      person_id: "31242"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Jeff Whiting"
+      person_id: "54241"
+    - department: "direction"
+      role: "fight director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "director"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "scenic designer"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "James Milkey"
+      person_id: "51919"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Jo Winiarski"
+      person_id: "55792"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "John Demous"
+      person_id: "57259"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Nicky Tobolski"
+      person_id: "84741"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "costume designer"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "hair, wig & make-up designer"
+      name: "Wendy Parson"
+      person_id: "109706"
+  producers:
+    - role: "executive producer"
+      name: "Alecia Parker"
+      person_id: "2406"
+    - role: "associate producer"
+      name: "Brett England"
+      person_id: "12776"
+    - role: "producer"
+      name: "Mark Zimmerman"
+      person_id: "74853"
+    - role: "producer (further development)"
+      name: "Tyrone+Guthrie+Theater"
+      person_id: "106368"
+    - role: "producer (original)"
+      name: "Vineyard Playhouse"
+      person_id: "107501"
+  crew:
+    - role: "stage manager"
+      name: "Alex Lyu Volckhausen"
+      person_id: "2514"
+    - role: "production manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "production stage manager"
+      name: "Joshua Halperin"
+      person_id: "60355"
+    - role: "assistant stage manager"
+      name: "Robin S Walker"
+      person_id: "95176"
+  orchestra:
+    - instrument: "clarinet/bass clarinet/flute/piccolo"
+      performer: "Andrew Sterman"
+      person_id: "4804"
+      chair: null
+    - instrument: "music arranger (additional drum and percussion arrangements)"
+      performer: "Bruce Doctor"
+      person_id: "13156"
+      chair: null
+    - instrument: "upright bass/tuba"
+      performer: "Ernie Collins"
+      person_id: "31639"
+      chair: null
+    - instrument: "banjo/guitar/mandolin/ukulele/harmonica"
+      performer: "Greg Utzig"
+      person_id: "41919"
+      chair: null
+    - instrument: "violin"
+      performer: "Justin Smith"
+      person_id: "61600"
+      chair: null
+    - instrument: "trumpet/cornet/flugel horn"
+      performer: "Wayne duMaine"
+      person_id: "109633"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2010-10-10"
+  last_week: "2010-12-12"
+  weeks: 10
+  total_gross: 2750411
+  total_attendance: 52266
+  total_performances: 49
+  average_ticket: 52.62
+  average_capacity_pct: 74.0
+  best_week: "2010-12-12"
+  best_week_gross: 454251
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2010-10-10"
+      gross: 174965
+      attendance: 3590
+      capacity_pct: 65.18
+      performances: 0
+    - week: "2010-10-17"
+      gross: 232538
+      attendance: 5075
+      capacity_pct: 69.1
+      performances: 0
+    - week: "2010-10-24"
+      gross: 266889
+      attendance: 5209
+      capacity_pct: 72.35
+      performances: 0
+    - week: "2010-10-31"
+      gross: 220818
+      attendance: 5833
+      capacity_pct: 81.01
+      performances: 1
+    - week: "2010-11-07"
+      gross: 256575
+      attendance: 5255
+      capacity_pct: 72.99
+      performances: 8
+    - week: "2010-11-14"
+      gross: 305606
+      attendance: 5520
+      capacity_pct: 76.67
+      performances: 8
+    - week: "2010-11-21"
+      gross: 283054
+      attendance: 4879
+      capacity_pct: 67.76
+      performances: 8
+    - week: "2010-11-28"
+      gross: 273250
+      attendance: 4308
+      capacity_pct: 59.83
+      performances: 8
+    - week: "2010-12-05"
+      gross: 282465
+      attendance: 5601
+      capacity_pct: 77.79
+      performances: 8
+    - week: "2010-12-12"
+      gross: 454251
+      attendance: 6996
+      capacity_pct: 97.17
+      performances: 8
+wikipedia:
+  title: "The Scottsboro Boys (musical)"
+  url: "https://en.wikipedia.org/wiki/The_Scottsboro_Boys_%28musical%29"
+  pageid: 26196551
+  match_score: 13
+  summary: "The Scottsboro Boys is a musical with a book by David Thompson, music by John Kander and lyrics by Fred Ebb. Based on the Scottsboro Boys trial, the musical is one of the last collaborations between Kander and Ebb prior to the latter's death. The musical has the framework of a minstrel show, altered to \"create a musical social critique\" with a company that, except for one, consists \"entirely of African-American performers\".\nThe musical debuted Off-Broadway and then moved to Broadway in 2010 for a run of only two months. It received twelve Tony Award nominations, but failed to win any. The previous record for nominations without a win was eleven, held by Steel Pier and the original production of Chicago, both also by Kander and Ebb. The musical's twelve nominations were second only to The Book of Mormon, which garnered fourteen nominations that year. Nevertheless, The Scottsboro Boys played in US regional theatres in 2012 and moved to London in 2013, where, after a sell-out production at the Young Vic, it moved to the West End in 2014."
+  plot: "As she is waiting for a bus, a lady lifts a corner of a cake box she's holding. As it brings back memories, the scene around her fades away, and the minstrels arrive (\"Minstrel March\"). The Interlocutor, the host of the Minstrel Show, introduces the players in the troupe, including Mr. Bones and Mr. Tambo, then begins the story of the Scottsboro Boys (\"Hey, Hey, Hey, Hey!\").\nIn 1931, Haywood Patterson, one of the nine boys riding in a boxcar on a train to Memphis, is ready to see the world (\"Commencing in Chattanooga\"). As the train is stopped, two white girls jump out, and two policemen recognize them as prostitutes. To get away, they accuse the nearby boys of rape (\"Alabama Ladies\"), and the boys are sent to jail. At their trial, their lawyer is drunk and mounts no defense, and Haywood, speaking for the boys, can only respond that he has done nothing. (\"Nothin'\") They are found guilty and are sentenced to death at Kilby Prison. Eugene, the youngest, has nightmares (\"Electric Chair\"). Awaiting execution, the boys long to return home (\"Go Back Home\").  Just as the executions are about to begin, the verdict is overturned. In  the North, the case has become a cause célèbre, and the Supreme Court has ruled the boys didn't have effective counsel. While the boys aren't free, they do get another trial (\"Shout!\").\nA year later, they are still in prison. Haywood learns to write, and shares his short story (\"Make Friends With the Truth\"). The next trial gets under way in the spring of 1933. Public outrage over the trial has grown, especially in the North. They are given a New York lawyer, Samuel Leibowitz, to represent them to court (\"That's Not The Way We Do Things\").  During the trial, Ruby Bates, one of the girls, surprises the court and admits that the boys are innocent (\"Never Too Late\"). But, upon cross-examination, the Southern District Attorney makes antisemitic claims that Ruby Bates' change of heart was purchased by Leibowitz (\"Financial Advice\").\nWhile the boys sit in a holding cell, waiting for the verdict, they talk about what they will do when the trial is over, believing that they can't be found guilty of crime that never happened. They talk about heading North, but the Interlocutor reminds them that they belong in the South (\"Southern Days\").  The boys are found guilty again and are sent back to prison. Haywood tries to escape in order to see his mother before she dies (\"Commencing in Chattanooga (Reprise)\"), but he's quickly caught.\nAs time passes, Leibowitz continues to appeal the verdict. In every trial, the boys are found guilty. Even the other girl, Victoria Price, begins to buckle (\"Alabama Ladies (Reprise)\"), tired of being dragged to repeated trials, but she never recants her testimony. One of the boys, Ozie Powell, is shot in the head after assaulting a guard and is left brain-damaged. By 1937, four of the youngest boys are released, but the other five remain in prison. Haywood wonders if he will ever get justice, and the Interlocutor advises him to be patient (\"It's gonna take time\"). Finally, Haywood is brought up for parole in front of the governor of Alabama, but will not be given parole unless he pleads guilty (\"Zat So?\") He defiantly refuses (\"You Can't Do Me\").  Haywood dies twenty-two years later in prison. As the show ends, the Interlocutor calls for the finale. The boys appear dressed in full-blown Minstrel attire and blackface, alternating between a high-energy closing number and solemnly relating how their experiences in prison left them unable to lead normal lives, leading to careers of unemployment, addiction, suicide and tragedy. The Interlocutor calls for the cakewalk, but the boys refuse, wiping off their make-up in defiance, and disappear. (\"The Scottsboro Boys\").\nThe scene fades back to the bus stop, just as the bus arrives. The lady, who is, in fact, Rosa Parks, boards the bus. The driver, who is revealed to be the Interlocutor, tells her to move to the back of the bus, but she refuses to …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Scottsboro Boys
 
 *Original musical · opened 31 October 2010 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+The Scottsboro Boys is a musical with a book by David Thompson, music by John Kander and lyrics by Fred Ebb. Based on the Scottsboro Boys trial, the musical is one of the last collaborations between Kander and Ebb prior to the latter's death. The musical has the framework of a minstrel show, altered to "create a musical social critique" with a company that, except for one, consists "entirely of African-American performers".
+The musical debuted Off-Broadway and then moved to Broadway in 2010 for a run of only two months. It received twelve Tony Award nominations, but failed to win any. The previous record for nominations without a win was eleven, held by Steel Pier and the original production of Chicago, both also by Kander and Ebb. The musical's twelve nominations were second only to The Book of Mormon, which garnered fourteen nominations that year. Nevertheless, The Scottsboro Boys played in US regional theatres in 2012 and moved to London in 2013, where, after a sell-out production at the Young Vic, it moved to the West End in 2014.
 
 ## Run
 
@@ -34,8 +403,14 @@ sources:
 | Previewed from | 2010-10-07 |
 | Closed | 2010-12-12 |
 | Performances | unknown |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,15 +423,22 @@ sources:
 | Haywood Patterson | Joshua Henry |
 | Judge | John Cullum |
 | Olen Montgomery | Josh Breckenridge |
-| Performer | Clinton Roane, E Clayton Cornelious, J C Montgomery |
+| Performer | Clinton Roane |
+| Performer | E Clayton Cornelious |
+| Performer | J C Montgomery |
 | Preacher | Rodney Hicks |
 | Roy Wright | Julius Thomas III |
 | Ruby Bates | James T Lane |
-| The Lady | Robin S Walker, Sharon Washington |
+| The Lady | Robin S Walker |
+| The Lady | Sharon Washington |
 | Victoria Price | Christian Dante White |
 | Willie Roberson | Kendrick Jones |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -140,16 +522,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | CSILance+Castellana |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 10 |
+| First report | 2010-10-10 |
+| Last report | 2010-12-12 |
+| Total gross | $2,750,411 |
+| Paid attendance | 52,266 |
+| Reported performances | 49 |
+| Average ticket | $52.62 |
+| Average capacity | 74.0% |
+| Best week | 2010-12-12 · $454,251 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+As she is waiting for a bus, a lady lifts a corner of a cake box she's holding. As it brings back memories, the scene around her fades away, and the minstrels arrive ("Minstrel March"). The Interlocutor, the host of the Minstrel Show, introduces the players in the troupe, including Mr. Bones and Mr. Tambo, then begins the story of the Scottsboro Boys ("Hey, Hey, Hey, Hey!").
+In 1931, Haywood Patterson, one of the nine boys riding in a boxcar on a train to Memphis, is ready to see the world ("Commencing in Chattanooga"). As the train is stopped, two white girls jump out, and two policemen recognize them as prostitutes. To get away, they accuse the nearby boys of rape ("Alabama Ladies"), and the boys are sent to jail. At their trial, their lawyer is drunk and mounts no defense, and Haywood, speaking for the boys, can only respond that he has done nothing. ("Nothin'") They are found guilty and are sentenced to death at Kilby Prison. Eugene, the youngest, has nightmares ("Electric Chair"). Awaiting execution, the boys long to return home ("Go Back Home").  Just as the executions are about to begin, the verdict is overturned. In  the North, the case has become a cause célèbre, and the Supreme Court has ruled the boys didn't have effective counsel. While the boys aren't free, they do get another trial ("Shout!").
+A year later, they are still in prison. Haywood learns to write, and shares his short story ("Make Friends With the Truth"). The next trial gets under way in the spring of 1933. Public outrage over the trial has grown, especially in the North. They are given a New York lawyer, Samuel Leibowitz, to represent them to court ("That's Not The Way We Do Things").  During the trial, Ruby Bates, one of the girls, surprises the court and admits that the boys are innocent ("Never Too Late"). But, upon cross-examination, the Southern District Attorney makes antisemitic claims that Ruby Bates' change of heart was purchased by Leibowitz ("Financial Advice").
+While the boys sit in a holding cell, waiting for the verdict, they talk about what they will do when the trial is over, believing that they can't be found guilty of crime that never happened. They talk about heading North, but the Interlocutor reminds them that they belong in the South ("Southern Days").  The boys are found guilty again and are sent back to prison. Haywood tries to escape in order to see his mother before she dies ("Commencing in Chattanooga (Reprise)"), but he's quickly caught.
+As time passes, Leibowitz continues to appeal the verdict. In every trial, the boys are found guilty. Even the other girl, Victoria Price, begins to buckle ("Alabama Ladies (Reprise)"), tired of being dragged to repeated trials, but she never recants her testimony. One of the boys, Ozie Powell, is shot in the head after assaulting a guard and is left brain-damaged. By 1937, four of the youngest boys are released, but the other five remain in prison. Haywood wonders if he will ever get justice, and the Interlocutor advises him to be patient ("It's gonna take time"). Finally, Haywood is brought up for parole in front of the governor of Alabama, but will not be given parole unless he pleads guilty ("Zat So?") He defiantly refuses ("You Can't Do Me").  Haywood dies twenty-two years later in prison. As the show ends, the Interlocutor calls for the finale. The boys appear dressed in full-blown Minstrel attire and blackface, alternating between a high-energy closing number and solemnly relating how their experiences in prison left them unable to lead normal lives, leading to careers of unemployment, addiction, suicide and tragedy. The Interlocutor calls for the cakewalk, but the boys refuse, wiping off their make-up in defiance, and disappear. ("The Scottsboro Boys").
+The scene fades back to the bus stop, just as the bus arrives. The lady, who is, in fact, Rosa Parks, boards the bus. The driver, who is revealed to be the Interlocutor, tells her to move to the back of the bus, but she refuses to …
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Scottsboro Boys (musical)](https://en.wikipedia.org/wiki/The_Scottsboro_Boys_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,0 +1,151 @@
+# Production record schema (version 2)
+
+One markdown file per production, under `data/shows/<year>/<slug>-<year>.md`. The
+file is YAML front matter (delimited by `---`) followed by a human-readable body.
+Every key below is **always present**. `null` means "not recorded yet" and an
+empty list means "none recorded". The schema is deliberately complete so later
+sources — trade papers, newspapers, theatre archives — can fill fields without a
+migration.
+
+The machine-readable form is `schema/show.schema.json`. Version 2 introduced the
+complete field set, the Broadway / pre-Broadway split and embedded weekly box
+office.
+
+## Top-level keys
+
+| Key | Type | Meaning |
+| --- | --- | --- |
+| `schema_version` | integer | `2` for this layout. |
+| `id` | string | Stable record id. `bway-<seed id>` for seed productions, `pb-<slug>-<first week>` for runs discovered from box office. |
+| `title` | string | Production title as catalogued. |
+| `slug` | string | Filename stem, `slugify(title)-<opening year>`; the year is omitted when unknown. |
+| `aliases` | string[] | Alternative titles recorded by the seed source. |
+| `show_type` | string \| null | Lower-cased form: musical, play, revue, special, other. |
+| `production_type` | string \| null | Lower-cased form: original, revival, return engagement. |
+| `is_revival` | boolean | True only for a new staging of an earlier work. Return engagements of the same production stay false. |
+| `status` | string | `closed`, `open-ended` or `never-opened`. |
+| `dates` | object | `preview_start`, `opening`, `closing` — ISO `YYYY-MM-DD` or null. |
+| `counts` | object | `previews`, `performances`, `intermissions` — integers or null. |
+| `runtime_minutes` | integer \| null | Running time in minutes. |
+| `venues` | object | `broadway`, `pre_broadway`, `tours` — see below. |
+| `people` | object | Cast and creative credits — see below. |
+| `box_office` | object | Lifetime totals plus the full weekly series. |
+| `wikipedia` | object | Matched article metadata, lead summary, plot and awards text. |
+| `awards` | object[] | Structured awards; empty until a source is imported. |
+| `source_material` | object | `work` and `author` the production adapts. |
+| `adaptations` | object[] | Film, television or other adaptations. |
+| `recordings` | object[] | Cast recordings and video releases. |
+| `flags` | string[] | Machine-readable state markers (see below). |
+| `gaps` | string[] | Human-readable list of what is still missing and why. |
+| `sources` | object[] | `{id, fields}` entries naming which source supplied which field group. |
+
+## `venues`
+
+```yaml
+venues:
+  broadway:            # New York houses; usually one, more for transfers
+    - {name, city, start, end, note}
+  pre_broadway:
+    flagged: false     # true when a tryout is known to exist, even if unrecorded
+    engagements: [{name, city, start, end, note}]
+  tours: []            # reserved; touring engagements are not imported yet
+```
+
+Broadway-in-New-York is the core of the dataset. A venue outside New York is
+never placed in `broadway`: the seed's non-New-York records are moved to
+`pre_broadway.engagements` with a note explaining that the Broadway house still
+needs verification, and the record is flagged `non-new-york-venue`. `tours` is
+present but empty; national tours are out of scope for now.
+
+## `people`
+
+```yaml
+people:
+  cast:          [{character, performer, person_id, billing, start, end, note}]
+  understudies:  [{character, performer, person_id, covers, start, end}]
+  swings:        []   # reserved
+  standbys:      []   # reserved
+  creative:      [{department, role, name, person_id}]   # department: music | direction | design
+  producers:     [{role, name, person_id}]
+  crew:          [{role, name, person_id}]
+  orchestra:     [{instrument, performer, person_id, chair}]
+  replacements:  []   # reserved for dated cast changes
+```
+
+`person_id` is the seed identifier. `billing`, `start`, `end`, `covers`,
+`chair` and the replacement/swing/standby arrays exist so later sources can add
+billing order and change dates without changing the schema.
+
+## `box_office`
+
+```yaml
+box_office:
+  source: playbill-weekly            # or corgis-broadway-weekly, or both joined by "+"
+  first_week: 2003-10-12
+  last_week: 2026-11-22
+  weeks: 950
+  total_gross: 1234567890
+  total_attendance: 9876543
+  total_performances: 8000
+  average_ticket: 109.18
+  average_capacity_pct: 97.8
+  best_week: 2013-12-29
+  best_week_gross: 3201333
+  coverage_end: 2026-11-22
+  weekly:
+    - {week, gross, attendance, capacity_pct, performances}
+```
+
+`gross`, `attendance` and `performances` are weekly totals in US dollars and
+people. `capacity_pct` is reported capacity as a percentage (0–100+).
+`coverage_end` is the last week the source covers; when `last_week` is more than
+60 days earlier, the body adds a note that the run may have continued past the
+source's coverage.
+
+## `wikipedia`
+
+```yaml
+wikipedia: {title, url, pageid, match_score, summary, plot, awards_text}
+```
+
+All values are null when no article matched. Matching is conservative: a wrong
+article is worse than none, so `match_score` records the confidence and the
+`no-wikipedia-match` flag marks misses.
+
+## Flags
+
+| Flag | Meaning |
+| --- | --- |
+| `never-opened` | Announced production that never opened; filed under `undated/`. |
+| `missing-opening-date` | No verified opening date. |
+| `theatre-unknown` | No New York house recorded. |
+| `non-new-york-venue` | The only recorded venue is outside New York. |
+| `pre-broadway-engagement` | The seed flags a tryout; venue/dates may be absent. |
+| `no-cast` | No cast credits. |
+| `no-credits` | No credits of any kind. |
+| `no-understudies` | No understudy, standby or swing credits. |
+| `no-box-office` | No weekly grosses matched. |
+| `no-wikipedia-match` | No article matched. |
+| `discovered-from-box-office` | Run found in weekly reports but absent from the seed. |
+| `return-engagement` | Same production returning after a recent closure, not a revival. |
+
+## Identity and file placement
+
+- Seed productions keep their seed id and are filed under the opening year.
+- Discovered runs use the first reported box-office week in their id and are
+  filed under their opening year when Wikipedia confirms one, otherwise under
+  the first reported week's year.
+- Undated never-opened productions are filed under `undated/`.
+- Duplicate slugs within a year get `-<id>` appended.
+
+## Sources and provenance
+
+| Source id | Supplies |
+| --- | --- |
+| `obd-ibdb-2020` | Dates, venues, production type, credits, performance counts. |
+| `playbill-weekly` | Discovery, weekly grosses, attendance, capacity, theatre and performance counts for recent runs. |
+| `corgis-broadway-weekly` | Fallback weekly grosses 1990–2016. |
+| `wikipedia` | Summary, plot, awards text. |
+
+The seed is treated as a starting point, not an authority. See
+`docs/SOURCES.md` for coverage, licences and known defects.

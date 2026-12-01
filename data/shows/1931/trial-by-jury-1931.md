@@ -1,26 +1,351 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2223"
 title: "Trial by Jury"
 slug: "trial-by-jury-1931"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1931-07-27"
-closing_date: "1931-08-08"
-preview_date: null
-performances: 16
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Erlanger Theatre"
-  city: "Philadelphia"
-  id: "5187"
-  verified: false
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1931-07-27"
+  closing: "1931-08-08"
+counts:
+  previews: null
+  performances: 16
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Erlanger Theatre"
+        city: "Philadelphia"
+        start: "1931-07-27"
+        end: "1931-08-08"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Chorus"
+      performer: "Adele Story"
+      person_id: "1048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Allan Ware"
+      person_id: "3726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Bernard Lane"
+      person_id: "9634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Bert Melrose"
+      person_id: "9895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Felix Noonan"
+      person_id: "33630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Frances Baviello"
+      person_id: "34543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Frances Moore"
+      person_id: "34760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Francis Clark"
+      person_id: "34977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Frank Dowling"
+      person_id: "35398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Learned Judge"
+      performer: "Frank Moulan"
+      person_id: "35793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Frank Murray"
+      person_id: "35797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Foreman of the Jury"
+      performer: "Frederick Persson"
+      person_id: "37015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Gertrude Waldon"
+      person_id: "40387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Harriet Gottlieb"
+      person_id: "43535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Harrison Fuller"
+      person_id: "43679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Hobson Young"
+      person_id: "47107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Defendant"
+      performer: "Howard Marsh"
+      person_id: "47480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Isabel Norwood"
+      person_id: "48928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "John Cardini"
+      person_id: "57075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Counsel"
+      performer: "Joseph Macaulay"
+      person_id: "59801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Katherine Calle"
+      person_id: "62219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Lillian Koniver"
+      person_id: "67435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Mabel Thompson"
+      person_id: "71117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Marie Kelley"
+      person_id: "73540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Martin Lilienfield"
+      person_id: "75304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Mary Harper"
+      person_id: "75839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Mary Joe Matthews"
+      person_id: "75928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Marynia Apel"
+      person_id: "76408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Olga Schumacher"
+      person_id: "85797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Patricia Clark"
+      person_id: "86947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Patrick Quinton"
+      person_id: "87249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Rosa Rubenstein"
+      person_id: "95926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Rosalyn Shaw"
+      person_id: "96001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Plaintiff"
+      performer: "Theo Pennington"
+      person_id: "104087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Usher"
+      performer: "William Danforth"
+      person_id: "110467"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Louis Kroll"
+      person_id: "69156"
+    - department: "direction"
+      role: "director"
+      name: "Milton Aborn"
+      person_id: "80047"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Trial by Jury
@@ -35,14 +360,52 @@ sources:
 | Previewed from | — |
 | Closed | 1931-08-08 |
 | Performances | 16 |
-| Theatre | Erlanger Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Erlanger Theatre | Philadelphia | 1931-07-27 | 1931-08-08 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Chorus | Adele Story, Allan Ware, Bernard Lane, Bert Melrose, Felix Noonan, Frances Baviello, Frances Moore, Francis Clark, Frank Dowling, Frank Murray, Gertrude Waldon, Harriet Gottlieb, Harrison Fuller, Hobson Young, Isabel Norwood, John Cardini, Katherine Calle, Lillian Koniver, Mabel Thompson, Marie Kelley, Martin Lilienfield, Mary Harper, Mary Joe Matthews, Marynia Apel, Olga Schumacher, Patricia Clark, Patrick Quinton, Rosa Rubenstein, Rosalyn Shaw |
+| Chorus | Adele Story |
+| Chorus | Felix Noonan |
+| Chorus | Frances Baviello |
+| Chorus | Frances Moore |
+| Chorus | Francis Clark |
+| Chorus | Frank Dowling |
+| Chorus | Frank Murray |
+| Chorus | Allan Ware |
+| Chorus | Gertrude Waldon |
+| Chorus | Harriet Gottlieb |
+| Chorus | Harrison Fuller |
+| Chorus | Hobson Young |
+| Chorus | Isabel Norwood |
+| Chorus | John Cardini |
+| Chorus | Katherine Calle |
+| Chorus | Lillian Koniver |
+| Chorus | Mabel Thompson |
+| Chorus | Marie Kelley |
+| Chorus | Martin Lilienfield |
+| Chorus | Mary Harper |
+| Chorus | Mary Joe Matthews |
+| Chorus | Marynia Apel |
+| Chorus | Olga Schumacher |
+| Chorus | Patricia Clark |
+| Chorus | Patrick Quinton |
+| Chorus | Rosa Rubenstein |
+| Chorus | Rosalyn Shaw |
+| Chorus | Bernard Lane |
+| Chorus | Bert Melrose |
 | Counsel | Joseph Macaulay |
 | Foreman of the Jury | Frederick Persson |
 | Plaintiff | Theo Pennington |
@@ -50,7 +413,11 @@ sources:
 | The Learned Judge | Frank Moulan |
 | Usher | William Danforth |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -64,11 +431,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Milton Aborn |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -78,19 +457,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | librettist | W S Gilbert |
 | settings | John C Baatz |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Listed theatre is in Philadelphia, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

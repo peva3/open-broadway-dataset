@@ -1,31 +1,188 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3985"
 title: "The Chocolate Soldier"
 slug: "the-chocolate-soldier-1931"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1931-09-21"
-closing_date: null
-preview_date: null
-performances: 16
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Erlanger Theatre"
-  city: "Philadelphia"
-  id: "5187"
-  verified: false
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-09-21"
+  closing: null
+counts:
+  previews: null
+  performances: 16
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Erlanger Theatre"
+        city: "Philadelphia"
+        start: "1931-09-21"
+        end: null
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Aurelia Popoff"
+      performer: "Ann Carey"
+      person_id: "5213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Bumerli"
+      performer: "Charles Purcell"
+      person_id: "16861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Massakroff"
+      performer: "Detmar Poppen"
+      person_id: "23193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Col. Kasimer Popoff"
+      performer: "Hal Forde"
+      person_id: "42885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Alexius Spiridoff"
+      performer: "Roy Cropper"
+      person_id: "96504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Premiere Dancer"
+      performer: "Theo Van Tassell"
+      person_id: "104090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mascha"
+      performer: "Vivian Hart"
+      person_id: "108158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nadina Popoff"
+      performer: "Vivienne Segal"
+      person_id: "108251"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Carl Weber"
+      person_id: "14411"
+    - department: "music"
+      role: "musical director"
+      name: "Louis Kroll"
+      person_id: "69156"
+    - department: "music"
+      role: "bookwriter/lyricist"
+      name: "Stanislaus Stange"
+      person_id: "100827"
+    - department: "direction"
+      role: "art director"
+      name: "Charles Baatz"
+      person_id: "15936"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  producers:
+    - role: "producer"
+      name: "Milton Aborn"
+      person_id: "80047"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Chocolate Soldier"
+  url: "https://en.wikipedia.org/wiki/The_Chocolate_Soldier"
+  pageid: 919611
+  match_score: 7
+  summary: "The Chocolate Soldier (German: Der tapfere Soldat [The courageous soldier] or Der Praliné-Soldat) is an operetta composed in 1908 by Oscar Straus based on George Bernard Shaw's 1894 play, Arms and the Man. The German language libretto is by Rudolf Bernauer and Leopold Jacobson. It premiered on 14 November 1908 at the Theater an der Wien.\nEnglish-language versions were successful on Broadway and in London, beginning in 1909. The first film adaptation was in 1915. The 1941 film of the same name enlists much of Straus's music but is otherwise unrelated, using a plot based on Ferenc Molnár's play The Guardsman."
+  plot: "The operetta is set in 1885, near the Dragoman pass. Serbia and Bulgaria are at war, and the wife and daughter of the Bulgarian Colonel Popoff are missing their menfolk – the Colonel himself, and Major Alexius Spiridoff, who is engaged to the daughter, Nadina. Mascha, a young cousin of Nadina who is staying at the Popoff's residence, also hero worships Alexius. Alone in her bedroom, Nadina clutches her sweetheart's photograph and sings of her admiration and love for her \"brave hussar\" and longs for his return.\nAn intruder (Bumerli) climbs in through her bedroom window. He is a very ordinary person, nothing like the ideal hero Nadina has been worshipping. In fact he has escaped the battle taking place nearby by climbing the Popoffs' drainpipe. He is in Serbian uniform, but responds to Nadina's patriotic posturing by revealing that he is actually Swiss, and is serving in the Serbian army as a mercenary. When she threatens to call for help he briefly threatens her with his revolver – but soon puts it down. When she picks it up and threatens him he laughs at her – he uses his ammunition pouch to carry chocolates and has no cartridges to load his weapon.\nIn spite of herself Nadina is amused and charmed by this \"Little Chocolate Soldier\". He recounts an incident in battle when a foolish Bulgarian officer lost control of his horse, thus leading an inadvertent cavalry charge against Serb guns that happened to have been supplied with the wrong ammunition and were thus overrun. Nadina is furious to realise that the officer concerned was her Alexius, and orders Bumerli to leave at once – when he starts to leave she calls him back. Just in time, as a squad of bumbling Bulgarian soldiers, led by Captain Massakroff, arrive in pursuit. Fortunately Bumerli has had time to hide behind the bed curtains, and Nadina assures them that she has not seen the intruder. While the Bulgarian soldiers search the rest of the house, Aurelia, Nadina's mother, and young Mascha come to the bedroom. They are sure something is going on, and when they spot Bumerli's revolver the secret is out.\nBy the time the soldiers have left the house and Nadina opens her bed curtains Bumerli is asleep, and the lonely women are all very taken with him. They awaken him with their chatter, but he is exhausted and only wants to go back to sleep again. They ransack the house for civilian clothes to enable him to escape – each, unknown to the others, slipping a photograph of herself into the pocket of his jacket – a favourite house coat of the Colonel's.\n\nSix months have passed, and the war is over. Outside the Popoff residence the family and servants are welcoming their heroes home. Nadina is delighted to have her Alexius back, but she soon realises that he is far from the hero she imagined, but is boastful and self-centred. When he boasts of the incident of the charge on the guns he is embarrassed to realise that Nadina knows more about the matter than she should. The ladies are embarrassed in their turn when Popoff tells them of a Swiss soldier in the Serbian army that they met after the fighting was over – and who told them a very funny story of escaping from a battle by hiding in a house where he was sheltered by three ladies who all fell in love with him.\nThe plot thickens as Bumerli himself returns to the scene. He has come to return the clothes he used to escape, and manages to slip them to the ladies without suspicion being aroused. The menfolk are a little puzzled to meet him again, but they invite him to stay for the wedding of Nadina and Alexius. Bumerli manages to get Nadina alone, and confesses that it is his love for her that has drawn him back. He cannot bear to see her married to another, and starts to leave. Heartbroken herself, Nadina asks for her photograph – but Bumerli never looked in the pocket of her father's housecoat – it is still there!\nThe Colonel is wearing his favourite coat – there is some slapstick as the ladies try to stop him looking in his pocket …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Chocolate Soldier
 
 *Revival musical · opened 21 September 1931 at the Erlanger Theatre, Philadelphia*
+
+## Summary
+
+The Chocolate Soldier (German: Der tapfere Soldat [The courageous soldier] or Der Praliné-Soldat) is an operetta composed in 1908 by Oscar Straus based on George Bernard Shaw's 1894 play, Arms and the Man. The German language libretto is by Rudolf Bernauer and Leopold Jacobson. It premiered on 14 November 1908 at the Theater an der Wien.
+English-language versions were successful on Broadway and in London, beginning in 1909. The first film adaptation was in 1915. The 1941 film of the same name enlists much of Straus's music but is otherwise unrelated, using a plot based on Ferenc Molnár's play The Guardsman.
 
 ## Run
 
@@ -35,8 +192,18 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 16 |
-| Theatre | Erlanger Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | open-ended |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Erlanger Theatre | Philadelphia | 1931-09-21 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -51,7 +218,11 @@ sources:
 | Nadina Popoff | Vivienne Segal |
 | Premiere Dancer | Theo Van Tassell |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -79,6 +250,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Milton Aborn |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -86,20 +265,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Leopold Jacobson |
 | source material (based on play) | George Bernard Shaw |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The operetta is set in 1885, near the Dragoman pass. Serbia and Bulgaria are at war, and the wife and daughter of the Bulgarian Colonel Popoff are missing their menfolk – the Colonel himself, and Major Alexius Spiridoff, who is engaged to the daughter, Nadina. Mascha, a young cousin of Nadina who is staying at the Popoff's residence, also hero worships Alexius. Alone in her bedroom, Nadina clutches her sweetheart's photograph and sings of her admiration and love for her "brave hussar" and longs for his return.
+An intruder (Bumerli) climbs in through her bedroom window. He is a very ordinary person, nothing like the ideal hero Nadina has been worshipping. In fact he has escaped the battle taking place nearby by climbing the Popoffs' drainpipe. He is in Serbian uniform, but responds to Nadina's patriotic posturing by revealing that he is actually Swiss, and is serving in the Serbian army as a mercenary. When she threatens to call for help he briefly threatens her with his revolver – but soon puts it down. When she picks it up and threatens him he laughs at her – he uses his ammunition pouch to carry chocolates and has no cartridges to load his weapon.
+In spite of herself Nadina is amused and charmed by this "Little Chocolate Soldier". He recounts an incident in battle when a foolish Bulgarian officer lost control of his horse, thus leading an inadvertent cavalry charge against Serb guns that happened to have been supplied with the wrong ammunition and were thus overrun. Nadina is furious to realise that the officer concerned was her Alexius, and orders Bumerli to leave at once – when he starts to leave she calls him back. Just in time, as a squad of bumbling Bulgarian soldiers, led by Captain Massakroff, arrive in pursuit. Fortunately Bumerli has had time to hide behind the bed curtains, and Nadina assures them that she has not seen the intruder. While the Bulgarian soldiers search the rest of the house, Aurelia, Nadina's mother, and young Mascha come to the bedroom. They are sure something is going on, and when they spot Bumerli's revolver the secret is out.
+By the time the soldiers have left the house and Nadina opens her bed curtains Bumerli is asleep, and the lonely women are all very taken with him. They awaken him with their chatter, but he is exhausted and only wants to go back to sleep again. They ransack the house for civilian clothes to enable him to escape – each, unknown to the others, slipping a photograph of herself into the pocket of his jacket – a favourite house coat of the Colonel's.
+
+Six months have passed, and the war is over. Outside the Popoff residence the family and servants are welcoming their heroes home. Nadina is delighted to have her Alexius back, but she soon realises that he is far from the hero she imagined, but is boastful and self-centred. When he boasts of the incident of the charge on the guns he is embarrassed to realise that Nadina knows more about the matter than she should. The ladies are embarrassed in their turn when Popoff tells them of a Swiss soldier in the Serbian army that they met after the fighting was over – and who told them a very funny story of escaping from a battle by hiding in a house where he was sheltered by three ladies who all fell in love with him.
+The plot thickens as Bumerli himself returns to the scene. He has come to return the clothes he used to escape, and manages to slip them to the ladies without suspicion being aroused. The menfolk are a little puzzled to meet him again, but they invite him to stay for the wedding of Nadina and Alexius. Bumerli manages to get Nadina alone, and confesses that it is his love for her that has drawn him back. He cannot bear to see her married to another, and starts to leave. Heartbroken herself, Nadina asks for her photograph – but Bumerli never looked in the pocket of her father's housecoat – it is still there!
+The Colonel is wearing his favourite coat – there is some slapstick as the ladies try to stop him looking in his pocket …
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Listed theatre is in Philadelphia, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Chocolate Soldier](https://en.wikipedia.org/wiki/The_Chocolate_Soldier) (CC BY-SA).

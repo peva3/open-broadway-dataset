@@ -1,25 +1,284 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322776"
 title: "The Wisteria Trees"
 slug: "the-wisteria-trees-1950"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1950-03-29"
-closing_date: "1950-09-16"
-preview_date: null
-performances: 165
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1950-03-29"
+  closing: "1950-09-16"
+counts:
+  previews: null
+  performances: 165
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1950-03-29"
+      end: "1950-09-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Scott"
+      performer: "Alonzo Bosan"
+      person_id: "4012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Bentley Wallace"
+      person_id: "9514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antoinette"
+      performer: "Bethel Leslie"
+      person_id: "10366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Whitfield"
+      performer: "Douglas Watson"
+      person_id: "25763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Williams"
+      person_id: "25909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Elisa Toca"
+      person_id: "29388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Ellen Cobb Hill"
+      person_id: "29910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Emory S Richardson"
+      person_id: "30992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bowman WiTherspoon"
+      performer: "G Albert Smith"
+      person_id: "37259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cassie"
+      performer: "Georgia Burke"
+      person_id: "39694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy Andree Ransdell"
+      performer: "\"i\" Helen Hayes"
+      person_id: "45267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Irene Treadwill"
+      person_id: "48568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yancy Loper"
+      performer: "Kent Smith"
+      person_id: "63525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Kitty Snapper"
+      person_id: "64047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Mary Vallee"
+      person_id: "76313"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solo Singer"
+      performer: "Maude Simmons"
+      person_id: "77020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Arthur Henry"
+      performer: "Maurice Ellis"
+      person_id: "77138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacques"
+      performer: "Ossie Davis"
+      person_id: "86291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Patricia deCoursey"
+      person_id: "87135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Patsy Carol"
+      person_id: "87295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha"
+      performer: "Peggy Conklin"
+      person_id: "88512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Ralph Robertson Jr."
+      person_id: "91166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Reri Grist"
+      person_id: "92277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly May"
+      performer: "Vinie Burrows"
+      person_id: "107505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gavin Leon Andree"
+      performer: "Walter Abel"
+      person_id: "108909"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "costume designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+  producers: []
+  crew:
+    - role: "production stage manager"
+      name: "Alan Anderson"
+      person_id: "1747"
+    - role: "stage manager"
+      name: "Robert Linden"
+      person_id: "94425"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Wisteria Trees
@@ -34,8 +293,14 @@ sources:
 | Previewed from | — |
 | Closed | 1950-09-16 |
 | Performances | 165 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,21 +309,38 @@ sources:
 | Antoinette | Bethel Leslie |
 | Bowman WiTherspoon | G Albert Smith |
 | Cassie | Georgia Burke |
-| Child | Irene Treadwill, Patsy Carol, Ralph Robertson Jr. |
+| Child | Irene Treadwill |
+| Child | Patsy Carol |
+| Child | Ralph Robertson Jr. |
 | Dolly May | Vinie Burrows |
 | Gavin Leon Andree | Walter Abel |
 | Henry Arthur Henry | Maurice Ellis |
 | Jacques | Ossie Davis |
 | Lucy Andree Ransdell | "i" Helen Hayes |
 | Martha | Peggy Conklin |
-| Party Guest | Bentley Wallace, Elisa Toca, Ellen Cobb Hill, Kitty Snapper, Mary Vallee, Patricia deCoursey |
+| Party Guest | Elisa Toca |
+| Party Guest | Ellen Cobb Hill |
+| Party Guest | Kitty Snapper |
+| Party Guest | Mary Vallee |
+| Party Guest | Patricia deCoursey |
+| Party Guest | Bentley Wallace |
 | Peter Whitfield | Douglas Watson |
 | Scott | Alonzo Bosan |
-| Servant | Emory S Richardson, Reri Grist, Williams |
+| Servant | Williams |
+| Servant | Emory S Richardson |
+| Servant | Reri Grist |
 | Solo Singer | Maude Simmons |
 | Yancy Loper | Kent Smith |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -88,6 +370,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Alan Anderson |
 | stage manager | Robert Linden |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,17 +384,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Joshua Logan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,25 +1,167 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3376"
 title: "Barbara Cook: A Concert for the Theatre"
 slug: "barbara-cook-a-concert-for-the-theatre-1987"
+aliases: []
 show_type: "concert"
 production_type: "original"
-opening_date: "1987-04-15"
-closing_date: "1987-04-26"
-preview_date: null
-performances: 13
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Ambassador Theatre"
-  city: "New York"
-  id: "6987"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1987-04-15"
+  closing: "1987-04-26"
+counts:
+  previews: null
+  performances: 13
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "1987-04-15"
+      end: "1987-04-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Barbara Cook"
+      person_id: "8186"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist (original lyrics)"
+      name: "David Zippel"
+      person_id: "22452"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Mack Schlefer"
+      person_id: "71197"
+    - department: "music"
+      role: "composer"
+      name: "Paul Zakrzewski"
+      person_id: "88105"
+    - department: "music"
+      role: "music arranger"
+      name: "Wally Harper"
+      person_id: "108876"
+    - department: "music"
+      role: "composer (original music)"
+      name: "Wally Harper"
+      person_id: "108876"
+    - department: "design"
+      role: "sound designer"
+      name: "Fred Miller"
+      person_id: "36557"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "costume designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Winkler"
+      person_id: "93268"
+  producers:
+    - role: "producer"
+      name: "Jerry Kravat"
+      person_id: "54958"
+    - role: "producer (in association with)"
+      name: "Perry B Granoff"
+      person_id: "88926"
+  crew:
+    - role: "stage manager"
+      name: "Jane E Cooper"
+      person_id: "52546"
+    - role: "production stage manager"
+      name: "Martin Herzer"
+      person_id: "75273"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1987-04-05"
+  last_week: "1987-04-26"
+  weeks: 4
+  total_gross: 187402
+  total_attendance: 8311
+  total_performances: 13
+  average_ticket: 22.55
+  average_capacity_pct: 28.0
+  best_week: "1987-04-26"
+  best_week_gross: 71844
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1987-04-05"
+      gross: 21746
+      attendance: 1138
+      capacity_pct: 20.32
+      performances: 0
+    - week: "1987-04-12"
+      gross: 37760
+      attendance: 1969
+      capacity_pct: 25.11
+      performances: 0
+    - week: "1987-04-19"
+      gross: 56052
+      attendance: 2163
+      capacity_pct: 27.59
+      performances: 6
+    - week: "1987-04-26"
+      gross: 71844
+      attendance: 3041
+      capacity_pct: 38.79
+      performances: 7
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Barbara Cook: A Concert for the Theatre
@@ -34,8 +176,14 @@ sources:
 | Previewed from | — |
 | Closed | 1987-04-26 |
 | Performances | 13 |
-| Theatre | Ambassador Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +191,11 @@ sources:
 | --- | --- |
 | Performer | Barbara Cook |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -54,6 +206,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | composer (original music) | Wally Harper |
 | lyricist (original lyrics) | David Zippel |
 | music arranger | Wally Harper |
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -82,6 +238,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Martin Herzer |
 | stage manager | Jane E Cooper |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -89,17 +249,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | music contractor | John Beal |
 | technical supervisor | Inc. Theatrical Services |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 4 |
+| First report | 1987-04-05 |
+| Last report | 1987-04-26 |
+| Total gross | $187,402 |
+| Paid attendance | 8,311 |
+| Reported performances | 13 |
+| Average ticket | $22.55 |
+| Average capacity | 28.0% |
+| Best week | 1987-04-26 · $71,844 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

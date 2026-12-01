@@ -1,30 +1,550 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11450"
 title: "Doubt"
 slug: "doubt-2005"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2005-03-31"
-closing_date: "2006-07-02"
-preview_date: null
-performances: 525
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Walter Kerr Theatre"
-  city: "New York"
-  id: "5537"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2005-03-31"
+  closing: "2006-07-02"
+counts:
+  previews: null
+  performances: 525
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Walter Kerr Theatre"
+      city: "New York"
+      start: "2005-03-31"
+      end: "2006-07-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Muller"
+      performer: "Adriane Lenox"
+      person_id: "1188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Flynn"
+      performer: "Brian F O'Byrne"
+      person_id: "12850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Muller"
+      performer: "Caroline Stefanie Clay"
+      person_id: "14966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Aloysius"
+      performer: "Cherry Jones"
+      person_id: "17485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Flynn"
+      performer: "Chris McGarry"
+      person_id: "17736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister James"
+      performer: "Heather Goldenhersh"
+      person_id: "44857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister James"
+      performer: "Nadia Bowers"
+      person_id: "83291"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (original music)"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "direction"
+      role: "director"
+      name: "Doug Hughes"
+      person_id: "25587"
+    - department: "direction"
+      role: "assistant director"
+      name: "Mark Schneider"
+      person_id: "74792"
+    - department: "design"
+      role: "costume designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "D M Wood"
+      person_id: "20355"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Walter Trarbach"
+      person_id: "109339"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Yoshinori Tanakura"
+      person_id: "112316"
+  producers:
+    - role: "executive producer"
+      name: "Greg Holland"
+      person_id: "41886"
+    - role: "producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+  crew:
+    - role: "production manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "production stage manager"
+      name: "Charles Means"
+      person_id: "16737"
+    - role: "stage manager"
+      name: "Elizabeth Moloney"
+      person_id: "29683"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2005-03-13"
+  last_week: "2006-07-02"
+  weeks: 69
+  total_gross: 27656473
+  total_attendance: 406085
+  total_performances: 525
+  average_ticket: 68.11
+  average_capacity_pct: 79.9
+  best_week: "2006-01-01"
+  best_week_gross: 603566
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2005-03-13"
+      gross: 241812
+      attendance: 4299
+      capacity_pct: 77.54
+      performances: 0
+    - week: "2005-03-20"
+      gross: 319928
+      attendance: 5607
+      capacity_pct: 75.85
+      performances: 0
+    - week: "2005-03-27"
+      gross: 338667
+      attendance: 5882
+      capacity_pct: 79.57
+      performances: 0
+    - week: "2005-04-03"
+      gross: 319927
+      attendance: 5365
+      capacity_pct: 72.58
+      performances: 5
+    - week: "2005-04-10"
+      gross: 384858
+      attendance: 6066
+      capacity_pct: 82.06
+      performances: 8
+    - week: "2005-04-17"
+      gross: 412299
+      attendance: 6475
+      capacity_pct: 87.59
+      performances: 8
+    - week: "2005-04-24"
+      gross: 412888
+      attendance: 6455
+      capacity_pct: 87.32
+      performances: 8
+    - week: "2005-05-01"
+      gross: 445469
+      attendance: 6868
+      capacity_pct: 92.91
+      performances: 8
+    - week: "2005-05-08"
+      gross: 443364
+      attendance: 6951
+      capacity_pct: 94.03
+      performances: 8
+    - week: "2005-05-15"
+      gross: 447964
+      attendance: 6982
+      capacity_pct: 94.45
+      performances: 8
+    - week: "2005-05-22"
+      gross: 503351
+      attendance: 7122
+      capacity_pct: 96.35
+      performances: 8
+    - week: "2005-05-29"
+      gross: 512001
+      attendance: 6869
+      capacity_pct: 92.92
+      performances: 8
+    - week: "2005-06-05"
+      gross: 510760
+      attendance: 6951
+      capacity_pct: 94.03
+      performances: 8
+    - week: "2005-06-12"
+      gross: 539123
+      attendance: 7253
+      capacity_pct: 98.12
+      performances: 8
+    - week: "2005-06-19"
+      gross: 544176
+      attendance: 7324
+      capacity_pct: 99.08
+      performances: 8
+    - week: "2005-06-26"
+      gross: 541497
+      attendance: 7322
+      capacity_pct: 99.05
+      performances: 8
+    - week: "2005-07-03"
+      gross: 539065
+      attendance: 7338
+      capacity_pct: 99.27
+      performances: 8
+    - week: "2005-07-10"
+      gross: 527799
+      attendance: 7392
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2005-07-17"
+      gross: 550109
+      attendance: 6729
+      capacity_pct: 91.03
+      performances: 8
+    - week: "2005-07-24"
+      gross: 532594
+      attendance: 6583
+      capacity_pct: 89.06
+      performances: 8
+    - week: "2005-07-31"
+      gross: 512621
+      attendance: 6307
+      capacity_pct: 85.32
+      performances: 8
+    - week: "2005-08-07"
+      gross: 508368
+      attendance: 6319
+      capacity_pct: 85.48
+      performances: 8
+    - week: "2005-08-14"
+      gross: 480857
+      attendance: 5920
+      capacity_pct: 80.09
+      performances: 8
+    - week: "2005-08-21"
+      gross: 493306
+      attendance: 6284
+      capacity_pct: 85.01
+      performances: 8
+    - week: "2005-08-28"
+      gross: 501705
+      attendance: 6517
+      capacity_pct: 88.16
+      performances: 8
+    - week: "2005-09-04"
+      gross: 485260
+      attendance: 6449
+      capacity_pct: 87.24
+      performances: 8
+    - week: "2005-09-11"
+      gross: 429701
+      attendance: 5806
+      capacity_pct: 78.54
+      performances: 8
+    - week: "2005-09-18"
+      gross: 514121
+      attendance: 6994
+      capacity_pct: 94.62
+      performances: 8
+    - week: "2005-09-25"
+      gross: 524842
+      attendance: 7134
+      capacity_pct: 96.51
+      performances: 8
+    - week: "2005-10-02"
+      gross: 517702
+      attendance: 6932
+      capacity_pct: 93.78
+      performances: 8
+    - week: "2005-10-09"
+      gross: 523478
+      attendance: 7033
+      capacity_pct: 95.14
+      performances: 8
+    - week: "2005-10-16"
+      gross: 503681
+      attendance: 6968
+      capacity_pct: 94.26
+      performances: 8
+    - week: "2005-10-23"
+      gross: 543607
+      attendance: 7313
+      capacity_pct: 98.93
+      performances: 8
+    - week: "2005-10-30"
+      gross: 528828
+      attendance: 7243
+      capacity_pct: 97.98
+      performances: 8
+    - week: "2005-11-06"
+      gross: 485593
+      attendance: 6707
+      capacity_pct: 90.73
+      performances: 8
+    - week: "2005-11-13"
+      gross: 505503
+      attendance: 6778
+      capacity_pct: 91.69
+      performances: 8
+    - week: "2005-11-20"
+      gross: 466672
+      attendance: 6298
+      capacity_pct: 85.2
+      performances: 8
+    - week: "2005-11-27"
+      gross: 479461
+      attendance: 6253
+      capacity_pct: 84.59
+      performances: 8
+    - week: "2005-12-04"
+      gross: 441855
+      attendance: 6024
+      capacity_pct: 81.49
+      performances: 8
+    - week: "2005-12-11"
+      gross: 462155
+      attendance: 6185
+      capacity_pct: 83.67
+      performances: 8
+    - week: "2005-12-18"
+      gross: 398444
+      attendance: 5513
+      capacity_pct: 74.58
+      performances: 8
+    - week: "2005-12-25"
+      gross: 347962
+      attendance: 4958
+      capacity_pct: 76.65
+      performances: 7
+    - week: "2006-01-01"
+      gross: 603566
+      attendance: 7256
+      capacity_pct: 87.25
+      performances: 9
+    - week: "2006-01-08"
+      gross: 569211
+      attendance: 7414
+      capacity_pct: 100.3
+      performances: 8
+    - week: "2006-01-15"
+      gross: 354362
+      attendance: 5102
+      capacity_pct: 69.02
+      performances: 8
+    - week: "2006-01-22"
+      gross: 321826
+      attendance: 4624
+      capacity_pct: 62.55
+      performances: 8
+    - week: "2006-01-29"
+      gross: 313264
+      attendance: 4736
+      capacity_pct: 64.07
+      performances: 8
+    - week: "2006-02-05"
+      gross: 261635
+      attendance: 4394
+      capacity_pct: 59.44
+      performances: 8
+    - week: "2006-02-12"
+      gross: 256864
+      attendance: 4269
+      capacity_pct: 57.75
+      performances: 8
+    - week: "2006-02-19"
+      gross: 324592
+      attendance: 5199
+      capacity_pct: 70.33
+      performances: 8
+    - week: "2006-02-26"
+      gross: 338999
+      attendance: 5837
+      capacity_pct: 78.96
+      performances: 8
+    - week: "2006-03-05"
+      gross: 280447
+      attendance: 4793
+      capacity_pct: 64.84
+      performances: 8
+    - week: "2006-03-12"
+      gross: 303309
+      attendance: 5710
+      capacity_pct: 77.25
+      performances: 8
+    - week: "2006-03-19"
+      gross: 307881
+      attendance: 5193
+      capacity_pct: 70.25
+      performances: 8
+    - week: "2006-03-26"
+      gross: 323344
+      attendance: 5672
+      capacity_pct: 76.73
+      performances: 8
+    - week: "2006-04-02"
+      gross: 295385
+      attendance: 5282
+      capacity_pct: 71.46
+      performances: 8
+    - week: "2006-04-09"
+      gross: 261256
+      attendance: 4294
+      capacity_pct: 58.0
+      performances: 8
+    - week: "2006-04-16"
+      gross: 283828
+      attendance: 5022
+      capacity_pct: 67.94
+      performances: 8
+    - week: "2006-04-23"
+      gross: 293097
+      attendance: 5402
+      capacity_pct: 73.08
+      performances: 8
+    - week: "2006-04-30"
+      gross: 258044
+      attendance: 4538
+      capacity_pct: 61.39
+      performances: 8
+    - week: "2006-05-07"
+      gross: 213474
+      attendance: 3684
+      capacity_pct: 49.84
+      performances: 8
+    - week: "2006-05-14"
+      gross: 217200
+      attendance: 3867
+      capacity_pct: 52.31
+      performances: 8
+    - week: "2006-05-21"
+      gross: 229010
+      attendance: 4039
+      capacity_pct: 54.64
+      performances: 8
+    - week: "2006-05-28"
+      gross: 224257
+      attendance: 4069
+      capacity_pct: 55.05
+      performances: 8
+    - week: "2006-06-04"
+      gross: 191464
+      attendance: 3616
+      capacity_pct: 48.92
+      performances: 8
+    - week: "2006-06-11"
+      gross: 210352
+      attendance: 4052
+      capacity_pct: 54.82
+      performances: 8
+    - week: "2006-06-18"
+      gross: 193600
+      attendance: 3846
+      capacity_pct: 52.03
+      performances: 8
+    - week: "2006-06-25"
+      gross: 232504
+      attendance: 4745
+      capacity_pct: 64.19
+      performances: 8
+    - week: "2006-07-02"
+      gross: 270329
+      attendance: 5662
+      capacity_pct: 76.6
+      performances: 8
+wikipedia:
+  title: "Doubt: A Parable"
+  url: "https://en.wikipedia.org/wiki/Doubt%3A_A_Parable"
+  pageid: 1191054
+  match_score: 10
+  summary: "Doubt, A Parable is a dramatic stage play written by American playwright John Patrick Shanley. Originally staged off-Broadway at the Manhattan Theatre Club on November 23, 2004, the production transferred to the Walter Kerr Theatre on Broadway in March 2005 and closed on July 2, 2006, after 525 performances and 25 previews. The play won the 2005 Pulitzer Prize for Drama and 2005 Tony Award for Best Play.\nIn 2008, the play was adapted as a feature film titled Doubt."
+  plot: "The play is set in the fictional St. Nicholas Church School, in the Bronx, during the fall of 1964. It opens with a sermon by Father Flynn, a beloved and progressive parish priest, addressing the importance of uncertainty: \"Doubt can be a bond as powerful and sustaining as certainty.\" The school's principal, Sister Aloysius, a rigidly conservative nun who is vowed to her order, the Sisters of Charity, insists upon constant vigilance. During a meeting with a younger nun, Sister James, Aloysius reveals a deep mistrust toward her students, her fellow teachers, and society in general. Naïve and impressionable, James is easily upset by Aloysius's severe manner and harsh criticism.\nAloysius and Flynn are put into direct conflict when she learns from James that the priest had a one-to-one meeting with Donald Muller, St. Nicholas's first African-American student. Mysterious circumstances lead her to believe that sexual misconduct occurred. In a private meeting, purportedly regarding the Christmas pageant, Aloysius, in the presence of  James, openly confronts Flynn with her suspicions. He angrily denies wrongdoing by insisting that he was disciplining Donald for drinking altar wine and claims to have been protecting the boy from harsher punishment. James is relieved by the explanation. Flynn's next sermon is on the evils of gossip.\nAloysius, dissatisfied with Flynn's story, meets with Donald's mother, Mrs. Muller. Despite Aloysius's attempts to shock her, Mrs. Muller says she supports her son's relationship with Flynn. She ignores Aloysius's accusations. Before departing, she hints that Donald may be \"that way\", which may cause her husband to be beating him.\nFlynn eventually threatens to remove Aloysius from her position if she does not back down. Aloysius informs him that she phoned the last parish to which he was assigned and that she discovered a history of past infringements. After declaring his innocence, the priest begins to plead with her, but she blackmails him and demands that he resign immediately, or she will publicly disgrace him with his history. Disgusted, she leaves the office. Flynn calls the bishop to apply for a transfer, and is subsequently promoted to pastor of a nearby parochial school.\nAfter hearing the news, Aloysius reveals to Sister James that the decisive phone call to Flynn's previous parish was a fabrication and that she has no evidence of past wrongdoing. As a result, Aloysius is left with ambiguous doubt, and the audience is left to wonder if the doubt is in either herself or the Church. With no proof of Father Flynn's guilt or innocence, the audience is left with its own doubt."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Doubt
 
 *Original play · opened 31 March 2005 at the Walter Kerr Theatre, New York*
+
+## Summary
+
+Doubt, A Parable is a dramatic stage play written by American playwright John Patrick Shanley. Originally staged off-Broadway at the Manhattan Theatre Club on November 23, 2004, the production transferred to the Walter Kerr Theatre on Broadway in March 2005 and closed on July 2, 2006, after 525 performances and 25 previews. The play won the 2005 Pulitzer Prize for Drama and 2005 Tony Award for Best Play.
+In 2008, the play was adapted as a feature film titled Doubt.
 
 ## Run
 
@@ -34,19 +554,32 @@ sources:
 | Previewed from | — |
 | Closed | 2006-07-02 |
 | Performances | 525 |
-| Theatre | Walter Kerr Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Walter Kerr Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Father Flynn | Brian F O'Byrne, Chris McGarry |
-| Mrs. Muller | Adriane Lenox, Caroline Stefanie Clay |
+| Father Flynn | Brian F O'Byrne |
+| Father Flynn | Chris McGarry |
+| Mrs. Muller | Adriane Lenox |
+| Mrs. Muller | Caroline Stefanie Clay |
 | Sister Aloysius | Cherry Jones |
-| Sister James | Heather Goldenhersh, Nadia Bowers |
+| Sister James | Heather Goldenhersh |
+| Sister James | Nadia Bowers |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -95,6 +628,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Charles Means |
 | stage manager | Elizabeth Moloney |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -105,17 +642,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 69 |
+| First report | 2005-03-13 |
+| Last report | 2006-07-02 |
+| Total gross | $27,656,473 |
+| Paid attendance | 406,085 |
+| Reported performances | 525 |
+| Average ticket | $68.11 |
+| Average capacity | 79.9% |
+| Best week | 2006-01-01 · $603,566 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is set in the fictional St. Nicholas Church School, in the Bronx, during the fall of 1964. It opens with a sermon by Father Flynn, a beloved and progressive parish priest, addressing the importance of uncertainty: "Doubt can be a bond as powerful and sustaining as certainty." The school's principal, Sister Aloysius, a rigidly conservative nun who is vowed to her order, the Sisters of Charity, insists upon constant vigilance. During a meeting with a younger nun, Sister James, Aloysius reveals a deep mistrust toward her students, her fellow teachers, and society in general. Naïve and impressionable, James is easily upset by Aloysius's severe manner and harsh criticism.
+Aloysius and Flynn are put into direct conflict when she learns from James that the priest had a one-to-one meeting with Donald Muller, St. Nicholas's first African-American student. Mysterious circumstances lead her to believe that sexual misconduct occurred. In a private meeting, purportedly regarding the Christmas pageant, Aloysius, in the presence of  James, openly confronts Flynn with her suspicions. He angrily denies wrongdoing by insisting that he was disciplining Donald for drinking altar wine and claims to have been protecting the boy from harsher punishment. James is relieved by the explanation. Flynn's next sermon is on the evils of gossip.
+Aloysius, dissatisfied with Flynn's story, meets with Donald's mother, Mrs. Muller. Despite Aloysius's attempts to shock her, Mrs. Muller says she supports her son's relationship with Flynn. She ignores Aloysius's accusations. Before departing, she hints that Donald may be "that way", which may cause her husband to be beating him.
+Flynn eventually threatens to remove Aloysius from her position if she does not back down. Aloysius informs him that she phoned the last parish to which he was assigned and that she discovered a history of past infringements. After declaring his innocence, the priest begins to plead with her, but she blackmails him and demands that he resign immediately, or she will publicly disgrace him with his history. Disgusted, she leaves the office. Flynn calls the bishop to apply for a transfer, and is subsequently promoted to pastor of a nearby parochial school.
+After hearing the news, Aloysius reveals to Sister James that the decisive phone call to Flynn's previous parish was a fabrication and that she has no evidence of past wrongdoing. As a result, Aloysius is left with ambiguous doubt, and the audience is left to wonder if the doubt is in either herself or the Church. With no proof of Father Flynn's guilt or innocence, the audience is left with its own doubt.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Doubt: A Parable](https://en.wikipedia.org/wiki/Doubt%3A_A_Parable) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

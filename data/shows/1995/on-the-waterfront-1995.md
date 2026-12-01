@@ -1,30 +1,352 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324039"
 title: "On the Waterfront"
 slug: "on-the-waterfront-1995"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1995-05-01"
-closing_date: "1995-05-07"
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1995-05-01"
+  closing: "1995-05-07"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "1995-05-01"
+      end: "1995-05-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Luke"
+      performer: "Afemo Omilami"
+      person_id: "1246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Collins"
+      performer: "Alison Sheehy"
+      person_id: "3607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joey Doyle"
+      performer: "Barry McEvoy"
+      person_id: "8569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pop Doyle"
+      performer: "Brad Sullivan"
+      person_id: "12587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy Conroy"
+      performer: "Charlie Hofheimer"
+      person_id: "17216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender"
+      performer: "David Hyslop"
+      person_id: "21874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Barry"
+      performer: "David Morse"
+      person_id: "22080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy"
+      performer: "David Warshofsky"
+      person_id: "22404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Frankie"
+      performer: "Desmond Devenish"
+      person_id: "23180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Vincent"
+      performer: "George N Martin"
+      person_id: "39171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charley Malloy"
+      performer: "James Gandolfini"
+      person_id: "51546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. P. Morgan"
+      performer: "Jarlath Conroy"
+      person_id: "53078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barney"
+      performer: "Jerry Grayson"
+      person_id: "54934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny Friendly"
+      performer: "Kevin Conway"
+      person_id: "63616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Longshoreman, Townsperson, Mobster"
+      performer: "Kevin Hagan"
+      person_id: "63642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Runty Nolan"
+      performer: "Lance Davis"
+      person_id: "64554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailiff"
+      performer: "Leon Addison Brown"
+      person_id: "66163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Longshoreman, Townsperson, Mobster"
+      performer: "Lynn Eldredge"
+      person_id: "70426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Truck"
+      performer: "Michael Mulheren"
+      person_id: "79006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edie Doyle"
+      performer: "Penelope Ann Miller"
+      person_id: "88746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Longshoreman, Townsperson, Mobster"
+      performer: "Peter Linari"
+      person_id: "89297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Longshoreman, Townsperson, Mobster"
+      performer: "Richard Pruitt"
+      person_id: "93058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Longshoreman, Townsperson, Mobster"
+      performer: "Robertson Carricart"
+      person_id: "95109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Terry Malloy"
+      performer: "Ron Eldard"
+      person_id: "95618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Interrogator"
+      performer: "Skipp Sudduth"
+      person_id: "100392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Glover"
+      performer: "Steve Ryan"
+      person_id: "101584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mac"
+      performer: "Wayne Grace"
+      person_id: "109600"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "David Amram"
+      person_id: "21492"
+    - department: "direction"
+      role: "director"
+      name: "Adrian Hall"
+      person_id: "1160"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "sound designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "hair designer"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "scenic designer"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+  producers:
+    - role: "producer (in association with)"
+      name: "Alan J Schuster"
+      person_id: "1846"
+    - role: "producer"
+      name: "David Young"
+      person_id: "22447"
+    - role: "associate producer"
+      name: "Marcus Ticotin"
+      person_id: "72236"
+  crew:
+    - role: "stage manager"
+      name: "Debora F Porazzi"
+      person_id: "22654"
+    - role: "production stage manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1995-04-23"
+  last_week: "1995-05-07"
+  weeks: 3
+  total_gross: 375890
+  total_attendance: 20691
+  total_performances: 8
+  average_ticket: 18.17
+  average_capacity_pct: 79.7
+  best_week: "1995-04-23"
+  best_week_gross: 132652
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1995-04-23"
+      gross: 132652
+      attendance: 6950
+      capacity_pct: 80.29
+      performances: 0
+    - week: "1995-04-30"
+      gross: 121848
+      attendance: 6846
+      capacity_pct: 79.09
+      performances: 0
+    - week: "1995-05-07"
+      gross: 121390
+      attendance: 6895
+      capacity_pct: 79.66
+      performances: 8
+wikipedia:
+  title: "On the Waterfront"
+  url: "https://en.wikipedia.org/wiki/On_the_Waterfront"
+  pageid: 42361
+  match_score: 4
+  summary: "On the Waterfront is a 1954 American crime drama film, directed by Elia Kazan and written by Budd Schulberg. It stars Marlon Brando, and features Karl Malden, Lee J. Cobb, Rod Steiger, Pat Henning and Eva Marie Saint in her film debut. The musical score was composed by Leonard Bernstein, his only original film score. The black-and-white film was inspired by \"Crime on the Waterfront\" by Malcolm Johnson, a series of articles published in November–December 1948 in the New York Sun which won the 1949 Pulitzer Prize for Local Reporting, but the screenplay by Budd Schulberg is directly based on his own original story. The film focuses on union violence and corruption among longshoremen, while detailing widespread corruption, extortion, and racketeering on the waterfronts of Hoboken, New Jersey.\nOn the Waterfront was a critical and commercial success and is considered one of the greatest films ever made and is said to revolve around the subject matter of alienation at the lowest social level. It received twelve Academy Award nominations and won eight, including Best Picture, Best Actor for Brando, Best Supporting Actress for Saint, and Best Director for Kazan. In 1998, it was ranked by …"
+  plot: "New York prizefighter Terry Malloy's career was cut short when he purposely lost a fight at the request of mob boss Johnny Friendly. Terry now works for Friendly's labor union as a longshoreman while his older, more educated brother Charley is Friendly's right-hand man. Terry is coerced into luring fellow worker Joey Doyle onto a rooftop, where he believes Friendly's henchmen want to talk Joey out of testifying to the Waterfront Crime Commission. When they instead murder Joey by throwing him off the roof, Terry confronts Friendly, but is threatened and bribed into acquiescence.\nJoey's sister Edie and priest Father Barry try to inspire the dockworkers to stand up to Friendly. Terry attends the meeting as a snitch, but when it is violently broken up by Friendly's men, he helps Edie escape and misses Father Barry convincing one worker to testify. After the testimony, the worker is killed in a staged workplace accident.\nTerry's unwillingness to testify is softened by his growing feelings for Edie, and her and Father Barry’s pursuit of justice. He confesses his role in Joey's death to both. Shocked by this, Edie distances herself from him.\nFriendly sends Charley with a job offer to keep Terry quiet. Knowing refusal will get Terry killed, Charley urges him to comply. When Terry expresses regret about throwing his best fight and blames Charley for setting up the fix, Charley hands him a gun and tells him to run. Terry finds Edie and they kiss. After hearing someone in the street, they find Charley murdered.\nDetermined to kill Friendly, Terry is convinced by Father Barry to instead testify in court. Following the hearing, Friendly loses his powerful connections and faces indictment.\nWhen he is excluded from the next hiring call at the harbor, Terry confronts Friendly together with the other workers, saying that he is proud of testifying and no longer betraying himself. After seeing Terry get beaten severely by Friendly’s thugs, the longshoremen refuse to work without him and renounce Friendly, wishing to run the union \"on the up-and-up\". Encouraged by Edie and Father Barry, Terry stumbles to the warehouse. The men follow him inside and the door closes, leaving Friendly outside, ignored by the workers and shippers."
+  awards_text: "In 1989, the film was deemed \"culturally, historically, or aesthetically significant\" by the Library of Congress, and selected for preservation in the United States National Film Registry. In 2006, Writers Guild of America ranked its screenplay 18th in WGA’s list of 101 Greatest Screenplays.\nIn 1995, it made it on the Vatican's list of 45 important films.\nAmerican Film Institute recognition\n\nAFI's 100 Years... 100 Movies – #8\nAFI's 100 Years... 100 Heroes and Villains:\nTerry Malloy – #23 Hero\nAFI's 100 Years... 100 Movie Quotes:\n\"You don't understand! I coulda had class. I coulda been a contender. I coulda been somebody instead of a bum, which is what I am.\" – #3\nAFI's 100 Years of Film Scores – #22\nAFI's 100 Years... 100 Cheers – #36\nAFI's 100 Years... 100 Movies (10th Anniversary Edition) – #19"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # On the Waterfront
 
 *Original play · opened 01 May 1995 at the Brooks Atkinson Theatre, New York*
+
+## Summary
+
+On the Waterfront is a 1954 American crime drama film, directed by Elia Kazan and written by Budd Schulberg. It stars Marlon Brando, and features Karl Malden, Lee J. Cobb, Rod Steiger, Pat Henning and Eva Marie Saint in her film debut. The musical score was composed by Leonard Bernstein, his only original film score. The black-and-white film was inspired by "Crime on the Waterfront" by Malcolm Johnson, a series of articles published in November–December 1948 in the New York Sun which won the 1949 Pulitzer Prize for Local Reporting, but the screenplay by Budd Schulberg is directly based on his own original story. The film focuses on union violence and corruption among longshoremen, while detailing widespread corruption, extortion, and racketeering on the waterfronts of Hoboken, New Jersey.
+On the Waterfront was a critical and commercial success and is considered one of the greatest films ever made and is said to revolve around the subject matter of alienation at the lowest social level. It received twelve Academy Award nominations and won eight, including Best Picture, Best Actor for Brando, Best Supporting Actress for Saint, and Best Director for Kazan. In 1998, it was ranked by …
 
 ## Run
 
@@ -34,8 +356,14 @@ sources:
 | Previewed from | — |
 | Closed | 1995-05-07 |
 | Performances | 8 |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -55,7 +383,11 @@ sources:
 | Joey Doyle | Barry McEvoy |
 | Johnny Friendly | Kevin Conway |
 | Little Frankie | Desmond Devenish |
-| Longshoreman, Townsperson, Mobster | Kevin Hagan, Lynn Eldredge, Peter Linari, Richard Pruitt, Robertson Carricart |
+| Longshoreman, Townsperson, Mobster | Kevin Hagan |
+| Longshoreman, Townsperson, Mobster | Lynn Eldredge |
+| Longshoreman, Townsperson, Mobster | Peter Linari |
+| Longshoreman, Townsperson, Mobster | Richard Pruitt |
+| Longshoreman, Townsperson, Mobster | Robertson Carricart |
 | Luke | Afemo Omilami |
 | Mac | Wayne Grace |
 | Mrs. Collins | Alison Sheehy |
@@ -65,7 +397,11 @@ sources:
 | Tommy | David Warshofsky |
 | Truck | Michael Mulheren |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -111,6 +447,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Franklin Keysar |
 | stage manager | Debora F Porazzi |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -121,17 +461,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Christopher C Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1995-04-23 |
+| Last report | 1995-05-07 |
+| Total gross | $375,890 |
+| Paid attendance | 20,691 |
+| Reported performances | 8 |
+| Average ticket | $18.17 |
+| Average capacity | 79.7% |
+| Best week | 1995-04-23 · $132,652 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+New York prizefighter Terry Malloy's career was cut short when he purposely lost a fight at the request of mob boss Johnny Friendly. Terry now works for Friendly's labor union as a longshoreman while his older, more educated brother Charley is Friendly's right-hand man. Terry is coerced into luring fellow worker Joey Doyle onto a rooftop, where he believes Friendly's henchmen want to talk Joey out of testifying to the Waterfront Crime Commission. When they instead murder Joey by throwing him off the roof, Terry confronts Friendly, but is threatened and bribed into acquiescence.
+Joey's sister Edie and priest Father Barry try to inspire the dockworkers to stand up to Friendly. Terry attends the meeting as a snitch, but when it is violently broken up by Friendly's men, he helps Edie escape and misses Father Barry convincing one worker to testify. After the testimony, the worker is killed in a staged workplace accident.
+Terry's unwillingness to testify is softened by his growing feelings for Edie, and her and Father Barry’s pursuit of justice. He confesses his role in Joey's death to both. Shocked by this, Edie distances herself from him.
+Friendly sends Charley with a job offer to keep Terry quiet. Knowing refusal will get Terry killed, Charley urges him to comply. When Terry expresses regret about throwing his best fight and blames Charley for setting up the fix, Charley hands him a gun and tells him to run. Terry finds Edie and they kiss. After hearing someone in the street, they find Charley murdered.
+Determined to kill Friendly, Terry is convinced by Father Barry to instead testify in court. Following the hearing, Friendly loses his powerful connections and faces indictment.
+When he is excluded from the next hiring call at the harbor, Terry confronts Friendly together with the other workers, saying that he is proud of testifying and no longer betraying himself. After seeing Terry get beaten severely by Friendly’s thugs, the longshoremen refuse to work without him and renounce Friendly, wishing to run the union "on the up-and-up". Encouraged by Edie and Father Barry, Terry stumbles to the warehouse. The men follow him inside and the door closes, leaving Friendly outside, ignored by the workers and shippers.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [On the Waterfront](https://en.wikipedia.org/wiki/On_the_Waterfront) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

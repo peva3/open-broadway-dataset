@@ -1,25 +1,308 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3015"
 title: "Much Ado About Everything"
 slug: "much-ado-about-everything-1999"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1999-12-30"
-closing_date: "2000-07-30"
-preview_date: null
-performances: 186
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1999-12-30"
+  closing: "2000-07-30"
+counts:
+  previews: null
+  performances: 186
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1999-12-30"
+      end: "2000-07-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Jackie Mason"
+      person_id: "50820"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Jackie Mason"
+      person_id: "50820"
+    - department: "design"
+      role: "sound designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "lighting designer"
+      name: "Stan Crocker"
+      person_id: "100783"
+  producers:
+    - role: "associate producer"
+      name: "Howard Weiss"
+      person_id: "47562"
+    - role: "producer (co-producer)"
+      name: "Jon Stoll"
+      person_id: "59067"
+    - role: "producer"
+      name: "Jyll Rosenfeld"
+      person_id: "61634"
+  crew:
+    - role: "stage manager"
+      name: "Don Myers"
+      person_id: "24053"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1999-11-21"
+  last_week: "2000-07-30"
+  weeks: 37
+  total_gross: 5303427
+  total_attendance: 112483
+  total_performances: 186
+  average_ticket: 47.15
+  average_capacity_pct: 86.3
+  best_week: "2000-02-27"
+  best_week_gross: 179110
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1999-11-21"
+      gross: 156518
+      attendance: 3275
+      capacity_pct: 94.43
+      performances: 0
+    - week: "1999-11-28"
+      gross: 156007
+      attendance: 3300
+      capacity_pct: 95.16
+      performances: 0
+    - week: "1999-12-05"
+      gross: 158310
+      attendance: 3367
+      capacity_pct: 97.09
+      performances: 0
+    - week: "1999-12-12"
+      gross: 79968
+      attendance: 1714
+      capacity_pct: 98.85
+      performances: 0
+    - week: "1999-12-19"
+      gross: 165202
+      attendance: 3386
+      capacity_pct: 97.64
+      performances: 0
+    - week: "1999-12-26"
+      gross: 174414
+      attendance: 3379
+      capacity_pct: 97.43
+      performances: 0
+    - week: "2000-01-02"
+      gross: 172011
+      attendance: 3207
+      capacity_pct: 92.47
+      performances: 6
+    - week: "2000-01-09"
+      gross: 167645
+      attendance: 3202
+      capacity_pct: 92.33
+      performances: 6
+    - week: "2000-01-16"
+      gross: 169280
+      attendance: 3457
+      capacity_pct: 99.68
+      performances: 6
+    - week: "2000-01-23"
+      gross: 166912
+      attendance: 3293
+      capacity_pct: 94.95
+      performances: 6
+    - week: "2000-01-30"
+      gross: 161269
+      attendance: 3162
+      capacity_pct: 91.18
+      performances: 6
+    - week: "2000-02-06"
+      gross: 161823
+      attendance: 3148
+      capacity_pct: 90.77
+      performances: 6
+    - week: "2000-02-13"
+      gross: 168507
+      attendance: 3301
+      capacity_pct: 95.18
+      performances: 6
+    - week: "2000-02-20"
+      gross: 171650
+      attendance: 3356
+      capacity_pct: 96.77
+      performances: 6
+    - week: "2000-02-27"
+      gross: 179110
+      attendance: 3503
+      capacity_pct: 101.01
+      performances: 6
+    - week: "2000-03-05"
+      gross: 174119
+      attendance: 3457
+      capacity_pct: 99.68
+      performances: 6
+    - week: "2000-03-12"
+      gross: 167512
+      attendance: 3242
+      capacity_pct: 93.48
+      performances: 6
+    - week: "2000-03-19"
+      gross: 158849
+      attendance: 3114
+      capacity_pct: 89.79
+      performances: 6
+    - week: "2000-03-26"
+      gross: 151011
+      attendance: 2960
+      capacity_pct: 85.35
+      performances: 6
+    - week: "2000-04-02"
+      gross: 148987
+      attendance: 2854
+      capacity_pct: 82.3
+      performances: 6
+    - week: "2000-04-09"
+      gross: 137255
+      attendance: 2629
+      capacity_pct: 75.81
+      performances: 6
+    - week: "2000-04-16"
+      gross: 136888
+      attendance: 2614
+      capacity_pct: 75.37
+      performances: 6
+    - week: "2000-04-23"
+      gross: 148011
+      attendance: 2992
+      capacity_pct: 86.27
+      performances: 6
+    - week: "2000-04-30"
+      gross: 119581
+      attendance: 2381
+      capacity_pct: 68.66
+      performances: 6
+    - week: "2000-05-07"
+      gross: 108246
+      attendance: 2111
+      capacity_pct: 60.87
+      performances: 6
+    - week: "2000-05-14"
+      gross: 113660
+      attendance: 2389
+      capacity_pct: 68.89
+      performances: 6
+    - week: "2000-05-21"
+      gross: 106282
+      attendance: 2123
+      capacity_pct: 61.22
+      performances: 6
+    - week: "2000-05-28"
+      gross: 116403
+      attendance: 2726
+      capacity_pct: 78.6
+      performances: 6
+    - week: "2000-06-04"
+      gross: 86976
+      attendance: 1912
+      capacity_pct: 55.13
+      performances: 6
+    - week: "2000-06-11"
+      gross: 101438
+      attendance: 2364
+      capacity_pct: 68.17
+      performances: 6
+    - week: "2000-06-18"
+      gross: 107155
+      attendance: 2409
+      capacity_pct: 69.46
+      performances: 6
+    - week: "2000-06-25"
+      gross: 124742
+      attendance: 3083
+      capacity_pct: 88.9
+      performances: 6
+    - week: "2000-07-02"
+      gross: 132020
+      attendance: 3603
+      capacity_pct: 103.89
+      performances: 6
+    - week: "2000-07-09"
+      gross: 112646
+      attendance: 3172
+      capacity_pct: 91.46
+      performances: 6
+    - week: "2000-07-16"
+      gross: 141763
+      attendance: 3948
+      capacity_pct: 81.74
+      performances: 6
+    - week: "2000-07-23"
+      gross: 140152
+      attendance: 3882
+      capacity_pct: 80.37
+      performances: 6
+    - week: "2000-07-30"
+      gross: 161105
+      attendance: 4468
+      capacity_pct: 92.51
+      performances: 6
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Much Ado About Everything
@@ -34,8 +317,14 @@ sources:
 | Previewed from | — |
 | Closed | 2000-07-30 |
 | Performances | 186 |
-| Theatre | John Golden Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +332,15 @@ sources:
 | --- | --- |
 | Performer | Jackie Mason |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -75,6 +372,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Don Myers |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -83,17 +384,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 37 |
+| First report | 1999-11-21 |
+| Last report | 2000-07-30 |
+| Total gross | $5,303,427 |
+| Paid attendance | 112,483 |
+| Reported performances | 186 |
+| Average ticket | $47.15 |
+| Average capacity | 86.3% |
+| Best week | 2000-02-27 · $179,110 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

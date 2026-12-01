@@ -1,30 +1,231 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317928"
 title: "East of Broadway"
 slug: "east-of-broadway-1932"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1932-01-26"
-closing_date: null
-preview_date: null
-performances: 39
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belmont Theatre"
-  city: "New York"
-  id: "5624"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1932-01-26"
+  closing: null
+counts:
+  previews: null
+  performances: 39
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belmont Theatre"
+      city: "New York"
+      start: "1932-01-26"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Leibkeh Markowitz"
+      performer: "Abe Sincoff"
+      person_id: "571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Supovich"
+      performer: "Al Raymond"
+      person_id: "1661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benny Soloman"
+      performer: "Alfred Corn"
+      person_id: "2897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vera"
+      performer: "Ann Caruth"
+      person_id: "5214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ida Soloman"
+      performer: "Betty Worth"
+      person_id: "10870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Man"
+      performer: "Edward Murray"
+      person_id: "28162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria Simpson"
+      performer: "Hattie Koehler"
+      person_id: "44643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Man"
+      performer: "JK Brown"
+      person_id: "49941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike Mulligan"
+      performer: "Jack Williams"
+      person_id: "50756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herschel Soloman"
+      performer: "James R Waters"
+      person_id: "52057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lester King"
+      performer: "Joseph Striker"
+      person_id: "60046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Soloman"
+      performer: "Maude Elliott"
+      person_id: "76959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willie Posner"
+      performer: "Paul Stewart"
+      person_id: "88028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lora McDonald"
+      performer: "Paula Bauersmith"
+      person_id: "88116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McWhite"
+      performer: "Teddy Hart"
+      person_id: "103339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Viola Dean"
+      performer: "Vesper Nelson"
+      person_id: "107055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abie Soloman"
+      performer: "William McFadden"
+      person_id: "111148"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Lew Levenson"
+      person_id: "66956"
+  producers:
+    - role: "producer"
+      name: "Charles Rowe"
+      person_id: "16919"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "East of Broadway"
+  url: "https://en.wikipedia.org/wiki/East_of_Broadway"
+  pageid: 60812958
+  match_score: 5
+  summary: "East of Broadway is a 1924 American silent comedy film directed by William K. Howard and starring Owen Moore, Marguerite De La Motte, and Mary Carr."
+  plot: "As described in a review in a film magazine, Peter Mullaney, a typical boy of the poor section of New York’s East Side, longs to become a policeman. He goes to the training school but is turned down because he is not up to the standard of height, until he demonstrates his prowess by knocking down a big bully. The Commissioner who has high ideas of the necessary mental equipment to improve the force, gives him a chance if he rates high in the written examination. The question that stumps him is “Where is the Tropic of Capricorn.” He answers, in the Bronx. Turned, down, he begs permission to wear the uniform one night, in order not to disappoint his sweetheart Judy. His chance comes when burglars invade a house and shoot his friend Officer Gaffney. Peter knocks both out but lands in a hospital himself. When he recovers, the Commissioner pins a policeman’s shield on him and he declares his love for Judy."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # East of Broadway
 
 *Original play · opened 26 January 1932 at the Belmont Theatre, New York*
+
+## Summary
+
+East of Broadway is a 1924 American silent comedy film directed by William K. Howard and starring Owen Moore, Marguerite De La Motte, and Mary Carr.
 
 ## Run
 
@@ -34,8 +235,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 39 |
-| Theatre | Belmont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belmont Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,13 +259,22 @@ sources:
 | McWhite | Teddy Hart |
 | Mike Mulligan | Jack Williams |
 | Mrs. Soloman | Maude Elliott |
-| Old Man | Edward Murray, JK Brown |
+| Old Man | Edward Murray |
+| Old Man | JK Brown |
 | Supovich | Al Raymond |
 | Vera | Ann Caruth |
 | Viola Dean | Vesper Nelson |
 | Willie Posner | Paul Stewart |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -66,11 +282,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Lew Levenson |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Charles Rowe |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -78,19 +306,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Charles Wagenheim |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+As described in a review in a film magazine, Peter Mullaney, a typical boy of the poor section of New York’s East Side, longs to become a policeman. He goes to the training school but is turned down because he is not up to the standard of height, until he demonstrates his prowess by knocking down a big bully. The Commissioner who has high ideas of the necessary mental equipment to improve the force, gives him a chance if he rates high in the written examination. The question that stumps him is “Where is the Tropic of Capricorn.” He answers, in the Bronx. Turned, down, he begs permission to wear the uniform one night, in order not to disappoint his sweetheart Judy. His chance comes when burglars invade a house and shoot his friend Officer Gaffney. Peter knocks both out but lands in a hospital himself. When he recovers, the Commissioner pins a policeman’s shield on him and he declares his love for Judy.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [East of Broadway](https://en.wikipedia.org/wiki/East_of_Broadway) (CC BY-SA).

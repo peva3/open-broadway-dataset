@@ -1,30 +1,283 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324409"
 title: "The Flowering Peach"
 slug: "the-flowering-peach-1994"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1994-03-20"
-closing_date: "1994-04-24"
-preview_date: null
-performances: 41
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1994-03-20"
+  closing: "1994-04-24"
+counts:
+  previews: null
+  performances: 41
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1994-03-20"
+      end: "1994-04-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Esther"
+      performer: "Anne Jackson"
+      person_id: "5840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Japheth"
+      performer: "Danny Burstein"
+      person_id: "21151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Japheth"
+      performer: "David Aaron Baker"
+      person_id: "21471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ham"
+      performer: "David Green"
+      person_id: "21792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leah"
+      performer: "Elaine Kussack"
+      person_id: "28895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noah"
+      performer: "Eli Wallach"
+      person_id: "29303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rachel"
+      performer: "Grace Sadye Phillips"
+      person_id: "41687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rachel"
+      performer: "Joanna Going"
+      person_id: "56084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shem"
+      performer: "Josh Mostel"
+      person_id: "60318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goldie"
+      performer: "Kaili Vernoff"
+      person_id: "61695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leah"
+      performer: "Lorraine Serabian"
+      person_id: "68760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noah"
+      performer: "Marvin Einhorn"
+      person_id: "75461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goldie"
+      performer: "Molly Scott"
+      person_id: "81567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ham"
+      performer: "Steve Hofvendahl"
+      person_id: "101527"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Keith Levenson"
+      person_id: "62997"
+    - department: "direction"
+      role: "managing director"
+      name: "Fred Walker"
+      person_id: "36696"
+    - department: "direction"
+      role: "director"
+      name: "Martin Charnin"
+      person_id: "75230"
+    - department: "design"
+      role: "sound designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Bobby H Grayson"
+      person_id: "12285"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ray Recht"
+      person_id: "91603"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "costume designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "executive producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
+  crew:
+    - role: "production manager"
+      name: "Rhys Williams"
+      person_id: "92400"
+    - role: "production stage manager"
+      name: "Suzanne Prueter"
+      person_id: "102372"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1994-03-13"
+  last_week: "1994-04-24"
+  weeks: 7
+  total_gross: 354805
+  total_attendance: 16725
+  total_performances: 41
+  average_ticket: 21.21
+  average_capacity_pct: 35.0
+  best_week: "1994-04-10"
+  best_week_gross: 64841
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1994-03-13"
+      gross: 46020
+      attendance: 2312
+      capacity_pct: 37.96
+      performances: 0
+    - week: "1994-03-20"
+      gross: 52310
+      attendance: 2557
+      capacity_pct: 36.74
+      performances: 1
+    - week: "1994-03-27"
+      gross: 47927
+      attendance: 2298
+      capacity_pct: 33.02
+      performances: 8
+    - week: "1994-04-03"
+      gross: 49759
+      attendance: 2183
+      capacity_pct: 31.36
+      performances: 8
+    - week: "1994-04-10"
+      gross: 64841
+      attendance: 3174
+      capacity_pct: 45.6
+      performances: 8
+    - week: "1994-04-17"
+      gross: 47996
+      attendance: 2128
+      capacity_pct: 30.57
+      performances: 8
+    - week: "1994-04-24"
+      gross: 45952
+      attendance: 2073
+      capacity_pct: 29.78
+      performances: 8
+wikipedia:
+  title: "The Flowering Peach"
+  url: "https://en.wikipedia.org/wiki/The_Flowering_Peach"
+  pageid: 38903532
+  match_score: 9
+  summary: "The Flowering Peach is a 1954 dramatic play by American playwright Clifford Odets with music by Alan Hovhaness. The plot is a modern take on the Bible stories of Noah and Noah's Ark.\nIt was the last original play by Odets produced in his lifetime. The play was revived in 1994. While rarely produced in stock and regional theatres, a musical version titled Two by Two was produced on Broadway in 1970 by Richard Rodgers, Martin Charnin and Peter Stone. It starred Danny Kaye and ran for a year on Broadway."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Flowering Peach
 
 *Revival play · opened 20 March 1994 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+The Flowering Peach is a 1954 dramatic play by American playwright Clifford Odets with music by Alan Hovhaness. The plot is a modern take on the Bible stories of Noah and Noah's Ark.
+It was the last original play by Odets produced in his lifetime. The play was revived in 1994. While rarely produced in stock and regional theatres, a musical version titled Two by Two was produced on Broadway in 1970 by Richard Rodgers, Martin Charnin and Peter Stone. It starred Danny Kaye and ran for a year on Broadway.
 
 ## Run
 
@@ -34,23 +287,39 @@ sources:
 | Previewed from | — |
 | Closed | 1994-04-24 |
 | Performances | 41 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Esther | Anne Jackson |
-| Goldie | Kaili Vernoff, Molly Scott |
-| Ham | David Green, Steve Hofvendahl |
-| Japheth | Danny Burstein, David Aaron Baker |
-| Leah | Elaine Kussack, Lorraine Serabian |
-| Noah | Eli Wallach, Marvin Einhorn |
-| Rachel | Grace Sadye Phillips, Joanna Going |
+| Goldie | Kaili Vernoff |
+| Goldie | Molly Scott |
+| Ham | Steve Hofvendahl |
+| Ham | David Green |
+| Japheth | Danny Burstein |
+| Japheth | David Aaron Baker |
+| Leah | Elaine Kussack |
+| Leah | Lorraine Serabian |
+| Noah | Eli Wallach |
+| Noah | Marvin Einhorn |
+| Rachel | Grace Sadye Phillips |
+| Rachel | Joanna Going |
 | Shem | Josh Mostel |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -93,6 +362,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production manager | Rhys Williams |
 | production stage manager | Suzanne Prueter |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -100,17 +373,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Clifford Odets |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 1994-03-13 |
+| Last report | 1994-04-24 |
+| Total gross | $354,805 |
+| Paid attendance | 16,725 |
+| Reported performances | 41 |
+| Average ticket | $21.21 |
+| Average capacity | 35.0% |
+| Best week | 1994-04-10 · $64,841 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Flowering Peach](https://en.wikipedia.org/wiki/The_Flowering_Peach) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

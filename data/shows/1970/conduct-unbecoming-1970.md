@@ -1,30 +1,312 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323230"
 title: "Conduct Unbecoming"
 slug: "conduct-unbecoming-1970"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1970-10-12"
-closing_date: "1971-02-14"
-preview_date: null
-performances: 144
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1970-10-12"
+  closing: "1971-02-14"
+counts:
+  previews: null
+  performances: 144
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1970-10-12"
+      end: "1971-02-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Waiter"
+      performer: "Dan Hamilton"
+      person_id: "20656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. Rupert Harper"
+      performer: "Donald Pickering"
+      person_id: "24350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Lt. Frank Hutton"
+      performer: "Edwin Owens"
+      person_id: "28559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Marjorie Hasseltine"
+      performer: "Elizabeth Shepherd"
+      person_id: "29752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt.-Col. Dr. Maurice Pratt"
+      performer: "Howard Fischer"
+      person_id: "47406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "James Leggi"
+      person_id: "51800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "James Tripp"
+      person_id: "52230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady at the Ball"
+      performer: "Jean Hogan"
+      person_id: "53595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Lt. Edward Millington"
+      performer: "Jeremy Clyde"
+      person_id: "54718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Bandanai"
+      performer: "Madhur Jaffrey"
+      person_id: "71471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Strang"
+      performer: "Michael Barrington"
+      person_id: "78449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Lionel Roach"
+      performer: "Michael Bradshaw"
+      person_id: "78486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Lt. John Truly"
+      performer: "Nicholas Hammond"
+      person_id: "84573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Lt. Edward Winters"
+      performer: "Noel Craig"
+      person_id: "85088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lal"
+      performer: "Pandora Bronson Lupino"
+      person_id: "86707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Alastair Wimbourne, V. C."
+      performer: "Paul Harding"
+      person_id: "87670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Lt. Arthur Drake"
+      performer: "Paul Jones"
+      person_id: "87729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Lt. Edward Millington"
+      performer: "Rex Thompson"
+      person_id: "92336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Frank Hart"
+      performer: "Richard Clarke"
+      person_id: "92600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Richard Fothergill"
+      performer: "Richard Lupino"
+      person_id: "92933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt.-Col. Dr. Maurice Pratt"
+      performer: "Robert Hewitt"
+      person_id: "94243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Lt. Simon Boulton"
+      performer: "Robert Murch"
+      person_id: "94577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pradah Singh"
+      performer: "Ronald Drake"
+      person_id: "95746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Mem Strang"
+      performer: "Sylvia O'Brien"
+      person_id: "102701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mess Head Waiter"
+      performer: "Thomas Cover"
+      person_id: "104410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady at the Ball"
+      performer: "Vanya Franck"
+      person_id: "106729"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "technical director"
+      name: "Ian B Albery"
+      person_id: "47893"
+    - department: "direction"
+      role: "director"
+      name: "Val May"
+      person_id: "106532"
+    - department: "design"
+      role: "production designer"
+      name: "Finlay James"
+      person_id: "33768"
+  producers:
+    - role: "associate producer"
+      name: "Nobuko Morris"
+      person_id: "85073"
+    - role: "producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+  crew:
+    - role: "production stage manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "stage manager"
+      name: "Howard Fischer"
+      person_id: "47406"
+    - role: "assistant stage manager"
+      name: "James Leggi"
+      person_id: "51800"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Conduct Unbecoming (play)"
+  url: "https://en.wikipedia.org/wiki/Conduct_Unbecoming_%28play%29"
+  pageid: 17475318
+  match_score: 8
+  summary: "Conduct Unbecoming is a play by Barry England. The plot concerns a scandal in a British regiment stationed in India in the 1880s."
+  plot: "The widow of a heroic officer is assaulted by an unrevealed comrade in arms and an investigation takes place to determine his identity. A kangaroo court is convened, as the regiment doesn't wish to have itself dishonored in public. A second lieutenant by the name of Edward Millington is accused of the assault by Mrs Hasseltine, the victim and, at first, everyone is prejudiced against him. Millington himself has no interest in remaining in the army, even though his father was a decorated official. Millington's friend and comrade Arthur Drake is given the duty of defending Millington, much to his initial displeasure. But as events begin to unfold, Drake realizes that Millington is in fact not guilty, and slowly manages to convince everyone else as well. But the question remains... who is guilty?"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Conduct Unbecoming
 
 *Original play · opened 12 October 1970 at the Ethel Barrymore Theatre, New York*
+
+## Summary
+
+Conduct Unbecoming is a play by Barry England. The plot concerns a scandal in a British regiment stationed in India in the 1880s.
 
 ## Run
 
@@ -34,26 +316,35 @@ sources:
 | Previewed from | — |
 | Closed | 1971-02-14 |
 | Performances | 144 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | 2nd Lt. Arthur Drake | Paul Jones |
-| 2nd Lt. Edward Millington | Jeremy Clyde, Rex Thompson |
+| 2nd Lt. Edward Millington | Jeremy Clyde |
+| 2nd Lt. Edward Millington | Rex Thompson |
 | 2nd Lt. Edward Winters | Noel Craig |
 | 2nd Lt. Frank Hutton | Edwin Owens |
 | 2nd Lt. John Truly | Nicholas Hammond |
 | 2nd Lt. Simon Boulton | Robert Murch |
 | Capt. Rupert Harper | Donald Pickering |
 | Colonel Strang | Michael Barrington |
-| Lady at the Ball | Jean Hogan, Vanya Franck |
+| Lady at the Ball | Vanya Franck |
+| Lady at the Ball | Jean Hogan |
 | Lal | Pandora Bronson Lupino |
 | Lt. Frank Hart | Richard Clarke |
 | Lt. Richard Fothergill | Richard Lupino |
-| Lt.-Col. Dr. Maurice Pratt | Howard Fischer, Robert Hewitt |
+| Lt.-Col. Dr. Maurice Pratt | Howard Fischer |
+| Lt.-Col. Dr. Maurice Pratt | Robert Hewitt |
 | Major Alastair Wimbourne, V. C. | Paul Harding |
 | Major Lionel Roach | Michael Bradshaw |
 | Mess Head Waiter | Thomas Cover |
@@ -61,9 +352,19 @@ sources:
 | Mrs. Marjorie Hasseltine | Elizabeth Shepherd |
 | Mrs. Mem Strang | Sylvia O'Brien |
 | Pradah Singh | Ronald Drake |
-| Waiter | Dan Hamilton, James Leggi, James Tripp |
+| Waiter | Dan Hamilton |
+| Waiter | James Leggi |
+| Waiter | James Tripp |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -98,6 +399,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Frederic de Wilde |
 | stage manager | Howard Fischer |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -108,17 +413,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Paul Morrison |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The widow of a heroic officer is assaulted by an unrevealed comrade in arms and an investigation takes place to determine his identity. A kangaroo court is convened, as the regiment doesn't wish to have itself dishonored in public. A second lieutenant by the name of Edward Millington is accused of the assault by Mrs Hasseltine, the victim and, at first, everyone is prejudiced against him. Millington himself has no interest in remaining in the army, even though his father was a decorated official. Millington's friend and comrade Arthur Drake is given the duty of defending Millington, much to his initial displeasure. But as events begin to unfold, Drake realizes that Millington is in fact not guilty, and slowly manages to convince everyone else as well. But the question remains... who is guilty?
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Conduct Unbecoming (play)](https://en.wikipedia.org/wiki/Conduct_Unbecoming_%28play%29) (CC BY-SA).

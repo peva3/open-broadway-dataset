@@ -1,30 +1,169 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322868"
 title: "The Confidential Clerk"
 slug: "the-confidential-clerk-1954"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1954-02-11"
-closing_date: "1954-05-22"
-preview_date: null
-performances: 117
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1954-02-11"
+  closing: "1954-05-22"
+counts:
+  previews: null
+  performances: 117
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1954-02-11"
+      end: "1954-05-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Guzzard"
+      performer: "Aline MacMahon"
+      person_id: "3564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Claude Mulhammer"
+      performer: "Claude Rains"
+      person_id: "18802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colby Simpkins"
+      performer: "Douglas Watson"
+      person_id: "25763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Elizabeth Mulhammer"
+      performer: "Ina Claire"
+      person_id: "48201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucasta Angel"
+      performer: "Joan Greenwood"
+      person_id: "55915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eggerson"
+      performer: "Newton Blick"
+      person_id: "84496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "B. Kaghan"
+      performer: "Richard Newton"
+      person_id: "93007"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "E Martin Browne"
+      person_id: "26178"
+    - department: "design"
+      role: "scenic designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+  producers:
+    - role: "producer"
+      name: "The Producers Theatre"
+      person_id: "103880"
+  crew:
+    - role: "production stage manager"
+      name: "Del Hughes"
+      person_id: "22821"
+    - role: "assistant stage manager"
+      name: "Stuart Vaughan"
+      person_id: "101876"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Confidential Clerk"
+  url: "https://en.wikipedia.org/wiki/The_Confidential_Clerk"
+  pageid: 11474775
+  match_score: 4
+  summary: "The Confidential Clerk is a comic verse play by T. S. Eliot performed in 1953."
+  plot: "Sir Claude Mulhammer, a wealthy entrepreneur, decides to smuggle his illegitimate son Colby into the household by employing him as his confidential clerk. He hopes that his eccentric wife, Lady Elizabeth Mulhammer, will take a liking to the boy and allow him to live as her adopted son. She in fact becomes convinced that Colby is actually her own son. Meanwhile, Lucasta Angel wants to marry B. Kaghan, but neither seems to have any parents at all. A drama of mistaken identity and confusion ensues. The \"confidential clerk\" of the title refers both to Colby, in his new job, and Eggerson, Sir Claude's old clerk who is seen retiring at the start of the play but returns in the final act to resolve the situation."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Confidential Clerk
 
 *Original play · opened 11 February 1954 at the Morosco Theatre, New York*
+
+## Summary
+
+The Confidential Clerk is a comic verse play by T. S. Eliot performed in 1953.
 
 ## Run
 
@@ -34,8 +173,14 @@ sources:
 | Previewed from | — |
 | Closed | 1954-05-22 |
 | Performances | 117 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,7 +194,15 @@ sources:
 | Mrs. Guzzard | Aline MacMahon |
 | Sir Claude Mulhammer | Claude Rains |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -81,6 +234,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Stuart Vaughan |
 | production stage manager | Del Hughes |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -89,17 +246,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | TS Eliot |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Sir Claude Mulhammer, a wealthy entrepreneur, decides to smuggle his illegitimate son Colby into the household by employing him as his confidential clerk. He hopes that his eccentric wife, Lady Elizabeth Mulhammer, will take a liking to the boy and allow him to live as her adopted son. She in fact becomes convinced that Colby is actually her own son. Meanwhile, Lucasta Angel wants to marry B. Kaghan, but neither seems to have any parents at all. A drama of mistaken identity and confusion ensues. The "confidential clerk" of the title refers both to Colby, in his new job, and Eggerson, Sir Claude's old clerk who is seen retiring at the start of the play but returns in the final act to resolve the situation.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Confidential Clerk](https://en.wikipedia.org/wiki/The_Confidential_Clerk) (CC BY-SA).

@@ -1,31 +1,1089 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7795"
 title: "West Side Story"
 slug: "west-side-story-2009"
+aliases:
+  - "East Side Story (working title)"
 show_type: "musical"
 production_type: "revival"
-opening_date: "2009-03-19"
-closing_date: "2011-01-02"
-preview_date: null
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "National Theatre"
-  city: "Washington"
-  id: "5259"
-  verified: false
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2009-03-19"
+  closing: "2011-01-02"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "National Theatre"
+        city: "Washington"
+        start: "2009-03-19"
+        end: "2011-01-02"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Mugsy"
+      performer: "Amy Ryerson"
+      person_id: "4429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Angelina Mullins"
+      person_id: "5011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shark"
+      performer: "CJ Tyson"
+      person_id: "13952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Chase Madigan"
+      person_id: "17431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Christian Elán Ortiz"
+      person_id: "17816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riff"
+      performer: "Cody Green"
+      person_id: "19250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diesel"
+      performer: "Colt Prattes"
+      person_id: "19388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Action"
+      performer: "Curtis Holbrook"
+      person_id: "20133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Consuela"
+      performer: "Danielle Polanco"
+      person_id: "21128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Deal"
+      performer: "Eric Hatch"
+      person_id: "31162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernardo"
+      performer: "George Akram"
+      person_id: "38281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doc"
+      performer: "Greg Vinkler"
+      person_id: "41920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Haley Carlucci"
+      person_id: "42963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inca"
+      performer: "Isaac Calpito"
+      person_id: "48853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosalia"
+      performer: "Jennifer Sanchez"
+      person_id: "54600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chino"
+      performer: "Joey Haro"
+      person_id: "56657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Arthur Greene"
+      person_id: "56789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria"
+      performer: "Josefina Scaglione"
+      person_id: "59358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diesel"
+      performer: "Joshua Buscher"
+      person_id: "60343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zaza"
+      performer: "Kaitlin Mesh"
+      person_id: "61701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anita"
+      performer: "Karen Olivo"
+      person_id: "61822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fernanda"
+      performer: "Kat Nejat"
+      person_id: "61974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kiddo"
+      performer: "Kyle Brenn"
+      person_id: "64252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A-Rab"
+      performer: "Kyle Coffman"
+      person_id: "64256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Krupke"
+      performer: "Lee Sellars"
+      person_id: "65727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Velma"
+      performer: "Lindsay Dunn"
+      person_id: "67852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Madeline Cintron"
+      person_id: "71299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pepe"
+      performer: "Manuel Herrera"
+      person_id: "71916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indio"
+      performer: "Manuel Santos"
+      person_id: "71930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotsie"
+      performer: "Marina Lazzaretto"
+      person_id: "73905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Schrank"
+      performer: "Mark Zimmerman"
+      person_id: "74853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony"
+      performer: "Matt Cavenaugh"
+      person_id: "76560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony"
+      performer: "Matthew Hydzik"
+      person_id: "76711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gladhand"
+      performer: "Michael Mastro"
+      person_id: "78943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Federico"
+      performer: "Michael Rosen"
+      person_id: "79124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michaeljon Slinger"
+      person_id: "79322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snowboy"
+      performer: "Mike Cannon"
+      person_id: "79575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bebecita"
+      performer: "Mileyka Mateo"
+      person_id: "79947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kiddo"
+      performer: "Nicholas Barasch"
+      person_id: "84533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Graziella"
+      performer: "Pamela Otterson"
+      person_id: "86665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bolo"
+      performer: "Peter John Chursin"
+      person_id: "89253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baby John"
+      performer: "Ryan Steele"
+      person_id: "97565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "4H"
+      performer: "Sam Rogers"
+      person_id: "98181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Schrank"
+      performer: "Steve Bassett"
+      person_id: "101479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lupe"
+      performer: "Tanairi Sade Vazquez"
+      person_id: "103031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anybodys"
+      performer: "Tro Shaw"
+      person_id: "106221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alicia"
+      performer: "Yanira Marin"
+      person_id: "112226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tio"
+      performer: "Yurel Echezaretta"
+      person_id: "112350"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "associate conductor"
+      name: "Maggie Torre"
+      person_id: "71657"
+    - department: "music"
+      role: "musical supervisor"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "orchestrator"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "direction"
+      role: "director"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "direction"
+      role: "associate director"
+      name: "David Saint"
+      person_id: "22246"
+    - department: "direction"
+      role: "choreographer (original)"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "choreographer (recreation)"
+      name: "Joey McKneely"
+      person_id: "56662"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Lori Werner"
+      person_id: "68658"
+    - department: "direction"
+      role: "co-choreographer (original)"
+      name: "Peter Gennaro"
+      person_id: "89167"
+    - department: "direction"
+      role: "fight director"
+      name: "Ron Piretti"
+      person_id: "95673"
+    - department: "design"
+      role: "make-up designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Carrie J Wood"
+      person_id: "15117"
+    - department: "design"
+      role: "sound designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "associate sound designer"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "costume designer"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "lighting designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "scenic designer"
+      name: "James Youmans"
+      person_id: "52319"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Maria Zamansky"
+      person_id: "73169"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Mark Adam Rampmeyer"
+      person_id: "74553"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+  producers:
+    - role: "producer"
+      name: "Jeffrey Seller"
+      person_id: "54348"
+    - role: "associate producer"
+      name: "LAMS Entertainment"
+      person_id: "64437"
+  crew:
+    - role: "assistant stage manager"
+      name: "Jason Brouillard"
+      person_id: "53109"
+    - role: "production stage manager"
+      name: "Joshua Halperin"
+      person_id: "60355"
+    - role: "stage manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
+  orchestra:
+    - instrument: "bass"
+      performer: "Bill Sloat"
+      person_id: "11278"
+      chair: null
+    - instrument: "drums"
+      performer: "Eric Poland"
+      person_id: "31226"
+      chair: null
+    - instrument: "bass trombone"
+      performer: "Jeff Nelson"
+      person_id: "54210"
+      chair: null
+    - instrument: "keyboard"
+      performer: "Jim Laev"
+      person_id: "55503"
+      chair: null
+    - instrument: "lead trumpet"
+      performer: "John Chudoba"
+      person_id: "57121"
+      chair: null
+    - instrument: "concertmaster"
+      performer: "Martin Agee"
+      person_id: "75206"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Matthew Peterson"
+      person_id: "76753"
+      chair: null
+    - instrument: "percussion"
+      performer: "Pablo Rieppi"
+      person_id: "86533"
+      chair: null
+    - instrument: "violin"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "cello"
+      performer: "Peter Prosser"
+      person_id: "89385"
+      chair: null
+    - instrument: "keyboard programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "french horn"
+      performer: "Theresa MacDonnell"
+      person_id: "104246"
+      chair: null
+    - instrument: "trombone"
+      performer: "Tim Albright"
+      person_id: "104920"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2009-03-01"
+  last_week: "2011-01-02"
+  weeks: 97
+  total_gross: 93028454
+  total_attendance: 1074462
+  total_performances: 748
+  average_ticket: 86.58
+  average_capacity_pct: 81.8
+  best_week: "2010-01-03"
+  best_week_gross: 1485158
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2009-03-01"
+      gross: 1042713
+      attendance: 11222
+      capacity_pct: 95.6
+      performances: 0
+    - week: "2009-03-08"
+      gross: 1066334
+      attendance: 12209
+      capacity_pct: 91.0
+      performances: 0
+    - week: "2009-03-15"
+      gross: 1048705
+      attendance: 12320
+      capacity_pct: 91.83
+      performances: 0
+    - week: "2009-03-22"
+      gross: 1004497
+      attendance: 13552
+      capacity_pct: 101.01
+      performances: 4
+    - week: "2009-03-29"
+      gross: 1169572
+      attendance: 13656
+      capacity_pct: 100.59
+      performances: 8
+    - week: "2009-04-05"
+      gross: 1234652
+      attendance: 13332
+      capacity_pct: 98.2
+      performances: 8
+    - week: "2009-04-12"
+      gross: 1308787
+      attendance: 13661
+      capacity_pct: 100.63
+      performances: 8
+    - week: "2009-04-19"
+      gross: 1310305
+      attendance: 13684
+      capacity_pct: 100.8
+      performances: 8
+    - week: "2009-04-26"
+      gross: 1191832
+      attendance: 13563
+      capacity_pct: 99.9
+      performances: 8
+    - week: "2009-05-03"
+      gross: 1200530
+      attendance: 13437
+      capacity_pct: 98.98
+      performances: 8
+    - week: "2009-05-10"
+      gross: 1196652
+      attendance: 13579
+      capacity_pct: 100.02
+      performances: 8
+    - week: "2009-05-17"
+      gross: 1240854
+      attendance: 13527
+      capacity_pct: 99.64
+      performances: 8
+    - week: "2009-05-24"
+      gross: 1244810
+      attendance: 13682
+      capacity_pct: 100.78
+      performances: 8
+    - week: "2009-05-31"
+      gross: 1305829
+      attendance: 13203
+      capacity_pct: 97.25
+      performances: 8
+    - week: "2009-06-07"
+      gross: 1326013
+      attendance: 13055
+      capacity_pct: 96.16
+      performances: 8
+    - week: "2009-06-14"
+      gross: 1369283
+      attendance: 13493
+      capacity_pct: 99.39
+      performances: 8
+    - week: "2009-06-21"
+      gross: 1380288
+      attendance: 13696
+      capacity_pct: 100.88
+      performances: 8
+    - week: "2009-06-28"
+      gross: 1382611
+      attendance: 13741
+      capacity_pct: 101.22
+      performances: 8
+    - week: "2009-07-05"
+      gross: 1253984
+      attendance: 12639
+      capacity_pct: 93.1
+      performances: 8
+    - week: "2009-07-12"
+      gross: 1337970
+      attendance: 13400
+      capacity_pct: 98.7
+      performances: 8
+    - week: "2009-07-19"
+      gross: 1314443
+      attendance: 13125
+      capacity_pct: 96.68
+      performances: 8
+    - week: "2009-07-26"
+      gross: 1333851
+      attendance: 13433
+      capacity_pct: 98.95
+      performances: 8
+    - week: "2009-08-02"
+      gross: 1298546
+      attendance: 13319
+      capacity_pct: 98.11
+      performances: 8
+    - week: "2009-08-09"
+      gross: 1315310
+      attendance: 13375
+      capacity_pct: 98.52
+      performances: 8
+    - week: "2009-08-16"
+      gross: 1259691
+      attendance: 12946
+      capacity_pct: 95.36
+      performances: 8
+    - week: "2009-08-23"
+      gross: 1153444
+      attendance: 12071
+      capacity_pct: 88.91
+      performances: 8
+    - week: "2009-08-30"
+      gross: 1064920
+      attendance: 11186
+      capacity_pct: 82.4
+      performances: 8
+    - week: "2009-09-06"
+      gross: 1009517
+      attendance: 10852
+      capacity_pct: 79.94
+      performances: 8
+    - week: "2009-09-13"
+      gross: 934060
+      attendance: 9801
+      capacity_pct: 72.19
+      performances: 8
+    - week: "2009-09-20"
+      gross: 1014276
+      attendance: 10676
+      capacity_pct: 78.64
+      performances: 8
+    - week: "2009-09-27"
+      gross: 1012254
+      attendance: 10981
+      capacity_pct: 80.89
+      performances: 8
+    - week: "2009-10-04"
+      gross: 996234
+      attendance: 10667
+      capacity_pct: 78.57
+      performances: 8
+    - week: "2009-10-11"
+      gross: 1117130
+      attendance: 11776
+      capacity_pct: 86.74
+      performances: 8
+    - week: "2009-10-18"
+      gross: 1073830
+      attendance: 11304
+      capacity_pct: 83.26
+      performances: 8
+    - week: "2009-10-25"
+      gross: 1107211
+      attendance: 11842
+      capacity_pct: 87.0
+      performances: 8
+    - week: "2009-11-01"
+      gross: 857501
+      attendance: 9822
+      capacity_pct: 72.35
+      performances: 8
+    - week: "2009-11-08"
+      gross: 933147
+      attendance: 10363
+      capacity_pct: 76.33
+      performances: 8
+    - week: "2009-11-15"
+      gross: 971851
+      attendance: 10731
+      capacity_pct: 79.04
+      performances: 8
+    - week: "2009-11-22"
+      gross: 949737
+      attendance: 10162
+      capacity_pct: 74.85
+      performances: 8
+    - week: "2009-11-29"
+      gross: 1206235
+      attendance: 11334
+      capacity_pct: 83.49
+      performances: 8
+    - week: "2009-12-06"
+      gross: 949646
+      attendance: 9916
+      capacity_pct: 73.04
+      performances: 8
+    - week: "2009-12-13"
+      gross: 949454
+      attendance: 10155
+      capacity_pct: 74.8
+      performances: 8
+    - week: "2009-12-20"
+      gross: 922723
+      attendance: 9887
+      capacity_pct: 72.83
+      performances: 8
+    - week: "2009-12-27"
+      gross: 1356456
+      attendance: 12729
+      capacity_pct: 93.76
+      performances: 8
+    - week: "2010-01-03"
+      gross: 1485158
+      attendance: 12789
+      capacity_pct: 94.2
+      performances: 8
+    - week: "2010-01-10"
+      gross: 884336
+      attendance: 10390
+      capacity_pct: 76.53
+      performances: 8
+    - week: "2010-01-17"
+      gross: 1032176
+      attendance: 12002
+      capacity_pct: 88.41
+      performances: 8
+    - week: "2010-01-24"
+      gross: 833364
+      attendance: 10078
+      capacity_pct: 74.23
+      performances: 8
+    - week: "2010-01-31"
+      gross: 813378
+      attendance: 9921
+      capacity_pct: 73.08
+      performances: 8
+    - week: "2010-02-07"
+      gross: 780082
+      attendance: 10540
+      capacity_pct: 77.64
+      performances: 8
+    - week: "2010-02-14"
+      gross: 1012095
+      attendance: 11135
+      capacity_pct: 82.02
+      performances: 8
+    - week: "2010-02-21"
+      gross: 1087016
+      attendance: 13075
+      capacity_pct: 96.31
+      performances: 8
+    - week: "2010-02-28"
+      gross: 760099
+      attendance: 9564
+      capacity_pct: 70.45
+      performances: 8
+    - week: "2010-03-07"
+      gross: 808694
+      attendance: 10081
+      capacity_pct: 74.26
+      performances: 8
+    - week: "2010-03-14"
+      gross: 945557
+      attendance: 11912
+      capacity_pct: 87.74
+      performances: 8
+    - week: "2010-03-21"
+      gross: 1034456
+      attendance: 12828
+      capacity_pct: 94.49
+      performances: 8
+    - week: "2010-03-28"
+      gross: 943520
+      attendance: 11546
+      capacity_pct: 85.05
+      performances: 8
+    - week: "2010-04-04"
+      gross: 1126751
+      attendance: 13119
+      capacity_pct: 96.63
+      performances: 8
+    - week: "2010-04-11"
+      gross: 1066638
+      attendance: 12923
+      capacity_pct: 95.19
+      performances: 8
+    - week: "2010-04-18"
+      gross: 858057
+      attendance: 11298
+      capacity_pct: 83.22
+      performances: 8
+    - week: "2010-04-25"
+      gross: 905418
+      attendance: 11564
+      capacity_pct: 85.18
+      performances: 8
+    - week: "2010-05-02"
+      gross: 745564
+      attendance: 9815
+      capacity_pct: 72.3
+      performances: 8
+    - week: "2010-05-09"
+      gross: 753947
+      attendance: 10018
+      capacity_pct: 73.79
+      performances: 8
+    - week: "2010-05-16"
+      gross: 763938
+      attendance: 10176
+      capacity_pct: 74.96
+      performances: 8
+    - week: "2010-05-23"
+      gross: 805902
+      attendance: 10970
+      capacity_pct: 80.8
+      performances: 8
+    - week: "2010-05-30"
+      gross: 804628
+      attendance: 11171
+      capacity_pct: 82.28
+      performances: 8
+    - week: "2010-06-06"
+      gross: 685367
+      attendance: 9594
+      capacity_pct: 70.67
+      performances: 8
+    - week: "2010-06-13"
+      gross: 729313
+      attendance: 10140
+      capacity_pct: 74.69
+      performances: 8
+    - week: "2010-06-20"
+      gross: 647181
+      attendance: 8846
+      capacity_pct: 65.16
+      performances: 8
+    - week: "2010-06-27"
+      gross: 700394
+      attendance: 9442
+      capacity_pct: 69.55
+      performances: 8
+    - week: "2010-07-04"
+      gross: 604994
+      attendance: 8428
+      capacity_pct: 62.08
+      performances: 8
+    - week: "2010-07-11"
+      gross: 665738
+      attendance: 9002
+      capacity_pct: 66.31
+      performances: 8
+    - week: "2010-07-18"
+      gross: 714413
+      attendance: 9636
+      capacity_pct: 70.98
+      performances: 8
+    - week: "2010-07-25"
+      gross: 761221
+      attendance: 10732
+      capacity_pct: 79.05
+      performances: 8
+    - week: "2010-08-01"
+      gross: 758168
+      attendance: 10576
+      capacity_pct: 77.9
+      performances: 8
+    - week: "2010-08-08"
+      gross: 777034
+      attendance: 10663
+      capacity_pct: 78.54
+      performances: 8
+    - week: "2010-08-15"
+      gross: 745993
+      attendance: 10219
+      capacity_pct: 75.27
+      performances: 8
+    - week: "2010-08-22"
+      gross: 726347
+      attendance: 9982
+      capacity_pct: 73.53
+      performances: 8
+    - week: "2010-08-29"
+      gross: 689020
+      attendance: 9526
+      capacity_pct: 70.17
+      performances: 8
+    - week: "2010-09-05"
+      gross: 623485
+      attendance: 8320
+      capacity_pct: 61.28
+      performances: 8
+    - week: "2010-09-12"
+      gross: 487878
+      attendance: 6852
+      capacity_pct: 50.47
+      performances: 8
+    - week: "2010-09-19"
+      gross: 526052
+      attendance: 7514
+      capacity_pct: 55.35
+      performances: 8
+    - week: "2010-09-26"
+      gross: 585217
+      attendance: 8247
+      capacity_pct: 60.75
+      performances: 8
+    - week: "2010-10-03"
+      gross: 581801
+      attendance: 8261
+      capacity_pct: 60.85
+      performances: 8
+    - week: "2010-10-10"
+      gross: 727346
+      attendance: 9701
+      capacity_pct: 71.46
+      performances: 8
+    - week: "2010-10-17"
+      gross: 709134
+      attendance: 9727
+      capacity_pct: 71.65
+      performances: 8
+    - week: "2010-10-24"
+      gross: 729821
+      attendance: 9955
+      capacity_pct: 73.33
+      performances: 8
+    - week: "2010-10-31"
+      gross: 671924
+      attendance: 9379
+      capacity_pct: 69.09
+      performances: 8
+    - week: "2010-11-07"
+      gross: 588039
+      attendance: 7962
+      capacity_pct: 58.65
+      performances: 8
+    - week: "2010-11-14"
+      gross: 679066
+      attendance: 9174
+      capacity_pct: 67.58
+      performances: 8
+    - week: "2010-11-21"
+      gross: 586987
+      attendance: 7740
+      capacity_pct: 57.01
+      performances: 8
+    - week: "2010-11-28"
+      gross: 876277
+      attendance: 10449
+      capacity_pct: 76.97
+      performances: 8
+    - week: "2010-12-05"
+      gross: 697675
+      attendance: 8582
+      capacity_pct: 63.21
+      performances: 8
+    - week: "2010-12-12"
+      gross: 757353
+      attendance: 9582
+      capacity_pct: 70.58
+      performances: 8
+    - week: "2010-12-19"
+      gross: 751136
+      attendance: 9222
+      capacity_pct: 67.93
+      performances: 8
+    - week: "2010-12-26"
+      gross: 871951
+      attendance: 9950
+      capacity_pct: 73.29
+      performances: 8
+    - week: "2011-01-02"
+      gross: 1403667
+      attendance: 13040
+      capacity_pct: 96.05
+      performances: 8
+wikipedia:
+  title: "West Side Story"
+  url: "https://en.wikipedia.org/wiki/West_Side_Story"
+  pageid: 33928
+  match_score: 7
+  summary: "West Side Story is a musical conceived by Jerome Robbins with music by Leonard Bernstein, lyrics by Stephen Sondheim, and a book by Arthur Laurents.\nInspired by William Shakespeare's play Romeo and Juliet, the story is set in the mid-1950s on the Upper West Side of Manhattan in New York City, then a multiracial, blue-collar neighborhood. The musical explores the rivalry between the Jets and the Sharks, two teenage street gangs of different ethnic backgrounds. The Sharks, who are recent migrants from Puerto Rico, and the Jets, who are white, vie for dominance of the neighborhood, and the police try to keep order. The young protagonist, Tony, a former member of the Jets and best friend of the gang's leader, Riff, falls in love with Maria, the sister of Bernardo, the leader of the Sharks. The dark theme, sophisticated music, extended dance scenes, tragic love story, and focus on social problems marked a turning point in musical theatre.\nThe original 1957 Broadway production, directed and choreographed by Robbins, marked Sondheim's Broadway debut. It ran for 732 performances before going on tour. The production was nominated for six Tony Awards, winning two. The show had an even …"
+  plot: "Two rival teenage gangs, the Jets (white Americans) and the Sharks (Puerto Ricans), struggle for control of the San Juan Hill neighborhood on the Upper West Side of Manhattan (Prologue). Police officers Krupke and Lt. Schrank warn them to stop fighting on their beat. The police chase the Sharks off, and then the Jets plan how they can assure their continued dominance of the street. The Jets' leader, Riff, suggests setting up a rumble with the Sharks. He plans to make the challenge to Bernardo, the Sharks' leader, that night at the neighborhood dance. Riff wants to convince his best friend and former member of the Jets, Tony, to meet the Jets at the dance. Some of the Jets are unsure of his loyalty, but Riff is adamant that Tony is still one of them (\"Jet Song\"). Riff meets Tony while he's working at Doc's Drugstore to persuade him to come. Tony initially refuses, but Riff wins him over. Tony is convinced that something important is round the corner (\"Something's Coming\").\nMaria works in a bridal shop with Anita, the girlfriend of her brother, Bernardo. Maria has just arrived from Puerto Rico for her arranged marriage to Chino, a friend of Bernardo's. Maria confesses to Anita that she is not in love with Chino. Anita makes Maria a dress to wear to the neighborhood dance.\n\nAt the dance, after introductions, the teenagers begin to dance; soon a challenge dance is called (\"Dance at the Gym\"), during which Tony and Maria (who aren't taking part in the challenge dance) see each other across the room and are drawn to each other. They dance together, forgetting the tension in the room, and fall in love. Bernardo pulls his sister from Tony and sends her home. Riff and Bernardo agree to meet for a War Council at Doc's, a drug store which is considered neutral ground, but meanwhile, an infatuated and happy Tony finds Maria's building and serenades her outside her bedroom (\"Maria\"). She appears on her fire escape, and the two profess their love for one another (\"Tonight\"). Meanwhile, Anita, Rosalia, and the other Shark girls discuss the differences between the territory of Puerto Rico and the mainland United States of America, with Anita defending America, and Rosalia yearning for Puerto Rico (\"America\").\nThe Jets get antsy while waiting for the Sharks inside Doc's drugstore. Riff helps them let out their aggression (\"Cool\"). The Sharks arrive to discuss weapons to use in the rumble. Tony suggests \"a fair fight\" (fists only), which the leaders agree to, despite the other members' protests. Bernardo believes that he will fight Tony, but must settle for fighting Diesel, Riff's second-in-command, instead. This is followed by a monologue by the ineffective Lt. Schrank trying to find out the location of the rumble. Tony tells Doc about Maria. Doc is worried for them while Tony is convinced that nothing can go wrong; he is in love.\n\nThe next day, Maria is in a very happy mood at the bridal shop, as she anticipates seeing Tony again, but she is dismayed when she learns about the upcoming rumble from Anita. When Tony arrives, Maria insists that he must stop the fight altogether, which he agrees to do. Before he goes, they dream of their wedding (\"One Hand, One Heart\"). Tony, Maria, Anita, Bernardo and the Sharks, and Riff and the Jets all anticipate the events to come that night (\"Tonight Quintet\"). The gangs meet under the highway and, as the fight between Bernardo and Diesel begins, Tony arrives and tries to stop it. Though Bernardo taunts and provokes Tony, ridiculing his attempt to make peace, Tony keeps his composure. When Bernardo pushes Tony, Riff punches him in Tony's defense. The two draw their switchblades and get in a fight (\"The Rumble\"). Tony attempts to intervene, inadvertently leading to Riff being fatally stabbed by Bernardo. Tony kills Bernardo in a fit of rage, which in turn provokes an all-out fight like the fight in the Prologue. The sound of approaching police sirens is heard, and everyone scatters, except Tony, who stands …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # West Side Story
 
 *Revival musical · opened 19 March 2009 at the National Theatre, Washington*
+
+## Summary
+
+West Side Story is a musical conceived by Jerome Robbins with music by Leonard Bernstein, lyrics by Stephen Sondheim, and a book by Arthur Laurents.
+Inspired by William Shakespeare's play Romeo and Juliet, the story is set in the mid-1950s on the Upper West Side of Manhattan in New York City, then a multiracial, blue-collar neighborhood. The musical explores the rivalry between the Jets and the Sharks, two teenage street gangs of different ethnic backgrounds. The Sharks, who are recent migrants from Puerto Rico, and the Jets, who are white, vie for dominance of the neighborhood, and the police try to keep order. The young protagonist, Tony, a former member of the Jets and best friend of the gang's leader, Riff, falls in love with Maria, the sister of Bernardo, the leader of the Sharks. The dark theme, sophisticated music, extended dance scenes, tragic love story, and focus on social problems marked a turning point in musical theatre.
+The original 1957 Broadway production, directed and choreographed by Robbins, marked Sondheim's Broadway debut. It ran for 732 performances before going on tour. The production was nominated for six Tony Awards, winning two. The show had an even …
 
 ## Run
 
@@ -35,8 +1093,18 @@ sources:
 | Previewed from | — |
 | Closed | 2011-01-02 |
 | Performances | unknown |
-| Theatre | National Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| National Theatre | Washington | 2009-03-19 | 2011-01-02 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -55,7 +1123,8 @@ sources:
 | Bolo | Peter John Chursin |
 | Chino | Joey Haro |
 | Consuela | Danielle Polanco |
-| Diesel | Colt Prattes, Joshua Buscher |
+| Diesel | Colt Prattes |
+| Diesel | Joshua Buscher |
 | Doc | Greg Vinkler |
 | Federico | Michael Rosen |
 | Fernanda | Kat Nejat |
@@ -64,24 +1133,37 @@ sources:
 | Hotsie | Marina Lazzaretto |
 | Inca | Isaac Calpito |
 | Indio | Manuel Santos |
-| Kiddo | Kyle Brenn, Nicholas Barasch |
+| Kiddo | Kyle Brenn |
+| Kiddo | Nicholas Barasch |
 | Krupke | Lee Sellars |
-| Lt. Schrank | Mark Zimmerman, Steve Bassett |
+| Lt. Schrank | Steve Bassett |
+| Lt. Schrank | Mark Zimmerman |
 | Lupe | Tanairi Sade Vazquez |
 | Maria | Josefina Scaglione |
 | Mugsy | Amy Ryerson |
 | Pepe | Manuel Herrera |
-| Performer | Angelina Mullins, Chase Madigan, Christian Elán Ortiz, Haley Carlucci, John Arthur Greene, Madeline Cintron, Michaeljon Slinger |
+| Performer | Chase Madigan |
+| Performer | Christian Elán Ortiz |
+| Performer | Haley Carlucci |
+| Performer | Angelina Mullins |
+| Performer | John Arthur Greene |
+| Performer | Madeline Cintron |
+| Performer | Michaeljon Slinger |
 | Riff | Cody Green |
 | Rosalia | Jennifer Sanchez |
 | Shark | CJ Tyson |
 | Snowboy | Mike Cannon |
 | Tio | Yurel Echezaretta |
-| Tony | Matt Cavenaugh, Matthew Hydzik |
+| Tony | Matt Cavenaugh |
+| Tony | Matthew Hydzik |
 | Velma | Lindsay Dunn |
 | Zaza | Kaitlin Mesh |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -183,18 +1265,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Brian Lynch |
 | theatre owner / operator | James M Nederlander |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 97 |
+| First report | 2009-03-01 |
+| Last report | 2011-01-02 |
+| Total gross | $93,028,454 |
+| Paid attendance | 1,074,462 |
+| Reported performances | 748 |
+| Average ticket | $86.58 |
+| Average capacity | 81.8% |
+| Best week | 2010-01-03 · $1,485,158 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Two rival teenage gangs, the Jets (white Americans) and the Sharks (Puerto Ricans), struggle for control of the San Juan Hill neighborhood on the Upper West Side of Manhattan (Prologue). Police officers Krupke and Lt. Schrank warn them to stop fighting on their beat. The police chase the Sharks off, and then the Jets plan how they can assure their continued dominance of the street. The Jets' leader, Riff, suggests setting up a rumble with the Sharks. He plans to make the challenge to Bernardo, the Sharks' leader, that night at the neighborhood dance. Riff wants to convince his best friend and former member of the Jets, Tony, to meet the Jets at the dance. Some of the Jets are unsure of his loyalty, but Riff is adamant that Tony is still one of them ("Jet Song"). Riff meets Tony while he's working at Doc's Drugstore to persuade him to come. Tony initially refuses, but Riff wins him over. Tony is convinced that something important is round the corner ("Something's Coming").
+Maria works in a bridal shop with Anita, the girlfriend of her brother, Bernardo. Maria has just arrived from Puerto Rico for her arranged marriage to Chino, a friend of Bernardo's. Maria confesses to Anita that she is not in love with Chino. Anita makes Maria a dress to wear to the neighborhood dance.
+
+At the dance, after introductions, the teenagers begin to dance; soon a challenge dance is called ("Dance at the Gym"), during which Tony and Maria (who aren't taking part in the challenge dance) see each other across the room and are drawn to each other. They dance together, forgetting the tension in the room, and fall in love. Bernardo pulls his sister from Tony and sends her home. Riff and Bernardo agree to meet for a War Council at Doc's, a drug store which is considered neutral ground, but meanwhile, an infatuated and happy Tony finds Maria's building and serenades her outside her bedroom ("Maria"). She appears on her fire escape, and the two profess their love for one another ("Tonight"). Meanwhile, Anita, Rosalia, and the other Shark girls discuss the differences between the territory of Puerto Rico and the mainland United States of America, with Anita defending America, and Rosalia yearning for Puerto Rico ("America").
+The Jets get antsy while waiting for the Sharks inside Doc's drugstore. Riff helps them let out their aggression ("Cool"). The Sharks arrive to discuss weapons to use in the rumble. Tony suggests "a fair fight" (fists only), which the leaders agree to, despite the other members' protests. Bernardo believes that he will fight Tony, but must settle for fighting Diesel, Riff's second-in-command, instead. This is followed by a monologue by the ineffective Lt. Schrank trying to find out the location of the rumble. Tony tells Doc about Maria. Doc is worried for them while Tony is convinced that nothing can go wrong; he is in love.
+
+The next day, Maria is in a very happy mood at the bridal shop, as she anticipates seeing Tony again, but she is dismayed when she learns about the upcoming rumble from Anita. When Tony arrives, Maria insists that he must stop the fight altogether, which he agrees to do. Before he goes, they dream of their wedding ("One Hand, One Heart"). Tony, Maria, Anita, Bernardo and the Sharks, and Riff and the Jets all anticipate the events to come that night ("Tonight Quintet"). The gangs meet under the highway and, as the fight between Bernardo and Diesel begins, Tony arrives and tries to stop it. Though Bernardo taunts and provokes Tony, ridiculing his attempt to make peace, Tony keeps his composure. When Bernardo pushes Tony, Riff punches him in Tony's defense. The two draw their switchblades and get in a fight ("The Rumble"). Tony attempts to intervene, inadvertently leading to Riff being fatally stabbed by Bernardo. Tony kills Bernardo in a fit of rage, which in turn provokes an all-out fight like the fight in the Prologue. The sound of approaching police sirens is heard, and everyone scatters, except Tony, who stands …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
-- Listed theatre is in Washington, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [West Side Story](https://en.wikipedia.org/wiki/West_Side_Story) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

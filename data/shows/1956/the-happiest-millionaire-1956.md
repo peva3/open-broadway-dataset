@@ -1,30 +1,225 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322932"
 title: "The Happiest Millionaire"
 slug: "the-happiest-millionaire-1956"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1956-11-20"
-closing_date: "1957-07-13"
-preview_date: null
-performances: 271
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1956-11-20"
+  closing: "1957-07-13"
+counts:
+  previews: null
+  performances: 271
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1956-11-20"
+      end: "1957-07-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Cordelia Biddle"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony Biddle"
+      performer: "Dana White"
+      person_id: "20822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Livingston Biddle"
+      performer: "Don Britton"
+      person_id: "23920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cousin Lucy Rittenhouse"
+      performer: "Gaye Jordan"
+      person_id: "37839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angier Duke"
+      performer: "George Grizzard"
+      person_id: "38820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Taylor"
+      performer: "Joe Bishop"
+      person_id: "56238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emma"
+      performer: "Kate Harrington"
+      person_id: "62051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Mary Drexel"
+      performer: "Katharine Raht"
+      person_id: "62174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "O'Malley"
+      performer: "Lou Nova"
+      person_id: "68918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Footman"
+      performer: "\"I\" Mark Allen"
+      person_id: "74563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Lawless"
+      performer: "Martin Ashe"
+      person_id: "75211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Mancuso"
+      performer: "Rocco Bufano"
+      person_id: "95224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Anthony J. Drexel Biddle"
+      performer: "Ruth Matteson"
+      person_id: "97306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Benjamin Duke"
+      performer: "Ruth White"
+      person_id: "97483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anthony J. Drexel Biddle"
+      performer: "Walter Pidgeon"
+      person_id: "109256"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Joseph Hayes"
+      person_id: "59661"
+    - department: "design"
+      role: "lighting designer"
+      name: "George Jenkins"
+      person_id: "38939"
+  producers: []
+  crew:
+    - role: "stage manager"
+      name: "Joe Bishop"
+      person_id: "56238"
+    - role: "assistant stage manager"
+      name: "Neil B Smith"
+      person_id: "84099"
+    - role: "production stage manager"
+      name: "William Weaver"
+      person_id: "111687"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Happiest Millionaire"
+  url: "https://en.wikipedia.org/wiki/The_Happiest_Millionaire"
+  pageid: 358363
+  match_score: 4
+  summary: "The Happiest Millionaire is a 1967 American musical film starring Fred MacMurray, based upon the true story of Philadelphia millionaire Anthony Drexel Biddle. The film, featuring music by the Sherman Brothers, was nominated for an Academy Award for Best Costume Design by Bill Thomas. The screenplay by A. J. Carothers was adapted from the play, based on the book My Philadelphia Father by Cordelia Drexel Biddle. Walt Disney acquired the rights to the play in the early 1960s. The film was the last live-action film to be produced by Disney before his death on December 15, 1966."
+  plot: "In autumn 1916, Irish immigrant John Lawless has applied for a butler position with eccentric Philadelphia millionaire Anthony J. Drexel Biddle. Even though the family is a bit strange, Lawless soon learns that he fits right in. Mr. Biddle takes a liking to him immediately.\nMr. Biddle busies himself with his Biddle Boxing and Bible School (located in his stable) and with his alligators in the conservatory. He is also anxious to get America into the war in Europe, despite the government's policy of neutrality. His wife, Cordelia, stands quietly by, accepting his eccentricities with a sense of pride and class. Their two sons, Tony and Livingston, are headed to boarding school, not to be seen again. Their daughter, Cordy, is a tomboy with a mean right hook who was educated by private tutors and has had limited contact with conventional society. She is frustrated by her apparent inability to attract suitors and wants to see what is beyond the Biddle manor.\nMr. Biddle reluctantly lets Cordy go to a boarding school as well after some prodding from both Cordy and from his Aunt Mary. Cordy's roommate teaches her how to lure men with feminine wiles, and at a social dance hosted by her aunt and uncle, Cordy meets Angier Buchanan Duke and they fall in love. He tells Cordy that he is fascinated with the invention of the automobile and wants to head to Detroit to make his fortune there, instead of taking over his family's tobacco business.\nThat winter, Cordy comes back to her parents' home and tells them that she is engaged. At first, this is a difficult thing for Mr. Biddle to take. He does not want to give her up, but after meeting Angier and witnessing first-hand his Jiu Jitsu fighting skills, Mr. Biddle takes a liking to him and accepts the engagement. Then Cordy travels with Angier to New York City to meet his mother. Soon the Biddles and the Dukes are making arrangements for a very grand wedding.\nIt is by now spring 1917, and constant condescending comments from Angier's mother anger Cordy. To make matters worse, their families' elaborate planning for the \"social event of the season\", makes both Cordy and Angier feel pushed aside. The tension reaches a climax when Cordy learns that Angier has abandoned his plans for Detroit, and is instead taking his place in the family business, following his mother's wishes. Cordy angrily calls the wedding off, thinking of Angier as a mama's boy, and Angier storms out of the house. Both families are instantly in a tremendous state of upheaval. Mr. Biddle sends John Lawless to look after Angier.\nJohn finds Angier at the local tavern, contemplating what he will do next, and tries to convince Angier to go back to Cordy. However, Angier is stubborn and thinks of other ways to deal with his problems, among other things saying that he wants to join the Foreign Legion. Angier unwittingly starts a bar fight (with a little help from John) and is hauled off to jail.\nThe next morning, Mr. Biddle comes to bail Angier out. He tells Angier he has to forget about his own dreams and accept his place in the family business. His words have the desired effect, inspiring Angier to defy his mother and elope with Cordy and go to Detroit. Cordy, however, believes her father talked Angier into it, so to prove his sincerity, amid the cheering of the cellmates, Angier throws Cordy over his shoulder and carries her out of the jail house to start their new life together."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Happiest Millionaire
 
 *Original play · opened 20 November 1956 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+The Happiest Millionaire is a 1967 American musical film starring Fred MacMurray, based upon the true story of Philadelphia millionaire Anthony Drexel Biddle. The film, featuring music by the Sherman Brothers, was nominated for an Academy Award for Best Costume Design by Bill Thomas. The screenplay by A. J. Carothers was adapted from the play, based on the book My Philadelphia Father by Cordelia Drexel Biddle. Walt Disney acquired the rights to the play in the early 1960s. The film was the last live-action film to be produced by Disney before his death on December 15, 1966.
 
 ## Run
 
@@ -34,8 +229,14 @@ sources:
 | Previewed from | — |
 | Closed | 1957-07-13 |
 | Performances | 271 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +258,15 @@ sources:
 | O'Malley | Lou Nova |
 | Tony Biddle | Dana White |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,6 +298,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | William Weaver |
 | stage manager | Joe Bishop |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +310,40 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | music contractor | Jack Eaton |
 | playwright | Kyle Crichton |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In autumn 1916, Irish immigrant John Lawless has applied for a butler position with eccentric Philadelphia millionaire Anthony J. Drexel Biddle. Even though the family is a bit strange, Lawless soon learns that he fits right in. Mr. Biddle takes a liking to him immediately.
+Mr. Biddle busies himself with his Biddle Boxing and Bible School (located in his stable) and with his alligators in the conservatory. He is also anxious to get America into the war in Europe, despite the government's policy of neutrality. His wife, Cordelia, stands quietly by, accepting his eccentricities with a sense of pride and class. Their two sons, Tony and Livingston, are headed to boarding school, not to be seen again. Their daughter, Cordy, is a tomboy with a mean right hook who was educated by private tutors and has had limited contact with conventional society. She is frustrated by her apparent inability to attract suitors and wants to see what is beyond the Biddle manor.
+Mr. Biddle reluctantly lets Cordy go to a boarding school as well after some prodding from both Cordy and from his Aunt Mary. Cordy's roommate teaches her how to lure men with feminine wiles, and at a social dance hosted by her aunt and uncle, Cordy meets Angier Buchanan Duke and they fall in love. He tells Cordy that he is fascinated with the invention of the automobile and wants to head to Detroit to make his fortune there, instead of taking over his family's tobacco business.
+That winter, Cordy comes back to her parents' home and tells them that she is engaged. At first, this is a difficult thing for Mr. Biddle to take. He does not want to give her up, but after meeting Angier and witnessing first-hand his Jiu Jitsu fighting skills, Mr. Biddle takes a liking to him and accepts the engagement. Then Cordy travels with Angier to New York City to meet his mother. Soon the Biddles and the Dukes are making arrangements for a very grand wedding.
+It is by now spring 1917, and constant condescending comments from Angier's mother anger Cordy. To make matters worse, their families' elaborate planning for the "social event of the season", makes both Cordy and Angier feel pushed aside. The tension reaches a climax when Cordy learns that Angier has abandoned his plans for Detroit, and is instead taking his place in the family business, following his mother's wishes. Cordy angrily calls the wedding off, thinking of Angier as a mama's boy, and Angier storms out of the house. Both families are instantly in a tremendous state of upheaval. Mr. Biddle sends John Lawless to look after Angier.
+John finds Angier at the local tavern, contemplating what he will do next, and tries to convince Angier to go back to Cordy. However, Angier is stubborn and thinks of other ways to deal with his problems, among other things saying that he wants to join the Foreign Legion. Angier unwittingly starts a bar fight (with a little help from John) and is hauled off to jail.
+The next morning, Mr. Biddle comes to bail Angier out. He tells Angier he has to forget about his own dreams and accept his place in the family business. His words have the desired effect, inspiring Angier to defy his mother and elope with Cordy and go to Detroit. Cordy, however, believes her father talked Angier into it, so to prove his sincerity, amid the cheering of the cellmates, Angier throws Cordy over his shoulder and carries her out of the jail house to start their new life together.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Happiest Millionaire](https://en.wikipedia.org/wiki/The_Happiest_Millionaire) (CC BY-SA).

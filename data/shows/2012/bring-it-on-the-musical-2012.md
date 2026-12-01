@@ -1,30 +1,520 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330357"
 title: "Bring It On: The Musical"
 slug: "bring-it-on-the-musical-2012"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2012-08-01"
-closing_date: "2012-12-30"
-preview_date: "2012-07-12"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "St. James Theatre"
-  city: "New York"
-  id: "5077"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2012-07-12"
+  opening: "2012-08-01"
+  closing: "2012-12-30"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "St. James Theatre (Broadway)"
+      city: "New York"
+      start: "2012-08-01"
+      end: "2012-12-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Adrianna Parson"
+      person_id: "1191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danielle"
+      performer: "Adrienne Warren"
+      person_id: "1242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Antwan Bethea"
+      person_id: "6399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nautica"
+      performer: "Ariana DeBose"
+      person_id: "6521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bettis Richardson"
+      person_id: "10446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Billie Sue Roe"
+      person_id: "11421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Brooklyn Freitag"
+      person_id: "13080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Calli Alden"
+      person_id: "14008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Casey Jamerson"
+      person_id: "15238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Courtney Corbeille"
+      person_id: "19903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dahlston Delgado"
+      person_id: "20425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Danielle Carlacci"
+      person_id: "21112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "David Ranck"
+      person_id: "22180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dexter Carr"
+      person_id: "23222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dominique Johnson"
+      person_id: "23886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eva"
+      performer: "Elle McLemore"
+      person_id: "29892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Cienega"
+      performer: "Gregory Haney"
+      person_id: "41975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Haley Hannah"
+      person_id: "42965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kylar"
+      performer: "Janet Krupin"
+      person_id: "52888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Randall"
+      performer: "Jason Gotay"
+      person_id: "53124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skylar"
+      performer: "Kate Rockwell"
+      person_id: "62118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lauren Whitt"
+      person_id: "65105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Melody Mills"
+      person_id: "78133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael Mindlin"
+      person_id: "78992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael Naone Carter"
+      person_id: "79008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steven"
+      performer: "Neil Haskell"
+      person_id: "84130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Twig"
+      performer: "Nick Womack"
+      person_id: "84729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nikki Bohne"
+      person_id: "84842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rod Harrelson"
+      person_id: "95256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridget"
+      performer: "Ryann Redmond"
+      person_id: "97575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sheldon Tucker"
+      person_id: "99695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Shonica Gooden"
+      person_id: "99990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Campbell"
+      performer: "Taylor Louderman"
+      person_id: "103140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Teddy Toye"
+      person_id: "103360"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music supervisor"
+      name: "Alex Lacamoire"
+      person_id: "2509"
+    - department: "music"
+      role: "composer"
+      name: "Lin Manuel Miranda"
+      person_id: "67693"
+    - department: "music"
+      role: "orchestrator"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "direction"
+      role: "director"
+      name: "Andy Blankenbuehler"
+      person_id: "4859"
+    - department: "design"
+      role: "costume designer"
+      name: "Andrea Lauer"
+      person_id: "4588"
+    - department: "design"
+      role: "sound designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "hair designer"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "associate projection designer"
+      name: "Daniel Brodie"
+      person_id: "20870"
+    - department: "design"
+      role: "set designer"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "video designer"
+      name: "Jeff Sugg"
+      person_id: "54232"
+  producers:
+    - role: "producer"
+      name: "Glenn Ross"
+      person_id: "40992"
+    - role: "associate producer"
+      name: "Megan Larche"
+      person_id: "77962"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2012-07-15"
+  last_week: "2012-12-30"
+  weeks: 25
+  total_gross: 11410177
+  total_attendance: 180680
+  total_performances: 171
+  average_ticket: 63.15
+  average_capacity_pct: 71.1
+  best_week: "2012-12-30"
+  best_week_gross: 1002121
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2012-07-15"
+      gross: 235957
+      attendance: 5059
+      capacity_pct: 95.24
+      performances: 0
+    - week: "2012-07-22"
+      gross: 374495
+      attendance: 8346
+      capacity_pct: 91.43
+      performances: 0
+    - week: "2012-07-29"
+      gross: 467219
+      attendance: 9879
+      capacity_pct: 94.77
+      performances: 0
+    - week: "2012-08-05"
+      gross: 387388
+      attendance: 7980
+      capacity_pct: 86.04
+      performances: 5
+    - week: "2012-08-12"
+      gross: 472810
+      attendance: 7927
+      capacity_pct: 74.28
+      performances: 8
+    - week: "2012-08-19"
+      gross: 508052
+      attendance: 8209
+      capacity_pct: 76.92
+      performances: 8
+    - week: "2012-08-26"
+      gross: 492212
+      attendance: 7770
+      capacity_pct: 72.81
+      performances: 8
+    - week: "2012-09-02"
+      gross: 529972
+      attendance: 8049
+      capacity_pct: 75.42
+      performances: 8
+    - week: "2012-09-09"
+      gross: 416594
+      attendance: 6922
+      capacity_pct: 64.86
+      performances: 8
+    - week: "2012-09-16"
+      gross: 442787
+      attendance: 7412
+      capacity_pct: 69.45
+      performances: 8
+    - week: "2012-09-23"
+      gross: 371851
+      attendance: 6724
+      capacity_pct: 63.01
+      performances: 8
+    - week: "2012-09-30"
+      gross: 485269
+      attendance: 8091
+      capacity_pct: 75.82
+      performances: 8
+    - week: "2012-10-07"
+      gross: 529272
+      attendance: 8210
+      capacity_pct: 76.93
+      performances: 8
+    - week: "2012-10-14"
+      gross: 365689
+      attendance: 6006
+      capacity_pct: 56.28
+      performances: 8
+    - week: "2012-10-21"
+      gross: 393195
+      attendance: 6198
+      capacity_pct: 58.08
+      performances: 8
+    - week: "2012-10-28"
+      gross: 297777
+      attendance: 5481
+      capacity_pct: 51.36
+      performances: 8
+    - week: "2012-11-04"
+      gross: 198918
+      attendance: 3416
+      capacity_pct: 42.68
+      performances: 6
+    - week: "2012-11-11"
+      gross: 341557
+      attendance: 5406
+      capacity_pct: 50.66
+      performances: 8
+    - week: "2012-11-18"
+      gross: 475838
+      attendance: 6524
+      capacity_pct: 61.13
+      performances: 8
+    - week: "2012-11-25"
+      gross: 577305
+      attendance: 7493
+      capacity_pct: 70.21
+      performances: 8
+    - week: "2012-12-02"
+      gross: 391162
+      attendance: 5906
+      capacity_pct: 55.34
+      performances: 8
+    - week: "2012-12-09"
+      gross: 451614
+      attendance: 6593
+      capacity_pct: 61.78
+      performances: 8
+    - week: "2012-12-16"
+      gross: 536398
+      attendance: 7835
+      capacity_pct: 73.42
+      performances: 8
+    - week: "2012-12-23"
+      gross: 664725
+      attendance: 8848
+      capacity_pct: 82.91
+      performances: 8
+    - week: "2012-12-30"
+      gross: 1002121
+      attendance: 10396
+      capacity_pct: 97.41
+      performances: 8
+wikipedia:
+  title: "Bring It On: The Musical"
+  url: "https://en.wikipedia.org/wiki/Bring_It_On%3A_The_Musical"
+  pageid: 36189514
+  match_score: 9
+  summary: "Bring It On: The Musical is a musical with music by Tom Kitt and Lin-Manuel Miranda, lyrics by Amanda Green and Miranda, and book by Jeff Whitty. The musical, loosely based on the 2000 film of the same name written by Jessica Bendinger, focuses on the competitive world of cheerleading and over-the-top team rivalries.\nThe musical premiered at the Alliance Theatre in Atlanta, Georgia in January 2011. The cast included Amanda Lea LaVergne as Campbell, Adrienne Warren as Danielle, Nick Blaemire as Randall, Ryann Redmond as Bridget, and \"award-winning competitive cheerleaders from across the country\". A national tour of the musical played in major U.S. cities from November 2011 to June 2012.\nThe touring stage production began previews on Broadway in July 2012 at the St. James Theatre, before opening for a limited engagement on August 1, 2012, to December 30, 2012."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Bring It On: The Musical
 
 *Original musical · opened 01 August 2012 at the St. James Theatre (Broadway), New York*
+
+## Summary
+
+Bring It On: The Musical is a musical with music by Tom Kitt and Lin-Manuel Miranda, lyrics by Amanda Green and Miranda, and book by Jeff Whitty. The musical, loosely based on the 2000 film of the same name written by Jessica Bendinger, focuses on the competitive world of cheerleading and over-the-top team rivalries.
+The musical premiered at the Alliance Theatre in Atlanta, Georgia in January 2011. The cast included Amanda Lea LaVergne as Campbell, Adrienne Warren as Danielle, Nick Blaemire as Randall, Ryann Redmond as Bridget, and "award-winning competitive cheerleaders from across the country". A national tour of the musical played in major U.S. cities from November 2011 to June 2012.
+The touring stage production began previews on Broadway in July 2012 at the St. James Theatre, before opening for a limited engagement on August 1, 2012, to December 30, 2012.
 
 ## Run
 
@@ -34,8 +524,14 @@ sources:
 | Previewed from | 2012-07-12 |
 | Closed | 2012-12-30 |
 | Performances | unknown |
-| Theatre | St. James Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | St. James Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,13 +544,39 @@ sources:
 | Kylar | Janet Krupin |
 | La Cienega | Gregory Haney |
 | Nautica | Ariana DeBose |
-| Performer | Adrianna Parson, Antwan Bethea, Bettis Richardson, Billie Sue Roe, Brooklyn Freitag, Calli Alden, Casey Jamerson, Courtney Corbeille, Dahlston Delgado, Danielle Carlacci, David Ranck, Dexter Carr, Dominique Johnson, Haley Hannah, Lauren Whitt, Melody Mills, Michael Mindlin, Michael Naone Carter, Nikki Bohne, Rod Harrelson, Sheldon Tucker, Shonica Gooden, Teddy Toye |
+| Performer | Teddy Toye |
+| Performer | Bettis Richardson |
+| Performer | Billie Sue Roe |
+| Performer | Adrianna Parson |
+| Performer | Brooklyn Freitag |
+| Performer | Calli Alden |
+| Performer | Casey Jamerson |
+| Performer | Courtney Corbeille |
+| Performer | Dahlston Delgado |
+| Performer | Danielle Carlacci |
+| Performer | David Ranck |
+| Performer | Dexter Carr |
+| Performer | Dominique Johnson |
+| Performer | Haley Hannah |
+| Performer | Antwan Bethea |
+| Performer | Lauren Whitt |
+| Performer | Melody Mills |
+| Performer | Michael Mindlin |
+| Performer | Michael Naone Carter |
+| Performer | Nikki Bohne |
+| Performer | Rod Harrelson |
+| Performer | Sheldon Tucker |
+| Performer | Shonica Gooden |
 | Randall | Jason Gotay |
 | Skylar | Kate Rockwell |
 | Steven | Neil Haskell |
 | Twig | Nick Womack |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -89,24 +611,62 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | associate producer | Megan Larche |
 | producer | Glenn Ross |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | librettist | Jeff Whitty |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 25 |
+| First report | 2012-07-15 |
+| Last report | 2012-12-30 |
+| Total gross | $11,410,177 |
+| Paid attendance | 180,680 |
+| Reported performances | 171 |
+| Average ticket | $63.15 |
+| Average capacity | 71.1% |
+| Best week | 2012-12-30 · $1,002,121 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Bring It On: The Musical](https://en.wikipedia.org/wiki/Bring_It_On%3A_The_Musical) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

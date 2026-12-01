@@ -1,30 +1,641 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324691"
 title: "La Cage aux Folles"
 slug: "la-cage-aux-folles-2010"
+aliases:
+  - "La Jaula de las Locas (Spanish title)"
 show_type: "musical"
 production_type: "revival"
-opening_date: "2010-04-18"
-closing_date: "2011-05-01"
-preview_date: null
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2010-04-18"
+  closing: "2011-05-01"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "2010-04-18"
+      end: "2011-05-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jean-Michel"
+      performer: "AJ Shively"
+      person_id: "415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tabarro"
+      performer: "Bill Nolte"
+      person_id: "11226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Caitlin Mundth"
+      person_id: "13980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Babette"
+      performer: "Cheryl Stern"
+      person_id: "17515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francis"
+      performer: "Chris Hoch"
+      person_id: "17717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacqueline"
+      performer: "Christine Andreas"
+      person_id: "17886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Christophe Caballero"
+      person_id: "17993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Dale Hensley"
+      person_id: "20521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Etienne"
+      performer: "David Nathan Perlow"
+      person_id: "22094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albin"
+      performer: "Douglas Hodge"
+      person_id: "25690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne"
+      performer: "Elena Shaddow"
+      person_id: "29259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "M. Renaud"
+      performer: "Fred Applegate"
+      person_id: "36288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colette"
+      performer: "Heather Lindell"
+      person_id: "44874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georges"
+      performer: "Kelsey Grammer"
+      person_id: "63120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bitelle"
+      performer: "Logan Keslar"
+      person_id: "68279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hanna"
+      performer: "Nicholas Cunningham"
+      person_id: "84550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angelique"
+      performer: "Nick Adams"
+      person_id: "84634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacob"
+      performer: "Robin de+Jesus"
+      person_id: "95199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phaedra"
+      performer: "Sean A Carmon"
+      person_id: "99109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chantal"
+      performer: "Sean Patrick Doyle"
+      person_id: "99165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mercedes"
+      performer: "Terry Lavell"
+      person_id: "103564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Todd Lattimore"
+      person_id: "105239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Dindon"
+      performer: "Veanne Cox"
+      person_id: "106769"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "associate conductor"
+      name: "Antony Geralis"
+      person_id: "6390"
+    - department: "music"
+      role: "orchestrator"
+      name: "Jason Carr"
+      person_id: "53111"
+    - department: "music"
+      role: "lyricist"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "direction"
+      role: "choreographer"
+      name: "Lynne Page"
+      person_id: "70512"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Nicholas Cunningham"
+      person_id: "84550"
+    - department: "direction"
+      role: "director"
+      name: "Terry Johnson"
+      person_id: "103555"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Ben Hagen"
+      person_id: "9199"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "sound designer"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "costume designer"
+      name: "Matthew Wright"
+      person_id: "76795"
+    - department: "design"
+      role: "lighting designer"
+      name: "Nick Richings"
+      person_id: "84706"
+    - department: "design"
+      role: "make-up designer"
+      name: "Richard Mawbey"
+      person_id: "92966"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tim Shortall"
+      person_id: "105000"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+  producers:
+    - role: "producer (original)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "executive producer"
+      name: "Alecia Parker"
+      person_id: "2406"
+    - role: "producer"
+      name: "INCHarvey Weinstein"
+      person_id: "47888"
+    - role: "associate producer"
+      name: "Robert Driemeyer"
+      person_id: "94002"
+  crew:
+    - role: "stage manager"
+      name: "Glynn David Turner"
+      person_id: "41180"
+    - role: "production stage manager"
+      name: "Kristen Harris"
+      person_id: "64135"
+    - role: "assistant stage manager"
+      name: "Neveen Mahmoud"
+      person_id: "84467"
+  orchestra:
+    - instrument: "trumpet"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
+    - instrument: "tenor trombone"
+      performer: "Keith O'Quinn"
+      person_id: "63007"
+      chair: null
+    - instrument: "acoustic bass"
+      performer: "Marc Schmied"
+      person_id: "72055"
+      chair: null
+    - instrument: "woodwinds"
+      performer: "Roger Rosenberg"
+      person_id: "95458"
+      chair: null
+    - instrument: "drums/percussion"
+      performer: "Sean McDaniel"
+      person_id: "99153"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2010-04-11"
+  last_week: "2011-05-01"
+  weeks: 55
+  total_gross: 28455661
+  total_attendance: 340983
+  total_performances: 425
+  average_ticket: 83.45
+  average_capacity_pct: 73.3
+  best_week: "2010-06-27"
+  best_week_gross: 747616
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2010-04-11"
+      gross: 472826
+      attendance: 7152
+      capacity_pct: 85.14
+      performances: 0
+    - week: "2010-04-18"
+      gross: 403913
+      attendance: 7543
+      capacity_pct: 89.8
+      performances: 1
+    - week: "2010-04-25"
+      gross: 565424
+      attendance: 7510
+      capacity_pct: 89.4
+      performances: 8
+    - week: "2010-05-02"
+      gross: 555548
+      attendance: 6849
+      capacity_pct: 81.54
+      performances: 8
+    - week: "2010-05-09"
+      gross: 614658
+      attendance: 7397
+      capacity_pct: 88.06
+      performances: 8
+    - week: "2010-05-16"
+      gross: 673454
+      attendance: 8009
+      capacity_pct: 94.71
+      performances: 8
+    - week: "2010-05-23"
+      gross: 667774
+      attendance: 7377
+      capacity_pct: 87.24
+      performances: 8
+    - week: "2010-05-30"
+      gross: 619638
+      attendance: 7035
+      capacity_pct: 83.2
+      performances: 8
+    - week: "2010-06-06"
+      gross: 564666
+      attendance: 6300
+      capacity_pct: 74.5
+      performances: 8
+    - week: "2010-06-13"
+      gross: 642139
+      attendance: 7015
+      capacity_pct: 82.96
+      performances: 8
+    - week: "2010-06-20"
+      gross: 687825
+      attendance: 7316
+      capacity_pct: 86.52
+      performances: 8
+    - week: "2010-06-27"
+      gross: 747616
+      attendance: 8062
+      capacity_pct: 95.34
+      performances: 8
+    - week: "2010-07-04"
+      gross: 685416
+      attendance: 7880
+      capacity_pct: 93.19
+      performances: 8
+    - week: "2010-07-11"
+      gross: 644814
+      attendance: 6938
+      capacity_pct: 82.05
+      performances: 8
+    - week: "2010-07-18"
+      gross: 692444
+      attendance: 7428
+      capacity_pct: 87.84
+      performances: 8
+    - week: "2010-07-25"
+      gross: 586590
+      attendance: 6331
+      capacity_pct: 74.87
+      performances: 8
+    - week: "2010-08-01"
+      gross: 660053
+      attendance: 7035
+      capacity_pct: 83.2
+      performances: 8
+    - week: "2010-08-08"
+      gross: 648429
+      attendance: 7046
+      capacity_pct: 83.33
+      performances: 8
+    - week: "2010-08-15"
+      gross: 632042
+      attendance: 6969
+      capacity_pct: 82.41
+      performances: 8
+    - week: "2010-08-29"
+      gross: 581350
+      attendance: 6546
+      capacity_pct: 77.41
+      performances: 8
+    - week: "2010-09-05"
+      gross: 553143
+      attendance: 6223
+      capacity_pct: 73.59
+      performances: 8
+    - week: "2010-09-12"
+      gross: 458895
+      attendance: 5458
+      capacity_pct: 64.55
+      performances: 8
+    - week: "2010-09-19"
+      gross: 530552
+      attendance: 6354
+      capacity_pct: 75.14
+      performances: 8
+    - week: "2010-09-26"
+      gross: 532620
+      attendance: 6296
+      capacity_pct: 74.46
+      performances: 8
+    - week: "2010-10-03"
+      gross: 550643
+      attendance: 6487
+      capacity_pct: 76.71
+      performances: 8
+    - week: "2010-10-10"
+      gross: 574186
+      attendance: 6357
+      capacity_pct: 75.18
+      performances: 8
+    - week: "2010-10-17"
+      gross: 550196
+      attendance: 6128
+      capacity_pct: 72.47
+      performances: 8
+    - week: "2010-10-24"
+      gross: 579843
+      attendance: 6491
+      capacity_pct: 76.76
+      performances: 8
+    - week: "2010-10-31"
+      gross: 376082
+      attendance: 4528
+      capacity_pct: 53.55
+      performances: 8
+    - week: "2010-11-07"
+      gross: 412157
+      attendance: 4874
+      capacity_pct: 57.64
+      performances: 8
+    - week: "2010-11-14"
+      gross: 512909
+      attendance: 5982
+      capacity_pct: 70.74
+      performances: 8
+    - week: "2010-11-21"
+      gross: 441617
+      attendance: 5080
+      capacity_pct: 60.08
+      performances: 8
+    - week: "2010-11-28"
+      gross: 519409
+      attendance: 5512
+      capacity_pct: 65.18
+      performances: 8
+    - week: "2010-12-05"
+      gross: 530382
+      attendance: 5738
+      capacity_pct: 67.86
+      performances: 8
+    - week: "2010-12-12"
+      gross: 562152
+      attendance: 6215
+      capacity_pct: 73.5
+      performances: 8
+    - week: "2010-12-19"
+      gross: 453873
+      attendance: 5222
+      capacity_pct: 61.75
+      performances: 8
+    - week: "2010-12-26"
+      gross: 373855
+      attendance: 3772
+      capacity_pct: 50.98
+      performances: 7
+    - week: "2011-01-02"
+      gross: 665907
+      attendance: 7151
+      capacity_pct: 75.17
+      performances: 9
+    - week: "2011-01-09"
+      gross: 529448
+      attendance: 6416
+      capacity_pct: 75.88
+      performances: 8
+    - week: "2011-01-16"
+      gross: 528621
+      attendance: 6276
+      capacity_pct: 74.22
+      performances: 8
+    - week: "2011-01-23"
+      gross: 466933
+      attendance: 5620
+      capacity_pct: 66.46
+      performances: 8
+    - week: "2011-01-30"
+      gross: 491455
+      attendance: 6226
+      capacity_pct: 73.63
+      performances: 8
+    - week: "2011-02-06"
+      gross: 470138
+      attendance: 6022
+      capacity_pct: 71.22
+      performances: 8
+    - week: "2011-02-13"
+      gross: 592562
+      attendance: 6823
+      capacity_pct: 80.69
+      performances: 8
+    - week: "2011-02-20"
+      gross: 458407
+      attendance: 5977
+      capacity_pct: 70.68
+      performances: 8
+    - week: "2011-02-27"
+      gross: 410061
+      attendance: 5601
+      capacity_pct: 66.24
+      performances: 8
+    - week: "2011-03-06"
+      gross: 277675
+      attendance: 3811
+      capacity_pct: 45.07
+      performances: 8
+    - week: "2011-03-13"
+      gross: 325044
+      attendance: 4496
+      capacity_pct: 53.17
+      performances: 8
+    - week: "2011-03-20"
+      gross: 367191
+      attendance: 5285
+      capacity_pct: 62.5
+      performances: 8
+    - week: "2011-03-27"
+      gross: 321261
+      attendance: 6014
+      capacity_pct: 71.12
+      performances: 8
+    - week: "2011-04-03"
+      gross: 282683
+      attendance: 4136
+      capacity_pct: 48.91
+      performances: 8
+    - week: "2011-04-10"
+      gross: 289592
+      attendance: 4078
+      capacity_pct: 48.23
+      performances: 8
+    - week: "2011-04-17"
+      gross: 277702
+      attendance: 4577
+      capacity_pct: 54.13
+      performances: 8
+    - week: "2011-04-24"
+      gross: 479940
+      attendance: 6876
+      capacity_pct: 81.32
+      performances: 8
+    - week: "2011-05-01"
+      gross: 361908
+      attendance: 5143
+      capacity_pct: 60.82
+      performances: 8
+wikipedia:
+  title: "La Cage aux Folles (musical)"
+  url: "https://en.wikipedia.org/wiki/La_Cage_aux_Folles_%28musical%29"
+  pageid: 1195142
+  match_score: 13
+  summary: "La Cage aux Folles (French pronunciation: [la kaʒ o fɔl]) is a musical with music and lyrics by Jerry Herman and a book by Harvey Fierstein.\nBased on the 1973 French play of the same name, the show tells the story of a gay couple, Georges, the manager of a Saint-Tropez nightclub featuring drag entertainment, and Albin, his romantic partner and star attraction; farcical adventures ensue when household dynamics intersect with an ultra-conservative politician. \nOpening on Broadway in 1983, La Cage broke barriers for gay representation by becoming the first hit Broadway musical centered on a homosexual relationship. The show's act one finale \"I Am What I Am\" received praise as a \"gay anthem\" and has been widely recorded.\nThe original production ran for more than four years (1,761 performances), and won six Tony Awards, including Best Musical, Best Score, and Best Book.\nThe success of the musical spawned a West End (London) production and several international runs. Subsequent revivals have garnered considerable success, winning the Tony Award for Best Revival of a Musical in both 2005 and 2010, as well as the Olivier Award for Best Musical Revival in 2009."
+  plot: "Georges, the master of ceremonies, welcomes the audience to his St. Tropez drag nightclub, \"La Cage aux Folles\". The chorus line known as Les Cagelles appear and introduce themselves to the audience (\"We Are What We Are\"). Georges and his spouse, Albin, have lived happily together for many years in an apartment above La Cage with their \"maid\" Jacob. Albin is a drag queen and the star performer of La Cage aux Folles under the alias of \"Zaza\".\nAs Albin prepares to perform (\"[A Little More] Mascara\"), Georges' 24-year-old son Jean-Michel (the offspring of a confused, youthful liaison with a woman named Sybil) arrives home with the news that he is engaged to Anne Dindon. Georges is reluctant to approve of Jean-Michel's engagement, but Jean-Michel assures his father that he is in love with Anne (\"With Anne on My Arm\"). Unfortunately, her father is head of the \"Tradition, Family and Morality Party\", whose stated goal is to close the local drag clubs. Anne's parents want to meet their daughter's future in-laws. Jean-Michel has lied to his fiancée, describing Georges as a retired diplomat. Jean-Michel pleads with Georges to tell Albin to absent himself (and his flamboyant behaviors) for the visit - and for Georges to redecorate the apartment in a more subdued fashion. Jean-Michel also asks Georges to invite Sybil, who has barely seen him since his birth, to dinner in Albin's stead. Albin returns from the show to greet his son when Georges suggests that they take a walk (\"With You on My Arm\").\nGeorges takes Albin to the Promenade Café, owned by Monsieur and Madame Renaud, where he attempts to soften Albin's emotions before telling him of Jean-Michel's request (\"Song on the Sand\"). Before Georges can break the news to him, Albin suggests that they hurry back to La Cage to make it in time for the next show. They arrive in time and Albin takes the stage once more as Zaza (\"La Cage aux Folles\"). While Albin is performing, Georges and Jean-Michel quickly redecorate the house. While Albin is changing for his next number, he notices the two carrying his gowns and demands to know what is going on. Georges finally tells Albin of Jean-Michel's plan and expects Albin to explode with fury, but he remains silent. Albin then re-joins Les Cagelles onstage, tells them to leave, and begins to sing alone in defiance of Jean-Michel, stating that he is proud of who he is and refuses to change for anyone (\"I Am What I Am\"). He throws his wig at Georges and departs in a huff.\n\nThe next morning, Georges finds Albin at the Promenade Café after his abrupt departure and apologizes (\"Song on the Sand [Reprise]\"). He then suggests to Albin that he dress up for dinner as macho \"Uncle Al\". Albin is still upset, but reluctantly agrees to act like a heterosexual for Jean-Michel. With the help of Monsieur and Madame Renaud, Georges successfully teaches Albin to abandon his flamboyancy (\"Masculinity\"). Back at the chastely redesigned apartment, Georges shows \"Uncle Al\" to Jean-Michel. Jean-Michel doesn't like the idea and expresses his dislike for Albin's lifestyle. Georges angrily reminds Jean-Michel of how good of a \"mother\" Albin has been to him (\"Look Over There\"). They then receive a telegram that Jean-Michel's mother Sybil is not coming and Anne's parents arrive (\"Dishes [Cocktail Counterpoint]\"). Hoping to save the day, Albin appears as Jean-Michel's buxom, forty-year-old mother, in pearls and sensible shoes. The nervous Jacob burns the dinner, so a trip to a local restaurant, \"Chez Jacqueline\", belonging to an old friend of Albin and Georges, is quickly arranged. No one has told Jacqueline of the situation, and she asks Albin (as Zaza) for a song, to which he hesitantly agrees (\"The Best of Times\"). Everyone in the restaurant begins to take part in the song, causing Albin to yield to the frenzy of performance and tear off his wig at the song's climax, revealing his true identity.\nBack at the apartment, the Dindons plead with their daughter to abandon her …"
+  awards_text: "La Cage became the first musical to twice win the Tony for Best Revival, in addition to its original Best Musical Tony: a triumph for all its Broadway productions. The show has garnered five nominations for Tony Award for Best Actor in a Musical from its three Broadway productions, twice for actors in the role of Georges and three times for those in the role of Albin; winning the award twice, both for actors playing Albin."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # La Cage aux Folles
 
 *Revival musical · opened 18 April 2010 at the Longacre Theatre, New York*
+
+## Summary
+
+La Cage aux Folles (French pronunciation: [la kaʒ o fɔl]) is a musical with music and lyrics by Jerry Herman and a book by Harvey Fierstein.
+Based on the 1973 French play of the same name, the show tells the story of a gay couple, Georges, the manager of a Saint-Tropez nightclub featuring drag entertainment, and Albin, his romantic partner and star attraction; farcical adventures ensue when household dynamics intersect with an ultra-conservative politician. 
+Opening on Broadway in 1983, La Cage broke barriers for gay representation by becoming the first hit Broadway musical centered on a homosexual relationship. The show's act one finale "I Am What I Am" received praise as a "gay anthem" and has been widely recorded.
+The original production ran for more than four years (1,761 performances), and won six Tony Awards, including Best Musical, Best Score, and Best Book.
+The success of the musical spawned a West End (London) production and several international runs. Subsequent revivals have garnered considerable success, winning the Tony Award for Best Revival of a Musical in both 2005 and 2010, as well as the Olivier Award for Best Musical Revival in 2009.
 
 ## Run
 
@@ -34,8 +645,14 @@ sources:
 | Previewed from | — |
 | Closed | 2011-05-01 |
 | Performances | unknown |
-| Theatre | Longacre Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -58,12 +675,18 @@ sources:
 | M. Renaud | Fred Applegate |
 | Mercedes | Terry Lavell |
 | Mme. Dindon | Veanne Cox |
-| Performer | Caitlin Mundth, Christophe Caballero, Todd Lattimore |
+| Performer | Todd Lattimore |
+| Performer | Caitlin Mundth |
+| Performer | Christophe Caballero |
 | Phaedra | Sean A Carmon |
 | Tabarro | Bill Nolte |
 | Waiter | Dale Hensley |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -142,17 +765,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Patrick Sullivan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 55 |
+| First report | 2010-04-11 |
+| Last report | 2011-05-01 |
+| Total gross | $28,455,661 |
+| Paid attendance | 340,983 |
+| Reported performances | 425 |
+| Average ticket | $83.45 |
+| Average capacity | 73.3% |
+| Best week | 2010-06-27 · $747,616 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Georges, the master of ceremonies, welcomes the audience to his St. Tropez drag nightclub, "La Cage aux Folles". The chorus line known as Les Cagelles appear and introduce themselves to the audience ("We Are What We Are"). Georges and his spouse, Albin, have lived happily together for many years in an apartment above La Cage with their "maid" Jacob. Albin is a drag queen and the star performer of La Cage aux Folles under the alias of "Zaza".
+As Albin prepares to perform ("[A Little More] Mascara"), Georges' 24-year-old son Jean-Michel (the offspring of a confused, youthful liaison with a woman named Sybil) arrives home with the news that he is engaged to Anne Dindon. Georges is reluctant to approve of Jean-Michel's engagement, but Jean-Michel assures his father that he is in love with Anne ("With Anne on My Arm"). Unfortunately, her father is head of the "Tradition, Family and Morality Party", whose stated goal is to close the local drag clubs. Anne's parents want to meet their daughter's future in-laws. Jean-Michel has lied to his fiancée, describing Georges as a retired diplomat. Jean-Michel pleads with Georges to tell Albin to absent himself (and his flamboyant behaviors) for the visit - and for Georges to redecorate the apartment in a more subdued fashion. Jean-Michel also asks Georges to invite Sybil, who has barely seen him since his birth, to dinner in Albin's stead. Albin returns from the show to greet his son when Georges suggests that they take a walk ("With You on My Arm").
+Georges takes Albin to the Promenade Café, owned by Monsieur and Madame Renaud, where he attempts to soften Albin's emotions before telling him of Jean-Michel's request ("Song on the Sand"). Before Georges can break the news to him, Albin suggests that they hurry back to La Cage to make it in time for the next show. They arrive in time and Albin takes the stage once more as Zaza ("La Cage aux Folles"). While Albin is performing, Georges and Jean-Michel quickly redecorate the house. While Albin is changing for his next number, he notices the two carrying his gowns and demands to know what is going on. Georges finally tells Albin of Jean-Michel's plan and expects Albin to explode with fury, but he remains silent. Albin then re-joins Les Cagelles onstage, tells them to leave, and begins to sing alone in defiance of Jean-Michel, stating that he is proud of who he is and refuses to change for anyone ("I Am What I Am"). He throws his wig at Georges and departs in a huff.
+
+The next morning, Georges finds Albin at the Promenade Café after his abrupt departure and apologizes ("Song on the Sand [Reprise]"). He then suggests to Albin that he dress up for dinner as macho "Uncle Al". Albin is still upset, but reluctantly agrees to act like a heterosexual for Jean-Michel. With the help of Monsieur and Madame Renaud, Georges successfully teaches Albin to abandon his flamboyancy ("Masculinity"). Back at the chastely redesigned apartment, Georges shows "Uncle Al" to Jean-Michel. Jean-Michel doesn't like the idea and expresses his dislike for Albin's lifestyle. Georges angrily reminds Jean-Michel of how good of a "mother" Albin has been to him ("Look Over There"). They then receive a telegram that Jean-Michel's mother Sybil is not coming and Anne's parents arrive ("Dishes [Cocktail Counterpoint]"). Hoping to save the day, Albin appears as Jean-Michel's buxom, forty-year-old mother, in pearls and sensible shoes. The nervous Jacob burns the dinner, so a trip to a local restaurant, "Chez Jacqueline", belonging to an old friend of Albin and Georges, is quickly arranged. No one has told Jacqueline of the situation, and she asks Albin (as Zaza) for a song, to which he hesitantly agrees ("The Best of Times"). Everyone in the restaurant begins to take part in the song, causing Albin to yield to the frenzy of performance and tear off his wig at the song's climax, revealing his true identity.
+Back at the apartment, the Dindons plead with their daughter to abandon her …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [La Cage aux Folles (musical)](https://en.wikipedia.org/wiki/La_Cage_aux_Folles_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

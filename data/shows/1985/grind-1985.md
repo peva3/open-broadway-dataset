@@ -1,30 +1,372 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4924"
 title: "Grind"
 slug: "grind-1985"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1985-04-16"
-closing_date: "1985-06-22"
-preview_date: null
-performances: 71
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Mark Hellinger Theatre"
-  city: "New York"
-  id: "5053"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1985-04-16"
+  closing: "1985-06-22"
+counts:
+  previews: null
+  performances: 71
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Mark Hellinger Theatre"
+      city: "New York"
+      start: "1985-04-16"
+      end: "1985-06-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Leroy"
+      performer: "Ben Vereen"
+      person_id: "9327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis"
+      performer: "Brian McKay"
+      person_id: "12912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kitty"
+      performer: "Candy Brown"
+      person_id: "14141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maybelle"
+      performer: "Carol Woods"
+      person_id: "14844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Romaine"
+      performer: "Dana Lorge"
+      person_id: "20798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "David Reitman"
+      person_id: "22194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grover"
+      performer: "Donald Acree"
+      person_id: "24160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mechanical Man"
+      performer: "Dwight Baxter"
+      person_id: "25968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kitty"
+      performer: "Gayle Samuels"
+      person_id: "37851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruby"
+      performer: "Hope Clarke"
+      person_id: "47230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mechanical Man"
+      performer: "Jackie Jay Patterson"
+      person_id: "50809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solly"
+      performer: "Joey Faye"
+      person_id: "56655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tough"
+      performer: "Kelly Walters"
+      person_id: "63112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry"
+      performer: "Lee Wallace"
+      person_id: "65760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Satin"
+      performer: "Leilani Jones"
+      person_id: "65866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Knockabout/Tough"
+      performer: "Leonard John Crofoot"
+      person_id: "66398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Knockabout/Tough"
+      performer: "Malcolm Perry"
+      person_id: "71784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vernelle"
+      performer: "Marion Ramsey"
+      person_id: "74179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike"
+      performer: "Oscar Stokes"
+      person_id: "86273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Knockabout/Tough"
+      performer: "Ray Roderick"
+      person_id: "91607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grover"
+      performer: "Raymond Rickman"
+      person_id: "91788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Faye"
+      performer: "Ruth Brisbane"
+      person_id: "97072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Romaine"
+      performer: "Sharon Murray"
+      person_id: "99541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Knockabout/Tough"
+      performer: "Steve Owsley"
+      person_id: "101565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gus"
+      performer: "Stubby Kaye"
+      person_id: "101888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doyle"
+      performer: "Timothy Nolen"
+      person_id: "105086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fleta"
+      performer: "Valarie Pettiford"
+      person_id: "106546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Linette"
+      performer: "Wynonna Smith"
+      person_id: "112176"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Bill Byers"
+      person_id: "11063"
+    - department: "music"
+      role: "lyricist"
+      name: "Ellen Fitzhugh"
+      person_id: "29926"
+    - department: "music"
+      role: "composer"
+      name: "Larry Grossman"
+      person_id: "64709"
+    - department: "music"
+      role: "musical director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Tom Fay"
+      person_id: "105383"
+    - department: "direction"
+      role: "director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Larry Vickers"
+      person_id: "64817"
+    - department: "direction"
+      role: "choreographer"
+      name: "Lester Wilson"
+      person_id: "66879"
+    - department: "design"
+      role: "scenic designer"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "costume designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "sound designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "make-up designer"
+      name: "Richard Allen"
+      person_id: "92466"
+  producers:
+    - role: "producer"
+      name: "Martin Richards"
+      person_id: "75342"
+    - role: "executive producer"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "producer (in association with)"
+      name: "Susan Madden Samson"
+      person_id: "102139"
+  crew:
+    - role: "production stage manager"
+      name: "Beverley Randolph"
+      person_id: "10917"
+    - role: "stage manager"
+      name: "Richard Evans"
+      person_id: "92697"
+    - role: "assistant stage manager"
+      name: "William Kirk"
+      person_id: "111003"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Grind (musical)"
+  url: "https://en.wikipedia.org/wiki/Grind_%28musical%29"
+  pageid: 8423608
+  match_score: 13
+  summary: "Grind is a 1985 musical with music by Larry Grossman, lyrics by Ellen Fitzhugh, and a book by Fay Kanin. Grind is a portrait of a largely African-American burlesque house in Chicago in the Thirties.\nReviews of the production were mixed at best. In his The New York Times review, Frank Rich wrote: \"...the show has become a desperate barrage of arbitrary musical numbers, portentous staging devices, extravagant costumes..., confused plot twists and sociological bromides...\"\nGrind eventually closed after a run of slightly more than two months, losing its entire $4.75 million investment. It was one of a string of six Broadway flops directed by Hal Prince in the 1980s, and Prince and three other members of the creative team were suspended by the Dramatists Guild for signing a \"substandard contract.\"\nIn a Broadway season described by theater historian Ken Mandelbaum as \"dismal\" for new musicals, Grind was nominated for seven Tony Awards, including Best Musical; it eventually won two, for Best Featured Actress in a Musical (Leilani Jones) and Best Costume Design (Florence Klotz)."
+  plot: "The Prologue\nThe singers, dancers, comedians, and strippers who make up the ensemble of Harry Earle's Burlesque take the stage and welcome the audience (“This Must Be the Place”). The year is 1933 and the city is Chicago. We are introduced to the white characters: HARRY EARLE, the owner of the venue; his wife, ROMAINE, who is a stripper; and the lead white comedians, SOLLY and GUS. We are also introduced to the black characters: LEROY, the lead black comedian; SATIN, who is also a stripper; and MAYBELLE, the wardrobe lady for the black performers.\n\nAct One\nBackstage, the color lines are harshly drawn: The white performers congregate in one dressing room, while the black performers congregate in another. Black and white performers do not perform together onstage during the various acts, as dictated by the local authorities.\nLeroy, a known playboy who has had affairs with many of the black chorus girls, flirts with Satin and orders ribs for the women. Harry interviews LINETTE, who is applying to become one of the black chorus girls. In a private moment, Gus confesses to Solly that he's been losing his eyesight. Solly assures that Gus that as long as the routines go well, no one will notice.\nOnstage, Gus performs a hospital sketch with Romaine (who plays a sexy nurse) and an actor referred to as The Stooge (“Cadaver”). The sketch goes awry when Gus accidentally sticks The Stooge with a prop needle, which causes the actor to quit the show. Gus tries to brush off the incident, but Harry is quick to point out that this is the third “Stooge” to quit in two weeks. Satin goes onstage to perform a strip routine (“A Sweet Thing Like Me”).\nGus, unable to find a replacement sketch partner, enters the alley outside the venue so he can think (“I Get Myself Out”). In a moment of desperation, he enlists DOYLE, one of the many homeless men who reside in the alley. Doyle is drunk and doesn't speak, but Gus moves forward.\nInside the venue, Harry speaks with DIX, a neighborhood cop. Dix is assured that none of the performers are violating color lines and is invited to take a look around to ensure this fact. Gus introduces Doyle to Harry, who rejects the bum outright. Nevertheless, Gus tells Doyle to wait for him in his dressing room. Doyle, confused and unfamiliar with the venue, walks upstairs to the black dressing room.\nLeroy arrives with ribs and continues to flirt with Satin, who has been unsettled by the appearance of Dix. Leroy assures her and the black chorus girls that everything will be fine (“My Daddy Always Taught Me to Share”). When he goes upstairs to the black dressing room, Leroy is surprised to find Doyle waiting. He leads the stranger downstairs to the white dressing room and offers him a bottle of whiskey, which Doyle eagerly accepts. Gus, Solly, and Romaine desperately try to sober Doyle up in time for his first performance.\nIn the alley, Satin meets with her kid brother, GROVER. Satin has been giving Grover money she's earned to help their mother, MRS. OVETHA FAYE. Mrs. Faye, who appears in the alley, makes it clear that she does not want her daughter's money, as it has been earned working at the burlesque venue. Mrs. Faye exits with Grover, leaving Satin to fume. Leroy tries to comfort her, though she assumes it is yet another pass. She reveals her true name (Laticia) and insists that the woman Leroy sees onstage every night is not the woman he'd be bringing home. When she eventually settles down, it will be with the kind of man “they don’t make anymore” (“All Things To One Man”. Leroy, taken aback by her display of emotion, makes a joke before heading onstage. During his routine (“The Line”), Leroy despairs over his inability to be serious when the moment counts.\nGus and Doyle, having managed to squeak through their first performance, exit into the alley. When Gus tries to worm his way out of paying Doyle, the latter lashes out. Gus begs Doyle to return the next day so that they may continue working together. Doyle, left …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Grind
 
 *Original musical · opened 16 April 1985 at the Mark Hellinger Theatre, New York*
+
+## Summary
+
+Grind is a 1985 musical with music by Larry Grossman, lyrics by Ellen Fitzhugh, and a book by Fay Kanin. Grind is a portrait of a largely African-American burlesque house in Chicago in the Thirties.
+Reviews of the production were mixed at best. In his The New York Times review, Frank Rich wrote: "...the show has become a desperate barrage of arbitrary musical numbers, portentous staging devices, extravagant costumes..., confused plot twists and sociological bromides..."
+Grind eventually closed after a run of slightly more than two months, losing its entire $4.75 million investment. It was one of a string of six Broadway flops directed by Hal Prince in the 1980s, and Prince and three other members of the creative team were suspended by the Dramatists Guild for signing a "substandard contract."
+In a Broadway season described by theater historian Ken Mandelbaum as "dismal" for new musicals, Grind was nominated for seven Tony Awards, including Best Musical; it eventually won two, for Best Featured Actress in a Musical (Leilani Jones) and Best Costume Design (Florence Klotz).
 
 ## Run
 
@@ -34,8 +376,14 @@ sources:
 | Previewed from | — |
 | Closed | 1985-06-22 |
 | Performances | 71 |
-| Theatre | Mark Hellinger Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Mark Hellinger Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,27 +391,38 @@ sources:
 | --- | --- |
 | Doyle | Timothy Nolen |
 | Fleta | Valarie Pettiford |
-| Grover | Donald Acree, Raymond Rickman |
+| Grover | Donald Acree |
+| Grover | Raymond Rickman |
 | Gus | Stubby Kaye |
 | Harry | Lee Wallace |
-| Kitty | Candy Brown, Gayle Samuels |
-| Knockabout/Tough | Leonard John Crofoot, Malcolm Perry, Ray Roderick, Steve Owsley |
+| Kitty | Candy Brown |
+| Kitty | Gayle Samuels |
+| Knockabout/Tough | Steve Owsley |
+| Knockabout/Tough | Leonard John Crofoot |
+| Knockabout/Tough | Malcolm Perry |
+| Knockabout/Tough | Ray Roderick |
 | Leroy | Ben Vereen |
 | Linette | Wynonna Smith |
 | Louis | Brian McKay |
 | Maybelle | Carol Woods |
-| Mechanical Man | Dwight Baxter, Jackie Jay Patterson |
+| Mechanical Man | Dwight Baxter |
+| Mechanical Man | Jackie Jay Patterson |
 | Mike | Oscar Stokes |
 | Mrs. Faye | Ruth Brisbane |
 | Performer | David Reitman |
-| Romaine | Dana Lorge, Sharon Murray |
+| Romaine | Dana Lorge |
+| Romaine | Sharon Murray |
 | Ruby | Hope Clarke |
 | Satin | Leilani Jones |
 | Solly | Joey Faye |
 | Tough | Kelly Walters |
 | Vernelle | Marion Ramsey |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -113,6 +472,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Beverley Randolph |
 | stage manager | Richard Evans |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -124,17 +487,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (from an idea by) | Bob Wynn |
 | theatre owner / operator | The Messrs Nederlander |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The Prologue
+The singers, dancers, comedians, and strippers who make up the ensemble of Harry Earle's Burlesque take the stage and welcome the audience (“This Must Be the Place”). The year is 1933 and the city is Chicago. We are introduced to the white characters: HARRY EARLE, the owner of the venue; his wife, ROMAINE, who is a stripper; and the lead white comedians, SOLLY and GUS. We are also introduced to the black characters: LEROY, the lead black comedian; SATIN, who is also a stripper; and MAYBELLE, the wardrobe lady for the black performers.
+
+Act One
+Backstage, the color lines are harshly drawn: The white performers congregate in one dressing room, while the black performers congregate in another. Black and white performers do not perform together onstage during the various acts, as dictated by the local authorities.
+Leroy, a known playboy who has had affairs with many of the black chorus girls, flirts with Satin and orders ribs for the women. Harry interviews LINETTE, who is applying to become one of the black chorus girls. In a private moment, Gus confesses to Solly that he's been losing his eyesight. Solly assures that Gus that as long as the routines go well, no one will notice.
+Onstage, Gus performs a hospital sketch with Romaine (who plays a sexy nurse) and an actor referred to as The Stooge (“Cadaver”). The sketch goes awry when Gus accidentally sticks The Stooge with a prop needle, which causes the actor to quit the show. Gus tries to brush off the incident, but Harry is quick to point out that this is the third “Stooge” to quit in two weeks. Satin goes onstage to perform a strip routine (“A Sweet Thing Like Me”).
+Gus, unable to find a replacement sketch partner, enters the alley outside the venue so he can think (“I Get Myself Out”). In a moment of desperation, he enlists DOYLE, one of the many homeless men who reside in the alley. Doyle is drunk and doesn't speak, but Gus moves forward.
+Inside the venue, Harry speaks with DIX, a neighborhood cop. Dix is assured that none of the performers are violating color lines and is invited to take a look around to ensure this fact. Gus introduces Doyle to Harry, who rejects the bum outright. Nevertheless, Gus tells Doyle to wait for him in his dressing room. Doyle, confused and unfamiliar with the venue, walks upstairs to the black dressing room.
+Leroy arrives with ribs and continues to flirt with Satin, who has been unsettled by the appearance of Dix. Leroy assures her and the black chorus girls that everything will be fine (“My Daddy Always Taught Me to Share”). When he goes upstairs to the black dressing room, Leroy is surprised to find Doyle waiting. He leads the stranger downstairs to the white dressing room and offers him a bottle of whiskey, which Doyle eagerly accepts. Gus, Solly, and Romaine desperately try to sober Doyle up in time for his first performance.
+In the alley, Satin meets with her kid brother, GROVER. Satin has been giving Grover money she's earned to help their mother, MRS. OVETHA FAYE. Mrs. Faye, who appears in the alley, makes it clear that she does not want her daughter's money, as it has been earned working at the burlesque venue. Mrs. Faye exits with Grover, leaving Satin to fume. Leroy tries to comfort her, though she assumes it is yet another pass. She reveals her true name (Laticia) and insists that the woman Leroy sees onstage every night is not the woman he'd be bringing home. When she eventually settles down, it will be with the kind of man “they don’t make anymore” (“All Things To One Man”. Leroy, taken aback by her display of emotion, makes a joke before heading onstage. During his routine (“The Line”), Leroy despairs over his inability to be serious when the moment counts.
+Gus and Doyle, having managed to squeak through their first performance, exit into the alley. When Gus tries to worm his way out of paying Doyle, the latter lashes out. Gus begs Doyle to return the next day so that they may continue working together. Doyle, left …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Grind (musical)](https://en.wikipedia.org/wiki/Grind_%28musical%29) (CC BY-SA).

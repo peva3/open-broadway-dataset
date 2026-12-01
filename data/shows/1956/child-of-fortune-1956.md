@@ -1,25 +1,182 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321271"
 title: "Child of Fortune"
 slug: "child-of-fortune-1956"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1956-11-13"
-closing_date: "1956-12-01"
-preview_date: null
-performances: 23
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1956-11-13"
+  closing: "1956-12-01"
+counts:
+  previews: null
+  performances: 23
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1956-11-13"
+      end: "1956-12-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Eugenio"
+      performer: "Anthony Di Palazzo"
+      person_id: "6160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bennett"
+      performer: "Bert Bertram"
+      person_id: "9819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate Croy"
+      performer: "Betsy von Furstenberg"
+      person_id: "10407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Denning"
+      performer: "Edmund Purdom"
+      person_id: "27339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lionel Croy"
+      performer: "Martyn Green"
+      person_id: "75436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bianca"
+      performer: "Mary Foskett"
+      person_id: "75775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Shepherd"
+      performer: "Mildred Dunnock"
+      person_id: "79744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Lowder"
+      performer: "Norah Howard"
+      person_id: "85231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Marcus Annersley"
+      performer: "Peter Pagan"
+      person_id: "89370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milly Temple"
+      performer: "Pippa Scott"
+      person_id: "90234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Luke Strett, M.D."
+      performer: "Stafford Dickens"
+      person_id: "100770"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "scenic designer"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - department: "design"
+      role: "costume designer"
+      name: "William Pitkin"
+      person_id: "111320"
+  producers:
+    - role: "producer"
+      name: "Jed Harris"
+      person_id: "54127"
+  crew:
+    - role: "stage manager"
+      name: "George Greenberg"
+      person_id: "38809"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Child of Fortune
@@ -34,8 +191,14 @@ sources:
 | Previewed from | — |
 | Closed | 1956-12-01 |
 | Performances | 23 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +216,19 @@ sources:
 | Sir Luke Strett, M.D. | Stafford Dickens |
 | Susan Shepherd | Mildred Dunnock |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -74,23 +249,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | George Greenberg |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Guy Bolton |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

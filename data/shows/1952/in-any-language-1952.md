@@ -1,25 +1,248 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322828"
 title: "In Any Language"
 slug: "in-any-language-1952"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1952-10-07"
-closing_date: "1952-11-15"
-preview_date: null
-performances: 45
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1952-10-07"
+  closing: "1952-11-15"
+counts:
+  previews: null
+  performances: 45
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1952-10-07"
+      end: "1952-11-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Signore Mazzi"
+      performer: "Alfred Bascetta"
+      person_id: "2868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Signore Rossi"
+      performer: "Dino Terranova"
+      person_id: "23619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valerie McGuire"
+      performer: "Eileen Heckart"
+      person_id: "28759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fawzieh"
+      performer: "Francine Bond"
+      person_id: "34941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter"
+      performer: "Fred Porcelli"
+      person_id: "36597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Porter"
+      performer: "Giorgio Spelvino"
+      person_id: "40655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Della Fontana"
+      performer: "Gloria Marlowe"
+      person_id: "41103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aldo Carmenelli"
+      performer: "Joe De Santis"
+      person_id: "56289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Little Waiter"
+      performer: "Joe Verdi"
+      person_id: "56531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Jove Paone"
+      person_id: "60429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Girl"
+      performer: "Karin Flanagan"
+      person_id: "61864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandi"
+      performer: "Lee Papell"
+      person_id: "65696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beansy Oliver"
+      performer: "Louis Hawkins"
+      person_id: "69116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Turkish Gentleman"
+      performer: "Maurice Gosfield"
+      person_id: "77154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marchesa Del Veccio Sporenza"
+      performer: "Nita Naldi"
+      person_id: "85035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Signore Zucco"
+      performer: "Philip Barbera"
+      person_id: "89658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lorenzo"
+      performer: "Robert Ottaviano"
+      person_id: "94626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mama Carmenelli"
+      performer: "Rossana San Marco"
+      person_id: "96424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hannah King"
+      performer: "Uta Hagen"
+      person_id: "106477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Hill"
+      performer: "Walter Matthau"
+      person_id: "109196"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "design"
+      role: "scenic designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+  producers:
+    - role: "producer"
+      name: "Jule Styne"
+      person_id: "60836"
+  crew:
+    - role: "assistant stage manager"
+      name: "Lee Papell"
+      person_id: "65696"
+    - role: "stage manager"
+      name: "Robert Griffith"
+      person_id: "94178"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # In Any Language
@@ -34,8 +257,14 @@ sources:
 | Previewed from | — |
 | Closed | 1952-11-15 |
 | Performances | 45 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -62,7 +291,15 @@ sources:
 | Signore Zucco | Philip Barbera |
 | Valerie McGuire | Eileen Heckart |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -91,6 +328,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Lee Papell |
 | stage manager | Robert Griffith |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,17 +339,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Henry Garson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,338 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324403"
 title: "Three Men on a Horse"
 slug: "three-men-on-a-horse-1993"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1993-04-13"
-closing_date: "1993-05-16"
-preview_date: null
-performances: 39
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1993-04-13"
+  closing: "1993-05-16"
+counts:
+  previews: null
+  performances: 39
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1993-04-13"
+      end: "1993-05-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Harry"
+      performer: "Andrew Bloch"
+      person_id: "4649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delivery Boy"
+      performer: "Danny Burstein"
+      person_id: "21151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Racetrack Announcer"
+      performer: "\"ii\" Dave Johnson"
+      person_id: "21410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gus"
+      performer: "David Geist"
+      person_id: "21763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarence Dobbins"
+      performer: "Edmund C Davys"
+      person_id: "27281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mabel"
+      performer: "Ellen Greene"
+      person_id: "29935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Maid"
+      performer: "Heather Harlan"
+      person_id: "44862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moses"
+      performer: "Helmar Augustus Cooper"
+      person_id: "45861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patsy"
+      performer: "Jack Klugman"
+      person_id: "50388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie"
+      performer: "Jerry Stiller"
+      person_id: "55031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry"
+      performer: "Joey Faye"
+      person_id: "56655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Tailor"
+      performer: "John Beal"
+      person_id: "56869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Carver"
+      performer: "John Franklyn Robbins"
+      person_id: "57482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Audrey Trowbridge"
+      performer: "Julie Hagerty"
+      person_id: "61181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria"
+      performer: "Leslie Anderson"
+      person_id: "66641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mabel"
+      performer: "Margery Murray"
+      person_id: "72788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al"
+      performer: "Michael Stuhlbarg"
+      person_id: "79217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvia"
+      performer: "Nora Mae Lyng"
+      person_id: "85203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarence Dobbins"
+      performer: "Ralph Williams"
+      person_id: "91230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Tailor"
+      performer: "Rand Mitchell"
+      person_id: "91279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Erwin Trowbridge"
+      performer: "Tony Randall"
+      person_id: "105952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frankie"
+      performer: "Zane Lasky"
+      person_id: "112515"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "direction"
+      role: "director"
+      name: "John Tillinger"
+      person_id: "58682"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "scenic designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "hair designer"
+      name: "Robert Fama"
+      person_id: "94086"
+    - department: "design"
+      role: "sound designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "executive producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
+  crew:
+    - role: "stage manager"
+      name: "Bob Borod"
+      person_id: "11940"
+    - role: "assistant stage manager"
+      name: "David John O'Brien"
+      person_id: "21889"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1993-03-28"
+  last_week: "1993-05-16"
+  weeks: 8
+  total_gross: 1031113
+  total_attendance: 41277
+  total_performances: 39
+  average_ticket: 24.98
+  average_capacity_pct: 73.1
+  best_week: "1993-04-18"
+  best_week_gross: 148970
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1993-03-28"
+      gross: 116697
+      attendance: 5123
+      capacity_pct: 71.39
+      performances: 0
+    - week: "1993-04-04"
+      gross: 105854
+      attendance: 4293
+      capacity_pct: 59.82
+      performances: 0
+    - week: "1993-04-11"
+      gross: 136364
+      attendance: 5887
+      capacity_pct: 82.04
+      performances: 0
+    - week: "1993-04-18"
+      gross: 148970
+      attendance: 5962
+      capacity_pct: 83.08
+      performances: 8
+    - week: "1993-04-25"
+      gross: 119685
+      attendance: 4824
+      capacity_pct: 76.83
+      performances: 7
+    - week: "1993-05-02"
+      gross: 133356
+      attendance: 4974
+      capacity_pct: 69.31
+      performances: 8
+    - week: "1993-05-09"
+      gross: 123743
+      attendance: 4533
+      capacity_pct: 63.17
+      performances: 8
+    - week: "1993-05-16"
+      gross: 146444
+      attendance: 5681
+      capacity_pct: 79.17
+      performances: 8
+wikipedia:
+  title: "Three Men on a Horse"
+  url: "https://en.wikipedia.org/wiki/Three_Men_on_a_Horse"
+  pageid: 17270969
+  match_score: 5
+  summary: "Three Men on a Horse is a three-act farce co-authored by John Cecil Holm and George Abbott. The comedy focuses on a man who discovers he has a talent for choosing the winning horse in a race as long as he never places a bet himself. Originally titled Hobby Horse by John Cecil Holm, Three Men On A Horse was a property controlled and produced by Alex Yokel, who reached out to Warner Bros. for  financial assistance; Warner agreed to provide financing on the condition Yokel find someone to doctor the script and direct the Broadway production. George Abbott, the director, who had since 1932 directed and produced each of his Broadway productions, immediately saw the potential. He rewrote the script and agreed to direct if he received co-author credit and split the author's royalties with Holm. Abbott wrote a third act, resulting in a new three-act play titled Three Men on a Horse."
+  plot: "Mild-mannered Erwin Trowbridge, bored with his suburban New Jersey life with his wife and brother-in-law and frustrated by his low-paying job writing greeting card verses, decides to declare his independence by skipping work and spending the day in a local saloon. There he meets three men who make a living by betting on horse races. When they discover Erwin has an almost supernatural ability to go through a racing form and pick the winners, they persuade him to join them at a New York City hotel and regularly give them tips. Complications arise when Erwin begins to miss his wife and job and his cronies insist he put some money on a horse himself, despite his claim he will lose his power if he places a bet."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Three Men on a Horse
 
 *Revival play · opened 13 April 1993 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+Three Men on a Horse is a three-act farce co-authored by John Cecil Holm and George Abbott. The comedy focuses on a man who discovers he has a talent for choosing the winning horse in a race as long as he never places a bet himself. Originally titled Hobby Horse by John Cecil Holm, Three Men On A Horse was a property controlled and produced by Alex Yokel, who reached out to Warner Bros. for  financial assistance; Warner agreed to provide financing on the condition Yokel find someone to doctor the script and direct the Broadway production. George Abbott, the director, who had since 1932 directed and produced each of his Broadway productions, immediately saw the potential. He rewrote the script and agreed to direct if he received co-author credit and split the author's royalties with Holm. Abbott wrote a third act, resulting in a new three-act play titled Three Men on a Horse.
 
 ## Run
 
@@ -34,8 +342,14 @@ sources:
 | Previewed from | — |
 | Closed | 1993-05-16 |
 | Performances | 39 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,23 +358,31 @@ sources:
 | Al | Michael Stuhlbarg |
 | Audrey Trowbridge | Julie Hagerty |
 | Charlie | Jerry Stiller |
-| Clarence Dobbins | Edmund C Davys, Ralph Williams |
+| Clarence Dobbins | Edmund C Davys |
+| Clarence Dobbins | Ralph Williams |
 | Delivery Boy | Danny Burstein |
 | Erwin Trowbridge | Tony Randall |
 | Frankie | Zane Lasky |
 | Gloria | Leslie Anderson |
 | Gus | David Geist |
-| Harry | Andrew Bloch, Joey Faye |
+| Harry | Andrew Bloch |
+| Harry | Joey Faye |
 | Hotel Maid | Heather Harlan |
-| Mabel | Ellen Greene, Margery Murray |
+| Mabel | Ellen Greene |
+| Mabel | Margery Murray |
 | Moses | Helmar Augustus Cooper |
 | Mr. Carver | John Franklyn Robbins |
 | Patsy | Jack Klugman |
 | Racetrack Announcer | "ii" Dave Johnson |
 | Sylvia | Nora Mae Lyng |
-| The Tailor | John Beal, Rand Mitchell |
+| The Tailor | John Beal |
+| The Tailor | Rand Mitchell |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -102,6 +424,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | David John O'Brien |
 | stage manager | Bob Borod |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -111,17 +437,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical advisor | Christopher C Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 8 |
+| First report | 1993-03-28 |
+| Last report | 1993-05-16 |
+| Total gross | $1,031,113 |
+| Paid attendance | 41,277 |
+| Reported performances | 39 |
+| Average ticket | $24.98 |
+| Average capacity | 73.1% |
+| Best week | 1993-04-18 · $148,970 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Mild-mannered Erwin Trowbridge, bored with his suburban New Jersey life with his wife and brother-in-law and frustrated by his low-paying job writing greeting card verses, decides to declare his independence by skipping work and spending the day in a local saloon. There he meets three men who make a living by betting on horse races. When they discover Erwin has an almost supernatural ability to go through a racing form and pick the winners, they persuade him to join them at a New York City hotel and regularly give them tips. Complications arise when Erwin begins to miss his wife and job and his cronies insist he put some money on a horse himself, despite his claim he will lose his power if he places a bet.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Three Men on a Horse](https://en.wikipedia.org/wiki/Three_Men_on_a_Horse) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

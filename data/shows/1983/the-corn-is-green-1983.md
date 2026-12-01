@@ -1,30 +1,272 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324325"
 title: "The Corn Is Green"
 slug: "the-corn-is-green-1983"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1983-08-22"
-closing_date: "1983-09-18"
-preview_date: null
-performances: 32
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lunt-Fontanne Theatre"
-  city: "New York"
-  id: "5047"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1983-08-22"
+  closing: "1983-09-18"
+counts:
+  previews: null
+  performances: 32
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lunt-Fontanne Theatre"
+      city: "New York"
+      start: "1983-08-22"
+      end: "1983-09-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Member of \"Welsh Chorus\""
+      performer: "Ciaran O'Reilly"
+      person_id: "18247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Moffat"
+      performer: "Cicely Tyson"
+      person_id: "18256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myfanwy"
+      performer: "Connie Roderick"
+      person_id: "19468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"Welsh Chorus\""
+      performer: "Donald Buka"
+      person_id: "24186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Ronberry"
+      performer: "Elizabeth Seal"
+      person_id: "29748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Goronwy Jones"
+      performer: "Frank Hamilton"
+      person_id: "35530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Squire"
+      performer: "Gil Rogers"
+      person_id: "40448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"Welsh Chorus\""
+      performer: "John Eames"
+      person_id: "57361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"Ash Grove Quartet\""
+      performer: "Kristin Linklater"
+      person_id: "64157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Will Hughes"
+      performer: "Loris Sallahian"
+      person_id: "68674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Watty"
+      performer: "Marge Redmond"
+      person_id: "72754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie Watty"
+      performer: "Mia Dillon"
+      person_id: "78374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Glyn Thomas"
+      performer: "Michael Nostrand"
+      person_id: "79016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Groom"
+      performer: "Michael Rothhaar"
+      person_id: "79130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"Ash Grove Quartet\""
+      performer: "Myvanwy Jenn"
+      person_id: "83237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Idwal Morris"
+      performer: "Neal Jones"
+      person_id: "84014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morgan Evans"
+      performer: "Peter Gallagher"
+      person_id: "89164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"Welsh Chorus\""
+      performer: "Robert McNeill"
+      person_id: "94525"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical supervisor"
+      name: "Don Jones"
+      person_id: "23999"
+    - department: "direction"
+      role: "director"
+      name: "Vivian Matalon"
+      person_id: "108185"
+    - department: "design"
+      role: "sound designer"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "hair designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "costume designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "scenic designer"
+      name: "William Ritman"
+      person_id: "111395"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "executive producer"
+      name: "M Bufman"
+      person_id: "70583"
+  crew:
+    - role: "production stage manager"
+      name: "Charles Blackwell"
+      person_id: "15985"
+    - role: "assistant stage manager"
+      name: "Connie Roderick"
+      person_id: "19468"
+    - role: "stage manager"
+      name: "Henry Velez"
+      person_id: "46426"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Corn Is Green"
+  url: "https://en.wikipedia.org/wiki/The_Corn_Is_Green"
+  pageid: 1365267
+  match_score: 7
+  summary: "The Corn Is Green is a 1938 semi-autobiographical play by Welsh dramatist and actor Emlyn Williams. The play premiered in London at the Duchess Theatre in September 1938; with Sybil Thorndike as Miss Moffat and Williams himself portraying Morgan Evans, the West End production ran in all for 600 performances. The original Broadway production starred Ethel Barrymore and premiered at the National Theatre in November 1940, running for 477 performances."
+  plot: "L.C. Moffat is a strong-willed English school teacher working in a poverty-stricken coal mining village in late 19th century Wales. She struggles to win the local Welsh miners over to her English ways. She takes in Morgan Evans, an illiterate but promising teenager, to prepare him for higher schooling, but finds she must help him deal with the long-term consequences of an impulsive choice he had made earlier."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Corn Is Green
 
 *Revival play · opened 22 August 1983 at the Lunt-Fontanne Theatre, New York*
+
+## Summary
+
+The Corn Is Green is a 1938 semi-autobiographical play by Welsh dramatist and actor Emlyn Williams. The play premiered in London at the Duchess Theatre in September 1938; with Sybil Thorndike as Miss Moffat and Williams himself portraying Morgan Evans, the West End production ran in all for 600 performances. The original Broadway production starred Ethel Barrymore and premiered at the National Theatre in November 1940, running for 477 performances.
 
 ## Run
 
@@ -34,8 +276,14 @@ sources:
 | Previewed from | — |
 | Closed | 1983-09-18 |
 | Performances | 32 |
-| Theatre | Lunt-Fontanne Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lunt-Fontanne Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,8 +294,12 @@ sources:
 | Glyn Thomas | Michael Nostrand |
 | Idwal Morris | Neal Jones |
 | John Goronwy Jones | Frank Hamilton |
-| Member of "Ash Grove Quartet" | Kristin Linklater, Myvanwy Jenn |
-| Member of "Welsh Chorus" | Ciaran O'Reilly, Donald Buka, John Eames, Robert McNeill |
+| Member of "Ash Grove Quartet" | Kristin Linklater |
+| Member of "Ash Grove Quartet" | Myvanwy Jenn |
+| Member of "Welsh Chorus" | Ciaran O'Reilly |
+| Member of "Welsh Chorus" | Donald Buka |
+| Member of "Welsh Chorus" | John Eames |
+| Member of "Welsh Chorus" | Robert McNeill |
 | Miss Moffat | Cicely Tyson |
 | Miss Ronberry | Elizabeth Seal |
 | Morgan Evans | Peter Gallagher |
@@ -56,7 +308,11 @@ sources:
 | The Squire | Gil Rogers |
 | Will Hughes | Loris Sallahian |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -101,6 +357,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Charles Blackwell |
 | stage manager | Henry Velez |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -111,17 +371,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | The Messrs Nederlander |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+L.C. Moffat is a strong-willed English school teacher working in a poverty-stricken coal mining village in late 19th century Wales. She struggles to win the local Welsh miners over to her English ways. She takes in Morgan Evans, an illiterate but promising teenager, to prepare him for higher schooling, but finds she must help him deal with the long-term consequences of an impulsive choice he had made earlier.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Corn Is Green](https://en.wikipedia.org/wiki/The_Corn_Is_Green) (CC BY-SA).

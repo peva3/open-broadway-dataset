@@ -1,25 +1,268 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317482"
 title: "Gala Night"
 slug: "gala-night-1930"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1930-02-25"
-closing_date: null
-preview_date: null
-performances: 15
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Erlanger's Theatre"
-  city: "New York"
-  id: "7000"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1930-02-25"
+  closing: null
+counts:
+  previews: null
+  performances: 15
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Erlanger's Theatre"
+      city: "New York"
+      start: "1930-02-25"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Irma Lazzlo"
+      performer: "Adele Klaer"
+      person_id: "1011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mitzi Stolzer"
+      performer: "Beverly Bayne"
+      person_id: "10921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fogarisi"
+      performer: "Charles Carey"
+      person_id: "16054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Charles LaTour"
+      person_id: "16609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Toros"
+      performer: "Cyril Charles"
+      person_id: "20254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Naliv"
+      performer: "Demetrios Vilan"
+      person_id: "22914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luti Bender"
+      performer: "Desiree Tabor"
+      person_id: "23176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maritska"
+      performer: "Ethel Porter"
+      person_id: "32159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drina Andrassy"
+      performer: "Eve Casanova"
+      person_id: "32759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heinrich Stolzer"
+      performer: "France Bendtsen"
+      person_id: "34516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stefi"
+      performer: "Frank Garletts"
+      person_id: "35477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Waiter"
+      performer: "Frank W Taylor"
+      person_id: "36064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicholas"
+      performer: "George Hoyt"
+      person_id: "38913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Intendant Andrassy"
+      performer: "George Lessey"
+      person_id: "39032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arpad Panna"
+      performer: "George MacEntee"
+      person_id: "39071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Vincini"
+      performer: "Harriet Wood"
+      person_id: "43606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paval Zala"
+      performer: "James Rennie"
+      person_id: "52085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zita"
+      performer: "Josephine Schlenk"
+      person_id: "60261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Czinka Lazzlo"
+      performer: "Jules Epailly"
+      person_id: "60852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pierre Durand"
+      performer: "Louis Rousseau"
+      person_id: "69244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Karpovna"
+      performer: "Madge Lacey"
+      person_id: "71421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mlle. Clement"
+      performer: "Maida Clewley"
+      person_id: "71685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max"
+      performer: "Mortimer Browning"
+      person_id: "81909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rudi Telcs"
+      performer: "Robert E Lowes"
+      person_id: "94028"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Joseph Mullen"
+      person_id: "59873"
+  producers:
+    - role: "producer"
+      name: "Hunter Williams"
+      person_id: "47812"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Gala Night
@@ -34,8 +277,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 15 |
-| Theatre | Erlanger's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Erlanger's Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -66,7 +315,15 @@ sources:
 | Waiter | Charles LaTour |
 | Zita | Josephine Schlenk |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -74,11 +331,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Joseph Mullen |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Hunter Williams |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -86,19 +355,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Laurence Eyre |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

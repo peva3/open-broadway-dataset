@@ -1,25 +1,507 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323916"
 title: "The Georgian State Dance Company"
 slug: "the-georgian-state-dance-company-1988"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1988-08-16"
-closing_date: "1988-09-04"
-preview_date: null
-performances: 24
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Mark Hellinger Theatre"
-  city: "New York"
-  id: "5053"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1988-08-16"
+  closing: "1988-09-04"
+counts:
+  previews: null
+  performances: 24
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Mark Hellinger Theatre"
+      city: "New York"
+      start: "1988-08-16"
+      end: "1988-09-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dancer"
+      performer: "Asmat Dzhokhadze"
+      person_id: "7505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Badri Gelashvili"
+      person_id: "8073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Badri Tskhovrebov"
+      person_id: "8074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soloist"
+      performer: "Besik Bakuradze"
+      person_id: "10135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Besik Dzhaparidze"
+      person_id: "10136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Bichiko Kurashvili"
+      person_id: "11002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soloist"
+      performer: "David Khozashvili"
+      person_id: "21917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dmitry Dzhoiyev"
+      person_id: "23678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soloist"
+      performer: "Dzeheiran Goginava"
+      person_id: "26012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dzemal Khundadze"
+      person_id: "26013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ekaterina Chkheidze"
+      person_id: "28834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Eleonora Khazaradze"
+      person_id: "29274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Georgiy Gvelesiani"
+      person_id: "39839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soloist"
+      performer: "Gia Nadareishvili"
+      person_id: "40406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Givi Davitashvili"
+      person_id: "40700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Gocha Akolashvili"
+      person_id: "41187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soloist"
+      performer: "Gulnara Sikharulidze"
+      person_id: "42161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Guram Oshakmashvili"
+      person_id: "42169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soloist"
+      performer: "Inga Tevzadze"
+      person_id: "48278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ivan Geliashvili"
+      person_id: "49107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ketevan Bakradze"
+      person_id: "63572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Koba Koberidze"
+      person_id: "64090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Leila Davitashvili"
+      person_id: "65839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mamuka Putkaradze"
+      person_id: "71840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Maya Isakadze"
+      person_id: "77830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Merab Tsereteli"
+      person_id: "78197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Merabi Chachkhiani"
+      person_id: "78198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soloist"
+      performer: "Nana Mukeria"
+      person_id: "83391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soloist"
+      performer: "Nelli Khazhomiya"
+      person_id: "84250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Nikolai Makatsaria"
+      person_id: "84868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Nino Svanidze"
+      person_id: "85011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Nodar Basilashvili"
+      person_id: "85076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Nodar Glurdzhidze"
+      person_id: "85077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soloist"
+      performer: "Nodar Pliev"
+      person_id: "85078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soloist"
+      performer: "Nugzer Dzhikuri"
+      person_id: "85572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Olga Tvalchrelidze"
+      person_id: "85807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Otari Tsintsadze"
+      person_id: "86305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ramaz Karelidze"
+      person_id: "91238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Revaz Vardiashvili"
+      person_id: "92303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soloist"
+      performer: "Roland Tatishvili"
+      person_id: "95520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soloist"
+      performer: "Rusudan Berianidze"
+      person_id: "97025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Shalva Dolidze"
+      person_id: "99465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soloist"
+      performer: "Soso Dekanoidze"
+      person_id: "100646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Tamara Ameredzhibi"
+      person_id: "102976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Tamara Asatiani"
+      person_id: "102977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soloist"
+      performer: "Tamara Eliozishvili"
+      person_id: "102984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Tamara Tsagareishvili"
+      person_id: "102997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Tamaz Kandorelashvili"
+      person_id: "103004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Teimuraz Elikashvili"
+      person_id: "103376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soloist"
+      performer: "Teimuraz Khozashvili"
+      person_id: "103377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Teimuraz Koridze"
+      person_id: "103378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Tengiz Dzavakhishvili"
+      person_id: "103400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Tengiz Tabakhmelashvili"
+      person_id: "103402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Viktor Tushishvili"
+      person_id: "107357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soloist"
+      performer: "Vladimir Gabeliya"
+      person_id: "108264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Vladimir Laliashvili"
+      person_id: "108268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Zaur Papiashvili"
+      person_id: "112528"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "choreographer"
+      name: "Tengiz Sukhishvili"
+      person_id: "103401"
+    - department: "design"
+      role: "costume designer"
+      name: "Simon Virsaladze"
+      person_id: "100308"
+  producers:
+    - role: "producer (in association with)"
+      name: "Artists International"
+      person_id: "18748"
+    - role: "producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+  crew:
+    - role: "production stage manager"
+      name: "Roger Franklin"
+      person_id: "95380"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Georgian State Dance Company
@@ -34,17 +516,86 @@ sources:
 | Previewed from | — |
 | Closed | 1988-09-04 |
 | Performances | 24 |
-| Theatre | Mark Hellinger Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Mark Hellinger Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Dancer | Asmat Dzhokhadze, Badri Gelashvili, Badri Tskhovrebov, Besik Dzhaparidze, Bichiko Kurashvili, Dmitry Dzhoiyev, Dzemal Khundadze, Ekaterina Chkheidze, Eleonora Khazaradze, Georgiy Gvelesiani, Givi Davitashvili, Gocha Akolashvili, Guram Oshakmashvili, Ivan Geliashvili, Ketevan Bakradze, Koba Koberidze, Leila Davitashvili, Mamuka Putkaradze, Maya Isakadze, Merab Tsereteli, Merabi Chachkhiani, Nikolai Makatsaria, Nino Svanidze, Nodar Basilashvili, Nodar Glurdzhidze, Olga Tvalchrelidze, Otari Tsintsadze, Ramaz Karelidze, Revaz Vardiashvili, Shalva Dolidze, Tamara Ameredzhibi, Tamara Asatiani, Tamara Tsagareishvili, Tamaz Kandorelashvili, Teimuraz Elikashvili, Teimuraz Koridze, Tengiz Dzavakhishvili, Tengiz Tabakhmelashvili, Viktor Tushishvili, Vladimir Laliashvili, Zaur Papiashvili |
-| Soloist | Besik Bakuradze, David Khozashvili, Dzeheiran Goginava, Gia Nadareishvili, Gulnara Sikharulidze, Inga Tevzadze, Nana Mukeria, Nelli Khazhomiya, Nodar Pliev, Nugzer Dzhikuri, Roland Tatishvili, Rusudan Berianidze, Soso Dekanoidze, Tamara Eliozishvili, Teimuraz Khozashvili, Vladimir Gabeliya |
+| Dancer | Besik Dzhaparidze |
+| Dancer | Tamara Ameredzhibi |
+| Dancer | Tamara Asatiani |
+| Dancer | Tamara Tsagareishvili |
+| Dancer | Tamaz Kandorelashvili |
+| Dancer | Teimuraz Elikashvili |
+| Dancer | Teimuraz Koridze |
+| Dancer | Tengiz Dzavakhishvili |
+| Dancer | Tengiz Tabakhmelashvili |
+| Dancer | Viktor Tushishvili |
+| Dancer | Vladimir Laliashvili |
+| Dancer | Bichiko Kurashvili |
+| Dancer | Zaur Papiashvili |
+| Dancer | Dmitry Dzhoiyev |
+| Dancer | Dzemal Khundadze |
+| Dancer | Ekaterina Chkheidze |
+| Dancer | Eleonora Khazaradze |
+| Dancer | Georgiy Gvelesiani |
+| Dancer | Givi Davitashvili |
+| Dancer | Gocha Akolashvili |
+| Dancer | Guram Oshakmashvili |
+| Dancer | Ivan Geliashvili |
+| Dancer | Ketevan Bakradze |
+| Dancer | Koba Koberidze |
+| Dancer | Leila Davitashvili |
+| Dancer | Mamuka Putkaradze |
+| Dancer | Asmat Dzhokhadze |
+| Dancer | Maya Isakadze |
+| Dancer | Merab Tsereteli |
+| Dancer | Merabi Chachkhiani |
+| Dancer | Badri Gelashvili |
+| Dancer | Badri Tskhovrebov |
+| Dancer | Nikolai Makatsaria |
+| Dancer | Nino Svanidze |
+| Dancer | Nodar Basilashvili |
+| Dancer | Nodar Glurdzhidze |
+| Dancer | Olga Tvalchrelidze |
+| Dancer | Otari Tsintsadze |
+| Dancer | Ramaz Karelidze |
+| Dancer | Revaz Vardiashvili |
+| Dancer | Shalva Dolidze |
+| Soloist | Soso Dekanoidze |
+| Soloist | Besik Bakuradze |
+| Soloist | Tamara Eliozishvili |
+| Soloist | Teimuraz Khozashvili |
+| Soloist | Vladimir Gabeliya |
+| Soloist | David Khozashvili |
+| Soloist | Dzeheiran Goginava |
+| Soloist | Gia Nadareishvili |
+| Soloist | Gulnara Sikharulidze |
+| Soloist | Inga Tevzadze |
+| Soloist | Nana Mukeria |
+| Soloist | Nelli Khazhomiya |
+| Soloist | Nodar Pliev |
+| Soloist | Nugzer Dzhikuri |
+| Soloist | Roland Tatishvili |
+| Soloist | Rusudan Berianidze |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -72,6 +623,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Roger Franklin |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -80,17 +635,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | musician | Bakhsho Yagutov |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

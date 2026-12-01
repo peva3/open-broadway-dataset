@@ -1,30 +1,301 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324327"
 title: "You Can't Take It With You"
 slug: "you-can-t-take-it-with-you-1983"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1983-04-04"
-closing_date: "1984-01-01"
-preview_date: null
-performances: 312
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1983-04-04"
+  closing: "1984-01-01"
+counts:
+  previews: null
+  performances: 312
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1983-04-04"
+      end: "1984-01-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Gay Wellington"
+      performer: "Alice Drummond"
+      person_id: "3232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rheba"
+      performer: "Alyce Webb"
+      person_id: "4137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donald"
+      performer: "Arthur French"
+      person_id: "7004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. DePinna"
+      performer: "Bill McCutcheon"
+      person_id: "11204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Essie"
+      performer: "Carol Androsky"
+      person_id: "14661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed Carmichael"
+      performer: "Christopher Foster"
+      person_id: "18071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olga"
+      performer: "Colleen Dewhurst"
+      person_id: "19352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Penelope Sycamore"
+      performer: "Elizabeth Wilson"
+      person_id: "29809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olga"
+      performer: "Frances Helm"
+      person_id: "34663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Sycamore"
+      performer: "Jack Dodson"
+      person_id: "50198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boris Kolenkhov"
+      performer: "James Coco"
+      person_id: "51342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin Vanderhof"
+      performer: "Jason Robards"
+      person_id: "53178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Sycamore"
+      performer: "Maureen Anderman"
+      person_id: "77056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Kirby"
+      performer: "Meg Mundy"
+      person_id: "77944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony Kirby"
+      performer: "Nicolas Surovy"
+      person_id: "84763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilbur C. Henderson"
+      performer: "Orrin Reiley"
+      person_id: "86172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "G-Man"
+      performer: "Page Johnson"
+      person_id: "86558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Kirby"
+      performer: "Richard Woods"
+      person_id: "93271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Sycamore"
+      performer: "Rosemary Loar"
+      person_id: "96291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rheba"
+      performer: "Rosetta LeNoire"
+      person_id: "96322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "G-Man"
+      performer: "Wayne Elbert"
+      person_id: "109598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Kirby"
+      performer: "William Cain"
+      person_id: "110345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "G-Man"
+      performer: "William Castleman"
+      person_id: "110373"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Ellis Rabb"
+      person_id: "30110"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Reed Jones"
+      person_id: "91948"
+    - department: "design"
+      role: "scenic designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "costume designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Ken Marsolais"
+      person_id: "63194"
+  crew:
+    - role: "stage manager"
+      name: "John Handy"
+      person_id: "57653"
+    - role: "production stage manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "assistant stage manager"
+      name: "William Castleman"
+      person_id: "110373"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "You Can't Take It with You (play)"
+  url: "https://en.wikipedia.org/wiki/You_Can%27t_Take_It_with_You_%28play%29"
+  pageid: 64594
+  match_score: 11
+  summary: "You Can't Take It with You is a comedic play in three acts by George S. Kaufman and Moss Hart.  The original production of the play premiered at the Chestnut Street Opera House in Philadelphia, on November 30, 1936. The production then transferred to Broadway's Booth Theatre on December 14, 1936, where it played for 838 performances.\nThe play won the 1937 Pulitzer Prize for Drama, and was adapted for the screen as You Can't Take It with You in 1938, which won the Academy Award for Best Picture and Best Director.\nThe play is popular among theater programs of high school institutions, and has been one of the 10 most-produced school plays every year since amateur rights became available in 1939."
+  plot: "The story takes place entirely in the home of the Sycamores, a slightly odd New York City family. \nGrandpa Vanderhof, the family patriarch, is a whimsical old man who keeps pet snakes and hasn’t worked a day in thirty-five years. His daughter, Penny, is a writer of racy melodrama plays. Penny’s husband, Paul Sycamore, manufactures fireworks in the basement with the help of his assistant, Mr. De Pinna, who used to be the family's iceman. Paul and Penny have two daughters: Essie, a candy maker who dreams of being a ballerina, even though she is a terrible dancer, and Alice, an office worker who is relatively “normal” compared to the rest of the family. Also living in the house are Essie’s husband Ed Carmichael, the family’s maid Rheba, and her boyfriend Donald, who works as the family’s handyman.\nEssie tells Grandpa that some letters have arrived for him from the United States Government, but that she misplaced them. Shortly afterwards, Alice comes home and announces that she has fallen in love with Tony Kirby, vice-president of Kirby & Co. and the son of her boss. Alice tells her family that Tony will be coming over shortly to take her on a date and goes upstairs to change clothes.\nThe doorbell rings. Penny answers the door and greets the visitor, thinking he must be Tony. The man at the door clarifies that his name is Wilbur C. Henderson, and he is investigating Grandpa for his evasion of income tax for the last twenty-four years. Grandpa refuses to pay, stating he never believed in it, and that the government would not know what to do with the money if he did pay it, angering Henderson. Henderson spots Grandpa's pet snakes and flees the house in fear, but not before promising Grandpa that he will be hearing from the United States government.\nThe real Tony Kirby arrives, and Alice is nervous that her family will scare him away. As they attempt to leave for their date, Mr. Boris Kolenkhov, Essie's eccentric Russian ballet instructor, arrives and complains to the family about the Revolution. During this discussion, Alice and Tony make their escape. The rest of the family sit down for dinner.\nLater that night, Tony and Alice return to the Sycamore house. They are deeply in love, but Tony’s attempts to propose are repeatedly interrupted by the various members of the family. Finally, Tony and Alice become engaged to marry.\n\nSeveral days later, Alice has invited Tony and his parents over for dinner the next evening. Alice implores her family to act as normal as possible to make a good impression. \nPenny has brought actress Gay Wellington over to read over her latest play, but Gay becomes very drunk and passes out on the living room couch. Essie asks Ed to help deliver her candies around the neighborhood, but he is reluctant as he believes he was followed the last time. Mr. De Pinna comes up from the cellar carrying a painting that Penny had started of him as a discus thrower. He asks Penny to finish it and she agrees. She puts on her painting smock and Mr. De Pinna puts on a toga costume. Mr. Kolenkhov arrives and begins Essie's ballet lesson. Ed provides accompanying music on the xylophone. Rheba runs in and out of the kitchen cleaning.\nIn the midst of the chaos, Tony, having forgotten for which night the dinner was planned, appears in the doorway with Mr. and Mrs. Kirby. Alice is incredibly embarrassed. Penny tells Alice not to worry, and insists that the Kirbys stay for dinner. Grandpa tries to keep the party under control for the sake of his granddaughter. Mr. Kirby, a straitlaced businessman, is unamused by Paul’s childish interests. Mrs. Kirby mentions her passion for spiritualism, which Penny derides. During a discussion of hobbies, Mr. Kolenkhov brings up that the Romans' hobby was wrestling, and demonstrates by throwing Mr. Kirby to the floor, angering him.\nTo break the tension, Penny suggests they play a free association game and instructs everyone to write down \"the first thing that pops into their heads\" after she says …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # You Can't Take It With You
 
 *Revival play · opened 04 April 1983 at the Plymouth Theatre, New York*
+
+## Summary
+
+You Can't Take It with You is a comedic play in three acts by George S. Kaufman and Moss Hart.  The original production of the play premiered at the Chestnut Street Opera House in Philadelphia, on November 30, 1936. The production then transferred to Broadway's Booth Theatre on December 14, 1936, where it played for 838 performances.
+The play won the 1937 Pulitzer Prize for Drama, and was adapted for the screen as You Can't Take It with You in 1938, which won the Academy Award for Best Picture and Best Director.
+The play is popular among theater programs of high school institutions, and has been one of the 10 most-produced school plays every year since amateur rights became available in 1939.
 
 ## Run
 
@@ -34,32 +305,52 @@ sources:
 | Previewed from | — |
 | Closed | 1984-01-01 |
 | Performances | 312 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Alice Sycamore | Maureen Anderman, Rosemary Loar |
+| Alice Sycamore | Maureen Anderman |
+| Alice Sycamore | Rosemary Loar |
 | Boris Kolenkhov | James Coco |
 | Donald | Arthur French |
 | Ed Carmichael | Christopher Foster |
 | Essie | Carol Androsky |
-| G-Man | Page Johnson, Wayne Elbert, William Castleman |
+| G-Man | Wayne Elbert |
+| G-Man | William Castleman |
+| G-Man | Page Johnson |
 | Gay Wellington | Alice Drummond |
 | Martin Vanderhof | Jason Robards |
 | Mr. DePinna | Bill McCutcheon |
-| Mr. Kirby | Richard Woods, William Cain |
+| Mr. Kirby | William Cain |
+| Mr. Kirby | Richard Woods |
 | Mrs. Kirby | Meg Mundy |
-| Olga | Colleen Dewhurst, Frances Helm |
+| Olga | Colleen Dewhurst |
+| Olga | Frances Helm |
 | Paul Sycamore | Jack Dodson |
 | Penelope Sycamore | Elizabeth Wilson |
-| Rheba | Alyce Webb, Rosetta LeNoire |
+| Rheba | Alyce Webb |
+| Rheba | Rosetta LeNoire |
 | Tony Kirby | Nicolas Surovy |
 | Wilbur C. Henderson | Orrin Reiley |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -95,6 +386,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Mitchell Erickson |
 | stage manager | John Handy |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -102,17 +397,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | George S Kaufman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The story takes place entirely in the home of the Sycamores, a slightly odd New York City family. 
+Grandpa Vanderhof, the family patriarch, is a whimsical old man who keeps pet snakes and hasn’t worked a day in thirty-five years. His daughter, Penny, is a writer of racy melodrama plays. Penny’s husband, Paul Sycamore, manufactures fireworks in the basement with the help of his assistant, Mr. De Pinna, who used to be the family's iceman. Paul and Penny have two daughters: Essie, a candy maker who dreams of being a ballerina, even though she is a terrible dancer, and Alice, an office worker who is relatively “normal” compared to the rest of the family. Also living in the house are Essie’s husband Ed Carmichael, the family’s maid Rheba, and her boyfriend Donald, who works as the family’s handyman.
+Essie tells Grandpa that some letters have arrived for him from the United States Government, but that she misplaced them. Shortly afterwards, Alice comes home and announces that she has fallen in love with Tony Kirby, vice-president of Kirby & Co. and the son of her boss. Alice tells her family that Tony will be coming over shortly to take her on a date and goes upstairs to change clothes.
+The doorbell rings. Penny answers the door and greets the visitor, thinking he must be Tony. The man at the door clarifies that his name is Wilbur C. Henderson, and he is investigating Grandpa for his evasion of income tax for the last twenty-four years. Grandpa refuses to pay, stating he never believed in it, and that the government would not know what to do with the money if he did pay it, angering Henderson. Henderson spots Grandpa's pet snakes and flees the house in fear, but not before promising Grandpa that he will be hearing from the United States government.
+The real Tony Kirby arrives, and Alice is nervous that her family will scare him away. As they attempt to leave for their date, Mr. Boris Kolenkhov, Essie's eccentric Russian ballet instructor, arrives and complains to the family about the Revolution. During this discussion, Alice and Tony make their escape. The rest of the family sit down for dinner.
+Later that night, Tony and Alice return to the Sycamore house. They are deeply in love, but Tony’s attempts to propose are repeatedly interrupted by the various members of the family. Finally, Tony and Alice become engaged to marry.
+
+Several days later, Alice has invited Tony and his parents over for dinner the next evening. Alice implores her family to act as normal as possible to make a good impression. 
+Penny has brought actress Gay Wellington over to read over her latest play, but Gay becomes very drunk and passes out on the living room couch. Essie asks Ed to help deliver her candies around the neighborhood, but he is reluctant as he believes he was followed the last time. Mr. De Pinna comes up from the cellar carrying a painting that Penny had started of him as a discus thrower. He asks Penny to finish it and she agrees. She puts on her painting smock and Mr. De Pinna puts on a toga costume. Mr. Kolenkhov arrives and begins Essie's ballet lesson. Ed provides accompanying music on the xylophone. Rheba runs in and out of the kitchen cleaning.
+In the midst of the chaos, Tony, having forgotten for which night the dinner was planned, appears in the doorway with Mr. and Mrs. Kirby. Alice is incredibly embarrassed. Penny tells Alice not to worry, and insists that the Kirbys stay for dinner. Grandpa tries to keep the party under control for the sake of his granddaughter. Mr. Kirby, a straitlaced businessman, is unamused by Paul’s childish interests. Mrs. Kirby mentions her passion for spiritualism, which Penny derides. During a discussion of hobbies, Mr. Kolenkhov brings up that the Romans' hobby was wrestling, and demonstrates by throwing Mr. Kirby to the floor, angering him.
+To break the tension, Penny suggests they play a free association game and instructs everyone to write down "the first thing that pops into their heads" after she says …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [You Can't Take It with You (play)](https://en.wikipedia.org/wiki/You_Can%27t_Take_It_with_You_%28play%29) (CC BY-SA).

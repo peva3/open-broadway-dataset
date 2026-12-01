@@ -1,30 +1,251 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316364"
 title: "Oscar Wilde"
 slug: "oscar-wilde-1938"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1938-10-10"
-closing_date: null
-preview_date: null
-performances: 247
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Fulton Theatre"
-  city: "New York"
-  id: "7238"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1938-10-10"
+  closing: null
+counts:
+  previews: null
+  performances: 247
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Fulton Theatre"
+      city: "New York"
+      start: "1938-10-10"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Allen"
+      performer: "Arthur Gould Porter"
+      person_id: "7025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Butler"
+      performer: "Colin Hunter"
+      person_id: "19321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis Dijon"
+      performer: "Edward Trevor"
+      person_id: "28345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Justice Henn Collins"
+      performer: "Frederick Graham"
+      person_id: "36926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Solicitor-General"
+      performer: "Gordon Richards"
+      person_id: "41343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Harris"
+      performer: "Harold Young"
+      person_id: "43491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Edward Clarke, Q.C."
+      performer: "J W Austin"
+      person_id: "49800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jules"
+      performer: "Jean Del Val"
+      person_id: "53516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Alfred Douglas"
+      performer: "John Buckmaster"
+      person_id: "56989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Parker"
+      performer: "John Carol"
+      person_id: "57084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Hotel Waiter"
+      performer: "Kenneth Treseder"
+      person_id: "63462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk of the Court"
+      performer: "Lewis Dayton"
+      person_id: "67009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. E. H. Carson, Q. C."
+      performer: "Mark Dignam"
+      person_id: "74616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Justice Willis"
+      performer: "Oswald Yorke"
+      person_id: "86304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Waiter"
+      performer: "Reginald Malcolm"
+      person_id: "92050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Arab Boy"
+      performer: "Richard Charlton"
+      person_id: "92594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar Wilde"
+      performer: "Robert Morley"
+      person_id: "94567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eustace"
+      performer: "Wyman Kane"
+      person_id: "112152"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Alexander Haas"
+      person_id: "2634"
+    - department: "direction"
+      role: "director"
+      name: "Norman Marshall"
+      person_id: "85447"
+    - department: "design"
+      role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers: []
+  crew:
+    - role: "stage manager"
+      name: "Elbert Gruver"
+      person_id: "28950"
+    - role: "assistant stage manager"
+      name: "John Fearnley"
+      person_id: "57436"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Oscar Wilde"
+  url: "https://en.wikipedia.org/wiki/Oscar_Wilde"
+  pageid: 22614
+  match_score: 4
+  summary: "Oscar Fingal O'Fflahertie Wills Wilde (16 October 1854 – 30 November 1900) was an Irish author, poet and playwright. After writing in different literary styles throughout the 1880s, he became one of the most popular and influential dramatists in London in the early 1890s. He was a key figure in the emerging Aestheticism movement of the late 19th century and is widely regarded as the greatest playwright of the Victorian era. Wilde is best known for his Gothic novel The Picture of Dorian Gray (1890), his epigrams, plays and bedtime stories for children, as well as his criminal conviction in 1895 for gross indecency and for practicing homosexual acts.\nWilde's parents were Anglo-Irish intellectuals in Dublin. In his youth, Wilde became conversant in French and German. At university, he read Greats; he demonstrated himself to be an exceptional classicist, first at Trinity College Dublin, then at Magdalen College, Oxford. He became associated with the emerging philosophy of aestheticism during this time, led by two of his tutors, Walter Pater and John Ruskin. After university, Wilde moved to London into fashionable cultural and social circles.\nWilde tried his hand at various literary …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Oscar Wilde
 
 *Unknown · opened 10 October 1938 at the Fulton Theatre, New York*
+
+## Summary
+
+Oscar Fingal O'Fflahertie Wills Wilde (16 October 1854 – 30 November 1900) was an Irish author, poet and playwright. After writing in different literary styles throughout the 1880s, he became one of the most popular and influential dramatists in London in the early 1890s. He was a key figure in the emerging Aestheticism movement of the late 19th century and is widely regarded as the greatest playwright of the Victorian era. Wilde is best known for his Gothic novel The Picture of Dorian Gray (1890), his epigrams, plays and bedtime stories for children, as well as his criminal conviction in 1895 for gross indecency and for practicing homosexual acts.
+Wilde's parents were Anglo-Irish intellectuals in Dublin. In his youth, Wilde became conversant in French and German. At university, he read Greats; he demonstrated himself to be an exceptional classicist, first at Trinity College Dublin, then at Magdalen College, Oxford. He became associated with the emerging philosophy of aestheticism during this time, led by two of his tutors, Walter Pater and John Ruskin. After university, Wilde moved to London into fashionable cultural and social circles.
+Wilde tried his hand at various literary …
 
 ## Run
 
@@ -34,8 +255,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 247 |
-| Theatre | Fulton Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Fulton Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -60,7 +287,11 @@ sources:
 | Sir Edward Clarke, Q.C. | J W Austin |
 | The Solicitor-General | Gordon Richards |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -94,6 +325,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | John Fearnley |
 | stage manager | Elbert Gruver |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -102,18 +337,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Leslie Stokes |
 | theatre owner / operator | Sam H Grisman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Oscar Wilde](https://en.wikipedia.org/wiki/Oscar_Wilde) (CC BY-SA).

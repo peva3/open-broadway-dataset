@@ -1,30 +1,221 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321674"
 title: "Not Now, Darling"
 slug: "not-now-darling-1970"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1970-10-29"
-closing_date: "1970-11-14"
-preview_date: null
-performances: 21
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1970-10-29"
+  closing: "1970-11-14"
+counts:
+  previews: null
+  performances: 21
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "1970-10-29"
+      end: "1970-11-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sue Lawson"
+      performer: "Ardyth Kaiser"
+      person_id: "6505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Fencham"
+      performer: "Claude Horton"
+      person_id: "18788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Lawson"
+      performer: "Curt Dawson"
+      person_id: "20106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry McMichael"
+      performer: "Ed Zimmermann"
+      person_id: "26653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Fencham"
+      performer: "Elizabeth Owens"
+      person_id: "29702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Lawson"
+      performer: "Hugh Alexander"
+      person_id: "47634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Fencham"
+      performer: "Jean Cameron"
+      person_id: "53461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Tipdale"
+      performer: "Joan Bassie"
+      person_id: "55821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maude Bodley"
+      performer: "M'el Dowd"
+      person_id: "70546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Whittington"
+      performer: "Marilyn Hengst"
+      person_id: "73843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arnold Crouch"
+      performer: "Norman Wisdom"
+      person_id: "85527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Whittington"
+      performer: "Pamela Gruen"
+      person_id: "86637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gilbert Bodley"
+      performer: "Rex Garner"
+      person_id: "92319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janie McMichael"
+      performer: "Roni Dengel"
+      person_id: "95837"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "design"
+      role: "production designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+  producers:
+    - role: "producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "producer (by arrangement with)"
+      name: "Michael Codron"
+      person_id: "78543"
+    - role: "associate producer"
+      name: "Sheldon B Guren"
+      person_id: "99675"
+  crew:
+    - role: "stage manager"
+      name: "Pamela Gruen"
+      person_id: "86637"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Not Now, Darling"
+  url: "https://en.wikipedia.org/wiki/Not_Now%2C_Darling"
+  pageid: 21405542
+  match_score: 9
+  summary: "Not Now, Darling is a 1967 farce written by English playwrights John Chapman and Ray Cooney, first staged at the Richmond Theatre, in Richmond, England prior to a long West End run. In 1970, it ran for a short time on Broadway at the Brooks Atkinson Theatre."
+  plot: "Not Now, Darling is a romantic comedy featuring a cast size of six women and five men. It is 120 minutes long in two acts.The farce takes place in a London fur salon. A man attempts to win a married woman's favor, but his scheme spirals out of control."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Not Now, Darling
 
 *Original play · opened 29 October 1970 at the Brooks Atkinson Theatre, New York*
+
+## Summary
+
+Not Now, Darling is a 1967 farce written by English playwrights John Chapman and Ray Cooney, first staged at the Richmond Theatre, in Richmond, England prior to a long West End run. In 1970, it ran for a short time on Broadway at the Brooks Atkinson Theatre.
 
 ## Run
 
@@ -34,8 +225,14 @@ sources:
 | Previewed from | — |
 | Closed | 1970-11-14 |
 | Performances | 21 |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,13 +244,24 @@ sources:
 | Janie McMichael | Roni Dengel |
 | Maude Bodley | M'el Dowd |
 | Miss Tipdale | Joan Bassie |
-| Miss Whittington | Marilyn Hengst, Pamela Gruen |
+| Miss Whittington | Marilyn Hengst |
+| Miss Whittington | Pamela Gruen |
 | Mr. Fencham | Claude Horton |
-| Mr. Lawson | Curt Dawson, Hugh Alexander |
-| Mrs. Fencham | Elizabeth Owens, Jean Cameron |
+| Mr. Lawson | Curt Dawson |
+| Mr. Lawson | Hugh Alexander |
+| Mrs. Fencham | Elizabeth Owens |
+| Mrs. Fencham | Jean Cameron |
 | Sue Lawson | Ardyth Kaiser |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -82,6 +290,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Pamela Gruen |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -89,17 +301,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Ray Cooney |
 | production supervisor | Ben Janney |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Not Now, Darling is a romantic comedy featuring a cast size of six women and five men. It is 120 minutes long in two acts.The farce takes place in a London fur salon. A man attempts to win a married woman's favor, but his scheme spirals out of control.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Not Now, Darling](https://en.wikipedia.org/wiki/Not_Now%2C_Darling) (CC BY-SA).

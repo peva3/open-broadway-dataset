@@ -1,25 +1,288 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2930"
 title: "Stardust"
 slug: "stardust-1987"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1987-02-19"
-closing_date: "1987-05-17"
-preview_date: null
-performances: 101
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Biltmore Theatre"
-  city: "New York"
-  id: "5199"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1987-02-19"
+  closing: "1987-05-17"
+counts:
+  previews: null
+  performances: 101
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Biltmore Theatre"
+      city: "New York"
+      start: "1987-02-19"
+      end: "1987-05-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Deborah Graham"
+      person_id: "22682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jason Graae"
+      person_id: "53125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jim Walton"
+      person_id: "55585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joel Blum"
+      person_id: "56565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kim Criswell"
+      person_id: "63786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leata Galloway"
+      person_id: "65528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Maureen Brennan"
+      person_id: "77059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michele Bautier"
+      person_id: "79374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Vondie Curtis Hall"
+      person_id: "108297"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Eleanor Young"
+      person_id: "29205"
+    - department: "music"
+      role: "musical supervisor"
+      name: "James Raitt"
+      person_id: "52064"
+    - department: "music"
+      role: "lyricist (additional)"
+      name: "Jay Jeffries"
+      person_id: "53294"
+    - department: "music"
+      role: "lyricist"
+      name: "Mitchell Parish"
+      person_id: "81209"
+    - department: "direction"
+      role: "choreographer (tap choreography)"
+      name: "Henry LeTang"
+      person_id: "46233"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Patrice Soriero"
+      person_id: "86910"
+    - department: "design"
+      role: "hair designer"
+      name: "Dale Brownell"
+      person_id: "20509"
+    - department: "design"
+      role: "sound designer"
+      name: "Gary Harris"
+      person_id: "37712"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "costume designer"
+      name: "Mardi Philips"
+      person_id: "72249"
+  producers:
+    - role: "producer"
+      name: "Louise Westergaard"
+      person_id: "69657"
+    - role: "producer (in association with)"
+      name: "Paula Hutter Gilliam"
+      person_id: "88136"
+    - role: "associate producer"
+      name: "Richard Jay Smith"
+      person_id: "92856"
+    - role: "producer (original producer)"
+      name: "Off Park"
+      person_id: "103988"
+  crew:
+    - role: "stage manager"
+      name: "Rachel S Levine"
+      person_id: "90872"
+    - role: "production stage manager"
+      name: "Hare"
+      person_id: "112063"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1987-02-08"
+  last_week: "1987-05-17"
+  weeks: 15
+  total_gross: 776361
+  total_attendance: 52993
+  total_performances: 101
+  average_ticket: 14.65
+  average_capacity_pct: 51.1
+  best_week: "1987-02-22"
+  best_week_gross: 73134
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1987-02-08"
+      gross: 32449
+      attendance: 2601
+      capacity_pct: 58.45
+      performances: 0
+    - week: "1987-02-15"
+      gross: 56826
+      attendance: 6053
+      capacity_pct: 85.01
+      performances: 0
+    - week: "1987-02-22"
+      gross: 73134
+      attendance: 5191
+      capacity_pct: 72.91
+      performances: 5
+    - week: "1987-03-01"
+      gross: 47116
+      attendance: 2875
+      capacity_pct: 40.38
+      performances: 8
+    - week: "1987-03-08"
+      gross: 50420
+      attendance: 3346
+      capacity_pct: 46.99
+      performances: 8
+    - week: "1987-03-15"
+      gross: 45725
+      attendance: 3300
+      capacity_pct: 46.35
+      performances: 8
+    - week: "1987-03-22"
+      gross: 56511
+      attendance: 3744
+      capacity_pct: 52.58
+      performances: 8
+    - week: "1987-03-29"
+      gross: 53538
+      attendance: 4247
+      capacity_pct: 59.65
+      performances: 8
+    - week: "1987-04-05"
+      gross: 39443
+      attendance: 2839
+      capacity_pct: 39.87
+      performances: 8
+    - week: "1987-04-12"
+      gross: 36969
+      attendance: 2614
+      capacity_pct: 36.71
+      performances: 8
+    - week: "1987-04-19"
+      gross: 57866
+      attendance: 3615
+      capacity_pct: 50.77
+      performances: 8
+    - week: "1987-04-26"
+      gross: 55132
+      attendance: 3412
+      capacity_pct: 47.92
+      performances: 8
+    - week: "1987-05-03"
+      gross: 64140
+      attendance: 3608
+      capacity_pct: 50.67
+      performances: 8
+    - week: "1987-05-10"
+      gross: 51466
+      attendance: 2869
+      capacity_pct: 40.29
+      performances: 8
+    - week: "1987-05-17"
+      gross: 55626
+      attendance: 2679
+      capacity_pct: 37.63
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Stardust
@@ -34,16 +297,34 @@ sources:
 | Previewed from | — |
 | Closed | 1987-05-17 |
 | Performances | 101 |
-| Theatre | Biltmore Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Biltmore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Deborah Graham, Jason Graae, Jim Walton, Joel Blum, Kim Criswell, Leata Galloway, Maureen Brennan, Michele Bautier, Vondie Curtis Hall |
+| Performer | Vondie Curtis Hall |
+| Performer | Deborah Graham |
+| Performer | Jason Graae |
+| Performer | Jim Walton |
+| Performer | Joel Blum |
+| Performer | Kim Criswell |
+| Performer | Leata Galloway |
+| Performer | Maureen Brennan |
+| Performer | Michele Bautier |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -90,6 +371,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Hare |
 | stage manager | Rachel S Levine |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -104,17 +389,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 15 |
+| First report | 1987-02-08 |
+| Last report | 1987-05-17 |
+| Total gross | $776,361 |
+| Paid attendance | 52,993 |
+| Reported performances | 101 |
+| Average ticket | $14.65 |
+| Average capacity | 51.1% |
+| Best week | 1987-02-22 · $73,134 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

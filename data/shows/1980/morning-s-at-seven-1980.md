@@ -1,30 +1,231 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311828"
 title: "Morning's at Seven"
 slug: "morning-s-at-seven-1980"
+aliases: []
 show_type: null
 production_type: "revival"
-opening_date: "1980-04-10"
-closing_date: "1981-08-16"
-preview_date: null
-performances: 564
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1980-04-10"
+  closing: "1981-08-16"
+counts:
+  previews: null
+  performances: 564
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1980-04-10"
+      end: "1981-08-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Homer Bolton"
+      performer: "Daniel Ziske"
+      person_id: "21103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Homer Bolton"
+      performer: "David Rounds"
+      person_id: "22222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aaronetta Gibbs"
+      performer: "Elizabeth Wilson"
+      person_id: "29809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Crampton"
+      performer: "Gary Merrill"
+      person_id: "37742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esther Crampton"
+      performer: "Harriet Rogers"
+      person_id: "43588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Crampton"
+      performer: "Jonathan Farwell"
+      person_id: "59126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myrtle Brown"
+      performer: "Lois De Banzie"
+      person_id: "68311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myrtle Brown"
+      performer: "Martha Miller"
+      person_id: "75134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esther Crampton"
+      performer: "Maureen O'Sullivan"
+      person_id: "77083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theodore Swanson"
+      performer: "Maurice Copeland"
+      person_id: "77122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ida Bolton"
+      performer: "Nancy Marchand"
+      person_id: "83537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl Bolton"
+      performer: "Richard Hamilton"
+      person_id: "92792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cora Swanson"
+      performer: "Teresa Wright"
+      person_id: "103458"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Vivian Matalon"
+      person_id: "108185"
+    - department: "design"
+      role: "poster designer"
+      name: "Gilbert Lesser"
+      person_id: "40487"
+    - department: "design"
+      role: "costume designer"
+      name: "Linda Fisher"
+      person_id: "67744"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "scenic designer"
+      name: "William Ritman"
+      person_id: "111395"
+  producers:
+    - role: "producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+  crew:
+    - role: "stage manager"
+      name: "Ellen Raphael"
+      person_id: "29991"
+    - role: "production stage manager"
+      name: "Marnel Sumner"
+      person_id: "74908"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Morning's at Seven"
+  url: "https://en.wikipedia.org/wiki/Morning%27s_at_Seven"
+  pageid: 8384678
+  match_score: 9
+  summary: "Morning's at Seven is a play by Paul Osborn. Its plot focuses on four aging sisters living in a small Midwestern town in 1928, and it deals with ramifications within the family when two of them begin to question their lives and decide to make some changes before it’s too late.\nThe original Broadway production, directed by Joshua Logan, opened on November 30, 1939, at the Longacre Theatre, where it ran for 44 performances. Director Logan chose to set it in 1938, which at the end of the Depression and the beginning of World War II seemed to make it less palatable to the audiences of that time. The cast included Dorothy Gish, Jean Adair, Enid Markey, and Kate McComb.\nForty years later, a Broadway revival opened on April 10, 1980, after sixteen previews at the Lyceum Theatre. It was directed by Vivian Matalon and the cast included Nancy Marchand, Maureen O'Sullivan, Elizabeth Wilson, Teresa Wright, Lois de Banzie, and David Rounds. This production, set back to its original 1920s period, was a great success, running for 564 performances and receiving numerous Tony Awards and Drama Desk Awards.\nAfter 27 previews, the second Broadway revival, directed by Daniel Sullivan, opened on April …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Morning's at Seven
 
 *Revival production · opened 10 April 1980 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+Morning's at Seven is a play by Paul Osborn. Its plot focuses on four aging sisters living in a small Midwestern town in 1928, and it deals with ramifications within the family when two of them begin to question their lives and decide to make some changes before it’s too late.
+The original Broadway production, directed by Joshua Logan, opened on November 30, 1939, at the Longacre Theatre, where it ran for 44 performances. Director Logan chose to set it in 1938, which at the end of the Depression and the beginning of World War II seemed to make it less palatable to the audiences of that time. The cast included Dorothy Gish, Jean Adair, Enid Markey, and Kate McComb.
+Forty years later, a Broadway revival opened on April 10, 1980, after sixteen previews at the Lyceum Theatre. It was directed by Vivian Matalon and the cast included Nancy Marchand, Maureen O'Sullivan, Elizabeth Wilson, Teresa Wright, Lois de Banzie, and David Rounds. This production, set back to its original 1920s period, was a great success, running for 564 performances and receiving numerous Tony Awards and Drama Desk Awards.
+After 27 previews, the second Broadway revival, directed by Daniel Sullivan, opened on April …
 
 ## Run
 
@@ -34,8 +235,14 @@ sources:
 | Previewed from | — |
 | Closed | 1981-08-16 |
 | Performances | 564 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,14 +251,26 @@ sources:
 | Aaronetta Gibbs | Elizabeth Wilson |
 | Carl Bolton | Richard Hamilton |
 | Cora Swanson | Teresa Wright |
-| David Crampton | Gary Merrill, Jonathan Farwell |
-| Esther Crampton | Harriet Rogers, Maureen O'Sullivan |
-| Homer Bolton | Daniel Ziske, David Rounds |
+| David Crampton | Gary Merrill |
+| David Crampton | Jonathan Farwell |
+| Esther Crampton | Harriet Rogers |
+| Esther Crampton | Maureen O'Sullivan |
+| Homer Bolton | Daniel Ziske |
+| Homer Bolton | David Rounds |
 | Ida Bolton | Nancy Marchand |
-| Myrtle Brown | Lois De Banzie, Martha Miller |
+| Myrtle Brown | Lois De Banzie |
+| Myrtle Brown | Martha Miller |
 | Theodore Swanson | Maurice Copeland |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,6 +305,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Marnel Sumner |
 | stage manager | Ellen Raphael |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -94,17 +317,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Morning's at Seven](https://en.wikipedia.org/wiki/Morning%27s_at_Seven) (CC BY-SA).

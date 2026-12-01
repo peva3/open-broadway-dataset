@@ -1,25 +1,279 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316909"
 title: "Storm Over Patsy"
 slug: "storm-over-patsy-1937"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1937-03-08"
-closing_date: null
-preview_date: null
-performances: 48
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Guild Theatre"
-  city: "New York"
-  id: "7024"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1937-03-08"
+  closing: null
+counts:
+  previews: null
+  performances: 48
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Guild Theatre"
+      city: "New York"
+      start: "1937-03-08"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Patsy"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lisbet Skirving"
+      performer: "Brenda Forbes"
+      person_id: "12713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Spectator"
+      performer: "Carrie Bridewell"
+      person_id: "15087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victoria Thomson"
+      performer: "Claudia Morgan"
+      person_id: "18854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Usher"
+      performer: "Clement O'Loghlen"
+      person_id: "18970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Spectator"
+      performer: "Dan Rudsten"
+      person_id: "20739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Spectator"
+      performer: "Elizabeth A Jones"
+      person_id: "29474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk of the Court"
+      performer: "Farrell Pelly"
+      person_id: "33478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Spectator"
+      performer: "Frances Kidner"
+      person_id: "34704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph McKellar"
+      performer: "Francis Pierlot"
+      person_id: "35063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Spectator"
+      performer: "Harry Hermsen"
+      person_id: "44046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Herbert Standing Jr."
+      person_id: "46728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Thomson"
+      performer: "Ian McLean"
+      person_id: "47944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horace Skirving"
+      performer: "J W Austin"
+      person_id: "49800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stenographer"
+      performer: "Jack Burley"
+      person_id: "50111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Cassidy"
+      performer: "Jack Byrne"
+      person_id: "50113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Menzies, K.C."
+      performer: "John Hoysradt"
+      person_id: "57760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Junior Counsel"
+      performer: "Kendall Clark"
+      person_id: "63257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Judge"
+      performer: "Leo G Carroll"
+      person_id: "66074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Fraser"
+      performer: "Louis Hector"
+      person_id: "69118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Spectator"
+      performer: "Phyllis Langner"
+      person_id: "90066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Burdon"
+      performer: "Roger Livesey"
+      person_id: "95414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Honoria Flanagan"
+      performer: "Sara Allgood"
+      person_id: "98597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Spectator"
+      performer: "Seymour Gross"
+      person_id: "99374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie"
+      performer: "Valerie Cossart"
+      person_id: "106583"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Philip Moeller"
+      person_id: "89798"
+    - department: "design"
+      role: "scenic designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+  producers:
+    - role: "producer"
+      name: "Guild"
+      person_id: "103933"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Storm Over Patsy
@@ -34,15 +288,27 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 48 |
-| Theatre | Guild Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Guild Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Clerk of the Court | Farrell Pelly |
-| Court Spectator | Carrie Bridewell, Dan Rudsten, Elizabeth A Jones, Frances Kidner, Harry Hermsen, Phyllis Langner, Seymour Gross |
+| Court Spectator | Carrie Bridewell |
+| Court Spectator | Dan Rudsten |
+| Court Spectator | Elizabeth A Jones |
+| Court Spectator | Frances Kidner |
+| Court Spectator | Harry Hermsen |
+| Court Spectator | Phyllis Langner |
+| Court Spectator | Seymour Gross |
 | Court Usher | Clement O'Loghlen |
 | Dr. Cassidy | Jack Byrne |
 | Horace Skirving | J W Austin |
@@ -61,7 +327,15 @@ sources:
 | Victoria Thomson | Claudia Morgan |
 | William Thomson | Ian McLean |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -81,25 +355,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Guild |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Bruno Frank |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,270 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-331548"
 title: "The Glass Menagerie"
 slug: "the-glass-menagerie-2017"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2017-03-09"
-closing_date: "2017-05-21"
-preview_date: "2017-02-07"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: "2017-02-07"
+  opening: "2017-03-09"
+  closing: "2017-05-21"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "2017-03-09"
+      end: "2017-05-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Laura Wingfield"
+      performer: "Carey Cox"
+      person_id: "14196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim O'Connor"
+      performer: "Finn Wittrock"
+      person_id: "33772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Wingfield"
+      performer: "Joe Mantello"
+      person_id: "56401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amanda Wingfield"
+      performer: "Kathryn Meisle"
+      person_id: "62662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura Wingfield"
+      performer: "Madison Ferris"
+      person_id: "71481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amanda Wingfield"
+      performer: "Sally Field"
+      person_id: "97918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Wingfield"
+      performer: "Thomas Michael Hammond"
+      person_id: "104656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim O'Connor"
+      performer: "Tim Nicolai"
+      person_id: "104978"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "producer (managing director, lincoln center theater)"
+      name: "Adam Siegel"
+      person_id: "824"
+    - department: "direction"
+      role: "producer (producing artistic director, lincoln center theater)"
+      name: "Andre Bishop"
+      person_id: "4519"
+    - department: "direction"
+      role: "director"
+      name: "Sam Gold"
+      person_id: "98086"
+    - department: "design"
+      role: "lighting designer"
+      name: "Adam Silverman"
+      person_id: "828"
+    - department: "design"
+      role: "scenic designer"
+      name: "Andrew Lieberman"
+      person_id: "4748"
+    - department: "design"
+      role: "sound designer"
+      name: "Bray Poor"
+      person_id: "12692"
+    - department: "design"
+      role: "costume designer"
+      name: "Woiceich Dziedzic"
+      person_id: "112067"
+  producers:
+    - role: "producer"
+      name: "Barbara Whitman"
+      person_id: "8419"
+    - role: "executive producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2017-02-12"
+  last_week: "2017-05-21"
+  weeks: 15
+  total_gross: 5436389
+  total_attendance: 85878
+  total_performances: 85
+  average_ticket: 63.3
+  average_capacity_pct: 75.0
+  best_week: "2017-03-26"
+  best_week_gross: 441034
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2017-02-12"
+      gross: 312736
+      attendance: 4374
+      capacity_pct: 88.1
+      performances: 0
+    - week: "2017-02-19"
+      gross: 413523
+      attendance: 5974
+      capacity_pct: 85.94
+      performances: 0
+    - week: "2017-02-26"
+      gross: 415746
+      attendance: 6097
+      capacity_pct: 76.75
+      performances: 0
+    - week: "2017-03-05"
+      gross: 421466
+      attendance: 7072
+      capacity_pct: 89.02
+      performances: 0
+    - week: "2017-03-12"
+      gross: 432396
+      attendance: 7085
+      capacity_pct: 89.19
+      performances: 5
+    - week: "2017-03-19"
+      gross: 440474
+      attendance: 6002
+      capacity_pct: 75.55
+      performances: 8
+    - week: "2017-03-26"
+      gross: 441034
+      attendance: 6113
+      capacity_pct: 76.95
+      performances: 8
+    - week: "2017-04-02"
+      gross: 388274
+      attendance: 5633
+      capacity_pct: 70.91
+      performances: 8
+    - week: "2017-04-09"
+      gross: 355181
+      attendance: 5403
+      capacity_pct: 68.01
+      performances: 8
+    - week: "2017-04-16"
+      gross: 301612
+      attendance: 4913
+      capacity_pct: 61.85
+      performances: 8
+    - week: "2017-04-23"
+      gross: 319788
+      attendance: 5061
+      capacity_pct: 63.71
+      performances: 8
+    - week: "2017-04-30"
+      gross: 307363
+      attendance: 5366
+      capacity_pct: 67.55
+      performances: 8
+    - week: "2017-05-07"
+      gross: 269536
+      attendance: 5176
+      capacity_pct: 65.16
+      performances: 8
+    - week: "2017-05-14"
+      gross: 281587
+      attendance: 5288
+      capacity_pct: 66.57
+      performances: 8
+    - week: "2017-05-21"
+      gross: 335673
+      attendance: 6321
+      capacity_pct: 79.57
+      performances: 8
+wikipedia:
+  title: "The Glass Menagerie"
+  url: "https://en.wikipedia.org/wiki/The_Glass_Menagerie"
+  pageid: 407775
+  match_score: 7
+  summary: "The Glass Menagerie is a memory play by Tennessee Williams that premiered in 1944 and made him famous. The play has strong autobiographical elements, featuring characters based on its author, his histrionic mother, and his mentally fragile sister. In writing the play, Williams drew on an earlier short story, as well as a screenplay he had written under the title of The Gentleman Caller.\nThe play premiered in Chicago on 26 December 1944. After a shaky start, it was championed by Chicago critics Ashton Stevens and Claudia Cassidy, whose enthusiasm helped build audiences so the producers could move the play to Broadway where it won the New York Drama Critics' Circle Award in 1945. The Glass Menagerie was Williams's first successful play; he went on to become one of America's most highly regarded playwrights."
+  plot: "The play is introduced to the audience by Tom, the narrator and protagonist, as a memory play based on his recollection of his mother Amanda and his sister Laura. Because the play is based on memory, Tom cautions the audience that what they see may not be precisely what happened.\nAmanda Wingfield, a faded Southern belle of middle age, shares a dingy St. Louis apartment with her son Tom, in his early 20s, and his slightly older sister, Laura. Although she is a survivor and a pragmatist, Amanda yearns for the comforts and admiration she remembers from her days as a fêted debutante. She worries especially about the future of her daughter Laura, a young woman with a limp caused by a childhood illness, possibly polio, and a tremulous insecurity about the outside world. Tom works in a shoe warehouse doing his best to support the family. He chafes under the banality and boredom of everyday life and struggles to write, while spending much of his spare time going to the movies — or so he says — at all hours of the night.\nAmanda is obsessed with finding a suitor — or, as she puts it, a \"gentleman caller\" — for Laura, whose crippling shyness and anxiety led her to drop out of both high school and a subsequent secretarial course and who spends much of her time polishing and arranging her collection of little glass animals. Pressured by his mother to help find a caller for Laura, Tom invites Jim, an acquaintance from work, home for dinner.\nThe delighted Amanda spruces up the apartment, prepares a special dinner, and converses coquettishly with Jim, almost reliving her youth when she had an abundance of suitors calling on her. Laura discovers that Jim is the boy she was attracted to in high school and has often thought of since, though the relationship between the shy Laura and the \"most likely to succeed\" Jim was never more than a distant, teasing acquaintanceship. Initially, Laura is so overcome by shyness that she is unable to join the others at dinner, and she claims to be ill. After dinner, however, Jim and Laura are left alone by candlelight in the living room, waiting for the electricity to be restored. (Tom has not paid the power bill, which hints to the audience that he is banking the bill money and preparing to leave the household.) \nAs the evening progresses, Jim recognizes Laura's feelings of inferiority and encourages her to think better of herself. He and Laura share a quiet dance, in which he accidentally brushes against her glass menagerie, knocking a glass unicorn to the floor and breaking off its horn. Jim then compliments Laura and kisses her. After Jim tells Laura that he is engaged to be married, Laura asks him to take the broken unicorn as a gift, and he then leaves. When Amanda learns that Jim is to be married, she turns her anger upon Tom and cruelly lashes out at him, although Tom did not know that Jim was engaged. Tom seems quite surprised by this, and it is possible that Jim was only making up the story of the engagement, as he felt that the family was trying to set him up with Laura and he had no romantic interest in her.\nThe play concludes with Tom saying that he left home soon afterward and never returned. He then bids farewell to his mother and sister and asks Laura to blow out the candles."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Glass Menagerie
 
 *Revival play · opened 09 March 2017 at the Belasco Theatre, New York*
+
+## Summary
+
+The Glass Menagerie is a memory play by Tennessee Williams that premiered in 1944 and made him famous. The play has strong autobiographical elements, featuring characters based on its author, his histrionic mother, and his mentally fragile sister. In writing the play, Williams drew on an earlier short story, as well as a screenplay he had written under the title of The Gentleman Caller.
+The play premiered in Chicago on 26 December 1944. After a shaky start, it was championed by Chicago critics Ashton Stevens and Claudia Cassidy, whose enthusiasm helped build audiences so the producers could move the play to Broadway where it won the New York Drama Critics' Circle Award in 1945. The Glass Menagerie was Williams's first successful play; he went on to become one of America's most highly regarded playwrights.
 
 ## Run
 
@@ -34,19 +274,37 @@ sources:
 | Previewed from | 2017-02-07 |
 | Closed | 2017-05-21 |
 | Performances | unknown |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Amanda Wingfield | Kathryn Meisle, Sally Field |
-| Jim O'Connor | Finn Wittrock, Tim Nicolai |
-| Laura Wingfield | Carey Cox, Madison Ferris |
-| Tom Wingfield | Joe Mantello, Thomas Michael Hammond |
+| Amanda Wingfield | Kathryn Meisle |
+| Amanda Wingfield | Sally Field |
+| Jim O'Connor | Tim Nicolai |
+| Jim O'Connor | Finn Wittrock |
+| Laura Wingfield | Carey Cox |
+| Laura Wingfield | Madison Ferris |
+| Tom Wingfield | Thomas Michael Hammond |
+| Tom Wingfield | Joe Mantello |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -74,24 +332,66 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general manager | Joey+Parnes+Productions |
 | producer | Barbara Whitman |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Tennessee Williams |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 15 |
+| First report | 2017-02-12 |
+| Last report | 2017-05-21 |
+| Total gross | $5,436,389 |
+| Paid attendance | 85,878 |
+| Reported performances | 85 |
+| Average ticket | $63.30 |
+| Average capacity | 75.0% |
+| Best week | 2017-03-26 · $441,034 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is introduced to the audience by Tom, the narrator and protagonist, as a memory play based on his recollection of his mother Amanda and his sister Laura. Because the play is based on memory, Tom cautions the audience that what they see may not be precisely what happened.
+Amanda Wingfield, a faded Southern belle of middle age, shares a dingy St. Louis apartment with her son Tom, in his early 20s, and his slightly older sister, Laura. Although she is a survivor and a pragmatist, Amanda yearns for the comforts and admiration she remembers from her days as a fêted debutante. She worries especially about the future of her daughter Laura, a young woman with a limp caused by a childhood illness, possibly polio, and a tremulous insecurity about the outside world. Tom works in a shoe warehouse doing his best to support the family. He chafes under the banality and boredom of everyday life and struggles to write, while spending much of his spare time going to the movies — or so he says — at all hours of the night.
+Amanda is obsessed with finding a suitor — or, as she puts it, a "gentleman caller" — for Laura, whose crippling shyness and anxiety led her to drop out of both high school and a subsequent secretarial course and who spends much of her time polishing and arranging her collection of little glass animals. Pressured by his mother to help find a caller for Laura, Tom invites Jim, an acquaintance from work, home for dinner.
+The delighted Amanda spruces up the apartment, prepares a special dinner, and converses coquettishly with Jim, almost reliving her youth when she had an abundance of suitors calling on her. Laura discovers that Jim is the boy she was attracted to in high school and has often thought of since, though the relationship between the shy Laura and the "most likely to succeed" Jim was never more than a distant, teasing acquaintanceship. Initially, Laura is so overcome by shyness that she is unable to join the others at dinner, and she claims to be ill. After dinner, however, Jim and Laura are left alone by candlelight in the living room, waiting for the electricity to be restored. (Tom has not paid the power bill, which hints to the audience that he is banking the bill money and preparing to leave the household.) 
+As the evening progresses, Jim recognizes Laura's feelings of inferiority and encourages her to think better of herself. He and Laura share a quiet dance, in which he accidentally brushes against her glass menagerie, knocking a glass unicorn to the floor and breaking off its horn. Jim then compliments Laura and kisses her. After Jim tells Laura that he is engaged to be married, Laura asks him to take the broken unicorn as a gift, and he then leaves. When Amanda learns that Jim is to be married, she turns her anger upon Tom and cruelly lashes out at him, although Tom did not know that Jim was engaged. Tom seems quite surprised by this, and it is possible that Jim was only making up the story of the engagement, as he felt that the family was trying to set him up with Laura and he had no romantic interest in her.
+The play concludes with Tom saying that he left home soon afterward and never returned. He then bids farewell to his mother and sister and asks Laura to blow out the candles.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Glass Menagerie](https://en.wikipedia.org/wiki/The_Glass_Menagerie) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

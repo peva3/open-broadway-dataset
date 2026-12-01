@@ -1,30 +1,139 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322955"
 title: "Two for the Seesaw"
 slug: "two-for-the-seesaw-1958"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1958-01-16"
-closing_date: "1959-10-31"
-preview_date: null
-performances: 750
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1958-01-16"
+  closing: "1959-10-31"
+counts:
+  previews: null
+  performances: 750
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1958-01-16"
+      end: "1959-10-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Gittel Mosca"
+      performer: "Anne Bancroft"
+      person_id: "5773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry Ryan"
+      performer: "Henry Fonda"
+      person_id: "46122"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Arthur Penn"
+      person_id: "7233"
+    - department: "design"
+      role: "scenic designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "costume designer"
+      name: "Virginia Volland"
+      person_id: "108058"
+  producers:
+    - role: "producer"
+      name: "Fred Coe"
+      person_id: "36352"
+  crew:
+    - role: "production stage manager"
+      name: "Porter Van Zandt"
+      person_id: "90351"
+    - role: "assistant stage manager"
+      name: "Richard Via"
+      person_id: "93220"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Two for the Seesaw (play)"
+  url: "https://en.wikipedia.org/wiki/Two_for_the_Seesaw_%28play%29"
+  pageid: 52212447
+  match_score: 13
+  summary: "Two for the Seesaw is a three-act, two-person play written by William Gibson. The play opened on Broadway on January 16, 1958, at the Booth Theatre in New York and ran for 750 performances, closing on October 31, 1959. With the opening cast of Henry Fonda (Jerry Ryan) and Anne Bancroft (Gittel Mosca), the play was directed by Arthur Penn and produced by Fred Coe. A surprise hit, Two for the Seesaw earned Anne Bancroft, making her Broadway debut, her first Tony Award for Best Featured Actress in a Play. The play was adapted into a film of the same name in 1962, directed by Robert Wise and starring Robert Mitchum and Shirley MacLaine, and was later adapted into the musical Seesaw in 1973. The play marked the Broadway debut of writer William Gibson, who would later collaborate with Penn and Coe on the play and film adaptations of The Miracle Worker, which also featured Bancroft in the lead role.\nPublished in 1959, a year after Two for the Seesaw opened on Broadway, The Seesaw Log, Gibson's production notes on the development of Two for the Seesaw from his point of view as its author, provides a detailed history of the play from its formation to its opening night and subsequent …"
+  plot: "Jerry Ryan, a recently divorced middle-aged attorney, moves from Omaha, Nebraska, to New York in order to separate himself from his ex-wife, Tess. Gittel Mosca, eccentric Bronx native, is a freewheeling dancer who struggles with ailments to her stomach. The play opens in September, with Ryan calling Mosca after an off-screen chance meeting. The two arrange a date, and the first act ends with Ryan and Mosca becoming romantically involved.\n\nTime has passed. It is now October, and the differences between Ryan and Mosca are becoming more pronounced as the two spend more time together. Mosca, who is characterized as someone who eternally gives and never receives, serves as a direct contrast to Ryan, who eternally leans on others. As Ryan tries to find work as an attorney, Mosca falls victim to a bleeding ulcer. The second act ends in February, with Ryan ushering Mosca off to a hospital.\n\nThe third act opens in March, with Mosca healing from her bleeding ulcer and Ryan taking care of her. During this act, Ryan's out-of-town calls with his ex-wife Tess become more frequent, leading him to reveal to Mosca that he is still in love with her. Ryan moves back to Nebraska to heal his relationship with Tess, while Mosca remains in New York. The play ends in May, with a final phone call between Ryan and Mosca, thanking each other for a brief, but meaningful, relationship."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Two for the Seesaw
 
 *Original play · opened 16 January 1958 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+Two for the Seesaw is a three-act, two-person play written by William Gibson. The play opened on Broadway on January 16, 1958, at the Booth Theatre in New York and ran for 750 performances, closing on October 31, 1959. With the opening cast of Henry Fonda (Jerry Ryan) and Anne Bancroft (Gittel Mosca), the play was directed by Arthur Penn and produced by Fred Coe. A surprise hit, Two for the Seesaw earned Anne Bancroft, making her Broadway debut, her first Tony Award for Best Featured Actress in a Play. The play was adapted into a film of the same name in 1962, directed by Robert Wise and starring Robert Mitchum and Shirley MacLaine, and was later adapted into the musical Seesaw in 1973. The play marked the Broadway debut of writer William Gibson, who would later collaborate with Penn and Coe on the play and film adaptations of The Miracle Worker, which also featured Bancroft in the lead role.
+Published in 1959, a year after Two for the Seesaw opened on Broadway, The Seesaw Log, Gibson's production notes on the development of Two for the Seesaw from his point of view as its author, provides a detailed history of the play from its formation to its opening night and subsequent …
 
 ## Run
 
@@ -34,8 +143,14 @@ sources:
 | Previewed from | — |
 | Closed | 1959-10-31 |
 | Performances | 750 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +159,15 @@ sources:
 | Gittel Mosca | Anne Bancroft |
 | Jerry Ryan | Henry Fonda |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -75,6 +198,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Richard Via |
 | production stage manager | Porter Van Zandt |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -82,17 +209,38 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | William Gibson |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Jerry Ryan, a recently divorced middle-aged attorney, moves from Omaha, Nebraska, to New York in order to separate himself from his ex-wife, Tess. Gittel Mosca, eccentric Bronx native, is a freewheeling dancer who struggles with ailments to her stomach. The play opens in September, with Ryan calling Mosca after an off-screen chance meeting. The two arrange a date, and the first act ends with Ryan and Mosca becoming romantically involved.
+
+Time has passed. It is now October, and the differences between Ryan and Mosca are becoming more pronounced as the two spend more time together. Mosca, who is characterized as someone who eternally gives and never receives, serves as a direct contrast to Ryan, who eternally leans on others. As Ryan tries to find work as an attorney, Mosca falls victim to a bleeding ulcer. The second act ends in February, with Ryan ushering Mosca off to a hospital.
+
+The third act opens in March, with Mosca healing from her bleeding ulcer and Ryan taking care of her. During this act, Ryan's out-of-town calls with his ex-wife Tess become more frequent, leading him to reveal to Mosca that he is still in love with her. Ryan moves back to Nebraska to heal his relationship with Tess, while Mosca remains in New York. The play ends in May, with a final phone call between Ryan and Mosca, thanking each other for a brief, but meaningful, relationship.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Two for the Seesaw (play)](https://en.wikipedia.org/wiki/Two_for_the_Seesaw_%28play%29) (CC BY-SA).

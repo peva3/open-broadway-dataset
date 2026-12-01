@@ -1,30 +1,459 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311860"
 title: "The Man Who Came to Dinner"
 slug: "the-man-who-came-to-dinner-2000"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2000-07-27"
-closing_date: "2000-10-08"
-preview_date: null
-performances: 85
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "American Airlines Theatre"
-  city: "New York"
-  id: "5013"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2000-07-27"
+  closing: "2000-10-08"
+counts:
+  previews: null
+  performances: 85
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "American Airlines Theatre"
+      city: "New York"
+      start: "2000-07-27"
+      end: "2000-10-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "June Stanley"
+      performer: "Amelia Nickles"
+      person_id: "4270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prisoner"
+      performer: "André Steve Thompson"
+      person_id: "4852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Boy"
+      performer: "Brandon Perry"
+      person_id: "12668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prison Guard"
+      performer: "Brian Schreier"
+      person_id: "12946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beverly Carlton"
+      performer: "Byron Jennings"
+      person_id: "13638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bert Jefferson"
+      performer: "Hank Stratton"
+      person_id: "43054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Radio Technician"
+      performer: "Hans Hoffman"
+      person_id: "43106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie Cutler"
+      performer: "Harriet Harris"
+      person_id: "43544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Expressman (Act II)"
+      performer: "Ian Blackman"
+      person_id: "47899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Boy"
+      performer: "Jack Arendt"
+      person_id: "50050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lorraine Sheldon"
+      performer: "Jean Smart"
+      person_id: "53754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John"
+      performer: "Jeffrey Hayenga"
+      person_id: "54301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Boy"
+      performer: "Jozef Fahey"
+      person_id: "60572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah"
+      performer: "Julie Boyd"
+      person_id: "61145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. McCutcheon"
+      performer: "Julie Halston"
+      person_id: "61182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah"
+      performer: "Kathleen McKiernan"
+      person_id: "62523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Dexter"
+      performer: "Kit Flanagan"
+      person_id: "63957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Banjo"
+      performer: "Lewis J Stadlen"
+      person_id: "67033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ernest W. Stanley"
+      performer: "Linda Stephens"
+      person_id: "67824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "June Stanley"
+      performer: "Mary Catherine Garrison"
+      person_id: "75659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Preen"
+      performer: "Mary Catherine Wright"
+      person_id: "75660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Boy"
+      performer: "Matthew Salvatore"
+      person_id: "76765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy"
+      performer: "Michael Bakkensen"
+      person_id: "78435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Bradley"
+      performer: "Michael McKenzie"
+      person_id: "78975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheridan Whiteside"
+      performer: "Nathan Lane"
+      person_id: "83930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harriet Stanley"
+      performer: "Ruby Holbrook"
+      person_id: "96734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandy"
+      performer: "Ryan Shively"
+      person_id: "97560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Boy"
+      performer: "Ryan Torino"
+      person_id: "97567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Metz"
+      performer: "Stephen DeRosa"
+      person_id: "101242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Stanley"
+      performer: "Terry Beaver"
+      person_id: "103517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Bradley"
+      performer: "William Duell"
+      person_id: "110523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Stanley"
+      performer: "Zach Shaffer"
+      person_id: "112463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Boy"
+      performer: "Zachary Eden Bernhard"
+      person_id: "112473"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "roundabout director of casting and artistic development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Marc Bruni"
+      person_id: "71986"
+    - department: "direction"
+      role: "roundabout associate artistic director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "design"
+      role: "lighting designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "costume designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "Andrea J Testani"
+      person_id: "4585"
+    - role: "stage manager"
+      name: "Brendan Smith"
+      person_id: "12744"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2000-07-02"
+  last_week: "2000-10-08"
+  weeks: 15
+  total_gross: 3854225
+  total_attendance: 79268
+  total_performances: 85
+  average_ticket: 48.62
+  average_capacity_pct: 91.5
+  best_week: "2000-10-01"
+  best_week_gross: 309091
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2000-07-02"
+      gross: 151471
+      attendance: 3260
+      capacity_pct: 88.47
+      performances: 0
+    - week: "2000-07-09"
+      gross: 226461
+      attendance: 5063
+      capacity_pct: 85.52
+      performances: 0
+    - week: "2000-07-16"
+      gross: 256992
+      attendance: 5566
+      capacity_pct: 94.02
+      performances: 0
+    - week: "2000-07-23"
+      gross: 222677
+      attendance: 4870
+      capacity_pct: 82.26
+      performances: 0
+    - week: "2000-07-30"
+      gross: 222973
+      attendance: 4805
+      capacity_pct: 81.17
+      performances: 5
+    - week: "2000-08-06"
+      gross: 261469
+      attendance: 5562
+      capacity_pct: 93.95
+      performances: 8
+    - week: "2000-08-13"
+      gross: 272563
+      attendance: 5721
+      capacity_pct: 96.64
+      performances: 8
+    - week: "2000-08-20"
+      gross: 266893
+      attendance: 5517
+      capacity_pct: 93.19
+      performances: 8
+    - week: "2000-08-27"
+      gross: 270562
+      attendance: 5498
+      capacity_pct: 92.87
+      performances: 8
+    - week: "2000-09-03"
+      gross: 273539
+      attendance: 5465
+      capacity_pct: 92.31
+      performances: 8
+    - week: "2000-09-10"
+      gross: 265023
+      attendance: 5612
+      capacity_pct: 94.8
+      performances: 8
+    - week: "2000-09-17"
+      gross: 268042
+      attendance: 5680
+      capacity_pct: 95.95
+      performances: 8
+    - week: "2000-09-24"
+      gross: 288460
+      attendance: 5612
+      capacity_pct: 94.8
+      performances: 8
+    - week: "2000-10-01"
+      gross: 309091
+      attendance: 5693
+      capacity_pct: 96.17
+      performances: 8
+    - week: "2000-10-08"
+      gross: 298009
+      attendance: 5344
+      capacity_pct: 90.27
+      performances: 8
+wikipedia:
+  title: "The Man Who Came to Dinner"
+  url: "https://en.wikipedia.org/wiki/The_Man_Who_Came_to_Dinner"
+  pageid: 2018294
+  match_score: 4
+  summary: "The Man Who Came to Dinner is a comedy play by George S. Kaufman and Moss Hart. It debuted on October 16, 1939, at the Music Box Theatre in New York City, where it ran until 1941, closing after 739 performances. It then enjoyed a number of New York and London revivals. The first London production was staged at The Savoy Theatre starring Robert Morley and Coral Browne."
+  plot: "The play is set in the small town of Mesalia, Ohio in the weeks leading to Christmas in the late 1930s. The famously outlandish New York City radio wit Sheridan Whiteside ('Sherry' to his friends) is invited to dine at the house of the well-to-do factory owner Ernest W. Stanley and his family. But before Whiteside can enter the house, he slips on a patch of ice outside the Stanleys' front door and injures his hip. Confined to the Stanleys' home, Whiteside is looked after by several professionals: Dr. Bradley, the absent-minded town physician, Miss Preen, his frantic nurse, and Maggie Cutler, his faithful secretary.\nConfined to the house for a month, Whiteside drives his hosts mad by viciously insulting them, monopolizing their house and staff, running up large phone bills, and receiving many bizarre guests, including paroled convicts, and the eccentric Professor Metz, who brings him a glass-encased cockroach colony.  Although he earns the intense dislike of Mr. Stanley, Whiteside manages to befriend his adult children, June and Richard, as well as his wildly eccentric older sister, Harriet Stanley.\nHe also befriends local newspaperman and aspiring playwright Bert Jefferson but soon learns that Maggie has fallen in love with Bert, and plans to leave her job to marry him.  Unable to bear the thought of losing his secretary, Whiteside invites his friend, the glamorous and loose-living actress Lorraine Sheldon, to Mesalia to look at Bert's new play, hoping she can break up the marriage plans.  Dr. Bradley tells Whiteside he was mistaken in his diagnosis, and Whiteside is well enough to leave.  Whiteside buys the doctor's silence by pretending to want to work on a book with him, and for the rest of the play keeps brushing him off.\nWhiteside encourages June Stanley to elope with a young union organizer whom her father disapproves of, and Richard to run away and pursue his dream of becoming a photographer. Lorraine arrives, and Maggie instantly suspects Whiteside's efforts to interfere with her and Bert.  Whiteside and Maggie then receive a visit from their friend, noted British actor and playwright Beverly Carlton.  Maggie learns Beverly can do a great impression of Lord Bottomley, an English lord whom Lorraine is desperate to marry.  She gets Beverly to call Lorraine from the train station and pretend to be Lord Bottomley proposing, to get Lorraine to leave.  However, Whiteside soon sees through the ruse and when Lorraine realizes Maggie's involvement, she starts to seduce Bert as revenge.\nThe next day, Christmas, Bert is enthralled with Lorraine, and Maggie, hurt by Whiteside's betrayal, tells him she is quitting.  Feeling guilty, Sherry tries to think of a way to get Lorraine out of Mesalia.  He gets help from an unexpected visit by his friend, movie comedian Banjo.  Mr. Stanley, however, furious at Whiteside's interference with his family, has now ordered Sherry's eviction from the house and gives him fifteen minutes to leave.  All looks hopeless until an Egyptian mummy case is delivered to Whiteside (a Christmas gift from the Khedive of Egypt).  Whiteside and Banjo manage to trick Lorraine into the mummy case and shut her inside.  Sherry then sees a photo of Harriet Stanley when she was younger, and recognizes her as a famous axe murderer.  Using this information, he blackmails Mr. Stanley into helping them get the case onto Banjo's plane.\nWhiteside now stands, telling Maggie she is free to marry Bert and prepares to return to New York by train.  Unfortunately, as he is leaving the house, he slips on another patch of ice, injuring himself again.  He is carried back inside the house screaming as the curtain falls."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Man Who Came to Dinner
 
 *Revival play · opened 27 July 2000 at the American Airlines Theatre, New York*
+
+## Summary
+
+The Man Who Came to Dinner is a comedy play by George S. Kaufman and Moss Hart. It debuted on October 16, 1939, at the Music Box Theatre in New York City, where it ran until 1941, closing after 739 performances. It then enjoyed a number of New York and London revivals. The first London production was staged at The Savoy Theatre starring Robert Morley and Coral Browne.
 
 ## Run
 
@@ -34,8 +463,14 @@ sources:
 | Previewed from | — |
 | Closed | 2000-10-08 |
 | Performances | 85 |
-| Theatre | American Airlines Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | American Airlines Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,13 +479,20 @@ sources:
 | Banjo | Lewis J Stadlen |
 | Bert Jefferson | Hank Stratton |
 | Beverly Carlton | Byron Jennings |
-| Choir Boy | Brandon Perry, Jack Arendt, Jozef Fahey, Matthew Salvatore, Ryan Torino, Zachary Eden Bernhard |
+| Choir Boy | Zachary Eden Bernhard |
+| Choir Boy | Brandon Perry |
+| Choir Boy | Jack Arendt |
+| Choir Boy | Jozef Fahey |
+| Choir Boy | Matthew Salvatore |
+| Choir Boy | Ryan Torino |
 | Deputy | Michael Bakkensen |
-| Dr. Bradley | Michael McKenzie, William Duell |
+| Dr. Bradley | William Duell |
+| Dr. Bradley | Michael McKenzie |
 | Expressman (Act II) | Ian Blackman |
 | Harriet Stanley | Ruby Holbrook |
 | John | Jeffrey Hayenga |
-| June Stanley | Amelia Nickles, Mary Catherine Garrison |
+| June Stanley | Amelia Nickles |
+| June Stanley | Mary Catherine Garrison |
 | Lorraine Sheldon | Jean Smart |
 | Maggie Cutler | Harriet Harris |
 | Miss Preen | Mary Catherine Wright |
@@ -64,10 +506,19 @@ sources:
 | Radio Technician | Hans Hoffman |
 | Richard Stanley | Zach Shaffer |
 | Sandy | Ryan Shively |
-| Sarah | Julie Boyd, Kathleen McKiernan |
+| Sarah | Julie Boyd |
+| Sarah | Kathleen McKiernan |
 | Sheridan Whiteside | Nathan Lane |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -106,6 +557,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Andrea J Testani |
 | stage manager | Brendan Smith |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -113,17 +568,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | George S Kaufman |
 | technical supervisor | Unitech |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 15 |
+| First report | 2000-07-02 |
+| Last report | 2000-10-08 |
+| Total gross | $3,854,225 |
+| Paid attendance | 79,268 |
+| Reported performances | 85 |
+| Average ticket | $48.62 |
+| Average capacity | 91.5% |
+| Best week | 2000-10-01 · $309,091 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is set in the small town of Mesalia, Ohio in the weeks leading to Christmas in the late 1930s. The famously outlandish New York City radio wit Sheridan Whiteside ('Sherry' to his friends) is invited to dine at the house of the well-to-do factory owner Ernest W. Stanley and his family. But before Whiteside can enter the house, he slips on a patch of ice outside the Stanleys' front door and injures his hip. Confined to the Stanleys' home, Whiteside is looked after by several professionals: Dr. Bradley, the absent-minded town physician, Miss Preen, his frantic nurse, and Maggie Cutler, his faithful secretary.
+Confined to the house for a month, Whiteside drives his hosts mad by viciously insulting them, monopolizing their house and staff, running up large phone bills, and receiving many bizarre guests, including paroled convicts, and the eccentric Professor Metz, who brings him a glass-encased cockroach colony.  Although he earns the intense dislike of Mr. Stanley, Whiteside manages to befriend his adult children, June and Richard, as well as his wildly eccentric older sister, Harriet Stanley.
+He also befriends local newspaperman and aspiring playwright Bert Jefferson but soon learns that Maggie has fallen in love with Bert, and plans to leave her job to marry him.  Unable to bear the thought of losing his secretary, Whiteside invites his friend, the glamorous and loose-living actress Lorraine Sheldon, to Mesalia to look at Bert's new play, hoping she can break up the marriage plans.  Dr. Bradley tells Whiteside he was mistaken in his diagnosis, and Whiteside is well enough to leave.  Whiteside buys the doctor's silence by pretending to want to work on a book with him, and for the rest of the play keeps brushing him off.
+Whiteside encourages June Stanley to elope with a young union organizer whom her father disapproves of, and Richard to run away and pursue his dream of becoming a photographer. Lorraine arrives, and Maggie instantly suspects Whiteside's efforts to interfere with her and Bert.  Whiteside and Maggie then receive a visit from their friend, noted British actor and playwright Beverly Carlton.  Maggie learns Beverly can do a great impression of Lord Bottomley, an English lord whom Lorraine is desperate to marry.  She gets Beverly to call Lorraine from the train station and pretend to be Lord Bottomley proposing, to get Lorraine to leave.  However, Whiteside soon sees through the ruse and when Lorraine realizes Maggie's involvement, she starts to seduce Bert as revenge.
+The next day, Christmas, Bert is enthralled with Lorraine, and Maggie, hurt by Whiteside's betrayal, tells him she is quitting.  Feeling guilty, Sherry tries to think of a way to get Lorraine out of Mesalia.  He gets help from an unexpected visit by his friend, movie comedian Banjo.  Mr. Stanley, however, furious at Whiteside's interference with his family, has now ordered Sherry's eviction from the house and gives him fifteen minutes to leave.  All looks hopeless until an Egyptian mummy case is delivered to Whiteside (a Christmas gift from the Khedive of Egypt).  Whiteside and Banjo manage to trick Lorraine into the mummy case and shut her inside.  Sherry then sees a photo of Harriet Stanley when she was younger, and recognizes her as a famous axe murderer.  Using this information, he blackmails Mr. Stanley into helping them get the case onto Banjo's plane.
+Whiteside now stands, telling Maggie she is free to marry Bert and prepares to return to New York by train.  Unfortunately, as he is leaving the house, he slips on another patch of ice, injuring himself again.  He is carried back inside the house screaming as the curtain falls.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Man Who Came to Dinner](https://en.wikipedia.org/wiki/The_Man_Who_Came_to_Dinner) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

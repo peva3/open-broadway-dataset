@@ -1,25 +1,402 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6301"
 title: "Nowhere to Go But Up"
 slug: "nowhere-to-go-but-up-1962"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1962-11-10"
-closing_date: "1962-11-17"
-preview_date: null
-performances: 9
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Winter Garden Theatre"
-  city: "New York"
-  id: "7070"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1962-11-10"
+  closing: "1962-11-17"
+counts:
+  previews: null
+  performances: 9
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Winter Garden Theatre (Broadway)"
+      city: "New York"
+      start: "1962-11-10"
+      end: "1962-11-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Reporter"
+      performer: "Art Wallace"
+      person_id: "6799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Vie Girl"
+      performer: "Barbara Marcon"
+      person_id: "8308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bert Convy"
+      person_id: "9834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bill Starr"
+      person_id: "11289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"The Gang\""
+      performer: "Blair Hammond"
+      person_id: "11697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anthony Baiello"
+      performer: "Bruce Gordon"
+      person_id: "13173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "Dan Rehg"
+      person_id: "20731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dean Taliaferro"
+      person_id: "22598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Vie Girl"
+      performer: "Diane Coupé"
+      person_id: "23355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moe Smith"
+      performer: "Don Doherty"
+      person_id: "23946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy D'Honau"
+      person_id: "24976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilma Risque"
+      performer: "Dorothy Loudon"
+      person_id: "25242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Vie Girl"
+      performer: "Eleonore Treiber"
+      person_id: "29276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lupo"
+      performer: "Frank Campanella"
+      person_id: "35276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Frank Pietri"
+      person_id: "35858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"The Gang\""
+      performer: "Gerald Teijelo"
+      person_id: "39949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "H F Green"
+      person_id: "42582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"The Gang\""
+      performer: "James Weiss"
+      person_id: "52284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Vie Girl"
+      performer: "Jami Landi"
+      person_id: "52332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hop Family Member"
+      performer: "Jodi Kim Long"
+      person_id: "56187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stage Manager"
+      performer: "Joel Craig"
+      person_id: "56570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Larry Merritt"
+      person_id: "64753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Vie Girl"
+      performer: "Lillian D'Honau"
+      person_id: "67328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Martin Balsam"
+      person_id: "75212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"The Gang\""
+      performer: "Marty Allen"
+      person_id: "75407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jean Morgan"
+      performer: "Mary Ann Mobley"
+      person_id: "75545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Vie Girl"
+      performer: "Maureen Hopkins"
+      person_id: "77068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"The Gang\""
+      performer: "Michael Maurer"
+      person_id: "78948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nicole Barth"
+      person_id: "84768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hop Wong"
+      performer: "Phil Leeds"
+      person_id: "89594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rico Froehlich"
+      person_id: "93389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"The Gang\""
+      performer: "Robert Avian"
+      person_id: "93709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady with Laundry"
+      performer: "Sally Ann Carlson"
+      person_id: "97880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally"
+      performer: "Sally Lee"
+      person_id: "97950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Vie Girl"
+      performer: "Sandra Roveta"
+      person_id: "98509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"The Gang\""
+      performer: "Todd Jackson"
+      person_id: "105233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Izzy Einstein"
+      performer: "Tom Bosley"
+      person_id: "105302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Val Avery"
+      person_id: "106522"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "James Lipton"
+      person_id: "51816"
+    - department: "music"
+      role: "music arranger"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
+      role: "composer"
+      name: "Sol Berkowitz"
+      person_id: "100455"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "direction"
+      role: "choreographer"
+      name: "Ronald Field"
+      person_id: "95752"
+    - department: "direction"
+      role: "director"
+      name: "Sidney Lumet"
+      person_id: "100125"
+    - department: "design"
+      role: "scenic designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "costume designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "producer"
+      name: "Stephen H Scheuer"
+      person_id: "101285"
+  crew:
+    - role: "stage manager"
+      name: "Don Doherty"
+      person_id: "23946"
+    - role: "production stage manager"
+      name: "Kermit Kegley"
+      person_id: "63554"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Nowhere to Go But Up
@@ -34,8 +411,14 @@ sources:
 | Previewed from | — |
 | Closed | 1962-11-17 |
 | Performances | 9 |
-| Theatre | Winter Garden Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Winter Garden Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,18 +430,44 @@ sources:
 | Hop Wong | Phil Leeds |
 | Izzy Einstein | Tom Bosley |
 | Jean Morgan | Mary Ann Mobley |
-| La Vie Girl | Barbara Marcon, Diane Coupé, Eleonore Treiber, Jami Landi, Lillian D'Honau, Maureen Hopkins, Sandra Roveta |
+| La Vie Girl | Diane Coupé |
+| La Vie Girl | Eleonore Treiber |
+| La Vie Girl | Jami Landi |
+| La Vie Girl | Lillian D'Honau |
+| La Vie Girl | Maureen Hopkins |
+| La Vie Girl | Barbara Marcon |
+| La Vie Girl | Sandra Roveta |
 | Lady with Laundry | Sally Ann Carlson |
 | Lupo | Frank Campanella |
-| Member of "The Gang" | Blair Hammond, Gerald Teijelo, James Weiss, Marty Allen, Michael Maurer, Robert Avian, Todd Jackson |
+| Member of "The Gang" | Todd Jackson |
+| Member of "The Gang" | Blair Hammond |
+| Member of "The Gang" | Gerald Teijelo |
+| Member of "The Gang" | James Weiss |
+| Member of "The Gang" | Marty Allen |
+| Member of "The Gang" | Michael Maurer |
+| Member of "The Gang" | Robert Avian |
 | Moe Smith | Don Doherty |
-| Performer | Bert Convy, Bill Starr, Dean Taliaferro, Dorothy D'Honau, Frank Pietri, Larry Merritt, Martin Balsam, Nicole Barth, Rico Froehlich, Val Avery |
-| Reporter | Art Wallace, H F Green |
+| Performer | Val Avery |
+| Performer | Bill Starr |
+| Performer | Dean Taliaferro |
+| Performer | Dorothy D'Honau |
+| Performer | Frank Pietri |
+| Performer | Larry Merritt |
+| Performer | Martin Balsam |
+| Performer | Nicole Barth |
+| Performer | Rico Froehlich |
+| Performer | Bert Convy |
+| Reporter | H F Green |
+| Reporter | Art Wallace |
 | Sally | Sally Lee |
 | Stage Manager | Joel Craig |
 | Wilma Risque | Dorothy Loudon |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -98,17 +507,42 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Kermit Kegley |
 | stage manager | Don Doherty |
 
-## Data gaps
+## Orchestra
 
-- No preview date recorded.
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

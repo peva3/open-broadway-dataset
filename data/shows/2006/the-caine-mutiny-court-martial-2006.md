@@ -1,30 +1,327 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11426"
 title: "The Caine Mutiny Court-Martial"
 slug: "the-caine-mutiny-court-martial-2006"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2006-05-07"
-closing_date: "2006-05-21"
-preview_date: null
-performances: 17
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Gerald Schoenfeld Theatre"
-  city: "New York"
-  id: "5933"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2006-05-07"
+  closing: "2006-05-21"
+counts:
+  previews: null
+  performances: 17
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Gerald Schoenfeld Theatre"
+      city: "New York"
+      start: "2006-05-07"
+      end: "2006-05-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lt. (Jr. Grade) Willis Seward Keith"
+      performer: "Ben Fox"
+      person_id: "9180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Forrest Lundeen"
+      performer: "Brian Reddy"
+      person_id: "12936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Court"
+      performer: "Brian Russell"
+      person_id: "12942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Barney Greenwald"
+      performer: "David Schwimmer"
+      person_id: "22257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Denis Butkus"
+      person_id: "22934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Court"
+      performer: "Doug Stender"
+      person_id: "25612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Thomas Keefer"
+      performer: "Geoffrey Nauffts"
+      person_id: "38213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest"
+      performer: "Greg McFadden"
+      person_id: "41893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Stephen Maryk"
+      performer: "Joe Sikora"
+      person_id: "56508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Court"
+      performer: "Michael Quinlan"
+      person_id: "79083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Randolph Southard"
+      performer: "Murphy Guyer"
+      person_id: "83012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Randolph Southard"
+      performer: "Murphy Guyver"
+      person_id: "83013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Signalman Third Class Junius Urban"
+      performer: "Paul David Story"
+      person_id: "87540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Court"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orderly"
+      performer: "Robert L Devaney"
+      person_id: "94364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Blakely"
+      performer: "Terry Beaver"
+      person_id: "103517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Com. John Challee"
+      performer: "Timothy Daly"
+      person_id: "105045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stenographer"
+      performer: "Tom Gottlieb"
+      person_id: "105412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Bird"
+      performer: "Tom Nelis"
+      person_id: "105533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Com. Philip Francis Queeg"
+      performer: "Željko Ivanek"
+      person_id: "112675"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant director"
+      name: "Jamibeth Margolis"
+      person_id: "52333"
+    - department: "direction"
+      role: "director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "design"
+      role: "sound designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Julie Pittman"
+      person_id: "61231"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Thomas M Beall"
+      person_id: "104618"
+    - department: "design"
+      role: "costume designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+  producers:
+    - role: "assistant producer"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "producer"
+      name: "Barry Weisbord"
+      person_id: "8607"
+    - role: "producer (in association with)"
+      name: "Roy Furman"
+      person_id: "96532"
+  crew:
+    - role: "assistant stage manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
+    - role: "production stage manager"
+      name: "Steve Beckler"
+      person_id: "101480"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2006-04-16"
+  last_week: "2006-05-21"
+  weeks: 6
+  total_gross: 945803
+  total_attendance: 19409
+  total_performances: 17
+  average_ticket: 48.73
+  average_capacity_pct: 41.8
+  best_week: "2006-05-21"
+  best_week_gross: 186247
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2006-04-16"
+      gross: 114085
+      attendance: 2247
+      capacity_pct: 52.06
+      performances: 0
+    - week: "2006-04-23"
+      gross: 173028
+      attendance: 3723
+      capacity_pct: 43.13
+      performances: 0
+    - week: "2006-04-30"
+      gross: 149483
+      attendance: 3311
+      capacity_pct: 38.36
+      performances: 0
+    - week: "2006-05-07"
+      gross: 159025
+      attendance: 3749
+      capacity_pct: 43.43
+      performances: 1
+    - week: "2006-05-14"
+      gross: 163935
+      attendance: 2962
+      capacity_pct: 34.31
+      performances: 8
+    - week: "2006-05-21"
+      gross: 186247
+      attendance: 3417
+      capacity_pct: 39.59
+      performances: 8
+wikipedia:
+  title: "The Caine Mutiny Court-Martial (play)"
+  url: "https://en.wikipedia.org/wiki/The_Caine_Mutiny_Court-Martial_%28play%29"
+  pageid: 7810140
+  match_score: 8
+  summary: "The Caine Mutiny Court-Martial is a play dramatized for the stage by Herman Wouk, from his own 1951 novel, The Caine Mutiny. It was first staged in 1953, with Henry Fonda, John Hodiak, and Lloyd Nolan, directed by Charles Laughton and produced by Paul Gregory.\nWouk's novel covered a long stretch of time aboard United States Navy destroyer minesweeper USS Caine in the Pacific. It begins with Willis Keith's assignment to Caine, chronicles the mismanagement of the ship under Philip Francis Queeg, explains how Steve Maryk relieved Lt. Commander Philip Francis Queeg of command, gives an account of Maryk's court-martial, and describes the aftermath of the mutiny for all involved.\nThe play covers only the court-martial itself. Like jurors at a trial, the audience knows only what various witnesses tell of the events aboard Caine."
+  plot: "The action takes place in The General Court-Martial Room of the Twelfth Naval District, San Francisco and in the banquet room of the Fairmont Hotel, San Francisco in February, 1945."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Caine Mutiny Court-Martial
 
 *Revival play · opened 07 May 2006 at the Gerald Schoenfeld Theatre, New York*
+
+## Summary
+
+The Caine Mutiny Court-Martial is a play dramatized for the stage by Herman Wouk, from his own 1951 novel, The Caine Mutiny. It was first staged in 1953, with Henry Fonda, John Hodiak, and Lloyd Nolan, directed by Charles Laughton and produced by Paul Gregory.
+Wouk's novel covered a long stretch of time aboard United States Navy destroyer minesweeper USS Caine in the Pacific. It begins with Willis Keith's assignment to Caine, chronicles the mismanagement of the ship under Philip Francis Queeg, explains how Steve Maryk relieved Lt. Commander Philip Francis Queeg of command, gives an account of Maryk's court-martial, and describes the aftermath of the mutiny for all involved.
+The play covers only the court-martial itself. Like jurors at a trial, the audience knows only what various witnesses tell of the events aboard Caine.
 
 ## Run
 
@@ -34,15 +331,22 @@ sources:
 | Previewed from | — |
 | Closed | 2006-05-21 |
 | Performances | 17 |
-| Theatre | Gerald Schoenfeld Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Gerald Schoenfeld Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Captain Blakely | Terry Beaver |
-| Captain Randolph Southard | Murphy Guyer, Murphy Guyver |
+| Captain Randolph Southard | Murphy Guyer |
+| Captain Randolph Southard | Murphy Guyver |
 | Dr. Bird | Tom Nelis |
 | Dr. Forrest Lundeen | Brian Reddy |
 | Lt. (Jr. Grade) Willis Seward Keith | Ben Fox |
@@ -51,13 +355,25 @@ sources:
 | Lt. Com. Philip Francis Queeg | Željko Ivanek |
 | Lt. Stephen Maryk | Joe Sikora |
 | Lt. Thomas Keefer | Geoffrey Nauffts |
-| Member of the Court | Brian Russell, Doug Stender, Michael Quinlan, Peter Bradbury |
+| Member of the Court | Brian Russell |
+| Member of the Court | Doug Stender |
+| Member of the Court | Michael Quinlan |
+| Member of the Court | Peter Bradbury |
 | Orderly | Robert L Devaney |
-| Party Guest | Denis Butkus, Greg McFadden |
+| Party Guest | Denis Butkus |
+| Party Guest | Greg McFadden |
 | Signalman Third Class Junius Urban | Paul David Story |
 | Stenographer | Tom Gottlieb |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -99,6 +415,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Lisa Dawn Cave |
 | production stage manager | Steve Beckler |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -108,17 +428,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Neil Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 6 |
+| First report | 2006-04-16 |
+| Last report | 2006-05-21 |
+| Total gross | $945,803 |
+| Paid attendance | 19,409 |
+| Reported performances | 17 |
+| Average ticket | $48.73 |
+| Average capacity | 41.8% |
+| Best week | 2006-05-21 · $186,247 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The action takes place in The General Court-Martial Room of the Twelfth Naval District, San Francisco and in the banquet room of the Fairmont Hotel, San Francisco in February, 1945.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Caine Mutiny Court-Martial (play)](https://en.wikipedia.org/wiki/The_Caine_Mutiny_Court-Martial_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

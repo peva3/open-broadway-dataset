@@ -1,30 +1,252 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323543"
 title: "Cat on a Hot Tin Roof"
 slug: "cat-on-a-hot-tin-roof-1974"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1974-09-24"
-closing_date: "1975-02-08"
-preview_date: null
-performances: 160
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "ANTA Washington Square Theatre"
-  city: "New York"
-  id: "5387"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1974-09-24"
+  closing: "1975-02-08"
+counts:
+  previews: null
+  performances: 160
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "ANTA Washington Square Theatre"
+      city: "New York"
+      start: "1974-09-24"
+      end: "1975-02-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sookey"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Amy Borress"
+      person_id: "4341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Mama"
+      performer: "Carol Gustafson"
+      person_id: "14730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie"
+      performer: "Caroline McWilliams"
+      person_id: "14934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gooper"
+      performer: "Charles Siebert"
+      person_id: "16978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie"
+      performer: "Elizabeth Ashley"
+      person_id: "29488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Daddy"
+      performer: "Fred Gwynne"
+      person_id: "36426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Jeb Brown"
+      person_id: "54116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mae"
+      performer: "Joan Pape"
+      person_id: "56001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Mama"
+      performer: "Kate Reid"
+      person_id: "62113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dixie"
+      performer: "Kathy Rich"
+      person_id: "62732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brick"
+      performer: "Keir Dullea"
+      person_id: "62951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brick"
+      performer: "Michael Zaslow"
+      person_id: "79310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Baugh"
+      performer: "Robert Horen"
+      person_id: "94261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Sukey Brown"
+      person_id: "101967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Baugh"
+      performer: "William Larsen"
+      person_id: "111041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Tooker"
+      performer: "Wyman Pendleton"
+      person_id: "112153"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Michael Kahn"
+      person_id: "78828"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "lighting designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "Edward P Dimond"
+      person_id: "28188"
+    - role: "stage manager"
+      name: "Robert Horen"
+      person_id: "94261"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Cat on a Hot Tin Roof"
+  url: "https://en.wikipedia.org/wiki/Cat_on_a_Hot_Tin_Roof"
+  pageid: 92617
+  match_score: 6
+  summary: "Cat on a Hot Tin Roof is a 1955 American three-act play by Tennessee Williams. The play, an adaptation of his 1952 short story \"Three Players of a Summer Game\", was written between 1953 and 1955. One of Williams's more famous works and his personal favorite, it won the Pulitzer Prize for Drama in 1955. Set in the \"plantation home in the Mississippi Delta\" of Big Daddy Pollitt, a wealthy cotton tycoon, the play examines the relationships among members of Big Daddy's family, primarily between his son Brick and Maggie \"the Cat\", Brick's wife.\nCat on a Hot Tin Roof features motifs such as social mores, greed, superficiality, mendacity, decay, sexual desire, repression, and death. The dialogue throughout is often written using eye dialect (nonstandard spelling) intended to represent accents of the Southern United States. The original production starred Barbara Bel Geddes, Burl Ives, and Ben Gazzara. The play was adapted as a film of the same name in 1958, starring Elizabeth Taylor and Paul Newman as Maggie and Brick, with Ives and Madeleine Sherwood recreating their stage roles. \nWilliams made substantial excisions and alterations to the play for a revival in 1974. This has been the …"
+  plot: "A family in the American South is in crisis, especially the husband and wife, Brick and Margaret (usually called Maggie or \"Maggie the Cat\"), and the crisis unspools with Brick's family over the course of one evening's gathering at the family plantation in Mississippi. The party celebrates the birthday of patriarch Big Daddy Pollitt, \"the Delta's biggest cotton-planter\", and his return from the Ochsner Clinic with what he has been told is a clean bill of health. All family members (except Big Daddy and his wife, Big Mama) are aware of Big Daddy's true diagnosis: he is dying of cancer. His family has lied to Big Daddy and Big Mama to spare them pain on the patriarch's birthday, but throughout the course of the play, it becomes clear that the Pollitt family has long constructed a web of deceit for itself.\nMaggie, determined and beautiful, has escaped a childhood of poverty to marry into the wealthy Pollitts, but finds herself unfulfilled. The family is aware that Brick has not slept with Maggie for a long time, which has strained their marriage. Brick, an aging football hero, infuriates her by ignoring his brother Gooper's attempts to gain control of the family fortune. Brick's indifference and his drinking have escalated with the suicide of his football buddy Skipper. Maggie fears that Brick's malaise will ensure that Gooper and his wife, Mae, inherit Big Daddy's estate.\n\nOver the evening, each member of the family faces the issues they have bottled up inside. Big Daddy attempts a reconciliation with the alcoholic Brick. Both Big Daddy and Maggie separately confront Brick about the true nature of his close friendship with Skipper, which appears to be the source of Brick's sorrow and the cause of his alcoholism. Brick explains to Big Daddy that the friendship troubled Maggie, who jealously believed it had a romantic undercurrent, and says Skipper took Maggie to bed to prove her wrong but could not complete the act, raising inner doubts that made him \"snap\". Brick also reveals that, shortly before his suicide, Skipper confessed his attraction to Brick, but Brick rejected him.\nDisgusted by the family's mendacity, Brick tells Big Daddy that the report from the clinic about his condition was falsified for his sake. Big Daddy storms out of the room, leading the rest to drift inside. Maggie, Brick, Mae, Gooper, and Doc Baugh (the family's physician) decide to tell Big Mama the truth about her husband's illness, and she is devastated by the news. Gooper and Mae start to discuss the division of the Pollitt estate. Big Mama defends her husband from their proposals.\nBig Daddy reappears and makes known his plans to die peacefully. Attempting to secure Brick's inheritance, Maggie tells him she is pregnant. Gooper and Mae know this is a lie, but Big Mama and Big Daddy believe that Maggie \"has life\". When they are alone again, Maggie locks away the liquor and promises Brick that she will \"make the lie true\"."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Cat on a Hot Tin Roof
 
 *Revival play · opened 24 September 1974 at the ANTA Washington Square Theatre, New York*
+
+## Summary
+
+Cat on a Hot Tin Roof is a 1955 American three-act play by Tennessee Williams. The play, an adaptation of his 1952 short story "Three Players of a Summer Game", was written between 1953 and 1955. One of Williams's more famous works and his personal favorite, it won the Pulitzer Prize for Drama in 1955. Set in the "plantation home in the Mississippi Delta" of Big Daddy Pollitt, a wealthy cotton tycoon, the play examines the relationships among members of Big Daddy's family, primarily between his son Brick and Maggie "the Cat", Brick's wife.
+Cat on a Hot Tin Roof features motifs such as social mores, greed, superficiality, mendacity, decay, sexual desire, repression, and death. The dialogue throughout is often written using eye dialect (nonstandard spelling) intended to represent accents of the Southern United States. The original production starred Barbara Bel Geddes, Burl Ives, and Ben Gazzara. The play was adapted as a film of the same name in 1958, starring Elizabeth Taylor and Paul Newman as Maggie and Brick, with Ives and Madeleine Sherwood recreating their stage roles. 
+Williams made substantial excisions and alterations to the play for a revival in 1974. This has been the …
 
 ## Run
 
@@ -34,26 +256,46 @@ sources:
 | Previewed from | — |
 | Closed | 1975-02-08 |
 | Performances | 160 |
-| Theatre | ANTA Washington Square Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | ANTA Washington Square Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Big Daddy | Fred Gwynne |
-| Big Mama | Carol Gustafson, Kate Reid |
-| Brick | Keir Dullea, Michael Zaslow |
-| Child | Amy Borress, Jeb Brown, Sukey Brown |
+| Big Mama | Carol Gustafson |
+| Big Mama | Kate Reid |
+| Brick | Keir Dullea |
+| Brick | Michael Zaslow |
+| Child | Sukey Brown |
+| Child | Amy Borress |
+| Child | Jeb Brown |
 | Dixie | Kathy Rich |
-| Dr. Baugh | Robert Horen, William Larsen |
+| Dr. Baugh | William Larsen |
+| Dr. Baugh | Robert Horen |
 | Gooper | Charles Siebert |
 | Mae | Joan Pape |
-| Maggie | Caroline McWilliams, Elizabeth Ashley |
+| Maggie | Caroline McWilliams |
+| Maggie | Elizabeth Ashley |
 | Rev. Tooker | Wyman Pendleton |
 | Sookey | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,6 +329,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Edward P Dimond |
 | stage manager | Robert Horen |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +341,39 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A family in the American South is in crisis, especially the husband and wife, Brick and Margaret (usually called Maggie or "Maggie the Cat"), and the crisis unspools with Brick's family over the course of one evening's gathering at the family plantation in Mississippi. The party celebrates the birthday of patriarch Big Daddy Pollitt, "the Delta's biggest cotton-planter", and his return from the Ochsner Clinic with what he has been told is a clean bill of health. All family members (except Big Daddy and his wife, Big Mama) are aware of Big Daddy's true diagnosis: he is dying of cancer. His family has lied to Big Daddy and Big Mama to spare them pain on the patriarch's birthday, but throughout the course of the play, it becomes clear that the Pollitt family has long constructed a web of deceit for itself.
+Maggie, determined and beautiful, has escaped a childhood of poverty to marry into the wealthy Pollitts, but finds herself unfulfilled. The family is aware that Brick has not slept with Maggie for a long time, which has strained their marriage. Brick, an aging football hero, infuriates her by ignoring his brother Gooper's attempts to gain control of the family fortune. Brick's indifference and his drinking have escalated with the suicide of his football buddy Skipper. Maggie fears that Brick's malaise will ensure that Gooper and his wife, Mae, inherit Big Daddy's estate.
+
+Over the evening, each member of the family faces the issues they have bottled up inside. Big Daddy attempts a reconciliation with the alcoholic Brick. Both Big Daddy and Maggie separately confront Brick about the true nature of his close friendship with Skipper, which appears to be the source of Brick's sorrow and the cause of his alcoholism. Brick explains to Big Daddy that the friendship troubled Maggie, who jealously believed it had a romantic undercurrent, and says Skipper took Maggie to bed to prove her wrong but could not complete the act, raising inner doubts that made him "snap". Brick also reveals that, shortly before his suicide, Skipper confessed his attraction to Brick, but Brick rejected him.
+Disgusted by the family's mendacity, Brick tells Big Daddy that the report from the clinic about his condition was falsified for his sake. Big Daddy storms out of the room, leading the rest to drift inside. Maggie, Brick, Mae, Gooper, and Doc Baugh (the family's physician) decide to tell Big Mama the truth about her husband's illness, and she is devastated by the news. Gooper and Mae start to discuss the division of the Pollitt estate. Big Mama defends her husband from their proposals.
+Big Daddy reappears and makes known his plans to die peacefully. Attempting to secure Brick's inheritance, Maggie tells him she is pregnant. Gooper and Mae know this is a lie, but Big Mama and Big Daddy believe that Maggie "has life". When they are alone again, Maggie locks away the liquor and promises Brick that she will "make the lie true".
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Cat on a Hot Tin Roof](https://en.wikipedia.org/wiki/Cat_on_a_Hot_Tin_Roof) (CC BY-SA).

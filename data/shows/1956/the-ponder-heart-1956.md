@@ -1,30 +1,382 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322922"
 title: "The Ponder Heart"
 slug: "the-ponder-heart-1956"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1956-02-16"
-closing_date: "1956-06-23"
-preview_date: null
-performances: 149
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1956-02-16"
+  closing: "1956-06-23"
+counts:
+  previews: null
+  performances: 149
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1956-02-16"
+      end: "1956-06-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Foreman"
+      performer: "Alan Manson"
+      person_id: "1875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eloise"
+      performer: "Barbara Jean Gilliam"
+      person_id: "8264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Peacock"
+      performer: "Charlotte Klein"
+      person_id: "17326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jurors and Spectators"
+      performer: "Daniel Bergin"
+      person_id: "20866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Springer"
+      performer: "David Leland"
+      person_id: "21979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle Daniel Ponder"
+      performer: "David Wayne"
+      person_id: "22407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "De Yancey Clanahan"
+      performer: "Don Hanmer"
+      person_id: "23986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Eubanks"
+      performer: "Donald Foster"
+      person_id: "24242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Truex Bodkin"
+      performer: "Dwight Marfield"
+      person_id: "25982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Purdel Peacock"
+      performer: "Edwin Buckley"
+      person_id: "28445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Peacock"
+      performer: "Harold Grau"
+      person_id: "43292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Treva Peacock"
+      performer: "Helen Quarrier"
+      person_id: "45530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al"
+      performer: "J Talbot Holland"
+      person_id: "49786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk"
+      performer: "James Karr"
+      person_id: "51734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnnie Ree Peacock"
+      performer: "Jeanne Shelley"
+      person_id: "54032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jurors and Spectators"
+      performer: "Jim Holden"
+      person_id: "55489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jurors and Spectators"
+      performer: "Joe Bishop"
+      person_id: "56238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big John"
+      performer: "John Marriott"
+      person_id: "58068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Waite"
+      performer: "John McGovern"
+      person_id: "58118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rodney"
+      performer: "Johnny Klein"
+      person_id: "58943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Narciss"
+      performer: "Juanita Hall"
+      person_id: "60620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willie"
+      performer: "Marshall"
+      person_id: "61537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jurors and Spectators"
+      performer: "Lieselotte Singer"
+      person_id: "67173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Bodkin"
+      performer: "Mary Farrell"
+      person_id: "75758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Noel Williams"
+      person_id: "85115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bruce Peacock"
+      performer: "Richard Klein"
+      person_id: "92880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jurors and Spectators"
+      performer: "Richard Rothrock"
+      person_id: "93098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teacake Magee"
+      performer: "Ruth White"
+      person_id: "97483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bonnie Dee Ponder"
+      performer: "Sarah Marshall"
+      person_id: "98768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacob"
+      performer: "Theodore Browne"
+      person_id: "104120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jurors and Spectators"
+      performer: "Tom Geraghty"
+      person_id: "105400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailiff"
+      performer: "Tony Kraber"
+      person_id: "105912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edna Earle Ponder"
+      performer: "Una Merkel"
+      person_id: "106417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah"
+      performer: "Vinie Burrows"
+      person_id: "107505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorris R. Gladney"
+      performer: "Will Geer"
+      person_id: "109957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clyde"
+      performer: "William Dwyer"
+      person_id: "110533"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Robert Douglas"
+      person_id: "93994"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "costume designer"
+      name: "Frank Spencer"
+      person_id: "35974"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "assistant stage manager"
+      name: "James Karr"
+      person_id: "51734"
+    - role: "master carpenter"
+      name: "Larry Bland"
+      person_id: "64648"
+    - role: "production stage manager"
+      name: "Philip Mathias"
+      person_id: "89789"
+    - role: "stage manager"
+      name: "Tony Kraber"
+      person_id: "105912"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Ponder Heart"
+  url: "https://en.wikipedia.org/wiki/The_Ponder_Heart"
+  pageid: 34398889
+  match_score: 9
+  summary: "The Ponder Heart is a novella written by Eudora Welty and illustrated by Joe Krush, originally published in The New Yorker in 1953, and republished by Harcourt Brace in 1954. The plot of The Ponder Heart follows Daniel Ponder, a wealthy heir, and is told through the narration of Edna Earle Ponder, Daniel's niece. In 1956, the story was made into a Broadway play by Joseph Fields and Jerome Chodorov. Una Merkel won the Tony Award for Best Featured Actress in a Play for her portrayal of Edna Earle Ponder in the Broadway play."
+  plot: "The novella is set in fictional rural Clay County, Mississippi, home to the Ponders, the richest family in the county. Daniel Ponder, a \"mildly retarded man\" according to literary scholars, is the heir to his father Sam Ponder's wealth. \nThe story is narrated through the perspective of Edna Earle. As Daniel generously gives away his possessions, including a gas station and heirloom watches, his father and his niece, Edna Earle Ponder, try to save their family fortune by having Daniel institutionalized to a psychiatric hospital. When Sam instead of Daniel is institutionalized by accident, the two try to have Daniel marry Teacake Magee, an eligible widow. The marriage only lasts two months.\nWhen Daniel proposes to wed 17-year-old Bonnie Dee Peacock, of a very poor and unrespected family who comes to the town of Clay to seek work, elderly Sam Ponder dies of a heart attack. After five years of marriage, Bonnie runs away. Edna Earle suspects the young woman felt awkward, and perhaps trapped, within the rural mansion and with its Black servants. The young wife seems to be the only possession Daniel wants to keep.\nBonnie Dee returns to Daniel's house. She soon puts out her husband but eventually summons him after dinner (lunch) one day. A storm is brewing as Edna Earle drives her uncle to the house, where they find Bonnie Dee dead under mysterious circumstances. \nAfter the funeral, the Peacock family, under the advice of district attorney Dorris Gladney, indict Daniel on murder charges. A parade of witnesses - white and black - are called to testify. Contrary to his own legal counsel DeYancey Clanahan, Uncle Daniel convinces the judge and jury of his innocence. Without Bonnie Dee, the man returns to eagerly giving away his riches -- in cash and coin -- to all present at the trial, including the Peacocks. \nPeople of all ages in the courtroom don't leave empty-handed. The money now separates the townspeople, who used to gather at the Beulah Hotel which Edna Earle operates."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Ponder Heart
 
 *Original play · opened 16 February 1956 at the Music Box Theatre, New York*
+
+## Summary
+
+The Ponder Heart is a novella written by Eudora Welty and illustrated by Joe Krush, originally published in The New Yorker in 1953, and republished by Harcourt Brace in 1954. The plot of The Ponder Heart follows Daniel Ponder, a wealthy heir, and is told through the narration of Edna Earle Ponder, Daniel's niece. In 1956, the story was made into a Broadway play by Joseph Fields and Jerome Chodorov. Una Merkel won the Tony Award for Best Featured Actress in a Play for her portrayal of Edna Earle Ponder in the Broadway play.
 
 ## Run
 
@@ -34,8 +386,14 @@ sources:
 | Previewed from | — |
 | Closed | 1956-06-23 |
 | Performances | 149 |
-| Theatre | Music Box Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +415,12 @@ sources:
 | Jacob | Theodore Browne |
 | Johnnie Ree Peacock | Jeanne Shelley |
 | Judge Waite | John McGovern |
-| Jurors and Spectators | Daniel Bergin, Jim Holden, Joe Bishop, Lieselotte Singer, Richard Rothrock, Tom Geraghty |
+| Jurors and Spectators | Tom Geraghty |
+| Jurors and Spectators | Daniel Bergin |
+| Jurors and Spectators | Jim Holden |
+| Jurors and Spectators | Joe Bishop |
+| Jurors and Spectators | Lieselotte Singer |
+| Jurors and Spectators | Richard Rothrock |
 | Mr. Peacock | Harold Grau |
 | Mr. Springer | David Leland |
 | Mrs. Bodkin | Mary Farrell |
@@ -73,7 +436,15 @@ sources:
 | Uncle Daniel Ponder | David Wayne |
 | Willie | Marshall |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -107,6 +478,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Philip Mathias |
 | stage manager | Tony Kraber |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -117,17 +492,39 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Joseph A Fields |
 | production assistant | Malcolm Wells |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The novella is set in fictional rural Clay County, Mississippi, home to the Ponders, the richest family in the county. Daniel Ponder, a "mildly retarded man" according to literary scholars, is the heir to his father Sam Ponder's wealth. 
+The story is narrated through the perspective of Edna Earle. As Daniel generously gives away his possessions, including a gas station and heirloom watches, his father and his niece, Edna Earle Ponder, try to save their family fortune by having Daniel institutionalized to a psychiatric hospital. When Sam instead of Daniel is institutionalized by accident, the two try to have Daniel marry Teacake Magee, an eligible widow. The marriage only lasts two months.
+When Daniel proposes to wed 17-year-old Bonnie Dee Peacock, of a very poor and unrespected family who comes to the town of Clay to seek work, elderly Sam Ponder dies of a heart attack. After five years of marriage, Bonnie runs away. Edna Earle suspects the young woman felt awkward, and perhaps trapped, within the rural mansion and with its Black servants. The young wife seems to be the only possession Daniel wants to keep.
+Bonnie Dee returns to Daniel's house. She soon puts out her husband but eventually summons him after dinner (lunch) one day. A storm is brewing as Edna Earle drives her uncle to the house, where they find Bonnie Dee dead under mysterious circumstances. 
+After the funeral, the Peacock family, under the advice of district attorney Dorris Gladney, indict Daniel on murder charges. A parade of witnesses - white and black - are called to testify. Contrary to his own legal counsel DeYancey Clanahan, Uncle Daniel convinces the judge and jury of his innocence. Without Bonnie Dee, the man returns to eagerly giving away his riches -- in cash and coin -- to all present at the trial, including the Peacocks. 
+People of all ages in the courtroom don't leave empty-handed. The money now separates the townspeople, who used to gather at the Beulah Hotel which Edna Earle operates.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Ponder Heart](https://en.wikipedia.org/wiki/The_Ponder_Heart) (CC BY-SA).

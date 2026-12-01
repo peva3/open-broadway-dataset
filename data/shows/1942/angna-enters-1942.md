@@ -1,32 +1,109 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-313104"
 title: "Angna Enters"
 slug: "angna-enters-1942"
+aliases: []
 show_type: "special"
 production_type: "original"
-opening_date: "1942-12-27"
-closing_date: null
-preview_date: null
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Alvin Theatre"
-  city: "New York"
-  id: "6905"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1942-12-27"
+  closing: null
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1942-12-27"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast: []
+  understudies: []
+  swings: []
+  standbys: []
+  creative: []
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Angna Enters"
+  url: "https://en.wikipedia.org/wiki/Angna_Enters"
+  pageid: 18085198
+  match_score: 4
+  summary: "Anita \"Angna\" Enters (April 18, 1897 – February 25, 1989) was an American dancer, mime, painter, writer, novelist and playwright. She studied at the Art Students League of New York and was a 1934 Guggenheim fellow. She wrote a novel and three autobiographies as well as films Lost Angel (1943) and Tenth Avenue Angel (1948)."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-cast"
   - "no-credits"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No cast credits recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Angna Enters
 
 *Original special · opened 27 December 1942 at the Alvin Theatre, New York*
+
+## Summary
+
+Anita "Angna" Enters (April 18, 1897 – February 25, 1989) was an American dancer, mime, painter, writer, novelist and playwright. She studied at the Art Students League of New York and was a 1934 Guggenheim fellow. She wrote a novel and three autobiographies as well as films Lost Angel (1943) and Tenth Avenue Angel (1948).
 
 ## Run
 
@@ -36,25 +113,83 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | unknown |
-| Theatre | Alvin Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | open-ended |
 
-## Data gaps
+## Pre-Broadway
 
-- No preview date recorded.
+No pre-Broadway engagement recorded.
+
+## Cast
+
+No cast credits recorded.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
-- No performance count recorded.
+- No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
-- No credits at all in the seed source.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`
+Flags: `no-cast`, `no-credits`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Angna Enters](https://en.wikipedia.org/wiki/Angna_Enters) (CC BY-SA).

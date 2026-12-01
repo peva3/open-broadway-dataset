@@ -1,25 +1,357 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320728"
 title: "Top-Notchers"
 slug: "top-notchers-1942"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1942-05-29"
-closing_date: "1942-06-20"
-preview_date: null
-performances: 48
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "44th Street Theatre"
-  city: "New York"
-  id: "7488"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1942-05-29"
+  closing: "1942-06-20"
+counts:
+  previews: null
+  performances: 48
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "44th Street Theatre"
+      city: "New York"
+      start: "1942-05-29"
+      end: "1942-06-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "A Robins"
+      person_id: "321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Al Trahan"
+      person_id: "1694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Al White Girls"
+      person_id: "1708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al White Beauty"
+      performer: "Alice Anthony"
+      person_id: "3131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Benigno Medina"
+      person_id: "9368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carlos Mintaya"
+      person_id: "14522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carlos Montoya"
+      person_id: "14523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al White Beauty"
+      performer: "Cece Eames"
+      person_id: "15544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al White Beauty"
+      performer: "Edith Stromberg"
+      person_id: "27210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al White Beauty"
+      performer: "Eleanor Broun"
+      person_id: "28989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al White Beauty"
+      performer: "Ellen Taylor"
+      person_id: "30014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al White Beauty"
+      performer: "Emily Fabian"
+      person_id: "30694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Evelyn Brooks"
+      person_id: "32817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Frederico Rey"
+      person_id: "37110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Grace Hartman"
+      person_id: "41549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gracie Fields"
+      person_id: "41742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al White Beauty"
+      performer: "Isabel Rolfe"
+      person_id: "48939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jack Stanton"
+      person_id: "50678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al White Beauty"
+      performer: "June Peiter"
+      person_id: "61486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al White Beauty"
+      performer: "Kay Paige"
+      person_id: "62871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al White Beauty"
+      performer: "Lucy Lewis"
+      person_id: "70032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marguerite Adams"
+      person_id: "72910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al White Beauty"
+      performer: "Marji Beeler"
+      person_id: "74305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al White Beauty"
+      performer: "Michael Neale"
+      person_id: "79009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al White Beauty"
+      performer: "Norma Richter"
+      person_id: "85330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pablo Miquel"
+      person_id: "86531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al White Beauty"
+      performer: "Paddy Barker"
+      person_id: "86542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Paul Hartman"
+      person_id: "87675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Phil Romano's Orchestra"
+      person_id: "89618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pilar Lopez"
+      person_id: "90213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al White Beauty"
+      performer: "Rita Berry"
+      person_id: "93448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al White Beauty"
+      performer: "Ruth Josephs"
+      person_id: "97244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Bricklayers"
+      person_id: "103698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Six Willys"
+      person_id: "103914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Walter O'Keefe"
+      person_id: "109234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Zero Mostel"
+      person_id: "112582"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative: []
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Clifford C Fischer"
+      person_id: "19062"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Top-Notchers
@@ -34,17 +366,74 @@ sources:
 | Previewed from | — |
 | Closed | 1942-06-20 |
 | Performances | 48 |
-| Theatre | 44th Street Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | 44th Street Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Al White Beauty | Alice Anthony, Cece Eames, Edith Stromberg, Eleanor Broun, Ellen Taylor, Emily Fabian, Isabel Rolfe, June Peiter, Kay Paige, Lucy Lewis, Marji Beeler, Michael Neale, Norma Richter, Paddy Barker, Rita Berry, Ruth Josephs |
-| Performer | A Robins, Al Trahan, Al White Girls, Benigno Medina, Carlos Mintaya, Carlos Montoya, Evelyn Brooks, Frederico Rey, Grace Hartman, Gracie Fields, Jack Stanton, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Marguerite Adams, Pablo Miquel, Paul Hartman, Phil Romano's Orchestra, Pilar Lopez, The Bricklayers, The Six Willys, Walter O'Keefe, Zero Mostel |
+| Al White Beauty | Cece Eames |
+| Al White Beauty | Edith Stromberg |
+| Al White Beauty | Eleanor Broun |
+| Al White Beauty | Ellen Taylor |
+| Al White Beauty | Emily Fabian |
+| Al White Beauty | Alice Anthony |
+| Al White Beauty | Isabel Rolfe |
+| Al White Beauty | June Peiter |
+| Al White Beauty | Kay Paige |
+| Al White Beauty | Lucy Lewis |
+| Al White Beauty | Marji Beeler |
+| Al White Beauty | Michael Neale |
+| Al White Beauty | Norma Richter |
+| Al White Beauty | Paddy Barker |
+| Al White Beauty | Rita Berry |
+| Al White Beauty | Ruth Josephs |
+| Performer | The Bricklayers |
+| Performer | The Six Willys |
+| Performer | Walter O'Keefe |
+| Performer | Zero Mostel |
+| Performer | Carlos Mintaya |
+| Performer | Carlos Montoya |
+| Performer | Al Trahan |
+| Performer | Al White Girls |
+| Performer | A Robins |
+| Performer | Evelyn Brooks |
+| Performer | Frederico Rey |
+| Performer | Grace Hartman |
+| Performer | Gracie Fields |
+| Performer | Jack Stanton |
+| Performer | Marguerite Adams |
+| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | Pablo Miquel |
+| Performer | Paul Hartman |
+| Performer | Phil Romano's Orchestra |
+| Performer | Pilar Lopez |
+| Performer | Benigno Medina |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -53,24 +442,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Clifford C Fischer |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Clifford C Fischer |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

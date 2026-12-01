@@ -1,25 +1,412 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311865"
 title: "Waiting in the Wings"
 slug: "waiting-in-the-wings-1999"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1999-12-16"
-closing_date: "2000-05-28"
-preview_date: null
-performances: 186
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Walter Kerr Theatre"
-  city: "New York"
-  id: "5537"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1999-12-16"
+  closing: "2000-05-28"
+counts:
+  previews: null
+  performances: 186
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Walter Kerr Theatre"
+      city: "New York"
+      start: "1999-12-16"
+      end: "2000-05-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Doreen"
+      performer: "Amelia Campbell"
+      person_id: "4249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alan Banfield"
+      performer: "Anthony Cummings"
+      person_id: "6153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Osgood Meeker"
+      performer: "Barnard Hughes"
+      person_id: "8451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Almina Clare"
+      performer: "Bette Henritze"
+      person_id: "10418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. John's Ambulance man"
+      performer: "Collin Johnson"
+      person_id: "19374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zelda Fenwick"
+      performer: "Crista Moore"
+      person_id: "20047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvia Archibald"
+      performer: "Dana Ivey"
+      person_id: "20792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bonita Belgrave"
+      performer: "Elizabeth Wilson"
+      person_id: "29809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ted"
+      performer: "Geddeth Smith"
+      person_id: "37868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarita Myrtle"
+      performer: "Helen Stenborg"
+      person_id: "45616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deirdre O'Malley"
+      performer: "Helena Carroll"
+      person_id: "45722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "May Davenport"
+      performer: "Isa Thomas"
+      person_id: "48848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lotta Bainbridge"
+      performer: "Lauren Bacall"
+      person_id: "65059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maudie Melrose"
+      performer: "Nancy C Evers"
+      person_id: "83435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maudie Melrose"
+      performer: "Patricia Conolly"
+      person_id: "86953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "May Davenport"
+      performer: "Rosemary Harris"
+      person_id: "96280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cora Clarke"
+      performer: "Rosemary Murphy"
+      person_id: "96296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Perry Lascoe"
+      performer: "Simon Jones"
+      person_id: "100285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zelda Fenwick"
+      performer: "Stina Nielsen"
+      person_id: "101774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dora"
+      performer: "Sybil Lines"
+      person_id: "102477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Topsy Baskerville"
+      performer: "Victoria Boothby"
+      person_id: "107275"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Michael Langham"
+      person_id: "78877"
+    - department: "design"
+      role: "costume designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Joe McFate"
+      person_id: "56419"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Mitch Ely"
+      person_id: "81164"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ray Klausen"
+      person_id: "91556"
+  producers:
+    - role: "producer"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "associate producer"
+      name: "Skylight Productions"
+      person_id: "100407"
+  crew:
+    - role: "production manager"
+      name: "Beverley Randolph"
+      person_id: "10917"
+    - role: "stage manager"
+      name: "Robert Levinstein"
+      person_id: "94417"
+    - role: "assistant stage manager"
+      name: "Scott Rollison"
+      person_id: "99049"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1999-12-05"
+  last_week: "2000-05-28"
+  weeks: 26
+  total_gross: 6513905
+  total_attendance: 130699
+  total_performances: 183
+  average_ticket: 49.84
+  average_capacity_pct: 65.0
+  best_week: "1999-12-12"
+  best_week_gross: 425923
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1999-12-05"
+      gross: 242646
+      attendance: 3839
+      capacity_pct: 81.08
+      performances: 0
+    - week: "1999-12-12"
+      gross: 425923
+      attendance: 6827
+      capacity_pct: 90.11
+      performances: 0
+    - week: "1999-12-19"
+      gross: 323559
+      attendance: 5070
+      capacity_pct: 66.92
+      performances: 5
+    - week: "1999-12-26"
+      gross: 243125
+      attendance: 3817
+      capacity_pct: 50.38
+      performances: 8
+    - week: "2000-01-02"
+      gross: 305700
+      attendance: 4800
+      capacity_pct: 63.36
+      performances: 8
+    - week: "2000-01-09"
+      gross: 272115
+      attendance: 4407
+      capacity_pct: 58.17
+      performances: 8
+    - week: "2000-01-16"
+      gross: 330665
+      attendance: 5687
+      capacity_pct: 75.07
+      performances: 8
+    - week: "2000-01-23"
+      gross: 290326
+      attendance: 4798
+      capacity_pct: 63.33
+      performances: 8
+    - week: "2000-01-30"
+      gross: 231819
+      attendance: 3931
+      capacity_pct: 51.89
+      performances: 8
+    - week: "2000-02-06"
+      gross: 222878
+      attendance: 4023
+      capacity_pct: 53.1
+      performances: 8
+    - week: "2000-02-13"
+      gross: 257482
+      attendance: 5382
+      capacity_pct: 71.04
+      performances: 8
+    - week: "2000-02-20"
+      gross: 208053
+      attendance: 3860
+      capacity_pct: 71.68
+      performances: 5
+    - week: "2000-02-27"
+      gross: 222471
+      attendance: 4725
+      capacity_pct: 87.74
+      performances: 5
+    - week: "2000-03-05"
+      gross: 202098
+      attendance: 4648
+      capacity_pct: 53.95
+      performances: 8
+    - week: "2000-03-12"
+      gross: 241365
+      attendance: 5828
+      capacity_pct: 67.64
+      performances: 8
+    - week: "2000-03-19"
+      gross: 271983
+      attendance: 6830
+      capacity_pct: 79.27
+      performances: 8
+    - week: "2000-03-26"
+      gross: 241642
+      attendance: 6098
+      capacity_pct: 70.78
+      performances: 8
+    - week: "2000-04-02"
+      gross: 214336
+      attendance: 5383
+      capacity_pct: 62.48
+      performances: 8
+    - week: "2000-04-09"
+      gross: 227653
+      attendance: 5208
+      capacity_pct: 60.45
+      performances: 8
+    - week: "2000-04-16"
+      gross: 214687
+      attendance: 4638
+      capacity_pct: 53.83
+      performances: 8
+    - week: "2000-04-23"
+      gross: 181310
+      attendance: 4027
+      capacity_pct: 46.74
+      performances: 8
+    - week: "2000-04-30"
+      gross: 249409
+      attendance: 5951
+      capacity_pct: 69.07
+      performances: 8
+    - week: "2000-05-07"
+      gross: 236431
+      attendance: 5740
+      capacity_pct: 66.62
+      performances: 8
+    - week: "2000-05-14"
+      gross: 217062
+      attendance: 4984
+      capacity_pct: 57.85
+      performances: 8
+    - week: "2000-05-21"
+      gross: 241784
+      attendance: 5540
+      capacity_pct: 64.3
+      performances: 8
+    - week: "2000-05-28"
+      gross: 197383
+      attendance: 4658
+      capacity_pct: 54.06
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Waiting in the Wings
@@ -34,8 +421,14 @@ sources:
 | Previewed from | — |
 | Closed | 2000-05-28 |
 | Performances | 186 |
-| Theatre | Walter Kerr Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Walter Kerr Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,8 +442,10 @@ sources:
 | Dora | Sybil Lines |
 | Doreen | Amelia Campbell |
 | Lotta Bainbridge | Lauren Bacall |
-| Maudie Melrose | Nancy C Evers, Patricia Conolly |
-| May Davenport | Isa Thomas, Rosemary Harris |
+| Maudie Melrose | Nancy C Evers |
+| Maudie Melrose | Patricia Conolly |
+| May Davenport | Isa Thomas |
+| May Davenport | Rosemary Harris |
 | Osgood Meeker | Barnard Hughes |
 | Perry Lascoe | Simon Jones |
 | Sarita Myrtle | Helen Stenborg |
@@ -58,9 +453,18 @@ sources:
 | Sylvia Archibald | Dana Ivey |
 | Ted | Geddeth Smith |
 | Topsy Baskerville | Victoria Boothby |
-| Zelda Fenwick | Crista Moore, Stina Nielsen |
+| Zelda Fenwick | Stina Nielsen |
+| Zelda Fenwick | Crista Moore |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -99,6 +503,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production manager | Beverley Randolph |
 | stage manager | Robert Levinstein |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -109,17 +517,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 26 |
+| First report | 1999-12-05 |
+| Last report | 2000-05-28 |
+| Total gross | $6,513,905 |
+| Paid attendance | 130,699 |
+| Reported performances | 183 |
+| Average ticket | $49.84 |
+| Average capacity | 65.0% |
+| Best week | 1999-12-12 · $425,923 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

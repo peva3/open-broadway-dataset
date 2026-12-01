@@ -1,30 +1,334 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323906"
 title: "Breaking the Code"
 slug: "breaking-the-code-1987"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1987-11-15"
-closing_date: "1988-04-10"
-preview_date: null
-performances: 169
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Neil Simon Theatre"
-  city: "New York"
-  id: "6985"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1987-11-15"
+  closing: "1988-04-10"
+counts:
+  previews: null
+  performances: 169
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Neil Simon Theatre"
+      city: "New York"
+      start: "1987-11-15"
+      end: "1988-04-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Nikos"
+      performer: "Andreas Manolikakis"
+      person_id: "4614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mick Ross"
+      performer: "Colm Meaney"
+      person_id: "19383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alan Turing"
+      performer: "David Silber"
+      person_id: "22288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alan Turing"
+      performer: "Derek Jacobi"
+      person_id: "23121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pat Green"
+      performer: "Jenny Agutter"
+      person_id: "54637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sara Turing"
+      performer: "Lucy Martin"
+      person_id: "70037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christopher Morcom"
+      performer: "Michael David Morrison"
+      person_id: "78588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ron Miller"
+      performer: "Michael Dolan"
+      person_id: "78606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dillwyn Knox"
+      performer: "Michael Gough"
+      person_id: "78718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sara Turing"
+      performer: "Rachel Gurney"
+      person_id: "90842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Smith"
+      performer: "Richard Clarke"
+      person_id: "92600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mick Ross"
+      performer: "Richard Neilson"
+      person_id: "93004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christopher Morcom"
+      performer: "Robert Sean Leonard"
+      person_id: "94791"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Clifford Williams"
+      person_id: "19124"
+    - department: "design"
+      role: "costume designer"
+      name: "Liz da Costa"
+      person_id: "68149"
+    - department: "design"
+      role: "lighting designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+  producers:
+    - role: "producer"
+      name: "Duncan C Weldon"
+      person_id: "25925"
+    - role: "producer (by arrangement with)"
+      name: "Michael Redington"
+      person_id: "79102"
+  crew:
+    - role: "stage manager"
+      name: "Laura deBuys"
+      person_id: "65041"
+    - role: "assistant stage manager"
+      name: "Mary Susan Gregson"
+      person_id: "76365"
+    - role: "production stage manager"
+      name: "Susie Cordon"
+      person_id: "102263"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1987-11-08"
+  last_week: "1988-04-10"
+  weeks: 22
+  total_gross: 3945536
+  total_attendance: 155304
+  total_performances: 161
+  average_ticket: 25.41
+  average_capacity_pct: 69.4
+  best_week: "1988-01-03"
+  best_week_gross: 276746
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1987-11-08"
+      gross: 37186
+      attendance: 1979
+      capacity_pct: 89.14
+      performances: 0
+    - week: "1987-11-15"
+      gross: 171705
+      attendance: 8729
+      capacity_pct: 81.79
+      performances: 1
+    - week: "1987-11-22"
+      gross: 203727
+      attendance: 9281
+      capacity_pct: 86.97
+      performances: 8
+    - week: "1987-11-29"
+      gross: 239027
+      attendance: 8076
+      capacity_pct: 75.67
+      performances: 8
+    - week: "1987-12-13"
+      gross: 242544
+      attendance: 8898
+      capacity_pct: 83.38
+      performances: 8
+    - week: "1987-12-20"
+      gross: 190866
+      attendance: 6849
+      capacity_pct: 64.18
+      performances: 8
+    - week: "1987-12-27"
+      gross: 230340
+      attendance: 8371
+      capacity_pct: 78.44
+      performances: 8
+    - week: "1988-01-03"
+      gross: 276746
+      attendance: 9666
+      capacity_pct: 90.57
+      performances: 8
+    - week: "1988-01-10"
+      gross: 203799
+      attendance: 7037
+      capacity_pct: 65.94
+      performances: 8
+    - week: "1988-01-17"
+      gross: 214137
+      attendance: 8150
+      capacity_pct: 76.37
+      performances: 8
+    - week: "1988-01-24"
+      gross: 193346
+      attendance: 7450
+      capacity_pct: 69.81
+      performances: 8
+    - week: "1988-01-31"
+      gross: 174662
+      attendance: 6738
+      capacity_pct: 63.14
+      performances: 8
+    - week: "1988-02-07"
+      gross: 169781
+      attendance: 6647
+      capacity_pct: 62.28
+      performances: 8
+    - week: "1988-02-14"
+      gross: 169437
+      attendance: 6698
+      capacity_pct: 62.76
+      performances: 8
+    - week: "1988-02-21"
+      gross: 148260
+      attendance: 6394
+      capacity_pct: 59.91
+      performances: 8
+    - week: "1988-02-28"
+      gross: 126145
+      attendance: 5025
+      capacity_pct: 47.09
+      performances: 8
+    - week: "1988-03-06"
+      gross: 145107
+      attendance: 5292
+      capacity_pct: 49.59
+      performances: 8
+    - week: "1988-03-13"
+      gross: 133739
+      attendance: 6059
+      capacity_pct: 56.77
+      performances: 8
+    - week: "1988-03-20"
+      gross: 149894
+      attendance: 5788
+      capacity_pct: 54.24
+      performances: 8
+    - week: "1988-03-27"
+      gross: 160264
+      attendance: 6375
+      capacity_pct: 59.74
+      performances: 8
+    - week: "1988-04-03"
+      gross: 148332
+      attendance: 6357
+      capacity_pct: 59.57
+      performances: 8
+    - week: "1988-04-10"
+      gross: 216492
+      attendance: 9445
+      capacity_pct: 88.5
+      performances: 8
+wikipedia:
+  title: "Breaking the Code"
+  url: "https://en.wikipedia.org/wiki/Breaking_the_Code"
+  pageid: 16700114
+  match_score: 4
+  summary: "Breaking the Code is a 1986 British play by Hugh Whitemore about British mathematician Alan Turing, who was a key player in the breaking of the German Enigma code at Bletchley Park during World War II and a pioneer of computer science. The play thematically links Turing's cryptographic activities with his attempts to grapple with his homosexuality.\nIt was adapted into a 1996 television film directed by Herbert Wise, with Derek Jacobi reprising his stage role as Turing."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Breaking the Code
 
 *Original play · opened 15 November 1987 at the Neil Simon Theatre, New York*
+
+## Summary
+
+Breaking the Code is a 1986 British play by Hugh Whitemore about British mathematician Alan Turing, who was a key player in the breaking of the German Enigma code at Bletchley Park during World War II and a pioneer of computer science. The play thematically links Turing's cryptographic activities with his attempts to grapple with his homosexuality.
+It was adapted into a 1996 television film directed by Herbert Wise, with Derek Jacobi reprising his stage role as Turing.
 
 ## Run
 
@@ -34,24 +338,42 @@ sources:
 | Previewed from | — |
 | Closed | 1988-04-10 |
 | Performances | 169 |
-| Theatre | Neil Simon Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Neil Simon Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Alan Turing | David Silber, Derek Jacobi |
-| Christopher Morcom | Michael David Morrison, Robert Sean Leonard |
+| Alan Turing | David Silber |
+| Alan Turing | Derek Jacobi |
+| Christopher Morcom | Michael David Morrison |
+| Christopher Morcom | Robert Sean Leonard |
 | Dillwyn Knox | Michael Gough |
 | John Smith | Richard Clarke |
-| Mick Ross | Colm Meaney, Richard Neilson |
+| Mick Ross | Colm Meaney |
+| Mick Ross | Richard Neilson |
 | Nikos | Andreas Manolikakis |
 | Pat Green | Jenny Agutter |
 | Ron Miller | Michael Dolan |
-| Sara Turing | Lucy Martin, Rachel Gurney |
+| Sara Turing | Lucy Martin |
+| Sara Turing | Rachel Gurney |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,6 +408,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Susie Cordon |
 | stage manager | Laura deBuys |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -94,17 +420,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 22 |
+| First report | 1987-11-08 |
+| Last report | 1988-04-10 |
+| Total gross | $3,945,536 |
+| Paid attendance | 155,304 |
+| Reported performances | 161 |
+| Average ticket | $25.41 |
+| Average capacity | 69.4% |
+| Best week | 1988-01-03 · $276,746 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Breaking the Code](https://en.wikipedia.org/wiki/Breaking_the_Code) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

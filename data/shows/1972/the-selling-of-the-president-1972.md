@@ -1,25 +1,349 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2761"
 title: "The Selling of the President"
 slug: "the-selling-of-the-president-1972"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1972-03-22"
-closing_date: "1972-03-25"
-preview_date: null
-performances: 5
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1972-03-22"
+  closing: "1972-03-25"
+counts:
+  previews: null
+  performances: 5
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1972-03-22"
+      end: "1972-03-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Grace Mason"
+      performer: "Barbara Barrie"
+      person_id: "8126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. Terror"
+      performer: "Barney Zawicki"
+      person_id: "8479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Lloyd Blenheim"
+      performer: "Bill Rienecke"
+      person_id: "11254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inga Brand"
+      performer: "Deborah Darr"
+      person_id: "22676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghoulie"
+      performer: "Franklin Douglass Pierce"
+      person_id: "36162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Casey Steele"
+      performer: "Jamie Carr"
+      person_id: "52338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Hayes"
+      performer: "John Bentley"
+      person_id: "56893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny Olson"
+      performer: "Johnny Olson"
+      person_id: "58967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irene Jantzen"
+      performer: "Karen Morrow"
+      person_id: "61817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Pearline Gibbons"
+      performer: "Lurlu Lindsay"
+      person_id: "70239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timmy"
+      performer: "Molly Kilgallen"
+      person_id: "81542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julia Milano"
+      performer: "Pam Zarit"
+      person_id: "86606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Linda Allington"
+      performer: "Pamela Myers"
+      person_id: "86664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sen. George W. Mason"
+      performer: "Pat Hingle"
+      person_id: "86807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Warren Stevenson"
+      performer: "Peter Grounds"
+      person_id: "89194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Randall Phillips"
+      performer: "Philip Michael Thomas"
+      person_id: "89796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franklin Douglass Pierce"
+      performer: "Pi Douglass"
+      person_id: "90131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minister"
+      performer: "Ralph Reeder"
+      person_id: "91160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Creepy"
+      performer: "Randall Phillips"
+      person_id: "91302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sen. Hiram Robinson"
+      performer: "Richard Goode"
+      person_id: "92767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Van Denisovich"
+      performer: "Rick Atwell"
+      person_id: "93308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ted Bacon"
+      performer: "Robert Darnell"
+      person_id: "93960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sydney Wales"
+      performer: "Robert Fitzsimmons"
+      person_id: "94104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Molly Kilgallen"
+      performer: "Sheilah Rae"
+      person_id: "99663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barney Zawicki"
+      performer: "Steve Shocket"
+      person_id: "101592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bonnie Sue Taylor"
+      performer: "SuEllen Estey"
+      person_id: "101894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria Miller"
+      performer: "Tasha Thomas"
+      person_id: "103106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph Reeder"
+      performer: "Tim Noble"
+      person_id: "104979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burgundy Moore"
+      performer: "Trina Parks"
+      person_id: "106171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fleetwing Horn"
+      performer: "Vilma Vaccaro"
+      person_id: "107368"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "assistant conductor"
+      name: "Arnold Gross"
+      person_id: "6711"
+    - department: "music"
+      role: "composer"
+      name: "Bob James"
+      person_id: "12039"
+    - department: "music"
+      role: "lyricist"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "music"
+      role: "orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "direction"
+      role: "choreographer"
+      name: "Ethel Martin"
+      person_id: "32122"
+    - department: "direction"
+      role: "director"
+      name: "Robert H Livingston"
+      person_id: "94190"
+    - department: "design"
+      role: "costume designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "lighting designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tom John"
+      person_id: "105457"
+  producers:
+    - role: "producer (in association with)"
+      name: "Franklin Roberts"
+      person_id: "36196"
+    - role: "producer"
+      name: "John Flaxman"
+      person_id: "57459"
+  crew:
+    - role: "stage manager"
+      name: "Jason Travis"
+      person_id: "53203"
+    - role: "production stage manager"
+      name: "Martha Knight"
+      person_id: "75109"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Selling of the President
@@ -34,8 +358,14 @@ sources:
 | Previewed from | — |
 | Closed | 1972-03-25 |
 | Performances | 5 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -72,7 +402,11 @@ sources:
 | Timmy | Molly Kilgallen |
 | Van Denisovich | Rick Atwell |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -113,17 +447,42 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Martha Knight |
 | stage manager | Jason Travis |
 
-## Data gaps
+## Orchestra
 
-- No preview date recorded.
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

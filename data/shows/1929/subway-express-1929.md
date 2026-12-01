@@ -1,25 +1,418 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316466"
 title: "Subway Express"
 slug: "subway-express-1929"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1929-09-24"
-closing_date: null
-preview_date: null
-performances: 271
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Liberty Theatre"
-  city: "New York"
-  id: "5250"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-09-24"
+  closing: null
+counts:
+  previews: null
+  performances: 271
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Liberty Theatre"
+      city: "New York"
+      start: "1929-09-24"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Zippi"
+      performer: "Alberto De Stefanis"
+      person_id: "2338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morris"
+      performer: "Alexander Micone"
+      person_id: "2670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Delaney"
+      performer: "Ann Weston"
+      person_id: "5460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Sheik"
+      performer: "Anthony Pawley"
+      person_id: "6234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Sheik"
+      performer: "Arnold Preston"
+      person_id: "6732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Mason"
+      performer: "Arthur Hughes"
+      person_id: "7078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Mulvaney"
+      performer: "Barton MacLane"
+      person_id: "8640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective Cobb"
+      performer: "Bernard Thornton"
+      person_id: "9701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Samuels"
+      performer: "Blanche Collins"
+      person_id: "11757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Anderson"
+      performer: "Charles Newsom"
+      person_id: "16786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Zlotnick"
+      performer: "Charlotte Weinstein"
+      person_id: "17395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dot"
+      performer: "Dorothy Patten"
+      person_id: "25320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dale Tracy"
+      performer: "Dorothy Peterson"
+      person_id: "25328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inspector Hannen"
+      performer: "Edward Ellis"
+      person_id: "27844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Man"
+      performer: "Edward Everett Hale"
+      person_id: "27853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Whitney Borden"
+      performer: "Edward Pawley"
+      person_id: "28198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harlem Lady"
+      performer: "\"iii\" Elizabeth Taylor"
+      person_id: "29776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conductor"
+      performer: "Frank B Miller"
+      person_id: "35190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mechanic"
+      performer: "Garland Kerr"
+      person_id: "37612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony"
+      performer: "George Colan"
+      person_id: "38530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Blum"
+      performer: "George Le Soir"
+      person_id: "39015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas Delaney"
+      performer: "George Offerman Jr."
+      person_id: "39199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Flapper"
+      performer: "Gloria May Kelly"
+      person_id: "41108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer O'Toole"
+      performer: "Gordon Hamilton"
+      person_id: "41287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Flapper"
+      performer: "Helen Mack"
+      person_id: "45397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bogart"
+      performer: "Henry Schaefer"
+      person_id: "46366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sidney Zlotnick"
+      performer: "Herbert Schwartz"
+      person_id: "46716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herman Stevens"
+      performer: "J Hammond Dailey"
+      person_id: "49494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Tracy"
+      performer: "Jack Lee"
+      person_id: "50412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harold Zlotnick"
+      performer: "Jackie Winston"
+      person_id: "50839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Smith"
+      performer: "Janet Gay"
+      person_id: "52865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen"
+      performer: "Jeska Thompson"
+      person_id: "55064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Zlotnick"
+      performer: "Louis Jospey"
+      person_id: "69141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Wolf"
+      performer: "Marie Offerman"
+      person_id: "73633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Mullen"
+      performer: "Mary Pettes"
+      person_id: "76176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Cotton"
+      performer: "Maude Nolan"
+      person_id: "76998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Perkins"
+      performer: "Minnie Stanley"
+      person_id: "80328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben"
+      performer: "Sam LeRoy"
+      person_id: "98133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newsboy"
+      performer: "Sidney Salkow"
+      person_id: "100161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Sailor"
+      performer: "Thomas Linker"
+      person_id: "104609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blonde"
+      performer: "Virginia Otis"
+      person_id: "107987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Girl"
+      performer: "Virginia Stone"
+      person_id: "108037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarke"
+      performer: "Wall Spence"
+      person_id: "108804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Perkins"
+      performer: "William Dupont"
+      person_id: "110531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Motorman"
+      performer: "William Pawley"
+      person_id: "111300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Cotton"
+      performer: "William T Hays"
+      person_id: "111574"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative: []
+  producers:
+    - role: "producer"
+      name: "Edward A Blatt"
+      person_id: "27635"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Subway Express
@@ -34,8 +427,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 271 |
-| Theatre | Liberty Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Liberty Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -88,7 +487,23 @@ sources:
 | Young Man | Edward Everett Hale |
 | Zippi | Alberto De Stefanis |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -96,25 +511,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Edward A Blatt |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Martha Madison |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

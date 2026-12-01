@@ -1,30 +1,393 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321473"
 title: "Marathon '33"
 slug: "marathon-33-1963"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1963-12-22"
-closing_date: "1964-02-01"
-preview_date: null
-performances: 48
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "ANTA Washington Square Theatre"
-  city: "New York"
-  id: "5387"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1963-12-22"
+  closing: "1964-02-01"
+counts:
+  previews: null
+  performances: 48
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "ANTA Washington Square Theatre"
+      city: "New York"
+      start: "1963-12-22"
+      end: "1964-02-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Beckett-Jones"
+      performer: "Adelaide Klein"
+      person_id: "910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Banty Binks"
+      performer: "Brooks Morton"
+      person_id: "13096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruddy"
+      performer: "Conrad Janis"
+      person_id: "19498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beefy Bancroft"
+      performer: "Dick Bradford"
+      person_id: "23444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scotty Schwartz"
+      performer: "Don Fellows"
+      person_id: "23958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rae Wilson"
+      performer: "Doris Roberts"
+      person_id: "24745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al Marciano"
+      performer: "Gabriel Dell"
+      person_id: "37431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gordon Phillips"
+      person_id: "41339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bozo Bazoo"
+      performer: "Iggie Wolfington"
+      person_id: "48096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Rado"
+      person_id: "52060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Janet Luoma"
+      person_id: "52901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Janice Mars"
+      person_id: "52993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. James"
+      performer: "Joe Don Baker"
+      person_id: "56295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Red"
+      performer: "John Strasberg"
+      person_id: "58617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "June"
+      performer: "Julie Harris"
+      person_id: "61183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mick"
+      performer: "Lane Bradbury"
+      person_id: "64571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patsy"
+      performer: "Lee Allen"
+      person_id: "65548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ida"
+      performer: "Libby Dean"
+      person_id: "67142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schnozz Wilson"
+      performer: "Logan Ramsey"
+      person_id: "68281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Dankle"
+      performer: "Lonny Chapman"
+      person_id: "68493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Bazoo"
+      performer: "Lucille Patton"
+      person_id: "69937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pinky"
+      performer: "Marcella Dodge"
+      person_id: "72109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Sugar Hips\" Johnson"
+      performer: "Margret O'Neill"
+      person_id: "72902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rita Marimba"
+      performer: "Maya Kenin"
+      person_id: "77831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eve Adamanski"
+      performer: "Olive Deering"
+      person_id: "85847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flo Marciano"
+      performer: "Pat Randall"
+      person_id: "86856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pearl Schwartz"
+      performer: "Patricia Quinn"
+      person_id: "87090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beezer"
+      performer: "Peter Masterson"
+      person_id: "89323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Philip Dorian"
+      person_id: "89704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike"
+      performer: "Philip Kenneally"
+      person_id: "89757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ralph Waite"
+      person_id: "91216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Petrushka Patrick"
+      performer: "Robert Heller"
+      person_id: "94236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robin Greenaman"
+      performer: "Robin Howard"
+      person_id: "95140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sally Alex"
+      person_id: "97877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abe O'Brien"
+      performer: "Tim Everett"
+      person_id: "104940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lusty \"One Punch\" Hutchinson"
+      performer: "Tom Avera"
+      person_id: "105283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Forbes"
+      performer: "Will Hare"
+      person_id: "109975"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "June Havoc"
+      person_id: "61434"
+    - department: "direction"
+      role: "assistant director"
+      name: "Tim Everett"
+      person_id: "104940"
+    - department: "design"
+      role: "costume designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "scenic designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "producer"
+      name: "The Actors Studio"
+      person_id: "103662"
+  crew:
+    - role: "stage manager"
+      name: "Bernard Pollack"
+      person_id: "9666"
+    - role: "production stage manager"
+      name: "Martin Fried"
+      person_id: "75252"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Marathon '33"
+  url: "https://en.wikipedia.org/wiki/Marathon_%2733"
+  pageid: 72487670
+  match_score: 6
+  summary: "Marathon ‘33 is a play written by June Havoc which opened on December 22, 1963 and closed on February 1, 1964 at Anta Theatre. The play is based on June Havoc’s memoir Early Havoc and is based on her experience with dance marathons. The play is set in 1933 when dance marathon contests were a large part of the American zeitgeist, and was performed at the ANTA Washington Square Theatre. Although critics loved the play and it received high praise including a few Tony nominations, Marathon ‘33 was not a popular success and only ran for 48 performances. In the play, the character June and her partner Patsy join the dance marathons that were widespread during the Depression era. The stage of the play does not have a curtain and some of the cast members begin the play by being a part of the audience, adding to the sense of a real dance marathon. The play is similar to the movie They Shoot Horses, Don't They?,  based on a book of the same name by Horace McCoy. Like the movie, the play provides a look into the harsh condition performers at marathons had to endure.  \nThe play launched the career of actor Joe Don Baker."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Marathon '33
 
 *Original play · opened 22 December 1963 at the ANTA Washington Square Theatre, New York*
+
+## Summary
+
+Marathon ‘33 is a play written by June Havoc which opened on December 22, 1963 and closed on February 1, 1964 at Anta Theatre. The play is based on June Havoc’s memoir Early Havoc and is based on her experience with dance marathons. The play is set in 1933 when dance marathon contests were a large part of the American zeitgeist, and was performed at the ANTA Washington Square Theatre. Although critics loved the play and it received high praise including a few Tony nominations, Marathon ‘33 was not a popular success and only ran for 48 performances. In the play, the character June and her partner Patsy join the dance marathons that were widespread during the Depression era. The stage of the play does not have a curtain and some of the cast members begin the play by being a part of the audience, adding to the sense of a real dance marathon. The play is similar to the movie They Shoot Horses, Don't They?,  based on a book of the same name by Horace McCoy. Like the movie, the play provides a look into the harsh condition performers at marathons had to endure.  
+The play launched the career of actor Joe Don Baker.
 
 ## Run
 
@@ -34,8 +397,14 @@ sources:
 | Previewed from | — |
 | Closed | 1964-02-01 |
 | Performances | 48 |
-| Theatre | ANTA Washington Square Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | ANTA Washington Square Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,7 +417,13 @@ sources:
 | Beefy Bancroft | Dick Bradford |
 | Beezer | Peter Masterson |
 | Bozo Bazoo | Iggie Wolfington |
-| Ensemble | Gordon Phillips, James Rado, Janet Luoma, Janice Mars, Philip Dorian, Ralph Waite, Sally Alex |
+| Ensemble | Gordon Phillips |
+| Ensemble | James Rado |
+| Ensemble | Janet Luoma |
+| Ensemble | Janice Mars |
+| Ensemble | Philip Dorian |
+| Ensemble | Ralph Waite |
+| Ensemble | Sally Alex |
 | Eve Adamanski | Olive Deering |
 | Flo Marciano | Pat Randall |
 | Helen Bazoo | Lucille Patton |
@@ -73,7 +448,15 @@ sources:
 | Scotty Schwartz | Don Fellows |
 | The Mick | Lane Bradbury |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -104,23 +487,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Martin Fried |
 | stage manager | Bernard Pollack |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | June Havoc |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Marathon '33](https://en.wikipedia.org/wiki/Marathon_%2733) (CC BY-SA).

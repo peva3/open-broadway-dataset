@@ -1,25 +1,209 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321589"
 title: "Keep It In the Family"
 slug: "keep-it-in-the-family-1967"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1967-09-27"
-closing_date: "1967-09-30"
-preview_date: null
-performances: 5
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1967-09-27"
+  closing: "1967-09-30"
+counts:
+  previews: null
+  performances: 5
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1967-09-27"
+      end: "1967-09-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Michael Brady"
+      performer: "Burt Brinkerhoff"
+      person_id: "13542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur"
+      performer: "Ed Garrabrandt"
+      person_id: "26563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Brady"
+      performer: "Edmund Gaynes"
+      person_id: "27302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daisy Brady"
+      performer: "Elizabeth Parrish"
+      person_id: "29711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Brady"
+      performer: "Jeff Siggins"
+      person_id: "54225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hilda Brady"
+      performer: "Karen Black"
+      person_id: "61758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florence Brady"
+      performer: "Louise Shaffer"
+      person_id: "69620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florence Brady"
+      performer: "Marian Hailey"
+      person_id: "73206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daisy Brady"
+      performer: "Maureen O'Sullivan"
+      person_id: "77083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Brady"
+      performer: "Patrick Magee"
+      person_id: "87222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betsy Jane"
+      performer: "Sudie Bond"
+      person_id: "101898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur"
+      performer: "Tom Atkins"
+      person_id: "105280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Brady"
+      performer: "William Chambers"
+      person_id: "110378"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Allan Davis"
+      person_id: "3662"
+    - department: "design"
+      role: "scenic designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "costume designer"
+      name: "Mary McKinley"
+      person_id: "76093"
+  producers:
+    - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "producer (by arrangement with)"
+      name: "Michael Medwin"
+      person_id: "78977"
+    - role: "associate producer"
+      name: "Samuel Liff"
+      person_id: "98381"
+  crew:
+    - role: "production stage manager"
+      name: "Gerald O'Brien"
+      person_id: "39920"
+    - role: "stage manager"
+      name: "William Chambers"
+      person_id: "110378"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Keep It In the Family
@@ -34,23 +218,42 @@ sources:
 | Previewed from | — |
 | Closed | 1967-09-30 |
 | Performances | 5 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Arthur | Ed Garrabrandt, Tom Atkins |
+| Arthur | Tom Atkins |
+| Arthur | Ed Garrabrandt |
 | Betsy Jane | Sudie Bond |
-| Billy Brady | Edmund Gaynes, Jeff Siggins |
-| Daisy Brady | Elizabeth Parrish, Maureen O'Sullivan |
-| Florence Brady | Louise Shaffer, Marian Hailey |
-| Frank Brady | Patrick Magee, William Chambers |
+| Billy Brady | Edmund Gaynes |
+| Billy Brady | Jeff Siggins |
+| Daisy Brady | Elizabeth Parrish |
+| Daisy Brady | Maureen O'Sullivan |
+| Florence Brady | Louise Shaffer |
+| Florence Brady | Marian Hailey |
+| Frank Brady | William Chambers |
+| Frank Brady | Patrick Magee |
 | Hilda Brady | Karen Black |
 | Michael Brady | Burt Brinkerhoff |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -81,23 +284,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Gerald O'Brien |
 | stage manager | William Chambers |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Bill Naughton |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,237 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2157"
 title: "Spring is Here"
 slug: "spring-is-here-1929"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1929-03-11"
-closing_date: null
-preview_date: null
-performances: 104
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Alvin Theatre"
-  city: "New York"
-  id: "6905"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-03-11"
+  closing: null
+counts:
+  previews: null
+  performances: 104
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1929-03-11"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Peter Braley"
+      performer: "Charles Ruggles"
+      person_id: "16921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ebens"
+      performer: "Cy Landry"
+      person_id: "20163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve Alden"
+      performer: "Dick Keene"
+      person_id: "23484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Frank Gagen"
+      person_id: "35472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willie Slade"
+      performer: "Gil Squires"
+      person_id: "40450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Terry Clayton"
+      performer: "Glenn Hunter"
+      person_id: "40973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Jane"
+      performer: "Inez Courtney"
+      person_id: "48243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stacy Haydon"
+      performer: "John Hundley"
+      person_id: "57770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rita Conway"
+      performer: "Joyce Barbour"
+      person_id: "60482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jennings"
+      performer: "Lewis Parker"
+      person_id: "67049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty"
+      performer: "Lillian Taiz"
+      person_id: "67564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emily Braley"
+      performer: "Maidel Turner"
+      person_id: "71696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Phil Ohman"
+      person_id: "89607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maude Osgood"
+      performer: "Thelma White"
+      person_id: "104076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Victor Arden"
+      person_id: "107125"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Alfred Newman"
+      person_id: "3020"
+    - department: "direction"
+      role: "director"
+      name: "Alexander Leftwich"
+      person_id: "2653"
+    - department: "direction"
+      role: "choreographer"
+      name: "Bobby Connolly"
+      person_id: "12262"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Wenger"
+      person_id: "58811"
+  producers:
+    - role: "producer"
+      name: "Vinton Freedley"
+      person_id: "107518"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Spring Is Here"
+  url: "https://en.wikipedia.org/wiki/Spring_Is_Here"
+  pageid: 12532226
+  match_score: 9
+  summary: "\"Spring Is Here\" is a 1938 popular song composed by Richard Rodgers with lyrics by Lorenz Hart for the musical I Married an Angel (1938), where it was introduced by Dennis King and Vivienne Segal.\nRodgers and Hart had previously written a song entitled \"Spring Is Here in Person\", which served as the title song for a 1929 Broadway production (cinematized in 1930; see Spring Is Here). \n\nTheatrical producer Josh Logan, a longtime associate of Rodgers & Hart, would opine that \"the most touching [of Hart's lyrics] are those about unrequited love [with the 1938 song] 'Spring is Here' [being] one of the greatest examples\". Hart had had a romantic interest in I Married an Angel leading lady Vivienne Segal who turned down more than one marriage proposal from him. Logan believed that Hart's lyrics for \"Spring Is Here\" evoked the composer's disappointment over Segal's failure to reciprocate his interest."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Spring is Here
 
 *Original musical · opened 11 March 1929 at the Alvin Theatre, New York*
+
+## Summary
+
+"Spring Is Here" is a 1938 popular song composed by Richard Rodgers with lyrics by Lorenz Hart for the musical I Married an Angel (1938), where it was introduced by Dennis King and Vivienne Segal.
+Rodgers and Hart had previously written a song entitled "Spring Is Here in Person", which served as the title song for a 1929 Broadway production (cinematized in 1930; see Spring Is Here). 
+
+Theatrical producer Josh Logan, a longtime associate of Rodgers & Hart, would opine that "the most touching [of Hart's lyrics] are those about unrequited love [with the 1938 song] 'Spring is Here' [being] one of the greatest examples". Hart had had a romantic interest in I Married an Angel leading lady Vivienne Segal who turned down more than one marriage proposal from him. Logan believed that Hart's lyrics for "Spring Is Here" evoked the composer's disappointment over Segal's failure to reciprocate his interest.
 
 ## Run
 
@@ -34,8 +241,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 104 |
-| Theatre | Alvin Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,7 +260,8 @@ sources:
 | Jennings | Lewis Parker |
 | Mary Jane | Inez Courtney |
 | Maude Osgood | Thelma White |
-| Performer | Phil Ohman, Victor Arden |
+| Performer | Victor Arden |
+| Performer | Phil Ohman |
 | Peter Braley | Charles Ruggles |
 | Policeman | Frank Gagen |
 | Rita Conway | Joyce Barbour |
@@ -56,7 +270,11 @@ sources:
 | Terry Clayton | Glenn Hunter |
 | Willie Slade | Gil Squires |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -84,19 +302,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Vinton Freedley |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Spring Is Here](https://en.wikipedia.org/wiki/Spring_Is_Here) (CC BY-SA).

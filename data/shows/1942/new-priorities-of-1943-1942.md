@@ -1,25 +1,367 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320738"
 title: "New Priorities of 1943"
 slug: "new-priorities-of-1943-1942"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1942-09-15"
-closing_date: "1942-10-11"
-preview_date: null
-performances: 54
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "46th Street Theatre"
-  city: "New York"
-  id: "6906"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1942-09-15"
+  closing: "1942-10-11"
+counts:
+  previews: null
+  performances: 54
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "46th Street Theatre"
+      city: "New York"
+      start: "1942-09-15"
+      end: "1942-10-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Priorette Show Girl"
+      performer: "Beatrice Ratcliffe"
+      person_id: "8870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bert Wheeler"
+      person_id: "9934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Priorette"
+      performer: "Betty De+Elmo"
+      person_id: "10556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Priorette"
+      performer: "Carmelita Lanza"
+      person_id: "14599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carol Bruce"
+      person_id: "14679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy Partington"
+      person_id: "25318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Francetta Malloy"
+      person_id: "34932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Hank Ladd"
+      person_id: "43051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Harrison and Fisher"
+      person_id: "43696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Harry Richman"
+      person_id: "44340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Henny Youngman"
+      person_id: "45888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Imogene Carpenter"
+      person_id: "48185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Johnny Burke"
+      person_id: "58913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Priorette"
+      performer: "Lee Mayer"
+      person_id: "65669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priorette Show Girl"
+      performer: "Lucille Casey"
+      person_id: "69858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Priorette"
+      performer: "Mary Jane Pieter"
+      person_id: "75906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priorette Show Girl"
+      performer: "Mary Siem"
+      person_id: "76255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Priorette"
+      performer: "Molly Pierson"
+      person_id: "81558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Priorette"
+      performer: "Norma Holt"
+      person_id: "85302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Priorette"
+      performer: "Olga Roberts"
+      person_id: "85792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Priorette"
+      performer: "Paddy Barker"
+      person_id: "86542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priorette Show Girl"
+      performer: "Pamela De Vorne"
+      person_id: "86625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Aces"
+      person_id: "90899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priorette Show Girl"
+      performer: "Roy Standish"
+      person_id: "96635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Priorette"
+      performer: "Ruth Ryder"
+      person_id: "97396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sally Keith"
+      person_id: "97941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Priorette"
+      performer: "Shirley Gordon"
+      person_id: "99914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ted Adair"
+      person_id: "103160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Acromaniacs"
+      person_id: "103660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Bricklayers"
+      person_id: "103698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Priorettes"
+      person_id: "103879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priorette Show Girl"
+      performer: "Theo Willis"
+      person_id: "104092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Priorette"
+      performer: "Toni Traub"
+      person_id: "105815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Priorette"
+      performer: "Vela Ceres"
+      person_id: "106777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Priorette"
+      performer: "Xenia Astafieva"
+      person_id: "112186"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Jerry Seelen"
+      person_id: "55019"
+    - department: "music"
+      role: "musical director"
+      name: "Lou Forman"
+      person_id: "68885"
+    - department: "direction"
+      role: "director"
+      name: "Jean Le Seyeux"
+      person_id: "53624"
+    - department: "direction"
+      role: "choreographer"
+      name: "Truly McGee"
+      person_id: "106269"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "Edouard Halouze"
+      person_id: "27600"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Clifford C Fischer"
+      person_id: "19062"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # New Priorities of 1943
@@ -34,18 +376,60 @@ sources:
 | Previewed from | — |
 | Closed | 1942-10-11 |
 | Performances | 54 |
-| Theatre | 46th Street Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | 46th Street Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Dancing Priorette | Betty De+Elmo, Carmelita Lanza, Lee Mayer, Mary Jane Pieter, Molly Pierson, Norma Holt, Olga Roberts, Paddy Barker, Ruth Ryder, Shirley Gordon, Toni Traub, Vela Ceres, Xenia Astafieva |
-| Performer | Aces, Bert Wheeler, Carol Bruce, Dorothy Partington, Francetta Malloy, Hank Ladd, Harrison and Fisher, Harry Richman, Henny Youngman, Imogene Carpenter, Johnny Burke, Sally Keith, Ted Adair, The Acromaniacs, The Bricklayers, The Priorettes |
-| Priorette Show Girl | Beatrice Ratcliffe, Lucille Casey, Mary Siem, Pamela De Vorne, Roy Standish, Theo Willis |
+| Dancing Priorette | Betty De+Elmo |
+| Dancing Priorette | Toni Traub |
+| Dancing Priorette | Vela Ceres |
+| Dancing Priorette | Xenia Astafieva |
+| Dancing Priorette | Carmelita Lanza |
+| Dancing Priorette | Lee Mayer |
+| Dancing Priorette | Mary Jane Pieter |
+| Dancing Priorette | Molly Pierson |
+| Dancing Priorette | Norma Holt |
+| Dancing Priorette | Olga Roberts |
+| Dancing Priorette | Paddy Barker |
+| Dancing Priorette | Ruth Ryder |
+| Dancing Priorette | Shirley Gordon |
+| Performer | Ted Adair |
+| Performer | The Acromaniacs |
+| Performer | The Bricklayers |
+| Performer | The Priorettes |
+| Performer | Carol Bruce |
+| Performer | Dorothy Partington |
+| Performer | Francetta Malloy |
+| Performer | Hank Ladd |
+| Performer | Harrison and Fisher |
+| Performer | Harry Richman |
+| Performer | Henny Youngman |
+| Performer | Imogene Carpenter |
+| Performer | Johnny Burke |
+| Performer | Aces |
+| Performer | Sally Keith |
+| Performer | Bert Wheeler |
+| Priorette Show Girl | Theo Willis |
+| Priorette Show Girl | Lucille Casey |
+| Priorette Show Girl | Mary Siem |
+| Priorette Show Girl | Pamela De Vorne |
+| Priorette Show Girl | Beatrice Ratcliffe |
+| Priorette Show Girl | Roy Standish |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -75,18 +459,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Clifford C Fischer |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

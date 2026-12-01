@@ -1,25 +1,245 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322921"
 title: "Time Limit!"
 slug: "time-limit-1956"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1956-01-24"
-closing_date: "1956-05-12"
-preview_date: null
-performances: 127
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1956-01-24"
+  closing: "1956-05-12"
+counts:
+  previews: null
+  performances: 127
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1956-01-24"
+      end: "1956-05-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sentry"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. Gus Jablonski"
+      performer: "Alfred Sander"
+      person_id: "3049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "WAC Corporal Jean Evans"
+      performer: "Allyn McLerie"
+      person_id: "3901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Col. William F. Edwards"
+      performer: "Arthur Kennedy"
+      person_id: "7110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Lt. Mike Livingston"
+      performer: "Arthur Storch"
+      person_id: "7327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "T/Sgt. Charles Baker"
+      performer: "Frank Aletter"
+      person_id: "35167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maj. General Joseph Connors"
+      performer: "Harvey Stephens"
+      person_id: "44597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Lt. Phil Garland"
+      performer: "Jerry Morris"
+      person_id: "54994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. Joseph Connors, Jr."
+      performer: "John Connell"
+      person_id: "57154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prisoner of War"
+      performer: "John Horrigan"
+      person_id: "57749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Col. Kim"
+      performer: "Kaie Deei"
+      person_id: "61694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Lt. Steve Wardell"
+      performer: "Lionel Ames"
+      person_id: "67894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Lt. Peter \"Zip\" Walden"
+      performer: "Mark Weston"
+      person_id: "74839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Mary Cargill"
+      performer: "Patricia Benoit"
+      person_id: "86923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prisoner of War"
+      performer: "Paul Carr"
+      person_id: "87500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Harry Cargill"
+      performer: "Richard Kiley"
+      person_id: "92876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prisoner of War"
+      performer: "Robert Dowdell"
+      person_id: "93995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Lt. \"Boxer\" Mueller"
+      performer: "Robert Drew"
+      person_id: "94001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Lt. George Miller"
+      performer: "Thomas Carlin"
+      person_id: "104386"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Windsor Lewis"
+      person_id: "111919"
+    - department: "design"
+      role: "costume designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Karl Nielsen"
+      person_id: "61921"
+    - role: "assistant stage manager"
+      name: "Robert Livingston"
+      person_id: "94432"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Time Limit!
@@ -34,8 +254,14 @@ sources:
 | Previewed from | — |
 | Closed | 1956-05-12 |
 | Performances | 127 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -54,12 +280,22 @@ sources:
 | Maj. General Joseph Connors | Harvey Stephens |
 | Major Harry Cargill | Richard Kiley |
 | Mrs. Mary Cargill | Patricia Benoit |
-| Prisoner of War | John Horrigan, Paul Carr, Robert Dowdell |
+| Prisoner of War | John Horrigan |
+| Prisoner of War | Paul Carr |
+| Prisoner of War | Robert Dowdell |
 | Sentry | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | T/Sgt. Charles Baker | Frank Aletter |
 | WAC Corporal Jean Evans | Allyn McLerie |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,6 +325,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Robert Livingston |
 | stage manager | Karl Nielsen |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +337,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

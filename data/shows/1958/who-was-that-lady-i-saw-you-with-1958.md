@@ -1,25 +1,249 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321319"
 title: "Who Was That Lady I Saw You With?"
 slug: "who-was-that-lady-i-saw-you-with-1958"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1958-03-03"
-closing_date: "1958-08-30"
-preview_date: null
-performances: 208
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1958-03-03"
+  closing: "1958-08-30"
+counts:
+  previews: null
+  performances: 208
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1958-03-03"
+      end: "1958-08-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "McCarthy"
+      performer: "Dan Frazer"
+      person_id: "20646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Parker"
+      performer: "Frank Milan"
+      person_id: "35774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belka"
+      performer: "Gregory Morton"
+      person_id: "41995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary"
+      performer: "Joan Morgan"
+      person_id: "55987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orlov"
+      performer: "Larry Storch"
+      person_id: "64811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Williams"
+      performer: "Mary Healy"
+      person_id: "75854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Tenant"
+      performer: "Pamela Curran"
+      person_id: "86624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Bendix"
+      performer: "Peter Gumeny"
+      person_id: "89195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Williams"
+      performer: "Peter Lind Hayes"
+      person_id: "89298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael Haney"
+      performer: "Ray Walston"
+      person_id: "91647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lee Wong"
+      performer: "Richard Loo"
+      person_id: "92929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evans"
+      performer: "Robert Burr"
+      person_id: "93825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Powell"
+      performer: "Roland Winters"
+      person_id: "95528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria Coogle"
+      performer: "Roxanne Arlen"
+      person_id: "96463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Stephen Cheng"
+      person_id: "101223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florence Coogle"
+      performer: "Virginia de Luce"
+      person_id: "108085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Building Employee"
+      performer: "W Edgar Rooney"
+      person_id: "108395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schultz"
+      performer: "Wallace Rooney"
+      person_id: "108848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Doyle"
+      performer: "William Swetland"
+      person_id: "111562"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Bernard Green"
+      person_id: "9606"
+    - department: "direction"
+      role: "director"
+      name: "Alex Segal"
+      person_id: "2546"
+    - department: "design"
+      role: "scenic designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "costume designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+  producers:
+    - role: "producer"
+      name: "Leland Hayward"
+      person_id: "65886"
+  crew:
+    - role: "stage manager"
+      name: "Bert Gruver"
+      person_id: "9865"
+    - role: "production stage manager"
+      name: "David Gray Jr."
+      person_id: "21791"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Who Was That Lady I Saw You With?
@@ -34,8 +258,14 @@ sources:
 | Previewed from | — |
 | Closed | 1958-08-30 |
 | Performances | 208 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -61,7 +291,11 @@ sources:
 | Secretary | Joan Morgan |
 | Waiter | Stephen Cheng |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -96,23 +330,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | David Gray Jr. |
 | stage manager | Bert Gruver |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Norman Krasna |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

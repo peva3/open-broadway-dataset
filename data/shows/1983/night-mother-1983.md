@@ -1,30 +1,163 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323821"
 title: "'night, Mother"
 slug: "night-mother-1983"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1983-03-31"
-closing_date: "1984-02-26"
-preview_date: null
-performances: 380
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1983-03-31"
+  closing: "1984-02-26"
+counts:
+  previews: null
+  performances: 380
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1983-03-31"
+      end: "1984-02-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Thelma Cates"
+      performer: "Anne Pitoniak"
+      person_id: "5895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thelma Cates"
+      performer: "Helen Harrelson"
+      person_id: "45260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessie Cates"
+      performer: "Kathy Bates"
+      person_id: "62707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessie Cates"
+      performer: "Phyllis Somerville"
+      person_id: "90112"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Tom Moore"
+      person_id: "105521"
+    - department: "design"
+      role: "special effects designer"
+      name: "Chic Silber"
+      person_id: "17592"
+    - department: "design"
+      role: "costume designer"
+      name: "Heidi Landesman"
+      person_id: "44929"
+    - department: "design"
+      role: "lighting designer"
+      name: "James F Ingalls"
+      person_id: "51493"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Frederick M Zollo"
+      person_id: "36981"
+    - role: "associate producer"
+      name: "William P Suter"
+      person_id: "111283"
+  crew:
+    - role: "stage manager"
+      name: "Jack Gianino"
+      person_id: "50267"
+    - role: "production stage manager"
+      name: "Steven Beckler"
+      person_id: "101619"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "'night, Mother"
+  url: "https://en.wikipedia.org/wiki/%27night%2C_Mother"
+  pageid: 166520
+  match_score: 6
+  summary: "'night, Mother is a play by American playwright Marsha Norman. The play won the 1983 Pulitzer Prize for Drama and was nominated for the 1983 Tony Award for Best Play.\nThe play is about a daughter, Jessie, and her mother, Thelma. It begins with Jessie calmly telling her Mama that by morning she will be dead, as she plans to take her own life that very evening. The subsequent dialogue between Jessie and Mama slowly reveals her reasons for her decision, her life with Mama, and how thoroughly she has planned her own death, culminating in a disturbing, yet unavoidable, climax."
+  plot: "The play takes place over the course of a single evening in the living room/kitchen of an isolated house shared by Jessie and her elderly mother Thelma. This evening, Jessie has carefully organized the house and made other detailed preparations for the future while explaining the changes to Thelma, who does not immediately notice anything unusual. Finally Jessie asks where her late father's pistol is stored; Thelma tells her. Only after Jessie retrieves the pistol does Thelma question Jessie's strange behavior. Jessie explains that she intends to commit suicide at the end of the evening.\nThelma, horrified, at first assumes Jessie is unhappy with their life together. Jessie calmly assures her that she is simply tired of living and has been for some time. Thelma speculates that Jessie's unhappy marriage, her divorce, her criminal son, the loss of her father, her epilepsy, or the pity and distaste other people feel toward her illness, are at the root of her depression; Jessie likewise dismisses these reasons, stating that her motives are purely her own and have nothing to do with other people, including Thelma. Gradually the two reveal long-hidden truths to one another: Thelma admits that Jessie's seizures began in early childhood, but went untreated for decades with Jessie herself unaware of her symptoms, while Jessie confesses the true causes of her failed marriage. Throughout it all, Thelma occasionally bursts into hysterics in which she attempts to reason with Jessie. Jessie deflects her mother's reasoning by continuing to calmly explain the mundane responsibilities that Thelma must assume once Jessie is dead including what to do in the immediate aftermath of her suicide. Thelma rejects all of it, believing that Jessie will give up her plans if Thelma refuses to cooperate, but Jessie says she will kill herself regardless.\nBy the end of the evening, Thelma concludes that she has never really known her daughter and realizes that their long conversation has altered the nature of their relationship, but Jessie, stating that it is now time for her to go, says \"'night, Mother,\" before locking herself in her room. As Thelma begs and beats the door, the gunshot rings out, shocking Thelma to silence. After a moment to collect herself, she begins to carry out the instructions Jessie left for her."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # 'night, Mother
 
 *Original play · opened 31 March 1983 at the John Golden Theatre, New York*
+
+## Summary
+
+'night, Mother is a play by American playwright Marsha Norman. The play won the 1983 Pulitzer Prize for Drama and was nominated for the 1983 Tony Award for Best Play.
+The play is about a daughter, Jessie, and her mother, Thelma. It begins with Jessie calmly telling her Mama that by morning she will be dead, as she plans to take her own life that very evening. The subsequent dialogue between Jessie and Mama slowly reveals her reasons for her decision, her life with Mama, and how thoroughly she has planned her own death, culminating in a disturbing, yet unavoidable, climax.
 
 ## Run
 
@@ -34,17 +167,33 @@ sources:
 | Previewed from | — |
 | Closed | 1984-02-26 |
 | Performances | 380 |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Jessie Cates | Kathy Bates, Phyllis Somerville |
-| Thelma Cates | Anne Pitoniak, Helen Harrelson |
+| Jessie Cates | Kathy Bates |
+| Jessie Cates | Phyllis Somerville |
+| Thelma Cates | Helen Harrelson |
+| Thelma Cates | Anne Pitoniak |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,6 +229,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Steven Beckler |
 | stage manager | Jack Gianino |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -88,17 +241,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Richard Feldman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play takes place over the course of a single evening in the living room/kitchen of an isolated house shared by Jessie and her elderly mother Thelma. This evening, Jessie has carefully organized the house and made other detailed preparations for the future while explaining the changes to Thelma, who does not immediately notice anything unusual. Finally Jessie asks where her late father's pistol is stored; Thelma tells her. Only after Jessie retrieves the pistol does Thelma question Jessie's strange behavior. Jessie explains that she intends to commit suicide at the end of the evening.
+Thelma, horrified, at first assumes Jessie is unhappy with their life together. Jessie calmly assures her that she is simply tired of living and has been for some time. Thelma speculates that Jessie's unhappy marriage, her divorce, her criminal son, the loss of her father, her epilepsy, or the pity and distaste other people feel toward her illness, are at the root of her depression; Jessie likewise dismisses these reasons, stating that her motives are purely her own and have nothing to do with other people, including Thelma. Gradually the two reveal long-hidden truths to one another: Thelma admits that Jessie's seizures began in early childhood, but went untreated for decades with Jessie herself unaware of her symptoms, while Jessie confesses the true causes of her failed marriage. Throughout it all, Thelma occasionally bursts into hysterics in which she attempts to reason with Jessie. Jessie deflects her mother's reasoning by continuing to calmly explain the mundane responsibilities that Thelma must assume once Jessie is dead including what to do in the immediate aftermath of her suicide. Thelma rejects all of it, believing that Jessie will give up her plans if Thelma refuses to cooperate, but Jessie says she will kill herself regardless.
+By the end of the evening, Thelma concludes that she has never really known her daughter and realizes that their long conversation has altered the nature of their relationship, but Jessie, stating that it is now time for her to go, says "'night, Mother," before locking herself in her room. As Thelma begs and beats the door, the gunshot rings out, shocking Thelma to silence. After a moment to collect herself, she begins to carry out the instructions Jessie left for her.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — ['night, Mother](https://en.wikipedia.org/wiki/%27night%2C_Mother) (CC BY-SA).

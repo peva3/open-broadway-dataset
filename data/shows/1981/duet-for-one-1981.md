@@ -1,30 +1,172 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323759"
 title: "Duet for One"
 slug: "duet-for-one-1981"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1981-12-17"
-closing_date: "1982-01-02"
-preview_date: null
-performances: 20
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1981-12-17"
+  closing: "1982-01-02"
+counts:
+  previews: null
+  performances: 20
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1981-12-17"
+      end: "1982-01-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Stephanie Abrahams"
+      performer: "Anne Bancroft"
+      person_id: "5773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stephanie Abrahams"
+      performer: "Christine Rose"
+      person_id: "17970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Alfred Feldman"
+      performer: "Max Von Sydow"
+      person_id: "77428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Alfred Feldman"
+      performer: "Ron Randell"
+      person_id: "95677"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "technical director"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - department: "direction"
+      role: "casting director"
+      name: "Marilyn Szatmary"
+      person_id: "73884"
+    - department: "direction"
+      role: "director"
+      name: "William Friedkin"
+      person_id: "110643"
+    - department: "design"
+      role: "lighting designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "hair designer"
+      name: "John D Quaglia"
+      person_id: "57215"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "sound designer"
+      name: "Thomas Morse"
+      person_id: "104668"
+  producers:
+    - role: "producer"
+      name: "Tommy Valando"
+      person_id: "105773"
+  crew:
+    - role: "stage manager"
+      name: "Cathy B Blaser"
+      person_id: "15512"
+    - role: "production stage manager"
+      name: "Charles Blackwell"
+      person_id: "15985"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Duet for One"
+  url: "https://en.wikipedia.org/wiki/Duet_for_One"
+  pageid: 3814210
+  match_score: 4
+  summary: "Duet for One is a 1986 British drama film adapted from the play, a two-hander by Tom Kempinski, about a world-famous concert violinist named Stephanie Anderson who is suddenly struck with multiple sclerosis. It is set in London, and directed by Andrei Konchalovsky. The story was, at the time of the premiere of the play, assumed to be based on the life of cellist Jacqueline du Pré, who was diagnosed with MS, and her husband, conductor Daniel Barenboim, but Kempinski has stated that the subject of the play was a cathartic explosion of his own anxieties and depression."
+  plot: "Stephanie Anderson, a world-famous violinist, becomes unable to play because of multiple sclerosis. A depressed psychiatrist she sees is unable to help with her rage and frustration. Her star pupil, realizing he will learn nothing more, leaves her. Her husband departs with his young secretary, and her accompanist dies. Her fierce desire to be alone in her pain alienates everybody except her faithful maid. She gives all her musical effects to a totter (an itinerant scrap merchant), who she asks into her bed as well. Watching a videotape of a concert triumph, she takes an overdose but the maid breaks in to try and save her. In an epilogue, which may be a dream, the psychiatrist has become a friend while her ex-husband and former pupil come back to see her, as does the ghost of her accompanist."
+  awards_text: "Golden Globe for Best Actress in a Drama Role: Julie Andrews (Nominated)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Duet for One
 
 *Original play · opened 17 December 1981 at the Royale Theatre, New York*
+
+## Summary
+
+Duet for One is a 1986 British drama film adapted from the play, a two-hander by Tom Kempinski, about a world-famous concert violinist named Stephanie Anderson who is suddenly struck with multiple sclerosis. It is set in London, and directed by Andrei Konchalovsky. The story was, at the time of the premiere of the play, assumed to be based on the life of cellist Jacqueline du Pré, who was diagnosed with MS, and her husband, conductor Daniel Barenboim, but Kempinski has stated that the subject of the play was a cathartic explosion of his own anxieties and depression.
 
 ## Run
 
@@ -34,17 +176,33 @@ sources:
 | Previewed from | — |
 | Closed | 1982-01-02 |
 | Performances | 20 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Dr. Alfred Feldman | Max Von Sydow, Ron Randell |
-| Stephanie Abrahams | Anne Bancroft, Christine Rose |
+| Dr. Alfred Feldman | Max Von Sydow |
+| Dr. Alfred Feldman | Ron Randell |
+| Stephanie Abrahams | Christine Rose |
+| Stephanie Abrahams | Anne Bancroft |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,6 +238,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Charles Blackwell |
 | stage manager | Cathy B Blaser |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -87,17 +249,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Tom Kempinski |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Stephanie Anderson, a world-famous violinist, becomes unable to play because of multiple sclerosis. A depressed psychiatrist she sees is unable to help with her rage and frustration. Her star pupil, realizing he will learn nothing more, leaves her. Her husband departs with his young secretary, and her accompanist dies. Her fierce desire to be alone in her pain alienates everybody except her faithful maid. She gives all her musical effects to a totter (an itinerant scrap merchant), who she asks into her bed as well. Watching a videotape of a concert triumph, she takes an overdose but the maid breaks in to try and save her. In an epilogue, which may be a dream, the psychiatrist has become a friend while her ex-husband and former pupil come back to see her, as does the ghost of her accompanist.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Duet for One](https://en.wikipedia.org/wiki/Duet_for_One) (CC BY-SA).

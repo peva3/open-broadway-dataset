@@ -1,30 +1,1112 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3029"
 title: "The Color Purple"
 slug: "the-color-purple-2005"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2005-12-01"
-closing_date: "2008-02-24"
-preview_date: null
-performances: 910
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2005-12-01"
+  closing: "2008-02-24"
+counts:
+  previews: null
+  performances: 910
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "2005-12-01"
+      end: "2008-02-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Young Harpo"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Angela Robinson"
+      person_id: "4986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Anika Ellis"
+      person_id: "5065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bahiyah Sayyed Gaines"
+      person_id: "8077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bobby Daye"
+      person_id: "12268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harpo"
+      performer: "Brandon Victor Dixon"
+      person_id: "12675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Church Soloist"
+      performer: "Carol Dennis"
+      person_id: "14706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief's Daughter"
+      performer: "Chantylla Johnson"
+      person_id: "15815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles Gray"
+      person_id: "16370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Corinne McFarlane"
+      person_id: "19776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Doug Eskew"
+      person_id: "25578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shug Avery"
+      performer: "Elisabeth Withers Mendes"
+      person_id: "29409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eric L Christian"
+      person_id: "31185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sofia"
+      performer: "Felicia P Fields"
+      person_id: "33586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Francesca Harper"
+      person_id: "34908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Grasan Kingsberry"
+      person_id: "41843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pa"
+      performer: "J C Montgomery"
+      person_id: "49305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pa"
+      performer: "JC Montgomery"
+      person_id: "49877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jamal Story"
+      person_id: "51118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Brown III"
+      person_id: "51260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Harkness"
+      person_id: "51620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jeannette I Bayardelle"
+      person_id: "54084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kenita R Miller"
+      person_id: "63268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kimberly Ann Harris"
+      person_id: "63839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mister"
+      performer: "Kingsley Leggs"
+      person_id: "63890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Squeak"
+      performer: "Krisha A Marcano"
+      person_id: "64120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Squeak"
+      performer: "Krisha Marcano"
+      person_id: "64121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Celie"
+      performer: "LaChanze"
+      person_id: "64465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "LaTrisa A Coleman"
+      person_id: "64475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lou Myers"
+      person_id: "68917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Church Lady/Jarene"
+      performer: "Maia Nkenge Wilson"
+      person_id: "71680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief"
+      performer: "Nathaniel Stampley"
+      person_id: "83977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nettie"
+      performer: "Renee Elise Goldsberry"
+      person_id: "92189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Stephanie Guiland Brown"
+      person_id: "101139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Church Lady/Darlene"
+      performer: "Virginia Ann Woodruff"
+      person_id: "107782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henrietta"
+      performer: "Zipporah G Gatling"
+      person_id: "112601"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Allee Willis"
+      person_id: "3733"
+    - department: "music"
+      role: "composer/lyricist"
+      name: "Allee Willis"
+      person_id: "3733"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Daryl Waters"
+      person_id: "21371"
+    - department: "music"
+      role: "orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "incidental music arranger"
+      name: "Kevin Stites"
+      person_id: "63724"
+    - department: "music"
+      role: "conductor"
+      name: "Linda Twine"
+      person_id: "67833"
+    - department: "direction"
+      role: "choreographer"
+      name: "Donald Byrd"
+      person_id: "24190"
+    - department: "direction"
+      role: "director"
+      name: "Gary Griffin"
+      person_id: "37706"
+    - department: "direction"
+      role: "fight director"
+      name: "J Steven White"
+      person_id: "49773"
+    - department: "direction"
+      role: "associate director"
+      name: "Nona Lloyd"
+      person_id: "85149"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Ruthlyn Salomons"
+      person_id: "97517"
+    - department: "design"
+      role: "make-up designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Benjamin Travis"
+      person_id: "9453"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "hair designer"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Christine Field"
+      person_id: "17921"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Jason Strangfeld"
+      person_id: "53194"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "sound designer"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Mark T Simpson"
+      person_id: "74817"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Michael McAleer"
+      person_id: "78950"
+    - department: "design"
+      role: "costume designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+  producers:
+    - role: "producer (world premiere)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Adam Zotovich"
+      person_id: "841"
+  crew:
+    - role: "stage manager"
+      name: "Glynn David Turner"
+      person_id: "41180"
+    - role: "assistant stage manager"
+      name: "Kelly Stillwell"
+      person_id: "63109"
+    - role: "production stage manager"
+      name: "Kristen Harris"
+      person_id: "64135"
+    - role: "production manager"
+      name: "Patrick Sullivan"
+      person_id: "87261"
+  orchestra:
+    - instrument: "bass"
+      performer: "Ben Brown"
+      person_id: "9150"
+      chair: null
+    - instrument: "trumpets"
+      performer: "Brian O'Flaherty"
+      person_id: "12923"
+      chair: null
+    - instrument: "drums/percussion"
+      performer: "Buddy Williams"
+      person_id: "13446"
+      chair: null
+    - instrument: "cello"
+      performer: "Clay C Ruede"
+      person_id: "18892"
+      chair: null
+    - instrument: "viola"
+      performer: "David Creswell"
+      person_id: "21644"
+      chair: null
+    - instrument: "trombones"
+      performer: "Jason Jackson"
+      person_id: "53139"
+      chair: null
+    - instrument: "keyboards"
+      performer: "Joseph Joubert"
+      person_id: "59705"
+      chair: null
+    - instrument: "woodwinds"
+      performer: "Les Scott"
+      person_id: "66611"
+      chair: null
+    - instrument: "violins"
+      performer: "Mineko Yajima"
+      person_id: "80233"
+      chair: null
+    - instrument: "guitar"
+      performer: "Steve Bargonetti"
+      person_id: "101475"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2005-11-06"
+  last_week: "2008-02-24"
+  weeks: 121
+  total_gross: 103992566
+  total_attendance: 1369564
+  total_performances: 910
+  average_ticket: 75.93
+  average_capacity_pct: 84.7
+  best_week: "2006-01-01"
+  best_week_gross: 1394446
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2005-11-06"
+      gross: 500500
+      attendance: 8665
+      capacity_pct: 71.51
+      performances: 0
+    - week: "2005-11-13"
+      gross: 499572
+      attendance: 8536
+      capacity_pct: 82.19
+      performances: 0
+    - week: "2005-11-20"
+      gross: 590901
+      attendance: 9798
+      capacity_pct: 81.47
+      performances: 0
+    - week: "2005-11-27"
+      gross: 764868
+      attendance: 10935
+      capacity_pct: 90.93
+      performances: 0
+    - week: "2005-12-04"
+      gross: 577270
+      attendance: 8942
+      capacity_pct: 74.36
+      performances: 4
+    - week: "2005-12-11"
+      gross: 869119
+      attendance: 12993
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2005-12-18"
+      gross: 992497
+      attendance: 13302
+      capacity_pct: 96.78
+      performances: 8
+    - week: "2005-12-25"
+      gross: 922449
+      attendance: 11023
+      capacity_pct: 91.66
+      performances: 7
+    - week: "2006-01-01"
+      gross: 1394446
+      attendance: 15407
+      capacity_pct: 99.64
+      performances: 9
+    - week: "2006-01-08"
+      gross: 985454
+      attendance: 13313
+      capacity_pct: 96.86
+      performances: 8
+    - week: "2006-01-15"
+      gross: 985315
+      attendance: 12041
+      capacity_pct: 87.61
+      performances: 8
+    - week: "2006-01-22"
+      gross: 904074
+      attendance: 11108
+      capacity_pct: 80.82
+      performances: 8
+    - week: "2006-01-29"
+      gross: 866469
+      attendance: 10907
+      capacity_pct: 79.36
+      performances: 8
+    - week: "2006-02-05"
+      gross: 810103
+      attendance: 10955
+      capacity_pct: 79.71
+      performances: 8
+    - week: "2006-02-12"
+      gross: 817658
+      attendance: 10645
+      capacity_pct: 77.45
+      performances: 8
+    - week: "2006-02-19"
+      gross: 977805
+      attendance: 12365
+      capacity_pct: 89.97
+      performances: 8
+    - week: "2006-02-26"
+      gross: 957138
+      attendance: 12826
+      capacity_pct: 93.32
+      performances: 8
+    - week: "2006-03-05"
+      gross: 870193
+      attendance: 11949
+      capacity_pct: 86.94
+      performances: 8
+    - week: "2006-03-12"
+      gross: 966113
+      attendance: 13051
+      capacity_pct: 94.96
+      performances: 8
+    - week: "2006-03-19"
+      gross: 1016106
+      attendance: 13442
+      capacity_pct: 97.8
+      performances: 8
+    - week: "2006-03-26"
+      gross: 1006776
+      attendance: 13024
+      capacity_pct: 94.76
+      performances: 8
+    - week: "2006-04-02"
+      gross: 978360
+      attendance: 13043
+      capacity_pct: 94.9
+      performances: 8
+    - week: "2006-04-09"
+      gross: 969691
+      attendance: 12857
+      capacity_pct: 93.55
+      performances: 8
+    - week: "2006-04-16"
+      gross: 1080582
+      attendance: 13392
+      capacity_pct: 97.44
+      performances: 8
+    - week: "2006-04-23"
+      gross: 1081564
+      attendance: 13498
+      capacity_pct: 98.21
+      performances: 8
+    - week: "2006-04-30"
+      gross: 997810
+      attendance: 12664
+      capacity_pct: 92.14
+      performances: 8
+    - week: "2006-05-07"
+      gross: 950557
+      attendance: 12036
+      capacity_pct: 87.57
+      performances: 8
+    - week: "2006-05-14"
+      gross: 1017442
+      attendance: 12676
+      capacity_pct: 92.23
+      performances: 8
+    - week: "2006-05-21"
+      gross: 1040240
+      attendance: 12775
+      capacity_pct: 92.95
+      performances: 8
+    - week: "2006-05-28"
+      gross: 1072963
+      attendance: 13238
+      capacity_pct: 96.32
+      performances: 8
+    - week: "2006-06-04"
+      gross: 1006822
+      attendance: 12821
+      capacity_pct: 93.28
+      performances: 8
+    - week: "2006-06-11"
+      gross: 1037954
+      attendance: 12878
+      capacity_pct: 93.7
+      performances: 8
+    - week: "2006-06-18"
+      gross: 1102943
+      attendance: 13525
+      capacity_pct: 98.41
+      performances: 8
+    - week: "2006-06-25"
+      gross: 1123021
+      attendance: 13569
+      capacity_pct: 98.73
+      performances: 8
+    - week: "2006-07-02"
+      gross: 1134729
+      attendance: 13554
+      capacity_pct: 98.62
+      performances: 8
+    - week: "2006-07-09"
+      gross: 1107373
+      attendance: 13523
+      capacity_pct: 98.39
+      performances: 8
+    - week: "2006-07-16"
+      gross: 1143888
+      attendance: 13638
+      capacity_pct: 99.23
+      performances: 8
+    - week: "2006-07-23"
+      gross: 1152191
+      attendance: 13684
+      capacity_pct: 99.56
+      performances: 8
+    - week: "2006-07-30"
+      gross: 1154209
+      attendance: 13725
+      capacity_pct: 99.86
+      performances: 8
+    - week: "2006-08-06"
+      gross: 1155492
+      attendance: 13710
+      capacity_pct: 99.75
+      performances: 8
+    - week: "2006-08-13"
+      gross: 1126925
+      attendance: 13667
+      capacity_pct: 99.44
+      performances: 8
+    - week: "2006-08-20"
+      gross: 1106609
+      attendance: 13525
+      capacity_pct: 98.41
+      performances: 8
+    - week: "2006-08-27"
+      gross: 1128988
+      attendance: 13657
+      capacity_pct: 99.37
+      performances: 8
+    - week: "2006-09-03"
+      gross: 1104819
+      attendance: 13117
+      capacity_pct: 95.44
+      performances: 8
+    - week: "2006-09-10"
+      gross: 941925
+      attendance: 11790
+      capacity_pct: 85.78
+      performances: 8
+    - week: "2006-09-17"
+      gross: 922022
+      attendance: 11556
+      capacity_pct: 84.08
+      performances: 8
+    - week: "2006-09-24"
+      gross: 938537
+      attendance: 11745
+      capacity_pct: 85.46
+      performances: 8
+    - week: "2006-10-01"
+      gross: 963350
+      attendance: 12162
+      capacity_pct: 88.49
+      performances: 8
+    - week: "2006-10-08"
+      gross: 1026121
+      attendance: 12673
+      capacity_pct: 92.21
+      performances: 8
+    - week: "2006-10-15"
+      gross: 1036525
+      attendance: 12667
+      capacity_pct: 92.16
+      performances: 8
+    - week: "2006-10-22"
+      gross: 980857
+      attendance: 12308
+      capacity_pct: 89.55
+      performances: 8
+    - week: "2006-10-29"
+      gross: 952970
+      attendance: 12260
+      capacity_pct: 89.2
+      performances: 8
+    - week: "2006-11-05"
+      gross: 825866
+      attendance: 10707
+      capacity_pct: 77.9
+      performances: 8
+    - week: "2006-11-12"
+      gross: 944614
+      attendance: 12176
+      capacity_pct: 88.59
+      performances: 8
+    - week: "2006-11-19"
+      gross: 878363
+      attendance: 11630
+      capacity_pct: 84.62
+      performances: 8
+    - week: "2006-11-26"
+      gross: 908419
+      attendance: 10430
+      capacity_pct: 75.89
+      performances: 8
+    - week: "2006-12-03"
+      gross: 843796
+      attendance: 11223
+      capacity_pct: 81.66
+      performances: 8
+    - week: "2006-12-10"
+      gross: 870641
+      attendance: 11639
+      capacity_pct: 84.68
+      performances: 8
+    - week: "2006-12-17"
+      gross: 767554
+      attendance: 10608
+      capacity_pct: 77.18
+      performances: 8
+    - week: "2006-12-24"
+      gross: 738700
+      attendance: 11180
+      capacity_pct: 92.97
+      performances: 7
+    - week: "2006-12-31"
+      gross: 1147115
+      attendance: 12999
+      capacity_pct: 84.07
+      performances: 9
+    - week: "2007-01-07"
+      gross: 648157
+      attendance: 9520
+      capacity_pct: 69.27
+      performances: 8
+    - week: "2007-01-14"
+      gross: 724294
+      attendance: 10317
+      capacity_pct: 75.07
+      performances: 8
+    - week: "2007-01-21"
+      gross: 481855
+      attendance: 7013
+      capacity_pct: 51.03
+      performances: 8
+    - week: "2007-01-28"
+      gross: 499541
+      attendance: 7353
+      capacity_pct: 53.5
+      performances: 8
+    - week: "2007-02-04"
+      gross: 484341
+      attendance: 7944
+      capacity_pct: 57.8
+      performances: 8
+    - week: "2007-02-11"
+      gross: 579215
+      attendance: 9395
+      capacity_pct: 68.36
+      performances: 8
+    - week: "2007-02-18"
+      gross: 689806
+      attendance: 9317
+      capacity_pct: 67.79
+      performances: 8
+    - week: "2007-02-25"
+      gross: 769287
+      attendance: 12154
+      capacity_pct: 88.43
+      performances: 8
+    - week: "2007-03-04"
+      gross: 686063
+      attendance: 11012
+      capacity_pct: 80.12
+      performances: 8
+    - week: "2007-03-11"
+      gross: 716623
+      attendance: 11091
+      capacity_pct: 80.7
+      performances: 8
+    - week: "2007-03-18"
+      gross: 718899
+      attendance: 11177
+      capacity_pct: 81.32
+      performances: 8
+    - week: "2007-03-25"
+      gross: 795171
+      attendance: 11983
+      capacity_pct: 87.19
+      performances: 8
+    - week: "2007-04-01"
+      gross: 770431
+      attendance: 11138
+      capacity_pct: 81.04
+      performances: 8
+    - week: "2007-04-08"
+      gross: 817125
+      attendance: 12391
+      capacity_pct: 90.16
+      performances: 8
+    - week: "2007-04-15"
+      gross: 1183723
+      attendance: 13467
+      capacity_pct: 97.98
+      performances: 8
+    - week: "2007-04-22"
+      gross: 1047073
+      attendance: 12524
+      capacity_pct: 91.12
+      performances: 8
+    - week: "2007-04-29"
+      gross: 946606
+      attendance: 11589
+      capacity_pct: 84.32
+      performances: 8
+    - week: "2007-05-06"
+      gross: 885941
+      attendance: 11143
+      capacity_pct: 81.08
+      performances: 8
+    - week: "2007-05-13"
+      gross: 1020793
+      attendance: 12203
+      capacity_pct: 88.79
+      performances: 8
+    - week: "2007-05-20"
+      gross: 1016304
+      attendance: 12304
+      capacity_pct: 89.52
+      performances: 8
+    - week: "2007-05-27"
+      gross: 1083680
+      attendance: 13111
+      capacity_pct: 95.39
+      performances: 8
+    - week: "2007-06-03"
+      gross: 882883
+      attendance: 11130
+      capacity_pct: 80.98
+      performances: 8
+    - week: "2007-06-10"
+      gross: 903218
+      attendance: 11397
+      capacity_pct: 82.92
+      performances: 8
+    - week: "2007-06-17"
+      gross: 946342
+      attendance: 11917
+      capacity_pct: 86.71
+      performances: 8
+    - week: "2007-06-24"
+      gross: 1029992
+      attendance: 12908
+      capacity_pct: 93.92
+      performances: 8
+    - week: "2007-07-01"
+      gross: 926854
+      attendance: 12090
+      capacity_pct: 87.97
+      performances: 8
+    - week: "2007-07-08"
+      gross: 903527
+      attendance: 12444
+      capacity_pct: 90.54
+      performances: 8
+    - week: "2007-07-15"
+      gross: 974904
+      attendance: 12280
+      capacity_pct: 89.35
+      performances: 8
+    - week: "2007-07-22"
+      gross: 926764
+      attendance: 11640
+      capacity_pct: 84.69
+      performances: 8
+    - week: "2007-07-29"
+      gross: 865975
+      attendance: 11323
+      capacity_pct: 82.39
+      performances: 8
+    - week: "2007-08-05"
+      gross: 1044382
+      attendance: 13159
+      capacity_pct: 95.74
+      performances: 8
+    - week: "2007-08-12"
+      gross: 1004966
+      attendance: 13047
+      capacity_pct: 94.93
+      performances: 8
+    - week: "2007-08-19"
+      gross: 896868
+      attendance: 11420
+      capacity_pct: 83.09
+      performances: 8
+    - week: "2007-08-26"
+      gross: 966826
+      attendance: 12143
+      capacity_pct: 88.35
+      performances: 8
+    - week: "2007-09-02"
+      gross: 976236
+      attendance: 11969
+      capacity_pct: 87.09
+      performances: 8
+    - week: "2007-09-09"
+      gross: 684612
+      attendance: 9283
+      capacity_pct: 67.54
+      performances: 8
+    - week: "2007-09-16"
+      gross: 773771
+      attendance: 10677
+      capacity_pct: 77.68
+      performances: 8
+    - week: "2007-09-23"
+      gross: 809866
+      attendance: 11233
+      capacity_pct: 81.73
+      performances: 8
+    - week: "2007-09-30"
+      gross: 733073
+      attendance: 10021
+      capacity_pct: 72.91
+      performances: 8
+    - week: "2007-10-07"
+      gross: 872163
+      attendance: 11478
+      capacity_pct: 83.51
+      performances: 8
+    - week: "2007-10-14"
+      gross: 748722
+      attendance: 10264
+      capacity_pct: 74.68
+      performances: 8
+    - week: "2007-10-21"
+      gross: 862935
+      attendance: 11838
+      capacity_pct: 86.13
+      performances: 8
+    - week: "2007-10-28"
+      gross: 788546
+      attendance: 10924
+      capacity_pct: 79.48
+      performances: 8
+    - week: "2007-11-04"
+      gross: 795211
+      attendance: 11335
+      capacity_pct: 82.47
+      performances: 8
+    - week: "2007-11-11"
+      gross: 345244
+      attendance: 5717
+      capacity_pct: 83.19
+      performances: 4
+    - week: "2007-11-18"
+      gross: 0
+      attendance: 0
+      capacity_pct: 0.0
+      performances: 0
+    - week: "2007-11-25"
+      gross: 0
+      attendance: 0
+      capacity_pct: 0.0
+      performances: 0
+    - week: "2007-12-02"
+      gross: 549501
+      attendance: 7802
+      capacity_pct: 75.69
+      performances: 6
+    - week: "2007-12-09"
+      gross: 639317
+      attendance: 9557
+      capacity_pct: 69.54
+      performances: 8
+    - week: "2007-12-16"
+      gross: 663030
+      attendance: 9839
+      capacity_pct: 71.59
+      performances: 8
+    - week: "2007-12-23"
+      gross: 695264
+      attendance: 10561
+      capacity_pct: 76.84
+      performances: 8
+    - week: "2007-12-30"
+      gross: 1004321
+      attendance: 11266
+      capacity_pct: 72.86
+      performances: 9
+    - week: "2008-01-06"
+      gross: 770006
+      attendance: 8413
+      capacity_pct: 69.96
+      performances: 7
+    - week: "2008-01-13"
+      gross: 388937
+      attendance: 6307
+      capacity_pct: 45.89
+      performances: 8
+    - week: "2008-01-20"
+      gross: 477154
+      attendance: 8576
+      capacity_pct: 62.4
+      performances: 8
+    - week: "2008-01-27"
+      gross: 436895
+      attendance: 8122
+      capacity_pct: 59.09
+      performances: 8
+    - week: "2008-02-03"
+      gross: 407422
+      attendance: 7342
+      capacity_pct: 53.42
+      performances: 8
+    - week: "2008-02-10"
+      gross: 443615
+      attendance: 7796
+      capacity_pct: 56.72
+      performances: 8
+    - week: "2008-02-17"
+      gross: 735311
+      attendance: 11652
+      capacity_pct: 84.78
+      performances: 8
+    - week: "2008-02-24"
+      gross: 815612
+      attendance: 12796
+      capacity_pct: 93.1
+      performances: 8
+wikipedia:
+  title: "The Color Purple (musical)"
+  url: "https://en.wikipedia.org/wiki/The_Color_Purple_%28musical%29"
+  pageid: 7511653
+  match_score: 13
+  summary: "The Color Purple is a musical with music and lyrics by Brenda Russell, Allee Willis, and Stephen Bray, and book by Marsha Norman. Based on the 1982 novel The Color Purple by Alice Walker and its 1985 film adaptation, the musical follows the journey of Celie, an African American woman in the American South from the early to mid-20th century.\nThe original Broadway production ran from 2005 to 2008, earning eleven Tony Award nominations in 2006. An enthusiastically acclaimed Broadway revival opened in late 2015 and ran through early 2017, winning two 2016 Tony Awards—including Best Revival of a Musical.\nA film adaptation of the musical was released on December 25, 2023."
+  plot: "On a Sunday morning in 1909, fourteen-year-old Celie – who has had one child by her father Alphonso and is now pregnant with her second – plays a clapping game with her younger sister Nettie (\"Huckleberry Pie\"). While attending services with the other members of their rural Georgia community, Celie goes into labor and is dragged out of the church as the congregation quietly looks on (\"Mysterious Ways\"). After Celie gives birth to a son, her father takes the child away and bluntly tells her he is going to get rid of it like the last one. Celie quietly says goodbye to her newborn and asks God for a sign (\"Somebody Gonna Love You\").\nFour years later, local farmer and widower Albert \"Mister\" Johnson approaches Alphonso and asks permission to marry one of his daughters. Alphonso agrees, offering him Celie, instead of Nettie, and throwing a cow into the bargain. Although the girls promise never to be separated, Celie goes with Mister to save Nettie's dreams of becoming a teacher (\"Our Prayer\"). The local Church Ladies cluck their approval (\"That Fine Mister\") while Mister's field hands introduce Celie to a life of hard work (\"Big Dog\").\nOne day, Nettie arrives, explaining that she is tired of Alphonso's lecherous attentions and asking if she can stay. Mister agrees, but later attacks Nettie while she is walking to school. She fights back, prompting Mister to kick her out (\"Mister / Nettie\"). Celie protests, but Mister swears they will never see each other again. As she leaves Mister's property, Nettie promises to write to Celie. But when she goes to the mailbox the next day, Mister slams the mailbox shut, threatening to kill her if he ever sees her touch it (\"Lily of the Field\").\nIn 1920, Mister's son Harpo brings home Sofia, a strong-willed woman whom he later marries (\"Dear God - Sofia\"). When he complains that he is tired of Sofia bossing him around, Mister and Celie tell him the only way to get her to listen is to beat her. Harpo attempts to do so but ends up being beaten by Sofia (\"A Tree Named Sofia\"). After confronting Celie, Sofia learns the extent of Mister's cruelty and tells Celie to stand up for herself before leaving home to spend time with her sisters (\"Hell No!\").\nHarpo decides to turn his house into a juke joint and engages in an affair with a waitress named Squeak, who moves in with him (\"Brown Betty\"). Sometime later, the community prepares for the arrival of jazz singer Shug Avery, who is revealed to be Mister's longtime lover (\"Shug Avery Comin' to Town\"). But when Shug arrives with her band, she is in such bad shape that Celie nurses her back to health despite local disapproval (\"All We've Got to Say\").\nWhile tailoring a dress for Shug's debut, Celie experiences feelings of warmth and tenderness for the first time (\"Dear God - Shug\"). Shug, meanwhile, learns more about Celie's relationship with Mister and encourages her to find her inner strength (\"Too Beautiful for Words\"').\nThat night, at Harpo's Juke Joint, Shug brings down the house with a raucous blues number (\"Push Da Button\"). Sofia arrives with her new boyfriend Buster and dances with Harpo, prompting Squeak to pick a fight with her (\"Uh-Oh!\"). The fight eventually escalates into a bar brawl, prompting Shug and Celie to escape.\nAfter returning to Mister's house, Shug and Celie explore their newfound relationship (\"What About Love?\"). Shug uncovers several letters for Celie that have come from Africa. Celie recognizes Nettie's handwriting and realizes her sister is alive (\"Act I Finale\").\n\nWhile reading the letters that Mister has hidden from her, Celie learns Nettie is in Africa and is living with the missionary family that adopted her children (\"African Homeland\"). In Georgia, Sofia is arrested for assaulting the mayor after refusing to work for his wife. When Celie goes to visit her, she learns Sofia will serve out her sentence in the Mayor's custody.\nIn 1932, Shug brings her lover Grady over for Easter. After learning the extent of Celie's anger …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Color Purple
 
 *Original musical · opened 01 December 2005 at the Broadway Theatre (Broadway), New York*
+
+## Summary
+
+The Color Purple is a musical with music and lyrics by Brenda Russell, Allee Willis, and Stephen Bray, and book by Marsha Norman. Based on the 1982 novel The Color Purple by Alice Walker and its 1985 film adaptation, the musical follows the journey of Celie, an African American woman in the American South from the early to mid-20th century.
+The original Broadway production ran from 2005 to 2008, earning eleven Tony Award nominations in 2006. An enthusiastically acclaimed Broadway revival opened in late 2015 and ran through early 2017, winning two 2016 Tony Awards—including Best Revival of a Musical.
+A film adaptation of the musical was released on December 25, 2023.
 
 ## Run
 
@@ -34,8 +1116,14 @@ sources:
 | Previewed from | — |
 | Closed | 2008-02-24 |
 | Performances | 910 |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,19 +1135,42 @@ sources:
 | Church Lady/Darlene | Virginia Ann Woodruff |
 | Church Lady/Jarene | Maia Nkenge Wilson |
 | Church Soloist | Carol Dennis |
-| Ensemble | Angela Robinson, Anika Ellis, Bahiyah Sayyed Gaines, Charles Gray, Doug Eskew, Francesca Harper, Grasan Kingsberry, Jamal Story, James Brown III, James Harkness, Kenita R Miller, Kimberly Ann Harris, LaTrisa A Coleman, Lou Myers |
+| Ensemble | Charles Gray |
+| Ensemble | Doug Eskew |
+| Ensemble | Francesca Harper |
+| Ensemble | Grasan Kingsberry |
+| Ensemble | Angela Robinson |
+| Ensemble | Anika Ellis |
+| Ensemble | Jamal Story |
+| Ensemble | James Brown III |
+| Ensemble | James Harkness |
+| Ensemble | Kenita R Miller |
+| Ensemble | Kimberly Ann Harris |
+| Ensemble | LaTrisa A Coleman |
+| Ensemble | Lou Myers |
+| Ensemble | Bahiyah Sayyed Gaines |
 | Harpo | Brandon Victor Dixon |
 | Henrietta | Zipporah G Gatling |
 | Mister | Kingsley Leggs |
 | Nettie | Renee Elise Goldsberry |
-| Pa | J C Montgomery, JC Montgomery |
-| Performer | Bobby Daye, Corinne McFarlane, Eric L Christian, Jeannette I Bayardelle, Stephanie Guiland Brown |
+| Pa | J C Montgomery |
+| Pa | JC Montgomery |
+| Performer | Stephanie Guiland Brown |
+| Performer | Bobby Daye |
+| Performer | Corinne McFarlane |
+| Performer | Eric L Christian |
+| Performer | Jeannette I Bayardelle |
 | Shug Avery | Elisabeth Withers Mendes |
 | Sofia | Felicia P Fields |
-| Squeak | Krisha A Marcano, Krisha Marcano |
+| Squeak | Krisha A Marcano |
+| Squeak | Krisha Marcano |
 | Young Harpo | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -155,16 +1266,56 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | synthesizer programmer | Bruce Samuels |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 121 |
+| First report | 2005-11-06 |
+| Last report | 2008-02-24 |
+| Total gross | $103,992,566 |
+| Paid attendance | 1,369,564 |
+| Reported performances | 910 |
+| Average ticket | $75.93 |
+| Average capacity | 84.7% |
+| Best week | 2006-01-01 · $1,394,446 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+On a Sunday morning in 1909, fourteen-year-old Celie – who has had one child by her father Alphonso and is now pregnant with her second – plays a clapping game with her younger sister Nettie ("Huckleberry Pie"). While attending services with the other members of their rural Georgia community, Celie goes into labor and is dragged out of the church as the congregation quietly looks on ("Mysterious Ways"). After Celie gives birth to a son, her father takes the child away and bluntly tells her he is going to get rid of it like the last one. Celie quietly says goodbye to her newborn and asks God for a sign ("Somebody Gonna Love You").
+Four years later, local farmer and widower Albert "Mister" Johnson approaches Alphonso and asks permission to marry one of his daughters. Alphonso agrees, offering him Celie, instead of Nettie, and throwing a cow into the bargain. Although the girls promise never to be separated, Celie goes with Mister to save Nettie's dreams of becoming a teacher ("Our Prayer"). The local Church Ladies cluck their approval ("That Fine Mister") while Mister's field hands introduce Celie to a life of hard work ("Big Dog").
+One day, Nettie arrives, explaining that she is tired of Alphonso's lecherous attentions and asking if she can stay. Mister agrees, but later attacks Nettie while she is walking to school. She fights back, prompting Mister to kick her out ("Mister / Nettie"). Celie protests, but Mister swears they will never see each other again. As she leaves Mister's property, Nettie promises to write to Celie. But when she goes to the mailbox the next day, Mister slams the mailbox shut, threatening to kill her if he ever sees her touch it ("Lily of the Field").
+In 1920, Mister's son Harpo brings home Sofia, a strong-willed woman whom he later marries ("Dear God - Sofia"). When he complains that he is tired of Sofia bossing him around, Mister and Celie tell him the only way to get her to listen is to beat her. Harpo attempts to do so but ends up being beaten by Sofia ("A Tree Named Sofia"). After confronting Celie, Sofia learns the extent of Mister's cruelty and tells Celie to stand up for herself before leaving home to spend time with her sisters ("Hell No!").
+Harpo decides to turn his house into a juke joint and engages in an affair with a waitress named Squeak, who moves in with him ("Brown Betty"). Sometime later, the community prepares for the arrival of jazz singer Shug Avery, who is revealed to be Mister's longtime lover ("Shug Avery Comin' to Town"). But when Shug arrives with her band, she is in such bad shape that Celie nurses her back to health despite local disapproval ("All We've Got to Say").
+While tailoring a dress for Shug's debut, Celie experiences feelings of warmth and tenderness for the first time ("Dear God - Shug"). Shug, meanwhile, learns more about Celie's relationship with Mister and encourages her to find her inner strength ("Too Beautiful for Words"').
+That night, at Harpo's Juke Joint, Shug brings down the house with a raucous blues number ("Push Da Button"). Sofia arrives with her new boyfriend Buster and dances with Harpo, prompting Squeak to pick a fight with her ("Uh-Oh!"). The fight eventually escalates into a bar brawl, prompting Shug and Celie to escape.
+After returning to Mister's house, Shug and Celie explore their newfound relationship ("What About Love?"). Shug uncovers several letters for Celie that have come from Africa. Celie recognizes Nettie's handwriting and realizes her sister is alive ("Act I Finale").
+
+While reading the letters that Mister has hidden from her, Celie learns Nettie is in Africa and is living with the missionary family that adopted her children ("African Homeland"). In Georgia, Sofia is arrested for assaulting the mayor after refusing to work for his wife. When Celie goes to visit her, she learns Sofia will serve out her sentence in the Mayor's custody.
+In 1932, Shug brings her lover Grady over for Easter. After learning the extent of Celie's anger …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Color Purple (musical)](https://en.wikipedia.org/wiki/The_Color_Purple_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

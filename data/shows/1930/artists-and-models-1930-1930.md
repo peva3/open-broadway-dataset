@@ -1,30 +1,242 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3294"
 title: "Artists and Models [1930]"
 slug: "artists-and-models-1930-1930"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1930-06-10"
-closing_date: null
-preview_date: null
-performances: 55
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Majestic Theatre"
-  city: "New York"
-  id: "5052"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1930-06-10"
+  closing: null
+counts:
+  previews: null
+  performances: 55
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Majestic Theatre (Broadway)"
+      city: "New York"
+      start: "1930-06-10"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Aileen Stanley"
+      person_id: "1470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Archie Roberts"
+      person_id: "6480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dolores De Monde"
+      person_id: "23795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "George Hassell"
+      person_id: "38874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Halfred Young"
+      person_id: "42969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Harry Welsh"
+      person_id: "44511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kay McKay"
+      person_id: "62862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kay Simmons"
+      person_id: "62881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mary Adams"
+      person_id: "75504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Florence"
+      person_id: "80706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Naomi Johnson"
+      person_id: "83672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Paul Pierce"
+      person_id: "87908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rath Brothers"
+      person_id: "91441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rosemary Deering"
+      person_id: "96274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Schrode  Harris"
+      person_id: "98910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Stanley Harrison"
+      person_id: "100888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Terry Horne"
+      person_id: "103550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Vera Pearce"
+      person_id: "106921"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Harold Stern"
+      person_id: "43441"
+    - department: "direction"
+      role: "director"
+      name: "Frank Smithson"
+      person_id: "35969"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Artists and Models"
+  url: "https://en.wikipedia.org/wiki/Artists_and_Models"
+  pageid: 6742643
+  match_score: 4
+  summary: "Artists and Models is a 1955 American musical romantic comedy film in VistaVision directed by Frank Tashlin, marking Martin and Lewis's 14th feature together as a team. The film co-stars Shirley MacLaine and Dorothy Malone, with Eva Gabor and Anita Ekberg appearing in brief roles."
+  plot: "Rick Todd is a struggling painter and smooth-talking ladies' man. His goofy young roommate Eugene Fullstack is an aspiring children's author who has a passion for comic books, especially those of the mysterious and sexy \"Bat Lady\".\nEach night, Eugene has horrific screaming nightmares inspired by those ultra-violent comics, which he describes aloud in his sleep. They are about the bizarre bird-like superhero \"Vincent the Vulture\" who is, according to Eugene's nocturnal babblings, the \"defender of truth and liberty and a member of the Audubon Society\" and is \"half-boy, half-man, half-bird with feathers growing out of every pore\" and a \"tail full of jet propulsion\". Also known as \"Vultureman\" or more simply \"The Vulture\", the golden helmeted hero soars through space from his \"homogenized space station\" orbiting the Milky Way to battle his shapely but sadistic purple-eyed archenemy \"Zuba the Magnificent\", who hates Vincent because \"she's allergic to his feathers\" and who enjoys blasting big \"oooozing\" holes into his highly resilient flying form (\"It'll take more than that to stop me!\") with her \"atomic pivot gun\".\nA neighbor in their apartment building, Abigail Parker, is a professional artist who works for a New York comic book company called Murdock Publishing and is the creator of the \"Bat Lady\". Her energetic horoscope-obsessed roommate is Bessie Sparrowbush, who is secretary to her publisher Mr. Murdock and Abigail's model for the flying bat-masked superheroine. Bessie develops a crush on Eugene, who is unaware that she is his beloved \"Bat Lady\" in the flesh.\nAbigail becomes frustrated at work at the increasingly lurid and bloodthirsty stories the money-hungry Murdock demands. She quits to become an anti-comics activist, dragging Eugene into her crusade as an example of how trashy comic books can warp impressionable minds at the same time that Rick gets a job with the company after pitching the adventures of \"Vincent the Vulture\" from Eugene's dreams. Rick attains success at his new job, but after falling for Abigail he keeps his work a secret from both her and Eugene.\nUnbeknownst to all, Eugene's dreams also contain the real top-secret rocket formula \"X34 minus 5R1 plus 6-X36\" that Rick publishes in his stories. With spies all around them, they manage to entertain at the annual \"Artists and Models Ball\" and capture the enemy, preserving national security."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Artists and Models [1930]
 
 *Original musical · opened 10 June 1930 at the Majestic Theatre (Broadway), New York*
+
+## Summary
+
+Artists and Models is a 1955 American musical romantic comedy film in VistaVision directed by Frank Tashlin, marking Martin and Lewis's 14th feature together as a team. The film co-stars Shirley MacLaine and Dorothy Malone, with Eva Gabor and Anita Ekberg appearing in brief roles.
 
 ## Run
 
@@ -34,16 +246,43 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 55 |
-| Theatre | Majestic Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Majestic Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Aileen Stanley, Archie Roberts, Dolores De Monde, Florence, George Hassell, Halfred Young, Harry Welsh, Kay McKay, Kay Simmons, Mary Adams, Naomi Johnson, Paul Pierce, Rath Brothers, Rosemary Deering, Schrode  Harris, Stanley Harrison, Terry Horne, Vera Pearce |
+| Performer | Stanley Harrison |
+| Performer | Terry Horne |
+| Performer | Vera Pearce |
+| Performer | Aileen Stanley |
+| Performer | Dolores De Monde |
+| Performer | George Hassell |
+| Performer | Halfred Young |
+| Performer | Harry Welsh |
+| Performer | Kay McKay |
+| Performer | Kay Simmons |
+| Performer | Archie Roberts |
+| Performer | Mary Adams |
+| Performer | Florence |
+| Performer | Naomi Johnson |
+| Performer | Paul Pierce |
+| Performer | Rath Brothers |
+| Performer | Rosemary Deering |
+| Performer | Schrode  Harris |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -57,25 +296,62 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Frank Smithson |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Rick Todd is a struggling painter and smooth-talking ladies' man. His goofy young roommate Eugene Fullstack is an aspiring children's author who has a passion for comic books, especially those of the mysterious and sexy "Bat Lady".
+Each night, Eugene has horrific screaming nightmares inspired by those ultra-violent comics, which he describes aloud in his sleep. They are about the bizarre bird-like superhero "Vincent the Vulture" who is, according to Eugene's nocturnal babblings, the "defender of truth and liberty and a member of the Audubon Society" and is "half-boy, half-man, half-bird with feathers growing out of every pore" and a "tail full of jet propulsion". Also known as "Vultureman" or more simply "The Vulture", the golden helmeted hero soars through space from his "homogenized space station" orbiting the Milky Way to battle his shapely but sadistic purple-eyed archenemy "Zuba the Magnificent", who hates Vincent because "she's allergic to his feathers" and who enjoys blasting big "oooozing" holes into his highly resilient flying form ("It'll take more than that to stop me!") with her "atomic pivot gun".
+A neighbor in their apartment building, Abigail Parker, is a professional artist who works for a New York comic book company called Murdock Publishing and is the creator of the "Bat Lady". Her energetic horoscope-obsessed roommate is Bessie Sparrowbush, who is secretary to her publisher Mr. Murdock and Abigail's model for the flying bat-masked superheroine. Bessie develops a crush on Eugene, who is unaware that she is his beloved "Bat Lady" in the flesh.
+Abigail becomes frustrated at work at the increasingly lurid and bloodthirsty stories the money-hungry Murdock demands. She quits to become an anti-comics activist, dragging Eugene into her crusade as an example of how trashy comic books can warp impressionable minds at the same time that Rick gets a job with the company after pitching the adventures of "Vincent the Vulture" from Eugene's dreams. Rick attains success at his new job, but after falling for Abigail he keeps his work a secret from both her and Eugene.
+Unbeknownst to all, Eugene's dreams also contain the real top-secret rocket formula "X34 minus 5R1 plus 6-X36" that Rick publishes in his stories. With spies all around them, they manage to entertain at the annual "Artists and Models Ball" and capture the enemy, preserving national security.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Artists and Models](https://en.wikipedia.org/wiki/Artists_and_Models) (CC BY-SA).

@@ -1,30 +1,323 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2873"
 title: "The Five O'Clock Girl"
 slug: "the-five-o-clock-girl-1981"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1981-01-28"
-closing_date: "1981-02-08"
-preview_date: null
-performances: 14
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Hayes Theatre"
-  city: "New York"
-  id: "5236"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1981-01-28"
+  closing: "1981-02-08"
+counts:
+  previews: null
+  performances: 14
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hayes Theatre"
+      city: "New York"
+      start: "1981-01-28"
+      end: "1981-02-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ethel/Molly"
+      performer: "Annette Michelle"
+      person_id: "5989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ronnie Webb"
+      performer: "Barry Preston"
+      person_id: "8584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maisie"
+      performer: "Carla Farnsworth Webb"
+      person_id: "14423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Danute Debney"
+      person_id: "21225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polly"
+      performer: "Debra Grimm"
+      person_id: "22732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cora Wainwright"
+      performer: "Dee Hoty"
+      person_id: "22768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective"
+      performer: "G Brandon Allen"
+      person_id: "37273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Gary Kirsch"
+      person_id: "37724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pete"
+      performer: "James Homan"
+      person_id: "51659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bunnie"
+      performer: "Jean McLaughlin"
+      person_id: "53666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jules"
+      performer: "Jonathan Aronson"
+      person_id: "59092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patricia Brown"
+      performer: "Lisby Larson"
+      person_id: "68072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsie"
+      performer: "Lora Jeanne Martens"
+      person_id: "68503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Snow"
+      performer: "Pat Stanley"
+      person_id: "86870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rodney"
+      performer: "Richard Ruth"
+      person_id: "93105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Rabin"
+      person_id: "94695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Rodney Pridgen"
+      person_id: "95316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gerald Brooks"
+      performer: "Roger Rathburn"
+      person_id: "95454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Irene"
+      performer: "Sheila Smith"
+      person_id: "99652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hudgins"
+      performer: "Ted Pugh"
+      person_id: "103265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeanie"
+      performer: "Teri Corcoran"
+      person_id: "103467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jasper Cobb"
+      performer: "Timothy Wallace"
+      person_id: "105111"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Bert Kalmar"
+      person_id: "9878"
+    - department: "music"
+      role: "composer"
+      name: "Harry Ruby"
+      person_id: "44357"
+    - department: "music"
+      role: "musical director"
+      name: "Lynn Crigler"
+      person_id: "70421"
+    - department: "music"
+      role: "orchestrator"
+      name: "Russell Warner"
+      person_id: "97010"
+    - department: "direction"
+      role: "choreographer"
+      name: "Dan Siretta"
+      person_id: "20749"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Larry McMillian"
+      person_id: "64751"
+    - department: "direction"
+      role: "director"
+      name: "Sue Lawless"
+      person_id: "101934"
+    - department: "design"
+      role: "lighting designer"
+      name: "Craig Miller"
+      person_id: "19981"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "costume designer"
+      name: "Nanzi Adzima"
+      person_id: "83654"
+    - department: "design"
+      role: "sound designer"
+      name: "Richard Fitzgerald"
+      person_id: "92720"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Roger H Hess"
+      person_id: "95391"
+  crew:
+    - role: "assistant stage manager"
+      name: "Danute Debney"
+      person_id: "21225"
+    - role: "production stage manager"
+      name: "John J Bonanni"
+      person_id: "57788"
+    - role: "stage manager"
+      name: "Peter Weicker"
+      person_id: "89468"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Five O'Clock Girl"
+  url: "https://en.wikipedia.org/wiki/The_Five_O%27Clock_Girl"
+  pageid: 23458694
+  match_score: 9
+  summary: "The Five O'Clock Girl is a musical with a book by Guy Bolton and Fred Thompson, music by Harry Ruby, and lyrics by Bert Kalmar. Set in New York City and South Hampton, Long Island, it focuses on wealthy Beekman Place playboy Gerald Brooks and impoverished shopgirl Patricia Brown, who become acquainted with each other via a series of anonymous five o'clock phone conversations.\nThe original Broadway production opened at the 44th Street Theatre on October 10, 1927. On April 16, 1928, it transferred to the Shubert Theatre, where it completed its total run of 280 performances on June 2. Directed by John Harwood and choreographed by Jack Haskell, it starred Oscar Shaw as Gerald Brooks, Mary Eaton as Patricia Brown, Pert Kelton as Susan Snow, and Danny Dare as Ronnie Webb. Costume design was by Charles LeMaire, and Norman Bel Geddes was the scenic designer.\nA West End production opened at the London Hippodrome on March 21, 1929.\nThe musical was staged at the Goodspeed Opera House in East Haddam, Connecticut and the Walnut Street Theatre in Philadelphia before returning to Broadway, where it ran for six previews and 14 performances at the Helen Hayes Theatre between January 22 and …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Five O'Clock Girl
 
 *Revival musical · opened 28 January 1981 at the Hayes Theatre, New York*
+
+## Summary
+
+The Five O'Clock Girl is a musical with a book by Guy Bolton and Fred Thompson, music by Harry Ruby, and lyrics by Bert Kalmar. Set in New York City and South Hampton, Long Island, it focuses on wealthy Beekman Place playboy Gerald Brooks and impoverished shopgirl Patricia Brown, who become acquainted with each other via a series of anonymous five o'clock phone conversations.
+The original Broadway production opened at the 44th Street Theatre on October 10, 1927. On April 16, 1928, it transferred to the Shubert Theatre, where it completed its total run of 280 performances on June 2. Directed by John Harwood and choreographed by Jack Haskell, it starred Oscar Shaw as Gerald Brooks, Mary Eaton as Patricia Brown, Pert Kelton as Susan Snow, and Danny Dare as Ronnie Webb. Costume design was by Charles LeMaire, and Norman Bel Geddes was the scenic designer.
+A West End production opened at the London Hippodrome on March 21, 1929.
+The musical was staged at the Goodspeed Opera House in East Haddam, Connecticut and the Walnut Street Theatre in Philadelphia before returning to Broadway, where it ran for six previews and 14 performances at the Helen Hayes Theatre between January 22 and …
 
 ## Run
 
@@ -34,8 +327,14 @@ sources:
 | Previewed from | — |
 | Closed | 1981-02-08 |
 | Performances | 14 |
-| Theatre | Hayes Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Hayes Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -54,7 +353,8 @@ sources:
 | Madame Irene | Sheila Smith |
 | Maisie | Carla Farnsworth Webb |
 | Patricia Brown | Lisby Larson |
-| Performer | Danute Debney, Robert Rabin |
+| Performer | Danute Debney |
+| Performer | Robert Rabin |
 | Pete | James Homan |
 | Policeman | Gary Kirsch |
 | Polly | Debra Grimm |
@@ -63,7 +363,11 @@ sources:
 | Sam | Rodney Pridgen |
 | Susan Snow | Pat Stanley |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -111,6 +415,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | John J Bonanni |
 | stage manager | Peter Weicker |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -122,17 +430,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production consultant | Warren Pincus |
 | production photographer | Peter Cunningham |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Five O'Clock Girl](https://en.wikipedia.org/wiki/The_Five_O%27Clock_Girl) (CC BY-SA).

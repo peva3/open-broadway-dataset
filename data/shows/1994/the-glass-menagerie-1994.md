@@ -1,30 +1,239 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11536"
 title: "The Glass Menagerie"
 slug: "the-glass-menagerie-1994"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1994-11-15"
-closing_date: "1995-01-01"
-preview_date: null
-performances: 57
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Criterion Center Stage Right"
-  city: "New York"
-  id: "5271"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1994-11-15"
+  closing: "1995-01-01"
+counts:
+  previews: null
+  performances: 57
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Criterion Center Stage Right"
+      city: "New York"
+      start: "1994-11-15"
+      end: "1995-01-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "The Gentleman Caller"
+      performer: "Brett Rickaby"
+      person_id: "12780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Daughter"
+      performer: "Calista Flockhart"
+      person_id: "14002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Gentleman Caller"
+      performer: "Jordan Matter"
+      person_id: "59261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mother"
+      performer: "Julie Harris"
+      person_id: "61183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Gentleman Caller"
+      performer: "Kevin Kilner"
+      person_id: "63654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Daughter"
+      performer: "Laurel Holloman"
+      person_id: "65052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mother"
+      performer: "Martha Randall"
+      person_id: "75152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Son"
+      performer: "Željko Ivanek"
+      person_id: "112675"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Miriam Sturm"
+      person_id: "80449"
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "director"
+      name: "Frank Galati"
+      person_id: "35473"
+    - department: "direction"
+      role: "roundabout director of planning and development"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "design"
+      role: "projection designer"
+      name: "John Boesche"
+      person_id: "56920"
+    - department: "design"
+      role: "scenic designer"
+      name: "Loy Arcenas"
+      person_id: "69701"
+    - department: "design"
+      role: "lighting designer"
+      name: "Mimi Jordan Sherin"
+      person_id: "80178"
+    - department: "design"
+      role: "sound designer"
+      name: "Richard Dunning"
+      person_id: "92677"
+  producers:
+    - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "stage manager"
+      name: "Charles Kindl"
+      person_id: "16567"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1994-10-30"
+  last_week: "1995-01-01"
+  weeks: 8
+  total_gross: 1028090
+  total_attendance: 29404
+  total_performances: 41
+  average_ticket: 34.96
+  average_capacity_pct: 97.9
+  best_week: "1995-01-01"
+  best_week_gross: 184914
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1994-10-30"
+      gross: 49383
+      attendance: 1413
+      capacity_pct: 94.39
+      performances: 0
+    - week: "1994-11-06"
+      gross: 132893
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 0
+    - week: "1994-11-13"
+      gross: 131280
+      attendance: 3917
+      capacity_pct: 98.12
+      performances: 0
+    - week: "1994-11-20"
+      gross: 119084
+      attendance: 3989
+      capacity_pct: 99.92
+      performances: 8
+    - week: "1994-11-27"
+      gross: 143397
+      attendance: 3825
+      capacity_pct: 95.82
+      performances: 8
+    - week: "1994-12-11"
+      gross: 134099
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1994-12-25"
+      gross: 133040
+      attendance: 3785
+      capacity_pct: 94.81
+      performances: 8
+    - week: "1995-01-01"
+      gross: 184914
+      attendance: 4491
+      capacity_pct: 100.0
+      performances: 9
+wikipedia:
+  title: "The Glass Menagerie"
+  url: "https://en.wikipedia.org/wiki/The_Glass_Menagerie"
+  pageid: 407775
+  match_score: 7
+  summary: "The Glass Menagerie is a memory play by Tennessee Williams that premiered in 1944 and made him famous. The play has strong autobiographical elements, featuring characters based on its author, his histrionic mother, and his mentally fragile sister. In writing the play, Williams drew on an earlier short story, as well as a screenplay he had written under the title of The Gentleman Caller.\nThe play premiered in Chicago on 26 December 1944. After a shaky start, it was championed by Chicago critics Ashton Stevens and Claudia Cassidy, whose enthusiasm helped build audiences so the producers could move the play to Broadway where it won the New York Drama Critics' Circle Award in 1945. The Glass Menagerie was Williams's first successful play; he went on to become one of America's most highly regarded playwrights."
+  plot: "The play is introduced to the audience by Tom, the narrator and protagonist, as a memory play based on his recollection of his mother Amanda and his sister Laura. Because the play is based on memory, Tom cautions the audience that what they see may not be precisely what happened.\nAmanda Wingfield, a faded Southern belle of middle age, shares a dingy St. Louis apartment with her son Tom, in his early 20s, and his slightly older sister, Laura. Although she is a survivor and a pragmatist, Amanda yearns for the comforts and admiration she remembers from her days as a fêted debutante. She worries especially about the future of her daughter Laura, a young woman with a limp caused by a childhood illness, possibly polio, and a tremulous insecurity about the outside world. Tom works in a shoe warehouse doing his best to support the family. He chafes under the banality and boredom of everyday life and struggles to write, while spending much of his spare time going to the movies — or so he says — at all hours of the night.\nAmanda is obsessed with finding a suitor — or, as she puts it, a \"gentleman caller\" — for Laura, whose crippling shyness and anxiety led her to drop out of both high school and a subsequent secretarial course and who spends much of her time polishing and arranging her collection of little glass animals. Pressured by his mother to help find a caller for Laura, Tom invites Jim, an acquaintance from work, home for dinner.\nThe delighted Amanda spruces up the apartment, prepares a special dinner, and converses coquettishly with Jim, almost reliving her youth when she had an abundance of suitors calling on her. Laura discovers that Jim is the boy she was attracted to in high school and has often thought of since, though the relationship between the shy Laura and the \"most likely to succeed\" Jim was never more than a distant, teasing acquaintanceship. Initially, Laura is so overcome by shyness that she is unable to join the others at dinner, and she claims to be ill. After dinner, however, Jim and Laura are left alone by candlelight in the living room, waiting for the electricity to be restored. (Tom has not paid the power bill, which hints to the audience that he is banking the bill money and preparing to leave the household.) \nAs the evening progresses, Jim recognizes Laura's feelings of inferiority and encourages her to think better of herself. He and Laura share a quiet dance, in which he accidentally brushes against her glass menagerie, knocking a glass unicorn to the floor and breaking off its horn. Jim then compliments Laura and kisses her. After Jim tells Laura that he is engaged to be married, Laura asks him to take the broken unicorn as a gift, and he then leaves. When Amanda learns that Jim is to be married, she turns her anger upon Tom and cruelly lashes out at him, although Tom did not know that Jim was engaged. Tom seems quite surprised by this, and it is possible that Jim was only making up the story of the engagement, as he felt that the family was trying to set him up with Laura and he had no romantic interest in her.\nThe play concludes with Tom saying that he left home soon afterward and never returned. He then bids farewell to his mother and sister and asks Laura to blow out the candles."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Glass Menagerie
 
 *Revival play · opened 15 November 1994 at the Criterion Center Stage Right, New York*
+
+## Summary
+
+The Glass Menagerie is a memory play by Tennessee Williams that premiered in 1944 and made him famous. The play has strong autobiographical elements, featuring characters based on its author, his histrionic mother, and his mentally fragile sister. In writing the play, Williams drew on an earlier short story, as well as a screenplay he had written under the title of The Gentleman Caller.
+The play premiered in Chicago on 26 December 1944. After a shaky start, it was championed by Chicago critics Ashton Stevens and Claudia Cassidy, whose enthusiasm helped build audiences so the producers could move the play to Broadway where it won the New York Drama Critics' Circle Award in 1945. The Glass Menagerie was Williams's first successful play; he went on to become one of America's most highly regarded playwrights.
 
 ## Run
 
@@ -34,19 +243,33 @@ sources:
 | Previewed from | — |
 | Closed | 1995-01-01 |
 | Performances | 57 |
-| Theatre | Criterion Center Stage Right |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Criterion Center Stage Right, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| The Daughter | Calista Flockhart, Laurel Holloman |
-| The Gentleman Caller | Brett Rickaby, Jordan Matter, Kevin Kilner |
-| The Mother | Julie Harris, Martha Randall |
+| The Daughter | Calista Flockhart |
+| The Daughter | Laurel Holloman |
+| The Gentleman Caller | Brett Rickaby |
+| The Gentleman Caller | Jordan Matter |
+| The Gentleman Caller | Kevin Kilner |
+| The Mother | Julie Harris |
+| The Mother | Martha Randall |
 | The Son | Željko Ivanek |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -88,6 +311,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Charles Kindl |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +324,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 8 |
+| First report | 1994-10-30 |
+| Last report | 1995-01-01 |
+| Total gross | $1,028,090 |
+| Paid attendance | 29,404 |
+| Reported performances | 41 |
+| Average ticket | $34.96 |
+| Average capacity | 97.9% |
+| Best week | 1995-01-01 · $184,914 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is introduced to the audience by Tom, the narrator and protagonist, as a memory play based on his recollection of his mother Amanda and his sister Laura. Because the play is based on memory, Tom cautions the audience that what they see may not be precisely what happened.
+Amanda Wingfield, a faded Southern belle of middle age, shares a dingy St. Louis apartment with her son Tom, in his early 20s, and his slightly older sister, Laura. Although she is a survivor and a pragmatist, Amanda yearns for the comforts and admiration she remembers from her days as a fêted debutante. She worries especially about the future of her daughter Laura, a young woman with a limp caused by a childhood illness, possibly polio, and a tremulous insecurity about the outside world. Tom works in a shoe warehouse doing his best to support the family. He chafes under the banality and boredom of everyday life and struggles to write, while spending much of his spare time going to the movies — or so he says — at all hours of the night.
+Amanda is obsessed with finding a suitor — or, as she puts it, a "gentleman caller" — for Laura, whose crippling shyness and anxiety led her to drop out of both high school and a subsequent secretarial course and who spends much of her time polishing and arranging her collection of little glass animals. Pressured by his mother to help find a caller for Laura, Tom invites Jim, an acquaintance from work, home for dinner.
+The delighted Amanda spruces up the apartment, prepares a special dinner, and converses coquettishly with Jim, almost reliving her youth when she had an abundance of suitors calling on her. Laura discovers that Jim is the boy she was attracted to in high school and has often thought of since, though the relationship between the shy Laura and the "most likely to succeed" Jim was never more than a distant, teasing acquaintanceship. Initially, Laura is so overcome by shyness that she is unable to join the others at dinner, and she claims to be ill. After dinner, however, Jim and Laura are left alone by candlelight in the living room, waiting for the electricity to be restored. (Tom has not paid the power bill, which hints to the audience that he is banking the bill money and preparing to leave the household.) 
+As the evening progresses, Jim recognizes Laura's feelings of inferiority and encourages her to think better of herself. He and Laura share a quiet dance, in which he accidentally brushes against her glass menagerie, knocking a glass unicorn to the floor and breaking off its horn. Jim then compliments Laura and kisses her. After Jim tells Laura that he is engaged to be married, Laura asks him to take the broken unicorn as a gift, and he then leaves. When Amanda learns that Jim is to be married, she turns her anger upon Tom and cruelly lashes out at him, although Tom did not know that Jim was engaged. Tom seems quite surprised by this, and it is possible that Jim was only making up the story of the engagement, as he felt that the family was trying to set him up with Laura and he had no romantic interest in her.
+The play concludes with Tom saying that he left home soon afterward and never returned. He then bids farewell to his mother and sister and asks Laura to blow out the candles.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Glass Menagerie](https://en.wikipedia.org/wiki/The_Glass_Menagerie) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

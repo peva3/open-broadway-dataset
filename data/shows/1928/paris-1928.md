@@ -1,30 +1,175 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2110"
 title: "Paris"
 slug: "paris-1928"
+aliases: []
 show_type: "musical"
 production_type: null
-opening_date: "1928-10-08"
-closing_date: null
-preview_date: null
-performances: 195
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-10-08"
+  closing: null
+counts:
+  previews: null
+  performances: 195
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1928-10-08"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Guy Pennel"
+      performer: "Arthur Margetson"
+      person_id: "7170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brenda Kaley"
+      performer: "Elizabeth Chester"
+      person_id: "29520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew Sabot"
+      performer: "Eric Kalkhurst"
+      person_id: "31179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harriet"
+      performer: "Florence Edney"
+      person_id: "34018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vivienne Rolland"
+      performer: "Irene Bordoni"
+      person_id: "48398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cora Sabot"
+      performer: "Louise Closser Hale"
+      person_id: "69395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valet"
+      performer: "Reed Hamilton"
+      person_id: "91945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcel Prince"
+      performer: "Theodore St John"
+      person_id: "104197"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "direction"
+      role: "director (staging)"
+      name: "W H Gilmore"
+      person_id: "108443"
+  producers:
+    - role: "producer (in association with)"
+      name: "E Ray Goetz"
+      person_id: "26210"
+    - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Paris (1928 musical)"
+  url: "https://en.wikipedia.org/wiki/Paris_%281928_musical%29"
+  pageid: 3276172
+  match_score: 10
+  summary: "Paris is a musical with the book by Martin Brown, and music and lyrics by Cole Porter, as well as Walter Kollo and Louis Alter (music) and E. Ray Goetz and Roy Turk (lyrics). The musical, which premiered on Broadway in 1928, was Porter's first Broadway hit. The musical introduced the song \"Let's Do It, Let's Fall in Love\" sung by the show's star, Irene Bordoni. The story involves a young man from a very proper family in Newton, Massachusetts whose mother is horrified by his intention to wed a French actress."
+  plot: "Mrs. Cora Sabot is a domineering and haughty society matriarch who lives in Massachusetts. Her son Andrew plans on marrying the famous French stage actress Vivienne Rolland. Mrs. Sabot goes to Paris and decides that the actress is not of the caliber she wishes for her son, and therefore intends to stop the marriage. There she feigns drunkenness and fakes falling under the romantic influence of Guy Pennel, Vivienne's stage partner. However, she actually does become drunk and is comically transformed into a passionate woman. Mrs. Sabot's scheme works, and Vivienne realizes that she and Guy are meant to be romantic partners in life as well as on the stage. Andrew meanwhile understands that Brenda Kaley, as slow and obtuse as she is, will make the perfect wife."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Paris
 
 *Musical · opened 08 October 1928 at the Music Box Theatre, New York*
+
+## Summary
+
+Paris is a musical with the book by Martin Brown, and music and lyrics by Cole Porter, as well as Walter Kollo and Louis Alter (music) and E. Ray Goetz and Roy Turk (lyrics). The musical, which premiered on Broadway in 1928, was Porter's first Broadway hit. The musical introduced the song "Let's Do It, Let's Fall in Love" sung by the show's star, Irene Bordoni. The story involves a young man from a very proper family in Newton, Massachusetts whose mother is horrified by his intention to wed a French actress.
 
 ## Run
 
@@ -34,8 +179,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 195 |
-| Theatre | Music Box Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +201,11 @@ sources:
 | Valet | Reed Hamilton |
 | Vivienne Rolland | Irene Bordoni |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -64,6 +219,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | W H Gilmore |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
@@ -71,19 +230,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Gilbert Miller |
 | producer (in association with) | E Ray Goetz |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Mrs. Cora Sabot is a domineering and haughty society matriarch who lives in Massachusetts. Her son Andrew plans on marrying the famous French stage actress Vivienne Rolland. Mrs. Sabot goes to Paris and decides that the actress is not of the caliber she wishes for her son, and therefore intends to stop the marriage. There she feigns drunkenness and fakes falling under the romantic influence of Guy Pennel, Vivienne's stage partner. However, she actually does become drunk and is comically transformed into a passionate woman. Mrs. Sabot's scheme works, and Vivienne realizes that she and Guy are meant to be romantic partners in life as well as on the stage. Andrew meanwhile understands that Brenda Kaley, as slow and obtuse as she is, will make the perfect wife.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Paris (1928 musical)](https://en.wikipedia.org/wiki/Paris_%281928_musical%29) (CC BY-SA).

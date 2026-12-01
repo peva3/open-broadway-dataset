@@ -1,30 +1,136 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321765"
 title: "Hosanna"
 slug: "hosanna-1974"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1974-10-14"
-closing_date: "1974-11-03"
-preview_date: null
-performances: 24
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Bijou Theatre"
-  city: "New York"
-  id: "7145"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1974-10-14"
+  closing: "1974-11-03"
+counts:
+  previews: null
+  performances: 24
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Bijou Theatre"
+      city: "New York"
+      start: "1974-10-14"
+      end: "1974-11-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Cuirette"
+      performer: "Richard Donat"
+      person_id: "92668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hosanna"
+      performer: "Richard Monette"
+      person_id: "92988"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Bill Glassco"
+      person_id: "11134"
+    - department: "design"
+      role: "lighting designer"
+      name: "Vladimir Svetlovsky"
+      person_id: "108277"
+  producers:
+    - role: "producer (in association with)"
+      name: "John C Goodwin"
+      person_id: "57023"
+    - role: "producer"
+      name: "Norman Kean"
+      person_id: "85425"
+  crew:
+    - role: "production stage manager"
+      name: "Penelope Ritco"
+      person_id: "88757"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Hosanna (play)"
+  url: "https://en.wikipedia.org/wiki/Hosanna_%28play%29"
+  pageid: 21734560
+  match_score: 8
+  summary: "Hosanna is a 1973 play by French-Canadian writer Michel Tremblay. The story takes place in the Montreal, Quebec, apartment of Hosanna, a drag queen dressed as Elizabeth Taylor's Cleopatra, and centres on the relationship between her and Cuirette, an aging \"stud\" and gay biker, after they have returned from a Halloween party. It became the first Canadian play about and starring a drag queen when it was performed at Théâtre de Quat'Sous in Montreal in 1973.\nThe play deals with several issues including gender identity, sexual identity, the ignorance and acceptance of ageing, and social expressions of homosexuality. Hosanna discusses her relationship with her mother and shows her anxieties over her knowledge of who she really is.  The scholar and activist Viviane Namaste has criticized Hosanna, which ends with its protagonist identifying as a gay man after a series of humiliations, as reinforcing a patriarchal, transphobic ideology in which a \"reliance on the ideas of illusion, deception, and betrayal presupposes that we as transgendered people do not know who we are. [...] It is through such a violently anti-transgendered discourse that Tremblay enables gay male …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Hosanna
 
 *Original play · opened 14 October 1974 at the Bijou Theatre, New York*
+
+## Summary
+
+Hosanna is a 1973 play by French-Canadian writer Michel Tremblay. The story takes place in the Montreal, Quebec, apartment of Hosanna, a drag queen dressed as Elizabeth Taylor's Cleopatra, and centres on the relationship between her and Cuirette, an aging "stud" and gay biker, after they have returned from a Halloween party. It became the first Canadian play about and starring a drag queen when it was performed at Théâtre de Quat'Sous in Montreal in 1973.
+The play deals with several issues including gender identity, sexual identity, the ignorance and acceptance of ageing, and social expressions of homosexuality. Hosanna discusses her relationship with her mother and shows her anxieties over her knowledge of who she really is.  The scholar and activist Viviane Namaste has criticized Hosanna, which ends with its protagonist identifying as a gay man after a series of humiliations, as reinforcing a patriarchal, transphobic ideology in which a "reliance on the ideas of illusion, deception, and betrayal presupposes that we as transgendered people do not know who we are. [...] It is through such a violently anti-transgendered discourse that Tremblay enables gay male …
 
 ## Run
 
@@ -34,8 +140,14 @@ sources:
 | Previewed from | — |
 | Closed | 1974-11-03 |
 | Performances | 24 |
-| Theatre | Bijou Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Bijou Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +156,15 @@ sources:
 | Cuirette | Richard Donat |
 | Hosanna | Richard Monette |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -72,23 +192,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Penelope Ritco |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Michel Tremblay |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Hosanna (play)](https://en.wikipedia.org/wiki/Hosanna_%28play%29) (CC BY-SA).

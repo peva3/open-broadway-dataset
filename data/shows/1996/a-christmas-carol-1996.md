@@ -1,31 +1,111 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330412"
 title: "A Christmas Carol"
 slug: "a-christmas-carol-1996"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1996-12-31"
-closing_date: "1996-12-31"
-preview_date: "1996-12-31"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: null
-  city: null
-  id: "0"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "1996-12-31"
+  opening: "1996-12-31"
+  closing: "1996-12-31"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Tiny Tim"
+      performer: "Pierce Cravens"
+      person_id: "90141"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Alan Menken"
+      person_id: "1880"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "A Christmas Carol (musical)"
+  url: "https://en.wikipedia.org/wiki/A_Christmas_Carol_%28musical%29"
+  pageid: 23482578
+  match_score: 8
+  summary: "A Christmas Carol is a musical with music by Alan Menken, lyrics by Lynn Ahrens, and book by Mike Ockrent and Lynn Ahrens. The musical is based on Charles Dickens' 1843 novella of the same name. The show was presented annually at New York City's Theater at Madison Square Garden from December 1, 1994, to December 27, 2003."
+  plot: "The opening numbers are \"The Years Are Passing By\" and \"Jolly, Rich, and Fat\". In later productions the two numbers are combined as \"Jolly Good Time.\" Scrooge first encounters the three ghosts of Christmas in their real-world guises as a lamplighter (Past), a charity show barker (Present), and a blind beggar woman (Future) (\"Nothing to Do With Me\"). Scrooge's long-suffering employee Bob Cratchit, and Bob's son Tiny Tim, purchase a Christmas chicken (\"You Mean More to Me\").\nThe visit of the ghost of Jacob Marley (\"Link By Link\"), features a half-dozen singing, dancing spirits presented with various levels of makeup and special effects. One of these ghosts in this version is known to be an old colleague of Scrooge and Marley's, Mr. Haynes, who was said to be \"mean to the bone\", resulting in his charred skeleton. Other puns include a spirit with a safe embedded in his chest, who \"never had a heart\".\nThe Ghost of Christmas Past reinforces the character's signature theme of illuminating Scrooge's worldview (\"The Lights of Long Ago\"). One notable departure from Dickens' novella in this portion of the film is its depiction of Ebenezer Scrooge's father, identified as John William Scrooge, being sentenced to debtors' prison while his horrified family looks on; this scene was inspired by an actual occurrence from Dickens' own childhood.\nThe Ghost of Christmas Present (\"Abundance and Charity\" and \"Christmas Together\"), makes his point that Christmas is a time for celebration, generosity, and fellowship. The former takes place at a fantastical version of the charity show he was seen promoting on Christmas Eve, and the latter whisks Scrooge on a tour of London that includes the homes of his nephew Fred, his clerk Bob Cratchit, and Mr. Smythe, a recently widowed client of Scrooge's lending house.\nThe entire Christmas Future (\"Dancing On Your Grave\", \"You Mean More to Me (Reprise)\", and \"Yesterday, Tomorrow, and Today\"), culminates in Scrooge's awakening in his bedroom on Christmas morning.\n\"What a Day, What a Sky\" bookends \"Nothing to Do With Me\", dramatizing Scrooge's new outlook as he races through the streets of London making amends. The show concludes with a reprise of \"Christmas Together\" featuring the entire cast."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "theatre-unknown"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # A Christmas Carol
 
-*Original musical · opened 31 December 1996 at the *
+*Original musical · opened 31 December 1996 at the venue unknown*
+
+## Summary
+
+A Christmas Carol is a musical with music by Alan Menken, lyrics by Lynn Ahrens, and book by Mike Ockrent and Lynn Ahrens. The musical is based on Charles Dickens' 1843 novella of the same name. The show was presented annually at New York City's Theater at Madison Square Garden from December 1, 1994, to December 27, 2003.
 
 ## Run
 
@@ -35,8 +115,14 @@ sources:
 | Previewed from | 1996-12-31 |
 | Closed | 1996-12-31 |
 | Performances | unknown |
-| Theatre |  |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | unknown |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,13 +130,37 @@ sources:
 | --- | --- |
 | Tiny Tim | Pierce Cravens |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
 | composer | Alan Menken |
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -59,19 +169,40 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Mike Ockrent |
 | source material (based on book) | Charles Dickens |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The opening numbers are "The Years Are Passing By" and "Jolly, Rich, and Fat". In later productions the two numbers are combined as "Jolly Good Time." Scrooge first encounters the three ghosts of Christmas in their real-world guises as a lamplighter (Past), a charity show barker (Present), and a blind beggar woman (Future) ("Nothing to Do With Me"). Scrooge's long-suffering employee Bob Cratchit, and Bob's son Tiny Tim, purchase a Christmas chicken ("You Mean More to Me").
+The visit of the ghost of Jacob Marley ("Link By Link"), features a half-dozen singing, dancing spirits presented with various levels of makeup and special effects. One of these ghosts in this version is known to be an old colleague of Scrooge and Marley's, Mr. Haynes, who was said to be "mean to the bone", resulting in his charred skeleton. Other puns include a spirit with a safe embedded in his chest, who "never had a heart".
+The Ghost of Christmas Past reinforces the character's signature theme of illuminating Scrooge's worldview ("The Lights of Long Ago"). One notable departure from Dickens' novella in this portion of the film is its depiction of Ebenezer Scrooge's father, identified as John William Scrooge, being sentenced to debtors' prison while his horrified family looks on; this scene was inspired by an actual occurrence from Dickens' own childhood.
+The Ghost of Christmas Present ("Abundance and Charity" and "Christmas Together"), makes his point that Christmas is a time for celebration, generosity, and fellowship. The former takes place at a fantastical version of the charity show he was seen promoting on Christmas Eve, and the latter whisks Scrooge on a tour of London that includes the homes of his nephew Fred, his clerk Bob Cratchit, and Mr. Smythe, a recently widowed client of Scrooge's lending house.
+The entire Christmas Future ("Dancing On Your Grave", "You Mean More to Me (Reprise)", and "Yesterday, Tomorrow, and Today"), culminates in Scrooge's awakening in his bedroom on Christmas morning.
+"What a Day, What a Sky" bookends "Nothing to Do With Me", dramatizing Scrooge's new outlook as he races through the streets of London making amends. The show concludes with a reprise of "Christmas Together" featuring the entire cast.
+
+## Data Gaps
+
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Listed theatre is not in the theatre reference table.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `theatre-unknown`, `no-understudies`
+Flags: `theatre-unknown`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Christmas Carol (musical)](https://en.wikipedia.org/wiki/A_Christmas_Carol_%28musical%29) (CC BY-SA).

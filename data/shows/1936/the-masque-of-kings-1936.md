@@ -1,30 +1,270 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316918"
 title: "The Masque of Kings"
 slug: "the-masque-of-kings-1936"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1936-02-08"
-closing_date: null
-preview_date: null
-performances: 89
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1936-02-08"
+  closing: null
+counts:
+  previews: null
+  performances: 89
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1936-02-08"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Fritz von Bremer"
+      performer: "Alan Hewitt"
+      person_id: "1839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "D'Orsy"
+      performer: "Benjamin Otis"
+      person_id: "9434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie"
+      performer: "Bijou Fernandez"
+      person_id: "11017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Maid"
+      performer: "Catherine Lawrence"
+      person_id: "15405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Soldier"
+      performer: "Charles Holden"
+      person_id: "16477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Emperor Franz Joseph of Austria-Hungary"
+      performer: "Dudley Digges"
+      person_id: "25879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baronin von Neustadt"
+      performer: "Edith Atwater"
+      person_id: "26998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Loschek"
+      performer: "Edward Broadley"
+      person_id: "27725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise"
+      performer: "Elizabeth Young"
+      person_id: "29816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Officer"
+      performer: "Frank Downing"
+      person_id: "35399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Koinoff"
+      performer: "Glenn Anders"
+      person_id: "40949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Crown Prince Rudolph of Austria-Hungary"
+      performer: "Henry Hull"
+      person_id: "46191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bratfish"
+      performer: "Henry Hull Jr."
+      person_id: "46192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Taafe"
+      performer: "Herbert Yost"
+      person_id: "46761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Soldier"
+      performer: "Hobart Skidmore"
+      person_id: "47102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron von Neustadt"
+      performer: "John Hoysradt"
+      person_id: "57760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Archduke John of Tuscany"
+      performer: "Joseph Holland"
+      person_id: "59675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Joseph Hoyos"
+      performer: "Leo G Carroll"
+      person_id: "66074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Empress Elizabeth of Austria-Hungary"
+      performer: "Pauline Frederick"
+      person_id: "88250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Servant"
+      performer: "Pierre Chace"
+      person_id: "90156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sceps"
+      performer: "Wyrley Birch"
+      person_id: "112177"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Philip Moeller"
+      person_id: "89798"
+    - department: "design"
+      role: "scenic designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+  producers:
+    - role: "producer"
+      name: "Guild"
+      person_id: "103933"
+  crew:
+    - role: "stage manager"
+      name: "Charles Holden"
+      person_id: "16477"
+    - role: "assistant stage manager"
+      name: "Henry Hull Jr."
+      person_id: "46192"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Masque of Kings"
+  url: "https://en.wikipedia.org/wiki/The_Masque_of_Kings"
+  pageid: 40381584
+  match_score: 5
+  summary: "The Masque of Kings is a 1937 three-act drama written by Maxwell Anderson. It was \nproduced on Broadway  by the Theatre Guild and directed by Philip Moeller. Lee Simonson created the scenic and costume design. It ran for 89 performances from February 8, 1937 - April 24, 1937 at the Shubert Theatre."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Masque of Kings
 
 *Unknown · opened 08 February 1936 at the Shubert Theatre (Broadway), New York*
+
+## Summary
+
+The Masque of Kings is a 1937 three-act drama written by Maxwell Anderson. It was 
+produced on Broadway  by the Theatre Guild and directed by Philip Moeller. Lee Simonson created the scenic and costume design. It ran for 89 performances from February 8, 1937 - April 24, 1937 at the Shubert Theatre.
 
 ## Run
 
@@ -34,8 +274,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 89 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +289,8 @@ sources:
 | --- | --- |
 | A Maid | Catherine Lawrence |
 | A Servant | Pierre Chace |
-| A Soldier | Charles Holden, Hobart Skidmore |
+| A Soldier | Charles Holden |
+| A Soldier | Hobart Skidmore |
 | An Officer | Frank Downing |
 | Baron von Neustadt | John Hoysradt |
 | Baronin von Neustadt | Edith Atwater |
@@ -62,7 +309,15 @@ sources:
 | The Emperor Franz Joseph of Austria-Hungary | Dudley Digges |
 | The Empress Elizabeth of Austria-Hungary | Pauline Frederick |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,6 +344,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Henry Hull Jr. |
 | stage manager | Charles Holden |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -96,18 +355,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Robert Patrick |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Masque of Kings](https://en.wikipedia.org/wiki/The_Masque_of_Kings) (CC BY-SA).

@@ -1,30 +1,244 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5682"
 title: "The Little Show"
 slug: "the-little-show-1929"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1929-04-30"
-closing_date: null
-preview_date: null
-performances: 321
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-04-30"
+  closing: null
+counts:
+  previews: null
+  performances: 321
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1929-04-30"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Adam Carroll"
+      person_id: "761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bettina Hall"
+      person_id: "10442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Clifton Webb"
+      person_id: "19138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy Humphreys"
+      person_id: "25154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Erik Rhodes"
+      person_id: "31349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ernest Sharpe"
+      person_id: "31580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Fred Allen"
+      person_id: "36285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Harold Moffat"
+      person_id: "43377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Helen Lynd"
+      person_id: "45389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joan Carter Waddell"
+      person_id: "55853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John McCauley"
+      person_id: "58096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kay Lazell"
+      person_id: "62848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Libby Holman"
+      person_id: "67146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Paul Bissinger"
+      person_id: "87465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Peggy Conklin"
+      person_id: "88512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Portland Hoffa"
+      person_id: "90359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Romney Brent"
+      person_id: "95589"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Howard Dietz"
+      person_id: "47391"
+    - department: "direction"
+      role: "orchestra director"
+      name: "Jacques Rabiroff"
+      person_id: "51036"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "costume designer"
+      name: "Ruth Brenner"
+      person_id: "97070"
+  producers:
+    - role: "producer (in association with)"
+      name: "Tom Weatherly"
+      person_id: "105669"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Little Show"
+  url: "https://en.wikipedia.org/wiki/The_Little_Show"
+  pageid: 18421227
+  match_score: 9
+  summary: "The Little Show was a musical revue with lyrics by Howard Dietz and music by Arthur Schwartz. It was the first of 11 musicals that featured the songs of Dietz and Schwartz. The revue opened at the Music Box Theatre on Broadway on April 30, 1929 and ran for 321 performances until February 1930."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Little Show
 
 *Original revue · opened 30 April 1929 at the Music Box Theatre, New York*
+
+## Summary
+
+The Little Show was a musical revue with lyrics by Howard Dietz and music by Arthur Schwartz. It was the first of 11 musicals that featured the songs of Dietz and Schwartz. The revue opened at the Music Box Theatre on Broadway on April 30, 1929 and ran for 321 performances until February 1930.
 
 ## Run
 
@@ -34,16 +248,42 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 321 |
-| Theatre | Music Box Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Adam Carroll, Bettina Hall, Clifton Webb, Dorothy Humphreys, Erik Rhodes, Ernest Sharpe, Fred Allen, Harold Moffat, Helen Lynd, Joan Carter Waddell, John McCauley, Kay Lazell, Libby Holman, Paul Bissinger, Peggy Conklin, Portland Hoffa, Romney Brent |
+| Performer | Bettina Hall |
+| Performer | Clifton Webb |
+| Performer | Dorothy Humphreys |
+| Performer | Erik Rhodes |
+| Performer | Ernest Sharpe |
+| Performer | Fred Allen |
+| Performer | Harold Moffat |
+| Performer | Helen Lynd |
+| Performer | Joan Carter Waddell |
+| Performer | John McCauley |
+| Performer | Kay Lazell |
+| Performer | Libby Holman |
+| Performer | Adam Carroll |
+| Performer | Paul Bissinger |
+| Performer | Peggy Conklin |
+| Performer | Portland Hoffa |
+| Performer | Romney Brent |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -70,19 +310,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer (in association with) | Tom Weatherly |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Little Show](https://en.wikipedia.org/wiki/The_Little_Show) (CC BY-SA).

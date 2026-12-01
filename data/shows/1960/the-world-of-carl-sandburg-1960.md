@@ -1,30 +1,140 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321378"
 title: "The World of Carl Sandburg"
 slug: "the-world-of-carl-sandburg-1960"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1960-09-14"
-closing_date: "1960-10-08"
-preview_date: null
-performances: 29
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Henry Miller's Theatre"
-  city: "New York"
-  id: "5039"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1960-09-14"
+  closing: "1960-10-08"
+counts:
+  previews: null
+  performances: 29
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Henry Miller's Theatre"
+      city: "New York"
+      start: "1960-09-14"
+      end: "1960-10-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Bette Davis"
+      person_id: "10413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Clark Allen"
+      person_id: "18703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leif Erickson"
+      person_id: "65796"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Norman Corwin"
+      person_id: "85386"
+  producers:
+    - role: "producer"
+      name: "Armand Deutsch"
+      person_id: "6639"
+  crew:
+    - role: "production stage manager"
+      name: "Irving Sudrow"
+      person_id: "48811"
+    - role: "stage manager"
+      name: "Raymond Parker"
+      person_id: "91778"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The World of Carl Sandburg"
+  url: "https://en.wikipedia.org/wiki/The_World_of_Carl_Sandburg"
+  pageid: 39148984
+  match_score: 7
+  summary: "The World of Carl Sandburg was a stage presentation of selections from the poetry and prose of Carl Sandburg, chosen and arranged by Norman Corwin, starring Bette Davis.  There was a 21-week national tour 1959–1960, co-starring Davis's husband Gary Merrill, towards the end, he was replaced by Barry Sullivan.  Afterwards, there was a one-month run at the Henry Miller Theatre in the fall of 1960, co-starring Leif Erickson.  Guitar accompaniment and singing was provided by the folk singer and guitarist Clark Allen.\nFor the opening performances, both of the tour and on Broadway, Sandburg himself spoke after the production.\nA printed text version, with commentary by Corwin and Sandburg, was then published in 1961."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The World of Carl Sandburg
 
 *Original play · opened 14 September 1960 at the Henry Miller's Theatre, New York*
+
+## Summary
+
+The World of Carl Sandburg was a stage presentation of selections from the poetry and prose of Carl Sandburg, chosen and arranged by Norman Corwin, starring Bette Davis.  There was a 21-week national tour 1959–1960, co-starring Davis's husband Gary Merrill, towards the end, he was replaced by Barry Sullivan.  Afterwards, there was a one-month run at the Henry Miller Theatre in the fall of 1960, co-starring Leif Erickson.  Guitar accompaniment and singing was provided by the folk singer and guitarist Clark Allen.
+For the opening performances, both of the tour and on Broadway, Sandburg himself spoke after the production.
+A printed text version, with commentary by Corwin and Sandburg, was then published in 1961.
 
 ## Run
 
@@ -34,22 +144,42 @@ sources:
 | Previewed from | — |
 | Closed | 1960-10-08 |
 | Performances | 29 |
-| Theatre | Henry Miller's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Henry Miller's Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Bette Davis, Clark Allen, Leif Erickson |
+| Performer | Bette Davis |
+| Performer | Clark Allen |
+| Performer | Leif Erickson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
 | director (staging) | Norman Corwin |
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -65,6 +195,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Irving Sudrow |
 | stage manager | Raymond Parker |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -72,17 +206,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Norman Corwin |
 | scenic consultant | Virginia Johnston |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The World of Carl Sandburg](https://en.wikipedia.org/wiki/The_World_of_Carl_Sandburg) (CC BY-SA).

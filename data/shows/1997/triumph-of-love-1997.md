@@ -1,30 +1,384 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7632"
 title: "Triumph of Love"
 slug: "triumph-of-love-1997"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1997-10-23"
-closing_date: "1998-01-04"
-preview_date: null
-performances: 85
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1997-10-23"
+  closing: "1998-01-04"
+counts:
+  previews: null
+  performances: 85
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1997-10-23"
+      end: "1998-01-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Hesione"
+      performer: "Betty Buckley"
+      person_id: "10514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corine"
+      performer: "Christianne Tisdale"
+      person_id: "17846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Christopher Sieber"
+      person_id: "18151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harlequin"
+      performer: "Daniel Jenkins"
+      person_id: "20959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "F Murray Abraham"
+      person_id: "33241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dimas"
+      performer: "Kevin Chamberlin"
+      person_id: "63612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corine"
+      performer: "Nancy Opel"
+      person_id: "83558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harlequin"
+      performer: "Paul Harman"
+      person_id: "87672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harlequin"
+      performer: "Roger Bart"
+      person_id: "95350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Susan Egan"
+      person_id: "102079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harlequin"
+      performer: "Tom Plotkin"
+      person_id: "105563"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "music"
+      role: "composer"
+      name: "Jeffrey Stock"
+      person_id: "54357"
+    - department: "music"
+      role: "associate conductor"
+      name: "Larry Spivack"
+      person_id: "64804"
+    - department: "music"
+      role: "musical supervisor"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "lyricist"
+      name: "Susan Birkenhead"
+      person_id: "102034"
+    - department: "direction"
+      role: "choreographer"
+      name: "Doug Varone"
+      person_id: "25618"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Frances Craig"
+      person_id: "34580"
+    - department: "direction"
+      role: "director of marketing"
+      name: "Keith Hurd"
+      person_id: "62987"
+    - department: "direction"
+      role: "assistant director"
+      name: "Kevin Moriarty"
+      person_id: "63683"
+    - department: "direction"
+      role: "director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "design"
+      role: "sound designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "costume designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Emile LaFargue"
+      person_id: "30612"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Fabio Toblini"
+      person_id: "33355"
+    - department: "design"
+      role: "scenic designer"
+      name: "Heidi Ettinger"
+      person_id: "44926"
+    - department: "design"
+      role: "assistant to the lighting designer"
+      name: "Michael Gottlieb"
+      person_id: "78717"
+    - department: "design"
+      role: "lighting designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+  producers:
+    - role: "associate producer"
+      name: "Marc Routh"
+      person_id: "72048"
+    - role: "producer"
+      name: "Margo Lion"
+      person_id: "72856"
+    - role: "producer (in association with)"
+      name: "Yale Repertory Theatre"
+      person_id: "112215"
+  crew:
+    - role: "production stage manager"
+      name: "Arturo E Porazzi"
+      person_id: "7435"
+    - role: "assistant stage manager"
+      name: "Cori Gardner"
+      person_id: "19757"
+    - role: "stage manager"
+      name: "Gary Mickelson"
+      person_id: "37743"
+    - role: "production manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+  orchestra:
+    - instrument: "woodwind"
+      performer: "Chuck Wilson"
+      person_id: "18236"
+      chair: null
+    - instrument: "cello"
+      performer: "Chungsun Kim"
+      person_id: "18241"
+      chair: null
+    - instrument: "horn"
+      performer: "Katie Dennis"
+      person_id: "62748"
+      chair: null
+    - instrument: "keyboard"
+      performer: "Patrick S Brady"
+      person_id: "87255"
+      chair: null
+    - instrument: "viola"
+      performer: "Richard Brice"
+      person_id: "92553"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Terry Szor"
+      person_id: "103587"
+      chair: null
+    - instrument: "bass"
+      performer: "William Sloat"
+      person_id: "111512"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1997-09-28"
+  last_week: "1998-01-04"
+  weeks: 15
+  total_gross: 3700422
+  total_attendance: 80669
+  total_performances: 85
+  average_ticket: 45.87
+  average_capacity_pct: 67.4
+  best_week: "1997-11-16"
+  best_week_gross: 314554
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1997-09-28"
+      gross: 76029
+      attendance: 1853
+      capacity_pct: 59.62
+      performances: 0
+    - week: "1997-10-05"
+      gross: 202482
+      attendance: 5384
+      capacity_pct: 64.96
+      performances: 0
+    - week: "1997-10-12"
+      gross: 242413
+      attendance: 6388
+      capacity_pct: 77.08
+      performances: 0
+    - week: "1997-10-19"
+      gross: 281869
+      attendance: 6854
+      capacity_pct: 82.7
+      performances: 0
+    - week: "1997-10-26"
+      gross: 248025
+      attendance: 5780
+      capacity_pct: 69.74
+      performances: 5
+    - week: "1997-11-02"
+      gross: 274549
+      attendance: 6405
+      capacity_pct: 77.28
+      performances: 8
+    - week: "1997-11-09"
+      gross: 313850
+      attendance: 6741
+      capacity_pct: 81.33
+      performances: 8
+    - week: "1997-11-16"
+      gross: 314554
+      attendance: 6728
+      capacity_pct: 81.18
+      performances: 8
+    - week: "1997-11-23"
+      gross: 247650
+      attendance: 4826
+      capacity_pct: 58.23
+      performances: 8
+    - week: "1997-11-30"
+      gross: 275768
+      attendance: 5223
+      capacity_pct: 63.02
+      performances: 8
+    - week: "1997-12-07"
+      gross: 293262
+      attendance: 5892
+      capacity_pct: 71.09
+      performances: 8
+    - week: "1997-12-14"
+      gross: 257630
+      attendance: 5382
+      capacity_pct: 64.94
+      performances: 8
+    - week: "1997-12-21"
+      gross: 180709
+      attendance: 4009
+      capacity_pct: 48.37
+      performances: 8
+    - week: "1997-12-28"
+      gross: 220564
+      attendance: 4034
+      capacity_pct: 48.67
+      performances: 8
+    - week: "1998-01-04"
+      gross: 271068
+      attendance: 5170
+      capacity_pct: 62.38
+      performances: 8
+wikipedia:
+  title: "Triumph of Love (musical)"
+  url: "https://en.wikipedia.org/wiki/Triumph_of_Love_%28musical%29"
+  pageid: 10111776
+  match_score: 8
+  summary: "Triumph of Love is a musical with a book by James Magruder, lyrics by Susan Birkenhead, and music by Jeffrey Stock. It is based on a play of the same name by the 18th-century French playwright Pierre de Marivaux."
+  plot: "Resembling a chamber musical more than a traditional book musical, it is based on the 1732 Pierre de Marivaux commedia dell'arte play Le Triomphe de l'Amour. The story centers on Spartan princess Léonide, whose love for Agis is complicated by the fact her throne was wrongfully wrested by her family from the object of her affection. Agis has been raised an educated man ruled by reason rather than passion by his uncle Hermocrates and his aunt Hesione. The princess, conspiring with her servant Corine, disguises herself as Phocion in order to infiltrate the guarded \"men-only\" palace compound occupied by Agis, who is plotting her assassination. Complications ensue when both Agis and Hermocrates separately guess her secret, and she tells the former she's Cécile, on the lam from an undesirable paramour, and to the latter claims to be Aspasie, who wishes to study philosophy with him. Adding to the convoluted plot are Hermocrates' valet Harlequin and gardener Dimas."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Triumph of Love
 
 *Original musical · opened 23 October 1997 at the Royale Theatre, New York*
+
+## Summary
+
+Triumph of Love is a musical with a book by James Magruder, lyrics by Susan Birkenhead, and music by Jeffrey Stock. It is based on a play of the same name by the 18th-century French playwright Pierre de Marivaux.
 
 ## Run
 
@@ -34,21 +388,36 @@ sources:
 | Previewed from | — |
 | Closed | 1998-01-04 |
 | Performances | 85 |
-| Theatre | Royale Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Corine | Christianne Tisdale, Nancy Opel |
+| Corine | Christianne Tisdale |
+| Corine | Nancy Opel |
 | Dimas | Kevin Chamberlin |
-| Harlequin | Daniel Jenkins, Paul Harman, Roger Bart, Tom Plotkin |
+| Harlequin | Tom Plotkin |
+| Harlequin | Daniel Jenkins |
+| Harlequin | Paul Harman |
+| Harlequin | Roger Bart |
 | Hesione | Betty Buckley |
-| Performer | Christopher Sieber, F Murray Abraham |
+| Performer | Christopher Sieber |
+| Performer | F Murray Abraham |
 | Unnamed role | Susan Egan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -133,16 +502,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 15 |
+| First report | 1997-09-28 |
+| Last report | 1998-01-04 |
+| Total gross | $3,700,422 |
+| Paid attendance | 80,669 |
+| Reported performances | 85 |
+| Average ticket | $45.87 |
+| Average capacity | 67.4% |
+| Best week | 1997-11-16 · $314,554 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Resembling a chamber musical more than a traditional book musical, it is based on the 1732 Pierre de Marivaux commedia dell'arte play Le Triomphe de l'Amour. The story centers on Spartan princess Léonide, whose love for Agis is complicated by the fact her throne was wrongfully wrested by her family from the object of her affection. Agis has been raised an educated man ruled by reason rather than passion by his uncle Hermocrates and his aunt Hesione. The princess, conspiring with her servant Corine, disguises herself as Phocion in order to infiltrate the guarded "men-only" palace compound occupied by Agis, who is plotting her assassination. Complications ensue when both Agis and Hermocrates separately guess her secret, and she tells the former she's Cécile, on the lam from an undesirable paramour, and to the latter claims to be Aspasie, who wishes to study philosophy with him. Adding to the convoluted plot are Hermocrates' valet Harlequin and gardener Dimas.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Triumph of Love (musical)](https://en.wikipedia.org/wiki/Triumph_of_Love_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

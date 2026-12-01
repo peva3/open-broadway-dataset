@@ -1,30 +1,254 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321749"
 title: "Measure for Measure"
 slug: "measure-for-measure-1973"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1973-12-26"
-closing_date: "1974-01-11"
-preview_date: null
-performances: 7
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Billy Rose Theatre"
-  city: "New York"
-  id: "7049"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1973-12-26"
+  closing: "1974-01-11"
+counts:
+  previews: null
+  performances: 7
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Billy Rose Theatre"
+      city: "New York"
+      start: "1973-12-26"
+      end: "1974-01-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Elbow"
+      performer: "Benjamin Hendrickson"
+      person_id: "9404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Duke"
+      performer: "David Ogden Stiers"
+      person_id: "22112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angelo"
+      performer: "David Schramm"
+      person_id: "22256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Froth"
+      performer: "Gerald Shaw"
+      person_id: "39941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother Superior"
+      performer: "Gisela Caldwell"
+      person_id: "40674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pompey"
+      performer: "Jared Sakren"
+      person_id: "53071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barnardine"
+      performer: "Joel Colodner"
+      person_id: "56567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abhorson"
+      performer: "John Michalski"
+      person_id: "58160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friar Pete"
+      performer: "Kevin Kline"
+      person_id: "63655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabella"
+      performer: "Leah Chandler"
+      person_id: "65488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mistress Overdone"
+      performer: "Mary Lou Rosato"
+      person_id: "76007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabella"
+      performer: "Mary Joan Negro"
+      person_id: "76362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julietta"
+      performer: "Nita Angeletti"
+      person_id: "85024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Provost"
+      performer: "Norman Snow"
+      person_id: "85496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Patti LuPone"
+      person_id: "87355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claudio"
+      performer: "Peter Dvorsky"
+      person_id: "89122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Escalus"
+      performer: "Richard Ooms"
+      person_id: "93025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucio"
+      performer: "Sam Tsoutsouvas"
+      person_id: "98221"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Virgil Thomson"
+      person_id: "107771"
+    - department: "design"
+      role: "scenic designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "costume designer"
+      name: "John David Ridge"
+      person_id: "57233"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+  producers:
+    - role: "producer"
+      name: "John Houseman"
+      person_id: "57753"
+  crew:
+    - role: "production stage manager"
+      name: "Peter B Mumford"
+      person_id: "89005"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Measure for Measure"
+  url: "https://en.wikipedia.org/wiki/Measure_for_Measure"
+  pageid: 59411
+  match_score: 4
+  summary: "Measure for Measure is a play by William Shakespeare, believed to have been written in 1603 or 1604 and first performed in 1604. It was published in the First Folio of 1623.\nThe play centres on the despotic and puritanical Angelo, a deputy entrusted to rule the city of Vienna in the absence of Duke Vincentio. Vincentio has not actually left the city, but disguised himself as a humble friar to observe Angelo's regency and his citizens' lives. Angelo persecutes a young man, Claudio, for the crime of fornication, sentencing him to death on a technicality. Angelo then attempts to exploit Claudio's sister Isabella, a chaste and innocent nun, when she comes to plead for her brother's life.\nMeasure for Measure was printed as a comedy in the First Folio and continues to be classified as one. Though it shares features with other Shakespearean comedies, such as word play, irony, disguise and substitution as plot devices, it also features tragic elements such as executions and soliloquies, with Claudio's speech \"Ay, but to die, and go we know not where...\" in particular having been favourably compared to those of tragic heroes like Prince Hamlet. Because of this ambiguous tone, it is often …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Measure for Measure
 
 *Original play · opened 26 December 1973 at the Billy Rose Theatre, New York*
+
+## Summary
+
+Measure for Measure is a play by William Shakespeare, believed to have been written in 1603 or 1604 and first performed in 1604. It was published in the First Folio of 1623.
+The play centres on the despotic and puritanical Angelo, a deputy entrusted to rule the city of Vienna in the absence of Duke Vincentio. Vincentio has not actually left the city, but disguised himself as a humble friar to observe Angelo's regency and his citizens' lives. Angelo persecutes a young man, Claudio, for the crime of fornication, sentencing him to death on a technicality. Angelo then attempts to exploit Claudio's sister Isabella, a chaste and innocent nun, when she comes to plead for her brother's life.
+Measure for Measure was printed as a comedy in the First Folio and continues to be classified as one. Though it shares features with other Shakespearean comedies, such as word play, irony, disguise and substitution as plot devices, it also features tragic elements such as executions and soliloquies, with Claudio's speech "Ay, but to die, and go we know not where..." in particular having been favourably compared to those of tragic heroes like Prince Hamlet. Because of this ambiguous tone, it is often …
 
 ## Run
 
@@ -34,8 +258,14 @@ sources:
 | Previewed from | — |
 | Closed | 1974-01-11 |
 | Performances | 7 |
-| Theatre | Billy Rose Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Billy Rose Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +280,8 @@ sources:
 | Escalus | Richard Ooms |
 | Friar Pete | Kevin Kline |
 | Froth | Gerald Shaw |
-| Isabella | Leah Chandler, Mary Joan Negro |
+| Isabella | Leah Chandler |
+| Isabella | Mary Joan Negro |
 | Julietta | Nita Angeletti |
 | Lucio | Sam Tsoutsouvas |
 | Mistress Overdone | Mary Lou Rosato |
@@ -59,13 +290,21 @@ sources:
 | Provost | Norman Snow |
 | The Duke | David Ogden Stiers |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
 | composer (incidental music) | Virgil Thomson |
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -88,23 +327,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Peter B Mumford |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | William Shakespeare |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Measure for Measure](https://en.wikipedia.org/wiki/Measure_for_Measure) (CC BY-SA).

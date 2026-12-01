@@ -1,26 +1,145 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-329652"
 title: "The Real Inspector Hound and The Fifteen Minute Hamlet"
 slug: "the-real-inspector-hound-and-the-fifteen-minute-hamlet-1992"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1992-08-13"
-closing_date: "1992-10-04"
-preview_date: null
-performances: 61
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Criterion Center Stage Right"
-  city: "New York"
-  id: "5271"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1992-08-13"
+  closing: "1992-10-04"
+counts:
+  previews: null
+  performances: 61
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Criterion Center Stage Right"
+      city: "New York"
+      start: "1992-08-13"
+      end: "1992-10-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast: []
+  understudies: []
+  swings: []
+  standbys: []
+  creative: []
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1992-08-02"
+  last_week: "1992-10-04"
+  weeks: 10
+  total_gross: 855076
+  total_attendance: 32296
+  total_performances: 61
+  average_ticket: 26.48
+  average_capacity_pct: 83.0
+  best_week: "1992-09-06"
+  best_week_gross: 105050
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1992-08-02"
+      gross: 61135
+      attendance: 2398
+      capacity_pct: 68.65
+      performances: 0
+    - week: "1992-08-09"
+      gross: 85663
+      attendance: 3547
+      capacity_pct: 101.55
+      performances: 0
+    - week: "1992-08-16"
+      gross: 91767
+      attendance: 3368
+      capacity_pct: 84.37
+      performances: 5
+    - week: "1992-08-23"
+      gross: 102502
+      attendance: 3739
+      capacity_pct: 93.66
+      performances: 8
+    - week: "1992-08-30"
+      gross: 99701
+      attendance: 3766
+      capacity_pct: 94.34
+      performances: 8
+    - week: "1992-09-06"
+      gross: 105050
+      attendance: 3738
+      capacity_pct: 93.64
+      performances: 8
+    - week: "1992-09-13"
+      gross: 89675
+      attendance: 3757
+      capacity_pct: 94.11
+      performances: 8
+    - week: "1992-09-20"
+      gross: 90377
+      attendance: 3441
+      capacity_pct: 86.2
+      performances: 8
+    - week: "1992-09-27"
+      gross: 64834
+      attendance: 2288
+      capacity_pct: 57.31
+      performances: 8
+    - week: "1992-10-04"
+      gross: 64372
+      attendance: 2254
+      capacity_pct: 56.46
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-cast"
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No cast credits recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Real Inspector Hound and The Fifteen Minute Hamlet
@@ -35,8 +154,46 @@ sources:
 | Previewed from | — |
 | Closed | 1992-10-04 |
 | Performances | 61 |
-| Theatre | Criterion Center Stage Right |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Criterion Center Stage Right, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
+
+## Cast
+
+No cast credits recorded.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -44,19 +201,49 @@ sources:
 | --- | --- |
 | playwright | Tom Stoppard |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 10 |
+| First report | 1992-08-02 |
+| Last report | 1992-10-04 |
+| Total gross | $855,076 |
+| Paid attendance | 32,296 |
+| Reported performances | 61 |
+| Average ticket | $26.48 |
+| Average capacity | 83.0% |
+| Best week | 1992-09-06 · $105,050 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-cast`, `no-understudies`
+Flags: `no-cast`, `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

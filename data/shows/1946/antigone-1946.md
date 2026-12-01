@@ -1,25 +1,207 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322699"
 title: "Antigone"
 slug: "antigone-1946"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1946-02-18"
-closing_date: "1946-05-04"
-preview_date: null
-performances: 64
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1946-02-18"
+  closing: "1946-05-04"
+counts:
+  previews: null
+  performances: 64
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1946-02-18"
+      end: "1946-05-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Page"
+      performer: "Albert Biondo"
+      person_id: "2021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Bertha Belmore"
+      person_id: "9963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Creon"
+      performer: "Cedric Hardwicke"
+      person_id: "15686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Guard"
+      performer: "David J Stewart"
+      person_id: "21880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eurydice"
+      performer: "Eveline Vaughan"
+      person_id: "32795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Guard"
+      performer: "George Mathews"
+      person_id: "39098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Horace Braham"
+      person_id: "47267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antigone"
+      performer: "Katharine Cornell"
+      person_id: "62156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eurydice"
+      performer: "Merle Maddern"
+      person_id: "78269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Guard"
+      performer: "Michael Higgins"
+      person_id: "78763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messenger"
+      performer: "Oliver Cliff"
+      person_id: "85954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ismene"
+      performer: "Ruth Matteson"
+      person_id: "97306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Haemon"
+      performer: "Wesley Addy"
+      person_id: "109740"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger"
+      name: "Alexander Haas"
+      person_id: "2634"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "producer (in association with)"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "producer"
+      name: "Katharine Cornell"
+      person_id: "62156"
+  crew:
+    - role: "stage manager"
+      name: "James Neilson"
+      person_id: "51964"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Antigone
@@ -34,8 +216,14 @@ sources:
 | Previewed from | — |
 | Closed | 1946-05-04 |
 | Performances | 64 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +232,8 @@ sources:
 | Antigone | Katharine Cornell |
 | Chorus | Horace Braham |
 | Creon | Cedric Hardwicke |
-| Eurydice | Eveline Vaughan, Merle Maddern |
+| Eurydice | Eveline Vaughan |
+| Eurydice | Merle Maddern |
 | First Guard | George Mathews |
 | Haemon | Wesley Addy |
 | Ismene | Ruth Matteson |
@@ -54,7 +243,11 @@ sources:
 | Second Guard | David J Stewart |
 | Third Guard | Michael Higgins |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -91,6 +284,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | James Neilson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,17 +295,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,373 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2511"
 title: "My Romance"
 slug: "my-romance-1948"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1948-10-19"
-closing_date: "1949-01-08"
-preview_date: null
-performances: 95
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1948-10-19"
+  closing: "1949-01-08"
+counts:
+  previews: null
+  performances: 95
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1948-10-19"
+      end: "1949-01-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Rosella"
+      performer: "Allegra Varron"
+      person_id: "3735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lawrence Riley"
+      performer: "Andy Aprea"
+      person_id: "4855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Marguerita Cavallini"
+      performer: "Anne Jeffreys"
+      person_id: "5841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. DeWitt"
+      performer: "Barbara Patton"
+      person_id: "8348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Armstrong"
+      performer: "Bill Berrian"
+      person_id: "11041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dewitt Bodeen"
+      performer: "Donald Crocker"
+      person_id: "24216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Putman"
+      performer: "Doris Patston"
+      person_id: "24739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Maid"
+      performer: "Edith Lane"
+      person_id: "27115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Veronica DeWitt"
+      performer: "Gail Adams"
+      person_id: "37500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Guest"
+      performer: "Harold Ronk"
+      person_id: "43413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Van Tuyl"
+      performer: "Hazel Dawn"
+      person_id: "44740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Potherton"
+      performer: "Hildegarde Halliday"
+      person_id: "47048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Suzette Armstrong"
+      performer: "Joan Shepard"
+      person_id: "56020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Guest"
+      performer: "June Reimer"
+      person_id: "61495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop Armstrong"
+      performer: "Lawrence Brooks"
+      person_id: "65259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertie Wessel"
+      performer: "Lawrence Weber"
+      person_id: "65399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Guest"
+      performer: "LeRoy Bush"
+      person_id: "65451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thyra Winslow"
+      performer: "Lou Maddox"
+      person_id: "68910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Octavia Fotheringham"
+      performer: "Luella Gear"
+      person_id: "70101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte Armstrong"
+      performer: "Madeline Holmes"
+      person_id: "71318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice"
+      performer: "Marion Bradley"
+      person_id: "73973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Guest"
+      performer: "Martha Burnett"
+      person_id: "75051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret Fears"
+      performer: "Mary Jane Sloan"
+      person_id: "75908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rupert Chandler"
+      performer: "Melton Moore"
+      person_id: "78136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cornelius Van Tuyl"
+      performer: "Melville Ruick"
+      person_id: "78157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Guest"
+      performer: "Muriel Birkhead"
+      person_id: "82899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vladimir Luccachevitch"
+      performer: "Nat Burns"
+      person_id: "83706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Joyce"
+      performer: "Natalie Norman"
+      person_id: "83837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page Boy"
+      performer: "Norval Tormsen"
+      person_id: "85551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Maid"
+      performer: "Patricia Boyer"
+      person_id: "86932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Frederick Putman"
+      performer: "Rex Evans"
+      person_id: "92317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tosatti"
+      performer: "Tito Coral"
+      person_id: "105167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Percival Hawthorne-Hillary"
+      performer: "Tom Bate"
+      person_id: "105290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgianna Curtright"
+      performer: "Verna Epperly"
+      person_id: "106971"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "musical director"
+      name: "Roland Fiore"
+      person_id: "95493"
+    - department: "music"
+      role: "composer"
+      name: "Sigmund Romberg"
+      person_id: "100216"
+    - department: "direction"
+      role: "choreographer"
+      name: "Fredric N Kelly"
+      person_id: "37124"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Rowland Leigh"
+      person_id: "96455"
+    - department: "design"
+      role: "costume designer"
+      name: "Lou Eisele"
+      person_id: "68881"
+    - department: "design"
+      role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "My Romance (musical)"
+  url: "https://en.wikipedia.org/wiki/My_Romance_%28musical%29"
+  pageid: 73563544
+  match_score: 13
+  summary: "My Romance is a musical comedy in three acts with book and lyrics by Rowland Leigh, and music by Sigmund Romberg. It was produced on Broadway in 1948."
+  plot: "“My Romance” told the story of a minister who fell in love with an opera diva.  Edward Brewster Sheldon, who died in 1946 at the age of 60, wrote this sentimental drama in 1913 and it made the actress Doris Keane a memorable figure in American theatre."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # My Romance
 
 *Original musical · opened 19 October 1948 at the Shubert Theatre (Broadway), New York*
+
+## Summary
+
+My Romance is a musical comedy in three acts with book and lyrics by Rowland Leigh, and music by Sigmund Romberg. It was produced on Broadway in 1948.
 
 ## Run
 
@@ -34,8 +377,14 @@ sources:
 | Previewed from | — |
 | Closed | 1949-01-08 |
 | Performances | 95 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,7 +408,11 @@ sources:
 | Mme. Marguerita Cavallini | Anne Jeffreys |
 | Mrs. DeWitt | Barbara Patton |
 | Octavia Fotheringham | Luella Gear |
-| Other Guest | Harold Ronk, June Reimer, LeRoy Bush, Martha Burnett, Muriel Birkhead |
+| Other Guest | Harold Ronk |
+| Other Guest | June Reimer |
+| Other Guest | LeRoy Bush |
+| Other Guest | Martha Burnett |
+| Other Guest | Muriel Birkhead |
 | Page Boy | Norval Tormsen |
 | Percival Hawthorne-Hillary | Tom Bate |
 | Rosella | Allegra Varron |
@@ -72,7 +425,11 @@ sources:
 | Veronica DeWitt | Gail Adams |
 | Vladimir Luccachevitch | Nat Burns |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -104,6 +461,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general press representative | C P Greneker |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -111,18 +476,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Rowland Leigh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+“My Romance” told the story of a minister who fell in love with an opera diva.  Edward Brewster Sheldon, who died in 1946 at the age of 60, wrote this sentimental drama in 1913 and it made the actress Doris Keane a memorable figure in American theatre.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [My Romance (musical)](https://en.wikipedia.org/wiki/My_Romance_%28musical%29) (CC BY-SA).

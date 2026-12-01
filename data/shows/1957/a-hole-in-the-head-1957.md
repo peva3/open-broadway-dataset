@@ -1,30 +1,220 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321285"
 title: "A Hole in the Head"
 slug: "a-hole-in-the-head-1957"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1957-02-28"
-closing_date: "1957-07-13"
-preview_date: null
-performances: 156
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1957-02-28"
+  closing: "1957-07-13"
+counts:
+  previews: null
+  performances: 156
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1957-02-28"
+      end: "1957-07-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Fessler"
+      performer: "Connie Sawyer"
+      person_id: "19471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max"
+      performer: "David Burns"
+      person_id: "21575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Goldblatt"
+      performer: "Jacob Mestel"
+      person_id: "50888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shirl"
+      performer: "Joyce Van+Patten"
+      person_id: "60565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sophie"
+      performer: "Kay Medford"
+      person_id: "62863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herbert"
+      performer: "Larry Hart"
+      person_id: "64717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Rogers"
+      performer: "Lee Grant"
+      person_id: "65619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tina"
+      performer: "Louise Erickson"
+      person_id: "69433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank"
+      performer: "Milton J Williams"
+      person_id: "80088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Diamond"
+      performer: "Morris Strassberg"
+      person_id: "81886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sidney"
+      performer: "Paul Douglas"
+      person_id: "87565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lenny"
+      performer: "Tom Pedi"
+      person_id: "105556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ally"
+      performer: "Tommy White"
+      person_id: "105776"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "design"
+      role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "costume designer"
+      name: "Patton Campbell"
+      person_id: "87378"
+  producers:
+    - role: "producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+  crew:
+    - role: "production stage manager"
+      name: "Peter Zeisler"
+      person_id: "89495"
+    - role: "stage manager"
+      name: "Walter Neal"
+      person_id: "109225"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "A Hole in the Head"
+  url: "https://en.wikipedia.org/wiki/A_Hole_in_the_Head"
+  pageid: 5577180
+  match_score: 4
+  summary: "A Hole in the Head is a 1959 DeLuxe Color CinemaScope American comedy film directed by Frank Capra and starring Frank Sinatra, Edward G. Robinson, Eleanor Parker, Keenan Wynn, Carolyn Jones and Thelma Ritter and released by United Artists. It was based upon the play of the same name by Arnold Schulman.\nThe film introduced the Academy Award-winning song \"High Hopes\" by Sammy Cahn and Jimmy Van Heusen, a Sinatra standard used as a campaign song by John F. Kennedy during the presidential election the following year. Sinatra sings \"All My Tomorrows,\" another Cahn/Van Heusen song, under the opening titles."
+  plot: "Tony Manetta moved from New York to Miami with two friends 20 years ago, searching for wealth and success. One friend, Jerry Marks, became a prosperous promoter while his younger friend drives a taxi. Tony manages a small hotel called the Garden of Eden. He was raised poor but spoiled, spending money on expensive suits and a Cadillac despite always being in debt and refusing to become more responsible. He is also the widowed father of 11-year-old son Ally.\nIn debt with the rent five months in arrears, Tony is given 48 hours by his landlord to raise $5,300 or else lose the hotel. In desperation, Tony calls his older brother Mario, who owns a clothing store and has loaned Tony money multiple times. Tony lies and says that he needs a loan because Ally is ill. Mario and his wife Sophie fly to Miami and discover the truth.\nIn Mario's eyes, Tony is a bum who wastes money on fanciful dreams rather than performing honest, hard work. He agrees to stake Tony the funds but only for a sensible small business, not dreams of fancy hotels or casinos. Mario arranges for Tony to meet Eloise Rogers, a widow and an acquaintance of Sophie, who is considered a more appropriate companion for Tony than his current girlfriend Shirl.\nTony is impressed with Eloise and Ally likes her as well. Mario offends her with prying questions about her late husband's will and finances, causing Tony to confess why they were introduced. Eloise reveals to Tony that, having lost both her husband and son, she wants to be with someone who needs her.\nJerry invites Tony to a party. Pretending to be prosperous, Tony explains his scheme to buy land in Florida and open a second Disneyland there. Jerry seems interested in being his partner again. He takes Tony to a greyhound racing track, where Tony uses the $500 that he earned from selling his Cadillac to match Jerry's large bet. His dog wins, but he lets it ride in the next race. The obvious desperation in Tony's voice as he roots for the dog to win indicates to Jerry that Tony is not a man of means. Jerry chastises him and tries to insultingly hand him some cash. When Tony throws the cash handout in Jerry's face, Tony is punched by one of Jerry's bodyguards.\nTony decides that it would be best if Ally lived in New York with Mario and Sophie and tells Ally that he is unwanted. Tony goes to the beach by himself, but Ally finds him, and soon Eloise joins them. Mario and Sophie take a long overdue vacation."
+  awards_text: "The film's song \"High Hopes\" was nominated by the American Film Institute for inclusion in its 2004 AFI's 100 Years...100 Songs list."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # A Hole in the Head
 
 *Original play · opened 28 February 1957 at the Plymouth Theatre, New York*
+
+## Summary
+
+A Hole in the Head is a 1959 DeLuxe Color CinemaScope American comedy film directed by Frank Capra and starring Frank Sinatra, Edward G. Robinson, Eleanor Parker, Keenan Wynn, Carolyn Jones and Thelma Ritter and released by United Artists. It was based upon the play of the same name by Arnold Schulman.
+The film introduced the Academy Award-winning song "High Hopes" by Sammy Cahn and Jimmy Van Heusen, a Sinatra standard used as a campaign song by John F. Kennedy during the presidential election the following year. Sinatra sings "All My Tomorrows," another Cahn/Van Heusen song, under the opening titles.
 
 ## Run
 
@@ -34,8 +224,14 @@ sources:
 | Previewed from | — |
 | Closed | 1957-07-13 |
 | Performances | 156 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -55,7 +251,15 @@ sources:
 | Sophie | Kay Medford |
 | Tina | Louise Erickson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,23 +289,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Peter Zeisler |
 | stage manager | Walter Neal |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Arnold Schulman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Tony Manetta moved from New York to Miami with two friends 20 years ago, searching for wealth and success. One friend, Jerry Marks, became a prosperous promoter while his younger friend drives a taxi. Tony manages a small hotel called the Garden of Eden. He was raised poor but spoiled, spending money on expensive suits and a Cadillac despite always being in debt and refusing to become more responsible. He is also the widowed father of 11-year-old son Ally.
+In debt with the rent five months in arrears, Tony is given 48 hours by his landlord to raise $5,300 or else lose the hotel. In desperation, Tony calls his older brother Mario, who owns a clothing store and has loaned Tony money multiple times. Tony lies and says that he needs a loan because Ally is ill. Mario and his wife Sophie fly to Miami and discover the truth.
+In Mario's eyes, Tony is a bum who wastes money on fanciful dreams rather than performing honest, hard work. He agrees to stake Tony the funds but only for a sensible small business, not dreams of fancy hotels or casinos. Mario arranges for Tony to meet Eloise Rogers, a widow and an acquaintance of Sophie, who is considered a more appropriate companion for Tony than his current girlfriend Shirl.
+Tony is impressed with Eloise and Ally likes her as well. Mario offends her with prying questions about her late husband's will and finances, causing Tony to confess why they were introduced. Eloise reveals to Tony that, having lost both her husband and son, she wants to be with someone who needs her.
+Jerry invites Tony to a party. Pretending to be prosperous, Tony explains his scheme to buy land in Florida and open a second Disneyland there. Jerry seems interested in being his partner again. He takes Tony to a greyhound racing track, where Tony uses the $500 that he earned from selling his Cadillac to match Jerry's large bet. His dog wins, but he lets it ride in the next race. The obvious desperation in Tony's voice as he roots for the dog to win indicates to Jerry that Tony is not a man of means. Jerry chastises him and tries to insultingly hand him some cash. When Tony throws the cash handout in Jerry's face, Tony is punched by one of Jerry's bodyguards.
+Tony decides that it would be best if Ally lived in New York with Mario and Sophie and tells Ally that he is unwanted. Tony goes to the beach by himself, but Ally finds him, and soon Eloise joins them. Mario and Sophie take a long overdue vacation.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Hole in the Head](https://en.wikipedia.org/wiki/A_Hole_in_the_Head) (CC BY-SA).

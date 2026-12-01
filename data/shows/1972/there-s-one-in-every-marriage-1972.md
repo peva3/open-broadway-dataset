@@ -1,25 +1,269 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321699"
 title: "There's One in Every Marriage"
 slug: "there-s-one-in-every-marriage-1972"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1972-01-03"
-closing_date: "1972-01-15"
-preview_date: null
-performances: 16
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1972-01-03"
+  closing: "1972-01-15"
+counts:
+  previews: null
+  performances: 16
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1972-01-03"
+      end: "1972-01-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Hotel Guest"
+      performer: "Barbara Lester"
+      person_id: "8291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Guest"
+      performer: "Carol Jenkins"
+      person_id: "14745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldignac"
+      performer: "Donald Ewer"
+      person_id: "24235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Guest"
+      performer: "Eugene Brezany"
+      person_id: "32322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commissioner"
+      performer: "Hamish Robertson"
+      person_id: "43025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Pinchard"
+      performer: "Helen Burns"
+      person_id: "45042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roubillon"
+      performer: "Jack Creley"
+      person_id: "50165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara"
+      performer: "Jeanette Landis"
+      person_id: "53887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Manager"
+      performer: "John Cutts"
+      person_id: "57201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gerome"
+      performer: "Joseph Maher"
+      person_id: "59807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Guest"
+      performer: "Luke Wymes"
+      person_id: "70176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ulla"
+      performer: "Marilyn Gardner"
+      person_id: "73833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Armandine"
+      performer: "Patricia Gage"
+      person_id: "86986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pontagnac"
+      performer: "Peter Donat"
+      person_id: "89115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vatelin"
+      performer: "Richard Curnock"
+      person_id: "92635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucienne"
+      performer: "Roberta Maxwell"
+      person_id: "95070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor"
+      performer: "Robin Marshall"
+      person_id: "95156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Guest"
+      performer: "Stewart Robinson"
+      person_id: "101761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Asst. Commissioner"
+      performer: "Tom Alway"
+      person_id: "105276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pinchard"
+      performer: "Tony Van Bridge"
+      person_id: "105984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Pontignac"
+      performer: "Tudi Wiggins"
+      person_id: "106299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Commissioner"
+      performer: "Wyman Pendleton"
+      person_id: "112153"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Jean Gascon"
+      person_id: "53563"
+    - department: "design"
+      role: "scenic designer"
+      name: "Alan Barlow"
+      person_id: "1757"
+    - department: "design"
+      role: "lighting designer"
+      name: "Gil Wechsler"
+      person_id: "40452"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (in association with)"
+      name: "Byron Goldman"
+      person_id: "13634"
+    - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+  crew:
+    - role: "stage manager"
+      name: "Elspeth Gaylor"
+      person_id: "30461"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # There's One in Every Marriage
@@ -34,8 +278,14 @@ sources:
 | Previewed from | — |
 | Closed | 1972-01-15 |
 | Performances | 16 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +296,11 @@ sources:
 | Clara | Jeanette Landis |
 | Commissioner | Hamish Robertson |
 | Gerome | Joseph Maher |
-| Hotel Guest | Barbara Lester, Carol Jenkins, Eugene Brezany, Luke Wymes, Stewart Robinson |
+| Hotel Guest | Stewart Robinson |
+| Hotel Guest | Carol Jenkins |
+| Hotel Guest | Eugene Brezany |
+| Hotel Guest | Luke Wymes |
+| Hotel Guest | Barbara Lester |
 | Hotel Manager | John Cutts |
 | Lucienne | Roberta Maxwell |
 | Mme. Pinchard | Helen Burns |
@@ -60,7 +314,15 @@ sources:
 | Vatelin | Richard Curnock |
 | Victor | Robin Marshall |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -90,17 +352,42 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Elspeth Gaylor |
 
-## Data gaps
+## Orchestra
 
-- No preview date recorded.
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

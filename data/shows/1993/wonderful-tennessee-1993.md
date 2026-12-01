@@ -1,25 +1,221 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324011"
 title: "Wonderful Tennessee"
 slug: "wonderful-tennessee-1993"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1993-10-24"
-closing_date: "1993-10-31"
-preview_date: null
-performances: 9
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1993-10-24"
+  closing: "1993-10-31"
+counts:
+  previews: null
+  performances: 9
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1993-10-24"
+      end: "1993-10-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Angela"
+      performer: "Catherine Byrne"
+      person_id: "15324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "Charlie Giordano"
+      person_id: "17212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Terry"
+      performer: "Donal McCann"
+      person_id: "24157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Berna"
+      performer: "Ellen Tobie"
+      person_id: "30017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Berna"
+      performer: "Ingrid Craigie"
+      person_id: "48297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank"
+      performer: "John P Kavanagh"
+      person_id: "58282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trish"
+      performer: "Maggie Marshall"
+      person_id: "71639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trish"
+      performer: "Marion O'Dwyer"
+      person_id: "74167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "Robert A Black"
+      person_id: "93660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Terry"
+      performer: "\"ii\" Robert Emmet"
+      person_id: "94056"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Patrick Mason"
+      person_id: "87224"
+    - department: "design"
+      role: "logo designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "sound designer"
+      name: "Dave Nolan"
+      person_id: "21432"
+    - department: "design"
+      role: "scenic designer"
+      name: "Joe Vanek"
+      person_id: "56530"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Michael Baldassari"
+      person_id: "78436"
+    - department: "design"
+      role: "lighting designer"
+      name: "Mick Hughes"
+      person_id: "79470"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (in association with)"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "producer"
+      name: "Noel Pearson"
+      person_id: "85104"
+  crew:
+    - role: "stage manager"
+      name: "Judith Binus"
+      person_id: "60673"
+    - role: "production stage manager"
+      name: "Sally Jacobs"
+      person_id: "97939"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1993-10-10"
+  last_week: "1993-10-31"
+  weeks: 4
+  total_gross: 572731
+  total_attendance: 22792
+  total_performances: 9
+  average_ticket: 25.13
+  average_capacity_pct: 74.1
+  best_week: "1993-10-17"
+  best_week_gross: 178690
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1993-10-10"
+      gross: 103070
+      attendance: 4447
+      capacity_pct: 82.81
+      performances: 0
+    - week: "1993-10-17"
+      gross: 178690
+      attendance: 7332
+      capacity_pct: 85.34
+      performances: 0
+    - week: "1993-10-24"
+      gross: 161423
+      attendance: 6281
+      capacity_pct: 73.1
+      performances: 1
+    - week: "1993-10-31"
+      gross: 129548
+      attendance: 4732
+      capacity_pct: 55.07
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Wonderful Tennessee
@@ -34,21 +230,39 @@ sources:
 | Previewed from | — |
 | Closed | 1993-10-31 |
 | Performances | 9 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Angela | Catherine Byrne |
-| Berna | Ellen Tobie, Ingrid Craigie |
+| Berna | Ellen Tobie |
+| Berna | Ingrid Craigie |
 | Frank | John P Kavanagh |
-| George | Charlie Giordano, Robert A Black |
-| Terry | "ii" Robert Emmet, Donal McCann |
-| Trish | Maggie Marshall, Marion O'Dwyer |
+| George | Charlie Giordano |
+| George | Robert A Black |
+| Terry | Donal McCann |
+| Terry | "ii" Robert Emmet |
+| Trish | Maggie Marshall |
+| Trish | Marion O'Dwyer |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,6 +299,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Sally Jacobs |
 | stage manager | Judith Binus |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -94,17 +312,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 4 |
+| First report | 1993-10-10 |
+| Last report | 1993-10-31 |
+| Total gross | $572,731 |
+| Paid attendance | 22,792 |
+| Reported performances | 9 |
+| Average ticket | $25.13 |
+| Average capacity | 74.1% |
+| Best week | 1993-10-17 · $178,690 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

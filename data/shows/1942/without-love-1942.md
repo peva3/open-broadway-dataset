@@ -1,30 +1,197 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322642"
 title: "Without Love"
 slug: "without-love-1942"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1942-11-10"
-closing_date: "1943-02-13"
-preview_date: null
-performances: 113
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "St. James Theatre"
-  city: "New York"
-  id: "5077"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1942-11-10"
+  closing: "1943-02-13"
+counts:
+  previews: null
+  performances: 113
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "St. James Theatre (Broadway)"
+      city: "New York"
+      start: "1942-11-10"
+      end: "1943-02-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Kitty Trimble"
+      performer: "Audrey Christie"
+      person_id: "7604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha Ladd"
+      performer: "Ellen Morgan"
+      person_id: "29981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrick Jamieson"
+      performer: "Elliott Nugent"
+      person_id: "30081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna"
+      performer: "Emily Massey"
+      person_id: "30744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jamie Coe Rowan"
+      performer: "Katharine Hepburn"
+      person_id: "62164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Emmet Riordan"
+      performer: "Neil Fitzgerald"
+      person_id: "84121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Hood"
+      performer: "Robert Chisholm"
+      person_id: "93877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Baillie"
+      performer: "Robert Shayne"
+      person_id: "94809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grant Vincent"
+      performer: "Beal"
+      person_id: "96655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Carrel"
+      performer: "Sherling Oliver"
+      person_id: "99780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quentin Ladd"
+      performer: "Tony Bickley"
+      person_id: "105845"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Robert B Sinclair"
+      person_id: "93721"
+    - department: "design"
+      role: "lighting designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "assistant stage manager"
+      name: "Hugh Franklin"
+      person_id: "47666"
+    - role: "stage manager"
+      name: "Karl Nielsen"
+      person_id: "61921"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Without Love (film)"
+  url: "https://en.wikipedia.org/wiki/Without_Love_%28film%29"
+  pageid: 11165069
+  match_score: 7
+  summary: "Without Love is a 1945 romantic comedy film directed by Harold S. Bucquet and starring Spencer Tracy, Katharine Hepburn, and Lucille Ball. Based on a 1942 play by Philip Barry, the film's screenplay was written by Donald Ogden Stewart."
+  plot: "Lonely widow Jamie Rowan helps the war effort by marrying a military research scientist, Patrick Jamieson, who has set up his lab in her house in Washington, D.C. Patrick has had all the worst of love, and Jamie all the best. They both believe a marriage could be a success without love, as it reduces the chances of jealousy and bickering and all the other marital disadvantages. But as the film progresses, the inevitable happens as they begin to fall in love with each other."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Without Love
 
 *Original play · opened 10 November 1942 at the St. James Theatre (Broadway), New York*
+
+## Summary
+
+Without Love is a 1945 romantic comedy film directed by Harold S. Bucquet and starring Spencer Tracy, Katharine Hepburn, and Lucille Ball. Based on a 1942 play by Philip Barry, the film's screenplay was written by Donald Ogden Stewart.
 
 ## Run
 
@@ -34,8 +201,14 @@ sources:
 | Previewed from | — |
 | Closed | 1943-02-13 |
 | Performances | 113 |
-| Theatre | St. James Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | St. James Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +226,15 @@ sources:
 | Richard Hood | Robert Chisholm |
 | Robert Emmet Riordan | Neil Fitzgerald |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,6 +264,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Hugh Franklin |
 | stage manager | Karl Nielsen |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -90,17 +275,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Philip Barry |
 | theatre owner / operator | Select Operating Corporation |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Lonely widow Jamie Rowan helps the war effort by marrying a military research scientist, Patrick Jamieson, who has set up his lab in her house in Washington, D.C. Patrick has had all the worst of love, and Jamie all the best. They both believe a marriage could be a success without love, as it reduces the chances of jealousy and bickering and all the other marital disadvantages. But as the film progresses, the inevitable happens as they begin to fall in love with each other.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Without Love (film)](https://en.wikipedia.org/wiki/Without_Love_%28film%29) (CC BY-SA).

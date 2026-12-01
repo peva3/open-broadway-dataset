@@ -1,30 +1,253 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320652"
 title: "Mr. and Mrs. North"
 slug: "mr-and-mrs-north-1941"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1941-01-12"
-closing_date: "1941-05-31"
-preview_date: null
-performances: 163
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1941-01-12"
+  closing: "1941-05-31"
+counts:
+  previews: null
+  performances: 163
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1941-01-12"
+      end: "1941-05-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mr. North"
+      performer: "Albert Hackett"
+      person_id: "2097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claire Brent"
+      performer: "Barbara Wooddell"
+      person_id: "8427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenkins"
+      performer: "Carter Blake"
+      person_id: "15191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Brooks"
+      performer: "Catherine Lawrence"
+      person_id: "15405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jones"
+      performer: "Don Haggerty"
+      person_id: "23984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timothy Barnes"
+      performer: "Frank Wilcox"
+      person_id: "36090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Brooks"
+      performer: "Gordon Duff"
+      person_id: "41269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ross"
+      performer: "Harold Grau"
+      person_id: "43292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fuller Brush Man"
+      performer: "Horace Cooper"
+      person_id: "47270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane Wilson"
+      performer: "Joan Marlowe"
+      person_id: "55974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clinton Edwards"
+      performer: "Lewis Martin"
+      person_id: "67040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Wilson"
+      performer: "Lex Lindsay"
+      person_id: "67080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective Mullins"
+      performer: "Millard Mitchell"
+      person_id: "79956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis Berex"
+      performer: "Owen Davis Jr."
+      person_id: "86401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. North"
+      performer: "Peggy Conklin"
+      person_id: "88512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Weigand"
+      performer: "Philip Ober"
+      person_id: "89808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inspector O'Malley"
+      performer: "Stanley Jessup"
+      person_id: "100901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buono"
+      performer: "Tito Vuolo"
+      person_id: "105171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Medical Examiner"
+      performer: "William Barry"
+      person_id: "110229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cooper"
+      performer: "Wylie Adams"
+      person_id: "112150"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Mr. and Mrs. North"
+  url: "https://en.wikipedia.org/wiki/Mr._and_Mrs._North"
+  pageid: 1568579
+  match_score: 7
+  summary: "Mr. and Mrs. North are fictional American amateur detectives. Created by Frances and Richard Lockridge, the couple was featured in a series of 26 Mr. and Mrs. North novels, a Broadway play, a motion picture and several radio and television series."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Mr. and Mrs. North
 
 *Original play · opened 12 January 1941 at the Belasco Theatre, New York*
+
+## Summary
+
+Mr. and Mrs. North are fictional American amateur detectives. Created by Frances and Richard Lockridge, the couple was featured in a series of 26 Mr. and Mrs. North novels, a Broadway play, a motion picture and several radio and television series.
 
 ## Run
 
@@ -34,8 +257,14 @@ sources:
 | Previewed from | — |
 | Closed | 1941-05-31 |
 | Performances | 163 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -62,7 +291,15 @@ sources:
 | Ross | Harold Grau |
 | Timothy Barnes | Frank Wilcox |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,18 +313,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Jo Mielziner |
 
-## Data gaps
+## Producing and Management
 
-- No preview date recorded.
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Mr. and Mrs. North](https://en.wikipedia.org/wiki/Mr._and_Mrs._North) (CC BY-SA).

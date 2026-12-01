@@ -1,30 +1,334 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322732"
 title: "Mister Roberts"
 slug: "mister-roberts-1948"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1948-02-18"
-closing_date: "1951-01-06"
-preview_date: null
-performances: 1157
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Alvin Theatre"
-  city: "New York"
-  id: "6905"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1948-02-18"
+  closing: "1951-01-06"
+counts:
+  previews: null
+  performances: 1157
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1948-02-18"
+      end: "1951-01-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Bob Keith Jr."
+      person_id: "12048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolan"
+      performer: "Casey Walters"
+      person_id: "15247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensign Pulver"
+      performer: "David Wayne"
+      person_id: "22407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ellis Eringer"
+      person_id: "30098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gerhart"
+      performer: "\"ii\" Fred Barton"
+      person_id: "36304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Insigna"
+      performer: "Harvey Lembeck"
+      person_id: "44582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant (jg) Roberts"
+      performer: "Henry Fonda"
+      person_id: "46122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack Pierce"
+      person_id: "50562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Payne"
+      performer: "James Sherwood"
+      person_id: "52149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Ann Girard"
+      performer: "Jocelyn Brando"
+      person_id: "56162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joe Bernard"
+      person_id: "56232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dowdy"
+      performer: "Joe Marr"
+      person_id: "56408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "\"Red\" John Kullers"
+      person_id: "56711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reber"
+      performer: "John Campbell"
+      person_id: "57067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shore Patrolman"
+      performer: "John Jordan"
+      person_id: "57847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lindstrom"
+      performer: "Karl Lukas"
+      person_id: "61914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schlemmer"
+      performer: "Lee Krieger"
+      person_id: "65646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Len Smith Jr."
+      person_id: "65934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Military Policeman"
+      performer: "Marshall Jamison"
+      person_id: "74989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mikel Kane"
+      person_id: "79657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shore Patrol Officer"
+      performer: "Murray Hamilton"
+      person_id: "83037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mannion"
+      performer: "Ralph Meeker"
+      person_id: "91123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wiley"
+      performer: "Robert Baines"
+      person_id: "93730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doc"
+      performer: "Robert Keith"
+      person_id: "94337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Johnson"
+      performer: "Rusty Lane"
+      person_id: "97017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "\"Sandy\" Sanders Turner"
+      person_id: "98446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stefanowski"
+      performer: "Steven Hill"
+      person_id: "101659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tiger Andrews"
+      person_id: "104896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Walter Mullen"
+      person_id: "109216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Captain"
+      performer: "William Harrigan"
+      person_id: "110814"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "producer"
+      name: "Leland Hayward"
+      person_id: "65886"
+  crew:
+    - role: "stage manager"
+      name: "Elbert Gruver"
+      person_id: "28950"
+    - role: "assistant stage manager"
+      name: "Len Smith Jr."
+      person_id: "65934"
+    - role: "production stage manager"
+      name: "William Hammerstein"
+      person_id: "110796"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Mister Roberts (play)"
+  url: "https://en.wikipedia.org/wiki/Mister_Roberts_%28play%29"
+  pageid: 17930703
+  match_score: 10
+  summary: "Mister Roberts is a 1948 play based on the 1946 Thomas Heggen novel of the same name."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Mister Roberts
 
 *Original play · opened 18 February 1948 at the Alvin Theatre, New York*
+
+## Summary
+
+Mister Roberts is a 1948 play based on the 1946 Thomas Heggen novel of the same name.
 
 ## Run
 
@@ -34,8 +338,14 @@ sources:
 | Previewed from | — |
 | Closed | 1951-01-06 |
 | Performances | 1,157 |
-| Theatre | Alvin Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,7 +355,16 @@ sources:
 | Doc | Robert Keith |
 | Dolan | Casey Walters |
 | Dowdy | Joe Marr |
-| Ensemble | "Red" John Kullers, "Sandy" Sanders Turner, Bob Keith Jr., Ellis Eringer, Jack Pierce, Joe Bernard, Len Smith Jr., Mikel Kane, Tiger Andrews, Walter Mullen |
+| Ensemble | Tiger Andrews |
+| Ensemble | Walter Mullen |
+| Ensemble | Bob Keith Jr. |
+| Ensemble | Ellis Eringer |
+| Ensemble | Jack Pierce |
+| Ensemble | Joe Bernard |
+| Ensemble | "Red" John Kullers |
+| Ensemble | Len Smith Jr. |
+| Ensemble | Mikel Kane |
+| Ensemble | "Sandy" Sanders Turner |
 | Ensign Pulver | David Wayne |
 | Gerhart | "ii" Fred Barton |
 | Insigna | Harvey Lembeck |
@@ -63,7 +382,15 @@ sources:
 | The Captain | William Harrigan |
 | Wiley | Robert Baines |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -95,6 +422,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | William Hammerstein |
 | stage manager | Elbert Gruver |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -103,17 +434,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | John Swope |
 | theatre owner / operator | Vinton Freedley |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Mister Roberts (play)](https://en.wikipedia.org/wiki/Mister_Roberts_%28play%29) (CC BY-SA).

@@ -1,25 +1,180 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317467"
 title: "Pagan Lady"
 slug: "pagan-lady-1930"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1930-10-20"
-closing_date: null
-preview_date: null
-performances: 152
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "48th Street Theatre"
-  city: "New York"
-  id: "7094"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1930-10-20"
+  closing: null
+counts:
+  previews: null
+  performances: 152
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "48th Street Theatre"
+      city: "New York"
+      start: "1930-10-20"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Gwen Willis"
+      performer: "Elise Bartlett"
+      person_id: "29411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernest Todd"
+      performer: "Franchot Tone"
+      person_id: "34934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nellie"
+      performer: "Jane Ferrell"
+      person_id: "52564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dot Hunter"
+      performer: "Lenore Ulric"
+      person_id: "66025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Heath"
+      performer: "Leo Donnelly"
+      person_id: "66061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tola"
+      performer: "Ralph Morris"
+      person_id: "91133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry Willis"
+      performer: "Richard Terry"
+      person_id: "93192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dingo Mike"
+      performer: "Russell Hardie"
+      person_id: "96956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Malcolm Todd"
+      performer: "Thomas Findlay"
+      person_id: "104467"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Hall Johnson"
+      person_id: "42977"
+    - department: "direction"
+      role: "director (staging)"
+      name: "John D Williams"
+      person_id: "57219"
+    - department: "design"
+      role: "costume designer"
+      name: "Emmett Joyce"
+      person_id: "30960"
+    - department: "design"
+      role: "scenic designer"
+      name: "Henry Dreyfuss"
+      person_id: "46095"
+  producers:
+    - role: "producer (in association with)"
+      name: "Inc. Erlanger Productions"
+      person_id: "31401"
+    - role: "producer"
+      name: "Morris Green"
+      person_id: "81858"
+  crew:
+    - role: "stage manager"
+      name: "Russell Morrison"
+      person_id: "96982"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Pagan Lady
@@ -34,8 +189,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 152 |
-| Theatre | 48th Street Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | 48th Street Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +212,11 @@ sources:
 | Nellie | Jane Ferrell |
 | Tola | Ralph Morris |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -87,24 +252,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Russell Morrison |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | William Du Bois |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,447 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-333145"
 title: "Girl from the North Country"
 slug: "girl-from-the-north-country-2020"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2020-03-05"
-closing_date: null
-preview_date: "2020-02-07"
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: "2020-02-07"
+  opening: "2020-03-05"
+  closing: null
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "2020-03-05"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Joe Scott"
+      performer: "Austin Scott"
+      person_id: "7800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ben Mayne"
+      person_id: "9255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bob Walton"
+      person_id: "12175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate Draper"
+      performer: "Caitlin Houlahan"
+      person_id: "13974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Chelsea Lee Williams"
+      person_id: "17460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Chiara Trentalange"
+      person_id: "17587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gene Laine"
+      performer: "Colton Ryan"
+      person_id: "19390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick Laine"
+      performer: "Jay O Sanders"
+      person_id: "53330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Nielsen"
+      performer: "Jeannette Bayardelle"
+      person_id: "54064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jennifer Blood"
+      person_id: "54504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Schiappa"
+      person_id: "58513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marianne Laine"
+      performer: "Kimber Elayne Sprawl"
+      person_id: "63833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Terrell Dunford"
+      person_id: "65238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Burke"
+      performer: "Luba Mason"
+      person_id: "69721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Burke"
+      performer: "Marc Kudisch"
+      person_id: "72019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth Laine"
+      performer: "Mare Winningham"
+      person_id: "72251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Marlowe"
+      performer: "Matt McGrath"
+      person_id: "76607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Matthew Frederick Harris"
+      person_id: "76693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rachel Stern"
+      person_id: "90879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Walker"
+      performer: "Robert Joy"
+      person_id: "94318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elias Burke"
+      performer: "Todd Almond"
+      person_id: "105213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Perry"
+      performer: "Tom Nelis"
+      person_id: "105533"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Bob Dylan"
+      person_id: "11977"
+    - department: "music"
+      role: "music director"
+      name: "Marco Paguia"
+      person_id: "72206"
+    - department: "music"
+      role: "orchestrator, arranger, music supervisor"
+      name: "Simon Hale"
+      person_id: "100284"
+    - department: "direction"
+      role: "associate director"
+      name: "Barbara Rubin"
+      person_id: "8372"
+    - department: "direction"
+      role: "director, additional arrangements"
+      name: "Conor McPherson"
+      person_id: "19490"
+    - department: "direction"
+      role: "movement director"
+      name: "Lucy Hind"
+      person_id: "70025"
+    - department: "design"
+      role: "wig & hair design"
+      name: "Campbell Young & Associates"
+      person_id: "14110"
+    - department: "design"
+      role: "lighting designer"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "scenic and costume designer"
+      name: "Rae Smith"
+      person_id: "90933"
+    - department: "design"
+      role: "sound designer"
+      name: "Simon Baker"
+      person_id: "100271"
+  producers: []
+  crew:
+    - role: "production stage manager"
+      name: "Jeff Brancato"
+      person_id: "54145"
+    - role: "assistant stage manager"
+      name: "Kaelyn Kreicbergs"
+      person_id: "61686"
+    - role: "stage manager"
+      name: "Laurie Goldfeder"
+      person_id: "65188"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2020-02-09"
+  last_week: "2022-06-19"
+  weeks: 28
+  total_gross: 8750797
+  total_attendance: 104425
+  total_performances: 172
+  average_ticket: 83.8
+  average_capacity_pct: 55.9
+  best_week: "2020-02-16"
+  best_week_gross: 619273
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2020-02-09"
+      gross: 316215
+      attendance: 2867
+      capacity_pct: 95.76
+      performances: 0
+    - week: "2020-02-16"
+      gross: 619273
+      attendance: 6679
+      capacity_pct: 83.65
+      performances: 0
+    - week: "2020-02-23"
+      gross: 561909
+      attendance: 6749
+      capacity_pct: 84.53
+      performances: 0
+    - week: "2020-03-01"
+      gross: 503694
+      attendance: 6156
+      capacity_pct: 77.1
+      performances: 0
+    - week: "2020-03-08"
+      gross: 477388
+      attendance: 6317
+      capacity_pct: 79.12
+      performances: 4
+    - week: "2021-10-17"
+      gross: 364758
+      attendance: 3577
+      capacity_pct: 71.68
+      performances: 5
+    - week: "2021-10-24"
+      gross: 397647
+      attendance: 4165
+      capacity_pct: 59.62
+      performances: 7
+    - week: "2021-10-31"
+      gross: 278489
+      attendance: 3428
+      capacity_pct: 49.07
+      performances: 7
+    - week: "2021-11-07"
+      gross: 307640
+      attendance: 3369
+      capacity_pct: 48.23
+      performances: 7
+    - week: "2021-11-14"
+      gross: 338149
+      attendance: 3794
+      capacity_pct: 54.31
+      performances: 7
+    - week: "2021-11-21"
+      gross: 266442
+      attendance: 3138
+      capacity_pct: 44.92
+      performances: 7
+    - week: "2021-11-28"
+      gross: 302626
+      attendance: 3449
+      capacity_pct: 43.2
+      performances: 8
+    - week: "2021-12-05"
+      gross: 290834
+      attendance: 3167
+      capacity_pct: 45.33
+      performances: 7
+    - week: "2021-12-12"
+      gross: 310496
+      attendance: 3287
+      capacity_pct: 47.05
+      performances: 7
+    - week: "2021-12-19"
+      gross: 299642
+      attendance: 3426
+      capacity_pct: 42.91
+      performances: 8
+    - week: "2021-12-26"
+      gross: 197690
+      attendance: 2252
+      capacity_pct: 32.24
+      performances: 7
+    - week: "2022-01-02"
+      gross: 182007
+      attendance: 2393
+      capacity_pct: 26.64
+      performances: 9
+    - week: "2022-01-09"
+      gross: 107073
+      attendance: 1499
+      capacity_pct: 18.78
+      performances: 8
+    - week: "2022-01-16"
+      gross: 134543
+      attendance: 2527
+      capacity_pct: 31.65
+      performances: 8
+    - week: "2022-01-23"
+      gross: 260979
+      attendance: 4171
+      capacity_pct: 52.24
+      performances: 8
+    - week: "2022-05-01"
+      gross: 131956
+      attendance: 1683
+      capacity_pct: 56.21
+      performances: 3
+    - week: "2022-05-08"
+      gross: 274781
+      attendance: 3341
+      capacity_pct: 52.33
+      performances: 8
+    - week: "2022-05-15"
+      gross: 289305
+      attendance: 3941
+      capacity_pct: 61.73
+      performances: 8
+    - week: "2022-05-22"
+      gross: 304809
+      attendance: 3605
+      capacity_pct: 56.47
+      performances: 8
+    - week: "2022-05-29"
+      gross: 307358
+      attendance: 3690
+      capacity_pct: 57.8
+      performances: 8
+    - week: "2022-06-05"
+      gross: 308134
+      attendance: 3544
+      capacity_pct: 55.51
+      performances: 8
+    - week: "2022-06-12"
+      gross: 274733
+      attendance: 3582
+      capacity_pct: 64.12
+      performances: 7
+    - week: "2022-06-19"
+      gross: 342227
+      attendance: 4629
+      capacity_pct: 72.51
+      performances: 8
+wikipedia:
+  title: "Girl from the North Country (musical)"
+  url: "https://en.wikipedia.org/wiki/Girl_from_the_North_Country_%28musical%29"
+  pageid: 55446252
+  match_score: 8
+  summary: "Girl from the North Country is a jukebox musical with music and lyrics by Bob Dylan and written by Conor McPherson. It is the second show to use Dylan's music after Twyla Tharp's The Times They Are a-Changin'."
+  plot: "The setting is on the shores of Lake Superior in Duluth, in the winter of 1934 and America is in the grip of the Great Depression.\nThe story is narrated by Dr. Walker, physician to the Laine family. Nick Laine is the proprietor of a rundown guesthouse. The bank is threatening to foreclose on the property and he is desperate to find a way to save his family from homelessness. His wife, Elizabeth, is suffering from a form of dementia which propels her from catatonic detachment to childlike, uninhibited outbursts which are becoming difficult to manage. Their children are Gene, who is in his early twenties, and their adopted daughter, Marianne, who is nineteen.\nMarianne is five months pregnant and the identity of the father is a mystery she guards carefully. Nick is trying to arrange a marriage between Marianne and a local shoe mender, Mr. Perry, in order to secure her future. The social awkwardness is complicated by the fact that Marianne is a black girl living with a white family. She was abandoned in the guesthouse as a baby and brought up by Nick and Elizabeth.\nGene is unable to get a grip on his life, and veers between ambitions of becoming a writer and debilitating alcohol binges, a situation not helped when his sweetheart, Kate, announces she is marrying a man with better prospects.\nNick has become involved in a relationship with a resident of the guest house, Mrs. Neilsen, a widow who is waiting for her late husband's will to clear probate. They dream of a better future when her money comes through, although she scolds Nick for his constant pessimism.\nAlso staying at the house are a family, the Burkes. Mr. Burke lost his business in the crash. His wife, Laura, and his son, Elias, share a room upstairs. Elias has a learning disability and the family struggle to come to terms with their reduced state.\nLate at night, during a storm, a self-styled clergyman Bible salesman, Marlowe, and a down-on-his-luck boxer, Joe Scott, arrive looking for shelter. The arrival of these characters is a catalyst, changing everything for everyone in the house."
+  awards_text: "The show opened on March 5, 2020. One week later, on March 12, 2020, New York City's stay-in-place order came into effect at 5:00pm EDT and all theatres had to shut down due to the COVID-19 pandemic. Some awards, such as the Drama Desk Awards, allowed shows that opened after February 19 to submit for consideration for the 2020-21 awards season instead. The production ultimately resumed performances in October 2021."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No closing date recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Girl from the North Country
 
 *Original musical · opened 05 March 2020 at the Belasco Theatre, New York*
+
+## Summary
+
+Girl from the North Country is a jukebox musical with music and lyrics by Bob Dylan and written by Conor McPherson. It is the second show to use Dylan's music after Twyla Tharp's The Times They Are a-Changin'.
 
 ## Run
 
@@ -34,8 +451,14 @@ sources:
 | Previewed from | 2020-02-07 |
 | Closed | open-ended |
 | Performances | unknown |
-| Theatre | Belasco Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +467,15 @@ sources:
 | Dr. Walker | Robert Joy |
 | Elias Burke | Todd Almond |
 | Elizabeth Laine | Mare Winningham |
-| Ensemble | Ben Mayne, Bob Walton, Chelsea Lee Williams, Chiara Trentalange, Jennifer Blood, John Schiappa, Matthew Frederick Harris, Rachel Stern, Terrell Dunford |
+| Ensemble | Bob Walton |
+| Ensemble | Chelsea Lee Williams |
+| Ensemble | Chiara Trentalange |
+| Ensemble | Jennifer Blood |
+| Ensemble | John Schiappa |
+| Ensemble | Terrell Dunford |
+| Ensemble | Matthew Frederick Harris |
+| Ensemble | Rachel Stern |
+| Ensemble | Ben Mayne |
 | Gene Laine | Colton Ryan |
 | Joe Scott | Austin Scott |
 | Kate Draper | Caitlin Houlahan |
@@ -56,7 +487,11 @@ sources:
 | Nick Laine | Jay O Sanders |
 | Reverend Marlowe | Matt McGrath |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -83,6 +518,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | sound designer | Simon Baker |
 | wig & hair design | Campbell Young & Associates |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
 ## Stage Crew
 
 | Role | Person |
@@ -91,6 +530,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Jeff Brancato |
 | stage manager | Laurie Goldfeder |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,18 +541,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Conor McPherson |
 | music coordinator | Dean Sharenow |
 
-## Data gaps
+## Box Office
+
+| Field | Value |
+| --- | --- |
+| Reported weeks | 28 |
+| First report | 2020-02-09 |
+| Last report | 2022-06-19 |
+| Total gross | $8,750,797 |
+| Paid attendance | 104,425 |
+| Reported performances | 172 |
+| Average ticket | $83.80 |
+| Average capacity | 55.9% |
+| Best week | 2020-02-16 · $619,273 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The setting is on the shores of Lake Superior in Duluth, in the winter of 1934 and America is in the grip of the Great Depression.
+The story is narrated by Dr. Walker, physician to the Laine family. Nick Laine is the proprietor of a rundown guesthouse. The bank is threatening to foreclose on the property and he is desperate to find a way to save his family from homelessness. His wife, Elizabeth, is suffering from a form of dementia which propels her from catatonic detachment to childlike, uninhibited outbursts which are becoming difficult to manage. Their children are Gene, who is in his early twenties, and their adopted daughter, Marianne, who is nineteen.
+Marianne is five months pregnant and the identity of the father is a mystery she guards carefully. Nick is trying to arrange a marriage between Marianne and a local shoe mender, Mr. Perry, in order to secure her future. The social awkwardness is complicated by the fact that Marianne is a black girl living with a white family. She was abandoned in the guesthouse as a baby and brought up by Nick and Elizabeth.
+Gene is unable to get a grip on his life, and veers between ambitions of becoming a writer and debilitating alcohol binges, a situation not helped when his sweetheart, Kate, announces she is marrying a man with better prospects.
+Nick has become involved in a relationship with a resident of the guest house, Mrs. Neilsen, a widow who is waiting for her late husband's will to clear probate. They dream of a better future when her money comes through, although she scolds Nick for his constant pessimism.
+Also staying at the house are a family, the Burkes. Mr. Burke lost his business in the crash. His wife, Laura, and his son, Elias, share a room upstairs. Elias has a learning disability and the family struggle to come to terms with their reduced state.
+Late at night, during a storm, a self-styled clergyman Bible salesman, Marlowe, and a down-on-his-luck boxer, Joe Scott, arrive looking for shelter. The arrival of these characters is a catalyst, changing everything for everyone in the house.
+
+## Data Gaps
 
 - No closing date recorded.
-- No performance count recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Girl from the North Country (musical)](https://en.wikipedia.org/wiki/Girl_from_the_North_Country_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,25 +1,164 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11407"
 title: "Kiki & Herb: Alive on Broadway"
 slug: "kiki-herb-alive-on-broadway-2006"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2006-08-15"
-closing_date: "2006-09-10"
-preview_date: null
-performances: 27
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Hayes Theatre"
-  city: "New York"
-  id: "5236"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2006-08-15"
+  closing: "2006-09-10"
+counts:
+  previews: null
+  performances: 27
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hayes Theatre"
+      city: "New York"
+      start: "2006-08-15"
+      end: "2006-09-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Kiki"
+      performer: "Justin Bond"
+      person_id: "61559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herb"
+      performer: "Kenny Mellman"
+      person_id: "63503"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "sound designer"
+      name: "Brett Jarvis"
+      person_id: "12778"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Joel Silver"
+      person_id: "56617"
+    - department: "design"
+      role: "costume designer"
+      name: "Marc Happel"
+      person_id: "72005"
+    - department: "design"
+      role: "scenic designer"
+      name: "Scott Pask"
+      person_id: "99036"
+  producers:
+    - role: "producer"
+      name: "Billy Zavelson"
+      person_id: "11641"
+    - role: "producer (in association with)"
+      name: "Melvin Honowitz"
+      person_id: "78171"
+  crew:
+    - role: "production manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2006-08-13"
+  last_week: "2006-09-10"
+  weeks: 5
+  total_gross: 619680
+  total_attendance: 9520
+  total_performances: 27
+  average_ticket: 65.09
+  average_capacity_pct: 50.6
+  best_week: "2006-09-10"
+  best_week_gross: 165771
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2006-08-13"
+      gross: 61633
+      attendance: 1149
+      capacity_pct: 49.02
+      performances: 0
+    - week: "2006-08-20"
+      gross: 117541
+      attendance: 1900
+      capacity_pct: 46.32
+      performances: 6
+    - week: "2006-08-27"
+      gross: 136062
+      attendance: 2159
+      capacity_pct: 52.63
+      performances: 7
+    - week: "2006-09-03"
+      gross: 138673
+      attendance: 2021
+      capacity_pct: 49.27
+      performances: 7
+    - week: "2006-09-10"
+      gross: 165771
+      attendance: 2291
+      capacity_pct: 55.85
+      performances: 7
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Kiki & Herb: Alive on Broadway
@@ -34,8 +173,14 @@ sources:
 | Previewed from | — |
 | Closed | 2006-09-10 |
 | Performances | 27 |
-| Theatre | Hayes Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Hayes Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +189,19 @@ sources:
 | Herb | Kenny Mellman |
 | Kiki | Justin Bond |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -73,6 +230,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production manager | Aurora Productions |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -82,17 +243,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Carol Rosegg |
 | theatre owner / operator | Donald Tick |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 5 |
+| First report | 2006-08-13 |
+| Last report | 2006-09-10 |
+| Total gross | $619,680 |
+| Paid attendance | 9,520 |
+| Reported performances | 27 |
+| Average ticket | $65.09 |
+| Average capacity | 50.6% |
+| Best week | 2006-09-10 · $165,771 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

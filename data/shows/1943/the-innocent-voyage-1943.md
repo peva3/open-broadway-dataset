@@ -1,25 +1,310 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320795"
 title: "The Innocent Voyage"
 slug: "the-innocent-voyage-1943"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1943-11-15"
-closing_date: "1943-12-18"
-preview_date: null
-performances: 40
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1943-11-15"
+  closing: "1943-12-18"
+counts:
+  previews: null
+  performances: 40
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1943-11-15"
+      end: "1943-12-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Emily Thornton"
+      performer: "Abby Bonime"
+      person_id: "532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Alcides Briceno"
+      person_id: "2348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swedish Captain"
+      performer: "Arvid Paulson"
+      person_id: "7442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magistrate"
+      performer: "Boris Marshalov"
+      person_id: "12492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Bruce Halsey"
+      person_id: "13179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rachel Thornton"
+      performer: "Carolyn Hummel"
+      person_id: "15021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Mathias"
+      performer: "Clarence Derwent"
+      person_id: "18605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Dan Lounsberry"
+      person_id: "20688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Thornton"
+      performer: "Dean Stockwell"
+      person_id: "22594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Don Lee"
+      person_id: "24021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mate of the Clorinda"
+      performer: "Edgar B Kent"
+      person_id: "26876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Thornton"
+      performer: "Guy Spaull"
+      person_id: "42378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Thornton"
+      performer: "Guy Stockwell"
+      person_id: "42383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Harron Gordon"
+      person_id: "43699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Otto"
+      performer: "Herbert Berghof"
+      person_id: "46528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "James J Coyle"
+      person_id: "51688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "John O Hewitt"
+      person_id: "58266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "John Roche"
+      person_id: "58449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret"
+      performer: "Lois Wheeler"
+      person_id: "68390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura Thornton"
+      performer: "Mary Ellen Glass"
+      person_id: "75738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Nick Dennis"
+      person_id: "84660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Thornton"
+      performer: "Norah Howard"
+      person_id: "85231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Norman Scheffer"
+      person_id: "85490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Orin Jannings"
+      person_id: "86135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Jonsen"
+      performer: "Oscar Homolka"
+      person_id: "86230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Peter Kass"
+      person_id: "89262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Philip Sheridan"
+      person_id: "89847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Marlpole"
+      performer: "Ralph Cullinan"
+      person_id: "91036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "William Foran"
+      person_id: "110616"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Paul Osborn"
+      person_id: "87887"
+    - department: "design"
+      role: "costume designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "scenic designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+  producers:
+    - role: "producer"
+      name: "Guild"
+      person_id: "103933"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Innocent Voyage
@@ -34,8 +319,14 @@ sources:
 | Previewed from | — |
 | Closed | 1943-12-18 |
 | Performances | 40 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +334,20 @@ sources:
 | --- | --- |
 | Captain Jonsen | Oscar Homolka |
 | Captain Marlpole | Ralph Cullinan |
-| Chorus | Alcides Briceno, Bruce Halsey, Dan Lounsberry, Don Lee, Harron Gordon, James J Coyle, John O Hewitt, John Roche, Nick Dennis, Norman Scheffer, Orin Jannings, Peter Kass, Philip Sheridan, William Foran |
+| Chorus | William Foran |
+| Chorus | Bruce Halsey |
+| Chorus | Dan Lounsberry |
+| Chorus | Alcides Briceno |
+| Chorus | Don Lee |
+| Chorus | Harron Gordon |
+| Chorus | James J Coyle |
+| Chorus | John O Hewitt |
+| Chorus | John Roche |
+| Chorus | Nick Dennis |
+| Chorus | Norman Scheffer |
+| Chorus | Orin Jannings |
+| Chorus | Peter Kass |
+| Chorus | Philip Sheridan |
 | Edward Thornton | Guy Stockwell |
 | Emily Thornton | Abby Bonime |
 | John Thornton | Dean Stockwell |
@@ -58,7 +362,15 @@ sources:
 | Rachel Thornton | Carolyn Hummel |
 | Swedish Captain | Arvid Paulson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,6 +391,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Guild |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -86,18 +406,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Paul Osborn |
 | production supervisor | Lawrence Langner |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

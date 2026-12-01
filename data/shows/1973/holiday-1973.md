@@ -1,30 +1,226 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323539"
 title: "Holiday"
 slug: "holiday-1973"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1973-12-26"
-closing_date: "1974-02-16"
-preview_date: null
-performances: 28
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1973-12-26"
+  closing: "1974-02-16"
+counts:
+  previews: null
+  performances: 28
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1973-12-26"
+      end: "1974-02-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Henry"
+      performer: "Bill Moor"
+      person_id: "11217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Potter"
+      performer: "Bonnie Gallup"
+      person_id: "12415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Linda Seton"
+      performer: "\"US\" Charlotte Moore"
+      person_id: "17353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Seton Cram"
+      performer: "Curt Karibalis"
+      person_id: "20112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick Potter"
+      performer: "David Dukes"
+      person_id: "21685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura Cram"
+      performer: "Ellen Tovatt"
+      person_id: "30018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Seton"
+      performer: "George Ede"
+      person_id: "38666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny Case"
+      performer: "John Glover"
+      person_id: "57566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles"
+      performer: "Nicholas Hormann"
+      person_id: "84577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Seton Cram"
+      performer: "Peter Friedman"
+      person_id: "89159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julia Seton"
+      performer: "Robin Pearson Rose"
+      person_id: "95165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ned Seton"
+      performer: "Thomas A Stewart"
+      person_id: "104329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick Potter"
+      performer: "Valentine Mayer"
+      person_id: "106562"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Michael Montel"
+      person_id: "78997"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "costume designer"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "scenic designer"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ken Billington"
+      person_id: "63139"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Louis Pulvino"
+      person_id: "69231"
+    - role: "production stage manager"
+      name: "Murray Gitlin"
+      person_id: "83035"
+    - role: "assistant stage manager"
+      name: "Val Mayer"
+      person_id: "106533"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Holiday (play)"
+  url: "https://en.wikipedia.org/wiki/Holiday_%28play%29"
+  pageid: 27383072
+  match_score: 8
+  summary: "Holiday is a 1928 play by Philip Barry which was twice adapted to film. The original play opened in New York on November 26, 1928, at the Plymouth Theatre and closed in June 1929, after 229 performances. It was directed by Arthur Hopkins, set design by Robert Edmond Jones, and costume design by Margaret Pemberton."
+  plot: "The story follows Johnny Case, a corporate lawyer on Wall Street. He has abundant financial prospects but little social background. Before the start of the play, Julia, the eldest daughter of the Seton family, has met Johnny at Lake Placid. During the ten-day trip, they have fallen in love and are to be married. But there is one person who does not want the marriage this quickly: Julia's father, Edward, who questions Johnny's life's goal \"to retire early and work late.\"\nAfter Johnny makes $25,000, he plans to go away and enjoy life while he is still physically capable. The stock market being what it is in 1928, stocks keep climbing and climbing. Johnny achieves his goal and announces his plans even as Julia's father is announcing the engagement. Julia is upset at his decision; she wants a proper house in town and a place in the country. Now the woman Johnny met and fell in love with at Lake Placid is gone; she is just as materialistic as her father."
+  awards_text: "Holiday was included in Burns Mantle's The Best Plays of 1928–29."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Holiday
 
 *Revival play · opened 26 December 1973 at the Ethel Barrymore Theatre, New York*
+
+## Summary
+
+Holiday is a 1928 play by Philip Barry which was twice adapted to film. The original play opened in New York on November 26, 1928, at the Plymouth Theatre and closed in June 1929, after 229 performances. It was directed by Arthur Hopkins, set design by Robert Edmond Jones, and costume design by Margaret Pemberton.
 
 ## Run
 
@@ -34,8 +230,14 @@ sources:
 | Previewed from | — |
 | Closed | 1974-02-16 |
 | Performances | 28 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,11 +251,21 @@ sources:
 | Laura Cram | Ellen Tovatt |
 | Linda Seton | "US" Charlotte Moore |
 | Ned Seton | Thomas A Stewart |
-| Nick Potter | David Dukes, Valentine Mayer |
-| Seton Cram | Curt Karibalis, Peter Friedman |
+| Nick Potter | Valentine Mayer |
+| Nick Potter | David Dukes |
+| Seton Cram | Curt Karibalis |
+| Seton Cram | Peter Friedman |
 | Susan Potter | Bonnie Gallup |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,6 +301,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Murray Gitlin |
 | stage manager | Louis Pulvino |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -100,17 +316,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Van Williams |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The story follows Johnny Case, a corporate lawyer on Wall Street. He has abundant financial prospects but little social background. Before the start of the play, Julia, the eldest daughter of the Seton family, has met Johnny at Lake Placid. During the ten-day trip, they have fallen in love and are to be married. But there is one person who does not want the marriage this quickly: Julia's father, Edward, who questions Johnny's life's goal "to retire early and work late."
+After Johnny makes $25,000, he plans to go away and enjoy life while he is still physically capable. The stock market being what it is in 1928, stocks keep climbing and climbing. Johnny achieves his goal and announces his plans even as Julia's father is announcing the engagement. Julia is upset at his decision; she wants a proper house in town and a place in the country. Now the woman Johnny met and fell in love with at Lake Placid is gone; she is just as materialistic as her father.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Holiday (play)](https://en.wikipedia.org/wiki/Holiday_%28play%29) (CC BY-SA).

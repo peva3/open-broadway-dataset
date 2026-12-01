@@ -1,30 +1,303 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314119"
 title: "Clear All Wires"
 slug: "clear-all-wires-1932"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1932-09-14"
-closing_date: null
-preview_date: null
-performances: 93
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Times Square Theatre"
-  city: "New York"
-  id: "5085"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1932-09-14"
+  closing: null
+counts:
+  previews: null
+  performances: 93
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Times Square Theatre"
+      city: "New York"
+      start: "1932-09-14"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Soldier"
+      performer: "Aaron Pett"
+      person_id: "495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Graustein"
+      performer: "Alexander Danaroff"
+      person_id: "2604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter"
+      performer: "Alexander Lapteff"
+      person_id: "2651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cogan"
+      performer: "Alexander Markoff"
+      person_id: "2665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "New Woman"
+      performer: "Alla Cutlerova"
+      person_id: "3640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Chambermaid"
+      performer: "Anna Ouzoroff"
+      person_id: "5662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kostya"
+      performer: "Ari Kutai"
+      person_id: "6514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pettingwaite"
+      performer: "Charles Romano"
+      person_id: "16910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly Winslow"
+      performer: "Dorothy Mathews"
+      person_id: "25272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate Nelson"
+      performer: "Dorothy Tree"
+      person_id: "25439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Renke"
+      performer: "Egon Brecher"
+      person_id: "28710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Tomofsky"
+      performer: "Eugene Sigaloff"
+      person_id: "32449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commissar of Foreign Affairs"
+      performer: "George Ermoloff"
+      person_id: "38683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Lefty\" Williams"
+      performer: "Harry Tyler"
+      person_id: "44474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rubinstein"
+      performer: "Jacques Neradoff"
+      person_id: "51031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Sverdin"
+      performer: "John Hamsa"
+      person_id: "57651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Menzies"
+      performer: "John Hoysradt"
+      person_id: "57760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sozanoff"
+      performer: "John Melvin Bleifer"
+      person_id: "58146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Chambermaid"
+      performer: "Ludmilla Toretzka"
+      person_id: "70082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chairman of Tapestry Delegation"
+      performer: "Nicholas Busanovsky"
+      person_id: "84542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Nina Dolgova"
+      person_id: "84915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eugenie Smirnova"
+      performer: "Pauline Achmatova"
+      person_id: "88218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant"
+      performer: "Peter Lopoukin"
+      person_id: "89303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mackenzie"
+      performer: "Philip Tonge"
+      person_id: "89862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conductor"
+      performer: "Serge Antonoff"
+      person_id: "99279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conductress"
+      performer: "Tamara Kirillin"
+      person_id: "102990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buckley Joyce Thomas"
+      performer: "Thomas Mitchell"
+      person_id: "104661"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - department: "design"
+      role: "scenic designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Clear All Wires!"
+  url: "https://en.wikipedia.org/wiki/Clear_All_Wires%21"
+  pageid: 44409750
+  match_score: 6
+  summary: "Clear All Wires! is a 1933 American pre-Code comedy film directed by George Hill and written by Bella and Samuel Spewack (from their 1932 play of the same name) and Delmer Daves. The film stars Lee Tracy, Benita Hume, Una Merkel, James Gleason, Alan Edwards and Eugene Sigaloff. The film was released on February 24, 1933, by Metro-Goldwyn-Mayer."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Clear All Wires
 
 *Original play · opened 14 September 1932 at the Times Square Theatre, New York*
+
+## Summary
+
+Clear All Wires! is a 1933 American pre-Code comedy film directed by George Hill and written by Bella and Samuel Spewack (from their 1932 play of the same name) and Delmer Daves. The film stars Lee Tracy, Benita Hume, Una Merkel, James Gleason, Alan Edwards and Eugene Sigaloff. The film was released on February 24, 1933, by Metro-Goldwyn-Mayer.
 
 ## Run
 
@@ -34,8 +307,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 93 |
-| Theatre | Times Square Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Times Square Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -69,7 +348,15 @@ sources:
 | Soldier | Aaron Pett |
 | Sozanoff | John Melvin Bleifer |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,25 +370,55 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Aline Bernstein |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Bella Spewack |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Clear All Wires!](https://en.wikipedia.org/wiki/Clear_All_Wires%21) (CC BY-SA).

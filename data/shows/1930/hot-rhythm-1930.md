@@ -1,30 +1,242 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315139"
 title: "Hot Rhythm"
 slug: "hot-rhythm-1930"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1930-08-21"
-closing_date: null
-preview_date: null
-performances: 68
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Times Square Theatre"
-  city: "New York"
-  id: "5085"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1930-08-21"
+  closing: null
+counts:
+  previews: null
+  performances: 68
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Times Square Theatre"
+      city: "New York"
+      start: "1930-08-21"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Al Vigal"
+      person_id: "1698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Arthur Bryson"
+      person_id: "6881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dewey Markham"
+      person_id: "23217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eddie Rector"
+      person_id: "26805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Edith Wilson"
+      person_id: "27233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "George Wiltshire"
+      person_id: "39617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Hilda Perleno"
+      person_id: "47016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ina Duncan"
+      person_id: "48202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Inez Seeley"
+      person_id: "48266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Johnny Lee Long"
+      person_id: "58946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Laura Duncan"
+      person_id: "64895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Madeline Belt"
+      person_id: "71291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mae Barnes"
+      person_id: "71505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mel Duncan"
+      person_id: "78007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nora Green"
+      person_id: "85188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Revella Hughes"
+      person_id: "92304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "\"my\" Sam Paige"
+      person_id: "98241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Simms and Bowie"
+      person_id: "100270"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Donald Heywood"
+      person_id: "24272"
+    - department: "direction"
+      role: "director"
+      name: "William Morrissey"
+      person_id: "111207"
+  producers:
+    - role: "producer"
+      name: "Max Rudnick"
+      person_id: "77400"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Hot Rhythm"
+  url: "https://en.wikipedia.org/wiki/Hot_Rhythm"
+  pageid: 50504271
+  match_score: 4
+  summary: "Hot Rhythm is a 1944 American musical comedy film directed by William Beaudine and starring Robert Lowery, Dona Drake, and the radio and vaudeville team of Tim and Irene (Tim Ryan and Irene Ryan)."
+  plot: "J. P. O'Hara owns the Beacon Recording Company, with studio and distribution facilities. His biggest attraction is singer-bandleader Tommy Taylor, who is managed by \"Honest Herman\" Strohbach. Two staff members, Jimmy and Sammy, are aspiring songwriters who make their living writing radio jingles. They meet singer Mary Adams, and Jimmy is so taken with her that he resolves to advance her career by any means possible. He records Mary singing along to an instrumental played by Taylor's orchestra, hoping to interest O'Hara in Mary. When Mary's demonstration record is released to the public accidentally, Taylor's manager threatens to sue O'Hara. O'Hara goes around town buying back copies of Mary's record and smashing them in the stores, which lands him in jail. Confusing matters further is O'Hara's new secretary, Polly Kane, who makes her own recording and is thus mistaken for mystery vocalist Mary. Mary's stormy romance with Jimmy is finally smoothed over when Jimmy tells O'Hara the truth about his finagling to promote Mary. Mary joins Tommy Taylor's band as his new singing star."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Hot Rhythm
 
 *Original musical · opened 21 August 1930 at the Times Square Theatre, New York*
+
+## Summary
+
+Hot Rhythm is a 1944 American musical comedy film directed by William Beaudine and starring Robert Lowery, Dona Drake, and the radio and vaudeville team of Tim and Irene (Tim Ryan and Irene Ryan).
 
 ## Run
 
@@ -34,16 +246,43 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 68 |
-| Theatre | Times Square Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Times Square Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | "my" Sam Paige, Al Vigal, Arthur Bryson, Dewey Markham, Eddie Rector, Edith Wilson, George Wiltshire, Hilda Perleno, Ina Duncan, Inez Seeley, Johnny Lee Long, Laura Duncan, Madeline Belt, Mae Barnes, Mel Duncan, Nora Green, Revella Hughes, Simms and Bowie |
+| Performer | Simms and Bowie |
+| Performer | Al Vigal |
+| Performer | Dewey Markham |
+| Performer | Eddie Rector |
+| Performer | Edith Wilson |
+| Performer | George Wiltshire |
+| Performer | Hilda Perleno |
+| Performer | Ina Duncan |
+| Performer | Inez Seeley |
+| Performer | Johnny Lee Long |
+| Performer | Laura Duncan |
+| Performer | Arthur Bryson |
+| Performer | Madeline Belt |
+| Performer | Mae Barnes |
+| Performer | Mel Duncan |
+| Performer | Nora Green |
+| Performer | Revella Hughes |
+| Performer | "my" Sam Paige |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -57,11 +296,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | William Morrissey |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Max Rudnick |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -69,19 +320,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | bookwriter | Will Morrissey |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+J. P. O'Hara owns the Beacon Recording Company, with studio and distribution facilities. His biggest attraction is singer-bandleader Tommy Taylor, who is managed by "Honest Herman" Strohbach. Two staff members, Jimmy and Sammy, are aspiring songwriters who make their living writing radio jingles. They meet singer Mary Adams, and Jimmy is so taken with her that he resolves to advance her career by any means possible. He records Mary singing along to an instrumental played by Taylor's orchestra, hoping to interest O'Hara in Mary. When Mary's demonstration record is released to the public accidentally, Taylor's manager threatens to sue O'Hara. O'Hara goes around town buying back copies of Mary's record and smashing them in the stores, which lands him in jail. Confusing matters further is O'Hara's new secretary, Polly Kane, who makes her own recording and is thus mistaken for mystery vocalist Mary. Mary's stormy romance with Jimmy is finally smoothed over when Jimmy tells O'Hara the truth about his finagling to promote Mary. Mary joins Tommy Taylor's band as his new singing star.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Hot Rhythm](https://en.wikipedia.org/wiki/Hot_Rhythm) (CC BY-SA).

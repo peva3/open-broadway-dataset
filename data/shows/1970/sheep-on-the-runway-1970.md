@@ -1,25 +1,238 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321661"
 title: "Sheep on the Runway"
 slug: "sheep-on-the-runway-1970"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1970-01-31"
-closing_date: "1970-05-02"
-preview_date: null
-performances: 97
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hayes Theatre"
-  city: "New York"
-  id: "5236"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1970-01-31"
+  closing: "1970-05-02"
+counts:
+  previews: null
+  performances: 97
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hayes Theatre"
+      city: "New York"
+      start: "1970-01-31"
+      end: "1970-05-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "General Fitzhugh"
+      performer: "Barnard Hughes"
+      person_id: "8451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ambassador Raymond Wilkins"
+      performer: "David Burns"
+      person_id: "21575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Holly"
+      performer: "Eda Zahl"
+      person_id: "26675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha Wilkins"
+      performer: "Elizabeth Wilson"
+      person_id: "29809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha Wilkins"
+      performer: "Helen Stenborg"
+      person_id: "45616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Workman"
+      performer: "Henry Proach"
+      person_id: "46331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ambassador Raymond Wilkins"
+      performer: "Howard Fischer"
+      person_id: "47406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Jeremiah Morris"
+      person_id: "54706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Guard"
+      performer: "Kurt Garfield"
+      person_id: "64217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Holly"
+      performer: "Margaret Ladd"
+      person_id: "72508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph Mayflower"
+      performer: "Martin Gabel"
+      person_id: "75255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Num"
+      performer: "Neil Flanagan"
+      person_id: "84122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Snelling"
+      performer: "Remak Ramsay"
+      person_id: "92101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Gow"
+      performer: "Richard Castellano"
+      person_id: "92587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Slayton"
+      performer: "Russell Horton"
+      person_id: "96964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Slayton"
+      performer: "Will Mackenzie"
+      person_id: "110003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Num"
+      performer: "William Backer"
+      person_id: "110212"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "scenic designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+  producers:
+    - role: "producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+  crew:
+    - role: "production stage manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "stage manager"
+      name: "Howard Fischer"
+      person_id: "47406"
+    - role: "assistant stage manager"
+      name: "William Becker"
+      person_id: "110242"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Sheep on the Runway
@@ -34,8 +247,14 @@ sources:
 | Previewed from | — |
 | Closed | 1970-05-02 |
 | Performances | 97 |
-| Theatre | Hayes Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hayes Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,18 +262,31 @@ sources:
 | --- | --- |
 | A Guard | Kurt Garfield |
 | A Workman | Henry Proach |
-| Ambassador Raymond Wilkins | David Burns, Howard Fischer |
-| Colonel Num | Neil Flanagan, William Backer |
+| Ambassador Raymond Wilkins | David Burns |
+| Ambassador Raymond Wilkins | Howard Fischer |
+| Colonel Num | William Backer |
+| Colonel Num | Neil Flanagan |
 | Edward Snelling | Remak Ramsay |
-| Fred Slayton | Russell Horton, Will Mackenzie |
+| Fred Slayton | Will Mackenzie |
+| Fred Slayton | Russell Horton |
 | General Fitzhugh | Barnard Hughes |
-| Holly | Eda Zahl, Margaret Ladd |
+| Holly | Eda Zahl |
+| Holly | Margaret Ladd |
 | Joseph Mayflower | Martin Gabel |
-| Martha Wilkins | Elizabeth Wilson, Helen Stenborg |
+| Martha Wilkins | Elizabeth Wilson |
+| Martha Wilkins | Helen Stenborg |
 | Prince Gow | Richard Castellano |
 | Sam | Jeremiah Morris |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -90,6 +322,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Frederic de Wilde |
 | stage manager | Howard Fischer |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,17 +334,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production assistant | Doris Blum |
 | production photographer | Leo Friedman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

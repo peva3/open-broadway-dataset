@@ -1,30 +1,302 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321848"
 title: "Coriolanus"
 slug: "coriolanus-1938"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1938-01-25"
-closing_date: "1938-02-12"
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Maxine Elliott's Theatre"
-  city: "New York"
-  id: "5622"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1938-01-25"
+  closing: "1938-02-12"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Maxine Elliott's Theatre"
+      city: "New York"
+      start: "1938-01-25"
+      end: "1938-02-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "7th Citizen"
+      performer: "Allan Dailey"
+      person_id: "3661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Junius Brutus"
+      performer: "Charles Berre"
+      person_id: "15975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Volscian Senator"
+      performer: "Dann Malloy"
+      person_id: "21139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Serving Man"
+      performer: "Douglas Campbell"
+      person_id: "25644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messenger"
+      performer: "Edward Hankel"
+      person_id: "27951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coriolanus"
+      performer: "Erford Gage"
+      person_id: "31093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sicinius Veluttus"
+      performer: "Frank Daly"
+      person_id: "35352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Lord"
+      performer: "Frank Miller"
+      person_id: "35775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Serving Man"
+      performer: "Gene Webber"
+      person_id: "38050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Conspirator"
+      performer: "George McSweeney"
+      person_id: "39122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roman Senator"
+      performer: "George Shields"
+      person_id: "39399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Menenius Agrippa"
+      performer: "Gordon Burby"
+      person_id: "41252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Citizen"
+      performer: "Harry Jenkins"
+      person_id: "44096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Citizen"
+      performer: "Henry Pemberton"
+      person_id: "46315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tullush Aufidius"
+      performer: "Jay Velie"
+      person_id: "53364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virgillia"
+      performer: "Joan Croydon"
+      person_id: "55876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roman Herald"
+      performer: "John Randolph"
+      person_id: "58402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Volumnia"
+      performer: "Leonore Sorsby"
+      person_id: "66554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valeria"
+      performer: "Norma Downey"
+      person_id: "85287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Caius Martius"
+      performer: "Peter Seip"
+      person_id: "89428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aedile"
+      performer: "Robert Youmans"
+      person_id: "95026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentlewoman"
+      performer: "Rose Morison"
+      person_id: "96195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Titus Lartus"
+      performer: "V L Granville"
+      person_id: "106499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "5th Citizen"
+      performer: "Victor Casmore"
+      person_id: "107142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cominius"
+      performer: "W O McWatters"
+      person_id: "108559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Guard"
+      performer: "Wayland Strong"
+      person_id: "109582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Citizen"
+      performer: "Willard Foster"
+      person_id: "110094"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Charles Hopkins"
+      person_id: "16485"
+    - department: "design"
+      role: "costume designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Coriolanus"
+  url: "https://en.wikipedia.org/wiki/Coriolanus"
+  pageid: 1036847
+  match_score: 4
+  summary: "Coriolanus ( or ) is a tragedy by William Shakespeare, believed to have been written between 1605 and 1608. The play is based on the life of the legendary Roman leader Gnaeus Marcius Coriolanus. Shakespeare worked on it during the same years he wrote Antony and Cleopatra, making them his last two tragedies.\nCoriolanus is the name given to a Roman general after his military feats against the Volscians at Corioli. Following his success, others encourage Coriolanus to pursue the consulship, but his disdain for the plebeians and mutual hostility with the tribunes lead to his banishment from Rome. In exile, he presents himself to the Volscians, then leads them against Rome. After he relents and agrees to a peace with Rome, he is killed by his previous Volscian allies."
+  plot: "The play opens in Rome shortly after the expulsion of the Tarquin kings. There are riots in progress after stores of grain have been withheld from ordinary citizens. The rioters are particularly angry at Caius Marcius, a brilliant Roman general whom they blame for the loss of their grain. The rioters encounter a patrician named Menenius Agrippa, as well as Caius Marcius himself. Menenius tries to calm the rioters, while Marcius is openly contemptuous, and says that the plebeians are not worthy of the grain because of their lack of military service. Two of the tribunes of Rome, Brutus and Sicinius, privately denounce Marcius. Marcius leaves Rome after news arrives that a Volscian army is in the field.\nThe commander of the Volscian army, Tullus Aufidius, has fought Marcius on several occasions and considers him a blood enemy. The Roman army is commanded by Cominius, with Marcius as his deputy. While Cominius takes his soldiers to meet Aufidius's army, Marcius rallies Roman troops in front of the Volscian city of Corioli. The siege of Corioli is initially unsuccessful, but the Romans conquer it when Marcius is able to force open the gates of the city. Even though he is exhausted from the fighting, Marcius marches quickly to join Cominius and fight the other Volscian forces. Marcius and Aufidius meet in single combat, fighting until Aufidius's own soldiers drag him away from the battle.\n\nIn recognition of his great courage, Cominius gives Caius Marcius the agnomen, or \"official nickname\", of Coriolanus. When they return to Rome, Coriolanus's mother Volumnia encourages her son to run for consul. Coriolanus is hesitant to do this, but he bows to his mother's wishes. He effortlessly wins the support of the Roman Senate, and seems at first to have won over the plebeians as well. However, Brutus and Sicinius scheme to defeat Coriolanus and instigate another plebeian riot in opposition to his becoming consul. Faced with this opposition, Coriolanus flies into a rage and rails against the concept of popular rule. He compares allowing plebeians to have power over the patricians to allowing \"crows to peck the eagles\". The two tribunes condemn Coriolanus as a traitor for his words and order him to be banished. Coriolanus retorts that it is he who banishes Rome from his presence.\nAfter his exile from Rome, Coriolanus makes his way to the Volscian capital of Antium, and asks Aufidius's help to wreak revenge upon Rome for banishing him. Moved by his plight and honoured to fight alongside the great general, Aufidius and his superiors embrace Coriolanus, allowing him to lead a new assault on Rome.\nRome, in its panic, tries desperately to persuade Coriolanus to halt his crusade for vengeance, but both Cominius and Menenius fail. Finally, Volumnia is sent to meet her son, along with Coriolanus's wife Virgilia and their child, and the chaste gentlewoman Valeria. Volumnia succeeds in dissuading her son from destroying Rome, urging him instead to clear his name by reconciling the Volscians with the Romans and creating peace.\nCoriolanus concludes a peace treaty between the Volscians and the Romans. When he returns to the Volscian capital, conspirators, organised by Aufidius, kill him for his betrayal."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Coriolanus
 
 *Revival play · opened 25 January 1938 at the Maxine Elliott's Theatre, New York*
+
+## Summary
+
+Coriolanus ( or ) is a tragedy by William Shakespeare, believed to have been written between 1605 and 1608. The play is based on the life of the legendary Roman leader Gnaeus Marcius Coriolanus. Shakespeare worked on it during the same years he wrote Antony and Cleopatra, making them his last two tragedies.
+Coriolanus is the name given to a Roman general after his military feats against the Volscians at Corioli. Following his success, others encourage Coriolanus to pursue the consulship, but his disdain for the plebeians and mutual hostility with the tribunes lead to his banishment from Rome. In exile, he presents himself to the Volscians, then leads them against Rome. After he relents and agrees to a peace with Rome, he is killed by his previous Volscian allies.
 
 ## Run
 
@@ -34,8 +306,14 @@ sources:
 | Previewed from | — |
 | Closed | 1938-02-12 |
 | Performances | 4 |
-| Theatre | Maxine Elliott's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Maxine Elliott's Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -69,7 +347,15 @@ sources:
 | Volumnia | Leonore Sorsby |
 | Young Caius Martius | Peter Seip |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,24 +369,59 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | costume designer | Ben Edwards |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | William Shakespeare |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play opens in Rome shortly after the expulsion of the Tarquin kings. There are riots in progress after stores of grain have been withheld from ordinary citizens. The rioters are particularly angry at Caius Marcius, a brilliant Roman general whom they blame for the loss of their grain. The rioters encounter a patrician named Menenius Agrippa, as well as Caius Marcius himself. Menenius tries to calm the rioters, while Marcius is openly contemptuous, and says that the plebeians are not worthy of the grain because of their lack of military service. Two of the tribunes of Rome, Brutus and Sicinius, privately denounce Marcius. Marcius leaves Rome after news arrives that a Volscian army is in the field.
+The commander of the Volscian army, Tullus Aufidius, has fought Marcius on several occasions and considers him a blood enemy. The Roman army is commanded by Cominius, with Marcius as his deputy. While Cominius takes his soldiers to meet Aufidius's army, Marcius rallies Roman troops in front of the Volscian city of Corioli. The siege of Corioli is initially unsuccessful, but the Romans conquer it when Marcius is able to force open the gates of the city. Even though he is exhausted from the fighting, Marcius marches quickly to join Cominius and fight the other Volscian forces. Marcius and Aufidius meet in single combat, fighting until Aufidius's own soldiers drag him away from the battle.
+
+In recognition of his great courage, Cominius gives Caius Marcius the agnomen, or "official nickname", of Coriolanus. When they return to Rome, Coriolanus's mother Volumnia encourages her son to run for consul. Coriolanus is hesitant to do this, but he bows to his mother's wishes. He effortlessly wins the support of the Roman Senate, and seems at first to have won over the plebeians as well. However, Brutus and Sicinius scheme to defeat Coriolanus and instigate another plebeian riot in opposition to his becoming consul. Faced with this opposition, Coriolanus flies into a rage and rails against the concept of popular rule. He compares allowing plebeians to have power over the patricians to allowing "crows to peck the eagles". The two tribunes condemn Coriolanus as a traitor for his words and order him to be banished. Coriolanus retorts that it is he who banishes Rome from his presence.
+After his exile from Rome, Coriolanus makes his way to the Volscian capital of Antium, and asks Aufidius's help to wreak revenge upon Rome for banishing him. Moved by his plight and honoured to fight alongside the great general, Aufidius and his superiors embrace Coriolanus, allowing him to lead a new assault on Rome.
+Rome, in its panic, tries desperately to persuade Coriolanus to halt his crusade for vengeance, but both Cominius and Menenius fail. Finally, Volumnia is sent to meet her son, along with Coriolanus's wife Virgilia and their child, and the chaste gentlewoman Valeria. Volumnia succeeds in dissuading her son from destroying Rome, urging him instead to clear his name by reconciling the Volscians with the Romans and creating peace.
+Coriolanus concludes a peace treaty between the Volscians and the Romans. When he returns to the Volscian capital, conspirators, organised by Aufidius, kill him for his betrayal.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Coriolanus](https://en.wikipedia.org/wiki/Coriolanus) (CC BY-SA).

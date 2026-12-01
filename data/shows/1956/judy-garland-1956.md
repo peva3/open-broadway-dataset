@@ -1,30 +1,263 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321262"
 title: "Judy Garland"
 slug: "judy-garland-1956"
+aliases: []
 show_type: "special"
 production_type: "original"
-opening_date: "1956-09-26"
-closing_date: "1957-01-09"
-preview_date: null
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Palace Theatre"
-  city: "New York"
-  id: "5060"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1956-09-26"
+  closing: "1957-01-09"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Palace Theatre (Broadway)"
+      city: "New York"
+      start: "1956-09-26"
+      end: "1957-01-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Alan King"
+      person_id: "1859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Amin Brothers"
+      person_id: "4313"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bert May"
+      person_id: "9891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bob Williams"
+      person_id: "12181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Burnell Dietsch"
+      person_id: "13510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Don Torillo"
+      person_id: "24125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Erme Preston"
+      person_id: "31416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Francois Szony"
+      person_id: "35146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Frank Davis"
+      person_id: "35359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gene Reed"
+      person_id: "38024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Giselle Szony"
+      person_id: "40679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jerry Stabler"
+      person_id: "55028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jimmy Brooks"
+      person_id: "55645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Lewis"
+      person_id: "57984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Judy Garland"
+      person_id: "60781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lance Avant"
+      person_id: "64549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Meurisse Duree"
+      person_id: "78360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pat Gorman"
+      person_id: "86799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Wazzan Troupe"
+      person_id: "109634"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Kay Thompson"
+      person_id: "62890"
+    - department: "music"
+      role: "conductor"
+      name: "Myron Roman"
+      person_id: "83163"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Robert Alton"
+      person_id: "93688"
+    - department: "design"
+      role: "lighting designer"
+      name: "David Bines"
+      person_id: "21548"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Judy Garland"
+  url: "https://en.wikipedia.org/wiki/Judy_Garland"
+  pageid: 58719
+  match_score: 9
+  summary: "Judy Garland (born Frances Ethel Gumm; June 10, 1922 – June 22, 1969) was an American actress, singer, and vaudevillian whose career spanned four decades. She is known for her artistic range and strong contralto voice, working in a variety of genres including musicals, comedies, and dramas. Her career and personal life, marked by both public fascination and private struggle, made her a cultural icon.\nGarland began her career at the age of two, performing with her two older sisters as a vaudeville act called The Gumm Sisters. In 1935, aged 13, she signed a contract with Metro-Goldwyn-Mayer (MGM) and was initially cast in supporting roles in ensemble musicals such as Broadway Melody of 1938 (1937) and Thoroughbreds Don't Cry (1937). She achieved international recognition for her portrayal of Dorothy Gale in the musical film The Wizard of Oz (1939). She followed this with leading roles in MGM musicals including Meet Me in St. Louis (1944), Easter Parade (1948), and Summer Stock (1950). She expanded her range with dramatic performances in A Star Is Born (1954) and Judgment at Nuremberg (1961), both of which earned her Academy Award nominations.\nGarland's music career was kickstarted …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Judy Garland
 
 *Original special · opened 26 September 1956 at the Palace Theatre (Broadway), New York*
+
+## Summary
+
+Judy Garland (born Frances Ethel Gumm; June 10, 1922 – June 22, 1969) was an American actress, singer, and vaudevillian whose career spanned four decades. She is known for her artistic range and strong contralto voice, working in a variety of genres including musicals, comedies, and dramas. Her career and personal life, marked by both public fascination and private struggle, made her a cultural icon.
+Garland began her career at the age of two, performing with her two older sisters as a vaudeville act called The Gumm Sisters. In 1935, aged 13, she signed a contract with Metro-Goldwyn-Mayer (MGM) and was initially cast in supporting roles in ensemble musicals such as Broadway Melody of 1938 (1937) and Thoroughbreds Don't Cry (1937). She achieved international recognition for her portrayal of Dorothy Gale in the musical film The Wizard of Oz (1939). She followed this with leading roles in MGM musicals including Meet Me in St. Louis (1944), Easter Parade (1948), and Summer Stock (1950). She expanded her range with dramatic performances in A Star Is Born (1954) and Judgment at Nuremberg (1961), both of which earned her Academy Award nominations.
+Garland's music career was kickstarted …
 
 ## Run
 
@@ -34,16 +267,45 @@ sources:
 | Previewed from | — |
 | Closed | 1957-01-09 |
 | Performances | unknown |
-| Theatre | Palace Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Palace Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Alan King, Amin Brothers, Bert May, Bob Williams, Burnell Dietsch, Don Torillo, Erme Preston, Francois Szony, Frank Davis, Gene Reed, Giselle Szony, Jerry Stabler, Jimmy Brooks, John Lewis, Judy Garland, Lance Avant, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Meurisse Duree, Pat Gorman, Wazzan Troupe |
+| Performer | Wazzan Troupe |
+| Performer | Bob Williams |
+| Performer | Burnell Dietsch |
+| Performer | Alan King |
+| Performer | Don Torillo |
+| Performer | Erme Preston |
+| Performer | Francois Szony |
+| Performer | Frank Davis |
+| Performer | Gene Reed |
+| Performer | Giselle Szony |
+| Performer | Amin Brothers |
+| Performer | Jerry Stabler |
+| Performer | Jimmy Brooks |
+| Performer | John Lewis |
+| Performer | Judy Garland |
+| Performer | Lance Avant |
+| Performer | Meurisse Duree |
+| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | Pat Gorman |
+| Performer | Bert May |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -64,25 +326,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | lighting designer | David Bines |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | production supervisor | Sidney Luft |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Judy Garland](https://en.wikipedia.org/wiki/Judy_Garland) (CC BY-SA).

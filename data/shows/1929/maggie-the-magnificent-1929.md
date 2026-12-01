@@ -1,25 +1,184 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314672"
 title: "Maggie the Magnificent"
 slug: "maggie-the-magnificent-1929"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1929-10-21"
-closing_date: null
-preview_date: null
-performances: 32
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-10-21"
+  closing: null
+counts:
+  previews: null
+  performances: 32
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1929-10-21"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Groves"
+      performer: "Doris Dagmar"
+      person_id: "24645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Winters"
+      performer: "Ellen Mortimer"
+      person_id: "29982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stella"
+      performer: "Frances Woodbury"
+      person_id: "34884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ward"
+      performer: "Frank Rowan"
+      person_id: "35911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burnley"
+      performer: "J P Wilson"
+      person_id: "49675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elwood"
+      performer: "James Cagney"
+      person_id: "51300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Etta"
+      performer: "Joan Blondell"
+      person_id: "55835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Reed"
+      performer: "Marion S Barney"
+      person_id: "74192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Buchanan"
+      performer: "Mary Cecil"
+      person_id: "75661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katie Giles"
+      performer: "Mary Frey"
+      person_id: "75790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "House Boy"
+      performer: "Rankin Mansfield"
+      person_id: "91398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret"
+      performer: "Shirley Warde"
+      person_id: "99966"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "George Kelly"
+      person_id: "38959"
+  producers:
+    - role: "producer"
+      name: "Inc. Laurence Rivers"
+      person_id: "65139"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Maggie the Magnificent
@@ -34,8 +193,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 32 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -54,7 +219,15 @@ sources:
 | Stella | Frances Woodbury |
 | Ward | Frank Rowan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -62,11 +235,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | George Kelly |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Inc. Laurence Rivers |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -74,19 +259,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | George Kelly |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

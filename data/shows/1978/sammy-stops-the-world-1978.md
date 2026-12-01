@@ -1,25 +1,212 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7006"
 title: "Sammy Stops the World"
 slug: "sammy-stops-the-world-1978"
+aliases:
+  - "Sammy Stops the World (revival title)"
 show_type: "musical"
 production_type: "revival"
-opening_date: "1978-08-03"
-closing_date: "1978-08-27"
-preview_date: null
-performances: 30
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "New York State Theatre"
-  city: "New York"
-  id: "7671"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1978-08-03"
+  closing: "1978-08-27"
+counts:
+  previews: null
+  performances: 30
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "New York State Theatre"
+      city: "New York"
+      start: "1978-08-03"
+      end: "1978-08-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Boy"
+      performer: "Charles Willis Jr."
+      person_id: "17164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Charles Willis Jr."
+      person_id: "17165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Girl in Crow's Nest"
+      performer: "Debora Masterson"
+      person_id: "22656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Dennis Daniels"
+      person_id: "23023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Donna Lowe"
+      person_id: "24458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edwetta Little"
+      person_id: "28414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joyce Nolen"
+      person_id: "60542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Karen Giombetti"
+      person_id: "61783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ilse"
+      performer: "Marian Mercer"
+      person_id: "73227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Patrick Kinser Lau"
+      person_id: "87213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Littlechap"
+      performer: "Sammy Davis Jr."
+      person_id: "98272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane"
+      performer: "Shelly Burch"
+      person_id: "99729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan"
+      performer: "Wendy Edmead"
+      person_id: "109690"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Anthony Newley"
+      person_id: "6222"
+    - department: "music"
+      role: "musical director"
+      name: "George Rhodes"
+      person_id: "39309"
+    - department: "music"
+      role: "orchestrator"
+      name: "Joseph Lipman"
+      person_id: "59773"
+    - department: "direction"
+      role: "director"
+      name: "Mel Shapiro"
+      person_id: "78024"
+    - department: "design"
+      role: "scenic designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Joseph Nederlander"
+      person_id: "59880"
+  crew:
+    - role: "production stage manager"
+      name: "Robert D Currie"
+      person_id: "93951"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Sammy Stops the World
@@ -34,8 +221,14 @@ sources:
 | Previewed from | — |
 | Closed | 1978-08-27 |
 | Performances | 30 |
-| Theatre | New York State Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | New York State Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,15 +236,23 @@ sources:
 | --- | --- |
 | 1st Girl in Crow's Nest | Debora Masterson |
 | Boy | Charles Willis Jr. |
-| Chorus | Charles Willis Jr., Dennis Daniels, Donna Lowe |
-| Ensemble | Edwetta Little, Karen Giombetti, Patrick Kinser Lau |
+| Chorus | Charles Willis Jr. |
+| Chorus | Dennis Daniels |
+| Chorus | Donna Lowe |
+| Ensemble | Edwetta Little |
+| Ensemble | Karen Giombetti |
+| Ensemble | Patrick Kinser Lau |
 | Ilse | Marian Mercer |
 | Jane | Shelly Burch |
 | Littlechap | Sammy Davis Jr. |
 | Singer | Joyce Nolen |
 | Susan | Wendy Edmead |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -87,23 +288,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Robert D Currie |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | music arrangements | Ian Fraser |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

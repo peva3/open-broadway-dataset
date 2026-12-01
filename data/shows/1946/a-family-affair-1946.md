@@ -1,25 +1,194 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320966"
 title: "A Family Affair"
 slug: "a-family-affair-1946"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1946-11-27"
-closing_date: "1946-11-30"
-preview_date: null
-performances: 6
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Playhouse Theatre"
-  city: "New York"
-  id: "5301"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1946-11-27"
+  closing: "1946-11-30"
+counts:
+  previews: null
+  performances: 6
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Playhouse Theatre"
+      city: "New York"
+      start: "1946-11-27"
+      end: "1946-11-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mike Cassidy"
+      performer: "Allan Stevenson"
+      person_id: "3717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary"
+      performer: "Amelia Barleon"
+      person_id: "4245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gregorin"
+      performer: "Anatol Winogradoff"
+      person_id: "4486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gregorin"
+      performer: "Anatole Winogradoff"
+      person_id: "4491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julia Wallace"
+      performer: "Ann Mason"
+      person_id: "5352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florence McConnel"
+      performer: "Emily Ross"
+      person_id: "30775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Christopher Patterson"
+      performer: "Frank Lyon"
+      person_id: "35698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Jones"
+      performer: "Jewel Curtis"
+      person_id: "55336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny Wallace"
+      performer: "Joel Marson"
+      person_id: "56594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Wallace"
+      performer: "John Williams"
+      person_id: "58840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha"
+      performer: "Lenore Thomas"
+      person_id: "66024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peggy Wallace"
+      performer: "Margaret Garland"
+      person_id: "72427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Weaver"
+      performer: "Robert Smith"
+      person_id: "94826"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Alexander Kirkland"
+      person_id: "2649"
+    - department: "design"
+      role: "scenic designer"
+      name: "Sam Leve"
+      person_id: "98138"
+  producers:
+    - role: "producer"
+      name: "Jesse Long"
+      person_id: "55119"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # A Family Affair
@@ -34,8 +203,14 @@ sources:
 | Previewed from | — |
 | Closed | 1946-11-30 |
 | Performances | 6 |
-| Theatre | Playhouse Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Playhouse Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,7 +220,8 @@ sources:
 | Dr. Christopher Patterson | Frank Lyon |
 | Florence McConnel | Emily Ross |
 | George Weaver | Robert Smith |
-| Gregorin | Anatol Winogradoff, Anatole Winogradoff |
+| Gregorin | Anatol Winogradoff |
+| Gregorin | Anatole Winogradoff |
 | Johnny Wallace | Joel Marson |
 | Julia Wallace | Ann Mason |
 | Martha | Lenore Thomas |
@@ -54,7 +230,15 @@ sources:
 | Peggy Wallace | Margaret Garland |
 | Walter Wallace | John Williams |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -74,24 +258,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Jesse Long |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Henry R Misrock |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

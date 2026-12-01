@@ -1,25 +1,567 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320080"
 title: "Deep Harlem"
 slug: "deep-harlem-1929"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1929-01-07"
-closing_date: "1929-01-12"
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hudson Theatre"
-  city: "New York"
-  id: "6076"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1929-01-07"
+  closing: "1929-01-12"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hudson Theatre (Broadway)"
+      city: "New York"
+      start: "1929-01-07"
+      end: "1929-01-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "A G Edwards"
+      person_id: "191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Creeper's Gal"
+      performer: "Alice Gorgas"
+      person_id: "3285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alice Sampson"
+      person_id: "3456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Author"
+      performer: "Andrew Bishop"
+      person_id: "4648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Anita Warton"
+      person_id: "5161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "August Golden"
+      person_id: "7669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Dancer's Friend"
+      performer: "Billy Andrews"
+      person_id: "11448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bobby Johns"
+      person_id: "12296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carrie Huff"
+      person_id: "15116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess of Bataboula"
+      performer: "Chappy Chapelle"
+      person_id: "15819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty"
+      performer: "Charles Ridley"
+      person_id: "16901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cherokee Thornton"
+      person_id: "17479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Claudette Heyward"
+      person_id: "18819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boss"
+      performer: "Columbus Jackson"
+      person_id: "19395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailors"
+      performer: "Cutout  Leonard"
+      person_id: "20156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid"
+      performer: "Dorothy Walker"
+      person_id: "25465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elmira Britt"
+      person_id: "30173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Emily Malloy"
+      person_id: "30738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Felix Northern"
+      person_id: "33631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frances Johnson"
+      person_id: "34685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Porter"
+      performer: "George Whittington"
+      person_id: "39609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Haly"
+      performer: "Gertrude Gardeen"
+      person_id: "40235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crow Jane"
+      performer: "Harriet Williams"
+      person_id: "43604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid"
+      performer: "Helen Wallace"
+      person_id: "45676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jelly Bean"
+      performer: "Homer Tutt"
+      person_id: "47191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Dan"
+      performer: "Howard Elmore"
+      person_id: "47398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Inez Glover"
+      person_id: "48250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty"
+      performer: "Ivy Black"
+      person_id: "49170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid"
+      performer: "Jean Wallace"
+      person_id: "53792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prophet"
+      performer: "Jimmie Baskette"
+      person_id: "55602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joe Northern"
+      person_id: "56448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joe Robinson"
+      person_id: "56490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jethro"
+      performer: "John Mason"
+      person_id: "58075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Lulu"
+      performer: "Juanita Stinette"
+      person_id: "60630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Entertainer"
+      performer: "Lena Wilson"
+      person_id: "65955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Louise Williams"
+      person_id: "69659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colored Picnicker"
+      performer: "Lucy Yarborough"
+      person_id: "70068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "High Yaller"
+      performer: "Mabel Ridley"
+      person_id: "71088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marie Fraine"
+      person_id: "73464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty"
+      performer: "Marietta Warren"
+      person_id: "73798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary King"
+      person_id: "75960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Welch"
+      person_id: "76328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "May King"
+      person_id: "77694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ausbrook"
+      person_id: "82056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quartette"
+      performer: "Keys"
+      person_id: "82334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Dancer"
+      performer: "Neeka Shaw"
+      person_id: "84084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Neil Bridges"
+      person_id: "84103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Palm Roberts"
+      person_id: "86577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pearl"
+      performer: "Pearl McCormack"
+      person_id: "88390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ralph Northern"
+      person_id: "91142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rebecca Braxton"
+      person_id: "91853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Northern"
+      person_id: "94604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Congo-Lulu"
+      performer: "Rookie Davis"
+      person_id: "95887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "That"
+      performer: "Rosa White"
+      person_id: "95929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rose Anderson"
+      person_id: "96044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ruby Meyers"
+      person_id: "96744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Orator"
+      performer: "Salem Whitney"
+      person_id: "97844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Haly's Boy Friend"
+      performer: "Sterling Grant"
+      person_id: "101449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Thomas R Hall"
+      person_id: "104715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Thula Oryiz"
+      person_id: "104859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tony Gaytzera"
+      person_id: "105892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lulia"
+      performer: "Virginia Branum"
+      person_id: "107806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective"
+      performer: "William Edmonson"
+      person_id: "110559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid"
+      performer: "Winifred Walker"
+      person_id: "111986"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Henry Creamer"
+      person_id: "46064"
+    - department: "music"
+      role: "composer"
+      name: "Joe Jordan"
+      person_id: "56356"
+    - department: "music"
+      role: "orchestrator"
+      name: "Joe Jordan"
+      person_id: "56356"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Henry Creamer"
+      person_id: "46064"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "costume designer"
+      name: "Brooks Costume Company"
+      person_id: "13092"
+  producers:
+    - role: "producer"
+      name: "Sam H Grisman"
+      person_id: "98097"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Deep Harlem
@@ -34,8 +576,14 @@ sources:
 | Previewed from | — |
 | Closed | 1929-01-12 |
 | Performances | 8 |
-| Theatre | Hudson Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hudson Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,13 +591,46 @@ sources:
 | --- | --- |
 | An Author | Andrew Bishop |
 | Boss | Columbus Jackson |
-| Bridesmaid | Dorothy Walker, Helen Wallace, Jean Wallace, Winifred Walker |
+| Bridesmaid | Winifred Walker |
+| Bridesmaid | Dorothy Walker |
+| Bridesmaid | Helen Wallace |
+| Bridesmaid | Jean Wallace |
 | Colored Picnicker | Lucy Yarborough |
 | Congo-Lulu | Rookie Davis |
 | Crow Jane | Harriet Williams |
 | Dancing Dan | Howard Elmore |
 | Detective | William Edmonson |
-| Ensemble | A G Edwards, Alice Sampson, Anita Warton, August Golden, Ausbrook, Bobby Johns, Carrie Huff, Cherokee Thornton, Claudette Heyward, Elmira Britt, Emily Malloy, Felix Northern, Frances Johnson, Inez Glover, Joe Northern, Joe Robinson, Louise Williams, Marie Fraine, Mary King, Mary Welch, May King, Neil Bridges, Palm Roberts, Ralph Northern, Rebecca Braxton, Robert Northern, Rose Anderson, Ruby Meyers, Thomas R Hall, Thula Oryiz, Tony Gaytzera |
+| Ensemble | Thomas R Hall |
+| Ensemble | Thula Oryiz |
+| Ensemble | Tony Gaytzera |
+| Ensemble | Bobby Johns |
+| Ensemble | Carrie Huff |
+| Ensemble | Cherokee Thornton |
+| Ensemble | Claudette Heyward |
+| Ensemble | A G Edwards |
+| Ensemble | Elmira Britt |
+| Ensemble | Emily Malloy |
+| Ensemble | Felix Northern |
+| Ensemble | Alice Sampson |
+| Ensemble | Frances Johnson |
+| Ensemble | Inez Glover |
+| Ensemble | Anita Warton |
+| Ensemble | Joe Northern |
+| Ensemble | Joe Robinson |
+| Ensemble | Louise Williams |
+| Ensemble | Marie Fraine |
+| Ensemble | Mary King |
+| Ensemble | Mary Welch |
+| Ensemble | August Golden |
+| Ensemble | May King |
+| Ensemble | Ausbrook |
+| Ensemble | Neil Bridges |
+| Ensemble | Palm Roberts |
+| Ensemble | Ralph Northern |
+| Ensemble | Rebecca Braxton |
+| Ensemble | Robert Northern |
+| Ensemble | Rose Anderson |
+| Ensemble | Ruby Meyers |
 | Entertainer | Lena Wilson |
 | Haly | Gertrude Gardeen |
 | Haly's Boy Friend | Sterling Grant |
@@ -63,7 +644,9 @@ sources:
 | Prophet | Jimmie Baskette |
 | Quartette | Keys |
 | Sailors | Cutout  Leonard |
-| Specialty | Charles Ridley, Ivy Black, Marietta Warren |
+| Specialty | Charles Ridley |
+| Specialty | Ivy Black |
+| Specialty | Marietta Warren |
 | That | Rosa White |
 | The Creeper's Gal | Alice Gorgas |
 | The Dancer | Neeka Shaw |
@@ -71,7 +654,11 @@ sources:
 | The Orator | Salem Whitney |
 | The Porter | George Whittington |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -100,24 +687,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Sam H Grisman |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Salem Whitney |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,259 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311553"
 title: "The Ritz"
 slug: "the-ritz-1983"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1983-05-02"
-closing_date: "1983-05-02"
-preview_date: null
-performances: 1
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Xenon"
-  city: "New York"
-  id: "7288"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1983-05-02"
+  closing: "1983-05-02"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Xenon"
+      city: "New York"
+      start: "1983-05-02"
+      end: "1983-05-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Michael Brick"
+      performer: "Casey Donovan"
+      person_id: "15235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carmine Vespucci"
+      performer: "Danny Dennis"
+      person_id: "21161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vivian Proclo"
+      performer: "Dolores Wilson"
+      person_id: "23842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claude Perkins"
+      performer: "Don Potter"
+      person_id: "24074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patron"
+      performer: "George Sardi"
+      person_id: "39367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Googie Gomez"
+      performer: "Holly Woodlawn"
+      person_id: "47163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maurine"
+      performer: "Jan Meredith"
+      person_id: "52414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abe"
+      performer: "Joey Faye"
+      person_id: "56655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butch"
+      performer: "John Burke"
+      person_id: "56995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "ChaCha"
+      performer: "Jon Koons"
+      person_id: "59038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chris"
+      performer: "Michael Greer"
+      person_id: "78729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheldon Farenthold"
+      performer: "Paige Edwards"
+      person_id: "86563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crisco"
+      performer: "Peer Radon"
+      person_id: "88445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tiger"
+      performer: "Pi Douglass"
+      person_id: "90131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duff"
+      performer: "Roland Rodriguez"
+      person_id: "95516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gaetano Proclo"
+      performer: "Taylor Reed"
+      person_id: "103142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patron"
+      performer: "Tom Terwilliger"
+      person_id: "105638"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Man Parrish"
+      person_id: "71841"
+    - department: "direction"
+      role: "director"
+      name: "Michael Bavar"
+      person_id: "78455"
+    - department: "direction"
+      role: "choreographer"
+      name: "Robert Speller"
+      person_id: "94830"
+    - department: "design"
+      role: "sound designer"
+      name: "David Schnirman"
+      person_id: "22254"
+    - department: "design"
+      role: "costume designer"
+      name: "George Potts"
+      person_id: "39256"
+    - department: "design"
+      role: "scenic designer"
+      name: "Gordon Micunis"
+      person_id: "41321"
+    - department: "design"
+      role: "lighting designer"
+      name: "Todd Lichtenstein"
+      person_id: "105242"
+  producers:
+    - role: "producer"
+      name: "Bavar +Culver Productions"
+      person_id: "8696"
+    - role: "producer (in association with)"
+      name: "James R Cunningham"
+      person_id: "52045"
+  crew:
+    - role: "production stage manager"
+      name: "TL Boston"
+      person_id: "102893"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Ritz (play)"
+  url: "https://en.wikipedia.org/wiki/The_Ritz_%28play%29"
+  pageid: 8664631
+  match_score: 9
+  summary: "The Ritz is a comedic farce by Terrence McNally. The 1975 Broadway production starred Rita Moreno, who won a Tony Award for her performance as Googie Gomez. Moreno and the original cast reprised their roles for the 1976 film adaptation directed by Richard Lester."
+  plot: "The farce is set in a gay bathhouse in Manhattan, where unsuspecting businessman Gaetano Proclo, a heterosexual, has taken refuge from his homicidal brother-in-law Carmine Vespucci, a mobster. Gaetano stumbles across an assortment of oddball characters, including a rabid chubby chaser, go-go boys, a squeaky-voiced detective, and Googie Gomez, a third-rate entertainer with visions of Broadway glory who mistakes him for a famous producer and whom he mistakes for a man in drag. Further complications arise when Gaetano's wife, Vivian, tracks him down and jumps to all the wrong conclusions about his sexual orientation."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Ritz
 
 *Revival play · opened 02 May 1983 at the Xenon, New York*
+
+## Summary
+
+The Ritz is a comedic farce by Terrence McNally. The 1975 Broadway production starred Rita Moreno, who won a Tony Award for her performance as Googie Gomez. Moreno and the original cast reprised their roles for the 1976 film adaptation directed by Richard Lester.
 
 ## Run
 
@@ -34,8 +263,14 @@ sources:
 | Previewed from | — |
 | Closed | 1983-05-02 |
 | Performances | 1 |
-| Theatre | Xenon |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Xenon, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,12 +288,17 @@ sources:
 | Googie Gomez | Holly Woodlawn |
 | Maurine | Jan Meredith |
 | Michael Brick | Casey Donovan |
-| Patron | George Sardi, Tom Terwilliger |
+| Patron | Tom Terwilliger |
+| Patron | George Sardi |
 | Sheldon Farenthold | Paige Edwards |
 | Tiger | Pi Douglass |
 | Vivian Proclo | Dolores Wilson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -96,23 +336,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | TL Boston |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Terrence McNally |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The farce is set in a gay bathhouse in Manhattan, where unsuspecting businessman Gaetano Proclo, a heterosexual, has taken refuge from his homicidal brother-in-law Carmine Vespucci, a mobster. Gaetano stumbles across an assortment of oddball characters, including a rabid chubby chaser, go-go boys, a squeaky-voiced detective, and Googie Gomez, a third-rate entertainer with visions of Broadway glory who mistakes him for a famous producer and whom he mistakes for a man in drag. Further complications arise when Gaetano's wife, Vivian, tracks him down and jumps to all the wrong conclusions about his sexual orientation.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Ritz (play)](https://en.wikipedia.org/wiki/The_Ritz_%28play%29) (CC BY-SA).

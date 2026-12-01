@@ -1,30 +1,144 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316440"
 title: "There's Always Juliet"
 slug: "there-s-always-juliet-1932"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1932-02-15"
-closing_date: null
-preview_date: null
-performances: 108
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Empire Theatre"
-  city: "New York"
-  id: "7233"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1932-02-15"
+  closing: null
+counts:
+  previews: null
+  performances: 108
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Empire Theatre"
+      city: "New York"
+      start: "1932-02-15"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Peter Walmsley"
+      performer: "Cyril Raymond"
+      person_id: "20272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonora Perrycoste"
+      performer: "Edna Best"
+      person_id: "27382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dwight Houston"
+      performer: "Herbert Marshall"
+      person_id: "46669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florence"
+      performer: "May Whitty"
+      person_id: "77813"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Auriol Lee"
+      person_id: "7767"
+  producers:
+    - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "There's Always Juliet"
+  url: "https://en.wikipedia.org/wiki/There%27s_Always_Juliet"
+  pageid: 63220698
+  match_score: 7
+  summary: "There's Always Juliet is a 1931 comedy play by the British writer John Van Druten about an American architect who falls in love with an Englishwoman.\nIt ran for 118 performances at the Apollo Theatre in London West End with a cast of Herbert Marshall, Edna Best, May Whitty and Cyril Raymond. It then transferred to Broadway's Empire Theatre with the same cast members. After a fairly lengthy run, however, producer Gilbert Miller was paid by a Hollywood studios to free Marshall for film work. He was eventually replaced by Roger Pryor, but the revived version was less successful.\nIt was adapted for Australian radio in 1940 starring Peter Finch.\nIn 1941, the play was updated into a loosely adapted film One Night in Lisbon starring Fred MacMurray, Madeleine Carroll and Patricia Morison. May Whitty reprised her role from the original play."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # There's Always Juliet
 
 *Original play · opened 15 February 1932 at the Empire Theatre, New York*
+
+## Summary
+
+There's Always Juliet is a 1931 comedy play by the British writer John Van Druten about an American architect who falls in love with an Englishwoman.
+It ran for 118 performances at the Apollo Theatre in London West End with a cast of Herbert Marshall, Edna Best, May Whitty and Cyril Raymond. It then transferred to Broadway's Empire Theatre with the same cast members. After a fairly lengthy run, however, producer Gilbert Miller was paid by a Hollywood studios to free Marshall for film work. He was eventually replaced by Roger Pryor, but the revived version was less successful.
+It was adapted for Australian radio in 1940 starring Peter Finch.
+In 1941, the play was updated into a loosely adapted film One Night in Lisbon starring Fred MacMurray, Madeleine Carroll and Patricia Morison. May Whitty reprised her role from the original play.
 
 ## Run
 
@@ -34,8 +148,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 108 |
-| Theatre | Empire Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Empire Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +166,15 @@ sources:
 | Leonora Perrycoste | Edna Best |
 | Peter Walmsley | Cyril Raymond |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -54,11 +182,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Auriol Lee |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Gilbert Miller |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -66,19 +206,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | John Van+Druten |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [There's Always Juliet](https://en.wikipedia.org/wiki/There%27s_Always_Juliet) (CC BY-SA).

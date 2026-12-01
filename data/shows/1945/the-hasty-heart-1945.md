@@ -1,30 +1,173 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320874"
 title: "The Hasty Heart"
 slug: "the-hasty-heart-1945"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1945-01-03"
-closing_date: "1945-06-30"
-preview_date: null
-performances: 204
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hudson Theatre"
-  city: "New York"
-  id: "6076"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1945-01-03"
+  closing: "1945-06-30"
+counts:
+  previews: null
+  performances: 204
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hudson Theatre (Broadway)"
+      city: "New York"
+      start: "1945-01-03"
+      end: "1945-06-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Margaret"
+      performer: "Anne Burr"
+      person_id: "5784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy"
+      performer: "Douglas Chandler"
+      person_id: "25647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel"
+      performer: "Edward Cooper"
+      person_id: "27785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orderly"
+      performer: "Francis Nielsen"
+      person_id: "35060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Digger"
+      performer: "John Campbell"
+      person_id: "57067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yank"
+      performer: "John Lund"
+      person_id: "58008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lachlen"
+      performer: "Richard Basehart"
+      person_id: "92506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kiwi"
+      performer: "Victor Chapin"
+      person_id: "107143"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Bretaigne Windust"
+      person_id: "12773"
+    - department: "design"
+      role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "producer"
+      name: "Howard Lindsay"
+      person_id: "47471"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Hasty Heart"
+  url: "https://en.wikipedia.org/wiki/The_Hasty_Heart"
+  pageid: 154693
+  match_score: 6
+  summary: "The Hasty Heart is a 1949 Anglo-American war drama film, starring Ronald Reagan, Patricia Neal and Richard Todd, and directed by Vincent Sherman. It was written by Ranald MacDougall based on the 1945 play of the same name by John Patrick.\nThe film tells the story of a group of wounded Allied soldiers in a Pacific theatre mobile surgery unit immediately after the end of World War II, who, after initial resentment and ostracism, rally around a loner, an unappreciative Scottish soldier they know is dying.\nThe title is taken from the proverb \"sorrow is born in the hasty heart\", which is quoted at several points in the film."
+  plot: "In Burma during the Pacific Theatre of World War II in 1945, a group of wounded Allied soldiers is at a makeshift British military hospital in the jungle. As they have all been there for some time, they have formed a strong bond. They include \"Yank\", the lone American, recovering from malaria; \"Tommy\", an Englishman; \"Kiwi\", a New Zealander; \"Digger\", an Australian; and \"Blossom\", an African. They are all under the care of Sister Margaret Parker.\nLt. Col. Dunn, the senior doctor of the hospital, tells the men that they will be receiving a new patient soon, and that they should be extra kind to him. He is a Scot, and while he seems to have recovered from his operation, his abnormal kidney means that he will die within a few weeks. Dunn tells the men that the Scot will be outwardly healthy until one day he will suddenly die when his kidney fails. When the Scot arrives, Cpl. Lachlan \"Lachie\" MacLachlan is very gruff and mean. He is constantly suspicious of his fellow patients attempting to make friends with him.\nMargaret tries to convince Lachie to buy a regimental kilt, something he feels is too expensive to purchase, because he recently bought a house in Scotland to which he intends to return. However, during Lachie's 24th birthday party, Margaret gives him a kilt, and the rest of his friends contribute something for his uniform. Lachie is proud, and they all pose for photos, with the others trying to answer the question of whether he wears anything under his kilt.\nLachie warms to the soldiers and opens up about his past, telling them, \"They say sorrow is born in the hasty heart.\" He reveals to Margaret that his aloof and suspicious behaviour results from cruelty inflicted on him in his youth as an illegitimate child. Later, he confesses to Yank that he is in love with Margaret and will propose to her. Yank tries to convince him otherwise, but when Lachie does propose, she accepts because that is what will make him really happy.\nDunn comes to the ward and tells Lachie that he can return to Scotland immediately if he wishes. When Lachie asks why he is receiving special treatment, the doctor tells him the truth about his condition and that his death is imminent. Lachie explodes at his friends, thinking they befriended him only because he was sick and dying. He decides to return to Scotland. Blossom offers him a necklace, but when Lachie rejects it, Yank explains that Blossom does not speak English and therefore could not have known that Lachie was dying. As he is leaving, he breaks down and says he does not want to die alone. With that realisation, he softens and decides to stay on and have his picture taken in his uniform with the men, happy to be with true friends at last in his last few days."
+  awards_text: "Richard Todd was nominated for the Academy Award for Best Actor. \nThe film won two Golden Globes: Richard Todd for New Star Of The Year – Actor; and for Best Film Promoting International Understanding."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Hasty Heart
 
 *Original play · opened 03 January 1945 at the Hudson Theatre (Broadway), New York*
+
+## Summary
+
+The Hasty Heart is a 1949 Anglo-American war drama film, starring Ronald Reagan, Patricia Neal and Richard Todd, and directed by Vincent Sherman. It was written by Ranald MacDougall based on the 1945 play of the same name by John Patrick.
+The film tells the story of a group of wounded Allied soldiers in a Pacific theatre mobile surgery unit immediately after the end of World War II, who, after initial resentment and ostracism, rally around a loner, an unappreciative Scottish soldier they know is dying.
+The title is taken from the proverb "sorrow is born in the hasty heart", which is quoted at several points in the film.
 
 ## Run
 
@@ -34,8 +177,14 @@ sources:
 | Previewed from | — |
 | Closed | 1945-06-30 |
 | Performances | 204 |
-| Theatre | Hudson Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hudson Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +199,15 @@ sources:
 | Tommy | Douglas Chandler |
 | Yank | John Lund |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -70,24 +227,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Howard Lindsay |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | John Patrick |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In Burma during the Pacific Theatre of World War II in 1945, a group of wounded Allied soldiers is at a makeshift British military hospital in the jungle. As they have all been there for some time, they have formed a strong bond. They include "Yank", the lone American, recovering from malaria; "Tommy", an Englishman; "Kiwi", a New Zealander; "Digger", an Australian; and "Blossom", an African. They are all under the care of Sister Margaret Parker.
+Lt. Col. Dunn, the senior doctor of the hospital, tells the men that they will be receiving a new patient soon, and that they should be extra kind to him. He is a Scot, and while he seems to have recovered from his operation, his abnormal kidney means that he will die within a few weeks. Dunn tells the men that the Scot will be outwardly healthy until one day he will suddenly die when his kidney fails. When the Scot arrives, Cpl. Lachlan "Lachie" MacLachlan is very gruff and mean. He is constantly suspicious of his fellow patients attempting to make friends with him.
+Margaret tries to convince Lachie to buy a regimental kilt, something he feels is too expensive to purchase, because he recently bought a house in Scotland to which he intends to return. However, during Lachie's 24th birthday party, Margaret gives him a kilt, and the rest of his friends contribute something for his uniform. Lachie is proud, and they all pose for photos, with the others trying to answer the question of whether he wears anything under his kilt.
+Lachie warms to the soldiers and opens up about his past, telling them, "They say sorrow is born in the hasty heart." He reveals to Margaret that his aloof and suspicious behaviour results from cruelty inflicted on him in his youth as an illegitimate child. Later, he confesses to Yank that he is in love with Margaret and will propose to her. Yank tries to convince him otherwise, but when Lachie does propose, she accepts because that is what will make him really happy.
+Dunn comes to the ward and tells Lachie that he can return to Scotland immediately if he wishes. When Lachie asks why he is receiving special treatment, the doctor tells him the truth about his condition and that his death is imminent. Lachie explodes at his friends, thinking they befriended him only because he was sick and dying. He decides to return to Scotland. Blossom offers him a necklace, but when Lachie rejects it, Yank explains that Blossom does not speak English and therefore could not have known that Lachie was dying. As he is leaving, he breaks down and says he does not want to die alone. With that realisation, he softens and decides to stay on and have his picture taken in his uniform with the men, happy to be with true friends at last in his last few days.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Hasty Heart](https://en.wikipedia.org/wiki/The_Hasty_Heart) (CC BY-SA).

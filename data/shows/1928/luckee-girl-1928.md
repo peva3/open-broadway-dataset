@@ -1,25 +1,473 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320077"
 title: "Luckee Girl"
 slug: "luckee-girl-1928"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1928-09-15"
-closing_date: "1928-11-24"
-preview_date: null
-performances: 81
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Casino Theatre"
-  city: "New York"
-  id: "7167"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1928-09-15"
+  closing: "1928-11-24"
+counts:
+  previews: null
+  performances: 81
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Casino Theatre"
+      city: "New York"
+      start: "1928-09-15"
+      end: "1928-11-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Specialty"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Albertina Rexroth"
+      person_id: "2327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of four Diplomats"
+      performer: "Andy Hamilton"
+      person_id: "4872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Betty Montgomery"
+      person_id: "10740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hercules"
+      performer: "Billy House"
+      person_id: "11538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Billy Skinner"
+      person_id: "11616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carmen Morales"
+      person_id: "14636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles A Baker"
+      person_id: "15851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man"
+      performer: "Clifford Smith"
+      person_id: "19115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dan Berrigan"
+      person_id: "20599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Don Cortez"
+      person_id: "23928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Camille"
+      performer: "Doris Vinton"
+      person_id: "24766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Celina"
+      performer: "Dorothy Barber"
+      person_id: "24853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Kirtley"
+      person_id: "25200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lili"
+      performer: "Dorothy McGushion"
+      person_id: "25282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edward Brown"
+      person_id: "27728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elena Meade"
+      person_id: "29252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eliazabeth Whitehead"
+      person_id: "29314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Evelyn Carpenter"
+      person_id: "32825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colette"
+      performer: "Flo Perry"
+      person_id: "33842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Florence M. P. Van Kirk"
+      person_id: "34140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frances Stevens"
+      person_id: "34833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pontaves"
+      performer: "Frank Lalor"
+      person_id: "35658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Georgia O'Brien"
+      person_id: "39746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lulu"
+      performer: "Gertrude McGushion"
+      person_id: "40311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of four Diplomats"
+      performer: "Hal Saliers"
+      person_id: "42932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "De Gravere"
+      performer: "Harold Vizard"
+      person_id: "43461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harry Phelps"
+      person_id: "44300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Pechard"
+      performer: "Harry Puck"
+      person_id: "44320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helen Hackbarth"
+      person_id: "45244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arlette"
+      performer: "Irene Dunne"
+      person_id: "48433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucien DeGravere"
+      performer: "Irving Fisher"
+      person_id: "48746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jinny Evans"
+      person_id: "55728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of four Diplomats"
+      performer: "Johnny Ferrara"
+      person_id: "58930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Falloux"
+      performer: "Josephine Drake"
+      person_id: "60174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Julia Barker"
+      person_id: "60904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kay Simmons"
+      person_id: "62881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Larry Rockwell"
+      person_id: "64785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of four Diplomats"
+      performer: "Lenny Nelson"
+      person_id: "65979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Pontaves"
+      performer: "Lorraine Weimar"
+      person_id: "68769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tampon"
+      performer: "Lou Powers"
+      person_id: "68925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lucille Leverich"
+      person_id: "69909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Malease Bisland"
+      person_id: "71796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty"
+      performer: "Rasche"
+      person_id: "80985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Neva Lynn"
+      person_id: "84460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Roberta Parnell"
+      person_id: "95075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ted Clarke"
+      person_id: "103188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Thelma Dye"
+      person_id: "104021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Viola Paulson"
+      person_id: "107592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Virginia Cartlich"
+      person_id: "107825"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Earl Busby"
+      person_id: "26356"
+    - department: "music"
+      role: "composer"
+      name: "Maurice Yvain"
+      person_id: "77254"
+    - department: "music"
+      role: "lyricist"
+      name: "Nathaniel Lief"
+      person_id: "83970"
+    - department: "direction"
+      role: "choreographer"
+      name: "Harry Puck"
+      person_id: "44320"
+    - department: "direction"
+      role: "director"
+      name: "Lew Morton"
+      person_id: "66964"
+    - department: "design"
+      role: "costume designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
+    - department: "design"
+      role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Luckee Girl
@@ -34,8 +482,14 @@ sources:
 | Previewed from | — |
 | Closed | 1928-11-24 |
 | Performances | 81 |
-| Theatre | Casino Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Casino Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +500,35 @@ sources:
 | Celina | Dorothy Barber |
 | Colette | Flo Perry |
 | De Gravere | Harold Vizard |
-| Ensemble | Albertina Rexroth, Betty Montgomery, Billy Skinner, Carmen Morales, Charles A Baker, Dan Berrigan, Don Cortez, Dorothy Kirtley, Edward Brown, Elena Meade, Eliazabeth Whitehead, Evelyn Carpenter, Florence M. P. Van Kirk, Frances Stevens, Georgia O'Brien, Harry Phelps, Helen Hackbarth, Jinny Evans, Julia Barker, Kay Simmons, Larry Rockwell, Lucille Leverich, Malease Bisland, Neva Lynn, Roberta Parnell, Ted Clarke, Thelma Dye, Viola Paulson, Virginia Cartlich |
+| Ensemble | Ted Clarke |
+| Ensemble | Thelma Dye |
+| Ensemble | Betty Montgomery |
+| Ensemble | Viola Paulson |
+| Ensemble | Virginia Cartlich |
+| Ensemble | Billy Skinner |
+| Ensemble | Carmen Morales |
+| Ensemble | Charles A Baker |
+| Ensemble | Dan Berrigan |
+| Ensemble | Albertina Rexroth |
+| Ensemble | Don Cortez |
+| Ensemble | Dorothy Kirtley |
+| Ensemble | Edward Brown |
+| Ensemble | Elena Meade |
+| Ensemble | Eliazabeth Whitehead |
+| Ensemble | Evelyn Carpenter |
+| Ensemble | Florence M. P. Van Kirk |
+| Ensemble | Frances Stevens |
+| Ensemble | Georgia O'Brien |
+| Ensemble | Harry Phelps |
+| Ensemble | Helen Hackbarth |
+| Ensemble | Jinny Evans |
+| Ensemble | Julia Barker |
+| Ensemble | Kay Simmons |
+| Ensemble | Larry Rockwell |
+| Ensemble | Lucille Leverich |
+| Ensemble | Malease Bisland |
+| Ensemble | Neva Lynn |
+| Ensemble | Roberta Parnell |
 | Hercules | Billy House |
 | Lili | Dorothy McGushion |
 | Lucien DeGravere | Irving Fisher |
@@ -54,13 +536,21 @@ sources:
 | Man | Clifford Smith |
 | Mme. Falloux | Josephine Drake |
 | Mme. Pontaves | Lorraine Weimar |
-| One of four Diplomats | Andy Hamilton, Hal Saliers, Johnny Ferrara, Lenny Nelson |
+| One of four Diplomats | Hal Saliers |
+| One of four Diplomats | Andy Hamilton |
+| One of four Diplomats | Johnny Ferrara |
+| One of four Diplomats | Lenny Nelson |
 | Paul Pechard | Harry Puck |
 | Pontaves | Frank Lalor |
-| Specialty | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Rasche |
+| Specialty | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Specialty | Rasche |
 | Tampon | Lou Powers |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -90,18 +580,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

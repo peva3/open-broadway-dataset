@@ -1,25 +1,342 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314117"
 title: "Yoshe Kalb"
 slug: "yoshe-kalb-1933"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1933-12-28"
-closing_date: null
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "National Theatre"
-  city: "New York"
-  id: "7050"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1933-12-28"
+  closing: null
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1933-12-28"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Reb Schachne"
+      performer: "Boyd Irwin"
+      person_id: "12542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Palthiel"
+      performer: "Charles Mansfield"
+      person_id: "16693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Red-headed Beggar"
+      performer: "Curtis Karpe"
+      person_id: "20138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacob"
+      performer: "David Kortchmar"
+      person_id: "21927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gedaliah"
+      performer: "David Sorin"
+      person_id: "22300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Malkele"
+      performer: "Erin O'Brien Moore"
+      person_id: "31387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gittel"
+      performer: "Ethel Wilson"
+      person_id: "32236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leah"
+      performer: "Florence Fair"
+      person_id: "34025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reb Melech"
+      performer: "Fritz Leiber"
+      person_id: "37203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Young Man"
+      performer: "Harry Morrison"
+      person_id: "44255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hannah-Leah"
+      performer: "Helen Waren"
+      person_id: "45682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Rabbi of Cracow"
+      performer: "Henry Herbert"
+      person_id: "46180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Naum"
+      performer: "Horace Braham"
+      person_id: "47267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Young Man"
+      performer: "Jack Arnold"
+      person_id: "50052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eidele"
+      performer: "Jeanne Wardley"
+      person_id: "54052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zivyah"
+      performer: "Joanne Myers"
+      person_id: "56138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yankel"
+      performer: "John Burke"
+      person_id: "56995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Israel Avigdor"
+      performer: "John Moore"
+      person_id: "58190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moisha"
+      performer: "John Wexley"
+      person_id: "58822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abush"
+      performer: "Joseph Singer"
+      person_id: "60021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dobbe"
+      performer: "Julia Dorn"
+      person_id: "60937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fayge-Haye"
+      performer: "Kate Pierce Roemer"
+      person_id: "62109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pinchas"
+      performer: "\"i\" Ken Krugman"
+      person_id: "63180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Young Man"
+      performer: "Libbey Charney"
+      person_id: "67133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Rabbi of Lizhan"
+      performer: "Lou Polan"
+      person_id: "68924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zisha"
+      performer: "M Farman"
+      person_id: "70641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Rabbi of Dinsburg"
+      performer: "Manart Kippen"
+      person_id: "71844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reb Mayerl"
+      performer: "Mark Schweid"
+      person_id: "74796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hunchbacked Beggar"
+      performer: "Martin Cravath"
+      person_id: "75238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Serele"
+      performer: "Mildred Van Dorn"
+      person_id: "79915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Berl"
+      performer: "Morris Belawsky"
+      person_id: "81843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Koona"
+      performer: "Norman C Hammond"
+      person_id: "85368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blind Beggar"
+      performer: "Robert Davis"
+      person_id: "93964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Psachya"
+      performer: "\"ii\" Robert Harris"
+      person_id: "94217"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Maurice Schwartz"
+      person_id: "77224"
+    - department: "design"
+      role: "scenic designer"
+      name: "Alex Chertov"
+      person_id: "2467"
+  producers:
+    - role: "producer"
+      name: "Daniel Frohman"
+      person_id: "20927"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Yoshe Kalb
@@ -34,8 +351,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 4 |
-| Theatre | National Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | National Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -76,7 +399,15 @@ sources:
 | Zisha | M Farman |
 | Zivyah | Joanne Myers |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -96,19 +427,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Daniel Frohman |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

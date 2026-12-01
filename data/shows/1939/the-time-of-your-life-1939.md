@@ -1,30 +1,276 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320561"
 title: "The Time of Your Life"
 slug: "the-time-of-your-life-1939"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1939-10-25"
-closing_date: "1940-04-06"
-preview_date: null
-performances: 185
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1939-10-25"
+  closing: "1940-04-06"
+counts:
+  previews: null
+  performances: 185
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1939-10-25"
+      end: "1940-04-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Society Gentleman"
+      performer: "Ainsworth Arnold"
+      person_id: "1511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsie"
+      performer: "Cathie Bailey"
+      person_id: "15493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary L."
+      performer: "Celeste Holm"
+      person_id: "15706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick"
+      performer: "Charles De Sheim"
+      person_id: "16161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dudley"
+      performer: "Curt Conway"
+      person_id: "20105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom"
+      performer: "Edward Andrews"
+      person_id: "27663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Society Lady"
+      performer: "Eva Leonard Boyne"
+      person_id: "32626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Killer"
+      performer: "Evelyn Geller"
+      person_id: "32882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry"
+      performer: "Gene Kelly"
+      person_id: "37970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blick"
+      performer: "Grover Burgess"
+      person_id: "42123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arab"
+      performer: "Houseley Stevens"
+      person_id: "47339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Cop"
+      performer: "John Farrell"
+      person_id: "57434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kitty Duval"
+      performer: "Julie Haydon"
+      person_id: "61185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kit Carson"
+      performer: "Len Doyle"
+      person_id: "65923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Killer's sidekick"
+      performer: "Mary Cheffey"
+      person_id: "75667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick's Ma"
+      performer: "Michelette Burani"
+      person_id: "79404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lorene"
+      performer: "Nene Vibber"
+      person_id: "84414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Cop"
+      performer: "Randolph Wade"
+      person_id: "91342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wesley"
+      performer: "Reginald Beane"
+      person_id: "92021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newsboy"
+      performer: "Ross Bagdasarian"
+      person_id: "96382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McCarthy"
+      performer: "Tom Tully"
+      person_id: "105653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willie"
+      performer: "Will Lee"
+      person_id: "109996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Krupp"
+      performer: "William Bendix"
+      person_id: "110248"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "William Saroyan"
+      person_id: "111452"
+    - department: "design"
+      role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Time of Your Life"
+  url: "https://en.wikipedia.org/wiki/The_Time_of_Your_Life"
+  pageid: 1999266
+  match_score: 9
+  summary: "The Time of Your Life is a 1939 five-act play by American playwright William Saroyan. The play is the first drama to win both the Pulitzer Prize for Drama and the New York Drama Critics Circle Award. The play opened on Broadway in 1939."
+  plot: "The play is set in  Nick's Pacific Street Saloon, Restaurant and Entertainment Palace, a run-down dive bar in San Francisco. Much of the action of the play centers around Joe, a young loafer with money who encourages each of the bar's patrons in their eccentricities. Joe helps out a would-be dancer, Harry, and sets up his flunky, Tom, with a prostitute, Kitty Duval. The bar is frequented by a number of colorful characters, including a frenetic young man in love, an old man who looks like Kit Carson, and a wealthy society couple.\nNick's saloon is based on the café operated by Izzy Gomez in San Francisco, which Saroyan frequented."
+  awards_text: "Awards\n1940 New York Drama Critics' Circle Award for Best American Play\n1940 Pulitzer Prize for Drama"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Time of Your Life
 
 *Original play · opened 25 October 1939 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+The Time of Your Life is a 1939 five-act play by American playwright William Saroyan. The play is the first drama to win both the Pulitzer Prize for Drama and the New York Drama Critics Circle Award. The play opened on Broadway in 1939.
 
 ## Run
 
@@ -34,8 +280,14 @@ sources:
 | Previewed from | — |
 | Closed | 1940-04-06 |
 | Performances | 185 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -65,7 +317,15 @@ sources:
 | Wesley | Reginald Beane |
 | Willie | Will Lee |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,24 +345,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | William Saroyan |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is set in  Nick's Pacific Street Saloon, Restaurant and Entertainment Palace, a run-down dive bar in San Francisco. Much of the action of the play centers around Joe, a young loafer with money who encourages each of the bar's patrons in their eccentricities. Joe helps out a would-be dancer, Harry, and sets up his flunky, Tom, with a prostitute, Kitty Duval. The bar is frequented by a number of colorful characters, including a frenetic young man in love, an old man who looks like Kit Carson, and a wealthy society couple.
+Nick's saloon is based on the café operated by Izzy Gomez in San Francisco, which Saroyan frequented.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Time of Your Life](https://en.wikipedia.org/wiki/The_Time_of_Your_Life) (CC BY-SA).

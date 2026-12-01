@@ -1,30 +1,225 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321226"
 title: "The Flowering Peach"
 slug: "the-flowering-peach-1954"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1954-12-28"
-closing_date: "1955-04-23"
-preview_date: null
-performances: 135
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1954-12-28"
+  closing: "1955-04-23"
+counts:
+  previews: null
+  performances: 135
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1954-12-28"
+      end: "1955-04-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Goldie"
+      performer: "Barbara Baxley"
+      person_id: "8128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goat"
+      performer: "Barbara Kay"
+      person_id: "8273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esther"
+      performer: "Berta Gersten"
+      person_id: "9948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rachel"
+      performer: "Janice Rule"
+      person_id: "53002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ham"
+      performer: "Leon Janney"
+      person_id: "66224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Old Man"
+      performer: "Ludwig Roth"
+      person_id: "70092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Japheth"
+      performer: "Mario Alcalde"
+      person_id: "73913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fawn"
+      performer: "Marjorie Barrett"
+      person_id: "74316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shem"
+      performer: "Martin Ritt"
+      person_id: "75343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noah"
+      performer: "Menasha Skulnik"
+      person_id: "78192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leah"
+      performer: "Osna Palmer"
+      person_id: "86289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fawn"
+      performer: "Patricia Fay"
+      person_id: "86976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Strange Man"
+      performer: "Sidney Armus"
+      person_id: "100058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Old Man"
+      performer: "Sidney Kay"
+      person_id: "100115"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Alan Hovhaness"
+      person_id: "1842"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Clifford Odets"
+      person_id: "19101"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+  producers:
+    - role: "producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+  crew:
+    - role: "production stage manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Flowering Peach"
+  url: "https://en.wikipedia.org/wiki/The_Flowering_Peach"
+  pageid: 38903532
+  match_score: 9
+  summary: "The Flowering Peach is a 1954 dramatic play by American playwright Clifford Odets with music by Alan Hovhaness. The plot is a modern take on the Bible stories of Noah and Noah's Ark.\nIt was the last original play by Odets produced in his lifetime. The play was revived in 1994. While rarely produced in stock and regional theatres, a musical version titled Two by Two was produced on Broadway in 1970 by Richard Rodgers, Martin Charnin and Peter Stone. It starred Danny Kaye and ran for a year on Broadway."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Flowering Peach
 
 *Original play · opened 28 December 1954 at the Belasco Theatre, New York*
+
+## Summary
+
+The Flowering Peach is a 1954 dramatic play by American playwright Clifford Odets with music by Alan Hovhaness. The plot is a modern take on the Bible stories of Noah and Noah's Ark.
+It was the last original play by Odets produced in his lifetime. The play was revived in 1994. While rarely produced in stock and regional theatres, a musical version titled Two by Two was produced on Broadway in 1970 by Richard Rodgers, Martin Charnin and Peter Stone. It starred Danny Kaye and ran for a year on Broadway.
 
 ## Run
 
@@ -34,8 +229,14 @@ sources:
 | Previewed from | — |
 | Closed | 1955-04-23 |
 | Performances | 135 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +244,8 @@ sources:
 | --- | --- |
 | A Strange Man | Sidney Armus |
 | Esther | Berta Gersten |
-| Fawn | Marjorie Barrett, Patricia Fay |
+| Fawn | Marjorie Barrett |
+| Fawn | Patricia Fay |
 | First Old Man | Ludwig Roth |
 | Goat | Barbara Kay |
 | Goldie | Barbara Baxley |
@@ -55,7 +257,11 @@ sources:
 | Second Old Man | Sidney Kay |
 | Shem | Martin Ritt |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -88,23 +294,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Frederic de Wilde |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Clifford Odets |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Flowering Peach](https://en.wikipedia.org/wiki/The_Flowering_Peach) (CC BY-SA).

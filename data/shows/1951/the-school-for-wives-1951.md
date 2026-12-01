@@ -1,30 +1,122 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321133"
 title: "The School for Wives"
 slug: "the-school-for-wives-1951"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1951-03-18"
-closing_date: "1951-04-03"
-preview_date: null
-performances: 22
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "ANTA Washington Square Theatre"
-  city: "New York"
-  id: "5387"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1951-03-18"
+  closing: "1951-04-03"
+counts:
+  previews: null
+  performances: 22
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "ANTA Washington Square Theatre"
+      city: "New York"
+      start: "1951-03-18"
+      end: "1951-04-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Louis Jouvet"
+      person_id: "69143"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Louis Jouvet"
+      person_id: "69143"
+    - department: "design"
+      role: "costume designer"
+      name: "Christian Berard"
+      person_id: "17806"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The School for Wives"
+  url: "https://en.wikipedia.org/wiki/The_School_for_Wives"
+  pageid: 1762085
+  match_score: 4
+  summary: "The School for Wives (French: L'école des femmes; pronounced [lekɔl de fam]) is a theatrical comedy written by the seventeenth-century French playwright Molière and considered by some critics to be one of his finest achievements. It was first staged at the Palais Royal theatre on 26 December 1662 for the brother of the King. The play depicts a character who is so intimidated by femininity that he resolves to marry his young, naïve ward and proceeds to make clumsy advances to this purpose. It raised some outcry from the public and established Molière as a bold playwright who would not be afraid to write about controversial issues. In June 1663, the playwright cunningly responded to the uproar with another piece entitled La Critique de L'École des femmes, which provided some insight into his unique style of comedy."
+  plot: "Arnolphe, the protagonist, is a mature man who has groomed the young Agnès since she was 4 years old. Arnolphe supports Agnès living in a nunnery until the age of 17, when he moves her to one of his abodes, which he keeps under the name of Monsieur de la Souche. Arnolphe's intention is to bring up Agnès in such a manner that she will be too ignorant to be unfaithful to him and he becomes obsessed with avoiding this fate. To this end, he forbids the nuns who are instructing her from teaching her anything that might lead her astray. Right from the very first scene, a friend of his, Chrysalde, warns Arnolphe that such a scheme will likely fail, but Arnolphe takes no heed.\nAfter Agnès moves into Arnolphe's house, Arnolphe meets by chance Horace, the young son of Arnolphe's friend Oronte, whom Arnolphe had not seen in years. Not realizing that Arnolphe and Monsieur de la Souche are the same person, Horace unwittingly confides to Arnolphe he had been visiting Agnès for the past week while the master of the house, one Monsieur de la Souche, was away. Arnolphe then schemes to outmaneuver Horace and to ensure that Agnès will marry him.\nArnolphe becomes more and more frustrated as the play goes on. Agnès continues to meet with Horace despite Arnolphe's displeasure until, finally, a misunderstanding leads Arnolphe to believe that Agnès has agreed to marry him and Agnès to believe that Arnolphe has given her permission to marry Horace. When they realize the actual situation, Arnolphe forbids Agnès from seeing Horace. Horace, in his distress, comes to Arnolphe, asking for his help in rescuing Agnès from \"Monsieur de la Souche\".\nIn the final act Oronte and Enrique arrive and announce that Horace is to marry Enrique's daughter. The daughter turns out to be Agnès, rendering all of Arnolphe's scheming useless."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The School for Wives
 
 *Original play · opened 18 March 1951 at the ANTA Washington Square Theatre, New York*
+
+## Summary
+
+The School for Wives (French: L'école des femmes; pronounced [lekɔl de fam]) is a theatrical comedy written by the seventeenth-century French playwright Molière and considered by some critics to be one of his finest achievements. It was first staged at the Palais Royal theatre on 26 December 1662 for the brother of the King. The play depicts a character who is so intimidated by femininity that he resolves to marry his young, naïve ward and proceeds to make clumsy advances to this purpose. It raised some outcry from the public and established Molière as a bold playwright who would not be afraid to write about controversial issues. In June 1663, the playwright cunningly responded to the uproar with another piece entitled La Critique de L'École des femmes, which provided some insight into his unique style of comedy.
 
 ## Run
 
@@ -34,8 +126,14 @@ sources:
 | Previewed from | — |
 | Closed | 1951-04-03 |
 | Performances | 22 |
-| Theatre | ANTA Washington Square Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | ANTA Washington Square Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +141,15 @@ sources:
 | --- | --- |
 | Performer | Louis Jouvet |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -63,24 +169,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Molière |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Arnolphe, the protagonist, is a mature man who has groomed the young Agnès since she was 4 years old. Arnolphe supports Agnès living in a nunnery until the age of 17, when he moves her to one of his abodes, which he keeps under the name of Monsieur de la Souche. Arnolphe's intention is to bring up Agnès in such a manner that she will be too ignorant to be unfaithful to him and he becomes obsessed with avoiding this fate. To this end, he forbids the nuns who are instructing her from teaching her anything that might lead her astray. Right from the very first scene, a friend of his, Chrysalde, warns Arnolphe that such a scheme will likely fail, but Arnolphe takes no heed.
+After Agnès moves into Arnolphe's house, Arnolphe meets by chance Horace, the young son of Arnolphe's friend Oronte, whom Arnolphe had not seen in years. Not realizing that Arnolphe and Monsieur de la Souche are the same person, Horace unwittingly confides to Arnolphe he had been visiting Agnès for the past week while the master of the house, one Monsieur de la Souche, was away. Arnolphe then schemes to outmaneuver Horace and to ensure that Agnès will marry him.
+Arnolphe becomes more and more frustrated as the play goes on. Agnès continues to meet with Horace despite Arnolphe's displeasure until, finally, a misunderstanding leads Arnolphe to believe that Agnès has agreed to marry him and Agnès to believe that Arnolphe has given her permission to marry Horace. When they realize the actual situation, Arnolphe forbids Agnès from seeing Horace. Horace, in his distress, comes to Arnolphe, asking for his help in rescuing Agnès from "Monsieur de la Souche".
+In the final act Oronte and Enrique arrive and announce that Horace is to marry Enrique's daughter. The daughter turns out to be Agnès, rendering all of Arnolphe's scheming useless.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The School for Wives](https://en.wikipedia.org/wiki/The_School_for_Wives) (CC BY-SA).

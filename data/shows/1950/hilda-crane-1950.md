@@ -1,30 +1,198 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322786"
 title: "Hilda Crane"
 slug: "hilda-crane-1950"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1950-11-01"
-closing_date: "1950-12-31"
-preview_date: null
-performances: 70
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Walter Kerr Theatre"
-  city: "New York"
-  id: "5537"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1950-11-01"
+  closing: "1950-12-31"
+counts:
+  previews: null
+  performances: 70
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Walter Kerr Theatre"
+      city: "New York"
+      start: "1950-11-01"
+      end: "1950-12-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Clara"
+      performer: "Ann Sullivan"
+      person_id: "5432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Crane"
+      performer: "Beulah Bondi"
+      person_id: "10890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nell Bromley"
+      performer: "Eileen Heckart"
+      person_id: "28759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ottwell"
+      performer: "Evelyn Varden"
+      person_id: "33020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prof. Charles Jensen"
+      performer: "Frank Sundstrom"
+      person_id: "35995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Keavney"
+      performer: "Frieda Altman"
+      person_id: "37158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hilda Crane"
+      performer: "Jessica Tandy"
+      person_id: "55206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Ottwell"
+      performer: "John Alexander"
+      person_id: "56758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Nordlinger"
+      performer: "Madeleine King"
+      person_id: "71259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dink Bromley"
+      performer: "Richard McMurray"
+      person_id: "92977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Nordlinger"
+      performer: "Watson White"
+      person_id: "109571"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Hume Cronyn"
+      person_id: "47793"
+    - department: "design"
+      role: "production designer"
+      name: "Howard Bay"
+      person_id: "47356"
+  producers:
+    - role: "producer"
+      name: "Arthur Schwartz"
+      person_id: "7290"
+  crew:
+    - role: "assistant stage manager"
+      name: "Marjorie Winfield"
+      person_id: "74522"
+    - role: "production stage manager"
+      name: "Paul A Foley"
+      person_id: "87405"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Hilda Crane"
+  url: "https://en.wikipedia.org/wiki/Hilda_Crane"
+  pageid: 8057560
+  match_score: 4
+  summary: "Hilda Crane (also known as The Many Loves of Hilda Crane) is a 1956 American drama film made by 20th Century Fox. It was directed by Philip Dunne and produced by Herbert B. Swope Jr. from a screenplay adapted by Dunne from the play by Samson Raphaelson. The music score was by David Raksin and the cinematography by Joseph MacDonald. The film was made in Technicolor and Cinemascope.\nThe film stars Jean Simmons, Guy Madison, and Jean-Pierre Aumont, with Evelyn Varden and Peggy Knudsen."
+  plot: "In the five years since she left Winona, her hometown, Hilda Crane has been divorced twice and acquired quite a dubious reputation. She returns from New York to a scolding mother, who hopes Hilda will have the good sense to marry successful builder Russell Burns and finally settle down.\nA former professor and lover, Jacques DeLisle, is still holding a grudge because Hilda left him for an athlete. Although she doesn't love Russell, she resists and resents Jacques' aggressive romantic advances. She accepts a proposal of marriage from Russell, who intends to build her a new house.\nWarned by a friend about Russell's possessive mother, including her way of feigning a heart condition, Hilda declines a $50,000 bribe from Mrs. Burns to leave town. She leaves the elderly woman slumped in a chair and proceeds to the church for the wedding. Mrs. Burns was not pretending this time, however, and has died.\nMonths later, still living in her mother-in-law's house, Hilda has begun to drink while Russell becomes indifferent to her and morose. A day comes when Hilda's mother castigates her again and she can't take any more. Hilda swallows a bottle of sleeping pills, intent on committing suicide. But she survives and is cheered by Russell's promise to restore their love and start building their new house."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Hilda Crane
 
 *Original play · opened 01 November 1950 at the Walter Kerr Theatre, New York*
+
+## Summary
+
+Hilda Crane (also known as The Many Loves of Hilda Crane) is a 1956 American drama film made by 20th Century Fox. It was directed by Philip Dunne and produced by Herbert B. Swope Jr. from a screenplay adapted by Dunne from the play by Samson Raphaelson. The music score was by David Raksin and the cinematography by Joseph MacDonald. The film was made in Technicolor and Cinemascope.
+The film stars Jean Simmons, Guy Madison, and Jean-Pierre Aumont, with Evelyn Varden and Peggy Knudsen.
 
 ## Run
 
@@ -34,8 +202,14 @@ sources:
 | Previewed from | — |
 | Closed | 1950-12-31 |
 | Performances | 70 |
-| Theatre | Walter Kerr Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Walter Kerr Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +227,15 @@ sources:
 | Nell Bromley | Eileen Heckart |
 | Prof. Charles Jensen | Frank Sundstrom |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -82,6 +264,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Marjorie Winfield |
 | production stage manager | Paul A Foley |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -89,17 +275,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Samson Raphaelson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In the five years since she left Winona, her hometown, Hilda Crane has been divorced twice and acquired quite a dubious reputation. She returns from New York to a scolding mother, who hopes Hilda will have the good sense to marry successful builder Russell Burns and finally settle down.
+A former professor and lover, Jacques DeLisle, is still holding a grudge because Hilda left him for an athlete. Although she doesn't love Russell, she resists and resents Jacques' aggressive romantic advances. She accepts a proposal of marriage from Russell, who intends to build her a new house.
+Warned by a friend about Russell's possessive mother, including her way of feigning a heart condition, Hilda declines a $50,000 bribe from Mrs. Burns to leave town. She leaves the elderly woman slumped in a chair and proceeds to the church for the wedding. Mrs. Burns was not pretending this time, however, and has died.
+Months later, still living in her mother-in-law's house, Hilda has begun to drink while Russell becomes indifferent to her and morose. A day comes when Hilda's mother castigates her again and she can't take any more. Hilda swallows a bottle of sleeping pills, intent on committing suicide. But she survives and is cheered by Russell's promise to restore their love and start building their new house.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Hilda Crane](https://en.wikipedia.org/wiki/Hilda_Crane) (CC BY-SA).

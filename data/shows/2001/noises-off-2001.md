@@ -1,30 +1,488 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311847"
 title: "Noises Off"
 slug: "noises-off-2001"
+aliases: []
 show_type: null
 production_type: "revival"
-opening_date: "2001-11-01"
-closing_date: "2002-09-01"
-preview_date: null
-performances: 348
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2001-11-01"
+  closing: "2002-09-01"
+counts:
+  previews: null
+  performances: 348
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "2001-11-01"
+      end: "2002-09-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Belinda Blair"
+      performer: "Barbara Sims"
+      person_id: "8388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederick Fellowes"
+      performer: "Doug Stender"
+      person_id: "25612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederick Fellowes"
+      performer: "Edward Hibbert"
+      person_id: "27970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belinda Blair"
+      performer: "Faith Prince"
+      person_id: "33387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brooke Ashton"
+      performer: "Katie Finneran"
+      person_id: "62755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Garry Lejeune"
+      performer: "Michael Bakkensen"
+      person_id: "78435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dotty Otley"
+      performer: "Patti LuPone"
+      person_id: "87355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lloyd Dallas"
+      performer: "Peter Gallagher"
+      person_id: "89164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Selsdon Mowbray"
+      performer: "Richard Easton"
+      person_id: "92686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Poppy Norton-Taylor"
+      performer: "Robin Weigert"
+      person_id: "95192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Selsdon Mowbray"
+      performer: "Ross Bickell"
+      person_id: "96384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tim Allgood"
+      performer: "T R Knight"
+      person_id: "102826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Garry Lejeune"
+      performer: "Thomas McCarthy"
+      person_id: "104637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brooke Ashton"
+      performer: "Virginia Louise Smith"
+      person_id: "107942"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "associate director"
+      name: "Anna Linstrum"
+      person_id: "5605"
+    - department: "direction"
+      role: "director"
+      name: "Jeremy Sams"
+      person_id: "54751"
+    - department: "direction"
+      role: "fight director"
+      name: "Tom Schall"
+      person_id: "105601"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Alexandra Pontone"
+      person_id: "2762"
+    - department: "design"
+      role: "sound designer"
+      name: "Fergus O'Hare"
+      person_id: "33675"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Rachel Nemec"
+      person_id: "90860"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "costume designer"
+      name: "Robert Jones"
+      person_id: "94315"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tim Mitchell"
+      person_id: "104974"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate producer"
+      name: "ICT Productions"
+      person_id: "47887"
+    - role: "producer"
+      name: "USA OSTAR Theatricals"
+      person_id: "106380"
+  crew:
+    - role: "stage manager"
+      name: "Allison Sommers"
+      person_id: "3884"
+    - role: "production stage manager"
+      name: "David O'Brien"
+      person_id: "22110"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2001-10-21"
+  last_week: "2002-08-25"
+  weeks: 45
+  total_gross: 14425949
+  total_attendance: 291574
+  total_performances: 340
+  average_ticket: 49.48
+  average_capacity_pct: 77.0
+  best_week: "2001-12-30"
+  best_week_gross: 602397
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2001-10-21"
+      gross: 244811
+      attendance: 7342
+      capacity_pct: 87.32
+      performances: 0
+    - week: "2001-10-28"
+      gross: 262472
+      attendance: 7246
+      capacity_pct: 86.18
+      performances: 0
+    - week: "2001-11-04"
+      gross: 290610
+      attendance: 7774
+      capacity_pct: 92.46
+      performances: 4
+    - week: "2001-11-11"
+      gross: 382640
+      attendance: 7755
+      capacity_pct: 92.23
+      performances: 8
+    - week: "2001-11-18"
+      gross: 391636
+      attendance: 7609
+      capacity_pct: 90.5
+      performances: 8
+    - week: "2001-11-25"
+      gross: 486625
+      attendance: 8217
+      capacity_pct: 97.73
+      performances: 8
+    - week: "2001-12-02"
+      gross: 418363
+      attendance: 7769
+      capacity_pct: 92.4
+      performances: 8
+    - week: "2001-12-09"
+      gross: 436449
+      attendance: 7774
+      capacity_pct: 92.46
+      performances: 8
+    - week: "2001-12-16"
+      gross: 426592
+      attendance: 7650
+      capacity_pct: 90.98
+      performances: 8
+    - week: "2001-12-23"
+      gross: 447498
+      attendance: 7905
+      capacity_pct: 94.02
+      performances: 8
+    - week: "2001-12-30"
+      gross: 602397
+      attendance: 9491
+      capacity_pct: 100.34
+      performances: 9
+    - week: "2002-01-06"
+      gross: 400085
+      attendance: 6875
+      capacity_pct: 93.45
+      performances: 7
+    - week: "2002-01-13"
+      gross: 409087
+      attendance: 7653
+      capacity_pct: 91.02
+      performances: 8
+    - week: "2002-01-20"
+      gross: 450206
+      attendance: 7838
+      capacity_pct: 93.22
+      performances: 8
+    - week: "2002-01-27"
+      gross: 411063
+      attendance: 7140
+      capacity_pct: 84.92
+      performances: 8
+    - week: "2002-02-03"
+      gross: 350222
+      attendance: 5262
+      capacity_pct: 62.58
+      performances: 8
+    - week: "2002-02-10"
+      gross: 356714
+      attendance: 6197
+      capacity_pct: 73.7
+      performances: 8
+    - week: "2002-02-17"
+      gross: 419128
+      attendance: 7057
+      capacity_pct: 83.93
+      performances: 8
+    - week: "2002-02-24"
+      gross: 416302
+      attendance: 7481
+      capacity_pct: 88.97
+      performances: 8
+    - week: "2002-03-03"
+      gross: 335786
+      attendance: 6382
+      capacity_pct: 75.9
+      performances: 8
+    - week: "2002-03-10"
+      gross: 346889
+      attendance: 6374
+      capacity_pct: 75.81
+      performances: 8
+    - week: "2002-03-17"
+      gross: 345998
+      attendance: 6634
+      capacity_pct: 78.9
+      performances: 8
+    - week: "2002-03-24"
+      gross: 350294
+      attendance: 6506
+      capacity_pct: 77.38
+      performances: 8
+    - week: "2002-03-31"
+      gross: 381967
+      attendance: 7181
+      capacity_pct: 85.41
+      performances: 8
+    - week: "2002-04-07"
+      gross: 354242
+      attendance: 6836
+      capacity_pct: 81.3
+      performances: 8
+    - week: "2002-04-14"
+      gross: 255141
+      attendance: 5046
+      capacity_pct: 60.01
+      performances: 8
+    - week: "2002-04-21"
+      gross: 285813
+      attendance: 5578
+      capacity_pct: 66.34
+      performances: 8
+    - week: "2002-04-28"
+      gross: 271471
+      attendance: 5472
+      capacity_pct: 65.08
+      performances: 8
+    - week: "2002-05-05"
+      gross: 223584
+      attendance: 4578
+      capacity_pct: 54.45
+      performances: 8
+    - week: "2002-05-12"
+      gross: 231144
+      attendance: 4629
+      capacity_pct: 55.05
+      performances: 8
+    - week: "2002-05-19"
+      gross: 262706
+      attendance: 5526
+      capacity_pct: 65.72
+      performances: 8
+    - week: "2002-05-26"
+      gross: 276517
+      attendance: 5652
+      capacity_pct: 67.22
+      performances: 8
+    - week: "2002-06-02"
+      gross: 211275
+      attendance: 4969
+      capacity_pct: 59.1
+      performances: 8
+    - week: "2002-06-09"
+      gross: 241581
+      attendance: 5435
+      capacity_pct: 64.64
+      performances: 8
+    - week: "2002-06-16"
+      gross: 243402
+      attendance: 5628
+      capacity_pct: 66.94
+      performances: 8
+    - week: "2002-06-23"
+      gross: 267497
+      attendance: 6329
+      capacity_pct: 75.27
+      performances: 8
+    - week: "2002-06-30"
+      gross: 262231
+      attendance: 6309
+      capacity_pct: 75.04
+      performances: 8
+    - week: "2002-07-07"
+      gross: 190940
+      attendance: 4926
+      capacity_pct: 58.59
+      performances: 8
+    - week: "2002-07-14"
+      gross: 256277
+      attendance: 6340
+      capacity_pct: 75.4
+      performances: 8
+    - week: "2002-07-21"
+      gross: 192603
+      attendance: 6239
+      capacity_pct: 74.2
+      performances: 8
+    - week: "2002-07-28"
+      gross: 189777
+      attendance: 5798
+      capacity_pct: 68.96
+      performances: 8
+    - week: "2002-08-04"
+      gross: 193474
+      attendance: 5590
+      capacity_pct: 66.48
+      performances: 8
+    - week: "2002-08-11"
+      gross: 218090
+      attendance: 5506
+      capacity_pct: 65.49
+      performances: 8
+    - week: "2002-08-18"
+      gross: 220475
+      attendance: 4659
+      capacity_pct: 55.41
+      performances: 8
+    - week: "2002-08-25"
+      gross: 213875
+      attendance: 5417
+      capacity_pct: 64.43
+      performances: 8
+wikipedia:
+  title: "Noises Off"
+  url: "https://en.wikipedia.org/wiki/Noises_Off"
+  pageid: 123431
+  match_score: 4
+  summary: "Noises Off is a 1982 farce by the English playwright Michael Frayn.\nFrayn conceived the idea in 1970 while watching from the wings a performance of The Two of Us, a farce that he had written for Lynn Redgrave. He said, \"It was funnier from behind than in front, and I thought that one day I must write a farce from behind.\" The prototype, a short-lived one-act play called Exits, was written and performed in 1977. At the request of his associate, Michael Codron, Frayn expanded this into what would become Noises Off. \nIt takes its title from the theatrical stage direction indicating sounds coming from offstage."
+  plot: "Each of the three acts of Noises Off contains a performance of the first act of a play within a play, a sex farce called Nothing On. The three acts of Noises Off are each named \"Act One\" on the contents page of the script, though they are labelled normally in the body of the script, and the programme for Noises Off will include, provided by the author, a comprehensive programme for the Weston-super-Mare run of Nothing On, including spoof advertisements (for sardines) and acknowledgments to the providers of mysterious props that do not actually appear (e.g. stethoscope, hospital trolley, and straitjacket). Nothing is seen of the rest of Nothing On except for the ending of its Act 2.\nNothing On is the type of farce in which young women run about in their underwear, men drop their trousers, and many doors continually bang open and shut. It is set in \"a delightful 16th-century posset mill\", modernised by the current owners and available to let while they are abroad; the fictional playwright is appropriately named Robin Housemonger.\nAct One is set at the dress rehearsal at the (fictional) Grand Theatre in Weston-super-Mare. It is midnight, the night before the first performance and the cast are hopelessly unready. Baffled by entrances and exits, missed cues, missed lines, and bothersome props, including several plates of sardines, they drive Lloyd, their director, into a seething rage and back several times during the run.\nAct Two shows a Wednesday matinée performance one month later, at the Theatre Royal in Ashton-under-Lyne. (Designed by Frank Matcham in 1891, the Theatre Royal, Ashton-under-Lyne was demolished in 1963.) In this act, the play is seen from backstage, providing a view that emphasises the deteriorating relationships between the cast. Romantic rivalries, lovers' tiffs and personal quarrels lead to offstage shenanigans, onstage bedlam and the occasional attack with a fire axe.\nAct Three depicts a performance near the end of the ten-week run, at the (fictional) Municipal Theatre in Stockton-on-Tees. Relationships between the cast have soured considerably, the set is breaking down and props are winding up in the wrong hands, on the floor, and in the way. The actors remain determined at all costs to cover up the mounting chaos, but it is not long before the plot has to be abandoned entirely and the more coherent characters are obliged to take a lead in ad-libbing towards some sort of end.\nMuch of the comedy emerges from the subtle variations in each version as character flaws play off each other off-stage to undermine on-stage performance, with a great deal of slapstick. The contrast between players' on-stage and off-stage personalities is also a source of comic dissonance."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Noises Off
 
 *Revival production · opened 01 November 2001 at the Brooks Atkinson Theatre, New York*
+
+## Summary
+
+Noises Off is a 1982 farce by the English playwright Michael Frayn.
+Frayn conceived the idea in 1970 while watching from the wings a performance of The Two of Us, a farce that he had written for Lynn Redgrave. He said, "It was funnier from behind than in front, and I thought that one day I must write a farce from behind." The prototype, a short-lived one-act play called Exits, was written and performed in 1977. At the request of his associate, Michael Codron, Frayn expanded this into what would become Noises Off. 
+It takes its title from the theatrical stage direction indicating sounds coming from offstage.
 
 ## Run
 
@@ -34,24 +492,43 @@ sources:
 | Previewed from | — |
 | Closed | 2002-09-01 |
 | Performances | 348 |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Belinda Blair | Barbara Sims, Faith Prince |
-| Brooke Ashton | Katie Finneran, Virginia Louise Smith |
+| Belinda Blair | Faith Prince |
+| Belinda Blair | Barbara Sims |
+| Brooke Ashton | Virginia Louise Smith |
+| Brooke Ashton | Katie Finneran |
 | Dotty Otley | Patti LuPone |
-| Frederick Fellowes | Doug Stender, Edward Hibbert |
-| Garry Lejeune | Michael Bakkensen, Thomas McCarthy |
+| Frederick Fellowes | Doug Stender |
+| Frederick Fellowes | Edward Hibbert |
+| Garry Lejeune | Thomas McCarthy |
+| Garry Lejeune | Michael Bakkensen |
 | Lloyd Dallas | Peter Gallagher |
 | Poppy Norton-Taylor | Robin Weigert |
-| Selsdon Mowbray | Richard Easton, Ross Bickell |
+| Selsdon Mowbray | Richard Easton |
+| Selsdon Mowbray | Ross Bickell |
 | Tim Allgood | T R Knight |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -96,6 +573,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | David O'Brien |
 | stage manager | Allison Sommers |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -107,17 +588,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Unitech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 45 |
+| First report | 2001-10-21 |
+| Last report | 2002-08-25 |
+| Total gross | $14,425,949 |
+| Paid attendance | 291,574 |
+| Reported performances | 340 |
+| Average ticket | $49.48 |
+| Average capacity | 77.0% |
+| Best week | 2001-12-30 · $602,397 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Each of the three acts of Noises Off contains a performance of the first act of a play within a play, a sex farce called Nothing On. The three acts of Noises Off are each named "Act One" on the contents page of the script, though they are labelled normally in the body of the script, and the programme for Noises Off will include, provided by the author, a comprehensive programme for the Weston-super-Mare run of Nothing On, including spoof advertisements (for sardines) and acknowledgments to the providers of mysterious props that do not actually appear (e.g. stethoscope, hospital trolley, and straitjacket). Nothing is seen of the rest of Nothing On except for the ending of its Act 2.
+Nothing On is the type of farce in which young women run about in their underwear, men drop their trousers, and many doors continually bang open and shut. It is set in "a delightful 16th-century posset mill", modernised by the current owners and available to let while they are abroad; the fictional playwright is appropriately named Robin Housemonger.
+Act One is set at the dress rehearsal at the (fictional) Grand Theatre in Weston-super-Mare. It is midnight, the night before the first performance and the cast are hopelessly unready. Baffled by entrances and exits, missed cues, missed lines, and bothersome props, including several plates of sardines, they drive Lloyd, their director, into a seething rage and back several times during the run.
+Act Two shows a Wednesday matinée performance one month later, at the Theatre Royal in Ashton-under-Lyne. (Designed by Frank Matcham in 1891, the Theatre Royal, Ashton-under-Lyne was demolished in 1963.) In this act, the play is seen from backstage, providing a view that emphasises the deteriorating relationships between the cast. Romantic rivalries, lovers' tiffs and personal quarrels lead to offstage shenanigans, onstage bedlam and the occasional attack with a fire axe.
+Act Three depicts a performance near the end of the ten-week run, at the (fictional) Municipal Theatre in Stockton-on-Tees. Relationships between the cast have soured considerably, the set is breaking down and props are winding up in the wrong hands, on the floor, and in the way. The actors remain determined at all costs to cover up the mounting chaos, but it is not long before the plot has to be abandoned entirely and the more coherent characters are obliged to take a lead in ad-libbing towards some sort of end.
+Much of the comedy emerges from the subtle variations in each version as character flaws play off each other off-stage to undermine on-stage performance, with a great deal of slapstick. The contrast between players' on-stage and off-stage personalities is also a source of comic dissonance.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Noises Off](https://en.wikipedia.org/wiki/Noises_Off) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

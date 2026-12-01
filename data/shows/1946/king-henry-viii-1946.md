@@ -1,25 +1,383 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323446"
 title: "King Henry VIII"
 slug: "king-henry-viii-1946"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1946-11-06"
-closing_date: "1947-02-21"
-preview_date: null
-performances: 40
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "International Theatre"
-  city: "New York"
-  id: "7371"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1946-11-06"
+  closing: "1947-02-21"
+counts:
+  previews: null
+  performances: 40
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "International Theatre"
+      city: "New York"
+      start: "1946-11-06"
+      end: "1947-02-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lord Chamberlain"
+      performer: "Angus Cairns"
+      person_id: "5049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Anne Jackson"
+      person_id: "5840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Harry Guildford"
+      performer: "Arthur Keegan"
+      person_id: "7106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bart Henderson"
+      person_id: "8617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cavada Humphrey"
+      person_id: "15536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Don Allen"
+      person_id: "23898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Griffith"
+      performer: "Donald Keyes"
+      person_id: "24292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ed Woodhead"
+      person_id: "26648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Suffolk"
+      performer: "Efrem Zimbalist Jr."
+      person_id: "28702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cromwell"
+      performer: "Eli Wallach"
+      person_id: "29303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Thomas Lovell"
+      performer: "Emery Battis"
+      person_id: "30564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Chronicler"
+      performer: "Eugene Stuckmann"
+      person_id: "32454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine of Aragon"
+      performer: "Eva Le Gallienne"
+      person_id: "32623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frederic Hunter"
+      person_id: "36807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gerald McCormack"
+      person_id: "39909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Rafferty"
+      person_id: "52061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Sands"
+      performer: "John Becher"
+      person_id: "56874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Behney"
+      person_id: "56882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cardinal Campeius"
+      performer: "John Straub"
+      person_id: "58619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Bullen"
+      performer: "June Duprez"
+      person_id: "61415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Old Lady"
+      performer: "Margaret Webster"
+      person_id: "72713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patience"
+      performer: "Marion Evenson"
+      person_id: "74040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Alice Moore"
+      person_id: "75519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michel Corhan"
+      person_id: "79335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Prologue"
+      performer: "Philip Bourneuf"
+      person_id: "89671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Norfolk"
+      performer: "Raymond Greenleaf"
+      person_id: "91711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Buckingham"
+      performer: "Richard Waring"
+      person_id: "93241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Leser"
+      person_id: "94412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Messenger"
+      performer: "Robert Rawlings"
+      person_id: "94707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ruth Neal"
+      person_id: "97337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Theodore Tenley"
+      person_id: "104204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Thomas Grace"
+      person_id: "104490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry VIII"
+      performer: "Victor Jory"
+      person_id: "107185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cardinal Wolsey"
+      performer: "Walter Hampden"
+      person_id: "109095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Walter Neal"
+      person_id: "109225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Will Davis"
+      person_id: "109943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant of the Guard"
+      performer: "William Windom"
+      person_id: "111717"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "conductor"
+      name: "Max Marlin"
+      person_id: "77367"
+    - department: "direction"
+      role: "choreographer"
+      name: "Felicia Sorel"
+      person_id: "33588"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Margaret Webster"
+      person_id: "72713"
+    - department: "direction"
+      role: "technical director"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Ffolkes"
+      person_id: "21728"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "assistant stage manager"
+      name: "Donald Keyes"
+      person_id: "24292"
+    - role: "stage manager"
+      name: "Thelma Chandler"
+      person_id: "104016"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # King Henry VIII
@@ -34,8 +392,14 @@ sources:
 | Previewed from | — |
 | Closed | 1947-02-21 |
 | Performances | 40 |
-| Theatre | International Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | International Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +414,23 @@ sources:
 | Duke of Buckingham | Richard Waring |
 | Duke of Norfolk | Raymond Greenleaf |
 | Duke of Suffolk | Efrem Zimbalist Jr. |
-| Ensemble | Anne Jackson, Bart Henderson, Cavada Humphrey, Don Allen, Ed Woodhead, Frederic Hunter, Gerald McCormack, James Rafferty, John Behney, Mary Alice Moore, Michel Corhan, Robert Leser, Ruth Neal, Theodore Tenley, Thomas Grace, Walter Neal, Will Davis |
+| Ensemble | Theodore Tenley |
+| Ensemble | Thomas Grace |
+| Ensemble | Walter Neal |
+| Ensemble | Will Davis |
+| Ensemble | Cavada Humphrey |
+| Ensemble | Don Allen |
+| Ensemble | Ed Woodhead |
+| Ensemble | Frederic Hunter |
+| Ensemble | Gerald McCormack |
+| Ensemble | James Rafferty |
+| Ensemble | John Behney |
+| Ensemble | Anne Jackson |
+| Ensemble | Mary Alice Moore |
+| Ensemble | Michel Corhan |
+| Ensemble | Bart Henderson |
+| Ensemble | Robert Leser |
+| Ensemble | Ruth Neal |
 | Griffith | Donald Keyes |
 | Henry VIII | Victor Jory |
 | Katherine of Aragon | Eva Le Gallienne |
@@ -63,7 +443,11 @@ sources:
 | Sir Thomas Lovell | Emery Battis |
 | The Prologue | Philip Bourneuf |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -101,6 +485,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Donald Keyes |
 | stage manager | Thelma Chandler |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -108,17 +496,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | orchestra manager | Sol Gusikoff |
 | playwright | William Shakespeare |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

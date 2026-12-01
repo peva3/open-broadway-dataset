@@ -1,30 +1,195 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317426"
 title: "Before Morning"
 slug: "before-morning-1933"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1933-02-09"
-closing_date: null
-preview_date: null
-performances: 28
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ritz Theatre"
-  city: "New York"
-  id: "7057"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1933-02-09"
+  closing: null
+counts:
+  previews: null
+  performances: 28
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ritz Theatre"
+      city: "New York"
+      start: "1933-02-09"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Doris"
+      performer: "Alice Burrage"
+      person_id: "3180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leo Bergman"
+      performer: "Clyde Fillmore"
+      person_id: "19205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James E. Nichols"
+      performer: "Hugh Buckler"
+      person_id: "47641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsie Manning"
+      performer: "Jessie Royce Landis"
+      person_id: "55297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horace Barker"
+      performer: "John Litel"
+      person_id: "57988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Ayoub"
+      performer: "Jules Epailly"
+      person_id: "60852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neil Kennedy"
+      performer: "Louis Jean Heydt"
+      person_id: "69137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Nichols"
+      performer: "Louise Prussing"
+      person_id: "69584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenny"
+      performer: "Maud Turner"
+      person_id: "76922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Gruelle"
+      performer: "McKay Morris"
+      person_id: "77917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joyce"
+      performer: "Norvell Barry"
+      person_id: "85553"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "William B Friedlander"
+      person_id: "110202"
+    - department: "design"
+      role: "scenic designer"
+      name: "Karl Amend"
+      person_id: "61876"
+  producers:
+    - role: "producer"
+      name: "John G Norman"
+      person_id: "57506"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Before Morning"
+  url: "https://en.wikipedia.org/wiki/Before_Morning"
+  pageid: 47301108
+  match_score: 9
+  summary: "Before Morning is a 1933 American pre-Code crime drama directed by Arthur Hoerl, and starring Leo Carrillo, Lora Baxter, and Taylor Holmes. The film was\nadapted for the screen by \nArthur Hoerl, from the 1933 Broadway play of the same name by Edward and Edna Riley."
+  plot: "Actress Elsie Manning is engaged to Horace Baker, but has also been in a romantic relationship with James Nichols who has named her as the beneficiary in his will. Not knowing about her engagement, Nichols asks his wife for a divorce and is refused. Nichols dies in Manning's apartment after she tells him she's engaged to Baker. When Baker arrives on the scene, he agrees to help her dispose of the body by having Nichols moved to a sanitarium. The owner, Dr. Gruelle, tells them Nichols was murdered by poison and attempts to extort money from Manning for his statement that the death was of natural causes. Gruelle tries the same scam on the widow of Nichols, who eventually agrees when the poison is found in her purse. It is revealed that Gruelle is in reality Police Inspector Maitland, intent on solving the murder."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Before Morning
 
 *Original play · opened 09 February 1933 at the Ritz Theatre, New York*
+
+## Summary
+
+Before Morning is a 1933 American pre-Code crime drama directed by Arthur Hoerl, and starring Leo Carrillo, Lora Baxter, and Taylor Holmes. The film was
+adapted for the screen by 
+Arthur Hoerl, from the 1933 Broadway play of the same name by Edward and Edna Riley.
 
 ## Run
 
@@ -34,8 +199,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 28 |
-| Theatre | Ritz Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ritz Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +224,15 @@ sources:
 | Mrs. Nichols | Louise Prussing |
 | Neil Kennedy | Louis Jean Heydt |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -73,25 +252,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | John G Norman |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Edna G Riley |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Actress Elsie Manning is engaged to Horace Baker, but has also been in a romantic relationship with James Nichols who has named her as the beneficiary in his will. Not knowing about her engagement, Nichols asks his wife for a divorce and is refused. Nichols dies in Manning's apartment after she tells him she's engaged to Baker. When Baker arrives on the scene, he agrees to help her dispose of the body by having Nichols moved to a sanitarium. The owner, Dr. Gruelle, tells them Nichols was murdered by poison and attempts to extort money from Manning for his statement that the death was of natural causes. Gruelle tries the same scam on the widow of Nichols, who eventually agrees when the poison is found in her purse. It is revealed that Gruelle is in reality Police Inspector Maitland, intent on solving the murder.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Before Morning](https://en.wikipedia.org/wiki/Before_Morning) (CC BY-SA).

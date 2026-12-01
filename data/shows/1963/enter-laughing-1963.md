@@ -1,30 +1,239 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323086"
 title: "Enter Laughing"
 slug: "enter-laughing-1963"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1963-03-13"
-closing_date: "1964-03-14"
-preview_date: null
-performances: 419
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Henry Miller's Theatre"
-  city: "New York"
-  id: "5039"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1963-03-13"
+  closing: "1964-03-14"
+counts:
+  previews: null
+  performances: 419
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Henry Miller's Theatre"
+      city: "New York"
+      start: "1963-03-13"
+      end: "1964-03-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "David Kolowitz"
+      performer: "Alan Arkin"
+      person_id: "1751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marlowe"
+      performer: "Alan Mowbray"
+      person_id: "1889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wanda"
+      performer: "Barbara Dana"
+      person_id: "8192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pike"
+      performer: "Charles Randall"
+      person_id: "16876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angela"
+      performer: "Iris O'Connor"
+      person_id: "48629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Foreman"
+      performer: "Irving Jacobson"
+      person_id: "48763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Kolowitz"
+      performer: "Marty Greene"
+      person_id: "75412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss B"
+      performer: "Meg Myles"
+      person_id: "77945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marvin"
+      performer: "Michael J Pollard"
+      person_id: "78798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roger"
+      performer: "Monroe Arnold"
+      person_id: "81687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Baxter"
+      performer: "Pierre Epstein"
+      person_id: "90168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Shimen Ruskin"
+      person_id: "99862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Kolowitz"
+      performer: "Sylvia Sidney"
+      person_id: "102722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lawyer"
+      performer: "Tom Gorman"
+      person_id: "105410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angela"
+      performer: "Vivian Blaine"
+      person_id: "108125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Darwin"
+      performer: "Walt Wanderman"
+      person_id: "108899"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "design"
+      role: "production designer"
+      name: "Ed Wittstein"
+      person_id: "26647"
+  producers:
+    - role: "producer"
+      name: "Morton Gottlieb"
+      person_id: "81933"
+    - role: "assistant to the producer"
+      name: "Ruth Newton"
+      person_id: "97341"
+  crew:
+    - role: "production stage manager"
+      name: "Del Hughes"
+      person_id: "22821"
+    - role: "stage manager"
+      name: "Tom Gorman"
+      person_id: "105410"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Enter Laughing"
+  url: "https://en.wikipedia.org/wiki/Enter_Laughing"
+  pageid: 9147231
+  match_score: 9
+  summary: "Enter Laughing is a 1963 play by Joseph Stein.\n\nA farce in two acts, it is based on the semi-autobiographical novel by Carl Reiner. The action centers on the journey of young aspiring actor David Kolowitz as he tries to extricate himself from overly protective parents (who want him to be a married pharmacist) and two too many girlfriends, while struggling to meet the challenge of his lack of talent in 1930s New York City.\nThe Broadway production opened on March 13, 1963, and ran for over a year. It marked the Broadway directorial debut of Gene Saks. The cast included Alan Arkin, Vivian Blaine, Sylvia Sidney, Michael J. Pollard, and Alan Mowbray. Arkin won a Tony for his performance."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Enter Laughing
 
 *Original play · opened 13 March 1963 at the Henry Miller's Theatre, New York*
+
+## Summary
+
+Enter Laughing is a 1963 play by Joseph Stein.
+
+A farce in two acts, it is based on the semi-autobiographical novel by Carl Reiner. The action centers on the journey of young aspiring actor David Kolowitz as he tries to extricate himself from overly protective parents (who want him to be a married pharmacist) and two too many girlfriends, while struggling to meet the challenge of his lack of talent in 1930s New York City.
+The Broadway production opened on March 13, 1963, and ran for over a year. It marked the Broadway directorial debut of Gene Saks. The cast included Alan Arkin, Vivian Blaine, Sylvia Sidney, Michael J. Pollard, and Alan Mowbray. Arkin won a Tony for his performance.
 
 ## Run
 
@@ -34,14 +243,21 @@ sources:
 | Previewed from | — |
 | Closed | 1964-03-14 |
 | Performances | 419 |
-| Theatre | Henry Miller's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Henry Miller's Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Angela | Iris O'Connor, Vivian Blaine |
+| Angela | Vivian Blaine |
+| Angela | Iris O'Connor |
 | David Kolowitz | Alan Arkin |
 | Don Baxter | Pierre Epstein |
 | Don Darwin | Walt Wanderman |
@@ -57,7 +273,15 @@ sources:
 | Waiter | Shimen Ruskin |
 | Wanda | Barbara Dana |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -91,6 +315,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Del Hughes |
 | stage manager | Tom Gorman |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,17 +326,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Joseph Stein |
 | theatre owner / operator | Gilbert Miller |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Enter Laughing](https://en.wikipedia.org/wiki/Enter_Laughing) (CC BY-SA).

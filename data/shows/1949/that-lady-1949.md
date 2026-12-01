@@ -1,25 +1,224 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322764"
 title: "That Lady"
 slug: "that-lady-1949"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1949-11-22"
-closing_date: "1950-01-28"
-preview_date: null
-performances: 79
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1949-11-22"
+  closing: "1950-01-28"
+counts:
+  previews: null
+  performances: 79
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1949-11-22"
+      end: "1950-01-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jorge"
+      performer: "Anthony Radecki"
+      person_id: "6246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manuel Ortega"
+      performer: "David J Stewart"
+      person_id: "21880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rodrigo"
+      performer: "Douglas Watson"
+      person_id: "25763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernardina Cavero"
+      performer: "Esther Minciotti"
+      person_id: "31868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philip II"
+      performer: "Henry Daniell"
+      person_id: "46073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cardinal Gaspar de Quiroga"
+      performer: "Henry Stephenson"
+      person_id: "46396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anichu"
+      performer: "Jada Rowland"
+      person_id: "51056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juan De Escovedo"
+      performer: "Joseph Wiseman"
+      person_id: "60114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ana de Mendoza y de Gomez"
+      performer: "Katharine Cornell"
+      person_id: "62156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paca"
+      performer: "Lita Dal Porto"
+      person_id: "68090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anichu at 18"
+      performer: "Marian Seldes"
+      person_id: "73238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Doctor"
+      performer: "Oliver Cliff"
+      person_id: "85954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pablo"
+      performer: "Peter Barno"
+      person_id: "89012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esteban"
+      performer: "Richard Sterling"
+      person_id: "93168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antonio Perez"
+      performer: "Torin Thatcher"
+      person_id: "106014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kings' Footman"
+      performer: "Wallace Chadwell"
+      person_id: "108814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Mateo Vasquez"
+      performer: "Will Kuluva"
+      person_id: "109994"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - department: "design"
+      role: "scenic designer"
+      name: "Rolf Gerard"
+      person_id: "95537"
+  producers:
+    - role: "producer"
+      name: "Katharine Cornell"
+      person_id: "62156"
+  crew:
+    - role: "assistant stage manager"
+      name: "Patricia Cheyney"
+      person_id: "86946"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # That Lady
@@ -34,8 +233,14 @@ sources:
 | Previewed from | — |
 | Closed | 1950-01-28 |
 | Performances | 79 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,7 +264,15 @@ sources:
 | Philip II | Henry Daniell |
 | Rodrigo | Douglas Watson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -90,6 +303,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | assistant stage manager | Patricia Cheyney |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +314,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Kate O'Brien |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

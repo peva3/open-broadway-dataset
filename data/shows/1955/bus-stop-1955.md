@@ -1,30 +1,181 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322901"
 title: "Bus Stop"
 slug: "bus-stop-1955"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1955-03-02"
-closing_date: "1956-04-21"
-preview_date: null
-performances: 478
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1955-03-02"
+  closing: "1956-04-21"
+counts:
+  previews: null
+  performances: 478
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1955-03-02"
+      end: "1956-04-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Bo Decker"
+      performer: "Albert Salmi"
+      person_id: "2231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Gerald Lyman"
+      performer: "Anthony Ross"
+      person_id: "6256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virgil Blessing"
+      performer: "Crahan Denton"
+      person_id: "19947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace Hoylard"
+      performer: "Elaine Stritch"
+      person_id: "28929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cherie"
+      performer: "Kim Stanley"
+      person_id: "63824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Will Masters"
+      performer: "Lou Polan"
+      person_id: "68924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl"
+      performer: "Patrick McVey"
+      person_id: "87231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elma Duckworth"
+      performer: "Phyllis Love"
+      person_id: "90074"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "design"
+      role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "costume designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+  producers:
+    - role: "producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+  crew:
+    - role: "production stage manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "assistant stage manager"
+      name: "Howard Fischer"
+      person_id: "47406"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Bus Stop (play)"
+  url: "https://en.wikipedia.org/wiki/Bus_Stop_%28play%29"
+  pageid: 5785921
+  match_score: 13
+  summary: "Bus Stop  is a 1955 play by American playwright William Inge. Produced on Broadway, it was nominated for four Tony Awards in 1956. It received major revivals in the United States and United Kingdom in 2010 and 2011.\nBus Stop was adapted as a 1956 film of the same name, directed by Joshua Logan and starring Marilyn Monroe and Don Murray; none of the original Broadway cast repeated their roles for the film. The play was also adapted as a 26-episode TV series which aired on ABC from 1961–1962. A special theater production broadcast from the Claremont Theater in California was aired in 1982 on HBO."
+  plot: "The play is set in a diner about 25 miles west of Kansas City in early March 1955. A freak snowstorm has halted the bus, and the eight characters (five on the bus) have a weather-enforced layover in the diner from approximately 1 am to 5 am. Romantic or quasi-romantic relationships include Grace and Carl, Professor Lyman and Elma, and Cherie and Bo. Virgil and Will are the older authority figures outside the relationships."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Bus Stop
 
 *Original play · opened 02 March 1955 at the Music Box Theatre, New York*
+
+## Summary
+
+Bus Stop  is a 1955 play by American playwright William Inge. Produced on Broadway, it was nominated for four Tony Awards in 1956. It received major revivals in the United States and United Kingdom in 2010 and 2011.
+Bus Stop was adapted as a 1956 film of the same name, directed by Joshua Logan and starring Marilyn Monroe and Don Murray; none of the original Broadway cast repeated their roles for the film. The play was also adapted as a 26-episode TV series which aired on ABC from 1961–1962. A special theater production broadcast from the Claremont Theater in California was aired in 1982 on HBO.
 
 ## Run
 
@@ -34,8 +185,14 @@ sources:
 | Previewed from | — |
 | Closed | 1956-04-21 |
 | Performances | 478 |
-| Theatre | Music Box Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +207,15 @@ sources:
 | Virgil Blessing | Crahan Denton |
 | Will Masters | Lou Polan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,6 +248,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Howard Fischer |
 | production stage manager | Frederic de Wilde |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -91,17 +260,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | William Inge |
 | theatre owner / operator | J J Shubert |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is set in a diner about 25 miles west of Kansas City in early March 1955. A freak snowstorm has halted the bus, and the eight characters (five on the bus) have a weather-enforced layover in the diner from approximately 1 am to 5 am. Romantic or quasi-romantic relationships include Grace and Carl, Professor Lyman and Elma, and Cherie and Bo. Virgil and Will are the older authority figures outside the relationships.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Bus Stop (play)](https://en.wikipedia.org/wiki/Bus_Stop_%28play%29) (CC BY-SA).

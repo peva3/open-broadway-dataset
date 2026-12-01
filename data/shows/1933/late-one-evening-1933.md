@@ -1,25 +1,314 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318338"
 title: "Late One Evening"
 slug: "late-one-evening-1933"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1933-01-09"
-closing_date: null
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1933-01-09"
+  closing: null
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1933-01-09"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Coulsden"
+      performer: "Alice May Tuck"
+      person_id: "3386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wardress"
+      performer: "Antoinette Rochte"
+      person_id: "6308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura"
+      performer: "Audrey Ridgwell"
+      person_id: "7643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Green"
+      performer: "Daisy Belmore"
+      person_id: "20437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phillip"
+      performer: "Dennis Gurney"
+      person_id: "23038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geoffrey Dennis"
+      performer: "Donn Bonhoff"
+      person_id: "24420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Coulsden"
+      performer: "Edward Emery"
+      person_id: "27848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael"
+      performer: "Edward Ryan"
+      person_id: "28262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess Voronzoff"
+      performer: "Enid Romany"
+      person_id: "31041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender"
+      performer: "Ernest Roberts"
+      person_id: "31570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Ernestine De Becker"
+      person_id: "31612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Nurse"
+      performer: "Estelle Scheer"
+      person_id: "31810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Eva Leonard Boyne"
+      person_id: "32626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter"
+      performer: "Gilbert Squarey"
+      person_id: "40507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hospital Attendant"
+      performer: "H Craig Neslo"
+      person_id: "42557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "H Langdon Bruce"
+      person_id: "42646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fritz"
+      performer: "Hans Hansen"
+      person_id: "43103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty"
+      performer: "Helen Deddens"
+      person_id: "45120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Dorsett"
+      performer: "Hugh Buckler"
+      person_id: "47641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Isabel Keightley"
+      person_id: "48911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anesthetist"
+      performer: "Isidore Marcil"
+      person_id: "49032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor Franklin"
+      performer: "John Buckler"
+      person_id: "56988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Warder"
+      performer: "Orville Harris"
+      person_id: "86182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Higgins"
+      performer: "Ralph Roberts"
+      person_id: "91164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donald"
+      performer: "Richard Carey"
+      person_id: "92577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Manager"
+      performer: "Richard Warner"
+      person_id: "93242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul"
+      performer: "Roman Arnoldoff"
+      person_id: "95577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pauline Murray"
+      performer: "Ursula Jeans"
+      person_id: "106463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Nurse"
+      performer: "Vera Fuller Mellish"
+      person_id: "106862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Murray"
+      performer: "Winifred Harris"
+      person_id: "111958"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Cecil Humphreys"
+      person_id: "15591"
+    - department: "design"
+      role: "scenic designer"
+      name: "Edward Eddy"
+      person_id: "27838"
+  producers:
+    - role: "producer"
+      name: "Harry C Bannister"
+      person_id: "43812"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Late One Evening
@@ -34,8 +323,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 8 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +352,8 @@ sources:
 | Hotel Manager | Richard Warner |
 | Lady Murray | Winifred Harris |
 | Laura | Audrey Ridgwell |
-| Maid | Ernestine De Becker, Isabel Keightley |
+| Maid | Ernestine De Becker |
+| Maid | Isabel Keightley |
 | Michael | Edward Ryan |
 | Mr. Higgins | Ralph Roberts |
 | Mrs. Coulsden | Alice May Tuck |
@@ -71,7 +367,15 @@ sources:
 | Warder | Orville Harris |
 | Wardress | Antoinette Rochte |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -91,25 +395,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Harry C Bannister |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Audrey Carten |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

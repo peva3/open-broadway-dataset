@@ -1,25 +1,238 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322730"
 title: "The Survivors"
 slug: "the-survivors-1948"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1948-01-19"
-closing_date: "1948-01-24"
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Playhouse Theatre"
-  city: "New York"
-  id: "5301"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1948-01-19"
+  closing: "1948-01-24"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Playhouse Theatre"
+      city: "New York"
+      start: "1948-01-19"
+      end: "1948-01-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Tom Cameron"
+      performer: "Anthony Ross"
+      person_id: "6256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Finlay Decker"
+      performer: "E G Marshall"
+      person_id: "26089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Edgar Small"
+      person_id: "26952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Edith Rand"
+      person_id: "27173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcus Hedge"
+      performer: "Edwin M Bruce"
+      person_id: "28530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Eugene Steiner"
+      person_id: "32451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Hoyt"
+      performer: "Guy Arbury"
+      person_id: "42305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jodine Decker"
+      performer: "Hume Cronyn"
+      person_id: "47793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonard Hawkes"
+      performer: "Kenneth Tobey"
+      person_id: "63461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morgan Decker"
+      performer: "Kevin McCarthy"
+      person_id: "63676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vincent Keyes"
+      performer: "Louis Calhern"
+      person_id: "69013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rutson Hedge"
+      performer: "Marc Lawrence"
+      person_id: "72022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy Dunne"
+      performer: "Marianne Stewart"
+      person_id: "73292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alcott"
+      performer: "Neil Fitzgerald"
+      person_id: "84121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Ray Walston"
+      person_id: "91647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve Decker"
+      performer: "Richard Basehart"
+      person_id: "92506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy Clemens"
+      performer: "Russell Collins"
+      person_id: "96932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff Bagley"
+      performer: "Tom Hoier"
+      person_id: "105444"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Martin Gabel"
+      person_id: "75255"
+    - department: "design"
+      role: "lighting designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "costume designer"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+  producers:
+    - role: "producer"
+      name: "Bernard Hart"
+      person_id: "9612"
+  crew:
+    - role: "assistant stage manager"
+      name: "Edgar Small"
+      person_id: "26952"
+    - role: "stage manager"
+      name: "Robert Payson"
+      person_id: "94650"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Survivors
@@ -34,8 +247,14 @@ sources:
 | Previewed from | — |
 | Closed | 1948-01-24 |
 | Performances | 8 |
-| Theatre | Playhouse Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Playhouse Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -54,10 +273,21 @@ sources:
 | Sheriff Bagley | Tom Hoier |
 | Steve Decker | Richard Basehart |
 | Tom Cameron | Anthony Ross |
-| Townsperson | Edgar Small, Edith Rand, Eugene Steiner, Ray Walston |
+| Townsperson | Edgar Small |
+| Townsperson | Edith Rand |
+| Townsperson | Eugene Steiner |
+| Townsperson | Ray Walston |
 | Vincent Keyes | Louis Calhern |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,6 +319,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Edgar Small |
 | stage manager | Robert Payson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -96,17 +330,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to mr. aronson | Lisa Jalowetz |
 | playwright | Peter Viertel |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,25 +1,310 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318395"
 title: "The Unsophisticates"
 slug: "the-unsophisticates-1929"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1929-12-30"
-closing_date: null
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-12-30"
+  closing: null
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "1929-12-30"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mistress Chilton"
+      performer: "Catherine Hayden"
+      person_id: "15380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mistress Smith"
+      performer: "Enid Gray"
+      person_id: "31030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mistress Jones"
+      performer: "Florence Morse"
+      person_id: "34182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mistress Freeman"
+      performer: "Frances Hess"
+      person_id: "34668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priscilla"
+      performer: "Gene Hynd"
+      person_id: "37965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phyllis"
+      performer: "Gertrude Flynn"
+      person_id: "40230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brasher"
+      performer: "Harry Hammel"
+      person_id: "44031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas"
+      performer: "Hayden Bodycomb"
+      person_id: "44668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara Sewell"
+      performer: "Helen Baxter"
+      person_id: "44998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Magistrate"
+      performer: "JH Brewer"
+      person_id: "49903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clark"
+      performer: "Jerome Kennedy"
+      person_id: "54813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Cooper"
+      performer: "John Baldwin"
+      person_id: "56825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mullens"
+      performer: "John C Hickey"
+      person_id: "57026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Neighbor"
+      performer: "John Martin"
+      person_id: "58071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Bradford, Elder"
+      performer: "John T Doyle"
+      person_id: "58638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rogers"
+      performer: "John Wynne"
+      person_id: "58869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret"
+      performer: "Mabel Marden"
+      person_id: "71044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mistress Winthrop"
+      performer: "Margaret Arrow"
+      person_id: "72278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hope"
+      performer: "Margaret Mitchell"
+      person_id: "72576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Faith"
+      performer: "Marion Morse"
+      person_id: "74155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Fiddler"
+      performer: "Martin Noble"
+      person_id: "75329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mistress Brewster"
+      performer: "Molly Pearson"
+      person_id: "81555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prudence Brewster"
+      performer: "Nydia Westman"
+      person_id: "85584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William"
+      performer: "Patrick Glasgow"
+      person_id: "87181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary"
+      performer: "Peggy Pitou"
+      person_id: "88663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "Philip Roll"
+      person_id: "89830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Lad"
+      performer: "Robert Hess"
+      person_id: "94242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chilton"
+      performer: "Robert Robson"
+      person_id: "94744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Bradford"
+      performer: "Vernon Rich"
+      person_id: "107016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Smith"
+      performer: "William Thompson"
+      person_id: "111596"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Ralph Murphy"
+      person_id: "91136"
+  producers:
+    - role: "producer"
+      name: "Harry Delf"
+      person_id: "43902"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Unsophisticates
@@ -34,8 +319,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 8 |
-| Theatre | Longacre Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -72,7 +363,15 @@ sources:
 | Thomas | Hayden Bodycomb |
 | William | Patrick Glasgow |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,11 +379,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Ralph Murphy |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Harry Delf |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -92,19 +403,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Harry Delf |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

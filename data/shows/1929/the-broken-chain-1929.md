@@ -1,25 +1,282 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317507"
 title: "The Broken Chain"
 slug: "the-broken-chain-1929"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1929-02-19"
-closing_date: null
-preview_date: null
-performances: 29
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Maxine Elliott's Theatre"
-  city: "New York"
-  id: "5622"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-02-19"
+  closing: null
+counts:
+  previews: null
+  performances: 29
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Maxine Elliott's Theatre"
+      city: "New York"
+      start: "1929-02-19"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Benjamin"
+      performer: "Alan Lowe"
+      person_id: "1868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shifra"
+      performer: "Angela Jacobs"
+      person_id: "4959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Woman"
+      performer: "Dorothy Raymond"
+      person_id: "25349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Batlon"
+      performer: "Douglas Krantzor"
+      person_id: "25701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabriel"
+      performer: "Edgar Barrier"
+      person_id: "26877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mordecai"
+      performer: "Eduard Franz"
+      person_id: "27613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Woman"
+      performer: "Elaine Faye"
+      person_id: "28866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isaac"
+      performer: "Eugene Ordway"
+      person_id: "32408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reb Velvele Slomner"
+      performer: "Frank Mcglynn"
+      person_id: "35767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emanuel Sutro"
+      performer: "Geoffrey Wardwell"
+      person_id: "38229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fourth Batlon"
+      performer: "George Bratt"
+      person_id: "38417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph"
+      performer: "Harry Moss"
+      person_id: "44259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daniel"
+      performer: "J Carrol Nash"
+      person_id: "49322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samuel"
+      performer: "Jess Sidney"
+      person_id: "55088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Hassid"
+      performer: "John Pote"
+      person_id: "58357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Mother"
+      performer: "Joy Douglas"
+      person_id: "60440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Stranger"
+      performer: "Martin Noble"
+      person_id: "75329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esther"
+      performer: "Mary Fowler"
+      person_id: "75776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noah"
+      performer: "Maurice Cass"
+      person_id: "77115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Batlon"
+      performer: "Max Von Mitzel"
+      person_id: "77427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Batlon"
+      performer: "Ralph Adams"
+      person_id: "90992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Wife"
+      performer: "Sara Floyd"
+      person_id: "98625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Razele"
+      performer: "Sarah Biala"
+      person_id: "98689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beryl"
+      performer: "Seldon Bennett"
+      person_id: "99219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Old Woman"
+      performer: "Virginia Gregori"
+      person_id: "107885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Husband"
+      performer: "Walter Geer"
+      person_id: "109072"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Mark Schweid"
+      person_id: "74796"
+  producers:
+    - role: "producer"
+      name: "Jacob A Weiser"
+      person_id: "50862"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Broken Chain
@@ -34,8 +291,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 29 |
-| Theatre | Maxine Elliott's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Maxine Elliott's Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -68,7 +331,15 @@ sources:
 | Shifra | Angela Jacobs |
 | Third Batlon | Douglas Krantzor |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,11 +347,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Mark Schweid |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Jacob A Weiser |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -88,19 +371,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | William J Perlman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

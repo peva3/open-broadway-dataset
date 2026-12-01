@@ -1,25 +1,328 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316932"
 title: "A Journey By Night"
 slug: "a-journey-by-night-1935"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1935-04-16"
-closing_date: null
-preview_date: null
-performances: 7
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1935-04-16"
+  closing: null
+counts:
+  previews: null
+  performances: 7
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1935-04-16"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Franz Urban"
+      performer: "Albert Van Dekker"
+      person_id: "2267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at the Night Bar"
+      performer: "Ann Dere"
+      person_id: "5245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vilma"
+      performer: "Annette Downes"
+      person_id: "5969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julie"
+      performer: "Beatrice Swanson"
+      person_id: "8898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max"
+      performer: "Eduardo Ciannelli"
+      person_id: "27619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna"
+      performer: "Elizabeth Kendall"
+      person_id: "29639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adolph"
+      performer: "Francis Pierlot"
+      person_id: "35063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Warren Fleming"
+      performer: "Frank Wilcox"
+      person_id: "36090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fritz"
+      performer: "Fuller Mellish"
+      person_id: "37236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "George Barr"
+      person_id: "38344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claire"
+      performer: "Greta Maren"
+      person_id: "42045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at the Night Bar"
+      performer: "Harold Eidelseim"
+      person_id: "43262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guardsman"
+      performer: "Hobart Amory"
+      person_id: "47098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trudie"
+      performer: "Isabel Delehanty"
+      person_id: "48888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schimke"
+      performer: "Jack Hartley"
+      person_id: "50312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl"
+      performer: "James Stewart"
+      person_id: "52180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janet Fleming"
+      performer: "Jane Buchanan"
+      person_id: "52494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at the Night Bar"
+      performer: "Jerome Leng"
+      person_id: "54820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at the Night Bar"
+      performer: "John Meehan"
+      person_id: "58140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at the Night Bar"
+      performer: "John Ray"
+      person_id: "58410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Officer"
+      performer: "Joseph McInerney"
+      person_id: "59839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Weinigl"
+      performer: "Kate Mayhew"
+      person_id: "62081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at the Night Bar"
+      performer: "Martin Corne"
+      person_id: "75236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hilda"
+      performer: "Mary Murray"
+      person_id: "76137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hedwig"
+      performer: "Mimi Bontemps"
+      person_id: "80169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Director General Manager"
+      performer: "Nicholas Joy"
+      person_id: "84581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lisa"
+      performer: "Otis Schaeffer"
+      person_id: "86322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at the Night Bar"
+      performer: "P Phillips"
+      person_id: "86486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ferdie"
+      performer: "Richard Taber"
+      person_id: "93187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at the Night Bar"
+      performer: "Sarah Allen"
+      person_id: "98678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at the Night Bar"
+      performer: "Tom Coyle"
+      person_id: "105339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Otto"
+      performer: "Waldemar Klavun"
+      person_id: "108773"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Robert B Sinclair"
+      person_id: "93721"
+    - department: "design"
+      role: "scenic designer"
+      name: "Rollo Wayne"
+      person_id: "95554"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # A Journey By Night
@@ -34,8 +337,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 7 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +359,15 @@ sources:
 | Franz Urban | Albert Van Dekker |
 | Fritz | Fuller Mellish |
 | Guardsman | Hobart Amory |
-| Guest at the Night Bar | Ann Dere, Harold Eidelseim, Jerome Leng, John Meehan, John Ray, Martin Corne, P Phillips, Sarah Allen, Tom Coyle |
+| Guest at the Night Bar | Tom Coyle |
+| Guest at the Night Bar | Harold Eidelseim |
+| Guest at the Night Bar | Ann Dere |
+| Guest at the Night Bar | Jerome Leng |
+| Guest at the Night Bar | John Meehan |
+| Guest at the Night Bar | John Ray |
+| Guest at the Night Bar | Martin Corne |
+| Guest at the Night Bar | P Phillips |
+| Guest at the Night Bar | Sarah Allen |
 | Hedwig | Mimi Bontemps |
 | Hilda | Mary Murray |
 | Janet Fleming | Jane Buchanan |
@@ -66,7 +383,15 @@ sources:
 | Warren Fleming | Frank Wilcox |
 | Weinigl | Kate Mayhew |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,25 +411,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Arthur Goodrich |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

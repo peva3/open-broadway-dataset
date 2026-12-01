@@ -1,25 +1,626 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320672"
 title: "It Happens on Ice"
 slug: "it-happens-on-ice-1941"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1941-07-15"
-closing_date: "1942-04-26"
-preview_date: null
-performances: 386
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Center Theatre"
-  city: "New York"
-  id: "5024"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1941-07-15"
+  closing: "1942-04-26"
+counts:
+  previews: null
+  performances: 386
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Center Theatre"
+      city: "New York"
+      start: "1941-07-15"
+      end: "1942-04-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Alex Hurd"
+      person_id: "2499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Arthur Erickson"
+      person_id: "6982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Audrey Butler"
+      person_id: "7600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bernice Loughborough"
+      person_id: "9753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Betty Atkinson"
+      person_id: "10465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Charles Cavanaugh"
+      person_id: "16066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Charles Hain"
+      person_id: "16428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Charlie Slagle"
+      person_id: "17238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Charlotte Weitzel"
+      person_id: "17397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Cliff Thael"
+      person_id: "19048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Corrynne Church"
+      person_id: "19848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Daphne Poole"
+      person_id: "21242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Donald Arthur"
+      person_id: "24166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy Allan"
+      person_id: "24833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy Caley"
+      person_id: "24918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy Chandler"
+      person_id: "24933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Edmund Rudink"
+      person_id: "27345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Edwina Blades"
+      person_id: "28611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ethel Stout"
+      person_id: "32200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Florence Rohr"
+      person_id: "34236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Freddie Trenkler"
+      person_id: "36765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Fritz Dietl"
+      person_id: "37191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Georg Von Birgelen"
+      person_id: "38244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Hedi Stenuf"
+      person_id: "44915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Helen Thompson"
+      person_id: "45641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Helga Brandt"
+      person_id: "45851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Herta Grossman"
+      person_id: "46902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Inge Brandt"
+      person_id: "48280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Irene Church"
+      person_id: "48414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Iris Gordon"
+      person_id: "48609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jack Kilty"
+      person_id: "50382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "James Wright"
+      person_id: "52312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Janet Hester"
+      person_id: "52876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jeanne Berman"
+      person_id: "53938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jimmy Hawley"
+      person_id: "55664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jimmy Sisk"
+      person_id: "55704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jo Ann Dean"
+      person_id: "55738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Anderson"
+      person_id: "56774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Dunaway"
+      person_id: "57325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Joliffe"
+      person_id: "57845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Van Doren"
+      person_id: "58722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "June Forrest"
+      person_id: "61424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kay Corcoran"
+      person_id: "62822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Le Verne"
+      person_id: "65442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leon Kosofsky"
+      person_id: "66233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lucille O'Day"
+      person_id: "69931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marta Dietl"
+      person_id: "75022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mary Jane Yeo"
+      person_id: "75913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "May Judels"
+      person_id: "77686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Meryl Baxter"
+      person_id: "78325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Muriel Pack"
+      person_id: "82975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nancy Mae Woodbury"
+      person_id: "83535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Neil Rose"
+      person_id: "84164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Noel Coffey"
+      person_id: "85084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Patsy O'Day"
+      person_id: "87312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Paul Castle"
+      person_id: "87504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pearl Joseph"
+      person_id: "88386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Raymond Berg"
+      person_id: "91671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Coffman"
+      person_id: "93891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rona Thael"
+      person_id: "95713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rona Thaell"
+      person_id: "95714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rudy Richards"
+      person_id: "96823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ruth Noland"
+      person_id: "97345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Scott Edwards"
+      person_id: "98958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Skippy Baxter"
+      person_id: "100393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Stanley Skidmore"
+      person_id: "100959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Temme Ellis"
+      person_id: "103386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tex Mangrum"
+      person_id: "103622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Four Bruises"
+      person_id: "103763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Thomas DePauw"
+      person_id: "104423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tommy Lee"
+      person_id: "105744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Trudy Schneider"
+      person_id: "106258"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Albert Stillman"
+      person_id: "2255"
+    - department: "music"
+      role: "conductor"
+      name: "Jack Pfeiffer"
+      person_id: "50558"
+    - department: "music"
+      role: "composer"
+      name: "Peter De Rose"
+      person_id: "89102"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Gene Snyder"
+      person_id: "38039"
+    - department: "design"
+      role: "scenic designer"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+  producers:
+    - role: "producer"
+      name: "Arthur M Wirtz"
+      person_id: "7161"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # It Happens on Ice
@@ -34,16 +635,98 @@ sources:
 | Previewed from | — |
 | Closed | 1942-04-26 |
 | Performances | 386 |
-| Theatre | Center Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Center Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Alex Hurd, Arthur Erickson, Audrey Butler, Bernice Loughborough, Betty Atkinson, Charles Cavanaugh, Charles Hain, Charlie Slagle, Charlotte Weitzel, Cliff Thael, Corrynne Church, Daphne Poole, Donald Arthur, Dorothy Allan, Dorothy Caley, Dorothy Chandler, Edmund Rudink, Edwina Blades, Ethel Stout, Florence Rohr, Freddie Trenkler, Fritz Dietl, Georg Von Birgelen, Hedi Stenuf, Helen Thompson, Helga Brandt, Herta Grossman, Inge Brandt, Irene Church, Iris Gordon, Jack Kilty, James Wright, Janet Hester, Jeanne Berman, Jimmy Hawley, Jimmy Sisk, Jo Ann Dean, John Anderson, John Dunaway, John Joliffe, John Van Doren, June Forrest, Kay Corcoran, Le Verne, Leon Kosofsky, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Lucille O'Day, Marta Dietl, Mary Jane Yeo, May Judels, Meryl Baxter, Muriel Pack, Nancy Mae Woodbury, Neil Rose, Noel Coffey, Patsy O'Day, Paul Castle, Pearl Joseph, Raymond Berg, Robert Coffman, Rona Thael, Rona Thaell, Rudy Richards, Ruth Noland, Scott Edwards, Skippy Baxter, Stanley Skidmore, Temme Ellis, Tex Mangrum, The Four Bruises, Thomas DePauw, Tommy Lee, Trudy Schneider |
+| Performer | Skippy Baxter |
+| Performer | Stanley Skidmore |
+| Performer | Temme Ellis |
+| Performer | Tex Mangrum |
+| Performer | The Four Bruises |
+| Performer | Thomas DePauw |
+| Performer | Betty Atkinson |
+| Performer | Tommy Lee |
+| Performer | Trudy Schneider |
+| Performer | Charles Cavanaugh |
+| Performer | Charles Hain |
+| Performer | Charlie Slagle |
+| Performer | Charlotte Weitzel |
+| Performer | Cliff Thael |
+| Performer | Corrynne Church |
+| Performer | Daphne Poole |
+| Performer | Donald Arthur |
+| Performer | Dorothy Allan |
+| Performer | Dorothy Caley |
+| Performer | Dorothy Chandler |
+| Performer | Alex Hurd |
+| Performer | Edmund Rudink |
+| Performer | Edwina Blades |
+| Performer | Ethel Stout |
+| Performer | Florence Rohr |
+| Performer | Freddie Trenkler |
+| Performer | Fritz Dietl |
+| Performer | Georg Von Birgelen |
+| Performer | Hedi Stenuf |
+| Performer | Helen Thompson |
+| Performer | Helga Brandt |
+| Performer | Herta Grossman |
+| Performer | Inge Brandt |
+| Performer | Irene Church |
+| Performer | Iris Gordon |
+| Performer | Jack Kilty |
+| Performer | James Wright |
+| Performer | Janet Hester |
+| Performer | Jeanne Berman |
+| Performer | Jimmy Hawley |
+| Performer | Jimmy Sisk |
+| Performer | Jo Ann Dean |
+| Performer | John Anderson |
+| Performer | John Dunaway |
+| Performer | John Joliffe |
+| Performer | John Van Doren |
+| Performer | June Forrest |
+| Performer | Kay Corcoran |
+| Performer | Le Verne |
+| Performer | Leon Kosofsky |
+| Performer | Arthur Erickson |
+| Performer | Lucille O'Day |
+| Performer | Marta Dietl |
+| Performer | Mary Jane Yeo |
+| Performer | Audrey Butler |
+| Performer | May Judels |
+| Performer | Meryl Baxter |
+| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | Muriel Pack |
+| Performer | Nancy Mae Woodbury |
+| Performer | Neil Rose |
+| Performer | Noel Coffey |
+| Performer | Patsy O'Day |
+| Performer | Paul Castle |
+| Performer | Pearl Joseph |
+| Performer | Raymond Berg |
+| Performer | Robert Coffman |
+| Performer | Rona Thael |
+| Performer | Rona Thaell |
+| Performer | Rudy Richards |
+| Performer | Ruth Noland |
+| Performer | Bernice Loughborough |
+| Performer | Scott Edwards |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -71,18 +754,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Arthur M Wirtz |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

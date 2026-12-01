@@ -1,30 +1,351 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311802"
 title: "45 Seconds From Broadway"
 slug: "45-seconds-from-broadway-2001"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "2001-11-11"
-closing_date: "2002-01-13"
-preview_date: null
-performances: 73
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Richard Rodgers Theatre"
-  city: "New York"
-  id: "6994"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2001-11-11"
+  closing: "2002-01-13"
+counts:
+  previews: null
+  performances: 73
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Richard Rodgers Theatre"
+      city: "New York"
+      start: "2001-11-11"
+      end: "2002-01-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mickey Fox"
+      performer: "Adam Grupper"
+      person_id: "783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arleen"
+      performer: "Alix Korey"
+      person_id: "3629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles W. Browning III"
+      performer: "Bill Moor"
+      person_id: "11217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Fox"
+      performer: "David Margulies"
+      person_id: "22036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew Duncan"
+      performer: "Dennis Creaghan"
+      person_id: "23020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernie"
+      performer: "Herbert Rubens"
+      person_id: "46708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles W. Browning III"
+      performer: "James A Stephens"
+      person_id: "51141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cindy"
+      performer: "Judith Blazer"
+      person_id: "60675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Megan Woods"
+      performer: "Julie Lund"
+      person_id: "61212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solomon Mantutu"
+      performer: "Kevin Carroll"
+      person_id: "63610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mickey Fox"
+      performer: "Lewis J Stadlen"
+      person_id: "67033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernie"
+      performer: "Louis Zorich"
+      person_id: "69312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie James"
+      performer: "Lynda Gravátt"
+      person_id: "70373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zelda"
+      performer: "Maggie Burke"
+      person_id: "71618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rayleen"
+      performer: "Marian Seldes"
+      person_id: "73238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arleen"
+      performer: "Marisa Redanty"
+      person_id: "74264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zelda"
+      performer: "Rebecca Schull"
+      person_id: "91896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Megan Woods"
+      performer: "Rhea Seehorn"
+      person_id: "92361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solomon Mantutu"
+      performer: "Teagle F Bougere"
+      person_id: "103151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie James"
+      performer: "Tonye Patano"
+      person_id: "105999"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "assistant director"
+      name: "Marc Bruni"
+      person_id: "71986"
+    - department: "design"
+      role: "special effects designer"
+      name: "Gregory Meeh"
+      person_id: "41991"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "lighting designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
+    - department: "design"
+      role: "costume designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+  producers:
+    - role: "associate producer"
+      name: "Ginger Montel"
+      person_id: "40619"
+    - role: "producer"
+      name: "Ira Pittelman"
+      person_id: "48369"
+  crew:
+    - role: "stage manager"
+      name: "J Philip Bassett"
+      person_id: "49691"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2001-10-21"
+  last_week: "2002-01-13"
+  weeks: 13
+  total_gross: 3839871
+  total_attendance: 95966
+  total_performances: 73
+  average_ticket: 40.01
+  average_capacity_pct: 66.5
+  best_week: "2001-12-30"
+  best_week_gross: 472590
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2001-10-21"
+      gross: 303942
+      attendance: 8242
+      capacity_pct: 74.66
+      performances: 0
+    - week: "2001-10-28"
+      gross: 328831
+      attendance: 8728
+      capacity_pct: 79.06
+      performances: 0
+    - week: "2001-11-04"
+      gross: 257268
+      attendance: 6650
+      capacity_pct: 60.24
+      performances: 0
+    - week: "2001-11-11"
+      gross: 305232
+      attendance: 9200
+      capacity_pct: 83.33
+      performances: 1
+    - week: "2001-11-18"
+      gross: 325326
+      attendance: 8115
+      capacity_pct: 73.51
+      performances: 8
+    - week: "2001-11-25"
+      gross: 310060
+      attendance: 6380
+      capacity_pct: 57.79
+      performances: 8
+    - week: "2001-12-02"
+      gross: 343308
+      attendance: 7952
+      capacity_pct: 72.03
+      performances: 8
+    - week: "2001-12-09"
+      gross: 315915
+      attendance: 7321
+      capacity_pct: 66.31
+      performances: 8
+    - week: "2001-12-16"
+      gross: 249205
+      attendance: 5841
+      capacity_pct: 52.91
+      performances: 8
+    - week: "2001-12-23"
+      gross: 165450
+      attendance: 3928
+      capacity_pct: 35.58
+      performances: 8
+    - week: "2001-12-30"
+      gross: 472590
+      attendance: 10745
+      capacity_pct: 86.51
+      performances: 9
+    - week: "2002-01-06"
+      gross: 189476
+      attendance: 4924
+      capacity_pct: 50.97
+      performances: 7
+    - week: "2002-01-13"
+      gross: 273268
+      attendance: 7940
+      capacity_pct: 71.92
+      performances: 8
+wikipedia:
+  title: "45 Seconds from Broadway"
+  url: "https://en.wikipedia.org/wiki/45_Seconds_from_Broadway"
+  pageid: 8116101
+  match_score: 9
+  summary: "45 Seconds from Broadway is a comedy play by Neil Simon, his thirty-third. The play premiered on Broadway in 2001."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # 45 Seconds From Broadway
 
 *Original production · opened 11 November 2001 at the Richard Rodgers Theatre, New York*
+
+## Summary
+
+45 Seconds from Broadway is a comedy play by Neil Simon, his thirty-third. The play premiered on Broadway in 2001.
 
 ## Run
 
@@ -34,27 +355,49 @@ sources:
 | Previewed from | — |
 | Closed | 2002-01-13 |
 | Performances | 73 |
-| Theatre | Richard Rodgers Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Richard Rodgers Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Andrew Duncan | Dennis Creaghan |
-| Arleen | Alix Korey, Marisa Redanty |
-| Bernie | Herbert Rubens, Louis Zorich |
-| Bessie James | Lynda Gravátt, Tonye Patano |
-| Charles W. Browning III | Bill Moor, James A Stephens |
+| Arleen | Alix Korey |
+| Arleen | Marisa Redanty |
+| Bernie | Herbert Rubens |
+| Bernie | Louis Zorich |
+| Bessie James | Tonye Patano |
+| Bessie James | Lynda Gravátt |
+| Charles W. Browning III | Bill Moor |
+| Charles W. Browning III | James A Stephens |
 | Cindy | Judith Blazer |
 | Harry Fox | David Margulies |
-| Megan Woods | Julie Lund, Rhea Seehorn |
-| Mickey Fox | Adam Grupper, Lewis J Stadlen |
+| Megan Woods | Julie Lund |
+| Megan Woods | Rhea Seehorn |
+| Mickey Fox | Lewis J Stadlen |
+| Mickey Fox | Adam Grupper |
 | Rayleen | Marian Seldes |
-| Solomon Mantutu | Kevin Carroll, Teagle F Bougere |
-| Zelda | Maggie Burke, Rebecca Schull |
+| Solomon Mantutu | Teagle F Bougere |
+| Solomon Mantutu | Kevin Carroll |
+| Zelda | Maggie Burke |
+| Zelda | Rebecca Schull |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -92,6 +435,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | J Philip Bassett |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -102,17 +449,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 13 |
+| First report | 2001-10-21 |
+| Last report | 2002-01-13 |
+| Total gross | $3,839,871 |
+| Paid attendance | 95,966 |
+| Reported performances | 73 |
+| Average ticket | $40.01 |
+| Average capacity | 66.5% |
+| Best week | 2001-12-30 · $472,590 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [45 Seconds from Broadway](https://en.wikipedia.org/wiki/45_Seconds_from_Broadway) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

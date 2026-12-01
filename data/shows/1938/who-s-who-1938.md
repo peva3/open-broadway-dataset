@@ -1,25 +1,395 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317379"
 title: "Who's Who"
 slug: "who-s-who-1938"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1938-03-01"
-closing_date: null
-preview_date: null
-performances: 23
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hudson Theatre"
-  city: "New York"
-  id: "6076"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1938-03-01"
+  closing: null
+counts:
+  previews: null
+  performances: 23
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hudson Theatre (Broadway)"
+      city: "New York"
+      start: "1938-03-01"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Beatrice Graham"
+      person_id: "8791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Betty Lind"
+      person_id: "10698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bobby Johnson"
+      person_id: "12297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bowen Charleton"
+      person_id: "12525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Chet O'Brien"
+      person_id: "17575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Chick Gagnon"
+      person_id: "17599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Claire Winston"
+      person_id: "18434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Doris Ostroff"
+      person_id: "24732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Edna Russell"
+      person_id: "27541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Elizabeth Wilde"
+      person_id: "29806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ethel Selwyn"
+      person_id: "32188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Henrietta Boyd"
+      person_id: "45925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ida Bildner"
+      person_id: "47989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Imogene Coca"
+      person_id: "48186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jack Blair"
+      person_id: "50089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "James Shelton"
+      person_id: "52147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jane Luther"
+      person_id: "52665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jean Luther"
+      person_id: "53637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jeanne Bergersen"
+      person_id: "53936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jimmy Banner"
+      person_id: "55640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jody Gilbert"
+      person_id: "56204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Johnnie Tunsil"
+      person_id: "58899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Johnnie Tunsill"
+      person_id: "58900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joseph Beale"
+      person_id: "59414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "June Blair"
+      person_id: "61381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "June Sillman"
+      person_id: "61504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kirk Alyn"
+      person_id: "63919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leone Sousa"
+      person_id: "66489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lotte Goslar"
+      person_id: "68806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mara Alexander"
+      person_id: "71946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael Loring"
+      person_id: "78914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mildred Todd"
+      person_id: "79908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mortimer O'Brien"
+      person_id: "81918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Peter Renwick"
+      person_id: "89397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Prudence Hayes"
+      person_id: "90463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rags Ragland"
+      person_id: "90965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ray Clarke"
+      person_id: "91483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Remi Martel"
+      person_id: "92102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ruth Gruette"
+      person_id: "97193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ruth Ross"
+      person_id: "97388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Vincent Gardiner"
+      person_id: "107425"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "James Shelton"
+      person_id: "52147"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "costume designer"
+      name: "Billy Livingston"
+      person_id: "11564"
+  producers:
+    - role: "producer"
+      name: "Elsa Maxwell"
+      person_id: "30254"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Who's Who
@@ -34,22 +404,76 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 23 |
-| Theatre | Hudson Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hudson Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Beatrice Graham, Betty Lind, Bobby Johnson, Bowen Charleton, Chet O'Brien, Chick Gagnon, Claire Winston, Doris Ostroff, Edna Russell, Elizabeth Wilde, Ethel Selwyn, Henrietta Boyd, Ida Bildner, Imogene Coca, Jack Blair, James Shelton, Jane Luther, Jean Luther, Jeanne Bergersen, Jimmy Banner, Jody Gilbert, Johnnie Tunsil, Johnnie Tunsill, Joseph Beale, June Blair, June Sillman, Kirk Alyn, Leone Sousa, Lotte Goslar, Mara Alexander, Michael Loring, Mildred Todd, Mortimer O'Brien, Peter Renwick, Prudence Hayes, Rags Ragland, Ray Clarke, Remi Martel, Ruth Gruette, Ruth Ross, Vincent Gardiner |
+| Performer | Betty Lind |
+| Performer | Vincent Gardiner |
+| Performer | Bobby Johnson |
+| Performer | Bowen Charleton |
+| Performer | Chet O'Brien |
+| Performer | Chick Gagnon |
+| Performer | Claire Winston |
+| Performer | Doris Ostroff |
+| Performer | Edna Russell |
+| Performer | Elizabeth Wilde |
+| Performer | Ethel Selwyn |
+| Performer | Henrietta Boyd |
+| Performer | Ida Bildner |
+| Performer | Imogene Coca |
+| Performer | Jack Blair |
+| Performer | James Shelton |
+| Performer | Jane Luther |
+| Performer | Jean Luther |
+| Performer | Jeanne Bergersen |
+| Performer | Jimmy Banner |
+| Performer | Jody Gilbert |
+| Performer | Johnnie Tunsil |
+| Performer | Johnnie Tunsill |
+| Performer | Joseph Beale |
+| Performer | June Blair |
+| Performer | June Sillman |
+| Performer | Kirk Alyn |
+| Performer | Leone Sousa |
+| Performer | Lotte Goslar |
+| Performer | Mara Alexander |
+| Performer | Michael Loring |
+| Performer | Mildred Todd |
+| Performer | Mortimer O'Brien |
+| Performer | Beatrice Graham |
+| Performer | Peter Renwick |
+| Performer | Prudence Hayes |
+| Performer | Rags Ragland |
+| Performer | Ray Clarke |
+| Performer | Remi Martel |
+| Performer | Ruth Gruette |
+| Performer | Ruth Ross |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
 | lyricist | James Shelton |
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -64,25 +488,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Elsa Maxwell |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Leonard Sillman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

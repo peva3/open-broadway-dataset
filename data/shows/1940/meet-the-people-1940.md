@@ -1,30 +1,329 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5968"
 title: "Meet the People"
 slug: "meet-the-people-1940"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1940-12-25"
-closing_date: "1941-05-10"
-preview_date: null
-performances: 160
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Mansfield Theatre"
-  city: "New York"
-  id: "7037"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1940-12-25"
+  closing: "1941-05-10"
+counts:
+  previews: null
+  performances: 160
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Mansfield Theatre"
+      city: "New York"
+      start: "1940-12-25"
+      end: "1941-05-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Angus Hopkins"
+      person_id: "5053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Barney Phillips"
+      person_id: "8472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Beryl Carew"
+      person_id: "10109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Beverly Weaver"
+      person_id: "10972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Doodles Weaver"
+      person_id: "24512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy Roberts"
+      person_id: "25360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eddie Johnson"
+      person_id: "26760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Elizabeth Talbot Martin"
+      person_id: "29772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Fay McKenzie"
+      person_id: "33523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jack Albertson"
+      person_id: "50041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jack Boyle"
+      person_id: "50098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jack Gilford"
+      person_id: "50271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jack Williams"
+      person_id: "50756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Josephine Del Mar"
+      person_id: "60171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kenneth Patterson"
+      person_id: "63416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lois Paul"
+      person_id: "68370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Louis Paul"
+      person_id: "69220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marie DeForest"
+      person_id: "73416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marion Colby"
+      person_id: "74001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael Doyle"
+      person_id: "78608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nanette Fabares"
+      person_id: "83634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nanette Farbares"
+      person_id: "83636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Norman Lawrence"
+      person_id: "85433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Patricia Brilhante"
+      person_id: "86934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Peggy Ryan"
+      person_id: "88678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rafe Eisenberg"
+      person_id: "90951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Davis"
+      person_id: "93964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Nash"
+      person_id: "94584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sue Robin"
+      person_id: "101945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ted Arkin"
+      person_id: "103168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Virginia Bryan"
+      person_id: "107811"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "David Raksin"
+      person_id: "22177"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Danny Dare"
+      person_id: "21156"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Meet the People"
+  url: "https://en.wikipedia.org/wiki/Meet_the_People"
+  pageid: 18667684
+  match_score: 9
+  summary: "Meet the People (1944) is a Metro-Goldwyn-Mayer musical comedy film made, and set, during World War II, and starring Lucille Ball and Dick Powell and featuring Virginia O'Brien, Bert Lahr, Rags Ragland and June Allyson. The film takes its title from a successful Los Angeles musical revue, which ran on Broadway from December 25, 1940, to May 10, 1941. Vaughn Monroe and his orchestra, Spike Jones and his City Slickers, and Virginia O'Brien were also in the original stage cast. O'Brien sings the hit song \"Say That We're Sweethearts Again\"."
+  plot: "Welder William \"Swanee\" Swanson works at a shipyard in Morganville, Delaware. One day he sees the brightly shining Broadway star Julie Hampton speak in front of a crowd of workers at the yard, and he instantly falls in love with her.\nLuckily enough, Julie has promised to go on a date with the man who sells the most war bonds within a certain time limit. Swanee lies to Julie and tells her that he has $7,500 in pledges. He also tells the workers that Julie will kiss every worker who makes additional pledges to him. The crowd goes wild with excitement, and Swanee easily wins the prize.\nSwanee drives Julie up to the romantic Inspiration Point in his old car, trying to impress her. He also tells her about the musical he has written together with his cousin John, a U.S.M.C. It is about working men, and he even performs the theme love song for her. He calls the musical \"Meet the People\". She is impressed enough to show the musical screenplay to a Broadway producer, Monte Rowland, and the producer agrees to stage the play on the condition that he can use old costumes from previous shows.\nWhen the show is rehearsed, Swanee discovers that all the roles have glittery showbiz costumes, and the actors don't look the least like working men. He is disappointed, and demands the costumes to be altered. Monte refuses and cancels the show, hoping that Swanee will surrender and give in.\nBut he doesn't. Instead he leaves New York in anger, denounces Julie and the showbiz industry, and goes back to Morganville. Julie follows him there, determined to make him change his mind. She starts working at the shipyard as a welder, and finds out that she enjoys the work very much. She also makes a lot of new friends among her colleagues, who are eager to get to know the beautiful star.\nJulie continues dating Swanee, and she tells him about her motive for coming with him. She wants to change the show, and hire some out-of-work chorus friends of hers to be on stage. Swanee likes the idea, and signs a new deal with Monte. But then he sees Julie posing for promotional photographs in her working outfit, and thinks she makes a mockery of him and his co-workers. He calls her egotistic and refuses to go through with the plans.\nJulie doesn't give up. During a pep talk speech to her co-workers at the shipyard, she leaves the microphone on behind the stage, and gets Swanee to confess his feelings for her. Everyone at the shipyard hears his words, and he is laughed at and ridiculed by his colleagues. Swanee calls Julie a hypocrite and storms away.\nA problem arises when John is on his way home from the service, because Swanee's uncle Felix has told John that the show he helped write is a hit on Broadway. Swanee has to produce the show somehow, and comes up with the idea to make it on the yard's 300th finished ship anniversary. But Julie refuses to take part, since she is determined on doing a show on her own, with the help of her friends from Broadway.\nJohn is disappointed when he arrives and learns the truth about the fate of \"Meet the People\". When Julie sees the disappointment in his eyes, she changes her mind and starts casting for the musical anyway. She and John stage and rehearse the musical while Swanee, unaware of their preparations, is away looking for funds to back up the musical. When he returns to find the musical is opening, he is delighted and impressed with Julie's work. Julie tells Swanee that she loves him, and they become a couple on stage in time for the musical's grand finale."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Meet the People
 
 *Original revue · opened 25 December 1940 at the Mansfield Theatre, New York*
+
+## Summary
+
+Meet the People (1944) is a Metro-Goldwyn-Mayer musical comedy film made, and set, during World War II, and starring Lucille Ball and Dick Powell and featuring Virginia O'Brien, Bert Lahr, Rags Ragland and June Allyson. The film takes its title from a successful Los Angeles musical revue, which ran on Broadway from December 25, 1940, to May 10, 1941. Vaughn Monroe and his orchestra, Spike Jones and his City Slickers, and Virginia O'Brien were also in the original stage cast. O'Brien sings the hit song "Say That We're Sweethearts Again".
 
 ## Run
 
@@ -34,16 +333,56 @@ sources:
 | Previewed from | — |
 | Closed | 1941-05-10 |
 | Performances | 160 |
-| Theatre | Mansfield Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Mansfield Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Angus Hopkins, Barney Phillips, Beryl Carew, Beverly Weaver, Doodles Weaver, Dorothy Roberts, Eddie Johnson, Elizabeth Talbot Martin, Fay McKenzie, Jack Albertson, Jack Boyle, Jack Gilford, Jack Williams, Josephine Del Mar, Kenneth Patterson, Lois Paul, Louis Paul, Marie DeForest, Marion Colby, Michael Doyle, Nanette Fabares, Nanette Farbares, Norman Lawrence, Patricia Brilhante, Peggy Ryan, Rafe Eisenberg, Robert Davis, Robert Nash, Sue Robin, Ted Arkin, Virginia Bryan |
+| Performer | Beryl Carew |
+| Performer | Sue Robin |
+| Performer | Ted Arkin |
+| Performer | Virginia Bryan |
+| Performer | Beverly Weaver |
+| Performer | Doodles Weaver |
+| Performer | Dorothy Roberts |
+| Performer | Eddie Johnson |
+| Performer | Elizabeth Talbot Martin |
+| Performer | Fay McKenzie |
+| Performer | Jack Albertson |
+| Performer | Jack Boyle |
+| Performer | Jack Gilford |
+| Performer | Angus Hopkins |
+| Performer | Jack Williams |
+| Performer | Josephine Del Mar |
+| Performer | Kenneth Patterson |
+| Performer | Lois Paul |
+| Performer | Louis Paul |
+| Performer | Marie DeForest |
+| Performer | Marion Colby |
+| Performer | Michael Doyle |
+| Performer | Nanette Fabares |
+| Performer | Nanette Farbares |
+| Performer | Barney Phillips |
+| Performer | Norman Lawrence |
+| Performer | Patricia Brilhante |
+| Performer | Peggy Ryan |
+| Performer | Rafe Eisenberg |
+| Performer | Robert Davis |
+| Performer | Robert Nash |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -57,24 +396,65 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Danny Dare |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Arthur Ross |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Welder William "Swanee" Swanson works at a shipyard in Morganville, Delaware. One day he sees the brightly shining Broadway star Julie Hampton speak in front of a crowd of workers at the yard, and he instantly falls in love with her.
+Luckily enough, Julie has promised to go on a date with the man who sells the most war bonds within a certain time limit. Swanee lies to Julie and tells her that he has $7,500 in pledges. He also tells the workers that Julie will kiss every worker who makes additional pledges to him. The crowd goes wild with excitement, and Swanee easily wins the prize.
+Swanee drives Julie up to the romantic Inspiration Point in his old car, trying to impress her. He also tells her about the musical he has written together with his cousin John, a U.S.M.C. It is about working men, and he even performs the theme love song for her. He calls the musical "Meet the People". She is impressed enough to show the musical screenplay to a Broadway producer, Monte Rowland, and the producer agrees to stage the play on the condition that he can use old costumes from previous shows.
+When the show is rehearsed, Swanee discovers that all the roles have glittery showbiz costumes, and the actors don't look the least like working men. He is disappointed, and demands the costumes to be altered. Monte refuses and cancels the show, hoping that Swanee will surrender and give in.
+But he doesn't. Instead he leaves New York in anger, denounces Julie and the showbiz industry, and goes back to Morganville. Julie follows him there, determined to make him change his mind. She starts working at the shipyard as a welder, and finds out that she enjoys the work very much. She also makes a lot of new friends among her colleagues, who are eager to get to know the beautiful star.
+Julie continues dating Swanee, and she tells him about her motive for coming with him. She wants to change the show, and hire some out-of-work chorus friends of hers to be on stage. Swanee likes the idea, and signs a new deal with Monte. But then he sees Julie posing for promotional photographs in her working outfit, and thinks she makes a mockery of him and his co-workers. He calls her egotistic and refuses to go through with the plans.
+Julie doesn't give up. During a pep talk speech to her co-workers at the shipyard, she leaves the microphone on behind the stage, and gets Swanee to confess his feelings for her. Everyone at the shipyard hears his words, and he is laughed at and ridiculed by his colleagues. Swanee calls Julie a hypocrite and storms away.
+A problem arises when John is on his way home from the service, because Swanee's uncle Felix has told John that the show he helped write is a hit on Broadway. Swanee has to produce the show somehow, and comes up with the idea to make it on the yard's 300th finished ship anniversary. But Julie refuses to take part, since she is determined on doing a show on her own, with the help of her friends from Broadway.
+John is disappointed when he arrives and learns the truth about the fate of "Meet the People". When Julie sees the disappointment in his eyes, she changes her mind and starts casting for the musical anyway. She and John stage and rehearse the musical while Swanee, unaware of their preparations, is away looking for funds to back up the musical. When he returns to find the musical is opening, he is delighted and impressed with Julie's work. Julie tells Swanee that she loves him, and they become a couple on stage in time for the musical's grand finale.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Meet the People](https://en.wikipedia.org/wiki/Meet_the_People) (CC BY-SA).

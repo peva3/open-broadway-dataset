@@ -1,25 +1,555 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4355"
 title: "Earl Carroll's Vanities [1928]"
 slug: "earl-carroll-s-vanities-1928-1928"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1928-08-06"
-closing_date: null
-preview_date: null
-performances: 200
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Earl Carroll Theatre"
-  city: "New York"
-  id: "7211"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-08-06"
+  closing: null
+counts:
+  previews: null
+  performances: 200
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Earl Carroll Theatre"
+      city: "New York"
+      start: "1928-08-06"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Alyce Johnson"
+      person_id: "4131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Angeline Hassel"
+      person_id: "5014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Barto  Mann"
+      person_id: "8634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Beryl Halley"
+      person_id: "10119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Beryl Wallace"
+      person_id: "10131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Blanche Satchell"
+      person_id: "11853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bobby Storey"
+      person_id: "12341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bonnie Blackwood"
+      person_id: "12394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Brian MacDonald"
+      person_id: "12902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Catherine Clark"
+      person_id: "15341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dana Merrill"
+      person_id: "20804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Diana White"
+      person_id: "23332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothea Frank"
+      person_id: "24803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy Britton"
+      person_id: "24899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy Knapp"
+      person_id: "25203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy Lull"
+      person_id: "25247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Edward Graham"
+      person_id: "27925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Edyth Hansen"
+      person_id: "28635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eileen Wenzel"
+      person_id: "28818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Elizabeth Surran"
+      person_id: "29767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Elsie Connor"
+      person_id: "30317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ernest Charles"
+      person_id: "31464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Faith Bacon"
+      person_id: "33372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Fay Adler"
+      person_id: "33494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Florence Ward"
+      person_id: "34292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Frances Delacy"
+      person_id: "34592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Frances Joyce"
+      person_id: "34691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gordon Dooley"
+      person_id: "41267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Hazel Bailey"
+      person_id: "44707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jean Murray"
+      person_id: "53683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jean Tennyson"
+      person_id: "53776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joe Frisco"
+      person_id: "56321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joey Ray"
+      person_id: "56668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Katherine Vercelle"
+      person_id: "62404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lillian Bond"
+      person_id: "67290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lillian Roth"
+      person_id: "67525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Louise Brooks"
+      person_id: "69367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Louise Vercelle"
+      person_id: "69648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marian Carew"
+      person_id: "73188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marion Harke"
+      person_id: "74079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marion O'Day"
+      person_id: "74166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Martha Morton"
+      person_id: "75137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Maurice Lapue"
+      person_id: "77176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Naomi Johnson"
+      person_id: "83672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nelda Kincaid"
+      person_id: "84189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Peggy Andre"
+      person_id: "88471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Peggy Blake"
+      person_id: "88489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Peggy Purcell"
+      person_id: "88666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Polly Luce"
+      person_id: "90294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ray Dooley"
+      person_id: "91503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Richard Bold"
+      person_id: "92537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rita Jason"
+      person_id: "93488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rose Wenzel"
+      person_id: "96245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ruth Kent"
+      person_id: "97253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ruth Patterson"
+      person_id: "97353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ted Bradford"
+      person_id: "103178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Vincent Lopez' Band"
+      person_id: "107442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Violet Arnold"
+      person_id: "107616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Vivian Wilson"
+      person_id: "108221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "WC Fields"
+      person_id: "108660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Wanda Stevenson"
+      person_id: "109412"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (additional music)"
+      name: "George Whiting"
+      person_id: "39607"
+    - department: "music"
+      role: "lyricist"
+      name: "Grace Henry"
+      person_id: "41555"
+    - department: "music"
+      role: "composer"
+      name: "Morris Hamilton"
+      person_id: "81859"
+    - department: "music"
+      role: "musical director"
+      name: "Ray Kavanaugh"
+      person_id: "91551"
+    - department: "direction"
+      role: "choreographer"
+      name: "Busby Berkeley"
+      person_id: "13591"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Edgar J MacGregor"
+      person_id: "26915"
+    - department: "design"
+      role: "scenic designer"
+      name: "Hugh Willoughby"
+      person_id: "47753"
+    - department: "design"
+      role: "costume designer"
+      name: "William H Matthews"
+      person_id: "110759"
+  producers:
+    - role: "producer"
+      name: "Earl Carroll"
+      person_id: "26358"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Earl Carroll's Vanities [1928]
@@ -34,16 +564,86 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 200 |
-| Theatre | Earl Carroll Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Earl Carroll Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Alyce Johnson, Angeline Hassel, Barto  Mann, Beryl Halley, Beryl Wallace, Blanche Satchell, Bobby Storey, Bonnie Blackwood, Brian MacDonald, Catherine Clark, Dana Merrill, Diana White, Dorothea Frank, Dorothy Britton, Dorothy Knapp, Dorothy Lull, Edward Graham, Edyth Hansen, Eileen Wenzel, Elizabeth Surran, Elsie Connor, Ernest Charles, Faith Bacon, Fay Adler, Florence Ward, Frances Delacy, Frances Joyce, Gordon Dooley, Hazel Bailey, Jean Murray, Jean Tennyson, Joe Frisco, Joey Ray, Katherine Vercelle, Lillian Bond, Lillian Roth, Louise Brooks, Louise Vercelle, Marian Carew, Marion Harke, Marion O'Day, Martha Morton, Maurice Lapue, Naomi Johnson, Nelda Kincaid, Peggy Andre, Peggy Blake, Peggy Purcell, Polly Luce, Ray Dooley, Richard Bold, Rita Jason, Rose Wenzel, Ruth Kent, Ruth Patterson, Ted Bradford, Vincent Lopez' Band, Violet Arnold, Vivian Wilson, WC Fields, Wanda Stevenson |
+| Performer | Beryl Halley |
+| Performer | Beryl Wallace |
+| Performer | Ted Bradford |
+| Performer | Vincent Lopez' Band |
+| Performer | Violet Arnold |
+| Performer | Vivian Wilson |
+| Performer | WC Fields |
+| Performer | Wanda Stevenson |
+| Performer | Blanche Satchell |
+| Performer | Bobby Storey |
+| Performer | Bonnie Blackwood |
+| Performer | Brian MacDonald |
+| Performer | Catherine Clark |
+| Performer | Dana Merrill |
+| Performer | Diana White |
+| Performer | Dorothea Frank |
+| Performer | Dorothy Britton |
+| Performer | Dorothy Knapp |
+| Performer | Dorothy Lull |
+| Performer | Edward Graham |
+| Performer | Edyth Hansen |
+| Performer | Eileen Wenzel |
+| Performer | Elizabeth Surran |
+| Performer | Elsie Connor |
+| Performer | Ernest Charles |
+| Performer | Faith Bacon |
+| Performer | Fay Adler |
+| Performer | Florence Ward |
+| Performer | Frances Delacy |
+| Performer | Frances Joyce |
+| Performer | Gordon Dooley |
+| Performer | Alyce Johnson |
+| Performer | Hazel Bailey |
+| Performer | Angeline Hassel |
+| Performer | Jean Murray |
+| Performer | Jean Tennyson |
+| Performer | Joe Frisco |
+| Performer | Joey Ray |
+| Performer | Katherine Vercelle |
+| Performer | Lillian Bond |
+| Performer | Lillian Roth |
+| Performer | Louise Brooks |
+| Performer | Louise Vercelle |
+| Performer | Marian Carew |
+| Performer | Marion Harke |
+| Performer | Marion O'Day |
+| Performer | Martha Morton |
+| Performer | Maurice Lapue |
+| Performer | Naomi Johnson |
+| Performer | Nelda Kincaid |
+| Performer | Barto  Mann |
+| Performer | Peggy Andre |
+| Performer | Peggy Blake |
+| Performer | Peggy Purcell |
+| Performer | Polly Luce |
+| Performer | Ray Dooley |
+| Performer | Richard Bold |
+| Performer | Rita Jason |
+| Performer | Rose Wenzel |
+| Performer | Ruth Kent |
+| Performer | Ruth Patterson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -74,25 +674,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Earl Carroll |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Robert T Tarrant |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

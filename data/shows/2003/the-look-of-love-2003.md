@@ -1,30 +1,354 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5705"
 title: "The Look of Love"
 slug: "the-look-of-love-2003"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "2003-05-04"
-closing_date: "2003-06-15"
-preview_date: null
-performances: 49
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2003-05-04"
+  closing: "2003-06-15"
+counts:
+  previews: null
+  performances: 49
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "2003-05-04"
+      end: "2003-06-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Allyson Turner"
+      person_id: "3908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Capathia Jenkins"
+      person_id: "14157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Desmond Richardson"
+      person_id: "23187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eric Jordan Young"
+      person_id: "31177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eugene Fleming"
+      person_id: "32350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pit Singer"
+      performer: "Farah Alvin"
+      person_id: "33473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Janine LaManna"
+      person_id: "53021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jonathan Dokuchitz"
+      person_id: "59120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kevin Ceballo"
+      person_id: "63611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Liz Callaway"
+      person_id: "68128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pit Singer"
+      performer: "Nikki Renee Daniels"
+      person_id: "84849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rachelle Rak"
+      person_id: "90894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Shannon Lewis"
+      person_id: "99494"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Burt Bacharach"
+      person_id: "13537"
+    - department: "music"
+      role: "conductor"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "orchestrator"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "lyricist"
+      name: "Hal David"
+      person_id: "42875"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Philip Fortenberry"
+      person_id: "89715"
+    - department: "music"
+      role: "associate conductor"
+      name: "Sue Anschutz"
+      person_id: "101905"
+    - department: "direction"
+      role: "choreographer"
+      name: "Ann Reinking"
+      person_id: "5393"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Darren Gibson"
+      person_id: "21323"
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Debra McWaters"
+      person_id: "22739"
+    - department: "direction"
+      role: "roundabout director of artistic development / casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "design"
+      role: "sound designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "hair designer"
+      name: "Carole Morales"
+      person_id: "14874"
+    - department: "design"
+      role: "scenic designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "make-up designer"
+      name: "Hagen Linss"
+      person_id: "42845"
+    - department: "design"
+      role: "lighting designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Mark T Simpson"
+      person_id: "74817"
+    - department: "design"
+      role: "costume designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "T J McEvoy"
+      person_id: "102803"
+  producers:
+    - role: "associate producer"
+      name: "Jim David"
+      person_id: "55469"
+    - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "production stage manager"
+      name: "Lori M Doyle"
+      person_id: "68648"
+    - role: "assistant stage manager"
+      name: "Michael Sisolak"
+      person_id: "79184"
+    - role: "stage manager"
+      name: "Tamlyn Freund Yerkes"
+      person_id: "103014"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2003-04-06"
+  last_week: "2003-06-15"
+  weeks: 11
+  total_gross: 2344600
+  total_attendance: 59883
+  total_performances: 49
+  average_ticket: 39.15
+  average_capacity_pct: 69.3
+  best_week: "2003-06-15"
+  best_week_gross: 255385
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2003-04-06"
+      gross: 104336
+      attendance: 2716
+      capacity_pct: 66.11
+      performances: 0
+    - week: "2003-04-13"
+      gross: 224953
+      attendance: 5728
+      capacity_pct: 69.72
+      performances: 0
+    - week: "2003-04-20"
+      gross: 199741
+      attendance: 5021
+      capacity_pct: 61.11
+      performances: 0
+    - week: "2003-04-27"
+      gross: 234464
+      attendance: 6273
+      capacity_pct: 76.35
+      performances: 0
+    - week: "2003-05-04"
+      gross: 197202
+      attendance: 7271
+      capacity_pct: 88.5
+      performances: 1
+    - week: "2003-05-11"
+      gross: 227325
+      attendance: 4435
+      capacity_pct: 53.98
+      performances: 8
+    - week: "2003-05-18"
+      gross: 236097
+      attendance: 5627
+      capacity_pct: 68.49
+      performances: 8
+    - week: "2003-05-25"
+      gross: 216299
+      attendance: 5350
+      capacity_pct: 65.12
+      performances: 8
+    - week: "2003-06-01"
+      gross: 221912
+      attendance: 5704
+      capacity_pct: 69.43
+      performances: 8
+    - week: "2003-06-08"
+      gross: 226886
+      attendance: 5355
+      capacity_pct: 65.18
+      performances: 8
+    - week: "2003-06-15"
+      gross: 255385
+      attendance: 6403
+      capacity_pct: 77.93
+      performances: 8
+wikipedia:
+  title: "The Look of Love (musical)"
+  url: "https://en.wikipedia.org/wiki/The_Look_of_Love_%28musical%29"
+  pageid: 22686235
+  match_score: 13
+  summary: "The Look of Love is a musical revue of the songs of Burt Bacharach and Hal David. The revue was conceived by David Thompson, Scott Ellis, David Loud and Ann Reinking.  It had a limited engagement on Broadway in 2003."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Look of Love
 
 *Original revue · opened 04 May 2003 at the Brooks Atkinson Theatre, New York*
+
+## Summary
+
+The Look of Love is a musical revue of the songs of Burt Bacharach and Hal David. The revue was conceived by David Thompson, Scott Ellis, David Loud and Ann Reinking.  It had a limited engagement on Broadway in 2003.
 
 ## Run
 
@@ -34,17 +358,38 @@ sources:
 | Previewed from | — |
 | Closed | 2003-06-15 |
 | Performances | 49 |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Allyson Turner, Capathia Jenkins, Desmond Richardson, Eric Jordan Young, Eugene Fleming, Janine LaManna, Jonathan Dokuchitz, Kevin Ceballo, Liz Callaway, Rachelle Rak, Shannon Lewis |
-| Pit Singer | Farah Alvin, Nikki Renee Daniels |
+| Performer | Capathia Jenkins |
+| Performer | Desmond Richardson |
+| Performer | Eric Jordan Young |
+| Performer | Eugene Fleming |
+| Performer | Allyson Turner |
+| Performer | Janine LaManna |
+| Performer | Jonathan Dokuchitz |
+| Performer | Kevin Ceballo |
+| Performer | Liz Callaway |
+| Performer | Rachelle Rak |
+| Performer | Shannon Lewis |
+| Pit Singer | Farah Alvin |
+| Pit Singer | Nikki Renee Daniels |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -104,6 +449,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Lori M Doyle |
 | stage manager | Tamlyn Freund Yerkes |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -115,17 +464,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 2003-04-06 |
+| Last report | 2003-06-15 |
+| Total gross | $2,344,600 |
+| Paid attendance | 59,883 |
+| Reported performances | 49 |
+| Average ticket | $39.15 |
+| Average capacity | 69.3% |
+| Best week | 2003-06-15 · $255,385 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Look of Love (musical)](https://en.wikipedia.org/wiki/The_Look_of_Love_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

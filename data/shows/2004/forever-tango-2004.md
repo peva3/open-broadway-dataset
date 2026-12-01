@@ -1,25 +1,419 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4619"
 title: "Forever Tango"
 slug: "forever-tango-2004"
+aliases: []
 show_type: "revue"
 production_type: "revival"
-opening_date: "2004-07-24"
-closing_date: "2004-11-28"
-preview_date: null
-performances: 114
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2004-07-24"
+  closing: "2004-11-28"
+counts:
+  previews: null
+  performances: 114
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "2004-07-24"
+      end: "2004-11-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dancer"
+      performer: "Alejandra Gutty"
+      person_id: "2413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Carlos Gavito"
+      person_id: "14508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Carlos Morel"
+      person_id: "14524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Carlos Vera"
+      person_id: "14539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Carolina Zokalski"
+      person_id: "14888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Cecilia Saia"
+      person_id: "15677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Claudia Mendoza"
+      person_id: "18852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Claudio Gonazalez"
+      person_id: "18875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Diego DiFalco"
+      person_id: "23564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Francisco Forquera"
+      person_id: "35117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Gabriel Ortega"
+      person_id: "37443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Guillermina Quiroga"
+      person_id: "42152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Guillermo Merlo"
+      person_id: "42155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jorge Torres"
+      person_id: "59288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Juan Paulo Horvath"
+      person_id: "60594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Karina Piazza"
+      person_id: "61870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Laura Marcarie"
+      person_id: "64965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Luis Castro"
+      person_id: "70125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marcela Durán"
+      person_id: "72100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marcelo Bernadaz"
+      person_id: "72136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Melina Brufman"
+      person_id: "78072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Miguel Velázquez"
+      person_id: "79558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Miriam Larici"
+      person_id: "80413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Natalia Hills"
+      person_id: "83772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Nora Robles"
+      person_id: "85215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Pedro Calveyra"
+      person_id: "88431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sandra Bootz"
+      person_id: "98464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Verónica Gardella"
+      person_id: "107054"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "choreographer"
+      name: "Carolina Zokalski"
+      person_id: "14888"
+    - department: "direction"
+      role: "orchestra director"
+      name: "Victor Lavallén"
+      person_id: "107197"
+    - department: "design"
+      role: "costume designer"
+      name: "Argemira Affonso"
+      person_id: "6507"
+    - department: "design"
+      role: "hair designer"
+      name: "Jean Luc Don Vito"
+      person_id: "53833"
+    - department: "design"
+      role: "lighting designer"
+      name: "Luis Bravo"
+      person_id: "70121"
+    - department: "design"
+      role: "sound designer"
+      name: "Mike Miller"
+      person_id: "79619"
+  producers:
+    - role: "producer"
+      name: "Jack Utsick Presents"
+      person_id: "50715"
+  crew:
+    - role: "production manager"
+      name: "Carlos Diaz"
+      person_id: "14503"
+    - role: "stage manager"
+      name: "Jorge González"
+      person_id: "59284"
+  orchestra:
+    - instrument: "viola"
+      performer: "Alexander Sechkin"
+      person_id: "2698"
+      chair: null
+    - instrument: "keyboards"
+      performer: "Gustavo Casenave"
+      person_id: "42291"
+      chair: null
+    - instrument: "piano"
+      performer: "Jorge Vernieri"
+      person_id: "59290"
+      chair: null
+    - instrument: "bass"
+      performer: "Pablo Motta"
+      person_id: "86532"
+      chair: null
+    - instrument: "cello"
+      performer: "Patricio Villarejo"
+      person_id: "87136"
+      chair: null
+    - instrument: "violin"
+      performer: "Rodion Boshoer"
+      person_id: "95299"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2004-07-25"
+  last_week: "2004-11-28"
+  weeks: 15
+  total_gross: 2477612
+  total_attendance: 47838
+  total_performances: 114
+  average_ticket: 51.79
+  average_capacity_pct: 27.2
+  best_week: "2004-08-22"
+  best_week_gross: 228737
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2004-07-25"
+      gross: 167999
+      attendance: 3664
+      capacity_pct: 31.2
+      performances: 2
+    - week: "2004-08-01"
+      gross: 200121
+      attendance: 3663
+      capacity_pct: 31.19
+      performances: 8
+    - week: "2004-08-08"
+      gross: 191127
+      attendance: 4074
+      capacity_pct: 34.69
+      performances: 8
+    - week: "2004-08-15"
+      gross: 227851
+      attendance: 4484
+      capacity_pct: 38.18
+      performances: 8
+    - week: "2004-08-22"
+      gross: 228737
+      attendance: 4565
+      capacity_pct: 38.87
+      performances: 8
+    - week: "2004-08-29"
+      gross: 202098
+      attendance: 3857
+      capacity_pct: 32.84
+      performances: 8
+    - week: "2004-10-03"
+      gross: 120904
+      attendance: 2535
+      capacity_pct: 21.59
+      performances: 8
+    - week: "2004-10-10"
+      gross: 152833
+      attendance: 3134
+      capacity_pct: 26.69
+      performances: 8
+    - week: "2004-10-17"
+      gross: 134042
+      attendance: 2510
+      capacity_pct: 21.37
+      performances: 8
+    - week: "2004-10-24"
+      gross: 129019
+      attendance: 2440
+      capacity_pct: 20.78
+      performances: 8
+    - week: "2004-10-31"
+      gross: 109840
+      attendance: 2077
+      capacity_pct: 17.69
+      performances: 8
+    - week: "2004-11-07"
+      gross: 118188
+      attendance: 2114
+      capacity_pct: 18.0
+      performances: 8
+    - week: "2004-11-14"
+      gross: 146655
+      attendance: 2610
+      capacity_pct: 22.22
+      performances: 8
+    - week: "2004-11-21"
+      gross: 145073
+      attendance: 2543
+      capacity_pct: 21.65
+      performances: 8
+    - week: "2004-11-28"
+      gross: 203125
+      attendance: 3568
+      capacity_pct: 30.38
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Forever Tango
@@ -34,17 +428,57 @@ sources:
 | Previewed from | — |
 | Closed | 2004-11-28 |
 | Performances | 114 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Dancer | Alejandra Gutty, Carlos Gavito, Carlos Vera, Carolina Zokalski, Cecilia Saia, Claudia Mendoza, Claudio Gonazalez, Diego DiFalco, Francisco Forquera, Gabriel Ortega, Guillermina Quiroga, Guillermo Merlo, Jorge Torres, Juan Paulo Horvath, Karina Piazza, Laura Marcarie, Luis Castro, Marcela Durán, Marcelo Bernadaz, Melina Brufman, Miriam Larici, Natalia Hills, Nora Robles, Pedro Calveyra, Sandra Bootz, Verónica Gardella |
-| Singer | Carlos Morel, Miguel Velázquez |
+| Dancer | Verónica Gardella |
+| Dancer | Carlos Gavito |
+| Dancer | Carlos Vera |
+| Dancer | Carolina Zokalski |
+| Dancer | Cecilia Saia |
+| Dancer | Claudia Mendoza |
+| Dancer | Claudio Gonazalez |
+| Dancer | Diego DiFalco |
+| Dancer | Alejandra Gutty |
+| Dancer | Francisco Forquera |
+| Dancer | Gabriel Ortega |
+| Dancer | Guillermina Quiroga |
+| Dancer | Guillermo Merlo |
+| Dancer | Jorge Torres |
+| Dancer | Juan Paulo Horvath |
+| Dancer | Karina Piazza |
+| Dancer | Laura Marcarie |
+| Dancer | Luis Castro |
+| Dancer | Marcela Durán |
+| Dancer | Marcelo Bernadaz |
+| Dancer | Melina Brufman |
+| Dancer | Miriam Larici |
+| Dancer | Natalia Hills |
+| Dancer | Nora Robles |
+| Dancer | Pedro Calveyra |
+| Dancer | Sandra Bootz |
+| Singer | Carlos Morel |
+| Singer | Miguel Velázquez |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -99,16 +533,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | music arrangements | Lisandro Adrover |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 15 |
+| First report | 2004-07-25 |
+| Last report | 2004-11-28 |
+| Total gross | $2,477,612 |
+| Paid attendance | 47,838 |
+| Reported performances | 114 |
+| Average ticket | $51.79 |
+| Average capacity | 27.2% |
+| Best week | 2004-08-22 · $228,737 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

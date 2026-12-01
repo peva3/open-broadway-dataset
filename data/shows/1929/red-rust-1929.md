@@ -1,25 +1,303 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317949"
 title: "Red Rust"
 slug: "red-rust-1929"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1929-12-17"
-closing_date: null
-preview_date: null
-performances: 65
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-12-17"
+  closing: null
+counts:
+  previews: null
+  performances: 65
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1929-12-17"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Vassili"
+      performer: "Ackland Powell"
+      person_id: "640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Besseda"
+      performer: "Albert Angell"
+      person_id: "2003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nikolai"
+      performer: "Boris Korlin"
+      person_id: "12489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary"
+      performer: "Charles Peyton"
+      person_id: "16835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Loukitch"
+      performer: "Curtis Arnall"
+      person_id: "20123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Petrossian"
+      performer: "Elliot Sullivan"
+      person_id: "30065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mania"
+      performer: "Eunice Stoddard"
+      person_id: "32557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fenia"
+      performer: "Florence House"
+      person_id: "34089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fedor"
+      performer: "Franchot Tone"
+      person_id: "34934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Passerby"
+      performer: "Frank Verigun"
+      person_id: "36043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nina"
+      performer: "Gale Sondergaard"
+      person_id: "37550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peddler"
+      performer: "George F Shoemaker"
+      person_id: "38699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lutikov"
+      performer: "George Tobias"
+      person_id: "39484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrei"
+      performer: "Harry M Cooke"
+      person_id: "44198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zavialov"
+      performer: "Harry Wilson"
+      person_id: "44523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Old Woman"
+      performer: "Helen Plaut"
+      person_id: "45523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Terekhine"
+      performer: "Herbert J Biberman"
+      person_id: "46633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Youth"
+      performer: "Joseph Kleima"
+      person_id: "59734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pimples"
+      performer: "Lee Strasberg"
+      person_id: "65741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bezborodov"
+      performer: "Lionel Stander"
+      person_id: "67936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Old Woman"
+      performer: "Lizzie Rechelle"
+      person_id: "68193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Piotr"
+      performer: "Lutha Adler"
+      person_id: "70242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olga"
+      performer: "Ruth Chorpenning"
+      person_id: "97099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lisa"
+      performer: "Ruth Nelson"
+      person_id: "97338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voznesienski"
+      performer: "Spenser Kimbell"
+      person_id: "100697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beggar"
+      performer: "Thomas Fisher"
+      person_id: "104469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Varvara"
+      performer: "Virginia Berry"
+      person_id: "107797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Passerby"
+      performer: "Wells Richardson"
+      person_id: "109657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lenov"
+      performer: "William Challee"
+      person_id: "110375"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Herbert J Biberman"
+      person_id: "46633"
+  producers:
+    - role: "producer"
+      name: "Guild"
+      person_id: "103933"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Red Rust
@@ -34,8 +312,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 65 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -71,7 +355,15 @@ sources:
 | Youth | Joseph Kleima |
 | Zavialov | Harry Wilson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,11 +371,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Herbert J Biberman |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Guild |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -91,19 +395,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Alexander N Ouspensky |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

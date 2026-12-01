@@ -1,30 +1,146 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323399"
 title: "Bosoms and Neglect"
 slug: "bosoms-and-neglect-1979"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1979-05-03"
-closing_date: "1979-05-05"
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1979-05-03"
+  closing: "1979-05-05"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "1979-05-03"
+      end: "1979-05-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Henny"
+      performer: "Kate Reid"
+      person_id: "62113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deirdre"
+      performer: "Marian Mercer"
+      person_id: "73227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scooper"
+      performer: "Paul Rudd"
+      person_id: "87956"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Mel Shapiro"
+      person_id: "78024"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "costume designer"
+      name: "Willa Kim"
+      person_id: "110069"
+  producers:
+    - role: "producer"
+      name: "John Wulp"
+      person_id: "58865"
+  crew:
+    - role: "stage manager"
+      name: "Peter Von Mayrhauser"
+      person_id: "89459"
+    - role: "production stage manager"
+      name: "Zane Weiner"
+      person_id: "112519"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Bosoms and Neglect"
+  url: "https://en.wikipedia.org/wiki/Bosoms_and_Neglect"
+  pageid: 33462414
+  match_score: 6
+  summary: "Bosoms and Neglect is a play by American playwright John Guare, first staged in 1979 at the Goodman Theatre in Chicago, Illinois."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Bosoms and Neglect
 
 *Original play · opened 03 May 1979 at the Longacre Theatre, New York*
+
+## Summary
+
+Bosoms and Neglect is a play by American playwright John Guare, first staged in 1979 at the Goodman Theatre in Chicago, Illinois.
 
 ## Run
 
@@ -34,8 +150,14 @@ sources:
 | Previewed from | — |
 | Closed | 1979-05-05 |
 | Performances | 4 |
-| Theatre | Longacre Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,7 +167,15 @@ sources:
 | Henny | Kate Reid |
 | Scooper | Paul Rudd |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -78,6 +208,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Zane Weiner |
 | stage manager | Peter Von Mayrhauser |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -85,17 +219,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Bosoms and Neglect](https://en.wikipedia.org/wiki/Bosoms_and_Neglect) (CC BY-SA).

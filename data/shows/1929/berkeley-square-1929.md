@@ -1,30 +1,220 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316483"
 title: "Berkeley Square"
 slug: "berkeley-square-1929"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1929-11-04"
-closing_date: null
-preview_date: null
-performances: 229
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-11-04"
+  closing: null
+counts:
+  previews: null
+  performances: 229
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1929-11-04"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "The Lady Anne Pettigrew"
+      performer: "Alice John"
+      person_id: "3322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marjorie Frant"
+      performer: "Ann Freshman"
+      person_id: "5270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Pettigrew"
+      performer: "Brian Gilmour"
+      person_id: "12857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Clinton"
+      performer: "Charles Romano"
+      person_id: "16910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Ambassador"
+      performer: "Fritz Williams"
+      person_id: "37221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Stanley"
+      performer: "Henry Warwick"
+      person_id: "46441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Irene Howard"
+      person_id: "48472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Barrymore"
+      performer: "June English"
+      person_id: "61419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Standish"
+      performer: "Leslie Howard"
+      person_id: "66701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Duchess of Devonshire"
+      performer: "Louise Prussing"
+      person_id: "69584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Barwick"
+      performer: "Lucy Beaumont"
+      person_id: "69999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Pettigrew"
+      performer: "Margalo Gillmore"
+      person_id: "72266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "H. R. H. The Duke of Cumberland"
+      performer: "Robert Greig"
+      person_id: "94175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Throstle"
+      performer: "Tarver Penna"
+      person_id: "103103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate Pettigrew"
+      performer: "Valerie Taylor"
+      person_id: "106629"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "costume designer"
+      name: "Helene Pons Studio"
+      person_id: "45825"
+  producers:
+    - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Berkeley Square (play)"
+  url: "https://en.wikipedia.org/wiki/Berkeley_Square_%28play%29"
+  pageid: 8099527
+  match_score: 13
+  summary: "Berkeley Square is a play in three acts by John L. Balderston (in collaboration with J. C. Squire) which tells the story of a young American who is transported back to London in the time of the American Revolution and meets his ancestors. The plot is loosely based on Henry James' posthumous 1917 novel The Sense of the Past.\nThe play premiered at the St Martin's Theatre in London's West End in 1926, where it ran for 179 performances. Its production on Broadway in 1929 was an enormous success with Leslie Howard (who also co-produced and co-directed the play with Gilbert Miller) in the role of time traveler Peter Standish and ran for 229 performances, a substantial run for its time. The costumes were designed by Helene Pons and B. J. Simmons & Co.\nThe play was later adapted into a 1933 film version with Howard repeating his stage role of Peter Standish, winning him an Academy Award nomination. The play was also produced for a 1959 BBC television production and the 1951 film The House in the Square (released in the United States as I'll Never Forget You). Burton Lane and Alan Jay Lerner adapted the basic plot for their 1965 musical, On a Clear Day You Can See Forever."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Berkeley Square
 
 *Original play · opened 04 November 1929 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+Berkeley Square is a play in three acts by John L. Balderston (in collaboration with J. C. Squire) which tells the story of a young American who is transported back to London in the time of the American Revolution and meets his ancestors. The plot is loosely based on Henry James' posthumous 1917 novel The Sense of the Past.
+The play premiered at the St Martin's Theatre in London's West End in 1926, where it ran for 179 performances. Its production on Broadway in 1929 was an enormous success with Leslie Howard (who also co-produced and co-directed the play with Gilbert Miller) in the role of time traveler Peter Standish and ran for 229 performances, a substantial run for its time. The costumes were designed by Helene Pons and B. J. Simmons & Co.
+The play was later adapted into a 1933 film version with Howard repeating his stage role of Peter Standish, winning him an Academy Award nomination. The play was also produced for a 1959 BBC television production and the 1951 film The House in the Square (released in the United States as I'll Never Forget You). Burton Lane and Alan Jay Lerner adapted the basic plot for their 1965 musical, On a Clear Day You Can See Forever.
 
 ## Run
 
@@ -34,8 +224,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 229 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +253,19 @@ sources:
 | The Lady Anne Pettigrew | Alice John |
 | Tom Pettigrew | Brian Gilmour |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -71,6 +279,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Gilbert Miller |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -78,19 +294,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | John L Balderston |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Berkeley Square (play)](https://en.wikipedia.org/wiki/Berkeley_Square_%28play%29) (CC BY-SA).

@@ -1,25 +1,204 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321303"
 title: "Nature's Way"
 slug: "nature-s-way-1957"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1957-10-16"
-closing_date: "1957-12-07"
-preview_date: null
-performances: 61
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Walter Kerr Theatre"
-  city: "New York"
-  id: "5537"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1957-10-16"
+  closing: "1957-12-07"
+counts:
+  previews: null
+  performances: 61
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Walter Kerr Theatre"
+      city: "New York"
+      start: "1957-10-16"
+      end: "1957-12-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Fawcett"
+      performer: "Audrey Christie"
+      person_id: "7604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Musician"
+      performer: "Barry Newman"
+      person_id: "8579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nadine Fesser"
+      performer: "Bea Arthur"
+      person_id: "8709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie Turk"
+      performer: "Betsy von Furstenberg"
+      person_id: "10407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gilbert Price"
+      performer: "Edmon Ryan"
+      person_id: "27246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler"
+      performer: "Godfrey M Cambridge"
+      person_id: "41192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Chaney"
+      performer: "James Arenton"
+      person_id: "51162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Waiter"
+      performer: "Joe Silver"
+      person_id: "56509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Turk"
+      performer: "Orson Bean"
+      person_id: "86175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Voorhees"
+      performer: "Renee Roy"
+      person_id: "92225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Bacher"
+      performer: "Robert Emhardt"
+      person_id: "94055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Blimber"
+      performer: "Ronald Long"
+      person_id: "95780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vivian Voles"
+      performer: "Scott McKay"
+      person_id: "99022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rip Voorhees"
+      performer: "Sorrell Booke"
+      person_id: "100643"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "costume designer"
+      name: "Frank Thompson"
+      person_id: "36014"
+  producers: []
+  crew:
+    - role: "stage manager"
+      name: "Arthur Marlowe"
+      person_id: "7171"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Nature's Way
@@ -34,8 +213,14 @@ sources:
 | Previewed from | — |
 | Closed | 1957-12-07 |
 | Performances | 61 |
-| Theatre | Walter Kerr Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Walter Kerr Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +241,15 @@ sources:
 | The Waiter | Joe Silver |
 | Vivian Voles | Scott McKay |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,23 +276,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Arthur Marlowe |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Herman Wouk |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

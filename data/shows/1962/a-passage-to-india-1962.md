@@ -1,30 +1,254 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321417"
 title: "A Passage to India"
 slug: "a-passage-to-india-1962"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1962-01-31"
-closing_date: "1962-04-28"
-preview_date: null
-performances: 109
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ambassador Theatre"
-  city: "New York"
-  id: "6987"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1962-01-31"
+  closing: "1962-04-28"
+counts:
+  previews: null
+  performances: 109
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "1962-01-31"
+      end: "1962-04-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mr. Burton"
+      performer: "Albert Quinton"
+      person_id: "2201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Adela Quested"
+      performer: "Anne Meacham"
+      person_id: "5875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lieutenant"
+      performer: "David O'Brien"
+      person_id: "22110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. McBryde"
+      performer: "Donald Moffat"
+      person_id: "24336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Callendar"
+      performer: "Dorothy Blackburn"
+      person_id: "24882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Fielding"
+      performer: "Eric Portman"
+      person_id: "31228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Moore"
+      performer: "Gladys Cooper"
+      person_id: "40751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Hamidullah"
+      performer: "James Coco"
+      person_id: "51342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Turton"
+      performer: "Joan White"
+      person_id: "56062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Das"
+      performer: "Leonardo Cimino"
+      person_id: "66476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ronny Heaslop"
+      performer: "Louis Edmonds"
+      person_id: "69056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Burton"
+      performer: "Margaret Braidwood"
+      person_id: "72310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. McBryde"
+      performer: "Maureen Hurley"
+      person_id: "77071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Amritrao"
+      performer: "Noel Davis"
+      person_id: "85090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Callender"
+      performer: "Patrick Hines"
+      person_id: "87198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Turton"
+      performer: "Robin Craven"
+      person_id: "95127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Godbole"
+      performer: "Saeed Jaffrey"
+      person_id: "97805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Guide"
+      performer: "Wally Peterson"
+      person_id: "108881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Aziz"
+      performer: "Zia Mohyeddin"
+      person_id: "112589"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Donald McWhinnie"
+      person_id: "24332"
+    - department: "design"
+      role: "lighting designer"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "scenic designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+  producers:
+    - role: "producer"
+      name: "W John Herman"
+      person_id: "108519"
+  crew:
+    - role: "stage manager"
+      name: "Edward Stevlingson"
+      person_id: "28313"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "A Passage to India (play)"
+  url: "https://en.wikipedia.org/wiki/A_Passage_to_India_%28play%29"
+  pageid: 52375626
+  match_score: 8
+  summary: "A Passage to India is a stage play written by Indian-American playwright Santha Rama Rau (1923–2009), based on E. M. Forster's 1924 novel of the same name."
+  plot: "The play begins with two English women, Mrs. Moore and Adela Quested. They travel to 1920s India, where Mrs. Moore's son, Ronny, is working. Ronny is supposed to be engaged to Adela. The women hope to experience India while they are there. Adela and Ronny are unsure if they are meant to be together. While on a hike led by Dr. Aziz, Adela is attacked in the Marabar Caves. She assumes it was Dr. Aziz, but later while testifying in court, which becomes a media sensation, she realizes Dr. Aziz is not the person who attacked her. Dr. Aziz brings up the racial tensions he feels between the English and the Indians."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # A Passage to India
 
 *Original play · opened 31 January 1962 at the Ambassador Theatre, New York*
+
+## Summary
+
+A Passage to India is a stage play written by Indian-American playwright Santha Rama Rau (1923–2009), based on E. M. Forster's 1924 novel of the same name.
 
 ## Run
 
@@ -34,8 +258,14 @@ sources:
 | Previewed from | — |
 | Closed | 1962-04-28 |
 | Performances | 109 |
-| Theatre | Ambassador Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -61,7 +291,15 @@ sources:
 | Professor Godbole | Saeed Jaffrey |
 | Ronny Heaslop | Louis Edmonds |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,23 +327,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Edward Stevlingson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Santha Rama Rau |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play begins with two English women, Mrs. Moore and Adela Quested. They travel to 1920s India, where Mrs. Moore's son, Ronny, is working. Ronny is supposed to be engaged to Adela. The women hope to experience India while they are there. Adela and Ronny are unsure if they are meant to be together. While on a hike led by Dr. Aziz, Adela is attacked in the Marabar Caves. She assumes it was Dr. Aziz, but later while testifying in court, which becomes a media sensation, she realizes Dr. Aziz is not the person who attacked her. Dr. Aziz brings up the racial tensions he feels between the English and the Indians.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Passage to India (play)](https://en.wikipedia.org/wiki/A_Passage_to_India_%28play%29) (CC BY-SA).

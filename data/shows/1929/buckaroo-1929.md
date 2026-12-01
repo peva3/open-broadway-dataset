@@ -1,25 +1,286 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317511"
 title: "Buckaroo"
 slug: "buckaroo-1929"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1929-03-16"
-closing_date: null
-preview_date: null
-performances: 9
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Erlanger's Theatre"
-  city: "New York"
-  id: "7000"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-03-16"
+  closing: null
+counts:
+  previews: null
+  performances: 9
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Erlanger's Theatre"
+      city: "New York"
+      start: "1929-03-16"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sam Sundown (Mexico City, Mexico)"
+      performer: "Augie Gomez"
+      person_id: "7662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Finkelstein"
+      performer: "Bert Wilcox"
+      person_id: "9936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eva Bishop (Swan River, Canada)"
+      performer: "Bobby Allen"
+      person_id: "12239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Charles Hannan"
+      person_id: "16443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benny Morris"
+      performer: "Clyde Dilson"
+      person_id: "19202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie Margolis"
+      performer: "Dell Cleveland"
+      person_id: "22844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Bishop (Swan River, Canada)"
+      performer: "Edward Allen"
+      person_id: "27660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goldie Burns (Bar C Ranch, Texas)"
+      performer: "Eileen Douglas"
+      person_id: "28743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Knife Thrower's Partner"
+      performer: "Ethel McConnell"
+      person_id: "32131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madge Duval"
+      performer: "Frances Halliday"
+      person_id: "34651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Whitey"
+      performer: "Frank Henry"
+      person_id: "35557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shorty Scott (Ocmulgee, Oklahoma)"
+      performer: "Fred Miller"
+      person_id: "36557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nosebag"
+      performer: "Harold Moffet"
+      person_id: "43378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pecos Kid (Indian Hill, Wyoming)"
+      performer: "J S Boatsman"
+      person_id: "49747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stray Murfee (Cowbell Canyon, Idaho)"
+      performer: "James Bell"
+      person_id: "51211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Skippit"
+      performer: "Lois Shore"
+      person_id: "68380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly Shukas"
+      performer: "Mary Alice Collins"
+      person_id: "75516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swaggerty"
+      performer: "Morris Ankrum"
+      person_id: "81839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lee Irwin (Cowbell Canyon, Idaho)"
+      performer: "Nydia Westman"
+      person_id: "85584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gink"
+      performer: "Paul Nugent"
+      person_id: "87878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernestine Boswell"
+      performer: "Peggy Bolland"
+      person_id: "88492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maxine Madison"
+      performer: "Ruth Easton"
+      person_id: "97135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dot Farley (Kirkland, Arizona)"
+      performer: "Ruth Holden"
+      person_id: "97224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Derby Dan (Chugwater, Texas)"
+      performer: "Slim Cavanaugh"
+      person_id: "100414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rita Arnaldo (Taos, New Mexico)"
+      performer: "Violet Dunn"
+      person_id: "107646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Johns (Director of Rodeo)"
+      performer: "William Balfour"
+      person_id: "110219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Homer Creed (Ismay, Montana)"
+      performer: "William Lowe"
+      person_id: "111096"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Hamilton MacFadden"
+      person_id: "43015"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Buckaroo
@@ -34,8 +295,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 9 |
-| Theatre | Erlanger's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Erlanger's Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -69,7 +336,15 @@ sources:
 | Swaggerty | Morris Ankrum |
 | Whitey | Frank Henry |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -77,25 +352,58 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Hamilton MacFadden |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Charles Beahan |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

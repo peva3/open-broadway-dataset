@@ -1,30 +1,297 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-333313"
 title: "A Soldier's Play"
 slug: "a-soldier-s-play-2020"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2020-01-21"
-closing_date: null
-preview_date: "2019-12-27"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "American Airlines Theatre"
-  city: "New York"
-  id: "5013"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: "2019-12-27"
+  opening: "2020-01-21"
+  closing: null
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "American Airlines Theatre"
+      city: "New York"
+      start: "2020-01-21"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Private James Wilkie"
+      performer: "Billy Eugene Jones"
+      person_id: "11507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Richard Davenport"
+      performer: "Blair Underwood"
+      person_id: "11701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Vernon C. Waters"
+      performer: "David Alan Grier"
+      person_id: "21485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Richard Davenport"
+      performer: "Franklin Bongjio"
+      person_id: "36158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Vernon C. Waters"
+      performer: "Howard Overshown"
+      person_id: "47501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private C.J. Memphis"
+      performer: "J Alphonse Nicholson"
+      person_id: "49247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Tony Smalls"
+      performer: "Jared Grimes"
+      person_id: "53066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Charles Taylor"
+      performer: "Jerry O'Connell"
+      person_id: "54999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Wilcox"
+      performer: "Lee Aaron Rosen"
+      person_id: "65546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Tony Smalls"
+      performer: "Lorenzo Jackson"
+      person_id: "68568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Byrd"
+      performer: "Matthew Goodrich"
+      person_id: "76696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Louis Henson"
+      performer: "Mckinley Belcher III"
+      person_id: "77921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private James Wilkie"
+      performer: "Michael Andreaus"
+      person_id: "78418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Byrd"
+      performer: "Nate Mann"
+      person_id: "83889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private First Class Melvin Peterson"
+      performer: "Nnamdi Asomugha"
+      person_id: "85049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal Bernard Cobb"
+      performer: "Rob Demery"
+      person_id: "93591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal Ellis"
+      performer: "Warner Miller"
+      person_id: "109462"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Kenny Leon"
+      person_id: "63500"
+    - department: "design"
+      role: "lighting design"
+      name: "Alan Lee Hughes"
+      person_id: "1862"
+    - department: "design"
+      role: "sound design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "costume design"
+      name: "Dede Ayite"
+      person_id: "22756"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2019-12-29"
+  last_week: "2020-03-08"
+  weeks: 11
+  total_gross: 4106324
+  total_attendance: 55174
+  total_performances: 55
+  average_ticket: 74.42
+  average_capacity_pct: 95.0
+  best_week: "2020-03-08"
+  best_week_gross: 529469
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2019-12-29"
+      gross: 169754
+      attendance: 2216
+      capacity_pct: 102.45
+      performances: 0
+    - week: "2020-01-05"
+      gross: 286010
+      attendance: 4932
+      capacity_pct: 97.72
+      performances: 0
+    - week: "2020-01-12"
+      gross: 305205
+      attendance: 4901
+      capacity_pct: 84.97
+      performances: 0
+    - week: "2020-01-19"
+      gross: 320552
+      attendance: 5472
+      capacity_pct: 94.87
+      performances: 0
+    - week: "2020-01-26"
+      gross: 328111
+      attendance: 5009
+      capacity_pct: 99.25
+      performances: 7
+    - week: "2020-02-02"
+      gross: 379764
+      attendance: 5104
+      capacity_pct: 88.49
+      performances: 8
+    - week: "2020-02-09"
+      gross: 409337
+      attendance: 5299
+      capacity_pct: 91.87
+      performances: 8
+    - week: "2020-02-16"
+      gross: 447424
+      attendance: 5323
+      capacity_pct: 92.29
+      performances: 8
+    - week: "2020-02-23"
+      gross: 460368
+      attendance: 5666
+      capacity_pct: 98.23
+      performances: 8
+    - week: "2020-03-01"
+      gross: 470330
+      attendance: 5424
+      capacity_pct: 94.04
+      performances: 8
+    - week: "2020-03-08"
+      gross: 529469
+      attendance: 5828
+      capacity_pct: 101.04
+      performances: 8
+wikipedia:
+  title: "A Soldier's Play"
+  url: "https://en.wikipedia.org/wiki/A_Soldier%27s_Play"
+  pageid: 8573707
+  match_score: 4
+  summary: "A Soldier's Play is a play by American playwright Charles Fuller. Set on a US Army installation in the segregation-era South, the play is a loose adaptation of Herman Melville's novella Billy Budd, and follows the murder investigation of the Sergeant in an all-black unit. The play uses a murder mystery to explore the complicated feelings of anger and resentment that some African Americans have toward one another, and the ways in which many black Americans have absorbed white racist attitudes.\nThe drama won the 1982 Pulitzer Prize for Drama, among other accolades. It was the basis for a 1984 feature film adaptation, A Soldier's Story, for which Fuller wrote the screenplay."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No closing date recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # A Soldier's Play
 
 *Original play · opened 21 January 2020 at the American Airlines Theatre, New York*
+
+## Summary
+
+A Soldier's Play is a play by American playwright Charles Fuller. Set on a US Army installation in the segregation-era South, the play is a loose adaptation of Herman Melville's novella Billy Budd, and follows the murder investigation of the Sergeant in an all-black unit. The play uses a murder mystery to explore the complicated feelings of anger and resentment that some African Americans have toward one another, and the ways in which many black Americans have absorbed white racist attitudes.
+The drama won the 1982 Pulitzer Prize for Drama, among other accolades. It was the basis for a 1984 feature film adaptation, A Soldier's Story, for which Fuller wrote the screenplay.
 
 ## Run
 
@@ -34,27 +301,46 @@ sources:
 | Previewed from | 2019-12-27 |
 | Closed | open-ended |
 | Performances | unknown |
-| Theatre | American Airlines Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | American Airlines Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Captain Charles Taylor | Jerry O'Connell |
-| Captain Richard Davenport | Blair Underwood, Franklin Bongjio |
+| Captain Richard Davenport | Blair Underwood |
+| Captain Richard Davenport | Franklin Bongjio |
 | Captain Wilcox | Lee Aaron Rosen |
 | Corporal Bernard Cobb | Rob Demery |
 | Corporal Ellis | Warner Miller |
-| Lieutenant Byrd | Matthew Goodrich, Nate Mann |
+| Lieutenant Byrd | Matthew Goodrich |
+| Lieutenant Byrd | Nate Mann |
 | Private C.J. Memphis | J Alphonse Nicholson |
 | Private First Class Melvin Peterson | Nnamdi Asomugha |
-| Private James Wilkie | Billy Eugene Jones, Michael Andreaus |
+| Private James Wilkie | Billy Eugene Jones |
+| Private James Wilkie | Michael Andreaus |
 | Private Louis Henson | Mckinley Belcher III |
-| Private Tony Smalls | Jared Grimes, Lorenzo Jackson |
-| Sergeant Vernon C. Waters | David Alan Grier, Howard Overshown |
+| Private Tony Smalls | Jared Grimes |
+| Private Tony Smalls | Lorenzo Jackson |
+| Sergeant Vernon C. Waters | David Alan Grier |
+| Sergeant Vernon C. Waters | Howard Overshown |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -70,25 +356,67 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | lighting design | Alan Lee Hughes |
 | sound design | Dan Moses Schreier |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | set design | Derek McLane |
 
-## Data gaps
+## Box Office
+
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 2019-12-29 |
+| Last report | 2020-03-08 |
+| Total gross | $4,106,324 |
+| Paid attendance | 55,174 |
+| Reported performances | 55 |
+| Average ticket | $74.42 |
+| Average capacity | 95.0% |
+| Best week | 2020-03-08 · $529,469 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
 
 - No closing date recorded.
-- No performance count recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Soldier's Play](https://en.wikipedia.org/wiki/A_Soldier%27s_Play) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

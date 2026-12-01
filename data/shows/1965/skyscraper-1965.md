@@ -1,30 +1,433 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7201"
 title: "Skyscraper"
 slug: "skyscraper-1965"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1965-11-13"
-closing_date: "1966-06-11"
-preview_date: null
-performances: 248
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Lunt-Fontanne Theatre"
-  city: "New York"
-  id: "5047"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1965-11-13"
+  closing: "1966-06-11"
+counts:
+  previews: null
+  performances: 248
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lunt-Fontanne Theatre"
+      city: "New York"
+      start: "1965-11-13"
+      end: "1966-06-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dancer"
+      performer: "Barbara Beck"
+      person_id: "8130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Bill Starr"
+      person_id: "11289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Burt Bier"
+      person_id: "13539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Casper Roos"
+      person_id: "15258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Woman Customer"
+      performer: "Ceil Delli"
+      person_id: "15694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roger Summerhill"
+      performer: "Charles Nelson Reilly"
+      person_id: "16781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Christian Gray"
+      person_id: "17819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Christian Grey"
+      person_id: "17820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Curtis Hood"
+      person_id: "20135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Darrell Notara"
+      person_id: "21317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herbert Bushman"
+      performer: "Dick O'Neill"
+      person_id: "23508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Allerton"
+      performer: "Donald Burr"
+      person_id: "24188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Eleanor Bergquist"
+      person_id: "28981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ellen Graff"
+      person_id: "29934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Gene Gavin"
+      person_id: "37946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Gene Kelton"
+      person_id: "37971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Georgia Creighton"
+      person_id: "39701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Anania"
+      person_id: "56773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgina"
+      performer: "Julie Harris"
+      person_id: "61183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ken Ayers"
+      person_id: "63134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Kent Thomas"
+      person_id: "63527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Lauren Jones"
+      person_id: "65075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte"
+      performer: "Lesley Stewart"
+      person_id: "66628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marilyn Charles"
+      person_id: "73816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Maryann Kerrick"
+      person_id: "76375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Allerton"
+      performer: "Nancy Cushman"
+      person_id: "83450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francesco (Film Sequence)"
+      performer: "Paul Sorvino"
+      person_id: "88004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timothy Bushman"
+      performer: "Peter L Marshall"
+      person_id: "89283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paola (Film Sequence)"
+      performer: "Pola Chapelle"
+      person_id: "90263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Randy Phillips"
+      person_id: "91387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ray Chabeau"
+      person_id: "91479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ray Kirchner"
+      person_id: "91555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Renata Powers"
+      person_id: "92133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanley"
+      performer: "Rex Everhart"
+      person_id: "92318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Richard Korthaze"
+      person_id: "92889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Suzanne France"
+      person_id: "102334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Trudy Carson"
+      person_id: "106251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jazz Musician"
+      performer: "Walter P Brown"
+      person_id: "109239"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "associate conductor"
+      name: "Fred Manzella"
+      person_id: "36536"
+    - department: "music"
+      role: "orchestrator"
+      name: "Fred Werner"
+      person_id: "36710"
+    - department: "music"
+      role: "composer"
+      name: "James Van+Heusen"
+      person_id: "52243"
+    - department: "music"
+      role: "musical director"
+      name: "John Lesko"
+      person_id: "57977"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Marvin Laird"
+      person_id: "75475"
+    - department: "music"
+      role: "lyricist"
+      name: "Sammy Cahn"
+      person_id: "98270"
+    - department: "direction"
+      role: "choreographer"
+      name: "Michael Kidd"
+      person_id: "78848"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Suzanne France"
+      person_id: "102334"
+    - department: "design"
+      role: "assistant to the costume designer"
+      name: "Bill Hargate"
+      person_id: "11143"
+    - department: "design"
+      role: "hair designer"
+      name: "D Rusty Bonaccorso"
+      person_id: "20367"
+    - department: "design"
+      role: "assistant to the scenic and lighting designer"
+      name: "Richard Casler"
+      person_id: "92584"
+    - department: "design"
+      role: "lighting designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "costume designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+  producers:
+    - role: "producer"
+      name: "Ernest H Martin"
+      person_id: "31506"
+  crew:
+    - role: "stage manager"
+      name: "Jack Leigh"
+      person_id: "50413"
+    - role: "assistant stage manager"
+      name: "Merritt Thompson"
+      person_id: "78300"
+    - role: "production stage manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Skyscraper (musical)"
+  url: "https://en.wikipedia.org/wiki/Skyscraper_%28musical%29"
+  pageid: 8740051
+  match_score: 13
+  summary: "Skyscraper is a musical that ran on Broadway in 1965 and 1966.  The book was written by Peter Stone, and the music by Jimmy Van Heusen with lyrics by Sammy Cahn.  Based on the 1945 Elmer Rice play Dream Girl, the Broadway production starred Julie Harris in her first musical."
+  plot: "The story is of Georgina, an antiques dealer who is determined to save her midtown Manhattan brownstone from the bulldozer. The girders of a new skyscraper are stalking her, and she has been offered $165,000 for her Rutherford B. Hayes-era building. When she can manage to stay on track, Georgina is bright in her thinking and staunch in her beliefs. But far too often she strays into a Walter Mitty-like dream world full of funny fantasies with her effete shop assistant."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Skyscraper
 
 *Original musical · opened 13 November 1965 at the Lunt-Fontanne Theatre, New York*
+
+## Summary
+
+Skyscraper is a musical that ran on Broadway in 1965 and 1966.  The book was written by Peter Stone, and the music by Jimmy Van Heusen with lyrics by Sammy Cahn.  Based on the 1945 Elmer Rice play Dream Girl, the Broadway production starred Julie Harris in her first musical.
 
 ## Run
 
@@ -34,15 +437,36 @@ sources:
 | Previewed from | — |
 | Closed | 1966-06-11 |
 | Performances | 248 |
-| Theatre | Lunt-Fontanne Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Lunt-Fontanne Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Charlotte | Lesley Stewart |
-| Dancer | Barbara Beck, Bill Starr, Curtis Hood, Darrell Notara, Ellen Graff, Gene Gavin, Gene Kelton, Kent Thomas, Lauren Jones, Marilyn Charles, Ray Chabeau, Ray Kirchner, Renata Powers, Richard Korthaze, Suzanne France, Trudy Carson |
+| Dancer | Suzanne France |
+| Dancer | Trudy Carson |
+| Dancer | Bill Starr |
+| Dancer | Curtis Hood |
+| Dancer | Darrell Notara |
+| Dancer | Ellen Graff |
+| Dancer | Gene Gavin |
+| Dancer | Gene Kelton |
+| Dancer | Kent Thomas |
+| Dancer | Lauren Jones |
+| Dancer | Marilyn Charles |
+| Dancer | Barbara Beck |
+| Dancer | Ray Chabeau |
+| Dancer | Ray Kirchner |
+| Dancer | Renata Powers |
+| Dancer | Richard Korthaze |
 | Francesco (Film Sequence) | Paul Sorvino |
 | Georgina | Julie Harris |
 | Herbert Bushman | Dick O'Neill |
@@ -52,11 +476,24 @@ sources:
 | Paola (Film Sequence) | Pola Chapelle |
 | Roger Summerhill | Charles Nelson Reilly |
 | Second Woman Customer | Ceil Delli |
-| Singer | Burt Bier, Casper Roos, Christian Gray, Christian Grey, Eleanor Bergquist, Georgia Creighton, John Anania, Ken Ayers, Maryann Kerrick, Randy Phillips |
+| Singer | Burt Bier |
+| Singer | Casper Roos |
+| Singer | Christian Gray |
+| Singer | Christian Grey |
+| Singer | Eleanor Bergquist |
+| Singer | Georgia Creighton |
+| Singer | John Anania |
+| Singer | Ken Ayers |
+| Singer | Maryann Kerrick |
+| Singer | Randy Phillips |
 | Stanley | Rex Everhart |
 | Timothy Bushman | Peter L Marshall |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -104,6 +541,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Phil Friedman |
 | stage manager | Jack Leigh |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -113,17 +554,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on play) | Elmer Rice |
 | theatre owner / operator | Stanley Stahl |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The story is of Georgina, an antiques dealer who is determined to save her midtown Manhattan brownstone from the bulldozer. The girders of a new skyscraper are stalking her, and she has been offered $165,000 for her Rutherford B. Hayes-era building. When she can manage to stay on track, Georgina is bright in her thinking and staunch in her beliefs. But far too often she strays into a Walter Mitty-like dream world full of funny fantasies with her effete shop assistant.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Skyscraper (musical)](https://en.wikipedia.org/wiki/Skyscraper_%28musical%29) (CC BY-SA).

@@ -1,30 +1,307 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315886"
 title: "Counsellor-at-Law"
 slug: "counsellor-at-law-1931"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1931-11-06"
-closing_date: null
-preview_date: null
-performances: 292
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-11-06"
+  closing: null
+counts:
+  previews: null
+  performances: 292
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1931-11-06"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Goldie Rindskopf"
+      performer: "Angela Jacobs"
+      person_id: "4959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Regina Gordon"
+      performer: "Anna Kostant"
+      person_id: "5592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Errand Boy"
+      performer: "Buddy Proctor"
+      person_id: "13436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie Green"
+      performer: "Constance McKay"
+      person_id: "19585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Sandler"
+      performer: "Conway Washburne"
+      person_id: "19658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Dwight, Jr."
+      performer: "David Vivian"
+      person_id: "22383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lillian Larue"
+      performer: "Dorothy Dodge"
+      person_id: "25025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francis Clark Baird"
+      performer: "Elmer Brown"
+      person_id: "30147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zedorah Chapman"
+      performer: "Gladys Feldman"
+      person_id: "40770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles McFadden"
+      performer: "J Hammond Dailey"
+      person_id: "49494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Stout Man"
+      performer: "Jack Collins"
+      person_id: "50153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy Darwin"
+      performer: "Jack Leslie"
+      person_id: "50420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Woman"
+      performer: "Jane Hamilton"
+      person_id: "52600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lena Simon"
+      performer: "Jennie Moscowitz"
+      person_id: "54472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johann Breitstein"
+      performer: "John M Qualen"
+      person_id: "58027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Dwight, Jr."
+      performer: "June Cox"
+      person_id: "61402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Susskind"
+      performer: "Lester Salkow"
+      person_id: "66867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cora Simon"
+      performer: "Louise Prussing"
+      person_id: "69584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah Becker"
+      performer: "Malka Kornstein"
+      person_id: "71807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Becker"
+      performer: "Martin Wolfson"
+      person_id: "75392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herbert Howard Weinberg"
+      performer: "Marvin Kline"
+      person_id: "75470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Simon"
+      performer: "Ned Glass"
+      person_id: "84041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Simon"
+      performer: "Paul Muni"
+      person_id: "87860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John P. Tedesco"
+      performer: "Sam Bonnell"
+      person_id: "98037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter J. Malone"
+      performer: "T H Manning"
+      person_id: "102785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Tall Man"
+      performer: "Victor Wolfson"
+      person_id: "107265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bootblack"
+      performer: "William Vaughn"
+      person_id: "111636"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Elmer Rice"
+      person_id: "30168"
+    - department: "design"
+      role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers: []
+  crew:
+    - role: "stage manager"
+      name: "Elmer Brown"
+      person_id: "30147"
+    - role: "assistant stage manager"
+      name: "Victor Wolfson"
+      person_id: "107265"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Counsellor at Law"
+  url: "https://en.wikipedia.org/wiki/Counsellor_at_Law"
+  pageid: 10377101
+  match_score: 9
+  summary: "Counsellor at Law is a 1933 American pre-Code drama film directed by William Wyler. The screenplay by Elmer Rice is based on his 1931 Broadway play of the same title."
+  plot: "The story focuses on several days in a critical juncture in the life of George Simon, who rose from his humble roots in a poor Jewish ghetto on the Lower East Side of Manhattan to become a shrewd, highly successful attorney. Earlier in his career, he allowed a guilty client to perjure himself on the witness stand because he believed the man could be rehabilitated if freed. Rival lawyer Francis Clark Baird has learned about the incident and is threatening to expose George, which will lead to his disbarment. The possibility of a public scandal horrifies his socialite wife Cora, who plans to flee to Europe with Roy Darwin. Devastated by his wife's infidelity, George is about to leap from the window of his office in the Empire State Building when his secretary Regina, who is in love with him, comes to his rescue."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Counsellor-at-Law
 
 *Original play · opened 06 November 1931 at the Plymouth Theatre, New York*
+
+## Summary
+
+Counsellor at Law is a 1933 American pre-Code drama film directed by William Wyler. The screenplay by Elmer Rice is based on his 1931 Broadway play of the same title.
 
 ## Run
 
@@ -34,8 +311,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 292 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -63,12 +346,21 @@ sources:
 | Lillian Larue | Dorothy Dodge |
 | Peter J. Malone | T H Manning |
 | Regina Gordon | Anna Kostant |
-| Richard Dwight, Jr. | David Vivian, June Cox |
+| Richard Dwight, Jr. | David Vivian |
+| Richard Dwight, Jr. | June Cox |
 | Roy Darwin | Jack Leslie |
 | Sarah Becker | Malka Kornstein |
 | Zedorah Chapman | Gladys Feldman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -96,24 +388,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Victor Wolfson |
 | stage manager | Elmer Brown |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Elmer Rice |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The story focuses on several days in a critical juncture in the life of George Simon, who rose from his humble roots in a poor Jewish ghetto on the Lower East Side of Manhattan to become a shrewd, highly successful attorney. Earlier in his career, he allowed a guilty client to perjure himself on the witness stand because he believed the man could be rehabilitated if freed. Rival lawyer Francis Clark Baird has learned about the incident and is threatening to expose George, which will lead to his disbarment. The possibility of a public scandal horrifies his socialite wife Cora, who plans to flee to Europe with Roy Darwin. Devastated by his wife's infidelity, George is about to leap from the window of his office in the Empire State Building when his secretary Regina, who is in love with him, comes to his rescue.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Counsellor at Law](https://en.wikipedia.org/wiki/Counsellor_at_Law) (CC BY-SA).

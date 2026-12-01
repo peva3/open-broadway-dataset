@@ -1,25 +1,317 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320609"
 title: "Love's Old Sweet Song"
 slug: "love-s-old-sweet-song-1940"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1940-05-02"
-closing_date: "1940-06-08"
-preview_date: null
-performances: 44
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1940-05-02"
+  closing: "1940-06-08"
+counts:
+  previews: null
+  performances: 44
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1940-05-02"
+      end: "1940-06-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "David F. Windmore"
+      performer: "Alan Hewitt"
+      person_id: "1839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stylianos Americanos, 41"
+      performer: "Alan Reed"
+      person_id: "1916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Demetrios"
+      performer: "Angi O Poulos"
+      person_id: "5033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Selma Yearling"
+      performer: "Ardele Hastings"
+      person_id: "6493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cabot Yearling"
+      performer: "Arthur Hunnicutt"
+      person_id: "7080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Velma Yearling"
+      performer: "Barbara Hastings"
+      person_id: "8247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsa Wax"
+      performer: "Beatrice Newport"
+      person_id: "8851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lemmie Yearling"
+      performer: "Bob White"
+      person_id: "12178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maud Yearling"
+      performer: "Carol Esa"
+      person_id: "14711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leona Yearling, 44"
+      performer: "Doro Merande"
+      person_id: "24786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mae Yearling"
+      performer: "Eleanor Drexler"
+      person_id: "29024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Yearling"
+      performer: "Eric Roberts"
+      person_id: "31235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newton Yearling, 19"
+      performer: "Eugene Fitts"
+      person_id: "32349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Harris"
+      performer: "George Travell"
+      person_id: "39498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilbur Yearling"
+      performer: "Gerald Matthews"
+      person_id: "39907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff"
+      performer: "Howard Freeman"
+      person_id: "47408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jesse Yearling"
+      performer: "Jackie Ayers"
+      person_id: "50784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Flora"
+      performer: "James S Elliott"
+      person_id: "52115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Hamilton, 44"
+      performer: "Jessie Royce Landis"
+      person_id: "55297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daniel Hough"
+      performer: "John A Regan"
+      person_id: "56727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pericles Americanos, 61"
+      performer: "John Economides"
+      person_id: "57366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Oliver"
+      performer: "Lloyd Gough"
+      person_id: "68230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ella Yearling"
+      performer: "Mae Grimes"
+      person_id: "71541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Yearling"
+      performer: "Michael Artist"
+      person_id: "78427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Smith"
+      performer: "Nick Dennis"
+      person_id: "84660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Yearling"
+      performer: "Patricia Roe"
+      person_id: "87104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy Yearling"
+      performer: "Patsy O'Shea"
+      person_id: "87314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgie Americanos"
+      performer: "Peter Fernandez"
+      person_id: "89141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al Yearling"
+      performer: "Thomas Jordan"
+      person_id: "104576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barnaby Gaul, 51"
+      performer: "Walter Huston"
+      person_id: "109124"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Paul Bowles"
+      person_id: "87470"
+    - department: "direction"
+      role: "director (staging)"
+      name: "William Saroyan"
+      person_id: "111452"
+    - department: "design"
+      role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+  producers:
+    - role: "producer"
+      name: "Guild"
+      person_id: "103933"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Love's Old Sweet Song
@@ -34,8 +326,14 @@ sources:
 | Previewed from | — |
 | Closed | 1940-06-08 |
 | Performances | 44 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -72,7 +370,11 @@ sources:
 | Velma Yearling | Barbara Hastings |
 | Wilbur Yearling | Gerald Matthews |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -98,24 +400,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Guild |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | William Saroyan |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

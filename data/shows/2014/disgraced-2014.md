@@ -1,30 +1,302 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-331034"
 title: "Disgraced"
 slug: "disgraced-2014"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2014-10-23"
-closing_date: "2015-03-01"
-preview_date: "2014-09-27"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2014-09-27"
+  opening: "2014-10-23"
+  closing: "2015-03-01"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "2014-10-23"
+      end: "2015-03-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Isaac"
+      performer: "Benim Foster"
+      person_id: "9369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abe"
+      performer: "Danny Ashok"
+      person_id: "21144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emily"
+      performer: "Gretchen Mol"
+      person_id: "42079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amir"
+      performer: "Hari Dhillon"
+      person_id: "43168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isaac"
+      performer: "Josh Radnor"
+      person_id: "60322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jori"
+      performer: "Karen Pittman"
+      person_id: "61826"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "producer (managing director, lincoln center theater)"
+      name: "Adam Siegel"
+      person_id: "824"
+    - department: "direction"
+      role: "producer (producing artistic director, lincoln center theater)"
+      name: "Andre Bishop"
+      person_id: "4519"
+    - department: "direction"
+      role: "director"
+      name: "Kimberly Senior"
+      person_id: "63862"
+    - department: "design"
+      role: "costume design"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "sound design"
+      name: "Jill DuBoff"
+      person_id: "55379"
+    - department: "design"
+      role: "lighting design"
+      name: "Ken Posner"
+      person_id: "63215"
+  producers:
+    - role: "associate producer"
+      name: "Gregg Christenson"
+      person_id: "41932"
+    - role: "executive producer"
+      name: "Marisa Sechrest"
+      person_id: "74265"
+    - role: "producer"
+      name: "Richard Winkler"
+      person_id: "93268"
+  crew: []
+  orchestra:
+    - instrument: "producer (chairman, the shubert organization)"
+      performer: "Philip J Smith"
+      person_id: "89752"
+      chair: null
+    - instrument: "producer (president, the shubert organization)"
+      performer: "Robert E Wankel"
+      person_id: "94036"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2014-09-28"
+  last_week: "2015-03-01"
+  weeks: 23
+  total_gross: 8534968
+  total_attendance: 114762
+  total_performances: 149
+  average_ticket: 74.37
+  average_capacity_pct: 71.6
+  best_week: "2014-11-09"
+  best_week_gross: 512646
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2014-09-28"
+      gross: 100824
+      attendance: 1583
+      capacity_pct: 86.22
+      performances: 0
+    - week: "2014-10-05"
+      gross: 292989
+      attendance: 4674
+      capacity_pct: 72.74
+      performances: 0
+    - week: "2014-10-12"
+      gross: 319485
+      attendance: 5137
+      capacity_pct: 79.94
+      performances: 0
+    - week: "2014-10-19"
+      gross: 352737
+      attendance: 6002
+      capacity_pct: 81.73
+      performances: 0
+    - week: "2014-10-26"
+      gross: 362147
+      attendance: 5990
+      capacity_pct: 81.56
+      performances: 5
+    - week: "2014-11-02"
+      gross: 408008
+      attendance: 5538
+      capacity_pct: 75.41
+      performances: 8
+    - week: "2014-11-09"
+      gross: 512646
+      attendance: 6500
+      capacity_pct: 88.51
+      performances: 8
+    - week: "2014-11-16"
+      gross: 471373
+      attendance: 5569
+      capacity_pct: 75.83
+      performances: 8
+    - week: "2014-11-23"
+      gross: 433598
+      attendance: 5212
+      capacity_pct: 70.97
+      performances: 8
+    - week: "2014-11-30"
+      gross: 412694
+      attendance: 5009
+      capacity_pct: 68.21
+      performances: 8
+    - week: "2014-12-07"
+      gross: 410321
+      attendance: 4883
+      capacity_pct: 66.49
+      performances: 8
+    - week: "2014-12-14"
+      gross: 415019
+      attendance: 4841
+      capacity_pct: 65.92
+      performances: 8
+    - week: "2014-12-21"
+      gross: 332589
+      attendance: 3873
+      capacity_pct: 52.74
+      performances: 8
+    - week: "2014-12-28"
+      gross: 393371
+      attendance: 4809
+      capacity_pct: 65.48
+      performances: 8
+    - week: "2015-01-04"
+      gross: 386752
+      attendance: 5737
+      capacity_pct: 78.12
+      performances: 8
+    - week: "2015-01-11"
+      gross: 382854
+      attendance: 5146
+      capacity_pct: 70.07
+      performances: 8
+    - week: "2015-01-18"
+      gross: 404998
+      attendance: 5238
+      capacity_pct: 71.32
+      performances: 8
+    - week: "2015-01-25"
+      gross: 360932
+      attendance: 4928
+      capacity_pct: 67.1
+      performances: 8
+    - week: "2015-02-01"
+      gross: 348413
+      attendance: 4911
+      capacity_pct: 66.87
+      performances: 8
+    - week: "2015-02-08"
+      gross: 333741
+      attendance: 4633
+      capacity_pct: 63.09
+      performances: 8
+    - week: "2015-02-15"
+      gross: 351175
+      attendance: 4647
+      capacity_pct: 63.28
+      performances: 8
+    - week: "2015-02-22"
+      gross: 333065
+      attendance: 4586
+      capacity_pct: 62.45
+      performances: 8
+    - week: "2015-03-01"
+      gross: 415237
+      attendance: 5316
+      capacity_pct: 72.39
+      performances: 8
+wikipedia:
+  title: "Disgraced"
+  url: "https://en.wikipedia.org/wiki/Disgraced"
+  pageid: 39215179
+  match_score: 9
+  summary: "Disgraced (2012) is the first stage play by playwright, novelist, and screenwriter Ayad Akhtar. It premiered in Chicago and has had Off-Broadway and Off West End engagements. The play, which won the 2013 Pulitzer Prize for Drama, opened on Broadway at the Lyceum Theater on October 23, 2014. Disgraced has also been recognized with a 2012 Joseph Jefferson Award for New Work – Play or Musical and a 2013 Obie Award for Playwriting. The 2014 Broadway transfer earned a nomination for the Tony Award for Best Play in 2015.\nThe 90-minute play, in one act, is centered on sociopolitical themes such as Islamophobia and the self-identity of Muslim-American citizens. It explores a dinner party among four people with very different backgrounds. As discussion turns to politics and religion, the mood quickly becomes heated. Described as a \"combustible powder keg of identity politics,\" the play depicts racial and ethnic prejudices that \"secretly persist in even the most progressive cultural circles.\" It also depicts the challenge for upwardly mobile Muslim Americans in post-9/11 America. Productions have included performances by Aasif Mandvi and Erik Jensen."
+  plot: "Lawyer Amir Kapoor and his wife Emily host a dinner in their Upper East Side apartment in New York. Amir is an American-born, Muslim-raised lawyer, who works on Manhattan mergers and acquisitions. Emily is an up-and-coming artist who focuses on Islamic themes in her art. Amir has cast aside much of his Muslim heritage for the sake of his career and serves as Emily's muse. She has an affinity for Islamic artistic traditions. \nPrior to the dinner, Amir, who is on the partner track, has become involved in a controversial case. Amir's assimilated nephew, Abe (born Hussein Malik), has concerns regarding the propriety of the arrest of a local imam who is imprisoned on charges that may be trumped-up of financing terrorist-supporting groups. Amir questions whether it is religious persecution. Emily encourages the reluctant Amir to appear in court in support of the imam; although he is in an unofficial capacity, his name is mentioned in The New York Times. \nThe case becomes dinner conversation when Amir hosts Jory, a colleague from work, and her Jewish husband, Isaac, who is Emily's art dealer. In all, the dinner table assembly includes an ex-Muslim, an African American, a Jew and a WASP discussing the topic of religious faith. The conversation touches upon \"Islamic and Judaic tradition, the Quran and the Talmud, racial profiling and September 11 and the Taliban and Mahmoud Ahmadinejad and Benjamin Netanyahu\" as tensions mount. \nWhen Amir admits he felt a \"blush of pride\" on September 11, and holds secret animosity toward Israel, his friends are disgusted. Jory and Amir leave the apartment to get a bottle of champagne. It is revealed that Isaac and Emily have had an affair in the past, and that he is secretly in love with her. Jory and Amir return just as Isaac is about to kiss Emily. \nIt is revealed that Jory has been selected as partner in the law firm over Amir, in part because he attended the imam's trial. Enraged, Amir discredits Jory using an ethnic slur. Jory and Isaac depart, with the status of their relationship uncertain following the revelation of Isaac's infidelity. When Emily confesses her affair with Isaac, Amir beats her. Abe stumbles into the apartment and finds his uncle standing over her. \nThe play jumps ahead a period of time. Amir is packing his belongings and preparing to leave the apartment. Emily brings Abe over for legal advice. He was questioned by the FBI after his friend expressed a jihadist sentiment at a Starbucks cafe. Amir warns Abe to be more cautious, but Abe blows up, saying that the West has \"disgraced\" Islam, but that they will take it all back one day. He storms out. Amir tries to reconcile with Emily, but she leaves."
+  awards_text: "The Chicago production received four Joseph Jefferson Awards nominations for the August 1, 2011, and July 31, 2012, theatrical productions season on August 21. Disgraced was recognized as the Best New Work – Play or Musical on October 15, 2012.\nIn its description of the play, the 2013 Pulitzer Prize for Drama committee described it as \"a moving play that depicts a successful corporate lawyer painfully forced to consider why he has for so long camouflaged his Pakistani Muslim heritage.\" The Pulitzer jury was headed by The Washington Post's theater critic Peter Marks. Playwright Donald Margulies, Princeton University professor Jill Dolan, critic John Fleming and critic Alexis Soloski were also on the jury.\nOn April 3, Aasif Mandvi earned a 2013 Lucille Lortel Award nomination for Outstanding Lead Actor.  On April 22 Ayad Akhtar received an Outer Critics Circle Award nomination for the John Gassner Award. Akhtar won a 2013 Obie Award for Playwriting on May 20. On May 8, the production was nominated for a 2013 Off-Broadway Alliance Award for Best New Play. It lost to Vanya and Sonia and Masha and Spike on May 21.\nOn April 28, 2015, the Broadway production was nominated for the Tony Award for Best Play at the 69th Tony Awards."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Disgraced
 
 *Original play · opened 23 October 2014 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+Disgraced (2012) is the first stage play by playwright, novelist, and screenwriter Ayad Akhtar. It premiered in Chicago and has had Off-Broadway and Off West End engagements. The play, which won the 2013 Pulitzer Prize for Drama, opened on Broadway at the Lyceum Theater on October 23, 2014. Disgraced has also been recognized with a 2012 Joseph Jefferson Award for New Work – Play or Musical and a 2013 Obie Award for Playwriting. The 2014 Broadway transfer earned a nomination for the Tony Award for Best Play in 2015.
+The 90-minute play, in one act, is centered on sociopolitical themes such as Islamophobia and the self-identity of Muslim-American citizens. It explores a dinner party among four people with very different backgrounds. As discussion turns to politics and religion, the mood quickly becomes heated. Described as a "combustible powder keg of identity politics," the play depicts racial and ethnic prejudices that "secretly persist in even the most progressive cultural circles." It also depicts the challenge for upwardly mobile Muslim Americans in post-9/11 America. Productions have included performances by Aasif Mandvi and Erik Jensen.
 
 ## Run
 
@@ -34,8 +306,14 @@ sources:
 | Previewed from | 2014-09-27 |
 | Closed | 2015-03-01 |
 | Performances | unknown |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,10 +322,19 @@ sources:
 | Abe | Danny Ashok |
 | Amir | Hari Dhillon |
 | Emily | Gretchen Mol |
-| Isaac | Benim Foster, Josh Radnor |
+| Isaac | Josh Radnor |
+| Isaac | Benim Foster |
 | Jori | Karen Pittman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -74,6 +361,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general manager | Allan Williams |
 | producer | Richard Winkler |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
 ## Orchestra
 
 | Role | Person |
@@ -89,17 +380,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Ayad Akhtar |
 | set design | John Lee Beatty |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 23 |
+| First report | 2014-09-28 |
+| Last report | 2015-03-01 |
+| Total gross | $8,534,968 |
+| Paid attendance | 114,762 |
+| Reported performances | 149 |
+| Average ticket | $74.37 |
+| Average capacity | 71.6% |
+| Best week | 2014-11-09 · $512,646 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Lawyer Amir Kapoor and his wife Emily host a dinner in their Upper East Side apartment in New York. Amir is an American-born, Muslim-raised lawyer, who works on Manhattan mergers and acquisitions. Emily is an up-and-coming artist who focuses on Islamic themes in her art. Amir has cast aside much of his Muslim heritage for the sake of his career and serves as Emily's muse. She has an affinity for Islamic artistic traditions. 
+Prior to the dinner, Amir, who is on the partner track, has become involved in a controversial case. Amir's assimilated nephew, Abe (born Hussein Malik), has concerns regarding the propriety of the arrest of a local imam who is imprisoned on charges that may be trumped-up of financing terrorist-supporting groups. Amir questions whether it is religious persecution. Emily encourages the reluctant Amir to appear in court in support of the imam; although he is in an unofficial capacity, his name is mentioned in The New York Times. 
+The case becomes dinner conversation when Amir hosts Jory, a colleague from work, and her Jewish husband, Isaac, who is Emily's art dealer. In all, the dinner table assembly includes an ex-Muslim, an African American, a Jew and a WASP discussing the topic of religious faith. The conversation touches upon "Islamic and Judaic tradition, the Quran and the Talmud, racial profiling and September 11 and the Taliban and Mahmoud Ahmadinejad and Benjamin Netanyahu" as tensions mount. 
+When Amir admits he felt a "blush of pride" on September 11, and holds secret animosity toward Israel, his friends are disgusted. Jory and Amir leave the apartment to get a bottle of champagne. It is revealed that Isaac and Emily have had an affair in the past, and that he is secretly in love with her. Jory and Amir return just as Isaac is about to kiss Emily. 
+It is revealed that Jory has been selected as partner in the law firm over Amir, in part because he attended the imam's trial. Enraged, Amir discredits Jory using an ethnic slur. Jory and Isaac depart, with the status of their relationship uncertain following the revelation of Isaac's infidelity. When Emily confesses her affair with Isaac, Amir beats her. Abe stumbles into the apartment and finds his uncle standing over her. 
+The play jumps ahead a period of time. Amir is packing his belongings and preparing to leave the apartment. Emily brings Abe over for legal advice. He was questioned by the FBI after his friend expressed a jihadist sentiment at a Starbucks cafe. Amir warns Abe to be more cautious, but Abe blows up, saying that the West has "disgraced" Islam, but that they will take it all back one day. He storms out. Amir tries to reconcile with Emily, but she leaves.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Disgraced](https://en.wikipedia.org/wiki/Disgraced) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

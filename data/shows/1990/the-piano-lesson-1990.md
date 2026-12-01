@@ -1,30 +1,442 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323963"
 title: "The Piano Lesson"
 slug: "the-piano-lesson-1990"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1990-04-16"
-closing_date: "1991-01-27"
-preview_date: null
-performances: 328
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Walter Kerr Theatre"
-  city: "New York"
-  id: "5537"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1990-04-16"
+  closing: "1991-01-27"
+counts:
+  previews: null
+  performances: 328
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Walter Kerr Theatre"
+      city: "New York"
+      start: "1990-04-16"
+      end: "1991-01-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Maretha"
+      performer: "Apryl R Foster"
+      person_id: "6424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doaker"
+      performer: "Carl Gordon"
+      person_id: "14278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy Willie"
+      performer: "Charles S Dutton"
+      person_id: "16932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wining Boy"
+      performer: "Danny Robinson Clark"
+      person_id: "21198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maretha"
+      performer: "Khanya Mkhize"
+      person_id: "63746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Berniece"
+      performer: "Kim Staunton"
+      person_id: "63825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace"
+      performer: "Lisa Gay Hamilton"
+      person_id: "67985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wining Boy"
+      performer: "Lou Myers"
+      person_id: "68917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lymon"
+      performer: "Rocky Carroll"
+      person_id: "95247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Berniece"
+      performer: "S Epatha Merkerson"
+      person_id: "97603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lymon"
+      performer: "Samuel L Jackson"
+      person_id: "98369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Avery"
+      performer: "Tommy Hollis"
+      person_id: "105732"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Dwight D Andrews"
+      person_id: "25972"
+    - department: "direction"
+      role: "director"
+      name: "Lloyd Richards"
+      person_id: "68260"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "lighting designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "costume designer"
+      name: "Constanza Romero"
+      person_id: "19637"
+    - department: "design"
+      role: "sound designer"
+      name: "Tom Clark"
+      person_id: "105334"
+  producers:
+    - role: "executive producer"
+      name: "Benjamin Mordecai"
+      person_id: "9428"
+    - role: "producer (in association with)"
+      name: "Theatre"
+      person_id: "41224"
+    - role: "associate producer"
+      name: "Stephen J Albert"
+      person_id: "101297"
+    - role: "producer"
+      name: "Yale Repertory Theatre"
+      person_id: "112215"
+  crew:
+    - role: "production stage manager"
+      name: "Karen L Carpenter"
+      person_id: "61800"
+    - role: "stage manager"
+      name: "Russell W Johnson"
+      person_id: "97009"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1990-04-15"
+  last_week: "1991-01-27"
+  weeks: 42
+  total_gross: 6396570
+  total_attendance: 259106
+  total_performances: 328
+  average_ticket: 24.69
+  average_capacity_pct: 81.3
+  best_week: "1990-05-27"
+  best_week_gross: 197507
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1990-04-15"
+      gross: 119320
+      attendance: 6044
+      capacity_pct: 79.61
+      performances: 0
+    - week: "1990-04-22"
+      gross: 132493
+      attendance: 6158
+      capacity_pct: 81.11
+      performances: 8
+    - week: "1990-04-29"
+      gross: 153038
+      attendance: 7280
+      capacity_pct: 95.89
+      performances: 8
+    - week: "1990-05-06"
+      gross: 159272
+      attendance: 7335
+      capacity_pct: 96.61
+      performances: 8
+    - week: "1990-05-13"
+      gross: 169026
+      attendance: 6951
+      capacity_pct: 91.56
+      performances: 8
+    - week: "1990-05-20"
+      gross: 183008
+      attendance: 7167
+      capacity_pct: 94.4
+      performances: 8
+    - week: "1990-05-27"
+      gross: 197507
+      attendance: 7122
+      capacity_pct: 93.81
+      performances: 8
+    - week: "1990-06-03"
+      gross: 169078
+      attendance: 6245
+      capacity_pct: 82.26
+      performances: 8
+    - week: "1990-06-10"
+      gross: 187587
+      attendance: 6768
+      capacity_pct: 89.15
+      performances: 8
+    - week: "1990-06-17"
+      gross: 197062
+      attendance: 6840
+      capacity_pct: 90.09
+      performances: 8
+    - week: "1990-06-24"
+      gross: 195272
+      attendance: 6987
+      capacity_pct: 92.03
+      performances: 8
+    - week: "1990-07-01"
+      gross: 183641
+      attendance: 6752
+      capacity_pct: 88.94
+      performances: 8
+    - week: "1990-07-08"
+      gross: 156755
+      attendance: 6436
+      capacity_pct: 84.77
+      performances: 8
+    - week: "1990-07-15"
+      gross: 183626
+      attendance: 7116
+      capacity_pct: 93.73
+      performances: 8
+    - week: "1990-07-22"
+      gross: 167228
+      attendance: 6771
+      capacity_pct: 89.19
+      performances: 8
+    - week: "1990-07-29"
+      gross: 168796
+      attendance: 7001
+      capacity_pct: 92.22
+      performances: 8
+    - week: "1990-08-05"
+      gross: 145295
+      attendance: 5759
+      capacity_pct: 75.86
+      performances: 8
+    - week: "1990-08-12"
+      gross: 155241
+      attendance: 6453
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1990-08-19"
+      gross: 150310
+      attendance: 6182
+      capacity_pct: 81.43
+      performances: 8
+    - week: "1990-08-26"
+      gross: 144359
+      attendance: 6220
+      capacity_pct: 81.93
+      performances: 8
+    - week: "1990-09-02"
+      gross: 134658
+      attendance: 6090
+      capacity_pct: 80.22
+      performances: 8
+    - week: "1990-09-09"
+      gross: 117584
+      attendance: 5071
+      capacity_pct: 66.79
+      performances: 8
+    - week: "1990-09-16"
+      gross: 143864
+      attendance: 5834
+      capacity_pct: 76.84
+      performances: 8
+    - week: "1990-09-23"
+      gross: 133863
+      attendance: 5749
+      capacity_pct: 75.72
+      performances: 8
+    - week: "1990-09-30"
+      gross: 148007
+      attendance: 6373
+      capacity_pct: 83.94
+      performances: 8
+    - week: "1990-10-07"
+      gross: 165529
+      attendance: 6310
+      capacity_pct: 83.11
+      performances: 8
+    - week: "1990-10-14"
+      gross: 159468
+      attendance: 6074
+      capacity_pct: 80.01
+      performances: 8
+    - week: "1990-10-21"
+      gross: 151673
+      attendance: 5767
+      capacity_pct: 75.96
+      performances: 8
+    - week: "1990-10-28"
+      gross: 144724
+      attendance: 5694
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1990-11-04"
+      gross: 120627
+      attendance: 4784
+      capacity_pct: 63.01
+      performances: 8
+    - week: "1990-11-11"
+      gross: 141143
+      attendance: 5671
+      capacity_pct: 74.7
+      performances: 8
+    - week: "1990-11-18"
+      gross: 136628
+      attendance: 5938
+      capacity_pct: 78.21
+      performances: 8
+    - week: "1990-11-25"
+      gross: 144351
+      attendance: 5241
+      capacity_pct: 69.03
+      performances: 8
+    - week: "1990-12-02"
+      gross: 136663
+      attendance: 5507
+      capacity_pct: 72.54
+      performances: 8
+    - week: "1990-12-09"
+      gross: 132362
+      attendance: 5387
+      capacity_pct: 70.96
+      performances: 8
+    - week: "1990-12-16"
+      gross: 117875
+      attendance: 5241
+      capacity_pct: 69.03
+      performances: 8
+    - week: "1990-12-23"
+      gross: 107553
+      attendance: 5105
+      capacity_pct: 67.24
+      performances: 8
+    - week: "1990-12-30"
+      gross: 183621
+      attendance: 6681
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1991-01-06"
+      gross: 123592
+      attendance: 5250
+      capacity_pct: 69.15
+      performances: 8
+    - week: "1991-01-13"
+      gross: 120952
+      attendance: 5221
+      capacity_pct: 68.77
+      performances: 8
+    - week: "1991-01-20"
+      gross: 141664
+      attendance: 5981
+      capacity_pct: 78.78
+      performances: 8
+    - week: "1991-01-27"
+      gross: 172255
+      attendance: 6550
+      capacity_pct: 86.28
+      performances: 8
+wikipedia:
+  title: "The Piano Lesson"
+  url: "https://en.wikipedia.org/wiki/The_Piano_Lesson"
+  pageid: 1129093
+  match_score: 9
+  summary: "The Piano Lesson is a 1987 play by American playwright August Wilson. It is the fourth play in Wilson's The Pittsburgh Cycle. Wilson began writing this play by playing with the various answers regarding the possibility of \"acquir[ing] a sense of self-worth by denying one's past\". The Piano Lesson received the 1990 Pulitzer Prize for Drama, and earned five nominations at the 44th Tony Awards.\nA Romare Bearden painting, The Piano Lesson, inspired Wilson to write a play featuring a strong female character to confront African-American history, paralleling Troy in earlier Fences. However, on finishing his play, Wilson found the ending to stray from the empowered female character as well as from the question regarding self-worth. What The Piano Lesson finally seems to ask is: \"What do you do with your legacy, and how do you best put it to use?\"\nSet in 1936 Pittsburgh during the aftermath of the Great Depression, The Piano Lesson follows the lives of the Charles family in the Doaker Charles household and an heirloom, the family piano, which is decorated with designs carved by an enslaved ancestor. The play focuses on the arguments between a brother and a sister who have different ideas …"
+  plot: "Scene 1: Boy Willie and Lymon arrive in Pittsburgh, Pennsylvania, from Mississippi and enter the Charles' household at five in the morning. They have brought a truck of watermelons to sell. Against Doaker's advice, Boy Willie wakes his sister Berniece, and tells her of Sutter's death. Berniece accuses Boy Willie of shoving Sutter down a well, and she asks him to leave. Instead, Boy Willie wakes Berniece's daughter, Maretha, causing Berniece to run back up the stairs where she sees Sutter's ghost. Lymon notices the piano which Willie intends to sell to buy Sutter's land. Doaker insists that Berniece will not sell the piano, because she refused to sell when Avery brought a buyer to the house. Willie insists that he will convince her. Maretha comes downstairs, and Willie asks her to play the piano. She plays the beginning of a few simple tunes, and he answers her song with a boogie-woogie. Berniece enters with Avery, and Willie asks whether she still has the prospective buyer's name, explaining he came to Pittsburgh to sell the piano. Berniece refuses to listen and walks out.\nScene 2: Wining Boy and Doaker talk in the kitchen when Boy Willie and Lymon enter and claim to have located the piano buyer. Willie's uncles warn him that Sutter will cheat him but Boy Willie refuses to listen. The story behind Lymon and Boy Willie's term in Parchman Prison Farm is revealed. Lymon and Willie both gather different perspectives from their experiences. Lymon wants to flee to the North where he will be better treated, while Willie feels that whites only treat blacks badly if the blacks do not try to stop them. They ask Wining Boy to play the piano, but instead he explains that being seen as nothing more than a piano player became a burden. Doaker then tells the story of the piano's history. Generations earlier, Sutter, their family's slave-owner, broke up a family by selling a mother and child to pay for the piano which he bought for his wife as an anniversary present. The wife was happy with the piano but missed having the slaves, so Sutter had that family's husband/father (who was a carpenter and too valuable to sell), carve their likenesses on the piano. He carved likenesses of his entire history on the piano. In 1911, Boy Willie's father stole the piano from the Sutters; in retaliation he was killed. Willie declares that these are stories of the past and that the piano should now be put to good use. Willie and Lymon attempt to move the piano to test its weight. As soon as they try to move it, Sutter's ghost is heard. Berniece tells Willie to stop and informs him that he is selling his soul for money. Willie refutes her, Berniece blames Crawley's death on Willie, and the two engage in a fight. Upstairs, Maretha is confronted by the ghosts, and she screams in terror.\n\nScene 1: Doaker and Wining Boy are again together in the house alone. Doaker confesses that he saw Sutter's ghost playing the piano and feels that Berniece should discard the piano so as to prevent spirits from traumatizing the Charles family. Wining Boy disagrees. Lymon and Willie walk into the room after a watermelon sale. Wining Boy sells his suit and shoes to Lymon, promising its swooning effects on women. Both Lymon and Willie leave the house in hot pursuit of women.\nScene 2: Later that day as Berniece is preparing for her bath, Avery enters and proposes that Berniece should open up and let go. He tells her that she cannot continue to live her life with Crawley's memory shut inside her. Berniece changes the topic and asks Avery to bless the house, hoping to destroy the spirit of the Sutter ghost. Avery then brings up the piano and tells Berniece she should learn to not be afraid of her family's spirits and play it again. Berniece breaks down her story of her mother's tears and blood mingled with her father's soul on the piano and refuses to open her wounds for everyone to see.\nScenes 3–5: Boy Willie enters the Charles house with Grace and begins to fool around on the …"
+  awards_text: "On April 3, 2013, the production earned six Lucille Lortel Award nominations, winning in four categories on May 5. On April 23, the Off-Broadway production was recognized with Drama League Award nominations for Outstanding Revival of a Broadway or Off-Broadway Play and with two Distinguished Performance Award nominations, but failed to win any awards. The production received an Outer Critics Circle Award nomination. The play earned three 58th Drama Desk Award nominations. On May 7, the show earned a Theatre World Award for Best Debut Performance to be presented on June 3.\nDirden won a 2013 Obie Award for Performance on May 20, while Santiago-Hudson won one for Direction. On May 8, the production was nominated for a 2013 Off-Broadway Alliance Award for Best Play Revival. It was announced as the winner on May 21."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Piano Lesson
 
 *Original play · opened 16 April 1990 at the Walter Kerr Theatre, New York*
+
+## Summary
+
+The Piano Lesson is a 1987 play by American playwright August Wilson. It is the fourth play in Wilson's The Pittsburgh Cycle. Wilson began writing this play by playing with the various answers regarding the possibility of "acquir[ing] a sense of self-worth by denying one's past". The Piano Lesson received the 1990 Pulitzer Prize for Drama, and earned five nominations at the 44th Tony Awards.
+A Romare Bearden painting, The Piano Lesson, inspired Wilson to write a play featuring a strong female character to confront African-American history, paralleling Troy in earlier Fences. However, on finishing his play, Wilson found the ending to stray from the empowered female character as well as from the question regarding self-worth. What The Piano Lesson finally seems to ask is: "What do you do with your legacy, and how do you best put it to use?"
+Set in 1936 Pittsburgh during the aftermath of the Great Depression, The Piano Lesson follows the lives of the Charles family in the Doaker Charles household and an heirloom, the family piano, which is decorated with designs carved by an enslaved ancestor. The play focuses on the arguments between a brother and a sister who have different ideas …
 
 ## Run
 
@@ -34,23 +446,37 @@ sources:
 | Previewed from | — |
 | Closed | 1991-01-27 |
 | Performances | 328 |
-| Theatre | Walter Kerr Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Walter Kerr Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Avery | Tommy Hollis |
-| Berniece | Kim Staunton, S Epatha Merkerson |
+| Berniece | Kim Staunton |
+| Berniece | S Epatha Merkerson |
 | Boy Willie | Charles S Dutton |
 | Doaker | Carl Gordon |
 | Grace | Lisa Gay Hamilton |
-| Lymon | Rocky Carroll, Samuel L Jackson |
-| Maretha | Apryl R Foster, Khanya Mkhize |
-| Wining Boy | Danny Robinson Clark, Lou Myers |
+| Lymon | Rocky Carroll |
+| Lymon | Samuel L Jackson |
+| Maretha | Khanya Mkhize |
+| Maretha | Apryl R Foster |
+| Wining Boy | Danny Robinson Clark |
+| Wining Boy | Lou Myers |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -95,6 +521,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Karen L Carpenter |
 | stage manager | Russell W Johnson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -103,17 +533,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Neil Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 42 |
+| First report | 1990-04-15 |
+| Last report | 1991-01-27 |
+| Total gross | $6,396,570 |
+| Paid attendance | 259,106 |
+| Reported performances | 328 |
+| Average ticket | $24.69 |
+| Average capacity | 81.3% |
+| Best week | 1990-05-27 · $197,507 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Scene 1: Boy Willie and Lymon arrive in Pittsburgh, Pennsylvania, from Mississippi and enter the Charles' household at five in the morning. They have brought a truck of watermelons to sell. Against Doaker's advice, Boy Willie wakes his sister Berniece, and tells her of Sutter's death. Berniece accuses Boy Willie of shoving Sutter down a well, and she asks him to leave. Instead, Boy Willie wakes Berniece's daughter, Maretha, causing Berniece to run back up the stairs where she sees Sutter's ghost. Lymon notices the piano which Willie intends to sell to buy Sutter's land. Doaker insists that Berniece will not sell the piano, because she refused to sell when Avery brought a buyer to the house. Willie insists that he will convince her. Maretha comes downstairs, and Willie asks her to play the piano. She plays the beginning of a few simple tunes, and he answers her song with a boogie-woogie. Berniece enters with Avery, and Willie asks whether she still has the prospective buyer's name, explaining he came to Pittsburgh to sell the piano. Berniece refuses to listen and walks out.
+Scene 2: Wining Boy and Doaker talk in the kitchen when Boy Willie and Lymon enter and claim to have located the piano buyer. Willie's uncles warn him that Sutter will cheat him but Boy Willie refuses to listen. The story behind Lymon and Boy Willie's term in Parchman Prison Farm is revealed. Lymon and Willie both gather different perspectives from their experiences. Lymon wants to flee to the North where he will be better treated, while Willie feels that whites only treat blacks badly if the blacks do not try to stop them. They ask Wining Boy to play the piano, but instead he explains that being seen as nothing more than a piano player became a burden. Doaker then tells the story of the piano's history. Generations earlier, Sutter, their family's slave-owner, broke up a family by selling a mother and child to pay for the piano which he bought for his wife as an anniversary present. The wife was happy with the piano but missed having the slaves, so Sutter had that family's husband/father (who was a carpenter and too valuable to sell), carve their likenesses on the piano. He carved likenesses of his entire history on the piano. In 1911, Boy Willie's father stole the piano from the Sutters; in retaliation he was killed. Willie declares that these are stories of the past and that the piano should now be put to good use. Willie and Lymon attempt to move the piano to test its weight. As soon as they try to move it, Sutter's ghost is heard. Berniece tells Willie to stop and informs him that he is selling his soul for money. Willie refutes her, Berniece blames Crawley's death on Willie, and the two engage in a fight. Upstairs, Maretha is confronted by the ghosts, and she screams in terror.
+
+Scene 1: Doaker and Wining Boy are again together in the house alone. Doaker confesses that he saw Sutter's ghost playing the piano and feels that Berniece should discard the piano so as to prevent spirits from traumatizing the Charles family. Wining Boy disagrees. Lymon and Willie walk into the room after a watermelon sale. Wining Boy sells his suit and shoes to Lymon, promising its swooning effects on women. Both Lymon and Willie leave the house in hot pursuit of women.
+Scene 2: Later that day as Berniece is preparing for her bath, Avery enters and proposes that Berniece should open up and let go. He tells her that she cannot continue to live her life with Crawley's memory shut inside her. Berniece changes the topic and asks Avery to bless the house, hoping to destroy the spirit of the Sutter ghost. Avery then brings up the piano and tells Berniece she should learn to not be afraid of her family's spirits and play it again. Berniece breaks down her story of her mother's tears and blood mingled with her father's soul on the piano and refuses to open her wounds for everyone to see.
+Scenes 3–5: Boy Willie enters the Charles house with Grace and begins to fool around on the …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Piano Lesson](https://en.wikipedia.org/wiki/The_Piano_Lesson) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

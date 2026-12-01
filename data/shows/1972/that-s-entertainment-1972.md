@@ -1,30 +1,230 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2763"
 title: "That's Entertainment"
 slug: "that-s-entertainment-1972"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1972-04-14"
-closing_date: null
-preview_date: null
-performances: 4
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Edison Theatre"
-  city: "New York"
-  id: "7136"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1972-04-14"
+  closing: null
+counts:
+  previews: null
+  performances: 4
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Edison Theatre"
+      city: "New York"
+      start: "1972-04-14"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sam"
+      performer: "Alan Weeks"
+      person_id: "1956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucille"
+      performer: "Bonnie Schon"
+      person_id: "12446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greg"
+      performer: "David Chaney"
+      person_id: "21612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard"
+      performer: "Jered Holmes"
+      person_id: "54700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carol"
+      performer: "Judith Knaiz"
+      person_id: "60708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack"
+      performer: "Ken Ploss"
+      person_id: "63214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donald"
+      performer: "Michael Vita"
+      person_id: "79264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adele"
+      performer: "Michon Peacock"
+      person_id: "79466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack"
+      performer: "Scott Salmon"
+      person_id: "99052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carol"
+      performer: "Sharron Miller"
+      person_id: "99567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lena"
+      performer: "Vivian Reed"
+      person_id: "108203"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Arthur Schwartz"
+      person_id: "7290"
+    - department: "music"
+      role: "lyricist"
+      name: "Howard Dietz"
+      person_id: "47391"
+    - department: "music"
+      role: "orchestrator"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "direction"
+      role: "choreographer"
+      name: "Larry Fuller"
+      person_id: "64698"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Merry Lynn Katis"
+      person_id: "78305"
+    - department: "direction"
+      role: "director"
+      name: "Paul Aaron"
+      person_id: "87410"
+    - department: "design"
+      role: "sound designer"
+      name: "Anthony Alloy"
+      person_id: "6115"
+    - department: "design"
+      role: "scenic designer"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+  producers:
+    - role: "producer"
+      name: "Gordon Crowe"
+      person_id: "41262"
+    - role: "producer (in association with)"
+      name: "J Robert Breton"
+      person_id: "49732"
+  crew:
+    - role: "stage manager"
+      name: "Herman Magidson"
+      person_id: "46818"
+    - role: "production stage manager"
+      name: "May Muth"
+      person_id: "77741"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "That's Entertainment (musical)"
+  url: "https://en.wikipedia.org/wiki/That%27s_Entertainment_%28musical%29"
+  pageid: 81019284
+  match_score: 10
+  summary: "That's Entertainment is a 1972 musical revue featuring the music of songwriting team Howard Dietz and Arthur Schwartz that uses orchestrations and arrangements by Luther Henderson. The show's book was crafted by uncredited writers. Historian Howard Dietz stated that the show's authors \"created character names for all the singers and utilized snatches of dialogue in an awkward attempt to place the songs in a fabricated story context.\""
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # That's Entertainment
 
 *Original musical · opened 14 April 1972 at the Edison Theatre, New York*
+
+## Summary
+
+That's Entertainment is a 1972 musical revue featuring the music of songwriting team Howard Dietz and Arthur Schwartz that uses orchestrations and arrangements by Luther Henderson. The show's book was crafted by uncredited writers. Historian Howard Dietz stated that the show's authors "created character names for all the singers and utilized snatches of dialogue in an awkward attempt to place the songs in a fabricated story context."
 
 ## Run
 
@@ -34,24 +234,36 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 4 |
-| Theatre | Edison Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Edison Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Adele | Michon Peacock |
-| Carol | Judith Knaiz, Sharron Miller |
+| Carol | Judith Knaiz |
+| Carol | Sharron Miller |
 | Donald | Michael Vita |
 | Greg | David Chaney |
-| Jack | Ken Ploss, Scott Salmon |
+| Jack | Ken Ploss |
+| Jack | Scott Salmon |
 | Lena | Vivian Reed |
 | Lucille | Bonnie Schon |
 | Richard | Jered Holmes |
 | Sam | Alan Weeks |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -92,18 +304,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | May Muth |
 | stage manager | Herman Magidson |
 
-## Data gaps
+## Orchestra
 
-- No preview date recorded.
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [That's Entertainment (musical)](https://en.wikipedia.org/wiki/That%27s_Entertainment_%28musical%29) (CC BY-SA).

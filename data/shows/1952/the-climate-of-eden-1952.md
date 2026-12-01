@@ -1,25 +1,262 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321172"
 title: "The Climate of Eden"
 slug: "the-climate-of-eden-1952"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1952-11-13"
-closing_date: "1952-11-22"
-preview_date: null
-performances: 20
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1952-11-13"
+  closing: "1952-11-22"
+counts:
+  previews: null
+  performances: 20
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1952-11-13"
+      end: "1952-11-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Native"
+      performer: "Charles Gordon"
+      person_id: "16364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Native"
+      performer: "Charlotte Wright"
+      person_id: "17401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Charlynn Wright"
+      person_id: "17411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Logan"
+      performer: "Earle Hyman"
+      person_id: "26475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howard"
+      performer: "Edward Hall"
+      person_id: "27949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Harmston"
+      performer: "Isobel Elsom"
+      person_id: "49043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellen"
+      performer: "Jane White"
+      person_id: "52803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Reverend Gerald Harmston"
+      performer: "John Cromwell"
+      person_id: "57187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Berton"
+      performer: "Ken Walken"
+      person_id: "63243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gregory Hawke"
+      performer: "Lee Montague"
+      person_id: "65680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert"
+      performer: "Leon Moore"
+      person_id: "66248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Buckingham"
+      performer: "Leslie Barrie"
+      person_id: "66652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Michael Jackson"
+      person_id: "78804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Native"
+      performer: "Millie Daniels"
+      person_id: "80002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olivia"
+      performer: "Penelope Munday"
+      person_id: "88755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Garvey"
+      performer: "Ray Stricklyn"
+      person_id: "91632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mabel"
+      performer: "Rosemary Harris"
+      person_id: "96280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Native"
+      performer: "Shelila Davis"
+      person_id: "99704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Native"
+      performer: "Tamara Thompson"
+      person_id: "102995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Native"
+      performer: "Tom Torrisi"
+      person_id: "105645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Buckingham"
+      performer: "Winifred Cushing"
+      person_id: "111945"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Trude Rittman"
+      person_id: "106238"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "design"
+      role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "costume designer"
+      name: "Kenn Barr"
+      person_id: "63272"
+  producers:
+    - role: "producer"
+      name: "Joseph M Hyman"
+      person_id: "59794"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Climate of Eden
@@ -34,15 +271,22 @@ sources:
 | Previewed from | — |
 | Closed | 1952-11-22 |
 | Performances | 20 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Berton | Ken Walken |
-| Child | Charlynn Wright, Michael Jackson |
+| Child | Charlynn Wright |
+| Child | Michael Jackson |
 | Ellen | Jane White |
 | Garvey | Ray Stricklyn |
 | Gregory Hawke | Lee Montague |
@@ -52,12 +296,21 @@ sources:
 | Mr. Buckingham | Leslie Barrie |
 | Mrs. Buckingham | Winifred Cushing |
 | Mrs. Harmston | Isobel Elsom |
-| Native | Charles Gordon, Charlotte Wright, Millie Daniels, Shelila Davis, Tamara Thompson, Tom Torrisi |
+| Native | Tamara Thompson |
+| Native | Tom Torrisi |
+| Native | Charles Gordon |
+| Native | Charlotte Wright |
+| Native | Millie Daniels |
+| Native | Shelila Davis |
 | Olivia | Penelope Munday |
 | Robert | Leon Moore |
 | The Reverend Gerald Harmston | John Cromwell |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -85,24 +338,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Joseph M Hyman |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Moss Hart |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

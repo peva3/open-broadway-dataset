@@ -1,25 +1,226 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317545"
 title: "Window Panes"
 slug: "window-panes-1927"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1927-02-21"
-closing_date: null
-preview_date: null
-performances: 32
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Mansfield Theatre"
-  city: "New York"
-  id: "7037"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-02-21"
+  closing: null
+counts:
+  previews: null
+  performances: 32
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Mansfield Theatre"
+      city: "New York"
+      start: "1927-02-21"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Alexief"
+      performer: "Benjamin Osipow"
+      person_id: "9433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Balidor"
+      performer: "Brandon Peters"
+      person_id: "12669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dvine"
+      performer: "Catherine Haydon"
+      person_id: "15381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Misha"
+      performer: "Cathryn Randolph"
+      person_id: "15509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leo"
+      performer: "Charles Allais"
+      person_id: "15891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Artem Tiapkin"
+      performer: "Charles Dalton"
+      person_id: "16147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "\"ii\" Craig Williams"
+      person_id: "20008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marya"
+      performer: "Eileen Huban"
+      person_id: "28761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Efim"
+      performer: "Frederick Knight"
+      person_id: "36961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sonia"
+      performer: "Grace Lynn"
+      person_id: "41610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Wanderer"
+      performer: "Henry Herbert"
+      person_id: "46180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louiskoff"
+      performer: "John Brewster"
+      person_id: "56965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thora"
+      performer: "Millie Aston"
+      person_id: "79993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivan"
+      performer: "Olive Behrens"
+      person_id: "85823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Officer"
+      performer: "Roy Cochrane"
+      person_id: "96501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ritka"
+      performer: "Ruth Findlay"
+      person_id: "97149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stephan"
+      performer: "Stephen Zebrock"
+      person_id: "101438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adevitch"
+      performer: "Therese Kilburn"
+      person_id: "104281"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Henry Herbert"
+      person_id: "46180"
+  producers:
+    - role: "producer"
+      name: "Charles L Wagner"
+      person_id: "16603"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Window Panes
@@ -34,8 +235,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 32 |
-| Theatre | Mansfield Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Mansfield Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -60,7 +267,15 @@ sources:
 | Stephan | Stephen Zebrock |
 | Thora | Millie Aston |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -68,11 +283,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Henry Herbert |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Charles L Wagner |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -80,19 +307,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Olga Printzlau |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

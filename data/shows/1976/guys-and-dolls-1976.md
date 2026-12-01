@@ -1,30 +1,373 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4936"
 title: "Guys and Dolls"
 slug: "guys-and-dolls-1976"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1976-07-21"
-closing_date: "1977-02-13"
-preview_date: null
-performances: 239
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1976-07-21"
+  closing: "1977-02-13"
+counts:
+  previews: null
+  performances: 239
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "1976-07-21"
+      end: "1977-02-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Swing Dancer"
+      performer: "Alvin Davis"
+      person_id: "4092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hot Box MC"
+      performer: "Andy Torres"
+      person_id: "4911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doll"
+      performer: "Anna Maria Fowlkes"
+      person_id: "5627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Guys"
+      performer: "Bardell Conner"
+      person_id: "8443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guy"
+      performer: "Bill Mackey"
+      person_id: "11197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benny Southstreet"
+      performer: "Christophe Pierre"
+      person_id: "17994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieut. Brannigan"
+      performer: "Clark Morgan"
+      person_id: "18724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Derrick Bell"
+      person_id: "23154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guy"
+      performer: "Eddie Wright Jr."
+      person_id: "26837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Matilda B. Cartwright"
+      performer: "Edye Byrde"
+      person_id: "28630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arvide Abernathy"
+      performer: "\"Babe\" Emett Wallace"
+      person_id: "30569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Sarah Brown"
+      performer: "Ernestine Jackson"
+      person_id: "31617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swing Dancer"
+      performer: "Freda T Vanterpool"
+      person_id: "36740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Dolls"
+      performer: "Helen Gelzer"
+      person_id: "45207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agatha"
+      performer: "Irene Datcher"
+      person_id: "48424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doll"
+      performer: "Jacqueline Smith Lee"
+      person_id: "50985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Dolls"
+      performer: "Jacquelyn DuBois"
+      person_id: "50996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sky Masterson"
+      performer: "James Randolph"
+      person_id: "52068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry the Horse"
+      performer: "John Russell"
+      person_id: "58467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Dolls"
+      performer: "Julia Lema"
+      person_id: "60984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angie the Ox"
+      performer: "Jymie Charles"
+      person_id: "61635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicely-Nicely Johnson"
+      performer: "Ken Page"
+      person_id: "63210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha"
+      performer: "Marion Moore"
+      person_id: "74152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Guys"
+      performer: "Nathan Jennings Jr."
+      person_id: "83926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Adelaide"
+      performer: "Norma Donaldson"
+      person_id: "85285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doll"
+      performer: "Prudence Darby"
+      person_id: "90460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nathan Detroit"
+      performer: "Robert Guillaume"
+      person_id: "94181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guy"
+      performer: "Sterling McQueen"
+      person_id: "101456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Guys"
+      performer: "Toney Brealond"
+      person_id: "105783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Jule"
+      performer: "Walter White"
+      person_id: "109365"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "orchestrations/arrangements"
+      name: "Horace Ott"
+      person_id: "47298"
+    - department: "music"
+      role: "conductor"
+      name: "Howard Roberts"
+      person_id: "47522"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Lea Richardson"
+      person_id: "65477"
+    - department: "direction"
+      role: "director"
+      name: "Billy Wilson"
+      person_id: "11637"
+    - department: "design"
+      role: "hair designer"
+      name: "Irvin Dett"
+      person_id: "48703"
+    - department: "design"
+      role: "sound designer"
+      name: "Sander Hacker"
+      person_id: "98445"
+    - department: "design"
+      role: "lighting designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tom H John"
+      person_id: "105423"
+  producers:
+    - role: "associate producer"
+      name: "Carmen F Zollo"
+      person_id: "14615"
+    - role: "producer"
+      name: "Moe Septee"
+      person_id: "81460"
+    - role: "producer (in association with)"
+      name: "Victor H Potamkin"
+      person_id: "107167"
+    - role: "producer (in association with)"
+      name: "Victor Potamkin"
+      person_id: "107219"
+  crew:
+    - role: "assistant stage manager"
+      name: "Bonnie Sue Schloss"
+      person_id: "12450"
+    - role: "stage manager"
+      name: "Clinton Jackson"
+      person_id: "19164"
+    - role: "production stage manager"
+      name: "R Derek Swire"
+      person_id: "90648"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Guys and Dolls"
+  url: "https://en.wikipedia.org/wiki/Guys_and_Dolls"
+  pageid: 306521
+  match_score: 7
+  summary: "Guys and Dolls is a musical with music and lyrics by Frank Loesser and book by Jo Swerling and Abe Burrows. It is based on \"The Idyll of Miss Sarah Brown\" (1933) and \"Blood Pressure\", which are two short stories by Damon Runyon, and also borrows characters and plot elements from other Runyon stories, such as \"Pick the Winner\".\nThe show premiered on Broadway on November 24, 1950, where it ran for 1,200 performances and won the Tony Award for Best Musical. The musical has had several revivals on both Broadway and the West End, as well as a 1955 film adaptation starring Frank Sinatra, Marlon Brando, Jean Simmons, and Vivian Blaine, who reprised her role of Adelaide from Broadway.\nGuys and Dolls is considered one of the greatest Broadway musicals. In 1998, Vivian Blaine, Sam Levene, Robert Alda and Isabel Bigley, along with the original Broadway cast of the 1950 Decca cast album, were \ninducted into the Grammy Hall of Fame."
+  plot: "A pantomime of never-ceasing activities depicts the hustle and bustle of New York City (\"Runyonland\"). Three small-time gamblers, Nicely-Nicely Johnson, Benny Southstreet, and Rusty Charlie, argue over which horse will win a big race (\"Fugue for Tinhorns\"). The band members of the Save-a-Soul Mission, led by the pious and beautiful Sergeant Sarah Brown, call for sinners to \"Follow the Fold\" and repent (\"Follow the Fold\"). Nicely and Benny's employer, Nathan Detroit, runs an illegal floating craps game. Due to local policeman Lt. Brannigan's strong-armed presence, he has found only one likely spot to hold the game: the \"Biltmore garage\". Its owner, Joey Biltmore requires a $1,000 security deposit, and Nathan is broke (\"The Oldest Established\"). Nathan hopes to win a $1,000 bet against Sky Masterson, a notoriously lucky gambler willing to bet on virtually anything. Nathan proposes a bet he believes he cannot lose: Sky must take a woman of Nathan's choice to dinner in Havana, Cuba. Sky agrees, and Nathan chooses Sarah Brown.\nAt the mission, Sky attempts to make a deal with Sarah; offering her \"one dozen genuine sinners\" in exchange for the date in Havana. Sarah refuses, and they argue over whom they will fall in love with (\"I'll Know\"). Sky kisses Sarah, and she slaps him. Nathan goes to watch his fiancée of 14 years, Adelaide, perform her nightclub act (\"A Bushel and a Peck\"). After her show, she asks him to marry her once again, telling him that she has been sending her mother letters for twelve years claiming that they have been married with five children. She finds out that Nathan is still running the craps game. After kicking him out, she reads a medical book telling her that her long-running cold may be due to Nathan's refusal to marry her (\"Adelaide's Lament\").\nThe next day, Nicely and Benny watch as Sky pursues Sarah, and Nathan tries to win back Adelaide's favor. They declare that guys will do anything for the women they love (\"Guys and Dolls\"). General Cartwright, the leader of Save-a-Soul, visits the mission and explains that she will be forced to close the branch unless they succeed in bringing some sinners to the upcoming revival meeting. Sarah, desperate to save the mission, promises the General \"one dozen genuine sinners\", implicitly accepting Sky's deal. Brannigan discovers a group of gamblers waiting for Nathan's craps game, and to convince him of their innocence, they tell Brannigan their gathering is Nathan's \"surprise bachelor party\". This satisfies Brannigan, and Nathan resigns himself to eloping with Adelaide. Adelaide goes home to pack, promising to meet him after her show the next afternoon. The Save-A-Soul Mission band passes by, and Nathan sees that Sarah is not in it; he realizes that he lost the bet and faints.\nIn a Havana nightclub, Sky buys a \"Cuban milkshake\" for himself and Sarah, which contains Bacardi rum. After a long dance sequence (\"Havana\"), a fight breaks out in the nightclub, and they flee. Outside, a drunk Sarah kisses Sky (\"If I Were a Bell\"). Sky realizes that he genuinely cares for Sarah, and he takes her back to New York. They return at around 4:00 a.m., and Sky tells Sarah how much he loves the early morning (\"My Time of Day\"). They both spontaneously admit that they're in love (\"I've Never Been in Love Before\"). A siren sounds and gamblers run out of the Mission, where Nathan has been holding the craps game. Sarah assumes that Sky took her to Havana so Nathan could run the game in the mission, and she walks out on him.\n\nThe next evening, Adelaide performs her act (\"Take Back Your Mink\"). Afterwards, Nicely and Sky inform her that Nathan once again will not be making an appearance. Adelaide and Sky argue about their respective relationships and their outlooks on life. He leaves, and she sadly reflects on Nathan standing her up again (\"Adelaide's Second Lament\").\nBack in the Mission, Sarah admits to Arvide and Martha that she does love Sky, but she will not see him again. Arvide, her …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Guys and Dolls
 
 *Revival musical · opened 21 July 1976 at the Broadway Theatre (Broadway), New York*
+
+## Summary
+
+Guys and Dolls is a musical with music and lyrics by Frank Loesser and book by Jo Swerling and Abe Burrows. It is based on "The Idyll of Miss Sarah Brown" (1933) and "Blood Pressure", which are two short stories by Damon Runyon, and also borrows characters and plot elements from other Runyon stories, such as "Pick the Winner".
+The show premiered on Broadway on November 24, 1950, where it ran for 1,200 performances and won the Tony Award for Best Musical. The musical has had several revivals on both Broadway and the West End, as well as a 1955 film adaptation starring Frank Sinatra, Marlon Brando, Jean Simmons, and Vivian Blaine, who reprised her role of Adelaide from Broadway.
+Guys and Dolls is considered one of the greatest Broadway musicals. In 1998, Vivian Blaine, Sam Levene, Robert Alda and Isabel Bigley, along with the original Broadway cast of the 1950 Decca cast album, were 
+inducted into the Grammy Hall of Fame.
 
 ## Run
 
@@ -34,8 +377,14 @@ sources:
 | Previewed from | — |
 | Closed | 1977-02-13 |
 | Performances | 239 |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,9 +395,13 @@ sources:
 | Arvide Abernathy | "Babe" Emett Wallace |
 | Benny Southstreet | Christophe Pierre |
 | Big Jule | Walter White |
-| Doll | Anna Maria Fowlkes, Jacqueline Smith Lee, Prudence Darby |
+| Doll | Jacqueline Smith Lee |
+| Doll | Anna Maria Fowlkes |
+| Doll | Prudence Darby |
 | General Matilda B. Cartwright | Edye Byrde |
-| Guy | Bill Mackey, Eddie Wright Jr., Sterling McQueen |
+| Guy | Sterling McQueen |
+| Guy | Bill Mackey |
+| Guy | Eddie Wright Jr. |
 | Harry the Horse | John Russell |
 | Hot Box MC | Andy Torres |
 | Lieut. Brannigan | Clark Morgan |
@@ -58,12 +411,21 @@ sources:
 | Nicely-Nicely Johnson | Ken Page |
 | Sister Sarah Brown | Ernestine Jackson |
 | Sky Masterson | James Randolph |
-| Swing Dancer | Alvin Davis, Freda T Vanterpool |
-| The Dolls | Helen Gelzer, Jacquelyn DuBois, Julia Lema |
-| The Guys | Bardell Conner, Nathan Jennings Jr., Toney Brealond |
+| Swing Dancer | Freda T Vanterpool |
+| Swing Dancer | Alvin Davis |
+| The Dolls | Helen Gelzer |
+| The Dolls | Jacquelyn DuBois |
+| The Dolls | Julia Lema |
+| The Guys | Toney Brealond |
+| The Guys | Nathan Jennings Jr. |
+| The Guys | Bardell Conner |
 | Waiter | Derrick Bell |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -112,6 +474,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | R Derek Swire |
 | stage manager | Clinton Jackson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -123,17 +489,40 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on material) | Damon Runyon |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A pantomime of never-ceasing activities depicts the hustle and bustle of New York City ("Runyonland"). Three small-time gamblers, Nicely-Nicely Johnson, Benny Southstreet, and Rusty Charlie, argue over which horse will win a big race ("Fugue for Tinhorns"). The band members of the Save-a-Soul Mission, led by the pious and beautiful Sergeant Sarah Brown, call for sinners to "Follow the Fold" and repent ("Follow the Fold"). Nicely and Benny's employer, Nathan Detroit, runs an illegal floating craps game. Due to local policeman Lt. Brannigan's strong-armed presence, he has found only one likely spot to hold the game: the "Biltmore garage". Its owner, Joey Biltmore requires a $1,000 security deposit, and Nathan is broke ("The Oldest Established"). Nathan hopes to win a $1,000 bet against Sky Masterson, a notoriously lucky gambler willing to bet on virtually anything. Nathan proposes a bet he believes he cannot lose: Sky must take a woman of Nathan's choice to dinner in Havana, Cuba. Sky agrees, and Nathan chooses Sarah Brown.
+At the mission, Sky attempts to make a deal with Sarah; offering her "one dozen genuine sinners" in exchange for the date in Havana. Sarah refuses, and they argue over whom they will fall in love with ("I'll Know"). Sky kisses Sarah, and she slaps him. Nathan goes to watch his fiancée of 14 years, Adelaide, perform her nightclub act ("A Bushel and a Peck"). After her show, she asks him to marry her once again, telling him that she has been sending her mother letters for twelve years claiming that they have been married with five children. She finds out that Nathan is still running the craps game. After kicking him out, she reads a medical book telling her that her long-running cold may be due to Nathan's refusal to marry her ("Adelaide's Lament").
+The next day, Nicely and Benny watch as Sky pursues Sarah, and Nathan tries to win back Adelaide's favor. They declare that guys will do anything for the women they love ("Guys and Dolls"). General Cartwright, the leader of Save-a-Soul, visits the mission and explains that she will be forced to close the branch unless they succeed in bringing some sinners to the upcoming revival meeting. Sarah, desperate to save the mission, promises the General "one dozen genuine sinners", implicitly accepting Sky's deal. Brannigan discovers a group of gamblers waiting for Nathan's craps game, and to convince him of their innocence, they tell Brannigan their gathering is Nathan's "surprise bachelor party". This satisfies Brannigan, and Nathan resigns himself to eloping with Adelaide. Adelaide goes home to pack, promising to meet him after her show the next afternoon. The Save-A-Soul Mission band passes by, and Nathan sees that Sarah is not in it; he realizes that he lost the bet and faints.
+In a Havana nightclub, Sky buys a "Cuban milkshake" for himself and Sarah, which contains Bacardi rum. After a long dance sequence ("Havana"), a fight breaks out in the nightclub, and they flee. Outside, a drunk Sarah kisses Sky ("If I Were a Bell"). Sky realizes that he genuinely cares for Sarah, and he takes her back to New York. They return at around 4:00 a.m., and Sky tells Sarah how much he loves the early morning ("My Time of Day"). They both spontaneously admit that they're in love ("I've Never Been in Love Before"). A siren sounds and gamblers run out of the Mission, where Nathan has been holding the craps game. Sarah assumes that Sky took her to Havana so Nathan could run the game in the mission, and she walks out on him.
+
+The next evening, Adelaide performs her act ("Take Back Your Mink"). Afterwards, Nicely and Sky inform her that Nathan once again will not be making an appearance. Adelaide and Sky argue about their respective relationships and their outlooks on life. He leaves, and she sadly reflects on Nathan standing her up again ("Adelaide's Second Lament").
+Back in the Mission, Sarah admits to Arvide and Martha that she does love Sky, but she will not see him again. Arvide, her …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Guys and Dolls](https://en.wikipedia.org/wiki/Guys_and_Dolls) (CC BY-SA).

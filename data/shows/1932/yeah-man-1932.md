@@ -1,25 +1,302 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2249"
 title: "Yeah Man"
 slug: "yeah-man-1932"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1932-05-26"
-closing_date: null
-preview_date: null
-performances: 2
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Park Lane Theatre"
-  city: "New York"
-  id: "7108"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1932-05-26"
+  closing: null
+counts:
+  previews: null
+  performances: 2
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Park Lane Theatre"
+      city: "New York"
+      start: "1932-05-26"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "\"Gotta Get De Boat Loaded\" Performers"
+      performer: "\"Yeah Man\" Stevedores"
+      person_id: "28"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Crazy Idea of Love\" Performer"
+      performer: "Adele Hargraves"
+      person_id: "995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Woman"
+      performer: "Annie Davis"
+      person_id: "6028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magnolia"
+      performer: "Bernice Gray"
+      person_id: "9742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain"
+      performer: "Billy Mills"
+      person_id: "11582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Spell of Those Harlem Nights\" Performer"
+      performer: "Eddie Rector"
+      person_id: "26805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally Green"
+      performer: "Eloise Bennett"
+      person_id: "30190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Sightseeing in China\" Performer"
+      performer: "Harry Fiddler"
+      person_id: "43958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tarin Caller"
+      performer: "Harry Priolieu"
+      person_id: "44319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Girl Friend"
+      performer: "Helen Heartwell"
+      person_id: "45270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Give Me Your Love\" Perfomer"
+      performer: "Hilda Perleno"
+      person_id: "47016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Friend"
+      performer: "Jack Hutchins"
+      person_id: "50348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thief"
+      performer: "Jarahal"
+      person_id: "53058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Native Dance\" Dancer"
+      performer: "Larri Lorear"
+      person_id: "64630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Razor Jim"
+      performer: "Leigh Whipper"
+      person_id: "65813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Baby, I Could Do It for You\" Performer"
+      performer: "Lily Yuen"
+      person_id: "67677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patient"
+      performer: "Mantan Moreland"
+      person_id: "71897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"I'm Always Happy in Your Arms\" Performer"
+      performer: "Marcus Slayter"
+      person_id: "72235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Melodee Four"
+      person_id: "78126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Girl Friend"
+      performer: "Millie Holmes"
+      person_id: "80011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hot Mamma (Harlemite)"
+      performer: "Pansey Peryment"
+      person_id: "86708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Peggy Phillips"
+      person_id: "88661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Qualifications\" Performer"
+      performer: "Rose Henderson"
+      person_id: "96126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "On the Spot"
+      performer: "Russell Graves"
+      person_id: "96951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Lowdown"
+      performer: "Shorty Snowden"
+      person_id: "99996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "Walter Brogsdale"
+      person_id: "108952"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Al Wilson"
+      person_id: "1712"
+    - department: "music"
+      role: "musical director"
+      name: "Billy Butler"
+      person_id: "11475"
+    - department: "music"
+      role: "orchestrator"
+      name: "Charles L Cooke"
+      person_id: "16590"
+    - department: "direction"
+      role: "choreographer"
+      name: "Marcus Slayter"
+      person_id: "72235"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "Fredericks Studios"
+      person_id: "37108"
+  producers:
+    - role: "producer"
+      name: "Jesse Wank"
+      person_id: "55133"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Yeah Man
@@ -34,8 +311,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 2 |
-| Theatre | Park Lane Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Park Lane Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,7 +342,8 @@ sources:
 | Magnolia | Bernice Gray |
 | On the Spot | Russell Graves |
 | Patient | Mantan Moreland |
-| Performer | Melodee Four, Peggy Phillips |
+| Performer | Melodee Four |
+| Performer | Peggy Phillips |
 | Razor Jim | Leigh Whipper |
 | Sally Green | Eloise Bennett |
 | Second Woman | Annie Davis |
@@ -67,7 +351,11 @@ sources:
 | Thief | Jarahal |
 | Third Girl Friend | Millie Holmes |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -96,25 +384,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Jesse Wank |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Leigh Whipper |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

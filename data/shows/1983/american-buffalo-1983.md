@@ -1,30 +1,166 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311807"
 title: "American Buffalo"
 slug: "american-buffalo-1983"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1983-10-27"
-closing_date: "1984-02-04"
-preview_date: null
-performances: 93
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1983-10-27"
+  closing: "1984-02-04"
+counts:
+  previews: null
+  performances: 93
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1983-10-27"
+      end: "1984-02-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Walter Cole"
+      performer: "Al Pacino"
+      person_id: "1651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donny Dubrow"
+      performer: "J J Johnston"
+      person_id: "49538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby"
+      performer: "James Hayden"
+      person_id: "51632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby"
+      performer: "John Shepard"
+      person_id: "58546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donny Dubrow"
+      performer: "Ralph Monaco"
+      person_id: "91129"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Arvin Brown"
+      person_id: "7444"
+    - department: "design"
+      role: "costume designer"
+      name: "Bill Walker"
+      person_id: "11312"
+    - department: "design"
+      role: "scenic designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ronald Wallace"
+      person_id: "95820"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+  crew:
+    - role: "stage manager"
+      name: "Michael Urban"
+      person_id: "79247"
+    - role: "production stage manager"
+      name: "Wally Peterson"
+      person_id: "108881"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "American Buffalo (play)"
+  url: "https://en.wikipedia.org/wiki/American_Buffalo_%28play%29"
+  pageid: 2022490
+  match_score: 11
+  summary: "American Buffalo is a 1975 play by American playwright David Mamet that had its premiere in a showcase production at the Goodman Theatre, Chicago. After two additional showcase productions, it opened on Broadway in 1977."
+  plot: "Act I takes place at about 11 a.m. Don, who owns the junk shop where the entire play takes place, has sold a buffalo nickel to a customer for $90 but now suspects it is worth considerably more. He and his young gofer, Bob (sometimes called Bobby), plan to steal the coin back. Bob has been keeping watch on the customer's house and reports that he has left for the weekend with a suitcase. Teach, a poker buddy of Don's, arrives and learns of the scheme. He persuades Don that Bob is too inexperienced and untrustworthy for the burglary, and proposes himself as Bob's replacement. Teach suggests they steal the whole coin collection and more. Don insists on their poker buddy Fletcher going with Teach. Teach continues to argue that he can do the job without Fletcher.\nAct II takes place a little before midnight on the same day. Teach and Don make final preparations for the burglary while waiting for Fletcher, who is late. Teach tells Don that Fletcher is a liar and a cheater at cards, and prepares to go commit the burglary on his own. Don tries to persuade him not to take his gun with him when Bob appears at the store. He attempts to sell Don a buffalo nickel, similar to the one Don had sold the customer. When asked where he got the coin, Bob is evasive. Teach suspects that Bob and Fletcher have organized and completed their own burglary behind Don and Teach's backs. He asks Bob where Fletcher is. Bob tells him that Fletcher was mugged by \"some Mexicans\" and is in a hospital, but when Don calls the hospital, they have no record of his admission. Bob claims that he must have been mistaken about the name of the hospital, but the suspicious Teach strikes him on the head with a metal object. Another friend calls, corroborating Bob's story and naming the correct hospital. Don calls the hospital and confirms that Fletcher has been admitted with a broken jaw. Bob confesses that he made up the story about the customer leaving with a suitcase, and that he bought the second nickel from a coin dealer in order to make up with Don for his failure to keep tabs on the customer. Don admonishes Teach for wounding Bob and orders him to get his car so they can take him to the hospital."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # American Buffalo
 
 *Revival play · opened 27 October 1983 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+American Buffalo is a 1975 play by American playwright David Mamet that had its premiere in a showcase production at the Goodman Theatre, Chicago. After two additional showcase productions, it opened on Broadway in 1977.
 
 ## Run
 
@@ -34,18 +170,34 @@ sources:
 | Previewed from | — |
 | Closed | 1984-02-04 |
 | Performances | 93 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Bobby | James Hayden, John Shepard |
-| Donny Dubrow | J J Johnston, Ralph Monaco |
+| Bobby | James Hayden |
+| Bobby | John Shepard |
+| Donny Dubrow | J J Johnston |
+| Donny Dubrow | Ralph Monaco |
 | Walter Cole | Al Pacino |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,6 +232,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Wally Peterson |
 | stage manager | Michael Urban |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -87,17 +243,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | David Mamet |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act I takes place at about 11 a.m. Don, who owns the junk shop where the entire play takes place, has sold a buffalo nickel to a customer for $90 but now suspects it is worth considerably more. He and his young gofer, Bob (sometimes called Bobby), plan to steal the coin back. Bob has been keeping watch on the customer's house and reports that he has left for the weekend with a suitcase. Teach, a poker buddy of Don's, arrives and learns of the scheme. He persuades Don that Bob is too inexperienced and untrustworthy for the burglary, and proposes himself as Bob's replacement. Teach suggests they steal the whole coin collection and more. Don insists on their poker buddy Fletcher going with Teach. Teach continues to argue that he can do the job without Fletcher.
+Act II takes place a little before midnight on the same day. Teach and Don make final preparations for the burglary while waiting for Fletcher, who is late. Teach tells Don that Fletcher is a liar and a cheater at cards, and prepares to go commit the burglary on his own. Don tries to persuade him not to take his gun with him when Bob appears at the store. He attempts to sell Don a buffalo nickel, similar to the one Don had sold the customer. When asked where he got the coin, Bob is evasive. Teach suspects that Bob and Fletcher have organized and completed their own burglary behind Don and Teach's backs. He asks Bob where Fletcher is. Bob tells him that Fletcher was mugged by "some Mexicans" and is in a hospital, but when Don calls the hospital, they have no record of his admission. Bob claims that he must have been mistaken about the name of the hospital, but the suspicious Teach strikes him on the head with a metal object. Another friend calls, corroborating Bob's story and naming the correct hospital. Don calls the hospital and confirms that Fletcher has been admitted with a broken jaw. Bob confesses that he made up the story about the customer leaving with a suitcase, and that he bought the second nickel from a coin dealer in order to make up with Don for his failure to keep tabs on the customer. Don admonishes Teach for wounding Bob and orders him to get his car so they can take him to the hospital.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [American Buffalo (play)](https://en.wikipedia.org/wiki/American_Buffalo_%28play%29) (CC BY-SA).

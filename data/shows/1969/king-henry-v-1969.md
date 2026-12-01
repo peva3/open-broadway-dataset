@@ -1,25 +1,432 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322108"
 title: "King Henry V"
 slug: "king-henry-v-1969"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1969-11-10"
-closing_date: "1969-11-22"
-preview_date: null
-performances: 16
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "ANTA Washington Square Theatre"
-  city: "New York"
-  id: "5387"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1969-11-10"
+  closing: "1969-11-22"
+counts:
+  previews: null
+  performances: 16
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "ANTA Washington Square Theatre"
+      city: "New York"
+      start: "1969-11-10"
+      end: "1969-11-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "York"
+      performer: "Anthony Passantino"
+      person_id: "6232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Archibald Walker"
+      person_id: "6457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gower"
+      performer: "Barry Corbin"
+      person_id: "8520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ben Simon"
+      person_id: "9299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarence"
+      performer: "Bolen High"
+      person_id: "12367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Westmoreland"
+      performer: "Carl Strano"
+      person_id: "14394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Celeste Grant"
+      person_id: "15704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dauphin"
+      performer: "Danny Davis"
+      person_id: "21157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Davidson Lloyd"
+      person_id: "22458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Bedford"
+      performer: "Ellis Richardson"
+      person_id: "30111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Evan Nichols"
+      person_id: "32721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frank Cossa"
+      person_id: "35332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Fredric Glenn"
+      person_id: "37119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Exeter"
+      performer: "G Wood"
+      person_id: "37394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gary Copeland"
+      person_id: "37687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gary Poe"
+      person_id: "37755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gerald Cooper"
+      person_id: "39857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gil Payette"
+      person_id: "40445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nym"
+      performer: "Herbert Foster"
+      person_id: "46599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable of France"
+      performer: "Jack Ryland"
+      person_id: "50627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Laurence"
+      person_id: "51789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jesse Davis"
+      person_id: "55101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Gloucester"
+      performer: "John LaGioia"
+      person_id: "57938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fluellen"
+      performer: "Joseph Maher"
+      person_id: "59807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabel"
+      performer: "June Prud'Homme"
+      person_id: "61491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Davy"
+      performer: "Kristoffer Tabori"
+      person_id: "64189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Henry V"
+      performer: "Len Cariou"
+      person_id: "65919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Orleans"
+      performer: "Martin Broomfield"
+      person_id: "75224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mistress Quickly"
+      performer: "Mary Doyle"
+      person_id: "75711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "M. Le Fer"
+      performer: "Mervyn Haines Jr."
+      person_id: "78318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Diamond"
+      person_id: "78604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bates"
+      performer: "Michael Parish"
+      person_id: "79045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice"
+      performer: "Patricia Elliott"
+      person_id: "86973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pistol"
+      performer: "Philip Bruns"
+      person_id: "89675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Riggs O'Hara"
+      person_id: "93400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Robert Foxworth"
+      person_id: "94121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor of Harfleur"
+      performer: "Robert Jackson"
+      person_id: "94297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cambridge"
+      performer: "Robert Scogin"
+      person_id: "94789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine"
+      performer: "Roberta Maxwell"
+      person_id: "95070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bardolph"
+      performer: "Roger Serbagi"
+      person_id: "95460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tim Riley"
+      person_id: "104992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Montjoy"
+      performer: "Tom Klunis"
+      person_id: "105471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Williams"
+      performer: "Tony Thomas"
+      person_id: "105980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice of Falstaff"
+      performer: "Tony Van Bridge"
+      person_id: "105984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles VI"
+      performer: "Wyman Pendleton"
+      person_id: "112153"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Michael Kahn"
+      person_id: "78828"
+    - department: "design"
+      role: "costume designer"
+      name: "Jeanne Button"
+      person_id: "53941"
+    - department: "design"
+      role: "scenic designer"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "lighting designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "executive producer"
+      name: "Joseph Verner Reed"
+      person_id: "60079"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # King Henry V
@@ -34,8 +441,14 @@ sources:
 | Previewed from | — |
 | Closed | 1969-11-22 |
 | Performances | 16 |
-| Theatre | ANTA Washington Square Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | ANTA Washington Square Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +459,9 @@ sources:
 | Bates | Michael Parish |
 | Cambridge | Robert Scogin |
 | Charles VI | Wyman Pendleton |
-| Chorus | Fredric Glenn, Riggs O'Hara, Robert Foxworth |
+| Chorus | Fredric Glenn |
+| Chorus | Riggs O'Hara |
+| Chorus | Robert Foxworth |
 | Clarence | Bolen High |
 | Constable of France | Jack Ryland |
 | Dauphin | Danny Davis |
@@ -56,7 +471,20 @@ sources:
 | Duke of Gloucester | John LaGioia |
 | Duke of Orleans | Martin Broomfield |
 | Earl of Westmoreland | Carl Strano |
-| Ensemble | Archibald Walker, Ben Simon, Celeste Grant, Davidson Lloyd, Evan Nichols, Frank Cossa, Gary Copeland, Gary Poe, Gerald Cooper, Gil Payette, James Laurence, Jesse Davis, Michael Diamond, Tim Riley |
+| Ensemble | Tim Riley |
+| Ensemble | Celeste Grant |
+| Ensemble | Davidson Lloyd |
+| Ensemble | Evan Nichols |
+| Ensemble | Frank Cossa |
+| Ensemble | Gary Copeland |
+| Ensemble | Gary Poe |
+| Ensemble | Gerald Cooper |
+| Ensemble | Gil Payette |
+| Ensemble | James Laurence |
+| Ensemble | Jesse Davis |
+| Ensemble | Archibald Walker |
+| Ensemble | Michael Diamond |
+| Ensemble | Ben Simon |
 | Fluellen | Joseph Maher |
 | Governor of Harfleur | Robert Jackson |
 | Gower | Barry Corbin |
@@ -72,7 +500,15 @@ sources:
 | Williams | Tony Thomas |
 | York | Anthony Passantino |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -96,24 +532,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | William Shakespeare |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

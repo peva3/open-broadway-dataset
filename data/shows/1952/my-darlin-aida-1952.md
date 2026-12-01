@@ -1,31 +1,695 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6136"
 title: "My Darlin' Aida"
 slug: "my-darlin-aida-1952"
+aliases: []
 show_type: "opera"
 production_type: "original"
-opening_date: "1952-10-27"
-closing_date: "1953-01-10"
-preview_date: null
-performances: 89
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Winter Garden Theatre"
-  city: "London"
-  id: "5090"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1952-10-27"
+  closing: "1953-01-10"
+counts:
+  previews: null
+  performances: 89
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Winter Garden Theatre"
+        city: "London"
+        start: "1952-10-27"
+        end: "1953-01-10"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Jason"
+      performer: "Alonzo Bosan"
+      person_id: "4012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Arthur Hammond"
+      person_id: "7049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Benjamin Cassidy"
+      person_id: "9382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessica Farrow"
+      performer: "Bette Dubro"
+      person_id: "10414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Betty Buday"
+      person_id: "10515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Bettye Grifin"
+      person_id: "10878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Billie Allen"
+      person_id: "11336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Calvin Dash"
+      person_id: "14013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Carmelita Lanza"
+      person_id: "14599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Onnie"
+      performer: "Carol Jones"
+      person_id: "14748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Casper Vecchione"
+      person_id: "15259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Charles O'Neill"
+      person_id: "16797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Charlotte Holloman"
+      person_id: "17315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Claude Thompson"
+      person_id: "18808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Denis Bradler"
+      person_id: "22933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dody Goodman"
+      person_id: "23706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Doris Wright"
+      person_id: "24773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Dorothy Candee"
+      person_id: "24921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessica Farrow"
+      performer: "Dorothy Sarnoff"
+      person_id: "25376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ed Holleman"
+      person_id: "26579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Eddie Heim"
+      person_id: "26749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Edgar Thompson"
+      person_id: "26956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Edward Wellman"
+      person_id: "28381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aida"
+      performer: "Eileen Schauler"
+      person_id: "28803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aida"
+      performer: "Elaine Malbin"
+      person_id: "28903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Erona Harris"
+      person_id: "31676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Frank Seabolt"
+      person_id: "35943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liz"
+      performer: "Fredye Marshall"
+      person_id: "37131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Gail Culberson"
+      person_id: "37512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "George Fisher"
+      person_id: "38721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Gino Baldi"
+      person_id: "40639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Gloria Davy"
+      person_id: "41046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magician"
+      performer: "Gordon Hamilton"
+      person_id: "41287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Raymond Demarest"
+      performer: "Howard Jarrett"
+      person_id: "47442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morning Star"
+      performer: "Ida Johnson"
+      person_id: "48035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jack Dabdoub"
+      person_id: "50175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jacqueline Hairston"
+      person_id: "50958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bettie"
+      performer: "Jane Copeland"
+      person_id: "52521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joan Kruger"
+      person_id: "55950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joanne Taylor"
+      person_id: "56142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joe Nash"
+      person_id: "56442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frog"
+      performer: "John Fleming"
+      person_id: "57460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy"
+      performer: "Joyce Sellinger"
+      person_id: "60557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Farrow"
+      performer: "Kenneth Schon"
+      person_id: "63446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Lavinia Williams"
+      person_id: "65236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laurie"
+      performer: "Lola Fisher"
+      person_id: "68416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Louis Johnson"
+      person_id: "69140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aggie"
+      performer: "Martha Flynn"
+      person_id: "75080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Mary Ann Tomlinson"
+      person_id: "75555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Michael O'Carolan"
+      person_id: "79018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Michael Roberts"
+      person_id: "79116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Michael Roberts"
+      person_id: "79117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Michelle Newton"
+      person_id: "79438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Muriel Birckhead"
+      person_id: "82898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Nanci Darken"
+      person_id: "83400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pork"
+      performer: "Ned Wright"
+      person_id: "84073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lolly"
+      performer: "Olive Moorefield"
+      person_id: "85890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Paul Gannon"
+      person_id: "87621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Paul Olson"
+      person_id: "87885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Paula Anderson"
+      person_id: "88111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Baird"
+      person_id: "93731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve"
+      performer: "Robert Busch"
+      person_id: "93828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Price"
+      person_id: "94681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Watts"
+      person_id: "94971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Yeager"
+      person_id: "95024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sis"
+      performer: "Ruth Anne Fleming"
+      person_id: "97042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly"
+      performer: "Ruth McVayne"
+      person_id: "97317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary"
+      performer: "Ruth Schumacher"
+      person_id: "97408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Sharyn Kenney"
+      person_id: "99568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor Brad Sourby"
+      performer: "Stanley Carlson"
+      person_id: "100851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bonnie"
+      performer: "Sue Dorris"
+      person_id: "101917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Theresa Green"
+      person_id: "104239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Thornton Marker"
+      person_id: "104849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Vincent Yearwood"
+      person_id: "107484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howie"
+      performer: "Walter Kelvin"
+      person_id: "109148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Walter Nicks"
+      person_id: "109229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adam Brown"
+      performer: "William Dillard"
+      person_id: "110499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "William Noble"
+      person_id: "111242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Raymond Demarest"
+      performer: "William Olvis"
+      person_id: "111269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yancey Hoyt"
+      performer: "William Sutherland"
+      person_id: "111560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rumford"
+      performer: "William Wilderman"
+      person_id: "111712"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "assistant conductor"
+      name: "David Sackson"
+      person_id: "22244"
+    - department: "music"
+      role: "choral director"
+      name: "\"iii\" Robert Shaw"
+      person_id: "94805"
+    - department: "design"
+      role: "production designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+  producers: []
+  crew:
+    - role: "production stage manager"
+      name: "Ben Kranz"
+      person_id: "9237"
+    - role: "assistant stage manager"
+      name: "Gene Perlowin"
+      person_id: "38015"
+    - role: "stage manager"
+      name: "Samuel Liff"
+      person_id: "98381"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "My Darlin' Aida"
+  url: "https://en.wikipedia.org/wiki/My_Darlin%27_Aida"
+  pageid: 61113501
+  match_score: 9
+  summary: "My Darlin’ Aida  is a 1952 Broadway musical play with music by Giuseppe Verdi, lyrics by Charles Friedman, based on Verdi's opera, Aida.  It was produced by Robert L. Joseph."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # My Darlin' Aida
 
 *Original opera · opened 27 October 1952 at the Winter Garden Theatre, London*
+
+## Summary
+
+My Darlin’ Aida  is a 1952 Broadway musical play with music by Giuseppe Verdi, lyrics by Charles Friedman, based on Verdi's opera, Aida.  It was produced by Robert L. Joseph.
 
 ## Run
 
@@ -35,8 +699,18 @@ sources:
 | Previewed from | — |
 | Closed | 1953-01-10 |
 | Performances | 89 |
-| Theatre | Winter Garden Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Winter Garden Theatre | London | 1952-10-27 | 1953-01-10 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -44,17 +718,43 @@ sources:
 | --- | --- |
 | Adam Brown | William Dillard |
 | Aggie | Martha Flynn |
-| Aida | Eileen Schauler, Elaine Malbin |
+| Aida | Eileen Schauler |
+| Aida | Elaine Malbin |
 | Bettie | Jane Copeland |
 | Bonnie | Sue Dorris |
-| Child | Denis Bradler, Gail Culberson, Paula Anderson, Sharyn Kenney, Vincent Yearwood |
-| Dancer | Betty Buday, Bettye Grifin, Billie Allen, Carmelita Lanza, Claude Thompson, Dody Goodman, Doris Wright, Ed Holleman, Eddie Heim, Erona Harris, Frank Seabolt, Jacqueline Hairston, Joan Kruger, Joe Nash, Lavinia Williams, Louis Johnson, Michelle Newton, Nanci Darken, Paul Gannon, Paul Olson, Walter Nicks |
+| Child | Vincent Yearwood |
+| Child | Denis Bradler |
+| Child | Gail Culberson |
+| Child | Paula Anderson |
+| Child | Sharyn Kenney |
+| Dancer | Betty Buday |
+| Dancer | Bettye Grifin |
+| Dancer | Walter Nicks |
+| Dancer | Billie Allen |
+| Dancer | Carmelita Lanza |
+| Dancer | Claude Thompson |
+| Dancer | Dody Goodman |
+| Dancer | Doris Wright |
+| Dancer | Ed Holleman |
+| Dancer | Eddie Heim |
+| Dancer | Erona Harris |
+| Dancer | Frank Seabolt |
+| Dancer | Jacqueline Hairston |
+| Dancer | Joan Kruger |
+| Dancer | Joe Nash |
+| Dancer | Lavinia Williams |
+| Dancer | Louis Johnson |
+| Dancer | Michelle Newton |
+| Dancer | Nanci Darken |
+| Dancer | Paul Gannon |
+| Dancer | Paul Olson |
 | Dolly | Ruth McVayne |
 | Frog | John Fleming |
 | General Farrow | Kenneth Schon |
 | Howie | Walter Kelvin |
 | Jason | Alonzo Bosan |
-| Jessica Farrow | Bette Dubro, Dorothy Sarnoff |
+| Jessica Farrow | Bette Dubro |
+| Jessica Farrow | Dorothy Sarnoff |
 | Laurie | Lola Fisher |
 | Liz | Fredye Marshall |
 | Lolly | Olive Moorefield |
@@ -65,14 +765,44 @@ sources:
 | Morning Star | Ida Johnson |
 | Onnie | Carol Jones |
 | Pork | Ned Wright |
-| Raymond Demarest | Howard Jarrett, William Olvis |
+| Raymond Demarest | William Olvis |
+| Raymond Demarest | Howard Jarrett |
 | Rumford | William Wilderman |
-| Singer | Arthur Hammond, Benjamin Cassidy, Calvin Dash, Casper Vecchione, Charles O'Neill, Charlotte Holloman, Dorothy Candee, Edgar Thompson, Edward Wellman, George Fisher, Gino Baldi, Gloria Davy, Jack Dabdoub, Joanne Taylor, Mary Ann Tomlinson, Michael O'Carolan, Michael Roberts, Michael Roberts, Muriel Birckhead, Robert Baird, Robert Price, Robert Watts, Robert Yeager, Theresa Green, Thornton Marker, William Noble |
+| Singer | Theresa Green |
+| Singer | Thornton Marker |
+| Singer | William Noble |
+| Singer | Calvin Dash |
+| Singer | Casper Vecchione |
+| Singer | Charles O'Neill |
+| Singer | Charlotte Holloman |
+| Singer | Dorothy Candee |
+| Singer | Edgar Thompson |
+| Singer | Edward Wellman |
+| Singer | George Fisher |
+| Singer | Gino Baldi |
+| Singer | Gloria Davy |
+| Singer | Jack Dabdoub |
+| Singer | Joanne Taylor |
+| Singer | Arthur Hammond |
+| Singer | Mary Ann Tomlinson |
+| Singer | Michael O'Carolan |
+| Singer | Michael Roberts |
+| Singer | Michael Roberts |
+| Singer | Muriel Birckhead |
+| Singer | Robert Baird |
+| Singer | Benjamin Cassidy |
+| Singer | Robert Price |
+| Singer | Robert Watts |
+| Singer | Robert Yeager |
 | Sis | Ruth Anne Fleming |
 | Steve | Robert Busch |
 | Yancey Hoyt | William Sutherland |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -80,6 +810,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | assistant conductor | David Sackson |
 | choral director | "iii" Robert Shaw |
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -104,6 +838,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Ben Kranz |
 | stage manager | Samuel Liff |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -116,18 +854,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production associate | Shirley Bernstein |
 | vocal coach | Elizabeth Westmoreland |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is in London, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [My Darlin' Aida](https://en.wikipedia.org/wiki/My_Darlin%27_Aida) (CC BY-SA).

@@ -1,30 +1,336 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311875"
 title: "The Lion in Winter"
 slug: "the-lion-in-winter-1999"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1999-03-11"
-closing_date: "1999-05-30"
-preview_date: null
-performances: 93
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Criterion Center Stage Right"
-  city: "New York"
-  id: "5271"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1999-03-11"
+  closing: "1999-05-30"
+counts:
+  previews: null
+  performances: 93
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Criterion Center Stage Right"
+      city: "New York"
+      start: "1999-03-11"
+      end: "1999-05-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Servant"
+      performer: "Benjamin Nurick"
+      person_id: "9431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geoffrey"
+      performer: "Brian Ibsen"
+      person_id: "12877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Lionheart"
+      performer: "Chuma Hunter Gault"
+      person_id: "18240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Dan Maceyak"
+      person_id: "20691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alais"
+      performer: "Emily Bergl"
+      person_id: "30669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Jeff Croteau"
+      person_id: "54160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry II"
+      performer: "Jonathan Peck"
+      person_id: "59175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John"
+      performer: "Keith Nobbs"
+      person_id: "63006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alais"
+      performer: "Lauren Stamile"
+      person_id: "65098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry II"
+      performer: "Laurence Fishburne"
+      person_id: "65116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geoffrey"
+      performer: "Neal Huff"
+      person_id: "84013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eleanor"
+      performer: "Patricia Hodges"
+      person_id: "87010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philip"
+      performer: "Reuben Jackson"
+      person_id: "92291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philip"
+      performer: "Roger Howarth"
+      person_id: "95396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eleanor"
+      performer: "Stockard Channing"
+      person_id: "101777"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "roundabout director of casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "direction"
+      role: "roundabout associate artistic director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "roundabout administrative director"
+      name: "Sydney Davolos"
+      person_id: "102532"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "sound designer"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "costume designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Becky Garrett"
+      person_id: "8979"
+    - role: "production stage manager"
+      name: "Gary Mickelson"
+      person_id: "37743"
+    - role: "production manager"
+      name: "Michael Curry"
+      person_id: "78568"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1999-02-21"
+  last_week: "1999-05-30"
+  weeks: 15
+  total_gross: 2099821
+  total_attendance: 51829
+  total_performances: 93
+  average_ticket: 40.51
+  average_capacity_pct: 90.3
+  best_week: "1999-04-04"
+  best_week_gross: 170346
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1999-02-21"
+      gross: 61969
+      attendance: 1346
+      capacity_pct: 89.91
+      performances: 0
+    - week: "1999-02-28"
+      gross: 142633
+      attendance: 3377
+      capacity_pct: 84.59
+      performances: 0
+    - week: "1999-03-07"
+      gross: 153368
+      attendance: 3348
+      capacity_pct: 83.87
+      performances: 0
+    - week: "1999-03-14"
+      gross: 134808
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 5
+    - week: "1999-03-21"
+      gross: 161300
+      attendance: 3681
+      capacity_pct: 92.21
+      performances: 8
+    - week: "1999-03-28"
+      gross: 159641
+      attendance: 3762
+      capacity_pct: 94.24
+      performances: 8
+    - week: "1999-04-04"
+      gross: 170346
+      attendance: 3821
+      capacity_pct: 95.72
+      performances: 8
+    - week: "1999-04-11"
+      gross: 155456
+      attendance: 3868
+      capacity_pct: 96.89
+      performances: 8
+    - week: "1999-04-18"
+      gross: 138570
+      attendance: 3589
+      capacity_pct: 89.9
+      performances: 8
+    - week: "1999-04-25"
+      gross: 142282
+      attendance: 3826
+      capacity_pct: 95.84
+      performances: 8
+    - week: "1999-05-02"
+      gross: 154812
+      attendance: 3544
+      capacity_pct: 88.78
+      performances: 8
+    - week: "1999-05-09"
+      gross: 123806
+      attendance: 3659
+      capacity_pct: 91.66
+      performances: 8
+    - week: "1999-05-16"
+      gross: 112651
+      attendance: 3831
+      capacity_pct: 95.97
+      performances: 8
+    - week: "1999-05-23"
+      gross: 127741
+      attendance: 3567
+      capacity_pct: 89.35
+      performances: 8
+    - week: "1999-05-30"
+      gross: 160438
+      attendance: 3616
+      capacity_pct: 90.58
+      performances: 8
+wikipedia:
+  title: "The Lion in Winter"
+  url: "https://en.wikipedia.org/wiki/The_Lion_in_Winter"
+  pageid: 60878
+  match_score: 7
+  summary: "The Lion in Winter is a 1966 play by James Goldman, depicting the personal and political conflicts of Henry II of England, his wife Eleanor of Aquitaine, their children and their guests during Christmas 1183. It premiered on Broadway at the Ambassador Theatre on March 3, 1966, starring Robert Preston and Rosemary Harris, who won a Tony Award for her portrayal of Eleanor. It was adapted by Goldman into an Academy Award-winning 1968 film of the same name, starring Peter O'Toole and Katharine Hepburn. The play has been produced numerous times, including Broadway and West End revivals."
+  plot: "Set during Christmas 1183 at Henry II of England's castle in Chinon, Anjou, Angevin Empire, the play opens with the arrival of Henry's wife Eleanor of Aquitaine, whom he has had imprisoned since 1173. The story concerns the gamesmanship between Henry, Eleanor, their three surviving sons Richard, Geoffrey, and John, and their Christmas Court guest, the King of France, Philip II Augustus (French: Philippe Auguste), who was the son of Eleanor's ex-husband, Louis VII of France (by his third wife, Adelaide). Also involved is Philip's half-sister Alais (by Louis VII's second wife Constance), who has been at court since she was betrothed to Richard at age eight, but has since become Henry's mistress."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Lion in Winter
 
 *Revival play · opened 11 March 1999 at the Criterion Center Stage Right, New York*
+
+## Summary
+
+The Lion in Winter is a 1966 play by James Goldman, depicting the personal and political conflicts of Henry II of England, his wife Eleanor of Aquitaine, their children and their guests during Christmas 1183. It premiered on Broadway at the Ambassador Theatre on March 3, 1966, starring Robert Preston and Rosemary Harris, who won a Tony Award for her portrayal of Eleanor. It was adapted by Goldman into an Academy Award-winning 1968 film of the same name, starring Peter O'Toole and Katharine Hepburn. The play has been produced numerous times, including Broadway and West End revivals.
 
 ## Run
 
@@ -34,23 +340,44 @@ sources:
 | Previewed from | — |
 | Closed | 1999-05-30 |
 | Performances | 93 |
-| Theatre | Criterion Center Stage Right |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Criterion Center Stage Right, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Alais | Emily Bergl, Lauren Stamile |
-| Eleanor | Patricia Hodges, Stockard Channing |
-| Geoffrey | Brian Ibsen, Neal Huff |
-| Henry II | Jonathan Peck, Laurence Fishburne |
+| Alais | Emily Bergl |
+| Alais | Lauren Stamile |
+| Eleanor | Stockard Channing |
+| Eleanor | Patricia Hodges |
+| Geoffrey | Brian Ibsen |
+| Geoffrey | Neal Huff |
+| Henry II | Jonathan Peck |
+| Henry II | Laurence Fishburne |
 | John | Keith Nobbs |
-| Philip | Reuben Jackson, Roger Howarth |
+| Philip | Reuben Jackson |
+| Philip | Roger Howarth |
 | Richard Lionheart | Chuma Hunter Gault |
-| Servant | Benjamin Nurick, Dan Maceyak, Jeff Croteau |
+| Servant | Dan Maceyak |
+| Servant | Jeff Croteau |
+| Servant | Benjamin Nurick |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,6 +416,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Gary Mickelson |
 | stage manager | Becky Garrett |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -96,17 +427,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | James Goldman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 15 |
+| First report | 1999-02-21 |
+| Last report | 1999-05-30 |
+| Total gross | $2,099,821 |
+| Paid attendance | 51,829 |
+| Reported performances | 93 |
+| Average ticket | $40.51 |
+| Average capacity | 90.3% |
+| Best week | 1999-04-04 · $170,346 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Set during Christmas 1183 at Henry II of England's castle in Chinon, Anjou, Angevin Empire, the play opens with the arrival of Henry's wife Eleanor of Aquitaine, whom he has had imprisoned since 1173. The story concerns the gamesmanship between Henry, Eleanor, their three surviving sons Richard, Geoffrey, and John, and their Christmas Court guest, the King of France, Philip II Augustus (French: Philippe Auguste), who was the son of Eleanor's ex-husband, Louis VII of France (by his third wife, Adelaide). Also involved is Philip's half-sister Alais (by Louis VII's second wife Constance), who has been at court since she was betrothed to Richard at age eight, but has since become Henry's mistress.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Lion in Winter](https://en.wikipedia.org/wiki/The_Lion_in_Winter) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

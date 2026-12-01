@@ -1,25 +1,289 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314207"
 title: "Immoral Isabella?"
 slug: "immoral-isabella-1927"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1927-10-27"
-closing_date: null
-preview_date: null
-performances: 60
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Bijou Theatre"
-  city: "New York"
-  id: "7145"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-10-27"
+  closing: null
+counts:
+  previews: null
+  performances: 60
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Bijou Theatre"
+      city: "New York"
+      start: "1927-10-27"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lord of the Court, Guard, Page, etc."
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian Woman"
+      performer: "Blanche Collins"
+      person_id: "11757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord of the Court, Guard, Page, etc."
+      performer: "Carl Parks"
+      person_id: "14355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Court, Guard, Page, etc."
+      performer: "Christine Hunter"
+      person_id: "17929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian Woman"
+      performer: "Dorothy Paule"
+      person_id: "25323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Court, Guard, Page, etc."
+      performer: "Dorothy Swick"
+      person_id: "25424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roderigo"
+      performer: "Edward Rose"
+      person_id: "28257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Talavera"
+      performer: "Eugene Powers"
+      person_id: "32418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Court, Guard, Page, etc."
+      performer: "Evelyn Frost"
+      person_id: "32878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabela"
+      performer: "Frances Starr"
+      person_id: "34830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Moor"
+      performer: "Gordon Mullen"
+      person_id: "41327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Court, Guard, Page, etc."
+      performer: "Hilma Moss"
+      person_id: "47071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord of the Court, Guard, Page, etc."
+      performer: "Howard Allen"
+      person_id: "47348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jester"
+      performer: "Irwin Emmer"
+      person_id: "48828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord of the Court, Guard, Page, etc."
+      performer: "James Lansing"
+      person_id: "51784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bishop"
+      performer: "Joseph Burke"
+      person_id: "59448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christopher Columbus"
+      performer: "Julius McVicker"
+      person_id: "61352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Court, Guard, Page, etc."
+      performer: "Marie Todd"
+      person_id: "73723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Court, Guard, Page, etc."
+      performer: "Marion Barnett"
+      person_id: "73960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Court, Guard, Page, etc."
+      performer: "Marjorie King"
+      person_id: "74424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Court, Guard, Page, etc."
+      performer: "Mary Hill"
+      person_id: "75864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beatrice"
+      performer: "Patricia Barclay"
+      person_id: "86917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord of the Court, Guard, Page, etc."
+      performer: "Raymond Jones"
+      person_id: "91738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ferdinand"
+      performer: "Reginald Mason"
+      person_id: "92051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Court, Guard, Page, etc."
+      performer: "Sally Matthews"
+      person_id: "97956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian Brave"
+      performer: "Sam Hassan"
+      person_id: "98106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord of the Court, Guard, Page, etc."
+      performer: "Willie Trost"
+      person_id: "111784"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Mabel Brownell"
+      person_id: "70936"
+  producers:
+    - role: "producer"
+      name: "Chamberlain Brown"
+      person_id: "15789"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Immoral Isabella?
@@ -34,8 +298,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 60 |
-| Theatre | Bijou Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Bijou Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,15 +317,37 @@ sources:
 | Christopher Columbus | Julius McVicker |
 | Ferdinand | Reginald Mason |
 | Indian Brave | Sam Hassan |
-| Indian Woman | Blanche Collins, Dorothy Paule |
+| Indian Woman | Blanche Collins |
+| Indian Woman | Dorothy Paule |
 | Isabela | Frances Starr |
 | Jester | Irwin Emmer |
-| Lady of the Court, Guard, Page, etc. | Christine Hunter, Dorothy Swick, Evelyn Frost, Hilma Moss, Marie Todd, Marion Barnett, Marjorie King, Mary Hill, Sally Matthews |
-| Lord of the Court, Guard, Page, etc. | Carl Parks, Howard Allen, James Lansing, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Raymond Jones, Willie Trost |
+| Lady of the Court, Guard, Page, etc. | Christine Hunter |
+| Lady of the Court, Guard, Page, etc. | Dorothy Swick |
+| Lady of the Court, Guard, Page, etc. | Evelyn Frost |
+| Lady of the Court, Guard, Page, etc. | Hilma Moss |
+| Lady of the Court, Guard, Page, etc. | Marie Todd |
+| Lady of the Court, Guard, Page, etc. | Marion Barnett |
+| Lady of the Court, Guard, Page, etc. | Marjorie King |
+| Lady of the Court, Guard, Page, etc. | Mary Hill |
+| Lady of the Court, Guard, Page, etc. | Sally Matthews |
+| Lord of the Court, Guard, Page, etc. | Willie Trost |
+| Lord of the Court, Guard, Page, etc. | Carl Parks |
+| Lord of the Court, Guard, Page, etc. | Howard Allen |
+| Lord of the Court, Guard, Page, etc. | James Lansing |
+| Lord of the Court, Guard, Page, etc. | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Lord of the Court, Guard, Page, etc. | Raymond Jones |
 | Roderigo | Edward Rose |
 | Talavera | Eugene Powers |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -63,11 +355,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Mabel Brownell |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Chamberlain Brown |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -75,19 +379,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Lawton Campbell |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

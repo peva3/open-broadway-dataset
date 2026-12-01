@@ -1,30 +1,258 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322822"
 title: "The Grass Harp"
 slug: "the-grass-harp-1952"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1952-03-27"
-closing_date: "1952-04-26"
-preview_date: null
-performances: 36
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1952-03-27"
+  closing: "1952-04-26"
+counts:
+  previews: null
+  performances: 36
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1952-03-27"
+      end: "1952-04-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Miss Baby Love Dallas"
+      performer: "Alice Pearce"
+      person_id: "3422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Eddie Stover"
+      performer: "Anthony McGrath"
+      person_id: "6215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catherine Creek"
+      performer: "Georgia Burke"
+      person_id: "39694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Baker's Wife"
+      performer: "Gertrude Flynn"
+      person_id: "40230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Postmaster"
+      performer: "Jay Barney"
+      person_id: "53239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Collin Talbo"
+      performer: "Johnny Stewart"
+      person_id: "58976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Morris Ritz"
+      performer: "Jonathan Harris"
+      person_id: "59147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brophy"
+      performer: "Jules Racine"
+      person_id: "60884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Larry Robinson"
+      person_id: "64784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maude Riordan"
+      performer: "Lenka Peterson"
+      person_id: "65965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly Talbo"
+      performer: "Mildred Natwick"
+      person_id: "79839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Reverend"
+      performer: "Ralph Hertz"
+      person_id: "91081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Charlie Cool"
+      performer: "Russell Collins"
+      person_id: "96932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Verena Talbo"
+      performer: "Ruth Nelson"
+      person_id: "97338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Barber"
+      performer: "Sterling Holloway"
+      person_id: "101453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Reverend's Wife"
+      performer: "Susan Steell"
+      person_id: "102196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Sheriff"
+      performer: "Val Dufour"
+      person_id: "106526"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Claude Monteux"
+      person_id: "18799"
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Virgil Thomson"
+      person_id: "107771"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Andrew Lyndon"
+      person_id: "4752"
+    - department: "direction"
+      role: "director"
+      name: "Robert Lewis"
+      person_id: "94418"
+    - department: "design"
+      role: "costume designer"
+      name: "Cecil Beaton"
+      person_id: "15567"
+  producers:
+    - role: "assistant to the producer"
+      name: "Ellen Newald"
+      person_id: "29984"
+    - role: "producer (in association with)"
+      name: "Rita Allen"
+      person_id: "93442"
+    - role: "producer"
+      name: "Subber"
+      person_id: "97825"
+  crew:
+    - role: "production stage manager"
+      name: "BD Kranz"
+      person_id: "7987"
+    - role: "assistant stage manager"
+      name: "Jules Racine"
+      person_id: "60884"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Grass Harp (play)"
+  url: "https://en.wikipedia.org/wiki/The_Grass_Harp_%28play%29"
+  pageid: 51411463
+  match_score: 13
+  summary: "The Grass Harp is a play written by Truman Capote based on his novel of the same name. Producer Saint Subber staged it on Broadway in 1952. It was Capote's first play."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Grass Harp
 
 *Original play · opened 27 March 1952 at the Martin Beck Theatre, New York*
+
+## Summary
+
+The Grass Harp is a play written by Truman Capote based on his novel of the same name. Producer Saint Subber staged it on Broadway in 1952. It was Capote's first play.
 
 ## Run
 
@@ -34,8 +262,14 @@ sources:
 | Previewed from | — |
 | Closed | 1952-04-26 |
 | Performances | 36 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,7 +293,11 @@ sources:
 | The Sheriff | Val Dufour |
 | Verena Talbo | Ruth Nelson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -99,6 +337,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Jules Racine |
 | production stage manager | BD Kranz |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -107,17 +349,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Truman Capote |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Grass Harp (play)](https://en.wikipedia.org/wiki/The_Grass_Harp_%28play%29) (CC BY-SA).

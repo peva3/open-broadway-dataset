@@ -1,25 +1,365 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3012"
 title: "Dame Edna: The Royal Tour"
 slug: "dame-edna-the-royal-tour-1999"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1999-10-17"
-closing_date: "2000-07-02"
-preview_date: null
-performances: 297
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1999-10-17"
+  closing: "2000-07-02"
+counts:
+  previews: null
+  performances: 297
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1999-10-17"
+      end: "2000-07-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dame Edna"
+      performer: "Edna Everage"
+      person_id: "20570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dame Edna"
+      performer: "Madge Allsop"
+      person_id: "71398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Gorgeous Ednaette #1"
+      performer: "Roxane Barlow"
+      person_id: "96457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Equally Gorgeous Ednaette #2"
+      performer: "Tamlyn Brooke Orlando"
+      person_id: "103012"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger"
+      name: "Andrew Ross"
+      person_id: "4788"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jason Kantrowitz"
+      person_id: "53142"
+    - department: "design"
+      role: "scenic designer"
+      name: "Kenneth Foy"
+      person_id: "63339"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "costume designer"
+      name: "Stephen Adnitt"
+      person_id: "101188"
+  producers:
+    - role: "associate producer"
+      name: "Allen Spivak"
+      person_id: "3817"
+    - role: "producer"
+      name: "Leonard Soloway"
+      person_id: "66452"
+  crew:
+    - role: "production manager"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "production stage manager"
+      name: "James W Gibbs"
+      person_id: "52258"
+    - role: "stage manager"
+      name: "Michele M Trimble"
+      person_id: "79386"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1999-09-19"
+  last_week: "2000-07-02"
+  weeks: 42
+  total_gross: 9815693
+  total_attendance: 203582
+  total_performances: 297
+  average_ticket: 48.21
+  average_capacity_pct: 79.2
+  best_week: "2000-07-02"
+  best_week_gross: 338447
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1999-09-19"
+      gross: 114200
+      attendance: 3997
+      capacity_pct: 65.31
+      performances: 0
+    - week: "1999-09-26"
+      gross: 139661
+      attendance: 4903
+      capacity_pct: 80.11
+      performances: 0
+    - week: "1999-10-03"
+      gross: 149461
+      attendance: 4827
+      capacity_pct: 78.87
+      performances: 0
+    - week: "1999-10-10"
+      gross: 173433
+      attendance: 5102
+      capacity_pct: 83.37
+      performances: 0
+    - week: "1999-10-17"
+      gross: 134538
+      attendance: 3818
+      capacity_pct: 62.39
+      performances: 1
+    - week: "1999-10-24"
+      gross: 219750
+      attendance: 5151
+      capacity_pct: 84.17
+      performances: 8
+    - week: "1999-10-31"
+      gross: 244238
+      attendance: 5593
+      capacity_pct: 91.39
+      performances: 8
+    - week: "1999-11-07"
+      gross: 245734
+      attendance: 5293
+      capacity_pct: 86.49
+      performances: 8
+    - week: "1999-11-14"
+      gross: 272960
+      attendance: 5831
+      capacity_pct: 95.28
+      performances: 8
+    - week: "1999-11-21"
+      gross: 278366
+      attendance: 5826
+      capacity_pct: 95.2
+      performances: 8
+    - week: "1999-11-28"
+      gross: 294232
+      attendance: 5727
+      capacity_pct: 93.58
+      performances: 8
+    - week: "1999-12-05"
+      gross: 290631
+      attendance: 5474
+      capacity_pct: 89.44
+      performances: 8
+    - week: "1999-12-12"
+      gross: 305896
+      attendance: 5761
+      capacity_pct: 94.13
+      performances: 8
+    - week: "1999-12-19"
+      gross: 278778
+      attendance: 5122
+      capacity_pct: 83.69
+      performances: 8
+    - week: "1999-12-26"
+      gross: 219058
+      attendance: 3955
+      capacity_pct: 64.62
+      performances: 8
+    - week: "2000-01-02"
+      gross: 289128
+      attendance: 5043
+      capacity_pct: 82.4
+      performances: 8
+    - week: "2000-01-09"
+      gross: 238414
+      attendance: 4176
+      capacity_pct: 68.24
+      performances: 8
+    - week: "2000-01-16"
+      gross: 263583
+      attendance: 4611
+      capacity_pct: 75.34
+      performances: 8
+    - week: "2000-01-23"
+      gross: 255988
+      attendance: 4132
+      capacity_pct: 67.52
+      performances: 8
+    - week: "2000-01-30"
+      gross: 242337
+      attendance: 4281
+      capacity_pct: 69.95
+      performances: 8
+    - week: "2000-02-06"
+      gross: 220746
+      attendance: 4163
+      capacity_pct: 68.02
+      performances: 8
+    - week: "2000-02-13"
+      gross: 240515
+      attendance: 4431
+      capacity_pct: 72.4
+      performances: 8
+    - week: "2000-02-20"
+      gross: 251162
+      attendance: 5066
+      capacity_pct: 82.78
+      performances: 8
+    - week: "2000-02-27"
+      gross: 271112
+      attendance: 5495
+      capacity_pct: 89.79
+      performances: 8
+    - week: "2000-03-05"
+      gross: 222208
+      attendance: 4483
+      capacity_pct: 73.25
+      performances: 8
+    - week: "2000-03-12"
+      gross: 239321
+      attendance: 4966
+      capacity_pct: 81.14
+      performances: 8
+    - week: "2000-03-19"
+      gross: 252955
+      attendance: 5385
+      capacity_pct: 87.99
+      performances: 8
+    - week: "2000-03-26"
+      gross: 244377
+      attendance: 5100
+      capacity_pct: 83.33
+      performances: 8
+    - week: "2000-04-02"
+      gross: 219446
+      attendance: 4596
+      capacity_pct: 75.1
+      performances: 8
+    - week: "2000-04-09"
+      gross: 204440
+      attendance: 4308
+      capacity_pct: 70.39
+      performances: 8
+    - week: "2000-04-16"
+      gross: 206582
+      attendance: 4216
+      capacity_pct: 68.89
+      performances: 8
+    - week: "2000-04-23"
+      gross: 203604
+      attendance: 3898
+      capacity_pct: 63.69
+      performances: 8
+    - week: "2000-04-30"
+      gross: 213659
+      attendance: 4509
+      capacity_pct: 73.68
+      performances: 8
+    - week: "2000-05-07"
+      gross: 215649
+      attendance: 4517
+      capacity_pct: 73.81
+      performances: 8
+    - week: "2000-05-14"
+      gross: 203894
+      attendance: 4273
+      capacity_pct: 69.82
+      performances: 8
+    - week: "2000-05-21"
+      gross: 217230
+      attendance: 4604
+      capacity_pct: 75.23
+      performances: 8
+    - week: "2000-05-28"
+      gross: 218344
+      attendance: 4641
+      capacity_pct: 75.83
+      performances: 8
+    - week: "2000-06-04"
+      gross: 178461
+      attendance: 4033
+      capacity_pct: 65.9
+      performances: 8
+    - week: "2000-06-11"
+      gross: 240537
+      attendance: 5082
+      capacity_pct: 83.04
+      performances: 8
+    - week: "2000-06-18"
+      gross: 267454
+      attendance: 5431
+      capacity_pct: 88.74
+      performances: 8
+    - week: "2000-06-25"
+      gross: 295164
+      attendance: 5855
+      capacity_pct: 95.67
+      performances: 8
+    - week: "2000-07-02"
+      gross: 338447
+      attendance: 5907
+      capacity_pct: 96.52
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Dame Edna: The Royal Tour
@@ -34,24 +374,39 @@ sources:
 | Previewed from | — |
 | Closed | 2000-07-02 |
 | Performances | 297 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Dame Edna | Edna Everage, Madge Allsop |
+| Dame Edna | Edna Everage |
+| Dame Edna | Madge Allsop |
 | The Equally Gorgeous Ednaette #2 | Tamlyn Brooke Orlando |
 | The Gorgeous Ednaette #1 | Roxane Barlow |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
 | music arranger | Andrew Ross |
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -81,6 +436,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | James W Gibbs |
 | stage manager | Michele M Trimble |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -88,17 +447,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Barry Humphries |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 42 |
+| First report | 1999-09-19 |
+| Last report | 2000-07-02 |
+| Total gross | $9,815,693 |
+| Paid attendance | 203,582 |
+| Reported performances | 297 |
+| Average ticket | $48.21 |
+| Average capacity | 79.2% |
+| Best week | 2000-07-02 · $338,447 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

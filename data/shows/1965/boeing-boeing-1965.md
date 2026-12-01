@@ -1,30 +1,187 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321514"
 title: "Boeing-Boeing"
 slug: "boeing-boeing-1965"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1965-02-01"
-closing_date: "1965-02-20"
-preview_date: null
-performances: 23
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1965-02-01"
+  closing: "1965-02-20"
+counts:
+  previews: null
+  performances: 23
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1965-02-01"
+      end: "1965-02-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Robert"
+      performer: "Carleton Carpenter"
+      person_id: "14452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janet"
+      performer: "Diana Millay"
+      person_id: "23303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernard"
+      performer: "Gerald Harper"
+      person_id: "39890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacqueline"
+      performer: "Hilary Holden"
+      person_id: "46956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert"
+      performer: "Ian Carmichael"
+      person_id: "47904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judith"
+      performer: "Joanna Morris"
+      person_id: "56094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Berthe"
+      performer: "Maureen Pryor"
+      person_id: "77086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judith"
+      performer: "Nelle Nugent"
+      person_id: "84247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacqueline"
+      performer: "Susan Carr"
+      person_id: "102051"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Jack Minster"
+      person_id: "50509"
+    - department: "design"
+      role: "scenic designer"
+      name: "Hutchinson Scott"
+      person_id: "47824"
+    - department: "design"
+      role: "lighting designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Hal Wallis"
+      person_id: "42946"
+    - role: "producer"
+      name: "Martin Lee"
+      person_id: "75299"
+  crew:
+    - role: "production stage manager"
+      name: "Ben Janney"
+      person_id: "9220"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Boeing-Boeing (play)"
+  url: "https://en.wikipedia.org/wiki/Boeing-Boeing_%28play%29"
+  pageid: 11168308
+  match_score: 10
+  summary: "Boeing-Boeing is a farce written by the French playwright Marc Camoletti. The English-language adaptation, translated by Beverley Cross, was first staged in London at the Apollo Theatre in 1962 and transferred to the Duchess Theatre in 1965, running for seven years. In 1991, the play was listed in the Guinness Book of Records as the most performed French play throughout the world."
+  plot: "The play is set in the 1960s, and centres on bachelor Bernard, who has a flat in Paris, and three airline stewardesses all engaged to him without knowing about each other.  Bernard's life gets bumpy when his friend Robert comes to stay, and complications such as weather and a new, speedier Boeing jet disrupt his careful planning. Soon, all three stewardesses are in the city simultaneously and catastrophe looms."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Boeing-Boeing
 
 *Original play · opened 01 February 1965 at the Cort Theatre (Broadway), New York*
+
+## Summary
+
+Boeing-Boeing is a farce written by the French playwright Marc Camoletti. The English-language adaptation, translated by Beverley Cross, was first staged in London at the Apollo Theatre in 1962 and transferred to the Duchess Theatre in 1965, running for seven years. In 1991, the play was listed in the Guinness Book of Records as the most performed French play throughout the world.
 
 ## Run
 
@@ -34,8 +191,14 @@ sources:
 | Previewed from | — |
 | Closed | 1965-02-20 |
 | Performances | 23 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,12 +206,23 @@ sources:
 | --- | --- |
 | Bernard | Gerald Harper |
 | Berthe | Maureen Pryor |
-| Jacqueline | Hilary Holden, Susan Carr |
+| Jacqueline | Susan Carr |
+| Jacqueline | Hilary Holden |
 | Janet | Diana Millay |
-| Judith | Joanna Morris, Nelle Nugent |
-| Robert | Carleton Carpenter, Ian Carmichael |
+| Judith | Joanna Morris |
+| Judith | Nelle Nugent |
+| Robert | Carleton Carpenter |
+| Robert | Ian Carmichael |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -77,23 +251,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Ben Janney |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Marc Camoletti |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is set in the 1960s, and centres on bachelor Bernard, who has a flat in Paris, and three airline stewardesses all engaged to him without knowing about each other.  Bernard's life gets bumpy when his friend Robert comes to stay, and complications such as weather and a new, speedier Boeing jet disrupt his careful planning. Soon, all three stewardesses are in the city simultaneously and catastrophe looms.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Boeing-Boeing (play)](https://en.wikipedia.org/wiki/Boeing-Boeing_%28play%29) (CC BY-SA).

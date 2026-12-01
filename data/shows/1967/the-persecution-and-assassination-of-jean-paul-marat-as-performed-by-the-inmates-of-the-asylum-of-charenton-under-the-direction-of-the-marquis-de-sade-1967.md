@@ -1,25 +1,284 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2708"
 title: "The Persecution and Assassination of Jean-Paul Marat as Performed by the Inmates of the Asylum of Charenton under the Direction of the Marquis de Sade"
 slug: "the-persecution-and-assassination-of-jean-paul-marat-as-performed-by-the-inmates-of-the-asylum-of-charenton-under-the-direction-of-the-marquis-de-sade-1967"
+aliases: []
 show_type: null
 production_type: "revival"
-opening_date: "1967-01-03"
-closing_date: "1967-02-25"
-preview_date: null
-performances: 55
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Majestic Theatre"
-  city: "New York"
-  id: "5052"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1967-01-03"
+  closing: "1967-02-25"
+counts:
+  previews: null
+  performances: 55
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Majestic Theatre (Broadway)"
+      city: "New York"
+      start: "1967-01-03"
+      end: "1967-02-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mad animal"
+      performer: "Abe Vigoda"
+      person_id: "576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lavoisier"
+      performer: "Allan Louw"
+      person_id: "3691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Coulmier"
+      performer: "Barbara Cason"
+      person_id: "8169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patient"
+      performer: "Carol Teitel"
+      person_id: "14835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rossignol"
+      performer: "Christine Norden"
+      person_id: "17957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Clive Revill"
+      person_id: "19190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jean-Paul Marat"
+      performer: "Dennis Patrick"
+      person_id: "23068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herald"
+      performer: "Douglas Watson"
+      person_id: "25763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nun"
+      performer: "Edmond Varrato"
+      person_id: "27266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother"
+      performer: "Fay Chaiken"
+      person_id: "33501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kokol"
+      performer: "Gerard Russak"
+      person_id: "40047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Glenda Jackson"
+      person_id: "40943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polooch"
+      performer: "Igors Gavon"
+      person_id: "48113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schoolmaster"
+      performer: "James Cahill"
+      person_id: "51301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deuperret"
+      performer: "Jered Barclay"
+      person_id: "54699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voltaire"
+      performer: "John Tormey"
+      person_id: "58687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cucurucu"
+      performer: "Leonard Drum"
+      person_id: "66364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Patrick Magee"
+      person_id: "87222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father"
+      performer: "Peter Blaxill"
+      person_id: "89030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simonne Evrard"
+      performer: "Shellie Feldman"
+      person_id: "99727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Coulmier"
+      performer: "Stephen Elliott"
+      person_id: "101254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte Corday"
+      performer: "Verna Bloom"
+      person_id: "106965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marquis de Sade"
+      performer: "William Roerick"
+      person_id: "111408"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Peter Weiss"
+      person_id: "89470"
+    - department: "music"
+      role: "composer"
+      name: "Richard Peaslee"
+      person_id: "93038"
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Richard Peaslee"
+      person_id: "93038"
+    - department: "direction"
+      role: "director"
+      name: "Donald Driver"
+      person_id: "24226"
+    - department: "design"
+      role: "scenic designer"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "costume designer"
+      name: "Lewis Brown"
+      person_id: "67000"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+  producers:
+    - role: "producer"
+      name: "Zev Bufman"
+      person_id: "112585"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Persecution and Assassination of Jean-Paul Marat as Performed by the Inmates of the Asylum of Charenton under the Direction of the Marquis de Sade
@@ -34,8 +293,14 @@ sources:
 | Previewed from | — |
 | Closed | 1967-02-25 |
 | Performances | 55 |
-| Theatre | Majestic Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Majestic Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,14 +321,20 @@ sources:
 | Mrs. Coulmier | Barbara Cason |
 | Nun | Edmond Varrato |
 | Patient | Carol Teitel |
-| Performer | Clive Revill, Glenda Jackson, Patrick Magee |
+| Performer | Clive Revill |
+| Performer | Glenda Jackson |
+| Performer | Patrick Magee |
 | Polooch | Igors Gavon |
 | Rossignol | Christine Norden |
 | Schoolmaster | James Cahill |
 | Simonne Evrard | Shellie Feldman |
 | Voltaire | John Tormey |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -94,18 +365,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | press representative | Seymour Krawitz |
 | producer | Zev Bufman |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,448 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6600"
 title: "Peter Pan"
 slug: "peter-pan-1998"
+aliases:
+  - "Peter Pan, or The Boy Who Wouldn’t Grow Up (full title)"
 show_type: "musical"
 production_type: "revival"
-opening_date: "1998-11-23"
-closing_date: "1999-01-03"
-preview_date: null
-performances: 48
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Marquis Theatre"
-  city: "New York"
-  id: "7040"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1998-11-23"
+  closing: "1999-01-03"
+counts:
+  previews: null
+  performances: 48
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Marquis Theatre"
+      city: "New York"
+      start: "1998-11-23"
+      end: "1999-01-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Tootles"
+      performer: "Aileen Quinn"
+      person_id: "1465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Curly"
+      performer: "Alon Williams"
+      person_id: "4010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Darling/Mermaid/Wendy (Grown-Up)"
+      performer: "Barbara McCulloh"
+      person_id: "8315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate"
+      performer: "Brian Shepard"
+      person_id: "12951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian"
+      performer: "Buck Mason"
+      person_id: "13359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Casey Miles Good"
+      person_id: "15243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Pan"
+      performer: "Cathy Rigby"
+      person_id: "15527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Darling"
+      performer: "Chase Kniffen"
+      person_id: "17430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tiger Lily"
+      performer: "Dana Solimando"
+      person_id: "20814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Twin"
+      performer: "Doreen Chila"
+      person_id: "24574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael Darling"
+      performer: "Drake English"
+      person_id: "25800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wendy Darling"
+      performer: "Elisa Sagardia"
+      person_id: "29387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael Darling"
+      performer: "Harrison Chad"
+      person_id: "43673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Twin"
+      performer: "Janet Higgins"
+      person_id: "52877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate"
+      performer: "Jeffrey Elsass"
+      person_id: "54291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian"
+      performer: "Kim Arnett"
+      person_id: "63778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael Darling"
+      performer: "Michael Kirsch"
+      person_id: "78854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Smee"
+      performer: "Michael Nostrand"
+      person_id: "79016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Twin"
+      performer: "Michelle Berti"
+      person_id: "79410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Darling/Captain Hook"
+      performer: "Paul Schoeffler"
+      person_id: "87975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noodler"
+      performer: "Randy A Davis"
+      person_id: "91345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Randy Davis"
+      person_id: "91358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Roger Preston Smith"
+      person_id: "95447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sam Zeller"
+      person_id: "98240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slightly"
+      performer: "Scott Bridges"
+      person_id: "98940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecco"
+      performer: "Tony Spinosa"
+      person_id: "105970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Alan Coats"
+      person_id: "110170"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist (additional)"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "music"
+      role: "orchestrator"
+      name: "Brian Tidwell"
+      person_id: "12964"
+    - department: "music"
+      role: "associate conductor"
+      name: "Bruce Barnes"
+      person_id: "13123"
+    - department: "music"
+      role: "lyricist"
+      name: "Carolyn Leigh"
+      person_id: "15036"
+    - department: "music"
+      role: "music arranger"
+      name: "Craig Barna"
+      person_id: "19951"
+    - department: "music"
+      role: "composer (additional)"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "composer (additional music)"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "composer"
+      name: "Mark Charlap"
+      person_id: "74601"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Michael Rice"
+      person_id: "79108"
+    - department: "direction"
+      role: "director"
+      name: "Glenn Casale"
+      person_id: "40957"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "John Charron"
+      person_id: "57114"
+    - department: "direction"
+      role: "choreographer"
+      name: "Patti Colombo"
+      person_id: "87340"
+    - department: "design"
+      role: "sound designer"
+      name: "Francois Bergeron"
+      person_id: "35139"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Iacovelli"
+      person_id: "57778"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "wig designer"
+      name: "Robert Cybula"
+      person_id: "93948"
+    - department: "design"
+      role: "costume designer"
+      name: "Shigeru Yaji"
+      person_id: "99860"
+  producers:
+    - role: "producer (in association with)"
+      name: "J Lynn Singleton"
+      person_id: "49608"
+    - role: "producer"
+      name: "Nederlander Organization"
+      person_id: "84077"
+  crew:
+    - role: "assistant stage manager"
+      name: "Gina Farina"
+      person_id: "40582"
+    - role: "production stage manager"
+      name: "Michael McEowen"
+      person_id: "78964"
+    - role: "stage manager"
+      name: "Nevin Hedley"
+      person_id: "84482"
+  orchestra:
+    - instrument: "trombone"
+      performer: "Bill Whitaker"
+      person_id: "11321"
+      chair: null
+    - instrument: "violin"
+      performer: "Heidi Stubner"
+      person_id: "44936"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Joe Reardon"
+      person_id: "56478"
+      chair: null
+    - instrument: "harp"
+      performer: "Laura Sherman"
+      person_id: "65007"
+      chair: null
+    - instrument: "french horn"
+      performer: "Richard Tremarello"
+      person_id: "93209"
+      chair: null
+    - instrument: "cello"
+      performer: "Roger Shell"
+      person_id: "95462"
+      chair: null
+    - instrument: "drums"
+      performer: "Steve Bartosik"
+      person_id: "101478"
+      chair: null
+    - instrument: "bass"
+      performer: "Tom Mendel"
+      person_id: "105517"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1998-11-22"
+  last_week: "1999-01-03"
+  weeks: 7
+  total_gross: 4376576
+  total_attendance: 75248
+  total_performances: 48
+  average_ticket: 58.16
+  average_capacity_pct: 88.3
+  best_week: "1999-01-03"
+  best_week_gross: 788907
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1998-11-22"
+      gross: 337479
+      attendance: 6106
+      capacity_pct: 76.56
+      performances: 0
+    - week: "1998-11-29"
+      gross: 652741
+      attendance: 11892
+      capacity_pct: 93.2
+      performances: 8
+    - week: "1998-12-06"
+      gross: 601004
+      attendance: 10707
+      capacity_pct: 83.91
+      performances: 8
+    - week: "1998-12-13"
+      gross: 626248
+      attendance: 10744
+      capacity_pct: 84.2
+      performances: 8
+    - week: "1998-12-20"
+      gross: 653635
+      attendance: 11010
+      capacity_pct: 86.29
+      performances: 8
+    - week: "1998-12-27"
+      gross: 716562
+      attendance: 11975
+      capacity_pct: 93.85
+      performances: 8
+    - week: "1999-01-03"
+      gross: 788907
+      attendance: 12814
+      capacity_pct: 100.42
+      performances: 8
+wikipedia:
+  title: "Peter Pan"
+  url: "https://en.wikipedia.org/wiki/Peter_Pan"
+  pageid: 1363820
+  match_score: 4
+  summary: "Peter Pan commonly refers to:\n\nPeter Pan (character), a fictional boy who refuses to grow up, created by Scottish author J. M. Barrie\nPeter Pan (play and novel) (1904), the play that first popularised the character\nPeter Pan may also refer to:"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Peter Pan
 
 *Revival musical · opened 23 November 1998 at the Marquis Theatre, New York*
+
+## Summary
+
+Peter Pan commonly refers to:
+
+Peter Pan (character), a fictional boy who refuses to grow up, created by Scottish author J. M. Barrie
+Peter Pan (play and novel) (1904), the play that first popularised the character
+Peter Pan may also refer to:
 
 ## Run
 
@@ -34,34 +452,52 @@ sources:
 | Previewed from | — |
 | Closed | 1999-01-03 |
 | Performances | 48 |
-| Theatre | Marquis Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Marquis Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | 1st Twin | Janet Higgins |
-| 2nd Twin | Doreen Chila, Michelle Berti |
+| 2nd Twin | Doreen Chila |
+| 2nd Twin | Michelle Berti |
 | Cecco | Tony Spinosa |
 | Curly | Alon Williams |
-| Ensemble | Casey Miles Good, Randy Davis, Roger Preston Smith, Sam Zeller |
-| Indian | Buck Mason, Kim Arnett |
+| Ensemble | Casey Miles Good |
+| Ensemble | Randy Davis |
+| Ensemble | Roger Preston Smith |
+| Ensemble | Sam Zeller |
+| Indian | Buck Mason |
+| Indian | Kim Arnett |
 | John Darling | Chase Kniffen |
-| Michael Darling | Drake English, Harrison Chad, Michael Kirsch |
+| Michael Darling | Drake English |
+| Michael Darling | Harrison Chad |
+| Michael Darling | Michael Kirsch |
 | Mr. Darling/Captain Hook | Paul Schoeffler |
 | Mr. Smee | Michael Nostrand |
 | Mrs. Darling/Mermaid/Wendy (Grown-Up) | Barbara McCulloh |
 | Noodler | Randy A Davis |
 | Performer | William Alan Coats |
 | Peter Pan | Cathy Rigby |
-| Pirate | Brian Shepard, Jeffrey Elsass |
+| Pirate | Brian Shepard |
+| Pirate | Jeffrey Elsass |
 | Slightly | Scott Bridges |
 | Tiger Lily | Dana Solimando |
 | Tootles | Aileen Quinn |
 | Wendy Darling | Elisa Sagardia |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -141,16 +577,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | David Benken |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 1998-11-22 |
+| Last report | 1999-01-03 |
+| Total gross | $4,376,576 |
+| Paid attendance | 75,248 |
+| Reported performances | 48 |
+| Average ticket | $58.16 |
+| Average capacity | 88.3% |
+| Best week | 1999-01-03 · $788,907 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Peter Pan](https://en.wikipedia.org/wiki/Peter_Pan) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

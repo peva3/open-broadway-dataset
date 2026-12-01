@@ -1,30 +1,434 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-331522"
 title: "The Front Page"
 slug: "the-front-page-2016"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2016-10-20"
-closing_date: "2017-01-29"
-preview_date: "2016-09-20"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: "2016-09-20"
+  opening: "2016-10-20"
+  closing: "2017-01-29"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "2016-10-20"
+      end: "2017-01-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Caroline Hewitt"
+      person_id: "14918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Murphy"
+      performer: "Christopher McDonald"
+      person_id: "18117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kruger"
+      performer: "Clarke Thorell"
+      person_id: "18741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mayor"
+      performer: "Dann Florek"
+      person_id: "21138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diamond Louie"
+      performer: "Danny Mastrogiorgio"
+      person_id: "21191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schwartz"
+      performer: "David Pittu"
+      person_id: "22143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Drew McVety"
+      person_id: "25827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McCue"
+      performer: "Dylan Baker"
+      person_id: "25998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peggy Grant"
+      performer: "Halley Feiffer"
+      person_id: "42989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Grant"
+      performer: "Holland Taylor"
+      person_id: "47123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bensinger"
+      performer: "Jefferson Mays"
+      person_id: "54255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank"
+      performer: "Joe Forbrich"
+      person_id: "56319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilson"
+      performer: "Joey Slotnick"
+      person_id: "56671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff Hartman"
+      performer: "John Goodman"
+      person_id: "57573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl Williams"
+      performer: "John Magaro"
+      person_id: "58046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hildy Johnson"
+      performer: "John Slattery"
+      person_id: "58565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Policeman"
+      performer: "Jonathan Spivey"
+      person_id: "59204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Endicott"
+      performer: "Lewis J Stadlen"
+      person_id: "67033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woodenshoes Eichhorn"
+      performer: "Micah Stock"
+      person_id: "78395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Michael X Martin"
+      person_id: "79304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Burns"
+      performer: "Nathan Lane"
+      person_id: "83930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jennie"
+      performer: "Patricia Conolly"
+      person_id: "86953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pippa Pearthree"
+      person_id: "90233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Boy Scout"
+      performer: "Richard Gallagher"
+      person_id: "92748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Pincus"
+      performer: "Robert Morse"
+      person_id: "94569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mollie Malloy"
+      performer: "Sherie Rene Scott"
+      person_id: "99772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl"
+      performer: "Tony Ward"
+      person_id: "105988"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Benjamin Travis"
+      person_id: "9453"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "hair designer/make-up designer"
+      name: "Campbell Young"
+      person_id: "14109"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Chad Owens"
+      person_id: "15775"
+    - department: "design"
+      role: "set designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Hidenori Nakajo"
+      person_id: "46940"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "sound designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+  producers:
+    - role: "producer"
+      name: "Anita Waxman"
+      person_id: "5162"
+    - role: "executive producer"
+      name: "Sue Wagner"
+      person_id: "101953"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2016-09-25"
+  last_week: "2017-01-29"
+  weeks: 19
+  total_gross: 22010327
+  total_attendance: 172451
+  total_performances: 117
+  average_ticket: 127.63
+  average_capacity_pct: 98.3
+  best_week: "2016-11-27"
+  best_week_gross: 1306272
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2016-09-25"
+      gross: 921998
+      attendance: 7177
+      capacity_pct: 101.63
+      performances: 0
+    - week: "2016-10-02"
+      gross: 1083934
+      attendance: 8336
+      capacity_pct: 101.18
+      performances: 0
+    - week: "2016-10-09"
+      gross: 1221425
+      attendance: 9446
+      capacity_pct: 100.32
+      performances: 0
+    - week: "2016-10-16"
+      gross: 1278807
+      attendance: 9507
+      capacity_pct: 100.97
+      performances: 0
+    - week: "2016-10-23"
+      gross: 1104890
+      attendance: 9545
+      capacity_pct: 101.37
+      performances: 5
+    - week: "2016-10-30"
+      gross: 1242291
+      attendance: 9469
+      capacity_pct: 100.56
+      performances: 8
+    - week: "2016-11-06"
+      gross: 1282500
+      attendance: 9568
+      capacity_pct: 101.53
+      performances: 8
+    - week: "2016-11-13"
+      gross: 1253702
+      attendance: 9461
+      capacity_pct: 100.39
+      performances: 8
+    - week: "2016-11-20"
+      gross: 1249793
+      attendance: 9086
+      capacity_pct: 96.41
+      performances: 8
+    - week: "2016-11-27"
+      gross: 1306272
+      attendance: 9275
+      capacity_pct: 98.42
+      performances: 8
+    - week: "2016-12-04"
+      gross: 1239977
+      attendance: 9064
+      capacity_pct: 96.18
+      performances: 8
+    - week: "2016-12-11"
+      gross: 1293081
+      attendance: 9374
+      capacity_pct: 99.47
+      performances: 8
+    - week: "2016-12-18"
+      gross: 1210331
+      attendance: 9090
+      capacity_pct: 96.46
+      performances: 8
+    - week: "2016-12-25"
+      gross: 842662
+      attendance: 7007
+      capacity_pct: 84.97
+      performances: 7
+    - week: "2017-01-01"
+      gross: 1291255
+      attendance: 10315
+      capacity_pct: 97.29
+      performances: 9
+    - week: "2017-01-08"
+      gross: 1022453
+      attendance: 9032
+      capacity_pct: 95.84
+      performances: 8
+    - week: "2017-01-15"
+      gross: 1054043
+      attendance: 8901
+      capacity_pct: 94.45
+      performances: 8
+    - week: "2017-01-22"
+      gross: 1037308
+      attendance: 9330
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2017-01-29"
+      gross: 1073605
+      attendance: 9468
+      capacity_pct: 100.47
+      performances: 8
+wikipedia:
+  title: "The Front Page"
+  url: "https://en.wikipedia.org/wiki/The_Front_Page"
+  pageid: 61051
+  match_score: 5
+  summary: "The Front Page is a Broadway comedy about newspaper reporters on the police beat. Written by former Chicago reporters Ben Hecht and Charles MacArthur, it was first produced in 1928 and has been adapted for the cinema several times."
+  plot: "The play's single set is the dingy press room of Chicago's Criminal Courts Building, overlooking the gallows behind the Cook County Jail. Reporters from most of the city's newspapers are passing the time with poker and pungent wisecracks about the news of the day. Soon they will witness the hanging of Earl Williams, a white man and supposed Communist revolutionary convicted of killing a black policeman. Hildy Johnson, cocky star reporter for the Examiner, is late. He appears only to say goodbye; he is quitting to get a respectable job and be married. Suddenly the reporters hear that Earl Williams has escaped from the jail. All but Hildy stampede out for more information. As Hildy tries to decide how to react, Williams comes in through the window. He tells Hildy he is no revolutionary, and that he shot the police officer by accident. The reporter realizes this bewildered, harmless little man was railroaded—just to help the crooked mayor and sheriff pick up enough black votes to win re-election. It is the story of a lifetime. Hildy helps Williams hide inside a roll-top desk. His daunting challenge now is to get Williams out of the building to a safe place for an interview before rival reporters or trigger-happy policemen discover him. Hildy has no choice but to ask for help from Walter Burns, managing editor of the Examiner—a devious tyrant who would do just about anything to keep Hildy with the newspaper."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Front Page
 
 *Revival play · opened 20 October 2016 at the Broadhurst Theatre, New York*
+
+## Summary
+
+The Front Page is a Broadway comedy about newspaper reporters on the police beat. Written by former Chicago reporters Ben Hecht and Charles MacArthur, it was first produced in 1928 and has been adapted for the cinema several times.
 
 ## Run
 
@@ -34,8 +438,14 @@ sources:
 | Previewed from | 2016-09-20 |
 | Closed | 2017-01-29 |
 | Performances | unknown |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +467,8 @@ sources:
 | Mrs. Grant | Holland Taylor |
 | Murphy | Christopher McDonald |
 | Peggy Grant | Halley Feiffer |
-| Performer | Caroline Hewitt, Pippa Pearthree |
+| Performer | Caroline Hewitt |
+| Performer | Pippa Pearthree |
 | Policeman | Michael X Martin |
 | Sailor | Drew McVety |
 | Schwartz | David Pittu |
@@ -68,7 +479,15 @@ sources:
 | Wilson | Joey Slotnick |
 | Woodenshoes Eichhorn | Micah Stock |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -100,24 +519,61 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general manager | Joey+Parnes+Productions |
 | producer | Anita Waxman |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Charles MacArthur |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 19 |
+| First report | 2016-09-25 |
+| Last report | 2017-01-29 |
+| Total gross | $22,010,327 |
+| Paid attendance | 172,451 |
+| Reported performances | 117 |
+| Average ticket | $127.63 |
+| Average capacity | 98.3% |
+| Best week | 2016-11-27 · $1,306,272 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play's single set is the dingy press room of Chicago's Criminal Courts Building, overlooking the gallows behind the Cook County Jail. Reporters from most of the city's newspapers are passing the time with poker and pungent wisecracks about the news of the day. Soon they will witness the hanging of Earl Williams, a white man and supposed Communist revolutionary convicted of killing a black policeman. Hildy Johnson, cocky star reporter for the Examiner, is late. He appears only to say goodbye; he is quitting to get a respectable job and be married. Suddenly the reporters hear that Earl Williams has escaped from the jail. All but Hildy stampede out for more information. As Hildy tries to decide how to react, Williams comes in through the window. He tells Hildy he is no revolutionary, and that he shot the police officer by accident. The reporter realizes this bewildered, harmless little man was railroaded—just to help the crooked mayor and sheriff pick up enough black votes to win re-election. It is the story of a lifetime. Hildy helps Williams hide inside a roll-top desk. His daunting challenge now is to get Williams out of the building to a safe place for an interview before rival reporters or trigger-happy policemen discover him. Hildy has no choice but to ask for help from Walter Burns, managing editor of the Examiner—a devious tyrant who would do just about anything to keep Hildy with the newspaper.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Front Page](https://en.wikipedia.org/wiki/The_Front_Page) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

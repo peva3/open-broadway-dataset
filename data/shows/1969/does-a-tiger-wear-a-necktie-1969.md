@@ -1,30 +1,278 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321642"
 title: "Does a Tiger Wear a Necktie?"
 slug: "does-a-tiger-wear-a-necktie-1969"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1969-02-25"
-closing_date: "1969-03-29"
-preview_date: null
-performances: 39
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1969-02-25"
+  closing: "1969-03-29"
+counts:
+  previews: null
+  performances: 39
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1969-02-25"
+      end: "1969-03-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Bickham"
+      performer: "Al Pacino"
+      person_id: "1651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deek"
+      performer: "Bob Christian"
+      person_id: "11959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fullendorf"
+      performer: "Bruce Scott"
+      person_id: "13245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rita"
+      performer: "Catita Lord"
+      person_id: "15532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Werner"
+      performer: "David Opatoshu"
+      person_id: "22113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Winters"
+      performer: "Hal Holbrook"
+      person_id: "42902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Linda"
+      performer: "Hattie Winston"
+      person_id: "44657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Raul"
+      performer: "Hector Troy"
+      person_id: "44910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Winters"
+      performer: "Joe Ponazecki"
+      person_id: "56470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. O'Malley"
+      performer: "Jon Richards"
+      person_id: "59059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ponti"
+      performer: "Jose Perez"
+      person_id: "59318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hugo"
+      performer: "Kenneth Rosaly"
+      person_id: "63434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marietta"
+      performer: "Laura Figueroa"
+      person_id: "64906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Linda"
+      performer: "Lauren Jones"
+      person_id: "65075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tonto"
+      performer: "Lazaro Perez"
+      person_id: "65431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ringo"
+      performer: "M Emmet Walsh"
+      person_id: "70636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince"
+      performer: "Michael Brandon"
+      person_id: "78488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Werner"
+      performer: "Mitchell Jason"
+      person_id: "81198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Raul"
+      performer: "Nate Barnett"
+      person_id: "83883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conrad"
+      performer: "Roger Robinson"
+      person_id: "95456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lee"
+      performer: "Sam Watson"
+      person_id: "98227"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Michael Schultz"
+      person_id: "79149"
+    - department: "design"
+      role: "costume designer"
+      name: "David Toser"
+      person_id: "22355"
+    - department: "design"
+      role: "scenic designer"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "lighting designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+  producers:
+    - role: "producer (in association with)"
+      name: "Jay Weston"
+      person_id: "53366"
+    - role: "producer"
+      name: "Philip Rose"
+      person_id: "89832"
+  crew:
+    - role: "production stage manager"
+      name: "Leonard Auerbach"
+      person_id: "66337"
+    - role: "stage manager"
+      name: "Nate Barnett"
+      person_id: "83883"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Does a Tiger Wear a Necktie?"
+  url: "https://en.wikipedia.org/wiki/Does_a_Tiger_Wear_a_Necktie%3F"
+  pageid: 7031624
+  match_score: 6
+  summary: "Does a Tiger Wear a Necktie? (1969) was written by American playwright and screenwriter Don Petersen and premiered at the Belasco Theatre in New York. It helped to launch the careers of actors Al Pacino, Roger Robinson and Ron Thompson."
+  plot: "The story is a racially charged drama about teen drug addicts at a rehabilitation center, located on an island in a river bordering a large industrial city.\nAn English teacher tries to make a difference in his students' lives. He encounters barriers in trying to do this—the same barriers created by the system that hinders the addicts' development and keeps them coming back.\nOne addict, Bickham, is a tough white teenager who searched for his father and found him working in a seedy barber shop. Upon meeting his son, the barber shows him a dirty photograph.\nContrasting Bickham is Conrad, an African-American addict. Conrad wants to recover and marry his love Linda. During the play, his character leaves the rehabilitation group to live with his sister, who is also an addict.\nAside from the students, there are only four characters in the rehabilitation center – a teacher, a psychiatrist, a policeman, and the center's principal."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Does a Tiger Wear a Necktie?
 
 *Original play · opened 25 February 1969 at the Belasco Theatre, New York*
+
+## Summary
+
+Does a Tiger Wear a Necktie? (1969) was written by American playwright and screenwriter Don Petersen and premiered at the Belasco Theatre in New York. It helped to launch the careers of actors Al Pacino, Roger Robinson and Ron Thompson.
 
 ## Run
 
@@ -34,8 +282,14 @@ sources:
 | Previewed from | — |
 | Closed | 1969-03-29 |
 | Performances | 39 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,22 +298,34 @@ sources:
 | Bickham | Al Pacino |
 | Conrad | Roger Robinson |
 | Deek | Bob Christian |
-| Dr. Werner | David Opatoshu, Mitchell Jason |
+| Dr. Werner | David Opatoshu |
+| Dr. Werner | Mitchell Jason |
 | Fullendorf | Bruce Scott |
 | Hugo | Kenneth Rosaly |
 | Lee | Sam Watson |
-| Linda | Hattie Winston, Lauren Jones |
+| Linda | Hattie Winston |
+| Linda | Lauren Jones |
 | Marietta | Laura Figueroa |
 | Mr. O'Malley | Jon Richards |
-| Mr. Winters | Hal Holbrook, Joe Ponazecki |
+| Mr. Winters | Hal Holbrook |
+| Mr. Winters | Joe Ponazecki |
 | Ponti | Jose Perez |
 | Prince | Michael Brandon |
-| Raul | Hector Troy, Nate Barnett |
+| Raul | Hector Troy |
+| Raul | Nate Barnett |
 | Ringo | M Emmet Walsh |
 | Rita | Catita Lord |
 | Tonto | Lazaro Perez |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -90,23 +356,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Leonard Auerbach |
 | stage manager | Nate Barnett |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Don Petersen |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The story is a racially charged drama about teen drug addicts at a rehabilitation center, located on an island in a river bordering a large industrial city.
+An English teacher tries to make a difference in his students' lives. He encounters barriers in trying to do this—the same barriers created by the system that hinders the addicts' development and keeps them coming back.
+One addict, Bickham, is a tough white teenager who searched for his father and found him working in a seedy barber shop. Upon meeting his son, the barber shows him a dirty photograph.
+Contrasting Bickham is Conrad, an African-American addict. Conrad wants to recover and marry his love Linda. During the play, his character leaves the rehabilitation group to live with his sister, who is also an addict.
+Aside from the students, there are only four characters in the rehabilitation center – a teacher, a psychiatrist, a policeman, and the center's principal.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Does a Tiger Wear a Necktie?](https://en.wikipedia.org/wiki/Does_a_Tiger_Wear_a_Necktie%3F) (CC BY-SA).

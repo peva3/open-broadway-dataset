@@ -1,30 +1,405 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311650"
 title: "Equus"
 slug: "equus-2008"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2008-09-25"
-closing_date: "2009-02-08"
-preview_date: null
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2008-09-25"
+  closing: "2009-02-08"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "2008-09-25"
+      end: "2009-02-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Horse"
+      performer: "Adesola Osakalumi"
+      person_id: "1088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jill Mason"
+      performer: "Amanda Quaid"
+      person_id: "4195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jill Mason"
+      performer: "Anna Camp"
+      person_id: "5512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin Dysart"
+      performer: "Bill Buell"
+      person_id: "11058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dora Strang"
+      performer: "Carolyn McCormick"
+      person_id: "15043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horse"
+      performer: "Collin Baja"
+      person_id: "19372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alan Strang"
+      performer: "Daniel Radcliffe"
+      person_id: "21046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Dalton"
+      performer: "Graeme Malcolm"
+      person_id: "41758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hesther Salomon"
+      performer: "Kate Mulgrew"
+      person_id: "62095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horse"
+      performer: "Kevin Boseman"
+      person_id: "63596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Horseman"
+      performer: "Lorenzo Pisoni"
+      person_id: "68570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horse"
+      performer: "Marc Spaulding"
+      person_id: "72059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alan Strang"
+      performer: "Paul David Story"
+      person_id: "87540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin Dysart"
+      performer: "Paul O'Brien"
+      person_id: "87881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin Dysart"
+      performer: "Richard Griffiths"
+      person_id: "92780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Sandra Shipley"
+      person_id: "98513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horse"
+      performer: "Spencer Liff"
+      person_id: "100685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Susan Pellegrino"
+      person_id: "102158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Strang"
+      performer: "T Ryder Smith"
+      person_id: "102837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horse"
+      performer: "Tyrone Jackson"
+      person_id: "106370"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "associate director"
+      name: "Rachel Russell"
+      person_id: "90871"
+    - department: "direction"
+      role: "director"
+      name: "Thea Sharrock"
+      person_id: "103971"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Chloe Chapin"
+      person_id: "17645"
+    - department: "design"
+      role: "lighting designer"
+      name: "David Hersey"
+      person_id: "21841"
+    - department: "design"
+      role: "sound designer"
+      name: "Gregory Clarke"
+      person_id: "41954"
+    - department: "design"
+      role: "costume designer"
+      name: "John Napier"
+      person_id: "58223"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Raymond Huessy"
+      person_id: "91724"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Ted Mather"
+      person_id: "103246"
+  producers:
+    - role: "producer"
+      name: "Spring Sirkin"
+      person_id: "100712"
+  crew:
+    - role: "stage manager"
+      name: "Allison Sommers"
+      person_id: "3884"
+    - role: "assistant stage manager"
+      name: "Brian Rardin"
+      person_id: "12934"
+    - role: "production stage manager"
+      name: "Susie Cordon"
+      person_id: "102263"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2008-09-07"
+  last_week: "2009-02-08"
+  weeks: 23
+  total_gross: 11962267
+  total_attendance: 140597
+  total_performances: 156
+  average_ticket: 85.08
+  average_capacity_pct: 66.8
+  best_week: "2008-10-12"
+  best_week_gross: 740746
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2008-09-07"
+      gross: 271604
+      attendance: 2264
+      capacity_pct: 93.4
+      performances: 0
+    - week: "2008-09-14"
+      gross: 630361
+      attendance: 6302
+      capacity_pct: 74.04
+      performances: 0
+    - week: "2008-09-21"
+      gross: 631313
+      attendance: 6719
+      capacity_pct: 69.64
+      performances: 0
+    - week: "2008-09-28"
+      gross: 597346
+      attendance: 6304
+      capacity_pct: 65.34
+      performances: 4
+    - week: "2008-10-05"
+      gross: 662213
+      attendance: 7144
+      capacity_pct: 74.05
+      performances: 8
+    - week: "2008-10-12"
+      gross: 740746
+      attendance: 7721
+      capacity_pct: 80.03
+      performances: 8
+    - week: "2008-10-19"
+      gross: 704999
+      attendance: 7292
+      capacity_pct: 75.58
+      performances: 8
+    - week: "2008-10-26"
+      gross: 623280
+      attendance: 6801
+      capacity_pct: 70.49
+      performances: 8
+    - week: "2008-11-02"
+      gross: 512716
+      attendance: 5824
+      capacity_pct: 60.36
+      performances: 8
+    - week: "2008-11-09"
+      gross: 515313
+      attendance: 5895
+      capacity_pct: 61.1
+      performances: 8
+    - week: "2008-11-16"
+      gross: 495391
+      attendance: 5484
+      capacity_pct: 56.84
+      performances: 8
+    - week: "2008-11-23"
+      gross: 425169
+      attendance: 4813
+      capacity_pct: 49.89
+      performances: 8
+    - week: "2008-11-30"
+      gross: 519468
+      attendance: 5771
+      capacity_pct: 59.82
+      performances: 8
+    - week: "2008-12-07"
+      gross: 428120
+      attendance: 5045
+      capacity_pct: 52.29
+      performances: 8
+    - week: "2008-12-14"
+      gross: 413957
+      attendance: 5278
+      capacity_pct: 54.71
+      performances: 8
+    - week: "2008-12-21"
+      gross: 428700
+      attendance: 5640
+      capacity_pct: 58.46
+      performances: 8
+    - week: "2008-12-28"
+      gross: 498431
+      attendance: 6130
+      capacity_pct: 63.54
+      performances: 8
+    - week: "2009-01-04"
+      gross: 605706
+      attendance: 7640
+      capacity_pct: 79.19
+      performances: 8
+    - week: "2009-01-11"
+      gross: 486186
+      attendance: 6687
+      capacity_pct: 69.31
+      performances: 8
+    - week: "2009-01-18"
+      gross: 484133
+      attendance: 6646
+      capacity_pct: 68.88
+      performances: 8
+    - week: "2009-01-25"
+      gross: 394345
+      attendance: 5925
+      capacity_pct: 61.41
+      performances: 8
+    - week: "2009-02-01"
+      gross: 427320
+      attendance: 6448
+      capacity_pct: 66.83
+      performances: 8
+    - week: "2009-02-08"
+      gross: 465450
+      attendance: 6824
+      capacity_pct: 70.73
+      performances: 8
+wikipedia:
+  title: "Equus (play)"
+  url: "https://en.wikipedia.org/wiki/Equus_%28play%29"
+  pageid: 163494
+  match_score: 11
+  summary: "Equus is a 1973 play by Peter Shaffer, about a child psychiatrist who attempts to treat a young man who has a pathological religious fascination with horses.\nShaffer was inspired to write Equus when he heard of a crime involving a 17-year-old boy who blinded 26 horses in a small town in northern England. He set out to construct a fictional account of what might have caused the incident, without knowing any of the details of the crime, and to evoke the same \"air of mystery\" and \"numinous\" qualities as his 1964 play The Royal Hunt of the Sun but in a more modern setting. The narrative of the play follows Dr. Martin Dysart's attempts  to understand the cause of the boy's (Alan Strang) actions while wrestling with his own sense of purpose and the nature of his work.\nThe original stage production ran at the National Theatre in London from 1973 to 1975, directed by John Dexter. Alec McCowen played Dysart, and Peter Firth played Alan Strang. The first Broadway production starred Anthony Hopkins as Dysart (later played by Richard Burton, Leonard Nimoy, and Anthony Perkins) and Firth as Alan. When Firth left for Broadway, Dai Bradley took over the role of Alan in the London production, …"
+  plot: "Martin Dysart is a psychiatrist working in a psychiatric hospital. He begins with a monologue in which he outlines the case of 17-year-old Alan Strang, who has blinded six horses. He divulges his feeling that his occupation is not all that he wishes it to be and his dissatisfaction and disappointment with his life. Dysart finds that the supply of troubled young people for him to \"adjust\" back into \"normal\" living is never-ending, but he doubts the value of treating these youths, since they will simply return to a dull, normal life that lacks any commitment or \"worship\". He comments that while Strang's crime was extreme, just such extremity is needed to break free from the chains of existence.\nA court magistrate, Hesther Saloman, visits Dysart, believing that he has the skills to help Alan come to terms with what he did. At the hospital, Dysart struggles to engage with Alan, who at first responds to questioning by singing TV advertising jingles.\nDysart reveals a dream he has had, in a Homeric Grecian setting, in which he is a public official presiding over a mass ritual sacrifice. One after another, he slices open the abdomens of hundreds of children and pulls out their entrails. He becomes disgusted with what he is doing, but fears being murdered in the same manner if discovered as a \"non-believer\" by the other priests, and so continues. Eventually the other priests become aware of his misgivings and grab the knife from his hand, at which point he awakens from the dream.\nDysart interviews Alan's parents. He learns that, from an early age, Alan has been receiving conflicting views on religion from his parents. Alan's mother, Dora, is a devout Christian who has read to him daily from the Bible, but this practice has antagonized Alan's father Frank, a non-believer.\nSlowly, Dysart makes contact with Alan by playing a game where each of them asks a question, which must be answered honestly.\nDysart learns that Frank, concerned that Alan was taking far too much interest in the more violent aspects of the Bible, destroyed a violent picture of the crucifixion of Jesus that Alan had hung at the foot of his bed. Alan then replaced the picture with one of a horse, with large, staring eyes.\nAlan reveals to Dysart that, during his youth, his attraction to horses came about by way of his mother's Biblical tales, a horse story that she had read to him, Western films, and his grandfather's interest in horses and riding. Alan's sexual education began with his mother, who told him that he could find true love and contentment by way of religious devotion and marriage. During this time, Alan also began to develop a sexual attraction to horses, desiring to pet their coats, feel their muscular bodies, and smell their sweat. Alan reveals to Dysart that he had first encountered a horse at age six, on the beach. A rider approached him, and took him up on the horse. Alan was visibly excited, but his parents found him and Frank pulled him violently off the horse; the horse rider scoffed at Frank and rode off.\nDysart hypnotizes Alan, during which he reveals elements of his dream about human sacrifice. He begins to jog Alan's memory by filling in blanks and asking questions. Alan reveals that he wants to help captive horses by removing the bit, which enslaves them.\nAfter turning 17, Alan took a job working in a shop selling electrical goods, where he met Jill Mason, an outgoing and free-spirited young woman who works for a local stable owner. She visited the shop wanting to purchase blades for horse-clippers, which piqued Alan's interest. Jill suggested that Alan work for Harry Dalton, the owner of the stables, to which Alan agreed.\nDysart meets with Dalton, who tells him that he first held Alan to be a model worker, since he kept the stables immaculately clean and groomed the horses, including one named Nugget. Through Dysart's questioning, it becomes clear that Alan is erotically fixated on Nugget (or \"Equus\") and secretly takes him for midnight rides, …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Equus
 
 *Revival play · opened 25 September 2008 at the Broadhurst Theatre, New York*
+
+## Summary
+
+Equus is a 1973 play by Peter Shaffer, about a child psychiatrist who attempts to treat a young man who has a pathological religious fascination with horses.
+Shaffer was inspired to write Equus when he heard of a crime involving a 17-year-old boy who blinded 26 horses in a small town in northern England. He set out to construct a fictional account of what might have caused the incident, without knowing any of the details of the crime, and to evoke the same "air of mystery" and "numinous" qualities as his 1964 play The Royal Hunt of the Sun but in a more modern setting. The narrative of the play follows Dr. Martin Dysart's attempts  to understand the cause of the boy's (Alan Strang) actions while wrestling with his own sense of purpose and the nature of his work.
+The original stage production ran at the National Theatre in London from 1973 to 1975, directed by John Dexter. Alec McCowen played Dysart, and Peter Firth played Alan Strang. The first Broadway production starred Anthony Hopkins as Dysart (later played by Richard Burton, Leonard Nimoy, and Anthony Perkins) and Firth as Alan. When Firth left for Broadway, Dai Bradley took over the role of Alan in the London production, …
 
 ## Run
 
@@ -34,25 +409,49 @@ sources:
 | Previewed from | — |
 | Closed | 2009-02-08 |
 | Performances | unknown |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Alan Strang | Daniel Radcliffe, Paul David Story |
+| Alan Strang | Daniel Radcliffe |
+| Alan Strang | Paul David Story |
 | Dora Strang | Carolyn McCormick |
 | Frank Strang | T Ryder Smith |
 | Harry Dalton | Graeme Malcolm |
 | Hesther Salomon | Kate Mulgrew |
-| Horse | Adesola Osakalumi, Collin Baja, Kevin Boseman, Marc Spaulding, Spencer Liff, Tyrone Jackson |
-| Jill Mason | Amanda Quaid, Anna Camp |
-| Martin Dysart | Bill Buell, Paul O'Brien, Richard Griffiths |
-| Nurse | Sandra Shipley, Susan Pellegrino |
+| Horse | Spencer Liff |
+| Horse | Tyrone Jackson |
+| Horse | Adesola Osakalumi |
+| Horse | Collin Baja |
+| Horse | Kevin Boseman |
+| Horse | Marc Spaulding |
+| Jill Mason | Amanda Quaid |
+| Jill Mason | Anna Camp |
+| Martin Dysart | Bill Buell |
+| Martin Dysart | Paul O'Brien |
+| Martin Dysart | Richard Griffiths |
+| Nurse | Susan Pellegrino |
+| Nurse | Sandra Shipley |
 | Young Horseman | Lorenzo Pisoni |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -91,6 +490,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Susie Cordon |
 | stage manager | Allison Sommers |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -100,18 +503,56 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | movement | Fin Walker |
 | playwright | Peter Shaffer |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 23 |
+| First report | 2008-09-07 |
+| Last report | 2009-02-08 |
+| Total gross | $11,962,267 |
+| Paid attendance | 140,597 |
+| Reported performances | 156 |
+| Average ticket | $85.08 |
+| Average capacity | 66.8% |
+| Best week | 2008-10-12 · $740,746 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Martin Dysart is a psychiatrist working in a psychiatric hospital. He begins with a monologue in which he outlines the case of 17-year-old Alan Strang, who has blinded six horses. He divulges his feeling that his occupation is not all that he wishes it to be and his dissatisfaction and disappointment with his life. Dysart finds that the supply of troubled young people for him to "adjust" back into "normal" living is never-ending, but he doubts the value of treating these youths, since they will simply return to a dull, normal life that lacks any commitment or "worship". He comments that while Strang's crime was extreme, just such extremity is needed to break free from the chains of existence.
+A court magistrate, Hesther Saloman, visits Dysart, believing that he has the skills to help Alan come to terms with what he did. At the hospital, Dysart struggles to engage with Alan, who at first responds to questioning by singing TV advertising jingles.
+Dysart reveals a dream he has had, in a Homeric Grecian setting, in which he is a public official presiding over a mass ritual sacrifice. One after another, he slices open the abdomens of hundreds of children and pulls out their entrails. He becomes disgusted with what he is doing, but fears being murdered in the same manner if discovered as a "non-believer" by the other priests, and so continues. Eventually the other priests become aware of his misgivings and grab the knife from his hand, at which point he awakens from the dream.
+Dysart interviews Alan's parents. He learns that, from an early age, Alan has been receiving conflicting views on religion from his parents. Alan's mother, Dora, is a devout Christian who has read to him daily from the Bible, but this practice has antagonized Alan's father Frank, a non-believer.
+Slowly, Dysart makes contact with Alan by playing a game where each of them asks a question, which must be answered honestly.
+Dysart learns that Frank, concerned that Alan was taking far too much interest in the more violent aspects of the Bible, destroyed a violent picture of the crucifixion of Jesus that Alan had hung at the foot of his bed. Alan then replaced the picture with one of a horse, with large, staring eyes.
+Alan reveals to Dysart that, during his youth, his attraction to horses came about by way of his mother's Biblical tales, a horse story that she had read to him, Western films, and his grandfather's interest in horses and riding. Alan's sexual education began with his mother, who told him that he could find true love and contentment by way of religious devotion and marriage. During this time, Alan also began to develop a sexual attraction to horses, desiring to pet their coats, feel their muscular bodies, and smell their sweat. Alan reveals to Dysart that he had first encountered a horse at age six, on the beach. A rider approached him, and took him up on the horse. Alan was visibly excited, but his parents found him and Frank pulled him violently off the horse; the horse rider scoffed at Frank and rode off.
+Dysart hypnotizes Alan, during which he reveals elements of his dream about human sacrifice. He begins to jog Alan's memory by filling in blanks and asking questions. Alan reveals that he wants to help captive horses by removing the bit, which enslaves them.
+After turning 17, Alan took a job working in a shop selling electrical goods, where he met Jill Mason, an outgoing and free-spirited young woman who works for a local stable owner. She visited the shop wanting to purchase blades for horse-clippers, which piqued Alan's interest. Jill suggested that Alan work for Harry Dalton, the owner of the stables, to which Alan agreed.
+Dysart meets with Dalton, who tells him that he first held Alan to be a model worker, since he kept the stables immaculately clean and groomed the horses, including one named Nugget. Through Dysart's questioning, it becomes clear that Alan is erotically fixated on Nugget (or "Equus") and secretly takes him for midnight rides, …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Equus (play)](https://en.wikipedia.org/wiki/Equus_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

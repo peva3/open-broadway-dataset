@@ -1,25 +1,260 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321690"
 title: "Scratch"
 slug: "scratch-1971"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1971-05-06"
-closing_date: "1971-05-08"
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "St. James Theatre"
-  city: "New York"
-  id: "5077"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1971-05-06"
+  closing: "1971-05-08"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "St. James Theatre (Broadway)"
+      city: "New York"
+      start: "1971-05-06"
+      end: "1971-05-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Forbes"
+      performer: "Daniel Keyes"
+      person_id: "20967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farm Hand/Juror"
+      performer: "Dino Laudicina"
+      person_id: "23614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farm Hand/Juror"
+      performer: "Dominic Chianese"
+      person_id: "23869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farm Hand/Juror"
+      performer: "Garnett Smith"
+      person_id: "37620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan"
+      performer: "Joanne Nail"
+      person_id: "56139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farm Hand/Juror"
+      performer: "John Coe"
+      person_id: "57144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Forbes"
+      performer: "Mary Loane"
+      person_id: "75999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daniel Webster"
+      performer: "Patrick Magee"
+      person_id: "87222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farm Hand/Juror"
+      performer: "Peter Blaxill"
+      person_id: "89030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farm Hand/Juror"
+      performer: "Peter Harris"
+      person_id: "89211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farm Hand/Juror"
+      performer: "Philip Carling"
+      person_id: "89679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter Wright"
+      performer: "Rex Robbins"
+      person_id: "92332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farm Hand/Juror"
+      performer: "Richard Hamilton"
+      person_id: "92792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farm Hand/Juror"
+      performer: "Robert Baines"
+      person_id: "93730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Seth Peterson"
+      performer: "Roy Poole"
+      person_id: "96602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Hathorne"
+      performer: "Thomas Barbour"
+      person_id: "104350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farm Hand/Juror"
+      performer: "Walt Gorney"
+      person_id: "108894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scratch"
+      performer: "Will Geer"
+      person_id: "109957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jabez Stone"
+      performer: "Will Mackenzie"
+      person_id: "110003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farm Hand/Juror"
+      performer: "William Francis"
+      person_id: "110627"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Peter H Hunt"
+      person_id: "89197"
+    - department: "design"
+      role: "hair designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "make-up designer"
+      name: "Joe Cranzano"
+      person_id: "56281"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "costume designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+  producers:
+    - role: "producer"
+      name: "Stuart Ostrow"
+      person_id: "101861"
+  crew:
+    - role: "stage manager"
+      name: "Lola Shumlin"
+      person_id: "68439"
+    - role: "production stage manager"
+      name: "Mark Healy"
+      person_id: "74659"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Scratch
@@ -34,15 +269,31 @@ sources:
 | Previewed from | — |
 | Closed | 1971-05-08 |
 | Performances | 4 |
-| Theatre | St. James Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | St. James Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Daniel Webster | Patrick Magee |
-| Farm Hand/Juror | Dino Laudicina, Dominic Chianese, Garnett Smith, John Coe, Peter Blaxill, Peter Harris, Philip Carling, Richard Hamilton, Robert Baines, Walt Gorney, William Francis |
+| Farm Hand/Juror | Walt Gorney |
+| Farm Hand/Juror | William Francis |
+| Farm Hand/Juror | Dino Laudicina |
+| Farm Hand/Juror | Dominic Chianese |
+| Farm Hand/Juror | Garnett Smith |
+| Farm Hand/Juror | John Coe |
+| Farm Hand/Juror | Peter Blaxill |
+| Farm Hand/Juror | Peter Harris |
+| Farm Hand/Juror | Philip Carling |
+| Farm Hand/Juror | Richard Hamilton |
+| Farm Hand/Juror | Robert Baines |
 | Forbes | Daniel Keyes |
 | Jabez Stone | Will Mackenzie |
 | Judge Hathorne | Thomas Barbour |
@@ -52,7 +303,15 @@ sources:
 | Seth Peterson | Roy Poole |
 | Susan | Joanne Nail |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -84,23 +343,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Mark Healy |
 | stage manager | Lola Shumlin |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Archibald MacLeish |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

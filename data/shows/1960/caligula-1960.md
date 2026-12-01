@@ -1,31 +1,405 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321366"
 title: "Caligula"
 slug: "caligula-1960"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1960-02-16"
-closing_date: "1960-03-19"
-preview_date: null
-performances: 38
-intermissions: 0
-run_minutes: null
-theatre:
-  name: null
-  city: null
-  id: "0"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1960-02-16"
+  closing: "1960-03-19"
+counts:
+  previews: null
+  performances: 38
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Patrician"
+      performer: "Al Kavanagh"
+      person_id: "1616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrician"
+      performer: "Al Leberfeld"
+      person_id: "1626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wife"
+      performer: "Barbara Hall"
+      person_id: "8240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Bill Fletcher"
+      person_id: "11126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Cliff Carnell"
+      person_id: "19021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scipio"
+      performer: "Clifford David"
+      person_id: "19068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caesonia"
+      performer: "Colleen Dewhurst"
+      person_id: "19352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "5th Poet"
+      performer: "Dal Jenkins"
+      person_id: "20505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucius"
+      performer: "Edgar Daniels"
+      person_id: "26890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helicon"
+      performer: "Edward Binns"
+      person_id: "27702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wife"
+      performer: "Francesca Fontaine"
+      person_id: "34905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Frank Kooman"
+      person_id: "35643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Octavius"
+      performer: "Frederic Tozere"
+      person_id: "36840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Domo"
+      performer: "Frederic Warriner"
+      person_id: "36842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slave"
+      performer: "Garth Pillsbury"
+      person_id: "37666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "6th Poet"
+      performer: "Gene Gregory"
+      person_id: "37955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "Gene Pellegrini"
+      person_id: "38012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Gordon Blackmon"
+      person_id: "41243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Grant Michaels"
+      person_id: "41814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mereia"
+      performer: "Harrison Dowd"
+      person_id: "43675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slave"
+      performer: "Henri Leon Baker"
+      person_id: "45911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cassius"
+      performer: "James O'Rear"
+      person_id: "51991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Metullus"
+      performer: "John Ramondetta"
+      person_id: "58398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "John Tyranos"
+      person_id: "58708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "4th Poet"
+      performer: "John Wynne Evans"
+      person_id: "58870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caligula"
+      performer: "Kenneth Haigh"
+      person_id: "63350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wife"
+      performer: "Marion Baker"
+      person_id: "73955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Matt Bennett"
+      person_id: "76550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slave"
+      performer: "Michael Baseleon"
+      person_id: "78452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrician"
+      performer: "Nick Savian"
+      person_id: "84710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Poet"
+      performer: "Paul Cambeilh"
+      person_id: "87497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cherae"
+      performer: "Philip Bourneuf"
+      person_id: "89671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Poet"
+      performer: "Ralph Lee"
+      person_id: "91105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slave"
+      performer: "Ralph Newman"
+      person_id: "91140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Poet"
+      performer: "Roger C Carmel"
+      person_id: "95360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mucius' Wife"
+      performer: "Sandra Kazan"
+      person_id: "98487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Darling"
+      performer: "Sorrell Booke"
+      person_id: "100643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "TJ Murphy"
+      person_id: "102890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mucius"
+      performer: "Victor Thorley"
+      person_id: "107252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrician"
+      performer: "Wyley Hancock"
+      person_id: "112149"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "David Amram"
+      person_id: "21492"
+    - department: "direction"
+      role: "director"
+      name: "Sidney Lumet"
+      person_id: "100125"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "scenic designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+  producers:
+    - role: "producer"
+      name: "Chandler Cowles"
+      person_id: "15796"
+  crew:
+    - role: "stage manager"
+      name: "Richard Casey"
+      person_id: "92583"
+    - role: "production stage manager"
+      name: "Richard Evans"
+      person_id: "92697"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Caligula (play)"
+  url: "https://en.wikipedia.org/wiki/Caligula_%28play%29"
+  pageid: 6630170
+  match_score: 8
+  summary: "Caligula is a play written by Albert Camus, begun in 1938 (the date of the first manuscript is 1939) and published for the first time in May 1944 by Éditions Gallimard. It premiered on 26 September 1945 at the Théâtre Hébertot in Paris, starring Gérard Philipe (Caligula), Michel Bouquet and Georges Vitaly and was directed by Paul Œttly. The play was later the subject of numerous revisions. It is part of what Camus called the \"Cycle of the Absurd\", together with the novel The Stranger (1942) and the essay The Myth of Sisyphus (1942). A number of critics have reported the piece to be existentialist, though Camus always denied belonging to this philosophy. Its plot revolves around the historical figure of Caligula, a Roman Emperor famed for his cruelty and seemingly insane behavior."
+  plot: "The play depicts Caligula, Emperor of Rome, torn by the death of Drusilla, his sister and lover. In Camus' version of events, Caligula eventually deliberately manipulates his own assassination. (Historically, Caligula's assassination took place on January 24, AD 41.)\nAlbert Camus wrote of his piece, \"Caligula, a seemingly kind prince, realises upon the death of Drusilla (his sister and his mistress) that men die and they are not happy. Obsessed by the quest for the Absolute and poisoned by contempt and horror, he tries to exercise through murder and systematic perversion of all values, a freedom, which he discovers in the end is not truly freedom. He rejects friendship and love, simple human solidarity, good and evil. He takes the word of those around him, he forces them to logic, he levels all around him by force of his refusal and by the rage of destruction which drives his passion for life.\" \nHe continues, \"But if his truth is to rebel against fate, his faculty is to oppose, and deny other men. One cannot destroy, without destroying oneself. This is why Caligula depopulates the world around him and, true to his logic, makes arrangements to arm those who will eventually kill him. Caligula is the story of a superior suicide. It is the story of the most human and the most tragic of errors. Unfaithful to man, loyal to himself, Caligula consents to die for having understood that no one can save himself all alone and that one cannot be free in opposition to other men.\""
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "theatre-unknown"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Caligula
 
-*Original play · opened 16 February 1960 at the *
+*Original play · opened 16 February 1960 at the venue unknown*
+
+## Summary
+
+Caligula is a play written by Albert Camus, begun in 1938 (the date of the first manuscript is 1939) and published for the first time in May 1944 by Éditions Gallimard. It premiered on 26 September 1945 at the Théâtre Hébertot in Paris, starring Gérard Philipe (Caligula), Michel Bouquet and Georges Vitaly and was directed by Paul Œttly. The play was later the subject of numerous revisions. It is part of what Camus called the "Cycle of the Absurd", together with the novel The Stranger (1942) and the essay The Myth of Sisyphus (1942). A number of critics have reported the piece to be existentialist, though Camus always denied belonging to this philosophy. Its plot revolves around the historical figure of Caligula, a Roman Emperor famed for his cruelty and seemingly insane behavior.
 
 ## Run
 
@@ -35,8 +409,14 @@ sources:
 | Previewed from | — |
 | Closed | 1960-03-19 |
 | Performances | 38 |
-| Theatre |  |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | unknown |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -62,13 +442,32 @@ sources:
 | Mucius | Victor Thorley |
 | Mucius' Wife | Sandra Kazan |
 | Octavius | Frederic Tozere |
-| Patrician | Al Kavanagh, Al Leberfeld, Nick Savian, Wyley Hancock |
+| Patrician | Wyley Hancock |
+| Patrician | Al Kavanagh |
+| Patrician | Al Leberfeld |
+| Patrician | Nick Savian |
 | Scipio | Clifford David |
-| Slave | Garth Pillsbury, Henri Leon Baker, Michael Baseleon, Ralph Newman |
-| Soldier | Bill Fletcher, Cliff Carnell, Frank Kooman, Gordon Blackmon, Grant Michaels, John Tyranos, Matt Bennett, TJ Murphy |
-| Wife | Barbara Hall, Francesca Fontaine, Marion Baker |
+| Slave | Garth Pillsbury |
+| Slave | Henri Leon Baker |
+| Slave | Michael Baseleon |
+| Slave | Ralph Newman |
+| Soldier | TJ Murphy |
+| Soldier | Bill Fletcher |
+| Soldier | Cliff Carnell |
+| Soldier | Frank Kooman |
+| Soldier | Gordon Blackmon |
+| Soldier | Grant Michaels |
+| Soldier | John Tyranos |
+| Soldier | Matt Bennett |
+| Wife | Francesca Fontaine |
+| Wife | Marion Baker |
+| Wife | Barbara Hall |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -103,24 +502,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Richard Evans |
 | stage manager | Richard Casey |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Albert Camus |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play depicts Caligula, Emperor of Rome, torn by the death of Drusilla, his sister and lover. In Camus' version of events, Caligula eventually deliberately manipulates his own assassination. (Historically, Caligula's assassination took place on January 24, AD 41.)
+Albert Camus wrote of his piece, "Caligula, a seemingly kind prince, realises upon the death of Drusilla (his sister and his mistress) that men die and they are not happy. Obsessed by the quest for the Absolute and poisoned by contempt and horror, he tries to exercise through murder and systematic perversion of all values, a freedom, which he discovers in the end is not truly freedom. He rejects friendship and love, simple human solidarity, good and evil. He takes the word of those around him, he forces them to logic, he levels all around him by force of his refusal and by the rage of destruction which drives his passion for life." 
+He continues, "But if his truth is to rebel against fate, his faculty is to oppose, and deny other men. One cannot destroy, without destroying oneself. This is why Caligula depopulates the world around him and, true to his logic, makes arrangements to arm those who will eventually kill him. Caligula is the story of a superior suicide. It is the story of the most human and the most tragic of errors. Unfaithful to man, loyal to himself, Caligula consents to die for having understood that no one can save himself all alone and that one cannot be free in opposition to other men."
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is not in the theatre reference table.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `theatre-unknown`, `no-understudies`
+Flags: `theatre-unknown`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Caligula (play)](https://en.wikipedia.org/wiki/Caligula_%28play%29) (CC BY-SA).

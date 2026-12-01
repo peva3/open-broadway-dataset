@@ -1,25 +1,204 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320984"
 title: "O'Daniel"
 slug: "o-daniel-1947"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1947-02-23"
-closing_date: "1947-03-02"
-preview_date: null
-performances: 5
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Princess Theatre"
-  city: "New York"
-  id: "7429"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1947-02-23"
+  closing: "1947-03-02"
+counts:
+  previews: null
+  performances: 5
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Princess Theatre"
+      city: "New York"
+      start: "1947-02-23"
+      end: "1947-03-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Alex"
+      performer: "Anne Burr"
+      person_id: "5784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Potty"
+      performer: "Billy M Greene"
+      person_id: "11567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cleaning Woman"
+      performer: "Georgia Simmons"
+      person_id: "39754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Italian Girl"
+      performer: "Isabel Bishop"
+      person_id: "48875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lee"
+      performer: "Jack Manning"
+      person_id: "50461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellhop"
+      performer: "James Holden"
+      person_id: "51656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J.P. Collins"
+      performer: "Keene Crockett"
+      person_id: "62942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Technician 4th Grade"
+      performer: "Norman Budd"
+      person_id: "85366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Philip McEneny"
+      person_id: "89791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Politician"
+      performer: "Robert P Lieb"
+      person_id: "94631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vignati"
+      performer: "Raymond"
+      person_id: "96666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Politician"
+      performer: "Rudy Bond"
+      person_id: "96815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dan"
+      performer: "Walter Coy"
+      person_id: "108994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company Clerk"
+      performer: "William Munroe"
+      person_id: "111215"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Paul Crabtree"
+      person_id: "87529"
+    - department: "design"
+      role: "scenic designer"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Guild"
+      person_id: "103933"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # O'Daniel
@@ -34,8 +213,14 @@ sources:
 | Previewed from | — |
 | Closed | 1947-03-02 |
 | Performances | 5 |
-| Theatre | Princess Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Princess Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,12 +235,21 @@ sources:
 | J.P. Collins | Keene Crockett |
 | Lee | Jack Manning |
 | Photographer | Philip McEneny |
-| Politician | Robert P Lieb, Rudy Bond |
+| Politician | Robert P Lieb |
+| Politician | Rudy Bond |
 | Potty | Billy M Greene |
 | Technician 4th Grade | Norman Budd |
 | Vignati | Raymond |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,24 +270,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Guild |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Glendon Swarthout |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

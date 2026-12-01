@@ -1,25 +1,182 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330013"
 title: "An Evening with Patti LuPone and Mandy Patinkin"
 slug: "an-evening-with-patti-lupone-and-mandy-patinkin-2011"
+aliases: []
 show_type: "concert"
 production_type: "other"
-opening_date: "2011-11-21"
-closing_date: "2012-01-13"
-preview_date: "2011-11-16"
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2011-11-16"
+  opening: "2011-11-21"
+  closing: "2012-01-13"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "2011-11-21"
+      end: "2012-01-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Mandy Patinkin"
+      person_id: "71856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Patti LuPone"
+      person_id: "87355"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Paul Ford"
+      person_id: "87607"
+    - department: "direction"
+      role: "choreographer"
+      name: "Ann Reinking"
+      person_id: "5393"
+    - department: "direction"
+      role: "director"
+      name: "Mandy Patinkin"
+      person_id: "71856"
+    - department: "design"
+      role: "sound designer"
+      name: "Daniel Gerhard"
+      person_id: "20930"
+    - department: "design"
+      role: "production designer"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "lighting designer"
+      name: "Eric Cornwell"
+      person_id: "31135"
+    - department: "design"
+      role: "costume designer"
+      name: "Jon Can Coskunses"
+      person_id: "59013"
+  producers:
+    - role: "producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2011-11-20"
+  last_week: "2012-01-15"
+  weeks: 9
+  total_gross: 3740974
+  total_attendance: 41613
+  total_performances: 57
+  average_ticket: 89.9
+  average_capacity_pct: 62.8
+  best_week: "2012-01-08"
+  best_week_gross: 539026
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2011-11-20"
+      gross: 358956
+      attendance: 4701
+      capacity_pct: 74.05
+      performances: 0
+    - week: "2011-11-27"
+      gross: 313879
+      attendance: 5136
+      capacity_pct: 69.35
+      performances: 7
+    - week: "2011-12-04"
+      gross: 447102
+      attendance: 4458
+      capacity_pct: 60.19
+      performances: 7
+    - week: "2011-12-11"
+      gross: 449136
+      attendance: 4380
+      capacity_pct: 59.14
+      performances: 7
+    - week: "2011-12-18"
+      gross: 480422
+      attendance: 5105
+      capacity_pct: 60.0
+      performances: 8
+    - week: "2011-12-25"
+      gross: 316739
+      attendance: 3623
+      capacity_pct: 48.92
+      performances: 7
+    - week: "2012-01-01"
+      gross: 460420
+      attendance: 4707
+      capacity_pct: 55.61
+      performances: 8
+    - week: "2012-01-08"
+      gross: 539026
+      attendance: 5272
+      capacity_pct: 71.19
+      performances: 7
+    - week: "2012-01-15"
+      gross: 375294
+      attendance: 4231
+      capacity_pct: 66.65
+      performances: 6
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # An Evening with Patti LuPone and Mandy Patinkin
@@ -34,16 +191,27 @@ sources:
 | Previewed from | 2011-11-16 |
 | Closed | 2012-01-13 |
 | Performances | unknown |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Mandy Patinkin, Patti LuPone |
+| Performer | Mandy Patinkin |
+| Performer | Patti LuPone |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -74,6 +242,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general manager richards / climan, inc. | Tamar Climan |
 | producer | Jon B Platt |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -81,18 +257,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | conceiver | Mandy Patinkin |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 9 |
+| First report | 2011-11-20 |
+| Last report | 2012-01-15 |
+| Total gross | $3,740,974 |
+| Paid attendance | 41,613 |
+| Reported performances | 57 |
+| Average ticket | $89.90 |
+| Average capacity | 62.8% |
+| Best week | 2012-01-08 · $539,026 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

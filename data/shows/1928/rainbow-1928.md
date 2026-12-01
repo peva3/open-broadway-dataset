@@ -1,31 +1,733 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2115"
 title: "Rainbow"
 slug: "rainbow-1928"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1928-11-21"
-closing_date: null
-preview_date: null
-performances: 29
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Chestnut Street Opera House"
-  city: "Philadelphia"
-  id: "6840"
-  verified: false
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-11-21"
+  closing: null
+counts:
+  previews: null
+  performances: 29
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Chestnut Street Opera House"
+        city: "Philadelphia"
+        start: "1928-11-21"
+        end: null
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Harry Stanton"
+      performer: "Allan Prior"
+      person_id: "3703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ann Austin"
+      person_id: "5188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ann Constance"
+      person_id: "5224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Beth Meredith"
+      person_id: "10322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Betty McNulty"
+      person_id: "10735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Betty Sherman"
+      person_id: "10811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Betty Waxton"
+      person_id: "10853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bobbie Campbell"
+      person_id: "12211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Robert Singleton"
+      performer: "Brian Donlevy"
+      person_id: "12841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles Mack"
+      person_id: "16679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Charles Ralph"
+      person_id: "16875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Nasty\" Howell"
+      performer: "Charles Ruggles"
+      person_id: "16921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Jackson"
+      performer: "Chester Bree"
+      person_id: "17530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Christine Crane"
+      person_id: "17908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Christine Gallagher"
+      person_id: "17923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Christopher Gerard"
+      person_id: "18078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Claire White"
+      person_id: "18429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Clinton McLeer"
+      person_id: "19169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cyril Joyce"
+      person_id: "20265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Dodd"
+      person_id: "25024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Pensel"
+      person_id: "25326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edith Martin"
+      person_id: "27139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Egg"
+      performer: "Edward Nemo"
+      person_id: "28172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Efin Vitis"
+      person_id: "28699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eleanor Witmar"
+      person_id: "29202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Emily Wentz"
+      person_id: "30805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Evelyn Kermin"
+      person_id: "32918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frank Gagen"
+      person_id: "35472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frank Kimball"
+      person_id: "35635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender"
+      performer: "Frank King"
+      person_id: "35636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frenchie"
+      performer: "George Magis"
+      person_id: "39080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Glenn McComas"
+      person_id: "40982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Grace Fleming"
+      person_id: "41501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Major"
+      performer: "Harland Dixon"
+      person_id: "43177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harriette Brinton"
+      person_id: "43625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harry Lake"
+      person_id: "44153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Penny"
+      performer: "Helen Lynd"
+      person_id: "45389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helen Madigan"
+      person_id: "45400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helen Rauth"
+      person_id: "45538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Brown"
+      performer: "Henry Pemberton"
+      person_id: "46315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "J Donald Heebner"
+      person_id: "49365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James H Beattie"
+      person_id: "51589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jean Watson"
+      person_id: "53798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Perkins"
+      person_id: "58328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kitty Coleman"
+      person_id: "63990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "La Vergne Evans"
+      person_id: "64455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Larry Larkin"
+      person_id: "64738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lee Byrne"
+      person_id: "65581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Private"
+      performer: "Leo Dugan"
+      person_id: "66062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal"
+      performer: "Leo Mack"
+      person_id: "66109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peon"
+      performer: "Leo Nash"
+      person_id: "66119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lewis Parker"
+      person_id: "67049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lotta"
+      performer: "Libby Holman"
+      person_id: "67146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virginia Brown"
+      performer: "Louise Brown"
+      person_id: "69368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lu Talbott"
+      person_id: "69712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ludovic Huot"
+      person_id: "70084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Margaret Alexander"
+      person_id: "72270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Margaret Grove"
+      person_id: "72444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Margaret Pidgin"
+      person_id: "72613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Margaret Todd"
+      person_id: "72685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "\"i\" Mary Carney"
+      person_id: "75651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snow Ball"
+      performer: "May Barnes"
+      person_id: "77552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mildred Morgan"
+      person_id: "79832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Milton Brodus"
+      person_id: "80056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mess Sergeant"
+      performer: "Ned McGurn"
+      person_id: "84053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Paul Taft"
+      person_id: "88037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pauline Maxwell"
+      person_id: "88281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Phyllis Buck"
+      person_id: "90015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tough"
+      performer: "Ralph Walker"
+      person_id: "91218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rookie"
+      performer: "Randall Fryer"
+      person_id: "91294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Raymond Otto"
+      person_id: "91776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rowena Scott"
+      person_id: "96447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ruby Nevins"
+      person_id: "96745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Davolo"
+      performer: "Rupert Lucas"
+      person_id: "96887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ruth Martin"
+      person_id: "97300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hattie"
+      performer: "Sadie Black"
+      person_id: "97758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Private"
+      performer: "Stewart Edwards"
+      person_id: "101748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Thomas Dendy"
+      person_id: "104427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Thomas Sternfeld"
+      person_id: "104764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Valla Valentinova"
+      person_id: "106653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Victor Young"
+      person_id: "107268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vincent Curran"
+      person_id: "107406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vincent Funaro"
+      person_id: "107422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Virla Buley"
+      person_id: "108090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vladimir Chavdaroff"
+      person_id: "108258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ward Arnold"
+      person_id: "109427"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Max Steiner"
+      person_id: "77421"
+    - department: "direction"
+      role: "choreographer"
+      name: "Busby Berkeley"
+      person_id: "13591"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "design"
+      role: "costume designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "scenic designer"
+      name: "Edward A Morange"
+      person_id: "27645"
+  producers:
+    - role: "producer"
+      name: "Philip Goodman"
+      person_id: "89726"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Rainbow (musical)"
+  url: "https://en.wikipedia.org/wiki/Rainbow_%28musical%29"
+  pageid: 74126100
+  match_score: 13
+  summary: "Rainbow is a musical in two acts with music by Vincent Youmans, lyrics by Oscar Hammerstein II, and a book co-authored by Laurence Stallings and Hammerstein. After flopping on Broadway in 1928, it was adapted by Warner Bros. into the 1930 Western musical film Song of the West."
+  plot: "Set in the years 1849–1851, the plot follows the soldier Harry Stanton who is stationed at Fort Independence in Missouri and is in love with Virginia, the daughter of his commanding officer. He is dishonorably discharged and sentenced to prison after killing Major Davolo, a troublemaker, in self-defense. He escapes and flees to California with Virginia during the 1849 Gold Rush. The couple marry along the journey, and eventually arrive in the mining town of Red Dog, California. When finding gold leads to naught, the couple relocate to Sacramento, California where Harry establishes a gambling house much to the chagrin of Virginia. There marriage begins to fall apart. After other misadventures, Harry and Virginia reconcile in San Francisco had Harry's good name and military record are cleared when he is exonerated from his murder conviction."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Rainbow
 
 *Original musical · opened 21 November 1928 at the Chestnut Street Opera House, Philadelphia*
+
+## Summary
+
+Rainbow is a musical in two acts with music by Vincent Youmans, lyrics by Oscar Hammerstein II, and a book co-authored by Laurence Stallings and Hammerstein. After flopping on Broadway in 1928, it was adapted by Warner Bros. into the 1930 Western musical film Song of the West.
 
 ## Run
 
@@ -35,8 +737,18 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 29 |
-| Theatre | Chestnut Street Opera House |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | open-ended |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Chestnut Street Opera House | Philadelphia | 1928-11-21 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -48,7 +760,69 @@ sources:
 | Colonel Brown | Henry Pemberton |
 | Corporal | Leo Mack |
 | Egg | Edward Nemo |
-| Ensemble | "i" Mary Carney, Ann Austin, Ann Constance, Beth Meredith, Betty McNulty, Betty Sherman, Betty Waxton, Bobbie Campbell, Charles Mack, Christine Crane, Christine Gallagher, Christopher Gerard, Claire White, Clinton McLeer, Cyril Joyce, Dorothy Dodd, Dorothy Pensel, Edith Martin, Efin Vitis, Eleanor Witmar, Emily Wentz, Evelyn Kermin, Frank Gagen, Frank Kimball, Glenn McComas, Grace Fleming, Harriette Brinton, Harry Lake, Helen Madigan, Helen Rauth, J Donald Heebner, James H Beattie, Jean Watson, John Perkins, Kitty Coleman, La Vergne Evans, Larry Larkin, Lee Byrne, Lewis Parker, Lu Talbott, Ludovic Huot, Margaret Alexander, Margaret Grove, Margaret Pidgin, Margaret Todd, Mildred Morgan, Milton Brodus, Paul Taft, Pauline Maxwell, Phyllis Buck, Raymond Otto, Rowena Scott, Ruby Nevins, Ruth Martin, Thomas Dendy, Thomas Sternfeld, Valla Valentinova, Victor Young, Vincent Curran, Vincent Funaro, Virla Buley, Vladimir Chavdaroff, Ward Arnold |
+| Ensemble | Beth Meredith |
+| Ensemble | Thomas Dendy |
+| Ensemble | Thomas Sternfeld |
+| Ensemble | Valla Valentinova |
+| Ensemble | Victor Young |
+| Ensemble | Betty McNulty |
+| Ensemble | Vincent Curran |
+| Ensemble | Vincent Funaro |
+| Ensemble | Virla Buley |
+| Ensemble | Betty Sherman |
+| Ensemble | Vladimir Chavdaroff |
+| Ensemble | Betty Waxton |
+| Ensemble | Ward Arnold |
+| Ensemble | Bobbie Campbell |
+| Ensemble | Charles Mack |
+| Ensemble | Christine Crane |
+| Ensemble | Christine Gallagher |
+| Ensemble | Christopher Gerard |
+| Ensemble | Claire White |
+| Ensemble | Clinton McLeer |
+| Ensemble | Cyril Joyce |
+| Ensemble | Dorothy Dodd |
+| Ensemble | Dorothy Pensel |
+| Ensemble | Edith Martin |
+| Ensemble | Efin Vitis |
+| Ensemble | Eleanor Witmar |
+| Ensemble | Emily Wentz |
+| Ensemble | Evelyn Kermin |
+| Ensemble | Frank Gagen |
+| Ensemble | Frank Kimball |
+| Ensemble | Glenn McComas |
+| Ensemble | Grace Fleming |
+| Ensemble | Harriette Brinton |
+| Ensemble | Harry Lake |
+| Ensemble | Helen Madigan |
+| Ensemble | Helen Rauth |
+| Ensemble | J Donald Heebner |
+| Ensemble | James H Beattie |
+| Ensemble | Ann Austin |
+| Ensemble | Ann Constance |
+| Ensemble | Jean Watson |
+| Ensemble | John Perkins |
+| Ensemble | Kitty Coleman |
+| Ensemble | La Vergne Evans |
+| Ensemble | Larry Larkin |
+| Ensemble | Lee Byrne |
+| Ensemble | Lewis Parker |
+| Ensemble | Lu Talbott |
+| Ensemble | Ludovic Huot |
+| Ensemble | Margaret Alexander |
+| Ensemble | Margaret Grove |
+| Ensemble | Margaret Pidgin |
+| Ensemble | Margaret Todd |
+| Ensemble | "i" Mary Carney |
+| Ensemble | Mildred Morgan |
+| Ensemble | Milton Brodus |
+| Ensemble | Paul Taft |
+| Ensemble | Pauline Maxwell |
+| Ensemble | Phyllis Buck |
+| Ensemble | Raymond Otto |
+| Ensemble | Rowena Scott |
+| Ensemble | Ruby Nevins |
+| Ensemble | Ruth Martin |
 | First Private | Stewart Edwards |
 | Frenchie | George Magis |
 | Harry Stanton | Allan Prior |
@@ -67,7 +841,11 @@ sources:
 | Tough | Ralph Walker |
 | Virginia Brown | Louise Brown |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -95,20 +873,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Philip Goodman |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Set in the years 1849–1851, the plot follows the soldier Harry Stanton who is stationed at Fort Independence in Missouri and is in love with Virginia, the daughter of his commanding officer. He is dishonorably discharged and sentenced to prison after killing Major Davolo, a troublemaker, in self-defense. He escapes and flees to California with Virginia during the 1849 Gold Rush. The couple marry along the journey, and eventually arrive in the mining town of Red Dog, California. When finding gold leads to naught, the couple relocate to Sacramento, California where Harry establishes a gambling house much to the chagrin of Virginia. There marriage begins to fall apart. After other misadventures, Harry and Virginia reconcile in San Francisco had Harry's good name and military record are cleared when he is exonerated from his murder conviction.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Listed theatre is in Philadelphia, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Rainbow (musical)](https://en.wikipedia.org/wiki/Rainbow_%28musical%29) (CC BY-SA).

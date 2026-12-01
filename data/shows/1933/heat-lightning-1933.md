@@ -1,25 +1,230 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315098"
 title: "Heat Lightning"
 slug: "heat-lightning-1933"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1933-09-15"
-closing_date: null
-preview_date: null
-performances: 44
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1933-09-15"
+  closing: null
+counts:
+  previews: null
+  performances: 44
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1933-09-15"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mexican Family"
+      performer: "Carmen Castellanos"
+      person_id: "14605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve"
+      performer: "Coburn Goodwin"
+      person_id: "19241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mexican Family"
+      performer: "Dolores Sierra"
+      person_id: "23833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Everett"
+      performer: "Eddie Acuff"
+      person_id: "26682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mexican Family"
+      performer: "Emilio Sierra"
+      person_id: "30659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myra"
+      performer: "Emily Lowry"
+      person_id: "30735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Hitch-Hiker"
+      performer: "Gail De Hart"
+      person_id: "37514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Hitch-Hiker"
+      performer: "Geraldine Wall"
+      person_id: "40018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mexican Family"
+      performer: "Irene Castellanos"
+      person_id: "48408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olga"
+      performer: "Jean Dixon"
+      person_id: "53521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ashton"
+      performer: "Joan Carr"
+      person_id: "55851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chauffeur"
+      performer: "Joseph Downing"
+      person_id: "59552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mexican Family"
+      performer: "Joseph Rivers"
+      person_id: "59965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Tifton"
+      performer: "Leonore Sorsby"
+      person_id: "66554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Wife"
+      performer: "Maud B Sinclair"
+      person_id: "76845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "Robert Gleckler"
+      person_id: "94157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeff"
+      performer: "Robert Sloane"
+      person_id: "94823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Husband"
+      performer: "William Wadsworth"
+      person_id: "111660"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "design"
+      role: "scenic designer"
+      name: "Cirker  Robbins"
+      person_id: "18277"
+  producers:
+    - role: "producer"
+      name: "Inc. Abbott-Dunning"
+      person_id: "531"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Heat Lightning
@@ -34,8 +239,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 44 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,7 +259,11 @@ sources:
 | First Hitch-Hiker | Gail De Hart |
 | George | Robert Gleckler |
 | Jeff | Robert Sloane |
-| Mexican Family | Carmen Castellanos, Dolores Sierra, Emilio Sierra, Irene Castellanos, Joseph Rivers |
+| Mexican Family | Carmen Castellanos |
+| Mexican Family | Dolores Sierra |
+| Mexican Family | Emilio Sierra |
+| Mexican Family | Irene Castellanos |
+| Mexican Family | Joseph Rivers |
 | Mrs. Ashton | Joan Carr |
 | Mrs. Tifton | Leonore Sorsby |
 | Myra | Emily Lowry |
@@ -56,7 +271,15 @@ sources:
 | Second Hitch-Hiker | Geraldine Wall |
 | Steve | Coburn Goodwin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,25 +299,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Inc. Abbott-Dunning |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Leon Abrams |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

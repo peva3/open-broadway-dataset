@@ -1,25 +1,600 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2172"
 title: "Hello, Paris"
 slug: "hello-paris-1930"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1930-11-15"
-closing_date: null
-preview_date: null
-performances: 33
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1930-11-15"
+  closing: null
+counts:
+  previews: null
+  performances: 33
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1930-11-15"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Agatha Hoff"
+      person_id: "1265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alicia Parnahay"
+      person_id: "3537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carl Taylor"
+      person_id: "14398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cecilia Carl"
+      person_id: "15661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pike Peters"
+      performer: "\"Chic\" Charles Sale"
+      person_id: "15848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clark McGurley"
+      performer: "Charles Columbus"
+      person_id: "16103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Devoted Husband"
+      performer: "Charles Garland"
+      person_id: "16334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charlotte Fauve"
+      person_id: "17300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Wolvertress"
+      performer: "Claire Hooper"
+      person_id: "18360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Clement Hall"
+      person_id: "18964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Morton"
+      person_id: "22081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newsboy"
+      performer: "Don Morrell"
+      person_id: "24049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Sande"
+      person_id: "25371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eddie Hackett"
+      person_id: "26746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edie Bly"
+      person_id: "26974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elsie Barter"
+      person_id: "30296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ethel Thorsen"
+      person_id: "32212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ide Peters"
+      performer: "Ethel Wilson"
+      person_id: "32236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "F Barclay Trigg"
+      person_id: "33137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frances Lopez"
+      person_id: "34726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Freddie Packard"
+      person_id: "36759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George McLean"
+      person_id: "39119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Oliver"
+      person_id: "39200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fleurie Capel"
+      performer: "Georgie Hayes"
+      person_id: "39795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gladys Granzow"
+      person_id: "40787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Halle Howard"
+      person_id: "42985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Hamilton McLean"
+      person_id: "43016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harold Thompson"
+      person_id: "43453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harry Sanger"
+      person_id: "44371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helen Thompson"
+      person_id: "45641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Clark"
+      performer: "Iris Hald"
+      person_id: "48611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Tourist"
+      performer: "J Clifford Rice"
+      person_id: "49332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ross Peters"
+      performer: "Jack Good"
+      person_id: "50277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jackie Paige"
+      person_id: "50825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jean McGee"
+      person_id: "53664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deck Steward"
+      performer: "Jester Hairston"
+      person_id: "55319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jimmy Ardell"
+      person_id: "55637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joe Kaye"
+      person_id: "56360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Larri Lorear"
+      person_id: "64630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty"
+      performer: "Lois Deppe"
+      person_id: "68312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony"
+      performer: "Louis La Granna"
+      person_id: "69159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lucille LaMar"
+      person_id: "69902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Donation Collector"
+      performer: "Marie Starner"
+      person_id: "73705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gracie Jones"
+      performer: "Mary Adams"
+      person_id: "75504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Caralon"
+      person_id: "75646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marquis De Coudray"
+      performer: "Maurice Lapue"
+      person_id: "77176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mildred Hosee"
+      person_id: "79779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Wife"
+      performer: "Amerique"
+      person_id: "81251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed Eggars"
+      performer: "Nat C Haines"
+      person_id: "83708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Lover"
+      performer: "Neville Goddard"
+      person_id: "84472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Norine Bogen"
+      person_id: "85259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anita"
+      performer: "Olga Markoff"
+      person_id: "85769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Onyte Burke"
+      person_id: "86084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Opal Peters"
+      performer: "Polly Walker"
+      person_id: "90319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ralph Northern"
+      person_id: "91142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mons. Ville"
+      performer: "Ray Honheimer"
+      person_id: "91540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lulu"
+      performer: "Riva Reyes"
+      person_id: "93566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rosalie Trego"
+      person_id: "95963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Domo"
+      performer: "Roy Peck"
+      person_id: "96599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "S E Bell"
+      person_id: "97599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sharon Lloyd"
+      person_id: "99535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Snippy Mason"
+      person_id: "100440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Minnie"
+      performer: "Stella Mayhew"
+      person_id: "101079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Teddy Wood"
+      person_id: "103369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vi Mansfield"
+      person_id: "107069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vivian Mathison"
+      person_id: "108186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wynn Terry"
+      person_id: "112165"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Charles O Locke"
+      person_id: "16799"
+    - department: "music"
+      role: "composer"
+      name: "Russell Tarbox"
+      person_id: "97003"
+    - department: "music"
+      role: "musical director"
+      name: "\"ii\" Tom Jones"
+      person_id: "105460"
+    - department: "direction"
+      role: "director"
+      name: "Ben Holmes"
+      person_id: "9215"
+    - department: "direction"
+      role: "choreographer"
+      name: "Pal'mere Brandeaux"
+      person_id: "86575"
+    - department: "design"
+      role: "costume designer"
+      name: "Marguerite  Strauss"
+      person_id: "72908"
+    - department: "design"
+      role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Hello, Paris
@@ -34,8 +609,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 33 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,7 +629,49 @@ sources:
 | Clark McGurley | Charles Columbus |
 | Deck Steward | Jester Hairston |
 | Ed Eggars | Nat C Haines |
-| Ensemble | Agatha Hoff, Alicia Parnahay, Carl Taylor, Cecilia Carl, Charlotte Fauve, Clement Hall, David Morton, Dorothy Sande, Eddie Hackett, Edie Bly, Elsie Barter, Ethel Thorsen, F Barclay Trigg, Frances Lopez, Freddie Packard, George McLean, George Oliver, Gladys Granzow, Halle Howard, Hamilton McLean, Harold Thompson, Harry Sanger, Helen Thompson, Jackie Paige, Jean McGee, Jimmy Ardell, Joe Kaye, Larri Lorear, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Lucille LaMar, Mary Caralon, Mildred Hosee, Norine Bogen, Onyte Burke, Ralph Northern, Rosalie Trego, S E Bell, Sharon Lloyd, Snippy Mason, Teddy Wood, Vi Mansfield, Vivian Mathison, Wynn Terry |
+| Ensemble | Snippy Mason |
+| Ensemble | Teddy Wood |
+| Ensemble | Vi Mansfield |
+| Ensemble | Vivian Mathison |
+| Ensemble | Wynn Terry |
+| Ensemble | Agatha Hoff |
+| Ensemble | Carl Taylor |
+| Ensemble | Cecilia Carl |
+| Ensemble | Charlotte Fauve |
+| Ensemble | Clement Hall |
+| Ensemble | David Morton |
+| Ensemble | Dorothy Sande |
+| Ensemble | Eddie Hackett |
+| Ensemble | Edie Bly |
+| Ensemble | Elsie Barter |
+| Ensemble | Ethel Thorsen |
+| Ensemble | F Barclay Trigg |
+| Ensemble | Frances Lopez |
+| Ensemble | Alicia Parnahay |
+| Ensemble | Freddie Packard |
+| Ensemble | George McLean |
+| Ensemble | George Oliver |
+| Ensemble | Gladys Granzow |
+| Ensemble | Halle Howard |
+| Ensemble | Hamilton McLean |
+| Ensemble | Harold Thompson |
+| Ensemble | Harry Sanger |
+| Ensemble | Helen Thompson |
+| Ensemble | Jackie Paige |
+| Ensemble | Jean McGee |
+| Ensemble | Jimmy Ardell |
+| Ensemble | Joe Kaye |
+| Ensemble | Larri Lorear |
+| Ensemble | Lucille LaMar |
+| Ensemble | Mary Caralon |
+| Ensemble | Mildred Hosee |
+| Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Ensemble | Norine Bogen |
+| Ensemble | Onyte Burke |
+| Ensemble | Ralph Northern |
+| Ensemble | Rosalie Trego |
+| Ensemble | S E Bell |
+| Ensemble | Sharon Lloyd |
 | Fleurie Capel | Georgie Hayes |
 | Gracie Jones | Mary Adams |
 | Ide Peters | Ethel Wilson |
@@ -68,7 +691,11 @@ sources:
 | The Wife | Amerique |
 | Tony | Louis La Granna |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -98,25 +725,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Edgar Smith |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,125 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321767"
 title: "Brief Lives"
 slug: "brief-lives-1974"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1974-10-16"
-closing_date: "1974-11-30"
-preview_date: null
-performances: 54
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1974-10-16"
+  closing: "1974-11-30"
+counts:
+  previews: null
+  performances: 54
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1974-10-16"
+      end: "1974-11-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "John Aubrey"
+      performer: "Roy Dotrice"
+      person_id: "96517"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Patrick Garland"
+      person_id: "87179"
+    - department: "design"
+      role: "scenic designer"
+      name: "Julia Trevelyan Oman"
+      person_id: "61039"
+  producers:
+    - role: "producer"
+      name: "David Lonn"
+      person_id: "22004"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Brief Lives (play)"
+  url: "https://en.wikipedia.org/wiki/Brief_Lives_%28play%29"
+  pageid: 39683141
+  match_score: 11
+  summary: "Brief Lives is a British play about John Aubrey, a 17th-century Englishman who met and kept accounts of many of the famous men of his day, including René Descartes, Thomas Hobbes and Christopher Wren. It premiered in 1967 and became one of the most successful one person shows in history. Roy Dotrice played Aubrey in many productions.\nThe play came out of an episode about Aubrey in Famous Gossips (1965), the BBC television series Garland made with Alan Bennett.\nThe play was profiled in the William Goldman book The Season: A Candid Look at Broadway."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Brief Lives
 
 *Original play · opened 16 October 1974 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+Brief Lives is a British play about John Aubrey, a 17th-century Englishman who met and kept accounts of many of the famous men of his day, including René Descartes, Thomas Hobbes and Christopher Wren. It premiered in 1967 and became one of the most successful one person shows in history. Roy Dotrice played Aubrey in many productions.
+The play came out of an episode about Aubrey in Famous Gossips (1965), the BBC television series Garland made with Alan Bennett.
+The play was profiled in the William Goldman book The Season: A Candid Look at Broadway.
 
 ## Run
 
@@ -34,8 +129,14 @@ sources:
 | Previewed from | — |
 | Closed | 1974-11-30 |
 | Performances | 54 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +144,15 @@ sources:
 | --- | --- |
 | John Aubrey | Roy Dotrice |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -64,24 +173,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | press representative | Jean Dalrymple |
 | producer | David Lonn |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Patrick Garland |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Brief Lives (play)](https://en.wikipedia.org/wiki/Brief_Lives_%28play%29) (CC BY-SA).

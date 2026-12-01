@@ -1,25 +1,170 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321958"
 title: "La Bohème"
 slug: "la-boheme-1947"
+aliases: []
 show_type: "opera"
 production_type: "revival"
-opening_date: "1947-04-27"
-closing_date: "1947-05-03"
-preview_date: null
-performances: 2
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Center Theatre"
-  city: "New York"
-  id: "5024"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1947-04-27"
+  closing: "1947-05-03"
+counts:
+  previews: null
+  performances: 2
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Center Theatre"
+      city: "New York"
+      start: "1947-04-27"
+      end: "1947-05-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Adrien La Chance"
+      person_id: "1197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carlo Morelli"
+      person_id: "14483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Celia Venditti"
+      person_id: "15738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Fausto Bozza"
+      person_id: "33489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mina Cravi"
+      person_id: "80207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Scattolini"
+      person_id: "82508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Stephan Ballarini"
+      person_id: "101105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Wilderman"
+      person_id: "111712"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Giacomo Puccini"
+      person_id: "40407"
+    - department: "music"
+      role: "musical director"
+      name: "Victor Trucco"
+      person_id: "107255"
+    - department: "direction"
+      role: "choreographer"
+      name: "Lucien Prideaux"
+      person_id: "69804"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Mario Valle"
+      person_id: "73940"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Fortune Gallo"
+      person_id: "34460"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # La Bohème
@@ -34,16 +179,33 @@ sources:
 | Previewed from | — |
 | Closed | 1947-05-03 |
 | Performances | 2 |
-| Theatre | Center Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Center Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Adrien La Chance, Carlo Morelli, Celia Venditti, Fausto Bozza, Mina Cravi, Scattolini, Stephan Ballarini, William Wilderman |
+| Performer | Stephan Ballarini |
+| Performer | William Wilderman |
+| Performer | Adrien La Chance |
+| Performer | Carlo Morelli |
+| Performer | Celia Venditti |
+| Performer | Fausto Bozza |
+| Performer | Mina Cravi |
+| Performer | Scattolini |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -59,12 +221,24 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | choreographer | Lucien Prideaux |
 | director (staging) | Mario Valle |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Fortune Gallo |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -73,18 +247,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | libretto | Luigi Illica |
 | source material (based on material) | Henri Murger |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

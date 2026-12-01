@@ -1,30 +1,528 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7444"
 title: "Sweethearts"
 slug: "sweethearts-1947"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1947-01-21"
-closing_date: "1947-09-27"
-preview_date: null
-performances: 288
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1947-01-21"
+  closing: "1947-09-27"
+counts:
+  previews: null
+  performances: 288
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1947-01-21"
+      end: "1947-09-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Singer"
+      performer: "Alice Arnold"
+      person_id: "3132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hom. Butterfield Slingsby"
+      performer: "Anthony Kemble Cooper"
+      person_id: "6194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Aura Vainio"
+      person_id: "7756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Bernice Brady"
+      person_id: "9727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pauline"
+      performer: "Betty Ann Busch"
+      person_id: "10458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mikel Mikeloviz"
+      performer: "Bobby Clark"
+      person_id: "12259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mikel Mikeloviz"
+      performer: "\"i\" Bobby Clark"
+      person_id: "12260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Bruce Cartwright"
+      person_id: "13141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "Charles Wood"
+      person_id: "17176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Grl"
+      performer: "Connie Wege"
+      person_id: "19479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Homberg"
+      performer: "Cornell MacNeil"
+      person_id: "19831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Grl"
+      performer: "Dorothea Weidner"
+      person_id: "24825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "Edward Cameron Wellman"
+      person_id: "27749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ella Mayer"
+      person_id: "29859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gretchen"
+      performer: "Eva Soltesz"
+      person_id: "32674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "Florence Gault"
+      person_id: "34050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Gertrude Hild"
+      person_id: "40257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nadine"
+      performer: "Gloria Lind"
+      person_id: "41098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ingrid Secretan"
+      person_id: "48300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "James Russell"
+      person_id: "52108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eileen"
+      performer: "Janet Medlin"
+      person_id: "52914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prima Ballerina"
+      performer: "Janice Cioffi"
+      person_id: "52978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jeanette Tannan"
+      person_id: "53905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jeanne Lewis"
+      person_id: "54003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jim Hawthorne"
+      person_id: "55487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adolphus"
+      performer: "John Anania"
+      person_id: "56773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "John Ward"
+      person_id: "58785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liane"
+      performer: "June Knight"
+      person_id: "61449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "La Vernn Yotti"
+      person_id: "64459"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lillian Shelley"
+      person_id: "67539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Louis De+Mangus"
+      person_id: "69039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doreen"
+      performer: "Marcia James"
+      person_id: "72159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Grl"
+      performer: "Marie Louise Forsythe"
+      person_id: "73580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dame Lucy"
+      performer: "Marjorie Gateson"
+      person_id: "74392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Marjorie Wellock"
+      person_id: "74519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Franz"
+      performer: "Mark Dawson"
+      person_id: "74610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kathleen"
+      performer: "Martha Emma Watson"
+      person_id: "75073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvia"
+      performer: "Mary Roche"
+      person_id: "76219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hilda"
+      performer: "Muriel Bruenig"
+      person_id: "82904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corinne"
+      performer: "Nony Franklin"
+      person_id: "85168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Nora Neal"
+      person_id: "85205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Grl"
+      performer: "Olivia Cardone"
+      person_id: "86011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron Petrus Von Tromp"
+      performer: "Paul Best"
+      person_id: "87460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "Peggy Gavan"
+      person_id: "88563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Peter Holmes"
+      person_id: "89228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "Phil Crosbie"
+      person_id: "89559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "Raynor Howell"
+      person_id: "91832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Richard Benson"
+      person_id: "92519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "Robert Feyti"
+      person_id: "94094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant"
+      performer: "Robert Reeves"
+      person_id: "94719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Karl"
+      performer: "Robert Shackleton"
+      person_id: "94796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sally Sorvo"
+      person_id: "97987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Frank Whitmore"
+      person_id: "99422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Laurent"
+      performer: "Tom Perkins"
+      person_id: "105560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Grl"
+      performer: "Virginia Barnes"
+      person_id: "107787"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Edwin McArthur"
+      person_id: "28542"
+    - department: "music"
+      role: "musical director (vocal)"
+      name: "Pembroke Davenport"
+      person_id: "88741"
+    - department: "music"
+      role: "composer"
+      name: "Victor Herbert"
+      person_id: "107173"
+    - department: "direction"
+      role: "director"
+      name: "John F Kennedy"
+      person_id: "57405"
+    - department: "direction"
+      role: "director (staging)"
+      name: "John Kennedy"
+      person_id: "57874"
+    - department: "direction"
+      role: "choreographer"
+      name: "Theodore Adolphus"
+      person_id: "104110"
+    - department: "design"
+      role: "costume designer"
+      name: "Michael Lucyk"
+      person_id: "78916"
+  producers:
+    - role: "producer (by special arrangement)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Paula Stone"
+      person_id: "88184"
+  crew:
+    - role: "stage manager"
+      name: "Fred Hebert"
+      person_id: "36442"
+    - role: "production stage manager"
+      name: "Milton Stern"
+      person_id: "80149"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Sweethearts (musical)"
+  url: "https://en.wikipedia.org/wiki/Sweethearts_%28musical%29"
+  pageid: 339240
+  match_score: 8
+  summary: "Sweethearts is an operetta or musical play in two acts with music by Victor Herbert, lyrics by Robert B. Smith and book by Harry B. Smith and Fred de Gresac."
+  plot: "Mikel Mikeloviz, disguised as a monk, transports Princess Jeanne, the infant daughter of King René of the little kingdom of Zilinia, to Bruges to wait in safety during the war.  Dame Paula runs the Laundry of the White Geese and is known as Mother Goose.  Mikel gives the princess to Paula in secret to raise as her own daughter under the name of Sylvia.  Paula later has six daughters of her own who help her run the laundry.  Their father has been at war for ten years.\n22 years later, the people are demanding the restoration of a monarchy.  Mikel is conspiring to restore Princess Jeanne to the throne, which is about to be offered to Prince Franz, the heir presumptive.  Franz, while travelling in disguise, has fallen in love with Sylvia.  But Sylvia, who does not know that she is really a princess, is bethrothed to Lieutenant Karl, a military lothario.  A sleazy politician, disguised as Paula's battle-scarred husband, tries to ensnare one of the two apparently adopted daughters as the bride for Prince Franz, but he does not know whether the real adopted daughter is the scheming Liane or the sweet Sylvia.  Mikel's plans are hindered by the schemes of three villains.  Mikel also mistakes Liane, a milliner who has sought temporary employment in the Laundry of the White Geese, for the lost princess.  After all the complications are combed out, Franz and Sylvia marry, vowing to rule together."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Sweethearts
 
 *Revival musical · opened 21 January 1947 at the Shubert Theatre (Broadway), New York*
+
+## Summary
+
+Sweethearts is an operetta or musical play in two acts with music by Victor Herbert, lyrics by Robert B. Smith and book by Harry B. Smith and Fred de Gresac.
 
 ## Run
 
@@ -34,8 +532,14 @@ sources:
 | Previewed from | — |
 | Closed | 1947-09-27 |
 | Performances | 288 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,9 +550,21 @@ sources:
 | Captain Laurent | Tom Perkins |
 | Corinne | Nony Franklin |
 | Dame Lucy | Marjorie Gateson |
-| Dancer | Aura Vainio, Bernice Brady, Bruce Cartwright, Ingrid Secretan, Jeanette Tannan, Jeanne Lewis, John Ward, Sally Sorvo |
-| Dancing Boy | James Russell, Peter Holmes |
-| Dancing Grl | Connie Wege, Dorothea Weidner, Marie Louise Forsythe, Olivia Cardone, Virginia Barnes |
+| Dancer | Bruce Cartwright |
+| Dancer | Ingrid Secretan |
+| Dancer | Jeanette Tannan |
+| Dancer | Jeanne Lewis |
+| Dancer | John Ward |
+| Dancer | Aura Vainio |
+| Dancer | Bernice Brady |
+| Dancer | Sally Sorvo |
+| Dancing Boy | James Russell |
+| Dancing Boy | Peter Holmes |
+| Dancing Grl | Virginia Barnes |
+| Dancing Grl | Connie Wege |
+| Dancing Grl | Dorothea Weidner |
+| Dancing Grl | Marie Louise Forsythe |
+| Dancing Grl | Olivia Cardone |
 | Doreen | Marcia James |
 | Eileen | Janet Medlin |
 | Gretchen | Eva Soltesz |
@@ -58,18 +574,38 @@ sources:
 | Kathleen | Martha Emma Watson |
 | Liane | June Knight |
 | Lt. Karl | Robert Shackleton |
-| Mikel Mikeloviz | "i" Bobby Clark, Bobby Clark |
+| Mikel Mikeloviz | Bobby Clark |
+| Mikel Mikeloviz | "i" Bobby Clark |
 | Nadine | Gloria Lind |
 | Pauline | Betty Ann Busch |
 | Peasant | Robert Reeves |
 | Prima Ballerina | Janice Cioffi |
 | Prince Franz | Mark Dawson |
-| Singer | Alice Arnold, Ella Mayer, Frank Whitmore, Gertrude Hild, Jim Hawthorne, Lillian Shelley, Louis De+Mangus, Marjorie Wellock, Nora Neal, Richard Benson |
-| Singing Boy | Charles Wood, Edward Cameron Wellman, Phil Crosbie, Raynor Howell, Robert Feyti |
-| Singing Girl | Florence Gault, La Vernn Yotti, Peggy Gavan |
+| Singer | Ella Mayer |
+| Singer | Alice Arnold |
+| Singer | Gertrude Hild |
+| Singer | Jim Hawthorne |
+| Singer | Lillian Shelley |
+| Singer | Louis De+Mangus |
+| Singer | Marjorie Wellock |
+| Singer | Nora Neal |
+| Singer | Richard Benson |
+| Singer | Frank Whitmore |
+| Singing Boy | Charles Wood |
+| Singing Boy | Edward Cameron Wellman |
+| Singing Boy | Phil Crosbie |
+| Singing Boy | Raynor Howell |
+| Singing Boy | Robert Feyti |
+| Singing Girl | Florence Gault |
+| Singing Girl | La Vernn Yotti |
+| Singing Girl | Peggy Gavan |
 | Sylvia | Mary Roche |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -111,6 +647,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Milton Stern |
 | stage manager | Fred Hebert |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -119,17 +659,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | music arrangements | Robert Russell Bennett |
 | orchestra personnel manager | Sol Gusikoff |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Mikel Mikeloviz, disguised as a monk, transports Princess Jeanne, the infant daughter of King René of the little kingdom of Zilinia, to Bruges to wait in safety during the war.  Dame Paula runs the Laundry of the White Geese and is known as Mother Goose.  Mikel gives the princess to Paula in secret to raise as her own daughter under the name of Sylvia.  Paula later has six daughters of her own who help her run the laundry.  Their father has been at war for ten years.
+22 years later, the people are demanding the restoration of a monarchy.  Mikel is conspiring to restore Princess Jeanne to the throne, which is about to be offered to Prince Franz, the heir presumptive.  Franz, while travelling in disguise, has fallen in love with Sylvia.  But Sylvia, who does not know that she is really a princess, is bethrothed to Lieutenant Karl, a military lothario.  A sleazy politician, disguised as Paula's battle-scarred husband, tries to ensnare one of the two apparently adopted daughters as the bride for Prince Franz, but he does not know whether the real adopted daughter is the scheming Liane or the sweet Sylvia.  Mikel's plans are hindered by the schemes of three villains.  Mikel also mistakes Liane, a milliner who has sought temporary employment in the Laundry of the White Geese, for the lost princess.  After all the complications are combed out, Franz and Sylvia marry, vowing to rule together.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Sweethearts (musical)](https://en.wikipedia.org/wiki/Sweethearts_%28musical%29) (CC BY-SA).

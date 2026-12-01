@@ -1,30 +1,397 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311662"
 title: "Twelfth Night"
 slug: "twelfth-night-1998"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1998-07-16"
-closing_date: "1998-08-30"
-preview_date: null
-performances: 53
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1998-07-16"
+  closing: "1998-08-30"
+counts:
+  previews: null
+  performances: 53
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "1998-07-16"
+      end: "1998-08-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Officer"
+      performer: "Adam Dannheisser"
+      person_id: "767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Toby Belch"
+      performer: "Brian Murray"
+      person_id: "12918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valentine"
+      performer: "Daniel Sunjata"
+      person_id: "21073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Feste"
+      performer: "David Patrick Kelly"
+      person_id: "22122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Viola"
+      performer: "Helen Hunt"
+      person_id: "45299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priest"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord in Orsino's house"
+      performer: "John Michael Gilbert"
+      person_id: "58156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antonio"
+      performer: "Julio Monge"
+      person_id: "61321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer"
+      performer: "Kevin Daniels"
+      person_id: "63625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in Olivia's house"
+      performer: "Kim Awon"
+      person_id: "63779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olivia"
+      performer: "Kyra Sedgwick"
+      person_id: "64292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord in Orsino's house"
+      performer: "Matte Osian"
+      person_id: "76649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Andrew Aguecheek"
+      performer: "Max Wright"
+      person_id: "77444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sea Captain"
+      performer: "Paul O'Brien"
+      person_id: "87881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orsino"
+      performer: "Paul Rudd"
+      person_id: "87956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Malvolio"
+      performer: "Philip Bosco"
+      person_id: "89670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sebastian"
+      performer: "Rick Stear"
+      person_id: "93362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in Olivia's house"
+      performer: "Robin Weigert"
+      person_id: "95192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in Olivia's house"
+      performer: "Ryan Dunn"
+      person_id: "97529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fabian"
+      performer: "Skipp Sudduth"
+      person_id: "100392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Curio"
+      performer: "Steven Ochoa"
+      person_id: "101693"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Kimberly Grigsby"
+      person_id: "63848"
+    - department: "music"
+      role: "orchestrator"
+      name: "Rick Bassett"
+      person_id: "93309"
+    - department: "direction"
+      role: "lct casting director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "lct director of development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "director"
+      name: "Nicholas Hytner"
+      person_id: "84579"
+    - department: "direction"
+      role: "fight director"
+      name: "Steve Rankin"
+      person_id: "101574"
+    - department: "direction"
+      role: "lct director of marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "design"
+      role: "scenic designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "costume designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "special effects designer"
+      name: "Gregory Meeh"
+      person_id: "41991"
+    - department: "design"
+      role: "make-up consultant"
+      name: "Naomi Donne"
+      person_id: "83666"
+    - department: "design"
+      role: "lighting designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "sound designer"
+      name: "Scott Stauffer"
+      person_id: "99066"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Erica Schwartz"
+      person_id: "31308"
+    - role: "lct production manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "assistant stage manager"
+      name: "Lisa Iacucci"
+      person_id: "67999"
+  orchestra:
+    - instrument: "cello"
+      performer: "Anik Oulianine"
+      person_id: "5064"
+      chair: null
+    - instrument: "guitar"
+      performer: "Mark Stewart"
+      person_id: "74810"
+      chair: null
+    - instrument: "violin/counter-tenor"
+      performer: "Marshall Coid"
+      person_id: "74977"
+      chair: null
+    - instrument: "percussion"
+      performer: "Norbert Goldberg"
+      person_id: "85242"
+      chair: null
+    - instrument: "woodwinds"
+      performer: "Steven Silverstein"
+      person_id: "101710"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1998-06-21"
+  last_week: "1998-08-30"
+  weeks: 11
+  total_gross: 3602900
+  total_attendance: 84557
+  total_performances: 53
+  average_ticket: 42.61
+  average_capacity_pct: 95.1
+  best_week: "1998-08-23"
+  best_week_gross: 411514
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1998-06-21"
+      gross: 101575
+      attendance: 3120
+      capacity_pct: 96.92
+      performances: 0
+    - week: "1998-06-28"
+      gross: 275766
+      attendance: 8380
+      capacity_pct: 97.62
+      performances: 0
+    - week: "1998-07-05"
+      gross: 282832
+      attendance: 8319
+      capacity_pct: 96.91
+      performances: 0
+    - week: "1998-07-12"
+      gross: 305268
+      attendance: 8162
+      capacity_pct: 95.08
+      performances: 0
+    - week: "1998-07-19"
+      gross: 325180
+      attendance: 7698
+      capacity_pct: 89.68
+      performances: 5
+    - week: "1998-07-26"
+      gross: 372434
+      attendance: 8201
+      capacity_pct: 95.54
+      performances: 8
+    - week: "1998-08-02"
+      gross: 374949
+      attendance: 8367
+      capacity_pct: 97.47
+      performances: 8
+    - week: "1998-08-09"
+      gross: 387533
+      attendance: 8371
+      capacity_pct: 97.52
+      performances: 8
+    - week: "1998-08-16"
+      gross: 400097
+      attendance: 8388
+      capacity_pct: 97.72
+      performances: 8
+    - week: "1998-08-23"
+      gross: 411514
+      attendance: 8376
+      capacity_pct: 97.58
+      performances: 8
+    - week: "1998-08-30"
+      gross: 365752
+      attendance: 7175
+      capacity_pct: 83.59
+      performances: 8
+wikipedia:
+  title: "Twelfth Night"
+  url: "https://en.wikipedia.org/wiki/Twelfth_Night"
+  pageid: 652812
+  match_score: 4
+  summary: "Twelfth Night, or What You Will is a romantic comedy by William Shakespeare, believed to have been written around 1601–1602 as a Twelfth Night entertainment for the close of the Christmas season. The play centres on the twins Viola and Sebastian, who are separated in a shipwreck. Viola (disguised as a page named Cesario) falls in love with the Duke Orsino, who in turn is in love with Countess Olivia. Upon meeting Viola, Countess Olivia falls in love with her, thinking she is a man.\nThe play expanded on the musical interludes and riotous disorder expected of the occasion, with plot elements drawn from Barnabe Rich's short story \"Of Apollonius and Silla\", based on a story by Matteo Bandello. The first documented public performance was on 2 February 1602, at Candlemas, the formal end of the Christmastide–Epiphanytide season in the Christian liturgical year's calendar. The play was not published until its inclusion in the 1623 First Folio."
+  plot: "Viola is shipwrecked on the coast of Illyria and comes ashore with a captain's help. She has lost contact with her twin brother, Sebastian, who she believes has drowned. With the aid of the Captain she disguises herself as a young man named Cesario and enters the service of Duke Orsino. Orsino has convinced himself he is in love with Olivia who is in mourning and who therefore refuses to see entertainments, be in the company of men, or accept love or marriage proposals from anyone, including Orsino, until seven years have passed. Orsino then uses \"Cesario\" as an intermediary to profess his passionate love for Olivia. But Olivia falls in love with \"Cesario\", setting her at odds with her professed duty. Meanwhile, Viola has fallen in love with Orsino, creating a love triangle: Viola loves Orsino, Orsino loves Olivia, and Olivia loves Viola disguised as Cesario.\n\nIn the comic subplot, several characters conspire to make Olivia's pompous steward, Malvolio, believe that she has fallen for him. This involves Olivia's riotous uncle, Sir Toby Belch; another would-be suitor, the silly squire Sir Andrew Aguecheek; Olivia's servants Maria and Fabian; and Olivia's witty fool, Feste. Sir Toby and Sir Andrew engage themselves in drinking and revelry, disrupting the peace of Olivia's household until late into the night, prompting Malvolio to chastise them. Sir Toby famously retorts,\n\n\"Dost thou think, because thou art virtuous, there shall be no more cakes and ale?\" (Act II, Scene III).\n\nMaria suggests taking revenge on Malvolio by convincing him that Olivia is secretly in love with him. She forges a love letter, mimicking Olivia's handwriting, and plants it in the garden. The letter asks Malvolio to wear yellow stockings cross-gartered—a colour and fashion that Olivia hates, to be rude to the rest of the servants, and to smile constantly in Olivia's presence. Watched by Sir Toby, Sir Andrew, and Fabian, Malvolio finds the letter and is surprised and delighted. He starts following the letter's instructions to show Olivia his feelings. Olivia is shocked by the changes in him and, agreeing that he seems mad, leaves him to be cared for by his tormentors. Pretending that Malvolio is insane, the tormentors lock him in a dark chamber. Feste visits Malvolio to mock Malvolio's professed insanity, both as himself and disguised as a priest.\nMeanwhile, Viola's twin, Sebastian, has been rescued by Antonio, a sea captain who previously fought Orsino, yet who accompanies Sebastian to Illyria, despite the danger, because of his admiration for Sebastian.\nWith their love for practical jokes, Sir Toby and Fabian convince Sir Andrew to challenge Cesario to a duel, knowing that neither of them can fight. Their initial duel is interrupted by Antonio, who believes Cesario to be Sebastian. Orsino's officers then arrest Antonio. Emboldened by this, Sir Andrew mistakes Sebastian for Cesario and slaps him, prompting Sebastian to beat up Sir Andrew. Olivia witnesses the skirmish and chastises Sir Toby, Sir Andrew, and Fabian. Taking Sebastian for \"Cesario\", Olivia asks him to marry her, and they are secretly married in a church. Finally, when \"Cesario\" and Sebastian appear in the presence of both Olivia and Orsino, there is more wonder and confusion at their physical similarity. At this point, Viola reveals her identity and is reunited with her brother.\nSebastian and Viola reunite, and the cases of mistaken identity are resolved. Orsino and Viola marry (Orsino to Viola: \"But when in other habits you are seen, Orsino's mistress, and his fancy's queen\"). Fabian confesses the plot against Malvolio, and reveals that Sir Toby has married Maria. Malvolio swears revenge on his tormentors and stalks off, but Orsino sends Fabian to placate him. The play ends with a song sung by Feste."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Twelfth Night
 
 *Revival play · opened 16 July 1998 at the Vivian Beaumont Theatre, New York*
+
+## Summary
+
+Twelfth Night, or What You Will is a romantic comedy by William Shakespeare, believed to have been written around 1601–1602 as a Twelfth Night entertainment for the close of the Christmas season. The play centres on the twins Viola and Sebastian, who are separated in a shipwreck. Viola (disguised as a page named Cesario) falls in love with the Duke Orsino, who in turn is in love with Countess Olivia. Upon meeting Viola, Countess Olivia falls in love with her, thinking she is a man.
+The play expanded on the musical interludes and riotous disorder expected of the occasion, with plot elements drawn from Barnabe Rich's short story "Of Apollonius and Silla", based on a story by Matteo Bandello. The first documented public performance was on 2 February 1602, at Candlemas, the formal end of the Christmastide–Epiphanytide season in the Christian liturgical year's calendar. The play was not published until its inclusion in the 1623 First Folio.
 
 ## Run
 
@@ -34,8 +401,14 @@ sources:
 | Previewed from | — |
 | Closed | 1998-08-30 |
 | Performances | 53 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,10 +418,14 @@ sources:
 | Curio | Steven Ochoa |
 | Fabian | Skipp Sudduth |
 | Feste | David Patrick Kelly |
-| Lady in Olivia's house | Kim Awon, Robin Weigert, Ryan Dunn |
-| Lord in Orsino's house | John Michael Gilbert, Matte Osian |
+| Lady in Olivia's house | Kim Awon |
+| Lady in Olivia's house | Robin Weigert |
+| Lady in Olivia's house | Ryan Dunn |
+| Lord in Orsino's house | John Michael Gilbert |
+| Lord in Orsino's house | Matte Osian |
 | Malvolio | Philip Bosco |
-| Officer | Adam Dannheisser, Kevin Daniels |
+| Officer | Kevin Daniels |
+| Officer | Adam Dannheisser |
 | Olivia | Kyra Sedgwick |
 | Orsino | Paul Rudd |
 | Priest | Jack Davidson |
@@ -59,7 +436,11 @@ sources:
 | Valentine | Daniel Sunjata |
 | Viola | Helen Hunt |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -129,16 +510,55 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | William Shakespeare |
 | vocal coach | Elizabeth Smith |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 1998-06-21 |
+| Last report | 1998-08-30 |
+| Total gross | $3,602,900 |
+| Paid attendance | 84,557 |
+| Reported performances | 53 |
+| Average ticket | $42.61 |
+| Average capacity | 95.1% |
+| Best week | 1998-08-23 · $411,514 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Viola is shipwrecked on the coast of Illyria and comes ashore with a captain's help. She has lost contact with her twin brother, Sebastian, who she believes has drowned. With the aid of the Captain she disguises herself as a young man named Cesario and enters the service of Duke Orsino. Orsino has convinced himself he is in love with Olivia who is in mourning and who therefore refuses to see entertainments, be in the company of men, or accept love or marriage proposals from anyone, including Orsino, until seven years have passed. Orsino then uses "Cesario" as an intermediary to profess his passionate love for Olivia. But Olivia falls in love with "Cesario", setting her at odds with her professed duty. Meanwhile, Viola has fallen in love with Orsino, creating a love triangle: Viola loves Orsino, Orsino loves Olivia, and Olivia loves Viola disguised as Cesario.
+
+In the comic subplot, several characters conspire to make Olivia's pompous steward, Malvolio, believe that she has fallen for him. This involves Olivia's riotous uncle, Sir Toby Belch; another would-be suitor, the silly squire Sir Andrew Aguecheek; Olivia's servants Maria and Fabian; and Olivia's witty fool, Feste. Sir Toby and Sir Andrew engage themselves in drinking and revelry, disrupting the peace of Olivia's household until late into the night, prompting Malvolio to chastise them. Sir Toby famously retorts,
+
+"Dost thou think, because thou art virtuous, there shall be no more cakes and ale?" (Act II, Scene III).
+
+Maria suggests taking revenge on Malvolio by convincing him that Olivia is secretly in love with him. She forges a love letter, mimicking Olivia's handwriting, and plants it in the garden. The letter asks Malvolio to wear yellow stockings cross-gartered—a colour and fashion that Olivia hates, to be rude to the rest of the servants, and to smile constantly in Olivia's presence. Watched by Sir Toby, Sir Andrew, and Fabian, Malvolio finds the letter and is surprised and delighted. He starts following the letter's instructions to show Olivia his feelings. Olivia is shocked by the changes in him and, agreeing that he seems mad, leaves him to be cared for by his tormentors. Pretending that Malvolio is insane, the tormentors lock him in a dark chamber. Feste visits Malvolio to mock Malvolio's professed insanity, both as himself and disguised as a priest.
+Meanwhile, Viola's twin, Sebastian, has been rescued by Antonio, a sea captain who previously fought Orsino, yet who accompanies Sebastian to Illyria, despite the danger, because of his admiration for Sebastian.
+With their love for practical jokes, Sir Toby and Fabian convince Sir Andrew to challenge Cesario to a duel, knowing that neither of them can fight. Their initial duel is interrupted by Antonio, who believes Cesario to be Sebastian. Orsino's officers then arrest Antonio. Emboldened by this, Sir Andrew mistakes Sebastian for Cesario and slaps him, prompting Sebastian to beat up Sir Andrew. Olivia witnesses the skirmish and chastises Sir Toby, Sir Andrew, and Fabian. Taking Sebastian for "Cesario", Olivia asks him to marry her, and they are secretly married in a church. Finally, when "Cesario" and Sebastian appear in the presence of both Olivia and Orsino, there is more wonder and confusion at their physical similarity. At this point, Viola reveals her identity and is reunited with her brother.
+Sebastian and Viola reunite, and the cases of mistaken identity are resolved. Orsino and Viola marry (Orsino to Viola: "But when in other habits you are seen, Orsino's mistress, and his fancy's queen"). Fabian confesses the plot against Malvolio, and reveals that Sir Toby has married Maria. Malvolio swears revenge on his tormentors and stalks off, but Orsino sends Fabian to placate him. The play ends with a song sung by Feste.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Twelfth Night](https://en.wikipedia.org/wiki/Twelfth_Night) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

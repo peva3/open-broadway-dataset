@@ -1,30 +1,165 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321646"
 title: "The Watering Place"
 slug: "the-watering-place-1969"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1969-03-12"
-closing_date: "1969-03-12"
-preview_date: null
-performances: 1
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1969-03-12"
+  closing: "1969-03-12"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1969-03-12"
+      end: "1969-03-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Ralph Waite"
+      person_id: "91216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Shirley Knight"
+      person_id: "99925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Vivian Nathan"
+      person_id: "108192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Devane"
+      person_id: "110490"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "design"
+      role: "costume designer"
+      name: "Jeanne Button"
+      person_id: "53941"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+  producers:
+    - role: "producer"
+      name: "Jim Walsh"
+      person_id: "55584"
+    - role: "associate producer"
+      name: "Rick Hobard"
+      person_id: "93330"
+  crew:
+    - role: "production stage manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "stage manager"
+      name: "John Actman"
+      person_id: "56735"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Watering Place"
+  url: "https://en.wikipedia.org/wiki/The_Watering_Place"
+  pageid: 29112782
+  match_score: 9
+  summary: "The Watering Place is a play written by Lyle Kessler. His first full length, it debuted on Broadway, starring Shirley Knight and William Devane\nMichael Langham, the initial director of the play, and future director at Juilliard, came to its producer Eugene Persson, and begged him to let him direct it. \"Langham is known to be choosy and usually Producers hunt him down\" an article in New York Magazine said at the time.\nOn February 17, 1969, Alan Schneider took over the role as director for The Watering Place. The opening was delayed until March 6.\nThe play closed the first day it opened, but Kessler believed the reason for its lack of success on Broadway had more to do with other variables than the merit of the play itself.\n\"....there were a lot of problems\" Kessler said in an interview in 1990, \"We'd had a change of directors, some of the casting wasn't right. And at the time, people didn't want to see anything about Vietnam.\"\nKessler, who went on to write Orphans, won a Rockefeller Foundation grant for The Watering Place. The play has had segments published in a number of anthologies including Best Plays of 1969-1970 and Monologues--women: 50 speeches from the contemporary …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Watering Place
 
 *Original play · opened 12 March 1969 at the Music Box Theatre, New York*
+
+## Summary
+
+The Watering Place is a play written by Lyle Kessler. His first full length, it debuted on Broadway, starring Shirley Knight and William Devane
+Michael Langham, the initial director of the play, and future director at Juilliard, came to its producer Eugene Persson, and begged him to let him direct it. "Langham is known to be choosy and usually Producers hunt him down" an article in New York Magazine said at the time.
+On February 17, 1969, Alan Schneider took over the role as director for The Watering Place. The opening was delayed until March 6.
+The play closed the first day it opened, but Kessler believed the reason for its lack of success on Broadway had more to do with other variables than the merit of the play itself.
+"....there were a lot of problems" Kessler said in an interview in 1990, "We'd had a change of directors, some of the casting wasn't right. And at the time, people didn't want to see anything about Vietnam."
+Kessler, who went on to write Orphans, won a Rockefeller Foundation grant for The Watering Place. The play has had segments published in a number of anthologies including Best Plays of 1969-1970 and Monologues--women: 50 speeches from the contemporary …
 
 ## Run
 
@@ -34,16 +169,33 @@ sources:
 | Previewed from | — |
 | Closed | 1969-03-12 |
 | Performances | 1 |
-| Theatre | Music Box Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Ralph Waite, Shirley Knight, Vivian Nathan, William Devane |
+| Performer | Vivian Nathan |
+| Performer | William Devane |
+| Performer | Ralph Waite |
+| Performer | Shirley Knight |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -74,23 +226,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Frederic de Wilde |
 | stage manager | John Actman |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Lyle Kessler |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Watering Place](https://en.wikipedia.org/wiki/The_Watering_Place) (CC BY-SA).

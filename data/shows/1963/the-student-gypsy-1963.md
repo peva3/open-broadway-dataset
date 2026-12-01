@@ -1,31 +1,354 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7350"
 title: "The Student Gypsy"
 slug: "the-student-gypsy-1963"
+aliases:
+  - "The Student Gypsy, or, the Prince of Liederkranz"
 show_type: "musical"
 production_type: "original"
-opening_date: "1963-09-30"
-closing_date: "1963-10-12"
-preview_date: null
-performances: 16
-intermissions: 1
-run_minutes: null
-theatre:
-  name: null
-  city: null
-  id: "0"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1963-09-30"
+  closing: "1963-10-12"
+counts:
+  previews: null
+  performances: 16
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "\"Papa\" Johann Sebastian Glockenspiel"
+      performer: "Allen Swift"
+      person_id: "3822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Glockenspiel Girl"
+      performer: "Ann Collins"
+      person_id: "5222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Anne Nunnally"
+      person_id: "5891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private in the Royal Grenadiers"
+      performer: "Arnold Whyler"
+      person_id: "6755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gryphon Allescu"
+      performer: "Bill Fletcher"
+      person_id: "11126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Helmet Blunderbuss"
+      performer: "Dick Hoh"
+      person_id: "23477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Muffin T. Ragamuffin D.D., Ret."
+      performer: "Dom DeLuise"
+      person_id: "23854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rudolph von Schlump"
+      performer: "Don Stewart"
+      person_id: "24112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Osgood the Good"
+      performer: "Donald Babcock"
+      person_id: "24169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private in the Royal Grenadiers"
+      performer: "Doug Robinson"
+      person_id: "25605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pfc. Wolfgang Humperdinck"
+      performer: "Edward Miller"
+      person_id: "28142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Edward Royce"
+      person_id: "28261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merry May Glockenspiel"
+      performer: "Eileen Brennan"
+      person_id: "28724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Glockenspiel Girl"
+      performer: "Jacque Dean"
+      person_id: "50914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Glockenspiel Girl"
+      performer: "Jamie Simmons"
+      person_id: "52362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Glockenspiel Girl"
+      performer: "Jean Middlebrooks"
+      person_id: "53672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Glockenspiel Girl"
+      performer: "Jean Palmerton"
+      person_id: "53698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edelweiss Glockenspiel"
+      performer: "Joleen Fodor"
+      person_id: "58999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Glockenspiel Girl"
+      performer: "Katherine Sutter"
+      person_id: "62397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsie Umlaut"
+      performer: "Linda Segal"
+      person_id: "67822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private in the Royal Grenadiers"
+      performer: "Marc Destin"
+      person_id: "71995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Glockenspiel Girl"
+      performer: "Maria Graziano"
+      person_id: "73090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Glockenspiel Girl"
+      performer: "Mary Jay"
+      person_id: "75914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ginger Glockenspiel"
+      performer: "Mitzi Welch"
+      person_id: "81241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private in the Royal Grenadiers"
+      performer: "Nino Galanti"
+      person_id: "85006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private in the Royal Grenadiers"
+      performer: "Ralph Vucci"
+      person_id: "91213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private in the Royal Grenadiers"
+      performer: "Richard Marshall"
+      person_id: "92959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private in the Royal Grenadiers"
+      performer: "Robert Edsel"
+      person_id: "94045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Glockenspiel Girl"
+      performer: "Rosemary McNamara"
+      person_id: "96293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zampa Allescu"
+      performer: "Shannon Bolin"
+      person_id: "99485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private in the Royal Grenadiers"
+      performer: "Tony Marlowe"
+      person_id: "105928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Papa Johann Sebastian Glockenspiel"
+      performer: "Walter Kattwinkel"
+      person_id: "109146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private in the Royal Grenadiers"
+      performer: "William Wheless"
+      person_id: "111703"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Arnold Goland"
+      person_id: "6709"
+    - department: "music"
+      role: "musical director"
+      name: "Shepard Coleman"
+      person_id: "99747"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Ray Harrison"
+      person_id: "91530"
+    - department: "direction"
+      role: "director"
+      name: "Rick Besoyan"
+      person_id: "93312"
+    - department: "design"
+      role: "scenic designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+  producers:
+    - role: "producer"
+      name: "Sandy Farber"
+      person_id: "98542"
+  crew:
+    - role: "production stage manager"
+      name: "Duane Camp"
+      person_id: "25859"
+    - role: "stage manager"
+      name: "Tony Manzi"
+      person_id: "105924"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "theatre-unknown"
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Student Gypsy
 
-*Original musical · opened 30 September 1963 at the *
+*Original musical · opened 30 September 1963 at the venue unknown*
 
 ## Run
 
@@ -35,15 +358,29 @@ sources:
 | Previewed from | — |
 | Closed | 1963-10-12 |
 | Performances | 16 |
-| Theatre |  |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | unknown |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | "Papa" Johann Sebastian Glockenspiel | Allen Swift |
-| A Glockenspiel Girl | Ann Collins, Jacque Dean, Jamie Simmons, Jean Middlebrooks, Jean Palmerton, Katherine Sutter, Maria Graziano, Mary Jay, Rosemary McNamara |
+| A Glockenspiel Girl | Jacque Dean |
+| A Glockenspiel Girl | Ann Collins |
+| A Glockenspiel Girl | Jamie Simmons |
+| A Glockenspiel Girl | Jean Middlebrooks |
+| A Glockenspiel Girl | Jean Palmerton |
+| A Glockenspiel Girl | Katherine Sutter |
+| A Glockenspiel Girl | Maria Graziano |
+| A Glockenspiel Girl | Mary Jay |
+| A Glockenspiel Girl | Rosemary McNamara |
 | Colonel Helmet Blunderbuss | Dick Hoh |
 | Edelweiss Glockenspiel | Joleen Fodor |
 | Elsie Umlaut | Linda Segal |
@@ -53,13 +390,26 @@ sources:
 | Muffin T. Ragamuffin D.D., Ret. | Dom DeLuise |
 | Osgood the Good | Donald Babcock |
 | Papa Johann Sebastian Glockenspiel | Walter Kattwinkel |
-| Performer | Anne Nunnally, Edward Royce |
+| Performer | Edward Royce |
+| Performer | Anne Nunnally |
 | Pfc. Wolfgang Humperdinck | Edward Miller |
-| Private in the Royal Grenadiers | Arnold Whyler, Doug Robinson, Marc Destin, Nino Galanti, Ralph Vucci, Richard Marshall, Robert Edsel, Tony Marlowe, William Wheless |
+| Private in the Royal Grenadiers | Tony Marlowe |
+| Private in the Royal Grenadiers | William Wheless |
+| Private in the Royal Grenadiers | Doug Robinson |
+| Private in the Royal Grenadiers | Arnold Whyler |
+| Private in the Royal Grenadiers | Marc Destin |
+| Private in the Royal Grenadiers | Nino Galanti |
+| Private in the Royal Grenadiers | Ralph Vucci |
+| Private in the Royal Grenadiers | Richard Marshall |
+| Private in the Royal Grenadiers | Robert Edsel |
 | Rudolph von Schlump | Don Stewart |
 | Zampa Allescu | Shannon Bolin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -95,24 +445,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Duane Camp |
 | stage manager | Tony Manzi |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Rick Besoyan |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is not in the theatre reference table.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `theatre-unknown`, `no-understudies`
+Flags: `theatre-unknown`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,31 +1,194 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321350"
 title: "God and Kate Murphy"
 slug: "god-and-kate-murphy-1959"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1959-02-26"
-closing_date: "1959-03-07"
-preview_date: null
-performances: 12
-intermissions: 0
-run_minutes: null
-theatre:
-  name: null
-  city: null
-  id: "0"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1959-02-26"
+  closing: "1959-03-07"
+counts:
+  previews: null
+  performances: 12
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Patrick Molloy"
+      performer: "Carroll O'Connor"
+      person_id: "15177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate Murphy"
+      performer: "Fay Compton"
+      person_id: "33502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rory Murphy"
+      performer: "John Allen"
+      person_id: "56762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrick Molloy"
+      performer: "John McGiver"
+      person_id: "58117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rory Murphy"
+      performer: "Larry Hagman"
+      person_id: "64713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shelagh O'Connor"
+      performer: "Lois Nettleton"
+      person_id: "68366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carrie Donovan"
+      performer: "Maureen Delany"
+      person_id: "77064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sean Murphy"
+      performer: "Mike Kellin"
+      person_id: "79606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Donehue"
+      performer: "Nancy Fields"
+      person_id: "83479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Cronin"
+      performer: "Nancy Lester"
+      person_id: "83528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Pauline Flanagan"
+      person_id: "88248"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Meredith"
+      person_id: "13490"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "costume designer"
+      name: "Betty Coe Armstrong"
+      person_id: "10540"
+  producers:
+    - role: "producer"
+      name: "Charles R Wood"
+      person_id: "16872"
+    - role: "associate producer"
+      name: "Irl Mowery"
+      person_id: "48649"
+  crew:
+    - role: "assistant stage manager"
+      name: "Carroll O'Connor"
+      person_id: "15177"
+    - role: "stage manager"
+      name: "Edward Padula"
+      person_id: "28192"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "theatre-unknown"
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # God and Kate Murphy
 
-*Original play · opened 26 February 1959 at the *
+*Original play · opened 26 February 1959 at the venue unknown*
 
 ## Run
 
@@ -35,8 +198,14 @@ sources:
 | Previewed from | — |
 | Closed | 1959-03-07 |
 | Performances | 12 |
-| Theatre |  |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | unknown |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,13 +215,23 @@ sources:
 | Kate Murphy | Fay Compton |
 | Mrs. Cronin | Nancy Lester |
 | Mrs. Donehue | Nancy Fields |
-| Patrick Molloy | Carroll O'Connor, John McGiver |
-| Rory Murphy | John Allen, Larry Hagman |
+| Patrick Molloy | Carroll O'Connor |
+| Patrick Molloy | John McGiver |
+| Rory Murphy | John Allen |
+| Rory Murphy | Larry Hagman |
 | Sean Murphy | Mike Kellin |
 | Shelagh O'Connor | Lois Nettleton |
 | Singer | Pauline Flanagan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -84,24 +263,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Carroll O'Connor |
 | stage manager | Edward Padula |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Kieran Tunne |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is not in the theatre reference table.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `theatre-unknown`, `no-understudies`
+Flags: `theatre-unknown`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

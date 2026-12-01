@@ -1,25 +1,294 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323949"
 title: "Some Americans Abroad"
 slug: "some-americans-abroad-1990"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1990-05-02"
-closing_date: "1990-06-17"
-preview_date: null
-performances: 55
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1990-05-02"
+  closing: "1990-06-17"
+counts:
+  previews: null
+  performances: 55
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "1990-05-02"
+      end: "1990-06-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Joanne Smith"
+      performer: "Ann Talman"
+      person_id: "5440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katie Taylor"
+      performer: "Cara Buono"
+      person_id: "14170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katie Taylor"
+      performer: "Carol Schneider"
+      person_id: "14820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Taylor"
+      performer: "Colin Stinton"
+      person_id: "19340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donna Silliman"
+      performer: "Elisabeth Shue"
+      person_id: "29402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frankie Lewis"
+      performer: "Frances Conroy"
+      person_id: "34578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orson Baldwin"
+      performer: "Henderson Forsythe"
+      person_id: "45874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harriet Baldwin"
+      performer: "Jane Hoffman"
+      person_id: "52617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harriet Baldwin"
+      performer: "Jennie Ventriss"
+      person_id: "54488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philip Brown"
+      performer: "John Bedford Lloyd"
+      person_id: "56876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An American"
+      performer: "John Rothman"
+      person_id: "58461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty McNeil"
+      performer: "Kate Burton"
+      person_id: "62001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry McNeil"
+      performer: "Nathan Lane"
+      person_id: "83930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frankie Lewis"
+      performer: "Rebecca Nelson"
+      person_id: "91885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orson Baldwin"
+      performer: "Robert Hock"
+      person_id: "94252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Taylor"
+      performer: "Stephen Rowe"
+      person_id: "101391"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Jeremy Sams"
+      person_id: "54751"
+    - department: "music"
+      role: "musical director"
+      name: "Joshua Rosenblum"
+      person_id: "60370"
+    - department: "direction"
+      role: "lct director of development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "director"
+      name: "Roger Michell"
+      person_id: "95425"
+    - department: "direction"
+      role: "assistant director"
+      name: "Sydney Sidner"
+      person_id: "102577"
+    - department: "direction"
+      role: "lct director of marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "design"
+      role: "costume designer"
+      name: "Alexandra Byrne"
+      person_id: "2740"
+    - department: "design"
+      role: "lighting designer"
+      name: "Rick Fisher"
+      person_id: "93320"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (by arrangement with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "lct production manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "stage manager"
+      name: "Mark Baltazar"
+      person_id: "74571"
+    - role: "production stage manager"
+      name: "Michael F Ritchie"
+      person_id: "78646"
+  orchestra:
+    - instrument: "bass"
+      performer: "Michael Goetz"
+      person_id: "78704"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1990-04-29"
+  last_week: "1990-06-17"
+  weeks: 8
+  total_gross: 480112
+  total_attendance: 27761
+  total_performances: 55
+  average_ticket: 17.29
+  average_capacity_pct: 62.8
+  best_week: "1990-06-17"
+  best_week_gross: 76620
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1990-04-29"
+      gross: 38657
+      attendance: 2321
+      capacity_pct: 51.44
+      performances: 0
+    - week: "1990-05-06"
+      gross: 53194
+      attendance: 2775
+      capacity_pct: 55.68
+      performances: 7
+    - week: "1990-05-13"
+      gross: 61762
+      attendance: 3496
+      capacity_pct: 61.38
+      performances: 8
+    - week: "1990-05-20"
+      gross: 66487
+      attendance: 3823
+      capacity_pct: 67.12
+      performances: 8
+    - week: "1990-05-27"
+      gross: 69140
+      attendance: 3908
+      capacity_pct: 68.61
+      performances: 8
+    - week: "1990-06-03"
+      gross: 50098
+      attendance: 2902
+      capacity_pct: 48.24
+      performances: 8
+    - week: "1990-06-10"
+      gross: 64154
+      attendance: 4137
+      capacity_pct: 72.63
+      performances: 8
+    - week: "1990-06-17"
+      gross: 76620
+      attendance: 4399
+      capacity_pct: 77.23
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Some Americans Abroad
@@ -34,8 +303,14 @@ sources:
 | Previewed from | — |
 | Closed | 1990-06-17 |
 | Performances | 55 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,16 +319,25 @@ sources:
 | An American | John Rothman |
 | Betty McNeil | Kate Burton |
 | Donna Silliman | Elisabeth Shue |
-| Frankie Lewis | Frances Conroy, Rebecca Nelson |
-| Harriet Baldwin | Jane Hoffman, Jennie Ventriss |
+| Frankie Lewis | Frances Conroy |
+| Frankie Lewis | Rebecca Nelson |
+| Harriet Baldwin | Jane Hoffman |
+| Harriet Baldwin | Jennie Ventriss |
 | Henry McNeil | Nathan Lane |
 | Joanne Smith | Ann Talman |
-| Joe Taylor | Colin Stinton, Stephen Rowe |
-| Katie Taylor | Cara Buono, Carol Schneider |
-| Orson Baldwin | Henderson Forsythe, Robert Hock |
+| Joe Taylor | Stephen Rowe |
+| Joe Taylor | Colin Stinton |
+| Katie Taylor | Cara Buono |
+| Katie Taylor | Carol Schneider |
+| Orson Baldwin | Henderson Forsythe |
+| Orson Baldwin | Robert Hock |
 | Philip Brown | John Bedford Lloyd |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -111,16 +395,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | sound consultant | Bill Dreisbach |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 8 |
+| First report | 1990-04-29 |
+| Last report | 1990-06-17 |
+| Total gross | $480,112 |
+| Paid attendance | 27,761 |
+| Reported performances | 55 |
+| Average ticket | $17.29 |
+| Average capacity | 62.8% |
+| Best week | 1990-06-17 · $76,620 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

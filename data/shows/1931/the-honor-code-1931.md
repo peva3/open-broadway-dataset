@@ -1,25 +1,261 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316046"
 title: "The Honor Code"
 slug: "the-honor-code-1931"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1931-05-18"
-closing_date: null
-preview_date: null
-performances: 24
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vanderbilt Theatre"
-  city: "New York"
-  id: "5086"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-05-18"
+  closing: null
+counts:
+  previews: null
+  performances: 24
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vanderbilt Theatre"
+      city: "New York"
+      start: "1931-05-18"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Wandering Musician"
+      performer: "Anthony Romaine"
+      person_id: "6254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Costello"
+      performer: "Antonio Filauri"
+      person_id: "6366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luigi Piccichanti"
+      performer: "Antonio Maiori"
+      person_id: "6369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blondy"
+      performer: "Beth Milton"
+      person_id: "10326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lillian Piccichanti"
+      performer: "Betty Kashman"
+      person_id: "10670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Charles H Doyle"
+      person_id: "16397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pietro Piccichanti"
+      performer: "E L Fernandez"
+      person_id: "26149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ciro"
+      performer: "Frank S Marino"
+      person_id: "35924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cashier"
+      performer: "Gloria Eller"
+      person_id: "41053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom"
+      performer: "Gordon Hamilton"
+      person_id: "41287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dopey Frank"
+      performer: "Harry Jackson"
+      person_id: "44091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Curley"
+      performer: "Herbert Warren"
+      person_id: "46752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Morello"
+      performer: "Jack Harwood"
+      person_id: "50314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wandering Musician"
+      performer: "Joe Webb"
+      person_id: "56538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick"
+      performer: "Michael Alvin"
+      person_id: "78414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angelina"
+      performer: "Miriam Battista"
+      person_id: "80372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Novelty Entertainer"
+      performer: "Nick Bakarich"
+      person_id: "84640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theresa"
+      performer: "Sadie Banks"
+      person_id: "97756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abe Levine"
+      performer: "Sam Liebert"
+      person_id: "98142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosario Piccichanti"
+      performer: "Valerie Bergere"
+      person_id: "106578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony"
+      performer: "Victor Adams"
+      person_id: "107124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gasper"
+      performer: "Vincent Rondinone"
+      person_id: "107462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farfarello"
+      performer: "William E Blake"
+      person_id: "110537"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Mark Linder"
+      person_id: "74709"
+  producers:
+    - role: "producer"
+      name: "Jack Linder"
+      person_id: "50424"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Honor Code
@@ -34,8 +270,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 24 |
-| Theatre | Vanderbilt Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vanderbilt Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -62,9 +304,18 @@ sources:
 | Theresa | Sadie Banks |
 | Tom | Gordon Hamilton |
 | Tony | Victor Adams |
-| Wandering Musician | Anthony Romaine, Joe Webb |
+| Wandering Musician | Joe Webb |
+| Wandering Musician | Anthony Romaine |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -72,11 +323,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Mark Linder |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Jack Linder |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -84,19 +347,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Mark Linder |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

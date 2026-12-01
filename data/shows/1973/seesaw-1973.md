@@ -1,31 +1,449 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2768"
 title: "Seesaw"
 slug: "seesaw-1973"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1973-03-18"
-closing_date: "1973-12-08"
-preview_date: null
-performances: 296
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Fisher Theatre"
-  city: "Detroit"
-  id: "5548"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1973-03-18"
+  closing: "1973-12-08"
+counts:
+  previews: null
+  performances: 296
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Fisher Theatre"
+        city: "Detroit"
+        start: "1973-03-18"
+        end: "1973-12-08"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "Amanda McBroom"
+      person_id: "4189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "Anita Morris"
+      person_id: "5144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "Baayork Lee"
+      person_id: "8018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "Bobby Johnson"
+      person_id: "12297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "Cathy Brewer Moore"
+      person_id: "15514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Cecelia Norfleet"
+      person_id: "15556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "Chris Wilzak"
+      person_id: "17786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "Clyde Walker"
+      person_id: "19231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "Don Swanson"
+      person_id: "24117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "Dona D Vaughn"
+      person_id: "24146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "Eileen Casey"
+      person_id: "28730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "Felix Greco"
+      person_id: "33617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "Frank Pietri"
+      person_id: "35858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "Gerry O'Hara"
+      person_id: "40121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julio Gonzales"
+      performer: "Giancarlo Esposito"
+      person_id: "40413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jerry Yoder"
+      person_id: "55055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "John Almberg"
+      person_id: "56767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "Judy Gibson"
+      person_id: "60783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "Judy McCauley"
+      person_id: "60803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry Ryan"
+      performer: "\"i\" Ken Howard"
+      person_id: "63168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sparkle"
+      performer: "LaMonté Peterson"
+      person_id: "64471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Loida Gonzales"
+      performer: "Loida Iglesias"
+      person_id: "68283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Merel Poloway"
+      person_id: "78245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michele Lee"
+      person_id: "79383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "Michon Peacock"
+      person_id: "79466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "Mitzi Hamilton"
+      person_id: "81232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "Orrin Reiley"
+      person_id: "86172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "Patti D'Beck"
+      person_id: "87343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gittel Mosca"
+      performer: "Patti Karr"
+      person_id: "87352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "Steve Anthony"
+      person_id: "101468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "T Michael Reed"
+      person_id: "102819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "Terry Deck"
+      person_id: "103531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "Thomas J Walsh"
+      person_id: "104566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dentist"
+      performer: "Tom Urich"
+      person_id: "105656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David"
+      performer: "Tommy Tune"
+      person_id: "105772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "Wayne Cilento"
+      person_id: "109592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "William Swiggard"
+      person_id: "111563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of New York"
+      performer: "Yolanda Raven"
+      person_id: "112293"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "dance music arranger"
+      name: "David Spangler"
+      person_id: "22301"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "lyricist"
+      name: "Dorothy Fields"
+      person_id: "25071"
+    - department: "music"
+      role: "orchestrator"
+      name: "Larry Fallon"
+      person_id: "64689"
+    - department: "direction"
+      role: "choreographer (co-choreographer)"
+      name: "Grover Dale"
+      person_id: "42124"
+    - department: "direction"
+      role: "choreographer"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Robert Peitscher"
+      person_id: "94653"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Tommy Tune"
+      person_id: "105772"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "sound designer"
+      name: "Jack Shearing"
+      person_id: "50650"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "John Kasarda"
+      person_id: "57861"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+  producers:
+    - role: "producer"
+      name: "Lorin E Price"
+      person_id: "68667"
+  crew:
+    - role: "assistant stage manager"
+      name: "Gerry O'Hara"
+      person_id: "40121"
+    - role: "stage manager"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - role: "production stage manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Seesaw (musical)"
+  url: "https://en.wikipedia.org/wiki/Seesaw_%28musical%29"
+  pageid: 2670623
+  match_score: 10
+  summary: "Seesaw is a 1973 American musical with a book by Michael Bennett, music by Cy Coleman, and lyrics by Dorothy Fields.\nBased on the William Gibson play Two for the Seesaw, the plot focuses on a brief affair between Jerry Ryan, a young lawyer from Nebraska, and Gittel Mosca, a kooky, streetwise dancer from the Bronx. The musical numbers evoke colorful aspects of New York City life but have relatively little to do with the story. The most notable feature of the score's original orchestrations by Larry Fallon was their wide use of brass instruments."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Seesaw
 
 *Original musical · opened 18 March 1973 at the Fisher Theatre, Detroit*
+
+## Summary
+
+Seesaw is a 1973 American musical with a book by Michael Bennett, music by Cy Coleman, and lyrics by Dorothy Fields.
+Based on the William Gibson play Two for the Seesaw, the plot focuses on a brief affair between Jerry Ryan, a young lawyer from Nebraska, and Gittel Mosca, a kooky, streetwise dancer from the Bronx. The musical numbers evoke colorful aspects of New York City life but have relatively little to do with the story. The most notable feature of the score's original orchestrations by Larry Fallon was their wide use of brass instruments.
 
 ## Run
 
@@ -35,24 +453,68 @@ sources:
 | Previewed from | — |
 | Closed | 1973-12-08 |
 | Performances | 296 |
-| Theatre | Fisher Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Fisher Theatre | Detroit | 1973-03-18 | 1973-12-08 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Citizen of New York | Amanda McBroom, Anita Morris, Baayork Lee, Bobby Johnson, Cathy Brewer Moore, Chris Wilzak, Clyde Walker, Don Swanson, Dona D Vaughn, Eileen Casey, Felix Greco, Frank Pietri, Gerry O'Hara, John Almberg, Judy Gibson, Judy McCauley, Michon Peacock, Mitzi Hamilton, Orrin Reiley, Patti D'Beck, Steve Anthony, T Michael Reed, Terry Deck, Thomas J Walsh, Wayne Cilento, William Swiggard, Yolanda Raven |
+| Citizen of New York | Steve Anthony |
+| Citizen of New York | T Michael Reed |
+| Citizen of New York | Terry Deck |
+| Citizen of New York | Thomas J Walsh |
+| Citizen of New York | Wayne Cilento |
+| Citizen of New York | William Swiggard |
+| Citizen of New York | Yolanda Raven |
+| Citizen of New York | Bobby Johnson |
+| Citizen of New York | Cathy Brewer Moore |
+| Citizen of New York | Chris Wilzak |
+| Citizen of New York | Clyde Walker |
+| Citizen of New York | Don Swanson |
+| Citizen of New York | Dona D Vaughn |
+| Citizen of New York | Eileen Casey |
+| Citizen of New York | Felix Greco |
+| Citizen of New York | Frank Pietri |
+| Citizen of New York | Gerry O'Hara |
+| Citizen of New York | Amanda McBroom |
+| Citizen of New York | Anita Morris |
+| Citizen of New York | John Almberg |
+| Citizen of New York | Judy Gibson |
+| Citizen of New York | Judy McCauley |
+| Citizen of New York | Michon Peacock |
+| Citizen of New York | Baayork Lee |
+| Citizen of New York | Mitzi Hamilton |
+| Citizen of New York | Orrin Reiley |
+| Citizen of New York | Patti D'Beck |
 | David | Tommy Tune |
 | Dentist | Tom Urich |
 | Gittel Mosca | Patti Karr |
 | Jerry Ryan | "i" Ken Howard |
 | Julio Gonzales | Giancarlo Esposito |
 | Loida Gonzales | Loida Iglesias |
-| Performer | Cecelia Norfleet, Jerry Yoder, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Merel Poloway, Michele Lee |
+| Performer | Cecelia Norfleet |
+| Performer | Jerry Yoder |
+| Performer | Merel Poloway |
+| Performer | Michele Lee |
+| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Sparkle | LaMonté Peterson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -101,6 +563,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Robert L Borod |
 | stage manager | Marc B Weiss |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -117,18 +583,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Bert Andrews |
 | theatre owner / operator | Gerard Oestreicher |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is in Detroit, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Seesaw (musical)](https://en.wikipedia.org/wiki/Seesaw_%28musical%29) (CC BY-SA).

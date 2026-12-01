@@ -1,30 +1,256 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324660"
 title: "Collected Stories"
 slug: "collected-stories-2010"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2010-04-28"
-closing_date: "2010-06-13"
-preview_date: null
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Samuel J. Friedman Theatre"
-  city: "New York"
-  id: "6984"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2010-04-28"
+  closing: "2010-06-13"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Samuel J. Friedman Theatre"
+      city: "New York"
+      start: "2010-04-28"
+      end: "2010-06-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ruth Steiner"
+      performer: "Kit Flanagan"
+      person_id: "63957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth Steiner"
+      performer: "Linda Lavin"
+      person_id: "67778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lisa Morrison"
+      performer: "Sarah Paulson"
+      person_id: "98783"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "mtc director of marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "assistant director"
+      name: "Hilary Adams"
+      person_id: "46948"
+    - department: "direction"
+      role: "mtc director of artistic development"
+      name: "Jerry Patch"
+      person_id: "55004"
+    - department: "direction"
+      role: "mtc director of development"
+      name: "Jill Turner Lloyd"
+      person_id: "55412"
+    - department: "direction"
+      role: "director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "mtc associate artistic director"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - department: "direction"
+      role: "mtc director of casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Jenny Sawyers"
+      person_id: "54673"
+    - department: "design"
+      role: "lighting designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "sound designer"
+      name: "Obadiah Eaves"
+      person_id: "85640"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "scenic designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Wade Laboissonniere"
+      person_id: "108752"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Yoki Lai"
+      person_id: "112282"
+    - department: "design"
+      role: "associate sound designer"
+      name: "brandon wolcott"
+      person_id: "112665"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production manager"
+      name: "Kurt Gardner"
+      person_id: "64216"
+    - role: "production stage manager"
+      name: "Laurie Goldfeder"
+      person_id: "65188"
+    - role: "stage manager"
+      name: "Timothy R Semon"
+      person_id: "105093"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2010-04-11"
+  last_week: "2010-06-13"
+  weeks: 10
+  total_gross: 1348639
+  total_attendance: 32239
+  total_performances: 54
+  average_ticket: 41.83
+  average_capacity_pct: 64.8
+  best_week: "2010-05-16"
+  best_week_gross: 167034
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2010-04-11"
+      gross: 60294
+      attendance: 1454
+      capacity_pct: 55.92
+      performances: 0
+    - week: "2010-04-18"
+      gross: 134456
+      attendance: 3130
+      capacity_pct: 60.19
+      performances: 0
+    - week: "2010-04-25"
+      gross: 137026
+      attendance: 3984
+      capacity_pct: 76.62
+      performances: 0
+    - week: "2010-05-02"
+      gross: 132437
+      attendance: 3809
+      capacity_pct: 73.25
+      performances: 6
+    - week: "2010-05-09"
+      gross: 148166
+      attendance: 2991
+      capacity_pct: 57.52
+      performances: 8
+    - week: "2010-05-16"
+      gross: 167034
+      attendance: 3208
+      capacity_pct: 61.69
+      performances: 8
+    - week: "2010-05-23"
+      gross: 156680
+      attendance: 3422
+      capacity_pct: 65.81
+      performances: 8
+    - week: "2010-05-30"
+      gross: 134885
+      attendance: 3198
+      capacity_pct: 61.5
+      performances: 8
+    - week: "2010-06-06"
+      gross: 160253
+      attendance: 3200
+      capacity_pct: 61.54
+      performances: 8
+    - week: "2010-06-13"
+      gross: 117408
+      attendance: 3843
+      capacity_pct: 73.9
+      performances: 8
+wikipedia:
+  title: "Collected Stories (play)"
+  url: "https://en.wikipedia.org/wiki/Collected_Stories_%28play%29"
+  pageid: 25430617
+  match_score: 13
+  summary: "Collected Stories is a play by Donald Margulies which premiered at South Coast Repertory in 1996, and was presented on Broadway in 2010. \nThe play was a Pulitzer Prize finalist in 1997."
+  plot: "Ruth Steiner is a teacher and respected short story writer. Her student and protégée is Lisa Morrison. Over the course of six years, Lisa journeys from insecure student to successful writer.  After publishing a well-received collection of short stories, Lisa writes a novel based on Ruth's affair with the poet Delmore Schwartz. The women deal with the moral dilemma of whether a person's life events are suitable for another to use in their own creative process.\nAlthough Delmore Schwartz was a real-life poet and short-story writer, the characters of \"Ruth Steiner\" and \"Lisa\" are both entirely fictional. Margulies, who teaches playwrighting at Yale University, knows that \"mentors and protégés exist everywhere.\"\nCollected Stories was inspired by the literary scandal revealed through Stephen Spender's now-famous letter to The New York Times (Sept. 4, 1994), in which he accused American novelist, David Leavitt, of plagiarizing Stephen’s 1951 novel World Within World, especially its “literary structure, character development, dialogue and plot” in his 1993 novel, While England Sleeps."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Collected Stories
 
 *Original play · opened 28 April 2010 at the Samuel J. Friedman Theatre, New York*
+
+## Summary
+
+Collected Stories is a play by Donald Margulies which premiered at South Coast Repertory in 1996, and was presented on Broadway in 2010. 
+The play was a Pulitzer Prize finalist in 1997.
 
 ## Run
 
@@ -34,17 +260,32 @@ sources:
 | Previewed from | — |
 | Closed | 2010-06-13 |
 | Performances | unknown |
-| Theatre | Samuel J. Friedman Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Samuel J. Friedman Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Lisa Morrison | Sarah Paulson |
-| Ruth Steiner | Kit Flanagan, Linda Lavin |
+| Ruth Steiner | Kit Flanagan |
+| Ruth Steiner | Linda Lavin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -92,6 +333,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Laurie Goldfeder |
 | stage manager | Timothy R Semon |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -99,18 +344,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Donald Margulies |
 | production photographer | Joan Marcus |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 10 |
+| First report | 2010-04-11 |
+| Last report | 2010-06-13 |
+| Total gross | $1,348,639 |
+| Paid attendance | 32,239 |
+| Reported performances | 54 |
+| Average ticket | $41.83 |
+| Average capacity | 64.8% |
+| Best week | 2010-05-16 · $167,034 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Ruth Steiner is a teacher and respected short story writer. Her student and protégée is Lisa Morrison. Over the course of six years, Lisa journeys from insecure student to successful writer.  After publishing a well-received collection of short stories, Lisa writes a novel based on Ruth's affair with the poet Delmore Schwartz. The women deal with the moral dilemma of whether a person's life events are suitable for another to use in their own creative process.
+Although Delmore Schwartz was a real-life poet and short-story writer, the characters of "Ruth Steiner" and "Lisa" are both entirely fictional. Margulies, who teaches playwrighting at Yale University, knows that "mentors and protégés exist everywhere."
+Collected Stories was inspired by the literary scandal revealed through Stephen Spender's now-famous letter to The New York Times (Sept. 4, 1994), in which he accused American novelist, David Leavitt, of plagiarizing Stephen’s 1951 novel World Within World, especially its “literary structure, character development, dialogue and plot” in his 1993 novel, While England Sleeps.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Collected Stories (play)](https://en.wikipedia.org/wiki/Collected_Stories_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

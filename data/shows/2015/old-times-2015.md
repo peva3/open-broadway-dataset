@@ -1,30 +1,233 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-331276"
 title: "Old Times"
 slug: "old-times-2015"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2015-10-06"
-closing_date: "2015-11-29"
-preview_date: "2015-09-17"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "American Airlines Theatre"
-  city: "New York"
-  id: "5013"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: "2015-09-17"
+  opening: "2015-10-06"
+  closing: "2015-11-29"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "American Airlines Theatre"
+      city: "New York"
+      start: "2015-10-06"
+      end: "2015-11-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Anna/Kate"
+      performer: "Carly Street"
+      person_id: "14583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deeley"
+      performer: "Clive Owen"
+      person_id: "19189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna"
+      performer: "Eve Best"
+      person_id: "32758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "Kelly Reilly"
+      person_id: "63105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deeley"
+      performer: "Patrick Boll"
+      person_id: "87149"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Douglas Hodge"
+      person_id: "25690"
+    - department: "direction"
+      role: "producer (managing director, roundabout theatre company)"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "producer (executive director, roundabout theatre company)"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "producer (artistic director, roundabout theatre company)"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "design"
+      role: "set designer"
+      name: "Christine Jones"
+      person_id: "17932"
+    - department: "design"
+      role: "sound designer"
+      name: "Clive Goodwin"
+      person_id: "19186"
+    - department: "design"
+      role: "costume designer"
+      name: "Constance Hoffman"
+      person_id: "19564"
+    - department: "design"
+      role: "lighting designer"
+      name: "Japhy Weideman"
+      person_id: "53051"
+  producers:
+    - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "producer (general manager, roundabout theatre company)"
+      name: "Sydney Beers"
+      person_id: "102516"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2015-09-20"
+  last_week: "2015-11-29"
+  weeks: 11
+  total_gross: 4039575
+  total_attendance: 52787
+  total_performances: 64
+  average_ticket: 76.53
+  average_capacity_pct: 84.0
+  best_week: "2015-10-18"
+  best_week_gross: 426702
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2015-09-20"
+      gross: 233302
+      attendance: 3175
+      capacity_pct: 85.81
+      performances: 0
+    - week: "2015-09-27"
+      gross: 358413
+      attendance: 4976
+      capacity_pct: 84.05
+      performances: 0
+    - week: "2015-10-04"
+      gross: 344384
+      attendance: 5358
+      capacity_pct: 90.51
+      performances: 0
+    - week: "2015-10-11"
+      gross: 356649
+      attendance: 5072
+      capacity_pct: 85.68
+      performances: 8
+    - week: "2015-10-18"
+      gross: 426702
+      attendance: 5062
+      capacity_pct: 85.51
+      performances: 8
+    - week: "2015-10-25"
+      gross: 415176
+      attendance: 4946
+      capacity_pct: 83.55
+      performances: 8
+    - week: "2015-11-01"
+      gross: 352316
+      attendance: 4519
+      capacity_pct: 76.33
+      performances: 8
+    - week: "2015-11-08"
+      gross: 392201
+      attendance: 4707
+      capacity_pct: 79.51
+      performances: 8
+    - week: "2015-11-15"
+      gross: 395275
+      attendance: 4875
+      capacity_pct: 82.35
+      performances: 8
+    - week: "2015-11-22"
+      gross: 400106
+      attendance: 5153
+      capacity_pct: 87.04
+      performances: 8
+    - week: "2015-11-29"
+      gross: 365051
+      attendance: 4944
+      capacity_pct: 83.51
+      performances: 8
+wikipedia:
+  title: "Old Times"
+  url: "https://en.wikipedia.org/wiki/Old_Times"
+  pageid: 1395410
+  match_score: 7
+  summary: "Old Times is a play by Harold Pinter. It was first performed by the Royal Shakespeare Company at the Aldwych Theatre in London on 1 June 1971. It starred Colin Blakely, Dorothy Tutin, and Vivien Merchant, and was directed by Peter Hall. The play was dedicated to Hall to celebrate his 40th birthday.\nPeter Hall also directed the Broadway première, which opened at the Billy Rose Theater in New York City on 16 November 1971, starring Robert Shaw, Rosemary Harris and Mary Ure; and a year later, the German language première of the play at the Burgtheater in Vienna, with Maximilian Schell, Erika Pluhar and Annemarie Düringer. In February 2007 Hall returned again to the play directing a new production with his Theatre Royal, Bath company. Old Times was ranked among the 40 greatest plays ever written by Paul Taylor and Holly Williams of The Independent, and described as one of Pinter's \"most haunting and unnerving pieces\"."
+  plot: "The play begins with married couple Kate and Deeley smoking cigarettes and discussing Kate's old friend Anna, who is coming to visit them. Kate says that Anna was her only friend, but Anna had many friends. Deeley says he's never met Anna, and is surprised to hear that Kate and Anna roomed together 20 years ago. Kate says that Anna occasionally stole her underwear.\nIn the next scene, Anna arrives, talking incessantly about the fun times she and Kate shared in their youth. Kate says very little. Deeley tells Anna that he first met Kate at a movie and asked her out for coffee afterward. Anna's rebuttal is a story about her time living with Kate, when she came home to find Kate sitting in silence while a young man sat in their arm chair crying. Anna couldn't see his face because his hand was covering it while he cried. Neither of them said anything to her, so she awkwardly went to bed. Kate went to bed as well, and the man continued to sob in the darkness for a while before getting up and walking over to Anna's bed. He stared at her for a while, but she ignored him. He then went to Kate's bed and lay across her lap, and then he left. Anna emphasizes to Deeley that she ignored the man because she would have nothing to do with him. Kate neither confirms nor denies either of their stories, and eventually takes a bath.\nWhile Kate is taking her bath, Deeley confronts Anna, telling her that he's met her before. He says she used to dress in black and get men to buy her drinks, and he fell for it, buying her a drink 20 years ago and going with her to party. They sat across the room from each other, and he looked up her skirt. A girl sat beside her and they talked, while Deeley was surrounded by men and lost track of the girls. When he got through the crowd to the couch where the girls had sat, they were gone. Anna pretends to have no idea what he's talking about, and he insists that she was trying to be Kate back then, mimicking her mannerisms and shy smile, but she wasn't as good at it. Deeley recounts first meeting Kate in a movie theater showing the film Odd Man Out.\nKate returns in her bathrobe, and the two compete for her attention, while she consistently says practically nothing. Eventually Anna admits that she once wore Kate's underwear to a party where a man unabashedly stared up her skirt. She goes on to tell Deeley that Kate always lent her underwear, asking her to wear it all the time. Kate says nothing, but when prompted to confirm or deny their stories, she says to Anna: \"I remember you dead.\" Kate then goes on to describe how Anna had been dead in bed, covered in dirt, and how her body was gone when a man arrived. She told the man that no one slept in the extra bed, and he lay in it, thinking Kate would sleep with him. Instead, she nearly suffocated him with mud from the flower pot by the window, and his response was a proposal of marriage."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Old Times
 
 *Revival play · opened 06 October 2015 at the American Airlines Theatre, New York*
+
+## Summary
+
+Old Times is a play by Harold Pinter. It was first performed by the Royal Shakespeare Company at the Aldwych Theatre in London on 1 June 1971. It starred Colin Blakely, Dorothy Tutin, and Vivien Merchant, and was directed by Peter Hall. The play was dedicated to Hall to celebrate his 40th birthday.
+Peter Hall also directed the Broadway première, which opened at the Billy Rose Theater in New York City on 16 November 1971, starring Robert Shaw, Rosemary Harris and Mary Ure; and a year later, the German language première of the play at the Burgtheater in Vienna, with Maximilian Schell, Erika Pluhar and Annemarie Düringer. In February 2007 Hall returned again to the play directing a new production with his Theatre Royal, Bath company. Old Times was ranked among the 40 greatest plays ever written by Paul Taylor and Holly Williams of The Independent, and described as one of Pinter's "most haunting and unnerving pieces".
 
 ## Run
 
@@ -34,8 +237,14 @@ sources:
 | Previewed from | 2015-09-17 |
 | Closed | 2015-11-29 |
 | Performances | unknown |
-| Theatre | American Airlines Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | American Airlines Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,10 +252,19 @@ sources:
 | --- | --- |
 | Anna | Eve Best |
 | Anna/Kate | Carly Street |
-| Deeley | Clive Owen, Patrick Boll |
+| Deeley | Clive Owen |
+| Deeley | Patrick Boll |
 | Kate | Kelly Reilly |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -74,6 +292,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Roundabout Theatre Company |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -81,18 +307,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | original music | Thom Yorke |
 | playwright | Harold Pinter |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 2015-09-20 |
+| Last report | 2015-11-29 |
+| Total gross | $4,039,575 |
+| Paid attendance | 52,787 |
+| Reported performances | 64 |
+| Average ticket | $76.53 |
+| Average capacity | 84.0% |
+| Best week | 2015-10-18 · $426,702 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play begins with married couple Kate and Deeley smoking cigarettes and discussing Kate's old friend Anna, who is coming to visit them. Kate says that Anna was her only friend, but Anna had many friends. Deeley says he's never met Anna, and is surprised to hear that Kate and Anna roomed together 20 years ago. Kate says that Anna occasionally stole her underwear.
+In the next scene, Anna arrives, talking incessantly about the fun times she and Kate shared in their youth. Kate says very little. Deeley tells Anna that he first met Kate at a movie and asked her out for coffee afterward. Anna's rebuttal is a story about her time living with Kate, when she came home to find Kate sitting in silence while a young man sat in their arm chair crying. Anna couldn't see his face because his hand was covering it while he cried. Neither of them said anything to her, so she awkwardly went to bed. Kate went to bed as well, and the man continued to sob in the darkness for a while before getting up and walking over to Anna's bed. He stared at her for a while, but she ignored him. He then went to Kate's bed and lay across her lap, and then he left. Anna emphasizes to Deeley that she ignored the man because she would have nothing to do with him. Kate neither confirms nor denies either of their stories, and eventually takes a bath.
+While Kate is taking her bath, Deeley confronts Anna, telling her that he's met her before. He says she used to dress in black and get men to buy her drinks, and he fell for it, buying her a drink 20 years ago and going with her to party. They sat across the room from each other, and he looked up her skirt. A girl sat beside her and they talked, while Deeley was surrounded by men and lost track of the girls. When he got through the crowd to the couch where the girls had sat, they were gone. Anna pretends to have no idea what he's talking about, and he insists that she was trying to be Kate back then, mimicking her mannerisms and shy smile, but she wasn't as good at it. Deeley recounts first meeting Kate in a movie theater showing the film Odd Man Out.
+Kate returns in her bathrobe, and the two compete for her attention, while she consistently says practically nothing. Eventually Anna admits that she once wore Kate's underwear to a party where a man unabashedly stared up her skirt. She goes on to tell Deeley that Kate always lent her underwear, asking her to wear it all the time. Kate says nothing, but when prompted to confirm or deny their stories, she says to Anna: "I remember you dead." Kate then goes on to describe how Anna had been dead in bed, covered in dirt, and how her body was gone when a man arrived. She told the man that no one slept in the extra bed, and he lay in it, thinking Kate would sleep with him. Instead, she nearly suffocated him with mud from the flower pot by the window, and his response was a proposal of marriage.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Old Times](https://en.wikipedia.org/wiki/Old_Times) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

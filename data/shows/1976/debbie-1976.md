@@ -1,30 +1,209 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4214"
 title: "Debbie"
 slug: "debbie-1976"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1976-09-16"
-closing_date: "1976-09-26"
-preview_date: null
-performances: 14
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Minskoff Theatre"
-  city: "New York"
-  id: "7393"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1976-09-16"
+  closing: "1976-09-26"
+counts:
+  previews: null
+  performances: 14
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Minskoff Theatre"
+      city: "New York"
+      start: "1976-09-16"
+      end: "1976-09-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dancer"
+      performer: "Albert Stevenson"
+      person_id: "2253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Bruce Lea"
+      person_id: "13204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Dani Micormick"
+      person_id: "20847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Debbie Reynolds"
+      person_id: "22640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Gene Myers"
+      person_id: "37998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Strongman"
+      performer: "George Eiferman"
+      person_id: "38671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joel Blum"
+      person_id: "56565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Louis McKay"
+      person_id: "69193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Penny Worth"
+      person_id: "88791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ray Chabeau"
+      person_id: "91479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lead Singer"
+      performer: "Steven Lardas"
+      person_id: "101673"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Tom Nygaard"
+      person_id: "105538"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Ron Lewis"
+      person_id: "95643"
+    - department: "design"
+      role: "scenic designer"
+      name: "Billy Morris"
+      person_id: "11585"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jerry Grollnek"
+      person_id: "54937"
+    - department: "design"
+      role: "sound designer"
+      name: "Trevor Jordan"
+      person_id: "106141"
+  producers:
+    - role: "producer"
+      name: "Raymax Productions"
+      person_id: "91660"
+  crew:
+    - role: "production stage manager"
+      name: "Joe Lorden"
+      person_id: "56387"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Debbie Reynolds"
+  url: "https://en.wikipedia.org/wiki/Debbie_Reynolds"
+  pageid: 70315
+  match_score: 6
+  summary: "Mary Frances \"Debbie\" Reynolds (April 1, 1932 – December 28, 2016) was an American actress, singer and dancer. She was nominated for a Golden Globe Award for Most Promising Newcomer with her portrayal of Helen Kane in the 1950 film Three Little Words. Her breakout role was her first leading role, as Kathy Selden in Singin' in the Rain (1952). \nHer other successes include The Affairs of Dobie Gillis (1953), Susan Slept Here (1954), Bundle of Joy (1956 Golden Globe nomination), The Catered Affair (1956 National Board of Review Best Supporting Actress Winner), and Tammy and the Bachelor (1957), in which she performed the song \"Tammy\", which topped the Billboard music charts. In 1959, she starred in The Mating Game with Tony Randall, and released Debbie, her first pop music album. She starred in Singin' in the Rain (1952) with Gene Kelly, How the West Was Won (1962), and The Unsinkable Molly Brown (1964), where her performance as the boisterous Titanic passenger Margaret \"Molly\" Brown earned Reynolds an Academy Award nomination for Best Actress. \nHer other films include The Singing Nun (1966), Divorce American Style (1967), What's the Matter with Helen? (1971), Mother (1996; Golden …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Debbie
 
 *Original musical · opened 16 September 1976 at the Minskoff Theatre, New York*
+
+## Summary
+
+Mary Frances "Debbie" Reynolds (April 1, 1932 – December 28, 2016) was an American actress, singer and dancer. She was nominated for a Golden Globe Award for Most Promising Newcomer with her portrayal of Helen Kane in the 1950 film Three Little Words. Her breakout role was her first leading role, as Kathy Selden in Singin' in the Rain (1952). 
+Her other successes include The Affairs of Dobie Gillis (1953), Susan Slept Here (1954), Bundle of Joy (1956 Golden Globe nomination), The Catered Affair (1956 National Board of Review Best Supporting Actress Winner), and Tammy and the Bachelor (1957), in which she performed the song "Tammy", which topped the Billboard music charts. In 1959, she starred in The Mating Game with Tony Randall, and released Debbie, her first pop music album. She starred in Singin' in the Rain (1952) with Gene Kelly, How the West Was Won (1962), and The Unsinkable Molly Brown (1964), where her performance as the boisterous Titanic passenger Margaret "Molly" Brown earned Reynolds an Academy Award nomination for Best Actress. 
+Her other films include The Singing Nun (1966), Divorce American Style (1967), What's the Matter with Helen? (1971), Mother (1996; Golden …
 
 ## Run
 
@@ -34,20 +213,36 @@ sources:
 | Previewed from | — |
 | Closed | 1976-09-26 |
 | Performances | 14 |
-| Theatre | Minskoff Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Minskoff Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Dancer | Albert Stevenson, Bruce Lea, Gene Myers, Joel Blum, Louis McKay, Ray Chabeau |
+| Dancer | Bruce Lea |
+| Dancer | Albert Stevenson |
+| Dancer | Gene Myers |
+| Dancer | Joel Blum |
+| Dancer | Louis McKay |
+| Dancer | Ray Chabeau |
 | Lead Singer | Steven Lardas |
 | Performer | Debbie Reynolds |
-| Singer | Dani Micormick, Penny Worth |
+| Singer | Dani Micormick |
+| Singer | Penny Worth |
 | Strongman | George Eiferman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -85,23 +280,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Joe Lorden |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | music contractor | Richard Hurwitz |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Debbie Reynolds](https://en.wikipedia.org/wiki/Debbie_Reynolds) (CC BY-SA).

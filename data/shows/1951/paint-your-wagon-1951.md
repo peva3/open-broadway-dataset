@@ -1,30 +1,547 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6491"
 title: "Paint Your Wagon"
 slug: "paint-your-wagon-1951"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1951-11-12"
-closing_date: "1952-07-19"
-preview_date: null
-performances: 289
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1951-11-12"
+  closing: "1952-07-19"
+counts:
+  previews: null
+  performances: 289
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1951-11-12"
+      end: "1952-07-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ben Rumson"
+      performer: "Bert Mathews"
+      person_id: "9889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walt"
+      performer: "Bert Matthews"
+      person_id: "9890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Carmelita Lanza"
+      person_id: "14599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Charlotte Ray"
+      person_id: "17367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "\"ii\" David Thomas"
+      person_id: "22339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Delbert Anderson"
+      person_id: "22834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dick Price"
+      person_id: "23512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dorothy Hill"
+      person_id: "25143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Edgar Thompson"
+      person_id: "26956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Edward Becker"
+      person_id: "27690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Feodore Tedick"
+      person_id: "33656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Frederick Schaeffen"
+      person_id: "37042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yvonne Sorel"
+      performer: "Gemze De+Lappe"
+      person_id: "37881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yvonne Sorel"
+      performer: "Gemze de Lappe"
+      person_id: "37882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Gino Baldi"
+      person_id: "40639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsie"
+      performer: "Gisella Svetlik"
+      person_id: "40676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reuben Sloane"
+      performer: "Gordon Dilworth"
+      person_id: "41266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Guy Stanbaugh"
+      person_id: "42379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ilona Murai"
+      person_id: "48149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jack Dabdoub"
+      person_id: "50175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dutchie"
+      performer: "Jack Sheehan"
+      person_id: "50651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Rumson"
+      performer: "James Barton"
+      person_id: "51206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pete Billings"
+      performer: "James Mitchell"
+      person_id: "51925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rocky"
+      performer: "James Tarbutton"
+      person_id: "52212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah Woodling"
+      performer: "Jan Sherwood"
+      person_id: "52431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandy Twist"
+      performer: "Jared Reed"
+      person_id: "53070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jean Houloose"
+      person_id: "53596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joan Djorup"
+      person_id: "55887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Anderson"
+      person_id: "56774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Faulkner"
+      person_id: "57435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike Mooney"
+      performer: "John Randolph"
+      person_id: "58402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Schickling"
+      person_id: "58514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Schmidt"
+      person_id: "58518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "John Smolko"
+      person_id: "58572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Spach"
+      person_id: "58581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacob Woodling"
+      performer: "Josh Wheeler"
+      person_id: "60332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Katia Geleznova"
+      person_id: "62743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cherry"
+      performer: "Kay Medford"
+      person_id: "62863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carmelita"
+      performer: "Lorraine Havercroft"
+      person_id: "68734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth Woodling"
+      performer: "Marijane Maricle"
+      person_id: "73802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Suzanne Duval"
+      performer: "Mary Burr"
+      person_id: "75637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mavis Ray"
+      person_id: "77282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Newton Sullivan"
+      person_id: "84504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jennifer Rumson"
+      performer: "Nola Fairbanks"
+      person_id: "85133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Norman Weise"
+      person_id: "85518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jennifer Rumson"
+      performer: "Olga San Juan"
+      person_id: "85796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Paul Olson"
+      person_id: "87885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Salem Trumbull"
+      performer: "Ralph Bunker"
+      person_id: "91022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edgar Crocker"
+      performer: "Richard Aherne"
+      person_id: "92461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Flavelle"
+      person_id: "94105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Robert Morrow"
+      person_id: "94568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake Whippany"
+      performer: "Robert Penn"
+      person_id: "94656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve Bullnack"
+      performer: "Rufus Smith"
+      person_id: "96853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lee Zen"
+      performer: "Stephen Cheng"
+      person_id: "101223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Stuart Hodes"
+      person_id: "101836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Tamara Chapman"
+      person_id: "102978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ted Thurston"
+      person_id: "103295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julio Valveras"
+      performer: "Tony Bavaar"
+      person_id: "105840"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "bookwriter/lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "assistant conductor"
+      name: "David Sackson"
+      person_id: "22244"
+    - department: "music"
+      role: "musical director"
+      name: "Franz Allers"
+      person_id: "36242"
+    - department: "music"
+      role: "composer"
+      name: "Frederick Lowe"
+      person_id: "36977"
+    - department: "direction"
+      role: "choreographer"
+      name: "Agnes De Mille"
+      person_id: "1295"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "James Mitchell"
+      person_id: "51925"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  producers: []
+  crew:
+    - role: "assistant stage manager"
+      name: "John Schmidt"
+      person_id: "58518"
+    - role: "stage manager"
+      name: "Stone Widney"
+      person_id: "101784"
+    - role: "production stage manager"
+      name: "Ward Bishop"
+      person_id: "109429"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Paint Your Wagon (musical)"
+  url: "https://en.wikipedia.org/wiki/Paint_Your_Wagon_%28musical%29"
+  pageid: 24962
+  match_score: 13
+  summary: "Paint Your Wagon is a Broadway musical comedy, with book and lyrics by Alan J. Lerner and music by Frederick Loewe.  The story centers on a miner and his daughter and follows the lives and loves of the people in a mining camp in Gold Rush-era California.  Popular songs from the show included \"Wand'rin' Star\", \"I Talk to the Trees\", and \"They Call the Wind Maria\".\nThe musical ran on Broadway in 1951 and in the West End in 1953. In 1969, the film version, also titled Paint Your Wagon, was released. It had a highly revised plot and some new songs composed by Lerner and André Previn."
+  plot: "Act I\nIn the California Wilderness in May 1853, a crusty old miner, Ben Rumson, is conducting a makeshift funeral for a friend. Meanwhile, his 16-year-old daughter Jennifer discovers gold dust.  Ben claims the land, and prospectors start flocking to the brand new town of Rumson (\"I'm On My Way\").  Two months later Rumson has a population of 400, all of whom are men except for Jennifer.  Prospector Jake Whippany is waiting to save enough money to send for Cherry and her Fandango girls (\"Rumson\"), while Jennifer senses the tension building in town (\"What's Going On Here?\").  Julio Valveras, a handsome young miner forced to live and work outside of town because he is Mexican, comes to town with dirty laundry and runs into Jennifer, who volunteers to do his laundry.  They also talk to each other (\"I Talk to the Trees\").  Steve Bulmarck and the other men ponder the lonely nomadic life they lead in the song \"They Call the Wind Maria\".\nTwo months later the men want Ben to send Jennifer away, and he wishes her mother was still alive to help him (\"I Still See Elisa\").  Jennifer is in love with Julio (\"How Can I Wait?\"), and when Ben sees Jennifer dancing with Julio's clothes, he decides to send her East on the next stage.  Jacob Woodling, a Mormon man with two wives, Sarah and Elizabeth, arrives in Rumson where the men demand Jacob sell one of his wives.  To his surprise, Ben finds himself wooing Elizabeth (\"In Between\") and wins her for $800 (\"Whoop-Ti-Yay\").  Jennifer is disgusted by her father's actions and runs away, telling Julio that she will be reunited with him in a year's time (\"Cariño Mío”). Cherry and her Fandango girls arrive (\"There's a Coach Comin' In\").  Julio learns his claim is running dry which means he has to move on to make a living and that he will not be there to greet Jennifer when she returns.\n\nAct II\nA year later in October, the miners celebrate the high times in Rumson now that the Fandango girls are around (\"Hand Me Down That Can o' Beans\").  Edgar Crocker, a miner who has saved his money, falls for Elizabeth and she responds, although Ben is distracted by the fact Raymond Janney is in love with her and does not notice.  Another miner, Mike Mooney, tells Julio about a lake that has gold dust on the bottom and he considers looking for it (\"Another Autumn\").  Jennifer returns in December, having learned civilized ways back East (\"All for Him\").  Ben tells his daughter that he will soon be moving on since he was not meant to stay in one place for long (\"Wand'rin' Star\").  The next day as Cherry and the girls are packing to leave they tell her about Julio leaving to find the lake with a bottom of gold.  Raymond Janney offers to buy Elizabeth from Ben for $3,000, but she runs off with Edgar Crocker.\nWord comes of another strike 40 miles south of Rumson and the rest of the town packs up to leave except for Jennifer, who is waiting for Julio to return, and Ben, who suddenly realizes that Rumson is indeed his town.  Late in April, Julio appears, a broken man.  Ben welcomes him and Julio is amazed to see Jennifer is there.  As they move toward each other, the wagons filled with people move on."
+  awards_text: "Theatre World Award\nTony Bavaar (winner)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Paint Your Wagon
 
 *Original musical · opened 12 November 1951 at the Shubert Theatre (Broadway), New York*
+
+## Summary
+
+Paint Your Wagon is a Broadway musical comedy, with book and lyrics by Alan J. Lerner and music by Frederick Loewe.  The story centers on a miner and his daughter and follows the lives and loves of the people in a mining camp in Gold Rush-era California.  Popular songs from the show included "Wand'rin' Star", "I Talk to the Trees", and "They Call the Wind Maria".
+The musical ran on Broadway in 1951 and in the West End in 1953. In 1969, the film version, also titled Paint Your Wagon, was released. It had a highly revised plot and some new songs composed by Lerner and André Previn.
 
 ## Run
 
@@ -34,24 +551,47 @@ sources:
 | Previewed from | — |
 | Closed | 1952-07-19 |
 | Performances | 289 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Ben Rumson | Bert Mathews, James Barton |
+| Ben Rumson | James Barton |
+| Ben Rumson | Bert Mathews |
 | Carmelita | Lorraine Havercroft |
 | Cherry | Kay Medford |
-| Dancer | Carmelita Lanza, Charlotte Ray, Dick Price, Dorothy Hill, Frederick Schaeffen, Guy Stanbaugh, Ilona Murai, Jean Houloose, Joan Djorup, John Smolko, Katia Geleznova, Mavis Ray, Paul Olson, Robert Morrow, Stuart Hodes, Tamara Chapman |
+| Dancer | Stuart Hodes |
+| Dancer | Tamara Chapman |
+| Dancer | Carmelita Lanza |
+| Dancer | Charlotte Ray |
+| Dancer | Dick Price |
+| Dancer | Dorothy Hill |
+| Dancer | Frederick Schaeffen |
+| Dancer | Guy Stanbaugh |
+| Dancer | Ilona Murai |
+| Dancer | Jean Houloose |
+| Dancer | Joan Djorup |
+| Dancer | John Smolko |
+| Dancer | Katia Geleznova |
+| Dancer | Mavis Ray |
+| Dancer | Paul Olson |
+| Dancer | Robert Morrow |
 | Dutchie | Jack Sheehan |
 | Edgar Crocker | Richard Aherne |
 | Elizabeth Woodling | Marijane Maricle |
 | Elsie | Gisella Svetlik |
 | Jacob Woodling | Josh Wheeler |
 | Jake Whippany | Robert Penn |
-| Jennifer Rumson | Nola Fairbanks, Olga San Juan |
+| Jennifer Rumson | Nola Fairbanks |
+| Jennifer Rumson | Olga San Juan |
 | Joe | Norman Weise |
 | Julio Valveras | Tony Bavaar |
 | Lee Zen | Stephen Cheng |
@@ -63,13 +603,31 @@ sources:
 | Sam | Delbert Anderson |
 | Sandy Twist | Jared Reed |
 | Sarah Woodling | Jan Sherwood |
-| Singer | "ii" David Thomas, Edgar Thompson, Edward Becker, Feodore Tedick, Gino Baldi, Jack Dabdoub, John Anderson, John Faulkner, John Schickling, John Schmidt, John Spach, Newton Sullivan, Robert Flavelle, Ted Thurston |
+| Singer | Ted Thurston |
+| Singer | "ii" David Thomas |
+| Singer | Edgar Thompson |
+| Singer | Edward Becker |
+| Singer | Feodore Tedick |
+| Singer | Gino Baldi |
+| Singer | Jack Dabdoub |
+| Singer | John Anderson |
+| Singer | John Faulkner |
+| Singer | John Schickling |
+| Singer | John Schmidt |
+| Singer | John Spach |
+| Singer | Newton Sullivan |
+| Singer | Robert Flavelle |
 | Steve Bullnack | Rufus Smith |
 | Suzanne Duval | Mary Burr |
 | Walt | Bert Matthews |
-| Yvonne Sorel | Gemze De+Lappe, Gemze de Lappe |
+| Yvonne Sorel | Gemze De+Lappe |
+| Yvonne Sorel | Gemze de Lappe |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -109,6 +667,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Ward Bishop |
 | stage manager | Stone Widney |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -119,17 +681,40 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act I
+In the California Wilderness in May 1853, a crusty old miner, Ben Rumson, is conducting a makeshift funeral for a friend. Meanwhile, his 16-year-old daughter Jennifer discovers gold dust.  Ben claims the land, and prospectors start flocking to the brand new town of Rumson ("I'm On My Way").  Two months later Rumson has a population of 400, all of whom are men except for Jennifer.  Prospector Jake Whippany is waiting to save enough money to send for Cherry and her Fandango girls ("Rumson"), while Jennifer senses the tension building in town ("What's Going On Here?").  Julio Valveras, a handsome young miner forced to live and work outside of town because he is Mexican, comes to town with dirty laundry and runs into Jennifer, who volunteers to do his laundry.  They also talk to each other ("I Talk to the Trees").  Steve Bulmarck and the other men ponder the lonely nomadic life they lead in the song "They Call the Wind Maria".
+Two months later the men want Ben to send Jennifer away, and he wishes her mother was still alive to help him ("I Still See Elisa").  Jennifer is in love with Julio ("How Can I Wait?"), and when Ben sees Jennifer dancing with Julio's clothes, he decides to send her East on the next stage.  Jacob Woodling, a Mormon man with two wives, Sarah and Elizabeth, arrives in Rumson where the men demand Jacob sell one of his wives.  To his surprise, Ben finds himself wooing Elizabeth ("In Between") and wins her for $800 ("Whoop-Ti-Yay").  Jennifer is disgusted by her father's actions and runs away, telling Julio that she will be reunited with him in a year's time ("Cariño Mío”). Cherry and her Fandango girls arrive ("There's a Coach Comin' In").  Julio learns his claim is running dry which means he has to move on to make a living and that he will not be there to greet Jennifer when she returns.
+
+Act II
+A year later in October, the miners celebrate the high times in Rumson now that the Fandango girls are around ("Hand Me Down That Can o' Beans").  Edgar Crocker, a miner who has saved his money, falls for Elizabeth and she responds, although Ben is distracted by the fact Raymond Janney is in love with her and does not notice.  Another miner, Mike Mooney, tells Julio about a lake that has gold dust on the bottom and he considers looking for it ("Another Autumn").  Jennifer returns in December, having learned civilized ways back East ("All for Him").  Ben tells his daughter that he will soon be moving on since he was not meant to stay in one place for long ("Wand'rin' Star").  The next day as Cherry and the girls are packing to leave they tell her about Julio leaving to find the lake with a bottom of gold.  Raymond Janney offers to buy Elizabeth from Ben for $3,000, but she runs off with Edgar Crocker.
+Word comes of another strike 40 miles south of Rumson and the rest of the town packs up to leave except for Jennifer, who is waiting for Julio to return, and Ben, who suddenly realizes that Rumson is indeed his town.  Late in April, Julio appears, a broken man.  Ben welcomes him and Julio is amazed to see Jennifer is there.  As they move toward each other, the wagons filled with people move on.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Paint Your Wagon (musical)](https://en.wikipedia.org/wiki/Paint_Your_Wagon_%28musical%29) (CC BY-SA).

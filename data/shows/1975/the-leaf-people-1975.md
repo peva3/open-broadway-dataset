@@ -1,25 +1,305 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323296"
 title: "The Leaf People"
 slug: "the-leaf-people-1975"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1975-10-20"
-closing_date: "1975-10-26"
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1975-10-20"
+  closing: "1975-10-26"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1975-10-20"
+      end: "1975-10-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "2nd Interpreter"
+      performer: "Anthony Holland"
+      person_id: "6180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michelle"
+      performer: "Denise Delapenha"
+      person_id: "22957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meatball"
+      performer: "Ernesto Gonzalez"
+      person_id: "31630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeeshoom"
+      performer: "Francisco Blackfeather"
+      person_id: "35113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sutreeshay"
+      performer: "Geanine Michelle Capozzoli"
+      person_id: "37864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Interpreter"
+      performer: "Grayson Hall"
+      person_id: "41856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayteemo"
+      performer: "James Sbano"
+      person_id: "52133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lohmoheetet"
+      performer: "Jeannette Ertelt"
+      person_id: "54078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choolkahnoor"
+      performer: "Jeffrey David Owen"
+      person_id: "54286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lahbayneezh"
+      performer: "Jelom Vieira"
+      person_id: "54384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yawahlapeetee (Rubber Ball)"
+      performer: "Joanna Featherstone"
+      person_id: "56081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Treekah"
+      performer: "Josevaldo Machado"
+      person_id: "60283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "P. Sigmund Furth"
+      performer: "Lane Smith"
+      person_id: "64574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Sound (Keet)"
+      performer: "Leon Morenzie"
+      person_id: "66249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Ames"
+      performer: "Margaret Hall"
+      person_id: "72445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gitaucho (Meesho)"
+      performer: "Raymond J Barry"
+      person_id: "91728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zhahbahroosh"
+      performer: "Ric Lavin"
+      person_id: "92402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kahleemshoht"
+      performer: "Ron Capozzoli"
+      person_id: "95602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Green Father (Shay Tahndor)"
+      performer: "Roy Brocksmith"
+      person_id: "96494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lohzhoodish"
+      performer: "Soni Moreno"
+      person_id: "100516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kreetahshay (Chicken Mother)"
+      performer: "Susan Batson"
+      person_id: "102027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steven"
+      performer: "Ted LePlat"
+      person_id: "103236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shaughnessy (Shaw)"
+      performer: "Tom Aldredge"
+      person_id: "105275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leeboh"
+      performer: "William Parry"
+      person_id: "111294"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "technical director"
+      name: "Mervyn Haines Jr."
+      person_id: "78318"
+    - department: "direction"
+      role: "casting director"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
+    - department: "direction"
+      role: "director"
+      name: "Tom O'Horgan"
+      person_id: "105542"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "lighting designer"
+      name: "John McLain"
+      person_id: "58126"
+    - department: "design"
+      role: "costume designer"
+      name: "Randy Barcelo"
+      person_id: "91349"
+    - department: "design"
+      role: "sound designer"
+      name: "Roger Jay"
+      person_id: "95401"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+  crew:
+    - role: "production manager"
+      name: "Andrew Minock"
+      person_id: "4767"
+    - role: "production stage manager"
+      name: "Galen McKinley"
+      person_id: "37554"
+    - role: "assistant stage manager"
+      name: "Ron Capozzoli"
+      person_id: "95602"
+    - role: "stage manager"
+      name: "William Schill"
+      person_id: "111460"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Leaf People
@@ -34,8 +314,14 @@ sources:
 | Previewed from | — |
 | Closed | 1975-10-26 |
 | Performances | 8 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -66,7 +352,15 @@ sources:
 | Yawahlapeetee (Rubber Ball) | Joanna Featherstone |
 | Zhahbahroosh | Ric Lavin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -105,6 +399,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Galen McKinley |
 | stage manager | William Schill |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -115,17 +413,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Jason Steven Cohen |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

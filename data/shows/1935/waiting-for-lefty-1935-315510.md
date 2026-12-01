@@ -1,30 +1,215 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315510"
 title: "Waiting For Lefty"
 slug: "waiting-for-lefty-1935"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1935-09-09"
-closing_date: null
-preview_date: null
-performances: 24
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1935-09-09"
+  closing: null
+counts:
+  previews: null
+  performances: 24
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1935-09-09"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Henchman"
+      performer: "Art Smith"
+      person_id: "6795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agate Keller"
+      performer: "Elia Kazan"
+      person_id: "29305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fayette"
+      performer: "Grover Burgess"
+      person_id: "42123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sid"
+      performer: "Herbert Ratner"
+      person_id: "46696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Lewis Leverett"
+      person_id: "67038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Benjamin"
+      performer: "Luther Adler"
+      person_id: "70244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florrie"
+      performer: "Paula Miller"
+      person_id: "88162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Barnes"
+      performer: "Roman Bohnen"
+      person_id: "95579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fatt"
+      performer: "Russell Collins"
+      person_id: "96932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edna"
+      performer: "Ruth Nelson"
+      person_id: "97338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henchman"
+      performer: "Sanford Meisner"
+      person_id: "98576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miller"
+      performer: "Tony Kraber"
+      person_id: "105912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irv"
+      performer: "Walter Coy"
+      person_id: "108994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clayton"
+      performer: "William Challee"
+      person_id: "110375"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Clifford Odets"
+      person_id: "19101"
+    - department: "design"
+      role: "costume designer"
+      name: "Alexander Chertoff"
+      person_id: "2596"
+  producers:
+    - role: "producer"
+      name: "Theatre"
+      person_id: "103786"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Waiting for Lefty"
+  url: "https://en.wikipedia.org/wiki/Waiting_for_Lefty"
+  pageid: 1315410
+  match_score: 9
+  summary: "Waiting for Lefty is a 1935 play by the American playwright Clifford Odets; it was his first play to be produced. Consisting of a series of related vignettes, the entire play is framed by a meeting of cab drivers who are planning a labor strike. The framing uses the audience as part of the meeting.\nThe play debuted on Sunday, January 6, 1935, at the Civic Repertory Theatre on 14th Street, as part of a benefit performance for New Theatre magazine. It premiered on Broadway at the Longacre Theatre on March 26, 1935, under the auspices of the Group Theatre, a New York City theatre company founded by Harold Clurman, Cheryl Crawford and Lee Strasberg, of which Odets was a member. The company was founded as a training ground for actors, and also to support new plays, especially those that expressed the social and political climate of the day. The play was requested by many theater and labor groups in numerous other cities around the United States. It premiered in London in 1936 at Unity Theatre, and was revived there most recently in 2013."
+  plot: "The play is composed of seven vignettes. The first takes place at a union meeting of taxi drivers, where union boss Harry Fatt tries to dissuade the men from striking. A few drivers ask of the whereabouts of Lefty, their elected chairman. Fatt reminds them their elected committee is already present, then lets Joe, one of the drivers, speak. Joe says that he is not a \"red boy\", citing his status as a wounded war veteran, but complains that any driver who expresses dissatisfaction with working conditions is labelled a \"red\" (slang for communist) by the bosses. He says his wife has convinced him to strike for higher wages.\nIn the second vignette, set a week before that union meeting, Joe comes home to find that his furniture, not yet paid for, was repossessed. Joe's wife Edna urges him to lead a strike and demand a living wage. Joe argues that strikes do not work and that he would lose money while on strike. Edna criticizes the union as benefitting only its leaders. Joe admits the union bosses are \"racketeers\" but refuses to stand up to them. Edna announces she is going back to her old boyfriend, since he earns a living. Joe protests, and Edna implores Joe to start a workers' union without the racketeers. Joe, swept up by her passion, tells her he is going to find Lefty Costello.\nThe next vignette features Fayette, an industrialist, and Miller, a lab assistant. Fayette raises Miller's salary as a reward for his loyalty, and reassigns him to a new laboratory where Miller will help create poisonous gas for chemical warfare. Miller loses enthusiasm, but Fayette believes the world is on the brink of war, and that the U.S. must be ready. Miller grows distraught, reminiscing about his brother who died in the previous war. Fayette expects Miller to provide a weekly confidential report on the project's leader Dr. Brenner. Miller refuses to do any \"spying\", insisting he would rather lose his job than agree to such terms. Miller's outrage grows and he punches Fayette in the mouth.\nIn the fourth vignette, Florence tells her brother Irv that she loves her boyfriend Sid. Irv urges her to break up with Sid, since he earns too little money as a taxi driver. Sid enters and Irv exits. Sid says he knows he is like \"rat poison\" to her family and knows that she is reconsidering whether to marry him. He laments their lowly status as \"dogs\" under the thumb of powerful rich men. He is upset that his brother, a college boy, has swallowed the \"money men's\" propaganda and joined the navy to fight foreigners who are, ultimately, just like himself. Florence says she will follow Sid anywhere, but he tells her to be realistic.\nBack at the union meeting, Fatt brings up Tom Clayton, who took part in an unsuccessful strike in Philadelphia. Clayton says that his experience taught him that Fatt is right about not striking. Clayton's brother runs into the meeting and identifies Clayton as a company spy who has been breaking up various unions for years. Clayton leaves and his brother voices skepticism of Fatt's claimed ignorance of Clayton's true identity.\nThe next vignette occurs in the hospital office of the elderly Dr. Barnes. The younger Dr. Benjamin enters, upset that he has been replaced for surgery on a patient in the charity ward by an incompetent doctor named Leeds, the nephew of a senator. Barnes reveals that the hospital is shutting the charity ward because it is losing money. It is also firing some staff, including Benjamin. Though Benjamin has seniority, he is being fired because he is Jewish. Barnes takes a phone call and learns that the patient has died in surgery. Benjamin is furious, saying he was skeptical of the ideas of radicals until now, and vowing to fight on even if it means death.\nA man named Agate talks to the taxi drivers, insulting their weakness and insulting Fatt. Fatt and his armed guard try to detain him, but Agate eludes them. Agate says that if \"we're reds because we wanna strike, then we take over their salute too!\" He makes a …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Waiting For Lefty
 
 *Original play · opened 09 September 1935 at the Belasco Theatre, New York*
+
+## Summary
+
+Waiting for Lefty is a 1935 play by the American playwright Clifford Odets; it was his first play to be produced. Consisting of a series of related vignettes, the entire play is framed by a meeting of cab drivers who are planning a labor strike. The framing uses the audience as part of the meeting.
+The play debuted on Sunday, January 6, 1935, at the Civic Repertory Theatre on 14th Street, as part of a benefit performance for New Theatre magazine. It premiered on Broadway at the Longacre Theatre on March 26, 1935, under the auspices of the Group Theatre, a New York City theatre company founded by Harold Clurman, Cheryl Crawford and Lee Strasberg, of which Odets was a member. The company was founded as a training ground for actors, and also to support new plays, especially those that expressed the social and political climate of the day. The play was requested by many theater and labor groups in numerous other cities around the United States. It premiered in London in 1936 at Unity Theatre, and was revived there most recently in 2013.
 
 ## Run
 
@@ -34,8 +219,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 24 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,13 +240,22 @@ sources:
 | Fatt | Russell Collins |
 | Fayette | Grover Burgess |
 | Florrie | Paula Miller |
-| Henchman | Art Smith, Sanford Meisner |
+| Henchman | Art Smith |
+| Henchman | Sanford Meisner |
 | Irv | Walter Coy |
 | Joe | Lewis Leverett |
 | Miller | Tony Kraber |
 | Sid | Herbert Ratner |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -75,25 +275,56 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Theatre |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Clifford Odets |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is composed of seven vignettes. The first takes place at a union meeting of taxi drivers, where union boss Harry Fatt tries to dissuade the men from striking. A few drivers ask of the whereabouts of Lefty, their elected chairman. Fatt reminds them their elected committee is already present, then lets Joe, one of the drivers, speak. Joe says that he is not a "red boy", citing his status as a wounded war veteran, but complains that any driver who expresses dissatisfaction with working conditions is labelled a "red" (slang for communist) by the bosses. He says his wife has convinced him to strike for higher wages.
+In the second vignette, set a week before that union meeting, Joe comes home to find that his furniture, not yet paid for, was repossessed. Joe's wife Edna urges him to lead a strike and demand a living wage. Joe argues that strikes do not work and that he would lose money while on strike. Edna criticizes the union as benefitting only its leaders. Joe admits the union bosses are "racketeers" but refuses to stand up to them. Edna announces she is going back to her old boyfriend, since he earns a living. Joe protests, and Edna implores Joe to start a workers' union without the racketeers. Joe, swept up by her passion, tells her he is going to find Lefty Costello.
+The next vignette features Fayette, an industrialist, and Miller, a lab assistant. Fayette raises Miller's salary as a reward for his loyalty, and reassigns him to a new laboratory where Miller will help create poisonous gas for chemical warfare. Miller loses enthusiasm, but Fayette believes the world is on the brink of war, and that the U.S. must be ready. Miller grows distraught, reminiscing about his brother who died in the previous war. Fayette expects Miller to provide a weekly confidential report on the project's leader Dr. Brenner. Miller refuses to do any "spying", insisting he would rather lose his job than agree to such terms. Miller's outrage grows and he punches Fayette in the mouth.
+In the fourth vignette, Florence tells her brother Irv that she loves her boyfriend Sid. Irv urges her to break up with Sid, since he earns too little money as a taxi driver. Sid enters and Irv exits. Sid says he knows he is like "rat poison" to her family and knows that she is reconsidering whether to marry him. He laments their lowly status as "dogs" under the thumb of powerful rich men. He is upset that his brother, a college boy, has swallowed the "money men's" propaganda and joined the navy to fight foreigners who are, ultimately, just like himself. Florence says she will follow Sid anywhere, but he tells her to be realistic.
+Back at the union meeting, Fatt brings up Tom Clayton, who took part in an unsuccessful strike in Philadelphia. Clayton says that his experience taught him that Fatt is right about not striking. Clayton's brother runs into the meeting and identifies Clayton as a company spy who has been breaking up various unions for years. Clayton leaves and his brother voices skepticism of Fatt's claimed ignorance of Clayton's true identity.
+The next vignette occurs in the hospital office of the elderly Dr. Barnes. The younger Dr. Benjamin enters, upset that he has been replaced for surgery on a patient in the charity ward by an incompetent doctor named Leeds, the nephew of a senator. Barnes reveals that the hospital is shutting the charity ward because it is losing money. It is also firing some staff, including Benjamin. Though Benjamin has seniority, he is being fired because he is Jewish. Barnes takes a phone call and learns that the patient has died in surgery. Benjamin is furious, saying he was skeptical of the ideas of radicals until now, and vowing to fight on even if it means death.
+A man named Agate talks to the taxi drivers, insulting their weakness and insulting Fatt. Fatt and his armed guard try to detain him, but Agate eludes them. Agate says that if "we're reds because we wanna strike, then we take over their salute too!" He makes a …
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Waiting for Lefty](https://en.wikipedia.org/wiki/Waiting_for_Lefty) (CC BY-SA).

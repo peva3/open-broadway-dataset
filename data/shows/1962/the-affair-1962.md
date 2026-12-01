@@ -1,30 +1,248 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321425"
 title: "The Affair"
 slug: "the-affair-1962"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1962-09-20"
-closing_date: "1962-12-29"
-preview_date: null
-performances: 116
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Henry Miller's Theatre"
-  city: "New York"
-  id: "5039"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1962-09-20"
+  closing: "1962-12-29"
+counts:
+  previews: null
+  performances: 116
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Henry Miller's Theatre"
+      city: "New York"
+      start: "1962-09-20"
+      end: "1962-12-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Laura Howard"
+      performer: "Brenda Vaccaro"
+      person_id: "12729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Lewis Eliot, K.B.E., M.A."
+      performer: "Brewster Mason"
+      person_id: "12789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newby"
+      performer: "C Stafford Dickens"
+      person_id: "13842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Orbell, M.A."
+      performer: "Christopher Hewett"
+      person_id: "18091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julian Skeffington, Sc.D."
+      performer: "Donald Moffat"
+      person_id: "24336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Brown, M.A."
+      performer: "Edgar Daniels"
+      person_id: "26890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "M. H. L. Gay, M.A., F.B.A., Hon. Litt.D."
+      performer: "Edward Atienza"
+      person_id: "27668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret Eliot"
+      performer: "Elizabeth Hubbard"
+      person_id: "29614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "G.H. Winslow, M.A."
+      performer: "Francis Compton"
+      person_id: "34979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Francis Getliffe, C.B.E., Sc.D., F.R.S."
+      performer: "Geoffrey Lumsden"
+      person_id: "38210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lester Ince, M.A."
+      performer: "JS Good"
+      person_id: "49990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donald Howard, Ph.D."
+      performer: "Keith Baxter"
+      person_id: "62962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin Eliot, Ph.D."
+      performer: "Kenneth Mars"
+      person_id: "63401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas Crawford, Sc.D., F.R.S."
+      performer: "Kynaston Reeves"
+      person_id: "64288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Club Steward"
+      performer: "Mitchell Erickson"
+      person_id: "81190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alec Nightingale, Sc.D."
+      performer: "Patrick Waddington"
+      person_id: "87269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gilbert Dawson-Hill, M.A., Q.C."
+      performer: "Paxton Whitehead"
+      person_id: "88339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret Eliot"
+      performer: "Sloane Shelton"
+      person_id: "100420"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "John Fernald"
+      person_id: "57443"
+    - department: "design"
+      role: "scenic designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "costume designer"
+      name: "Ramse Mostoller"
+      person_id: "91267"
+  producers:
+    - role: "producer"
+      name: "Henry Sherek"
+      person_id: "46376"
+  crew:
+    - role: "stage manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Affair (play)"
+  url: "https://en.wikipedia.org/wiki/The_Affair_%28play%29"
+  pageid: 33265410
+  match_score: 10
+  summary: "The Affair is a 1962 play by Ronald Millar based on the novel by C. P. Snow.\nThis novel was also adapted for Australian TV in 1965."
+  plot: "A group of professors at Cambridge University try to hire an old colleague back even though they all don't like him, they all agree he was dismissed unfairly."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Affair
 
 *Original play · opened 20 September 1962 at the Henry Miller's Theatre, New York*
+
+## Summary
+
+The Affair is a 1962 play by Ronald Millar based on the novel by C. P. Snow.
+This novel was also adapted for Australian TV in 1965.
 
 ## Run
 
@@ -34,8 +252,14 @@ sources:
 | Previewed from | — |
 | Closed | 1962-12-29 |
 | Performances | 116 |
-| Theatre | Henry Miller's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Henry Miller's Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +275,8 @@ sources:
 | Laura Howard | Brenda Vaccaro |
 | Lester Ince, M.A. | JS Good |
 | M. H. L. Gay, M.A., F.B.A., Hon. Litt.D. | Edward Atienza |
-| Margaret Eliot | Elizabeth Hubbard, Sloane Shelton |
+| Margaret Eliot | Sloane Shelton |
+| Margaret Eliot | Elizabeth Hubbard |
 | Martin Eliot, Ph.D. | Kenneth Mars |
 | Newby | C Stafford Dickens |
 | Sir Francis Getliffe, C.B.E., Sc.D., F.R.S. | Geoffrey Lumsden |
@@ -59,7 +284,15 @@ sources:
 | Thomas Crawford, Sc.D., F.R.S. | Kynaston Reeves |
 | Tom Orbell, M.A. | Christopher Hewett |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,23 +319,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Mitchell Erickson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Ronald Millar |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A group of professors at Cambridge University try to hire an old colleague back even though they all don't like him, they all agree he was dismissed unfairly.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Affair (play)](https://en.wikipedia.org/wiki/The_Affair_%28play%29) (CC BY-SA).

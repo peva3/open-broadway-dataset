@@ -1,30 +1,475 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11376"
 title: "Inherit the Wind"
 slug: "inherit-the-wind-2007"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2007-04-12"
-closing_date: "2007-07-08"
-preview_date: null
-performances: 100
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2007-04-12"
+  closing: "2007-07-08"
+counts:
+  previews: null
+  performances: 100
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "2007-04-12"
+      end: "2007-07-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Melinda"
+      performer: "Amanda Sprecher"
+      person_id: "4202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Andrew Weems"
+      person_id: "4820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertram Cates"
+      performer: "Benjamin Walker"
+      person_id: "9456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Brady"
+      performer: "Beth Fowler"
+      person_id: "10295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Bannister"
+      performer: "Bill Buell"
+      person_id: "11058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Bill Christ"
+      person_id: "11077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matthew Harrison Brady"
+      performer: "Brian Dennehy"
+      person_id: "12837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Jeremiah Brown"
+      performer: "Byron Jennings"
+      person_id: "13638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gospel Quartet"
+      performer: "Carson Church"
+      person_id: "15183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Krebs"
+      performer: "Charlotte Maier"
+      person_id: "17345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Drummond"
+      performer: "Christopher Plummer"
+      person_id: "18134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howard"
+      performer: "Conor Donovan"
+      person_id: "19487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gospel Quartet"
+      performer: "David M Lutken"
+      person_id: "22016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "E.K. Hornbeck"
+      performer: "Denis O'Hare"
+      person_id: "22947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Y. Esterbrook"
+      performer: "Erik Steele"
+      person_id: "31351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Goodfellow"
+      performer: "Henry Stram"
+      person_id: "46402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dunlap"
+      performer: "Jay Patterson"
+      person_id: "53333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor"
+      performer: "Jeff Steitzer"
+      person_id: "54228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Davenport"
+      performer: "Jordan Lage"
+      person_id: "59258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gospel Quartet"
+      performer: "Katie Klaus"
+      person_id: "62764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Kevin Loomis"
+      person_id: "63665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Kit Flanagan"
+      person_id: "63957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elijah"
+      performer: "Lanny Flaherty"
+      person_id: "64602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rachel Brown"
+      performer: "Maggie Lacey"
+      person_id: "71636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gospel Quartet"
+      performer: "Mary Kate Law"
+      person_id: "75945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Matthew Nardozzi"
+      person_id: "76745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Philip LeStrange"
+      person_id: "89768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Pippa Pearthree"
+      person_id: "90233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Randall Newsome"
+      person_id: "91299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meeker"
+      performer: "Scott Sowers"
+      person_id: "99063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Sherman Howard"
+      person_id: "99791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Steve Brady"
+      person_id: "101488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge"
+      performer: "Terry Beaver"
+      person_id: "103517"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical supervisor"
+      name: "David M Lutken"
+      person_id: "22016"
+    - department: "music"
+      role: "composer (original music)"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "direction"
+      role: "director"
+      name: "Doug Hughes"
+      person_id: "25587"
+    - department: "direction"
+      role: "associate director"
+      name: "Mark Schneider"
+      person_id: "74792"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Jenny Sawyers"
+      person_id: "54673"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Jill BC Du+Boff"
+      person_id: "55366"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Michael O'Connor"
+      person_id: "79019"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "scenic designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+  producers:
+    - role: "producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "associate producer"
+      name: "Judith Resnick"
+      person_id: "60725"
+  crew:
+    - role: "production manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "stage manager"
+      name: "Barclay Stiff"
+      person_id: "8440"
+    - role: "production stage manager"
+      name: "Michael Brunner"
+      person_id: "78496"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2007-03-25"
+  last_week: "2007-07-08"
+  weeks: 16
+  total_gross: 6805286
+  total_attendance: 99852
+  total_performances: 100
+  average_ticket: 68.15
+  average_capacity_pct: 84.3
+  best_week: "2007-07-08"
+  best_week_gross: 479551
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2007-03-25"
+      gross: 355133
+      attendance: 4821
+      capacity_pct: 73.74
+      performances: 0
+    - week: "2007-04-01"
+      gross: 394183
+      attendance: 5943
+      capacity_pct: 78.78
+      performances: 0
+    - week: "2007-04-08"
+      gross: 416728
+      attendance: 6174
+      capacity_pct: 82.89
+      performances: 0
+    - week: "2007-04-15"
+      gross: 355075
+      attendance: 5467
+      capacity_pct: 73.4
+      performances: 4
+    - week: "2007-04-22"
+      gross: 409140
+      attendance: 6086
+      capacity_pct: 81.71
+      performances: 8
+    - week: "2007-04-29"
+      gross: 440785
+      attendance: 6444
+      capacity_pct: 86.52
+      performances: 8
+    - week: "2007-05-06"
+      gross: 418827
+      attendance: 6128
+      capacity_pct: 82.28
+      performances: 8
+    - week: "2007-05-13"
+      gross: 429207
+      attendance: 5980
+      capacity_pct: 80.29
+      performances: 8
+    - week: "2007-05-20"
+      gross: 441356
+      attendance: 6243
+      capacity_pct: 83.82
+      performances: 8
+    - week: "2007-05-27"
+      gross: 420200
+      attendance: 5928
+      capacity_pct: 79.59
+      performances: 8
+    - week: "2007-06-03"
+      gross: 394963
+      attendance: 5784
+      capacity_pct: 77.66
+      performances: 8
+    - week: "2007-06-10"
+      gross: 447668
+      attendance: 6528
+      capacity_pct: 87.65
+      performances: 8
+    - week: "2007-06-17"
+      gross: 454022
+      attendance: 6820
+      capacity_pct: 91.57
+      performances: 8
+    - week: "2007-06-24"
+      gross: 470073
+      attendance: 7014
+      capacity_pct: 94.17
+      performances: 8
+    - week: "2007-07-01"
+      gross: 478375
+      attendance: 7196
+      capacity_pct: 96.62
+      performances: 8
+    - week: "2007-07-08"
+      gross: 479551
+      attendance: 7296
+      capacity_pct: 97.96
+      performances: 8
+wikipedia:
+  title: "Inherit the Wind (play)"
+  url: "https://en.wikipedia.org/wiki/Inherit_the_Wind_%28play%29"
+  pageid: 22653185
+  match_score: 8
+  summary: "Inherit the Wind is an American play by Jerome Lawrence and Robert Edwin Lee, which debuted in Dallas under the direction of Margo Jones in 1955. The story fictionalizes the 1925 Scopes trial as a means to discuss the then-contemporary McCarthy trials."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Inherit the Wind
 
 *Revival play · opened 12 April 2007 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+Inherit the Wind is an American play by Jerome Lawrence and Robert Edwin Lee, which debuted in Dallas under the direction of Margo Jones in 1955. The story fictionalizes the 1925 Scopes trial as a means to discuss the then-contemporary McCarthy trials.
 
 ## Run
 
@@ -34,8 +479,14 @@ sources:
 | Previewed from | — |
 | Closed | 2007-07-08 |
 | Performances | 100 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,7 +496,10 @@ sources:
 | Dunlap | Jay Patterson |
 | E.K. Hornbeck | Denis O'Hare |
 | Elijah | Lanny Flaherty |
-| Gospel Quartet | Carson Church, David M Lutken, Katie Klaus, Mary Kate Law |
+| Gospel Quartet | Carson Church |
+| Gospel Quartet | David M Lutken |
+| Gospel Quartet | Katie Klaus |
+| Gospel Quartet | Mary Kate Law |
 | Harry Y. Esterbrook | Erik Steele |
 | Henry Drummond | Christopher Plummer |
 | Howard | Conor Donovan |
@@ -62,9 +516,21 @@ sources:
 | Rachel Brown | Maggie Lacey |
 | Rev. Jeremiah Brown | Byron Jennings |
 | Tom Davenport | Jordan Lage |
-| Townsperson | Andrew Weems, Bill Christ, Kevin Loomis, Kit Flanagan, Matthew Nardozzi, Philip LeStrange, Pippa Pearthree, Sherman Howard, Steve Brady |
+| Townsperson | Steve Brady |
+| Townsperson | Bill Christ |
+| Townsperson | Andrew Weems |
+| Townsperson | Kevin Loomis |
+| Townsperson | Kit Flanagan |
+| Townsperson | Matthew Nardozzi |
+| Townsperson | Philip LeStrange |
+| Townsperson | Pippa Pearthree |
+| Townsperson | Sherman Howard |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -112,6 +578,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Michael Brunner |
 | stage manager | Barclay Stiff |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -121,17 +591,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | scenic assistant | Tobin Ost |
 | technical supervisor | Peter Fulbright |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 16 |
+| First report | 2007-03-25 |
+| Last report | 2007-07-08 |
+| Total gross | $6,805,286 |
+| Paid attendance | 99,852 |
+| Reported performances | 100 |
+| Average ticket | $68.15 |
+| Average capacity | 84.3% |
+| Best week | 2007-07-08 · $479,551 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Inherit the Wind (play)](https://en.wikipedia.org/wiki/Inherit_the_Wind_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

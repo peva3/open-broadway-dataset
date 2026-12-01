@@ -1,25 +1,260 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323417"
 title: "Harold and Maude"
 slug: "harold-and-maude-1980"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1980-02-07"
-closing_date: "1980-02-09"
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1980-02-07"
+  closing: "1980-02-09"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1980-02-07"
+      end: "1980-02-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Marie"
+      performer: "Berit Lagerwall"
+      person_id: "9540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mourner"
+      performer: "Brian Brownlee"
+      person_id: "12808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mourner"
+      performer: "Catherine Bruno"
+      person_id: "15320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Matthews"
+      performer: "Chet Doherty"
+      person_id: "17571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvie Gazel"
+      performer: "Denny Dillon"
+      person_id: "23093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Removal Man"
+      performer: "Doug Bergman"
+      person_id: "25573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gardener"
+      performer: "Frank Ammirati"
+      person_id: "35174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priest"
+      performer: "Jack Bittner"
+      person_id: "50085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maude"
+      performer: "Janet Gaynor"
+      person_id: "52867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inspector Bernard"
+      performer: "Jay Barney"
+      person_id: "53239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harold"
+      performer: "Keith McDermott"
+      person_id: "63002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Chasen"
+      performer: "Lynne Rogers"
+      person_id: "70515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Doppel"
+      performer: "Marc Jordan"
+      person_id: "72013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nita Novy"
+      person_id: "85036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nancy Mersch"
+      performer: "Nonnie Weaver"
+      person_id: "85166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maude"
+      performer: "Paula Trueman"
+      person_id: "88188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Chasen"
+      performer: "Ruth Ford"
+      person_id: "97154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Removal Man"
+      performer: "Valentine Mayer"
+      person_id: "106562"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "technical director"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - department: "direction"
+      role: "director"
+      name: "Robert Lewis"
+      person_id: "94418"
+    - department: "design"
+      role: "special effects designer"
+      name: "Chic Silber"
+      person_id: "17592"
+    - department: "design"
+      role: "costume designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "lighting designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "sound designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tony Straiges"
+      person_id: "105972"
+  producers:
+    - role: "producer"
+      name: "Max Weitzenhoffer"
+      person_id: "77435"
+    - role: "producer (in association with)"
+      name: "Nancy Rosenthal"
+      person_id: "83584"
+  crew:
+    - role: "production stage manager"
+      name: "Ben Strobach"
+      person_id: "9311"
+    - role: "assistant stage manager"
+      name: "Doug Bergman"
+      person_id: "25573"
+    - role: "stage manager"
+      name: "Valentine Mayer"
+      person_id: "106562"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Harold and Maude
@@ -34,8 +269,14 @@ sources:
 | Previewed from | — |
 | Closed | 1980-02-09 |
 | Performances | 4 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,17 +287,29 @@ sources:
 | Harold | Keith McDermott |
 | Inspector Bernard | Jay Barney |
 | Marie | Berit Lagerwall |
-| Maude | Janet Gaynor, Paula Trueman |
-| Mourner | Brian Brownlee, Catherine Bruno |
-| Mrs. Chasen | Lynne Rogers, Ruth Ford |
+| Maude | Janet Gaynor |
+| Maude | Paula Trueman |
+| Mourner | Brian Brownlee |
+| Mourner | Catherine Bruno |
+| Mrs. Chasen | Lynne Rogers |
+| Mrs. Chasen | Ruth Ford |
 | Nancy Mersch | Nonnie Weaver |
 | Priest | Jack Bittner |
-| Removal Man | Doug Bergman, Valentine Mayer |
+| Removal Man | Valentine Mayer |
+| Removal Man | Doug Bergman |
 | Sergeant Doppel | Marc Jordan |
 | Sylvie Gazel | Denny Dillon |
 | Unnamed role | Nita Novy |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -94,6 +347,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Ben Strobach |
 | stage manager | Valentine Mayer |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -102,17 +359,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Colin Higgins |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

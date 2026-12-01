@@ -1,30 +1,302 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324451"
 title: "London Assurance"
 slug: "london-assurance-1997"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1997-04-30"
-closing_date: "1997-06-29"
-preview_date: null
-performances: 72
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Criterion Center Stage Right"
-  city: "New York"
-  id: "5271"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1997-04-30"
+  closing: "1997-06-29"
+counts:
+  previews: null
+  performances: 72
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Criterion Center Stage Right"
+      city: "New York"
+      start: "1997-04-30"
+      end: "1997-06-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mr. Solomon Isaacs"
+      performer: "Andrew Weems"
+      person_id: "4820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Harcourt Courtly"
+      performer: "Brian Bedford"
+      person_id: "12802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Dazzle"
+      performer: "Christopher Evan Welch"
+      person_id: "18065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max Harkaway"
+      performer: "David Schramm"
+      person_id: "22256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Gay Spanker"
+      performer: "Helen Carey"
+      person_id: "45052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mark Meddle"
+      performer: "John Christopher Jones"
+      person_id: "57120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cool"
+      performer: "John Horton"
+      person_id: "57750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace Harkaway"
+      performer: "Kathryn Meisle"
+      person_id: "62662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Adolphus Spanker"
+      performer: "Ken Jennings"
+      person_id: "63174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James"
+      performer: "Matthew Schneck"
+      person_id: "76767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Courtly"
+      performer: "Rainn Wilson"
+      person_id: "90976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pert"
+      performer: "Rita Pietropinto"
+      person_id: "93526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin"
+      performer: "Robert Neill"
+      person_id: "94586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pert"
+      performer: "Victoria Beavan"
+      person_id: "107274"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "director"
+      name: "Joe Dowling"
+      person_id: "56302"
+    - department: "direction"
+      role: "roundabout director of development / public affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "technical director"
+      name: "Michael Curry"
+      person_id: "78568"
+    - department: "design"
+      role: "lighting designer"
+      name: "Blake Burba"
+      person_id: "11708"
+    - department: "design"
+      role: "costume designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "scenic designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "sound designer"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Charles Kindl"
+      person_id: "16567"
+    - role: "production stage manager"
+      name: "Jay Adler"
+      person_id: "53230"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1997-04-20"
+  last_week: "1997-06-29"
+  weeks: 11
+  total_gross: 1493967
+  total_attendance: 39976
+  total_performances: 72
+  average_ticket: 37.37
+  average_capacity_pct: 92.8
+  best_week: "1997-06-08"
+  best_week_gross: 153100
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1997-04-20"
+      gross: 86522
+      attendance: 2371
+      capacity_pct: 79.19
+      performances: 0
+    - week: "1997-04-27"
+      gross: 114749
+      attendance: 3316
+      capacity_pct: 83.07
+      performances: 0
+    - week: "1997-05-04"
+      gross: 123098
+      attendance: 3284
+      capacity_pct: 82.26
+      performances: 8
+    - week: "1997-05-11"
+      gross: 146065
+      attendance: 3814
+      capacity_pct: 95.54
+      performances: 8
+    - week: "1997-05-18"
+      gross: 149466
+      attendance: 3850
+      capacity_pct: 96.44
+      performances: 8
+    - week: "1997-05-25"
+      gross: 151533
+      attendance: 3888
+      capacity_pct: 97.39
+      performances: 8
+    - week: "1997-06-01"
+      gross: 136961
+      attendance: 3880
+      capacity_pct: 97.19
+      performances: 8
+    - week: "1997-06-08"
+      gross: 153100
+      attendance: 3908
+      capacity_pct: 97.9
+      performances: 8
+    - week: "1997-06-15"
+      gross: 151575
+      attendance: 3964
+      capacity_pct: 99.3
+      performances: 8
+    - week: "1997-06-22"
+      gross: 149483
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1997-06-29"
+      gross: 131415
+      attendance: 3709
+      capacity_pct: 92.91
+      performances: 8
+wikipedia:
+  title: "London Assurance"
+  url: "https://en.wikipedia.org/wiki/London_Assurance"
+  pageid: 17208866
+  match_score: 4
+  summary: "London Assurance (originally titled Out of Town) is a five-act comedy co-authored by Dion Boucicault and John Brougham. While the play was collaboratively written by both playwrights, after the play's initial premiere Broughman, who originated the role of Dazzle, relinquished his authorship rights to the work in a lawsuit settlement and left the production. It was the second play that Boucicault wrote but his first to be produced. Its first production was by Charles Matthews and Madame Vestris's company and ran from 4 March 1841 at the Theatre Royal, Covent Garden. It was Boucicault's first major success."
+  plot: "Charles and Dazzle arrive at Sir Harcourt's London home after a night on the town and manage to avoid Harcourt with Cool's help; Harcourt still believes that Charles is a clean-living innocent. Max arrives to make the final arrangements for Harcourt's marriage to Max's niece Grace. Grace's late father, Max's brother, has made Grace's inheritance contingent on her marrying Harcourt; if she does not, it will pass to Charles. In return, Harcourt has financially helped him. Harcourt leaves and Dazzle bumps into Max, gaining himself an invitation to Oak Hall in Gloucestershire, Max's country house, and Charles will accompany him on the trip.\n\nAt Oak Hall, Grace tells her maid Pert about her acceptance of marriage to the aged Sir Harcourt and explains her view of love as an \"epidemic madness\". Charles and Dazzle arrive; Charles does not know of his father's marriage plans and immediately starts courting Grace. Harcourt arrives and Charles tells him that he is actually named Augustus Hamilton and merely bears a remarkable likeness to Charles. His father is convinced for a time.\n\nLady Gay Spanker and her husband \"Dolly\" arrive, and Sir Harcourt immediately falls in love with the former. Grace begins to fall in love with Charles/Augustus in spite of herself. When Lady Gay interrupts their courtship, Charles easily persuades the lady to distract Sir Harcourt from marriage to Grace by apparently accepting his affections. Charles leaves as 'Augustus', returning as Charles to tell Grace that 'Augustus' has been killed, to see if she really loves him, whilst Lady Gay and Sir Harcourt plan to elope.\n\nThe elopement is frustrated by Max, Dolly and the local lawyer Meddle. Dolly challenges Sir Harcourt to a duel. Sir Harcourt realises he has been duped and resolves to release Grace from their marriage contract.\n\nMax prevents the duel and Grace insists on going through with the marriage to Sir Harcourt, as a ruse to force Charles's hand. Charles's creditors catch up with him. Dolly forgives Gay and Sir Harcourt finds out his son's true nature as well as acceding to Charles's marriage to Grace."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # London Assurance
 
 *Revival play · opened 30 April 1997 at the Criterion Center Stage Right, New York*
+
+## Summary
+
+London Assurance (originally titled Out of Town) is a five-act comedy co-authored by Dion Boucicault and John Brougham. While the play was collaboratively written by both playwrights, after the play's initial premiere Broughman, who originated the role of Dazzle, relinquished his authorship rights to the work in a lawsuit settlement and left the production. It was the second play that Boucicault wrote but his first to be produced. Its first production was by Charles Matthews and Madame Vestris's company and ran from 4 March 1841 at the Theatre Royal, Covent Garden. It was Boucicault's first major success.
 
 ## Run
 
@@ -34,8 +306,14 @@ sources:
 | Previewed from | — |
 | Closed | 1997-06-29 |
 | Performances | 72 |
-| Theatre | Criterion Center Stage Right |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Criterion Center Stage Right, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,11 +329,20 @@ sources:
 | Max Harkaway | David Schramm |
 | Mr. Adolphus Spanker | Ken Jennings |
 | Mr. Solomon Isaacs | Andrew Weems |
-| Pert | Rita Pietropinto, Victoria Beavan |
+| Pert | Victoria Beavan |
+| Pert | Rita Pietropinto |
 | Richard Dazzle | Christopher Evan Welch |
 | Sir Harcourt Courtly | Brian Bedford |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -94,6 +381,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Jay Adler |
 | stage manager | Charles Kindl |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,17 +392,55 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Dion Boucicault |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 1997-04-20 |
+| Last report | 1997-06-29 |
+| Total gross | $1,493,967 |
+| Paid attendance | 39,976 |
+| Reported performances | 72 |
+| Average ticket | $37.37 |
+| Average capacity | 92.8% |
+| Best week | 1997-06-08 · $153,100 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Charles and Dazzle arrive at Sir Harcourt's London home after a night on the town and manage to avoid Harcourt with Cool's help; Harcourt still believes that Charles is a clean-living innocent. Max arrives to make the final arrangements for Harcourt's marriage to Max's niece Grace. Grace's late father, Max's brother, has made Grace's inheritance contingent on her marrying Harcourt; if she does not, it will pass to Charles. In return, Harcourt has financially helped him. Harcourt leaves and Dazzle bumps into Max, gaining himself an invitation to Oak Hall in Gloucestershire, Max's country house, and Charles will accompany him on the trip.
+
+At Oak Hall, Grace tells her maid Pert about her acceptance of marriage to the aged Sir Harcourt and explains her view of love as an "epidemic madness". Charles and Dazzle arrive; Charles does not know of his father's marriage plans and immediately starts courting Grace. Harcourt arrives and Charles tells him that he is actually named Augustus Hamilton and merely bears a remarkable likeness to Charles. His father is convinced for a time.
+
+Lady Gay Spanker and her husband "Dolly" arrive, and Sir Harcourt immediately falls in love with the former. Grace begins to fall in love with Charles/Augustus in spite of herself. When Lady Gay interrupts their courtship, Charles easily persuades the lady to distract Sir Harcourt from marriage to Grace by apparently accepting his affections. Charles leaves as 'Augustus', returning as Charles to tell Grace that 'Augustus' has been killed, to see if she really loves him, whilst Lady Gay and Sir Harcourt plan to elope.
+
+The elopement is frustrated by Max, Dolly and the local lawyer Meddle. Dolly challenges Sir Harcourt to a duel. Sir Harcourt realises he has been duped and resolves to release Grace from their marriage contract.
+
+Max prevents the duel and Grace insists on going through with the marriage to Sir Harcourt, as a ruse to force Charles's hand. Charles's creditors catch up with him. Dolly forgives Gay and Sir Harcourt finds out his son's true nature as well as acceding to Charles's marriage to Grace.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [London Assurance](https://en.wikipedia.org/wiki/London_Assurance) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,345 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11434"
 title: "Awake and Sing!"
 slug: "awake-and-sing-2006"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2006-04-17"
-closing_date: "2006-06-25"
-preview_date: null
-performances: 80
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2006-04-17"
+  closing: "2006-06-25"
+counts:
+  previews: null
+  performances: 80
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "2006-04-17"
+      end: "2006-06-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Hennie Berger"
+      performer: "Annie Purcell"
+      person_id: "6079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacob Berger"
+      performer: "Ben Gazzara"
+      person_id: "9187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph Berger"
+      performer: "Charles Socarides"
+      person_id: "16991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moe Axelrod"
+      performer: "Ed Vassallo"
+      person_id: "26643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myron Berger"
+      performer: "Jonathan Hadary"
+      person_id: "59144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hennie Berger"
+      performer: "Lauren Ambrose"
+      person_id: "65058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie Berger"
+      performer: "Lori Wilner"
+      person_id: "68659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moe Axelrod"
+      performer: "Mark Ruffalo"
+      person_id: "74780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle Morty"
+      performer: "Ned Eisenberg"
+      person_id: "84039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph Berger"
+      performer: "Pablo Schreiber"
+      person_id: "86534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schlosser"
+      performer: "Peter Kybart"
+      person_id: "89282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Feinschreiber"
+      performer: "Richard Topol"
+      person_id: "93205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacob Berger"
+      performer: "Stan Lachow"
+      person_id: "100796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myron Berger"
+      performer: "Tony Campisi"
+      person_id: "105850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie Berger"
+      performer: "Zoë Wanamaker"
+      person_id: "112645"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Bartlett Sher"
+      person_id: "8630"
+    - department: "direction"
+      role: "lct casting director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "lct director of development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "lct director of marketing"
+      name: "Linda Mason Ross"
+      person_id: "67793"
+    - department: "direction"
+      role: "assistant director"
+      name: "Sarna Lapine"
+      person_id: "98842"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Ben Krall"
+      person_id: "9236"
+    - department: "design"
+      role: "costume designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "lighting designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "poster designer"
+      name: "James McMullan"
+      person_id: "51906"
+    - department: "design"
+      role: "scenic designer"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Michael Zecker"
+      person_id: "79311"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Mikiko Suzuki"
+      person_id: "79668"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter John Still"
+      person_id: "89254"
+    - department: "design"
+      role: "wig designer"
+      name: "Tom Watson"
+      person_id: "105667"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "assistant stage manager"
+      name: "Denise Yaney"
+      person_id: "22988"
+    - role: "lct production manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2006-03-26"
+  last_week: "2006-06-25"
+  weeks: 14
+  total_gross: 3384141
+  total_attendance: 74205
+  total_performances: 80
+  average_ticket: 45.61
+  average_capacity_pct: 68.8
+  best_week: "2006-06-25"
+  best_week_gross: 344838
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2006-03-26"
+      gross: 70594
+      attendance: 1889
+      capacity_pct: 62.72
+      performances: 0
+    - week: "2006-04-02"
+      gross: 164605
+      attendance: 4833
+      capacity_pct: 60.17
+      performances: 0
+    - week: "2006-04-09"
+      gross: 171494
+      attendance: 5123
+      capacity_pct: 63.78
+      performances: 0
+    - week: "2006-04-16"
+      gross: 157181
+      attendance: 4528
+      capacity_pct: 56.37
+      performances: 0
+    - week: "2006-04-23"
+      gross: 218532
+      attendance: 4975
+      capacity_pct: 61.94
+      performances: 8
+    - week: "2006-04-30"
+      gross: 242648
+      attendance: 5172
+      capacity_pct: 64.39
+      performances: 8
+    - week: "2006-05-07"
+      gross: 280219
+      attendance: 5977
+      capacity_pct: 74.41
+      performances: 8
+    - week: "2006-05-14"
+      gross: 271267
+      attendance: 5272
+      capacity_pct: 65.64
+      performances: 8
+    - week: "2006-05-21"
+      gross: 282086
+      attendance: 5966
+      capacity_pct: 74.28
+      performances: 8
+    - week: "2006-05-28"
+      gross: 296240
+      attendance: 6177
+      capacity_pct: 76.9
+      performances: 8
+    - week: "2006-06-04"
+      gross: 287596
+      attendance: 5903
+      capacity_pct: 73.49
+      performances: 8
+    - week: "2006-06-11"
+      gross: 314025
+      attendance: 6068
+      capacity_pct: 75.55
+      performances: 8
+    - week: "2006-06-18"
+      gross: 282816
+      attendance: 5659
+      capacity_pct: 70.46
+      performances: 8
+    - week: "2006-06-25"
+      gross: 344838
+      attendance: 6663
+      capacity_pct: 82.96
+      performances: 8
+wikipedia:
+  title: "Awake and Sing!"
+  url: "https://en.wikipedia.org/wiki/Awake_and_Sing%21"
+  pageid: 3951151
+  match_score: 4
+  summary: "Awake and Sing! is a drama play written by American playwright Clifford Odets. The play was initially produced by The Group Theatre in 1935."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Awake and Sing!
 
 *Revival play · opened 17 April 2006 at the Belasco Theatre, New York*
+
+## Summary
+
+Awake and Sing! is a drama play written by American playwright Clifford Odets. The play was initially produced by The Group Theatre in 1935.
 
 ## Run
 
@@ -34,24 +349,44 @@ sources:
 | Previewed from | — |
 | Closed | 2006-06-25 |
 | Performances | 80 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Bessie Berger | Lori Wilner, Zoë Wanamaker |
-| Hennie Berger | Annie Purcell, Lauren Ambrose |
-| Jacob Berger | Ben Gazzara, Stan Lachow |
-| Moe Axelrod | Ed Vassallo, Mark Ruffalo |
-| Myron Berger | Jonathan Hadary, Tony Campisi |
-| Ralph Berger | Charles Socarides, Pablo Schreiber |
+| Bessie Berger | Zoë Wanamaker |
+| Bessie Berger | Lori Wilner |
+| Hennie Berger | Annie Purcell |
+| Hennie Berger | Lauren Ambrose |
+| Jacob Berger | Stan Lachow |
+| Jacob Berger | Ben Gazzara |
+| Moe Axelrod | Ed Vassallo |
+| Moe Axelrod | Mark Ruffalo |
+| Myron Berger | Tony Campisi |
+| Myron Berger | Jonathan Hadary |
+| Ralph Berger | Charles Socarides |
+| Ralph Berger | Pablo Schreiber |
 | Sam Feinschreiber | Richard Topol |
 | Schlosser | Peter Kybart |
 | Uncle Morty | Ned Eisenberg |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -95,6 +430,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Denise Yaney |
 | lct production manager | Jeff Hamlin |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -105,17 +444,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Paul Kolnik |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 14 |
+| First report | 2006-03-26 |
+| Last report | 2006-06-25 |
+| Total gross | $3,384,141 |
+| Paid attendance | 74,205 |
+| Reported performances | 80 |
+| Average ticket | $45.61 |
+| Average capacity | 68.8% |
+| Best week | 2006-06-25 · $344,838 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Awake and Sing!](https://en.wikipedia.org/wiki/Awake_and_Sing%21) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

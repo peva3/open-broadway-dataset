@@ -1,25 +1,338 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314023"
 title: "The Shoemakers' Holiday"
 slug: "the-shoemakers-holiday-1938"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1938-01-01"
-closing_date: null
-preview_date: null
-performances: 69
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "National Theatre"
-  city: "New York"
-  id: "7050"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1938-01-01"
+  closing: null
+counts:
+  previews: null
+  performances: 69
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1938-01-01"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Rose"
+      performer: "Alice Frost"
+      person_id: "3272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Boy"
+      performer: "Arthur Anderson"
+      person_id: "6821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Charles Baker"
+      person_id: "15939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sybil"
+      performer: "Edith Barrett"
+      person_id: "27003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph"
+      performer: "Elliott Reid"
+      person_id: "30083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dodger"
+      performer: "Francis Carpenter"
+      person_id: "34973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shoemaker"
+      performer: "Frank Westbrook"
+      person_id: "36082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Hugh Lacy"
+      performer: "Frederic Tozere"
+      person_id: "36840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Frederick Ross"
+      person_id: "37033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Frederick Thompson"
+      person_id: "37068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The King"
+      performer: "George Coulouris"
+      person_id: "38546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Master Scott"
+      performer: "George Duthie"
+      person_id: "38636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "George Lloyd"
+      person_id: "39043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Firk"
+      performer: "Hiram Sherman"
+      person_id: "47087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shoemaker"
+      performer: "James O'Rear"
+      person_id: "51991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Master Warner"
+      performer: "John A Willard"
+      person_id: "56731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "\"i\" John Berry"
+      person_id: "56898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Roger Oteley"
+      performer: "John Hoysradt"
+      person_id: "57760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rowland Lacy"
+      performer: "Joseph Cotten"
+      person_id: "59506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margery"
+      performer: "Marian Warring Manley"
+      person_id: "73252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roger"
+      performer: "Norman Lloyd"
+      person_id: "85439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shoemaker"
+      performer: "Richard Wilson"
+      person_id: "93267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane"
+      performer: "Ruth Ford"
+      person_id: "97154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Dutch Skipper"
+      performer: "Stefan Schnabel"
+      person_id: "101018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Tileston Perry"
+      person_id: "104904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Master Hammon"
+      performer: "Vincent Price"
+      person_id: "107459"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon Eyre"
+      performer: "Whitford Kane"
+      person_id: "109795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Serving Man"
+      performer: "William Alland"
+      person_id: "110173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shoemaker"
+      performer: "William Herz"
+      person_id: "110848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant"
+      performer: "William Howell"
+      person_id: "110881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Askew"
+      performer: "William Mowry"
+      person_id: "111211"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "direction"
+      role: "assistant director"
+      name: "Hiram Sherman"
+      person_id: "47087"
+    - department: "direction"
+      role: "director"
+      name: "Orson Welles"
+      person_id: "86176"
+    - department: "design"
+      role: "costume designer"
+      name: "Millia Davenport"
+      person_id: "79970"
+    - department: "design"
+      role: "scenic designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+  producers: []
+  crew:
+    - role: "production manager"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - role: "stage manager"
+      name: "Walter Ash"
+      person_id: "108920"
+    - role: "assistant stage manager"
+      name: "William Alland"
+      person_id: "110173"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Shoemakers' Holiday
@@ -34,8 +347,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 69 |
-| Theatre | National Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | National Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,15 +376,27 @@ sources:
 | Rose | Alice Frost |
 | Rowland Lacy | Joseph Cotten |
 | Serving Man | William Alland |
-| Shoemaker | Frank Westbrook, James O'Rear, Richard Wilson, William Herz |
+| Shoemaker | William Herz |
+| Shoemaker | Frank Westbrook |
+| Shoemaker | James O'Rear |
+| Shoemaker | Richard Wilson |
 | Simon Eyre | Whitford Kane |
 | Sir Hugh Lacy | Frederic Tozere |
 | Sir Roger Oteley | John Hoysradt |
-| Soldier | "i" John Berry, Charles Baker, Frederick Ross, Frederick Thompson, George Lloyd, Tileston Perry |
+| Soldier | Tileston Perry |
+| Soldier | Charles Baker |
+| Soldier | Frederick Ross |
+| Soldier | Frederick Thompson |
+| Soldier | George Lloyd |
+| Soldier | "i" John Berry |
 | Sybil | Edith Barrett |
 | The King | George Coulouris |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -103,6 +434,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production manager | Jean Rosenthal |
 | stage manager | Walter Ash |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -110,18 +445,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Thomas Dekker |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

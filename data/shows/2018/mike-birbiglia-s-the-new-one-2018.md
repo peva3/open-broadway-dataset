@@ -1,25 +1,189 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-332880"
 title: "Mike Birbiglia's The New One"
 slug: "mike-birbiglia-s-the-new-one-2018"
+aliases: []
 show_type: "other"
 production_type: "original"
-opening_date: "2018-11-11"
-closing_date: "2019-01-20"
-preview_date: "2018-10-25"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2018-10-25"
+  opening: "2018-11-11"
+  closing: "2019-01-20"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "2018-11-11"
+      end: "2019-01-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Mike Birbiglia"
+      person_id: "79570"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Seth Barrish"
+      person_id: "99332"
+    - department: "design"
+      role: "lighting designer"
+      name: "Aaron Copp"
+      person_id: "464"
+    - department: "design"
+      role: "set designer"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "sound designer"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+  producers:
+    - role: "executive producer"
+      name: "Ira Glass"
+      person_id: "48354"
+    - role: "associate producer"
+      name: "Joe Birbiglia"
+      person_id: "56237"
+    - role: "producer"
+      name: "Kevin McCollum"
+      person_id: "63678"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2018-10-28"
+  last_week: "2019-01-20"
+  weeks: 13
+  total_gross: 4007174
+  total_attendance: 65512
+  total_performances: 81
+  average_ticket: 61.17
+  average_capacity_pct: 61.9
+  best_week: "2019-01-20"
+  best_week_gross: 533335
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2018-10-28"
+      gross: 124121
+      attendance: 2581
+      capacity_pct: 60.14
+      performances: 0
+    - week: "2018-11-04"
+      gross: 191614
+      attendance: 4941
+      capacity_pct: 57.56
+      performances: 0
+    - week: "2018-11-11"
+      gross: 178137
+      attendance: 6623
+      capacity_pct: 88.18
+      performances: 1
+    - week: "2018-11-18"
+      gross: 283486
+      attendance: 5629
+      capacity_pct: 65.58
+      performances: 8
+    - week: "2018-11-25"
+      gross: 315827
+      attendance: 4615
+      capacity_pct: 53.76
+      performances: 8
+    - week: "2018-12-02"
+      gross: 247548
+      attendance: 4570
+      capacity_pct: 53.24
+      performances: 8
+    - week: "2018-12-09"
+      gross: 259721
+      attendance: 4449
+      capacity_pct: 51.83
+      performances: 8
+    - week: "2018-12-16"
+      gross: 264595
+      attendance: 4479
+      capacity_pct: 52.18
+      performances: 8
+    - week: "2018-12-23"
+      gross: 323354
+      attendance: 4530
+      capacity_pct: 52.77
+      performances: 8
+    - week: "2018-12-30"
+      gross: 464061
+      attendance: 5655
+      capacity_pct: 65.88
+      performances: 8
+    - week: "2019-01-06"
+      gross: 353461
+      attendance: 5143
+      capacity_pct: 59.91
+      performances: 8
+    - week: "2019-01-13"
+      gross: 467914
+      attendance: 5980
+      capacity_pct: 69.66
+      performances: 8
+    - week: "2019-01-20"
+      gross: 533335
+      attendance: 6317
+      capacity_pct: 73.59
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Mike Birbiglia's The New One
@@ -34,8 +198,14 @@ sources:
 | Previewed from | 2018-10-25 |
 | Closed | 2019-01-20 |
 | Performances | unknown |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +213,15 @@ sources:
 | --- | --- |
 | Performer | Mike Birbiglia |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -67,6 +245,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | executive producer | Ira Glass |
 | producer | Kevin McCollum |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -74,18 +260,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production consultant | Mike Lavoie |
 | writer | Mike Birbiglia |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 13 |
+| First report | 2018-10-28 |
+| Last report | 2019-01-20 |
+| Total gross | $4,007,174 |
+| Paid attendance | 65,512 |
+| Reported performances | 81 |
+| Average ticket | $61.17 |
+| Average capacity | 61.9% |
+| Best week | 2019-01-20 · $533,335 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

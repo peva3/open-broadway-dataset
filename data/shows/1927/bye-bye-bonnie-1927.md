@@ -1,25 +1,448 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2039"
 title: "Bye, Bye, Bonnie"
 slug: "bye-bye-bonnie-1927"
+aliases: []
 show_type: "musical"
 production_type: null
-opening_date: "1927-01-13"
-closing_date: "1927-04-30"
-preview_date: null
-performances: 125
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Ritz Theatre"
-  city: "New York"
-  id: "7057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1927-01-13"
+  closing: "1927-04-30"
+counts:
+  previews: null
+  performances: 125
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ritz Theatre"
+      city: "New York"
+      start: "1927-01-13"
+      end: "1927-04-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Arthur C Budd"
+      person_id: "6890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Arthur LaFrack"
+      person_id: "7127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mugsie\""
+      performer: "Bernard Cavanaugh"
+      person_id: "9576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Billy McKay"
+      person_id: "11576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Babs"
+      performer: "Blanche Krebs"
+      person_id: "11802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Warden"
+      performer: "Cecil Owen"
+      person_id: "15609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keeper"
+      performer: "Charles Henderson"
+      person_id: "16465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles J Dane"
+      person_id: "16514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles Siler"
+      person_id: "16982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dan Berrigan"
+      person_id: "20599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dick Givens"
+      person_id: "23473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Brown"
+      person_id: "24901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bonnie Quinlin"
+      performer: "Dorothy Burgess"
+      person_id: "24905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Chilton"
+      person_id: "24946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Loring"
+      performer: "Dorothy Humphreys"
+      person_id: "25154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dottie"
+      performer: "Dorothy Van Alst"
+      person_id: "25449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Van Buren"
+      performer: "Douglas Wood"
+      person_id: "25766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elmer Berl"
+      person_id: "30143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elsie Carroll"
+      person_id: "30308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Evelyn Shea"
+      person_id: "33007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flo"
+      performer: "Florence Parker"
+      person_id: "34199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frank Sherlock"
+      person_id: "35953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Phillips"
+      performer: "Georgie Hale"
+      person_id: "39794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helen McLaughlin"
+      person_id: "45438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Van Buren"
+      performer: "John Byam"
+      person_id: "57006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simpson"
+      performer: "John Clemson"
+      person_id: "57137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flossie"
+      performer: "Laine Blaire"
+      person_id: "64514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virginia Shrivell"
+      performer: "Lottice Howell"
+      person_id: "68814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noah Z. Shrivell"
+      performer: "Louis Simon"
+      person_id: "69268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Noah Z. Shrivell"
+      performer: "Mabel Acker"
+      person_id: "70909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margie"
+      performer: "Margie Royce"
+      person_id: "72836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Carlton"
+      person_id: "75650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Norma Butler"
+      person_id: "85272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jefferson Sparks"
+      performer: "Paul Huber"
+      person_id: "87705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Raymond Hall"
+      person_id: "91716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rose Adaire"
+      person_id: "96040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruby"
+      performer: "Ruby Keeler"
+      person_id: "96737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ted Williams"
+      performer: "Rudolph Cameron"
+      person_id: "96789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ruth Penery"
+      person_id: "97355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice"
+      performer: "Sue Saunders"
+      person_id: "101948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sybil Bursk"
+      person_id: "102458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Thelma Fenton"
+      person_id: "104024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Thelma Temple"
+      person_id: "104071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Walter Carson"
+      person_id: "108970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Walter Wardell"
+      person_id: "109359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Butch\" Hogan"
+      performer: "William Frawley"
+      person_id: "110635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Neeley"
+      person_id: "111229"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Maurice DePackh"
+      person_id: "77127"
+    - department: "music"
+      role: "musical director"
+      name: "Milton Schwarzwald"
+      person_id: "80135"
+    - department: "direction"
+      role: "choreographer"
+      name: "Earl Lindsay"
+      person_id: "26405"
+    - department: "direction"
+      role: "director"
+      name: "Edgar McGregor"
+      person_id: "26932"
+    - department: "design"
+      role: "scenic designer"
+      name: "Karl O Amend"
+      person_id: "61923"
+    - department: "design"
+      role: "costume designer"
+      name: "Robert Stevenson"
+      person_id: "94848"
+  producers:
+    - role: "producer"
+      name: "L Lawrence Weber"
+      person_id: "64357"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Bye, Bye, Bonnie
@@ -34,8 +457,14 @@ sources:
 | Previewed from | — |
 | Closed | 1927-04-30 |
 | Performances | 125 |
-| Theatre | Ritz Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Ritz Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,7 +477,31 @@ sources:
 | Bonnie Quinlin | Dorothy Burgess |
 | Charles Phillips | Georgie Hale |
 | Dottie | Dorothy Van Alst |
-| Ensemble | Arthur C Budd, Arthur LaFrack, Billy McKay, Charles J Dane, Charles Siler, Dan Berrigan, Dick Givens, Dorothy Brown, Dorothy Chilton, Elmer Berl, Elsie Carroll, Evelyn Shea, Frank Sherlock, Helen McLaughlin, Mary Carlton, Norma Butler, Raymond Hall, Rose Adaire, Ruth Penery, Sybil Bursk, Thelma Fenton, Thelma Temple, Walter Carson, Walter Wardell, William Neeley |
+| Ensemble | Sybil Bursk |
+| Ensemble | Thelma Fenton |
+| Ensemble | Thelma Temple |
+| Ensemble | Walter Carson |
+| Ensemble | Walter Wardell |
+| Ensemble | William Neeley |
+| Ensemble | Billy McKay |
+| Ensemble | Charles J Dane |
+| Ensemble | Charles Siler |
+| Ensemble | Dan Berrigan |
+| Ensemble | Dick Givens |
+| Ensemble | Dorothy Brown |
+| Ensemble | Dorothy Chilton |
+| Ensemble | Elmer Berl |
+| Ensemble | Elsie Carroll |
+| Ensemble | Evelyn Shea |
+| Ensemble | Frank Sherlock |
+| Ensemble | Helen McLaughlin |
+| Ensemble | Arthur C Budd |
+| Ensemble | Arthur LaFrack |
+| Ensemble | Mary Carlton |
+| Ensemble | Norma Butler |
+| Ensemble | Raymond Hall |
+| Ensemble | Rose Adaire |
+| Ensemble | Ruth Penery |
 | Flo | Florence Parker |
 | Flossie | Laine Blaire |
 | Jefferson Sparks | Paul Huber |
@@ -65,7 +518,11 @@ sources:
 | Virginia Shrivell | Lottice Howell |
 | Warden | Cecil Owen |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -94,6 +551,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | L Lawrence Weber |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,18 +566,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Louis Simon |
 | pianist | Alan Moran |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

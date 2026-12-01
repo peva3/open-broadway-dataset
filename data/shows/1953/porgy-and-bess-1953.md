@@ -1,30 +1,528 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6715"
 title: "Porgy and Bess"
 slug: "porgy-and-bess-1953"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1953-03-10"
-closing_date: "1953-11-28"
-preview_date: null
-performances: 305
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ziegfeld Theatre"
-  city: "New York"
-  id: "7493"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1953-03-10"
+  closing: "1953-11-28"
+counts:
+  previews: null
+  performances: 305
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ziegfeld Theatre"
+      city: "New York"
+      start: "1953-03-10"
+      end: "1953-11-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Anabelle Ross"
+      person_id: "4474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Barbara Ann Webb"
+      person_id: "8115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sportin' Life"
+      performer: "Cab Calloway"
+      person_id: "13955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie"
+      performer: "Catherine Ayers"
+      person_id: "15308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles Colman"
+      person_id: "16102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Clarice Crawford"
+      person_id: "18681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Clyde Turner"
+      person_id: "19227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Delores Swan"
+      person_id: "22892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Doris Galiber"
+      person_id: "24682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edna Ricks"
+      person_id: "27536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruby"
+      performer: "Elizabeth Foster"
+      person_id: "29568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eloise C Uggams"
+      person_id: "30192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elsie Clark"
+      person_id: "30311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George A Hill"
+      person_id: "38257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George A Royston"
+      person_id: "38265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "George Royston Jr."
+      person_id: "39338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "George Royston Jr."
+      person_id: "39339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria"
+      performer: "Georgia Burke"
+      person_id: "39694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara"
+      performer: "Helen Colbert"
+      person_id: "45087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lily"
+      performer: "Helen Dowdy"
+      person_id: "45144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helen Ferguson"
+      person_id: "45182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Serena"
+      performer: "Helen Thigpen"
+      person_id: "45639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robbins"
+      performer: "Howard Roberts"
+      person_id: "47522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Hugh Dilworth"
+      person_id: "47655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porgy"
+      performer: "Irving Barnes"
+      person_id: "48719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Jacqueline Barnes"
+      person_id: "50928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Hawthorne Bey"
+      person_id: "51631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mingo"
+      performer: "Jerry Laws"
+      person_id: "54963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Garth"
+      person_id: "57533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crown"
+      performer: "John McCurry"
+      person_id: "58106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joseph Attles"
+      person_id: "59395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "Joseph Crawford"
+      person_id: "59511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake"
+      performer: "Joseph James"
+      person_id: "59694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joy McLean"
+      person_id: "60460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kenneth Hibbert"
+      person_id: "63359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lawson Bates"
+      person_id: "65419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porgy"
+      performer: "LeVern Hutcherson"
+      person_id: "65466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bess"
+      performer: "Leontyne Price"
+      person_id: "66561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porgy"
+      performer: "Leslie Scott"
+      person_id: "66763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miriam Burton"
+      person_id: "80376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frazier"
+      performer: "Moses La Marr"
+      person_id: "81975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frazier"
+      performer: "Moses LaMarr"
+      person_id: "81976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pauline Phelps"
+      person_id: "88295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crab Man"
+      performer: "Ray Yeates"
+      person_id: "91655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rhoda Boggs"
+      person_id: "92372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ruby Greene"
+      person_id: "96726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Sam Kasakoff"
+      person_id: "98119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim"
+      performer: "Sherman Sneed"
+      person_id: "99799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sibol Cain"
+      person_id: "100014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bess"
+      performer: "Urylee Leonardos"
+      person_id: "106476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Walter P Brown"
+      person_id: "109239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective"
+      performer: "Walter Riemer"
+      person_id: "109280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Undertaker"
+      performer: "William Veasey"
+      person_id: "111639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Willis Daily"
+      person_id: "111798"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Alexander Smallens"
+      person_id: "2701"
+    - department: "music"
+      role: "choral director"
+      name: "Eva Jessye"
+      person_id: "32612"
+    - department: "music"
+      role: "composer"
+      name: "George Gershwin"
+      person_id: "38779"
+    - department: "music"
+      role: "lyricist (additional)"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - department: "music"
+      role: "assistant musical director"
+      name: "Samuel Matlovsky"
+      person_id: "98388"
+    - department: "direction"
+      role: "director"
+      name: "Robert Breen"
+      person_id: "93794"
+    - department: "design"
+      role: "costume designer"
+      name: "Jed Mace"
+      person_id: "54129"
+    - department: "design"
+      role: "scenic designer"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+  producers:
+    - role: "producer"
+      name: "Blevins Davis"
+      person_id: "11894"
+  crew:
+    - role: "stage manager"
+      name: "George Quick"
+      person_id: "39271"
+    - role: "master carpenter"
+      name: "Lawrence Bland"
+      person_id: "65252"
+    - role: "assistant stage manager"
+      name: "Walter Riemer"
+      person_id: "109280"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Porgy and Bess"
+  url: "https://en.wikipedia.org/wiki/Porgy_and_Bess"
+  pageid: 219642
+  match_score: 7
+  summary: "Porgy and Bess ( PORG-ee) is an English-language opera by American composer George Gershwin, with a libretto written by author DuBose Heyward and lyricist Ira Gershwin. It was adapted from Dorothy Heyward and DuBose Heyward's play Porgy, itself an adaptation of DuBose Heyward's 1925 novel Porgy.\nPorgy and Bess was first performed in Boston on September 30, 1935, before it moved to Broadway in New York City. It featured a cast of classically trained African-American singers—a daring artistic choice at the time. A 1976 Houston Grand Opera production gained it a renewed popularity, and it is now one of the best known and most frequently performed operas.\nThe libretto of Porgy and Bess tells the story of Porgy, a disabled black street beggar living in the slums of Charleston. It deals with his attempts to rescue Bess from the clutches of Crown, her violent and possessive lover, and Sportin' Life, her drug dealer. The opera plot generally follows the stage play.\nIn the years following Gershwin's death, Porgy and Bess was adapted for smaller-scale performances. It was adapted as a film in 1959. Some of the songs in the opera, such as \"Summertime\", became popular and are frequently …"
+  plot: "Place: Catfish Row, a fictitious large black tenement based on Cabbage Row, on the waterfront of Charleston, South Carolina.\nTime: The early 1920s."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Porgy and Bess
 
 *Revival musical · opened 10 March 1953 at the Ziegfeld Theatre, New York*
+
+## Summary
+
+Porgy and Bess ( PORG-ee) is an English-language opera by American composer George Gershwin, with a libretto written by author DuBose Heyward and lyricist Ira Gershwin. It was adapted from Dorothy Heyward and DuBose Heyward's play Porgy, itself an adaptation of DuBose Heyward's 1925 novel Porgy.
+Porgy and Bess was first performed in Boston on September 30, 1935, before it moved to Broadway in New York City. It featured a cast of classically trained African-American singers—a daring artistic choice at the time. A 1976 Houston Grand Opera production gained it a renewed popularity, and it is now one of the best known and most frequently performed operas.
+The libretto of Porgy and Bess tells the story of Porgy, a disabled black street beggar living in the slums of Charleston. It deals with his attempts to rescue Bess from the clutches of Crown, her violent and possessive lover, and Sportin' Life, her drug dealer. The opera plot generally follows the stage play.
+In the years following Gershwin's death, Porgy and Bess was adapted for smaller-scale performances. It was adapted as a film in 1959. Some of the songs in the opera, such as "Summertime", became popular and are frequently …
 
 ## Run
 
@@ -34,22 +532,56 @@ sources:
 | Previewed from | — |
 | Closed | 1953-11-28 |
 | Performances | 305 |
-| Theatre | Ziegfeld Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ziegfeld Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Annie | Catherine Ayers |
-| Bess | Leontyne Price, Urylee Leonardos |
-| Child | George Royston Jr., George Royston Jr., Jacqueline Barnes |
+| Bess | Urylee Leonardos |
+| Bess | Leontyne Price |
+| Child | George Royston Jr. |
+| Child | George Royston Jr. |
+| Child | Jacqueline Barnes |
 | Clara | Helen Colbert |
 | Crab Man | Ray Yeates |
 | Crown | John McCurry |
 | Detective | Walter Riemer |
-| Ensemble | Anabelle Ross, Barbara Ann Webb, Charles Colman, Clarice Crawford, Clyde Turner, Delores Swan, Doris Galiber, Edna Ricks, Eloise C Uggams, Elsie Clark, George A Hill, George A Royston, Helen Ferguson, James Hawthorne Bey, John Garth, Joseph Attles, Joy McLean, Kenneth Hibbert, Lawson Bates, Miriam Burton, Pauline Phelps, Rhoda Boggs, Ruby Greene, Sibol Cain, Walter P Brown |
-| Frazier | Moses La Marr, Moses LaMarr |
+| Ensemble | Sibol Cain |
+| Ensemble | Walter P Brown |
+| Ensemble | Charles Colman |
+| Ensemble | Clarice Crawford |
+| Ensemble | Clyde Turner |
+| Ensemble | Delores Swan |
+| Ensemble | Doris Galiber |
+| Ensemble | Edna Ricks |
+| Ensemble | Eloise C Uggams |
+| Ensemble | Elsie Clark |
+| Ensemble | George A Hill |
+| Ensemble | George A Royston |
+| Ensemble | Anabelle Ross |
+| Ensemble | Helen Ferguson |
+| Ensemble | James Hawthorne Bey |
+| Ensemble | John Garth |
+| Ensemble | Joseph Attles |
+| Ensemble | Joy McLean |
+| Ensemble | Kenneth Hibbert |
+| Ensemble | Lawson Bates |
+| Ensemble | Miriam Burton |
+| Ensemble | Barbara Ann Webb |
+| Ensemble | Pauline Phelps |
+| Ensemble | Rhoda Boggs |
+| Ensemble | Ruby Greene |
+| Frazier | Moses La Marr |
+| Frazier | Moses LaMarr |
 | Jake | Joseph James |
 | Jim | Sherman Sneed |
 | Joe | Hugh Dilworth |
@@ -57,15 +589,22 @@ sources:
 | Maria | Georgia Burke |
 | Mingo | Jerry Laws |
 | Peter | Joseph Crawford |
-| Policeman | Sam Kasakoff, Willis Daily |
-| Porgy | Irving Barnes, LeVern Hutcherson, Leslie Scott |
+| Policeman | Willis Daily |
+| Policeman | Sam Kasakoff |
+| Porgy | Irving Barnes |
+| Porgy | LeVern Hutcherson |
+| Porgy | Leslie Scott |
 | Robbins | Howard Roberts |
 | Ruby | Elizabeth Foster |
 | Serena | Helen Thigpen |
 | Sportin' Life | Cab Calloway |
 | Undertaker | William Veasey |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -108,6 +647,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | master carpenter | Lawrence Bland |
 | stage manager | George Quick |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -115,17 +658,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | librettist | DuBose Heyward |
 | promotions | Seymour Krawitz |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Place: Catfish Row, a fictitious large black tenement based on Cabbage Row, on the waterfront of Charleston, South Carolina.
+Time: The early 1920s.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Porgy and Bess](https://en.wikipedia.org/wiki/Porgy_and_Bess) (CC BY-SA).

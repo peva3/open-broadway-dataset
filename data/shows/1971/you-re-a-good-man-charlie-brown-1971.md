@@ -1,30 +1,197 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7961"
 title: "You're a Good Man, Charlie Brown"
 slug: "you-re-a-good-man-charlie-brown-1971"
+aliases:
+  - "Charlie Brown y sus amigos (Mexican title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1971-06-01"
-closing_date: "1971-06-27"
-preview_date: null
-performances: 32
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1971-06-01"
+  closing: "1971-06-27"
+counts:
+  previews: null
+  performances: 32
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1971-06-01"
+      end: "1971-06-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Schroeder"
+      performer: "Carter Cole"
+      person_id: "15193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Brown"
+      performer: "Dean Stolber"
+      person_id: "22595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snoopy"
+      performer: "Grant Cowan"
+      person_id: "41806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Brown"
+      performer: "Jason Holt"
+      person_id: "53132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patty"
+      performer: "Lee Wilson"
+      person_id: "65769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy"
+      performer: "Liz O'Neal"
+      person_id: "68138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patty"
+      performer: "Merry Flerhsem"
+      person_id: "78304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Linus"
+      performer: "Stephen Fenning"
+      person_id: "101259"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (additional music - 1999 broadway revival)"
+      name: "Andrew Lippa"
+      person_id: "4749"
+    - department: "music"
+      role: "musical director"
+      name: "Jack Holmes"
+      person_id: "50338"
+    - department: "music"
+      role: "composer (additional)"
+      name: "Joe Raposo"
+      person_id: "56476"
+    - department: "music"
+      role: "composer (additional music)"
+      name: "Joe Raposo"
+      person_id: "56476"
+    - department: "direction"
+      role: "director"
+      name: "Joseph Hardy"
+      person_id: "59653"
+    - department: "direction"
+      role: "choreographer"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+  producers:
+    - role: "producer"
+      name: "Arthur Whitelaw"
+      person_id: "7390"
+    - role: "associate producer"
+      name: "Warren Lockhart"
+      person_id: "109524"
+  crew:
+    - role: "stage manager"
+      name: "Barbara Tuttle"
+      person_id: "8406"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "You're a Good Man, Charlie Brown"
+  url: "https://en.wikipedia.org/wiki/You%27re_a_Good_Man%2C_Charlie_Brown"
+  pageid: 531867
+  match_score: 4
+  summary: "You're a Good Man, Charlie Brown is a 1967 musical with music and lyrics by Clark Gesner and (in a 1999 revision) Andrew Lippa. It is based on the characters created by cartoonist Charles M. Schulz in his comic strip Peanuts. The musical has been a popular choice for amateur theatre productions because of its small cast and simple staging."
+  plot: "Act I\nCharlie Brown and Linus van Pelt are together, as his friends provide exposition and give their various opinions of him (\"Opening\"). One morning, Charlie Brown wakes to his friends celebrating him as a \"good man\" with the potential to do anything (\"You're A Good Man, Charlie Brown\"). Linus's older sister Lucy expresses her deep infatuation with Schroeder and asks him what he thinks of the idea of marriage. Schroeder is aware of her feelings, but remains aloof as he plays his piano, much to her disappointment (\"Schroeder\").\nSchroeder walks around in the sun, happy with all the peace and quiet. However, that is soon interrupted by Lucy screaming for a ball. Snoopy lies on top of his doghouse, daydreaming about all the children adoring him until birds start to poke his stomach; he then begins to daydream about being a wild jungle beast. He soon realizes his fear of heights in this fantasy and returns to his peaceful state (\"Snoopy\").\nLinus enters, holding his blanket and sucking his thumb. Lucy and Patty show up and mock him for this habit. Lucy tries to pull away the blanket, but fails. Linus decides to abandon his blanket and move on, only to come running back to it in desperation. After the girls leave, Linus decides to relax with his blanket until he can outgrow it (\"My Blanket and Me\"). Charlie Brown tries to get his unusually stubborn kite to soar in the air. Eventually, he succeeds in doing this, and he enjoys a few minutes of triumph before the kite plummets to the ground (\"The Kite\").\nCharlie Brown tries to find the right way to give his perennial crush, the Little Red-Haired Girl, her Valentine's Day card, but he ends up saying \"Merry Christmas\", making a fool out of himself. He finds Patty handing out valentines, and she drops a valentine with the initials C.B. Charlie Brown gives it back to Patty, but soon learns it was Craig Bowerman's valentine. He goes to see Lucy, who is at her psychiatrist booth. He tells her all the things he thinks of himself. Lucy then clears it up by saying that Charlie Brown is unique the way he is, then asks for the five cent price (\"The Doctor Is In\").\nLucy comes up to Schroeder again and talks about if they got married, and potentially having to survive poverty, annoying Schroeder yet again. Linus, Lucy, Schroeder, and Charlie Brown work on their Peter Rabbit book reports, each in his or her own way. Lucy simply rambles to fit the 100-word minimum requirement; Schroeder tries comparing the book to Robin Hood and ends up making his report mostly about the latter; Linus writes an overcomplicated psychological analysis, and Charlie Brown procrastinates out of panic (\"The Book Report\").\n\nAct II\nSnoopy, in his World War I flying ace uniform, climbs atop his doghouse and imagines himself as a pilot searching for the Red Baron. He is defeated by the Red Baron and returns to the aerodrome in France (\"The Red Baron\"). Charlie Brown describes to his pen pal the events of a recent baseball game, where after various mishaps they nearly won the game, only for him to strike out and lose (\"T-E-A-M (The Baseball Game)\").\nLinus and Lucy arrive home. Linus starts to watch TV, but Lucy tells him to switch channels. Lucy tells Linus that when she grows up, she will become a queen. Linus denies, and Lucy decides to cultivate her life for her \"natural beauty\" (\"Queen Lucy\"). The next day, at lunchtime, Charlie Brown talks about his bad days. He then notices the Little Red-Haired Girl approaching and puts a paper bag over his head. It turns out it is Lucy and Patty, chatting together.\nThe friends for Schroeder's Glee Club and sing \"Home on the Range\". Unfortunately, a fight ensues between Lucy and Linus over a pencil, eventually leading to everyone except Schroeder and Snoopy becoming fed up and leaving (\"Glee Club Rehearsal\"). Later, Charlie Brown comes across Lucy teaching Linus about nature the way she views it, with \"facts\" such as bugs pulling the grass to make it grow or snow coming out of the …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # You're a Good Man, Charlie Brown
 
 *Original musical · opened 01 June 1971 at the John Golden Theatre, New York*
+
+## Summary
+
+You're a Good Man, Charlie Brown is a 1967 musical with music and lyrics by Clark Gesner and (in a 1999 revision) Andrew Lippa. It is based on the characters created by cartoonist Charles M. Schulz in his comic strip Peanuts. The musical has been a popular choice for amateur theatre productions because of its small cast and simple staging.
 
 ## Run
 
@@ -34,21 +201,33 @@ sources:
 | Previewed from | — |
 | Closed | 1971-06-27 |
 | Performances | 32 |
-| Theatre | John Golden Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Charlie Brown | Dean Stolber, Jason Holt |
+| Charlie Brown | Dean Stolber |
+| Charlie Brown | Jason Holt |
 | Linus | Stephen Fenning |
 | Lucy | Liz O'Neal |
-| Patty | Lee Wilson, Merry Flerhsem |
+| Patty | Lee Wilson |
+| Patty | Merry Flerhsem |
 | Schroeder | Carter Cole |
 | Snoopy | Grant Cowan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -86,6 +265,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Barbara Tuttle |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -94,17 +277,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | settings/costumes | Alan Kimmel |
 | source material (based on characters) | Charles M Schulz |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act I
+Charlie Brown and Linus van Pelt are together, as his friends provide exposition and give their various opinions of him ("Opening"). One morning, Charlie Brown wakes to his friends celebrating him as a "good man" with the potential to do anything ("You're A Good Man, Charlie Brown"). Linus's older sister Lucy expresses her deep infatuation with Schroeder and asks him what he thinks of the idea of marriage. Schroeder is aware of her feelings, but remains aloof as he plays his piano, much to her disappointment ("Schroeder").
+Schroeder walks around in the sun, happy with all the peace and quiet. However, that is soon interrupted by Lucy screaming for a ball. Snoopy lies on top of his doghouse, daydreaming about all the children adoring him until birds start to poke his stomach; he then begins to daydream about being a wild jungle beast. He soon realizes his fear of heights in this fantasy and returns to his peaceful state ("Snoopy").
+Linus enters, holding his blanket and sucking his thumb. Lucy and Patty show up and mock him for this habit. Lucy tries to pull away the blanket, but fails. Linus decides to abandon his blanket and move on, only to come running back to it in desperation. After the girls leave, Linus decides to relax with his blanket until he can outgrow it ("My Blanket and Me"). Charlie Brown tries to get his unusually stubborn kite to soar in the air. Eventually, he succeeds in doing this, and he enjoys a few minutes of triumph before the kite plummets to the ground ("The Kite").
+Charlie Brown tries to find the right way to give his perennial crush, the Little Red-Haired Girl, her Valentine's Day card, but he ends up saying "Merry Christmas", making a fool out of himself. He finds Patty handing out valentines, and she drops a valentine with the initials C.B. Charlie Brown gives it back to Patty, but soon learns it was Craig Bowerman's valentine. He goes to see Lucy, who is at her psychiatrist booth. He tells her all the things he thinks of himself. Lucy then clears it up by saying that Charlie Brown is unique the way he is, then asks for the five cent price ("The Doctor Is In").
+Lucy comes up to Schroeder again and talks about if they got married, and potentially having to survive poverty, annoying Schroeder yet again. Linus, Lucy, Schroeder, and Charlie Brown work on their Peter Rabbit book reports, each in his or her own way. Lucy simply rambles to fit the 100-word minimum requirement; Schroeder tries comparing the book to Robin Hood and ends up making his report mostly about the latter; Linus writes an overcomplicated psychological analysis, and Charlie Brown procrastinates out of panic ("The Book Report").
+
+Act II
+Snoopy, in his World War I flying ace uniform, climbs atop his doghouse and imagines himself as a pilot searching for the Red Baron. He is defeated by the Red Baron and returns to the aerodrome in France ("The Red Baron"). Charlie Brown describes to his pen pal the events of a recent baseball game, where after various mishaps they nearly won the game, only for him to strike out and lose ("T-E-A-M (The Baseball Game)").
+Linus and Lucy arrive home. Linus starts to watch TV, but Lucy tells him to switch channels. Lucy tells Linus that when she grows up, she will become a queen. Linus denies, and Lucy decides to cultivate her life for her "natural beauty" ("Queen Lucy"). The next day, at lunchtime, Charlie Brown talks about his bad days. He then notices the Little Red-Haired Girl approaching and puts a paper bag over his head. It turns out it is Lucy and Patty, chatting together.
+The friends for Schroeder's Glee Club and sing "Home on the Range". Unfortunately, a fight ensues between Lucy and Linus over a pencil, eventually leading to everyone except Schroeder and Snoopy becoming fed up and leaving ("Glee Club Rehearsal"). Later, Charlie Brown comes across Lucy teaching Linus about nature the way she views it, with "facts" such as bugs pulling the grass to make it grow or snow coming out of the …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [You're a Good Man, Charlie Brown](https://en.wikipedia.org/wiki/You%27re_a_Good_Man%2C_Charlie_Brown) (CC BY-SA).

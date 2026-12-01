@@ -1,30 +1,221 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-331082"
 title: "Love Letters"
 slug: "love-letters-2014"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2014-09-18"
-closing_date: "2014-12-14"
-preview_date: "2014-09-13"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: "2014-09-13"
+  opening: "2014-09-18"
+  closing: "2014-12-14"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "2014-09-18"
+      end: "2014-12-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Andrew Makepeace Ladd III"
+      performer: "Brian Dennehy"
+      person_id: "12837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Melissa Gardner"
+      performer: "Mia Farrow"
+      person_id: "78376"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Gregory Mosher"
+      person_id: "41996"
+    - department: "design"
+      role: "costume design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "scenic design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "lighting design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "sound design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+  producers:
+    - role: "producer"
+      name: "Fredrick Zollo"
+      person_id: "37129"
+    - role: "associate producer"
+      name: "Jeffrey Solis"
+      person_id: "54353"
+    - role: "producer (in association with)"
+      name: "Joseph Sirola"
+      person_id: "60023"
+  crew:
+    - role: "production stage manager"
+      name: "Matthew Farrell"
+      person_id: "76688"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2014-09-14"
+  last_week: "2014-12-14"
+  weeks: 14
+  total_gross: 4124389
+  total_attendance: 59467
+  total_performances: 95
+  average_ticket: 69.36
+  average_capacity_pct: 56.0
+  best_week: "2014-11-16"
+  best_week_gross: 483280
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2014-09-14"
+      gross: 54749
+      attendance: 1375
+      capacity_pct: 64.37
+      performances: 0
+    - week: "2014-09-21"
+      gross: 162749
+      attendance: 5407
+      capacity_pct: 63.28
+      performances: 4
+    - week: "2014-09-28"
+      gross: 178812
+      attendance: 3360
+      capacity_pct: 39.33
+      performances: 8
+    - week: "2014-10-05"
+      gross: 214065
+      attendance: 3956
+      capacity_pct: 46.3
+      performances: 8
+    - week: "2014-10-12"
+      gross: 339907
+      attendance: 4462
+      capacity_pct: 52.22
+      performances: 8
+    - week: "2014-10-19"
+      gross: 319810
+      attendance: 4374
+      capacity_pct: 51.19
+      performances: 8
+    - week: "2014-10-26"
+      gross: 313629
+      attendance: 3944
+      capacity_pct: 46.16
+      performances: 8
+    - week: "2014-11-02"
+      gross: 258377
+      attendance: 3961
+      capacity_pct: 46.36
+      performances: 8
+    - week: "2014-11-09"
+      gross: 393746
+      attendance: 5086
+      capacity_pct: 59.53
+      performances: 8
+    - week: "2014-11-16"
+      gross: 483280
+      attendance: 5603
+      capacity_pct: 74.95
+      performances: 7
+    - week: "2014-11-23"
+      gross: 411765
+      attendance: 4764
+      capacity_pct: 63.72
+      performances: 7
+    - week: "2014-11-30"
+      gross: 309103
+      attendance: 3978
+      capacity_pct: 53.21
+      performances: 7
+    - week: "2014-12-07"
+      gross: 409785
+      attendance: 4966
+      capacity_pct: 66.43
+      performances: 7
+    - week: "2014-12-14"
+      gross: 274612
+      attendance: 4231
+      capacity_pct: 56.59
+      performances: 7
+wikipedia:
+  title: "Love Letters (play)"
+  url: "https://en.wikipedia.org/wiki/Love_Letters_%28play%29"
+  pageid: 7111506
+  match_score: 8
+  summary: "Love Letters is a play by A. R. Gurney that was a finalist for the Pulitzer Prize for Drama. The play centers on two characters, Melissa Gardner and Andrew Makepeace Ladd III. Using the epistolary form sometimes found in novels, they sit side by side at tables and read the notes, letters and cards – in which over nearly 50 years, they discuss their hopes and ambitions, dreams and disappointments, victories and defeats – that have passed between them throughout their separated lives.\nThe play is a performance favorite for busy name actors, for it requires little preparation, and lines need not be memorized. It was first performed by the playwright himself with Holland Taylor at the New York Public Library, then opened in 1988 at the Long Wharf Theatre in New Haven, Connecticut, with Joanna Gleason and John Rubinstein."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Love Letters
 
 *Revival play · opened 18 September 2014 at the Brooks Atkinson Theatre, New York*
+
+## Summary
+
+Love Letters is a play by A. R. Gurney that was a finalist for the Pulitzer Prize for Drama. The play centers on two characters, Melissa Gardner and Andrew Makepeace Ladd III. Using the epistolary form sometimes found in novels, they sit side by side at tables and read the notes, letters and cards – in which over nearly 50 years, they discuss their hopes and ambitions, dreams and disappointments, victories and defeats – that have passed between them throughout their separated lives.
+The play is a performance favorite for busy name actors, for it requires little preparation, and lines need not be memorized. It was first performed by the playwright himself with Holland Taylor at the New York Public Library, then opened in 1988 at the Long Wharf Theatre in New Haven, Connecticut, with Joanna Gleason and John Rubinstein.
 
 ## Run
 
@@ -34,8 +225,14 @@ sources:
 | Previewed from | 2014-09-13 |
 | Closed | 2014-12-14 |
 | Performances | unknown |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +241,15 @@ sources:
 | Andrew Makepeace Ladd III | Brian Dennehy |
 | Melissa Gardner | Mia Farrow |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -78,6 +283,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Matthew Farrell |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -85,17 +294,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | AR Gurney |
 | technical supervisor | Hudson Theatrical Associates |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 14 |
+| First report | 2014-09-14 |
+| Last report | 2014-12-14 |
+| Total gross | $4,124,389 |
+| Paid attendance | 59,467 |
+| Reported performances | 95 |
+| Average ticket | $69.36 |
+| Average capacity | 56.0% |
+| Best week | 2014-11-16 · $483,280 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Love Letters (play)](https://en.wikipedia.org/wiki/Love_Letters_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

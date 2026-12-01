@@ -1,25 +1,307 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2126"
 title: "Yours Truly"
 slug: "yours-truly-1928"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1928-03-12"
-closing_date: null
-preview_date: null
-performances: 16
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Century Theatre"
-  city: "New York"
-  id: "7180"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-03-12"
+  closing: null
+counts:
+  previews: null
+  performances: 16
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Century Theatre"
+      city: "New York"
+      start: "1928-03-12"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Miss Northcliffe"
+      performer: "Betty MacDonald"
+      person_id: "10717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Longstreet"
+      performer: "Diane Du Verne"
+      person_id: "23369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chinese Girl"
+      performer: "Dolly Pross"
+      person_id: "23773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abe Levy"
+      performer: "Earl Van Horn"
+      person_id: "26448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Stuyvesant"
+      performer: "Edith Babson"
+      person_id: "27000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diana"
+      performer: "Elizabeth Duray"
+      person_id: "29551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bowery Rose"
+      performer: "Eunice Hall"
+      person_id: "32542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Butterfield"
+      performer: "Eve Johnston"
+      person_id: "32767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Stillwell"
+      performer: "Evelyn Hoey"
+      person_id: "32905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chang"
+      performer: "Forrest Yarnall"
+      person_id: "34455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Glendening"
+      performer: "Gladys Lake"
+      person_id: "40818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cynthia Jones"
+      performer: "Inez Van Horn"
+      person_id: "48270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shuffling Bill"
+      performer: "Irving Fisher"
+      person_id: "48746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joey Ling"
+      performer: "Jack Stanley"
+      person_id: "50677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bandit"
+      performer: "Jean Kirkland"
+      person_id: "53615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mac"
+      performer: "John Kearney"
+      person_id: "57866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Truly"
+      performer: "Leon Errol"
+      person_id: "66201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth"
+      performer: "Lotta Fanning"
+      person_id: "68795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Matteson"
+      performer: "Lucille Rich"
+      person_id: "69943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paquita"
+      performer: "Marguerite Marano"
+      person_id: "72980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Southworth"
+      performer: "Olive Manlet"
+      person_id: "85879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chinese Girl"
+      performer: "Peggy Frawley"
+      person_id: "88556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Buskminster"
+      performer: "Queenie French"
+      person_id: "90572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. P. Stillwell"
+      performer: "Theodore Babcock"
+      person_id: "104113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dinty Moore"
+      performer: "Tom Waters"
+      person_id: "105666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Fairweather"
+      performer: "Valerie Raemere"
+      person_id: "106622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tillie Dupont"
+      performer: "Valerie Raemore"
+      person_id: "106624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scats"
+      performer: "Vera Meyers"
+      person_id: "106902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bonzolino"
+      performer: "Victor Casmore"
+      person_id: "107142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Hemingway"
+      performer: "Virginia Hawkins"
+      person_id: "107897"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Gene Buck"
+      person_id: "37905"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Yours Truly
@@ -34,8 +316,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 16 |
-| Theatre | Century Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Century Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +334,8 @@ sources:
 | Bandit | Jean Kirkland |
 | Bonzolino | Victor Casmore |
 | Chang | Forrest Yarnall |
-| Chinese Girl | Dolly Pross, Peggy Frawley |
+| Chinese Girl | Dolly Pross |
+| Chinese Girl | Peggy Frawley |
 | Cynthia Jones | Inez Van Horn |
 | Diana | Elizabeth Duray |
 | Dinty Moore | Tom Waters |
@@ -71,7 +360,15 @@ sources:
 | Tillie Dupont | Valerie Raemore |
 | Truly | Leon Errol |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,19 +376,56 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Gene Buck |
 
-## Data gaps
+## Design
 
-- No preview date recorded.
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

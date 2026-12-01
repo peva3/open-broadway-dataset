@@ -1,30 +1,253 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322719"
 title: "Command Decision"
 slug: "command-decision-1947"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1947-10-01"
-closing_date: "1948-09-18"
-preview_date: null
-performances: 409
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Fulton Theatre"
-  city: "New York"
-  id: "7238"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1947-10-01"
+  closing: "1948-09-18"
+counts:
+  previews: null
+  performances: 409
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Fulton Theatre"
+      city: "New York"
+      start: "1947-10-01"
+      end: "1948-09-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Captain Lucius Jenks"
+      performer: "Arthur Franz"
+      person_id: "7000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "N.C.O. Photographer"
+      performer: "Ed Binns"
+      person_id: "26533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "War Correspondent Elmer Brockhurst"
+      performer: "Edmon Ryan"
+      person_id: "27246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Oliver Stone"
+      performer: "Frank McNellis"
+      person_id: "35764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain G.W.C. Lee"
+      performer: "James Holden"
+      person_id: "51656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tech Sergeant Harold Evans"
+      performer: "James Whitmore"
+      person_id: "52296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major General Rold Goodlow Kane"
+      performer: "Jay Fassett"
+      person_id: "53269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Jake Goldberg"
+      performer: "John Randolph"
+      person_id: "58402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Desmond Lansing"
+      performer: "Lewis Martin"
+      person_id: "67040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Ernest Haley"
+      performer: "Neill O'Malley"
+      person_id: "84183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Arthur Malcolm"
+      performer: "Paul Ford"
+      person_id: "87607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brigadier General K.C. Dennis"
+      performer: "Paul Kelly"
+      person_id: "87745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brigadier General Clifton C. Garnett"
+      performer: "Paul McGrath"
+      person_id: "87832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Belding Davis"
+      performer: "Robert Pike"
+      person_id: "94669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Edward Martin"
+      performer: "Stephen Elliott"
+      person_id: "101254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Rufus Dayhuff"
+      performer: "Walter Black"
+      person_id: "108939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Enlisted Armed Guard"
+      performer: "West Hooker"
+      person_id: "109768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Homer Prescott"
+      performer: "William Layton"
+      person_id: "111050"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "John O'Shaughnessy"
+      person_id: "58264"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "costume designer"
+      name: "Julia Sze"
+      person_id: "61037"
+  producers:
+    - role: "producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+  crew:
+    - role: "stage manager"
+      name: "Del Hughes"
+      person_id: "22821"
+    - role: "assistant stage manager"
+      name: "Leonard Patrick"
+      person_id: "66432"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Command Decision (play)"
+  url: "https://en.wikipedia.org/wiki/Command_Decision_%28play%29"
+  pageid: 12131449
+  match_score: 10
+  summary: "Command Decision was a 1947 play in three acts written by William Wister Haines, and formed the basis for his best-selling novel of the same name. Produced by Kermit Bloomgarden and directed by John O'Shaughnessy, it ran for 409 performances from October 1, 1947, to September 18, 1948, at the Fulton Theatre in New York City. Paul Kelly won the Tony Award for Best Actor in a Play that year, while James Whitmore received the Tony Award for Best Newcomer.\nHaines, a novelist, served during World War II as an intelligence officer on the staff of the U.S. Eighth Air Force in England between 1942 and 1945. From his experiences he wrote Command Decision as a stage play in 1945 but was unable to sell it. He followed suggestions that he first publish it in novel form and the book became both a best-seller and critical success. Dialogue describing the infighting to build strategic airpower over the two decades preceding U.S. participation in World War II, particularly spoken by General Kane, are thinly disguised versions of actual events and personages.\nThe play was adapted in 1948 as a film of the same name."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Command Decision
 
 *Original play · opened 01 October 1947 at the Fulton Theatre, New York*
+
+## Summary
+
+Command Decision was a 1947 play in three acts written by William Wister Haines, and formed the basis for his best-selling novel of the same name. Produced by Kermit Bloomgarden and directed by John O'Shaughnessy, it ran for 409 performances from October 1, 1947, to September 18, 1948, at the Fulton Theatre in New York City. Paul Kelly won the Tony Award for Best Actor in a Play that year, while James Whitmore received the Tony Award for Best Newcomer.
+Haines, a novelist, served during World War II as an intelligence officer on the staff of the U.S. Eighth Air Force in England between 1942 and 1945. From his experiences he wrote Command Decision as a stage play in 1945 but was unable to sell it. He followed suggestions that he first publish it in novel form and the book became both a best-seller and critical success. Dialogue describing the infighting to build strategic airpower over the two decades preceding U.S. participation in World War II, particularly spoken by General Kane, are thinly disguised versions of actual events and personages.
+The play was adapted in 1948 as a film of the same name.
 
 ## Run
 
@@ -34,8 +257,14 @@ sources:
 | Previewed from | — |
 | Closed | 1948-09-18 |
 | Performances | 409 |
-| Theatre | Fulton Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Fulton Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -60,7 +289,15 @@ sources:
 | Tech Sergeant Harold Evans | James Whitmore |
 | War Correspondent Elmer Brockhurst | Edmon Ryan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -91,6 +328,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Leonard Patrick |
 | stage manager | Del Hughes |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -99,17 +340,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | William Wister Haines |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Command Decision (play)](https://en.wikipedia.org/wiki/Command_Decision_%28play%29) (CC BY-SA).

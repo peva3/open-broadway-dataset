@@ -1,30 +1,495 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4457"
 title: "Fanny"
 slug: "fanny-1954"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1954-11-04"
-closing_date: "1956-12-16"
-preview_date: null
-performances: 888
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Majestic Theatre"
-  city: "New York"
-  id: "5052"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1954-11-04"
+  closing: "1956-12-16"
+counts:
+  previews: null
+  performances: 888
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Majestic Theatre (Broadway)"
+      city: "New York"
+      start: "1954-11-04"
+      end: "1956-12-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Escartifique"
+      performer: "Alan Carney"
+      person_id: "1780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lace Vendor"
+      performer: "Betty Carr"
+      person_id: "10530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Bill Pope"
+      person_id: "11242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Panisse"
+      performer: "C K Alexander"
+      person_id: "13772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mimi"
+      performer: "Carolyn Maye"
+      person_id: "15041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonial Soldier"
+      performer: "Charles Blackwell"
+      person_id: "15985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acolyte"
+      performer: "Daniel Labielle"
+      person_id: "20977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aerialist"
+      performer: "Dean Crane"
+      person_id: "22562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Dolores Smith"
+      person_id: "23834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Don Braswell"
+      person_id: "23917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "M. Brun"
+      performer: "Don McHenry"
+      person_id: "24041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Dran Seitz"
+      person_id: "25807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Honorine"
+      performer: "Edna Preston"
+      person_id: "27529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Living Statue"
+      performer: "Ellen Matthews"
+      person_id: "29972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cesar"
+      performer: "Ezio Pinza"
+      person_id: "33115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fish-stall Woman"
+      performer: "Florence Dunlap"
+      person_id: "34015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanny"
+      performer: "Florence Henderson"
+      person_id: "34079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Gary Wright"
+      person_id: "37788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Admiral"
+      performer: "Gerald Price"
+      person_id: "39929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clown"
+      performer: "Henry Michel"
+      person_id: "46280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Herb Banke"
+      person_id: "46480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fisherman"
+      performer: "Jack Beaber"
+      person_id: "50069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Jack Washburn"
+      person_id: "50732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michellette"
+      performer: "Jane House"
+      person_id: "52622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maori Vendor"
+      performer: "Katherine Graves"
+      person_id: "62264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Lindsay Kirkpatrick"
+      person_id: "67857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cesario"
+      performer: "Lloyd Reese"
+      person_id: "68259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Margaret Baxter"
+      person_id: "72291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friend of Charles"
+      performer: "Michael De Marco"
+      person_id: "78594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Michael Gugleotti"
+      person_id: "78737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Arab"
+      performer: "Michael Scrittorale"
+      person_id: "79156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler"
+      performer: "Mike Mason"
+      person_id: "79613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Mohammed el Bakkar"
+      person_id: "81469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arab Dancing Girl"
+      performer: "Nejla Ates"
+      person_id: "84184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nanette"
+      performer: "Norma Doggett"
+      person_id: "85284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Pat Finch"
+      person_id: "86792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fishwife"
+      performer: "Patricia Finch"
+      person_id: "86978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Ray Dorian"
+      person_id: "91504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friend of Charles"
+      performer: "Ronald Cecill"
+      person_id: "95733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer"
+      performer: "Ruth Kuzub"
+      person_id: "97263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nun"
+      performer: "Ruth Schumacher"
+      person_id: "97408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Steve Wiland"
+      person_id: "101608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trained Seal"
+      performer: "Tani Seitz"
+      person_id: "103039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Tom Gleason"
+      person_id: "105406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer"
+      performer: "Toni Wheelis"
+      person_id: "105820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles"
+      performer: "Wally Strauss"
+      person_id: "108884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Panisse"
+      performer: "Walter Slezak"
+      person_id: "109314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marius"
+      performer: "William Tabbert"
+      person_id: "111581"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Harold Rome"
+      person_id: "43412"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "conductor"
+      name: "Pembroke Davenport"
+      person_id: "88741"
+    - department: "music"
+      role: "orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "direction"
+      role: "publicity director"
+      name: "Dick Weaver"
+      person_id: "23542"
+    - department: "direction"
+      role: "choreographer"
+      name: "Helen Tamiris"
+      person_id: "45632"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Joseph Curtis"
+      person_id: "59518"
+    - department: "direction"
+      role: "director"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "design"
+      role: "costume designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "make-up designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+  producers:
+    - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+  crew:
+    - role: "assistant stage manager"
+      name: "Beau Tilden"
+      person_id: "8943"
+    - role: "production stage manager"
+      name: "David Kanter"
+      person_id: "21898"
+    - role: "production manager"
+      name: "Jean Barrere"
+      person_id: "53430"
+    - role: "stage manager"
+      name: "Kermit Kegley"
+      person_id: "63554"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Fanny (musical)"
+  url: "https://en.wikipedia.org/wiki/Fanny_%28musical%29"
+  pageid: 8954298
+  match_score: 13
+  summary: "Fanny is a musical with a book by S. N. Behrman and Joshua Logan and music and lyrics by Harold Rome. A tale of love, secrets, and passion set in and around the old French port of Marseille, it is based on Marcel Pagnol's trilogy of works titled Marius (1929), Fanny (1931), and César (1936). \nThe musical premiered on Broadway in 1954 and ran for 888 performances, and later was staged in the West End."
+  plot: "Fanny is a young woman whose childhood love, Marius, leaves her to go to sea as a sailor for five years. His father Cesar, a tavern owner, disowns him. After his departure, Fanny discovers she is pregnant. Under pressure from her mother, she marries Panisse, a wealthy older widower, whose delight at having an heir prompts him to keep the newborn boy's illegitimacy a secret. Marius returns on his son Cesario's first birthday to claim both him and Fanny, but he is turned away by Cesar, who is Panisse's best friend.  As the years pass Cesario, now 13, longs to go to sea like his father, and runs away to join him. This is too much for the now ill and aged Panisse. Marius brings Cesario back to fulfill Panisse's dying wish for Marius and Fanny to be together.\nThe role of Acolyte was originated by then-child actor Gary Wright who went on to become a successful musician and is best known for his highly popular 1976 hit single \"Dream Weaver\". While still in the show, Wright replaced Lloyd Reese in the role of Cesario."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Fanny
 
 *Original musical · opened 04 November 1954 at the Majestic Theatre (Broadway), New York*
+
+## Summary
+
+Fanny is a musical with a book by S. N. Behrman and Joshua Logan and music and lyrics by Harold Rome. A tale of love, secrets, and passion set in and around the old French port of Marseille, it is based on Marcel Pagnol's trilogy of works titled Marius (1929), Fanny (1931), and César (1936). 
+The musical premiered on Broadway in 1954 and ran for 888 performances, and later was staged in the West End.
 
 ## Run
 
@@ -34,8 +499,14 @@ sources:
 | Previewed from | — |
 | Closed | 1956-12-16 |
 | Performances | 888 |
-| Theatre | Majestic Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Majestic Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,14 +522,30 @@ sources:
 | Charles | Wally Strauss |
 | Clown | Henry Michel |
 | Colonial Soldier | Charles Blackwell |
-| Customer | Ruth Kuzub, Toni Wheelis |
-| Ensemble/Other Roles | Bill Pope, Dolores Smith, Don Braswell, Dran Seitz, Gary Wright, Herb Banke, Jack Washburn, Lindsay Kirkpatrick, Margaret Baxter, Michael Gugleotti, Mohammed el Bakkar, Pat Finch, Ray Dorian, Steve Wiland, Tom Gleason |
+| Customer | Toni Wheelis |
+| Customer | Ruth Kuzub |
+| Ensemble/Other Roles | Steve Wiland |
+| Ensemble/Other Roles | Tom Gleason |
+| Ensemble/Other Roles | Bill Pope |
+| Ensemble/Other Roles | Dolores Smith |
+| Ensemble/Other Roles | Don Braswell |
+| Ensemble/Other Roles | Dran Seitz |
+| Ensemble/Other Roles | Gary Wright |
+| Ensemble/Other Roles | Herb Banke |
+| Ensemble/Other Roles | Jack Washburn |
+| Ensemble/Other Roles | Lindsay Kirkpatrick |
+| Ensemble/Other Roles | Margaret Baxter |
+| Ensemble/Other Roles | Michael Gugleotti |
+| Ensemble/Other Roles | Mohammed el Bakkar |
+| Ensemble/Other Roles | Pat Finch |
+| Ensemble/Other Roles | Ray Dorian |
 | Escartifique | Alan Carney |
 | Fanny | Florence Henderson |
 | Fish-stall Woman | Florence Dunlap |
 | Fisherman | Jack Beaber |
 | Fishwife | Patricia Finch |
-| Friend of Charles | Michael De Marco, Ronald Cecill |
+| Friend of Charles | Michael De Marco |
+| Friend of Charles | Ronald Cecill |
 | Honorine | Edna Preston |
 | Lace Vendor | Betty Carr |
 | Living Statue | Ellen Matthews |
@@ -69,11 +556,16 @@ sources:
 | Mimi | Carolyn Maye |
 | Nanette | Norma Doggett |
 | Nun | Ruth Schumacher |
-| Panisse | C K Alexander, Walter Slezak |
+| Panisse | Walter Slezak |
+| Panisse | C K Alexander |
 | The Admiral | Gerald Price |
 | Trained Seal | Tani Seitz |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -119,6 +611,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | David Kanter |
 | stage manager | Kermit Kegley |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -135,17 +631,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre operator | Magoro Operating Corporation |
 | theatre owner | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Fanny is a young woman whose childhood love, Marius, leaves her to go to sea as a sailor for five years. His father Cesar, a tavern owner, disowns him. After his departure, Fanny discovers she is pregnant. Under pressure from her mother, she marries Panisse, a wealthy older widower, whose delight at having an heir prompts him to keep the newborn boy's illegitimacy a secret. Marius returns on his son Cesario's first birthday to claim both him and Fanny, but he is turned away by Cesar, who is Panisse's best friend.  As the years pass Cesario, now 13, longs to go to sea like his father, and runs away to join him. This is too much for the now ill and aged Panisse. Marius brings Cesario back to fulfill Panisse's dying wish for Marius and Fanny to be together.
+The role of Acolyte was originated by then-child actor Gary Wright who went on to become a successful musician and is best known for his highly popular 1976 hit single "Dream Weaver". While still in the show, Wright replaced Lloyd Reese in the role of Cesario.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Fanny (musical)](https://en.wikipedia.org/wiki/Fanny_%28musical%29) (CC BY-SA).

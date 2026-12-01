@@ -1,30 +1,263 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324389"
 title: "The Master Builder"
 slug: "the-master-builder-1992"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1992-03-19"
-closing_date: "1992-04-26"
-preview_date: null
-performances: 44
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1992-03-19"
+  closing: "1992-04-26"
+counts:
+  previews: null
+  performances: 44
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1992-03-19"
+      end: "1992-04-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ragnar Brovik"
+      performer: "Bruce Katzman"
+      person_id: "13195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Halvard Solness"
+      performer: "Earle Hyman"
+      person_id: "26475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Knut Brovik"
+      performer: "John Beal"
+      person_id: "56869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Aline Solness"
+      performer: "Lucille Patton"
+      person_id: "69937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Aline Solness"
+      performer: "Lynn Redgrave"
+      person_id: "70465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hilde Wangel"
+      performer: "Madeleine Potter"
+      person_id: "71271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Knut Brovik"
+      performer: "Martin Rudy"
+      person_id: "75348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kaja Fosli"
+      performer: "Maryann Plunkett"
+      person_id: "76377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kaja Fosli"
+      performer: "Nell Balaban"
+      person_id: "84194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Herdal"
+      performer: "Patrick Tull"
+      person_id: "87265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ragnar Brovik"
+      performer: "Peter McRobbie"
+      person_id: "89334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Halvard Solness"
+      performer: "Robert Stattel"
+      person_id: "94840"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "technical director"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - department: "direction"
+      role: "director"
+      name: "Tony Randall"
+      person_id: "105952"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "costume designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "hair designer"
+      name: "Robert Fama"
+      person_id: "94086"
+    - department: "design"
+      role: "sound designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "executive producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
+  crew:
+    - role: "production stage manager"
+      name: "Glen Gardali"
+      person_id: "40919"
+    - role: "stage manager"
+      name: "Joe McGuire"
+      person_id: "56421"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1992-03-15"
+  last_week: "1992-04-26"
+  weeks: 7
+  total_gross: 786602
+  total_attendance: 35635
+  total_performances: 44
+  average_ticket: 22.07
+  average_capacity_pct: 64.4
+  best_week: "1992-03-29"
+  best_week_gross: 141819
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1992-03-15"
+      gross: 123151
+      attendance: 5465
+      capacity_pct: 67.64
+      performances: 0
+    - week: "1992-03-22"
+      gross: 132724
+      attendance: 6149
+      capacity_pct: 76.1
+      performances: 5
+    - week: "1992-03-29"
+      gross: 141819
+      attendance: 6344
+      capacity_pct: 78.51
+      performances: 8
+    - week: "1992-04-05"
+      gross: 124673
+      attendance: 5454
+      capacity_pct: 77.14
+      performances: 7
+    - week: "1992-04-12"
+      gross: 106773
+      attendance: 4881
+      capacity_pct: 60.41
+      performances: 8
+    - week: "1992-04-19"
+      gross: 58925
+      attendance: 2929
+      capacity_pct: 36.25
+      performances: 8
+    - week: "1992-04-26"
+      gross: 98537
+      attendance: 4413
+      capacity_pct: 54.62
+      performances: 8
+wikipedia:
+  title: "The Master Builder"
+  url: "https://en.wikipedia.org/wiki/The_Master_Builder"
+  pageid: 1611405
+  match_score: 4
+  summary: "The Master Builder (Norwegian: Bygmester Solness, 'Solness the master-builder') is a play by Norwegian playwright Henrik Ibsen. It was first published in December 1892 and is regarded as one of Ibsen's more significant and revealing works."
+  plot: "Halvard Solness is a middle-aged master builder of a small town in Norway who has become a successful architect of some distinction — a lack of formal training prevents him from calling himself an \"architect\" — and a local reputation. One day while at home talking with his friend Doctor Herdal, Solness is visited by Hilda Wangel, a young woman of 23, whom Doctor Herdal recognizes from a recent trip that he had taken. The doctor leaves; Solness is alone with Hilda, and she reminds him that they are not strangers — they have previously met in her home town 10 years ago when she was 13 years old. When Solness does not respond immediately, she reminds him that at one point during their encounter he had made advances to her, had offered her a romantic interlude, and promised her \"a kingdom\", all of which she believed. He denies this. She gradually convinces him, however, that she can assist him with his household duties, and so he takes her into his home.\nSolness is also the manager of an architectural office in which he employs Knut Brovik, his son Ragnar Brovik, and Kaia Fosli. Kaia and Ragnar are romantically linked, and Ragnar has ambitions to become promoted in his architectural vocation, which Solness is reluctant to grant or support. Solness also has a complicated relationship with his wife Aline, and the two are revealed to have lost twin sons some years ago. During this time, Solness builds a closer tie with Hilda while she is in his home, and she supports his architectural vocation and new projects.\nDuring the construction of his most recent project — a new home for himself and Aline — which includes a towering steeple, Hilda learns that Solness suffers from acrophobia, a morbid fear of extreme heights, but nonetheless she encourages him to climb the steeple to the top at the public opening of the newly completed building. Solness, inspired by her words, achieves the top of the tower, when he suddenly loses his footing and crashes to his death on the ground before the spectators who have arrived for the opening of the new building. Among the spectators standing aghast at the sight, only Hilda comes forward as if in silent triumph. She waves her shawl and cries out with wild intensity, “My—my Master Builder!”"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Master Builder
 
 *Revival play · opened 19 March 1992 at the Belasco Theatre, New York*
+
+## Summary
+
+The Master Builder (Norwegian: Bygmester Solness, 'Solness the master-builder') is a play by Norwegian playwright Henrik Ibsen. It was first published in December 1892 and is regarded as one of Ibsen's more significant and revealing works.
 
 ## Run
 
@@ -34,22 +267,41 @@ sources:
 | Previewed from | — |
 | Closed | 1992-04-26 |
 | Performances | 44 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Dr. Herdal | Patrick Tull |
-| Halvard Solness | Earle Hyman, Robert Stattel |
+| Halvard Solness | Earle Hyman |
+| Halvard Solness | Robert Stattel |
 | Hilde Wangel | Madeleine Potter |
-| Kaja Fosli | Maryann Plunkett, Nell Balaban |
-| Knut Brovik | John Beal, Martin Rudy |
-| Mrs. Aline Solness | Lucille Patton, Lynn Redgrave |
-| Ragnar Brovik | Bruce Katzman, Peter McRobbie |
+| Kaja Fosli | Maryann Plunkett |
+| Kaja Fosli | Nell Balaban |
+| Knut Brovik | John Beal |
+| Knut Brovik | Martin Rudy |
+| Mrs. Aline Solness | Lucille Patton |
+| Mrs. Aline Solness | Lynn Redgrave |
+| Ragnar Brovik | Bruce Katzman |
+| Ragnar Brovik | Peter McRobbie |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,6 +338,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Glen Gardali |
 | stage manager | Joe McGuire |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -93,17 +349,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | adaptation | Frank McGuinness |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 1992-03-15 |
+| Last report | 1992-04-26 |
+| Total gross | $786,602 |
+| Paid attendance | 35,635 |
+| Reported performances | 44 |
+| Average ticket | $22.07 |
+| Average capacity | 64.4% |
+| Best week | 1992-03-29 · $141,819 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Halvard Solness is a middle-aged master builder of a small town in Norway who has become a successful architect of some distinction — a lack of formal training prevents him from calling himself an "architect" — and a local reputation. One day while at home talking with his friend Doctor Herdal, Solness is visited by Hilda Wangel, a young woman of 23, whom Doctor Herdal recognizes from a recent trip that he had taken. The doctor leaves; Solness is alone with Hilda, and she reminds him that they are not strangers — they have previously met in her home town 10 years ago when she was 13 years old. When Solness does not respond immediately, she reminds him that at one point during their encounter he had made advances to her, had offered her a romantic interlude, and promised her "a kingdom", all of which she believed. He denies this. She gradually convinces him, however, that she can assist him with his household duties, and so he takes her into his home.
+Solness is also the manager of an architectural office in which he employs Knut Brovik, his son Ragnar Brovik, and Kaia Fosli. Kaia and Ragnar are romantically linked, and Ragnar has ambitions to become promoted in his architectural vocation, which Solness is reluctant to grant or support. Solness also has a complicated relationship with his wife Aline, and the two are revealed to have lost twin sons some years ago. During this time, Solness builds a closer tie with Hilda while she is in his home, and she supports his architectural vocation and new projects.
+During the construction of his most recent project — a new home for himself and Aline — which includes a towering steeple, Hilda learns that Solness suffers from acrophobia, a morbid fear of extreme heights, but nonetheless she encourages him to climb the steeple to the top at the public opening of the newly completed building. Solness, inspired by her words, achieves the top of the tower, when he suddenly loses his footing and crashes to his death on the ground before the spectators who have arrived for the opening of the new building. Among the spectators standing aghast at the sight, only Hilda comes forward as if in silent triumph. She waves her shawl and cries out with wild intensity, “My—my Master Builder!”
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Master Builder](https://en.wikipedia.org/wiki/The_Master_Builder) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,31 +1,421 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5640"
 title: "Little Me"
 slug: "little-me-1962"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1962-11-17"
-closing_date: "1963-06-27"
-preview_date: null
-performances: 257
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Erlanger Theatre"
-  city: "Philadelphia"
-  id: "5187"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1962-11-17"
+  closing: "1963-06-27"
+counts:
+  previews: null
+  performances: 257
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Erlanger Theatre"
+        city: "Philadelphia"
+        start: "1962-11-17"
+        end: "1963-06-27"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Momma"
+      performer: "Adnia Rice"
+      person_id: "1103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Barbara Beck"
+      person_id: "8130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Barbara Sharma"
+      person_id: "8385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Burt Bier"
+      person_id: "13539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steward"
+      performer: "David Goldstein"
+      person_id: "21778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dounia Rathbone"
+      person_id: "25777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courier"
+      performer: "Eddie Gasper"
+      person_id: "26738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ramona"
+      performer: "Else Olufsen"
+      person_id: "30288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Eggleston"
+      performer: "Evelyn Page"
+      person_id: "32971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Gene Gavin"
+      person_id: "37946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ms. Kepplewhite"
+      performer: "Gretchen Cryer"
+      person_id: "42062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bentley"
+      performer: "Harris Hawkins"
+      person_id: "43650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "James Kirby"
+      person_id: "51755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bruce"
+      performer: "James Senn"
+      person_id: "52142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernie Buchsbaum"
+      performer: "Joey Faye"
+      person_id: "56655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler"
+      performer: "John Anania"
+      person_id: "56773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Musgrove, as a boy"
+      performer: "John Sharpe"
+      person_id: "58541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ken Ayers"
+      person_id: "63134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lory Stark"
+      person_id: "68779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor"
+      performer: "Marc Jordan"
+      person_id: "72013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary"
+      performer: "Marcia Gilford"
+      person_id: "72149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Margery Beddow"
+      person_id: "72765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "\"ii\" Michael Quinn"
+      person_id: "79084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Michael Smuin"
+      person_id: "79189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Michel Stuart"
+      person_id: "79367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "German Soldier"
+      performer: "Mickey Deems"
+      person_id: "79480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benny Buchsbaum"
+      performer: "Mort Marshall"
+      person_id: "81903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belle (today)"
+      performer: "Nancy Andrews"
+      person_id: "83413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Eggleston"
+      performer: "Nancy Cushman"
+      person_id: "83450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Odette Phillips"
+      person_id: "85673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrick Dennis"
+      performer: "Peter Turgeon"
+      person_id: "89450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Reby Howells"
+      person_id: "91921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Renata Vaselle"
+      person_id: "92135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Sandra Stahl"
+      person_id: "98514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Pinchley"
+      performer: "Sid Caesar"
+      person_id: "100023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Musgrove"
+      performer: "Swen Swenson"
+      person_id: "102440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baby Belle"
+      performer: "Virginia Martin"
+      person_id: "107955"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Carolyn Leigh"
+      person_id: "15036"
+    - department: "music"
+      role: "musical director"
+      name: "Charles Sanford"
+      person_id: "16946"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Clay Warnick"
+      person_id: "18917"
+    - department: "music"
+      role: "composer"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Fred Werner"
+      person_id: "36710"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Joseph Cali"
+      person_id: "59462"
+    - department: "music"
+      role: "orchestrator"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "direction"
+      role: "director"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "design"
+      role: "hair designer"
+      name: "D Rusty Bonaccorso"
+      person_id: "20367"
+    - department: "design"
+      role: "costume designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+  producers:
+    - role: "producer"
+      name: "Ernest Martin"
+      person_id: "31542"
+  crew:
+    - role: "production stage manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+    - role: "assistant stage manager"
+      name: "Robert Merriman"
+      person_id: "94536"
+    - role: "stage manager"
+      name: "William Dodds"
+      person_id: "110504"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Little Me (musical)"
+  url: "https://en.wikipedia.org/wiki/Little_Me_%28musical%29"
+  pageid: 13076596
+  match_score: 13
+  summary: "Little Me is a musical written by Neil Simon, with music by Cy Coleman and lyrics by Carolyn Leigh. The original 1962 Broadway production featured Sid Caesar in multiple roles with multiple stage accents, playing all of the heroine's husbands and lovers. One of the better-known songs from the musical is \"I've Got Your Number\"."
+  plot: "Note: This summary is based on the original Broadway production. The libretto was revised heavily for both of the subsequent revivals, with songs cut, added, or moved (most notably \"Little Me\").\n\nAct I\nBelle Poitrine (née Schlumpfert) writes her autobiography with the help of Patrick Dennis (\"The Truth\"). As a child from Venezuela, Illinois, she lived in Drifter's Row, the poor side of town and dreamed of living on The Bluff, the rich part of town (\"The Other Side of the Tracks\"). Then she meets Noble Eggleston, from the \"right\" side of the tracks, and they feel an instant connection due to the presence of their \"I Love You Theme\" that plays whenever they touch. He invites her to his Sweet Sixteen party, and she agrees to go. At the party, Noble's friends all try to out-snob each other (\"The Rich Kid Rag\"). Noble's mother discovers that Belle lives in Drifter's Row and demands that Belle be sent away. Belle and Noble profess their love (\"I Love You\"), and Belle agrees to find wealth, culture, and social position to become equal to Noble so they can be together. She begins her journey, ignoring her friend George, who tells her it will only lead to her \"getting kicked in the heart\" (\"The Other Side of the Tracks (Reprise)\").\nHer first conquest is old, rich banker Mr. Pinchley, who is the \"meanest, nastiest, and stingiest man in town\" who refuses to help the poor. After Belle gets him to look at himself, Mr. Pinchley decides he no longer wants to be hated. Belle agrees to help him, and he wins the love of his son, and the citizens of Drifter's Row due to his generosity (\"Deep Down Inside\"). He shows her a gun, telling her that he was going to kill himself for his birthday, and that now, because of her, he won't. He asks Belle to marry him, and, as it will award her with wealth, culture, and social position, she accepts. When she gives him a hug, the gun accidentally goes off, killing him. Arrested and put on trial for murder, she meets theatrical producers Benny and Bernie Buchsbaum and they advise her to become a star (\"Be a Performer\"). With Noble (who is now attending Harvard and Yale) helping her, she is acquitted and becomes a famous vaudeville performer with her own signature number (\"Dimples\") and no talent.\nBenny and Bernie fire her when they get a new star, and she is forced to become a camera girl at a club. There, she discovers Noble's mother is forcing him to marry Ramona, his wealthy friend. Devastated, she runs off. Then, the grand Val du Val makes his entrance and performs his sexually implicit song (\"Boom-Boom\") with his \"Val du Val-ettes\". Deciding she has nothing left to live for, she prepares to jump off the roof. Val du Val notices this and prevents her from jumping, and leaves her in the hands of the club's owner. The owner is revealed to be George, who charms her (\"I've Got Your Number\") and gets her pregnant.\nAt a party during World War I, she meets and marries near-sighted soldier Fred Poitrine, who mistakes her pregnant condition for excess weight (\"Real Live Girl\"). Fred is shipped off to France immediately after they marry, and soon dies in action from a serious digit wound after his finger gets caught in a typewriter. Belle has her baby and discovers that Noble is in trouble in France. She leaves the baby to her mother, quickly travels to France and, after failing to find Noble, stays to cheer up the troops with the help of some willing girls (\"Real Live Girl (Reprise)\"). She then finds Val du Val has been left by his lover and now has amnesia. Belle uses the \"booms\" of the cannons to help him remember (\"Boom-Boom (Reprise)\"). His memory returns and they decide to marry. However, Noble has also arrived and Belle decides to marry him instead. When Val returns, she informs him of this, but he believes she \"jilted\" him like his old girlfriend and loses his memory again. Remembering how Val saved her life, she marries Val and tells Noble she no longer loves him (\"Finale Act I: Boom-Boom\").\n\nAct II\nFive …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Little Me
 
 *Original musical · opened 17 November 1962 at the Erlanger Theatre, Philadelphia*
+
+## Summary
+
+Little Me is a musical written by Neil Simon, with music by Cy Coleman and lyrics by Carolyn Leigh. The original 1962 Broadway production featured Sid Caesar in multiple roles with multiple stage accents, playing all of the heroine's husbands and lovers. One of the better-known songs from the musical is "I've Got Your Number".
 
 ## Run
 
@@ -35,8 +425,18 @@ sources:
 | Previewed from | — |
 | Closed | 1963-06-27 |
 | Performances | 257 |
-| Theatre | Erlanger Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Erlanger Theatre | Philadelphia | 1962-11-17 | 1963-06-27 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -50,23 +450,41 @@ sources:
 | Bruce | James Senn |
 | Butler | John Anania |
 | Courier | Eddie Gasper |
-| Dancer | Barbara Beck, Barbara Sharma, Dounia Rathbone, Gene Gavin, James Kirby, Michael Smuin, Michel Stuart, Odette Phillips, Reby Howells, Renata Vaselle |
+| Dancer | Dounia Rathbone |
+| Dancer | Gene Gavin |
+| Dancer | James Kirby |
+| Dancer | Michael Smuin |
+| Dancer | Michel Stuart |
+| Dancer | Barbara Beck |
+| Dancer | Barbara Sharma |
+| Dancer | Odette Phillips |
+| Dancer | Reby Howells |
+| Dancer | Renata Vaselle |
 | George Musgrove | Swen Swenson |
 | George Musgrove, as a boy | John Sharpe |
 | German Soldier | Mickey Deems |
 | Momma | Adnia Rice |
 | Mr. Pinchley | Sid Caesar |
-| Mrs. Eggleston | Evelyn Page, Nancy Cushman |
+| Mrs. Eggleston | Evelyn Page |
+| Mrs. Eggleston | Nancy Cushman |
 | Ms. Kepplewhite | Gretchen Cryer |
 | Nurse | Margery Beddow |
 | Patrick Dennis | Peter Turgeon |
 | Ramona | Else Olufsen |
 | Secretary | Marcia Gilford |
-| Singer | "ii" Michael Quinn, Burt Bier, Ken Ayers, Lory Stark, Sandra Stahl |
+| Singer | Burt Bier |
+| Singer | Ken Ayers |
+| Singer | Lory Stark |
+| Singer | "ii" Michael Quinn |
+| Singer | Sandra Stahl |
 | Steward | David Goldstein |
 | Victor | Marc Jordan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -110,6 +528,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Phil Friedman |
 | stage manager | William Dodds |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -119,18 +541,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on novel) | Patrick Dennis |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Note: This summary is based on the original Broadway production. The libretto was revised heavily for both of the subsequent revivals, with songs cut, added, or moved (most notably "Little Me").
+
+Act I
+Belle Poitrine (née Schlumpfert) writes her autobiography with the help of Patrick Dennis ("The Truth"). As a child from Venezuela, Illinois, she lived in Drifter's Row, the poor side of town and dreamed of living on The Bluff, the rich part of town ("The Other Side of the Tracks"). Then she meets Noble Eggleston, from the "right" side of the tracks, and they feel an instant connection due to the presence of their "I Love You Theme" that plays whenever they touch. He invites her to his Sweet Sixteen party, and she agrees to go. At the party, Noble's friends all try to out-snob each other ("The Rich Kid Rag"). Noble's mother discovers that Belle lives in Drifter's Row and demands that Belle be sent away. Belle and Noble profess their love ("I Love You"), and Belle agrees to find wealth, culture, and social position to become equal to Noble so they can be together. She begins her journey, ignoring her friend George, who tells her it will only lead to her "getting kicked in the heart" ("The Other Side of the Tracks (Reprise)").
+Her first conquest is old, rich banker Mr. Pinchley, who is the "meanest, nastiest, and stingiest man in town" who refuses to help the poor. After Belle gets him to look at himself, Mr. Pinchley decides he no longer wants to be hated. Belle agrees to help him, and he wins the love of his son, and the citizens of Drifter's Row due to his generosity ("Deep Down Inside"). He shows her a gun, telling her that he was going to kill himself for his birthday, and that now, because of her, he won't. He asks Belle to marry him, and, as it will award her with wealth, culture, and social position, she accepts. When she gives him a hug, the gun accidentally goes off, killing him. Arrested and put on trial for murder, she meets theatrical producers Benny and Bernie Buchsbaum and they advise her to become a star ("Be a Performer"). With Noble (who is now attending Harvard and Yale) helping her, she is acquitted and becomes a famous vaudeville performer with her own signature number ("Dimples") and no talent.
+Benny and Bernie fire her when they get a new star, and she is forced to become a camera girl at a club. There, she discovers Noble's mother is forcing him to marry Ramona, his wealthy friend. Devastated, she runs off. Then, the grand Val du Val makes his entrance and performs his sexually implicit song ("Boom-Boom") with his "Val du Val-ettes". Deciding she has nothing left to live for, she prepares to jump off the roof. Val du Val notices this and prevents her from jumping, and leaves her in the hands of the club's owner. The owner is revealed to be George, who charms her ("I've Got Your Number") and gets her pregnant.
+At a party during World War I, she meets and marries near-sighted soldier Fred Poitrine, who mistakes her pregnant condition for excess weight ("Real Live Girl"). Fred is shipped off to France immediately after they marry, and soon dies in action from a serious digit wound after his finger gets caught in a typewriter. Belle has her baby and discovers that Noble is in trouble in France. She leaves the baby to her mother, quickly travels to France and, after failing to find Noble, stays to cheer up the troops with the help of some willing girls ("Real Live Girl (Reprise)"). She then finds Val du Val has been left by his lover and now has amnesia. Belle uses the "booms" of the cannons to help him remember ("Boom-Boom (Reprise)"). His memory returns and they decide to marry. However, Noble has also arrived and Belle decides to marry him instead. When Val returns, she informs him of this, but he believes she "jilted" him like his old girlfriend and loses his memory again. Remembering how Val saved her life, she marries Val and tells Noble she no longer loves him ("Finale Act I: Boom-Boom").
+
+Act II
+Five …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is in Philadelphia, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Little Me (musical)](https://en.wikipedia.org/wiki/Little_Me_%28musical%29) (CC BY-SA).

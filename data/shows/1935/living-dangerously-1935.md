@@ -1,25 +1,244 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318312"
 title: "Living Dangerously"
 slug: "living-dangerously-1935"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1935-01-12"
-closing_date: null
-preview_date: null
-performances: 9
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1935-01-12"
+  closing: null
+counts:
+  previews: null
+  performances: 9
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1935-01-12"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sir George Parker, K.C."
+      performer: "A P Kaye"
+      person_id: "302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Tottenham"
+      performer: "Alf Helton"
+      person_id: "2830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir. James Bolton"
+      performer: "Arthur W Rowe"
+      person_id: "7372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective Inspector Webster"
+      performer: "Boyd Davis"
+      person_id: "12537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "H. Ashley Montague"
+      performer: "Charles Esdale"
+      person_id: "16258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "H.A.C. Tomlinson"
+      performer: "Charles Martin"
+      person_id: "16700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Norton"
+      performer: "Conway Tearle"
+      person_id: "19656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Lingard"
+      performer: "Frank Kingdon"
+      person_id: "35637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Guy Wells"
+      performer: "Fuller Mellish"
+      person_id: "37236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Annerley"
+      performer: "Gertrude Maitland"
+      person_id: "40298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Winthrop"
+      performer: "Guy Standing"
+      person_id: "42380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ashton Barnes"
+      performer: "Jack Daniels"
+      person_id: "50178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Logan"
+      performer: "John Bramall"
+      person_id: "56954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Garrett Gale"
+      performer: "John Harrington"
+      person_id: "57663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Lloyd, K.C."
+      performer: "Kenneth Hunter"
+      person_id: "63362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Courtney Williams"
+      performer: "Neville Percy"
+      person_id: "84477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Pryor"
+      performer: "Percy Waram"
+      person_id: "88897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen"
+      performer: "Phoebe Foster"
+      person_id: "89968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Barnaby Rutland"
+      performer: "Reginald Carrington"
+      person_id: "92027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vera Kennedy"
+      performer: "Reneé Gadd"
+      person_id: "92239"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
+    - department: "design"
+      role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Living Dangerously
@@ -34,8 +253,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 9 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -62,7 +287,15 @@ sources:
 | Sir. James Bolton | Arthur W Rowe |
 | Vera Kennedy | Reneé Gadd |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -82,25 +315,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Reginald Simpson |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

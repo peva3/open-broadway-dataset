@@ -1,25 +1,317 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315097"
 title: "A Party"
 slug: "a-party-1933"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1933-08-23"
-closing_date: null
-preview_date: null
-performances: 45
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Playhouse Theatre"
-  city: "New York"
-  id: "5301"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1933-08-23"
+  closing: null
+counts:
+  previews: null
+  performances: 45
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Playhouse Theatre"
+      city: "New York"
+      start: "1933-08-23"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Guest at the Party"
+      performer: "Arthur Porter"
+      person_id: "7243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betsy Culp"
+      performer: "Betsy Culp"
+      person_id: "10384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lily"
+      performer: "Betty Linley"
+      person_id: "10699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eva"
+      performer: "Brenda Forbes"
+      person_id: "12713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecilia Loftus"
+      performer: "Cecilia Loftus"
+      person_id: "15671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Fargeon"
+      performer: "Charles Dalton"
+      person_id: "16147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at the Party"
+      performer: "Dan Thew Wright"
+      person_id: "20756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnnie McLewis"
+      performer: "E H Bender"
+      person_id: "26100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clutter"
+      performer: "Edward Broadley"
+      person_id: "27725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Philip Bay-Clender"
+      performer: "Edward Crandall"
+      person_id: "27791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at the Party"
+      performer: "Elizabeth Dewing"
+      person_id: "29541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at the Party"
+      performer: "Florence Pierson"
+      person_id: "34207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at the Party"
+      performer: "Helen Glenn"
+      person_id: "45222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Ellerton"
+      performer: "J W Austin"
+      person_id: "49800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Lynch"
+      performer: "Jane Corcoran"
+      person_id: "52522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Fowle"
+      performer: "Kenneth Treseder"
+      person_id: "63462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leo Beers"
+      performer: "Leo Beers"
+      person_id: "66036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miranda Clayfoot"
+      performer: "Lora Baxter"
+      person_id: "68499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucille Manners"
+      performer: "Lucille Manners"
+      person_id: "69917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice"
+      performer: "Margaret Anderson"
+      person_id: "72272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Bay-Clender"
+      performer: "Margot Stevenson"
+      person_id: "72895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at the Party"
+      performer: "Mary Heberden"
+      person_id: "75857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria Mumford"
+      performer: "May Marshall"
+      person_id: "77718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. MacDonald"
+      performer: "Patrick Campbell"
+      person_id: "82798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Mumford"
+      performer: "Nelly Malcolm"
+      person_id: "84379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fay Strube"
+      performer: "Olive Reeves Smith"
+      person_id: "85913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Widdy"
+      performer: "Paddy Reynolds"
+      person_id: "86549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harley Angel"
+      performer: "Reginald Carrington"
+      person_id: "92027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest at the Party"
+      performer: "Storrs Haynes"
+      person_id: "101787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Powys"
+      performer: "Wilfred Jessop"
+      person_id: "109875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esme Riddle"
+      performer: "Winifred Harris"
+      person_id: "111958"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "scenic designer"
+      name: "Livingston Platt"
+      person_id: "68124"
+  producers:
+    - role: "producer"
+      name: "Samuel Nirdlinger"
+      person_id: "98396"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # A Party
@@ -34,8 +326,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 45 |
-| Theatre | Playhouse Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Playhouse Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +349,13 @@ sources:
 | Eva | Brenda Forbes |
 | Fay Strube | Olive Reeves Smith |
 | Gloria Mumford | May Marshall |
-| Guest at the Party | Arthur Porter, Dan Thew Wright, Elizabeth Dewing, Florence Pierson, Helen Glenn, Mary Heberden, Storrs Haynes |
+| Guest at the Party | Storrs Haynes |
+| Guest at the Party | Dan Thew Wright |
+| Guest at the Party | Elizabeth Dewing |
+| Guest at the Party | Florence Pierson |
+| Guest at the Party | Helen Glenn |
+| Guest at the Party | Arthur Porter |
+| Guest at the Party | Mary Heberden |
 | Harley Angel | Reginald Carrington |
 | Johnnie McLewis | E H Bender |
 | Lady Bay-Clender | Margot Stevenson |
@@ -67,7 +371,19 @@ sources:
 | Sir Philip Bay-Clender | Edward Crandall |
 | Widdy | Paddy Reynolds |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -81,25 +397,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Samuel Nirdlinger |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Ivor Novello |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

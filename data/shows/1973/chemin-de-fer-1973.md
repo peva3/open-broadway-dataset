@@ -1,25 +1,260 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323537"
 title: "Chemin de Fer"
 slug: "chemin-de-fer-1973"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1973-11-26"
-closing_date: "1974-02-16"
-preview_date: null
-performances: 42
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1973-11-26"
+  closing: "1974-02-16"
+counts:
+  previews: null
+  performances: 42
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1973-11-26"
+      end: "1974-02-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Germal"
+      performer: "Bill Moor"
+      person_id: "11217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecille"
+      performer: "Bonnie Gallup"
+      person_id: "12415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sophie"
+      performer: "\"US\" Charlotte Moore"
+      person_id: "17353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belgence"
+      performer: "Curt Karibalis"
+      person_id: "20112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coustouillu"
+      performer: "David Dukes"
+      person_id: "21685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madeleine"
+      performer: "Ellen Tovatt"
+      person_id: "30018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hubertin"
+      performer: "George Ede"
+      person_id: "38666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Etienne"
+      performer: "George Pentecost"
+      person_id: "39236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Planteloup"
+      performer: "John Glover"
+      person_id: "57566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fedot"
+      performer: "John McMartin"
+      person_id: "58130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lapige"
+      performer: "Merwin Goldsmith"
+      person_id: "78323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mover / Deliveryman"
+      performer: "Nicholas Hormann"
+      person_id: "84577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Auguste"
+      performer: "Peter Friedman"
+      person_id: "89159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francine"
+      performer: "Rachel Roberts"
+      person_id: "90869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Secretary"
+      performer: "Ralph Drischell"
+      person_id: "91046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chanal"
+      performer: "Richard Venture"
+      person_id: "93218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecille"
+      performer: "Robin Pearson Rose"
+      person_id: "95165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mover / Deliveryman"
+      performer: "Thomas A Stewart"
+      person_id: "104329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mover / Deliveryman"
+      performer: "Valentine Mayer"
+      person_id: "106562"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Bernardo Segall"
+      person_id: "9716"
+    - department: "direction"
+      role: "director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "design"
+      role: "wig designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "costume designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Louis Pulvino"
+      person_id: "69231"
+    - role: "production stage manager"
+      name: "Murray Gitlin"
+      person_id: "83035"
+    - role: "assistant stage manager"
+      name: "Val Mayer"
+      person_id: "106533"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Chemin de Fer
@@ -34,8 +269,14 @@ sources:
 | Previewed from | — |
 | Closed | 1974-02-16 |
 | Performances | 42 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +284,8 @@ sources:
 | --- | --- |
 | Auguste | Peter Friedman |
 | Belgence | Curt Karibalis |
-| Cecille | Bonnie Gallup, Robin Pearson Rose |
+| Cecille | Bonnie Gallup |
+| Cecille | Robin Pearson Rose |
 | Chanal | Richard Venture |
 | Coustouillu | David Dukes |
 | Etienne | George Pentecost |
@@ -53,12 +295,18 @@ sources:
 | Hubertin | George Ede |
 | Lapige | Merwin Goldsmith |
 | Madeleine | Ellen Tovatt |
-| Mover / Deliveryman | Nicholas Hormann, Thomas A Stewart, Valentine Mayer |
+| Mover / Deliveryman | Thomas A Stewart |
+| Mover / Deliveryman | Valentine Mayer |
+| Mover / Deliveryman | Nicholas Hormann |
 | Planteloup | John Glover |
 | Police Secretary | Ralph Drischell |
 | Sophie | "US" Charlotte Moore |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -100,6 +348,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Murray Gitlin |
 | stage manager | Louis Pulvino |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -110,17 +362,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Van Williams |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,639 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4607"
 title: "Follow Thru"
 slug: "follow-thru-1929"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1929-01-09"
-closing_date: "1929-12-21"
-preview_date: null
-performances: 401
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Chanin's 46th Street Theatre"
-  city: "New York"
-  id: "6996"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1929-01-09"
+  closing: "1929-12-21"
+counts:
+  previews: null
+  performances: 401
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Chanin's 46th Street Theatre"
+      city: "New York"
+      start: "1929-01-09"
+      end: "1929-12-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mr. Manning"
+      performer: "Al Downing"
+      person_id: "1561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Anita Pam"
+      person_id: "5147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Ann Lomax"
+      person_id: "5339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Arlyne White"
+      person_id: "6628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mac\" Moore"
+      performer: "Arthur Aylesworth"
+      person_id: "6830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Arthur Bryan"
+      person_id: "6880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "Arthur Craig"
+      person_id: "6934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Bodil Lund"
+      person_id: "12362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Country Club Boy"
+      performer: "Carrick Douglas"
+      person_id: "15080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Christine Ecklund"
+      person_id: "17917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Claire Joyce"
+      person_id: "18364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virginia"
+      performer: "Constance Lane"
+      person_id: "19577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Dody Donnelly"
+      person_id: "23705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas Darcy \"Dinty\" Moore"
+      performer: "Don Tomkins"
+      person_id: "24123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Dorothea Dunn"
+      person_id: "24801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olive"
+      performer: "Dorothy Christie"
+      person_id: "24947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Dorothy Day"
+      person_id: "24997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Drucilla Strain"
+      person_id: "25850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Bascomb"
+      performer: "Edith Campbell"
+      person_id: "27027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Elaine Lank"
+      person_id: "28898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Molly"
+      performer: "Eleanor Powell"
+      person_id: "29134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Ethel Lawrence"
+      person_id: "32094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Firlie Banks"
+      person_id: "33785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin Bascomb"
+      performer: "Frank Kingdon"
+      person_id: "35637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Fred Kuhnly"
+      person_id: "36506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Fred Murray"
+      person_id: "36565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Gordon Merrick"
+      person_id: "41319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Harry Moore"
+      person_id: "44251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Herbert Rothwell"
+      person_id: "46707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Hilda Burkhart"
+      person_id: "46975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lora Moore"
+      performer: "Irene Delroy"
+      person_id: "48428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Irene Hamlin"
+      person_id: "48459"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Irene Warner"
+      person_id: "48579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Irene Warner"
+      person_id: "48580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Martin"
+      performer: "Jack Haley"
+      person_id: "50298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Country Club Boy"
+      performer: "Jack Lawrence"
+      person_id: "50406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Jane Brown"
+      person_id: "52492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Jerry White"
+      person_id: "55047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Jocelyn Lyle"
+      person_id: "56169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry Downs"
+      performer: "John Barker"
+      person_id: "56841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "John Hammond"
+      person_id: "57648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "John McCahill"
+      person_id: "58093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J.C. Effingham"
+      performer: "John Sheehan"
+      person_id: "58544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "Joseph Evans"
+      person_id: "59577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Katharine Cornell"
+      person_id: "62156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Katherine Cornell"
+      person_id: "62228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth Van Horn"
+      performer: "Madeline Cameron"
+      person_id: "71296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Margaret Banks"
+      person_id: "72284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Babs Bascomb"
+      performer: "Margaret Lee"
+      person_id: "72519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Marguerite Kennedy"
+      person_id: "72964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Maurice Siegel"
+      person_id: "77228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Mildred Stevens"
+      person_id: "79892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Mildred Webb"
+      person_id: "79921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Minerva Wilson"
+      person_id: "80247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Mortimer O'Brien"
+      person_id: "81918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Ned Lynn"
+      person_id: "84050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Country Club Boy"
+      performer: "Oscar Ellinger"
+      person_id: "86218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve"
+      performer: "Paul Howard"
+      person_id: "87704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Paul Mann"
+      person_id: "87809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Phil Farley"
+      person_id: "89570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Philip King"
+      person_id: "89760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Renee Vilon"
+      person_id: "92234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "Richard Neely"
+      person_id: "93003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Richard Renaud"
+      person_id: "93081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Ruth Kent"
+      person_id: "97253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Samuel Quinn"
+      person_id: "98403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Sherry Pelham"
+      person_id: "99830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Country Club Boy"
+      performer: "WE Critzer"
+      person_id: "108668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman"
+      performer: "William Sahner"
+      person_id: "111444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Glenna"
+      performer: "Yvonne Grey"
+      person_id: "112415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angie Howard"
+      performer: "Zelma O'Neal"
+      person_id: "112559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Zilpha De+Witt"
+      person_id: "112592"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Alfred Goodman"
+      person_id: "2946"
+    - department: "direction"
+      role: "choreographer"
+      name: "Bobby Connolly"
+      person_id: "12262"
+    - department: "direction"
+      role: "director (book direction)"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "technical director"
+      name: "George Dunlap"
+      person_id: "38633"
+    - department: "design"
+      role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers:
+    - role: "producer"
+      name: "Laurence Schwab"
+      person_id: "65142"
+  crew:
+    - role: "assistant stage manager"
+      name: "Arthur Appel"
+      person_id: "6822"
+    - role: "stage manager"
+      name: "Edwin Saulpaugh"
+      person_id: "28575"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Follow Thru (musical)"
+  url: "https://en.wikipedia.org/wiki/Follow_Thru_%28musical%29"
+  pageid: 18604828
+  match_score: 13
+  summary: "Follow Thru is a musical comedy with book by B. G. DeSylva and Laurence Schwab, lyrics by B. G. DeSylva and Lew Brown, and music by Ray Henderson.\nProduced by Laurence Schwab and Frank Mandel, the Broadway production opened on January 9, 1929 at the Chanin's 46th St. Theatre and ran through December 21, 1929 for a total run of 401 performances. The show was directed by Edgar MacGregor, choreographed by Bobby Connolly, and used set designs by Donald Oenslager. The cast included Lilian Bond,  Jack Haley, Zelma O’Neal, John Barker and Eleanor Powell.\nCalled “a musical slice of country club life”, the plot involved a golf match at a country club. This was the first Broadway success for Eleanor Powell. The show produced several songs that are now standards, including “Button Up Your Overcoat”, “My Lucky Star”, and “I Want to be Bad”."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Follow Thru
 
 *Original musical · opened 09 January 1929 at the Chanin's 46th Street Theatre, New York*
+
+## Summary
+
+Follow Thru is a musical comedy with book by B. G. DeSylva and Laurence Schwab, lyrics by B. G. DeSylva and Lew Brown, and music by Ray Henderson.
+Produced by Laurence Schwab and Frank Mandel, the Broadway production opened on January 9, 1929 at the Chanin's 46th St. Theatre and ran through December 21, 1929 for a total run of 401 performances. The show was directed by Edgar MacGregor, choreographed by Bobby Connolly, and used set designs by Donald Oenslager. The cast included Lilian Bond,  Jack Haley, Zelma O’Neal, John Barker and Eleanor Powell.
+Called “a musical slice of country club life”, the plot involved a golf match at a country club. This was the first Broadway success for Eleanor Powell. The show produced several songs that are now standards, including “Button Up Your Overcoat”, “My Lucky Star”, and “I Want to be Bad”.
 
 ## Run
 
@@ -34,8 +643,14 @@ sources:
 | Previewed from | — |
 | Closed | 1929-12-21 |
 | Performances | 401 |
-| Theatre | Chanin's 46th Street Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Chanin's 46th Street Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,14 +659,65 @@ sources:
 | "Mac" Moore | Arthur Aylesworth |
 | Angie Howard | Zelma O'Neal |
 | Babs Bascomb | Margaret Lee |
-| Country Club Boy | Carrick Douglas, Jack Lawrence, Oscar Ellinger, WE Critzer |
-| Ensemble/Other Roles | Arlyne White, Arthur Bryan, Bodil Lund, Claire Joyce, Dorothea Dunn, Dorothy Day, Drucilla Strain, Ethel Lawrence, Firlie Banks, Fred Kuhnly, Fred Murray, Gordon Merrick, Harry Moore, Herbert Rothwell, Irene Warner, Jane Brown, Jerry White, Jocelyn Lyle, John Hammond, John McCahill, Katharine Cornell, Maurice Siegel, Mortimer O'Brien, Ned Lynn, Paul Mann, Phil Farley, Philip King, Richard Renaud, Ruth Kent, Samuel Quinn, Sherry Pelham, Zilpha De+Witt |
-| Gentleman | Arthur Craig, Joseph Evans, Richard Neely, William Sahner |
+| Country Club Boy | WE Critzer |
+| Country Club Boy | Carrick Douglas |
+| Country Club Boy | Jack Lawrence |
+| Country Club Boy | Oscar Ellinger |
+| Ensemble/Other Roles | Zilpha De+Witt |
+| Ensemble/Other Roles | Bodil Lund |
+| Ensemble/Other Roles | Claire Joyce |
+| Ensemble/Other Roles | Dorothea Dunn |
+| Ensemble/Other Roles | Dorothy Day |
+| Ensemble/Other Roles | Drucilla Strain |
+| Ensemble/Other Roles | Ethel Lawrence |
+| Ensemble/Other Roles | Firlie Banks |
+| Ensemble/Other Roles | Fred Kuhnly |
+| Ensemble/Other Roles | Fred Murray |
+| Ensemble/Other Roles | Gordon Merrick |
+| Ensemble/Other Roles | Harry Moore |
+| Ensemble/Other Roles | Herbert Rothwell |
+| Ensemble/Other Roles | Irene Warner |
+| Ensemble/Other Roles | Jane Brown |
+| Ensemble/Other Roles | Jerry White |
+| Ensemble/Other Roles | Jocelyn Lyle |
+| Ensemble/Other Roles | John Hammond |
+| Ensemble/Other Roles | John McCahill |
+| Ensemble/Other Roles | Katharine Cornell |
+| Ensemble/Other Roles | Arlyne White |
+| Ensemble/Other Roles | Arthur Bryan |
+| Ensemble/Other Roles | Maurice Siegel |
+| Ensemble/Other Roles | Mortimer O'Brien |
+| Ensemble/Other Roles | Ned Lynn |
+| Ensemble/Other Roles | Paul Mann |
+| Ensemble/Other Roles | Phil Farley |
+| Ensemble/Other Roles | Philip King |
+| Ensemble/Other Roles | Richard Renaud |
+| Ensemble/Other Roles | Ruth Kent |
+| Ensemble/Other Roles | Samuel Quinn |
+| Ensemble/Other Roles | Sherry Pelham |
+| Gentleman | William Sahner |
+| Gentleman | Joseph Evans |
+| Gentleman | Arthur Craig |
+| Gentleman | Richard Neely |
 | Glenna | Yvonne Grey |
 | J.C. Effingham | John Sheehan |
 | Jack Martin | Jack Haley |
 | Jerry Downs | John Barker |
-| Lady | Anita Pam, Ann Lomax, Christine Ecklund, Dody Donnelly, Elaine Lank, Hilda Burkhart, Irene Hamlin, Irene Warner, Katherine Cornell, Margaret Banks, Marguerite Kennedy, Mildred Stevens, Mildred Webb, Minerva Wilson, Renee Vilon |
+| Lady | Christine Ecklund |
+| Lady | Dody Donnelly |
+| Lady | Elaine Lank |
+| Lady | Hilda Burkhart |
+| Lady | Irene Hamlin |
+| Lady | Irene Warner |
+| Lady | Anita Pam |
+| Lady | Ann Lomax |
+| Lady | Katherine Cornell |
+| Lady | Margaret Banks |
+| Lady | Marguerite Kennedy |
+| Lady | Mildred Stevens |
+| Lady | Mildred Webb |
+| Lady | Minerva Wilson |
+| Lady | Renee Vilon |
 | Lora Moore | Irene Delroy |
 | Martin Bascomb | Frank Kingdon |
 | Molly | Eleanor Powell |
@@ -63,7 +729,11 @@ sources:
 | Thomas Darcy "Dinty" Moore | Don Tomkins |
 | Virginia | Constance Lane |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -100,6 +770,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Arthur Appel |
 | stage manager | Edwin Saulpaugh |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -107,17 +781,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | alfred goodman's musical ensemble | Max Weiser |
 | bookwriter | Laurence Schwab |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Follow Thru (musical)](https://en.wikipedia.org/wiki/Follow_Thru_%28musical%29) (CC BY-SA).

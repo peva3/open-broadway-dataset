@@ -1,31 +1,176 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3505"
 title: "Beyond the Fringe"
 slug: "beyond-the-fringe-1962"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1962-10-27"
-closing_date: "1964-05-30"
-preview_date: null
-performances: 667
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "National Theatre"
-  city: "Washington"
-  id: "5259"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1962-10-27"
+  closing: "1964-05-30"
+counts:
+  previews: null
+  performances: 667
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "National Theatre"
+        city: "Washington"
+        start: "1962-10-27"
+        end: "1964-05-30"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Alan Bennett"
+      person_id: "1761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "\"i\" Alan Bennett"
+      person_id: "1762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Brendan Burke"
+      person_id: "12733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dudley Moore"
+      person_id: "25888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Hugh Alexander"
+      person_id: "47634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jonathan Miller"
+      person_id: "59170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Peter Cook"
+      person_id: "89076"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+  producers:
+    - role: "producer (original producer)"
+      name: "Nine O'Clock Theatre"
+      person_id: "84997"
+    - role: "producer (by arrangement with)"
+      name: "William Donaldson"
+      person_id: "110507"
+  crew:
+    - role: "production stage manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "assistant stage manager"
+      name: "Brendan Burke"
+      person_id: "12733"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Beyond the Fringe"
+  url: "https://en.wikipedia.org/wiki/Beyond_the_Fringe"
+  pageid: 46229
+  match_score: 7
+  summary: "Beyond the Fringe is a British comedy stage revue written and performed by Alan Bennett, Peter Cook, Jonathan Miller and Dudley Moore. It debuted at the 1960 Edinburgh Festival and went on to play in London's West End and then in America, both on tour and on New York's Broadway in the early 1960s. Hugely successful, it is widely regarded as central to the \"satire boom\", the rise of satirical comedy in 1960s Britain."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Beyond the Fringe
 
 *Original production · opened 27 October 1962 at the National Theatre, Washington*
+
+## Summary
+
+Beyond the Fringe is a British comedy stage revue written and performed by Alan Bennett, Peter Cook, Jonathan Miller and Dudley Moore. It debuted at the 1960 Edinburgh Festival and went on to play in London's West End and then in America, both on tour and on New York's Broadway in the early 1960s. Hugely successful, it is widely regarded as central to the "satire boom", the rise of satirical comedy in 1960s Britain.
 
 ## Run
 
@@ -35,16 +180,40 @@ sources:
 | Previewed from | — |
 | Closed | 1964-05-30 |
 | Performances | 667 |
-| Theatre | National Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| National Theatre | Washington | 1962-10-27 | 1964-05-30 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | "i" Alan Bennett, Alan Bennett, Brendan Burke, Dudley Moore, Hugh Alexander, Jonathan Miller, Peter Cook |
+| Performer | Brendan Burke |
+| Performer | Alan Bennett |
+| Performer | "i" Alan Bennett |
+| Performer | Dudley Moore |
+| Performer | Hugh Alexander |
+| Performer | Jonathan Miller |
+| Performer | Peter Cook |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -78,6 +247,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Brendan Burke |
 | production stage manager | Alan Hall |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -89,18 +262,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | settings | John Wyckham |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is in Washington, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Beyond the Fringe](https://en.wikipedia.org/wiki/Beyond_the_Fringe) (CC BY-SA).

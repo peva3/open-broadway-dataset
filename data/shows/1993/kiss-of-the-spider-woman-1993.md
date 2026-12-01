@@ -1,30 +1,921 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5475"
 title: "Kiss of the Spider Woman"
 slug: "kiss-of-the-spider-woman-1993"
+aliases:
+  - "El beso de la mujer arana (Spanish title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1993-05-03"
-closing_date: "1995-07-01"
-preview_date: null
-performances: 904
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1993-05-03"
+  closing: "1995-07-01"
+counts:
+  previews: null
+  performances: 904
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1993-05-03"
+      end: "1995-07-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Valentin"
+      performer: "Anthony Crivello"
+      person_id: "6152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Aurelio Padron"
+      person_id: "7764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Molina"
+      performer: "Brent Carver"
+      person_id: "12755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spider Woman/Aurora"
+      performer: "Chita Rivera"
+      person_id: "17643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Colton Green"
+      person_id: "19389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prisoner"
+      performer: "Dan O'Grady"
+      person_id: "20717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Darius de Haas"
+      person_id: "21281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spider Woman / Aurora"
+      performer: "Dorothy Stanley"
+      person_id: "25408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Gary Schwartz"
+      person_id: "37762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gregory Mitchell"
+      person_id: "41993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Warden"
+      performer: "Herndon Lackey"
+      person_id: "46885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabriel"
+      performer: "Jerry Christakos"
+      person_id: "54902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prisoner"
+      performer: "John Norman Thomas"
+      person_id: "58244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Joshua Finkel"
+      person_id: "60352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prisoner"
+      performer: "Keith McDaniel"
+      person_id: "63001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marta"
+      performer: "Kirsti Carnahan"
+      person_id: "63948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Molina's Mother"
+      performer: "Lorraine Foreman"
+      person_id: "68726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Molina's Mother"
+      performer: "Merle Louise"
+      person_id: "78268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcos"
+      performer: "Michael McCormick"
+      person_id: "78958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esteban"
+      performer: "Philip Hernández"
+      person_id: "89744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aurora's Man"
+      performer: "Raymond Rodriguez"
+      person_id: "91789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aurora's Man"
+      performer: "Robert Montano"
+      person_id: "94561"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "dance music arranger"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "lyricist"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "music"
+      role: "composer"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "orchestrator"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "conductor"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "direction"
+      role: "technical director"
+      name: "Don Finlayson"
+      person_id: "23960"
+    - department: "direction"
+      role: "director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "assistant choreographer (for mr. marshall)"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "direction"
+      role: "assistant choreographer (for mr. paterson)"
+      name: "Kim Blank"
+      person_id: "63782"
+    - department: "direction"
+      role: "choreographer (additional choreography)"
+      name: "Rob Marshall"
+      person_id: "93609"
+    - department: "direction"
+      role: "choreographer"
+      name: "Vincent Paterson"
+      person_id: "107457"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Chris Jordan"
+      person_id: "17722"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Craig Clipper"
+      person_id: "19962"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Domingo Rodriguez"
+      person_id: "23865"
+    - department: "design"
+      role: "costume designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "lighting designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jerome Sirlin"
+      person_id: "54844"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Joseph Saint"
+      person_id: "59990"
+    - department: "design"
+      role: "ms. williams' makeup designer and artist"
+      name: "Kate Best"
+      person_id: "61989"
+    - department: "design"
+      role: "sound designer"
+      name: "Martin Levan"
+      person_id: "75302"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Peter West"
+      person_id: "89473"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Robert Jackson"
+      person_id: "94297"
+  producers:
+    - role: "producer"
+      name: "Inc. Livent"
+      person_id: "68120"
+  crew:
+    - role: "production stage manager"
+      name: "Beverley Randolph"
+      person_id: "10917"
+    - role: "assistant stage manager"
+      name: "Bonnie Metzgar"
+      person_id: "12436"
+    - role: "stage manager"
+      name: "Michael Pule"
+      person_id: "79082"
+  orchestra:
+    - instrument: "viola ii"
+      performer: "Ann Barak"
+      person_id: "5191"
+      chair: null
+    - instrument: "cello"
+      performer: "Caryl Paisner"
+      person_id: "15221"
+      chair: null
+    - instrument: "1st trumpet"
+      performer: "Jeffrey Kievit"
+      person_id: "54311"
+      chair: null
+    - instrument: "keyboard i"
+      performer: "Jeffrey Saver"
+      person_id: "54344"
+      chair: null
+    - instrument: "bass"
+      performer: "John Babich"
+      person_id: "56820"
+      chair: null
+    - instrument: "drums"
+      performer: "John Redsecker"
+      person_id: "58415"
+      chair: null
+    - instrument: "viola iv"
+      performer: "Katherine Sinsabaugh"
+      person_id: "62385"
+      chair: null
+    - instrument: "2nd trumpet"
+      performer: "Larry Lunetta"
+      person_id: "64746"
+      chair: null
+    - instrument: "percussion"
+      performer: "Mark Sherman"
+      person_id: "74800"
+      chair: null
+    - instrument: "viola iii"
+      performer: "Maxine Roach"
+      person_id: "77505"
+      chair: null
+    - instrument: "trombone"
+      performer: "Porter Poindexter"
+      person_id: "90350"
+      chair: null
+    - instrument: "viola i"
+      performer: "Susan Follari"
+      person_id: "102086"
+      chair: null
+    - instrument: "french horn"
+      performer: "Susan Panny"
+      person_id: "102156"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1993-04-25"
+  last_week: "1995-07-02"
+  weeks: 102
+  total_gross: 38379399
+  total_attendance: 779976
+  total_performances: 800
+  average_ticket: 49.21
+  average_capacity_pct: 84.5
+  best_week: "1995-01-01"
+  best_week_gross: 555460
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1993-04-25"
+      gross: 313832
+      attendance: 7904
+      capacity_pct: 87.36
+      performances: 0
+    - week: "1993-05-02"
+      gross: 314868
+      attendance: 8108
+      capacity_pct: 89.61
+      performances: 0
+    - week: "1993-05-09"
+      gross: 310635
+      attendance: 6175
+      capacity_pct: 68.25
+      performances: 8
+    - week: "1993-05-16"
+      gross: 371682
+      attendance: 7940
+      capacity_pct: 87.75
+      performances: 8
+    - week: "1993-05-23"
+      gross: 450295
+      attendance: 8678
+      capacity_pct: 95.91
+      performances: 8
+    - week: "1993-05-30"
+      gross: 414540
+      attendance: 8565
+      capacity_pct: 94.66
+      performances: 8
+    - week: "1993-06-06"
+      gross: 406498
+      attendance: 8283
+      capacity_pct: 91.55
+      performances: 8
+    - week: "1993-06-13"
+      gross: 492610
+      attendance: 9192
+      capacity_pct: 101.59
+      performances: 8
+    - week: "1993-06-20"
+      gross: 491194
+      attendance: 9167
+      capacity_pct: 101.32
+      performances: 8
+    - week: "1993-06-27"
+      gross: 500360
+      attendance: 9126
+      capacity_pct: 100.86
+      performances: 8
+    - week: "1993-07-04"
+      gross: 473501
+      attendance: 9002
+      capacity_pct: 99.49
+      performances: 8
+    - week: "1993-07-11"
+      gross: 446229
+      attendance: 8708
+      capacity_pct: 96.24
+      performances: 8
+    - week: "1993-07-18"
+      gross: 462843
+      attendance: 8925
+      capacity_pct: 98.64
+      performances: 8
+    - week: "1993-07-25"
+      gross: 462263
+      attendance: 8899
+      capacity_pct: 98.35
+      performances: 8
+    - week: "1993-08-01"
+      gross: 472296
+      attendance: 8989
+      capacity_pct: 99.35
+      performances: 8
+    - week: "1993-08-08"
+      gross: 473999
+      attendance: 9021
+      capacity_pct: 99.7
+      performances: 8
+    - week: "1993-08-15"
+      gross: 479647
+      attendance: 9140
+      capacity_pct: 101.02
+      performances: 8
+    - week: "1993-08-22"
+      gross: 480646
+      attendance: 9154
+      capacity_pct: 101.17
+      performances: 8
+    - week: "1993-08-29"
+      gross: 460450
+      attendance: 8917
+      capacity_pct: 98.55
+      performances: 8
+    - week: "1993-09-05"
+      gross: 455190
+      attendance: 9025
+      capacity_pct: 99.75
+      performances: 8
+    - week: "1993-09-12"
+      gross: 457852
+      attendance: 8942
+      capacity_pct: 98.83
+      performances: 8
+    - week: "1993-09-19"
+      gross: 440746
+      attendance: 8574
+      capacity_pct: 94.76
+      performances: 8
+    - week: "1993-09-26"
+      gross: 483593
+      attendance: 9088
+      capacity_pct: 100.44
+      performances: 8
+    - week: "1993-10-03"
+      gross: 472276
+      attendance: 8914
+      capacity_pct: 98.52
+      performances: 8
+    - week: "1993-10-10"
+      gross: 483228
+      attendance: 9128
+      capacity_pct: 100.88
+      performances: 8
+    - week: "1993-10-17"
+      gross: 495942
+      attendance: 9200
+      capacity_pct: 101.68
+      performances: 8
+    - week: "1993-10-24"
+      gross: 492018
+      attendance: 9109
+      capacity_pct: 100.67
+      performances: 8
+    - week: "1993-10-31"
+      gross: 471019
+      attendance: 8851
+      capacity_pct: 97.82
+      performances: 8
+    - week: "1993-11-07"
+      gross: 442313
+      attendance: 8487
+      capacity_pct: 93.8
+      performances: 8
+    - week: "1993-11-14"
+      gross: 450962
+      attendance: 8621
+      capacity_pct: 95.28
+      performances: 8
+    - week: "1993-11-21"
+      gross: 442776
+      attendance: 8493
+      capacity_pct: 93.87
+      performances: 8
+    - week: "1993-11-28"
+      gross: 488033
+      attendance: 8889
+      capacity_pct: 98.24
+      performances: 8
+    - week: "1993-12-05"
+      gross: 425536
+      attendance: 8093
+      capacity_pct: 89.45
+      performances: 8
+    - week: "1993-12-12"
+      gross: 481172
+      attendance: 9024
+      capacity_pct: 99.73
+      performances: 8
+    - week: "1993-12-19"
+      gross: 382089
+      attendance: 7334
+      capacity_pct: 81.06
+      performances: 8
+    - week: "1993-12-26"
+      gross: 381504
+      attendance: 7787
+      capacity_pct: 86.06
+      performances: 8
+    - week: "1994-01-02"
+      gross: 516754
+      attendance: 9191
+      capacity_pct: 101.58
+      performances: 8
+    - week: "1994-01-09"
+      gross: 343010
+      attendance: 6853
+      capacity_pct: 75.74
+      performances: 8
+    - week: "1994-01-16"
+      gross: 301346
+      attendance: 5930
+      capacity_pct: 65.54
+      performances: 8
+    - week: "1994-01-23"
+      gross: 263969
+      attendance: 5279
+      capacity_pct: 58.34
+      performances: 8
+    - week: "1994-01-30"
+      gross: 267714
+      attendance: 5427
+      capacity_pct: 59.98
+      performances: 8
+    - week: "1994-02-06"
+      gross: 235684
+      attendance: 4914
+      capacity_pct: 54.31
+      performances: 8
+    - week: "1994-02-13"
+      gross: 244350
+      attendance: 4989
+      capacity_pct: 55.14
+      performances: 8
+    - week: "1994-02-20"
+      gross: 318555
+      attendance: 6726
+      capacity_pct: 74.34
+      performances: 8
+    - week: "1994-05-08"
+      gross: 287491
+      attendance: 6324
+      capacity_pct: 69.89
+      performances: 8
+    - week: "1994-05-15"
+      gross: 328177
+      attendance: 7109
+      capacity_pct: 78.57
+      performances: 8
+    - week: "1994-05-22"
+      gross: 338538
+      attendance: 7409
+      capacity_pct: 81.89
+      performances: 8
+    - week: "1994-05-29"
+      gross: 292309
+      attendance: 6516
+      capacity_pct: 72.02
+      performances: 8
+    - week: "1994-06-05"
+      gross: 243845
+      attendance: 5487
+      capacity_pct: 60.64
+      performances: 8
+    - week: "1994-06-12"
+      gross: 298446
+      attendance: 6666
+      capacity_pct: 73.67
+      performances: 8
+    - week: "1994-06-19"
+      gross: 283255
+      attendance: 6289
+      capacity_pct: 69.51
+      performances: 8
+    - week: "1994-07-17"
+      gross: 270951
+      attendance: 6356
+      capacity_pct: 70.25
+      performances: 8
+    - week: "1994-07-24"
+      gross: 299449
+      attendance: 7101
+      capacity_pct: 78.48
+      performances: 8
+    - week: "1994-07-31"
+      gross: 351919
+      attendance: 8618
+      capacity_pct: 95.25
+      performances: 8
+    - week: "1994-08-07"
+      gross: 378281
+      attendance: 9075
+      capacity_pct: 100.3
+      performances: 8
+    - week: "1994-08-14"
+      gross: 424241
+      attendance: 9020
+      capacity_pct: 99.69
+      performances: 8
+    - week: "1994-08-21"
+      gross: 436546
+      attendance: 9148
+      capacity_pct: 101.11
+      performances: 8
+    - week: "1994-08-28"
+      gross: 412404
+      attendance: 8879
+      capacity_pct: 98.13
+      performances: 8
+    - week: "1994-09-04"
+      gross: 410473
+      attendance: 8595
+      capacity_pct: 94.99
+      performances: 8
+    - week: "1994-09-11"
+      gross: 407964
+      attendance: 8564
+      capacity_pct: 94.65
+      performances: 8
+    - week: "1994-09-18"
+      gross: 396131
+      attendance: 8056
+      capacity_pct: 89.04
+      performances: 8
+    - week: "1994-09-25"
+      gross: 414898
+      attendance: 8249
+      capacity_pct: 91.17
+      performances: 8
+    - week: "1994-10-02"
+      gross: 389561
+      attendance: 7909
+      capacity_pct: 87.41
+      performances: 8
+    - week: "1994-10-09"
+      gross: 415388
+      attendance: 8337
+      capacity_pct: 92.14
+      performances: 8
+    - week: "1994-10-16"
+      gross: 423814
+      attendance: 8222
+      capacity_pct: 90.87
+      performances: 8
+    - week: "1994-10-23"
+      gross: 410834
+      attendance: 8078
+      capacity_pct: 89.28
+      performances: 8
+    - week: "1994-10-30"
+      gross: 391013
+      attendance: 7787
+      capacity_pct: 86.06
+      performances: 8
+    - week: "1994-11-06"
+      gross: 365967
+      attendance: 7162
+      capacity_pct: 79.16
+      performances: 8
+    - week: "1994-11-13"
+      gross: 400718
+      attendance: 7681
+      capacity_pct: 84.89
+      performances: 8
+    - week: "1994-11-20"
+      gross: 390820
+      attendance: 7710
+      capacity_pct: 85.21
+      performances: 8
+    - week: "1994-11-27"
+      gross: 465526
+      attendance: 8463
+      capacity_pct: 93.53
+      performances: 8
+    - week: "1994-12-04"
+      gross: 390006
+      attendance: 7293
+      capacity_pct: 80.6
+      performances: 8
+    - week: "1994-12-11"
+      gross: 428702
+      attendance: 8089
+      capacity_pct: 89.4
+      performances: 8
+    - week: "1994-12-18"
+      gross: 399839
+      attendance: 7531
+      capacity_pct: 83.23
+      performances: 8
+    - week: "1994-12-25"
+      gross: 341230
+      attendance: 7106
+      capacity_pct: 78.54
+      performances: 8
+    - week: "1995-01-01"
+      gross: 555460
+      attendance: 9184
+      capacity_pct: 101.5
+      performances: 8
+    - week: "1995-01-08"
+      gross: 420097
+      attendance: 8556
+      capacity_pct: 94.56
+      performances: 8
+    - week: "1995-01-15"
+      gross: 411917
+      attendance: 8391
+      capacity_pct: 92.74
+      performances: 8
+    - week: "1995-01-22"
+      gross: 394234
+      attendance: 8007
+      capacity_pct: 88.49
+      performances: 8
+    - week: "1995-01-29"
+      gross: 383357
+      attendance: 7677
+      capacity_pct: 84.85
+      performances: 8
+    - week: "1995-02-05"
+      gross: 308356
+      attendance: 6184
+      capacity_pct: 68.35
+      performances: 8
+    - week: "1995-02-12"
+      gross: 311946
+      attendance: 5972
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1995-02-19"
+      gross: 419011
+      attendance: 7661
+      capacity_pct: 84.67
+      performances: 8
+    - week: "1995-02-26"
+      gross: 421458
+      attendance: 8625
+      capacity_pct: 95.32
+      performances: 8
+    - week: "1995-03-05"
+      gross: 311197
+      attendance: 6289
+      capacity_pct: 69.51
+      performances: 8
+    - week: "1995-03-12"
+      gross: 344815
+      attendance: 6930
+      capacity_pct: 76.59
+      performances: 8
+    - week: "1995-03-19"
+      gross: 451039
+      attendance: 8788
+      capacity_pct: 97.13
+      performances: 8
+    - week: "1995-03-26"
+      gross: 268334
+      attendance: 6505
+      capacity_pct: 71.89
+      performances: 8
+    - week: "1995-04-02"
+      gross: 267609
+      attendance: 6630
+      capacity_pct: 73.28
+      performances: 8
+    - week: "1995-04-09"
+      gross: 225332
+      attendance: 5663
+      capacity_pct: 62.59
+      performances: 8
+    - week: "1995-04-16"
+      gross: 287781
+      attendance: 6687
+      capacity_pct: 73.91
+      performances: 8
+    - week: "1995-04-23"
+      gross: 331936
+      attendance: 7925
+      capacity_pct: 87.59
+      performances: 8
+    - week: "1995-04-30"
+      gross: 250076
+      attendance: 6120
+      capacity_pct: 67.64
+      performances: 8
+    - week: "1995-05-07"
+      gross: 234143
+      attendance: 5300
+      capacity_pct: 58.58
+      performances: 8
+    - week: "1995-05-14"
+      gross: 200504
+      attendance: 4703
+      capacity_pct: 51.98
+      performances: 8
+    - week: "1995-05-21"
+      gross: 271774
+      attendance: 6039
+      capacity_pct: 66.74
+      performances: 8
+    - week: "1995-05-28"
+      gross: 239369
+      attendance: 5530
+      capacity_pct: 61.12
+      performances: 8
+    - week: "1995-06-04"
+      gross: 186660
+      attendance: 4537
+      capacity_pct: 50.14
+      performances: 8
+    - week: "1995-06-11"
+      gross: 192733
+      attendance: 4372
+      capacity_pct: 48.32
+      performances: 8
+    - week: "1995-06-18"
+      gross: 210120
+      attendance: 5375
+      capacity_pct: 59.41
+      performances: 8
+    - week: "1995-06-25"
+      gross: 240768
+      attendance: 6535
+      capacity_pct: 72.23
+      performances: 8
+    - week: "1995-07-02"
+      gross: 234618
+      attendance: 6201
+      capacity_pct: 68.53
+      performances: 8
+wikipedia:
+  title: "Kiss of the Spider Woman (musical)"
+  url: "https://en.wikipedia.org/wiki/Kiss_of_the_Spider_Woman_%28musical%29"
+  pageid: 7298112
+  match_score: 13
+  summary: "Kiss of the Spider Woman is a musical with music by John Kander, lyrics by Fred Ebb, and a book by Terrence McNally. It is based on the 1976 novel by Manuel Puig. Directed by Harold Prince, the musical had runs in Toronto (1992), the West End (1992-93), and Broadway (1993). It won the 1993 Tony Award for Best Musical, Best Book of a Musical, and Best Original Score, as well as acting awards for all three principals in the cast.\nA film adaptation starring and co-executive produced by Jennifer Lopez and written and directed by Bill Condon premiered at the 2025 Sundance Film Festival on January 26, 2025."
+  plot: "Luis Alberto Molina, a gay window dresser, is in a prison in Argentina, serving his third year of an eight year sentence for corrupting a minor. He lives in a fantasy world to flee the prison life, the torture, fear and humiliation. His fantasies turn mostly around movies, particularly around a vampy diva, Aurora. He loves her in all roles, but one role scares him: the spider woman, who kills with her kiss.\nOne day, a new man is brought into his cell: Valentin Arregui Paz, a Marxist revolutionary, already in a bad state of health after torture. Molina cares for him and tells him of Aurora. But Valentin can't stand Molina and his theatrical fantasies and draws a line on the floor to stop Molina from coming nearer to him. Molina, however, continues talking, mostly to block out the cries of the tortured prisoners, about Aurora and his mother. Valentin at last tells Molina that he (Valentin) is in love with a girl named Marta.\nAgain, Valentin is tortured. Again, Molina has to care for him afterwards. In his fantasies, Aurora is next to him, helping him do so.\nThe prison director announces to Molina that his mother is very ill and that Molina will be allowed to see her on one condition: he must tell them the name of Valentin's girlfriend.\nMolina tells Valentin about a man he loves, a waiter named Gabriel, who does not return his feelings, and the two men cautiously begin to bond. Only a short while afterwards, Molina gets hallucinations and cramps after knowingly eating poisoned food intended for Valentin. He is brought to the hospital ward, talking to his mother and to the Spider Woman. As Molina is brought back, Valentin starts suffering from the same symptoms, also from poisoned food. Molina is afraid that Valentin will be given substances that might make him talk and so protects Valentin from being taken to the hospital.  As Molina nurses him, Valentin asks him to tell him about his movies. Molina is happy to do so; Valentin also shares his fantasies and hopes with Molina.\nMolina is allowed a short telephone conversation with his mother, and he announces to Valentin that he's going to be freed for his good behaviour the next day. Valentin begs him to make a few telephone calls for him. Molina at first refuses, but Valentin persuades him with sex. Molina is brought back the next day, heavily injured. He has been caught in the telephone call, but refuses to tell whom he has phoned. The warden draws his pistol, threatening to shoot him, if he doesn't tell. Molina confesses his love to Valentin and is shot. The scene then shifts to Molina in a heaven-like world, where all of the people in his life are watching his final \"movie.\" The Spider Woman arrives and gives her deadly kiss as the curtain falls."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Kiss of the Spider Woman
 
 *Original musical · opened 03 May 1993 at the Broadhurst Theatre, New York*
+
+## Summary
+
+Kiss of the Spider Woman is a musical with music by John Kander, lyrics by Fred Ebb, and a book by Terrence McNally. It is based on the 1976 novel by Manuel Puig. Directed by Harold Prince, the musical had runs in Toronto (1992), the West End (1992-93), and Broadway (1993). It won the 1993 Tony Award for Best Musical, Best Book of a Musical, and Best Original Score, as well as acting awards for all three principals in the cast.
+A film adaptation starring and co-executive produced by Jennifer Lopez and written and directed by Bill Condon premiered at the 2025 Sundance Film Festival on January 26, 2025.
 
 ## Run
 
@@ -34,29 +925,47 @@ sources:
 | Previewed from | — |
 | Closed | 1995-07-01 |
 | Performances | 904 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Aurora's Man | Raymond Rodriguez, Robert Montano |
-| Ensemble/Other Roles | Aurelio Padron, Colton Green, Gary Schwartz, Joshua Finkel |
+| Aurora's Man | Raymond Rodriguez |
+| Aurora's Man | Robert Montano |
+| Ensemble/Other Roles | Colton Green |
+| Ensemble/Other Roles | Gary Schwartz |
+| Ensemble/Other Roles | Joshua Finkel |
+| Ensemble/Other Roles | Aurelio Padron |
 | Esteban | Philip Hernández |
 | Gabriel | Jerry Christakos |
 | Marcos | Michael McCormick |
 | Marta | Kirsti Carnahan |
 | Molina | Brent Carver |
-| Molina's Mother | Lorraine Foreman, Merle Louise |
-| Performer | Darius de Haas, Gregory Mitchell |
-| Prisoner | Dan O'Grady, John Norman Thomas, Keith McDaniel |
+| Molina's Mother | Lorraine Foreman |
+| Molina's Mother | Merle Louise |
+| Performer | Darius de Haas |
+| Performer | Gregory Mitchell |
+| Prisoner | Dan O'Grady |
+| Prisoner | John Norman Thomas |
+| Prisoner | Keith McDaniel |
 | Spider Woman / Aurora | Dorothy Stanley |
 | Spider Woman/Aurora | Chita Rivera |
 | Valentin | Anthony Crivello |
 | Warden | Herndon Lackey |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -152,16 +1061,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Christopher C Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 102 |
+| First report | 1993-04-25 |
+| Last report | 1995-07-02 |
+| Total gross | $38,379,399 |
+| Paid attendance | 779,976 |
+| Reported performances | 800 |
+| Average ticket | $49.21 |
+| Average capacity | 84.5% |
+| Best week | 1995-01-01 · $555,460 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Luis Alberto Molina, a gay window dresser, is in a prison in Argentina, serving his third year of an eight year sentence for corrupting a minor. He lives in a fantasy world to flee the prison life, the torture, fear and humiliation. His fantasies turn mostly around movies, particularly around a vampy diva, Aurora. He loves her in all roles, but one role scares him: the spider woman, who kills with her kiss.
+One day, a new man is brought into his cell: Valentin Arregui Paz, a Marxist revolutionary, already in a bad state of health after torture. Molina cares for him and tells him of Aurora. But Valentin can't stand Molina and his theatrical fantasies and draws a line on the floor to stop Molina from coming nearer to him. Molina, however, continues talking, mostly to block out the cries of the tortured prisoners, about Aurora and his mother. Valentin at last tells Molina that he (Valentin) is in love with a girl named Marta.
+Again, Valentin is tortured. Again, Molina has to care for him afterwards. In his fantasies, Aurora is next to him, helping him do so.
+The prison director announces to Molina that his mother is very ill and that Molina will be allowed to see her on one condition: he must tell them the name of Valentin's girlfriend.
+Molina tells Valentin about a man he loves, a waiter named Gabriel, who does not return his feelings, and the two men cautiously begin to bond. Only a short while afterwards, Molina gets hallucinations and cramps after knowingly eating poisoned food intended for Valentin. He is brought to the hospital ward, talking to his mother and to the Spider Woman. As Molina is brought back, Valentin starts suffering from the same symptoms, also from poisoned food. Molina is afraid that Valentin will be given substances that might make him talk and so protects Valentin from being taken to the hospital.  As Molina nurses him, Valentin asks him to tell him about his movies. Molina is happy to do so; Valentin also shares his fantasies and hopes with Molina.
+Molina is allowed a short telephone conversation with his mother, and he announces to Valentin that he's going to be freed for his good behaviour the next day. Valentin begs him to make a few telephone calls for him. Molina at first refuses, but Valentin persuades him with sex. Molina is brought back the next day, heavily injured. He has been caught in the telephone call, but refuses to tell whom he has phoned. The warden draws his pistol, threatening to shoot him, if he doesn't tell. Molina confesses his love to Valentin and is shot. The scene then shifts to Molina in a heaven-like world, where all of the people in his life are watching his final "movie." The Spider Woman arrives and gives her deadly kiss as the curtain falls.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Kiss of the Spider Woman (musical)](https://en.wikipedia.org/wiki/Kiss_of_the_Spider_Woman_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

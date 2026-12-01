@@ -1,31 +1,275 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2467"
 title: "The Girl From Nantucket"
 slug: "the-girl-from-nantucket-1945"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1945-11-08"
-closing_date: "1945-11-17"
-preview_date: null
-performances: 12
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Forrest Theatre"
-  city: "Philadelphia"
-  id: "5124"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1945-11-08"
+  closing: "1945-11-17"
+counts:
+  previews: null
+  performances: 12
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Forrest Theatre"
+        city: "Philadelphia"
+        start: "1945-11-08"
+        end: "1945-11-17"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Betty Ellis"
+      performer: "Adelaide Bishop"
+      person_id: "885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Matthew Ellis"
+      performer: "Billy Lynn"
+      person_id: "11566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael Nicolson"
+      performer: "Bob Kennedy"
+      person_id: "12051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary"
+      performer: "Connie Sheldon"
+      person_id: "19474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Evelyn Wyckoff"
+      person_id: "33045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Andrews"
+      performer: "George Headley"
+      person_id: "38877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keziah Getchel"
+      performer: "Helen Raymond"
+      person_id: "45540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick Oliver"
+      performer: "Jack Durant"
+      person_id: "50211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "James Barton"
+      person_id: "51206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jane Kean"
+      person_id: "52638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Peleg"
+      performer: "John Robb"
+      person_id: "58440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caleb"
+      performer: "Johnny Eager"
+      person_id: "58927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kathy Gaynes"
+      person_id: "62719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Specialists"
+      performer: "Kim Gaynes"
+      person_id: "63795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marion Niles"
+      person_id: "74164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cornelius B. Van Winkler"
+      performer: "Norman Roland"
+      person_id: "85482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty Ellis"
+      performer: "Pat McClarney"
+      person_id: "86829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Enrico Nicoletti"
+      performer: "Richard Clemens"
+      person_id: "92602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "TC Jones"
+      person_id: "102875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tom Ladd"
+      person_id: "105476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solo Dancer"
+      performer: "Tommy Ladd"
+      person_id: "105743"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Jacques Belasco"
+      person_id: "51003"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Jacques Belasco"
+      person_id: "51003"
+    - department: "music"
+      role: "lyricist"
+      name: "Kay Twomey"
+      person_id: "62897"
+    - department: "music"
+      role: "composer (additional music)"
+      name: "Rick Rogers"
+      person_id: "93353"
+    - department: "design"
+      role: "lighting designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Girl from Nantucket"
+  url: "https://en.wikipedia.org/wiki/The_Girl_from_Nantucket"
+  pageid: 22907938
+  match_score: 4
+  summary: "The Girl From Nantucket is a two-act comedy musical with lyrics by Kay Twomey and music by Jacques Belasco. The musical's book, by Paul Stamford, Harold Sherman and Hi Cooper, is based on a story by Fred Thompson and Bernie Giler."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Girl From Nantucket
 
 *Original musical · opened 08 November 1945 at the Forrest Theatre, Philadelphia*
+
+## Summary
+
+The Girl From Nantucket is a two-act comedy musical with lyrics by Kay Twomey and music by Jacques Belasco. The musical's book, by Paul Stamford, Harold Sherman and Hi Cooper, is based on a story by Fred Thompson and Bernie Giler.
 
 ## Run
 
@@ -35,14 +279,25 @@ sources:
 | Previewed from | — |
 | Closed | 1945-11-17 |
 | Performances | 12 |
-| Theatre | Forrest Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Forrest Theatre | Philadelphia | 1945-11-08 | 1945-11-17 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Betty Ellis | Adelaide Bishop, Pat McClarney |
+| Betty Ellis | Pat McClarney |
+| Betty Ellis | Adelaide Bishop |
 | Caleb | Johnny Eager |
 | Captain Matthew Ellis | Billy Lynn |
 | Cornelius B. Van Winkler | Norman Roland |
@@ -53,11 +308,21 @@ sources:
 | Keziah Getchel | Helen Raymond |
 | Mary | Connie Sheldon |
 | Michael Nicolson | Bob Kennedy |
-| Performer | Evelyn Wyckoff, James Barton, Jane Kean, Kathy Gaynes, Marion Niles, TC Jones, Tom Ladd |
+| Performer | TC Jones |
+| Performer | Tom Ladd |
+| Performer | Evelyn Wyckoff |
+| Performer | James Barton |
+| Performer | Jane Kean |
+| Performer | Kathy Gaynes |
+| Performer | Marion Niles |
 | Solo Dancer | Tommy Ladd |
 | Tom Andrews | George Headley |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -68,11 +333,27 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | lyricist | Kay Twomey |
 | vocal music arranger | Jacques Belasco |
 
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
 ## Design
 
 | Role | Person |
 | --- | --- |
 | lighting designer | Albert R Johnson |
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -80,19 +361,38 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | source material (based on book) | Fred Thompson |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Listed theatre is in Philadelphia, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Girl from Nantucket](https://en.wikipedia.org/wiki/The_Girl_from_Nantucket) (CC BY-SA).

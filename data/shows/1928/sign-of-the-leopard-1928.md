@@ -1,25 +1,338 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318408"
 title: "Sign of the Leopard"
 slug: "sign-of-the-leopard-1928"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1928-12-11"
-closing_date: null
-preview_date: null
-performances: 39
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "National Theatre"
-  city: "New York"
-  id: "7050"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-12-11"
+  closing: null
+counts:
+  previews: null
+  performances: 39
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1928-12-11"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mr. Butler"
+      performer: "Agnew Horine"
+      person_id: "1399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carr"
+      performer: "C Haviland Chappell"
+      person_id: "13755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Collie"
+      performer: "Campbell Gullan"
+      person_id: "14106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Field"
+      performer: "Colin Hunter"
+      person_id: "19321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Frenburn"
+      performer: "Donald Hargraves"
+      person_id: "24261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Millie"
+      performer: "Elsa Shelley"
+      person_id: "30270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beryl"
+      performer: "Flora Sheffield"
+      person_id: "33896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Taylor"
+      performer: "Florence Turner"
+      person_id: "34283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Annerley"
+      performer: "Geoffrey Harwood"
+      person_id: "38196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alphonse"
+      performer: "George Hartley"
+      person_id: "38870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Sub-Editor"
+      performer: "Guy Phillips"
+      person_id: "42366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Sub-Editor"
+      performer: "Harry Gordon"
+      person_id: "43997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Sub-Editior"
+      performer: "Henry Jamieson"
+      person_id: "46204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tape Boy"
+      performer: "Howard Stevens"
+      person_id: "47545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Electrician"
+      performer: "Jack Rigo"
+      person_id: "50604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tillman"
+      performer: "James Jolley"
+      person_id: "51718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billman"
+      performer: "James Kennedy"
+      person_id: "51746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zona"
+      performer: "Kathleen Evans"
+      person_id: "62477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walters"
+      performer: "Kenneth Davis"
+      person_id: "63327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lilley"
+      performer: "Kenneth Lawton"
+      person_id: "63385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Leslie Briggs"
+      person_id: "66659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "\"i\" Mary Jane"
+      person_id: "75899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lena O'Brien"
+      performer: "Maureen O'Moor"
+      person_id: "77082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sutton"
+      performer: "Murray Kinnell"
+      person_id: "83042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Female Guest"
+      performer: "Nina Gore"
+      person_id: "84933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kalgrew"
+      performer: "Norman MacDonald"
+      person_id: "85442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Halford"
+      performer: "Otto Turnby"
+      person_id: "86381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sgt. Weaver"
+      performer: "Perry Norman"
+      person_id: "88947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Annerley"
+      performer: "Ralph J Locke"
+      person_id: "91092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giovanni"
+      performer: "Roy Pierce"
+      person_id: "96601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Guest"
+      performer: "Sarah Allen"
+      person_id: "98678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fenton"
+      performer: "Thurston Hall"
+      person_id: "104866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Leslie"
+      performer: "Warren William"
+      person_id: "109558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Weatherly"
+      performer: "Wilson Crozier"
+      person_id: "111881"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Campbell Gullan"
+      person_id: "14106"
+  producers:
+    - role: "producer"
+      name: "Edgar Wallace"
+      person_id: "26960"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Sign of the Leopard
@@ -34,8 +347,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 39 |
-| Theatre | National Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | National Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -54,7 +373,8 @@ sources:
 | Field | Colin Hunter |
 | First Sub-Editior | Henry Jamieson |
 | Giovanni | Roy Pierce |
-| Guest | "i" Mary Jane, Leslie Briggs |
+| Guest | Leslie Briggs |
+| Guest | "i" Mary Jane |
 | Halford | Otto Turnby |
 | Jim Annerley | Geoffrey Harwood |
 | Kalgrew | Norman MacDonald |
@@ -75,7 +395,15 @@ sources:
 | Weatherly | Wilson Crozier |
 | Zona | Kathleen Evans |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,11 +411,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Campbell Gullan |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Edgar Wallace |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -95,19 +435,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Edgar Wallace |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

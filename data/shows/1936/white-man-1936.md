@@ -1,25 +1,237 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315070"
 title: "White Man"
 slug: "white-man-1936"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1936-10-17"
-closing_date: null
-preview_date: null
-performances: 7
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "National Theatre"
-  city: "New York"
-  id: "7050"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1936-10-17"
+  closing: null
+counts:
+  previews: null
+  performances: 7
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1936-10-17"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Negroes of Harlem"
+      performer: "Adolph Aiken"
+      person_id: "1111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negroes of Harlem"
+      performer: "Clarence Evans"
+      person_id: "18609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negroes of Harlem"
+      performer: "Eddie Baer"
+      person_id: "26686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negroes of Harlem"
+      performer: "Edward Mathews"
+      person_id: "28120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negroes of Harlem"
+      performer: "Frank Swift"
+      person_id: "35998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Arlington"
+      performer: "George Baxter"
+      person_id: "38355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rufus Nile"
+      performer: "Harold Gould"
+      person_id: "43290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess Fillipe"
+      performer: "Jessamine Newcombe"
+      person_id: "55094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Negro Minister"
+      performer: "Leigh Whipper"
+      person_id: "65813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Nile"
+      performer: "Louise Campbell"
+      person_id: "69378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Negroes of Harlem"
+      performer: "Louise Reynolds"
+      person_id: "69593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archie's Wife"
+      performer: "Marietta Warren"
+      person_id: "73798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Nurse"
+      performer: "Mary Jeffery"
+      person_id: "75918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greta"
+      performer: "Nancy Cushman"
+      person_id: "83450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy Arlington"
+      performer: "Patsy Ruth Miller"
+      person_id: "87321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Grimm"
+      performer: "Sam Byrd"
+      person_id: "98048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pansy Washington"
+      performer: "Sylvia Field"
+      person_id: "102649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archie"
+      performer: "William Coley Grant"
+      person_id: "110404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanley"
+      performer: "William Walker"
+      person_id: "111668"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Melville Burke"
+      person_id: "78147"
+    - department: "design"
+      role: "scenic designer"
+      name: "Nat Karson"
+      person_id: "83728"
+  producers:
+    - role: "producer"
+      name: "Sam Byrd"
+      person_id: "98048"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # White Man
@@ -34,8 +246,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 7 |
-| Theatre | National Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | National Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,14 +267,27 @@ sources:
 | Greta | Nancy Cushman |
 | Lucy Arlington | Patsy Ruth Miller |
 | Mary Nile | Louise Campbell |
-| Negroes of Harlem | Adolph Aiken, Clarence Evans, Eddie Baer, Edward Mathews, Frank Swift, Louise Reynolds |
+| Negroes of Harlem | Adolph Aiken |
+| Negroes of Harlem | Clarence Evans |
+| Negroes of Harlem | Eddie Baer |
+| Negroes of Harlem | Edward Mathews |
+| Negroes of Harlem | Frank Swift |
+| Negroes of Harlem | Louise Reynolds |
 | Pansy Washington | Sylvia Field |
 | Paul Grimm | Sam Byrd |
 | Richard Arlington | George Baxter |
 | Rufus Nile | Harold Gould |
 | Stanley | William Walker |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,25 +307,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Sam Byrd |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Samson Raphaelson |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,25 +1,360 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2488"
 title: "Toplitzky of Notre Dame"
 slug: "toplitzky-of-notre-dame-1946"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1946-12-26"
-closing_date: "1947-02-15"
-preview_date: null
-performances: 60
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "New Century Theatre"
-  city: "New York"
-  id: "5223"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1946-12-26"
+  closing: "1947-02-15"
+counts:
+  previews: null
+  performances: 60
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "New Century Theatre"
+      city: "New York"
+      start: "1946-12-26"
+      end: "1947-02-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dancer"
+      performer: "Ann Collins"
+      person_id: "5222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Anthony Starman"
+      person_id: "6268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Girl"
+      performer: "Betty Jane Watson"
+      person_id: "10660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "C P Jaeger"
+      person_id: "13813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Recording Angel"
+      performer: "Candace Montgomery"
+      person_id: "14121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Cece Eames"
+      person_id: "15544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Charles Dickson"
+      person_id: "16174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Quartet"
+      performer: "Chris Overson"
+      person_id: "17753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Strutt"
+      performer: "Doris Patston"
+      person_id: "24739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dodo"
+      performer: "Estelle Sloan"
+      person_id: "31811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Quartet"
+      performer: "Eugene Kingsley"
+      person_id: "32374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Frances Wyman"
+      person_id: "34887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leary"
+      performer: "Frank Marlowe"
+      person_id: "35727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Gene Banks"
+      person_id: "37896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "George Andrew"
+      person_id: "38298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McCormack"
+      performer: "Gus Van Schenck"
+      person_id: "42225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lionel"
+      performer: "Harry Fleer"
+      person_id: "43964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Helen Devlin"
+      person_id: "45130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Toplitzky"
+      performer: "J Edward Bromberg"
+      person_id: "49387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jessie Fullum"
+      person_id: "55256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joan Kavanagh"
+      person_id: "55942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joe Wagner"
+      person_id: "56535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Quartet"
+      performer: "John Frederick"
+      person_id: "57484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "John Wilkins"
+      person_id: "58835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty"
+      performer: "Marion Colby"
+      person_id: "74001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mollie Pearson"
+      person_id: "81509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Quartet"
+      performer: "Oliver Boersma"
+      person_id: "85949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Pat Marlowe"
+      person_id: "86825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Army Angel"
+      performer: "Phyllis Lynne"
+      person_id: "90076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Priscilla Callan"
+      person_id: "90422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mailman"
+      performer: "Robert Bay"
+      person_id: "93748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Rodney Strong"
+      person_id: "95321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Thomas Kenny"
+      person_id: "104584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roger"
+      performer: "Walter Long"
+      person_id: "109179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angelo"
+      performer: "Warde Donovan"
+      person_id: "109449"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Leon Leonardi"
+      person_id: "66235"
+    - department: "direction"
+      role: "director"
+      name: "José Ruben"
+      person_id: "60423"
+    - department: "direction"
+      role: "choreographer"
+      name: "Robert Sidney"
+      person_id: "94814"
+    - department: "design"
+      role: "scenic designer"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "costume designer"
+      name: "Kenn Barr"
+      person_id: "63272"
+  producers:
+    - role: "producer"
+      name: "William Cahn"
+      person_id: "110344"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Toplitzky of Notre Dame
@@ -34,8 +369,14 @@ sources:
 | Previewed from | — |
 | Closed | 1947-02-15 |
 | Performances | 60 |
-| Theatre | New Century Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | New Century Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,19 +386,43 @@ sources:
 | Angelo | Warde Donovan |
 | Army Angel | Phyllis Lynne |
 | Betty | Marion Colby |
-| Dancer | Ann Collins, Anthony Starman, C P Jaeger, Cece Eames, Charles Dickson, Frances Wyman, Gene Banks, George Andrew, Helen Devlin, Jessie Fullum, Joan Kavanagh, Joe Wagner, John Wilkins, Mollie Pearson, Pat Marlowe, Priscilla Callan, Rodney Strong, Thomas Kenny |
+| Dancer | Thomas Kenny |
+| Dancer | C P Jaeger |
+| Dancer | Cece Eames |
+| Dancer | Charles Dickson |
+| Dancer | Frances Wyman |
+| Dancer | Gene Banks |
+| Dancer | George Andrew |
+| Dancer | Helen Devlin |
+| Dancer | Ann Collins |
+| Dancer | Jessie Fullum |
+| Dancer | Joan Kavanagh |
+| Dancer | Joe Wagner |
+| Dancer | John Wilkins |
+| Dancer | Anthony Starman |
+| Dancer | Mollie Pearson |
+| Dancer | Pat Marlowe |
+| Dancer | Priscilla Callan |
+| Dancer | Rodney Strong |
 | Dodo | Estelle Sloan |
 | Leary | Frank Marlowe |
 | Lionel | Harry Fleer |
 | Mailman | Robert Bay |
-| Male Quartet | Chris Overson, Eugene Kingsley, John Frederick, Oliver Boersma |
+| Male Quartet | Chris Overson |
+| Male Quartet | Eugene Kingsley |
+| Male Quartet | John Frederick |
+| Male Quartet | Oliver Boersma |
 | McCormack | Gus Van Schenck |
 | Mrs. Strutt | Doris Patston |
 | Recording Angel | Candace Montgomery |
 | Roger | Walter Long |
 | Toplitzky | J Edward Bromberg |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -85,18 +450,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | William Cahn |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

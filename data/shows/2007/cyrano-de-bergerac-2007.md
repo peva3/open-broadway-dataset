@@ -1,30 +1,444 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11363"
 title: "Cyrano de Bergerac"
 slug: "cyrano-de-bergerac-2007"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2007-11-01"
-closing_date: "2008-01-06"
-preview_date: null
-performances: 56
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Richard Rodgers Theatre"
-  city: "New York"
-  id: "6994"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2007-11-01"
+  closing: "2008-01-06"
+counts:
+  previews: null
+  performances: 56
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Richard Rodgers Theatre"
+      city: "New York"
+      start: "2007-11-01"
+      end: "2008-01-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Page"
+      performer: "Alexander Sovronsky"
+      person_id: "2704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascony Cadet"
+      performer: "Amefika El Amin"
+      person_id: "4242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascony Cadet"
+      performer: "Baylen Thomas"
+      person_id: "8704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascony Cadet"
+      performer: "Carman Lacivita"
+      person_id: "14593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Comte de Guiche"
+      performer: "Chris Sarandon"
+      person_id: "17769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roxane's Duenna"
+      performer: "Concetta Tomei"
+      person_id: "19420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Musketeer"
+      performer: "Daniel Stewart Sherman"
+      person_id: "21068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christian De Neuvillette"
+      performer: "Daniel Sunjata"
+      person_id: "21073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascony Cadet"
+      performer: "Davis Duffield"
+      person_id: "22462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Théophraste Renaudot"
+      performer: "Euan Morton"
+      person_id: "32297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Poet"
+      performer: "Fred Rose"
+      person_id: "36619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Claire"
+      performer: "Ginifer King"
+      person_id: "40627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roxane"
+      performer: "Jennifer Garner"
+      person_id: "54526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Le Bret"
+      performer: "John Douglas Thompson"
+      person_id: "57299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Nun"
+      performer: "Kate Guyton"
+      person_id: "62045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascony Cadet"
+      performer: "Keith Eric Chappelle"
+      person_id: "62976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cyrano de Bergerac"
+      performer: "Kevin Kline"
+      person_id: "63655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lady"
+      performer: "Leenya Rideout"
+      person_id: "65778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page"
+      performer: "Lucas Papaelias"
+      person_id: "69744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jodelet"
+      performer: "MacIntyre Dixon"
+      person_id: "71171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ragueneau"
+      performer: "Max Baker"
+      person_id: "77293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother Marguerite"
+      performer: "Nance Williamson"
+      person_id: "83398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carbon de Castel Jaloux"
+      performer: "Peter Jay Fernandez"
+      person_id: "89247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascony Cadet"
+      performer: "Piter Marek"
+      person_id: "90239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascony Cadet"
+      performer: "Stephen Balantzian"
+      person_id: "101195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascony Cadet"
+      performer: "Thomas Schall"
+      person_id: "104739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Porter"
+      performer: "Tom Bloom"
+      person_id: "105300"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Leenya Rideout"
+      person_id: "65778"
+    - department: "direction"
+      role: "director"
+      name: "David Leveaux"
+      person_id: "21986"
+    - department: "direction"
+      role: "associate director"
+      name: "Eli Gonda"
+      person_id: "29296"
+    - department: "direction"
+      role: "fight director"
+      name: "Mark Deklin"
+      person_id: "74612"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "associate sound designer"
+      name: "David Stollings"
+      person_id: "22320"
+    - department: "design"
+      role: "sound designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "lighting designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "costume designer"
+      name: "Gregory Gale"
+      person_id: "41967"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Sky Switser"
+      person_id: "100399"
+    - department: "design"
+      role: "sound system designer"
+      name: "T J McEvoy"
+      person_id: "102803"
+    - department: "design"
+      role: "make-up & prosthetics designer"
+      name: "Todd Kleitsch"
+      person_id: "105236"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tom Pye"
+      person_id: "105571"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "associate lighting designer/moving lights"
+      name: "Warren Flynn"
+      person_id: "109503"
+  producers:
+    - role: "producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+  crew:
+    - role: "stage manager"
+      name: "Andrew Neal"
+      person_id: "4769"
+    - role: "production stage manager"
+      name: "Marybeth Abel"
+      person_id: "76381"
+  orchestra:
+    - instrument: "violin, mandolin, tin whistle, fife player, drums"
+      performer: "Alexander Sovronsky"
+      person_id: "2704"
+      chair: null
+    - instrument: "guitar player and drums"
+      performer: "Lucas Papaelias"
+      person_id: "69744"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2007-10-14"
+  last_week: "2008-01-06"
+  weeks: 13
+  total_gross: 8098290
+  total_attendance: 93392
+  total_performances: 56
+  average_ticket: 86.71
+  average_capacity_pct: 90.2
+  best_week: "2007-12-16"
+  best_week_gross: 945061
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2007-10-14"
+      gross: 344031
+      attendance: 3731
+      capacity_pct: 92.33
+      performances: 0
+    - week: "2007-10-21"
+      gross: 667608
+      attendance: 9108
+      capacity_pct: 84.52
+      performances: 0
+    - week: "2007-10-28"
+      gross: 664607
+      attendance: 8737
+      capacity_pct: 81.08
+      performances: 0
+    - week: "2007-11-04"
+      gross: 663399
+      attendance: 9528
+      capacity_pct: 88.42
+      performances: 6
+    - week: "2007-11-11"
+      gross: 518554
+      attendance: 5672
+      capacity_pct: 84.22
+      performances: 5
+    - week: "2007-11-18"
+      gross: 0
+      attendance: 0
+      capacity_pct: 0.0
+      performances: 0
+    - week: "2007-11-25"
+      gross: 0
+      attendance: 0
+      capacity_pct: 0.0
+      performances: 0
+    - week: "2007-12-02"
+      gross: 629223
+      attendance: 6528
+      capacity_pct: 96.93
+      performances: 5
+    - week: "2007-12-09"
+      gross: 906119
+      attendance: 9855
+      capacity_pct: 91.45
+      performances: 8
+    - week: "2007-12-16"
+      gross: 945061
+      attendance: 10242
+      capacity_pct: 95.04
+      performances: 8
+    - week: "2007-12-23"
+      gross: 944747
+      attendance: 10160
+      capacity_pct: 94.28
+      performances: 8
+    - week: "2007-12-30"
+      gross: 909415
+      attendance: 9439
+      capacity_pct: 87.59
+      performances: 8
+    - week: "2008-01-06"
+      gross: 905526
+      attendance: 10392
+      capacity_pct: 96.44
+      performances: 8
+wikipedia:
+  title: "Cyrano de Bergerac (play)"
+  url: "https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29"
+  pageid: 1506060
+  match_score: 8
+  summary: "Cyrano de Bergerac ( SIRR-ə-noh də BUR-zhə-rak, – BAIR-, French: [siʁano d(ə) bɛʁʒəʁak]) is a French play written in 1897 by Edmond Rostand. The play  includes elements of the life of the 17th-century novelist and playwright Cyrano de Bergerac, along with elements of invention and myth. Cyrano's large nose is based on reality (see the accompanying portrait)  but in performance of the play is usually exaggerated.\nThe entire play is written in verse, in rhyming couplets of twelve syllables per line, very close to the classical alexandrine form, but the verses sometimes lack a caesura. It is also meticulously researched, down to the names of the members of the Académie française and the dames précieuses glimpsed before the performance in the first scene.\nThe play has been translated and performed many times, and it is responsible for introducing the word panache into the English language. The character of Cyrano himself makes reference to \"my panache\" in the play. The most famous English translations are those by Brian Hooker, Anthony Burgess, and Louis Untermeyer."
+  plot: "Hercule Savinien de Cyrano de Bergerac, a cadet (nobleman serving as a soldier) in the French Army, is a brash, strong-willed man of many talents. In addition to being a remarkable duelist, he is a gifted, joyful poet who also plays music. However, he has an obnoxiously large nose, which causes him to doubt himself. This doubt prevents him from expressing his love for his distant cousin, the beautiful and intellectual Roxane, as he believes that his ugliness would bar him from the \"dream of being loved by even an ugly woman.\"  Roxane loves the fair Christian de Neuvillette, who is too tongue-tied to romance her.  Cyrano famously writes love letters to Roxane, pretending to be Christian."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Cyrano de Bergerac
 
 *Revival play · opened 01 November 2007 at the Richard Rodgers Theatre, New York*
+
+## Summary
+
+Cyrano de Bergerac ( SIRR-ə-noh də BUR-zhə-rak, – BAIR-, French: [siʁano d(ə) bɛʁʒəʁak]) is a French play written in 1897 by Edmond Rostand. The play  includes elements of the life of the 17th-century novelist and playwright Cyrano de Bergerac, along with elements of invention and myth. Cyrano's large nose is based on reality (see the accompanying portrait)  but in performance of the play is usually exaggerated.
+The entire play is written in verse, in rhyming couplets of twelve syllables per line, very close to the classical alexandrine form, but the verses sometimes lack a caesura. It is also meticulously researched, down to the names of the members of the Académie française and the dames précieuses glimpsed before the performance in the first scene.
+The play has been translated and performed many times, and it is responsible for introducing the word panache into the English language. The character of Cyrano himself makes reference to "my panache" in the play. The most famous English translations are those by Brian Hooker, Anthony Burgess, and Louis Untermeyer.
 
 ## Run
 
@@ -34,8 +448,14 @@ sources:
 | Previewed from | — |
 | Closed | 2008-01-06 |
 | Performances | 56 |
-| Theatre | Richard Rodgers Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Richard Rodgers Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,11 +469,19 @@ sources:
 | Christian De Neuvillette | Daniel Sunjata |
 | Comte de Guiche | Chris Sarandon |
 | Cyrano de Bergerac | Kevin Kline |
-| Gascony Cadet | Amefika El Amin, Baylen Thomas, Carman Lacivita, Davis Duffield, Keith Eric Chappelle, Piter Marek, Stephen Balantzian, Thomas Schall |
+| Gascony Cadet | Stephen Balantzian |
+| Gascony Cadet | Thomas Schall |
+| Gascony Cadet | Carman Lacivita |
+| Gascony Cadet | Davis Duffield |
+| Gascony Cadet | Amefika El Amin |
+| Gascony Cadet | Keith Eric Chappelle |
+| Gascony Cadet | Baylen Thomas |
+| Gascony Cadet | Piter Marek |
 | Jodelet | MacIntyre Dixon |
 | Le Bret | John Douglas Thompson |
 | Mother Marguerite | Nance Williamson |
-| Page | Alexander Sovronsky, Lucas Papaelias |
+| Page | Alexander Sovronsky |
+| Page | Lucas Papaelias |
 | Poet | Fred Rose |
 | Ragueneau | Max Baker |
 | Roxane | Jennifer Garner |
@@ -61,7 +489,11 @@ sources:
 | Sister Claire | Ginifer King |
 | Théophraste Renaudot | Euan Morton |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -133,16 +565,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 13 |
+| First report | 2007-10-14 |
+| Last report | 2008-01-06 |
+| Total gross | $8,098,290 |
+| Paid attendance | 93,392 |
+| Reported performances | 56 |
+| Average ticket | $86.71 |
+| Average capacity | 90.2% |
+| Best week | 2007-12-16 · $945,061 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Hercule Savinien de Cyrano de Bergerac, a cadet (nobleman serving as a soldier) in the French Army, is a brash, strong-willed man of many talents. In addition to being a remarkable duelist, he is a gifted, joyful poet who also plays music. However, he has an obnoxiously large nose, which causes him to doubt himself. This doubt prevents him from expressing his love for his distant cousin, the beautiful and intellectual Roxane, as he believes that his ugliness would bar him from the "dream of being loved by even an ugly woman."  Roxane loves the fair Christian de Neuvillette, who is too tongue-tied to romance her.  Cyrano famously writes love letters to Roxane, pretending to be Christian.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Cyrano de Bergerac (play)](https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

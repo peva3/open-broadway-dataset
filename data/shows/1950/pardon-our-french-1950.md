@@ -1,25 +1,536 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2536"
 title: "Pardon Our French"
 slug: "pardon-our-french-1950"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1950-10-05"
-closing_date: "1951-01-06"
-preview_date: null
-performances: 100
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1950-10-05"
+  closing: "1951-01-06"
+counts:
+  previews: null
+  performances: 100
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "1950-10-05"
+      end: "1951-01-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Les huit Chanteuses"
+      person_id: "16"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bill Shirley"
+      person_id: "11275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Billy Kay"
+      person_id: "11553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Bunny Lane"
+      person_id: "13472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Carolyn Wells"
+      person_id: "15069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Cecile Descant"
+      person_id: "15642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Chic Johnson"
+      person_id: "17590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Christine Petersen"
+      person_id: "17965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Hors D'oeuvre"
+      performer: "Cynthia Cavanaugh"
+      person_id: "20189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "David Collyer"
+      person_id: "21630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Denise Darcel"
+      person_id: "22956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Hors D'oeuvre"
+      performer: "Diana Laye"
+      person_id: "23294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Edward Andrews"
+      person_id: "27663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Hors D'oeuvre"
+      performer: "Fay DeWitt"
+      person_id: "33510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Hors D'oeuvre"
+      performer: "Felice Ingersoll"
+      person_id: "33576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Fred Curt"
+      person_id: "36366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "George Tomal"
+      person_id: "39488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "George Zoritch"
+      person_id: "39639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Gloria Braun"
+      person_id: "41030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Gloria Stone"
+      person_id: "41140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Harry Snow"
+      person_id: "44410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Hors D'oeuvre"
+      performer: "Helen L Thompson"
+      person_id: "45341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Hors D'oeuvre"
+      performer: "Helene Perry"
+      person_id: "45820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Helene Stanley"
+      person_id: "45837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Howard Joslin"
+      person_id: "47449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Iris Burton"
+      person_id: "48607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "J C Olsen"
+      person_id: "49308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jack Monts"
+      person_id: "50512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Showgirl"
+      performer: "Jackson Jourdan"
+      person_id: "50853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joan Bonomo"
+      person_id: "55837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joan Rodgers"
+      person_id: "56013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Ciampa"
+      person_id: "57123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joy Walker"
+      person_id: "60475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "June Johnson"
+      person_id: "61442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Hors D'oeuvre"
+      performer: "June St Clair"
+      person_id: "61508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leo Anthony"
+      person_id: "66031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lubov Roudenko"
+      person_id: "69728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "M Millard"
+      person_id: "70756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Margaret Carmen"
+      person_id: "72334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marty May"
+      person_id: "75424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Hors D'oeuvre"
+      performer: "Millicent Roy"
+      person_id: "79991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nina Varela"
+      person_id: "84985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ole Olsen"
+      person_id: "85708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Hors D'oeuvre"
+      performer: "Orlando Merdene"
+      person_id: "86152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Patricia Denise"
+      person_id: "86965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Pepper Cole"
+      person_id: "88806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Phil Gerard"
+      person_id: "89575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Phillip Terry"
+      person_id: "89938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Richard Cahill"
+      person_id: "92571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Richard Clayton"
+      person_id: "92601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Richard Wyatt"
+      person_id: "93276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Arnold"
+      person_id: "93703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Rossellat"
+      person_id: "94756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sally Sorvo"
+      person_id: "97987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Hors D'oeuvre"
+      performer: "Sandra Insel"
+      person_id: "98485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Six Mighty Atoms"
+      person_id: "100364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Stacey Scott"
+      person_id: "100747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Konyots"
+      person_id: "103817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Walter Russell"
+      person_id: "109292"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Harry Sukman"
+      person_id: "44433"
+    - department: "direction"
+      role: "choreographer"
+      name: "Ernest Matray"
+      person_id: "31543"
+    - department: "design"
+      role: "scenic designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "costume designer"
+      name: "Jack Mosser"
+      person_id: "50518"
+  producers:
+    - role: "producer"
+      name: "Ole Olsen"
+      person_id: "85708"
+  crew:
+    - role: "stage manager"
+      name: "Dennis Murray"
+      person_id: "23058"
+    - role: "assistant stage manager"
+      name: "Walter Russell"
+      person_id: "109292"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Pardon Our French
@@ -34,20 +545,85 @@ sources:
 | Previewed from | — |
 | Closed | 1951-01-06 |
 | Performances | 100 |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| An Hors D'oeuvre | Cynthia Cavanaugh, Diana Laye, Fay DeWitt, Felice Ingersoll, Helen L Thompson, Helene Perry, June St Clair, Millicent Roy, Orlando Merdene, Sandra Insel |
-| Dancer | Carolyn Wells, Cecile Descant, Christine Petersen, Edward Andrews, Fred Curt, George Tomal, Gloria Braun, Gloria Stone, Iris Burton, Jack Monts, Joan Bonomo, Joy Walker, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Pepper Cole, Phil Gerard, Richard Cahill, Richard Wyatt, Sally Sorvo |
-| Performer | Bill Shirley, Billy Kay, Chic Johnson, David Collyer, Denise Darcel, George Zoritch, Helene Stanley, Howard Joslin, J C Olsen, John Ciampa, June Johnson, Leo Anthony, Les huit Chanteuses, Lubov Roudenko, M Millard, Marty May, Nina Varela, Ole Olsen, Patricia Denise, Phillip Terry, Richard Clayton, Robert Rossellat, Six Mighty Atoms, The Konyots |
+| An Hors D'oeuvre | Cynthia Cavanaugh |
+| An Hors D'oeuvre | Diana Laye |
+| An Hors D'oeuvre | Fay DeWitt |
+| An Hors D'oeuvre | Felice Ingersoll |
+| An Hors D'oeuvre | Helen L Thompson |
+| An Hors D'oeuvre | Helene Perry |
+| An Hors D'oeuvre | June St Clair |
+| An Hors D'oeuvre | Millicent Roy |
+| An Hors D'oeuvre | Orlando Merdene |
+| An Hors D'oeuvre | Sandra Insel |
+| Dancer | Carolyn Wells |
+| Dancer | Cecile Descant |
+| Dancer | Christine Petersen |
+| Dancer | Edward Andrews |
+| Dancer | Fred Curt |
+| Dancer | George Tomal |
+| Dancer | Gloria Braun |
+| Dancer | Gloria Stone |
+| Dancer | Iris Burton |
+| Dancer | Jack Monts |
+| Dancer | Joan Bonomo |
+| Dancer | Joy Walker |
+| Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Dancer | Pepper Cole |
+| Dancer | Phil Gerard |
+| Dancer | Richard Cahill |
+| Dancer | Richard Wyatt |
+| Dancer | Sally Sorvo |
+| Performer | Six Mighty Atoms |
+| Performer | The Konyots |
+| Performer | Bill Shirley |
+| Performer | Billy Kay |
+| Performer | Les huit Chanteuses |
+| Performer | Chic Johnson |
+| Performer | David Collyer |
+| Performer | Denise Darcel |
+| Performer | George Zoritch |
+| Performer | Helene Stanley |
+| Performer | Howard Joslin |
+| Performer | J C Olsen |
+| Performer | John Ciampa |
+| Performer | June Johnson |
+| Performer | Leo Anthony |
+| Performer | Lubov Roudenko |
+| Performer | M Millard |
+| Performer | Marty May |
+| Performer | Nina Varela |
+| Performer | Ole Olsen |
+| Performer | Patricia Denise |
+| Performer | Phillip Terry |
+| Performer | Richard Clayton |
+| Performer | Robert Rossellat |
 | Showgirl | Jackson Jourdan |
-| Singer | Bunny Lane, Harry Snow, Joan Rodgers, Margaret Carmen, Robert Arnold, Stacey Scott, Walter Russell |
+| Singer | Stacey Scott |
+| Singer | Walter Russell |
+| Singer | Bunny Lane |
+| Singer | Harry Snow |
+| Singer | Joan Rodgers |
+| Singer | Margaret Carmen |
+| Singer | Robert Arnold |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -84,23 +660,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Walter Russell |
 | stage manager | Dennis Murray |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | sketches | Ole Olsen |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,25 +1,300 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5026"
 title: "Harrigan 'n Hart"
 slug: "harrigan-n-hart-1985"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1985-01-31"
-closing_date: "1985-02-03"
-preview_date: null
-performances: 4
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1985-01-31"
+  closing: "1985-02-03"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "1985-01-31"
+      end: "1985-02-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Alison Mann"
+      person_id: "3600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newsgirl"
+      performer: "Amelia Marshall"
+      person_id: "4266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Annie Yeamons"
+      performer: "Armelia McQueen"
+      person_id: "6657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsie Fay"
+      performer: "Barbara Moroz"
+      person_id: "8332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gerta Granville"
+      performer: "Christine Ebersole"
+      person_id: "17916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfred J. Dugan"
+      performer: "Christopher Wells"
+      person_id: "18173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle Albert"
+      performer: "Clent Bowers"
+      person_id: "18983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Gross"
+      performer: "Cleve Asbury"
+      person_id: "19007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Harrigan"
+      performer: "Harry Groener"
+      person_id: "44009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newspaperman"
+      performer: "Kenston Ames"
+      person_id: "63517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Gill"
+      performer: "Mark Fotopoulos"
+      person_id: "74632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony Hart"
+      performer: "Mark Hamill"
+      person_id: "74648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Merilee Magnuson"
+      person_id: "78254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael Gorman"
+      person_id: "78714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin Hanley"
+      performer: "Oliver Woodall"
+      person_id: "86003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ada Lewis"
+      performer: "Roxie Lucas"
+      person_id: "96470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie Braham Harrigan"
+      performer: "Tudi Roche"
+      person_id: "106298"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer/lyricist (additional)"
+      name: "Edward Harrigan"
+      person_id: "27952"
+    - department: "music"
+      role: "music arranger"
+      name: "John McKinney"
+      person_id: "58125"
+    - department: "music"
+      role: "composer"
+      name: "Max Showalter"
+      person_id: "77410"
+    - department: "music"
+      role: "lyricist"
+      name: "Peter Walker"
+      person_id: "89464"
+    - department: "direction"
+      role: "choreographer"
+      name: "D J Giagni"
+      person_id: "20337"
+    - department: "direction"
+      role: "director"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "hair designer"
+      name: "Masarone"
+      person_id: "76420"
+    - department: "design"
+      role: "make-up designer"
+      name: "Michelle Bruno"
+      person_id: "79413"
+    - department: "design"
+      role: "sound designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+  crew:
+    - role: "stage manager"
+      name: "Marc Schlackman"
+      person_id: "72054"
+    - role: "production stage manager"
+      name: "Mary Porter Hall"
+      person_id: "76188"
+    - role: "assistant stage manager"
+      name: "Rita Calabro"
+      person_id: "93450"
+  orchestra:
+    - instrument: "double bass"
+      performer: "Bill Ellison"
+      person_id: "11117"
+      chair: null
+    - instrument: "percussion"
+      performer: "Bruce Doctor"
+      person_id: "13156"
+      chair: null
+    - instrument: "flute, clarinet, alto sax"
+      performer: "David Weiss"
+      person_id: "22413"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Irving Berger"
+      person_id: "48722"
+      chair: null
+    - instrument: "trombone"
+      performer: "Jack Gale"
+      person_id: "50255"
+      chair: null
+    - instrument: "violin"
+      performer: "Michael Skloff"
+      person_id: "79187"
+      chair: null
+    - instrument: "oboe, flute, clarinet"
+      performer: "Robert Steen"
+      person_id: "94841"
+      chair: null
+    - instrument: "banjo, mandolin"
+      performer: "Scott Kuney"
+      person_id: "99009"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Harrigan 'n Hart
@@ -34,8 +309,14 @@ sources:
 | Previewed from | — |
 | Closed | 1985-02-03 |
 | Performances | 4 |
-| Theatre | Longacre Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,12 +334,17 @@ sources:
 | Newsgirl | Amelia Marshall |
 | Newspaperman | Kenston Ames |
 | Nurse | Merilee Magnuson |
-| Performer | Alison Mann, Michael Gorman |
+| Performer | Alison Mann |
+| Performer | Michael Gorman |
 | Tony Hart | Mark Hamill |
 | Uncle Albert | Clent Bowers |
 | William Gill | Mark Fotopoulos |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -131,16 +417,33 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,25 +1,342 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314084"
 title: "Whatever Goes Up"
 slug: "whatever-goes-up-1935"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1935-11-25"
-closing_date: null
-preview_date: null
-performances: 24
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Biltmore Theatre"
-  city: "New York"
-  id: "5199"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1935-11-25"
+  closing: null
+counts:
+  previews: null
+  performances: 24
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Biltmore Theatre"
+      city: "New York"
+      start: "1935-11-25"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Madame Lili"
+      performer: "Annette Hoffman"
+      person_id: "5977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Girl"
+      performer: "Barbara Layne"
+      person_id: "8284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Waiter"
+      performer: "David Breen"
+      person_id: "21563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Moocher"
+      performer: "David Lesan"
+      person_id: "21985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Reporter"
+      performer: "David Shelley"
+      person_id: "22276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grady"
+      performer: "Edmon Ryan"
+      person_id: "27246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilbur Churchill"
+      performer: "Edward H Robins"
+      person_id: "27943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Terrance J. Sweeney"
+      performer: "Ernest Truex"
+      person_id: "31597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective"
+      performer: "Ernest Woodward"
+      person_id: "31608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janitor"
+      performer: "Frank Gabrielson"
+      person_id: "35470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Loafer"
+      performer: "Frank Lindsay"
+      person_id: "35682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gerald"
+      performer: "Fred Sherman"
+      person_id: "36635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Camera Man"
+      performer: "George Peters"
+      person_id: "39240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Detective"
+      performer: "Gordon Hamilton"
+      person_id: "41287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Man"
+      performer: "HH McCollum"
+      person_id: "42799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant"
+      performer: "Harry Jackson"
+      person_id: "44091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doc Harvey"
+      performer: "Harry Tyler"
+      person_id: "44474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Martin"
+      performer: "Irene Cattell"
+      person_id: "48410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agent"
+      performer: "Jack Davis"
+      person_id: "50182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Customer"
+      performer: "John Davies"
+      person_id: "57235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hack"
+      performer: "John Henry McKee"
+      person_id: "57702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Sweeney"
+      performer: "Leona Powers"
+      person_id: "66323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Parker"
+      performer: "Mildred Wall"
+      person_id: "79916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Customer"
+      performer: "Natalie Carpenter"
+      person_id: "83791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sob Sister"
+      performer: "Nordas Metcalfe"
+      person_id: "85252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Reporter"
+      performer: "Paul Sklar"
+      person_id: "87992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Sweeney"
+      performer: "Peggy O'Donnell"
+      person_id: "88644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newsreel Interviewer"
+      performer: "Peter Powers"
+      person_id: "89383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Loafer"
+      performer: "Philip Van Zandt"
+      person_id: "89867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "T. Russell Phelps"
+      performer: "Raymond Bramley"
+      person_id: "91677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claque Leader"
+      performer: "Robert Russell"
+      person_id: "94762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Russell Morrison"
+      person_id: "96982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter"
+      performer: "W O McWatters"
+      person_id: "108559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billingsby"
+      performer: "William David"
+      person_id: "110474"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Arthur Sircom"
+      person_id: "7309"
+    - department: "design"
+      role: "scenic designer"
+      name: "Bradford Ashworth"
+      person_id: "12594"
+  producers:
+    - role: "producer (crosby gaige, inc.)"
+      name: "Crosby Gaige"
+      person_id: "20060"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Whatever Goes Up
@@ -34,8 +351,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 24 |
-| Theatre | Biltmore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Biltmore Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -76,7 +399,15 @@ sources:
 | Third Reporter | David Shelley |
 | Wilbur Churchill | Edward H Robins |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -96,25 +427,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer (crosby gaige, inc.) | Crosby Gaige |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Milton Lazarus |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

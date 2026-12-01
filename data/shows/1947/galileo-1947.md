@@ -1,25 +1,353 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321016"
 title: "Galileo"
 slug: "galileo-1947"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1947-12-07"
-closing_date: "1947-12-14"
-preview_date: null
-performances: 6
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Maxine Elliott's Theatre"
-  city: "New York"
-  id: "5622"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1947-12-07"
+  closing: "1947-12-14"
+counts:
+  previews: null
+  performances: 6
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Maxine Elliott's Theatre"
+      city: "New York"
+      start: "1947-12-07"
+      end: "1947-12-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Singer"
+      performer: "Albert Tavares"
+      person_id: "2260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Curtain Boy"
+      performer: "Allen Martin"
+      person_id: "3793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Monk"
+      performer: "Sidney Bassler"
+      person_id: "14167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Galileo"
+      performer: "Charles Laughton"
+      person_id: "16624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Monk"
+      performer: "Don Hanmer"
+      person_id: "23986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giuseppi"
+      performer: "Donald Symington"
+      person_id: "24385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Federzoni"
+      performer: "Dwight Marfield"
+      person_id: "25982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Florence"
+      performer: "Earl Montgomery"
+      person_id: "26418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballade Singer's Wife"
+      performer: "Elizabeth Moore"
+      person_id: "29685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Scholar"
+      performer: "Frank Campanella"
+      person_id: "35276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priuli"
+      performer: "Fred Stewart"
+      person_id: "36652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballade Singer"
+      performer: "Harris Brown"
+      person_id: "43643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Chamberlain"
+      performer: "Harry Hess"
+      person_id: "44047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarti"
+      performer: "Hester Sondergaard"
+      person_id: "46916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballade Singer's Daughter"
+      performer: "Iris Mann"
+      person_id: "48622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virginia"
+      performer: "Joan McCracken"
+      person_id: "55980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inquisitor"
+      performer: "John Carradine"
+      person_id: "57087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sagredo"
+      performer: "John Straub"
+      person_id: "58619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince"
+      performer: "Larry Rosen"
+      person_id: "64788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellarmin"
+      performer: "Lawrence Ryle"
+      person_id: "65378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Monk"
+      performer: "Leonard Bell"
+      person_id: "66343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elderly Lady"
+      performer: "Mary Grace Canfield"
+      person_id: "75815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Michael Citro"
+      person_id: "78538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrea"
+      performer: "Nehemiah Persoff"
+      person_id: "84089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Supporting Monk"
+      performer: "Pitt Herbert"
+      person_id: "89530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matti"
+      performer: "Philip Robinson"
+      person_id: "89828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ludovico"
+      performer: "Philip Swander"
+      person_id: "89858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Richard Leone"
+      person_id: "92916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbarini"
+      performer: "Rusty Lane"
+      person_id: "97017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clavius"
+      performer: "Taylor Graves"
+      person_id: "103137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philosopher"
+      performer: "Thomas Palmer"
+      person_id: "104694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Informer"
+      performer: "Warren Stevens"
+      person_id: "109552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Infuriated Monk"
+      performer: "Werner Klemperer"
+      person_id: "109728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Cardinal"
+      performer: "Wesley Addy"
+      person_id: "109740"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Albert Brush"
+      person_id: "2029"
+    - department: "music"
+      role: "composer"
+      name: "Hanns Eisler"
+      person_id: "43086"
+    - department: "direction"
+      role: "director"
+      name: "Joseph Losey"
+      person_id: "59780"
+    - department: "direction"
+      role: "choreographer"
+      name: "Lotte Goslar"
+      person_id: "68806"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robert Davison"
+      person_id: "93965"
+  producers:
+    - role: "producer"
+      name: "T Edward Hambleton"
+      person_id: "102772"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Galileo
@@ -34,14 +362,21 @@ sources:
 | Previewed from | — |
 | Closed | 1947-12-14 |
 | Performances | 6 |
-| Theatre | Maxine Elliott's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Maxine Elliott's Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| A Monk | Leonard Bell, Sidney Bassler |
+| A Monk | Sidney Bassler |
+| A Monk | Leonard Bell |
 | A Scholar | Frank Campanella |
 | Andrea | Nehemiah Persoff |
 | Ballade Singer | Harris Brown |
@@ -69,11 +404,17 @@ sources:
 | Priuli | Fred Stewart |
 | Sagredo | John Straub |
 | Sarti | Hester Sondergaard |
-| Singer | Albert Tavares, Michael Citro, Richard Leone |
+| Singer | Albert Tavares |
+| Singer | Michael Citro |
+| Singer | Richard Leone |
 | Supporting Monk | Pitt Herbert |
 | Virginia | Joan McCracken |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -101,24 +442,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | T Edward Hambleton |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Bertolt Brecht |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

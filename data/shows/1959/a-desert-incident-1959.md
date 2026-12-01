@@ -1,25 +1,242 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321353"
 title: "A Desert Incident"
 slug: "a-desert-incident-1959"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1959-03-24"
-closing_date: "1959-03-28"
-preview_date: null
-performances: 7
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1959-03-24"
+  closing: "1959-03-28"
+counts:
+  previews: null
+  performances: 7
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1959-03-24"
+      end: "1959-03-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Professor Ashley"
+      performer: "Cameron Prud'homme"
+      person_id: "14052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pokey"
+      performer: "Chailendra Jones"
+      person_id: "15784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edwin Barkley"
+      performer: "Charles Gerald"
+      person_id: "16342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Horton"
+      performer: "Dorothy Blackburn"
+      person_id: "24882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Mark Grahame"
+      performer: "Edwin Sherin"
+      person_id: "28576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose Endicott"
+      performer: "Eileen Letchworth"
+      person_id: "28771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angela Ashley"
+      performer: "Francie Myers"
+      person_id: "34936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robbie Horton"
+      performer: "Jerry Lord"
+      person_id: "54970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lewis Endicott"
+      performer: "John Heldabrand"
+      person_id: "57691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Thunder"
+      performer: "Jon Richards"
+      person_id: "59059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose Endicott"
+      performer: "Lynne Forrester"
+      person_id: "70496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angela Ashley"
+      performer: "Mary Susan Locke"
+      person_id: "76283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Mark Grahame"
+      performer: "Paul Roebling"
+      person_id: "87950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Thunder"
+      performer: "Philip Kenneally"
+      person_id: "89757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robbie Horton"
+      performer: "Ronnie Tourso"
+      person_id: "95876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Basil Ashley"
+      performer: "Shepperd Strudwick"
+      person_id: "99756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Elinor Ashley"
+      performer: "Sylvia Daneel"
+      person_id: "102630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Horton"
+      performer: "Walter Klavun"
+      person_id: "109157"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger"
+      name: "Mickey Leonard"
+      person_id: "79491"
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "lighting designer"
+      name: "Howard Bay"
+      person_id: "47356"
+  producers:
+    - role: "producer (in association with)"
+      name: "Morris Feld"
+      person_id: "81848"
+    - role: "producer"
+      name: "Tad Danielewski"
+      person_id: "102921"
+  crew:
+    - role: "stage manager"
+      name: "Jon Richards"
+      person_id: "59059"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # A Desert Incident
@@ -34,14 +251,21 @@ sources:
 | Previewed from | — |
 | Closed | 1959-03-28 |
 | Performances | 7 |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Angela Ashley | Francie Myers, Mary Susan Locke |
+| Angela Ashley | Francie Myers |
+| Angela Ashley | Mary Susan Locke |
 | Dr. Basil Ashley | Shepperd Strudwick |
 | Edwin Barkley | Charles Gerald |
 | General Horton | Walter Klavun |
@@ -50,12 +274,20 @@ sources:
 | Mrs. Horton | Dorothy Blackburn |
 | Pokey | Chailendra Jones |
 | Professor Ashley | Cameron Prud'homme |
-| Robbie Horton | Jerry Lord, Ronnie Tourso |
-| Rose Endicott | Eileen Letchworth, Lynne Forrester |
-| Sir Mark Grahame | Edwin Sherin, Paul Roebling |
-| Tom Thunder | Jon Richards, Philip Kenneally |
+| Robbie Horton | Jerry Lord |
+| Robbie Horton | Ronnie Tourso |
+| Rose Endicott | Eileen Letchworth |
+| Rose Endicott | Lynne Forrester |
+| Sir Mark Grahame | Edwin Sherin |
+| Sir Mark Grahame | Paul Roebling |
+| Tom Thunder | Jon Richards |
+| Tom Thunder | Philip Kenneally |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -63,6 +295,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | composer (incidental music) | Peter Howard |
 | music arranger | Mickey Leonard |
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -87,23 +323,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Jon Richards |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Pearl S Buck |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,31 +1,386 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6476"
 title: "Pacific Overtures"
 slug: "pacific-overtures-1976"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1976-01-11"
-closing_date: "1976-06-27"
-preview_date: null
-performances: 193
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Kennedy Center [Opera House]"
-  city: "Washington"
-  id: "5559"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1976-01-11"
+  closing: "1976-06-27"
+counts:
+  previews: null
+  performances: 193
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Kennedy Center [Opera House]"
+        city: "Washington"
+        start: "1976-01-11"
+        end: "1976-06-27"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Observer"
+      performer: "Alvin Ing"
+      person_id: "4098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Japanese Merchant"
+      performer: "Conrad Yama"
+      person_id: "19516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Proscenium Servant, Sailor and Townsperson"
+      performer: "Diane Lam"
+      person_id: "23390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Proscenium Servant, Sailor and Townsperson"
+      performer: "Dingo Secretario"
+      person_id: "23599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samurai"
+      performer: "Ernest Abuba"
+      person_id: "31436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madam"
+      performer: "Ernest Harada"
+      person_id: "31510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shogun's Wife"
+      performer: "Freda Foh Shen"
+      person_id: "36728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samurai's Daughter"
+      performer: "Freddy Mao"
+      person_id: "36771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician - Shamisen"
+      performer: "Fusako Yoshida"
+      person_id: "37243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Gedde Watanabe"
+      person_id: "37867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commodore Matthew Calbraith Perry"
+      performer: "Haruki Fujimoto"
+      person_id: "44545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kayama"
+      performer: "Isao Sato"
+      person_id: "49020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord of the South"
+      performer: "Jae Woo Lee"
+      person_id: "51063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Admiral"
+      performer: "James Dybas"
+      person_id: "51437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Proscenium Servant, Sailor and Townsperson"
+      performer: "Joey Ginza"
+      person_id: "56656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Proscenium Servant, Sailor and Townsperson"
+      performer: "Kenneth S Eiland"
+      person_id: "63440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Proscenium Servant, Sailor and Townsperson"
+      performer: "Kevin Maung"
+      person_id: "63674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Proscenium Servant, Sailor and Townsperson"
+      performer: "Kim Miyori"
+      person_id: "63809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Williams"
+      performer: "Larry Hama"
+      person_id: "64714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Leslie Watanabe"
+      person_id: "66790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Proscenium Servant, Sailor and Townsperson"
+      performer: "Mark Hsu Syers"
+      person_id: "74667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shogun's Companion"
+      performer: "Patrick Kinser Lau"
+      person_id: "87213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Observer"
+      performer: "Ricardo Tobia"
+      person_id: "92426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manjiro"
+      performer: "Sab Shimono"
+      person_id: "97731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swordsman"
+      performer: "Soon Teck Oh"
+      person_id: "100592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Proscenium Servant, Sailor and Townsperson"
+      performer: "Susan Kikuchi"
+      person_id: "102120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noble"
+      performer: "Timm Fujii"
+      person_id: "105018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Imperial Priest"
+      performer: "Tom Matsusaka"
+      person_id: "105503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Proscenium Servant, Sailor and Townsperson"
+      performer: "Tony Marinyo"
+      person_id: "105926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abe, First Councillor"
+      performer: "Yuki Shimoda"
+      person_id: "112339"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "dance music"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "associate conductor"
+      name: "Les Scott"
+      person_id: "66611"
+    - department: "music"
+      role: "musical director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Annette Brafman Meyers"
+      person_id: "5966"
+    - department: "direction"
+      role: "choreographer"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "design"
+      role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "costume designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "sound designer"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "make-up designer"
+      name: "Richard Allen"
+      person_id: "92466"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "producer"
+      name: "Harold Prince"
+      person_id: "43400"
+    - role: "producer (in association with)"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+  crew:
+    - role: "assistant stage manager"
+      name: "Carlos Gorbea"
+      person_id: "14511"
+    - role: "production stage manager"
+      name: "George Martin"
+      person_id: "39096"
+    - role: "stage manager"
+      name: "John Grigas"
+      person_id: "57594"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Pacific Overtures"
+  url: "https://en.wikipedia.org/wiki/Pacific_Overtures"
+  pageid: 24965
+  match_score: 9
+  summary: "Pacific Overtures is a musical with music and lyrics by Stephen Sondheim, and a book by John Weidman, with \"additional material by\" Hugh Wheeler.\nSet in nineteenth-century Japan, it tells the story of the country's westernization starting in 1853, when American ships forcibly opened it to the rest of the world. The story is told from the point of view of the Japanese, and focuses in particular on the lives of two friends who are caught in the change.\nSondheim wrote the score in a quasi-Japanese musical style of parallel 4ths and no leading-tone. He did not use the pentatonic scale; the 4th degree of the major scale is represented from the opening number through the finale, as Sondheim found just five pitches too limiting. The music contrasts Japanese contemplation (\"There Is No Other Way\") with Western ingenuousness (\"Please Hello\"), while over the course of the 127 years Western harmonies, tonality, and even lyrics are infused into the score. The score is generally considered to be one of Sondheim's most ambitious and sophisticated efforts.\nThe original Broadway production of Pacific Overtures in 1976 was staged in Kabuki theatre form, with men playing women's parts and set …"
+  plot: "Act I\nConceived as a Japanese playwright's version of an American musical about American influences on Japan, Pacific Overtures opens in July 1853. As traditional Japanese music plays, the Reciter is revealed on stage. Since foreigners were expelled from the island empire two hundred and fifty years previously, explains the Reciter, elsewhere wars are fought and machines are rumbling, but in Nippon they paint screens, plant rice, exchange bows, and enjoy peace and serenity, and there has been nothing to threaten the changeless cycle of their days (\"The Advantages of Floating in the Middle of the Sea\"). However, unknown to the Nipponese, President Millard Fillmore, determined to open up trade with Japan, has sent Commodore Matthew C. Perry and a fleet of four warships across the Pacific.\nTo the consternation of Lord Abe and the Shogun's other Councillors, the stirrings of trouble begin with the appearance of Manjiro, a fisherman who had been lost at sea and rescued by Americans. He has returned to Japan and now attempts to warn the authorities of the approaching warships, but is instead arrested for consorting with foreigners. A minor samurai, Kayama Yezaemon, is appointed Prefect of Police at Uraga to drive the Americans away - news which leaves his wife Tamate grief-stricken, since Kayama will certainly fail and both will then have to commit seppuku. As he leaves, she expresses her feelings in dance as two Observers describe the scene and sing her thoughts and words (\"There Is No Other Way\"). As a Fisherman, a Thief, and other locals relate the sight of the \"Four Black Dragons\" roaring through the sea, an extravagant Oriental caricature of the USS Powhatan pulls into harbor. Kayama is sent out in a boat to meet with the Americans but he is laughed at and rejected as not being important enough. He enlists the aid of Manjiro, the only man in Japan who has dealt with Americans; disguised as a great lord and speaking arrogantly, Manjiro is able to get an answer from them: Commodore Perry must meet the Shogun within six days or else he will shell the city. Facing this ultimatum, the Shogun refuses to commit himself to an answer and takes to his bed. Exasperated by his indecision and continued procrastination, his Mother, with elaborate courtesy, slowly poisons him. (\"Chrysanthemum Tea\").\nKayama devises a plan by which the Americans can be received without technically setting foot on Japanese soil, thanks to a covering of tatami mats and a raised Treaty House in a small cove in Kanagawa, for which he is made Governor of Uraga. He and Manjiro set off for Uraga, forging a bond of friendship through the exchange of \"Poems\". Kayama has saved Japan, but it is too late to save Tamate: when Kayama arrives at his home, he finds that she is dead, having committed seppuku after having received no news of Kayama for many days. Already events are moving beyond the control of the old order: the two men pass a Madam instructing her inexperienced Oiran girls in the art of seduction as they prepare for the arrival of the foreign devils (\"Welcome to Kanagawa\").\nCommodore Perry and his men disembark and, on their \"March to the Treaty House\", demonstrate their goodwill by offering such gifts as two bags of Irish potatoes and a copy of Owen's \"Geology of Minnesota\", gifts that make the Nipponese reciprocal gifts seem insignificant. The negotiations themselves are observed through the memories of three who were there: a warrior hidden beneath the floor of the Treaty House who could hear the debates, a young boy who could see the action from his perch in the tree outside, and the boy as an old man recalling that without \"Someone In a Tree\", a silent watcher, history is incomplete. Initially, it seems as if Kayama and the Nipponese have won; the Americans depart in peace. But the barbarian figure of Commodore Perry leaps out to perform a traditional Kabuki \"Lion Dance\", which ends as a strutting, triumphalist, all-American cakewalk.\n\nAct II\nThe child …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Pacific Overtures
 
 *Original musical · opened 11 January 1976 at the Kennedy Center [Opera House], Washington*
+
+## Summary
+
+Pacific Overtures is a musical with music and lyrics by Stephen Sondheim, and a book by John Weidman, with "additional material by" Hugh Wheeler.
+Set in nineteenth-century Japan, it tells the story of the country's westernization starting in 1853, when American ships forcibly opened it to the rest of the world. The story is told from the point of view of the Japanese, and focuses in particular on the lives of two friends who are caught in the change.
+Sondheim wrote the score in a quasi-Japanese musical style of parallel 4ths and no leading-tone. He did not use the pentatonic scale; the 4th degree of the major scale is represented from the opening number through the finale, as Sondheim found just five pitches too limiting. The music contrasts Japanese contemplation ("There Is No Other Way") with Western ingenuousness ("Please Hello"), while over the course of the 127 years Western harmonies, tonality, and even lyrics are infused into the score. The score is generally considered to be one of Sondheim's most ambitious and sophisticated efforts.
+The original Broadway production of Pacific Overtures in 1976 was staged in Kabuki theatre form, with men playing women's parts and set …
 
 ## Run
 
@@ -35,8 +390,18 @@ sources:
 | Previewed from | — |
 | Closed | 1976-06-27 |
 | Performances | 193 |
-| Theatre | Kennedy Center [Opera House] |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Kennedy Center [Opera House] | Washington | 1976-01-11 | 1976-06-27 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -55,8 +420,17 @@ sources:
 | Manjiro | Sab Shimono |
 | Musician - Shamisen | Fusako Yoshida |
 | Noble | Timm Fujii |
-| Observer | Alvin Ing, Ricardo Tobia |
-| Proscenium Servant, Sailor and Townsperson | Diane Lam, Dingo Secretario, Joey Ginza, Kenneth S Eiland, Kevin Maung, Kim Miyori, Mark Hsu Syers, Susan Kikuchi, Tony Marinyo |
+| Observer | Alvin Ing |
+| Observer | Ricardo Tobia |
+| Proscenium Servant, Sailor and Townsperson | Susan Kikuchi |
+| Proscenium Servant, Sailor and Townsperson | Tony Marinyo |
+| Proscenium Servant, Sailor and Townsperson | Diane Lam |
+| Proscenium Servant, Sailor and Townsperson | Dingo Secretario |
+| Proscenium Servant, Sailor and Townsperson | Joey Ginza |
+| Proscenium Servant, Sailor and Townsperson | Kenneth S Eiland |
+| Proscenium Servant, Sailor and Townsperson | Kevin Maung |
+| Proscenium Servant, Sailor and Townsperson | Kim Miyori |
+| Proscenium Servant, Sailor and Townsperson | Mark Hsu Syers |
 | Samurai | Ernest Abuba |
 | Samurai's Daughter | Freddy Mao |
 | Shogun's Companion | Patrick Kinser Lau |
@@ -64,7 +438,11 @@ sources:
 | Swordsman | Soon Teck Oh |
 | Williams | Larry Hama |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -114,6 +492,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | George Martin |
 | stage manager | John Grigas |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -126,18 +508,43 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | John Jay Moore |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act I
+Conceived as a Japanese playwright's version of an American musical about American influences on Japan, Pacific Overtures opens in July 1853. As traditional Japanese music plays, the Reciter is revealed on stage. Since foreigners were expelled from the island empire two hundred and fifty years previously, explains the Reciter, elsewhere wars are fought and machines are rumbling, but in Nippon they paint screens, plant rice, exchange bows, and enjoy peace and serenity, and there has been nothing to threaten the changeless cycle of their days ("The Advantages of Floating in the Middle of the Sea"). However, unknown to the Nipponese, President Millard Fillmore, determined to open up trade with Japan, has sent Commodore Matthew C. Perry and a fleet of four warships across the Pacific.
+To the consternation of Lord Abe and the Shogun's other Councillors, the stirrings of trouble begin with the appearance of Manjiro, a fisherman who had been lost at sea and rescued by Americans. He has returned to Japan and now attempts to warn the authorities of the approaching warships, but is instead arrested for consorting with foreigners. A minor samurai, Kayama Yezaemon, is appointed Prefect of Police at Uraga to drive the Americans away - news which leaves his wife Tamate grief-stricken, since Kayama will certainly fail and both will then have to commit seppuku. As he leaves, she expresses her feelings in dance as two Observers describe the scene and sing her thoughts and words ("There Is No Other Way"). As a Fisherman, a Thief, and other locals relate the sight of the "Four Black Dragons" roaring through the sea, an extravagant Oriental caricature of the USS Powhatan pulls into harbor. Kayama is sent out in a boat to meet with the Americans but he is laughed at and rejected as not being important enough. He enlists the aid of Manjiro, the only man in Japan who has dealt with Americans; disguised as a great lord and speaking arrogantly, Manjiro is able to get an answer from them: Commodore Perry must meet the Shogun within six days or else he will shell the city. Facing this ultimatum, the Shogun refuses to commit himself to an answer and takes to his bed. Exasperated by his indecision and continued procrastination, his Mother, with elaborate courtesy, slowly poisons him. ("Chrysanthemum Tea").
+Kayama devises a plan by which the Americans can be received without technically setting foot on Japanese soil, thanks to a covering of tatami mats and a raised Treaty House in a small cove in Kanagawa, for which he is made Governor of Uraga. He and Manjiro set off for Uraga, forging a bond of friendship through the exchange of "Poems". Kayama has saved Japan, but it is too late to save Tamate: when Kayama arrives at his home, he finds that she is dead, having committed seppuku after having received no news of Kayama for many days. Already events are moving beyond the control of the old order: the two men pass a Madam instructing her inexperienced Oiran girls in the art of seduction as they prepare for the arrival of the foreign devils ("Welcome to Kanagawa").
+Commodore Perry and his men disembark and, on their "March to the Treaty House", demonstrate their goodwill by offering such gifts as two bags of Irish potatoes and a copy of Owen's "Geology of Minnesota", gifts that make the Nipponese reciprocal gifts seem insignificant. The negotiations themselves are observed through the memories of three who were there: a warrior hidden beneath the floor of the Treaty House who could hear the debates, a young boy who could see the action from his perch in the tree outside, and the boy as an old man recalling that without "Someone In a Tree", a silent watcher, history is incomplete. Initially, it seems as if Kayama and the Nipponese have won; the Americans depart in peace. But the barbarian figure of Commodore Perry leaps out to perform a traditional Kabuki "Lion Dance", which ends as a strutting, triumphalist, all-American cakewalk.
+
+Act II
+The child …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is in Washington, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Pacific Overtures](https://en.wikipedia.org/wiki/Pacific_Overtures) (CC BY-SA).

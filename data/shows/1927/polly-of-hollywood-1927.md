@@ -1,25 +1,266 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2076"
 title: "Polly of Hollywood"
 slug: "polly-of-hollywood-1927"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1927-02-21"
-closing_date: null
-preview_date: null
-performances: 24
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "George M. Cohan's Theatre"
-  city: "New York"
-  id: "5266"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-02-21"
+  closing: null
+counts:
+  previews: null
+  performances: 24
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "George M. Cohan's Theatre"
+      city: "New York"
+      start: "1927-02-21"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dancer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julie"
+      performer: "Alice Wood"
+      person_id: "3512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Typist"
+      performer: "Anna Mycue"
+      person_id: "5653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abe Stein"
+      performer: "Barney Ward"
+      person_id: "8477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valencia"
+      performer: "Bertee Beaumont"
+      person_id: "9955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Dix"
+      performer: "Dave Ferguson"
+      person_id: "21403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nelse"
+      performer: "Earle S Dewey"
+      person_id: "26486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gambler"
+      performer: "Edward Gargan"
+      person_id: "27909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chick"
+      performer: "Franker Woods"
+      person_id: "36122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moe Stein"
+      performer: "Hugh Herbert"
+      person_id: "47676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pablo"
+      performer: "Hugh Kidder"
+      person_id: "47689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hymie Cohen"
+      performer: "Jacob Prank"
+      person_id: "50896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff"
+      performer: "Jerome Daley"
+      person_id: "54793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Driver"
+      performer: "John Agee"
+      person_id: "56742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irene"
+      performer: "Lillian Jordan"
+      person_id: "67427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roberta"
+      performer: "Marguerite Zender"
+      person_id: "73034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Camera Man"
+      performer: "Matty Fain"
+      person_id: "76833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polly"
+      performer: "Midgie Miller"
+      person_id: "79520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Property Man"
+      performer: "R Luketas"
+      person_id: "90710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greener"
+      performer: "Robert G Pitkin"
+      person_id: "94133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Director"
+      performer: "Willard Hall"
+      person_id: "110099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roderick"
+      performer: "William Friend"
+      person_id: "110644"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Gus Salzer"
+      person_id: "42211"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Walter Brooks"
+      person_id: "108954"
+    - department: "direction"
+      role: "director (staging)"
+      name: "William Morrissey"
+      person_id: "111207"
+    - department: "design"
+      role: "costume designer"
+      name: "Paul Aimes"
+      person_id: "87413"
+  producers:
+    - role: "producer"
+      name: "Harry L Cort"
+      person_id: "44141"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Polly of Hollywood
@@ -34,8 +275,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 24 |
-| Theatre | George M. Cohan's Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | George M. Cohan's Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -64,7 +311,11 @@ sources:
 | Typist | Anna Mycue |
 | Valencia | Bertee Beaumont |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -91,25 +342,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Harry L Cort |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Edmund Joseph |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

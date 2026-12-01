@@ -1,25 +1,309 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323616"
 title: "Sandhog"
 slug: "sandhog-1954"
+aliases: []
 show_type: "musical"
 production_type: null
-opening_date: "1954-11-23"
-closing_date: "1955-01-02"
-preview_date: null
-performances: 48
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Phoenix Theatre"
-  city: "New York"
-  id: "7980"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1954-11-23"
+  closing: "1955-01-02"
+counts:
+  previews: null
+  performances: 48
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Phoenix Theatre"
+      city: "New York"
+      start: "1954-11-23"
+      end: "1955-01-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ring Leader"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheela Cavanaugh"
+      performer: "Alice Ghostley"
+      person_id: "3278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl with a Ball"
+      performer: "Betty Ageloff"
+      person_id: "10451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katie O'Sullivan"
+      performer: "Betty Oakes"
+      person_id: "10762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tim Cavanaugh"
+      performer: "David Brooks"
+      person_id: "21565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Night Shift Foreman"
+      performer: "David Hooks"
+      person_id: "21857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandy"
+      performer: "David Winters"
+      person_id: "22428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandhog Wife"
+      performer: "Doree Simmons"
+      person_id: "24573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Clayton"
+      performer: "Douglas Collins"
+      person_id: "25650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Small Fry"
+      performer: "Eliot Feld"
+      person_id: "29374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandhog"
+      performer: "Elliot Freeman"
+      person_id: "30054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sharkey"
+      performer: "Gordon Dilworth"
+      person_id: "41266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny O'Sullivan"
+      performer: "Jack Cassidy"
+      person_id: "50132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Air Lock Foreman"
+      performer: "John Carter"
+      person_id: "57094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam on the Stick"
+      performer: "Leon Bibb"
+      person_id: "66177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ginny Cayton"
+      performer: "Mareda Gaither"
+      person_id: "72252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Novak"
+      performer: "Mary Kane"
+      person_id: "75941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Novak"
+      performer: "Michael Kermoyan"
+      person_id: "78847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandhog Wife"
+      performer: "Mitzi Wilson"
+      person_id: "81242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henderson"
+      performer: "Mordecai Bauman"
+      person_id: "81776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Red"
+      performer: "Muriel Manings"
+      person_id: "82961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Burger"
+      performer: "Paul Ukena"
+      person_id: "88055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandhog"
+      performer: "Peter Maravell"
+      person_id: "89314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Robert DeCormier"
+      person_id: "93973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andy Cayton"
+      performer: "Rodester Timmons"
+      person_id: "95292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandhog Wife"
+      performer: "Stephanie Scourby"
+      person_id: "101171"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Ben Steinberg"
+      person_id: "9308"
+    - department: "music"
+      role: "orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "direction"
+      role: "director"
+      name: "Howard Da Silva"
+      person_id: "47388"
+    - department: "direction"
+      role: "choreographer"
+      name: "Sophie Maslow"
+      person_id: "100614"
+    - department: "design"
+      role: "scenic designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "costume designer"
+      name: "Toni Ward"
+      person_id: "105819"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (by special arrangement with )"
+      name: "Rachel Productions"
+      person_id: "90866"
+  crew:
+    - role: "production stage manager"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "stage manager"
+      name: "Richard Blofson"
+      person_id: "92533"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Sandhog
@@ -34,8 +318,14 @@ sources:
 | Previewed from | — |
 | Closed | 1955-01-02 |
 | Performances | 48 |
-| Theatre | Phoenix Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Phoenix Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,15 +347,22 @@ sources:
 | Red | Muriel Manings |
 | Ring Leader | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Sam on the Stick | Leon Bibb |
-| Sandhog | Elliot Freeman, Peter Maravell |
-| Sandhog Wife | Doree Simmons, Mitzi Wilson, Stephanie Scourby |
+| Sandhog | Elliot Freeman |
+| Sandhog | Peter Maravell |
+| Sandhog Wife | Stephanie Scourby |
+| Sandhog Wife | Doree Simmons |
+| Sandhog Wife | Mitzi Wilson |
 | Sandy | David Winters |
 | Sharkey | Gordon Dilworth |
 | Sheela Cavanaugh | Alice Ghostley |
 | Small Fry | Eliot Feld |
 | Tim Cavanaugh | David Brooks |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -102,23 +399,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Bernard Gersten |
 | stage manager | Richard Blofson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Waldo Salt |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

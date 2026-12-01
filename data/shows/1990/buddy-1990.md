@@ -1,30 +1,352 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2960"
 title: "Buddy"
 slug: "buddy-1990"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1990-11-04"
-closing_date: "1991-05-19"
-preview_date: null
-performances: 225
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1990-11-04"
+  closing: "1991-05-19"
+counts:
+  previews: null
+  performances: 225
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1990-11-04"
+      end: "1991-05-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Musician at Apollo"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician at Apollo"
+      performer: "Alvin Crawford"
+      person_id: "4091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe B. Mauldin"
+      performer: "Bobby Prochaska"
+      person_id: "12326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jingle Singer"
+      performer: "Caren Cole"
+      person_id: "14189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Big Bopper"
+      performer: "David Mucci"
+      person_id: "22084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician at Apollo"
+      performer: "Demo Cates"
+      person_id: "22916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jingle Singer, WWOL"
+      performer: "Denese Matthews"
+      person_id: "22925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clearlake MC"
+      performer: "Don Stitt"
+      person_id: "24113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hipockets Duncan"
+      performer: "Fred Sanders"
+      person_id: "36627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer at Apollo"
+      performer: "Jerome Smith Jr."
+      person_id: "54846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bopper"
+      performer: "Jill Hennessy"
+      person_id: "55384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vi Petty"
+      performer: "Jo Lynn Burks"
+      person_id: "55766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buddy Holly"
+      performer: "Ken Triwush"
+      person_id: "63240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Hayrider"
+      performer: "Kevin Fox"
+      person_id: "63637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norman Petty"
+      performer: "Kurt Ziskie"
+      person_id: "64244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman in Woods"
+      performer: "Liliane Stilwell"
+      person_id: "67248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apollo Singer"
+      performer: "Lorene Scott"
+      person_id: "68554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jingle Singer, WWOL"
+      performer: "Lorraine Scott"
+      person_id: "68759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Louis Tucci"
+      person_id: "69289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Hayrider"
+      performer: "Melanie Doane"
+      person_id: "78037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buddy Holly"
+      performer: "Paul Hipp"
+      person_id: "87695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English DJ"
+      performer: "Paul McQuillan"
+      person_id: "87835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Engineer (KDAV)"
+      performer: "Philip Anthony"
+      person_id: "89653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Belmont"
+      performer: "Russ Jolly"
+      person_id: "96904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apollo Singer"
+      performer: "Sandra Caldwell"
+      person_id: "98468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Daw"
+      performer: "Steve Steiner"
+      person_id: "101599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Decca Session Musician"
+      performer: "Tom Nash"
+      person_id: "105531"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Buddy Holly"
+      person_id: "13425"
+    - department: "music"
+      role: "musical director"
+      name: "Paul Jury"
+      person_id: "87736"
+    - department: "direction"
+      role: "director"
+      name: "Rob Bettinson"
+      person_id: "93586"
+    - department: "design"
+      role: "scenic designer"
+      name: "Andy Walmsley"
+      person_id: "4915"
+    - department: "design"
+      role: "costume designer"
+      name: "Carolyn Smith"
+      person_id: "15064"
+    - department: "design"
+      role: "lighting designer"
+      name: "Graham McLusky"
+      person_id: "41783"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Kevin Mahoney"
+      person_id: "63667"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Lawrence Boyette"
+      person_id: "65256"
+    - department: "design"
+      role: "sound designer"
+      name: "Rick Price"
+      person_id: "93350"
+  producers:
+    - role: "executive producer"
+      name: "Brian Sewell"
+      person_id: "12949"
+    - role: "associate producer"
+      name: "Contracts International Ltd"
+      person_id: "19650"
+    - role: "producer"
+      name: "Greg Smith"
+      person_id: "41911"
+  crew:
+    - role: "assistant stage manager"
+      name: "David Callander"
+      person_id: "21594"
+    - role: "stage manager"
+      name: "Gary M Zabinski"
+      person_id: "37736"
+    - role: "production manager"
+      name: "Patrick Molony"
+      person_id: "87236"
+    - role: "production stage manager"
+      name: "Peter B Mumford"
+      person_id: "89005"
+  orchestra:
+    - instrument: "guitars and basses provided from their reissue collection by"
+      performer: "Fender Musical Instruments"
+      person_id: "33646"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Buddy: The Buddy Holly Story"
+  url: "https://en.wikipedia.org/wiki/Buddy%3A_The_Buddy_Holly_Story"
+  pageid: 10037717
+  match_score: 8
+  summary: "Buddy: The Buddy Holly Story is a musical in two acts written by Alan Janes, and featuring the music of Buddy Holly. It opened at the Plymouth Theatre Royal in August 1989 before It transferred to the Victoria Palace Theatre on 12 October 1989. An early example of the jukebox musical, Buddy ran in London's West End for over 12 years, playing 5,140 performances. Janes took over the producing of the show himself in 2004, and Buddy has been on tour extensively in the UK since then, having played Broadway, five U.S. National Tours and numerous other productions around the world. The show was nominated for an Olivier Award for Best Musical."
+  plot: "In 1956, with the support of Lubbock, Texas, radio DJ, Hipockets Duncan, Buddy and his two friends form a Country & Western band – Buddy Holly & the Crickets – and begin a career in music. After a difficult start at Decca Records in Nashville, they sign a contract with up-and-coming, innovative record producer Norman Petty, who is based in Clovis, New Mexico. Buddy Holly & the Crickets start to record hits from the studio built in Norman's backyard, among them \"That'll Be the Day\", which climbed the charts to number one. Buddy Holly & the Crickets became the hottest act in the country and began a national tour.\nBuddy and his band go to New York where they perform at the Apollo Theater in New York City, making history as the first white band to perform there.\n\nWhile recording in New York, Buddy proposes to Maria Elena Santiago, the Puerto Rican receptionist of his music publisher after a courtship of all of five hours. Newly married and ambitious, he shifts focus to New York and a rift develops between him and the Crickets. After a declaration of home truths during a recording session, the band split and Buddy unexpectedly finds himself having to pursue a solo career.\nBuddy joins The Winter Dance Party of 1959, a bus tour through the Midwest quenching the teenage thirst for the \"new music called Rock 'n' Roll\" The tour is hard work, the weather conditions appalling and the performers are alternating between sleeping in the luggage racks and dropping into hospital to be treated for frostbite.\nThe story ends on February 3, 1959, after a rocking concert with the \"Big Bopper\" J.P. Richardson and Ritchie Valens at the Surf Ballroom in Clear Lake, Iowa. Buddy makes the fateful decision to break his promise to his pregnant wife not to fly, as he and the other two headliners board a small plane and take off into the night destined for their next show. During a snow storm, in the dead of night, the plane crashes and spares no survivors."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Buddy
 
 *Original musical · opened 04 November 1990 at the Shubert Theatre (Broadway), New York*
+
+## Summary
+
+Buddy: The Buddy Holly Story is a musical in two acts written by Alan Janes, and featuring the music of Buddy Holly. It opened at the Plymouth Theatre Royal in August 1989 before It transferred to the Victoria Palace Theatre on 12 October 1989. An early example of the jukebox musical, Buddy ran in London's West End for over 12 years, playing 5,140 performances. Janes took over the producing of the show himself in 2004, and Buddy has been on tour extensively in the UK since then, having played Broadway, five U.S. National Tours and numerous other productions around the world. The show was nominated for an Olivier Award for Best Musical.
 
 ## Run
 
@@ -34,18 +356,27 @@ sources:
 | Previewed from | — |
 | Closed | 1991-05-19 |
 | Performances | 225 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | A Belmont | Russ Jolly |
-| A Hayrider | Kevin Fox, Melanie Doane |
-| Apollo Singer | Lorene Scott, Sandra Caldwell |
+| A Hayrider | Kevin Fox |
+| A Hayrider | Melanie Doane |
+| Apollo Singer | Lorene Scott |
+| Apollo Singer | Sandra Caldwell |
 | Bopper | Jill Hennessy |
-| Buddy Holly | Ken Triwush, Paul Hipp |
+| Buddy Holly | Ken Triwush |
+| Buddy Holly | Paul Hipp |
 | Clearlake MC | Don Stitt |
 | Decca Session Musician | Tom Nash |
 | Engineer (KDAV) | Philip Anthony |
@@ -54,16 +385,23 @@ sources:
 | Hipockets Duncan | Fred Sanders |
 | Jack Daw | Steve Steiner |
 | Jingle Singer | Caren Cole |
-| Jingle Singer, WWOL | Denese Matthews, Lorraine Scott |
+| Jingle Singer, WWOL | Denese Matthews |
+| Jingle Singer, WWOL | Lorraine Scott |
 | Joe B. Mauldin | Bobby Prochaska |
-| Musician at Apollo | Alvin Crawford, Demo Cates, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Musician at Apollo | Demo Cates |
+| Musician at Apollo | Alvin Crawford |
+| Musician at Apollo | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Norman Petty | Kurt Ziskie |
 | Performer at Apollo | Jerome Smith Jr. |
 | The Big Bopper | David Mucci |
 | Vi Petty | Jo Lynn Burks |
 | Woman in Woods | Liliane Stilwell |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -125,16 +463,38 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Alan Janes |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In 1956, with the support of Lubbock, Texas, radio DJ, Hipockets Duncan, Buddy and his two friends form a Country & Western band – Buddy Holly & the Crickets – and begin a career in music. After a difficult start at Decca Records in Nashville, they sign a contract with up-and-coming, innovative record producer Norman Petty, who is based in Clovis, New Mexico. Buddy Holly & the Crickets start to record hits from the studio built in Norman's backyard, among them "That'll Be the Day", which climbed the charts to number one. Buddy Holly & the Crickets became the hottest act in the country and began a national tour.
+Buddy and his band go to New York where they perform at the Apollo Theater in New York City, making history as the first white band to perform there.
+
+While recording in New York, Buddy proposes to Maria Elena Santiago, the Puerto Rican receptionist of his music publisher after a courtship of all of five hours. Newly married and ambitious, he shifts focus to New York and a rift develops between him and the Crickets. After a declaration of home truths during a recording session, the band split and Buddy unexpectedly finds himself having to pursue a solo career.
+Buddy joins The Winter Dance Party of 1959, a bus tour through the Midwest quenching the teenage thirst for the "new music called Rock 'n' Roll" The tour is hard work, the weather conditions appalling and the performers are alternating between sleeping in the luggage racks and dropping into hospital to be treated for frostbite.
+The story ends on February 3, 1959, after a rocking concert with the "Big Bopper" J.P. Richardson and Ritchie Valens at the Surf Ballroom in Clear Lake, Iowa. Buddy makes the fateful decision to break his promise to his pregnant wife not to fly, as he and the other two headliners board a small plane and take off into the night destined for their next show. During a snow storm, in the dead of night, the plane crashes and spares no survivors.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Buddy: The Buddy Holly Story](https://en.wikipedia.org/wiki/Buddy%3A_The_Buddy_Holly_Story) (CC BY-SA).

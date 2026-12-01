@@ -1,30 +1,306 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7095"
 title: "She Loves Me"
 slug: "she-loves-me-1963"
+aliases:
+  - "Sie liebt mich... (German title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1963-04-23"
-closing_date: "1964-01-11"
-preview_date: null
-performances: 302
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Eugene O'Neill Theatre"
-  city: "New York"
-  id: "5032"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1963-04-23"
+  closing: "1964-01-11"
+counts:
+  previews: null
+  performances: 302
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Eugene O'Neill Theatre"
+      city: "New York"
+      start: "1963-04-23"
+      end: "1964-01-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Busboy"
+      performer: "Al De Sio"
+      person_id: "1559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ilona Ritter"
+      performer: "Barbara Baxley"
+      person_id: "8128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amalia Balash"
+      performer: "Barbara Cook"
+      person_id: "8186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ferencz"
+      performer: "Bob Bishop"
+      person_id: "11937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georg Nowack"
+      performer: "Daniel Massey"
+      person_id: "21000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caroler"
+      performer: "Gino Conforti"
+      person_id: "40640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steven Kodaly"
+      performer: "Jack Cassidy"
+      person_id: "50132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack Leigh"
+      person_id: "50413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "5th Customer"
+      performer: "Jety Herlick"
+      person_id: "55333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caroler"
+      performer: "Jo Wilder"
+      person_id: "55791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Couple"
+      performer: "Joe Ross"
+      person_id: "56496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magda"
+      performer: "Judy West"
+      person_id: "60822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul"
+      performer: "Les Martin"
+      person_id: "66605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Maraczek"
+      performer: "Ludwig Donath"
+      person_id: "70088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Customer"
+      performer: "Marion Delano"
+      person_id: "74017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ladislav Sipos"
+      performer: "Nathaniel Frey"
+      person_id: "83963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Couple"
+      performer: "Peg Murray"
+      person_id: "88454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Viktor"
+      performer: "Pepe De+Chazza"
+      person_id: "88796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arpad Laszlo"
+      performer: "Ralph Williams"
+      person_id: "91230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer"
+      performer: "Trude Adams"
+      person_id: "106235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer"
+      performer: "Vicki Mansfield"
+      person_id: "107099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Headwaiter"
+      performer: "Wood Romoff"
+      person_id: "112099"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "musical director"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Jack Elliott"
+      person_id: "50224"
+    - department: "music"
+      role: "composer"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "music"
+      role: "lyricist"
+      name: "Sheldon Harnick"
+      person_id: "99680"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Carol Haney"
+      person_id: "14733"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "costume designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+  producers:
+    - role: "producer"
+      name: "Harold Prince"
+      person_id: "43400"
+    - role: "producer (in association with)"
+      name: "Lawrence N Kasha"
+      person_id: "65359"
+    - role: "producer (in association with)"
+      name: "Philip C McKenna"
+      person_id: "89677"
+  crew:
+    - role: "production stage manager"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "stage manager"
+      name: "Tom Stone"
+      person_id: "105627"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "She Loves Me"
+  url: "https://en.wikipedia.org/wiki/She_Loves_Me"
+  pageid: 1007893
+  match_score: 9
+  summary: "She Loves Me is a musical with a book by Joe Masteroff, music by Jerry Bock, and lyrics by Sheldon Harnick. The plot revolves around Budapest shop employees Georg and Amalia, who, despite being consistently at odds with each other at work, are unaware that each is the other's secret pen pal met through lonely-hearts ads. It was the third adaptation of the 1937 play Parfumerie by Hungarian playwright Miklós László, following the 1940 film The Shop Around the Corner and the 1949 musical version In the Good Old Summertime. It was followed by the 1998 movie You've Got Mail. \nThe musical premiered on Broadway in 1963 and ran for 301 performances, was produced in the West End in 1964, and received award-winning revivals on each side of the Atlantic in the 1990s as well as numerous regional productions. Although the original Broadway run was not a financial success, She Loves Me slowly became a cult classic, and the very successful 2016 Broadway revival became the first Broadway show ever to be live-streamed."
+  plot: "On a beautiful summer day in Budapest in 1934, the employees of Maraczek's Parfumerie arrive at work (\"Good Morning, Good Day\"). Working at the shop are Ladislav Sipos, a fretful middle-aged salesman with a family; teenage delivery boy Arpad Laszlo; thirty-something Ilona Ritter, who is having an affair with suave Steven Kodaly; and Georg Nowack, the shy assistant manager. Mr. Maraczek arrives to open the store, and soon business is under way (\"Sounds While Selling\"/\"Thank You, Madam\"). Georg has been exchanging letters with an anonymous woman he knows only as \"Dear Friend\", and he shares today's romantic letter with Sipos. Maraczek advises Georg to get married and recalls being a bachelor (\"Days Gone By\").\nArpad begins stocking the shelves with a new musical cigarette case. Mr. Maraczek bets Georg that they will manage to sell one within an hour. A nervous young woman, Amalia Balash, enters, hoping to obtain a job at the Parfumerie. When Georg tells her they are not hiring, she demands to speak with Maraczek. Amalia takes one of the cigarette cases and convinces a customer that it is really a musical candy box that plays each time it is opened to gently tell the owner \"no more candy\" (\"No More Candy\"). Maraczek is impressed and immediately hires Amalia.\nAs summer turns into autumn and then into the early days of winter, tension grows in the shop. Ilona and Kodaly are at odds, Mr. Maraczek is increasingly short-tempered with Georg, and Georg and Amalia bicker constantly. Georg finds solace in his anonymous romantic pen pal, not suspecting that his correspondent is none other than Amalia (\"Three Letters\"). Their fellow employees observe their bickering, and Sipos explains to Arpad that they argue because they unknowingly like each other very much. Arpad naively suggests they tell Georg and Amalia this, and Sipos retorts that they'd never believe it. Finally, in early December, the two \"Dear Friends\" arrange to meet in person.\nMaraczek humiliatingly dresses down Georg for a minor problem. Georg tells Sipos that tonight he will finally meet his \"dear friend\" (\"Tonight At Eight\"). Meanwhile, Amalia explains to Ilona that even though she has not met her \"dear friend\" yet, she knows him very well from his letters (\"I Don't Know His Name\").\nMr. Maraczek and Georg argue, and when it becomes obvious that Maraczek is about to fire Georg, Sipos knocks over the stack of musical cigarette boxes to distract him. Maraczek reprimands Sipos and leaves. Sipos tells Georg that no replacement would treat him as well as Georg does (\"Perspective\"). Maraczek insists that everyone stay late to decorate for Christmas, but Amalia says she must leave early for her date. Georg asks to leave too, but Mr. Maraczek refuses to let him go. Georg angrily quits, and the other employees sadly say goodbye to Georg (\"Goodbye Georg\").  Amalia leaves clutching a copy of Anna Karenina with a rose in it so that her \"dear friend\" will be able to identify her. She wonders if \"dear friend\" will like her (\"Will He Like Me?\") Meanwhile, inside the shop, Kodaly begins seducing Ilona (\"Ilona\"). They make a date, but when Mr. Maraczek insists they must close the store early, Kodaly realizes that he has time for a 9:30 date that he previously scheduled. He postpones his date with Ilona, and she angrily declares that she will never fall for a man like him again (\"I Resolve\"). Georg is nervous and asks Sipos to give \"dear friend\" a note explaining that Georg could not come.\nMr. Maraczek's private investigator enters the shop and tells him that Kodaly is having an affair with his wife. Maraczek had assumed it was Georg. The investigator leaves, and Maraczek's wife calls to say she'll be out late. Maraczek points a gun at his own head and pulls the trigger as Arpad enters the shop. Meanwhile, in the Cafe Imperiale, the head waiter is trying to maintain a romantic atmosphere as Amalia waits with her book and rose (\"Romantic Atmosphere\"). Georg and Sipos enter and are shocked to …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # She Loves Me
 
 *Original musical · opened 23 April 1963 at the Eugene O'Neill Theatre, New York*
+
+## Summary
+
+She Loves Me is a musical with a book by Joe Masteroff, music by Jerry Bock, and lyrics by Sheldon Harnick. The plot revolves around Budapest shop employees Georg and Amalia, who, despite being consistently at odds with each other at work, are unaware that each is the other's secret pen pal met through lonely-hearts ads. It was the third adaptation of the 1937 play Parfumerie by Hungarian playwright Miklós László, following the 1940 film The Shop Around the Corner and the 1949 musical version In the Good Old Summertime. It was followed by the 1998 movie You've Got Mail. 
+The musical premiered on Broadway in 1963 and ran for 301 performances, was produced in the West End in 1964, and received award-winning revivals on each side of the Atlantic in the 1990s as well as numerous regional productions. Although the original Broadway run was not a financial success, She Loves Me slowly became a cult classic, and the very successful 2016 Broadway revival became the first Broadway show ever to be live-streamed.
 
 ## Run
 
@@ -34,8 +310,14 @@ sources:
 | Previewed from | — |
 | Closed | 1964-01-11 |
 | Performances | 302 |
-| Theatre | Eugene O'Neill Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Eugene O'Neill Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,9 +328,12 @@ sources:
 | Amalia Balash | Barbara Cook |
 | Arpad Laszlo | Ralph Williams |
 | Busboy | Al De Sio |
-| Caroler | Gino Conforti, Jo Wilder |
-| Couple | Joe Ross, Peg Murray |
-| Customer | Trude Adams, Vicki Mansfield |
+| Caroler | Gino Conforti |
+| Caroler | Jo Wilder |
+| Couple | Joe Ross |
+| Couple | Peg Murray |
+| Customer | Trude Adams |
+| Customer | Vicki Mansfield |
 | Ensemble | Jack Leigh |
 | Ferencz | Bob Bishop |
 | Georg Nowack | Daniel Massey |
@@ -61,7 +346,11 @@ sources:
 | Steven Kodaly | Jack Cassidy |
 | Viktor | Pepe De+Chazza |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -101,6 +390,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Ruth Mitchell |
 | stage manager | Tom Stone |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -110,17 +403,39 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | settings/lighting | Jean Eckart |
 | source material (based on play) | Miklos Laszlo |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+On a beautiful summer day in Budapest in 1934, the employees of Maraczek's Parfumerie arrive at work ("Good Morning, Good Day"). Working at the shop are Ladislav Sipos, a fretful middle-aged salesman with a family; teenage delivery boy Arpad Laszlo; thirty-something Ilona Ritter, who is having an affair with suave Steven Kodaly; and Georg Nowack, the shy assistant manager. Mr. Maraczek arrives to open the store, and soon business is under way ("Sounds While Selling"/"Thank You, Madam"). Georg has been exchanging letters with an anonymous woman he knows only as "Dear Friend", and he shares today's romantic letter with Sipos. Maraczek advises Georg to get married and recalls being a bachelor ("Days Gone By").
+Arpad begins stocking the shelves with a new musical cigarette case. Mr. Maraczek bets Georg that they will manage to sell one within an hour. A nervous young woman, Amalia Balash, enters, hoping to obtain a job at the Parfumerie. When Georg tells her they are not hiring, she demands to speak with Maraczek. Amalia takes one of the cigarette cases and convinces a customer that it is really a musical candy box that plays each time it is opened to gently tell the owner "no more candy" ("No More Candy"). Maraczek is impressed and immediately hires Amalia.
+As summer turns into autumn and then into the early days of winter, tension grows in the shop. Ilona and Kodaly are at odds, Mr. Maraczek is increasingly short-tempered with Georg, and Georg and Amalia bicker constantly. Georg finds solace in his anonymous romantic pen pal, not suspecting that his correspondent is none other than Amalia ("Three Letters"). Their fellow employees observe their bickering, and Sipos explains to Arpad that they argue because they unknowingly like each other very much. Arpad naively suggests they tell Georg and Amalia this, and Sipos retorts that they'd never believe it. Finally, in early December, the two "Dear Friends" arrange to meet in person.
+Maraczek humiliatingly dresses down Georg for a minor problem. Georg tells Sipos that tonight he will finally meet his "dear friend" ("Tonight At Eight"). Meanwhile, Amalia explains to Ilona that even though she has not met her "dear friend" yet, she knows him very well from his letters ("I Don't Know His Name").
+Mr. Maraczek and Georg argue, and when it becomes obvious that Maraczek is about to fire Georg, Sipos knocks over the stack of musical cigarette boxes to distract him. Maraczek reprimands Sipos and leaves. Sipos tells Georg that no replacement would treat him as well as Georg does ("Perspective"). Maraczek insists that everyone stay late to decorate for Christmas, but Amalia says she must leave early for her date. Georg asks to leave too, but Mr. Maraczek refuses to let him go. Georg angrily quits, and the other employees sadly say goodbye to Georg ("Goodbye Georg").  Amalia leaves clutching a copy of Anna Karenina with a rose in it so that her "dear friend" will be able to identify her. She wonders if "dear friend" will like her ("Will He Like Me?") Meanwhile, inside the shop, Kodaly begins seducing Ilona ("Ilona"). They make a date, but when Mr. Maraczek insists they must close the store early, Kodaly realizes that he has time for a 9:30 date that he previously scheduled. He postpones his date with Ilona, and she angrily declares that she will never fall for a man like him again ("I Resolve"). Georg is nervous and asks Sipos to give "dear friend" a note explaining that Georg could not come.
+Mr. Maraczek's private investigator enters the shop and tells him that Kodaly is having an affair with his wife. Maraczek had assumed it was Georg. The investigator leaves, and Maraczek's wife calls to say she'll be out late. Maraczek points a gun at his own head and pulls the trigger as Arpad enters the shop. Meanwhile, in the Cafe Imperiale, the head waiter is trying to maintain a romantic atmosphere as Amalia waits with her book and rose ("Romantic Atmosphere"). Georg and Sipos enter and are shocked to …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [She Loves Me](https://en.wikipedia.org/wiki/She_Loves_Me) (CC BY-SA).

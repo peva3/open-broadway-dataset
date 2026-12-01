@@ -1,30 +1,291 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-331205"
 title: "Falsettos"
 slug: "falsettos-2016"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "2016-10-27"
-closing_date: "2017-01-08"
-preview_date: "2016-09-29"
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Walter Kerr Theatre"
-  city: "New York"
-  id: "5537"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: "2016-09-29"
+  opening: "2016-10-27"
+  closing: "2017-01-08"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Walter Kerr Theatre"
+      city: "New York"
+      start: "2016-10-27"
+      end: "2017-01-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Whizzer"
+      performer: "Andrew Rannells"
+      person_id: "4780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jason"
+      performer: "Anthony Rosenthal"
+      person_id: "6255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cordelia"
+      performer: "Betsy Wolfe"
+      person_id: "10406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mendel"
+      performer: "Brandon Uranowitz"
+      person_id: "12674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marvin"
+      performer: "Christian Borle"
+      person_id: "17807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trina"
+      performer: "Stephanie J Block"
+      person_id: "101142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Charlotte"
+      performer: "Tracie Thoms"
+      person_id: "106058"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "original orchestrator"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "musical director"
+      name: "Vadim Feichtner"
+      person_id: "106517"
+    - department: "music"
+      role: "lyricist"
+      name: "William Finn"
+      person_id: "110610"
+    - department: "direction"
+      role: "producer (managing director, lincoln center theater)"
+      name: "Adam Siegel"
+      person_id: "824"
+    - department: "direction"
+      role: "producer (producing artistic director, lincoln center theater)"
+      name: "Andre Bishop"
+      person_id: "4519"
+    - department: "direction"
+      role: "director"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "direction"
+      role: "choreographer"
+      name: "Spencer Liff"
+      person_id: "100685"
+    - department: "design"
+      role: "sound designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "set designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "mindich chair musical theater associate producer"
+      name: "Ira Weitzman"
+      person_id: "48377"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "costume designer"
+      name: "Jennifer Caprio"
+      person_id: "54507"
+  producers:
+    - role: "producer (senior vice president, jujamcyn theaters)"
+      name: "Jack Viertel"
+      person_id: "50719"
+    - role: "producer (president, jujamcyn theaters)"
+      name: "Jordan Roth"
+      person_id: "59264"
+    - role: "producer (executive vice president, jujamcyn theaters)"
+      name: "Paul Libin"
+      person_id: "87782"
+    - role: "producer (president emeritus, jujamcyn theaters)"
+      name: "Rocco Landesman"
+      person_id: "95226"
+  crew:
+    - role: "production stage manager"
+      name: "Scott Rollison"
+      person_id: "99049"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2016-10-02"
+  last_week: "2017-01-08"
+  weeks: 15
+  total_gross: 8311540
+  total_attendance: 95617
+  total_performances: 84
+  average_ticket: 86.93
+  average_capacity_pct: 89.6
+  best_week: "2017-01-01"
+  best_week_gross: 712168
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2016-10-02"
+      gross: 247603
+      attendance: 2967
+      capacity_pct: 78.58
+      performances: 0
+    - week: "2016-10-09"
+      gross: 404429
+      attendance: 5498
+      capacity_pct: 84.27
+      performances: 0
+    - week: "2016-10-16"
+      gross: 457577
+      attendance: 6756
+      capacity_pct: 90.61
+      performances: 0
+    - week: "2016-10-23"
+      gross: 450088
+      attendance: 6825
+      capacity_pct: 91.54
+      performances: 0
+    - week: "2016-10-30"
+      gross: 492541
+      attendance: 6696
+      capacity_pct: 89.81
+      performances: 5
+    - week: "2016-11-06"
+      gross: 600205
+      attendance: 6744
+      capacity_pct: 90.45
+      performances: 8
+    - week: "2016-11-13"
+      gross: 612384
+      attendance: 6772
+      capacity_pct: 90.83
+      performances: 8
+    - week: "2016-11-20"
+      gross: 632589
+      attendance: 6780
+      capacity_pct: 90.93
+      performances: 8
+    - week: "2016-11-27"
+      gross: 648601
+      attendance: 6462
+      capacity_pct: 86.67
+      performances: 8
+    - week: "2016-12-04"
+      gross: 612236
+      attendance: 6552
+      capacity_pct: 87.88
+      performances: 8
+    - week: "2016-12-11"
+      gross: 623147
+      attendance: 6978
+      capacity_pct: 93.59
+      performances: 8
+    - week: "2016-12-18"
+      gross: 610515
+      attendance: 6779
+      capacity_pct: 90.92
+      performances: 8
+    - week: "2016-12-25"
+      gross: 546438
+      attendance: 6209
+      capacity_pct: 83.28
+      performances: 8
+    - week: "2017-01-01"
+      gross: 712168
+      attendance: 7164
+      capacity_pct: 96.08
+      performances: 8
+    - week: "2017-01-08"
+      gross: 661019
+      attendance: 6435
+      capacity_pct: 98.64
+      performances: 7
+wikipedia:
+  title: "Falsettos"
+  url: "https://en.wikipedia.org/wiki/Falsettos"
+  pageid: 6693631
+  match_score: 9
+  summary: "Falsettos is a sung-through musical with a book by William Finn and James Lapine, and music and lyrics by Finn. The musical consists of March of the Falsettos (1981) and Falsettoland (1990), the last two installments in a trio of one-act musicals that premiered off-Broadway (the first was In Trousers). The story centers on Marvin, who has left his wife to be with a male lover, Whizzer, and struggles to keep his family together. Much of the first act explores the impact his relationship with Whizzer has had on his family. The second act explores family dynamics that evolve as he and his ex-wife plan his son's bar mitzvah, which is complicated as Whizzer comes down with an early case of AIDS. Central to the musical are the themes of Jewish identity, gender roles, and gay life in the late 1970s and early 1980s. \nFalsettos premiered on Broadway in 1992 and was nominated for seven Tony Awards, winning those for Best Book and Best Original Score. The musical was revived on Broadway in 2016, starring Christian Borle, Stephanie J. Block, Andrew Rannells, Anthony Rosenthal, and Brandon Uranowitz. The 2016 revival was filmed and adapted for the PBS Live from Lincoln Center television …"
+  plot: "In 1979, New York City, Marvin, his ten-year-old son Jason, his psychiatrist Mendel, and his lover Whizzer are in the midst of an argument (\"Four Jews in a Room Bitching\"). Marvin explains the situation: he has left his wife, Trina, for a man, Whizzer, but no one is happy with his attempts to integrate Whizzer into the family (\"A Tight-Knit Family\"). At Marvin's suggestion, Trina visits Mendel and explains she is having trouble accepting the end of her marriage and her failure to be a perfect wife. Mendel, instantly attracted to her, tries to reassure her that she is not to blame (\"Love Is Blind\"). Marvin and Whizzer note that they have very little in common but are intensely attracted to each other and worry that their feelings for one another are fading (\"The Thrill of First Love\"). In a series of therapy sessions with Mendel, Marvin discusses his relationship with Whizzer, his failed relationship with Trina (with Mendel pressing him for intimate details about her), and his inability to connect with his son (\"Marvin at the Psychiatrist - A Three-Part Mini-Opera\"). Jason is worried that he will turn out to be gay like his father (\"My Father's a Homo\"). His parents suggest that he see Mendel to address his mood swings. Jason refuses to listen to his parents but agrees to go to therapy once Whizzer also recommends it (\"Everyone Tells Jason to See a Psychiatrist\").\nMarvin and Whizzer fight over Whizzer's disdain for monogamy and Marvin's attempt to force him into the role of a housewife (\"This Had Better Come to a Stop\"). Trina is concerned that Whizzer is taking her place in the family and has a mental breakdown (\"I'm Breaking Down\"). Trina requests that Mendel provide in-home therapy for Jason (\"Please Come to Our House\"). Mendel gets to know Trina and Jason through these sessions (\"Jason's Therapy\"). Mendel clumsily proposes to Trina (\"A Marriage Proposal\"). She accepts, sparking jealousy in Marvin (\"A Tight-Knit Family - Reprise\"). Trina is frustrated with the male-dominated world she lives in and the immaturity of the men around her (\"Trina's Song\"). The four boys sing a hymn to masculinity, the three adults singing in falsetto to match Jason's unbroken voice (\"March of the Falsettos\"). Trina collects herself and calms down from her frustration (\"Trina's Song - Reprise\").\nMarvin tries to teach Whizzer how to play chess, but both of their bitterness boils over, causing them to fight and break up (\"The Chess Game\"). Meanwhile, Trina and Mendel move in together (\"Making a Home\"). As he packs his things to leave, Whizzer reflects on his life and relationship with Marvin. He has been used by other men his whole life, and finally decides that he doesn't want to live like that anymore (\"The Games I Play\"). After receiving Mendel and Trina's marriage announcement, Marvin breaks down in rage and slaps Trina (\"Marvin Hits Trina\"). Shocked by his actions, everyone confesses that they never intended to feel so deeply about the people in their lives, and they accept the pain that love can bring (\"I Never Wanted to Love You\"). Jason discovers his attraction to girls, to his relief. In the wake of the destruction of his relationships with both Whizzer and Trina, Marvin sits Jason down for a talk. Marvin tells Jason that no matter what kind of man Jason turns out to be, Marvin will always be there for him, ending the act with the two in a warm embrace (\"Father to Son\").\n\nIt is 1981, two years later. Two new characters are introduced: Marvin's lesbian neighbors, Dr. Charlotte, an internist, and Cordelia, a gentile caterer who is beginning to attempt to offer Jewish cuisine. Marvin has not seen Whizzer for two years and has not gotten over him (\"Falsettoland\"). Marvin observes that it's time for him to grow up and get over himself (\"About Time\"). He has managed to maintain his relationship with Jason and now shares split custody of him with Trina, who has married Mendel. Marvin and Trina begin planning Jason's bar mitzvah, and each …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Falsettos
 
 *Revival musical · opened 27 October 2016 at the Walter Kerr Theatre, New York*
+
+## Summary
+
+Falsettos is a sung-through musical with a book by William Finn and James Lapine, and music and lyrics by Finn. The musical consists of March of the Falsettos (1981) and Falsettoland (1990), the last two installments in a trio of one-act musicals that premiered off-Broadway (the first was In Trousers). The story centers on Marvin, who has left his wife to be with a male lover, Whizzer, and struggles to keep his family together. Much of the first act explores the impact his relationship with Whizzer has had on his family. The second act explores family dynamics that evolve as he and his ex-wife plan his son's bar mitzvah, which is complicated as Whizzer comes down with an early case of AIDS. Central to the musical are the themes of Jewish identity, gender roles, and gay life in the late 1970s and early 1980s. 
+Falsettos premiered on Broadway in 1992 and was nominated for seven Tony Awards, winning those for Best Book and Best Original Score. The musical was revived on Broadway in 2016, starring Christian Borle, Stephanie J. Block, Andrew Rannells, Anthony Rosenthal, and Brandon Uranowitz. The 2016 revival was filmed and adapted for the PBS Live from Lincoln Center television …
 
 ## Run
 
@@ -34,8 +295,14 @@ sources:
 | Previewed from | 2016-09-29 |
 | Closed | 2017-01-08 |
 | Performances | unknown |
-| Theatre | Walter Kerr Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Walter Kerr Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,7 +316,11 @@ sources:
 | Trina | Stephanie J Block |
 | Whizzer | Andrew Rannells |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -94,23 +365,60 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Scott Rollison |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | James Lapine |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 15 |
+| First report | 2016-10-02 |
+| Last report | 2017-01-08 |
+| Total gross | $8,311,540 |
+| Paid attendance | 95,617 |
+| Reported performances | 84 |
+| Average ticket | $86.93 |
+| Average capacity | 89.6% |
+| Best week | 2017-01-01 · $712,168 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In 1979, New York City, Marvin, his ten-year-old son Jason, his psychiatrist Mendel, and his lover Whizzer are in the midst of an argument ("Four Jews in a Room Bitching"). Marvin explains the situation: he has left his wife, Trina, for a man, Whizzer, but no one is happy with his attempts to integrate Whizzer into the family ("A Tight-Knit Family"). At Marvin's suggestion, Trina visits Mendel and explains she is having trouble accepting the end of her marriage and her failure to be a perfect wife. Mendel, instantly attracted to her, tries to reassure her that she is not to blame ("Love Is Blind"). Marvin and Whizzer note that they have very little in common but are intensely attracted to each other and worry that their feelings for one another are fading ("The Thrill of First Love"). In a series of therapy sessions with Mendel, Marvin discusses his relationship with Whizzer, his failed relationship with Trina (with Mendel pressing him for intimate details about her), and his inability to connect with his son ("Marvin at the Psychiatrist - A Three-Part Mini-Opera"). Jason is worried that he will turn out to be gay like his father ("My Father's a Homo"). His parents suggest that he see Mendel to address his mood swings. Jason refuses to listen to his parents but agrees to go to therapy once Whizzer also recommends it ("Everyone Tells Jason to See a Psychiatrist").
+Marvin and Whizzer fight over Whizzer's disdain for monogamy and Marvin's attempt to force him into the role of a housewife ("This Had Better Come to a Stop"). Trina is concerned that Whizzer is taking her place in the family and has a mental breakdown ("I'm Breaking Down"). Trina requests that Mendel provide in-home therapy for Jason ("Please Come to Our House"). Mendel gets to know Trina and Jason through these sessions ("Jason's Therapy"). Mendel clumsily proposes to Trina ("A Marriage Proposal"). She accepts, sparking jealousy in Marvin ("A Tight-Knit Family - Reprise"). Trina is frustrated with the male-dominated world she lives in and the immaturity of the men around her ("Trina's Song"). The four boys sing a hymn to masculinity, the three adults singing in falsetto to match Jason's unbroken voice ("March of the Falsettos"). Trina collects herself and calms down from her frustration ("Trina's Song - Reprise").
+Marvin tries to teach Whizzer how to play chess, but both of their bitterness boils over, causing them to fight and break up ("The Chess Game"). Meanwhile, Trina and Mendel move in together ("Making a Home"). As he packs his things to leave, Whizzer reflects on his life and relationship with Marvin. He has been used by other men his whole life, and finally decides that he doesn't want to live like that anymore ("The Games I Play"). After receiving Mendel and Trina's marriage announcement, Marvin breaks down in rage and slaps Trina ("Marvin Hits Trina"). Shocked by his actions, everyone confesses that they never intended to feel so deeply about the people in their lives, and they accept the pain that love can bring ("I Never Wanted to Love You"). Jason discovers his attraction to girls, to his relief. In the wake of the destruction of his relationships with both Whizzer and Trina, Marvin sits Jason down for a talk. Marvin tells Jason that no matter what kind of man Jason turns out to be, Marvin will always be there for him, ending the act with the two in a warm embrace ("Father to Son").
+
+It is 1981, two years later. Two new characters are introduced: Marvin's lesbian neighbors, Dr. Charlotte, an internist, and Cordelia, a gentile caterer who is beginning to attempt to offer Jewish cuisine. Marvin has not seen Whizzer for two years and has not gotten over him ("Falsettoland"). Marvin observes that it's time for him to grow up and get over himself ("About Time"). He has managed to maintain his relationship with Jason and now shares split custody of him with Trina, who has married Mendel. Marvin and Trina begin planning Jason's bar mitzvah, and each …
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Falsettos](https://en.wikipedia.org/wiki/Falsettos) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

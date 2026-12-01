@@ -1,30 +1,293 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324068"
 title: "Stanley"
 slug: "stanley-1997"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1997-02-20"
-closing_date: "1997-04-27"
-preview_date: null
-performances: 77
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Circle in the Square"
-  city: "New York"
-  id: "5230"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1997-02-20"
+  closing: "1997-04-27"
+counts:
+  previews: null
+  performances: 77
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Circle in the Square (Broadway)"
+      city: "New York"
+      start: "1997-02-20"
+      end: "1997-04-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Elsie"
+      performer: "Alison Larkin"
+      person_id: "3596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patricia"
+      performer: "Anna Chancellor"
+      person_id: "5517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanley"
+      performer: "Antony Sher"
+      person_id: "6394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gwen"
+      performer: "Barbara Garrick"
+      person_id: "8225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry"
+      performer: "Barton Tinapp"
+      person_id: "8646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tim"
+      performer: "Chad Aaron"
+      person_id: "15761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hilda"
+      performer: "Deborah Findlay"
+      person_id: "22679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brian"
+      performer: "Jase Blankfort"
+      person_id: "53097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Augustus John"
+      performer: "Ken Kliban"
+      person_id: "63177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dudley"
+      performer: "Peter Maloney"
+      person_id: "89312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorothy"
+      performer: "Selina Cadell"
+      person_id: "99228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Carline"
+      performer: "Victoria Boothby"
+      person_id: "107275"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger"
+      name: "Ilona Sekacz"
+      person_id: "48151"
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "J S Bach"
+      person_id: "49746"
+    - department: "direction"
+      role: "director"
+      name: "John Caird"
+      person_id: "57058"
+    - department: "direction"
+      role: "director of marketing"
+      name: "Mark Christian Subias"
+      person_id: "74603"
+    - department: "direction"
+      role: "assistant director"
+      name: "Thomas Caruso"
+      person_id: "104391"
+    - department: "design"
+      role: "sound designer"
+      name: "Freya Edwards"
+      person_id: "37150"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peter Mumford"
+      person_id: "89348"
+    - department: "design"
+      role: "costume designer"
+      name: "Tim Hatley"
+      person_id: "104950"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Deirdre McCrane"
+      person_id: "22803"
+    - role: "production stage manager"
+      name: "R Wade Jackson"
+      person_id: "90763"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1997-02-09"
+  last_week: "1997-04-27"
+  weeks: 12
+  total_gross: 1197565
+  total_attendance: 48320
+  total_performances: 77
+  average_ticket: 24.78
+  average_capacity_pct: 78.8
+  best_week: "1997-04-27"
+  best_week_gross: 127591
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1997-02-09"
+      gross: 27087
+      attendance: 1710
+      capacity_pct: 38.05
+      performances: 0
+    - week: "1997-02-16"
+      gross: 51216
+      attendance: 2906
+      capacity_pct: 56.58
+      performances: 0
+    - week: "1997-02-23"
+      gross: 86571
+      attendance: 3963
+      capacity_pct: 77.16
+      performances: 5
+    - week: "1997-03-02"
+      gross: 118720
+      attendance: 4964
+      capacity_pct: 96.65
+      performances: 8
+    - week: "1997-03-09"
+      gross: 124896
+      attendance: 4882
+      capacity_pct: 95.05
+      performances: 8
+    - week: "1997-03-16"
+      gross: 116968
+      attendance: 4590
+      capacity_pct: 89.37
+      performances: 8
+    - week: "1997-03-23"
+      gross: 119080
+      attendance: 4440
+      capacity_pct: 86.45
+      performances: 8
+    - week: "1997-03-30"
+      gross: 112984
+      attendance: 4186
+      capacity_pct: 81.5
+      performances: 8
+    - week: "1997-04-06"
+      gross: 101586
+      attendance: 3119
+      capacity_pct: 60.73
+      performances: 8
+    - week: "1997-04-13"
+      gross: 98287
+      attendance: 4130
+      capacity_pct: 80.41
+      performances: 8
+    - week: "1997-04-20"
+      gross: 112579
+      attendance: 4420
+      capacity_pct: 86.06
+      performances: 8
+    - week: "1997-04-27"
+      gross: 127591
+      attendance: 5010
+      capacity_pct: 97.55
+      performances: 8
+wikipedia:
+  title: "Stanley (play)"
+  url: "https://en.wikipedia.org/wiki/Stanley_%28play%29"
+  pageid: 12769183
+  match_score: 8
+  summary: "Stanley is a 1996 play written by English playwright Pam Gems. The play premiered at the Royal National Theatre's Cottesloe Theatre in London."
+  plot: null
+  awards_text: "Awards\n1996 Evening Standard Award for Best Play\n1997 Laurence Olivier Award for Best New Play\n1997 Laurence Olivier Award for Best Actor- Antony Sher\n1997 Laurence Olivier Award for Best Actress in a Supporting Role- Deborah Findlay\n1997 Laurence Olivier Award for Best Set Designer- Tim Hatley\nNominations\n1997 Tony Award for Best Play\n1997 Tony Award for Best Actor in a Play- Antony Sher\n1997 Tony Award for Best Direction of a Play- John Caird\n1997 Laurence Olivier Award for Best Actress in a Supporting Role- Anna Chancellor"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Stanley
 
 *Original play · opened 20 February 1997 at the Circle in the Square (Broadway), New York*
+
+## Summary
+
+Stanley is a 1996 play written by English playwright Pam Gems. The play premiered at the Royal National Theatre's Cottesloe Theatre in London.
 
 ## Run
 
@@ -34,8 +297,14 @@ sources:
 | Previewed from | — |
 | Closed | 1997-04-27 |
 | Performances | 77 |
-| Theatre | Circle in the Square (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Circle in the Square (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -54,7 +323,11 @@ sources:
 | Stanley | Antony Sher |
 | Tim | Chad Aaron |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -97,6 +370,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | R Wade Jackson |
 | stage manager | Deirdre McCrane |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -106,17 +383,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Brigitte Lacombe |
 | production supervisor | Gene O'Donovan |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 1997-02-09 |
+| Last report | 1997-04-27 |
+| Total gross | $1,197,565 |
+| Paid attendance | 48,320 |
+| Reported performances | 77 |
+| Average ticket | $24.78 |
+| Average capacity | 78.8% |
+| Best week | 1997-04-27 · $127,591 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Stanley (play)](https://en.wikipedia.org/wiki/Stanley_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,410 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2220"
 title: "Simple Simon"
 slug: "simple-simon-1931"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1931-03-09"
-closing_date: null
-preview_date: null
-performances: 16
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Majestic Theatre"
-  city: "New York"
-  id: "5052"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-03-09"
+  closing: null
+counts:
+  previews: null
+  performances: 16
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Majestic Theatre (Broadway)"
+      city: "New York"
+      start: "1931-03-09"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Fairy Goddess"
+      performer: "Adele Smith"
+      person_id: "1046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fingy"
+      performer: "Albert Baron"
+      person_id: "2012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fairy Goddess"
+      performer: "Barbara Hamilton"
+      person_id: "8242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Three Bears"
+      performer: "Betty Blake"
+      person_id: "10488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fairy Goddess"
+      performer: "Billie Seward"
+      person_id: "11409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fairy Goddess"
+      performer: "Buff Bullard"
+      person_id: "13454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Horner"
+      performer: "David Breen"
+      person_id: "21563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon"
+      performer: "Ed Wynn"
+      person_id: "26649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hansel"
+      performer: "Flora Taylor"
+      person_id: "33901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goldylocks"
+      performer: "Frances Williams"
+      person_id: "34878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Giant Head"
+      performer: "Frank DeWitt"
+      person_id: "35376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rapunsel"
+      performer: "Frieda Mierse"
+      person_id: "37168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bert Blue"
+      performer: "Gil Squires"
+      person_id: "40450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Premiere Danseuse"
+      performer: "Harriet Hoctor"
+      person_id: "43549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Otto Prince"
+      performer: "Harry Shannon"
+      person_id: "44388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wolff"
+      performer: "Irma Montague"
+      person_id: "48680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony Prince"
+      performer: "Jack Squires"
+      person_id: "50674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Popper"
+      performer: "James McKay"
+      person_id: "51899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dog"
+      performer: "Jerrie Cragin"
+      person_id: "54871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fairy Goddess"
+      performer: "Jerry Rogers"
+      person_id: "55012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Horse"
+      performer: "Joseph Schrode"
+      person_id: "60002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jazz"
+      performer: "Laine Blaire"
+      person_id: "64514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fairy Goddess"
+      performer: "Lulu Gray"
+      person_id: "70199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elaine King"
+      performer: "Margaret Breen"
+      person_id: "72313"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bo-Peep"
+      performer: "Marie Shea"
+      person_id: "73694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jonah"
+      performer: "George Offerman"
+      person_id: "76455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Red Riding Hood"
+      performer: "Mimi Sherman"
+      person_id: "80192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Three Bears"
+      performer: "Muriel DeLova"
+      person_id: "82921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gretel"
+      performer: "Muriel Harrison"
+      person_id: "82941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dish"
+      performer: "Patricia Palmer"
+      person_id: "87079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Paul Butterworth"
+      person_id: "87490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Three Bears"
+      performer: "Peggy Driscoll"
+      person_id: "88538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Horse"
+      performer: "Pete La Della"
+      person_id: "88977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Pan"
+      performer: "Renee Rivir"
+      person_id: "92221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Boy Blue"
+      performer: "Ruth Simmons"
+      person_id: "97422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snow Queen"
+      performer: "Villi Milli"
+      person_id: "107362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Puss in Boots"
+      performer: "Virginia McNaughton"
+      person_id: "107967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olee King"
+      performer: "William H White"
+      person_id: "110781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Frog"
+      performer: "William J Ferry"
+      person_id: "110911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sal"
+      performer: "Wini Shaw"
+      person_id: "111930"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Seymour Hicks"
+      person_id: "99377"
+  producers:
+    - role: "producer"
+      name: "Ed Wynn"
+      person_id: "26649"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Simple Simon (musical)"
+  url: "https://en.wikipedia.org/wiki/Simple_Simon_%28musical%29"
+  pageid: 517112
+  match_score: 13
+  summary: "Simple Simon is a Broadway musical with book by Guy Bolton, and Ed Wynn, lyrics by Lorenz Hart, music by Richard Rodgers, produced by Florenz Ziegfeld Jr., and starring Ed Wynn.\nIt originally played from February 18, 1930, to June 14, 1930, at the Ziegfeld Theatre, then reopened on March 9, 1931, at the Majestic Theatre.\nThe play, a loose plot designed to show off Ed Wynn's fumbling, clowning, punning style, cast him as a newspaper vendor who spends his time in a fairy-tale land where bad news does not exist. The song \"Ten Cents a Dance\" was introduced by Ruth Etting in this show. \"Love Me or Leave Me\" by Gus Kahn and Walter Donaldson was interpolated into the show about two months after it opened. \"I'm Yours\", by Johnny Green and Yip Harburg, was added for the tour.\n\"Dancing on the Ceiling\", cut during the Broadway previews, was eventually sung by Jessie Matthews in the London production of Ever Green, and became a standard.\nThe musical numbers written for the show included:\n\n\"Coney Island\"\n\"Don't Tell Your Folks\"\n\"Magic Music\"\n\"I Still Believe in You\"\n\"Send for Me\"\n\"Dull and Gay\"\n\"Sweetenheart\"\n\"Hunting the Fox\"\n\"Come On, Men\"\n\"Ten Cents a Dance\"\n\"Rags and Tatters\"\n\"Dancing on …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Simple Simon
 
 *Revival musical · opened 09 March 1931 at the Majestic Theatre (Broadway), New York*
+
+## Summary
+
+Simple Simon is a Broadway musical with book by Guy Bolton, and Ed Wynn, lyrics by Lorenz Hart, music by Richard Rodgers, produced by Florenz Ziegfeld Jr., and starring Ed Wynn.
+It originally played from February 18, 1930, to June 14, 1930, at the Ziegfeld Theatre, then reopened on March 9, 1931, at the Majestic Theatre.
+The play, a loose plot designed to show off Ed Wynn's fumbling, clowning, punning style, cast him as a newspaper vendor who spends his time in a fairy-tale land where bad news does not exist. The song "Ten Cents a Dance" was introduced by Ruth Etting in this show. "Love Me or Leave Me" by Gus Kahn and Walter Donaldson was interpolated into the show about two months after it opened. "I'm Yours", by Johnny Green and Yip Harburg, was added for the tour.
+"Dancing on the Ceiling", cut during the Broadway previews, was eventually sung by Jessie Matthews in the London production of Ever Green, and became a standard.
+The musical numbers written for the show included:
+
+"Coney Island"
+"Don't Tell Your Folks"
+"Magic Music"
+"I Still Believe in You"
+"Send for Me"
+"Dull and Gay"
+"Sweetenheart"
+"Hunting the Fox"
+"Come On, Men"
+"Ten Cents a Dance"
+"Rags and Tatters"
+"Dancing on …
 
 ## Run
 
@@ -34,8 +414,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 16 |
-| Theatre | Majestic Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Majestic Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +432,12 @@ sources:
 | Dish | Patricia Palmer |
 | Dog | Jerrie Cragin |
 | Elaine King | Margaret Breen |
-| Fairy Goddess | Adele Smith, Barbara Hamilton, Billie Seward, Buff Bullard, Jerry Rogers, Lulu Gray |
+| Fairy Goddess | Adele Smith |
+| Fairy Goddess | Billie Seward |
+| Fairy Goddess | Buff Bullard |
+| Fairy Goddess | Jerry Rogers |
+| Fairy Goddess | Lulu Gray |
+| Fairy Goddess | Barbara Hamilton |
 | Fingy | Albert Baron |
 | Goldylocks | Frances Williams |
 | Gretel | Muriel Harrison |
@@ -56,7 +447,9 @@ sources:
 | Jonah | George Offerman |
 | Little Boy Blue | Ruth Simmons |
 | Olee King | William H White |
-| One of the Three Bears | Betty Blake, Muriel DeLova, Peggy Driscoll |
+| One of the Three Bears | Betty Blake |
+| One of the Three Bears | Muriel DeLova |
+| One of the Three Bears | Peggy Driscoll |
 | Otto Prince | Harry Shannon |
 | Peter Pan | Renee Rivir |
 | Policeman | Paul Butterworth |
@@ -70,11 +463,20 @@ sources:
 | Snow Queen | Villi Milli |
 | The Frog | William J Ferry |
 | The Giant Head | Frank DeWitt |
-| The Horse | Joseph Schrode, Pete La Della |
+| The Horse | Joseph Schrode |
+| The Horse | Pete La Della |
 | Tony Prince | Jack Squires |
 | Wolff | Irma Montague |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -82,25 +484,59 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Seymour Hicks |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Ed Wynn |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Simple Simon (musical)](https://en.wikipedia.org/wiki/Simple_Simon_%28musical%29) (CC BY-SA).

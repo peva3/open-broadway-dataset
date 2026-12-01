@@ -1,30 +1,371 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4158"
 title: "Cyrano"
 slug: "cyrano-1973"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1973-05-13"
-closing_date: "1973-06-23"
-preview_date: null
-performances: 49
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Palace Theatre"
-  city: "New York"
-  id: "5060"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1973-05-13"
+  closing: "1973-06-23"
+counts:
+  previews: null
+  performances: 49
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Palace Theatre (Broadway)"
+      city: "New York"
+      start: "1973-05-13"
+      end: "1973-06-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Marquis in Red"
+      performer: "Alexander Orfaly"
+      person_id: "2683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Marthe"
+      performer: "Anita Dangler"
+      person_id: "5098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Candle Lighter"
+      performer: "Anthony Inneo"
+      person_id: "6185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ragueneau"
+      performer: "Arnold Soboloff"
+      person_id: "6744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Marguerite"
+      performer: "Betty Leighton"
+      person_id: "10694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascon Cadet/Solider"
+      performer: "Bob Heath"
+      person_id: "12023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cyrano de Bergerac"
+      performer: "Christopher Plummer"
+      person_id: "18134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascon Cadet/Solider"
+      performer: "Danny Villa"
+      person_id: "21216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascon Cadets and Soliders"
+      performer: "Donovan Sylvest"
+      person_id: "24508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascon Cadets and Soliders"
+      performer: "Gale McNeeley"
+      person_id: "37548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pickpocket"
+      performer: "Geoff Garland"
+      person_id: "38168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theophraste Renaudot"
+      performer: "George Spelvin"
+      person_id: "39424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bakery Staff"
+      performer: "J Kenneth Campbell"
+      person_id: "49573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Le Bret"
+      performer: "James Blendick"
+      person_id: "51227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bakery Staff Member"
+      performer: "James Richardson"
+      person_id: "52089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bakery Staff"
+      performer: "Janet McCall"
+      person_id: "52909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nun"
+      performer: "Jill P Rose"
+      person_id: "55401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascon Cadet/Solider"
+      performer: "Joel Craig"
+      person_id: "56570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roxana"
+      performer: "Leigh Beery"
+      person_id: "65800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count de Guiche"
+      performer: "Louis Turenne"
+      person_id: "69291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christian de Neuvillette"
+      performer: "Mark Lamos"
+      person_id: "74697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nuns"
+      performer: "Mary Straten"
+      person_id: "76277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jodelet"
+      performer: "Michael Goodwin"
+      person_id: "78711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascon Cadet/Solider"
+      performer: "Michael Nolan"
+      person_id: "79015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Felixerie"
+      performer: "Mimi Wallace"
+      person_id: "80199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bakery Staff"
+      performer: "Patricia Roos"
+      person_id: "87106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Montfleury"
+      performer: "Patrick Hines"
+      person_id: "87198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cyranno's Page"
+      performer: "Paul Berget"
+      person_id: "87456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gascon Cadet/Solider"
+      performer: "Richard Schneider"
+      person_id: "93126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cyranno's Page"
+      performer: "Tom Nissen"
+      person_id: "105537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nun"
+      performer: "Tovah Feldshuh"
+      person_id: "106033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Actress"
+      performer: "Vicki Frederick"
+      person_id: "107097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count de Guiche"
+      performer: "William Metzo"
+      person_id: "111178"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "bookwriter/lyricist"
+      name: "Anthony Burgess"
+      person_id: "6137"
+    - department: "music"
+      role: "composer"
+      name: "Michael J Lewis"
+      person_id: "78794"
+    - department: "music"
+      role: "orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Gary Menteer"
+      person_id: "37741"
+    - department: "direction"
+      role: "director/choreographer"
+      name: "Michael Kidd"
+      person_id: "78848"
+    - department: "design"
+      role: "costume designer"
+      name: "Desmond Heeley"
+      person_id: "23182"
+  producers:
+    - role: "producer"
+      name: "Richard Gregson"
+      person_id: "92779"
+  crew:
+    - role: "stage manager"
+      name: "Christopher Kelly"
+      person_id: "18101"
+    - role: "production stage manager"
+      name: "Robert D Currie"
+      person_id: "93951"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Cyrano (musical)"
+  url: "https://en.wikipedia.org/wiki/Cyrano_%28musical%29"
+  pageid: 10017220
+  match_score: 13
+  summary: "Cyrano is a musical with a book and lyrics by Anthony Burgess and music by Michael J. Lewis.\nBased on Edmond Rostand's classic 1897 play of the same name, it focuses on a love triangle involving the large-nosed poetic Cyrano de Bergerac, his beautiful cousin Roxana, and his classically handsome but inarticulate friend Christian de Neuvillette who, unaware of Cyrano's unrequited passion for Roxana, imposes upon him to provide the romantic words he can use to woo her successfully in mid-17th century Paris.\nIn the early 1960s, David Merrick had announced plans to produce a musical entitled Cyrano with a score by Leslie Bricusse and Anthony Newley, but nothing came of the project. Burgess had translated the Rostand play for the Guthrie in Minneapolis, and director Michael Langham suggested he adapt it for a musical version. Burgess joined forces with film composer Lewis, replacing dialogue in his play with musical numbers, and the completed work was staged at the Guthrie, again with Langham at the helm.\nFollowing a 6 week tryout in Boston's Colonial Theatre and five previews, the Broadway production, directed and choreographed by Michael Kidd, opened on May 13, 1973 at the Palace …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Cyrano
 
 *Original musical · opened 13 May 1973 at the Palace Theatre (Broadway), New York*
+
+## Summary
+
+Cyrano is a musical with a book and lyrics by Anthony Burgess and music by Michael J. Lewis.
+Based on Edmond Rostand's classic 1897 play of the same name, it focuses on a love triangle involving the large-nosed poetic Cyrano de Bergerac, his beautiful cousin Roxana, and his classically handsome but inarticulate friend Christian de Neuvillette who, unaware of Cyrano's unrequited passion for Roxana, imposes upon him to provide the romantic words he can use to woo her successfully in mid-17th century Paris.
+In the early 1960s, David Merrick had announced plans to produce a musical entitled Cyrano with a score by Leslie Bricusse and Anthony Newley, but nothing came of the project. Burgess had translated the Rostand play for the Guthrie in Minneapolis, and director Michael Langham suggested he adapt it for a musical version. Burgess joined forces with film composer Lewis, replacing dialogue in his play with musical numbers, and the completed work was staged at the Guthrie, again with Langham at the helm.
+Following a 6 week tryout in Boston's Colonial Theatre and five previews, the Broadway production, directed and choreographed by Michael Kidd, opened on May 13, 1973 at the Palace …
 
 ## Run
 
@@ -34,29 +375,45 @@ sources:
 | Previewed from | — |
 | Closed | 1973-06-23 |
 | Performances | 49 |
-| Theatre | Palace Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Palace Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Actress | Vicki Frederick |
-| Bakery Staff | J Kenneth Campbell, Janet McCall, Patricia Roos |
+| Bakery Staff | J Kenneth Campbell |
+| Bakery Staff | Janet McCall |
+| Bakery Staff | Patricia Roos |
 | Bakery Staff Member | James Richardson |
 | Candle Lighter | Anthony Inneo |
 | Christian de Neuvillette | Mark Lamos |
-| Count de Guiche | Louis Turenne, William Metzo |
-| Cyranno's Page | Paul Berget, Tom Nissen |
+| Count de Guiche | William Metzo |
+| Count de Guiche | Louis Turenne |
+| Cyranno's Page | Tom Nissen |
+| Cyranno's Page | Paul Berget |
 | Cyrano de Bergerac | Christopher Plummer |
 | Felixerie | Mimi Wallace |
-| Gascon Cadet/Solider | Bob Heath, Danny Villa, Joel Craig, Michael Nolan, Richard Schneider |
-| Gascon Cadets and Soliders | Donovan Sylvest, Gale McNeeley |
+| Gascon Cadet/Solider | Bob Heath |
+| Gascon Cadet/Solider | Danny Villa |
+| Gascon Cadet/Solider | Joel Craig |
+| Gascon Cadet/Solider | Michael Nolan |
+| Gascon Cadet/Solider | Richard Schneider |
+| Gascon Cadets and Soliders | Donovan Sylvest |
+| Gascon Cadets and Soliders | Gale McNeeley |
 | Jodelet | Michael Goodwin |
 | Le Bret | James Blendick |
 | Marquis in Red | Alexander Orfaly |
 | Montfleury | Patrick Hines |
-| Nun | Jill P Rose, Tovah Feldshuh |
+| Nun | Tovah Feldshuh |
+| Nun | Jill P Rose |
 | Nuns | Mary Straten |
 | Pickpocket | Geoff Garland |
 | Ragueneau | Arnold Soboloff |
@@ -65,7 +422,11 @@ sources:
 | Sister Marthe | Anita Dangler |
 | Theophraste Renaudot | George Spelvin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -102,6 +463,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Robert D Currie |
 | stage manager | Christopher Kelly |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -109,17 +474,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | settings | John Jensen |
 | source material (based on novel) | Edmond Rostand |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Cyrano (musical)](https://en.wikipedia.org/wiki/Cyrano_%28musical%29) (CC BY-SA).

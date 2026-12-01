@@ -1,25 +1,158 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321631"
 title: "The Flip Side"
 slug: "the-flip-side-1968"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1968-10-11"
-closing_date: "1968-10-12"
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1968-10-11"
+  closing: "1968-10-12"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1968-10-11"
+      end: "1968-10-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Theo"
+      performer: "Chet London"
+      person_id: "17574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julian"
+      performer: "David McCallum"
+      person_id: "22047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theo"
+      performer: "Don Francks"
+      person_id: "23964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sharon"
+      performer: "Gwyda DonHowe"
+      person_id: "42465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Candida"
+      performer: "Monica Evans"
+      person_id: "81649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sharon"
+      performer: "Samantha Dean"
+      person_id: "98245"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Fred Hebert"
+      person_id: "36442"
+    - department: "design"
+      role: "costume designer"
+      name: "Galanos Gowns"
+      person_id: "37540"
+    - department: "design"
+      role: "scenic designer"
+      name: "J Hutchinson Scott"
+      person_id: "49522"
+    - department: "design"
+      role: "lighting designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+  producers:
+    - role: "producer"
+      name: "Charles Forsyth"
+      person_id: "16293"
+    - role: "producer (by arrangement with)"
+      name: "Michael Codron"
+      person_id: "78543"
+  crew:
+    - role: "production stage manager"
+      name: "Ben Janney"
+      person_id: "9220"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Flip Side
@@ -34,8 +167,14 @@ sources:
 | Previewed from | — |
 | Closed | 1968-10-12 |
 | Performances | 4 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,10 +182,20 @@ sources:
 | --- | --- |
 | Candida | Monica Evans |
 | Julian | David McCallum |
-| Sharon | Gwyda DonHowe, Samantha Dean |
-| Theo | Chet London, Don Francks |
+| Sharon | Gwyda DonHowe |
+| Sharon | Samantha Dean |
+| Theo | Chet London |
+| Theo | Don Francks |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,23 +225,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Ben Janney |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Hugh Williams |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

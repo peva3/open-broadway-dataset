@@ -1,25 +1,237 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320835"
 title: "A Highland Fling"
 slug: "a-highland-fling-1944"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1944-04-28"
-closing_date: "1944-05-20"
-preview_date: null
-performances: 28
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1944-04-28"
+  closing: "1944-05-20"
+counts:
+  previews: null
+  performances: 28
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1944-04-28"
+      end: "1944-05-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jeannie MacKenzie, formerly Charlie's wife"
+      performer: "Frances Reid"
+      person_id: "34794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alicetrina MacLean"
+      performer: "Gloria Hallward"
+      person_id: "41074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Malcolm Graham"
+      performer: "Ivan Miller"
+      person_id: "49121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. MacDonald"
+      performer: "James Lane"
+      person_id: "51780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ian"
+      performer: "James McFadden"
+      person_id: "51893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Archibald MacKenzie"
+      performer: "John Ireland"
+      person_id: "57782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jamie MacTavish"
+      performer: "John McQuade"
+      person_id: "58133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hamish Hamilton"
+      performer: "John Robb"
+      person_id: "58440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rabbie MacGregor"
+      performer: "Karl Swenson"
+      person_id: "61931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Lady of Shalott"
+      performer: "Margaret Curtis"
+      person_id: "72358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ferguson"
+      performer: "Margaret Julia Thomas"
+      person_id: "72486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. MacGill"
+      performer: "Margaret Morrissey"
+      person_id: "72584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lizzie MacGregor"
+      performer: "Marguerite Clifton"
+      person_id: "72930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lila Graham"
+      performer: "Marjorie Davies"
+      person_id: "74355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandy MacGill"
+      performer: "Nicholas Saunders"
+      person_id: "84612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie MacGregor"
+      performer: "Patti Brady"
+      person_id: "87338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mora MacTavish"
+      performer: "Pax Walker"
+      person_id: "88338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie MacKenzie, former Laird of Cairn"
+      performer: "Ralph Forbes"
+      person_id: "91061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Reverend Douglas Stuart"
+      performer: "St Clair Bayfield"
+      person_id: "100724"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Root"
+      person_id: "58457"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # A Highland Fling
@@ -34,8 +246,14 @@ sources:
 | Previewed from | — |
 | Closed | 1944-05-20 |
 | Performances | 28 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -61,7 +279,15 @@ sources:
 | The Lady of Shalott | Margaret Curtis |
 | The Reverend Douglas Stuart | St Clair Bayfield |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,24 +302,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | John Root |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Margaret Curtis |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

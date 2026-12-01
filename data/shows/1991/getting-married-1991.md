@@ -1,30 +1,252 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324382"
 title: "Getting Married"
 slug: "getting-married-1991"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1991-06-26"
-closing_date: "1991-08-25"
-preview_date: null
-performances: 70
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Circle in the Square"
-  city: "New York"
-  id: "5230"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1991-06-26"
+  closing: "1991-08-25"
+counts:
+  previews: null
+  performances: 70
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Circle in the Square (Broadway)"
+      city: "New York"
+      start: "1991-06-26"
+      end: "1991-08-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Leo"
+      performer: "Alexandra Napier"
+      person_id: "2758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lesbia Grantham"
+      performer: "Alexandra O'Karma"
+      person_id: "2760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Collins"
+      performer: "Burt Edwards"
+      person_id: "13546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Bridgenorth"
+      performer: "Elizabeth Franz"
+      person_id: "29570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Beadle"
+      performer: "Guy Paul"
+      person_id: "42363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecil Sykes"
+      performer: "JD Cullum"
+      person_id: "49881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith Bridgenorth"
+      performer: "Jane Fleiss"
+      person_id: "52569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Bishop"
+      performer: "Lee Richardson"
+      person_id: "65713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. George Collins"
+      performer: "Linda Thorson"
+      person_id: "67831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leo"
+      performer: "Madeleine Potter"
+      person_id: "71271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The General"
+      performer: "Nicolas Coster"
+      person_id: "84758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Collins"
+      performer: "Patrick Tull"
+      person_id: "87265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. John Hotchkiss"
+      performer: "Scott Wentworth"
+      person_id: "99085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reginald Bridgenorth"
+      performer: "Simon Jones"
+      person_id: "100285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lesbia Grantham"
+      performer: "Victoria Tennant"
+      person_id: "107321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oliver Cromwell Soames"
+      performer: "Walter Bobbie"
+      person_id: "108942"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "circle in the square director of development"
+      name: "Douglas Gerlach"
+      person_id: "25672"
+    - department: "direction"
+      role: "director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "circle in the square assoc. managing director for operations"
+      name: "William Schaeffer"
+      person_id: "111456"
+    - department: "design"
+      role: "costume designer"
+      name: "Holly Hynes"
+      person_id: "47151"
+    - department: "design"
+      role: "scenic designer"
+      name: "James Morgan"
+      person_id: "51938"
+    - department: "design"
+      role: "hair designer"
+      name: "Linda Rice"
+      person_id: "67813"
+    - department: "design"
+      role: "lighting designer"
+      name: "Mary Jo Dondlinger"
+      person_id: "75923"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "assistant stage manager"
+      name: "Jack Gianino"
+      person_id: "50267"
+    - role: "production stage manager"
+      name: "Hare"
+      person_id: "112063"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Getting Married (play)"
+  url: "https://en.wikipedia.org/wiki/Getting_Married_%28play%29"
+  pageid: 9007862
+  match_score: 8
+  summary: "Getting Married is a play by George Bernard Shaw. First performed in 1908, it features a cast of family members who gather together for a marriage. The play analyses and satirises the status of marriage in Shaw's day, with a particular focus on the necessity of liberalising divorce laws."
+  plot: "1908: Edith, youngest daughter of Bishop Bridgenorth, is about to be married. Her uncle General Boxer Bridgenorth, will give her away, as he has all her sisters. As at all the other weddings he proposes to Lesbia Grantham, the bride's aunt, who refuses him for the \"tenth and last\" time. Lesbia wants a family, but not a husband who smokes and is as untidy as the general. The General is soon shocked to find that his disreputable brother Reginald will be at the wedding. Reginald was recently divorced by his wife for assaulting her and for his adultery with a prostitute. Even more distressingly, his ex-wife Leo is coming too. When the divorcees arrive they are not at all embarrassed. It seems that Leo and her ex-husband arranged the \"assault\" and the \"prostitute\" so that they could separate without any blame attaching to Leo, who wishes to marry another man - St John Hotchkiss.\nHowever problems arise when the bride refuses to leave her room. She says she is reading a pamphlet on marriage! Apparently Cecil Sykes, her husband-to-be, is also reading a pamphlet. Both refuse to go to the church until they are finished. The couple finally emerge from their rooms. It seems that the pamphlets have revealed to them the dangers of marriage. She has learned that if her husband becomes a criminal lunatic she cannot divorce him. He has learned that he may be liable for his wife's debts. The bishop, who is writing a book on the history of marriage, suggests that Edith and Cecil should revive the Roman concept of marriage by contract, but he thinks a traditional marriage is better. The Bishop's chaplain, a lawyer, tries to draw up a contract, though it proves a difficult task. All the characters have ideas about what should be in the contract, based on their own experience. There is disagreement on medical, religious, financial and other matters.\nEventually they give up, agreeing that a standard marriage is easier, at least with the possibility of divorce. Cecil and Edith leave together and return married - though the ceremony involved the Beadle giving away the bride. They have arranged with an insurance company a deal that will free Cecil of responsibility for any future debt incurred by his wife. In return Cecil has provided a document declaring that if he commits a crime while insane, his wife may divorce him. Hotchkiss, who, it turns out was being pursued by Leo rather against his own wishes, falls in love with the siren-like Mrs George Collins. Leo therefore tells her ex-husband that their divorce must be revoked."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Getting Married
 
 *Revival play · opened 26 June 1991 at the Circle in the Square (Broadway), New York*
+
+## Summary
+
+Getting Married is a play by George Bernard Shaw. First performed in 1908, it features a cast of family members who gather together for a marriage. The play analyses and satirises the status of marriage in Shaw's day, with a particular focus on the necessity of liberalising divorce laws.
 
 ## Run
 
@@ -34,8 +256,14 @@ sources:
 | Previewed from | — |
 | Closed | 1991-08-25 |
 | Performances | 70 |
-| Theatre | Circle in the Square (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Circle in the Square (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,8 +271,10 @@ sources:
 | --- | --- |
 | Cecil Sykes | JD Cullum |
 | Edith Bridgenorth | Jane Fleiss |
-| Leo | Alexandra Napier, Madeleine Potter |
-| Lesbia Grantham | Alexandra O'Karma, Victoria Tennant |
+| Leo | Alexandra Napier |
+| Leo | Madeleine Potter |
+| Lesbia Grantham | Victoria Tennant |
+| Lesbia Grantham | Alexandra O'Karma |
 | Mrs. Bridgenorth | Elizabeth Franz |
 | Mrs. George Collins | Linda Thorson |
 | Oliver Cromwell Soames | Walter Bobbie |
@@ -53,9 +283,18 @@ sources:
 | The Beadle | Guy Paul |
 | The Bishop | Lee Richardson |
 | The General | Nicolas Coster |
-| William Collins | Burt Edwards, Patrick Tull |
+| William Collins | Burt Edwards |
+| William Collins | Patrick Tull |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -91,23 +330,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Jack Gianino |
 | production stage manager | Hare |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | George Bernard Shaw |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+1908: Edith, youngest daughter of Bishop Bridgenorth, is about to be married. Her uncle General Boxer Bridgenorth, will give her away, as he has all her sisters. As at all the other weddings he proposes to Lesbia Grantham, the bride's aunt, who refuses him for the "tenth and last" time. Lesbia wants a family, but not a husband who smokes and is as untidy as the general. The General is soon shocked to find that his disreputable brother Reginald will be at the wedding. Reginald was recently divorced by his wife for assaulting her and for his adultery with a prostitute. Even more distressingly, his ex-wife Leo is coming too. When the divorcees arrive they are not at all embarrassed. It seems that Leo and her ex-husband arranged the "assault" and the "prostitute" so that they could separate without any blame attaching to Leo, who wishes to marry another man - St John Hotchkiss.
+However problems arise when the bride refuses to leave her room. She says she is reading a pamphlet on marriage! Apparently Cecil Sykes, her husband-to-be, is also reading a pamphlet. Both refuse to go to the church until they are finished. The couple finally emerge from their rooms. It seems that the pamphlets have revealed to them the dangers of marriage. She has learned that if her husband becomes a criminal lunatic she cannot divorce him. He has learned that he may be liable for his wife's debts. The bishop, who is writing a book on the history of marriage, suggests that Edith and Cecil should revive the Roman concept of marriage by contract, but he thinks a traditional marriage is better. The Bishop's chaplain, a lawyer, tries to draw up a contract, though it proves a difficult task. All the characters have ideas about what should be in the contract, based on their own experience. There is disagreement on medical, religious, financial and other matters.
+Eventually they give up, agreeing that a standard marriage is easier, at least with the possibility of divorce. Cecil and Edith leave together and return married - though the ceremony involved the Beadle giving away the bride. They have arranged with an insurance company a deal that will free Cecil of responsibility for any future debt incurred by his wife. In return Cecil has provided a document declaring that if he commits a crime while insane, his wife may divorce him. Hotchkiss, who, it turns out was being pursued by Leo rather against his own wishes, falls in love with the siren-like Mrs George Collins. Leo therefore tells her ex-husband that their divorce must be revoked.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Getting Married (play)](https://en.wikipedia.org/wiki/Getting_Married_%28play%29) (CC BY-SA).

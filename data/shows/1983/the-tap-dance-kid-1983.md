@@ -1,30 +1,440 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7480"
 title: "The Tap Dance Kid"
 slug: "the-tap-dance-kid-1983"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1983-12-21"
-closing_date: "1985-08-11"
-preview_date: null
-performances: 669
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1983-12-21"
+  closing: "1985-08-11"
+counts:
+  previews: null
+  performances: 669
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1983-12-21"
+      end: "1985-08-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Daddy Bates"
+      performer: "Alan Weeks"
+      person_id: "1956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willie Sheridan"
+      performer: "Alfonso Ribeiro"
+      person_id: "2848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dulcie"
+      performer: "Barbara Montgomery"
+      person_id: "8331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Rio Dancer and New Yorker"
+      performer: "D J Giagni"
+      person_id: "20337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willie"
+      performer: "David Calloway"
+      person_id: "21595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William"
+      performer: "Donny Burks"
+      person_id: "24502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ginnie Sheridan"
+      performer: "Hattie Winston"
+      person_id: "44657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dipsey"
+      performer: "Hinton Battle"
+      person_id: "47080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Rio Dancer and New Yorker"
+      performer: "J J Jepson"
+      person_id: "49537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Rio Dancer/New Yorker"
+      performer: "JJ Jepson"
+      person_id: "49931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carole"
+      performer: "Jackie Lowe"
+      person_id: "50818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Rio Dancer and New Yorker"
+      performer: "Jackie Patterson"
+      person_id: "50827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Rio Dancer and New Yorker"
+      performer: "James Young"
+      person_id: "52320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Rio Dancer and New Yorker"
+      performer: "Jamie M Pisano"
+      person_id: "52354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willie"
+      performer: "Jimmy Tate"
+      person_id: "55711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Rio Dancer/New Yorker"
+      performer: "Karen Curlee"
+      person_id: "61770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Rio Dancer and New Yorker"
+      performer: "Karen E Fraction"
+      person_id: "61775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mona"
+      performer: "Karen Paskow"
+      person_id: "61824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Rio Dancer/New Yorker"
+      performer: "Ken Prescott"
+      person_id: "63216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Rio Dancer and New Yorker"
+      performer: "Kevin Berdini"
+      person_id: "63591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Rio Dancer and New Yorker"
+      performer: "Leah Bass"
+      person_id: "65484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Linda Von Germer"
+      person_id: "67835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lloyd Culbreath"
+      person_id: "68225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emma Sheridan"
+      performer: "Martine Allard"
+      person_id: "75397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Rio Dancer/New Yorker"
+      performer: "Mayme Paul"
+      person_id: "77858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Rio Dancer and New Yorker"
+      performer: "Michael Blevins"
+      person_id: "78474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Rio Dancer and New Yorker"
+      performer: "Oliver Woodall"
+      person_id: "86003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Rio Dancer/New Yorker"
+      performer: "Rick Emery"
+      person_id: "93318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Rio Dancer and New Yorker"
+      performer: "Rodney Alan McGuire"
+      person_id: "95304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Sheridan"
+      performer: "Samuel E Wright"
+      person_id: "98331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Rio Dancer and New Yorker"
+      performer: "Suzzanne Douglas"
+      person_id: "102418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emma"
+      performer: "Tracy Mitchem"
+      person_id: "106082"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "\"i\" Don Jones"
+      person_id: "24000"
+    - department: "music"
+      role: "composer"
+      name: "Henry Krieger"
+      person_id: "46221"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Jerry Sternbach"
+      person_id: "55029"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "music"
+      role: "lyricist"
+      name: "Robert Lorick"
+      person_id: "94449"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "D J Giagni"
+      person_id: "20337"
+    - department: "direction"
+      role: "choreographer"
+      name: "Danny Daniels"
+      person_id: "21155"
+    - department: "direction"
+      role: "director"
+      name: "Vivian Matalon"
+      person_id: "108185"
+    - department: "design"
+      role: "scenic designer"
+      name: "Michael Hotopp"
+      person_id: "78779"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "costume designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+  producers:
+    - role: "producer (in association with)"
+      name: "Michael Kleinman Productions"
+      person_id: "78856"
+    - role: "associate producer"
+      name: "Richard Chwatt"
+      person_id: "92598"
+    - role: "producer"
+      name: "Stanley White"
+      person_id: "100977"
+  crew:
+    - role: "assistant stage manager"
+      name: "Ed Fitzgerald"
+      person_id: "26559"
+    - role: "stage manager"
+      name: "Jack Gianino"
+      person_id: "50267"
+    - role: "production stage manager"
+      name: "Joe Lorden"
+      person_id: "56387"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1985-06-09"
+  last_week: "1985-08-11"
+  weeks: 10
+  total_gross: 1585573
+  total_attendance: 59362
+  total_performances: 80
+  average_ticket: 26.71
+  average_capacity_pct: 45.8
+  best_week: "1985-06-09"
+  best_week_gross: 178556
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1985-06-09"
+      gross: 178556
+      attendance: 6667
+      capacity_pct: 51.41
+      performances: 8
+    - week: "1985-06-16"
+      gross: 174042
+      attendance: 6367
+      capacity_pct: 49.1
+      performances: 8
+    - week: "1985-06-23"
+      gross: 177212
+      attendance: 6585
+      capacity_pct: 50.78
+      performances: 8
+    - week: "1985-06-30"
+      gross: 176316
+      attendance: 6421
+      capacity_pct: 49.51
+      performances: 8
+    - week: "1985-07-07"
+      gross: 122135
+      attendance: 4534
+      capacity_pct: 34.96
+      performances: 8
+    - week: "1985-07-14"
+      gross: 127208
+      attendance: 4659
+      capacity_pct: 35.93
+      performances: 8
+    - week: "1985-07-21"
+      gross: 151474
+      attendance: 5540
+      capacity_pct: 42.72
+      performances: 8
+    - week: "1985-07-28"
+      gross: 141957
+      attendance: 5374
+      capacity_pct: 41.44
+      performances: 8
+    - week: "1985-08-04"
+      gross: 166426
+      attendance: 6570
+      capacity_pct: 50.66
+      performances: 8
+    - week: "1985-08-11"
+      gross: 170247
+      attendance: 6645
+      capacity_pct: 51.24
+      performances: 8
+wikipedia:
+  title: "The Tap Dance Kid"
+  url: "https://en.wikipedia.org/wiki/The_Tap_Dance_Kid"
+  pageid: 8109011
+  match_score: 4
+  summary: "The Tap Dance Kid is a musical based on the novel Nobody's Family is Going to Change by Louise Fitzhugh. It was written by Charles Blackwell with music by Henry Krieger and lyrics by Robert Lorick."
+  plot: "William Sheridan, a successful attorney, lives on Roosevelt Island with his wife Ginnie and their two children: 14-year-old Emma, an outspoken, independent-minded, and overweight girl who wants to be a lawyer more than anything, and 10-year-old Willie, whom William wants to follow in his footsteps. However, all Willie wants is to be a tap dancer. The show opens on a typical morning, with Ginnie making breakfast and preparing for the day, and Emma and Willie arguing (\"Another Day\"). Later that day, Emma returns home from school, angry at her parents and the world for underestimating and mistreating her (\"Four Strikes Against Me\"). Ginnie's brother Dipsey Bates arrives for Willie's tap lesson. The kids urge him to tell stories about the old days when Ginnie, Dipsey, and their late father Daddy Bates performed as a vaudeville trio (\"Class Act\"). The number ends as William returns home from work. Finding his study in disarray, he coolly greets Dipsey, for whom he has little use as a 33-year-old dancer. Dipsey exits, leaving William to examine the children's report cards. He pays scant attention to Emma's exceptional grades, but he is so disappointed by Willie's poor grades that he grounds him and forbids him from dancing.\nThree weeks later, Willie still has not been allowed to dance. He goes to the playground where he is taunted for dancing by Winslow, a local teenage bully. Emma arrives and defends Willie against Winslow, but she still admonishes him for dancing. Emma and Willie fight and complain about their parents before Emma leaves (\"They Never Hear What I Say\"). Willie expresses to Emma what dancing means to him (\"Dancing Is Everything\"). Willie runs away to Manhattan in search of Dipsey (\"Crosstown\").\nDipsey is rehearsing his dancers for an industrial show for a shoe buyers' convention. The performance has been designed to showcase Dipsey's dancing and choreographic talents, which he hopes will impress the producers of an out-of-town Broadway tryout (\"Fabulous Feet\"). Willie arrives during the rehearsal and is uncontrollably drawn into the number, dancing with his uncle. The dancers are so amazed by Willie that they stop dancing to watch him perform. Excited by his nephew's potential, Dipsey rushes the boy home to tell his parents the good news. Dipsey's assistant Carole is left to continue the rehearsal. After the rehearsal, she reflects on her emotions for Dipsey (\"I Could Get Used to Him\").\nDipsey brings Willie back home and excitedly tells Ginnie and William of Willie's raw talent. William interrupts, furious because Willie ran away and risked his life by going alone to New York City. Sensing his authority slipping away due to Ginnie and Emma's protests, William lashes out and forbids Willie from tap dancing and seeing Dipsey. Willie, heartbroken, runs out onto the terrace, and Dipsey follows him and comforts him, telling him he'll have to dance inside of himself (\"Man in the Moon\").\n\nWillie has not danced for weeks and is miserable. During another breakfast in the Sheridan household, an argument ensues, and William storms out. Emma accuses her mother of not asserting herself or caring enough about her children. Ginnie accuses Emma of being exactly like her father. They fight (\"Like Him\"). Dipsey and Carole, now dating and living together, wait in their loft to find out if Dipsey booked the out-of-town tryout in Buffalo, New York. Dipsey has just given up hope when the phone rings with news that he got the job. Dipsey and Carole celebrate, with Dipsey finally succeeding in life (\"My Luck Is Changing\").\nWillie has gone to the playground to be alone, and Emma comes looking for him. This time, instead of arguing, they connect and dream about a day they are understood by their parents (\"Someday\").\nGinnie comes to Dipsey's loft, confused and upset, not knowing how to cheer up Willie. Dipsey tries to convince her to let Willie try out for a role in his new Buffalo show. Ginnie, knowing what the consequences might be, …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Tap Dance Kid
 
 *Original musical · opened 21 December 1983 at the Broadhurst Theatre, New York*
+
+## Summary
+
+The Tap Dance Kid is a musical based on the novel Nobody's Family is Going to Change by Louise Fitzhugh. It was written by Charles Blackwell with music by Henry Krieger and lyrics by Robert Lorick.
 
 ## Run
 
@@ -34,8 +444,14 @@ sources:
 | Previewed from | — |
 | Closed | 1985-08-11 |
 | Performances | 669 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,16 +464,37 @@ sources:
 | Emma | Tracy Mitchem |
 | Emma Sheridan | Martine Allard |
 | Ginnie Sheridan | Hattie Winston |
-| Little Rio Dancer and New Yorker | D J Giagni, J J Jepson, Jackie Patterson, James Young, Jamie M Pisano, Karen E Fraction, Kevin Berdini, Leah Bass, Michael Blevins, Oliver Woodall, Rodney Alan McGuire, Suzzanne Douglas |
-| Little Rio Dancer/New Yorker | JJ Jepson, Karen Curlee, Ken Prescott, Mayme Paul, Rick Emery |
+| Little Rio Dancer and New Yorker | Suzzanne Douglas |
+| Little Rio Dancer and New Yorker | D J Giagni |
+| Little Rio Dancer and New Yorker | J J Jepson |
+| Little Rio Dancer and New Yorker | Jackie Patterson |
+| Little Rio Dancer and New Yorker | James Young |
+| Little Rio Dancer and New Yorker | Jamie M Pisano |
+| Little Rio Dancer and New Yorker | Karen E Fraction |
+| Little Rio Dancer and New Yorker | Kevin Berdini |
+| Little Rio Dancer and New Yorker | Leah Bass |
+| Little Rio Dancer and New Yorker | Michael Blevins |
+| Little Rio Dancer and New Yorker | Oliver Woodall |
+| Little Rio Dancer and New Yorker | Rodney Alan McGuire |
+| Little Rio Dancer/New Yorker | JJ Jepson |
+| Little Rio Dancer/New Yorker | Karen Curlee |
+| Little Rio Dancer/New Yorker | Ken Prescott |
+| Little Rio Dancer/New Yorker | Mayme Paul |
+| Little Rio Dancer/New Yorker | Rick Emery |
 | Mona | Karen Paskow |
-| Performer | Linda Von Germer, Lloyd Culbreath |
+| Performer | Linda Von Germer |
+| Performer | Lloyd Culbreath |
 | William | Donny Burks |
 | William Sheridan | Samuel E Wright |
-| Willie | David Calloway, Jimmy Tate |
+| Willie | David Calloway |
+| Willie | Jimmy Tate |
 | Willie Sheridan | Alfonso Ribeiro |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -106,6 +543,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Joe Lorden |
 | stage manager | Jack Gianino |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -118,17 +559,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Jeremiah Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 10 |
+| First report | 1985-06-09 |
+| Last report | 1985-08-11 |
+| Total gross | $1,585,573 |
+| Paid attendance | 59,362 |
+| Reported performances | 80 |
+| Average ticket | $26.71 |
+| Average capacity | 45.8% |
+| Best week | 1985-06-09 · $178,556 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+William Sheridan, a successful attorney, lives on Roosevelt Island with his wife Ginnie and their two children: 14-year-old Emma, an outspoken, independent-minded, and overweight girl who wants to be a lawyer more than anything, and 10-year-old Willie, whom William wants to follow in his footsteps. However, all Willie wants is to be a tap dancer. The show opens on a typical morning, with Ginnie making breakfast and preparing for the day, and Emma and Willie arguing ("Another Day"). Later that day, Emma returns home from school, angry at her parents and the world for underestimating and mistreating her ("Four Strikes Against Me"). Ginnie's brother Dipsey Bates arrives for Willie's tap lesson. The kids urge him to tell stories about the old days when Ginnie, Dipsey, and their late father Daddy Bates performed as a vaudeville trio ("Class Act"). The number ends as William returns home from work. Finding his study in disarray, he coolly greets Dipsey, for whom he has little use as a 33-year-old dancer. Dipsey exits, leaving William to examine the children's report cards. He pays scant attention to Emma's exceptional grades, but he is so disappointed by Willie's poor grades that he grounds him and forbids him from dancing.
+Three weeks later, Willie still has not been allowed to dance. He goes to the playground where he is taunted for dancing by Winslow, a local teenage bully. Emma arrives and defends Willie against Winslow, but she still admonishes him for dancing. Emma and Willie fight and complain about their parents before Emma leaves ("They Never Hear What I Say"). Willie expresses to Emma what dancing means to him ("Dancing Is Everything"). Willie runs away to Manhattan in search of Dipsey ("Crosstown").
+Dipsey is rehearsing his dancers for an industrial show for a shoe buyers' convention. The performance has been designed to showcase Dipsey's dancing and choreographic talents, which he hopes will impress the producers of an out-of-town Broadway tryout ("Fabulous Feet"). Willie arrives during the rehearsal and is uncontrollably drawn into the number, dancing with his uncle. The dancers are so amazed by Willie that they stop dancing to watch him perform. Excited by his nephew's potential, Dipsey rushes the boy home to tell his parents the good news. Dipsey's assistant Carole is left to continue the rehearsal. After the rehearsal, she reflects on her emotions for Dipsey ("I Could Get Used to Him").
+Dipsey brings Willie back home and excitedly tells Ginnie and William of Willie's raw talent. William interrupts, furious because Willie ran away and risked his life by going alone to New York City. Sensing his authority slipping away due to Ginnie and Emma's protests, William lashes out and forbids Willie from tap dancing and seeing Dipsey. Willie, heartbroken, runs out onto the terrace, and Dipsey follows him and comforts him, telling him he'll have to dance inside of himself ("Man in the Moon").
+
+Willie has not danced for weeks and is miserable. During another breakfast in the Sheridan household, an argument ensues, and William storms out. Emma accuses her mother of not asserting herself or caring enough about her children. Ginnie accuses Emma of being exactly like her father. They fight ("Like Him"). Dipsey and Carole, now dating and living together, wait in their loft to find out if Dipsey booked the out-of-town tryout in Buffalo, New York. Dipsey has just given up hope when the phone rings with news that he got the job. Dipsey and Carole celebrate, with Dipsey finally succeeding in life ("My Luck Is Changing").
+Willie has gone to the playground to be alone, and Emma comes looking for him. This time, instead of arguing, they connect and dream about a day they are understood by their parents ("Someday").
+Ginnie comes to Dipsey's loft, confused and upset, not knowing how to cheer up Willie. Dipsey tries to convince her to let Willie try out for a role in his new Buffalo show. Ginnie, knowing what the consequences might be, …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Tap Dance Kid](https://en.wikipedia.org/wiki/The_Tap_Dance_Kid) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

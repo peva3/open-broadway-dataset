@@ -1,30 +1,238 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324348"
 title: "Blood Knot"
 slug: "blood-knot-1985"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1985-12-10"
-closing_date: "1986-03-02"
-preview_date: null
-performances: 95
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1985-12-10"
+  closing: "1986-03-02"
+counts:
+  previews: null
+  performances: 95
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1985-12-10"
+      end: "1986-03-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Morris"
+      performer: "Athol Fugard"
+      person_id: "7539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morris"
+      performer: "David Little"
+      person_id: "21998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zachariah"
+      performer: "Paul Benjamin"
+      person_id: "87454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zachariah"
+      performer: "Zakes Mokae"
+      person_id: "112504"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Athol Fugard"
+      person_id: "7539"
+    - department: "design"
+      role: "sound designer"
+      name: "Kieran Kelly"
+      person_id: "63760"
+    - department: "design"
+      role: "scenic designer"
+      name: "Rusty Smith"
+      person_id: "97023"
+    - department: "design"
+      role: "costume designer"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "lighting designer"
+      name: "William B Warfel"
+      person_id: "110210"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate producer"
+      name: "Christopher Hart"
+      person_id: "18088"
+    - role: "producer"
+      name: "Max Weitzenhoffer"
+      person_id: "77435"
+    - role: "producer (original producer)"
+      name: "Yale Repertory Theatre"
+      person_id: "112215"
+  crew:
+    - role: "stage manager"
+      name: "Chan Chandler"
+      person_id: "15792"
+    - role: "production stage manager"
+      name: "Neal Ann Stephens"
+      person_id: "84000"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1985-12-01"
+  last_week: "1986-03-02"
+  weeks: 13
+  total_gross: 779581
+  total_attendance: 44031
+  total_performances: 88
+  average_ticket: 17.71
+  average_capacity_pct: 55.3
+  best_week: "1985-12-29"
+  best_week_gross: 94954
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1985-12-01"
+      gross: 44326
+      attendance: 2294
+      capacity_pct: 71.24
+      performances: 0
+    - week: "1985-12-08"
+      gross: 67950
+      attendance: 4162
+      capacity_pct: 64.63
+      performances: 0
+    - week: "1985-12-22"
+      gross: 66492
+      attendance: 3587
+      capacity_pct: 55.7
+      performances: 8
+    - week: "1985-12-29"
+      gross: 94954
+      attendance: 4232
+      capacity_pct: 65.71
+      performances: 8
+    - week: "1986-01-05"
+      gross: 79401
+      attendance: 3416
+      capacity_pct: 53.04
+      performances: 8
+    - week: "1986-01-12"
+      gross: 68007
+      attendance: 3397
+      capacity_pct: 52.75
+      performances: 8
+    - week: "1986-01-19"
+      gross: 64878
+      attendance: 3556
+      capacity_pct: 55.22
+      performances: 8
+    - week: "1986-01-26"
+      gross: 51965
+      attendance: 3033
+      capacity_pct: 47.1
+      performances: 8
+    - week: "1986-02-02"
+      gross: 46752
+      attendance: 3030
+      capacity_pct: 47.05
+      performances: 8
+    - week: "1986-02-09"
+      gross: 41387
+      attendance: 3048
+      capacity_pct: 47.33
+      performances: 8
+    - week: "1986-02-16"
+      gross: 49470
+      attendance: 3153
+      capacity_pct: 48.96
+      performances: 8
+    - week: "1986-02-23"
+      gross: 40333
+      attendance: 2688
+      capacity_pct: 41.74
+      performances: 8
+    - week: "1986-03-02"
+      gross: 63666
+      attendance: 4435
+      capacity_pct: 68.87
+      performances: 8
+wikipedia:
+  title: "Blood Knot"
+  url: "https://en.wikipedia.org/wiki/Blood_Knot"
+  pageid: 7806911
+  match_score: 7
+  summary: "Blood Knot is an early play by South African playwright, actor, and director Athol Fugard. Its single-performance premier was in 1961 in Johannesburg, South Africa, with the playwright and Zakes Mokae playing the brothers Morris and Zachariah.\nLucille Lortel produced The Blood Knot, starring J. D. Cannon as Morris and James Earl Jones as Zachariah, at the Cricket Theatre, Off Broadway, in New York City, in 1964, \"launch[ing]\" Fugard's \"American career\". It was the first South African play performed with an interracial cast.\nIts Broadway premiere was at the John Golden Theatre, in 1986, with Fugard and Mokae playing the brothers, as they had in the play's premiere.\nThe play was most recently performed in Johannesburg, South Africa in 2010 as part of Mandela Day celebrations, with Michael Brando playing the lead role of Morris."
+  plot: "The only two characters in the two-hander play are the brothers Morris and Zachariah. Both were raised by the same black mother, but have different fathers, and Morris is much more fair-skinned than Zachariah. Morris can pass for white, and has done so in the past, but now he has returned to live with Zachariah in a small, miserable shack in the \"colored\" section of Port Elizabeth. Morris keeps the house, while Zachariah works to support them both. They are saving money in the hope of buying a farm of their own some day. Both Morris and Zachariah have rich imaginations and have taken part in role-playing games together since they were small boys.\nAt Morris's insistence, the lonely Zachariah has struck up a pen-pal relationship with a white girl and entertains fantasies that she might fall in love with him. The more level-headed Morris tries to disabuse Zachariah of such notions and warns him that in segregated South Africa, such a relationship can only mean trouble, especially since the girl has indicated in letters that her brother is a policeman.\nMorris's fears are soon realized, when Zachariah's pen-pal writes to say that she is coming to visit Port Elizabeth and wants to meet Zachariah. Zachariah must face the tragic truth that he can never have a future with her, that she can never love him, and that she would be horrified to see who he really is. To avoid having her meet Zachariah, the brothers agree to have the white-looking Morris meet her and pretend to be Zachariah.\nTo prepare for the date, Zachariah buys some fine \"white\" clothes with the money that he and his brother had been saving. When Morris puts on the clothes, he begins to adopt the white mannerisms and speech patterns that he had learned years earlier when trying to \"pass\" in white society. As he does so, he begins to treat his brother like an inferior, as any middle-class white South African would treat a black servant.\nWhen a letter arrives, indicating that the girl will not be coming for a visit after all, Zachariah and his relieved brother begin a new role-playing game. This time, the game takes bizarre twists.\nThe play ends with no real resolution. Morris and Zachariah will, apparently, remain together for many unhappy years to come, needing each other, but unable to bridge the gap brought about by their respective skin tones."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Blood Knot
 
 *Revival play · opened 10 December 1985 at the John Golden Theatre, New York*
+
+## Summary
+
+Blood Knot is an early play by South African playwright, actor, and director Athol Fugard. Its single-performance premier was in 1961 in Johannesburg, South Africa, with the playwright and Zakes Mokae playing the brothers Morris and Zachariah.
+Lucille Lortel produced The Blood Knot, starring J. D. Cannon as Morris and James Earl Jones as Zachariah, at the Cricket Theatre, Off Broadway, in New York City, in 1964, "launch[ing]" Fugard's "American career". It was the first South African play performed with an interracial cast.
+Its Broadway premiere was at the John Golden Theatre, in 1986, with Fugard and Mokae playing the brothers, as they had in the play's premiere.
+The play was most recently performed in Johannesburg, South Africa in 2010 as part of Mandela Day celebrations, with Michael Brando playing the lead role of Morris.
 
 ## Run
 
@@ -34,17 +242,33 @@ sources:
 | Previewed from | — |
 | Closed | 1986-03-02 |
 | Performances | 95 |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Morris | Athol Fugard, David Little |
-| Zachariah | Paul Benjamin, Zakes Mokae |
+| Morris | David Little |
+| Morris | Athol Fugard |
+| Zachariah | Zakes Mokae |
+| Zachariah | Paul Benjamin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -81,6 +305,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Neal Ann Stephens |
 | stage manager | Chan Chandler |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -90,17 +318,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 13 |
+| First report | 1985-12-01 |
+| Last report | 1986-03-02 |
+| Total gross | $779,581 |
+| Paid attendance | 44,031 |
+| Reported performances | 88 |
+| Average ticket | $17.71 |
+| Average capacity | 55.3% |
+| Best week | 1985-12-29 · $94,954 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The only two characters in the two-hander play are the brothers Morris and Zachariah. Both were raised by the same black mother, but have different fathers, and Morris is much more fair-skinned than Zachariah. Morris can pass for white, and has done so in the past, but now he has returned to live with Zachariah in a small, miserable shack in the "colored" section of Port Elizabeth. Morris keeps the house, while Zachariah works to support them both. They are saving money in the hope of buying a farm of their own some day. Both Morris and Zachariah have rich imaginations and have taken part in role-playing games together since they were small boys.
+At Morris's insistence, the lonely Zachariah has struck up a pen-pal relationship with a white girl and entertains fantasies that she might fall in love with him. The more level-headed Morris tries to disabuse Zachariah of such notions and warns him that in segregated South Africa, such a relationship can only mean trouble, especially since the girl has indicated in letters that her brother is a policeman.
+Morris's fears are soon realized, when Zachariah's pen-pal writes to say that she is coming to visit Port Elizabeth and wants to meet Zachariah. Zachariah must face the tragic truth that he can never have a future with her, that she can never love him, and that she would be horrified to see who he really is. To avoid having her meet Zachariah, the brothers agree to have the white-looking Morris meet her and pretend to be Zachariah.
+To prepare for the date, Zachariah buys some fine "white" clothes with the money that he and his brother had been saving. When Morris puts on the clothes, he begins to adopt the white mannerisms and speech patterns that he had learned years earlier when trying to "pass" in white society. As he does so, he begins to treat his brother like an inferior, as any middle-class white South African would treat a black servant.
+When a letter arrives, indicating that the girl will not be coming for a visit after all, Zachariah and his relieved brother begin a new role-playing game. This time, the game takes bizarre twists.
+The play ends with no real resolution. Morris and Zachariah will, apparently, remain together for many unhappy years to come, needing each other, but unable to bridge the gap brought about by their respective skin tones.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Blood Knot](https://en.wikipedia.org/wiki/Blood_Knot) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

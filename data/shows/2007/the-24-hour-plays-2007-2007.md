@@ -1,25 +1,341 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11395"
 title: "The 24 Hour Plays 2007"
 slug: "the-24-hour-plays-2007-2007"
+aliases: []
 show_type: "other"
 production_type: "original"
-opening_date: "2007-10-22"
-closing_date: "2007-10-22"
-preview_date: null
-performances: 1
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "American Airlines Theatre"
-  city: "New York"
-  id: "5013"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2007-10-22"
+  closing: "2007-10-22"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "American Airlines Theatre"
+      city: "New York"
+      start: "2007-10-22"
+      end: "2007-10-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Aasif"
+      performer: "Aasif Mandvi"
+      person_id: "512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gemma"
+      performer: "Alicia Witt"
+      person_id: "3544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andre"
+      performer: "Andre Royo"
+      person_id: "4552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marsha"
+      performer: "Ben Shenkman"
+      person_id: "9297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Terry"
+      performer: "Chris Rock"
+      person_id: "17766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Craig"
+      performer: "Craig Grant"
+      person_id: "19966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew"
+      performer: "Dan Fogler"
+      person_id: "20645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David"
+      performer: "David Cross"
+      person_id: "21647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diane"
+      performer: "Diane Neal"
+      person_id: "23399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth"
+      performer: "Elizabeth Banks"
+      person_id: "29492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gaby"
+      performer: "Gaby Hoffman"
+      person_id: "37481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hope"
+      performer: "Hope Davis"
+      person_id: "47233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hugh"
+      performer: "Hugh Dancy"
+      person_id: "47649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeremy"
+      performer: "Jeremy Sisto"
+      person_id: "54755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kristen"
+      performer: "Kristen Johnston"
+      person_id: "64136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lili"
+      performer: "Lili Taylor"
+      person_id: "67227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lynn"
+      performer: "Lynn Whitfield"
+      person_id: "70481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mamie"
+      performer: "Mamie Gummer"
+      person_id: "71833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noah"
+      performer: "Marlo Thomas"
+      person_id: "74889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gehring"
+      performer: "Michael Kenneth Williams"
+      person_id: "78845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gehring"
+      performer: "Michael Williams"
+      person_id: "79294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Nellie McKay"
+      person_id: "84323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zeke"
+      performer: "Peter Hermann"
+      person_id: "89219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ramon"
+      performer: "Ramon Rodriguez"
+      person_id: "91254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cammy"
+      performer: "Rosie Perez"
+      person_id: "96336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie"
+      performer: "Tracie Thoms"
+      person_id: "106058"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant director (\"dave chappelle is not crazy\")"
+      name: "Amanda White"
+      person_id: "4209"
+    - department: "direction"
+      role: "benefit director"
+      name: "Anna Strout"
+      person_id: "5710"
+    - department: "direction"
+      role: "director (\"open house\")"
+      name: "Ari Edelson"
+      person_id: "6511"
+    - department: "direction"
+      role: "director (\"wakey wakey\")"
+      name: "Christian Parker"
+      person_id: "17835"
+    - department: "direction"
+      role: "assistant director (\"open house\")"
+      name: "Collette Robert"
+      person_id: "19369"
+    - department: "direction"
+      role: "assistant director (\"a bus stop play\")"
+      name: "David Ruttura"
+      person_id: "22229"
+    - department: "direction"
+      role: "assistant director (tenure)"
+      name: "James Stover"
+      person_id: "52184"
+    - department: "direction"
+      role: "director (\"i.p\")"
+      name: "Josie Rourke"
+      person_id: "60404"
+    - department: "direction"
+      role: "director (\"dave chappelle is not crazy\")"
+      name: "Kwame Kwei Armah"
+      person_id: "64249"
+    - department: "direction"
+      role: "assistant director (\"i.p\")"
+      name: "Margaret McCloskey"
+      person_id: "72560"
+    - department: "direction"
+      role: "assistant director (\"wakey wakey\")"
+      name: "Moira Boag"
+      person_id: "81473"
+    - department: "direction"
+      role: "director (\"tenure\")"
+      name: "Peter Ellenstein"
+      person_id: "89128"
+    - department: "direction"
+      role: "director (\"a bus stop play\")"
+      name: "Thomas Kail"
+      person_id: "104579"
+    - department: "design"
+      role: "lighting designer"
+      name: "Josh Bradford"
+      person_id: "60289"
+  producers:
+    - role: "producer"
+      name: "Francesca Silvestri"
+      person_id: "34917"
+    - role: "associate producer"
+      name: "Philip Naudé"
+      person_id: "89805"
+  crew:
+    - role: "stage manager"
+      name: "Jennifer Marik"
+      person_id: "54568"
+    - role: "assistant stage manager"
+      name: "Michael Alifanz"
+      person_id: "78409"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The 24 Hour Plays 2007
@@ -34,8 +350,14 @@ sources:
 | Previewed from | — |
 | Closed | 2007-10-22 |
 | Performances | 1 |
-| Theatre | American Airlines Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | American Airlines Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +372,8 @@ sources:
 | Diane | Diane Neal |
 | Elizabeth | Elizabeth Banks |
 | Gaby | Gaby Hoffman |
-| Gehring | Michael Kenneth Williams, Michael Williams |
+| Gehring | Michael Kenneth Williams |
+| Gehring | Michael Williams |
 | Gemma | Alicia Witt |
 | Hope | Hope Davis |
 | Hugh | Hugh Dancy |
@@ -67,7 +390,15 @@ sources:
 | Terry | Chris Rock |
 | Zeke | Peter Hermann |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -109,6 +440,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Michael Alifanz |
 | stage manager | Jennifer Marik |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -117,17 +452,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production consultant | Stacey Bosworth |
 | production supervisor | Bradford Olson |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

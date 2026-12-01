@@ -1,25 +1,264 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320781"
 title: "A New Life"
 slug: "a-new-life-1943"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1943-09-15"
-closing_date: "1943-11-13"
-preview_date: null
-performances: 70
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1943-09-15"
+  closing: "1943-11-13"
+counts:
+  previews: null
+  performances: 70
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1943-09-15"
+      end: "1943-11-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Miss Hanson"
+      performer: "Alice Thompson"
+      person_id: "3478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Murphy"
+      performer: "Ann Driscoll"
+      person_id: "5250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olive Rapallo"
+      performer: "Ann Thomas"
+      person_id: "5445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grover C. Charles"
+      performer: "Arthur Griffin"
+      person_id: "7034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith Charles Cleghorne"
+      performer: "Betty Field"
+      person_id: "10582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Lyman Acton"
+      performer: "Blaine Cordner"
+      person_id: "11686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Devore"
+      performer: "Colleen Ward"
+      person_id: "19364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mollie Kleinberger"
+      performer: "Dora Weissman"
+      person_id: "24556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esther Zuckerman"
+      performer: "Dorothy Darling"
+      person_id: "24990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Anesthetist"
+      performer: "Elizabeth Dewing"
+      person_id: "29541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Kingsley"
+      performer: "Frederica Going"
+      person_id: "36849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Cleghorne"
+      performer: "George Lambert"
+      person_id: "39002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth Emery"
+      performer: "Helen Kingstead"
+      person_id: "45332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Millicent Prince"
+      performer: "Joan Wetmore"
+      person_id: "56059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gustave Jensen"
+      performer: "John Ireland"
+      person_id: "57782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Sheridan"
+      performer: "Kenneth Tobey"
+      person_id: "63461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabelle Cleghorne"
+      performer: "Merle Maddern"
+      person_id: "78269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theodore Emery"
+      performer: "Sanford McCauley"
+      person_id: "98575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Weatherby"
+      performer: "Sara Peyton"
+      person_id: "98654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Woolley"
+      performer: "Shirley Gale"
+      person_id: "99910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Swift"
+      performer: "Terry Harris"
+      person_id: "103544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lillian Sheridan"
+      performer: "Timmie Hyler"
+      person_id: "105019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samuel Cleghorne"
+      performer: "Walter N Greaza"
+      person_id: "109220"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "scenic designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "costume designer"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # A New Life
@@ -34,8 +273,14 @@ sources:
 | Previewed from | — |
 | Closed | 1943-11-13 |
 | Performances | 70 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -65,7 +310,19 @@ sources:
 | Samuel Cleghorne | Walter N Greaza |
 | Theodore Emery | Sanford McCauley |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -80,24 +337,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Elmer Rice |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

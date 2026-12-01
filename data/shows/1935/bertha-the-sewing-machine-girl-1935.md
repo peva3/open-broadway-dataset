@@ -1,30 +1,222 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314567"
 title: "Bertha, the Sewing Machine Girl"
 slug: "bertha-the-sewing-machine-girl-1935"
+aliases: []
 show_type: null
 production_type: "revival"
-opening_date: "1935-11-05"
-closing_date: null
-preview_date: null
-performances: 7
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Fifth Avenue Theatre"
-  city: "New York"
-  id: "7519"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1935-11-05"
+  closing: null
+counts:
+  previews: null
+  performances: 7
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Fifth Avenue Theatre"
+      city: "New York"
+      start: "1935-11-05"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Judge Fergerson"
+      performer: "Charles Merkin"
+      person_id: "16744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lisette Graham"
+      performer: "Diana Dowty"
+      person_id: "23269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane Pinch"
+      performer: "Edna Gordon"
+      person_id: "27439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertha Bascome"
+      performer: "Evelyn Barrows"
+      person_id: "32806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Carter"
+      performer: "George Sheldon"
+      person_id: "39395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer"
+      performer: "George Spelvin"
+      person_id: "39424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philip Hamilton"
+      performer: "Jaron Sylvane"
+      person_id: "53081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Skinner"
+      performer: "John Van Zanten"
+      person_id: "58726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jigwater"
+      performer: "Lewis Ames"
+      person_id: "66986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hannah Williams"
+      performer: "Mary Galin"
+      person_id: "75794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conrad Bascome"
+      performer: "Otto Neff"
+      person_id: "86370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marty Jones"
+      performer: "Rosmari DeSalle"
+      person_id: "96376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jason Skinner"
+      performer: "Theodore Tiller"
+      person_id: "104207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jasper Carter"
+      performer: "Witcher MacMillan"
+      person_id: "112059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie Hutton"
+      performer: "Zella Lenney"
+      person_id: "112555"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "George Damroth"
+      person_id: "38570"
+    - department: "design"
+      role: "costume designer"
+      name: "Ilmar and Tames"
+      person_id: "48146"
+  producers:
+    - role: "producer"
+      name: "Jack Stern"
+      person_id: "50682"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Bertha, the Sewing Machine Girl"
+  url: "https://en.wikipedia.org/wiki/Bertha%2C_the_Sewing_Machine_Girl"
+  pageid: 58139327
+  match_score: 4
+  summary: "Bertha, the Sewing Machine Girl is a 1926 American drama film directed by Irving Cummings and written by Gertrude Orr. It is based on the 1906 play Bertha, the Sewing Machine Girl by Theodore Kremer. The film stars Madge Bellamy, Allan Simpson, Sally Phipps, Paul Nicholson, Anita Garvin and J. Farrell MacDonald. The film was released on December 19, 1926, by Fox Film Corporation."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Bertha, the Sewing Machine Girl
 
 *Revival production · opened 05 November 1935 at the Fifth Avenue Theatre, New York*
+
+## Summary
+
+Bertha, the Sewing Machine Girl is a 1926 American drama film directed by Irving Cummings and written by Gertrude Orr. It is based on the 1906 play Bertha, the Sewing Machine Girl by Theodore Kremer. The film stars Madge Bellamy, Allan Simpson, Sally Phipps, Paul Nicholson, Anita Garvin and J. Farrell MacDonald. The film was released on December 19, 1926, by Fox Film Corporation.
 
 ## Run
 
@@ -34,8 +226,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 7 |
-| Theatre | Fifth Avenue Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Fifth Avenue Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +255,15 @@ sources:
 | Officer | George Spelvin |
 | Philip Hamilton | Jaron Sylvane |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -77,25 +283,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Jack Stern |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | "iii" Charles Foster |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Bertha, the Sewing Machine Girl](https://en.wikipedia.org/wiki/Bertha%2C_the_Sewing_Machine_Girl) (CC BY-SA).

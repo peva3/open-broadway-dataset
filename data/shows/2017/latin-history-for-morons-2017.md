@@ -1,25 +1,227 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-332293"
 title: "Latin History For Morons"
 slug: "latin-history-for-morons-2017"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2017-11-15"
-closing_date: "2018-02-25"
-preview_date: "2017-10-19"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Studio 54"
-  city: "New York"
-  id: "5132"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: "2017-10-19"
+  opening: "2017-11-15"
+  closing: "2018-02-25"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Studio 54"
+      city: "New York"
+      start: "2017-11-15"
+      end: "2018-02-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Himself"
+      performer: "John Leguizamo"
+      person_id: "57967"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "producer (director of public theater productions, the public theater)"
+      name: "Mandy Hackett"
+      person_id: "71854"
+    - department: "direction"
+      role: "producer (artistic director, the public theater)"
+      name: "Oskar Eustis"
+      person_id: "86284"
+    - department: "direction"
+      role: "producer (executive director, the public theater)"
+      name: "Patrick Willingham"
+      person_id: "87279"
+    - department: "direction"
+      role: "producer (managing director, berkeley repertory theatre)"
+      name: "Susan Medak"
+      person_id: "102146"
+    - department: "direction"
+      role: "producer (artistic director, berkeley repertory theatre)"
+      name: "Tony Taccone"
+      person_id: "105977"
+    - department: "design"
+      role: "lighting designer"
+      name: "Alexander V Nichols"
+      person_id: "2717"
+    - department: "design"
+      role: "sound designer"
+      name: "Bray Poor"
+      person_id: "12692"
+    - department: "design"
+      role: "scenic designer"
+      name: "Rachel Hauck"
+      person_id: "90844"
+  producers:
+    - role: "producer (in association with)"
+      name: "Morwin Schmookler"
+      person_id: "81964"
+    - role: "producer"
+      name: "The Public Theater"
+      person_id: "103884"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2017-10-22"
+  last_week: "2018-02-25"
+  weeks: 18
+  total_gross: 9009507
+  total_attendance: 95622
+  total_performances: 97
+  average_ticket: 94.22
+  average_capacity_pct: 81.6
+  best_week: "2018-02-25"
+  best_week_gross: 750581
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2017-10-22"
+      gross: 312337
+      attendance: 2633
+      capacity_pct: 87.42
+      performances: 0
+    - week: "2017-10-29"
+      gross: 334883
+      attendance: 3336
+      capacity_pct: 83.07
+      performances: 0
+    - week: "2017-11-05"
+      gross: 394498
+      attendance: 4417
+      capacity_pct: 73.32
+      performances: 0
+    - week: "2017-11-12"
+      gross: 454807
+      attendance: 4964
+      capacity_pct: 82.4
+      performances: 0
+    - week: "2017-11-19"
+      gross: 466990
+      attendance: 5671
+      capacity_pct: 80.69
+      performances: 6
+    - week: "2017-11-26"
+      gross: 567002
+      attendance: 5358
+      capacity_pct: 76.24
+      performances: 7
+    - week: "2017-12-03"
+      gross: 457364
+      attendance: 4980
+      capacity_pct: 70.86
+      performances: 7
+    - week: "2017-12-10"
+      gross: 452915
+      attendance: 5104
+      capacity_pct: 72.62
+      performances: 7
+    - week: "2017-12-17"
+      gross: 406327
+      attendance: 4613
+      capacity_pct: 65.64
+      performances: 7
+    - week: "2017-12-24"
+      gross: 426713
+      attendance: 4791
+      capacity_pct: 68.17
+      performances: 7
+    - week: "2017-12-31"
+      gross: 720905
+      attendance: 6860
+      capacity_pct: 97.61
+      performances: 7
+    - week: "2018-01-07"
+      gross: 497135
+      attendance: 5882
+      capacity_pct: 83.69
+      performances: 7
+    - week: "2018-01-14"
+      gross: 525021
+      attendance: 5739
+      capacity_pct: 81.66
+      performances: 7
+    - week: "2018-01-21"
+      gross: 525197
+      attendance: 5942
+      capacity_pct: 84.55
+      performances: 7
+    - week: "2018-01-28"
+      gross: 529131
+      attendance: 5985
+      capacity_pct: 85.16
+      performances: 7
+    - week: "2018-02-04"
+      gross: 521851
+      attendance: 5874
+      capacity_pct: 83.58
+      performances: 7
+    - week: "2018-02-18"
+      gross: 665850
+      attendance: 6466
+      capacity_pct: 92.0
+      performances: 7
+    - week: "2018-02-25"
+      gross: 750581
+      attendance: 7007
+      capacity_pct: 99.7
+      performances: 7
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Latin History For Morons
@@ -34,8 +236,14 @@ sources:
 | Previewed from | 2017-10-19 |
 | Closed | 2018-02-25 |
 | Performances | unknown |
-| Theatre | Studio 54 |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Studio 54, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +251,15 @@ sources:
 | --- | --- |
 | Himself | John Leguizamo |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -71,24 +287,61 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | The Public Theater |
 | producer (in association with) | Morwin Schmookler |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | writer | John Leguizamo |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 18 |
+| First report | 2017-10-22 |
+| Last report | 2018-02-25 |
+| Total gross | $9,009,507 |
+| Paid attendance | 95,622 |
+| Reported performances | 97 |
+| Average ticket | $94.22 |
+| Average capacity | 81.6% |
+| Best week | 2018-02-25 · $750,581 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,402 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3763"
 title: "Cabaret"
 slug: "cabaret-1966"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1966-11-20"
-closing_date: "1969-09-06"
-preview_date: null
-performances: 1165
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1966-11-20"
+  closing: "1969-09-06"
+counts:
+  previews: null
+  performances: 1165
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1966-11-20"
+      end: "1969-09-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble/Other Roles"
+      performer: "Barbara Alston"
+      person_id: "8107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clifford Bradshaw"
+      performer: "Bert Convy"
+      person_id: "9834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Bert Michaels"
+      person_id: "9897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Bonnie Walker"
+      person_id: "12453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Bruce Becker"
+      person_id: "13125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carlos Gorbea"
+      person_id: "14511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "German Sailor"
+      performer: "Ed Nolfi"
+      person_id: "26607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernst Ludwig"
+      performer: "Edward Winter"
+      person_id: "28393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herr Wendel"
+      performer: "Eugene Morgan"
+      person_id: "32399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Frank Bouley"
+      person_id: "35236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clifford Bradshaw"
+      performer: "George Reinholt"
+      person_id: "39305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Custom Official"
+      performer: "Howard Kahl"
+      person_id: "47450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herr Schultz"
+      performer: "Jack Gilford"
+      person_id: "50271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Jayme Mylroie"
+      person_id: "53378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby"
+      performer: "Jere Admire"
+      person_id: "54689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally Bowles"
+      performer: "Jill Haworth"
+      person_id: "55383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Master of Ceremonies"
+      performer: "Joel Grey"
+      person_id: "56581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max"
+      performer: "John Herbert"
+      person_id: "57707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Texas"
+      performer: "Kathie Dalton"
+      person_id: "62427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fraulein Schneider"
+      performer: "Lotte Lenya"
+      person_id: "68807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Lynn Winn"
+      person_id: "70483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Mara Landi"
+      person_id: "71956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Marianne Selbert"
+      person_id: "73290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of \"Two Ladies\""
+      performer: "Mary Ehara"
+      person_id: "75724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frau Kruger"
+      performer: "Miriam Lehmann Haupt"
+      person_id: "80417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria"
+      performer: "Pat Gosling"
+      person_id: "86800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fraulein Kost"
+      performer: "Peg Murray"
+      person_id: "88454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally Bowles"
+      performer: "Penny Fuller"
+      person_id: "88778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Ray Baron"
+      person_id: "91468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of \"Two Ladies\""
+      performer: "Rita O'Connor"
+      person_id: "93517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Felix"
+      performer: "Robert Sharp"
+      person_id: "94800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "German Sailor"
+      performer: "Roger Briant"
+      person_id: "95358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Sol Frieder"
+      person_id: "100466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "German Sailor"
+      performer: "Steven Boockvor"
+      person_id: "101628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Telephone Girl"
+      performer: "Tresha Kelly"
+      person_id: "106124"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "dance music arranger"
+      name: "David Baker"
+      person_id: "21516"
+    - department: "music"
+      role: "orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "lyricist"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "music"
+      role: "musical director"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "composer"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "direction"
+      role: "choreographer"
+      name: "Ronald Field"
+      person_id: "95752"
+    - department: "design"
+      role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "hair designer"
+      name: "D Rusty Bonaccorso"
+      person_id: "20367"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "costume designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+  producers:
+    - role: "producer"
+      name: "Harold Prince"
+      person_id: "43400"
+    - role: "producer (in association with)"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+  crew:
+    - role: "stage manager"
+      name: "James Bronson"
+      person_id: "51256"
+    - role: "assistant stage manager"
+      name: "Tom Stone"
+      person_id: "105627"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Cabaret (musical)"
+  url: "https://en.wikipedia.org/wiki/Cabaret_%28musical%29"
+  pageid: 328144
+  match_score: 13
+  summary: "Cabaret is an American musical with music by John Kander, lyrics by Fred Ebb, and a book by Joe Masteroff. It is based on the play I Am a Camera by John Van Druten, which premiered in 1951, and which in turn was based on the 1939 novel Goodbye to Berlin by Christopher Isherwood.\nSet in 1929–1930 Berlin during the twilight of the Jazz Age as the Nazis rise to power, the musical focuses on the hedonistic nightlife at the seedy Kit Kat Klub and revolves around American writer Clifford Bradshaw's relations with English cabaret performer Sally Bowles. A subplot involves the doomed romance between German boarding house owner Fräulein Schneider and her elderly suitor Herr Schultz, a Jewish fruit vendor. Overseeing the action is the master of ceremonies at the Kit Kat Klub, and the club itself serves as a metaphor for ominous political developments in late Weimar Germany.\nThe original Broadway production opened on November 20, 1966, at the Broadhurst Theatre in New York City and became a box office hit that ran for 1,166 performances. The production won eight Tony Awards and inspired numerous subsequent productions around the world, including the 1968 West End debut, as well as the 1972 …"
+  plot: "At the twilight of the Jazz Age in Berlin, the incipient Nazi Party is growing stronger. The Kit Kat Klub is a seedy cabaret – a place of decadent celebration. The club's Master of Ceremonies (Emcee), together with the cabaret girls and waiters, warms up the audience (\"Willkommen\"). Meanwhile, a young American writer named Clifford Bradshaw arrives via a railway train in Berlin. He has journeyed to the city to work on a new novel. Cliff encounters Ernst Ludwig, a German smuggler who offers him black market work and recommends a boarding house. At the boarding house, the proprietress Fräulein Schneider offers Cliff a room for one hundred reichsmarks, but he can only pay fifty. After a brief debate, she relents and allows Cliff to live there for fifty marks. Fräulein Schneider observes that she has learned to take whatever life offers (\"So What?\").\nWhen Cliff visits the Kit Kat Klub, the Emcee introduces an English chanteuse, Sally Bowles, who performs a flirtatious number (\"Don't Tell Mama\"). Afterward, she asks Cliff to recite poetry for her, and he recites Ernest Thayer's mock-heroic poem \"Casey at the Bat\". Cliff offers to escort Sally home, but she says that her boyfriend Max, the club's owner, is too jealous. Sally performs her final number at the Kit Kat Klub aided by a female ensemble of jazz babies (\"Mein Herr\"). The cabaret ensemble performs a song and dance, calling each other on inter-table phones and inviting each other for dances and drinks (\"The Telephone Song\").\nThe next day at the boarding house, Cliff has just finished giving an English lesson to Ernst when Sally arrives. Max has fired her and thrown her out, and now she has no place to live. Sally asks Cliff if she can live in his room. At first he resists, but she persuades him to take her in (\"Perfectly Marvelous\"). The Emcee and two female companions sing a song (\"Two Ladies\") that comments on Cliff and Sally's new living arrangement. Herr Schultz, an elderly Jewish fruit-shop owner who lives in the boarding house, gives a pineapple to Fräulein Schneider as a romantic gesture (\"It Couldn't Please Me More\"). In the Kit Kat Klub, a young waiter starts to sing a song – a patriotic anthem to the Fatherland that slowly descends into a darker, Nazi-inspired marching song (\"Tomorrow Belongs to Me\"). He initially sings a cappella, before the customers and the band join in.\nMonths later, Cliff and Sally are still living together and have grown intimate. Cliff knows that he is in a \"dream\", but he enjoys living with Sally too much to come to his senses (\"Why Should I Wake Up?\"). Sally reveals that she is pregnant, but she does not know who the father is and decides to have an abortion. Cliff reminds her that it could be his child and tries to persuade her to have the baby (\"Maybe This Time\"). Ernst enters and offers Cliff a chance to earn easy money – picking up a suitcase in Paris and delivering it to a client in Berlin. The Emcee comments on this with the song \"Sitting Pretty\" (or, in later versions, \"Money\").\nMeanwhile, Fräulein Schneider has caught one of her boarders, the prostitute Fräulein Kost, bringing sailors into her room. Fräulein Schneider forbids her from doing so again, but Kost threatens to leave. Kost reveals that she has seen Fräulein Schneider with Herr Schultz in her room. Herr Schultz saves Fräulein Schneider's reputation by telling Fräulein Kost that he and Fräulein Schneider are to be married in three weeks. After Fräulein Kost departs, Fräulein Schneider thanks Herr Schultz for lying to Fräulein Kost. Herr Schultz says that he still wishes to marry Fräulein Schneider (\"Married\").\nAt Fräulein Schneider and Herr Schultz's engagement party, Cliff arrives and delivers the suitcase of contraband to Ernst. Sally and Cliff gift the couple a crystal fruit bowl. A tipsy Schultz sings \"Meeskite\" (meeskite, he explains, is Yiddish for ugly or funny-looking), a song with a moral (\"Anyone responsible for loveliness, large or small / Is not a meeskite at …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Cabaret
 
 *Original musical · opened 20 November 1966 at the Broadhurst Theatre, New York*
+
+## Summary
+
+Cabaret is an American musical with music by John Kander, lyrics by Fred Ebb, and a book by Joe Masteroff. It is based on the play I Am a Camera by John Van Druten, which premiered in 1951, and which in turn was based on the 1939 novel Goodbye to Berlin by Christopher Isherwood.
+Set in 1929–1930 Berlin during the twilight of the Jazz Age as the Nazis rise to power, the musical focuses on the hedonistic nightlife at the seedy Kit Kat Klub and revolves around American writer Clifford Bradshaw's relations with English cabaret performer Sally Bowles. A subplot involves the doomed romance between German boarding house owner Fräulein Schneider and her elderly suitor Herr Schultz, a Jewish fruit vendor. Overseeing the action is the master of ceremonies at the Kit Kat Klub, and the club itself serves as a metaphor for ominous political developments in late Weimar Germany.
+The original Broadway production opened on November 20, 1966, at the Broadhurst Theatre in New York City and became a box office hit that ran for 1,166 performances. The production won eight Tony Awards and inspired numerous subsequent productions around the world, including the 1968 West End debut, as well as the 1972 …
 
 ## Run
 
@@ -34,35 +406,60 @@ sources:
 | Previewed from | — |
 | Closed | 1969-09-06 |
 | Performances | 1,165 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Bobby | Jere Admire |
-| Clifford Bradshaw | Bert Convy, George Reinholt |
+| Clifford Bradshaw | George Reinholt |
+| Clifford Bradshaw | Bert Convy |
 | Custom Official | Howard Kahl |
-| Ensemble/Other Roles | Barbara Alston, Bert Michaels, Bonnie Walker, Bruce Becker, Frank Bouley, Jayme Mylroie, Lynn Winn, Mara Landi, Marianne Selbert, Ray Baron, Sol Frieder |
+| Ensemble/Other Roles | Sol Frieder |
+| Ensemble/Other Roles | Bonnie Walker |
+| Ensemble/Other Roles | Bruce Becker |
+| Ensemble/Other Roles | Frank Bouley |
+| Ensemble/Other Roles | Jayme Mylroie |
+| Ensemble/Other Roles | Lynn Winn |
+| Ensemble/Other Roles | Mara Landi |
+| Ensemble/Other Roles | Marianne Selbert |
+| Ensemble/Other Roles | Barbara Alston |
+| Ensemble/Other Roles | Ray Baron |
+| Ensemble/Other Roles | Bert Michaels |
 | Ernst Ludwig | Edward Winter |
 | Felix | Robert Sharp |
 | Frau Kruger | Miriam Lehmann Haupt |
 | Fraulein Kost | Peg Murray |
 | Fraulein Schneider | Lotte Lenya |
-| German Sailor | Ed Nolfi, Roger Briant, Steven Boockvor |
+| German Sailor | Steven Boockvor |
+| German Sailor | Ed Nolfi |
+| German Sailor | Roger Briant |
 | Herr Schultz | Jack Gilford |
 | Herr Wendel | Eugene Morgan |
 | Maria | Pat Gosling |
 | Master of Ceremonies | Joel Grey |
 | Max | John Herbert |
-| One of "Two Ladies" | Mary Ehara, Rita O'Connor |
+| One of "Two Ladies" | Mary Ehara |
+| One of "Two Ladies" | Rita O'Connor |
 | Performer | Carlos Gorbea |
-| Sally Bowles | Jill Haworth, Penny Fuller |
+| Sally Bowles | Jill Haworth |
+| Sally Bowles | Penny Fuller |
 | Telephone Girl | Tresha Kelly |
 | Texas | Kathie Dalton |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -109,6 +506,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Tom Stone |
 | stage manager | James Bronson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -120,17 +521,39 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on stories) | Christopher Isherwood |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+At the twilight of the Jazz Age in Berlin, the incipient Nazi Party is growing stronger. The Kit Kat Klub is a seedy cabaret – a place of decadent celebration. The club's Master of Ceremonies (Emcee), together with the cabaret girls and waiters, warms up the audience ("Willkommen"). Meanwhile, a young American writer named Clifford Bradshaw arrives via a railway train in Berlin. He has journeyed to the city to work on a new novel. Cliff encounters Ernst Ludwig, a German smuggler who offers him black market work and recommends a boarding house. At the boarding house, the proprietress Fräulein Schneider offers Cliff a room for one hundred reichsmarks, but he can only pay fifty. After a brief debate, she relents and allows Cliff to live there for fifty marks. Fräulein Schneider observes that she has learned to take whatever life offers ("So What?").
+When Cliff visits the Kit Kat Klub, the Emcee introduces an English chanteuse, Sally Bowles, who performs a flirtatious number ("Don't Tell Mama"). Afterward, she asks Cliff to recite poetry for her, and he recites Ernest Thayer's mock-heroic poem "Casey at the Bat". Cliff offers to escort Sally home, but she says that her boyfriend Max, the club's owner, is too jealous. Sally performs her final number at the Kit Kat Klub aided by a female ensemble of jazz babies ("Mein Herr"). The cabaret ensemble performs a song and dance, calling each other on inter-table phones and inviting each other for dances and drinks ("The Telephone Song").
+The next day at the boarding house, Cliff has just finished giving an English lesson to Ernst when Sally arrives. Max has fired her and thrown her out, and now she has no place to live. Sally asks Cliff if she can live in his room. At first he resists, but she persuades him to take her in ("Perfectly Marvelous"). The Emcee and two female companions sing a song ("Two Ladies") that comments on Cliff and Sally's new living arrangement. Herr Schultz, an elderly Jewish fruit-shop owner who lives in the boarding house, gives a pineapple to Fräulein Schneider as a romantic gesture ("It Couldn't Please Me More"). In the Kit Kat Klub, a young waiter starts to sing a song – a patriotic anthem to the Fatherland that slowly descends into a darker, Nazi-inspired marching song ("Tomorrow Belongs to Me"). He initially sings a cappella, before the customers and the band join in.
+Months later, Cliff and Sally are still living together and have grown intimate. Cliff knows that he is in a "dream", but he enjoys living with Sally too much to come to his senses ("Why Should I Wake Up?"). Sally reveals that she is pregnant, but she does not know who the father is and decides to have an abortion. Cliff reminds her that it could be his child and tries to persuade her to have the baby ("Maybe This Time"). Ernst enters and offers Cliff a chance to earn easy money – picking up a suitcase in Paris and delivering it to a client in Berlin. The Emcee comments on this with the song "Sitting Pretty" (or, in later versions, "Money").
+Meanwhile, Fräulein Schneider has caught one of her boarders, the prostitute Fräulein Kost, bringing sailors into her room. Fräulein Schneider forbids her from doing so again, but Kost threatens to leave. Kost reveals that she has seen Fräulein Schneider with Herr Schultz in her room. Herr Schultz saves Fräulein Schneider's reputation by telling Fräulein Kost that he and Fräulein Schneider are to be married in three weeks. After Fräulein Kost departs, Fräulein Schneider thanks Herr Schultz for lying to Fräulein Kost. Herr Schultz says that he still wishes to marry Fräulein Schneider ("Married").
+At Fräulein Schneider and Herr Schultz's engagement party, Cliff arrives and delivers the suitcase of contraband to Ernst. Sally and Cliff gift the couple a crystal fruit bowl. A tipsy Schultz sings "Meeskite" (meeskite, he explains, is Yiddish for ugly or funny-looking), a song with a moral ("Anyone responsible for loveliness, large or small / Is not a meeskite at …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Cabaret (musical)](https://en.wikipedia.org/wiki/Cabaret_%28musical%29) (CC BY-SA).

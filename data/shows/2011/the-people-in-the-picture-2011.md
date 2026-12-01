@@ -1,30 +1,494 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-329875"
 title: "The People in the Picture"
 slug: "the-people-in-the-picture-2011"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2011-04-28"
-closing_date: "2011-06-19"
-preview_date: "2011-04-01"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Studio 54"
-  city: "New York"
-  id: "5132"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2011-04-01"
+  opening: "2011-04-28"
+  closing: "2011-06-19"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Studio 54"
+      city: "New York"
+      start: "2011-04-28"
+      end: "2011-06-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Moishe Rosenwald"
+      performer: "Alexander Gemignani"
+      person_id: "2622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Red"
+      performer: "Andie Mechanic"
+      person_id: "4512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Brad Bradley"
+      person_id: "12560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yossie Pinsker"
+      performer: "Chip Zien"
+      person_id: "17640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chaim Bradovsky"
+      performer: "Christopher Innvar"
+      person_id: "18093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bubbie/Raisel"
+      performer: "Donna Murphy"
+      person_id: "24471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hollywood Girl"
+      performer: "Emilee Dupree"
+      person_id: "30623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doovie Feldman"
+      performer: "Hal Robinson"
+      person_id: "42930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hoodlum"
+      performer: "Jeffrey Schecter"
+      person_id: "54345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hoodlum"
+      performer: "Jeremy Davis"
+      person_id: "54724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hollywood Girl"
+      performer: "Jessica Lea Patty"
+      person_id: "55177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chayesel Fisher"
+      performer: "Joyce Van+Patten"
+      person_id: "60565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Avram Krinsky"
+      performer: "Lewis J Stadlen"
+      person_id: "67033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chayesel Fisher"
+      performer: "Lori Wilner"
+      person_id: "68659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Goldblum"
+      performer: "Louis Hobson"
+      person_id: "69123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rachel"
+      performer: "Maya Goldman"
+      person_id: "77829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hollywood Girl"
+      performer: "Megan Reinking"
+      person_id: "77970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Red"
+      performer: "Nicole Parker"
+      person_id: "84792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerzy"
+      performer: "Paul Anthony Stewart"
+      person_id: "87426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rachel Bress"
+      person_id: "90831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenny"
+      performer: "Rachel Resheff"
+      person_id: "90867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hollywood Girl"
+      performer: "Shannon Lewis"
+      person_id: "99494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doovie Feldman"
+      performer: "Stuart Zagnit"
+      person_id: "101884"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "dance music arranger"
+      name: "Alex Lacamoire"
+      person_id: "2509"
+    - department: "music"
+      role: "orchestrator (additional orchestrations)"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "composer (additional music)"
+      name: "Mark Warshavsky"
+      person_id: "74836"
+    - department: "music"
+      role: "orchestrator"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "composer"
+      name: "Mike Stoller"
+      person_id: "79646"
+    - department: "music"
+      role: "musical director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Andy Blankenbuehler"
+      person_id: "4859"
+    - department: "direction"
+      role: "assistant director"
+      name: "Catherine Williams"
+      person_id: "15484"
+    - department: "direction"
+      role: "roundabout director of marketing and sales promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "director"
+      name: "Leonard Foglia"
+      person_id: "66372"
+    - department: "direction"
+      role: "roundabout director of development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "fight director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "roundabout associate artistic director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "design"
+      role: "make-up designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Christopher Vergara"
+      person_id: "18167"
+    - department: "design"
+      role: "sound designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "projection designer"
+      name: "Elaine J McCarthy"
+      person_id: "28888"
+    - department: "design"
+      role: "associate hair and wig designer"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "lighting designer"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Jenny Sawyers"
+      person_id: "54673"
+    - department: "design"
+      role: "assistant make-up designer"
+      name: "Jorge Vargas"
+      person_id: "59289"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "associate lighting design"
+      name: "Peter West"
+      person_id: "89473"
+    - department: "design"
+      role: "scenic designer"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
+      role: "associate projection designer"
+      name: "Shawn E Boyle"
+      person_id: "99586"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Stephen Terry"
+      person_id: "101416"
+    - department: "design"
+      role: "assistant projection designer"
+      name: "Vita Tzykun"
+      person_id: "108096"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (in association with)"
+      name: "Al Parinello"
+      person_id: "1652"
+    - role: "executive producer"
+      name: "Sydney Beers"
+      person_id: "102516"
+  crew:
+    - role: "production manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "stage manager"
+      name: "Brian Bogin"
+      person_id: "12805"
+    - role: "production stage manager"
+      name: "Peter Wolf"
+      person_id: "89484"
+  orchestra:
+    - instrument: "cello"
+      performer: "Deborah Assael"
+      person_id: "22662"
+      chair: null
+    - instrument: "trumpet 1, flugal horn, cornet"
+      performer: "Dominic Derasse"
+      person_id: "23873"
+      chair: null
+    - instrument: "clarinet, bass clarinet, bassoon, baritone"
+      performer: "Don McGeen"
+      person_id: "24038"
+      chair: null
+    - instrument: "flute, piccolo, alto sax, soprano sax"
+      performer: "Greg Thymius"
+      person_id: "41918"
+      chair: null
+    - instrument: "bass"
+      performer: "John Beal"
+      person_id: "56869"
+      chair: null
+    - instrument: "drummer, small percussion"
+      performer: "Larry Lelli"
+      person_id: "64743"
+      chair: null
+    - instrument: "trumpet 2, flugal horn, librarian"
+      performer: "Phil Granger"
+      person_id: "89578"
+      chair: null
+    - instrument: "synthesizer, accordion"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "oboe, eh, fl, clarinet, tenor"
+      performer: "Steven Lyons"
+      person_id: "101678"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2011-04-03"
+  last_week: "2011-06-19"
+  weeks: 12
+  total_gross: 2469422
+  total_attendance: 56633
+  total_performances: 60
+  average_ticket: 43.6
+  average_capacity_pct: 63.2
+  best_week: "2011-06-19"
+  best_week_gross: 299796
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2011-04-03"
+      gross: 87141
+      attendance: 2688
+      capacity_pct: 67.4
+      performances: 0
+    - week: "2011-04-10"
+      gross: 157397
+      attendance: 4718
+      capacity_pct: 59.15
+      performances: 0
+    - week: "2011-04-17"
+      gross: 156794
+      attendance: 3867
+      capacity_pct: 55.41
+      performances: 0
+    - week: "2011-04-24"
+      gross: 233227
+      attendance: 6443
+      capacity_pct: 80.78
+      performances: 0
+    - week: "2011-05-01"
+      gross: 209872
+      attendance: 6373
+      capacity_pct: 79.9
+      performances: 5
+    - week: "2011-05-08"
+      gross: 218194
+      attendance: 4854
+      capacity_pct: 60.86
+      performances: 8
+    - week: "2011-05-15"
+      gross: 228987
+      attendance: 4293
+      capacity_pct: 53.82
+      performances: 8
+    - week: "2011-05-22"
+      gross: 222588
+      attendance: 4263
+      capacity_pct: 53.45
+      performances: 8
+    - week: "2011-05-29"
+      gross: 221916
+      attendance: 4303
+      capacity_pct: 53.95
+      performances: 8
+    - week: "2011-06-05"
+      gross: 225302
+      attendance: 4483
+      capacity_pct: 56.21
+      performances: 8
+    - week: "2011-06-12"
+      gross: 208208
+      attendance: 4021
+      capacity_pct: 57.62
+      performances: 7
+    - week: "2011-06-19"
+      gross: 299796
+      attendance: 6327
+      capacity_pct: 79.33
+      performances: 8
+wikipedia:
+  title: "The People in the Picture"
+  url: "https://en.wikipedia.org/wiki/The_People_in_the_Picture"
+  pageid: 31669622
+  match_score: 4
+  summary: "The People in the Picture is a musical with book and lyrics by Iris Rainer Dart and music by Mike Stoller and Artie Butler. The musical is about a grandmother recalling her life in the Yiddish theater and the Holocaust."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The People in the Picture
 
 *Original musical · opened 28 April 2011 at the Studio 54, New York*
+
+## Summary
+
+The People in the Picture is a musical with book and lyrics by Iris Rainer Dart and music by Mike Stoller and Artie Butler. The musical is about a grandmother recalling her life in the Yiddish theater and the Holocaust.
 
 ## Run
 
@@ -34,8 +498,14 @@ sources:
 | Previewed from | 2011-04-01 |
 | Closed | 2011-06-19 |
 | Performances | unknown |
-| Theatre | Studio 54 |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Studio 54, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,21 +514,32 @@ sources:
 | Avram Krinsky | Lewis J Stadlen |
 | Bubbie/Raisel | Donna Murphy |
 | Chaim Bradovsky | Christopher Innvar |
-| Chayesel Fisher | Joyce Van+Patten, Lori Wilner |
-| Doovie Feldman | Hal Robinson, Stuart Zagnit |
+| Chayesel Fisher | Joyce Van+Patten |
+| Chayesel Fisher | Lori Wilner |
+| Doovie Feldman | Stuart Zagnit |
+| Doovie Feldman | Hal Robinson |
 | Dr. Goldblum | Louis Hobson |
-| Hollywood Girl | Emilee Dupree, Jessica Lea Patty, Megan Reinking, Shannon Lewis |
-| Hoodlum | Jeffrey Schecter, Jeremy Davis |
+| Hollywood Girl | Emilee Dupree |
+| Hollywood Girl | Jessica Lea Patty |
+| Hollywood Girl | Megan Reinking |
+| Hollywood Girl | Shannon Lewis |
+| Hoodlum | Jeffrey Schecter |
+| Hoodlum | Jeremy Davis |
 | Jenny | Rachel Resheff |
 | Jerzy | Paul Anthony Stewart |
 | Moishe Rosenwald | Alexander Gemignani |
-| Performer | Brad Bradley, Rachel Bress |
+| Performer | Brad Bradley |
+| Performer | Rachel Bress |
 | Rachel | Maya Goldman |
 | Red | Nicole Parker |
 | Yossie Pinsker | Chip Zien |
 | Young Red | Andie Mechanic |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -154,16 +635,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Joan Marcus |
 | synthesizer | Mark Mitchell |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 2011-04-03 |
+| Last report | 2011-06-19 |
+| Total gross | $2,469,422 |
+| Paid attendance | 56,633 |
+| Reported performances | 60 |
+| Average ticket | $43.60 |
+| Average capacity | 63.2% |
+| Best week | 2011-06-19 · $299,796 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The People in the Picture](https://en.wikipedia.org/wiki/The_People_in_the_Picture) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

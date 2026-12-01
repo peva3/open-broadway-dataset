@@ -1,25 +1,211 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323888"
 title: "Safe Sex"
 slug: "safe-sex-1987"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1987-04-05"
-closing_date: "1987-04-12"
-preview_date: null
-performances: 9
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1987-04-05"
+  closing: "1987-04-12"
+counts:
+  previews: null
+  performances: 9
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1987-04-05"
+      end: "1987-04-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Marion"
+      performer: "Anne DeSalvo"
+      person_id: "5800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "June"
+      performer: "Billie McBride"
+      person_id: "11394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy"
+      performer: "Christopher Unger"
+      person_id: "18166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur"
+      performer: "Harvey Fierstein"
+      person_id: "44564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manny"
+      performer: "John Mulkeen"
+      person_id: "58208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake"
+      performer: "John Wesley Shipp"
+      person_id: "58816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marion"
+      performer: "Megan McTavish"
+      person_id: "77966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy"
+      performer: "Ricky Addison Reed"
+      person_id: "93376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghee"
+      performer: "Stephen Bogardus"
+      person_id: "101205"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Ada Janik"
+      person_id: "690"
+    - department: "direction"
+      role: "director"
+      name: "Eric Concklin"
+      person_id: "31133"
+    - department: "design"
+      role: "lighting designer"
+      name: "Craig Miller"
+      person_id: "19981"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "costume designer"
+      name: "Nanzi Adzima"
+      person_id: "83654"
+    - department: "design"
+      role: "sound designer"
+      name: "Tom Morse"
+      person_id: "105525"
+  producers:
+    - role: "producer"
+      name: "MTM Entertainment Ltd"
+      person_id: "70901"
+    - role: "associate producer"
+      name: "Scott Robbe"
+      person_id: "99045"
+  crew:
+    - role: "production stage manager"
+      name: "Bob Borod"
+      person_id: "11940"
+    - role: "stage manager"
+      name: "Glen Gardali"
+      person_id: "40919"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1987-03-22"
+  last_week: "1987-04-12"
+  weeks: 4
+  total_gross: 255062
+  total_attendance: 12920
+  total_performances: 9
+  average_ticket: 19.74
+  average_capacity_pct: 47.7
+  best_week: "1987-03-29"
+  best_week_gross: 73027
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1987-03-22"
+      gross: 59461
+      attendance: 3313
+      capacity_pct: 60.08
+      performances: 0
+    - week: "1987-03-29"
+      gross: 73027
+      attendance: 4016
+      capacity_pct: 54.62
+      performances: 0
+    - week: "1987-04-05"
+      gross: 50910
+      attendance: 2618
+      capacity_pct: 35.61
+      performances: 1
+    - week: "1987-04-12"
+      gross: 71664
+      attendance: 2973
+      capacity_pct: 40.44
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Safe Sex
@@ -34,8 +220,14 @@ sources:
 | Previewed from | — |
 | Closed | 1987-04-12 |
 | Performances | 9 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,12 +236,18 @@ sources:
 | Arthur | Harvey Fierstein |
 | Ghee | Stephen Bogardus |
 | Jake | John Wesley Shipp |
-| Jimmy | Christopher Unger, Ricky Addison Reed |
+| Jimmy | Christopher Unger |
+| Jimmy | Ricky Addison Reed |
 | June | Billie McBride |
 | Manny | John Mulkeen |
-| Marion | Anne DeSalvo, Megan McTavish |
+| Marion | Anne DeSalvo |
+| Marion | Megan McTavish |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -92,6 +290,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Bob Borod |
 | stage manager | Glen Gardali |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,17 +303,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Inc. Theatre Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 4 |
+| First report | 1987-03-22 |
+| Last report | 1987-04-12 |
+| Total gross | $255,062 |
+| Paid attendance | 12,920 |
+| Reported performances | 9 |
+| Average ticket | $19.74 |
+| Average capacity | 47.7% |
+| Best week | 1987-03-29 · $73,027 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

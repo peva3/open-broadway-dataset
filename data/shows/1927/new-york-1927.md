@@ -1,25 +1,184 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314714"
 title: "New York"
 slug: "new-york-1927"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1927-11-14"
-closing_date: null
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Mansfield Theatre"
-  city: "New York"
-  id: "7037"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-11-14"
+  closing: null
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Mansfield Theatre"
+      city: "New York"
+      start: "1927-11-14"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Herbert Van Elton"
+      performer: "George Drury Hart"
+      person_id: "38629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "O'Brien"
+      performer: "George Lewis"
+      person_id: "39037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edmund Crane"
+      performer: "George MacQuarrie"
+      person_id: "39074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sanchez"
+      performer: "George Probert"
+      person_id: "39262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Lefty\" Jackson"
+      performer: "Henry Ashby"
+      person_id: "45991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neil Kent"
+      performer: "John Davenport Seymour"
+      person_id: "57231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Conway"
+      performer: "John M Sullivan"
+      person_id: "58029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alma Lavelle"
+      performer: "Mabel Acker"
+      person_id: "70909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christine"
+      performer: "Marguerite Osborne"
+      person_id: "72997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Herbert Van Elton"
+      performer: "Ruth Mason"
+      person_id: "97302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madeline Conway"
+      performer: "Ruth Shepley"
+      person_id: "97415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Conway"
+      performer: "Viola Fortescue"
+      person_id: "107554"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Paul Dickey"
+      person_id: "87557"
+  producers:
+    - role: "producer"
+      name: "Isaiah Leebove"
+      person_id: "49017"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # New York
@@ -34,8 +193,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 8 |
-| Theatre | Mansfield Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Mansfield Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -54,7 +219,15 @@ sources:
 | O'Brien | George Lewis |
 | Sanchez | George Probert |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -62,25 +235,58 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Paul Dickey |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Isaiah Leebove |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

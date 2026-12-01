@@ -1,30 +1,273 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324454"
 title: "The Gin Game"
 slug: "the-gin-game-1997"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1997-04-20"
-closing_date: "1997-08-31"
-preview_date: null
-performances: 145
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1997-04-20"
+  closing: "1997-08-31"
+counts:
+  previews: null
+  performances: 145
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1997-04-20"
+      end: "1997-08-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Weller Martin"
+      performer: "Charles Durning"
+      person_id: "16205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fonsia Dorsey"
+      performer: "Julie Harris"
+      person_id: "61183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fonsia Dorsey"
+      performer: "Natalie Norwick"
+      person_id: "83840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Weller Martin"
+      performer: "Tom Troupe"
+      person_id: "105651"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Charles Nelson Reilly"
+      person_id: "16781"
+    - department: "direction"
+      role: "managing director"
+      name: "Fred Walker"
+      person_id: "36696"
+    - department: "design"
+      role: "scenic designer"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kirk Bookman"
+      person_id: "63921"
+    - department: "design"
+      role: "costume designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "sound designer"
+      name: "Richard Fitzgerald"
+      person_id: "92720"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "executive producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
+  crew:
+    - role: "stage manager"
+      name: "Anita Ross"
+      person_id: "5152"
+    - role: "production stage manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1997-04-06"
+  last_week: "1997-08-31"
+  weeks: 21
+  total_gross: 2260537
+  total_attendance: 81779
+  total_performances: 145
+  average_ticket: 27.64
+  average_capacity_pct: 54.1
+  best_week: "1997-08-31"
+  best_week_gross: 181169
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1997-04-06"
+      gross: 18228
+      attendance: 707
+      capacity_pct: 19.13
+      performances: 0
+    - week: "1997-04-13"
+      gross: 37396
+      attendance: 1462
+      capacity_pct: 20.13
+      performances: 0
+    - week: "1997-04-20"
+      gross: 66675
+      attendance: 2895
+      capacity_pct: 39.85
+      performances: 1
+    - week: "1997-04-27"
+      gross: 138312
+      attendance: 5223
+      capacity_pct: 71.9
+      performances: 8
+    - week: "1997-05-04"
+      gross: 134149
+      attendance: 5252
+      capacity_pct: 72.3
+      performances: 8
+    - week: "1997-05-11"
+      gross: 114127
+      attendance: 3850
+      capacity_pct: 53.0
+      performances: 8
+    - week: "1997-05-18"
+      gross: 123302
+      attendance: 3421
+      capacity_pct: 47.1
+      performances: 8
+    - week: "1997-05-25"
+      gross: 116220
+      attendance: 3956
+      capacity_pct: 54.46
+      performances: 8
+    - week: "1997-06-01"
+      gross: 100291
+      attendance: 3345
+      capacity_pct: 46.05
+      performances: 8
+    - week: "1997-06-08"
+      gross: 103434
+      attendance: 3153
+      capacity_pct: 43.41
+      performances: 8
+    - week: "1997-06-15"
+      gross: 100130
+      attendance: 3402
+      capacity_pct: 46.83
+      performances: 8
+    - week: "1997-06-22"
+      gross: 104020
+      attendance: 3669
+      capacity_pct: 50.51
+      performances: 8
+    - week: "1997-06-29"
+      gross: 107271
+      attendance: 3841
+      capacity_pct: 52.88
+      performances: 8
+    - week: "1997-07-13"
+      gross: 108306
+      attendance: 4546
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1997-07-20"
+      gross: 107907
+      attendance: 4221
+      capacity_pct: 58.11
+      performances: 8
+    - week: "1997-07-27"
+      gross: 105463
+      attendance: 3821
+      capacity_pct: 52.6
+      performances: 8
+    - week: "1997-08-03"
+      gross: 111129
+      attendance: 4302
+      capacity_pct: 59.22
+      performances: 8
+    - week: "1997-08-10"
+      gross: 121336
+      attendance: 4729
+      capacity_pct: 65.1
+      performances: 8
+    - week: "1997-08-17"
+      gross: 127759
+      attendance: 5094
+      capacity_pct: 70.13
+      performances: 8
+    - week: "1997-08-24"
+      gross: 133913
+      attendance: 5090
+      capacity_pct: 70.07
+      performances: 8
+    - week: "1997-08-31"
+      gross: 181169
+      attendance: 5800
+      capacity_pct: 79.85
+      performances: 8
+wikipedia:
+  title: "The Gin Game"
+  url: "https://en.wikipedia.org/wiki/The_Gin_Game"
+  pageid: 8391231
+  match_score: 4
+  summary: "The Gin Game is a two-person, two-act play by Donald L. Coburn that premiered at American Theater Arts in Hollywood in September 1976, directed by Kip Niven. It was Coburn's first play, and the theater's first production. The play won the 1978 Pulitzer Prize for Drama."
+  plot: "Weller Martin and Fonsia Dorsey, two elderly residents at a nursing home for senior citizens, strike up an acquaintance. Neither seems to have any other friends, and they start to enjoy each other's company. Weller offers to teach Fonsia how to play gin rummy, and they begin playing a series of games that Fonsia always wins. Weller's inability to win a single hand becomes increasingly frustrating to him, while Fonsia becomes increasingly confident.\nWhile playing their games of gin, they engage in lengthy conversations about their families and their lives in the outside world. Gradually, each conversation becomes a battle, much like the ongoing gin games, as each player tries to expose the other's weaknesses, to belittle the other's life, and to humiliate the other thoroughly."
+  awards_text: "The Gin Game won the Pulitzer Prize for Drama for 1978. The Pulitzer jury, in awarding the prize, said: \"The one new play...of sufficient originality, invention and staying power was 'The Gin Game'\".\n\nAwards\n1978 Pulitzer Prize for Drama\n1978 Tony Award, Best Actress in a Play (Jessica Tandy)\nNominations\n1978 Drama Desk Award Outstanding New Play\n1978 Tony Award for Best Play\n1978 Tony Award, Actor in a Play (Hume Cronyn)\n1978 Tony Award for Best Direction of a Play\n1997 Drama Desk Award Outstanding Revival of a Play\n1997 Tony Award for Best Revival of a Play\n1997 Tony Award, Actress in a Play (Julie Harris)\n1997 Tony Award, Direction of a Play"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Gin Game
 
 *Revival play · opened 20 April 1997 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+The Gin Game is a two-person, two-act play by Donald L. Coburn that premiered at American Theater Arts in Hollywood in September 1976, directed by Kip Niven. It was Coburn's first play, and the theater's first production. The play won the 1978 Pulitzer Prize for Drama.
 
 ## Run
 
@@ -34,17 +277,33 @@ sources:
 | Previewed from | — |
 | Closed | 1997-08-31 |
 | Performances | 145 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Fonsia Dorsey | Julie Harris, Natalie Norwick |
-| Weller Martin | Charles Durning, Tom Troupe |
+| Fonsia Dorsey | Julie Harris |
+| Fonsia Dorsey | Natalie Norwick |
+| Weller Martin | Tom Troupe |
+| Weller Martin | Charles Durning |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,6 +339,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Mitchell Erickson |
 | stage manager | Anita Ross |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -88,17 +351,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 21 |
+| First report | 1997-04-06 |
+| Last report | 1997-08-31 |
+| Total gross | $2,260,537 |
+| Paid attendance | 81,779 |
+| Reported performances | 145 |
+| Average ticket | $27.64 |
+| Average capacity | 54.1% |
+| Best week | 1997-08-31 · $181,169 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Weller Martin and Fonsia Dorsey, two elderly residents at a nursing home for senior citizens, strike up an acquaintance. Neither seems to have any other friends, and they start to enjoy each other's company. Weller offers to teach Fonsia how to play gin rummy, and they begin playing a series of games that Fonsia always wins. Weller's inability to win a single hand becomes increasingly frustrating to him, while Fonsia becomes increasingly confident.
+While playing their games of gin, they engage in lengthy conversations about their families and their lives in the outside world. Gradually, each conversation becomes a battle, much like the ongoing gin games, as each player tries to expose the other's weaknesses, to belittle the other's life, and to humiliate the other thoroughly.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Gin Game](https://en.wikipedia.org/wiki/The_Gin_Game) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,303 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11478"
 title: "Frozen"
 slug: "frozen-2004"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2004-05-04"
-closing_date: "2004-08-22"
-preview_date: null
-performances: 128
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Circle in the Square"
-  city: "New York"
-  id: "5230"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2004-05-04"
+  closing: "2004-08-22"
+counts:
+  previews: null
+  performances: 128
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Circle in the Square (Broadway)"
+      city: "New York"
+      start: "2004-05-04"
+      end: "2004-08-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ralph"
+      performer: "Brian F O'Byrne"
+      person_id: "12850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph"
+      performer: "Drew McVety"
+      person_id: "25827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agnetha"
+      performer: "Laila Robins"
+      person_id: "64511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nancy"
+      performer: "Pippa Pearthree"
+      person_id: "90233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "Sam Kitchin"
+      person_id: "98125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nancy"
+      performer: "Swoosie Kurtz"
+      person_id: "102441"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "direction"
+      role: "assistant director"
+      name: "David Hilder"
+      person_id: "21847"
+    - department: "direction"
+      role: "director"
+      name: "Doug Hughes"
+      person_id: "25587"
+    - department: "direction"
+      role: "fight director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "design"
+      role: "makeup and tattoo designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "costume designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "lighting designer"
+      name: "Clifton Taylor"
+      person_id: "19137"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "scenic designer"
+      name: "Hugh Landwehr"
+      person_id: "47695"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Jill BC Du+Boff"
+      person_id: "55366"
+    - department: "design"
+      role: "hanging effects designer"
+      name: "Paul Rubin"
+      person_id: "87955"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Steve O'Shea"
+      person_id: "101561"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Timothy R Mackabee"
+      person_id: "105092"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "associate producer"
+      name: "Mary Fusco"
+      person_id: "75791"
+  crew:
+    - role: "production manager"
+      name: "BD White"
+      person_id: "7989"
+    - role: "assistant stage manager"
+      name: "Elizabeth Moloney"
+      person_id: "29683"
+    - role: "production stage manager"
+      name: "James FitzSimmons"
+      person_id: "51515"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2004-05-02"
+  last_week: "2004-08-22"
+  weeks: 17
+  total_gross: 2252052
+  total_attendance: 55085
+  total_performances: 128
+  average_ticket: 40.88
+  average_capacity_pct: 62.8
+  best_week: "2004-06-20"
+  best_week_gross: 168041
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2004-05-02"
+      gross: 52934
+      attendance: 1388
+      capacity_pct: 35.59
+      performances: 0
+    - week: "2004-05-09"
+      gross: 97280
+      attendance: 2168
+      capacity_pct: 41.69
+      performances: 8
+    - week: "2004-05-16"
+      gross: 118490
+      attendance: 2643
+      capacity_pct: 50.83
+      performances: 8
+    - week: "2004-05-23"
+      gross: 141052
+      attendance: 3312
+      capacity_pct: 63.69
+      performances: 8
+    - week: "2004-05-30"
+      gross: 163003
+      attendance: 3896
+      capacity_pct: 74.92
+      performances: 8
+    - week: "2004-06-06"
+      gross: 150497
+      attendance: 3920
+      capacity_pct: 75.38
+      performances: 8
+    - week: "2004-06-13"
+      gross: 166609
+      attendance: 4292
+      capacity_pct: 82.54
+      performances: 8
+    - week: "2004-06-20"
+      gross: 168041
+      attendance: 4253
+      capacity_pct: 81.79
+      performances: 8
+    - week: "2004-06-27"
+      gross: 155448
+      attendance: 4002
+      capacity_pct: 76.96
+      performances: 8
+    - week: "2004-07-04"
+      gross: 133773
+      attendance: 3245
+      capacity_pct: 62.4
+      performances: 8
+    - week: "2004-07-11"
+      gross: 140621
+      attendance: 3686
+      capacity_pct: 70.88
+      performances: 8
+    - week: "2004-07-18"
+      gross: 141193
+      attendance: 3483
+      capacity_pct: 66.98
+      performances: 8
+    - week: "2004-07-25"
+      gross: 129219
+      attendance: 3172
+      capacity_pct: 61.0
+      performances: 8
+    - week: "2004-08-01"
+      gross: 125912
+      attendance: 3041
+      capacity_pct: 58.48
+      performances: 8
+    - week: "2004-08-08"
+      gross: 105998
+      attendance: 2401
+      capacity_pct: 46.17
+      performances: 8
+    - week: "2004-08-15"
+      gross: 119901
+      attendance: 2754
+      capacity_pct: 52.96
+      performances: 8
+    - week: "2004-08-22"
+      gross: 142081
+      attendance: 3429
+      capacity_pct: 65.94
+      performances: 8
+wikipedia:
+  title: "Frozen (play)"
+  url: "https://en.wikipedia.org/wiki/Frozen_%28play%29"
+  pageid: 9615084
+  match_score: 8
+  summary: "Frozen is a play by British playwright Bryony Lavery that presents the disappearance of a 10-year-old girl, Rhona Shirley, and the aftermath of her death. The play follows Rhona's mother and the killer over the years that follow. They are linked by a doctor who is studying what causes men to commit such crimes. The themes of the play include emotional paralysis and forgiveness.\nIn 2022, The Independent included Frozen on its list of the 40 best plays ever written."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Frozen
 
 *Original play · opened 04 May 2004 at the Circle in the Square (Broadway), New York*
+
+## Summary
+
+Frozen is a play by British playwright Bryony Lavery that presents the disappearance of a 10-year-old girl, Rhona Shirley, and the aftermath of her death. The play follows Rhona's mother and the killer over the years that follow. They are linked by a doctor who is studying what causes men to commit such crimes. The themes of the play include emotional paralysis and forgiveness.
+In 2022, The Independent included Frozen on its list of the 40 best plays ever written.
 
 ## Run
 
@@ -34,8 +307,14 @@ sources:
 | Previewed from | — |
 | Closed | 2004-08-22 |
 | Performances | 128 |
-| Theatre | Circle in the Square (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Circle in the Square (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,10 +322,16 @@ sources:
 | --- | --- |
 | Agnetha | Laila Robins |
 | Guard | Sam Kitchin |
-| Nancy | Pippa Pearthree, Swoosie Kurtz |
-| Ralph | Brian F O'Byrne, Drew McVety |
+| Nancy | Swoosie Kurtz |
+| Nancy | Pippa Pearthree |
+| Ralph | Brian F O'Byrne |
+| Ralph | Drew McVety |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -98,6 +383,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production manager | BD White |
 | production stage manager | James FitzSimmons |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -107,17 +396,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 17 |
+| First report | 2004-05-02 |
+| Last report | 2004-08-22 |
+| Total gross | $2,252,052 |
+| Paid attendance | 55,085 |
+| Reported performances | 128 |
+| Average ticket | $40.88 |
+| Average capacity | 62.8% |
+| Best week | 2004-06-20 · $168,041 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Frozen (play)](https://en.wikipedia.org/wiki/Frozen_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

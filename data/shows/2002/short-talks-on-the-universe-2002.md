@@ -1,25 +1,239 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311833"
 title: "Short Talks on the Universe"
 slug: "short-talks-on-the-universe-2002"
+aliases: []
 show_type: "special"
 production_type: "original"
-opening_date: "2002-11-17"
-closing_date: "2002-11-18"
-preview_date: null
-performances: 2
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Eugene O'Neill Theatre"
-  city: "New York"
-  id: "5032"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2002-11-17"
+  closing: "2002-11-18"
+counts:
+  previews: null
+  performances: 2
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Eugene O'Neill Theatre"
+      city: "New York"
+      start: "2002-11-17"
+      end: "2002-11-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Peter"
+      performer: "Alec Baldwin"
+      person_id: "2379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hannah"
+      performer: "Angela Lansbury"
+      person_id: "4963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nora"
+      performer: "Bette Midler"
+      person_id: "10420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Boyd Gaines"
+      person_id: "12539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Introduction"
+      performer: "Cady Huffman"
+      person_id: "13959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max"
+      performer: "Chris O'Donnell"
+      person_id: "17748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie"
+      performer: "Christine Baranski"
+      person_id: "17891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simone"
+      performer: "Ellen Barkin"
+      person_id: "29896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amy"
+      performer: "Halley Feiffer"
+      person_id: "42989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amy's Mom"
+      performer: "Kathleen McNenny"
+      person_id: "62526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim"
+      performer: "Kevin Kline"
+      person_id: "63655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucifer"
+      performer: "Matthew Broderick"
+      person_id: "76668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musical Interludes performer"
+      performer: "Melissa Errico"
+      person_id: "78097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary"
+      performer: "Patricia Kalember"
+      person_id: "87021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musical Interludes performer"
+      performer: "Raul Esparza"
+      person_id: "91447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Himself"
+      performer: "Tony Kushner"
+      person_id: "105913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry"
+      performer: "Tony Roberts"
+      person_id: "105955"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (songs from \"sunday in the park with george\")"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "direction"
+      role: "director"
+      name: "Dan Sullivan"
+      person_id: "20754"
+    - department: "direction"
+      role: "choreographer"
+      name: "Joey McKneely"
+      person_id: "56662"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "sound designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+  producers:
+    - role: "producer (original producer)"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - role: "producer"
+      name: "Target Stores"
+      person_id: "103096"
+  crew:
+    - role: "production stage manager"
+      name: "David O'Brien"
+      person_id: "22110"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Short Talks on the Universe
@@ -34,8 +248,14 @@ sources:
 | Previewed from | — |
 | Closed | 2002-11-18 |
 | Performances | 2 |
-| Theatre | Eugene O'Neill Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Eugene O'Neill Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,13 +272,18 @@ sources:
 | Marie | Christine Baranski |
 | Mary | Patricia Kalember |
 | Max | Chris O'Donnell |
-| Musical Interludes performer | Melissa Errico, Raul Esparza |
+| Musical Interludes performer | Melissa Errico |
+| Musical Interludes performer | Raul Esparza |
 | Nora | Bette Midler |
 | Peter | Alec Baldwin |
 | Sam | Boyd Gaines |
 | Simone | Ellen Barkin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -95,6 +320,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | David O'Brien |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -109,17 +338,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | scenic consultant | Tony Walton |
 | technical supervisor | Tony Melchior |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

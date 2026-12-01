@@ -1,25 +1,270 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322952"
 title: "Look Homeward Angel"
 slug: "look-homeward-angel-1957"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1957-11-28"
-closing_date: "1959-04-04"
-preview_date: null
-performances: 564
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1957-11-28"
+  closing: "1959-04-04"
+counts:
+  previews: null
+  performances: 564
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1957-11-28"
+      end: "1959-04-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Eugene Gant"
+      performer: "Anthony Perkins"
+      person_id: "6239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Gant"
+      performer: "Arthur Hill"
+      person_id: "7062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luke Gant"
+      performer: "Arthur Storch"
+      person_id: "7327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Elizabeth"
+      performer: "Bibi Osterwald"
+      person_id: "11000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hugh Barton"
+      performer: "Clifford Cothren"
+      person_id: "19065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Farrell"
+      performer: "Dwight Marfield"
+      person_id: "25982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florry Mangle"
+      performer: "Elizabeth Lawrence"
+      person_id: "29650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Marie \"Fatty\" Pert"
+      performer: "Florence Sundstrom"
+      person_id: "34270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura James"
+      performer: "Frances Hyland"
+      person_id: "34681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "W.O. Gant"
+      performer: "Hugh Griffith"
+      person_id: "47670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tarkinton"
+      performer: "Jack Sheehan"
+      person_id: "50651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eliza Gant"
+      performer: "Jo Van Fleet"
+      person_id: "55787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake Clatt"
+      performer: "Joseph Bernard"
+      person_id: "59422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Snowden"
+      performer: "Julia Johnston"
+      person_id: "60974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hugh Barton"
+      performer: "Leonard Stone"
+      person_id: "66461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eugene Gant"
+      performer: "Lionel Kranitz"
+      person_id: "67919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Clatt"
+      performer: "Mary Farrell"
+      person_id: "75758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Gant Barton"
+      performer: "Rosemary Murphy"
+      person_id: "96296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Brown"
+      performer: "Susan Torrey"
+      person_id: "102209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Will Pentland"
+      performer: "Tom Flatley Reynolds"
+      person_id: "105389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. McGuire"
+      performer: "Victor Kilian"
+      person_id: "107189"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "George Roy Hill"
+      person_id: "39335"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "hair designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+  producers:
+    - role: "producer"
+      name: "Inc. Theatre 200"
+      person_id: "103980"
+  crew:
+    - role: "stage manager"
+      name: "Clifford Cothren"
+      person_id: "19065"
+    - role: "production stage manager"
+      name: "Kermit Kegley"
+      person_id: "63554"
+    - role: "assistant stage manager"
+      name: "Lionel Kranitz"
+      person_id: "67919"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Look Homeward Angel
@@ -34,8 +279,14 @@ sources:
 | Previewed from | — |
 | Closed | 1959-04-04 |
 | Performances | 564 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,10 +295,12 @@ sources:
 | Ben Gant | Arthur Hill |
 | Dr. McGuire | Victor Kilian |
 | Eliza Gant | Jo Van Fleet |
-| Eugene Gant | Anthony Perkins, Lionel Kranitz |
+| Eugene Gant | Anthony Perkins |
+| Eugene Gant | Lionel Kranitz |
 | Florry Mangle | Elizabeth Lawrence |
 | Helen Gant Barton | Rosemary Murphy |
-| Hugh Barton | Clifford Cothren, Leonard Stone |
+| Hugh Barton | Clifford Cothren |
+| Hugh Barton | Leonard Stone |
 | Jake Clatt | Joseph Bernard |
 | Laura James | Frances Hyland |
 | Luke Gant | Arthur Storch |
@@ -61,7 +314,15 @@ sources:
 | W.O. Gant | Hugh Griffith |
 | Will Pentland | Tom Flatley Reynolds |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -96,6 +357,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Kermit Kegley |
 | stage manager | Clifford Cothren |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -104,17 +369,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Ketti Frings |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

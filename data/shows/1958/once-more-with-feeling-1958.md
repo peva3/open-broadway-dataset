@@ -1,25 +1,185 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322967"
 title: "Once More, With Feeling"
 slug: "once-more-with-feeling-1958"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1958-10-21"
-closing_date: "1959-06-06"
-preview_date: null
-performances: 263
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "National Theatre"
-  city: "New York"
-  id: "7050"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1958-10-21"
+  closing: "1959-06-06"
+counts:
+  previews: null
+  performances: 263
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1958-10-21"
+      end: "1959-06-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dolly Fabian"
+      performer: "Arlene Francis"
+      person_id: "6570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maxwell Archer"
+      performer: "Bill Macy"
+      person_id: "11198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Interviewer"
+      performer: "Dan Frazer"
+      person_id: "20646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Hilliard"
+      performer: "Frank Milan"
+      person_id: "35774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly Fabian"
+      performer: "Greta Markson"
+      person_id: "42046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor Fabian"
+      performer: "Joseph Cotten"
+      person_id: "59506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gendels"
+      performer: "Leon Belasco"
+      person_id: "66176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chester Stamm"
+      performer: "Paul E Richards"
+      person_id: "87577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Wilbur"
+      performer: "Ralph Bunker"
+      person_id: "91022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luigi Bardini"
+      performer: "Rex Williams"
+      person_id: "92339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maxwell Archer"
+      performer: "Walter Matthau"
+      person_id: "109196"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "George Axelrod"
+      person_id: "38314"
+    - department: "design"
+      role: "scenic designer"
+      name: "George Jenkins"
+      person_id: "38939"
+  producers:
+    - role: "producer"
+      name: "Henry M Margolis"
+      person_id: "46256"
+  crew:
+    - role: "production stage manager"
+      name: "David Kanter"
+      person_id: "21898"
+    - role: "stage manager"
+      name: "Paul Leaf"
+      person_id: "87777"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Once More, With Feeling
@@ -34,24 +194,40 @@ sources:
 | Previewed from | — |
 | Closed | 1959-06-06 |
 | Performances | 263 |
-| Theatre | National Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | National Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Chester Stamm | Paul E Richards |
-| Dolly Fabian | Arlene Francis, Greta Markson |
+| Dolly Fabian | Greta Markson |
+| Dolly Fabian | Arlene Francis |
 | Gendels | Leon Belasco |
 | Interviewer | Dan Frazer |
 | Luigi Bardini | Rex Williams |
-| Maxwell Archer | Bill Macy, Walter Matthau |
+| Maxwell Archer | Walter Matthau |
+| Maxwell Archer | Bill Macy |
 | Mr. Wilbur | Ralph Bunker |
 | Richard Hilliard | Frank Milan |
 | Victor Fabian | Joseph Cotten |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,23 +256,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | David Kanter |
 | stage manager | Paul Leaf |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Harry Kurnitz |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

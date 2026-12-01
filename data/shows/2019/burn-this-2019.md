@@ -1,30 +1,282 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-332492"
 title: "Burn This"
 slug: "burn-this-2019"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2019-04-16"
-closing_date: "2019-07-14"
-preview_date: "2019-03-15"
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Hudson Theatre"
-  city: "New York"
-  id: "6076"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: "2019-03-15"
+  opening: "2019-04-16"
+  closing: "2019-07-14"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hudson Theatre (Broadway)"
+      city: "New York"
+      start: "2019-04-16"
+      end: "2019-07-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Pale"
+      performer: "Adam Driver"
+      person_id: "771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry"
+      performer: "Brandon Uranowitz"
+      person_id: "12674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burton"
+      performer: "David Furr"
+      person_id: "21748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burton"
+      performer: "Jeremy Webb"
+      person_id: "54762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna"
+      performer: "Keri Russell"
+      person_id: "63547"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "direction"
+      role: "associate director"
+      name: "Nick Corley"
+      person_id: "84657"
+    - department: "design"
+      role: "costume design"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "sound design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "scenic design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "associate sound design"
+      name: "Emma Wilk"
+      person_id: "30924"
+    - department: "design"
+      role: "associate scenic design"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "associate lighting design"
+      name: "Jon Goldman"
+      person_id: "59031"
+    - department: "design"
+      role: "associate costume design"
+      name: "Kate Fry"
+      person_id: "62037"
+    - department: "design"
+      role: "lighting design"
+      name: "Natasha Katz"
+      person_id: "83878"
+  producers:
+    - role: "producer"
+      name: "Adam Zotovich"
+      person_id: "841"
+    - role: "executive producer"
+      name: "Jeffrey M Wilson"
+      person_id: "54328"
+  crew: []
+  orchestra:
+    - instrument: "producer (chairman, the shubert organization)"
+      performer: "Philip J Smith"
+      person_id: "89752"
+      chair: null
+    - instrument: "producer (president, the shubert organization)"
+      performer: "Robert E Wankel"
+      person_id: "94036"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2019-03-17"
+  last_week: "2019-07-14"
+  weeks: 18
+  total_gross: 13420938
+  total_attendance: 117959
+  total_performances: 102
+  average_ticket: 113.78
+  average_capacity_pct: 91.9
+  best_week: "2019-04-28"
+  best_week_gross: 932390
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2019-03-17"
+      gross: 279668
+      attendance: 1888
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2019-03-24"
+      gross: 850974
+      attendance: 6608
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2019-03-31"
+      gross: 913342
+      attendance: 7374
+      capacity_pct: 97.64
+      performances: 0
+    - week: "2019-04-07"
+      gross: 813663
+      attendance: 7052
+      capacity_pct: 93.38
+      performances: 0
+    - week: "2019-04-14"
+      gross: 762998
+      attendance: 7174
+      capacity_pct: 94.99
+      performances: 0
+    - week: "2019-04-21"
+      gross: 768765
+      attendance: 7509
+      capacity_pct: 97.77
+      performances: 8
+    - week: "2019-04-28"
+      gross: 932390
+      attendance: 7469
+      capacity_pct: 97.25
+      performances: 8
+    - week: "2019-05-05"
+      gross: 856396
+      attendance: 7138
+      capacity_pct: 92.94
+      performances: 8
+    - week: "2019-05-12"
+      gross: 853966
+      attendance: 7260
+      capacity_pct: 94.53
+      performances: 8
+    - week: "2019-05-19"
+      gross: 676047
+      attendance: 5529
+      capacity_pct: 95.99
+      performances: 6
+    - week: "2019-05-26"
+      gross: 770467
+      attendance: 6974
+      capacity_pct: 90.81
+      performances: 8
+    - week: "2019-06-02"
+      gross: 683046
+      attendance: 6161
+      capacity_pct: 80.22
+      performances: 8
+    - week: "2019-06-09"
+      gross: 682820
+      attendance: 6293
+      capacity_pct: 81.94
+      performances: 8
+    - week: "2019-06-16"
+      gross: 649112
+      attendance: 6029
+      capacity_pct: 78.5
+      performances: 8
+    - week: "2019-06-23"
+      gross: 686422
+      attendance: 6461
+      capacity_pct: 84.13
+      performances: 8
+    - week: "2019-06-30"
+      gross: 683541
+      attendance: 6486
+      capacity_pct: 84.45
+      performances: 8
+    - week: "2019-07-07"
+      gross: 659700
+      attendance: 7033
+      capacity_pct: 91.58
+      performances: 8
+    - week: "2019-07-14"
+      gross: 897621
+      attendance: 7521
+      capacity_pct: 97.93
+      performances: 8
+wikipedia:
+  title: "Burn This"
+  url: "https://en.wikipedia.org/wiki/Burn_This"
+  pageid: 9370291
+  match_score: 6
+  summary: "Burn This (stylized as Burn/This for the 2019 revival) is a play by Lanford Wilson. Like much of Wilson's work, the play includes themes of gay identity and relationships."
+  plot: "The play begins shortly after the funeral of Robbie, a young, gay dancer who drowned in a boating accident with his lover Dom. In attendance were Robbie's roommates: his sensitive dance partner and choreographer, Anna, and confident, gay advertising executive Larry. Soon joining them in Robbie's lower Manhattan loft are screenwriter Burton (Anna's longtime lover) and Pale (Robbie's cocaine-snorting, hyperactive restaurant manager brother). In the face of their shared tragedy, the quartet attempts to make sense of their lives and reconsider their own identities and relationships. Anna learns to be independent and self-confident. She begins to pursue her interest in choreography and begins a relationship with Pale, ending her dispassionate relationship with her longtime boyfriend."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Burn This
 
 *Revival play · opened 16 April 2019 at the Hudson Theatre (Broadway), New York*
+
+## Summary
+
+Burn This (stylized as Burn/This for the 2019 revival) is a play by Lanford Wilson. Like much of Wilson's work, the play includes themes of gay identity and relationships.
 
 ## Run
 
@@ -34,19 +286,34 @@ sources:
 | Previewed from | 2019-03-15 |
 | Closed | 2019-07-14 |
 | Performances | unknown |
-| Theatre | Hudson Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Hudson Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Anna | Keri Russell |
-| Burton | David Furr, Jeremy Webb |
+| Burton | David Furr |
+| Burton | Jeremy Webb |
 | Larry | Brandon Uranowitz |
 | Pale | Adam Driver |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,6 +343,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general manager | Ltd. 101 Productions |
 | producer | Adam Zotovich |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
 ## Orchestra
 
 | Role | Person |
@@ -90,17 +361,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | light programmer | Tommy Hague |
 | music | Peter Kater |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 18 |
+| First report | 2019-03-17 |
+| Last report | 2019-07-14 |
+| Total gross | $13,420,938 |
+| Paid attendance | 117,959 |
+| Reported performances | 102 |
+| Average ticket | $113.78 |
+| Average capacity | 91.9% |
+| Best week | 2019-04-28 · $932,390 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play begins shortly after the funeral of Robbie, a young, gay dancer who drowned in a boating accident with his lover Dom. In attendance were Robbie's roommates: his sensitive dance partner and choreographer, Anna, and confident, gay advertising executive Larry. Soon joining them in Robbie's lower Manhattan loft are screenwriter Burton (Anna's longtime lover) and Pale (Robbie's cocaine-snorting, hyperactive restaurant manager brother). In the face of their shared tragedy, the quartet attempts to make sense of their lives and reconsider their own identities and relationships. Anna learns to be independent and self-confident. She begins to pursue her interest in choreography and begins a relationship with Pale, ending her dispassionate relationship with her longtime boyfriend.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Burn This](https://en.wikipedia.org/wiki/Burn_This) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

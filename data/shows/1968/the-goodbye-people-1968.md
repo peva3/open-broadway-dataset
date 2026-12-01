@@ -1,30 +1,177 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321635"
 title: "The Goodbye People"
 slug: "the-goodbye-people-1968"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1968-12-03"
-closing_date: "1968-12-07"
-preview_date: null
-performances: 7
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1968-12-03"
+  closing: "1968-12-07"
+counts:
+  previews: null
+  performances: 7
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1968-12-03"
+      end: "1968-12-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Arthur Korman"
+      performer: "Bob Dishy"
+      person_id: "11974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nancy Scott"
+      performer: "Brenda Vaccaro"
+      person_id: "12729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nancy Scott"
+      performer: "Hildy Brooks"
+      person_id: "47056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie Bergson"
+      performer: "Jess Osuna"
+      person_id: "55083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max Silverman"
+      performer: "Milton Berle"
+      person_id: "80054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max Silverman"
+      performer: "Monroe Arnold"
+      person_id: "81687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcus Soloway"
+      performer: "Sammy Smith"
+      person_id: "98286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael Silverman"
+      performer: "Tony Lo Bianco"
+      person_id: "105918"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Herb Gardner"
+      person_id: "46491"
+    - department: "design"
+      role: "costume designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "lighting designer"
+      name: "David Hays"
+      person_id: "21829"
+  producers:
+    - role: "producer"
+      name: "Ernest H Martin"
+      person_id: "31506"
+  crew:
+    - role: "stage manager"
+      name: "Ellen Wittman"
+      person_id: "30026"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Goodbye People"
+  url: "https://en.wikipedia.org/wiki/The_Goodbye_People"
+  pageid: 11101114
+  match_score: 9
+  summary: "The Goodbye People is a play by Herb Gardner. The play had a brief run on Broadway in 1968 and was made into a film which was released in 1986."
+  plot: "The dramedy focuses on elderly Max Silverman, who is determined to reopen the Coney Island Boardwalk hot dog stand he closed twenty-two years earlier for renovation, despite the fact he's recovering from a severe heart attack and it's the middle of February. He demands assistance from his daughter Nancy, who abandoned her husband, changed her name from Shirley, and had a nose job in an effort to assume a new and more exciting identity but has come to realize it takes more than a $4,000 rhinoplasty to erase the past. Into their lives arrives neurotic Arthur Korman, who comes to the beach to watch the sunrise and forget he despises his career choice and inability to quit a job he hates. With the help of each other, the trio manages to jump start their individual dreams before tragedy intercedes."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Goodbye People
 
 *Original play · opened 03 December 1968 at the Ethel Barrymore Theatre, New York*
+
+## Summary
+
+The Goodbye People is a play by Herb Gardner. The play had a brief run on Broadway in 1968 and was made into a film which was released in 1986.
 
 ## Run
 
@@ -34,8 +181,14 @@ sources:
 | Previewed from | — |
 | Closed | 1968-12-07 |
 | Performances | 7 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,11 +197,21 @@ sources:
 | Arthur Korman | Bob Dishy |
 | Eddie Bergson | Jess Osuna |
 | Marcus Soloway | Sammy Smith |
-| Max Silverman | Milton Berle, Monroe Arnold |
+| Max Silverman | Milton Berle |
+| Max Silverman | Monroe Arnold |
 | Michael Silverman | Tony Lo Bianco |
-| Nancy Scott | Brenda Vaccaro, Hildy Brooks |
+| Nancy Scott | Brenda Vaccaro |
+| Nancy Scott | Hildy Brooks |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,6 +239,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Ellen Wittman |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -83,17 +250,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Herb Gardner |
 | production supervisor | Porter Van Zandt |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The dramedy focuses on elderly Max Silverman, who is determined to reopen the Coney Island Boardwalk hot dog stand he closed twenty-two years earlier for renovation, despite the fact he's recovering from a severe heart attack and it's the middle of February. He demands assistance from his daughter Nancy, who abandoned her husband, changed her name from Shirley, and had a nose job in an effort to assume a new and more exciting identity but has come to realize it takes more than a $4,000 rhinoplasty to erase the past. Into their lives arrives neurotic Arthur Korman, who comes to the beach to watch the sunrise and forget he despises his career choice and inability to quit a job he hates. With the help of each other, the trio manages to jump start their individual dreams before tragedy intercedes.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Goodbye People](https://en.wikipedia.org/wiki/The_Goodbye_People) (CC BY-SA).

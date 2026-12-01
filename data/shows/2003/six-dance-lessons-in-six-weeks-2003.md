@@ -1,30 +1,219 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11474"
 title: "Six Dance Lessons in Six Weeks"
 slug: "six-dance-lessons-in-six-weeks-2003"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2003-10-29"
-closing_date: "2003-11-23"
-preview_date: null
-performances: 28
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2003-10-29"
+  closing: "2003-11-23"
+counts:
+  previews: null
+  performances: 28
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "2003-10-29"
+      end: "2003-11-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Michael Minetti"
+      performer: "Joseph Kolinski"
+      person_id: "59737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lily Harrison"
+      performer: "Kathleen Doyle"
+      person_id: "62468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael Minetti"
+      performer: "Mark Hamill"
+      person_id: "74648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lily Harrison"
+      performer: "Polly Bergen"
+      person_id: "90276"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Arthur Allan Seidelman"
+      person_id: "6817"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Jared Coseglia"
+      person_id: "53061"
+    - department: "direction"
+      role: "choreographer"
+      name: "Kay Cole"
+      person_id: "62820"
+    - department: "design"
+      role: "costume designer"
+      name: "Helen Butler"
+      person_id: "45043"
+    - department: "design"
+      role: "assistant to the set designer"
+      name: "Jim O'Donnell"
+      person_id: "55530"
+    - department: "design"
+      role: "sound designer"
+      name: "Philip G Allen"
+      person_id: "89719"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Rob Bevenger"
+      person_id: "93587"
+    - department: "design"
+      role: "scenic designer"
+      name: "Roy Christopher"
+      person_id: "96499"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Stephen Boulmetis"
+      person_id: "101207"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tom Ruzika"
+      person_id: "105596"
+  producers:
+    - role: "producer"
+      name: "Marcia Seligson"
+      person_id: "72186"
+    - role: "associate producer"
+      name: "Nathan Rundlett"
+      person_id: "83944"
+  crew:
+    - role: "production stage manager"
+      name: "Jim Semmelman"
+      person_id: "55554"
+    - role: "stage manager"
+      name: "Marci Glotzer"
+      person_id: "72140"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2003-10-12"
+  last_week: "2003-11-23"
+  weeks: 7
+  total_gross: 716751
+  total_attendance: 22321
+  total_performances: 30
+  average_ticket: 32.11
+  average_capacity_pct: 38.7
+  best_week: "2003-10-19"
+  best_week_gross: 136634
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2003-10-12"
+      gross: 121935
+      attendance: 3569
+      capacity_pct: 43.36
+      performances: 0
+    - week: "2003-10-19"
+      gross: 136634
+      attendance: 3996
+      capacity_pct: 48.54
+      performances: 0
+    - week: "2003-10-26"
+      gross: 122361
+      attendance: 3712
+      capacity_pct: 45.09
+      performances: 0
+    - week: "2003-11-02"
+      gross: 76423
+      attendance: 2418
+      capacity_pct: 29.37
+      performances: 6
+    - week: "2003-11-09"
+      gross: 96772
+      attendance: 3044
+      capacity_pct: 36.98
+      performances: 8
+    - week: "2003-11-16"
+      gross: 78729
+      attendance: 2546
+      capacity_pct: 30.93
+      performances: 8
+    - week: "2003-11-23"
+      gross: 83897
+      attendance: 3036
+      capacity_pct: 36.88
+      performances: 8
+wikipedia:
+  title: "Six Dance Lessons in Six Weeks"
+  url: "https://en.wikipedia.org/wiki/Six_Dance_Lessons_in_Six_Weeks"
+  pageid: 39553603
+  match_score: 7
+  summary: "Six Dance Lessons in Six Weeks is a 2001 play by American playwright Richard Alfieri.  It is a play with only two characters: Lily Harrison, the formidable widow of a Baptist minister, and Michael Minetti, a gay and acerbic dance instructor hired to give her dancing lessons.  It premiered at the Geffen Playhouse in Los Angeles (with Uta Hagen and David Hyde Pierce in its two roles) before moving to Broadway.  It has gone on to performances in 24 countries and been translated into 14 languages."
+  plot: "Lily Harrison is a self-described \"tight-arsed old biddy\" living alone in St Petersburg Beach on the gulf coast of Florida. As the play opens, she is waiting for her first of six weekly in-home dance lessons.  Her tutor is Michael Minetti, an acerbic gay man who has been forced by circumstances to leave his life as a chorus boy on Broadway and to take work as a dance instructor.  Lily is Michael's first client, and their first lesson does not go well owing to his foul language and the fact that both are bitter. Each lies to the other, Lily claiming her husband is soon coming home (in fact, she is a widow whose life was cramped by her Southern Baptist Minister husband), and Michael claiming to be married, to hide both his homosexuality and the pain of his lover's death. As the lessons continue, an improbable friendship develops out of their shared testiness and solitude. It becomes clear that Lily did not need lessons but rather a dance partner, and the pair enjoy time together outside of their lessons. The friendship grows to the point where Lily is playing match-maker for Michael, and Michael is caring for Lily as her health deteriorates."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Six Dance Lessons in Six Weeks
 
 *Original play · opened 29 October 2003 at the Belasco Theatre, New York*
+
+## Summary
+
+Six Dance Lessons in Six Weeks is a 2001 play by American playwright Richard Alfieri.  It is a play with only two characters: Lily Harrison, the formidable widow of a Baptist minister, and Michael Minetti, a gay and acerbic dance instructor hired to give her dancing lessons.  It premiered at the Geffen Playhouse in Los Angeles (with Uta Hagen and David Hyde Pierce in its two roles) before moving to Broadway.  It has gone on to performances in 24 countries and been translated into 14 languages.
 
 ## Run
 
@@ -34,17 +223,33 @@ sources:
 | Previewed from | — |
 | Closed | 2003-11-23 |
 | Performances | 28 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Lily Harrison | Kathleen Doyle, Polly Bergen |
-| Michael Minetti | Joseph Kolinski, Mark Hamill |
+| Lily Harrison | Kathleen Doyle |
+| Lily Harrison | Polly Bergen |
+| Michael Minetti | Joseph Kolinski |
+| Michael Minetti | Mark Hamill |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,6 +292,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Jim Semmelman |
 | stage manager | Marci Glotzer |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +306,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 2003-10-12 |
+| Last report | 2003-11-23 |
+| Total gross | $716,751 |
+| Paid attendance | 22,321 |
+| Reported performances | 30 |
+| Average ticket | $32.11 |
+| Average capacity | 38.7% |
+| Best week | 2003-10-19 · $136,634 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Lily Harrison is a self-described "tight-arsed old biddy" living alone in St Petersburg Beach on the gulf coast of Florida. As the play opens, she is waiting for her first of six weekly in-home dance lessons.  Her tutor is Michael Minetti, an acerbic gay man who has been forced by circumstances to leave his life as a chorus boy on Broadway and to take work as a dance instructor.  Lily is Michael's first client, and their first lesson does not go well owing to his foul language and the fact that both are bitter. Each lies to the other, Lily claiming her husband is soon coming home (in fact, she is a widow whose life was cramped by her Southern Baptist Minister husband), and Michael claiming to be married, to hide both his homosexuality and the pain of his lover's death. As the lessons continue, an improbable friendship develops out of their shared testiness and solitude. It becomes clear that Lily did not need lessons but rather a dance partner, and the pair enjoy time together outside of their lessons. The friendship grows to the point where Lily is playing match-maker for Michael, and Michael is caring for Lily as her health deteriorates.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Six Dance Lessons in Six Weeks](https://en.wikipedia.org/wiki/Six_Dance_Lessons_in_Six_Weeks) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

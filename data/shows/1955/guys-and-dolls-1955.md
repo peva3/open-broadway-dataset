@@ -1,30 +1,1183 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4932"
 title: "Guys and Dolls"
 slug: "guys-and-dolls-1955"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1955-04-20"
-closing_date: null
-preview_date: null
-performances: 16
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "New York City Center"
-  city: "New York"
-  id: "5025"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1955-04-20"
+  closing: null
+counts:
+  previews: null
+  performances: 16
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "New York City Center"
+      city: "New York"
+      start: "1955-04-20"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Benny Southstreet"
+      performer: "Al Nesor"
+      person_id: "1646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Albert Fiorella"
+      person_id: "2077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Bob Rippy"
+      person_id: "12132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Clifford Fearl"
+      person_id: "19076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Diana Hunter"
+      person_id: "23284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mission Band"
+      performer: "Elaine Spaulding"
+      person_id: "28927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ellen Beach"
+      person_id: "29899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Evans Thornton"
+      person_id: "32750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Frank Marasco"
+      person_id: "35721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Harry Lee Rogers"
+      person_id: "44170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Adelaide"
+      performer: "Helen Gallagher"
+      person_id: "45199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sightseer"
+      performer: "Jane Wagner"
+      person_id: "52792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joey Biltmore"
+      performer: "Joe Bernard"
+      person_id: "56232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Matilda B. Cartwright"
+      performer: "Kate Tomlinson"
+      person_id: "62134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ken Emery"
+      person_id: "63156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Kirsten Valbor"
+      person_id: "63946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah Brown"
+      performer: "Leila Martin"
+      person_id: "65848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Jule"
+      performer: "Lou Nova"
+      person_id: "68918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Louise Golden"
+      person_id: "69462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Loys Lozano"
+      person_id: "69707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marc West"
+      person_id: "72067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marcia Maier"
+      person_id: "72174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arvide Abernathy"
+      performer: "Martin Wolfson"
+      person_id: "75392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mission Band"
+      performer: "Michelle Reiner"
+      person_id: "79446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rusty Charlie"
+      performer: "Murray Vinces"
+      person_id: "83069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rusty Charlie"
+      performer: "Murray Vines"
+      person_id: "83070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mimi"
+      performer: "Norma Kaiser"
+      person_id: "85306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicely-Nicely Johnson"
+      performer: "Oggie Small"
+      person_id: "85687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mission Band"
+      performer: "Paul Migan"
+      person_id: "87846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ralph Vucci"
+      person_id: "91213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sky Masterson"
+      performer: "Ray Shaw"
+      person_id: "91622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Regis Powers"
+      person_id: "92078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drunk"
+      performer: "Robert Karl"
+      person_id: "94329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sightseer"
+      performer: "Rosemary Shein"
+      person_id: "96308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Seth Riggs"
+      person_id: "99345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sightseer"
+      performer: "Sheila Hayden"
+      person_id: "99636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sonya Besant"
+      person_id: "100579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieut. Brannigan"
+      performer: "Tom Ahearne"
+      person_id: "105273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Tom Panko"
+      person_id: "105550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry the Horse"
+      performer: "Tom Pedi"
+      person_id: "105556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Tom Powell"
+      person_id: "105569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Victor Reilley"
+      person_id: "107224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Victor Reilly"
+      person_id: "107225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nathan Detroit"
+      performer: "Walter Matthau"
+      person_id: "109196"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Herbert Greene"
+      person_id: "46612"
+    - department: "music"
+      role: "orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "direction"
+      role: "choreographer"
+      name: "Onna White"
+      person_id: "86080"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Philip Mathias"
+      person_id: "89789"
+    - department: "design"
+      role: "costume designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "stage manager"
+      name: "Richard Blofson"
+      person_id: "92533"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1992-03-29"
+  last_week: "1995-01-08"
+  weeks: 146
+  total_gross: 65175103
+  total_attendance: 1276874
+  total_performances: 1143
+  average_ticket: 51.04
+  average_capacity_pct: 85.3
+  best_week: "1993-01-03"
+  best_week_gross: 611896
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1992-03-29"
+      gross: 260597
+      attendance: 6346
+      capacity_pct: 61.88
+      performances: 0
+    - week: "1992-04-05"
+      gross: 270279
+      attendance: 6685
+      capacity_pct: 65.18
+      performances: 0
+    - week: "1992-04-12"
+      gross: 292240
+      attendance: 6805
+      capacity_pct: 66.35
+      performances: 0
+    - week: "1992-04-19"
+      gross: 377245
+      attendance: 7888
+      capacity_pct: 76.91
+      performances: 7
+    - week: "1992-04-26"
+      gross: 455389
+      attendance: 10228
+      capacity_pct: 99.73
+      performances: 8
+    - week: "1992-05-03"
+      gross: 454300
+      attendance: 9712
+      capacity_pct: 94.7
+      performances: 8
+    - week: "1992-05-10"
+      gross: 472335
+      attendance: 9509
+      capacity_pct: 92.72
+      performances: 8
+    - week: "1992-05-17"
+      gross: 521513
+      attendance: 10296
+      capacity_pct: 100.39
+      performances: 8
+    - week: "1992-05-24"
+      gross: 524634
+      attendance: 9856
+      capacity_pct: 96.1
+      performances: 8
+    - week: "1992-05-31"
+      gross: 543993
+      attendance: 9994
+      capacity_pct: 97.45
+      performances: 8
+    - week: "1992-06-07"
+      gross: 529113
+      attendance: 10338
+      capacity_pct: 100.8
+      performances: 8
+    - week: "1992-06-14"
+      gross: 521670
+      attendance: 10346
+      capacity_pct: 100.88
+      performances: 8
+    - week: "1992-06-21"
+      gross: 542932
+      attendance: 10356
+      capacity_pct: 100.98
+      performances: 8
+    - week: "1992-06-28"
+      gross: 545141
+      attendance: 10362
+      capacity_pct: 101.03
+      performances: 8
+    - week: "1992-07-05"
+      gross: 552825
+      attendance: 10358
+      capacity_pct: 100.99
+      performances: 8
+    - week: "1992-07-12"
+      gross: 557061
+      attendance: 10362
+      capacity_pct: 101.03
+      performances: 8
+    - week: "1992-07-19"
+      gross: 547145
+      attendance: 10366
+      capacity_pct: 101.07
+      performances: 8
+    - week: "1992-07-26"
+      gross: 559567
+      attendance: 10368
+      capacity_pct: 101.09
+      performances: 8
+    - week: "1992-08-02"
+      gross: 564984
+      attendance: 10368
+      capacity_pct: 101.09
+      performances: 8
+    - week: "1992-08-09"
+      gross: 561862
+      attendance: 10338
+      capacity_pct: 100.8
+      performances: 8
+    - week: "1992-08-16"
+      gross: 561426
+      attendance: 10360
+      capacity_pct: 101.01
+      performances: 8
+    - week: "1992-08-23"
+      gross: 569184
+      attendance: 10363
+      capacity_pct: 101.04
+      performances: 8
+    - week: "1992-08-30"
+      gross: 566957
+      attendance: 10363
+      capacity_pct: 101.04
+      performances: 8
+    - week: "1992-09-06"
+      gross: 573852
+      attendance: 10345
+      capacity_pct: 100.87
+      performances: 8
+    - week: "1992-09-13"
+      gross: 562791
+      attendance: 10323
+      capacity_pct: 100.65
+      performances: 8
+    - week: "1992-09-20"
+      gross: 552058
+      attendance: 10252
+      capacity_pct: 99.96
+      performances: 8
+    - week: "1992-09-27"
+      gross: 555599
+      attendance: 10199
+      capacity_pct: 99.44
+      performances: 8
+    - week: "1992-10-04"
+      gross: 547966
+      attendance: 10008
+      capacity_pct: 97.58
+      performances: 8
+    - week: "1992-10-11"
+      gross: 558813
+      attendance: 10321
+      capacity_pct: 100.63
+      performances: 8
+    - week: "1992-10-18"
+      gross: 560878
+      attendance: 10354
+      capacity_pct: 100.96
+      performances: 8
+    - week: "1992-10-25"
+      gross: 554659
+      attendance: 10237
+      capacity_pct: 99.81
+      performances: 8
+    - week: "1992-11-01"
+      gross: 586367
+      attendance: 10278
+      capacity_pct: 100.21
+      performances: 8
+    - week: "1992-11-08"
+      gross: 580719
+      attendance: 10047
+      capacity_pct: 97.96
+      performances: 8
+    - week: "1992-11-15"
+      gross: 591352
+      attendance: 10318
+      capacity_pct: 100.6
+      performances: 8
+    - week: "1992-11-22"
+      gross: 581153
+      attendance: 10037
+      capacity_pct: 97.86
+      performances: 8
+    - week: "1992-11-29"
+      gross: 592014
+      attendance: 10296
+      capacity_pct: 100.39
+      performances: 8
+    - week: "1992-12-06"
+      gross: 585121
+      attendance: 10269
+      capacity_pct: 100.13
+      performances: 8
+    - week: "1992-12-13"
+      gross: 589879
+      attendance: 10328
+      capacity_pct: 100.7
+      performances: 8
+    - week: "1992-12-20"
+      gross: 584911
+      attendance: 10079
+      capacity_pct: 98.27
+      performances: 8
+    - week: "1992-12-27"
+      gross: 598966
+      attendance: 10333
+      capacity_pct: 100.75
+      performances: 8
+    - week: "1993-01-03"
+      gross: 611896
+      attendance: 10363
+      capacity_pct: 101.04
+      performances: 8
+    - week: "1993-01-10"
+      gross: 595179
+      attendance: 10321
+      capacity_pct: 100.63
+      performances: 8
+    - week: "1993-01-17"
+      gross: 578909
+      attendance: 9942
+      capacity_pct: 96.94
+      performances: 8
+    - week: "1993-01-24"
+      gross: 552641
+      attendance: 9387
+      capacity_pct: 91.53
+      performances: 8
+    - week: "1993-01-31"
+      gross: 542461
+      attendance: 9232
+      capacity_pct: 90.02
+      performances: 8
+    - week: "1993-02-07"
+      gross: 507420
+      attendance: 8636
+      capacity_pct: 84.2
+      performances: 8
+    - week: "1993-02-14"
+      gross: 512569
+      attendance: 8675
+      capacity_pct: 84.58
+      performances: 8
+    - week: "1993-02-21"
+      gross: 555306
+      attendance: 9582
+      capacity_pct: 93.43
+      performances: 8
+    - week: "1993-02-28"
+      gross: 487695
+      attendance: 8230
+      capacity_pct: 80.25
+      performances: 8
+    - week: "1993-03-07"
+      gross: 468640
+      attendance: 7951
+      capacity_pct: 77.53
+      performances: 8
+    - week: "1993-03-14"
+      gross: 521164
+      attendance: 8892
+      capacity_pct: 86.7
+      performances: 8
+    - week: "1993-03-21"
+      gross: 494200
+      attendance: 8703
+      capacity_pct: 84.86
+      performances: 8
+    - week: "1993-03-28"
+      gross: 526812
+      attendance: 9290
+      capacity_pct: 90.58
+      performances: 8
+    - week: "1993-04-04"
+      gross: 493599
+      attendance: 8588
+      capacity_pct: 83.74
+      performances: 8
+    - week: "1993-04-11"
+      gross: 564890
+      attendance: 9911
+      capacity_pct: 96.64
+      performances: 8
+    - week: "1993-04-18"
+      gross: 531096
+      attendance: 9340
+      capacity_pct: 91.07
+      performances: 8
+    - week: "1993-04-25"
+      gross: 517571
+      attendance: 9079
+      capacity_pct: 88.52
+      performances: 8
+    - week: "1993-05-02"
+      gross: 488301
+      attendance: 8401
+      capacity_pct: 81.91
+      performances: 8
+    - week: "1993-05-09"
+      gross: 505135
+      attendance: 8619
+      capacity_pct: 84.04
+      performances: 8
+    - week: "1993-05-16"
+      gross: 516679
+      attendance: 8806
+      capacity_pct: 85.86
+      performances: 8
+    - week: "1993-05-23"
+      gross: 531282
+      attendance: 9129
+      capacity_pct: 89.01
+      performances: 8
+    - week: "1993-05-30"
+      gross: 486830
+      attendance: 8377
+      capacity_pct: 81.68
+      performances: 8
+    - week: "1993-06-06"
+      gross: 457087
+      attendance: 7868
+      capacity_pct: 76.72
+      performances: 8
+    - week: "1993-06-13"
+      gross: 497957
+      attendance: 8574
+      capacity_pct: 83.6
+      performances: 8
+    - week: "1993-06-20"
+      gross: 501219
+      attendance: 8622
+      capacity_pct: 84.07
+      performances: 8
+    - week: "1993-06-27"
+      gross: 506310
+      attendance: 8876
+      capacity_pct: 86.54
+      performances: 8
+    - week: "1993-07-04"
+      gross: 433568
+      attendance: 7408
+      capacity_pct: 72.23
+      performances: 8
+    - week: "1993-07-11"
+      gross: 422406
+      attendance: 7463
+      capacity_pct: 72.77
+      performances: 8
+    - week: "1993-07-18"
+      gross: 452234
+      attendance: 8581
+      capacity_pct: 83.67
+      performances: 8
+    - week: "1993-07-25"
+      gross: 455860
+      attendance: 8796
+      capacity_pct: 85.76
+      performances: 8
+    - week: "1993-08-01"
+      gross: 454957
+      attendance: 9061
+      capacity_pct: 88.35
+      performances: 8
+    - week: "1993-08-08"
+      gross: 495769
+      attendance: 9670
+      capacity_pct: 94.29
+      performances: 8
+    - week: "1993-08-15"
+      gross: 500400
+      attendance: 9792
+      capacity_pct: 95.48
+      performances: 8
+    - week: "1993-08-22"
+      gross: 503041
+      attendance: 9894
+      capacity_pct: 96.47
+      performances: 8
+    - week: "1993-08-29"
+      gross: 460841
+      attendance: 9022
+      capacity_pct: 87.97
+      performances: 8
+    - week: "1993-09-05"
+      gross: 423173
+      attendance: 8588
+      capacity_pct: 83.74
+      performances: 8
+    - week: "1993-09-12"
+      gross: 445732
+      attendance: 8476
+      capacity_pct: 82.64
+      performances: 8
+    - week: "1993-09-19"
+      gross: 425406
+      attendance: 8061
+      capacity_pct: 78.6
+      performances: 8
+    - week: "1993-09-26"
+      gross: 457569
+      attendance: 8859
+      capacity_pct: 86.38
+      performances: 8
+    - week: "1993-10-03"
+      gross: 456327
+      attendance: 8863
+      capacity_pct: 86.42
+      performances: 8
+    - week: "1993-10-10"
+      gross: 508113
+      attendance: 9858
+      capacity_pct: 96.12
+      performances: 8
+    - week: "1993-10-17"
+      gross: 505430
+      attendance: 9638
+      capacity_pct: 93.97
+      performances: 8
+    - week: "1993-10-24"
+      gross: 479282
+      attendance: 9204
+      capacity_pct: 89.74
+      performances: 8
+    - week: "1993-10-31"
+      gross: 439433
+      attendance: 8326
+      capacity_pct: 81.18
+      performances: 8
+    - week: "1993-11-07"
+      gross: 425677
+      attendance: 8043
+      capacity_pct: 78.42
+      performances: 8
+    - week: "1993-11-14"
+      gross: 478477
+      attendance: 8862
+      capacity_pct: 86.41
+      performances: 8
+    - week: "1993-11-21"
+      gross: 414484
+      attendance: 7727
+      capacity_pct: 75.34
+      performances: 8
+    - week: "1993-11-28"
+      gross: 550500
+      attendance: 10082
+      capacity_pct: 98.3
+      performances: 8
+    - week: "1993-12-05"
+      gross: 490629
+      attendance: 8697
+      capacity_pct: 84.8
+      performances: 8
+    - week: "1993-12-12"
+      gross: 513337
+      attendance: 9384
+      capacity_pct: 91.5
+      performances: 8
+    - week: "1993-12-19"
+      gross: 429320
+      attendance: 7735
+      capacity_pct: 75.42
+      performances: 8
+    - week: "1993-12-26"
+      gross: 459159
+      attendance: 8960
+      capacity_pct: 87.36
+      performances: 8
+    - week: "1994-01-02"
+      gross: 597378
+      attendance: 10360
+      capacity_pct: 101.01
+      performances: 8
+    - week: "1994-01-09"
+      gross: 409298
+      attendance: 8092
+      capacity_pct: 78.9
+      performances: 8
+    - week: "1994-01-16"
+      gross: 378532
+      attendance: 7137
+      capacity_pct: 69.59
+      performances: 8
+    - week: "1994-01-23"
+      gross: 333937
+      attendance: 6762
+      capacity_pct: 65.93
+      performances: 8
+    - week: "1994-01-30"
+      gross: 335230
+      attendance: 6290
+      capacity_pct: 61.33
+      performances: 8
+    - week: "1994-02-06"
+      gross: 308575
+      attendance: 6592
+      capacity_pct: 64.27
+      performances: 8
+    - week: "1994-02-13"
+      gross: 320120
+      attendance: 6724
+      capacity_pct: 65.56
+      performances: 8
+    - week: "1994-02-20"
+      gross: 371012
+      attendance: 7593
+      capacity_pct: 74.03
+      performances: 8
+    - week: "1994-02-27"
+      gross: 324030
+      attendance: 7316
+      capacity_pct: 71.33
+      performances: 8
+    - week: "1994-03-06"
+      gross: 304623
+      attendance: 6805
+      capacity_pct: 66.35
+      performances: 8
+    - week: "1994-03-13"
+      gross: 325563
+      attendance: 7381
+      capacity_pct: 71.97
+      performances: 8
+    - week: "1994-03-20"
+      gross: 335500
+      attendance: 7606
+      capacity_pct: 74.16
+      performances: 8
+    - week: "1994-03-27"
+      gross: 346041
+      attendance: 7580
+      capacity_pct: 73.91
+      performances: 8
+    - week: "1994-04-03"
+      gross: 415128
+      attendance: 9285
+      capacity_pct: 90.53
+      performances: 8
+    - week: "1994-04-10"
+      gross: 384434
+      attendance: 8317
+      capacity_pct: 81.09
+      performances: 8
+    - week: "1994-04-17"
+      gross: 359255
+      attendance: 8042
+      capacity_pct: 78.41
+      performances: 8
+    - week: "1994-04-24"
+      gross: 397972
+      attendance: 8386
+      capacity_pct: 81.77
+      performances: 8
+    - week: "1994-05-01"
+      gross: 366491
+      attendance: 8142
+      capacity_pct: 79.39
+      performances: 8
+    - week: "1994-05-08"
+      gross: 356623
+      attendance: 7828
+      capacity_pct: 76.33
+      performances: 8
+    - week: "1994-05-15"
+      gross: 357305
+      attendance: 7763
+      capacity_pct: 75.69
+      performances: 8
+    - week: "1994-05-22"
+      gross: 371230
+      attendance: 8118
+      capacity_pct: 79.15
+      performances: 8
+    - week: "1994-05-29"
+      gross: 346180
+      attendance: 8120
+      capacity_pct: 79.17
+      performances: 8
+    - week: "1994-06-05"
+      gross: 298325
+      attendance: 6746
+      capacity_pct: 65.78
+      performances: 8
+    - week: "1994-06-12"
+      gross: 348752
+      attendance: 7896
+      capacity_pct: 76.99
+      performances: 8
+    - week: "1994-06-19"
+      gross: 312446
+      attendance: 7192
+      capacity_pct: 70.12
+      performances: 8
+    - week: "1994-06-26"
+      gross: 369612
+      attendance: 8508
+      capacity_pct: 82.96
+      performances: 8
+    - week: "1994-07-03"
+      gross: 343509
+      attendance: 8635
+      capacity_pct: 84.19
+      performances: 8
+    - week: "1994-07-10"
+      gross: 256952
+      attendance: 6315
+      capacity_pct: 61.57
+      performances: 8
+    - week: "1994-07-17"
+      gross: 292567
+      attendance: 7237
+      capacity_pct: 70.56
+      performances: 8
+    - week: "1994-07-24"
+      gross: 330384
+      attendance: 8331
+      capacity_pct: 81.23
+      performances: 8
+    - week: "1994-07-31"
+      gross: 320565
+      attendance: 8162
+      capacity_pct: 79.58
+      performances: 8
+    - week: "1994-08-07"
+      gross: 303240
+      attendance: 7575
+      capacity_pct: 73.86
+      performances: 8
+    - week: "1994-08-14"
+      gross: 339867
+      attendance: 8219
+      capacity_pct: 80.14
+      performances: 8
+    - week: "1994-08-21"
+      gross: 334219
+      attendance: 8429
+      capacity_pct: 82.19
+      performances: 8
+    - week: "1994-08-28"
+      gross: 305872
+      attendance: 7559
+      capacity_pct: 73.7
+      performances: 8
+    - week: "1994-09-04"
+      gross: 314852
+      attendance: 7937
+      capacity_pct: 77.39
+      performances: 8
+    - week: "1994-09-11"
+      gross: 228873
+      attendance: 5528
+      capacity_pct: 53.9
+      performances: 8
+    - week: "1994-09-18"
+      gross: 259817
+      attendance: 6491
+      capacity_pct: 63.29
+      performances: 8
+    - week: "1994-09-25"
+      gross: 283261
+      attendance: 7010
+      capacity_pct: 68.35
+      performances: 8
+    - week: "1994-10-02"
+      gross: 290116
+      attendance: 7072
+      capacity_pct: 68.95
+      performances: 8
+    - week: "1994-10-09"
+      gross: 346114
+      attendance: 8204
+      capacity_pct: 79.99
+      performances: 8
+    - week: "1994-10-16"
+      gross: 312754
+      attendance: 7659
+      capacity_pct: 74.68
+      performances: 8
+    - week: "1994-10-23"
+      gross: 334048
+      attendance: 8232
+      capacity_pct: 80.27
+      performances: 8
+    - week: "1994-10-30"
+      gross: 282864
+      attendance: 7288
+      capacity_pct: 71.06
+      performances: 8
+    - week: "1994-11-06"
+      gross: 279156
+      attendance: 7044
+      capacity_pct: 68.68
+      performances: 8
+    - week: "1994-11-13"
+      gross: 338903
+      attendance: 8314
+      capacity_pct: 81.06
+      performances: 8
+    - week: "1994-11-20"
+      gross: 288732
+      attendance: 7231
+      capacity_pct: 70.51
+      performances: 8
+    - week: "1994-11-27"
+      gross: 420133
+      attendance: 9241
+      capacity_pct: 90.1
+      performances: 8
+    - week: "1994-12-04"
+      gross: 356974
+      attendance: 8052
+      capacity_pct: 78.51
+      performances: 8
+    - week: "1994-12-11"
+      gross: 389481
+      attendance: 8667
+      capacity_pct: 84.51
+      performances: 8
+    - week: "1994-12-18"
+      gross: 326084
+      attendance: 7651
+      capacity_pct: 74.6
+      performances: 8
+    - week: "1994-12-25"
+      gross: 236743
+      attendance: 6406
+      capacity_pct: 62.46
+      performances: 8
+    - week: "1995-01-01"
+      gross: 521377
+      attendance: 10055
+      capacity_pct: 98.04
+      performances: 8
+    - week: "1995-01-08"
+      gross: 420592
+      attendance: 9314
+      capacity_pct: 90.82
+      performances: 8
+wikipedia:
+  title: "Guys and Dolls"
+  url: "https://en.wikipedia.org/wiki/Guys_and_Dolls"
+  pageid: 306521
+  match_score: 9
+  summary: "Guys and Dolls is a musical with music and lyrics by Frank Loesser and book by Jo Swerling and Abe Burrows. It is based on \"The Idyll of Miss Sarah Brown\" (1933) and \"Blood Pressure\", which are two short stories by Damon Runyon, and also borrows characters and plot elements from other Runyon stories, such as \"Pick the Winner\".\nThe show premiered on Broadway on November 24, 1950, where it ran for 1,200 performances and won the Tony Award for Best Musical. The musical has had several revivals on both Broadway and the West End, as well as a 1955 film adaptation starring Frank Sinatra, Marlon Brando, Jean Simmons, and Vivian Blaine, who reprised her role of Adelaide from Broadway.\nGuys and Dolls is considered one of the greatest Broadway musicals. In 1998, Vivian Blaine, Sam Levene, Robert Alda and Isabel Bigley, along with the original Broadway cast of the 1950 Decca cast album, were \ninducted into the Grammy Hall of Fame."
+  plot: "A pantomime of never-ceasing activities depicts the hustle and bustle of New York City (\"Runyonland\"). Three small-time gamblers, Nicely-Nicely Johnson, Benny Southstreet, and Rusty Charlie, argue over which horse will win a big race (\"Fugue for Tinhorns\"). The band members of the Save-a-Soul Mission, led by the pious and beautiful Sergeant Sarah Brown, call for sinners to \"Follow the Fold\" and repent (\"Follow the Fold\"). Nicely and Benny's employer, Nathan Detroit, runs an illegal floating craps game. Due to local policeman Lt. Brannigan's strong-armed presence, he has found only one likely spot to hold the game: the \"Biltmore garage\". Its owner, Joey Biltmore requires a $1,000 security deposit, and Nathan is broke (\"The Oldest Established\"). Nathan hopes to win a $1,000 bet against Sky Masterson, a notoriously lucky gambler willing to bet on virtually anything. Nathan proposes a bet he believes he cannot lose: Sky must take a woman of Nathan's choice to dinner in Havana, Cuba. Sky agrees, and Nathan chooses Sarah Brown.\nAt the mission, Sky attempts to make a deal with Sarah; offering her \"one dozen genuine sinners\" in exchange for the date in Havana. Sarah refuses, and they argue over whom they will fall in love with (\"I'll Know\"). Sky kisses Sarah, and she slaps him. Nathan goes to watch his fiancée of 14 years, Adelaide, perform her nightclub act (\"A Bushel and a Peck\"). After her show, she asks him to marry her once again, telling him that she has been sending her mother letters for twelve years claiming that they have been married with five children. She finds out that Nathan is still running the craps game. After kicking him out, she reads a medical book telling her that her long-running cold may be due to Nathan's refusal to marry her (\"Adelaide's Lament\").\nThe next day, Nicely and Benny watch as Sky pursues Sarah, and Nathan tries to win back Adelaide's favor. They declare that guys will do anything for the women they love (\"Guys and Dolls\"). General Cartwright, the leader of Save-a-Soul, visits the mission and explains that she will be forced to close the branch unless they succeed in bringing some sinners to the upcoming revival meeting. Sarah, desperate to save the mission, promises the General \"one dozen genuine sinners\", implicitly accepting Sky's deal. Brannigan discovers a group of gamblers waiting for Nathan's craps game, and to convince him of their innocence, they tell Brannigan their gathering is Nathan's \"surprise bachelor party\". This satisfies Brannigan, and Nathan resigns himself to eloping with Adelaide. Adelaide goes home to pack, promising to meet him after her show the next afternoon. The Save-A-Soul Mission band passes by, and Nathan sees that Sarah is not in it; he realizes that he lost the bet and faints.\nIn a Havana nightclub, Sky buys a \"Cuban milkshake\" for himself and Sarah, which contains Bacardi rum. After a long dance sequence (\"Havana\"), a fight breaks out in the nightclub, and they flee. Outside, a drunk Sarah kisses Sky (\"If I Were a Bell\"). Sky realizes that he genuinely cares for Sarah, and he takes her back to New York. They return at around 4:00 a.m., and Sky tells Sarah how much he loves the early morning (\"My Time of Day\"). They both spontaneously admit that they're in love (\"I've Never Been in Love Before\"). A siren sounds and gamblers run out of the Mission, where Nathan has been holding the craps game. Sarah assumes that Sky took her to Havana so Nathan could run the game in the mission, and she walks out on him.\n\nThe next evening, Adelaide performs her act (\"Take Back Your Mink\"). Afterwards, Nicely and Sky inform her that Nathan once again will not be making an appearance. Adelaide and Sky argue about their respective relationships and their outlooks on life. He leaves, and she sadly reflects on Nathan standing her up again (\"Adelaide's Second Lament\").\nBack in the Mission, Sarah admits to Arvide and Martha that she does love Sky, but she will not see him again. Arvide, her …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Guys and Dolls
 
 *Revival musical · opened 20 April 1955 at the New York City Center, New York*
+
+## Summary
+
+Guys and Dolls is a musical with music and lyrics by Frank Loesser and book by Jo Swerling and Abe Burrows. It is based on "The Idyll of Miss Sarah Brown" (1933) and "Blood Pressure", which are two short stories by Damon Runyon, and also borrows characters and plot elements from other Runyon stories, such as "Pick the Winner".
+The show premiered on Broadway on November 24, 1950, where it ran for 1,200 performances and won the Tony Award for Best Musical. The musical has had several revivals on both Broadway and the West End, as well as a 1955 film adaptation starring Frank Sinatra, Marlon Brando, Jean Simmons, and Vivian Blaine, who reprised her role of Adelaide from Broadway.
+Guys and Dolls is considered one of the greatest Broadway musicals. In 1998, Vivian Blaine, Sam Levene, Robert Alda and Isabel Bigley, along with the original Broadway cast of the 1950 Decca cast album, were 
+inducted into the Grammy Hall of Fame.
 
 ## Run
 
@@ -34,8 +1187,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 16 |
-| Theatre | New York City Center |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | New York City Center, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +1203,21 @@ sources:
 | Arvide Abernathy | Martin Wolfson |
 | Benny Southstreet | Al Nesor |
 | Big Jule | Lou Nova |
-| Dancer | Albert Fiorella, Diana Hunter, Ellen Beach, Frank Marasco, Harry Lee Rogers, Kirsten Valbor, Louise Golden, Loys Lozano, Marc West, Marcia Maier, Regis Powers, Sonya Besant, Tom Panko, Victor Reilley, Victor Reilly |
+| Dancer | Sonya Besant |
+| Dancer | Tom Panko |
+| Dancer | Victor Reilley |
+| Dancer | Victor Reilly |
+| Dancer | Albert Fiorella |
+| Dancer | Diana Hunter |
+| Dancer | Ellen Beach |
+| Dancer | Frank Marasco |
+| Dancer | Harry Lee Rogers |
+| Dancer | Kirsten Valbor |
+| Dancer | Louise Golden |
+| Dancer | Loys Lozano |
+| Dancer | Marc West |
+| Dancer | Marcia Maier |
+| Dancer | Regis Powers |
 | Drunk | Robert Karl |
 | General Matilda B. Cartwright | Kate Tomlinson |
 | Harry the Horse | Tom Pedi |
@@ -52,17 +1225,31 @@ sources:
 | Lieut. Brannigan | Tom Ahearne |
 | Mimi | Norma Kaiser |
 | Miss Adelaide | Helen Gallagher |
-| Mission Band | Elaine Spaulding, Michelle Reiner, Paul Migan |
+| Mission Band | Elaine Spaulding |
+| Mission Band | Michelle Reiner |
+| Mission Band | Paul Migan |
 | Nathan Detroit | Walter Matthau |
 | Nicely-Nicely Johnson | Oggie Small |
-| Rusty Charlie | Murray Vinces, Murray Vines |
+| Rusty Charlie | Murray Vinces |
+| Rusty Charlie | Murray Vines |
 | Sarah Brown | Leila Martin |
-| Sightseer | Jane Wagner, Rosemary Shein, Sheila Hayden |
-| Singer | Bob Rippy, Clifford Fearl, Evans Thornton, Ken Emery, Ralph Vucci, Tom Powell |
+| Sightseer | Jane Wagner |
+| Sightseer | Rosemary Shein |
+| Sightseer | Sheila Hayden |
+| Singer | Tom Powell |
+| Singer | Bob Rippy |
+| Singer | Clifford Fearl |
+| Singer | Evans Thornton |
+| Singer | Ken Emery |
+| Singer | Ralph Vucci |
 | Sky Masterson | Ray Shaw |
 | Waiter | Seth Riggs |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -99,6 +1286,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Bernard Gersten |
 | stage manager | Richard Blofson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -108,18 +1299,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | costumes supervisor | Frank Spencer |
 | source material (based on material) | Damon Runyon |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 146 |
+| First report | 1992-03-29 |
+| Last report | 1995-01-08 |
+| Total gross | $65,175,103 |
+| Paid attendance | 1,276,874 |
+| Reported performances | 1,143 |
+| Average ticket | $51.04 |
+| Average capacity | 85.3% |
+| Best week | 1993-01-03 · $611,896 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A pantomime of never-ceasing activities depicts the hustle and bustle of New York City ("Runyonland"). Three small-time gamblers, Nicely-Nicely Johnson, Benny Southstreet, and Rusty Charlie, argue over which horse will win a big race ("Fugue for Tinhorns"). The band members of the Save-a-Soul Mission, led by the pious and beautiful Sergeant Sarah Brown, call for sinners to "Follow the Fold" and repent ("Follow the Fold"). Nicely and Benny's employer, Nathan Detroit, runs an illegal floating craps game. Due to local policeman Lt. Brannigan's strong-armed presence, he has found only one likely spot to hold the game: the "Biltmore garage". Its owner, Joey Biltmore requires a $1,000 security deposit, and Nathan is broke ("The Oldest Established"). Nathan hopes to win a $1,000 bet against Sky Masterson, a notoriously lucky gambler willing to bet on virtually anything. Nathan proposes a bet he believes he cannot lose: Sky must take a woman of Nathan's choice to dinner in Havana, Cuba. Sky agrees, and Nathan chooses Sarah Brown.
+At the mission, Sky attempts to make a deal with Sarah; offering her "one dozen genuine sinners" in exchange for the date in Havana. Sarah refuses, and they argue over whom they will fall in love with ("I'll Know"). Sky kisses Sarah, and she slaps him. Nathan goes to watch his fiancée of 14 years, Adelaide, perform her nightclub act ("A Bushel and a Peck"). After her show, she asks him to marry her once again, telling him that she has been sending her mother letters for twelve years claiming that they have been married with five children. She finds out that Nathan is still running the craps game. After kicking him out, she reads a medical book telling her that her long-running cold may be due to Nathan's refusal to marry her ("Adelaide's Lament").
+The next day, Nicely and Benny watch as Sky pursues Sarah, and Nathan tries to win back Adelaide's favor. They declare that guys will do anything for the women they love ("Guys and Dolls"). General Cartwright, the leader of Save-a-Soul, visits the mission and explains that she will be forced to close the branch unless they succeed in bringing some sinners to the upcoming revival meeting. Sarah, desperate to save the mission, promises the General "one dozen genuine sinners", implicitly accepting Sky's deal. Brannigan discovers a group of gamblers waiting for Nathan's craps game, and to convince him of their innocence, they tell Brannigan their gathering is Nathan's "surprise bachelor party". This satisfies Brannigan, and Nathan resigns himself to eloping with Adelaide. Adelaide goes home to pack, promising to meet him after her show the next afternoon. The Save-A-Soul Mission band passes by, and Nathan sees that Sarah is not in it; he realizes that he lost the bet and faints.
+In a Havana nightclub, Sky buys a "Cuban milkshake" for himself and Sarah, which contains Bacardi rum. After a long dance sequence ("Havana"), a fight breaks out in the nightclub, and they flee. Outside, a drunk Sarah kisses Sky ("If I Were a Bell"). Sky realizes that he genuinely cares for Sarah, and he takes her back to New York. They return at around 4:00 a.m., and Sky tells Sarah how much he loves the early morning ("My Time of Day"). They both spontaneously admit that they're in love ("I've Never Been in Love Before"). A siren sounds and gamblers run out of the Mission, where Nathan has been holding the craps game. Sarah assumes that Sky took her to Havana so Nathan could run the game in the mission, and she walks out on him.
+
+The next evening, Adelaide performs her act ("Take Back Your Mink"). Afterwards, Nicely and Sky inform her that Nathan once again will not be making an appearance. Adelaide and Sky argue about their respective relationships and their outlooks on life. He leaves, and she sadly reflects on Nathan standing her up again ("Adelaide's Second Lament").
+Back in the Mission, Sarah admits to Arvide and Martha that she does love Sky, but she will not see him again. Arvide, her …
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Guys and Dolls](https://en.wikipedia.org/wiki/Guys_and_Dolls) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

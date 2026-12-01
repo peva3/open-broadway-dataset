@@ -1,25 +1,286 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318342"
 title: "Marathon"
 slug: "marathon-1933"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1933-01-27"
-closing_date: null
-preview_date: null
-performances: 5
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Mansfield Theatre"
-  city: "New York"
-  id: "7037"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1933-01-27"
+  closing: null
+counts:
+  previews: null
+  performances: 5
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Mansfield Theatre"
+      city: "New York"
+      start: "1933-01-27"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jimmy Dugan"
+      performer: "Arthur Marlowe"
+      person_id: "7171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marathon Dancer"
+      performer: "Bernice Moore"
+      person_id: "9758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marathon Dancer"
+      performer: "Charles Oddo"
+      person_id: "16801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gertie Hicks"
+      performer: "Claire Nolte"
+      person_id: "18401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sonia Markoff"
+      performer: "Czarr Romanyi"
+      person_id: "20293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose Malloy"
+      performer: "Franka Moore"
+      person_id: "36120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose Malloy"
+      performer: "Franks Rowan"
+      person_id: "36232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Medical Attendant"
+      performer: "George Spelvin"
+      person_id: "39424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marathon Dancer"
+      performer: "Gerry O'Connell"
+      person_id: "40120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "April Jones"
+      performer: "Isabel Dawn"
+      person_id: "48887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luis Borkofski"
+      performer: "Ivan Triesault"
+      person_id: "49139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Val Owens"
+      performer: "Jack Klendon"
+      person_id: "50387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Light Collector"
+      performer: "Jerome Cowan"
+      person_id: "54791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolores Alvarez"
+      performer: "Julie Chandler"
+      person_id: "61149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marathon Dancer"
+      performer: "Louis Malvin"
+      person_id: "69184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ropey"
+      performer: "Millard F Mitchell"
+      person_id: "79953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Baker"
+      performer: "Paul Guilfoyle"
+      person_id: "87655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pierre De Ramey"
+      person_id: "90160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leo Berry"
+      performer: "Reed McClelland"
+      person_id: "91952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Too Soon\" Decker"
+      performer: "Robert Strange"
+      person_id: "94856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Roberta Gleckler"
+      person_id: "95052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marathon Dancer"
+      performer: "Rosa Malvin"
+      person_id: "95921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minna Geckel"
+      performer: "Ruth Chorpenning"
+      person_id: "97099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liz Briggs"
+      performer: "Ruth Conley"
+      person_id: "97104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mops"
+      performer: "Walter W Shuttleworth"
+      person_id: "109349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Devlin"
+      performer: "William E Morris"
+      person_id: "110548"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Clyde North"
+      person_id: "19220"
+    - department: "design"
+      role: "scenic designer"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+  producers:
+    - role: "producer"
+      name: "Joseph Bernard"
+      person_id: "59422"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Marathon
@@ -34,8 +295,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 5 |
-| Theatre | Mansfield Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Mansfield Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,18 +319,31 @@ sources:
 | Light Collector | Jerome Cowan |
 | Liz Briggs | Ruth Conley |
 | Luis Borkofski | Ivan Triesault |
-| Marathon Dancer | Bernice Moore, Charles Oddo, Gerry O'Connell, Louis Malvin, Rosa Malvin |
+| Marathon Dancer | Charles Oddo |
+| Marathon Dancer | Gerry O'Connell |
+| Marathon Dancer | Louis Malvin |
+| Marathon Dancer | Rosa Malvin |
+| Marathon Dancer | Bernice Moore |
 | Medical Attendant | George Spelvin |
 | Minna Geckel | Ruth Chorpenning |
 | Mops | Walter W Shuttleworth |
 | Nurse | Roberta Gleckler |
 | Ropey | Millard F Mitchell |
-| Rose Malloy | Franka Moore, Franks Rowan |
+| Rose Malloy | Franka Moore |
+| Rose Malloy | Franks Rowan |
 | Sonia Markoff | Czarr Romanyi |
 | Unnamed role | Pierre De Ramey |
 | Val Owens | Jack Klendon |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,25 +363,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Joseph Bernard |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Boyce De Gaw |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

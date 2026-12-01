@@ -1,25 +1,164 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311881"
 title: "More to Love"
 slug: "more-to-love-1998"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1998-10-15"
-closing_date: "1998-10-17"
-preview_date: null
-performances: 5
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Eugene O'Neill Theatre"
-  city: "New York"
-  id: "5032"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1998-10-15"
+  closing: "1998-10-17"
+counts:
+  previews: null
+  performances: 5
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Eugene O'Neill Theatre"
+      city: "New York"
+      start: "1998-10-15"
+      end: "1998-10-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Alice"
+      performer: "Dana Reeve"
+      person_id: "20808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maxine"
+      performer: "Joyce Van+Patten"
+      person_id: "60565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maxine"
+      performer: "Kay McClelland"
+      person_id: "62860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rob"
+      performer: "Rob Bartlett"
+      person_id: "93581"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "lighting designer"
+      name: "Michael Lincoln"
+      person_id: "78902"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
+  producers:
+    - role: "producer"
+      name: "Jim Russek"
+      person_id: "55545"
+  crew:
+    - role: "stage manager"
+      name: "Dana Williams"
+      person_id: "20823"
+    - role: "production stage manager"
+      name: "Robert Mark Kalfin"
+      person_id: "94496"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1998-10-04"
+  last_week: "1998-10-18"
+  weeks: 3
+  total_gross: 247279
+  total_attendance: 8855
+  total_performances: 5
+  average_ticket: 27.93
+  average_capacity_pct: 38.9
+  best_week: "1998-10-11"
+  best_week_gross: 100305
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1998-10-04"
+      gross: 68850
+      attendance: 2487
+      capacity_pct: 44.89
+      performances: 0
+    - week: "1998-10-11"
+      gross: 100305
+      attendance: 3590
+      capacity_pct: 40.5
+      performances: 0
+    - week: "1998-10-18"
+      gross: 78124
+      attendance: 2778
+      capacity_pct: 31.34
+      performances: 5
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # More to Love
@@ -34,18 +173,33 @@ sources:
 | Previewed from | — |
 | Closed | 1998-10-17 |
 | Performances | 5 |
-| Theatre | Eugene O'Neill Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Eugene O'Neill Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Alice | Dana Reeve |
-| Maxine | Joyce Van+Patten, Kay McClelland |
+| Maxine | Joyce Van+Patten |
+| Maxine | Kay McClelland |
 | Rob | Rob Bartlett |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,6 +234,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Robert Mark Kalfin |
 | stage manager | Dana Williams |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -88,17 +246,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Chris Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1998-10-04 |
+| Last report | 1998-10-18 |
+| Total gross | $247,279 |
+| Paid attendance | 8,855 |
+| Reported performances | 5 |
+| Average ticket | $27.93 |
+| Average capacity | 38.9% |
+| Best week | 1998-10-11 · $100,305 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

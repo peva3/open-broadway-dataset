@@ -1,25 +1,202 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320911"
 title: "Make Yourself at Home"
 slug: "make-yourself-at-home-1945"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1945-09-13"
-closing_date: "1945-09-15"
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1945-09-13"
+  closing: "1945-09-15"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1945-09-13"
+      end: "1945-09-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mona Gilbert"
+      performer: "Bernadene Hayes"
+      person_id: "9558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mona Gilbert"
+      performer: "Bernadine Hayes"
+      person_id: "9565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Honeybelle Collins"
+      performer: "Bonnie Nolan"
+      person_id: "12440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter"
+      performer: "Charles Carol"
+      person_id: "16057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luther Quinn"
+      performer: "Donald McClelland"
+      person_id: "24323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ray Gilbert"
+      performer: "Donald White"
+      person_id: "24404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivy"
+      performer: "Elizabeth Brew"
+      person_id: "29505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barney"
+      performer: "Grey Stafford"
+      person_id: "42113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sammy"
+      performer: "Loy Nilson"
+      person_id: "69703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vic Arnold"
+      performer: "Philip Huston"
+      person_id: "89749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ferris Delmar"
+      performer: "Robert Carleton"
+      person_id: "93852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob"
+      performer: "Robert Noeltner"
+      person_id: "94599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "(Mama) Gilbert"
+      performer: "Suzanne Jackson"
+      person_id: "102348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dwight Waring"
+      performer: "Valentine"
+      person_id: "112065"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Johnnie Walker"
+      person_id: "58902"
+    - department: "design"
+      role: "costume designer"
+      name: "Janice Walker"
+      person_id: "53007"
+    - department: "design"
+      role: "scenic designer"
+      name: "William Noel Saulter"
+      person_id: "111243"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Make Yourself at Home
@@ -34,8 +211,14 @@ sources:
 | Previewed from | — |
 | Closed | 1945-09-15 |
 | Performances | 4 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,13 +232,22 @@ sources:
 | Honeybelle Collins | Bonnie Nolan |
 | Ivy | Elizabeth Brew |
 | Luther Quinn | Donald McClelland |
-| Mona Gilbert | Bernadene Hayes, Bernadine Hayes |
+| Mona Gilbert | Bernadene Hayes |
+| Mona Gilbert | Bernadine Hayes |
 | Porter | Charles Carol |
 | Ray Gilbert | Donald White |
 | Sammy | Loy Nilson |
 | Vic Arnold | Philip Huston |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -70,24 +262,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | costume designer | Janice Walker |
 | scenic designer | William Noel Saulter |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Vera Mathews |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

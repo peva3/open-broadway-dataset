@@ -1,30 +1,269 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2397"
 title: "Beat the Band"
 slug: "beat-the-band-1942"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1942-10-14"
-closing_date: null
-preview_date: null
-performances: 67
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "46th Street Theatre"
-  city: "New York"
-  id: "6906"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1942-10-14"
+  closing: null
+counts:
+  previews: null
+  performances: 67
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "46th Street Theatre"
+      city: "New York"
+      start: "1942-10-14"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Don Domingo"
+      performer: "Averell Harris"
+      person_id: "7826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Detective"
+      performer: "Brian Connaught"
+      person_id: "12819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Manager"
+      performer: "Cliff Dunstan"
+      person_id: "19029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Doris Dowling"
+      person_id: "24659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess"
+      performer: "Eunice Healey"
+      person_id: "32544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess"
+      performer: "Eunice Healy"
+      person_id: "32545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Band Girl"
+      performer: "Evelyn Brooks"
+      person_id: "32817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Damon Dillingham"
+      performer: "Jack Whiting"
+      person_id: "50748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doorman"
+      performer: "James Lane"
+      person_id: "51780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hugo Dillingham"
+      performer: "Jerry Lester"
+      person_id: "54965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Veronica"
+      performer: "Joan Caulfield"
+      person_id: "55856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Owner"
+      performer: "John Clarke"
+      person_id: "57128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trumpet Player"
+      performer: "Johnny Mack"
+      person_id: "58950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mamita"
+      performer: "Juanita Juarez"
+      person_id: "60622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drummer"
+      performer: "Leonard Sues"
+      person_id: "66463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Detective"
+      performer: "\"ii\" Marc Platt"
+      person_id: "72041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Pirosch"
+      performer: "Ralph Bunker"
+      person_id: "91022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buster da Costa"
+      performer: "Romo Vincent"
+      person_id: "95591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Querida"
+      performer: "Susan Miller"
+      person_id: "102148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willow Willoughby"
+      performer: "Toni Gilman"
+      person_id: "105796"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "composer"
+      name: "Johnny Green"
+      person_id: "58935"
+    - department: "direction"
+      role: "choreographer"
+      name: "David Lichine"
+      person_id: "21990"
+    - department: "design"
+      role: "costume designer"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "scenic designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+  producers:
+    - role: "producer"
+      name: "George Abbott"
+      person_id: "38274"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Beat the Band (musical)"
+  url: "https://en.wikipedia.org/wiki/Beat_the_Band_%28musical%29"
+  pageid: 84587973
+  match_score: 13
+  summary: "Beat the Band is a musical in two acts with music by Johnny Green, lyrics by George Marion Jr., and a book co-authored by Marion and George Abbott. Don Walker was the orchestrator of the music. The show features the only score composed by Green for Broadway where it premiered in 1942."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Beat the Band
 
 *Original musical · opened 14 October 1942 at the 46th Street Theatre, New York*
+
+## Summary
+
+Beat the Band is a musical in two acts with music by Johnny Green, lyrics by George Marion Jr., and a book co-authored by Marion and George Abbott. Don Walker was the orchestrator of the music. The show features the only score composed by Green for Broadway where it premiered in 1942.
 
 ## Run
 
@@ -34,8 +273,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 67 |
-| Theatre | 46th Street Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | 46th Street Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -54,14 +299,19 @@ sources:
 | Hugo Dillingham | Jerry Lester |
 | Mamita | Juanita Juarez |
 | Mr. Pirosch | Ralph Bunker |
-| Princess | Eunice Healey, Eunice Healy |
+| Princess | Eunice Healey |
+| Princess | Eunice Healy |
 | Querida | Susan Miller |
 | Second Detective | "ii" Marc Platt |
 | Trumpet Player | Johnny Mack |
 | Veronica | Joan Caulfield |
 | Willow Willoughby | Toni Gilman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -89,19 +339,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | George Abbott |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Beat the Band (musical)](https://en.wikipedia.org/wiki/Beat_the_Band_%28musical%29) (CC BY-SA).

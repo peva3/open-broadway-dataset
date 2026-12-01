@@ -1,25 +1,165 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321123"
 title: "Angel in the Pawnshop"
 slug: "angel-in-the-pawnshop-1951"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1951-01-18"
-closing_date: "1951-04-02"
-preview_date: null
-performances: 84
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1951-01-18"
+  closing: "1951-04-02"
+counts:
+  previews: null
+  performances: 84
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1951-01-18"
+      end: "1951-04-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Young Man"
+      performer: "Arthur Oshlag"
+      person_id: "7216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danny O'Keefe"
+      performer: "Clark Williams"
+      person_id: "18734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priscilla Nash"
+      performer: "Elizabeth Kerr"
+      person_id: "29642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timothy Spangle"
+      performer: "Herbert Evers"
+      person_id: "46590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lizzie Shaw"
+      performer: "Joan McCracken"
+      person_id: "55980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom"
+      performer: "John Farrell"
+      person_id: "57434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Joseph Laurner"
+      person_id: "59752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke Jones"
+      performer: "Willie Lewis"
+      person_id: "111766"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Will Irwin"
+      person_id: "109984"
+    - department: "direction"
+      role: "director"
+      name: "John Larson"
+      person_id: "57950"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Blankenchip"
+      person_id: "56916"
+  producers:
+    - role: "producer"
+      name: "Anthony Brady Farrell"
+      person_id: "6133"
+  crew:
+    - role: "stage manager"
+      name: "Paul M Heller"
+      person_id: "87798"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Angel in the Pawnshop
@@ -34,8 +174,14 @@ sources:
 | Previewed from | — |
 | Closed | 1951-04-02 |
 | Performances | 84 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +196,11 @@ sources:
 | Tom | John Farrell |
 | Young Man | Arthur Oshlag |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -82,23 +232,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Paul M Heller |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | A B Sheffrin |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

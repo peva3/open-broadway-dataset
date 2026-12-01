@@ -1,30 +1,177 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323329"
 title: "Best Friend"
 slug: "best-friend-1976"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1976-10-19"
-closing_date: "1976-10-23"
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1976-10-19"
+  closing: "1976-10-23"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1976-10-19"
+      end: "1976-10-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Carolyn Parsky"
+      performer: "Barbara Baxley"
+      person_id: "8128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Tagliavini"
+      performer: "Ingrid Sonnichsen"
+      person_id: "48303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Tagliavini"
+      performer: "Liz Sheridan"
+      person_id: "68144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anita Fitzgerald"
+      performer: "Mary Doyle"
+      person_id: "75711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John McGovern"
+      performer: "Michael M Ryan"
+      person_id: "78920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John McGovern"
+      performer: "Victor Raider Wexler"
+      person_id: "107223"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Marty Jacobs"
+      person_id: "75416"
+    - department: "design"
+      role: "make-up designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "Andrew Greenhut"
+      person_id: "4708"
+    - department: "design"
+      role: "costume designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Winkler"
+      person_id: "93268"
+  producers:
+    - role: "producer"
+      name: "Marand Productions"
+      person_id: "71970"
+    - role: "producer (in association with)"
+      name: "Rosemary Vuocolo"
+      person_id: "96311"
+  crew:
+    - role: "stage manager"
+      name: "Ingrid Sonnichsen"
+      person_id: "48303"
+    - role: "production stage manager"
+      name: "Michael Wieben"
+      person_id: "79290"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Best Friend (play)"
+  url: "https://en.wikipedia.org/wiki/Best_Friend_%28play%29"
+  pageid: 31779973
+  match_score: 13
+  summary: "Best Friend was a 1976 Broadway play written by Michael Sawyer that premiered at the Lyceum Theatre on October 19, 1976 and closed on October 23, 1976 after 8 performances."
+  plot: "It's a character study of a neurotic woman disrupting her friend's romance by falsely claiming to have a lesbian relationship with her."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Best Friend
 
 *Original play · opened 19 October 1976 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+Best Friend was a 1976 Broadway play written by Michael Sawyer that premiered at the Lyceum Theatre on October 19, 1976 and closed on October 23, 1976 after 8 performances.
 
 ## Run
 
@@ -34,8 +181,14 @@ sources:
 | Previewed from | — |
 | Closed | 1976-10-23 |
 | Performances | 8 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,10 +196,20 @@ sources:
 | --- | --- |
 | Anita Fitzgerald | Mary Doyle |
 | Carolyn Parsky | Barbara Baxley |
-| John McGovern | Michael M Ryan, Victor Raider Wexler |
-| Mary Tagliavini | Ingrid Sonnichsen, Liz Sheridan |
+| John McGovern | Victor Raider Wexler |
+| John McGovern | Michael M Ryan |
+| Mary Tagliavini | Ingrid Sonnichsen |
+| Mary Tagliavini | Liz Sheridan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,6 +243,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Michael Wieben |
 | stage manager | Ingrid Sonnichsen |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -88,17 +255,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Michael Sawyer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+It's a character study of a neurotic woman disrupting her friend's romance by falsely claiming to have a lesbian relationship with her.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Best Friend (play)](https://en.wikipedia.org/wiki/Best_Friend_%28play%29) (CC BY-SA).

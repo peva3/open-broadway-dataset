@@ -1,25 +1,315 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320042"
 title: "Footlights"
 slug: "footlights-1927"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1927-08-19"
-closing_date: "1927-09-24"
-preview_date: null
-performances: 43
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyric Theatre"
-  city: "New York"
-  id: "7358"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1927-08-19"
+  closing: "1927-09-24"
+counts:
+  previews: null
+  performances: 43
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyric Theatre (Broadway)"
+      city: "New York"
+      start: "1927-08-19"
+      end: "1927-09-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Estelle Flannigan"
+      performer: "Catherine Dixon"
+      person_id: "15357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billie McIntyre"
+      performer: "Doris Babb"
+      person_id: "24617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mugsie Mulligan"
+      performer: "Dorothy Livingston"
+      person_id: "25235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom"
+      performer: "Edward Shaw"
+      person_id: "28289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hazel Deane"
+      performer: "Ellalee Ruby"
+      person_id: "29889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Silvya Wimple"
+      performer: "Evelyn Eldridge"
+      person_id: "32861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cutie Fischbaum"
+      performer: "Evelyn Warcoux"
+      person_id: "33028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lola La Verne"
+      performer: "Frances Walker"
+      person_id: "34866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Bamper"
+      performer: "George Sweet"
+      person_id: "39454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucia Baccigaloupi"
+      performer: "Harriett Dixon"
+      person_id: "43614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meyer Schmidt"
+      performer: "Harry Denny"
+      person_id: "43905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Weston"
+      performer: "J Kent Thurber"
+      person_id: "49574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy Royal"
+      performer: "Jack Coyle"
+      person_id: "50162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Jack Wilson"
+      person_id: "50759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trilbie Jenkins"
+      performer: "Judy Gilmore"
+      person_id: "60784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Weenie De La Tour"
+      performer: "June Martin"
+      person_id: "61468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar Jennings"
+      performer: "Le Roi Operti"
+      person_id: "65439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeannie Grinkle"
+      performer: "Lenore Laurence"
+      person_id: "66011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eileen Olsen"
+      performer: "Lily Burton"
+      person_id: "67641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsie Quinn"
+      performer: "Lorraine Sherwood"
+      person_id: "68761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacob Perlstein"
+      performer: "Louis Sorin"
+      person_id: "69274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fawn Rosey"
+      performer: "Lulu Thorne"
+      person_id: "70219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria Lyttle"
+      performer: "Mae Cathcart"
+      person_id: "71519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cleo Patrick"
+      performer: "Nathalie Segal"
+      person_id: "83906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patsie Cohen"
+      performer: "Rita Krivett"
+      person_id: "93496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Violet Wilding"
+      performer: "Ruth Wheeler"
+      person_id: "97482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marigold Murphy"
+      performer: "Tiah Devitt"
+      person_id: "104876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rachel Murphy"
+      performer: "Vilma Walden"
+      person_id: "107369"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Harry Denny"
+      person_id: "43905"
+    - department: "music"
+      role: "musical director"
+      name: "Oscar Radin"
+      person_id: "86260"
+    - department: "music"
+      role: "orchestrator"
+      name: "Otto Drescher"
+      person_id: "86341"
+    - department: "direction"
+      role: "director"
+      name: "Bunny Weldon"
+      person_id: "13479"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "August Vimnera Studios"
+      person_id: "7677"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Footlights
@@ -34,8 +324,14 @@ sources:
 | Previewed from | — |
 | Closed | 1927-09-24 |
 | Performances | 43 |
-| Theatre | Lyric Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyric Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -70,7 +366,11 @@ sources:
 | Violet Wilding | Ruth Wheeler |
 | Weenie De La Tour | June Martin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -99,24 +399,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Roland Oliver |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

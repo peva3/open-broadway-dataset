@@ -1,30 +1,319 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4895"
 title: "A Grand Night for Singing"
 slug: "a-grand-night-for-singing-1993"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1993-11-17"
-closing_date: "1994-01-01"
-preview_date: null
-performances: 52
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Criterion Center Stage Right"
-  city: "New York"
-  id: "5271"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1993-11-17"
+  closing: "1994-01-01"
+counts:
+  previews: null
+  performances: 52
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Criterion Center Stage Right"
+      city: "New York"
+      start: "1993-11-17"
+      end: "1994-01-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Alyson Reed"
+      person_id: "4154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gregg Edelman"
+      person_id: "41933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "James Hindman"
+      person_id: "51652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jason Graae"
+      person_id: "53125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lynne Wintersteller"
+      person_id: "70522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Martin Vidnovic"
+      person_id: "75384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rebecca Eichenberger"
+      person_id: "91861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Victoria Clark"
+      person_id: "107276"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Fred Wells"
+      person_id: "36707"
+    - department: "music"
+      role: "orchestrator"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Eric Price"
+      person_id: "31229"
+    - department: "direction"
+      role: "roundabout director of planning and development"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "director"
+      name: "Walter Bobbie"
+      person_id: "108942"
+    - department: "design"
+      role: "hair designer"
+      name: "Antonio Soddu"
+      person_id: "6380"
+    - department: "design"
+      role: "assistant to the set designer"
+      name: "Dan Kuchar"
+      person_id: "20678"
+    - department: "design"
+      role: "assistant to sound designer"
+      name: "David Shapiro"
+      person_id: "22269"
+    - department: "design"
+      role: "assistant to the costume designer"
+      name: "Fabio Toblini"
+      person_id: "33355"
+    - department: "design"
+      role: "assistant to the lighting designer"
+      name: "John R Lasiter"
+      person_id: "58381"
+    - department: "design"
+      role: "costume designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "lighting designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "sound designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tony Walton"
+      person_id: "105987"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (by special arrangement with)"
+      name: "Steve Paul"
+      person_id: "101567"
+  crew:
+    - role: "production stage manager"
+      name: "Lori M Doyle"
+      person_id: "68648"
+  orchestra:
+    - instrument: "woodwinds"
+      performer: "Albert Regni"
+      person_id: "2209"
+      chair: null
+    - instrument: "cello"
+      performer: "Annabelle Hoffman"
+      person_id: "5755"
+      chair: null
+    - instrument: "harp"
+      performer: "Lise Nadeau"
+      person_id: "68076"
+      chair: null
+    - instrument: "percussion"
+      performer: "Susan Evans"
+      person_id: "102083"
+      chair: null
+    - instrument: "bass"
+      performer: "William Ellison"
+      person_id: "110568"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1993-10-17"
+  last_week: "1994-01-02"
+  weeks: 12
+  total_gross: 1079709
+  total_attendance: 39389
+  total_performances: 52
+  average_ticket: 27.41
+  average_capacity_pct: 84.7
+  best_week: "1993-12-05"
+  best_week_gross: 112464
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1993-10-17"
+      gross: 79623
+      attendance: 3273
+      capacity_pct: 93.7
+      performances: 0
+    - week: "1993-10-24"
+      gross: 100741
+      attendance: 3952
+      capacity_pct: 99.0
+      performances: 0
+    - week: "1993-10-31"
+      gross: 99763
+      attendance: 3545
+      capacity_pct: 88.8
+      performances: 0
+    - week: "1993-11-07"
+      gross: 104998
+      attendance: 3458
+      capacity_pct: 86.62
+      performances: 0
+    - week: "1993-11-14"
+      gross: 104026
+      attendance: 3618
+      capacity_pct: 90.63
+      performances: 0
+    - week: "1993-11-21"
+      gross: 97336
+      attendance: 3224
+      capacity_pct: 80.76
+      performances: 6
+    - week: "1993-11-28"
+      gross: 98863
+      attendance: 3298
+      capacity_pct: 82.62
+      performances: 8
+    - week: "1993-12-05"
+      gross: 112464
+      attendance: 3653
+      capacity_pct: 91.51
+      performances: 8
+    - week: "1993-12-12"
+      gross: 102732
+      attendance: 2797
+      capacity_pct: 70.07
+      performances: 8
+    - week: "1993-12-19"
+      gross: 76261
+      attendance: 2938
+      capacity_pct: 73.6
+      performances: 8
+    - week: "1993-12-26"
+      gross: 37583
+      attendance: 2168
+      capacity_pct: 72.41
+      performances: 6
+    - week: "1994-01-02"
+      gross: 65319
+      attendance: 3465
+      capacity_pct: 86.8
+      performances: 8
+wikipedia:
+  title: "A Grand Night for Singing"
+  url: "https://en.wikipedia.org/wiki/A_Grand_Night_for_Singing"
+  pageid: 9897061
+  match_score: 9
+  summary: "A Grand Night for Singing is a musical revue showcasing the music of Richard Rodgers and the lyrics of Oscar Hammerstein II.   The show had an original cabaret production and a subsequent Broadway engagement where it was nominated for two Tony® Awards.\nFeaturing songs from Carousel, Oklahoma!, The King and I, South Pacific, Cinderella, The Sound of Music, Allegro, Me and Juliet, State Fair, Pipe Dream and Flower Drum Song, it originally was presented at Rainbow & Stars, the cabaret venue at The Rainbow Room restaurant atop Rockefeller Center.\nThe original production titled, \"A Grand Night For Singing!  The Rodgers & Hammerstein Revue Celebrating the 50th Anniversary of their Historic Collaboration,\" (www.AGrandNightForSinging.com) ran for 1 preview plus 60 performances from March 2, 1993 to April 10, 1993 at Rainbow & Stars where The New York Times called the show a \"radiant new revue\" and a \"musical masterstroke.\"  This original production starred Victoria Clark, Jason Graae, Martin Vidnovic, Lynne Wintersteller, and Karen Ziemba with musical direction by Fred Wells and direction by Walter Bobbie.  It was part of a ten year series of musical revues conceived and produced by …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # A Grand Night for Singing
 
 *Original revue · opened 17 November 1993 at the Criterion Center Stage Right, New York*
+
+## Summary
+
+A Grand Night for Singing is a musical revue showcasing the music of Richard Rodgers and the lyrics of Oscar Hammerstein II.   The show had an original cabaret production and a subsequent Broadway engagement where it was nominated for two Tony® Awards.
+Featuring songs from Carousel, Oklahoma!, The King and I, South Pacific, Cinderella, The Sound of Music, Allegro, Me and Juliet, State Fair, Pipe Dream and Flower Drum Song, it originally was presented at Rainbow & Stars, the cabaret venue at The Rainbow Room restaurant atop Rockefeller Center.
+The original production titled, "A Grand Night For Singing!  The Rodgers & Hammerstein Revue Celebrating the 50th Anniversary of their Historic Collaboration," (www.AGrandNightForSinging.com) ran for 1 preview plus 60 performances from March 2, 1993 to April 10, 1993 at Rainbow & Stars where The New York Times called the show a "radiant new revue" and a "musical masterstroke."  This original production starred Victoria Clark, Jason Graae, Martin Vidnovic, Lynne Wintersteller, and Karen Ziemba with musical direction by Fred Wells and direction by Walter Bobbie.  It was part of a ten year series of musical revues conceived and produced by …
 
 ## Run
 
@@ -34,16 +323,33 @@ sources:
 | Previewed from | — |
 | Closed | 1994-01-01 |
 | Performances | 52 |
-| Theatre | Criterion Center Stage Right |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Criterion Center Stage Right, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Alyson Reed, Gregg Edelman, James Hindman, Jason Graae, Lynne Wintersteller, Martin Vidnovic, Rebecca Eichenberger, Victoria Clark |
+| Performer | Victoria Clark |
+| Performer | Alyson Reed |
+| Performer | Gregg Edelman |
+| Performer | James Hindman |
+| Performer | Jason Graae |
+| Performer | Lynne Wintersteller |
+| Performer | Martin Vidnovic |
+| Performer | Rebecca Eichenberger |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -115,16 +421,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 1993-10-17 |
+| Last report | 1994-01-02 |
+| Total gross | $1,079,709 |
+| Paid attendance | 39,389 |
+| Reported performances | 52 |
+| Average ticket | $27.41 |
+| Average capacity | 84.7% |
+| Best week | 1993-12-05 · $112,464 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Grand Night for Singing](https://en.wikipedia.org/wiki/A_Grand_Night_for_Singing) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

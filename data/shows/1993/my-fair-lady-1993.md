@@ -1,30 +1,514 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6145"
 title: "My Fair Lady"
 slug: "my-fair-lady-1993"
+aliases:
+  - "Mi bella dama (Spanish title)"
 show_type: "musical"
 production_type: "revival"
-opening_date: "1993-12-09"
-closing_date: "1994-05-01"
-preview_date: null
-performances: 165
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Virginia Theatre"
-  city: "New York"
-  id: "7020"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1993-12-09"
+  closing: "1994-05-01"
+counts:
+  previews: null
+  performances: 165
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Virginia Theatre"
+      city: "New York"
+      start: "1993-12-09"
+      end: "1994-05-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble/Other Roles"
+      performer: "Alexander de+Jong"
+      person_id: "2731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alexander deJong"
+      person_id: "2732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Footman"
+      performer: "Ben George"
+      person_id: "9188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Bystander"
+      performer: "Bill Ullman"
+      person_id: "11309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bruce Moore"
+      person_id: "13222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Corinne MelanÃ§on"
+      person_id: "19777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Higgins"
+      performer: "Dolores Sutton"
+      person_id: "23838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edwardyne Cowan"
+      person_id: "28413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Pearce"
+      performer: "Glynis Bell"
+      person_id: "41177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zoltan Karpathy"
+      performer: "James Young"
+      person_id: "52320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Jamie MacKenzie"
+      person_id: "52355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Boxington"
+      performer: "Jeffrey Wilkins"
+      person_id: "54369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Scott"
+      person_id: "58522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Vincent Leggio"
+      person_id: "58738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfred P. Doolittle"
+      performer: "Julian Holloway"
+      person_id: "61079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Laurie Crochet"
+      person_id: "65178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lisa Merrill McCord"
+      person_id: "68031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Marilyn Kay Huelsman"
+      person_id: "73850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Marnee Hollis"
+      person_id: "74907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Meg Tolin"
+      person_id: "77949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eliza Doolittle"
+      performer: "Melissa Errico"
+      person_id: "78097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Gerhart"
+      person_id: "78692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jamie"
+      performer: "Michael J Farina"
+      person_id: "78789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Newton Cole"
+      person_id: "84499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Patti Karr"
+      person_id: "87352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Pickering"
+      performer: "Paxton Whitehead"
+      person_id: "88339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Rebecca Downing"
+      person_id: "91859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Higgins"
+      performer: "Richard Chamberlain"
+      person_id: "92591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freddy Eynsford-Hill"
+      performer: "Robert Sella"
+      person_id: "94792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Ron Schwinn"
+      person_id: "95685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sue Delano"
+      person_id: "101916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Tom Kosis"
+      person_id: "105474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Wendy Oliver"
+      person_id: "109703"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "music"
+      role: "musical director"
+      name: "Jack Lee"
+      person_id: "50412"
+    - department: "direction"
+      role: "choreographer"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "director"
+      name: "Howard Davies"
+      person_id: "47389"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Newton Cole"
+      person_id: "84499"
+    - department: "design"
+      role: "lighting designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "costume designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ralph Koltai"
+      person_id: "91100"
+  producers:
+    - role: "associate producer"
+      name: "Alecia Parker"
+      person_id: "2406"
+    - role: "producer"
+      name: "Fran Weissler"
+      person_id: "34502"
+    - role: "producer (in association with)"
+      name: "Martin Rabbett"
+      person_id: "75339"
+  crew:
+    - role: "assistant stage manager"
+      name: "James Bernardi"
+      person_id: "51218"
+    - role: "production stage manager"
+      name: "Maureen F Gibson"
+      person_id: "77067"
+    - role: "stage manager"
+      name: "Peter Wolf"
+      person_id: "89484"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1993-11-28"
+  last_week: "1994-05-01"
+  weeks: 23
+  total_gross: 9988451
+  total_attendance: 196001
+  total_performances: 165
+  average_ticket: 50.96
+  average_capacity_pct: 88.0
+  best_week: "1994-01-02"
+  best_week_gross: 572260
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1993-11-28"
+      gross: 349157
+      attendance: 6211
+      capacity_pct: 100.75
+      performances: 0
+    - week: "1993-12-05"
+      gross: 478610
+      attendance: 9281
+      capacity_pct: 94.09
+      performances: 0
+    - week: "1993-12-12"
+      gross: 450268
+      attendance: 9600
+      capacity_pct: 97.32
+      performances: 5
+    - week: "1993-12-19"
+      gross: 481658
+      attendance: 9784
+      capacity_pct: 99.19
+      performances: 8
+    - week: "1993-12-26"
+      gross: 528485
+      attendance: 9743
+      capacity_pct: 98.77
+      performances: 8
+    - week: "1994-01-02"
+      gross: 572260
+      attendance: 9944
+      capacity_pct: 100.81
+      performances: 8
+    - week: "1994-01-09"
+      gross: 531296
+      attendance: 9794
+      capacity_pct: 99.29
+      performances: 8
+    - week: "1994-01-16"
+      gross: 485261
+      attendance: 9179
+      capacity_pct: 93.06
+      performances: 8
+    - week: "1994-01-23"
+      gross: 470788
+      attendance: 8686
+      capacity_pct: 88.06
+      performances: 8
+    - week: "1994-01-30"
+      gross: 457947
+      attendance: 8791
+      capacity_pct: 89.12
+      performances: 8
+    - week: "1994-02-06"
+      gross: 442544
+      attendance: 9230
+      capacity_pct: 93.57
+      performances: 8
+    - week: "1994-02-13"
+      gross: 429654
+      attendance: 8171
+      capacity_pct: 82.84
+      performances: 8
+    - week: "1994-02-20"
+      gross: 450337
+      attendance: 8694
+      capacity_pct: 88.14
+      performances: 8
+    - week: "1994-02-27"
+      gross: 451219
+      attendance: 8704
+      capacity_pct: 88.24
+      performances: 8
+    - week: "1994-03-06"
+      gross: 406168
+      attendance: 8028
+      capacity_pct: 81.39
+      performances: 8
+    - week: "1994-03-13"
+      gross: 430151
+      attendance: 8554
+      capacity_pct: 86.72
+      performances: 8
+    - week: "1994-03-20"
+      gross: 451616
+      attendance: 8922
+      capacity_pct: 90.45
+      performances: 8
+    - week: "1994-03-27"
+      gross: 483122
+      attendance: 9284
+      capacity_pct: 94.12
+      performances: 8
+    - week: "1994-04-03"
+      gross: 557636
+      attendance: 9918
+      capacity_pct: 100.55
+      performances: 8
+    - week: "1994-04-10"
+      gross: 329874
+      attendance: 7887
+      capacity_pct: 79.96
+      performances: 8
+    - week: "1994-04-17"
+      gross: 251279
+      attendance: 5905
+      capacity_pct: 59.86
+      performances: 8
+    - week: "1994-04-24"
+      gross: 286208
+      attendance: 6476
+      capacity_pct: 65.65
+      performances: 8
+    - week: "1994-05-01"
+      gross: 212913
+      attendance: 5215
+      capacity_pct: 52.87
+      performances: 8
+wikipedia:
+  title: "My Fair Lady"
+  url: "https://en.wikipedia.org/wiki/My_Fair_Lady"
+  pageid: 19027
+  match_score: 7
+  summary: "My Fair Lady is a musical with a book and lyrics by Alan Jay Lerner and music by Frederick Loewe. The story, based on George Bernard Shaw's 1913 play Pygmalion and on the 1938 film adaptation of the play, concerns Eliza Doolittle, a Cockney flower girl who takes speech lessons from professor Henry Higgins, a phonetician, so that she may pass as a lady. Despite his cynical nature and difficulty understanding women, Higgins grows attached to her.\nThe musical's 1956 Broadway production was a notable critical and popular success, winning six Tony Awards, including Best Musical. It set a record for the longest run of any musical on Broadway up to that time and was followed by a hit London production. Rex Harrison and Julie Andrews starred in both productions. Many revivals have followed, and the 1964 film version won the Academy Award for Best Picture."
+  plot: "In Edwardian London, Eliza Doolittle is a flower girl with a thick Cockney accent. The noted phonetician Professor Henry Higgins encounters Eliza at Covent Garden and laments the vulgarity of her dialect (\"Why Can't the English?\"). Higgins also meets Colonel Pickering, another linguist, and invites him to stay as his houseguest. Eliza and her friends wonder what it would be like to live a comfortable life (\"Wouldn't It Be Loverly?\").\nEliza's dustman father, Alfred P. Doolittle, stops by the next morning searching for money for a drink (\"With a Little Bit of Luck\"). Soon after, Eliza comes to Higgins's house, seeking elocution lessons so that she can get a job as an assistant in a florist's shop. Higgins wagers Pickering that, within six months, by teaching Eliza to speak properly, he will enable her to pass for a proper lady.\nEliza becomes part of Higgins's household. Though Higgins sees himself as a kindhearted man who merely cannot get along with women (\"I'm an Ordinary Man\"), to others he appears self-absorbed and misogynistic. Eliza endures Higgins's tyrannical speech tutoring. Frustrated, she dreams of different ways to kill him (\"Just You Wait\"). Higgins's servants lament the stressful atmosphere (\"The Servants' Chorus\").\nJust as Higgins is about to give up on her, Eliza suddenly recites one of her diction exercises in perfect upper-class style (\"The Rain in Spain\"). Though Mrs Pearce, the housekeeper, insists that Eliza go to bed, she declares she is too excited to sleep (\"I Could Have Danced All Night\").\nFor her first public tryout, Higgins takes Eliza to his mother's box at Ascot Racecourse (\"Ascot Gavotte\"). Though Eliza shocks everyone when she forgets herself while watching a race and reverts to foul language, she does capture the heart of Freddy Eynsford-Hill. Freddy calls on Eliza that evening, and he declares that he will wait for her in the street outside Higgins' house (\"On the Street Where You Live\").\nEliza's final test requires her to pass as a lady at the Embassy Ball. After more weeks of preparation, she is ready. (\"Eliza's Entrance\"). All the ladies and gentlemen at the ball admire her, and the Queen of Transylvania invites her to dance with the prince (\"Embassy Waltz\"). A Hungarian phonetician, Zoltan Karpathy, attempts to discover Eliza's origins. Higgins allows Karpathy to dance with Eliza.\n\nThe ball is a success; Karpathy has declared Eliza to be a Hungarian princess. Pickering and Higgins revel in their triumph (\"You Did It\"), failing to pay attention to Eliza. Eliza is insulted at receiving no credit for her success, packing up and leaving the Higgins house. As she leaves she finds Freddy, who begins to tell her how much he loves her, but she tells him that she has heard enough words; if he really loves her, he should show it (\"Show Me\").\nEliza and Freddy return to Covent Garden but she finds she no longer feels at home there. Her father is there as well, and he tells her that he has received a surprise bequest from an American millionaire, which has raised him to middle-class respectability, and now must marry his lover. Doolittle and his friends have one last spree before the wedding (\"Get Me to the Church on Time\").\nHiggins awakens the next morning. He finds himself out of sorts without Eliza. He wonders why she left after the triumph at the ball and concludes that men (especially himself) are far superior to women (\"A Hymn to Him\"). Col. Pickering is concerned about Eliza's well-being, calling the police as well as contacting an old chum he believes will help them track her down.\nHiggins despondently visits his mother's house, where he finds Eliza. Eliza declares she no longer needs Higgins (\"Without You\"). As Higgins walks home, he realizes he's grown attached to Eliza (\"I've Grown Accustomed to Her Face\"). At home, he sentimentally reviews the recording he made the day Eliza first came to him for lessons, hearing his own harsh words. Eliza suddenly appears in his home. In suppressed joy at …"
+  awards_text: "Sources: BroadwayWorld TheatreWorldAwards DramaCritics.org\n\nSources: BroadwayWorld Drama Desk\n\nSource: Olivier Awards\n\nSource: BroadwayWorld\n\nSource: Drama Desk\n\nSource: Olivier Awards"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # My Fair Lady
 
 *Revival musical · opened 09 December 1993 at the Virginia Theatre, New York*
+
+## Summary
+
+My Fair Lady is a musical with a book and lyrics by Alan Jay Lerner and music by Frederick Loewe. The story, based on George Bernard Shaw's 1913 play Pygmalion and on the 1938 film adaptation of the play, concerns Eliza Doolittle, a Cockney flower girl who takes speech lessons from professor Henry Higgins, a phonetician, so that she may pass as a lady. Despite his cynical nature and difficulty understanding women, Higgins grows attached to her.
+The musical's 1956 Broadway production was a notable critical and popular success, winning six Tony Awards, including Best Musical. It set a record for the longest run of any musical on Broadway up to that time and was followed by a hit London production. Rex Harrison and Julie Andrews starred in both productions. Many revivals have followed, and the 1964 film version won the Academy Award for Best Picture.
 
 ## Run
 
@@ -34,8 +518,14 @@ sources:
 | Previewed from | — |
 | Closed | 1994-05-01 |
 | Performances | 165 |
-| Theatre | Virginia Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Virginia Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,8 +535,21 @@ sources:
 | Another Bystander | Bill Ullman |
 | Colonel Pickering | Paxton Whitehead |
 | Eliza Doolittle | Melissa Errico |
-| Ensemble | Alexander deJong, Bruce Moore, Corinne MelanÃ§on, Edwardyne Cowan, John Vincent Leggio, Lisa Merrill McCord, Michael Gerhart, Patti Karr, Sue Delano |
-| Ensemble/Other Roles | Alexander de+Jong, Jamie MacKenzie, Laurie Crochet, Marnee Hollis, Rebecca Downing, Tom Kosis |
+| Ensemble | Sue Delano |
+| Ensemble | Bruce Moore |
+| Ensemble | Corinne MelanÃ§on |
+| Ensemble | Alexander deJong |
+| Ensemble | Edwardyne Cowan |
+| Ensemble | John Vincent Leggio |
+| Ensemble | Lisa Merrill McCord |
+| Ensemble | Michael Gerhart |
+| Ensemble | Patti Karr |
+| Ensemble/Other Roles | Tom Kosis |
+| Ensemble/Other Roles | Alexander de+Jong |
+| Ensemble/Other Roles | Jamie MacKenzie |
+| Ensemble/Other Roles | Laurie Crochet |
+| Ensemble/Other Roles | Marnee Hollis |
+| Ensemble/Other Roles | Rebecca Downing |
 | Footman | Ben George |
 | Freddy Eynsford-Hill | Robert Sella |
 | Henry Higgins | Richard Chamberlain |
@@ -54,12 +557,19 @@ sources:
 | Lord Boxington | Jeffrey Wilkins |
 | Mrs. Higgins | Dolores Sutton |
 | Mrs. Pearce | Glynis Bell |
-| Performer | John Scott, Newton Cole, Wendy Oliver |
+| Performer | Wendy Oliver |
+| Performer | John Scott |
+| Performer | Newton Cole |
 | Policeman | Ron Schwinn |
-| Servant | Marilyn Kay Huelsman, Meg Tolin |
+| Servant | Marilyn Kay Huelsman |
+| Servant | Meg Tolin |
 | Zoltan Karpathy | James Young |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -109,6 +619,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Maureen F Gibson |
 | stage manager | Peter Wolf |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -120,17 +634,57 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on play) | George Bernard Shaw |
 | technical supervisor | Arthur Siccardi |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 23 |
+| First report | 1993-11-28 |
+| Last report | 1994-05-01 |
+| Total gross | $9,988,451 |
+| Paid attendance | 196,001 |
+| Reported performances | 165 |
+| Average ticket | $50.96 |
+| Average capacity | 88.0% |
+| Best week | 1994-01-02 · $572,260 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In Edwardian London, Eliza Doolittle is a flower girl with a thick Cockney accent. The noted phonetician Professor Henry Higgins encounters Eliza at Covent Garden and laments the vulgarity of her dialect ("Why Can't the English?"). Higgins also meets Colonel Pickering, another linguist, and invites him to stay as his houseguest. Eliza and her friends wonder what it would be like to live a comfortable life ("Wouldn't It Be Loverly?").
+Eliza's dustman father, Alfred P. Doolittle, stops by the next morning searching for money for a drink ("With a Little Bit of Luck"). Soon after, Eliza comes to Higgins's house, seeking elocution lessons so that she can get a job as an assistant in a florist's shop. Higgins wagers Pickering that, within six months, by teaching Eliza to speak properly, he will enable her to pass for a proper lady.
+Eliza becomes part of Higgins's household. Though Higgins sees himself as a kindhearted man who merely cannot get along with women ("I'm an Ordinary Man"), to others he appears self-absorbed and misogynistic. Eliza endures Higgins's tyrannical speech tutoring. Frustrated, she dreams of different ways to kill him ("Just You Wait"). Higgins's servants lament the stressful atmosphere ("The Servants' Chorus").
+Just as Higgins is about to give up on her, Eliza suddenly recites one of her diction exercises in perfect upper-class style ("The Rain in Spain"). Though Mrs Pearce, the housekeeper, insists that Eliza go to bed, she declares she is too excited to sleep ("I Could Have Danced All Night").
+For her first public tryout, Higgins takes Eliza to his mother's box at Ascot Racecourse ("Ascot Gavotte"). Though Eliza shocks everyone when she forgets herself while watching a race and reverts to foul language, she does capture the heart of Freddy Eynsford-Hill. Freddy calls on Eliza that evening, and he declares that he will wait for her in the street outside Higgins' house ("On the Street Where You Live").
+Eliza's final test requires her to pass as a lady at the Embassy Ball. After more weeks of preparation, she is ready. ("Eliza's Entrance"). All the ladies and gentlemen at the ball admire her, and the Queen of Transylvania invites her to dance with the prince ("Embassy Waltz"). A Hungarian phonetician, Zoltan Karpathy, attempts to discover Eliza's origins. Higgins allows Karpathy to dance with Eliza.
+
+The ball is a success; Karpathy has declared Eliza to be a Hungarian princess. Pickering and Higgins revel in their triumph ("You Did It"), failing to pay attention to Eliza. Eliza is insulted at receiving no credit for her success, packing up and leaving the Higgins house. As she leaves she finds Freddy, who begins to tell her how much he loves her, but she tells him that she has heard enough words; if he really loves her, he should show it ("Show Me").
+Eliza and Freddy return to Covent Garden but she finds she no longer feels at home there. Her father is there as well, and he tells her that he has received a surprise bequest from an American millionaire, which has raised him to middle-class respectability, and now must marry his lover. Doolittle and his friends have one last spree before the wedding ("Get Me to the Church on Time").
+Higgins awakens the next morning. He finds himself out of sorts without Eliza. He wonders why she left after the triumph at the ball and concludes that men (especially himself) are far superior to women ("A Hymn to Him"). Col. Pickering is concerned about Eliza's well-being, calling the police as well as contacting an old chum he believes will help them track her down.
+Higgins despondently visits his mother's house, where he finds Eliza. Eliza declares she no longer needs Higgins ("Without You"). As Higgins walks home, he realizes he's grown attached to Eliza ("I've Grown Accustomed to Her Face"). At home, he sentimentally reviews the recording he made the day Eliza first came to him for lessons, hearing his own harsh words. Eliza suddenly appears in his home. In suppressed joy at …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [My Fair Lady](https://en.wikipedia.org/wiki/My_Fair_Lady) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

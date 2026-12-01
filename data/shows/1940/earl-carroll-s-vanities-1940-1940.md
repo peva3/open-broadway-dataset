@@ -1,25 +1,551 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4360"
 title: "Earl Carroll's Vanities [1940]"
 slug: "earl-carroll-s-vanities-1940-1940"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1940-01-13"
-closing_date: null
-preview_date: null
-performances: 25
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "St. James Theatre"
-  city: "New York"
-  id: "5077"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1940-01-13"
+  closing: null
+counts:
+  previews: null
+  performances: 25
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "St. James Theatre (Broadway)"
+      city: "New York"
+      start: "1940-01-13"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ann Adams"
+      person_id: "5181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ann Lynne"
+      person_id: "5344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Anne Callahan"
+      person_id: "5787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Babe Westerlund"
+      person_id: "8033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "\"i\" Barbara Walters"
+      person_id: "8412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bebe Porter"
+      person_id: "8958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Beryl Wallace"
+      person_id: "10131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Betty Stuart"
+      person_id: "10827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bonnie Kildare"
+      person_id: "12424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carolyn Crumley"
+      person_id: "14996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Clarence Loe"
+      person_id: "18632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dale Wells"
+      person_id: "20548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dale Wentworth"
+      person_id: "20549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Diana Mumby"
+      person_id: "23307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dolores Loesch"
+      person_id: "23816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Don Milheim"
+      person_id: "24046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothe Small"
+      person_id: "24789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy Barrett"
+      person_id: "24856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Florence Cubitt"
+      person_id: "33993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gary Stone"
+      person_id: "37774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gwynne Norys"
+      person_id: "42476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Harriet Bennett"
+      person_id: "43510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Herbert Adams"
+      person_id: "46511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Janet Atwater"
+      person_id: "52828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jean Carroll"
+      person_id: "53468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jeanne Francis"
+      person_id: "53973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jerry Lester"
+      person_id: "54965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Johnny Woods"
+      person_id: "58982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joy Barlow"
+      person_id: "60434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Katherine Grey"
+      person_id: "62266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kathleen Barclay"
+      person_id: "62439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kay Pines"
+      person_id: "62876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lanita Smith"
+      person_id: "64600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lela Moore"
+      person_id: "65875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lillian Girard"
+      person_id: "67382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lola Patten"
+      person_id: "68437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lorraine Gresh"
+      person_id: "68730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Louise Wohl"
+      person_id: "69663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Madeline Elliott"
+      person_id: "71309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marna Stansell"
+      person_id: "74905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mary Daniels"
+      person_id: "75695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mary Lou Bennett"
+      person_id: "76001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marylyn Stewart"
+      person_id: "76405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Meriam Weller"
+      person_id: "78249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael Lamberti"
+      person_id: "78872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mildred Morris"
+      person_id: "79833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mira Nirska"
+      person_id: "80356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Muriel Barr"
+      person_id: "82894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Norman Lawrence"
+      person_id: "85433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Patricia Lee"
+      person_id: "87033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Puddy Smith"
+      person_id: "90473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Roberta Lee"
+      person_id: "95065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rose Heitner"
+      person_id: "96123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rosemary Randall"
+      person_id: "96301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Susan Miller"
+      person_id: "102148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Susanne Jeanne"
+      person_id: "102246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Three Nonchalants"
+      person_id: "103938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Virginia Maples"
+      person_id: "107952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Walter Norris"
+      person_id: "109232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ygor and Tanya"
+      person_id: "112272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Yolande Donlan"
+      person_id: "112299"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Charles Rosoff"
+      person_id: "16914"
+    - department: "music"
+      role: "lyricist"
+      name: "Dorcas Cochran"
+      person_id: "24563"
+    - department: "music"
+      role: "musical director"
+      name: "Lionel Newman"
+      person_id: "67927"
+    - department: "direction"
+      role: "director"
+      name: "Earl Carroll"
+      person_id: "26358"
+    - department: "direction"
+      role: "choreographer"
+      name: "Eddie Prinz"
+      person_id: "26801"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jean Le Seyeux"
+      person_id: "53624"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Earl Carroll's Vanities [1940]
@@ -34,16 +560,87 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 25 |
-| Theatre | St. James Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | St. James Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | "i" Barbara Walters, Ann Adams, Ann Lynne, Anne Callahan, Babe Westerlund, Bebe Porter, Beryl Wallace, Betty Stuart, Bonnie Kildare, Carolyn Crumley, Clarence Loe, Dale Wells, Dale Wentworth, Diana Mumby, Dolores Loesch, Don Milheim, Dorothe Small, Dorothy Barrett, Florence Cubitt, Gary Stone, Gwynne Norys, Harriet Bennett, Herbert Adams, Janet Atwater, Jean Carroll, Jeanne Francis, Jerry Lester, Johnny Woods, Joy Barlow, Katherine Grey, Kathleen Barclay, Kay Pines, Lanita Smith, Lela Moore, Lillian Girard, Lola Patten, Lorraine Gresh, Louise Wohl, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Madeline Elliott, Marna Stansell, Mary Daniels, Mary Lou Bennett, Marylyn Stewart, Meriam Weller, Michael Lamberti, Mildred Morris, Mira Nirska, Muriel Barr, Norman Lawrence, Patricia Lee, Puddy Smith, Roberta Lee, Rose Heitner, Rosemary Randall, Susan Miller, Susanne Jeanne, The Three Nonchalants, Virginia Maples, Walter Norris, Ygor and Tanya, Yolande Donlan |
+| Performer | Beryl Wallace |
+| Performer | Susan Miller |
+| Performer | Susanne Jeanne |
+| Performer | The Three Nonchalants |
+| Performer | Virginia Maples |
+| Performer | Betty Stuart |
+| Performer | Walter Norris |
+| Performer | Ygor and Tanya |
+| Performer | Yolande Donlan |
+| Performer | Bonnie Kildare |
+| Performer | Carolyn Crumley |
+| Performer | Clarence Loe |
+| Performer | Dale Wells |
+| Performer | Dale Wentworth |
+| Performer | Diana Mumby |
+| Performer | Dolores Loesch |
+| Performer | Don Milheim |
+| Performer | Dorothe Small |
+| Performer | Dorothy Barrett |
+| Performer | Florence Cubitt |
+| Performer | Gary Stone |
+| Performer | Gwynne Norys |
+| Performer | Harriet Bennett |
+| Performer | Herbert Adams |
+| Performer | Ann Adams |
+| Performer | Janet Atwater |
+| Performer | Ann Lynne |
+| Performer | Jean Carroll |
+| Performer | Jeanne Francis |
+| Performer | Jerry Lester |
+| Performer | Anne Callahan |
+| Performer | Johnny Woods |
+| Performer | Joy Barlow |
+| Performer | Katherine Grey |
+| Performer | Kathleen Barclay |
+| Performer | Kay Pines |
+| Performer | Lanita Smith |
+| Performer | Lela Moore |
+| Performer | Lillian Girard |
+| Performer | Lola Patten |
+| Performer | Lorraine Gresh |
+| Performer | Louise Wohl |
+| Performer | Madeline Elliott |
+| Performer | Marna Stansell |
+| Performer | Mary Daniels |
+| Performer | Mary Lou Bennett |
+| Performer | Marylyn Stewart |
+| Performer | Meriam Weller |
+| Performer | Michael Lamberti |
+| Performer | Mildred Morris |
+| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | Babe Westerlund |
+| Performer | Mira Nirska |
+| Performer | Muriel Barr |
+| Performer | "i" Barbara Walters |
+| Performer | Norman Lawrence |
+| Performer | Patricia Lee |
+| Performer | Bebe Porter |
+| Performer | Puddy Smith |
+| Performer | Roberta Lee |
+| Performer | Rose Heitner |
+| Performer | Rosemary Randall |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -66,25 +663,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Jean Le Seyeux |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | music (additional) | Peter De Rose |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

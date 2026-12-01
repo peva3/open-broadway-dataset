@@ -1,31 +1,367 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6723"
 title: "Portofino"
 slug: "portofino-1958"
+aliases:
+  - "Asleep, My Love? (working title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1958-02-21"
-closing_date: "1958-02-22"
-preview_date: null
-performances: 3
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Adelphi Theatre"
-  city: "London"
-  id: "5006"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1958-02-21"
+  closing: "1958-02-22"
+counts:
+  previews: null
+  performances: 3
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Adelphi Theatre"
+        city: "London"
+        start: "1958-02-21"
+        end: "1958-02-22"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Dancer"
+      performer: "Barbara Richman"
+      person_id: "8364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Bill Ryan"
+      person_id: "11263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Charles Aschmann"
+      person_id: "15908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tullio"
+      performer: "Darryl Richard"
+      person_id: "21347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tullio"
+      performer: "Darryl Richards"
+      person_id: "21348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Diki Lerner"
+      person_id: "23576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicky"
+      performer: "Georges Guétary"
+      person_id: "39660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Gerrie Still"
+      person_id: "40090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Harvey Jung"
+      person_id: "44577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kitty"
+      performer: "Helen Gallagher"
+      person_id: "45199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Hilbert Rapp"
+      person_id: "46967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "James Kirby"
+      person_id: "51755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angela"
+      performer: "Jan Chaney"
+      person_id: "52383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jim Fullerton"
+      person_id: "55481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "John Foster"
+      person_id: "57476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joy Lynne Sica"
+      person_id: "60457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joy Marlene"
+      person_id: "60458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Karen Sargent"
+      person_id: "61831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Kenley Hammond"
+      person_id: "63271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Leslie Snow"
+      person_id: "66767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Louise Pearl"
+      person_id: "69575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lynne Stuart"
+      person_id: "70518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Marvin Goodis"
+      person_id: "75465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Mitchell May"
+      person_id: "81204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Pat Tolson"
+      person_id: "86875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Patricia Greenwood"
+      person_id: "86995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Patricia White"
+      person_id: "87126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Padre"
+      performer: "Robert Strauss"
+      person_id: "94857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Roy Palmer"
+      person_id: "96596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sally Wile"
+      person_id: "98001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sari Clymas"
+      person_id: "98836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Stuart Fleming"
+      person_id: "101826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Tom Hestor"
+      person_id: "105439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandro"
+      performer: "Wallace Eley"
+      person_id: "108819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tavern Keeper"
+      performer: "Webb Tilton"
+      person_id: "109635"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist (additional)"
+      name: "Sheldon Harnick"
+      person_id: "99680"
+  producers: []
+  crew:
+    - role: "production stage manager"
+      name: "Jerry Leider"
+      person_id: "54964"
+    - role: "stage manager"
+      name: "\"ii\" Morgan James"
+      person_id: "81798"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Portofino (musical)"
+  url: "https://en.wikipedia.org/wiki/Portofino_%28musical%29"
+  pageid: 10055271
+  match_score: 13
+  summary: "Portofino is a musical with a book by Richard Ney (who also served as producer), lyrics by Ney and Sheldon Harnick, and music by Louis Bellson and Will Irwin.\nIn his book on Broadway, The Season, William Goldman described its growing pains similarly to Buttrio Square and Breakfast at Tiffany's.\nSet in a piazza in the Italian resort town of Portofino, the plot involves auto-racing duke Nicky; his Texan rival Kitty; his granddaughter Angela, a practicing witch; the local padre; and his look-alike Guido, an emissary from the devil.\nWhen critics crucified the show during its Philadelphia tryout, Ney, the producer, left it to the cast to decide if they should continue to New York City, they voted to continue.\nThe Broadway production, directed by Karl Genus and choreographed by Charles Weidman and Ray Harrison with lighting by Lee Watson, opened on February 21, 1958, at the Adelphi Theatre, where it ran for three performances. The cast included Georges Guétary as Nicky, Helen Gallagher as Kitty, Jan Chaney as Angela, and Robert Strauss as both the padre and Guido. Its overall reception was poor."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Portofino
 
 *Original musical · opened 21 February 1958 at the Adelphi Theatre, London*
+
+## Summary
+
+Portofino is a musical with a book by Richard Ney (who also served as producer), lyrics by Ney and Sheldon Harnick, and music by Louis Bellson and Will Irwin.
+In his book on Broadway, The Season, William Goldman described its growing pains similarly to Buttrio Square and Breakfast at Tiffany's.
+Set in a piazza in the Italian resort town of Portofino, the plot involves auto-racing duke Nicky; his Texan rival Kitty; his granddaughter Angela, a practicing witch; the local padre; and his look-alike Guido, an emissary from the devil.
+When critics crucified the show during its Philadelphia tryout, Ney, the producer, left it to the cast to decide if they should continue to New York City, they voted to continue.
+The Broadway production, directed by Karl Genus and choreographed by Charles Weidman and Ray Harrison with lighting by Lee Watson, opened on February 21, 1958, at the Adelphi Theatre, where it ran for three performances. The cast included Georges Guétary as Nicky, Helen Gallagher as Kitty, Jan Chaney as Angela, and Robert Strauss as both the padre and Guido. Its overall reception was poor.
 
 ## Run
 
@@ -35,30 +371,78 @@ sources:
 | Previewed from | — |
 | Closed | 1958-02-22 |
 | Performances | 3 |
-| Theatre | Adelphi Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Adelphi Theatre | London | 1958-02-21 | 1958-02-22 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Angela | Jan Chaney |
-| Dancer | Barbara Richman, Diki Lerner, Gerrie Still, Harvey Jung, Hilbert Rapp, James Kirby, John Foster, Karen Sargent, Kenley Hammond, Leslie Snow, Patricia White, Roy Palmer, Sally Wile, Sari Clymas, Stuart Fleming, Tom Hestor |
+| Dancer | Stuart Fleming |
+| Dancer | Tom Hestor |
+| Dancer | Diki Lerner |
+| Dancer | Gerrie Still |
+| Dancer | Harvey Jung |
+| Dancer | Hilbert Rapp |
+| Dancer | James Kirby |
+| Dancer | John Foster |
+| Dancer | Karen Sargent |
+| Dancer | Kenley Hammond |
+| Dancer | Leslie Snow |
+| Dancer | Barbara Richman |
+| Dancer | Patricia White |
+| Dancer | Roy Palmer |
+| Dancer | Sally Wile |
+| Dancer | Sari Clymas |
 | Kitty | Helen Gallagher |
 | Nicky | Georges Guétary |
 | Padre | Robert Strauss |
 | Sandro | Wallace Eley |
-| Singer | Bill Ryan, Charles Aschmann, Jim Fullerton, Joy Lynne Sica, Joy Marlene, Louise Pearl, Lynne Stuart, Marvin Goodis, Mitchell May, Pat Tolson, Patricia Greenwood |
+| Singer | Bill Ryan |
+| Singer | Charles Aschmann |
+| Singer | Jim Fullerton |
+| Singer | Joy Lynne Sica |
+| Singer | Joy Marlene |
+| Singer | Louise Pearl |
+| Singer | Lynne Stuart |
+| Singer | Marvin Goodis |
+| Singer | Mitchell May |
+| Singer | Pat Tolson |
+| Singer | Patricia Greenwood |
 | Tavern Keeper | Webb Tilton |
-| Tullio | Darryl Richard, Darryl Richards |
+| Tullio | Darryl Richard |
+| Tullio | Darryl Richards |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
 | lyricist (additional) | Sheldon Harnick |
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -73,6 +457,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Jerry Leider |
 | stage manager | "ii" Morgan James |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -80,18 +468,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to mr. ney | Teresa Calabrese |
 | costumes | J Michael Travis |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is in London, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Portofino (musical)](https://en.wikipedia.org/wiki/Portofino_%28musical%29) (CC BY-SA).

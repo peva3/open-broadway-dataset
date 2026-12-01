@@ -1,30 +1,350 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311587"
 title: "Ah, Wilderness!"
 slug: "ah-wilderness-1998"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1998-03-18"
-closing_date: "1998-05-03"
-preview_date: null
-performances: 54
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1998-03-18"
+  closing: "1998-05-03"
+counts:
+  previews: null
+  performances: 54
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "1998-03-18"
+      end: "1998-05-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Tommy Miller"
+      performer: "Casey Klein"
+      person_id: "15239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nat Miller"
+      performer: "Craig T Nelson"
+      person_id: "20000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Essie Miller"
+      performer: "Debra Monk"
+      person_id: "22741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Miller"
+      performer: "Dylan Chalfy"
+      person_id: "25999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Salesman"
+      performer: "Edward James Hyland"
+      person_id: "28019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Muriel McComber"
+      performer: "Emily Bergl"
+      person_id: "30669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Salesman"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David McComber"
+      performer: "James Murtaugh"
+      person_id: "51954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belle"
+      performer: "Jenn Thompson"
+      person_id: "54415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mildred Miller"
+      performer: "Jenna Lamia"
+      person_id: "54417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Miller"
+      performer: "Joshua Wade Miller"
+      person_id: "60378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sid Davis"
+      performer: "Leo Burmester"
+      person_id: "66045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lily Miller"
+      performer: "Leslie Lyles"
+      person_id: "66723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wint Selby"
+      performer: "Mark Rosenthal"
+      person_id: "74776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy Miller"
+      performer: "Rufus H Read"
+      person_id: "96845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Miller"
+      performer: "Sam Trammell"
+      person_id: "98219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norah"
+      performer: "Siobhan Dunne"
+      person_id: "100339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender"
+      performer: "Steven Marcus"
+      person_id: "101685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lily Miller"
+      performer: "Susan Pellegrino"
+      person_id: "102158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Muriel McComber"
+      performer: "Tracy Middendorf"
+      person_id: "106080"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger"
+      name: "Stanley Silverman"
+      person_id: "100953"
+    - department: "direction"
+      role: "director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "lct casting director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "lct director of development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "lct director of marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "design"
+      role: "costume designer"
+      name: "Dunya Ramicova"
+      person_id: "25945"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "sound designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "scenic designer"
+      name: "Thomas Lynch"
+      person_id: "104615"
+  producers: []
+  crew:
+    - role: "lct production manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "assistant stage manager"
+      name: "Lisa Iacucci"
+      person_id: "67999"
+    - role: "stage manager"
+      name: "Roy Harris"
+      person_id: "96547"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1998-02-22"
+  last_week: "1998-05-03"
+  weeks: 11
+  total_gross: 1721052
+  total_attendance: 66008
+  total_performances: 54
+  average_ticket: 26.07
+  average_capacity_pct: 73.0
+  best_week: "1998-05-03"
+  best_week_gross: 195458
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1998-02-22"
+      gross: 77935
+      attendance: 3143
+      capacity_pct: 72.96
+      performances: 0
+    - week: "1998-03-01"
+      gross: 142168
+      attendance: 6316
+      capacity_pct: 73.31
+      performances: 0
+    - week: "1998-03-08"
+      gross: 151868
+      attendance: 6858
+      capacity_pct: 80.0
+      performances: 0
+    - week: "1998-03-15"
+      gross: 147657
+      attendance: 6415
+      capacity_pct: 74.45
+      performances: 0
+    - week: "1998-03-22"
+      gross: 159847
+      attendance: 6528
+      capacity_pct: 75.77
+      performances: 6
+    - week: "1998-03-29"
+      gross: 170584
+      attendance: 5871
+      capacity_pct: 68.14
+      performances: 8
+    - week: "1998-04-05"
+      gross: 178928
+      attendance: 6472
+      capacity_pct: 75.12
+      performances: 8
+    - week: "1998-04-12"
+      gross: 130449
+      attendance: 4565
+      capacity_pct: 52.98
+      performances: 8
+    - week: "1998-04-19"
+      gross: 182174
+      attendance: 6319
+      capacity_pct: 73.34
+      performances: 8
+    - week: "1998-04-26"
+      gross: 183984
+      attendance: 6685
+      capacity_pct: 77.59
+      performances: 8
+    - week: "1998-05-03"
+      gross: 195458
+      attendance: 6836
+      capacity_pct: 79.34
+      performances: 8
+wikipedia:
+  title: "Ah, Wilderness!"
+  url: "https://en.wikipedia.org/wiki/Ah%2C_Wilderness%21"
+  pageid: 1616818
+  match_score: 7
+  summary: "Ah, Wilderness! is a comedy play by American playwright Eugene O'Neill that premiered on Broadway at the Guild Theatre on October 2, 1933. It differs from a typical O'Neill play in its happy ending for the central character, and depiction of a happy family in turn-of-the-century America.  It is O'Neill's only well-known comedy.\nThe play was successful in its first Broadway production and the touring production that followed. It has since become a staple of community repertory."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Ah, Wilderness!
 
 *Revival play · opened 18 March 1998 at the Vivian Beaumont Theatre, New York*
+
+## Summary
+
+Ah, Wilderness! is a comedy play by American playwright Eugene O'Neill that premiered on Broadway at the Guild Theatre on October 2, 1933. It differs from a typical O'Neill play in its happy ending for the central character, and depiction of a happy family in turn-of-the-century America.  It is O'Neill's only well-known comedy.
+The play was successful in its first Broadway production and the touring production that followed. It has since become a staple of community repertory.
 
 ## Run
 
@@ -34,8 +354,14 @@ sources:
 | Previewed from | — |
 | Closed | 1998-05-03 |
 | Performances | 54 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,18 +372,27 @@ sources:
 | Belle | Jenn Thompson |
 | David McComber | James Murtaugh |
 | Essie Miller | Debra Monk |
-| Lily Miller | Leslie Lyles, Susan Pellegrino |
+| Lily Miller | Susan Pellegrino |
+| Lily Miller | Leslie Lyles |
 | Mildred Miller | Jenna Lamia |
-| Muriel McComber | Emily Bergl, Tracy Middendorf |
+| Muriel McComber | Tracy Middendorf |
+| Muriel McComber | Emily Bergl |
 | Nat Miller | Craig T Nelson |
 | Norah | Siobhan Dunne |
-| Richard Miller | Joshua Wade Miller, Sam Trammell |
-| Salesman | Edward James Hyland, Jack Davidson |
+| Richard Miller | Joshua Wade Miller |
+| Richard Miller | Sam Trammell |
+| Salesman | Edward James Hyland |
+| Salesman | Jack Davidson |
 | Sid Davis | Leo Burmester |
-| Tommy Miller | Casey Klein, Rufus H Read |
+| Tommy Miller | Casey Klein |
+| Tommy Miller | Rufus H Read |
 | Wint Selby | Mark Rosenthal |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -101,6 +436,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | lct production manager | Jeff Hamlin |
 | stage manager | Roy Harris |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -110,17 +449,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal coach | Charlotte Fleck |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 1998-02-22 |
+| Last report | 1998-05-03 |
+| Total gross | $1,721,052 |
+| Paid attendance | 66,008 |
+| Reported performances | 54 |
+| Average ticket | $26.07 |
+| Average capacity | 73.0% |
+| Best week | 1998-05-03 · $195,458 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Ah, Wilderness!](https://en.wikipedia.org/wiki/Ah%2C_Wilderness%21) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,25 +1,246 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321692"
 title: "The Trial of the Catonsville Nine"
 slug: "the-trial-of-the-catonsville-nine-1971"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1971-06-02"
-closing_date: "1971-06-26"
-preview_date: null
-performances: 29
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1971-06-02"
+  closing: "1971-06-26"
+counts:
+  previews: null
+  performances: 29
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1971-06-02"
+      end: "1971-06-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "John Hogan"
+      performer: "Arlen Snyder"
+      person_id: "6560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Hogan"
+      performer: "Barton Heyman"
+      person_id: "8638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philip Berrigan"
+      performer: "Biff McGuire"
+      person_id: "11011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daniel Berrigan"
+      performer: "Colgate Salsbury"
+      person_id: "19296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prosecution"
+      performer: "Davis Roberts"
+      person_id: "22467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marshal"
+      performer: "Gerry Murphy"
+      person_id: "40118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Witness"
+      performer: "Helen Stenborg"
+      person_id: "45616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marjorie Melville"
+      performer: "Jacqueline Coslow"
+      person_id: "50939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Defense"
+      performer: "Jake Dengel"
+      person_id: "51087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marshal"
+      performer: "James O'Connell"
+      person_id: "51986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Darst"
+      performer: "James Woods"
+      person_id: "52310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas Melville"
+      performer: "Joe Ponazecki"
+      person_id: "56470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Defense"
+      performer: "Josef Sommer"
+      person_id: "59351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge"
+      performer: "Mason Adams"
+      person_id: "76425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Mische"
+      performer: "Michael Moriarty"
+      person_id: "79002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Moylan"
+      performer: "Nancy Franklin"
+      person_id: "83484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marshal"
+      performer: "Peter Gorwin"
+      person_id: "89181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Moylan"
+      performer: "Ronnie Clair Edwards"
+      person_id: "95853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas Lewis"
+      performer: "Sam Waterston"
+      person_id: "98226"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Gordon Davidson"
+      person_id: "41263"
+    - department: "design"
+      role: "costume designer"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "scenic designer"
+      name: "Peter Wexler"
+      person_id: "89474"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "producer"
+      name: "Leland Hayward"
+      person_id: "65886"
+  crew:
+    - role: "production stage manager"
+      name: "Daniel Freudenberger"
+      person_id: "20925"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Trial of the Catonsville Nine
@@ -34,8 +255,14 @@ sources:
 | Previewed from | — |
 | Closed | 1971-06-26 |
 | Performances | 29 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,20 +270,33 @@ sources:
 | --- | --- |
 | Daniel Berrigan | Colgate Salsbury |
 | David Darst | James Woods |
-| Defense | Jake Dengel, Josef Sommer |
+| Defense | Jake Dengel |
+| Defense | Josef Sommer |
 | George Mische | Michael Moriarty |
-| John Hogan | Arlen Snyder, Barton Heyman |
+| John Hogan | Arlen Snyder |
+| John Hogan | Barton Heyman |
 | Judge | Mason Adams |
 | Marjorie Melville | Jacqueline Coslow |
-| Marshal | Gerry Murphy, James O'Connell, Peter Gorwin |
-| Mary Moylan | Nancy Franklin, Ronnie Clair Edwards |
+| Marshal | Gerry Murphy |
+| Marshal | James O'Connell |
+| Marshal | Peter Gorwin |
+| Mary Moylan | Nancy Franklin |
+| Mary Moylan | Ronnie Clair Edwards |
 | Philip Berrigan | Biff McGuire |
 | Prosecution | Davis Roberts |
 | Thomas Lewis | Sam Waterston |
 | Thomas Melville | Joe Ponazecki |
 | Witness | Helen Stenborg |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,23 +325,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Daniel Freudenberger |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Saul Levitt |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

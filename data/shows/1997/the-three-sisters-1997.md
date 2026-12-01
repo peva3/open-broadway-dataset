@@ -1,25 +1,343 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311579"
 title: "The Three Sisters"
 slug: "the-three-sisters-1997"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1997-02-13"
-closing_date: "1997-04-06"
-preview_date: null
-performances: 61
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Criterion Center Stage Right"
-  city: "New York"
-  id: "5271"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1997-02-13"
+  closing: "1997-04-06"
+counts:
+  previews: null
+  performances: 61
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Criterion Center Stage Right"
+      city: "New York"
+      start: "1997-02-13"
+      end: "1997-04-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Olga"
+      performer: "Amy Irving"
+      person_id: "4378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ferapont"
+      performer: "Ben Hammer"
+      person_id: "9201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anfisa"
+      performer: "Betty Miller"
+      person_id: "10739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solyony"
+      performer: "Billy Crudup"
+      person_id: "11488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Natalya Ivanovna"
+      performer: "Calista Flockhart"
+      person_id: "14002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kulygin"
+      performer: "David Marshall Grant"
+      person_id: "22041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vershinin"
+      performer: "David Strathairn"
+      person_id: "22324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olga"
+      performer: "Diane Fratantoni"
+      person_id: "23377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron Tuzenbach"
+      performer: "Eric Stoltz"
+      person_id: "31259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anfisa"
+      performer: "Jane Cronin"
+      person_id: "52525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Masha"
+      performer: "Jeanne Tripplehorn"
+      person_id: "54045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Jeroen Kuiper"
+      person_id: "54775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chebutykin"
+      performer: "Jerry Stiller"
+      person_id: "55031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rode"
+      performer: "Justin Theroux"
+      person_id: "61604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Keira Naughton"
+      person_id: "62953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irina"
+      performer: "Lili Taylor"
+      person_id: "67227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Matthew Lawler"
+      person_id: "76724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ferapont"
+      performer: "Mitchell McGuire"
+      person_id: "81205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrei Prozorov"
+      performer: "Paul Giamatti"
+      person_id: "87638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fedotik"
+      performer: "Robert Bogue"
+      person_id: "93783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Saxon Palmer"
+      person_id: "98896"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director of marketing"
+      name: "David Steffen"
+      person_id: "22312"
+    - department: "direction"
+      role: "roundabout artistic associate and director of casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "roundabout director of development / public affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "technical director"
+      name: "Michael Curry"
+      person_id: "78568"
+    - department: "direction"
+      role: "director"
+      name: "Scott Elliott"
+      person_id: "98959"
+    - department: "design"
+      role: "scenic designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "sound designer"
+      name: "Raymond D Schilke"
+      person_id: "91695"
+    - department: "design"
+      role: "costume designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Alex Lyu Volckhausen"
+      person_id: "2514"
+    - role: "production stage manager"
+      name: "Lori M Doyle"
+      person_id: "68648"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1997-01-26"
+  last_week: "1997-04-06"
+  weeks: 11
+  total_gross: 1708904
+  total_attendance: 43322
+  total_performances: 61
+  average_ticket: 39.45
+  average_capacity_pct: 99.8
+  best_week: "1997-02-23"
+  best_week_gross: 165086
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1997-01-26"
+      gross: 139094
+      attendance: 3489
+      capacity_pct: 99.89
+      performances: 0
+    - week: "1997-02-02"
+      gross: 157475
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 0
+    - week: "1997-02-09"
+      gross: 157195
+      attendance: 3988
+      capacity_pct: 99.9
+      performances: 0
+    - week: "1997-02-16"
+      gross: 151716
+      attendance: 3989
+      capacity_pct: 99.92
+      performances: 5
+    - week: "1997-02-23"
+      gross: 165086
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1997-03-02"
+      gross: 158483
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1997-03-09"
+      gross: 156835
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1997-03-16"
+      gross: 155808
+      attendance: 3991
+      capacity_pct: 99.97
+      performances: 8
+    - week: "1997-03-23"
+      gross: 160515
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1997-03-30"
+      gross: 156954
+      attendance: 3956
+      capacity_pct: 99.1
+      performances: 8
+    - week: "1997-04-06"
+      gross: 149743
+      attendance: 3949
+      capacity_pct: 98.92
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Three Sisters
@@ -34,32 +352,50 @@ sources:
 | Previewed from | — |
 | Closed | 1997-04-06 |
 | Performances | 61 |
-| Theatre | Criterion Center Stage Right |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Criterion Center Stage Right, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Andrei Prozorov | Paul Giamatti |
-| Anfisa | Betty Miller, Jane Cronin |
+| Anfisa | Betty Miller |
+| Anfisa | Jane Cronin |
 | Baron Tuzenbach | Eric Stoltz |
 | Chebutykin | Jerry Stiller |
 | Fedotik | Robert Bogue |
-| Ferapont | Ben Hammer, Mitchell McGuire |
+| Ferapont | Mitchell McGuire |
+| Ferapont | Ben Hammer |
 | Irina | Lili Taylor |
 | Kulygin | David Marshall Grant |
 | Maid | Keira Naughton |
 | Masha | Jeanne Tripplehorn |
 | Natalya Ivanovna | Calista Flockhart |
-| Olga | Amy Irving, Diane Fratantoni |
+| Olga | Diane Fratantoni |
+| Olga | Amy Irving |
 | Rode | Justin Theroux |
 | Servant | Jeroen Kuiper |
-| Soldier | Matthew Lawler, Saxon Palmer |
+| Soldier | Matthew Lawler |
+| Soldier | Saxon Palmer |
 | Solyony | Billy Crudup |
 | Vershinin | David Strathairn |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -98,6 +434,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Lori M Doyle |
 | stage manager | Alex Lyu Volckhausen |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -105,17 +445,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | musician | Gab Hegedus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 1997-01-26 |
+| Last report | 1997-04-06 |
+| Total gross | $1,708,904 |
+| Paid attendance | 43,322 |
+| Reported performances | 61 |
+| Average ticket | $39.45 |
+| Average capacity | 99.8% |
+| Best week | 1997-02-23 · $165,086 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

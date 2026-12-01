@@ -1,25 +1,167 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315900"
 title: "Skidding"
 slug: "skidding-1928"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1928-05-21"
-closing_date: null
-preview_date: null
-performances: 472
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Bijou Theatre"
-  city: "New York"
-  id: "7145"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-05-21"
+  closing: null
+counts:
+  previews: null
+  performances: 472
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Bijou Theatre"
+      city: "New York"
+      start: "1928-05-21"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Grandpa Hardy"
+      performer: "Burr Caruth"
+      person_id: "13527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge James Hardy"
+      performer: "Carleton Macy"
+      person_id: "14458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andy"
+      performer: "Charles Eaton"
+      person_id: "16242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Hardy"
+      performer: "Clara Blandick"
+      person_id: "18456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Estelle Hardy Campbell"
+      performer: "Isabel Dawn"
+      person_id: "48887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myra Hardy Wilcox"
+      performer: "Joan Madison"
+      person_id: "55968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Milly"
+      performer: "Louise Carter"
+      person_id: "69385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marion Hardy"
+      performer: "Marguerite Churchill"
+      person_id: "72927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Stubbins"
+      performer: "Thomas V Morrison"
+      person_id: "104786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wayne Trenton, III"
+      performer: "Walter Abel"
+      person_id: "108909"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Marion Gering"
+      person_id: "74063"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Skidding
@@ -34,8 +176,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 472 |
-| Theatre | Bijou Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Bijou Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +200,15 @@ sources:
 | Myra Hardy Wilcox | Joan Madison |
 | Wayne Trenton, III | Walter Abel |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -60,25 +216,58 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Marion Gering |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Aurania Rouverol |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

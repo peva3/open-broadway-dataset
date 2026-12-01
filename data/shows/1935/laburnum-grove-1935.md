@@ -1,30 +1,179 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316393"
 title: "Laburnum Grove"
 slug: "laburnum-grove-1935"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1935-01-14"
-closing_date: null
-preview_date: null
-performances: 131
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1935-01-14"
+  closing: null
+counts:
+  previews: null
+  performances: 131
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1935-01-14"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Joe Fletten"
+      performer: "A G Andrews"
+      person_id: "190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Redfern"
+      performer: "Edmund Gwenn"
+      person_id: "27308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs.Lucy Baxley"
+      performer: "Elizabeth Risdon"
+      person_id: "29731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Morris"
+      performer: "\"i\" George Anderson"
+      person_id: "38293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harold Russ"
+      performer: "Lloyd Gough"
+      person_id: "68230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsie Radfern"
+      performer: "Margery Pickard"
+      person_id: "72791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernard Baxley"
+      performer: "Melville Cooper"
+      person_id: "78150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Dorothy Radfern"
+      performer: "Molly Pearson"
+      person_id: "81555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inspector Stack"
+      performer: "Reynolds Denniston"
+      person_id: "92346"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Lewis Allen"
+      person_id: "66985"
+    - department: "design"
+      role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+  producers:
+    - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Laburnum Grove (play)"
+  url: "https://en.wikipedia.org/wiki/Laburnum_Grove_%28play%29"
+  pageid: 37892950
+  match_score: 13
+  summary: "Laburnum Grove is a comedy-drama play by the British writer J.B. Priestley which was first staged in 1933. It was one of Priestley's earliest hits. The play premiered at the Duchess Theatre on 28 November 1933. In its initial run it had over 300 performances. It made its Broadway debut at Booth's Theatre on 14 January 1935 and ran for 131 performances."
+  plot: "In order to get rid of his sponging relatives, a man declares to them that he is a master forger. Considerable doubt begins to arise about whether he may actually be telling the truth."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Laburnum Grove
 
 *Original play · opened 14 January 1935 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+Laburnum Grove is a comedy-drama play by the British writer J.B. Priestley which was first staged in 1933. It was one of Priestley's earliest hits. The play premiered at the Duchess Theatre on 28 November 1933. In its initial run it had over 300 performances. It made its Broadway debut at Booth's Theatre on 14 January 1935 and ran for 131 performances.
 
 ## Run
 
@@ -34,8 +183,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 131 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +206,15 @@ sources:
 | Mrs.Lucy Baxley | Elizabeth Risdon |
 | Sergeant Morris | "i" George Anderson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -71,25 +234,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Lee Shubert |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | JB Priestley |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In order to get rid of his sponging relatives, a man declares to them that he is a master forger. Considerable doubt begins to arise about whether he may actually be telling the truth.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Laburnum Grove (play)](https://en.wikipedia.org/wiki/Laburnum_Grove_%28play%29) (CC BY-SA).

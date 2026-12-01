@@ -1,25 +1,219 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315558"
 title: "The Money Lender"
 slug: "the-money-lender-1928"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1928-08-27"
-closing_date: null
-preview_date: null
-performances: 16
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ambassador Theatre"
-  city: "New York"
-  id: "6987"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-08-27"
+  closing: null
+counts:
+  previews: null
+  performances: 16
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "1928-08-27"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Willoughby Heriot"
+      performer: "A. C. Fothringham Lysons"
+      person_id: "138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Luttrell"
+      performer: "Charles Esdale"
+      person_id: "16258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah Levi"
+      performer: "Genevieve Belasco"
+      person_id: "38083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. Harry Yarborough"
+      performer: "Geoffrey Harwood"
+      person_id: "38196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacob Dacosta"
+      performer: "George Farren"
+      person_id: "38707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Henry Luttrell"
+      performer: "Grant Stewart"
+      person_id: "41829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Carhampton"
+      performer: "Guy Standing Jr."
+      person_id: "42381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samuel Levi"
+      performer: "Herbert Clark"
+      person_id: "46555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Evan Jones"
+      performer: "Horace Pollock"
+      person_id: "47299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Letitia Lady Ingleby"
+      performer: "Isabel O'Madigan"
+      person_id: "48930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lillian Luttrell"
+      performer: "Katherine Standing"
+      person_id: "62392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ike Levi"
+      performer: "Lester Salkow"
+      person_id: "66867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solomon Levi"
+      performer: "Louis Sorin"
+      person_id: "69274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rachel Levi"
+      performer: "Lulu Mae Hubbard"
+      person_id: "70206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Luttrell"
+      performer: "Marion Grey"
+      person_id: "74073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Nan Sheldon"
+      person_id: "83379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Tallant"
+      performer: "Nina Walker"
+      person_id: "84990"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
+  producers:
+    - role: "producer"
+      name: "Ned Jakobs"
+      person_id: "84046"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Money Lender
@@ -34,8 +228,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 16 |
-| Theatre | Ambassador Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,7 +259,15 @@ sources:
 | Solomon Levi | Louis Sorin |
 | Willoughby Heriot | A. C. Fothringham Lysons |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -67,11 +275,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Edward Clarke Lilley |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Ned Jakobs |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -79,19 +299,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Roy Hornimann |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

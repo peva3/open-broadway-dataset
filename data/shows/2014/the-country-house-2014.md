@@ -1,25 +1,243 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-331076"
 title: "The Country House"
 slug: "the-country-house-2014"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2014-10-02"
-closing_date: "2014-11-23"
-preview_date: "2014-09-09"
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Samuel J. Friedman Theatre"
-  city: "New York"
-  id: "6984"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2014-09-09"
+  opening: "2014-10-02"
+  closing: "2014-11-23"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Samuel J. Friedman Theatre"
+      city: "New York"
+      start: "2014-10-02"
+      end: "2014-11-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Anna Patterson"
+      performer: "Blythe Danner"
+      person_id: "11908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael Astor"
+      performer: "Daniel Sunjata"
+      person_id: "21073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Keegan"
+      performer: "David Rasche"
+      person_id: "22183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elliott Cooper"
+      performer: "Eric Lange"
+      person_id: "31189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nell McNally"
+      performer: "Kate Jennings Grant"
+      person_id: "62056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susie Keegan"
+      performer: "Sarah Steele"
+      person_id: "98809"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "producer (managing director, the geffen playhouse)"
+      name: "Ken Novice"
+      person_id: "63207"
+    - department: "direction"
+      role: "producer (artistic director, manhattan theatre club)"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "producer (artistic director, the geffen playhouse)"
+      name: "Randall Arney"
+      person_id: "91285"
+    - department: "direction"
+      role: "fight director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "design"
+      role: "set designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "geffen sound design"
+      name: "Jon Gottlieb"
+      person_id: "59032"
+    - department: "design"
+      role: "sound design"
+      name: "Obadiah Eaves"
+      person_id: "85640"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "costume designer"
+      name: "Rita Ryack"
+      person_id: "93540"
+  producers:
+    - role: "producer (executive producer, manhattan theatre club)"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "producer (in association with)"
+      name: "The Neighborhood Playhouse"
+      person_id: "103853"
+  crew:
+    - role: "stage manager"
+      name: "Danny Maly"
+      person_id: "21190"
+    - role: "production stage manager"
+      name: "James FitzSimmons"
+      person_id: "51515"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2014-09-14"
+  last_week: "2014-11-23"
+  weeks: 11
+  total_gross: 2383928
+  total_attendance: 44110
+  total_performances: 61
+  average_ticket: 54.05
+  average_capacity_pct: 78.0
+  best_week: "2014-10-12"
+  best_week_gross: 268583
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2014-09-14"
+      gross: 198383
+      attendance: 3704
+      capacity_pct: 81.41
+      performances: 0
+    - week: "2014-09-21"
+      gross: 230242
+      attendance: 4322
+      capacity_pct: 83.12
+      performances: 0
+    - week: "2014-09-28"
+      gross: 225325
+      attendance: 4927
+      capacity_pct: 94.75
+      performances: 0
+    - week: "2014-10-05"
+      gross: 196922
+      attendance: 4773
+      capacity_pct: 91.79
+      performances: 5
+    - week: "2014-10-12"
+      gross: 268583
+      attendance: 4273
+      capacity_pct: 82.17
+      performances: 8
+    - week: "2014-10-19"
+      gross: 253441
+      attendance: 3933
+      capacity_pct: 75.63
+      performances: 8
+    - week: "2014-10-26"
+      gross: 250259
+      attendance: 3811
+      capacity_pct: 73.29
+      performances: 8
+    - week: "2014-11-02"
+      gross: 217819
+      attendance: 3565
+      capacity_pct: 68.56
+      performances: 8
+    - week: "2014-11-09"
+      gross: 209004
+      attendance: 3722
+      capacity_pct: 71.58
+      performances: 8
+    - week: "2014-11-16"
+      gross: 187209
+      attendance: 3641
+      capacity_pct: 70.02
+      performances: 8
+    - week: "2014-11-23"
+      gross: 146741
+      attendance: 3439
+      capacity_pct: 66.13
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Country House
@@ -34,8 +252,14 @@ sources:
 | Previewed from | 2014-09-09 |
 | Closed | 2014-11-23 |
 | Performances | unknown |
-| Theatre | Samuel J. Friedman Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Samuel J. Friedman Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,7 +272,15 @@ sources:
 | Susie Keegan | Sarah Steele |
 | Walter Keegan | David Rasche |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,6 +318,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | James FitzSimmons |
 | stage manager | Danny Maly |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -93,17 +329,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | author | Donald Margulies |
 | original music | Peter Golub |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 2014-09-14 |
+| Last report | 2014-11-23 |
+| Total gross | $2,383,928 |
+| Paid attendance | 44,110 |
+| Reported performances | 61 |
+| Average ticket | $54.05 |
+| Average capacity | 78.0% |
+| Best week | 2014-10-12 · $268,583 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,32 +1,109 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321755"
 title: "Mott the Hoople"
 slug: "mott-the-hoople-1974"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1974-03-08"
-closing_date: "1974-03-08"
-preview_date: null
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Uris Theatre"
-  city: "New York"
-  id: "7068"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1974-03-08"
+  closing: "1974-03-08"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Uris Theatre"
+      city: "New York"
+      start: "1974-03-08"
+      end: "1974-03-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast: []
+  understudies: []
+  swings: []
+  standbys: []
+  creative: []
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Mott the Hoople"
+  url: "https://en.wikipedia.org/wiki/Mott_the_Hoople"
+  pageid: 149569
+  match_score: 4
+  summary: "Mott the Hoople were  an English rock band formed in Hereford in 1966. Originally named the Doc Thomas Group, the band changed their name after signing with Island Records in 1969. The band released albums at the beginning of the 1970s but failed to find any success. On the verge of breaking up, the band were encouraged by David Bowie to stay together. Bowie wrote their glam-style signature song \"All the Young Dudes\" for them, which became their first hit in 1972. Bowie subsequently produced their album of the same name, which added to their success.\nDespite membership changes, the band experienced further commercial success with the albums Mott (1973) and The Hoople (1974). Lead singer Ian Hunter departed the band in 1974, after which the band's commercial fortunes began to diminish. They remained together amid ongoing membership changes until their breakup in 1980. The band have had reunions in 2009, 2013, 2018 and 2019."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-cast"
   - "no-credits"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No cast credits recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Mott the Hoople
 
 *Original production · opened 08 March 1974 at the Uris Theatre, New York*
+
+## Summary
+
+Mott the Hoople were  an English rock band formed in Hereford in 1966. Originally named the Doc Thomas Group, the band changed their name after signing with Island Records in 1969. The band released albums at the beginning of the 1970s but failed to find any success. On the verge of breaking up, the band were encouraged by David Bowie to stay together. Bowie wrote their glam-style signature song "All the Young Dudes" for them, which became their first hit in 1972. Bowie subsequently produced their album of the same name, which added to their success.
+Despite membership changes, the band experienced further commercial success with the albums Mott (1973) and The Hoople (1974). Lead singer Ian Hunter departed the band in 1974, after which the band's commercial fortunes began to diminish. They remained together amid ongoing membership changes until their breakup in 1980. The band have had reunions in 2009, 2013, 2018 and 2019.
 
 ## Run
 
@@ -36,24 +113,82 @@ sources:
 | Previewed from | — |
 | Closed | 1974-03-08 |
 | Performances | unknown |
-| Theatre | Uris Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Uris Theatre, New York |
 | Status | closed |
 
-## Data gaps
+## Pre-Broadway
 
-- No preview date recorded.
-- No performance count recorded.
+No pre-Broadway engagement recorded.
+
+## Cast
+
+No cast credits recorded.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
-- No credits at all in the seed source.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`
+Flags: `no-cast`, `no-credits`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Mott the Hoople](https://en.wikipedia.org/wiki/Mott_the_Hoople) (CC BY-SA).

@@ -1,30 +1,378 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7962"
 title: "You're a Good Man, Charlie Brown"
 slug: "you-re-a-good-man-charlie-brown-1999"
+aliases:
+  - "Charlie Brown y sus amigos (Mexican title)"
 show_type: "musical"
 production_type: "revival"
-opening_date: "1999-02-04"
-closing_date: "1999-06-13"
-preview_date: null
-performances: 149
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Ambassador Theatre"
-  city: "New York"
-  id: "6987"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1999-02-04"
+  closing: "1999-06-13"
+counts:
+  previews: null
+  performances: 149
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "1999-02-04"
+      end: "1999-06-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Charlie Brown"
+      performer: "Anthony Rapp"
+      person_id: "6248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Linus"
+      performer: "BD Wong"
+      person_id: "7990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Linus"
+      performer: "Doan MacKenzie"
+      person_id: "23683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy"
+      performer: "Ilana Levine"
+      person_id: "48124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy"
+      performer: "Kirsten Wyatt"
+      person_id: "63947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally"
+      performer: "Kristin Chenoweth"
+      person_id: "64152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snoopy"
+      performer: "Mark Price"
+      person_id: "74766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snoopy"
+      performer: "Roger Bart"
+      person_id: "95350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schroeder"
+      performer: "Stanley Wayne Mathis"
+      person_id: "100973"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (additional music)"
+      name: "Andrew Lippa"
+      person_id: "4749"
+    - department: "music"
+      role: "composer (additional music - 1999 broadway revival)"
+      name: "Andrew Lippa"
+      person_id: "4749"
+    - department: "music"
+      role: "composer (additional)"
+      name: "Joe Raposo"
+      person_id: "56476"
+    - department: "music"
+      role: "associate conductor"
+      name: "Lynne Shankel"
+      person_id: "70517"
+    - department: "music"
+      role: "orchestrator"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "direction"
+      role: "assistant director"
+      name: "Hayley Finn"
+      person_id: "44688"
+    - department: "direction"
+      role: "choreographer"
+      name: "Jerry Mitchell"
+      person_id: "54992"
+    - department: "direction"
+      role: "director"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Alexandra Pontone"
+      person_id: "2762"
+    - department: "design"
+      role: "sound designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Marion Williams"
+      person_id: "74245"
+    - department: "design"
+      role: "costume designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Nathan Powell"
+      person_id: "83942"
+    - department: "design"
+      role: "assistant to the lighting designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Rob Bissinger"
+      person_id: "93588"
+  producers:
+    - role: "producer"
+      name: "Arthur Whitelaw"
+      person_id: "7390"
+    - role: "producer (in association with)"
+      name: "Larry Payton"
+      person_id: "64771"
+  crew:
+    - role: "stage manager"
+      name: "Allison Sommers"
+      person_id: "3884"
+    - role: "production manager"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "assistant production manager"
+      name: "Christopher C Smith"
+      person_id: "18031"
+    - role: "assistant stage manager"
+      name: "Doan MacKenzie"
+      person_id: "23683"
+  orchestra:
+    - instrument: "reeds"
+      performer: "Christine MacDonnell"
+      person_id: "17943"
+      chair: null
+    - instrument: "violin, viola"
+      performer: "Jill Jaffe"
+      person_id: "55387"
+      chair: null
+    - instrument: "percussion"
+      performer: "Joseph Mowatt"
+      person_id: "59870"
+      chair: null
+    - instrument: "piano, keyboard"
+      performer: "Kimberly Grigsby"
+      person_id: "63848"
+      chair: null
+    - instrument: "bass"
+      performer: "Mary Ann McSweeney"
+      person_id: "75544"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1999-01-24"
+  last_week: "1999-06-13"
+  weeks: 21
+  total_gross: 3630774
+  total_attendance: 84237
+  total_performances: 149
+  average_ticket: 43.1
+  average_capacity_pct: 46.9
+  best_week: "1999-06-13"
+  best_week_gross: 286185
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1999-01-24"
+      gross: 54616
+      attendance: 1334
+      capacity_pct: 40.57
+      performances: 0
+    - week: "1999-01-31"
+      gross: 113494
+      attendance: 2918
+      capacity_pct: 33.28
+      performances: 0
+    - week: "1999-02-07"
+      gross: 160997
+      attendance: 3686
+      capacity_pct: 42.04
+      performances: 5
+    - week: "1999-02-14"
+      gross: 226067
+      attendance: 4739
+      capacity_pct: 54.05
+      performances: 8
+    - week: "1999-02-21"
+      gross: 252687
+      attendance: 5447
+      capacity_pct: 62.12
+      performances: 8
+    - week: "1999-02-28"
+      gross: 169856
+      attendance: 3790
+      capacity_pct: 43.23
+      performances: 8
+    - week: "1999-03-07"
+      gross: 160418
+      attendance: 3846
+      capacity_pct: 43.86
+      performances: 8
+    - week: "1999-03-14"
+      gross: 165215
+      attendance: 3958
+      capacity_pct: 45.14
+      performances: 8
+    - week: "1999-03-21"
+      gross: 194550
+      attendance: 4421
+      capacity_pct: 50.42
+      performances: 8
+    - week: "1999-03-28"
+      gross: 180375
+      attendance: 3799
+      capacity_pct: 43.33
+      performances: 8
+    - week: "1999-04-04"
+      gross: 268714
+      attendance: 5129
+      capacity_pct: 58.5
+      performances: 8
+    - week: "1999-04-11"
+      gross: 246442
+      attendance: 5313
+      capacity_pct: 60.6
+      performances: 8
+    - week: "1999-04-18"
+      gross: 175063
+      attendance: 3760
+      capacity_pct: 42.88
+      performances: 8
+    - week: "1999-04-25"
+      gross: 159229
+      attendance: 3595
+      capacity_pct: 41.0
+      performances: 8
+    - week: "1999-05-02"
+      gross: 136469
+      attendance: 3387
+      capacity_pct: 38.63
+      performances: 8
+    - week: "1999-05-09"
+      gross: 144106
+      attendance: 3635
+      capacity_pct: 41.46
+      performances: 8
+    - week: "1999-05-16"
+      gross: 138969
+      attendance: 3530
+      capacity_pct: 40.11
+      performances: 8
+    - week: "1999-05-23"
+      gross: 134123
+      attendance: 3449
+      capacity_pct: 39.19
+      performances: 8
+    - week: "1999-05-30"
+      gross: 127578
+      attendance: 3425
+      capacity_pct: 38.92
+      performances: 8
+    - week: "1999-06-06"
+      gross: 135621
+      attendance: 3831
+      capacity_pct: 43.53
+      performances: 8
+    - week: "1999-06-13"
+      gross: 286185
+      attendance: 7245
+      capacity_pct: 82.33
+      performances: 8
+wikipedia:
+  title: "You're a Good Man, Charlie Brown"
+  url: "https://en.wikipedia.org/wiki/You%27re_a_Good_Man%2C_Charlie_Brown"
+  pageid: 531867
+  match_score: 6
+  summary: "You're a Good Man, Charlie Brown is a 1967 musical with music and lyrics by Clark Gesner and (in a 1999 revision) Andrew Lippa. It is based on the characters created by cartoonist Charles M. Schulz in his comic strip Peanuts. The musical has been a popular choice for amateur theatre productions because of its small cast and simple staging."
+  plot: "Act I\nCharlie Brown and Linus van Pelt are together, as his friends provide exposition and give their various opinions of him (\"Opening\"). One morning, Charlie Brown wakes to his friends celebrating him as a \"good man\" with the potential to do anything (\"You're A Good Man, Charlie Brown\"). Linus's older sister Lucy expresses her deep infatuation with Schroeder and asks him what he thinks of the idea of marriage. Schroeder is aware of her feelings, but remains aloof as he plays his piano, much to her disappointment (\"Schroeder\").\nSchroeder walks around in the sun, happy with all the peace and quiet. However, that is soon interrupted by Lucy screaming for a ball. Snoopy lies on top of his doghouse, daydreaming about all the children adoring him until birds start to poke his stomach; he then begins to daydream about being a wild jungle beast. He soon realizes his fear of heights in this fantasy and returns to his peaceful state (\"Snoopy\").\nLinus enters, holding his blanket and sucking his thumb. Lucy and Patty show up and mock him for this habit. Lucy tries to pull away the blanket, but fails. Linus decides to abandon his blanket and move on, only to come running back to it in desperation. After the girls leave, Linus decides to relax with his blanket until he can outgrow it (\"My Blanket and Me\"). Charlie Brown tries to get his unusually stubborn kite to soar in the air. Eventually, he succeeds in doing this, and he enjoys a few minutes of triumph before the kite plummets to the ground (\"The Kite\").\nCharlie Brown tries to find the right way to give his perennial crush, the Little Red-Haired Girl, her Valentine's Day card, but he ends up saying \"Merry Christmas\", making a fool out of himself. He finds Patty handing out valentines, and she drops a valentine with the initials C.B. Charlie Brown gives it back to Patty, but soon learns it was Craig Bowerman's valentine. He goes to see Lucy, who is at her psychiatrist booth. He tells her all the things he thinks of himself. Lucy then clears it up by saying that Charlie Brown is unique the way he is, then asks for the five cent price (\"The Doctor Is In\").\nLucy comes up to Schroeder again and talks about if they got married, and potentially having to survive poverty, annoying Schroeder yet again. Linus, Lucy, Schroeder, and Charlie Brown work on their Peter Rabbit book reports, each in his or her own way. Lucy simply rambles to fit the 100-word minimum requirement; Schroeder tries comparing the book to Robin Hood and ends up making his report mostly about the latter; Linus writes an overcomplicated psychological analysis, and Charlie Brown procrastinates out of panic (\"The Book Report\").\n\nAct II\nSnoopy, in his World War I flying ace uniform, climbs atop his doghouse and imagines himself as a pilot searching for the Red Baron. He is defeated by the Red Baron and returns to the aerodrome in France (\"The Red Baron\"). Charlie Brown describes to his pen pal the events of a recent baseball game, where after various mishaps they nearly won the game, only for him to strike out and lose (\"T-E-A-M (The Baseball Game)\").\nLinus and Lucy arrive home. Linus starts to watch TV, but Lucy tells him to switch channels. Lucy tells Linus that when she grows up, she will become a queen. Linus denies, and Lucy decides to cultivate her life for her \"natural beauty\" (\"Queen Lucy\"). The next day, at lunchtime, Charlie Brown talks about his bad days. He then notices the Little Red-Haired Girl approaching and puts a paper bag over his head. It turns out it is Lucy and Patty, chatting together.\nThe friends for Schroeder's Glee Club and sing \"Home on the Range\". Unfortunately, a fight ensues between Lucy and Linus over a pencil, eventually leading to everyone except Schroeder and Snoopy becoming fed up and leaving (\"Glee Club Rehearsal\"). Later, Charlie Brown comes across Lucy teaching Linus about nature the way she views it, with \"facts\" such as bugs pulling the grass to make it grow or snow coming out of the …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # You're a Good Man, Charlie Brown
 
 *Revival musical · opened 04 February 1999 at the Ambassador Theatre, New York*
+
+## Summary
+
+You're a Good Man, Charlie Brown is a 1967 musical with music and lyrics by Clark Gesner and (in a 1999 revision) Andrew Lippa. It is based on the characters created by cartoonist Charles M. Schulz in his comic strip Peanuts. The musical has been a popular choice for amateur theatre productions because of its small cast and simple staging.
 
 ## Run
 
@@ -34,21 +382,34 @@ sources:
 | Previewed from | — |
 | Closed | 1999-06-13 |
 | Performances | 149 |
-| Theatre | Ambassador Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Charlie Brown | Anthony Rapp |
-| Linus | BD Wong, Doan MacKenzie |
-| Lucy | Ilana Levine, Kirsten Wyatt |
+| Linus | Doan MacKenzie |
+| Linus | BD Wong |
+| Lucy | Ilana Levine |
+| Lucy | Kirsten Wyatt |
 | Sally | Kristin Chenoweth |
 | Schroeder | Stanley Wayne Mathis |
-| Snoopy | Mark Price, Roger Bart |
+| Snoopy | Mark Price |
+| Snoopy | Roger Bart |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -124,16 +485,56 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on characters) | Charles M Schulz |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 21 |
+| First report | 1999-01-24 |
+| Last report | 1999-06-13 |
+| Total gross | $3,630,774 |
+| Paid attendance | 84,237 |
+| Reported performances | 149 |
+| Average ticket | $43.10 |
+| Average capacity | 46.9% |
+| Best week | 1999-06-13 · $286,185 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act I
+Charlie Brown and Linus van Pelt are together, as his friends provide exposition and give their various opinions of him ("Opening"). One morning, Charlie Brown wakes to his friends celebrating him as a "good man" with the potential to do anything ("You're A Good Man, Charlie Brown"). Linus's older sister Lucy expresses her deep infatuation with Schroeder and asks him what he thinks of the idea of marriage. Schroeder is aware of her feelings, but remains aloof as he plays his piano, much to her disappointment ("Schroeder").
+Schroeder walks around in the sun, happy with all the peace and quiet. However, that is soon interrupted by Lucy screaming for a ball. Snoopy lies on top of his doghouse, daydreaming about all the children adoring him until birds start to poke his stomach; he then begins to daydream about being a wild jungle beast. He soon realizes his fear of heights in this fantasy and returns to his peaceful state ("Snoopy").
+Linus enters, holding his blanket and sucking his thumb. Lucy and Patty show up and mock him for this habit. Lucy tries to pull away the blanket, but fails. Linus decides to abandon his blanket and move on, only to come running back to it in desperation. After the girls leave, Linus decides to relax with his blanket until he can outgrow it ("My Blanket and Me"). Charlie Brown tries to get his unusually stubborn kite to soar in the air. Eventually, he succeeds in doing this, and he enjoys a few minutes of triumph before the kite plummets to the ground ("The Kite").
+Charlie Brown tries to find the right way to give his perennial crush, the Little Red-Haired Girl, her Valentine's Day card, but he ends up saying "Merry Christmas", making a fool out of himself. He finds Patty handing out valentines, and she drops a valentine with the initials C.B. Charlie Brown gives it back to Patty, but soon learns it was Craig Bowerman's valentine. He goes to see Lucy, who is at her psychiatrist booth. He tells her all the things he thinks of himself. Lucy then clears it up by saying that Charlie Brown is unique the way he is, then asks for the five cent price ("The Doctor Is In").
+Lucy comes up to Schroeder again and talks about if they got married, and potentially having to survive poverty, annoying Schroeder yet again. Linus, Lucy, Schroeder, and Charlie Brown work on their Peter Rabbit book reports, each in his or her own way. Lucy simply rambles to fit the 100-word minimum requirement; Schroeder tries comparing the book to Robin Hood and ends up making his report mostly about the latter; Linus writes an overcomplicated psychological analysis, and Charlie Brown procrastinates out of panic ("The Book Report").
+
+Act II
+Snoopy, in his World War I flying ace uniform, climbs atop his doghouse and imagines himself as a pilot searching for the Red Baron. He is defeated by the Red Baron and returns to the aerodrome in France ("The Red Baron"). Charlie Brown describes to his pen pal the events of a recent baseball game, where after various mishaps they nearly won the game, only for him to strike out and lose ("T-E-A-M (The Baseball Game)").
+Linus and Lucy arrive home. Linus starts to watch TV, but Lucy tells him to switch channels. Lucy tells Linus that when she grows up, she will become a queen. Linus denies, and Lucy decides to cultivate her life for her "natural beauty" ("Queen Lucy"). The next day, at lunchtime, Charlie Brown talks about his bad days. He then notices the Little Red-Haired Girl approaching and puts a paper bag over his head. It turns out it is Lucy and Patty, chatting together.
+The friends for Schroeder's Glee Club and sing "Home on the Range". Unfortunately, a fight ensues between Lucy and Linus over a pencil, eventually leading to everyone except Schroeder and Snoopy becoming fed up and leaving ("Glee Club Rehearsal"). Later, Charlie Brown comes across Lucy teaching Linus about nature the way she views it, with "facts" such as bugs pulling the grass to make it grow or snow coming out of the …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [You're a Good Man, Charlie Brown](https://en.wikipedia.org/wiki/You%27re_a_Good_Man%2C_Charlie_Brown) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

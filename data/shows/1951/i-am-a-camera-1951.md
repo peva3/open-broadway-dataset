@@ -1,30 +1,183 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322812"
 title: "I Am a Camera"
 slug: "i-am-a-camera-1951"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1951-11-28"
-closing_date: "1952-07-12"
-preview_date: null
-performances: 214
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Empire Theatre"
-  city: "New York"
-  id: "7233"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1951-11-28"
+  closing: "1952-07-12"
+counts:
+  previews: null
+  performances: 214
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Empire Theatre"
+      city: "New York"
+      start: "1951-11-28"
+      end: "1952-07-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Watson-Courtneidge"
+      performer: "Catherine Willard"
+      person_id: "15483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clive Mortimer"
+      performer: "Edward Andrews"
+      person_id: "27663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally Bowles"
+      performer: "Julie Harris"
+      person_id: "61183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Natalia Landauer"
+      performer: "Marian Winters"
+      person_id: "73256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fritz Wendel"
+      performer: "Martin Brooks"
+      person_id: "75223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fraulein Schneider"
+      performer: "Olga Fabian"
+      person_id: "85741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christopher Isherwood"
+      performer: "William Prince"
+      person_id: "111336"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Arthur Kleiner"
+      person_id: "7115"
+    - department: "direction"
+      role: "director"
+      name: "John Van+Druten"
+      person_id: "58724"
+    - department: "design"
+      role: "lighting designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "costume designer"
+      name: "Ellen Goldsborough"
+      person_id: "29932"
+  producers:
+    - role: "producer"
+      name: "Gertrude Macy"
+      person_id: "40294"
+    - role: "producer (in association with)"
+      name: "Walter Starcke"
+      person_id: "109320"
+  crew:
+    - role: "stage manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "assistant stage manager"
+      name: "Roy Monsell"
+      person_id: "96588"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "I Am a Camera"
+  url: "https://en.wikipedia.org/wiki/I_Am_a_Camera"
+  pageid: 4215910
+  match_score: 9
+  summary: "I Am a Camera is a 1951 Broadway play by John Van Druten adapted from Christopher Isherwood's 1939 novel Goodbye to Berlin, which is part of The Berlin Stories. \nThe title is a quotation taken from the novel's first page: \"I am a camera with its shutter open, quite passive, recording, not thinking.\" The original production was staged by John Van Druten, with scenic and lighting design by Boris Aronson and costumes by Ellen Goldsborough. It opened at the Empire Theatre in New York City on November 28, 1951, and ran for 214 performances before closing on July 12, 1952.\nThe production was a critically acclaimed success for both Julie Harris as the insouciant Sally Bowles, winning her the first of five Tony Awards of her career for Best Leading Actress in a play, and for Marian Winters, who won both the Theatre World Award and Tony Award for Featured Actress in a Play. The play also won for John Van Druten the New York Drama Critics' Circle for Best American Play (1952). The gossip columnist Walter Winchell reported that humorist Goodman Ace gave an extremely short review of, \"No Leica,\" to the play. This has later been attributed to Walter Kerr."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # I Am a Camera
 
 *Original play · opened 28 November 1951 at the Empire Theatre, New York*
+
+## Summary
+
+I Am a Camera is a 1951 Broadway play by John Van Druten adapted from Christopher Isherwood's 1939 novel Goodbye to Berlin, which is part of The Berlin Stories. 
+The title is a quotation taken from the novel's first page: "I am a camera with its shutter open, quite passive, recording, not thinking." The original production was staged by John Van Druten, with scenic and lighting design by Boris Aronson and costumes by Ellen Goldsborough. It opened at the Empire Theatre in New York City on November 28, 1951, and ran for 214 performances before closing on July 12, 1952.
+The production was a critically acclaimed success for both Julie Harris as the insouciant Sally Bowles, winning her the first of five Tony Awards of her career for Best Leading Actress in a play, and for Marian Winters, who won both the Theatre World Award and Tony Award for Featured Actress in a Play. The play also won for John Van Druten the New York Drama Critics' Circle for Best American Play (1952). The gossip columnist Walter Winchell reported that humorist Goodman Ace gave an extremely short review of, "No Leica," to the play. This has later been attributed to Walter Kerr.
 
 ## Run
 
@@ -34,8 +187,14 @@ sources:
 | Previewed from | — |
 | Closed | 1952-07-12 |
 | Performances | 214 |
-| Theatre | Empire Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Empire Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,7 +208,11 @@ sources:
 | Natalia Landauer | Marian Winters |
 | Sally Bowles | Julie Harris |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -87,6 +250,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Roy Monsell |
 | stage manager | Jose Véga |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +262,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | John Van+Druten |
 | production assistant | Paul Bigelow |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [I Am a Camera](https://en.wikipedia.org/wiki/I_Am_a_Camera) (CC BY-SA).

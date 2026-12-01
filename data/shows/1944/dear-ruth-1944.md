@@ -1,30 +1,195 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322679"
 title: "Dear Ruth"
 slug: "dear-ruth-1944"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1944-12-13"
-closing_date: "1946-07-27"
-preview_date: null
-performances: 680
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Henry Miller's Theatre"
-  city: "New York"
-  id: "5039"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1944-12-13"
+  closing: "1946-07-27"
+counts:
+  previews: null
+  performances: 680
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Henry Miller's Theatre"
+      city: "New York"
+      start: "1944-12-13"
+      end: "1946-07-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Albert Kummer"
+      performer: "Bartlett Robinson"
+      person_id: "8629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Harry Wilkins"
+      performer: "Howard Smith"
+      person_id: "47541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. William Seawright"
+      performer: "John Dall"
+      person_id: "57221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha Seawright"
+      performer: "Kay Coulter"
+      person_id: "62823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miriam Wilkins"
+      performer: "Lenore Lonergan"
+      person_id: "66012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dora"
+      performer: "Pauline Myers"
+      person_id: "88288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harold Kobbermeyer"
+      performer: "Peter Dunn"
+      person_id: "89121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Edith Wilkins"
+      performer: "Phyllis Povah"
+      person_id: "90093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sgt. Chuck Vincent"
+      performer: "Richard McCracken"
+      person_id: "92973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth Wilkins"
+      performer: "Virginia Gilmore"
+      person_id: "107880"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger"
+      name: "Alexander Haas"
+      person_id: "2634"
+    - department: "direction"
+      role: "director"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "design"
+      role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+  producers:
+    - role: "producer"
+      name: "Joseph M Hyman"
+      person_id: "59794"
+  crew:
+    - role: "stage manager"
+      name: "Paul Roberts"
+      person_id: "87946"
+    - role: "assistant stage manager"
+      name: "Sterling Mace"
+      person_id: "101455"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Dear Ruth"
+  url: "https://en.wikipedia.org/wiki/Dear_Ruth"
+  pageid: 15799182
+  match_score: 9
+  summary: "Dear Ruth is a successful 1944 Broadway play written by Norman Krasna. It ran for 680 performances."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Dear Ruth
 
 *Original play · opened 13 December 1944 at the Henry Miller's Theatre, New York*
+
+## Summary
+
+Dear Ruth is a successful 1944 Broadway play written by Norman Krasna. It ran for 680 performances.
 
 ## Run
 
@@ -34,8 +199,14 @@ sources:
 | Previewed from | — |
 | Closed | 1946-07-27 |
 | Performances | 680 |
-| Theatre | Henry Miller's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Henry Miller's Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +223,11 @@ sources:
 | Ruth Wilkins | Virginia Gilmore |
 | Sgt. Chuck Vincent | Richard McCracken |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -88,6 +263,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Sterling Mace |
 | stage manager | Paul Roberts |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -96,17 +275,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Norman Krasna |
 | theatre owner / operator | Gilbert Miller |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Dear Ruth](https://en.wikipedia.org/wiki/Dear_Ruth) (CC BY-SA).

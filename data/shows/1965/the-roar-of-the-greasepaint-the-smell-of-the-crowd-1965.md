@@ -1,30 +1,318 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6899"
 title: "The Roar of the Greasepaint - The Smell of the Crowd"
 slug: "the-roar-of-the-greasepaint-the-smell-of-the-crowd-1965"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1965-05-16"
-closing_date: "1965-12-04"
-preview_date: null
-performances: 231
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1965-05-16"
+  closing: "1965-12-04"
+counts:
+  previews: null
+  performances: 231
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1965-05-16"
+      end: "1965-12-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Cocky"
+      performer: "Anthony Newley"
+      person_id: "6222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Negro"
+      performer: "Bob Broadway"
+      person_id: "11942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Urchin"
+      performer: "Boni Enten"
+      person_id: "12377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Urchin"
+      performer: "Cyndi Howard"
+      person_id: "20172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir"
+      performer: "Cyril Ritchard"
+      person_id: "20275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Urchin"
+      performer: "Debbie Palmer"
+      person_id: "22639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cocky"
+      performer: "Edward Earle"
+      person_id: "27837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Negro"
+      performer: "Gilbert Price"
+      person_id: "40496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Urchin"
+      performer: "Gloria Chu"
+      person_id: "41037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Urchin"
+      performer: "Heather Taylor"
+      person_id: "44888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Urchin"
+      performer: "Jill Choder"
+      person_id: "55371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Girl"
+      performer: "Joyce Jillson"
+      person_id: "60523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Urchin"
+      performer: "Kay Cole"
+      person_id: "62820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Urchin"
+      performer: "Laura Michaels"
+      person_id: "64976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Urchin"
+      performer: "Linda Rae Hager"
+      person_id: "67810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Urchin"
+      performer: "Lori Browne"
+      person_id: "68637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Urchin"
+      performer: "Lori Cesar"
+      person_id: "68639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Urchin"
+      performer: "Marlene Dell"
+      person_id: "74876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Urchin"
+      performer: "Mitzi Feinn"
+      person_id: "81227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Bully"
+      performer: "Murray Tannenbaum"
+      person_id: "83068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Urchin"
+      performer: "Pamela Gruen"
+      person_id: "86637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Urchin"
+      performer: "Rawley Bates"
+      person_id: "91456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir"
+      performer: "Rod McLennan"
+      person_id: "95266"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Anthony Newley"
+      person_id: "6222"
+    - department: "music"
+      role: "musical director"
+      name: "John Passaretti"
+      person_id: "58307"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "music"
+      role: "orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "direction"
+      role: "director"
+      name: "Anthony Newley"
+      person_id: "6222"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Buff Shurr"
+      person_id: "13455"
+    - department: "direction"
+      role: "choreographer"
+      name: "Gillian Lynne"
+      person_id: "40560"
+    - department: "design"
+      role: "costume designer"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "sound designer"
+      name: "Robert Maybaum"
+      person_id: "94508"
+  producers:
+    - role: "producer (in association with)"
+      name: "Bernard Delfont"
+      person_id: "9581"
+    - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "associate producer"
+      name: "Samuel Liff"
+      person_id: "98381"
+  crew:
+    - role: "stage manager"
+      name: "Bob Broadway"
+      person_id: "11942"
+    - role: "production stage manager"
+      name: "Gene Perlowin"
+      person_id: "38015"
+    - role: "assistant stage manager"
+      name: "Linda Rae Hager"
+      person_id: "67810"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Roar of the Greasepaint – The Smell of the Crowd"
+  url: "https://en.wikipedia.org/wiki/The_Roar_of_the_Greasepaint_%E2%80%93_The_Smell_of_the_Crowd"
+  pageid: 2777837
+  match_score: 4
+  summary: "The Roar of the Greasepaint – The Smell of the Crowd is a musical with a book, music, and lyrics by Leslie Bricusse and Anthony Newley. The musical is best known for introducing the standards \"Look at That Face\", \"A Wonderful Day Like Today\", \"Who Can I Turn To?\", \"Feeling Good\", and \"The Joker\". The show title is a transposition of the phrase \"the smell of the greasepaint, the roar of the crowd,\" referring to the experience of theatre performers."
+  plot: "Resembling a music hall production more than a book musical, the allegorical plot examines the maintenance of the status quo between the upper and lower classes of British society in the 1960s. The two main characters are Sir and Cocky. Since Sir is forever changing the rules of the game of life, downtrodden young Cocky always gets the short end of the stick. Assisting Sir is his eager disciple Kid, anxious to pick up bits of wisdom while helping keep Cocky in his place.  Cocky tries to beat Sir at the game, first by getting a job, and then with love, but Sir bests him both times. Cocky is re-inspired when he sees a new character, the Negro, win the game behind his and Sir's backs. By ignoring the rules, Cocky manages to win, but neither he nor Sir can function without the other. The show ends with both of them frozen in a pose arguing which way to go next."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Roar of the Greasepaint - The Smell of the Crowd
 
 *Original musical · opened 16 May 1965 at the Shubert Theatre (Broadway), New York*
+
+## Summary
+
+The Roar of the Greasepaint – The Smell of the Crowd is a musical with a book, music, and lyrics by Leslie Bricusse and Anthony Newley. The musical is best known for introducing the standards "Look at That Face", "A Wonderful Day Like Today", "Who Can I Turn To?", "Feeling Good", and "The Joker". The show title is a transposition of the phrase "the smell of the greasepaint, the roar of the crowd," referring to the experience of theatre performers.
 
 ## Run
 
@@ -34,21 +322,48 @@ sources:
 | Previewed from | — |
 | Closed | 1965-12-04 |
 | Performances | 231 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Cocky | Anthony Newley, Edward Earle |
-| Sir | Cyril Ritchard, Rod McLennan |
+| Cocky | Edward Earle |
+| Cocky | Anthony Newley |
+| Sir | Cyril Ritchard |
+| Sir | Rod McLennan |
 | The Bully | Murray Tannenbaum |
 | The Girl | Joyce Jillson |
-| The Negro | Bob Broadway, Gilbert Price |
-| Urchin | Boni Enten, Cyndi Howard, Debbie Palmer, Gloria Chu, Heather Taylor, Jill Choder, Kay Cole, Laura Michaels, Linda Rae Hager, Lori Browne, Lori Cesar, Marlene Dell, Mitzi Feinn, Pamela Gruen, Rawley Bates |
+| The Negro | Bob Broadway |
+| The Negro | Gilbert Price |
+| Urchin | Boni Enten |
+| Urchin | Cyndi Howard |
+| Urchin | Debbie Palmer |
+| Urchin | Gloria Chu |
+| Urchin | Heather Taylor |
+| Urchin | Jill Choder |
+| Urchin | Kay Cole |
+| Urchin | Laura Michaels |
+| Urchin | Linda Rae Hager |
+| Urchin | Lori Browne |
+| Urchin | Lori Cesar |
+| Urchin | Marlene Dell |
+| Urchin | Mitzi Feinn |
+| Urchin | Pamela Gruen |
+| Urchin | Rawley Bates |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -95,6 +410,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Gene Perlowin |
 | stage manager | Bob Broadway |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -108,17 +427,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | settings/lighting | Sean Kenny |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Resembling a music hall production more than a book musical, the allegorical plot examines the maintenance of the status quo between the upper and lower classes of British society in the 1960s. The two main characters are Sir and Cocky. Since Sir is forever changing the rules of the game of life, downtrodden young Cocky always gets the short end of the stick. Assisting Sir is his eager disciple Kid, anxious to pick up bits of wisdom while helping keep Cocky in his place.  Cocky tries to beat Sir at the game, first by getting a job, and then with love, but Sir bests him both times. Cocky is re-inspired when he sees a new character, the Negro, win the game behind his and Sir's backs. By ignoring the rules, Cocky manages to win, but neither he nor Sir can function without the other. The show ends with both of them frozen in a pose arguing which way to go next.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Roar of the Greasepaint – The Smell of the Crowd](https://en.wikipedia.org/wiki/The_Roar_of_the_Greasepaint_%E2%80%93_The_Smell_of_the_Crowd) (CC BY-SA).

@@ -1,30 +1,537 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7597"
 title: "Too Many Girls"
 slug: "too-many-girls-1939"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1939-10-18"
-closing_date: "1940-05-18"
-preview_date: null
-performances: 249
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Imperial Theatre"
-  city: "New York"
-  id: "5042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1939-10-18"
+  closing: "1940-05-18"
+counts:
+  previews: null
+  performances: 249
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Imperial Theatre (Broadway)"
+      city: "New York"
+      start: "1939-10-18"
+      end: "1940-05-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dancer"
+      performer: "Alice Craig"
+      person_id: "3213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Co-Ed"
+      performer: "Amarilla Morris"
+      person_id: "4213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Co-Ed"
+      performer: "Anna Mae Tesslo"
+      person_id: "5622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Co-Ed"
+      performer: "Betty Boyce"
+      person_id: "10498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Co-Ed"
+      performer: "Betty De+Elmo"
+      person_id: "10556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Student"
+      performer: "Bob Howard"
+      person_id: "12033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Student"
+      performer: "Bob Shaw"
+      person_id: "12147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff Andaluz"
+      performer: "Byron Shores"
+      person_id: "13656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Co-Ed"
+      performer: "Charlene Harkins"
+      person_id: "15840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Co-Ed"
+      performer: "Claire Wolf"
+      person_id: "18435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Student"
+      performer: "Clarence Jaeger"
+      person_id: "18625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harvey Casey"
+      performer: "Clyde Fillmore"
+      person_id: "19205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Co-Ed"
+      performer: "Davenie Watson"
+      person_id: "21462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manuelito"
+      performer: "Desi Arnaz"
+      person_id: "23163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Six Co-Eds"
+      performer: "Diane Sinclair"
+      person_id: "23410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pepe"
+      performer: "Diosa Costello"
+      person_id: "23637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Co-Ed"
+      performer: "Dorothy Poplar"
+      person_id: "25335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jojo Jordan"
+      performer: "Eddie Bracken"
+      person_id: "26694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy"
+      performer: "Edison Rice"
+      person_id: "26983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Co-Ed"
+      performer: "Florine Callahan"
+      person_id: "34352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al Terwillinger"
+      performer: "Hal LeRoy"
+      person_id: "42910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Lister"
+      performer: "Hans Robert"
+      person_id: "43119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Student"
+      performer: "Harold Young"
+      person_id: "43491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hawker"
+      performer: "Harry Jackson"
+      person_id: "44091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hawker"
+      performer: "\"i\" Harry Jackson"
+      person_id: "44092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Student"
+      performer: "Harry Pedersen"
+      person_id: "44295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Student"
+      performer: "Herb Lurie"
+      person_id: "46495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Tewksbury"
+      performer: "Ivy Scott"
+      person_id: "49190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Student"
+      performer: "Jack Riley"
+      person_id: "50605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beverly Waverly"
+      performer: "James MacColl"
+      person_id: "51846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Robin Hoods"
+      performer: "James Wilkinson"
+      person_id: "52304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Co-Ed"
+      performer: "Jeanette Lavis"
+      person_id: "53888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Student"
+      performer: "John Beton"
+      person_id: "56900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fifth Co-Ed"
+      performer: "Key Taylor"
+      person_id: "63737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Co-Ed"
+      performer: "La Verne Lupton"
+      person_id: "64458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Talullah Lou"
+      performer: "Leila Ernst"
+      person_id: "65841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Co-Ed"
+      performer: "Leonor Sola"
+      person_id: "66514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Co-Ed"
+      performer: "Libby Bennett"
+      person_id: "67140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Co-Ed"
+      performer: "Lita Lede"
+      person_id: "68092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Co-Ed"
+      performer: "Louise de Forrest"
+      person_id: "69669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Consuelo Casey"
+      performer: "Marcy Wescott"
+      person_id: "72243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Co-Ed"
+      performer: "Marge Ellis"
+      person_id: "72751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Co-Ed"
+      performer: "Margorie Baglin"
+      person_id: "72864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eileen Eilers"
+      performer: "Mary Jane Walsh"
+      person_id: "75910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sue"
+      performer: "Mildred Law"
+      person_id: "79803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Co-Ed"
+      performer: "Mildred Patterson"
+      person_id: "79848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Co-Ed"
+      performer: "Mildred Solly"
+      person_id: "79885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Co-Ed"
+      performer: "Olga Suarez"
+      person_id: "85802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Student"
+      performer: "Randolph Hughes"
+      person_id: "91327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Co-Ed"
+      performer: "Renee Cettel"
+      person_id: "92181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clint Kelley"
+      performer: "Richard Kollmar"
+      person_id: "92886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Robin Hoods"
+      performer: "Robert Arnold"
+      person_id: "93703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Robin Hoods"
+      performer: "Romolo Di Spirito"
+      person_id: "95592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Student"
+      performer: "Russ Milton"
+      person_id: "96905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Co-Ed"
+      performer: "Sondra Barrett"
+      person_id: "100511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Student"
+      performer: "Van Johnson"
+      person_id: "106678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Six Co-Eds"
+      performer: "Vera Fern"
+      person_id: "106855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Student"
+      performer: "Vernon Hammer"
+      person_id: "107003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Robin Hoods"
+      performer: "William Mende"
+      person_id: "111170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy Sheriff"
+      performer: "Willis Duncan"
+      person_id: "111799"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Harry S Levant"
+      person_id: "44364"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Robert Alton"
+      person_id: "93688"
+    - department: "direction"
+      role: "choreographer"
+      name: "\"i\" Robert Alton"
+      person_id: "93689"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Too Many Girls (musical)"
+  url: "https://en.wikipedia.org/wiki/Too_Many_Girls_%28musical%29"
+  pageid: 9846719
+  match_score: 11
+  summary: "Too Many Girls is a Broadway musical comedy which was adapted for a 1940 film version starring Lucille Ball. The original Broadway production is noteworthy for advancing the career of musician Desi Arnaz. The music was composed by Richard Rodgers, the lyrics by Lorenz Hart, and the book was by George Marion, Jr."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Too Many Girls
 
 *Original musical · opened 18 October 1939 at the Imperial Theatre (Broadway), New York*
+
+## Summary
+
+Too Many Girls is a Broadway musical comedy which was adapted for a 1940 film version starring Lucille Ball. The original Broadway production is noteworthy for advancing the career of musician Desi Arnaz. The music was composed by Richard Rodgers, the lyrics by Lorenz Hart, and the book was by George Marion, Jr.
 
 ## Run
 
@@ -34,8 +541,14 @@ sources:
 | Previewed from | — |
 | Closed | 1940-05-18 |
 | Performances | 249 |
-| Theatre | Imperial Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Imperial Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +557,26 @@ sources:
 | Al Terwillinger | Hal LeRoy |
 | Beverly Waverly | James MacColl |
 | Clint Kelley | Richard Kollmar |
-| Co-Ed | Amarilla Morris, Anna Mae Tesslo, Betty Boyce, Betty De+Elmo, Charlene Harkins, Claire Wolf, Davenie Watson, Dorothy Poplar, Florine Callahan, Jeanette Lavis, Libby Bennett, Lita Lede, Louise de Forrest, Marge Ellis, Margorie Baglin, Mildred Patterson, Mildred Solly, Olga Suarez, Renee Cettel, Sondra Barrett |
+| Co-Ed | Sondra Barrett |
+| Co-Ed | Betty Boyce |
+| Co-Ed | Betty De+Elmo |
+| Co-Ed | Charlene Harkins |
+| Co-Ed | Claire Wolf |
+| Co-Ed | Davenie Watson |
+| Co-Ed | Dorothy Poplar |
+| Co-Ed | Florine Callahan |
+| Co-Ed | Amarilla Morris |
+| Co-Ed | Jeanette Lavis |
+| Co-Ed | Anna Mae Tesslo |
+| Co-Ed | Libby Bennett |
+| Co-Ed | Lita Lede |
+| Co-Ed | Louise de Forrest |
+| Co-Ed | Marge Ellis |
+| Co-Ed | Margorie Baglin |
+| Co-Ed | Mildred Patterson |
+| Co-Ed | Mildred Solly |
+| Co-Ed | Olga Suarez |
+| Co-Ed | Renee Cettel |
 | Consuelo Casey | Marcy Wescott |
 | Cowboy | Edison Rice |
 | Dancer | Alice Craig |
@@ -52,22 +584,42 @@ sources:
 | Eileen Eilers | Mary Jane Walsh |
 | Fifth Co-Ed | Key Taylor |
 | Harvey Casey | Clyde Fillmore |
-| Hawker | "i" Harry Jackson, Harry Jackson |
+| Hawker | Harry Jackson |
+| Hawker | "i" Harry Jackson |
 | Jojo Jordan | Eddie Bracken |
 | Manuelito | Desi Arnaz |
 | Mr. Lister | Hans Robert |
 | Mrs. Tewksbury | Ivy Scott |
-| One of the Robin Hoods | James Wilkinson, Robert Arnold, Romolo Di Spirito, William Mende |
-| One of the Six Co-Eds | Diane Sinclair, Vera Fern |
+| One of the Robin Hoods | William Mende |
+| One of the Robin Hoods | James Wilkinson |
+| One of the Robin Hoods | Robert Arnold |
+| One of the Robin Hoods | Romolo Di Spirito |
+| One of the Six Co-Eds | Vera Fern |
+| One of the Six Co-Eds | Diane Sinclair |
 | Pepe | Diosa Costello |
 | Second Co-Ed | Leonor Sola |
 | Sheriff Andaluz | Byron Shores |
-| Student | Bob Howard, Bob Shaw, Clarence Jaeger, Harold Young, Harry Pedersen, Herb Lurie, Jack Riley, John Beton, Randolph Hughes, Russ Milton, Van Johnson, Vernon Hammer |
+| Student | Van Johnson |
+| Student | Vernon Hammer |
+| Student | Bob Howard |
+| Student | Bob Shaw |
+| Student | Clarence Jaeger |
+| Student | Harold Young |
+| Student | Harry Pedersen |
+| Student | Herb Lurie |
+| Student | Jack Riley |
+| Student | John Beton |
+| Student | Randolph Hughes |
+| Student | Russ Milton |
 | Sue | Mildred Law |
 | Talullah Lou | Leila Ernst |
 | Third Co-Ed | La Verne Lupton |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -82,18 +634,56 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | choreographer | "i" Robert Alton |
 | choreographer (musical staging) | Robert Alton |
 
-## Data gaps
+## Design
 
-- No preview date recorded.
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Too Many Girls (musical)](https://en.wikipedia.org/wiki/Too_Many_Girls_%28musical%29) (CC BY-SA).

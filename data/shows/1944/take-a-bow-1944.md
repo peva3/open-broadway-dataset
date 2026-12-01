@@ -1,25 +1,294 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320842"
 title: "Take a Bow"
 slug: "take-a-bow-1944"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1944-06-15"
-closing_date: "1944-06-24"
-preview_date: null
-performances: 12
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1944-06-15"
+  closing: "1944-06-24"
+counts:
+  previews: null
+  performances: 12
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1944-06-15"
+      end: "1944-06-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Alan Cross"
+      person_id: "1793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Bee Farnum"
+      person_id: "8994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Betty Baussher"
+      person_id: "10478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Betty Francys"
+      person_id: "10591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Charlotte Lorraine"
+      person_id: "17343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Chico Marx"
+      person_id: "17606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Darlene Zito"
+      person_id: "21301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Doris Call"
+      person_id: "24631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Elaine Meredith"
+      person_id: "28912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Elaine Singer"
+      person_id: "28926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gene Sheldon"
+      person_id: "38035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Henry Dunn"
+      person_id: "46101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jay C Flippen"
+      person_id: "53255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Johnny Mack"
+      person_id: "58950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "June Powers"
+      person_id: "61488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Kay Popp"
+      person_id: "62877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Loretta Fischer"
+      person_id: "68586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Marion Kay"
+      person_id: "74103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marjery Fielding's Dancers"
+      person_id: "74304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mary Raye"
+      person_id: "76198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Murtah Sisters"
+      person_id: "83084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pat Rooney"
+      person_id: "86859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Rosemary Ryan"
+      person_id: "96303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Think A Drink Hoffman"
+      person_id: "104299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Whitson Brothers"
+      person_id: "109810"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Ray Kavanaugh"
+      person_id: "91551"
+    - department: "music"
+      role: "composer"
+      name: "Ted Murray"
+      person_id: "103254"
+    - department: "direction"
+      role: "choreographer"
+      name: "Marjery Fielding"
+      person_id: "74303"
+    - department: "direction"
+      role: "director"
+      name: "Wally Wanger"
+      person_id: "108888"
+    - department: "design"
+      role: "costume designer"
+      name: "Bentley Wallace"
+      person_id: "9514"
+    - department: "design"
+      role: "scenic designer"
+      name: "Kaj Velden"
+      person_id: "61706"
+  producers:
+    - role: "producer"
+      name: "Lou Walters"
+      person_id: "68947"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Take a Bow
@@ -34,17 +303,50 @@ sources:
 | Previewed from | — |
 | Closed | 1944-06-24 |
 | Performances | 12 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Lady of the Ensemble | Bee Farnum, Betty Baussher, Betty Francys, Charlotte Lorraine, Darlene Zito, Doris Call, Elaine Meredith, Elaine Singer, June Powers, Kay Popp, Marion Kay, Rosemary Ryan |
-| Performer | Alan Cross, Chico Marx, Gene Sheldon, Henry Dunn, Jay C Flippen, Johnny Mack, Loretta Fischer, Marjery Fielding's Dancers, Mary Raye, Murtah Sisters, Pat Rooney, Think A Drink Hoffman, Whitson Brothers |
+| Lady of the Ensemble | Betty Baussher |
+| Lady of the Ensemble | Betty Francys |
+| Lady of the Ensemble | Charlotte Lorraine |
+| Lady of the Ensemble | Darlene Zito |
+| Lady of the Ensemble | Doris Call |
+| Lady of the Ensemble | Elaine Meredith |
+| Lady of the Ensemble | Elaine Singer |
+| Lady of the Ensemble | June Powers |
+| Lady of the Ensemble | Kay Popp |
+| Lady of the Ensemble | Marion Kay |
+| Lady of the Ensemble | Bee Farnum |
+| Lady of the Ensemble | Rosemary Ryan |
+| Performer | Think A Drink Hoffman |
+| Performer | Whitson Brothers |
+| Performer | Chico Marx |
+| Performer | Alan Cross |
+| Performer | Gene Sheldon |
+| Performer | Henry Dunn |
+| Performer | Jay C Flippen |
+| Performer | Johnny Mack |
+| Performer | Loretta Fischer |
+| Performer | Marjery Fielding's Dancers |
+| Performer | Mary Raye |
+| Performer | Murtah Sisters |
+| Performer | Pat Rooney |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -73,18 +375,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Lou Walters |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

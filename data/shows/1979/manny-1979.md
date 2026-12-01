@@ -1,25 +1,190 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323397"
 title: "Manny"
 slug: "manny-1979"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1979-04-18"
-closing_date: "1979-05-13"
-preview_date: null
-performances: 31
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Century Theatre"
-  city: "New York"
-  id: "7180"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1979-04-18"
+  closing: "1979-05-13"
+counts:
+  previews: null
+  performances: 31
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Century Theatre"
+      city: "New York"
+      start: "1979-04-18"
+      end: "1979-05-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Gladys"
+      performer: "Frances Helm"
+      person_id: "34663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry"
+      performer: "Hy Anzell"
+      person_id: "47826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie, Jr."
+      performer: "Loren Haynes"
+      person_id: "68540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margarita"
+      performer: "Maxine Taylor Morris"
+      person_id: "77516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Debbie"
+      performer: "Myra Chason"
+      person_id: "83119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice of Award Presenter"
+      performer: "Paul Guskin"
+      person_id: "87657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Pierre Epstein"
+      person_id: "90168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manny"
+      performer: "Raymond Serra"
+      person_id: "91795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Suni Castrilli"
+      person_id: "101989"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Harold J Kennedy"
+      person_id: "43324"
+    - department: "direction"
+      role: "art director"
+      name: "Sam Harte"
+      person_id: "98104"
+    - department: "design"
+      role: "costume designer"
+      name: "Bob Graham"
+      person_id: "12009"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Kasarda"
+      person_id: "57861"
+    - department: "design"
+      role: "hair designer"
+      name: "Marylou Conforti"
+      person_id: "76400"
+    - department: "design"
+      role: "lighting designer"
+      name: "Rick Belzer"
+      person_id: "93311"
+  producers:
+    - role: "associate producer"
+      name: "Howard Effron"
+      person_id: "47397"
+    - role: "producer"
+      name: "Manny Taustine"
+      person_id: "71885"
+  crew:
+    - role: "production stage manager"
+      name: "Gary Stein"
+      person_id: "37772"
+    - role: "assistant stage manager"
+      name: "Paul Guskin"
+      person_id: "87657"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Manny
@@ -34,8 +199,14 @@ sources:
 | Previewed from | — |
 | Closed | 1979-05-13 |
 | Performances | 31 |
-| Theatre | Century Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Century Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +222,15 @@ sources:
 | Sam | Pierre Epstein |
 | Voice of Award Presenter | Paul Guskin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,6 +265,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Paul Guskin |
 | production stage manager | Gary Stein |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -93,17 +276,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Raymond Serra |
 | production associate | Joseph Peck |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

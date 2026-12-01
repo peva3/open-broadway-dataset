@@ -1,30 +1,339 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322890"
 title: "Witness for the Prosecution"
 slug: "witness-for-the-prosecution-1954"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1954-12-16"
-closing_date: "1956-06-30"
-preview_date: null
-performances: 645
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Henry Miller's Theatre"
-  city: "New York"
-  id: "5039"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1954-12-16"
+  closing: "1956-06-30"
+counts:
+  previews: null
+  performances: 645
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Henry Miller's Theatre"
+      city: "New York"
+      start: "1954-12-16"
+      end: "1956-06-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Barrister"
+      performer: "Albert Richards"
+      person_id: "2211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Juror"
+      performer: "Andrew George"
+      person_id: "4704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Usher"
+      performer: "Arthur Oshlag"
+      person_id: "7216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barrister"
+      performer: "Brace Conning"
+      person_id: "12555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Bryan Herbert"
+      person_id: "13298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inspector Hearne"
+      performer: "Claude Horton"
+      person_id: "18788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Other Woman"
+      performer: "Dawn Steinkamp"
+      person_id: "22496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Juror"
+      performer: "Dolores Rashid"
+      person_id: "23828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Myers, Q.C."
+      performer: "Ernest Clark"
+      person_id: "31466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Wilfrid Robarts, Q.C."
+      performer: "Francis L Sullivan"
+      person_id: "35037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barrister"
+      performer: "Franklyn Monroe"
+      person_id: "36226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonard Vole"
+      performer: "Gene Lyons"
+      person_id: "37984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carter"
+      performer: "Gordon Nelson"
+      person_id: "41329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Wyatt"
+      performer: "Guy Spaull"
+      person_id: "42378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge's Clerk"
+      performer: "Harold Webster"
+      person_id: "43472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barrister"
+      performer: "Henry Craig Nelso"
+      person_id: "46062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Justice Wainwright"
+      performer: "Horace Braham"
+      person_id: "47267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Foreman of the Jury"
+      performer: "Jack Bittner"
+      person_id: "50085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greta"
+      performer: "Mary Barclay"
+      person_id: "75579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Clegg"
+      performer: "Michael McAloney"
+      person_id: "78951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Romaine"
+      performer: "Patricia Jessel"
+      person_id: "87015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alderman"
+      performer: "R Cobden Smith"
+      person_id: "90642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Plain Clothes Detective"
+      performer: "Ralph Leonard"
+      person_id: "91108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Warder"
+      performer: "Ralph Roberts"
+      person_id: "91164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Mayhew"
+      performer: "Robin Craven"
+      person_id: "95127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk of the Court"
+      performer: "Ronald Dawson"
+      person_id: "95740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barrister"
+      performer: "Ruth Greene"
+      person_id: "97189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barrister"
+      performer: "Sam Kramer"
+      person_id: "98126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janet Mackenzie"
+      performer: "Una O'Connor"
+      person_id: "106419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Stenogapher"
+      performer: "WH Thomas"
+      person_id: "108701"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Judd Mathison"
+      person_id: "60646"
+    - department: "direction"
+      role: "director"
+      name: "Robert Lewis"
+      person_id: "94418"
+    - department: "design"
+      role: "costume designer"
+      name: "Kathryn B Miller"
+      person_id: "62580"
+    - department: "design"
+      role: "production designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "producer"
+      name: "Peter Saunders"
+      person_id: "89416"
+  crew:
+    - role: "assistant stage manager"
+      name: "Eugene Stuckmann"
+      person_id: "32454"
+    - role: "production stage manager"
+      name: "John Effrat"
+      person_id: "57372"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Witness for the Prosecution (play)"
+  url: "https://en.wikipedia.org/wiki/Witness_for_the_Prosecution_%28play%29"
+  pageid: 6198241
+  match_score: 8
+  summary: "Witness for the Prosecution is a play adapted by Agatha Christie from her 1925 short story \"Traitor's Hands\". The play opened in London on 28 October 1953 at the Winter Garden Theatre (although the first performance had been in Nottingham on 28 September). It was produced by Sir Peter Saunders."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Witness for the Prosecution
 
 *Original play · opened 16 December 1954 at the Henry Miller's Theatre, New York*
+
+## Summary
+
+Witness for the Prosecution is a play adapted by Agatha Christie from her 1925 short story "Traitor's Hands". The play opened in London on 28 October 1953 at the Winter Garden Theatre (although the first performance had been in Nottingham on 28 September). It was produced by Sir Peter Saunders.
 
 ## Run
 
@@ -34,15 +343,26 @@ sources:
 | Previewed from | — |
 | Closed | 1956-06-30 |
 | Performances | 645 |
-| Theatre | Henry Miller's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Henry Miller's Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Alderman | R Cobden Smith |
-| Barrister | Albert Richards, Brace Conning, Franklyn Monroe, Henry Craig Nelso, Ruth Greene, Sam Kramer |
+| Barrister | Brace Conning |
+| Barrister | Albert Richards |
+| Barrister | Franklyn Monroe |
+| Barrister | Henry Craig Nelso |
+| Barrister | Ruth Greene |
+| Barrister | Sam Kramer |
 | Carter | Gordon Nelson |
 | Clerk of the Court | Ronald Dawson |
 | Court Stenogapher | WH Thomas |
@@ -67,7 +387,15 @@ sources:
 | Third Juror | Dolores Rashid |
 | Warder | Ralph Roberts |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -99,6 +427,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Eugene Stuckmann |
 | production stage manager | John Effrat |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -106,17 +438,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production assistant | Betsy Holland |
 | theatre owner / operator | Gilbert Miller |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Witness for the Prosecution (play)](https://en.wikipedia.org/wiki/Witness_for_the_Prosecution_%28play%29) (CC BY-SA).

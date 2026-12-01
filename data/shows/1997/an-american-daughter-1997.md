@@ -1,30 +1,377 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311797"
 title: "An American Daughter"
 slug: "an-american-daughter-1997"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1997-04-13"
-closing_date: "1997-06-29"
-preview_date: null
-performances: 89
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1997-04-13"
+  closing: "1997-06-29"
+counts:
+  previews: null
+  performances: 89
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1997-04-13"
+      end: "1997-06-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Television Crew"
+      performer: "Alison Tatlock"
+      person_id: "3613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy"
+      performer: "Andrew Dolan"
+      person_id: "4688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morrow McCarthy"
+      performer: "Bruce Norris"
+      person_id: "13226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Television/Radio Personality"
+      performer: "Charlie Rose"
+      person_id: "17232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timber Tucker"
+      performer: "Cotter Smith"
+      person_id: "19873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Television Crew"
+      performer: "Denise Burse"
+      person_id: "22952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Television Crew"
+      performer: "Drew Barr"
+      person_id: "25813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quincy Quince"
+      performer: "Elizabeth Marvel"
+      person_id: "29670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice of the Boys"
+      performer: "Erich Bergen"
+      person_id: "31317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Alan Hughes"
+      performer: "Hal Holbrook"
+      person_id: "42902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lyssa Dent Hughes"
+      performer: "Kate Nelligan"
+      person_id: "62097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lyssa Dent Hughes"
+      performer: "\"i\" Lee Bryant"
+      person_id: "65576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judith B. Kaufman"
+      performer: "Lynne Thigpen"
+      person_id: "70520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Television/Radio Personality"
+      performer: "Michael Kinsley"
+      person_id: "78853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte \"Chubby\" Hughes"
+      performer: "Penny Fuller"
+      person_id: "88778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Robbins"
+      performer: "Peter Benson"
+      person_id: "89024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Abrahmson"
+      performer: "Peter Riegert"
+      person_id: "89401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Television/Radio Personality"
+      performer: "Peter Schweitzer"
+      person_id: "89425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Television Crew"
+      performer: "Ron Parady"
+      person_id: "95669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Television/Radio Personality"
+      performer: "Russ Titelman"
+      person_id: "96909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Television/Radio Personality"
+      performer: "Sarah Wallace"
+      person_id: "98822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Television/Radio Personality"
+      performer: "Susan Stamberg"
+      person_id: "102194"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "lct casting director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "lct director of development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "lct director of marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "design"
+      role: "sound designer"
+      name: "Donna Riley"
+      person_id: "24475"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "lighting designer"
+      name: "Pat Collins"
+      person_id: "86779"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "lct production manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "assistant stage manager"
+      name: "Mary Fran Loftus"
+      person_id: "75779"
+    - role: "stage manager"
+      name: "Roy Harris"
+      person_id: "96547"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1997-03-23"
+  last_week: "1997-06-29"
+  weeks: 15
+  total_gross: 2712516
+  total_attendance: 93476
+  total_performances: 89
+  average_ticket: 29.02
+  average_capacity_pct: 75.1
+  best_week: "1997-05-04"
+  best_week_gross: 219328
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1997-03-23"
+      gross: 84649
+      attendance: 3703
+      capacity_pct: 85.8
+      performances: 0
+    - week: "1997-03-30"
+      gross: 186463
+      attendance: 7765
+      capacity_pct: 89.96
+      performances: 0
+    - week: "1997-04-06"
+      gross: 174187
+      attendance: 7395
+      capacity_pct: 85.67
+      performances: 0
+    - week: "1997-04-13"
+      gross: 149465
+      attendance: 6506
+      capacity_pct: 75.37
+      performances: 1
+    - week: "1997-04-20"
+      gross: 184490
+      attendance: 6654
+      capacity_pct: 77.09
+      performances: 8
+    - week: "1997-04-27"
+      gross: 217466
+      attendance: 7306
+      capacity_pct: 84.64
+      performances: 8
+    - week: "1997-05-04"
+      gross: 219328
+      attendance: 7130
+      capacity_pct: 82.6
+      performances: 8
+    - week: "1997-05-11"
+      gross: 207850
+      attendance: 6813
+      capacity_pct: 78.93
+      performances: 8
+    - week: "1997-05-18"
+      gross: 211216
+      attendance: 7186
+      capacity_pct: 83.25
+      performances: 8
+    - week: "1997-05-25"
+      gross: 210475
+      attendance: 7255
+      capacity_pct: 84.05
+      performances: 8
+    - week: "1997-06-01"
+      gross: 187344
+      attendance: 6817
+      capacity_pct: 78.97
+      performances: 8
+    - week: "1997-06-08"
+      gross: 191355
+      attendance: 5764
+      capacity_pct: 66.77
+      performances: 8
+    - week: "1997-06-15"
+      gross: 147979
+      attendance: 3831
+      capacity_pct: 44.38
+      performances: 8
+    - week: "1997-06-22"
+      gross: 156545
+      attendance: 4203
+      capacity_pct: 48.69
+      performances: 8
+    - week: "1997-06-29"
+      gross: 183704
+      attendance: 5148
+      capacity_pct: 59.64
+      performances: 8
+wikipedia:
+  title: "An American Daughter"
+  url: "https://en.wikipedia.org/wiki/An_American_Daughter"
+  pageid: 20978949
+  match_score: 4
+  summary: "An American Daughter is a play written by Wendy Wasserstein. The play takes place in a living room in Georgetown, Washington, D.C."
+  plot: "Dr. Lyssa Dent Hughes is the daughter of a U.S. Senator. She appears to be headed for nomination as the U.S. Surgeon General until a background check reveals she once neglected to return a jury duty notice. Then, she makes a faux pas in comments about her homemaker mother that leaves her open to a media blitz and her certain nomination suddenly appears to be in doubt. She is supported by her best friend, Judith Kaufman, an \"African American Jewish feminist\" physician, who has her own set of troubles."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # An American Daughter
 
 *Original play · opened 13 April 1997 at the Cort Theatre (Broadway), New York*
+
+## Summary
+
+An American Daughter is a play written by Wendy Wasserstein. The play takes place in a living room in Georgetown, Washington, D.C.
 
 ## Run
 
@@ -34,8 +381,14 @@ sources:
 | Previewed from | — |
 | Closed | 1997-06-29 |
 | Performances | 89 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,17 +398,34 @@ sources:
 | Charlotte "Chubby" Hughes | Penny Fuller |
 | Jimmy | Andrew Dolan |
 | Judith B. Kaufman | Lynne Thigpen |
-| Lyssa Dent Hughes | "i" Lee Bryant, Kate Nelligan |
+| Lyssa Dent Hughes | Kate Nelligan |
+| Lyssa Dent Hughes | "i" Lee Bryant |
 | Morrow McCarthy | Bruce Norris |
 | Quincy Quince | Elizabeth Marvel |
 | Senator Alan Hughes | Hal Holbrook |
-| Television Crew | Alison Tatlock, Denise Burse, Drew Barr, Ron Parady |
-| Television/Radio Personality | Charlie Rose, Michael Kinsley, Peter Schweitzer, Russ Titelman, Sarah Wallace, Susan Stamberg |
+| Television Crew | Denise Burse |
+| Television Crew | Drew Barr |
+| Television Crew | Alison Tatlock |
+| Television Crew | Ron Parady |
+| Television/Radio Personality | Susan Stamberg |
+| Television/Radio Personality | Charlie Rose |
+| Television/Radio Personality | Michael Kinsley |
+| Television/Radio Personality | Peter Schweitzer |
+| Television/Radio Personality | Russ Titelman |
+| Television/Radio Personality | Sarah Wallace |
 | Timber Tucker | Cotter Smith |
 | Voice of the Boys | Erich Bergen |
 | Walter Abrahmson | Peter Riegert |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -92,6 +462,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | lct production manager | Jeff Hamlin |
 | stage manager | Roy Harris |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -100,17 +474,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Wendy Wasserstein |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 15 |
+| First report | 1997-03-23 |
+| Last report | 1997-06-29 |
+| Total gross | $2,712,516 |
+| Paid attendance | 93,476 |
+| Reported performances | 89 |
+| Average ticket | $29.02 |
+| Average capacity | 75.1% |
+| Best week | 1997-05-04 · $219,328 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Dr. Lyssa Dent Hughes is the daughter of a U.S. Senator. She appears to be headed for nomination as the U.S. Surgeon General until a background check reveals she once neglected to return a jury duty notice. Then, she makes a faux pas in comments about her homemaker mother that leaves her open to a media blitz and her certain nomination suddenly appears to be in doubt. She is supported by her best friend, Judith Kaufman, an "African American Jewish feminist" physician, who has her own set of troubles.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [An American Daughter](https://en.wikipedia.org/wiki/An_American_Daughter) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,830 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-331547"
 title: "A Bronx Tale: The Musical"
 slug: "a-bronx-tale-the-musical-2016"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2016-12-01"
-closing_date: "2018-08-19"
-preview_date: "2016-11-03"
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2016-11-03"
+  opening: "2016-12-01"
+  closing: "2018-08-19"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "2016-12-01"
+      end: "2018-08-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jane"
+      performer: "Ariana DeBose"
+      person_id: "6521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Calogero"
+      performer: "Athan Sporek"
+      person_id: "7531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Calogero"
+      performer: "Bobby Conte Thornton"
+      person_id: "12263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tyrone"
+      performer: "Bradley Gibson"
+      person_id: "12613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Brittany Conigatti"
+      person_id: "13024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cary Tedder"
+      person_id: "15211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Charlie Marcus"
+      person_id: "17222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Michael Garry"
+      person_id: "22063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dominic Nolfi"
+      person_id: "23876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Calogero"
+      performer: "Frankie Leoni"
+      person_id: "36139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gerald Caesar"
+      person_id: "39853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gilbert L. Bailey II"
+      person_id: "40484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Calogero"
+      performer: "Hudson Loverro"
+      person_id: "47624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joe Barbara"
+      person_id: "56223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joey Sorge"
+      person_id: "56672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jonathan Brody"
+      person_id: "59103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joseph J Simeone"
+      person_id: "59691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kaleigh Cronin"
+      person_id: "61712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Keith White"
+      person_id: "63035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kirstin Tucker"
+      person_id: "63950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosina"
+      performer: "Lucia Giannetta"
+      person_id: "69757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Barra"
+      person_id: "78446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michelle Aravena"
+      person_id: "79408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sonny"
+      performer: "Nick Cordero"
+      person_id: "84656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Paul Salvatoriello"
+      person_id: "87966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lorenzo"
+      performer: "Richard H Blake"
+      person_id: "92782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rory Max Kaplan"
+      person_id: "95895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ted Brunetti"
+      person_id: "103181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Trista Dollison"
+      person_id: "106195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Wonu Ogunfowora"
+      person_id: "112092"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "musical director"
+      name: "Jonathan Smith"
+      person_id: "59201"
+    - department: "music"
+      role: "music supervisor and arranger"
+      name: "Ron Melrose"
+      person_id: "95652"
+    - department: "direction"
+      role: "director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "co-director"
+      name: "Robert De+Niro"
+      person_id: "93969"
+    - department: "direction"
+      role: "choreographer"
+      name: "Sergio Trujillo"
+      person_id: "99320"
+    - department: "design"
+      role: "makeup designer"
+      name: "Anne Ford Coates"
+      person_id: "5818"
+    - department: "design"
+      role: "scenic designer"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "sound designer"
+      name: "Gareth Owen"
+      person_id: "37598"
+    - department: "design"
+      role: "lighting designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "costume designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+  producers:
+    - role: "producer"
+      name: "Cohen Private Ventures"
+      person_id: "19258"
+    - role: "associate producer"
+      name: "Todd Schmidt"
+      person_id: "105251"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2016-11-06"
+  last_week: "2018-08-05"
+  weeks: 92
+  total_gross: 68722926
+  total_attendance: 682876
+  total_performances: 700
+  average_ticket: 100.64
+  average_capacity_pct: 89.9
+  best_week: "2017-01-01"
+  best_week_gross: 1293125
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2016-11-06"
+      gross: 324821
+      attendance: 2991
+      capacity_pct: 95.5
+      performances: 0
+    - week: "2016-11-13"
+      gross: 678925
+      attendance: 6770
+      capacity_pct: 92.64
+      performances: 0
+    - week: "2016-11-20"
+      gross: 651268
+      attendance: 6755
+      capacity_pct: 92.43
+      performances: 0
+    - week: "2016-11-27"
+      gross: 717860
+      attendance: 6641
+      capacity_pct: 90.87
+      performances: 0
+    - week: "2016-12-04"
+      gross: 723675
+      attendance: 7898
+      capacity_pct: 94.56
+      performances: 4
+    - week: "2016-12-11"
+      gross: 913048
+      attendance: 8055
+      capacity_pct: 96.44
+      performances: 8
+    - week: "2016-12-18"
+      gross: 905783
+      attendance: 7957
+      capacity_pct: 95.27
+      performances: 8
+    - week: "2016-12-25"
+      gross: 739974
+      attendance: 6081
+      capacity_pct: 83.21
+      performances: 7
+    - week: "2017-01-01"
+      gross: 1293125
+      attendance: 9048
+      capacity_pct: 96.3
+      performances: 9
+    - week: "2017-01-08"
+      gross: 917804
+      attendance: 8050
+      capacity_pct: 96.38
+      performances: 8
+    - week: "2017-01-15"
+      gross: 935267
+      attendance: 8084
+      capacity_pct: 96.79
+      performances: 8
+    - week: "2017-01-22"
+      gross: 901698
+      attendance: 8069
+      capacity_pct: 96.61
+      performances: 8
+    - week: "2017-01-29"
+      gross: 916154
+      attendance: 8049
+      capacity_pct: 96.37
+      performances: 8
+    - week: "2017-02-05"
+      gross: 841270
+      attendance: 7666
+      capacity_pct: 91.79
+      performances: 8
+    - week: "2017-02-12"
+      gross: 844420
+      attendance: 7645
+      capacity_pct: 91.53
+      performances: 8
+    - week: "2017-02-19"
+      gross: 1068670
+      attendance: 8189
+      capacity_pct: 98.05
+      performances: 8
+    - week: "2017-02-26"
+      gross: 958282
+      attendance: 8130
+      capacity_pct: 97.34
+      performances: 8
+    - week: "2017-03-05"
+      gross: 846425
+      attendance: 7627
+      capacity_pct: 91.32
+      performances: 8
+    - week: "2017-03-12"
+      gross: 861783
+      attendance: 7861
+      capacity_pct: 94.12
+      performances: 8
+    - week: "2017-03-19"
+      gross: 826063
+      attendance: 7512
+      capacity_pct: 89.94
+      performances: 8
+    - week: "2017-03-26"
+      gross: 867519
+      attendance: 7920
+      capacity_pct: 94.83
+      performances: 8
+    - week: "2017-04-02"
+      gross: 850263
+      attendance: 7887
+      capacity_pct: 94.43
+      performances: 8
+    - week: "2017-04-09"
+      gross: 797825
+      attendance: 7415
+      capacity_pct: 88.78
+      performances: 8
+    - week: "2017-04-16"
+      gross: 858229
+      attendance: 8035
+      capacity_pct: 96.2
+      performances: 8
+    - week: "2017-04-23"
+      gross: 847292
+      attendance: 7854
+      capacity_pct: 94.04
+      performances: 8
+    - week: "2017-04-30"
+      gross: 820877
+      attendance: 7852
+      capacity_pct: 94.01
+      performances: 8
+    - week: "2017-05-07"
+      gross: 751489
+      attendance: 7121
+      capacity_pct: 85.26
+      performances: 8
+    - week: "2017-05-14"
+      gross: 804778
+      attendance: 7644
+      capacity_pct: 91.52
+      performances: 8
+    - week: "2017-05-21"
+      gross: 813279
+      attendance: 7776
+      capacity_pct: 93.1
+      performances: 8
+    - week: "2017-05-28"
+      gross: 770786
+      attendance: 7644
+      capacity_pct: 91.52
+      performances: 8
+    - week: "2017-06-04"
+      gross: 745249
+      attendance: 7187
+      capacity_pct: 86.05
+      performances: 8
+    - week: "2017-06-11"
+      gross: 790835
+      attendance: 7607
+      capacity_pct: 91.08
+      performances: 8
+    - week: "2017-06-18"
+      gross: 771461
+      attendance: 7491
+      capacity_pct: 89.69
+      performances: 8
+    - week: "2017-06-25"
+      gross: 786286
+      attendance: 7742
+      capacity_pct: 92.7
+      performances: 8
+    - week: "2017-07-02"
+      gross: 697208
+      attendance: 7527
+      capacity_pct: 90.12
+      performances: 8
+    - week: "2017-07-09"
+      gross: 660642
+      attendance: 7001
+      capacity_pct: 83.82
+      performances: 8
+    - week: "2017-07-16"
+      gross: 719078
+      attendance: 7585
+      capacity_pct: 90.82
+      performances: 8
+    - week: "2017-07-23"
+      gross: 727891
+      attendance: 7617
+      capacity_pct: 91.2
+      performances: 8
+    - week: "2017-07-30"
+      gross: 728962
+      attendance: 7953
+      capacity_pct: 95.22
+      performances: 8
+    - week: "2017-08-06"
+      gross: 690941
+      attendance: 7653
+      capacity_pct: 91.63
+      performances: 8
+    - week: "2017-08-13"
+      gross: 701132
+      attendance: 7568
+      capacity_pct: 90.61
+      performances: 8
+    - week: "2017-08-20"
+      gross: 662502
+      attendance: 7243
+      capacity_pct: 86.72
+      performances: 8
+    - week: "2017-08-27"
+      gross: 654985
+      attendance: 7594
+      capacity_pct: 90.92
+      performances: 8
+    - week: "2017-09-03"
+      gross: 645229
+      attendance: 7511
+      capacity_pct: 89.93
+      performances: 8
+    - week: "2017-09-10"
+      gross: 694829
+      attendance: 7047
+      capacity_pct: 84.38
+      performances: 8
+    - week: "2017-09-17"
+      gross: 761800
+      attendance: 7743
+      capacity_pct: 92.71
+      performances: 8
+    - week: "2017-09-24"
+      gross: 735786
+      attendance: 7589
+      capacity_pct: 90.86
+      performances: 8
+    - week: "2017-10-01"
+      gross: 713274
+      attendance: 7494
+      capacity_pct: 89.73
+      performances: 8
+    - week: "2017-10-08"
+      gross: 798218
+      attendance: 7900
+      capacity_pct: 94.59
+      performances: 8
+    - week: "2017-10-15"
+      gross: 786637
+      attendance: 7949
+      capacity_pct: 95.17
+      performances: 8
+    - week: "2017-10-22"
+      gross: 784397
+      attendance: 7816
+      capacity_pct: 93.58
+      performances: 8
+    - week: "2017-10-29"
+      gross: 782012
+      attendance: 7854
+      capacity_pct: 94.04
+      performances: 8
+    - week: "2017-11-05"
+      gross: 704766
+      attendance: 7237
+      capacity_pct: 86.65
+      performances: 8
+    - week: "2017-11-12"
+      gross: 806225
+      attendance: 7941
+      capacity_pct: 95.08
+      performances: 8
+    - week: "2017-11-19"
+      gross: 769783
+      attendance: 7622
+      capacity_pct: 91.26
+      performances: 8
+    - week: "2017-11-26"
+      gross: 905915
+      attendance: 7806
+      capacity_pct: 93.46
+      performances: 8
+    - week: "2017-12-03"
+      gross: 803518
+      attendance: 7252
+      capacity_pct: 86.83
+      performances: 8
+    - week: "2017-12-10"
+      gross: 897110
+      attendance: 7943
+      capacity_pct: 95.1
+      performances: 8
+    - week: "2017-12-17"
+      gross: 825884
+      attendance: 7489
+      capacity_pct: 89.67
+      performances: 8
+    - week: "2017-12-24"
+      gross: 708597
+      attendance: 6430
+      capacity_pct: 87.99
+      performances: 7
+    - week: "2017-12-31"
+      gross: 1244793
+      attendance: 9038
+      capacity_pct: 96.19
+      performances: 9
+    - week: "2018-01-07"
+      gross: 770783
+      attendance: 7751
+      capacity_pct: 92.8
+      performances: 8
+    - week: "2018-01-14"
+      gross: 830343
+      attendance: 7958
+      capacity_pct: 95.28
+      performances: 8
+    - week: "2018-01-21"
+      gross: 726004
+      attendance: 7520
+      capacity_pct: 90.04
+      performances: 8
+    - week: "2018-01-28"
+      gross: 748029
+      attendance: 7810
+      capacity_pct: 93.51
+      performances: 8
+    - week: "2018-02-04"
+      gross: 683940
+      attendance: 7358
+      capacity_pct: 88.1
+      performances: 8
+    - week: "2018-02-11"
+      gross: 607939
+      attendance: 6517
+      capacity_pct: 78.03
+      performances: 8
+    - week: "2018-02-18"
+      gross: 780479
+      attendance: 7772
+      capacity_pct: 93.06
+      performances: 8
+    - week: "2018-02-25"
+      gross: 709917
+      attendance: 7928
+      capacity_pct: 94.92
+      performances: 8
+    - week: "2018-03-04"
+      gross: 570439
+      attendance: 6400
+      capacity_pct: 76.63
+      performances: 8
+    - week: "2018-03-11"
+      gross: 592040
+      attendance: 6550
+      capacity_pct: 78.42
+      performances: 8
+    - week: "2018-03-18"
+      gross: 653823
+      attendance: 7789
+      capacity_pct: 93.26
+      performances: 8
+    - week: "2018-03-25"
+      gross: 599739
+      attendance: 6468
+      capacity_pct: 77.44
+      performances: 8
+    - week: "2018-04-01"
+      gross: 710184
+      attendance: 8000
+      capacity_pct: 95.79
+      performances: 8
+    - week: "2018-04-08"
+      gross: 757140
+      attendance: 8110
+      capacity_pct: 97.1
+      performances: 8
+    - week: "2018-04-15"
+      gross: 597414
+      attendance: 6699
+      capacity_pct: 80.21
+      performances: 8
+    - week: "2018-04-22"
+      gross: 582856
+      attendance: 6497
+      capacity_pct: 77.79
+      performances: 8
+    - week: "2018-04-29"
+      gross: 596233
+      attendance: 6744
+      capacity_pct: 80.75
+      performances: 8
+    - week: "2018-05-06"
+      gross: 469532
+      attendance: 5294
+      capacity_pct: 63.39
+      performances: 8
+    - week: "2018-05-13"
+      gross: 593410
+      attendance: 6675
+      capacity_pct: 79.92
+      performances: 8
+    - week: "2018-05-20"
+      gross: 618138
+      attendance: 7376
+      capacity_pct: 88.31
+      performances: 8
+    - week: "2018-05-27"
+      gross: 628532
+      attendance: 7025
+      capacity_pct: 84.11
+      performances: 8
+    - week: "2018-06-03"
+      gross: 542166
+      attendance: 6511
+      capacity_pct: 77.96
+      performances: 8
+    - week: "2018-06-10"
+      gross: 585891
+      attendance: 6645
+      capacity_pct: 79.56
+      performances: 8
+    - week: "2018-06-17"
+      gross: 599470
+      attendance: 7094
+      capacity_pct: 84.94
+      performances: 8
+    - week: "2018-06-24"
+      gross: 558775
+      attendance: 6729
+      capacity_pct: 80.57
+      performances: 8
+    - week: "2018-07-01"
+      gross: 543181
+      attendance: 6488
+      capacity_pct: 77.68
+      performances: 8
+    - week: "2018-07-08"
+      gross: 524499
+      attendance: 6507
+      capacity_pct: 77.91
+      performances: 8
+    - week: "2018-07-15"
+      gross: 582997
+      attendance: 6896
+      capacity_pct: 82.57
+      performances: 8
+    - week: "2018-07-22"
+      gross: 667359
+      attendance: 7749
+      capacity_pct: 92.78
+      performances: 8
+    - week: "2018-07-29"
+      gross: 737652
+      attendance: 8079
+      capacity_pct: 96.73
+      performances: 8
+    - week: "2018-08-05"
+      gross: 799425
+      attendance: 8282
+      capacity_pct: 99.16
+      performances: 8
+wikipedia:
+  title: "A Bronx Tale (musical)"
+  url: "https://en.wikipedia.org/wiki/A_Bronx_Tale_%28musical%29"
+  pageid: 50812837
+  match_score: 5
+  summary: "A Bronx Tale is a musical based on the play by the same name with a book by Chazz Palminteri, music by Alan Menken, and lyrics by Glenn Slater. After a ten-year development process, the original one-man show was adapted into a new musical and premiered at the Paper Mill Playhouse, in Millburn, New Jersey on February 4, 2016. It opened on Broadway December 1 later that year.\nThe original Broadway production was co-directed by Robert De Niro, who had directed the original film, and Jerry Zaks, who had directed the one-man show on Broadway in 2007. The show also features choreography by Sergio Trujillo. Tommy Mottola serves as the production's leading producer."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # A Bronx Tale: The Musical
 
 *Original musical · opened 01 December 2016 at the Longacre Theatre, New York*
+
+## Summary
+
+A Bronx Tale is a musical based on the play by the same name with a book by Chazz Palminteri, music by Alan Menken, and lyrics by Glenn Slater. After a ten-year development process, the original one-man show was adapted into a new musical and premiered at the Paper Mill Playhouse, in Millburn, New Jersey on February 4, 2016. It opened on Broadway December 1 later that year.
+The original Broadway production was co-directed by Robert De Niro, who had directed the original film, and Jerry Zaks, who had directed the one-man show on Broadway in 2007. The show also features choreography by Sergio Trujillo. Tommy Mottola serves as the production's leading producer.
 
 ## Run
 
@@ -34,24 +834,55 @@ sources:
 | Previewed from | 2016-11-03 |
 | Closed | 2018-08-19 |
 | Performances | unknown |
-| Theatre | Longacre Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Calogero | Bobby Conte Thornton |
-| Ensemble | Brittany Conigatti, Cary Tedder, David Michael Garry, Dominic Nolfi, Gilbert L. Bailey II, Joe Barbara, Joey Sorge, Jonathan Brody, Kaleigh Cronin, Keith White, Kirstin Tucker, Michael Barra, Paul Salvatoriello, Rory Max Kaplan, Ted Brunetti, Trista Dollison |
+| Ensemble | Ted Brunetti |
+| Ensemble | Trista Dollison |
+| Ensemble | Brittany Conigatti |
+| Ensemble | Cary Tedder |
+| Ensemble | David Michael Garry |
+| Ensemble | Dominic Nolfi |
+| Ensemble | Gilbert L. Bailey II |
+| Ensemble | Joe Barbara |
+| Ensemble | Joey Sorge |
+| Ensemble | Jonathan Brody |
+| Ensemble | Kaleigh Cronin |
+| Ensemble | Keith White |
+| Ensemble | Kirstin Tucker |
+| Ensemble | Michael Barra |
+| Ensemble | Paul Salvatoriello |
+| Ensemble | Rory Max Kaplan |
 | Jane | Ariana DeBose |
 | Lorenzo | Richard H Blake |
-| Performer | Charlie Marcus, Gerald Caesar, Joseph J Simeone, Michelle Aravena, Wonu Ogunfowora |
+| Performer | Wonu Ogunfowora |
+| Performer | Charlie Marcus |
+| Performer | Gerald Caesar |
+| Performer | Joseph J Simeone |
+| Performer | Michelle Aravena |
 | Rosina | Lucia Giannetta |
 | Sonny | Nick Cordero |
 | Tyrone | Bradley Gibson |
-| Young Calogero | Athan Sporek, Frankie Leoni, Hudson Loverro |
+| Young Calogero | Frankie Leoni |
+| Young Calogero | Hudson Loverro |
+| Young Calogero | Athan Sporek |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -88,6 +919,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | casting | Tara Rubin Casting |
 | producer | Cohen Private Ventures |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,18 +936,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | lyrics | Glenn Slater |
 | music | Alan Menken |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 92 |
+| First report | 2016-11-06 |
+| Last report | 2018-08-05 |
+| Total gross | $68,722,926 |
+| Paid attendance | 682,876 |
+| Reported performances | 700 |
+| Average ticket | $100.64 |
+| Average capacity | 89.9% |
+| Best week | 2017-01-01 · $1,293,125 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Bronx Tale (musical)](https://en.wikipedia.org/wiki/A_Bronx_Tale_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

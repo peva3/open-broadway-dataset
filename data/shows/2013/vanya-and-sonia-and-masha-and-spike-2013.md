@@ -1,30 +1,317 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330639"
 title: "Vanya and Sonia and Masha and Spike"
 slug: "vanya-and-sonia-and-masha-and-spike-2013"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2013-03-14"
-closing_date: "2013-08-25"
-preview_date: "2013-03-05"
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2013-03-05"
+  opening: "2013-03-14"
+  closing: "2013-08-25"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "2013-03-14"
+      end: "2013-08-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Billy Magnussen"
+      person_id: "11569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "David Hyde Pierce"
+      person_id: "21872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Genevieve Angelson"
+      person_id: "38082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kristine Nielsen"
+      person_id: "64183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Shalita Grant"
+      person_id: "99464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sigourney Weaver"
+      person_id: "100233"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer & sound designer"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "direction"
+      role: "producer (artistic director, lincoln center theater)"
+      name: "Andre Bishop"
+      person_id: "4519"
+    - department: "direction"
+      role: "producer (artistic director, mccarter theatre center)"
+      name: "Emily Mann"
+      person_id: "30739"
+    - department: "direction"
+      role: "producer (producing director, mccarter theatre center)"
+      name: "Mara Isaacs"
+      person_id: "71952"
+    - department: "direction"
+      role: "director"
+      name: "Nicholas Martin"
+      person_id: "84592"
+    - department: "direction"
+      role: "producer (managing director, mccarter theatre center)"
+      name: "Timothy J Shields"
+      person_id: "105070"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "costume designer"
+      name: "Emily Rebholz"
+      person_id: "30770"
+    - department: "design"
+      role: "lighting designer"
+      name: "Justin Townsend"
+      person_id: "61605"
+  producers:
+    - role: "producer (executive producer, lincoln center theater)"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "producer (in association with)"
+      name: "McCarter Theatre Center"
+      person_id: "77905"
+    - role: "producer"
+      name: "Richard Winkler"
+      person_id: "93268"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2013-03-10"
+  last_week: "2013-08-25"
+  weeks: 25
+  total_gross: 13130430
+  total_attendance: 138147
+  total_performances: 189
+  average_ticket: 95.05
+  average_capacity_pct: 87.8
+  best_week: "2013-06-23"
+  best_week_gross: 711012
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2013-03-10"
+      gross: 305840
+      attendance: 5582
+      capacity_pct: 88.66
+      performances: 0
+    - week: "2013-03-17"
+      gross: 338621
+      attendance: 6088
+      capacity_pct: 96.7
+      performances: 5
+    - week: "2013-03-24"
+      gross: 358395
+      attendance: 5073
+      capacity_pct: 80.58
+      performances: 8
+    - week: "2013-03-31"
+      gross: 436391
+      attendance: 5711
+      capacity_pct: 90.71
+      performances: 8
+    - week: "2013-04-07"
+      gross: 371075
+      attendance: 4818
+      capacity_pct: 76.52
+      performances: 8
+    - week: "2013-04-14"
+      gross: 367109
+      attendance: 4442
+      capacity_pct: 70.55
+      performances: 8
+    - week: "2013-04-21"
+      gross: 409524
+      attendance: 4781
+      capacity_pct: 75.94
+      performances: 8
+    - week: "2013-04-28"
+      gross: 407432
+      attendance: 4740
+      capacity_pct: 75.29
+      performances: 8
+    - week: "2013-05-05"
+      gross: 449073
+      attendance: 5036
+      capacity_pct: 79.99
+      performances: 8
+    - week: "2013-05-12"
+      gross: 489914
+      attendance: 5145
+      capacity_pct: 81.72
+      performances: 8
+    - week: "2013-05-19"
+      gross: 549536
+      attendance: 5935
+      capacity_pct: 94.27
+      performances: 8
+    - week: "2013-05-26"
+      gross: 590903
+      attendance: 6165
+      capacity_pct: 97.92
+      performances: 8
+    - week: "2013-06-02"
+      gross: 524082
+      attendance: 5679
+      capacity_pct: 90.0
+      performances: 8
+    - week: "2013-06-09"
+      gross: 553053
+      attendance: 5619
+      capacity_pct: 89.25
+      performances: 8
+    - week: "2013-06-16"
+      gross: 654304
+      attendance: 6080
+      capacity_pct: 96.57
+      performances: 8
+    - week: "2013-06-23"
+      gross: 711012
+      attendance: 6205
+      capacity_pct: 98.55
+      performances: 8
+    - week: "2013-06-30"
+      gross: 691532
+      attendance: 6040
+      capacity_pct: 95.93
+      performances: 8
+    - week: "2013-07-07"
+      gross: 621093
+      attendance: 5866
+      capacity_pct: 93.17
+      performances: 8
+    - week: "2013-07-14"
+      gross: 665076
+      attendance: 5761
+      capacity_pct: 91.5
+      performances: 8
+    - week: "2013-07-21"
+      gross: 683857
+      attendance: 5900
+      capacity_pct: 93.71
+      performances: 8
+    - week: "2013-07-28"
+      gross: 706215
+      attendance: 6069
+      capacity_pct: 96.39
+      performances: 8
+    - week: "2013-08-04"
+      gross: 569705
+      attendance: 5348
+      capacity_pct: 84.94
+      performances: 8
+    - week: "2013-08-11"
+      gross: 556185
+      attendance: 5375
+      capacity_pct: 85.37
+      performances: 8
+    - week: "2013-08-18"
+      gross: 554932
+      attendance: 5337
+      capacity_pct: 84.77
+      performances: 8
+    - week: "2013-08-25"
+      gross: 565571
+      attendance: 5352
+      capacity_pct: 85.01
+      performances: 8
+wikipedia:
+  title: "Vanya and Sonia and Masha and Spike"
+  url: "https://en.wikipedia.org/wiki/Vanya_and_Sonia_and_Masha_and_Spike"
+  pageid: 39215700
+  match_score: 9
+  summary: "Vanya and Sonia and Masha and Spike is a comedy play written by Christopher Durang. The story revolves around the relationships of three middle-aged single siblings, two of whom live together (Vanya and Sonia), and takes place during a visit by the third, Masha, who supports them. They discuss their lives and loves, argue, and Masha threatens to sell the house. Some of the show's elements were derived from works of Anton Chekhov, including several character names and sibling relationships, the play's setting in a country house (in Bucks County, Pennsylvania) with a vestigial cherry orchard, the performance of an \"avant-garde\" play by one of the main characters (as in The Seagull), and the themes of old vs. new generations, real vs. assumed identities, the challenges of a woman growing older after successes in a career that seems to be ending, the hope and carelessness of youth, intrafamilial rivalries, and the possible loss of an ancestral home.\nThe play premiered at McCarter Theatre in Princeton, New Jersey in 2012, followed by an Off-Broadway production later the same year. It transferred to Broadway in 2013. The original McCarter, Off-Broadway, and Broadway casts included David …"
+  plot: "Middle-aged siblings Vanya and Sonia live in the family home in Bucks County, Pennsylvania.  Named after Chekhov's characters by their theater-enthusiast professor parents, Vanya and Sonia have not had to grow up. After spending their adulthood looking after their now-dead parents, neither has a job, and money is provided by their movie star sister Masha, who owns the house and pays the bills. Vanya (who is gay) and Sonia (who is forever reminding everyone that she was adopted) spend their days reflecting on their lost chances, debating whether the grove of nine cherry trees on their property constitutes an orchard, and bemoaning their rather Chekhovian lot in life. The only other resident of the house is their cleaning woman Cassandra, who, like her namesake, is prone to making dire prophecies that no one believes.\nThis static environment is disrupted when Masha returns home, bringing with her a flurry of drama, an endless litany of insecurity, and a much younger, gorgeous, dimwitted lover named Spike.  Sonia's resentments and Masha's competitive nature begin to spark arguments, and while Vanya tries to keep the peace, he is repeatedly distracted by the preening Spike, who takes every opportunity possible to strip down and show off his muscular body. Masha's fifth marriage has recently ended and her career is starting to stall. Spike's career has never started, and his biggest claim to fame is nearly landing a part in the sequel to Entourage, Entourage 2.  Another interloper arrives, the neighbor's pretty niece Nina, an aspiring actress who provokes envy in Masha, lust in Spike, and sympathy in Vanya.\nMasha has returned home to attend a costume party at an influential neighbor's house and insists that her friends and family dress as characters from Disney's animated Snow White and the Seven Dwarfs, choosing to dress as Snow White. When told she will be going as one of the dwarfs, Sonia rebels and dresses up as the Evil Queen, imagining her as portrayed by Maggie Smith on her way to the Oscars. As they prepare for the party, Masha tells them she intends to sell the house, leaving Vanya and Sonia devastated.\nThings come to a head the day after the party. As Cassandra uses a voodoo doll on Masha, trying to dissuade thoughts of selling the house, Sonia receives a phone call from a man she met at the party, requesting a date. Hesitantly, she accepts. Vanya, who is secretly writing a play inspired by Konstantin's imagined symbolist drama in The Seagull, is convinced by Nina to let her read it in front of the others. During the reading (which stars Nina as a molecule and takes place after the destruction of the earth), Spike rudely answers a text on his phone, and dismisses Vanya's suggestion of a handwritten response. Vanya reacts by launching into an impassioned rant, criticizing America's cultural regression in communication and media, while fondly and wistfully recalling the surroundings and memories of his childhood. Concluding that the intent of such progress seems to make people like him feel lost and forgotten, he retreats into the kitchen in tears.\nMasha realizes that the person Spike is texting is her personal assistant, with whom he has been having an affair. She ends her relationship with him and kicks him out of the house, announcing she no longer intends to sell it. As the play ends, the three siblings, optimistic for the first time in a very long time, sit quietly together and listen to The Beatles' song \"Here Comes the Sun\"."
+  awards_text: "The play received six Tony Award nominations for the 67th Tony Awards, winning the Tony Award for Best Play. Magnussen earned his first Tony nomination for his role. Grant also earned her first Tony nomination. The play won the 58th Drama Desk Award for Outstanding Play and the 2013 New York Drama Critics' Circle Award for Best Play. Grant received a Theatre World Award for Best Debut Performance. Emily Rebholz earned a 2013 Lucille Lortel Award nomination for Outstanding Costume Design of the Off-Broadway production.\nThe Off-Broadway and Original Broadway productions were jointly recognized with Drama League Award nominations for Outstanding Production of a Broadway or Off-Broadway Play and with Distinguished Performance Award nominations for both Nielsen and Pierce; the play won for Outstanding Production of a Broadway or Off-Broadway Play. The production received four Outer Critics Circle Award nominations: Outstanding New Broadway Play, Outstanding Director of a Play (Martin), Outstanding Actor in a Play (Pierce), and Outstanding Featured Actress in a Play (Nielsen), and won the awards for Outstanding New Broadway Play and Outstanding Featured Actress in a Play. The production won the 2013 Off-Broadway Alliance Award for Best New Play. The show received an Artios Award from The Casting Society of America for Outstanding Achievement in Casting, New York Broadway Theatre – Comedy."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Vanya and Sonia and Masha and Spike
 
 *Original play · opened 14 March 2013 at the John Golden Theatre, New York*
+
+## Summary
+
+Vanya and Sonia and Masha and Spike is a comedy play written by Christopher Durang. The story revolves around the relationships of three middle-aged single siblings, two of whom live together (Vanya and Sonia), and takes place during a visit by the third, Masha, who supports them. They discuss their lives and loves, argue, and Masha threatens to sell the house. Some of the show's elements were derived from works of Anton Chekhov, including several character names and sibling relationships, the play's setting in a country house (in Bucks County, Pennsylvania) with a vestigial cherry orchard, the performance of an "avant-garde" play by one of the main characters (as in The Seagull), and the themes of old vs. new generations, real vs. assumed identities, the challenges of a woman growing older after successes in a career that seems to be ending, the hope and carelessness of youth, intrafamilial rivalries, and the possible loss of an ancestral home.
+The play premiered at McCarter Theatre in Princeton, New Jersey in 2012, followed by an Off-Broadway production later the same year. It transferred to Broadway in 2013. The original McCarter, Off-Broadway, and Broadway casts included David …
 
 ## Run
 
@@ -34,16 +321,31 @@ sources:
 | Previewed from | 2013-03-05 |
 | Closed | 2013-08-25 |
 | Performances | unknown |
-| Theatre | John Golden Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Billy Magnussen, David Hyde Pierce, Genevieve Angelson, Kristine Nielsen, Shalita Grant, Sigourney Weaver |
+| Performer | Sigourney Weaver |
+| Performer | Billy Magnussen |
+| Performer | David Hyde Pierce |
+| Performer | Genevieve Angelson |
+| Performer | Kristine Nielsen |
+| Performer | Shalita Grant |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -77,24 +379,65 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer (executive producer, lincoln center theater) | Bernard Gersten |
 | producer (in association with) | McCarter Theatre Center |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Christopher Durang |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 25 |
+| First report | 2013-03-10 |
+| Last report | 2013-08-25 |
+| Total gross | $13,130,430 |
+| Paid attendance | 138,147 |
+| Reported performances | 189 |
+| Average ticket | $95.05 |
+| Average capacity | 87.8% |
+| Best week | 2013-06-23 · $711,012 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Middle-aged siblings Vanya and Sonia live in the family home in Bucks County, Pennsylvania.  Named after Chekhov's characters by their theater-enthusiast professor parents, Vanya and Sonia have not had to grow up. After spending their adulthood looking after their now-dead parents, neither has a job, and money is provided by their movie star sister Masha, who owns the house and pays the bills. Vanya (who is gay) and Sonia (who is forever reminding everyone that she was adopted) spend their days reflecting on their lost chances, debating whether the grove of nine cherry trees on their property constitutes an orchard, and bemoaning their rather Chekhovian lot in life. The only other resident of the house is their cleaning woman Cassandra, who, like her namesake, is prone to making dire prophecies that no one believes.
+This static environment is disrupted when Masha returns home, bringing with her a flurry of drama, an endless litany of insecurity, and a much younger, gorgeous, dimwitted lover named Spike.  Sonia's resentments and Masha's competitive nature begin to spark arguments, and while Vanya tries to keep the peace, he is repeatedly distracted by the preening Spike, who takes every opportunity possible to strip down and show off his muscular body. Masha's fifth marriage has recently ended and her career is starting to stall. Spike's career has never started, and his biggest claim to fame is nearly landing a part in the sequel to Entourage, Entourage 2.  Another interloper arrives, the neighbor's pretty niece Nina, an aspiring actress who provokes envy in Masha, lust in Spike, and sympathy in Vanya.
+Masha has returned home to attend a costume party at an influential neighbor's house and insists that her friends and family dress as characters from Disney's animated Snow White and the Seven Dwarfs, choosing to dress as Snow White. When told she will be going as one of the dwarfs, Sonia rebels and dresses up as the Evil Queen, imagining her as portrayed by Maggie Smith on her way to the Oscars. As they prepare for the party, Masha tells them she intends to sell the house, leaving Vanya and Sonia devastated.
+Things come to a head the day after the party. As Cassandra uses a voodoo doll on Masha, trying to dissuade thoughts of selling the house, Sonia receives a phone call from a man she met at the party, requesting a date. Hesitantly, she accepts. Vanya, who is secretly writing a play inspired by Konstantin's imagined symbolist drama in The Seagull, is convinced by Nina to let her read it in front of the others. During the reading (which stars Nina as a molecule and takes place after the destruction of the earth), Spike rudely answers a text on his phone, and dismisses Vanya's suggestion of a handwritten response. Vanya reacts by launching into an impassioned rant, criticizing America's cultural regression in communication and media, while fondly and wistfully recalling the surroundings and memories of his childhood. Concluding that the intent of such progress seems to make people like him feel lost and forgotten, he retreats into the kitchen in tears.
+Masha realizes that the person Spike is texting is her personal assistant, with whom he has been having an affair. She ends her relationship with him and kicks him out of the house, announcing she no longer intends to sell it. As the play ends, the three siblings, optimistic for the first time in a very long time, sit quietly together and listen to The Beatles' song "Here Comes the Sun".
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Vanya and Sonia and Masha and Spike](https://en.wikipedia.org/wiki/Vanya_and_Sonia_and_Masha_and_Spike) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

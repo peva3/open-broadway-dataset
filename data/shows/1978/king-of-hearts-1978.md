@@ -1,30 +1,408 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5449"
 title: "King of Hearts"
 slug: "king-of-hearts-1978"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1978-10-22"
-closing_date: "1978-12-03"
-preview_date: null
-performances: 48
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Minskoff Theatre"
-  city: "New York"
-  id: "7393"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1978-10-22"
+  closing: "1978-12-03"
+counts:
+  previews: null
+  performances: 48
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Minskoff Theatre"
+      city: "New York"
+      start: "1978-10-22"
+      end: "1978-12-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Monsieur Cochon"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kapitan Kost"
+      performer: "Alexander Orfaly"
+      person_id: "2683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Raoul"
+      performer: "Bob Gunton"
+      person_id: "12012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philippe"
+      performer: "Bryan Nicholas"
+      person_id: "13308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "M. Clichy"
+      performer: "\"ii\" David Thomas"
+      person_id: "22339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Private Johnny Perkins"
+      performer: "Donald Scardino"
+      person_id: "24369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Demosthenes"
+      performer: "Gary Morgan"
+      person_id: "37747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isolde"
+      performer: "Gerrianne Raphael"
+      person_id: "40088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claude"
+      performer: "Gordon Joseph Weiss"
+      person_id: "41302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve"
+      performer: "Harry Fawcett"
+      person_id: "43953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dahlia"
+      performer: "Isabelle Farrell"
+      person_id: "48978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom"
+      performer: "Jamie Haskins"
+      person_id: "52346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant McNeill"
+      performer: "Jay Devlin"
+      person_id: "53262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "John Scoullar"
+      person_id: "58524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie-Claire"
+      performer: "Julia Shelley"
+      person_id: "61027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willie"
+      performer: "Karl Heist"
+      person_id: "61893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Therese"
+      performer: "Maria Guida"
+      person_id: "73093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simone"
+      performer: "Marilyn D'Honau"
+      person_id: "73825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "DuBac"
+      performer: "Michael McCarty"
+      person_id: "78956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madeleine"
+      performer: "Millicent Martin"
+      person_id: "79987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Genevieve"
+      performer: "Mitzi Hamilton"
+      person_id: "81232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philippe"
+      performer: "Navarre Matlovsky"
+      person_id: "83993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valerie"
+      performer: "Neva Rae Powers"
+      person_id: "84462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeunefille"
+      performer: "Pamela Blair"
+      person_id: "86612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacques"
+      performer: "Rex David Hays"
+      person_id: "92316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phillip"
+      performer: "Richard Christopher"
+      person_id: "92597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank"
+      performer: "Robert Brubach"
+      person_id: "93810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fritz"
+      performer: "Roger Berdahl"
+      person_id: "95352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hans"
+      performer: "Scott Allen"
+      person_id: "98925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Siegfried"
+      performer: "Scott Barnes"
+      person_id: "98931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Therese"
+      performer: "Spence Ford"
+      person_id: "100667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guy-Louis"
+      performer: "Timothy Scott"
+      person_id: "105098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karl"
+      performer: "Timothy Wallace"
+      person_id: "105111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henri"
+      performer: "Will Roy"
+      person_id: "110042"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Bill Brohn"
+      person_id: "11056"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Dorothea Freitag"
+      person_id: "24805"
+    - department: "music"
+      role: "lyricist"
+      name: "Jacob Brackman"
+      person_id: "50865"
+    - department: "music"
+      role: "musical director"
+      name: "Karen Gustafson"
+      person_id: "61786"
+    - department: "music"
+      role: "composer"
+      name: "Peter Link"
+      person_id: "89299"
+    - department: "music"
+      role: "conductor"
+      name: "Robert Billings"
+      person_id: "93772"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "John Calvert"
+      person_id: "57062"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Marianne Selbert"
+      person_id: "73290"
+    - department: "direction"
+      role: "director"
+      name: "Ron Field"
+      person_id: "95623"
+    - department: "design"
+      role: "sound designer"
+      name: "Jack Shearing"
+      person_id: "50650"
+    - department: "design"
+      role: "costume designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "make-up designer"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "scenic designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+  producers:
+    - role: "producer (in association with)"
+      name: "Jerome Minskoff"
+      person_id: "54828"
+    - role: "producer"
+      name: "Joseph Kipness"
+      person_id: "59728"
+    - role: "associate producer"
+      name: "Lee Minskoff"
+      person_id: "65678"
+  crew:
+    - role: "production stage manager"
+      name: "Janet Beroza"
+      person_id: "52833"
+    - role: "stage manager"
+      name: "Robert Schear"
+      person_id: "94783"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "King of Hearts (musical)"
+  url: "https://en.wikipedia.org/wiki/King_of_Hearts_%28musical%29"
+  pageid: 13005213
+  match_score: 10
+  summary: "King of Hearts is a 1978 musical with a book by Joseph Stein, lyrics by Jacob Brackman, and music by Peter Link, orchestrated by Bill Brohn. It is based on the 1966 anti-war cult film of the same name."
+  plot: "Set in the fictional French town of DuTemps in September 1918, shortly before the end of World War I, its protagonist is Private Johnny Perkins, whose mission is to defuse a bomb intended to destroy the entire village. All the local residents have fled, leaving behind only the cheerful inmates of the insane asylum, who happily take over the town and proclaim Johnny their King of Hearts. The show raises the question of who is more insane, the asylum's patients or those who wage war."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # King of Hearts
 
 *Original musical · opened 22 October 1978 at the Minskoff Theatre, New York*
+
+## Summary
+
+King of Hearts is a 1978 musical with a book by Joseph Stein, lyrics by Jacob Brackman, and music by Peter Link, orchestrated by Bill Brohn. It is based on the 1966 anti-war cult film of the same name.
 
 ## Run
 
@@ -34,8 +412,14 @@ sources:
 | Previewed from | — |
 | Closed | 1978-12-03 |
 | Performances | 48 |
-| Theatre | Minskoff Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Minskoff Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -62,19 +446,25 @@ sources:
 | Madeleine | Millicent Martin |
 | Marie-Claire | Julia Shelley |
 | Monsieur Cochon | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| Philippe | Bryan Nicholas, Navarre Matlovsky |
+| Philippe | Bryan Nicholas |
+| Philippe | Navarre Matlovsky |
 | Phillip | Richard Christopher |
 | Private Johnny Perkins | Donald Scardino |
 | Raoul | Bob Gunton |
 | Siegfried | Scott Barnes |
 | Simone | Marilyn D'Honau |
 | Steve | Harry Fawcett |
-| Therese | Maria Guida, Spence Ford |
+| Therese | Spence Ford |
+| Therese | Maria Guida |
 | Tom | Jamie Haskins |
 | Valerie | Neva Rae Powers |
 | Willie | Karl Heist |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -126,6 +516,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Janet Beroza |
 | stage manager | Robert Schear |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -137,17 +531,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on screenplay) | Philippe De Broca |
 | theatre owner / operator | Minskoff Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Set in the fictional French town of DuTemps in September 1918, shortly before the end of World War I, its protagonist is Private Johnny Perkins, whose mission is to defuse a bomb intended to destroy the entire village. All the local residents have fled, leaving behind only the cheerful inmates of the insane asylum, who happily take over the town and proclaim Johnny their King of Hearts. The show raises the question of who is more insane, the asylum's patients or those who wage war.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [King of Hearts (musical)](https://en.wikipedia.org/wiki/King_of_Hearts_%28musical%29) (CC BY-SA).

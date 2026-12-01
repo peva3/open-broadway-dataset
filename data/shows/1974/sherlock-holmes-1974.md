@@ -1,30 +1,314 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-312365"
 title: "Sherlock Holmes"
 slug: "sherlock-holmes-1974"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1974-11-12"
-closing_date: "1976-01-04"
-preview_date: null
-performances: 471
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1974-11-12"
+  closing: "1976-01-04"
+counts:
+  previews: null
+  performances: 471
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1974-11-12"
+      end: "1976-01-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Alan Coates"
+      person_id: "1784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Parsons"
+      performer: "Arthur Blake"
+      person_id: "6863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madge Larrabee"
+      performer: "Barbara Leigh Hunt"
+      person_id: "8289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John"
+      performer: "George Spelvin"
+      person_id: "39424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Forman"
+      performer: "Harry Towb"
+      person_id: "44463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Lightfoot\" McTague"
+      performer: "Joe Marcell"
+      person_id: "56403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Von Stahlburg"
+      performer: "John Bott"
+      person_id: "56935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Edward Leighton"
+      performer: "John Keston"
+      person_id: "57882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sherlock Holmes"
+      performer: "John Wood"
+      person_id: "58856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joseph Charles"
+      person_id: "59486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas Leary"
+      performer: "Keith Taylor"
+      person_id: "63028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfred Bassick"
+      performer: "Martin Milman"
+      person_id: "75322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Faulkner"
+      performer: "Mel Martin"
+      person_id: "78017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Walker"
+      person_id: "79273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Craigin"
+      performer: "Morgan Sheppard"
+      person_id: "81809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Larrabee"
+      performer: "Nicholas Selby"
+      person_id: "84614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pamela Miles"
+      person_id: "86662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Moriarty"
+      performer: "Philip Locke"
+      person_id: "89776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Cook"
+      person_id: "93907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy"
+      performer: "Sean Clark"
+      person_id: "99119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Watson"
+      performer: "Tim Pigott Smith"
+      person_id: "104984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sidney Prince"
+      performer: "Trevor Peacock"
+      person_id: "106148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wendy Bailey"
+      person_id: "109681"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger"
+      name: "Michael Lankester"
+      person_id: "78878"
+    - department: "direction"
+      role: "director"
+      name: "Frank Dunlop"
+      person_id: "35405"
+    - department: "design"
+      role: "costume designer"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "lighting designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (by arrangement with rst governors)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+  crew:
+    - role: "stage manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
+    - role: "production stage manager"
+      name: "George Rondo"
+      person_id: "39327"
+    - role: "assistant stage manager"
+      name: "Townsend"
+      person_id: "95241"
+  orchestra:
+    - instrument: "violin"
+      performer: "Christopher Tarle"
+      person_id: "18161"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Dick Perry"
+      person_id: "23511"
+      chair: null
+    - instrument: "piano"
+      performer: "Irving Joseph"
+      person_id: "48764"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Sherlock Holmes (play)"
+  url: "https://en.wikipedia.org/wiki/Sherlock_Holmes_%28play%29"
+  pageid: 34386521
+  match_score: 11
+  summary: "Sherlock Holmes is a four-act play by William Gillette and Sir Arthur Conan Doyle, based on Conan Doyle's character Sherlock Holmes. After three previews it premiered on Broadway November 6, 1899, at the Garrick Theatre in New York City."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Sherlock Holmes
 
 *Revival play · opened 12 November 1974 at the Broadhurst Theatre, New York*
+
+## Summary
+
+Sherlock Holmes is a four-act play by William Gillette and Sir Arthur Conan Doyle, based on Conan Doyle's character Sherlock Holmes. After three previews it premiered on Broadway November 6, 1899, at the Garrick Theatre in New York City.
 
 ## Run
 
@@ -34,8 +318,14 @@ sources:
 | Previewed from | — |
 | Closed | 1976-01-04 |
 | Performances | 471 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,7 +337,11 @@ sources:
 | Billy | Sean Clark |
 | Count Von Stahlburg | John Bott |
 | Doctor Watson | Tim Pigott Smith |
-| Ensemble | Alan Coates, Joseph Charles, Michael Walker, Robert Cook, Wendy Bailey |
+| Ensemble | Wendy Bailey |
+| Ensemble | Alan Coates |
+| Ensemble | Joseph Charles |
+| Ensemble | Michael Walker |
+| Ensemble | Robert Cook |
 | James Larrabee | Nicholas Selby |
 | Jim Craigin | Morgan Sheppard |
 | John | George Spelvin |
@@ -61,7 +355,11 @@ sources:
 | Thomas Leary | Keith Taylor |
 | Unnamed role | Pamela Miles |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -121,16 +419,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | William Gillette |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Sherlock Holmes (play)](https://en.wikipedia.org/wiki/Sherlock_Holmes_%28play%29) (CC BY-SA).

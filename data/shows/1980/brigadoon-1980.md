@@ -1,30 +1,468 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3695"
 title: "Brigadoon"
 slug: "brigadoon-1980"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1980-10-16"
-closing_date: "1981-02-08"
-preview_date: null
-performances: 133
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Majestic Theatre"
-  city: "New York"
-  id: "5052"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1980-10-16"
+  closing: "1981-02-08"
+counts:
+  previews: null
+  performances: 133
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Majestic Theatre (Broadway)"
+      city: "New York"
+      start: "1980-10-16"
+      end: "1981-02-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dancer"
+      performer: "Amy Danis"
+      person_id: "4353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Betsy Craig"
+      person_id: "10383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Bill Badolato"
+      person_id: "11029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archie Beaton"
+      performer: "Casper Roos"
+      person_id: "15258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Cherie Bower"
+      person_id: "17474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Cheryl Russell"
+      person_id: "17514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dale Robbins"
+      person_id: "20540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "David Hughes"
+      person_id: "21866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "David Hughes"
+      person_id: "21867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Diane Pennington"
+      person_id: "23404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meg Brockie"
+      performer: "Elaine Hausman"
+      person_id: "28882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Elena Malfitano"
+      person_id: "29249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Eric Nesbitt"
+      person_id: "31215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Lundie"
+      performer: "Frank Hamilton"
+      person_id: "35530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Harry Williams"
+      person_id: "44522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Holly Reeve"
+      person_id: "47158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew MacLaren"
+      performer: "Jack Dabdoub"
+      person_id: "50175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jennifer Henson"
+      person_id: "54539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jerry Mitchell"
+      person_id: "54992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Beaton"
+      performer: "John Curry"
+      person_id: "57199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "John Giffin"
+      person_id: "57552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joseph Kolinski"
+      person_id: "59737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angus McGuffie"
+      performer: "Kenneth Kantor"
+      person_id: "63371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bagpiper"
+      performer: "Larry Cole"
+      person_id: "64668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Larry French"
+      person_id: "64697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Larry Hansen"
+      person_id: "64716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Linda Hohenfeld"
+      person_id: "67763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Linda Wonneberger"
+      person_id: "67839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie Anderson"
+      performer: "Marina Eglevsky"
+      person_id: "73901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank"
+      performer: "Mark Herrier"
+      person_id: "74663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeff Douglas"
+      performer: "Mark Zimmerman"
+      person_id: "74853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy Albright"
+      performer: "Martin Vidnovic"
+      person_id: "75384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fiona MacLaren"
+      performer: "Meg Bussert"
+      person_id: "77939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Michael Cone"
+      person_id: "78545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Michael Hayward Jones"
+      person_id: "78758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mickey Gunnersen"
+      person_id: "79484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jean MacLaren"
+      performer: "Mollie Smith"
+      person_id: "81512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Phil LaDuca"
+      person_id: "89590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swing Dancer/Singer"
+      performer: "Randal Harris"
+      person_id: "91283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Dalrymple"
+      performer: "Stephen Lehew"
+      person_id: "101323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Susi McCarter"
+      person_id: "102262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swing Dancer/Singer"
+      performer: "Suzi Winson"
+      person_id: "102408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Tom Fowler"
+      person_id: "105395"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical supervisor"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - department: "music"
+      role: "composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "music"
+      role: "orchestrator"
+      name: "Mack Schlefer"
+      person_id: "71197"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Thomas Helm"
+      person_id: "104529"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Wally Harper"
+      person_id: "108876"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Agnes De Mille"
+      person_id: "1295"
+    - department: "direction"
+      role: "choreographer (recreation)"
+      name: "James Jamieson"
+      person_id: "51710"
+    - department: "direction"
+      role: "director"
+      name: "Vivian Matalon"
+      person_id: "108185"
+    - department: "design"
+      role: "hair designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "costume designer"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "sound designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "lighting designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+  producers:
+    - role: "producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "producer (original producer)"
+      name: "Wolf Trap"
+      person_id: "112074"
+  crew:
+    - role: "assistant stage manager"
+      name: "David Rosenberg"
+      person_id: "22213"
+    - role: "stage manager"
+      name: "Jack Gianino"
+      person_id: "50267"
+    - role: "production stage manager"
+      name: "Joe Lorden"
+      person_id: "56387"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Brigadoon"
+  url: "https://en.wikipedia.org/wiki/Brigadoon"
+  pageid: 63738
+  match_score: 7
+  summary: "Brigadoon is a musical with book and lyrics by Alan Jay Lerner and score by Frederick Loewe. The plot features two American men who stumble upon Brigadoon, a mysterious Scottish village that appears for only one day every 100 years; one man soon falls in love with a young woman from Brigadoon. The show's song \"Almost Like Being in Love\" subsequently became a standard.\nThe original production opened at the Ziegfeld Theatre on Broadway in 1947 and ran for 581 performances, starring David Brooks,  Marion Bell, Pamela Britton, and Lee Sullivan. Brigadoon opened at Her Majesty's Theatre in the West End in 1949 and ran for 685 performances; many revivals have followed. The  1954 film adaptation starred Gene Kelly and Cyd Charisse, while the 1966 television version starred Robert Goulet, Sally Ann Howes, and Peter Falk."
+  plot: "New Yorkers Tommy Albright and Jeff Douglas have travelled to the Scottish Highlands on a game-hunting vacation, but they get lost on their first night out. They begin to hear music (\"Brigadoon\") coming from a nearby village that does not appear on their map of the area. They head over there to get directions back to their inn and find a fair in progress (\"McConnachy Square\"), with villagers dressed in traditional Scottish tartan. Andrew MacLaren and his daughters arrive at the fair to purchase supplies for younger daughter Jean's wedding to Charlie Dalrymple. Archie Beaton's son Harry madly loves Jean and is depressed at the thought of her marrying another, unable to find comfort in Maggie Anderson's devotion to him. One of the girls asks Jean's older sister Fiona when she'll marry, and Fiona answers she's waiting for the right person (\"Waitin' for My Dearie\").\nTommy and Jeff wander into the village and ask where they are; Archie informs them that they are in \"Brigadoon\". Fiona invites the wanderers to have a meal and rest at the MacLaren home. Flirtatious dairymaid Meg Brockie immediately falls for Jeff and leads him off. Charlie Dalrymple appears, rejoicing in his impending nuptials. He shares a drink with Tommy, toasting to a Mr. Forsythe whom he thanks for \"postponing the miracle\". When Tommy asks what that means, Fiona shushes him and leads him away as Charlie celebrates the end of his bachelorhood (\"Go Home with Bonnie Jean\"). Tommy tells Fiona that he has a fiancée, Jane, in New York, but he's in no hurry to marry her, and Fiona reveals that she likes Tommy very much. Tommy insists on accompanying Fiona to gather heather for the wedding (\"The Heather on the Hill\"). Meanwhile, Meg takes Jeff to a place in the forest with a shack and a cot. She tells him she's \"highly attracted\" to him, but he spurns her advances, wanting only to sleep. She reflects on her \"eventful\" love life (\"The Love of My Life\").\nAt the MacLarens', Jean's friends help her pack her things to move into Charlie's home (\"Jeannie's Packin' Up\"). Charlie arrives to sign the MacLarens' family Bible. He wants to see Jean; told that it's bad luck to see her on the wedding day, he begs for her to come out anyway (\"Come to Me, Bend to Me\"). Tommy and Fiona return with a basket full of heather, and Fiona goes upstairs to help Jean dress for the wedding. Jeff arrives wearing a pair of Highland trews (trousers); apparently his own pants have been damaged on a \"thistle\". Jeff finds that Tommy is so happy that he can barely contain it (\"Almost Like Being in Love\"). Tommy notices that all the events listed in the family Bible, including Jean's wedding, are listed as if they had happened 200 years earlier. When he asks Fiona about this, she sends him to the schoolmaster, Mr. Lundie.\nFiona, Tommy, and Jeff arrive at Mr. Lundie's home, where he relates a story that the two New Yorkers can hardly believe: to protect Brigadoon from being changed by the outside world, 200 years ago the local minister prayed to God to have Brigadoon disappear, only to reappear for one day every 100 years. All citizens of Brigadoon are forbidden to leave the town, or it will disappear forever. Tommy asks hypothetically if an outsider could be permitted to stay. Mr. Lundie replies, \"A stranger can stay if he loves someone here – not jus' Brigadoon, mind ye, but someone in Brigadoon – enough to want to give up everythin' an' stay with that one person. Which is how it should be. 'Cause after all, lad, if ye love someone deeply, anythin' is possible.\"\nThe group leaves to go to the wedding, which opens with the clans coming in from the hills. Mr. Lundie marries Charlie and Jean, and they perform a traditional celebratory wedding dance. Sword dancers appear, led by Harry, and they perform an elaborate dance over their weapons. All the town joins in the dance, but it abruptly halts when Jean screams as Harry tries to kiss her. In anguish over Jean's wedding, he announces that he's leaving the …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Brigadoon
 
 *Revival musical · opened 16 October 1980 at the Majestic Theatre (Broadway), New York*
+
+## Summary
+
+Brigadoon is a musical with book and lyrics by Alan Jay Lerner and score by Frederick Loewe. The plot features two American men who stumble upon Brigadoon, a mysterious Scottish village that appears for only one day every 100 years; one man soon falls in love with a young woman from Brigadoon. The show's song "Almost Like Being in Love" subsequently became a standard.
+The original production opened at the Ziegfeld Theatre on Broadway in 1947 and ran for 581 performances, starring David Brooks,  Marion Bell, Pamela Britton, and Lee Sullivan. Brigadoon opened at Her Majesty's Theatre in the West End in 1949 and ran for 685 performances; many revivals have followed. The  1954 film adaptation starred Gene Kelly and Cyd Charisse, while the 1966 television version starred Robert Goulet, Sally Ann Howes, and Peter Falk.
 
 ## Run
 
@@ -34,8 +472,14 @@ sources:
 | Previewed from | — |
 | Closed | 1981-02-08 |
 | Performances | 133 |
-| Theatre | Majestic Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Majestic Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +490,23 @@ sources:
 | Archie Beaton | Casper Roos |
 | Bagpiper | Larry Cole |
 | Charlie Dalrymple | Stephen Lehew |
-| Dancer | Amy Danis, Bill Badolato, Cherie Bower, Dale Robbins, David Hughes, David Hughes, Elena Malfitano, Eric Nesbitt, Harry Williams, Holly Reeve, Jennifer Henson, Jerry Mitchell, John Giffin, Mickey Gunnersen, Phil LaDuca, Susi McCarter, Tom Fowler |
+| Dancer | Susi McCarter |
+| Dancer | Tom Fowler |
+| Dancer | Bill Badolato |
+| Dancer | Cherie Bower |
+| Dancer | Dale Robbins |
+| Dancer | David Hughes |
+| Dancer | David Hughes |
+| Dancer | Elena Malfitano |
+| Dancer | Eric Nesbitt |
+| Dancer | Amy Danis |
+| Dancer | Harry Williams |
+| Dancer | Holly Reeve |
+| Dancer | Jennifer Henson |
+| Dancer | Jerry Mitchell |
+| Dancer | John Giffin |
+| Dancer | Mickey Gunnersen |
+| Dancer | Phil LaDuca |
 | Fiona MacLaren | Meg Bussert |
 | Frank | Mark Herrier |
 | Harry Beaton | John Curry |
@@ -55,11 +515,25 @@ sources:
 | Maggie Anderson | Marina Eglevsky |
 | Meg Brockie | Elaine Hausman |
 | Mr. Lundie | Frank Hamilton |
-| Singer | Betsy Craig, Cheryl Russell, Diane Pennington, Joseph Kolinski, Larry French, Larry Hansen, Linda Hohenfeld, Linda Wonneberger, Michael Cone, Michael Hayward Jones |
-| Swing Dancer/Singer | Randal Harris, Suzi Winson |
+| Singer | Betsy Craig |
+| Singer | Cheryl Russell |
+| Singer | Diane Pennington |
+| Singer | Joseph Kolinski |
+| Singer | Larry French |
+| Singer | Larry Hansen |
+| Singer | Linda Hohenfeld |
+| Singer | Linda Wonneberger |
+| Singer | Michael Cone |
+| Singer | Michael Hayward Jones |
+| Swing Dancer/Singer | Suzi Winson |
+| Swing Dancer/Singer | Randal Harris |
 | Tommy Albright | Martin Vidnovic |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -110,6 +584,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Joe Lorden |
 | stage manager | Jack Gianino |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -121,17 +599,38 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+New Yorkers Tommy Albright and Jeff Douglas have travelled to the Scottish Highlands on a game-hunting vacation, but they get lost on their first night out. They begin to hear music ("Brigadoon") coming from a nearby village that does not appear on their map of the area. They head over there to get directions back to their inn and find a fair in progress ("McConnachy Square"), with villagers dressed in traditional Scottish tartan. Andrew MacLaren and his daughters arrive at the fair to purchase supplies for younger daughter Jean's wedding to Charlie Dalrymple. Archie Beaton's son Harry madly loves Jean and is depressed at the thought of her marrying another, unable to find comfort in Maggie Anderson's devotion to him. One of the girls asks Jean's older sister Fiona when she'll marry, and Fiona answers she's waiting for the right person ("Waitin' for My Dearie").
+Tommy and Jeff wander into the village and ask where they are; Archie informs them that they are in "Brigadoon". Fiona invites the wanderers to have a meal and rest at the MacLaren home. Flirtatious dairymaid Meg Brockie immediately falls for Jeff and leads him off. Charlie Dalrymple appears, rejoicing in his impending nuptials. He shares a drink with Tommy, toasting to a Mr. Forsythe whom he thanks for "postponing the miracle". When Tommy asks what that means, Fiona shushes him and leads him away as Charlie celebrates the end of his bachelorhood ("Go Home with Bonnie Jean"). Tommy tells Fiona that he has a fiancée, Jane, in New York, but he's in no hurry to marry her, and Fiona reveals that she likes Tommy very much. Tommy insists on accompanying Fiona to gather heather for the wedding ("The Heather on the Hill"). Meanwhile, Meg takes Jeff to a place in the forest with a shack and a cot. She tells him she's "highly attracted" to him, but he spurns her advances, wanting only to sleep. She reflects on her "eventful" love life ("The Love of My Life").
+At the MacLarens', Jean's friends help her pack her things to move into Charlie's home ("Jeannie's Packin' Up"). Charlie arrives to sign the MacLarens' family Bible. He wants to see Jean; told that it's bad luck to see her on the wedding day, he begs for her to come out anyway ("Come to Me, Bend to Me"). Tommy and Fiona return with a basket full of heather, and Fiona goes upstairs to help Jean dress for the wedding. Jeff arrives wearing a pair of Highland trews (trousers); apparently his own pants have been damaged on a "thistle". Jeff finds that Tommy is so happy that he can barely contain it ("Almost Like Being in Love"). Tommy notices that all the events listed in the family Bible, including Jean's wedding, are listed as if they had happened 200 years earlier. When he asks Fiona about this, she sends him to the schoolmaster, Mr. Lundie.
+Fiona, Tommy, and Jeff arrive at Mr. Lundie's home, where he relates a story that the two New Yorkers can hardly believe: to protect Brigadoon from being changed by the outside world, 200 years ago the local minister prayed to God to have Brigadoon disappear, only to reappear for one day every 100 years. All citizens of Brigadoon are forbidden to leave the town, or it will disappear forever. Tommy asks hypothetically if an outsider could be permitted to stay. Mr. Lundie replies, "A stranger can stay if he loves someone here – not jus' Brigadoon, mind ye, but someone in Brigadoon – enough to want to give up everythin' an' stay with that one person. Which is how it should be. 'Cause after all, lad, if ye love someone deeply, anythin' is possible."
+The group leaves to go to the wedding, which opens with the clans coming in from the hills. Mr. Lundie marries Charlie and Jean, and they perform a traditional celebratory wedding dance. Sword dancers appear, led by Harry, and they perform an elaborate dance over their weapons. All the town joins in the dance, but it abruptly halts when Jean screams as Harry tries to kiss her. In anguish over Jean's wedding, he announces that he's leaving the …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Brigadoon](https://en.wikipedia.org/wiki/Brigadoon) (CC BY-SA).

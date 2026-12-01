@@ -1,30 +1,565 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3687"
 title: "Brigadoon"
 slug: "brigadoon-1947"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1947-03-13"
-closing_date: "1948-07-31"
-preview_date: null
-performances: 581
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Ziegfeld Theatre"
-  city: "New York"
-  id: "7493"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1947-03-13"
+  closing: "1948-07-31"
+counts:
+  previews: null
+  performances: 581
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ziegfeld Theatre"
+      city: "New York"
+      start: "1947-03-13"
+      end: "1948-07-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dancer"
+      performer: "Allen Waine"
+      person_id: "3829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Anna Friedland"
+      person_id: "5552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Arthur Carroll"
+      person_id: "6904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Arthur Horn"
+      person_id: "7073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Betty Templeton"
+      person_id: "10830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fishmonger"
+      performer: "Bunty Kelley"
+      person_id: "13484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Charles McCraw"
+      person_id: "16718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy Albright"
+      performer: "David Brooks"
+      person_id: "21565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stuart Dalrymple"
+      performer: "Delbert Anderson"
+      person_id: "22834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dorothy Hill"
+      person_id: "25143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Earl Redding"
+      person_id: "26424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew MacLaren"
+      performer: "Edward Cullen"
+      person_id: "27796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Eleanor Parker"
+      person_id: "29127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archie Beaton"
+      performer: "Elliot Sullivan"
+      person_id: "30065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Faye Elizabeth Smith"
+      person_id: "33549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Forrest Bonshire"
+      person_id: "34431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane Ashton"
+      performer: "Frances Charles"
+      person_id: "34570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sword Dancer"
+      performer: "George Drake"
+      person_id: "38626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeff Douglas"
+      performer: "George Keane"
+      person_id: "38956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Hayes Gordon"
+      person_id: "44682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Helen Gallagher"
+      person_id: "45199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ina Kurland"
+      person_id: "48210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bagpiper"
+      performer: "James MacFadden"
+      person_id: "51850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Beaton"
+      performer: "James Mitchell"
+      person_id: "51925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jeanne Grant"
+      person_id: "53979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandy Dean"
+      performer: "Jeffrey Warren"
+      person_id: "54365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank"
+      performer: "John Paul"
+      person_id: "58315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Schmidt"
+      person_id: "58518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Kay Borron"
+      person_id: "62812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Kenneth Le Roy"
+      person_id: "63386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Keny McCord"
+      person_id: "63533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Kirsten Valbor"
+      person_id: "63946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Dalrymple"
+      performer: "Lee Sullivan"
+      person_id: "65743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie Anderson"
+      performer: "Lidija Franklin"
+      person_id: "67168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Linda Mason"
+      person_id: "67792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lois Eastman"
+      person_id: "68315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lydia Fredericks"
+      person_id: "70294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate MacQueen"
+      performer: "Margaret Hunter"
+      person_id: "72474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fiona MacLaren"
+      performer: "Marion Bell"
+      person_id: "73965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Mark Kramer"
+      person_id: "74689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mary Martinet"
+      person_id: "76067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Michael Raymond"
+      person_id: "79096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Nathan Baker"
+      person_id: "83909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Olga Lunick"
+      person_id: "85765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meg Brockie"
+      performer: "Pamela Britton"
+      person_id: "86615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Paul Valin"
+      person_id: "88059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Phyllis Gehrig"
+      person_id: "90043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Richard D'Arcy"
+      person_id: "92638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Lussier"
+      person_id: "94460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sword Dancer"
+      performer: "Roland Guerard"
+      person_id: "95499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Shirley Robbins"
+      person_id: "99950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Stanley Simmons"
+      person_id: "100956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Tommy Matthews"
+      person_id: "105749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jean MacLaren"
+      performer: "Virginia Bosler"
+      person_id: "107803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Virginia Oswald"
+      person_id: "107986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angus McGuffie"
+      performer: "Walter Scheff"
+      person_id: "109303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Wanda Cochran"
+      person_id: "109391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Lundie"
+      performer: "William Hansen"
+      person_id: "110801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "William Weber"
+      person_id: "111691"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Franz Allers"
+      person_id: "36242"
+    - department: "music"
+      role: "composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "music"
+      role: "orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "direction"
+      role: "choreographer"
+      name: "Agnes De Mille"
+      person_id: "1295"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Robert Lewis"
+      person_id: "94418"
+    - department: "direction"
+      role: "director"
+      name: "Robert Lewis"
+      person_id: "94419"
+    - department: "design"
+      role: "costume designer"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+  producers:
+    - role: "producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+  crew:
+    - role: "assistant stage manager"
+      name: "John Herman"
+      person_id: "57709"
+    - role: "stage manager"
+      name: "Jules Racine"
+      person_id: "60884"
+    - role: "production stage manager"
+      name: "Ward Bishop"
+      person_id: "109429"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Brigadoon"
+  url: "https://en.wikipedia.org/wiki/Brigadoon"
+  pageid: 63738
+  match_score: 9
+  summary: "Brigadoon is a musical with book and lyrics by Alan Jay Lerner and score by Frederick Loewe. The plot features two American men who stumble upon Brigadoon, a mysterious Scottish village that appears for only one day every 100 years; one man soon falls in love with a young woman from Brigadoon. The show's song \"Almost Like Being in Love\" subsequently became a standard.\nThe original production opened at the Ziegfeld Theatre on Broadway in 1947 and ran for 581 performances, starring David Brooks,  Marion Bell, Pamela Britton, and Lee Sullivan. Brigadoon opened at Her Majesty's Theatre in the West End in 1949 and ran for 685 performances; many revivals have followed. The  1954 film adaptation starred Gene Kelly and Cyd Charisse, while the 1966 television version starred Robert Goulet, Sally Ann Howes, and Peter Falk."
+  plot: "New Yorkers Tommy Albright and Jeff Douglas have travelled to the Scottish Highlands on a game-hunting vacation, but they get lost on their first night out. They begin to hear music (\"Brigadoon\") coming from a nearby village that does not appear on their map of the area. They head over there to get directions back to their inn and find a fair in progress (\"McConnachy Square\"), with villagers dressed in traditional Scottish tartan. Andrew MacLaren and his daughters arrive at the fair to purchase supplies for younger daughter Jean's wedding to Charlie Dalrymple. Archie Beaton's son Harry madly loves Jean and is depressed at the thought of her marrying another, unable to find comfort in Maggie Anderson's devotion to him. One of the girls asks Jean's older sister Fiona when she'll marry, and Fiona answers she's waiting for the right person (\"Waitin' for My Dearie\").\nTommy and Jeff wander into the village and ask where they are; Archie informs them that they are in \"Brigadoon\". Fiona invites the wanderers to have a meal and rest at the MacLaren home. Flirtatious dairymaid Meg Brockie immediately falls for Jeff and leads him off. Charlie Dalrymple appears, rejoicing in his impending nuptials. He shares a drink with Tommy, toasting to a Mr. Forsythe whom he thanks for \"postponing the miracle\". When Tommy asks what that means, Fiona shushes him and leads him away as Charlie celebrates the end of his bachelorhood (\"Go Home with Bonnie Jean\"). Tommy tells Fiona that he has a fiancée, Jane, in New York, but he's in no hurry to marry her, and Fiona reveals that she likes Tommy very much. Tommy insists on accompanying Fiona to gather heather for the wedding (\"The Heather on the Hill\"). Meanwhile, Meg takes Jeff to a place in the forest with a shack and a cot. She tells him she's \"highly attracted\" to him, but he spurns her advances, wanting only to sleep. She reflects on her \"eventful\" love life (\"The Love of My Life\").\nAt the MacLarens', Jean's friends help her pack her things to move into Charlie's home (\"Jeannie's Packin' Up\"). Charlie arrives to sign the MacLarens' family Bible. He wants to see Jean; told that it's bad luck to see her on the wedding day, he begs for her to come out anyway (\"Come to Me, Bend to Me\"). Tommy and Fiona return with a basket full of heather, and Fiona goes upstairs to help Jean dress for the wedding. Jeff arrives wearing a pair of Highland trews (trousers); apparently his own pants have been damaged on a \"thistle\". Jeff finds that Tommy is so happy that he can barely contain it (\"Almost Like Being in Love\"). Tommy notices that all the events listed in the family Bible, including Jean's wedding, are listed as if they had happened 200 years earlier. When he asks Fiona about this, she sends him to the schoolmaster, Mr. Lundie.\nFiona, Tommy, and Jeff arrive at Mr. Lundie's home, where he relates a story that the two New Yorkers can hardly believe: to protect Brigadoon from being changed by the outside world, 200 years ago the local minister prayed to God to have Brigadoon disappear, only to reappear for one day every 100 years. All citizens of Brigadoon are forbidden to leave the town, or it will disappear forever. Tommy asks hypothetically if an outsider could be permitted to stay. Mr. Lundie replies, \"A stranger can stay if he loves someone here – not jus' Brigadoon, mind ye, but someone in Brigadoon – enough to want to give up everythin' an' stay with that one person. Which is how it should be. 'Cause after all, lad, if ye love someone deeply, anythin' is possible.\"\nThe group leaves to go to the wedding, which opens with the clans coming in from the hills. Mr. Lundie marries Charlie and Jean, and they perform a traditional celebratory wedding dance. Sword dancers appear, led by Harry, and they perform an elaborate dance over their weapons. All the town joins in the dance, but it abruptly halts when Jean screams as Harry tries to kiss her. In anguish over Jean's wedding, he announces that he's leaving the …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Brigadoon
 
 *Original musical · opened 13 March 1947 at the Ziegfeld Theatre, New York*
+
+## Summary
+
+Brigadoon is a musical with book and lyrics by Alan Jay Lerner and score by Frederick Loewe. The plot features two American men who stumble upon Brigadoon, a mysterious Scottish village that appears for only one day every 100 years; one man soon falls in love with a young woman from Brigadoon. The show's song "Almost Like Being in Love" subsequently became a standard.
+The original production opened at the Ziegfeld Theatre on Broadway in 1947 and ran for 581 performances, starring David Brooks,  Marion Bell, Pamela Britton, and Lee Sullivan. Brigadoon opened at Her Majesty's Theatre in the West End in 1949 and ran for 685 performances; many revivals have followed. The  1954 film adaptation starred Gene Kelly and Cyd Charisse, while the 1966 television version starred Robert Goulet, Sally Ann Howes, and Peter Falk.
 
 ## Run
 
@@ -34,8 +569,14 @@ sources:
 | Previewed from | — |
 | Closed | 1948-07-31 |
 | Performances | 581 |
-| Theatre | Ziegfeld Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Ziegfeld Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +587,22 @@ sources:
 | Archie Beaton | Elliot Sullivan |
 | Bagpiper | James MacFadden |
 | Charlie Dalrymple | Lee Sullivan |
-| Dancer | Allen Waine, Anna Friedland, Charles McCraw, Dorothy Hill, Forrest Bonshire, Helen Gallagher, Ina Kurland, Kenneth Le Roy, Kirsten Valbor, Mary Martinet, Nathan Baker, Olga Lunick, Phyllis Gehrig, Richard D'Arcy, Stanley Simmons, William Weber |
+| Dancer | Stanley Simmons |
+| Dancer | William Weber |
+| Dancer | Charles McCraw |
+| Dancer | Dorothy Hill |
+| Dancer | Forrest Bonshire |
+| Dancer | Allen Waine |
+| Dancer | Helen Gallagher |
+| Dancer | Ina Kurland |
+| Dancer | Anna Friedland |
+| Dancer | Kenneth Le Roy |
+| Dancer | Kirsten Valbor |
+| Dancer | Mary Martinet |
+| Dancer | Nathan Baker |
+| Dancer | Olga Lunick |
+| Dancer | Phyllis Gehrig |
+| Dancer | Richard D'Arcy |
 | Ensemble/Other Roles | Arthur Horn |
 | Fiona MacLaren | Marion Bell |
 | Fishmonger | Bunty Kelley |
@@ -60,12 +616,37 @@ sources:
 | Meg Brockie | Pamela Britton |
 | Mr. Lundie | William Hansen |
 | Sandy Dean | Jeffrey Warren |
-| Singer | Arthur Carroll, Betty Templeton, Earl Redding, Eleanor Parker, Faye Elizabeth Smith, Hayes Gordon, Jeanne Grant, John Schmidt, Kay Borron, Keny McCord, Linda Mason, Lois Eastman, Lydia Fredericks, Mark Kramer, Michael Raymond, Paul Valin, Robert Lussier, Shirley Robbins, Tommy Matthews, Virginia Oswald, Wanda Cochran |
+| Singer | Tommy Matthews |
+| Singer | Virginia Oswald |
+| Singer | Betty Templeton |
+| Singer | Wanda Cochran |
+| Singer | Earl Redding |
+| Singer | Eleanor Parker |
+| Singer | Faye Elizabeth Smith |
+| Singer | Hayes Gordon |
+| Singer | Jeanne Grant |
+| Singer | John Schmidt |
+| Singer | Kay Borron |
+| Singer | Keny McCord |
+| Singer | Linda Mason |
+| Singer | Lois Eastman |
+| Singer | Arthur Carroll |
+| Singer | Lydia Fredericks |
+| Singer | Mark Kramer |
+| Singer | Michael Raymond |
+| Singer | Paul Valin |
+| Singer | Robert Lussier |
+| Singer | Shirley Robbins |
 | Stuart Dalrymple | Delbert Anderson |
-| Sword Dancer | George Drake, Roland Guerard |
+| Sword Dancer | George Drake |
+| Sword Dancer | Roland Guerard |
 | Tommy Albright | David Brooks |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -109,6 +690,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Ward Bishop |
 | stage manager | Jules Racine |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -118,17 +703,38 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | orchestra manager | Sol Gusikoff |
 | production assistant | Bea Lawrence |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+New Yorkers Tommy Albright and Jeff Douglas have travelled to the Scottish Highlands on a game-hunting vacation, but they get lost on their first night out. They begin to hear music ("Brigadoon") coming from a nearby village that does not appear on their map of the area. They head over there to get directions back to their inn and find a fair in progress ("McConnachy Square"), with villagers dressed in traditional Scottish tartan. Andrew MacLaren and his daughters arrive at the fair to purchase supplies for younger daughter Jean's wedding to Charlie Dalrymple. Archie Beaton's son Harry madly loves Jean and is depressed at the thought of her marrying another, unable to find comfort in Maggie Anderson's devotion to him. One of the girls asks Jean's older sister Fiona when she'll marry, and Fiona answers she's waiting for the right person ("Waitin' for My Dearie").
+Tommy and Jeff wander into the village and ask where they are; Archie informs them that they are in "Brigadoon". Fiona invites the wanderers to have a meal and rest at the MacLaren home. Flirtatious dairymaid Meg Brockie immediately falls for Jeff and leads him off. Charlie Dalrymple appears, rejoicing in his impending nuptials. He shares a drink with Tommy, toasting to a Mr. Forsythe whom he thanks for "postponing the miracle". When Tommy asks what that means, Fiona shushes him and leads him away as Charlie celebrates the end of his bachelorhood ("Go Home with Bonnie Jean"). Tommy tells Fiona that he has a fiancée, Jane, in New York, but he's in no hurry to marry her, and Fiona reveals that she likes Tommy very much. Tommy insists on accompanying Fiona to gather heather for the wedding ("The Heather on the Hill"). Meanwhile, Meg takes Jeff to a place in the forest with a shack and a cot. She tells him she's "highly attracted" to him, but he spurns her advances, wanting only to sleep. She reflects on her "eventful" love life ("The Love of My Life").
+At the MacLarens', Jean's friends help her pack her things to move into Charlie's home ("Jeannie's Packin' Up"). Charlie arrives to sign the MacLarens' family Bible. He wants to see Jean; told that it's bad luck to see her on the wedding day, he begs for her to come out anyway ("Come to Me, Bend to Me"). Tommy and Fiona return with a basket full of heather, and Fiona goes upstairs to help Jean dress for the wedding. Jeff arrives wearing a pair of Highland trews (trousers); apparently his own pants have been damaged on a "thistle". Jeff finds that Tommy is so happy that he can barely contain it ("Almost Like Being in Love"). Tommy notices that all the events listed in the family Bible, including Jean's wedding, are listed as if they had happened 200 years earlier. When he asks Fiona about this, she sends him to the schoolmaster, Mr. Lundie.
+Fiona, Tommy, and Jeff arrive at Mr. Lundie's home, where he relates a story that the two New Yorkers can hardly believe: to protect Brigadoon from being changed by the outside world, 200 years ago the local minister prayed to God to have Brigadoon disappear, only to reappear for one day every 100 years. All citizens of Brigadoon are forbidden to leave the town, or it will disappear forever. Tommy asks hypothetically if an outsider could be permitted to stay. Mr. Lundie replies, "A stranger can stay if he loves someone here – not jus' Brigadoon, mind ye, but someone in Brigadoon – enough to want to give up everythin' an' stay with that one person. Which is how it should be. 'Cause after all, lad, if ye love someone deeply, anythin' is possible."
+The group leaves to go to the wedding, which opens with the clans coming in from the hills. Mr. Lundie marries Charlie and Jean, and they perform a traditional celebratory wedding dance. Sword dancers appear, led by Harry, and they perform an elaborate dance over their weapons. All the town joins in the dance, but it abruptly halts when Jean screams as Harry tries to kiss her. In anguish over Jean's wedding, he announces that he's leaving the …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Brigadoon](https://en.wikipedia.org/wiki/Brigadoon) (CC BY-SA).

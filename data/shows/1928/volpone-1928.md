@@ -1,30 +1,231 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316503"
 title: "Volpone"
 slug: "volpone-1928"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1928-04-09"
-closing_date: null
-preview_date: null
-performances: 46
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Guild Theatre"
-  city: "New York"
-  id: "7024"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-04-09"
+  closing: null
+counts:
+  previews: null
+  performances: 46
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Guild Theatre"
+      city: "New York"
+      start: "1928-04-09"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Captain of the Sbirri"
+      performer: "Albert Van Dekker"
+      person_id: "2267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mosca"
+      performer: "Alfred Lunt"
+      person_id: "3008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Volpone"
+      performer: "Dudley Digges"
+      person_id: "25879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corvino"
+      performer: "Ernest Cossart"
+      person_id: "31472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Canina"
+      performer: "Helen Westley"
+      person_id: "45693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corbaccio"
+      performer: "Henry Travers"
+      person_id: "46419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Attendant"
+      performer: "John C Davis"
+      person_id: "57019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slave to Volpone"
+      performer: "John Henry"
+      person_id: "57698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Groom"
+      performer: "Louis Veda"
+      person_id: "69296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colomba"
+      performer: "Margalo Gillmore"
+      person_id: "72266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Groom"
+      performer: "Mark Schweid"
+      person_id: "74796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid to Colomba"
+      performer: "Mary Bell"
+      person_id: "75590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leone"
+      performer: "McKay Morris"
+      person_id: "77917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge"
+      performer: "Morris Carnovsky"
+      person_id: "81845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voltore"
+      performer: "Philip Leigh"
+      person_id: "89771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk of the Court"
+      performer: "Sanford Meisner"
+      person_id: "98576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Attendant"
+      performer: "Vincent Sherman"
+      person_id: "107470"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Philip Moeller"
+      person_id: "89798"
+  producers:
+    - role: "producer"
+      name: "Guild"
+      person_id: "103933"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Volpone"
+  url: "https://en.wikipedia.org/wiki/Volpone"
+  pageid: 976105
+  match_score: 4
+  summary: "Volpone ([volˈpoːne], Italian for \"sly fox\") is a comedy play by English playwright Ben Jonson first produced in 1605–1606, drawing on elements of city comedy and beast fable. A merciless satire of greed and lust, it remains Jonson's most-performed play, and it is ranked among the finest Jacobean-era comedies."
+  plot: "Volpone (The Fox) is a Venetian gentleman who pretends to be on his deathbed after a long illness in order to dupe Voltore (The Vulture), Corbaccio (The Raven) and Corvino (The Crow), three men who aspire to inherit his fortune. In their turns, each man arrives at Volpone's house bearing a luxurious gift, intent upon having his name inscribed to the will of Volpone, as his heir. Mosca (The Fly), Volpone's parasite servant, encourages each of the visitors to believe that he has been named heir to Volpone's fortune. Mosca even persuades Corbaccio to disinherit his own son in favour of Volpone.\nTo Volpone, Mosca mentions that Corvino has a beautiful wife, Celia. Disguised as Scoto the Mountebank, Volpone goes to see Celia. Corvino drives away \"Scoto\" (Volpone), who then becomes insistent that he must possess Celia as his own. Mosca deceives Corvino into believing that the moribund Volpone will be cured of his illness if he lies in bed beside a young woman. Believing that Volpone has been rendered impotent by his illness, Corvino offers his wife in order that, when he is revived, Volpone will recognise Corvino as his sole heir.\nJust before Corvino and Celia are due to arrive at Volpone's house, Corbaccio's son Bonario arrives to catch his father in the act of disinheriting him. Mosca guides Bonario to a sideroom, and Volpone and Celia are left alone. Upon failing to seduce Celia with fantastic promises of luxury and wealth, Volpone attempts to rape her. Bonario comes forward to rescue Celia. In the ensuing trial at court, the truth of the matter is well-buried by Voltore, using his prowess as a lawyer to convince the Avocatori, with false evidence given by Mosca, Volpone and the other dupes.\nThere are episodes involving the English travellers Sir and Lady Politic Would-Be and Peregrine. Sir Politic constantly talks of plots and his outlandish business plans, while Lady Would-Be annoys Volpone with her ceaseless talking. Mosca co-ordinates a mix-up between them which leaves Peregrine, a more sophisticated traveller, feeling offended. He humiliates Sir Politic by telling him he is to be arrested for sedition and making him hide inside a giant tortoise shell.\nVolpone insists on disguising himself and having it announced that he has died and willed his wealth to Mosca, which enrages the would-be heirs Voltore, Corbaccio and Corvino, and everyone returns to court to dispute the will of Volpone, who becomes entangled in the circumstances of the plots that he and Mosca devised. Despite Volpone's pleas, Mosca refuses to relinquish his new role as a rich man. Volpone reveals himself and his deceits in order to topple the rich Mosca. In the event, Voltore, Corbaccio, Corvino, Mosca and Volpone himself finally are punished."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Volpone
 
 *Original play · opened 09 April 1928 at the Guild Theatre, New York*
+
+## Summary
+
+Volpone ([volˈpoːne], Italian for "sly fox") is a comedy play by English playwright Ben Jonson first produced in 1605–1606, drawing on elements of city comedy and beast fable. A merciless satire of greed and lust, it remains Jonson's most-performed play, and it is ranked among the finest Jacobean-era comedies.
 
 ## Run
 
@@ -34,8 +235,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 46 |
-| Theatre | Guild Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Guild Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,7 +254,8 @@ sources:
 | Colomba | Margalo Gillmore |
 | Corbaccio | Henry Travers |
 | Corvino | Ernest Cossart |
-| Court Attendant | John C Davis, Vincent Sherman |
+| Court Attendant | Vincent Sherman |
+| Court Attendant | John C Davis |
 | First Groom | Louis Veda |
 | Judge | Morris Carnovsky |
 | Leone | McKay Morris |
@@ -58,7 +266,15 @@ sources:
 | Volpone | Dudley Digges |
 | Voltore | Philip Leigh |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -66,11 +282,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Philip Moeller |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Guild |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -78,19 +306,40 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Ben Jonson |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Volpone (The Fox) is a Venetian gentleman who pretends to be on his deathbed after a long illness in order to dupe Voltore (The Vulture), Corbaccio (The Raven) and Corvino (The Crow), three men who aspire to inherit his fortune. In their turns, each man arrives at Volpone's house bearing a luxurious gift, intent upon having his name inscribed to the will of Volpone, as his heir. Mosca (The Fly), Volpone's parasite servant, encourages each of the visitors to believe that he has been named heir to Volpone's fortune. Mosca even persuades Corbaccio to disinherit his own son in favour of Volpone.
+To Volpone, Mosca mentions that Corvino has a beautiful wife, Celia. Disguised as Scoto the Mountebank, Volpone goes to see Celia. Corvino drives away "Scoto" (Volpone), who then becomes insistent that he must possess Celia as his own. Mosca deceives Corvino into believing that the moribund Volpone will be cured of his illness if he lies in bed beside a young woman. Believing that Volpone has been rendered impotent by his illness, Corvino offers his wife in order that, when he is revived, Volpone will recognise Corvino as his sole heir.
+Just before Corvino and Celia are due to arrive at Volpone's house, Corbaccio's son Bonario arrives to catch his father in the act of disinheriting him. Mosca guides Bonario to a sideroom, and Volpone and Celia are left alone. Upon failing to seduce Celia with fantastic promises of luxury and wealth, Volpone attempts to rape her. Bonario comes forward to rescue Celia. In the ensuing trial at court, the truth of the matter is well-buried by Voltore, using his prowess as a lawyer to convince the Avocatori, with false evidence given by Mosca, Volpone and the other dupes.
+There are episodes involving the English travellers Sir and Lady Politic Would-Be and Peregrine. Sir Politic constantly talks of plots and his outlandish business plans, while Lady Would-Be annoys Volpone with her ceaseless talking. Mosca co-ordinates a mix-up between them which leaves Peregrine, a more sophisticated traveller, feeling offended. He humiliates Sir Politic by telling him he is to be arrested for sedition and making him hide inside a giant tortoise shell.
+Volpone insists on disguising himself and having it announced that he has died and willed his wealth to Mosca, which enrages the would-be heirs Voltore, Corbaccio and Corvino, and everyone returns to court to dispute the will of Volpone, who becomes entangled in the circumstances of the plots that he and Mosca devised. Despite Volpone's pleas, Mosca refuses to relinquish his new role as a rich man. Volpone reveals himself and his deceits in order to topple the rich Mosca. In the event, Voltore, Corbaccio, Corvino, Mosca and Volpone himself finally are punished.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Volpone](https://en.wikipedia.org/wiki/Volpone) (CC BY-SA).

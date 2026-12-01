@@ -1,30 +1,253 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5318"
 title: "Jerry's Girls"
 slug: "jerry-s-girls-1985"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1985-12-18"
-closing_date: "1986-04-20"
-preview_date: null
-performances: 141
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "St. James Theatre"
-  city: "New York"
-  id: "5077"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1985-12-18"
+  closing: "1986-04-20"
+counts:
+  previews: null
+  performances: 141
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "St. James Theatre (Broadway)"
+      city: "New York"
+      start: "1985-12-18"
+      end: "1986-04-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Anita Ehrler"
+      person_id: "5105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Chita Rivera"
+      person_id: "17643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Deborah Phelan"
+      person_id: "22706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy Loudon"
+      person_id: "25242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ellyn Arons"
+      person_id: "30126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jacquey Maltby"
+      person_id: "51049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joni Masella"
+      person_id: "59231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kim Crosby"
+      person_id: "63787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kirsten Childs"
+      person_id: "63942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leslie Uggams"
+      person_id: "66785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robin Kersey"
+      person_id: "95145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Terri Homberg"
+      person_id: "103503"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical supervisor"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "musical director"
+      name: "Janet Glazener"
+      person_id: "52869"
+    - department: "music"
+      role: "composer/lyricist"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "orchestrator"
+      name: "Jim Tyler"
+      person_id: "55579"
+    - department: "music"
+      role: "associate conductor"
+      name: "Maida Libkin"
+      person_id: "71688"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Mark Hummel"
+      person_id: "74669"
+    - department: "direction"
+      role: "director"
+      name: "Larry Alford"
+      person_id: "64636"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Sarah Miles"
+      person_id: "98774"
+    - department: "direction"
+      role: "choreographer"
+      name: "Wayne Cilento"
+      person_id: "109592"
+    - department: "design"
+      role: "costume designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "scenic designer"
+      name: "Hal Tiné"
+      person_id: "42943"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "hair designer"
+      name: "Phyllis Della"
+      person_id: "90032"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "producer"
+      name: "Kenneth John Productions"
+      person_id: "63486"
+  crew:
+    - role: "stage manager"
+      name: "Barbara Schneider"
+      person_id: "8380"
+    - role: "production stage manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Jerry's Girls"
+  url: "https://en.wikipedia.org/wiki/Jerry%27s_Girls"
+  pageid: 1216137
+  match_score: 4
+  summary: "Jerry's Girls is a musical revue based on the songs of composer/lyricist Jerry Herman."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Jerry's Girls
 
 *Original revue · opened 18 December 1985 at the St. James Theatre (Broadway), New York*
+
+## Summary
+
+Jerry's Girls is a musical revue based on the songs of composer/lyricist Jerry Herman.
 
 ## Run
 
@@ -34,16 +257,37 @@ sources:
 | Previewed from | — |
 | Closed | 1986-04-20 |
 | Performances | 141 |
-| Theatre | St. James Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | St. James Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Anita Ehrler, Chita Rivera, Deborah Phelan, Dorothy Loudon, Ellyn Arons, Jacquey Maltby, Joni Masella, Kim Crosby, Kirsten Childs, Leslie Uggams, Robin Kersey, Terri Homberg |
+| Performer | Terri Homberg |
+| Performer | Chita Rivera |
+| Performer | Deborah Phelan |
+| Performer | Dorothy Loudon |
+| Performer | Ellyn Arons |
+| Performer | Jacquey Maltby |
+| Performer | Anita Ehrler |
+| Performer | Joni Masella |
+| Performer | Kim Crosby |
+| Performer | Kirsten Childs |
+| Performer | Leslie Uggams |
+| Performer | Robin Kersey |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -93,6 +337,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Patrick Horrigan |
 | stage manager | Barbara Schneider |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -102,17 +350,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Jerry's Girls](https://en.wikipedia.org/wiki/Jerry%27s_Girls) (CC BY-SA).

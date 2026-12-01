@@ -1,30 +1,355 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324058"
 title: "Seven Guitars"
 slug: "seven-guitars-1996"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1996-03-28"
-closing_date: "1996-09-08"
-preview_date: null
-performances: 188
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Walter Kerr Theatre"
-  city: "New York"
-  id: "5537"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1996-03-28"
+  closing: "1996-09-08"
+counts:
+  previews: null
+  performances: 188
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Walter Kerr Theatre"
+      city: "New York"
+      start: "1996-03-28"
+      end: "1996-09-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Canewell"
+      performer: "Jerome Preston Bates"
+      person_id: "54833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Floyd Barton"
+      performer: "Keith David"
+      person_id: "62974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hedley"
+      performer: "Lou Ferguson"
+      person_id: "68883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise"
+      performer: "Michele Shay"
+      person_id: "79396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hedley"
+      performer: "Roger Robinson"
+      person_id: "95456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruby"
+      performer: "Rosalyn Coleman"
+      person_id: "95998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Canewell"
+      performer: "Ruben Santiago Hudson"
+      person_id: "96701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Red Carter"
+      performer: "Tommy Hollis"
+      person_id: "105732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vera"
+      performer: "Tracey Copeland"
+      person_id: "106043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vera"
+      performer: "Viola Davis"
+      person_id: "107543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Canewell"
+      performer: "W Allen Taylor"
+      person_id: "108324"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Dwight Andrews"
+      person_id: "25966"
+    - department: "direction"
+      role: "director"
+      name: "Lloyd Richards"
+      person_id: "68260"
+    - department: "direction"
+      role: "director of marketing"
+      name: "Pamela Sheree Booker"
+      person_id: "86683"
+    - department: "design"
+      role: "lighting designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "costume designer"
+      name: "Constanza Romero"
+      person_id: "19637"
+    - department: "design"
+      role: "scenic designer"
+      name: "Scott Bradley"
+      person_id: "98937"
+    - department: "design"
+      role: "sound designer"
+      name: "Tom Clark"
+      person_id: "105334"
+  producers:
+    - role: "executive producer"
+      name: "Benjamin Mordecai"
+      person_id: "9428"
+    - role: "producer (in association with)"
+      name: "Theatre"
+      person_id: "41224"
+    - role: "producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+  crew:
+    - role: "production stage manager"
+      name: "Jane E Neufeld"
+      person_id: "52548"
+    - role: "stage manager"
+      name: "Narda Alcorn"
+      person_id: "83699"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1996-03-17"
+  last_week: "1996-09-08"
+  weeks: 26
+  total_gross: 4341182
+  total_attendance: 130145
+  total_performances: 188
+  average_ticket: 33.36
+  average_capacity_pct: 68.6
+  best_week: "1996-05-12"
+  best_week_gross: 230740
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1996-03-17"
+      gross: 22224
+      attendance: 700
+      capacity_pct: 73.92
+      performances: 0
+    - week: "1996-03-24"
+      gross: 146559
+      attendance: 4830
+      capacity_pct: 63.75
+      performances: 0
+    - week: "1996-03-31"
+      gross: 145290
+      attendance: 4436
+      capacity_pct: 58.55
+      performances: 4
+    - week: "1996-04-07"
+      gross: 166221
+      attendance: 4958
+      capacity_pct: 65.44
+      performances: 8
+    - week: "1996-04-14"
+      gross: 207278
+      attendance: 6510
+      capacity_pct: 85.93
+      performances: 8
+    - week: "1996-04-21"
+      gross: 196225
+      attendance: 6184
+      capacity_pct: 81.63
+      performances: 8
+    - week: "1996-04-28"
+      gross: 201989
+      attendance: 6351
+      capacity_pct: 83.83
+      performances: 8
+    - week: "1996-05-05"
+      gross: 179462
+      attendance: 5877
+      capacity_pct: 77.57
+      performances: 8
+    - week: "1996-05-12"
+      gross: 230740
+      attendance: 6755
+      capacity_pct: 89.16
+      performances: 8
+    - week: "1996-05-19"
+      gross: 210796
+      attendance: 6307
+      capacity_pct: 83.25
+      performances: 8
+    - week: "1996-05-26"
+      gross: 205548
+      attendance: 5881
+      capacity_pct: 77.63
+      performances: 8
+    - week: "1996-06-02"
+      gross: 164294
+      attendance: 4796
+      capacity_pct: 63.31
+      performances: 8
+    - week: "1996-06-09"
+      gross: 181766
+      attendance: 5199
+      capacity_pct: 68.62
+      performances: 8
+    - week: "1996-06-16"
+      gross: 175624
+      attendance: 4831
+      capacity_pct: 63.77
+      performances: 8
+    - week: "1996-06-23"
+      gross: 170999
+      attendance: 4748
+      capacity_pct: 62.67
+      performances: 8
+    - week: "1996-06-30"
+      gross: 154268
+      attendance: 3450
+      capacity_pct: 45.54
+      performances: 8
+    - week: "1996-07-07"
+      gross: 147044
+      attendance: 4928
+      capacity_pct: 65.05
+      performances: 8
+    - week: "1996-07-14"
+      gross: 131866
+      attendance: 4397
+      capacity_pct: 58.04
+      performances: 8
+    - week: "1996-07-21"
+      gross: 138440
+      attendance: 4531
+      capacity_pct: 59.81
+      performances: 8
+    - week: "1996-07-28"
+      gross: 148341
+      attendance: 4846
+      capacity_pct: 63.97
+      performances: 8
+    - week: "1996-08-04"
+      gross: 146374
+      attendance: 4748
+      capacity_pct: 62.67
+      performances: 8
+    - week: "1996-08-11"
+      gross: 157484
+      attendance: 5183
+      capacity_pct: 68.41
+      performances: 8
+    - week: "1996-08-18"
+      gross: 158887
+      attendance: 5001
+      capacity_pct: 66.01
+      performances: 8
+    - week: "1996-08-25"
+      gross: 147810
+      attendance: 4569
+      capacity_pct: 60.31
+      performances: 8
+    - week: "1996-09-01"
+      gross: 182313
+      attendance: 3794
+      capacity_pct: 50.08
+      performances: 8
+    - week: "1996-09-08"
+      gross: 223340
+      attendance: 6335
+      capacity_pct: 83.62
+      performances: 8
+wikipedia:
+  title: "Seven Guitars"
+  url: "https://en.wikipedia.org/wiki/Seven_Guitars"
+  pageid: 5526507
+  match_score: 4
+  summary: "Seven Guitars is a 1995 play by American playwright August Wilson. It focuses on seven African-American characters in the year 1948. The play begins and ends after the funeral of one of the main characters, showing events leading to the funeral in flashbacks. Seven Guitars represents the 1940s entry in Wilson's Pittsburgh Cycle, a decade-by-decade anthology of African-American life in Pittsburgh, Pennsylvania during the twentieth century; Wilson would revisit the stories of some of these characters in King Hedley II, set in the 1980s.\nThe play was Wilson's sixth and final collaboration with director Lloyd Richards. Their relationship suffered a breakdown during the play's development over the casting of Zakes Mokae and a new producing arrangement that gave Wilson additional veto power."
+  plot: "The play begins with the characters mourning the death of their friend, blues singer Floyd \"Schoolboy\" Barton in the backyard of Vera's split-level apartment, where she, Louise, and Hedley live. After the first scene, the play proceeds with the events of the previous week.\nJust released from 90 days in a workhouse (on a trumped-up charge of vagrancy), Floyd returns to his former lover Vera's apartment. Vera distrusts Floyd after his relationship with another woman during a recording session in Chicago. That recording session—with guitarist Canewell and drummer Red Carter—resulted in Floyd's first hit song, \"That's All Right\", which plays throughout the play. Vera rejects Floyd's invitation to come to Chicago with him as he records a follow-up song. Louise receives a letter from her niece Ruby, who writes that she's moving north from Alabama after relationship issues.\nHedley, who raises and slaughters fowl in the backyard, has an advanced tuberculosis infection. He reproaches Louise for recommending he go to the local, newly integrated, sanitarium, believing that he'll be a \"big man\" when an angelic Buddy Bolden grants him a promised family fortune. Canewell—resenting Floyd for his budding stardom and fearing Chicago's over-zealous police—rebuffs Floyd's invitation to record more music in Chicago.\nThe next day, Louise talks with Vera, and supports her suspicions of Floyd, recounting her own relationship with a flighty man. Red Carter arrives with cigars to celebrate the birth of his son with Canewell and Floyd. They sing and discuss women, going to Chicago, and guns, with Hedley intermittently joining the conversation, including to argue—against Red Carter and Floyd's notion of self-advancement in the absence of an active God—that the Bible foretells a black vengeance against oppressive whites a la the Lion of Judah. Later, the characters gather to listen to a Joe Louis fight on the radio.\nAs the characters are chatting and playing whist following the fight, Ruby unexpectedly arrives, drawing both Canewell and Red Carter's flirtation. They discuss the neighbor's rooster, noting how out of place and annoying its crowing is in the city environment. Despite saying that the rooster is the king of the barnyard, like the black man, Hedley suddenly retrieves the rooster and slits its throat with his tools. The first act ends with his monologue about how the group's complaining about the rooster and its antiquated role meant that they no longer deserved it, drawing comparisons to black men in toto.\n\nRuby and Hedley talk, with Hedley recounting how he killed a man for not calling him \"King\", a name—based on Buddy Bolden—that his father called him. He propositions Ruby to give him a child, but she declines due to the age gap. Floyd faces down bureaucratic intransigence from the workhouse—which owes him $0.30 pay for each day there, but which requires a specific form—and the pawnshop—where he sold his good guitar. Though his song became a hit, Floyd didn't negotiate a contract that would reward him for its success, so he lacks enough money for the guitar, the bus fare to Chicago, and a gravestone for his mother.\nRuby reveals that she came north after her ex-partner Elmore—who she left for his possessive behavior—killed her new partner Leroy in cold blood. She is also pregnant, but doesn't know by which man. Floyd negotiates an advance with his white manager, T.L. Hall, who promises to meet with him the next morning to help him buy back his guitar. When he fails to appear, Floyd learns from Red Carter that Hall has abandoned the city after being found out for a long-term insurance fraud scheme. In despair, Floyd leaves the yard, declaring that he will make it to Chicago. The next day, no one knows where he went, despite Vera, Canewell, and Red Carter's attempts to find him.\nHedley delivers a long monologue about his father, recounting how he once beat Hedley when he asked why his father wasn't a \"big man\" who fought the system like …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Seven Guitars
 
 *Original play · opened 28 March 1996 at the Walter Kerr Theatre, New York*
+
+## Summary
+
+Seven Guitars is a 1995 play by American playwright August Wilson. It focuses on seven African-American characters in the year 1948. The play begins and ends after the funeral of one of the main characters, showing events leading to the funeral in flashbacks. Seven Guitars represents the 1940s entry in Wilson's Pittsburgh Cycle, a decade-by-decade anthology of African-American life in Pittsburgh, Pennsylvania during the twentieth century; Wilson would revisit the stories of some of these characters in King Hedley II, set in the 1980s.
+The play was Wilson's sixth and final collaboration with director Lloyd Richards. Their relationship suffered a breakdown during the play's development over the casting of Zakes Mokae and a new producing arrangement that gave Wilson additional veto power.
 
 ## Run
 
@@ -34,22 +359,36 @@ sources:
 | Previewed from | — |
 | Closed | 1996-09-08 |
 | Performances | 188 |
-| Theatre | Walter Kerr Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Walter Kerr Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Canewell | Jerome Preston Bates, Ruben Santiago Hudson, W Allen Taylor |
+| Canewell | W Allen Taylor |
+| Canewell | Jerome Preston Bates |
+| Canewell | Ruben Santiago Hudson |
 | Floyd Barton | Keith David |
-| Hedley | Lou Ferguson, Roger Robinson |
+| Hedley | Lou Ferguson |
+| Hedley | Roger Robinson |
 | Louise | Michele Shay |
 | Red Carter | Tommy Hollis |
 | Ruby | Rosalyn Coleman |
-| Vera | Tracey Copeland, Viola Davis |
+| Vera | Tracey Copeland |
+| Vera | Viola Davis |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -92,6 +431,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Jane E Neufeld |
 | stage manager | Narda Alcorn |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -102,17 +445,55 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 26 |
+| First report | 1996-03-17 |
+| Last report | 1996-09-08 |
+| Total gross | $4,341,182 |
+| Paid attendance | 130,145 |
+| Reported performances | 188 |
+| Average ticket | $33.36 |
+| Average capacity | 68.6% |
+| Best week | 1996-05-12 · $230,740 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play begins with the characters mourning the death of their friend, blues singer Floyd "Schoolboy" Barton in the backyard of Vera's split-level apartment, where she, Louise, and Hedley live. After the first scene, the play proceeds with the events of the previous week.
+Just released from 90 days in a workhouse (on a trumped-up charge of vagrancy), Floyd returns to his former lover Vera's apartment. Vera distrusts Floyd after his relationship with another woman during a recording session in Chicago. That recording session—with guitarist Canewell and drummer Red Carter—resulted in Floyd's first hit song, "That's All Right", which plays throughout the play. Vera rejects Floyd's invitation to come to Chicago with him as he records a follow-up song. Louise receives a letter from her niece Ruby, who writes that she's moving north from Alabama after relationship issues.
+Hedley, who raises and slaughters fowl in the backyard, has an advanced tuberculosis infection. He reproaches Louise for recommending he go to the local, newly integrated, sanitarium, believing that he'll be a "big man" when an angelic Buddy Bolden grants him a promised family fortune. Canewell—resenting Floyd for his budding stardom and fearing Chicago's over-zealous police—rebuffs Floyd's invitation to record more music in Chicago.
+The next day, Louise talks with Vera, and supports her suspicions of Floyd, recounting her own relationship with a flighty man. Red Carter arrives with cigars to celebrate the birth of his son with Canewell and Floyd. They sing and discuss women, going to Chicago, and guns, with Hedley intermittently joining the conversation, including to argue—against Red Carter and Floyd's notion of self-advancement in the absence of an active God—that the Bible foretells a black vengeance against oppressive whites a la the Lion of Judah. Later, the characters gather to listen to a Joe Louis fight on the radio.
+As the characters are chatting and playing whist following the fight, Ruby unexpectedly arrives, drawing both Canewell and Red Carter's flirtation. They discuss the neighbor's rooster, noting how out of place and annoying its crowing is in the city environment. Despite saying that the rooster is the king of the barnyard, like the black man, Hedley suddenly retrieves the rooster and slits its throat with his tools. The first act ends with his monologue about how the group's complaining about the rooster and its antiquated role meant that they no longer deserved it, drawing comparisons to black men in toto.
+
+Ruby and Hedley talk, with Hedley recounting how he killed a man for not calling him "King", a name—based on Buddy Bolden—that his father called him. He propositions Ruby to give him a child, but she declines due to the age gap. Floyd faces down bureaucratic intransigence from the workhouse—which owes him $0.30 pay for each day there, but which requires a specific form—and the pawnshop—where he sold his good guitar. Though his song became a hit, Floyd didn't negotiate a contract that would reward him for its success, so he lacks enough money for the guitar, the bus fare to Chicago, and a gravestone for his mother.
+Ruby reveals that she came north after her ex-partner Elmore—who she left for his possessive behavior—killed her new partner Leroy in cold blood. She is also pregnant, but doesn't know by which man. Floyd negotiates an advance with his white manager, T.L. Hall, who promises to meet with him the next morning to help him buy back his guitar. When he fails to appear, Floyd learns from Red Carter that Hall has abandoned the city after being found out for a long-term insurance fraud scheme. In despair, Floyd leaves the yard, declaring that he will make it to Chicago. The next day, no one knows where he went, despite Vera, Canewell, and Red Carter's attempts to find him.
+Hedley delivers a long monologue about his father, recounting how he once beat Hedley when he asked why his father wasn't a "big man" who fought the system like …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Seven Guitars](https://en.wikipedia.org/wiki/Seven_Guitars) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

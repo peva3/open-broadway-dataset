@@ -1,30 +1,512 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4523"
 title: "Finian's Rainbow"
 slug: "finian-s-rainbow-1960"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1960-05-23"
-closing_date: "1960-06-01"
-preview_date: null
-performances: 27
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "New York City Center"
-  city: "New York"
-  id: "5025"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1960-05-23"
+  closing: "1960-06-01"
+counts:
+  previews: null
+  performances: 27
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "New York City Center"
+      city: "New York"
+      start: "1960-05-23"
+      end: "1960-06-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Singer"
+      performer: "Alyce Elizabeth Webb"
+      person_id: "4130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Mahoney"
+      performer: "Anita Alvarez"
+      person_id: "5076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Arthur Garrison"
+      person_id: "7011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Barney Johnston"
+      person_id: "8466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Beverly Jane Welch"
+      person_id: "10938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woody Mahoney"
+      performer: "Biff McGuire"
+      person_id: "11011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Passion Pilgrim Gospeller"
+      performer: "Bill Glover"
+      person_id: "11135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Finian McLonergan"
+      performer: "Bobby Howes"
+      person_id: "12293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Carmen Morales"
+      person_id: "14636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Carol Brice"
+      person_id: "14677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Diane McDaniel"
+      person_id: "23397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Deputy"
+      performer: "Don Grey"
+      person_id: "23979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buzz Collins"
+      performer: "Eddie Bruce"
+      person_id: "26698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Robust"
+      performer: "Edgar Daniels"
+      person_id: "26890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ellen Halpin"
+      person_id: "29938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Gene Gavin"
+      person_id: "37946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Og (A Leprechaun)"
+      performer: "Howard Morris"
+      person_id: "47490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Hugh Dilworth"
+      person_id: "47655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Issa Arnal"
+      person_id: "49067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jacqueline Walcott"
+      person_id: "50991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jaime Juan Rogers"
+      person_id: "51073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sharon McLonergan"
+      performer: "Jeannie Carson"
+      person_id: "54105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jerry Fries"
+      person_id: "54926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jerry Laws"
+      person_id: "54963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howard"
+      performer: "Jim McMillan"
+      person_id: "55516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Shears"
+      performer: "Joe Ross"
+      person_id: "56496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Boni"
+      person_id: "56927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Sharecropper"
+      performer: "John McCurry"
+      person_id: "58106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Julius C Fields"
+      person_id: "61332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Knute Sullivan"
+      person_id: "64089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Larry Mitchell"
+      person_id: "64755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lispet Nelson"
+      person_id: "68087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Loren Hightower"
+      person_id: "68541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marilynn Allwyn"
+      person_id: "73887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Marnell Higley"
+      person_id: "74910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Mary Louise"
+      person_id: "76012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mavis Ray"
+      person_id: "77282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry"
+      performer: "Michael Darden"
+      person_id: "78584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Myrna White"
+      person_id: "83153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Nan Courtney"
+      person_id: "83353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Nat Horne"
+      person_id: "83725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diane"
+      performer: "Patty Austin"
+      person_id: "87383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Paul Olsen"
+      person_id: "87884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Guillaume"
+      person_id: "94181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ron Schwinn"
+      person_id: "95685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ronald Lee"
+      person_id: "95779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sally Lee"
+      person_id: "97950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sandra Roveta"
+      person_id: "98509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Billboard Rawkins"
+      performer: "Sorrell Booke"
+      person_id: "100643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Stephanie Reynolds"
+      person_id: "101164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Passion Pilgrim Gospeller"
+      performer: "Tiger Haynes"
+      person_id: "104897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff"
+      performer: "Tom McElhany"
+      person_id: "105507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Wakefield Poole"
+      person_id: "108766"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "musical director"
+      name: "Max Meth"
+      person_id: "77372"
+    - department: "direction"
+      role: "choreographer"
+      name: "Herbert Ross"
+      person_id: "46704"
+    - department: "direction"
+      role: "director/choreographer"
+      name: "\"ii\" Herbert Ross"
+      person_id: "46706"
+    - department: "direction"
+      role: "choreographer (co-choreographer)"
+      name: "Peter Conlow"
+      person_id: "89075"
+    - department: "design"
+      role: "lighting designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "costume designer"
+      name: "Stanley Simmons"
+      person_id: "100957"
+  producers:
+    - role: "producer"
+      name: "John F Herman"
+      person_id: "57414"
+  crew:
+    - role: "stage manager"
+      name: "Chet O'Brien"
+      person_id: "17575"
+    - role: "production stage manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Finian's Rainbow"
+  url: "https://en.wikipedia.org/wiki/Finian%27s_Rainbow"
+  pageid: 599996
+  match_score: 7
+  summary: "Finian's Rainbow is a musical with a book by E. Y. Harburg and Fred Saidy, lyrics by Harburg, and music by Burton Lane, produced by Lee Sabinson. The original 1947 Broadway production ran for 725 performances, while a film version was released in 1968 and several revivals have followed.\nAn elderly Irishman, Finian McLonergan, moves to the southern United States with his daughter Sharon, to bury a stolen pot of gold near Fort Knox, in the mistaken belief that it will make him prosperous, as he imagines that the gold which he thinks has been buried at Fort Knox has made America prosperous. Og, a leprechaun, follows them, desperate to recover his treasure before the loss of it turns him permanently human. Complications arise when a bigoted and corrupt U.S. senator gets involved, and when wishes are made inadvertently over the hidden crock. The Irish-tinged music score includes gospel and R&B influences."
+  plot: "The play opens in Rainbow Valley, Missitucky (a fictitious blend of Mississippi and Kentucky), near Fort Knox, home of a mixture of Black and White tobacco sharecroppers. The local sheriff and Buzz Collins, front man for local senator Billboard Rawkins, demand the locals pay their taxes or else have their land auctioned off. The sharecroppers want to wait for Woody Mahoney, their union leader. Woody's mute sister Susan the Silent communicates through dancing that Woody will bring the money, while a boy named Henry translates her dance for Collins and the sheriff. The sheriff begins the auction, but the sharecroppers refuse to listen and drag him and Collins off to meet Woody (\"This Time of Year\").\nAs they leave, an elderly Irishman called Finian McLonergan arrives with his daughter Sharon. They have come looking for Rainbow Valley, but Sharon misses their home in Ireland (\"How Are Things in Glocca Morra\"). Finian explains to Sharon that American millionaires convert their wealth into gold and bury it near Fort Knox. He concludes it is the soil in and around Fort Knox that makes the US rich, and reveals that he has a crock of gold stolen from a leprechaun, which he intends to bury. Woody and the sharecroppers reenter, and when Woody doesn't have enough money to pay the interest on the taxes, Finian pays the rest. Finian and Sharon are welcomed by the sharecroppers. Sharon explains her father's philosophy of following one's dream (\"Look to the Rainbow\").\nThat night, Finian buries the gold and marks the spot, only to be met by Og, the leprechaun he stole from. Without his gold, Og is slowly becoming mortal, and needs it back. Sharon and Woody come looking for Finian, but are soon distracted by the moonlight and each other (\"Old Devil Moon\").\nSenator Rawkins is buying up land to fight progressive developers. He is not upset with losing Rainbow Valley until two geologists arrive to tell him gold has been detected in it. He vows to drive Finian and the sharecroppers off.\nThe next morning, Og meets Sharon and shyly confesses his feelings for her (\"Something Sort of Grandish\"). Sharon is in love with Woody, however, and Finian slyly prevents Woody from leaving for New York by making him suspect that another man is pursuing Sharon. The sharecroppers celebrate the unofficial betrothal of Sharon and Woody (\"If This Isn't Love\"). Og arrives and tells Finian he loves Sharon. He also warns Finian not to make wishes near the gold - after three wishes, the gold will vanish forever. Og enlists the local children to help find his gold, promising to get them anything from a magical catalogue (\"Something Sort of Grandish [Reprise]\").\nAs the sharecroppers sort the tobacco leaves, Maude, one of their leaders, explains the general unfairness of life to them (\"Necessity\"). Senator Rawkins arrives informing Finian and the sharecroppers that, by living with black people, they are breaking the law and must leave.  Outraged at the Senator's bigotry, Sharon tells him 'I wish to God you were black!' while unknowingly standing over the gold. The Senator is transformed into a black man and chased off the property by the Sheriff, who is unaware of the transformation. Woody brings news to Rainbow Valley that there is gold on their land, and the Shears-Robust shipping company has offered them all a free charge account. Insisting that credit is better than wealth, Woody and Finian tell them to use their new free credit rather than dig the gold. The group celebrates \"That Great Come-and-get-it Day\".\n\nThe sharecroppers begin unpacking extravagant gifts to themselves from their new accounts. Sharon and Finian celebrate the end of class-distinction that comes with wealth (\"When the Idle Poor Become the Idle Rich\"). Shears and Robust show up wondering when the gold will be discovered that will pay for the credit. Woody and Finian explain that there is no need to dig the gold up, since the news has led to massive investment in their tobacco label. Buzz and the …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Finian's Rainbow
 
 *Revival musical · opened 23 May 1960 at the New York City Center, New York*
+
+## Summary
+
+Finian's Rainbow is a musical with a book by E. Y. Harburg and Fred Saidy, lyrics by Harburg, and music by Burton Lane, produced by Lee Sabinson. The original 1947 Broadway production ran for 725 performances, while a film version was released in 1968 and several revivals have followed.
+An elderly Irishman, Finian McLonergan, moves to the southern United States with his daughter Sharon, to bury a stolen pot of gold near Fort Knox, in the mistaken belief that it will make him prosperous, as he imagines that the gold which he thinks has been buried at Fort Knox has made America prosperous. Og, a leprechaun, follows them, desperate to recover his treasure before the loss of it turns him permanently human. Complications arise when a bigoted and corrupt U.S. senator gets involved, and when wishes are made inadvertently over the hidden crock. The Irish-tinged music score includes gospel and R&B influences.
 
 ## Run
 
@@ -34,8 +516,14 @@ sources:
 | Previewed from | — |
 | Closed | 1960-06-01 |
 | Performances | 27 |
-| Theatre | New York City Center |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | New York City Center, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +531,25 @@ sources:
 | --- | --- |
 | 1st Deputy | Don Grey |
 | Buzz Collins | Eddie Bruce |
-| Dancer | Carmen Morales, Diane McDaniel, Ellen Halpin, Gene Gavin, Jacqueline Walcott, Jaime Juan Rogers, Jerry Fries, Julius C Fields, Loren Hightower, Marilynn Allwyn, Mavis Ray, Myrna White, Nat Horne, Paul Olsen, Ron Schwinn, Ronald Lee, Sally Lee, Sandra Roveta, Wakefield Poole |
+| Dancer | Wakefield Poole |
+| Dancer | Carmen Morales |
+| Dancer | Diane McDaniel |
+| Dancer | Ellen Halpin |
+| Dancer | Gene Gavin |
+| Dancer | Jacqueline Walcott |
+| Dancer | Jaime Juan Rogers |
+| Dancer | Jerry Fries |
+| Dancer | Julius C Fields |
+| Dancer | Loren Hightower |
+| Dancer | Marilynn Allwyn |
+| Dancer | Mavis Ray |
+| Dancer | Myrna White |
+| Dancer | Nat Horne |
+| Dancer | Paul Olsen |
+| Dancer | Ron Schwinn |
+| Dancer | Ronald Lee |
+| Dancer | Sally Lee |
+| Dancer | Sandra Roveta |
 | Diane | Patty Austin |
 | Ensemble/Other Roles | Carol Brice |
 | Finian McLonergan | Bobby Howes |
@@ -58,12 +564,30 @@ sources:
 | Senator Billboard Rawkins | Sorrell Booke |
 | Sharon McLonergan | Jeannie Carson |
 | Sheriff | Tom McElhany |
-| Singer | Alyce Elizabeth Webb, Barney Johnston, Beverly Jane Welch, Hugh Dilworth, Issa Arnal, Jerry Laws, John Boni, Knute Sullivan, Larry Mitchell, Lispet Nelson, Marnell Higley, Mary Louise, Nan Courtney, Robert Guillaume, Stephanie Reynolds |
+| Singer | Stephanie Reynolds |
+| Singer | Beverly Jane Welch |
+| Singer | Alyce Elizabeth Webb |
+| Singer | Hugh Dilworth |
+| Singer | Issa Arnal |
+| Singer | Jerry Laws |
+| Singer | John Boni |
+| Singer | Knute Sullivan |
+| Singer | Larry Mitchell |
+| Singer | Lispet Nelson |
+| Singer | Marnell Higley |
+| Singer | Mary Louise |
+| Singer | Nan Courtney |
+| Singer | Barney Johnston |
+| Singer | Robert Guillaume |
 | Susan Mahoney | Anita Alvarez |
 | Third Passion Pilgrim Gospeller | Tiger Haynes |
 | Woody Mahoney | Biff McGuire |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -101,23 +625,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Herman Shapiro |
 | stage manager | Chet O'Brien |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | adaptation | "US" Charlotte Moore |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play opens in Rainbow Valley, Missitucky (a fictitious blend of Mississippi and Kentucky), near Fort Knox, home of a mixture of Black and White tobacco sharecroppers. The local sheriff and Buzz Collins, front man for local senator Billboard Rawkins, demand the locals pay their taxes or else have their land auctioned off. The sharecroppers want to wait for Woody Mahoney, their union leader. Woody's mute sister Susan the Silent communicates through dancing that Woody will bring the money, while a boy named Henry translates her dance for Collins and the sheriff. The sheriff begins the auction, but the sharecroppers refuse to listen and drag him and Collins off to meet Woody ("This Time of Year").
+As they leave, an elderly Irishman called Finian McLonergan arrives with his daughter Sharon. They have come looking for Rainbow Valley, but Sharon misses their home in Ireland ("How Are Things in Glocca Morra"). Finian explains to Sharon that American millionaires convert their wealth into gold and bury it near Fort Knox. He concludes it is the soil in and around Fort Knox that makes the US rich, and reveals that he has a crock of gold stolen from a leprechaun, which he intends to bury. Woody and the sharecroppers reenter, and when Woody doesn't have enough money to pay the interest on the taxes, Finian pays the rest. Finian and Sharon are welcomed by the sharecroppers. Sharon explains her father's philosophy of following one's dream ("Look to the Rainbow").
+That night, Finian buries the gold and marks the spot, only to be met by Og, the leprechaun he stole from. Without his gold, Og is slowly becoming mortal, and needs it back. Sharon and Woody come looking for Finian, but are soon distracted by the moonlight and each other ("Old Devil Moon").
+Senator Rawkins is buying up land to fight progressive developers. He is not upset with losing Rainbow Valley until two geologists arrive to tell him gold has been detected in it. He vows to drive Finian and the sharecroppers off.
+The next morning, Og meets Sharon and shyly confesses his feelings for her ("Something Sort of Grandish"). Sharon is in love with Woody, however, and Finian slyly prevents Woody from leaving for New York by making him suspect that another man is pursuing Sharon. The sharecroppers celebrate the unofficial betrothal of Sharon and Woody ("If This Isn't Love"). Og arrives and tells Finian he loves Sharon. He also warns Finian not to make wishes near the gold - after three wishes, the gold will vanish forever. Og enlists the local children to help find his gold, promising to get them anything from a magical catalogue ("Something Sort of Grandish [Reprise]").
+As the sharecroppers sort the tobacco leaves, Maude, one of their leaders, explains the general unfairness of life to them ("Necessity"). Senator Rawkins arrives informing Finian and the sharecroppers that, by living with black people, they are breaking the law and must leave.  Outraged at the Senator's bigotry, Sharon tells him 'I wish to God you were black!' while unknowingly standing over the gold. The Senator is transformed into a black man and chased off the property by the Sheriff, who is unaware of the transformation. Woody brings news to Rainbow Valley that there is gold on their land, and the Shears-Robust shipping company has offered them all a free charge account. Insisting that credit is better than wealth, Woody and Finian tell them to use their new free credit rather than dig the gold. The group celebrates "That Great Come-and-get-it Day".
+
+The sharecroppers begin unpacking extravagant gifts to themselves from their new accounts. Sharon and Finian celebrate the end of class-distinction that comes with wealth ("When the Idle Poor Become the Idle Rich"). Shears and Robust show up wondering when the gold will be discovered that will pay for the credit. Woody and Finian explain that there is no need to dig the gold up, since the news has led to massive investment in their tobacco label. Buzz and the …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Finian's Rainbow](https://en.wikipedia.org/wiki/Finian%27s_Rainbow) (CC BY-SA).

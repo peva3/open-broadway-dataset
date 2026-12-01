@@ -1,25 +1,430 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2490"
 title: "Yours is My Heart"
 slug: "yours-is-my-heart-1946"
+aliases:
+  - "Land of Smiles (original title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1946-09-05"
-closing_date: "1946-10-05"
-preview_date: null
-performances: 36
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1946-09-05"
+  closing: "1946-10-05"
+counts:
+  previews: null
+  performances: 36
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1946-09-05"
+      end: "1946-10-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Master of Ceremonies"
+      performer: "Albert Shoengold"
+      person_id: "2242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solo Dancer"
+      performer: "Alberto Feliciano"
+      person_id: "2339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fernand D'Orville"
+      performer: "Alexander D'Arcy"
+      person_id: "2603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Tschang"
+      performer: "Arnold Spector"
+      person_id: "6745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Athena Kellar"
+      person_id: "7532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Li Tsi"
+      performer: "Beatrice Eden"
+      person_id: "8779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Carol Percy"
+      person_id: "14797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fifi"
+      performer: "Dorothy Karrol"
+      person_id: "25187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Huang Wei"
+      performer: "Edward Groag"
+      person_id: "27931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Edwin Budana"
+      person_id: "28446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Edythe A Uden"
+      person_id: "28645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Eleanore Gregory"
+      person_id: "29224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Elfi Duka"
+      person_id: "29282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Estelle Tamus"
+      person_id: "31814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "High Priest"
+      performer: "Fred Briess"
+      person_id: "36321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hsi Fueng"
+      performer: "Fred Keating"
+      person_id: "36492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Geraldine Wyss"
+      person_id: "40021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Gloria Stevens"
+      person_id: "41139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Harold Lazaron"
+      person_id: "43347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Harry Kiery"
+      person_id: "44121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler"
+      performer: "Harvey Kier"
+      person_id: "44579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Helen Farrell"
+      person_id: "45178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Helene Whitney"
+      person_id: "45840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solo Dancer"
+      performer: "Henry Shwarze"
+      person_id: "46383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Isabella Wilson"
+      person_id: "48963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Jane Mackle"
+      person_id: "52671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie"
+      performer: "Jean Heisey"
+      person_id: "53590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Joanna Vischer"
+      person_id: "56105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Julie Jefferson"
+      person_id: "61197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Mi"
+      performer: "Lillian Held"
+      person_id: "67411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Margaret McCallion"
+      person_id: "72556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Mary Kane"
+      person_id: "75941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guy"
+      performer: "Monroe Manning"
+      person_id: "81694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yvonne"
+      performer: "Natalye Greene"
+      person_id: "83869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Phyllis Lockard"
+      person_id: "90071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Sou Chong"
+      performer: "Richard Tauber"
+      person_id: "93189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archibald Mascotte"
+      performer: "Sammy White"
+      person_id: "98288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Scotty Miller"
+      person_id: "99100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Sondra Lipton"
+      person_id: "100514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Ensemble"
+      performer: "Sonia Levanskaya"
+      person_id: "100529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claudette Vernay"
+      performer: "Stella Andreva"
+      person_id: "101031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solo Dancer"
+      performer: "Trudy Goth"
+      person_id: "106255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solo Dancer"
+      performer: "Wayne Lamb"
+      person_id: "109607"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger"
+      name: "Felix Guenther"
+      person_id: "33618"
+    - department: "music"
+      role: "musical director"
+      name: "George Schick"
+      person_id: "39379"
+    - department: "music"
+      role: "lyricist"
+      name: "Harry Graham"
+      person_id: "44001"
+    - department: "direction"
+      role: "choreographer"
+      name: "Henry Shwarze"
+      person_id: "46383"
+    - department: "direction"
+      role: "director"
+      name: "Theodore Bache"
+      person_id: "104114"
+    - department: "design"
+      role: "scenic designer"
+      name: "HA Condell"
+      person_id: "42755"
+    - department: "design"
+      role: "lighting designer"
+      name: "Milton Lowe"
+      person_id: "80103"
+  producers:
+    - role: "producer"
+      name: "Arthur Spitz"
+      person_id: "7318"
+  crew:
+    - role: "assistant stage manager"
+      name: "Edward Groag"
+      person_id: "27931"
+    - role: "stage manager"
+      name: "Monroe Manning"
+      person_id: "81694"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Yours is My Heart
@@ -34,8 +439,14 @@ sources:
 | Previewed from | — |
 | Closed | 1946-10-05 |
 | Performances | 36 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +455,20 @@ sources:
 | Archibald Mascotte | Sammy White |
 | Butler | Harvey Kier |
 | Claudette Vernay | Stella Andreva |
-| Dance Ensemble | Athena Kellar, Carol Percy, Edythe A Uden, Eleanore Gregory, Elfi Duka, Estelle Tamus, Geraldine Wyss, Gloria Stevens, Helen Farrell, Joanna Vischer, Margaret McCallion, Mary Kane, Sondra Lipton, Sonia Levanskaya |
+| Dance Ensemble | Sondra Lipton |
+| Dance Ensemble | Sonia Levanskaya |
+| Dance Ensemble | Carol Percy |
+| Dance Ensemble | Edythe A Uden |
+| Dance Ensemble | Eleanore Gregory |
+| Dance Ensemble | Elfi Duka |
+| Dance Ensemble | Estelle Tamus |
+| Dance Ensemble | Geraldine Wyss |
+| Dance Ensemble | Gloria Stevens |
+| Dance Ensemble | Helen Farrell |
+| Dance Ensemble | Joanna Vischer |
+| Dance Ensemble | Margaret McCallion |
+| Dance Ensemble | Athena Kellar |
+| Dance Ensemble | Mary Kane |
 | Fernand D'Orville | Alexander D'Arcy |
 | Fifi | Dorothy Karrol |
 | Guy | Monroe Manning |
@@ -57,11 +481,26 @@ sources:
 | Prince Sou Chong | Richard Tauber |
 | Prince Tschang | Arnold Spector |
 | Princess Mi | Lillian Held |
-| Singing Ensemble | Edwin Budana, Harold Lazaron, Harry Kiery, Helene Whitney, Isabella Wilson, Jane Mackle, Julie Jefferson, Phyllis Lockard, Scotty Miller |
-| Solo Dancer | Alberto Feliciano, Henry Shwarze, Trudy Goth, Wayne Lamb |
+| Singing Ensemble | Edwin Budana |
+| Singing Ensemble | Harold Lazaron |
+| Singing Ensemble | Harry Kiery |
+| Singing Ensemble | Helene Whitney |
+| Singing Ensemble | Isabella Wilson |
+| Singing Ensemble | Jane Mackle |
+| Singing Ensemble | Julie Jefferson |
+| Singing Ensemble | Phyllis Lockard |
+| Singing Ensemble | Scotty Miller |
+| Solo Dancer | Trudy Goth |
+| Solo Dancer | Wayne Lamb |
+| Solo Dancer | Alberto Feliciano |
+| Solo Dancer | Henry Shwarze |
 | Yvonne | Natalye Greene |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -102,6 +541,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Edward Groag |
 | stage manager | Monroe Manning |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -110,17 +553,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

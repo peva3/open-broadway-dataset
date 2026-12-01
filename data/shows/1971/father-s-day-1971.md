@@ -1,30 +1,197 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321685"
 title: "Father's Day"
 slug: "father-s-day-1971"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1971-03-16"
-closing_date: "1971-03-16"
-preview_date: null
-performances: 1
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1971-03-16"
+  closing: "1971-03-16"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1971-03-16"
+      end: "1971-03-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Tom"
+      performer: "Biff McGuire"
+      person_id: "11011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise"
+      performer: "Brenda Vaccaro"
+      person_id: "12729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard"
+      performer: "Donald Moffat"
+      person_id: "24336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Estelle"
+      performer: "Garn Stephens"
+      person_id: "37617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harold"
+      performer: "Gene Tyburn"
+      person_id: "38045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Estelle"
+      performer: "Jennifer Salt"
+      person_id: "54599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harold"
+      performer: "Ken Kercheval"
+      person_id: "63176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marian"
+      performer: "Marian Seldes"
+      person_id: "73238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard"
+      performer: "Michael Prince"
+      person_id: "79080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marian"
+      performer: "Rue McClanahan"
+      person_id: "96838"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Donald Moffat"
+      person_id: "24336"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "producer"
+      name: "Joseph Kipness"
+      person_id: "59728"
+  crew:
+    - role: "stage manager"
+      name: "Gene Tyburn"
+      person_id: "38045"
+    - role: "production stage manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Father's Day (play)"
+  url: "https://en.wikipedia.org/wiki/Father%27s_Day_%28play%29"
+  pageid: 72451223
+  match_score: 13
+  summary: "Father's Day is a 1971 play written by Oliver Hailey. The play is a \"dark comedy\" that follows three divorced women who reside in the same apartment building, exploring their post-divorce lives and their relationships with their ex-husbands.\nIt was first produced on Broadway and opened at the John Golden Theatre on March 16, 1971. The Broadway production was directed by Donald Moffat, and starred Ken Kercheval as Harold, Biff McGuire as Tom, Moffat as Richard, Jennifer Salt as Estelle, Marian Seldes as Marian, and Brenda Vaccaro as Louise. The production closed on the same day it opened, playing a total of 16 previews and one regular performance. Despite its short run, the production received nominations for Best Actress in a Play (Seldes) and Best Scenic Design (Jo Mielziner) at the 25th Tony Awards.\nWhile the original Broadway production of Father's Day was panned by critics, Hailey continued to revise the show with subsequent revivals outside of Broadway that received more positive reviews."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Father's Day
 
 *Original play · opened 16 March 1971 at the John Golden Theatre, New York*
+
+## Summary
+
+Father's Day is a 1971 play written by Oliver Hailey. The play is a "dark comedy" that follows three divorced women who reside in the same apartment building, exploring their post-divorce lives and their relationships with their ex-husbands.
+It was first produced on Broadway and opened at the John Golden Theatre on March 16, 1971. The Broadway production was directed by Donald Moffat, and starred Ken Kercheval as Harold, Biff McGuire as Tom, Moffat as Richard, Jennifer Salt as Estelle, Marian Seldes as Marian, and Brenda Vaccaro as Louise. The production closed on the same day it opened, playing a total of 16 previews and one regular performance. Despite its short run, the production received nominations for Best Actress in a Play (Seldes) and Best Scenic Design (Jo Mielziner) at the 25th Tony Awards.
+While the original Broadway production of Father's Day was panned by critics, Hailey continued to revise the show with subsequent revivals outside of Broadway that received more positive reviews.
 
 ## Run
 
@@ -34,21 +201,39 @@ sources:
 | Previewed from | — |
 | Closed | 1971-03-16 |
 | Performances | 1 |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Estelle | Garn Stephens, Jennifer Salt |
-| Harold | Gene Tyburn, Ken Kercheval |
+| Estelle | Garn Stephens |
+| Estelle | Jennifer Salt |
+| Harold | Gene Tyburn |
+| Harold | Ken Kercheval |
 | Louise | Brenda Vaccaro |
-| Marian | Marian Seldes, Rue McClanahan |
-| Richard | Donald Moffat, Michael Prince |
+| Marian | Marian Seldes |
+| Marian | Rue McClanahan |
+| Richard | Donald Moffat |
+| Richard | Michael Prince |
 | Tom | Biff McGuire |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,6 +264,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Phil Friedman |
 | stage manager | Gene Tyburn |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -86,17 +275,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Oliver Hailey |
 | production associate | Phyllis Dukore |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Father's Day (play)](https://en.wikipedia.org/wiki/Father%27s_Day_%28play%29) (CC BY-SA).

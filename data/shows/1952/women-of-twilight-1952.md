@@ -1,30 +1,194 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321157"
 title: "Women of Twilight"
 slug: "women-of-twilight-1952"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1952-03-03"
-closing_date: "1952-03-08"
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1952-03-03"
+  closing: "1952-03-08"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1952-03-03"
+      end: "1952-03-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Viviane"
+      performer: "Betty Ann Davies"
+      person_id: "10459"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christine"
+      performer: "Gwendoline Watford"
+      person_id: "42427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura"
+      performer: "Gwynne Whitby"
+      person_id: "42477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Molly"
+      performer: "Joan Forrest"
+      person_id: "55904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosie"
+      performer: "June Whitfield"
+      person_id: "61521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jess"
+      performer: "Lorraine Clewes"
+      person_id: "68719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sal"
+      performer: "Lynda Lee"
+      person_id: "70377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Marjory Hawtrey"
+      person_id: "74538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Veronica"
+      performer: "Mary Matthews"
+      person_id: "76072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Allistair"
+      performer: "Mary Merrall"
+      person_id: "76109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olga"
+      performer: "Miriam Karlin"
+      person_id: "80409"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Anthony Hawtrey"
+      person_id: "6176"
+    - department: "design"
+      role: "scenic designer"
+      name: "Mary Purvis"
+      person_id: "76193"
+  producers:
+    - role: "producer"
+      name: "Joseph Kipness"
+      person_id: "59728"
+  crew:
+    - role: "stage manager"
+      name: "Prudence Williams"
+      person_id: "90466"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Women of Twilight"
+  url: "https://en.wikipedia.org/wiki/Women_of_Twilight"
+  pageid: 21760793
+  match_score: 6
+  summary: "Women of Twilight is a 1951 play by Sylvia Rayman that became a 1952 film directed by Gordon Parry."
+  plot: "\"The scene throughout is a semi-basement living room in a house near London, a grim and sordid place inhabited for sleeping and eating by a motley group of unmarried young women with babies - already born or about to be hustled into an unfriendly world. The 'proprietress' - a sadistic, unscrupulous woman called Helen Allistair - though a qualified nurse, exploits these unfortunate outcasts from society until one of them - the despairing girl Vivianne, whose gangster lover is hanged and who has nothing to lose - discovers this ghoulish creature's baby-farming activities. Vivianne, whose baby is shortly to be born, faces Mrs Allistair with her accusation, is brutally assaulted and almost loses her life. In the end justice is done, and Mrs Allistair gets her just desserts.\""
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Women of Twilight
 
 *Original play · opened 03 March 1952 at the Plymouth Theatre, New York*
+
+## Summary
+
+Women of Twilight is a 1951 play by Sylvia Rayman that became a 1952 film directed by Gordon Parry.
 
 ## Run
 
@@ -34,8 +198,14 @@ sources:
 | Previewed from | — |
 | Closed | 1952-03-08 |
 | Performances | 8 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +223,15 @@ sources:
 | Veronica | Mary Matthews |
 | Viviane | Betty Ann Davies |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,23 +257,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Prudence Williams |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Sylvia Rayman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+"The scene throughout is a semi-basement living room in a house near London, a grim and sordid place inhabited for sleeping and eating by a motley group of unmarried young women with babies - already born or about to be hustled into an unfriendly world. The 'proprietress' - a sadistic, unscrupulous woman called Helen Allistair - though a qualified nurse, exploits these unfortunate outcasts from society until one of them - the despairing girl Vivianne, whose gangster lover is hanged and who has nothing to lose - discovers this ghoulish creature's baby-farming activities. Vivianne, whose baby is shortly to be born, faces Mrs Allistair with her accusation, is brutally assaulted and almost loses her life. In the end justice is done, and Mrs Allistair gets her just desserts."
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Women of Twilight](https://en.wikipedia.org/wiki/Women_of_Twilight) (CC BY-SA).

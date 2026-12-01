@@ -1,30 +1,237 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324391"
 title: "The Price"
 slug: "the-price-1992"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1992-06-10"
-closing_date: "1992-07-19"
-preview_date: null
-performances: 46
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Criterion Center Stage Right"
-  city: "New York"
-  id: "5271"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1992-06-10"
+  closing: "1992-07-19"
+counts:
+  previews: null
+  performances: 46
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Criterion Center Stage Right"
+      city: "New York"
+      start: "1992-06-10"
+      end: "1992-07-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Gregory Solomon"
+      performer: "David Kennedy"
+      person_id: "21910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esther Franz"
+      performer: "Dawn Jamieson"
+      person_id: "22483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esther Franz"
+      performer: "Debra Mooney"
+      person_id: "22742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gregory Solomon"
+      performer: "Eli Wallach"
+      person_id: "29303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor Franz"
+      performer: "Hector Elizondo"
+      person_id: "44903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Franz"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Franz"
+      performer: "Joe Spano"
+      person_id: "56517"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "John Tillinger"
+      person_id: "58682"
+    - department: "direction"
+      role: "roundabout director of press and marketing"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - department: "direction"
+      role: "roundabout director of development"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "design"
+      role: "lighting designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "sound designer"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "assistant stage manager"
+      name: "Kathy J Faul"
+      person_id: "62721"
+    - role: "production stage manager"
+      name: "Matthew T Mundinger"
+      person_id: "76783"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1992-05-24"
+  last_week: "1992-07-19"
+  weeks: 9
+  total_gross: 715800
+  total_attendance: 29398
+  total_performances: 46
+  average_ticket: 24.35
+  average_capacity_pct: 82.9
+  best_week: "1992-07-05"
+  best_week_gross: 93154
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1992-05-24"
+      gross: 68610
+      attendance: 2685
+      capacity_pct: 76.87
+      performances: 0
+    - week: "1992-05-31"
+      gross: 83807
+      attendance: 3402
+      capacity_pct: 85.22
+      performances: 0
+    - week: "1992-06-07"
+      gross: 79456
+      attendance: 3467
+      capacity_pct: 86.85
+      performances: 0
+    - week: "1992-06-14"
+      gross: 85103
+      attendance: 3236
+      capacity_pct: 81.06
+      performances: 6
+    - week: "1992-06-21"
+      gross: 90060
+      attendance: 3659
+      capacity_pct: 91.66
+      performances: 8
+    - week: "1992-06-28"
+      gross: 89210
+      attendance: 3714
+      capacity_pct: 93.04
+      performances: 8
+    - week: "1992-07-05"
+      gross: 93154
+      attendance: 3438
+      capacity_pct: 86.12
+      performances: 8
+    - week: "1992-07-12"
+      gross: 75522
+      attendance: 3206
+      capacity_pct: 80.31
+      performances: 8
+    - week: "1992-07-19"
+      gross: 50878
+      attendance: 2591
+      capacity_pct: 64.9
+      performances: 8
+wikipedia:
+  title: "The Price (play)"
+  url: "https://en.wikipedia.org/wiki/The_Price_%28play%29"
+  pageid: 8163172
+  match_score: 11
+  summary: "The Price is a two-act play written in 1967 by Arthur Miller. It is about family dynamics, the price of furniture and the price of one's decisions. The play premiered on Broadway in 1968, and has been revived four times on Broadway. It was nominated for two 1968 Tony Awards.\nMiller stated that he wrote the play as a response to the Vietnam War and the \"avant-garde plays that to one or another degree fit the absurd styles.\""
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Price
 
 *Revival play · opened 10 June 1992 at the Criterion Center Stage Right, New York*
+
+## Summary
+
+The Price is a two-act play written in 1967 by Arthur Miller. It is about family dynamics, the price of furniture and the price of one's decisions. The play premiered on Broadway in 1968, and has been revived four times on Broadway. It was nominated for two 1968 Tony Awards.
+Miller stated that he wrote the play as a response to the Vietnam War and the "avant-garde plays that to one or another degree fit the absurd styles."
 
 ## Run
 
@@ -34,19 +241,36 @@ sources:
 | Previewed from | — |
 | Closed | 1992-07-19 |
 | Performances | 46 |
-| Theatre | Criterion Center Stage Right |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Criterion Center Stage Right, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Esther Franz | Dawn Jamieson, Debra Mooney |
-| Gregory Solomon | David Kennedy, Eli Wallach |
+| Esther Franz | Dawn Jamieson |
+| Esther Franz | Debra Mooney |
+| Gregory Solomon | David Kennedy |
+| Gregory Solomon | Eli Wallach |
 | Victor Franz | Hector Elizondo |
-| Walter Franz | Jack Davidson, Joe Spano |
+| Walter Franz | Jack Davidson |
+| Walter Franz | Joe Spano |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -81,6 +305,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Kathy J Faul |
 | production stage manager | Matthew T Mundinger |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -91,17 +319,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Sam Gossard |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 9 |
+| First report | 1992-05-24 |
+| Last report | 1992-07-19 |
+| Total gross | $715,800 |
+| Paid attendance | 29,398 |
+| Reported performances | 46 |
+| Average ticket | $24.35 |
+| Average capacity | 82.9% |
+| Best week | 1992-07-05 · $93,154 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Price (play)](https://en.wikipedia.org/wiki/The_Price_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

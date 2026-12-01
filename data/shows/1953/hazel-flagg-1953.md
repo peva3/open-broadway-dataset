@@ -1,30 +1,547 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5033"
 title: "Hazel Flagg"
 slug: "hazel-flagg-1953"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1953-02-11"
-closing_date: "1953-09-19"
-preview_date: null
-performances: 190
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Mark Hellinger Theatre"
-  city: "New York"
-  id: "5053"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1953-02-11"
+  closing: "1953-09-19"
+counts:
+  previews: null
+  performances: 190
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Mark Hellinger Theatre"
+      city: "New York"
+      start: "1953-02-11"
+      end: "1953-09-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dancer"
+      performer: "Al Craine"
+      person_id: "1556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Anna Friedland"
+      person_id: "5552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vermont Villager"
+      performer: "B J Keating"
+      person_id: "7932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "BJ Keating"
+      person_id: "8002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Barbara Michaels"
+      person_id: "8323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura Carew"
+      performer: "Benay Venuta"
+      person_id: "9355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Beryl Towbin"
+      person_id: "10129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Winterbottom"
+      performer: "Betsy Holland"
+      person_id: "10393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Betty McMillen"
+      person_id: "10733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Beverly McFadden"
+      person_id: "10948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fireman"
+      performer: "Bill Heyer"
+      person_id: "11153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Bob Davis"
+      person_id: "11971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vermont Villager"
+      performer: "Carol Hendricks"
+      person_id: "14738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Chris Carter"
+      person_id: "17683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Christopher Brown"
+      person_id: "18026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "\"ii\" Christopher Brown"
+      person_id: "18027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "David Carter"
+      person_id: "21605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "David Randall"
+      person_id: "22181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Editor"
+      performer: "Dean Campbell"
+      person_id: "22558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Don Crichton"
+      person_id: "23933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vermont Villager"
+      performer: "Dorothy Love"
+      person_id: "25243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Dossie Hollongsworth"
+      person_id: "25528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Eric Schepard"
+      person_id: "31245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Estelle Aza"
+      person_id: "31742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Eva Ralf"
+      person_id: "32662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "George Reeder"
+      person_id: "39301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Gerard Leavitt"
+      person_id: "40039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hazel Flagg"
+      performer: "Helen Gallagher"
+      person_id: "45199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Hugh Lambert"
+      person_id: "47694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor of New York"
+      performer: "Jack Whiting"
+      person_id: "50748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jerry Craig"
+      person_id: "54907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joan Morton"
+      person_id: "55989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Committeeman"
+      performer: "John Bartis"
+      person_id: "56857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willie"
+      performer: "John Brascia"
+      person_id: "56960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wallace Cook"
+      performer: "John Howard"
+      person_id: "57754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wallace Cook"
+      performer: "\"i\" John Howard"
+      person_id: "57755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maximilian Lavian"
+      performer: "John Pelletti"
+      person_id: "58325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oleander"
+      performer: "Jonathan Harris"
+      person_id: "59147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Judy Miller"
+      person_id: "60805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vermont Villager"
+      performer: "Laurel Shelby"
+      person_id: "65056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Billings"
+      performer: "Lawrence Weber"
+      person_id: "65399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Lillian Donau"
+      person_id: "67346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus Girl"
+      performer: "Lori Jon"
+      person_id: "68645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marcella Dodge"
+      person_id: "72109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Margot Myers"
+      person_id: "72888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Mary Harmon"
+      person_id: "75838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Michael Spaeth"
+      person_id: "79192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Jenkins"
+      performer: "Robert Lenn"
+      person_id: "94407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ronald Cecill"
+      person_id: "95733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Egelhofer"
+      performer: "Ross Martin"
+      person_id: "96405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ruby Herndon"
+      person_id: "96732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Sara Dillon"
+      person_id: "98620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Whitey"
+      performer: "Sheree North"
+      person_id: "99757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sherry McCutcheon"
+      person_id: "99828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Downer"
+      performer: "Thomas Mitchell"
+      person_id: "104661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Toni Wheelis"
+      person_id: "105820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Virginia Poe"
+      person_id: "107996"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Bob Hilliard"
+      person_id: "12029"
+    - department: "music"
+      role: "orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "direction"
+      role: "director (book direction)"
+      name: "David Alexander"
+      person_id: "21487"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Robert Alton"
+      person_id: "93688"
+    - department: "design"
+      role: "lighting designer"
+      name: "Harry Horner"
+      person_id: "44060"
+    - department: "design"
+      role: "costume designer"
+      name: "Miles White"
+      person_id: "79944"
+  producers:
+    - role: "producer (in association with)"
+      name: "Anthony B Farrell"
+      person_id: "6123"
+    - role: "producer"
+      name: "Jule Styne"
+      person_id: "60836"
+  crew:
+    - role: "stage manager"
+      name: "Freddie Nay"
+      person_id: "36758"
+    - role: "production stage manager"
+      name: "Neil Hartley"
+      person_id: "84128"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Hazel Flagg"
+  url: "https://en.wikipedia.org/wiki/Hazel_Flagg"
+  pageid: 8517397
+  match_score: 6
+  summary: "Hazel Flagg is a 1953 musical, book by Ben Hecht, based on a story by James H. Street. The lyrics are by Bob Hilliard, and music by Jule Styne. The musical is based on the 1937 screwball comedy film Nothing Sacred, the primary screenwriter of which was Ben Hecht."
+  plot: null
+  awards_text: "1953 Tony Award for Best Actor in a Musical (Thomas Mitchell)\n1953 Tony Award for Best Costume Design (Play or Musical) (Miles White)\n1953 Theatre World Award (Sheree North)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Hazel Flagg
 
 *Original musical · opened 11 February 1953 at the Mark Hellinger Theatre, New York*
+
+## Summary
+
+Hazel Flagg is a 1953 musical, book by Ben Hecht, based on a story by James H. Street. The lyrics are by Bob Hilliard, and music by Jule Styne. The musical is based on the 1937 screwball comedy film Nothing Sacred, the primary screenwriter of which was Ben Hecht.
 
 ## Run
 
@@ -34,8 +551,14 @@ sources:
 | Previewed from | — |
 | Closed | 1953-09-19 |
 | Performances | 190 |
-| Theatre | Mark Hellinger Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Mark Hellinger Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +567,32 @@ sources:
 | An Editor | Dean Campbell |
 | Chorus Girl | Lori Jon |
 | Committeeman | John Bartis |
-| Dancer | "ii" Christopher Brown, Al Craine, Anna Friedland, Barbara Michaels, Beryl Towbin, Betty McMillen, Chris Carter, Christopher Brown, Don Crichton, Eric Schepard, Estelle Aza, Eva Ralf, George Reeder, Gerard Leavitt, Hugh Lambert, Joan Morton, Judy Miller, Lillian Donau, Marcella Dodge, Margot Myers, Michael Spaeth, Ronald Cecill, Ruby Herndon, Sherry McCutcheon, Toni Wheelis, Virginia Poe |
+| Dancer | Beryl Towbin |
+| Dancer | Toni Wheelis |
+| Dancer | Betty McMillen |
+| Dancer | Virginia Poe |
+| Dancer | Al Craine |
+| Dancer | Chris Carter |
+| Dancer | Christopher Brown |
+| Dancer | "ii" Christopher Brown |
+| Dancer | Don Crichton |
+| Dancer | Eric Schepard |
+| Dancer | Estelle Aza |
+| Dancer | Eva Ralf |
+| Dancer | George Reeder |
+| Dancer | Gerard Leavitt |
+| Dancer | Hugh Lambert |
+| Dancer | Anna Friedland |
+| Dancer | Joan Morton |
+| Dancer | Judy Miller |
+| Dancer | Lillian Donau |
+| Dancer | Marcella Dodge |
+| Dancer | Margot Myers |
+| Dancer | Michael Spaeth |
+| Dancer | Barbara Michaels |
+| Dancer | Ronald Cecill |
+| Dancer | Ruby Herndon |
+| Dancer | Sherry McCutcheon |
 | Dr. Downer | Thomas Mitchell |
 | Dr. Egelhofer | Ross Martin |
 | Fireman | Bill Heyer |
@@ -56,13 +604,29 @@ sources:
 | Mr. Billings | Lawrence Weber |
 | Mr. Jenkins | Robert Lenn |
 | Oleander | Jonathan Harris |
-| Singer | BJ Keating, Beverly McFadden, Bob Davis, David Carter, David Randall, Dossie Hollongsworth, Jerry Craig, Mary Harmon, Sara Dillon |
-| Vermont Villager | B J Keating, Carol Hendricks, Dorothy Love, Laurel Shelby |
-| Wallace Cook | "i" John Howard, John Howard |
+| Singer | Beverly McFadden |
+| Singer | Bob Davis |
+| Singer | David Carter |
+| Singer | David Randall |
+| Singer | Dossie Hollongsworth |
+| Singer | Jerry Craig |
+| Singer | Mary Harmon |
+| Singer | BJ Keating |
+| Singer | Sara Dillon |
+| Vermont Villager | Carol Hendricks |
+| Vermont Villager | Dorothy Love |
+| Vermont Villager | Laurel Shelby |
+| Vermont Villager | B J Keating |
+| Wallace Cook | John Howard |
+| Wallace Cook | "i" John Howard |
 | Whitey | Sheree North |
 | Willie | John Brascia |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -106,6 +670,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Neil Hartley |
 | stage manager | Freddie Nay |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -122,17 +690,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Jack Landau |
 | theatre owner / operator | Anthony Brady Farrell |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Hazel Flagg](https://en.wikipedia.org/wiki/Hazel_Flagg) (CC BY-SA).

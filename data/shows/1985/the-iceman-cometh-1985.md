@@ -1,30 +1,316 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324346"
 title: "The Iceman Cometh"
 slug: "the-iceman-cometh-1985"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1985-09-29"
-closing_date: "1985-12-01"
-preview_date: null
-performances: 55
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lunt-Fontanne Theatre"
-  city: "New York"
-  id: "5047"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1985-09-29"
+  closing: "1985-12-01"
+counts:
+  previews: null
+  performances: 55
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lunt-Fontanne Theatre"
+      city: "New York"
+      start: "1985-09-29"
+      end: "1985-12-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ed Mosher"
+      performer: "Allen Swift"
+      person_id: "3822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Hope"
+      performer: "Barnard Hughes"
+      person_id: "8451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecil Lewis"
+      performer: "Bill Moor"
+      person_id: "11217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cora"
+      performer: "Caroline Aaron"
+      person_id: "14889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chuck Morello"
+      performer: "Christopher McHale"
+      person_id: "18118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry Slade"
+      performer: "Donald Moffat"
+      person_id: "24336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Piet Wetjoen"
+      performer: "Frederick Neumann"
+      person_id: "37003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chuck Morello"
+      performer: "Harris Laskawy"
+      person_id: "43652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Cameron"
+      performer: "James Greene"
+      person_id: "51580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theodore Hickman"
+      performer: "Jason Robards"
+      person_id: "53178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willie Oban"
+      performer: "John Christopher Jones"
+      person_id: "57120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rocky Pioggi"
+      performer: "John Pankow"
+      person_id: "58297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pearl"
+      performer: "Kristine Nielsen"
+      person_id: "64183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hugo Kalmar"
+      performer: "Leonardo Cimino"
+      person_id: "66476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margie"
+      performer: "Maggie Baird"
+      person_id: "71614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margie"
+      performer: "Natalia Nogulich"
+      person_id: "83778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pat McGloin"
+      performer: "Pat McNamara"
+      person_id: "86834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moran"
+      performer: "Paul Austin"
+      person_id: "87437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Parritt"
+      performer: "Paul McCrane"
+      person_id: "87828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Mott"
+      performer: "Roger Robinson"
+      person_id: "95456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rocky Pioggi"
+      performer: "Stanley Tucci"
+      person_id: "100968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieb"
+      performer: "Thomas Martell Brimm"
+      person_id: "104631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieb"
+      performer: "Walter Flanagan"
+      person_id: "109057"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "José Quintero"
+      person_id: "60421"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "lighting designer"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+  crew:
+    - role: "stage manager"
+      name: "John Handy"
+      person_id: "57653"
+    - role: "production stage manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1985-09-29"
+  last_week: "1985-11-10"
+  weeks: 5
+  total_gross: 702803
+  total_attendance: 26805
+  total_performances: 25
+  average_ticket: 26.22
+  average_capacity_pct: 59.1
+  best_week: "1985-10-27"
+  best_week_gross: 164715
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1985-09-29"
+      gross: 94939
+      attendance: 5953
+      capacity_pct: 65.66
+      performances: 1
+    - week: "1985-10-13"
+      gross: 163781
+      attendance: 5539
+      capacity_pct: 61.1
+      performances: 6
+    - week: "1985-10-27"
+      gross: 164715
+      attendance: 5619
+      capacity_pct: 61.98
+      performances: 6
+    - week: "1985-11-03"
+      gross: 139265
+      attendance: 4863
+      capacity_pct: 53.64
+      performances: 6
+    - week: "1985-11-10"
+      gross: 140103
+      attendance: 4831
+      capacity_pct: 53.29
+      performances: 6
+wikipedia:
+  title: "The Iceman Cometh"
+  url: "https://en.wikipedia.org/wiki/The_Iceman_Cometh"
+  pageid: 1463433
+  match_score: 7
+  summary: "The Iceman Cometh is a play written by American playwright Eugene O'Neill in 1939. First published in 1946, the play premiered on Broadway at the Martin Beck Theatre on October 9, 1946, directed by Eddie Dowling, where it ran for 136 performances before closing on March 15, 1947. It has subsequently been adapted for the screen multiple times. The work tells the story of a number of alcoholic dead-enders who live together in a flop house above a saloon and what happens to them when the most outwardly \"successful\" of them embraces sobriety.\nNew York Times theater critic Brooks Atkinson, at the beginning of the telecast of Sidney Lumet's 1960 television adaptation of The Iceman Cometh, called it \"a harsh and ruthless drama.... It is one of America's greatest plays\" 14 years after it opened to mixed reviews on Broadway. Many years later, the 1999 Broadway revival, based on a 1998 London production starring Kevin Spacey as Hickey, was staged at the Brooks Atkinson Theatre.\nDuring a press conference before the 1946 opening of the stage play, O'Neill said that he believed the secret to happiness was contained within one sentence, quoted from Mark 8:36: \"What shall it profit a man if he …"
+  plot: "The Iceman Cometh is set in New York in 1912 in Harry Hope's downmarket Greenwich Village saloon and rooming house. The patrons, twelve men and three prostitutes, are dead-end alcoholics who spend every possible moment seeking oblivion in one another's company and trying to con or wheedle free drinks from Harry and the bartenders. They drift purposelessly from day to day, coming fully alive only during the semi-annual visits of salesman Theodore \"Hickey\" Hickman. When Hickey finishes a tour of his business territory, which is apparently a wide expanse of the East Coast, he typically turns up at the saloon and starts the party. As the play opens, the regulars are expecting Hickey to arrive in time for Harry's birthday party. The first act introduces the various characters as they bicker among themselves, showing how drunk and delusional they are, all the while awaiting Hickey.\nJoe Mott insists that he will soon re-open his gambling casino. The English Cecil \"The Captain\" Lewis and South African Boer Piet \"The General\" Wetjoen, who fought each other during the Boer War, are now good friends, and both insist that they'll soon return to their nations of origin. Harry Hope has not left the bar since his wife Bess's death 20 years ago. He promises that he'll walk around the neighborhood on his birthday, which is the next day. Pat McGloin says he hopes to be reinstated into the police force, but is waiting for the right moment. Ed Mosher prides himself on his ability to give incorrect change, but he kept too much of his illegitimate profits to himself and was fired from the circus; he says he will get his job back someday. Hugo Kalmar, a former anarchist,  is drunk and passed out for most of the play; when he is conscious, he pesters the other patrons to buy him a drink. Chuck Morello says that he will marry Cora tomorrow.  Larry Slade is a former syndicalist-anarchist who looks pityingly on the rest. Don Parritt is the son of a former anarchist who shows up early in the play to talk about his mother (Larry's ex-girlfriend) to Larry; specifically her arrest due to her involvement in the anarchist movement.\nWhen Hickey finally arrives, his changed behavior throws the characters into turmoil. With as much charisma as ever, he insists that he sees life clearly now as never before because he no longer drinks. Hickey wants the characters to cast away their delusions and accept that their heavy drinking and inaction mean that their hopes will never be fulfilled. He takes on this task with a near-maniacal fervor. How he goes about his mission, how the other characters respond, and their efforts to find out what has wrought this change in him, take over four hours to resolve. During and after Harry's birthday party, most seem to have been affected by Hickey's ramblings. Larry who says he's done with active participation in life and is content to be a spectator \"in the grandstand\" pretends to be unaffected, but when Don reveals he was the informant responsible for the arrest of his own mother (Larry's former girlfriend), Larry angrily insists he doesn't want to hear it. Willie the former lawyer proposes that he'll represent McGloin in his appeal to get his old police job back as a way to brush up his own lawyering skills before he tries to get back his old job with the district attorney, and Rocky admits he is a pimp, not a bartender.\nMost of the men Hickey talked with do go out into the world—dressed up, hopeful of turning their lives around—but they fail to make any progress. Eventually, they return and are jolted by a sudden revelation. Hickey, who had earlier told the other characters first that his wife had died and then that she was shot and then that she was murdered, admits that he is the one who killed her. The police arrive, called by Hickey himself, to arrest Hickey. Hickey tries to explain his murder of the woman he loved so deeply in a long dramatic monologue, saying that he did it out of love for her. He relates that his father …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Iceman Cometh
 
 *Revival play · opened 29 September 1985 at the Lunt-Fontanne Theatre, New York*
+
+## Summary
+
+The Iceman Cometh is a play written by American playwright Eugene O'Neill in 1939. First published in 1946, the play premiered on Broadway at the Martin Beck Theatre on October 9, 1946, directed by Eddie Dowling, where it ran for 136 performances before closing on March 15, 1947. It has subsequently been adapted for the screen multiple times. The work tells the story of a number of alcoholic dead-enders who live together in a flop house above a saloon and what happens to them when the most outwardly "successful" of them embraces sobriety.
+New York Times theater critic Brooks Atkinson, at the beginning of the telecast of Sidney Lumet's 1960 television adaptation of The Iceman Cometh, called it "a harsh and ruthless drama.... It is one of America's greatest plays" 14 years after it opened to mixed reviews on Broadway. Many years later, the 1999 Broadway revival, based on a 1998 London production starring Kevin Spacey as Hickey, was staged at the Brooks Atkinson Theatre.
+During a press conference before the 1946 opening of the stage play, O'Neill said that he believed the secret to happiness was contained within one sentence, quoted from Mark 8:36: "What shall it profit a man if he …
 
 ## Run
 
@@ -34,15 +320,22 @@ sources:
 | Previewed from | — |
 | Closed | 1985-12-01 |
 | Performances | 55 |
-| Theatre | Lunt-Fontanne Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lunt-Fontanne Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Cecil Lewis | Bill Moor |
-| Chuck Morello | Christopher McHale, Harris Laskawy |
+| Chuck Morello | Christopher McHale |
+| Chuck Morello | Harris Laskawy |
 | Cora | Caroline Aaron |
 | Don Parritt | Paul McCrane |
 | Ed Mosher | Allen Swift |
@@ -51,17 +344,28 @@ sources:
 | James Cameron | James Greene |
 | Joe Mott | Roger Robinson |
 | Larry Slade | Donald Moffat |
-| Lieb | Thomas Martell Brimm, Walter Flanagan |
-| Margie | Maggie Baird, Natalia Nogulich |
+| Lieb | Thomas Martell Brimm |
+| Lieb | Walter Flanagan |
+| Margie | Maggie Baird |
+| Margie | Natalia Nogulich |
 | Moran | Paul Austin |
 | Pat McGloin | Pat McNamara |
 | Pearl | Kristine Nielsen |
 | Piet Wetjoen | Frederick Neumann |
-| Rocky Pioggi | John Pankow, Stanley Tucci |
+| Rocky Pioggi | Stanley Tucci |
+| Rocky Pioggi | John Pankow |
 | Theodore Hickman | Jason Robards |
 | Willie Oban | John Christopher Jones |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -95,6 +399,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Mitchell Erickson |
 | stage manager | John Handy |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -104,17 +412,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Jeremiah Harris Associates |
 | theatre owner / operator | The Messrs Nederlander |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 5 |
+| First report | 1985-09-29 |
+| Last report | 1985-11-10 |
+| Total gross | $702,803 |
+| Paid attendance | 26,805 |
+| Reported performances | 25 |
+| Average ticket | $26.22 |
+| Average capacity | 59.1% |
+| Best week | 1985-10-27 · $164,715 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The Iceman Cometh is set in New York in 1912 in Harry Hope's downmarket Greenwich Village saloon and rooming house. The patrons, twelve men and three prostitutes, are dead-end alcoholics who spend every possible moment seeking oblivion in one another's company and trying to con or wheedle free drinks from Harry and the bartenders. They drift purposelessly from day to day, coming fully alive only during the semi-annual visits of salesman Theodore "Hickey" Hickman. When Hickey finishes a tour of his business territory, which is apparently a wide expanse of the East Coast, he typically turns up at the saloon and starts the party. As the play opens, the regulars are expecting Hickey to arrive in time for Harry's birthday party. The first act introduces the various characters as they bicker among themselves, showing how drunk and delusional they are, all the while awaiting Hickey.
+Joe Mott insists that he will soon re-open his gambling casino. The English Cecil "The Captain" Lewis and South African Boer Piet "The General" Wetjoen, who fought each other during the Boer War, are now good friends, and both insist that they'll soon return to their nations of origin. Harry Hope has not left the bar since his wife Bess's death 20 years ago. He promises that he'll walk around the neighborhood on his birthday, which is the next day. Pat McGloin says he hopes to be reinstated into the police force, but is waiting for the right moment. Ed Mosher prides himself on his ability to give incorrect change, but he kept too much of his illegitimate profits to himself and was fired from the circus; he says he will get his job back someday. Hugo Kalmar, a former anarchist,  is drunk and passed out for most of the play; when he is conscious, he pesters the other patrons to buy him a drink. Chuck Morello says that he will marry Cora tomorrow.  Larry Slade is a former syndicalist-anarchist who looks pityingly on the rest. Don Parritt is the son of a former anarchist who shows up early in the play to talk about his mother (Larry's ex-girlfriend) to Larry; specifically her arrest due to her involvement in the anarchist movement.
+When Hickey finally arrives, his changed behavior throws the characters into turmoil. With as much charisma as ever, he insists that he sees life clearly now as never before because he no longer drinks. Hickey wants the characters to cast away their delusions and accept that their heavy drinking and inaction mean that their hopes will never be fulfilled. He takes on this task with a near-maniacal fervor. How he goes about his mission, how the other characters respond, and their efforts to find out what has wrought this change in him, take over four hours to resolve. During and after Harry's birthday party, most seem to have been affected by Hickey's ramblings. Larry who says he's done with active participation in life and is content to be a spectator "in the grandstand" pretends to be unaffected, but when Don reveals he was the informant responsible for the arrest of his own mother (Larry's former girlfriend), Larry angrily insists he doesn't want to hear it. Willie the former lawyer proposes that he'll represent McGloin in his appeal to get his old police job back as a way to brush up his own lawyering skills before he tries to get back his old job with the district attorney, and Rocky admits he is a pimp, not a bartender.
+Most of the men Hickey talked with do go out into the world—dressed up, hopeful of turning their lives around—but they fail to make any progress. Eventually, they return and are jolted by a sudden revelation. Hickey, who had earlier told the other characters first that his wife had died and then that she was shot and then that she was murdered, admits that he is the one who killed her. The police arrive, called by Hickey himself, to arrest Hickey. Hickey tries to explain his murder of the woman he loved so deeply in a long dramatic monologue, saying that he did it out of love for her. He relates that his father …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Iceman Cometh](https://en.wikipedia.org/wiki/The_Iceman_Cometh) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

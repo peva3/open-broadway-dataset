@@ -1,25 +1,199 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323761"
 title: "Grown Ups"
 slug: "grown-ups-1981"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1981-12-10"
-closing_date: "1982-02-20"
-preview_date: null
-performances: 83
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1981-12-10"
+  closing: "1982-02-20"
+counts:
+  previews: null
+  performances: 83
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1981-12-10"
+      end: "1982-02-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Louise"
+      performer: "Barbara Eda Young"
+      person_id: "8204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake"
+      performer: "Bob Dishy"
+      person_id: "11974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack"
+      performer: "Bryan Clark"
+      person_id: "13290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise"
+      performer: "Cheryl Giannini"
+      person_id: "17502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen"
+      performer: "Frances Sternhagen"
+      person_id: "34832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen"
+      performer: "Georgine Hall"
+      person_id: "39835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack"
+      performer: "Harold Gould"
+      person_id: "43290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edie"
+      performer: "Jennifer Dundas"
+      person_id: "54515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marilyn"
+      performer: "Kate McGregor Stewart"
+      person_id: "62085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edie"
+      performer: "Shelly Inglis"
+      person_id: "99736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake"
+      performer: "Stephen D Newman"
+      person_id: "101235"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "John Madden"
+      person_id: "58043"
+    - department: "design"
+      role: "scenic designer"
+      name: "Andrew Jackness"
+      person_id: "4724"
+    - department: "design"
+      role: "costume designer"
+      name: "Dunya Ramicova"
+      person_id: "25945"
+    - department: "design"
+      role: "lighting designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - role: "producer (in association with)"
+      name: "Wayne M Rogers"
+      person_id: "109608"
+  crew:
+    - role: "production stage manager"
+      name: "Craig Jacobs"
+      person_id: "19971"
+    - role: "stage manager"
+      name: "Wayne Carson"
+      person_id: "109591"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Grown Ups
@@ -34,21 +208,40 @@ sources:
 | Previewed from | — |
 | Closed | 1982-02-20 |
 | Performances | 83 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Edie | Jennifer Dundas, Shelly Inglis |
-| Helen | Frances Sternhagen, Georgine Hall |
-| Jack | Bryan Clark, Harold Gould |
-| Jake | Bob Dishy, Stephen D Newman |
-| Louise | Barbara Eda Young, Cheryl Giannini |
+| Edie | Jennifer Dundas |
+| Edie | Shelly Inglis |
+| Helen | Frances Sternhagen |
+| Helen | Georgine Hall |
+| Jack | Bryan Clark |
+| Jack | Harold Gould |
+| Jake | Stephen D Newman |
+| Jake | Bob Dishy |
+| Louise | Cheryl Giannini |
+| Louise | Barbara Eda Young |
 | Marilyn | Kate McGregor Stewart |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -84,6 +277,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Craig Jacobs |
 | stage manager | Wayne Carson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -92,17 +289,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Martha Swope |
 | technical supervisor | Inc. Theatrical Services |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

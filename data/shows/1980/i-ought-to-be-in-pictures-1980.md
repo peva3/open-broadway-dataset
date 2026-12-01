@@ -1,30 +1,171 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323724"
 title: "I Ought to Be in Pictures"
 slug: "i-ought-to-be-in-pictures-1980"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1980-04-03"
-closing_date: "1981-01-11"
-preview_date: null
-performances: 324
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Eugene O'Neill Theatre"
-  city: "New York"
-  id: "5032"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1980-04-03"
+  closing: "1981-01-11"
+counts:
+  previews: null
+  performances: 324
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Eugene O'Neill Theatre"
+      city: "New York"
+      start: "1980-04-03"
+      end: "1981-01-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Libby"
+      performer: "Dinah Manoff"
+      person_id: "23598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steffy"
+      performer: "Joyce Van+Patten"
+      person_id: "60565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steffy"
+      performer: "Mimi Cozzens"
+      person_id: "80172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herb"
+      performer: "Ron Leibman"
+      person_id: "95642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Libby"
+      performer: "Valerie Landsberg"
+      person_id: "106604"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Herbert Ross"
+      person_id: "46704"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Curt Ostermann"
+      person_id: "20118"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "costume designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+  crew:
+    - role: "stage manager"
+      name: "Arlene Grayson"
+      person_id: "6573"
+    - role: "production stage manager"
+      name: "Frank Marino"
+      person_id: "35723"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "I Ought to Be in Pictures"
+  url: "https://en.wikipedia.org/wiki/I_Ought_to_Be_in_Pictures"
+  pageid: 9410949
+  match_score: 9
+  summary: "I Ought to Be in Pictures is a comedy drama play written by Neil Simon, his 18th. The play opened on Broadway in 1980. It was subsequently made into a film, released in 1982. The play involves a film screenwriter who has abandoned his family, and his daughter who arrives at his home, seeking his help in becoming an actress."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # I Ought to Be in Pictures
 
 *Original play · opened 03 April 1980 at the Eugene O'Neill Theatre, New York*
+
+## Summary
+
+I Ought to Be in Pictures is a comedy drama play written by Neil Simon, his 18th. The play opened on Broadway in 1980. It was subsequently made into a film, released in 1982. The play involves a film screenwriter who has abandoned his family, and his daughter who arrives at his home, seeking his help in becoming an actress.
 
 ## Run
 
@@ -34,18 +175,34 @@ sources:
 | Previewed from | — |
 | Closed | 1981-01-11 |
 | Performances | 324 |
-| Theatre | Eugene O'Neill Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Eugene O'Neill Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Herb | Ron Leibman |
-| Libby | Dinah Manoff, Valerie Landsberg |
-| Steffy | Joyce Van+Patten, Mimi Cozzens |
+| Libby | Valerie Landsberg |
+| Libby | Dinah Manoff |
+| Steffy | Joyce Van+Patten |
+| Steffy | Mimi Cozzens |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,6 +237,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Frank Marino |
 | stage manager | Arlene Grayson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -89,17 +250,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Inc. Nancy Enterprises |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [I Ought to Be in Pictures](https://en.wikipedia.org/wiki/I_Ought_to_Be_in_Pictures) (CC BY-SA).

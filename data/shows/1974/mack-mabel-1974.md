@@ -1,25 +1,447 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5781"
 title: "Mack & Mabel"
 slug: "mack-mabel-1974"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1974-10-06"
-closing_date: "1974-11-30"
-preview_date: null
-performances: 66
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Majestic Theatre"
-  city: "New York"
-  id: "5052"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1974-10-06"
+  closing: "1974-11-30"
+counts:
+  previews: null
+  performances: 66
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Majestic Theatre (Broadway)"
+      city: "New York"
+      start: "1974-10-06"
+      end: "1974-11-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mabel Normand"
+      performer: "Bernadette Peters"
+      person_id: "9560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Fox"
+      performer: "Bert Michaels"
+      person_id: "9897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bathing Beauty"
+      performer: "Carol Perea"
+      person_id: "14798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bathing Beauty"
+      performer: "Cheryl Armstrong"
+      person_id: "17490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grips"
+      performer: "Chet D'Elia"
+      person_id: "17570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Muldoon"
+      performer: "Christopher Murney"
+      person_id: "18123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bathing Beauty"
+      performer: "Chrystal Chambers"
+      person_id: "18194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bathing Beauty"
+      performer: "Claudia Asbury"
+      person_id: "18824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bathing Beauty"
+      performer: "Crystal Chambers"
+      person_id: "20072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grips"
+      performer: "Don Percassi"
+      person_id: "24063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bathing Beauty"
+      performer: "Elaine Handel"
+      person_id: "28880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grips"
+      performer: "Frank Bouley"
+      person_id: "35236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grip"
+      performer: "Frank Root"
+      person_id: "35907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bathing Beauty"
+      performer: "Geordie Withee"
+      person_id: "38235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grips"
+      performer: "George Blackwell"
+      person_id: "38387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grips"
+      performer: "Gerard Brentte"
+      person_id: "40026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swing Dancer"
+      performer: "Helen Butleroff"
+      person_id: "45044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grips"
+      performer: "Igors Gavon"
+      person_id: "48113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Desmond Taylor"
+      performer: "James Mitchell"
+      person_id: "51925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Wyman"
+      performer: "Jerry Dodge"
+      person_id: "54917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bathing Beauty"
+      performer: "Jo Speros"
+      person_id: "55779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grips"
+      performer: "John Almberg"
+      person_id: "56767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grips"
+      performer: "Jonathan Miele"
+      person_id: "59169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bathing Beauty"
+      performer: "L J Rose"
+      person_id: "64352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lottie Ames"
+      performer: "Lisa Kirk"
+      person_id: "68007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grips"
+      performer: "Lonnie Burr"
+      person_id: "68483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bathing Beauty"
+      performer: "Marianne Selbert"
+      person_id: "73290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iris"
+      performer: "Marie Santell"
+      person_id: "73687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ella"
+      performer: "Nancy C Evers"
+      person_id: "83435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bathing Beauty"
+      performer: "Nancy Dafgek"
+      person_id: "83451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bathing Beauty"
+      performer: "Pat Trott"
+      person_id: "86876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bathing Beauty"
+      performer: "Patricia Michaels"
+      person_id: "87055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bathing Beauty"
+      performer: "Paula Lynn"
+      person_id: "88157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bathing Beauty"
+      performer: "Prudence Darby"
+      person_id: "90460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swing Dancer"
+      performer: "Richard Maxon"
+      person_id: "92968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bathing Beauty"
+      performer: "Rita Rudner"
+      person_id: "93539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wally"
+      performer: "Robert Fitch"
+      person_id: "94102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mack Sennett"
+      performer: "Robert Preston"
+      person_id: "94680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grips"
+      performer: "Roger A Bigelow"
+      person_id: "95335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bathing Beauty"
+      performer: "Sandahl Bergman"
+      person_id: "98440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "Stanley Simmonds"
+      person_id: "100955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Kleinman"
+      performer: "Tom Batten"
+      person_id: "105291"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Don Pippin"
+      person_id: "24069"
+    - department: "music"
+      role: "composer"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "dance/incidental music"
+      name: "John Morris"
+      person_id: "58197"
+    - department: "music"
+      role: "orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "associate conductor"
+      name: "Skip Redwine"
+      person_id: "100388"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Buddy Schwab"
+      person_id: "13440"
+    - department: "direction"
+      role: "director/choreographer"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "design"
+      role: "sound designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "costume designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "producer (in association with)"
+      name: "Edwin H Morris"
+      person_id: "28495"
+    - role: "associate producer"
+      name: "Jack Schlissel"
+      person_id: "50635"
+  crew:
+    - role: "production stage manager"
+      name: "Marnel Sumner"
+      person_id: "74908"
+    - role: "assistant stage manager"
+      name: "Pat Trott"
+      person_id: "86876"
+    - role: "stage manager"
+      name: "Tony Manzi"
+      person_id: "105924"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Mack & Mabel
@@ -34,31 +456,67 @@ sources:
 | Previewed from | — |
 | Closed | 1974-11-30 |
 | Performances | 66 |
-| Theatre | Majestic Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Majestic Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Bathing Beauty | Carol Perea, Cheryl Armstrong, Chrystal Chambers, Claudia Asbury, Crystal Chambers, Elaine Handel, Geordie Withee, Jo Speros, L J Rose, Marianne Selbert, Nancy Dafgek, Pat Trott, Patricia Michaels, Paula Lynn, Prudence Darby, Rita Rudner, Sandahl Bergman |
+| Bathing Beauty | Carol Perea |
+| Bathing Beauty | Cheryl Armstrong |
+| Bathing Beauty | Chrystal Chambers |
+| Bathing Beauty | Claudia Asbury |
+| Bathing Beauty | Crystal Chambers |
+| Bathing Beauty | Elaine Handel |
+| Bathing Beauty | Geordie Withee |
+| Bathing Beauty | Jo Speros |
+| Bathing Beauty | L J Rose |
+| Bathing Beauty | Marianne Selbert |
+| Bathing Beauty | Nancy Dafgek |
+| Bathing Beauty | Pat Trott |
+| Bathing Beauty | Patricia Michaels |
+| Bathing Beauty | Paula Lynn |
+| Bathing Beauty | Prudence Darby |
+| Bathing Beauty | Rita Rudner |
+| Bathing Beauty | Sandahl Bergman |
 | Charlie Muldoon | Christopher Murney |
 | Eddie | Stanley Simmonds |
 | Ella | Nancy C Evers |
 | Frank Wyman | Jerry Dodge |
 | Grip | Frank Root |
-| Grips | Chet D'Elia, Don Percassi, Frank Bouley, George Blackwell, Gerard Brentte, Igors Gavon, John Almberg, Jonathan Miele, Lonnie Burr, Roger A Bigelow |
+| Grips | Chet D'Elia |
+| Grips | Don Percassi |
+| Grips | Frank Bouley |
+| Grips | George Blackwell |
+| Grips | Gerard Brentte |
+| Grips | Igors Gavon |
+| Grips | John Almberg |
+| Grips | Jonathan Miele |
+| Grips | Lonnie Burr |
+| Grips | Roger A Bigelow |
 | Iris | Marie Santell |
 | Lottie Ames | Lisa Kirk |
 | Mabel Normand | Bernadette Peters |
 | Mack Sennett | Robert Preston |
 | Mr. Fox | Bert Michaels |
 | Mr. Kleinman | Tom Batten |
-| Swing Dancer | Helen Butleroff, Richard Maxon |
+| Swing Dancer | Helen Butleroff |
+| Swing Dancer | Richard Maxon |
 | Wally | Robert Fitch |
 | William Desmond Taylor | James Mitchell |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -105,6 +563,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Marnel Sumner |
 | stage manager | Tony Manzi |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -118,17 +580,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | dance captain | Sandra Brewer |
 | production supervisor | Lucia Victor |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

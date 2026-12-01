@@ -1,26 +1,554 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6849"
 title: "Red, Hot and Blue!"
 slug: "red-hot-and-blue-1936"
+aliases:
+  - "But Millions (working title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1936-10-29"
-closing_date: null
-preview_date: null
-performances: 183
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Colonial Theatre"
-  city: "Boston"
-  id: "5567"
-  verified: false
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1936-10-29"
+  closing: null
+counts:
+  previews: null
+  performances: 183
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Colonial Theatre"
+        city: "Boston"
+        start: "1936-10-29"
+        end: null
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Guest"
+      performer: "Althea Elder"
+      person_id: "4046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tiny"
+      performer: "Anne Wolf"
+      person_id: "5945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Debutante"
+      performer: "Annette Nine"
+      person_id: "5996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "Arnita Wallace"
+      person_id: "6690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Louie the Louse\""
+      performer: "Bernard Jannsen"
+      person_id: "9621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty"
+      performer: "Betty Allen"
+      person_id: "10454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Beverly Hosier"
+      person_id: "10936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ratface Dugan"
+      performer: "Bill Benner"
+      person_id: "11039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "Bill Houston"
+      person_id: "11163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Hale"
+      performer: "Bob Hope"
+      person_id: "12031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Marine"
+      performer: "Bruce Covert"
+      person_id: "13146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecile"
+      performer: "Cecile Carey"
+      person_id: "15637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Charlene Tucker"
+      person_id: "15847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Dorothy Jackson"
+      person_id: "25162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Dorothy Schwank"
+      person_id: "25383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne Westcott"
+      performer: "Dorothy Vernon"
+      person_id: "25458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Wallace Sisters"
+      performer: "Eleanor Wallace"
+      person_id: "29188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nails O'Reilly Duquesne"
+      performer: "Ethel Merman"
+      person_id: "32134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irene"
+      performer: "Ethelyne Holt"
+      person_id: "32257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Debutante"
+      performer: "Eve Sorel"
+      person_id: "32786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Debutante"
+      performer: "Evelyn Kelly"
+      person_id: "32917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator O'Shaughnessy"
+      performer: "Forrest Orr"
+      person_id: "34444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Frances Stewart"
+      person_id: "34834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine"
+      performer: "Frank Archer"
+      person_id: "35181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Expressman"
+      performer: "Geoffrey Errett"
+      person_id: "38192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Gloria Clare"
+      person_id: "41039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Grace Gillern"
+      person_id: "41519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace"
+      performer: "Grace Hartman"
+      person_id: "41549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Hazel Nevin"
+      person_id: "44790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Debutante"
+      performer: "Helen Hudson"
+      person_id: "45298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Del Grasso/Decorator"
+      performer: "Houston Richards"
+      person_id: "47340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Jean Scott"
+      person_id: "53744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Jeanette Bradley"
+      person_id: "53861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louella"
+      performer: "Jeanette Owens"
+      person_id: "53898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Debutante"
+      performer: "Jessica Pepper"
+      person_id: "55193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Policy\" Pinkle"
+      performer: "Jimmy Durante"
+      person_id: "55655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Joanne Allen"
+      person_id: "56108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "June Le Roy"
+      person_id: "61452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "Karl Kohrs"
+      person_id: "61905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kay"
+      performer: "Kay Picture"
+      person_id: "62875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Flap-Ears\" Metelli"
+      performer: "Leo Schippers"
+      person_id: "66139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy Warden/Senator Musilovitch"
+      performer: "Lew Parker"
+      person_id: "66967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucille"
+      performer: "Lucille Johnson"
+      person_id: "69895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Marguerite James"
+      person_id: "72962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Debutante"
+      performer: "Marquita Nicolai"
+      person_id: "74930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Mary Joan Martin"
+      person_id: "75927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Peabody"
+      performer: "May Abbey"
+      person_id: "77541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Muriel Downey"
+      person_id: "82925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Nancy Lee"
+      person_id: "83526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant-at-Arms"
+      performer: "Norman Lind"
+      person_id: "85438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fingers"
+      performer: "Paul Hartman"
+      person_id: "87675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Peggy Oden"
+      person_id: "88648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peaches La Fleur"
+      performer: "Polly Walters"
+      person_id: "90320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Sure-Thing\" Simpson"
+      performer: "Prentiss Davis"
+      person_id: "90378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Prudence Hayes"
+      person_id: "90463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Malvinsky"
+      performer: "Robert Leonard"
+      person_id: "94409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Malvinsky"
+      performer: "\"i\" Robert Leonard"
+      person_id: "94410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Ruth Bond"
+      person_id: "97063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Debutante"
+      performer: "Ruth Ernst"
+      person_id: "97141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Ruth Gormley"
+      person_id: "97179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Stella Bailey"
+      person_id: "101034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sonny Hadley"
+      performer: "Thurston Crane"
+      person_id: "104865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vivian"
+      performer: "Vivian Vance"
+      person_id: "108214"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "musical director"
+      name: "Frank Tours"
+      person_id: "36025"
+    - department: "music"
+      role: "orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "direction"
+      role: "director"
+      name: "Howard Lindsay"
+      person_id: "47471"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Red, Hot and Blue!
@@ -35,8 +563,18 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 183 |
-| Theatre | Colonial Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | open-ended |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Colonial Theatre | Boston | 1936-10-29 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -50,13 +588,39 @@ sources:
 | Betty | Betty Allen |
 | Bob Hale | Bob Hope |
 | Cecile | Cecile Carey |
-| Debutante | Annette Nine, Eve Sorel, Evelyn Kelly, Helen Hudson, Jessica Pepper, Marquita Nicolai, Ruth Ernst |
+| Debutante | Eve Sorel |
+| Debutante | Evelyn Kelly |
+| Debutante | Helen Hudson |
+| Debutante | Jessica Pepper |
+| Debutante | Annette Nine |
+| Debutante | Marquita Nicolai |
+| Debutante | Ruth Ernst |
 | Deputy Warden/Senator Musilovitch | Lew Parker |
 | Expressman | Geoffrey Errett |
 | Fingers | Paul Hartman |
 | Girl | Gloria Clare |
 | Grace | Grace Hartman |
-| Guest | Althea Elder, Beverly Hosier, Charlene Tucker, Dorothy Jackson, Dorothy Schwank, Frances Stewart, Grace Gillern, Hazel Nevin, Jean Scott, Jeanette Bradley, Joanne Allen, June Le Roy, Marguerite James, Mary Joan Martin, Muriel Downey, Nancy Lee, Peggy Oden, Prudence Hayes, Ruth Bond, Ruth Gormley, Stella Bailey |
+| Guest | Stella Bailey |
+| Guest | Beverly Hosier |
+| Guest | Charlene Tucker |
+| Guest | Dorothy Jackson |
+| Guest | Dorothy Schwank |
+| Guest | Frances Stewart |
+| Guest | Althea Elder |
+| Guest | Grace Gillern |
+| Guest | Hazel Nevin |
+| Guest | Jean Scott |
+| Guest | Jeanette Bradley |
+| Guest | Joanne Allen |
+| Guest | June Le Roy |
+| Guest | Marguerite James |
+| Guest | Mary Joan Martin |
+| Guest | Muriel Downey |
+| Guest | Nancy Lee |
+| Guest | Peggy Oden |
+| Guest | Prudence Hayes |
+| Guest | Ruth Bond |
+| Guest | Ruth Gormley |
 | Irene | Ethelyne Holt |
 | Kay | Kay Picture |
 | Louella | Jeanette Owens |
@@ -66,10 +630,13 @@ sources:
 | Nails O'Reilly Duquesne | Ethel Merman |
 | Peaches La Fleur | Polly Walters |
 | Ratface Dugan | Bill Benner |
-| Reporter | Arnita Wallace, Bill Houston, Karl Kohrs |
+| Reporter | Bill Houston |
+| Reporter | Karl Kohrs |
+| Reporter | Arnita Wallace |
 | Second Marine | Bruce Covert |
 | Senator Del Grasso/Decorator | Houston Richards |
-| Senator Malvinsky | "i" Robert Leonard, Robert Leonard |
+| Senator Malvinsky | Robert Leonard |
+| Senator Malvinsky | "i" Robert Leonard |
 | Senator O'Shaughnessy | Forrest Orr |
 | Sergeant-at-Arms | Norman Lind |
 | Sonny Hadley | Thurston Crane |
@@ -77,7 +644,11 @@ sources:
 | Tiny | Anne Wolf |
 | Vivian | Vivian Vance |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -93,20 +664,58 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Howard Lindsay |
 
-## Data gaps
+## Design
 
-- No preview date recorded.
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Listed theatre is in Boston, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

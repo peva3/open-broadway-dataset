@@ -1,25 +1,276 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317862"
 title: "Come Angel Band"
 slug: "come-angel-band-1936"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1936-02-18"
-closing_date: null
-preview_date: null
-performances: 2
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "46th Street Theatre"
-  city: "New York"
-  id: "6906"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1936-02-18"
+  closing: null
+counts:
+  previews: null
+  performances: 2
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "46th Street Theatre"
+      city: "New York"
+      start: "1936-02-18"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Claude Waters"
+      performer: "Arthur Barrows"
+      person_id: "6845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Oscar Brazzle"
+      performer: "Arthur Griffin"
+      person_id: "7034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Parson Edwards"
+      performer: "Burke Clarke"
+      person_id: "13495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queenie Shannon"
+      performer: "Clarice Cornell"
+      person_id: "18680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fate Shannon"
+      performer: "Curtis Cooksey"
+      person_id: "20129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bos Prouty"
+      performer: "Edgar Nelson"
+      person_id: "26936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Selah Hearn"
+      performer: "Eleanor Lynn"
+      person_id: "29106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bird"
+      performer: "Elisha Cook Jr."
+      person_id: "29452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zeke Shannon"
+      performer: "Elvin Field"
+      person_id: "30479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phid Hammock"
+      performer: "Frank Conlan"
+      person_id: "35316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff Garr"
+      performer: "Frank Wilcox"
+      person_id: "36090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailiff"
+      performer: "Frederick Maynard"
+      person_id: "36991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Doc\" McCord"
+      performer: "George R Taylor"
+      person_id: "39283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beulah Shannon"
+      performer: "Iris Whitney"
+      person_id: "48642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tab Moseley"
+      performer: "J Hammond Dailey"
+      person_id: "49494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Biscuit"
+      performer: "J Louis Johnson"
+      person_id: "49603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wart Swain"
+      performer: "Joseph Eggerton"
+      person_id: "59570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Faith Shannon"
+      performer: "Joyce Gates"
+      person_id: "60511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas Shannon"
+      performer: "Lester Lonergan III"
+      person_id: "66845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hode Hearn"
+      performer: "Robert Pitkin"
+      person_id: "94671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy Sheriff Trip"
+      performer: "Robert Taber"
+      person_id: "94872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Shannon"
+      performer: "Robert Woods"
+      person_id: "95014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jury Foreman"
+      performer: "Victor Esker"
+      person_id: "107154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk"
+      performer: "Walter Wagner"
+      person_id: "109352"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "choral director"
+      name: "Chauncey Northern"
+      person_id: "17441"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Melville Burke"
+      person_id: "78147"
+    - department: "design"
+      role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+  producers:
+    - role: "producer"
+      name: "Eugene Walter"
+      person_id: "32468"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Come Angel Band
@@ -34,8 +285,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 2 |
-| Theatre | 46th Street Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | 46th Street Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -66,7 +323,11 @@ sources:
 | Wart Swain | Joseph Eggerton |
 | Zeke Shannon | Elvin Field |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -92,25 +353,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Eugene Walter |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Dudley Nichols |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

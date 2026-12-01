@@ -1,30 +1,344 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11493"
 title: "Twentieth Century"
 slug: "twentieth-century-2004"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2004-03-25"
-closing_date: "2004-06-06"
-preview_date: null
-performances: 84
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "American Airlines Theatre"
-  city: "New York"
-  id: "5013"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2004-03-25"
+  closing: "2004-06-06"
+counts:
+  previews: null
+  performances: 84
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "American Airlines Theatre"
+      city: "New York"
+      start: "2004-03-25"
+      end: "2004-06-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Oscar Jaffe"
+      performer: "Alec Baldwin"
+      person_id: "2379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lily Garland"
+      performer: "Anne Heche"
+      person_id: "5832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bill English"
+      person_id: "11118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Owen O'Malley"
+      performer: "Dan Butler"
+      person_id: "20608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Darian Dauchan"
+      person_id: "21265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grover Lockwood"
+      performer: "Jonathan Walker"
+      person_id: "59214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ida Webb"
+      performer: "Julie Halston"
+      person_id: "61182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anita Highland"
+      performer: "Kellie Overbey"
+      person_id: "63065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Detective"
+      performer: "Patrick Boll"
+      person_id: "87149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter"
+      performer: "Robert Jiménez"
+      person_id: "94311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Smith"
+      performer: "Ryan Shively"
+      person_id: "97560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Beard"
+      performer: "Stephen DeRosa"
+      person_id: "101242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conductor"
+      performer: "Terry Beaver"
+      person_id: "103517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Todd Cerveris"
+      person_id: "105219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matthew Clark"
+      performer: "Tom Aldredge"
+      person_id: "105275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Virginia Louise Smith"
+      person_id: "107942"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "assistant director"
+      name: "Sarah Gurfield"
+      person_id: "98731"
+    - department: "direction"
+      role: "roundabout associate artistic director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "director"
+      name: "Walter Bobbie"
+      person_id: "108942"
+    - department: "design"
+      role: "sound designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "make-up designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Mick Smith"
+      person_id: "79474"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Thomas M Beall"
+      person_id: "104618"
+    - department: "design"
+      role: "costume designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+  producers:
+    - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "stage manager"
+      name: "Leslie C Lyter"
+      person_id: "66664"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2004-03-07"
+  last_week: "2004-06-06"
+  weeks: 14
+  total_gross: 3869161
+  total_attendance: 72398
+  total_performances: 84
+  average_ticket: 53.44
+  average_capacity_pct: 88.2
+  best_week: "2004-05-23"
+  best_week_gross: 306437
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2004-03-07"
+      gross: 261145
+      attendance: 5497
+      capacity_pct: 92.85
+      performances: 0
+    - week: "2004-03-14"
+      gross: 286466
+      attendance: 5661
+      capacity_pct: 95.63
+      performances: 0
+    - week: "2004-03-21"
+      gross: 274252
+      attendance: 5487
+      capacity_pct: 92.69
+      performances: 0
+    - week: "2004-03-28"
+      gross: 237144
+      attendance: 4715
+      capacity_pct: 79.65
+      performances: 5
+    - week: "2004-04-04"
+      gross: 277360
+      attendance: 5384
+      capacity_pct: 90.95
+      performances: 8
+    - week: "2004-04-11"
+      gross: 292625
+      attendance: 5269
+      capacity_pct: 89.0
+      performances: 8
+    - week: "2004-04-18"
+      gross: 291431
+      attendance: 5427
+      capacity_pct: 91.67
+      performances: 8
+    - week: "2004-04-25"
+      gross: 243080
+      attendance: 4682
+      capacity_pct: 90.39
+      performances: 7
+    - week: "2004-05-02"
+      gross: 285827
+      attendance: 5339
+      capacity_pct: 90.19
+      performances: 8
+    - week: "2004-05-09"
+      gross: 291766
+      attendance: 5340
+      capacity_pct: 90.2
+      performances: 8
+    - week: "2004-05-16"
+      gross: 297214
+      attendance: 5137
+      capacity_pct: 86.77
+      performances: 8
+    - week: "2004-05-23"
+      gross: 306437
+      attendance: 5271
+      capacity_pct: 89.04
+      performances: 8
+    - week: "2004-05-30"
+      gross: 264753
+      attendance: 4693
+      capacity_pct: 79.27
+      performances: 8
+    - week: "2004-06-06"
+      gross: 259661
+      attendance: 4496
+      capacity_pct: 75.95
+      performances: 8
+wikipedia:
+  title: "Twentieth Century (play)"
+  url: "https://en.wikipedia.org/wiki/Twentieth_Century_%28play%29"
+  pageid: 5921630
+  match_score: 11
+  summary: "Twentieth Century is a 1932 play by Ben Hecht and Charles MacArthur based on the unproduced play Napoleon of Broadway by Charles B. Millholland, inspired by his experience working for the eccentric Broadway impresario David Belasco."
+  plot: "The Hecht-MacArthur comedy is set in the observation car of the 20th Century Limited, travelling from Chicago to New York's Grand Central Terminal. Aboard the luxury train are egomaniacal theatre producer Oscar Jaffe, desperately in need of a hit, and his former paramour and protégé, temperamental actress Lily Garland (born Mildred Plotka), who abandoned him for a Hollywood career. Oscar is determined to sign her for his new show, and Lily is just as determined to ignore his advances, both professional and personal."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Twentieth Century
 
 *Revival play · opened 25 March 2004 at the American Airlines Theatre, New York*
+
+## Summary
+
+Twentieth Century is a 1932 play by Ben Hecht and Charles MacArthur based on the unproduced play Napoleon of Broadway by Charles B. Millholland, inspired by his experience working for the eccentric Broadway impresario David Belasco.
 
 ## Run
 
@@ -34,8 +348,14 @@ sources:
 | Previewed from | — |
 | Closed | 2004-06-06 |
 | Performances | 84 |
-| Theatre | American Airlines Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | American Airlines Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +363,10 @@ sources:
 | --- | --- |
 | Anita Highland | Kellie Overbey |
 | Conductor | Terry Beaver |
-| Ensemble | Bill English, Darian Dauchan, Todd Cerveris, Virginia Louise Smith |
+| Ensemble | Todd Cerveris |
+| Ensemble | Virginia Louise Smith |
+| Ensemble | Bill English |
+| Ensemble | Darian Dauchan |
 | First Beard | Stephen DeRosa |
 | First Detective | Patrick Boll |
 | George Smith | Ryan Shively |
@@ -55,7 +378,15 @@ sources:
 | Owen O'Malley | Dan Butler |
 | Porter | Robert Jiménez |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -97,6 +428,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Leslie C Lyter |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -108,17 +443,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on play) | Charles B Milholland |
 | technical supervisor | Larry Morley |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 14 |
+| First report | 2004-03-07 |
+| Last report | 2004-06-06 |
+| Total gross | $3,869,161 |
+| Paid attendance | 72,398 |
+| Reported performances | 84 |
+| Average ticket | $53.44 |
+| Average capacity | 88.2% |
+| Best week | 2004-05-23 · $306,437 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The Hecht-MacArthur comedy is set in the observation car of the 20th Century Limited, travelling from Chicago to New York's Grand Central Terminal. Aboard the luxury train are egomaniacal theatre producer Oscar Jaffe, desperately in need of a hit, and his former paramour and protégé, temperamental actress Lily Garland (born Mildred Plotka), who abandoned him for a Hollywood career. Oscar is determined to sign her for his new show, and Lily is just as determined to ignore his advances, both professional and personal.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Twentieth Century (play)](https://en.wikipedia.org/wiki/Twentieth_Century_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

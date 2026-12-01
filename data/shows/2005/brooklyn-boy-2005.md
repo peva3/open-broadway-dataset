@@ -1,30 +1,306 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11453"
 title: "Brooklyn Boy"
 slug: "brooklyn-boy-2005"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2005-02-03"
-closing_date: "2005-03-27"
-preview_date: null
-performances: 62
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Biltmore Theatre"
-  city: "New York"
-  id: "5199"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2005-02-03"
+  closing: "2005-03-27"
+counts:
+  previews: null
+  performances: 62
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Biltmore Theatre"
+      city: "New York"
+      start: "2005-02-03"
+      end: "2005-03-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Eric Weiss"
+      performer: "Adam Arkin"
+      person_id: "753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manny Weiss"
+      performer: "Allan Miller"
+      person_id: "3698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alison"
+      performer: "Ari Graynor"
+      person_id: "6512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ira Zimmer"
+      performer: "Arye Gross"
+      person_id: "7445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tyler Shaw"
+      performer: "Bill Heck"
+      person_id: "11150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nina Weiss"
+      performer: "Charlotte Maier"
+      person_id: "17345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tyler Shaw"
+      performer: "Kevin Isola"
+      person_id: "63647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alison"
+      performer: "Liesel Matthews"
+      person_id: "67172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ira Zimmer"
+      performer: "Mark Zeisler"
+      person_id: "74849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Melanie Fine"
+      performer: "Mimi Lieber"
+      person_id: "80181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nina Weiss"
+      performer: "Polly Draper"
+      person_id: "90285"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "mtc director of marketing"
+      name: "Debra A Waxman"
+      person_id: "22722"
+    - department: "direction"
+      role: "mtc director of development"
+      name: "Jennifer Zaslow"
+      person_id: "54634"
+    - department: "direction"
+      role: "assistant director"
+      name: "Jeremy Lewit"
+      person_id: "54742"
+    - department: "direction"
+      role: "mtc director of artistic operations"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - department: "direction"
+      role: "mtc director of artistic production"
+      name: "Michael Bush"
+      person_id: "78508"
+    - department: "direction"
+      role: "mtc director of artistic development"
+      name: "Paige Evans"
+      person_id: "86564"
+    - department: "design"
+      role: "lighting designer"
+      name: "Chris Parry"
+      person_id: "17754"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Cricket S Myers"
+      person_id: "20033"
+    - department: "design"
+      role: "costume designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "John Demous"
+      person_id: "57259"
+    - department: "design"
+      role: "sound designer"
+      name: "Michael Roth"
+      person_id: "79129"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ralph Funicello"
+      person_id: "91065"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Stacey Galloway"
+      person_id: "100740"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "producer (in association with)"
+      name: "South Coast Repertory"
+      person_id: "100649"
+  crew:
+    - role: "stage manager"
+      name: "Denise Yaney"
+      person_id: "22988"
+    - role: "production stage manager"
+      name: "Roy Harris"
+      person_id: "96547"
+    - role: "mtc production manager"
+      name: "Ryan McMahon"
+      person_id: "97548"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2005-01-16"
+  last_week: "2005-03-27"
+  weeks: 11
+  total_gross: 2135668
+  total_attendance: 43367
+  total_performances: 62
+  average_ticket: 49.25
+  average_capacity_pct: 78.6
+  best_week: "2005-02-27"
+  best_week_gross: 236070
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2005-01-16"
+      gross: 119248
+      attendance: 2674
+      capacity_pct: 82.28
+      performances: 0
+    - week: "2005-01-23"
+      gross: 159921
+      attendance: 3509
+      capacity_pct: 67.48
+      performances: 0
+    - week: "2005-01-30"
+      gross: 163567
+      attendance: 3550
+      capacity_pct: 68.27
+      performances: 0
+    - week: "2005-02-06"
+      gross: 160893
+      attendance: 3266
+      capacity_pct: 62.81
+      performances: 6
+    - week: "2005-02-13"
+      gross: 201026
+      attendance: 3843
+      capacity_pct: 73.9
+      performances: 8
+    - week: "2005-02-20"
+      gross: 221337
+      attendance: 4303
+      capacity_pct: 82.75
+      performances: 8
+    - week: "2005-02-27"
+      gross: 236070
+      attendance: 4663
+      capacity_pct: 89.67
+      performances: 8
+    - week: "2005-03-06"
+      gross: 222619
+      attendance: 4587
+      capacity_pct: 88.21
+      performances: 8
+    - week: "2005-03-13"
+      gross: 205333
+      attendance: 4133
+      capacity_pct: 79.48
+      performances: 8
+    - week: "2005-03-20"
+      gross: 219212
+      attendance: 4355
+      capacity_pct: 83.75
+      performances: 8
+    - week: "2005-03-27"
+      gross: 226442
+      attendance: 4484
+      capacity_pct: 86.23
+      performances: 8
+wikipedia:
+  title: "Brooklyn Boy"
+  url: "https://en.wikipedia.org/wiki/Brooklyn_Boy"
+  pageid: 6965109
+  match_score: 9
+  summary: "Brooklyn Boy is a play by American playwright Donald Margulies. The play premiered in 2004 at South Coast Repertory and then on Broadway in 2005."
+  plot: "Novelist Eric Weiss, critically celebrated but unsuccessful, \"arrives\" when his new, autobiographical novel becomes a best-seller.  An outsider all his life, he is suddenly on the inside of everything: town cars, television studios, the Sunday book review.  But as his career takes off, his personal life stutters.\nHis father lies ill in Maimonides Hospital, Jewish Brooklyn's version of the river Styx, wondering when Eric will produce his first grandchild. His former friends and neighbors in Brooklyn celebrate his success while simultaneously being suspicious about his attitude toward them–in life and in his novel. And his success, rather than oiling the waters of his marriage, troubles them for him and his writer-wife."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Brooklyn Boy
 
 *Original play · opened 03 February 2005 at the Biltmore Theatre, New York*
+
+## Summary
+
+Brooklyn Boy is a play by American playwright Donald Margulies. The play premiered in 2004 at South Coast Repertory and then on Broadway in 2005.
 
 ## Run
 
@@ -34,22 +310,40 @@ sources:
 | Previewed from | — |
 | Closed | 2005-03-27 |
 | Performances | 62 |
-| Theatre | Biltmore Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Biltmore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Alison | Ari Graynor, Liesel Matthews |
+| Alison | Ari Graynor |
+| Alison | Liesel Matthews |
 | Eric Weiss | Adam Arkin |
-| Ira Zimmer | Arye Gross, Mark Zeisler |
+| Ira Zimmer | Arye Gross |
+| Ira Zimmer | Mark Zeisler |
 | Manny Weiss | Allan Miller |
 | Melanie Fine | Mimi Lieber |
-| Nina Weiss | Charlotte Maier, Polly Draper |
-| Tyler Shaw | Bill Heck, Kevin Isola |
+| Nina Weiss | Charlotte Maier |
+| Nina Weiss | Polly Draper |
+| Tyler Shaw | Bill Heck |
+| Tyler Shaw | Kevin Isola |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -97,6 +391,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -105,17 +403,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 2005-01-16 |
+| Last report | 2005-03-27 |
+| Total gross | $2,135,668 |
+| Paid attendance | 43,367 |
+| Reported performances | 62 |
+| Average ticket | $49.25 |
+| Average capacity | 78.6% |
+| Best week | 2005-02-27 · $236,070 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Novelist Eric Weiss, critically celebrated but unsuccessful, "arrives" when his new, autobiographical novel becomes a best-seller.  An outsider all his life, he is suddenly on the inside of everything: town cars, television studios, the Sunday book review.  But as his career takes off, his personal life stutters.
+His father lies ill in Maimonides Hospital, Jewish Brooklyn's version of the river Styx, wondering when Eric will produce his first grandchild. His former friends and neighbors in Brooklyn celebrate his success while simultaneously being suspicious about his attitude toward them–in life and in his novel. And his success, rather than oiling the waters of his marriage, troubles them for him and his writer-wife.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Brooklyn Boy](https://en.wikipedia.org/wiki/Brooklyn_Boy) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

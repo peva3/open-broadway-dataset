@@ -1,30 +1,369 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6429"
 title: "Onward Victoria"
 slug: "onward-victoria-1980"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1980-12-14"
-closing_date: "1980-12-14"
-preview_date: null
-performances: 1
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1980-12-14"
+  closing: "1980-12-14"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1980-12-14"
+      end: "1980-12-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Tennie Claflin"
+      performer: "Beth Austin"
+      person_id: "10277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman Investor #1"
+      performer: "Carol Lurie"
+      person_id: "14773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Fleming"
+      performer: "Carrie Wilder"
+      person_id: "15148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim"
+      performer: "Dan Cronin"
+      person_id: "20622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan B. Anthony"
+      performer: "Dorothy Holland"
+      person_id: "25146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman Investor #2"
+      performer: "Dru Alexandrine"
+      person_id: "25848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theodore Tilton"
+      performer: "Edmond Genest"
+      person_id: "27253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fleming"
+      performer: "Gordon Stanley"
+      person_id: "41355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Perkins"
+      performer: "Ian Michael Towers"
+      person_id: "47948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victoria Woodhull"
+      performer: "Jill Eikenberry"
+      person_id: "55380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anthony Comstock"
+      performer: "Jim Jansen"
+      person_id: "55500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baxter"
+      performer: "John Kildahl"
+      person_id: "57884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Baxter"
+      performer: "Karen Gibson"
+      person_id: "61782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Congressman Butler"
+      performer: "Ken Waller"
+      person_id: "63244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Congressman Butler"
+      performer: "Kenneth H Waller"
+      person_id: "63349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth Cady Stanton"
+      performer: "Laura Waterbury"
+      person_id: "65033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim's Girlfriend"
+      performer: "Lauren Goler"
+      person_id: "65070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Delmonico"
+      performer: "Lenny Wolpe"
+      person_id: "65986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eunice Beecher"
+      performer: "Linda Poser"
+      person_id: "67807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Girl"
+      performer: "Lora Jeanne Martens"
+      person_id: "68503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beth Tilton"
+      performer: "Martha Jean Sterner"
+      person_id: "75103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Telegraph Boy/Randolph"
+      performer: "Marty McDonough"
+      person_id: "75425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Ward Beecher"
+      performer: "Michael Zaslow"
+      person_id: "79310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Evarts"
+      performer: "Rex Hays"
+      person_id: "92323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnson"
+      performer: "Scott Fless"
+      person_id: "98971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cornelius Vanderbilt"
+      performer: "Ted Thurston"
+      person_id: "103295"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "dance music arranger"
+      name: "Donald Johnston"
+      person_id: "24285"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Donald Rebic"
+      person_id: "24357"
+    - department: "music"
+      role: "lyricist"
+      name: "Irene Rosenberg"
+      person_id: "48542"
+    - department: "music"
+      role: "composer"
+      name: "Keith Herrmann"
+      person_id: "62985"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Keith Herrmann"
+      person_id: "62985"
+    - department: "music"
+      role: "musical director"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "orchestrator"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Emelise Aleandri"
+      person_id: "30547"
+    - department: "direction"
+      role: "director"
+      name: "Julianne Boyd"
+      person_id: "61126"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Michael Shawn"
+      person_id: "79168"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Jeremy Johnson"
+      person_id: "54736"
+    - department: "design"
+      role: "sound designer"
+      name: "Lewis Mead"
+      person_id: "67042"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Marty Pakledinaz"
+      person_id: "75429"
+    - department: "design"
+      role: "hair designer"
+      name: "Robert DiNiro"
+      person_id: "93984"
+    - department: "design"
+      role: "costume designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Tom Schwinn"
+      person_id: "105603"
+    - department: "design"
+      role: "scenic designer"
+      name: "William Ritman"
+      person_id: "111395"
+  producers:
+    - role: "producer (in association with)"
+      name: "Hugh J Hubbard"
+      person_id: "47682"
+    - role: "assistant to the producer"
+      name: "Pam Koslow"
+      person_id: "86597"
+  crew:
+    - role: "production stage manager"
+      name: "Ed Aldridge"
+      person_id: "26521"
+    - role: "stage manager"
+      name: "Joseph Corby"
+      person_id: "59503"
+    - role: "assistant stage manager"
+      name: "Renee F Lutz"
+      person_id: "92190"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Onward Victoria"
+  url: "https://en.wikipedia.org/wiki/Onward_Victoria"
+  pageid: 10871929
+  match_score: 6
+  summary: "Onward Victoria is a musical (1980) with a book and lyrics by Charlotte Anker and Irene Rosenberg, and music by Keith Herrmann. Its subject is Victoria Woodhull, the 19th-century woman who with her sister were the first women to operate a brokerage firm, at which they became millionaires, and started a newspaper."
+  plot: null
+  awards_text: "Theoni V. Aldredge was nominated for the Drama Desk Award for Outstanding Costume Design."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Onward Victoria
 
 *Original musical · opened 14 December 1980 at the Martin Beck Theatre, New York*
+
+## Summary
+
+Onward Victoria is a musical (1980) with a book and lyrics by Charlotte Anker and Irene Rosenberg, and music by Keith Herrmann. Its subject is Victoria Woodhull, the 19th-century woman who with her sister were the first women to operate a brokerage firm, at which they became millionaires, and started a newspaper.
 
 ## Run
 
@@ -34,8 +373,14 @@ sources:
 | Previewed from | — |
 | Closed | 1980-12-14 |
 | Performances | 1 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,7 +390,8 @@ sources:
 | Baxter | John Kildahl |
 | Beth Tilton | Martha Jean Sterner |
 | Charlie Delmonico | Lenny Wolpe |
-| Congressman Butler | Ken Waller, Kenneth H Waller |
+| Congressman Butler | Ken Waller |
+| Congressman Butler | Kenneth H Waller |
 | Cornelius Vanderbilt | Ted Thurston |
 | Elizabeth Cady Stanton | Laura Waterbury |
 | Eunice Beecher | Linda Poser |
@@ -67,7 +413,11 @@ sources:
 | Woman Investor #1 | Carol Lurie |
 | Woman Investor #2 | Dru Alexandrine |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -122,6 +472,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Ed Aldridge |
 | stage manager | Joseph Corby |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -132,17 +486,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Onward Victoria](https://en.wikipedia.org/wiki/Onward_Victoria) (CC BY-SA).

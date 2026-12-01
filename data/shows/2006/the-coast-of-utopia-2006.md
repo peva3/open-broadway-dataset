@@ -1,31 +1,255 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-329656"
 title: "The Coast of Utopia"
 slug: "the-coast-of-utopia-2006"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2006-12-21"
-closing_date: "2007-05-13"
-preview_date: "2006-10-17"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2006-10-17"
+  opening: "2006-12-21"
+  closing: "2007-05-13"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "2006-12-21"
+      end: "2007-05-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast: []
+  understudies: []
+  swings: []
+  standbys: []
+  creative: []
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2006-10-22"
+  last_week: "2007-05-13"
+  weeks: 29
+  total_gross: 11762335
+  total_attendance: 170533
+  total_performances: 121
+  average_ticket: 68.97
+  average_capacity_pct: 91.0
+  best_week: "2006-12-31"
+  best_week_gross: 619198
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2006-10-22"
+      gross: 280898
+      attendance: 5671
+      capacity_pct: 90.45
+      performances: 0
+    - week: "2006-10-29"
+      gross: 348165
+      attendance: 6945
+      capacity_pct: 94.94
+      performances: 0
+    - week: "2006-11-05"
+      gross: 378797
+      attendance: 7888
+      capacity_pct: 94.17
+      performances: 0
+    - week: "2006-11-12"
+      gross: 201078
+      attendance: 3090
+      capacity_pct: 98.38
+      performances: 0
+    - week: "2006-11-19"
+      gross: 181448
+      attendance: 2906
+      capacity_pct: 93.0
+      performances: 0
+    - week: "2006-11-26"
+      gross: 254425
+      attendance: 3885
+      capacity_pct: 92.77
+      performances: 0
+    - week: "2006-12-03"
+      gross: 31766
+      attendance: 453
+      capacity_pct: 43.27
+      performances: 1
+    - week: "2006-12-10"
+      gross: 232330
+      attendance: 4898
+      capacity_pct: 93.56
+      performances: 1
+    - week: "2006-12-17"
+      gross: 348314
+      attendance: 6733
+      capacity_pct: 91.87
+      performances: 2
+    - week: "2006-12-24"
+      gross: 363712
+      attendance: 6263
+      capacity_pct: 85.46
+      performances: 4
+    - week: "2006-12-31"
+      gross: 619198
+      attendance: 8099
+      capacity_pct: 96.69
+      performances: 8
+    - week: "2007-01-07"
+      gross: 279148
+      attendance: 4043
+      capacity_pct: 96.54
+      performances: 4
+    - week: "2007-01-14"
+      gross: 287282
+      attendance: 4051
+      capacity_pct: 96.73
+      performances: 4
+    - week: "2007-01-21"
+      gross: 299449
+      attendance: 4107
+      capacity_pct: 98.07
+      performances: 4
+    - week: "2007-02-04"
+      gross: 255524
+      attendance: 4923
+      capacity_pct: 94.04
+      performances: 1
+    - week: "2007-02-11"
+      gross: 369977
+      attendance: 6725
+      capacity_pct: 91.76
+      performances: 2
+    - week: "2007-02-18"
+      gross: 398896
+      attendance: 6420
+      capacity_pct: 87.6
+      performances: 3
+    - week: "2007-02-25"
+      gross: 538932
+      attendance: 7926
+      capacity_pct: 94.63
+      performances: 8
+    - week: "2007-03-04"
+      gross: 516380
+      attendance: 7660
+      capacity_pct: 91.45
+      performances: 8
+    - week: "2007-03-11"
+      gross: 530101
+      attendance: 7756
+      capacity_pct: 92.6
+      performances: 8
+    - week: "2007-03-18"
+      gross: 576164
+      attendance: 6720
+      capacity_pct: 91.69
+      performances: 7
+    - week: "2007-03-25"
+      gross: 569335
+      attendance: 6593
+      capacity_pct: 89.96
+      performances: 7
+    - week: "2007-04-01"
+      gross: 550554
+      attendance: 6530
+      capacity_pct: 89.1
+      performances: 7
+    - week: "2007-04-08"
+      gross: 563793
+      attendance: 6716
+      capacity_pct: 91.64
+      performances: 7
+    - week: "2007-04-15"
+      gross: 565301
+      attendance: 6771
+      capacity_pct: 92.39
+      performances: 7
+    - week: "2007-04-22"
+      gross: 573276
+      attendance: 6680
+      capacity_pct: 91.14
+      performances: 7
+    - week: "2007-04-29"
+      gross: 543619
+      attendance: 6609
+      capacity_pct: 90.18
+      performances: 7
+    - week: "2007-05-06"
+      gross: 564505
+      attendance: 6717
+      capacity_pct: 91.65
+      performances: 7
+    - week: "2007-05-13"
+      gross: 539968
+      attendance: 6755
+      capacity_pct: 92.17
+      performances: 7
+wikipedia:
+  title: "The Coast of Utopia"
+  url: "https://en.wikipedia.org/wiki/The_Coast_of_Utopia"
+  pageid: 1730771
+  match_score: 9
+  summary: "The Coast of Utopia is a 2002 trilogy of plays: Voyage, Shipwreck, and Salvage, written by Tom Stoppard with focus on the philosophical debates in pre-revolution Russia between 1833 and 1866. Having won the 2007 Tony Award for Best Play, it ended up becoming the most Tony-winning play of all time in this ceremony, a record it holds to this day. The title comes from a chapter in Avrahm Yarmolinsky's book Road to Revolution: A Century of Russian Radicalism (1959).\nThe trilogy, nine hours in total, premiered with Voyage on 22 June 2002 at the National Theatre's Olivier auditorium in repertory, directed by Trevor Nunn. The openings of Shipwreck and Salvage followed on 8 July, and 19 July, completing its run on 23 November 2002. In 2006, directed by Jack O'Brien, the plays debuted on Broadway at the Vivian Beaumont Theater at Lincoln Center, New York City, where it closed on 13 May 2007 after a combined total of 124 performances.\nThe trilogy has also been performed in Russia; it opened at Moscow's Russian Academic Youth Theatre in October 2007, directed by Alexey Borodin.\nThe trilogy received its Japanese premiere at Theater Cocoon, Bunkamura in Tokyo on 12 September 2009 and completed …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-cast"
   - "no-understudies"
+gaps:
+  - "No cast credits recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Coast of Utopia
 
 *Original play · opened 21 December 2006 at the Vivian Beaumont Theatre, New York*
+
+## Summary
+
+The Coast of Utopia is a 2002 trilogy of plays: Voyage, Shipwreck, and Salvage, written by Tom Stoppard with focus on the philosophical debates in pre-revolution Russia between 1833 and 1866. Having won the 2007 Tony Award for Best Play, it ended up becoming the most Tony-winning play of all time in this ceremony, a record it holds to this day. The title comes from a chapter in Avrahm Yarmolinsky's book Road to Revolution: A Century of Russian Radicalism (1959).
+The trilogy, nine hours in total, premiered with Voyage on 22 June 2002 at the National Theatre's Olivier auditorium in repertory, directed by Trevor Nunn. The openings of Shipwreck and Salvage followed on 8 July, and 19 July, completing its run on 23 November 2002. In 2006, directed by Jack O'Brien, the plays debuted on Broadway at the Vivian Beaumont Theater at Lincoln Center, New York City, where it closed on 13 May 2007 after a combined total of 124 performances.
+The trilogy has also been performed in Russia; it opened at Moscow's Russian Academic Youth Theatre in October 2007, directed by Alexey Borodin.
+The trilogy received its Japanese premiere at Theater Cocoon, Bunkamura in Tokyo on 12 September 2009 and completed …
 
 ## Run
 
@@ -35,8 +259,46 @@ sources:
 | Previewed from | 2006-10-17 |
 | Closed | 2007-05-13 |
 | Performances | unknown |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
+
+## Cast
+
+No cast credits recorded.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -44,19 +306,49 @@ sources:
 | --- | --- |
 | playwright | Tom Stoppard |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 29 |
+| First report | 2006-10-22 |
+| Last report | 2007-05-13 |
+| Total gross | $11,762,335 |
+| Paid attendance | 170,533 |
+| Reported performances | 121 |
+| Average ticket | $68.97 |
+| Average capacity | 91.0% |
+| Best week | 2006-12-31 · $619,198 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-cast`, `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Coast of Utopia](https://en.wikipedia.org/wiki/The_Coast_of_Utopia) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

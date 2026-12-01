@@ -1,30 +1,179 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320476"
 title: "Awake and Sing!"
 slug: "awake-and-sing-1935"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1935-02-19"
-closing_date: "1935-07-27"
-preview_date: null
-performances: 184
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1935-02-19"
+  closing: "1935-07-27"
+counts:
+  previews: null
+  performances: 184
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1935-02-19"
+      end: "1935-07-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Myron Berger"
+      performer: "Art Smith"
+      person_id: "6795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle Morty"
+      performer: "JE Bromberg"
+      person_id: "49887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph Berger"
+      performer: "Jules Garfield"
+      person_id: "60861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moe Axelrod"
+      performer: "Luther Adler"
+      person_id: "70244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacob Berger"
+      performer: "Morris Carnovsky"
+      person_id: "81845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hennie Berger"
+      performer: "Phoebe Brand"
+      person_id: "89957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schlosser"
+      performer: "Roman Bohnen"
+      person_id: "95579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Feinschreiber"
+      performer: "Sanford Meisner"
+      person_id: "98576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie Berger"
+      performer: "Stella Adler"
+      person_id: "101030"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "design"
+      role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+  producers:
+    - role: "producer"
+      name: "Theatre"
+      person_id: "103786"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Awake and Sing!"
+  url: "https://en.wikipedia.org/wiki/Awake_and_Sing%21"
+  pageid: 3951151
+  match_score: 6
+  summary: "Awake and Sing! is a drama play written by American playwright Clifford Odets. The play was initially produced by The Group Theatre in 1935."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Awake and Sing!
 
 *Original play · opened 19 February 1935 at the Belasco Theatre, New York*
+
+## Summary
+
+Awake and Sing! is a drama play written by American playwright Clifford Odets. The play was initially produced by The Group Theatre in 1935.
 
 ## Run
 
@@ -34,8 +183,14 @@ sources:
 | Previewed from | — |
 | Closed | 1935-07-27 |
 | Performances | 184 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +206,15 @@ sources:
 | Schlosser | Roman Bohnen |
 | Uncle Morty | JE Bromberg |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -71,18 +234,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Theatre |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Awake and Sing!](https://en.wikipedia.org/wiki/Awake_and_Sing%21) (CC BY-SA).

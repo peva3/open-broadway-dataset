@@ -1,30 +1,227 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323523"
 title: "Hay Fever"
 slug: "hay-fever-1970"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1970-11-09"
-closing_date: "1970-11-28"
-preview_date: null
-performances: 24
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hayes Theatre"
-  city: "New York"
-  id: "5236"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1970-11-09"
+  closing: "1970-11-28"
+counts:
+  previews: null
+  performances: 24
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hayes Theatre"
+      city: "New York"
+      start: "1970-11-09"
+      end: "1970-11-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Myra Arundel"
+      performer: "Carol Teitel"
+      person_id: "14835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jackie Coryton"
+      performer: "Carole Shelley"
+      person_id: "14880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandy Tyrell"
+      performer: "John Tillinger"
+      person_id: "58682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Bliss"
+      performer: "John Williams"
+      person_id: "58840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon Bliss"
+      performer: "Joseph Hindy"
+      person_id: "59673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jackie Coryton"
+      performer: "Kendall March"
+      person_id: "63259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myra Arundel"
+      performer: "Marian Mercer"
+      person_id: "73227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Greatham"
+      performer: "Michael McGuire"
+      person_id: "78972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Bliss"
+      performer: "Richard Woods"
+      person_id: "93271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sorel Bliss"
+      performer: "Roberta Maxwell"
+      person_id: "95070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon Bliss"
+      performer: "Sam Waterston"
+      person_id: "98226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judith Bliss"
+      performer: "Shirley Booth"
+      person_id: "99891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara"
+      performer: "Sudie Bond"
+      person_id: "101898"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Arthur Siegel"
+      person_id: "7305"
+    - department: "direction"
+      role: "director"
+      name: "Arvin Brown"
+      person_id: "7444"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "hair designer"
+      name: "Ronald De Mann"
+      person_id: "95742"
+  producers:
+    - role: "associate producer"
+      name: "Brandon Maggart"
+      person_id: "12662"
+    - role: "producer"
+      name: "Leonard Sillman"
+      person_id: "66451"
+  crew:
+    - role: "stage manager"
+      name: "Dean McIlnay"
+      person_id: "22578"
+    - role: "production stage manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Hay Fever (play)"
+  url: "https://en.wikipedia.org/wiki/Hay_Fever_%28play%29"
+  pageid: 448860
+  match_score: 8
+  summary: "Hay Fever is a comic play written by Noël Coward in 1924. Its first production was in the West End in 1925 with Marie Tempest as Judith Bliss. A cross between high farce and a comedy of manners, the play is set in an English country house in the 1920s, and deals with the four eccentric members of the Bliss family and their outlandish behaviour when they each invite a guest to spend the weekend. The self-centred behaviour of the hosts finally drives their guests to flee while the Blisses are so engaged in a family row that they do not notice their guests' furtive departure.\nThe play's original production opened in London in 1925 and ran for 337 performances. Coward wrote the piece with Tempest in mind for the central role of Judith. In later productions the part has been played by such actresses as Constance Collier, Edith Evans, Constance Cummings, Rosemary Harris, Judi Dench, Geraldine McEwan and Felicity Kendal. Hay Fever has been continually revived in Britain, the US and elsewhere, and has been adapted frequently for radio and television."
+  plot: "The action is set in the Hall of David Bliss's house at Cookham, Berkshire, by the River Thames."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Hay Fever
 
 *Revival play · opened 09 November 1970 at the Hayes Theatre, New York*
+
+## Summary
+
+Hay Fever is a comic play written by Noël Coward in 1924. Its first production was in the West End in 1925 with Marie Tempest as Judith Bliss. A cross between high farce and a comedy of manners, the play is set in an English country house in the 1920s, and deals with the four eccentric members of the Bliss family and their outlandish behaviour when they each invite a guest to spend the weekend. The self-centred behaviour of the hosts finally drives their guests to flee while the Blisses are so engaged in a family row that they do not notice their guests' furtive departure.
+The play's original production opened in London in 1925 and ran for 337 performances. Coward wrote the piece with Tempest in mind for the central role of Judith. In later productions the part has been played by such actresses as Constance Collier, Edith Evans, Constance Cummings, Rosemary Harris, Judi Dench, Geraldine McEwan and Felicity Kendal. Hay Fever has been continually revived in Britain, the US and elsewhere, and has been adapted frequently for radio and television.
 
 ## Run
 
@@ -34,24 +231,38 @@ sources:
 | Previewed from | — |
 | Closed | 1970-11-28 |
 | Performances | 24 |
-| Theatre | Hayes Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hayes Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Clara | Sudie Bond |
-| David Bliss | John Williams, Richard Woods |
-| Jackie Coryton | Carole Shelley, Kendall March |
+| David Bliss | John Williams |
+| David Bliss | Richard Woods |
+| Jackie Coryton | Carole Shelley |
+| Jackie Coryton | Kendall March |
 | Judith Bliss | Shirley Booth |
-| Myra Arundel | Carol Teitel, Marian Mercer |
+| Myra Arundel | Carol Teitel |
+| Myra Arundel | Marian Mercer |
 | Richard Greatham | Michael McGuire |
 | Sandy Tyrell | John Tillinger |
-| Simon Bliss | Joseph Hindy, Sam Waterston |
+| Simon Bliss | Joseph Hindy |
+| Simon Bliss | Sam Waterston |
 | Sorel Bliss | Roberta Maxwell |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -91,6 +302,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Mortimer Halpern |
 | stage manager | Dean McIlnay |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,17 +316,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Martha Swope |
 | theatre owner / operator | Lester Osterman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The action is set in the Hall of David Bliss's house at Cookham, Berkshire, by the River Thames.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Hay Fever (play)](https://en.wikipedia.org/wiki/Hay_Fever_%28play%29) (CC BY-SA).

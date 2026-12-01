@@ -1,30 +1,167 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322724"
 title: "An Inspector Calls"
 slug: "an-inspector-calls-1947"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1947-10-21"
-closing_date: "1948-01-10"
-preview_date: null
-performances: 95
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1947-10-21"
+  closing: "1948-01-10"
+counts:
+  previews: null
+  performances: 95
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1947-10-21"
+      end: "1948-01-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sybil Birling"
+      performer: "Doris Lloyd"
+      person_id: "24713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gerald Croft"
+      performer: "John Buckmaster"
+      person_id: "56989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eric Birling"
+      performer: "John Merivale"
+      person_id: "58148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Birling"
+      performer: "Melville Cooper"
+      person_id: "78150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edna"
+      performer: "Patricia Marmont"
+      person_id: "87042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheila Birling"
+      performer: "Rene Ray"
+      person_id: "92161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inspector Goole"
+      performer: "Thomas Mitchell"
+      person_id: "104661"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Cedric Hardwicke"
+      person_id: "15686"
+    - department: "design"
+      role: "lighting designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+  producers:
+    - role: "producer"
+      name: "Lassor H Grosberg"
+      person_id: "64840"
+  crew:
+    - role: "stage manager"
+      name: "Frank S Stevens"
+      person_id: "35928"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "An Inspector Calls"
+  url: "https://en.wikipedia.org/wiki/An_Inspector_Calls"
+  pageid: 58888
+  match_score: 4
+  summary: "An Inspector Calls is a modern morality play and drawing room play written by English dramatist J. B. Priestley. It was first performed in the Soviet Union in May 1945 and at the New Theatre in London the following year. It is one of Priestley's best-known works for the stage and is considered to be one of the classics of mid-20th century English theatre. The play's success and reputation were boosted by a successful revival by English director Stephen Daldry for the National Theatre in 1992 and a tour of the UK in 2011–2012.\nThe play is a three-act drama which takes place on a single night in 1912. The play focuses on the prosperous upper-middle-class Birling family, who live in a comfortable home in the fictional town of Brumley, \"an industrial city in the north Midlands.\" The family is visited by a man calling himself Inspector Goole, who questions the family about the suicide of a working-class woman in her mid-twenties. The play is notable amongst students as many British and international schools study it as a prescribed text for the GCSE and IGCSE English Literature courses."
+  plot: "The play is set in 1912 at the Birlings' large home in the fictional industrial town of Brumley. Arthur Birling, a wealthy factory owner, magistrate and local politician, celebrates his daughter Sheila's engagement to Gerald Croft, son of a rival magnate. Also present are Birling's wife Sybil and their son Eric (whose drinking problem the family discreetly ignores). After dinner, Sheila and Sybil leave the dining room to go into the drawing room, while Birling lectures the young men on the importance of self-reliance and looking after one's own, and talks of the bright future that awaits them (which, he believes, will include a knighthood for himself in the next honours list).\nThe evening is interrupted when the maid Edna announces the arrival of a man calling himself Inspector Goole, who explains that earlier that day he had seen the dead body of a young woman named Eva Smith, who had died by drinking disinfectant. He has been given the \"duty\" of investigating her death and the Birlings' involvement in it. He has seen her diary, which mentions members of the Birling family.\nGoole produces a photograph of Smith and shows it to Birling, who confirms that she worked in one of his factories. He reveals he dismissed her for leading a strike action demanding higher wages. Despite acknowledging that he left Smith without a job, Birling denies any responsibility for her death.\nSheila, having been sent by her mother to bring Birling, Eric and Gerald to the drawing room, is shown a photograph of Smith. She explains that once, when she was out shopping with her mother, Sheila saw a dress she liked and tried it on, even though her mother and an assistant thought it was not right for her. Smith, now employed at this shop, also helped with the trying-on. Sheila realised that the dress did not suit her; Smith held the dress against herself, and Sheila could see that it looked much better on her. Seeing Smith smiling at the other assistant, Sheila took umbrage and angrily ordered the manager of the department store to fire her. Sheila's real motivation, which she ashamedly confesses, was the jealousy that she felt towards Smith, perceiving her as prettier than herself. Eric leaves the dining room.\nSybil enters the dining room. The inspector mentions that Smith subsequently used the name Daisy Renton.\n\nGerald is noticeably startled and admits to having met a woman named Daisy Renton in the Palace Bar, where Smith had resorted to prostitution to sustain herself. Seeing that Smith was hungry and struggling to cope financially, and was out of place there, Gerald gave her money and arranged for her to move temporarily into a vacant flat belonging to one of his friends. Gerald reveals that he began a relationship with Smith over the summer but parted with her after a few months. Sheila, disheartened, returns her engagement ring to Gerald, who leaves the house, saying he will return.\nThe inspector turns his attention to Sybil, a patron of a charity that helps women in difficult situations, which Smith, by then pregnant and destitute, had turned to for help, using the name \"Mrs. Birling\". Sybil, seeing this as a deliberate mockery of herself, convinced the committee to deny her a grant. She argued that Smith had been irresponsible and suggested that she find the father and get him to face his responsibilities; Smith said that she had refused to accept any more money from the father once she knew it had been stolen. Despite vigorous cross-examination from the inspector, Sybil denies any wrongdoing. Goole plays his final card, forcing Sybil to lay the blame on the \"drunken young man\" who had got Smith pregnant. It slowly dawns on the rest of the family, except Sybil, that Eric is the young man in question, and \"Mrs. Birling\" was the first name that had come to Smith's mind because he had fathered her child.\n\nEric enters, and after brief questioning from Goole, breaks down and admits responsibility for the pregnancy: he had raped Smith after a …"
+  awards_text: "1993 Laurence Olivier Award for Best Revival (also won Best director for Stephen Daldry, Best Set Designer for Ian MacNeil and Best Actress in a Supporting Role for Barbara Leigh-Hunt as Sybil Birling))\n1994 Drama Desk Award for Outstanding Revival of a Play (also won Outstanding Director of a Play, Outstanding Music in a Play, Outstanding Set Design, Outstanding Lighting Design, Outstanding Special Effects and Outstanding Supporting Actress in a Play (Jane Adams as Sheila Birling))\n1994 Tony Award for Best Revival of a Play (also won Best Director of a Play, Best Lighting and Best Featured Actress in a Play (Jane Adams))"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # An Inspector Calls
 
 *Original play · opened 21 October 1947 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+An Inspector Calls is a modern morality play and drawing room play written by English dramatist J. B. Priestley. It was first performed in the Soviet Union in May 1945 and at the New Theatre in London the following year. It is one of Priestley's best-known works for the stage and is considered to be one of the classics of mid-20th century English theatre. The play's success and reputation were boosted by a successful revival by English director Stephen Daldry for the National Theatre in 1992 and a tour of the UK in 2011–2012.
+The play is a three-act drama which takes place on a single night in 1912. The play focuses on the prosperous upper-middle-class Birling family, who live in a comfortable home in the fictional town of Brumley, "an industrial city in the north Midlands." The family is visited by a man calling himself Inspector Goole, who questions the family about the suicide of a working-class woman in her mid-twenties. The play is notable amongst students as many British and international schools study it as a prescribed text for the GCSE and IGCSE English Literature courses.
 
 ## Run
 
@@ -34,8 +171,14 @@ sources:
 | Previewed from | — |
 | Closed | 1948-01-10 |
 | Performances | 95 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,7 +192,15 @@ sources:
 | Sheila Birling | Rene Ray |
 | Sybil Birling | Doris Lloyd |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -77,6 +228,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Frank S Stevens |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -84,17 +239,43 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | JB Priestley |
 | production assistant | Al Checco |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is set in 1912 at the Birlings' large home in the fictional industrial town of Brumley. Arthur Birling, a wealthy factory owner, magistrate and local politician, celebrates his daughter Sheila's engagement to Gerald Croft, son of a rival magnate. Also present are Birling's wife Sybil and their son Eric (whose drinking problem the family discreetly ignores). After dinner, Sheila and Sybil leave the dining room to go into the drawing room, while Birling lectures the young men on the importance of self-reliance and looking after one's own, and talks of the bright future that awaits them (which, he believes, will include a knighthood for himself in the next honours list).
+The evening is interrupted when the maid Edna announces the arrival of a man calling himself Inspector Goole, who explains that earlier that day he had seen the dead body of a young woman named Eva Smith, who had died by drinking disinfectant. He has been given the "duty" of investigating her death and the Birlings' involvement in it. He has seen her diary, which mentions members of the Birling family.
+Goole produces a photograph of Smith and shows it to Birling, who confirms that she worked in one of his factories. He reveals he dismissed her for leading a strike action demanding higher wages. Despite acknowledging that he left Smith without a job, Birling denies any responsibility for her death.
+Sheila, having been sent by her mother to bring Birling, Eric and Gerald to the drawing room, is shown a photograph of Smith. She explains that once, when she was out shopping with her mother, Sheila saw a dress she liked and tried it on, even though her mother and an assistant thought it was not right for her. Smith, now employed at this shop, also helped with the trying-on. Sheila realised that the dress did not suit her; Smith held the dress against herself, and Sheila could see that it looked much better on her. Seeing Smith smiling at the other assistant, Sheila took umbrage and angrily ordered the manager of the department store to fire her. Sheila's real motivation, which she ashamedly confesses, was the jealousy that she felt towards Smith, perceiving her as prettier than herself. Eric leaves the dining room.
+Sybil enters the dining room. The inspector mentions that Smith subsequently used the name Daisy Renton.
+
+Gerald is noticeably startled and admits to having met a woman named Daisy Renton in the Palace Bar, where Smith had resorted to prostitution to sustain herself. Seeing that Smith was hungry and struggling to cope financially, and was out of place there, Gerald gave her money and arranged for her to move temporarily into a vacant flat belonging to one of his friends. Gerald reveals that he began a relationship with Smith over the summer but parted with her after a few months. Sheila, disheartened, returns her engagement ring to Gerald, who leaves the house, saying he will return.
+The inspector turns his attention to Sybil, a patron of a charity that helps women in difficult situations, which Smith, by then pregnant and destitute, had turned to for help, using the name "Mrs. Birling". Sybil, seeing this as a deliberate mockery of herself, convinced the committee to deny her a grant. She argued that Smith had been irresponsible and suggested that she find the father and get him to face his responsibilities; Smith said that she had refused to accept any more money from the father once she knew it had been stolen. Despite vigorous cross-examination from the inspector, Sybil denies any wrongdoing. Goole plays his final card, forcing Sybil to lay the blame on the "drunken young man" who had got Smith pregnant. It slowly dawns on the rest of the family, except Sybil, that Eric is the young man in question, and "Mrs. Birling" was the first name that had come to Smith's mind because he had fathered her child.
+
+Eric enters, and after brief questioning from Goole, breaks down and admits responsibility for the pregnancy: he had raped Smith after a …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [An Inspector Calls](https://en.wikipedia.org/wiki/An_Inspector_Calls) (CC BY-SA).

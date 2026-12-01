@@ -1,31 +1,356 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2228"
 title: "The Cat and the Fiddle"
 slug: "the-cat-and-the-fiddle-1931"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1931-10-15"
-closing_date: "1932-09-24"
-preview_date: null
-performances: 395
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Globe Theatre"
-  city: "London"
-  id: "5135"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1931-10-15"
+  closing: "1932-09-24"
+counts:
+  previews: null
+  performances: 395
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Globe Theatre"
+        city: "London"
+        start: "1931-10-15"
+        end: "1932-09-24"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Shirley Sheridan"
+      performer: "Bettina Hall"
+      person_id: "10442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angie Sheridan"
+      performer: "Doris Carson"
+      person_id: "24634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Lane"
+      person_id: "25218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alexander Sheridan"
+      performer: "Eddie Foy Jr."
+      person_id: "26731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maizie Gripps"
+      performer: "Flora Le Breton"
+      person_id: "33880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frances Wise"
+      person_id: "34881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chester Biddlesby"
+      performer: "Fred Walton"
+      person_id: "36700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Book Vendor"
+      performer: "George Kirk"
+      person_id: "38970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Waiter"
+      performer: "George Magis"
+      person_id: "39080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pompineau"
+      performer: "George Meader"
+      person_id: "39126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor Florescu"
+      performer: "Georges Metaxa"
+      person_id: "39662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Georgianna Orr"
+      person_id: "39774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clement Daudet"
+      performer: "José Ruben"
+      person_id: "60423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jean Colbert"
+      performer: "Karl Theman"
+      person_id: "61932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Sir George Wilfred Chatterly"
+      performer: "Lawrence Grossmith"
+      person_id: "65305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lisa Guigon"
+      person_id: "67990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claudine"
+      performer: "Lucette Valsy"
+      person_id: "69752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constance Carrington"
+      performer: "Margaret Adams"
+      person_id: "72268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Odette"
+      performer: "Odette Myrtil"
+      person_id: "85672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jean Colbert"
+      performer: "Peter Chambers"
+      person_id: "89064"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Clarence N Sinn"
+      person_id: "18640"
+    - department: "music"
+      role: "orchestrator"
+      name: "Jerome Kern"
+      person_id: "54814"
+    - department: "music"
+      role: "lyricist (french)"
+      name: "Maude Knell"
+      person_id: "76979"
+    - department: "music"
+      role: "bookwriter/lyricist"
+      name: "Otto Harbach"
+      person_id: "86350"
+    - department: "music"
+      role: "conductor"
+      name: "Richard Baravelle"
+      person_id: "92493"
+    - department: "music"
+      role: "musical director"
+      name: "Victor Baravalle"
+      person_id: "107128"
+    - department: "direction"
+      role: "choreographer"
+      name: "Albertina Rasch"
+      person_id: "2325"
+    - department: "direction"
+      role: "director (staging)"
+      name: "José Ruben"
+      person_id: "60423"
+    - department: "direction"
+      role: "technical director"
+      name: "Macklin Megley"
+      person_id: "71209"
+    - department: "design"
+      role: "costume designer"
+      name: "Thomas Dennis Williams"
+      person_id: "104428"
+  producers:
+    - role: "producer (in association with)"
+      name: "Inc. Erlanger Productions"
+      person_id: "31401"
+  crew:
+    - role: "stage manager"
+      name: "Edwin Saulpaugh"
+      person_id: "28575"
+    - role: "assistant stage manager"
+      name: "William Torpey"
+      person_id: "111612"
+  orchestra:
+    - instrument: "flute - saxophone"
+      performer: "Ben Gaskins"
+      person_id: "9186"
+      chair: null
+    - instrument: "1st piano - celeste and others"
+      performer: "Cyril Mockridge"
+      person_id: "20268"
+      chair: null
+    - instrument: "2nd trumpet"
+      performer: "Frank Witriol"
+      person_id: "36100"
+      chair: null
+    - instrument: "bass - tuba"
+      performer: "Henry Cocozza"
+      person_id: "46055"
+      chair: null
+    - instrument: "3rd piano"
+      performer: "Horace Grenell"
+      person_id: "47275"
+      chair: null
+    - instrument: "1st violin"
+      performer: "Josef Gingold"
+      person_id: "59343"
+      chair: null
+    - instrument: "clarinet - bass clarinet - saxophone"
+      performer: "Joseph Colon"
+      person_id: "59495"
+      chair: null
+    - instrument: "cello"
+      performer: "Julian Kahn"
+      person_id: "61081"
+      chair: null
+    - instrument: "oboe - saxophone"
+      performer: "Milton Cassel"
+      person_id: "80061"
+      chair: null
+    - instrument: "3rd trumpet"
+      performer: "Morris Selzer"
+      person_id: "81882"
+      chair: null
+    - instrument: "1st trumpet"
+      performer: "Robert Denti"
+      person_id: "93981"
+      chair: null
+    - instrument: "viola"
+      performer: "Sol Deutsch"
+      person_id: "100460"
+      chair: null
+    - instrument: "2nd violin"
+      performer: "Sylvan Shulman"
+      person_id: "102598"
+      chair: null
+    - instrument: "trombone"
+      performer: "Vincent Grande"
+      person_id: "107428"
+      chair: null
+    - instrument: "2nd piano"
+      performer: "Wendell Keeney"
+      person_id: "109672"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Cat and the Fiddle (musical)"
+  url: "https://en.wikipedia.org/wiki/The_Cat_and_the_Fiddle_%28musical%29"
+  pageid: 13840775
+  match_score: 13
+  summary: "The Cat and the Fiddle is a musical with music by Jerome Kern and book and lyrics by Otto Harbach. The story is about love and conflict between an American popular music composer and a European classical composer. Hit numbers from the show included \"Try to Forget\", \"She Didn't Say Yes\", \"The Breeze Kissed Your Hair\" and \"The Night Was Made for Love.\"\nThe original Broadway production opened on October 15, 1931, and ran for 395 performances, a long run for the time period. A 1932 London production followed at the Palace Theatre. A 1934 film adaptation with a substantially altered storyline starred Jeanette MacDonald and Ramon Novarro."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Cat and the Fiddle
 
 *Original musical · opened 15 October 1931 at the Globe Theatre, London*
+
+## Summary
+
+The Cat and the Fiddle is a musical with music by Jerome Kern and book and lyrics by Otto Harbach. The story is about love and conflict between an American popular music composer and a European classical composer. Hit numbers from the show included "Try to Forget", "She Didn't Say Yes", "The Breeze Kissed Your Hair" and "The Night Was Made for Love."
+The original Broadway production opened on October 15, 1931, and ran for 395 performances, a long run for the time period. A 1932 London production followed at the Palace Theatre. A 1934 film adaptation with a substantially altered storyline starred Jeanette MacDonald and Ramon Novarro.
 
 ## Run
 
@@ -35,8 +360,18 @@ sources:
 | Previewed from | — |
 | Closed | 1932-09-24 |
 | Performances | 395 |
-| Theatre | Globe Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Globe Theatre | London | 1931-10-15 | 1932-09-24 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -50,8 +385,12 @@ sources:
 | Claudine | Lucette Valsy |
 | Clement Daudet | José Ruben |
 | Constance Carrington | Margaret Adams |
-| Ensemble | Dorothy Lane, Frances Wise, Georgianna Orr, Lisa Guigon |
-| Jean Colbert | Karl Theman, Peter Chambers |
+| Ensemble | Dorothy Lane |
+| Ensemble | Frances Wise |
+| Ensemble | Georgianna Orr |
+| Ensemble | Lisa Guigon |
+| Jean Colbert | Karl Theman |
+| Jean Colbert | Peter Chambers |
 | Maizie Gripps | Flora Le Breton |
 | Major Sir George Wilfred Chatterly | Lawrence Grossmith |
 | Odette | Odette Myrtil |
@@ -59,7 +398,11 @@ sources:
 | Shirley Sheridan | Bettina Hall |
 | Victor Florescu | Georges Metaxa |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -129,17 +472,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | concert master | Fredric Fradkin |
 | music contractor | Al Goodman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
-- Listed theatre is in London, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Cat and the Fiddle (musical)](https://en.wikipedia.org/wiki/The_Cat_and_the_Fiddle_%28musical%29) (CC BY-SA).

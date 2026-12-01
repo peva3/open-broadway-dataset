@@ -1,25 +1,476 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317363"
 title: "Jeremiah"
 slug: "jeremiah-1939"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1939-02-03"
-closing_date: null
-preview_date: null
-performances: 35
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Guild Theatre"
-  city: "New York"
-  id: "7024"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1939-02-03"
+  closing: null
+counts:
+  previews: null
+  performances: 35
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Guild Theatre"
+      city: "New York"
+      start: "1939-02-03"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Third Guard"
+      performer: "Alexei Tcherkassky"
+      person_id: "2792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baruch"
+      performer: "Alfred Ryder"
+      person_id: "3046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zedekiah"
+      performer: "Arthur Byron"
+      person_id: "6889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Guard"
+      performer: "Arthur Sachs"
+      person_id: "7282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ahab's Father"
+      performer: "Arthur Villars"
+      person_id: "7364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pashur"
+      performer: "Benedict McQuarrie"
+      person_id: "9363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elder's Niece"
+      performer: "Betty Young"
+      person_id: "10874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Sentry"
+      performer: "Byron McGrath"
+      person_id: "13644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Assyrian Officer"
+      performer: "Byron Russell"
+      person_id: "13654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchant's Nephew"
+      performer: "Cameron Mitchell"
+      person_id: "14050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zephania"
+      performer: "Charles Furcolowe"
+      person_id: "16322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gad"
+      performer: "Charles Jordan"
+      person_id: "16536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nehemiah"
+      performer: "Cornel Wilde"
+      person_id: "19797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Merchant"
+      performer: "David Rosen"
+      person_id: "22211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother"
+      performer: "Effie Shannon"
+      person_id: "28691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leah"
+      performer: "Elizabeth Royce"
+      person_id: "29739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Issacher"
+      performer: "Ernest Rowan"
+      person_id: "31572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elder's Niece's Husband"
+      performer: "George Lee"
+      person_id: "39018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shephan"
+      performer: "George Petrie"
+      person_id: "39242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solom"
+      performer: "Gordon Nelson"
+      person_id: "41329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zebulon"
+      performer: "Hannam Clark"
+      person_id: "43083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Guard"
+      performer: "Harold Hoha"
+      person_id: "43316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hananiah"
+      performer: "Harry Irvine"
+      person_id: "44079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Imre"
+      performer: "Henry Bennett"
+      person_id: "46012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Huckster"
+      performer: "Henry Levin"
+      person_id: "46242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth"
+      performer: "Joan Adrian"
+      person_id: "55809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Elder"
+      performer: "John Hendrick"
+      person_id: "57695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Micha"
+      performer: "John McKee"
+      person_id: "58121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Sentry"
+      performer: "John O'Connor"
+      person_id: "58250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solom's Daughter"
+      performer: "Katharine Bard"
+      person_id: "62151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rebecca"
+      performer: "Katherine Murphy"
+      person_id: "62350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jochebed"
+      performer: "Kathryn Grill"
+      person_id: "62624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uriah's Wife"
+      performer: "Kay Wilt"
+      person_id: "62900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeremiah"
+      performer: "Kent Smith"
+      person_id: "63525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gad's Wife"
+      performer: "Marian Rudley"
+      person_id: "73236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uriah"
+      performer: "Mark Schweid"
+      person_id: "74796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zephania's Wife"
+      performer: "Mary Fischer"
+      person_id: "75766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zilpah"
+      performer: "Mary Perry"
+      person_id: "76175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assyrian Captain"
+      performer: "Mervin Williams"
+      person_id: "78314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joab"
+      performer: "\"ii\" Morgan James"
+      person_id: "81798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Micha's Mother"
+      performer: "Nell Harrison"
+      person_id: "84216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jochebed's Older Son"
+      performer: "Paul Tripp"
+      person_id: "88051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herald"
+      performer: "Philip Lewis"
+      person_id: "89773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abimelech"
+      performer: "Robert Harrison"
+      person_id: "94219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jochebed's Husband"
+      performer: "Robert Malcolm"
+      person_id: "94483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laban"
+      performer: "Robert Thomsen"
+      person_id: "94895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solom's Wife"
+      performer: "Roberta Bellininger"
+      person_id: "95039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nahum"
+      performer: "St Clair Bayfield"
+      person_id: "100724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solom's Son-in-Law"
+      performer: "Theodore Paul"
+      person_id: "104178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aaron"
+      performer: "Tom Morrison"
+      person_id: "105524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jochebed's Young Son"
+      performer: "Vincent J Donehue"
+      person_id: "107437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merchant's Wife"
+      performer: "Virginia Gregori"
+      person_id: "107885"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Chemjo Vinaver"
+      person_id: "17464"
+    - department: "direction"
+      role: "director (staging)"
+      name: "C Worthington Miner"
+      person_id: "13876"
+    - department: "direction"
+      role: "choreographer"
+      name: "Felicia Sorel"
+      person_id: "33588"
+    - department: "design"
+      role: "scenic designer"
+      name: "Harry Horner"
+      person_id: "44060"
+  producers:
+    - role: "producer"
+      name: "Guild"
+      person_id: "103933"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Jeremiah
@@ -34,8 +485,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 35 |
-| Theatre | Guild Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Guild Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -94,7 +551,11 @@ sources:
 | Zephania's Wife | Mary Fischer |
 | Zilpah | Mary Perry |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -121,25 +582,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Guild |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Stefan Zweig |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,25 +1,337 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2850"
 title: "Zoot Suit"
 slug: "zoot-suit-1979"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1979-03-25"
-closing_date: null
-preview_date: null
-performances: 41
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Winter Garden Theatre"
-  city: "New York"
-  id: "7070"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1979-03-25"
+  closing: null
+counts:
+  previews: null
+  performances: 41
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Winter Garden Theatre (Broadway)"
+      city: "New York"
+      start: "1979-03-25"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Enrique Reyna"
+      performer: "Abel Franco"
+      person_id: "580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertha Villareal"
+      performer: "Angela Moya"
+      person_id: "4975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Press"
+      performer: "Arthur Hammer"
+      person_id: "7047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Shearer"
+      performer: "Charles Aidman"
+      person_id: "15885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Reyna"
+      performer: "Daniel Valdez"
+      person_id: "21085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Blue"
+      performer: "Darlene Bryan"
+      person_id: "21293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Dennis Stewart"
+      person_id: "23084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "El Pachuco"
+      performer: "Edward James Olmos"
+      person_id: "28020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guera"
+      performer: "Gela Jacobson"
+      person_id: "37874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Smiley Torres"
+      performer: "Geno Silva"
+      person_id: "38161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blondie"
+      performer: "Helena Andreyko"
+      person_id: "45718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elena Torres"
+      performer: "Julie Carmen"
+      person_id: "61148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Bloomfield"
+      performer: "Karen Hensel"
+      person_id: "61789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manchuka"
+      performer: "Kim Miyori"
+      person_id: "63809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newsboy"
+      performer: "Lee Mathis"
+      person_id: "65668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zooter"
+      performer: "Lewis Whitlock"
+      person_id: "67071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cholo"
+      performer: "Luis Manuel"
+      person_id: "70131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolores Reyna"
+      performer: "Lupe Ontiveros"
+      person_id: "70227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hoba"
+      performer: "Michele Mais"
+      person_id: "79388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rafas"
+      performer: "Miguel Delgado"
+      person_id: "79550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joey Castro"
+      performer: "Mike Gomez"
+      person_id: "79598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy Roberts"
+      performer: "Paul Mace"
+      person_id: "87803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailiff"
+      performer: "Raymond Barry"
+      person_id: "91667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hobo"
+      performer: "Richard Jay Alexander"
+      person_id: "92855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lupe Reyna"
+      performer: "Roberta Delgado Esparza"
+      person_id: "95048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Della Barrios"
+      performer: "Rose Portillo"
+      person_id: "96211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rudy Reyna"
+      performer: "Tony Plana"
+      person_id: "105947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "Vincent Duke Milana"
+      person_id: "107417"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator (additional orchestrations)"
+      name: "Dan Kuramota"
+      person_id: "20679"
+    - department: "music"
+      role: "composer"
+      name: "Daniel Valdez"
+      person_id: "21085"
+    - department: "music"
+      role: "music arranger"
+      name: "Daniel Valdez"
+      person_id: "21085"
+    - department: "direction"
+      role: "assistant director"
+      name: "Jack Bender"
+      person_id: "50073"
+    - department: "direction"
+      role: "director"
+      name: "Luis Valdez"
+      person_id: "70147"
+    - department: "direction"
+      role: "technical director"
+      name: "Robert Routolo"
+      person_id: "94759"
+    - department: "design"
+      role: "sound designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "lighting designer"
+      name: "Dawn Chiang"
+      person_id: "22479"
+    - department: "design"
+      role: "costume designer"
+      name: "Peter J Hall"
+      person_id: "89242"
+    - department: "design"
+      role: "hair designer"
+      name: "Ron De Mann"
+      person_id: "95612"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (in association with)"
+      name: "Lou Adler"
+      person_id: "68862"
+  crew:
+    - role: "production stage manager"
+      name: "Milt Commons"
+      person_id: "80041"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Zoot Suit
@@ -34,8 +346,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 41 |
-| Theatre | Winter Garden Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Winter Garden Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -70,7 +388,11 @@ sources:
 | Tommy Roberts | Paul Mace |
 | Zooter | Lewis Whitlock |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -116,6 +438,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Milt Commons |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -124,18 +450,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Luis Valdez |
 | production associate | Kenneth S Brecher |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,278 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11441"
 title: "Latinologues"
 slug: "latinologues-2005"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2005-10-13"
-closing_date: "2005-12-31"
-preview_date: null
-performances: 93
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hayes Theatre"
-  city: "New York"
-  id: "5236"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2005-10-13"
+  closing: "2005-12-31"
+counts:
+  previews: null
+  performances: 93
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hayes Theatre"
+      city: "New York"
+      start: "2005-10-13"
+      end: "2005-12-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Carlo D'Amore"
+      person_id: "14473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eugenio Derbez"
+      person_id: "32517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ivette Sosa"
+      person_id: "49149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rene Lavan"
+      person_id: "92156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rick Najera"
+      person_id: "93344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Shirley A Rumierk"
+      person_id: "99873"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Cheech Marin"
+      person_id: "17456"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Aaron Sporer"
+      person_id: "505"
+    - department: "design"
+      role: "graphic designer"
+      name: "Claudia Hernandez"
+      person_id: "18842"
+    - department: "design"
+      role: "video designer"
+      name: "Dennis Diamond"
+      person_id: "23028"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Jonathan Solari"
+      person_id: "59202"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "associate video designer"
+      name: "Marc Gamboa"
+      person_id: "72000"
+    - department: "design"
+      role: "sound designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+  producers:
+    - role: "producer (in association with)"
+      name: "AEG Live"
+      person_id: "446"
+    - role: "associate producer"
+      name: "Kevin Benson"
+      person_id: "63590"
+    - role: "producer"
+      name: "Tate Entertainment Group"
+      person_id: "103110"
+  crew:
+    - role: "production stage manager"
+      name: "Arabella Powell"
+      person_id: "6431"
+    - role: "stage manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2005-09-18"
+  last_week: "2006-01-01"
+  weeks: 16
+  total_gross: 1104272
+  total_attendance: 26013
+  total_performances: 93
+  average_ticket: 42.45
+  average_capacity_pct: 34.7
+  best_week: "2006-01-01"
+  best_week_gross: 139812
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2005-09-18"
+      gross: 31790
+      attendance: 621
+      capacity_pct: 13.18
+      performances: 0
+    - week: "2005-09-25"
+      gross: 37715
+      attendance: 780
+      capacity_pct: 16.55
+      performances: 0
+    - week: "2005-10-02"
+      gross: 55896
+      attendance: 1180
+      capacity_pct: 25.04
+      performances: 0
+    - week: "2005-10-09"
+      gross: 65678
+      attendance: 1605
+      capacity_pct: 34.06
+      performances: 0
+    - week: "2005-10-16"
+      gross: 66762
+      attendance: 1510
+      capacity_pct: 32.05
+      performances: 6
+    - week: "2005-10-23"
+      gross: 69643
+      attendance: 1490
+      capacity_pct: 31.62
+      performances: 8
+    - week: "2005-10-30"
+      gross: 72391
+      attendance: 1701
+      capacity_pct: 36.1
+      performances: 8
+    - week: "2005-11-06"
+      gross: 66987
+      attendance: 1587
+      capacity_pct: 33.68
+      performances: 8
+    - week: "2005-11-13"
+      gross: 86739
+      attendance: 2156
+      capacity_pct: 45.76
+      performances: 8
+    - week: "2005-11-20"
+      gross: 82608
+      attendance: 2009
+      capacity_pct: 42.64
+      performances: 8
+    - week: "2005-11-27"
+      gross: 88425
+      attendance: 2149
+      capacity_pct: 45.61
+      performances: 8
+    - week: "2005-12-04"
+      gross: 79859
+      attendance: 1963
+      capacity_pct: 41.66
+      performances: 8
+    - week: "2005-12-11"
+      gross: 64579
+      attendance: 1567
+      capacity_pct: 33.26
+      performances: 8
+    - week: "2005-12-18"
+      gross: 59708
+      attendance: 1443
+      capacity_pct: 30.62
+      performances: 8
+    - week: "2005-12-25"
+      gross: 35680
+      attendance: 881
+      capacity_pct: 21.37
+      performances: 7
+    - week: "2006-01-01"
+      gross: 139812
+      attendance: 3371
+      capacity_pct: 71.54
+      performances: 8
+wikipedia:
+  title: "Latinologues"
+  url: "https://en.wikipedia.org/wiki/Latinologues"
+  pageid: 2864167
+  match_score: 9
+  summary: "Latinologues is a play written by Rick Najera and directed by Cheech Marin. It is structured as a series of monologues that highlights stereotypes about. The long running play has performed throughout the US, including Los Angeles,\nSan Diego, Denver, Miami and Chicago.  Its cast has included Esai Morales, María Conchita Alonso, Fernando Carrillo, Jacob Vargas, and soap actress Cynthia Klitbo.\nIt opened on Broadway at the Helen Hayes Theatre on October 13, 2005.\nThe opening night cast consisted of Eugenio Derbez, Rene Lavan, Rick Najera and Shirley A. Rumierk. Lighting design by Kevin Adams, assisted by Aaron Sporer. Costume Design by Santiago, assisted by Jonathan Solari. The Stage Manager was Arabella Powell.\nLatinologues closed on Broadway on December 31, 2005, after 93 performances and 34 previews."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Latinologues
 
 *Original play · opened 13 October 2005 at the Hayes Theatre, New York*
+
+## Summary
+
+Latinologues is a play written by Rick Najera and directed by Cheech Marin. It is structured as a series of monologues that highlights stereotypes about. The long running play has performed throughout the US, including Los Angeles,
+San Diego, Denver, Miami and Chicago.  Its cast has included Esai Morales, María Conchita Alonso, Fernando Carrillo, Jacob Vargas, and soap actress Cynthia Klitbo.
+It opened on Broadway at the Helen Hayes Theatre on October 13, 2005.
+The opening night cast consisted of Eugenio Derbez, Rene Lavan, Rick Najera and Shirley A. Rumierk. Lighting design by Kevin Adams, assisted by Aaron Sporer. Costume Design by Santiago, assisted by Jonathan Solari. The Stage Manager was Arabella Powell.
+Latinologues closed on Broadway on December 31, 2005, after 93 performances and 34 previews.
 
 ## Run
 
@@ -34,16 +282,35 @@ sources:
 | Previewed from | — |
 | Closed | 2005-12-31 |
 | Performances | 93 |
-| Theatre | Hayes Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hayes Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Carlo D'Amore, Eugenio Derbez, Ivette Sosa, Rene Lavan, Rick Najera, Shirley A Rumierk |
+| Performer | Carlo D'Amore |
+| Performer | Eugenio Derbez |
+| Performer | Ivette Sosa |
+| Performer | Rene Lavan |
+| Performer | Rick Najera |
+| Performer | Shirley A Rumierk |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -82,6 +349,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Arabella Powell |
 | stage manager | Pat Sosnow |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -90,17 +361,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Joan Marcus |
 | theatre owner / operator | Donald Tick |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 16 |
+| First report | 2005-09-18 |
+| Last report | 2006-01-01 |
+| Total gross | $1,104,272 |
+| Paid attendance | 26,013 |
+| Reported performances | 93 |
+| Average ticket | $42.45 |
+| Average capacity | 34.7% |
+| Best week | 2006-01-01 · $139,812 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Latinologues](https://en.wikipedia.org/wiki/Latinologues) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

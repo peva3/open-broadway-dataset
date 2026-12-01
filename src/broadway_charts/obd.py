@@ -63,6 +63,11 @@ class Show:
     pre_broadway: bool
     other_titles: str
     credits: tuple[Credit, ...] = ()
+    discovered: bool = False
+    # Run window reported by a box-office series, used only to match weeks when
+    # the opening date is unknown (discovered runs).
+    box_start: date | None = None
+    box_end: date | None = None
 
     @property
     def opening_year(self) -> int | None:

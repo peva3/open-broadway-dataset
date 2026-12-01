@@ -1,30 +1,236 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324318"
 title: "Present Laughter"
 slug: "present-laughter-1982"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1982-07-15"
-closing_date: "1983-01-02"
-preview_date: null
-performances: 175
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Circle in the Square"
-  city: "New York"
-  id: "5230"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1982-07-15"
+  closing: "1983-01-02"
+counts:
+  previews: null
+  performances: 175
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Circle in the Square (Broadway)"
+      city: "New York"
+      start: "1982-07-15"
+      end: "1983-01-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Miss Erikson"
+      performer: "Bette Henritze"
+      person_id: "10418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joanna Lyppiatt"
+      performer: "Christine Lahti"
+      person_id: "17936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monica Reed"
+      performer: "Dana Ivey"
+      person_id: "20792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morris Dixon"
+      performer: "Edward Conery"
+      person_id: "27780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liz Essendine"
+      performer: "Elizabeth Hubbard"
+      person_id: "29614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Garry Essendine"
+      performer: "George C Scott"
+      person_id: "38473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Saltburn"
+      performer: "Georgine Hall"
+      person_id: "39835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred"
+      performer: "Jerry Mettner"
+      person_id: "54989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred"
+      performer: "Jim Piddock"
+      person_id: "55536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daphne Stillington"
+      performer: "Kate Burton"
+      person_id: "62001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daphne Stillington"
+      performer: "Linda Noble"
+      person_id: "67804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Garry Essendine"
+      performer: "Mart Hulswit"
+      person_id: "75017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roland Maule"
+      performer: "Nathan Lane"
+      person_id: "83930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Lyppiatt"
+      performer: "Richard Woods"
+      person_id: "93271"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "George C Scott"
+      person_id: "38473"
+    - department: "direction"
+      role: "circle in the square public relations director"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "hair designer"
+      name: "Lyn Quiyou"
+      person_id: "70367"
+    - department: "design"
+      role: "scenic designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Duncan Scott"
+      person_id: "25937"
+    - role: "production stage manager"
+      name: "Michael Ritchie"
+      person_id: "79112"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Present Laughter"
+  url: "https://en.wikipedia.org/wiki/Present_Laughter"
+  pageid: 877129
+  match_score: 4
+  summary: "Present Laughter is a comic play written by Noël Coward in 1939, but not produced until 1942, because the Second World War began while it was in rehearsal, and the West End theatres closed. The title is drawn from a song in Shakespeare's Twelfth Night that urges carpe diem (\"present mirth hath present laughter\"). The play has been frequently revived in Britain, the US and beyond.\nThe plot depicts a few days in the life of the successful and self-obsessed light comedy actor Garry Essendine as he prepares to travel for a touring commitment in Africa. Amid a series of events bordering on farce, Garry has to deal with women who want to seduce him, placate both his long-suffering secretary and his wife, cope with a crazed young playwright, and overcome his impending mid-life crisis (he has recently turned forty). The character is a caricature of the author's real-life persona, as Coward acknowledged.\nCoward starred as Garry during the original run, which began with a long provincial tour to accommodate wartime audiences. He reprised the role in the first British revival and later in the United States and Paris. Subsequent productions have featured Albert Finney, Peter O'Toole, Donald …"
+  plot: "All three acts of the play are set in Garry Essendine's London flat. He is a successful West End actor, who has just turned forty."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Present Laughter
 
 *Revival play · opened 15 July 1982 at the Circle in the Square (Broadway), New York*
+
+## Summary
+
+Present Laughter is a comic play written by Noël Coward in 1939, but not produced until 1942, because the Second World War began while it was in rehearsal, and the West End theatres closed. The title is drawn from a song in Shakespeare's Twelfth Night that urges carpe diem ("present mirth hath present laughter"). The play has been frequently revived in Britain, the US and beyond.
+The plot depicts a few days in the life of the successful and self-obsessed light comedy actor Garry Essendine as he prepares to travel for a touring commitment in Africa. Amid a series of events bordering on farce, Garry has to deal with women who want to seduce him, placate both his long-suffering secretary and his wife, cope with a crazed young playwright, and overcome his impending mid-life crisis (he has recently turned forty). The character is a caricature of the author's real-life persona, as Coward acknowledged.
+Coward starred as Garry during the original run, which began with a long provincial tour to accommodate wartime audiences. He reprised the role in the first British revival and later in the United States and Paris. Subsequent productions have featured Albert Finney, Peter O'Toole, Donald …
 
 ## Run
 
@@ -34,16 +240,25 @@ sources:
 | Previewed from | — |
 | Closed | 1983-01-02 |
 | Performances | 175 |
-| Theatre | Circle in the Square (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Circle in the Square (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Daphne Stillington | Kate Burton, Linda Noble |
-| Fred | Jerry Mettner, Jim Piddock |
-| Garry Essendine | George C Scott, Mart Hulswit |
+| Daphne Stillington | Kate Burton |
+| Daphne Stillington | Linda Noble |
+| Fred | Jerry Mettner |
+| Fred | Jim Piddock |
+| Garry Essendine | George C Scott |
+| Garry Essendine | Mart Hulswit |
 | Henry Lyppiatt | Richard Woods |
 | Joanna Lyppiatt | Christine Lahti |
 | Lady Saltburn | Georgine Hall |
@@ -53,7 +268,15 @@ sources:
 | Morris Dixon | Edward Conery |
 | Roland Maule | Nathan Lane |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,6 +310,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Michael Ritchie |
 | stage manager | Duncan Scott |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -94,17 +321,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Noel Coward |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+All three acts of the play are set in Garry Essendine's London flat. He is a successful West End actor, who has just turned forty.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Present Laughter](https://en.wikipedia.org/wiki/Present_Laughter) (CC BY-SA).

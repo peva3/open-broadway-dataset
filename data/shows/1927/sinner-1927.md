@@ -1,25 +1,173 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316517"
 title: "Sinner"
 slug: "sinner-1927"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1927-02-07"
-closing_date: null
-preview_date: null
-performances: 128
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Klaw Theatre"
-  city: "New York"
-  id: "7324"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-02-07"
+  closing: null
+counts:
+  previews: null
+  performances: 128
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Klaw Theatre"
+      city: "New York"
+      start: "1927-02-07"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Tom Page"
+      performer: "Alan Dinehart"
+      person_id: "1800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cynthia Pemberton"
+      performer: "Claiborne Foster"
+      person_id: "18311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ebenezer Standish"
+      performer: "Daniel Kelly"
+      person_id: "20966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Lawrence"
+      performer: "Geoffrey Harwood"
+      person_id: "38196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy La Farge"
+      performer: "Hugh Huntley"
+      person_id: "47679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. John Pemberton, Sr."
+      performer: "Merle Maddern"
+      person_id: "78269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Pemberton, Jr."
+      performer: "Ray Walburn"
+      person_id: "91645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Pemberton, Sr."
+      performer: "Richard Temple"
+      person_id: "93190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Estelle Pemberton"
+      performer: "Vera Allen"
+      person_id: "106819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Watkins"
+      performer: "William Stone"
+      person_id: "111543"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Alan Dinehart"
+      person_id: "1800"
+  producers:
+    - role: "producer"
+      name: "Richard Herndon"
+      person_id: "92815"
+    - role: "producer (by arrangement with)"
+      name: "W Herbert Adams"
+      person_id: "108476"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Sinner
@@ -34,8 +182,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 128 |
-| Theatre | Klaw Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Klaw Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,13 +206,25 @@ sources:
 | Tom Page | Alan Dinehart |
 | Watkins | William Stone |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
 | director (staging) | Alan Dinehart |
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -67,25 +233,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Richard Herndon |
 | producer (by arrangement with) | W Herbert Adams |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Thompson Buchanan |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

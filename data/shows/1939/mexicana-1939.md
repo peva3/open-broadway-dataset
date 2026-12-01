@@ -1,25 +1,438 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2366"
 title: "Mexicana"
 slug: "mexicana-1939"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1939-04-21"
-closing_date: null
-preview_date: null
-performances: 35
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "46th Street Theatre"
-  city: "New York"
-  id: "6906"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1939-04-21"
+  closing: null
+counts:
+  previews: null
+  performances: 35
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "46th Street Theatre"
+      city: "New York"
+      start: "1939-04-21"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Composer"
+      performer: "Alfonso Esparza Oteo"
+      person_id: "2841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Amparo Arozamena"
+      person_id: "4322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scene/Costume Designer"
+      performer: "Augustin Lazo"
+      person_id: "7715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Beatriz Ramos"
+      person_id: "8934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Composer"
+      performer: "Blas Galindo"
+      person_id: "11892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Composer"
+      performer: "Candelario Huizar"
+      person_id: "14125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carlos Backman"
+      person_id: "14493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scene/Costume Designer"
+      performer: "Carlos Merida"
+      person_id: "14521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scene/Costume Designer"
+      performer: "Carlos Orozco"
+      person_id: "14527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carmen Molina"
+      person_id: "14634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Author"
+      performer: "Celestino Gorostiza"
+      person_id: "15712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Chucha Camacho"
+      person_id: "18200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Consuelo Solorzano"
+      person_id: "19644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Cuates Castilla"
+      person_id: "20085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choreographer"
+      performer: "Dick Schreurs"
+      person_id: "23521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eduardo Moncada"
+      person_id: "27624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Enrique Pastor"
+      person_id: "31066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eva Perez Caro"
+      person_id: "32659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scene/Costume Designer"
+      performer: "Gabriel Fernandez Ledesma"
+      person_id: "37433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commentator"
+      performer: "Graziella Parraga"
+      person_id: "41863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gustavo Aponte"
+      person_id: "42289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choreographer"
+      performer: "Jose Fernandez"
+      person_id: "59305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Composer"
+      performer: "Jose Rolon"
+      person_id: "59321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Composer"
+      performer: "Jose Zabre Marroquin"
+      person_id: "59337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Juan Luis Tapia"
+      person_id: "60592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Author"
+      performer: "Julio Bracho"
+      person_id: "61314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scene/Costume Designer"
+      performer: "Julio Castellanos"
+      person_id: "61316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lila Kiwa"
+      person_id: "67202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Composer"
+      performer: "Luis Sandi"
+      person_id: "70144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scene/Costume Designer"
+      performer: "Manuel Fontanels"
+      person_id: "71915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Maria Luisa Lopez"
+      person_id: "73112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marissa Flores"
+      person_id: "74277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Author"
+      performer: "Miguel Barveiller"
+      person_id: "79546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Author"
+      performer: "Octavio Barreda"
+      person_id: "85657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conductor"
+      performer: "Paul Baron"
+      person_id: "87444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choreographer"
+      performer: "Rafael Diaz"
+      person_id: "90939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rafael Gutierrez"
+      person_id: "90941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Author"
+      performer: "Rafael Munoz"
+      person_id: "90947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rosita Rios"
+      person_id: "96357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Composer"
+      performer: "Silvestre Revueltas"
+      person_id: "100244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Nacional Trio"
+      person_id: "103849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tito Coral"
+      person_id: "105167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Trio Lina"
+      person_id: "106177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Victor Novaro"
+      person_id: "107215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Vincente Gomez"
+      person_id: "107490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Author"
+      performer: "Xavier Villaurrutia"
+      person_id: "112184"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Celestino Gorostiza"
+      person_id: "15712"
+    - department: "direction"
+      role: "choreographer"
+      name: "Gluck Sandor"
+      person_id: "41175"
+    - department: "design"
+      role: "costume designer"
+      name: "Augustin Lazo"
+      person_id: "7715"
+    - department: "design"
+      role: "scenic designer"
+      name: "Julio Castellanos"
+      person_id: "61316"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Mexicana
@@ -34,22 +447,76 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 35 |
-| Theatre | 46th Street Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | 46th Street Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Author | Celestino Gorostiza, Julio Bracho, Miguel Barveiller, Octavio Barreda, Rafael Munoz, Xavier Villaurrutia |
-| Choreographer | Dick Schreurs, Jose Fernandez, Rafael Diaz |
+| Author | Xavier Villaurrutia |
+| Author | Celestino Gorostiza |
+| Author | Julio Bracho |
+| Author | Miguel Barveiller |
+| Author | Octavio Barreda |
+| Author | Rafael Munoz |
+| Choreographer | Dick Schreurs |
+| Choreographer | Jose Fernandez |
+| Choreographer | Rafael Diaz |
 | Commentator | Graziella Parraga |
-| Composer | Alfonso Esparza Oteo, Blas Galindo, Candelario Huizar, Jose Rolon, Jose Zabre Marroquin, Luis Sandi, Silvestre Revueltas |
+| Composer | Silvestre Revueltas |
+| Composer | Blas Galindo |
+| Composer | Candelario Huizar |
+| Composer | Alfonso Esparza Oteo |
+| Composer | Jose Rolon |
+| Composer | Jose Zabre Marroquin |
+| Composer | Luis Sandi |
 | Conductor | Paul Baron |
-| Performer | Amparo Arozamena, Beatriz Ramos, Carlos Backman, Carmen Molina, Chucha Camacho, Consuelo Solorzano, Cuates Castilla, Eduardo Moncada, Enrique Pastor, Eva Perez Caro, Gustavo Aponte, Juan Luis Tapia, Lila Kiwa, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Maria Luisa Lopez, Marissa Flores, Rafael Gutierrez, Rosita Rios, The Nacional Trio, Tito Coral, Trio Lina, Victor Novaro, Vincente Gomez |
-| Scene/Costume Designer | Augustin Lazo, Carlos Merida, Carlos Orozco, Gabriel Fernandez Ledesma, Julio Castellanos, Manuel Fontanels |
+| Performer | The Nacional Trio |
+| Performer | Tito Coral |
+| Performer | Trio Lina |
+| Performer | Victor Novaro |
+| Performer | Vincente Gomez |
+| Performer | Carlos Backman |
+| Performer | Carmen Molina |
+| Performer | Chucha Camacho |
+| Performer | Consuelo Solorzano |
+| Performer | Cuates Castilla |
+| Performer | Eduardo Moncada |
+| Performer | Enrique Pastor |
+| Performer | Eva Perez Caro |
+| Performer | Gustavo Aponte |
+| Performer | Amparo Arozamena |
+| Performer | Juan Luis Tapia |
+| Performer | Lila Kiwa |
+| Performer | Maria Luisa Lopez |
+| Performer | Marissa Flores |
+| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | Beatriz Ramos |
+| Performer | Rafael Gutierrez |
+| Performer | Rosita Rios |
+| Scene/Costume Designer | Carlos Merida |
+| Scene/Costume Designer | Carlos Orozco |
+| Scene/Costume Designer | Gabriel Fernandez Ledesma |
+| Scene/Costume Designer | Julio Castellanos |
+| Scene/Costume Designer | Manuel Fontanels |
+| Scene/Costume Designer | Augustin Lazo |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -65,19 +532,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | costume designer | Augustin Lazo |
 | scenic designer | Julio Castellanos |
 
-## Data gaps
+## Producing and Management
 
-- No preview date recorded.
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

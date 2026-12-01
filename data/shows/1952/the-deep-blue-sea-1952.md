@@ -1,30 +1,177 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322833"
 title: "The Deep Blue Sea"
 slug: "the-deep-blue-sea-1952"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1952-11-05"
-closing_date: "1953-02-28"
-preview_date: null
-performances: 132
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1952-11-05"
+  closing: "1953-02-28"
+counts:
+  previews: null
+  performances: 132
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1952-11-05"
+      end: "1953-02-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "William Collyer"
+      performer: "Alan Webb"
+      person_id: "1955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Elton"
+      performer: "Betty Sinclair"
+      person_id: "10814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jackie Jackson"
+      performer: "Felix Deebank"
+      person_id: "33607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Miller"
+      performer: "Herbert Berghof"
+      person_id: "46528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederick Page"
+      performer: "James Hanley"
+      person_id: "51617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philip Welch"
+      performer: "John Merivale"
+      person_id: "58148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hester Collyer"
+      performer: "Margaret Sullavan"
+      person_id: "72675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Welch"
+      performer: "Stella Andrew"
+      person_id: "101032"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Frith Banbury"
+      person_id: "37188"
+    - department: "design"
+      role: "scenic designer"
+      name: "Charles Elson"
+      person_id: "16252"
+  producers:
+    - role: "producer"
+      name: "John C Wilson"
+      person_id: "57054"
+  crew:
+    - role: "assistant stage manager"
+      name: "Henry Beckman"
+      person_id: "46008"
+    - role: "stage manager"
+      name: "William Chambers"
+      person_id: "110378"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Deep Blue Sea (play)"
+  url: "https://en.wikipedia.org/wiki/The_Deep_Blue_Sea_%28play%29"
+  pageid: 306161
+  match_score: 13
+  summary: "The Deep Blue Sea is a British stage play by Terence Rattigan from 1952.  Rattigan based his story and characters in part on his secret relationship with Kenny Morgan, and the aftermath of the end of their relationship.  The play was first performed in London on 6 March 1952, directed by Frith Banbury, and won praise for actress Peggy Ashcroft, who co-starred with Kenneth More.  In the US, the Plymouth Theater staged the play in October 1952, with Margaret Sullavan.   The play with Sullavan subsequently transferred to Broadway, with its Broadway premiere on 5 November 1953, and running for 132 performances.\nPrior to Rattigan's coding of his relationship with Morgan into the heterosexual relationship between Hester and Freddie, his first draft of the play more specifically treated the relationship between the lead characters as a homosexual relationship. It also hinted that the reason for the striking off of Miller, the ex-doctor in the play, from the medical register was Miller's homosexuality."
+  plot: "Taking place over the course of one day, the play begins with the discovery of Hester Collyer in her flat by her neighbours, after Hester has failed in an attempt to take her own life by gassing herself.  In flashback, sometime before, Hester left her husband, Sir William Collyer, a respectable High Court judge, for Freddie Page, a semi-alcoholic former RAF pilot. Their relationship was physical and passionate, but his ardour eventually cooled, leaving her emotionally stranded and desperate. Initially unemployed, Freddie eventually takes a post in South America. The aftershocks of her attempted suicide unravel even the remnants of this relationship.  \nBy the end of the day, Hester is brought to a hard decision to live, partly through the intercession of another resident of the tenement house, Mr. Miller, an ex-doctor who has been struck off the register for an undisclosed reason. These two outcasts find a curious kinship."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Deep Blue Sea
 
 *Original play · opened 05 November 1952 at the Morosco Theatre, New York*
+
+## Summary
+
+The Deep Blue Sea is a British stage play by Terence Rattigan from 1952.  Rattigan based his story and characters in part on his secret relationship with Kenny Morgan, and the aftermath of the end of their relationship.  The play was first performed in London on 6 March 1952, directed by Frith Banbury, and won praise for actress Peggy Ashcroft, who co-starred with Kenneth More.  In the US, the Plymouth Theater staged the play in October 1952, with Margaret Sullavan.   The play with Sullavan subsequently transferred to Broadway, with its Broadway premiere on 5 November 1953, and running for 132 performances.
+Prior to Rattigan's coding of his relationship with Morgan into the heterosexual relationship between Hester and Freddie, his first draft of the play more specifically treated the relationship between the lead characters as a homosexual relationship. It also hinted that the reason for the striking off of Miller, the ex-doctor in the play, from the medical register was Miller's homosexuality.
 
 ## Run
 
@@ -34,8 +181,14 @@ sources:
 | Previewed from | — |
 | Closed | 1953-02-28 |
 | Performances | 132 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +203,15 @@ sources:
 | Philip Welch | John Merivale |
 | William Collyer | Alan Webb |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,6 +240,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Henry Beckman |
 | stage manager | William Chambers |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -87,17 +252,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production assistant | William Clow |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Taking place over the course of one day, the play begins with the discovery of Hester Collyer in her flat by her neighbours, after Hester has failed in an attempt to take her own life by gassing herself.  In flashback, sometime before, Hester left her husband, Sir William Collyer, a respectable High Court judge, for Freddie Page, a semi-alcoholic former RAF pilot. Their relationship was physical and passionate, but his ardour eventually cooled, leaving her emotionally stranded and desperate. Initially unemployed, Freddie eventually takes a post in South America. The aftershocks of her attempted suicide unravel even the remnants of this relationship.  
+By the end of the day, Hester is brought to a hard decision to live, partly through the intercession of another resident of the tenement house, Mr. Miller, an ex-doctor who has been struck off the register for an undisclosed reason. These two outcasts find a curious kinship.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Deep Blue Sea (play)](https://en.wikipedia.org/wiki/The_Deep_Blue_Sea_%28play%29) (CC BY-SA).

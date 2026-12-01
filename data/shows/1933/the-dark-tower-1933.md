@@ -1,30 +1,220 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318328"
 title: "The Dark Tower"
 slug: "the-dark-tower-1933"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1933-11-25"
-closing_date: null
-preview_date: null
-performances: 57
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1933-11-25"
+  closing: null
+counts:
+  previews: null
+  performances: 57
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1933-11-25"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Max Sarnoff"
+      performer: "Anton Stengel"
+      person_id: "6333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Damon Wells"
+      performer: "Basil Sydney"
+      person_id: "8683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patsy Dowling"
+      performer: "Beatrice Blinn"
+      person_id: "8746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Taxi Driver"
+      performer: "Charles Romano"
+      person_id: "16910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanley Vance"
+      performer: "Ernest Milton"
+      person_id: "31548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barry Jones"
+      performer: "John Griggs"
+      person_id: "57595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Kendall"
+      performer: "John T Doyle"
+      person_id: "58638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daphne Martin"
+      performer: "Leona Maricle"
+      person_id: "66311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessica Wells"
+      performer: "Margalo Gillmore"
+      person_id: "72266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha Temple"
+      performer: "Margaret Dale"
+      person_id: "72361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hattie"
+      performer: "Margaret Hamilton"
+      person_id: "72447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Curtis"
+      performer: "Porter Hall"
+      person_id: "90348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Weston"
+      performer: "William Harrigan"
+      person_id: "110814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellboy"
+      performer: "William MacFadden"
+      person_id: "111110"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Alexander Woollcott"
+      person_id: "2725"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+  crew:
+    - role: "stage manager"
+      name: "William MacFadden"
+      person_id: "111110"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Dark Tower (play)"
+  url: "https://en.wikipedia.org/wiki/The_Dark_Tower_%28play%29"
+  pageid: 19756072
+  match_score: 10
+  summary: "The Dark Tower is a mystery drama by George S. Kaufman and Alexander Woollcott, first produced in 1933.\nThe play was later adapted for the Warner Bros. film The Man with Two Faces (1934) starring Mary Astor, Louis Calhern, and Edward G. Robinson. In 1943, Warners remade the film in England as The Dark Tower with Ben Lyon and Anne Crawford.\nIn January 1938, the future President of the United States Richard Nixon was cast in the Whittier Community Players production of this play. He was cast opposite a high school teacher named Thelma \"Pat\" Ryan, whom he would later marry.\nA half-hour radio adaptation, starring Orson Welles, was broadcast on Suspense! radio program on May 4, 1944."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Dark Tower
 
 *Original play · opened 25 November 1933 at the Morosco Theatre, New York*
+
+## Summary
+
+The Dark Tower is a mystery drama by George S. Kaufman and Alexander Woollcott, first produced in 1933.
+The play was later adapted for the Warner Bros. film The Man with Two Faces (1934) starring Mary Astor, Louis Calhern, and Edward G. Robinson. In 1943, Warners remade the film in England as The Dark Tower with Ben Lyon and Anne Crawford.
+In January 1938, the future President of the United States Richard Nixon was cast in the Whittier Community Players production of this play. He was cast opposite a high school teacher named Thelma "Pat" Ryan, whom he would later marry.
+A half-hour radio adaptation, starring Orson Welles, was broadcast on Suspense! radio program on May 4, 1944.
 
 ## Run
 
@@ -34,8 +224,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 57 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +252,15 @@ sources:
 | Taxi Driver | Charles Romano |
 | William Curtis | Porter Hall |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,6 +287,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | William MacFadden |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -90,18 +298,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Alexander Woollcott |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Dark Tower (play)](https://en.wikipedia.org/wiki/The_Dark_Tower_%28play%29) (CC BY-SA).

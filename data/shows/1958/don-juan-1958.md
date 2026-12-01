@@ -1,30 +1,224 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321334"
 title: "Don Juan"
 slug: "don-juan-1958"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1958-10-28"
-closing_date: "1958-11-02"
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1958-10-28"
+  closing: "1958-11-02"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "1958-10-28"
+      end: "1958-11-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "La Violette"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ragotin"
+      performer: "Andre Schlesser"
+      person_id: "4554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sganarelle"
+      performer: "Daniel Sorano"
+      person_id: "21062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gusman"
+      performer: "Georges Riquier"
+      person_id: "39665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Luis"
+      performer: "Georges Wilson"
+      person_id: "39672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Carlos"
+      performer: "Jean Topart"
+      person_id: "53778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Juan"
+      performer: "Jean Vilar"
+      person_id: "53789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "M. Dimanche"
+      performer: "Jean Paul Moulinot"
+      person_id: "53838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pierrot"
+      performer: "Jean Pierre Darras"
+      person_id: "53843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dona Elvira"
+      performer: "Monique Chaumette"
+      person_id: "81673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commander"
+      performer: "Philippe Noiret"
+      person_id: "89891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Alonso"
+      performer: "Roger Mollien"
+      person_id: "95430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matherine"
+      performer: "Simone Bouchateau"
+      person_id: "100312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte"
+      performer: "Zanie Campan"
+      person_id: "112520"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Maurice Jarre"
+      person_id: "77171"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Jean Vilar"
+      person_id: "53789"
+    - department: "design"
+      role: "costume designer"
+      name: "Leon Gischia"
+      person_id: "66211"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "S Hurok"
+      person_id: "97617"
+  crew:
+    - role: "stage manager"
+      name: "Gene Perlowin"
+      person_id: "38015"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Don Juan"
+  url: "https://en.wikipedia.org/wiki/Don_Juan"
+  pageid: 252113
+  match_score: 4
+  summary: "Don Juan (Spanish: [doŋ ˈxwan]), also known as Don Giovanni (Italian), is a legendary fictional Spanish libertine who devotes his life to seducing women. \nThe original version of the story of Don Juan appears in the 1630 play El burlador de Sevilla y convidado de piedra (The Trickster of Seville and the Stone Guest) by Tirso de Molina. The play includes most of the elements found and later adapted in subsequent works, including the setting (Seville), the characters (Don Juan, his servant, his love interest, and her father, whom he kills), moralistic themes (honor, violence and seduction, vice and retribution), and the dramatic, supernatural ending in which Don Juan dines with and is then dragged down to hell by the stone statue of the father he had previously slain. Tirso de Molina's play was subsequently adapted into numerous plays and poems, of which the most famous include a 1665 play, Dom Juan, by Molière; a 1787 opera, Don Giovanni, with music by Mozart and a libretto by Lorenzo da Ponte largely adapting Tirso de Molina's play; a satirical and epic poem, Don Juan, by Lord Byron; and Don Juan Tenorio, a romantic play by José Zorrilla.\nBy linguistic extension, from the name of …"
+  plot: "There have been many versions of the Don Juan story, but the basic outline remains the same: Don Juan is a wealthy Andalusian libertine who devotes his life to seducing women. He takes great pride in his ability to seduce women of all ages and stations in life, and he often disguises himself and assumes other identities in order to seduce women. The aphorism that Don Juan lives by is: \"Tan largo me lo fiáis\" (translated as \"What a long term you are giving me!\"). This is his way of indicating that he is young and that death is still distant—he thinks he has plenty of time to repent later for his sins.\nHis life is also punctuated with violence and gambling, and in most versions he kills a man: Don Gonzalo (the Commendatore), the father of Doña Ana, a girl he has seduced. This murder leads to the famous \"last supper\" scene, where Don Juan invites a statue of Don Gonzalo to dinner. There are different versions of the outcome: in some versions Don Juan dies, having been denied salvation by God; in other versions he willingly goes to Hell, having refused to repent; in some versions Don Juan asks for and receives a divine pardon."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Don Juan
 
 *Original play · opened 28 October 1958 at the Broadway Theatre (Broadway), New York*
+
+## Summary
+
+Don Juan (Spanish: [doŋ ˈxwan]), also known as Don Giovanni (Italian), is a legendary fictional Spanish libertine who devotes his life to seducing women. 
+The original version of the story of Don Juan appears in the 1630 play El burlador de Sevilla y convidado de piedra (The Trickster of Seville and the Stone Guest) by Tirso de Molina. The play includes most of the elements found and later adapted in subsequent works, including the setting (Seville), the characters (Don Juan, his servant, his love interest, and her father, whom he kills), moralistic themes (honor, violence and seduction, vice and retribution), and the dramatic, supernatural ending in which Don Juan dines with and is then dragged down to hell by the stone statue of the father he had previously slain. Tirso de Molina's play was subsequently adapted into numerous plays and poems, of which the most famous include a 1665 play, Dom Juan, by Molière; a 1787 opera, Don Giovanni, with music by Mozart and a libretto by Lorenzo da Ponte largely adapting Tirso de Molina's play; a satirical and epic poem, Don Juan, by Lord Byron; and Don Juan Tenorio, a romantic play by José Zorrilla.
+By linguistic extension, from the name of …
 
 ## Run
 
@@ -34,8 +228,14 @@ sources:
 | Previewed from | — |
 | Closed | 1958-11-02 |
 | Performances | 4 |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +256,11 @@ sources:
 | Ragotin | Andre Schlesser |
 | Sganarelle | Daniel Sorano |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -91,23 +295,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Gene Perlowin |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Molière |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+There have been many versions of the Don Juan story, but the basic outline remains the same: Don Juan is a wealthy Andalusian libertine who devotes his life to seducing women. He takes great pride in his ability to seduce women of all ages and stations in life, and he often disguises himself and assumes other identities in order to seduce women. The aphorism that Don Juan lives by is: "Tan largo me lo fiáis" (translated as "What a long term you are giving me!"). This is his way of indicating that he is young and that death is still distant—he thinks he has plenty of time to repent later for his sins.
+His life is also punctuated with violence and gambling, and in most versions he kills a man: Don Gonzalo (the Commendatore), the father of Doña Ana, a girl he has seduced. This murder leads to the famous "last supper" scene, where Don Juan invites a statue of Don Gonzalo to dinner. There are different versions of the outcome: in some versions Don Juan dies, having been denied salvation by God; in other versions he willingly goes to Hell, having refused to repent; in some versions Don Juan asks for and receives a divine pardon.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Don Juan](https://en.wikipedia.org/wiki/Don_Juan) (CC BY-SA).

@@ -1,30 +1,237 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322779"
 title: "Daphne Laureola"
 slug: "daphne-laureola-1950"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1950-09-18"
-closing_date: "1950-11-04"
-preview_date: null
-performances: 56
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1950-09-18"
+  closing: "1950-11-04"
+counts:
+  previews: null
+  performances: 56
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1950-09-18"
+      end: "1950-11-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Bob Kentish"
+      performer: "Alexander Harris"
+      person_id: "2637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Joseph Pitts"
+      performer: "Cecil Parker"
+      person_id: "15611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Pitts"
+      performer: "Edith Evans"
+      person_id: "27058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Willis"
+      performer: "Eileen O'Hara"
+      person_id: "28793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bored Woman"
+      performer: "\"ii\" Elizabeth Ashley"
+      person_id: "29489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Gooch"
+      performer: "Ernest Jay"
+      person_id: "31522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bored Man"
+      performer: "Ireland Wood"
+      person_id: "48380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernest Piaste"
+      performer: "John Van Dreelen"
+      person_id: "58723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maisie MacArthur"
+      performer: "Joyce Linden"
+      person_id: "60529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Watson"
+      performer: "Mark Stone"
+      person_id: "74811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "Martin Miller"
+      person_id: "75321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vincent"
+      performer: "Peter Williams"
+      person_id: "89481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill WishforTh"
+      performer: "Robin Lloyd"
+      person_id: "95152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Manager of Le Toit aux Porcs"
+      performer: "Terence Owen"
+      person_id: "103425"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Alexander Haas"
+      person_id: "2634"
+    - department: "direction"
+      role: "director"
+      name: "Murray MacDonald"
+      person_id: "83048"
+    - department: "design"
+      role: "hair designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "scenic designer"
+      name: "Roger Ramsdell"
+      person_id: "95453"
+  producers:
+    - role: "producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - role: "producer (in association with)"
+      name: "Laurence Olivier"
+      person_id: "65137"
+  crew:
+    - role: "assistant stage manager"
+      name: "Anne Stevenson"
+      person_id: "5921"
+    - role: "production stage manager"
+      name: "George Desmond"
+      person_id: "38601"
+    - role: "stage manager"
+      name: "Terence Owen"
+      person_id: "103425"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Daphne Laureola"
+  url: "https://en.wikipedia.org/wiki/Daphne_Laureola"
+  pageid: 34681512
+  match_score: 4
+  summary: "Daphne Laureola is a comic play by James Bridie about a young Polish refugee's infatuation with a middle-aged English woman. 'Egalitarianism is at the heart of this vision, but idealism may be just a liability.'"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Daphne Laureola
 
 *Original play · opened 18 September 1950 at the Music Box Theatre, New York*
+
+## Summary
+
+Daphne Laureola is a comic play by James Bridie about a young Polish refugee's infatuation with a middle-aged English woman. 'Egalitarianism is at the heart of this vision, but idealism may be just a liability.'
 
 ## Run
 
@@ -34,8 +241,14 @@ sources:
 | Previewed from | — |
 | Closed | 1950-11-04 |
 | Performances | 56 |
-| Theatre | Music Box Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +269,11 @@ sources:
 | The Manager of Le Toit aux Porcs | Terence Owen |
 | Vincent | Peter Williams |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -96,6 +313,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | George Desmond |
 | stage manager | Terence Owen |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -103,17 +324,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | James Bridie |
 | theatre owner / operator | Lee Shubert |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Daphne Laureola](https://en.wikipedia.org/wiki/Daphne_Laureola) (CC BY-SA).

@@ -1,30 +1,169 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11521"
 title: "Hedda Gabler"
 slug: "hedda-gabler-1971"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1971-02-17"
-closing_date: "1971-06-19"
-preview_date: null
-performances: 56
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Playhouse Theatre"
-  city: "New York"
-  id: "5301"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1971-02-17"
+  closing: "1971-06-19"
+counts:
+  previews: null
+  performances: 56
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Playhouse Theatre"
+      city: "New York"
+      start: "1971-02-17"
+      end: "1971-06-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Hedda Tesman"
+      performer: "Claire Bloom"
+      person_id: "18322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eilert Lovborg"
+      performer: "Donald Madden"
+      person_id: "24315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertha"
+      performer: "Eda Reiss Merin"
+      person_id: "26668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Julia Tesman"
+      performer: "Kate Wilkinson"
+      person_id: "62141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thea Elvsted"
+      performer: "Patricia Elliott"
+      person_id: "86973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Brack"
+      performer: "Robert Gerringer"
+      person_id: "94146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Tesman"
+      performer: "Roy Shuman"
+      person_id: "96632"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Patrick Garland"
+      person_id: "87179"
+    - department: "design"
+      role: "lighting designer"
+      name: "John Bury"
+      person_id: "57003"
+  producers:
+    - role: "associate producer"
+      name: "George Platt"
+      person_id: "39251"
+    - role: "producer"
+      name: "Hillard Elkins"
+      person_id: "47061"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Hedda Gabler"
+  url: "https://en.wikipedia.org/wiki/Hedda_Gabler"
+  pageid: 186905
+  match_score: 4
+  summary: "Hedda Gabler (Norwegian pronunciation: [ˈhɛ̂dːɑ ˈɡɑ̀ːblər]) is a play written by Norwegian playwright Henrik Ibsen. The world premiere was staged on 31 January 1891 at the Residenztheater in Munich. Ibsen himself was in attendance, although he remained back-stage. Though initial reviews were negative, it has since been canonized as a masterpiece of literary realism, 19th-century theatre, and world drama in general.\nHedda Gabler dramatizes the experiences of the title character, Hedda, the daughter of a general, who is trapped in a marriage and a house that she does not want. Hedda is considered one of the great dramatic roles in theatre, and has been described as a female variation of Hamlet. \nHedda's married name is Hedda Tesman; Gabler is her maiden name. On the subject of the title, Ibsen wrote: \"My intention in giving it this name was to indicate that Hedda as a personality is to be regarded rather as her father's daughter than her husband's wife.\""
+  plot: "Hedda, the daughter of a general, has just returned to her villa in Kristiania (now Oslo) from her honeymoon. Her husband is George Tesman, a young, aspiring, and serious academic who continued his research during their honeymoon. It becomes clear in the course of the play that she never loved him, but married him probably because she thinks her years of youthful abandon are over. \nThe reappearance of George's academic rival, Eilert Løvborg, throws their lives into disarray. Eilert, a writer, is a recovering alcoholic who has wasted his talent until now. Thanks to a relationship with Hedda's old schoolmate, Thea Elvsted (who is in the process of leaving her husband for him), Eilert is showing signs of rehabilitation (for example refusing alcohol) and has just published a bestseller in the same field as George's. When Hedda and Eilert talk privately together, it becomes apparent that they are former lovers.\nThe critical success of his recently published work makes Eilert a threat to George, as Eilert is now a competitor for the university professorship George had been hoping for and anticipating. George and Hedda are financially overstretched, and George tells Hedda that he will not be able to finance the regular entertaining or luxurious housekeeping that she had been expecting. Upon meeting Eilert, however, the couple discovers that he has no intention of competing for the professorship, but rather has spent the last few years working on what he considers to be his masterpiece, the \"sequel\" to his recently published work.\nApparently jealous of Thea's influence over Eilert, Hedda hopes to come between them. Despite his previous drinking problem, she encourages Eilert to accompany George and his associate, Judge Brack, to a party, which promises to be raucous. George returns home from the party at dawn the following day and reveals that he found the manuscript (the only copy) of Eilert's great new work, which the latter lost while drunk. George is then called away to his aunt's house, leaving the manuscript in Hedda's possession. When Eilert next sees Hedda and Thea, he tells them that he has lost the manuscript. Thea is horrified, and it is revealed that she had considerable influence in its development. Hedda says nothing to contradict Eilert or to reassure Thea. After Thea has left, Hedda encourages Eilert to commit suicide, giving him a pistol that had belonged to her father. She then burns the manuscript and tells George she has destroyed it to secure their future. George is momentarily horrified.\nAlmost immediately the news comes that Eilert has killed himself after the party, and George and Thea are determined to try to reconstruct his unpublished new book from Eilert's notes, which Thea has kept. Hedda is shocked to discover from Judge Brack that Eilert's death, apparently in a brothel, was messy and probably accidental; this \"ridiculous and vile\" death contrasts with the \"beautiful and free\" one that Hedda had imagined for him (and asked him to ensure). Worse, Brack knows the origins of the pistol. He tells Hedda that if he reveals what he knows, a scandal will likely arise around her. Hedda realises that this places Brack in a position of continuous power over her, which he implies he will use to coerce her, possibly into a sexual relationship. Leaving the others, she goes into her smaller room and then shoots herself in the head with her other pistol. The others in the room assume that Hedda is simply firing shots, and they follow the sound to investigate. The play ends with George, Brack and Thea discovering the body, where Brack exclaims \"But people do not do such things!\""
+  awards_text: "Awards\n1992 Laurence Olivier Award for Best Revival\n2006 Laurence Olivier Award for Best Revival\nNominations\n2002: Tony Award Nomination for Best Actress in a Play for Kate Burton\n2005 Lucille Lortel Award for Outstanding Revival"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Hedda Gabler
 
 *Revival play · opened 17 February 1971 at the Playhouse Theatre, New York*
+
+## Summary
+
+Hedda Gabler (Norwegian pronunciation: [ˈhɛ̂dːɑ ˈɡɑ̀ːblər]) is a play written by Norwegian playwright Henrik Ibsen. The world premiere was staged on 31 January 1891 at the Residenztheater in Munich. Ibsen himself was in attendance, although he remained back-stage. Though initial reviews were negative, it has since been canonized as a masterpiece of literary realism, 19th-century theatre, and world drama in general.
+Hedda Gabler dramatizes the experiences of the title character, Hedda, the daughter of a general, who is trapped in a marriage and a house that she does not want. Hedda is considered one of the great dramatic roles in theatre, and has been described as a female variation of Hamlet. 
+Hedda's married name is Hedda Tesman; Gabler is her maiden name. On the subject of the title, Ibsen wrote: "My intention in giving it this name was to indicate that Hedda as a personality is to be regarded rather as her father's daughter than her husband's wife."
 
 ## Run
 
@@ -34,8 +173,14 @@ sources:
 | Previewed from | — |
 | Closed | 1971-06-19 |
 | Performances | 56 |
-| Theatre | Playhouse Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Playhouse Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,7 +194,15 @@ sources:
 | Miss Julia Tesman | Kate Wilkinson |
 | Thea Elvsted | Patricia Elliott |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -71,24 +224,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | press representative | Shirley Herz |
 | producer | Hillard Elkins |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Henrik Ibsen |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Hedda, the daughter of a general, has just returned to her villa in Kristiania (now Oslo) from her honeymoon. Her husband is George Tesman, a young, aspiring, and serious academic who continued his research during their honeymoon. It becomes clear in the course of the play that she never loved him, but married him probably because she thinks her years of youthful abandon are over. 
+The reappearance of George's academic rival, Eilert Løvborg, throws their lives into disarray. Eilert, a writer, is a recovering alcoholic who has wasted his talent until now. Thanks to a relationship with Hedda's old schoolmate, Thea Elvsted (who is in the process of leaving her husband for him), Eilert is showing signs of rehabilitation (for example refusing alcohol) and has just published a bestseller in the same field as George's. When Hedda and Eilert talk privately together, it becomes apparent that they are former lovers.
+The critical success of his recently published work makes Eilert a threat to George, as Eilert is now a competitor for the university professorship George had been hoping for and anticipating. George and Hedda are financially overstretched, and George tells Hedda that he will not be able to finance the regular entertaining or luxurious housekeeping that she had been expecting. Upon meeting Eilert, however, the couple discovers that he has no intention of competing for the professorship, but rather has spent the last few years working on what he considers to be his masterpiece, the "sequel" to his recently published work.
+Apparently jealous of Thea's influence over Eilert, Hedda hopes to come between them. Despite his previous drinking problem, she encourages Eilert to accompany George and his associate, Judge Brack, to a party, which promises to be raucous. George returns home from the party at dawn the following day and reveals that he found the manuscript (the only copy) of Eilert's great new work, which the latter lost while drunk. George is then called away to his aunt's house, leaving the manuscript in Hedda's possession. When Eilert next sees Hedda and Thea, he tells them that he has lost the manuscript. Thea is horrified, and it is revealed that she had considerable influence in its development. Hedda says nothing to contradict Eilert or to reassure Thea. After Thea has left, Hedda encourages Eilert to commit suicide, giving him a pistol that had belonged to her father. She then burns the manuscript and tells George she has destroyed it to secure their future. George is momentarily horrified.
+Almost immediately the news comes that Eilert has killed himself after the party, and George and Thea are determined to try to reconstruct his unpublished new book from Eilert's notes, which Thea has kept. Hedda is shocked to discover from Judge Brack that Eilert's death, apparently in a brothel, was messy and probably accidental; this "ridiculous and vile" death contrasts with the "beautiful and free" one that Hedda had imagined for him (and asked him to ensure). Worse, Brack knows the origins of the pistol. He tells Hedda that if he reveals what he knows, a scandal will likely arise around her. Hedda realises that this places Brack in a position of continuous power over her, which he implies he will use to coerce her, possibly into a sexual relationship. Leaving the others, she goes into her smaller room and then shoots herself in the head with her other pistol. The others in the room assume that Hedda is simply firing shots, and they follow the sound to investigate. The play ends with George, Brack and Thea discovering the body, where Brack exclaims "But people do not do such things!"
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Hedda Gabler](https://en.wikipedia.org/wiki/Hedda_Gabler) (CC BY-SA).

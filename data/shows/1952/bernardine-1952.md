@@ -1,30 +1,258 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322830"
 title: "Bernardine"
 slug: "bernardine-1952"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1952-10-16"
-closing_date: "1953-02-28"
-preview_date: null
-performances: 157
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Playhouse Theatre"
-  city: "New York"
-  id: "5301"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1952-10-16"
+  closing: "1953-02-28"
+counts:
+  previews: null
+  performances: 157
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Playhouse Theatre"
+      city: "New York"
+      start: "1952-10-16"
+      end: "1953-02-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ruth Weldy"
+      performer: "Alney Alba"
+      person_id: "4003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Will McElroy"
+      performer: "Andy Sanders"
+      person_id: "4900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Enid Lacey"
+      performer: "Beverly Lawrence"
+      person_id: "10944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morgan Olson"
+      performer: "Billy James"
+      person_id: "11543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A.J. Witnick"
+      performer: "Bobby Vail"
+      person_id: "12347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jean Cantrick"
+      performer: "Camilla De Witt"
+      person_id: "14062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Friedelhauser"
+      performer: "Frank Valenza"
+      person_id: "36037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marvin Griner"
+      performer: "Fred Baker"
+      person_id: "36298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonard Carney"
+      performer: "Girard Gillen"
+      person_id: "40672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Last Straw"
+      performer: "Harmon Van Doren"
+      person_id: "43196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Selma Cantrick"
+      performer: "Jane Van Duser"
+      person_id: "52787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Beaumont"
+      performer: "John Kerr"
+      person_id: "57881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buford Weldy"
+      performer: "Johnny Stewart"
+      person_id: "58976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Woman"
+      performer: "Katherine Barrett"
+      person_id: "62199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vernon Kinswood"
+      performer: "Michael Wager"
+      person_id: "79270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ogden Kratke"
+      performer: "Paul Genge"
+      person_id: "87629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen"
+      performer: "Peggy Cass"
+      person_id: "88506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellboy"
+      performer: "Richard Camp"
+      person_id: "92574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave Gibbs"
+      performer: "Warren Berlinger"
+      person_id: "109474"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - department: "design"
+      role: "lighting designer"
+      name: "John Robert Lloyd"
+      person_id: "58444"
+    - department: "design"
+      role: "costume designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+  producers:
+    - role: "producer"
+      name: "Irving L Jacobs"
+      person_id: "48771"
+  crew:
+    - role: "stage manager"
+      name: "John Trelfall"
+      person_id: "58693"
+    - role: "production stage manager"
+      name: "Windsor Lewis"
+      person_id: "111919"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Bernardine (play)"
+  url: "https://en.wikipedia.org/wiki/Bernardine_%28play%29"
+  pageid: 4305616
+  match_score: 13
+  summary: "Bernardine is a play by Mary Chase. It premiered at the Playhouse Theatre on Broadway on October 16, 1952. It closed on February 28, 1953, after 157 performances. Actors John Kerr and Johnny Stewart won Theatre World Awards for their performances in the production. The play was later adapted into a 1957 film."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Bernardine
 
 *Original play · opened 16 October 1952 at the Playhouse Theatre, New York*
+
+## Summary
+
+Bernardine is a play by Mary Chase. It premiered at the Playhouse Theatre on Broadway on October 16, 1952. It closed on February 28, 1953, after 157 performances. Actors John Kerr and Johnny Stewart won Theatre World Awards for their performances in the production. The play was later adapted into a 1957 film.
 
 ## Run
 
@@ -34,8 +262,14 @@ sources:
 | Previewed from | — |
 | Closed | 1953-02-28 |
 | Performances | 157 |
-| Theatre | Playhouse Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Playhouse Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -61,7 +295,15 @@ sources:
 | Vernon Kinswood | Michael Wager |
 | Will McElroy | Andy Sanders |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -91,6 +333,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Windsor Lewis |
 | stage manager | John Trelfall |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,17 +344,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to mr. lloyd | Kenneth Lloyd Mapes |
 | playwright | Mary Chase |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Bernardine (play)](https://en.wikipedia.org/wiki/Bernardine_%28play%29) (CC BY-SA).

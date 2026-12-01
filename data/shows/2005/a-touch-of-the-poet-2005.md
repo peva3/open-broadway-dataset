@@ -1,30 +1,320 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11437"
 title: "A Touch of the Poet"
 slug: "a-touch-of-the-poet-2005"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2005-12-08"
-closing_date: "2006-01-29"
-preview_date: null
-performances: 50
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Studio 54"
-  city: "New York"
-  id: "5132"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2005-12-08"
+  closing: "2006-01-29"
+counts:
+  previews: null
+  performances: 50
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Studio 54"
+      city: "New York"
+      start: "2005-12-08"
+      end: "2006-01-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jamie Cregan"
+      performer: "Byron Jennings"
+      person_id: "13638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dan Roche"
+      performer: "Ciaran O'Reilly"
+      person_id: "18247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cornelius Melody"
+      performer: "Colin Lane"
+      person_id: "19327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mickey Maloy"
+      performer: "Daniel Stewart Sherman"
+      person_id: "21068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nora Melody"
+      performer: "Dearbhla Molloy"
+      person_id: "22621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deborah"
+      performer: "Elizabeth Norment"
+      person_id: "29697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sara Melody"
+      performer: "Emily Bergl"
+      person_id: "30669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cornelius Melody"
+      performer: "Gabriel Byrne"
+      person_id: "37429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicholas Gadsby"
+      performer: "John Horton"
+      person_id: "57750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deborah"
+      performer: "Kathryn Meisle"
+      person_id: "62662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paddy O'Dowd"
+      performer: "Kevin McHugh"
+      person_id: "63680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sara Melody"
+      performer: "Kristen Bush"
+      person_id: "64131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paddy O'Dowd"
+      performer: "Randall Newsome"
+      person_id: "91299"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (original music)"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "director"
+      name: "Doug Hughes"
+      person_id: "25587"
+    - department: "direction"
+      role: "roundabout director of artistic development / casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "associate director"
+      name: "Mark Schneider"
+      person_id: "74792"
+    - department: "direction"
+      role: "fight director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "roundabout associate artistic director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "design"
+      role: "make-up designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "lighting designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Michael J Spadaro"
+      person_id: "78801"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Rachel Nemec"
+      person_id: "90860"
+    - department: "design"
+      role: "costume designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Tom Watson"
+      person_id: "105667"
+  producers:
+    - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "stage manager"
+      name: "Rachel McCutchen"
+      person_id: "90857"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2005-11-13"
+  last_week: "2006-01-29"
+  weeks: 12
+  total_gross: 3609646
+  total_attendance: 69042
+  total_performances: 58
+  average_ticket: 52.28
+  average_capacity_pct: 75.6
+  best_week: "2006-01-29"
+  best_week_gross: 394676
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2005-11-13"
+      gross: 208510
+      attendance: 3928
+      capacity_pct: 77.94
+      performances: 0
+    - week: "2005-11-20"
+      gross: 286577
+      attendance: 5517
+      capacity_pct: 68.42
+      performances: 0
+    - week: "2005-11-27"
+      gross: 288092
+      attendance: 5495
+      capacity_pct: 68.14
+      performances: 0
+    - week: "2005-12-04"
+      gross: 315039
+      attendance: 6110
+      capacity_pct: 75.77
+      performances: 0
+    - week: "2005-12-11"
+      gross: 296123
+      attendance: 5706
+      capacity_pct: 70.76
+      performances: 5
+    - week: "2005-12-18"
+      gross: 290264
+      attendance: 5555
+      capacity_pct: 68.89
+      performances: 8
+    - week: "2005-12-25"
+      gross: 158433
+      attendance: 2961
+      capacity_pct: 48.96
+      performances: 6
+    - week: "2006-01-01"
+      gross: 295592
+      attendance: 5582
+      capacity_pct: 79.11
+      performances: 7
+    - week: "2006-01-08"
+      gross: 348203
+      attendance: 6829
+      capacity_pct: 84.69
+      performances: 8
+    - week: "2006-01-15"
+      gross: 365831
+      attendance: 7239
+      capacity_pct: 89.77
+      performances: 8
+    - week: "2006-01-22"
+      gross: 362306
+      attendance: 6884
+      capacity_pct: 85.37
+      performances: 8
+    - week: "2006-01-29"
+      gross: 394676
+      attendance: 7236
+      capacity_pct: 89.73
+      performances: 8
+wikipedia:
+  title: "A Touch of the Poet"
+  url: "https://en.wikipedia.org/wiki/A_Touch_of_the_Poet"
+  pageid: 2875670
+  match_score: 7
+  summary: "A Touch of the Poet is a play by Eugene O'Neill completed in 1942 but not performed until 1958, after his death.\nIt and its sequel, More Stately Mansions, were intended to be part of a nine-play cycle entitled A Tale of Possessors Self-Dispossessed. Set in the dining room of Melody's Tavern, located in a village a few miles from Boston, it centers on ageing pub owner Major Cornelius (\"Con\") Melody, a braggart, social climber, and victim of the American class system in 1828 Massachusetts.\nThe play has been produced on Broadway four times. The original production, directed by Harold Clurman, opened on October 2, 1958, at the Helen Hayes Theatre (at the time, called The Little Theatre), where it ran for 284 performances. The cast included Helen Hayes, Eric Portman, Betty Field, and Kim Stanley. Both the play and Stanley earned Tony Award nominations."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # A Touch of the Poet
 
 *Revival play · opened 08 December 2005 at the Studio 54, New York*
+
+## Summary
+
+A Touch of the Poet is a play by Eugene O'Neill completed in 1942 but not performed until 1958, after his death.
+It and its sequel, More Stately Mansions, were intended to be part of a nine-play cycle entitled A Tale of Possessors Self-Dispossessed. Set in the dining room of Melody's Tavern, located in a village a few miles from Boston, it centers on ageing pub owner Major Cornelius ("Con") Melody, a braggart, social climber, and victim of the American class system in 1828 Massachusetts.
+The play has been produced on Broadway four times. The original production, directed by Harold Clurman, opened on October 2, 1958, at the Helen Hayes Theatre (at the time, called The Little Theatre), where it ran for 284 performances. The cast included Helen Hayes, Eric Portman, Betty Field, and Kim Stanley. Both the play and Stanley earned Tony Award nominations.
 
 ## Run
 
@@ -34,24 +324,38 @@ sources:
 | Previewed from | — |
 | Closed | 2006-01-29 |
 | Performances | 50 |
-| Theatre | Studio 54 |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Studio 54, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Cornelius Melody | Colin Lane, Gabriel Byrne |
+| Cornelius Melody | Colin Lane |
+| Cornelius Melody | Gabriel Byrne |
 | Dan Roche | Ciaran O'Reilly |
-| Deborah | Elizabeth Norment, Kathryn Meisle |
+| Deborah | Elizabeth Norment |
+| Deborah | Kathryn Meisle |
 | Jamie Cregan | Byron Jennings |
 | Mickey Maloy | Daniel Stewart Sherman |
 | Nicholas Gadsby | John Horton |
 | Nora Melody | Dearbhla Molloy |
-| Paddy O'Dowd | Kevin McHugh, Randall Newsome |
-| Sara Melody | Emily Bergl, Kristen Bush |
+| Paddy O'Dowd | Kevin McHugh |
+| Paddy O'Dowd | Randall Newsome |
+| Sara Melody | Emily Bergl |
+| Sara Melody | Kristen Bush |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -98,6 +402,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Rachel McCutchen |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -110,17 +418,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | uilleann pipes | David Powers |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 2005-11-13 |
+| Last report | 2006-01-29 |
+| Total gross | $3,609,646 |
+| Paid attendance | 69,042 |
+| Reported performances | 58 |
+| Average ticket | $52.28 |
+| Average capacity | 75.6% |
+| Best week | 2006-01-29 · $394,676 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Touch of the Poet](https://en.wikipedia.org/wiki/A_Touch_of_the_Poet) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

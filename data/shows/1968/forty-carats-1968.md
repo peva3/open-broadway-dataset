@@ -1,30 +1,252 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323199"
 title: "Forty Carats"
 slug: "forty-carats-1968"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1968-12-26"
-closing_date: "1970-11-07"
-preview_date: null
-performances: 780
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1968-12-26"
+  closing: "1970-11-07"
+counts:
+  previews: null
+  performances: 780
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1968-12-26"
+      end: "1970-11-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Maud Hayes"
+      performer: "Cele McLaughlin"
+      person_id: "15696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddy Edwards"
+      performer: "David Baker"
+      person_id: "21516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddy Edwards"
+      performer: "Franklin Cover"
+      person_id: "36160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maud Hayes"
+      performer: "Glenda Farrell"
+      person_id: "40942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trina Stanley"
+      performer: "Gretchen Corbett"
+      person_id: "42061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Adams"
+      performer: "Iva Withers"
+      person_id: "49087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pat"
+      performer: "Jeff Chambers"
+      person_id: "54153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Latham"
+      performer: "John Cecil Holm"
+      person_id: "57104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Stanley"
+      performer: "Julie Harris"
+      person_id: "61183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Latham"
+      performer: "Marco St John"
+      person_id: "72211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pat"
+      performer: "Michael Nouri"
+      person_id: "79017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Boylan"
+      performer: "Murray Hamilton"
+      person_id: "83037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Latham"
+      performer: "Nancy Marchand"
+      person_id: "83537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Margolin"
+      performer: "Polly Rowles"
+      person_id: "90311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trina Stanley"
+      performer: "Susan King"
+      person_id: "102121"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Abe Burrows"
+      person_id: "554"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Evelyn Greene"
+      person_id: "32893"
+    - department: "design"
+      role: "hair designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "scenic designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "costume designer"
+      name: "William McHone"
+      person_id: "111154"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. Beresford Productions"
+      person_id: "9532"
+    - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "associate producer"
+      name: "Samuel Liff"
+      person_id: "98381"
+  crew:
+    - role: "production stage manager"
+      name: "James Burrows"
+      person_id: "51269"
+    - role: "stage manager"
+      name: "Jeff Chambers"
+      person_id: "54153"
+    - role: "assistant stage manager"
+      name: "Michael Nouri"
+      person_id: "79017"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Forty Carats"
+  url: "https://en.wikipedia.org/wiki/Forty_Carats"
+  pageid: 8531883
+  match_score: 9
+  summary: "Forty Carats is a play by Jay Presson Allen. Adapted from the French original by Pierre Barillet and Jean-Pierre Gredy, the comedy revolves around a 40-year-old American divorcee who is assisted by a 22-year-old when her car breaks down during a vacation in Greece. Their ensuing romantic interlude changes from a brief encounter to a potentially serious relationship when he turns up on her New York City doorstep to take her 17-year-old daughter on a date. Finding the attraction between them still irresistibly strong, she must overcome her resistance to a May–December romance while contending with her mother, ex-husband, and a real estate client who wants to discuss more than business.\nAfter two previews, the Broadway production, directed by Abe Burrows, opened on December 26, 1968, at the Morosco Theatre, where it ran for 780 performances. The opening-night cast included Julie Harris (Ann Stanley), Marco St. John (Peter Latham), Iva Withers (Mrs. Adams), Polly Rowles (Mrs. Margolin), Murray Hamilton (Billy Boylan), Franklin Cover (Eddy Edwards), Glenda Farrell (Maud Hayes), Gretchen Corbett (Trina Stanley), Nancy Marchand (Mrs. Latham), John Cecil Holm (Mr. Latham), and Michael …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Forty Carats
 
 *Original play · opened 26 December 1968 at the Morosco Theatre, New York*
+
+## Summary
+
+Forty Carats is a play by Jay Presson Allen. Adapted from the French original by Pierre Barillet and Jean-Pierre Gredy, the comedy revolves around a 40-year-old American divorcee who is assisted by a 22-year-old when her car breaks down during a vacation in Greece. Their ensuing romantic interlude changes from a brief encounter to a potentially serious relationship when he turns up on her New York City doorstep to take her 17-year-old daughter on a date. Finding the attraction between them still irresistibly strong, she must overcome her resistance to a May–December romance while contending with her mother, ex-husband, and a real estate client who wants to discuss more than business.
+After two previews, the Broadway production, directed by Abe Burrows, opened on December 26, 1968, at the Morosco Theatre, where it ran for 780 performances. The opening-night cast included Julie Harris (Ann Stanley), Marco St. John (Peter Latham), Iva Withers (Mrs. Adams), Polly Rowles (Mrs. Margolin), Murray Hamilton (Billy Boylan), Franklin Cover (Eddy Edwards), Glenda Farrell (Maud Hayes), Gretchen Corbett (Trina Stanley), Nancy Marchand (Mrs. Latham), John Cecil Holm (Mr. Latham), and Michael …
 
 ## Run
 
@@ -34,8 +256,14 @@ sources:
 | Previewed from | — |
 | Closed | 1970-11-07 |
 | Performances | 780 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,17 +271,29 @@ sources:
 | --- | --- |
 | Ann Stanley | Julie Harris |
 | Billy Boylan | Murray Hamilton |
-| Eddy Edwards | David Baker, Franklin Cover |
-| Maud Hayes | Cele McLaughlin, Glenda Farrell |
+| Eddy Edwards | David Baker |
+| Eddy Edwards | Franklin Cover |
+| Maud Hayes | Cele McLaughlin |
+| Maud Hayes | Glenda Farrell |
 | Mr. Latham | John Cecil Holm |
 | Mrs. Adams | Iva Withers |
 | Mrs. Latham | Nancy Marchand |
 | Mrs. Margolin | Polly Rowles |
-| Pat | Jeff Chambers, Michael Nouri |
+| Pat | Jeff Chambers |
+| Pat | Michael Nouri |
 | Peter Latham | Marco St John |
-| Trina Stanley | Gretchen Corbett, Susan King |
+| Trina Stanley | Susan King |
+| Trina Stanley | Gretchen Corbett |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -93,6 +333,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | James Burrows |
 | stage manager | Jeff Chambers |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -104,17 +348,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Jean Pierre Gredy |
 | theatre owner | Bankers Trust Company |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Forty Carats](https://en.wikipedia.org/wiki/Forty_Carats) (CC BY-SA).

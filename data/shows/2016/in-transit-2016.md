@@ -1,30 +1,362 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-331568"
 title: "In Transit"
 slug: "in-transit-2016"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2016-12-11"
-closing_date: "2017-04-16"
-preview_date: "2016-11-10"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Circle in the Square"
-  city: "New York"
-  id: "5230"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2016-11-10"
+  opening: "2016-12-11"
+  closing: "2017-04-16"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Circle in the Square (Broadway)"
+      city: "New York"
+      start: "2016-12-11"
+      end: "2017-04-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Chris"
+      performer: "Adam Bashian"
+      person_id: "755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve"
+      performer: "Arbender Robinson"
+      person_id: "6435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Althea"
+      performer: "Aurelia Williams"
+      person_id: "7763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boxman"
+      performer: "Chesney Snow"
+      person_id: "17525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave"
+      performer: "David Abeles"
+      person_id: "21472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ali"
+      performer: "Erin Mackey"
+      person_id: "31382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kathy"
+      performer: "Gerianne Perez"
+      person_id: "40065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nate"
+      performer: "James Snyder"
+      person_id: "52161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trent"
+      performer: "Justin Guarini"
+      person_id: "61570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kathy"
+      performer: "Laurel Harris"
+      person_id: "65051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane"
+      performer: "Margo Seibert"
+      person_id: "72862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nina"
+      performer: "Mariand Torres"
+      person_id: "73260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Williams"
+      performer: "Moya Angela"
+      person_id: "81992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chris"
+      performer: "Nicholas Ward"
+      person_id: "84626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boxman"
+      performer: "Steven Cantor"
+      person_id: "101635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steven"
+      performer: "Telly Leung"
+      person_id: "103383"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical supervisor"
+      name: "Rick Hip Flores"
+      person_id: "93329"
+    - department: "direction"
+      role: "director and choreographer"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "design"
+      role: "projection designer"
+      name: "Caite Hevner"
+      person_id: "13967"
+    - department: "design"
+      role: "costume designer"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "lighting designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "scenic designer"
+      name: "Donyale Werle"
+      person_id: "24510"
+    - department: "design"
+      role: "sound designer"
+      name: "Ken Travis"
+      person_id: "63239"
+  producers:
+    - role: "producer"
+      name: "Robert F Smith"
+      person_id: "94081"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2016-11-13"
+  last_week: "2017-04-16"
+  weeks: 23
+  total_gross: 6075946
+  total_attendance: 98204
+  total_performances: 145
+  average_ticket: 61.87
+  average_capacity_pct: 82.6
+  best_week: "2017-01-01"
+  best_week_gross: 477430
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2016-11-13"
+      gross: 180893
+      attendance: 3154
+      capacity_pct: 95.87
+      performances: 0
+    - week: "2016-11-20"
+      gross: 238221
+      attendance: 4370
+      capacity_pct: 83.02
+      performances: 0
+    - week: "2016-11-27"
+      gross: 257037
+      attendance: 3859
+      capacity_pct: 73.31
+      performances: 0
+    - week: "2016-12-04"
+      gross: 267725
+      attendance: 4417
+      capacity_pct: 83.91
+      performances: 0
+    - week: "2016-12-11"
+      gross: 225117
+      attendance: 5008
+      capacity_pct: 95.14
+      performances: 1
+    - week: "2016-12-18"
+      gross: 240764
+      attendance: 4159
+      capacity_pct: 79.01
+      performances: 8
+    - week: "2016-12-25"
+      gross: 234383
+      attendance: 3409
+      capacity_pct: 74.01
+      performances: 7
+    - week: "2017-01-01"
+      gross: 477430
+      attendance: 5211
+      capacity_pct: 87.99
+      performances: 9
+    - week: "2017-01-08"
+      gross: 311123
+      attendance: 4490
+      capacity_pct: 85.3
+      performances: 8
+    - week: "2017-01-15"
+      gross: 326234
+      attendance: 4704
+      capacity_pct: 89.36
+      performances: 8
+    - week: "2017-01-22"
+      gross: 334266
+      attendance: 4865
+      capacity_pct: 92.42
+      performances: 8
+    - week: "2017-01-29"
+      gross: 337916
+      attendance: 4804
+      capacity_pct: 91.26
+      performances: 8
+    - week: "2017-02-05"
+      gross: 291282
+      attendance: 4420
+      capacity_pct: 83.97
+      performances: 8
+    - week: "2017-02-12"
+      gross: 234517
+      attendance: 3860
+      capacity_pct: 73.33
+      performances: 8
+    - week: "2017-02-19"
+      gross: 289545
+      attendance: 4276
+      capacity_pct: 81.23
+      performances: 8
+    - week: "2017-02-26"
+      gross: 283384
+      attendance: 4582
+      capacity_pct: 87.04
+      performances: 8
+    - week: "2017-03-05"
+      gross: 239851
+      attendance: 3988
+      capacity_pct: 75.76
+      performances: 8
+    - week: "2017-03-12"
+      gross: 214127
+      attendance: 3938
+      capacity_pct: 74.81
+      performances: 8
+    - week: "2017-03-19"
+      gross: 198081
+      attendance: 3947
+      capacity_pct: 74.98
+      performances: 8
+    - week: "2017-03-26"
+      gross: 232137
+      attendance: 4162
+      capacity_pct: 79.07
+      performances: 8
+    - week: "2017-04-02"
+      gross: 202911
+      attendance: 3945
+      capacity_pct: 74.94
+      performances: 8
+    - week: "2017-04-09"
+      gross: 194641
+      attendance: 3822
+      capacity_pct: 72.61
+      performances: 8
+    - week: "2017-04-16"
+      gross: 264361
+      attendance: 4814
+      capacity_pct: 91.45
+      performances: 8
+wikipedia:
+  title: "In Transit (musical)"
+  url: "https://en.wikipedia.org/wiki/In_Transit_%28musical%29"
+  pageid: 52333166
+  match_score: 13
+  summary: "In Transit is a one-act musical with book, music and lyrics by Kristen Anderson-Lopez, James-Allen Ford, Russ Kaplan and Sara Wordsworth. The musical, performed entirely a cappella, ran Off-Broadway in 2010, and on Broadway in 2016."
+  plot: "Boxman begins the show by pointing out the amount of time spent in transit by New Yorkers (\"A Math Question\") and the cast laments how the MTA gets in their way of getting places (\"Deep Beneath the City/Not There Yet\"). Jane, a struggling actress, wishes that she could be successful and stop temping to make a living which she resolves to do by getting the part she is auditioning for (\"Do What I Do\"). Steven and Trent go to visit Trent's mother in Texas and are deeply uncomfortable at her homophobic views (\"Four Days Home\"). On his way to a job interview, Nate discovers that his MetroCard is out of money and begs Althea to let him go through (\"Broke\"). Althea refuses, but Boxman gives him a ride. Ali attempts to contact her ex, Dave, through any means possible on a Saturday night (\"Saturday Night Obsession\"). Nate meets up with friends from his old job and one offers to be his wingman to help him get a date with Jane who is there with her coworkers (\"Wingman\"). They go to get a drink after and exchange numbers. They both reflect on the date and Jane attempts to call Nate, however, discovers that his number doesn't work (\"But Ya Know\").  The characters reflect on how they still have not achieved their goals (\"Not There Yet Reprise\"). The sounds of different workers in the city overwhelm Jane as she tries to hear a call from her agent (\"Keep it Goin'\"). Jane tells them all to be quiet and finds out that she has been cast in a Broadway show. Later, as Jane has just quit her temping job, she gets a call that she is no longer cast and the role has been offered to Pippa Middleton. She asks her boss if she will take her back and her boss gives Jane some much-needed advice: to give up on her dreams and get a normal job, helping that idea along by offering Jane a much better position at the office (\"A Little Friendly Advice\").  Trent's mom visits New York and Trent attempts to come out to her, but quickly discovers that she doesn't want to know because of her faith (\"Choosing Not To Know\"). After running the New York City Marathon, Ali runs into Dave and his new girlfriend Cathy on her way home. She reflects on her relationship with Dave, realizing that pining over him has left her stagnant and she needs to move on from him  (\"The Moving Song\"). After Trent's mother leaves the city, Steven tells Trent that he loves him anyway and chooses him and they decide to get married that day, and Ali runs into her brother Nate and tells him that she will be moving home to finish her degree, however Nate convinces her to move in with him and finish her degree in New York (\"We Are Home\"). Jane reflects on living in the moment (\"Getting There\"). Ali finishes her degree, Nate and Jane are married with a baby, Steven and Trent get married and Trent's mother is in attendance, and Althea is running for mayor of New York. (\"Finale\")"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # In Transit
 
 *Original musical · opened 11 December 2016 at the Circle in the Square (Broadway), New York*
+
+## Summary
+
+In Transit is a one-act musical with book, music and lyrics by Kristen Anderson-Lopez, James-Allen Ford, Russ Kaplan and Sara Wordsworth. The musical, performed entirely a cappella, ran Off-Broadway in 2010, and on Broadway in 2016.
 
 ## Run
 
@@ -34,8 +366,14 @@ sources:
 | Previewed from | 2016-11-10 |
 | Closed | 2017-04-16 |
 | Performances | unknown |
-| Theatre | Circle in the Square (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Circle in the Square (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,11 +381,14 @@ sources:
 | --- | --- |
 | Ali | Erin Mackey |
 | Althea | Aurelia Williams |
-| Boxman | Chesney Snow, Steven Cantor |
-| Chris | Adam Bashian, Nicholas Ward |
+| Boxman | Steven Cantor |
+| Boxman | Chesney Snow |
+| Chris | Adam Bashian |
+| Chris | Nicholas Ward |
 | Dave | David Abeles |
 | Jane | Margo Seibert |
-| Kathy | Gerianne Perez, Laurel Harris |
+| Kathy | Gerianne Perez |
+| Kathy | Laurel Harris |
 | Mrs. Williams | Moya Angela |
 | Nate | James Snyder |
 | Nina | Mariand Torres |
@@ -55,7 +396,11 @@ sources:
 | Steven | Telly Leung |
 | Trent | Justin Guarini |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -88,24 +433,61 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general manager | Alchemy Production Group |
 | producer | Robert F Smith |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Sara Wordsworth |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 23 |
+| First report | 2016-11-13 |
+| Last report | 2017-04-16 |
+| Total gross | $6,075,946 |
+| Paid attendance | 98,204 |
+| Reported performances | 145 |
+| Average ticket | $61.87 |
+| Average capacity | 82.6% |
+| Best week | 2017-01-01 · $477,430 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Boxman begins the show by pointing out the amount of time spent in transit by New Yorkers ("A Math Question") and the cast laments how the MTA gets in their way of getting places ("Deep Beneath the City/Not There Yet"). Jane, a struggling actress, wishes that she could be successful and stop temping to make a living which she resolves to do by getting the part she is auditioning for ("Do What I Do"). Steven and Trent go to visit Trent's mother in Texas and are deeply uncomfortable at her homophobic views ("Four Days Home"). On his way to a job interview, Nate discovers that his MetroCard is out of money and begs Althea to let him go through ("Broke"). Althea refuses, but Boxman gives him a ride. Ali attempts to contact her ex, Dave, through any means possible on a Saturday night ("Saturday Night Obsession"). Nate meets up with friends from his old job and one offers to be his wingman to help him get a date with Jane who is there with her coworkers ("Wingman"). They go to get a drink after and exchange numbers. They both reflect on the date and Jane attempts to call Nate, however, discovers that his number doesn't work ("But Ya Know").  The characters reflect on how they still have not achieved their goals ("Not There Yet Reprise"). The sounds of different workers in the city overwhelm Jane as she tries to hear a call from her agent ("Keep it Goin'"). Jane tells them all to be quiet and finds out that she has been cast in a Broadway show. Later, as Jane has just quit her temping job, she gets a call that she is no longer cast and the role has been offered to Pippa Middleton. She asks her boss if she will take her back and her boss gives Jane some much-needed advice: to give up on her dreams and get a normal job, helping that idea along by offering Jane a much better position at the office ("A Little Friendly Advice").  Trent's mom visits New York and Trent attempts to come out to her, but quickly discovers that she doesn't want to know because of her faith ("Choosing Not To Know"). After running the New York City Marathon, Ali runs into Dave and his new girlfriend Cathy on her way home. She reflects on her relationship with Dave, realizing that pining over him has left her stagnant and she needs to move on from him  ("The Moving Song"). After Trent's mother leaves the city, Steven tells Trent that he loves him anyway and chooses him and they decide to get married that day, and Ali runs into her brother Nate and tells him that she will be moving home to finish her degree, however Nate convinces her to move in with him and finish her degree in New York ("We Are Home"). Jane reflects on living in the moment ("Getting There"). Ali finishes her degree, Nate and Jane are married with a baby, Steven and Trent get married and Trent's mother is in attendance, and Althea is running for mayor of New York. ("Finale")
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [In Transit (musical)](https://en.wikipedia.org/wiki/In_Transit_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

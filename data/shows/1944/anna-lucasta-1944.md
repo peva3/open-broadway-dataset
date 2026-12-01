@@ -1,30 +1,226 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322671"
 title: "Anna Lucasta"
 slug: "anna-lucasta-1944"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1944-08-30"
-closing_date: "1946-11-30"
-preview_date: null
-performances: 957
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Mansfield Theatre"
-  city: "New York"
-  id: "7037"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1944-08-30"
+  closing: "1946-11-30"
+counts:
+  previews: null
+  performances: 957
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Mansfield Theatre"
+      city: "New York"
+      start: "1944-08-30"
+      end: "1946-11-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Blanche"
+      performer: "Alice Childress"
+      person_id: "3198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noah"
+      performer: "Alvin Childress"
+      person_id: "4087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danny"
+      performer: "Canada Lee"
+      person_id: "14113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rudolf"
+      performer: "Earle Hyman"
+      person_id: "26475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer"
+      performer: "Emory Richardson"
+      person_id: "30991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank"
+      performer: "Frederick O'Neal"
+      person_id: "37006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "George Randol"
+      person_id: "39292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theresa"
+      performer: "Georgia Burke"
+      person_id: "39694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna"
+      performer: "Hilda Simms"
+      person_id: "47025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "Hubert Henry"
+      person_id: "47608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanley"
+      performer: "John Proctor"
+      person_id: "58366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lester"
+      performer: "John Tate"
+      person_id: "58668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stella"
+      performer: "Rosetta LeNoire"
+      person_id: "96322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katie"
+      performer: "Theodora Smith"
+      person_id: "104108"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Walter Thompson Ash"
+      person_id: "109331"
+    - department: "design"
+      role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "costume designer"
+      name: "Paul Du+Pont"
+      person_id: "87569"
+  producers:
+    - role: "producer (original producer)"
+      name: "American Negro Theatre"
+      person_id: "4297"
+    - role: "producer"
+      name: "John Wildberg"
+      person_id: "58832"
+  crew:
+    - role: "assistant stage manager"
+      name: "Charles Swain"
+      person_id: "17027"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Anna Lucasta (play)"
+  url: "https://en.wikipedia.org/wiki/Anna_Lucasta_%28play%29"
+  pageid: 38744724
+  match_score: 13
+  summary: "Anna Lucasta is a 1944 American play by Philip Yordan. Inspired by Eugene O'Neill's Anna Christie, the play was originally written about a Polish American family. The American Negro Theatre director Abram Hill and director Harry Wagstaff Gribble adapted the script for an all African American cast, and presented the first performance on June 16, 1944. The play moved from Harlem to Broadway's Mansfield Theatre, running August 30, 1944 – November 30, 1946. The Broadway cast included Hilda Simms, Canada Lee, and Alice Childress."
+  plot: "A girl making her way through life as a prostitute seeks forgiveness from her family. The Lucastas, working-class people in a coal mining town, are selfish people whose daughter, Anna, has left home to lead what they consider a \"life of shame\" in the city. Rudolf, the son of a friend, comes to visit them on the suggestion of his father. He has several hundred dollars in his pocket and is eager to marry. The family decides that the youth is a hick, but there is a chance to marry off Anna \"respectably\". However, Rudolf turns out to be rather attractive and has graduated from an agriculture college. When Anna returns home, she is fascinated by him and the two fall in love, though she is still in love with her sailor boyfriend Danny. Anna gradually awakens to find out what it means to be treated by a kind young man. For Anna is not a degenerate, but a high spirited girl driven from home by her father's puritanical cruelty. Without telling Rudolf about her past, she agrees to marry him. But on her wedding day, Danny shows up. Anna, believing that a life with Rudolf is impossible, returns to her old haunts in the city. Rudolf realizes he loves Anna more deeply, and sets out to find her. He makes her realize his love for her and they go off together."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Anna Lucasta
 
 *Original play · opened 30 August 1944 at the Mansfield Theatre, New York*
+
+## Summary
+
+Anna Lucasta is a 1944 American play by Philip Yordan. Inspired by Eugene O'Neill's Anna Christie, the play was originally written about a Polish American family. The American Negro Theatre director Abram Hill and director Harry Wagstaff Gribble adapted the script for an all African American cast, and presented the first performance on June 16, 1944. The play moved from Harlem to Broadway's Mansfield Theatre, running August 30, 1944 – November 30, 1946. The Broadway cast included Hilda Simms, Canada Lee, and Alice Childress.
 
 ## Run
 
@@ -34,8 +230,14 @@ sources:
 | Previewed from | — |
 | Closed | 1946-11-30 |
 | Performances | 957 |
-| Theatre | Mansfield Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Mansfield Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +258,15 @@ sources:
 | Stella | Rosetta LeNoire |
 | Theresa | Georgia Burke |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,23 +297,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | assistant stage manager | Charles Swain |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Philip Yordan |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A girl making her way through life as a prostitute seeks forgiveness from her family. The Lucastas, working-class people in a coal mining town, are selfish people whose daughter, Anna, has left home to lead what they consider a "life of shame" in the city. Rudolf, the son of a friend, comes to visit them on the suggestion of his father. He has several hundred dollars in his pocket and is eager to marry. The family decides that the youth is a hick, but there is a chance to marry off Anna "respectably". However, Rudolf turns out to be rather attractive and has graduated from an agriculture college. When Anna returns home, she is fascinated by him and the two fall in love, though she is still in love with her sailor boyfriend Danny. Anna gradually awakens to find out what it means to be treated by a kind young man. For Anna is not a degenerate, but a high spirited girl driven from home by her father's puritanical cruelty. Without telling Rudolf about her past, she agrees to marry him. But on her wedding day, Danny shows up. Anna, believing that a life with Rudolf is impossible, returns to her old haunts in the city. Rudolf realizes he loves Anna more deeply, and sets out to find her. He makes her realize his love for her and they go off together.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Anna Lucasta (play)](https://en.wikipedia.org/wiki/Anna_Lucasta_%28play%29) (CC BY-SA).

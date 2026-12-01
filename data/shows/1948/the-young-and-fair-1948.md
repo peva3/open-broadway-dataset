@@ -1,25 +1,250 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321054"
 title: "The Young and Fair"
 slug: "the-young-and-fair-1948"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1948-11-22"
-closing_date: "1949-01-08"
-preview_date: null
-performances: 64
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Fulton Theatre"
-  city: "New York"
-  id: "7238"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1948-11-22"
+  closing: "1949-01-08"
+counts:
+  previews: null
+  performances: 64
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Fulton Theatre"
+      city: "New York"
+      start: "1948-11-22"
+      end: "1949-01-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sue"
+      performer: "Ann Murphy"
+      person_id: "5372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally"
+      performer: "Ann Sorg"
+      person_id: "5427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carol"
+      performer: "Bette Stanley"
+      person_id: "10424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura Cantry"
+      performer: "Betty Morrissey"
+      person_id: "10743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drucilla Eldridge"
+      performer: "Doe Avedon"
+      person_id: "23708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mil Cheaver"
+      performer: "Frances Freeman"
+      person_id: "34632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sara Cantry"
+      performer: "Frances Starr"
+      person_id: "34830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emmy Foster"
+      performer: "Frieda Altman"
+      person_id: "37158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nancy Gear"
+      performer: "Julie Harris"
+      person_id: "61183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pauline"
+      performer: "Lee Truhill"
+      person_id: "65753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Selma Keeney"
+      performer: "Lenka Peterson"
+      person_id: "65965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lee Barron"
+      performer: "Lois Wheeler"
+      person_id: "68390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgetta"
+      performer: "Mary Lou Phelan"
+      person_id: "76004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frances Morritt"
+      performer: "Mercedes McCambridge"
+      person_id: "78212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Louise"
+      performer: "Patricia Bouchard"
+      person_id: "86930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patty Morritt"
+      performer: "Patricia Kirkland"
+      person_id: "87028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvia"
+      performer: "Peggy O'Connor"
+      person_id: "88642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria"
+      performer: "Rita Gam"
+      person_id: "93474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boots McGregor"
+      performer: "Sally Moffet"
+      person_id: "97960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen"
+      performer: "Vicki Carlson"
+      person_id: "107092"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "design"
+      role: "costume designer"
+      name: "Eleanore Goldsmith"
+      person_id: "29222"
+    - department: "design"
+      role: "scenic designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+  producers:
+    - role: "producer (in association with)"
+      name: "Richard W Krakauer"
+      person_id: "93230"
+    - role: "producer"
+      name: "Vinton Freedley"
+      person_id: "107518"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Young and Fair
@@ -34,8 +259,14 @@ sources:
 | Previewed from | — |
 | Closed | 1949-01-08 |
 | Performances | 64 |
-| Theatre | Fulton Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Fulton Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -62,7 +293,15 @@ sources:
 | Sue | Ann Murphy |
 | Sylvia | Peggy O'Connor |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -84,24 +323,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Vinton Freedley |
 | producer (in association with) | Richard W Krakauer |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | N Richard Nash |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

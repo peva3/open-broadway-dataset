@@ -1,30 +1,838 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-10647"
 title: "The Drowsy Chaperone"
 slug: "the-drowsy-chaperone-2006"
+aliases:
+  - "The Wedding Gift (working title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "2006-05-01"
-closing_date: "2007-12-30"
-preview_date: null
-performances: 674
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Marquis Theatre"
-  city: "New York"
-  id: "7040"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2006-05-01"
+  closing: "2007-12-30"
+counts:
+  previews: null
+  performances: 674
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Marquis Theatre"
+      city: "New York"
+      start: "2006-05-01"
+      end: "2007-12-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Andrea Chamberlain"
+      person_id: "4568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Angela Pupello"
+      person_id: "4983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Drowsy Chaperone"
+      performer: "Beth Leavel"
+      person_id: "10312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man in Chair"
+      performer: "Bob Martin"
+      person_id: "12082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aldolpho"
+      performer: "Danny Burstein"
+      person_id: "21151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "Eddie Korbich"
+      person_id: "26768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Underling"
+      performer: "Edward Hibbert"
+      person_id: "27970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gangster #2"
+      performer: "Garth Kravits"
+      person_id: "37665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Tottendale"
+      performer: "Georgia Engel"
+      person_id: "39712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gangster #1"
+      performer: "Jason Kravits"
+      person_id: "53145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jay Douglas"
+      person_id: "53265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kitty"
+      performer: "Jennifer Smith"
+      person_id: "54606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joey Sorge"
+      person_id: "56672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trix"
+      performer: "Kecia Lewis"
+      person_id: "62932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kilty Reidy"
+      person_id: "63776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Feldzieg"
+      performer: "Lenny Wolpe"
+      person_id: "65986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Linda Griffin"
+      person_id: "67753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Patrick Wetzel"
+      person_id: "87275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Stacia Fernandez"
+      person_id: "100755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janet Van De Graaff"
+      performer: "Sutton Foster"
+      person_id: "102288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert Martin"
+      performer: "Troy Britton Johnson"
+      person_id: "106226"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "dance/incidental music arranger"
+      name: "Glen Kelly"
+      person_id: "40925"
+    - department: "music"
+      role: "lyricist"
+      name: "Greg Morrison"
+      person_id: "41897"
+    - department: "music"
+      role: "orchestrator"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "musical director"
+      name: "Phil Reno"
+      person_id: "89615"
+    - department: "direction"
+      role: "assistant director"
+      name: "Casey Hushion"
+      person_id: "15237"
+    - department: "direction"
+      role: "choreographer"
+      name: "Casey Nicholaw"
+      person_id: "15244"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Josh Rhodes"
+      person_id: "60323"
+    - department: "design"
+      role: "sound designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian Monahan"
+      person_id: "12916"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Charlie Smith"
+      person_id: "17240"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Dustin O'Neill"
+      person_id: "25955"
+    - department: "design"
+      role: "costume designer"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "hair designer"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "make-up designer"
+      name: "Justen M Brosnan"
+      person_id: "61554"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Nick Borisjuk"
+      person_id: "84646"
+    - department: "design"
+      role: "website designer"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Sky Switser"
+      person_id: "100399"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Stephen Boulmetis"
+      person_id: "101207"
+  producers:
+    - role: "producer"
+      name: "Boyett Ostar Productions"
+      person_id: "12551"
+    - role: "associate producer"
+      name: "Mariano Tolentino Jr."
+      person_id: "73296"
+    - role: "producer (by special arrangement)"
+      name: "Paul Mack"
+      person_id: "87804"
+  crew:
+    - role: "production stage manager"
+      name: "Karen Moore"
+      person_id: "61815"
+    - role: "stage manager"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - role: "assistant stage manager"
+      name: "Rachel S McCutchen"
+      person_id: "90873"
+  orchestra:
+    - instrument: "percussion"
+      performer: "\"ii\" Bill Hayes"
+      person_id: "11149"
+      chair: null
+    - instrument: "drums"
+      performer: "Billy Miller"
+      person_id: "11581"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Dave Stahl"
+      person_id: "21450"
+      chair: null
+    - instrument: "guitar"
+      performer: "Ed Hamilton"
+      person_id: "26571"
+      chair: null
+    - instrument: "trombone"
+      performer: "Jeffrey Nelson"
+      person_id: "54332"
+      chair: null
+    - instrument: "keyboard"
+      performer: "Matt Perri"
+      person_id: "76617"
+      chair: null
+    - instrument: "bass"
+      performer: "Michael Kuennen"
+      person_id: "78867"
+      chair: null
+    - instrument: "reeds"
+      performer: "Tom Murray"
+      person_id: "105529"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2006-04-09"
+  last_week: "2007-12-30"
+  weeks: 91
+  total_gross: 63565088
+  total_attendance: 865975
+  total_performances: 674
+  average_ticket: 73.4
+  average_capacity_pct: 76.0
+  best_week: "2006-12-31"
+  best_week_gross: 1381180
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2006-04-09"
+      gross: 342398
+      attendance: 9930
+      capacity_pct: 76.86
+      performances: 0
+    - week: "2006-04-16"
+      gross: 438456
+      attendance: 10566
+      capacity_pct: 81.78
+      performances: 0
+    - week: "2006-04-23"
+      gross: 459334
+      attendance: 10603
+      capacity_pct: 82.07
+      performances: 0
+    - week: "2006-04-30"
+      gross: 401652
+      attendance: 10934
+      capacity_pct: 84.63
+      performances: 0
+    - week: "2006-05-07"
+      gross: 480630
+      attendance: 9583
+      capacity_pct: 74.26
+      performances: 8
+    - week: "2006-05-14"
+      gross: 633072
+      attendance: 10559
+      capacity_pct: 81.83
+      performances: 8
+    - week: "2006-05-21"
+      gross: 790020
+      attendance: 11931
+      capacity_pct: 92.57
+      performances: 8
+    - week: "2006-05-28"
+      gross: 843619
+      attendance: 12946
+      capacity_pct: 100.45
+      performances: 8
+    - week: "2006-06-04"
+      gross: 735905
+      attendance: 9560
+      capacity_pct: 74.18
+      performances: 8
+    - week: "2006-06-11"
+      gross: 911691
+      attendance: 11156
+      capacity_pct: 87.0
+      performances: 8
+    - week: "2006-06-18"
+      gross: 1016050
+      attendance: 12238
+      capacity_pct: 94.96
+      performances: 8
+    - week: "2006-06-25"
+      gross: 1032260
+      attendance: 12263
+      capacity_pct: 95.15
+      performances: 8
+    - week: "2006-07-02"
+      gross: 968059
+      attendance: 11447
+      capacity_pct: 88.82
+      performances: 8
+    - week: "2006-07-09"
+      gross: 913491
+      attendance: 10794
+      capacity_pct: 83.75
+      performances: 8
+    - week: "2006-07-16"
+      gross: 952371
+      attendance: 10787
+      capacity_pct: 83.7
+      performances: 8
+    - week: "2006-07-23"
+      gross: 908802
+      attendance: 10180
+      capacity_pct: 78.99
+      performances: 8
+    - week: "2006-07-30"
+      gross: 881457
+      attendance: 10041
+      capacity_pct: 77.91
+      performances: 8
+    - week: "2006-08-06"
+      gross: 874051
+      attendance: 10232
+      capacity_pct: 79.39
+      performances: 8
+    - week: "2006-08-13"
+      gross: 968982
+      attendance: 11314
+      capacity_pct: 87.79
+      performances: 8
+    - week: "2006-08-20"
+      gross: 885262
+      attendance: 10522
+      capacity_pct: 81.64
+      performances: 8
+    - week: "2006-08-27"
+      gross: 865913
+      attendance: 10421
+      capacity_pct: 80.86
+      performances: 8
+    - week: "2006-09-03"
+      gross: 968177
+      attendance: 11451
+      capacity_pct: 88.85
+      performances: 8
+    - week: "2006-09-10"
+      gross: 816005
+      attendance: 10268
+      capacity_pct: 79.67
+      performances: 8
+    - week: "2006-09-17"
+      gross: 912615
+      attendance: 11698
+      capacity_pct: 90.77
+      performances: 8
+    - week: "2006-09-24"
+      gross: 890480
+      attendance: 11317
+      capacity_pct: 87.81
+      performances: 8
+    - week: "2006-10-01"
+      gross: 966417
+      attendance: 11911
+      capacity_pct: 92.42
+      performances: 8
+    - week: "2006-10-08"
+      gross: 1047479
+      attendance: 12311
+      capacity_pct: 95.52
+      performances: 8
+    - week: "2006-10-15"
+      gross: 1007682
+      attendance: 12471
+      capacity_pct: 96.76
+      performances: 8
+    - week: "2006-10-22"
+      gross: 1009468
+      attendance: 12406
+      capacity_pct: 96.26
+      performances: 8
+    - week: "2006-10-29"
+      gross: 970964
+      attendance: 12111
+      capacity_pct: 93.97
+      performances: 8
+    - week: "2006-11-05"
+      gross: 862819
+      attendance: 10749
+      capacity_pct: 83.4
+      performances: 8
+    - week: "2006-11-12"
+      gross: 946388
+      attendance: 11010
+      capacity_pct: 85.43
+      performances: 8
+    - week: "2006-11-19"
+      gross: 908573
+      attendance: 10960
+      capacity_pct: 85.04
+      performances: 8
+    - week: "2006-11-26"
+      gross: 1031638
+      attendance: 11477
+      capacity_pct: 89.05
+      performances: 8
+    - week: "2006-12-03"
+      gross: 1016860
+      attendance: 11412
+      capacity_pct: 88.55
+      performances: 8
+    - week: "2006-12-10"
+      gross: 1073881
+      attendance: 11987
+      capacity_pct: 93.01
+      performances: 8
+    - week: "2006-12-17"
+      gross: 921735
+      attendance: 10647
+      capacity_pct: 82.61
+      performances: 8
+    - week: "2006-12-24"
+      gross: 677007
+      attendance: 8241
+      capacity_pct: 73.08
+      performances: 7
+    - week: "2006-12-31"
+      gross: 1381180
+      attendance: 13665
+      capacity_pct: 94.25
+      performances: 9
+    - week: "2007-01-07"
+      gross: 852133
+      attendance: 11526
+      capacity_pct: 89.43
+      performances: 8
+    - week: "2007-01-14"
+      gross: 812248
+      attendance: 10411
+      capacity_pct: 80.78
+      performances: 8
+    - week: "2007-01-21"
+      gross: 669889
+      attendance: 8826
+      capacity_pct: 68.48
+      performances: 8
+    - week: "2007-01-28"
+      gross: 689805
+      attendance: 8997
+      capacity_pct: 69.81
+      performances: 8
+    - week: "2007-02-04"
+      gross: 670110
+      attendance: 9903
+      capacity_pct: 76.84
+      performances: 8
+    - week: "2007-02-11"
+      gross: 630429
+      attendance: 8483
+      capacity_pct: 65.82
+      performances: 8
+    - week: "2007-02-18"
+      gross: 793242
+      attendance: 10178
+      capacity_pct: 78.97
+      performances: 8
+    - week: "2007-02-25"
+      gross: 792871
+      attendance: 10815
+      capacity_pct: 83.92
+      performances: 8
+    - week: "2007-03-04"
+      gross: 631482
+      attendance: 8856
+      capacity_pct: 68.72
+      performances: 8
+    - week: "2007-03-11"
+      gross: 725614
+      attendance: 9423
+      capacity_pct: 73.11
+      performances: 8
+    - week: "2007-03-18"
+      gross: 828384
+      attendance: 11306
+      capacity_pct: 87.73
+      performances: 8
+    - week: "2007-03-25"
+      gross: 776978
+      attendance: 10006
+      capacity_pct: 77.64
+      performances: 8
+    - week: "2007-04-01"
+      gross: 711953
+      attendance: 9587
+      capacity_pct: 74.39
+      performances: 8
+    - week: "2007-04-08"
+      gross: 878790
+      attendance: 11784
+      capacity_pct: 91.43
+      performances: 8
+    - week: "2007-04-15"
+      gross: 876508
+      attendance: 11363
+      capacity_pct: 88.17
+      performances: 8
+    - week: "2007-04-22"
+      gross: 766491
+      attendance: 10264
+      capacity_pct: 79.64
+      performances: 8
+    - week: "2007-04-29"
+      gross: 720036
+      attendance: 10001
+      capacity_pct: 77.6
+      performances: 8
+    - week: "2007-05-06"
+      gross: 637806
+      attendance: 8918
+      capacity_pct: 69.2
+      performances: 8
+    - week: "2007-05-13"
+      gross: 575711
+      attendance: 8016
+      capacity_pct: 62.2
+      performances: 8
+    - week: "2007-05-20"
+      gross: 663051
+      attendance: 8935
+      capacity_pct: 69.33
+      performances: 8
+    - week: "2007-05-27"
+      gross: 586164
+      attendance: 8280
+      capacity_pct: 64.25
+      performances: 8
+    - week: "2007-06-03"
+      gross: 494336
+      attendance: 6781
+      capacity_pct: 52.61
+      performances: 8
+    - week: "2007-06-10"
+      gross: 593483
+      attendance: 8162
+      capacity_pct: 63.0
+      performances: 8
+    - week: "2007-06-17"
+      gross: 549604
+      attendance: 7948
+      capacity_pct: 61.67
+      performances: 8
+    - week: "2007-06-24"
+      gross: 599469
+      attendance: 8737
+      capacity_pct: 67.79
+      performances: 8
+    - week: "2007-07-01"
+      gross: 531878
+      attendance: 8151
+      capacity_pct: 63.24
+      performances: 8
+    - week: "2007-07-08"
+      gross: 546616
+      attendance: 8730
+      capacity_pct: 67.74
+      performances: 8
+    - week: "2007-07-15"
+      gross: 523516
+      attendance: 7988
+      capacity_pct: 61.98
+      performances: 8
+    - week: "2007-07-22"
+      gross: 562669
+      attendance: 8813
+      capacity_pct: 68.38
+      performances: 8
+    - week: "2007-07-29"
+      gross: 561985
+      attendance: 8840
+      capacity_pct: 68.59
+      performances: 8
+    - week: "2007-08-05"
+      gross: 579122
+      attendance: 9259
+      capacity_pct: 71.84
+      performances: 8
+    - week: "2007-08-12"
+      gross: 551686
+      attendance: 8829
+      capacity_pct: 68.51
+      performances: 8
+    - week: "2007-08-19"
+      gross: 547131
+      attendance: 8575
+      capacity_pct: 66.53
+      performances: 8
+    - week: "2007-08-26"
+      gross: 444149
+      attendance: 7426
+      capacity_pct: 57.62
+      performances: 8
+    - week: "2007-09-02"
+      gross: 523623
+      attendance: 7980
+      capacity_pct: 61.92
+      performances: 8
+    - week: "2007-09-09"
+      gross: 430666
+      attendance: 7237
+      capacity_pct: 56.15
+      performances: 8
+    - week: "2007-09-16"
+      gross: 487005
+      attendance: 8256
+      capacity_pct: 64.06
+      performances: 8
+    - week: "2007-09-23"
+      gross: 443451
+      attendance: 7251
+      capacity_pct: 56.26
+      performances: 8
+    - week: "2007-09-30"
+      gross: 507312
+      attendance: 8257
+      capacity_pct: 64.07
+      performances: 8
+    - week: "2007-10-07"
+      gross: 515766
+      attendance: 7648
+      capacity_pct: 59.34
+      performances: 8
+    - week: "2007-10-14"
+      gross: 628505
+      attendance: 9636
+      capacity_pct: 74.77
+      performances: 8
+    - week: "2007-10-21"
+      gross: 605832
+      attendance: 9264
+      capacity_pct: 71.88
+      performances: 8
+    - week: "2007-10-28"
+      gross: 498972
+      attendance: 7833
+      capacity_pct: 60.78
+      performances: 8
+    - week: "2007-11-04"
+      gross: 369051
+      attendance: 6673
+      capacity_pct: 51.78
+      performances: 8
+    - week: "2007-11-11"
+      gross: 190529
+      attendance: 4168
+      capacity_pct: 64.68
+      performances: 4
+    - week: "2007-11-18"
+      gross: 0
+      attendance: 0
+      capacity_pct: 0.0
+      performances: 0
+    - week: "2007-11-25"
+      gross: 0
+      attendance: 0
+      capacity_pct: 0.0
+      performances: 0
+    - week: "2007-12-02"
+      gross: 331158
+      attendance: 4713
+      capacity_pct: 48.76
+      performances: 6
+    - week: "2007-12-09"
+      gross: 426555
+      attendance: 6287
+      capacity_pct: 48.78
+      performances: 8
+    - week: "2007-12-16"
+      gross: 336058
+      attendance: 5069
+      capacity_pct: 39.33
+      performances: 8
+    - week: "2007-12-23"
+      gross: 399531
+      attendance: 6856
+      capacity_pct: 53.2
+      performances: 8
+    - week: "2007-12-30"
+      gross: 782892
+      attendance: 10631
+      capacity_pct: 82.49
+      performances: 8
+wikipedia:
+  title: "The Drowsy Chaperone"
+  url: "https://en.wikipedia.org/wiki/The_Drowsy_Chaperone"
+  pageid: 4336376
+  match_score: 9
+  summary: "The Drowsy Chaperone is a Canadian musical with music and lyrics by Lisa Lambert and Greg Morrison, and a book by Bob Martin and Don McKellar.\nThe story concerns a middle-aged, asocial musical theater fan who, feeling \"blue\", decides to play for the audience an LP of his favorite musical, the fictional 1928 show The Drowsy Chaperone. As the record plays, the show – a parody of 1920s American musical comedy – comes to life onstage, as the man wryly comments on the music, story and actors. The fictional musical is about the intrigues surrounding an about-to-be-wed oil tycoon and a Broadway starlet.\nThe Drowsy Chaperone debuted in 1998 at The Rivoli in Toronto, and, after a 2005 run in Los Angeles, opened on Broadway on May 1, 2006. The show was nominated for multiple Broadway and West End theatre awards, winning five Tony Awards and seven Drama Desk Awards. The show has had major productions in Toronto, Los Angeles, New York, London, Melbourne and Japan, as well as two North American tours as well as Batemans Bay in New South Wales."
+  plot: "Man in Chair, a mousy, agoraphobic Broadway fanatic, seeking to cure his \"non-specific sadness\", listens to a recording of the fictional 1928 musical comedy, The Drowsy Chaperone, as he drinks. As he listens to this rare recording, the characters appear in his dingy apartment, and it is transformed into an impressive Broadway set with seashell footlights, sparkling furniture, painted backdrops, and glitzy costumes. Man in Chair provides a running commentary throughout the show from the stage, though he is on the audience's side of the fourth wall, invisible to the other characters.\nIn the opening number, \"Fancy Dress\", the premise and characters of the show are introduced: it's the day of the wedding of oil tycoon Robert Martin and Broadway star Janet Van De Graaff, who plans to give up her career for married life. Those in attendance include aging hostess Mrs. Tottendale; her loyal employee known only as Underling; Robert's best man, George; Broadway producer Feldzieg, who is hoping to persuade Janet to forgo marriage and continue starring in Feldzieg's Follies; ditzy flapper Kitty, who hopes to take Janet's place in the Follies; two gangsters disguised as pastry chefs; self-proclaimed famed Latin lover Aldolpho; Janet's alcoholic Chaperone, who is supposed to keep her away from Robert until the wedding; and Trix, an aviatrix who Man in Chair suggests to be coded as lesbian. Throughout the show, Man in Chair reveals information about these characters’ fictional actors:\nRobert was played by Percy Hyman, the face of the fictional, cocaine-containing All Bright Toothpaste. Man in Chair expresses his admiration for Hyman, remarking he “[likes] to think of [Hyman] panting and sweating after a long dance routine”. The gangsters were played by John and Peter Tall. Kitty and Feldzieg were played by the acting couple Sadie and Jack Adler. The Chaperone was played by Dame Beatrice Stockwell, seemingly Man in Chair's icon. Janet was played by Jane Roberts, who was known as the “Oops Girl”, a girl whose “sexual energy was so strong it caused men around her to … spill their drinks, drive their cars into trees [and the works]”. Adolpho was played by Roman Bartelli. Trix is said to have been played by a black actress, which Man in Chair says was a progressive move for the time of the fictional production; no name is given for Trix’s actress.\nThe gangsters reveal to Feldzieg that their boss has invested in the Follies and wants to make sure the show is a financial success, which it presumably will not be without Janet. They tell Feldzieg that he must sabotage the wedding and make sure Janet stays in show business. Feldzieg enlists the vain, easily manipulated Aldolpho to seduce Janet and spoil her relationship with Robert.\nMeanwhile, in his room, Robert realizes that he is nervous about the wedding. To get rid of his cold feet, he tap dances, and George, who is also nervous, joins in the dance (“Cold Feets”). George notes that tap dancing could be injurious, so he suggests that Robert go roller skating in the garden instead, while wearing a blindfold to keep him from seeing Janet. As George hypes himself up, the show is briefly interrupted by Man in Chair receiving a call, which he ignores (“Wedding Bells #1”).\nOutside by the pool, Janet tells reporters that she is happy to be getting married and ostensibly doesn't want to be an actress anymore (\"Show Off\"), but her song evolves into a big production number with stage tricks and an encore.\nIn Janet's room, Janet is having doubts about whether Robert really loves her, and she asks the Chaperone for advice. The Chaperone responds with the extemporaneous \"As We Stumble Along\", a \"rousing anthem to alcoholism\", which, Man in Chair explains Beatrice Stockwell insisted on including in the show. More helpfully, the chaperone tells Janet that she is feeling \"drowsy\" and must take a nap, giving Janet the opportunity to ask Robert if he loves her. Janet leaves for the garden, and Aldolpho enters, …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Drowsy Chaperone
 
 *Original musical · opened 01 May 2006 at the Marquis Theatre, New York*
+
+## Summary
+
+The Drowsy Chaperone is a Canadian musical with music and lyrics by Lisa Lambert and Greg Morrison, and a book by Bob Martin and Don McKellar.
+The story concerns a middle-aged, asocial musical theater fan who, feeling "blue", decides to play for the audience an LP of his favorite musical, the fictional 1928 show The Drowsy Chaperone. As the record plays, the show – a parody of 1920s American musical comedy – comes to life onstage, as the man wryly comments on the music, story and actors. The fictional musical is about the intrigues surrounding an about-to-be-wed oil tycoon and a Broadway starlet.
+The Drowsy Chaperone debuted in 1998 at The Rivoli in Toronto, and, after a 2005 run in Los Angeles, opened on Broadway on May 1, 2006. The show was nominated for multiple Broadway and West End theatre awards, winning five Tony Awards and seven Drama Desk Awards. The show has had major productions in Toronto, Los Angeles, New York, London, Melbourne and Japan, as well as two North American tours as well as Batemans Bay in New South Wales.
 
 ## Run
 
@@ -34,15 +842,24 @@ sources:
 | Previewed from | — |
 | Closed | 2007-12-30 |
 | Performances | 674 |
-| Theatre | Marquis Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Marquis Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Aldolpho | Danny Burstein |
-| Ensemble | Angela Pupello, Joey Sorge, Linda Griffin, Patrick Wetzel |
+| Ensemble | Angela Pupello |
+| Ensemble | Joey Sorge |
+| Ensemble | Linda Griffin |
+| Ensemble | Patrick Wetzel |
 | Feldzieg | Lenny Wolpe |
 | Gangster #1 | Jason Kravits |
 | Gangster #2 | Garth Kravits |
@@ -51,13 +868,20 @@ sources:
 | Kitty | Jennifer Smith |
 | Man in Chair | Bob Martin |
 | Mrs. Tottendale | Georgia Engel |
-| Performer | Andrea Chamberlain, Jay Douglas, Kilty Reidy, Stacia Fernandez |
+| Performer | Stacia Fernandez |
+| Performer | Andrea Chamberlain |
+| Performer | Jay Douglas |
+| Performer | Kilty Reidy |
 | Robert Martin | Troy Britton Johnson |
 | The Drowsy Chaperone | Beth Leavel |
 | Trix | Kecia Lewis |
 | Underling | Edward Hibbert |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -145,16 +969,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | synthesizer programmer | Jim Abbott |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 91 |
+| First report | 2006-04-09 |
+| Last report | 2007-12-30 |
+| Total gross | $63,565,088 |
+| Paid attendance | 865,975 |
+| Reported performances | 674 |
+| Average ticket | $73.40 |
+| Average capacity | 76.0% |
+| Best week | 2006-12-31 · $1,381,180 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Man in Chair, a mousy, agoraphobic Broadway fanatic, seeking to cure his "non-specific sadness", listens to a recording of the fictional 1928 musical comedy, The Drowsy Chaperone, as he drinks. As he listens to this rare recording, the characters appear in his dingy apartment, and it is transformed into an impressive Broadway set with seashell footlights, sparkling furniture, painted backdrops, and glitzy costumes. Man in Chair provides a running commentary throughout the show from the stage, though he is on the audience's side of the fourth wall, invisible to the other characters.
+In the opening number, "Fancy Dress", the premise and characters of the show are introduced: it's the day of the wedding of oil tycoon Robert Martin and Broadway star Janet Van De Graaff, who plans to give up her career for married life. Those in attendance include aging hostess Mrs. Tottendale; her loyal employee known only as Underling; Robert's best man, George; Broadway producer Feldzieg, who is hoping to persuade Janet to forgo marriage and continue starring in Feldzieg's Follies; ditzy flapper Kitty, who hopes to take Janet's place in the Follies; two gangsters disguised as pastry chefs; self-proclaimed famed Latin lover Aldolpho; Janet's alcoholic Chaperone, who is supposed to keep her away from Robert until the wedding; and Trix, an aviatrix who Man in Chair suggests to be coded as lesbian. Throughout the show, Man in Chair reveals information about these characters’ fictional actors:
+Robert was played by Percy Hyman, the face of the fictional, cocaine-containing All Bright Toothpaste. Man in Chair expresses his admiration for Hyman, remarking he “[likes] to think of [Hyman] panting and sweating after a long dance routine”. The gangsters were played by John and Peter Tall. Kitty and Feldzieg were played by the acting couple Sadie and Jack Adler. The Chaperone was played by Dame Beatrice Stockwell, seemingly Man in Chair's icon. Janet was played by Jane Roberts, who was known as the “Oops Girl”, a girl whose “sexual energy was so strong it caused men around her to … spill their drinks, drive their cars into trees [and the works]”. Adolpho was played by Roman Bartelli. Trix is said to have been played by a black actress, which Man in Chair says was a progressive move for the time of the fictional production; no name is given for Trix’s actress.
+The gangsters reveal to Feldzieg that their boss has invested in the Follies and wants to make sure the show is a financial success, which it presumably will not be without Janet. They tell Feldzieg that he must sabotage the wedding and make sure Janet stays in show business. Feldzieg enlists the vain, easily manipulated Aldolpho to seduce Janet and spoil her relationship with Robert.
+Meanwhile, in his room, Robert realizes that he is nervous about the wedding. To get rid of his cold feet, he tap dances, and George, who is also nervous, joins in the dance (“Cold Feets”). George notes that tap dancing could be injurious, so he suggests that Robert go roller skating in the garden instead, while wearing a blindfold to keep him from seeing Janet. As George hypes himself up, the show is briefly interrupted by Man in Chair receiving a call, which he ignores (“Wedding Bells #1”).
+Outside by the pool, Janet tells reporters that she is happy to be getting married and ostensibly doesn't want to be an actress anymore ("Show Off"), but her song evolves into a big production number with stage tricks and an encore.
+In Janet's room, Janet is having doubts about whether Robert really loves her, and she asks the Chaperone for advice. The Chaperone responds with the extemporaneous "As We Stumble Along", a "rousing anthem to alcoholism", which, Man in Chair explains Beatrice Stockwell insisted on including in the show. More helpfully, the chaperone tells Janet that she is feeling "drowsy" and must take a nap, giving Janet the opportunity to ask Robert if he loves her. Janet leaves for the garden, and Aldolpho enters, …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Drowsy Chaperone](https://en.wikipedia.org/wiki/The_Drowsy_Chaperone) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

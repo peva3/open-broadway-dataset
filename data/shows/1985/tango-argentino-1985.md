@@ -1,30 +1,365 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7475"
 title: "Tango Argentino"
 slug: "tango-argentino-1985"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1985-10-09"
-closing_date: "1986-03-30"
-preview_date: null
-performances: 199
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Mark Hellinger Theatre"
-  city: "New York"
-  id: "5053"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1985-10-09"
+  closing: "1986-03-30"
+counts:
+  previews: null
+  performances: 199
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Mark Hellinger Theatre"
+      city: "New York"
+      start: "1985-10-09"
+      end: "1986-03-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dancer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Alba Solís"
+      person_id: "1986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Carlos Rivarola"
+      person_id: "14530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Elba Berón"
+      person_id: "28943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Elsa María Mayoral"
+      person_id: "30253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Gloria and Eduardo"
+      person_id: "41162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Héctor Mayoral"
+      person_id: "47852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jovita Luna"
+      person_id: "60432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Juan Carlos Copes"
+      person_id: "60578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "María Nieves"
+      person_id: "76415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "María Rivarola"
+      person_id: "76416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soloist"
+      performer: "Naanim Timoyko"
+      person_id: "83279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Raúl Lavié"
+      person_id: "91834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "The Dinzels"
+      person_id: "103737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Virulazo and Elvira"
+      person_id: "108093"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer/lyricist"
+      name: "A Villaldo"
+      person_id: "362"
+    - department: "music"
+      role: "musical director"
+      name: "Luis Stazo"
+      person_id: "70145"
+    - department: "direction"
+      role: "director"
+      name: "Claudio Segovia"
+      person_id: "18880"
+    - department: "direction"
+      role: "choreographer"
+      name: "Juan Carlos Copes"
+      person_id: "60578"
+    - department: "design"
+      role: "hair designer"
+      name: "Jean Luc Don Vito"
+      person_id: "53833"
+  producers: []
+  crew:
+    - role: "stage manager"
+      name: "Otto von Breuning"
+      person_id: "86386"
+  orchestra:
+    - instrument: "violincello"
+      performer: "Dino Carlos Quarleri"
+      person_id: "23607"
+      chair: null
+    - instrument: "violin"
+      performer: "Eduardo Walczak"
+      person_id: "27629"
+      chair: null
+    - instrument: "piano"
+      performer: "Oscar Palermo"
+      person_id: "86254"
+      chair: null
+    - instrument: "bass"
+      performer: "Osvaldo Aulicino"
+      person_id: "86296"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1985-10-13"
+  last_week: "1986-03-30"
+  weeks: 23
+  total_gross: 6237247
+  total_attendance: 183607
+  total_performances: 183
+  average_ticket: 33.97
+  average_capacity_pct: 62.2
+  best_week: "1985-11-10"
+  best_week_gross: 380667
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1985-10-13"
+      gross: 300000
+      attendance: 9000
+      capacity_pct: 70.18
+      performances: 7
+    - week: "1985-10-20"
+      gross: 317336
+      attendance: 9274
+      capacity_pct: 72.32
+      performances: 8
+    - week: "1985-10-27"
+      gross: 370434
+      attendance: 10752
+      capacity_pct: 83.84
+      performances: 8
+    - week: "1985-11-03"
+      gross: 369090
+      attendance: 10635
+      capacity_pct: 82.93
+      performances: 8
+    - week: "1985-11-10"
+      gross: 380667
+      attendance: 11115
+      capacity_pct: 86.67
+      performances: 8
+    - week: "1985-11-17"
+      gross: 312788
+      attendance: 8952
+      capacity_pct: 69.81
+      performances: 8
+    - week: "1985-11-24"
+      gross: 310572
+      attendance: 8583
+      capacity_pct: 66.93
+      performances: 8
+    - week: "1985-12-01"
+      gross: 315797
+      attendance: 9440
+      capacity_pct: 73.61
+      performances: 8
+    - week: "1985-12-08"
+      gross: 310131
+      attendance: 8733
+      capacity_pct: 68.1
+      performances: 8
+    - week: "1985-12-15"
+      gross: 277368
+      attendance: 7807
+      capacity_pct: 60.88
+      performances: 8
+    - week: "1985-12-22"
+      gross: 229878
+      attendance: 6575
+      capacity_pct: 51.27
+      performances: 8
+    - week: "1985-12-29"
+      gross: 285297
+      attendance: 7537
+      capacity_pct: 58.77
+      performances: 8
+    - week: "1986-01-05"
+      gross: 346792
+      attendance: 8848
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1986-01-12"
+      gross: 226339
+      attendance: 6461
+      capacity_pct: 50.38
+      performances: 8
+    - week: "1986-01-19"
+      gross: 245843
+      attendance: 6946
+      capacity_pct: 54.16
+      performances: 8
+    - week: "1986-01-26"
+      gross: 203573
+      attendance: 4889
+      capacity_pct: 38.12
+      performances: 8
+    - week: "1986-02-02"
+      gross: 206855
+      attendance: 6506
+      capacity_pct: 50.73
+      performances: 8
+    - week: "1986-02-23"
+      gross: 156040
+      attendance: 5323
+      capacity_pct: 41.51
+      performances: 8
+    - week: "1986-03-02"
+      gross: 183046
+      attendance: 6241
+      capacity_pct: 48.67
+      performances: 8
+    - week: "1986-03-09"
+      gross: 208809
+      attendance: 7044
+      capacity_pct: 54.93
+      performances: 8
+    - week: "1986-03-16"
+      gross: 217430
+      attendance: 7268
+      capacity_pct: 56.67
+      performances: 8
+    - week: "1986-03-23"
+      gross: 192089
+      attendance: 6662
+      capacity_pct: 51.95
+      performances: 8
+    - week: "1986-03-30"
+      gross: 271073
+      attendance: 9016
+      capacity_pct: 70.31
+      performances: 8
+wikipedia:
+  title: "Tango Argentino (musical)"
+  url: "https://en.wikipedia.org/wiki/Tango_Argentino_%28musical%29"
+  pageid: 57298097
+  match_score: 13
+  summary: "Tango Argentino is a musical stage production about the history and many varieties of Argentine tango.  It was created and directed by Hector Orezzoli and Claudio Segovia, and premiered at the Festival d'Automne in Paris in 1983 and on Broadway in New York in 1985. The Mel Howard production became a world-wide success with numerous tours culminating with a Broadway revival in 1999–2000.  It set off a world-wide resurgence of tango, both as a social dance and as a musical genre.  Tango Argentino recreates on stage the history of tango from its beginnings in 19th-century Buenos Aires through the tango's golden age of the 1940s and 50s up to Piazzolla's tangos.  Most of the dancers in the show did their own choreography.\n\nTango Argentino was a totally unexpected hit.  It violated all the rules— It was low budget, used a single set, and showcased slim, athletic professional dancers, such as Nelson Avila, along with middle-aged dancers, such as Verulazo and Elvira Santamaría, all on the same stage. The average age of the cast was 42 years.All this glamour attends a show that even Argentines wouldn't invest in at the outset, a show that made it to Broadway largely by accident, a show …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Tango Argentino
 
 *Original revue · opened 09 October 1985 at the Mark Hellinger Theatre, New York*
+
+## Summary
+
+Tango Argentino is a musical stage production about the history and many varieties of Argentine tango.  It was created and directed by Hector Orezzoli and Claudio Segovia, and premiered at the Festival d'Automne in Paris in 1983 and on Broadway in New York in 1985. The Mel Howard production became a world-wide success with numerous tours culminating with a Broadway revival in 1999–2000.  It set off a world-wide resurgence of tango, both as a social dance and as a musical genre.  Tango Argentino recreates on stage the history of tango from its beginnings in 19th-century Buenos Aires through the tango's golden age of the 1940s and 50s up to Piazzolla's tangos.  Most of the dancers in the show did their own choreography.
+
+Tango Argentino was a totally unexpected hit.  It violated all the rules— It was low budget, used a single set, and showcased slim, athletic professional dancers, such as Nelson Avila, along with middle-aged dancers, such as Verulazo and Elvira Santamaría, all on the same stage. The average age of the cast was 42 years.All this glamour attends a show that even Argentines wouldn't invest in at the outset, a show that made it to Broadway largely by accident, a show …
 
 ## Run
 
@@ -34,18 +369,40 @@ sources:
 | Previewed from | — |
 | Closed | 1986-03-30 |
 | Performances | 199 |
-| Theatre | Mark Hellinger Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Mark Hellinger Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Dancer | Carlos Rivarola, Elsa María Mayoral, Gloria and Eduardo, Héctor Mayoral, Juan Carlos Copes, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, María Nieves, María Rivarola, The Dinzels, Virulazo and Elvira |
-| Singer | Alba Solís, Elba Berón, Jovita Luna, Raúl Lavié |
+| Dancer | The Dinzels |
+| Dancer | Virulazo and Elvira |
+| Dancer | Carlos Rivarola |
+| Dancer | Elsa María Mayoral |
+| Dancer | Gloria and Eduardo |
+| Dancer | Héctor Mayoral |
+| Dancer | Juan Carlos Copes |
+| Dancer | María Nieves |
+| Dancer | María Rivarola |
+| Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Singer | Alba Solís |
+| Singer | Elba Berón |
+| Singer | Jovita Luna |
+| Singer | Raúl Lavié |
 | Soloist | Naanim Timoyko |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -100,16 +457,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Nederlander Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 23 |
+| First report | 1985-10-13 |
+| Last report | 1986-03-30 |
+| Total gross | $6,237,247 |
+| Paid attendance | 183,607 |
+| Reported performances | 183 |
+| Average ticket | $33.97 |
+| Average capacity | 62.2% |
+| Best week | 1985-11-10 · $380,667 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Tango Argentino (musical)](https://en.wikipedia.org/wiki/Tango_Argentino_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

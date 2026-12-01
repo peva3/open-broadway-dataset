@@ -1,30 +1,243 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322106"
 title: "Three Men on a Horse"
 slug: "three-men-on-a-horse-1969"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1969-10-16"
-closing_date: "1970-01-10"
-preview_date: null
-performances: 100
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1969-10-16"
+  closing: "1970-01-10"
+counts:
+  previews: null
+  performances: 100
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1969-10-16"
+      end: "1970-01-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Frankie"
+      performer: "Al Nesor"
+      person_id: "1646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dora Lee"
+      performer: "Butterfly McQueen"
+      person_id: "13611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Tailor"
+      performer: "D Brian Wallach"
+      person_id: "20306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delivery Boy"
+      performer: "Don Simms"
+      person_id: "24107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotel Maid"
+      performer: "Dorothy Chace"
+      person_id: "24930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mabel"
+      performer: "Dorothy Loudon"
+      person_id: "25242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria"
+      performer: "Gloria Bleezarde"
+      person_id: "41027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Carver"
+      performer: "Gordon B Clarke"
+      person_id: "41236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie"
+      performer: "Hal Linden"
+      person_id: "42911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Erwin Trowbridge"
+      performer: "Jack Gilford"
+      person_id: "50271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al"
+      performer: "John Svar"
+      person_id: "58627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clarence Dobbins"
+      performer: "Leon Janney"
+      person_id: "66224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Carver"
+      performer: "Paul Ford"
+      person_id: "87607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Audrey Trowbridge"
+      performer: "Rosemary Prinz"
+      person_id: "96299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patsy"
+      performer: "Sam Levene"
+      person_id: "98139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry"
+      performer: "Wally Englehardt"
+      person_id: "108874"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "design"
+      role: "costume designer"
+      name: "A Christina Giannini"
+      person_id: "150"
+    - department: "design"
+      role: "scenic designer"
+      name: "Boyd Dumrose"
+      person_id: "12538"
+    - department: "design"
+      role: "lighting designer"
+      name: "Fred Allison"
+      person_id: "36286"
+  producers:
+    - role: "producer (in association with)"
+      name: "Henry R Stern"
+      person_id: "46335"
+    - role: "producer"
+      name: "Leonard J Goldberg"
+      person_id: "66394"
+  crew:
+    - role: "assistant stage manager"
+      name: "Kant"
+      person_id: "25904"
+    - role: "production stage manager"
+      name: "Wade Miller"
+      person_id: "108754"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Three Men on a Horse"
+  url: "https://en.wikipedia.org/wiki/Three_Men_on_a_Horse"
+  pageid: 17270969
+  match_score: 5
+  summary: "Three Men on a Horse is a three-act farce co-authored by John Cecil Holm and George Abbott. The comedy focuses on a man who discovers he has a talent for choosing the winning horse in a race as long as he never places a bet himself. Originally titled Hobby Horse by John Cecil Holm, Three Men On A Horse was a property controlled and produced by Alex Yokel, who reached out to Warner Bros. for  financial assistance; Warner agreed to provide financing on the condition Yokel find someone to doctor the script and direct the Broadway production. George Abbott, the director, who had since 1932 directed and produced each of his Broadway productions, immediately saw the potential. He rewrote the script and agreed to direct if he received co-author credit and split the author's royalties with Holm. Abbott wrote a third act, resulting in a new three-act play titled Three Men on a Horse."
+  plot: "Mild-mannered Erwin Trowbridge, bored with his suburban New Jersey life with his wife and brother-in-law and frustrated by his low-paying job writing greeting card verses, decides to declare his independence by skipping work and spending the day in a local saloon. There he meets three men who make a living by betting on horse races. When they discover Erwin has an almost supernatural ability to go through a racing form and pick the winners, they persuade him to join them at a New York City hotel and regularly give them tips. Complications arise when Erwin begins to miss his wife and job and his cronies insist he put some money on a horse himself, despite his claim he will lose his power if he places a bet."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Three Men on a Horse
 
 *Revival play · opened 16 October 1969 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+Three Men on a Horse is a three-act farce co-authored by John Cecil Holm and George Abbott. The comedy focuses on a man who discovers he has a talent for choosing the winning horse in a race as long as he never places a bet himself. Originally titled Hobby Horse by John Cecil Holm, Three Men On A Horse was a property controlled and produced by Alex Yokel, who reached out to Warner Bros. for  financial assistance; Warner agreed to provide financing on the condition Yokel find someone to doctor the script and direct the Broadway production. George Abbott, the director, who had since 1932 directed and produced each of his Broadway productions, immediately saw the potential. He rewrote the script and agreed to direct if he received co-author credit and split the author's royalties with Holm. Abbott wrote a third act, resulting in a new three-act play titled Three Men on a Horse.
 
 ## Run
 
@@ -34,8 +247,14 @@ sources:
 | Previewed from | — |
 | Closed | 1970-01-10 |
 | Performances | 100 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,11 +272,20 @@ sources:
 | Harry | Wally Englehardt |
 | Hotel Maid | Dorothy Chace |
 | Mabel | Dorothy Loudon |
-| Mr. Carver | Gordon B Clarke, Paul Ford |
+| Mr. Carver | Gordon B Clarke |
+| Mr. Carver | Paul Ford |
 | Patsy | Sam Levene |
 | The Tailor | D Brian Wallach |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,6 +317,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Kant |
 | production stage manager | Wade Miller |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -96,17 +328,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | John Cecil Holm |
 | production photographer | Bert Andrews |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Mild-mannered Erwin Trowbridge, bored with his suburban New Jersey life with his wife and brother-in-law and frustrated by his low-paying job writing greeting card verses, decides to declare his independence by skipping work and spending the day in a local saloon. There he meets three men who make a living by betting on horse races. When they discover Erwin has an almost supernatural ability to go through a racing form and pick the winners, they persuade him to join them at a New York City hotel and regularly give them tips. Complications arise when Erwin begins to miss his wife and job and his cronies insist he put some money on a horse himself, despite his claim he will lose his power if he places a bet.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Three Men on a Horse](https://en.wikipedia.org/wiki/Three_Men_on_a_Horse) (CC BY-SA).

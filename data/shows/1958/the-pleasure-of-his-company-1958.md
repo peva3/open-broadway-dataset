@@ -1,30 +1,205 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322968"
 title: "The Pleasure of His Company"
 slug: "the-pleasure-of-his-company-1958"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1958-10-22"
-closing_date: "1959-11-21"
-preview_date: null
-performances: 474
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1958-10-22"
+  closing: "1959-11-21"
+counts:
+  previews: null
+  performances: 474
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "1958-10-22"
+      end: "1959-11-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mackenzie Savage"
+      performer: "Charlie Ruggles"
+      person_id: "17234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katharine Dougherty"
+      performer: "Cornelia Otis Skinner"
+      person_id: "19808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Biddeford Poole"
+      performer: "Cyril Ritchard"
+      person_id: "20275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessica Poole"
+      performer: "Dolores Hart"
+      person_id: "23811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roger Henderson"
+      performer: "George Peppard"
+      person_id: "39237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Toy"
+      performer: "Jeff Killion"
+      person_id: "54189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Toy"
+      performer: "Jerry Fujikawa"
+      person_id: "54927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Dougherty"
+      performer: "Melville Ruick"
+      person_id: "78157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Biddeford Poole"
+      performer: "Patrick Waddington"
+      person_id: "87269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessica Poole"
+      performer: "Sandy Smith"
+      person_id: "98559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Dougherty"
+      performer: "Walter Abel"
+      person_id: "108909"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Cyril Ritchard"
+      person_id: "20275"
+    - department: "design"
+      role: "lighting designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "costume designer"
+      name: "Edith Head"
+      person_id: "27092"
+  producers:
+    - role: "producer"
+      name: "Frederick Brisson"
+      person_id: "36879"
+  crew:
+    - role: "production stage manager"
+      name: "Fred Hebert"
+      person_id: "36442"
+    - role: "stage manager"
+      name: "Gerald O'Brien"
+      person_id: "39920"
+    - role: "assistant stage manager"
+      name: "Jeff Killion"
+      person_id: "54189"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Pleasure of His Company"
+  url: "https://en.wikipedia.org/wiki/The_Pleasure_of_His_Company"
+  pageid: 12834270
+  match_score: 6
+  summary: "The Pleasure of His Company is a 1961 American comedy film starring Fred Astaire, Debbie Reynolds, Lilli Palmer  and  Tab Hunter directed by George Seaton and released by Paramount Pictures.  It is based on the 1958 play of the same name by Samuel A. Taylor and Cornelia Otis Skinner.\nAstaire was nominated for a Golden Globe award for his performance."
+  plot: "San Francisco debutante Jessica Poole hasn't seen her father, \"Pogo\" Poole, since the divorce between him and her mother, Katharine, many years before. Pogo went off to travel the world and enjoy himself, while Katharine remarried to stodgy banker Jim Dougherty.\nNow Jessica is about to marry Roger Henderson, a cattle rancher from the Valley of the Moon in Sonoma County, and Pogo has been invited to the wedding.\nPogo arrives, as charming as he ever was. He is delighted by Jessica, and captivates her in return. He makes peace with Katharine, and even wins over Toy, the Doughertys' prized cook, though not Jim and Roger.\nBut Pogo is still as irresponsible as before. He invites Jessica to come away with him and \"see the world.\" He even tries to break up her engagement, to Katharine's dismay. He also seems to be coming between Jim and Katharine, who has never quite got over her love for him.\nDespite Pogo's maneuvers, the wedding goes through. But Pogo has reserved two airline tickets: who's going with him? Jim, fearing that Pogo has won over Katharine again, escorts Pogo to the airport with Katharine and her father. Jim, stopping Katharine from buying cigarettes in the airport, fears she is leaving him to meet Pogo at the plane. Jim, Katharine, and her father standing in the waiting room to see Pogo off. Katharine is angered to see that Pogo has taken Jessica's portrait, to which Jim calms her down saying, \"Let him have it. After all, the poor guy is alone.\" Katharine's father then points to someone with Pogo, only for it to be revealed as Toy, much to Jim's dismay. Pogo and Katharine share a heartfelt smile and gaze into each other's eyes. Pogo boards a plane – with Toy."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Pleasure of His Company
 
 *Original play · opened 22 October 1958 at the Longacre Theatre, New York*
+
+## Summary
+
+The Pleasure of His Company is a 1961 American comedy film starring Fred Astaire, Debbie Reynolds, Lilli Palmer  and  Tab Hunter directed by George Seaton and released by Paramount Pictures.  It is based on the 1958 play of the same name by Samuel A. Taylor and Cornelia Otis Skinner.
+Astaire was nominated for a Golden Globe award for his performance.
 
 ## Run
 
@@ -34,22 +209,40 @@ sources:
 | Previewed from | — |
 | Closed | 1959-11-21 |
 | Performances | 474 |
-| Theatre | Longacre Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Biddeford Poole | Cyril Ritchard, Patrick Waddington |
-| Jessica Poole | Dolores Hart, Sandy Smith |
-| Jim Dougherty | Melville Ruick, Walter Abel |
+| Biddeford Poole | Cyril Ritchard |
+| Biddeford Poole | Patrick Waddington |
+| Jessica Poole | Dolores Hart |
+| Jessica Poole | Sandy Smith |
+| Jim Dougherty | Walter Abel |
+| Jim Dougherty | Melville Ruick |
 | Katharine Dougherty | Cornelia Otis Skinner |
 | Mackenzie Savage | Charlie Ruggles |
 | Roger Henderson | George Peppard |
-| Toy | Jeff Killion, Jerry Fujikawa |
+| Toy | Jeff Killion |
+| Toy | Jerry Fujikawa |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -82,6 +275,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Fred Hebert |
 | stage manager | Gerald O'Brien |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -91,17 +288,38 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Samuel Taylor |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+San Francisco debutante Jessica Poole hasn't seen her father, "Pogo" Poole, since the divorce between him and her mother, Katharine, many years before. Pogo went off to travel the world and enjoy himself, while Katharine remarried to stodgy banker Jim Dougherty.
+Now Jessica is about to marry Roger Henderson, a cattle rancher from the Valley of the Moon in Sonoma County, and Pogo has been invited to the wedding.
+Pogo arrives, as charming as he ever was. He is delighted by Jessica, and captivates her in return. He makes peace with Katharine, and even wins over Toy, the Doughertys' prized cook, though not Jim and Roger.
+But Pogo is still as irresponsible as before. He invites Jessica to come away with him and "see the world." He even tries to break up her engagement, to Katharine's dismay. He also seems to be coming between Jim and Katharine, who has never quite got over her love for him.
+Despite Pogo's maneuvers, the wedding goes through. But Pogo has reserved two airline tickets: who's going with him? Jim, fearing that Pogo has won over Katharine again, escorts Pogo to the airport with Katharine and her father. Jim, stopping Katharine from buying cigarettes in the airport, fears she is leaving him to meet Pogo at the plane. Jim, Katharine, and her father standing in the waiting room to see Pogo off. Katharine is angered to see that Pogo has taken Jessica's portrait, to which Jim calms her down saying, "Let him have it. After all, the poor guy is alone." Katharine's father then points to someone with Pogo, only for it to be revealed as Toy, much to Jim's dismay. Pogo and Katharine share a heartfelt smile and gaze into each other's eyes. Pogo boards a plane – with Toy.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Pleasure of His Company](https://en.wikipedia.org/wiki/The_Pleasure_of_His_Company) (CC BY-SA).

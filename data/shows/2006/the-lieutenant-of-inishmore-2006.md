@@ -1,31 +1,330 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11427"
 title: "The Lieutenant of Inishmore"
 slug: "the-lieutenant-of-inishmore-2006"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2006-05-03"
-closing_date: "2006-09-03"
-preview_date: null
-performances: 142
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "London"
-  id: "5194"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2006-05-03"
+  closing: "2006-09-03"
+counts:
+  previews: null
+  performances: 142
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Lyceum Theatre"
+        city: "London"
+        start: "2006-05-03"
+        end: "2006-09-03"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Mairead"
+      performer: "Alison Pill"
+      person_id: "3603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christy"
+      performer: "Andrew Connolly"
+      person_id: "4676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brendan"
+      performer: "Brian d'Arcy James"
+      person_id: "12974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mairead"
+      performer: "Cristin Milioti"
+      person_id: "20051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joey"
+      performer: "Dashiell Eaves"
+      person_id: "21374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Padraic"
+      performer: "David Wilmot"
+      person_id: "22423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Davey"
+      performer: "Domhnall Gleeson"
+      person_id: "23863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James"
+      performer: "Jeff Binder"
+      person_id: "54141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donny"
+      performer: "Peter Gerety"
+      person_id: "89169"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger"
+      name: "Andrew Ranken"
+      person_id: "4779"
+    - department: "music"
+      role: "composer (original music)"
+      name: "Matt McKenzie"
+      person_id: "76609"
+    - department: "direction"
+      role: "fight director"
+      name: "J David Brimmer"
+      person_id: "49359"
+    - department: "direction"
+      role: "director"
+      name: "Wilson Milam"
+      person_id: "111890"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Dale Knoth"
+      person_id: "20528"
+    - department: "design"
+      role: "lighting designer"
+      name: "Michael Chybowski"
+      person_id: "78536"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "sound designer"
+      name: "Obadiah Eaves"
+      person_id: "85640"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Renee Mariotti"
+      person_id: "92211"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Ryan Powers"
+      person_id: "97555"
+    - department: "design"
+      role: "scenic designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "costume designer"
+      name: "Theresa Squire"
+      person_id: "104267"
+  producers:
+    - role: "associate producer"
+      name: "Braun McFarlane Productions"
+      person_id: "12691"
+    - role: "producer"
+      name: "Randall L Wreghitt"
+      person_id: "91297"
+  crew:
+    - role: "production manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "stage manager"
+      name: "Freda Farrell"
+      person_id: "36726"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2006-04-23"
+  last_week: "2006-09-03"
+  weeks: 20
+  total_gross: 3808107
+  total_attendance: 76621
+  total_performances: 142
+  average_ticket: 49.7
+  average_capacity_pct: 60.0
+  best_week: "2006-09-03"
+  best_week_gross: 251405
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2006-04-23"
+      gross: 155784
+      attendance: 3287
+      capacity_pct: 59.42
+      performances: 0
+    - week: "2006-04-30"
+      gross: 165186
+      attendance: 3587
+      capacity_pct: 48.63
+      performances: 0
+    - week: "2006-05-07"
+      gross: 127727
+      attendance: 2617
+      capacity_pct: 35.48
+      performances: 6
+    - week: "2006-05-14"
+      gross: 191894
+      attendance: 3995
+      capacity_pct: 54.16
+      performances: 8
+    - week: "2006-05-21"
+      gross: 213190
+      attendance: 4163
+      capacity_pct: 73.71
+      performances: 8
+    - week: "2006-05-28"
+      gross: 212797
+      attendance: 4052
+      capacity_pct: 71.74
+      performances: 8
+    - week: "2006-06-04"
+      gross: 212182
+      attendance: 4245
+      capacity_pct: 75.16
+      performances: 8
+    - week: "2006-06-11"
+      gross: 222381
+      attendance: 4474
+      capacity_pct: 68.96
+      performances: 8
+    - week: "2006-06-18"
+      gross: 213761
+      attendance: 4078
+      capacity_pct: 62.85
+      performances: 8
+    - week: "2006-06-25"
+      gross: 200931
+      attendance: 3824
+      capacity_pct: 58.94
+      performances: 8
+    - week: "2006-07-02"
+      gross: 204765
+      attendance: 4188
+      capacity_pct: 64.55
+      performances: 8
+    - week: "2006-07-09"
+      gross: 183132
+      attendance: 3835
+      capacity_pct: 59.11
+      performances: 8
+    - week: "2006-07-16"
+      gross: 211753
+      attendance: 4228
+      capacity_pct: 65.17
+      performances: 8
+    - week: "2006-07-23"
+      gross: 203419
+      attendance: 4148
+      capacity_pct: 63.93
+      performances: 8
+    - week: "2006-07-30"
+      gross: 197644
+      attendance: 4064
+      capacity_pct: 62.64
+      performances: 8
+    - week: "2006-08-06"
+      gross: 162885
+      attendance: 3359
+      capacity_pct: 51.77
+      performances: 8
+    - week: "2006-08-13"
+      gross: 170734
+      attendance: 3458
+      capacity_pct: 53.3
+      performances: 8
+    - week: "2006-08-20"
+      gross: 155177
+      attendance: 3141
+      capacity_pct: 48.41
+      performances: 8
+    - week: "2006-08-27"
+      gross: 151360
+      attendance: 3142
+      capacity_pct: 48.43
+      performances: 8
+    - week: "2006-09-03"
+      gross: 251405
+      attendance: 4736
+      capacity_pct: 73.0
+      performances: 8
+wikipedia:
+  title: "The Lieutenant of Inishmore"
+  url: "https://en.wikipedia.org/wiki/The_Lieutenant_of_Inishmore"
+  pageid: 4630177
+  match_score: 7
+  summary: "The Lieutenant of Inishmore  is a black comedy by Martin McDonagh, in which the 'mad' leader of an Irish National Liberation Army splinter group discovers that his cat has been killed. It has been produced twice in the West End and on Broadway, where it received a Tony Award nomination for Best Play. In 2014, The Lieutenant of Inishmore was ranked in The Daily Telegraph as one of the 15 greatest plays ever written."
+  plot: "In Ireland in 1993, the Northern Ireland peace process is taking its faltering first steps. On the island of Inishmore, a middle aged man named Donny berates foolish teenager Davey for allegedly killing his cat, Wee Thomas, with his bike - although Davey claims innocence. Donny explains that he was only caring for the cat on behalf of his son Padraic. Padraic is an insane (so much so that he was considered too mad for the Irish Republican Army) Irish National Liberation Army (INLA) member known commonly as 'Mad Padraic' and loves Wee Tommy more than life itself so will cause carnage when he hears of his death. Despite his dismay, Donny forgives Davey after forcing a confession from him and miserably phones Padraic. Padraic receives the call while torturing a Belfast drug dealer named James, ready to cut his nipples off having already pulled off his toenails. When he hears that his beloved cat, Wee Thomas, is poorly, Padraic breaks down on the phone in front of James. James gives some advice on ringworm medication for the cat and promises not to sell drugs to kids any more. Padraic briefly suspects James of hoodwinking him to escape but ultimately unties him and gives him money for the bus to the hospital to inspect his potentially infected toes. Padraic then heads back home to the island of Inishmore, where he learns that Wee Thomas is not sick but has been killed and so is intent on revenge. It is then revealed that the cat was not killed by Davey but by two INLA members who did it to attract Padraic over to Inishmore so they could kill him as his madness makes him a liability. Padraic kills four people including them and two other cats before Wee Thomas is found alive and well; the first cat was mistaken for him. At this point only Donny and Davey are still alive and although annoyed at Wee Thomas for creating all this trouble, feed him cereal."
+  awards_text: "2006 Alfréd Radok Award for Best Play\n2006 Lucille Lortel Award for Outstanding Play (win)\n2006 Lucille Lortel Award for Outstanding Lead Actor – David Wilmot (win)\n2006 Obie Award for Playwriting – Martin McDonagh (win)\n2006 Tony Award Best Actor in a Play (Wilmot) (nomination)\n2006 Tony Award Best Direction of a Play (nomination)\n2006 Tony Award Best Featured Actor in a Play (Gleeson) (nomination)\n2006 Tony Award Best Featured Actress in a Play (Allison Pill) (nomination)\n2006 Tony Award Play (nomination)\n2009 Jeff Award for Outstanding Achievements in Special Effects – Steve Tolin\n2009 San Francisco Bay Area Critics Circle Award for Best Supporting Actor – Adam Farabee\n2009 San Francisco Bay Area Critics Circle Award for Fight Director – Dave Maier\n2009 San Francisco Bay Area Critics Circle Award for Best Ensemble\n2010 Los Angeles Drama Critics Circle Award for Lead Performance – Chris Pine"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Lieutenant of Inishmore
 
 *Original play · opened 03 May 2006 at the Lyceum Theatre, London*
+
+## Summary
+
+The Lieutenant of Inishmore  is a black comedy by Martin McDonagh, in which the 'mad' leader of an Irish National Liberation Army splinter group discovers that his cat has been killed. It has been produced twice in the West End and on Broadway, where it received a Tony Award nomination for Best Play. In 2014, The Lieutenant of Inishmore was ranked in The Daily Telegraph as one of the 15 greatest plays ever written.
 
 ## Run
 
@@ -35,8 +334,18 @@ sources:
 | Previewed from | — |
 | Closed | 2006-09-03 |
 | Performances | 142 |
-| Theatre | Lyceum Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Lyceum Theatre | London | 2006-05-03 | 2006-09-03 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -48,10 +357,15 @@ sources:
 | Donny | Peter Gerety |
 | James | Jeff Binder |
 | Joey | Dashiell Eaves |
-| Mairead | Alison Pill, Cristin Milioti |
+| Mairead | Cristin Milioti |
+| Mairead | Alison Pill |
 | Padraic | David Wilmot |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -100,6 +414,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production manager | Aurora Productions |
 | stage manager | Freda Farrell |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -110,18 +428,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Monique Carboni |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 20 |
+| First report | 2006-04-23 |
+| Last report | 2006-09-03 |
+| Total gross | $3,808,107 |
+| Paid attendance | 76,621 |
+| Reported performances | 142 |
+| Average ticket | $49.70 |
+| Average capacity | 60.0% |
+| Best week | 2006-09-03 · $251,405 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In Ireland in 1993, the Northern Ireland peace process is taking its faltering first steps. On the island of Inishmore, a middle aged man named Donny berates foolish teenager Davey for allegedly killing his cat, Wee Thomas, with his bike - although Davey claims innocence. Donny explains that he was only caring for the cat on behalf of his son Padraic. Padraic is an insane (so much so that he was considered too mad for the Irish Republican Army) Irish National Liberation Army (INLA) member known commonly as 'Mad Padraic' and loves Wee Tommy more than life itself so will cause carnage when he hears of his death. Despite his dismay, Donny forgives Davey after forcing a confession from him and miserably phones Padraic. Padraic receives the call while torturing a Belfast drug dealer named James, ready to cut his nipples off having already pulled off his toenails. When he hears that his beloved cat, Wee Thomas, is poorly, Padraic breaks down on the phone in front of James. James gives some advice on ringworm medication for the cat and promises not to sell drugs to kids any more. Padraic briefly suspects James of hoodwinking him to escape but ultimately unties him and gives him money for the bus to the hospital to inspect his potentially infected toes. Padraic then heads back home to the island of Inishmore, where he learns that Wee Thomas is not sick but has been killed and so is intent on revenge. It is then revealed that the cat was not killed by Davey but by two INLA members who did it to attract Padraic over to Inishmore so they could kill him as his madness makes him a liability. Padraic kills four people including them and two other cats before Wee Thomas is found alive and well; the first cat was mistaken for him. At this point only Donny and Davey are still alive and although annoyed at Wee Thomas for creating all this trouble, feed him cereal.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is in London, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Lieutenant of Inishmore](https://en.wikipedia.org/wiki/The_Lieutenant_of_Inishmore) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

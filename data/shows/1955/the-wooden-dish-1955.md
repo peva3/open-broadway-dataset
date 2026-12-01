@@ -1,25 +1,182 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322910"
 title: "The Wooden Dish"
 slug: "the-wooden-dish-1955"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1955-10-06"
-closing_date: "1955-10-15"
-preview_date: null
-performances: 12
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1955-10-06"
+  closing: "1955-10-15"
+counts:
+  previews: null
+  performances: 12
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1955-10-06"
+      end: "1955-10-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Janey Stewart"
+      performer: "Barbara Barrie"
+      person_id: "8126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Yaeger"
+      performer: "Edgar Stehli"
+      person_id: "26954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Glenn Dennison"
+      performer: "Gordon Tanner"
+      person_id: "41359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Dennison"
+      performer: "Jacqueline Scott"
+      person_id: "50984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Floyd Dennison"
+      performer: "James Westerfield"
+      person_id: "52288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie Bockser"
+      performer: "Jane Rose"
+      person_id: "52739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed Mason"
+      performer: "John Randolph"
+      person_id: "58402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lon (Pop) Dennison"
+      performer: "Louis Calhern"
+      person_id: "69013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Forsythe"
+      performer: "Orville Sherman"
+      person_id: "86188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara Dennison"
+      performer: "Polly Rowles"
+      person_id: "90311"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Louis Calhern"
+      person_id: "69013"
+    - department: "design"
+      role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "costume designer"
+      name: "John Boyt"
+      person_id: "56949"
+  producers:
+    - role: "producer"
+      name: "Armand Deutsch"
+      person_id: "6639"
+  crew:
+    - role: "production stage manager"
+      name: "Edward McHugh"
+      person_id: "28128"
+    - role: "assistant stage manager"
+      name: "Joseph L Graham"
+      person_id: "59741"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Wooden Dish
@@ -34,8 +191,14 @@ sources:
 | Previewed from | — |
 | Closed | 1955-10-15 |
 | Performances | 12 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +215,15 @@ sources:
 | Sam Yaeger | Edgar Stehli |
 | Susan Dennison | Jacqueline Scott |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,6 +254,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Joseph L Graham |
 | production stage manager | Edward McHugh |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -92,17 +267,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | musician | Max Hamlisch |
 | playwright | Edmund Morris |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

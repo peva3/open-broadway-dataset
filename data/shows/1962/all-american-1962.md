@@ -1,31 +1,485 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3125"
 title: "All American"
 slug: "all-american-1962"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1962-03-19"
-closing_date: "1962-05-26"
-preview_date: null
-performances: 80
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Erlanger Theatre"
-  city: "Philadelphia"
-  id: "5187"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1962-03-19"
+  closing: "1962-05-26"
+counts:
+  previews: null
+  performances: 80
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Erlanger Theatre"
+        city: "Philadelphia"
+        start: "1962-03-19"
+        end: "1962-05-26"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Susan"
+      performer: "Anita Gillette"
+      person_id: "5116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Head Immigration Officer"
+      performer: "Barney Martin"
+      person_id: "8468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Feinschveiger"
+      performer: "Bernie West"
+      person_id: "9801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Whistler's Mother"
+      performer: "Betty Oakes"
+      person_id: "10762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy"
+      performer: "Bill Bums"
+      person_id: "11059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Football Player"
+      performer: "Bill Burns"
+      person_id: "11061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Bill Landrum"
+      person_id: "11182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farquar"
+      performer: "Bill Starr"
+      person_id: "11289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fountainhead"
+      performer: "Bob Bakanic"
+      person_id: "11921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Bonnie Brody"
+      person_id: "12402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Catherine Gale"
+      person_id: "15374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Cathy Conklin"
+      person_id: "15516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Charlene Mehl"
+      person_id: "15842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shindler"
+      performer: "\"ii\" David Thomas"
+      person_id: "22339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Immigrant"
+      performer: "Don Atkinson"
+      person_id: "23904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Ed Kresley"
+      person_id: "26588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth Hawkes-Bullock"
+      performer: "Eileen Herlie"
+      person_id: "28760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swing Boy"
+      performer: "Frank Virgulto"
+      person_id: "36047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Taxi"
+      performer: "Fred Randall"
+      person_id: "36604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henderson"
+      performer: "Fritz Weaver"
+      person_id: "37218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Immigrant"
+      performer: "George Lindsey"
+      person_id: "39040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Jed Allan"
+      person_id: "54120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Immigrant"
+      performer: "Jerry Howard"
+      person_id: "54946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Immigrant"
+      performer: "Joe McWherter"
+      person_id: "56425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Immigrant"
+      performer: "John Drew"
+      person_id: "57306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Immigrant"
+      performer: "\"ii\" John Drew"
+      person_id: "57308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Football Player"
+      performer: "Joseph Gentry"
+      person_id: "59613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Football Player"
+      performer: "Joseph McWherter"
+      person_id: "59843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Immigrant"
+      performer: "Karen Sargent"
+      person_id: "61831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Kip Watson"
+      person_id: "63902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Linda Rae Hager"
+      person_id: "67810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lori Rogers"
+      person_id: "68652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mannikin"
+      performer: "Mary Jane Ferguson"
+      person_id: "75903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Taxi"
+      performer: "Michael Gentry"
+      person_id: "78691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coach Hulkington Stockworth"
+      performer: "Mort Marshall"
+      person_id: "81903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Taxi"
+      performer: "Norman Riggins"
+      person_id: "85479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Fodorski"
+      performer: "Ray Bolger"
+      person_id: "91473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Boy"
+      performer: "Robert Lone"
+      person_id: "94439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edwin Bricker"
+      performer: "Ron Husmann"
+      person_id: "95634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Selma Malinou"
+      person_id: "99240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Homecoming Queen"
+      performer: "Sharon Vaughn"
+      person_id: "99555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "\"i\" Sharon Vaughn"
+      person_id: "99556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Trudy Carole"
+      person_id: "106250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Vicki Belmonte"
+      person_id: "107089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Immigrant"
+      performer: "Warren Hays"
+      person_id: "109509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peddler"
+      performer: "Will B. Able"
+      person_id: "109920"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Charles Strouse"
+      person_id: "17016"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Don Plumby"
+      person_id: "24070"
+    - department: "music"
+      role: "lyricist"
+      name: "Lee Adams"
+      person_id: "65547"
+    - department: "music"
+      role: "orchestrator"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Trude Rittman"
+      person_id: "106238"
+    - department: "direction"
+      role: "choreographer"
+      name: "Danny Daniels"
+      person_id: "21155"
+    - department: "direction"
+      role: "director"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "design"
+      role: "costume designer"
+      name: "Patton Campbell"
+      person_id: "87378"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Richard Bianchi"
+      person_id: "92524"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Richard Casler"
+      person_id: "92584"
+    - department: "design"
+      role: "hair designer"
+      name: "Ronald De Mann"
+      person_id: "95742"
+  producers:
+    - role: "producer"
+      name: "Edward Padula"
+      person_id: "28192"
+    - role: "producer (in association with)"
+      name: "L Slade Brown"
+      person_id: "64400"
+  crew:
+    - role: "production manager"
+      name: "Duane Camp"
+      person_id: "25859"
+    - role: "assistant stage manager"
+      name: "Fred Kimbrough"
+      person_id: "36498"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "All American (musical)"
+  url: "https://en.wikipedia.org/wiki/All_American_%28musical%29"
+  pageid: 1941942
+  match_score: 13
+  summary: "All American is a musical with a book by Mel Brooks, lyrics by Lee Adams, and music by Charles Strouse. Based on the Robert Lewis Taylor 1950 novel Professor Fodorski, it is set on the campus of the fictional Southern Baptist Institute of Technology: the worlds of science and sports collide when the principles of engineering are applied to football strategies, and football strategies are used to teach the principles of engineering. The techniques of a Hungarian immigrant, Professor Fodorski, prove to be successful, resulting in a winning team, and he finds himself the target of a Madison Avenue ad man who wants to exploit his new-found fame.\nThe Broadway production, in 1962, starred Ray Bolger. It drew mostly unfavorable reviews and ran for 80 performances, though the song \"Once Upon a Time\" became popular."
+  plot: "Act 1\nA group of immigrants arrives via plane in New York (\"Melt Us\").  Among them is Professor Stanislaus Fodorski, who has accepted a position as professor of engineering at a small college. Taking a bus to the campus, he marvels at the panorama passing by (\"What a Country!\"). He is greeted by the school's dean, Elizabeth Hawkes-Bullock. Surprised that the dean is a woman, he is even more surprised to learn he will be boarding in a room in her house. An accomplished author, he confesses doubt about his teaching skills, and she admits the school may not be strong academically, but needs more teachers who think of their students as \"Our Children\". Two of those students are confined to their respective dorm rooms after Doctor Snoops, professor of comparative religion, catches Ed Bricker climbing the ivy to visit Susan Thompson's room (\"Animal Attraction\").\nFodorski's first engineering class does not go over well with any of the students except Ed, who has always been interested in bridges (\"We Speak the Same Language\"). The professor's fears about his teaching skills vanish when he watches his first football game, which he sees as an example of applied engineering (\"I Can Teach Them!\"). He starts incorporating football strategy into his lessons, and soon all his students are engaged and learning (\"It's Fun to Think\"). The admiration between the dean and the professor grows, and one evening, they reminisce about past romances (\"Once Upon a Time\"). Less happy is Susan, still confined to her dorm room and unable to join in the \"Nightlife\" fun on campus, but her mood changes when Ed appears on her balcony trellis. After a short visit, he climbs down the ivy, ecstatic about their growing affection for each other (\"I've Just Seen Her\"), and is almost caught again by Dr. Snoops, but Dean Hawkes-Booth's sudden arrival allows Ed to slip away unnoticed.\nFodorski visits the gym to give a pep talk to Ed and the rest of the football team (\"Physical Fitness\"). The team's spirits are high on the day of the game against the school's rivals (\"The Fight Song\"), but their performance on the field is terrible. Coach \"Hulk\" Stockworth is knocked out by a charging player from the other side, and the only one who can take over is Fodorski. Following his advice to think of his legs as a giant lever, Ed kicks a 98-yard field goal, winning the game.\nAct 2\nProfessor Fodorski's sudden rise to fame has been noticed by Henderson, the owner of an advertising company called Exploiters Unlimited. Henderson plots to exploit the professor, make much money, then get him deported. Back on campus, the big hero at the Homecoming Ball is Ed \"Bricker-the-Kicker\", who accepts an award for his game-winning kick, claiming that \"I Couldn't Have Done It Alone.\"  Outside the ball, Fodorski proposes to the dean, who happily accepts (\"If I Were You\"). Suddenly, Henderson appears with a different kind of proposal, to form a Fodorski Foundation, and after a little persuasion, the professor agrees (\"Have a Dream\").\nThe football team has been winning game after game, and they are soon heading for the Cotton Bowl. As their successes continue, Fodorski's name is being used to endorse hundreds of products, and his face is on the cover of many magazines (\"I'm Fascinating\"). Ed Bricker's ego has also grown with each win, and he has given up interest in engineering in favor of professional football.\nEd has also lost interest in Susan, who pleads for help from the dean. Feeling ignored by Fodorski, the dean shows up in Ed's dormitory with martinis and dressed seductively, planning to get him disqualified from the football team (\"The Real Me\"). Dr. Snoops arrives with the school president, who fires the dean. Hearing the news, Fodorski is shocked, and realizes he needs to make things right (\"Which Way?\"). He benches Ed so the school will lose the Cotton Bowl, thwarting Ed's hopes for a football career, and ruining Henderson as the Fodorski Foundation collapses. The two pairs of lovers …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # All American
 
 *Original musical · opened 19 March 1962 at the Erlanger Theatre, Philadelphia*
+
+## Summary
+
+All American is a musical with a book by Mel Brooks, lyrics by Lee Adams, and music by Charles Strouse. Based on the Robert Lewis Taylor 1950 novel Professor Fodorski, it is set on the campus of the fictional Southern Baptist Institute of Technology: the worlds of science and sports collide when the principles of engineering are applied to football strategies, and football strategies are used to teach the principles of engineering. The techniques of a Hungarian immigrant, Professor Fodorski, prove to be successful, resulting in a winning team, and he finds himself the target of a Madison Avenue ad man who wants to exploit his new-found fame.
+The Broadway production, in 1962, starred Ray Bolger. It drew mostly unfavorable reviews and ran for 80 performances, though the song "Once Upon a Time" became popular.
 
 ## Run
 
@@ -35,8 +489,18 @@ sources:
 | Previewed from | — |
 | Closed | 1962-05-26 |
 | Performances | 80 |
-| Theatre | Erlanger Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Erlanger Theatre | Philadelphia | 1962-03-19 | 1962-05-26 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -44,31 +508,56 @@ sources:
 | --- | --- |
 | Coach Hulkington Stockworth | Mort Marshall |
 | Cowboy | Bill Bums |
-| Dancer | Bill Landrum, Linda Rae Hager, Trudy Carole |
-| Dancing Ensemble | Cathy Conklin, Charlene Mehl, Ed Kresley, Kip Watson |
+| Dancer | Trudy Carole |
+| Dancer | Bill Landrum |
+| Dancer | Linda Rae Hager |
+| Dancing Ensemble | Cathy Conklin |
+| Dancing Ensemble | Charlene Mehl |
+| Dancing Ensemble | Ed Kresley |
+| Dancing Ensemble | Kip Watson |
 | Edwin Bricker | Ron Husmann |
 | Elizabeth Hawkes-Bullock | Eileen Herlie |
 | Farquar | Bill Starr |
 | Feinschveiger | Bernie West |
 | First Boy | Robert Lone |
-| Football Player | Bill Burns, Joseph Gentry, Joseph McWherter |
+| Football Player | Bill Burns |
+| Football Player | Joseph Gentry |
+| Football Player | Joseph McWherter |
 | Fountainhead | Bob Bakanic |
 | Head Immigration Officer | Barney Martin |
 | Henderson | Fritz Weaver |
 | Homecoming Queen | Sharon Vaughn |
-| Immigrant | "ii" John Drew, Don Atkinson, George Lindsey, Jerry Howard, Joe McWherter, John Drew, Karen Sargent, Warren Hays |
+| Immigrant | Warren Hays |
+| Immigrant | Don Atkinson |
+| Immigrant | George Lindsey |
+| Immigrant | Jerry Howard |
+| Immigrant | Joe McWherter |
+| Immigrant | John Drew |
+| Immigrant | "ii" John Drew |
+| Immigrant | Karen Sargent |
 | Mannikin | Mary Jane Ferguson |
 | Peddler | Will B. Able |
 | Professor Fodorski | Ray Bolger |
 | Shindler | "ii" David Thomas |
-| Singer | "i" Sharon Vaughn, Catherine Gale, Lori Rogers, Vicki Belmonte |
-| Singing Ensemble | Bonnie Brody, Jed Allan, Selma Malinou |
+| Singer | Vicki Belmonte |
+| Singer | Catherine Gale |
+| Singer | Lori Rogers |
+| Singer | "i" Sharon Vaughn |
+| Singing Ensemble | Bonnie Brody |
+| Singing Ensemble | Jed Allan |
+| Singing Ensemble | Selma Malinou |
 | Susan | Anita Gillette |
 | Swing Boy | Frank Virgulto |
-| Taxi | Fred Randall, Michael Gentry, Norman Riggins |
+| Taxi | Fred Randall |
+| Taxi | Michael Gentry |
+| Taxi | Norman Riggins |
 | Whistler's Mother | Betty Oakes |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -117,6 +606,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Fred Kimbrough |
 | production manager | Duane Camp |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -132,18 +625,43 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on novel) | Robert Lewis Taylor |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act 1
+A group of immigrants arrives via plane in New York ("Melt Us").  Among them is Professor Stanislaus Fodorski, who has accepted a position as professor of engineering at a small college. Taking a bus to the campus, he marvels at the panorama passing by ("What a Country!"). He is greeted by the school's dean, Elizabeth Hawkes-Bullock. Surprised that the dean is a woman, he is even more surprised to learn he will be boarding in a room in her house. An accomplished author, he confesses doubt about his teaching skills, and she admits the school may not be strong academically, but needs more teachers who think of their students as "Our Children". Two of those students are confined to their respective dorm rooms after Doctor Snoops, professor of comparative religion, catches Ed Bricker climbing the ivy to visit Susan Thompson's room ("Animal Attraction").
+Fodorski's first engineering class does not go over well with any of the students except Ed, who has always been interested in bridges ("We Speak the Same Language"). The professor's fears about his teaching skills vanish when he watches his first football game, which he sees as an example of applied engineering ("I Can Teach Them!"). He starts incorporating football strategy into his lessons, and soon all his students are engaged and learning ("It's Fun to Think"). The admiration between the dean and the professor grows, and one evening, they reminisce about past romances ("Once Upon a Time"). Less happy is Susan, still confined to her dorm room and unable to join in the "Nightlife" fun on campus, but her mood changes when Ed appears on her balcony trellis. After a short visit, he climbs down the ivy, ecstatic about their growing affection for each other ("I've Just Seen Her"), and is almost caught again by Dr. Snoops, but Dean Hawkes-Booth's sudden arrival allows Ed to slip away unnoticed.
+Fodorski visits the gym to give a pep talk to Ed and the rest of the football team ("Physical Fitness"). The team's spirits are high on the day of the game against the school's rivals ("The Fight Song"), but their performance on the field is terrible. Coach "Hulk" Stockworth is knocked out by a charging player from the other side, and the only one who can take over is Fodorski. Following his advice to think of his legs as a giant lever, Ed kicks a 98-yard field goal, winning the game.
+Act 2
+Professor Fodorski's sudden rise to fame has been noticed by Henderson, the owner of an advertising company called Exploiters Unlimited. Henderson plots to exploit the professor, make much money, then get him deported. Back on campus, the big hero at the Homecoming Ball is Ed "Bricker-the-Kicker", who accepts an award for his game-winning kick, claiming that "I Couldn't Have Done It Alone."  Outside the ball, Fodorski proposes to the dean, who happily accepts ("If I Were You"). Suddenly, Henderson appears with a different kind of proposal, to form a Fodorski Foundation, and after a little persuasion, the professor agrees ("Have a Dream").
+The football team has been winning game after game, and they are soon heading for the Cotton Bowl. As their successes continue, Fodorski's name is being used to endorse hundreds of products, and his face is on the cover of many magazines ("I'm Fascinating"). Ed Bricker's ego has also grown with each win, and he has given up interest in engineering in favor of professional football.
+Ed has also lost interest in Susan, who pleads for help from the dean. Feeling ignored by Fodorski, the dean shows up in Ed's dormitory with martinis and dressed seductively, planning to get him disqualified from the football team ("The Real Me"). Dr. Snoops arrives with the school president, who fires the dean. Hearing the news, Fodorski is shocked, and realizes he needs to make things right ("Which Way?"). He benches Ed so the school will lose the Cotton Bowl, thwarting Ed's hopes for a football career, and ruining Henderson as the Fodorski Foundation collapses. The two pairs of lovers …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is in Philadelphia, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [All American (musical)](https://en.wikipedia.org/wiki/All_American_%28musical%29) (CC BY-SA).

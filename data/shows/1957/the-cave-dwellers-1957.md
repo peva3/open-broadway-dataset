@@ -1,30 +1,202 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321305"
 title: "The Cave Dwellers"
 slug: "the-cave-dwellers-1957"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1957-10-19"
-closing_date: "1958-01-11"
-preview_date: null
-performances: 97
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Bijou Theatre"
-  city: "New York"
-  id: "7145"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1957-10-19"
+  closing: "1958-01-11"
+counts:
+  previews: null
+  performances: 97
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Bijou Theatre"
+      city: "New York"
+      start: "1957-10-19"
+      end: "1958-01-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "The King"
+      performer: "Barry Jones"
+      person_id: "8546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wrecking Crew Boss"
+      performer: "Clifton James"
+      person_id: "19130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Queen"
+      performer: "Eugenie Leontovich"
+      person_id: "32508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Young Queen"
+      performer: "Francine Amdur"
+      person_id: "34938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Father"
+      performer: "Gerald Hiken"
+      person_id: "39893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Arab Chief"
+      performer: "Ivan Dixon"
+      person_id: "49101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Man"
+      performer: "John Alderman"
+      person_id: "56756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Factory Foreman"
+      performer: "Ronald Weyand"
+      person_id: "95822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Girl"
+      performer: "Susan Harrison"
+      person_id: "102105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mother"
+      performer: "Vergel Cook"
+      person_id: "106957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Duke"
+      performer: "Wayne Morris"
+      person_id: "109614"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "lighting designer"
+      name: "Lee Watson"
+      person_id: "65761"
+    - department: "design"
+      role: "costume designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "scenic designer"
+      name: "William Pitkin"
+      person_id: "111320"
+  producers:
+    - role: "producer"
+      name: "Stanley Chase"
+      person_id: "100854"
+  crew:
+    - role: "production stage manager"
+      name: "Chuck Smith"
+      person_id: "18228"
+    - role: "stage manager"
+      name: "John Weaver"
+      person_id: "58800"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Cave Dwellers"
+  url: "https://en.wikipedia.org/wiki/The_Cave_Dwellers"
+  pageid: 76556159
+  match_score: 9
+  summary: "The Cave Dwellers is a dramatic stage play written by American playwright William Saroyan. The play premiered on Broadway at the Bijou Theatre in 1957. The play follows a group of people who are homeless residing inside an abandoned theatre, until a demolition crew shows up."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Cave Dwellers
 
 *Original play · opened 19 October 1957 at the Bijou Theatre, New York*
+
+## Summary
+
+The Cave Dwellers is a dramatic stage play written by American playwright William Saroyan. The play premiered on Broadway at the Bijou Theatre in 1957. The play follows a group of people who are homeless residing inside an abandoned theatre, until a demolition crew shows up.
 
 ## Run
 
@@ -34,8 +206,14 @@ sources:
 | Previewed from | — |
 | Closed | 1958-01-11 |
 | Performances | 97 |
-| Theatre | Bijou Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Bijou Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +231,19 @@ sources:
 | The Young Queen | Francine Amdur |
 | Wrecking Crew Boss | Clifton James |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -77,23 +267,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Chuck Smith |
 | stage manager | John Weaver |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | William Saroyan |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Cave Dwellers](https://en.wikipedia.org/wiki/The_Cave_Dwellers) (CC BY-SA).

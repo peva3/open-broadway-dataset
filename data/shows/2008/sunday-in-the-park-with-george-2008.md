@@ -1,30 +1,480 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11250"
 title: "Sunday in the Park with George"
 slug: "sunday-in-the-park-with-george-2008"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "2008-02-21"
-closing_date: "2008-06-29"
-preview_date: null
-performances: 149
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Studio 54"
-  city: "New York"
-  id: "5132"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2008-02-21"
+  closing: "2008-06-29"
+counts:
+  previews: null
+  performances: 149
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Studio 54"
+      city: "New York"
+      start: "2008-02-21"
+      end: "2008-06-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Boatman"
+      performer: "Alexander Gemignani"
+      person_id: "2622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise"
+      performer: "Alison Horowitz"
+      person_id: "3593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Greenberg"
+      performer: "Andrew Varela"
+      person_id: "4814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs."
+      performer: "Anne L Nathan"
+      person_id: "5851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Celeste #1"
+      performer: "Brynn O'Malley"
+      person_id: "13341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Naomi Eisen"
+      performer: "Colleen Fitzpatrick"
+      person_id: "19355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George (Act I)"
+      performer: "Daniel Evans"
+      person_id: "20910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lee Randolph"
+      performer: "David Turner"
+      person_id: "22366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis"
+      performer: "Drew McVety"
+      person_id: "25827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr."
+      performer: "Ed Dixon"
+      person_id: "26549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Photographer"
+      performer: "Hayley Podschun"
+      person_id: "44689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lee Randolph"
+      performer: "Jeff Kready"
+      person_id: "54191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dot"
+      performer: "Jenna Russell"
+      person_id: "54420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Celeste #2"
+      performer: "Jessica Grové"
+      person_id: "55163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yvonne"
+      performer: "Jessica Molaskey"
+      person_id: "55184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise"
+      performer: "Kelsey Fowler"
+      person_id: "63119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blair Daniels"
+      performer: "Mary Beth Peil"
+      person_id: "75598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jules"
+      performer: "Michael Cumpsty"
+      person_id: "78564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bather"
+      performer: "Santino Fontana"
+      person_id: "98588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frieda"
+      performer: "Stacie Morgain Lewis"
+      person_id: "100759"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Caroline Humphris"
+      person_id: "14922"
+    - department: "music"
+      role: "orchestrator"
+      name: "Jason Carr"
+      person_id: "53111"
+    - department: "music"
+      role: "lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Christopher Gattelli"
+      person_id: "18077"
+    - department: "direction"
+      role: "assistant director"
+      name: "Dave Solomon"
+      person_id: "21449"
+    - department: "direction"
+      role: "roundabout director of marketing & sales promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "roundabout director of development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "roundabout director of artistic development / casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "director"
+      name: "Sam Buntrock"
+      person_id: "98044"
+    - department: "direction"
+      role: "roundabout associate artistic director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "associate director (uk)"
+      name: "Tara Wilkinson"
+      person_id: "103092"
+    - department: "design"
+      role: "make-up designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Farley"
+      person_id: "21723"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Nick Borisjuk"
+      person_id: "84646"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "previsualization & projection strategy"
+      name: "Sam Hopkins"
+      person_id: "98111"
+    - department: "design"
+      role: "sound designer"
+      name: "Sebastian Frost"
+      person_id: "99189"
+    - department: "design"
+      role: "projection designer"
+      name: "Timothy Bird"
+      person_id: "105034"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Tom Watson"
+      person_id: "105667"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (in association with)"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "executive producer"
+      name: "Sydney Beers"
+      person_id: "102516"
+  crew:
+    - role: "stage manager"
+      name: "Jon Krause"
+      person_id: "59039"
+    - role: "production stage manager"
+      name: "Peter Hanson"
+      person_id: "89208"
+    - role: "assistant stage manager"
+      name: "Rachel Zack"
+      person_id: "90888"
+  orchestra:
+    - instrument: "cello"
+      performer: "Mairi Dorman Phaneuf"
+      person_id: "71707"
+      chair: null
+    - instrument: "violin"
+      performer: "Matthew Lehmann"
+      person_id: "76725"
+      chair: null
+    - instrument: "keyboard"
+      performer: "Thomas Murray"
+      person_id: "104674"
+      chair: null
+    - instrument: "flute/clarinet/bass clarinet/alto saxophone"
+      performer: "Todd Groves"
+      person_id: "105229"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2008-01-27"
+  last_week: "2008-06-29"
+  weeks: 23
+  total_gross: 8812815
+  total_attendance: 156964
+  total_performances: 149
+  average_ticket: 56.15
+  average_capacity_pct: 86.5
+  best_week: "2008-06-29"
+  best_week_gross: 457700
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2008-01-27"
+      gross: 251038
+      attendance: 4656
+      capacity_pct: 92.75
+      performances: 0
+    - week: "2008-02-03"
+      gross: 369396
+      attendance: 6940
+      capacity_pct: 86.4
+      performances: 0
+    - week: "2008-02-10"
+      gross: 372943
+      attendance: 7095
+      capacity_pct: 88.33
+      performances: 0
+    - week: "2008-02-17"
+      gross: 367988
+      attendance: 7120
+      capacity_pct: 88.65
+      performances: 0
+    - week: "2008-02-24"
+      gross: 350783
+      attendance: 6458
+      capacity_pct: 80.4
+      performances: 5
+    - week: "2008-03-02"
+      gross: 419366
+      attendance: 7505
+      capacity_pct: 93.44
+      performances: 8
+    - week: "2008-03-09"
+      gross: 420457
+      attendance: 7421
+      capacity_pct: 92.38
+      performances: 8
+    - week: "2008-03-16"
+      gross: 421787
+      attendance: 7527
+      capacity_pct: 93.71
+      performances: 8
+    - week: "2008-03-23"
+      gross: 445601
+      attendance: 7665
+      capacity_pct: 95.81
+      performances: 8
+    - week: "2008-03-30"
+      gross: 442841
+      attendance: 7850
+      capacity_pct: 97.73
+      performances: 8
+    - week: "2008-04-06"
+      gross: 401486
+      attendance: 7341
+      capacity_pct: 91.4
+      performances: 8
+    - week: "2008-04-13"
+      gross: 399007
+      attendance: 7446
+      capacity_pct: 92.7
+      performances: 8
+    - week: "2008-04-20"
+      gross: 445710
+      attendance: 7527
+      capacity_pct: 93.71
+      performances: 8
+    - week: "2008-04-27"
+      gross: 434512
+      attendance: 7616
+      capacity_pct: 94.82
+      performances: 8
+    - week: "2008-05-04"
+      gross: 301337
+      attendance: 5239
+      capacity_pct: 65.23
+      performances: 8
+    - week: "2008-05-11"
+      gross: 329559
+      attendance: 6014
+      capacity_pct: 74.88
+      performances: 8
+    - week: "2008-05-18"
+      gross: 346369
+      attendance: 6298
+      capacity_pct: 78.41
+      performances: 8
+    - week: "2008-05-25"
+      gross: 357110
+      attendance: 6110
+      capacity_pct: 76.07
+      performances: 8
+    - week: "2008-06-01"
+      gross: 356228
+      attendance: 5872
+      capacity_pct: 73.11
+      performances: 8
+    - week: "2008-06-08"
+      gross: 351897
+      attendance: 5929
+      capacity_pct: 73.82
+      performances: 8
+    - week: "2008-06-15"
+      gross: 389327
+      attendance: 6787
+      capacity_pct: 84.5
+      performances: 8
+    - week: "2008-06-22"
+      gross: 380373
+      attendance: 6874
+      capacity_pct: 85.58
+      performances: 8
+    - week: "2008-06-29"
+      gross: 457700
+      attendance: 7674
+      capacity_pct: 95.54
+      performances: 8
+wikipedia:
+  title: "Sunday in the Park with George"
+  url: "https://en.wikipedia.org/wiki/Sunday_in_the_Park_with_George"
+  pageid: 23410276
+  match_score: 9
+  summary: "Sunday in the Park with George is a 1984 musical with music and lyrics by Stephen Sondheim and book by James Lapine. It was inspired by the French pointillist painter Georges Seurat's painting A Sunday Afternoon on the Island of La Grande Jatte (painted 1884–1886). The plot revolves around George, a fictionalized version of Seurat, who immerses himself deeply in painting his masterpiece, and his great-grandson (also named George), a conflicted and cynical contemporary artist. The Broadway production opened in 1984.\nThe musical won the 1985 Pulitzer Prize for Drama, two Tony Awards for design (and a nomination for Best Musical), numerous Drama Desk Awards, the 1991 Olivier Award for Best Musical, and the 2007 Olivier Award for Outstanding Musical Production. It has enjoyed several major revivals, including the 2005–2006 UK production first presented at the Menier Chocolate Factory, its subsequent 2008 Broadway transfer, and a 2017 Broadway revival."
+  plot: "In 1884, Georges Seurat, known as George in the musical, is sketching studies for his painting A Sunday Afternoon on the Island of La Grande Jatte. He announces to the audience, \"White, a blank page or canvas. The challenge: bring order to the whole, through design, composition, tension, balance, light and harmony.\" He conjures up the painting's setting, a small suburban park on an island, and retains some control of his surroundings as he draws them. His longtime mistress, Dot, models for him, despite her frustration at having to get up early on a Sunday (\"Sunday in the Park with George\").\nMore park regulars begin to arrive: a quarrelsome Old Lady and her Nurse discuss how Paris is changing to accommodate a tower for the International Exposition, but the Nurse is more interested in a German coachman, Franz. The quiet of the park is interrupted by a group of rude bathers. George freezes them with a gesture, making them the subjects of his first painting, Bathers at Asnières.\nThe setting abruptly changes to a gallery where the painting is on display. Jules (a more successful artist friend of George's) and his wife Yvonne think George's work has \"No Life\". Back on the island, Jules and Yvonne have a short discussion with George and depart. They take their coachman Franz with them, interrupting his rendezvous with the Nurse. Dot, who has grown tired of standing still in the early morning sunlight, leaves the park mollified after George promises to take her to the Follies. George approaches the Old Lady, revealed to be his mother, and asks to draw her, but she bluntly refuses.\nIn his studio, George works on his painting obsessively while Dot prepares for their date and fantasizes about being a Follies girl (\"Color and Light\"). When George briefly stops painting to clean his brushes, he and Dot reflect on how fascinated they are by each other. Dot is ready to leave, but George chooses to continue painting instead, greatly upsetting her.\nIn the park on a Sunday some time later, George sketches a disgruntled Boatman to the disapproval of an observing Jules. Dot enters on the arm of Louis, a baker. Two chatting shopgirls, both named Celeste, notice Dot with a new man (\"Gossip\"). When Jules and Yvonne's daughter Louise attempts to pet the Boatman's dog, he shouts at her, then lashes out at George and storms off. George and Dot have a strained conversation as she works on the grammar book she is using to teach herself how to read and write.\nAs Jules and Yvonne mock the unconventional nature of George's art, they discuss an initiative to have his work included in the next group show, which they both protest. George sketches two dogs while whimsically trying to imagine the world from their perspective, describing their relief to be free of their routines on Sunday (\"The Dog Song\").\nAs the day goes on, George quietly sketches denizens of the park (\"The Day Off\"): The two Celestes try to attract the attention of a pair of Soldiers, fighting over which will get the more handsome of the two; the Nurse hides from the Old Lady and attempts to attract Franz's attention; Franz and his wife Frieda argue with Louise and each other; a pair of wealthy American tourists pass by, hating everything about Paris but the pastries, and plan to return home with a baker in tow; Jules returns to further lecture George on his shortcomings as an artist, receiving in response an invitation to see his new painting; the Boatman reappears to rebuke the artists' condescending attitude.\nDot sees George, but he slips away before she can speak to him, and in retaliation, she describes her satisfying new life with Louis. She clearly misses and loves George, but Louis loves, respects and needs her in a way George cannot, and she has made her choice (\"Everybody Loves Louis\").\nAs the park empties for the evening, George returns. He misses Dot and laments that his art has alienated him from those important to him, but resigns himself to the likelihood that creative …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Sunday in the Park with George
 
 *Revival musical · opened 21 February 2008 at the Studio 54, New York*
+
+## Summary
+
+Sunday in the Park with George is a 1984 musical with music and lyrics by Stephen Sondheim and book by James Lapine. It was inspired by the French pointillist painter Georges Seurat's painting A Sunday Afternoon on the Island of La Grande Jatte (painted 1884–1886). The plot revolves around George, a fictionalized version of Seurat, who immerses himself deeply in painting his masterpiece, and his great-grandson (also named George), a conflicted and cynical contemporary artist. The Broadway production opened in 1984.
+The musical won the 1985 Pulitzer Prize for Drama, two Tony Awards for design (and a nomination for Best Musical), numerous Drama Desk Awards, the 1991 Olivier Award for Best Musical, and the 2007 Olivier Award for Outstanding Musical Production. It has enjoyed several major revivals, including the 2005–2006 UK production first presented at the Menier Chocolate Factory, its subsequent 2008 Broadway transfer, and a 2017 Broadway revival.
 
 ## Run
 
@@ -34,8 +484,14 @@ sources:
 | Previewed from | — |
 | Closed | 2008-06-29 |
 | Performances | 149 |
-| Theatre | Studio 54 |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Studio 54, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,15 +508,21 @@ sources:
 | Frieda | Stacie Morgain Lewis |
 | George (Act I) | Daniel Evans |
 | Jules | Michael Cumpsty |
-| Lee Randolph | David Turner, Jeff Kready |
+| Lee Randolph | David Turner |
+| Lee Randolph | Jeff Kready |
 | Louis | Drew McVety |
-| Louise | Alison Horowitz, Kelsey Fowler |
+| Louise | Alison Horowitz |
+| Louise | Kelsey Fowler |
 | Mr. | Ed Dixon |
 | Mrs. | Anne L Nathan |
 | Naomi Eisen | Colleen Fitzpatrick |
 | Yvonne | Jessica Molaskey |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -144,16 +606,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | roundabout technical supervisor | Steve Beers |
 | source material (suggested by painting) | Georges Seurat |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 23 |
+| First report | 2008-01-27 |
+| Last report | 2008-06-29 |
+| Total gross | $8,812,815 |
+| Paid attendance | 156,964 |
+| Reported performances | 149 |
+| Average ticket | $56.15 |
+| Average capacity | 86.5% |
+| Best week | 2008-06-29 · $457,700 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In 1884, Georges Seurat, known as George in the musical, is sketching studies for his painting A Sunday Afternoon on the Island of La Grande Jatte. He announces to the audience, "White, a blank page or canvas. The challenge: bring order to the whole, through design, composition, tension, balance, light and harmony." He conjures up the painting's setting, a small suburban park on an island, and retains some control of his surroundings as he draws them. His longtime mistress, Dot, models for him, despite her frustration at having to get up early on a Sunday ("Sunday in the Park with George").
+More park regulars begin to arrive: a quarrelsome Old Lady and her Nurse discuss how Paris is changing to accommodate a tower for the International Exposition, but the Nurse is more interested in a German coachman, Franz. The quiet of the park is interrupted by a group of rude bathers. George freezes them with a gesture, making them the subjects of his first painting, Bathers at Asnières.
+The setting abruptly changes to a gallery where the painting is on display. Jules (a more successful artist friend of George's) and his wife Yvonne think George's work has "No Life". Back on the island, Jules and Yvonne have a short discussion with George and depart. They take their coachman Franz with them, interrupting his rendezvous with the Nurse. Dot, who has grown tired of standing still in the early morning sunlight, leaves the park mollified after George promises to take her to the Follies. George approaches the Old Lady, revealed to be his mother, and asks to draw her, but she bluntly refuses.
+In his studio, George works on his painting obsessively while Dot prepares for their date and fantasizes about being a Follies girl ("Color and Light"). When George briefly stops painting to clean his brushes, he and Dot reflect on how fascinated they are by each other. Dot is ready to leave, but George chooses to continue painting instead, greatly upsetting her.
+In the park on a Sunday some time later, George sketches a disgruntled Boatman to the disapproval of an observing Jules. Dot enters on the arm of Louis, a baker. Two chatting shopgirls, both named Celeste, notice Dot with a new man ("Gossip"). When Jules and Yvonne's daughter Louise attempts to pet the Boatman's dog, he shouts at her, then lashes out at George and storms off. George and Dot have a strained conversation as she works on the grammar book she is using to teach herself how to read and write.
+As Jules and Yvonne mock the unconventional nature of George's art, they discuss an initiative to have his work included in the next group show, which they both protest. George sketches two dogs while whimsically trying to imagine the world from their perspective, describing their relief to be free of their routines on Sunday ("The Dog Song").
+As the day goes on, George quietly sketches denizens of the park ("The Day Off"): The two Celestes try to attract the attention of a pair of Soldiers, fighting over which will get the more handsome of the two; the Nurse hides from the Old Lady and attempts to attract Franz's attention; Franz and his wife Frieda argue with Louise and each other; a pair of wealthy American tourists pass by, hating everything about Paris but the pastries, and plan to return home with a baker in tow; Jules returns to further lecture George on his shortcomings as an artist, receiving in response an invitation to see his new painting; the Boatman reappears to rebuke the artists' condescending attitude.
+Dot sees George, but he slips away before she can speak to him, and in retaliation, she describes her satisfying new life with Louis. She clearly misses and loves George, but Louis loves, respects and needs her in a way George cannot, and she has made her choice ("Everybody Loves Louis").
+As the park empties for the evening, George returns. He misses Dot and laments that his art has alienated him from those important to him, but resigns himself to the likelihood that creative …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Sunday in the Park with George](https://en.wikipedia.org/wiki/Sunday_in_the_Park_with_George) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

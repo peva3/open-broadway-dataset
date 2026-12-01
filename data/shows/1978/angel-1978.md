@@ -1,30 +1,334 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3189"
 title: "Angel"
 slug: "angel-1978"
+aliases:
+  - "Look Homeward, Angel (pre-Broadway title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1978-05-10"
-closing_date: "1978-05-13"
-preview_date: null
-performances: 5
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Minskoff Theatre"
-  city: "New York"
-  id: "7393"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1978-05-10"
+  closing: "1978-05-13"
+counts:
+  previews: null
+  performances: 5
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Minskoff Theatre"
+      city: "New York"
+      start: "1978-05-10"
+      end: "1978-05-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Eliza Gant"
+      performer: "Ann Gardner"
+      person_id: "5273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Farrell"
+      performer: "Billy Beckham"
+      person_id: "11458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reed McKinney"
+      performer: "Carl Nicholas"
+      person_id: "14348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Maguire"
+      performer: "Daniel Keyes"
+      person_id: "20967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Maguire"
+      performer: "Daniel Keyes"
+      person_id: "20968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eugene Gant"
+      performer: "Dennis Cooley"
+      person_id: "23017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eugene Gant"
+      performer: "Don Scardino"
+      person_id: "24099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Gant"
+      performer: "Donna Davis"
+      person_id: "24436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Will Pentland"
+      performer: "Elek Hartman"
+      person_id: "29235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eliza Gant"
+      performer: "Frances Sternhagen"
+      person_id: "34832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "W. O. Gant"
+      performer: "Fred Gwynne"
+      person_id: "36426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake Clatt"
+      performer: "Gene Masoner"
+      person_id: "37989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Snowden"
+      performer: "Grace Carney"
+      person_id: "41436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Brown"
+      performer: "Jayne Barnett"
+      person_id: "53382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Gant"
+      performer: "Joel Higgins"
+      person_id: "56584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Clatt"
+      performer: "Justine Johnston"
+      person_id: "61618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Fatty Pert"
+      performer: "Laura Waterbury"
+      person_id: "65033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florry Mangle"
+      performer: "Leoni Norton"
+      person_id: "66493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura James"
+      performer: "Leslie Ann Ray"
+      person_id: "66643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tim Laughran"
+      performer: "Norman Stotz"
+      person_id: "85500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Victoria"
+      performer: "Patricia Englund"
+      person_id: "86974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Fatty Pert"
+      performer: "Patti Allison"
+      person_id: "87332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Gant"
+      performer: "Paul Myrvold"
+      person_id: "87864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "W. O. Gant"
+      performer: "Peter Walker"
+      person_id: "89464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florry Mangle"
+      performer: "Rebecca Seay"
+      person_id: "91897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Tarkington"
+      performer: "Rex David Hays"
+      person_id: "92316"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "composer"
+      name: "Gary Geld"
+      person_id: "37699"
+    - department: "direction"
+      role: "director"
+      name: "Philip Rose"
+      person_id: "89832"
+    - department: "direction"
+      role: "choreographer"
+      name: "\"i\" Robert Tucker"
+      person_id: "94910"
+    - department: "design"
+      role: "lighting designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "hair designer"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "costume designer"
+      name: "Pearl Somner"
+      person_id: "88413"
+  producers:
+    - role: "associate producer"
+      name: "Karen Wald"
+      person_id: "61851"
+  crew:
+    - role: "stage manager"
+      name: "Arturo E Porazzi"
+      person_id: "7435"
+    - role: "assistant stage manager"
+      name: "Paul Myrvold"
+      person_id: "87864"
+    - role: "production stage manager"
+      name: "Steve Zweigbaum"
+      person_id: "101613"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Angel (musical)"
+  url: "https://en.wikipedia.org/wiki/Angel_%28musical%29"
+  pageid: 6140662
+  match_score: 13
+  summary: "Angel is a Broadway musical that opened at the Minskoff Theatre in New York on May 4, 1978. It was based on Ketti Frings’ Pulitzer Prize winning 1957 theatrical adaptation of Thomas Wolfe's best-selling 1929 novel, Look Homeward, Angel.\nThe musical features songs with lyrics by Peter Udell and music by Gary Geld—the same team who created the musicals Shenandoah and Purlie. Frings and Udell collaborated on the book. Angel was directed by Philip Rose and choreographed by Robert Tucker. The production featured costumes by Pearl Somner, lighting design by John Gleason and scenery by Ming Cho Lee.\nFor her performance, Frances Sternhagen received a Tony Award nomination for Best Leading Actress in a Musical in 1978. Additionally, Joel Higgins was nominated for a 1978 Drama Desk Award for Outstanding Featured Actor in a Musical.\nThe musical was savaged by the critics, and closed on May 13 after only five performances."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Angel
 
 *Original musical · opened 10 May 1978 at the Minskoff Theatre, New York*
+
+## Summary
+
+Angel is a Broadway musical that opened at the Minskoff Theatre in New York on May 4, 1978. It was based on Ketti Frings’ Pulitzer Prize winning 1957 theatrical adaptation of Thomas Wolfe's best-selling 1929 novel, Look Homeward, Angel.
+The musical features songs with lyrics by Peter Udell and music by Gary Geld—the same team who created the musicals Shenandoah and Purlie. Frings and Udell collaborated on the book. Angel was directed by Philip Rose and choreographed by Robert Tucker. The production featured costumes by Pearl Somner, lighting design by John Gleason and scenery by Ming Cho Lee.
+For her performance, Frances Sternhagen received a Tony Award nomination for Best Leading Actress in a Musical in 1978. Additionally, Joel Higgins was nominated for a 1978 Drama Desk Award for Outstanding Featured Actor in a Musical.
+The musical was savaged by the critics, and closed on May 13 after only five performances.
 
 ## Run
 
@@ -34,18 +338,29 @@ sources:
 | Previewed from | — |
 | Closed | 1978-05-13 |
 | Performances | 5 |
-| Theatre | Minskoff Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Minskoff Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Ben Gant | Joel Higgins, Paul Myrvold |
-| Dr. Maguire | Daniel Keyes, Daniel Keyes |
-| Eliza Gant | Ann Gardner, Frances Sternhagen |
-| Eugene Gant | Dennis Cooley, Don Scardino |
-| Florry Mangle | Leoni Norton, Rebecca Seay |
+| Ben Gant | Joel Higgins |
+| Ben Gant | Paul Myrvold |
+| Dr. Maguire | Daniel Keyes |
+| Dr. Maguire | Daniel Keyes |
+| Eliza Gant | Frances Sternhagen |
+| Eliza Gant | Ann Gardner |
+| Eugene Gant | Dennis Cooley |
+| Eugene Gant | Don Scardino |
+| Florry Mangle | Leoni Norton |
+| Florry Mangle | Rebecca Seay |
 | Helen Gant | Donna Davis |
 | Jake Clatt | Gene Masoner |
 | Joe Tarkington | Rex David Hays |
@@ -54,14 +369,20 @@ sources:
 | Miss Brown | Jayne Barnett |
 | Mr. Farrell | Billy Beckham |
 | Mrs. Clatt | Justine Johnston |
-| Mrs. Fatty Pert | Laura Waterbury, Patti Allison |
+| Mrs. Fatty Pert | Laura Waterbury |
+| Mrs. Fatty Pert | Patti Allison |
 | Mrs. Snowden | Grace Carney |
 | Reed McKinney | Carl Nicholas |
 | Tim Laughran | Norman Stotz |
-| W. O. Gant | Fred Gwynne, Peter Walker |
+| W. O. Gant | Fred Gwynne |
+| W. O. Gant | Peter Walker |
 | Will Pentland | Elek Hartman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -106,6 +427,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Steve Zweigbaum |
 | stage manager | Arturo E Porazzi |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -118,17 +443,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical advisor | Mitch Miller |
 | theatre owner / operator | Minskoff Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Angel (musical)](https://en.wikipedia.org/wiki/Angel_%28musical%29) (CC BY-SA).

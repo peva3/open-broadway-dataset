@@ -1,25 +1,229 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320597"
 title: "A Case of Youth"
 slug: "a-case-of-youth-1940"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1940-03-23"
-closing_date: "1940-03-27"
-preview_date: null
-performances: 5
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "National Theatre"
-  city: "New York"
-  id: "7050"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1940-03-23"
+  closing: "1940-03-27"
+counts:
+  previews: null
+  performances: 5
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1940-03-23"
+      end: "1940-03-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Finkle"
+      performer: "Anne Gerlette"
+      person_id: "5825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Mayflower"
+      performer: "Arthur Margetson"
+      person_id: "7170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Auguste Aramini"
+      person_id: "7708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Rosenkranz"
+      performer: "Babette Feist"
+      person_id: "8038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swithers"
+      performer: "Bert Wilcox"
+      person_id: "9936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carlo"
+      performer: "Bertram Thorn"
+      person_id: "10094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie"
+      performer: "Dorothy O'Hanlon"
+      person_id: "25309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Midge"
+      performer: "Ellen Schwanneke"
+      person_id: "30003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dobbs"
+      performer: "Frank McCormack"
+      person_id: "35744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kline"
+      performer: "Guy J Sampsel"
+      person_id: "42342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boomer"
+      performer: "Herbert Duffy"
+      person_id: "46580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clark"
+      performer: "J Ascher Smith"
+      person_id: "49260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Marrow"
+      performer: "Lalive Brownell"
+      person_id: "64527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Watts"
+      performer: "Mary Sargent"
+      person_id: "76239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "Richard Kendrick"
+      person_id: "92874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Politto"
+      performer: "Sey Bockner"
+      person_id: "99365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diana"
+      performer: "Valerie Cossart"
+      person_id: "106583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fish"
+      performer: "William Rees"
+      person_id: "111373"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Arthur Sircom"
+      person_id: "7309"
+    - department: "design"
+      role: "scenic designer"
+      name: "Albert A Ostrander"
+      person_id: "1992"
+  producers:
+    - role: "producer"
+      name: "Courtney Burr"
+      person_id: "19901"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # A Case of Youth
@@ -34,8 +238,14 @@ sources:
 | Previewed from | — |
 | Closed | 1940-03-27 |
 | Performances | 5 |
-| Theatre | National Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | National Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -60,7 +270,15 @@ sources:
 | Swithers | Bert Wilcox |
 | Waiter | Auguste Aramini |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,24 +298,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Courtney Burr |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Welsey Towner |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

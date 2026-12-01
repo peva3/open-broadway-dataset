@@ -1,30 +1,785 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6358"
 title: "Oklahoma!"
 slug: "oklahoma-2002"
+aliases:
+  - "Away We Go! (pre-Broadway title)"
 show_type: "musical"
 production_type: "revival"
-opening_date: "2002-03-21"
-closing_date: "2003-02-23"
-preview_date: null
-performances: 388
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Gershwin Theatre"
-  city: "New York"
-  id: "5035"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2002-03-21"
+  closing: "2003-02-23"
+counts:
+  previews: null
+  performances: 388
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Gershwin Theatre"
+      city: "New York"
+      start: "2002-03-21"
+      end: "2003-02-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ali Hakim"
+      performer: "Aasif Mandvi"
+      person_id: "512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aggie"
+      performer: "Amy Bodnar"
+      person_id: "4340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Eller"
+      performer: "Andrea Martin"
+      person_id: "4593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Armina"
+      performer: "Audrie Neenan"
+      person_id: "7659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susie"
+      performer: "Bradley Benjamin"
+      person_id: "12605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy"
+      performer: "Catherine Wreford"
+      person_id: "15487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake"
+      performer: "Chris Holly"
+      person_id: "17718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jess"
+      performer: "Clyde Alves"
+      person_id: "19197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dylis Croman"
+      person_id: "26009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "Elizabeth Loyacano"
+      person_id: "29659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred"
+      performer: "Greg Stone"
+      person_id: "41913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew Carnes"
+      performer: "Harvey Evans"
+      person_id: "44563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "\"iii\" Jennifer West"
+      person_id: "54626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom"
+      performer: "Jermaine R Rembert"
+      person_id: "54771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ado Annie Carnes"
+      performer: "Jessica Boevers"
+      person_id: "55149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laurey"
+      performer: "Josefina Gabrielle"
+      person_id: "59357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lil' Tich"
+      performer: "Julianna Rose Mauriello"
+      person_id: "61125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Will Parker"
+      performer: "Justin Bohon"
+      person_id: "61558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvie"
+      performer: "Kathy Voytko"
+      person_id: "62738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slim"
+      performer: "Kevin Bernard"
+      person_id: "63592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vivian"
+      performer: "Laura Shoop"
+      person_id: "65010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Desiree"
+      performer: "Lauren Ullrich"
+      person_id: "65102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corky"
+      performer: "Matt Allen"
+      person_id: "76544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chalmers"
+      performer: "Merwin Foard"
+      person_id: "78322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gertie Cummings"
+      performer: "Mia Price"
+      person_id: "78383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew Carnes"
+      performer: "Michael McCarty"
+      person_id: "78956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike"
+      performer: "Michael Thomas Holmes"
+      person_id: "79227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cord Elam"
+      performer: "Michael X Martin"
+      person_id: "79304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Nicolas Dromard"
+      person_id: "84759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Curly"
+      performer: "Patrick Wilson"
+      person_id: "87280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosie"
+      performer: "Rachelle Rak"
+      person_id: "90894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rommy Sandhu"
+      person_id: "95588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ike Skidmore"
+      performer: "Ronn Carroll"
+      person_id: "95839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellen"
+      performer: "Rosena M. Hill"
+      person_id: "96316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emily"
+      performer: "Sarah Spradlin Bonomo"
+      person_id: "98808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jud Fry"
+      performer: "Shuler Hensley"
+      person_id: "100002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Stephen R Buntrock"
+      person_id: "101377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Travis"
+      performer: "Stephen Scott Scarpulla"
+      person_id: "101399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tony Yazbeck"
+      person_id: "105993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maverick"
+      performer: "William Ullrich"
+      person_id: "111628"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "assistant conductor"
+      name: "Charles duChateau"
+      person_id: "17185"
+    - department: "music"
+      role: "musical supervisor"
+      name: "David Caddick"
+      person_id: "21587"
+    - department: "music"
+      role: "dance music arranger"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "conductor"
+      name: "Kevin Stites"
+      person_id: "63724"
+    - department: "music"
+      role: "lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "associate conductor"
+      name: "Paul Raiman"
+      person_id: "87927"
+    - department: "music"
+      role: "composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "orchestrator (additional orchestrations)"
+      name: "William David Brohn"
+      person_id: "110475"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Lisa Shriver"
+      person_id: "68054"
+    - department: "direction"
+      role: "choreographer"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "director"
+      name: "Trevor Nunn"
+      person_id: "106147"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Warren Carlyle"
+      person_id: "109480"
+    - department: "design"
+      role: "scenic designer"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "lighting designer"
+      name: "David Hersey"
+      person_id: "21841"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Mark Menard"
+      person_id: "74729"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "sound designer"
+      name: "Paul Groothius"
+      person_id: "87652"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "executive producer"
+      name: "Matthew Dalco"
+      person_id: "76678"
+    - role: "producer"
+      name: "Theatre"
+      person_id: "96665"
+  crew:
+    - role: "stage manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
+    - role: "production stage manager"
+      name: "Mahlon Kruse"
+      person_id: "71668"
+  orchestra:
+    - instrument: "harp"
+      performer: "Grace Paradise"
+      person_id: "41657"
+      chair: null
+    - instrument: "guitar/banjo"
+      performer: "Greg Utzig"
+      person_id: "41919"
+      chair: null
+    - instrument: "percussion"
+      performer: "James Baker"
+      person_id: "51192"
+      chair: null
+    - instrument: "trombone"
+      performer: "Keith O'Quinn"
+      person_id: "63007"
+      chair: null
+    - instrument: "viola"
+      performer: "Kenneth Burward Hoy"
+      person_id: "63303"
+      chair: null
+    - instrument: "drums"
+      performer: "Perry Cavari"
+      person_id: "88932"
+      chair: null
+    - instrument: "bass"
+      performer: "Peter Donovan"
+      person_id: "89116"
+      chair: null
+    - instrument: "french horn"
+      performer: "Peter Schoettler"
+      person_id: "89423"
+      chair: null
+    - instrument: "reeds"
+      performer: "Thomas Sefcovic"
+      person_id: "104750"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Tino Gagliardi"
+      person_id: "105155"
+      chair: null
+    - instrument: "violin"
+      performer: "Xin Zhao"
+      person_id: "112194"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2002-02-24"
+  last_week: "2003-02-23"
+  weeks: 53
+  total_gross: 34961595
+  total_attendance: 549805
+  total_performances: 388
+  average_ticket: 63.59
+  average_capacity_pct: 80.2
+  best_week: "2002-04-07"
+  best_week_gross: 983986
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2002-02-24"
+      gross: 128814
+      attendance: 1671
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2002-03-03"
+      gross: 671468
+      attendance: 11377
+      capacity_pct: 97.0
+      performances: 0
+    - week: "2002-03-10"
+      gross: 704016
+      attendance: 11493
+      capacity_pct: 98.0
+      performances: 0
+    - week: "2002-03-17"
+      gross: 765566
+      attendance: 11664
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2002-03-24"
+      gross: 635167
+      attendance: 11673
+      capacity_pct: 100.0
+      performances: 4
+    - week: "2002-03-31"
+      gross: 965912
+      attendance: 13316
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2002-04-07"
+      gross: 983986
+      attendance: 13368
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2002-04-14"
+      gross: 842592
+      attendance: 12040
+      capacity_pct: 90.0
+      performances: 8
+    - week: "2002-04-21"
+      gross: 906905
+      attendance: 12576
+      capacity_pct: 94.0
+      performances: 8
+    - week: "2002-04-28"
+      gross: 909336
+      attendance: 12895
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2002-05-05"
+      gross: 855951
+      attendance: 12204
+      capacity_pct: 91.0
+      performances: 8
+    - week: "2002-05-12"
+      gross: 859555
+      attendance: 12321
+      capacity_pct: 92.0
+      performances: 8
+    - week: "2002-05-19"
+      gross: 852801
+      attendance: 12131
+      capacity_pct: 91.0
+      performances: 8
+    - week: "2002-05-26"
+      gross: 861741
+      attendance: 12608
+      capacity_pct: 94.0
+      performances: 8
+    - week: "2002-06-02"
+      gross: 791665
+      attendance: 11702
+      capacity_pct: 88.0
+      performances: 8
+    - week: "2002-06-09"
+      gross: 894378
+      attendance: 13102
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2002-06-16"
+      gross: 911116
+      attendance: 13090
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2002-06-23"
+      gross: 871782
+      attendance: 12961
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2002-06-30"
+      gross: 848942
+      attendance: 12500
+      capacity_pct: 94.0
+      performances: 8
+    - week: "2002-07-07"
+      gross: 716217
+      attendance: 12463
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2002-07-14"
+      gross: 729541
+      attendance: 10968
+      capacity_pct: 82.0
+      performances: 8
+    - week: "2002-07-21"
+      gross: 768025
+      attendance: 11659
+      capacity_pct: 87.0
+      performances: 8
+    - week: "2002-07-28"
+      gross: 697948
+      attendance: 10682
+      capacity_pct: 80.0
+      performances: 8
+    - week: "2002-08-04"
+      gross: 682209
+      attendance: 10588
+      capacity_pct: 79.0
+      performances: 8
+    - week: "2002-08-11"
+      gross: 688978
+      attendance: 11132
+      capacity_pct: 83.0
+      performances: 8
+    - week: "2002-08-18"
+      gross: 656633
+      attendance: 11039
+      capacity_pct: 83.0
+      performances: 8
+    - week: "2002-08-25"
+      gross: 592024
+      attendance: 9809
+      capacity_pct: 73.0
+      performances: 8
+    - week: "2002-09-01"
+      gross: 592132
+      attendance: 9958
+      capacity_pct: 74.0
+      performances: 8
+    - week: "2002-09-08"
+      gross: 392564
+      attendance: 6946
+      capacity_pct: 52.0
+      performances: 8
+    - week: "2002-09-15"
+      gross: 447512
+      attendance: 8042
+      capacity_pct: 60.0
+      performances: 8
+    - week: "2002-09-22"
+      gross: 535078
+      attendance: 8256
+      capacity_pct: 62.0
+      performances: 8
+    - week: "2002-09-29"
+      gross: 614148
+      attendance: 10040
+      capacity_pct: 75.0
+      performances: 8
+    - week: "2002-10-06"
+      gross: 601112
+      attendance: 9636
+      capacity_pct: 72.0
+      performances: 8
+    - week: "2002-10-13"
+      gross: 730655
+      attendance: 11337
+      capacity_pct: 85.0
+      performances: 8
+    - week: "2002-10-20"
+      gross: 695631
+      attendance: 10904
+      capacity_pct: 82.0
+      performances: 8
+    - week: "2002-10-27"
+      gross: 610174
+      attendance: 9471
+      capacity_pct: 71.0
+      performances: 8
+    - week: "2002-11-03"
+      gross: 469633
+      attendance: 8210
+      capacity_pct: 61.0
+      performances: 8
+    - week: "2002-11-10"
+      gross: 630708
+      attendance: 10156
+      capacity_pct: 76.0
+      performances: 8
+    - week: "2002-11-17"
+      gross: 561965
+      attendance: 9029
+      capacity_pct: 68.0
+      performances: 8
+    - week: "2002-11-24"
+      gross: 447772
+      attendance: 7387
+      capacity_pct: 55.0
+      performances: 8
+    - week: "2002-12-01"
+      gross: 844396
+      attendance: 11402
+      capacity_pct: 85.0
+      performances: 8
+    - week: "2002-12-08"
+      gross: 765904
+      attendance: 10895
+      capacity_pct: 82.0
+      performances: 8
+    - week: "2002-12-15"
+      gross: 596932
+      attendance: 8999
+      capacity_pct: 67.0
+      performances: 8
+    - week: "2002-12-22"
+      gross: 463803
+      attendance: 7014
+      capacity_pct: 52.0
+      performances: 8
+    - week: "2002-12-29"
+      gross: 852314
+      attendance: 10732
+      capacity_pct: 80.0
+      performances: 8
+    - week: "2003-01-05"
+      gross: 532954
+      attendance: 7995
+      capacity_pct: 60.0
+      performances: 8
+    - week: "2003-01-12"
+      gross: 379855
+      attendance: 7366
+      capacity_pct: 55.0
+      performances: 8
+    - week: "2003-01-19"
+      gross: 451472
+      attendance: 8520
+      capacity_pct: 64.0
+      performances: 8
+    - week: "2003-01-26"
+      gross: 316460
+      attendance: 9648
+      capacity_pct: 72.0
+      performances: 8
+    - week: "2003-02-02"
+      gross: 296253
+      attendance: 6275
+      capacity_pct: 47.0
+      performances: 8
+    - week: "2003-02-09"
+      gross: 356595
+      attendance: 7924
+      capacity_pct: 59.0
+      performances: 8
+    - week: "2003-02-16"
+      gross: 502025
+      attendance: 10061
+      capacity_pct: 75.0
+      performances: 8
+    - week: "2003-02-23"
+      gross: 480280
+      attendance: 10570
+      capacity_pct: 79.0
+      performances: 8
+wikipedia:
+  title: "Oklahoma!"
+  url: "https://en.wikipedia.org/wiki/Oklahoma%21"
+  pageid: 77420
+  match_score: 7
+  summary: "Oklahoma! is a musical written by the duo of Rodgers and Hammerstein. Based on Lynn Riggs's 1931 play Green Grow the Lilacs, it is set in farm country outside the town of Claremore, Indian Territory, in 1906, and tells the story of farm girl Laurey Williams and her courtship by  rival suitors, cowboy Curly McLain and the frightening farmhand Jud Fry. A secondary romance concerns cowboy Will Parker and his flirtatious fiancée, Ado Annie.\nThe original Broadway production opened on March 31, 1943. It was a box office hit and ran for an unprecedented 2,212 performances, later enjoying award-winning revivals, national tours, foreign productions and an Oscar-winning 1955 film adaptation. It has long been a popular choice for school and community productions. Oklahoma! was Rodgers and Hammerstein's first pairing on a musical, and won a special Pulitzer Prize in 1944.\nThis musical, building on the innovations of the earlier Show Boat, epitomized the development of the \"book musical\", a musical play in which the songs and dances are fully integrated into a well-made story, with serious dramatic goals, that evokes genuine emotions other than amusement. In addition, Oklahoma! features …"
+  plot: "In Oklahoma Territory, in 1906, cowboy Curly McLain looks forward to a beautiful day as he visits farm girl Laurey Williams's yard (\"Oh, What a Beautiful Mornin'\"). He and Laurey tease each other, while her Aunt Eller looks on. There will be a box social dance that night, which includes an auction of lunch baskets prepared by the local women to raise funds for a schoolhouse. Each man who wins a basket will eat lunch with the lady who prepared it. Curly asks Laurey to go with him, but she refuses, feeling that he has waited too long. To persuade her, he says he will take her in the finest carriage money can buy (\"The Surrey with the Fringe on Top\"), but she teases him about it until he says he made it up to get back at her. She flounces off, not realizing that he really has rented such a surrey.\nThe lonely, disturbed farmhand Jud Fry has become obsessed with Laurey and asks her to the dance. She accepts to spite Curly, although she is afraid of Jud. Meanwhile, cowboy Will Parker returns from a trip to modern Kansas City, and shows off his souvenirs (\"Kansas City\"). He won $50 ($1,800 today) at the fair, which, according to his girlfriend Ado Annie's father, Andrew Carnes, is the amount he needs to marry Ado Annie. Unfortunately, he spent all the money on gifts for her and one for her father: a Little Wonder (a metal tube used for looking at pictures, but with a hidden blade inside). He is unaware of its deadly secret. Later, Ado Annie confesses to Laurey that while Will was away, she has spent a lot of time with Ali Hakim, a Persian peddler. Laurey says she'll have to choose between them, but Ado Annie insists she loves them both (\"I Cain't Say No\").  Laurey and her friends prepare for the social, while Gertie Cummings flirts with Curly. Laurey notices and tells her friends that she doesn't really care about Curly (\"Many a New Day\").\nAndrew Carnes sees Annie with Ali Hakim; he forces Hakim at gunpoint to agree to marry her. Hakim and the other men lament the unfairness of the situation (\"It's a Scandal! It's a Outrage!\"). Curly discovers that Laurey is going to the box social with Jud and tries to convince her to go with him instead. Afraid to tell Jud she won't go with him, Laurey protests that she does not love Curly (\"People Will Say We're in Love\"). Hurt by her refusal, Curly goes to the smokehouse where Jud lives to talk with him. Curly jokingly suggests that since Jud does not feel appreciated, he could hang himself, and everyone would realize how much they care about him (\"Pore Jud Is Daid\"). Their talk turns into an ominous confrontation about Laurey. After Curly leaves, Jud's resolve to win Laurey becomes even stronger, and he vows to make her his bride (\"Lonely Room\").\nConfused by her feelings for Curly and her fear of Jud, Laurey purchases a \"magic potion\" (laudanum) from Ali Hakim, which the unscrupulous peddler guarantees will reveal her true love. She muses on leaving her dreams of love behind and joining the man she loves (\"Out of My Dreams\"). Soon asleep under the influence of the opiate, in an extended ballet sequence, Laurey first dreams of marriage with Curly. Her dream takes a nightmarish turn when Jud appears and kills Curly; she cannot escape him, confused by her desires (\"Dream Ballet\"). Awakening, she realizes that Curly is the right man for her, but it is too late to change her mind about going to the dance with Jud, who arrives, and they leave for the box social.\n\nAt the social, during a square dance (\"The Farmer and the Cowman\"), the rivalry between the local farmers and cowboys over fences and water rights leads to fighting, which Aunt Eller ends by firing a gun to silence everyone. Laurey is upset when she sees Curly at the dance with Gertie. To rid himself of Ado Annie, Ali Hakim buys Will's souvenirs from Kansas City for $50. Jud also contributes to this by purchasing Will's Little Wonder, knowing of the blade concealed within it. The auction starts and Will bids $50 on Ado Annie's basket, not …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Oklahoma!
 
 *Revival musical · opened 21 March 2002 at the Gershwin Theatre, New York*
+
+## Summary
+
+Oklahoma! is a musical written by the duo of Rodgers and Hammerstein. Based on Lynn Riggs's 1931 play Green Grow the Lilacs, it is set in farm country outside the town of Claremore, Indian Territory, in 1906, and tells the story of farm girl Laurey Williams and her courtship by  rival suitors, cowboy Curly McLain and the frightening farmhand Jud Fry. A secondary romance concerns cowboy Will Parker and his flirtatious fiancée, Ado Annie.
+The original Broadway production opened on March 31, 1943. It was a box office hit and ran for an unprecedented 2,212 performances, later enjoying award-winning revivals, national tours, foreign productions and an Oscar-winning 1955 film adaptation. It has long been a popular choice for school and community productions. Oklahoma! was Rodgers and Hammerstein's first pairing on a musical, and won a special Pulitzer Prize in 1944.
+This musical, building on the innovations of the earlier Show Boat, epitomized the development of the "book musical", a musical play in which the songs and dances are fully integrated into a well-made story, with serious dramatic goals, that evokes genuine emotions other than amusement. In addition, Oklahoma! features …
 
 ## Run
 
@@ -34,8 +789,14 @@ sources:
 | Previewed from | — |
 | Closed | 2003-02-23 |
 | Performances | 388 |
-| Theatre | Gershwin Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Gershwin Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +805,8 @@ sources:
 | Ado Annie Carnes | Jessica Boevers |
 | Aggie | Amy Bodnar |
 | Ali Hakim | Aasif Mandvi |
-| Andrew Carnes | Harvey Evans, Michael McCarty |
+| Andrew Carnes | Harvey Evans |
+| Andrew Carnes | Michael McCarty |
 | Armina | Audrie Neenan |
 | Aunt Eller | Andrea Martin |
 | Chalmers | Merwin Foard |
@@ -67,7 +829,10 @@ sources:
 | Lucy | Catherine Wreford |
 | Maverick | William Ullrich |
 | Mike | Michael Thomas Holmes |
-| Performer | "iii" Jennifer West, Dylis Croman, Rommy Sandhu, Tony Yazbeck |
+| Performer | Tony Yazbeck |
+| Performer | Dylis Croman |
+| Performer | "iii" Jennifer West |
+| Performer | Rommy Sandhu |
 | Rosie | Rachelle Rak |
 | Sam | Nicolas Dromard |
 | Slim | Kevin Bernard |
@@ -78,7 +843,11 @@ sources:
 | Vivian | Laura Shoop |
 | Will Parker | Justin Bohon |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -167,16 +936,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on play) | Lynn Riggs |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 53 |
+| First report | 2002-02-24 |
+| Last report | 2003-02-23 |
+| Total gross | $34,961,595 |
+| Paid attendance | 549,805 |
+| Reported performances | 388 |
+| Average ticket | $63.59 |
+| Average capacity | 80.2% |
+| Best week | 2002-04-07 · $983,986 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In Oklahoma Territory, in 1906, cowboy Curly McLain looks forward to a beautiful day as he visits farm girl Laurey Williams's yard ("Oh, What a Beautiful Mornin'"). He and Laurey tease each other, while her Aunt Eller looks on. There will be a box social dance that night, which includes an auction of lunch baskets prepared by the local women to raise funds for a schoolhouse. Each man who wins a basket will eat lunch with the lady who prepared it. Curly asks Laurey to go with him, but she refuses, feeling that he has waited too long. To persuade her, he says he will take her in the finest carriage money can buy ("The Surrey with the Fringe on Top"), but she teases him about it until he says he made it up to get back at her. She flounces off, not realizing that he really has rented such a surrey.
+The lonely, disturbed farmhand Jud Fry has become obsessed with Laurey and asks her to the dance. She accepts to spite Curly, although she is afraid of Jud. Meanwhile, cowboy Will Parker returns from a trip to modern Kansas City, and shows off his souvenirs ("Kansas City"). He won $50 ($1,800 today) at the fair, which, according to his girlfriend Ado Annie's father, Andrew Carnes, is the amount he needs to marry Ado Annie. Unfortunately, he spent all the money on gifts for her and one for her father: a Little Wonder (a metal tube used for looking at pictures, but with a hidden blade inside). He is unaware of its deadly secret. Later, Ado Annie confesses to Laurey that while Will was away, she has spent a lot of time with Ali Hakim, a Persian peddler. Laurey says she'll have to choose between them, but Ado Annie insists she loves them both ("I Cain't Say No").  Laurey and her friends prepare for the social, while Gertie Cummings flirts with Curly. Laurey notices and tells her friends that she doesn't really care about Curly ("Many a New Day").
+Andrew Carnes sees Annie with Ali Hakim; he forces Hakim at gunpoint to agree to marry her. Hakim and the other men lament the unfairness of the situation ("It's a Scandal! It's a Outrage!"). Curly discovers that Laurey is going to the box social with Jud and tries to convince her to go with him instead. Afraid to tell Jud she won't go with him, Laurey protests that she does not love Curly ("People Will Say We're in Love"). Hurt by her refusal, Curly goes to the smokehouse where Jud lives to talk with him. Curly jokingly suggests that since Jud does not feel appreciated, he could hang himself, and everyone would realize how much they care about him ("Pore Jud Is Daid"). Their talk turns into an ominous confrontation about Laurey. After Curly leaves, Jud's resolve to win Laurey becomes even stronger, and he vows to make her his bride ("Lonely Room").
+Confused by her feelings for Curly and her fear of Jud, Laurey purchases a "magic potion" (laudanum) from Ali Hakim, which the unscrupulous peddler guarantees will reveal her true love. She muses on leaving her dreams of love behind and joining the man she loves ("Out of My Dreams"). Soon asleep under the influence of the opiate, in an extended ballet sequence, Laurey first dreams of marriage with Curly. Her dream takes a nightmarish turn when Jud appears and kills Curly; she cannot escape him, confused by her desires ("Dream Ballet"). Awakening, she realizes that Curly is the right man for her, but it is too late to change her mind about going to the dance with Jud, who arrives, and they leave for the box social.
+
+At the social, during a square dance ("The Farmer and the Cowman"), the rivalry between the local farmers and cowboys over fences and water rights leads to fighting, which Aunt Eller ends by firing a gun to silence everyone. Laurey is upset when she sees Curly at the dance with Gertie. To rid himself of Ado Annie, Ali Hakim buys Will's souvenirs from Kansas City for $50. Jud also contributes to this by purchasing Will's Little Wonder, knowing of the blade concealed within it. The auction starts and Will bids $50 on Ado Annie's basket, not …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Oklahoma!](https://en.wikipedia.org/wiki/Oklahoma%21) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

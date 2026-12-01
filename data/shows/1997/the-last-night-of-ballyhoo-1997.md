@@ -1,30 +1,598 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324088"
 title: "The Last Night of Ballyhoo"
 slug: "the-last-night-of-ballyhoo-1997"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1997-02-27"
-closing_date: "1998-06-28"
-preview_date: null
-performances: 556
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hayes Theatre"
-  city: "New York"
-  id: "5236"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1997-02-27"
+  closing: "1998-06-28"
+counts:
+  previews: null
+  performances: 556
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hayes Theatre"
+      city: "New York"
+      start: "1997-02-27"
+      end: "1998-06-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sunny Freitag"
+      performer: "Arija Bareikis"
+      person_id: "6543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reba Freitag"
+      performer: "Celia Weston"
+      person_id: "15740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boo Levy"
+      performer: "Dana Ivey"
+      person_id: "20792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lala Levy"
+      performer: "Jessica Hecht"
+      person_id: "55166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lala Levy"
+      performer: "Mandy Fox"
+      person_id: "71851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Farkas"
+      performer: "Paul Rudd"
+      person_id: "87956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boo Levy"
+      performer: "Peggity Price"
+      person_id: "88464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adolph Freitag"
+      performer: "Philip LeStrange"
+      person_id: "89768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peachy Weil"
+      performer: "Robert Gomes"
+      person_id: "94159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peachy Weil"
+      performer: "Stephen Largay"
+      person_id: "101320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adolph Freitag"
+      performer: "Terry Beaver"
+      person_id: "103517"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Robert Waldman"
+      person_id: "94954"
+    - department: "direction"
+      role: "assistant director"
+      name: "Christopher Wigle"
+      person_id: "18176"
+    - department: "direction"
+      role: "director"
+      name: "Ron Lagomarsino"
+      person_id: "95641"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Ilona Somogyi"
+      person_id: "48154"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Kenneth L Schutz"
+      person_id: "63381"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Marie Renee Foucher"
+      person_id: "73672"
+    - department: "design"
+      role: "sound designer"
+      name: "Tony Meola"
+      person_id: "105935"
+  producers:
+    - role: "producer"
+      name: "Liz Oliver"
+      person_id: "68139"
+    - role: "associate producer"
+      name: "Valentina Fratti"
+      person_id: "106554"
+  crew:
+    - role: "stage manager"
+      name: "Bob E Gasper"
+      person_id: "11978"
+    - role: "production stage manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1997-02-09"
+  last_week: "1998-06-28"
+  weeks: 73
+  total_gross: 11548547
+  total_attendance: 243216
+  total_performances: 556
+  average_ticket: 47.48
+  average_capacity_pct: 70.2
+  best_week: "1997-10-19"
+  best_week_gross: 219872
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1997-02-09"
+      gross: 41668
+      attendance: 1450
+      capacity_pct: 60.72
+      performances: 0
+    - week: "1997-02-16"
+      gross: 92581
+      attendance: 3042
+      capacity_pct: 63.69
+      performances: 0
+    - week: "1997-02-23"
+      gross: 93740
+      attendance: 2952
+      capacity_pct: 61.81
+      performances: 0
+    - week: "1997-03-02"
+      gross: 114285
+      attendance: 3163
+      capacity_pct: 66.23
+      performances: 4
+    - week: "1997-03-09"
+      gross: 137387
+      attendance: 3887
+      capacity_pct: 81.39
+      performances: 8
+    - week: "1997-03-16"
+      gross: 157491
+      attendance: 3824
+      capacity_pct: 80.07
+      performances: 8
+    - week: "1997-03-23"
+      gross: 160054
+      attendance: 3818
+      capacity_pct: 79.94
+      performances: 8
+    - week: "1997-03-30"
+      gross: 164619
+      attendance: 3975
+      capacity_pct: 83.23
+      performances: 8
+    - week: "1997-04-06"
+      gross: 138758
+      attendance: 3119
+      capacity_pct: 65.31
+      performances: 8
+    - week: "1997-04-13"
+      gross: 127236
+      attendance: 2841
+      capacity_pct: 59.48
+      performances: 8
+    - week: "1997-04-20"
+      gross: 113434
+      attendance: 2510
+      capacity_pct: 52.55
+      performances: 8
+    - week: "1997-04-27"
+      gross: 132603
+      attendance: 3100
+      capacity_pct: 64.91
+      performances: 8
+    - week: "1997-05-04"
+      gross: 114072
+      attendance: 2532
+      capacity_pct: 53.02
+      performances: 8
+    - week: "1997-05-11"
+      gross: 135308
+      attendance: 3024
+      capacity_pct: 63.32
+      performances: 8
+    - week: "1997-05-18"
+      gross: 143701
+      attendance: 3268
+      capacity_pct: 68.43
+      performances: 8
+    - week: "1997-05-25"
+      gross: 124185
+      attendance: 2896
+      capacity_pct: 60.64
+      performances: 8
+    - week: "1997-06-01"
+      gross: 118268
+      attendance: 2744
+      capacity_pct: 57.45
+      performances: 8
+    - week: "1997-06-08"
+      gross: 174742
+      attendance: 3718
+      capacity_pct: 77.85
+      performances: 8
+    - week: "1997-06-15"
+      gross: 174182
+      attendance: 3553
+      capacity_pct: 74.39
+      performances: 8
+    - week: "1997-06-22"
+      gross: 203409
+      attendance: 4120
+      capacity_pct: 86.26
+      performances: 8
+    - week: "1997-06-29"
+      gross: 204579
+      attendance: 4133
+      capacity_pct: 86.54
+      performances: 8
+    - week: "1997-07-06"
+      gross: 198811
+      attendance: 4128
+      capacity_pct: 86.43
+      performances: 8
+    - week: "1997-07-13"
+      gross: 205662
+      attendance: 4140
+      capacity_pct: 86.68
+      performances: 8
+    - week: "1997-07-20"
+      gross: 204636
+      attendance: 4257
+      capacity_pct: 89.13
+      performances: 8
+    - week: "1997-07-27"
+      gross: 208802
+      attendance: 4232
+      capacity_pct: 88.61
+      performances: 8
+    - week: "1997-08-03"
+      gross: 216118
+      attendance: 4312
+      capacity_pct: 90.28
+      performances: 8
+    - week: "1997-08-10"
+      gross: 215241
+      attendance: 4233
+      capacity_pct: 88.63
+      performances: 8
+    - week: "1997-08-17"
+      gross: 214887
+      attendance: 4242
+      capacity_pct: 88.82
+      performances: 8
+    - week: "1997-08-24"
+      gross: 206261
+      attendance: 4140
+      capacity_pct: 86.68
+      performances: 8
+    - week: "1997-08-31"
+      gross: 216583
+      attendance: 4305
+      capacity_pct: 90.14
+      performances: 8
+    - week: "1997-09-07"
+      gross: 177537
+      attendance: 3527
+      capacity_pct: 73.85
+      performances: 8
+    - week: "1997-09-14"
+      gross: 205291
+      attendance: 4041
+      capacity_pct: 84.61
+      performances: 8
+    - week: "1997-09-21"
+      gross: 202874
+      attendance: 3967
+      capacity_pct: 83.06
+      performances: 8
+    - week: "1997-09-28"
+      gross: 199745
+      attendance: 4082
+      capacity_pct: 85.47
+      performances: 8
+    - week: "1997-10-05"
+      gross: 168613
+      attendance: 3475
+      capacity_pct: 72.76
+      performances: 8
+    - week: "1997-10-12"
+      gross: 188002
+      attendance: 3745
+      capacity_pct: 78.41
+      performances: 8
+    - week: "1997-10-19"
+      gross: 219872
+      attendance: 4274
+      capacity_pct: 89.49
+      performances: 8
+    - week: "1997-10-26"
+      gross: 215950
+      attendance: 4194
+      capacity_pct: 87.81
+      performances: 8
+    - week: "1997-11-02"
+      gross: 168315
+      attendance: 3537
+      capacity_pct: 74.06
+      performances: 8
+    - week: "1997-11-09"
+      gross: 196055
+      attendance: 3829
+      capacity_pct: 80.17
+      performances: 8
+    - week: "1997-11-16"
+      gross: 185029
+      attendance: 3798
+      capacity_pct: 79.52
+      performances: 8
+    - week: "1997-11-23"
+      gross: 183221
+      attendance: 3646
+      capacity_pct: 76.34
+      performances: 8
+    - week: "1997-11-30"
+      gross: 204696
+      attendance: 3969
+      capacity_pct: 83.1
+      performances: 8
+    - week: "1997-12-07"
+      gross: 192004
+      attendance: 3693
+      capacity_pct: 77.32
+      performances: 8
+    - week: "1997-12-14"
+      gross: 176423
+      attendance: 3552
+      capacity_pct: 74.37
+      performances: 8
+    - week: "1997-12-21"
+      gross: 136525
+      attendance: 2676
+      capacity_pct: 56.03
+      performances: 8
+    - week: "1997-12-28"
+      gross: 192115
+      attendance: 3615
+      capacity_pct: 75.69
+      performances: 8
+    - week: "1998-01-04"
+      gross: 207477
+      attendance: 3995
+      capacity_pct: 83.65
+      performances: 8
+    - week: "1998-01-11"
+      gross: 147806
+      attendance: 3083
+      capacity_pct: 64.55
+      performances: 8
+    - week: "1998-01-18"
+      gross: 154183
+      attendance: 3149
+      capacity_pct: 65.93
+      performances: 8
+    - week: "1998-01-25"
+      gross: 126406
+      attendance: 2650
+      capacity_pct: 55.49
+      performances: 8
+    - week: "1998-02-01"
+      gross: 126719
+      attendance: 2660
+      capacity_pct: 55.7
+      performances: 8
+    - week: "1998-02-08"
+      gross: 121578
+      attendance: 2674
+      capacity_pct: 55.99
+      performances: 8
+    - week: "1998-02-15"
+      gross: 149091
+      attendance: 3027
+      capacity_pct: 63.38
+      performances: 8
+    - week: "1998-02-22"
+      gross: 135695
+      attendance: 2896
+      capacity_pct: 60.64
+      performances: 8
+    - week: "1998-03-01"
+      gross: 131548
+      attendance: 2712
+      capacity_pct: 56.78
+      performances: 8
+    - week: "1998-03-08"
+      gross: 135988
+      attendance: 2781
+      capacity_pct: 58.23
+      performances: 8
+    - week: "1998-03-15"
+      gross: 133147
+      attendance: 2698
+      capacity_pct: 56.49
+      performances: 8
+    - week: "1998-03-22"
+      gross: 151536
+      attendance: 3148
+      capacity_pct: 65.91
+      performances: 8
+    - week: "1998-03-29"
+      gross: 152823
+      attendance: 3133
+      capacity_pct: 65.6
+      performances: 8
+    - week: "1998-04-05"
+      gross: 121081
+      attendance: 2436
+      capacity_pct: 51.01
+      performances: 8
+    - week: "1998-04-12"
+      gross: 99485
+      attendance: 2090
+      capacity_pct: 43.76
+      performances: 8
+    - week: "1998-04-19"
+      gross: 174667
+      attendance: 3561
+      capacity_pct: 74.56
+      performances: 8
+    - week: "1998-04-26"
+      gross: 151700
+      attendance: 3111
+      capacity_pct: 65.14
+      performances: 8
+    - week: "1998-05-03"
+      gross: 113599
+      attendance: 2302
+      capacity_pct: 48.2
+      performances: 8
+    - week: "1998-05-10"
+      gross: 125140
+      attendance: 2598
+      capacity_pct: 54.4
+      performances: 8
+    - week: "1998-05-17"
+      gross: 130286
+      attendance: 2671
+      capacity_pct: 55.93
+      performances: 8
+    - week: "1998-05-24"
+      gross: 137637
+      attendance: 2962
+      capacity_pct: 62.02
+      performances: 8
+    - week: "1998-05-31"
+      gross: 87422
+      attendance: 1976
+      capacity_pct: 41.37
+      performances: 8
+    - week: "1998-06-07"
+      gross: 113909
+      attendance: 2389
+      capacity_pct: 50.02
+      performances: 8
+    - week: "1998-06-14"
+      gross: 130188
+      attendance: 2660
+      capacity_pct: 55.7
+      performances: 8
+    - week: "1998-06-21"
+      gross: 138772
+      attendance: 2836
+      capacity_pct: 59.38
+      performances: 8
+    - week: "1998-06-28"
+      gross: 185094
+      attendance: 3740
+      capacity_pct: 78.31
+      performances: 8
+wikipedia:
+  title: "The Last Night of Ballyhoo"
+  url: "https://en.wikipedia.org/wiki/The_Last_Night_of_Ballyhoo"
+  pageid: 3162695
+  match_score: 4
+  summary: "The Last Night of Ballyhoo is a play by Alfred Uhry that premiered in 1996 in Atlanta. The play is a comedy/drama, which is set in Atlanta, Georgia, in December 1939."
+  plot: "The play is set in the upper class German-Jewish community living in Atlanta, Georgia in December 1939. Hitler has recently conquered Poland, Gone with the Wind is about to premiere, and Adolph Freitag (owner of the Dixie Bedding Company), his sister Boo, and sister-in-law Reba, along with nieces Lala and Sunny – a Jewish family so highly assimilated they have a Christmas tree in the front parlor – are looking forward to Ballyhoo, a lavish cotillion ball sponsored by their restrictive country club. Adolph's employee Joe Farkas is an attractive eligible bachelor and an Eastern European Jew, familiar with prejudice but unable to fathom its existence within his own religious community. His presence prompts college student Sunny to examine intra-ethnic bias, her Jewish identity (or lack thereof), and the beliefs with which she has been raised."
+  awards_text: "1997 Tony Award for Best Play (winner)\n1997 Tony Award, Best Featured Actor in a Play, Terry Beaver (nominee)\n1997 Tony Award, Best Featured Actress in a Play, Dana Ivey (nominee)\n1997 Tony Award,  Best Featured Actress in a Play, Celia Weston (nominee)\nOuter Critics Circle Award for Best Broadway Play (winner)\n1997 Drama Desk Award for Outstanding New Play (nominee)\n1997 Drama Desk Award, Outstanding Featured Actress in a Play, Dana Ivey  (winner)\n1997 Drama Desk Award, Outstanding Featured Actress in a Play, Celia Weston (nominee)\n1997 Pulitzer Prize for Drama – finalist"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Last Night of Ballyhoo
 
 *Original play · opened 27 February 1997 at the Hayes Theatre, New York*
+
+## Summary
+
+The Last Night of Ballyhoo is a play by Alfred Uhry that premiered in 1996 in Atlanta. The play is a comedy/drama, which is set in Atlanta, Georgia, in December 1939.
 
 ## Run
 
@@ -34,22 +602,36 @@ sources:
 | Previewed from | — |
 | Closed | 1998-06-28 |
 | Performances | 556 |
-| Theatre | Hayes Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hayes Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Adolph Freitag | Philip LeStrange, Terry Beaver |
-| Boo Levy | Dana Ivey, Peggity Price |
+| Adolph Freitag | Terry Beaver |
+| Adolph Freitag | Philip LeStrange |
+| Boo Levy | Dana Ivey |
+| Boo Levy | Peggity Price |
 | Joe Farkas | Paul Rudd |
-| Lala Levy | Jessica Hecht, Mandy Fox |
-| Peachy Weil | Robert Gomes, Stephen Largay |
+| Lala Levy | Jessica Hecht |
+| Lala Levy | Mandy Fox |
+| Peachy Weil | Stephen Largay |
+| Peachy Weil | Robert Gomes |
 | Reba Freitag | Celia Weston |
 | Sunny Freitag | Arija Bareikis |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -96,6 +678,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Franklin Keysar |
 | stage manager | Bob E Gasper |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -104,17 +690,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Unitech |
 | theatre owner / operator | Donald Tick |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 73 |
+| First report | 1997-02-09 |
+| Last report | 1998-06-28 |
+| Total gross | $11,548,547 |
+| Paid attendance | 243,216 |
+| Reported performances | 556 |
+| Average ticket | $47.48 |
+| Average capacity | 70.2% |
+| Best week | 1997-10-19 · $219,872 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is set in the upper class German-Jewish community living in Atlanta, Georgia in December 1939. Hitler has recently conquered Poland, Gone with the Wind is about to premiere, and Adolph Freitag (owner of the Dixie Bedding Company), his sister Boo, and sister-in-law Reba, along with nieces Lala and Sunny – a Jewish family so highly assimilated they have a Christmas tree in the front parlor – are looking forward to Ballyhoo, a lavish cotillion ball sponsored by their restrictive country club. Adolph's employee Joe Farkas is an attractive eligible bachelor and an Eastern European Jew, familiar with prejudice but unable to fathom its existence within his own religious community. His presence prompts college student Sunny to examine intra-ethnic bias, her Jewish identity (or lack thereof), and the beliefs with which she has been raised.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Last Night of Ballyhoo](https://en.wikipedia.org/wiki/The_Last_Night_of_Ballyhoo) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

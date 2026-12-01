@@ -1,30 +1,207 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316920"
 title: "The Postman Always Rings Twice"
 slug: "the-postman-always-rings-twice-1936"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1936-02-25"
-closing_date: null
-preview_date: null
-performances: 72
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1936-02-25"
+  closing: null
+counts:
+  previews: null
+  performances: 72
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1936-02-25"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Another State Trooper"
+      performer: "Al Cunningham"
+      person_id: "1718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manny Katz"
+      performer: "Charles Halton"
+      person_id: "16434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Sackett"
+      performer: "Dudley Clements"
+      person_id: "25877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A State Trooper"
+      performer: "John Kearney"
+      person_id: "57866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Policeman"
+      performer: "Joseph Cotton"
+      person_id: "59507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick Papadakis"
+      performer: "Joseph Greenwald"
+      person_id: "59632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cora Papadakis"
+      performer: "Mary Philips"
+      person_id: "76179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Secretary"
+      performer: "May Holsman"
+      person_id: "77677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Priest"
+      performer: "Philip Ryder"
+      person_id: "89834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matron"
+      performer: "Queena Belotti"
+      person_id: "90567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Chambers"
+      performer: "Richard Barthelmess"
+      person_id: "92504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Insurance Adjuster"
+      performer: "Walter Vonnegut"
+      person_id: "109346"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Robert Sinclair"
+      person_id: "94820"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "producer"
+      name: "Jack Curtis"
+      person_id: "50172"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Postman Always Rings Twice"
+  url: "https://en.wikipedia.org/wiki/The_Postman_Always_Rings_Twice"
+  pageid: 38195032
+  match_score: 6
+  summary: "The Postman Always Rings Twice may mean:\n\nThe Postman Always Rings Twice (novel), a 1934 crime novel by James M. Cain\nThe Postman Always Rings Twice (play), his play (1936) based on the novel\nThe Postman Always Rings Twice (1946 film), a drama-film noir based on the novel\nThe Postman Always Rings Twice (1981 film), a drama based on the novel\nThe Postman Always Rings Twice (opera), a 1982 opera based on the novel"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Postman Always Rings Twice
 
 *Unknown · opened 25 February 1936 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+The Postman Always Rings Twice may mean:
+
+The Postman Always Rings Twice (novel), a 1934 crime novel by James M. Cain
+The Postman Always Rings Twice (play), his play (1936) based on the novel
+The Postman Always Rings Twice (1946 film), a drama-film noir based on the novel
+The Postman Always Rings Twice (1981 film), a drama based on the novel
+The Postman Always Rings Twice (opera), a 1982 opera based on the novel
 
 ## Run
 
@@ -34,8 +211,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 72 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -54,7 +237,15 @@ sources:
 | Nick Papadakis | Joseph Greenwald |
 | Walter Sackett | Dudley Clements |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -74,25 +265,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Jack Curtis |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | James M Cain |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Postman Always Rings Twice](https://en.wikipedia.org/wiki/The_Postman_Always_Rings_Twice) (CC BY-SA).

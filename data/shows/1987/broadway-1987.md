@@ -1,30 +1,266 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324358"
 title: "Broadway"
 slug: "broadway-1987"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1987-06-25"
-closing_date: "1987-06-27"
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1987-06-25"
+  closing: "1987-06-27"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1987-06-25"
+      end: "1987-06-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Benny"
+      performer: "Bruce Adler"
+      person_id: "13115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike"
+      performer: "Christopher Wells"
+      person_id: "18173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry"
+      performer: "David Ossian"
+      person_id: "22117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick Verdis"
+      performer: "David Rogers"
+      person_id: "22205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace"
+      performer: "Donna English"
+      person_id: "24444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pearl"
+      performer: "Dorothy Stanley"
+      person_id: "25408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Porky\" Tompson"
+      performer: "Eugene J Anthony"
+      person_id: "32367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Scar\" Edwards"
+      performer: "Hal Robinson"
+      person_id: "42930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruby"
+      performer: "Janet Aldrich"
+      person_id: "52824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mazie Smith"
+      performer: "Jennifer M Thorsby"
+      person_id: "54565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dan McCorn"
+      performer: "Joseph Culliton"
+      person_id: "59514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katie"
+      performer: "K T Sullivan"
+      person_id: "61664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann"
+      performer: "Karen Luschar"
+      person_id: "61810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolph"
+      performer: "Kurt Ziskie"
+      person_id: "64244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy Lane"
+      performer: "Lonny Price"
+      person_id: "68495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lil Rice"
+      performer: "Maureen Sadusk"
+      person_id: "77088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billie Moore"
+      performer: "Peggy A Taphorn"
+      person_id: "88465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve Crandall"
+      performer: "Richard Poe"
+      person_id: "93046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Steve Routman"
+      person_id: "101582"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "design"
+      role: "costume designer"
+      name: "Jeanne Button"
+      person_id: "53941"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Ezell"
+      person_id: "57404"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Frank Goodman"
+      person_id: "35496"
+  crew:
+    - role: "stage manager"
+      name: "Michael R Prevulsky"
+      person_id: "79087"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Broadway (play)"
+  url: "https://en.wikipedia.org/wiki/Broadway_%28play%29"
+  pageid: 8395504
+  match_score: 11
+  summary: "Broadway is a 1926 Broadway play  produced by Jed Harris and written and directed by George Abbott and Philip Dunning. It was Abbott's first big hit on his way to becoming \"the most famous play doctor of all time\" after he \"rejiggered\" Dunning's play. The crime drama used \"contemporary street slang and a hard-boiled, realistic atmosphere\" to depict the New York City underworld during Prohibition. It opened on September 16, 1926, at the Broadhurst Theatre and was one of the venue's greatest hits, running for 603 performances."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Broadway
 
 *Revival play · opened 25 June 1987 at the Royale Theatre, New York*
+
+## Summary
+
+Broadway is a 1926 Broadway play  produced by Jed Harris and written and directed by George Abbott and Philip Dunning. It was Abbott's first big hit on his way to becoming "the most famous play doctor of all time" after he "rejiggered" Dunning's play. The crime drama used "contemporary street slang and a hard-boiled, realistic atmosphere" to depict the New York City underworld during Prohibition. It opened on September 16, 1926, at the Broadhurst Theatre and was one of the venue's greatest hits, running for 603 performances.
 
 ## Run
 
@@ -34,8 +270,14 @@ sources:
 | Previewed from | — |
 | Closed | 1987-06-27 |
 | Performances | 4 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -61,7 +303,15 @@ sources:
 | Ruby | Janet Aldrich |
 | Steve Crandall | Richard Poe |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -94,6 +344,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Michael R Prevulsky |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -102,17 +356,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Broadway (play)](https://en.wikipedia.org/wiki/Broadway_%28play%29) (CC BY-SA).

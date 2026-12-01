@@ -1,30 +1,358 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2626"
 title: "I Can Get It for You Wholesale"
 slug: "i-can-get-it-for-you-wholesale-1962"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1962-03-22"
-closing_date: "1962-12-08"
-preview_date: null
-performances: 300
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1962-03-22"
+  closing: "1962-12-08"
+counts:
+  previews: null
+  performances: 300
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1962-03-22"
+      end: "1962-12-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Blanche Bushkin"
+      performer: "Bambi Linn"
+      person_id: "8095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mitzi"
+      performer: "Barbara Monte"
+      person_id: "8329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Marmelstein"
+      performer: "Barbra Streisand"
+      person_id: "8436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Don Grilley"
+      person_id: "23980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moxie"
+      performer: "Ed Collins"
+      person_id: "26544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "Edward Verso"
+      person_id: "28352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Bogen"
+      performer: "Elliott Gould"
+      person_id: "30074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Velma"
+      performer: "Francine Bond"
+      person_id: "34941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teddy Asch"
+      performer: "Harold Lang"
+      person_id: "43345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maurice Pulvermacher"
+      performer: "Jack Kruschen"
+      person_id: "50395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noodle"
+      performer: "Jack Murray"
+      person_id: "50522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tootsie Maltz"
+      performer: "James Hickman"
+      person_id: "51649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buggo"
+      performer: "Kelly Brown"
+      person_id: "63074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meyer Bushkin"
+      performer: "Ken Le Roy"
+      person_id: "63183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meyer Bushkin"
+      performer: "Ken Leroy"
+      person_id: "63185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Bogeo"
+      performer: "Lillian Roth"
+      person_id: "67525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manette"
+      performer: "Luba Lisa"
+      person_id: "69719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith"
+      performer: "Margaret Gathright"
+      person_id: "72428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruthie Rivkin"
+      performer: "Marilyn Cooper"
+      person_id: "73822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosaline"
+      performer: "Marion Fels"
+      person_id: "74046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith"
+      performer: "Martha Gathright"
+      person_id: "75088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Springer"
+      performer: "Pat Turner"
+      person_id: "86877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Bogen"
+      performer: "Phoebe Brand"
+      person_id: "89957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha Mills"
+      performer: "Sheree North"
+      person_id: "99757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norman"
+      performer: "Stanley Simmonds"
+      person_id: "100955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheldon Bushkin"
+      performer: "Steve Curry"
+      person_id: "101506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mario"
+      performer: "William Reilly"
+      person_id: "111376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lenny"
+      performer: "William Sumner"
+      person_id: "111558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gail"
+      performer: "Wilma Curley"
+      person_id: "111842"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer/lyricist"
+      name: "Harold Rome"
+      person_id: "43412"
+    - department: "music"
+      role: "musical director"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "orchestrator"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "direction"
+      role: "director"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Herbert Ross"
+      person_id: "46704"
+    - department: "direction"
+      role: "choreographer"
+      name: "\"ii\" Herbert Ross"
+      person_id: "46706"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Nora Kaye"
+      person_id: "85195"
+    - department: "design"
+      role: "hair designer"
+      name: "Nino Raffaello"
+      person_id: "85010"
+    - department: "design"
+      role: "costume designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "lighting designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+  producers:
+    - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+  crew:
+    - role: "stage manager"
+      name: "May Muth"
+      person_id: "77741"
+    - role: "production stage manager"
+      name: "Richard Blofson"
+      person_id: "92533"
+    - role: "assistant stage manager"
+      name: "Robert Schear"
+      person_id: "94783"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "I Can Get It for You Wholesale"
+  url: "https://en.wikipedia.org/wiki/I_Can_Get_It_for_You_Wholesale"
+  pageid: 2780555
+  match_score: 9
+  summary: "I Can Get It for You Wholesale is a musical originally produced by David Merrick, with music and lyrics by Harold Rome, and book by Jerome Weidman, based on his 1937 novel of the same title.  Its 1962 production marked the Broadway debut of 19-year-old Barbra Streisand, who was nominated for the Tony Award for Best Featured Actress in a Musical. The story is set in the New York City Garment District in 1937, during the Great Depression, and the songs utilize traditional Jewish harmonies evocative of the setting and the period of the show."
+  plot: "Harry Bogen is an ambitious, unscrupulous young businessman in the 1930s New York City garment industry. He will stop at nothing to get to the top; he lies to his mother and his long-suffering girlfriend, Ruthie Rivkin. They try to help him become a better person, but Harry embezzles company funds and betrays his friends and partners. Harry leaves Ruthie for Martha Mills, a gold-digging dancer as tough and hard as the diamonds Harry rewards her with. But Harry goes bankrupt and loses his fair-weather friends. Only his mother and Ruthie stand by him, but a surprising ally re-emerges from the past."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # I Can Get It for You Wholesale
 
 *Original musical · opened 22 March 1962 at the Shubert Theatre (Broadway), New York*
+
+## Summary
+
+I Can Get It for You Wholesale is a musical originally produced by David Merrick, with music and lyrics by Harold Rome, and book by Jerome Weidman, based on his 1937 novel of the same title.  Its 1962 production marked the Broadway debut of 19-year-old Barbra Streisand, who was nominated for the Tony Award for Best Featured Actress in a Musical. The story is set in the New York City Garment District in 1937, during the Great Depression, and the songs utilize traditional Jewish harmonies evocative of the setting and the period of the show.
 
 ## Run
 
@@ -34,8 +362,14 @@ sources:
 | Previewed from | — |
 | Closed | 1962-12-08 |
 | Performances | 300 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +378,8 @@ sources:
 | Blanche Bushkin | Bambi Linn |
 | Buggo | Kelly Brown |
 | Eddie | Edward Verso |
-| Edith | Margaret Gathright, Martha Gathright |
+| Edith | Margaret Gathright |
+| Edith | Martha Gathright |
 | Gail | Wilma Curley |
 | Harry Bogen | Elliott Gould |
 | Lenny | William Sumner |
@@ -52,7 +387,8 @@ sources:
 | Mario | William Reilly |
 | Martha Mills | Sheree North |
 | Maurice Pulvermacher | Jack Kruschen |
-| Meyer Bushkin | Ken Le Roy, Ken Leroy |
+| Meyer Bushkin | Ken Le Roy |
+| Meyer Bushkin | Ken Leroy |
 | Miss Marmelstein | Barbra Streisand |
 | Miss Springer | Pat Turner |
 | Mitzi | Barbara Monte |
@@ -69,7 +405,11 @@ sources:
 | Tootsie Maltz | James Hickman |
 | Velma | Francine Bond |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -116,6 +456,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Richard Blofson |
 | stage manager | May Muth |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -126,17 +470,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Neil Hartley |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Harry Bogen is an ambitious, unscrupulous young businessman in the 1930s New York City garment industry. He will stop at nothing to get to the top; he lies to his mother and his long-suffering girlfriend, Ruthie Rivkin. They try to help him become a better person, but Harry embezzles company funds and betrays his friends and partners. Harry leaves Ruthie for Martha Mills, a gold-digging dancer as tough and hard as the diamonds Harry rewards her with. But Harry goes bankrupt and loses his fair-weather friends. Only his mother and Ruthie stand by him, but a surprising ally re-emerges from the past.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [I Can Get It for You Wholesale](https://en.wikipedia.org/wiki/I_Can_Get_It_for_You_Wholesale) (CC BY-SA).

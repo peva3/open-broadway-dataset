@@ -1,25 +1,170 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320863"
 title: "No Way Out"
 slug: "no-way-out-1944"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1944-10-30"
-closing_date: "1944-11-04"
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1944-10-30"
+  closing: "1944-11-04"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1944-10-30"
+      end: "1944-11-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dr. Walter Levenseller"
+      performer: "Donald Foster"
+      person_id: "24242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Enid Karley"
+      performer: "Irene Hervey"
+      person_id: "48466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hesther Darrow"
+      performer: "Jean Casto"
+      person_id: "53473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Karley"
+      performer: "Jerome Thor"
+      person_id: "54856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Napoleon"
+      performer: "John Marriott"
+      person_id: "58068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Slade"
+      performer: "Maurice Burke"
+      person_id: "77110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara Trent"
+      performer: "Nancy Marquand"
+      person_id: "83538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Niles Hilliard"
+      performer: "Robert Keith"
+      person_id: "94337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cora Hilliard"
+      performer: "Viola Frayne"
+      person_id: "107556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cora Hilliard"
+      performer: "Viola Roache"
+      person_id: "107596"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Robert Keith"
+      person_id: "94337"
+    - department: "design"
+      role: "scenic designer"
+      name: "Edward Gilbert"
+      person_id: "27913"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # No Way Out
@@ -34,8 +179,14 @@ sources:
 | Previewed from | — |
 | Closed | 1944-11-04 |
 | Performances | 8 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +194,8 @@ sources:
 | --- | --- |
 | Barbara Trent | Nancy Marquand |
 | Bob Karley | Jerome Thor |
-| Cora Hilliard | Viola Frayne, Viola Roache |
+| Cora Hilliard | Viola Frayne |
+| Cora Hilliard | Viola Roache |
 | Dr. Enid Karley | Irene Hervey |
 | Dr. Niles Hilliard | Robert Keith |
 | Dr. Walter Levenseller | Donald Foster |
@@ -51,7 +203,15 @@ sources:
 | Jim Slade | Maurice Burke |
 | Napoleon | John Marriott |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -65,24 +225,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Edward Gilbert |
 
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Owen Davis |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

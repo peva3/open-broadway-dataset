@@ -1,25 +1,357 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323501"
 title: "King Henry V"
 slug: "king-henry-v-1958"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1958-12-25"
-closing_date: "1959-01-10"
-preview_date: null
-performances: 11
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1958-12-25"
+  closing: "1959-01-10"
+counts:
+  previews: null
+  performances: 11
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "1958-12-25"
+      end: "1959-01-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Barbara Leigh Hunt"
+      person_id: "8289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Soldier"
+      performer: "Crispian Woodgate"
+      person_id: "20040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles VI"
+      performer: "David Dodimead"
+      person_id: "21673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gower"
+      performer: "David Gardner"
+      person_id: "21756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Warwick"
+      performer: "Douglas Harris"
+      person_id: "25683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fluellen"
+      performer: "Dudley Jones"
+      person_id: "25884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "English Herald"
+      performer: "Dyson Lovell"
+      person_id: "26011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Williams"
+      performer: "Gerald Harper"
+      person_id: "39890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Culliford"
+      person_id: "51376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Mellor"
+      person_id: "51913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice"
+      performer: "Jane Downs"
+      person_id: "52541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jennie Goossens"
+      person_id: "54460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Job Stewart"
+      person_id: "56156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Westmoreland"
+      performer: "John Bonney"
+      person_id: "56929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Gay"
+      person_id: "57539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Montjoy"
+      performer: "John Humphry"
+      person_id: "57769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Joseph O'Conor"
+      person_id: "59890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archbishop of Canterbury"
+      performer: "Joss Ackland"
+      person_id: "60411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine"
+      performer: "Judi Dench"
+      person_id: "60654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Henry V"
+      performer: "Laurence Harvey"
+      person_id: "65124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabel"
+      performer: "Margaret Courtenay"
+      person_id: "72350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Bedford"
+      performer: "Michael Culver"
+      person_id: "78562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Exeter"
+      performer: "Oliver Neville"
+      person_id: "85983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peggy Butt"
+      person_id: "88500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lewis"
+      performer: "Peter Cellier"
+      person_id: "89062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court"
+      performer: "Peter Hodgson"
+      person_id: "89224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pistol"
+      performer: "Richard Wordsworth"
+      person_id: "93272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable of France"
+      performer: "Robert Algar"
+      person_id: "93682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rambures"
+      performer: "Roy Patrick"
+      person_id: "96598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Simon Fraser"
+      person_id: "100280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Gloucester"
+      performer: "Thomas Johnston"
+      person_id: "104575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Timothy Harley"
+      person_id: "105062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ursula Jenkins"
+      person_id: "106464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of Salisbury"
+      performer: "William Young"
+      person_id: "111740"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Arthur Lief"
+      person_id: "7147"
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Frederick Marshall"
+      person_id: "36990"
+    - department: "direction"
+      role: "director"
+      name: "Michael Benthall"
+      person_id: "78461"
+    - department: "design"
+      role: "scenic designer"
+      name: "Audrey Cruddas"
+      person_id: "7606"
+  producers:
+    - role: "producer"
+      name: "S Hurok"
+      person_id: "97617"
+  crew:
+    - role: "assistant stage manager"
+      name: "Andrew Laird"
+      person_id: "4741"
+    - role: "stage manager"
+      name: "Maurice Stewart"
+      person_id: "77237"
+    - role: "production manager"
+      name: "William Downing"
+      person_id: "110516"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # King Henry V
@@ -34,8 +366,14 @@ sources:
 | Previewed from | — |
 | Closed | 1959-01-10 |
 | Performances | 11 |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -54,7 +392,16 @@ sources:
 | Earl of Warwick | Douglas Harris |
 | Earl of Westmoreland | John Bonney |
 | English Herald | Dyson Lovell |
-| Ensemble | Barbara Leigh Hunt, James Culliford, James Mellor, Jennie Goossens, Job Stewart, John Gay, Peggy Butt, Simon Fraser, Timothy Harley, Ursula Jenkins |
+| Ensemble | Simon Fraser |
+| Ensemble | Timothy Harley |
+| Ensemble | Ursula Jenkins |
+| Ensemble | James Culliford |
+| Ensemble | James Mellor |
+| Ensemble | Jennie Goossens |
+| Ensemble | Job Stewart |
+| Ensemble | John Gay |
+| Ensemble | Barbara Leigh Hunt |
+| Ensemble | Peggy Butt |
 | Fluellen | Dudley Jones |
 | French Soldier | Crispian Woodgate |
 | Gower | David Gardner |
@@ -67,7 +414,11 @@ sources:
 | Rambures | Roy Patrick |
 | Williams | Gerald Harper |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -107,6 +458,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production manager | William Downing |
 | stage manager | Maurice Stewart |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -114,17 +469,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | William Shakespeare |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

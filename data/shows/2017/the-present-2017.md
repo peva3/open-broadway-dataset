@@ -1,25 +1,306 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-331470"
 title: "The Present"
 slug: "the-present-2017"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2017-01-08"
-closing_date: "2017-03-19"
-preview_date: "2016-12-17"
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2016-12-17"
+  opening: "2017-01-08"
+  closing: "2017-03-19"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "2017-01-08"
+      end: "2017-03-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Osip"
+      performer: "Andrew Buchanan"
+      person_id: "4659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria"
+      performer: "Anna Bamford"
+      person_id: "5486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dimitri"
+      performer: "Brandon McClelland"
+      person_id: "12664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yegor"
+      performer: "C David Johnson"
+      person_id: "13713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Petrovna"
+      performer: "Cate Blanchett"
+      person_id: "15295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergei"
+      performer: "Chris Ryan"
+      person_id: "17768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Osip"
+      performer: "Daniel Frith"
+      person_id: "20926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yegor"
+      performer: "David Downer"
+      person_id: "21678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kirill"
+      performer: "Eamon Farren"
+      person_id: "26335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sophia"
+      performer: "Jacqueline McKenzie"
+      person_id: "50975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivan"
+      performer: "Marshall Napier"
+      person_id: "74993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alexi"
+      performer: "Martin Jacobs"
+      person_id: "75282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sasha"
+      performer: "Morgan Hallett"
+      person_id: "81795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mikhail"
+      performer: "Richard Roxburgh"
+      person_id: "93100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sasha"
+      performer: "Susan Prior"
+      person_id: "102166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nikolai"
+      performer: "Toby Schmitz"
+      person_id: "105196"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "sound designer and composer"
+      name: "Stefan Gregory"
+      person_id: "101016"
+    - department: "direction"
+      role: "director"
+      name: "John Crowley"
+      person_id: "57191"
+    - department: "design"
+      role: "set and costume designer"
+      name: "Alice Babidge"
+      person_id: "3140"
+    - department: "design"
+      role: "lighting designer"
+      name: "Nick Schlieper"
+      person_id: "84712"
+  producers:
+    - role: "associate producer"
+      name: "Kevin Emrick"
+      person_id: "63635"
+    - role: "executive producer"
+      name: "Patrick McIntyre"
+      person_id: "87230"
+    - role: "producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+  crew: []
+  orchestra:
+    - instrument: "producer (chairman, the shubert organization)"
+      performer: "Philip J Smith"
+      person_id: "89752"
+      chair: null
+    - instrument: "producer (president, the shubert organization)"
+      performer: "Robert E Wankel"
+      person_id: "94036"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2016-12-18"
+  last_week: "2017-03-19"
+  weeks: 14
+  total_gross: 10880981
+  total_attendance: 88013
+  total_performances: 81
+  average_ticket: 123.63
+  average_capacity_pct: 82.6
+  best_week: "2017-01-15"
+  best_week_gross: 1030574
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2016-12-18"
+      gross: 151686
+      attendance: 1051
+      capacity_pct: 99.81
+      performances: 0
+    - week: "2016-12-25"
+      gross: 943983
+      attendance: 7129
+      capacity_pct: 96.72
+      performances: 0
+    - week: "2017-01-01"
+      gross: 969495
+      attendance: 7367
+      capacity_pct: 99.95
+      performances: 0
+    - week: "2017-01-08"
+      gross: 929214
+      attendance: 8324
+      capacity_pct: 98.81
+      performances: 1
+    - week: "2017-01-15"
+      gross: 1030574
+      attendance: 8001
+      capacity_pct: 94.98
+      performances: 8
+    - week: "2017-01-22"
+      gross: 977494
+      attendance: 7354
+      capacity_pct: 87.3
+      performances: 8
+    - week: "2017-01-29"
+      gross: 930983
+      attendance: 7116
+      capacity_pct: 84.47
+      performances: 8
+    - week: "2017-02-05"
+      gross: 766201
+      attendance: 6075
+      capacity_pct: 72.12
+      performances: 8
+    - week: "2017-02-12"
+      gross: 700550
+      attendance: 5620
+      capacity_pct: 66.71
+      performances: 8
+    - week: "2017-02-19"
+      gross: 744631
+      attendance: 6211
+      capacity_pct: 73.73
+      performances: 8
+    - week: "2017-02-26"
+      gross: 633791
+      attendance: 5587
+      capacity_pct: 66.32
+      performances: 8
+    - week: "2017-03-05"
+      gross: 639319
+      attendance: 5741
+      capacity_pct: 68.15
+      performances: 8
+    - week: "2017-03-12"
+      gross: 663835
+      attendance: 5941
+      capacity_pct: 70.52
+      performances: 8
+    - week: "2017-03-19"
+      gross: 799225
+      attendance: 6496
+      capacity_pct: 77.11
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No stage crew recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Present
@@ -34,8 +315,14 @@ sources:
 | Previewed from | 2016-12-17 |
 | Closed | 2017-03-19 |
 | Performances | unknown |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,13 +336,20 @@ sources:
 | Maria | Anna Bamford |
 | Mikhail | Richard Roxburgh |
 | Nikolai | Toby Schmitz |
-| Osip | Andrew Buchanan, Daniel Frith |
-| Sasha | Morgan Hallett, Susan Prior |
+| Osip | Daniel Frith |
+| Osip | Andrew Buchanan |
+| Sasha | Susan Prior |
+| Sasha | Morgan Hallett |
 | Sergei | Chris Ryan |
 | Sophia | Jacqueline McKenzie |
-| Yegor | C David Johnson, David Downer |
+| Yegor | C David Johnson |
+| Yegor | David Downer |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -86,6 +380,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general manager | Thompson Turner Productions |
 | producer | Stuart Thompson |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
 ## Orchestra
 
 | Role | Person |
@@ -99,17 +397,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | author | Andrew Upton |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 14 |
+| First report | 2016-12-18 |
+| Last report | 2017-03-19 |
+| Total gross | $10,880,981 |
+| Paid attendance | 88,013 |
+| Reported performances | 81 |
+| Average ticket | $123.63 |
+| Average capacity | 82.6% |
+| Best week | 2017-01-15 · $1,030,574 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,31 +1,220 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3559"
 title: "Blackbirds of 1933"
 slug: "blackbirds-of-1933-1933"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1933-12-02"
-closing_date: null
-preview_date: null
-performances: 25
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Apollo Theatre"
-  city: "London"
-  id: "5355"
-  verified: false
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1933-12-02"
+  closing: null
+counts:
+  previews: null
+  performances: 25
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Apollo Theatre"
+        city: "London"
+        start: "1933-12-02"
+        end: null
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Blue McAllister"
+      person_id: "11905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Brady Jackson"
+      person_id: "12627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eddie Hunter"
+      person_id: "26755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Edith Wilson"
+      person_id: "27233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Henry Williams"
+      person_id: "46458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "James Thomas Boxwill"
+      person_id: "52217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Mason"
+      person_id: "58075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kathryn Perry"
+      person_id: "62677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lionel Monagas"
+      person_id: "67925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Slappy Wallace"
+      person_id: "100409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Speedy Smith"
+      person_id: "100665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Worthy  Thompson"
+      person_id: "112132"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Joseph Young"
+      person_id: "60120"
+    - department: "music"
+      role: "lyricist"
+      name: "Victor Young"
+      person_id: "107268"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Lew Leslie"
+      person_id: "66955"
+    - department: "design"
+      role: "scenic designer"
+      name: "Mabel A Buell"
+      person_id: "70908"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Blackbirds of 1933"
+  url: "https://en.wikipedia.org/wiki/Blackbirds_of_1933"
+  pageid: 21849043
+  match_score: 6
+  summary: "Blackbirds of 1933 is a musical revue with a book by Nat N. Dorfman, Mann Holiner, and Lew Leslie. It is a sequel to Blackbirds of 1928. The original production premiered on December 2, 1933 at the Apollo Theatre in New York. \nThe musical features music and lyrics by Mann Holiner, Alberta Nichols, Ned Washington, Joseph Young and Victor Young. It also featured the premiere of the Joseph Young/Ned Washington's standard \"A Hundred Years From Today.\""
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Blackbirds of 1933
 
 *Original musical · opened 02 December 1933 at the Apollo Theatre, London*
+
+## Summary
+
+Blackbirds of 1933 is a musical revue with a book by Nat N. Dorfman, Mann Holiner, and Lew Leslie. It is a sequel to Blackbirds of 1928. The original production premiered on December 2, 1933 at the Apollo Theatre in New York. 
+The musical features music and lyrics by Mann Holiner, Alberta Nichols, Ned Washington, Joseph Young and Victor Young. It also featured the premiere of the Joseph Young/Ned Washington's standard "A Hundred Years From Today."
 
 ## Run
 
@@ -35,16 +224,42 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 25 |
-| Theatre | Apollo Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | open-ended |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Apollo Theatre | London | 1933-12-02 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Blue McAllister, Brady Jackson, Eddie Hunter, Edith Wilson, Henry Williams, James Thomas Boxwill, John Mason, Kathryn Perry, Lionel Monagas, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Slappy Wallace, Speedy Smith, Worthy  Thompson |
+| Performer | Slappy Wallace |
+| Performer | Speedy Smith |
+| Performer | Worthy  Thompson |
+| Performer | Blue McAllister |
+| Performer | Brady Jackson |
+| Performer | Eddie Hunter |
+| Performer | Edith Wilson |
+| Performer | Henry Williams |
+| Performer | James Thomas Boxwill |
+| Performer | John Mason |
+| Performer | Kathryn Perry |
+| Performer | Lionel Monagas |
+| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -71,26 +286,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Lew Leslie |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Listed theatre is in London, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Blackbirds of 1933](https://en.wikipedia.org/wiki/Blackbirds_of_1933) (CC BY-SA).

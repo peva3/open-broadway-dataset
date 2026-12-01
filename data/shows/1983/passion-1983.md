@@ -1,30 +1,250 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323812"
 title: "Passion"
 slug: "passion-1983"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1983-05-15"
-closing_date: "1983-08-08"
-preview_date: null
-performances: 97
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1983-05-15"
+  closing: "1983-08-08"
+counts:
+  previews: null
+  performances: 97
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "1983-05-15"
+      end: "1983-08-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "James"
+      performer: "Bob Gunton"
+      person_id: "12012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "CB Toombes"
+      person_id: "13889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nell"
+      performer: "Catherine Byers"
+      person_id: "15323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eleanor"
+      performer: "Cathryn Damon"
+      person_id: "15506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Charles Harper"
+      person_id: "16446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nell"
+      performer: "E Katherine Kerr"
+      person_id: "26144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim"
+      performer: "Frank Langella"
+      person_id: "35664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Jonathan Bolt"
+      person_id: "59099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Ken Kliban"
+      person_id: "63177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Lisa Emery"
+      person_id: "67980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Louis Beachner"
+      person_id: "68994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "Roxanne Hart"
+      person_id: "96464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agnes"
+      performer: "Stephanie Gordon"
+      person_id: "101138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "Valerie Karasek"
+      person_id: "106603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company"
+      performer: "William Snovell"
+      person_id: "111516"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Marshall W Mason"
+      person_id: "75007"
+    - department: "design"
+      role: "costume designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ron Wallace"
+      person_id: "95705"
+    - department: "design"
+      role: "sound designer"
+      name: "Stewart Werner"
+      person_id: "101766"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Eve Skina"
+      person_id: "32785"
+    - role: "associate producer"
+      name: "Robert Pesola"
+      person_id: "94658"
+  crew:
+    - role: "production stage manager"
+      name: "Fred Reinglas"
+      person_id: "36607"
+    - role: "stage manager"
+      name: "Jody Boese"
+      person_id: "56201"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Passion Play (play)"
+  url: "https://en.wikipedia.org/wiki/Passion_Play_%28play%29"
+  pageid: 6749408
+  match_score: 8
+  summary: "Passion Play is a 1981 play by British playwright Peter Nichols dealing with adultery and betrayal, unusual in that the two leading characters are each portrayed by two actors for public speech and private thoughts.\nIt was originally intended to open the Royal Shakespeare Company's new Barbican Theatre but was produced by them at the London's Aldwych Theatre in 1981.\nIt was revived at the Leicester Haymarket Theatre in 1984 before transferring to Wyndham's Theatre, at the Donmar Warehouse in 2000 before transferring to the Comedy Theatre, and at the Duke of York's Theatre in 2013."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Passion
 
 *Original play · opened 15 May 1983 at the Longacre Theatre, New York*
+
+## Summary
+
+Passion Play is a 1981 play by British playwright Peter Nichols dealing with adultery and betrayal, unusual in that the two leading characters are each portrayed by two actors for public speech and private thoughts.
+It was originally intended to open the Royal Shakespeare Company's new Barbican Theatre but was produced by them at the London's Aldwych Theatre in 1981.
+It was revived at the Leicester Haymarket Theatre in 1984 before transferring to Wyndham's Theatre, at the Donmar Warehouse in 2000 before transferring to the Comedy Theatre, and at the Duke of York's Theatre in 2013.
 
 ## Run
 
@@ -34,22 +254,44 @@ sources:
 | Previewed from | — |
 | Closed | 1983-08-08 |
 | Performances | 97 |
-| Theatre | Longacre Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Agnes | Stephanie Gordon |
-| Company | CB Toombes, Charles Harper, Jonathan Bolt, Ken Kliban, Lisa Emery, Louis Beachner, Valerie Karasek, William Snovell |
+| Company | Valerie Karasek |
+| Company | William Snovell |
+| Company | CB Toombes |
+| Company | Charles Harper |
+| Company | Jonathan Bolt |
+| Company | Ken Kliban |
+| Company | Lisa Emery |
+| Company | Louis Beachner |
 | Eleanor | Cathryn Damon |
 | James | Bob Gunton |
 | Jim | Frank Langella |
 | Kate | Roxanne Hart |
-| Nell | Catherine Byers, E Katherine Kerr |
+| Nell | Catherine Byers |
+| Nell | E Katherine Kerr |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,6 +329,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Fred Reinglas |
 | stage manager | Jody Boese |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +343,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | speech consultant | Elizabeth Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Passion Play (play)](https://en.wikipedia.org/wiki/Passion_Play_%28play%29) (CC BY-SA).

@@ -1,30 +1,196 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-333100"
 title: "American Utopia"
 slug: "american-utopia-2019"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2019-10-20"
-closing_date: "2020-02-16"
-preview_date: "2019-10-04"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hudson Theatre"
-  city: "New York"
-  id: "6076"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2019-10-04"
+  opening: "2019-10-20"
+  closing: "2020-02-16"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hudson Theatre (Broadway)"
+      city: "New York"
+      start: "2019-10-20"
+      end: "2020-02-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Angie Swan"
+      person_id: "5040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bobby Wooten III"
+      person_id: "12353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Chris Giarmo"
+      person_id: "17710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Daniel Freedman"
+      person_id: "20923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "David Byrne"
+      person_id: "21579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gustavo Di Dalva"
+      person_id: "42293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jacquelene Acevedo"
+      person_id: "50917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Karl Mansfield"
+      person_id: "61917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mauro Refosco"
+      person_id: "77271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Stephane San Juan"
+      person_id: "101114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tendayi Kuumba"
+      person_id: "103398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tim Keiper"
+      person_id: "104960"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Karl Mansfield"
+      person_id: "61917"
+    - department: "direction"
+      role: "choreography/musical staging"
+      name: "Annie B Parson"
+      person_id: "6101"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "American Utopia"
+  url: "https://en.wikipedia.org/wiki/American_Utopia"
+  pageid: 56055189
+  match_score: 4
+  summary: "American Utopia is the eighth studio album by American rock musician David Byrne, released on March 9, 2018, through Todo Mundo and Nonesuch Records. Although the album is credited solely to David Byrne, longtime collaborator Brian Eno wrote 8 of the 10 songs, and played on four of them. This release is Byrne's first solo-credited studio album since 2004's Grown Backwards, and serves as a musical component of a larger multimedia project titled Reasons to Be Cheerful, which attempts to spread positivity. Byrne announced the album and released its lead single, \"Everybody's Coming to My House\", on January 8, 2018. A second single, \"This Is That\", was released on January 31."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # American Utopia
 
 *Original musical · opened 20 October 2019 at the Hudson Theatre (Broadway), New York*
+
+## Summary
+
+American Utopia is the eighth studio album by American rock musician David Byrne, released on March 9, 2018, through Todo Mundo and Nonesuch Records. Although the album is credited solely to David Byrne, longtime collaborator Brian Eno wrote 8 of the 10 songs, and played on four of them. This release is Byrne's first solo-credited studio album since 2004's Grown Backwards, and serves as a musical component of a larger multimedia project titled Reasons to Be Cheerful, which attempts to spread positivity. Byrne announced the album and released its lead single, "Everybody's Coming to My House", on January 8, 2018. A second single, "This Is That", was released on January 31.
 
 ## Run
 
@@ -34,16 +200,37 @@ sources:
 | Previewed from | 2019-10-04 |
 | Closed | 2020-02-16 |
 | Performances | unknown |
-| Theatre | Hudson Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hudson Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Angie Swan, Bobby Wooten III, Chris Giarmo, Daniel Freedman, David Byrne, Gustavo Di Dalva, Jacquelene Acevedo, Karl Mansfield, Mauro Refosco, Stephane San Juan, Tendayi Kuumba, Tim Keiper |
+| Performer | Stephane San Juan |
+| Performer | Tendayi Kuumba |
+| Performer | Tim Keiper |
+| Performer | Bobby Wooten III |
+| Performer | Chris Giarmo |
+| Performer | Daniel Freedman |
+| Performer | David Byrne |
+| Performer | Gustavo Di Dalva |
+| Performer | Angie Swan |
+| Performer | Jacquelene Acevedo |
+| Performer | Karl Mansfield |
+| Performer | Mauro Refosco |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -57,6 +244,22 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | choreography/musical staging | Annie B Parson |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -66,18 +269,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production consultant | Alex Timbers |
 | sound | Pete Keppler |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [American Utopia](https://en.wikipedia.org/wiki/American_Utopia) (CC BY-SA).

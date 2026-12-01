@@ -1,30 +1,444 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4246"
 title: "Dirty Blonde"
 slug: "dirty-blonde-2000"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2000-05-01"
-closing_date: "2001-03-04"
-preview_date: null
-performances: 352
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Hayes Theatre"
-  city: "New York"
-  id: "5236"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2000-05-01"
+  closing: "2001-03-04"
+counts:
+  previews: null
+  performances: 352
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hayes Theatre"
+      city: "New York"
+      start: "2000-05-01"
+      end: "2001-03-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Frank Wallace, Ed Hearn, and others"
+      performer: "Bob Stillman"
+      person_id: "12160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jo/Mae"
+      performer: "Claudia Shear"
+      person_id: "18861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie and others"
+      performer: "Kevin Carolan"
+      person_id: "63607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie and others"
+      performer: "Kevin Chamberlin"
+      person_id: "63612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mae"
+      performer: "Nora Mae Lyng"
+      person_id: "85203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Wallace"
+      performer: "Paul Amodeo"
+      person_id: "87423"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "music arranger"
+      name: "Bob Stillman"
+      person_id: "12160"
+    - department: "music"
+      role: "composer/lyricist (additional)"
+      name: "Bob Stillman"
+      person_id: "12160"
+    - department: "direction"
+      role: "associate director"
+      name: "Gareth Hendee"
+      person_id: "37593"
+    - department: "direction"
+      role: "director"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "John Carrafa"
+      person_id: "57088"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Rachel Bress"
+      person_id: "90831"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Brenda Dolan"
+      person_id: "12711"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Catherine D Mardis"
+      person_id: "15353"
+    - department: "design"
+      role: "sound designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "lighting designer"
+      name: "\"iii\" David Lander"
+      person_id: "21955"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Linda Ross"
+      person_id: "67818"
+    - department: "design"
+      role: "costume designer"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "wig designer"
+      name: "Tom Watson"
+      person_id: "105667"
+  producers:
+    - role: "producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+  crew:
+    - role: "production stage manager"
+      name: "Leila Knox"
+      person_id: "65846"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2000-04-16"
+  last_week: "2001-03-04"
+  weeks: 47
+  total_gross: 7925422
+  total_attendance: 163977
+  total_performances: 352
+  average_ticket: 48.33
+  average_capacity_pct: 74.6
+  best_week: "2000-06-25"
+  best_week_gross: 236605
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2000-04-16"
+      gross: 40598
+      attendance: 1251
+      capacity_pct: 53.1
+      performances: 0
+    - week: "2000-04-23"
+      gross: 78613
+      attendance: 2188
+      capacity_pct: 46.43
+      performances: 0
+    - week: "2000-04-30"
+      gross: 85669
+      attendance: 2333
+      capacity_pct: 49.51
+      performances: 0
+    - week: "2000-05-07"
+      gross: 136436
+      attendance: 3198
+      capacity_pct: 67.87
+      performances: 8
+    - week: "2000-05-14"
+      gross: 191205
+      attendance: 4332
+      capacity_pct: 91.94
+      performances: 8
+    - week: "2000-05-21"
+      gross: 204934
+      attendance: 4324
+      capacity_pct: 91.77
+      performances: 8
+    - week: "2000-05-28"
+      gross: 204539
+      attendance: 4249
+      capacity_pct: 90.17
+      performances: 8
+    - week: "2000-06-04"
+      gross: 202377
+      attendance: 4103
+      capacity_pct: 87.08
+      performances: 8
+    - week: "2000-06-11"
+      gross: 217873
+      attendance: 4294
+      capacity_pct: 91.13
+      performances: 8
+    - week: "2000-06-18"
+      gross: 230713
+      attendance: 4380
+      capacity_pct: 92.95
+      performances: 8
+    - week: "2000-06-25"
+      gross: 236605
+      attendance: 4474
+      capacity_pct: 94.95
+      performances: 8
+    - week: "2000-07-02"
+      gross: 226597
+      attendance: 4354
+      capacity_pct: 92.4
+      performances: 8
+    - week: "2000-07-09"
+      gross: 188684
+      attendance: 3721
+      capacity_pct: 78.97
+      performances: 8
+    - week: "2000-07-16"
+      gross: 222333
+      attendance: 4255
+      capacity_pct: 90.3
+      performances: 8
+    - week: "2000-07-23"
+      gross: 215030
+      attendance: 4154
+      capacity_pct: 88.16
+      performances: 8
+    - week: "2000-07-30"
+      gross: 217542
+      attendance: 4225
+      capacity_pct: 89.66
+      performances: 8
+    - week: "2000-08-06"
+      gross: 199590
+      attendance: 3930
+      capacity_pct: 83.4
+      performances: 8
+    - week: "2000-08-13"
+      gross: 197367
+      attendance: 3923
+      capacity_pct: 83.26
+      performances: 8
+    - week: "2000-08-20"
+      gross: 199836
+      attendance: 3929
+      capacity_pct: 83.38
+      performances: 8
+    - week: "2000-08-27"
+      gross: 190370
+      attendance: 3759
+      capacity_pct: 79.78
+      performances: 8
+    - week: "2000-09-03"
+      gross: 191640
+      attendance: 3814
+      capacity_pct: 80.94
+      performances: 8
+    - week: "2000-09-10"
+      gross: 183175
+      attendance: 3809
+      capacity_pct: 80.84
+      performances: 8
+    - week: "2000-09-17"
+      gross: 215585
+      attendance: 4328
+      capacity_pct: 91.85
+      performances: 8
+    - week: "2000-09-24"
+      gross: 215167
+      attendance: 4150
+      capacity_pct: 88.07
+      performances: 8
+    - week: "2000-10-01"
+      gross: 182782
+      attendance: 3651
+      capacity_pct: 77.48
+      performances: 8
+    - week: "2000-10-08"
+      gross: 203905
+      attendance: 4037
+      capacity_pct: 85.67
+      performances: 8
+    - week: "2000-10-15"
+      gross: 188668
+      attendance: 3734
+      capacity_pct: 79.24
+      performances: 8
+    - week: "2000-10-22"
+      gross: 200894
+      attendance: 3942
+      capacity_pct: 83.66
+      performances: 8
+    - week: "2000-10-29"
+      gross: 181486
+      attendance: 3521
+      capacity_pct: 74.72
+      performances: 8
+    - week: "2000-11-05"
+      gross: 154142
+      attendance: 3162
+      capacity_pct: 67.11
+      performances: 8
+    - week: "2000-11-12"
+      gross: 176233
+      attendance: 3538
+      capacity_pct: 75.08
+      performances: 8
+    - week: "2000-11-19"
+      gross: 155744
+      attendance: 3214
+      capacity_pct: 68.21
+      performances: 8
+    - week: "2000-11-26"
+      gross: 158907
+      attendance: 3047
+      capacity_pct: 64.66
+      performances: 8
+    - week: "2000-12-03"
+      gross: 156592
+      attendance: 3120
+      capacity_pct: 66.21
+      performances: 8
+    - week: "2000-12-10"
+      gross: 161651
+      attendance: 3259
+      capacity_pct: 69.16
+      performances: 8
+    - week: "2000-12-17"
+      gross: 124936
+      attendance: 2576
+      capacity_pct: 54.67
+      performances: 8
+    - week: "2000-12-24"
+      gross: 90981
+      attendance: 2314
+      capacity_pct: 56.12
+      performances: 7
+    - week: "2000-12-31"
+      gross: 169213
+      attendance: 3362
+      capacity_pct: 63.42
+      performances: 9
+    - week: "2001-01-07"
+      gross: 124910
+      attendance: 3150
+      capacity_pct: 66.85
+      performances: 8
+    - week: "2001-01-14"
+      gross: 123128
+      attendance: 2871
+      capacity_pct: 60.93
+      performances: 8
+    - week: "2001-01-21"
+      gross: 102170
+      attendance: 2115
+      capacity_pct: 44.89
+      performances: 8
+    - week: "2001-01-28"
+      gross: 111465
+      attendance: 2412
+      capacity_pct: 51.19
+      performances: 8
+    - week: "2001-02-04"
+      gross: 108856
+      attendance: 2328
+      capacity_pct: 49.41
+      performances: 8
+    - week: "2001-02-11"
+      gross: 122995
+      attendance: 2762
+      capacity_pct: 58.62
+      performances: 8
+    - week: "2001-02-18"
+      gross: 147271
+      attendance: 3253
+      capacity_pct: 69.04
+      performances: 8
+    - week: "2001-02-25"
+      gross: 150288
+      attendance: 3736
+      capacity_pct: 79.29
+      performances: 8
+    - week: "2001-03-04"
+      gross: 135727
+      attendance: 3396
+      capacity_pct: 72.07
+      performances: 8
+wikipedia:
+  title: "Dirty Blonde (play)"
+  url: "https://en.wikipedia.org/wiki/Dirty_Blonde_%28play%29"
+  pageid: 9544351
+  match_score: 13
+  summary: "Dirty Blonde is a play by Claudia Shear. The play ran Off-Broadway and on Broadway in 2000. It involves two fans of Mae West who discover their shared passion for her, and for each other."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Dirty Blonde
 
 *Original play · opened 01 May 2000 at the Hayes Theatre, New York*
+
+## Summary
+
+Dirty Blonde is a play by Claudia Shear. The play ran Off-Broadway and on Broadway in 2000. It involves two fans of Mae West who discover their shared passion for her, and for each other.
 
 ## Run
 
@@ -34,20 +448,31 @@ sources:
 | Previewed from | — |
 | Closed | 2001-03-04 |
 | Performances | 352 |
-| Theatre | Hayes Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Hayes Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Charlie and others | Kevin Carolan, Kevin Chamberlin |
+| Charlie and others | Kevin Carolan |
+| Charlie and others | Kevin Chamberlin |
 | Frank Wallace | Paul Amodeo |
 | Frank Wallace, Ed Hearn, and others | Bob Stillman |
 | Jo/Mae | Claudia Shear |
 | Mae | Nora Mae Lyng |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -95,6 +520,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Leila Knox |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -105,17 +534,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre owner / operator | Donald Tick |
 | vocal coach | Deborah Hecht |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 47 |
+| First report | 2000-04-16 |
+| Last report | 2001-03-04 |
+| Total gross | $7,925,422 |
+| Paid attendance | 163,977 |
+| Reported performances | 352 |
+| Average ticket | $48.33 |
+| Average capacity | 74.6% |
+| Best week | 2000-06-25 · $236,605 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Dirty Blonde (play)](https://en.wikipedia.org/wiki/Dirty_Blonde_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

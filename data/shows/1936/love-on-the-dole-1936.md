@@ -1,30 +1,229 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315996"
 title: "Love on the Dole"
 slug: "love-on-the-dole-1936"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1936-02-24"
-closing_date: null
-preview_date: null
-performances: 145
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1936-02-24"
+  closing: null
+counts:
+  previews: null
+  performances: 145
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1936-02-24"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Harry Hardcastle"
+      performer: "Alexander Grandison"
+      person_id: "2627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pat O'Leary"
+      performer: "Barry Macollum"
+      person_id: "8564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry Meath"
+      performer: "Brandon Peters"
+      person_id: "12669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Jike"
+      performer: "Carrie Weller"
+      person_id: "15147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Hardcastle"
+      performer: "Dodson Mitchell"
+      person_id: "23704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie"
+      performer: "George Bleasdale"
+      person_id: "38391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Bull"
+      performer: "Helen Strickland"
+      person_id: "45623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Jock McGraw"
+      person_id: "56178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newspaper boy"
+      performer: "Johnny Cort"
+      person_id: "58918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah Hardcastle"
+      performer: "Marga Ann Deighton"
+      person_id: "72261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Dorbell"
+      performer: "Marie De Becker"
+      person_id: "73412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Hawkins"
+      performer: "Rita Davies"
+      person_id: "93463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Grundy"
+      performer: "Ross Chetwynd"
+      person_id: "96386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Barlow"
+      performer: "Selma Hall"
+      person_id: "99236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Barlow"
+      performer: "Stanley G Wood"
+      person_id: "100876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally Hardcastle"
+      performer: "Wendy Hiller"
+      person_id: "109695"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Reginald Bach"
+      person_id: "92018"
+    - department: "design"
+      role: "scenic designer"
+      name: "Nicholas Yellenti"
+      person_id: "84631"
+  producers:
+    - role: "producer"
+      name: "Maurice Barber"
+      person_id: "77097"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Love on the Dole"
+  url: "https://en.wikipedia.org/wiki/Love_on_the_Dole"
+  pageid: 956729
+  match_score: 4
+  summary: "Love on the Dole is a 1933 novel by Walter Greenwood, about working-class poverty in 1930s Northern England. It has been made into both a play and a film."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Love on the Dole
 
 *Unknown · opened 24 February 1936 at the Shubert Theatre (Broadway), New York*
+
+## Summary
+
+Love on the Dole is a 1933 novel by Walter Greenwood, about working-class poverty in 1930s Northern England. It has been made into both a play and a film.
 
 ## Run
 
@@ -34,8 +233,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 145 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +251,8 @@ sources:
 | Helen Hawkins | Rita Davies |
 | Henry Hardcastle | Dodson Mitchell |
 | Larry Meath | Brandon Peters |
-| Mrs. Barlow | Selma Hall, Stanley G Wood |
+| Mrs. Barlow | Stanley G Wood |
+| Mrs. Barlow | Selma Hall |
 | Mrs. Bull | Helen Strickland |
 | Mrs. Dorbell | Marie De Becker |
 | Mrs. Jike | Carrie Weller |
@@ -57,7 +263,15 @@ sources:
 | Sam Grundy | Ross Chetwynd |
 | Sarah Hardcastle | Marga Ann Deighton |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -77,25 +291,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Maurice Barber |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Walter Greenwood |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Love on the Dole](https://en.wikipedia.org/wiki/Love_on_the_Dole) (CC BY-SA).

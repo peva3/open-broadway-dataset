@@ -1,30 +1,338 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3585"
 title: "Blossom Time"
 slug: "blossom-time-1931"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1931-03-04"
-closing_date: null
-preview_date: null
-performances: 29
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Ambassador Theatre"
-  city: "New York"
-  id: "6987"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-03-04"
+  closing: null
+counts:
+  previews: null
+  performances: 29
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "1931-03-04"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Chorus"
+      performer: "Agatha Phillips"
+      person_id: "1268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Ann Johnson"
+      person_id: "5310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Clifford Newdahl"
+      person_id: "19100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Dorothy Drum"
+      person_id: "25044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Eleanor Lewis"
+      person_id: "29100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Kranz"
+      performer: "Evelyn Reide"
+      person_id: "32989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Georgia MacTaggart"
+      person_id: "39739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Gerry Dean"
+      person_id: "40105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bella Bruna"
+      performer: "Gladys Baxter"
+      person_id: "40719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mitzi"
+      performer: "Greta Alpeter"
+      person_id: "42030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Harry Rabke"
+      person_id: "44330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Herta Rittell"
+      person_id: "46903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Howard Samples"
+      person_id: "47528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Inez Goetz"
+      person_id: "48251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Charles Gilbert"
+      person_id: "57112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Sharntoff"
+      performer: "Joseph Lertora"
+      person_id: "59765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Von Schwind"
+      performer: "Joseph Toner"
+      person_id: "60064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joseph Wilkins"
+      person_id: "60106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greta"
+      performer: "Marice Christie"
+      person_id: "73302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Marie Craigin"
+      person_id: "73398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marie Starner"
+      person_id: "73705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mary Wilkins"
+      person_id: "76338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Maurice Tyler"
+      person_id: "77243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Coberg"
+      performer: "Millie Freeman"
+      person_id: "80008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Peggy Baldwin"
+      person_id: "88480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Peggy Scevioure"
+      person_id: "88680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Lee Allen"
+      person_id: "94402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Novotny"
+      performer: "Robert O'Connor"
+      person_id: "94609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Stella Doyle"
+      person_id: "101054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Erkmann"
+      performer: "Trueman Gaige"
+      person_id: "106266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Domeyer"
+      performer: "Walter Wahl"
+      person_id: "109353"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "bookwriter/lyricist"
+      name: "\"i\" Dorothy Donnelly"
+      person_id: "25032"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Edward Scanlon"
+      person_id: "28274"
+  producers:
+    - role: "producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Blossom Time"
+  url: "https://en.wikipedia.org/wiki/Blossom_Time"
+  pageid: 6802434
+  match_score: 4
+  summary: "Blossom Time may refer to:\n\nBlossom Time (operetta), a 1921 English-language adaptation of the operetta Das Dreimäderlhaus\nBlossom Time (1934 film), a British musical drama film, based on the operetta Das Dreimäderlhaus\nBlossom Time (1940 film), a Swedish drama film"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Blossom Time
 
 *Revival musical · opened 04 March 1931 at the Ambassador Theatre, New York*
+
+## Summary
+
+Blossom Time may refer to:
+
+Blossom Time (operetta), a 1921 English-language adaptation of the operetta Das Dreimäderlhaus
+Blossom Time (1934 film), a British musical drama film, based on the operetta Das Dreimäderlhaus
+Blossom Time (1940 film), a Swedish drama film
 
 ## Run
 
@@ -34,17 +342,33 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 29 |
-| Theatre | Ambassador Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Bella Bruna | Gladys Baxter |
-| Chorus | Agatha Phillips, Ann Johnson, Dorothy Drum, Eleanor Lewis, Marie Craigin, Peggy Scevioure |
+| Chorus | Agatha Phillips |
+| Chorus | Dorothy Drum |
+| Chorus | Eleanor Lewis |
+| Chorus | Ann Johnson |
+| Chorus | Marie Craigin |
+| Chorus | Peggy Scevioure |
 | Count Sharntoff | Joseph Lertora |
-| Dancer | Georgia MacTaggart, Gerry Dean, Herta Rittell, Inez Goetz, Peggy Baldwin, Stella Doyle |
+| Dancer | Stella Doyle |
+| Dancer | Georgia MacTaggart |
+| Dancer | Gerry Dean |
+| Dancer | Herta Rittell |
+| Dancer | Inez Goetz |
+| Dancer | Peggy Baldwin |
 | Domeyer | Walter Wahl |
 | Erkmann | Trueman Gaige |
 | Greta | Marice Christie |
@@ -52,10 +376,22 @@ sources:
 | Mrs. Coberg | Millie Freeman |
 | Mrs. Kranz | Evelyn Reide |
 | Novotny | Robert O'Connor |
-| Performer | Clifford Newdahl, Harry Rabke, Howard Samples, John Charles Gilbert, Joseph Wilkins, Marie Starner, Mary Wilkins, Maurice Tyler, Robert Lee Allen |
+| Performer | Clifford Newdahl |
+| Performer | Harry Rabke |
+| Performer | Howard Samples |
+| Performer | John Charles Gilbert |
+| Performer | Joseph Wilkins |
+| Performer | Marie Starner |
+| Performer | Mary Wilkins |
+| Performer | Maurice Tyler |
+| Performer | Robert Lee Allen |
 | Von Schwind | Joseph Toner |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -69,11 +405,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Edward Scanlon |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Messrs Shubert |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -85,19 +433,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on novel) | Rudolf H Bartsch |
 | source material (based on operetta) | AM Willner |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Blossom Time](https://en.wikipedia.org/wiki/Blossom_Time) (CC BY-SA).

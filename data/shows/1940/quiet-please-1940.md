@@ -1,25 +1,271 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320633"
 title: "Quiet, Please!"
 slug: "quiet-please-1940"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1940-11-08"
-closing_date: "1940-11-21"
-preview_date: null
-performances: 16
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Guild Theatre"
-  city: "New York"
-  id: "7024"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1940-11-08"
+  closing: "1940-11-21"
+counts:
+  previews: null
+  performances: 16
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Guild Theatre"
+      city: "New York"
+      start: "1940-11-08"
+      end: "1940-11-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Julius"
+      performer: "Adolph Tews"
+      person_id: "1136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria Weston"
+      performer: "Ann Mason"
+      person_id: "5352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Dakin"
+      performer: "Anthony Kemble Cooper"
+      person_id: "6194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Matthews"
+      performer: "Arthur Hughes"
+      person_id: "7078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Brady"
+      performer: "Bruce McFarlane"
+      person_id: "13216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Gurney"
+      performer: "Bunty Cutler"
+      person_id: "13482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Murphy"
+      performer: "Carl Chapman"
+      person_id: "14244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill"
+      performer: "Charles G Martin"
+      person_id: "16326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Electrician"
+      performer: "Charles McClelland"
+      person_id: "16717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roland Pierce"
+      performer: "Donald Woods"
+      person_id: "24410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minnie"
+      performer: "Evelyn Walls"
+      person_id: "33026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Canfield"
+      performer: "Fred Niblo"
+      person_id: "36573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Manheim"
+      performer: "Fred Sears"
+      person_id: "36632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael Kilmer"
+      performer: "Gordon Jones"
+      person_id: "41301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Faraday"
+      performer: "Hermann Lieb"
+      person_id: "46865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carol Adams"
+      performer: "Jane Wyatt"
+      person_id: "52810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice"
+      performer: "Judith Elliott"
+      person_id: "60691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Fitzgerald"
+      performer: "Michael Ames"
+      person_id: "78416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane"
+      performer: "Nancy Preston"
+      person_id: "83570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty"
+      performer: "Nina Clemens"
+      person_id: "84909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Tourist"
+      performer: "Oza Waldrop"
+      person_id: "86437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony"
+      performer: "Paul Marion"
+      person_id: "87813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack"
+      performer: "Ralph Douglas"
+      person_id: "91045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trude"
+      performer: "Trude Wyler"
+      person_id: "106242"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Russell Fillmore"
+      person_id: "96938"
+    - department: "design"
+      role: "scenic designer"
+      name: "Everett Burgess"
+      person_id: "33055"
+  producers:
+    - role: "producer"
+      name: "Jesse L Lasky"
+      person_id: "55113"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Quiet, Please!
@@ -34,8 +280,14 @@ sources:
 | Previewed from | — |
 | Closed | 1940-11-21 |
 | Performances | 16 |
-| Theatre | Guild Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Guild Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -66,7 +318,15 @@ sources:
 | Tony | Paul Marion |
 | Trude | Trude Wyler |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,24 +346,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Jesse L Lasky |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Hans Kraly |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

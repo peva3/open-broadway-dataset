@@ -1,30 +1,415 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6396"
 title: "On Your Toes"
 slug: "on-your-toes-1983"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1983-03-06"
-closing_date: "1984-05-20"
-preview_date: null
-performances: 505
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Virginia Theatre"
-  city: "New York"
-  id: "7020"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1983-03-06"
+  closing: "1984-05-20"
+counts:
+  previews: null
+  performances: 505
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Virginia Theatre"
+      city: "New York"
+      start: "1983-03-06"
+      end: "1984-05-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Konstantine Morrosine"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alexander Filipov"
+      person_id: "2616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Woman Reporter"
+      performer: "Betty Ann Grove"
+      person_id: "10460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Chris Peterson"
+      person_id: "17758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frankie Frayne"
+      performer: "Christine Andreas"
+      person_id: "17886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dana Moore"
+      person_id: "20806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stage Doorman"
+      performer: "David Goldstein"
+      person_id: "21778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dean Badolato"
+      person_id: "22557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peggy Porterfield"
+      performer: "Dina Merrill"
+      person_id: "23594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tap Leaders (Ballet)"
+      performer: "Dirk Lumbard"
+      person_id: "23641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivan"
+      performer: "Don Steffy"
+      person_id: "24110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar"
+      performer: "Eugene J Anthony"
+      person_id: "32367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Kmeck"
+      person_id: "38973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergei Alexandrovitch"
+      performer: "George S Irving"
+      person_id: "39347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Walski"
+      person_id: "52273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jerry Mitchell"
+      person_id: "54992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kirby Tepper"
+      person_id: "63913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phil Dolan III (Junior)"
+      performer: "Lara Teeter"
+      person_id: "64614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Leslie Woodies"
+      person_id: "66794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marcia Lynn Watkins"
+      person_id: "72171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lola"
+      performer: "Mary C Robare"
+      person_id: "75642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Melody A Dye"
+      person_id: "78128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Boss (Ballet)"
+      performer: "Michael Vita"
+      person_id: "79264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Pinkerton"
+      performer: "Michaela K Hughes"
+      person_id: "79319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Zenobia (Ballet)"
+      performer: "Natalia Makarova"
+      person_id: "83777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sidney Cohn"
+      performer: "Peter Slutsker"
+      person_id: "89433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Phil Dolan III"
+      performer: "Philip Arthur Ross"
+      person_id: "89655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Meadows"
+      person_id: "94532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sandra Zigars"
+      person_id: "98525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Leaders (Ballet)"
+      performer: "Starr Danias"
+      person_id: "101001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Phil Dolan III"
+      performer: "Steven Ross"
+      person_id: "101701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anushka"
+      performer: "Tamara Mark"
+      person_id: "102992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wade Laboissonniere"
+      person_id: "108752"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Jeffrey Klitz"
+      person_id: "54313"
+    - department: "music"
+      role: "musical director"
+      name: "John Mauceri"
+      person_id: "58079"
+    - department: "music"
+      role: "lyricist"
+      name: "Lorenz Hart"
+      person_id: "68556"
+    - department: "music"
+      role: "conductor"
+      name: "Paul Schwartz"
+      person_id: "87976"
+    - department: "music"
+      role: "composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Dirk Lumbard"
+      person_id: "23641"
+    - department: "direction"
+      role: "choreographer"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "choreographer (original choreography)"
+      name: "George Balanchine"
+      person_id: "38332"
+    - department: "direction"
+      role: "choreographer (additional choreography)"
+      name: "Peter Martins"
+      person_id: "89321"
+    - department: "design"
+      role: "make-up designer"
+      name: "Charles Eisen"
+      person_id: "16247"
+    - department: "design"
+      role: "lighting designer"
+      name: "John McLain"
+      person_id: "58126"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Ruth Roberts"
+      person_id: "97385"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Thomas Warren"
+      person_id: "104807"
+    - department: "design"
+      role: "production designer"
+      name: "Zack Brown"
+      person_id: "112489"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+  crew:
+    - role: "stage manager"
+      name: "Amy Pell"
+      person_id: "4416"
+    - role: "assistant stage manager"
+      name: "Sarah Whitham"
+      person_id: "98824"
+    - role: "production stage manager"
+      name: "William Dodds"
+      person_id: "110504"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "On Your Toes"
+  url: "https://en.wikipedia.org/wiki/On_Your_Toes"
+  pageid: 1910356
+  match_score: 7
+  summary: "On Your Toes (1936) is a musical with a book by Richard Rodgers, George Abbott, and Lorenz Hart, music by Rodgers, and lyrics by Hart. It was adapted into a film in 1939.\nWhile teaching music at Knickerbocker University, Phil \"Junior\" Dolan III tries to persuade Sergei Alexandrovich, the director of the Russian Ballet, to stage the jazz ballet Slaughter on Tenth Avenue. After becoming involved with the company's prima ballerina Vera Barnova, Junior is forced to assume the male lead in Slaughter. Trouble ensues when he becomes the target of two thugs hired by Vera's lover and dance partner to kill him.\nOn Your Toes marked the first time a Broadway musical made dramatic use of classical dance and incorporated jazz into its score."
+  plot: "Act I\nOn a vaudeville stage, Phil Dolan II, his wife Lili, and his son Junior perform their nightly routine, but afterwards in the dressing room, the parents tell Junior that he must go to school—his mother is worried that the chorus girls taking an interest in him will corrupt him, since he has an exceptionally strong libido. Fifteen years later, as predicted, Junior is a music teacher at Knickerbocker University. He has two talented students: Sidney Cohn and Frankie Frayne. Sidney has written a promising jazz ballet which Frankie catches Junior dancing to alone in the classroom (uncovering his \"secret past\"), and she trades an introduction to the Russian Ballet's manager in return for his listening to her song.\nIn the apartment of Vera Baranova, star of the Russian Ballet, Peggy, the manager, enthusiastically tells Sergei, the company's director, about the new jazz ballet. He is not interested in anything new - he doesn't even recognise that the Revolution has happened! Junior arrives as Vera and co-star/unfaithful lover Konstantine Morrosine are having a Russian screaming match. The others leave, so that Vera and Junior can discuss the new ballet.  Liking what she sees, Vera pulls a very confused Junior into bed with her, and in spite of his growing love for Frankie, he succumbs to her siren seduction.\nBack in the classroom, Frankie is jealous of Junior's stories about Vera and the Russians (Peggy has promised him a chance to dance in the corps de ballet).  Now it's Frankie's turn to play seductress, even the score, and they find a small hotel with a wishing well. At the opening of the ballet, La Princesse Zenobia, Junior is told that one of the dancers is in jail and he must take his place, but onstage he gets all his steps, rhythms and positions cock-eyed and makes a laughing-stock of the ballet. But the audience loves it, nevertheless.\n\nAct II\nSergei, Peggy, Vera, Morrosine and Junior have listened to the jazz ballet. Opinions are mixed, and Vera and Morrosine are still arguing, as he becomes increasingly jealous of Junior. Poor Junior has got love problems, too: he upsets Frankie by going to lunch with Vera (for business reasons) instead of her, but she is \"Glad to Be Unhappy\".\nThen Peggy, Sergei, and some of the company visit Junior's school. Sergei has come to break the bad news that he will not be doing the jazz ballet, but Peggy persuades him by threatening to pull out the million dollars she has put into the company. After Sergei's announcement that the next production will be Slaughter on Tenth Avenue, the class stages the title number \"On Your Toes\", in which the students' jazz and the company's classical routines are deftly combined.\nAt a rehearsal, Morrosine's jealousy of Junior escalates, he fights with Sergei and is knocked–out, suddenly making Junior the new star. The humiliated Morrosine plots with his gangster friend, Louie, to shoot Junior at the end of the performance. Joe, the stage doorman, overhears and warns Frankie. On-stage, Junior is tipped–off by her, and signals to the conductor to avoid the final loud climax which would cover the shot, so he keeps the orchestra playing the last few bars of the music over and over as Junior dances frantically to keep the shooter from firing until the police arrest him. After the curtain call, Frankie embraces Junior and is startled to see his parents waiting to congratulate him. Junior chooses Frankie over Vera, asks her never to leave him.  The music-teacher has made it back to his home-ground - the stage."
+  awards_text: "Tony Award for Best Revival (winner)\nTony Award for Best Actress in a Musical (Natalia Makarova, winner)\nTony Award for Best Featured Actor in a Musical (Lara Teeter, nominee)\nTony Award for Best Featured Actress in a Musical (Christine Andreas, nominee)\nTony Award for Best Choreography (nominee)\nTheatre World Award (Natalia Makarova, winner)\nDrama Desk Award for Outstanding Revival (winner)\nDrama Desk Award for Outstanding Actress in a Musical (Natalia Makarova, winner)\nDrama Desk Award for Outstanding Choreography (nominee)\nDrama Desk Award for Outstanding Director of a Musical (winner)\nDrama Desk Award for Outstanding Orchestrations (winner)\nDrama Desk Award for Outstanding Costume Design (nominee)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # On Your Toes
 
 *Revival musical · opened 06 March 1983 at the Virginia Theatre, New York*
+
+## Summary
+
+On Your Toes (1936) is a musical with a book by Richard Rodgers, George Abbott, and Lorenz Hart, music by Rodgers, and lyrics by Hart. It was adapted into a film in 1939.
+While teaching music at Knickerbocker University, Phil "Junior" Dolan III tries to persuade Sergei Alexandrovich, the director of the Russian Ballet, to stage the jazz ballet Slaughter on Tenth Avenue. After becoming involved with the company's prima ballerina Vera Barnova, Junior is forced to assume the male lead in Slaughter. Trouble ensues when he becomes the target of two thugs hired by Vera's lover and dance partner to kill him.
+On Your Toes marked the first time a Broadway musical made dramatic use of classical dance and incorporated jazz into its score.
 
 ## Run
 
@@ -34,8 +419,14 @@ sources:
 | Previewed from | — |
 | Closed | 1984-05-20 |
 | Performances | 505 |
-| Theatre | Virginia Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Virginia Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,7 +436,20 @@ sources:
 | Anushka | Tamara Mark |
 | Ballet Leaders (Ballet) | Starr Danias |
 | Big Boss (Ballet) | Michael Vita |
-| Ensemble | Alexander Filipov, Chris Peterson, Dana Moore, Dean Badolato, George Kmeck, James Walski, Jerry Mitchell, Kirby Tepper, Leslie Woodies, Marcia Lynn Watkins, Melody A Dye, Robert Meadows, Sandra Zigars, Wade Laboissonniere |
+| Ensemble | Wade Laboissonniere |
+| Ensemble | Chris Peterson |
+| Ensemble | Dana Moore |
+| Ensemble | Dean Badolato |
+| Ensemble | Alexander Filipov |
+| Ensemble | George Kmeck |
+| Ensemble | James Walski |
+| Ensemble | Jerry Mitchell |
+| Ensemble | Kirby Tepper |
+| Ensemble | Leslie Woodies |
+| Ensemble | Marcia Lynn Watkins |
+| Ensemble | Melody A Dye |
+| Ensemble | Robert Meadows |
+| Ensemble | Sandra Zigars |
 | Frankie Frayne | Christine Andreas |
 | Ivan | Don Steffy |
 | Konstantine Morrosine | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -59,9 +463,14 @@ sources:
 | Sidney Cohn | Peter Slutsker |
 | Stage Doorman | David Goldstein |
 | Tap Leaders (Ballet) | Dirk Lumbard |
-| Young Phil Dolan III | Philip Arthur Ross, Steven Ross |
+| Young Phil Dolan III | Steven Ross |
+| Young Phil Dolan III | Philip Arthur Ross |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -114,6 +523,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | William Dodds |
 | stage manager | Amy Pell |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -122,17 +535,42 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production associate | Jean Bankier |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act I
+On a vaudeville stage, Phil Dolan II, his wife Lili, and his son Junior perform their nightly routine, but afterwards in the dressing room, the parents tell Junior that he must go to school—his mother is worried that the chorus girls taking an interest in him will corrupt him, since he has an exceptionally strong libido. Fifteen years later, as predicted, Junior is a music teacher at Knickerbocker University. He has two talented students: Sidney Cohn and Frankie Frayne. Sidney has written a promising jazz ballet which Frankie catches Junior dancing to alone in the classroom (uncovering his "secret past"), and she trades an introduction to the Russian Ballet's manager in return for his listening to her song.
+In the apartment of Vera Baranova, star of the Russian Ballet, Peggy, the manager, enthusiastically tells Sergei, the company's director, about the new jazz ballet. He is not interested in anything new - he doesn't even recognise that the Revolution has happened! Junior arrives as Vera and co-star/unfaithful lover Konstantine Morrosine are having a Russian screaming match. The others leave, so that Vera and Junior can discuss the new ballet.  Liking what she sees, Vera pulls a very confused Junior into bed with her, and in spite of his growing love for Frankie, he succumbs to her siren seduction.
+Back in the classroom, Frankie is jealous of Junior's stories about Vera and the Russians (Peggy has promised him a chance to dance in the corps de ballet).  Now it's Frankie's turn to play seductress, even the score, and they find a small hotel with a wishing well. At the opening of the ballet, La Princesse Zenobia, Junior is told that one of the dancers is in jail and he must take his place, but onstage he gets all his steps, rhythms and positions cock-eyed and makes a laughing-stock of the ballet. But the audience loves it, nevertheless.
+
+Act II
+Sergei, Peggy, Vera, Morrosine and Junior have listened to the jazz ballet. Opinions are mixed, and Vera and Morrosine are still arguing, as he becomes increasingly jealous of Junior. Poor Junior has got love problems, too: he upsets Frankie by going to lunch with Vera (for business reasons) instead of her, but she is "Glad to Be Unhappy".
+Then Peggy, Sergei, and some of the company visit Junior's school. Sergei has come to break the bad news that he will not be doing the jazz ballet, but Peggy persuades him by threatening to pull out the million dollars she has put into the company. After Sergei's announcement that the next production will be Slaughter on Tenth Avenue, the class stages the title number "On Your Toes", in which the students' jazz and the company's classical routines are deftly combined.
+At a rehearsal, Morrosine's jealousy of Junior escalates, he fights with Sergei and is knocked–out, suddenly making Junior the new star. The humiliated Morrosine plots with his gangster friend, Louie, to shoot Junior at the end of the performance. Joe, the stage doorman, overhears and warns Frankie. On-stage, Junior is tipped–off by her, and signals to the conductor to avoid the final loud climax which would cover the shot, so he keeps the orchestra playing the last few bars of the music over and over as Junior dances frantically to keep the shooter from firing until the police arrest him. After the curtain call, Frankie embraces Junior and is startled to see his parents waiting to congratulate him. Junior chooses Frankie over Vera, asks her never to leave him.  The music-teacher has made it back to his home-ground - the stage.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [On Your Toes](https://en.wikipedia.org/wiki/On_Your_Toes) (CC BY-SA).

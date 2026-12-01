@@ -1,30 +1,221 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-329991"
 title: "Private Lives"
 slug: "private-lives-2011"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2011-11-17"
-closing_date: "2011-12-31"
-preview_date: null
-performances: 53
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2011-11-17"
+  closing: "2011-12-31"
+counts:
+  previews: null
+  performances: 53
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "2011-11-17"
+      end: "2011-12-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Anna Madeley"
+      person_id: "5617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Caroline Olsson"
+      person_id: "14945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amanda"
+      performer: "Kim Cattrall"
+      person_id: "63783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elyot"
+      performer: "Paul Gross"
+      person_id: "87654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Simon Paisley Day"
+      person_id: "100300"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "\"i\" Matthew Scott"
+      person_id: "76769"
+    - department: "direction"
+      role: "fight director"
+      name: "Alison De Burgh"
+      person_id: "3589"
+    - department: "direction"
+      role: "associate director"
+      name: "Anna Ledwich"
+      person_id: "5601"
+    - department: "direction"
+      role: "director"
+      name: "Richard Eyre"
+      person_id: "92701"
+    - department: "direction"
+      role: "movement director"
+      name: "Scarlett Mackmin"
+      person_id: "98904"
+    - department: "design"
+      role: "lighting designer"
+      name: "David Howe"
+      person_id: "21861"
+    - department: "design"
+      role: "sound designer"
+      name: "Jason Barnes"
+      person_id: "53106"
+    - department: "design"
+      role: "scenic designer"
+      name: "Rob Howell"
+      person_id: "93602"
+  producers:
+    - role: "producer"
+      name: "Duncan C Weldon"
+      person_id: "25925"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2011-11-06"
+  last_week: "2012-01-01"
+  weeks: 9
+  total_gross: 2773632
+  total_attendance: 43018
+  total_performances: 53
+  average_ticket: 64.48
+  average_capacity_pct: 68.5
+  best_week: "2012-01-01"
+  best_week_gross: 445166
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2011-11-06"
+      gross: 51250
+      attendance: 834
+      capacity_pct: 84.33
+      performances: 0
+    - week: "2011-11-13"
+      gross: 363805
+      attendance: 7033
+      capacity_pct: 88.89
+      performances: 0
+    - week: "2011-11-20"
+      gross: 371370
+      attendance: 6225
+      capacity_pct: 78.68
+      performances: 5
+    - week: "2011-11-27"
+      gross: 324314
+      attendance: 5132
+      capacity_pct: 64.86
+      performances: 8
+    - week: "2011-12-04"
+      gross: 380333
+      attendance: 5195
+      capacity_pct: 65.66
+      performances: 8
+    - week: "2011-12-11"
+      gross: 327173
+      attendance: 4314
+      capacity_pct: 54.52
+      performances: 8
+    - week: "2011-12-18"
+      gross: 281303
+      attendance: 3736
+      capacity_pct: 47.22
+      performances: 8
+    - week: "2011-12-25"
+      gross: 228918
+      attendance: 4345
+      capacity_pct: 62.76
+      performances: 7
+    - week: "2012-01-01"
+      gross: 445166
+      attendance: 6204
+      capacity_pct: 69.7
+      performances: 9
+wikipedia:
+  title: "Private Lives"
+  url: "https://en.wikipedia.org/wiki/Private_Lives"
+  pageid: 448865
+  match_score: 7
+  summary: "Private Lives is a 1930 comedy of manners in three acts by the English playwright Noël Coward. It concerns a divorced couple who, while honeymooning with their new spouses, discover that they are staying in adjacent rooms at the same hotel. Despite a perpetually stormy relationship, they realise that they still have feelings for each other. Its second-act love scene was nearly censored in Britain as too risqué. Coward wrote one of his most popular songs, \"Someday I'll Find You\", for the play.\nAfter touring the British provinces, the play opened the new Phoenix Theatre in London in 1930, starring Coward, Gertrude Lawrence, Adrianne Allen and Laurence Olivier. A Broadway production followed in 1931, and the play has been revived at least a half-dozen times each in the West End and on Broadway. The leading roles have attracted a wide range of actors: among those who have succeeded Coward as Elyot are Robert Stephens, Richard Burton, Alan Rickman and Matthew Macfadyen, and successors to Lawrence as Amanda have included Tallulah Bankhead, Elizabeth Taylor, Joan Collins, Elaine Stritch, Maggie Smith, Penelope Keith and Lindsay Duncan. Directors of new productions have included John …"
+  plot: "Act 1\nFollowing a brief courtship, Elyot and Sibyl are honeymooning at a hotel in Deauville, France, although her curiosity about his first marriage is not helping his romantic mood. In the adjoining suite Amanda and Victor are starting their new life together, although he cannot stop thinking of the cruelty Amanda's ex-husband displayed towards her. Elyot and Amanda, following a volatile three-year-long marriage, have been divorced for five years, but they now discover that they are sharing a terrace while on their honeymoons with their new and younger spouses. Elyot and Amanda separately beg their new spouses to leave the hotel with them immediately, but both new spouses refuse to cooperate and each storms off to dine alone. Realising they still love each other and regretting having divorced, Elyot and Amanda abandon their spouses and run off to Amanda's flat in Paris.\n\nAct 2\n\nAfter dinner at the Paris flat several days later, Elyot and Amanda use their code word \"Solomon Isaacs\", soon abbreviated to \"Sollocks\", to stop their arguments from getting out of hand. They kiss passionately, but the harmony cannot last: whilst Elyot and Amanda cannot live without each other, neither can they live together. They argue violently and try to outwit each other, just as they had done during their stormy marriage. Their ongoing argument escalates to a point of fury, as Amanda breaks a record over Elyot's head and he retaliates by slapping her face. They seem trapped in a repeating cycle of love and hate, consumed by their private passions and jealousies. At the height of their biggest fight, Sibyl and Victor walk in.\n\nAct 3\nThe next morning Amanda tries to sneak away early but is surprised to find Sibyl and Victor there. As they talk, Elyot enters, and he and Amanda start bickering again. It has been decided that neither of the new spouses will grant a divorce for a year, to give Amanda and Elyot time to confirm if this is really what they want. As tempers rise, Sibyl and Victor begin to bicker with each other, defending their respective spouses. Amanda and Elyot realise that Sibyl and Victor are as suited to each other as they are, forgive each other and sneak out, leaving the younger two together. As Elyot and Amanda tiptoe out, Victor and Sibyl have reached the point of mutual violence."
+  awards_text: "The premiere of Private Lives predates both the Olivier Awards and Tony Awards. The 1969 Broadway production of Private Lives was the first to receive major theatre awards, with Tammy Grimes winning both the Tony Award for Leading Actress in a Play and the Drama Desk Award for Outstanding Actress during the 1970 awards season. Brian Bedford won the Drama Desk Award for Outstanding Actor. \nThe 2001 London production won three Olivier Awards out of seven nominations, for Lindsay Duncan as Amanda and the set designs by Tim Hatley and costumes by Jenny Beavan. On Broadway in 2002, the same production won three Tonys out of five nominations, including Best Revival, Best Actress (Duncan) and Best Scenic Design (Hatley). It also won the corresponding three Drama Desk awards, out of seven nominations."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Private Lives
 
 *Revival play · opened 17 November 2011 at the Music Box Theatre, New York*
+
+## Summary
+
+Private Lives is a 1930 comedy of manners in three acts by the English playwright Noël Coward. It concerns a divorced couple who, while honeymooning with their new spouses, discover that they are staying in adjacent rooms at the same hotel. Despite a perpetually stormy relationship, they realise that they still have feelings for each other. Its second-act love scene was nearly censored in Britain as too risqué. Coward wrote one of his most popular songs, "Someday I'll Find You", for the play.
+After touring the British provinces, the play opened the new Phoenix Theatre in London in 1930, starring Coward, Gertrude Lawrence, Adrianne Allen and Laurence Olivier. A Broadway production followed in 1931, and the play has been revived at least a half-dozen times each in the West End and on Broadway. The leading roles have attracted a wide range of actors: among those who have succeeded Coward as Elyot are Robert Stephens, Richard Burton, Alan Rickman and Matthew Macfadyen, and successors to Lawrence as Amanda have included Tallulah Bankhead, Elizabeth Taylor, Joan Collins, Elaine Stritch, Maggie Smith, Penelope Keith and Lindsay Duncan. Directors of new productions have included John …
 
 ## Run
 
@@ -34,8 +225,14 @@ sources:
 | Previewed from | — |
 | Closed | 2011-12-31 |
 | Performances | 53 |
-| Theatre | Music Box Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,9 +240,15 @@ sources:
 | --- | --- |
 | Amanda | Kim Cattrall |
 | Elyot | Paul Gross |
-| Performer | Anna Madeley, Caroline Olsson, Simon Paisley Day |
+| Performer | Simon Paisley Day |
+| Performer | Caroline Olsson |
+| Performer | Anna Madeley |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -76,24 +279,70 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Duncan C Weldon |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Noel Coward |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 9 |
+| First report | 2011-11-06 |
+| Last report | 2012-01-01 |
+| Total gross | $2,773,632 |
+| Paid attendance | 43,018 |
+| Reported performances | 53 |
+| Average ticket | $64.48 |
+| Average capacity | 68.5% |
+| Best week | 2012-01-01 · $445,166 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act 1
+Following a brief courtship, Elyot and Sibyl are honeymooning at a hotel in Deauville, France, although her curiosity about his first marriage is not helping his romantic mood. In the adjoining suite Amanda and Victor are starting their new life together, although he cannot stop thinking of the cruelty Amanda's ex-husband displayed towards her. Elyot and Amanda, following a volatile three-year-long marriage, have been divorced for five years, but they now discover that they are sharing a terrace while on their honeymoons with their new and younger spouses. Elyot and Amanda separately beg their new spouses to leave the hotel with them immediately, but both new spouses refuse to cooperate and each storms off to dine alone. Realising they still love each other and regretting having divorced, Elyot and Amanda abandon their spouses and run off to Amanda's flat in Paris.
+
+Act 2
+
+After dinner at the Paris flat several days later, Elyot and Amanda use their code word "Solomon Isaacs", soon abbreviated to "Sollocks", to stop their arguments from getting out of hand. They kiss passionately, but the harmony cannot last: whilst Elyot and Amanda cannot live without each other, neither can they live together. They argue violently and try to outwit each other, just as they had done during their stormy marriage. Their ongoing argument escalates to a point of fury, as Amanda breaks a record over Elyot's head and he retaliates by slapping her face. They seem trapped in a repeating cycle of love and hate, consumed by their private passions and jealousies. At the height of their biggest fight, Sibyl and Victor walk in.
+
+Act 3
+The next morning Amanda tries to sneak away early but is surprised to find Sibyl and Victor there. As they talk, Elyot enters, and he and Amanda start bickering again. It has been decided that neither of the new spouses will grant a divorce for a year, to give Amanda and Elyot time to confirm if this is really what they want. As tempers rise, Sibyl and Victor begin to bicker with each other, defending their respective spouses. Amanda and Elyot realise that Sibyl and Victor are as suited to each other as they are, forgive each other and sneak out, leaving the younger two together. As Elyot and Amanda tiptoe out, Victor and Sibyl have reached the point of mutual violence.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Private Lives](https://en.wikipedia.org/wiki/Private_Lives) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

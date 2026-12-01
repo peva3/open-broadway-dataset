@@ -1,30 +1,325 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330794"
 title: "Machinal"
 slug: "machinal-2014"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2014-01-16"
-closing_date: "2014-03-02"
-preview_date: null
-performances: 52
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "American Airlines Theatre"
-  city: "New York"
-  id: "5013"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2014-01-16"
+  closing: "2014-03-02"
+counts:
+  previews: null
+  performances: 52
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "American Airlines Theatre"
+      city: "New York"
+      start: "2014-01-16"
+      end: "2014-03-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Arnie Burton"
+      person_id: "6687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ashley Bell"
+      person_id: "7466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Damian Baldet"
+      person_id: "20573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Daniel Pearce"
+      person_id: "21034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dion Graham"
+      person_id: "23625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Edward James Hyland"
+      person_id: "28019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Henny Russell"
+      person_id: "45887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jason Loughlin"
+      person_id: "53154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jeff Biehl"
+      person_id: "54140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Karen Walsh"
+      person_id: "61852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman in Tenement, Bar/Nurse/Court Reporter"
+      performer: "Maria Christina Oliveras"
+      person_id: "73171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Husband"
+      performer: "Michael Cumpsty"
+      person_id: "78564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael Warner"
+      person_id: "79276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lover"
+      performer: "Morgan Spector"
+      person_id: "81811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Woman"
+      performer: "Rebecca Hall"
+      person_id: "91871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ryan Dinning"
+      person_id: "97526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Scott Drummond"
+      person_id: "98957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Mother"
+      performer: "Suzanne Bertish"
+      person_id: "102304"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "producer (managing director, roundabout theatre company)"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "producer (executive director, roundabout theatre company)"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "director"
+      name: "Lyndsey Turner"
+      person_id: "70390"
+    - department: "direction"
+      role: "producer (artistic director, roundabout theatre company)"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "design"
+      role: "scenic designer"
+      name: "Es Devlin"
+      person_id: "31696"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "sound designer"
+      name: "Matt Tierney"
+      person_id: "76635"
+    - department: "design"
+      role: "costume designer"
+      name: "Michael Krass"
+      person_id: "78863"
+  producers:
+    - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "producer (general manager, roundabout theatre company)"
+      name: "Sydney Beers"
+      person_id: "102516"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2013-12-22"
+  last_week: "2014-03-02"
+  weeks: 11
+  total_gross: 2123256
+  total_attendance: 40813
+  total_performances: 52
+  average_ticket: 52.02
+  average_capacity_pct: 69.8
+  best_week: "2014-03-02"
+  best_week_gross: 300119
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2013-12-22"
+      gross: 70446
+      attendance: 2012
+      capacity_pct: 69.19
+      performances: 0
+    - week: "2013-12-29"
+      gross: 111626
+      attendance: 2772
+      capacity_pct: 63.55
+      performances: 0
+    - week: "2014-01-05"
+      gross: 126078
+      attendance: 3176
+      capacity_pct: 62.41
+      performances: 0
+    - week: "2014-01-12"
+      gross: 197634
+      attendance: 4521
+      capacity_pct: 77.73
+      performances: 0
+    - week: "2014-01-19"
+      gross: 214329
+      attendance: 4653
+      capacity_pct: 80.0
+      performances: 5
+    - week: "2014-01-26"
+      gross: 189739
+      attendance: 3631
+      capacity_pct: 62.43
+      performances: 8
+    - week: "2014-02-02"
+      gross: 196201
+      attendance: 3192
+      capacity_pct: 62.72
+      performances: 7
+    - week: "2014-02-09"
+      gross: 215339
+      attendance: 3583
+      capacity_pct: 61.61
+      performances: 8
+    - week: "2014-02-16"
+      gross: 216017
+      attendance: 3763
+      capacity_pct: 64.7
+      performances: 8
+    - week: "2014-02-23"
+      gross: 285728
+      attendance: 4583
+      capacity_pct: 78.8
+      performances: 8
+    - week: "2014-03-02"
+      gross: 300119
+      attendance: 4927
+      capacity_pct: 84.71
+      performances: 8
+wikipedia:
+  title: "Machinal"
+  url: "https://en.wikipedia.org/wiki/Machinal"
+  pageid: 1789125
+  match_score: 7
+  summary: "Machinal is a 1928  play by American playwright and journalist Sophie Treadwell, inspired by the real-life case of convicted and executed murderer Ruth Snyder. Its Broadway premiere, directed by Arthur Hopkins, is considered one of the highpoints of Expressionist theatre in history of the American stage.\nMachinal has appeared on a variety of lists of the greatest plays."
+  plot: "A young woman works as a low-level stenographer and lives with her mother. She follows the rituals that society expects of a woman, however resistant she may feel about them. She subsequently marries her boss, whom she finds repulsive. After having a baby with him, she has an affair with a younger man who fuels her lust for life. Driven to murder her husband, she is convicted of the crime and is executed in the electric chair."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Machinal
 
 *Revival play · opened 16 January 2014 at the American Airlines Theatre, New York*
+
+## Summary
+
+Machinal is a 1928  play by American playwright and journalist Sophie Treadwell, inspired by the real-life case of convicted and executed murderer Ruth Snyder. Its Broadway premiere, directed by Arthur Hopkins, is considered one of the highpoints of Expressionist theatre in history of the American stage.
+Machinal has appeared on a variety of lists of the greatest plays.
 
 ## Run
 
@@ -34,8 +329,14 @@ sources:
 | Previewed from | — |
 | Closed | 2014-03-02 |
 | Performances | 52 |
-| Theatre | American Airlines Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | American Airlines Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,10 +346,30 @@ sources:
 | A Lover | Morgan Spector |
 | A Mother | Suzanne Bertish |
 | A Young Woman | Rebecca Hall |
-| Performer | Arnie Burton, Ashley Bell, Damian Baldet, Daniel Pearce, Dion Graham, Edward James Hyland, Henny Russell, Jason Loughlin, Jeff Biehl, Karen Walsh, Michael Warner, Ryan Dinning, Scott Drummond |
+| Performer | Damian Baldet |
+| Performer | Daniel Pearce |
+| Performer | Dion Graham |
+| Performer | Edward James Hyland |
+| Performer | Henny Russell |
+| Performer | Jason Loughlin |
+| Performer | Jeff Biehl |
+| Performer | Karen Walsh |
+| Performer | Arnie Burton |
+| Performer | Ashley Bell |
+| Performer | Michael Warner |
+| Performer | Ryan Dinning |
+| Performer | Scott Drummond |
 | Woman in Tenement, Bar/Nurse/Court Reporter | Maria Christina Oliveras |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,6 +397,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Roundabout Theatre Company |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -83,18 +412,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Sophie Treadwell |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 2013-12-22 |
+| Last report | 2014-03-02 |
+| Total gross | $2,123,256 |
+| Paid attendance | 40,813 |
+| Reported performances | 52 |
+| Average ticket | $52.02 |
+| Average capacity | 69.8% |
+| Best week | 2014-03-02 · $300,119 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A young woman works as a low-level stenographer and lives with her mother. She follows the rituals that society expects of a woman, however resistant she may feel about them. She subsequently marries her boss, whom she finds repulsive. After having a baby with him, she has an affair with a younger man who fuels her lust for life. Driven to murder her husband, she is convicted of the crime and is executed in the electric chair.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Machinal](https://en.wikipedia.org/wiki/Machinal) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

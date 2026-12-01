@@ -1,30 +1,287 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324464"
 title: "Wait Until Dark"
 slug: "wait-until-dark-1998"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1998-04-05"
-closing_date: "1998-06-28"
-preview_date: null
-performances: 97
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1998-04-05"
+  closing: "1998-06-28"
+counts:
+  previews: null
+  performances: 97
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "1998-04-05"
+      end: "1998-06-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mike Talman"
+      performer: "Danny Mastrogiorgio"
+      person_id: "21191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Diana LaMar"
+      person_id: "23292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria"
+      performer: "Imani Parks"
+      person_id: "48174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Hendrix"
+      performer: "James Whalen"
+      person_id: "52291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sgt. Carlino"
+      performer: "Juan Carlos Hernandez"
+      person_id: "60579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susy Hendrix"
+      performer: "Marisa Tomei"
+      person_id: "74266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susy Hendrix"
+      performer: "Natacha Roi"
+      person_id: "83769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Roat, Jr."
+      performer: "Quentin Tarantino"
+      person_id: "90593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Ritchie Coster"
+      person_id: "93557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria"
+      performer: "Shevonne Tucker"
+      person_id: "99854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike Talman"
+      performer: "Stephen Lang"
+      person_id: "101319"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Leonard Foglia"
+      person_id: "66372"
+    - department: "direction"
+      role: "fight director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "sound designer"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "costume designer"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "scenic designer"
+      name: "Michael McGarty"
+      person_id: "78965"
+  producers:
+    - role: "assistant to the producer"
+      name: "Bonnie Comley"
+      person_id: "12408"
+    - role: "producer"
+      name: "Gregory Young"
+      person_id: "42020"
+    - role: "producer (in association with)"
+      name: "Olympia Entertainment"
+      person_id: "86054"
+  crew:
+    - role: "production stage manager"
+      name: "Michael Brunner"
+      person_id: "78496"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1998-03-29"
+  last_week: "1998-06-28"
+  weeks: 14
+  total_gross: 4125132
+  total_attendance: 91598
+  total_performances: 97
+  average_ticket: 45.04
+  average_capacity_pct: 81.8
+  best_week: "1998-04-19"
+  best_week_gross: 397905
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1998-03-29"
+      gross: 199772
+      attendance: 4041
+      capacity_pct: 96.77
+      performances: 0
+    - week: "1998-04-05"
+      gross: 274135
+      attendance: 7607
+      capacity_pct: 91.08
+      performances: 1
+    - week: "1998-04-12"
+      gross: 349758
+      attendance: 7721
+      capacity_pct: 92.44
+      performances: 8
+    - week: "1998-04-19"
+      gross: 397905
+      attendance: 8365
+      capacity_pct: 100.16
+      performances: 8
+    - week: "1998-04-26"
+      gross: 354608
+      attendance: 7375
+      capacity_pct: 88.3
+      performances: 8
+    - week: "1998-05-03"
+      gross: 309655
+      attendance: 6665
+      capacity_pct: 79.8
+      performances: 8
+    - week: "1998-05-10"
+      gross: 310869
+      attendance: 6748
+      capacity_pct: 80.8
+      performances: 8
+    - week: "1998-05-17"
+      gross: 312366
+      attendance: 6687
+      capacity_pct: 80.06
+      performances: 8
+    - week: "1998-05-24"
+      gross: 306259
+      attendance: 6742
+      capacity_pct: 80.72
+      performances: 8
+    - week: "1998-05-31"
+      gross: 258909
+      attendance: 5549
+      capacity_pct: 66.44
+      performances: 8
+    - week: "1998-06-07"
+      gross: 249578
+      attendance: 5382
+      capacity_pct: 64.44
+      performances: 8
+    - week: "1998-06-14"
+      gross: 265042
+      attendance: 5992
+      capacity_pct: 71.74
+      performances: 8
+    - week: "1998-06-21"
+      gross: 238376
+      attendance: 5379
+      capacity_pct: 64.4
+      performances: 8
+    - week: "1998-06-28"
+      gross: 297900
+      attendance: 7345
+      capacity_pct: 87.94
+      performances: 8
+wikipedia:
+  title: "Wait Until Dark"
+  url: "https://en.wikipedia.org/wiki/Wait_Until_Dark"
+  pageid: 217755
+  match_score: 7
+  summary: "Wait Until Dark is a play by Frederick Knott, first performed on Broadway in 1966 and often revived since then. A film adaptation was released in 1967, and the play was published in the same year."
+  plot: "Susy Hendrix is a blind Greenwich Village housewife who becomes the target of three con-men searching for the heroin hidden in a doll, which her husband Sam unwittingly transported from Canada as a favor to a woman who has since been murdered. \"Roat\" leads his companions into thinking that they are going to be rich and will get the heroin soon enough, but in the end he murders all of his partners after they outlive their usefulness.\nThe trio tries to convince Susy that her husband will be suspected of murdering the woman, and the only way to protect him is to give them the doll, which connects him to her. Little do the men know that Gloria, a little girl in the upstairs apartment, has stolen the doll after finding out it was not a gift for her.\nOne of the men poses as Sergeant Carlino, a strange police detective, while another poses as Mike, an old friend of her husband dropping by for a visit. Susy relies on \"Mike\", and he eventually begins to feel sympathy for her.\n\"Roat\" poses as both the elderly Mr. Roat and his \"son\", Roat Junior. Roat Senior ransacks Susy's room and steals a wedding photo from the bedroom. He threatens Susy's and her husband's well-being, so she calls the police.  Her call is intercepted by \"Mike\", and Susy is visited by \"Sergeant Carlino\".\nGloria returns and admits her theft of the doll, and Susy hides it. Susy contacts \"Mike\" to ask for help now that the doll is found. Gloria has been watching the nearby phone booth used by the con-men, and she alerts Susy that all three of the men she has been dealing with are tricking her. Susy sends Gloria to meet her husband on his way home from work, and begins planning to handle the intruders.\nRoat kills both of his partners after the men discover Susy has the doll in the apartment. He spills gas around the apartment to destroy any evidence.\nSusy turns off all the lights so that \"Roat\" cannot see her. \"Roat\" uses matches to see until Susy douses him with the gasoline. He uses the refrigerator light to see, threatens Susy, and tries to kill her. She ultimately defeats \"Roat\".\nSam bursts in with the police and finds that Susy has already dealt with Roat.  He sees that Mike is also dead. Gloria yells at the police when they appear too patronizing to Susy and defends Susy's ability to take care of herself. After the police leave, Susy and Sam embrace."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Wait Until Dark
 
 *Revival play · opened 05 April 1998 at the Brooks Atkinson Theatre, New York*
+
+## Summary
+
+Wait Until Dark is a play by Frederick Knott, first performed on Broadway in 1966 and often revived since then. A film adaptation was released in 1967, and the play was published in the same year.
 
 ## Run
 
@@ -34,22 +291,40 @@ sources:
 | Previewed from | — |
 | Closed | 1998-06-28 |
 | Performances | 97 |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Gloria | Imani Parks, Shevonne Tucker |
+| Gloria | Imani Parks |
+| Gloria | Shevonne Tucker |
 | Harry Roat, Jr. | Quentin Tarantino |
-| Mike Talman | Danny Mastrogiorgio, Stephen Lang |
-| Policeman | Diana LaMar, Ritchie Coster |
+| Mike Talman | Stephen Lang |
+| Mike Talman | Danny Mastrogiorgio |
+| Policeman | Diana LaMar |
+| Policeman | Ritchie Coster |
 | Sam Hendrix | James Whalen |
 | Sgt. Carlino | Juan Carlos Hernandez |
-| Susy Hendrix | Marisa Tomei, Natacha Roi |
+| Susy Hendrix | Marisa Tomei |
+| Susy Hendrix | Natacha Roi |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -88,6 +363,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Michael Brunner |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -96,17 +375,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Neil Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 14 |
+| First report | 1998-03-29 |
+| Last report | 1998-06-28 |
+| Total gross | $4,125,132 |
+| Paid attendance | 91,598 |
+| Reported performances | 97 |
+| Average ticket | $45.04 |
+| Average capacity | 81.8% |
+| Best week | 1998-04-19 · $397,905 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Susy Hendrix is a blind Greenwich Village housewife who becomes the target of three con-men searching for the heroin hidden in a doll, which her husband Sam unwittingly transported from Canada as a favor to a woman who has since been murdered. "Roat" leads his companions into thinking that they are going to be rich and will get the heroin soon enough, but in the end he murders all of his partners after they outlive their usefulness.
+The trio tries to convince Susy that her husband will be suspected of murdering the woman, and the only way to protect him is to give them the doll, which connects him to her. Little do the men know that Gloria, a little girl in the upstairs apartment, has stolen the doll after finding out it was not a gift for her.
+One of the men poses as Sergeant Carlino, a strange police detective, while another poses as Mike, an old friend of her husband dropping by for a visit. Susy relies on "Mike", and he eventually begins to feel sympathy for her.
+"Roat" poses as both the elderly Mr. Roat and his "son", Roat Junior. Roat Senior ransacks Susy's room and steals a wedding photo from the bedroom. He threatens Susy's and her husband's well-being, so she calls the police.  Her call is intercepted by "Mike", and Susy is visited by "Sergeant Carlino".
+Gloria returns and admits her theft of the doll, and Susy hides it. Susy contacts "Mike" to ask for help now that the doll is found. Gloria has been watching the nearby phone booth used by the con-men, and she alerts Susy that all three of the men she has been dealing with are tricking her. Susy sends Gloria to meet her husband on his way home from work, and begins planning to handle the intruders.
+Roat kills both of his partners after the men discover Susy has the doll in the apartment. He spills gas around the apartment to destroy any evidence.
+Susy turns off all the lights so that "Roat" cannot see her. "Roat" uses matches to see until Susy douses him with the gasoline. He uses the refrigerator light to see, threatens Susy, and tries to kill her. She ultimately defeats "Roat".
+Sam bursts in with the police and finds that Susy has already dealt with Roat.  He sees that Mike is also dead. Gloria yells at the police when they appear too patronizing to Susy and defends Susy's ability to take care of herself. After the police leave, Susy and Sam embrace.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Wait Until Dark](https://en.wikipedia.org/wiki/Wait_Until_Dark) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

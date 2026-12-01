@@ -1,30 +1,280 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323016"
 title: "The Best Man"
 slug: "the-best-man-1960"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1960-03-31"
-closing_date: "1961-07-08"
-preview_date: null
-performances: 520
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1960-03-31"
+  closing: "1961-07-08"
+counts:
+  previews: null
+  performances: 520
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1960-03-31"
+      end: "1961-07-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Third Reporter"
+      performer: "Barbara Berjer"
+      person_id: "8139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph Cantwell"
+      performer: "Frank Lovejoy"
+      person_id: "35693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Carlin"
+      performer: "Gordon B Clarke"
+      person_id: "41236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheldon Marcus"
+      performer: "Graham Jarvis"
+      person_id: "41777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Reporter"
+      performer: "Howard Fischer"
+      person_id: "47406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Artinian"
+      performer: "Hugh Franklin"
+      person_id: "47666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Dorrin"
+      person_id: "57294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Blades"
+      performer: "Joseph Sullivan"
+      person_id: "60047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick Jensen"
+      performer: "Karl Weber"
+      person_id: "61937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mabel Cantwell"
+      performer: "Kathleen Maguire"
+      person_id: "62514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Hockstader"
+      performer: "Lee Tracy"
+      person_id: "65751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Russell"
+      performer: "Leora Dana"
+      person_id: "66575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike"
+      performer: "Martin Fried"
+      person_id: "75252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Russell"
+      performer: "Melvyn Douglas"
+      person_id: "78186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mitchell Erickson"
+      person_id: "81190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant to Dick Jensen"
+      performer: "Ruth Maynard"
+      person_id: "97310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Gamadge"
+      performer: "Ruth McDevitt"
+      person_id: "97314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ruth Tobin"
+      person_id: "97449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fourth Reporter"
+      performer: "Tom McDermott"
+      person_id: "105505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Reporter"
+      performer: "Tony Bickley"
+      person_id: "105845"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Joseph Anthony"
+      person_id: "59389"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "costume designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate producer"
+      name: "Lyn Austin"
+      person_id: "70353"
+  crew:
+    - role: "production stage manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "stage manager"
+      name: "Howard Fischer"
+      person_id: "47406"
+    - role: "assistant stage manager"
+      name: "Martin Fried"
+      person_id: "75252"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Best Man (play)"
+  url: "https://en.wikipedia.org/wiki/The_Best_Man_%28play%29"
+  pageid: 16699082
+  match_score: 13
+  summary: "The Best Man is a 1960 play by American playwright Gore Vidal. The play premiered on Broadway in 1960 and was nominated for six Tony Awards, including Best Play. Vidal adapted it into a film with the same title in 1964.\nLee Tracy, playing Art Hockstader, repeated his performance in the 1964 film adaptation."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Best Man
 
 *Original play · opened 31 March 1960 at the Morosco Theatre, New York*
+
+## Summary
+
+The Best Man is a 1960 play by American playwright Gore Vidal. The play premiered on Broadway in 1960 and was nominated for six Tony Awards, including Best Play. Vidal adapted it into a film with the same title in 1964.
+Lee Tracy, playing Art Hockstader, repeated his performance in the 1964 film adaptation.
 
 ## Run
 
@@ -34,8 +284,14 @@ sources:
 | Previewed from | — |
 | Closed | 1961-07-08 |
 | Performances | 520 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,7 +303,9 @@ sources:
 | Bill Blades | Joseph Sullivan |
 | Dick Jensen | Karl Weber |
 | Dr. Artinian | Hugh Franklin |
-| Ensemble | John Dorrin, Mitchell Erickson, Ruth Tobin |
+| Ensemble | John Dorrin |
+| Ensemble | Mitchell Erickson |
+| Ensemble | Ruth Tobin |
 | First Reporter | Howard Fischer |
 | Fourth Reporter | Tom McDermott |
 | Joseph Cantwell | Frank Lovejoy |
@@ -60,7 +318,15 @@ sources:
 | Third Reporter | Barbara Berjer |
 | William Russell | Melvyn Douglas |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -95,6 +361,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Bill Ross |
 | stage manager | Howard Fischer |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -102,17 +372,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Gore Vidal |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Best Man (play)](https://en.wikipedia.org/wiki/The_Best_Man_%28play%29) (CC BY-SA).

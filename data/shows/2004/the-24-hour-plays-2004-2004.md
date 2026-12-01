@@ -1,25 +1,288 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11467"
 title: "The 24 Hour Plays 2004"
 slug: "the-24-hour-plays-2004-2004"
+aliases: []
 show_type: "other"
 production_type: "original"
-opening_date: "2004-09-13"
-closing_date: "2004-09-13"
-preview_date: null
-performances: 1
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "American Airlines Theatre"
-  city: "New York"
-  id: "5013"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2004-09-13"
+  closing: "2004-09-13"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "American Airlines Theatre"
+      city: "New York"
+      start: "2004-09-13"
+      end: "2004-09-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Aleem"
+      performer: "Aasif Mandvi"
+      person_id: "512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gary"
+      performer: "Adam Goldberg"
+      person_id: "777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marlon"
+      performer: "Alan Tudyk"
+      person_id: "1947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Erin"
+      performer: "Amanda Peet"
+      person_id: "4192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ron"
+      performer: "Andre Royo"
+      person_id: "4552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maylene"
+      performer: "Anna Paquin"
+      person_id: "5666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burl"
+      performer: "Anthony Mackie"
+      person_id: "6205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ramon"
+      performer: "Ben Shenkman"
+      person_id: "9297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby"
+      performer: "Billy Crudup"
+      person_id: "11488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Special Guest Star"
+      performer: "Brooke Shields"
+      person_id: "13075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heliotrope"
+      performer: "Catherine Kellner"
+      person_id: "15400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dusty"
+      performer: "Christina Ricci"
+      person_id: "17874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fisher"
+      performer: "Fisher Stevens"
+      person_id: "33789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denise"
+      performer: "Gaby Hoffman"
+      person_id: "37481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Juan Carlos Reyes"
+      person_id: "60580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jesse"
+      performer: "Justin Long"
+      person_id: "61581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emily"
+      performer: "Lili Taylor"
+      person_id: "67227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria"
+      performer: "Maria Bello"
+      person_id: "73057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marlene Read"
+      person_id: "74879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donnie"
+      performer: "Matthew Lillard"
+      person_id: "76727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Mike Doughty"
+      person_id: "79586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joyce"
+      performer: "Rachel Dratch"
+      person_id: "90837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danita"
+      performer: "Rosie Perez"
+      person_id: "96336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Sam Rockwell"
+      person_id: "98180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pantene"
+      performer: "Tracie Thoms"
+      person_id: "106058"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (\"why should i vote\")"
+      name: "Alison Talis"
+      person_id: "3612"
+    - department: "direction"
+      role: "assistant director (\"baby food\")"
+      name: "Mary Ryan"
+      person_id: "76235"
+    - department: "direction"
+      role: "director (\"baby food\")"
+      name: "Nick Phillipou"
+      person_id: "84698"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (original producer)"
+      name: "Planet Impact"
+      person_id: "90241"
+    - role: "producer (in association with)"
+      name: "moxie pictures"
+      person_id: "112670"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The 24 Hour Plays 2004
@@ -34,8 +297,14 @@ sources:
 | Previewed from | — |
 | Closed | 2004-09-13 |
 | Performances | 1 |
-| Theatre | American Airlines Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | American Airlines Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,14 +328,23 @@ sources:
 | Marlon | Alan Tudyk |
 | Maylene | Anna Paquin |
 | Pantene | Tracie Thoms |
-| Performer | Juan Carlos Reyes, Marlene Read |
+| Performer | Juan Carlos Reyes |
+| Performer | Marlene Read |
 | Ramon | Ben Shenkman |
 | Ron | Andre Royo |
 | Sam | Sam Rockwell |
 | Singer | Mike Doughty |
 | Special Guest Star | Brooke Shields |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,6 +354,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | director ("baby food") | Nick Phillipou |
 | director ("why should i vote") | Alison Talis |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
@@ -83,6 +365,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | moxie pictures |
 | producer (original producer) | Planet Impact |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -92,18 +382,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright (why should i vote) | Heritage School 12th |
 | songwriter ("white lexus", "move on" and other songs) | Mike Doughty |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

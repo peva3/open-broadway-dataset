@@ -1,30 +1,464 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11497"
 title: "Death of a Salesman"
 slug: "death-of-a-salesman-1999"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1999-02-10"
-closing_date: "1999-11-07"
-preview_date: null
-performances: 274
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Eugene O'Neill Theatre"
-  city: "New York"
-  id: "5032"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1999-02-10"
+  closing: "1999-11-07"
+counts:
+  previews: null
+  performances: 274
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Eugene O'Neill Theatre"
+      city: "New York"
+      start: "1999-02-10"
+      end: "1999-11-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Uncle Ben"
+      performer: "Allen Hamilton"
+      person_id: "3772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary"
+      performer: "Barbara Eda Young"
+      person_id: "8204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willy Loman"
+      performer: "Brian Dennehy"
+      person_id: "12837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Letta"
+      performer: "Chelsea Altman"
+      person_id: "17457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Biff"
+      performer: "David Mogentale"
+      person_id: "22073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Linda"
+      performer: "Elizabeth Franz"
+      person_id: "29570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charley"
+      performer: "Howard Witt"
+      person_id: "47571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Woman"
+      performer: "Kate Buddeke"
+      person_id: "62000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanley"
+      performer: "Kent Klineman"
+      person_id: "63523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Biff"
+      performer: "Kevin Anderson"
+      person_id: "63581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary"
+      performer: "Nina Landey"
+      person_id: "84946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charley"
+      performer: "Philip LeStrange"
+      person_id: "89768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernard"
+      performer: "Richard Thompson"
+      person_id: "93195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Forsythe"
+      performer: "Stephanie March"
+      person_id: "101154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Happy"
+      performer: "Steve Cell"
+      person_id: "101495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howard Wagner"
+      performer: "Steve Pickering"
+      person_id: "101568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Happy"
+      performer: "Ted Koch"
+      person_id: "103232"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Richard Woodbury"
+      person_id: "93270"
+    - department: "direction"
+      role: "director"
+      name: "Robert Falls"
+      person_id: "94085"
+    - department: "design"
+      role: "costume designer"
+      name: "Birgit Rattenborg Wise"
+      person_id: "11659"
+    - department: "design"
+      role: "scenic designer"
+      name: "Mark Wendland"
+      person_id: "74837"
+    - department: "design"
+      role: "lighting designer"
+      name: "Michael Philippi"
+      person_id: "79066"
+  producers:
+    - role: "associate producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (by arrangement with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Fox Theatricals"
+      person_id: "34476"
+    - role: "producer (original producer)"
+      name: "Theatre"
+      person_id: "41224"
+    - role: "producer (in association with)"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "producer (by arrangement with)"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "stage manager"
+      name: "Robert Kellogg"
+      person_id: "94342"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1999-01-24"
+  last_week: "1999-11-07"
+  weeks: 40
+  total_gross: 15190655
+  total_attendance: 293385
+  total_performances: 274
+  average_ticket: 51.78
+  average_capacity_pct: 92.5
+  best_week: "1999-06-13"
+  best_week_gross: 488284
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1999-01-24"
+      gross: 118845
+      attendance: 2540
+      capacity_pct: 59.4
+      performances: 0
+    - week: "1999-01-31"
+      gross: 194678
+      attendance: 4577
+      capacity_pct: 53.52
+      performances: 0
+    - week: "1999-02-07"
+      gross: 222266
+      attendance: 5261
+      capacity_pct: 61.52
+      performances: 0
+    - week: "1999-02-14"
+      gross: 318051
+      attendance: 6166
+      capacity_pct: 72.1
+      performances: 6
+    - week: "1999-02-21"
+      gross: 373539
+      attendance: 7412
+      capacity_pct: 86.67
+      performances: 8
+    - week: "1999-02-28"
+      gross: 376148
+      attendance: 8015
+      capacity_pct: 93.72
+      performances: 8
+    - week: "1999-03-07"
+      gross: 373455
+      attendance: 8219
+      capacity_pct: 96.11
+      performances: 8
+    - week: "1999-03-14"
+      gross: 341605
+      attendance: 7329
+      capacity_pct: 97.94
+      performances: 7
+    - week: "1999-03-21"
+      gross: 305270
+      attendance: 6339
+      capacity_pct: 98.83
+      performances: 6
+    - week: "1999-03-28"
+      gross: 394911
+      attendance: 8373
+      capacity_pct: 97.91
+      performances: 8
+    - week: "1999-04-04"
+      gross: 424918
+      attendance: 8330
+      capacity_pct: 97.4
+      performances: 8
+    - week: "1999-04-11"
+      gross: 381802
+      attendance: 8432
+      capacity_pct: 98.6
+      performances: 8
+    - week: "1999-04-18"
+      gross: 377553
+      attendance: 8315
+      capacity_pct: 97.23
+      performances: 8
+    - week: "1999-04-25"
+      gross: 394627
+      attendance: 8370
+      capacity_pct: 97.87
+      performances: 8
+    - week: "1999-05-02"
+      gross: 362017
+      attendance: 8109
+      capacity_pct: 94.82
+      performances: 8
+    - week: "1999-05-09"
+      gross: 378261
+      attendance: 8250
+      capacity_pct: 96.47
+      performances: 8
+    - week: "1999-05-16"
+      gross: 366048
+      attendance: 8258
+      capacity_pct: 96.56
+      performances: 8
+    - week: "1999-05-23"
+      gross: 371867
+      attendance: 8295
+      capacity_pct: 96.99
+      performances: 8
+    - week: "1999-05-30"
+      gross: 386949
+      attendance: 8272
+      capacity_pct: 96.73
+      performances: 8
+    - week: "1999-06-06"
+      gross: 473430
+      attendance: 8046
+      capacity_pct: 94.08
+      performances: 8
+    - week: "1999-06-13"
+      gross: 488284
+      attendance: 8311
+      capacity_pct: 97.18
+      performances: 8
+    - week: "1999-06-20"
+      gross: 471827
+      attendance: 8456
+      capacity_pct: 98.88
+      performances: 8
+    - week: "1999-06-27"
+      gross: 483641
+      attendance: 8558
+      capacity_pct: 100.07
+      performances: 8
+    - week: "1999-07-11"
+      gross: 408242
+      attendance: 7284
+      capacity_pct: 97.34
+      performances: 7
+    - week: "1999-07-18"
+      gross: 409922
+      attendance: 7116
+      capacity_pct: 95.1
+      performances: 7
+    - week: "1999-07-25"
+      gross: 410322
+      attendance: 7177
+      capacity_pct: 95.91
+      performances: 7
+    - week: "1999-08-01"
+      gross: 406033
+      attendance: 7099
+      capacity_pct: 94.87
+      performances: 7
+    - week: "1999-08-08"
+      gross: 414620
+      attendance: 7209
+      capacity_pct: 96.34
+      performances: 7
+    - week: "1999-08-15"
+      gross: 417299
+      attendance: 7185
+      capacity_pct: 96.02
+      performances: 7
+    - week: "1999-08-22"
+      gross: 401332
+      attendance: 6951
+      capacity_pct: 92.89
+      performances: 7
+    - week: "1999-08-29"
+      gross: 398246
+      attendance: 6843
+      capacity_pct: 91.45
+      performances: 7
+    - week: "1999-09-12"
+      gross: 351082
+      attendance: 6531
+      capacity_pct: 87.28
+      performances: 7
+    - week: "1999-09-19"
+      gross: 338538
+      attendance: 6337
+      capacity_pct: 84.69
+      performances: 7
+    - week: "1999-09-26"
+      gross: 374748
+      attendance: 6826
+      capacity_pct: 91.22
+      performances: 7
+    - week: "1999-10-03"
+      gross: 379985
+      attendance: 7072
+      capacity_pct: 94.51
+      performances: 7
+    - week: "1999-10-10"
+      gross: 411573
+      attendance: 7390
+      capacity_pct: 98.76
+      performances: 7
+    - week: "1999-10-17"
+      gross: 411507
+      attendance: 7407
+      capacity_pct: 98.98
+      performances: 7
+    - week: "1999-10-24"
+      gross: 418748
+      attendance: 7493
+      capacity_pct: 100.13
+      performances: 7
+    - week: "1999-10-31"
+      gross: 428822
+      attendance: 7581
+      capacity_pct: 101.31
+      performances: 7
+    - week: "1999-11-07"
+      gross: 429644
+      attendance: 7651
+      capacity_pct: 102.25
+      performances: 7
+wikipedia:
+  title: "Death of a Salesman"
+  url: "https://en.wikipedia.org/wiki/Death_of_a_Salesman"
+  pageid: 156620
+  match_score: 9
+  summary: "Death of a Salesman is a 1949 stage play written by the American playwright Arthur Miller. The play premiered on Broadway on February 10, 1949, running for 742 performances. It is a two-act tragedy—the subtitle of the play is \"Certain Private Conversations in Two Acts and a Requiem\"—set in late 1940s Brooklyn and told through a montage of memories, dreams, and arguments of the protagonist Willy Loman, a traveling salesman who is despondent with his life and appears to be slipping into senility. The play addresses a variety of themes, such as the American Dream, the anatomy of truth, and infidelity. It won the 1949 Pulitzer Prize for Drama and Tony Award for Best Play. Since its premiere, the play has been revived on Broadway five times, winning an unprecedented four Tony Awards for Best Revival. It has been adapted for the cinema ten times. In 1999, New Yorker drama critic John Lahr said that with 11 million copies sold, it was \"probably the most successful modern play ever published.\""
+  plot: "The play takes place in 1949. The setting is the Loman home in Brooklyn, located amidst a typical row of urban apartment buildings."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Death of a Salesman
 
 *Revival play · opened 10 February 1999 at the Eugene O'Neill Theatre, New York*
+
+## Summary
+
+Death of a Salesman is a 1949 stage play written by the American playwright Arthur Miller. The play premiered on Broadway on February 10, 1949, running for 742 performances. It is a two-act tragedy—the subtitle of the play is "Certain Private Conversations in Two Acts and a Requiem"—set in late 1940s Brooklyn and told through a montage of memories, dreams, and arguments of the protagonist Willy Loman, a traveling salesman who is despondent with his life and appears to be slipping into senility. The play addresses a variety of themes, such as the American Dream, the anatomy of truth, and infidelity. It won the 1949 Pulitzer Prize for Drama and Tony Award for Best Play. Since its premiere, the play has been revived on Broadway five times, winning an unprecedented four Tony Awards for Best Revival. It has been adapted for the cinema ten times. In 1999, New Yorker drama critic John Lahr said that with 11 million copies sold, it was "probably the most successful modern play ever published."
 
 ## Run
 
@@ -34,28 +468,42 @@ sources:
 | Previewed from | — |
 | Closed | 1999-11-07 |
 | Performances | 274 |
-| Theatre | Eugene O'Neill Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Eugene O'Neill Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Bernard | Richard Thompson |
-| Biff | David Mogentale, Kevin Anderson |
-| Charley | Howard Witt, Philip LeStrange |
-| Happy | Steve Cell, Ted Koch |
+| Biff | David Mogentale |
+| Biff | Kevin Anderson |
+| Charley | Howard Witt |
+| Charley | Philip LeStrange |
+| Happy | Steve Cell |
+| Happy | Ted Koch |
 | Howard Wagner | Steve Pickering |
 | Letta | Chelsea Altman |
 | Linda | Elizabeth Franz |
 | Miss Forsythe | Stephanie March |
-| Secretary | Barbara Eda Young, Nina Landey |
+| Secretary | Barbara Eda Young |
+| Secretary | Nina Landey |
 | Stanley | Kent Klineman |
 | The Woman | Kate Buddeke |
 | Uncle Ben | Allen Hamilton |
 | Willy Loman | Brian Dennehy |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -99,6 +547,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Robert Kellogg |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -109,17 +561,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 40 |
+| First report | 1999-01-24 |
+| Last report | 1999-11-07 |
+| Total gross | $15,190,655 |
+| Paid attendance | 293,385 |
+| Reported performances | 274 |
+| Average ticket | $51.78 |
+| Average capacity | 92.5% |
+| Best week | 1999-06-13 · $488,284 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play takes place in 1949. The setting is the Loman home in Brooklyn, located amidst a typical row of urban apartment buildings.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Death of a Salesman](https://en.wikipedia.org/wiki/Death_of_a_Salesman) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

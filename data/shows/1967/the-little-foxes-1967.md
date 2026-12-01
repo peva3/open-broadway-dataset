@@ -1,30 +1,254 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323514"
 title: "The Little Foxes"
 slug: "the-little-foxes-1967"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1967-10-26"
-closing_date: "1968-01-20"
-preview_date: null
-performances: 100
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1967-10-26"
+  closing: "1968-01-20"
+counts:
+  previews: null
+  performances: 100
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "1967-10-26"
+      end: "1968-01-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Cal"
+      performer: "André Womble"
+      person_id: "4853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Regina Giddens"
+      performer: "Anne Bancroft"
+      person_id: "5773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leo Hubbard"
+      performer: "Austin Pendleton"
+      person_id: "7797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Addie"
+      performer: "Beah Richards"
+      person_id: "8720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar Hubbard"
+      performer: "E G Marshall"
+      person_id: "26089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Birdie Hubbard"
+      performer: "Elizabeth Wilson"
+      person_id: "29809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leo Hubbard"
+      performer: "Frank Bayer"
+      person_id: "35210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benjamin Hubbard"
+      performer: "George C Scott"
+      person_id: "38473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cal"
+      performer: "George Carter"
+      person_id: "38498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Marshall"
+      performer: "John Braden"
+      person_id: "56950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alexandra Giddens"
+      performer: "Kathleen Eric"
+      person_id: "62474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Birdie Hubbard"
+      performer: "Margaret Leighton"
+      person_id: "72521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alexandra Giddens"
+      performer: "Maria Tucci"
+      person_id: "73163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horace Giddens"
+      performer: "Ray Fry"
+      person_id: "91512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horace Giddens"
+      performer: "Richard A Dysart"
+      person_id: "92450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benjamin Hubbard"
+      performer: "Robert Symonds"
+      person_id: "94863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Addie"
+      performer: "Ruth Attaway"
+      person_id: "97046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Marshall"
+      performer: "William Prince"
+      person_id: "111336"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "design"
+      role: "hair designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "lighting designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "costume designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Brent Sutton"
+      person_id: "12767"
+    - role: "production stage manager"
+      name: "Tom Porter"
+      person_id: "105566"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Little Foxes"
+  url: "https://en.wikipedia.org/wiki/The_Little_Foxes"
+  pageid: 66627
+  match_score: 4
+  summary: "The Little Foxes is a 1939 play by Lillian Hellman, considered a classic of 20th century drama. Its title comes from Chapter 2, Verse 15, of the Song of Solomon in the King James version of the Bible, which reads, \"Take us the foxes, the little foxes, that spoil the vines: for our vines have tender grapes.\"  Set in a small town in Alabama in 1900, it focuses on the struggle for control of a family business. Tallulah Bankhead starred in the original production as Regina Hubbard Giddens."
+  plot: "The play's focus is Southerner Regina Hubbard Giddens, who struggles for wealth and freedom within the confines of an early 20th-century society where fathers considered only sons as their legal heirs. As a result of this practice, while her two avaricious brothers have wielded the family inheritance into two independently substantial fortunes, she has had to rely upon her manipulation of her cautious, timid, browbeaten husband, Horace.  He is no businessman, just her financial support; although he is pliable enough for her ambition, that ambition has driven him into becoming merely the tool of her insatiable greed.\nHer brother Oscar married Birdie, his much-maligned alcoholic wife, solely to acquire her family's plantation and cotton fields. Oscar now wants to join forces with his brother, Benjamin, to construct a cotton mill. They need an additional $75,000 and approach Regina, asking her to invest in the project. Oscar initially proposes marriage between his son Leo and Regina's daughter Alexandra—first cousins—as a means of getting Horace's money, but Horace and Alexandra are repulsed by the suggestion, as is Birdie. Horace refuses when Regina asks him outright for the money, so Leo, a bank teller, is pressured into stealing Horace's railroad bonds from the bank's safe deposit box.\nHorace, after discovering this, tells Regina he is going to change his will in favor of their daughter, and also claim he gave Leo the bonds as a loan, thereby cutting Regina out of the deal completely. When he has a heart attack during this chat, she makes no effort to help him. He dies within hours, without anyone knowing his plan and before changing his will. This leaves Regina free to blackmail her brothers by threatening to report Leo's theft unless they give her 75% ownership in the cotton mill. (It is, in Regina's mind, a fair exchange for the stolen bonds.) The price Regina ultimately pays for her evil deeds is the loss of her daughter's love and respect. Regina's actions cause Alexandra to finally understand the importance of not idly watching people do evil. She tells Regina she will not watch her be \"one who eats the earth,\" and abandons her. Having let her husband die, alienated her brothers, and driven away her only child, Regina is left wealthy but completely alone."
+  awards_text: "Tallulah Bankhead won Variety magazine's citation as best actress of the 1938–39 Broadway season."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Little Foxes
 
 *Revival play · opened 26 October 1967 at the Vivian Beaumont Theatre, New York*
+
+## Summary
+
+The Little Foxes is a 1939 play by Lillian Hellman, considered a classic of 20th century drama. Its title comes from Chapter 2, Verse 15, of the Song of Solomon in the King James version of the Bible, which reads, "Take us the foxes, the little foxes, that spoil the vines: for our vines have tender grapes."  Set in a small town in Alabama in 1900, it focuses on the struggle for control of a family business. Tallulah Bankhead starred in the original production as Regina Hubbard Giddens.
 
 ## Run
 
@@ -34,25 +258,47 @@ sources:
 | Previewed from | — |
 | Closed | 1968-01-20 |
 | Performances | 100 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Addie | Beah Richards, Ruth Attaway |
-| Alexandra Giddens | Kathleen Eric, Maria Tucci |
-| Benjamin Hubbard | George C Scott, Robert Symonds |
-| Birdie Hubbard | Elizabeth Wilson, Margaret Leighton |
-| Cal | André Womble, George Carter |
-| Horace Giddens | Ray Fry, Richard A Dysart |
-| Leo Hubbard | Austin Pendleton, Frank Bayer |
+| Addie | Beah Richards |
+| Addie | Ruth Attaway |
+| Alexandra Giddens | Kathleen Eric |
+| Alexandra Giddens | Maria Tucci |
+| Benjamin Hubbard | George C Scott |
+| Benjamin Hubbard | Robert Symonds |
+| Birdie Hubbard | Elizabeth Wilson |
+| Birdie Hubbard | Margaret Leighton |
+| Cal | George Carter |
+| Cal | André Womble |
+| Horace Giddens | Ray Fry |
+| Horace Giddens | Richard A Dysart |
+| Leo Hubbard | Frank Bayer |
+| Leo Hubbard | Austin Pendleton |
 | Oscar Hubbard | E G Marshall |
 | Regina Giddens | Anne Bancroft |
-| William Marshall | John Braden, William Prince |
+| William Marshall | William Prince |
+| William Marshall | John Braden |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,6 +331,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Tom Porter |
 | stage manager | Brent Sutton |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +345,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | dialect coach | Marguerite Lamkin |
 | playwright | Lillian Hellman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play's focus is Southerner Regina Hubbard Giddens, who struggles for wealth and freedom within the confines of an early 20th-century society where fathers considered only sons as their legal heirs. As a result of this practice, while her two avaricious brothers have wielded the family inheritance into two independently substantial fortunes, she has had to rely upon her manipulation of her cautious, timid, browbeaten husband, Horace.  He is no businessman, just her financial support; although he is pliable enough for her ambition, that ambition has driven him into becoming merely the tool of her insatiable greed.
+Her brother Oscar married Birdie, his much-maligned alcoholic wife, solely to acquire her family's plantation and cotton fields. Oscar now wants to join forces with his brother, Benjamin, to construct a cotton mill. They need an additional $75,000 and approach Regina, asking her to invest in the project. Oscar initially proposes marriage between his son Leo and Regina's daughter Alexandra—first cousins—as a means of getting Horace's money, but Horace and Alexandra are repulsed by the suggestion, as is Birdie. Horace refuses when Regina asks him outright for the money, so Leo, a bank teller, is pressured into stealing Horace's railroad bonds from the bank's safe deposit box.
+Horace, after discovering this, tells Regina he is going to change his will in favor of their daughter, and also claim he gave Leo the bonds as a loan, thereby cutting Regina out of the deal completely. When he has a heart attack during this chat, she makes no effort to help him. He dies within hours, without anyone knowing his plan and before changing his will. This leaves Regina free to blackmail her brothers by threatening to report Leo's theft unless they give her 75% ownership in the cotton mill. (It is, in Regina's mind, a fair exchange for the stolen bonds.) The price Regina ultimately pays for her evil deeds is the loss of her daughter's love and respect. Regina's actions cause Alexandra to finally understand the importance of not idly watching people do evil. She tells Regina she will not watch her be "one who eats the earth," and abandons her. Having let her husband die, alienated her brothers, and driven away her only child, Regina is left wealthy but completely alone.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Little Foxes](https://en.wikipedia.org/wiki/The_Little_Foxes) (CC BY-SA).

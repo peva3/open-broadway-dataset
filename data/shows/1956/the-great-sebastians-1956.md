@@ -1,25 +1,263 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-312455"
 title: "The Great Sebastians"
 slug: "the-great-sebastians-1956"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1956-01-04"
-closing_date: "1956-06-02"
-preview_date: null
-performances: 174
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "ANTA Washington Square Theatre"
-  city: "New York"
-  id: "5387"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1956-01-04"
+  closing: "1956-06-02"
+counts:
+  previews: null
+  performances: 174
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "ANTA Washington Square Theatre"
+      city: "New York"
+      start: "1956-01-04"
+      end: "1956-06-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Rudi Sebastian"
+      performer: "Alfred Lunt"
+      person_id: "3008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Bradacova"
+      performer: "Anne Francine"
+      person_id: "5820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josef"
+      performer: "Arny Freeman"
+      person_id: "6764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Otokar Zandek"
+      performer: "Ben Astar"
+      person_id: "9132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pavlat"
+      performer: "Ben Hammer"
+      person_id: "9201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Security Policeman"
+      performer: "Burns Oliver"
+      person_id: "13521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie Balzar"
+      performer: "Doris Fesette"
+      person_id: "24677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Balzar"
+      performer: "Edward Moor"
+      person_id: "28145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sophie Cerny"
+      performer: "Eugenia Rawls"
+      person_id: "32484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Novotny"
+      performer: "Grant Gordon"
+      person_id: "41811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bacilek"
+      performer: "Joseph Holland"
+      person_id: "59675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karel Cerny"
+      performer: "José Ruben"
+      person_id: "60423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Essie Sebastian"
+      performer: "Lynn Fontanne"
+      person_id: "70432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Security Policeman"
+      performer: "Martin Brandt"
+      person_id: "75220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Soldier"
+      performer: "Michael Egan"
+      person_id: "78628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vlasta Habova"
+      performer: "Peg Murray"
+      person_id: "88454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Soldier"
+      performer: "Peter Gumeny"
+      person_id: "89195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Soldier"
+      performer: "Sheppard Kerman"
+      person_id: "99754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Javorsky"
+      performer: "Simon Oakland"
+      person_id: "100295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manya"
+      performer: "Susan Frank"
+      person_id: "102088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal"
+      performer: "Ted Gunther"
+      person_id: "103212"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Danny Epstein"
+      person_id: "21165"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Bretaigne Windust"
+      person_id: "12773"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers: []
+  crew:
+    - role: "production stage manager"
+      name: "David Gray Jr."
+      person_id: "21791"
+    - role: "stage manager"
+      name: "Peter Gumeny"
+      person_id: "89195"
+    - role: "assistant stage manager"
+      name: "Sheppard Kerman"
+      person_id: "99754"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Great Sebastians
@@ -34,8 +272,14 @@ sources:
 | Previewed from | — |
 | Closed | 1956-06-02 |
 | Performances | 174 |
-| Theatre | ANTA Washington Square Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | ANTA Washington Square Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -63,7 +307,11 @@ sources:
 | Third Soldier | Sheppard Kerman |
 | Vlasta Habova | Peg Murray |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -100,6 +348,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | David Gray Jr. |
 | stage manager | Peter Gumeny |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -110,17 +362,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | presenter | Howard Lindsay |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

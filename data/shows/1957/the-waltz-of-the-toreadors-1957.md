@@ -1,30 +1,197 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322935"
 title: "The Waltz of the Toreadors"
 slug: "the-waltz-of-the-toreadors-1957"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1957-01-17"
-closing_date: "1957-05-11"
-preview_date: null
-performances: 132
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Walter Kerr Theatre"
-  city: "New York"
-  id: "5537"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1957-01-17"
+  closing: "1957-05-11"
+counts:
+  previews: null
+  performances: 132
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Walter Kerr Theatre"
+      city: "New York"
+      start: "1957-01-17"
+      end: "1957-05-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "First Maid"
+      performer: "Frieda Altman"
+      person_id: "37158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "New Maid"
+      performer: "Helen Seamon"
+      person_id: "45586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Bonfant"
+      performer: "John Abbott"
+      person_id: "56733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. DuPont-Fredaine"
+      performer: "Louise Kirtland"
+      person_id: "69509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sidonia"
+      performer: "Mary Grace Canfield"
+      person_id: "75815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mlle. de St.-Euverte"
+      performer: "Meriel Forbes"
+      person_id: "78252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mildred Natwick"
+      person_id: "79839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ralph Richardson"
+      person_id: "91161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Estelle"
+      performer: "Sudie Bond"
+      person_id: "101898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Ambrose"
+      performer: "William Hansen"
+      person_id: "110801"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "John Hotchkis"
+      person_id: "57752"
+    - department: "direction"
+      role: "director"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+  producers:
+    - role: "producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+  crew:
+    - role: "stage manager"
+      name: "Chester Doherty"
+      person_id: "17537"
+    - role: "production stage manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "assistant stage manager"
+      name: "Jonathan Anderson"
+      person_id: "59090"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Waltz of the Toreadors"
+  url: "https://en.wikipedia.org/wiki/The_Waltz_of_the_Toreadors"
+  pageid: 10304284
+  match_score: 4
+  summary: "The Waltz of the Toreadors (La Valse des toréadors) is a 1951 play by Jean Anouilh."
+  plot: "This bitter farce is set in 1910 France and focuses on General Léon Saint-Pé and his infatuation with Ghislaine, a woman with whom he danced at a garrison ball some 17 years earlier. Because of the General's commitment to his marriage, the couple's love remained unconsummated. Now faced by the reality of retirement with his hypochondriac wife, the General finds himself lost in fond memories of his old flirtation. When Ghislaine suddenly reappears, he is delighted — until he finds himself competing for her hand with a considerably younger suitor."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Waltz of the Toreadors
 
 *Original play · opened 17 January 1957 at the Walter Kerr Theatre, New York*
+
+## Summary
+
+The Waltz of the Toreadors (La Valse des toréadors) is a 1951 play by Jean Anouilh.
 
 ## Run
 
@@ -34,8 +201,14 @@ sources:
 | Previewed from | — |
 | Closed | 1957-05-11 |
 | Performances | 132 |
-| Theatre | Walter Kerr Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Walter Kerr Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,9 +222,14 @@ sources:
 | Mme. DuPont-Fredaine | Louise Kirtland |
 | New Maid | Helen Seamon |
 | Sidonia | Mary Grace Canfield |
-| Unnamed role | Mildred Natwick, Ralph Richardson |
+| Unnamed role | Mildred Natwick |
+| Unnamed role | Ralph Richardson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -90,6 +268,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Frederic de Wilde |
 | stage manager | Chester Doherty |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,17 +280,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Jean Anouilh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+This bitter farce is set in 1910 France and focuses on General Léon Saint-Pé and his infatuation with Ghislaine, a woman with whom he danced at a garrison ball some 17 years earlier. Because of the General's commitment to his marriage, the couple's love remained unconsummated. Now faced by the reality of retirement with his hypochondriac wife, the General finds himself lost in fond memories of his old flirtation. When Ghislaine suddenly reappears, he is delighted — until he finds himself competing for her hand with a considerably younger suitor.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Waltz of the Toreadors](https://en.wikipedia.org/wiki/The_Waltz_of_the_Toreadors) (CC BY-SA).

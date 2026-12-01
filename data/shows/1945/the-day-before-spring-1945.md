@@ -1,31 +1,474 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2465"
 title: "The Day Before Spring"
 slug: "the-day-before-spring-1945"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1945-11-22"
-closing_date: "1946-04-13"
-preview_date: null
-performances: 167
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "National Theatre"
-  city: "Washington"
-  id: "5259"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1945-11-22"
+  closing: "1946-04-13"
+counts:
+  previews: null
+  performances: 167
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "National Theatre"
+        city: "Washington"
+        start: "1945-11-22"
+        end: "1946-04-13"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Vocal Ensemble"
+      performer: "Alfred Sukey"
+      person_id: "3060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan"
+      performer: "Arlouine Goodjohn"
+      person_id: "6623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Bernard Tunisse"
+      person_id: "9703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Tompkins"
+      performer: "Bert Freed"
+      person_id: "9854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucille"
+      performer: "Bette Anderson"
+      person_id: "10409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Betty Jean Smythe"
+      person_id: "10662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alex Maitland"
+      performer: "Bill Johnson"
+      person_id: "11169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Bruce Cartwright"
+      person_id: "13141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Charles Danford"
+      person_id: "16149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe McDonald"
+      performer: "Don Mayo"
+      person_id: "24034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie Warren"
+      performer: "Dwight Marfield"
+      person_id: "25982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Eleanor Treiber"
+      person_id: "29183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Erik Kristen"
+      person_id: "31344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Ernest Taylor"
+      person_id: "31589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Estelle Loring"
+      person_id: "31785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Eva Soltesz"
+      person_id: "32674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Frank Westbrook"
+      person_id: "36082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freud"
+      performer: "Hermann Leopoldi"
+      person_id: "46864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alex"
+      performer: "Hugh Laing"
+      person_id: "47693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Townsend"
+      performer: "Irene Manning"
+      person_id: "48499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Isabel Mirrow"
+      person_id: "48923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jack Miller"
+      person_id: "50505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Janice Cioffi"
+      person_id: "52978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Jeffrey Warren"
+      person_id: "54365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Townsend"
+      performer: "John Archer"
+      person_id: "56783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "June Morris"
+      person_id: "61479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Karol Loraine"
+      person_id: "61954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Keny McCord"
+      person_id: "63533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Lois Eastman"
+      person_id: "68315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "May Tompkins"
+      performer: "Lucille Benson"
+      person_id: "69852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonore"
+      performer: "Lucille Floetman"
+      person_id: "69887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine"
+      performer: "Mary Ellen Moylan"
+      person_id: "75740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mattlyn Gevurtz"
+      person_id: "76831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Nina Dean"
+      person_id: "84912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christopher Randolph"
+      performer: "Patricia Marshall"
+      person_id: "87043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voltaire"
+      performer: "Paul Best"
+      person_id: "87460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Paul Mario"
+      person_id: "87812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Plato"
+      performer: "Ralph Glover"
+      person_id: "91069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Richard Astor"
+      person_id: "92480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Scott"
+      performer: "Robert Field"
+      person_id: "94095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Robert Lussier"
+      person_id: "94460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ronald Chetwood"
+      person_id: "95734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Shirley Dean"
+      person_id: "99903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sonja Tyven"
+      person_id: "100555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gerald Barker"
+      performer: "Tom Helmore"
+      person_id: "105438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Tommy Matthews"
+      person_id: "105749"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "musical director"
+      name: "Franz Allers"
+      person_id: "36242"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "music"
+      role: "orchestrator"
+      name: "Harold Byrns"
+      person_id: "43228"
+    - department: "direction"
+      role: "choreographer"
+      name: "Anthony Tudor"
+      person_id: "6273"
+    - department: "direction"
+      role: "director (book direction)"
+      name: "Edward Padula"
+      person_id: "28192"
+    - department: "direction"
+      role: "director (staging)"
+      name: "John C Wilson"
+      person_id: "57054"
+    - department: "design"
+      role: "costume designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robert Davison"
+      person_id: "93965"
+  producers: []
+  crew:
+    - role: "assistant stage manager"
+      name: "Clarence Geiger"
+      person_id: "18614"
+    - role: "stage manager"
+      name: "John Sola"
+      person_id: "58574"
+    - role: "general stage manager"
+      name: "Ward Bishop"
+      person_id: "109429"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Day Before Spring"
+  url: "https://en.wikipedia.org/wiki/The_Day_Before_Spring"
+  pageid: 8808837
+  match_score: 4
+  summary: "The Day Before Spring is a musical with a book and lyrics by Alan Jay Lerner and music by Frederick Loewe."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Day Before Spring
 
 *Original musical · opened 22 November 1945 at the National Theatre, Washington*
+
+## Summary
+
+The Day Before Spring is a musical with a book and lyrics by Alan Jay Lerner and music by Frederick Loewe.
 
 ## Run
 
@@ -35,8 +478,18 @@ sources:
 | Previewed from | — |
 | Closed | 1946-04-13 |
 | Performances | 167 |
-| Theatre | National Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| National Theatre | Washington | 1945-11-22 | 1946-04-13 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -46,7 +499,19 @@ sources:
 | Alex Maitland | Bill Johnson |
 | Bill Tompkins | Bert Freed |
 | Christopher Randolph | Patricia Marshall |
-| Dancer | Bruce Cartwright, Eleanor Treiber, Erik Kristen, Eva Soltesz, Frank Westbrook, Isabel Mirrow, Jack Miller, Janice Cioffi, June Morris, Mattlyn Gevurtz, Richard Astor, Ronald Chetwood, Sonja Tyven |
+| Dancer | Sonja Tyven |
+| Dancer | Bruce Cartwright |
+| Dancer | Eleanor Treiber |
+| Dancer | Erik Kristen |
+| Dancer | Eva Soltesz |
+| Dancer | Frank Westbrook |
+| Dancer | Isabel Mirrow |
+| Dancer | Jack Miller |
+| Dancer | Janice Cioffi |
+| Dancer | June Morris |
+| Dancer | Mattlyn Gevurtz |
+| Dancer | Richard Astor |
+| Dancer | Ronald Chetwood |
 | Eddie Warren | Dwight Marfield |
 | Freud | Hermann Leopoldi |
 | Gerald Barker | Tom Helmore |
@@ -60,10 +525,28 @@ sources:
 | Peter Townsend | John Archer |
 | Plato | Ralph Glover |
 | Susan | Arlouine Goodjohn |
-| Vocal Ensemble | Alfred Sukey, Bernard Tunisse, Betty Jean Smythe, Charles Danford, Ernest Taylor, Estelle Loring, Jeffrey Warren, Karol Loraine, Keny McCord, Lois Eastman, Nina Dean, Paul Mario, Robert Lussier, Shirley Dean, Tommy Matthews |
+| Vocal Ensemble | Tommy Matthews |
+| Vocal Ensemble | Betty Jean Smythe |
+| Vocal Ensemble | Charles Danford |
+| Vocal Ensemble | Alfred Sukey |
+| Vocal Ensemble | Ernest Taylor |
+| Vocal Ensemble | Estelle Loring |
+| Vocal Ensemble | Jeffrey Warren |
+| Vocal Ensemble | Karol Loraine |
+| Vocal Ensemble | Keny McCord |
+| Vocal Ensemble | Lois Eastman |
+| Vocal Ensemble | Nina Dean |
+| Vocal Ensemble | Paul Mario |
+| Vocal Ensemble | Robert Lussier |
+| Vocal Ensemble | Bernard Tunisse |
+| Vocal Ensemble | Shirley Dean |
 | Voltaire | Paul Best |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -105,6 +588,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general stage manager | Ward Bishop |
 | stage manager | John Sola |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -112,18 +599,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to miles white | Sylvia Saal |
 | orchestra manager | Morris Stonzek |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is in Washington, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Day Before Spring](https://en.wikipedia.org/wiki/The_Day_Before_Spring) (CC BY-SA).

@@ -1,25 +1,186 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323809"
 title: "The Guys in the Truck"
 slug: "the-guys-in-the-truck-1983"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1983-06-19"
-closing_date: "1983-06-19"
-preview_date: null
-performances: 1
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "New Apollo Theatre"
-  city: "New York"
-  id: "7133"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1983-06-19"
+  closing: "1983-06-19"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "New Apollo Theatre"
+      city: "New York"
+      start: "1983-06-19"
+      end: "1983-06-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Billie Fenstermacher"
+      performer: "Bobbi Jo Lathan"
+      person_id: "12198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hugo Broonzy"
+      performer: "Gary Klar"
+      person_id: "37725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Johnson"
+      performer: "Geoffrey C Ewing"
+      person_id: "38187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al Klein"
+      performer: "Harris Laskawy"
+      person_id: "43652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harvey Olmstead"
+      performer: "James Gleason"
+      person_id: "51565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louie Di Falco"
+      performer: "Laurence Guardino"
+      person_id: "65119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick Caruso"
+      performer: "Lloyd Battista"
+      person_id: "68212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doug Frischetti"
+      performer: "Mike Starr"
+      person_id: "79642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Les Hammond"
+      performer: "Robert Trumbull"
+      person_id: "94908"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "David Black"
+      person_id: "21550"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Gail Brassard"
+      person_id: "37509"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "lighting designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "sound designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+  producers:
+    - role: "producer"
+      name: "James Conley"
+      person_id: "51350"
+    - role: "associate producer"
+      name: "Paul Levine"
+      person_id: "87780"
+  crew:
+    - role: "production stage manager"
+      name: "Frank Marino"
+      person_id: "35723"
+    - role: "stage manager"
+      name: "John Actman"
+      person_id: "56735"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Guys in the Truck
@@ -34,8 +195,14 @@ sources:
 | Previewed from | — |
 | Closed | 1983-06-19 |
 | Performances | 1 |
-| Theatre | New Apollo Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | New Apollo Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +218,15 @@ sources:
 | Louie Di Falco | Laurence Guardino |
 | Nick Caruso | Lloyd Battista |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,6 +261,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Frank Marino |
 | stage manager | John Actman |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +274,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Jeremiah Harris |
 | theatre operator | Midtown Theatre Corporation |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

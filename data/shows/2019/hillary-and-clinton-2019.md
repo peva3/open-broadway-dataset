@@ -1,30 +1,230 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-332891"
 title: "Hillary and Clinton"
 slug: "hillary-and-clinton-2019"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2019-04-18"
-closing_date: "2019-06-23"
-preview_date: "2019-03-16"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2019-03-16"
+  opening: "2019-04-18"
+  closing: "2019-06-23"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "2019-04-18"
+      end: "2019-06-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Bill"
+      performer: "John Lithgow"
+      person_id: "57989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hillary"
+      performer: "Laurie Metcalf"
+      person_id: "65196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barack"
+      performer: "Peter Francis James"
+      person_id: "89156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mark"
+      performer: "Zak Orth"
+      person_id: "112503"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "design"
+      role: "set designer"
+      name: "Chloe Lamford"
+      person_id: "17648"
+    - department: "design"
+      role: "lighting designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "sound designer"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+  producers:
+    - role: "producer"
+      name: "Candy Spelling"
+      person_id: "14150"
+    - role: "associate producer"
+      name: "Jillian Robbins"
+      person_id: "55428"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2019-03-17"
+  last_week: "2019-06-23"
+  weeks: 15
+  total_gross: 5240462
+  total_attendance: 79786
+  total_performances: 77
+  average_ticket: 65.68
+  average_capacity_pct: 89.3
+  best_week: "2019-04-28"
+  best_week_gross: 493352
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2019-03-17"
+      gross: 187364
+      attendance: 2261
+      capacity_pct: 95.76
+      performances: 0
+    - week: "2019-03-24"
+      gross: 404880
+      attendance: 5164
+      capacity_pct: 93.74
+      performances: 0
+    - week: "2019-03-31"
+      gross: 434349
+      attendance: 5923
+      capacity_pct: 94.08
+      performances: 0
+    - week: "2019-04-07"
+      gross: 391944
+      attendance: 5878
+      capacity_pct: 93.36
+      performances: 0
+    - week: "2019-04-14"
+      gross: 375437
+      attendance: 5960
+      capacity_pct: 94.66
+      performances: 0
+    - week: "2019-04-21"
+      gross: 340825
+      attendance: 6080
+      capacity_pct: 96.57
+      performances: 5
+    - week: "2019-04-28"
+      gross: 493352
+      attendance: 6160
+      capacity_pct: 97.84
+      performances: 8
+    - week: "2019-05-05"
+      gross: 429387
+      attendance: 5453
+      capacity_pct: 86.61
+      performances: 8
+    - week: "2019-05-12"
+      gross: 395738
+      attendance: 5461
+      capacity_pct: 86.74
+      performances: 8
+    - week: "2019-05-19"
+      gross: 332784
+      attendance: 5176
+      capacity_pct: 82.21
+      performances: 8
+    - week: "2019-05-26"
+      gross: 330101
+      attendance: 5017
+      capacity_pct: 79.69
+      performances: 8
+    - week: "2019-06-02"
+      gross: 290536
+      attendance: 5266
+      capacity_pct: 83.64
+      performances: 8
+    - week: "2019-06-09"
+      gross: 291098
+      attendance: 5228
+      capacity_pct: 83.04
+      performances: 8
+    - week: "2019-06-16"
+      gross: 239796
+      attendance: 5283
+      capacity_pct: 83.91
+      performances: 8
+    - week: "2019-06-23"
+      gross: 302871
+      attendance: 5476
+      capacity_pct: 86.98
+      performances: 8
+wikipedia:
+  title: "Hillary and Clinton"
+  url: "https://en.wikipedia.org/wiki/Hillary_and_Clinton"
+  pageid: 60256856
+  match_score: 9
+  summary: "Hillary and Clinton is a stage play written by Lucas Hnath that premiered in 2016 at the Victory Gardens Theater in Chicago. The play is set in an alternate universe and tells a story centering on Hillary Clinton's 2008 presidential campaign.\nAfter one month of previews, the play opened on Broadway on April 18, 2019, at the John Golden Theatre. The Broadway production starred Laurie Metcalf as Hillary Clinton and John Lithgow as Bill Clinton."
+  plot: "The play takes place in an alternate universe and centers on a woman named Hillary Clinton who is running for President of the United States in 2008. A few days before the New Hampshire primary, Clinton is in her hotel room trying to turn her struggling campaign around. Her campaign manager Mark advises her to concede the primary race and accept her opponent's offer to be his running mate. Against Mark's advice, Clinton turns to her husband Bill for assistance, but the two disagree on how much vulnerability Clinton must show to win over voters."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Hillary and Clinton
 
 *Original play · opened 18 April 2019 at the John Golden Theatre, New York*
+
+## Summary
+
+Hillary and Clinton is a stage play written by Lucas Hnath that premiered in 2016 at the Victory Gardens Theater in Chicago. The play is set in an alternate universe and tells a story centering on Hillary Clinton's 2008 presidential campaign.
+After one month of previews, the play opened on Broadway on April 18, 2019, at the John Golden Theatre. The Broadway production starred Laurie Metcalf as Hillary Clinton and John Lithgow as Bill Clinton.
 
 ## Run
 
@@ -34,8 +234,14 @@ sources:
 | Previewed from | 2019-03-16 |
 | Closed | 2019-06-23 |
 | Performances | unknown |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +252,15 @@ sources:
 | Hillary | Laurie Metcalf |
 | Mark | Zak Orth |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -69,6 +283,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | associate producer | Jillian Robbins |
 | producer | Candy Spelling |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -76,18 +298,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | costume desginer | Rita Ryack |
 | playwright | Lucas Hnath |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 15 |
+| First report | 2019-03-17 |
+| Last report | 2019-06-23 |
+| Total gross | $5,240,462 |
+| Paid attendance | 79,786 |
+| Reported performances | 77 |
+| Average ticket | $65.68 |
+| Average capacity | 89.3% |
+| Best week | 2019-04-28 · $493,352 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play takes place in an alternate universe and centers on a woman named Hillary Clinton who is running for President of the United States in 2008. A few days before the New Hampshire primary, Clinton is in her hotel room trying to turn her struggling campaign around. Her campaign manager Mark advises her to concede the primary race and accept her opponent's offer to be his running mate. Against Mark's advice, Clinton turns to her husband Bill for assistance, but the two disagree on how much vulnerability Clinton must show to win over voters.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Hillary and Clinton](https://en.wikipedia.org/wiki/Hillary_and_Clinton) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

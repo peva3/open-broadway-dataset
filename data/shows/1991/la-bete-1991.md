@@ -1,30 +1,260 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323965"
 title: "La Bete"
 slug: "la-bete-1991"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1991-02-10"
-closing_date: "1991-03-02"
-preview_date: null
-performances: 25
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Eugene O'Neill Theatre"
-  city: "New York"
-  id: "5032"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1991-02-10"
+  closing: "1991-03-02"
+counts:
+  previews: null
+  performances: 25
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Eugene O'Neill Theatre"
+      city: "New York"
+      start: "1991-02-10"
+      end: "1991-03-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Servant"
+      performer: "Cheryl Gaysunas"
+      person_id: "17501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Conty"
+      performer: "Dylan Baker"
+      person_id: "25998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Ellen Kohrman"
+      person_id: "29953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Eric Swanson"
+      person_id: "31262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catherine De Brie"
+      performer: "Holly Felton"
+      person_id: "47144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bejart"
+      performer: "James Greene"
+      person_id: "51580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorine"
+      performer: "Johann Carlo"
+      person_id: "56681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "De Brie"
+      performer: "John Michael Higgins"
+      person_id: "58157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elomire"
+      performer: "Michael Cumpsty"
+      person_id: "78564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elomire"
+      performer: "Michael James Reed"
+      person_id: "78808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Michael McCormick"
+      person_id: "78958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madeleine Bejart"
+      performer: "Patricia Kilgarriff"
+      person_id: "87027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marquise - Theresa Du Parc"
+      performer: "Suzie Plakson"
+      person_id: "102410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valere"
+      performer: "Tom McGowan"
+      person_id: "105508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rene Du Parc"
+      performer: "William Mesnik"
+      person_id: "111175"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Richard Jones"
+      person_id: "92858"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "costume designer"
+      name: "Richard Hudson"
+      person_id: "92832"
+  producers:
+    - role: "producer"
+      name: "Stuart Ostrow"
+      person_id: "101861"
+  crew:
+    - role: "production stage manager"
+      name: "Bob Borod"
+      person_id: "11940"
+    - role: "stage manager"
+      name: "Glen Gardali"
+      person_id: "40919"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1991-02-03"
+  last_week: "1991-03-03"
+  weeks: 5
+  total_gross: 366404
+  total_attendance: 21217
+  total_performances: 25
+  average_ticket: 17.27
+  average_capacity_pct: 48.2
+  best_week: "1991-03-03"
+  best_week_gross: 87415
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1991-02-03"
+      gross: 52914
+      attendance: 7123
+      capacity_pct: 80.94
+      performances: 0
+    - week: "1991-02-10"
+      gross: 74426
+      attendance: 3426
+      capacity_pct: 38.93
+      performances: 1
+    - week: "1991-02-17"
+      gross: 67580
+      attendance: 3092
+      capacity_pct: 35.14
+      performances: 8
+    - week: "1991-02-24"
+      gross: 84069
+      attendance: 3749
+      capacity_pct: 42.6
+      performances: 8
+    - week: "1991-03-03"
+      gross: 87415
+      attendance: 3827
+      capacity_pct: 43.49
+      performances: 8
+wikipedia:
+  title: "La Bête (play)"
+  url: "https://en.wikipedia.org/wiki/La_B%C3%AAte_%28play%29"
+  pageid: 8628282
+  match_score: 10
+  summary: "La Bête is a 1991 comedy play by American playwright David Hirson. Written in rhymed couplets of iambic pentameter, the Molière-inspired story, set in 17th-century France, pits dignified, stuffy Elomire, the head of the royal court-sponsored theatre troupe, against the foppish, frivolous street entertainer Valere, whom the troupe's patron, Prince Conti, wishes them to bring aboard. Despite Elomire's violent objections, the company is forced to perform one of Valere's own plays, which results in dramatic changes to the future of Elomire, Valere, and the company itself."
+  plot: null
+  awards_text: "Awards\n1991 Outer Critics Circle Award for Best New Playwright\n1992 Olivier Award for Best Comedy of the Year\nNominations\nTony Award for Best Actor in Play (McGowan)\nTony Award for Best Featured Actor in a Play (Baker)\nTony Award for Best Scenic Design\nTony Award for Best Lighting Design\nTony Award for Best Direction of a Play\nDrama Desk Award for Outstanding New Play\nDrama Desk Award for Outstanding Actor in a Play (McGowan)\nDrama Desk Award for Outstanding Featured Actor in a Play (Baker)\nDrama Desk Award for Outstanding Director of a Play\nDrama Desk Award for Outstanding Costumes\nDrama Desk Award for Outstanding Set Design"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # La Bete
 
 *Original play · opened 10 February 1991 at the Eugene O'Neill Theatre, New York*
+
+## Summary
+
+La Bête is a 1991 comedy play by American playwright David Hirson. Written in rhymed couplets of iambic pentameter, the Molière-inspired story, set in 17th-century France, pits dignified, stuffy Elomire, the head of the royal court-sponsored theatre troupe, against the foppish, frivolous street entertainer Valere, whom the troupe's patron, Prince Conti, wishes them to bring aboard. Despite Elomire's violent objections, the company is forced to perform one of Valere's own plays, which results in dramatic changes to the future of Elomire, Valere, and the company itself.
 
 ## Run
 
@@ -34,8 +264,14 @@ sources:
 | Previewed from | — |
 | Closed | 1991-03-02 |
 | Performances | 25 |
-| Theatre | Eugene O'Neill Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Eugene O'Neill Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,15 +281,27 @@ sources:
 | Catherine De Brie | Holly Felton |
 | De Brie | John Michael Higgins |
 | Dorine | Johann Carlo |
-| Elomire | Michael Cumpsty, Michael James Reed |
+| Elomire | Michael Cumpsty |
+| Elomire | Michael James Reed |
 | Madeleine Bejart | Patricia Kilgarriff |
 | Marquise - Theresa Du Parc | Suzie Plakson |
 | Prince Conty | Dylan Baker |
 | Rene Du Parc | William Mesnik |
-| Servant | Cheryl Gaysunas, Ellen Kohrman, Eric Swanson, Michael McCormick |
+| Servant | Cheryl Gaysunas |
+| Servant | Ellen Kohrman |
+| Servant | Eric Swanson |
+| Servant | Michael McCormick |
 | Valere | Tom McGowan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,6 +335,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Bob Borod |
 | stage manager | Glen Gardali |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +347,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Harris Production Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 5 |
+| First report | 1991-02-03 |
+| Last report | 1991-03-03 |
+| Total gross | $366,404 |
+| Paid attendance | 21,217 |
+| Reported performances | 25 |
+| Average ticket | $17.27 |
+| Average capacity | 48.2% |
+| Best week | 1991-03-03 · $87,415 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [La Bête (play)](https://en.wikipedia.org/wiki/La_B%C3%AAte_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

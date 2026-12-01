@@ -1,30 +1,298 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11406"
 title: "The Year of Magical Thinking"
 slug: "the-year-of-magical-thinking-2007"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2007-03-29"
-closing_date: "2007-08-25"
-preview_date: null
-performances: 144
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2007-03-29"
+  closing: "2007-08-25"
+counts:
+  previews: null
+  performances: 144
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "2007-03-29"
+      end: "2007-08-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Joan Didion"
+      performer: "Maureen Anderman"
+      person_id: "77056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joan Didion"
+      performer: "Vanessa Redgrave"
+      person_id: "106714"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "associate director"
+      name: "BT McNicholl"
+      person_id: "8013"
+    - department: "direction"
+      role: "director"
+      name: "David Hare"
+      person_id: "21818"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "scenic designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Bobby Harrell"
+      person_id: "12287"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Kalman"
+      person_id: "53607"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Michelle Matland"
+      person_id: "79433"
+    - department: "design"
+      role: "make-up designer"
+      name: "Naomi Donne"
+      person_id: "83666"
+    - department: "design"
+      role: "sound designer"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Walter Trarbach"
+      person_id: "109339"
+  producers:
+    - role: "producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "executive producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+  crew:
+    - role: "production manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "production stage manager"
+      name: "Karen Armstrong"
+      person_id: "61756"
+    - role: "stage manager"
+      name: "Martha Donaldson"
+      person_id: "75062"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2007-03-11"
+  last_week: "2007-08-26"
+  weeks: 24
+  total_gross: 7293267
+  total_attendance: 100961
+  total_performances: 144
+  average_ticket: 72.24
+  average_capacity_pct: 77.4
+  best_week: "2007-05-06"
+  best_week_gross: 424453
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2007-03-11"
+      gross: 373164
+      attendance: 4413
+      capacity_pct: 94.05
+      performances: 0
+    - week: "2007-03-18"
+      gross: 408605
+      attendance: 5202
+      capacity_pct: 95.03
+      performances: 0
+    - week: "2007-03-25"
+      gross: 417124
+      attendance: 5252
+      capacity_pct: 95.94
+      performances: 0
+    - week: "2007-04-01"
+      gross: 335730
+      attendance: 4361
+      capacity_pct: 79.67
+      performances: 4
+    - week: "2007-04-08"
+      gross: 422076
+      attendance: 5354
+      capacity_pct: 97.81
+      performances: 7
+    - week: "2007-04-15"
+      gross: 382933
+      attendance: 4873
+      capacity_pct: 89.02
+      performances: 7
+    - week: "2007-04-22"
+      gross: 405123
+      attendance: 5152
+      capacity_pct: 94.12
+      performances: 7
+    - week: "2007-04-29"
+      gross: 416163
+      attendance: 5181
+      capacity_pct: 94.65
+      performances: 7
+    - week: "2007-05-06"
+      gross: 424453
+      attendance: 5107
+      capacity_pct: 93.3
+      performances: 7
+    - week: "2007-05-13"
+      gross: 395458
+      attendance: 4863
+      capacity_pct: 88.84
+      performances: 7
+    - week: "2007-05-20"
+      gross: 391743
+      attendance: 4904
+      capacity_pct: 89.59
+      performances: 7
+    - week: "2007-05-27"
+      gross: 318196
+      attendance: 4173
+      capacity_pct: 76.23
+      performances: 7
+    - week: "2007-06-03"
+      gross: 304777
+      attendance: 3985
+      capacity_pct: 72.8
+      performances: 7
+    - week: "2007-06-10"
+      gross: 303430
+      attendance: 4070
+      capacity_pct: 74.35
+      performances: 7
+    - week: "2007-06-17"
+      gross: 264219
+      attendance: 3641
+      capacity_pct: 66.51
+      performances: 7
+    - week: "2007-06-24"
+      gross: 246778
+      attendance: 3595
+      capacity_pct: 65.67
+      performances: 7
+    - week: "2007-07-01"
+      gross: 213867
+      attendance: 3358
+      capacity_pct: 61.34
+      performances: 7
+    - week: "2007-07-15"
+      gross: 217751
+      attendance: 4178
+      capacity_pct: 76.32
+      performances: 7
+    - week: "2007-07-22"
+      gross: 181193
+      attendance: 3450
+      capacity_pct: 63.03
+      performances: 7
+    - week: "2007-07-29"
+      gross: 150431
+      attendance: 2773
+      capacity_pct: 50.66
+      performances: 7
+    - week: "2007-08-05"
+      gross: 169891
+      attendance: 3052
+      capacity_pct: 55.75
+      performances: 7
+    - week: "2007-08-12"
+      gross: 162264
+      attendance: 3022
+      capacity_pct: 55.21
+      performances: 7
+    - week: "2007-08-19"
+      gross: 172132
+      attendance: 3178
+      capacity_pct: 58.06
+      performances: 7
+    - week: "2007-08-26"
+      gross: 215766
+      attendance: 3824
+      capacity_pct: 69.86
+      performances: 7
+wikipedia:
+  title: "The Year of Magical Thinking"
+  url: "https://en.wikipedia.org/wiki/The_Year_of_Magical_Thinking"
+  pageid: 3195586
+  match_score: 4
+  summary: "The Year of Magical Thinking is a memoir by Joan Didion, accounting of the year following the death of her husband John Gregory Dunne in 2003. Published by Knopf in October 2005, The Year of Magical Thinking was immediately acclaimed as a classic book about mourning. It won the 2005 National Book Award for Nonfiction and was a finalist for both the National Book Critics Circle Award and the Pulitzer Prize for Biography or Autobiography. In 2024, The New York Times Book Review ranked The Year of Magical Thinking as the 12th best book of the 21st century. It was adapted into a play in 2007."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Year of Magical Thinking
 
 *Original play · opened 29 March 2007 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+The Year of Magical Thinking is a memoir by Joan Didion, accounting of the year following the death of her husband John Gregory Dunne in 2003. Published by Knopf in October 2005, The Year of Magical Thinking was immediately acclaimed as a classic book about mourning. It won the 2005 National Book Award for Nonfiction and was a finalist for both the National Book Critics Circle Award and the Pulitzer Prize for Biography or Autobiography. In 2024, The New York Times Book Review ranked The Year of Magical Thinking as the 12th best book of the 21st century. It was adapted into a play in 2007.
 
 ## Run
 
@@ -34,16 +302,31 @@ sources:
 | Previewed from | — |
 | Closed | 2007-08-25 |
 | Performances | 144 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Joan Didion | Maureen Anderman, Vanessa Redgrave |
+| Joan Didion | Vanessa Redgrave |
+| Joan Didion | Maureen Anderman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,6 +370,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Karen Armstrong |
 | stage manager | Martha Donaldson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +384,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Joan Didion |
 | production photographer | Michal Daniel |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 24 |
+| First report | 2007-03-11 |
+| Last report | 2007-08-26 |
+| Total gross | $7,293,267 |
+| Paid attendance | 100,961 |
+| Reported performances | 144 |
+| Average ticket | $72.24 |
+| Average capacity | 77.4% |
+| Best week | 2007-05-06 · $424,453 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Year of Magical Thinking](https://en.wikipedia.org/wiki/The_Year_of_Magical_Thinking) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

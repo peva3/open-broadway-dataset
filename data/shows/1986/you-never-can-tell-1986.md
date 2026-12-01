@@ -1,30 +1,326 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324355"
 title: "You Never Can Tell"
 slug: "you-never-can-tell-1986"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1986-10-09"
-closing_date: "1987-01-25"
-preview_date: null
-performances: 125
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Circle in the Square"
-  city: "New York"
-  id: "5230"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1986-10-09"
+  closing: "1987-01-25"
+counts:
+  previews: null
+  performances: 125
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Circle in the Square (Broadway)"
+      city: "New York"
+      start: "1986-10-09"
+      end: "1987-01-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dolly Clandon"
+      performer: "Amanda Plummer"
+      person_id: "4194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Waiter"
+      performer: "Eric Swanson"
+      person_id: "31262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Parlormaid"
+      performer: "Glynis Bell"
+      person_id: "41177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. M'Comas"
+      performer: "Gordon Sterne"
+      person_id: "41357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philip Clandon"
+      performer: "John David Cullum"
+      person_id: "57232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Bohun"
+      performer: "John Hutton"
+      person_id: "57776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria Clandon"
+      performer: "Lise Hilboldt"
+      person_id: "68074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Philip Bosco"
+      person_id: "89670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Crampton"
+      performer: "Stefan Gierasch"
+      person_id: "101015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Bohun"
+      performer: "Stephen McHattie"
+      person_id: "101341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Crampton"
+      performer: "Tom Brennan"
+      person_id: "105308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Parlormaid"
+      performer: "Tracy Sallows"
+      person_id: "106087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Clandon"
+      performer: "Uta Hagen"
+      person_id: "106477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Valentine"
+      performer: "Victor Garber"
+      person_id: "107161"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "design"
+      role: "costume designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "scenic designer"
+      name: "Thomas Lynch"
+      person_id: "104615"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Carol Klein"
+      person_id: "14755"
+    - role: "production stage manager"
+      name: "Michael F Ritchie"
+      person_id: "78646"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1986-09-21"
+  last_week: "1987-01-25"
+  weeks: 19
+  total_gross: 1153718
+  total_attendance: 61296
+  total_performances: 125
+  average_ticket: 18.82
+  average_capacity_pct: 61.3
+  best_week: "1986-11-16"
+  best_week_gross: 96690
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1986-09-21"
+      gross: 31080
+      attendance: 2270
+      capacity_pct: 83.21
+      performances: 0
+    - week: "1986-09-28"
+      gross: 54784
+      attendance: 3689
+      capacity_pct: 67.61
+      performances: 0
+    - week: "1986-10-05"
+      gross: 56819
+      attendance: 3975
+      capacity_pct: 72.86
+      performances: 0
+    - week: "1986-10-12"
+      gross: 67100
+      attendance: 4420
+      capacity_pct: 81.01
+      performances: 5
+    - week: "1986-10-19"
+      gross: 86518
+      attendance: 4382
+      capacity_pct: 80.32
+      performances: 8
+    - week: "1986-10-26"
+      gross: 92526
+      attendance: 4709
+      capacity_pct: 86.31
+      performances: 8
+    - week: "1986-11-02"
+      gross: 83894
+      attendance: 4359
+      capacity_pct: 79.89
+      performances: 8
+    - week: "1986-11-09"
+      gross: 96586
+      attendance: 4926
+      capacity_pct: 90.29
+      performances: 8
+    - week: "1986-11-16"
+      gross: 96690
+      attendance: 4763
+      capacity_pct: 87.3
+      performances: 8
+    - week: "1986-11-23"
+      gross: 66512
+      attendance: 3308
+      capacity_pct: 60.63
+      performances: 8
+    - week: "1986-11-30"
+      gross: 71661
+      attendance: 3136
+      capacity_pct: 57.48
+      performances: 8
+    - week: "1986-12-07"
+      gross: 56297
+      attendance: 2714
+      capacity_pct: 49.74
+      performances: 8
+    - week: "1986-12-14"
+      gross: 46061
+      attendance: 2313
+      capacity_pct: 42.39
+      performances: 8
+    - week: "1986-12-21"
+      gross: 30955
+      attendance: 1696
+      capacity_pct: 31.09
+      performances: 8
+    - week: "1986-12-28"
+      gross: 43277
+      attendance: 1962
+      capacity_pct: 35.96
+      performances: 8
+    - week: "1987-01-04"
+      gross: 49547
+      attendance: 2247
+      capacity_pct: 41.18
+      performances: 8
+    - week: "1987-01-11"
+      gross: 30954
+      attendance: 1852
+      capacity_pct: 33.94
+      performances: 8
+    - week: "1987-01-18"
+      gross: 45414
+      attendance: 1954
+      capacity_pct: 35.81
+      performances: 8
+    - week: "1987-01-25"
+      gross: 47043
+      attendance: 2621
+      capacity_pct: 48.04
+      performances: 8
+wikipedia:
+  title: "You Never Can Tell (play)"
+  url: "https://en.wikipedia.org/wiki/You_Never_Can_Tell_%28play%29"
+  pageid: 1628530
+  match_score: 8
+  summary: "You Never Can Tell is an 1897 four-act play by Bernard Shaw that debuted at the Royalty Theatre.   It was published as part of a volume of Shaw's plays entitled Plays Pleasant."
+  plot: "The play is set in a seaside town and tells the story of Mrs Clandon and her three children, Dolly, Phillip and Gloria, who have just returned to England after an eighteen-year stay in Madeira.\nThe children have no idea who their father is and, through a comedy of errors, end up inviting him to a family lunch. At the same time, a dentist named Valentine has fallen in love with the eldest daughter, Gloria, who considers herself a modern woman and claims to have no interest in love or marriage.\nThe play continues with a comedy of errors and confused identities, with the friendly and wise waiter, Walter (most commonly referred to by the characters as \"William,\" because Dolly thinks he resembles Shakespeare), dispensing his wisdom with the titular phrase \"You Never Can Tell.\""
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # You Never Can Tell
 
 *Revival play · opened 09 October 1986 at the Circle in the Square (Broadway), New York*
+
+## Summary
+
+You Never Can Tell is an 1897 four-act play by Bernard Shaw that debuted at the Royalty Theatre.   It was published as part of a volume of Shaw's plays entitled Plays Pleasant.
 
 ## Run
 
@@ -34,8 +330,14 @@ sources:
 | Previewed from | — |
 | Closed | 1987-01-25 |
 | Performances | 125 |
-| Theatre | Circle in the Square (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Circle in the Square (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,16 +346,27 @@ sources:
 | Dolly Clandon | Amanda Plummer |
 | Dr. Valentine | Victor Garber |
 | Gloria Clandon | Lise Hilboldt |
-| Mr. Bohun | John Hutton, Stephen McHattie |
-| Mr. Crampton | Stefan Gierasch, Tom Brennan |
+| Mr. Bohun | Stephen McHattie |
+| Mr. Bohun | John Hutton |
+| Mr. Crampton | Stefan Gierasch |
+| Mr. Crampton | Tom Brennan |
 | Mr. M'Comas | Gordon Sterne |
 | Mrs. Clandon | Uta Hagen |
-| Parlormaid | Glynis Bell, Tracy Sallows |
+| Parlormaid | Tracy Sallows |
+| Parlormaid | Glynis Bell |
 | Philip Clandon | John David Cullum |
 | Second Waiter | Eric Swanson |
 | Waiter | Philip Bosco |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -88,6 +401,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Michael F Ritchie |
 | stage manager | Carol Klein |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +412,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | George Bernard Shaw |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 19 |
+| First report | 1986-09-21 |
+| Last report | 1987-01-25 |
+| Total gross | $1,153,718 |
+| Paid attendance | 61,296 |
+| Reported performances | 125 |
+| Average ticket | $18.82 |
+| Average capacity | 61.3% |
+| Best week | 1986-11-16 · $96,690 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is set in a seaside town and tells the story of Mrs Clandon and her three children, Dolly, Phillip and Gloria, who have just returned to England after an eighteen-year stay in Madeira.
+The children have no idea who their father is and, through a comedy of errors, end up inviting him to a family lunch. At the same time, a dentist named Valentine has fallen in love with the eldest daughter, Gloria, who considers herself a modern woman and claims to have no interest in love or marriage.
+The play continues with a comedy of errors and confused identities, with the friendly and wise waiter, Walter (most commonly referred to by the characters as "William," because Dolly thinks he resembles Shakespeare), dispensing his wisdom with the titular phrase "You Never Can Tell."
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [You Never Can Tell (play)](https://en.wikipedia.org/wiki/You_Never_Can_Tell_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

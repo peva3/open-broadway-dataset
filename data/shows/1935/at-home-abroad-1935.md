@@ -1,31 +1,550 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3311"
 title: "At Home Abroad"
 slug: "at-home-abroad-1935"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1935-09-19"
-closing_date: "1936-03-07"
-preview_date: null
-performances: 198
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Winter Garden Theatre"
-  city: "London"
-  id: "5090"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1935-09-19"
+  closing: "1936-03-07"
+counts:
+  previews: null
+  performances: 198
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Winter Garden Theatre"
+        city: "London"
+        start: "1935-09-19"
+        end: "1936-03-07"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Featured Performer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Death in the Afternoon\" Performer"
+      performer: "Andre Charise"
+      person_id: "4524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Anne St George"
+      person_id: "5919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy Campbell's Continentals"
+      performer: "Arnold Lenhart"
+      person_id: "6716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Paree\" Performer"
+      performer: "Beatrice Lillie"
+      person_id: "8829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Claire Scott"
+      person_id: "18408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy Campbell's Continentals"
+      performer: "Cliff Billings"
+      person_id: "19020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy Campbell's Continentals"
+      performer: "Craig Stevens"
+      person_id: "19999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Dee Dee Bridgewater"
+      person_id: "22763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The 6 Spirits of Rhythm"
+      performer: "Douglas Daniels"
+      person_id: "25655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Featured Performer"
+      performer: "Eddie Foy Jr."
+      person_id: "26731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Lady With The Tap\" Performer"
+      performer: "Eleanor Powell"
+      person_id: "29134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The 6 Spirits of Rhythm"
+      performer: "Ernest Meyers"
+      person_id: "31545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Thief in the Night\" Performer"
+      performer: "Ethel Waters"
+      person_id: "32224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy Campbell's Continentals"
+      performer: "Frank Baker"
+      person_id: "35202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy Campbell's Continentals"
+      performer: "Fred Locke"
+      person_id: "36519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Death in the Afternoon\" Performer"
+      performer: "Gene Martel"
+      person_id: "37987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Geri Chopin"
+      person_id: "40061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Hazel Boffinger"
+      person_id: "44712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Helen Bennett"
+      person_id: "45003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Helen Ecklund"
+      person_id: "45158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Helen Hannen"
+      person_id: "45256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Helene Ecklund"
+      person_id: "45783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Featured Performer"
+      performer: "Herb Williams"
+      person_id: "46506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Featured Performer"
+      performer: "James MacColl"
+      person_id: "51846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice"
+      performer: "James McColl"
+      person_id: "51885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Jane Burks"
+      person_id: "52498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Jane Lane"
+      person_id: "52647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Jean Carson"
+      person_id: "53469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Joanna Allen"
+      person_id: "56076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy Campbell's Continentals"
+      performer: "John Payne"
+      person_id: "58322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy Campbell's Continentals"
+      performer: "Joseph Meyer"
+      person_id: "59855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Julie Jenner"
+      person_id: "61198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Julie Tenner"
+      person_id: "61245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "June McNulty"
+      person_id: "61474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The 6 Spirits of Rhythm"
+      performer: "Leo Watson"
+      person_id: "66151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Marjorie Gayle"
+      person_id: "74394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Mary Ann Carr"
+      person_id: "75531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Mary Bay"
+      person_id: "75587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Mildred Borst"
+      person_id: "79710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Mildred Webb"
+      person_id: "79921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy Campbell's Continentals"
+      performer: "Neville Landor"
+      person_id: "84475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Love is a Dancing Thing\" Performer"
+      performer: "Nina Whitney"
+      person_id: "84994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Featured Performer"
+      performer: "Paul Haakon"
+      person_id: "87662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Pearl Harris"
+      person_id: "88377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Peggy Gallimore"
+      person_id: "88562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Polly Rose"
+      person_id: "90310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Regina Beck"
+      person_id: "91982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Cook"
+      performer: "Reginald Gardiner"
+      person_id: "92040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Rose Lieder"
+      person_id: "96158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Featured Performer"
+      performer: "Roy Campbell's Continentals"
+      person_id: "96496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Ruth White"
+      person_id: "97483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Sally Warren"
+      person_id: "97998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Featured Performer"
+      performer: "Sue Hastings' Marionettes"
+      person_id: "101926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Featured Performer"
+      performer: "The Eton Boys"
+      person_id: "103754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The 6 Spirits of Rhythm"
+      performer: "Theodor Bonn"
+      person_id: "104093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henrietta"
+      performer: "Vera Allen"
+      person_id: "106819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The 6 Spirits of Rhythm"
+      performer: "Virgil Scoggins"
+      person_id: "107770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The 6 Spirits of Rhythm"
+      performer: "Wilbur Daniels"
+      person_id: "109833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Farewell, My Lovely\" Singer"
+      performer: "Woods Miller"
+      person_id: "112109"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "\"i\" Al Goodman"
+      person_id: "1587"
+    - department: "music"
+      role: "conductor"
+      name: "Charles Drury"
+      person_id: "16198"
+    - department: "music"
+      role: "orchestrator"
+      name: "Russell Wooding"
+      person_id: "97012"
+    - department: "direction"
+      role: "choreographer"
+      name: "Gene Snyder"
+      person_id: "38039"
+    - department: "direction"
+      role: "director (dialogue)"
+      name: "Thomas Mitchell"
+      person_id: "104661"
+  producers:
+    - role: "producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "At Home Abroad"
+  url: "https://en.wikipedia.org/wiki/At_Home_Abroad"
+  pageid: 13204957
+  match_score: 4
+  summary: "At Home Abroad is a revue with music by Arthur Schwartz and lyrics by Howard Dietz.  It introduced the songs \"Love Is a Dancing Thing\", \"What a Wonderful World\" and \"Got a Bran' New Suit\", among others.  The revue follows a bored couple who flee America and go on a musical world tour."
+  plot: "The setting is a cruise around the world, featuring 25 musical numbers at various locations: a London store, an African jungle (\"Hottentot Potentate\"), a Balkan country where Powell taps spy messages, and a West Indies dockside for \"Loadin' Time\", to mention a few.  The revue gave Bea Lillie the range of a variety of exotic locations. She had the tongue-twister lines \"two dozen double damask dinner napkins\"; became a Russian ballerina who could not \"face the mujik\"; and disrupted the line of geisha girls with \"It's better with your shoes off\" in a Japanese garden. In \"Paree\", she was a Parisian grisette in the Moulin Rouge in Paris, and \"made something of a carnival of this song, with lyrics like 'I want to kiss your right bank, kiss your left bank; kiss Montparnasse' with the emphasis on the last syllable.\""
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # At Home Abroad
 
 *Original revue · opened 19 September 1935 at the Winter Garden Theatre, London*
+
+## Summary
+
+At Home Abroad is a revue with music by Arthur Schwartz and lyrics by Howard Dietz.  It introduced the songs "Love Is a Dancing Thing", "What a Wonderful World" and "Got a Bran' New Suit", among others.  The revue follows a bored couple who flee America and go on a musical world tour.
 
 ## Run
 
@@ -35,28 +554,89 @@ sources:
 | Previewed from | — |
 | Closed | 1936-03-07 |
 | Performances | 198 |
-| Theatre | Winter Garden Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Winter Garden Theatre | London | 1935-09-19 | 1936-03-07 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| "Death in the Afternoon" Performer | Andre Charise, Gene Martel |
+| "Death in the Afternoon" Performer | Gene Martel |
+| "Death in the Afternoon" Performer | Andre Charise |
 | "Farewell, My Lovely" Singer | Woods Miller |
 | "Love is a Dancing Thing" Performer | Nina Whitney |
 | "Paree" Performer | Beatrice Lillie |
 | "The Lady With The Tap" Performer | Eleanor Powell |
 | "Thief in the Night" Performer | Ethel Waters |
 | Dr. Cook | Reginald Gardiner |
-| Featured Performer | Eddie Foy Jr., Herb Williams, James MacColl, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Paul Haakon, Roy Campbell's Continentals, Sue Hastings' Marionettes, The Eton Boys |
+| Featured Performer | Sue Hastings' Marionettes |
+| Featured Performer | The Eton Boys |
+| Featured Performer | Eddie Foy Jr. |
+| Featured Performer | Herb Williams |
+| Featured Performer | James MacColl |
+| Featured Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Featured Performer | Paul Haakon |
+| Featured Performer | Roy Campbell's Continentals |
 | Henrietta | Vera Allen |
-| Lady of the Ensemble | Anne St George, Claire Scott, Dee Dee Bridgewater, Geri Chopin, Hazel Boffinger, Helen Bennett, Helen Ecklund, Helen Hannen, Helene Ecklund, Jane Burks, Jane Lane, Jean Carson, Joanna Allen, Julie Jenner, Julie Tenner, June McNulty, Marjorie Gayle, Mary Ann Carr, Mary Bay, Mildred Borst, Mildred Webb, Pearl Harris, Peggy Gallimore, Polly Rose, Regina Beck, Rose Lieder, Ruth White, Sally Warren |
-| Roy Campbell's Continentals | Arnold Lenhart, Cliff Billings, Craig Stevens, Frank Baker, Fred Locke, John Payne, Joseph Meyer, Neville Landor |
-| The 6 Spirits of Rhythm | Douglas Daniels, Ernest Meyers, Leo Watson, Theodor Bonn, Virgil Scoggins, Wilbur Daniels |
+| Lady of the Ensemble | Claire Scott |
+| Lady of the Ensemble | Dee Dee Bridgewater |
+| Lady of the Ensemble | Geri Chopin |
+| Lady of the Ensemble | Hazel Boffinger |
+| Lady of the Ensemble | Helen Bennett |
+| Lady of the Ensemble | Helen Ecklund |
+| Lady of the Ensemble | Helen Hannen |
+| Lady of the Ensemble | Helene Ecklund |
+| Lady of the Ensemble | Jane Burks |
+| Lady of the Ensemble | Jane Lane |
+| Lady of the Ensemble | Jean Carson |
+| Lady of the Ensemble | Joanna Allen |
+| Lady of the Ensemble | Anne St George |
+| Lady of the Ensemble | Julie Jenner |
+| Lady of the Ensemble | Julie Tenner |
+| Lady of the Ensemble | June McNulty |
+| Lady of the Ensemble | Marjorie Gayle |
+| Lady of the Ensemble | Mary Ann Carr |
+| Lady of the Ensemble | Mary Bay |
+| Lady of the Ensemble | Mildred Borst |
+| Lady of the Ensemble | Mildred Webb |
+| Lady of the Ensemble | Pearl Harris |
+| Lady of the Ensemble | Peggy Gallimore |
+| Lady of the Ensemble | Polly Rose |
+| Lady of the Ensemble | Regina Beck |
+| Lady of the Ensemble | Rose Lieder |
+| Lady of the Ensemble | Ruth White |
+| Lady of the Ensemble | Sally Warren |
+| Roy Campbell's Continentals | Cliff Billings |
+| Roy Campbell's Continentals | Craig Stevens |
+| Roy Campbell's Continentals | Frank Baker |
+| Roy Campbell's Continentals | Fred Locke |
+| Roy Campbell's Continentals | John Payne |
+| Roy Campbell's Continentals | Joseph Meyer |
+| Roy Campbell's Continentals | Arnold Lenhart |
+| Roy Campbell's Continentals | Neville Landor |
+| The 6 Spirits of Rhythm | Theodor Bonn |
+| The 6 Spirits of Rhythm | Virgil Scoggins |
+| The 6 Spirits of Rhythm | Wilbur Daniels |
+| The 6 Spirits of Rhythm | Douglas Daniels |
+| The 6 Spirits of Rhythm | Ernest Meyers |
+| The 6 Spirits of Rhythm | Leo Watson |
 | Voice | James McColl |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -73,11 +653,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | choreographer | Gene Snyder |
 | director (dialogue) | Thomas Mitchell |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Messrs Shubert |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -86,19 +678,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | settings/costumes | Vincente Minnelli |
 | sketches | Dion Titheradge |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The setting is a cruise around the world, featuring 25 musical numbers at various locations: a London store, an African jungle ("Hottentot Potentate"), a Balkan country where Powell taps spy messages, and a West Indies dockside for "Loadin' Time", to mention a few.  The revue gave Bea Lillie the range of a variety of exotic locations. She had the tongue-twister lines "two dozen double damask dinner napkins"; became a Russian ballerina who could not "face the mujik"; and disrupted the line of geisha girls with "It's better with your shoes off" in a Japanese garden. In "Paree", she was a Parisian grisette in the Moulin Rouge in Paris, and "made something of a carnival of this song, with lyrics like 'I want to kiss your right bank, kiss your left bank; kiss Montparnasse' with the emphasis on the last syllable."
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Listed theatre is in London, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [At Home Abroad](https://en.wikipedia.org/wiki/At_Home_Abroad) (CC BY-SA).

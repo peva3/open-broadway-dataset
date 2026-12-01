@@ -1,30 +1,505 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322093"
 title: "Cyrano de Bergerac"
 slug: "cyrano-de-bergerac-1968"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1968-04-25"
-closing_date: "1968-06-08"
-preview_date: null
-performances: 52
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1968-04-25"
+  closing: "1968-06-08"
+counts:
+  previews: null
+  performances: 52
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "1968-04-25"
+      end: "1968-06-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Le Vicomte de Valvert"
+      performer: "Albert Cavens"
+      person_id: "2043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother Marguerite"
+      performer: "Aline MacMahon"
+      person_id: "3564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Barbara Mae Phillips"
+      person_id: "8431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Marthe"
+      performer: "Blythe Danner"
+      person_id: "11908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Brent Sutton"
+      person_id: "12767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bryan Marks"
+      person_id: "13306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Christopher Kelly"
+      person_id: "18101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Vilner"
+      person_id: "22382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christian De Neuvillette"
+      performer: "Dennis Cooney"
+      person_id: "23018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen's Son"
+      performer: "Donnie Melvin"
+      person_id: "24496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Chace"
+      person_id: "24930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Earl Montgomery"
+      person_id: "26418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Montfleury"
+      performer: "Edgar Daniels"
+      person_id: "26890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apprentice Thief"
+      performer: "Eileen Dolphin"
+      person_id: "28742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apprentice Thief"
+      performer: "Gail Honig"
+      person_id: "37522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gary Barton"
+      person_id: "37672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Howard Green"
+      person_id: "47420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack Ryland"
+      person_id: "50627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Cook"
+      person_id: "51354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "James Pedrick"
+      person_id: "52021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Janet League"
+      person_id: "52895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jerry Mayer"
+      person_id: "54985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Le Bret"
+      performer: "John Braden"
+      person_id: "56950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Danielle"
+      person_id: "57227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ragueneau"
+      performer: "Joseph Palmieri"
+      person_id: "59905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Karl Kraber"
+      person_id: "61907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen's Son"
+      performer: "Kim Michaels"
+      person_id: "63806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fop"
+      performer: "Larry Pine"
+      person_id: "64772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brisaille"
+      performer: "Leon Russom"
+      person_id: "66267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lloyd Hollar"
+      person_id: "68236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cassandace"
+      performer: "Maeve McGuire"
+      person_id: "71603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roxane's Duenna"
+      performer: "Nancy Marchand"
+      person_id: "83537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pamela Fife"
+      person_id: "86632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Le Comte de Guiche"
+      performer: "Philip Bosco"
+      person_id: "89670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ray Fry"
+      person_id: "91512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Buck"
+      person_id: "92560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marquis de Tremblay"
+      performer: "Richard Clarke"
+      person_id: "92600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Cavalier"
+      performer: "Robert Benson"
+      person_id: "93761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Porter"
+      performer: "Robert Haswell"
+      person_id: "94227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Levine"
+      person_id: "94416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Drinker"
+      performer: "Robert Phalen"
+      person_id: "94663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cyrano de Bergerac"
+      performer: "Robert Symonds"
+      person_id: "94863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Roberta Callahan"
+      person_id: "95043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Spanish Officer"
+      performer: "Roger De+Koven"
+      person_id: "95373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ronald Weyand"
+      person_id: "95822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ryan Listman"
+      person_id: "97542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sandy Rochelle"
+      person_id: "98555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Orange Girl"
+      performer: "Sasha Von Scherler"
+      person_id: "98856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barthenoide"
+      performer: "Shirley Jac Wagner"
+      person_id: "99920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roxane"
+      performer: "Suzanne Grossman"
+      person_id: "102340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Musketeer"
+      performer: "Ted D'Arms"
+      person_id: "103191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Thomas Costello"
+      person_id: "104408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tom Atkins"
+      person_id: "105280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lise"
+      performer: "Winifred Mann"
+      person_id: "111968"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "William Balcom"
+      person_id: "110217"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "costume designer"
+      name: "James Hart Stearns"
+      person_id: "51626"
+    - department: "design"
+      role: "lighting designer"
+      name: "John Gleason"
+      person_id: "57561"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "Timothy Ward"
+      person_id: "105112"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Cyrano de Bergerac (play)"
+  url: "https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29"
+  pageid: 1506060
+  match_score: 8
+  summary: "Cyrano de Bergerac ( SIRR-ə-noh də BUR-zhə-rak, – BAIR-, French: [siʁano d(ə) bɛʁʒəʁak]) is a French play written in 1897 by Edmond Rostand. The play  includes elements of the life of the 17th-century novelist and playwright Cyrano de Bergerac, along with elements of invention and myth. Cyrano's large nose is based on reality (see the accompanying portrait)  but in performance of the play is usually exaggerated.\nThe entire play is written in verse, in rhyming couplets of twelve syllables per line, very close to the classical alexandrine form, but the verses sometimes lack a caesura. It is also meticulously researched, down to the names of the members of the Académie française and the dames précieuses glimpsed before the performance in the first scene.\nThe play has been translated and performed many times, and it is responsible for introducing the word panache into the English language. The character of Cyrano himself makes reference to \"my panache\" in the play. The most famous English translations are those by Brian Hooker, Anthony Burgess, and Louis Untermeyer."
+  plot: "Hercule Savinien de Cyrano de Bergerac, a cadet (nobleman serving as a soldier) in the French Army, is a brash, strong-willed man of many talents. In addition to being a remarkable duelist, he is a gifted, joyful poet who also plays music. However, he has an obnoxiously large nose, which causes him to doubt himself. This doubt prevents him from expressing his love for his distant cousin, the beautiful and intellectual Roxane, as he believes that his ugliness would bar him from the \"dream of being loved by even an ugly woman.\"  Roxane loves the fair Christian de Neuvillette, who is too tongue-tied to romance her.  Cyrano famously writes love letters to Roxane, pretending to be Christian."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Cyrano de Bergerac
 
 *Revival play · opened 25 April 1968 at the Vivian Beaumont Theatre, New York*
+
+## Summary
+
+Cyrano de Bergerac ( SIRR-ə-noh də BUR-zhə-rak, – BAIR-, French: [siʁano d(ə) bɛʁʒəʁak]) is a French play written in 1897 by Edmond Rostand. The play  includes elements of the life of the 17th-century novelist and playwright Cyrano de Bergerac, along with elements of invention and myth. Cyrano's large nose is based on reality (see the accompanying portrait)  but in performance of the play is usually exaggerated.
+The entire play is written in verse, in rhyming couplets of twelve syllables per line, very close to the classical alexandrine form, but the verses sometimes lack a caesura. It is also meticulously researched, down to the names of the members of the Académie française and the dames précieuses glimpsed before the performance in the first scene.
+The play has been translated and performed many times, and it is responsible for introducing the word panache into the English language. The character of Cyrano himself makes reference to "my panache" in the play. The most famous English translations are those by Brian Hooker, Anthony Burgess, and Louis Untermeyer.
 
 ## Run
 
@@ -34,8 +509,14 @@ sources:
 | Previewed from | — |
 | Closed | 1968-06-08 |
 | Performances | 52 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,14 +528,39 @@ sources:
 | A Porter | Robert Haswell |
 | A Spanish Officer | Roger De+Koven |
 | An Orange Girl | Sasha Von Scherler |
-| Apprentice Thief | Eileen Dolphin, Gail Honig |
+| Apprentice Thief | Eileen Dolphin |
+| Apprentice Thief | Gail Honig |
 | Barthenoide | Shirley Jac Wagner |
 | Brisaille | Leon Russom |
 | Cassandace | Maeve McGuire |
 | Christian De Neuvillette | Dennis Cooney |
-| Citizen's Son | Donnie Melvin, Kim Michaels |
+| Citizen's Son | Donnie Melvin |
+| Citizen's Son | Kim Michaels |
 | Cyrano de Bergerac | Robert Symonds |
-| Ensemble | Barbara Mae Phillips, Brent Sutton, Bryan Marks, Christopher Kelly, David Vilner, Dorothy Chace, Earl Montgomery, Gary Barton, Howard Green, Jack Ryland, James Cook, Janet League, Jerry Mayer, John Danielle, Lloyd Hollar, Pamela Fife, Richard Buck, Robert Levine, Roberta Callahan, Ronald Weyand, Ryan Listman, Sandy Rochelle, Thomas Costello, Tom Atkins |
+| Ensemble | Thomas Costello |
+| Ensemble | Tom Atkins |
+| Ensemble | Brent Sutton |
+| Ensemble | Bryan Marks |
+| Ensemble | Christopher Kelly |
+| Ensemble | David Vilner |
+| Ensemble | Dorothy Chace |
+| Ensemble | Earl Montgomery |
+| Ensemble | Gary Barton |
+| Ensemble | Howard Green |
+| Ensemble | Jack Ryland |
+| Ensemble | James Cook |
+| Ensemble | Janet League |
+| Ensemble | Jerry Mayer |
+| Ensemble | John Danielle |
+| Ensemble | Lloyd Hollar |
+| Ensemble | Barbara Mae Phillips |
+| Ensemble | Pamela Fife |
+| Ensemble | Richard Buck |
+| Ensemble | Robert Levine |
+| Ensemble | Roberta Callahan |
+| Ensemble | Ronald Weyand |
+| Ensemble | Ryan Listman |
+| Ensemble | Sandy Rochelle |
 | Fop | Larry Pine |
 | Le Bret | John Braden |
 | Le Comte de Guiche | Philip Bosco |
@@ -63,20 +569,29 @@ sources:
 | Marquis de Tremblay | Richard Clarke |
 | Montfleury | Edgar Daniels |
 | Mother Marguerite | Aline MacMahon |
-| Musician | James Pedrick, Karl Kraber |
+| Musician | James Pedrick |
+| Musician | Karl Kraber |
 | Ragueneau | Joseph Palmieri |
 | Roxane | Suzanne Grossman |
 | Roxane's Duenna | Nancy Marchand |
 | Sister Marthe | Blythe Danner |
 | Unnamed role | Ray Fry |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
 | composer (incidental music) | William Balcom |
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -98,23 +613,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Timothy Ward |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Edmond Rostand |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Hercule Savinien de Cyrano de Bergerac, a cadet (nobleman serving as a soldier) in the French Army, is a brash, strong-willed man of many talents. In addition to being a remarkable duelist, he is a gifted, joyful poet who also plays music. However, he has an obnoxiously large nose, which causes him to doubt himself. This doubt prevents him from expressing his love for his distant cousin, the beautiful and intellectual Roxane, as he believes that his ugliness would bar him from the "dream of being loved by even an ugly woman."  Roxane loves the fair Christian de Neuvillette, who is too tongue-tied to romance her.  Cyrano famously writes love letters to Roxane, pretending to be Christian.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Cyrano de Bergerac (play)](https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29) (CC BY-SA).

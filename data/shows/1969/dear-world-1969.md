@@ -1,30 +1,461 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4205"
 title: "Dear World"
 slug: "dear-world-1969"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1969-02-06"
-closing_date: "1969-05-31"
-preview_date: null
-performances: 132
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Mark Hellinger Theatre"
-  city: "New York"
-  id: "5053"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1969-02-06"
+  closing: "1969-05-31"
+counts:
+  previews: null
+  performances: 132
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Mark Hellinger Theatre"
+      city: "New York"
+      start: "1969-02-06"
+      end: "1969-05-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Countess Aurelia"
+      performer: "Angela Lansbury"
+      person_id: "4963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Flowergirl"
+      performer: "Barbara Blair"
+      person_id: "8142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Bruce Becker"
+      person_id: "13125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constance"
+      performer: "Camila Ashland"
+      person_id: "14056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constance"
+      performer: "Carmen Mathews"
+      person_id: "14632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Carolyn Kirsch"
+      person_id: "15031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Board Member"
+      performer: "Charles Karel"
+      person_id: "16551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Board Member"
+      performer: "Charles Welch"
+      person_id: "17136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Board Member"
+      performer: "Clifford Fearl"
+      person_id: "19076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Connie Simmons"
+      person_id: "19475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Gene Kelton"
+      person_id: "37971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Waiter"
+      performer: "Gene Varrone"
+      person_id: "38047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Jack Davison"
+      person_id: "50183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Jacque Dean"
+      person_id: "50914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Jane Coleman"
+      person_id: "52512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabrielle"
+      performer: "Jane Connell"
+      person_id: "52516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Prospector"
+      performer: "Joe Masiell"
+      person_id: "56411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Joe Nelson"
+      person_id: "56445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "John Grigas"
+      person_id: "57594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Peddler"
+      performer: "John Taliaferro"
+      person_id: "58663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julian"
+      performer: "Kurt Peterson"
+      person_id: "64229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Larry Merritt"
+      person_id: "64753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess Aurelia"
+      performer: "M'el Dowd"
+      person_id: "70546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Margot Travers"
+      person_id: "72896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Marian Haraldson"
+      person_id: "73208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Mary Zahn"
+      person_id: "76357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nina"
+      performer: "Merrill Leighton"
+      person_id: "78287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Doorman"
+      performer: "Michael Davis"
+      person_id: "78590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Deaf-Mute"
+      performer: "Miguel Godreau"
+      person_id: "79552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Sewerman"
+      performer: "Milo O'Shea"
+      person_id: "80035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Nicole Barth"
+      person_id: "84768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Orrin Reiley"
+      person_id: "86172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nina"
+      performer: "Pamela Hall"
+      person_id: "86638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Patsy Sabline"
+      person_id: "87322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Richard Dodd"
+      person_id: "92666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Ruth Ramsey"
+      person_id: "97366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Juggler"
+      performer: "Ted Agress"
+      person_id: "103162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Toney Brealond"
+      person_id: "105783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Tony Juliano"
+      person_id: "105909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Busboy"
+      performer: "Ty McConnell"
+      person_id: "106334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Urylee Leonardos"
+      person_id: "106476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Chairman of The Board"
+      performer: "William Larsen"
+      person_id: "111041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Board Member"
+      performer: "Zale Kessler"
+      person_id: "112506"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "dance/incidental music"
+      name: "Dorothea Freitag"
+      person_id: "24805"
+    - department: "music"
+      role: "composer"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Skip Redwine"
+      person_id: "100388"
+    - department: "direction"
+      role: "director/choreographer"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "design"
+      role: "make-up designer"
+      name: "Dick Smith"
+      person_id: "23525"
+    - department: "design"
+      role: "costume designer"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "sound designer"
+      name: "Robert Liftin"
+      person_id: "94422"
+    - department: "design"
+      role: "hair designer"
+      name: "Vincent Prestia"
+      person_id: "107458"
+  producers:
+    - role: "producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "associate producer"
+      name: "Hildy Parks"
+      person_id: "47057"
+  crew:
+    - role: "stage manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+    - role: "assistant stage manager"
+      name: "Sal Pernice"
+      person_id: "97835"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Dear World"
+  url: "https://en.wikipedia.org/wiki/Dear_World"
+  pageid: 343586
+  match_score: 9
+  summary: "Dear World is a musical with music and lyrics by Jerry Herman and book by Jerome Lawrence and Robert E. Lee. With its opening, Herman became the first composer-lyricist in history to have three productions running simultaneously on Broadway. It starred Angela Lansbury, who won the Tony Award for Leading Actress in a Musical in 1969 for her performance as the Countess Aurelia. \nBased on The Madwoman of Chaillot by French dramatist Jean Giraudoux, as adapted by Maurice Valency, the plot follows the eccentric Countess Aurelia and her struggles against the straitlaced authority figures in her life. She and her Chaillot cohort defend their Parisian neighborhood against scheming and corrupt developers. The forces of idealism, love, and poetry win over those of greed, materialism, and science."
+  plot: "A corporation has discovered oil under the streets of Paris, directly under a bistro. The Countess Aurelia (known as The Madwoman of Chaillot) lives in the bistro's basement, driven mad because of a lost lover and reminiscing about her past. When the corporation decides to blow up the bistro to get the oil, a young executive, Julian, helps to foil the plan because he has fallen in love with Nina, the bistro's waitress. Aurelia lures the corporation executives to the underground in the sewer system."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Dear World
 
 *Original musical · opened 06 February 1969 at the Mark Hellinger Theatre, New York*
+
+## Summary
+
+Dear World is a musical with music and lyrics by Jerry Herman and book by Jerome Lawrence and Robert E. Lee. With its opening, Herman became the first composer-lyricist in history to have three productions running simultaneously on Broadway. It starred Angela Lansbury, who won the Tony Award for Leading Actress in a Musical in 1969 for her performance as the Countess Aurelia. 
+Based on The Madwoman of Chaillot by French dramatist Jean Giraudoux, as adapted by Maurice Valency, the plot follows the eccentric Countess Aurelia and her struggles against the straitlaced authority figures in her life. She and her Chaillot cohort defend their Parisian neighborhood against scheming and corrupt developers. The forces of idealism, love, and poetry win over those of greed, materialism, and science.
 
 ## Run
 
@@ -34,20 +465,52 @@ sources:
 | Previewed from | — |
 | Closed | 1969-05-31 |
 | Performances | 132 |
-| Theatre | Mark Hellinger Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Mark Hellinger Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Board Member | Charles Karel, Charles Welch, Clifford Fearl, Zale Kessler |
-| Constance | Camila Ashland, Carmen Mathews |
-| Countess Aurelia | Angela Lansbury, M'el Dowd |
+| Board Member | Zale Kessler |
+| Board Member | Charles Karel |
+| Board Member | Charles Welch |
+| Board Member | Clifford Fearl |
+| Constance | Camila Ashland |
+| Constance | Carmen Mathews |
+| Countess Aurelia | Angela Lansbury |
+| Countess Aurelia | M'el Dowd |
 | Gabrielle | Jane Connell |
 | Julian | Kurt Peterson |
-| Nina | Merrill Leighton, Pamela Hall |
-| Person of Paris | Bruce Becker, Carolyn Kirsch, Connie Simmons, Gene Kelton, Jack Davison, Jacque Dean, Jane Coleman, Joe Nelson, John Grigas, Larry Merritt, Margot Travers, Marian Haraldson, Mary Zahn, Nicole Barth, Orrin Reiley, Patsy Sabline, Richard Dodd, Ruth Ramsey, Toney Brealond, Tony Juliano, Urylee Leonardos |
+| Nina | Merrill Leighton |
+| Nina | Pamela Hall |
+| Person of Paris | Toney Brealond |
+| Person of Paris | Tony Juliano |
+| Person of Paris | Urylee Leonardos |
+| Person of Paris | Bruce Becker |
+| Person of Paris | Carolyn Kirsch |
+| Person of Paris | Connie Simmons |
+| Person of Paris | Gene Kelton |
+| Person of Paris | Jack Davison |
+| Person of Paris | Jacque Dean |
+| Person of Paris | Jane Coleman |
+| Person of Paris | Joe Nelson |
+| Person of Paris | John Grigas |
+| Person of Paris | Larry Merritt |
+| Person of Paris | Margot Travers |
+| Person of Paris | Marian Haraldson |
+| Person of Paris | Mary Zahn |
+| Person of Paris | Nicole Barth |
+| Person of Paris | Orrin Reiley |
+| Person of Paris | Patsy Sabline |
+| Person of Paris | Richard Dodd |
+| Person of Paris | Ruth Ramsey |
 | The Busboy | Ty McConnell |
 | The Chairman of The Board | William Larsen |
 | The Deaf-Mute | Miguel Godreau |
@@ -59,7 +522,11 @@ sources:
 | The Sewerman | Milo O'Shea |
 | The Waiter | Gene Varrone |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -107,6 +574,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Sal Pernice |
 | stage manager | Robert L Borod |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -125,17 +596,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (from adapation) | Maurice Valency |
 | theatre owner / operator | Max Stahl |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A corporation has discovered oil under the streets of Paris, directly under a bistro. The Countess Aurelia (known as The Madwoman of Chaillot) lives in the bistro's basement, driven mad because of a lost lover and reminiscing about her past. When the corporation decides to blow up the bistro to get the oil, a young executive, Julian, helps to foil the plan because he has fallen in love with Nina, the bistro's waitress. Aurelia lures the corporation executives to the underground in the sewer system.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Dear World](https://en.wikipedia.org/wiki/Dear_World) (CC BY-SA).

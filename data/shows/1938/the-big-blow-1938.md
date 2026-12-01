@@ -1,25 +1,395 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317840"
 title: "The Big Blow"
 slug: "the-big-blow-1938"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1938-10-01"
-closing_date: null
-preview_date: null
-performances: 157
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Maxine Elliott's Theatre"
-  city: "New York"
-  id: "5622"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1938-10-01"
+  closing: null
+counts:
+  previews: null
+  performances: 157
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Maxine Elliott's Theatre"
+      city: "New York"
+      start: "1938-10-01"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Aage Steenshorne"
+      person_id: "454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Agnes Gildea"
+      person_id: "1315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Albert McWilliams"
+      person_id: "2170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alec Guin"
+      person_id: "2390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Celie Partin"
+      performer: "Amelia Romano"
+      person_id: "4273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ony Mell"
+      performer: "Burton Mallory"
+      person_id: "13581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clay"
+      performer: "Doe Doe Green"
+      person_id: "23709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah Barnett"
+      performer: "Dorothy Raymond"
+      person_id: "25349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edward Fleischer"
+      person_id: "27886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edward Wright"
+      person_id: "28402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carney Jelks"
+      performer: "Edwin Cooper"
+      person_id: "28460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Woman"
+      performer: "Elizabeth Hawkins"
+      person_id: "29597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Jane Barnett"
+      performer: "Elizabeth Malone"
+      person_id: "29668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eugenia Woods"
+      person_id: "32489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Fay Keen"
+      person_id: "33516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Preacher's Daughter"
+      performer: "Frances Ware"
+      person_id: "34869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Fred Burke"
+      person_id: "36330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Fay"
+      person_id: "38711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deefy"
+      performer: "George Mathews"
+      person_id: "39098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Cracker"
+      performer: "George Probert"
+      person_id: "39262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Holy Roller Preacher"
+      performer: "Gregory Robbins"
+      person_id: "42003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Woman's Husband"
+      performer: "Jack Smith"
+      person_id: "50662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John McCormack"
+      person_id: "58102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Morrisey"
+      person_id: "58199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Josephine Smith"
+      person_id: "60264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Julian Garfield"
+      person_id: "61075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Julian Taliaferro"
+      person_id: "61111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman with Baby"
+      performer: "Kate Cloud"
+      person_id: "62010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wade Barnett"
+      performer: "Kendall Clark"
+      person_id: "63257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Cracker"
+      performer: "Leslie Hunt"
+      person_id: "66702"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lise Rembova"
+      person_id: "68077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Maurice Fallet"
+      person_id: "77144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Woman"
+      performer: "Melba Palmer"
+      person_id: "78061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Myron Paulson"
+      person_id: "83162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pell Dentler"
+      person_id: "88738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ruth Hoffman"
+      person_id: "97223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sam Lewis"
+      person_id: "98141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orey"
+      performer: "Thurman Jackson"
+      person_id: "104862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wilda Pratt"
+      person_id: "109855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Cracker"
+      performer: "William Gallagher"
+      person_id: "110656"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Hans Bruno Meyer"
+      person_id: "43092"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Anton Bundsmann"
+      person_id: "6314"
+    - department: "design"
+      role: "costume designer"
+      name: "Mary Merrill"
+      person_id: "76110"
+    - department: "design"
+      role: "scenic designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (in association with)"
+      name: "George Brewer"
+      person_id: "38423"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Big Blow
@@ -34,8 +404,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 157 |
-| Theatre | Maxine Elliott's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Maxine Elliott's Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +422,28 @@ sources:
 | Celie Partin | Amelia Romano |
 | Clay | Doe Doe Green |
 | Deefy | George Mathews |
-| Ensemble | Aage Steenshorne, Agnes Gildea, Albert McWilliams, Alec Guin, Edward Fleischer, Edward Wright, Eugenia Woods, Fay Keen, Fred Burke, George Fay, John McCormack, John Morrisey, Josephine Smith, Julian Garfield, Julian Taliaferro, Lise Rembova, Maurice Fallet, Myron Paulson, Pell Dentler, Ruth Hoffman, Sam Lewis, Wilda Pratt |
+| Ensemble | Wilda Pratt |
+| Ensemble | Agnes Gildea |
+| Ensemble | Albert McWilliams |
+| Ensemble | Alec Guin |
+| Ensemble | Edward Fleischer |
+| Ensemble | Edward Wright |
+| Ensemble | Eugenia Woods |
+| Ensemble | Fay Keen |
+| Ensemble | Fred Burke |
+| Ensemble | George Fay |
+| Ensemble | Aage Steenshorne |
+| Ensemble | John McCormack |
+| Ensemble | John Morrisey |
+| Ensemble | Josephine Smith |
+| Ensemble | Julian Garfield |
+| Ensemble | Julian Taliaferro |
+| Ensemble | Lise Rembova |
+| Ensemble | Maurice Fallet |
+| Ensemble | Myron Paulson |
+| Ensemble | Pell Dentler |
+| Ensemble | Ruth Hoffman |
+| Ensemble | Sam Lewis |
 | First Cracker | Leslie Hunt |
 | First Woman | Melba Palmer |
 | First Woman's Husband | Jack Smith |
@@ -61,7 +458,11 @@ sources:
 | Wade Barnett | Kendall Clark |
 | Woman with Baby | Kate Cloud |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -89,25 +490,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | George Brewer |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Theodore Pratt |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

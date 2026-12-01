@@ -1,30 +1,363 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324050"
 title: "Having Our Say"
 slug: "having-our-say-1995"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1995-04-06"
-closing_date: "1995-12-31"
-preview_date: null
-performances: 317
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1995-04-06"
+  closing: "1995-12-31"
+counts:
+  previews: null
+  performances: 317
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1995-04-06"
+      end: "1995-12-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Miss Sadie Delany"
+      performer: "Frances Foster"
+      person_id: "34630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Sadie Delany"
+      performer: "Gloria Foster"
+      person_id: "41058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Bessie Delany"
+      performer: "Mary Alice"
+      person_id: "75512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Bessie Delany"
+      performer: "Novella Nelson"
+      person_id: "85563"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Baikida Carroll"
+      person_id: "8078"
+    - department: "direction"
+      role: "director"
+      name: "Emily Mann"
+      person_id: "30739"
+    - department: "design"
+      role: "lighting designer"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
+    - department: "design"
+      role: "costume designer"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "make-up designer"
+      name: "Kate Best"
+      person_id: "61989"
+    - department: "design"
+      role: "scenic designer"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "projection designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (in association with)"
+      name: "Inc. Dreyfuss/james Productions"
+      person_id: "25840"
+    - role: "producer"
+      name: "Judith Rutherford James"
+      person_id: "60733"
+  crew:
+    - role: "stage manager"
+      name: "Ed DeShae"
+      person_id: "26547"
+    - role: "production stage manager"
+      name: "Martin Gold"
+      person_id: "75259"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1995-03-19"
+  last_week: "1995-11-26"
+  weeks: 37
+  total_gross: 4589010
+  total_attendance: 155631
+  total_performances: 277
+  average_ticket: 29.49
+  average_capacity_pct: 67.1
+  best_week: "1995-05-21"
+  best_week_gross: 171435
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1995-03-19"
+      gross: 49791
+      attendance: 2105
+      capacity_pct: 54.0
+      performances: 0
+    - week: "1995-03-26"
+      gross: 87787
+      attendance: 3910
+      capacity_pct: 31.0
+      performances: 8
+    - week: "1995-04-02"
+      gross: 77778
+      attendance: 3465
+      capacity_pct: 55.0
+      performances: 0
+    - week: "1995-04-09"
+      gross: 109030
+      attendance: 4275
+      capacity_pct: 68.0
+      performances: 5
+    - week: "1995-04-16"
+      gross: 153547
+      attendance: 5929
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1995-04-23"
+      gross: 164527
+      attendance: 4970
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1995-04-30"
+      gross: 133919
+      attendance: 4433
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1995-05-07"
+      gross: 126171
+      attendance: 4032
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1995-05-14"
+      gross: 166293
+      attendance: 4674
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1995-05-21"
+      gross: 171435
+      attendance: 4971
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1995-05-28"
+      gross: 153289
+      attendance: 4634
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1995-06-04"
+      gross: 135211
+      attendance: 4226
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1995-06-11"
+      gross: 139511
+      attendance: 4026
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1995-06-18"
+      gross: 140144
+      attendance: 4170
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1995-06-25"
+      gross: 148142
+      attendance: 4822
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1995-07-02"
+      gross: 136258
+      attendance: 4495
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1995-07-09"
+      gross: 126339
+      attendance: 4412
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1995-07-16"
+      gross: 116019
+      attendance: 4123
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1995-07-23"
+      gross: 119005
+      attendance: 4099
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1995-07-30"
+      gross: 135927
+      attendance: 4665
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1995-08-06"
+      gross: 105741
+      attendance: 3550
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1995-08-13"
+      gross: 131436
+      attendance: 4686
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1995-08-20"
+      gross: 111216
+      attendance: 4162
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1995-08-27"
+      gross: 124627
+      attendance: 4538
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1995-09-03"
+      gross: 110385
+      attendance: 4069
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1995-09-10"
+      gross: 71868
+      attendance: 2280
+      capacity_pct: 36.0
+      performances: 8
+    - week: "1995-09-17"
+      gross: 97390
+      attendance: 3118
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1995-09-24"
+      gross: 104626
+      attendance: 3416
+      capacity_pct: 55.0
+      performances: 8
+    - week: "1995-10-01"
+      gross: 114236
+      attendance: 3897
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1995-10-08"
+      gross: 126768
+      attendance: 4335
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1995-10-15"
+      gross: 128876
+      attendance: 4702
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1995-10-22"
+      gross: 124022
+      attendance: 4455
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1995-10-29"
+      gross: 131067
+      attendance: 4511
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1995-11-05"
+      gross: 123084
+      attendance: 4218
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1995-11-12"
+      gross: 128169
+      attendance: 4416
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1995-11-19"
+      gross: 128162
+      attendance: 4872
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1995-11-26"
+      gross: 137214
+      attendance: 3970
+      capacity_pct: 64.0
+      performances: 8
+wikipedia:
+  title: "Having Our Say: The Delany Sisters' First 100 Years"
+  url: "https://en.wikipedia.org/wiki/Having_Our_Say%3A_The_Delany_Sisters%27_First_100_Years"
+  pageid: 28923611
+  match_score: 8
+  summary: "Having Our Say: The Delany Sisters' First 100 Years is a 1993 New York Times bestselling book that was compiled by Amy Hill Hearth and contains the oral history of Sarah \"Sadie\" L. Delany and A. Elizabeth \"Bessie\" Delany, two civil rights pioneers who were born in the late 19th century to a former slave. Their stories were largely unknown until The New York Times reporter Amy Hill Hearth interviewed them for a feature story in 1991, and the popular story was expanded into book form.\nPublished by Kodansha America in New York in September 1993, the book was on the New York Times bestseller lists for 105 weeks. In all editions combined, the book has sold more than five million copies, according to Hearth. The book went on to inspire a Broadway play in 1995 and a CBS television film in 1999.\nThe book has been translated into six languages. In 1995, the book was recognized as one of the \"Best Books of 1994\" by the American Library Association. The book was also presented with the Christopher Award for Literature and an American Booksellers Book of the Year (ABBY) Honor Award."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Having Our Say
 
 *Original play · opened 06 April 1995 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+Having Our Say: The Delany Sisters' First 100 Years is a 1993 New York Times bestselling book that was compiled by Amy Hill Hearth and contains the oral history of Sarah "Sadie" L. Delany and A. Elizabeth "Bessie" Delany, two civil rights pioneers who were born in the late 19th century to a former slave. Their stories were largely unknown until The New York Times reporter Amy Hill Hearth interviewed them for a feature story in 1991, and the popular story was expanded into book form.
+Published by Kodansha America in New York in September 1993, the book was on the New York Times bestseller lists for 105 weeks. In all editions combined, the book has sold more than five million copies, according to Hearth. The book went on to inspire a Broadway play in 1995 and a CBS television film in 1999.
+The book has been translated into six languages. In 1995, the book was recognized as one of the "Best Books of 1994" by the American Library Association. The book was also presented with the Christopher Award for Literature and an American Booksellers Book of the Year (ABBY) Honor Award.
 
 ## Run
 
@@ -34,17 +367,29 @@ sources:
 | Previewed from | — |
 | Closed | 1995-12-31 |
 | Performances | 317 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Dr. Bessie Delany | Mary Alice, Novella Nelson |
-| Miss Sadie Delany | Frances Foster, Gloria Foster |
+| Dr. Bessie Delany | Mary Alice |
+| Dr. Bessie Delany | Novella Nelson |
+| Miss Sadie Delany | Frances Foster |
+| Miss Sadie Delany | Gloria Foster |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -87,6 +432,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Martin Gold |
 | stage manager | Ed DeShae |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +444,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 37 |
+| First report | 1995-03-19 |
+| Last report | 1995-11-26 |
+| Total gross | $4,589,010 |
+| Paid attendance | 155,631 |
+| Reported performances | 277 |
+| Average ticket | $29.49 |
+| Average capacity | 67.1% |
+| Best week | 1995-05-21 · $171,435 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Having Our Say: The Delany Sisters' First 100 Years](https://en.wikipedia.org/wiki/Having_Our_Say%3A_The_Delany_Sisters%27_First_100_Years) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

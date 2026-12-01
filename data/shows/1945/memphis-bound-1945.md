@@ -1,30 +1,419 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2471"
 title: "Memphis Bound!"
 slug: "memphis-bound-1945"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1945-05-24"
-closing_date: "1945-06-23"
-preview_date: null
-performances: 36
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1945-05-24"
+  closing: "1945-06-23"
+counts:
+  previews: null
+  performances: 36
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "1945-05-24"
+      end: "1945-06-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Paradise"
+      performer: "Ada Brown"
+      person_id: "658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chloe"
+      performer: "Ann Robinson"
+      person_id: "5398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Winfield Carter"
+      performer: "Avon Long"
+      person_id: "7851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pilot Meriwether"
+      performer: "Bill Robinson"
+      person_id: "11255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy Baggott"
+      performer: "Billy Daniels"
+      person_id: "11495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delta Rhythm Boy"
+      performer: "Carl Jones"
+      person_id: "14313"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill"
+      performer: "Charles Welch"
+      person_id: "17136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Perry"
+      person_id: "22134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Melissa Carter"
+      performer: "Edith Wilson"
+      person_id: "27233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ethel White"
+      person_id: "32233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eulabel Riley"
+      person_id: "32523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Finch"
+      performer: "Frank Wilson"
+      person_id: "36095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cherub"
+      performer: "Georgia Ann Timmons"
+      person_id: "39688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harriet Jackson"
+      person_id: "43558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Penny Paradise"
+      performer: "Ida James"
+      person_id: "48032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Diggs"
+      person_id: "57276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eulalia"
+      performer: "Joy Merrimore"
+      person_id: "60461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delta Rhythm Boy"
+      performer: "Kelsey Pharr"
+      person_id: "63123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lee Eberle"
+      person_id: "65605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delta Rhythm Boy"
+      performer: "Lee Gaines"
+      person_id: "65613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Leslie Gray"
+      person_id: "66694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lulling Williams"
+      person_id: "70185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marion Bruce"
+      person_id: "73978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marliene Strong"
+      person_id: "74882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Lewis"
+      person_id: "75995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Muriel Watkins"
+      person_id: "83001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nell Plante"
+      person_id: "84230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sherriff McDaniels"
+      performer: "Oscar Plante"
+      person_id: "86257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delta Rhythm Boy"
+      performer: "Rene deKnight"
+      person_id: "92171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Reed"
+      person_id: "93077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rodester Timmons"
+      person_id: "95292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Roy White"
+      person_id: "96650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lily Valentine"
+      performer: "Sheila Guyse"
+      person_id: "99632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henny Paradise"
+      performer: "Thelma Carpenter"
+      person_id: "104015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Theodore Brown"
+      person_id: "104119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Timothy Grace"
+      person_id: "105057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delta Rhythm Boy"
+      performer: "Traverse Crawford"
+      person_id: "106098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Archer"
+      person_id: "110184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William C Smith"
+      person_id: "110339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabriel"
+      performer: "William Dillard"
+      person_id: "110499"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Charles Sanford"
+      person_id: "16946"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Clay Warnick"
+      person_id: "18917"
+    - department: "music"
+      role: "lyricist"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "direction"
+      role: "choreographer"
+      name: "Al White Jr."
+      person_id: "1709"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Robert Ross"
+      person_id: "94755"
+    - department: "design"
+      role: "scenic designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "costume designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+  producers:
+    - role: "producer"
+      name: "John J Wildberg"
+      person_id: "57825"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Memphis Bound"
+  url: "https://en.wikipedia.org/wiki/Memphis_Bound"
+  pageid: 56163818
+  match_score: 6
+  summary: "Memphis Bound (usually styled Memphis Bound!) is a 1945 American musical based on the Gilbert and Sullivan opera H.M.S. Pinafore. The score was adapted and augmented by Don Walker and Clay Warnick, with a libretto credited to Albert Barker and Sally Benson, \"with gratitude to W. S. Gilbert and Sir Arthur Sullivan.\" The original production starred an all-black cast including Bill \"Bojangles\" Robinson, Avon Long, Billy Daniels, Ada Brown, and Sheila Guyse."
+  plot: "An all-African-American touring company is traveling to Memphis on a showboat, the Calliboga Queen. When the boat is run aground in Tennessee, the company mounts a production of Gilbert and Sullivan's H.M.S. Pinafore to raise funds to get it unstuck. Much of the musical consists of a play within a play, as the company presents a musically updated version of the Gilbert and Sullivan opera; the boat pilot (played by Bill Robinson in the original production) takes a major role as Sir Joseph Porter, First Lord of the Admiralty. Another actor (Avon Long in the original) sings and dances the role of Captain Corcoran, while the part of Josephine goes to an Andrews Sisters-style trio of women from the company chorus (Sheila Guyse, Ida James, and Thelma Carpenter)—each had been promised the role, so they join forces and play it simultaneously. The police arrest the company for performing without a license, and the case is taken to court in a scene involving excerpts from another Gilbert and Sullivan work, Trial by Jury."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Memphis Bound!
 
 *Original musical · opened 24 May 1945 at the Broadway Theatre (Broadway), New York*
+
+## Summary
+
+Memphis Bound (usually styled Memphis Bound!) is a 1945 American musical based on the Gilbert and Sullivan opera H.M.S. Pinafore. The score was adapted and augmented by Don Walker and Clay Warnick, with a libretto credited to Albert Barker and Sally Benson, "with gratitude to W. S. Gilbert and Sir Arthur Sullivan." The original production starred an all-black cast including Bill "Bojangles" Robinson, Avon Long, Billy Daniels, Ada Brown, and Sheila Guyse.
 
 ## Run
 
@@ -34,8 +423,14 @@ sources:
 | Previewed from | — |
 | Closed | 1945-06-23 |
 | Performances | 36 |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,8 +439,31 @@ sources:
 | Bill | Charles Welch |
 | Cherub | Georgia Ann Timmons |
 | Chloe | Ann Robinson |
-| Delta Rhythm Boy | Carl Jones, Kelsey Pharr, Lee Gaines, Rene deKnight, Traverse Crawford |
-| Ensemble | David Perry, Ethel White, Eulabel Riley, Harriet Jackson, John Diggs, Lee Eberle, Leslie Gray, Lulling Williams, Marion Bruce, Marliene Strong, Mary Lewis, Muriel Watkins, Nell Plante, Richard Reed, Rodester Timmons, Roy White, Theodore Brown, Timothy Grace, William Archer, William C Smith |
+| Delta Rhythm Boy | Traverse Crawford |
+| Delta Rhythm Boy | Carl Jones |
+| Delta Rhythm Boy | Kelsey Pharr |
+| Delta Rhythm Boy | Lee Gaines |
+| Delta Rhythm Boy | Rene deKnight |
+| Ensemble | Theodore Brown |
+| Ensemble | Timothy Grace |
+| Ensemble | William Archer |
+| Ensemble | William C Smith |
+| Ensemble | David Perry |
+| Ensemble | Ethel White |
+| Ensemble | Eulabel Riley |
+| Ensemble | Harriet Jackson |
+| Ensemble | John Diggs |
+| Ensemble | Lee Eberle |
+| Ensemble | Leslie Gray |
+| Ensemble | Lulling Williams |
+| Ensemble | Marion Bruce |
+| Ensemble | Marliene Strong |
+| Ensemble | Mary Lewis |
+| Ensemble | Muriel Watkins |
+| Ensemble | Nell Plante |
+| Ensemble | Richard Reed |
+| Ensemble | Rodester Timmons |
+| Ensemble | Roy White |
 | Eulalia | Joy Merrimore |
 | Gabriel | William Dillard |
 | Henny Paradise | Thelma Carpenter |
@@ -59,7 +477,11 @@ sources:
 | Sherriff McDaniels | Oscar Plante |
 | Winfield Carter | Avon Long |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -90,24 +512,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | John J Wildberg |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Sally Benson |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+An all-African-American touring company is traveling to Memphis on a showboat, the Calliboga Queen. When the boat is run aground in Tennessee, the company mounts a production of Gilbert and Sullivan's H.M.S. Pinafore to raise funds to get it unstuck. Much of the musical consists of a play within a play, as the company presents a musically updated version of the Gilbert and Sullivan opera; the boat pilot (played by Bill Robinson in the original production) takes a major role as Sir Joseph Porter, First Lord of the Admiralty. Another actor (Avon Long in the original) sings and dances the role of Captain Corcoran, while the part of Josephine goes to an Andrews Sisters-style trio of women from the company chorus (Sheila Guyse, Ida James, and Thelma Carpenter)—each had been promised the role, so they join forces and play it simultaneously. The police arrest the company for performing without a license, and the case is taken to court in a scene involving excerpts from another Gilbert and Sullivan work, Trial by Jury.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Memphis Bound](https://en.wikipedia.org/wiki/Memphis_Bound) (CC BY-SA).

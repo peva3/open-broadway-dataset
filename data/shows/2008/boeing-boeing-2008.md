@@ -1,30 +1,419 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311559"
 title: "Boeing-Boeing"
 slug: "boeing-boeing-2008"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2008-05-04"
-closing_date: "2009-01-04"
-preview_date: null
-performances: 279
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2008-05-04"
+  closing: "2009-01-04"
+counts:
+  previews: null
+  performances: 279
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "2008-05-04"
+      end: "2009-01-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Bernard"
+      performer: "Bradley Whitford"
+      person_id: "12623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Berthe"
+      performer: "Christine Baranski"
+      person_id: "17891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabriella"
+      performer: "Gina Gershon"
+      person_id: "40588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria"
+      performer: "Kathryn Hahn"
+      person_id: "62626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert"
+      performer: "Mark Rylance"
+      person_id: "74783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gretchen"
+      performer: "Mary McCormack"
+      person_id: "76082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Berthe"
+      performer: "Pippa Pearthree"
+      person_id: "90233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernard"
+      performer: "Ray Virta"
+      person_id: "91643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria"
+      performer: "Roxanna Hope"
+      person_id: "96460"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (original music)"
+      name: "Claire van+Kampen"
+      person_id: "18437"
+    - department: "direction"
+      role: "associate director"
+      name: "Mark Schneider"
+      person_id: "74792"
+    - department: "direction"
+      role: "director"
+      name: "Matthew Warchus"
+      person_id: "76790"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Edmund A. Lefevre Jr."
+      person_id: "27272"
+    - department: "design"
+      role: "lighting designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "hair designer"
+      name: "Lawrence Boyette"
+      person_id: "65256"
+    - department: "design"
+      role: "scenic designer"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "sound designer"
+      name: "Simon N Baker"
+      person_id: "100293"
+  producers:
+    - role: "associate producer"
+      name: "Douglas G Smith"
+      person_id: "25668"
+    - role: "producer"
+      name: "Matthew Byam Shaw"
+      person_id: "76670"
+    - role: "associate producer (for rbt)"
+      name: "Tim Levy"
+      person_id: "104963"
+  crew:
+    - role: "production manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "stage manager"
+      name: "Carolyn Kelson"
+      person_id: "15026"
+    - role: "production stage manager"
+      name: "Robert Witherow"
+      person_id: "95008"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2008-04-20"
+  last_week: "2009-01-04"
+  weeks: 38
+  total_gross: 13951563
+  total_attendance: 227265
+  total_performances: 279
+  average_ticket: 61.39
+  average_capacity_pct: 71.2
+  best_week: "2008-08-03"
+  best_week_gross: 484577
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2008-04-20"
+      gross: 81063
+      attendance: 1581
+      capacity_pct: 73.4
+      performances: 0
+    - week: "2008-04-27"
+      gross: 284646
+      attendance: 5989
+      capacity_pct: 69.51
+      performances: 0
+    - week: "2008-05-04"
+      gross: 222507
+      attendance: 4713
+      capacity_pct: 54.7
+      performances: 1
+    - week: "2008-05-11"
+      gross: 327771
+      attendance: 5993
+      capacity_pct: 69.56
+      performances: 8
+    - week: "2008-05-18"
+      gross: 359793
+      attendance: 6320
+      capacity_pct: 73.35
+      performances: 8
+    - week: "2008-05-25"
+      gross: 381175
+      attendance: 6378
+      capacity_pct: 74.03
+      performances: 8
+    - week: "2008-06-01"
+      gross: 344847
+      attendance: 5747
+      capacity_pct: 66.7
+      performances: 8
+    - week: "2008-06-08"
+      gross: 379191
+      attendance: 6311
+      capacity_pct: 73.25
+      performances: 8
+    - week: "2008-06-15"
+      gross: 429944
+      attendance: 7234
+      capacity_pct: 83.96
+      performances: 8
+    - week: "2008-06-22"
+      gross: 438406
+      attendance: 6903
+      capacity_pct: 80.12
+      performances: 8
+    - week: "2008-06-29"
+      gross: 431594
+      attendance: 6720
+      capacity_pct: 77.99
+      performances: 8
+    - week: "2008-07-06"
+      gross: 411999
+      attendance: 6870
+      capacity_pct: 79.74
+      performances: 8
+    - week: "2008-07-13"
+      gross: 423121
+      attendance: 6590
+      capacity_pct: 76.49
+      performances: 8
+    - week: "2008-07-20"
+      gross: 454573
+      attendance: 6842
+      capacity_pct: 79.41
+      performances: 8
+    - week: "2008-07-27"
+      gross: 474393
+      attendance: 7183
+      capacity_pct: 83.37
+      performances: 8
+    - week: "2008-08-03"
+      gross: 484577
+      attendance: 7371
+      capacity_pct: 85.55
+      performances: 8
+    - week: "2008-08-10"
+      gross: 451831
+      attendance: 6633
+      capacity_pct: 76.98
+      performances: 8
+    - week: "2008-08-17"
+      gross: 418800
+      attendance: 6522
+      capacity_pct: 75.7
+      performances: 8
+    - week: "2008-08-24"
+      gross: 425249
+      attendance: 6505
+      capacity_pct: 75.5
+      performances: 8
+    - week: "2008-08-31"
+      gross: 463525
+      attendance: 7072
+      capacity_pct: 82.08
+      performances: 8
+    - week: "2008-09-07"
+      gross: 368085
+      attendance: 6019
+      capacity_pct: 69.86
+      performances: 8
+    - week: "2008-09-14"
+      gross: 369980
+      attendance: 5966
+      capacity_pct: 69.24
+      performances: 8
+    - week: "2008-09-21"
+      gross: 381491
+      attendance: 5960
+      capacity_pct: 68.66
+      performances: 8
+    - week: "2008-09-28"
+      gross: 364474
+      attendance: 5847
+      capacity_pct: 67.36
+      performances: 8
+    - week: "2008-10-05"
+      gross: 350664
+      attendance: 5503
+      capacity_pct: 63.4
+      performances: 8
+    - week: "2008-10-12"
+      gross: 365644
+      attendance: 5780
+      capacity_pct: 66.59
+      performances: 8
+    - week: "2008-10-19"
+      gross: 406478
+      attendance: 6241
+      capacity_pct: 71.9
+      performances: 8
+    - week: "2008-10-26"
+      gross: 381707
+      attendance: 6121
+      capacity_pct: 70.52
+      performances: 8
+    - week: "2008-11-02"
+      gross: 271106
+      attendance: 4627
+      capacity_pct: 53.31
+      performances: 8
+    - week: "2008-11-09"
+      gross: 315756
+      attendance: 5225
+      capacity_pct: 60.2
+      performances: 8
+    - week: "2008-11-16"
+      gross: 306115
+      attendance: 5159
+      capacity_pct: 59.44
+      performances: 8
+    - week: "2008-11-23"
+      gross: 275519
+      attendance: 4878
+      capacity_pct: 56.2
+      performances: 8
+    - week: "2008-11-30"
+      gross: 309287
+      attendance: 4632
+      capacity_pct: 60.99
+      performances: 7
+    - week: "2008-12-07"
+      gross: 362398
+      attendance: 5634
+      capacity_pct: 65.39
+      performances: 8
+    - week: "2008-12-14"
+      gross: 331996
+      attendance: 5289
+      capacity_pct: 61.39
+      performances: 8
+    - week: "2008-12-21"
+      gross: 292332
+      attendance: 5012
+      capacity_pct: 58.17
+      performances: 8
+    - week: "2008-12-28"
+      gross: 358613
+      attendance: 5865
+      capacity_pct: 77.8
+      performances: 7
+    - week: "2009-01-04"
+      gross: 450913
+      attendance: 8030
+      capacity_pct: 93.2
+      performances: 8
+wikipedia:
+  title: "Boeing-Boeing (play)"
+  url: "https://en.wikipedia.org/wiki/Boeing-Boeing_%28play%29"
+  pageid: 11168308
+  match_score: 8
+  summary: "Boeing-Boeing is a farce written by the French playwright Marc Camoletti. The English-language adaptation, translated by Beverley Cross, was first staged in London at the Apollo Theatre in 1962 and transferred to the Duchess Theatre in 1965, running for seven years. In 1991, the play was listed in the Guinness Book of Records as the most performed French play throughout the world."
+  plot: "The play is set in the 1960s, and centres on bachelor Bernard, who has a flat in Paris, and three airline stewardesses all engaged to him without knowing about each other.  Bernard's life gets bumpy when his friend Robert comes to stay, and complications such as weather and a new, speedier Boeing jet disrupt his careful planning. Soon, all three stewardesses are in the city simultaneously and catastrophe looms."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Boeing-Boeing
 
 *Revival play · opened 04 May 2008 at the Longacre Theatre, New York*
+
+## Summary
+
+Boeing-Boeing is a farce written by the French playwright Marc Camoletti. The English-language adaptation, translated by Beverley Cross, was first staged in London at the Apollo Theatre in 1962 and transferred to the Duchess Theatre in 1965, running for seven years. In 1991, the play was listed in the Guinness Book of Records as the most performed French play throughout the world.
 
 ## Run
 
@@ -34,21 +423,34 @@ sources:
 | Previewed from | — |
 | Closed | 2009-01-04 |
 | Performances | 279 |
-| Theatre | Longacre Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Bernard | Bradley Whitford, Ray Virta |
-| Berthe | Christine Baranski, Pippa Pearthree |
+| Bernard | Bradley Whitford |
+| Bernard | Ray Virta |
+| Berthe | Christine Baranski |
+| Berthe | Pippa Pearthree |
 | Gabriella | Gina Gershon |
-| Gloria | Kathryn Hahn, Roxanna Hope |
+| Gloria | Kathryn Hahn |
+| Gloria | Roxanna Hope |
 | Gretchen | Mary McCormack |
 | Robert | Mark Rylance |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -99,6 +501,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Robert Witherow |
 | stage manager | Carolyn Kelson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -109,17 +515,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | translator (literal play translation) | Christ Cambell |
 | translator (play translation) | Francis Evans |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 38 |
+| First report | 2008-04-20 |
+| Last report | 2009-01-04 |
+| Total gross | $13,951,563 |
+| Paid attendance | 227,265 |
+| Reported performances | 279 |
+| Average ticket | $61.39 |
+| Average capacity | 71.2% |
+| Best week | 2008-08-03 · $484,577 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is set in the 1960s, and centres on bachelor Bernard, who has a flat in Paris, and three airline stewardesses all engaged to him without knowing about each other.  Bernard's life gets bumpy when his friend Robert comes to stay, and complications such as weather and a new, speedier Boeing jet disrupt his careful planning. Soon, all three stewardesses are in the city simultaneously and catastrophe looms.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Boeing-Boeing (play)](https://en.wikipedia.org/wiki/Boeing-Boeing_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

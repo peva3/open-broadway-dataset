@@ -1,30 +1,220 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323217"
 title: "Paris Is Out!"
 slug: "paris-is-out-1970"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1970-02-02"
-closing_date: "1970-04-18"
-preview_date: null
-performances: 96
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1970-02-02"
+  closing: "1970-04-18"
+counts:
+  previews: null
+  performances: 96
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "1970-02-02"
+      end: "1970-04-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Hortense Brand"
+      performer: "Beatrice Pons"
+      person_id: "8863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hattie Fields"
+      performer: "Dorothy Sands"
+      person_id: "25374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew Grael"
+      performer: "Garth Dolderer"
+      person_id: "37661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew Grael"
+      performer: "Gary Tigerman"
+      person_id: "37778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte Grael"
+      performer: "Gwyda DonHowe"
+      person_id: "42465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daniel Brand"
+      performer: "Jack Somack"
+      person_id: "50666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte Grael"
+      performer: "Jane Singer"
+      person_id: "52758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roger Brand"
+      performer: "John Towey"
+      person_id: "58688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hellevi Gessnehr"
+      performer: "Laryssa Lauret"
+      person_id: "64835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hortense Brand"
+      performer: "Molly Picon"
+      person_id: "81557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daniel Brand"
+      performer: "Sam Levene"
+      person_id: "98139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roger Brand"
+      performer: "Terry Kiser"
+      person_id: "103561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arlene Kander"
+      performer: "Zina Jasper"
+      person_id: "112596"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Paul Aaron"
+      person_id: "87410"
+    - department: "design"
+      role: "scenic designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "costume designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+  producers:
+    - role: "producer"
+      name: "David Black"
+      person_id: "21550"
+    - role: "producer (in association with)"
+      name: "Donald J Trump"
+      person_id: "24282"
+  crew:
+    - role: "stage manager"
+      name: "Bert Wood"
+      person_id: "9941"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Paris Is Out!"
+  url: "https://en.wikipedia.org/wiki/Paris_Is_Out%21"
+  pageid: 64418284
+  match_score: 7
+  summary: "Paris Is Out! is a 1970 Broadway comedy by Richard Seff that starred Sam Levene and Molly Picon as Daniel and Hortense Brand, a married couple planning a vacation. The Broadway production ran for 96 performances after 16 previews at the Brooks Atkinson Theatre between February 2 and April 18, 1970; it was directed by Paul Aaron and produced by David Black in association with businessman and future U.S. President Donald Trump."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Paris Is Out!
 
 *Original play · opened 02 February 1970 at the Brooks Atkinson Theatre, New York*
+
+## Summary
+
+Paris Is Out! is a 1970 Broadway comedy by Richard Seff that starred Sam Levene and Molly Picon as Daniel and Hortense Brand, a married couple planning a vacation. The Broadway production ran for 96 performances after 16 previews at the Brooks Atkinson Theatre between February 2 and April 18, 1970; it was directed by Paul Aaron and produced by David Black in association with businessman and future U.S. President Donald Trump.
 
 ## Run
 
@@ -34,23 +224,42 @@ sources:
 | Previewed from | — |
 | Closed | 1970-04-18 |
 | Performances | 96 |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Andrew Grael | Garth Dolderer, Gary Tigerman |
+| Andrew Grael | Garth Dolderer |
+| Andrew Grael | Gary Tigerman |
 | Arlene Kander | Zina Jasper |
-| Charlotte Grael | Gwyda DonHowe, Jane Singer |
-| Daniel Brand | Jack Somack, Sam Levene |
+| Charlotte Grael | Gwyda DonHowe |
+| Charlotte Grael | Jane Singer |
+| Daniel Brand | Jack Somack |
+| Daniel Brand | Sam Levene |
 | Hattie Fields | Dorothy Sands |
 | Hellevi Gessnehr | Laryssa Lauret |
-| Hortense Brand | Beatrice Pons, Molly Picon |
-| Roger Brand | John Towey, Terry Kiser |
+| Hortense Brand | Molly Picon |
+| Hortense Brand | Beatrice Pons |
+| Roger Brand | Terry Kiser |
+| Roger Brand | John Towey |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,6 +289,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Bert Wood |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -87,17 +300,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Richard Seff+ |
 | theatre owner / operator | Joseph Nederlander |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Paris Is Out!](https://en.wikipedia.org/wiki/Paris_Is_Out%21) (CC BY-SA).

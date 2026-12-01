@@ -1,30 +1,282 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318423"
 title: "The Road to Rome"
 slug: "the-road-to-rome-1927"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1927-01-31"
-closing_date: null
-preview_date: null
-performances: 392
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Playhouse Theatre"
-  city: "New York"
-  id: "5301"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1927-01-31"
+  closing: null
+counts:
+  previews: null
+  performances: 392
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Playhouse Theatre"
+      city: "New York"
+      start: "1927-01-31"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Tibullus"
+      performer: "Alfred Webster"
+      person_id: "3074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mago"
+      performer: "Barry Jones"
+      person_id: "8546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Guard"
+      performer: "Ben Lackland"
+      person_id: "9238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scipio"
+      performer: "Charles Brokaw"
+      person_id: "16011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Guard"
+      performer: "Clement O'Loghlen"
+      person_id: "18970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Varius"
+      performer: "Fairfax Burgher"
+      person_id: "33369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bala"
+      performer: "Gert Pouncy"
+      person_id: "40135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carthalo"
+      performer: "Harold Moffet"
+      person_id: "43378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amytis"
+      performer: "Jane Cowl"
+      person_id: "52523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fabia"
+      performer: "Jessie Ralph"
+      person_id: "55293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant"
+      performer: "Jock McGraw"
+      person_id: "56178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fourth Guard"
+      performer: "John McNulty"
+      person_id: "58132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meta"
+      performer: "Joyce Carey"
+      person_id: "60492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corporal"
+      performer: "Lewis Martin"
+      person_id: "67040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sertorius"
+      performer: "Lionel Hogarth"
+      person_id: "67912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hasdrubal"
+      performer: "Louis Hector"
+      person_id: "69118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fifth Guard"
+      performer: "Peter Meade"
+      person_id: "89335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hannibal"
+      performer: "Philip Merivale"
+      person_id: "89793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fabius"
+      performer: "Richie Ling"
+      person_id: "93295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Guard"
+      performer: "Walter A Kinsella"
+      person_id: "108906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cato"
+      performer: "William Pearce"
+      person_id: "111301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drusus"
+      performer: "William R Randall"
+      person_id: "111356"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Douglas Moore"
+      person_id: "25717"
+    - department: "direction"
+      role: "director"
+      name: "Lester Lonergan"
+      person_id: "66844"
+    - department: "design"
+      role: "costume designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "scenic designer"
+      name: "Martin Turner"
+      person_id: "75380"
+  producers:
+    - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+  crew:
+    - role: "stage manager"
+      name: "Robert McGroarty"
+      person_id: "94521"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Road to Rome"
+  url: "https://en.wikipedia.org/wiki/The_Road_to_Rome"
+  pageid: 42569493
+  match_score: 9
+  summary: "The Road to Rome is a 1926 historical satire by author Robert Sherwood. It has three acts, two settings, and a large cast. The action of the play covers a single evening and the next morning in June 216 B.C., during the Second Punic War. The plot revolves around a Greco-Roman lady who distracts and dissuades Hannibal from capturing Rome after the Battle of Cannae. It was Sherwood's first published play.\nThe play was first produced by William A. Brady, Jr. and Dwight Wiman, with staging by Lester Lonergan, settings and costumes by Lee Simonson, musical effects by Douglas Moore, and starring Jane Cowl, with Philip Merivale and Richie Ling. It had tryouts at Washington, D.C. and Newark, New Jersey, before its Broadway premiere, all during January 1927. It ran for 396 performances, ending just ten days short of a year. \nAfter a four month tour, the play was revived for another month on Broadway. It also had a separate production company in London starting in May 1928, and was adapted for a 1930 production in Australia by Edith Taliaferro, and a 1955 musical film."
+  plot: "Act I (Courtyard of Fabius Maximus' house, an evening in June 216 B.C.) Varius and Meta discuss escape from slavery, but are scolded by Fabia for idleness. Fabius arrives home discouraged, having been elected dictator in difficult circumstances. Amytis arrives home from the market with a scandalous Phoenician gown, hoping to arouse Fabius' passion. But he is preoccupied with Hannibal, of whom Amytis is unaware. Fabia and Fabius are discomfited, by the gown and its cost, and her ignorance of Rome's mortal enemy. Soon distant campfires are spotted outside the walls of Rome. At first these are assumed to be a Roman army, but battle-stained Scipio arrives with news of Cannae and Hannibal's imminent arrival. While Fabius sends for Drusus, Sertorius and other senators, Scipio speaks of Hannibal's genius and skill, and proclaims him a god of battle. This arouses Amytis' interest. Fabius, Scipio, and the senators discuss the hopeless situation; they are nonplussed by the suggestion of negotiations made by Amytis. When Amytis decides to go to her mother in Ostia, taking Varius and Meta, Fabia excortiates her for a traitor and coward. Amytis shrugs off the criticism and departs with the two slaves. (Curtain)\nAct II (Hannibal's camp in a captured temple a mile east of Rome, an hour later.) The Sergeant has the Corporal arrange Hannibal's guards around his headquarters in a captured temple. The men discuss their preference for guard duty over being posted to the elephants. Hasdrubal orders them to do something useful, and they soon capture Amytis, Varius, and Meta. Pronounced spies by Hasdrubal, who orders the Sergeant to have them killed, they win a reprieve when Mago starts fondling Amytis, who is still wearing the scandalous gown. The incensed Amytis is relieved of Mago's attentions by the arrival of Hannibal. However, he too condemns the prisoners, only to be caught up in the net of Amytis' words and the spell of her beauty. She says she deliberately took the wrong road out of Rome in order to see the man Scipio praised as \"god-like\". Hannibal dismisses Hasdrubal and Mago, and at Amytis' insistence, orders the guards to protect Varius and Meta from harm while in camp. That order is soon tested when a Carthaginian soldier attempts to grab Meta and is knocked down by Varius. Alone in the temple, Amytis plies Hannibal with questions about his motives for a life spent in hatred, battle, and vengeance. She gradually seduces him, the scene ending with their embrace. (Curtain)\nAct III (Same as Act II, the next morning.) Hasdrubal, Mago, Maharbal, and Carthalo discuss who shall have the honor of leading the assault on Rome. Hannibal tries to mediate their dispute, but the conference is interrupted by the approach of Fabius, Scipio, and the senators, under a flag of truce. The Roman party tries a bluff, saying they have twenty legions in the city, but Amytis surreptitiously tells Hannibal it isn't true. She is concerned about being seen by Fabius, not wishing to disgrace him in public. Hannibal invents a story to explain her presence. He has fallen in with her pacifistic attitude and has decided to spare Rome for the moment. He calls over Thothmes, and tears up the scribe's records of the Carthaginian Army's victories. He allows Varius and Meta to accompany his army to Capua on their way home to Sicily. Placing Amytis under her husband's care, he dismisses the Roman delegation, telling Fabius to treasure such a wife and any heirs she may soon produce. (Curtain)"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Road to Rome
 
 *Original play · opened 31 January 1927 at the Playhouse Theatre, New York*
+
+## Summary
+
+The Road to Rome is a 1926 historical satire by author Robert Sherwood. It has three acts, two settings, and a large cast. The action of the play covers a single evening and the next morning in June 216 B.C., during the Second Punic War. The plot revolves around a Greco-Roman lady who distracts and dissuades Hannibal from capturing Rome after the Battle of Cannae. It was Sherwood's first published play.
+The play was first produced by William A. Brady, Jr. and Dwight Wiman, with staging by Lester Lonergan, settings and costumes by Lee Simonson, musical effects by Douglas Moore, and starring Jane Cowl, with Philip Merivale and Richie Ling. It had tryouts at Washington, D.C. and Newark, New Jersey, before its Broadway premiere, all during January 1927. It ran for 396 performances, ending just ten days short of a year. 
+After a four month tour, the play was revived for another month on Broadway. It also had a separate production company in London starting in May 1928, and was adapted for a 1930 production in Australia by Edith Taliaferro, and a 1955 musical film.
 
 ## Run
 
@@ -34,8 +286,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 392 |
-| Theatre | Playhouse Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Playhouse Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -64,7 +322,11 @@ sources:
 | Tibullus | Alfred Webster |
 | Varius | Fairfax Burgher |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -98,24 +360,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Robert McGroarty |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | theatre owner / operator | Inc. Brady Enterprises |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act I (Courtyard of Fabius Maximus' house, an evening in June 216 B.C.) Varius and Meta discuss escape from slavery, but are scolded by Fabia for idleness. Fabius arrives home discouraged, having been elected dictator in difficult circumstances. Amytis arrives home from the market with a scandalous Phoenician gown, hoping to arouse Fabius' passion. But he is preoccupied with Hannibal, of whom Amytis is unaware. Fabia and Fabius are discomfited, by the gown and its cost, and her ignorance of Rome's mortal enemy. Soon distant campfires are spotted outside the walls of Rome. At first these are assumed to be a Roman army, but battle-stained Scipio arrives with news of Cannae and Hannibal's imminent arrival. While Fabius sends for Drusus, Sertorius and other senators, Scipio speaks of Hannibal's genius and skill, and proclaims him a god of battle. This arouses Amytis' interest. Fabius, Scipio, and the senators discuss the hopeless situation; they are nonplussed by the suggestion of negotiations made by Amytis. When Amytis decides to go to her mother in Ostia, taking Varius and Meta, Fabia excortiates her for a traitor and coward. Amytis shrugs off the criticism and departs with the two slaves. (Curtain)
+Act II (Hannibal's camp in a captured temple a mile east of Rome, an hour later.) The Sergeant has the Corporal arrange Hannibal's guards around his headquarters in a captured temple. The men discuss their preference for guard duty over being posted to the elephants. Hasdrubal orders them to do something useful, and they soon capture Amytis, Varius, and Meta. Pronounced spies by Hasdrubal, who orders the Sergeant to have them killed, they win a reprieve when Mago starts fondling Amytis, who is still wearing the scandalous gown. The incensed Amytis is relieved of Mago's attentions by the arrival of Hannibal. However, he too condemns the prisoners, only to be caught up in the net of Amytis' words and the spell of her beauty. She says she deliberately took the wrong road out of Rome in order to see the man Scipio praised as "god-like". Hannibal dismisses Hasdrubal and Mago, and at Amytis' insistence, orders the guards to protect Varius and Meta from harm while in camp. That order is soon tested when a Carthaginian soldier attempts to grab Meta and is knocked down by Varius. Alone in the temple, Amytis plies Hannibal with questions about his motives for a life spent in hatred, battle, and vengeance. She gradually seduces him, the scene ending with their embrace. (Curtain)
+Act III (Same as Act II, the next morning.) Hasdrubal, Mago, Maharbal, and Carthalo discuss who shall have the honor of leading the assault on Rome. Hannibal tries to mediate their dispute, but the conference is interrupted by the approach of Fabius, Scipio, and the senators, under a flag of truce. The Roman party tries a bluff, saying they have twenty legions in the city, but Amytis surreptitiously tells Hannibal it isn't true. She is concerned about being seen by Fabius, not wishing to disgrace him in public. Hannibal invents a story to explain her presence. He has fallen in with her pacifistic attitude and has decided to spare Rome for the moment. He calls over Thothmes, and tears up the scribe's records of the Carthaginian Army's victories. He allows Varius and Meta to accompany his army to Capua on their way home to Sicily. Placing Amytis under her husband's care, he dismisses the Roman delegation, telling Fabius to treasure such a wife and any heirs she may soon produce. (Curtain)
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Road to Rome](https://en.wikipedia.org/wiki/The_Road_to_Rome) (CC BY-SA).

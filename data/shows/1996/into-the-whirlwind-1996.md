@@ -1,25 +1,388 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324059"
 title: "Into the Whirlwind"
 slug: "into-the-whirlwind-1996"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1996-11-15"
-closing_date: "1996-11-16"
-preview_date: null
-performances: 3
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lunt-Fontanne Theatre"
-  city: "New York"
-  id: "5047"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1996-11-15"
+  closing: "1996-11-16"
+counts:
+  previews: null
+  performances: 3
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lunt-Fontanne Theatre"
+      city: "New York"
+      start: "1996-11-15"
+      end: "1996-11-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Elderly Guard"
+      performer: "Alexander Berda"
+      person_id: "2581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elshin"
+      performer: "Alexander Kakhun"
+      person_id: "2646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Volodya"
+      performer: "Alexey Kutuzov"
+      person_id: "2796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandma Nastia"
+      performer: "Alla Pokrovskaya"
+      person_id: "3643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kozlova"
+      performer: "Ekaterina Semyonova"
+      person_id: "28835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tamara"
+      performer: "Elena Kozelkova"
+      person_id: "29245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lilia Eats"
+      performer: "Elena Millioti"
+      person_id: "29253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Anya"
+      performer: "Galina Petrova"
+      person_id: "37562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Derkovskaya"
+      performer: "Galina Sokolova"
+      person_id: "37564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Livanov"
+      performer: "Gennady Frolov"
+      person_id: "38155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prisoner, watcher, guard"
+      performer: "Georgyi Bogadist"
+      person_id: "39841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ira"
+      performer: "Inna Timofeeva"
+      person_id: "48309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milda"
+      performer: "Liliya Tolmacheva"
+      person_id: "67253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zina Abramova"
+      performer: "Liya Akhedzhakova"
+      person_id: "68127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Anya"
+      performer: "Lyudmila Krylova"
+      person_id: "70541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katya Shirokova"
+      performer: "Maria Sitko"
+      person_id: "73149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara"
+      performer: "Marina Feoktistova"
+      person_id: "73902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vanda"
+      performer: "Marina Khazova"
+      person_id: "73903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eugenia Ginzburg"
+      performer: "Marina Neyolova"
+      person_id: "73907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Guard"
+      performer: "Maxim Razuvaev"
+      person_id: "77455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tsarevsky"
+      performer: "Mikhail Zhigalov"
+      person_id: "79666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annenkova"
+      performer: "Natalia Katasheva"
+      person_id: "83774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fisa"
+      performer: "Nina Doroshina"
+      person_id: "84917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Karolla"
+      performer: "Olga Drozdova"
+      person_id: "85739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paulina Myasnikova"
+      performer: "Paulina Myasnikova"
+      person_id: "88216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prison Physician"
+      performer: "Ruslan Kovalevsky"
+      person_id: "96895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Satrapiuk"
+      performer: "Sergei Garmash"
+      person_id: "99298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greta Kestner"
+      performer: "Tamara Degtyariova"
+      person_id: "102981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lidia Georgievna"
+      performer: "Tatyana Biziaeva"
+      person_id: "103122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Viktoria"
+      performer: "Tatyana Koretskaya"
+      person_id: "103123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nina"
+      performer: "Tatyana Ryasnyanskaya"
+      person_id: "103124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prisoner, watcher, guard"
+      performer: "Valery Khlevinsky"
+      person_id: "106640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bikchentayev"
+      performer: "Vasiliy Mishchenko"
+      person_id: "106737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy Chief of Prison"
+      performer: "Victor Tulchinsky"
+      person_id: "107256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prisoner, watcher, guard"
+      performer: "Vladimir Poglazov"
+      person_id: "108272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prisoner, watcher, guard"
+      performer: "Vladimir Suvorov"
+      person_id: "108276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Chairman"
+      performer: "Vladimir Zemlyanikin"
+      person_id: "108281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Secretary"
+      performer: "Vladislav Fedchenko"
+      person_id: "108283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eugenia Ginzburg"
+      performer: "Yelena Yakovleva"
+      person_id: "112257"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Vladimir Poglazov"
+      person_id: "108272"
+    - department: "design"
+      role: "scenic designer"
+      name: "Mikhail Frenkel"
+      person_id: "79663"
+    - department: "design"
+      role: "sound designer"
+      name: "Sergei Platonov"
+      person_id: "99301"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Marina Kovalyov"
+      person_id: "73904"
+  crew:
+    - role: "production stage manager"
+      name: "Joe Valentino"
+      person_id: "56529"
+    - role: "stage manager"
+      name: "Olga Sultanova"
+      person_id: "85803"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Into the Whirlwind
@@ -34,8 +397,14 @@ sources:
 | Previewed from | — |
 | Closed | 1996-11-16 |
 | Performances | 3 |
-| Theatre | Lunt-Fontanne Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lunt-Fontanne Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +420,8 @@ sources:
 | Derkovskaya | Galina Sokolova |
 | Elderly Guard | Alexander Berda |
 | Elshin | Alexander Kakhun |
-| Eugenia Ginzburg | Marina Neyolova, Yelena Yakovleva |
+| Eugenia Ginzburg | Yelena Yakovleva |
+| Eugenia Ginzburg | Marina Neyolova |
 | Fisa | Nina Doroshina |
 | Grandma Nastia | Alla Pokrovskaya |
 | Greta Kestner | Tamara Degtyariova |
@@ -67,7 +437,10 @@ sources:
 | Nina | Tatyana Ryasnyanskaya |
 | Paulina Myasnikova | Paulina Myasnikova |
 | Prison Physician | Ruslan Kovalevsky |
-| Prisoner, watcher, guard | Georgyi Bogadist, Valery Khlevinsky, Vladimir Poglazov, Vladimir Suvorov |
+| Prisoner, watcher, guard | Valery Khlevinsky |
+| Prisoner, watcher, guard | Vladimir Poglazov |
+| Prisoner, watcher, guard | Vladimir Suvorov |
+| Prisoner, watcher, guard | Georgyi Bogadist |
 | Satrapiuk | Sergei Garmash |
 | Tamara | Elena Kozelkova |
 | Tsarevsky | Mikhail Zhigalov |
@@ -77,7 +450,15 @@ sources:
 | Young Guard | Maxim Razuvaev |
 | Zina Abramova | Liya Akhedzhakova |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -107,6 +488,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Joe Valentino |
 | stage manager | Olga Sultanova |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -114,17 +499,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Euginia Ginzburg |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

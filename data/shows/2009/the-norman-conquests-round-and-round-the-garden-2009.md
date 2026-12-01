@@ -1,25 +1,233 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324628"
 title: "The Norman Conquests: Round and Round the Garden"
 slug: "the-norman-conquests-round-and-round-the-garden-2009"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2009-04-23"
-closing_date: "2009-07-26"
-preview_date: "2009-04-07"
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Circle in the Square"
-  city: "New York"
-  id: "5230"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: "2009-04-07"
+  opening: "2009-04-23"
+  closing: "2009-07-26"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Circle in the Square (Broadway)"
+      city: "New York"
+      start: "2009-04-23"
+      end: "2009-07-26"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sarah"
+      performer: "Amanda Root"
+      person_id: "4197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth"
+      performer: "Amelia Bullmore"
+      person_id: "4248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah"
+      performer: "Angela Pierce"
+      person_id: "4981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom"
+      performer: "Ben Miles"
+      person_id: "9260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie"
+      performer: "Cassie Beck"
+      person_id: "15270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie"
+      performer: "Jessica Hynes"
+      person_id: "55170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lauren Doll"
+      person_id: "65066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reg"
+      performer: "Paul Ritter"
+      person_id: "87944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norman"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norman"
+      performer: "Stephen Mangan"
+      person_id: "101335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reg"
+      performer: "Tony Ward"
+      person_id: "105988"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Gary Yershon"
+      person_id: "37789"
+    - department: "direction"
+      role: "associate director"
+      name: "Annabel Bolton"
+      person_id: "5744"
+    - department: "direction"
+      role: "assistant director"
+      name: "Mark Schneider"
+      person_id: "74792"
+    - department: "direction"
+      role: "director"
+      name: "Matthew Warchus"
+      person_id: "76790"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Daryl Stone"
+      person_id: "21369"
+    - department: "design"
+      role: "lighting designer"
+      name: "David Howe"
+      person_id: "21861"
+    - department: "design"
+      role: "video designer"
+      name: "Duncan McLean"
+      person_id: "25932"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "costume designer"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "sound designer"
+      name: "Simon N Baker"
+      person_id: "100293"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+  producers:
+    - role: "producer (in association with)"
+      name: "Barbara ManocherianJennifer Isaacson"
+      person_id: "8306"
+    - role: "producer (original)"
+      name: "Old Vic"
+      person_id: "85704"
+    - role: "producer"
+      name: "Richard Winkler"
+      person_id: "93268"
+  crew:
+    - role: "production manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "production stage manager"
+      name: "Ira Mont"
+      person_id: "48368"
+    - role: "stage manager"
+      name: "Julia P Jones"
+      person_id: "61008"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Norman Conquests: Round and Round the Garden
@@ -34,22 +242,36 @@ sources:
 | Previewed from | 2009-04-07 |
 | Closed | 2009-07-26 |
 | Performances | unknown |
-| Theatre | Circle in the Square (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Circle in the Square (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Annie | Cassie Beck, Jessica Hynes |
-| Norman | Peter Bradbury, Stephen Mangan |
-| Reg | Paul Ritter, Tony Ward |
+| Annie | Cassie Beck |
+| Annie | Jessica Hynes |
+| Norman | Stephen Mangan |
+| Norman | Peter Bradbury |
+| Reg | Tony Ward |
+| Reg | Paul Ritter |
 | Ruth | Amelia Bullmore |
-| Sarah | Amanda Root, Angela Pierce |
+| Sarah | Amanda Root |
+| Sarah | Angela Pierce |
 | Tom | Ben Miles |
 | Unnamed role | Lauren Doll |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -102,6 +324,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Ira Mont |
 | stage manager | Julia P Jones |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -110,17 +336,33 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Alan Ayckbourn |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

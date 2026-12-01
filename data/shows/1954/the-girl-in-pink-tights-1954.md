@@ -1,30 +1,508 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4795"
 title: "The Girl in Pink Tights"
 slug: "the-girl-in-pink-tights-1954"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1954-03-05"
-closing_date: "1954-06-12"
-preview_date: null
-performances: 115
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Mark Hellinger Theatre"
-  city: "New York"
-  id: "5053"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1954-03-05"
+  closing: "1954-06-12"
+counts:
+  previews: null
+  performances: 115
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Mark Hellinger Theatre"
+      city: "New York"
+      start: "1954-03-05"
+      end: "1954-06-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Volodya Kuzentsov"
+      performer: "Alexandre Kalioujny"
+      person_id: "2781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Beryl Towbin"
+      person_id: "10129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Beverly Simms"
+      person_id: "10962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Beverly Weston"
+      person_id: "10975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lotta Leslie"
+      performer: "Brenda Lewis"
+      person_id: "12721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maestro Gallo"
+      performer: "Charles Goldner"
+      person_id: "16359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hattie Hopkins"
+      performer: "Dania Krupska"
+      person_id: "20848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "David Aiken"
+      person_id: "21483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clyde Hallam"
+      performer: "David Atkinson"
+      person_id: "21508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Deedy Irwin"
+      person_id: "22782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Diana Turner"
+      person_id: "23326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dorothy Scott"
+      person_id: "25385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy Violinist"
+      performer: "Douglas Rideout"
+      person_id: "25738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Edward Stinnett"
+      person_id: "28315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ellen Matthews"
+      person_id: "29972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mimi"
+      performer: "Eva Rubinstein"
+      person_id: "32667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shoe Shine Boy"
+      performer: "Gregory Hines"
+      person_id: "41977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Harry Asmus"
+      person_id: "43729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bruce"
+      performer: "Herb Banke"
+      person_id: "46480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Herbert Banke"
+      person_id: "46523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "James Schlader"
+      person_id: "52135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jane House"
+      person_id: "52622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lisette Gervais"
+      performer: "Jeanmaire"
+      person_id: "53922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenny"
+      performer: "Jenny Workman"
+      person_id: "54680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joan Bowman"
+      person_id: "55839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joanne Spiller"
+      person_id: "56141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Stamford"
+      person_id: "58591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Taliaferro"
+      person_id: "58663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boris"
+      performer: "Joshua Shelley"
+      person_id: "60372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Julie Marlowe"
+      person_id: "61216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Kalem Kermoyan"
+      person_id: "61713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simone"
+      performer: "Katia Geleznova"
+      person_id: "62743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Lila Popper"
+      person_id: "67207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Louis Kosman"
+      person_id: "69155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nellie"
+      performer: "Lydia Fredericks"
+      person_id: "70294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucette"
+      performer: "Lynne Marcus"
+      person_id: "70506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Marni Nixon"
+      person_id: "74913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mary Haywood"
+      person_id: "75853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newspaper Boy"
+      performer: "Maurice Hines"
+      person_id: "77164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Meredith Baylis"
+      person_id: "78230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Michelle Reiner"
+      person_id: "79446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paulette"
+      performer: "Mickey Gunnersen"
+      person_id: "79484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Nancy King"
+      person_id: "83516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Paul Olson"
+      person_id: "87885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Peggy Kinard"
+      person_id: "88604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boris"
+      performer: "Perry Bruskin"
+      person_id: "88929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hollister"
+      performer: "Ray Mason"
+      person_id: "91576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Rhoda Kerns"
+      person_id: "92383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Driscoll"
+      person_id: "94003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Van Beuren"
+      performer: "Robert Smith"
+      person_id: "94826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Stas Pajenski"
+      person_id: "101006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ted Thurston"
+      person_id: "103295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Tom Rieder"
+      person_id: "105580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "William Weslow"
+      person_id: "111698"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "choral director"
+      name: "Sylvan Levin"
+      person_id: "102596"
+    - department: "direction"
+      role: "choreographer"
+      name: "Agnes De Mille"
+      person_id: "1295"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Dania Krupska"
+      person_id: "20848"
+    - department: "design"
+      role: "scenic designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+  producers: []
+  crew:
+    - role: "production stage manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "stage manager"
+      name: "Bruce Savan"
+      person_id: "13244"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Girl in Pink Tights"
+  url: "https://en.wikipedia.org/wiki/The_Girl_in_Pink_Tights"
+  pageid: 33440038
+  match_score: 9
+  summary: "The Girl in Pink Tights is a musical comedy with music by Sigmund Romberg; lyrics by Leo Robin; and a musical book by Jerome Chodorov and Joseph Fields. The musical opened on Broadway on March 5, 1954, at the Mark Hellinger Theatre where it ran for a total of 115 performances until it closed on June 12, 1954. \nThe production was produced and directed by \nShepard Traube (1907–1983), choreographed by Agnes De Mille, used set and light designs by Eldon Elder, costume designs by Miles White, and conducted by musical director Sylvan Levin. The cast was led by Charles Goldner as Maestro Gallo, Zizi Jeanmaire as Lisette Gervais, David Atkinson as Clyde Hallam, Alexandre Kalioujny as Volodya Kuzentsov, Brenda Lewis as Lotta Leslie, Robert Smith as Van Beuren, and David Aiken as Eddington.\nComposer Romberg died before completing the full score; however his frequent orchestrator, Don Walker, was able to develop some sketches and musical ideas  left of the unfinished songs.\nA planned film version was cancelled after Marilyn Monroe refused the role in defiance of her studio contract. The actress called it \"trash\" and she was also to be paid less than a third as much as her co-star, Frank …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Girl in Pink Tights
 
 *Original musical · opened 05 March 1954 at the Mark Hellinger Theatre, New York*
+
+## Summary
+
+The Girl in Pink Tights is a musical comedy with music by Sigmund Romberg; lyrics by Leo Robin; and a musical book by Jerome Chodorov and Joseph Fields. The musical opened on Broadway on March 5, 1954, at the Mark Hellinger Theatre where it ran for a total of 115 performances until it closed on June 12, 1954. 
+The production was produced and directed by 
+Shepard Traube (1907–1983), choreographed by Agnes De Mille, used set and light designs by Eldon Elder, costume designs by Miles White, and conducted by musical director Sylvan Levin. The cast was led by Charles Goldner as Maestro Gallo, Zizi Jeanmaire as Lisette Gervais, David Atkinson as Clyde Hallam, Alexandre Kalioujny as Volodya Kuzentsov, Brenda Lewis as Lotta Leslie, Robert Smith as Van Beuren, and David Aiken as Eddington.
+Composer Romberg died before completing the full score; however his frequent orchestrator, Don Walker, was able to develop some sketches and musical ideas  left of the unfinished songs.
+A planned film version was cancelled after Marilyn Monroe refused the role in defiance of her studio contract. The actress called it "trash" and she was also to be paid less than a third as much as her co-star, Frank …
 
 ## Run
 
@@ -34,17 +512,40 @@ sources:
 | Previewed from | — |
 | Closed | 1954-06-12 |
 | Performances | 115 |
-| Theatre | Mark Hellinger Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Mark Hellinger Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Boris | Joshua Shelley, Perry Bruskin |
+| Boris | Joshua Shelley |
+| Boris | Perry Bruskin |
 | Bruce | Herb Banke |
 | Clyde Hallam | David Atkinson |
-| Dancer | Beryl Towbin, Beverly Simms, Diana Turner, Dorothy Scott, Edward Stinnett, Ellen Matthews, Harry Asmus, Joan Bowman, Julie Marlowe, Lila Popper, Louis Kosman, Mary Haywood, Meredith Baylis, Nancy King, Paul Olson, Rhoda Kerns, William Weslow |
+| Dancer | Beryl Towbin |
+| Dancer | Beverly Simms |
+| Dancer | William Weslow |
+| Dancer | Diana Turner |
+| Dancer | Dorothy Scott |
+| Dancer | Edward Stinnett |
+| Dancer | Ellen Matthews |
+| Dancer | Harry Asmus |
+| Dancer | Joan Bowman |
+| Dancer | Julie Marlowe |
+| Dancer | Lila Popper |
+| Dancer | Louis Kosman |
+| Dancer | Mary Haywood |
+| Dancer | Meredith Baylis |
+| Dancer | Nancy King |
+| Dancer | Paul Olson |
+| Dancer | Rhoda Kerns |
 | Gypsy Violinist | Douglas Rideout |
 | Hattie Hopkins | Dania Krupska |
 | Hollister | Ray Mason |
@@ -59,11 +560,31 @@ sources:
 | Paulette | Mickey Gunnersen |
 | Shoe Shine Boy | Gregory Hines |
 | Simone | Katia Geleznova |
-| Singer | Beverly Weston, David Aiken, Deedy Irwin, Herbert Banke, James Schlader, Jane House, Joanne Spiller, John Stamford, John Taliaferro, Kalem Kermoyan, Marni Nixon, Michelle Reiner, Peggy Kinard, Robert Driscoll, Stas Pajenski, Ted Thurston, Tom Rieder |
+| Singer | Stas Pajenski |
+| Singer | Ted Thurston |
+| Singer | Tom Rieder |
+| Singer | Beverly Weston |
+| Singer | David Aiken |
+| Singer | Deedy Irwin |
+| Singer | Herbert Banke |
+| Singer | James Schlader |
+| Singer | Jane House |
+| Singer | Joanne Spiller |
+| Singer | John Stamford |
+| Singer | John Taliaferro |
+| Singer | Kalem Kermoyan |
+| Singer | Marni Nixon |
+| Singer | Michelle Reiner |
+| Singer | Peggy Kinard |
+| Singer | Robert Driscoll |
 | Van Beuren | Robert Smith |
 | Volodya Kuzentsov | Alexandre Kalioujny |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -98,6 +619,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Bill Ross |
 | stage manager | Bruce Savan |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -110,17 +635,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | orchestra personnel manager | Sol Gusikoff |
 | theatre owner / operator | Anthony Brady Farrell |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Girl in Pink Tights](https://en.wikipedia.org/wiki/The_Girl_in_Pink_Tights) (CC BY-SA).

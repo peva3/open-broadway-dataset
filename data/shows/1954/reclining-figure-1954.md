@@ -1,30 +1,204 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322881"
 title: "Reclining Figure"
 slug: "reclining-figure-1954"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1954-10-07"
-closing_date: "1955-01-15"
-preview_date: null
-performances: 116
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1954-10-07"
+  closing: "1955-01-15"
+counts:
+  previews: null
+  performances: 116
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1954-10-07"
+      end: "1955-01-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Professor Jumelle"
+      performer: "Alfred Hesse"
+      person_id: "2968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul Weldon"
+      performer: "Berry Kroeger"
+      person_id: "9810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denesco"
+      performer: "David Opatoshu"
+      person_id: "22113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William"
+      performer: "Foster Davis"
+      person_id: "34463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cass Edgerton"
+      performer: "Georgann Johnson"
+      person_id: "38246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jonas Astorg"
+      performer: "Martin Gabel"
+      person_id: "75255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samuel Ellis"
+      performer: "Mike Wallace"
+      person_id: "79653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Hickey"
+      performer: "Nehemiah Persoff"
+      person_id: "84089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucas Edgerton"
+      performer: "Percy Waram"
+      person_id: "88897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agramonte"
+      performer: "Ralph Bunker"
+      person_id: "91022"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Abe Burrows"
+      person_id: "554"
+    - department: "design"
+      role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+  producers:
+    - role: "producer"
+      name: "Henry M Margolis"
+      person_id: "46256"
+    - role: "producer (in association with)"
+      name: "Peter Cusick"
+      person_id: "89092"
+  crew:
+    - role: "assistant stage manager"
+      name: "Frances Robinson"
+      person_id: "34801"
+    - role: "stage manager"
+      name: "Harry Davis"
+      person_id: "43893"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Reclining Figure"
+  url: "https://en.wikipedia.org/wiki/Reclining_Figure"
+  pageid: 73446924
+  match_score: 4
+  summary: "Reclining Figure may refer to:\n\nReclining Figure (Dennis), a sculpture by Michael Dennis, in Vancouver's Guelph Park\nReclining Figure (Lincoln Center), a statue by Henry Moore\nReclining Figure 1938, a sculpture by Henry Moore\nReclining Figure 1939, a sculpture by Henry Moore\nReclining Figure 1956, a sculpture by Henry Moore\nReclining Figure 1969–70, a sculpture by Henry Moore\nReclining Figure: Arch Leg, a sculpture by Henry Moore\nReclining Figure: External Form 1953–1954, a sculpture by Henry Moore\nReclining Figure: Festival, a sculpture by Henry Moore"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Reclining Figure
 
 *Original play · opened 07 October 1954 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+Reclining Figure may refer to:
+
+Reclining Figure (Dennis), a sculpture by Michael Dennis, in Vancouver's Guelph Park
+Reclining Figure (Lincoln Center), a statue by Henry Moore
+Reclining Figure 1938, a sculpture by Henry Moore
+Reclining Figure 1939, a sculpture by Henry Moore
+Reclining Figure 1956, a sculpture by Henry Moore
+Reclining Figure 1969–70, a sculpture by Henry Moore
+Reclining Figure: Arch Leg, a sculpture by Henry Moore
+Reclining Figure: External Form 1953–1954, a sculpture by Henry Moore
+Reclining Figure: Festival, a sculpture by Henry Moore
 
 ## Run
 
@@ -34,8 +208,14 @@ sources:
 | Previewed from | — |
 | Closed | 1955-01-15 |
 | Performances | 116 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +232,15 @@ sources:
 | Samuel Ellis | Mike Wallace |
 | William | Foster Davis |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -84,6 +272,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Frances Robinson |
 | stage manager | Harry Davis |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -91,17 +283,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to mr. fox | Margery Quitzau |
 | playwright | Harry Kurnitz |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Reclining Figure](https://en.wikipedia.org/wiki/Reclining_Figure) (CC BY-SA).

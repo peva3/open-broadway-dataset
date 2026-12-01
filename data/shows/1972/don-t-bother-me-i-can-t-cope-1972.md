@@ -1,30 +1,239 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4291"
 title: "Don't Bother Me, I Can't Cope"
 slug: "don-t-bother-me-i-can-t-cope-1972"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1972-04-19"
-closing_date: "1974-10-27"
-preview_date: null
-performances: 1065
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Playhouse Theatre"
-  city: "New York"
-  id: "5301"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1972-04-19"
+  closing: "1974-10-27"
+counts:
+  previews: null
+  performances: 1065
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Playhouse Theatre"
+      city: "New York"
+      start: "1972-04-19"
+      end: "1974-10-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Alberta Bradford"
+      person_id: "2297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Alex Bradford"
+      person_id: "2459"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Arnold Wilkerson"
+      person_id: "6758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ben Harney"
+      person_id: "9203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bobby Hill"
+      person_id: "12290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Charles Campbell"
+      person_id: "16044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "\"ii\" Charles Campbell"
+      person_id: "16046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Gerald G Francis"
+      person_id: "39873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Hope Clarke"
+      person_id: "47230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Leona Johnson"
+      person_id: "66305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Marie Thomas"
+      person_id: "73720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Micki Grant"
+      person_id: "79504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Thommie Bush"
+      person_id: "104831"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Micki Grant"
+      person_id: "79504"
+    - department: "direction"
+      role: "choreographer"
+      name: "George Faison"
+      person_id: "38704"
+    - department: "direction"
+      role: "director"
+      name: "Vinnette Carroll"
+      person_id: "107510"
+    - department: "design"
+      role: "lighting designer"
+      name: "B J Sammler"
+      person_id: "7935"
+    - department: "design"
+      role: "costume designer"
+      name: "Edna Watson"
+      person_id: "27578"
+    - department: "design"
+      role: "scenic designer"
+      name: "Richard A Miller"
+      person_id: "92452"
+  producers:
+    - role: "producer"
+      name: "Edward Padula"
+      person_id: "28192"
+    - role: "associate producer"
+      name: "Gordon Gray Jr."
+      person_id: "41283"
+  crew:
+    - role: "stage manager"
+      name: "Robert Moeser"
+      person_id: "94557"
+  orchestra:
+    - instrument: "drums"
+      performer: "Herb Lovell"
+      person_id: "46494"
+      chair: null
+    - instrument: "bass"
+      performer: "John Lucien"
+      person_id: "58007"
+      chair: null
+    - instrument: "guitar and flute"
+      performer: "Rudy Stevenson"
+      person_id: "96827"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Don't Bother Me, I Can't Cope"
+  url: "https://en.wikipedia.org/wiki/Don%27t_Bother_Me%2C_I_Can%27t_Cope"
+  pageid: 9129295
+  match_score: 4
+  summary: "Don't Bother Me, I Can't Cope is a musical revue first staged in 1971 with music, lyrics and book by Micki Grant. It was originally produced by Edward Padula."
+  plot: null
+  awards_text: "Outer Critics Circle Award, best musical, 1972\nDrama Desk Award for Outstanding Performance (Grant)\nDrama Desk Award for Most Promising Lyricist\nObie Award for Best Actor in a Musical (Bradford)\nGrammy Award for Best Score from an Original Cast Show Album (Grant & Ragavoy)\nLos Angeles Drama Critics Circle Award, Distinguished Direction, 1972 (Carroll)\nLos Angeles Drama Critics Circle Award, Distinguished Performance (Kelly)\nLos Angeles Drama Critics Circle Award, Distinguished Choreography (Claude Thompson)\nLos Angeles Drama Critics Circle Award, Distinguished Musical Direction and Arranging (H.B. Barnum)\nnominee, Tony Award for Best Musical, 1973\nnominee, Tony Award for Best Book of a Musical\nnominee, Tony Award for Best Original Score\nnominee, Tony Award for Best Direction of a Musical"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Don't Bother Me, I Can't Cope
 
 *Original musical · opened 19 April 1972 at the Playhouse Theatre, New York*
+
+## Summary
+
+Don't Bother Me, I Can't Cope is a musical revue first staged in 1971 with music, lyrics and book by Micki Grant. It was originally produced by Edward Padula.
 
 ## Run
 
@@ -34,18 +243,38 @@ sources:
 | Previewed from | — |
 | Closed | 1974-10-27 |
 | Performances | 1,065 |
-| Theatre | Playhouse Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Playhouse Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Dancer | Ben Harney, Gerald G Francis, Leona Johnson, Thommie Bush |
-| Performer | "ii" Charles Campbell, Alberta Bradford, Alex Bradford, Arnold Wilkerson, Bobby Hill, Hope Clarke, Micki Grant |
-| Singer | Charles Campbell, Marie Thomas |
+| Dancer | Thommie Bush |
+| Dancer | Gerald G Francis |
+| Dancer | Leona Johnson |
+| Dancer | Ben Harney |
+| Performer | Bobby Hill |
+| Performer | "ii" Charles Campbell |
+| Performer | Alberta Bradford |
+| Performer | Alex Bradford |
+| Performer | Hope Clarke |
+| Performer | Arnold Wilkerson |
+| Performer | Micki Grant |
+| Singer | Charles Campbell |
+| Singer | Marie Thomas |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -98,16 +327,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | lighting supervisor | Ken Billington |
 | production supervisor | Sam Ellis |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Don't Bother Me, I Can't Cope](https://en.wikipedia.org/wiki/Don%27t_Bother_Me%2C_I_Can%27t_Cope) (CC BY-SA).

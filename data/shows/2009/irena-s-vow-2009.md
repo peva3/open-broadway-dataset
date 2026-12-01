@@ -1,30 +1,342 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324610"
 title: "Irena's Vow"
 slug: "irena-s-vow-2009"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2009-03-29"
-closing_date: "2009-06-28"
-preview_date: null
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Walter Kerr Theatre"
-  city: "New York"
-  id: "5537"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2009-03-29"
+  closing: "2009-06-28"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Walter Kerr Theatre"
+      city: "New York"
+      start: "2009-03-29"
+      end: "2009-06-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Fanka Silberman"
+      performer: "Heather Kenzie"
+      person_id: "44867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sturmbannführer Rokita"
+      performer: "John Stanisci"
+      person_id: "58594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polish Worker"
+      performer: "Kevin O'Donnell"
+      person_id: "63688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gene Silvers"
+      performer: "Lazar Hallar"
+      person_id: "65429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ida Hallar"
+      performer: "Maja Wampuszyc"
+      person_id: "71720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schultz"
+      performer: "Paul O'Brien"
+      person_id: "87881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor of Jerusalem"
+      performer: "Peter Reznikoff"
+      person_id: "89398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rokita's Secretary"
+      performer: "Sandi Carroll"
+      person_id: "98450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polish Worker"
+      performer: "Scott Klavan"
+      person_id: "99006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schultz"
+      performer: "Steven Hauck"
+      person_id: "101658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Rugemer"
+      performer: "Thomas Ryan"
+      person_id: "104736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irena Gut Opdyke"
+      performer: "Tina Benko"
+      person_id: "105120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irena Gut Opdyke"
+      performer: "Tovah Feldshuh"
+      person_id: "106033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanka Silberman"
+      performer: "Tracee Chimo"
+      person_id: "106042"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant director"
+      name: "Katherine Heberling"
+      person_id: "62279"
+    - department: "direction"
+      role: "director"
+      name: "Michael Parva"
+      person_id: "79048"
+    - department: "design"
+      role: "projection designer"
+      name: "Alex Koch"
+      person_id: "2506"
+    - department: "design"
+      role: "costume designer"
+      name: "Astrid Brucker"
+      person_id: "7518"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Cory Pattak"
+      person_id: "19858"
+    - department: "design"
+      role: "lighting designer"
+      name: "David Castaneda"
+      person_id: "21608"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Jen Price"
+      person_id: "54396"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Josh Liebert"
+      person_id: "60312"
+    - department: "design"
+      role: "scenic designer"
+      name: "Kevin Judge"
+      person_id: "63652"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Leah Loukas"
+      person_id: "65503"
+    - department: "design"
+      role: "sound designer"
+      name: "Quentin Chiappetta"
+      person_id: "90587"
+  producers:
+    - role: "producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "associate producer"
+      name: "Roz Goldberg"
+      person_id: "96687"
+    - role: "producer (original)"
+      name: "The Road Company"
+      person_id: "103897"
+  crew:
+    - role: "production stage manager"
+      name: "\"ii\" Alan Fox"
+      person_id: "1817"
+    - role: "stage manager"
+      name: "Michael Joseph Ormond"
+      person_id: "78822"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2009-03-15"
+  last_week: "2009-06-28"
+  weeks: 16
+  total_gross: 3070112
+  total_attendance: 64931
+  total_performances: 105
+  average_ticket: 47.28
+  average_capacity_pct: 53.6
+  best_week: "2009-06-28"
+  best_week_gross: 337100
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2009-03-15"
+      gross: 185991
+      attendance: 4093
+      capacity_pct: 54.03
+      performances: 0
+    - week: "2009-03-22"
+      gross: 206040
+      attendance: 4684
+      capacity_pct: 61.83
+      performances: 0
+    - week: "2009-03-29"
+      gross: 181727
+      attendance: 4033
+      capacity_pct: 53.23
+      performances: 1
+    - week: "2009-04-05"
+      gross: 173075
+      attendance: 3402
+      capacity_pct: 44.9
+      performances: 8
+    - week: "2009-04-12"
+      gross: 145123
+      attendance: 2687
+      capacity_pct: 35.47
+      performances: 8
+    - week: "2009-04-19"
+      gross: 196244
+      attendance: 3923
+      capacity_pct: 51.78
+      performances: 8
+    - week: "2009-04-26"
+      gross: 195899
+      attendance: 3907
+      capacity_pct: 51.57
+      performances: 8
+    - week: "2009-05-03"
+      gross: 154507
+      attendance: 2891
+      capacity_pct: 38.16
+      performances: 8
+    - week: "2009-05-10"
+      gross: 185289
+      attendance: 3562
+      capacity_pct: 47.02
+      performances: 8
+    - week: "2009-05-17"
+      gross: 188725
+      attendance: 3532
+      capacity_pct: 46.62
+      performances: 8
+    - week: "2009-05-24"
+      gross: 177701
+      attendance: 3499
+      capacity_pct: 46.19
+      performances: 8
+    - week: "2009-05-31"
+      gross: 177069
+      attendance: 3887
+      capacity_pct: 51.31
+      performances: 8
+    - week: "2009-06-07"
+      gross: 174388
+      attendance: 4184
+      capacity_pct: 55.23
+      performances: 8
+    - week: "2009-06-14"
+      gross: 196234
+      attendance: 4738
+      capacity_pct: 62.54
+      performances: 8
+    - week: "2009-06-21"
+      gross: 195000
+      attendance: 5287
+      capacity_pct: 69.79
+      performances: 8
+    - week: "2009-06-28"
+      gross: 337100
+      attendance: 6622
+      capacity_pct: 87.41
+      performances: 8
+wikipedia:
+  title: "Irena's Vow"
+  url: "https://en.wikipedia.org/wiki/Irena%27s_Vow"
+  pageid: 22352779
+  match_score: 7
+  summary: "Irena's Vow is a Broadway play recounting the story of Irena Gut, a Polish nurse who, at the risk of her life, saved twelve Jews during World War II in German-occupied Poland.\nBased on the book In My Hands by Irene Gut Opdyke published in 1999."
+  plot: "After Poland was invaded by Germany and the Soviet Union in September 1939, Irena Gut, a 19 year old Polish Catholic nurse at the outbreak of World War II, was captured by the Soviet Army. After escaping, she was caught in a German roundup to be used as a slave laborer.\nEventually she became the housekeeper to a German army major. After she witnessed the gruesome fate of Jews in German-occupied Poland, Gut resolved at the risk of her life to conceal a dozen Jews threatened by the German Holocaust extermination program. The penalty that the Germans imposed on any Pole found to be harboring or otherwise aiding Jews was death.\nOne day Gut's employer discovered that she was concealing Jews in his house. Gut begged him to spare them; he agreed to, and never betrayed them or her. Gut became the German officer's mistress. Before the Red Army arrived, she fled with the people that she was protecting into the forest. After the war, suspected falsely by some of having collaborated with the Germans, she emigrated to the United States."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Irena's Vow
 
 *Original play · opened 29 March 2009 at the Walter Kerr Theatre, New York*
+
+## Summary
+
+Irena's Vow is a Broadway play recounting the story of Irena Gut, a Polish nurse who, at the risk of her life, saved twelve Jews during World War II in German-occupied Poland.
+Based on the book In My Hands by Irene Gut Opdyke published in 1999.
 
 ## Run
 
@@ -34,25 +346,43 @@ sources:
 | Previewed from | — |
 | Closed | 2009-06-28 |
 | Performances | unknown |
-| Theatre | Walter Kerr Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Walter Kerr Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Fanka Silberman | Heather Kenzie, Tracee Chimo |
+| Fanka Silberman | Tracee Chimo |
+| Fanka Silberman | Heather Kenzie |
 | Gene Silvers | Lazar Hallar |
 | Ida Hallar | Maja Wampuszyc |
-| Irena Gut Opdyke | Tina Benko, Tovah Feldshuh |
+| Irena Gut Opdyke | Tina Benko |
+| Irena Gut Opdyke | Tovah Feldshuh |
 | Major Rugemer | Thomas Ryan |
 | Mayor of Jerusalem | Peter Reznikoff |
-| Polish Worker | Kevin O'Donnell, Scott Klavan |
+| Polish Worker | Kevin O'Donnell |
+| Polish Worker | Scott Klavan |
 | Rokita's Secretary | Sandi Carroll |
-| Schultz | Paul O'Brien, Steven Hauck |
+| Schultz | Steven Hauck |
+| Schultz | Paul O'Brien |
 | Sturmbannführer Rokita | John Stanisci |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -94,6 +424,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | "ii" Alan Fox |
 | stage manager | Michael Joseph Ormond |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -102,18 +436,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Patrick Sullivan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 16 |
+| First report | 2009-03-15 |
+| Last report | 2009-06-28 |
+| Total gross | $3,070,112 |
+| Paid attendance | 64,931 |
+| Reported performances | 105 |
+| Average ticket | $47.28 |
+| Average capacity | 53.6% |
+| Best week | 2009-06-28 · $337,100 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+After Poland was invaded by Germany and the Soviet Union in September 1939, Irena Gut, a 19 year old Polish Catholic nurse at the outbreak of World War II, was captured by the Soviet Army. After escaping, she was caught in a German roundup to be used as a slave laborer.
+Eventually she became the housekeeper to a German army major. After she witnessed the gruesome fate of Jews in German-occupied Poland, Gut resolved at the risk of her life to conceal a dozen Jews threatened by the German Holocaust extermination program. The penalty that the Germans imposed on any Pole found to be harboring or otherwise aiding Jews was death.
+One day Gut's employer discovered that she was concealing Jews in his house. Gut begged him to spare them; he agreed to, and never betrayed them or her. Gut became the German officer's mistress. Before the Red Army arrived, she fled with the people that she was protecting into the forest. After the war, suspected falsely by some of having collaborated with the Germans, she emigrated to the United States.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Irena's Vow](https://en.wikipedia.org/wiki/Irena%27s_Vow) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

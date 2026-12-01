@@ -1,30 +1,582 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-331203"
 title: "The Color Purple"
 slug: "the-color-purple-2015"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "2015-12-10"
-closing_date: "2017-01-08"
-preview_date: "2015-11-10"
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Bernard B. Jacobs Theatre"
-  city: "New York"
-  id: "5934"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: "2015-11-10"
+  opening: "2015-12-10"
+  closing: "2017-01-08"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Bernard B. Jacobs Theatre"
+      city: "New York"
+      start: "2015-12-10"
+      end: "2017-01-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Adrianna Hicks"
+      person_id: "1190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Akron Watson"
+      person_id: "1529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grady"
+      performer: "Antoine L Smith"
+      person_id: "6292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bre Jackson"
+      person_id: "12694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carla R Stewart"
+      person_id: "14435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Church Lady"
+      performer: "Carrie Compere"
+      person_id: "15089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Celie"
+      performer: "Cynthia Erivo"
+      person_id: "20198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sofia"
+      performer: "Danielle Brooks"
+      person_id: "21111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dwayne Clark"
+      person_id: "25961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Grasan Kingsberry"
+      person_id: "41843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mister"
+      performer: "Isaiah Johnson"
+      person_id: "49016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shug Avery"
+      performer: "Jennifer Hudson"
+      person_id: "54545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nettie"
+      performer: "Joaquina Kalukango"
+      person_id: "56153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ken Robinson"
+      person_id: "63224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kevyn Morrow"
+      person_id: "63734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harpo"
+      performer: "Kyle Scatliffe"
+      person_id: "64277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Preacher"
+      performer: "Lawrence Clayton"
+      person_id: "65270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Squeak"
+      performer: "Patrice Covington"
+      person_id: "86904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Phoenix Best"
+      person_id: "89985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rema Webb"
+      person_id: "92100"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Allee Willis"
+      person_id: "3733"
+    - department: "music"
+      role: "orchestrator"
+      name: "Joseph Joubert"
+      person_id: "59705"
+    - department: "direction"
+      role: "producer (artistic director, the menier chocolate factory)"
+      name: "David Babani"
+      person_id: "21513"
+    - department: "direction"
+      role: "director, musical staging, scenic designer"
+      name: "John Doyle"
+      person_id: "57301"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "sound designer"
+      name: "Gregory Clarke"
+      person_id: "41954"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jane Cox"
+      person_id: "52524"
+  producers:
+    - role: "producer"
+      name: "Adam Zotovich"
+      person_id: "841"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2015-11-15"
+  last_week: "2017-01-08"
+  weeks: 61
+  total_gross: 44725885
+  total_attendance: 449309
+  total_performances: 450
+  average_ticket: 99.54
+  average_capacity_pct: 88.5
+  best_week: "2017-01-08"
+  best_week_gross: 1173670
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2015-11-15"
+      gross: 690820
+      attendance: 6186
+      capacity_pct: 98.1
+      performances: 0
+    - week: "2015-11-22"
+      gross: 691926
+      attendance: 6907
+      capacity_pct: 93.88
+      performances: 0
+    - week: "2015-11-29"
+      gross: 736425
+      attendance: 7451
+      capacity_pct: 88.62
+      performances: 0
+    - week: "2015-12-06"
+      gross: 738958
+      attendance: 7275
+      capacity_pct: 86.52
+      performances: 0
+    - week: "2015-12-13"
+      gross: 696030
+      attendance: 8370
+      capacity_pct: 99.55
+      performances: 4
+    - week: "2015-12-20"
+      gross: 854716
+      attendance: 8172
+      capacity_pct: 97.19
+      performances: 8
+    - week: "2015-12-27"
+      gross: 1008774
+      attendance: 8291
+      capacity_pct: 98.61
+      performances: 8
+    - week: "2016-01-03"
+      gross: 1003357
+      attendance: 8247
+      capacity_pct: 98.09
+      performances: 8
+    - week: "2016-01-10"
+      gross: 787187
+      attendance: 7115
+      capacity_pct: 84.62
+      performances: 8
+    - week: "2016-01-17"
+      gross: 889126
+      attendance: 7989
+      capacity_pct: 95.02
+      performances: 8
+    - week: "2016-01-24"
+      gross: 549932
+      attendance: 5697
+      capacity_pct: 90.34
+      performances: 6
+    - week: "2016-01-31"
+      gross: 813709
+      attendance: 8118
+      capacity_pct: 96.55
+      performances: 8
+    - week: "2016-02-07"
+      gross: 815646
+      attendance: 8253
+      capacity_pct: 98.16
+      performances: 8
+    - week: "2016-02-14"
+      gross: 905094
+      attendance: 8078
+      capacity_pct: 96.08
+      performances: 8
+    - week: "2016-02-21"
+      gross: 832786
+      attendance: 7942
+      capacity_pct: 94.46
+      performances: 8
+    - week: "2016-02-28"
+      gross: 751468
+      attendance: 7359
+      capacity_pct: 87.52
+      performances: 8
+    - week: "2016-03-06"
+      gross: 722487
+      attendance: 7039
+      capacity_pct: 83.72
+      performances: 8
+    - week: "2016-03-13"
+      gross: 742915
+      attendance: 7168
+      capacity_pct: 85.25
+      performances: 8
+    - week: "2016-03-20"
+      gross: 768846
+      attendance: 7439
+      capacity_pct: 88.48
+      performances: 8
+    - week: "2016-03-27"
+      gross: 819291
+      attendance: 7668
+      capacity_pct: 91.2
+      performances: 8
+    - week: "2016-04-03"
+      gross: 757239
+      attendance: 7549
+      capacity_pct: 89.78
+      performances: 8
+    - week: "2016-04-10"
+      gross: 694144
+      attendance: 6832
+      capacity_pct: 81.26
+      performances: 8
+    - week: "2016-04-17"
+      gross: 696493
+      attendance: 6752
+      capacity_pct: 80.3
+      performances: 8
+    - week: "2016-04-24"
+      gross: 769764
+      attendance: 7306
+      capacity_pct: 86.89
+      performances: 8
+    - week: "2016-05-01"
+      gross: 879248
+      attendance: 8245
+      capacity_pct: 98.06
+      performances: 8
+    - week: "2016-05-08"
+      gross: 967351
+      attendance: 8330
+      capacity_pct: 99.07
+      performances: 8
+    - week: "2016-05-15"
+      gross: 604552
+      attendance: 6976
+      capacity_pct: 82.97
+      performances: 8
+    - week: "2016-05-22"
+      gross: 661166
+      attendance: 7664
+      capacity_pct: 91.15
+      performances: 8
+    - week: "2016-05-29"
+      gross: 615210
+      attendance: 7002
+      capacity_pct: 83.28
+      performances: 8
+    - week: "2016-06-05"
+      gross: 578874
+      attendance: 6837
+      capacity_pct: 81.32
+      performances: 8
+    - week: "2016-06-12"
+      gross: 672299
+      attendance: 7342
+      capacity_pct: 87.32
+      performances: 8
+    - week: "2016-06-19"
+      gross: 560484
+      attendance: 6459
+      capacity_pct: 76.82
+      performances: 8
+    - week: "2016-06-26"
+      gross: 799020
+      attendance: 8209
+      capacity_pct: 97.63
+      performances: 8
+    - week: "2016-07-03"
+      gross: 764798
+      attendance: 8009
+      capacity_pct: 95.25
+      performances: 8
+    - week: "2016-07-10"
+      gross: 689987
+      attendance: 7331
+      capacity_pct: 87.19
+      performances: 8
+    - week: "2016-07-17"
+      gross: 790483
+      attendance: 8090
+      capacity_pct: 96.22
+      performances: 8
+    - week: "2016-07-24"
+      gross: 789875
+      attendance: 8123
+      capacity_pct: 96.61
+      performances: 8
+    - week: "2016-07-31"
+      gross: 777695
+      attendance: 7913
+      capacity_pct: 94.11
+      performances: 8
+    - week: "2016-08-07"
+      gross: 755553
+      attendance: 7774
+      capacity_pct: 92.46
+      performances: 8
+    - week: "2016-08-14"
+      gross: 718399
+      attendance: 7367
+      capacity_pct: 87.62
+      performances: 8
+    - week: "2016-08-21"
+      gross: 609637
+      attendance: 6332
+      capacity_pct: 75.31
+      performances: 8
+    - week: "2016-08-28"
+      gross: 649028
+      attendance: 6906
+      capacity_pct: 82.14
+      performances: 8
+    - week: "2016-09-04"
+      gross: 686701
+      attendance: 7636
+      capacity_pct: 90.82
+      performances: 8
+    - week: "2016-09-11"
+      gross: 642455
+      attendance: 7403
+      capacity_pct: 88.05
+      performances: 8
+    - week: "2016-09-18"
+      gross: 735520
+      attendance: 8170
+      capacity_pct: 97.17
+      performances: 8
+    - week: "2016-09-25"
+      gross: 676184
+      attendance: 7149
+      capacity_pct: 85.03
+      performances: 8
+    - week: "2016-10-02"
+      gross: 656070
+      attendance: 7116
+      capacity_pct: 84.63
+      performances: 8
+    - week: "2016-10-09"
+      gross: 655311
+      attendance: 6990
+      capacity_pct: 83.14
+      performances: 8
+    - week: "2016-10-16"
+      gross: 645797
+      attendance: 7034
+      capacity_pct: 83.66
+      performances: 8
+    - week: "2016-10-23"
+      gross: 670336
+      attendance: 7277
+      capacity_pct: 86.55
+      performances: 8
+    - week: "2016-10-30"
+      gross: 614642
+      attendance: 6806
+      capacity_pct: 80.95
+      performances: 8
+    - week: "2016-11-06"
+      gross: 528795
+      attendance: 6162
+      capacity_pct: 73.29
+      performances: 8
+    - week: "2016-11-13"
+      gross: 695668
+      attendance: 7306
+      capacity_pct: 86.89
+      performances: 8
+    - week: "2016-11-20"
+      gross: 396146
+      attendance: 5265
+      capacity_pct: 62.62
+      performances: 8
+    - week: "2016-11-27"
+      gross: 599538
+      attendance: 6136
+      capacity_pct: 72.98
+      performances: 8
+    - week: "2016-12-04"
+      gross: 592926
+      attendance: 6535
+      capacity_pct: 77.72
+      performances: 8
+    - week: "2016-12-11"
+      gross: 672748
+      attendance: 7251
+      capacity_pct: 86.24
+      performances: 8
+    - week: "2016-12-18"
+      gross: 688501
+      attendance: 7075
+      capacity_pct: 84.15
+      performances: 8
+    - week: "2016-12-25"
+      gross: 601995
+      attendance: 6162
+      capacity_pct: 83.76
+      performances: 7
+    - week: "2017-01-01"
+      gross: 1172090
+      attendance: 9192
+      capacity_pct: 97.18
+      performances: 9
+    - week: "2017-01-08"
+      gross: 1173670
+      attendance: 8532
+      capacity_pct: 101.47
+      performances: 8
+wikipedia:
+  title: "The Color Purple (musical)"
+  url: "https://en.wikipedia.org/wiki/The_Color_Purple_%28musical%29"
+  pageid: 7511653
+  match_score: 13
+  summary: "The Color Purple is a musical with music and lyrics by Brenda Russell, Allee Willis, and Stephen Bray, and book by Marsha Norman. Based on the 1982 novel The Color Purple by Alice Walker and its 1985 film adaptation, the musical follows the journey of Celie, an African American woman in the American South from the early to mid-20th century.\nThe original Broadway production ran from 2005 to 2008, earning eleven Tony Award nominations in 2006. An enthusiastically acclaimed Broadway revival opened in late 2015 and ran through early 2017, winning two 2016 Tony Awards—including Best Revival of a Musical.\nA film adaptation of the musical was released on December 25, 2023."
+  plot: "On a Sunday morning in 1909, fourteen-year-old Celie – who has had one child by her father Alphonso and is now pregnant with her second – plays a clapping game with her younger sister Nettie (\"Huckleberry Pie\"). While attending services with the other members of their rural Georgia community, Celie goes into labor and is dragged out of the church as the congregation quietly looks on (\"Mysterious Ways\"). After Celie gives birth to a son, her father takes the child away and bluntly tells her he is going to get rid of it like the last one. Celie quietly says goodbye to her newborn and asks God for a sign (\"Somebody Gonna Love You\").\nFour years later, local farmer and widower Albert \"Mister\" Johnson approaches Alphonso and asks permission to marry one of his daughters. Alphonso agrees, offering him Celie, instead of Nettie, and throwing a cow into the bargain. Although the girls promise never to be separated, Celie goes with Mister to save Nettie's dreams of becoming a teacher (\"Our Prayer\"). The local Church Ladies cluck their approval (\"That Fine Mister\") while Mister's field hands introduce Celie to a life of hard work (\"Big Dog\").\nOne day, Nettie arrives, explaining that she is tired of Alphonso's lecherous attentions and asking if she can stay. Mister agrees, but later attacks Nettie while she is walking to school. She fights back, prompting Mister to kick her out (\"Mister / Nettie\"). Celie protests, but Mister swears they will never see each other again. As she leaves Mister's property, Nettie promises to write to Celie. But when she goes to the mailbox the next day, Mister slams the mailbox shut, threatening to kill her if he ever sees her touch it (\"Lily of the Field\").\nIn 1920, Mister's son Harpo brings home Sofia, a strong-willed woman whom he later marries (\"Dear God - Sofia\"). When he complains that he is tired of Sofia bossing him around, Mister and Celie tell him the only way to get her to listen is to beat her. Harpo attempts to do so but ends up being beaten by Sofia (\"A Tree Named Sofia\"). After confronting Celie, Sofia learns the extent of Mister's cruelty and tells Celie to stand up for herself before leaving home to spend time with her sisters (\"Hell No!\").\nHarpo decides to turn his house into a juke joint and engages in an affair with a waitress named Squeak, who moves in with him (\"Brown Betty\"). Sometime later, the community prepares for the arrival of jazz singer Shug Avery, who is revealed to be Mister's longtime lover (\"Shug Avery Comin' to Town\"). But when Shug arrives with her band, she is in such bad shape that Celie nurses her back to health despite local disapproval (\"All We've Got to Say\").\nWhile tailoring a dress for Shug's debut, Celie experiences feelings of warmth and tenderness for the first time (\"Dear God - Shug\"). Shug, meanwhile, learns more about Celie's relationship with Mister and encourages her to find her inner strength (\"Too Beautiful for Words\"').\nThat night, at Harpo's Juke Joint, Shug brings down the house with a raucous blues number (\"Push Da Button\"). Sofia arrives with her new boyfriend Buster and dances with Harpo, prompting Squeak to pick a fight with her (\"Uh-Oh!\"). The fight eventually escalates into a bar brawl, prompting Shug and Celie to escape.\nAfter returning to Mister's house, Shug and Celie explore their newfound relationship (\"What About Love?\"). Shug uncovers several letters for Celie that have come from Africa. Celie recognizes Nettie's handwriting and realizes her sister is alive (\"Act I Finale\").\n\nWhile reading the letters that Mister has hidden from her, Celie learns Nettie is in Africa and is living with the missionary family that adopted her children (\"African Homeland\"). In Georgia, Sofia is arrested for assaulting the mayor after refusing to work for his wife. When Celie goes to visit her, she learns Sofia will serve out her sentence in the Mayor's custody.\nIn 1932, Shug brings her lover Grady over for Easter. After learning the extent of Celie's anger …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Color Purple
 
 *Revival musical · opened 10 December 2015 at the Bernard B. Jacobs Theatre, New York*
+
+## Summary
+
+The Color Purple is a musical with music and lyrics by Brenda Russell, Allee Willis, and Stephen Bray, and book by Marsha Norman. Based on the 1982 novel The Color Purple by Alice Walker and its 1985 film adaptation, the musical follows the journey of Celie, an African American woman in the American South from the early to mid-20th century.
+The original Broadway production ran from 2005 to 2008, earning eleven Tony Award nominations in 2006. An enthusiastically acclaimed Broadway revival opened in late 2015 and ran through early 2017, winning two 2016 Tony Awards—including Best Revival of a Musical.
+A film adaptation of the musical was released on December 25, 2023.
 
 ## Run
 
@@ -34,8 +586,14 @@ sources:
 | Previewed from | 2015-11-10 |
 | Closed | 2017-01-08 |
 | Performances | unknown |
-| Theatre | Bernard B. Jacobs Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Bernard B. Jacobs Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,18 +601,30 @@ sources:
 | --- | --- |
 | Celie | Cynthia Erivo |
 | Church Lady | Carrie Compere |
-| Ensemble | Akron Watson, Bre Jackson, Carla R Stewart, Dwayne Clark, Grasan Kingsberry, Kevyn Morrow, Rema Webb |
+| Ensemble | Bre Jackson |
+| Ensemble | Carla R Stewart |
+| Ensemble | Akron Watson |
+| Ensemble | Dwayne Clark |
+| Ensemble | Grasan Kingsberry |
+| Ensemble | Kevyn Morrow |
+| Ensemble | Rema Webb |
 | Grady | Antoine L Smith |
 | Harpo | Kyle Scatliffe |
 | Mister | Isaiah Johnson |
 | Nettie | Joaquina Kalukango |
-| Performer | Adrianna Hicks, Ken Robinson, Phoenix Best |
+| Performer | Adrianna Hicks |
+| Performer | Ken Robinson |
+| Performer | Phoenix Best |
 | Preacher | Lawrence Clayton |
 | Shug Avery | Jennifer Hudson |
 | Sofia | Danielle Brooks |
 | Squeak | Patrice Covington |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -85,6 +655,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general manager | Bespoke Theatricals |
 | producer | Adam Zotovich |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -93,18 +671,57 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on motion picture) | Amblin Entertainment Inc |
 | source material (based on novel) | Alice Walker |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 61 |
+| First report | 2015-11-15 |
+| Last report | 2017-01-08 |
+| Total gross | $44,725,885 |
+| Paid attendance | 449,309 |
+| Reported performances | 450 |
+| Average ticket | $99.54 |
+| Average capacity | 88.5% |
+| Best week | 2017-01-08 · $1,173,670 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+On a Sunday morning in 1909, fourteen-year-old Celie – who has had one child by her father Alphonso and is now pregnant with her second – plays a clapping game with her younger sister Nettie ("Huckleberry Pie"). While attending services with the other members of their rural Georgia community, Celie goes into labor and is dragged out of the church as the congregation quietly looks on ("Mysterious Ways"). After Celie gives birth to a son, her father takes the child away and bluntly tells her he is going to get rid of it like the last one. Celie quietly says goodbye to her newborn and asks God for a sign ("Somebody Gonna Love You").
+Four years later, local farmer and widower Albert "Mister" Johnson approaches Alphonso and asks permission to marry one of his daughters. Alphonso agrees, offering him Celie, instead of Nettie, and throwing a cow into the bargain. Although the girls promise never to be separated, Celie goes with Mister to save Nettie's dreams of becoming a teacher ("Our Prayer"). The local Church Ladies cluck their approval ("That Fine Mister") while Mister's field hands introduce Celie to a life of hard work ("Big Dog").
+One day, Nettie arrives, explaining that she is tired of Alphonso's lecherous attentions and asking if she can stay. Mister agrees, but later attacks Nettie while she is walking to school. She fights back, prompting Mister to kick her out ("Mister / Nettie"). Celie protests, but Mister swears they will never see each other again. As she leaves Mister's property, Nettie promises to write to Celie. But when she goes to the mailbox the next day, Mister slams the mailbox shut, threatening to kill her if he ever sees her touch it ("Lily of the Field").
+In 1920, Mister's son Harpo brings home Sofia, a strong-willed woman whom he later marries ("Dear God - Sofia"). When he complains that he is tired of Sofia bossing him around, Mister and Celie tell him the only way to get her to listen is to beat her. Harpo attempts to do so but ends up being beaten by Sofia ("A Tree Named Sofia"). After confronting Celie, Sofia learns the extent of Mister's cruelty and tells Celie to stand up for herself before leaving home to spend time with her sisters ("Hell No!").
+Harpo decides to turn his house into a juke joint and engages in an affair with a waitress named Squeak, who moves in with him ("Brown Betty"). Sometime later, the community prepares for the arrival of jazz singer Shug Avery, who is revealed to be Mister's longtime lover ("Shug Avery Comin' to Town"). But when Shug arrives with her band, she is in such bad shape that Celie nurses her back to health despite local disapproval ("All We've Got to Say").
+While tailoring a dress for Shug's debut, Celie experiences feelings of warmth and tenderness for the first time ("Dear God - Shug"). Shug, meanwhile, learns more about Celie's relationship with Mister and encourages her to find her inner strength ("Too Beautiful for Words"').
+That night, at Harpo's Juke Joint, Shug brings down the house with a raucous blues number ("Push Da Button"). Sofia arrives with her new boyfriend Buster and dances with Harpo, prompting Squeak to pick a fight with her ("Uh-Oh!"). The fight eventually escalates into a bar brawl, prompting Shug and Celie to escape.
+After returning to Mister's house, Shug and Celie explore their newfound relationship ("What About Love?"). Shug uncovers several letters for Celie that have come from Africa. Celie recognizes Nettie's handwriting and realizes her sister is alive ("Act I Finale").
+
+While reading the letters that Mister has hidden from her, Celie learns Nettie is in Africa and is living with the missionary family that adopted her children ("African Homeland"). In Georgia, Sofia is arrested for assaulting the mayor after refusing to work for his wife. When Celie goes to visit her, she learns Sofia will serve out her sentence in the Mayor's custody.
+In 1932, Shug brings her lover Grady over for Easter. After learning the extent of Celie's anger …
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Color Purple (musical)](https://en.wikipedia.org/wiki/The_Color_Purple_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

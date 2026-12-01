@@ -1,25 +1,430 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4640"
 title: "Four Saints in Three Acts"
 slug: "four-saints-in-three-acts-1952"
+aliases: []
 show_type: "opera"
 production_type: "revival"
-opening_date: "1952-04-16"
-closing_date: "1952-04-27"
-preview_date: null
-performances: 15
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1952-04-16"
+  closing: "1952-04-27"
+counts:
+  previews: null
+  performances: 15
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "1952-04-16"
+      end: "1952-04-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Female Saint"
+      performer: "Adelaide Boatner"
+      person_id: "886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corn-mere"
+      performer: "Altonell Hines"
+      person_id: "4065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Arthur Mitchell"
+      person_id: "7192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Theresa II"
+      performer: "Betty Lou Allen"
+      person_id: "10705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Billie Allen"
+      person_id: "11336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Saint"
+      performer: "Billie Daniel"
+      person_id: "11361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Plan"
+      performer: "Calvin Dash"
+      person_id: "14013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Carolyn Jorrin"
+      person_id: "15025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Eustace"
+      performer: "Charles Colman"
+      person_id: "16102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Stephen"
+      performer: "Clyde Turner"
+      person_id: "19227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint"
+      performer: "Curtis Hawkins"
+      person_id: "20132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Chavez"
+      performer: "Dawn Spearman"
+      person_id: "22495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Sara"
+      performer: "Doris Mayes"
+      person_id: "24723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Saint"
+      performer: "Dorothy Ross"
+      person_id: "25361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Ignatius"
+      performer: "Edward Matthews"
+      person_id: "28121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Compere"
+      performer: "Elwood Smith"
+      person_id: "30506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Jan"
+      performer: "George Goodman"
+      person_id: "38794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint"
+      performer: "George Royston"
+      person_id: "39337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Saint"
+      performer: "Gloria Davey"
+      person_id: "41045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Saint"
+      performer: "Gloria Wynder"
+      person_id: "41160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Helen Taitt"
+      person_id: "45630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint"
+      performer: "Hugh Hurd"
+      person_id: "47680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint"
+      performer: "Hugh L Hurd"
+      person_id: "47692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Electra"
+      performer: "Ida Johnson"
+      person_id: "48035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Theresa I"
+      performer: "Inez Matthews"
+      person_id: "48256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint"
+      performer: "James Young"
+      person_id: "52320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint"
+      performer: "Jesse Williams"
+      person_id: "55139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint"
+      performer: "\"ii\" Jesse Williams"
+      person_id: "55141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint"
+      performer: "Kelsey Pharr"
+      person_id: "63123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Cecelia"
+      performer: "Leontyne Price"
+      person_id: "66561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Louis Johnson"
+      person_id: "69140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Saint"
+      performer: "Mac Willaims"
+      person_id: "71166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Saint"
+      performer: "Mae Williams"
+      person_id: "71598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Settlement"
+      performer: "Martha Flowers"
+      person_id: "75079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Saint"
+      performer: "Mary Robbs"
+      person_id: "76214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint"
+      performer: "Nat Wright"
+      person_id: "83764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint"
+      performer: "Ned Wright"
+      person_id: "84073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Saint"
+      performer: "Olga James"
+      person_id: "85752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Chavez"
+      performer: "Rawn Spearman"
+      person_id: "91458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint"
+      performer: "Rayfield du Bard"
+      person_id: "91658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Robert Curtis"
+      person_id: "93944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Saint"
+      performer: "Vera Little"
+      person_id: "106886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Saint"
+      performer: "William Hughes"
+      person_id: "110883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Saint"
+      performer: "Yvonne Cummings"
+      person_id: "112400"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Virgil Thomson"
+      person_id: "107771"
+    - department: "music"
+      role: "musical director"
+      name: "Virgil Thomson"
+      person_id: "107771"
+    - department: "music"
+      role: "musical director (choral)"
+      name: "William Jonson"
+      person_id: "110964"
+    - department: "direction"
+      role: "director (book direction)"
+      name: "Maurice Grosser"
+      person_id: "77157"
+    - department: "direction"
+      role: "choreographer"
+      name: "William Dollar"
+      person_id: "110506"
+    - department: "design"
+      role: "costume designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (in association with)"
+      name: "Ethel Linder Reiner"
+      person_id: "32100"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Four Saints in Three Acts
@@ -34,8 +439,14 @@ sources:
 | Previewed from | — |
 | Closed | 1952-04-27 |
 | Performances | 15 |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,11 +454,38 @@ sources:
 | --- | --- |
 | Compere | Elwood Smith |
 | Corn-mere | Altonell Hines |
-| Dancer | Arthur Mitchell, Billie Allen, Carolyn Jorrin, Helen Taitt, Louis Johnson, Robert Curtis |
-| Female Saint | Adelaide Boatner, Billie Daniel, Dorothy Ross, Gloria Davey, Gloria Wynder, Mac Willaims, Mae Williams, Mary Robbs, Olga James, Vera Little, Yvonne Cummings |
-| Male Saint | "ii" Jesse Williams, Curtis Hawkins, George Royston, Hugh Hurd, Hugh L Hurd, James Young, Jesse Williams, Kelsey Pharr, Nat Wright, Ned Wright, Rayfield du Bard, William Hughes |
+| Dancer | Billie Allen |
+| Dancer | Carolyn Jorrin |
+| Dancer | Helen Taitt |
+| Dancer | Louis Johnson |
+| Dancer | Arthur Mitchell |
+| Dancer | Robert Curtis |
+| Female Saint | Vera Little |
+| Female Saint | Yvonne Cummings |
+| Female Saint | Billie Daniel |
+| Female Saint | Dorothy Ross |
+| Female Saint | Gloria Davey |
+| Female Saint | Gloria Wynder |
+| Female Saint | Mac Willaims |
+| Female Saint | Mae Williams |
+| Female Saint | Mary Robbs |
+| Female Saint | Olga James |
+| Female Saint | Adelaide Boatner |
+| Male Saint | William Hughes |
+| Male Saint | Curtis Hawkins |
+| Male Saint | George Royston |
+| Male Saint | Hugh Hurd |
+| Male Saint | Hugh L Hurd |
+| Male Saint | James Young |
+| Male Saint | Jesse Williams |
+| Male Saint | "ii" Jesse Williams |
+| Male Saint | Kelsey Pharr |
+| Male Saint | Nat Wright |
+| Male Saint | Ned Wright |
+| Male Saint | Rayfield du Bard |
 | St. Cecelia | Leontyne Price |
-| St. Chavez | Dawn Spearman, Rawn Spearman |
+| St. Chavez | Dawn Spearman |
+| St. Chavez | Rawn Spearman |
 | St. Electra | Ida Johnson |
 | St. Eustace | Charles Colman |
 | St. Ignatius | Edward Matthews |
@@ -59,7 +497,11 @@ sources:
 | St. Theresa I | Inez Matthews |
 | St. Theresa II | Betty Lou Allen |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -89,6 +531,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Ethel Linder Reiner |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -96,18 +546,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | costumes (original designs) | Florine Stettheimer |
 | libretto | Gertrude Stein |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

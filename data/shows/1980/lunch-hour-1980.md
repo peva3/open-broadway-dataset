@@ -1,30 +1,178 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323744"
 title: "Lunch Hour"
 slug: "lunch-hour-1980"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1980-11-12"
-closing_date: "1981-06-28"
-preview_date: null
-performances: 262
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1980-11-12"
+  closing: "1981-06-28"
+counts:
+  previews: null
+  performances: 262
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1980-11-12"
+      end: "1981-06-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Peter"
+      performer: "David Rasche"
+      person_id: "22183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carrie"
+      performer: "Gilda Radner"
+      person_id: "40534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leo"
+      performer: "Jack Gilpin"
+      person_id: "50273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leo"
+      performer: "Max Wright"
+      person_id: "77444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oliver"
+      performer: "Sam Waterston"
+      person_id: "98226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nora"
+      performer: "Susan Kellermann"
+      person_id: "102118"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "sound designer"
+      name: "David Murdock"
+      person_id: "22087"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "hair designer"
+      name: "Lyn Quiyou"
+      person_id: "70367"
+    - department: "design"
+      role: "scenic designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+  producers:
+    - role: "producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+  crew:
+    - role: "production stage manager"
+      name: "Nina Seely"
+      person_id: "84976"
+    - role: "stage manager"
+      name: "Wayne Carson"
+      person_id: "109591"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Lunch Hour"
+  url: "https://en.wikipedia.org/wiki/Lunch_Hour"
+  pageid: 38866219
+  match_score: 4
+  summary: "Lunch Hour is a 1962 British romantic comedy drama film directed by James Hill and starring Shirley Anne Field, Robert Stephens and Kay Walsh. Written by John Mortimer based on his 1960 one-act play of the same name, it is about a man and a woman who attempt to conduct their affair during their lunch hour, but are continually interrupted."
+  plot: "A recently graduated art school designer at a wallpaper manufacturing company catches the eye of a married middle manager. They begin a workplace affair during their lunchtime breaks but their attempts to find privacy are continually thwarted.\nThe man eventually locates a small hotel where he books a room for just one hour, but feels the need to invent a hugely complicated tale to tell the hotel manageress about a troubled marriage and a wife travelling down from Scarborough for a heart-to-heart.\nThe still-suspicious hotel manageress continually interrupts the couple and, as the man tells the same story to his would-be lover, she starts to believe the fantasy and sees herself as the stay-at-home wife, ironing the man's shirts, and she starts to have sympathy with the wife. The couple then argue over the woman's imagined life, and when their hour in the hotel ends, they depart separately to return to their work roles. There, the man appears sullen and unhappy, while the woman smiles quietly to herself as she works."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Lunch Hour
 
 *Original play · opened 12 November 1980 at the Ethel Barrymore Theatre, New York*
+
+## Summary
+
+Lunch Hour is a 1962 British romantic comedy drama film directed by James Hill and starring Shirley Anne Field, Robert Stephens and Kay Walsh. Written by John Mortimer based on his 1960 one-act play of the same name, it is about a man and a woman who attempt to conduct their affair during their lunch hour, but are continually interrupted.
 
 ## Run
 
@@ -34,20 +182,35 @@ sources:
 | Previewed from | — |
 | Closed | 1981-06-28 |
 | Performances | 262 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Carrie | Gilda Radner |
-| Leo | Jack Gilpin, Max Wright |
+| Leo | Jack Gilpin |
+| Leo | Max Wright |
 | Nora | Susan Kellermann |
 | Oliver | Sam Waterston |
 | Peter | David Rasche |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,6 +246,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Nina Seely |
 | stage manager | Wayne Carson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -91,17 +258,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A recently graduated art school designer at a wallpaper manufacturing company catches the eye of a married middle manager. They begin a workplace affair during their lunchtime breaks but their attempts to find privacy are continually thwarted.
+The man eventually locates a small hotel where he books a room for just one hour, but feels the need to invent a hugely complicated tale to tell the hotel manageress about a troubled marriage and a wife travelling down from Scarborough for a heart-to-heart.
+The still-suspicious hotel manageress continually interrupts the couple and, as the man tells the same story to his would-be lover, she starts to believe the fantasy and sees herself as the stay-at-home wife, ironing the man's shirts, and she starts to have sympathy with the wife. The couple then argue over the woman's imagined life, and when their hour in the hotel ends, they depart separately to return to their work roles. There, the man appears sullen and unhappy, while the woman smiles quietly to herself as she works.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Lunch Hour](https://en.wikipedia.org/wiki/Lunch_Hour) (CC BY-SA).

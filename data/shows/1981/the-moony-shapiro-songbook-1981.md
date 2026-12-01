@@ -1,25 +1,248 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2878"
 title: "The Moony Shapiro Songbook"
 slug: "the-moony-shapiro-songbook-1981"
+aliases:
+  - "Songbook (London title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1981-05-03"
-closing_date: "1981-05-03"
-preview_date: null
-performances: 1
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1981-05-03"
+  closing: "1981-05-03"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1981-05-03"
+      end: "1981-05-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Astrid Kalmar"
+      performer: "Annie McGreevey"
+      person_id: "6063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Back-up Singer"
+      performer: "Audrey Lavine"
+      person_id: "7627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Back-up Singer"
+      performer: "Brenda Pressley"
+      person_id: "12725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Christopher Chadman"
+      person_id: "18039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Israeli Dancer"
+      performer: "Gary Beach"
+      person_id: "37674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Talking Picture Star"
+      performer: "Jeff Goldblum"
+      person_id: "54177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judy"
+      performer: "Judy Kaye"
+      person_id: "60795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Maureen Moore"
+      person_id: "77080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "March of Time Announcer"
+      performer: "Philip Hoffman"
+      person_id: "89746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Back-Up Singer"
+      performer: "\"ii\" Philip Hoffman"
+      person_id: "89747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Timothy Jerome"
+      person_id: "105071"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator (additional orchestrations)"
+      name: "Arthur Harris"
+      person_id: "7053"
+    - department: "music"
+      role: "musical director"
+      name: "Elman Anderson"
+      person_id: "30138"
+    - department: "music"
+      role: "associate conductor"
+      name: "Irving Joseph"
+      person_id: "48764"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Ray Cook"
+      person_id: "91491"
+    - department: "music"
+      role: "orchestrator"
+      name: "Roy Moore"
+      person_id: "96589"
+    - department: "music"
+      role: "musical supervisor"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Timothy Graphenreed"
+      person_id: "105058"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "George Faison"
+      person_id: "38704"
+    - department: "direction"
+      role: "director"
+      name: "Jonathan Lynn"
+      person_id: "59163"
+    - department: "design"
+      role: "costume designer"
+      name: "Franne Lee"
+      person_id: "36234"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "John Kasarda"
+      person_id: "57861"
+    - department: "design"
+      role: "hair designer"
+      name: "Lyn Quiyou"
+      person_id: "70367"
+    - department: "design"
+      role: "sound designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "scenic designer"
+      name: "Saul Radomsky"
+      person_id: "98873"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "projection designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+  producers:
+    - role: "producer"
+      name: "Stuart Ostrow"
+      person_id: "101861"
+    - role: "producer (in association with)"
+      name: "TAT Communications Company"
+      person_id: "102864"
+  crew:
+    - role: "stage manager"
+      name: "Perry Cline"
+      person_id: "88933"
+    - role: "production stage manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+    - role: "assistant stage manager"
+      name: "Philip Hoffman"
+      person_id: "89746"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Moony Shapiro Songbook
@@ -34,23 +257,36 @@ sources:
 | Previewed from | — |
 | Closed | 1981-05-03 |
 | Performances | 1 |
-| Theatre | Morosco Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Astrid Kalmar | Annie McGreevey |
+| Back-up Singer | Brenda Pressley |
+| Back-up Singer | Audrey Lavine |
 | Back-Up Singer | "ii" Philip Hoffman |
-| Back-up Singer | Audrey Lavine, Brenda Pressley |
 | Israeli Dancer | Gary Beach |
 | Judy | Judy Kaye |
 | March of Time Announcer | Philip Hoffman |
-| Performer | Christopher Chadman, Maureen Moore, Timothy Jerome |
+| Performer | Timothy Jerome |
+| Performer | Christopher Chadman |
+| Performer | Maureen Moore |
 | Talking Picture Star | Jeff Goldblum |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -103,6 +339,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Phil Friedman |
 | stage manager | Perry Cline |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -113,17 +353,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Martha Swope |
 | technical supervisor | Jeremiah J Harris |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,172 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323775"
 title: "The Hothouse"
 slug: "the-hothouse-1982"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1982-05-06"
-closing_date: "1982-05-30"
-preview_date: null
-performances: 29
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Playhouse Theatre"
-  city: "New York"
-  id: "7900"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1982-05-06"
+  closing: "1982-05-30"
+counts:
+  previews: null
+  performances: 29
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Playhouse Theatre"
+      city: "New York"
+      start: "1982-05-06"
+      end: "1982-05-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Miss Cutts"
+      performer: "Amy Van Nostrand"
+      person_id: "4447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lamb"
+      performer: "Dan Butler"
+      person_id: "20608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lobb"
+      performer: "David C Jones"
+      person_id: "21581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roote"
+      performer: "George Martin"
+      person_id: "39096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tubb"
+      performer: "Howard London"
+      person_id: "47472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lush"
+      performer: "Peter Gerety"
+      person_id: "89169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gibbs"
+      performer: "Richard Kavanaugh"
+      person_id: "92867"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "scenic designer"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "costume designer"
+      name: "William Lane"
+      person_id: "111034"
+  producers:
+    - role: "producer (in association with)"
+      name: "Adrian Hall"
+      person_id: "1160"
+    - role: "producer"
+      name: "Dorothy Cullman"
+      person_id: "24974"
+  crew:
+    - role: "assistant stage manager"
+      name: "Ken Bryant"
+      person_id: "63143"
+    - role: "production stage manager"
+      name: "Robert Crawley"
+      person_id: "93930"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Hothouse"
+  url: "https://en.wikipedia.org/wiki/The_Hothouse"
+  pageid: 7434170
+  match_score: 6
+  summary: "The Hothouse (1958/1980) is a full-length tragicomedy written by Harold Pinter in the winter of 1958 between The Birthday Party (1957) and The Caretaker (1959).  After writing The Hothouse in the winter of 1958 and following the initial commercial failure of The Birthday Party, Pinter put the play aside; in 1979 he re-read it and directed its first production, at Hampstead Theatre, where it opened on 24 April 1980, transferring to the Ambassadors Theatre on 25 June 1980, and it was first published, also in 1980, by Eyre Methuen. The play received its American premiere at the Trinity Repertory Company in 1982. Pinter himself played Roote in a subsequent production staged at the Minerva Theatre, in Chichester, in 1995, later transferring to the Comedy Theatre, in London."
+  plot: "The professionalism and even sanity of the institution's director, Roote, are undermined by his subordinates: the efficient and ambitious Gibbs, the aptly-named alcoholic Lush, and Miss Cutts, Roote's calculating and shrewd mistress who is also involved with Gibbs. Gibbs reminds Roote that patient 6457 is dead and informs him that patient 6459 has given birth. Shocked by this, Roote orders Gibbs to find out who the father is. In a soundproof room, Gibbs and Miss Cutts interrogate Lamb, the locktester, with strange and persistent questions, but do not let him answer. This process seems to cause him excruciating pain.\nLater, Roote is told that Lamb is the father of the child and has been locked up. The staff keep remarking that something is amiss, but they don't know what. Lush gifts Roote a cigar, which explodes after he lights it, but he is unharmed. After Roote delivers a somber Christmas address, the patients of the institution break free and kill the staff, sparing the understaff.\nGibbs informs a higher-up, Lobb, that he is the sole survivor, except for Lamb, who is missing. He tells Lobb their motivation was probably that Roote had raped 6459 and murdered 6457. Lamb is seen motionless in the soundproof room."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Hothouse
 
 *Original play · opened 06 May 1982 at the Playhouse Theatre, New York*
+
+## Summary
+
+The Hothouse (1958/1980) is a full-length tragicomedy written by Harold Pinter in the winter of 1958 between The Birthday Party (1957) and The Caretaker (1959).  After writing The Hothouse in the winter of 1958 and following the initial commercial failure of The Birthday Party, Pinter put the play aside; in 1979 he re-read it and directed its first production, at Hampstead Theatre, where it opened on 24 April 1980, transferring to the Ambassadors Theatre on 25 June 1980, and it was first published, also in 1980, by Eyre Methuen. The play received its American premiere at the Trinity Repertory Company in 1982. Pinter himself played Roote in a subsequent production staged at the Minerva Theatre, in Chichester, in 1995, later transferring to the Comedy Theatre, in London.
 
 ## Run
 
@@ -34,8 +176,14 @@ sources:
 | Previewed from | — |
 | Closed | 1982-05-30 |
 | Performances | 29 |
-| Theatre | Playhouse Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Playhouse Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,7 +197,19 @@ sources:
 | Roote | George Martin |
 | Tubb | Howard London |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -75,23 +235,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Ken Bryant |
 | production stage manager | Robert Crawley |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Harold Pinter |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The professionalism and even sanity of the institution's director, Roote, are undermined by his subordinates: the efficient and ambitious Gibbs, the aptly-named alcoholic Lush, and Miss Cutts, Roote's calculating and shrewd mistress who is also involved with Gibbs. Gibbs reminds Roote that patient 6457 is dead and informs him that patient 6459 has given birth. Shocked by this, Roote orders Gibbs to find out who the father is. In a soundproof room, Gibbs and Miss Cutts interrogate Lamb, the locktester, with strange and persistent questions, but do not let him answer. This process seems to cause him excruciating pain.
+Later, Roote is told that Lamb is the father of the child and has been locked up. The staff keep remarking that something is amiss, but they don't know what. Lush gifts Roote a cigar, which explodes after he lights it, but he is unharmed. After Roote delivers a somber Christmas address, the patients of the institution break free and kill the staff, sparing the understaff.
+Gibbs informs a higher-up, Lobb, that he is the sole survivor, except for Lamb, who is missing. He tells Lobb their motivation was probably that Roote had raped 6459 and murdered 6457. Lamb is seen motionless in the soundproof room.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Hothouse](https://en.wikipedia.org/wiki/The_Hothouse) (CC BY-SA).

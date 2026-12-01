@@ -1,30 +1,517 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5116"
 title: "Hold Everything"
 slug: "hold-everything-1928"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1928-10-10"
-closing_date: "1929-10-05"
-preview_date: null
-performances: 409
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1928-10-10"
+  closing: "1929-10-05"
+counts:
+  previews: null
+  performances: 409
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1928-10-10"
+      end: "1929-10-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Adele Fitzgerald"
+      person_id: "984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty Dunn"
+      performer: "Alice Boulden"
+      person_id: "3162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Andrew Marinko"
+      person_id: "4758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gladys Martin"
+      performer: "Anna Locke"
+      person_id: "5607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gink Schiner"
+      performer: "Bert Lahr"
+      person_id: "9880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norine Lloyd"
+      performer: "Betty Compton"
+      person_id: "10546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Betty Morton"
+      person_id: "10745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Betty Wheeler"
+      person_id: "10858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marty"
+      performer: "Buddy Harak"
+      person_id: "13423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Claire Scott"
+      person_id: "18408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dian La Shay"
+      person_id: "23238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Diana La Shay"
+      person_id: "23291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Dorothy Deane"
+      person_id: "25006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Graham"
+      person_id: "25108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Pop\" O'Keefe"
+      performer: "Edmund Elton"
+      person_id: "27293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Edna Burford"
+      person_id: "27394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elinor Wheeler"
+      person_id: "29365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Emily Losen"
+      person_id: "30734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Francis Woodward"
+      person_id: "35100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dan Larkin"
+      performer: "Frank Allworth"
+      person_id: "35173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Gene Brady"
+      person_id: "37904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gene Scott"
+      person_id: "38034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Georgianna Orr"
+      person_id: "39774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gus Schilling"
+      person_id: "42212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harry King"
+      person_id: "44122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mack"
+      performer: "Harry Locke"
+      person_id: "44184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Murf\" Levy"
+      performer: "Harry Shannon"
+      person_id: "44388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Helen Doyle"
+      person_id: "45145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Herbert Sampson"
+      person_id: "46712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Jack Raymond"
+      person_id: "50589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Sonny Jim\" Brooks"
+      performer: "Jack Whiting"
+      person_id: "50748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Jerry Rogers"
+      person_id: "55012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Jimmy Babbitts"
+      person_id: "55638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Joe Mann"
+      person_id: "56398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jolo Marino"
+      person_id: "59007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Katherine Black"
+      person_id: "62205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lylian Ojala"
+      person_id: "70348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "May Rena Grady"
+      person_id: "77757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Melba Lee"
+      person_id: "78058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Mildred Clark"
+      person_id: "79726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Toots\" Breen"
+      performer: "Nina Olivette"
+      person_id: "84960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sue Burke"
+      performer: "Ona Munson"
+      person_id: "86072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Kicker\""
+      performer: "Phil Sheridan"
+      person_id: "89627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Polly Rose"
+      person_id: "90310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Raymond Gray"
+      person_id: "91710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Raymond Hunt"
+      person_id: "91725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Morgan"
+      performer: "Robert O'Brien"
+      person_id: "94607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Robert Silva"
+      person_id: "94815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rose Doll"
+      person_id: "96087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Ruth Sato"
+      person_id: "97400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Sol Perla"
+      person_id: "100474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sugar O'Niell"
+      person_id: "101963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Nosey\" Bartlett"
+      performer: "Victor Moore"
+      person_id: "107209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wallie Gardner"
+      person_id: "108863"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "B G DeSylva"
+      person_id: "7917"
+    - department: "music"
+      role: "musical director"
+      name: "Oscar Radin"
+      person_id: "86260"
+    - department: "direction"
+      role: "director"
+      name: "Sam Rose"
+      person_id: "98182"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "Henry Dreyfuss"
+      person_id: "46095"
+  producers:
+    - role: "producer"
+      name: "Vinton Freedley"
+      person_id: "107518"
+  crew:
+    - role: "stage manager"
+      name: "Harry Howell"
+      person_id: "44065"
+    - role: "assistant stage manager"
+      name: "Jack Raymond"
+      person_id: "50589"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Hold Everything"
+  url: "https://en.wikipedia.org/wiki/Hold_Everything"
+  pageid: 6224062
+  match_score: 9
+  summary: "Hold Everything may refer to:\n\nHold Everything!, a 1928 Broadway musical\nHold Everything (film), a 1930 musical comedy film photographed on two-color Technicolor\nHold Everything (store), a defunct retail chain (1985–2006)\nHold Everything (TV series), a 1961 Australian television series\nHold Everything!, a short-lived hidden camera American game show, hosted by Pat Bullard, that aired in syndication in 1990."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Hold Everything
 
 *Original musical · opened 10 October 1928 at the Broadhurst Theatre, New York*
+
+## Summary
+
+Hold Everything may refer to:
+
+Hold Everything!, a 1928 Broadway musical
+Hold Everything (film), a 1930 musical comedy film photographed on two-color Technicolor
+Hold Everything (store), a defunct retail chain (1985–2006)
+Hold Everything (TV series), a 1961 Australian television series
+Hold Everything!, a short-lived hidden camera American game show, hosted by Pat Bullard, that aired in syndication in 1990.
 
 ## Run
 
@@ -34,8 +521,14 @@ sources:
 | Previewed from | — |
 | Closed | 1929-10-05 |
 | Performances | 409 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,17 +543,57 @@ sources:
 | Betty Dunn | Alice Boulden |
 | Bob Morgan | Robert O'Brien |
 | Dan Larkin | Frank Allworth |
-| Ensemble | Adele Fitzgerald, Betty Morton, Dian La Shay, Dorothy Graham, Elinor Wheeler, Emily Losen, Gene Scott, Georgianna Orr, Gus Schilling, Harry King, Herbert Sampson, Jolo Marino, Katherine Black, Lylian Ojala, Raymond Hunt, Rose Doll, Sugar O'Niell, Wallie Gardner |
-| Gentleman of the Ensemble | Andrew Marinko, Jack Raymond, Jerry Rogers, Jimmy Babbitts, Joe Mann, Raymond Gray, Robert Silva, Sol Perla |
+| Ensemble | Sugar O'Niell |
+| Ensemble | Betty Morton |
+| Ensemble | Wallie Gardner |
+| Ensemble | Dian La Shay |
+| Ensemble | Dorothy Graham |
+| Ensemble | Elinor Wheeler |
+| Ensemble | Emily Losen |
+| Ensemble | Gene Scott |
+| Ensemble | Georgianna Orr |
+| Ensemble | Gus Schilling |
+| Ensemble | Harry King |
+| Ensemble | Herbert Sampson |
+| Ensemble | Jolo Marino |
+| Ensemble | Katherine Black |
+| Ensemble | Lylian Ojala |
+| Ensemble | Raymond Hunt |
+| Ensemble | Rose Doll |
+| Ensemble | Adele Fitzgerald |
+| Gentleman of the Ensemble | Sol Perla |
+| Gentleman of the Ensemble | Andrew Marinko |
+| Gentleman of the Ensemble | Jack Raymond |
+| Gentleman of the Ensemble | Jerry Rogers |
+| Gentleman of the Ensemble | Jimmy Babbitts |
+| Gentleman of the Ensemble | Joe Mann |
+| Gentleman of the Ensemble | Raymond Gray |
+| Gentleman of the Ensemble | Robert Silva |
 | Gink Schiner | Bert Lahr |
 | Gladys Martin | Anna Locke |
-| Lady of the Ensemble | Betty Wheeler, Claire Scott, Diana La Shay, Dorothy Deane, Edna Burford, Francis Woodward, Gene Brady, Helen Doyle, May Rena Grady, Melba Lee, Mildred Clark, Polly Rose, Ruth Sato |
+| Lady of the Ensemble | Betty Wheeler |
+| Lady of the Ensemble | Claire Scott |
+| Lady of the Ensemble | Diana La Shay |
+| Lady of the Ensemble | Dorothy Deane |
+| Lady of the Ensemble | Edna Burford |
+| Lady of the Ensemble | Francis Woodward |
+| Lady of the Ensemble | Gene Brady |
+| Lady of the Ensemble | Helen Doyle |
+| Lady of the Ensemble | May Rena Grady |
+| Lady of the Ensemble | Melba Lee |
+| Lady of the Ensemble | Mildred Clark |
+| Lady of the Ensemble | Polly Rose |
+| Lady of the Ensemble | Ruth Sato |
 | Mack | Harry Locke |
 | Marty | Buddy Harak |
 | Norine Lloyd | Betty Compton |
 | Sue Burke | Ona Munson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -97,23 +630,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Jack Raymond |
 | stage manager | Harry Howell |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | RP Weston |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Hold Everything](https://en.wikipedia.org/wiki/Hold_Everything) (CC BY-SA).

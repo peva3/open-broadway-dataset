@@ -1,30 +1,191 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2846"
 title: "Spokesong"
 slug: "spokesong-1979"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1979-03-15"
-closing_date: null
-preview_date: null
-performances: 77
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Circle in the Square"
-  city: "New York"
-  id: "5230"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1979-03-15"
+  closing: null
+counts:
+  previews: null
+  performances: 77
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Circle in the Square (Broadway)"
+      city: "New York"
+      start: "1979-03-15"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Julian"
+      performer: "John Horton"
+      person_id: "57750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank"
+      performer: "John Lithgow"
+      person_id: "57989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francis"
+      performer: "Josef Sommer"
+      person_id: "59351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Trick Cyclist"
+      performer: "Joseph Maher"
+      person_id: "59807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kitty"
+      performer: "Maria Tucci"
+      person_id: "73163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daisy"
+      performer: "Virginia Vestoff"
+      person_id: "108056"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical supervisor"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - department: "music"
+      role: "composer"
+      name: "Jimmy Kennedy"
+      person_id: "55671"
+    - department: "direction"
+      role: "director"
+      name: "Kenneth Frankel"
+      person_id: "63340"
+    - department: "direction"
+      role: "casting director"
+      name: "Lynn Kressel"
+      person_id: "70446"
+    - department: "direction"
+      role: "circle in the square public relations director"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - department: "design"
+      role: "costume designer"
+      name: "Bill Walker"
+      person_id: "11312"
+    - department: "design"
+      role: "lighting designer"
+      name: "John McLain"
+      person_id: "58126"
+    - department: "design"
+      role: "scenic designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "Anne Keefe"
+      person_id: "5847"
+    - role: "stage manager"
+      name: "James Bernardi"
+      person_id: "51218"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Spokesong"
+  url: "https://en.wikipedia.org/wiki/Spokesong"
+  pageid: 82144883
+  match_score: 9
+  summary: "Spokesong, or The Common Wheel, usually shortened to Spokesong, is a play with music. It uses a script and lyrics by Stewart Parker and music by Jimmy Kennedy. The song \"Daisy Bell\" by Harry Dacre is also sung numerous times during the show. While labeled as a play, theatre scholar Thomas Hischak asserts that this work is difficult to categorize; writing \"it was almost a musical, yet it used the songs in a very Brechtian manner\". It premiered at the Dublin Theatre Festival in 1975, and was subsequently staged in the West End in London in 1977 and on Broadway in 1979. Parker won the 1976 Standard Theatre Award for Most Promising Playwright for his work on Spokesong. Actor Joseph Maher was nominated for a Tony Award for his performance as The Trick Cyclist in the New York production."
+  plot: "Spokesong is set in two time periods. The first time period is 1970s Belfast,  which focuses on the character of Frank who runs a bicycle shop founded long ago by his dead grandparents. This time period has a central love triangle between Frank, his girlfriend (the schoolteacher Daisy), and his half-brother (the leftist journalist Julian). Frank believes that the problems of the world he lives in are all connected to the automobile and that if man would return to exclusively using the bicycle to travel the world would be a better place. The second time period takes place 80 years in the past and is focused on Frank's grandparents, Francis and Kitty, while they are young. The Trick Cyclist floats between both time periods and acts as a master of ceremonies."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Spokesong
 
 *Original production · opened 15 March 1979 at the Circle in the Square (Broadway), New York*
+
+## Summary
+
+Spokesong, or The Common Wheel, usually shortened to Spokesong, is a play with music. It uses a script and lyrics by Stewart Parker and music by Jimmy Kennedy. The song "Daisy Bell" by Harry Dacre is also sung numerous times during the show. While labeled as a play, theatre scholar Thomas Hischak asserts that this work is difficult to categorize; writing "it was almost a musical, yet it used the songs in a very Brechtian manner". It premiered at the Dublin Theatre Festival in 1975, and was subsequently staged in the West End in London in 1977 and on Broadway in 1979. Parker won the 1976 Standard Theatre Award for Most Promising Playwright for his work on Spokesong. Actor Joseph Maher was nominated for a Tony Award for his performance as The Trick Cyclist in the New York production.
 
 ## Run
 
@@ -34,8 +195,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 77 |
-| Theatre | Circle in the Square (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Circle in the Square (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,7 +215,11 @@ sources:
 | Kitty | Maria Tucci |
 | The Trick Cyclist | Joseph Maher |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -91,6 +262,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Anne Keefe |
 | stage manager | James Bernardi |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -99,18 +274,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Spokesong is set in two time periods. The first time period is 1970s Belfast,  which focuses on the character of Frank who runs a bicycle shop founded long ago by his dead grandparents. This time period has a central love triangle between Frank, his girlfriend (the schoolteacher Daisy), and his half-brother (the leftist journalist Julian). Frank believes that the problems of the world he lives in are all connected to the automobile and that if man would return to exclusively using the bicycle to travel the world would be a better place. The second time period takes place 80 years in the past and is focused on Frank's grandparents, Francis and Kitty, while they are young. The Trick Cyclist floats between both time periods and acts as a master of ceremonies.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Spokesong](https://en.wikipedia.org/wiki/Spokesong) (CC BY-SA).

@@ -1,30 +1,540 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3380"
 title: "Barefoot Boy With Cheek"
 slug: "barefoot-boy-with-cheek-1947"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1947-04-03"
-closing_date: "1947-07-05"
-preview_date: null
-performances: 108
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1947-04-03"
+  closing: "1947-07-05"
+counts:
+  previews: null
+  performances: 108
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1947-04-03"
+      end: "1947-07-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Muskie Pike"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Abbe Marshall"
+      person_id: "517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Adrienne Aye"
+      person_id: "1208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Alfred Porter"
+      person_id: "3031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Audrey Peters"
+      person_id: "7639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Van Varsity"
+      performer: "Ben Murphy"
+      person_id: "9262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eino Fflliikkiinnenn"
+      performer: "Benjamin Miller"
+      person_id: "9427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Betty Abbott"
+      person_id: "10448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Beverly Fite"
+      person_id: "10932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noblesse Oblige"
+      performer: "Billie Lou Watt"
+      person_id: "11392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Asa Hearthrug"
+      performer: "Billy Redfield"
+      person_id: "11606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Carol Coleman"
+      person_id: "14695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Carole Coleman"
+      person_id: "14860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "David Newman"
+      person_id: "22102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Dean Campbell"
+      person_id: "22558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Doris York"
+      person_id: "24775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Douglas Deane"
+      person_id: "25657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dusty McCaffrey"
+      person_id: "25957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clothilde Pfefferkorn"
+      performer: "Ellen Hanley"
+      person_id: "29940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ellen Martin"
+      person_id: "29969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ellen Martin"
+      person_id: "29970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Gay Laurence"
+      person_id: "37832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Harris Gondell"
+      person_id: "43649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Harvey Braun"
+      person_id: "44554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roger Hailfellow"
+      performer: "Jack Williams"
+      person_id: "50756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "James Bowie"
+      person_id: "51237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender"
+      performer: "James Lane"
+      person_id: "51780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jean Marie Caples"
+      person_id: "53648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jean Sincere"
+      person_id: "53752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kermit McDermott"
+      performer: "Jerry Austen"
+      person_id: "54883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "John Laverty"
+      person_id: "57957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Leslie"
+      person_id: "57978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Leslie Wolfe"
+      person_id: "57980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "June Graham"
+      person_id: "61429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Leonard Claret"
+      person_id: "66359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Convertible"
+      performer: "Loren Welch"
+      person_id: "68545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Louisa Lewis"
+      person_id: "69325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marcia Maier"
+      person_id: "72174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Marion Kohler"
+      person_id: "74110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Playwright"
+      performer: "Marten Sameth"
+      person_id: "75037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mary Bly Harwood"
+      person_id: "75605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Mary Lee Carrell"
+      person_id: "75983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yetta Samovar"
+      performer: "Nancy Walker"
+      person_id: "83611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Nathaniel Frey"
+      person_id: "83963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Nell Foster"
+      person_id: "84211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Pamela Ward"
+      person_id: "86691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freshman"
+      performer: "Patrick Kingdon"
+      person_id: "87212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor Schultz"
+      performer: "Philip Coolidge"
+      person_id: "89693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shyster Fiscal"
+      performer: "Red Buttons"
+      person_id: "90539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ray Kirchner"
+      person_id: "91555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ray Morrissey"
+      person_id: "91589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Edwin"
+      person_id: "94048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Neukum"
+      person_id: "94589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peggy Hepp"
+      performer: "Shirley Van"
+      person_id: "99962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boris Fiveyearplan"
+      performer: "Solen Burry"
+      person_id: "100488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Tommy Randall"
+      person_id: "105763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Walter Rinner"
+      person_id: "109282"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "musical director"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "orchestrator"
+      name: "Philip Lang"
+      person_id: "89765"
+    - department: "music"
+      role: "composer"
+      name: "Sidney Lippman"
+      person_id: "100123"
+    - department: "music"
+      role: "lyricist"
+      name: "Sylvia Dee"
+      person_id: "102635"
+    - department: "direction"
+      role: "choreographer"
+      name: "Richard Barstow"
+      person_id: "92501"
+    - department: "design"
+      role: "costume designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+  producers:
+    - role: "producer"
+      name: "George Abbott"
+      person_id: "38274"
+  crew:
+    - role: "stage manager"
+      name: "Dan Sattler"
+      person_id: "20740"
+    - role: "general stage manager"
+      name: "Robert Griffith"
+      person_id: "94178"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Barefoot Boy with Cheek"
+  url: "https://en.wikipedia.org/wiki/Barefoot_Boy_with_Cheek"
+  pageid: 73252857
+  match_score: 9
+  summary: "Barefoot Boy with Cheek is a 1947 comedic Broadway musical written by Max Shulman, with music by Sidney Lippman and lyrics by Sylvia Dee. The show, which satirizes college life at the \"fictitious\" University of Minnesota, is based on Shulman's 1943 novel of the same name. It premiered at the Martin Beck Theatre on April 3, 1947, and closed on July 5 of that year after 108 performances."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Barefoot Boy With Cheek
 
 *Original musical · opened 03 April 1947 at the Martin Beck Theatre, New York*
+
+## Summary
+
+Barefoot Boy with Cheek is a 1947 comedic Broadway musical written by Max Shulman, with music by Sidney Lippman and lyrics by Sylvia Dee. The show, which satirizes college life at the "fictitious" University of Minnesota, is based on Shulman's 1943 novel of the same name. It premiered at the Martin Beck Theatre on April 3, 1947, and closed on July 5 of that year after 108 performances.
 
 ## Run
 
@@ -34,8 +544,14 @@ sources:
 | Previewed from | — |
 | Closed | 1947-07-05 |
 | Performances | 108 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +562,20 @@ sources:
 | Boris Fiveyearplan | Solen Burry |
 | Charlie Convertible | Loren Welch |
 | Clothilde Pfefferkorn | Ellen Hanley |
-| Dancer | Audrey Peters, David Newman, Doris York, Douglas Deane, Dusty McCaffrey, Jean Marie Caples, John Laverty, June Graham, Leonard Claret, Louisa Lewis, Marcia Maier, Mary Bly Harwood, Ray Kirchner, Tommy Randall |
+| Dancer | Tommy Randall |
+| Dancer | David Newman |
+| Dancer | Doris York |
+| Dancer | Douglas Deane |
+| Dancer | Dusty McCaffrey |
+| Dancer | Jean Marie Caples |
+| Dancer | John Laverty |
+| Dancer | June Graham |
+| Dancer | Leonard Claret |
+| Dancer | Louisa Lewis |
+| Dancer | Marcia Maier |
+| Dancer | Mary Bly Harwood |
+| Dancer | Audrey Peters |
+| Dancer | Ray Kirchner |
 | Eino Fflliikkiinnenn | Benjamin Miller |
 | Freshman | Patrick Kingdon |
 | Kermit McDermott | Jerry Austen |
@@ -57,11 +586,40 @@ sources:
 | Professor Schultz | Philip Coolidge |
 | Roger Hailfellow | Jack Williams |
 | Shyster Fiscal | Red Buttons |
-| Singer | Abbe Marshall, Adrienne Aye, Alfred Porter, Betty Abbott, Beverly Fite, Carol Coleman, Carole Coleman, Dean Campbell, Ellen Martin, Ellen Martin, Gay Laurence, Harris Gondell, Harvey Braun, James Bowie, Jean Sincere, John Leslie, John Leslie Wolfe, Marion Kohler, Mary Lee Carrell, Nathaniel Frey, Nell Foster, Pamela Ward, Ray Morrissey, Robert Edwin, Robert Neukum, Walter Rinner |
+| Singer | Betty Abbott |
+| Singer | Walter Rinner |
+| Singer | Beverly Fite |
+| Singer | Adrienne Aye |
+| Singer | Carol Coleman |
+| Singer | Carole Coleman |
+| Singer | Dean Campbell |
+| Singer | Ellen Martin |
+| Singer | Ellen Martin |
+| Singer | Alfred Porter |
+| Singer | Gay Laurence |
+| Singer | Harris Gondell |
+| Singer | Harvey Braun |
+| Singer | James Bowie |
+| Singer | Abbe Marshall |
+| Singer | Jean Sincere |
+| Singer | John Leslie |
+| Singer | John Leslie Wolfe |
+| Singer | Marion Kohler |
+| Singer | Mary Lee Carrell |
+| Singer | Nathaniel Frey |
+| Singer | Nell Foster |
+| Singer | Pamela Ward |
+| Singer | Ray Morrissey |
+| Singer | Robert Edwin |
+| Singer | Robert Neukum |
 | Van Varsity | Ben Murphy |
 | Yetta Samovar | Nancy Walker |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -100,6 +658,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general stage manager | Robert Griffith |
 | stage manager | Dan Sattler |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -110,17 +672,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on novel) | Max Shulman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Barefoot Boy with Cheek](https://en.wikipedia.org/wiki/Barefoot_Boy_with_Cheek) (CC BY-SA).

@@ -1,30 +1,360 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322928"
 title: "Auntie Mame"
 slug: "auntie-mame-1956"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1956-10-31"
-closing_date: "1958-06-28"
-preview_date: null
-performances: 639
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1956-10-31"
+  closing: "1958-06-28"
+counts:
+  previews: null
+  performances: 639
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1956-10-31"
+      end: "1958-06-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Emory Macdougal"
+      performer: "Barry Blake"
+      person_id: "8511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer's Son"
+      performer: "Barry Towsen"
+      person_id: "8603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norah Muldoon"
+      performer: "Beulah Garrick"
+      person_id: "10896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Osbert"
+      performer: "Cris Alexander"
+      person_id: "20036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doris Upson"
+      performer: "Dorothy Blackburn"
+      person_id: "24882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Stage Manager"
+      performer: "Duane Camp"
+      person_id: "25859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother Burnside"
+      performer: "Ethel Cody"
+      person_id: "31973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cousin Moultrie"
+      performer: "Frank Roberts"
+      person_id: "35903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Shurr"
+      performer: "Geoffrey Bryant"
+      person_id: "38185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph Devine"
+      performer: "Grant Sullivan"
+      person_id: "41831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leading Man"
+      performer: "James Field"
+      person_id: "51509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brian O'Bannion"
+      performer: "James Monks"
+      person_id: "51927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrick Dennis, as a boy"
+      performer: "Jan Handzlik"
+      person_id: "52392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "M. Lindsay Woolsey"
+      performer: "John O'Hare"
+      person_id: "58255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria Upson"
+      performer: "Joyce Lear"
+      person_id: "60527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer"
+      performer: "Kip McArdle"
+      person_id: "63900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally Cato MacDougal"
+      performer: "Marian Winters"
+      person_id: "73256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cousin Fan"
+      performer: "Nan McFarland"
+      person_id: "83369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pegeen Ryan"
+      performer: "Patricia Jenkins"
+      person_id: "87013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred"
+      performer: "Paul Lilly"
+      person_id: "87784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Agnes Gooch"
+      performer: "Peggy Cass"
+      person_id: "88506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vera Charles"
+      performer: "Polly Rowles"
+      person_id: "90311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Babcock"
+      performer: "Robert Allen"
+      person_id: "93685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrick Dennis, as a young man"
+      performer: "Robert Higgins"
+      person_id: "94247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beauregard Jackson Pickett Burnside"
+      performer: "Robert Smith"
+      person_id: "94826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Auntie Mame"
+      performer: "Rosalind Russell"
+      person_id: "95989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al Linden"
+      performer: "Wally Mohr"
+      person_id: "108879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claude Upson"
+      performer: "Walter Klavun"
+      person_id: "109157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Dudley"
+      performer: "Walter Riemer"
+      person_id: "109280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop ElefTharosees"
+      performer: "William Martel"
+      person_id: "111128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ito"
+      performer: "Yuki Shimoda"
+      person_id: "112339"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Saul Schechtman"
+      person_id: "98875"
+    - department: "direction"
+      role: "director"
+      name: "Morton Da Costa"
+      person_id: "81929"
+    - department: "design"
+      role: "costume designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "production designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "hair designer"
+      name: "Ronald De Mann"
+      person_id: "95742"
+  producers:
+    - role: "producer"
+      name: "Robert Fryer"
+      person_id: "94126"
+  crew:
+    - role: "stage manager"
+      name: "Duane Camp"
+      person_id: "25859"
+    - role: "assistant stage manager"
+      name: "Frank Roberts"
+      person_id: "35903"
+    - role: "master carpenter"
+      name: "Joseph Harbach"
+      person_id: "59652"
+    - role: "production manager"
+      name: "Robert Linden"
+      person_id: "94425"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Auntie Mame (play)"
+  url: "https://en.wikipedia.org/wiki/Auntie_Mame_%28play%29"
+  pageid: 76618050
+  match_score: 8
+  summary: "Auntie Mame is a comedic stage play written by American playwrights Jerome Lawrence and Robert E. Lee. The play was adapted from the novel of the same name first published in 1955 by Patrick Dennis. The play was a critical and commercial success,  and was nominated for five Tony Awards, running for 639 performances."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Auntie Mame
 
 *Original play · opened 31 October 1956 at the Broadhurst Theatre, New York*
+
+## Summary
+
+Auntie Mame is a comedic stage play written by American playwrights Jerome Lawrence and Robert E. Lee. The play was adapted from the novel of the same name first published in 1955 by Patrick Dennis. The play was a critical and commercial success,  and was nominated for five Tony Awards, running for 639 performances.
 
 ## Run
 
@@ -34,8 +364,14 @@ sources:
 | Previewed from | — |
 | Closed | 1958-06-28 |
 | Performances | 639 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -73,7 +409,11 @@ sources:
 | Sally Cato MacDougal | Marian Winters |
 | Vera Charles | Polly Rowles |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -114,6 +454,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production manager | Robert Linden |
 | stage manager | Duane Camp |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -122,17 +466,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Robert E Lee |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Auntie Mame (play)](https://en.wikipedia.org/wiki/Auntie_Mame_%28play%29) (CC BY-SA).

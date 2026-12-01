@@ -1,25 +1,210 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11514"
 title: "Sexaholix"
 slug: "sexaholix-2001"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2001-12-02"
-closing_date: "2002-02-10"
-preview_date: null
-performances: 67
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2001-12-02"
+  closing: "2002-02-10"
+counts:
+  previews: null
+  performances: 67
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "2001-12-02"
+      end: "2002-02-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "John Leguizamo"
+      person_id: "57967"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Peter Askin"
+      person_id: "89004"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+  producers:
+    - role: "producer"
+      name: "Tate Entertainment Group"
+      person_id: "103110"
+  crew:
+    - role: "stage manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+    - role: "production stage manager"
+      name: "Todd Grove"
+      person_id: "105228"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2001-10-14"
+  last_week: "2002-02-10"
+  weeks: 18
+  total_gross: 5337342
+  total_attendance: 109522
+  total_performances: 67
+  average_ticket: 48.73
+  average_capacity_pct: 85.4
+  best_week: "2001-12-30"
+  best_week_gross: 380562
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2001-10-14"
+      gross: 299777
+      attendance: 6118
+      capacity_pct: 81.38
+      performances: 0
+    - week: "2001-10-21"
+      gross: 287971
+      attendance: 6234
+      capacity_pct: 82.92
+      performances: 0
+    - week: "2001-10-28"
+      gross: 236189
+      attendance: 5456
+      capacity_pct: 84.67
+      performances: 0
+    - week: "2001-11-04"
+      gross: 273776
+      attendance: 5846
+      capacity_pct: 77.76
+      performances: 0
+    - week: "2001-11-11"
+      gross: 293356
+      attendance: 5936
+      capacity_pct: 78.96
+      performances: 0
+    - week: "2001-11-18"
+      gross: 307090
+      attendance: 6305
+      capacity_pct: 83.87
+      performances: 0
+    - week: "2001-11-25"
+      gross: 248858
+      attendance: 5133
+      capacity_pct: 79.66
+      performances: 0
+    - week: "2001-12-02"
+      gross: 233318
+      attendance: 4985
+      capacity_pct: 66.31
+      performances: 1
+    - week: "2001-12-09"
+      gross: 278056
+      attendance: 5806
+      capacity_pct: 77.23
+      performances: 7
+    - week: "2001-12-16"
+      gross: 277040
+      attendance: 5968
+      capacity_pct: 79.38
+      performances: 7
+    - week: "2001-12-23"
+      gross: 292038
+      attendance: 6212
+      capacity_pct: 82.63
+      performances: 7
+    - week: "2001-12-30"
+      gross: 380562
+      attendance: 6516
+      capacity_pct: 101.12
+      performances: 6
+    - week: "2002-01-06"
+      gross: 347656
+      attendance: 6908
+      capacity_pct: 91.89
+      performances: 7
+    - week: "2002-01-13"
+      gross: 312986
+      attendance: 6585
+      capacity_pct: 87.59
+      performances: 7
+    - week: "2002-01-20"
+      gross: 225498
+      attendance: 4336
+      capacity_pct: 100.93
+      performances: 4
+    - week: "2002-01-27"
+      gross: 338032
+      attendance: 7005
+      capacity_pct: 93.18
+      performances: 7
+    - week: "2002-02-03"
+      gross: 328563
+      attendance: 6681
+      capacity_pct: 88.87
+      performances: 7
+    - week: "2002-02-10"
+      gross: 376576
+      attendance: 7492
+      capacity_pct: 99.65
+      performances: 7
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Sexaholix
@@ -34,8 +219,14 @@ sources:
 | Previewed from | — |
 | Closed | 2002-02-10 |
 | Performances | 67 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +234,15 @@ sources:
 | --- | --- |
 | Performer | John Leguizamo |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -77,6 +276,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Todd Grove |
 | stage manager | Pat Sosnow |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -88,17 +291,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | sound consultant | Richard Fitzgerald |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 18 |
+| First report | 2001-10-14 |
+| Last report | 2002-02-10 |
+| Total gross | $5,337,342 |
+| Paid attendance | 109,522 |
+| Reported performances | 67 |
+| Average ticket | $48.73 |
+| Average capacity | 85.4% |
+| Best week | 2001-12-30 · $380,562 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

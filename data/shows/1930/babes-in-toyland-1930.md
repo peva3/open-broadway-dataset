@@ -1,30 +1,347 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3342"
 title: "Babes in Toyland"
 slug: "babes-in-toyland-1930"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1930-12-20"
-closing_date: null
-preview_date: "1930-12-20"
-performances: 33
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Imperial Theatre"
-  city: "New York"
-  id: "5042"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: "1930-12-20"
+  opening: "1930-12-20"
+  closing: null
+counts:
+  previews: null
+  performances: 33
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Imperial Theatre (Broadway)"
+      city: "New York"
+      start: "1930-12-20"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "The Giant Spider"
+      performer: "Bernie Sager"
+      person_id: "9795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inspector Marmaduke"
+      performer: "Bert Matthews"
+      person_id: "9890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane"
+      performer: "Betty Byron"
+      person_id: "10522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty"
+      performer: "Betty Flanigen"
+      person_id: "10585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Betty Hayden"
+      person_id: "10634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy Blue"
+      performer: "Billie Williams"
+      person_id: "11436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alan"
+      performer: "Charles Barnes"
+      person_id: "15949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Fairy"
+      performer: "Dene Dickens"
+      person_id: "22922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Contrary Mary"
+      performer: "Dorothy Kane"
+      person_id: "25186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Curly Locks"
+      performer: "Dorothy May"
+      person_id: "25275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Santa Claus"
+      performer: "Edward Bird"
+      person_id: "27703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eleanor Gilmore"
+      person_id: "29053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jill"
+      performer: "Ethel Lynne"
+      person_id: "32109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Florence Little"
+      person_id: "34133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simple Simon"
+      performer: "Frances Baviello"
+      person_id: "34543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frances"
+      performer: "Frances Moore"
+      person_id: "34760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max"
+      performer: "Frank Yanelli"
+      person_id: "36114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Red Riding Hood"
+      performer: "Gertrude Waldon"
+      person_id: "40387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Brown Bear"
+      performer: "Harry Knabenshue"
+      person_id: "44133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jack Cameron"
+      person_id: "50121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jayne Waterous"
+      person_id: "53396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grumio"
+      performer: "Joseph Knight"
+      person_id: "59736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Master Toymaker"
+      performer: "Leslie Stowe"
+      person_id: "66778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Muffett"
+      performer: "Lillian Morris"
+      person_id: "67485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lydia Lucke"
+      person_id: "70307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mabel Thompson"
+      person_id: "71117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bo-Peep"
+      performer: "Margaret Byers"
+      person_id: "72324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hilda"
+      performer: "Mary Wilson"
+      person_id: "76343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roderigo"
+      performer: "Robert Darrell"
+      person_id: "93961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ruth Gillette"
+      person_id: "97170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Balfour"
+      person_id: "110219"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Glen MacDonough"
+      person_id: "40928"
+    - department: "music"
+      role: "composer"
+      name: "Victor Herbert"
+      person_id: "107173"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - department: "direction"
+      role: "choreographer"
+      name: "Virginie Mauret"
+      person_id: "108086"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Babes in Toyland"
+  url: "https://en.wikipedia.org/wiki/Babes_in_Toyland"
+  pageid: 85497
+  match_score: 4
+  summary: "Babes in Toyland may refer to:\n\nBabes in Toyland (operetta), a 1903 operetta by Victor Herbert\nBabes in Toyland (1934 film), a musical comedy starring Laurel and Hardy, based on the Victor Herbert operetta\nBabes in Toyland (TV special), a 1954–1955 TV special directed by Max Liebman, starring Dennis Day with Jo Sullivan (1954) and Barbara Cook (1954)\nBabes in Toyland (1961 film), a Disney musical starring Ray Bolger, Annette Funicello and Tommy Sands, again based on the Victor Herbert operetta\nBabes in Toyland (soundtrack), the soundtrack album from the 1961 film\nBabes in Toyland (1986 film), a television movie starring Drew Barrymore and Keanu Reeves, using only two songs from the Victor Herbert operetta\nBabes in Toyland (1997 film), an animated film featuring the voices of Christopher Plummer, Joey Ashton and Lacey Chabert, using only one musical number from the Victor Herbert operetta\nBabes in Toyland (band), an American punk rock band"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Babes in Toyland
 
 *Revival musical · opened 20 December 1930 at the Imperial Theatre (Broadway), New York*
+
+## Summary
+
+Babes in Toyland may refer to:
+
+Babes in Toyland (operetta), a 1903 operetta by Victor Herbert
+Babes in Toyland (1934 film), a musical comedy starring Laurel and Hardy, based on the Victor Herbert operetta
+Babes in Toyland (TV special), a 1954–1955 TV special directed by Max Liebman, starring Dennis Day with Jo Sullivan (1954) and Barbara Cook (1954)
+Babes in Toyland (1961 film), a Disney musical starring Ray Bolger, Annette Funicello and Tommy Sands, again based on the Victor Herbert operetta
+Babes in Toyland (soundtrack), the soundtrack album from the 1961 film
+Babes in Toyland (1986 film), a television movie starring Drew Barrymore and Keanu Reeves, using only two songs from the Victor Herbert operetta
+Babes in Toyland (1997 film), an animated film featuring the voices of Christopher Plummer, Joey Ashton and Lacey Chabert, using only one musical number from the Victor Herbert operetta
+Babes in Toyland (band), an American punk rock band
 
 ## Run
 
@@ -34,8 +351,14 @@ sources:
 | Previewed from | 1930-12-20 |
 | Closed | open-ended |
 | Performances | 33 |
-| Theatre | Imperial Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Imperial Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +380,15 @@ sources:
 | Little Red Riding Hood | Gertrude Waldon |
 | Max | Frank Yanelli |
 | Miss Muffett | Lillian Morris |
-| Performer | Betty Hayden, Eleanor Gilmore, Florence Little, Jack Cameron, Jayne Waterous, Lydia Lucke, Mabel Thompson, Ruth Gillette, William Balfour |
+| Performer | Betty Hayden |
+| Performer | William Balfour |
+| Performer | Eleanor Gilmore |
+| Performer | Florence Little |
+| Performer | Jack Cameron |
+| Performer | Jayne Waterous |
+| Performer | Lydia Lucke |
+| Performer | Mabel Thompson |
+| Performer | Ruth Gillette |
 | Roderigo | Robert Darrell |
 | Santa Claus | Edward Bird |
 | Simple Simon | Frances Baviello |
@@ -65,7 +396,11 @@ sources:
 | The Giant Spider | Bernie Sager |
 | The Master Toymaker | Leslie Stowe |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -81,18 +416,56 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | choreographer | Virginie Mauret |
 | director (staging) | Milton Aborn |
 
-## Data gaps
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
 
 - No closing date recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Babes in Toyland](https://en.wikipedia.org/wiki/Babes_in_Toyland) (CC BY-SA).

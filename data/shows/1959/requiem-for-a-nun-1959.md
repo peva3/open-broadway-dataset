@@ -1,30 +1,191 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321347"
 title: "Requiem for a Nun"
 slug: "requiem-for-a-nun-1959"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1959-01-30"
-closing_date: "1959-03-07"
-preview_date: null
-performances: 43
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1959-01-30"
+  closing: "1959-03-07"
+counts:
+  previews: null
+  performances: 43
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1959-01-30"
+      end: "1959-03-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mr. Tubbs"
+      performer: "Alan North"
+      person_id: "1900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nancy Manningoe"
+      performer: "Bertice Reading"
+      person_id: "10060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Gowan Stevens"
+      performer: "Carol Gustafson"
+      person_id: "14730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pete"
+      performer: "Christian Flanders"
+      person_id: "17817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor"
+      performer: "House Jameson"
+      person_id: "47338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Tubbs"
+      performer: "John Dorman"
+      person_id: "57293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nancy Manningoe"
+      performer: "Royce Wallace"
+      person_id: "96679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Gowan Stevens"
+      performer: "Ruth Ford"
+      person_id: "97154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gowan Stevens"
+      performer: "Scott McKay"
+      person_id: "99022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gavin Stevens"
+      performer: "Zachary Scott"
+      person_id: "112483"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Tony Richardson"
+      person_id: "105953"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  producers:
+    - role: "producer"
+      name: "Richard Meyers"
+      person_id: "92984"
+  crew:
+    - role: "stage manager"
+      name: "Alan North"
+      person_id: "1900"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Requiem for a Nun (play)"
+  url: "https://en.wikipedia.org/wiki/Requiem_for_a_Nun_%28play%29"
+  pageid: 60813542
+  match_score: 13
+  summary: "Requiem for a Nun (French: Requiem pour une nonne) is a play by Albert Camus, adapted from William Faulkner's 1951 novel of the same name. The play was published in 1962.\nThe play was performed in Paris at the Théâtre des Mathurins during the 1956/1957 season.   Catherine Sellers portrayed the pivitol role of Temple Drake. The performers were: Michel Auclair, François Perrot, Marc Cassot, François Dalou, Jacques Gripel, Michel Maurette, Tatiana Moukhine.\nCamus had a great admiration for Faulkner. In his play, he changed the dialogues substantially. According to John Philip Couch \"In Requiem pour une nonne Camus achieved an unusual density and tension appropriate to tragedy... One may conclude that for the first time in his career Camus was capable of writing a serious play worthy of his accomplishments in the novel.\"\nThe English Stage Company at the Royal Court Theatre presented William Faulkner's adaptation from the novel (although the Random House edition of the play gives some credit to Ruth Ford in developing the performance script).  The play opened in London on November 27, 1957 with Ruth Ford as Temple and a cast that included Zachary Scott and Bertice Reading.  It was …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Requiem for a Nun
 
 *Original play · opened 30 January 1959 at the John Golden Theatre, New York*
+
+## Summary
+
+Requiem for a Nun (French: Requiem pour une nonne) is a play by Albert Camus, adapted from William Faulkner's 1951 novel of the same name. The play was published in 1962.
+The play was performed in Paris at the Théâtre des Mathurins during the 1956/1957 season.   Catherine Sellers portrayed the pivitol role of Temple Drake. The performers were: Michel Auclair, François Perrot, Marc Cassot, François Dalou, Jacques Gripel, Michel Maurette, Tatiana Moukhine.
+Camus had a great admiration for Faulkner. In his play, he changed the dialogues substantially. According to John Philip Couch "In Requiem pour une nonne Camus achieved an unusual density and tension appropriate to tragedy... One may conclude that for the first time in his career Camus was capable of writing a serious play worthy of his accomplishments in the novel."
+The English Stage Company at the Royal Court Theatre presented William Faulkner's adaptation from the novel (although the Random House edition of the play gives some credit to Ruth Ford in developing the performance script).  The play opened in London on November 27, 1957 with Ruth Ford as Temple and a cast that included Zachary Scott and Bertice Reading.  It was …
 
 ## Run
 
@@ -34,8 +195,14 @@ sources:
 | Previewed from | — |
 | Closed | 1959-03-07 |
 | Performances | 43 |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,12 +211,23 @@ sources:
 | Gavin Stevens | Zachary Scott |
 | Governor | House Jameson |
 | Gowan Stevens | Scott McKay |
-| Mr. Tubbs | Alan North, John Dorman |
-| Mrs. Gowan Stevens | Carol Gustafson, Ruth Ford |
-| Nancy Manningoe | Bertice Reading, Royce Wallace |
+| Mr. Tubbs | Alan North |
+| Mr. Tubbs | John Dorman |
+| Mrs. Gowan Stevens | Carol Gustafson |
+| Mrs. Gowan Stevens | Ruth Ford |
+| Nancy Manningoe | Bertice Reading |
+| Nancy Manningoe | Royce Wallace |
 | Pete | Christian Flanders |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -77,23 +255,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Alan North |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | William Faulkner |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Requiem for a Nun (play)](https://en.wikipedia.org/wiki/Requiem_for_a_Nun_%28play%29) (CC BY-SA).

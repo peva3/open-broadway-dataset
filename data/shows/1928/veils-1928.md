@@ -1,25 +1,335 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317531"
 title: "Veils"
 slug: "veils-1928"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1928-03-13"
-closing_date: null
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Forrest Theatre"
-  city: "New York"
-  id: "7006"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-03-13"
+  closing: null
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Forrest Theatre"
+      city: "New York"
+      start: "1928-03-13"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mamie"
+      performer: "Agatha Lowry"
+      person_id: "1267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Francis"
+      performer: "Alan Floud"
+      person_id: "1814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake"
+      performer: "Alan Winterburn"
+      person_id: "1967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Col. Gerard Owens"
+      performer: "Alex Loghe"
+      person_id: "2512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane"
+      performer: "Alice Manny"
+      person_id: "3375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Louise"
+      performer: "Ann Sherman"
+      person_id: "5421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim"
+      performer: "Arthur R Vinton"
+      person_id: "7248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clifford Sturgis"
+      performer: "Arthur Wellington"
+      person_id: "7386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Agnes"
+      performer: "Charlotte Granville"
+      person_id: "17309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Birdie"
+      performer: "Charlotte Wilkins"
+      person_id: "17399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julien Macklin"
+      performer: "Chris Holt"
+      person_id: "17719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Detective"
+      performer: "Donald Page"
+      person_id: "24348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Mary"
+      performer: "Elsa Shelley"
+      person_id: "30270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Theresa"
+      performer: "Florence Foxhall"
+      person_id: "34042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mag"
+      performer: "Florence Pendleton"
+      person_id: "34203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Angela Lumis"
+      performer: "Frances Underwood"
+      person_id: "34853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Butler"
+      performer: "Frank B Miller"
+      person_id: "35190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike Brady"
+      performer: "George Rogers"
+      person_id: "39323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flossie"
+      performer: "Grace Allen"
+      person_id: "41394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "His Grace the Archbishop"
+      performer: "Grant Stewart"
+      person_id: "41829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lil"
+      performer: "Helen O'Donnell"
+      person_id: "45497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Gertrude"
+      performer: "Helen Steele"
+      person_id: "45613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar Van Wyck"
+      performer: "Henry Crosby"
+      person_id: "46066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Reverend Mother Superior"
+      performer: "Hilda Spong"
+      person_id: "47028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosa"
+      performer: "Irene Winston"
+      person_id: "48588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prison Guard"
+      performer: "J Manley"
+      person_id: "49210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Bum"
+      performer: "John Mackley"
+      person_id: "58042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Annie Hughes"
+      performer: "Julia Ralph"
+      person_id: "61014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Veronica"
+      performer: "Mary Moore"
+      person_id: "76126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nell Baxter"
+      performer: "Mary Tabor"
+      person_id: "76287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patricia Kent"
+      performer: "Mimi Helmuth"
+      person_id: "80176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gladice"
+      performer: "Nancy Chalmers"
+      person_id: "83441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Robert Sloan"
+      performer: "Warren William"
+      person_id: "109558"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Donald Heywood"
+      person_id: "24272"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Edward Elsner"
+      person_id: "27846"
+  producers:
+    - role: "producer"
+      name: "A A Snyder"
+      person_id: "106"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Veils
@@ -34,8 +344,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 4 |
-| Theatre | Forrest Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Forrest Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -75,7 +391,11 @@ sources:
 | Sister Veronica | Mary Moore |
 | The Reverend Mother Superior | Hilda Spong |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -89,11 +409,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Edward Elsner |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | A A Snyder |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -101,19 +433,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | bookwriter | Irving Kaye Davis |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

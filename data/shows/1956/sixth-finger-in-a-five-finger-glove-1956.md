@@ -1,25 +1,214 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321265"
 title: "Sixth Finger in a Five Finger Glove"
 slug: "sixth-finger-in-a-five-finger-glove-1956"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1956-10-08"
-closing_date: "1956-10-09"
-preview_date: null
-performances: 2
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1956-10-08"
+  closing: "1956-10-09"
+counts:
+  previews: null
+  performances: 2
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "1956-10-08"
+      end: "1956-10-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Andy Barrett"
+      performer: "Bill Zuckert"
+      person_id: "11327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor Thomas E. Seller"
+      performer: "Bruce Evans"
+      person_id: "13164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herb Ingersoll"
+      performer: "Charles Campbell"
+      person_id: "16044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stu Norton"
+      performer: "Charles Mendick"
+      person_id: "16742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Peter Hoenig"
+      performer: "Conrad Bain"
+      person_id: "19492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Castellano"
+      performer: "Frank Campanella"
+      person_id: "35276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Erna Kuloc"
+      performer: "Gladys Holland"
+      person_id: "40805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matt Holly"
+      performer: "Jimmie Komack"
+      person_id: "55616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vincent Vanyard"
+      performer: "Leopold Badia"
+      person_id: "66562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samuel Holly"
+      performer: "Mike Keene"
+      person_id: "79605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. John Evans"
+      performer: "Paul Huber"
+      person_id: "87705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Ferguson"
+      performer: "Salome Jens"
+      person_id: "98009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edgar Pinnell, Jr."
+      performer: "Samuel Gray"
+      person_id: "98345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle Harry"
+      performer: "Walter Fisher"
+      person_id: "109054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandfather Holly"
+      performer: "Wyrley Birch"
+      person_id: "112177"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Charles Strouse"
+      person_id: "17016"
+    - department: "direction"
+      role: "director"
+      name: "John Holden"
+      person_id: "57738"
+    - department: "design"
+      role: "scenic designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+  producers:
+    - role: "producer"
+      name: "Thelma Finger"
+      person_id: "104025"
+  crew:
+    - role: "stage manager"
+      name: "Richard Platt"
+      person_id: "93045"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Sixth Finger in a Five Finger Glove
@@ -34,8 +223,14 @@ sources:
 | Previewed from | — |
 | Closed | 1956-10-09 |
 | Performances | 2 |
-| Theatre | Longacre Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +252,11 @@ sources:
 | Uncle Harry | Walter Fisher |
 | Vincent Vanyard | Leopold Badia |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -90,23 +289,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Richard Platt |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Scott Michel |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

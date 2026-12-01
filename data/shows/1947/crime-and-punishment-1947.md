@@ -1,30 +1,435 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323457"
 title: "Crime and Punishment"
 slug: "crime-and-punishment-1947"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1947-12-22"
-closing_date: "1948-01-24"
-preview_date: null
-performances: 40
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "National Theatre"
-  city: "New York"
-  id: "7050"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1947-12-22"
+  closing: "1948-01-24"
+counts:
+  previews: null
+  performances: 40
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1947-12-22"
+      end: "1948-01-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dmitri Prokovitch Razoumikhin"
+      performer: "Alexander Scourby"
+      person_id: "2696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pulcheria Alexandrovna"
+      performer: "Alice John"
+      person_id: "3322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Widow"
+      performer: "Amy Douglass"
+      person_id: "4357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Man"
+      performer: "Arthur Griffin"
+      person_id: "7034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lebeziatnikoff"
+      performer: "Ben Morse"
+      person_id: "9261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polya"
+      performer: "Betty Lou Keim"
+      person_id: "10708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wife of Government Clerk"
+      performer: "Cecile Sherman"
+      person_id: "15655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Government Clerk"
+      performer: "David Elliott"
+      person_id: "21703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sonia"
+      performer: "Dolly Haas"
+      person_id: "23752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Casimir Stanislawowitch Looshinsky"
+      performer: "E A Krumschmidt"
+      person_id: "26018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amalia"
+      performer: "Elisabeth Neumann"
+      person_id: "29399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Lady"
+      performer: "Eugenia Woods"
+      person_id: "32489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nastasia"
+      performer: "Galina Talva"
+      person_id: "37565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Graham Ferguson"
+      person_id: "41774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Street Vendor"
+      performer: "Howard Fischer"
+      person_id: "47406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Matsagas"
+      person_id: "51875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Widow's Daughter"
+      performer: "Jeri Souvinet"
+      person_id: "54770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rodion Romanitch Raskolnikoff"
+      performer: "John Gielgud"
+      person_id: "57551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Vicari"
+      person_id: "58734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katerina Ivanna"
+      performer: "Lillian Gish"
+      person_id: "67383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dounia"
+      performer: "Marian Seldes"
+      person_id: "73238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marjorie Tas"
+      person_id: "74507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Diveny"
+      person_id: "75704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lizavieta"
+      performer: "Mary James"
+      person_id: "75898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "\"i\" Mary Stuart"
+      person_id: "76278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ex-Soldier"
+      performer: "Michael Arshansky"
+      person_id: "78426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Strange Man"
+      performer: "Mort Marshall"
+      person_id: "81903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Niels Miller"
+      person_id: "84807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivan"
+      performer: "Paton Price"
+      person_id: "86899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "Patrick McVey"
+      person_id: "87231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fomitch"
+      performer: "Richard Hayes"
+      person_id: "92805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zametoff"
+      performer: "Richard Purdy"
+      person_id: "93062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Street Vendor's Assistant"
+      performer: "Robert Donley"
+      person_id: "93992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Pastene"
+      person_id: "94642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priest"
+      performer: "Sandy Campbell"
+      person_id: "98533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon Zaharitch Marmeldoff"
+      performer: "Sanford Meisner"
+      person_id: "98576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lodger"
+      performer: "Scott Moore"
+      person_id: "99028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leda"
+      performer: "Sherry Smith"
+      person_id: "99833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daria"
+      performer: "Susan Steell"
+      person_id: "102196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Theodore Tenley"
+      person_id: "104204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porfiri Petrovitch"
+      performer: "Vladimir Sokoloff"
+      person_id: "108275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anyutka"
+      performer: "Wauna Paul"
+      person_id: "109578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coachman"
+      performer: "William Beal"
+      person_id: "110240"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Theodore Komisarjevsky"
+      person_id: "104156"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Forrest Thayer"
+      person_id: "34450"
+    - department: "design"
+      role: "costume designer"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "scenic designer"
+      name: "Paul Sherriff"
+      person_id: "87981"
+  producers:
+    - role: "associate producer"
+      name: "Bea Lawrence"
+      person_id: "8715"
+    - role: "producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+  crew:
+    - role: "assistant stage manager"
+      name: "Paton Price"
+      person_id: "86899"
+    - role: "stage manager"
+      name: "Paul Morrison"
+      person_id: "87854"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Crime and Punishment (play)"
+  url: "https://en.wikipedia.org/wiki/Crime_and_Punishment_%28play%29"
+  pageid: 27985376
+  match_score: 8
+  summary: "Crime and Punishment is a stage adaptation of Fyodor Dostoevsky's classic 1866 novel Crime and Punishment. The authors, Marilyn Campbell and Curt Columbus, created a 90-minute, three-person play, with each character playing multiple roles.\nThe play was performed at 59E59 St Theater with Writers' Theatre in 2007 in New York City. The New York Times, in its positive review of the play, rhetorically asked, \"Who would have thought that the novel no high school student has ever finished reading would make such engrossing theater?\" before promising that the Campbell and Columbus' stage adaptation would \"banish any bad memories you might have of trying to struggle through Dostoyevsky's book.\" The show received positive reviews in The Washington Post, The (Cleveland) Plain Dealer and The Seattle Times, as well.\nThe play was performed by the Arden Theatre Company in Philadelphia in 2006 and the Round House Theatre in Bethesda, Md., in 2007. In 2009, it was staged by Seattle's Intiman Theatre, the Cleveland Play House, and the Berkeley Repertory Theatre, and by the Kentucky Repertory Theatre in November 2010. It will be performed by the Boulder Ensemble Theatre Company in early …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Crime and Punishment
 
 *Revival play · opened 22 December 1947 at the National Theatre, New York*
+
+## Summary
+
+Crime and Punishment is a stage adaptation of Fyodor Dostoevsky's classic 1866 novel Crime and Punishment. The authors, Marilyn Campbell and Curt Columbus, created a 90-minute, three-person play, with each character playing multiple roles.
+The play was performed at 59E59 St Theater with Writers' Theatre in 2007 in New York City. The New York Times, in its positive review of the play, rhetorically asked, "Who would have thought that the novel no high school student has ever finished reading would make such engrossing theater?" before promising that the Campbell and Columbus' stage adaptation would "banish any bad memories you might have of trying to struggle through Dostoyevsky's book." The show received positive reviews in The Washington Post, The (Cleveland) Plain Dealer and The Seattle Times, as well.
+The play was performed by the Arden Theatre Company in Philadelphia in 2006 and the Round House Theatre in Bethesda, Md., in 2007. In 2009, it was staged by Seattle's Intiman Theatre, the Cleveland Play House, and the Berkeley Repertory Theatre, and by the Kentucky Repertory Theatre in November 2010. It will be performed by the Boulder Ensemble Theatre Company in early …
 
 ## Run
 
@@ -34,8 +439,14 @@ sources:
 | Previewed from | — |
 | Closed | 1948-01-24 |
 | Performances | 40 |
-| Theatre | National Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | National Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +461,15 @@ sources:
 | Dmitri Prokovitch Razoumikhin | Alexander Scourby |
 | Doctor | Patrick McVey |
 | Dounia | Marian Seldes |
-| Ensemble | "i" Mary Stuart, Graham Ferguson, James Matsagas, John Vicari, Marjorie Tas, Mary Diveny, Niels Miller, Robert Pastene, Theodore Tenley |
+| Ensemble | Theodore Tenley |
+| Ensemble | Graham Ferguson |
+| Ensemble | James Matsagas |
+| Ensemble | John Vicari |
+| Ensemble | Marjorie Tas |
+| Ensemble | Mary Diveny |
+| Ensemble | "i" Mary Stuart |
+| Ensemble | Niels Miller |
+| Ensemble | Robert Pastene |
 | Ex-Soldier | Michael Arshansky |
 | Fomitch | Richard Hayes |
 | Government Clerk | David Elliott |
@@ -77,7 +496,15 @@ sources:
 | Wife of Government Clerk | Cecile Sherman |
 | Zametoff | Richard Purdy |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -111,6 +538,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Paton Price |
 | stage manager | Paul Morrison |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -119,17 +550,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production associate | Virginia Bolen |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Crime and Punishment (play)](https://en.wikipedia.org/wiki/Crime_and_Punishment_%28play%29) (CC BY-SA).

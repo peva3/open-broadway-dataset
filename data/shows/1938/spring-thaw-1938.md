@@ -1,30 +1,192 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317383"
 title: "Spring Thaw"
 slug: "spring-thaw-1938"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1938-03-21"
-closing_date: null
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1938-03-21"
+  closing: null
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1938-03-21"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Garsh"
+      performer: "Esther Mitchell"
+      person_id: "31869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georges Lebard"
+      performer: "Guido Nadzo"
+      person_id: "42148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beekman"
+      performer: "J P Wilson"
+      person_id: "49675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myrtle"
+      performer: "Jane Gordon"
+      person_id: "52584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bee"
+      performer: "Lillian Emerson"
+      person_id: "67358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "Mary Philips"
+      person_id: "76179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luke Beebe"
+      performer: "Maurice Wells"
+      person_id: "77249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernice"
+      performer: "Natalia Danesi"
+      person_id: "83771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Parkinson"
+      performer: "Robert Wallsten"
+      person_id: "94957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willie"
+      performer: "Roland Young"
+      person_id: "95531"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Arthur Hopkins"
+      person_id: "7072"
+    - department: "design"
+      role: "costume designer"
+      name: "Bianca Stroock"
+      person_id: "10996"
+    - department: "design"
+      role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers:
+    - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Spring Thaw"
+  url: "https://en.wikipedia.org/wiki/Spring_Thaw"
+  pageid: 21425938
+  match_score: 4
+  summary: "Spring Thaw was an annual Canadian theatrical revue first produced in Toronto, Ontario, in 1948 by the New Play Society. Combining topical sketches, songs, solos and impersonations, the show satirized Canadian politics, culture and current events and became one of the best-known Canadian revues of the postwar period. It ran annually from 1948 to 1971 and was later revived in the 1980s.\nThe revue was closely associated with Dora Mavor Moore and her son Mavor Moore, and became a showcase for Canadian performers and writers including Don Harron, Jane Mallett, Eric Christmas, Alfie Scopp, Dave Broadfoot, Barbara Hamilton, Don Francks, Robert Goulet, Norman Jewison, Lou Jacobi, Alan Lund and others."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Spring Thaw
 
 *Unknown · opened 21 March 1938 at the Martin Beck Theatre, New York*
+
+## Summary
+
+Spring Thaw was an annual Canadian theatrical revue first produced in Toronto, Ontario, in 1948 by the New Play Society. Combining topical sketches, songs, solos and impersonations, the show satirized Canadian politics, culture and current events and became one of the best-known Canadian revues of the postwar period. It ran annually from 1948 to 1971 and was later revived in the 1980s.
+The revue was closely associated with Dora Mavor Moore and her son Mavor Moore, and became a showcase for Canadian performers and writers including Don Harron, Jane Mallett, Eric Christmas, Alfie Scopp, Dave Broadfoot, Barbara Hamilton, Don Francks, Robert Goulet, Norman Jewison, Lou Jacobi, Alan Lund and others.
 
 ## Run
 
@@ -34,8 +196,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 8 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +220,15 @@ sources:
 | Myrtle | Jane Gordon |
 | Willie | Roland Young |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -73,25 +249,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Max Gordon |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Clare Kummer |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Spring Thaw](https://en.wikipedia.org/wiki/Spring_Thaw) (CC BY-SA).

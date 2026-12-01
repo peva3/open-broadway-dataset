@@ -1,31 +1,378 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3231"
 title: "Anyone Can Whistle"
 slug: "anyone-can-whistle-1964"
+aliases:
+  - "The Natives are Restless (working title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1964-04-04"
-closing_date: "1964-04-11"
-preview_date: null
-performances: 9
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Forrest Theatre"
-  city: "Philadelphia"
-  id: "5124"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1964-04-04"
+  closing: "1964-04-11"
+counts:
+  previews: null
+  performances: 9
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Forrest Theatre"
+        city: "Philadelphia"
+        start: "1964-04-04"
+        end: "1964-04-11"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
+      performer: "Alan Johnson"
+      person_id: "1852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cora Hoover Hooper"
+      performer: "Angela Lansbury"
+      person_id: "4963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Treasurer Cooley"
+      performer: "Arnold Soboloff"
+      person_id: "6744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
+      performer: "Barbara Lang"
+      person_id: "8283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
+      performer: "Barbara Monte"
+      person_id: "8329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
+      performer: "Bettye Jenkins"
+      person_id: "10880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
+      performer: "Dick Ensslen"
+      person_id: "23462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Detmold"
+      performer: "Don Doherty"
+      person_id: "23946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
+      performer: "Donald Stewart"
+      person_id: "24379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
+      performer: "Eleonore Treiber"
+      person_id: "29276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
+      performer: "Eugene Edwards"
+      person_id: "32344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Comptroller Schub"
+      performer: "Gabriel Dell"
+      person_id: "37431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
+      performer: "Georgia Creighton"
+      person_id: "39701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
+      performer: "Hanne Marie Reiner"
+      person_id: "43084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. Bowden Hapgood"
+      performer: "Harry Guardino"
+      person_id: "44010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John"
+      performer: "Harvey Evans"
+      person_id: "44563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
+      performer: "Jack Murray"
+      person_id: "50522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Magruder"
+      performer: "James Frawley"
+      person_id: "51530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
+      performer: "Janet Hayes"
+      person_id: "52874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baby Joan"
+      performer: "Jeanne Tanzy"
+      person_id: "54041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
+      performer: "Jeff Killion"
+      person_id: "54189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the boys"
+      performer: "Larry Roquemore"
+      person_id: "64787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fay Apple"
+      performer: "Lee Remick"
+      person_id: "65712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
+      performer: "Lester Wilson"
+      person_id: "66879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
+      performer: "Loren Hightower"
+      person_id: "68541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
+      performer: "Odette Phillips"
+      person_id: "85673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
+      performer: "Patricia Kelly"
+      person_id: "87022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
+      performer: "Paula Lloyd"
+      person_id: "88153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Schroeder"
+      performer: "Peg Murray"
+      person_id: "88454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the boys"
+      performer: "Sterling Clark"
+      person_id: "101448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
+      performer: "Susan Borree"
+      person_id: "102042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie, nurse, deputy, townsperson, pilgrim, tourist"
+      performer: "William Reilly"
+      person_id: "111376"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "dance music arranger"
+      name: "Betty Walberg"
+      person_id: "10844"
+    - department: "music"
+      role: "orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "musical director"
+      name: "Herbert Greene"
+      person_id: "46612"
+    - department: "music"
+      role: "composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "direction"
+      role: "director"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "direction"
+      role: "choreographer"
+      name: "Herbert Ross"
+      person_id: "46704"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "costume designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+  producers:
+    - role: "producer"
+      name: "Diana Krasny"
+      person_id: "23289"
+  crew:
+    - role: "stage manager"
+      name: "Don Doherty"
+      person_id: "23946"
+    - role: "production stage manager"
+      name: "James S Gelb"
+      person_id: "52116"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Anyone Can Whistle"
+  url: "https://en.wikipedia.org/wiki/Anyone_Can_Whistle"
+  pageid: 2950
+  match_score: 6
+  summary: "Anyone Can Whistle is a musical with music and lyrics by Stephen Sondheim, and a book by Arthur Laurents. Described as \"a satire on conformity and the insanity of the so-called sane,\" the show tells a story of an economically depressed town whose corrupt mayor decides to create a fake miracle in order to attract tourists. The phony miracle draws the attention of an emotionally inhibited nurse, a crowd of inmates from a local asylum, and a doctor with secrets of his own.\nFollowing a tryout period in Philadelphia, Anyone Can Whistle opened at the Majestic Theatre on April 4, 1964, with Angela Lansbury making her stage musical debut. The show received widely varied reviews (including negative notices from the New York Times and the New York Herald Tribune), and closed after a run of twelve previews and nine performances. \nWhile the score has become an acclaimed part of Sondheim's canon, Anyone Can Whistle has seen relatively few productions compared to other Sondheim musicals. The title song, \"Everybody Says Don't\", and \"There Won't Be Trumpets\" have been performed widely."
+  plot: "The story is set in an imaginary American town that has gone bankrupt. (Its former major industry was an unidentified product that never wore out. Everyone has one now, and no one needs a replacement.) The only place in town doing good business is the local mental asylum, known as \"The Cookie Jar\", whose inmates look much healthier than the disgruntled townspeople (\"I'm Like the Bluebird\"). All the money is in the hands of Cora Hoover Hooper, the stylish, ruthless mayoress and her cronies – Comptroller Schub, Treasurer Cooley, and Police Chief Magruder. Cora appears carried in a litter by her backup singers, and admits that she can accept anything except unpopularity (\"Me and My Town\"). The scheming Comptroller Schub tells her that he has a plan to save her administration and the town, promising, \"It's unethical.\" He tells her to meet him at the rock on the edge of town. At the rock, a local mother, Mrs. Schroeder, tries to tell her child, Baby Joan, to come down from the rock, when Baby Joan licks it – and a spring of water begins flowing from it. The town instantly proclaims a miracle, and Cora and her council eagerly anticipate tourist dollars as they boast of the water's curative powers (\"Miracle Song\").\nIt is soon revealed to Cora that the miracle is a fake, controlled by a pump inside the rock. The only person in town who doubts the miracle is Fay Apple, a skeptical but idealistic young nurse from the Cookie Jar. She appears at the rock with all forty-nine of the inmates -- or \"Cookies\" -- in tow, intending to let them take some of the water. Schub realizes that if they drink the water and remain insane, people will discover the fraud. As he tries to stop Fay, the inmates mingle with the townspeople, until no one can guess who is who. Fay disappears and, hiding from the police, admits that she hopes for a hero to deliver the town from Cora and her lackeys (\"There Won't Be Trumpets\"). \nCora arrives on the scene with the Cookie Jar's manager, Dr. Detmold, who says that Fay has taken the records to identify the inmates. He tells Cora that he is expecting a new assistant who might help them. At that moment a mysterious stranger, J. Bowden Hapgood, arrives asking for directions to the Cookie Jar. He is instantly taken for the new assistant. Asked to identify the missing Cookies, Hapgood begins questioning random people and sorting them into two groups, group A, and group one, without divulging which group is the sane one. The town council becomes suspicious, but Hapgood simply questions them until they begin to doubt their own sanity. Cora is too caught up with his logic to care (\"Simple\"). As the extended musical sequence ends, the lights black out except for a spotlight on Hapgood, who announces to the audience, \"You are all mad!\" Seconds later, the stage lights are restored, and the cast is revealed in theater seats, holding programs, applauding the audience, as the act ends.\n\nThe two groups are now in a bitter rivalry over which is the sane group (\"A-1 March\"). Another stranger, a French woman in a feathered coat appears. It is really Fay Apple in disguise. She introduces herself as the Lady from Lourdes, a professional Miracle Inspector, who has come to investigate the miracle. As Schub runs off to warn Cora, Fay seeks out Hapgood in his hotel, and the two seduce each other in the style of a French romantic film (\"Come Play Wiz Me\"). \nFay tries to get Hapgood's help in exposing the miracle. Hapgood, however, sees through her disguise and wants to question her first. Fay refuses to take her wig off and confesses to him that this disguise, leftover from a college play, is the only way she can break out of her shell. She begins to hope, however, that Hapgood may be the one who can help her learn to be free (\"Anyone Can Whistle\"). Meanwhile, the two groups continue to march, and Cora, trying to give a speech, realizes that Hapgood has stolen her limelight (\"A Parade in Town\"). \nShe and Schub plan an emergency meeting at her …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Anyone Can Whistle
 
 *Original musical · opened 04 April 1964 at the Forrest Theatre, Philadelphia*
+
+## Summary
+
+Anyone Can Whistle is a musical with music and lyrics by Stephen Sondheim, and a book by Arthur Laurents. Described as "a satire on conformity and the insanity of the so-called sane," the show tells a story of an economically depressed town whose corrupt mayor decides to create a fake miracle in order to attract tourists. The phony miracle draws the attention of an emotionally inhibited nurse, a crowd of inmates from a local asylum, and a doctor with secrets of his own.
+Following a tryout period in Philadelphia, Anyone Can Whistle opened at the Majestic Theatre on April 4, 1964, with Angela Lansbury making her stage musical debut. The show received widely varied reviews (including negative notices from the New York Times and the New York Herald Tribune), and closed after a run of twelve previews and nine performances. 
+While the score has become an acclaimed part of Sondheim's canon, Anyone Can Whistle has seen relatively few productions compared to other Sondheim musicals. The title song, "Everybody Says Don't", and "There Won't Be Trumpets" have been performed widely.
 
 ## Run
 
@@ -35,8 +382,18 @@ sources:
 | Previewed from | — |
 | Closed | 1964-04-11 |
 | Performances | 9 |
-| Theatre | Forrest Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Forrest Theatre | Philadelphia | 1964-04-04 | 1964-04-11 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -45,17 +402,41 @@ sources:
 | Baby Joan | Jeanne Tanzy |
 | Chief Magruder | James Frawley |
 | Comptroller Schub | Gabriel Dell |
-| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Alan Johnson, Barbara Lang, Barbara Monte, Bettye Jenkins, Dick Ensslen, Donald Stewart, Eleonore Treiber, Eugene Edwards, Georgia Creighton, Hanne Marie Reiner, Jack Murray, Janet Hayes, Jeff Killion, Lester Wilson, Loren Hightower, Odette Phillips, Patricia Kelly, Paula Lloyd, Susan Borree, William Reilly |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Susan Borree |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Bettye Jenkins |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist | William Reilly |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Alan Johnson |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Dick Ensslen |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Donald Stewart |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Eleonore Treiber |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Eugene Edwards |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Georgia Creighton |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Hanne Marie Reiner |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Jack Murray |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Janet Hayes |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Jeff Killion |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Lester Wilson |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Loren Hightower |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Barbara Lang |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Barbara Monte |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Odette Phillips |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Patricia Kelly |
+| Cookie, nurse, deputy, townsperson, pilgrim, tourist | Paula Lloyd |
 | Cora Hoover Hooper | Angela Lansbury |
 | Dr. Detmold | Don Doherty |
 | Fay Apple | Lee Remick |
 | J. Bowden Hapgood | Harry Guardino |
 | John | Harvey Evans |
 | Mrs. Schroeder | Peg Murray |
-| One of the boys | Larry Roquemore, Sterling Clark |
+| One of the boys | Sterling Clark |
+| One of the boys | Larry Roquemore |
 | Treasurer Cooley | Arnold Soboloff |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -95,24 +476,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | James S Gelb |
 | stage manager | Don Doherty |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Arthur Laurents |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The story is set in an imaginary American town that has gone bankrupt. (Its former major industry was an unidentified product that never wore out. Everyone has one now, and no one needs a replacement.) The only place in town doing good business is the local mental asylum, known as "The Cookie Jar", whose inmates look much healthier than the disgruntled townspeople ("I'm Like the Bluebird"). All the money is in the hands of Cora Hoover Hooper, the stylish, ruthless mayoress and her cronies – Comptroller Schub, Treasurer Cooley, and Police Chief Magruder. Cora appears carried in a litter by her backup singers, and admits that she can accept anything except unpopularity ("Me and My Town"). The scheming Comptroller Schub tells her that he has a plan to save her administration and the town, promising, "It's unethical." He tells her to meet him at the rock on the edge of town. At the rock, a local mother, Mrs. Schroeder, tries to tell her child, Baby Joan, to come down from the rock, when Baby Joan licks it – and a spring of water begins flowing from it. The town instantly proclaims a miracle, and Cora and her council eagerly anticipate tourist dollars as they boast of the water's curative powers ("Miracle Song").
+It is soon revealed to Cora that the miracle is a fake, controlled by a pump inside the rock. The only person in town who doubts the miracle is Fay Apple, a skeptical but idealistic young nurse from the Cookie Jar. She appears at the rock with all forty-nine of the inmates -- or "Cookies" -- in tow, intending to let them take some of the water. Schub realizes that if they drink the water and remain insane, people will discover the fraud. As he tries to stop Fay, the inmates mingle with the townspeople, until no one can guess who is who. Fay disappears and, hiding from the police, admits that she hopes for a hero to deliver the town from Cora and her lackeys ("There Won't Be Trumpets"). 
+Cora arrives on the scene with the Cookie Jar's manager, Dr. Detmold, who says that Fay has taken the records to identify the inmates. He tells Cora that he is expecting a new assistant who might help them. At that moment a mysterious stranger, J. Bowden Hapgood, arrives asking for directions to the Cookie Jar. He is instantly taken for the new assistant. Asked to identify the missing Cookies, Hapgood begins questioning random people and sorting them into two groups, group A, and group one, without divulging which group is the sane one. The town council becomes suspicious, but Hapgood simply questions them until they begin to doubt their own sanity. Cora is too caught up with his logic to care ("Simple"). As the extended musical sequence ends, the lights black out except for a spotlight on Hapgood, who announces to the audience, "You are all mad!" Seconds later, the stage lights are restored, and the cast is revealed in theater seats, holding programs, applauding the audience, as the act ends.
+
+The two groups are now in a bitter rivalry over which is the sane group ("A-1 March"). Another stranger, a French woman in a feathered coat appears. It is really Fay Apple in disguise. She introduces herself as the Lady from Lourdes, a professional Miracle Inspector, who has come to investigate the miracle. As Schub runs off to warn Cora, Fay seeks out Hapgood in his hotel, and the two seduce each other in the style of a French romantic film ("Come Play Wiz Me"). 
+Fay tries to get Hapgood's help in exposing the miracle. Hapgood, however, sees through her disguise and wants to question her first. Fay refuses to take her wig off and confesses to him that this disguise, leftover from a college play, is the only way she can break out of her shell. She begins to hope, however, that Hapgood may be the one who can help her learn to be free ("Anyone Can Whistle"). Meanwhile, the two groups continue to march, and Cora, trying to give a speech, realizes that Hapgood has stolen her limelight ("A Parade in Town"). 
+She and Schub plan an emergency meeting at her …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is in Philadelphia, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Anyone Can Whistle](https://en.wikipedia.org/wiki/Anyone_Can_Whistle) (CC BY-SA).

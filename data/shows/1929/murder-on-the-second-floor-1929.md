@@ -1,30 +1,182 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315160"
 title: "Murder on the Second Floor"
 slug: "murder-on-the-second-floor-1929"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1929-09-11"
-closing_date: null
-preview_date: null
-performances: 45
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Eltinge 42nd Street Theatre"
-  city: "New York"
-  id: "7230"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-09-11"
+  closing: null
+counts:
+  previews: null
+  performances: 45
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Eltinge 42nd Street Theatre"
+      city: "New York"
+      start: "1929-09-11"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Joseph Reynolds"
+      performer: "Charles Brown"
+      person_id: "16013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Snell"
+      performer: "Dursilla Wills"
+      person_id: "25949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Rose Armitage"
+      performer: "Florence Edney"
+      person_id: "34018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jam Singh"
+      performer: "George Probert"
+      person_id: "39262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Police Constable"
+      performer: "Henry Warwick"
+      person_id: "46441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Police Inspector"
+      performer: "John R Turnbull"
+      person_id: "58385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hugh Bromilow"
+      performer: "Laurence Olivier"
+      person_id: "65137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward Armitage"
+      performer: "OB Clarence"
+      person_id: "85625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvia Armitage"
+      performer: "Phyllis Konstam"
+      person_id: "90063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy Timson"
+      performer: "Viola Lyel"
+      person_id: "107582"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "William Mollison"
+      person_id: "111192"
+  producers:
+    - role: "producer"
+      name: "A H Woods"
+      person_id: "211"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Murder on the Second Floor (play)"
+  url: "https://en.wikipedia.org/wiki/Murder_on_the_Second_Floor_%28play%29"
+  pageid: 32861349
+  match_score: 13
+  summary: "Murder on the Second Floor is a play by Frank Vosper. The 1929 Broadway play was produced by Albert H. Woods and directed by William Mollison."
+  plot: "Murder on the Second Floor is a three-act play written by British actor and playwright Frank Vosper. The play is a psychological thriller set in a Bloomsbury boarding house. The narrative centers on Joseph Reynolds, a struggling novelist who resides on the second floor. As Reynolds becomes obsessed with crafting a murder mystery plot, the line between his fiction and reality begins to blur, leading to a series of actual murders within the boarding house. The play delves into themes of obsession, the creative process, and the thin veil separating imagination from reality."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Murder on the Second Floor
 
 *Original play · opened 11 September 1929 at the Eltinge 42nd Street Theatre, New York*
+
+## Summary
+
+Murder on the Second Floor is a play by Frank Vosper. The 1929 Broadway play was produced by Albert H. Woods and directed by William Mollison.
 
 ## Run
 
@@ -34,8 +186,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 45 |
-| Theatre | Eltinge 42nd Street Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Eltinge 42nd Street Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +210,15 @@ sources:
 | Mrs. Rose Armitage | Florence Edney |
 | Sylvia Armitage | Phyllis Konstam |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -60,11 +226,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | William Mollison |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | A H Woods |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -72,19 +250,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Frank Vosper |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Murder on the Second Floor is a three-act play written by British actor and playwright Frank Vosper. The play is a psychological thriller set in a Bloomsbury boarding house. The narrative centers on Joseph Reynolds, a struggling novelist who resides on the second floor. As Reynolds becomes obsessed with crafting a murder mystery plot, the line between his fiction and reality begins to blur, leading to a series of actual murders within the boarding house. The play delves into themes of obsession, the creative process, and the thin veil separating imagination from reality.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Murder on the Second Floor (play)](https://en.wikipedia.org/wiki/Murder_on_the_Second_Floor_%28play%29) (CC BY-SA).

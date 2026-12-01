@@ -1,25 +1,370 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316367"
 title: "Schoolhouse on the Lot"
 slug: "schoolhouse-on-the-lot-1938"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1938-03-22"
-closing_date: null
-preview_date: null
-performances: 55
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ritz Theatre"
-  city: "New York"
-  id: "7057"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1938-03-22"
+  closing: null
+counts:
+  previews: null
+  performances: 55
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ritz Theatre"
+      city: "New York"
+      start: "1938-03-22"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "George Lewin"
+      performer: "Averell Harris"
+      person_id: "7826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly Shepard"
+      performer: "Betty Philson"
+      person_id: "10773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sampson"
+      performer: "Buford Armitage"
+      person_id: "13456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Landers"
+      performer: "Carter Blake"
+      person_id: "15191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Charles Wagenheim"
+      person_id: "17109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Pelham"
+      person_id: "22131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donnie"
+      performer: "Donald Brown"
+      person_id: "24182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Fish"
+      performer: "Eda Heinemann"
+      person_id: "26664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edward Barry"
+      person_id: "27685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philip Heming"
+      performer: "Edward Ryan Jr."
+      person_id: "28263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeannette Logan"
+      performer: "Eleanor Flagg"
+      person_id: "29041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. Robert Fowler"
+      performer: "Frederic Clark"
+      person_id: "36786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Woods"
+      performer: "Gerald A Cornell"
+      person_id: "39844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy Merritt"
+      performer: "Gerard Sloane"
+      person_id: "40048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J.G. Hamilton"
+      performer: "Houseley Stevens"
+      person_id: "47339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peggy Walsh"
+      performer: "Hylah Coley"
+      person_id: "47839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby"
+      performer: "Jack Kelly"
+      person_id: "50376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benny"
+      performer: "James Moore"
+      person_id: "51931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly Shepard"
+      performer: "Jean Harris"
+      person_id: "53584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Terry"
+      performer: "Joe Brown Jr."
+      person_id: "56251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Julanne Sack"
+      person_id: "60834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Texas"
+      performer: "June Curtis"
+      person_id: "61403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susie"
+      performer: "Lucille Low"
+      person_id: "69915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carol Birch"
+      performer: "Mary Mason"
+      person_id: "76070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janice"
+      performer: "Nancy Barnwell"
+      person_id: "83420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cynthia Wayne"
+      performer: "Nancy Sheridan"
+      person_id: "83589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Natalie"
+      performer: "Natalynne LaGoff"
+      person_id: "83870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nate Sack"
+      person_id: "83892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Driscoll"
+      performer: "Onslow Stevens"
+      person_id: "86083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Make-Up Man"
+      performer: "Paton Price"
+      person_id: "86899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Manning"
+      person_id: "92953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lawrence M. Stone"
+      performer: "Robert H Harris"
+      person_id: "94188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Pelham"
+      person_id: "94654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mickey"
+      performer: "Sidney Lumet"
+      person_id: "100125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Zarbel"
+      performer: "Thomas F Tracey"
+      person_id: "104460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Virginia Dunning"
+      person_id: "107856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herman Godansky"
+      performer: "Walter Armin"
+      person_id: "108917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank"
+      performer: "William Foran"
+      person_id: "110616"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Philip Dunning"
+      person_id: "89708"
+    - department: "design"
+      role: "scenic designer"
+      name: "Arne Lundborg"
+      person_id: "6682"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "George Jessel"
+      person_id: "38940"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Schoolhouse on the Lot
@@ -34,8 +379,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 55 |
-| Theatre | Ritz Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ritz Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,9 +397,16 @@ sources:
 | Carol Birch | Mary Mason |
 | Charlie Landers | Carter Blake |
 | Cynthia Wayne | Nancy Sheridan |
-| Dolly Shepard | Betty Philson, Jean Harris |
+| Dolly Shepard | Betty Philson |
+| Dolly Shepard | Jean Harris |
 | Donnie | Donald Brown |
-| Ensemble | David Pelham, Edward Barry, Julanne Sack, Nate Sack, Richard Manning, Robert Pelham, Virginia Dunning |
+| Ensemble | Virginia Dunning |
+| Ensemble | David Pelham |
+| Ensemble | Edward Barry |
+| Ensemble | Julanne Sack |
+| Ensemble | Nate Sack |
+| Ensemble | Richard Manning |
+| Ensemble | Robert Pelham |
 | Frank | William Foran |
 | George Lewin | Averell Harris |
 | Herman Godansky | Walter Armin |
@@ -73,7 +431,15 @@ sources:
 | Terry | Joe Brown Jr. |
 | Texas | June Curtis |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -93,25 +459,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer (by arrangement with) | George Jessel |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Joseph A Fields |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

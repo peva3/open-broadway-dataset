@@ -1,30 +1,217 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316989"
 title: "Those We Love"
 slug: "those-we-love-1930"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1930-02-19"
-closing_date: null
-preview_date: null
-performances: 77
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1930-02-19"
+  closing: null
+counts:
+  previews: null
+  performances: 77
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1930-02-19"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "May Williston"
+      performer: "Armina Marshall"
+      person_id: "6666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Blake"
+      performer: "Charles Waldron"
+      person_id: "17114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rickie"
+      performer: "Edwin Philips"
+      person_id: "28561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen"
+      performer: "\"iii\" Elizabeth Taylor"
+      person_id: "29776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertie Parker"
+      performer: "Franklyn Fox"
+      person_id: "36218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ashton Copeland"
+      performer: "G Albert Smith"
+      person_id: "37259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederick Williston"
+      performer: "George Abbott"
+      person_id: "38274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valerie Parker"
+      performer: "Helen Flint"
+      person_id: "45185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Stranger"
+      performer: "J Ascher Smith"
+      person_id: "49260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clifford Aiken"
+      performer: "John Stokes"
+      person_id: "58613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daley"
+      performer: "Joseph Crehan"
+      person_id: "59512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evelyn"
+      performer: "Josephine Hull"
+      person_id: "60202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julia Aiken"
+      performer: "Madeleine King"
+      person_id: "71259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eloise Hart"
+      performer: "Natalie Potter"
+      person_id: "83845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake"
+      performer: "Percy Kilbride"
+      person_id: "88870"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "George Abbott"
+      person_id: "38274"
+  producers:
+    - role: "producer"
+      name: "Philip Dunning"
+      person_id: "89708"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Those We Love"
+  url: "https://en.wikipedia.org/wiki/Those_We_Love"
+  pageid: 34163127
+  match_score: 4
+  summary: "Those We Love is a 1932 American pre-Code film directed by Robert Florey. It was adapted by F. Hugh Herbert from the play by George Abbott and S.K. Lauren. The film was independently produced and distributed."
+  plot: "A young author marries the woman who bought the first copy of his book. Their happy married life is later threatened by another woman."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Those We Love
 
 *Original play · opened 19 February 1930 at the John Golden Theatre, New York*
+
+## Summary
+
+Those We Love is a 1932 American pre-Code film directed by Robert Florey. It was adapted by F. Hugh Herbert from the play by George Abbott and S.K. Lauren. The film was independently produced and distributed.
 
 ## Run
 
@@ -34,8 +221,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 77 |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +250,15 @@ sources:
 | Rickie | Edwin Philips |
 | Valerie Parker | Helen Flint |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -65,11 +266,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | George Abbott |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Philip Dunning |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -77,19 +290,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | S K Lauren |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A young author marries the woman who bought the first copy of his book. Their happy married life is later threatened by another woman.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Those We Love](https://en.wikipedia.org/wiki/Those_We_Love) (CC BY-SA).

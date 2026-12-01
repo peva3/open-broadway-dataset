@@ -1,25 +1,165 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311693"
 title: "Prune Danish"
 slug: "prune-danish-2002"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2002-10-22"
-closing_date: "2002-12-01"
-preview_date: null
-performances: 39
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2002-10-22"
+  closing: "2002-12-01"
+counts:
+  previews: null
+  performances: 39
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "2002-10-22"
+      end: "2002-12-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Jackie Mason"
+      person_id: "50820"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Jackie Mason"
+      person_id: "50820"
+    - department: "design"
+      role: "sound designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Douglas Graves"
+      person_id: "25679"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Michael Patterson"
+      person_id: "79053"
+    - department: "design"
+      role: "lighting designer"
+      name: "Traci Klainer"
+      person_id: "106052"
+  producers:
+    - role: "producer"
+      name: "Jon Stoll"
+      person_id: "59067"
+  crew:
+    - role: "production stage manager"
+      name: "Don Myers"
+      person_id: "24053"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2002-10-13"
+  last_week: "2002-12-01"
+  weeks: 8
+  total_gross: 2080448
+  total_attendance: 35323
+  total_performances: 39
+  average_ticket: 58.9
+  average_capacity_pct: 61.0
+  best_week: "2002-11-17"
+  best_week_gross: 319280
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2002-10-13"
+      gross: 255570
+      attendance: 4300
+      capacity_pct: 55.79
+      performances: 0
+    - week: "2002-10-20"
+      gross: 228161
+      attendance: 3870
+      capacity_pct: 50.21
+      performances: 0
+    - week: "2002-10-27"
+      gross: 228835
+      attendance: 4101
+      capacity_pct: 53.21
+      performances: 7
+    - week: "2002-11-03"
+      gross: 214206
+      attendance: 3821
+      capacity_pct: 57.84
+      performances: 6
+    - week: "2002-11-10"
+      gross: 288437
+      attendance: 5192
+      capacity_pct: 67.37
+      performances: 7
+    - week: "2002-11-17"
+      gross: 319280
+      attendance: 5370
+      capacity_pct: 69.68
+      performances: 7
+    - week: "2002-11-24"
+      gross: 288327
+      attendance: 4602
+      capacity_pct: 59.71
+      performances: 7
+    - week: "2002-12-01"
+      gross: 257632
+      attendance: 4067
+      capacity_pct: 73.88
+      performances: 5
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Prune Danish
@@ -34,8 +174,14 @@ sources:
 | Previewed from | — |
 | Closed | 2002-12-01 |
 | Performances | 39 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +189,15 @@ sources:
 | --- | --- |
 | Performer | Jackie Mason |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,6 +230,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Don Myers |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -85,17 +243,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Juniper Street Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 8 |
+| First report | 2002-10-13 |
+| Last report | 2002-12-01 |
+| Total gross | $2,080,448 |
+| Paid attendance | 35,323 |
+| Reported performances | 39 |
+| Average ticket | $58.90 |
+| Average capacity | 61.0% |
+| Best week | 2002-11-17 · $319,280 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

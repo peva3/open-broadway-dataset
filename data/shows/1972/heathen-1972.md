@@ -1,25 +1,290 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2754"
 title: "Heathen!"
 slug: "heathen-1972"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1972-05-21"
-closing_date: "1972-05-21"
-preview_date: null
-performances: 1
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Billy Rose Theatre"
-  city: "New York"
-  id: "7049"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1972-05-21"
+  closing: "1972-05-21"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Billy Rose Theatre"
+      city: "New York"
+      start: "1972-05-21"
+      end: "1972-05-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Alika"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hepsibah Burnham"
+      performer: "Ann Hodges"
+      person_id: "5299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hawaiian Boy"
+      performer: "Charles Goeddertz"
+      person_id: "16357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Christopher Barrett"
+      person_id: "18013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tourist"
+      performer: "Dan Merriman"
+      person_id: "20704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Chanter"
+      performer: "Dennis Dennehy"
+      person_id: "23027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mano'ula"
+      performer: "Edward Rambeau"
+      person_id: "28237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pueo"
+      performer: "Honey Sanders"
+      person_id: "47205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Girls and Boys of Past and Present"
+      performer: "Jaclynn Villamil"
+      person_id: "50860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Girls and Boys of Past and Present"
+      performer: "Justis Skae"
+      person_id: "61627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Girls and Boys of Past and Present"
+      performer: "Karen Kristin"
+      person_id: "61799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Girls and Boys of Past and Present"
+      performer: "Mary Walling"
+      person_id: "76323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Church Elder"
+      performer: "Michael Serrecchia"
+      person_id: "79162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Girls and Boys of Past and Present"
+      performer: "Nancy Dafgek"
+      person_id: "83451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy in Jail"
+      performer: "Quitman Fludd III"
+      person_id: "90610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Girls and Boys of Past and Present"
+      performer: "Randy Di Grazio"
+      person_id: "91359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Jonathan Beacon"
+      performer: "Russ Thacker"
+      person_id: "96908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mugger"
+      performer: "Sal Pernice"
+      person_id: "97835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Momona-Nui"
+      performer: "Tina Santiago"
+      person_id: "105146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kalialani"
+      performer: "Yolande Bavan"
+      person_id: "112298"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Clay Fullum"
+      person_id: "18899"
+    - department: "music"
+      role: "orchestrator"
+      name: "Larry Fallon"
+      person_id: "64689"
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Mel Marvin"
+      person_id: "78018"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Dan Siretta"
+      person_id: "20749"
+    - department: "direction"
+      role: "director"
+      name: "Lucia Victor"
+      person_id: "69772"
+    - department: "direction"
+      role: "choreographer"
+      name: "Sammy Bayes"
+      person_id: "98269"
+    - department: "design"
+      role: "costume designer"
+      name: "Bruce Harrow"
+      person_id: "13181"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Hugh Sherrer"
+      person_id: "47731"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jack Brown"
+      person_id: "50103"
+    - department: "design"
+      role: "lighting designer"
+      name: "Paul Sullivan"
+      person_id: "88034"
+    - department: "design"
+      role: "make-up designer"
+      name: "Ted Azar"
+      person_id: "103171"
+  producers:
+    - role: "producer"
+      name: "Leonard J Goldberg"
+      person_id: "66394"
+    - role: "producer (in association with)"
+      name: "R Paul Woodville"
+      person_id: "90733"
+  crew:
+    - role: "production stage manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "stage manager"
+      name: "Jack Craig"
+      person_id: "50163"
+    - role: "assistant stage manager"
+      name: "Karen Kristin"
+      person_id: "61799"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Heathen!
@@ -34,8 +299,14 @@ sources:
 | Previewed from | — |
 | Closed | 1972-05-21 |
 | Performances | 1 |
-| Theatre | Billy Rose Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Billy Rose Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,14 +321,23 @@ sources:
 | Mano'ula | Edward Rambeau |
 | Momona-Nui | Tina Santiago |
 | Mugger | Sal Pernice |
-| One of the Girls and Boys of Past and Present | Jaclynn Villamil, Justis Skae, Karen Kristin, Mary Walling, Nancy Dafgek, Randy Di Grazio |
+| One of the Girls and Boys of Past and Present | Jaclynn Villamil |
+| One of the Girls and Boys of Past and Present | Justis Skae |
+| One of the Girls and Boys of Past and Present | Karen Kristin |
+| One of the Girls and Boys of Past and Present | Mary Walling |
+| One of the Girls and Boys of Past and Present | Nancy Dafgek |
+| One of the Girls and Boys of Past and Present | Randy Di Grazio |
 | Policeman | Christopher Barrett |
 | Pueo | Honey Sanders |
 | Rev. Jonathan Beacon | Russ Thacker |
 | The Chanter | Dennis Dennehy |
 | Tourist | Dan Merriman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -104,23 +384,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Alan Hall |
 | stage manager | Jack Craig |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | dance captain | Charles Goeddertz |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

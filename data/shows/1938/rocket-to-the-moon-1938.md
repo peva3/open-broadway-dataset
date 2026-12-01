@@ -1,30 +1,177 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317368"
 title: "Rocket to the Moon"
 slug: "rocket-to-the-moon-1938"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1938-11-24"
-closing_date: null
-preview_date: null
-performances: 131
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1938-11-24"
+  closing: null
+counts:
+  previews: null
+  performances: 131
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1938-11-24"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Phil Cooper, D.D.S."
+      performer: "Art Smith"
+      person_id: "6795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cleo Singer"
+      performer: "Eleanor Lynn"
+      person_id: "29106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frenchy"
+      performer: "Leif Erickson"
+      person_id: "65796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Prince"
+      performer: "Luther Adler"
+      person_id: "70244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ben Stark, D.D.S."
+      performer: "Morris Carnovsky"
+      person_id: "81845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belle Stark"
+      performer: "Ruth Nelson"
+      person_id: "97338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willy Wax"
+      performer: "Sanford Meisner"
+      person_id: "98576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Salesman"
+      performer: "William Challee"
+      person_id: "110375"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "design"
+      role: "scenic designer"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+  producers:
+    - role: "producer"
+      name: "Theatre"
+      person_id: "103786"
+  crew:
+    - role: "production manager"
+      name: "Michael Gordon"
+      person_id: "78712"
+    - role: "stage manager"
+      name: "William Watts"
+      person_id: "111685"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Rocket to the Moon (play)"
+  url: "https://en.wikipedia.org/wiki/Rocket_to_the_Moon_%28play%29"
+  pageid: 29749949
+  match_score: 13
+  summary: "Rocket to the Moon is a 1938 play by the American playwright Clifford Odets. Originally produced by the Group Theatre at Broadway's Belasco Theatre, directed by Harold Clurman, starring Morris Carnovsky, Luther Adler and Eleanor Lynn."
+  plot: "In 1938 New York City, a dentist finds his business and marriage failing as he embarks on a love affair with a young dental assistant."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Rocket to the Moon
 
 *Original play · opened 24 November 1938 at the Belasco Theatre, New York*
+
+## Summary
+
+Rocket to the Moon is a 1938 play by the American playwright Clifford Odets. Originally produced by the Group Theatre at Broadway's Belasco Theatre, directed by Harold Clurman, starring Morris Carnovsky, Luther Adler and Eleanor Lynn.
 
 ## Run
 
@@ -34,8 +181,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 131 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +203,15 @@ sources:
 | Phil Cooper, D.D.S. | Art Smith |
 | Willy Wax | Sanford Meisner |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,24 +240,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production manager | Michael Gordon |
 | stage manager | William Watts |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Clifford Odets |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In 1938 New York City, a dentist finds his business and marriage failing as he embarks on a love affair with a young dental assistant.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Rocket to the Moon (play)](https://en.wikipedia.org/wiki/Rocket_to_the_Moon_%28play%29) (CC BY-SA).

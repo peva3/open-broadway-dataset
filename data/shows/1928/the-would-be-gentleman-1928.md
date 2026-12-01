@@ -1,25 +1,330 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315195"
 title: "The Would-Be Gentleman"
 slug: "the-would-be-gentleman-1928"
+aliases: []
 show_type: "play"
 production_type: null
-opening_date: "1928-10-01"
-closing_date: null
-preview_date: null
-performances: 34
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Civic Repertory Theatre"
-  city: "New York"
-  id: "7091"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-10-01"
+  closing: null
+counts:
+  previews: null
+  performances: 34
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Civic Repertory Theatre"
+      city: "New York"
+      start: "1928-10-01"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Musician"
+      performer: "Abraham Batken"
+      person_id: "610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Music Master's Pupil"
+      performer: "Adele Schuyler"
+      person_id: "1045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Agnes McCarthy"
+      person_id: "1349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Jourdain"
+      performer: "Alma Kruger"
+      person_id: "3942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicole"
+      performer: "Beatrice De Neergaard"
+      person_id: "8772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Constantine Shevtchen"
+      person_id: "19636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorante, Comte De Chateau-Gaillard"
+      performer: "Donald Cameron"
+      person_id: "24197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "M. Jourdain"
+      performer: "Egon Brecher"
+      person_id: "28710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Dervish"
+      performer: "Glesca Marshall"
+      person_id: "41012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page"
+      performer: "Harold Francis"
+      person_id: "43279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cleonte Dubois"
+      performer: "Harold Moulton"
+      person_id: "43381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slave"
+      performer: "Herbert Shapiro"
+      person_id: "46719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "J Blake Scott"
+      person_id: "49286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Covielle"
+      performer: "J Edward Bromberg"
+      person_id: "49387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Dervish"
+      performer: "Jocelyn Gordon"
+      person_id: "56167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Music Master"
+      performer: "John Eldredge"
+      person_id: "57378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "His Assistant"
+      performer: "Landon Herrick"
+      person_id: "64569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Leslie Cooley"
+      person_id: "66668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Dervish"
+      performer: "Lewis Leverett"
+      person_id: "67038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Dervish"
+      performer: "Margaret Love"
+      person_id: "72534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorimene"
+      performer: "Mary Morris"
+      person_id: "76129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fencing Master"
+      performer: "Paul Leyssac"
+      person_id: "87781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Paul Zamulenko"
+      person_id: "88107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Peter Tcharkovsky"
+      person_id: "89445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucille Jourdain"
+      performer: "Ria Mooney"
+      person_id: "92401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Lackey"
+      performer: "Robert Ross"
+      person_id: "94755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Professor of Philosophy"
+      performer: "Sayre Crawley"
+      person_id: "98901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Slave"
+      performer: "Ted Fetter"
+      person_id: "103202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Theodore Zarkevich"
+      person_id: "104217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cook's Assistant"
+      performer: "Vernon Jones"
+      person_id: "107008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baptiste"
+      performer: "Walter Beck"
+      person_id: "108930"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "dance music arranger"
+      name: "J Blake Scott"
+      person_id: "49286"
+    - department: "direction"
+      role: "director"
+      name: "Eva Le Gallienne"
+      person_id: "32623"
+    - department: "design"
+      role: "scenic designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "assistant stage manager"
+      name: "Francoise Du Moulin"
+      person_id: "35150"
+    - role: "stage manager"
+      name: "Walter Tupper Jones"
+      person_id: "109341"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Would-Be Gentleman
@@ -34,8 +339,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 34 |
-| Theatre | Civic Repertory Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Civic Repertory Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,25 +357,38 @@ sources:
 | Cook's Assistant | Vernon Jones |
 | Covielle | J Edward Bromberg |
 | Dancer | J Blake Scott |
-| Dancing Dervish | Glesca Marshall, Jocelyn Gordon, Lewis Leverett, Margaret Love |
+| Dancing Dervish | Glesca Marshall |
+| Dancing Dervish | Jocelyn Gordon |
+| Dancing Dervish | Lewis Leverett |
+| Dancing Dervish | Margaret Love |
 | Dorante, Comte De Chateau-Gaillard | Donald Cameron |
 | Dorimene | Mary Morris |
 | Fencing Master | Paul Leyssac |
-| Guest | Agnes McCarthy, Leslie Cooley |
+| Guest | Agnes McCarthy |
+| Guest | Leslie Cooley |
 | His Assistant | Landon Herrick |
 | Lucille Jourdain | Ria Mooney |
 | M. Jourdain | Egon Brecher |
 | Madame Jourdain | Alma Kruger |
 | Music Master | John Eldredge |
 | Music Master's Pupil | Adele Schuyler |
-| Musician | Abraham Batken, Constantine Shevtchen, Paul Zamulenko, Peter Tcharkovsky, Theodore Zarkevich |
+| Musician | Theodore Zarkevich |
+| Musician | Constantine Shevtchen |
+| Musician | Abraham Batken |
+| Musician | Paul Zamulenko |
+| Musician | Peter Tcharkovsky |
 | Nicole | Beatrice De Neergaard |
 | Page | Harold Francis |
 | Professor of Philosophy | Sayre Crawley |
 | Second Lackey | Robert Ross |
-| Slave | Herbert Shapiro, Ted Fetter |
+| Slave | Ted Fetter |
+| Slave | Herbert Shapiro |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -98,6 +422,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Francoise Du Moulin |
 | stage manager | Walter Tupper Jones |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -105,18 +433,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to aline bernstein | Irene Sharaff |
 | playwright | Molière |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

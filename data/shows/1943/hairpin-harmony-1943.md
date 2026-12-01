@@ -1,26 +1,264 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2429"
 title: "Hairpin Harmony"
 slug: "hairpin-harmony-1943"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1943-10-01"
-closing_date: "1943-10-02"
-preview_date: null
-performances: 3
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "National Theatre"
-  city: "Washington"
-  id: "5259"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1943-10-01"
+  closing: "1943-10-02"
+counts:
+  previews: null
+  performances: 3
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "National Theatre"
+        city: "Washington"
+        start: "1943-10-01"
+        end: "1943-10-02"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "June"
+      performer: "Barbara Clawson"
+      person_id: "8178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howard Swift"
+      performer: "Carlyle Blackwell"
+      person_id: "14587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "State Trooper"
+      performer: "Clair Kramer"
+      person_id: "18313"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inspector"
+      performer: "David Leonard"
+      person_id: "21982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Dr. Brown"
+      performer: "Don Valentine"
+      person_id: "24129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth"
+      performer: "Doris Clawson"
+      person_id: "24639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sue"
+      performer: "Dorothy Clawson"
+      person_id: "24952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty"
+      performer: "Gay Gaynor"
+      person_id: "37828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chet Warren"
+      performer: "Gil Johnson"
+      person_id: "40440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Racey Corday"
+      performer: "Irene Corlett"
+      person_id: "48418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evelyn"
+      performer: "Karen Conrad"
+      person_id: "61767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Heller"
+      performer: "Lennie Kent"
+      person_id: "65971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Warren"
+      performer: "Margaret Irving"
+      person_id: "72479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reenie Franton"
+      performer: "Maureen Cannon"
+      person_id: "77061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Looseknit"
+      performer: "Smiles  Smiles"
+      person_id: "100423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jackie Stevens"
+      performer: "Teri Keane"
+      person_id: "103474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buddy Roc"
+      performer: "Ving Merlin"
+      person_id: "107503"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Arthur Norris"
+      person_id: "7206"
+    - department: "direction"
+      role: "director"
+      name: "Dora Maugham"
+      person_id: "24542"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jeannette Hackett"
+      person_id: "54082"
+  producers:
+    - role: "producer"
+      name: "Harold Orlob"
+      person_id: "43392"
+  crew: []
+  orchestra:
+    - instrument: "trombone"
+      performer: "Elaine Fitch"
+      person_id: "28868"
+      chair: null
+    - instrument: "violin"
+      performer: "Esther Shure"
+      person_id: "31886"
+      chair: null
+    - instrument: "drums and violin"
+      performer: "Julia Goldman"
+      person_id: "60956"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Leona May Smith"
+      person_id: "66313"
+      chair: null
+    - instrument: "piano"
+      performer: "Rochelle Kritchmar"
+      person_id: "95234"
+      chair: null
+    - instrument: "harp and viola"
+      performer: "Suzanne Sprecher"
+      person_id: "102389"
+      chair: null
+    - instrument: "bass"
+      performer: "Thelma Fitch"
+      person_id: "104026"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Hairpin Harmony
@@ -35,8 +273,18 @@ sources:
 | Previewed from | — |
 | Closed | 1943-10-02 |
 | Performances | 3 |
-| Theatre | National Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| National Theatre | Washington | 1943-10-01 | 1943-10-02 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -60,7 +308,11 @@ sources:
 | State Trooper | Clair Kramer |
 | Sue | Dorothy Clawson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -88,6 +340,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Harold Orlob |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
 ## Orchestra
 
 | Role | Person |
@@ -108,18 +364,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Mack Hilliard |
 | saxaphone | Nadine Winstead |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
-- Listed theatre is in Washington, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

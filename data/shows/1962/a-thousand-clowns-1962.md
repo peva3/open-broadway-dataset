@@ -1,30 +1,184 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11518"
 title: "A Thousand Clowns"
 slug: "a-thousand-clowns-1962"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1962-04-05"
-closing_date: "1963-04-13"
-preview_date: null
-performances: 428
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Eugene O'Neill Theatre"
-  city: "New York"
-  id: "5032"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1962-04-05"
+  closing: "1963-04-13"
+counts:
+  previews: null
+  performances: 428
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Eugene O'Neill Theatre"
+      city: "New York"
+      start: "1962-04-05"
+      end: "1963-04-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Arnold Burns"
+      performer: "A Larry Haines"
+      person_id: "262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick Burns"
+      performer: "Barry Gordon"
+      person_id: "8534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick Burns"
+      performer: "Barry H Gordon"
+      person_id: "8538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leo Herman"
+      performer: "Gene Saks"
+      person_id: "38031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick Burns"
+      performer: "Harry Nichols"
+      person_id: "44271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Murray Burns"
+      performer: "Jason Robards Jr."
+      person_id: "53181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandra Markowitz"
+      performer: "Phyllis Wynn"
+      person_id: "90124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandra Markowitz"
+      performer: "Sandy Dennis"
+      person_id: "98536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albert Amundson"
+      performer: "William Daniels"
+      person_id: "110469"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "scenic designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "costume designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+  producers:
+    - role: "producer"
+      name: "Fred Coe"
+      person_id: "36352"
+  crew:
+    - role: "production stage manager"
+      name: "Porter Van Zandt"
+      person_id: "90351"
+    - role: "stage manager"
+      name: "Tom Porter"
+      person_id: "105566"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "A Thousand Clowns (play)"
+  url: "https://en.wikipedia.org/wiki/A_Thousand_Clowns_%28play%29"
+  pageid: 79823773
+  match_score: 13
+  summary: "A Thousand Clowns is a comedic stage play written by American playwright Herb Gardner. The play premiered on Broadway in 1962 and was a critical and commercial success. The play was nominated for the Tony Award for Best Play and since the original production has been revived twice on Broadway in 1996 and 2001."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # A Thousand Clowns
 
 *Original play · opened 05 April 1962 at the Eugene O'Neill Theatre, New York*
+
+## Summary
+
+A Thousand Clowns is a comedic stage play written by American playwright Herb Gardner. The play premiered on Broadway in 1962 and was a critical and commercial success. The play was nominated for the Tony Award for Best Play and since the original production has been revived twice on Broadway in 1996 and 2001.
 
 ## Run
 
@@ -34,8 +188,14 @@ sources:
 | Previewed from | — |
 | Closed | 1963-04-13 |
 | Performances | 428 |
-| Theatre | Eugene O'Neill Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Eugene O'Neill Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,10 +205,25 @@ sources:
 | Arnold Burns | A Larry Haines |
 | Leo Herman | Gene Saks |
 | Murray Burns | Jason Robards Jr. |
-| Nick Burns | Barry Gordon, Barry H Gordon, Harry Nichols |
-| Sandra Markowitz | Phyllis Wynn, Sandy Dennis |
+| Nick Burns | Harry Nichols |
+| Nick Burns | Barry Gordon |
+| Nick Burns | Barry H Gordon |
+| Sandra Markowitz | Phyllis Wynn |
+| Sandra Markowitz | Sandy Dennis |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -72,6 +247,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Porter Van Zandt |
 | stage manager | Tom Porter |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -79,17 +258,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Herb Gardner |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Thousand Clowns (play)](https://en.wikipedia.org/wiki/A_Thousand_Clowns_%28play%29) (CC BY-SA).

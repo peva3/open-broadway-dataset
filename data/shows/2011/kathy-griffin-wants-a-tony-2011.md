@@ -1,25 +1,112 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-329943"
 title: "Kathy Griffin Wants a Tony"
 slug: "kathy-griffin-wants-a-tony-2011"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "2011-03-11"
-closing_date: "2011-03-19"
-preview_date: "2011-03-11"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2011-03-11"
+  opening: "2011-03-11"
+  closing: "2011-03-19"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "2011-03-11"
+      end: "2011-03-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Kathy Griffin"
+      person_id: "62720"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative: []
+  producers:
+    - role: "producer"
+      name: "Eva Price"
+      person_id: "32660"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2011-03-13"
+  last_week: "2011-03-20"
+  weeks: 2
+  total_gross: 1021880
+  total_attendance: 9934
+  total_performances: 10
+  average_ticket: 102.87
+  average_capacity_pct: 97.2
+  best_week: "2011-03-20"
+  best_week_gross: 676203
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2011-03-13"
+      gross: 345677
+      attendance: 3053
+      capacity_pct: 98.9
+      performances: 3
+    - week: "2011-03-20"
+      gross: 676203
+      attendance: 6881
+      capacity_pct: 95.53
+      performances: 7
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Kathy Griffin Wants a Tony
@@ -34,8 +121,14 @@ sources:
 | Previewed from | 2011-03-11 |
 | Closed | 2011-03-19 |
 | Performances | unknown |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +136,23 @@ sources:
 | --- | --- |
 | Performer | Kathy Griffin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -52,6 +161,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general press representative | Sachs & Associates Sunshine |
 | producer | Eva Price |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -59,18 +176,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Kathy Griffin |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 2 |
+| First report | 2011-03-13 |
+| Last report | 2011-03-20 |
+| Total gross | $1,021,880 |
+| Paid attendance | 9,934 |
+| Reported performances | 10 |
+| Average ticket | $102.87 |
+| Average capacity | 97.2% |
+| Best week | 2011-03-20 · $676,203 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

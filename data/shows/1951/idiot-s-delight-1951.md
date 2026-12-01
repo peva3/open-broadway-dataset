@@ -1,30 +1,330 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-313910"
 title: "Idiot's Delight"
 slug: "idiot-s-delight-1951"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1951-05-23"
-closing_date: null
-preview_date: null
-performances: 10
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "City Center"
-  city: "New York"
-  id: "7191"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1951-05-23"
+  closing: null
+counts:
+  previews: null
+  performances: 10
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "City Center"
+      city: "New York"
+      start: "1951-05-23"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Major"
+      performer: "Alan Furlan"
+      person_id: "1821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "4th Officer"
+      performer: "Bruce Jewell"
+      person_id: "13193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donald Navadel"
+      performer: "Chester Stratton"
+      person_id: "17562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Officer"
+      performer: "Dan Rubinate"
+      person_id: "20738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quillery"
+      performer: "Emmett Rogers"
+      person_id: "30968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Officer"
+      performer: "Felice Orlandi"
+      person_id: "33578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beulah"
+      performer: "Gretchen Houser"
+      person_id: "42073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shirley"
+      performer: "Irene Dailey"
+      person_id: "48422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elaine"
+      performer: "Joanne Woodlock"
+      person_id: "56144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dumptsy"
+      performer: "John C Becher"
+      person_id: "57013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Signor Rossi"
+      performer: "John Weaver"
+      person_id: "58800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Van"
+      performer: "Lee Tracy"
+      person_id: "65751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bebe"
+      performer: "Lillian Udvardy"
+      person_id: "67573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Locicero"
+      performer: "Louis Borell"
+      person_id: "68999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Signora Rossi"
+      performer: "Martine Bartlett"
+      person_id: "75398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Max Marlin"
+      person_id: "77367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Michael DuChesne"
+      person_id: "78611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edna"
+      performer: "Nancy Pearson"
+      person_id: "83561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Phil Salomon"
+      person_id: "89622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francine"
+      performer: "Rita Barry"
+      person_id: "93444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pittaluga"
+      performer: "Rogers"
+      person_id: "95240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irene"
+      performer: "Ruth Chatterton"
+      person_id: "97096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna"
+      performer: "Sarah Marshall"
+      person_id: "98768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Officer"
+      performer: "Scott Fielding"
+      person_id: "98967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician"
+      performer: "Sidney Rich"
+      person_id: "100155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Waldersee"
+      performer: "Stefan Schnabel"
+      person_id: "101018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Achille Weber"
+      performer: "Stiano Braggiotti"
+      person_id: "101771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Cherry"
+      performer: "Sybil Baker"
+      person_id: "102454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Auguste"
+      performer: "Theodore Tenley"
+      person_id: "104204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Cherry"
+      performer: "Winston Ross"
+      person_id: "112046"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "George Schaefer"
+      person_id: "39374"
+    - department: "design"
+      role: "scenic designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "costume designer"
+      name: "Emeline C Roche"
+      person_id: "30543"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Idiot's Delight (play)"
+  url: "https://en.wikipedia.org/wiki/Idiot%27s_Delight_%28play%29"
+  pageid: 18404790
+  match_score: 8
+  summary: "Idiot's Delight is a 1936 Pulitzer-Prize-winning play written by American playwright Robert E. Sherwood and presented by the Theatre Guild.  The play takes place in the Hotel Monte Gabriel in the Italian Alps during 24 hours at the beginning of a world war. The guests trapped in the hotel by the sudden onset of hostilities are from Germany, France, the United States and Britain. Directed by Bretaigne Windust, the cast starred Alfred Lunt (Harry Van) and Lynn Fontanne (Irene), with Sydney Greenstreet as Dr. Waldersee and Francis Compton as Achille Weber. The play was the runner-up for the 1936 New York Drama Critics' Circle Award for Best American Play."
+  plot: "The play takes place in the Hotel Monte Gabriel in the Italian Alps during 24 hours at the beginning of a world war. The guests trapped in the hotel by the sudden onset of hostilities are from Germany, France and the United States, including a  British couple on their honeymoon."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Idiot's Delight
 
 *Revival play · opened 23 May 1951 at the City Center, New York*
+
+## Summary
+
+Idiot's Delight is a 1936 Pulitzer-Prize-winning play written by American playwright Robert E. Sherwood and presented by the Theatre Guild.  The play takes place in the Hotel Monte Gabriel in the Italian Alps during 24 hours at the beginning of a world war. The guests trapped in the hotel by the sudden onset of hostilities are from Germany, France, the United States and Britain. Directed by Bretaigne Windust, the cast starred Alfred Lunt (Harry Van) and Lynn Fontanne (Irene), with Sydney Greenstreet as Dr. Waldersee and Francis Compton as Achille Weber. The play was the runner-up for the 1936 New York Drama Critics' Circle Award for Best American Play.
 
 ## Run
 
@@ -34,8 +334,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 10 |
-| Theatre | City Center |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | City Center, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -62,14 +368,25 @@ sources:
 | Major | Alan Furlan |
 | Mr. Cherry | Winston Ross |
 | Mrs. Cherry | Sybil Baker |
-| Musician | Max Marlin, Michael DuChesne, Phil Salomon, Sidney Rich |
+| Musician | Sidney Rich |
+| Musician | Max Marlin |
+| Musician | Michael DuChesne |
+| Musician | Phil Salomon |
 | Pittaluga | Rogers |
 | Quillery | Emmett Rogers |
 | Shirley | Irene Dailey |
 | Signor Rossi | John Weaver |
 | Signora Rossi | Martine Bartlett |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -90,25 +407,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Robert E Sherwood |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play takes place in the Hotel Monte Gabriel in the Italian Alps during 24 hours at the beginning of a world war. The guests trapped in the hotel by the sudden onset of hostilities are from Germany, France and the United States, including a  British couple on their honeymoon.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Idiot's Delight (play)](https://en.wikipedia.org/wiki/Idiot%27s_Delight_%28play%29) (CC BY-SA).

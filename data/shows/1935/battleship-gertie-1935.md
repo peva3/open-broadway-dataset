@@ -1,25 +1,265 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318310"
 title: "Battleship Gertie"
 slug: "battleship-gertie-1935"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1935-01-18"
-closing_date: null
-preview_date: null
-performances: 2
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1935-01-18"
+  closing: null
+counts:
+  previews: null
+  performances: 2
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1935-01-18"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensign McGurk"
+      performer: "Boyd Crawford"
+      person_id: "12536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Seaman Jones"
+      performer: "Meredith"
+      person_id: "13490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aide"
+      performer: "Claude McNair"
+      person_id: "18798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commander McClintic"
+      performer: "Ernest Woodward"
+      person_id: "31608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary Hollingshead"
+      performer: "Frank Jaquet"
+      person_id: "35612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wo Pu Cheng"
+      performer: "Frederick Banker"
+      person_id: "36864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Gale"
+      performer: "George Lessey"
+      person_id: "39032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commander Black"
+      performer: "George R Taylor"
+      person_id: "39283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mildred"
+      performer: "Gladys Griswold"
+      person_id: "40791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Heffermeister"
+      performer: "Harry Davenport"
+      person_id: "43890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gertie"
+      performer: "Helen Lynd"
+      person_id: "45389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Admiral Spenks"
+      performer: "Herbert A Yost"
+      person_id: "46510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine Sergeant Grogan"
+      performer: "Horace MacMahon"
+      person_id: "47291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Radio Messenger"
+      performer: "Joseph P Harris"
+      person_id: "59899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Schumpf"
+      performer: "Lora Rogers"
+      person_id: "68508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Koda"
+      performer: "Moana Chu"
+      person_id: "81447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensign Harriss"
+      performer: "Oliver Barbour"
+      person_id: "85946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Price"
+      performer: "Philip Truex"
+      person_id: "89864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Commander Brophy"
+      performer: "Philip Wood"
+      person_id: "89875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Toma"
+      performer: "Richard Taber"
+      person_id: "93187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine"
+      performer: "Richard Toms"
+      person_id: "93203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Blowney"
+      performer: "Walter Baldwin"
+      person_id: "108928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine"
+      performer: "William Culloo"
+      person_id: "110453"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Arthur Sircom"
+      person_id: "7309"
+    - department: "design"
+      role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+  producers:
+    - role: "producer"
+      name: "Courtney Burr"
+      person_id: "19901"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Battleship Gertie
@@ -34,8 +274,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 2 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +296,8 @@ sources:
 | Gertie | Helen Lynd |
 | Koda | Moana Chu |
 | Lieutenant Commander Brophy | Philip Wood |
-| Marine | Richard Toms, William Culloo |
+| Marine | William Culloo |
+| Marine | Richard Toms |
 | Marine Sergeant Grogan | Horace MacMahon |
 | Mildred | Gladys Griswold |
 | Mrs. Schumpf | Lora Rogers |
@@ -64,7 +311,15 @@ sources:
 | Toma | Richard Taber |
 | Wo Pu Cheng | Frederick Banker |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -84,25 +339,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Courtney Burr |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Frederick Hazlitt Brennan |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

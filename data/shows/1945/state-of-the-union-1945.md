@@ -1,30 +1,243 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320922"
 title: "State of the Union"
 slug: "state-of-the-union-1945"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1945-11-14"
-closing_date: "1947-09-13"
-preview_date: null
-performances: 765
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hudson Theatre"
-  city: "New York"
-  id: "6076"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1945-11-14"
+  closing: "1947-09-13"
+counts:
+  previews: null
+  performances: 765
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hudson Theatre (Broadway)"
+      city: "New York"
+      start: "1945-11-14"
+      end: "1947-09-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Draper"
+      performer: "Aline McDermott"
+      person_id: "3566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swenson"
+      performer: "Fred Ayers Cotton"
+      person_id: "36294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Jefferson Davis Alexander"
+      performer: "G Albert Smith"
+      person_id: "37259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Lauterback"
+      performer: "George Lessey"
+      person_id: "39032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norah"
+      performer: "Helen Ray"
+      person_id: "45539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Parrish"
+      performer: "Herbert Heyes"
+      person_id: "46629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellboy"
+      performer: "Howard Graham"
+      person_id: "47418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stevens"
+      performer: "John Rowe"
+      person_id: "58463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jennie"
+      performer: "Madeleine King"
+      person_id: "71259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Alexander"
+      performer: "Maidel Turner"
+      person_id: "71696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kay Thorndyke"
+      performer: "Margalo Gillmore"
+      person_id: "72266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Conover"
+      performer: "Minor Watson"
+      person_id: "80345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spike McManus"
+      performer: "Myron McCormick"
+      person_id: "83160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grant Matthews"
+      performer: "Ralph Bellamy"
+      person_id: "91001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Robert Toms"
+      person_id: "94902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Matthews"
+      performer: "Ruth Hussey"
+      person_id: "97234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Hardy"
+      performer: "Victor Sutherland"
+      person_id: "107249"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Bretaigne Windust"
+      person_id: "12773"
+    - department: "design"
+      role: "costume designer"
+      name: "Emeline C Roche"
+      person_id: "30543"
+    - department: "design"
+      role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "producer"
+      name: "Leland Hayward"
+      person_id: "65886"
+  crew:
+    - role: "assistant stage manager"
+      name: "Howard Graham"
+      person_id: "47418"
+    - role: "stage manager"
+      name: "Victor Sutherland"
+      person_id: "107249"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "State of the Union (play)"
+  url: "https://en.wikipedia.org/wiki/State_of_the_Union_%28play%29"
+  pageid: 3779490
+  match_score: 8
+  summary: "State of the Union is a play by American playwrights Russel Crouse and Howard Lindsay about a fictional Republican presidential candidate."
+  plot: "In 1946, several friends gather in the house of James Conover in Washington, DC. James is about 60; with him are Spike MacManus, a long-time political reporter and Grant Matthews, in his 40s, a businessman and Katherine (Kay) Thorndike, late 30s.\nThe Republicans have chosen Grant Matthews to run for President. Grant is estranged from his wife Mary, and he has become romantically involved with Kay Thorndike, a newspaper publisher."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # State of the Union
 
 *Original play · opened 14 November 1945 at the Hudson Theatre (Broadway), New York*
+
+## Summary
+
+State of the Union is a play by American playwrights Russel Crouse and Howard Lindsay about a fictional Republican presidential candidate.
 
 ## Run
 
@@ -34,8 +247,14 @@ sources:
 | Previewed from | — |
 | Closed | 1947-09-13 |
 | Performances | 765 |
-| Theatre | Hudson Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hudson Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,7 +278,15 @@ sources:
 | Waiter | Robert Toms |
 | William Hardy | Victor Sutherland |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,6 +316,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Howard Graham |
 | stage manager | Victor Sutherland |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -96,17 +327,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Howard Lindsay |
 | theatre owner / operator | Howard Lindsay |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In 1946, several friends gather in the house of James Conover in Washington, DC. James is about 60; with him are Spike MacManus, a long-time political reporter and Grant Matthews, in his 40s, a businessman and Katherine (Kay) Thorndike, late 30s.
+The Republicans have chosen Grant Matthews to run for President. Grant is estranged from his wife Mary, and he has become romantically involved with Kay Thorndike, a newspaper publisher.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [State of the Union (play)](https://en.wikipedia.org/wiki/State_of_the_Union_%28play%29) (CC BY-SA).

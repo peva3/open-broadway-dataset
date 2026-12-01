@@ -1,25 +1,198 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316969"
 title: "The Tree"
 slug: "the-tree-1932"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1932-04-12"
-closing_date: null
-preview_date: null
-performances: 7
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Park Lane Theatre"
-  city: "New York"
-  id: "7108"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1932-04-12"
+  closing: null
+counts:
+  previews: null
+  performances: 7
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Park Lane Theatre"
+      city: "New York"
+      start: "1932-04-12"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ed"
+      performer: "Alexander Cross"
+      person_id: "2602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matt"
+      performer: "Barton MacLane"
+      person_id: "8640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John"
+      performer: "Bertram Miller"
+      person_id: "10086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Atwood"
+      performer: "Daniel Hamilton"
+      person_id: "20940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rachel"
+      performer: "Enid Raphael"
+      person_id: "31038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blake"
+      performer: "James J Coyle"
+      person_id: "51688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miriam"
+      performer: "Laura Bowman"
+      person_id: "64862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff"
+      performer: "Leslie M Hunt"
+      person_id: "66724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judd"
+      performer: "Marc Lawrence"
+      person_id: "72022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Preston"
+      performer: "Perry Norman"
+      person_id: "88947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth"
+      performer: "Sylvia Lee"
+      person_id: "102674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David"
+      performer: "Thomas Moseley"
+      person_id: "104670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denny"
+      performer: "Truman Quevli"
+      person_id: "106274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ames"
+      performer: "William Bonelli"
+      person_id: "110274"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Robert Rossen"
+      person_id: "94757"
+  producers:
+    - role: "producer"
+      name: "Ira Marion"
+      person_id: "48367"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Tree
@@ -34,8 +207,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 7 |
-| Theatre | Park Lane Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Park Lane Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +235,15 @@ sources:
 | Ruth | Sylvia Lee |
 | Sheriff | Leslie M Hunt |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -64,11 +251,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Robert Rossen |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Ira Marion |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -76,19 +275,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Richard Maibaum |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,237 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314626"
 title: "The Venetian"
 slug: "the-venetian-1931"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1931-10-31"
-closing_date: null
-preview_date: null
-performances: 9
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Theatre Masque"
-  city: "New York"
-  id: "7044"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-10-31"
+  closing: null
+counts:
+  previews: null
+  performances: 9
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Theatre Masque"
+      city: "New York"
+      start: "1931-10-31"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Cardinal Ferdinando de' Medici"
+      performer: "Alastair Sim"
+      person_id: "1981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julia"
+      performer: "Catherine Lacey"
+      person_id: "15403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Servitor"
+      performer: "Charles Crompton"
+      person_id: "16129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Major-Domo"
+      performer: "Edward Broadley"
+      person_id: "27725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Servitor"
+      performer: "Frank Woodruff"
+      person_id: "36103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Celio Malespini"
+      performer: "Gregory Robins"
+      person_id: "42004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Lady-in-Waiting"
+      performer: "Helen Glenn"
+      person_id: "45222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Piere Buonaventuri"
+      performer: "Howard Bailey"
+      person_id: "47354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vettora"
+      performer: "Kemble Knight"
+      person_id: "63127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giovanna of Austria"
+      performer: "Lea Penman"
+      person_id: "65475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bianca Cappello"
+      performer: "Margaret Rawlings"
+      person_id: "72620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tessa"
+      performer: "Marian Litenius"
+      person_id: "73219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marietta"
+      performer: "May Ediss"
+      person_id: "77620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Baker's Boy"
+      performer: "Patrick Glasgow"
+      person_id: "87181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emilia"
+      performer: "Phoebe Coyne"
+      person_id: "89962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Consini"
+      performer: "Roland Hogue"
+      person_id: "95502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francesco de' Medici"
+      performer: "Wilfred Walter"
+      person_id: "109888"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Ellen Van Volkenburg"
+      person_id: "30021"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Maurice Browne"
+      person_id: "77109"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Venetian (play)"
+  url: "https://en.wikipedia.org/wiki/The_Venetian_%28play%29"
+  pageid: 63404247
+  match_score: 13
+  summary: "The Venetian is a 1931 historical play by Clifford Bax based on the story of Renaissance Italian noblewoman Bianca Cappello.\n\"The Venetian\" opened February 25, 1931 on the West End for an 86 performance run which transferred from the Little Theatre to the Apollo. Headlined by Margaret Rawlings as Bianca Cappello, Alastair Sim as Cardinal Ferdinando de Medici, and Wilfred Walter as Francisco de Medici, the production's cast also included Ivan Brandt, John Clements, Esme Hubbard, and Catherine Lacey. The play would transfer to Broadway in the autumn of 1931 subsequent to a tryout engagement at the Chicago Little Theatre: however its run at the Theatre Masque (Manhattan) would end after nine performances. The play was the first starring role for Alastair Sim and would remain his sole American theatrical credit.\n\"The Venetian\" had a limited-run West End revival in 1940, playing February 14–24 at St Martin's Theatre with headliners Sylvia Coleridge as Bianca Cappello and Wilfred Walter who reprised his 1931 role of Francesco de Medici. The production's cast also included Gerald Cross, Helen Goss and - in his evident West End debut - Hugh Griffith."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Venetian
 
 *Original play · opened 31 October 1931 at the Theatre Masque, New York*
+
+## Summary
+
+The Venetian is a 1931 historical play by Clifford Bax based on the story of Renaissance Italian noblewoman Bianca Cappello.
+"The Venetian" opened February 25, 1931 on the West End for an 86 performance run which transferred from the Little Theatre to the Apollo. Headlined by Margaret Rawlings as Bianca Cappello, Alastair Sim as Cardinal Ferdinando de Medici, and Wilfred Walter as Francisco de Medici, the production's cast also included Ivan Brandt, John Clements, Esme Hubbard, and Catherine Lacey. The play would transfer to Broadway in the autumn of 1931 subsequent to a tryout engagement at the Chicago Little Theatre: however its run at the Theatre Masque (Manhattan) would end after nine performances. The play was the first starring role for Alastair Sim and would remain his sole American theatrical credit.
+"The Venetian" had a limited-run West End revival in 1940, playing February 14–24 at St Martin's Theatre with headliners Sylvia Coleridge as Bianca Cappello and Wilfred Walter who reprised his 1931 role of Francesco de Medici. The production's cast also included Gerald Cross, Helen Goss and - in his evident West End debut - Hugh Griffith.
 
 ## Run
 
@@ -34,8 +241,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 9 |
-| Theatre | Theatre Masque |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Theatre Masque, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +256,8 @@ sources:
 | --- | --- |
 | A Baker's Boy | Patrick Glasgow |
 | A Major-Domo | Edward Broadley |
-| A Servitor | Charles Crompton, Frank Woodruff |
+| A Servitor | Charles Crompton |
+| A Servitor | Frank Woodruff |
 | Another Lady-in-Waiting | Helen Glenn |
 | Bianca Cappello | Margaret Rawlings |
 | Cardinal Ferdinando de' Medici | Alastair Sim |
@@ -58,13 +272,25 @@ sources:
 | Tessa | Marian Litenius |
 | Vettora | Kemble Knight |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
 | director (staging) | Ellen Van Volkenburg |
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -73,25 +299,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Maurice Browne |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Clifford Bax |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Venetian (play)](https://en.wikipedia.org/wiki/The_Venetian_%28play%29) (CC BY-SA).

@@ -1,30 +1,574 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330657"
 title: "If/Then"
 slug: "if-then-2014"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2014-03-30"
-closing_date: "2015-03-22"
-preview_date: "2014-03-05"
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Richard Rodgers Theatre"
-  city: "New York"
-  id: "6994"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2014-03-05"
+  opening: "2014-03-30"
+  closing: "2015-03-22"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Richard Rodgers Theatre"
+      city: "New York"
+      start: "2014-03-30"
+      end: "2015-03-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Ann Sanders"
+      person_id: "5409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucas"
+      performer: "Anthony Rapp"
+      person_id: "6248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Charles Hagerty"
+      person_id: "16425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Curtis Holbrook"
+      person_id: "20133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth"
+      performer: "Idina Menzel"
+      person_id: "48089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth"
+      performer: "Jackie Burns"
+      person_id: "50788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josh"
+      performer: "James Snyder"
+      person_id: "52161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Janet Krupin"
+      person_id: "52888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David"
+      performer: "Jason Tam"
+      person_id: "53200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne"
+      performer: "Jenn Colella"
+      person_id: "54409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stephen"
+      performer: "Jerry Dixon"
+      person_id: "54916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joe Aaron Reid"
+      person_id: "56212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joe Cassidy"
+      person_id: "56270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "LaChanze"
+      person_id: "64465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marc delaCruz"
+      person_id: "72071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miguel Cervantes"
+      person_id: "79548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "Pearl Sun"
+      person_id: "88415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ryann Redmond"
+      person_id: "97575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stephanie Klemons"
+      person_id: "101147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elena"
+      performer: "Tamika Sonja Lawrence"
+      person_id: "103011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tyler McGee"
+      person_id: "106349"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "vocal arrangements"
+      name: "AnnMarie Milazzo"
+      person_id: "5475"
+    - department: "music"
+      role: "lyricist"
+      name: "Brian Yorkey"
+      person_id: "12971"
+    - department: "music"
+      role: "musical director"
+      name: "Carmel Dean"
+      person_id: "14595"
+    - department: "music"
+      role: "orchestrator"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "composer"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "direction"
+      role: "choreographer"
+      name: "Larry Keigwin"
+      person_id: "64731"
+    - department: "direction"
+      role: "director"
+      name: "Michael Greif"
+      person_id: "78731"
+    - department: "design"
+      role: "sound designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "wig and hair design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "costume designer"
+      name: "Emily Rebholz"
+      person_id: "30770"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "scenic designer"
+      name: "Mark Wendland"
+      person_id: "74837"
+  producers:
+    - role: "producer"
+      name: "Barbara Whitman"
+      person_id: "8419"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2014-03-09"
+  last_week: "2015-03-22"
+  weeks: 54
+  total_gross: 39635141
+  total_attendance: 453766
+  total_performances: 401
+  average_ticket: 87.35
+  average_capacity_pct: 80.8
+  best_week: "2014-04-20"
+  best_week_gross: 1104188
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2014-03-09"
+      gross: 909159
+      attendance: 8502
+      capacity_pct: 95.26
+      performances: 0
+    - week: "2014-03-16"
+      gross: 929267
+      attendance: 8796
+      capacity_pct: 98.55
+      performances: 0
+    - week: "2014-03-23"
+      gross: 1008303
+      attendance: 9854
+      capacity_pct: 96.61
+      performances: 0
+    - week: "2014-03-30"
+      gross: 1002321
+      attendance: 9897
+      capacity_pct: 97.03
+      performances: 1
+    - week: "2014-04-06"
+      gross: 931268
+      attendance: 9419
+      capacity_pct: 89.81
+      performances: 8
+    - week: "2014-04-13"
+      gross: 964759
+      attendance: 9295
+      capacity_pct: 88.63
+      performances: 8
+    - week: "2014-04-20"
+      gross: 1104188
+      attendance: 10372
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2014-04-27"
+      gross: 1004383
+      attendance: 9750
+      capacity_pct: 92.96
+      performances: 8
+    - week: "2014-05-04"
+      gross: 927814
+      attendance: 8928
+      capacity_pct: 85.13
+      performances: 8
+    - week: "2014-05-11"
+      gross: 1001802
+      attendance: 9408
+      capacity_pct: 89.7
+      performances: 8
+    - week: "2014-05-18"
+      gross: 812712
+      attendance: 8547
+      capacity_pct: 81.49
+      performances: 8
+    - week: "2014-05-25"
+      gross: 918720
+      attendance: 8796
+      capacity_pct: 83.87
+      performances: 8
+    - week: "2014-06-01"
+      gross: 801212
+      attendance: 8844
+      capacity_pct: 84.32
+      performances: 8
+    - week: "2014-06-08"
+      gross: 822382
+      attendance: 8719
+      capacity_pct: 83.13
+      performances: 8
+    - week: "2014-06-15"
+      gross: 802082
+      attendance: 8642
+      capacity_pct: 82.4
+      performances: 8
+    - week: "2014-06-22"
+      gross: 873965
+      attendance: 8757
+      capacity_pct: 83.5
+      performances: 8
+    - week: "2014-06-29"
+      gross: 887879
+      attendance: 9265
+      capacity_pct: 88.34
+      performances: 8
+    - week: "2014-07-06"
+      gross: 801037
+      attendance: 8921
+      capacity_pct: 85.06
+      performances: 8
+    - week: "2014-07-13"
+      gross: 800648
+      attendance: 8879
+      capacity_pct: 84.66
+      performances: 8
+    - week: "2014-07-20"
+      gross: 773533
+      attendance: 8680
+      capacity_pct: 82.76
+      performances: 8
+    - week: "2014-07-27"
+      gross: 822516
+      attendance: 9283
+      capacity_pct: 88.51
+      performances: 8
+    - week: "2014-08-03"
+      gross: 780181
+      attendance: 8533
+      capacity_pct: 81.36
+      performances: 8
+    - week: "2014-08-10"
+      gross: 760509
+      attendance: 8421
+      capacity_pct: 80.29
+      performances: 8
+    - week: "2014-08-17"
+      gross: 717723
+      attendance: 8425
+      capacity_pct: 80.33
+      performances: 8
+    - week: "2014-08-24"
+      gross: 688053
+      attendance: 8433
+      capacity_pct: 80.41
+      performances: 8
+    - week: "2014-08-31"
+      gross: 672147
+      attendance: 8186
+      capacity_pct: 78.05
+      performances: 8
+    - week: "2014-09-07"
+      gross: 589923
+      attendance: 7882
+      capacity_pct: 75.15
+      performances: 8
+    - week: "2014-09-14"
+      gross: 698918
+      attendance: 9045
+      capacity_pct: 86.24
+      performances: 8
+    - week: "2014-09-21"
+      gross: 675958
+      attendance: 8927
+      capacity_pct: 85.12
+      performances: 8
+    - week: "2014-09-28"
+      gross: 590185
+      attendance: 8493
+      capacity_pct: 80.98
+      performances: 8
+    - week: "2014-10-05"
+      gross: 456099
+      attendance: 7946
+      capacity_pct: 75.76
+      performances: 8
+    - week: "2014-10-12"
+      gross: 741315
+      attendance: 8486
+      capacity_pct: 80.91
+      performances: 8
+    - week: "2014-10-19"
+      gross: 627377
+      attendance: 7788
+      capacity_pct: 74.26
+      performances: 8
+    - week: "2014-10-26"
+      gross: 592093
+      attendance: 7902
+      capacity_pct: 75.34
+      performances: 8
+    - week: "2014-11-02"
+      gross: 404308
+      attendance: 7361
+      capacity_pct: 70.19
+      performances: 8
+    - week: "2014-11-09"
+      gross: 569810
+      attendance: 7556
+      capacity_pct: 72.04
+      performances: 8
+    - week: "2014-11-16"
+      gross: 466852
+      attendance: 6975
+      capacity_pct: 66.5
+      performances: 8
+    - week: "2014-11-23"
+      gross: 502191
+      attendance: 7168
+      capacity_pct: 68.34
+      performances: 8
+    - week: "2014-11-30"
+      gross: 615096
+      attendance: 6452
+      capacity_pct: 61.52
+      performances: 8
+    - week: "2014-12-07"
+      gross: 546374
+      attendance: 6552
+      capacity_pct: 62.47
+      performances: 8
+    - week: "2014-12-14"
+      gross: 502861
+      attendance: 6051
+      capacity_pct: 57.69
+      performances: 8
+    - week: "2014-12-21"
+      gross: 525214
+      attendance: 6477
+      capacity_pct: 61.76
+      performances: 8
+    - week: "2014-12-28"
+      gross: 835798
+      attendance: 8807
+      capacity_pct: 83.97
+      performances: 8
+    - week: "2015-01-04"
+      gross: 898321
+      attendance: 9396
+      capacity_pct: 89.59
+      performances: 8
+    - week: "2015-01-11"
+      gross: 557954
+      attendance: 8288
+      capacity_pct: 79.02
+      performances: 8
+    - week: "2015-01-18"
+      gross: 651330
+      attendance: 8377
+      capacity_pct: 79.87
+      performances: 8
+    - week: "2015-01-25"
+      gross: 635189
+      attendance: 7992
+      capacity_pct: 76.2
+      performances: 8
+    - week: "2015-02-08"
+      gross: 563156
+      attendance: 7341
+      capacity_pct: 69.99
+      performances: 8
+    - week: "2015-02-15"
+      gross: 687134
+      attendance: 8669
+      capacity_pct: 82.66
+      performances: 8
+    - week: "2015-02-22"
+      gross: 603920
+      attendance: 7788
+      capacity_pct: 74.26
+      performances: 8
+    - week: "2015-03-01"
+      gross: 503433
+      attendance: 7111
+      capacity_pct: 67.8
+      performances: 8
+    - week: "2015-03-08"
+      gross: 519720
+      attendance: 7096
+      capacity_pct: 67.66
+      performances: 8
+    - week: "2015-03-15"
+      gross: 698319
+      attendance: 9451
+      capacity_pct: 90.11
+      performances: 8
+    - week: "2015-03-22"
+      gross: 857730
+      attendance: 8837
+      capacity_pct: 84.26
+      performances: 8
+wikipedia:
+  title: "If/Then"
+  url: "https://en.wikipedia.org/wiki/If/Then"
+  pageid: 40130933
+  match_score: 9
+  summary: "If/Then is a musical with a libretto by Brian Yorkey and a theatrical score by Tom Kitt, directed by Michael Greif. It tells the story of a 38-year-old woman named Elizabeth who moves back to New York City for a fresh start.\nIf/Then began previews on Broadway at the Richard Rodgers Theatre on March 5, 2014, opened on March 30, 2014, and closed on March 22, 2015, a total of 401 performances and 29 previews. The cast recording was released by Masterworks Broadway on June 3, 2014, and debuted at number 19 on the Billboard 200, the highest-charting Broadway cast recording since the cast recording of The Book of Mormon was released in 2011.\nIf/Then started its national tour in Denver, Colorado, on October 13, 2015. On January 27, 2016, Jackie Burns replaced Idina Menzel as Elizabeth for the remainder of the tour."
+  plot: "38-year-old divorcee Elizabeth moves back to her hometown of New York City to start her life anew. Her kindergarten teacher friend Kate suggests she adopt the nickname Liz and attend a concert, while her activist friend Lucas suggests she return to her college nickname of Beth and join him at a rally. The work switches back and forth between the two possible timelines.\nLiz meets an army doctor named Josh, and after a brief hesitation, falls in love with him. Josh introduces Lucas to his friend David, and they too begin a relationship. Liz and Josh have two children, but Josh, having delayed his third tour of duty as long as possible, is deployed and killed in action. Meanwhile, Kate's marriage ends in divorce, and David encourages Liz to confront her loss.\nBeth, having brushed off Josh, receives a call from her former classmate Stephen, who offers her a job as a city planner. After an awkward kiss with Stephen, Beth invites Lucas over, and they have sex. Lucas is in love with Beth, but she is not interested in him. Beth learns she is pregnant with Lucas's child, but opts to get an abortion, ruining their friendship. Years pass, and Beth throws herself into work while remaining lonely. After a harrowing near-death experience, Beth urges Kate and Anne to make up and love each other while they can.\nFive years after the opening scene, Liz and Beth both meet their friends in the park. Liz reconnects with Stephen, who has a job opportunity for her, while Beth meets Josh, back from his originally scheduled third tour of duty. Both women take the new opportunity and face the future."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # If/Then
 
 *Original musical · opened 30 March 2014 at the Richard Rodgers Theatre, New York*
+
+## Summary
+
+If/Then is a musical with a libretto by Brian Yorkey and a theatrical score by Tom Kitt, directed by Michael Greif. It tells the story of a 38-year-old woman named Elizabeth who moves back to New York City for a fresh start.
+If/Then began previews on Broadway at the Richard Rodgers Theatre on March 5, 2014, opened on March 30, 2014, and closed on March 22, 2015, a total of 401 performances and 29 previews. The cast recording was released by Masterworks Broadway on June 3, 2014, and debuted at number 19 on the Billboard 200, the highest-charting Broadway cast recording since the cast recording of The Book of Mormon was released in 2011.
+If/Then started its national tour in Denver, Colorado, on October 13, 2015. On January 27, 2016, Jackie Burns replaced Idina Menzel as Elizabeth for the remainder of the tour.
 
 ## Run
 
@@ -34,8 +578,14 @@ sources:
 | Previewed from | 2014-03-05 |
 | Closed | 2015-03-22 |
 | Performances | unknown |
-| Theatre | Richard Rodgers Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Richard Rodgers Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,15 +594,30 @@ sources:
 | Anne | Jenn Colella |
 | David | Jason Tam |
 | Elena | Tamika Sonja Lawrence |
-| Elizabeth | Idina Menzel, Jackie Burns |
-| Ensemble | Ann Sanders, Curtis Holbrook, Joe Aaron Reid, Joe Cassidy, Miguel Cervantes, Ryann Redmond, Stephanie Klemons, Tyler McGee |
+| Elizabeth | Idina Menzel |
+| Elizabeth | Jackie Burns |
+| Ensemble | Stephanie Klemons |
+| Ensemble | Tyler McGee |
+| Ensemble | Curtis Holbrook |
+| Ensemble | Ann Sanders |
+| Ensemble | Joe Aaron Reid |
+| Ensemble | Joe Cassidy |
+| Ensemble | Miguel Cervantes |
+| Ensemble | Ryann Redmond |
 | Josh | James Snyder |
-| Kate | LaChanze, Pearl Sun |
+| Kate | LaChanze |
+| Kate | Pearl Sun |
 | Lucas | Anthony Rapp |
-| Performer | Charles Hagerty, Janet Krupin, Marc delaCruz |
+| Performer | Charles Hagerty |
+| Performer | Janet Krupin |
+| Performer | Marc delaCruz |
 | Stephen | Jerry Dixon |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -89,6 +654,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general press representative | The Hartman Group |
 | producer | Barbara Whitman |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,18 +670,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | music | Tom Kitt |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 54 |
+| First report | 2014-03-09 |
+| Last report | 2015-03-22 |
+| Total gross | $39,635,141 |
+| Paid attendance | 453,766 |
+| Reported performances | 401 |
+| Average ticket | $87.35 |
+| Average capacity | 80.8% |
+| Best week | 2014-04-20 · $1,104,188 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+38-year-old divorcee Elizabeth moves back to her hometown of New York City to start her life anew. Her kindergarten teacher friend Kate suggests she adopt the nickname Liz and attend a concert, while her activist friend Lucas suggests she return to her college nickname of Beth and join him at a rally. The work switches back and forth between the two possible timelines.
+Liz meets an army doctor named Josh, and after a brief hesitation, falls in love with him. Josh introduces Lucas to his friend David, and they too begin a relationship. Liz and Josh have two children, but Josh, having delayed his third tour of duty as long as possible, is deployed and killed in action. Meanwhile, Kate's marriage ends in divorce, and David encourages Liz to confront her loss.
+Beth, having brushed off Josh, receives a call from her former classmate Stephen, who offers her a job as a city planner. After an awkward kiss with Stephen, Beth invites Lucas over, and they have sex. Lucas is in love with Beth, but she is not interested in him. Beth learns she is pregnant with Lucas's child, but opts to get an abortion, ruining their friendship. Years pass, and Beth throws herself into work while remaining lonely. After a harrowing near-death experience, Beth urges Kate and Anne to make up and love each other while they can.
+Five years after the opening scene, Liz and Beth both meet their friends in the park. Liz reconnects with Stephen, who has a job opportunity for her, while Beth meets Josh, back from his originally scheduled third tour of duty. Both women take the new opportunity and face the future.
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [If/Then](https://en.wikipedia.org/wiki/If/Then) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

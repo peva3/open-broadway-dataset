@@ -1,30 +1,250 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317403"
 title: "Winterset"
 slug: "winterset-1935"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1935-09-25"
-closing_date: null
-preview_date: null
-performances: 195
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1935-09-25"
+  closing: null
+counts:
+  previews: null
+  performances: 195
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1935-09-25"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Radical"
+      performer: "Abner Biberman"
+      person_id: "597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esdras"
+      performer: "Anatol Winogradoff"
+      person_id: "4486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Anthony Blair"
+      person_id: "6128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carr"
+      performer: "Billy Quinn"
+      person_id: "11601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mio"
+      performer: "Meredith"
+      person_id: "13490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trock"
+      performer: "Eduardo Ciannelli"
+      person_id: "27619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Girl"
+      performer: "Eva Langbord"
+      person_id: "32621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Piny"
+      performer: "Fernanda Eliscu"
+      person_id: "33700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shadow"
+      performer: "Harold Johnsrud"
+      person_id: "43331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant"
+      performer: "Harold Martin"
+      person_id: "43361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hobo"
+      performer: "John Philliber"
+      person_id: "58340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucio"
+      performer: "Morton L Stevens"
+      person_id: "81939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Gaunt"
+      performer: "Richard Bennett"
+      person_id: "92518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Girl"
+      performer: "Ruth Hammond"
+      person_id: "97200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "St John Terrell"
+      person_id: "100732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Man"
+      performer: "Stanley Gould"
+      person_id: "100878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Garth"
+      performer: "Theodore Hecht"
+      person_id: "104145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Man"
+      performer: "Walter Holbrook"
+      person_id: "109115"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "producer"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+  crew:
+    - role: "assistant stage manager"
+      name: "Jock Munro"
+      person_id: "56179"
+    - role: "stage manager"
+      name: "William Richardson"
+      person_id: "111392"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Winterset (play)"
+  url: "https://en.wikipedia.org/wiki/Winterset_%28play%29"
+  pageid: 8549058
+  match_score: 13
+  summary: "Winterset is a play by Maxwell Anderson.\nA verse drama written largely in poetic form, the tragedy deals indirectly with the Sacco–Vanzetti case, in which two Italian immigrants with radical political beliefs were executed. Its plot follows Mio Romagna's quest to prove his father's innocence in the years after Bartolomeo Romagna is executed for a robbery and murder that he did not commit. Mio's quest is complicated by his love for Miriamne Esdras and the difficult ethical decisions that result from his connection with her family.\nA highly political play, with reflections on faith, truth, justice, love, and duty, it frequently alludes to William Shakespeare and Judaic philosophies.\nThe Broadway production, produced and directed by Guthrie McClintic, opened on September 25, 1935, at the Martin Beck Theatre, where it ran for 195 performances. The cast included Burgess Meredith, Margo, and Eduardo Ciannelli.\nIt won the first New York Drama Critics' Circle Award for Best Play (Best American Play).\nMeredith, Margo, and Ciannelli were joined by John Carradine, Stanley Ridges, and Mischa Auer in the film adaptation in 1936, directed by Alfred Santell.\nAnderson initially offered the play …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Winterset
 
 *Original play · opened 25 September 1935 at the Martin Beck Theatre, New York*
+
+## Summary
+
+Winterset is a play by Maxwell Anderson.
+A verse drama written largely in poetic form, the tragedy deals indirectly with the Sacco–Vanzetti case, in which two Italian immigrants with radical political beliefs were executed. Its plot follows Mio Romagna's quest to prove his father's innocence in the years after Bartolomeo Romagna is executed for a robbery and murder that he did not commit. Mio's quest is complicated by his love for Miriamne Esdras and the difficult ethical decisions that result from his connection with her family.
+A highly political play, with reflections on faith, truth, justice, love, and duty, it frequently alludes to William Shakespeare and Judaic philosophies.
+The Broadway production, produced and directed by Guthrie McClintic, opened on September 25, 1935, at the Martin Beck Theatre, where it ran for 195 performances. The cast included Burgess Meredith, Margo, and Eduardo Ciannelli.
+It won the first New York Drama Critics' Circle Award for Best Play (Best American Play).
+Meredith, Margo, and Ciannelli were joined by John Carradine, Stanley Ridges, and Mischa Auer in the film adaptation in 1936, directed by Alfred Santell.
+Anderson initially offered the play …
 
 ## Run
 
@@ -34,8 +254,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 195 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,9 +283,22 @@ sources:
 | Sergeant | Harold Martin |
 | Shadow | Harold Johnsrud |
 | Trock | Eduardo Ciannelli |
-| Young Man | Stanley Gould, Walter Holbrook |
+| Young Man | Stanley Gould |
+| Young Man | Walter Holbrook |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -83,6 +322,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Jock Munro |
 | stage manager | William Richardson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -90,18 +333,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Maxwell Anderson |
 | theatre owner / operator | Martin Beck |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Winterset (play)](https://en.wikipedia.org/wiki/Winterset_%28play%29) (CC BY-SA).

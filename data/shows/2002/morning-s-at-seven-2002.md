@@ -1,30 +1,364 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311827"
 title: "Morning's at Seven"
 slug: "morning-s-at-seven-2002"
+aliases: []
 show_type: null
 production_type: "revival"
-opening_date: "2002-04-21"
-closing_date: "2002-07-28"
-preview_date: null
-performances: 112
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2002-04-21"
+  closing: "2002-07-28"
+counts:
+  previews: null
+  performances: 112
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "2002-04-21"
+      end: "2002-07-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Aaronetta Gibbs"
+      performer: "Barbara Caruso"
+      person_id: "8168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Crampton"
+      performer: "Buck Henry"
+      person_id: "13356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl Bolton"
+      performer: "Christopher Lloyd"
+      person_id: "18109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Homer Bolton"
+      performer: "David Manis"
+      person_id: "22029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aaronetta Gibbs"
+      performer: "Elizabeth Franz"
+      person_id: "29570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cora Swanson"
+      performer: "Estelle Parsons"
+      person_id: "31796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ida Bolton"
+      performer: "Frances Sternhagen"
+      person_id: "34832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theodore Swanson"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myrtle Brown"
+      performer: "Julie Hagerty"
+      person_id: "61181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myrtle Brown"
+      performer: "Linda Marie Larson"
+      person_id: "67788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esther Crampton"
+      performer: "Piper Laurie"
+      person_id: "90230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esther Crampton"
+      performer: "Rita Gardner"
+      person_id: "93476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Homer Bolton"
+      performer: "Stephen Tobolowsky"
+      person_id: "101418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theodore Swanson"
+      performer: "William Biff McGuire"
+      person_id: "110256"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "lct director of development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "assistant director"
+      name: "Jeremy Lewit"
+      person_id: "54742"
+    - department: "direction"
+      role: "lct director of marketing & special projects"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Charles Pennebaker"
+      person_id: "16828"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Dave Myers"
+      person_id: "21431"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "sound designer"
+      name: "Scott Myers"
+      person_id: "99030"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "assistant stage manager"
+      name: "Denise Yaney"
+      person_id: "22988"
+    - role: "lct production manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "production stage manager"
+      name: "Roy Harris"
+      person_id: "96547"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2002-03-31"
+  last_week: "2002-07-28"
+  weeks: 18
+  total_gross: 2766340
+  total_attendance: 75829
+  total_performances: 112
+  average_ticket: 36.48
+  average_capacity_pct: 58.4
+  best_week: "2002-06-09"
+  best_week_gross: 231780
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2002-03-31"
+      gross: 39268
+      attendance: 1364
+      capacity_pct: 36.9
+      performances: 0
+    - week: "2002-04-07"
+      gross: 109359
+      attendance: 3448
+      capacity_pct: 46.65
+      performances: 0
+    - week: "2002-04-14"
+      gross: 111267
+      attendance: 3583
+      capacity_pct: 48.47
+      performances: 0
+    - week: "2002-04-21"
+      gross: 111021
+      attendance: 3575
+      capacity_pct: 48.36
+      performances: 1
+    - week: "2002-04-28"
+      gross: 168695
+      attendance: 4669
+      capacity_pct: 63.16
+      performances: 8
+    - week: "2002-05-05"
+      gross: 193035
+      attendance: 5251
+      capacity_pct: 71.04
+      performances: 8
+    - week: "2002-05-12"
+      gross: 193342
+      attendance: 5163
+      capacity_pct: 69.85
+      performances: 8
+    - week: "2002-05-19"
+      gross: 213783
+      attendance: 5873
+      capacity_pct: 79.45
+      performances: 8
+    - week: "2002-05-26"
+      gross: 210782
+      attendance: 5569
+      capacity_pct: 75.34
+      performances: 8
+    - week: "2002-06-02"
+      gross: 213831
+      attendance: 5751
+      capacity_pct: 77.8
+      performances: 8
+    - week: "2002-06-09"
+      gross: 231780
+      attendance: 6302
+      capacity_pct: 85.25
+      performances: 8
+    - week: "2002-06-16"
+      gross: 227759
+      attendance: 6174
+      capacity_pct: 83.52
+      performances: 8
+    - week: "2002-06-23"
+      gross: 133900
+      attendance: 3524
+      capacity_pct: 47.67
+      performances: 8
+    - week: "2002-06-30"
+      gross: 117960
+      attendance: 3283
+      capacity_pct: 44.41
+      performances: 8
+    - week: "2002-07-07"
+      gross: 84235
+      attendance: 2221
+      capacity_pct: 34.34
+      performances: 7
+    - week: "2002-07-14"
+      gross: 119383
+      attendance: 2885
+      capacity_pct: 39.8
+      performances: 8
+    - week: "2002-07-21"
+      gross: 123825
+      attendance: 3092
+      capacity_pct: 42.66
+      performances: 8
+    - week: "2002-07-28"
+      gross: 163115
+      attendance: 4102
+      capacity_pct: 56.59
+      performances: 8
+wikipedia:
+  title: "Morning's at Seven"
+  url: "https://en.wikipedia.org/wiki/Morning%27s_at_Seven"
+  pageid: 8384678
+  match_score: 9
+  summary: "Morning's at Seven is a play by Paul Osborn. Its plot focuses on four aging sisters living in a small Midwestern town in 1928, and it deals with ramifications within the family when two of them begin to question their lives and decide to make some changes before it’s too late.\nThe original Broadway production, directed by Joshua Logan, opened on November 30, 1939, at the Longacre Theatre, where it ran for 44 performances. Director Logan chose to set it in 1938, which at the end of the Depression and the beginning of World War II seemed to make it less palatable to the audiences of that time. The cast included Dorothy Gish, Jean Adair, Enid Markey, and Kate McComb.\nForty years later, a Broadway revival opened on April 10, 1980, after sixteen previews at the Lyceum Theatre. It was directed by Vivian Matalon and the cast included Nancy Marchand, Maureen O'Sullivan, Elizabeth Wilson, Teresa Wright, Lois de Banzie, and David Rounds. This production, set back to its original 1920s period, was a great success, running for 564 performances and receiving numerous Tony Awards and Drama Desk Awards.\nAfter 27 previews, the second Broadway revival, directed by Daniel Sullivan, opened on April …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Morning's at Seven
 
 *Revival production · opened 21 April 2002 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+Morning's at Seven is a play by Paul Osborn. Its plot focuses on four aging sisters living in a small Midwestern town in 1928, and it deals with ramifications within the family when two of them begin to question their lives and decide to make some changes before it’s too late.
+The original Broadway production, directed by Joshua Logan, opened on November 30, 1939, at the Longacre Theatre, where it ran for 44 performances. Director Logan chose to set it in 1938, which at the end of the Depression and the beginning of World War II seemed to make it less palatable to the audiences of that time. The cast included Dorothy Gish, Jean Adair, Enid Markey, and Kate McComb.
+Forty years later, a Broadway revival opened on April 10, 1980, after sixteen previews at the Lyceum Theatre. It was directed by Vivian Matalon and the cast included Nancy Marchand, Maureen O'Sullivan, Elizabeth Wilson, Teresa Wright, Lois de Banzie, and David Rounds. This production, set back to its original 1920s period, was a great success, running for 564 performances and receiving numerous Tony Awards and Drama Desk Awards.
+After 27 previews, the second Broadway revival, directed by Daniel Sullivan, opened on April …
 
 ## Run
 
@@ -34,24 +368,43 @@ sources:
 | Previewed from | — |
 | Closed | 2002-07-28 |
 | Performances | 112 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Aaronetta Gibbs | Barbara Caruso, Elizabeth Franz |
+| Aaronetta Gibbs | Elizabeth Franz |
+| Aaronetta Gibbs | Barbara Caruso |
 | Carl Bolton | Christopher Lloyd |
 | Cora Swanson | Estelle Parsons |
 | David Crampton | Buck Henry |
-| Esther Crampton | Piper Laurie, Rita Gardner |
-| Homer Bolton | David Manis, Stephen Tobolowsky |
+| Esther Crampton | Piper Laurie |
+| Esther Crampton | Rita Gardner |
+| Homer Bolton | Stephen Tobolowsky |
+| Homer Bolton | David Manis |
 | Ida Bolton | Frances Sternhagen |
-| Myrtle Brown | Julie Hagerty, Linda Marie Larson |
-| Theodore Swanson | Jack Davidson, William Biff McGuire |
+| Myrtle Brown | Julie Hagerty |
+| Myrtle Brown | Linda Marie Larson |
+| Theodore Swanson | William Biff McGuire |
+| Theodore Swanson | Jack Davidson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -95,6 +448,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | lct production manager | Jeff Hamlin |
 | production stage manager | Roy Harris |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -104,17 +461,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Walter Murphy |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 18 |
+| First report | 2002-03-31 |
+| Last report | 2002-07-28 |
+| Total gross | $2,766,340 |
+| Paid attendance | 75,829 |
+| Reported performances | 112 |
+| Average ticket | $36.48 |
+| Average capacity | 58.4% |
+| Best week | 2002-06-09 · $231,780 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Morning's at Seven](https://en.wikipedia.org/wiki/Morning%27s_at_Seven) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

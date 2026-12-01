@@ -1,30 +1,325 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11443"
 title: "Glengarry Glen Ross"
 slug: "glengarry-glen-ross-2005"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2005-05-01"
-closing_date: "2005-08-28"
-preview_date: null
-performances: 137
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2005-05-01"
+  closing: "2005-08-28"
+counts:
+  previews: null
+  performances: 137
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "2005-05-01"
+      end: "2005-08-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Shelly Levene"
+      performer: "Alan Alda"
+      person_id: "1743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Williamson"
+      performer: "Frederick Weller"
+      person_id: "37094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dave Moss"
+      performer: "Gordon Clapp"
+      person_id: "41255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Aaronow"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Lingk"
+      performer: "Jay Patterson"
+      person_id: "53333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Aaronow"
+      performer: "Jeffrey Tambor"
+      person_id: "54361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baylen"
+      performer: "Jordan Lage"
+      person_id: "59258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Roma"
+      performer: "Liev Schreiber"
+      person_id: "67180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James Lingk"
+      performer: "Tom Wopat"
+      person_id: "105682"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "assistant director"
+      name: "Paul Dobie"
+      person_id: "87560"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Bobby Tilley"
+      person_id: "12345"
+    - department: "design"
+      role: "lighting designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "costume designer"
+      name: "Laura Bauer"
+      person_id: "64853"
+    - department: "design"
+      role: "wig designer"
+      name: "Robert Charles Vallance"
+      person_id: "95034"
+    - department: "design"
+      role: "scenic designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+  producers:
+    - role: "producer (by special arrangement with )"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Barry Weisbord"
+      person_id: "8607"
+    - role: "producer (by special arrangment)"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "assistant stage manager"
+      name: "Jill Cordle"
+      person_id: "55376"
+    - role: "production stage manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2005-04-10"
+  last_week: "2005-08-28"
+  weeks: 21
+  total_gross: 8532405
+  total_attendance: 135411
+  total_performances: 137
+  average_ticket: 63.01
+  average_capacity_pct: 76.8
+  best_week: "2005-08-28"
+  best_week_gross: 508002
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2005-04-10"
+      gross: 194442
+      attendance: 3726
+      capacity_pct: 86.41
+      performances: 0
+    - week: "2005-04-17"
+      gross: 313949
+      attendance: 6677
+      capacity_pct: 77.42
+      performances: 0
+    - week: "2005-04-24"
+      gross: 315824
+      attendance: 6669
+      capacity_pct: 77.33
+      performances: 0
+    - week: "2005-05-01"
+      gross: 289640
+      attendance: 6059
+      capacity_pct: 70.26
+      performances: 1
+    - week: "2005-05-08"
+      gross: 400745
+      attendance: 6301
+      capacity_pct: 73.06
+      performances: 8
+    - week: "2005-05-15"
+      gross: 440134
+      attendance: 6894
+      capacity_pct: 79.94
+      performances: 8
+    - week: "2005-05-22"
+      gross: 448079
+      attendance: 6669
+      capacity_pct: 77.33
+      performances: 8
+    - week: "2005-05-29"
+      gross: 436779
+      attendance: 6584
+      capacity_pct: 76.35
+      performances: 8
+    - week: "2005-06-05"
+      gross: 404025
+      attendance: 6210
+      capacity_pct: 72.01
+      performances: 8
+    - week: "2005-06-12"
+      gross: 434102
+      attendance: 6466
+      capacity_pct: 74.98
+      performances: 8
+    - week: "2005-06-19"
+      gross: 435884
+      attendance: 6350
+      capacity_pct: 73.63
+      performances: 8
+    - week: "2005-06-26"
+      gross: 454595
+      attendance: 6651
+      capacity_pct: 77.12
+      performances: 8
+    - week: "2005-07-03"
+      gross: 449084
+      attendance: 6865
+      capacity_pct: 79.6
+      performances: 8
+    - week: "2005-07-10"
+      gross: 434270
+      attendance: 6966
+      capacity_pct: 80.77
+      performances: 8
+    - week: "2005-07-17"
+      gross: 435033
+      attendance: 6633
+      capacity_pct: 76.91
+      performances: 8
+    - week: "2005-07-24"
+      gross: 419665
+      attendance: 6454
+      capacity_pct: 74.84
+      performances: 8
+    - week: "2005-07-31"
+      gross: 422701
+      attendance: 6488
+      capacity_pct: 75.23
+      performances: 8
+    - week: "2005-08-07"
+      gross: 423570
+      attendance: 6251
+      capacity_pct: 72.48
+      performances: 8
+    - week: "2005-08-14"
+      gross: 436735
+      attendance: 6501
+      capacity_pct: 75.38
+      performances: 8
+    - week: "2005-08-21"
+      gross: 435147
+      attendance: 6480
+      capacity_pct: 75.14
+      performances: 8
+    - week: "2005-08-28"
+      gross: 508002
+      attendance: 7517
+      capacity_pct: 87.16
+      performances: 8
+wikipedia:
+  title: "Glengarry Glen Ross"
+  url: "https://en.wikipedia.org/wiki/Glengarry_Glen_Ross"
+  pageid: 589722
+  match_score: 9
+  summary: "Glengarry Glen Ross is a 1983 stage play written by the American playwright David Mamet. It is a two-act tragedy that depicts two days in the lives of four desperate Chicago real estate agents who are prepared to engage in any number of unethical, illegal acts—from lies and flattery to bribery, threats, intimidation, and burglary—to sell real estate to unwitting prospective buyers.\nGlengarry Glen Ross explores themes of capitalism, morality, and masculinity. The play's title comes from the two real estate developments frequently mentioned by the characters: Glengarry Highlands and Glen Ross Farms. The former is the prime real estate that all of the agents are trying to sell, while the latter was very lucrative for those who sold it several years ago. Glengarry Glen Ross premiered at the Cottesloe Theatre, the smallest house of London's National Theatre, on September 21, 1983. The production was directed by Bill Bryden and was acclaimed as a triumph of ensemble acting.\nGlengarry Glen Ross debuted on Broadway on March 25, 1984, at the John Golden Theatre, and closed on February 17, 1985, after 378 performances. Among its four nominations at the 38th Tony Awards, including Best Play …"
+  plot: "Setting: a Chinese restaurant\nScene 1: Shelly Levene tries to convince office manager John Williamson to give him some of \"the Glengarry leads\" (names and phone numbers of promising potential clients for expensive properties). Williamson is willing to sell some of the prime leads, but demands cash in advance. Levene cannot come up with the cash and must leave without any good leads to work with.\nScene 2: Dave Moss and George Aaronow hate the pressure management has put on them to succeed. Moss tells Aaronow that they need to strike back by stealing all the Glengarry leads and selling them to another real estate agency. Moss's plan would require Aaronow to break into the office, stage a burglary, and steal all the prime leads. Aaronow wants no part of the plan, but Moss intimidates him, claiming that he is already an accomplice simply by listening to Moss's pitch.\nScene 3: Ricky Roma delivers a monologue to James Lingk. Roma does not bring up the real estate he wants to sell to Lingk until the very end. Instead, Roma preys upon Lingk's insecurities, and his sense that he has never done anything adventurous with his life.\n\nSetting: a real estate sales office\nThe burglary is discovered. Williamson has summoned a police detective. Shelly Levene is happy, because he has finally sold a large plot of land to a couple named Nyborg. James Lingk enters the office, looking for Ricky Roma. Lingk's wife has ordered him to cancel the sales\ncontract he signed with Roma. Roma attempts to smooth-talk Lingk into not canceling the contract, informing Lingk that his check has not yet been brought to the bank; this begins to have its intended calming effect on Lingk, who is clearly agitated. Levene supports the ruse, but Williamson, thinking Lingk is worried about the safety of his check, accidentally ruins Roma's ploy when he tells Lingk that his check has just been deposited.  Lingk abruptly leaves, telling Roma he's sorry for letting him down.\nRoma is furious at Williamson, who has blown a big sale. Levene picks up where Roma left off, and begins insulting Williamson. Mid-rant, Levene accidentally reveals his knowledge that Williamson made up the claim about the check being cashed, information he could not have known unless he had been in Williamson's office. Williamson accuses Levene of robbing the office. Levene quickly folds and admits that he and Dave Moss were the thieves. Levene tries to bribe Williamson, offering half of his future sales. Williamson reveals that the Nyborg sale is worthless, as the couple is elderly, mentally ill, and just like talking to salesmen because they're so lonely. Levene asks why Williamson wants him turned in, and why he wouldn't give him the leads in the first place. Williamson simply states he doesn't like Levene, for the years of verbal abuse, and the old man's flippant nature.  Roma comes back from his interrogation and Williamson goes in the back room to speak with the detective. Alone with a devastated Levene, Roma proposes the two men work together. The door opens and the detective demands to speak with Levene, shoving him into the back room.\nRoma, unaware of Levene's fate, reveals his true intentions behind the partnership. Roma orders Williamson to not only continue to hand him the best leads, but to add half of Levene's commissions. Williamson tells Roma not to worry about it but Roma won't listen. (This exchange is omitted in both the published play script and film adaptation.) Aaronow enters the office, desperate to know if they found the perpetrators. Roma says no and heads out to the restaurant."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Glengarry Glen Ross
 
 *Revival play · opened 01 May 2005 at the Royale Theatre, New York*
+
+## Summary
+
+Glengarry Glen Ross is a 1983 stage play written by the American playwright David Mamet. It is a two-act tragedy that depicts two days in the lives of four desperate Chicago real estate agents who are prepared to engage in any number of unethical, illegal acts—from lies and flattery to bribery, threats, intimidation, and burglary—to sell real estate to unwitting prospective buyers.
+Glengarry Glen Ross explores themes of capitalism, morality, and masculinity. The play's title comes from the two real estate developments frequently mentioned by the characters: Glengarry Highlands and Glen Ross Farms. The former is the prime real estate that all of the agents are trying to sell, while the latter was very lucrative for those who sold it several years ago. Glengarry Glen Ross premiered at the Cottesloe Theatre, the smallest house of London's National Theatre, on September 21, 1983. The production was directed by Bill Bryden and was acclaimed as a triumph of ensemble acting.
+Glengarry Glen Ross debuted on Broadway on March 25, 1984, at the John Golden Theatre, and closed on February 17, 1985, after 378 performances. Among its four nominations at the 38th Tony Awards, including Best Play …
 
 ## Run
 
@@ -34,8 +329,14 @@ sources:
 | Previewed from | — |
 | Closed | 2005-08-28 |
 | Performances | 137 |
-| Theatre | Royale Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,13 +344,23 @@ sources:
 | --- | --- |
 | Baylen | Jordan Lage |
 | Dave Moss | Gordon Clapp |
-| George Aaronow | Jack Davidson, Jeffrey Tambor |
-| James Lingk | Jay Patterson, Tom Wopat |
+| George Aaronow | Jack Davidson |
+| George Aaronow | Jeffrey Tambor |
+| James Lingk | Tom Wopat |
+| James Lingk | Jay Patterson |
 | John Williamson | Frederick Weller |
 | Richard Roma | Liev Schreiber |
 | Shelly Levene | Alan Alda |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -91,6 +402,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Jill Cordle |
 | production stage manager | William Joseph Barnes |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,17 +416,56 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 21 |
+| First report | 2005-04-10 |
+| Last report | 2005-08-28 |
+| Total gross | $8,532,405 |
+| Paid attendance | 135,411 |
+| Reported performances | 137 |
+| Average ticket | $63.01 |
+| Average capacity | 76.8% |
+| Best week | 2005-08-28 · $508,002 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Setting: a Chinese restaurant
+Scene 1: Shelly Levene tries to convince office manager John Williamson to give him some of "the Glengarry leads" (names and phone numbers of promising potential clients for expensive properties). Williamson is willing to sell some of the prime leads, but demands cash in advance. Levene cannot come up with the cash and must leave without any good leads to work with.
+Scene 2: Dave Moss and George Aaronow hate the pressure management has put on them to succeed. Moss tells Aaronow that they need to strike back by stealing all the Glengarry leads and selling them to another real estate agency. Moss's plan would require Aaronow to break into the office, stage a burglary, and steal all the prime leads. Aaronow wants no part of the plan, but Moss intimidates him, claiming that he is already an accomplice simply by listening to Moss's pitch.
+Scene 3: Ricky Roma delivers a monologue to James Lingk. Roma does not bring up the real estate he wants to sell to Lingk until the very end. Instead, Roma preys upon Lingk's insecurities, and his sense that he has never done anything adventurous with his life.
+
+Setting: a real estate sales office
+The burglary is discovered. Williamson has summoned a police detective. Shelly Levene is happy, because he has finally sold a large plot of land to a couple named Nyborg. James Lingk enters the office, looking for Ricky Roma. Lingk's wife has ordered him to cancel the sales
+contract he signed with Roma. Roma attempts to smooth-talk Lingk into not canceling the contract, informing Lingk that his check has not yet been brought to the bank; this begins to have its intended calming effect on Lingk, who is clearly agitated. Levene supports the ruse, but Williamson, thinking Lingk is worried about the safety of his check, accidentally ruins Roma's ploy when he tells Lingk that his check has just been deposited.  Lingk abruptly leaves, telling Roma he's sorry for letting him down.
+Roma is furious at Williamson, who has blown a big sale. Levene picks up where Roma left off, and begins insulting Williamson. Mid-rant, Levene accidentally reveals his knowledge that Williamson made up the claim about the check being cashed, information he could not have known unless he had been in Williamson's office. Williamson accuses Levene of robbing the office. Levene quickly folds and admits that he and Dave Moss were the thieves. Levene tries to bribe Williamson, offering half of his future sales. Williamson reveals that the Nyborg sale is worthless, as the couple is elderly, mentally ill, and just like talking to salesmen because they're so lonely. Levene asks why Williamson wants him turned in, and why he wouldn't give him the leads in the first place. Williamson simply states he doesn't like Levene, for the years of verbal abuse, and the old man's flippant nature.  Roma comes back from his interrogation and Williamson goes in the back room to speak with the detective. Alone with a devastated Levene, Roma proposes the two men work together. The door opens and the detective demands to speak with Levene, shoving him into the back room.
+Roma, unaware of Levene's fate, reveals his true intentions behind the partnership. Roma orders Williamson to not only continue to hand him the best leads, but to add half of Levene's commissions. Williamson tells Roma not to worry about it but Roma won't listen. (This exchange is omitted in both the published play script and film adaptation.) Aaronow enters the office, desperate to know if they found the perpetrators. Roma says no and heads out to the restaurant.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Glengarry Glen Ross](https://en.wikipedia.org/wiki/Glengarry_Glen_Ross) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

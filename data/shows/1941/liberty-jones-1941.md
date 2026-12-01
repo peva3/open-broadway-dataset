@@ -1,25 +1,360 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320657"
 title: "Liberty Jones"
 slug: "liberty-jones-1941"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1941-02-05"
-closing_date: "1941-02-22"
-preview_date: null
-performances: 22
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1941-02-05"
+  closing: "1941-02-22"
+counts:
+  previews: null
+  performances: 22
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1941-02-05"
+      end: "1941-02-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Doctor, Committee Member, Policeman"
+      performer: "Allan Frank"
+      person_id: "3668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Eleven Friends"
+      performer: "Alyce Carter"
+      person_id: "4125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Eleven Friends"
+      performer: "Barbara Brown"
+      person_id: "8154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Eleven Friends"
+      performer: "Bedelia Falls"
+      person_id: "8989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Eleven Friends"
+      performer: "Caryl Smith"
+      person_id: "15222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Eleven Friends"
+      performer: "Constance Dowling"
+      person_id: "19547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "Crahan Denton"
+      person_id: "19947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Seven Friends"
+      performer: "Craig Mitchell"
+      person_id: "19983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "Don Glenn"
+      person_id: "23973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Eleven Friends"
+      performer: "Elise Reiman"
+      person_id: "29438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Eleven Friends"
+      performer: "Ellen Morgan"
+      person_id: "29981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Eleven Friends"
+      performer: "Eva Burton"
+      person_id: "32579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Eleven Friends"
+      performer: "Helen Kramer"
+      person_id: "45338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Eleven Friends"
+      performer: "Honora Harwood"
+      person_id: "47213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Robinson"
+      performer: "Howard Freeman"
+      person_id: "47408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse Maggie"
+      performer: "Ivy Scott"
+      person_id: "49190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Seven Friends"
+      performer: "Jack Parsons"
+      person_id: "50550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commander Tom Smith"
+      performer: "John Beal"
+      person_id: "56869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Seven Friends"
+      performer: "Joseph Anthony"
+      person_id: "59389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse Cotton"
+      performer: "Katherine Squire"
+      person_id: "62391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Seven Friends"
+      performer: "Lew Christensen"
+      person_id: "66926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Shirt"
+      performer: "Louis Polan"
+      person_id: "69227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liberty's Aunt"
+      performer: "Martha Hodge"
+      person_id: "75101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor, Committee Member, Policeman"
+      performer: "Murray O'Neill"
+      person_id: "83054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liberty Jones"
+      performer: "Nancy Coleman"
+      person_id: "83446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor, Committee Member, Policeman"
+      performer: "Norman Lloyd"
+      person_id: "85439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Shirt"
+      performer: "Richard Sanders"
+      person_id: "93116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Seven Friends"
+      performer: "Roy Johnston"
+      person_id: "96557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ruth Gibbs"
+      person_id: "97166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick Brown"
+      performer: "Tom Ewell"
+      person_id: "105380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Shirt"
+      performer: "Victor Thorley"
+      person_id: "107252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Seven Friends"
+      performer: "Vincent Gardner"
+      person_id: "107426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "William Castle"
+      person_id: "110372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liberty's Uncle"
+      performer: "William Lynn"
+      person_id: "111102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor, Committee Member, Policeman"
+      performer: "William Mende"
+      person_id: "111170"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Paul Bowles"
+      person_id: "87470"
+    - department: "direction"
+      role: "orchestra director"
+      name: "Daniel Mendelsohn"
+      person_id: "21008"
+    - department: "direction"
+      role: "director"
+      name: "John Houseman"
+      person_id: "57753"
+    - department: "direction"
+      role: "choreographer"
+      name: "Lew Christensen"
+      person_id: "66926"
+    - department: "design"
+      role: "scenic designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+  producers:
+    - role: "producer"
+      name: "Guild"
+      person_id: "103933"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Liberty Jones
@@ -34,29 +369,60 @@ sources:
 | Previewed from | — |
 | Closed | 1941-02-22 |
 | Performances | 22 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| A Shirt | Louis Polan, Richard Sanders, Victor Thorley |
+| A Shirt | Victor Thorley |
+| A Shirt | Louis Polan |
+| A Shirt | Richard Sanders |
 | Commander Tom Smith | John Beal |
 | Dick Brown | Tom Ewell |
-| Doctor, Committee Member, Policeman | Allan Frank, Murray O'Neill, Norman Lloyd, William Mende |
+| Doctor, Committee Member, Policeman | William Mende |
+| Doctor, Committee Member, Policeman | Allan Frank |
+| Doctor, Committee Member, Policeman | Murray O'Neill |
+| Doctor, Committee Member, Policeman | Norman Lloyd |
 | Harry Robinson | Howard Freeman |
 | Liberty Jones | Nancy Coleman |
 | Liberty's Aunt | Martha Hodge |
 | Liberty's Uncle | William Lynn |
 | Nurse Cotton | Katherine Squire |
 | Nurse Maggie | Ivy Scott |
-| One of the Eleven Friends | Alyce Carter, Barbara Brown, Bedelia Falls, Caryl Smith, Constance Dowling, Elise Reiman, Ellen Morgan, Eva Burton, Helen Kramer, Honora Harwood |
-| One of the Seven Friends | Craig Mitchell, Jack Parsons, Joseph Anthony, Lew Christensen, Roy Johnston, Vincent Gardner |
-| Reporter | Crahan Denton, Don Glenn |
-| Singer | Ruth Gibbs, William Castle |
+| One of the Eleven Friends | Caryl Smith |
+| One of the Eleven Friends | Constance Dowling |
+| One of the Eleven Friends | Elise Reiman |
+| One of the Eleven Friends | Ellen Morgan |
+| One of the Eleven Friends | Eva Burton |
+| One of the Eleven Friends | Alyce Carter |
+| One of the Eleven Friends | Helen Kramer |
+| One of the Eleven Friends | Honora Harwood |
+| One of the Eleven Friends | Barbara Brown |
+| One of the Eleven Friends | Bedelia Falls |
+| One of the Seven Friends | Vincent Gardner |
+| One of the Seven Friends | Craig Mitchell |
+| One of the Seven Friends | Jack Parsons |
+| One of the Seven Friends | Joseph Anthony |
+| One of the Seven Friends | Lew Christensen |
+| One of the Seven Friends | Roy Johnston |
+| Reporter | Crahan Denton |
+| Reporter | Don Glenn |
+| Singer | William Castle |
+| Singer | Ruth Gibbs |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -84,6 +450,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Guild |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -91,18 +465,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Philip Barry |
 | production supervisor | Lawrence Langner |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,253 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3920"
 title: "A Change in the Heir"
 slug: "a-change-in-the-heir-1990"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1990-04-29"
-closing_date: "1990-05-13"
-preview_date: null
-performances: 23
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Edison Theatre"
-  city: "New York"
-  id: "7136"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1990-04-29"
+  closing: "1990-05-13"
+counts:
+  previews: null
+  performances: 23
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Edison Theatre"
+      city: "New York"
+      start: "1990-04-29"
+      end: "1990-05-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Giles"
+      performer: "Brian Sutherland"
+      person_id: "12961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Julia"
+      performer: "Brooks Almy"
+      person_id: "13085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess"
+      performer: "Connie Day"
+      person_id: "19441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicholas"
+      performer: "David Gunderman"
+      person_id: "21802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicholas"
+      performer: "David Serko"
+      person_id: "22264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edwin"
+      performer: "J K Simmons"
+      person_id: "49568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha"
+      performer: "Jan Neuberger"
+      person_id: "52423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Agnes"
+      performer: "Jeffrey Herbst"
+      person_id: "54302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Elizabeth"
+      performer: "Jennifer Smith"
+      person_id: "54606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Conrad"
+      performer: "Judy Blazer"
+      person_id: "60764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Conrad"
+      performer: "Kathy Morath"
+      person_id: "62727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Enid"
+      performer: "Mary Stout"
+      person_id: "76275"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "George H Gorham"
+      person_id: "38840"
+    - department: "music"
+      role: "musical director"
+      name: "Rob Bowman"
+      person_id: "93589"
+    - department: "music"
+      role: "orchestrator"
+      name: "Robby Merkin"
+      person_id: "93654"
+    - department: "direction"
+      role: "choreographer"
+      name: "David H Bell"
+      person_id: "21806"
+    - department: "design"
+      role: "logo designer"
+      name: "Bill Spewack"
+      person_id: "11284"
+    - department: "design"
+      role: "costume designer"
+      name: "David Murin"
+      person_id: "22088"
+    - department: "design"
+      role: "scenic designer"
+      name: "Michael Anania"
+      person_id: "78417"
+  producers:
+    - role: "producer"
+      name: "Stewart F Lane"
+      person_id: "101750"
+  crew:
+    - role: "stage manager"
+      name: "Cheryl Mintz"
+      person_id: "17509"
+    - role: "assistant stage manager"
+      name: "David Serko"
+      person_id: "22264"
+    - role: "production stage manager"
+      name: "Terrence J Witter"
+      person_id: "103490"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1990-04-15"
+  last_week: "1990-05-13"
+  weeks: 5
+  total_gross: 85757
+  total_attendance: 8045
+  total_performances: 23
+  average_ticket: 10.66
+  average_capacity_pct: 41.7
+  best_week: "1990-04-29"
+  best_week_gross: 29921
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1990-04-15"
+      gross: 20776
+      attendance: 1944
+      capacity_pct: 55.65
+      performances: 0
+    - week: "1990-04-22"
+      gross: 16909
+      attendance: 1750
+      capacity_pct: 43.84
+      performances: 0
+    - week: "1990-04-29"
+      gross: 29921
+      attendance: 1904
+      capacity_pct: 47.7
+      performances: 7
+    - week: "1990-05-06"
+      gross: 13761
+      attendance: 1846
+      capacity_pct: 46.24
+      performances: 8
+    - week: "1990-05-13"
+      gross: 4390
+      attendance: 601
+      capacity_pct: 15.06
+      performances: 8
+wikipedia:
+  title: "A Change in the Heir"
+  url: "https://en.wikipedia.org/wiki/A_Change_in_the_Heir"
+  pageid: 78767951
+  match_score: 9
+  summary: "A Change in the Heir is a musical comedy with music by Daniel C. Sticco, lyrics by George H. Gorham and book by George H. Gorham and Daniel C. Sticco. The show tells the story of how competing branches of the same royal family, each hoping to inherit the crown and kingdom, raise a daughter as a prince and a son as a princess. It is a comedic exploration of both the love story between the prince and princess and the effects of nature versus nurture and personal choice. After a 1988 production at the New Tuners Theatre, Chicago, the musical had a short Broadway run at the Edison Theatre from 29 April-13 May 1990, as well as a concert version at Jermyn Street Theatre, London."
+  plot: "The show is set in a fictitious Northern European folk land of the Middle Ages. On the death of the King, who leaves only grand-daughters, his will makes stipulations that drive the plot of the show. The Crown will go to the first male heir who reaches the age of 20 with an unblemished reputation. If there is no male heir, then the Crown passes to the first female heir who reaches the age of 20 with unblemished character. In the meantime, the eldest grand-daughter, Duchess Julia, is in charge.\nThe Countess is the first to give birth. It is a girl. The Countess realises that if the Lady Enid has a son, her own daughter will not get the Crown. She decides to lie and announces that her daughter is a boy – Prince Conrad.\nLady Enid then gives birth to a boy. Her husband Sir Edwin, believing that the Countess has had a boy, realises that the best chance of his son becoming King lies in the clause about unblemished reputation. He decides that the best way to keep his son pure is to bring him up as a girl – Princess Agnes.\n\nTwenty years go by, and we arrive at the 20th birthdays of Conrad and Agnes. The families gather for the birthday celebrations and the coronation across the course of a weekend. Edwin is trying his best to ensure that Conrad's virtue is in tatters, leaving the way clear for Agnes to ascend the throne. Duchess Julia is in no mood to give up her power and is determined that the virtue of both Conrad and Agnes are in shreds. Julia enlists the help of her illegitimate half-brother, Giles, to assist with the sullying of virtue. It is a busy weekend involving plotting and scheming amidst great banqueting.\nMeanwhile Agnes and Conrad are feeling distinctly oppressed by the goings on. Giles is attempting to seduce Agnes and is naturally very firmly rebuffed. An attempt to get Conrad very drunk in the hope of him disgracing himself publicly fails when Conrad's friend Nicholas drinks the spiked shot. Conrad decides he and Nicholas should go for a swim in the moat to sober up Nicholas. Agnes shares her discomfiture with her friend Elizabeth. Elizabeth notices from the window that Nicholas and Conrad have been skinny dipping and are busy struggling back into clothes. This prompts Agnes to ask Elizabeth is she has ever seen a boy naked. Elizabeth says no, but then pulls out from behind the wardrobe her brother's picture book, which turns out to have a great deal of revelation in it. By the time they have reached the end, they both realise that Agnes is a boy. On the embankment of the moat Conrad and Nicholas have realised that Conrad is a girl.\nWhile the adults are still scheming and plotting for the Crown, Agnes and Conrad are having to face what these revelations mean and where that leaves them. They find they like each other and decide to become allies. They experiment with dressing according to their birth sex and hardly recognise each other when they meet in the courtyard. They realise that they are falling in love and Martha, Julia's maid and sidekick, spots them visiting each other's rooms and kissing.\nJulia's list of plots includes attempting to get hold of a birth certificate for Conrad with the intention of doctoring it to make it look like Conrad is illegitimate – she sends for the certificate by Express Pigeon. Nicholas overhears this plot and, realising that if Julia get hold of the certificate, she will discover that Conrad is a girl, decides that he and Elizabeth should intercept the pigeon. They are beaten to it by Giles. He can't read Middle Goth and so can't read the certificate, but nonetheless decides to hang on to it rather than hand it over to Julia. Julia then discovers that Conrad writes a diary and decides that this might yield the sort of damning revelations she is looking for and so she attempts to steal the diary. This leads to a farcical and slapstick sequence in which the diary passes through the hands of just about everyone but ends up with Julia.\n\nNicholas decides that the only way to sort this …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # A Change in the Heir
 
 *Original musical · opened 29 April 1990 at the Edison Theatre, New York*
+
+## Summary
+
+A Change in the Heir is a musical comedy with music by Daniel C. Sticco, lyrics by George H. Gorham and book by George H. Gorham and Daniel C. Sticco. The show tells the story of how competing branches of the same royal family, each hoping to inherit the crown and kingdom, raise a daughter as a prince and a son as a princess. It is a comedic exploration of both the love story between the prince and princess and the effects of nature versus nurture and personal choice. After a 1988 production at the New Tuners Theatre, Chicago, the musical had a short Broadway run at the Edison Theatre from 29 April-13 May 1990, as well as a concert version at Jermyn Street Theatre, London.
 
 ## Run
 
@@ -34,8 +257,14 @@ sources:
 | Previewed from | — |
 | Closed | 1990-05-13 |
 | Performances | 23 |
-| Theatre | Edison Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Edison Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,11 +277,17 @@ sources:
 | Lady Elizabeth | Jennifer Smith |
 | Lady Enid | Mary Stout |
 | Martha | Jan Neuberger |
-| Nicholas | David Gunderman, David Serko |
-| Prince Conrad | Judy Blazer, Kathy Morath |
+| Nicholas | David Gunderman |
+| Nicholas | David Serko |
+| Prince Conrad | Judy Blazer |
+| Prince Conrad | Kathy Morath |
 | Princess Agnes | Jeffrey Herbst |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -95,6 +330,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Terrence J Witter |
 | stage manager | Cheryl Mintz |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -103,17 +342,56 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | synthesizer programmer | Andrew Barrett |
 | theatre owner / operator | Edison Management Corporation |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 5 |
+| First report | 1990-04-15 |
+| Last report | 1990-05-13 |
+| Total gross | $85,757 |
+| Paid attendance | 8,045 |
+| Reported performances | 23 |
+| Average ticket | $10.66 |
+| Average capacity | 41.7% |
+| Best week | 1990-04-29 · $29,921 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The show is set in a fictitious Northern European folk land of the Middle Ages. On the death of the King, who leaves only grand-daughters, his will makes stipulations that drive the plot of the show. The Crown will go to the first male heir who reaches the age of 20 with an unblemished reputation. If there is no male heir, then the Crown passes to the first female heir who reaches the age of 20 with unblemished character. In the meantime, the eldest grand-daughter, Duchess Julia, is in charge.
+The Countess is the first to give birth. It is a girl. The Countess realises that if the Lady Enid has a son, her own daughter will not get the Crown. She decides to lie and announces that her daughter is a boy – Prince Conrad.
+Lady Enid then gives birth to a boy. Her husband Sir Edwin, believing that the Countess has had a boy, realises that the best chance of his son becoming King lies in the clause about unblemished reputation. He decides that the best way to keep his son pure is to bring him up as a girl – Princess Agnes.
+
+Twenty years go by, and we arrive at the 20th birthdays of Conrad and Agnes. The families gather for the birthday celebrations and the coronation across the course of a weekend. Edwin is trying his best to ensure that Conrad's virtue is in tatters, leaving the way clear for Agnes to ascend the throne. Duchess Julia is in no mood to give up her power and is determined that the virtue of both Conrad and Agnes are in shreds. Julia enlists the help of her illegitimate half-brother, Giles, to assist with the sullying of virtue. It is a busy weekend involving plotting and scheming amidst great banqueting.
+Meanwhile Agnes and Conrad are feeling distinctly oppressed by the goings on. Giles is attempting to seduce Agnes and is naturally very firmly rebuffed. An attempt to get Conrad very drunk in the hope of him disgracing himself publicly fails when Conrad's friend Nicholas drinks the spiked shot. Conrad decides he and Nicholas should go for a swim in the moat to sober up Nicholas. Agnes shares her discomfiture with her friend Elizabeth. Elizabeth notices from the window that Nicholas and Conrad have been skinny dipping and are busy struggling back into clothes. This prompts Agnes to ask Elizabeth is she has ever seen a boy naked. Elizabeth says no, but then pulls out from behind the wardrobe her brother's picture book, which turns out to have a great deal of revelation in it. By the time they have reached the end, they both realise that Agnes is a boy. On the embankment of the moat Conrad and Nicholas have realised that Conrad is a girl.
+While the adults are still scheming and plotting for the Crown, Agnes and Conrad are having to face what these revelations mean and where that leaves them. They find they like each other and decide to become allies. They experiment with dressing according to their birth sex and hardly recognise each other when they meet in the courtyard. They realise that they are falling in love and Martha, Julia's maid and sidekick, spots them visiting each other's rooms and kissing.
+Julia's list of plots includes attempting to get hold of a birth certificate for Conrad with the intention of doctoring it to make it look like Conrad is illegitimate – she sends for the certificate by Express Pigeon. Nicholas overhears this plot and, realising that if Julia get hold of the certificate, she will discover that Conrad is a girl, decides that he and Elizabeth should intercept the pigeon. They are beaten to it by Giles. He can't read Middle Goth and so can't read the certificate, but nonetheless decides to hang on to it rather than hand it over to Julia. Julia then discovers that Conrad writes a diary and decides that this might yield the sort of damning revelations she is looking for and so she attempts to steal the diary. This leads to a farcical and slapstick sequence in which the diary passes through the hands of just about everyone but ends up with Julia.
+
+Nicholas decides that the only way to sort this …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Change in the Heir](https://en.wikipedia.org/wiki/A_Change_in_the_Heir) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

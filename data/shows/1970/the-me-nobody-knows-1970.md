@@ -1,30 +1,271 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5954"
 title: "The Me Nobody Knows"
 slug: "the-me-nobody-knows-1970"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1970-12-18"
-closing_date: "1971-11-14"
-preview_date: null
-performances: 378
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Hayes Theatre"
-  city: "New York"
-  id: "5236"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1970-12-18"
+  closing: "1971-11-14"
+counts:
+  previews: null
+  performances: 378
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hayes Theatre"
+      city: "New York"
+      start: "1970-12-18"
+      end: "1971-11-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Catherine"
+      performer: "Beverly Ann Bremers"
+      person_id: "10919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clorox"
+      performer: "Carl Thoma"
+      person_id: "14400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benjamin"
+      performer: "Douglas Grant"
+      person_id: "25678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Elaine Petricoff"
+      person_id: "28917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Melba"
+      performer: "Gerri Dean"
+      person_id: "40083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Giancarlo Esposito"
+      person_id: "40413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nell"
+      performer: "Hattie Winston"
+      person_id: "44657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lillie Mae"
+      performer: "Irene Cara"
+      person_id: "48404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carlos"
+      performer: "José Fernández"
+      person_id: "60416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William"
+      performer: "Kevin Lindsay"
+      person_id: "63664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lillian"
+      performer: "Laura Michaels"
+      person_id: "64976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lenny Bari"
+      person_id: "65977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rhoda"
+      performer: "Melanie Henderson"
+      person_id: "78041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lloyd"
+      performer: "Northern J Calloway"
+      person_id: "85544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donald"
+      performer: "Paul Mace"
+      person_id: "87803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Roy Bailey"
+      person_id: "96484"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Edward Strauss"
+      person_id: "28320"
+    - department: "music"
+      role: "orchestrator"
+      name: "Gary William Friedman"
+      person_id: "37785"
+    - department: "music"
+      role: "orchestrations/arrangements"
+      name: "Gary William Friedman"
+      person_id: "37785"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Gerri Dean"
+      person_id: "40083"
+    - department: "direction"
+      role: "choreographer"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "direction"
+      role: "director"
+      name: "Robert H Livingston"
+      person_id: "94190"
+    - department: "direction"
+      role: "publicity director"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - department: "design"
+      role: "costume designer"
+      name: "Patricia Quinn Stuart"
+      person_id: "87092"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "assistant to the producer"
+      name: "Erlinda Zetlin"
+      person_id: "31407"
+    - role: "producer"
+      name: "Jeff Britton"
+      person_id: "54147"
+    - role: "producer (in association with)"
+      name: "Inc. Sagittarius Productions"
+      person_id: "97812"
+    - role: "associate to the producer"
+      name: "Sidney Annis"
+      person_id: "100057"
+  crew:
+    - role: "assistant stage manager"
+      name: "G Dean"
+      person_id: "37291"
+    - role: "stage manager"
+      name: "Jason Travis"
+      person_id: "53203"
+    - role: "production stage manager"
+      name: "Martha Knight"
+      person_id: "75109"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Me Nobody Knows"
+  url: "https://en.wikipedia.org/wiki/The_Me_Nobody_Knows"
+  pageid: 8554071
+  match_score: 9
+  summary: "The Me Nobody Knows is a musical with music by Gary William Friedman and lyrics by Will Holt. It debuted off-Broadway in 1970 and then transferred to Broadway, making it one of the earliest rock musicals to play on Broadway, and the first Broadway hit to give voice to the sentiments of inner-city American youth. It received the Obie Award and the Drama Desk Award for best New Musical, and Five Tony Award nominations, including Best Musical."
+  plot: "There is no plot, but the theme is children in low-income neighborhoods of New York City, who are \"complex, introspective characters. Each 'I' is an authentic voice saying attention must be paid.\" The children are self-assertive in the face of difficult lives. Various stories are told through song by the cast of 8 black and 4 white children. One story is about a 13-year-old boy taking heroin for the first time. Another involves a child shocked to hear a white boy order \"milk and a nigger\". Another boy watches as a drunk black man is taken away in an ambulance after an accident. In the musical number \"If I Had a Million Dollars\", the ghetto children ponder what they would do with the money and express \"tightwad selfishness to outrageous spending sprees.\""
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Me Nobody Knows
 
 *Original revue · opened 18 December 1970 at the Hayes Theatre, New York*
+
+## Summary
+
+The Me Nobody Knows is a musical with music by Gary William Friedman and lyrics by Will Holt. It debuted off-Broadway in 1970 and then transferred to Broadway, making it one of the earliest rock musicals to play on Broadway, and the first Broadway hit to give voice to the sentiments of inner-city American youth. It received the Obie Award and the Drama Desk Award for best New Musical, and Five Tony Award nominations, including Best Musical.
 
 ## Run
 
@@ -34,8 +275,14 @@ sources:
 | Previewed from | — |
 | Closed | 1971-11-14 |
 | Performances | 378 |
-| Theatre | Hayes Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Hayes Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,11 +298,18 @@ sources:
 | Lloyd | Northern J Calloway |
 | Melba | Gerri Dean |
 | Nell | Hattie Winston |
-| Performer | Elaine Petricoff, Giancarlo Esposito, Lenny Bari, Roy Bailey |
+| Performer | Elaine Petricoff |
+| Performer | Giancarlo Esposito |
+| Performer | Lenny Bari |
+| Performer | Roy Bailey |
 | Rhoda | Melanie Henderson |
 | William | Kevin Lindsay |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -101,6 +355,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Martha Knight |
 | stage manager | Jason Travis |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -114,17 +372,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | settings/lighting | Clarke Dunham |
 | source material (based on book) | Stephen M Joseph |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+There is no plot, but the theme is children in low-income neighborhoods of New York City, who are "complex, introspective characters. Each 'I' is an authentic voice saying attention must be paid." The children are self-assertive in the face of difficult lives. Various stories are told through song by the cast of 8 black and 4 white children. One story is about a 13-year-old boy taking heroin for the first time. Another involves a child shocked to hear a white boy order "milk and a nigger". Another boy watches as a drunk black man is taken away in an ambulance after an accident. In the musical number "If I Had a Million Dollars", the ghetto children ponder what they would do with the money and express "tightwad selfishness to outrageous spending sprees."
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Me Nobody Knows](https://en.wikipedia.org/wiki/The_Me_Nobody_Knows) (CC BY-SA).

@@ -1,25 +1,540 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2095"
 title: "Cross My Heart"
 slug: "cross-my-heart-1928"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1928-09-17"
-closing_date: null
-preview_date: null
-performances: 64
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Knickerbocker Theatre"
-  city: "New York"
-  id: "5300"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-09-17"
+  closing: null
+counts:
+  previews: null
+  performances: 64
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Knickerbocker Theatre"
+      city: "New York"
+      start: "1928-09-17"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Beatrice Van Ness"
+      performer: "Amy Atkinson"
+      person_id: "4333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ann Ayres"
+      person_id: "5190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Ten Little Tappers"
+      performer: "Ann Brown"
+      person_id: "5203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Ten Little Tappers"
+      performer: "Anna Rex"
+      person_id: "5680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Antoinette Boots"
+      person_id: "6296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie"
+      performer: "Arvil Avery"
+      person_id: "7443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bernard Hassert"
+      person_id: "9613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Beth Holt"
+      person_id: "10308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bill Antonius"
+      person_id: "11025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bill Drewes"
+      person_id: "11108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Dancer"
+      performer: "Bob Gilbert"
+      person_id: "12003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Ten Little Tappers"
+      performer: "Bobbe Campbell"
+      person_id: "12192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Graham"
+      performer: "Bobby Watson"
+      person_id: "12350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles McClelland"
+      person_id: "16717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Guest Artiste"
+      performer: "Charles Peters"
+      person_id: "16831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Todd"
+      performer: "Clarence Nordstrom"
+      person_id: "18641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Ten Little Tappers"
+      performer: "Cora Stephens"
+      person_id: "19701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Daniel Sparks"
+      person_id: "21065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsie Gobble"
+      performer: "Doris Eaton"
+      person_id: "24666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Ten Little Tappers"
+      performer: "Dorothy Bow"
+      person_id: "24891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Ten Little Tappers"
+      performer: "Dorothy Patterson"
+      person_id: "25321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dowell Brown"
+      person_id: "25784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Maharajah of Mah-Ha"
+      performer: "Eddie Conrad"
+      person_id: "26712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Rialto Trio"
+      performer: "Edgar Fairchild"
+      person_id: "26897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cigarette Girl"
+      performer: "Edith Martin"
+      person_id: "27139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elsie Pedrick"
+      person_id: "30410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elvira"
+      performer: "Elvira Giersdorf"
+      person_id: "30484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Florence Murray"
+      person_id: "34185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Ten Little Tappers"
+      performer: "Frances Stone"
+      person_id: "34836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy Fitzgerald"
+      performer: "Franklyn Ardell"
+      person_id: "36211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Ten Little Tappers"
+      performer: "Geneva Duker"
+      person_id: "38070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Genevieve Kent"
+      person_id: "38113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Grace Fleming"
+      person_id: "41501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Hal Clyne"
+      person_id: "42868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harriet Ingersoll"
+      person_id: "43556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maxie Squeeze"
+      performer: "Harry Evans"
+      person_id: "43947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helen Hermes"
+      person_id: "45282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helene Gardner"
+      person_id: "45791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irene"
+      performer: "Irene Giersdorf"
+      person_id: "48454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jerry White"
+      person_id: "55047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Ten Little Tappers"
+      performer: "Joey Benton"
+      person_id: "56644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lillian Lamonte"
+      person_id: "67436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. T. Montgomery Gobble"
+      performer: "Lulu McConnell"
+      person_id: "70209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Madeline Janis"
+      person_id: "71321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marie Marceline"
+      person_id: "73596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bennett"
+      performer: "Martin Le Roy"
+      person_id: "75298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally Blake"
+      performer: "Mary Lawlor"
+      person_id: "75976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Muriel Moore"
+      person_id: "82971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nesha Medwin"
+      person_id: "84423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ona Hamilton"
+      person_id: "86070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Peggy Udell"
+      person_id: "88710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rae"
+      performer: "Rae Giersdorf"
+      person_id: "90916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Rialto Trio"
+      performer: "Ralph Rainger"
+      person_id: "91154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Rialto Trio"
+      performer: "Ramon Rameau"
+      person_id: "91251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ruth Savoy Miller"
+      person_id: "97404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stanley Lewis"
+      person_id: "100912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Ten Little Tappers"
+      performer: "Topsy Humphrey"
+      person_id: "106007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Warren Crosby"
+      person_id: "109492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wilburn Riviere"
+      person_id: "109850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wynn Terry"
+      person_id: "112165"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Harry Tierney"
+      person_id: "44457"
+    - department: "music"
+      role: "musical director"
+      name: "Louis Gress"
+      person_id: "69101"
+    - department: "music"
+      role: "orchestrator"
+      name: "Maurice DePackh"
+      person_id: "77127"
+    - department: "direction"
+      role: "director (staging)"
+      name: "John Harwood"
+      person_id: "57668"
+    - department: "design"
+      role: "costume designer"
+      name: "Mabel E Johnston"
+      person_id: "70978"
+    - department: "design"
+      role: "scenic designer"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+  producers:
+    - role: "producer"
+      name: "Sammy Lee"
+      person_id: "98282"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Cross My Heart
@@ -34,8 +549,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 64 |
-| Theatre | Knickerbocker Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Knickerbocker Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,13 +569,53 @@ sources:
 | Cigarette Girl | Edith Martin |
 | Elsie Gobble | Doris Eaton |
 | Elvira | Elvira Giersdorf |
-| Ensemble | Ann Ayres, Antoinette Boots, Bernard Hassert, Beth Holt, Bill Antonius, Bill Drewes, Charles McClelland, Daniel Sparks, Dowell Brown, Elsie Pedrick, Florence Murray, Genevieve Kent, Grace Fleming, Hal Clyne, Harriet Ingersoll, Helen Hermes, Helene Gardner, Jerry White, Lillian Lamonte, Madeline Janis, Marie Marceline, Muriel Moore, Nesha Medwin, Ona Hamilton, Peggy Udell, Ruth Savoy Miller, Stanley Lewis, Warren Crosby, Wilburn Riviere, Wynn Terry |
+| Ensemble | Stanley Lewis |
+| Ensemble | Beth Holt |
+| Ensemble | Warren Crosby |
+| Ensemble | Wilburn Riviere |
+| Ensemble | Bill Antonius |
+| Ensemble | Bill Drewes |
+| Ensemble | Wynn Terry |
+| Ensemble | Charles McClelland |
+| Ensemble | Daniel Sparks |
+| Ensemble | Dowell Brown |
+| Ensemble | Elsie Pedrick |
+| Ensemble | Florence Murray |
+| Ensemble | Genevieve Kent |
+| Ensemble | Grace Fleming |
+| Ensemble | Hal Clyne |
+| Ensemble | Harriet Ingersoll |
+| Ensemble | Helen Hermes |
+| Ensemble | Helene Gardner |
+| Ensemble | Ann Ayres |
+| Ensemble | Jerry White |
+| Ensemble | Antoinette Boots |
+| Ensemble | Lillian Lamonte |
+| Ensemble | Madeline Janis |
+| Ensemble | Marie Marceline |
+| Ensemble | Muriel Moore |
+| Ensemble | Nesha Medwin |
+| Ensemble | Ona Hamilton |
+| Ensemble | Peggy Udell |
+| Ensemble | Bernard Hassert |
+| Ensemble | Ruth Savoy Miller |
 | Irene | Irene Giersdorf |
 | Marie | Arvil Avery |
 | Maxie Squeeze | Harry Evans |
-| Member of the Rialto Trio | Edgar Fairchild, Ralph Rainger, Ramon Rameau |
+| Member of the Rialto Trio | Edgar Fairchild |
+| Member of the Rialto Trio | Ralph Rainger |
+| Member of the Rialto Trio | Ramon Rameau |
 | Mrs. T. Montgomery Gobble | Lulu McConnell |
-| One of the Ten Little Tappers | Ann Brown, Anna Rex, Bobbe Campbell, Cora Stephens, Dorothy Bow, Dorothy Patterson, Frances Stone, Geneva Duker, Joey Benton, Topsy Humphrey |
+| One of the Ten Little Tappers | Topsy Humphrey |
+| One of the Ten Little Tappers | Bobbe Campbell |
+| One of the Ten Little Tappers | Cora Stephens |
+| One of the Ten Little Tappers | Dorothy Bow |
+| One of the Ten Little Tappers | Dorothy Patterson |
+| One of the Ten Little Tappers | Frances Stone |
+| One of the Ten Little Tappers | Geneva Duker |
+| One of the Ten Little Tappers | Ann Brown |
+| One of the Ten Little Tappers | Joey Benton |
+| One of the Ten Little Tappers | Anna Rex |
 | Rae | Rae Giersdorf |
 | Richard Todd | Clarence Nordstrom |
 | Sally Blake | Mary Lawlor |
@@ -62,7 +623,11 @@ sources:
 | The Maharajah of Mah-Ha | Eddie Conrad |
 | Tommy Fitzgerald | Franklyn Ardell |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -91,25 +656,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Sammy Lee |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Daniel Kusell |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,25 +1,269 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322622"
 title: "The Wookey"
 slug: "the-wookey-1941"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1941-09-10"
-closing_date: "1942-01-03"
-preview_date: null
-performances: 134
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1941-09-10"
+  closing: "1942-01-03"
+counts:
+  previews: null
+  performances: 134
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1941-09-10"
+      end: "1942-01-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "First Boy"
+      performer: "Allen Shaw"
+      person_id: "3815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Archibald"
+      performer: "Byron Russell"
+      person_id: "13654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Gen"
+      performer: "Carol Goodner"
+      person_id: "14726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Glenn"
+      performer: "Charles Francis"
+      person_id: "16301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Girl"
+      performer: "Cora Smith"
+      person_id: "19699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Wookey"
+      performer: "Edmund Gwenn"
+      person_id: "27308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Lewishohn"
+      performer: "Everett Ripley"
+      person_id: "33074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernie Wookey"
+      performer: "George Sturgeon"
+      person_id: "39450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Subaltern"
+      performer: "Gilbert Russell"
+      person_id: "40500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Girl"
+      performer: "Grace Collins"
+      person_id: "41444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First-Aid Man"
+      performer: "Harry Sothern"
+      person_id: "44411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Primrose Wookey"
+      performer: "Heather Angel"
+      person_id: "44845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constable Simpson"
+      performer: "Henry Mowbray"
+      person_id: "46292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rory McSwiggin"
+      performer: "Horace McNally"
+      person_id: "47293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Boy"
+      performer: "John Moore"
+      person_id: "58190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Navvie"
+      performer: "John Tervor"
+      person_id: "58672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Navvie"
+      performer: "Milton Blumenthal"
+      person_id: "80055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walt Gibbs"
+      performer: "Neil Fitzgerald"
+      person_id: "84121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Wookey"
+      performer: "Nora Howard"
+      person_id: "85192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Vack Lady"
+      performer: "Olive Reeves Smith"
+      person_id: "85913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A. R. P. Warden"
+      performer: "Roland Bottomley"
+      person_id: "95483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Curate"
+      performer: "Sean Dillon"
+      person_id: "99124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cousin Hector"
+      performer: "Victor Beecroft"
+      person_id: "107131"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Robert B Sinclair"
+      person_id: "93721"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "producer"
+      name: "Edgar Selwyn"
+      person_id: "26951"
+  crew:
+    - role: "stage manager"
+      name: "Karl Nielsen"
+      person_id: "61921"
+    - role: "assistant stage manager"
+      name: "William Postance"
+      person_id: "111330"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Wookey
@@ -34,8 +278,14 @@ sources:
 | Previewed from | — |
 | Closed | 1942-01-03 |
 | Performances | 134 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -54,7 +304,8 @@ sources:
 | Mr. Archibald | Byron Russell |
 | Mr. Wookey | Edmund Gwenn |
 | Mrs. Wookey | Nora Howard |
-| Navvie | John Tervor, Milton Blumenthal |
+| Navvie | John Tervor |
+| Navvie | Milton Blumenthal |
 | Primrose Wookey | Heather Angel |
 | Rory McSwiggin | Horace McNally |
 | Second Girl | Cora Smith |
@@ -64,7 +315,15 @@ sources:
 | Third Boy | John Moore |
 | Walt Gibbs | Neil Fitzgerald |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -93,6 +352,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | William Postance |
 | stage manager | Karl Nielsen |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,17 +364,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Frederick Hazlitt Brennan |
 | theatre owner / operator | Plymouth Theatre Corporation |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

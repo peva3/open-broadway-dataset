@@ -1,30 +1,271 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324397"
 title: "The Show Off"
 slug: "the-show-off-1992"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1992-11-05"
-closing_date: "1992-12-13"
-preview_date: null
-performances: 45
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Criterion Center Stage Right"
-  city: "New York"
-  id: "5271"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1992-11-05"
+  closing: "1992-12-13"
+counts:
+  previews: null
+  performances: 45
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Criterion Center Stage Right"
+      city: "New York"
+      start: "1992-11-05"
+      end: "1992-12-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Aubrey Piper"
+      performer: "Boyd Gaines"
+      person_id: "12539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Hyland"
+      performer: "Edmund C Davys"
+      person_id: "27281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Rogers"
+      performer: "J R Horne"
+      person_id: "49706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Gill"
+      performer: "Kevin McClarnon"
+      person_id: "63677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara"
+      performer: "Laura Esterman"
+      person_id: "64902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara"
+      performer: "Meg Chamberlain"
+      person_id: "77940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Fisher"
+      performer: "Pat Carroll"
+      person_id: "86772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Fisher"
+      performer: "Patricia Kennell Carroll"
+      person_id: "87024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Fisher"
+      performer: "Richard Woods"
+      person_id: "93271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amy"
+      performer: "Sophie Hayden"
+      person_id: "100609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Tim DeKay"
+      person_id: "104937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Rogers"
+      performer: "Trent Bright"
+      person_id: "106117"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Brian Murray"
+      person_id: "12918"
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "roundabout director of planning and development"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "costume designer"
+      name: "David Charles"
+      person_id: "21614"
+    - department: "design"
+      role: "sound designer"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "Kathy J Faul"
+      person_id: "62721"
+    - role: "stage manager"
+      name: "Matthew T Mundinger"
+      person_id: "76783"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1992-10-18"
+  last_week: "1992-12-13"
+  weeks: 9
+  total_gross: 636120
+  total_attendance: 25160
+  total_performances: 45
+  average_ticket: 25.28
+  average_capacity_pct: 70.9
+  best_week: "1992-12-06"
+  best_week_gross: 90600
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1992-10-18"
+      gross: 50347
+      attendance: 2260
+      capacity_pct: 64.7
+      performances: 0
+    - week: "1992-10-25"
+      gross: 66788
+      attendance: 2837
+      capacity_pct: 71.07
+      performances: 0
+    - week: "1992-11-01"
+      gross: 78748
+      attendance: 3207
+      capacity_pct: 80.34
+      performances: 0
+    - week: "1992-11-08"
+      gross: 78977
+      attendance: 3090
+      capacity_pct: 77.4
+      performances: 5
+    - week: "1992-11-15"
+      gross: 82410
+      attendance: 3166
+      capacity_pct: 79.31
+      performances: 8
+    - week: "1992-11-22"
+      gross: 84516
+      attendance: 3294
+      capacity_pct: 82.52
+      performances: 8
+    - week: "1992-11-29"
+      gross: 73720
+      attendance: 2648
+      capacity_pct: 66.33
+      performances: 8
+    - week: "1992-12-06"
+      gross: 90600
+      attendance: 3212
+      capacity_pct: 80.46
+      performances: 8
+    - week: "1992-12-13"
+      gross: 30014
+      attendance: 1446
+      capacity_pct: 36.22
+      performances: 8
+wikipedia:
+  title: "The Show-Off"
+  url: "https://en.wikipedia.org/wiki/The_Show-Off"
+  pageid: 53962142
+  match_score: 7
+  summary: "The Show-Off is a 1924 stage play by George Kelly about a working-class North Philadelphian family's reluctance to accept their daughter's suitor Aubrey Piper, an overly confident Socialist buffoon. The play has been revived five times on Broadway and adapted for film four times; it is Kelly's most frequently produced play."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Show Off
 
 *Revival play · opened 05 November 1992 at the Criterion Center Stage Right, New York*
+
+## Summary
+
+The Show-Off is a 1924 stage play by George Kelly about a working-class North Philadelphian family's reluctance to accept their daughter's suitor Aubrey Piper, an overly confident Socialist buffoon. The play has been revived five times on Broadway and adapted for film four times; it is Kelly's most frequently produced play.
 
 ## Run
 
@@ -34,8 +275,14 @@ sources:
 | Previewed from | — |
 | Closed | 1992-12-13 |
 | Performances | 45 |
-| Theatre | Criterion Center Stage Right |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Criterion Center Stage Right, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,15 +290,26 @@ sources:
 | --- | --- |
 | Amy | Sophie Hayden |
 | Aubrey Piper | Boyd Gaines |
-| Clara | Laura Esterman, Meg Chamberlain |
+| Clara | Laura Esterman |
+| Clara | Meg Chamberlain |
 | Frank Hyland | Edmund C Davys |
 | Joe | Tim DeKay |
-| Mr. Fisher | Patricia Kennell Carroll, Richard Woods |
+| Mr. Fisher | Patricia Kennell Carroll |
+| Mr. Fisher | Richard Woods |
 | Mr. Gill | Kevin McClarnon |
-| Mr. Rogers | J R Horne, Trent Bright |
+| Mr. Rogers | Trent Bright |
+| Mr. Rogers | J R Horne |
 | Mrs. Fisher | Pat Carroll |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,6 +345,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Kathy J Faul |
 | stage manager | Matthew T Mundinger |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -96,17 +358,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Sam Gossard |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 9 |
+| First report | 1992-10-18 |
+| Last report | 1992-12-13 |
+| Total gross | $636,120 |
+| Paid attendance | 25,160 |
+| Reported performances | 45 |
+| Average ticket | $25.28 |
+| Average capacity | 70.9% |
+| Best week | 1992-12-06 · $90,600 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Show-Off](https://en.wikipedia.org/wiki/The_Show-Off) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,425 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330666"
 title: "First Date"
 slug: "first-date-2013"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2013-08-08"
-closing_date: "2014-01-05"
-preview_date: "2013-07-09"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2013-07-09"
+  opening: "2013-08-08"
+  closing: "2014-01-05"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "2013-08-08"
+      end: "2014-01-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Man #3"
+      performer: "Blake Hammond"
+      person_id: "11714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man #1"
+      performer: "Bryce Ryness"
+      person_id: "13336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man #2"
+      performer: "Eric Ankrim"
+      person_id: "31102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman #2"
+      performer: "Kate Loprest"
+      person_id: "62074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aaron"
+      performer: "Kevin Kern"
+      person_id: "63653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man #2"
+      performer: "Kristoffer Cusick"
+      person_id: "64186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Casey"
+      performer: "Krysta Rodriguez"
+      person_id: "64196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman #1"
+      performer: "Sara Chase"
+      person_id: "98616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman #1"
+      performer: "Sydney Shepherd"
+      person_id: "102575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman #2"
+      performer: "Vicki Noon"
+      person_id: "107103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aaron"
+      performer: "Zachary Levi"
+      person_id: "112477"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Alan Zachary"
+      person_id: "1971"
+    - department: "music"
+      role: "orchestrator"
+      name: "August Eriksmoen"
+      person_id: "7666"
+    - department: "direction"
+      role: "director"
+      name: "Bill Berry"
+      person_id: "11042"
+    - department: "direction"
+      role: "assistant director"
+      name: "Brandon Ivie"
+      person_id: "12653"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Josh Rhodes"
+      person_id: "60323"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Lee A Wilkins"
+      person_id: "65545"
+    - department: "design"
+      role: "associate video designer"
+      name: "Brad Peterson"
+      person_id: "12581"
+    - department: "design"
+      role: "costume designer"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "media designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Jana Hoglund"
+      person_id: "52443"
+    - department: "design"
+      role: "hair designer"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Justin Hall"
+      person_id: "61571"
+    - department: "design"
+      role: "sound designer"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "lighting designer"
+      name: "Mike Baldassari"
+      person_id: "79566"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Steven C Kemp"
+      person_id: "101634"
+  producers:
+    - role: "co-producer (original)"
+      name: "A Contemporary Theatre"
+      person_id: "95"
+    - role: "producer"
+      name: "Bill Potter"
+      person_id: "11243"
+    - role: "producer (in association with)"
+      name: "John Yonover"
+      person_id: "58874"
+    - role: "producer (in association with )"
+      name: "Yasuhiro Kawana"
+      person_id: "112247"
+  crew:
+    - role: "production stage manager"
+      name: "Arturo E Porazzi"
+      person_id: "7435"
+    - role: "stage manager"
+      name: "Gary Mickelson"
+      person_id: "37743"
+    - role: "production manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "assistant stage manager"
+      name: "Laura Wilson"
+      person_id: "65036"
+  orchestra:
+    - instrument: "keyboard/drum programmer"
+      performer: "Bryan Crook"
+      person_id: "13292"
+      chair: null
+    - instrument: "reeds/keyboard 3"
+      performer: "Charles Pillow"
+      person_id: "16839"
+      chair: null
+    - instrument: "keyboard 1"
+      performer: "Dominick Amendum"
+      person_id: "23880"
+      chair: null
+    - instrument: "guitars"
+      performer: "JJ McGeehan"
+      person_id: "49935"
+      chair: null
+    - instrument: "keyboard 2/guitars"
+      performer: "Matt Hinkley"
+      person_id: "76587"
+      chair: null
+    - instrument: "bass"
+      performer: "Randy Landau"
+      person_id: "91378"
+      chair: null
+    - instrument: "drums"
+      performer: "Steve Bartosik"
+      person_id: "101478"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2013-07-14"
+  last_week: "2014-01-05"
+  weeks: 26
+  total_gross: 10018641
+  total_attendance: 159061
+  total_performances: 174
+  average_ticket: 62.99
+  average_capacity_pct: 71.5
+  best_week: "2014-01-05"
+  best_week_gross: 563371
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2013-07-14"
+      gross: 408245
+      attendance: 7817
+      capacity_pct: 91.41
+      performances: 0
+    - week: "2013-07-21"
+      gross: 350122
+      attendance: 7594
+      capacity_pct: 88.8
+      performances: 0
+    - week: "2013-07-28"
+      gross: 443723
+      attendance: 7685
+      capacity_pct: 89.86
+      performances: 0
+    - week: "2013-08-04"
+      gross: 430115
+      attendance: 7747
+      capacity_pct: 90.59
+      performances: 0
+    - week: "2013-08-11"
+      gross: 416131
+      attendance: 7163
+      capacity_pct: 83.76
+      performances: 6
+    - week: "2013-08-18"
+      gross: 424227
+      attendance: 6881
+      capacity_pct: 80.46
+      performances: 8
+    - week: "2013-08-25"
+      gross: 411514
+      attendance: 6207
+      capacity_pct: 72.58
+      performances: 8
+    - week: "2013-09-01"
+      gross: 464602
+      attendance: 7037
+      capacity_pct: 82.28
+      performances: 8
+    - week: "2013-09-08"
+      gross: 349853
+      attendance: 6005
+      capacity_pct: 70.22
+      performances: 8
+    - week: "2013-09-15"
+      gross: 340514
+      attendance: 5942
+      capacity_pct: 69.48
+      performances: 8
+    - week: "2013-09-22"
+      gross: 358225
+      attendance: 5672
+      capacity_pct: 66.32
+      performances: 8
+    - week: "2013-09-29"
+      gross: 306593
+      attendance: 4734
+      capacity_pct: 55.36
+      performances: 8
+    - week: "2013-10-06"
+      gross: 324767
+      attendance: 5410
+      capacity_pct: 63.26
+      performances: 8
+    - week: "2013-10-13"
+      gross: 448331
+      attendance: 6559
+      capacity_pct: 76.7
+      performances: 8
+    - week: "2013-10-20"
+      gross: 411385
+      attendance: 6264
+      capacity_pct: 73.25
+      performances: 8
+    - week: "2013-10-27"
+      gross: 352833
+      attendance: 5323
+      capacity_pct: 62.24
+      performances: 8
+    - week: "2013-11-03"
+      gross: 281538
+      attendance: 4643
+      capacity_pct: 54.29
+      performances: 8
+    - week: "2013-11-10"
+      gross: 399240
+      attendance: 6002
+      capacity_pct: 70.18
+      performances: 8
+    - week: "2013-11-17"
+      gross: 307911
+      attendance: 4854
+      capacity_pct: 56.76
+      performances: 8
+    - week: "2013-11-24"
+      gross: 279966
+      attendance: 4576
+      capacity_pct: 53.51
+      performances: 8
+    - week: "2013-12-01"
+      gross: 335405
+      attendance: 4674
+      capacity_pct: 54.65
+      performances: 8
+    - week: "2013-12-08"
+      gross: 378214
+      attendance: 5407
+      capacity_pct: 63.23
+      performances: 8
+    - week: "2013-12-15"
+      gross: 355595
+      attendance: 5241
+      capacity_pct: 61.28
+      performances: 8
+    - week: "2013-12-22"
+      gross: 361670
+      attendance: 5599
+      capacity_pct: 65.47
+      performances: 8
+    - week: "2013-12-29"
+      gross: 514551
+      attendance: 6584
+      capacity_pct: 76.99
+      performances: 8
+    - week: "2014-01-05"
+      gross: 563371
+      attendance: 7441
+      capacity_pct: 87.01
+      performances: 8
+wikipedia:
+  title: "First Date (musical)"
+  url: "https://en.wikipedia.org/wiki/First_Date_%28musical%29"
+  pageid: 39895138
+  match_score: 13
+  summary: "First Date is a musical with a book by Austin Winsberg and music and lyrics by Alan Zachary and Michael Weiner.  Based around the concept of a blind date, the musical made its world premiere during 2012 at Seattle's ACT Theatre in a 5th Avenue Theatre co-production and made its Broadway debut August 8, 2013, at the Longacre Theatre."
+  plot: "The show begins with five New Yorkers sharing their dating disasters (\"The One\"). The scene shifts to an unnamed restaurant in modern-day New York City. Aaron, a quirky man, enters the restaurant and begins to talk with the waiter. Based on how nervous he is, the waiter guesses that this is a first date. After the waiter seats Aaron, an artsy woman named Casey enters the restaurant. She spies Aaron putting in eye drops as he waits for her, making her dread the date even more; she then orders strong drinks in hopes that the date will be quick and painless. Casey and Aaron exchange some small talk and it is revealed that the date was set up by Casey's sister, Lauren, whose husband Kevin is a co-worker of Aaron's. Through the small talk, they both develop first impressions of each other (\"First Impressions\").\nCasey's friend Reggie calls her during the date, offering for Casey to use his call as a way out of the date (\"Bailout #1\"), but Casey thinks enough of Aaron to ignore the call. Aaron and Casey begin to bond over friends from summer camp and high school after discovering their hometowns are near each other. Aaron casually makes a joke about Jewish geography, to which Casey responds she's not Jewish. This leads Aaron to a dream sequence where he imagines his dead Grandma Ida, who scolds Aaron for not dating a nice Jewish girl instead. Casey's extremely Christian father then shows up in Aaron's dream sequence, and tells Aaron that he is not happy with the idea of Aaron becoming his son in law. Next, Aaron imagines the son he could potentially have with Casey confronting him about which religion to choose and how he wishes he wasn't born (\"The Girl For You\").\nAaron nervously asks her questions about religion hoping that she does have some Jewish in her before discovering she is an atheist. Relieved, he makes a joke about Casey's views on spirituality (she believes in the power of meditation), but it backfires when he accidentally insults her. This results in a long awkward pause (\"The Awkward Pause\"). Casey is then visited in her mind by her sister Lauren, who urges Casey not to screw this date up, because \"Casey's biological clock is ticking,\" especially if she continues her current dating pattern of going the distance with bad boys on the first date and ruining any potential with nice guys like Aaron. Meanwhile, Aaron is visited by his best friend Gabe, who convinces him that the date is going well. However, Aaron then imagines his ex-girlfriend Allison, who tells him that she still sexually fantasizes about him (\"Allison's Theme #1\"). Gabe tells Aaron that he's romanticizing the memory of Allison, because he's only remembering the good things about her and not the bad things. He also tells Aaron to avoid bringing up Allison again, because it could ruin any future he might have with Casey.\nAaron decides to fix the date by making more jokes, which leads to talk of jobs. Aaron describes his job at Wall Street, and expresses that all he likes about the job is that it pays well. Casey works at an art gallery which makes her somewhat happy because she can study her craft, photography. Aaron mentions how good her exhibit looked which leads Casey to conclude that he googled her before the date. She immediately does the same thing to him, and the two of them bond over embarrassing stuff on the internet (I.E. Aaron played Dolly in his high school production of Hello Dolly) (\"The World Wide Web is Forever\" or \"Total Loser\").Casey is hungry so she asks Aaron to leave the bar and eat dinner with her. Casey initially wants to order a burger, but Lauren tells her it will give the impression that years from now she will be overweight, so she orders a salad instead. Aaron, on the other hand, wants a salad, but Gabe tells him that \"salads are for wussies,\" so he orders a burger.\nHaving overheard Casey talking to herself about wanting a burger, Aaron asks her why she ordered the salad, convinced that she wants to give the impression of being …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # First Date
 
 *Original musical · opened 08 August 2013 at the Longacre Theatre, New York*
+
+## Summary
+
+First Date is a musical with a book by Austin Winsberg and music and lyrics by Alan Zachary and Michael Weiner.  Based around the concept of a blind date, the musical made its world premiere during 2012 at Seattle's ACT Theatre in a 5th Avenue Theatre co-production and made its Broadway debut August 8, 2013, at the Longacre Theatre.
 
 ## Run
 
@@ -34,22 +429,36 @@ sources:
 | Previewed from | 2013-07-09 |
 | Closed | 2014-01-05 |
 | Performances | unknown |
-| Theatre | Longacre Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Aaron | Kevin Kern, Zachary Levi |
+| Aaron | Zachary Levi |
+| Aaron | Kevin Kern |
 | Casey | Krysta Rodriguez |
 | Man #1 | Bryce Ryness |
-| Man #2 | Eric Ankrim, Kristoffer Cusick |
+| Man #2 | Eric Ankrim |
+| Man #2 | Kristoffer Cusick |
 | Man #3 | Blake Hammond |
-| Woman #1 | Sara Chase, Sydney Shepherd |
-| Woman #2 | Kate Loprest, Vicki Noon |
+| Woman #1 | Sydney Shepherd |
+| Woman #1 | Sara Chase |
+| Woman #2 | Vicki Noon |
+| Woman #2 | Kate Loprest |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -128,16 +537,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | musical coordinator | Michael Keller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 26 |
+| First report | 2013-07-14 |
+| Last report | 2014-01-05 |
+| Total gross | $10,018,641 |
+| Paid attendance | 159,061 |
+| Reported performances | 174 |
+| Average ticket | $62.99 |
+| Average capacity | 71.5% |
+| Best week | 2014-01-05 · $563,371 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The show begins with five New Yorkers sharing their dating disasters ("The One"). The scene shifts to an unnamed restaurant in modern-day New York City. Aaron, a quirky man, enters the restaurant and begins to talk with the waiter. Based on how nervous he is, the waiter guesses that this is a first date. After the waiter seats Aaron, an artsy woman named Casey enters the restaurant. She spies Aaron putting in eye drops as he waits for her, making her dread the date even more; she then orders strong drinks in hopes that the date will be quick and painless. Casey and Aaron exchange some small talk and it is revealed that the date was set up by Casey's sister, Lauren, whose husband Kevin is a co-worker of Aaron's. Through the small talk, they both develop first impressions of each other ("First Impressions").
+Casey's friend Reggie calls her during the date, offering for Casey to use his call as a way out of the date ("Bailout #1"), but Casey thinks enough of Aaron to ignore the call. Aaron and Casey begin to bond over friends from summer camp and high school after discovering their hometowns are near each other. Aaron casually makes a joke about Jewish geography, to which Casey responds she's not Jewish. This leads Aaron to a dream sequence where he imagines his dead Grandma Ida, who scolds Aaron for not dating a nice Jewish girl instead. Casey's extremely Christian father then shows up in Aaron's dream sequence, and tells Aaron that he is not happy with the idea of Aaron becoming his son in law. Next, Aaron imagines the son he could potentially have with Casey confronting him about which religion to choose and how he wishes he wasn't born ("The Girl For You").
+Aaron nervously asks her questions about religion hoping that she does have some Jewish in her before discovering she is an atheist. Relieved, he makes a joke about Casey's views on spirituality (she believes in the power of meditation), but it backfires when he accidentally insults her. This results in a long awkward pause ("The Awkward Pause"). Casey is then visited in her mind by her sister Lauren, who urges Casey not to screw this date up, because "Casey's biological clock is ticking," especially if she continues her current dating pattern of going the distance with bad boys on the first date and ruining any potential with nice guys like Aaron. Meanwhile, Aaron is visited by his best friend Gabe, who convinces him that the date is going well. However, Aaron then imagines his ex-girlfriend Allison, who tells him that she still sexually fantasizes about him ("Allison's Theme #1"). Gabe tells Aaron that he's romanticizing the memory of Allison, because he's only remembering the good things about her and not the bad things. He also tells Aaron to avoid bringing up Allison again, because it could ruin any future he might have with Casey.
+Aaron decides to fix the date by making more jokes, which leads to talk of jobs. Aaron describes his job at Wall Street, and expresses that all he likes about the job is that it pays well. Casey works at an art gallery which makes her somewhat happy because she can study her craft, photography. Aaron mentions how good her exhibit looked which leads Casey to conclude that he googled her before the date. She immediately does the same thing to him, and the two of them bond over embarrassing stuff on the internet (I.E. Aaron played Dolly in his high school production of Hello Dolly) ("The World Wide Web is Forever" or "Total Loser").Casey is hungry so she asks Aaron to leave the bar and eat dinner with her. Casey initially wants to order a burger, but Lauren tells her it will give the impression that years from now she will be overweight, so she orders a salad instead. Aaron, on the other hand, wants a salad, but Gabe tells him that "salads are for wussies," so he orders a burger.
+Having overheard Casey talking to herself about wanting a burger, Aaron asks her why she ordered the salad, convinced that she wants to give the impression of being …
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [First Date (musical)](https://en.wikipedia.org/wiki/First_Date_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

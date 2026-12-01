@@ -1,30 +1,244 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323711"
 title: "Passione"
 slug: "passione-1980"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1980-09-23"
-closing_date: "1980-10-05"
-preview_date: null
-performances: 15
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1980-09-23"
+  closing: "1980-10-05"
+counts:
+  previews: null
+  performances: 15
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1980-09-23"
+      end: "1980-10-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Aggy"
+      performer: "Angela Paton"
+      person_id: "4979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oreste"
+      performer: "Daniel Keyes"
+      person_id: "20967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Renzo"
+      performer: "Dick Latessa"
+      person_id: "23494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Berto"
+      performer: "Ed Kovens"
+      person_id: "26587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Berto"
+      performer: "Jerry Stiller"
+      person_id: "55031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francine"
+      performer: "Karen Shallo"
+      person_id: "61833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francine"
+      performer: "Laurel Cronin"
+      person_id: "65050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Louise Lipman"
+      person_id: "69525"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Tom"
+      performer: "Richard Zavaglia"
+      person_id: "93282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Iammarino"
+      person_id: "94281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rose Roffman"
+      person_id: "96217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah"
+      performer: "Sloane Shelton"
+      person_id: "100420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aggy"
+      performer: "Vera Lockwood"
+      person_id: "106888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oreste"
+      performer: "William Daprato"
+      person_id: "110472"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Frank Langella"
+      person_id: "35664"
+    - department: "design"
+      role: "sound designer"
+      name: "Alex McIntyre"
+      person_id: "2517"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Gropman"
+      person_id: "21800"
+    - department: "design"
+      role: "lighting designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "special effects designer"
+      name: "Scott Glenn"
+      person_id: "98979"
+    - department: "design"
+      role: "costume designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "John Wulp"
+      person_id: "58865"
+  crew:
+    - role: "stage manager"
+      name: "Charles Kindl"
+      person_id: "16567"
+    - role: "production stage manager"
+      name: "Jay Adler"
+      person_id: "53230"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Passione (play)"
+  url: "https://en.wikipedia.org/wiki/Passione_%28play%29"
+  pageid: 32591431
+  match_score: 13
+  summary: "Passione is a comic play by American playwright Albert Innaurato that follows a day in the life of an Italian-American family in an apartment in South Philadelphia, Pennsylvania.\nAfter a tryout beginning in May 1980 at Playwrights Horizons, it ran on Broadway at the Morosco Theatre from September 23 to October 5, 1980, directed by Frank Langella in his directorial debut. It starred Jerry Stiller and Angela Paton. Costume design was by William Ivey Long and lighting design was by Paul Gallo.\nTime's critic said that \"rollicking ethnic humor is couched in lacerating ethnic self-contempt\" and predicted box-office success for the play, while Brendan Gill in The New Yorker observed that \"The title of the play is an Italian noun meaning not only \"passion\" and \"love\" but \"suffering,\" and, for all that the play is a comedy, suffering is the emotion that pervades it.\" John Simon in New York commented that \"Taken as pure knockabout farce ... Passione gives modest but fairly consistent delight ... But when it goes serious, it has serious problems\"."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Passione
 
 *Original play · opened 23 September 1980 at the Morosco Theatre, New York*
+
+## Summary
+
+Passione is a comic play by American playwright Albert Innaurato that follows a day in the life of an Italian-American family in an apartment in South Philadelphia, Pennsylvania.
+After a tryout beginning in May 1980 at Playwrights Horizons, it ran on Broadway at the Morosco Theatre from September 23 to October 5, 1980, directed by Frank Langella in his directorial debut. It starred Jerry Stiller and Angela Paton. Costume design was by William Ivey Long and lighting design was by Paul Gallo.
+Time's critic said that "rollicking ethnic humor is couched in lacerating ethnic self-contempt" and predicted box-office success for the play, while Brendan Gill in The New Yorker observed that "The title of the play is an Italian noun meaning not only "passion" and "love" but "suffering," and, for all that the play is a comedy, suffering is the emotion that pervades it." John Simon in New York commented that "Taken as pure knockabout farce ... Passione gives modest but fairly consistent delight ... But when it goes serious, it has serious problems".
 
 ## Run
 
@@ -34,23 +248,43 @@ sources:
 | Previewed from | — |
 | Closed | 1980-10-05 |
 | Performances | 15 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Aggy | Angela Paton, Vera Lockwood |
-| Berto | Ed Kovens, Jerry Stiller |
-| Francine | Karen Shallo, Laurel Cronin |
+| Aggy | Vera Lockwood |
+| Aggy | Angela Paton |
+| Berto | Ed Kovens |
+| Berto | Jerry Stiller |
+| Francine | Karen Shallo |
+| Francine | Laurel Cronin |
 | Little Tom | Richard Zavaglia |
-| Oreste | Daniel Keyes, William Daprato |
-| Performer | Louise Lipman, Robert Iammarino, Rose Roffman |
+| Oreste | William Daprato |
+| Oreste | Daniel Keyes |
+| Performer | Louise Lipman |
+| Performer | Robert Iammarino |
+| Performer | Rose Roffman |
 | Renzo | Dick Latessa |
 | Sarah | Sloane Shelton |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -88,23 +322,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Jay Adler |
 | stage manager | Charles Kindl |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Albert Innaurato |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Passione (play)](https://en.wikipedia.org/wiki/Passione_%28play%29) (CC BY-SA).

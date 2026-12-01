@@ -1,30 +1,178 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316414"
 title: "The Late Christopher Bean"
 slug: "the-late-christopher-bean-1932"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1932-10-31"
-closing_date: null
-preview_date: null
-performances: 224
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Henry Miller's Theatre"
-  city: "New York"
-  id: "5039"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1932-10-31"
+  closing: null
+counts:
+  previews: null
+  performances: 224
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Henry Miller's Theatre"
+      city: "New York"
+      start: "1932-10-31"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Susan Haggett"
+      performer: "Adelaide Bean"
+      person_id: "883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Haggett"
+      performer: "Beulah Bondi"
+      person_id: "10890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosen"
+      performer: "Clarence Derwent"
+      person_id: "18605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Davenport"
+      performer: "Ernest Lawford"
+      person_id: "31531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tallant"
+      performer: "George Coulouris"
+      person_id: "38546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ada Haggett"
+      performer: "Katherine Hirsch"
+      person_id: "62287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abby"
+      performer: "Pauline Lord"
+      person_id: "88273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Haggett"
+      performer: "Walter Connolly"
+      person_id: "108990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Warren Creamer"
+      performer: "William Lawson"
+      person_id: "111048"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - department: "design"
+      role: "scenic designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Late Christopher Bean"
+  url: "https://en.wikipedia.org/wiki/The_Late_Christopher_Bean"
+  pageid: 7780467
+  match_score: 4
+  summary: "The Late Christopher Bean is a comedy drama adapted from Prenez garde à la peinture by René Fauchois. It exists in two versions: an American adaptation by Sidney Howard (1932) and an English version by Emlyn Williams (1933). Williams's is an anglicisation of Howard's, with the action moved from near Boston to the English countryside. The events are unchanged, although two characters are renamed. The family maid, Abby in Howard's version, becomes Gwenny, a Welsh woman of mature years, and the ingénue's young admirer Warren Creamer becomes the Scottish Bruce McRae in Williams's adaptation.\nHoward's version was first published in 1932 under the title Muse of All Work. It was first performed at the Ford's Opera House in Baltimore on October 24, 1932. It opened a week later on Halloween at the Henry Miller's Theatre in New York. It was produced by Gilbert Miller. After the initial run it was neglected and was not revived in New York until 2009 by TACT/The Actors Company Theatre. A film version of the play, titled Christopher Bean starring Marie Dressler and Lionel Barrymore, was released by Metro-Goldwyn-Mayer in 1933.\nWilliams's version opened at the St James's Theatre, London on May …"
+  plot: "(From Howard's version of the text)"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Late Christopher Bean
 
 *Original play · opened 31 October 1932 at the Henry Miller's Theatre, New York*
+
+## Summary
+
+The Late Christopher Bean is a comedy drama adapted from Prenez garde à la peinture by René Fauchois. It exists in two versions: an American adaptation by Sidney Howard (1932) and an English version by Emlyn Williams (1933). Williams's is an anglicisation of Howard's, with the action moved from near Boston to the English countryside. The events are unchanged, although two characters are renamed. The family maid, Abby in Howard's version, becomes Gwenny, a Welsh woman of mature years, and the ingénue's young admirer Warren Creamer becomes the Scottish Bruce McRae in Williams's adaptation.
+Howard's version was first published in 1932 under the title Muse of All Work. It was first performed at the Ford's Opera House in Baltimore on October 24, 1932. It opened a week later on Halloween at the Henry Miller's Theatre in New York. It was produced by Gilbert Miller. After the initial run it was neglected and was not revived in New York until 2009 by TACT/The Actors Company Theatre. A film version of the play, titled Christopher Bean starring Marie Dressler and Lionel Barrymore, was released by Metro-Goldwyn-Mayer in 1933.
+Williams's version opened at the St James's Theatre, London on May …
 
 ## Run
 
@@ -34,8 +182,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 224 |
-| Theatre | Henry Miller's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Henry Miller's Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +205,15 @@ sources:
 | Tallant | George Coulouris |
 | Warren Creamer | William Lawson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -65,19 +227,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Aline Bernstein |
 
-## Data gaps
+## Producing and Management
 
-- No preview date recorded.
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+(From Howard's version of the text)
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Late Christopher Bean](https://en.wikipedia.org/wiki/The_Late_Christopher_Bean) (CC BY-SA).

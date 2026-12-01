@@ -1,25 +1,149 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2619"
 title: "Show Girl"
 slug: "show-girl-1961"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1961-01-12"
-closing_date: "1961-04-08"
-preview_date: null
-performances: 100
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Eugene O'Neill Theatre"
-  city: "New York"
-  id: "5032"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1961-01-12"
+  closing: "1961-04-08"
+counts:
+  previews: null
+  performances: 100
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Eugene O'Neill Theatre"
+      city: "New York"
+      start: "1961-01-12"
+      end: "1961-04-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Carol's Musical Theatre"
+      performer: "Carol Channing"
+      person_id: "14687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"My Kind of Love\" Performer"
+      performer: "Jules Munshin"
+      person_id: "60879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Report from Paris"
+      performer: "Les Quat' Jeudis"
+      person_id: "66607"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Charles Gaynor"
+      person_id: "16339"
+    - department: "music"
+      role: "orchestrator (additional orchestrations)"
+      name: "Clare Grundman"
+      person_id: "18568"
+    - department: "music"
+      role: "assistant musical director"
+      name: "Sam Goldstein"
+      person_id: "98087"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Forrest Bonshire"
+      person_id: "34431"
+    - department: "design"
+      role: "sound designer"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "costume designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+  producers: []
+  crew:
+    - role: "stage manager"
+      name: "Ed Loessin"
+      person_id: "26593"
+    - role: "production stage manager"
+      name: "Frank Coletti"
+      person_id: "35308"
+    - role: "assistant stage manager"
+      name: "Jeff Warren"
+      person_id: "54238"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Show Girl
@@ -34,8 +158,14 @@ sources:
 | Previewed from | — |
 | Closed | 1961-04-08 |
 | Performances | 100 |
-| Theatre | Eugene O'Neill Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Eugene O'Neill Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,7 +175,11 @@ sources:
 | Carol's Musical Theatre | Carol Channing |
 | Report from Paris | Les Quat' Jeudis |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -85,6 +219,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Frank Coletti |
 | stage manager | Ed Loessin |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -92,17 +230,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to oliver smith | Jack Brown |
 | production supervisor | Oliver Smith |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

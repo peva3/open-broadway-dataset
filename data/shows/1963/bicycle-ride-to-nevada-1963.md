@@ -1,25 +1,231 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321459"
 title: "Bicycle Ride to Nevada"
 slug: "bicycle-ride-to-nevada-1963"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1963-09-24"
-closing_date: "1963-09-24"
-preview_date: null
-performances: 1
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1963-09-24"
+  closing: "1963-09-24"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1963-09-24"
+      end: "1963-09-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sally Dawn"
+      performer: "Afnee McClain"
+      person_id: "1254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally Dawn"
+      performer: "Barbara Mostel"
+      person_id: "8334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Winston Sawyer"
+      performer: "Franchot Tone"
+      person_id: "34934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chandler"
+      performer: "Guy Repp"
+      person_id: "42370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Sawyer"
+      performer: "Jere Michael"
+      person_id: "54696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bentley"
+      performer: "John Boruff"
+      person_id: "56933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Austin"
+      performer: "John Marriott"
+      person_id: "58068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pheobe Fletcher"
+      performer: "Leona Powers"
+      person_id: "66323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Basil"
+      performer: "Leslie Redford"
+      person_id: "66759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucha Moreno"
+      performer: "Lois Smith"
+      person_id: "68381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth"
+      performer: "Lulu Mae Hubbard"
+      person_id: "70206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Winston Sawyer"
+      performer: "Michael O'Sullivan"
+      person_id: "79029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor"
+      performer: "Paul McGrath"
+      person_id: "87832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Sawyer"
+      performer: "Richard Jordan"
+      person_id: "92859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rip Calabria"
+      performer: "Ron Leibman"
+      person_id: "95642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucha Moreno"
+      performer: "Sally Kirkland"
+      person_id: "97947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miriam Cooper Clyde (Mrs. Tiggy-Winkle)"
+      performer: "Violet Dunn"
+      person_id: "107646"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - department: "design"
+      role: "costume designer"
+      name: "Edith Lutyens"
+      person_id: "27129"
+    - department: "design"
+      role: "lighting designer"
+      name: "Howard Bay"
+      person_id: "47356"
+  producers:
+    - role: "producer (in association with)"
+      name: "Nelson Morris"
+      person_id: "84397"
+    - role: "producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+  crew:
+    - role: "stage manager"
+      name: "Michael Thoma"
+      person_id: "79226"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Bicycle Ride to Nevada
@@ -34,8 +240,14 @@ sources:
 | Previewed from | — |
 | Closed | 1963-09-24 |
 | Performances | 1 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,17 +257,29 @@ sources:
 | Basil | Leslie Redford |
 | Bentley | John Boruff |
 | Chandler | Guy Repp |
-| David Sawyer | Jere Michael, Richard Jordan |
+| David Sawyer | Jere Michael |
+| David Sawyer | Richard Jordan |
 | Elizabeth | Lulu Mae Hubbard |
-| Lucha Moreno | Lois Smith, Sally Kirkland |
+| Lucha Moreno | Lois Smith |
+| Lucha Moreno | Sally Kirkland |
 | Miriam Cooper Clyde (Mrs. Tiggy-Winkle) | Violet Dunn |
 | Pheobe Fletcher | Leona Powers |
 | Rip Calabria | Ron Leibman |
-| Sally Dawn | Afnee McClain, Barbara Mostel |
+| Sally Dawn | Afnee McClain |
+| Sally Dawn | Barbara Mostel |
 | Victor | Paul McGrath |
-| Winston Sawyer | Franchot Tone, Michael O'Sullivan |
+| Winston Sawyer | Franchot Tone |
+| Winston Sawyer | Michael O'Sullivan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -84,23 +308,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Michael Thoma |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Robert Thom |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

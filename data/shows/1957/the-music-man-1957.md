@@ -1,30 +1,566 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6128"
 title: "The Music Man"
 slug: "the-music-man-1957"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1957-12-19"
-closing_date: "1961-04-15"
-preview_date: null
-performances: 1375
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Majestic Theatre"
-  city: "New York"
-  id: "5052"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1957-12-19"
+  closing: "1961-04-15"
+counts:
+  previews: null
+  performances: 1375
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Majestic Theatre (Broadway)"
+      city: "New York"
+      start: "1957-12-19"
+      end: "1961-04-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Alma Hix"
+      performer: "Adnia Rice"
+      person_id: "1103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ewart Dunlop"
+      performer: "Al Shea"
+      person_id: "1677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Resident of River City"
+      performer: "Alice Clift"
+      person_id: "3202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacey Squires"
+      performer: "Arthur Rubin"
+      person_id: "7274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Resident of River City"
+      performer: "Babs Delmore"
+      person_id: "8047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Resident of River City"
+      performer: "Babs Warden"
+      person_id: "8052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marian Paroo"
+      performer: "Barbara Cook"
+      person_id: "8186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gracie Shinn"
+      performer: "Barbara Travis"
+      person_id: "8404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Resident of River City"
+      performer: "Barbara Williams"
+      person_id: "8421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olin Britt"
+      performer: "Bill Spangenberg"
+      person_id: "11282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Residents of River City"
+      performer: "Bob Mariano"
+      person_id: "12080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Residents of River City"
+      performer: "Carl Nicholas"
+      person_id: "14348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy Djilas"
+      performer: "Danny Carroll"
+      person_id: "21153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor Shinn"
+      performer: "David Burns"
+      person_id: "21575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zaneeta Shinn"
+      performer: "Dusty Worrall"
+      person_id: "25958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Winthrop Paroo"
+      performer: "Eddie Hodges"
+      person_id: "26753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Resident of River City"
+      performer: "Elaine Swann"
+      person_id: "28931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Resident of River City"
+      performer: "Elisabeth Buda"
+      person_id: "29393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Residents of River City"
+      performer: "Gary Menteer"
+      person_id: "37741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Residents of River City"
+      performer: "Gerald Teijelo"
+      person_id: "39949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Resident of River City"
+      performer: "Hal Norman"
+      person_id: "42921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eulalie Mackecknie Shinn"
+      performer: "Helen Raymond"
+      person_id: "45540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcellus Washburn"
+      performer: "Iggie Wolfington"
+      person_id: "48096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Resident of River City"
+      performer: "Jack Leigh"
+      person_id: "50413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Resident of River City"
+      performer: "Jacqueline Maria"
+      person_id: "50971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Traveling Salesmen"
+      performer: "James Gannon"
+      person_id: "51547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Resident of River City"
+      performer: "Janet Hayes"
+      person_id: "52874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Resident of River City"
+      performer: "Joan Bowman"
+      person_id: "55839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Residents of River City"
+      performer: "John Sharpe"
+      person_id: "58541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harold Hill"
+      performer: "Larry Douglas"
+      person_id: "64682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Resident of River City"
+      performer: "Lynda Lynch"
+      person_id: "70378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Resident of River City"
+      performer: "Marie Santella"
+      person_id: "73688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Residents of River City"
+      performer: "Marilyn Poudrier"
+      person_id: "73869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amaryllis"
+      performer: "Marilyn Siegel"
+      person_id: "73878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Residents of River City"
+      performer: "Marlys Watters"
+      person_id: "74902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Resident of River City"
+      performer: "Martha Flynn"
+      person_id: "75080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Resident of River City"
+      performer: "Nancy Davis"
+      person_id: "83454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Residents of River City"
+      performer: "Nancy Davis"
+      person_id: "83455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Resident of River City"
+      performer: "Pamela Abbott"
+      person_id: "86607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Resident of River City"
+      performer: "Pat Mariano"
+      person_id: "86823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie Cowell"
+      performer: "Paul Reed"
+      person_id: "87933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ethel Toffelmier"
+      performer: "Peggy Mondo"
+      person_id: "88637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Resident of River City"
+      performer: "Penny Ann Green"
+      person_id: "88767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Paroo"
+      performer: "Pert Kelton"
+      person_id: "88957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Resident of River City"
+      performer: "Peter Leeds"
+      person_id: "89294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Traveling Salesman"
+      performer: "Robert Evans"
+      person_id: "94070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Resident of River City"
+      performer: "Robert Howard"
+      person_id: "94267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Resident of River City"
+      performer: "Robert Lenn"
+      person_id: "94407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harold Hill"
+      performer: "Robert Preston"
+      person_id: "94680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Resident of River City"
+      performer: "Ronn Cummins"
+      person_id: "95840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Residents of River City"
+      performer: "Roy Wilson"
+      person_id: "96652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Residents of River City"
+      performer: "Russell Goodwin"
+      person_id: "96950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Residents of River City"
+      performer: "Tom Panko"
+      person_id: "105550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacey Squires"
+      performer: "Vern Reed"
+      person_id: "106962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Residents of River City"
+      performer: "Vernon Lusby"
+      person_id: "107011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Resident of River City"
+      performer: "Vernon Wendorf"
+      person_id: "107025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oliver Hix"
+      performer: "Wayne Ward"
+      person_id: "109627"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "associate conductor"
+      name: "Ben Steinberg"
+      person_id: "9308"
+    - department: "music"
+      role: "orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "musical director"
+      name: "Herbert Greene"
+      person_id: "46612"
+    - department: "music"
+      role: "orchestrator (additional orchestrations)"
+      name: "Irwin Kostal"
+      person_id: "48834"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Laurence Rosenthal"
+      person_id: "65140"
+    - department: "music"
+      role: "composer"
+      name: "Meredith Willson"
+      person_id: "78243"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Morton Da Costa"
+      person_id: "81929"
+    - department: "direction"
+      role: "choreographer"
+      name: "Onna White"
+      person_id: "86080"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Robert Merriman"
+      person_id: "94536"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Tom Panko"
+      person_id: "105550"
+    - department: "design"
+      role: "scenic designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "hair designer"
+      name: "Ronald De Mann"
+      person_id: "95742"
+  producers:
+    - role: "producer (in association with)"
+      name: "Inc. Frank Productions"
+      person_id: "35866"
+    - role: "producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+  crew:
+    - role: "assistant stage manager"
+      name: "Bob Howard"
+      person_id: "12033"
+    - role: "production stage manager"
+      name: "Henri Caubisens"
+      person_id: "45897"
+    - role: "stage manager"
+      name: "Herman Magidson"
+      person_id: "46818"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Music Man"
+  url: "https://en.wikipedia.org/wiki/The_Music_Man"
+  pageid: 97723
+  match_score: 9
+  summary: "The Music Man is a musical with book, music, and lyrics by Meredith Willson, based on a story by Willson and Franklin Lacey. The plot concerns con man Harold Hill, who poses as a boys' band organizer and leader.  He sells band instruments and uniforms to naïve Midwestern townsfolk, promising to train the members of the new band. Harold is no musician, however, and plans to skip town without giving any music lessons. Prim librarian and piano teacher Marian sees through him, but when Harold helps her younger brother overcome his lisp and social awkwardness, Marian begins to fall in love with him. He risks being caught to win her heart.\nIn 1957, the show became a hit on Broadway, winning five Tony Awards, including Best Musical, and running for 1,375 performances. The cast album won the first Grammy Award for Best Musical Theater Album and spent 245 weeks on the Billboard charts. The show's success led to Broadway and West End revivals, a popular 1962 film adaptation and a 2003 television adaptation. The Music Man is frequently produced by both professional and amateur theater companies and is a popular choice for high school and college productions."
+  plot: "In the early summer of 1912, aboard a train leaving Rock Island, Illinois, Charlie Cowell and other traveling salesmen debate whether modern conveniences are making their profession more difficult. \"Professor\" Harold Hill is discussed as one whose sales skills make him immune from such changes (\"Rock Island\"). Charlie says that Hill is a con man who promises to form boys' marching bands, then skips town after taking payments for instruments and uniforms. Upon the train's arrival in River City, Iowa, a passenger leaves the train with a suitcase labeled \"Professor Harold Hill\".\nAfter townspeople of River City describe their reserved, \"chip-on-the-shoulder attitude\" (\"Iowa Stubborn\"), Harold sees his old friend and shill, Marcellus Washburn, who has \"gone legit\" and now lives in the town. Marcellus tells Harold that the only person who might expose him is the only trained musician in town, Marian Paroo, the librarian who gives piano lessons. He also informs Hill that a new pool table was just delivered to the town's local billiard parlor so, to launch his scheme, Harold convinces River City parents of the \"trouble\" that can come from a pool table in the community (\"Ya Got Trouble\"). Harold follows Marian home, attempting to flirt with her, but she ignores him. Marian gives a piano lesson to a little girl named Amaryllis while arguing with her widowed mother about her high \"standards where men are concerned\"; she mentions the man who followed her home (\"Piano Lesson/If You Don't Mind My Saying So\"). Marian's self-conscious 10-year-old brother Winthrop arrives home. Amaryllis, who secretly likes Winthrop but teases him about his lisp, asks Marian to whom she should say goodnight on the evening star, since she doesn't have a sweetheart. Marian tells her to just say goodnight to her \"someone\" (\"Goodnight, My Someone\").\nThe next day, bumbling Mayor Shinn and his overbearing wife Eulalie MacKecknie Shinn lead the festivities for Independence Day at the high school gym (\"Columbia, the Gem of the Ocean\") but are interrupted by a firecracker set off by troublemaker Tommy Djilas. Harold takes the stage and announces to the townspeople that he will prevent \"sin and corruption\" from the presence of the pool table by forming a boys' band (\"Ya Got Trouble [reprise]/Seventy-Six Trombones\"). Mayor Shinn, who owns the billiard parlor, tells the bickering school board to get Harold's credentials, but Harold gets them to sing as a Barbershop Quartet to distract them (\"Ice Cream/Sincere\"). Harold also sets up Zaneeta, the mayor's eldest daughter, with Tommy, and persuades Tommy to work as his assistant. After another rejection by Marian, Harold is determined to win her (\"The Sadder But Wiser Girl\"). The town ladies are very excited about the band and the ladies' dance committee that Harold plans to form. He mentions Marian, and they imply (falsely, it turns out) that she had an affair with a now-deceased miser, who willed the library building to the town but left all the books to Marian. They warn Harold that she advocates \"dirty books\" by \"Chaucer, Rabelais and Balzac\" (\"Pick-a-Little, Talk-a-Little\"). The school board arrives to review Harold's credentials, but he leads them in song and slips away (\"Goodnight, Ladies\").\nThe next day, Harold walks into the library to woo Marian in earnest (\"Marian the Librarian\"). For a moment, she forgets her decorum and dances with Harold and the teenagers. Harold kisses her; when she tries to slap him, she accidentally hits Tommy instead. With Tommy's help, Harold signs up all the boys in town to be in his band, including Winthrop. Mrs. Paroo likes Harold and tries to find out why Marian is not interested. Marian describes her ideal man (\"My White Knight\", rewritten for the film version as \"Being in Love\"). She sets out to give Mayor Shinn evidence against Harold that she found in the Indiana State Educational Journal, but they are interrupted by the arrival of the Wells Fargo wagon, which delivers the band …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Music Man
 
 *Original musical · opened 19 December 1957 at the Majestic Theatre (Broadway), New York*
+
+## Summary
+
+The Music Man is a musical with book, music, and lyrics by Meredith Willson, based on a story by Willson and Franklin Lacey. The plot concerns con man Harold Hill, who poses as a boys' band organizer and leader.  He sells band instruments and uniforms to naïve Midwestern townsfolk, promising to train the members of the new band. Harold is no musician, however, and plans to skip town without giving any music lessons. Prim librarian and piano teacher Marian sees through him, but when Harold helps her younger brother overcome his lisp and social awkwardness, Marian begins to fall in love with him. He risks being caught to win her heart.
+In 1957, the show became a hit on Broadway, winning five Tony Awards, including Best Musical, and running for 1,375 performances. The cast album won the first Grammy Award for Best Musical Theater Album and spent 245 weeks on the Billboard charts. The show's success led to Broadway and West End revivals, a popular 1962 film adaptation and a 2003 television adaptation. The Music Man is frequently produced by both professional and amateur theater companies and is a popular choice for high school and college productions.
 
 ## Run
 
@@ -34,8 +570,14 @@ sources:
 | Previewed from | — |
 | Closed | 1961-04-15 |
 | Performances | 1,375 |
-| Theatre | Majestic Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Majestic Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,23 +590,62 @@ sources:
 | Eulalie Mackecknie Shinn | Helen Raymond |
 | Ewart Dunlop | Al Shea |
 | Gracie Shinn | Barbara Travis |
-| Harold Hill | Larry Douglas, Robert Preston |
-| Jacey Squires | Arthur Rubin, Vern Reed |
+| Harold Hill | Larry Douglas |
+| Harold Hill | Robert Preston |
+| Jacey Squires | Vern Reed |
+| Jacey Squires | Arthur Rubin |
 | Marcellus Washburn | Iggie Wolfington |
 | Marian Paroo | Barbara Cook |
 | Mayor Shinn | David Burns |
 | Mrs. Paroo | Pert Kelton |
 | Olin Britt | Bill Spangenberg |
 | Oliver Hix | Wayne Ward |
-| Resident of River City | Alice Clift, Babs Delmore, Babs Warden, Barbara Williams, Elaine Swann, Elisabeth Buda, Hal Norman, Jack Leigh, Jacqueline Maria, Janet Hayes, Joan Bowman, Lynda Lynch, Marie Santella, Martha Flynn, Nancy Davis, Pamela Abbott, Pat Mariano, Penny Ann Green, Peter Leeds, Robert Howard, Robert Lenn, Ronn Cummins, Vernon Wendorf |
-| Residents of River City | Bob Mariano, Carl Nicholas, Gary Menteer, Gerald Teijelo, John Sharpe, Marilyn Poudrier, Marlys Watters, Nancy Davis, Roy Wilson, Russell Goodwin, Tom Panko, Vernon Lusby |
+| Resident of River City | Vernon Wendorf |
+| Resident of River City | Elaine Swann |
+| Resident of River City | Elisabeth Buda |
+| Resident of River City | Alice Clift |
+| Resident of River City | Hal Norman |
+| Resident of River City | Jack Leigh |
+| Resident of River City | Jacqueline Maria |
+| Resident of River City | Janet Hayes |
+| Resident of River City | Joan Bowman |
+| Resident of River City | Lynda Lynch |
+| Resident of River City | Marie Santella |
+| Resident of River City | Martha Flynn |
+| Resident of River City | Babs Delmore |
+| Resident of River City | Babs Warden |
+| Resident of River City | Nancy Davis |
+| Resident of River City | Barbara Williams |
+| Resident of River City | Pamela Abbott |
+| Resident of River City | Pat Mariano |
+| Resident of River City | Penny Ann Green |
+| Resident of River City | Peter Leeds |
+| Resident of River City | Robert Howard |
+| Resident of River City | Robert Lenn |
+| Resident of River City | Ronn Cummins |
+| Residents of River City | Tom Panko |
+| Residents of River City | Vernon Lusby |
+| Residents of River City | Bob Mariano |
+| Residents of River City | Carl Nicholas |
+| Residents of River City | Gary Menteer |
+| Residents of River City | Gerald Teijelo |
+| Residents of River City | John Sharpe |
+| Residents of River City | Marilyn Poudrier |
+| Residents of River City | Marlys Watters |
+| Residents of River City | Nancy Davis |
+| Residents of River City | Roy Wilson |
+| Residents of River City | Russell Goodwin |
 | Tommy Djilas | Danny Carroll |
 | Traveling Salesman | Robert Evans |
 | Traveling Salesmen | James Gannon |
 | Winthrop Paroo | Eddie Hodges |
 | Zaneeta Shinn | Dusty Worrall |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -111,6 +692,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Henri Caubisens |
 | stage manager | Herman Magidson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -122,17 +707,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre operator | Magoro Operating Corporation |
 | theatre owner | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In the early summer of 1912, aboard a train leaving Rock Island, Illinois, Charlie Cowell and other traveling salesmen debate whether modern conveniences are making their profession more difficult. "Professor" Harold Hill is discussed as one whose sales skills make him immune from such changes ("Rock Island"). Charlie says that Hill is a con man who promises to form boys' marching bands, then skips town after taking payments for instruments and uniforms. Upon the train's arrival in River City, Iowa, a passenger leaves the train with a suitcase labeled "Professor Harold Hill".
+After townspeople of River City describe their reserved, "chip-on-the-shoulder attitude" ("Iowa Stubborn"), Harold sees his old friend and shill, Marcellus Washburn, who has "gone legit" and now lives in the town. Marcellus tells Harold that the only person who might expose him is the only trained musician in town, Marian Paroo, the librarian who gives piano lessons. He also informs Hill that a new pool table was just delivered to the town's local billiard parlor so, to launch his scheme, Harold convinces River City parents of the "trouble" that can come from a pool table in the community ("Ya Got Trouble"). Harold follows Marian home, attempting to flirt with her, but she ignores him. Marian gives a piano lesson to a little girl named Amaryllis while arguing with her widowed mother about her high "standards where men are concerned"; she mentions the man who followed her home ("Piano Lesson/If You Don't Mind My Saying So"). Marian's self-conscious 10-year-old brother Winthrop arrives home. Amaryllis, who secretly likes Winthrop but teases him about his lisp, asks Marian to whom she should say goodnight on the evening star, since she doesn't have a sweetheart. Marian tells her to just say goodnight to her "someone" ("Goodnight, My Someone").
+The next day, bumbling Mayor Shinn and his overbearing wife Eulalie MacKecknie Shinn lead the festivities for Independence Day at the high school gym ("Columbia, the Gem of the Ocean") but are interrupted by a firecracker set off by troublemaker Tommy Djilas. Harold takes the stage and announces to the townspeople that he will prevent "sin and corruption" from the presence of the pool table by forming a boys' band ("Ya Got Trouble [reprise]/Seventy-Six Trombones"). Mayor Shinn, who owns the billiard parlor, tells the bickering school board to get Harold's credentials, but Harold gets them to sing as a Barbershop Quartet to distract them ("Ice Cream/Sincere"). Harold also sets up Zaneeta, the mayor's eldest daughter, with Tommy, and persuades Tommy to work as his assistant. After another rejection by Marian, Harold is determined to win her ("The Sadder But Wiser Girl"). The town ladies are very excited about the band and the ladies' dance committee that Harold plans to form. He mentions Marian, and they imply (falsely, it turns out) that she had an affair with a now-deceased miser, who willed the library building to the town but left all the books to Marian. They warn Harold that she advocates "dirty books" by "Chaucer, Rabelais and Balzac" ("Pick-a-Little, Talk-a-Little"). The school board arrives to review Harold's credentials, but he leads them in song and slips away ("Goodnight, Ladies").
+The next day, Harold walks into the library to woo Marian in earnest ("Marian the Librarian"). For a moment, she forgets her decorum and dances with Harold and the teenagers. Harold kisses her; when she tries to slap him, she accidentally hits Tommy instead. With Tommy's help, Harold signs up all the boys in town to be in his band, including Winthrop. Mrs. Paroo likes Harold and tries to find out why Marian is not interested. Marian describes her ideal man ("My White Knight", rewritten for the film version as "Being in Love"). She sets out to give Mayor Shinn evidence against Harold that she found in the Indiana State Educational Journal, but they are interrupted by the arrival of the Wells Fargo wagon, which delivers the band …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Music Man](https://en.wikipedia.org/wiki/The_Music_Man) (CC BY-SA).

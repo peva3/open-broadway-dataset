@@ -1,30 +1,385 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7400"
 title: "Sweeney Todd"
 slug: "sweeney-todd-1979"
+aliases:
+  - "Sweeney Todd The Demon Barber of Fleet Street (full title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1979-03-01"
-closing_date: "1980-06-29"
-preview_date: null
-performances: 557
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Uris Theatre"
-  city: "New York"
-  id: "7068"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1979-03-01"
+  closing: "1980-06-29"
+counts:
+  previews: null
+  performances: 557
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Uris Theatre"
+      city: "New York"
+      start: "1979-03-01"
+      end: "1980-06-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Lovett"
+      performer: "Angela Lansbury"
+      person_id: "4963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of The Company"
+      performer: "Betsy Joslyn"
+      person_id: "10395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of The Company"
+      performer: "Carole Doscher"
+      person_id: "14865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of The Company"
+      performer: "Craig Lucas"
+      person_id: "19977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of The Company"
+      performer: "Cris Groenendaal"
+      person_id: "20037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of The Company"
+      performer: "Duane Bodin"
+      person_id: "25856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of The Company"
+      performer: "Duane Morris"
+      person_id: "25867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Turpin"
+      performer: "Edmund Lyndeck"
+      person_id: "27326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of The Company"
+      performer: "Frank Kopyc"
+      person_id: "35644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Heather B Withers"
+      person_id: "44847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Beadle"
+      performer: "Jack Eric Williams"
+      person_id: "50228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirelli"
+      performer: "Joaquin Romaguera"
+      person_id: "56151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tobias Ragg"
+      performer: "Ken Jennings"
+      person_id: "63174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sweeney Todd"
+      performer: "Len Cariou"
+      person_id: "65919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of The Company"
+      performer: "Maggie Task"
+      person_id: "71653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of The Company"
+      performer: "Marthe Ihde"
+      person_id: "75190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of The Company"
+      performer: "Mary Pat Green"
+      person_id: "76363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beggar Woman"
+      performer: "Merle Louise"
+      person_id: "78268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of The Company"
+      performer: "Nancy Eaton"
+      person_id: "83470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of The Company"
+      performer: "Nancy Killmer"
+      person_id: "83515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of The Company"
+      performer: "Pamela McLernon"
+      person_id: "86660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of The Company"
+      performer: "Richard Warren Pugh"
+      person_id: "93244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Hendersen"
+      person_id: "94238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of The Company"
+      performer: "Robert Ousley"
+      person_id: "94627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johanna"
+      performer: "Sarah Rice"
+      person_id: "98789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of The Company"
+      performer: "Skip Harris"
+      person_id: "100382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of The Company"
+      performer: "Spain Logue"
+      person_id: "100657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anthony Hope"
+      performer: "Victor Garber"
+      person_id: "107161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of The Company"
+      performer: "Walter Charles"
+      person_id: "108975"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "assistant musical director"
+      name: "Les Scott"
+      person_id: "66611"
+    - department: "music"
+      role: "musical director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "direction"
+      role: "technical director"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - department: "direction"
+      role: "director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "choreographer"
+      name: "Larry Fuller"
+      person_id: "64698"
+    - department: "design"
+      role: "make-up designer"
+      name: "Barbara Kelly"
+      person_id: "8274"
+    - department: "design"
+      role: "production designer"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "logo designer"
+      name: "Frank Verlizzo"
+      person_id: "36044"
+    - department: "design"
+      role: "costume designer"
+      name: "Franne Lee"
+      person_id: "36234"
+    - department: "design"
+      role: "sound designer"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Lyn Quiyou"
+      person_id: "70367"
+  producers:
+    - role: "producer"
+      name: "Charles Woodward"
+      person_id: "17177"
+    - role: "assistant to the producers"
+      name: "Jerry Sirchia"
+      person_id: "55025"
+    - role: "producer (in association with)"
+      name: "Judy Manos"
+      person_id: "60802"
+    - role: "associate producer"
+      name: "Marc Howard"
+      person_id: "72009"
+  crew:
+    - role: "production stage manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "assistant stage manager"
+      name: "Larry Mengden"
+      person_id: "64752"
+    - role: "stage manager"
+      name: "Ruth E Rinklin"
+      person_id: "97133"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Sweeney Todd: The Demon Barber of Fleet Street"
+  url: "https://en.wikipedia.org/wiki/Sweeney_Todd%3A_The_Demon_Barber_of_Fleet_Street"
+  pageid: 1794747
+  match_score: 10
+  summary: "Sweeney Todd: The Demon Barber of Fleet Street (often referred to simply as Sweeney Todd) is a 1979 musical with music and lyrics by Stephen Sondheim and book by Hugh Wheeler. It is based on the 1970 play Sweeney Todd by Christopher Bond. The character of Sweeney Todd first appeared in a Victorian penny dreadful titled The String of Pearls.\nSweeney Todd opened on Broadway in 1979 and in the West End in 1980. It won the Tony Award for Best Musical and Olivier Award for Best New Musical. It has been revived many times and inspired a film adaptation. A panel of five American critics assembled by New York magazine in 2011 described the work as being among the three \"greatest New York\" musicals."
+  plot: "The citizens of London, who act as a Greek chorus throughout the play, drop a body bag and pour ashes into a shallow grave. Sweeney Todd rises forth (\"The Ballad of Sweeney Todd\"), and introduces the drama."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Sweeney Todd
 
 *Original musical · opened 01 March 1979 at the Uris Theatre, New York*
+
+## Summary
+
+Sweeney Todd: The Demon Barber of Fleet Street (often referred to simply as Sweeney Todd) is a 1979 musical with music and lyrics by Stephen Sondheim and book by Hugh Wheeler. It is based on the 1970 play Sweeney Todd by Christopher Bond. The character of Sweeney Todd first appeared in a Victorian penny dreadful titled The String of Pearls.
+Sweeney Todd opened on Broadway in 1979 and in the West End in 1980. It won the Tony Award for Best Musical and Olivier Award for Best New Musical. It has been revived many times and inspired a film adaptation. A panel of five American critics assembled by New York magazine in 2011 described the work as being among the three "greatest New York" musicals.
 
 ## Run
 
@@ -34,8 +389,14 @@ sources:
 | Previewed from | — |
 | Closed | 1980-06-29 |
 | Performances | 557 |
-| Theatre | Uris Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Uris Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,15 +406,37 @@ sources:
 | Beggar Woman | Merle Louise |
 | Johanna | Sarah Rice |
 | Judge Turpin | Edmund Lyndeck |
-| Member of The Company | Betsy Joslyn, Carole Doscher, Craig Lucas, Cris Groenendaal, Duane Bodin, Duane Morris, Frank Kopyc, Maggie Task, Marthe Ihde, Mary Pat Green, Nancy Eaton, Nancy Killmer, Pamela McLernon, Richard Warren Pugh, Robert Ousley, Skip Harris, Spain Logue, Walter Charles |
+| Member of The Company | Skip Harris |
+| Member of The Company | Spain Logue |
+| Member of The Company | Betsy Joslyn |
+| Member of The Company | Walter Charles |
+| Member of The Company | Carole Doscher |
+| Member of The Company | Craig Lucas |
+| Member of The Company | Cris Groenendaal |
+| Member of The Company | Duane Bodin |
+| Member of The Company | Duane Morris |
+| Member of The Company | Frank Kopyc |
+| Member of The Company | Maggie Task |
+| Member of The Company | Marthe Ihde |
+| Member of The Company | Mary Pat Green |
+| Member of The Company | Nancy Eaton |
+| Member of The Company | Nancy Killmer |
+| Member of The Company | Pamela McLernon |
+| Member of The Company | Richard Warren Pugh |
+| Member of The Company | Robert Ousley |
 | Mrs. Lovett | Angela Lansbury |
-| Performer | Heather B Withers, Robert Hendersen |
+| Performer | Heather B Withers |
+| Performer | Robert Hendersen |
 | Pirelli | Joaquin Romaguera |
 | Sweeney Todd | Len Cariou |
 | The Beadle | Jack Eric Williams |
 | Tobias Ragg | Ken Jennings |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -107,6 +490,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -124,17 +511,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on play) | Christopher Bond |
 | theatre owner / operator | The Nederlander Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The citizens of London, who act as a Greek chorus throughout the play, drop a body bag and pour ashes into a shallow grave. Sweeney Todd rises forth ("The Ballad of Sweeney Todd"), and introduces the drama.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Sweeney Todd: The Demon Barber of Fleet Street](https://en.wikipedia.org/wiki/Sweeney_Todd%3A_The_Demon_Barber_of_Fleet_Street) (CC BY-SA).

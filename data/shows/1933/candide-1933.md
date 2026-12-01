@@ -1,25 +1,159 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2252"
 title: "Candide"
 slug: "candide-1933"
+aliases: []
 show_type: "other"
 production_type: "original"
-opening_date: "1933-05-15"
-closing_date: "1933-05-01"
-preview_date: null
-performances: 8
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1933-05-15"
+  closing: "1933-05-01"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1933-05-15"
+      end: "1933-05-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Candide"
+      performer: "Charles Weidman"
+      person_id: "17134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paquette"
+      performer: "Cleo Atheneos"
+      person_id: "18984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cunegonde"
+      performer: "Eleanor King"
+      person_id: "29087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron Thunder"
+      performer: "Gene Martel"
+      person_id: "37987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Pangloss"
+      performer: "John Glenn"
+      person_id: "57564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Master of Ceremonies"
+      performer: "Jose Limon"
+      person_id: "59310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baroness"
+      performer: "Katharine Manning"
+      person_id: "62171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin"
+      performer: "William Matons"
+      person_id: "111133"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Genevieve Pitot"
+      person_id: "38123"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Charles Weidman"
+      person_id: "17134"
+  producers:
+    - role: "producer"
+      name: "Michael Meyerberg"
+      person_id: "78982"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Candide
@@ -34,8 +168,14 @@ sources:
 | Previewed from | — |
 | Closed | 1933-05-01 |
 | Performances | 8 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +190,11 @@ sources:
 | Master of Ceremonies | Jose Limon |
 | Paquette | Cleo Atheneos |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -64,11 +208,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Charles Weidman |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Michael Meyerberg |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -76,18 +232,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | bookwriter | Ian Wolfe |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,223 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321501"
 title: "The Sign in Sidney Brustein's Window"
 slug: "the-sign-in-sidney-brustein-s-window-1964"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1964-10-15"
-closing_date: "1965-01-10"
-preview_date: null
-performances: 99
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1964-10-15"
+  closing: "1965-01-10"
+counts:
+  previews: null
+  performances: 99
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "1964-10-15"
+      end: "1965-01-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sidney Brustein"
+      performer: "Alan Mixon"
+      person_id: "1884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mavis Parodus Bryson"
+      performer: "Alice Ghostley"
+      person_id: "3278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alton Scales"
+      performer: "Ben Aliza"
+      person_id: "9129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max"
+      performer: "Dolph Sweet"
+      person_id: "23848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mavis Parodus Bryson"
+      performer: "Dorothy Sefton"
+      person_id: "25388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wally O'Hara"
+      performer: "Frank Schofield"
+      person_id: "35940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sidney Brustein"
+      performer: "Gabriel Dell"
+      person_id: "37431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Ragin"
+      performer: "John Alderman"
+      person_id: "56756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Josip Elic"
+      person_id: "60410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iris Parodus Brustein"
+      performer: "Joyce Flynn"
+      person_id: "60509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Ragin"
+      performer: "Kenneth Geist"
+      person_id: "63344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iris Parodus Brustein"
+      performer: "Rita Moreno"
+      person_id: "93511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria Parodus"
+      performer: "Tom Morse"
+      person_id: "105525"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Peter Kass"
+      person_id: "89262"
+    - department: "design"
+      role: "costume designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jack Blackman"
+      person_id: "50087"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+  producers:
+    - role: "assistant to the producer"
+      name: "Beverley Landau"
+      person_id: "10914"
+    - role: "producer"
+      name: "Robert Nemiroff"
+      person_id: "94588"
+  crew:
+    - role: "stage manager"
+      name: "Kenneth Geist"
+      person_id: "63344"
+    - role: "production stage manager"
+      name: "Stephen Gardner"
+      person_id: "101271"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Sign in Sidney Brustein's Window"
+  url: "https://en.wikipedia.org/wiki/The_Sign_in_Sidney_Brustein%27s_Window"
+  pageid: 34579399
+  match_score: 9
+  summary: "The Sign in Sidney Brustein's Window is the second and last staged play by playwright Lorraine Hansberry, author of A Raisin in the Sun.  The play focuses on events that occur after Sidney hangs a political sign urging an end to bossism in the window of his Greenwich Village apartment. Chaos ensues in his marriage and personal relationships and raises questions about Bohemian culture, Judaism, race, suicide, homosexuality, political corruption, interracial love, and prostitution. \nThe play premiered October 15, 1964 and received mixed reviews. Hansberry, who was ill at the time, died two days after the final performance of the show’s run. The original production starred Gabriel Dell and Rita Moreno as Sidney and Iris Brustein respectively. The play was revived on Broadway in 1972 and 2023."
+  plot: "The Sign in Sidney Brustein's Window depicts Sidney, an intellectual writer and his wife, Iris, who are in a difficult marriage. Sidney struggles through life in New York City's Greenwich Village neighborhood as an unsuccessful artist.  His ideals cause him to avoid politics and its corruption while facing a painful home life.  Iris is a struggling actress who, during the course of the play, leaves her antagonistic husband to enter the television scene.  Both Sidney and Iris attack each other's self-confidence through extensive dialogue, despite their affection for each other.\nAlton Scales is an African-American activist and Sidney's friend who falls in love with Iris' beautiful sister Gloria, a supposed international model. He is able to persuade Sidney to support the candidacy of Wally O’Hara despite Sidney's initial refusal to incorporate politics into his newly established artistic newspaper. Wally is a local reform politician who is appalled by the extensive drug use in Greenwich Village and the surrounding area. Sidney agrees to support him but later learns of O’Hara’s corruption; afterwards Sidney harbors significant hatred for the reform politician.\nGloria's idealistic image is shattered when Alton learns that she is a prostitute and not an international model as she and her sister Iris had insisted. Wrought with anguish at the idea of his beloved being used as a commodity, and tying it to the same ideology used to justify the African slave trade (to which he traces his roots), Alton leaves Gloria. In an act of desperation and shame, she dies by suicide.\nAttributing Gloria's suicide to the campaigning slogans of Wally, Sidney develops a position in opposition to the politician. This creates problems that reconcile Sidney and Iris. The play ends with a scene of Sidney and Iris in a devastated embrace at the loss of Gloria. Iris indicates with her last lines of the play that she wants to come home. Sidney makes a silent agreement that they will figure everything out. Despite the constant dark bickering that the two had throughout the play, it closes while the two are interlocked as the sun rises.\nThe play is presented in various ways through its acts: Act I consists of dialogue, Act II consists of multiple monologues tying together Acts I and Act II, while Act III ends tragically, concluding the play."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Sign in Sidney Brustein's Window
 
 *Original production · opened 15 October 1964 at the Longacre Theatre, New York*
+
+## Summary
+
+The Sign in Sidney Brustein's Window is the second and last staged play by playwright Lorraine Hansberry, author of A Raisin in the Sun.  The play focuses on events that occur after Sidney hangs a political sign urging an end to bossism in the window of his Greenwich Village apartment. Chaos ensues in his marriage and personal relationships and raises questions about Bohemian culture, Judaism, race, suicide, homosexuality, political corruption, interracial love, and prostitution. 
+The play premiered October 15, 1964 and received mixed reviews. Hansberry, who was ill at the time, died two days after the final performance of the show’s run. The original production starred Gabriel Dell and Rita Moreno as Sidney and Iris Brustein respectively. The play was revived on Broadway in 1972 and 2023.
 
 ## Run
 
@@ -34,24 +227,42 @@ sources:
 | Previewed from | — |
 | Closed | 1965-01-10 |
 | Performances | 99 |
-| Theatre | Longacre Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Alton Scales | Ben Aliza |
-| David Ragin | John Alderman, Kenneth Geist |
+| David Ragin | John Alderman |
+| David Ragin | Kenneth Geist |
 | Gloria Parodus | Tom Morse |
-| Iris Parodus Brustein | Joyce Flynn, Rita Moreno |
-| Mavis Parodus Bryson | Alice Ghostley, Dorothy Sefton |
+| Iris Parodus Brustein | Joyce Flynn |
+| Iris Parodus Brustein | Rita Moreno |
+| Mavis Parodus Bryson | Dorothy Sefton |
+| Mavis Parodus Bryson | Alice Ghostley |
 | Max | Dolph Sweet |
 | Policeman | Josip Elic |
-| Sidney Brustein | Alan Mixon, Gabriel Dell |
+| Sidney Brustein | Alan Mixon |
+| Sidney Brustein | Gabriel Dell |
 | Wally O'Hara | Frank Schofield |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -84,6 +295,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Stephen Gardner |
 | stage manager | Kenneth Geist |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -91,17 +306,38 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Lorraine Hansberry |
 | production associate | Alan Heyman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The Sign in Sidney Brustein's Window depicts Sidney, an intellectual writer and his wife, Iris, who are in a difficult marriage. Sidney struggles through life in New York City's Greenwich Village neighborhood as an unsuccessful artist.  His ideals cause him to avoid politics and its corruption while facing a painful home life.  Iris is a struggling actress who, during the course of the play, leaves her antagonistic husband to enter the television scene.  Both Sidney and Iris attack each other's self-confidence through extensive dialogue, despite their affection for each other.
+Alton Scales is an African-American activist and Sidney's friend who falls in love with Iris' beautiful sister Gloria, a supposed international model. He is able to persuade Sidney to support the candidacy of Wally O’Hara despite Sidney's initial refusal to incorporate politics into his newly established artistic newspaper. Wally is a local reform politician who is appalled by the extensive drug use in Greenwich Village and the surrounding area. Sidney agrees to support him but later learns of O’Hara’s corruption; afterwards Sidney harbors significant hatred for the reform politician.
+Gloria's idealistic image is shattered when Alton learns that she is a prostitute and not an international model as she and her sister Iris had insisted. Wrought with anguish at the idea of his beloved being used as a commodity, and tying it to the same ideology used to justify the African slave trade (to which he traces his roots), Alton leaves Gloria. In an act of desperation and shame, she dies by suicide.
+Attributing Gloria's suicide to the campaigning slogans of Wally, Sidney develops a position in opposition to the politician. This creates problems that reconcile Sidney and Iris. The play ends with a scene of Sidney and Iris in a devastated embrace at the loss of Gloria. Iris indicates with her last lines of the play that she wants to come home. Sidney makes a silent agreement that they will figure everything out. Despite the constant dark bickering that the two had throughout the play, it closes while the two are interlocked as the sun rises.
+The play is presented in various ways through its acts: Act I consists of dialogue, Act II consists of multiple monologues tying together Acts I and Act II, while Act III ends tragically, concluding the play.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Sign in Sidney Brustein's Window](https://en.wikipedia.org/wiki/The_Sign_in_Sidney_Brustein%27s_Window) (CC BY-SA).

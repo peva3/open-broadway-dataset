@@ -1,30 +1,270 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321288"
 title: "Orpheus Descending"
 slug: "orpheus-descending-1957"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1957-03-21"
-closing_date: "1957-05-18"
-preview_date: null
-performances: 68
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1957-03-21"
+  closing: "1957-05-18"
+counts:
+  previews: null
+  performances: 68
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1957-03-21"
+      end: "1957-05-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "1st Man"
+      performer: "Albert Henderson"
+      person_id: "2107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Dubinsky"
+      performer: "Beau Tilden"
+      person_id: "8943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Man"
+      performer: "Charles Tyner"
+      person_id: "17068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Val Xavier"
+      performer: "Cliff Robertson"
+      person_id: "19045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jabe Torrance"
+      performer: "Crahan Denton"
+      person_id: "19947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dog Hamma"
+      performer: "David Clarke"
+      person_id: "21619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly Hamma"
+      performer: "Elizabeth Eustis"
+      person_id: "29559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beulah Binnings"
+      performer: "Jane Rose"
+      person_id: "52739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman"
+      performer: "Janice Mars"
+      person_id: "52993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vee Talbott"
+      performer: "Joanna Roos"
+      person_id: "56102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle Pleasant"
+      performer: "John Marriott"
+      person_id: "58068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carol Cutrere"
+      performer: "Lois Smith"
+      person_id: "68381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Temple"
+      performer: "Mary Farrell"
+      person_id: "75758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Torrance"
+      performer: "Maureen Stapleton"
+      person_id: "77092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eva Temple"
+      performer: "Nell Harrison"
+      person_id: "84216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff Talbott"
+      performer: "R G Armstrong"
+      person_id: "90665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David Cutrere"
+      performer: "Robert Webber"
+      person_id: "94975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse Porter"
+      performer: "Virgilia Chew"
+      person_id: "107773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pee Wee Binnings"
+      performer: "Warren Kemmerling"
+      person_id: "109520"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Chuck Wayne"
+      person_id: "18235"
+    - department: "music"
+      role: "lyricist"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "direction"
+      role: "director"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "design"
+      role: "lighting designer"
+      name: "A H Feder"
+      person_id: "202"
+    - department: "design"
+      role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "costume designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+  producers:
+    - role: "producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+  crew:
+    - role: "production stage manager"
+      name: "James Gelb"
+      person_id: "51555"
+    - role: "stage manager"
+      name: "Norman Kean"
+      person_id: "85425"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Orpheus Descending"
+  url: "https://en.wikipedia.org/wiki/Orpheus_Descending"
+  pageid: 824248
+  match_score: 9
+  summary: "Orpheus Descending is a three-act play by Tennessee Williams. It was first presented on Broadway  on March 17, 1957, with Maureen Stapleton and Cliff Robertson, under the direction of Harold Clurman, but had only a brief run (68 performances) and modest success. It was revived on Broadway in 1989, directed by Peter Hall and starring Vanessa Redgrave and Kevin Anderson. The production ran for 13 previews and 97 performances.\nThe play is a rewrite of an earlier play by Williams called Battle of Angels, which was written in 1940. Williams wrote the character of Myra Torrance for Tallulah Bankhead, but she turned down the role, saying \"The play is impossible, darling, but sit down and have a drink with me.\" The production previewed in Boston the same year, starring Miriam Hopkins. It was the first produced play written by Williams and by his account it \"failed spectacularly\". At one point, Boston's city censors and the City Council threatened to shut down the production over its \"lascivious and immoral\" language. Battle of Angels remained un-produced in New York for 34 years, until the Circle Repertory Company opened their sixth season with it in 1974, directed by Marshall W. …"
+  plot: "In the Torrance Mercantile Store in a small Mississippi town, Dolly and Beulah, two gossiping housewives, tell each other that store owner Jabe Torrance has just returned from having surgery in Memphis, but is dying. Carol Cutrere, a socialite, comes in to make a phone call. A little later Val, a roaming singer and musician, arrives. Carol flirts with Val, insisting she has met him before in New Orleans, but he denies any prior knowledge of her. Lady Torrance, who now runs the store since her husband is ill, agrees to hire Val as a clerk.\nAfter a few weeks, Val tells Lady about his wild past in New Orleans and admits that he once knew Carol. When David Cutrere, Carol's wealthy brother and Lady's former lover, enters the store, Lady tells him that she aborted his child when he left her. Val talks with Vee, the sheriff's wife, about her painting when Vee's husband, Talbot, catches him kissing her hand. Lady allows Val to stay at the store, but Val steals money from the cashbox when she leaves to get linens for the bed. He returns the money and wants to leave, but Lady begs him to stay.\nOn Easter, Jabe tells Lady he was responsible for her father's death and has a hemorrhage. At sunset, Vee says she has been blinded by a vision of the risen Christ and Val is yelled at by Vee's husband for helping her up. Vee's husband, Sheriff Talbot, tells him he has until sunrise to get out of town. Val is ready to leave but Lady tries to stop him. She tries to get the nurse to kill her husband with a lethal dose of morphine, but the nurse will not. Then Lady tells Val she is happily pregnant with his child, and tells Val she looks forward to a new life because of this.\nBoth walk about the newly decorated refreshment emporium adjoining the store, symbolizing the promise of a new start. As Val and Lady embrace, Val looks up to see that Jabe has torn a hole through his floor, and thus through the ceiling of the emporium, and is throwing coal oil into the place, setting it on fire while yelling out the upstairs window that Val has set the place on fire and is \"robbing the place.\" Lady escapes through the door of the emporium and heads up the stairs towards Jabe's room yelling \"No Jabe, no!\" whereupon Jabe shoots Lady on the stairway. As Lady dies, the local sheriff and fire squad break through the front door, and seeing Val trying to get out of the emporium, open their water hoses full force in an ultimately successful attempt to push him back into the burning building, thus murdering him. Lady calls out for him while dying from her husband Jabe's gunshots.\nIn the final scene, Carol walks in the remains of the burnt-out emporium while another transient looks about and discovers Val's snakeskin jacket. Carol trades a gold ring for the jacket and offers a soliloquy on \"the fugitive kind.\""
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Orpheus Descending
 
 *Original play · opened 21 March 1957 at the Martin Beck Theatre, New York*
+
+## Summary
+
+Orpheus Descending is a three-act play by Tennessee Williams. It was first presented on Broadway  on March 17, 1957, with Maureen Stapleton and Cliff Robertson, under the direction of Harold Clurman, but had only a brief run (68 performances) and modest success. It was revived on Broadway in 1989, directed by Peter Hall and starring Vanessa Redgrave and Kevin Anderson. The production ran for 13 previews and 97 performances.
+The play is a rewrite of an earlier play by Williams called Battle of Angels, which was written in 1940. Williams wrote the character of Myra Torrance for Tallulah Bankhead, but she turned down the role, saying "The play is impossible, darling, but sit down and have a drink with me." The production previewed in Boston the same year, starring Miriam Hopkins. It was the first produced play written by Williams and by his account it "failed spectacularly". At one point, Boston's city censors and the City Council threatened to shut down the production over its "lascivious and immoral" language. Battle of Angels remained un-produced in New York for 34 years, until the Circle Repertory Company opened their sixth season with it in 1974, directed by Marshall W. …
 
 ## Run
 
@@ -34,8 +274,14 @@ sources:
 | Previewed from | — |
 | Closed | 1957-05-18 |
 | Performances | 68 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -61,7 +307,11 @@ sources:
 | Vee Talbott | Joanna Roos |
 | Woman | Janice Mars |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -98,6 +348,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | James Gelb |
 | stage manager | Norman Kean |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -105,17 +359,38 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to mr. aronson | Lisa Jalowetz |
 | assistant to ms. ballard | Florence Klotz |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In the Torrance Mercantile Store in a small Mississippi town, Dolly and Beulah, two gossiping housewives, tell each other that store owner Jabe Torrance has just returned from having surgery in Memphis, but is dying. Carol Cutrere, a socialite, comes in to make a phone call. A little later Val, a roaming singer and musician, arrives. Carol flirts with Val, insisting she has met him before in New Orleans, but he denies any prior knowledge of her. Lady Torrance, who now runs the store since her husband is ill, agrees to hire Val as a clerk.
+After a few weeks, Val tells Lady about his wild past in New Orleans and admits that he once knew Carol. When David Cutrere, Carol's wealthy brother and Lady's former lover, enters the store, Lady tells him that she aborted his child when he left her. Val talks with Vee, the sheriff's wife, about her painting when Vee's husband, Talbot, catches him kissing her hand. Lady allows Val to stay at the store, but Val steals money from the cashbox when she leaves to get linens for the bed. He returns the money and wants to leave, but Lady begs him to stay.
+On Easter, Jabe tells Lady he was responsible for her father's death and has a hemorrhage. At sunset, Vee says she has been blinded by a vision of the risen Christ and Val is yelled at by Vee's husband for helping her up. Vee's husband, Sheriff Talbot, tells him he has until sunrise to get out of town. Val is ready to leave but Lady tries to stop him. She tries to get the nurse to kill her husband with a lethal dose of morphine, but the nurse will not. Then Lady tells Val she is happily pregnant with his child, and tells Val she looks forward to a new life because of this.
+Both walk about the newly decorated refreshment emporium adjoining the store, symbolizing the promise of a new start. As Val and Lady embrace, Val looks up to see that Jabe has torn a hole through his floor, and thus through the ceiling of the emporium, and is throwing coal oil into the place, setting it on fire while yelling out the upstairs window that Val has set the place on fire and is "robbing the place." Lady escapes through the door of the emporium and heads up the stairs towards Jabe's room yelling "No Jabe, no!" whereupon Jabe shoots Lady on the stairway. As Lady dies, the local sheriff and fire squad break through the front door, and seeing Val trying to get out of the emporium, open their water hoses full force in an ultimately successful attempt to push him back into the burning building, thus murdering him. Lady calls out for him while dying from her husband Jabe's gunshots.
+In the final scene, Carol walks in the remains of the burnt-out emporium while another transient looks about and discovers Val's snakeskin jacket. Carol trades a gold ring for the jacket and offers a soliloquy on "the fugitive kind."
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Orpheus Descending](https://en.wikipedia.org/wiki/Orpheus_Descending) (CC BY-SA).

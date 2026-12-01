@@ -1,30 +1,341 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3957"
 title: "Chicago"
 slug: "chicago-1975"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1975-06-03"
-closing_date: "1977-08-27"
-preview_date: null
-performances: 936
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "46th Street Theatre"
-  city: "New York"
-  id: "6906"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1975-06-03"
+  closing: "1977-08-27"
+counts:
+  previews: null
+  performances: 936
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "46th Street Theatre"
+      city: "New York"
+      start: "1975-06-03"
+      end: "1977-08-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Amos Hart"
+      performer: "Barney Martin"
+      person_id: "8468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Candy Brown"
+      person_id: "14141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Charlene Ryan"
+      person_id: "15845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liz"
+      performer: "Cheryl Clark"
+      person_id: "17493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Velma Kelly"
+      performer: "Chita Rivera"
+      person_id: "17643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred Casely"
+      performer: "Christopher Chadman"
+      person_id: "18039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Gary Gendell"
+      person_id: "37700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aaron"
+      performer: "Gene Foote"
+      person_id: "37935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Graciela Daniele"
+      person_id: "41747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roxie Hart"
+      performer: "Gwen Verdon"
+      person_id: "42421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Alternate"
+      performer: "Hank Brunjes"
+      person_id: "43044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Flynn"
+      performer: "Jerry Orbach"
+      person_id: "55001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roxie Hart"
+      performer: "Lenora Nemetz"
+      person_id: "65993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Sunshine"
+      performer: "M O'Haughey"
+      person_id: "70770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matron"
+      performer: "Marsha Bagwell"
+      person_id: "74941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matron"
+      performer: "Mary McCarty"
+      person_id: "76080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin Harrison"
+      performer: "Michael Vita"
+      person_id: "79264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie"
+      performer: "Michon Peacock"
+      person_id: "79466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Alternate"
+      performer: "Monica Tiller"
+      person_id: "81669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mona"
+      performer: "Pamela Sousa"
+      person_id: "86686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry"
+      performer: "Paul Solen"
+      person_id: "88001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Richard Korthaze"
+      person_id: "92889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Ron Schwinn"
+      person_id: "95685"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "assistant conductor"
+      name: "Art Wagner"
+      person_id: "6798"
+    - department: "music"
+      role: "lyricist"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "music"
+      role: "composer"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "music"
+      role: "orchestrator"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "musical director"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
+    - department: "direction"
+      role: "director/choreographer"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Kathryn Doby"
+      person_id: "62608"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Tony Stevens"
+      person_id: "105971"
+    - department: "design"
+      role: "sound designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "John Kasarda"
+      person_id: "57861"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "costume designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "hair designer"
+      name: "Romaine Green"
+      person_id: "95573"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tony Walton"
+      person_id: "105987"
+  producers:
+    - role: "producer (in association with)"
+      name: "Martin Richards"
+      person_id: "75342"
+    - role: "producer"
+      name: "Robert Fryer"
+      person_id: "94126"
+  crew:
+    - role: "assistant stage manager"
+      name: "Nick Malekos"
+      person_id: "84689"
+    - role: "stage manager"
+      name: "Paul Phillips"
+      person_id: "87907"
+    - role: "production stage manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Chicago (musical)"
+  url: "https://en.wikipedia.org/wiki/Chicago_%28musical%29"
+  pageid: 213077
+  match_score: 13
+  summary: "Chicago is an American musical with music by John Kander, lyrics by Fred Ebb, and book by Ebb and Bob Fosse. Set in Chicago in the Jazz Age, the musical is based on the 1926 play of the same name by Maurine Dallas Watkins, then a journalist covering the city's courthouse beat. A satire on corruption in the administration of criminal justice, the plot follows felons who manipulate their stories to develop celebrity status.\nThe original Broadway production opened in June 1975 at the 46th Street Theatre and ran for 936 performances, closing in August 1977. Fosse directed and choreographed the original production, and his style is strongly identified with the show. The original West End production opened in 1979, running for 600 performances.\nThe ongoing 1996 revival of Chicago is the longest-running show currently on Broadway, holding the record as the longest-running musical revival and the longest-running American musical in Broadway history. The lengthy run ranks second only to The Phantom of the Opera, having surpassed Cats on November 23, 2014, upon its 7,486th performance. The 1997 West End revival became the longest-running American musical in West End history. Chicago has …"
+  plot: "Velma Kelly is a vaudevillian who welcomes the audience to tonight's show (\"All That Jazz\"). Interplayed with the opening number, the scene cuts to February 14, 1928 in the bedroom of a wannabe star Roxie Hart. Roxie fatally shoots Fred Casely as he attempts to break off an affair with her.\nRoxie convinces her husband Amos that the victim was a burglar; Amos agrees to take the blame. Roxie expresses her appreciation of her husband's willingness to do anything for her (\"Funny Honey\"). However, when the police mention the deceased's name, Amos belatedly realizes that Roxie has lied to him. With both Roxie and Amos furious at each other for the other's betrayal, Roxie confesses and is arrested. She is sent to the women's block in the Cook County Jail, where several women accused of killing their lovers are held (\"Cell Block Tango\"); among the inmates is Velma Kelly, revealing herself to have been involved in the death of her husband and sister after she caught them having sex, though she denies committing the act on account of blacking out from the sight. The block is presided over by Matron \"Mama\" Morton, whose system of taking bribes (\"When You're Good to Mama\") perfectly suits her better-heeled clientele. She has helped Velma become the media's top murderer-of-the-week and is acting as a booking agent for Velma's big return to vaudeville.\nVelma is not happy to see Roxie, who is stealing not only her limelight but also her lawyer, Billy Flynn. Roxie convinces Amos to pay for Billy Flynn to be her lawyer (\"A Tap Dance\"), though Amos lacks the funds. Nonetheless, Billy takes the case. Eagerly awaited by his all-woman clientele at the prison, Billy sings his anthem, complete with a chorus of fan dancers (\"All I Care About\"). Amos can only raise half the amount Billy demands as a retainer. To make up the difference, Billy turns the case into a media circus and rearranges Roxie's story for public consumption with help from sympathetic tabloid columnist Mary Sunshine (\"A Little Bit of Good\"), hoping to raise funds by auctioning off Roxie's belongings at inflated prices. Roxie's press conference turns into a ventriloquist act, with Billy dictating a new version of the truth (\"We Both Reached for the Gun\") to the reporters while Roxie mouths the words.\nRoxie becomes the most popular celebrity in Chicago, as she boastfully proclaims while planning for her future career in vaudeville (\"Roxie\"). As Roxie's fame grows, Velma's notoriety subsides, and in an act of desperation she tries to talk Roxie into recreating the sister act (\"I Can't Do It Alone\"). Roxie turns her down, only to find her own headlines replaced by a newer sordid and sanguinary crime of passion by a woman (Go-To-Hell-Kitty) who kills her husband and the two women she found with him in bed (\"I Can't Do It Alone (Reprise)\"). Separately, Roxie and Velma realize there is no one they can count on but themselves (\"My Own Best Friend\"), and Roxie decides that being pregnant in prison would put her back on the front page.\n\nVelma returns to introduce the opening act, resentful of Roxie's manipulation of the system (\"I Know a Girl\") and ability to seduce a doctor into saying Roxie is pregnant; as Roxie emerges, she sings gleefully of the future of her unborn (nonexistent) child (\"Me and My Baby\"). Amos proudly claims paternity, but still, nobody notices him, and Billy exposes holes in Roxie's story by noting that she and Amos had not had sex in four months, meaning if she were pregnant, the child was not Amos's, in hopes that Amos will divorce her and look like a villain, which Amos almost does (\"Mister Cellophane\"). Velma tries to show Billy all the tricks she has planned for her trial (\"When Velma Takes The Stand\"), which Roxie treats skeptically. Roxie, upset with being treated like a \"common criminal\" and considering herself a celebrity, has a heated argument with Billy and fires him; Billy warns her that her kind of celebrity is fleeting and that she would be just as famous …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Chicago
 
 *Original musical · opened 03 June 1975 at the 46th Street Theatre, New York*
+
+## Summary
+
+Chicago is an American musical with music by John Kander, lyrics by Fred Ebb, and book by Ebb and Bob Fosse. Set in Chicago in the Jazz Age, the musical is based on the 1926 play of the same name by Maurine Dallas Watkins, then a journalist covering the city's courthouse beat. A satire on corruption in the administration of criminal justice, the plot follows felons who manipulate their stories to develop celebrity status.
+The original Broadway production opened in June 1975 at the 46th Street Theatre and ran for 936 performances, closing in August 1977. Fosse directed and choreographed the original production, and his style is strongly identified with the show. The original West End production opened in 1979, running for 600 performances.
+The ongoing 1996 revival of Chicago is the longest-running show currently on Broadway, holding the record as the longest-running musical revival and the longest-running American musical in Broadway history. The lengthy run ranks second only to The Phantom of the Opera, having surpassed Cats on November 23, 2014, upon its 7,486th performance. The 1997 West End revival became the longest-running American musical in West End history. Chicago has …
 
 ## Run
 
@@ -34,8 +345,14 @@ sources:
 | Previewed from | — |
 | Closed | 1977-08-27 |
 | Performances | 936 |
-| Theatre | 46th Street Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | 46th Street Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,19 +362,31 @@ sources:
 | Amos Hart | Barney Martin |
 | Annie | Michon Peacock |
 | Billy Flynn | Jerry Orbach |
-| Dance Alternate | Hank Brunjes, Monica Tiller |
-| Ensemble/Other Roles | Candy Brown, Charlene Ryan, Gary Gendell, Graciela Daniele, Richard Korthaze, Ron Schwinn |
+| Dance Alternate | Hank Brunjes |
+| Dance Alternate | Monica Tiller |
+| Ensemble/Other Roles | Candy Brown |
+| Ensemble/Other Roles | Charlene Ryan |
+| Ensemble/Other Roles | Gary Gendell |
+| Ensemble/Other Roles | Graciela Daniele |
+| Ensemble/Other Roles | Richard Korthaze |
+| Ensemble/Other Roles | Ron Schwinn |
 | Fred Casely | Christopher Chadman |
 | Harry | Paul Solen |
 | Liz | Cheryl Clark |
 | Martin Harrison | Michael Vita |
 | Mary Sunshine | M O'Haughey |
-| Matron | Marsha Bagwell, Mary McCarty |
+| Matron | Marsha Bagwell |
+| Matron | Mary McCarty |
 | Mona | Pamela Sousa |
-| Roxie Hart | Gwen Verdon, Lenora Nemetz |
+| Roxie Hart | Gwen Verdon |
+| Roxie Hart | Lenora Nemetz |
 | Velma Kelly | Chita Rivera |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -109,6 +438,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Phil Friedman |
 | stage manager | Paul Phillips |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -120,17 +453,39 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on play) | Maurine Dallas Watkins |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Velma Kelly is a vaudevillian who welcomes the audience to tonight's show ("All That Jazz"). Interplayed with the opening number, the scene cuts to February 14, 1928 in the bedroom of a wannabe star Roxie Hart. Roxie fatally shoots Fred Casely as he attempts to break off an affair with her.
+Roxie convinces her husband Amos that the victim was a burglar; Amos agrees to take the blame. Roxie expresses her appreciation of her husband's willingness to do anything for her ("Funny Honey"). However, when the police mention the deceased's name, Amos belatedly realizes that Roxie has lied to him. With both Roxie and Amos furious at each other for the other's betrayal, Roxie confesses and is arrested. She is sent to the women's block in the Cook County Jail, where several women accused of killing their lovers are held ("Cell Block Tango"); among the inmates is Velma Kelly, revealing herself to have been involved in the death of her husband and sister after she caught them having sex, though she denies committing the act on account of blacking out from the sight. The block is presided over by Matron "Mama" Morton, whose system of taking bribes ("When You're Good to Mama") perfectly suits her better-heeled clientele. She has helped Velma become the media's top murderer-of-the-week and is acting as a booking agent for Velma's big return to vaudeville.
+Velma is not happy to see Roxie, who is stealing not only her limelight but also her lawyer, Billy Flynn. Roxie convinces Amos to pay for Billy Flynn to be her lawyer ("A Tap Dance"), though Amos lacks the funds. Nonetheless, Billy takes the case. Eagerly awaited by his all-woman clientele at the prison, Billy sings his anthem, complete with a chorus of fan dancers ("All I Care About"). Amos can only raise half the amount Billy demands as a retainer. To make up the difference, Billy turns the case into a media circus and rearranges Roxie's story for public consumption with help from sympathetic tabloid columnist Mary Sunshine ("A Little Bit of Good"), hoping to raise funds by auctioning off Roxie's belongings at inflated prices. Roxie's press conference turns into a ventriloquist act, with Billy dictating a new version of the truth ("We Both Reached for the Gun") to the reporters while Roxie mouths the words.
+Roxie becomes the most popular celebrity in Chicago, as she boastfully proclaims while planning for her future career in vaudeville ("Roxie"). As Roxie's fame grows, Velma's notoriety subsides, and in an act of desperation she tries to talk Roxie into recreating the sister act ("I Can't Do It Alone"). Roxie turns her down, only to find her own headlines replaced by a newer sordid and sanguinary crime of passion by a woman (Go-To-Hell-Kitty) who kills her husband and the two women she found with him in bed ("I Can't Do It Alone (Reprise)"). Separately, Roxie and Velma realize there is no one they can count on but themselves ("My Own Best Friend"), and Roxie decides that being pregnant in prison would put her back on the front page.
+
+Velma returns to introduce the opening act, resentful of Roxie's manipulation of the system ("I Know a Girl") and ability to seduce a doctor into saying Roxie is pregnant; as Roxie emerges, she sings gleefully of the future of her unborn (nonexistent) child ("Me and My Baby"). Amos proudly claims paternity, but still, nobody notices him, and Billy exposes holes in Roxie's story by noting that she and Amos had not had sex in four months, meaning if she were pregnant, the child was not Amos's, in hopes that Amos will divorce her and look like a villain, which Amos almost does ("Mister Cellophane"). Velma tries to show Billy all the tricks she has planned for her trial ("When Velma Takes The Stand"), which Roxie treats skeptically. Roxie, upset with being treated like a "common criminal" and considering herself a celebrity, has a heated argument with Billy and fires him; Billy warns her that her kind of celebrity is fleeting and that she would be just as famous …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Chicago (musical)](https://en.wikipedia.org/wiki/Chicago_%28musical%29) (CC BY-SA).

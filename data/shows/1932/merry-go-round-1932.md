@@ -1,25 +1,307 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316029"
 title: "Merry-Go-Round"
 slug: "merry-go-round-1932"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1932-04-22"
-closing_date: null
-preview_date: null
-performances: 48
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Provincetown Playhouse"
-  city: "New York"
-  id: "7439"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1932-04-22"
+  closing: null
+counts:
+  previews: null
+  performances: 48
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Provincetown Playhouse"
+      city: "New York"
+      start: "1932-04-22"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sergeant"
+      performer: "Dan Carey"
+      person_id: "20612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice"
+      performer: "Diane Crystal"
+      person_id: "23356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor Manning"
+      performer: "Doan Borup"
+      person_id: "23682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse"
+      performer: "Dorothy Braun"
+      person_id: "24897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kippy"
+      performer: "Dorothy Howard"
+      person_id: "25152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "District Attorney Anderson"
+      performer: "Edward Vickery"
+      person_id: "28353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed Martin"
+      performer: "Elisha Cook"
+      person_id: "29451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Commissioner Garvey"
+      performer: "Frank Dae"
+      person_id: "35350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge MacMurray"
+      performer: "Frank Howson"
+      person_id: "35583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quinn"
+      performer: "Frank Layton"
+      person_id: "35669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "May"
+      performer: "Glorian Gray"
+      person_id: "41163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jig Zelli"
+      performer: "Harold Huber"
+      person_id: "43318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beachley"
+      performer: "Harry Bellaver"
+      person_id: "43755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Berger"
+      performer: "Horace Casselberry"
+      person_id: "47269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Chief"
+      performer: "Ian Maclaren"
+      person_id: "47937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike"
+      performer: "Jack Bennett"
+      person_id: "50074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stransky"
+      performer: "Jean Clarendon"
+      person_id: "53479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mailman"
+      performer: "\"ii\" John Bell"
+      person_id: "56884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pete"
+      performer: "Joseph Carewe"
+      person_id: "59471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Interne"
+      performer: "Kempton Race"
+      person_id: "63130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonard Collins"
+      performer: "Kermit Murdock"
+      person_id: "63557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dougherty"
+      performer: "Lawrence C O'Brien"
+      person_id: "65261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Zelli"
+      performer: "Mel Tyler"
+      person_id: "78028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Molly"
+      performer: "Nina Melville"
+      person_id: "84953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Robert Crozier"
+      person_id: "93936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant District Attorney Wade"
+      performer: "Robert H Gordon"
+      person_id: "94187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maguire"
+      performer: "Robert J Mulligan"
+      person_id: "94292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marge Winters"
+      performer: "Ruth Thomas"
+      person_id: "97445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Koenig"
+      performer: "Thomas F Tracey"
+      person_id: "104460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pegs Martin"
+      performer: "Viola Frayne"
+      person_id: "107556"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Walter Hart"
+      person_id: "109097"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Merry-Go-Round
@@ -34,8 +316,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 48 |
-| Theatre | Provincetown Playhouse |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Provincetown Playhouse, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -72,7 +360,15 @@ sources:
 | Stransky | Jean Clarendon |
 | The Chief | Ian Maclaren |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,25 +376,58 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Walter Hart |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | George Sklar |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

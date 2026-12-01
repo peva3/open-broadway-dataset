@@ -1,30 +1,216 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316018"
 title: "Forsaking All Others"
 slug: "forsaking-all-others-1933"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1933-03-01"
-closing_date: null
-preview_date: null
-performances: 110
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Times Square Theatre"
-  city: "New York"
-  id: "5085"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1933-03-01"
+  closing: null
+counts:
+  previews: null
+  performances: 110
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Times Square Theatre"
+      city: "New York"
+      start: "1933-03-01"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dillon Todd"
+      performer: "Anderson Lawlor"
+      person_id: "4505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Thomas"
+      performer: "Barbara O'Neil"
+      person_id: "8345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Paula La Salle"
+      performer: "Cora Witherspoon"
+      person_id: "19708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shepherd Perry"
+      performer: "Donald MacDonald"
+      person_id: "24308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jefferson Tingle"
+      performer: "Fred Keating"
+      person_id: "36492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hooker Mason"
+      performer: "George Lessey"
+      person_id: "39032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dent"
+      performer: "Harlan Briggs"
+      person_id: "43169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "Harry Anderson"
+      person_id: "43719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elinor Branch"
+      performer: "Ilka Chase"
+      person_id: "48140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constance Barnes"
+      performer: "Millicent Hanley"
+      person_id: "79984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dottie Winters"
+      performer: "Nancy Ryan"
+      person_id: "83585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Reverend Duncan"
+      performer: "Robert Hudson"
+      person_id: "94269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur Smith"
+      performer: "Roger Sterns"
+      person_id: "95467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Clay"
+      performer: "Tallulah Bankhead"
+      person_id: "102964"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Thomas Mitchell"
+      person_id: "104661"
+    - department: "design"
+      role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers:
+    - role: "producer"
+      name: "Arch Selwyn"
+      person_id: "6442"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Forsaking All Others"
+  url: "https://en.wikipedia.org/wiki/Forsaking_All_Others"
+  pageid: 11604193
+  match_score: 6
+  summary: "Forsaking All Others is a 1934 American romantic comedy drama film directed by W. S. Van Dyke, and starring Robert Montgomery, Joan Crawford and Clark Gable. The screenplay was written by Joseph L. Mankiewicz, which was based upon a 1933 play by Edward Barry Roberts and Frank Morgan Cavett starring Tallulah Bankhead.\nIn this comedy of errors, three friends of long standing are involved in a love triangle lasting many years.\nForsaking All Others is the sixth of eight cinematic collaborations between Crawford and Gable."
+  plot: "Ever since Jeff Williams was a child, he has been in love with Mary Clay. Returning from Madrid, Spain, he wants to propose to her firsthand. However, he comes to a halt, as he finds out that she is being married to Dillon 'Dill' Todd the very next day. The three had been friends since childhood, but no one besides the butler realized Jeff's feelings. So instead, he wishes all the best for the couple.\nHowever, the next day, Dill doesn't show up to the altar, as it turns out that the night before the wedding, he ran off and married Connie Barnes, a woman with whom he had had an affair in Europe some months before. Mary quickly gets out of her wedding dress and projects strength instead of fainting.\nAlthough what Dill did to Mary was terrible, she still has a soft spot for him. Jeff and Mary are invited to a party at Dill and Connie's house, and the two decide to attend in order to cause some havoc and shock the newlywed couple. While the tension between Mary and Connie is palpable, Dill is shocked to see Mary. Dill and Mary share a romantic moment outside, and Connie awkwardly walks in on them. Jeff tries to smooth the situation over, but Connie remains furious.\nLater, Dill calls Mary and Jeff finds out they intend to see each other. Mary knows she should not go, but the two go up to Aunt Paula's country house in Phoenicia, New York. The two share a romantic day, and they profess their love for each other. Dill calls his butler to tell him to pick them up tomorrow morning, but Connie overhears and sets off for Phoenicia. Aunt Paula also realizes the two are at her house, and goes there with Jeff in order to prevent the scandal from getting worse. In fact, the night previously, Dill accidentally burned himself, and the two did not sleep together.\nAs Connie arrives, Jeff and Mary pretend to be a couple, but Connie does not buy it. She wants to punish Dill for his perceived unfaithfulness, while Aunt Paula wants to avoid scandal. Connie accepts a lucrative settlement and leaves for Europe, thus leaving Dill free to marry Mary. Right before the ceremony, Jeff proclaims his love for Mary and tells her that he is leaving on a boat back to Spain. When the friend Shep, tells her the cornflowers sent to her last wedding were from Jeff and not Dill, Mary realizes she loves Jeff instead. She breaks off her marriage with Dill and joins Jeff on the boat—when Dill arrives at the wharf, the ship has already sailed."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Forsaking All Others
 
 *Original play · opened 01 March 1933 at the Times Square Theatre, New York*
+
+## Summary
+
+Forsaking All Others is a 1934 American romantic comedy drama film directed by W. S. Van Dyke, and starring Robert Montgomery, Joan Crawford and Clark Gable. The screenplay was written by Joseph L. Mankiewicz, which was based upon a 1933 play by Edward Barry Roberts and Frank Morgan Cavett starring Tallulah Bankhead.
+In this comedy of errors, three friends of long standing are involved in a love triangle lasting many years.
+Forsaking All Others is the sixth of eight cinematic collaborations between Crawford and Gable.
 
 ## Run
 
@@ -34,8 +220,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 110 |
-| Theatre | Times Square Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Times Square Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +248,15 @@ sources:
 | Susan Thomas | Barbara O'Neil |
 | The Reverend Duncan | Robert Hudson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,25 +276,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Arch Selwyn |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Edward Roberts |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Ever since Jeff Williams was a child, he has been in love with Mary Clay. Returning from Madrid, Spain, he wants to propose to her firsthand. However, he comes to a halt, as he finds out that she is being married to Dillon 'Dill' Todd the very next day. The three had been friends since childhood, but no one besides the butler realized Jeff's feelings. So instead, he wishes all the best for the couple.
+However, the next day, Dill doesn't show up to the altar, as it turns out that the night before the wedding, he ran off and married Connie Barnes, a woman with whom he had had an affair in Europe some months before. Mary quickly gets out of her wedding dress and projects strength instead of fainting.
+Although what Dill did to Mary was terrible, she still has a soft spot for him. Jeff and Mary are invited to a party at Dill and Connie's house, and the two decide to attend in order to cause some havoc and shock the newlywed couple. While the tension between Mary and Connie is palpable, Dill is shocked to see Mary. Dill and Mary share a romantic moment outside, and Connie awkwardly walks in on them. Jeff tries to smooth the situation over, but Connie remains furious.
+Later, Dill calls Mary and Jeff finds out they intend to see each other. Mary knows she should not go, but the two go up to Aunt Paula's country house in Phoenicia, New York. The two share a romantic day, and they profess their love for each other. Dill calls his butler to tell him to pick them up tomorrow morning, but Connie overhears and sets off for Phoenicia. Aunt Paula also realizes the two are at her house, and goes there with Jeff in order to prevent the scandal from getting worse. In fact, the night previously, Dill accidentally burned himself, and the two did not sleep together.
+As Connie arrives, Jeff and Mary pretend to be a couple, but Connie does not buy it. She wants to punish Dill for his perceived unfaithfulness, while Aunt Paula wants to avoid scandal. Connie accepts a lucrative settlement and leaves for Europe, thus leaving Dill free to marry Mary. Right before the ceremony, Jeff proclaims his love for Mary and tells her that he is leaving on a boat back to Spain. When the friend Shep, tells her the cornflowers sent to her last wedding were from Jeff and not Dill, Mary realizes she loves Jeff instead. She breaks off her marriage with Dill and joins Jeff on the boat—when Dill arrives at the wharf, the ship has already sailed.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Forsaking All Others](https://en.wikipedia.org/wiki/Forsaking_All_Others) (CC BY-SA).

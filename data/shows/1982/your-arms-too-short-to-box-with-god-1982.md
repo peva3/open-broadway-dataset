@@ -1,30 +1,323 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2895"
 title: "Your Arms Too Short to Box With God"
 slug: "your-arms-too-short-to-box-with-god-1982"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1982-09-09"
-closing_date: "1982-11-07"
-preview_date: null
-performances: 69
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Alvin Theatre"
-  city: "New York"
-  id: "6905"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1982-09-09"
+  closing: "1982-11-07"
+counts:
+  previews: null
+  performances: 69
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1982-09-09"
+      end: "1982-11-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Cynthia Henry"
+      person_id: "20205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dwayne Phelps"
+      person_id: "25963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Elijah Gill"
+      person_id: "29326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Elmore James"
+      person_id: "30179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jamil K Garland"
+      person_id: "52370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Janice Nunn Nelson"
+      person_id: "52996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Julius Richard Brown"
+      person_id: "61354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kiki Shepard"
+      person_id: "63769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "L Michael Gray"
+      person_id: "64370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leslie Hardesty Sisson"
+      person_id: "66696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Linda James"
+      person_id: "67770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marilynn Winbush"
+      person_id: "73893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nora Cole"
+      person_id: "85179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Patti LaBelle"
+      person_id: "87354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ralf Paul Haze"
+      person_id: "90990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rufus E Jackson"
+      person_id: "96843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Bobby Hill"
+      person_id: "103688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tommi Johnson"
+      person_id: "105702"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer/lyricist"
+      name: "Alex Bradford"
+      person_id: "2459"
+    - department: "music"
+      role: "orchestrator"
+      name: "H B Barnum"
+      person_id: "42510"
+    - department: "music"
+      role: "composer/lyricist (additional)"
+      name: "Micki Grant"
+      person_id: "79504"
+    - department: "music"
+      role: "composer (additional music)"
+      name: "Micki Grant"
+      person_id: "79504"
+    - department: "music"
+      role: "assistant conductor"
+      name: "\"Butch\" Robert Sam"
+      person_id: "93659"
+    - department: "direction"
+      role: "choreographer"
+      name: "Talley Beatty"
+      person_id: "102963"
+    - department: "design"
+      role: "sound designer"
+      name: "R Shepard"
+      person_id: "90750"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - department: "design"
+      role: "costume designer"
+      name: "William Schroder"
+      person_id: "111466"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (co-producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate producer"
+      name: "Jerry R Moore"
+      person_id: "55007"
+  crew:
+    - role: "stage manager"
+      name: "Jonathan Weiss"
+      person_id: "59220"
+    - role: "assistant stage manager"
+      name: "Leslie Hardesty Sisson"
+      person_id: "66696"
+    - role: "production stage manager"
+      name: "Robert Borod"
+      person_id: "93788"
+  orchestra:
+    - instrument: "trumpet and trombone"
+      performer: "Butch Ingram"
+      person_id: "13604"
+      chair: null
+    - instrument: "woodwinds"
+      performer: "James Ingram"
+      person_id: "51683"
+      chair: null
+    - instrument: "bass"
+      performer: "Jerry Beckles"
+      person_id: "54885"
+      chair: null
+    - instrument: "drums"
+      performer: "John Ingram"
+      person_id: "57780"
+      chair: null
+    - instrument: "percussion"
+      performer: "Juan J Gutierrez"
+      person_id: "60589"
+      chair: null
+    - instrument: "piano"
+      performer: "Michael Powell"
+      person_id: "79074"
+      chair: null
+    - instrument: "trumpet and flugelhorn"
+      performer: "Robert T Ingram"
+      person_id: "94867"
+      chair: null
+    - instrument: "guitar"
+      performer: "William Ingram"
+      person_id: "110897"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Your Arms Too Short to Box with God"
+  url: "https://en.wikipedia.org/wiki/Your_Arms_Too_Short_to_Box_with_God"
+  pageid: 7654559
+  match_score: 7
+  summary: "Your Arms Too Short to Box with God: A Soaring Celebration in Song and Dance is a Broadway musical based on the Biblical Book of Matthew, with music and lyrics by Alex Bradford and a book by Vinnette Carroll, who also directed. Micki Grant was credited for \"additional music and lyrics\".\nA 1980 revival was the Broadway debut of star Jennifer Holliday, then billed as Jennifer-Yvette Holliday."
+  plot: null
+  awards_text: "Delores Hall won the 1977 Tony Award for Best Featured Actress in a Musical. Carroll earned Tony nominations for Best Book of a Musical and Best Direction of a Musical, with Talley Beatty nominated for Best Choreography."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Your Arms Too Short to Box With God
 
 *Revival musical · opened 09 September 1982 at the Alvin Theatre, New York*
+
+## Summary
+
+Your Arms Too Short to Box with God: A Soaring Celebration in Song and Dance is a Broadway musical based on the Biblical Book of Matthew, with music and lyrics by Alex Bradford and a book by Vinnette Carroll, who also directed. Micki Grant was credited for "additional music and lyrics".
+A 1980 revival was the Broadway debut of star Jennifer Holliday, then billed as Jennifer-Yvette Holliday.
 
 ## Run
 
@@ -34,16 +327,44 @@ sources:
 | Previewed from | — |
 | Closed | 1982-11-07 |
 | Performances | 69 |
-| Theatre | Alvin Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Cynthia Henry, Dwayne Phelps, Elijah Gill, Elmore James, Jamil K Garland, Janice Nunn Nelson, Julius Richard Brown, Kiki Shepard, L Michael Gray, Leslie Hardesty Sisson, Linda James, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Marilynn Winbush, Nora Cole, Patti LaBelle, Ralf Paul Haze, Rufus E Jackson, The Bobby Hill, Tommi Johnson |
+| Performer | The Bobby Hill |
+| Performer | Tommi Johnson |
+| Performer | Cynthia Henry |
+| Performer | Dwayne Phelps |
+| Performer | Elijah Gill |
+| Performer | Elmore James |
+| Performer | Jamil K Garland |
+| Performer | Janice Nunn Nelson |
+| Performer | Julius Richard Brown |
+| Performer | Kiki Shepard |
+| Performer | L Michael Gray |
+| Performer | Leslie Hardesty Sisson |
+| Performer | Linda James |
+| Performer | Marilynn Winbush |
+| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | Nora Cole |
+| Performer | Patti LaBelle |
+| Performer | Ralf Paul Haze |
+| Performer | Rufus E Jackson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -113,16 +434,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Your Arms Too Short to Box with God](https://en.wikipedia.org/wiki/Your_Arms_Too_Short_to_Box_with_God) (CC BY-SA).

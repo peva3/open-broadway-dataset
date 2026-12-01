@@ -1,25 +1,241 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3186"
 title: "Andre Heller's Wonderhouse"
 slug: "andre-heller-s-wonderhouse-1991"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1991-10-20"
-closing_date: "1991-10-27"
-preview_date: null
-performances: 9
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1991-10-20"
+  closing: "1991-10-27"
+counts:
+  previews: null
+  performances: 9
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1991-10-20"
+      end: "1991-10-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Guest"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant to Milo & Roger"
+      performer: "Aroon Kalan"
+      person_id: "6768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Igor"
+      performer: "Billy Barty"
+      person_id: "11457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Carlo Olds"
+      person_id: "14484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Ezio Bedin"
+      person_id: "33113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Stagehand"
+      performer: "Gunilla Wingquist"
+      person_id: "42164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Marion Konyot"
+      person_id: "74111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Milo  Roger"
+      person_id: "80031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Omar Pasha"
+      person_id: "86066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olga"
+      performer: "Patty Maloney"
+      person_id: "87397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Prasanna Rao"
+      person_id: "90374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Robert Konyot"
+      person_id: "94357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Sadie Corré"
+      person_id: "97764"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "J Leonard Oxley"
+      person_id: "49592"
+    - department: "direction"
+      role: "assistant director"
+      name: "Ivana De Vert"
+      person_id: "49141"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "scenic designer"
+      name: "André Heller"
+      person_id: "4841"
+    - department: "design"
+      role: "logo designer"
+      name: "Monica Gilsing"
+      person_id: "81650"
+    - department: "design"
+      role: "costume designer"
+      name: "Susanne Schmoegner"
+      person_id: "102253"
+    - department: "design"
+      role: "sound designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+  producers:
+    - role: "producer (in association with)"
+      name: "Jean D Weill"
+      person_id: "53502"
+    - role: "producer"
+      name: "Mel Howard"
+      person_id: "78011"
+    - role: "executive producer"
+      name: "Norman E Rothstein"
+      person_id: "85396"
+  crew:
+    - role: "stage manager"
+      name: "Jack Gianino"
+      person_id: "50267"
+    - role: "production stage manager"
+      name: "Joe Lorden"
+      person_id: "56387"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1991-10-13"
+  last_week: "1991-10-27"
+  weeks: 3
+  total_gross: 96031
+  total_attendance: 5339
+  total_performances: 9
+  average_ticket: 17.99
+  average_capacity_pct: 23.6
+  best_week: "1991-10-20"
+  best_week_gross: 35777
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1991-10-13"
+      gross: 27462
+      attendance: 1390
+      capacity_pct: 29.3
+      performances: 0
+    - week: "1991-10-20"
+      gross: 35777
+      attendance: 2154
+      capacity_pct: 22.7
+      performances: 1
+    - week: "1991-10-27"
+      gross: 32792
+      attendance: 1795
+      capacity_pct: 18.92
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Andre Heller's Wonderhouse
@@ -34,20 +250,38 @@ sources:
 | Previewed from | — |
 | Closed | 1991-10-27 |
 | Performances | 9 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Assistant to Milo & Roger | Aroon Kalan |
-| Guest | Carlo Olds, Ezio Bedin, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Marion Konyot, Milo  Roger, Omar Pasha, Prasanna Rao, Robert Konyot, Sadie Corré |
+| Guest | Carlo Olds |
+| Guest | Ezio Bedin |
+| Guest | Marion Konyot |
+| Guest | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Guest | Milo  Roger |
+| Guest | Omar Pasha |
+| Guest | Prasanna Rao |
+| Guest | Robert Konyot |
+| Guest | Sadie Corré |
 | Igor | Billy Barty |
 | Olga | Patty Maloney |
 | The Stagehand | Gunilla Wingquist |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -91,6 +325,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Joe Lorden |
 | stage manager | Jack Gianino |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,17 +339,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Val Medina |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1991-10-13 |
+| Last report | 1991-10-27 |
+| Total gross | $96,031 |
+| Paid attendance | 5,339 |
+| Reported performances | 9 |
+| Average ticket | $17.99 |
+| Average capacity | 23.6% |
+| Best week | 1991-10-20 · $35,777 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

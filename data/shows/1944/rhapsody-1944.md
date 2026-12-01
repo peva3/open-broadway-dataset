@@ -1,25 +1,432 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2450"
 title: "Rhapsody"
 slug: "rhapsody-1944"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1944-11-22"
-closing_date: null
-preview_date: null
-performances: 13
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "New Century Theatre"
-  city: "New York"
-  id: "5223"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1944-11-22"
+  closing: null
+counts:
+  previews: null
+  performances: 13
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "New Century Theatre"
+      city: "New York"
+      start: "1944-11-22"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sonya"
+      performer: "Alexandra Denisova"
+      person_id: "2744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maywine Octette"
+      performer: "Angela Carabella"
+      person_id: "4943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Empress Maria Theresa"
+      performer: "Annamary Dickey"
+      person_id: "5765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Octette"
+      performer: "Barbara Jevne"
+      person_id: "8266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frau Tina Hugenhaugen"
+      performer: "Bertha Belmore"
+      person_id: "9963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rhapsody Double Quintett"
+      performer: "Bette Van"
+      person_id: "10426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rhapsody Double Quintett"
+      performer: "Betty Baker"
+      person_id: "10467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Octette"
+      performer: "Camille Fischelli"
+      person_id: "14081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Octette"
+      performer: "Carl Anders"
+      person_id: "14219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Cecille Mann"
+      person_id: "15680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Dorothy Scott"
+      person_id: "25385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Casanova"
+      performer: "Eddie Mayehoff"
+      person_id: "26783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rhapsody Double Quintett"
+      performer: "Ella Mayer"
+      person_id: "29859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maywine Octette"
+      performer: "Evelyn Keller"
+      person_id: "32916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Octette"
+      performer: "Gar Moore"
+      person_id: "37576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emperor Francis I"
+      performer: "George Young"
+      person_id: "39635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivan"
+      performer: "George Zoritch"
+      person_id: "39639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lili Hugenhausen"
+      performer: "Gloria Story"
+      person_id: "41141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maywine Octette"
+      performer: "Harry Ward"
+      person_id: "44496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Igor Storojeff"
+      person_id: "48110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Irene Larson"
+      person_id: "48490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Dandy"
+      performer: "\"ii\" Jerry Ross"
+      person_id: "55014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Joan Hansen"
+      person_id: "55920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lotzi Hugenhaugen"
+      performer: "John Cherry"
+      person_id: "57115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Eckert"
+      performer: "John Hamill"
+      person_id: "57645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maywine Octette"
+      performer: "John Henson"
+      person_id: "57705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Octette"
+      performer: "Lucille Shea"
+      person_id: "69951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greta"
+      performer: "Mildred Jocelyn"
+      person_id: "79788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Demi-Tasse"
+      performer: "Johnson"
+      person_id: "82317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Octette"
+      performer: "Muriel O'Malley"
+      person_id: "82974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rickshaw Man"
+      performer: "Nicolas Beriozoff"
+      person_id: "84757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maywine Octette"
+      performer: "Nina Allen"
+      person_id: "84895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ilse Bonen"
+      performer: "Patricia Bowman"
+      person_id: "86931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Patricia Sims"
+      person_id: "87114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain of the Palace Guard"
+      performer: "Randolph Symonette"
+      person_id: "91341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rhapsody Double Quintett"
+      performer: "Robert Kirland"
+      person_id: "94352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame Boticini"
+      performer: "Rosemarie Brancato"
+      person_id: "96263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maywine Octette"
+      performer: "Rudy Rudisill"
+      person_id: "96825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Octette"
+      performer: "SSgt Gordon Gaines"
+      person_id: "97718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Sally Sorvo"
+      person_id: "97987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maywine Octette"
+      performer: "Thomas LoMonaco"
+      person_id: "104611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Octette"
+      performer: "William Hearne"
+      person_id: "110835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Yvonne Tibor"
+      person_id: "112445"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Fritz Kreisler"
+      person_id: "37202"
+    - department: "music"
+      role: "musical director"
+      name: "Fritz Mahler"
+      person_id: "37206"
+    - department: "music"
+      role: "lyricist"
+      name: "John La Touche"
+      person_id: "57937"
+    - department: "music"
+      role: "music arranger"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "direction"
+      role: "director"
+      name: "David Lichine"
+      person_id: "21990"
+    - department: "design"
+      role: "costume designer"
+      name: "Frank Bevan"
+      person_id: "35223"
+    - department: "design"
+      role: "scenic designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "lighting designer"
+      name: "Stanley McCandless"
+      person_id: "100921"
+  producers:
+    - role: "producer"
+      name: "Blevins Davis"
+      person_id: "11894"
+    - role: "producer (in association with)"
+      name: "Lorraine Manville Dresselhuys"
+      person_id: "68748"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Rhapsody
@@ -34,8 +441,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 13 |
-| Theatre | New Century Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | New Century Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,8 +458,21 @@ sources:
 | Captain of the Palace Guard | Randolph Symonette |
 | Casanova | Eddie Mayehoff |
 | Charles Eckert | John Hamill |
-| Corps de Ballet | Cecille Mann, Dorothy Scott, Irene Larson, Joan Hansen, Patricia Sims, Sally Sorvo, Yvonne Tibor |
-| Court Octette | Barbara Jevne, Camille Fischelli, Carl Anders, Gar Moore, Lucille Shea, Muriel O'Malley, SSgt Gordon Gaines, William Hearne |
+| Corps de Ballet | Yvonne Tibor |
+| Corps de Ballet | Cecille Mann |
+| Corps de Ballet | Dorothy Scott |
+| Corps de Ballet | Irene Larson |
+| Corps de Ballet | Joan Hansen |
+| Corps de Ballet | Patricia Sims |
+| Corps de Ballet | Sally Sorvo |
+| Court Octette | William Hearne |
+| Court Octette | Camille Fischelli |
+| Court Octette | Carl Anders |
+| Court Octette | Gar Moore |
+| Court Octette | Lucille Shea |
+| Court Octette | Barbara Jevne |
+| Court Octette | Muriel O'Malley |
+| Court Octette | SSgt Gordon Gaines |
 | Demi-Tasse | Johnson |
 | Emperor Francis I | George Young |
 | Empress Maria Theresa | Annamary Dickey |
@@ -57,13 +483,26 @@ sources:
 | Lili Hugenhausen | Gloria Story |
 | Lotzi Hugenhaugen | John Cherry |
 | Madame Boticini | Rosemarie Brancato |
-| Maywine Octette | Angela Carabella, Evelyn Keller, Harry Ward, John Henson, Nina Allen, Rudy Rudisill, Thomas LoMonaco |
-| Rhapsody Double Quintett | Bette Van, Betty Baker, Ella Mayer, Robert Kirland |
+| Maywine Octette | Thomas LoMonaco |
+| Maywine Octette | Evelyn Keller |
+| Maywine Octette | Harry Ward |
+| Maywine Octette | Angela Carabella |
+| Maywine Octette | John Henson |
+| Maywine Octette | Nina Allen |
+| Maywine Octette | Rudy Rudisill |
+| Rhapsody Double Quintett | Bette Van |
+| Rhapsody Double Quintett | Betty Baker |
+| Rhapsody Double Quintett | Ella Mayer |
+| Rhapsody Double Quintett | Robert Kirland |
 | Rickshaw Man | Nicolas Beriozoff |
 | Sonya | Alexandra Denisova |
 | The Dandy | "ii" Jerry Ross |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -95,25 +534,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Blevins Davis |
 | producer (in association with) | Lorraine Manville Dresselhuys |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Arnold Sundgaard |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

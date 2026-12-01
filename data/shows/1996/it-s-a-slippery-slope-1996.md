@@ -1,25 +1,169 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323678"
 title: "It's a Slippery Slope"
 slug: "it-s-a-slippery-slope-1996"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1996-11-10"
-closing_date: "1997-01-06"
-preview_date: null
-performances: 17
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1996-11-10"
+  closing: "1997-01-06"
+counts:
+  previews: null
+  performances: 17
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "1996-11-10"
+      end: "1997-01-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Spalding Gray"
+      person_id: "100658"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "lct director of development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "lct director of marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "design"
+      role: "sound designer"
+      name: "Tony Meola"
+      person_id: "105935"
+  producers: []
+  crew:
+    - role: "lct production manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1996-11-03"
+  last_week: "1997-01-12"
+  weeks: 11
+  total_gross: 410047
+  total_attendance: 18091
+  total_performances: 17
+  average_ticket: 22.67
+  average_capacity_pct: 91.4
+  best_week: "1996-12-29"
+  best_week_gross: 52377
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1996-11-03"
+      gross: 14513
+      attendance: 749
+      capacity_pct: 72.16
+      performances: 0
+    - week: "1996-11-10"
+      gross: 23853
+      attendance: 1163
+      capacity_pct: 56.02
+      performances: 1
+    - week: "1996-11-17"
+      gross: 39142
+      attendance: 1885
+      capacity_pct: 90.8
+      performances: 2
+    - week: "1996-11-24"
+      gross: 28307
+      attendance: 1010
+      capacity_pct: 97.3
+      performances: 1
+    - week: "1996-12-01"
+      gross: 43481
+      attendance: 2045
+      capacity_pct: 98.51
+      performances: 2
+    - week: "1996-12-08"
+      gross: 41641
+      attendance: 2043
+      capacity_pct: 98.41
+      performances: 2
+    - week: "1996-12-15"
+      gross: 43826
+      attendance: 2047
+      capacity_pct: 98.6
+      performances: 2
+    - week: "1996-12-22"
+      gross: 47318
+      attendance: 2045
+      capacity_pct: 98.51
+      performances: 2
+    - week: "1996-12-29"
+      gross: 52377
+      attendance: 2045
+      capacity_pct: 98.51
+      performances: 2
+    - week: "1997-01-05"
+      gross: 51077
+      attendance: 2040
+      capacity_pct: 98.27
+      performances: 2
+    - week: "1997-01-12"
+      gross: 24512
+      attendance: 1019
+      capacity_pct: 98.17
+      performances: 1
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # It's a Slippery Slope
@@ -34,8 +178,14 @@ sources:
 | Previewed from | — |
 | Closed | 1997-01-06 |
 | Performances | 17 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +193,15 @@ sources:
 | --- | --- |
 | Performer | Spalding Gray |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -72,6 +230,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | lct production manager | Jeff Hamlin |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -80,17 +242,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Spalding Gray |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 1996-11-03 |
+| Last report | 1997-01-12 |
+| Total gross | $410,047 |
+| Paid attendance | 18,091 |
+| Reported performances | 17 |
+| Average ticket | $22.67 |
+| Average capacity | 91.4% |
+| Best week | 1996-12-29 · $52,377 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

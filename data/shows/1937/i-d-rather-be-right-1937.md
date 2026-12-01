@@ -1,30 +1,628 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5188"
 title: "I'd Rather Be Right"
 slug: "i-d-rather-be-right-1937"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1937-11-02"
-closing_date: "1938-07-09"
-preview_date: null
-performances: 290
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Alvin Theatre"
-  city: "New York"
-  id: "6905"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1937-11-02"
+  closing: "1938-07-09"
+counts:
+  previews: null
+  performances: 290
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1937-11-02"
+      end: "1938-07-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Al Atkins"
+      person_id: "1533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phil Barker"
+      performer: "Austin Marshall"
+      person_id: "7790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Austra Neiman"
+      person_id: "7812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Beau Tilden"
+      person_id: "8943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Betty Schlaffer"
+      person_id: "10802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Secretary of Labor"
+      performer: "Bijou Fernandez"
+      person_id: "11017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "Bob Spencer"
+      person_id: "12155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "Cecil Carey"
+      person_id: "15572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "Charles Bywater"
+      person_id: "16031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Charles McLoughlin"
+      person_id: "16731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Clarise Sitomer"
+      person_id: "18696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "David Allman"
+      person_id: "21490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Donald C Carter"
+      person_id: "24191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Dorothy Waller"
+      person_id: "25467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Best Man"
+      performer: "Edward Harrington"
+      person_id: "27953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Eleanor De Witt"
+      person_id: "29015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "Emily Stephenson"
+      person_id: "30789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "Erminie Randolph"
+      person_id: "31422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sistie"
+      performer: "Evelyn Mills"
+      person_id: "32956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Florenz Ames"
+      person_id: "34329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Fred Nay"
+      person_id: "36568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The President of the United States"
+      performer: "George M Cohan"
+      person_id: "39064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Georgette Lampsi"
+      person_id: "39676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Son, grown up"
+      performer: "Georgie Tapps"
+      person_id: "39817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "Geraldine Hamilton"
+      person_id: "39985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "Herbert Wood"
+      person_id: "46760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mother"
+      performer: "Irene McBride"
+      person_id: "48506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Minstrel"
+      performer: "Jack Barnes"
+      person_id: "50063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "Jack Kearney"
+      person_id: "50371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "Jack Leslie"
+      person_id: "50420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jack Mills"
+      person_id: "50506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat"
+      performer: "Jack Reynolds"
+      person_id: "50598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Photographer"
+      performer: "Jack Whitney"
+      person_id: "50750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "Jane Richardson"
+      person_id: "52728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Jay Hunter"
+      person_id: "53290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Jeanette Bradley"
+      person_id: "53861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Jeanette Lee"
+      person_id: "53890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Joe Verdi"
+      person_id: "56531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Chief Justice"
+      performer: "John Cherry"
+      person_id: "57115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "John Fulco"
+      person_id: "57499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "John McQuade"
+      person_id: "58133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Butler"
+      performer: "\"i\" Joseph Allen"
+      person_id: "59384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "Joseph Granville"
+      person_id: "59627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony"
+      performer: "Joseph Macaulay"
+      person_id: "59801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joy Hodges"
+      person_id: "60450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Kate Frederic"
+      person_id: "62034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kate Friedlich"
+      person_id: "62036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "Len Frank"
+      person_id: "65924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Lili Mann"
+      person_id: "67225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "Linda Kellogg"
+      person_id: "67774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Son's Girl"
+      performer: "Margaret Sande"
+      person_id: "72639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The President's Mother"
+      performer: "Marie Louise Dana"
+      person_id: "73578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "Marie Nash"
+      person_id: "73622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Secretary of State"
+      performer: "Marion Green"
+      person_id: "74071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Martin Fair"
+      person_id: "75248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "Mary Jane Walsh"
+      person_id: "75910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "Norman Van Emburgh"
+      person_id: "85514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Patsy Schenk"
+      person_id: "87324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Paul Parks"
+      person_id: "87896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "President's Secretary"
+      performer: "Ralph Glover"
+      person_id: "91069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Secretary of Agriculture"
+      performer: "Robert Bleck"
+      person_id: "93780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Robert Howard"
+      person_id: "94267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Less"
+      person_id: "94414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "Ruth Clayton"
+      person_id: "97101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Ruth Gormley"
+      person_id: "97179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat"
+      performer: "Sol Black"
+      person_id: "100457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Secretary of the Treasury"
+      performer: "Taylor Holmes"
+      person_id: "103138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Tina Rigat"
+      person_id: "105145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Velma Lord"
+      person_id: "106790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Girl"
+      performer: "Virginia Berger"
+      person_id: "107795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buzzie"
+      performer: "Warren Mills"
+      person_id: "109535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Boy"
+      performer: "William Marel"
+      person_id: "111123"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "David Allman"
+      person_id: "21490"
+    - department: "direction"
+      role: "choreographer"
+      name: "Charles Weidman"
+      person_id: "17134"
+    - department: "direction"
+      role: "director (book staging)"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "design"
+      role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers:
+    - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "I'd Rather Be Right"
+  url: "https://en.wikipedia.org/wiki/I%27d_Rather_Be_Right"
+  pageid: 53979
+  match_score: 6
+  summary: "I'd Rather Be Right is a 1937 musical with a book by Moss Hart and George S. Kaufman, lyrics by Lorenz Hart, and music by Richard Rodgers.  The story is a Depression-era political satire set in New York City about Washington politics and political figures such as President Franklin D. Roosevelt. The plot centers on Peggy Jones (Joy Hodges) and her boyfriend Phil (Austin Marshall), who needs a raise in order for them to get married. The President steps in and solves their dilemma."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # I'd Rather Be Right
 
 *Original musical · opened 02 November 1937 at the Alvin Theatre, New York*
+
+## Summary
+
+I'd Rather Be Right is a 1937 musical with a book by Moss Hart and George S. Kaufman, lyrics by Lorenz Hart, and music by Richard Rodgers.  The story is a Depression-era political satire set in New York City about Washington politics and political figures such as President Franklin D. Roosevelt. The plot centers on Peggy Jones (Joy Hodges) and her boyfriend Phil (Austin Marshall), who needs a raise in order for them to get married. The President steps in and solves their dilemma.
 
 ## Run
 
@@ -34,8 +632,14 @@ sources:
 | Previewed from | — |
 | Closed | 1938-07-09 |
 | Performances | 290 |
-| Theatre | Alvin Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,17 +647,63 @@ sources:
 | --- | --- |
 | A Butler | "i" Joseph Allen |
 | A Photographer | Jack Whitney |
-| Acrobat | Jack Reynolds, Sol Black |
+| Acrobat | Sol Black |
+| Acrobat | Jack Reynolds |
 | Best Man | Edward Harrington |
 | Buzzie | Warren Mills |
-| Dancing Boy | Beau Tilden, Donald C Carter, Fred Nay, Jay Hunter, Martin Fair, Robert Howard |
-| Dancing Girl | Austra Neiman, Betty Schlaffer, Clarise Sitomer, Dorothy Waller, Eleanor De Witt, Georgette Lampsi, Jeanette Bradley, Jeanette Lee, Kate Frederic, Lili Mann, Patsy Schenk, Ruth Gormley, Tina Rigat, Velma Lord |
+| Dancing Boy | Donald C Carter |
+| Dancing Boy | Fred Nay |
+| Dancing Boy | Jay Hunter |
+| Dancing Boy | Martin Fair |
+| Dancing Boy | Beau Tilden |
+| Dancing Boy | Robert Howard |
+| Dancing Girl | Tina Rigat |
+| Dancing Girl | Velma Lord |
+| Dancing Girl | Betty Schlaffer |
+| Dancing Girl | Clarise Sitomer |
+| Dancing Girl | Dorothy Waller |
+| Dancing Girl | Eleanor De Witt |
+| Dancing Girl | Georgette Lampsi |
+| Dancing Girl | Jeanette Bradley |
+| Dancing Girl | Jeanette Lee |
+| Dancing Girl | Kate Frederic |
+| Dancing Girl | Lili Mann |
+| Dancing Girl | Austra Neiman |
+| Dancing Girl | Patsy Schenk |
+| Dancing Girl | Ruth Gormley |
 | Joe | Joe Verdi |
-| Performer | Al Atkins, Charles McLoughlin, David Allman, Florenz Ames, Jack Mills, Joy Hodges, Kate Friedlich, Paul Parks, Robert Less |
+| Performer | Al Atkins |
+| Performer | Charles McLoughlin |
+| Performer | David Allman |
+| Performer | Florenz Ames |
+| Performer | Jack Mills |
+| Performer | Joy Hodges |
+| Performer | Kate Friedlich |
+| Performer | Paul Parks |
+| Performer | Robert Less |
 | Phil Barker | Austin Marshall |
 | President's Secretary | Ralph Glover |
-| Singing Boy | Bob Spencer, Charles Bywater, Herbert Wood, Jack Kearney, Jack Leslie, John Fulco, John McQuade, Joseph Granville, Len Frank, Norman Van Emburgh, William Marel |
-| Singing Girl | Cecil Carey, Emily Stephenson, Erminie Randolph, Geraldine Hamilton, Jane Richardson, Linda Kellogg, Marie Nash, Mary Jane Walsh, Ruth Clayton, Virginia Berger |
+| Singing Boy | William Marel |
+| Singing Boy | Bob Spencer |
+| Singing Boy | Charles Bywater |
+| Singing Boy | Herbert Wood |
+| Singing Boy | Jack Kearney |
+| Singing Boy | Jack Leslie |
+| Singing Boy | John Fulco |
+| Singing Boy | John McQuade |
+| Singing Boy | Joseph Granville |
+| Singing Boy | Len Frank |
+| Singing Boy | Norman Van Emburgh |
+| Singing Girl | Virginia Berger |
+| Singing Girl | Cecil Carey |
+| Singing Girl | Emily Stephenson |
+| Singing Girl | Erminie Randolph |
+| Singing Girl | Geraldine Hamilton |
+| Singing Girl | Jane Richardson |
+| Singing Girl | Linda Kellogg |
+| Singing Girl | Marie Nash |
+| Singing Girl | Mary Jane Walsh |
+| Singing Girl | Ruth Clayton |
 | Sistie | Evelyn Mills |
 | Son's Girl | Margaret Sande |
 | The Chief Justice | John Cherry |
@@ -68,7 +718,11 @@ sources:
 | The Son, grown up | Georgie Tapps |
 | Tony | Joseph Macaulay |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -95,6 +749,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Sam H Harris |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -102,18 +764,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | George S Kaufman |
 | costumes | Irene Sharaff |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [I'd Rather Be Right](https://en.wikipedia.org/wiki/I%27d_Rather_Be_Right) (CC BY-SA).

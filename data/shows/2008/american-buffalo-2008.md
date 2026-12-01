@@ -1,30 +1,217 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311722"
 title: "American Buffalo"
 slug: "american-buffalo-2008"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2008-11-17"
-closing_date: "2008-11-23"
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2008-11-17"
+  closing: "2008-11-23"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "2008-11-17"
+      end: "2008-11-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Walter Cole"
+      performer: "Antonio Edwards Suarez"
+      person_id: "6363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donny Dubrow"
+      performer: "Cedric the Entertainer"
+      person_id: "15692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby"
+      performer: "Dane DeHaan"
+      person_id: "20836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby"
+      performer: "Haley Joel Osment"
+      person_id: "42967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Cole"
+      performer: "John Leguizamo"
+      person_id: "57967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donny Dubrow"
+      performer: "Michael Leon Wooley"
+      person_id: "79315"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "fight director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "director"
+      name: "Robert Falls"
+      person_id: "94085"
+    - department: "direction"
+      role: "assistant director"
+      name: "Stephanie Yankwitt"
+      person_id: "101181"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Jennifer Schriever"
+      person_id: "54603"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Jenny Sawyers"
+      person_id: "54673"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "costume designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Yoki Lai"
+      person_id: "112282"
+  producers:
+    - role: "producer"
+      name: "Ken Wydro"
+      person_id: "63251"
+    - role: "associate producer"
+      name: "Kenneth Teaton"
+      person_id: "63456"
+    - role: "producer (in association with)"
+      name: "Norton Herrick"
+      person_id: "85547"
+  crew:
+    - role: "stage manager"
+      name: "Denise Yaney"
+      person_id: "22988"
+    - role: "production stage manager"
+      name: "\"i\" Robert Bennett"
+      person_id: "93760"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2008-11-02"
+  last_week: "2008-11-23"
+  weeks: 4
+  total_gross: 739550
+  total_attendance: 14607
+  total_performances: 8
+  average_ticket: 50.63
+  average_capacity_pct: 52.2
+  best_week: "2008-11-16"
+  best_week_gross: 207203
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2008-11-02"
+      gross: 124431
+      attendance: 2382
+      capacity_pct: 58.5
+      performances: 0
+    - week: "2008-11-09"
+      gross: 205474
+      attendance: 4129
+      capacity_pct: 50.7
+      performances: 0
+    - week: "2008-11-16"
+      gross: 207203
+      attendance: 4211
+      capacity_pct: 51.71
+      performances: 0
+    - week: "2008-11-23"
+      gross: 202442
+      attendance: 3885
+      capacity_pct: 47.7
+      performances: 8
+wikipedia:
+  title: "American Buffalo (play)"
+  url: "https://en.wikipedia.org/wiki/American_Buffalo_%28play%29"
+  pageid: 2022490
+  match_score: 11
+  summary: "American Buffalo is a 1975 play by American playwright David Mamet that had its premiere in a showcase production at the Goodman Theatre, Chicago. After two additional showcase productions, it opened on Broadway in 1977."
+  plot: "Act I takes place at about 11 a.m. Don, who owns the junk shop where the entire play takes place, has sold a buffalo nickel to a customer for $90 but now suspects it is worth considerably more. He and his young gofer, Bob (sometimes called Bobby), plan to steal the coin back. Bob has been keeping watch on the customer's house and reports that he has left for the weekend with a suitcase. Teach, a poker buddy of Don's, arrives and learns of the scheme. He persuades Don that Bob is too inexperienced and untrustworthy for the burglary, and proposes himself as Bob's replacement. Teach suggests they steal the whole coin collection and more. Don insists on their poker buddy Fletcher going with Teach. Teach continues to argue that he can do the job without Fletcher.\nAct II takes place a little before midnight on the same day. Teach and Don make final preparations for the burglary while waiting for Fletcher, who is late. Teach tells Don that Fletcher is a liar and a cheater at cards, and prepares to go commit the burglary on his own. Don tries to persuade him not to take his gun with him when Bob appears at the store. He attempts to sell Don a buffalo nickel, similar to the one Don had sold the customer. When asked where he got the coin, Bob is evasive. Teach suspects that Bob and Fletcher have organized and completed their own burglary behind Don and Teach's backs. He asks Bob where Fletcher is. Bob tells him that Fletcher was mugged by \"some Mexicans\" and is in a hospital, but when Don calls the hospital, they have no record of his admission. Bob claims that he must have been mistaken about the name of the hospital, but the suspicious Teach strikes him on the head with a metal object. Another friend calls, corroborating Bob's story and naming the correct hospital. Don calls the hospital and confirms that Fletcher has been admitted with a broken jaw. Bob confesses that he made up the story about the customer leaving with a suitcase, and that he bought the second nickel from a coin dealer in order to make up with Don for his failure to keep tabs on the customer. Don admonishes Teach for wounding Bob and orders him to get his car so they can take him to the hospital."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # American Buffalo
 
 *Revival play · opened 17 November 2008 at the Belasco Theatre, New York*
+
+## Summary
+
+American Buffalo is a 1975 play by American playwright David Mamet that had its premiere in a showcase production at the Goodman Theatre, Chicago. After two additional showcase productions, it opened on Broadway in 1977.
 
 ## Run
 
@@ -34,18 +221,35 @@ sources:
 | Previewed from | — |
 | Closed | 2008-11-23 |
 | Performances | 8 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Bobby | Dane DeHaan, Haley Joel Osment |
-| Donny Dubrow | Cedric the Entertainer, Michael Leon Wooley |
-| Walter Cole | Antonio Edwards Suarez, John Leguizamo |
+| Bobby | Dane DeHaan |
+| Bobby | Haley Joel Osment |
+| Donny Dubrow | Cedric the Entertainer |
+| Donny Dubrow | Michael Leon Wooley |
+| Walter Cole | John Leguizamo |
+| Walter Cole | Antonio Edwards Suarez |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,6 +291,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | "i" Robert Bennett |
 | stage manager | Denise Yaney |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -96,17 +304,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 4 |
+| First report | 2008-11-02 |
+| Last report | 2008-11-23 |
+| Total gross | $739,550 |
+| Paid attendance | 14,607 |
+| Reported performances | 8 |
+| Average ticket | $50.63 |
+| Average capacity | 52.2% |
+| Best week | 2008-11-16 · $207,203 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act I takes place at about 11 a.m. Don, who owns the junk shop where the entire play takes place, has sold a buffalo nickel to a customer for $90 but now suspects it is worth considerably more. He and his young gofer, Bob (sometimes called Bobby), plan to steal the coin back. Bob has been keeping watch on the customer's house and reports that he has left for the weekend with a suitcase. Teach, a poker buddy of Don's, arrives and learns of the scheme. He persuades Don that Bob is too inexperienced and untrustworthy for the burglary, and proposes himself as Bob's replacement. Teach suggests they steal the whole coin collection and more. Don insists on their poker buddy Fletcher going with Teach. Teach continues to argue that he can do the job without Fletcher.
+Act II takes place a little before midnight on the same day. Teach and Don make final preparations for the burglary while waiting for Fletcher, who is late. Teach tells Don that Fletcher is a liar and a cheater at cards, and prepares to go commit the burglary on his own. Don tries to persuade him not to take his gun with him when Bob appears at the store. He attempts to sell Don a buffalo nickel, similar to the one Don had sold the customer. When asked where he got the coin, Bob is evasive. Teach suspects that Bob and Fletcher have organized and completed their own burglary behind Don and Teach's backs. He asks Bob where Fletcher is. Bob tells him that Fletcher was mugged by "some Mexicans" and is in a hospital, but when Don calls the hospital, they have no record of his admission. Bob claims that he must have been mistaken about the name of the hospital, but the suspicious Teach strikes him on the head with a metal object. Another friend calls, corroborating Bob's story and naming the correct hospital. Don calls the hospital and confirms that Fletcher has been admitted with a broken jaw. Bob confesses that he made up the story about the customer leaving with a suitcase, and that he bought the second nickel from a coin dealer in order to make up with Don for his failure to keep tabs on the customer. Don admonishes Teach for wounding Bob and orders him to get his car so they can take him to the hospital.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [American Buffalo (play)](https://en.wikipedia.org/wiki/American_Buffalo_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

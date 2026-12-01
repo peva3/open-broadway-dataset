@@ -1,25 +1,173 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320643"
 title: "The Old Foolishness"
 slug: "the-old-foolishness-1940"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1940-12-20"
-closing_date: "1940-12-21"
-preview_date: null
-performances: 3
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Windsor Theatre"
-  city: "New York"
-  id: "7095"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1940-12-20"
+  closing: "1940-12-21"
+counts:
+  previews: null
+  performances: 3
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Windsor Theatre"
+      city: "New York"
+      start: "1940-12-20"
+      end: "1940-12-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Dorian (Ole' Contrairy)"
+      performer: "Grace Francis Findlay"
+      person_id: "41506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosemaryanne Fitzfagen"
+      performer: "Guerita Donnelly"
+      person_id: "42143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phelim Fitzfagan"
+      performer: "Laurence O'Brien"
+      person_id: "65134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Sheeran"
+      performer: "Margery Maude"
+      person_id: "72782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "Roy Roberts"
+      person_id: "96616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maeve McHugh"
+      performer: "Sally O'Neill"
+      person_id: "97968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francis"
+      performer: "Sean Dillon"
+      person_id: "99124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Canon"
+      performer: "St Clair Bayfield"
+      person_id: "100724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike"
+      performer: "Vincent J Donehue"
+      person_id: "107437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dan Dorian"
+      performer: "Walter Burke"
+      person_id: "108960"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Rachel Crothers"
+      person_id: "90835"
+    - department: "design"
+      role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers:
+    - role: "producer"
+      name: "John Golden"
+      person_id: "57569"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Old Foolishness
@@ -34,8 +182,14 @@ sources:
 | Previewed from | — |
 | Closed | 1940-12-21 |
 | Performances | 3 |
-| Theatre | Windsor Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Windsor Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +206,15 @@ sources:
 | Rosemaryanne Fitzfagen | Guerita Donnelly |
 | The Canon | St Clair Bayfield |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -72,24 +234,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | John Golden |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Paul Vincent Carroll |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,26 +1,438 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3143"
 title: "Allah Be Praised!"
 slug: "allah-be-praised-1944"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1944-04-20"
-closing_date: "1944-05-06"
-preview_date: null
-performances: 20
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Adelphi Theatre"
-  city: "London"
-  id: "5006"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1944-04-20"
+  closing: "1944-05-06"
+counts:
+  previews: null
+  performances: 20
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Adelphi Theatre"
+        city: "London"
+        start: "1944-04-20"
+        end: "1944-05-06"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Trainee"
+      performer: "Alice Anthony"
+      person_id: "3131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tubaga"
+      performer: "Anita Alvarez"
+      person_id: "5076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trainee"
+      performer: "Barbara Neal"
+      person_id: "8337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beatrice"
+      performer: "Beatrice Kraft"
+      person_id: "8820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trainee"
+      performer: "Dorothy Bird"
+      person_id: "24881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rex O'Carroll"
+      performer: "Edward Roecker"
+      person_id: "28255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Eleanor Hall"
+      person_id: "29064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evelyne"
+      performer: "Eveleyne Kraft"
+      person_id: "32792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Forrest Bonshire"
+      person_id: "34431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trainee"
+      performer: "Gloria Crystal"
+      person_id: "41043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trainee"
+      performer: "Grace Crystal"
+      person_id: "41455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trainee"
+      performer: "Hazel Roy"
+      person_id: "44804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matron"
+      performer: "Helen Bennett"
+      person_id: "45003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trainee"
+      performer: "Ila Marie Wilson"
+      person_id: "48118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "JC McCord"
+      person_id: "49876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caswell"
+      performer: "Jack Albertson"
+      person_id: "50041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Jack Baker"
+      person_id: "50059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Jack Nagle"
+      person_id: "50524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mimi McSlump"
+      performer: "Jayne Manners"
+      person_id: "53389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Youssouf"
+      performer: "Joey Faye"
+      person_id: "56655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emir"
+      performer: "John Hoysradt"
+      person_id: "57760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Johnny Oberon"
+      person_id: "58966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paula"
+      performer: "Lee Joyce"
+      person_id: "65636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Louise Jarvis"
+      person_id: "69499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trainee"
+      performer: "Marge Ellis"
+      person_id: "72751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dulcy Robot"
+      performer: "Margie Jackson"
+      person_id: "72826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trainee"
+      performer: "Mari Lynn"
+      person_id: "73043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carol O'Carroll"
+      performer: "Mary Jane Walsh"
+      person_id: "75910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trainee"
+      performer: "Mary McDonnell"
+      person_id: "76085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zarah"
+      performer: "Milada Mladova"
+      person_id: "79679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Mischa Pompianov"
+      person_id: "80464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trainee"
+      performer: "Muriel Bruenig"
+      person_id: "82904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trainee"
+      performer: "Natalie Wynn"
+      person_id: "83864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trainee"
+      performer: "Olga Suarez"
+      person_id: "85802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcia Mason Moore"
+      performer: "Patricia Morison"
+      person_id: "87062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trainee"
+      performer: "Patricia Welles"
+      person_id: "87123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nij O'Carroll"
+      performer: "Pittman Corry"
+      person_id: "90240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Ray Arnett"
+      person_id: "91465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Remi Martel"
+      person_id: "92102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk"
+      performer: "Sheila Bond"
+      person_id: "99615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abdul"
+      performer: "Sid Stone"
+      person_id: "100046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Trainee"
+      performer: "Susan Scott"
+      person_id: "102185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Tom Powers"
+      person_id: "105570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "William Lundy"
+      person_id: "111100"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "bookwriter/lyricist"
+      name: "George Marion Jr."
+      person_id: "39092"
+    - department: "music"
+      role: "conductor"
+      name: "Ving Merlin"
+      person_id: "107503"
+    - department: "direction"
+      role: "choreographer"
+      name: "Jack Cole"
+      person_id: "50150"
+    - department: "direction"
+      role: "director"
+      name: "Jack Small"
+      person_id: "50659"
+    - department: "design"
+      role: "lighting designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "costume designer"
+      name: "Miles White"
+      person_id: "79944"
+  producers:
+    - role: "producer"
+      name: "Alfred Bloomingdale"
+      person_id: "2876"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Allah Be Praised!
@@ -35,8 +447,18 @@ sources:
 | Previewed from | — |
 | Closed | 1944-05-06 |
 | Performances | 20 |
-| Theatre | Adelphi Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Adelphi Theatre | London | 1944-04-20 | 1944-05-06 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -50,20 +472,48 @@ sources:
 | Dulcy Robot | Margie Jackson |
 | Emir | John Hoysradt |
 | Evelyne | Eveleyne Kraft |
-| Girl | Eleanor Hall, Louise Jarvis |
+| Girl | Eleanor Hall |
+| Girl | Louise Jarvis |
 | Marcia Mason Moore | Patricia Morison |
 | Matron | Helen Bennett |
 | Mimi McSlump | Jayne Manners |
 | Nij O'Carroll | Pittman Corry |
 | Paula | Lee Joyce |
-| Photographer | Forrest Bonshire, JC McCord, Jack Baker, Jack Nagle, Johnny Oberon, Mischa Pompianov, Ray Arnett, Remi Martel, Tom Powers, William Lundy |
+| Photographer | Tom Powers |
+| Photographer | William Lundy |
+| Photographer | Forrest Bonshire |
+| Photographer | JC McCord |
+| Photographer | Jack Baker |
+| Photographer | Jack Nagle |
+| Photographer | Johnny Oberon |
+| Photographer | Mischa Pompianov |
+| Photographer | Ray Arnett |
+| Photographer | Remi Martel |
 | Rex O'Carroll | Edward Roecker |
-| Trainee | Alice Anthony, Barbara Neal, Dorothy Bird, Gloria Crystal, Grace Crystal, Hazel Roy, Ila Marie Wilson, Marge Ellis, Mari Lynn, Mary McDonnell, Muriel Bruenig, Natalie Wynn, Olga Suarez, Patricia Welles, Susan Scott |
+| Trainee | Susan Scott |
+| Trainee | Dorothy Bird |
+| Trainee | Alice Anthony |
+| Trainee | Gloria Crystal |
+| Trainee | Grace Crystal |
+| Trainee | Hazel Roy |
+| Trainee | Ila Marie Wilson |
+| Trainee | Marge Ellis |
+| Trainee | Mari Lynn |
+| Trainee | Mary McDonnell |
+| Trainee | Muriel Bruenig |
+| Trainee | Barbara Neal |
+| Trainee | Natalie Wynn |
+| Trainee | Olga Suarez |
+| Trainee | Patricia Welles |
 | Tubaga | Anita Alvarez |
 | Youssouf | Joey Faye |
 | Zarah | Milada Mladova |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -94,19 +544,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Alfred Bloomingdale |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Listed theatre is in London, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

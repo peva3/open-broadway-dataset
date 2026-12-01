@@ -1,25 +1,136 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3927"
 title: "Charles Aznavour"
 slug: "charles-aznavour-1970"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1970-02-03"
-closing_date: "1970-02-28"
-preview_date: null
-performances: 23
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1970-02-03"
+  closing: "1970-02-28"
+counts:
+  previews: null
+  performances: 23
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1970-02-03"
+      end: "1970-02-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Charles Aznavour"
+      person_id: "15919"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Henri Byrs"
+      person_id: "45895"
+    - department: "music"
+      role: "composer (additional music)"
+      name: "J Plante"
+      person_id: "49693"
+  producers:
+    - role: "producer (in association with)"
+      name: "Albert I Fill"
+      person_id: "2117"
+    - role: "producer"
+      name: "Norman Twain"
+      person_id: "85512"
+  crew: []
+  orchestra:
+    - instrument: "trumpet and fleugelhorn"
+      performer: "Alan Rubin"
+      person_id: "1920"
+      chair: null
+    - instrument: "drums"
+      performer: "Allan Schwartzberg"
+      person_id: "3710"
+      chair: null
+    - instrument: "trombone"
+      performer: "Harry Di Vito"
+      person_id: "43909"
+      chair: null
+    - instrument: "fender bass"
+      performer: "Herb Bushler"
+      person_id: "46483"
+      chair: null
+    - instrument: "tenor sax and flute"
+      performer: "Lewis Trabackin"
+      person_id: "67067"
+      chair: null
+    - instrument: "guitar"
+      performer: "Robert Mann"
+      person_id: "94488"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Charles Aznavour
@@ -34,8 +145,14 @@ sources:
 | Previewed from | — |
 | Closed | 1970-02-28 |
 | Performances | 23 |
-| Theatre | Music Box Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +160,11 @@ sources:
 | --- | --- |
 | Performer | Charles Aznavour |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -51,6 +172,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | composer (additional music) | J Plante |
 | conductor | Henri Byrs |
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -61,6 +190,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general press representative | Les Schecter |
 | producer | Norman Twain |
 | producer (in association with) | Albert I Fill |
+
+## Stage Crew
+
+No stage crew credits recorded.
 
 ## Orchestra
 
@@ -80,17 +213,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | music contractor | Herbert Harris |
 | production supervisor | Leon Sanossian |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,227 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322950"
 title: "Nude With Violin"
 slug: "nude-with-violin-1957"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1957-11-14"
-closing_date: "1958-02-08"
-preview_date: null
-performances: 80
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1957-11-14"
+  closing: "1958-02-08"
+counts:
+  previews: null
+  performances: 80
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1957-11-14"
+      end: "1958-02-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jane"
+      performer: "Angela Thornton"
+      person_id: "4992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lauderdale"
+      performer: "Bobby Alford"
+      person_id: "12238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Obadiah Lewellyn"
+      performer: "Corey Devlin"
+      person_id: "19744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pamela"
+      performer: "Iola Lynn"
+      person_id: "48319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colin"
+      performer: "John Ainsworth"
+      person_id: "56748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isobel Sorodin"
+      performer: "Joyce Carey"
+      person_id: "60492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anya Pavlikov"
+      performer: "Luba Malina"
+      person_id: "69720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cherry-May Waterton"
+      performer: "Mona Washbourne"
+      person_id: "81630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacob Friedland"
+      performer: "Morris Carnovsky"
+      person_id: "81845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sebastien"
+      performer: "Noel Coward"
+      person_id: "85087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fabrice"
+      performer: "Robert Thurston"
+      person_id: "94898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "Robert Wark"
+      person_id: "94962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie-Celeste"
+      performer: "Therese Quadri"
+      person_id: "104286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clinton Preminger, Junior"
+      performer: "William Traylor"
+      person_id: "111620"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "design"
+      role: "costume designer"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "production designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+  producers:
+    - role: "producer"
+      name: "Charles Russell"
+      person_id: "16923"
+  crew:
+    - role: "assistant stage manager"
+      name: "John Dutra"
+      person_id: "57333"
+    - role: "production stage manager"
+      name: "Keene Curtis"
+      person_id: "62943"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Nude with Violin"
+  url: "https://en.wikipedia.org/wiki/Nude_with_Violin"
+  pageid: 7482693
+  match_score: 9
+  summary: "Nude with Violin is a play in three acts (later revised into two acts) by Noël Coward. A light comedy of manners, the play is a satire on \"Modern Art\", criticism, artistic pretension and the value placed on art. It is set in Paris in 1956 and portrays the effect on the family and associates of a famous artist when it is revealed after his death that he painted none of the pictures signed by him and sold for large sums. The action is mostly under the discreet control of the artist's valet, Sebastien, who manipulates events to bring about a happy ending for all the characters.\nIts original London production, opening on 7 November 1956, was successful, running for more than a year, starring, successively, John Gielgud, Michael Wilding and Robert Helpmann. Coward played the lead role in the Broadway production in 1957. The play has rarely been professionally revived."
+  plot: "The play was originally in three acts, with one scene in the first and two in the second and third. By the time of the London opening Coward had regrouped it into two acts, of two and three scenes. The play is set throughout in the studio of the late Paul Sorodin, in Paris in 1954. The studio is large and luxuriously furnished, but shows no evidence of Sorodin's own work."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Nude With Violin
 
 *Original play · opened 14 November 1957 at the Belasco Theatre, New York*
+
+## Summary
+
+Nude with Violin is a play in three acts (later revised into two acts) by Noël Coward. A light comedy of manners, the play is a satire on "Modern Art", criticism, artistic pretension and the value placed on art. It is set in Paris in 1956 and portrays the effect on the family and associates of a famous artist when it is revealed after his death that he painted none of the pictures signed by him and sold for large sums. The action is mostly under the discreet control of the artist's valet, Sebastien, who manipulates events to bring about a happy ending for all the characters.
+Its original London production, opening on 7 November 1956, was successful, running for more than a year, starring, successively, John Gielgud, Michael Wilding and Robert Helpmann. Coward played the lead role in the Broadway production in 1957. The play has rarely been professionally revived.
 
 ## Run
 
@@ -34,8 +231,14 @@ sources:
 | Previewed from | — |
 | Closed | 1958-02-08 |
 | Performances | 80 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +259,15 @@ sources:
 | Pamela | Iola Lynn |
 | Sebastien | Noel Coward |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -88,6 +299,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | John Dutra |
 | production stage manager | Keene Curtis |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,17 +313,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production associate | George Hamlin |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play was originally in three acts, with one scene in the first and two in the second and third. By the time of the London opening Coward had regrouped it into two acts, of two and three scenes. The play is set throughout in the studio of the late Paul Sorodin, in Paris in 1954. The studio is large and luxuriously furnished, but shows no evidence of Sorodin's own work.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Nude with Violin](https://en.wikipedia.org/wiki/Nude_with_Violin) (CC BY-SA).

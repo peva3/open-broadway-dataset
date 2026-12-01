@@ -1,30 +1,245 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323396"
 title: "Whose Life is it Anyway?"
 slug: "whose-life-is-it-anyway-1979"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1979-04-17"
-closing_date: "1979-10-27"
-preview_date: null
-performances: 223
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Trafalgar Theatre"
-  city: "New York"
-  id: "7048"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1979-04-17"
+  closing: "1979-10-27"
+counts:
+  previews: null
+  performances: 223
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Trafalgar Theatre"
+      city: "New York"
+      start: "1979-04-17"
+      end: "1979-10-27"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Sister Anderson"
+      performer: "Beverly May"
+      person_id: "10947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Scott"
+      performer: "Catherine Gaffigan"
+      person_id: "15373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John"
+      performer: "Damien Leake"
+      person_id: "20584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kay Sadler"
+      performer: "Dianne Trulock"
+      person_id: "23429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Paul Travers"
+      performer: "Edmond Genest"
+      person_id: "27253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Scott"
+      performer: "Jean Marsh"
+      person_id: "53650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philip Hill"
+      performer: "Kenneth Welsh"
+      person_id: "63475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Paul Travers"
+      performer: "Peter McRobbie"
+      person_id: "89334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Emerson"
+      performer: "Philip Bosco"
+      person_id: "89670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kay Sadler"
+      performer: "Pippa Pearthree"
+      person_id: "90233"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew Eden"
+      performer: "Richard DeFabees"
+      person_id: "92652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Kershaw"
+      performer: "Russell Leib"
+      person_id: "96971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ken Harrison"
+      performer: "Tom Conti"
+      person_id: "105337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Boyle"
+      performer: "Veronica Castang"
+      person_id: "107031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Justice Millhouse"
+      performer: "Will Hussung"
+      person_id: "109982"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Michael Lindsay Hogg"
+      person_id: "78903"
+    - department: "design"
+      role: "scenic designer"
+      name: "Alan Tagg"
+      person_id: "1944"
+    - department: "design"
+      role: "costume designer"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "producer (by arrangement with)"
+      name: "Mermaid Theatre Trust"
+      person_id: "78278"
+  crew:
+    - role: "stage manager"
+      name: "Cathy B Blaser"
+      person_id: "15512"
+    - role: "assistant stage manager"
+      name: "Dianne Trulock"
+      person_id: "23429"
+    - role: "production stage manager"
+      name: "Martin Herzer"
+      person_id: "75273"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Whose Life Is It Anyway?"
+  url: "https://en.wikipedia.org/wiki/Whose_Life_Is_It_Anyway%3F"
+  pageid: 35830894
+  match_score: 6
+  summary: "Whose Life Is It Anyway may refer to:\n\nWhose Life Is It Anyway? (1972 television play), television play by English playwright Brian Clark, directed by Richard Everitt\nWhose Life Is It Anyway? (play), stage adaptation by Brian Clark, opened 1978 (London) and 1979 (New York)\nWhose Life Is It Anyway? (film), a 1981 adaptation directed by John Badham\nWhose Life is it Anyway? a novel adaptation by David Benedictus"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Whose Life is it Anyway?
 
 *Original play · opened 17 April 1979 at the Trafalgar Theatre, New York*
+
+## Summary
+
+Whose Life Is It Anyway may refer to:
+
+Whose Life Is It Anyway? (1972 television play), television play by English playwright Brian Clark, directed by Richard Everitt
+Whose Life Is It Anyway? (play), stage adaptation by Brian Clark, opened 1978 (London) and 1979 (New York)
+Whose Life Is It Anyway? (film), a 1981 adaptation directed by John Badham
+Whose Life is it Anyway? a novel adaptation by David Benedictus
 
 ## Run
 
@@ -34,8 +249,14 @@ sources:
 | Previewed from | — |
 | Closed | 1979-10-27 |
 | Performances | 223 |
-| Theatre | Trafalgar Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Trafalgar Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,10 +264,13 @@ sources:
 | --- | --- |
 | Andrew Eden | Richard DeFabees |
 | Dr. Emerson | Philip Bosco |
-| Dr. Paul Travers | Edmond Genest, Peter McRobbie |
-| Dr. Scott | Catherine Gaffigan, Jean Marsh |
+| Dr. Paul Travers | Edmond Genest |
+| Dr. Paul Travers | Peter McRobbie |
+| Dr. Scott | Catherine Gaffigan |
+| Dr. Scott | Jean Marsh |
 | John | Damien Leake |
-| Kay Sadler | Dianne Trulock, Pippa Pearthree |
+| Kay Sadler | Dianne Trulock |
+| Kay Sadler | Pippa Pearthree |
 | Ken Harrison | Tom Conti |
 | Mr. Justice Millhouse | Will Hussung |
 | Mrs. Boyle | Veronica Castang |
@@ -54,7 +278,15 @@ sources:
 | Philip Hill | Kenneth Welsh |
 | Sister Anderson | Beverly May |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -90,6 +322,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Martin Herzer |
 | stage manager | Cathy B Blaser |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,17 +337,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | The Nederlander Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Whose Life Is It Anyway?](https://en.wikipedia.org/wiki/Whose_Life_Is_It_Anyway%3F) (CC BY-SA).

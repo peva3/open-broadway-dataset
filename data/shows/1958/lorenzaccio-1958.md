@@ -1,30 +1,302 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321329"
 title: "Lorenzaccio"
 slug: "lorenzaccio-1958"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1958-10-14"
-closing_date: "1958-10-25"
-preview_date: null
-performances: 7
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1958-10-14"
+  closing: "1958-10-25"
+counts:
+  previews: null
+  performances: 7
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "1958-10-14"
+      end: "1958-10-25"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Servant"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Andre Schlesser"
+      person_id: "4554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise Strozzi"
+      performer: "Catherine Le Couey"
+      person_id: "15406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giomo"
+      performer: "Daniel Sorano"
+      person_id: "21062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marquise Cibo"
+      performer: "Genevieve Page"
+      person_id: "38121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Silk Merchant"
+      performer: "Georges Riquier"
+      person_id: "39665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scoronconcolo"
+      performer: "Georges Wilson"
+      person_id: "39672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lorenzo de Medicis"
+      performer: "Gerard Philipe"
+      person_id: "40046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Venturi"
+      performer: "Jacques Seiler"
+      person_id: "51040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philippe Strozzi"
+      performer: "Jean Deschamps"
+      person_id: "53520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cardinal Valori"
+      performer: "Jean Topart"
+      person_id: "53778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julien Salviati"
+      performer: "Jean Francois Remi"
+      person_id: "53824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goldsmith"
+      performer: "Jean Paul Moulinot"
+      person_id: "53838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prior Strozzi"
+      performer: "Jean Pierre Darras"
+      person_id: "53843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bindo"
+      performer: "Lucien Arnaud"
+      person_id: "69792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie Soderini"
+      performer: "Lucienne Le Marchand"
+      person_id: "69811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tebaldeo"
+      performer: "Michel Petit"
+      person_id: "79359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke Alexandre"
+      performer: "Philippe Noiret"
+      person_id: "89891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Maurice"
+      performer: "Pierre Garin"
+      person_id: "90170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cardinal Cibo"
+      performer: "Pierre Reynal"
+      person_id: "90183"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Come de Medicis"
+      performer: "Roger Coggio"
+      person_id: "95367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pierre Strozzi"
+      performer: "Roger Mollien"
+      person_id: "95430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catherine Ginori"
+      performer: "Simone Bouchateau"
+      person_id: "100312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maffio"
+      performer: "Yves Gase"
+      person_id: "112364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady"
+      performer: "Zanie Campan"
+      person_id: "112520"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Maurice Jarre"
+      person_id: "77171"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Gerard Philipe"
+      person_id: "40046"
+    - department: "design"
+      role: "scenic designer"
+      name: "Leon Gischia"
+      person_id: "66211"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "S Hurok"
+      person_id: "97617"
+  crew:
+    - role: "stage manager"
+      name: "Gene Perlowin"
+      person_id: "38015"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Lorenzaccio"
+  url: "https://en.wikipedia.org/wiki/Lorenzaccio"
+  pageid: 8556101
+  match_score: 4
+  summary: "Lorenzaccio is a French play of the Romantic period written by Alfred de Musset in 1834, set in 16th-century Florence, and depicting Lorenzino de' Medici, who killed Florence's tyrant, Alessandro de' Medici, his cousin. Having engaged in debaucheries to gain the Duke's confidence, he loses the trust of Florence's citizens, thus earning the insulting surname \"Lorenzaccio\". Though he kills Alessandro, he knows he will never return to his former state. Since opponents to the tyrant's regime fail to use Alessandro's death as a way to overthrow the dukedom and establish a republic, Lorenzo's action does not appear to aid the people's welfare.\nWritten soon after the July revolution of 1830, at the start of the July Monarchy, when King Louis Philippe I overthrew King Charles X of France, the play contains many cynical comments on the lack of true republican sentiments in the face of violent overthrow.\nThe play was inspired by George Sand's Une conspiration en 1537, in turn inspired by Varchi's chronicles. Like much of Romantic tragedy, including plays by Victor Hugo, it was influenced by William Shakespeare's Hamlet."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Lorenzaccio
 
 *Original play · opened 14 October 1958 at the Broadway Theatre (Broadway), New York*
+
+## Summary
+
+Lorenzaccio is a French play of the Romantic period written by Alfred de Musset in 1834, set in 16th-century Florence, and depicting Lorenzino de' Medici, who killed Florence's tyrant, Alessandro de' Medici, his cousin. Having engaged in debaucheries to gain the Duke's confidence, he loses the trust of Florence's citizens, thus earning the insulting surname "Lorenzaccio". Though he kills Alessandro, he knows he will never return to his former state. Since opponents to the tyrant's regime fail to use Alessandro's death as a way to overthrow the dukedom and establish a republic, Lorenzo's action does not appear to aid the people's welfare.
+Written soon after the July revolution of 1830, at the start of the July Monarchy, when King Louis Philippe I overthrew King Charles X of France, the play contains many cynical comments on the lack of true republican sentiments in the face of violent overthrow.
+The play was inspired by George Sand's Une conspiration en 1537, in turn inspired by Varchi's chronicles. Like much of Romantic tragedy, including plays by Victor Hugo, it was influenced by William Shakespeare's Hamlet.
 
 ## Run
 
@@ -34,8 +306,14 @@ sources:
 | Previewed from | — |
 | Closed | 1958-10-25 |
 | Performances | 7 |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -60,13 +338,18 @@ sources:
 | Pierre Strozzi | Roger Mollien |
 | Prior Strozzi | Jean Pierre Darras |
 | Scoronconcolo | Georges Wilson |
-| Servant | Andre Schlesser, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Servant | Andre Schlesser |
+| Servant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Silk Merchant | Georges Riquier |
 | Sir Maurice | Pierre Garin |
 | Tebaldeo | Michel Petit |
 | Venturi | Jacques Seiler |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -101,23 +384,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Gene Perlowin |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Alfred De Musset |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Lorenzaccio](https://en.wikipedia.org/wiki/Lorenzaccio) (CC BY-SA).

@@ -1,30 +1,466 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4166"
 title: "Damn Yankees"
 slug: "damn-yankees-1955"
+aliases:
+  - "What Lola Wants (UK film title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1955-05-05"
-closing_date: "1957-10-12"
-preview_date: null
-performances: 1019
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "46th Street Theatre"
-  city: "New York"
-  id: "6906"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1955-05-05"
+  closing: "1957-10-12"
+counts:
+  previews: null
+  performances: 1019
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "46th Street Theatre"
+      city: "New York"
+      start: "1955-05-05"
+      end: "1957-10-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dancer"
+      performer: "Al Lanti"
+      person_id: "1623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yemen"
+      performer: "Albert Linville"
+      person_id: "2147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Betty Carr"
+      person_id: "10530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teen-Ager"
+      performer: "Cherry Davis"
+      person_id: "17481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Commissioner"
+      performer: "Del Horstmann"
+      person_id: "22820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sohovik"
+      performer: "Eddie Phillips"
+      person_id: "26799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doris"
+      performer: "Elizabeth Howell"
+      person_id: "29612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Frank Bouley"
+      person_id: "35236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Fred Bryan"
+      person_id: "36327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "George Marcy"
+      person_id: "39089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lola"
+      performer: "Gwen Verdon"
+      person_id: "42421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Harvey Jung"
+      person_id: "44577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Jack Scholle"
+      person_id: "50638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Janet Hayes"
+      person_id: "52874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Weston"
+      performer: "Janie Janvier"
+      person_id: "53015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister"
+      performer: "Jean Stapleton"
+      person_id: "53759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jeanne Grant"
+      person_id: "53979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rocky"
+      performer: "Jimmie Komack"
+      person_id: "55616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joan Keenan"
+      person_id: "55943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Julia Marlowe"
+      person_id: "60987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marie Kolin"
+      person_id: "73549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marilyn Greer"
+      person_id: "73835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mark Ward"
+      person_id: "74834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marlyn Greer"
+      person_id: "74894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Smokey"
+      performer: "Nathaniel Frey"
+      person_id: "83963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Pat Ferrier"
+      person_id: "86791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Patricia Ferrier"
+      person_id: "86977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria"
+      performer: "Rae Allen"
+      person_id: "90908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ralph Lowe"
+      person_id: "91113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ralph Strane"
+      person_id: "91198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Applegate"
+      performer: "Ray Walston"
+      person_id: "91647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Welch"
+      performer: "Richard Bishop"
+      person_id: "92527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Robert Evans"
+      person_id: "94070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Boyd"
+      performer: "Robert Shafer"
+      person_id: "94797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Ronn Cummins"
+      person_id: "95840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Van Buren"
+      performer: "Russ Brown"
+      person_id: "96900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meg"
+      performer: "Shannon Bolin"
+      person_id: "99485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Hardy"
+      performer: "Stephen Douglass"
+      person_id: "101249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria Thorpe"
+      performer: "Susan Lovell"
+      person_id: "102132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Suzanne Lovell"
+      person_id: "102358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Svetlana McLee"
+      person_id: "102432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Timmy Everett"
+      person_id: "105021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "William Joyce"
+      person_id: "110970"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "musical director"
+      name: "Hal Hastings"
+      person_id: "42898"
+    - department: "music"
+      role: "lyricist"
+      name: "Jerry Ross"
+      person_id: "55013"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Roger Adams"
+      person_id: "95337"
+    - department: "direction"
+      role: "choreographer"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Zoya Leporska"
+      person_id: "112640"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "costume designer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "sound designer"
+      name: "Harry Green"
+      person_id: "44003"
+    - department: "design"
+      role: "assistant to the designer (costumes)"
+      name: "Hazel Roy"
+      person_id: "44804"
+    - department: "design"
+      role: "assistant to the designer (scenery)"
+      name: "Klaus Holm"
+      person_id: "64071"
+  producers:
+    - role: "producer (in association with)"
+      name: "Albert B Taylor"
+      person_id: "2007"
+    - role: "producer"
+      name: "Harold S Prince"
+      person_id: "43416"
+  crew:
+    - role: "stage manager"
+      name: "Dan Sattler"
+      person_id: "20740"
+    - role: "master carpenter"
+      name: "Fred Feller"
+      person_id: "36397"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Damn Yankees"
+  url: "https://en.wikipedia.org/wiki/Damn_Yankees"
+  pageid: 363854
+  match_score: 9
+  summary: "Damn Yankees is a 1955 musical comedy with a book by George Abbott and Douglass Wallop, and music and lyrics by Richard Adler and Jerry Ross.  The story is a modern retelling of the Faust legend set during the 1950s in Washington, D.C., during a time when the New York Yankees dominated Major League Baseball. It is based on Wallop's 1954 novel The Year the Yankees Lost the Pennant.\nThe show ran for 1,019 performances in its original Broadway production. Adler and Ross's success with it and The Pajama Game seemed to point to a bright future for them, but Ross suddenly died of chronic bronchiectasis at age 29, several months after Damn Yankees opened."
+  plot: "Note: The synopsis for the 1994 Broadway revival differed from the original 1955 production. The plot of the 1958 film adaptation is closer to the original stage version.\nMiddle-aged real estate agent Joe Boyd is a long-suffering fan of the pathetic Washington Senators baseball team. His wife Meg laments this (\"Six Months Out Of Every Year\"). After she has gone to bed, he sits up late, grumbling that if the Senators just had a \"long ball hitter\" they could beat \"those damn Yankees\". Suddenly, the smooth-talking, subtly demonic Mr. Applegate appears. He offers Joe the chance to become \"Joe Hardy\", the young slugger the Senators need. He accepts, even though he must leave Meg (\"Goodbye Old Girl\"). However, his business sense makes him insist on an escape clause. The Senators' last game is on September 25, and if he plays in it, he is to stay as Joe Hardy forever. If not, he has until 9:00 the night before to walk away from the deal and return to his normal life.\nAt the ballpark, the hapless Senators vow to play their best despite their failings (\"Heart\"). Then Joe Hardy is suddenly discovered and joins the team. Gloria Thorpe, a sports reporter, praises him (\"Shoeless Joe from Hannibal, Mo\"). His hitting prowess enables the team to move up in the standings.\nThough Joe is increasingly successful, he truly misses Meg and moves into her house as a boarder in his Joe Hardy persona. They begin to bond, especially over her \"lost\" husband (\"A Man Doesn't Know\"). Fearful of losing his deal, Applegate calls Lola, \"the best homewrecker on [his] staff\", to seduce Joe and ensure he loses the bet. She promises to deliver (\"A Little Brains, A Little Talent\"), and Applegate introduces her as a sultry South American dancer named \"Señorita Lolita Banana\". She sings a seductive song (\"Whatever Lola Wants\"), but Joe's devotion to Meg proves too strong, even for her. Applegate punishes her by firing her, where she performs with other past workers for Applegate (\"Who's Got the Pain\").\nApplegate decides to switch tactics to ensure Joe's failure. He releases false information about Joe's true identity being \"Shifty McCoy\", an escaped criminal and con artist. When Gloria discovers this information, she presses charges, and he is forced into court.\nThe Senators prepare for the final game against the Yankees for the pennant and worry about Joe, but they vow to think of nothing but winning (\"The Game\"). Meanwhile, angry fans are seeking him out, so he decides to leave home. As he does so, he hints to Meg that her old husband is nearby (\"Near to You\"). Meanwhile, Applegate is exhausted by the work he has put into winning one bet and recalls the \"simpler\" times in his long history (\"Those Were the Good Old Days\").\nJoe's trial is held on September 24, the last day he can back out of his deal. As he technically does not exist, he cannot produce any kind of identification. The owner of the Senators, their coach, and even Lola (disguised as \"Señora McCoy\") testify, but their opinions carry no weight. Gloria suggests that Applegate take the stand, but he is unable to take the oath since it requires him to tell the truth. Joe realizes that Applegate is simply stalling to keep him from meeting his 9:00 deadline. Applegate claims that Joe \"just needs time to think\" and sends him to where Lola is, where history's most famous lovers wait. Lola meets him there and realizes that he truly loves Meg. She helps him by sending him into the final game and delays Applegate by coercing him into a duet (\"Two Lost Souls\").\nWhen Applegate finally arrives at the game, it is 8:55, and Joe is at bat. As time runs out, Meg, her friends, and even Lola begin cheering for him. Applegate uses his powers to give Joe two strikes. The clock strikes nine, and Applegate claims victory, but at the last second, Joe cries, \"Let me go!\" The deal is broken, and he reverts to his old self but is still able to hit a home run, winning the pennant for the Senators.\nBack at home, Joe rushes into …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Damn Yankees
 
 *Original musical · opened 05 May 1955 at the 46th Street Theatre, New York*
+
+## Summary
+
+Damn Yankees is a 1955 musical comedy with a book by George Abbott and Douglass Wallop, and music and lyrics by Richard Adler and Jerry Ross.  The story is a modern retelling of the Faust legend set during the 1950s in Washington, D.C., during a time when the New York Yankees dominated Major League Baseball. It is based on Wallop's 1954 novel The Year the Yankees Lost the Pennant.
+The show ran for 1,019 performances in its original Broadway production. Adler and Ross's success with it and The Pajama Game seemed to point to a bright future for them, but Ross suddenly died of chronic bronchiectasis at age 29, several months after Damn Yankees opened.
 
 ## Run
 
@@ -34,17 +470,37 @@ sources:
 | Previewed from | — |
 | Closed | 1957-10-12 |
 | Performances | 1,019 |
-| Theatre | 46th Street Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | 46th Street Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Applegate | Ray Walston |
-| Child | Jack Scholle, Ronn Cummins |
+| Child | Jack Scholle |
+| Child | Ronn Cummins |
 | Commissioner | Del Horstmann |
-| Dancer | Al Lanti, Betty Carr, Harvey Jung, Julia Marlowe, Marie Kolin, Marilyn Greer, Mark Ward, Marlyn Greer, Pat Ferrier, Patricia Ferrier, Robert Evans, Svetlana McLee, Timmy Everett, William Joyce |
+| Dancer | Svetlana McLee |
+| Dancer | Timmy Everett |
+| Dancer | Betty Carr |
+| Dancer | William Joyce |
+| Dancer | Al Lanti |
+| Dancer | Harvey Jung |
+| Dancer | Julia Marlowe |
+| Dancer | Marie Kolin |
+| Dancer | Marilyn Greer |
+| Dancer | Mark Ward |
+| Dancer | Marlyn Greer |
+| Dancer | Pat Ferrier |
+| Dancer | Patricia Ferrier |
+| Dancer | Robert Evans |
 | Doris | Elizabeth Howell |
 | Gloria | Rae Allen |
 | Gloria Thorpe | Susan Lovell |
@@ -55,7 +511,14 @@ sources:
 | Meg | Shannon Bolin |
 | Miss Weston | Janie Janvier |
 | Rocky | Jimmie Komack |
-| Singer | Frank Bouley, Fred Bryan, Janet Hayes, Jeanne Grant, Joan Keenan, Ralph Lowe, Ralph Strane, Suzanne Lovell |
+| Singer | Suzanne Lovell |
+| Singer | Frank Bouley |
+| Singer | Fred Bryan |
+| Singer | Janet Hayes |
+| Singer | Jeanne Grant |
+| Singer | Joan Keenan |
+| Singer | Ralph Lowe |
+| Singer | Ralph Strane |
 | Sister | Jean Stapleton |
 | Smokey | Nathaniel Frey |
 | Sohovik | Eddie Phillips |
@@ -64,7 +527,11 @@ sources:
 | Welch | Richard Bishop |
 | Yemen | Albert Linville |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -111,6 +578,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | master carpenter | Fred Feller |
 | stage manager | Dan Sattler |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -121,17 +592,42 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Note: The synopsis for the 1994 Broadway revival differed from the original 1955 production. The plot of the 1958 film adaptation is closer to the original stage version.
+Middle-aged real estate agent Joe Boyd is a long-suffering fan of the pathetic Washington Senators baseball team. His wife Meg laments this ("Six Months Out Of Every Year"). After she has gone to bed, he sits up late, grumbling that if the Senators just had a "long ball hitter" they could beat "those damn Yankees". Suddenly, the smooth-talking, subtly demonic Mr. Applegate appears. He offers Joe the chance to become "Joe Hardy", the young slugger the Senators need. He accepts, even though he must leave Meg ("Goodbye Old Girl"). However, his business sense makes him insist on an escape clause. The Senators' last game is on September 25, and if he plays in it, he is to stay as Joe Hardy forever. If not, he has until 9:00 the night before to walk away from the deal and return to his normal life.
+At the ballpark, the hapless Senators vow to play their best despite their failings ("Heart"). Then Joe Hardy is suddenly discovered and joins the team. Gloria Thorpe, a sports reporter, praises him ("Shoeless Joe from Hannibal, Mo"). His hitting prowess enables the team to move up in the standings.
+Though Joe is increasingly successful, he truly misses Meg and moves into her house as a boarder in his Joe Hardy persona. They begin to bond, especially over her "lost" husband ("A Man Doesn't Know"). Fearful of losing his deal, Applegate calls Lola, "the best homewrecker on [his] staff", to seduce Joe and ensure he loses the bet. She promises to deliver ("A Little Brains, A Little Talent"), and Applegate introduces her as a sultry South American dancer named "Señorita Lolita Banana". She sings a seductive song ("Whatever Lola Wants"), but Joe's devotion to Meg proves too strong, even for her. Applegate punishes her by firing her, where she performs with other past workers for Applegate ("Who's Got the Pain").
+Applegate decides to switch tactics to ensure Joe's failure. He releases false information about Joe's true identity being "Shifty McCoy", an escaped criminal and con artist. When Gloria discovers this information, she presses charges, and he is forced into court.
+The Senators prepare for the final game against the Yankees for the pennant and worry about Joe, but they vow to think of nothing but winning ("The Game"). Meanwhile, angry fans are seeking him out, so he decides to leave home. As he does so, he hints to Meg that her old husband is nearby ("Near to You"). Meanwhile, Applegate is exhausted by the work he has put into winning one bet and recalls the "simpler" times in his long history ("Those Were the Good Old Days").
+Joe's trial is held on September 24, the last day he can back out of his deal. As he technically does not exist, he cannot produce any kind of identification. The owner of the Senators, their coach, and even Lola (disguised as "Señora McCoy") testify, but their opinions carry no weight. Gloria suggests that Applegate take the stand, but he is unable to take the oath since it requires him to tell the truth. Joe realizes that Applegate is simply stalling to keep him from meeting his 9:00 deadline. Applegate claims that Joe "just needs time to think" and sends him to where Lola is, where history's most famous lovers wait. Lola meets him there and realizes that he truly loves Meg. She helps him by sending him into the final game and delays Applegate by coercing him into a duet ("Two Lost Souls").
+When Applegate finally arrives at the game, it is 8:55, and Joe is at bat. As time runs out, Meg, her friends, and even Lola begin cheering for him. Applegate uses his powers to give Joe two strikes. The clock strikes nine, and Applegate claims victory, but at the last second, Joe cries, "Let me go!" The deal is broken, and he reverts to his old self but is still able to hit a home run, winning the pennant for the Senators.
+Back at home, Joe rushes into …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Damn Yankees](https://en.wikipedia.org/wiki/Damn_Yankees) (CC BY-SA).

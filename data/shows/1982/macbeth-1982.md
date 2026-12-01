@@ -1,25 +1,296 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311829"
 title: "Macbeth"
 slug: "macbeth-1982"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1982-01-28"
-closing_date: "1982-02-14"
-preview_date: null
-performances: 21
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Circle in the Square"
-  city: "New York"
-  id: "5230"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1982-01-28"
+  closing: "1982-02-14"
+counts:
+  previews: null
+  performances: 21
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Circle in the Square (Broadway)"
+      city: "New York"
+      start: "1982-01-28"
+      end: "1982-02-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lady Macbeth"
+      performer: "Andrea Weber"
+      person_id: "4604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Witch"
+      performer: "Bette Henritze"
+      person_id: "10418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Macduff's Son"
+      performer: "Christian Slater"
+      person_id: "17837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentlewoman"
+      performer: "Elaine Bromka"
+      person_id: "28852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angus"
+      performer: "Gregory Mortensen"
+      person_id: "41994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Macduff"
+      performer: "J T Walsh"
+      person_id: "49784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Banquo"
+      performer: "John Henry Cox"
+      person_id: "57700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messenger"
+      performer: "John Wojda"
+      person_id: "58854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Macduff"
+      performer: "Joyce Fideor"
+      person_id: "60507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donalbain"
+      performer: "Mark Herrier"
+      person_id: "74663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cream-faced Loon"
+      performer: "Neal Jones"
+      person_id: "84014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Macbeth"
+      performer: "Nicol Williamson"
+      person_id: "84746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ross"
+      performer: "Paul Falzone"
+      person_id: "87596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Seton"
+      performer: "Paul Perri"
+      person_id: "87904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fleance"
+      performer: "\"ii\" Peter James"
+      person_id: "89246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "Peter McRobbie"
+      person_id: "89334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lennox"
+      performer: "Peter Phillips"
+      person_id: "89381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter"
+      performer: "Rand Bridges"
+      person_id: "91277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Malcolm"
+      performer: "Ray Dooley"
+      person_id: "91503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Man"
+      performer: "Renato Cibelli"
+      person_id: "92137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain"
+      performer: "Richard Jamieson"
+      person_id: "92852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Murderer"
+      performer: "Rik Colitti"
+      person_id: "93403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Witch"
+      performer: "Tara Loewenstern"
+      person_id: "103084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duncan"
+      performer: "Tom McDermott"
+      person_id: "105505"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Guy Woolfenden"
+      person_id: "42390"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Kathryn Placzek"
+      person_id: "62678"
+    - department: "direction"
+      role: "circle in the square public relations director"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - department: "direction"
+      role: "director"
+      name: "Nicol Williamson"
+      person_id: "84746"
+    - department: "design"
+      role: "costume designer"
+      name: "Julie Weiss"
+      person_id: "61252"
+    - department: "design"
+      role: "scenic designer"
+      name: "Kenneth Foy"
+      person_id: "63339"
+    - department: "design"
+      role: "lighting designer"
+      name: "William Armstrong"
+      person_id: "110189"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "Michael F Ritchie"
+      person_id: "78646"
+    - role: "stage manager"
+      name: "Ted William Sowa"
+      person_id: "103310"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Macbeth
@@ -34,8 +305,14 @@ sources:
 | Previewed from | — |
 | Closed | 1982-02-14 |
 | Performances | 21 |
-| Theatre | Circle in the Square (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Circle in the Square (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -66,7 +343,11 @@ sources:
 | Seton | Paul Perri |
 | Third Witch | Tara Loewenstern |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -107,6 +388,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Michael F Ritchie |
 | stage manager | Ted William Sowa |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -114,17 +399,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | William Shakespeare |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

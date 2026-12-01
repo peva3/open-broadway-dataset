@@ -1,25 +1,265 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323858"
 title: "The Boys of Winter"
 slug: "the-boys-of-winter-1985"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1985-12-01"
-closing_date: "1985-12-08"
-preview_date: null
-performances: 9
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Biltmore Theatre"
-  city: "New York"
-  id: "5199"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1985-12-01"
+  closing: "1985-12-08"
+counts:
+  previews: null
+  performances: 9
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Biltmore Theatre"
+      city: "New York"
+      start: "1985-12-01"
+      end: "1985-12-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ho"
+      performer: "Alvin Lum"
+      person_id: "4103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flem"
+      performer: "Andrew McCarthy"
+      person_id: "4762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prick"
+      performer: "Brian Tarantina"
+      person_id: "12962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bonney"
+      performer: "D W Moffett"
+      person_id: "20378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry"
+      performer: "Doug Hara"
+      person_id: "25582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy"
+      performer: "Grant Raider"
+      person_id: "41820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monsoon"
+      performer: "Grant Show"
+      person_id: "41825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Radio Voice"
+      performer: "Mariye Onouye"
+      person_id: "74297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monsoon"
+      performer: "Matt Dillon"
+      person_id: "76570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bonney"
+      performer: "Nestor Serrano"
+      person_id: "84431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prick"
+      performer: "Rob Morrow"
+      person_id: "93616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ho"
+      performer: "Thomas Ikeda"
+      person_id: "104544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarge"
+      performer: "Tony Plana"
+      person_id: "105947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doc"
+      performer: "Ving Rhames"
+      person_id: "107504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Radio Voice"
+      performer: "Wendell Pierce"
+      person_id: "109677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "L. B."
+      performer: "Wesley Snipes"
+      person_id: "109758"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "fight director"
+      name: "B H Barry"
+      person_id: "7920"
+    - department: "direction"
+      role: "director"
+      name: "Michael Lindsay Hogg"
+      person_id: "78903"
+    - department: "design"
+      role: "special effects designer"
+      name: "Carrie Robbins"
+      person_id: "15138"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "sound designer"
+      name: "Jan Nebozenko"
+      person_id: "52422"
+    - department: "design"
+      role: "lighting designer"
+      name: "Pat Collins"
+      person_id: "86779"
+  producers:
+    - role: "producer"
+      name: "Bernie Sofronski"
+      person_id: "9797"
+    - role: "producer (in association with)"
+      name: "Elle Shushan"
+      person_id: "29893"
+  crew:
+    - role: "production stage manager"
+      name: "Herb Vogler"
+      person_id: "46505"
+    - role: "stage manager"
+      name: "Jay B Jacobson"
+      person_id: "53237"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1985-11-10"
+  last_week: "1985-12-08"
+  weeks: 5
+  total_gross: 237741
+  total_attendance: 11420
+  total_performances: 9
+  average_ticket: 20.82
+  average_capacity_pct: 57.2
+  best_week: "1985-11-10"
+  best_week_gross: 54051
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1985-11-10"
+      gross: 54051
+      attendance: 2738
+      capacity_pct: 68.59
+      performances: 0
+    - week: "1985-11-17"
+      gross: 47057
+      attendance: 2221
+      capacity_pct: 55.64
+      performances: 0
+    - week: "1985-11-24"
+      gross: 45832
+      attendance: 2503
+      capacity_pct: 62.7
+      performances: 0
+    - week: "1985-12-01"
+      gross: 53483
+      attendance: 2360
+      capacity_pct: 59.12
+      performances: 1
+    - week: "1985-12-08"
+      gross: 37318
+      attendance: 1598
+      capacity_pct: 40.03
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Boys of Winter
@@ -34,26 +274,45 @@ sources:
 | Previewed from | — |
 | Closed | 1985-12-08 |
 | Performances | 9 |
-| Theatre | Biltmore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Biltmore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Billy | Grant Raider |
-| Bonney | D W Moffett, Nestor Serrano |
+| Bonney | D W Moffett |
+| Bonney | Nestor Serrano |
 | Doc | Ving Rhames |
 | Flem | Andrew McCarthy |
 | Henry | Doug Hara |
-| Ho | Alvin Lum, Thomas Ikeda |
+| Ho | Thomas Ikeda |
+| Ho | Alvin Lum |
 | L. B. | Wesley Snipes |
-| Monsoon | Grant Show, Matt Dillon |
-| Prick | Brian Tarantina, Rob Morrow |
-| Radio Voice | Mariye Onouye, Wendell Pierce |
+| Monsoon | Grant Show |
+| Monsoon | Matt Dillon |
+| Prick | Brian Tarantina |
+| Prick | Rob Morrow |
+| Radio Voice | Wendell Pierce |
+| Radio Voice | Mariye Onouye |
 | Sarge | Tony Plana |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,6 +348,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Herb Vogler |
 | stage manager | Jay B Jacobson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -100,17 +363,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 5 |
+| First report | 1985-11-10 |
+| Last report | 1985-12-08 |
+| Total gross | $237,741 |
+| Paid attendance | 11,420 |
+| Reported performances | 9 |
+| Average ticket | $20.82 |
+| Average capacity | 57.2% |
+| Best week | 1985-11-10 · $54,051 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

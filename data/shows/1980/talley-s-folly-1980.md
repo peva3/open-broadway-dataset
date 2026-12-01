@@ -1,30 +1,174 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323715"
 title: "Talley's Folly"
 slug: "talley-s-folly-1980"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1980-02-20"
-closing_date: "1980-11-18"
-preview_date: null
-performances: 286
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1980-02-20"
+  closing: "1980-11-18"
+counts:
+  previews: null
+  performances: 286
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "1980-02-20"
+      end: "1980-11-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Matt Friedman"
+      performer: "Jordan Charney"
+      person_id: "59248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matt Friedman"
+      performer: "Judd Hirsch"
+      person_id: "60644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally Talley"
+      performer: "Mary Hamill"
+      person_id: "75831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matt Friedman"
+      performer: "Michael Fischetti"
+      person_id: "78661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally Talley"
+      performer: "Trish Hawkins"
+      person_id: "106186"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant director"
+      name: "John Bard Manulis"
+      person_id: "56839"
+    - department: "direction"
+      role: "director"
+      name: "Marshall W Mason"
+      person_id: "75007"
+    - department: "design"
+      role: "sound designer"
+      name: "Chuck London"
+      person_id: "18221"
+    - department: "design"
+      role: "lighting designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "costume designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Porter Van Zandt"
+      person_id: "90351"
+  crew:
+    - role: "production stage manager"
+      name: "Fred Reinglas"
+      person_id: "36607"
+    - role: "assistant stage manager"
+      name: "John Weeks"
+      person_id: "58802"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Talley's Folly"
+  url: "https://en.wikipedia.org/wiki/Talley%27s_Folly"
+  pageid: 8025464
+  match_score: 6
+  summary: "Talley's Folly is a 1980 play by American playwright Lanford Wilson. The play is the second in The Talley Trilogy, between his plays Talley & Son and Fifth of July. Set in a boathouse near rural Lebanon, Missouri in 1944, it is a romantic comedy following the characters Matt Friedman and Sally Talley as they settle their feelings for each other. Wilson received the 1980 Pulitzer Prize for Drama for the work. The play is unlike Wilson's other works, taking place in one act with no intermission, set in ninety-seven minutes of real time, with no set change."
+  plot: "Talley's Folly depicts one night in the lives of two unlikely sweethearts, Matt Friedman and Sally Talley. The one-act play takes place in a boathouse on the Talley farm in Missouri on the Fourth of July, 1944.\nThe play opens with Matt directly addressing the audience, telling them that the play will take ninety-seven minutes and he hopes to relay his story properly in that time. Taking the time to point out some staging elements, he tells the audience that the gazebo-like structure next to him is a Victorian boathouse, which has fallen into disrepair. While on vacation in Lebanon, Missouri the previous summer, Matt met Sally and has sent her a letter every day since. Though the single reply from Sally gave him no hope for romantic encouragement, he has returned to ask her to marry him.\nSally arrives at the boathouse and is in disbelief that Matt has shown up uninvited, even though he had written her that he planned to come for the holiday. Matt's arrival has created a stir in Sally's conservative Protestant household, where a Jewish man is not welcomed, especially when his intentions are to court their daughter, who is eleven years younger than he.\nMatt's interest in Sally had never waned. He once drove from his home in St. Louis to the hospital where she worked and waited hours for her, even after being informed that she was not available.\nThe conversation turns to the boathouse structure. Sally tells him it was constructed by her uncle, who built follies all over town. Her uncle did only what he wanted to do, and Sally considers him the healthiest member of the family for his courage.\nEventually, the couple begins to reminisce about the night they met and the time they spent together the previous summer. Matt takes it as a positive sign that she has changed into a nice dress before coming to see him tonight. Sally's protests do not match her behavior and he pushes forward. She is the most intriguing woman he has ever met, and he is determined to make her his wife.\nAdmitting that he has called Sally's aunt every two weeks during the past year, Matt reveals that he knows Sally was fired from a Sunday school teaching job. Apparently, she had been encouraging the students to read Thortstein Veblen's The Theory of the Leisure Class in addition to the Methodist reader. The rise of labor unions was affecting the families of the children in her class and she felt obligated to help educate them. Her unorthodox methods earned her the consternation of the church elders as well as her own family, who own the garment factory on which the labor issue centered.\nSally then tries to glean some information about Matt's background, a subject about which he is very guarded. He finally admits to Sally that he was probably born in Kaunas, Lithuania. His father had been an engineer. In 1911, his father was overheard in a French cafe discussing his work with nitrogen, a reference to the Haber process developed in 1909 by a Jewish-German chemist, Fritz Haber, to extract nitrogen from the air, which made the manufacture of gunpowder and fertilizer inexpensive. The family was later detained as they were attempting to cross the border.\nMatt's father and older sister were tortured until the French realized that the father had no information of any value to them. In the meantime, the sister had fallen into a coma from which she never awoke. They later went to the German authorities and were again detained. Matt escaped to America through the help of some relatives. Haunted by his childhood grief, Matt vowed never to bring another child into the world. He was content with his life until he met Sally. He now feels forever changed and hopeful for  the first time in his life.\nHaving risked the vulnerability of revealing his background, Matt presses Sally to share why she, a beautiful 31-year-old woman, has never married. She diverts the conversation to economics, which frustrates Matt. Sally finally reveals her disappointment in love many years ago, which …"
+  awards_text: "Awards\n1980 Drama Critics' Circle Award\n1980 Pulitzer Prize for Drama\n1979 Obie Award: Judd Hirsch, Performance\n1980 Tony Award for Best Scenic Design: John Lee Beatty\n1980 Drama Desk Award for Outstanding Lighting Design: Dennis Parichy\n1980 Drama Desk Award for Outstanding Set Design: John Lee Beatty\nNominations\n1979/1980 Drama Desk Award for Outstanding New Play\n1979/1980 Drama Desk Award for Outstanding Actor in a Play: Judd Hirsch\n1980 Drama Desk Award for Outstanding Director of a Play\n1980 Tony Award for Best Play\n1980 Tony Award for Best Direction of a Play\n1980 Tony Award for Best Actor in a Play: Judd Hirsch\n1980 Tony Award for Best Lighting Design: Dennis Parichy"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Talley's Folly
 
 *Original play · opened 20 February 1980 at the Brooks Atkinson Theatre, New York*
+
+## Summary
+
+Talley's Folly is a 1980 play by American playwright Lanford Wilson. The play is the second in The Talley Trilogy, between his plays Talley & Son and Fifth of July. Set in a boathouse near rural Lebanon, Missouri in 1944, it is a romantic comedy following the characters Matt Friedman and Sally Talley as they settle their feelings for each other. Wilson received the 1980 Pulitzer Prize for Drama for the work. The play is unlike Wilson's other works, taking place in one act with no intermission, set in ninety-seven minutes of real time, with no set change.
 
 ## Run
 
@@ -34,17 +178,34 @@ sources:
 | Previewed from | — |
 | Closed | 1980-11-18 |
 | Performances | 286 |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Matt Friedman | Jordan Charney, Judd Hirsch, Michael Fischetti |
-| Sally Talley | Mary Hamill, Trish Hawkins |
+| Matt Friedman | Jordan Charney |
+| Matt Friedman | Judd Hirsch |
+| Matt Friedman | Michael Fischetti |
+| Sally Talley | Trish Hawkins |
+| Sally Talley | Mary Hamill |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,6 +241,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | John Weeks |
 | production stage manager | Fred Reinglas |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -88,17 +253,43 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | The Messrs Nederlander |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Talley's Folly depicts one night in the lives of two unlikely sweethearts, Matt Friedman and Sally Talley. The one-act play takes place in a boathouse on the Talley farm in Missouri on the Fourth of July, 1944.
+The play opens with Matt directly addressing the audience, telling them that the play will take ninety-seven minutes and he hopes to relay his story properly in that time. Taking the time to point out some staging elements, he tells the audience that the gazebo-like structure next to him is a Victorian boathouse, which has fallen into disrepair. While on vacation in Lebanon, Missouri the previous summer, Matt met Sally and has sent her a letter every day since. Though the single reply from Sally gave him no hope for romantic encouragement, he has returned to ask her to marry him.
+Sally arrives at the boathouse and is in disbelief that Matt has shown up uninvited, even though he had written her that he planned to come for the holiday. Matt's arrival has created a stir in Sally's conservative Protestant household, where a Jewish man is not welcomed, especially when his intentions are to court their daughter, who is eleven years younger than he.
+Matt's interest in Sally had never waned. He once drove from his home in St. Louis to the hospital where she worked and waited hours for her, even after being informed that she was not available.
+The conversation turns to the boathouse structure. Sally tells him it was constructed by her uncle, who built follies all over town. Her uncle did only what he wanted to do, and Sally considers him the healthiest member of the family for his courage.
+Eventually, the couple begins to reminisce about the night they met and the time they spent together the previous summer. Matt takes it as a positive sign that she has changed into a nice dress before coming to see him tonight. Sally's protests do not match her behavior and he pushes forward. She is the most intriguing woman he has ever met, and he is determined to make her his wife.
+Admitting that he has called Sally's aunt every two weeks during the past year, Matt reveals that he knows Sally was fired from a Sunday school teaching job. Apparently, she had been encouraging the students to read Thortstein Veblen's The Theory of the Leisure Class in addition to the Methodist reader. The rise of labor unions was affecting the families of the children in her class and she felt obligated to help educate them. Her unorthodox methods earned her the consternation of the church elders as well as her own family, who own the garment factory on which the labor issue centered.
+Sally then tries to glean some information about Matt's background, a subject about which he is very guarded. He finally admits to Sally that he was probably born in Kaunas, Lithuania. His father had been an engineer. In 1911, his father was overheard in a French cafe discussing his work with nitrogen, a reference to the Haber process developed in 1909 by a Jewish-German chemist, Fritz Haber, to extract nitrogen from the air, which made the manufacture of gunpowder and fertilizer inexpensive. The family was later detained as they were attempting to cross the border.
+Matt's father and older sister were tortured until the French realized that the father had no information of any value to them. In the meantime, the sister had fallen into a coma from which she never awoke. They later went to the German authorities and were again detained. Matt escaped to America through the help of some relatives. Haunted by his childhood grief, Matt vowed never to bring another child into the world. He was content with his life until he met Sally. He now feels forever changed and hopeful for  the first time in his life.
+Having risked the vulnerability of revealing his background, Matt presses Sally to share why she, a beautiful 31-year-old woman, has never married. She diverts the conversation to economics, which frustrates Matt. Sally finally reveals her disappointment in love many years ago, which …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Talley's Folly](https://en.wikipedia.org/wiki/Talley%27s_Folly) (CC BY-SA).

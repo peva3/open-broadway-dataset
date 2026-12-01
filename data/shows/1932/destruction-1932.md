@@ -1,25 +1,162 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320190"
 title: "Destruction"
 slug: "destruction-1932"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1932-06-30"
-closing_date: "1932-06-30"
-preview_date: null
-performances: 1
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Chanin Auditorium"
-  city: "New York"
-  id: "7181"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1932-06-30"
+  closing: "1932-06-30"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Chanin Auditorium"
+      city: "New York"
+      start: "1932-06-30"
+      end: "1932-06-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Eleazur"
+      performer: "Claude Tonsick"
+      person_id: "18809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Kerlington"
+      performer: "Diana Park"
+      person_id: "23308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Comrade Crown"
+      performer: "Harry Tebbutt"
+      person_id: "44447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Dr. Porzowsky\""
+      performer: "Joseph King"
+      person_id: "59727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Della"
+      performer: "Kathleen Costa"
+      person_id: "62458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josiah Amon"
+      performer: "Kirk Brown Jr."
+      person_id: "63923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler"
+      performer: "Louis Milner"
+      person_id: "69198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mira"
+      performer: "Ruth Guion"
+      person_id: "97194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rita"
+      performer: "Virginia Dean"
+      person_id: "107851"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Howard Sinclair"
+      person_id: "47539"
+  producers:
+    - role: "producer"
+      name: "American Classic Players"
+      person_id: "4292"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Destruction
@@ -34,8 +171,14 @@ sources:
 | Previewed from | — |
 | Closed | 1932-06-30 |
 | Performances | 1 |
-| Theatre | Chanin Auditorium |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Chanin Auditorium, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +194,15 @@ sources:
 | Mrs. Kerlington | Diana Park |
 | Rita | Virginia Dean |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -59,11 +210,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Howard Sinclair |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | American Classic Players |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -71,18 +234,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Bertha Wiernik |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

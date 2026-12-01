@@ -1,30 +1,265 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3586"
 title: "Blossom Time"
 slug: "blossom-time-1938"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1938-12-26"
-closing_date: null
-preview_date: null
-performances: 19
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "46th Street Theatre"
-  city: "New York"
-  id: "6906"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1938-12-26"
+  closing: null
+counts:
+  previews: null
+  performances: 19
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "46th Street Theatre"
+      city: "New York"
+      start: "1938-12-26"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Vogel"
+      performer: "Allen Raymond"
+      person_id: "3803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emmy"
+      performer: "Alyce Chapelle"
+      person_id: "4126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Betti Davis"
+      person_id: "10428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Binder"
+      performer: "Burt Raeburn"
+      person_id: "13557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bella Bruna"
+      performer: "Charlotte Lansing"
+      person_id: "17337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Douglas Leavitt"
+      person_id: "25703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Erkmann"
+      performer: "Ernest Goodhart"
+      person_id: "31500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schubert"
+      performer: "Everett Marshall"
+      person_id: "33069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kitzi"
+      performer: "Gracie Worth"
+      person_id: "41746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Novotny"
+      performer: "Harry K Morton"
+      person_id: "44105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Wheeler"
+      person_id: "58825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joseph Toner"
+      person_id: "60064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fritzi"
+      performer: "Marjorie Ford"
+      person_id: "74388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mary McCoy"
+      person_id: "76083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Neville Landor"
+      person_id: "84475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron Franz Schober"
+      performer: "Roy Cropper"
+      person_id: "96504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Coberg"
+      performer: "Ruth Lockwood"
+      person_id: "97277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose"
+      performer: "Virginia Vonne"
+      person_id: "108059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Wheeler Dryden"
+      person_id: "109782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Kranz"
+      performer: "Zella Russell"
+      person_id: "112557"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "bookwriter/lyricist"
+      name: "\"i\" Dorothy Donnelly"
+      person_id: "25032"
+    - department: "direction"
+      role: "director"
+      name: "Edward J Scanlon"
+      person_id: "28012"
+    - department: "design"
+      role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+  producers:
+    - role: "producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Blossom Time"
+  url: "https://en.wikipedia.org/wiki/Blossom_Time"
+  pageid: 6802434
+  match_score: 4
+  summary: "Blossom Time may refer to:\n\nBlossom Time (operetta), a 1921 English-language adaptation of the operetta Das Dreimäderlhaus\nBlossom Time (1934 film), a British musical drama film, based on the operetta Das Dreimäderlhaus\nBlossom Time (1940 film), a Swedish drama film"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Blossom Time
 
 *Revival musical · opened 26 December 1938 at the 46th Street Theatre, New York*
+
+## Summary
+
+Blossom Time may refer to:
+
+Blossom Time (operetta), a 1921 English-language adaptation of the operetta Das Dreimäderlhaus
+Blossom Time (1934 film), a British musical drama film, based on the operetta Das Dreimäderlhaus
+Blossom Time (1940 film), a Swedish drama film
 
 ## Run
 
@@ -34,8 +269,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 19 |
-| Theatre | 46th Street Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | 46th Street Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,12 +292,22 @@ sources:
 | Mrs. Coberg | Ruth Lockwood |
 | Mrs. Kranz | Zella Russell |
 | Novotny | Harry K Morton |
-| Performer | Betti Davis, Douglas Leavitt, John Wheeler, Joseph Toner, Mary McCoy, Neville Landor, Wheeler Dryden |
+| Performer | Betti Davis |
+| Performer | Wheeler Dryden |
+| Performer | Douglas Leavitt |
+| Performer | John Wheeler |
+| Performer | Joseph Toner |
+| Performer | Mary McCoy |
+| Performer | Neville Landor |
 | Rose | Virginia Vonne |
 | Schubert | Everett Marshall |
 | Vogel | Allen Raymond |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -82,6 +333,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Messrs Shubert |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -92,19 +351,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on novel) | Rudolf H Bartsch |
 | source material (based on operetta) | AM Willner |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Blossom Time](https://en.wikipedia.org/wiki/Blossom_Time) (CC BY-SA).

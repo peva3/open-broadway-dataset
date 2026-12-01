@@ -1,30 +1,233 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317967"
 title: "Judas"
 slug: "judas-1929"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1929-01-24"
-closing_date: null
-preview_date: null
-performances: 12
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-01-24"
+  closing: null
+counts:
+  previews: null
+  performances: 12
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "1929-01-24"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Third Priest"
+      performer: "A Lymmborn"
+      person_id: "274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judas"
+      performer: "Basil Rathbone"
+      person_id: "8678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matthew"
+      performer: "Charles Halton"
+      person_id: "16434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flavius"
+      performer: "Charles Henderson"
+      person_id: "16465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "Doan Borup"
+      person_id: "23682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Naomi"
+      performer: "Dorothy Cumming"
+      person_id: "24975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew"
+      performer: "Harold Moffet"
+      person_id: "43378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rebekah"
+      performer: "Jennie Eustace"
+      person_id: "54455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Priest"
+      performer: "John O'Meara"
+      person_id: "58260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Priest of the Guard"
+      performer: "Joseph Redalieu"
+      person_id: "59952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas"
+      performer: "Lyons Wickland"
+      person_id: "70532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fourth Priest"
+      performer: "Ralph Thomas"
+      person_id: "91206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph of Arimathea"
+      performer: "Robert Barrat"
+      person_id: "93742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Priest"
+      performer: "Tom Hayes"
+      person_id: "105435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John"
+      performer: "William Challee"
+      person_id: "110375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caiphas"
+      performer: "William Courtleigh"
+      person_id: "110434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James"
+      performer: "William D Post"
+      person_id: "110461"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Richard Boleslavsky"
+      person_id: "92538"
+  producers:
+    - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Judas (play)"
+  url: "https://en.wikipedia.org/wiki/Judas_%28play%29"
+  pageid: 82665468
+  match_score: 13
+  summary: "Judas is a play in three acts co-authored by Walter Ferris and Basil Rathbone. It premiered on Broadway at the Longacre Theatre on January 24, 1929. It had a short run of only 12 performances. It was staged by Richard Boleslavsky and starred Rathbone as Judas Iscariot.  Boleslavsky also designed the costumes; although they were made by the Helene Pons Studio. The show was produced by William A. Brady and Dwight Deere Wiman. Some of the others in the cast included Robert Barrat as Joseph of Arimathea, William Challee as John the Apostle, Charles Halton as Matthew the Apostle and Akiba, William Courtleigh as Simon Iscariot and Caiaphas, Dorothy Cumming as Naomi, and Jennie Eustace as Rebekah among others. \nBrooks Atkinson stated in his review in The New York Times, that it was \"such a play as actors love and skeptics deplore... For the actor it is an opportunity to cast off the shackles of realistic drama and to revel in attitudinizing and posturing under the protection of a sacred theme.\""
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Judas
 
 *Original play · opened 24 January 1929 at the Longacre Theatre, New York*
+
+## Summary
+
+Judas is a play in three acts co-authored by Walter Ferris and Basil Rathbone. It premiered on Broadway at the Longacre Theatre on January 24, 1929. It had a short run of only 12 performances. It was staged by Richard Boleslavsky and starred Rathbone as Judas Iscariot.  Boleslavsky also designed the costumes; although they were made by the Helene Pons Studio. The show was produced by William A. Brady and Dwight Deere Wiman. Some of the others in the cast included Robert Barrat as Joseph of Arimathea, William Challee as John the Apostle, Charles Halton as Matthew the Apostle and Akiba, William Courtleigh as Simon Iscariot and Caiaphas, Dorothy Cumming as Naomi, and Jennie Eustace as Rebekah among others. 
+Brooks Atkinson stated in his review in The New York Times, that it was "such a play as actors love and skeptics deplore... For the actor it is an opportunity to cast off the shackles of realistic drama and to revel in attitudinizing and posturing under the protection of a sacred theme."
 
 ## Run
 
@@ -34,8 +237,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 12 |
-| Theatre | Longacre Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -59,7 +268,15 @@ sources:
 | Third Priest | A Lymmborn |
 | Thomas | Lyons Wickland |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -67,11 +284,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Richard Boleslavsky |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Dwight Deere Wiman |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -79,19 +308,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Basil Rathbone |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Judas (play)](https://en.wikipedia.org/wiki/Judas_%28play%29) (CC BY-SA).

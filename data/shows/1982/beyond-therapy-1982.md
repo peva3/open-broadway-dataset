@@ -1,30 +1,181 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323778"
 title: "Beyond Therapy"
 slug: "beyond-therapy-1982"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1982-05-26"
-closing_date: "1982-06-13"
-preview_date: null
-performances: 21
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1982-05-26"
+  closing: "1982-06-13"
+counts:
+  previews: null
+  performances: 21
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "1982-05-26"
+      end: "1982-06-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Andrew"
+      performer: "David Pierce"
+      person_id: "22141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prudence"
+      performer: "Dianne Wiest"
+      person_id: "23432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob"
+      performer: "Jack Gilpin"
+      person_id: "50273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stuart"
+      performer: "James Eckhouse"
+      person_id: "51468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bruce"
+      performer: "John Lithgow"
+      person_id: "57989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte"
+      performer: "Kate McGregor Stewart"
+      person_id: "62085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stuart"
+      performer: "Peter Michael Goetz"
+      person_id: "89337"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "John Madden"
+      person_id: "58043"
+    - department: "design"
+      role: "scenic designer"
+      name: "Andrew Jackness"
+      person_id: "4724"
+    - department: "design"
+      role: "sound designer"
+      name: "Charles Bugbee III"
+      person_id: "16020"
+    - department: "design"
+      role: "costume designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "lighting designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+  producers:
+    - role: "producer"
+      name: "FDM Productions"
+      person_id: "33352"
+  crew:
+    - role: "production stage manager"
+      name: "Craig Jacobs"
+      person_id: "19971"
+    - role: "stage manager"
+      name: "Trey Hunt"
+      person_id: "106155"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Beyond Therapy"
+  url: "https://en.wikipedia.org/wiki/Beyond_Therapy"
+  pageid: 900861
+  match_score: 4
+  summary: "Beyond Therapy is a 1981 American play written by Christopher Durang."
+  plot: "This farcical comedy focuses on Prudence and Bruce, two Manhattanites who are seeking stable romantic relationships with the help of their psychiatrists, each of whom suggests their patient place a personal ad in the newspaper. Bruce is a highly emotional bisexual who tends to cry easily, a trait Prudence sees as a weakness. Their first meeting proves to be disastrous and the two report back to their respective therapists—libidinous Stuart, who once seduced Prudence, and eccentric Charlotte, who stumbles over the simplest of words, who references the play Equus as a good source of advice, and who interacts with her patients with the help of a stuffed Snoopy doll. Clearly the two therapists are more troubled than their patients. Charlotte suggests a revised ad, which once again attracts Prudence, but this time Prudence and Bruce manage to get past their initial loathing and discover they actually like each other. Complications ensue when Bruce's jealous live-in lover Bob decides to assert himself and do everything possible to maintain his status quo."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Beyond Therapy
 
 *Original play · opened 26 May 1982 at the Brooks Atkinson Theatre, New York*
+
+## Summary
+
+Beyond Therapy is a 1981 American play written by Christopher Durang.
 
 ## Run
 
@@ -34,8 +185,14 @@ sources:
 | Previewed from | — |
 | Closed | 1982-06-13 |
 | Performances | 21 |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,9 +203,18 @@ sources:
 | Bruce | John Lithgow |
 | Charlotte | Kate McGregor Stewart |
 | Prudence | Dianne Wiest |
-| Stuart | James Eckhouse, Peter Michael Goetz |
+| Stuart | James Eckhouse |
+| Stuart | Peter Michael Goetz |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,6 +249,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Craig Jacobs |
 | stage manager | Trey Hunt |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -92,17 +262,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | The Messrs Nederlander |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+This farcical comedy focuses on Prudence and Bruce, two Manhattanites who are seeking stable romantic relationships with the help of their psychiatrists, each of whom suggests their patient place a personal ad in the newspaper. Bruce is a highly emotional bisexual who tends to cry easily, a trait Prudence sees as a weakness. Their first meeting proves to be disastrous and the two report back to their respective therapists—libidinous Stuart, who once seduced Prudence, and eccentric Charlotte, who stumbles over the simplest of words, who references the play Equus as a good source of advice, and who interacts with her patients with the help of a stuffed Snoopy doll. Clearly the two therapists are more troubled than their patients. Charlotte suggests a revised ad, which once again attracts Prudence, but this time Prudence and Bruce manage to get past their initial loathing and discover they actually like each other. Complications ensue when Bruce's jealous live-in lover Bob decides to assert himself and do everything possible to maintain his status quo.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Beyond Therapy](https://en.wikipedia.org/wiki/Beyond_Therapy) (CC BY-SA).

@@ -1,30 +1,362 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3578"
 title: "Bloomer Girl"
 slug: "bloomer-girl-1947"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1947-01-06"
-closing_date: "1947-02-15"
-preview_date: null
-performances: 48
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "New York City Center"
-  city: "New York"
-  id: "5025"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1947-01-06"
+  closing: "1947-02-15"
+counts:
+  previews: null
+  performances: 48
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "New York City Center"
+      city: "New York"
+      start: "1947-01-06"
+      end: "1947-02-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Hetty"
+      performer: "Alice Ward"
+      person_id: "3494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Augustus"
+      performer: "Arthur Lawson"
+      person_id: "7138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hirum Crump (A Son-in-Law)"
+      performer: "Byron Milligan"
+      person_id: "13646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor Newton"
+      performer: "Sidney Bassler"
+      person_id: "14167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joshua Dingle (A Son-in-Law)"
+      performer: "Carlos Sherman"
+      person_id: "14532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Delia"
+      performer: "Claire Minter"
+      person_id: "18393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phoebe (Applegate Daughter)"
+      performer: "Claire Stevens"
+      person_id: "18414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeff Calhoun"
+      performer: "Dick Smart"
+      person_id: "23524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3d Deputy"
+      performer: "Donald Green"
+      person_id: "24255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Deputy"
+      performer: "Donald Irving Green"
+      person_id: "24279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julia"
+      performer: "Dorothy Cothran"
+      person_id: "24966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Deputy"
+      performer: "Edward Chapel"
+      person_id: "27757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lydia (Applegate Daughter)"
+      performer: "Ellen Leslie"
+      person_id: "29958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Octavia"
+      performer: "Holly Harris"
+      person_id: "47148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pompey"
+      performer: "Hubert Dilworth"
+      person_id: "47601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff Quimby"
+      performer: "Joe E Marks"
+      person_id: "56309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "State Official"
+      performer: "John Byrd"
+      person_id: "57009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gus"
+      performer: "John Call"
+      person_id: "57060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ebenezer Mimms"
+      performer: "Lester Towne"
+      person_id: "66874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paula"
+      performer: "Lily Paget"
+      person_id: "67665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Serena"
+      performer: "Mabel Taliaferro"
+      person_id: "71113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horatio"
+      performer: "Matt Briggs"
+      person_id: "76555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evelina"
+      performer: "Nanette Fabray"
+      person_id: "83635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prudence"
+      performer: "Noella Pelloquin"
+      person_id: "85121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly"
+      performer: "Olive Reeves Smith"
+      person_id: "85913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daisy"
+      performer: "Peggy Campbell"
+      person_id: "88502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Deputy"
+      performer: "Ralph Sassano"
+      person_id: "91173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor Newton"
+      performer: "Sidney Bassler"
+      person_id: "100062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herman Brasher (A Son-in-Law)"
+      performer: "Victor Bender"
+      person_id: "107132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hiram Crump"
+      performer: "Walter Russell"
+      person_id: "109292"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "music"
+      role: "composer"
+      name: "Harold Arlen"
+      person_id: "43203"
+    - department: "music"
+      role: "musical director"
+      name: "Jerry Arlen"
+      person_id: "54881"
+    - department: "music"
+      role: "orchestrator"
+      name: "Russell Bennett"
+      person_id: "96925"
+    - department: "direction"
+      role: "choreographer"
+      name: "Agnes De Mille"
+      person_id: "1295"
+    - department: "direction"
+      role: "director"
+      name: "E Y Harburg"
+      person_id: "26258"
+    - department: "direction"
+      role: "director (staging)"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "direction"
+      role: "director (book direction)"
+      name: "William Schorr"
+      person_id: "111463"
+    - department: "design"
+      role: "lighting designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "costume designer"
+      name: "Miles White"
+      person_id: "79944"
+  producers:
+    - role: "producer"
+      name: "John C Wilson"
+      person_id: "57054"
+    - role: "associate producer"
+      name: "Nat Goldstone"
+      person_id: "83722"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Bloomer Girl"
+  url: "https://en.wikipedia.org/wiki/Bloomer_Girl"
+  pageid: 4328006
+  match_score: 7
+  summary: "Bloomer Girl is a 1944 Broadway musical with music by Harold Arlen, lyrics by E.Y. Harburg, and a book by Sig Herzig and Fred Saidy, based on an unpublished play by writer Daniel Lewis James and his wife Lilith. The plot concerns independent Evelina Applegate, a hoop skirt manufacturer's daughter who defies her father by rejecting hoopskirts and embracing comfortable bloomers advocated by her aunt \"Dolly\" Bloomer, who was inspired by the women's rights advocate Amelia Bloomer. The American Civil War is looming, and abolitionist Evelina refuses to marry suitor Jeff Calhoun until he frees his slave, Pompey.\nA television version of the musical was shown in 1956."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Bloomer Girl
 
 *Revival musical · opened 06 January 1947 at the New York City Center, New York*
+
+## Summary
+
+Bloomer Girl is a 1944 Broadway musical with music by Harold Arlen, lyrics by E.Y. Harburg, and a book by Sig Herzig and Fred Saidy, based on an unpublished play by writer Daniel Lewis James and his wife Lilith. The plot concerns independent Evelina Applegate, a hoop skirt manufacturer's daughter who defies her father by rejecting hoopskirts and embracing comfortable bloomers advocated by her aunt "Dolly" Bloomer, who was inspired by the women's rights advocate Amelia Bloomer. The American Civil War is looming, and abolitionist Evelina refuses to marry suitor Jeff Calhoun until he frees his slave, Pompey.
+A television version of the musical was shown in 1956.
 
 ## Run
 
@@ -34,8 +366,14 @@ sources:
 | Previewed from | — |
 | Closed | 1947-02-15 |
 | Performances | 48 |
-| Theatre | New York City Center |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | New York City Center, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +389,8 @@ sources:
 | Dolly | Olive Reeves Smith |
 | Ebenezer Mimms | Lester Towne |
 | Evelina | Nanette Fabray |
-| Governor Newton | Sidney Bassler, Sidney Bassler |
+| Governor Newton | Sidney Bassler |
+| Governor Newton | Sidney Bassler |
 | Gus | John Call |
 | Herman Brasher (A Son-in-Law) | Victor Bender |
 | Hetty | Alice Ward |
@@ -71,7 +410,11 @@ sources:
 | Sheriff Quimby | Joe E Marks |
 | State Official | John Byrd |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -105,6 +448,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | associate producer | Nat Goldstone |
 | producer | John C Wilson |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -112,18 +463,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Fred Saidy |
 | source material (based on play) | Lilith James |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Bloomer Girl](https://en.wikipedia.org/wiki/Bloomer_Girl) (CC BY-SA).

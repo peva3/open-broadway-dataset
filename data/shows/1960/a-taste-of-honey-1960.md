@@ -1,30 +1,210 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323022"
 title: "A Taste of Honey"
 slug: "a-taste-of-honey-1960"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1960-10-04"
-closing_date: "1961-09-09"
-preview_date: null
-performances: 376
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1960-10-04"
+  closing: "1961-09-09"
+counts:
+  previews: null
+  performances: 376
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1960-10-04"
+      end: "1961-09-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Geoffrey"
+      performer: "Andrew Ray"
+      person_id: "4782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen"
+      performer: "Angela Lansbury"
+      person_id: "4963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josephine"
+      performer: "Audree Rae"
+      person_id: "7584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Boy"
+      performer: "Billy Dee Williams"
+      person_id: "11500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geoffrey"
+      performer: "James Stark"
+      person_id: "52175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josephine"
+      performer: "Joan Plowright"
+      person_id: "56007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen"
+      performer: "Judith Cargill"
+      person_id: "60678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "Nigel Davenport"
+      person_id: "84811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Boy"
+      performer: "Robert Macbeth"
+      person_id: "94477"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "Roy Shuman"
+      person_id: "96632"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Bobby Scott"
+      person_id: "12333"
+    - department: "direction"
+      role: "director"
+      name: "Tony Richardson"
+      person_id: "105953"
+    - department: "design"
+      role: "costume designer"
+      name: "Dorothy Jeakins"
+      person_id: "25169"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "production designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+  producers:
+    - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "producer (by arrangement with)"
+      name: "Ltd. Oscar Lewenstein"
+      person_id: "86242"
+  crew:
+    - role: "production stage manager"
+      name: "Del Hughes"
+      person_id: "22821"
+    - role: "assistant stage manager"
+      name: "James Stark"
+      person_id: "52175"
+    - role: "stage manager"
+      name: "Kathleen A Sullivan"
+      person_id: "62431"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "A Taste of Honey"
+  url: "https://en.wikipedia.org/wiki/A_Taste_of_Honey"
+  pageid: 1666521
+  match_score: 4
+  summary: "A Taste of Honey is the first play by the English playwright and screenwriter Shelagh Delaney, written when she was 19. The play had its premiere in 1958, and was subsequently adapted into the 1961 film of the same title which won four BAFTAs at the 15th British Academy Film Awards.\nSet in Salford in North West England, it tells the story of Jo, a working class schoolgirl, and her mother, Helen, who is presented as tarty, foul mouthed and promiscuous. Helen leaves Jo alone in their new flat after Helen begins a relationship with Peter, a flashy, moneyed \"wide boy\" who is younger than her. At the same time Jo, who is white, begins a romantic relationship with Jimmy, a black sailor. Despite being only 15, she tells him she is nearly 18 and therefore nearly old enough to marry without parental permission. He proposes marriage but then goes to sea, leaving Jo pregnant and alone. She finds lodgings with a gay acquaintance, Geoffrey, who assumes the role of surrogate father. Helen returns after leaving her lover and the future of Jo's new home is put into question.\nA Taste of Honey was originally intended as a novel, but Delaney turned it into a play because she hoped to revitalise …"
+  plot: "In the first scene, Helen and her teenage daughter Jo are moving into a shabby flat. Within a few minutes, the audience learns that they have little money, living off Helen's immoral earnings—money given to her by her lovers; she is not a true prostitute, being more of a \"good time girl.\" Helen is a regular drinker, and she and Jo have a confrontational and ambiguously interdependent relationship. As they settle, Helen's surprise at some of Jo's drawings both suggests Jo's talent and originality and shows Helen's lack of interest and knowledge about her daughter. Jo rejects the idea of going to an art school, blaming Helen for having interrupted her training all too often by moving her constantly from one school to another. Jo now only wants to leave school and earn her own money so that she can get away from Helen. After this conversation, Peter (Helen's younger boyfriend) comes in. Jo assumes that Helen has moved here to escape from him, but the audience is never told the reason. Peter had not realised how old Helen was until he sees her daughter. Nonetheless he asks Helen to marry him, first half-jokingly, then more or less in earnest.\nIn the next scene, Jo is walking home in the company of her black boyfriend. During a light-hearted, semi-serious dialogue, he asks her to marry him, and she agrees, but he is in the navy and will be away on his ship for six months before they can marry. He gives Jo a ring that she hangs around her neck under her clothes to hide it from Helen. Jo tells him that she is really leaving school and that she is going to start a part-time job in a pub.\nAt the flat, Helen informs Jo that she is going to marry Peter. Peter enters, and a dialogue ensues among the three. Instead of only Jo and Helen attacking each other, a more complex pattern evolves: Jo attacks the others, the others attack Jo, and Helen attacks both Peter and Jo. Jo is truly upset at the thought of Helen marrying Peter, but pesters and provokes him in an effort to antagonise him. After Helen and Peter leave her on her own for Christmas, Jo weeps, and she is consoled by her boyfriend. She invites him to stay over Christmas, but she has a feeling that she never will see him again.\nThe action moves to the occasion of Helen's wedding, the day after Christmas. Jo has a cold and will not be able to attend at the wedding. Because she is in her pyjamas, Helen catches a glimpse of the ring around her neck and learns the truth. She scolds Jo violently for thinking of marrying so young, one of her occasional bursts of real feeling and concern for her daughter. Asked by Jo about her real father, Helen explains that she had been married to a \"Puritan\" and that she had to look elsewhere for sexual pleasure. Thus she had her first sexual experience with Jo's father, a \"not very bright man,\" a \"bit retarded\". She then hurries off to her wedding.\n\nSeveral months later, Jo is living alone in the same shabby flat. She works in a shoe shop by day and in a bar in the evenings to afford the rent. She is pregnant, and her boyfriend has not come back to her. She returns from a funfair to the flat in the company of Geoff, an art student, who has possibly been thrown out from his former lodgings because his landlady suspected he was gay. Jo offends him with insensitive questions about his sexuality, and he in turn maliciously criticises her drawings. She apologises and asks him to stay, sleeping on the couch. Geoff develops genuine concern for Jo's situation, and they develop a friendly, light-hearted relationship.\nThe audience next sees Jo irritable and depressed by her pregnancy, with Geoff patiently consoling her. Then, seeking reassurance, he kisses her and asks her to marry him. Jo says that, although she likes him, she cannot marry him. She makes a sexual pass at him which he fails to recognise, confirming that \"it is not marrying love between us\". At this point, Helen enters. She has been contacted by Geoff, who wishes to keep this fact secret from …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # A Taste of Honey
 
 *Original play · opened 04 October 1960 at the Lyceum Theatre (Broadway), New York*
+
+## Summary
+
+A Taste of Honey is the first play by the English playwright and screenwriter Shelagh Delaney, written when she was 19. The play had its premiere in 1958, and was subsequently adapted into the 1961 film of the same title which won four BAFTAs at the 15th British Academy Film Awards.
+Set in Salford in North West England, it tells the story of Jo, a working class schoolgirl, and her mother, Helen, who is presented as tarty, foul mouthed and promiscuous. Helen leaves Jo alone in their new flat after Helen begins a relationship with Peter, a flashy, moneyed "wide boy" who is younger than her. At the same time Jo, who is white, begins a romantic relationship with Jimmy, a black sailor. Despite being only 15, she tells him she is nearly 18 and therefore nearly old enough to marry without parental permission. He proposes marriage but then goes to sea, leaving Jo pregnant and alone. She finds lodgings with a gay acquaintance, Geoffrey, who assumes the role of surrogate father. Helen returns after leaving her lover and the future of Jo's new home is put into question.
+A Taste of Honey was originally intended as a novel, but Delaney turned it into a play because she hoped to revitalise …
 
 ## Run
 
@@ -34,20 +214,35 @@ sources:
 | Previewed from | — |
 | Closed | 1961-09-09 |
 | Performances | 376 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Geoffrey | Andrew Ray, James Stark |
-| Helen | Angela Lansbury, Judith Cargill |
-| Josephine | Audree Rae, Joan Plowright |
-| Peter | Nigel Davenport, Roy Shuman |
-| The Boy | Billy Dee Williams, Robert Macbeth |
+| Geoffrey | Andrew Ray |
+| Geoffrey | James Stark |
+| Helen | Angela Lansbury |
+| Helen | Judith Cargill |
+| Josephine | Joan Plowright |
+| Josephine | Audree Rae |
+| Peter | Nigel Davenport |
+| Peter | Roy Shuman |
+| The Boy | Billy Dee Williams |
+| The Boy | Robert Macbeth |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -89,6 +284,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Del Hughes |
 | stage manager | Kathleen A Sullivan |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +296,40 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Neil C Hartley |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In the first scene, Helen and her teenage daughter Jo are moving into a shabby flat. Within a few minutes, the audience learns that they have little money, living off Helen's immoral earnings—money given to her by her lovers; she is not a true prostitute, being more of a "good time girl." Helen is a regular drinker, and she and Jo have a confrontational and ambiguously interdependent relationship. As they settle, Helen's surprise at some of Jo's drawings both suggests Jo's talent and originality and shows Helen's lack of interest and knowledge about her daughter. Jo rejects the idea of going to an art school, blaming Helen for having interrupted her training all too often by moving her constantly from one school to another. Jo now only wants to leave school and earn her own money so that she can get away from Helen. After this conversation, Peter (Helen's younger boyfriend) comes in. Jo assumes that Helen has moved here to escape from him, but the audience is never told the reason. Peter had not realised how old Helen was until he sees her daughter. Nonetheless he asks Helen to marry him, first half-jokingly, then more or less in earnest.
+In the next scene, Jo is walking home in the company of her black boyfriend. During a light-hearted, semi-serious dialogue, he asks her to marry him, and she agrees, but he is in the navy and will be away on his ship for six months before they can marry. He gives Jo a ring that she hangs around her neck under her clothes to hide it from Helen. Jo tells him that she is really leaving school and that she is going to start a part-time job in a pub.
+At the flat, Helen informs Jo that she is going to marry Peter. Peter enters, and a dialogue ensues among the three. Instead of only Jo and Helen attacking each other, a more complex pattern evolves: Jo attacks the others, the others attack Jo, and Helen attacks both Peter and Jo. Jo is truly upset at the thought of Helen marrying Peter, but pesters and provokes him in an effort to antagonise him. After Helen and Peter leave her on her own for Christmas, Jo weeps, and she is consoled by her boyfriend. She invites him to stay over Christmas, but she has a feeling that she never will see him again.
+The action moves to the occasion of Helen's wedding, the day after Christmas. Jo has a cold and will not be able to attend at the wedding. Because she is in her pyjamas, Helen catches a glimpse of the ring around her neck and learns the truth. She scolds Jo violently for thinking of marrying so young, one of her occasional bursts of real feeling and concern for her daughter. Asked by Jo about her real father, Helen explains that she had been married to a "Puritan" and that she had to look elsewhere for sexual pleasure. Thus she had her first sexual experience with Jo's father, a "not very bright man," a "bit retarded". She then hurries off to her wedding.
+
+Several months later, Jo is living alone in the same shabby flat. She works in a shoe shop by day and in a bar in the evenings to afford the rent. She is pregnant, and her boyfriend has not come back to her. She returns from a funfair to the flat in the company of Geoff, an art student, who has possibly been thrown out from his former lodgings because his landlady suspected he was gay. Jo offends him with insensitive questions about his sexuality, and he in turn maliciously criticises her drawings. She apologises and asks him to stay, sleeping on the couch. Geoff develops genuine concern for Jo's situation, and they develop a friendly, light-hearted relationship.
+The audience next sees Jo irritable and depressed by her pregnancy, with Geoff patiently consoling her. Then, seeking reassurance, he kisses her and asks her to marry him. Jo says that, although she likes him, she cannot marry him. She makes a sexual pass at him which he fails to recognise, confirming that "it is not marrying love between us". At this point, Helen enters. She has been contacted by Geoff, who wishes to keep this fact secret from …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Taste of Honey](https://en.wikipedia.org/wiki/A_Taste_of_Honey) (CC BY-SA).

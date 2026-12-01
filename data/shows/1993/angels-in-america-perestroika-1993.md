@@ -1,25 +1,243 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311784"
 title: "Angels in America: Perestroika"
 slug: "angels-in-america-perestroika-1993"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1993-11-23"
-closing_date: "1994-12-04"
-preview_date: null
-performances: 217
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Walter Kerr Theatre"
-  city: "New York"
-  id: "5537"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1993-11-23"
+  closing: "1994-12-04"
+counts:
+  previews: null
+  performances: 217
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Walter Kerr Theatre"
+      city: "New York"
+      start: "1993-11-23"
+      end: "1994-12-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Hannah Pitt"
+      performer: "Beth McDonald"
+      person_id: "10316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Pitt"
+      performer: "Daniel Zelman"
+      person_id: "21101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belize"
+      performer: "Darnell Williams"
+      person_id: "21306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Pitt"
+      performer: "David Marshall Grant"
+      person_id: "22041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel"
+      performer: "Ellen McLaughlin"
+      person_id: "29976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Lies"
+      performer: "Jeffrey Wright"
+      person_id: "54370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Council of Principalities"
+      performer: "Joe Mantello"
+      person_id: "56401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Council of Principalities"
+      performer: "Kathleen Chalfant"
+      person_id: "62449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy Cohn"
+      performer: "Larry Pine"
+      person_id: "64772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Council of Principalities"
+      performer: "Marcia Gay Harden"
+      person_id: "72148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis Ironson"
+      performer: "Matthew Sussman"
+      person_id: "76782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy Cohn"
+      performer: "Ron Leibman"
+      person_id: "95642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prior Walter"
+      performer: "Stephen Spinella"
+      person_id: "101406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel"
+      performer: "Susan Bruce"
+      person_id: "102045"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "direction"
+      role: "fight director"
+      name: "J Allen Suddeth"
+      person_id: "49245"
+    - department: "design"
+      role: "special effects designer"
+      name: "Gregory Meeh"
+      person_id: "41991"
+    - department: "design"
+      role: "make-up designer"
+      name: "Jeffrey Frank"
+      person_id: "54294"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "sound designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
+    - department: "design"
+      role: "costume designer"
+      name: "Toni Leslie James"
+      person_id: "105802"
+  producers:
+    - role: "executive producer"
+      name: "Benjamin Mordecai"
+      person_id: "9428"
+    - role: "producer"
+      name: "Frederick Zollo"
+      person_id: "37103"
+    - role: "producer (in association with)"
+      name: "Herb Alpert"
+      person_id: "46479"
+    - role: "associate producer"
+      name: "Suki Sandler"
+      person_id: "101969"
+  crew:
+    - role: "production stage manager"
+      name: "Mary K Klinger"
+      person_id: "75936"
+    - role: "stage manager"
+      name: "Maximo Torres"
+      person_id: "77462"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Angels in America: Perestroika
@@ -34,24 +252,43 @@ sources:
 | Previewed from | — |
 | Closed | 1994-12-04 |
 | Performances | 217 |
-| Theatre | Walter Kerr Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Walter Kerr Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Angel | Ellen McLaughlin, Susan Bruce |
+| Angel | Susan Bruce |
+| Angel | Ellen McLaughlin |
 | Belize | Darnell Williams |
-| Council of Principalities | Joe Mantello, Kathleen Chalfant, Marcia Gay Harden |
+| Council of Principalities | Joe Mantello |
+| Council of Principalities | Kathleen Chalfant |
+| Council of Principalities | Marcia Gay Harden |
 | Hannah Pitt | Beth McDonald |
-| Joe Pitt | Daniel Zelman, David Marshall Grant |
+| Joe Pitt | Daniel Zelman |
+| Joe Pitt | David Marshall Grant |
 | Louis Ironson | Matthew Sussman |
 | Mr. Lies | Jeffrey Wright |
 | Prior Walter | Stephen Spinella |
-| Roy Cohn | Larry Pine, Ron Leibman |
+| Roy Cohn | Larry Pine |
+| Roy Cohn | Ron Leibman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -93,6 +330,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Mary K Klinger |
 | stage manager | Maximo Torres |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,17 +342,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

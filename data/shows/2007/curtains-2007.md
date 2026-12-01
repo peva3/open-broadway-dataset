@@ -1,30 +1,851 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11185"
 title: "Curtains"
 slug: "curtains-2007"
+aliases:
+  - "Who Killed David Merrick? (working title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "2007-03-22"
-closing_date: "2008-06-29"
-preview_date: null
-performances: 511
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Al Hirschfeld Theatre"
-  city: "New York"
-  id: "5007"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2007-03-22"
+  closing: "2008-06-29"
+counts:
+  previews: null
+  performances: 511
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Al Hirschfeld Theatre"
+      city: "New York"
+      start: "2007-03-22"
+      end: "2008-06-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Allison Spratt"
+      person_id: "3885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ashley Amber"
+      person_id: "7463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peg Prentice"
+      performer: "Brittany Marcin"
+      person_id: "13027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Russ Cochran"
+      performer: "Christopher Spaulding"
+      person_id: "18155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roberta Wooster"
+      performer: "Darcie Roberts"
+      person_id: "21253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "David Eggers"
+      person_id: "21695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Frank Cioffi"
+      performer: "David Hyde Pierce"
+      person_id: "21872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sasha Iljinsky"
+      performer: "David Loud"
+      person_id: "22008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carmen Bernstein"
+      performer: "Debra Monk"
+      person_id: "22741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christopher Belling"
+      performer: "Edward Hibbert"
+      person_id: "27970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sidney Bernstein"
+      performer: "Ernie Sabella"
+      person_id: "31652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "J Austin Eyer"
+      person_id: "49265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aaron Fox"
+      performer: "Jason Danieley"
+      person_id: "53113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jan Setler"
+      performer: "Jennifer Dunne"
+      person_id: "54516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jerome Vivona"
+      person_id: "54859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Niki Harris"
+      performer: "Jill Paice"
+      person_id: "55402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Randy Dexter"
+      performer: "Jim Newman"
+      person_id: "55527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ronnie Driscoll"
+      performer: "Joe Aaron Reid"
+      person_id: "56212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daryl Grady"
+      performer: "John Bolton"
+      person_id: "56925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgia Hendricks"
+      performer: "Karen Ziemba"
+      person_id: "61855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roy Stetson"
+      performer: "Kevin Bernard"
+      person_id: "63592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mona Page"
+      performer: "Mary Ann Lamb"
+      person_id: "75541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harv Fremont"
+      performer: "Matt Farnsworth"
+      person_id: "76577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bambi Bernét"
+      performer: "Megan Sikora"
+      person_id: "77974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar Shapiro"
+      performer: "Michael McCormick"
+      person_id: "78958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny Harmon"
+      performer: "Michael X Martin"
+      person_id: "79304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arlene Barucca"
+      performer: "Nili Bassman"
+      person_id: "84887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby Pepper"
+      performer: "Noah Racey"
+      person_id: "85061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jessica Cranshaw"
+      performer: "Patty Goble"
+      person_id: "87390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marjorie Cook"
+      performer: "Paula Leggett Chase"
+      person_id: "88150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bobby Pepper"
+      performer: "Sean Martin Hingston"
+      person_id: "99149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brick Hawvermale"
+      performer: "Ward Billeisen"
+      person_id: "109428"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "dance music arranger"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "lyricist"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "music"
+      role: "composer"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "orchestrator"
+      name: "William David Brohn"
+      person_id: "110475"
+    - department: "direction"
+      role: "assistant director"
+      name: "Dave Solomon"
+      person_id: "21449"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "JoAnn M Hunter"
+      person_id: "55798"
+    - department: "direction"
+      role: "fight director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "choreographer"
+      name: "Rob Ashford"
+      person_id: "93578"
+    - department: "direction"
+      role: "director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "design"
+      role: "make-up designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "scenic designer"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "sound designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Joel Silver"
+      person_id: "56617"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Mike Farfalla"
+      person_id: "79592"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "aerial effects designer"
+      name: "Paul Rubin"
+      person_id: "87955"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "website designer"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Tom Beall"
+      person_id: "105292"
+    - department: "design"
+      role: "costume designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+  producers:
+    - role: "associate producer"
+      name: "Barbara Fodor"
+      person_id: "8217"
+    - role: "producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+  crew:
+    - role: "assistant stage manager"
+      name: "Kevin Bertolacci"
+      person_id: "63593"
+    - role: "stage manager"
+      name: "Scott Taylor Rollison"
+      person_id: "99072"
+  orchestra:
+    - instrument: "reed 2 (oboe/english horn/tenor sax/clarinet)"
+      performer: "\"i\" Al Hunt"
+      person_id: "1605"
+      chair: null
+    - instrument: "reed 1 (flute/clarinet/alto sax/piccolo)"
+      performer: "Andrew Sterman"
+      person_id: "4804"
+      chair: null
+    - instrument: "drums"
+      performer: "Bruce Doctor"
+      person_id: "13156"
+      chair: null
+    - instrument: "trumpet 1/flugelhorn"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
+    - instrument: "french horn 2"
+      performer: "Eric Davis"
+      person_id: "31139"
+      chair: null
+    - instrument: "acoustic/electric/banjo/classical guitar"
+      performer: "Greg Utzig"
+      person_id: "41919"
+      chair: null
+    - instrument: "percussion"
+      performer: "Gregory Landes"
+      person_id: "41984"
+      chair: null
+    - instrument: "bass trombone/tuba"
+      performer: "Jennifer Wharton"
+      person_id: "54628"
+      chair: null
+    - instrument: "reed 4 (bassoon/clarinet/bass clarinet/flute/baritone sax)"
+      performer: "Mark Thrasher"
+      person_id: "74822"
+      chair: null
+    - instrument: "trumpet 2/flugelhorn"
+      performer: "Matthew Peterson"
+      person_id: "76753"
+      chair: null
+    - instrument: "reed 3 (clarinet/alto sax/soprano sax)"
+      performer: "Owen Kotler"
+      person_id: "86417"
+      chair: null
+    - instrument: "french horn 1"
+      performer: "RJ Kelley"
+      person_id: "90790"
+      chair: null
+    - instrument: "acoustic bass"
+      performer: "Robert Renino"
+      person_id: "94725"
+      chair: null
+    - instrument: "piano/synthesizer"
+      performer: "Sam Davis"
+      person_id: "98068"
+      chair: null
+    - instrument: "keyboard programmer"
+      performer: "Stuart Andrews"
+      person_id: "101804"
+      chair: null
+    - instrument: "acoustic bass"
+      performer: "William Ellison"
+      person_id: "110568"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2007-03-04"
+  last_week: "2008-06-29"
+  weeks: 70
+  total_gross: 43628368
+  total_attendance: 582455
+  total_performances: 511
+  average_ticket: 74.9
+  average_capacity_pct: 76.2
+  best_week: "2007-04-15"
+  best_week_gross: 843064
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2007-03-04"
+      gross: 458168
+      attendance: 6266
+      capacity_pct: 62.95
+      performances: 0
+    - week: "2007-03-11"
+      gross: 556019
+      attendance: 7999
+      capacity_pct: 70.31
+      performances: 0
+    - week: "2007-03-18"
+      gross: 653484
+      attendance: 9569
+      capacity_pct: 84.12
+      performances: 0
+    - week: "2007-03-25"
+      gross: 678568
+      attendance: 9287
+      capacity_pct: 81.64
+      performances: 5
+    - week: "2007-04-01"
+      gross: 754916
+      attendance: 10043
+      capacity_pct: 88.28
+      performances: 8
+    - week: "2007-04-08"
+      gross: 806741
+      attendance: 10025
+      capacity_pct: 88.12
+      performances: 8
+    - week: "2007-04-15"
+      gross: 843064
+      attendance: 10899
+      capacity_pct: 95.81
+      performances: 8
+    - week: "2007-04-22"
+      gross: 782575
+      attendance: 9776
+      capacity_pct: 85.94
+      performances: 8
+    - week: "2007-04-29"
+      gross: 796723
+      attendance: 9799
+      capacity_pct: 86.14
+      performances: 8
+    - week: "2007-05-06"
+      gross: 767349
+      attendance: 9823
+      capacity_pct: 86.35
+      performances: 8
+    - week: "2007-05-13"
+      gross: 790555
+      attendance: 9994
+      capacity_pct: 87.85
+      performances: 8
+    - week: "2007-05-20"
+      gross: 804919
+      attendance: 9906
+      capacity_pct: 87.08
+      performances: 8
+    - week: "2007-05-27"
+      gross: 757848
+      attendance: 9367
+      capacity_pct: 82.34
+      performances: 8
+    - week: "2007-06-03"
+      gross: 693905
+      attendance: 8677
+      capacity_pct: 76.27
+      performances: 8
+    - week: "2007-06-10"
+      gross: 771280
+      attendance: 9732
+      capacity_pct: 85.55
+      performances: 8
+    - week: "2007-06-17"
+      gross: 826185
+      attendance: 10362
+      capacity_pct: 91.09
+      performances: 8
+    - week: "2007-06-24"
+      gross: 829354
+      attendance: 10338
+      capacity_pct: 90.88
+      performances: 8
+    - week: "2007-07-01"
+      gross: 801780
+      attendance: 10352
+      capacity_pct: 91.0
+      performances: 8
+    - week: "2007-07-08"
+      gross: 726533
+      attendance: 10252
+      capacity_pct: 90.12
+      performances: 8
+    - week: "2007-07-15"
+      gross: 821457
+      attendance: 10595
+      capacity_pct: 93.13
+      performances: 8
+    - week: "2007-07-22"
+      gross: 837138
+      attendance: 10805
+      capacity_pct: 94.98
+      performances: 8
+    - week: "2007-07-29"
+      gross: 817700
+      attendance: 10850
+      capacity_pct: 95.38
+      performances: 8
+    - week: "2007-08-05"
+      gross: 826358
+      attendance: 10816
+      capacity_pct: 95.08
+      performances: 8
+    - week: "2007-08-12"
+      gross: 801404
+      attendance: 10642
+      capacity_pct: 93.55
+      performances: 8
+    - week: "2007-08-19"
+      gross: 794932
+      attendance: 10700
+      capacity_pct: 94.06
+      performances: 8
+    - week: "2007-08-26"
+      gross: 748530
+      attendance: 10179
+      capacity_pct: 89.48
+      performances: 8
+    - week: "2007-09-02"
+      gross: 798315
+      attendance: 10507
+      capacity_pct: 92.36
+      performances: 8
+    - week: "2007-09-09"
+      gross: 635135
+      attendance: 8301
+      capacity_pct: 72.97
+      performances: 8
+    - week: "2007-09-16"
+      gross: 686394
+      attendance: 8947
+      capacity_pct: 78.65
+      performances: 8
+    - week: "2007-09-23"
+      gross: 737268
+      attendance: 9595
+      capacity_pct: 84.34
+      performances: 8
+    - week: "2007-09-30"
+      gross: 756698
+      attendance: 9741
+      capacity_pct: 85.63
+      performances: 8
+    - week: "2007-10-07"
+      gross: 790024
+      attendance: 9472
+      capacity_pct: 83.26
+      performances: 8
+    - week: "2007-10-14"
+      gross: 550017
+      attendance: 8302
+      capacity_pct: 72.98
+      performances: 8
+    - week: "2007-10-21"
+      gross: 819101
+      attendance: 10030
+      capacity_pct: 88.17
+      performances: 8
+    - week: "2007-10-28"
+      gross: 756068
+      attendance: 9765
+      capacity_pct: 85.84
+      performances: 8
+    - week: "2007-11-04"
+      gross: 584216
+      attendance: 7740
+      capacity_pct: 68.04
+      performances: 8
+    - week: "2007-11-11"
+      gross: 374507
+      attendance: 5101
+      capacity_pct: 71.74
+      performances: 5
+    - week: "2007-11-18"
+      gross: 0
+      attendance: 0
+      capacity_pct: 0.0
+      performances: 0
+    - week: "2007-11-25"
+      gross: 0
+      attendance: 0
+      capacity_pct: 0.0
+      performances: 0
+    - week: "2007-12-02"
+      gross: 480700
+      attendance: 5252
+      capacity_pct: 73.87
+      performances: 5
+    - week: "2007-12-09"
+      gross: 767394
+      attendance: 8982
+      capacity_pct: 78.96
+      performances: 8
+    - week: "2007-12-16"
+      gross: 571132
+      attendance: 7119
+      capacity_pct: 62.58
+      performances: 8
+    - week: "2007-12-23"
+      gross: 514481
+      attendance: 6960
+      capacity_pct: 61.18
+      performances: 8
+    - week: "2007-12-30"
+      gross: 779421
+      attendance: 8237
+      capacity_pct: 72.41
+      performances: 8
+    - week: "2008-01-06"
+      gross: 559642
+      attendance: 7799
+      capacity_pct: 68.56
+      performances: 8
+    - week: "2008-01-13"
+      gross: 504241
+      attendance: 7455
+      capacity_pct: 65.53
+      performances: 8
+    - week: "2008-01-20"
+      gross: 540244
+      attendance: 7166
+      capacity_pct: 62.99
+      performances: 8
+    - week: "2008-01-27"
+      gross: 430822
+      attendance: 6476
+      capacity_pct: 56.93
+      performances: 8
+    - week: "2008-02-03"
+      gross: 370435
+      attendance: 5380
+      capacity_pct: 47.29
+      performances: 8
+    - week: "2008-02-10"
+      gross: 449637
+      attendance: 6715
+      capacity_pct: 59.03
+      performances: 8
+    - week: "2008-02-17"
+      gross: 582440
+      attendance: 7959
+      capacity_pct: 69.96
+      performances: 8
+    - week: "2008-02-24"
+      gross: 562364
+      attendance: 8507
+      capacity_pct: 74.78
+      performances: 8
+    - week: "2008-03-02"
+      gross: 457669
+      attendance: 6649
+      capacity_pct: 58.45
+      performances: 8
+    - week: "2008-03-09"
+      gross: 482652
+      attendance: 7012
+      capacity_pct: 61.64
+      performances: 8
+    - week: "2008-03-16"
+      gross: 556398
+      attendance: 8526
+      capacity_pct: 74.95
+      performances: 8
+    - week: "2008-03-23"
+      gross: 672887
+      attendance: 10032
+      capacity_pct: 88.19
+      performances: 8
+    - week: "2008-03-30"
+      gross: 775617
+      attendance: 11030
+      capacity_pct: 96.96
+      performances: 8
+    - week: "2008-04-06"
+      gross: 503852
+      attendance: 7292
+      capacity_pct: 64.1
+      performances: 8
+    - week: "2008-04-13"
+      gross: 392312
+      attendance: 6381
+      capacity_pct: 56.09
+      performances: 8
+    - week: "2008-04-20"
+      gross: 530499
+      attendance: 7149
+      capacity_pct: 62.84
+      performances: 8
+    - week: "2008-04-27"
+      gross: 579308
+      attendance: 8186
+      capacity_pct: 71.96
+      performances: 8
+    - week: "2008-05-04"
+      gross: 494554
+      attendance: 7002
+      capacity_pct: 61.55
+      performances: 8
+    - week: "2008-05-11"
+      gross: 470304
+      attendance: 6711
+      capacity_pct: 58.99
+      performances: 8
+    - week: "2008-05-18"
+      gross: 563824
+      attendance: 7774
+      capacity_pct: 68.34
+      performances: 8
+    - week: "2008-05-25"
+      gross: 556003
+      attendance: 8015
+      capacity_pct: 70.46
+      performances: 8
+    - week: "2008-06-01"
+      gross: 414981
+      attendance: 6101
+      capacity_pct: 53.63
+      performances: 8
+    - week: "2008-06-08"
+      gross: 413771
+      attendance: 5854
+      capacity_pct: 51.46
+      performances: 8
+    - week: "2008-06-15"
+      gross: 439420
+      attendance: 6374
+      capacity_pct: 56.03
+      performances: 8
+    - week: "2008-06-22"
+      gross: 501875
+      attendance: 7133
+      capacity_pct: 62.7
+      performances: 8
+    - week: "2008-06-29"
+      gross: 474261
+      attendance: 6673
+      capacity_pct: 58.66
+      performances: 8
+wikipedia:
+  title: "Curtains (musical)"
+  url: "https://en.wikipedia.org/wiki/Curtains_%28musical%29"
+  pageid: 8523995
+  match_score: 11
+  summary: "Curtains is a musical mystery comedy with a book by Rupert Holmes, lyrics by Fred Ebb, and music by John Kander, with additional lyrics by Kander and Holmes.\nBased on the original book and concept of the same name by Peter Stone, the musical is a send-up of backstage murder mystery plots. Set in 1959 Boston, Massachusetts, it follows the fallout when Jessica Cranshaw, the supremely untalented star of Robbin' Hood of the Old West is murdered during her opening night curtain call.  It is up to Lt. Frank Cioffi, a police detective who moonlights as a musical theatre fan, to save the show, solve the case, and maybe even find love before the show reopens, without getting killed himself. Cioffi also dreams of being in musical theatre. The show opened on Broadway to mixed reviews, though several critics praised the libretto and the character of Lieutenant Cioffi, who critic Ben Brantley called \"the best damn musical theatre character since Mama Rose in Gypsy, and the best role of David Hyde Pierce's career.\""
+  plot: "In 1959, a new musical called \"Robbin' Hood!\", a western version of Robin Hood, is in the midst of its preview performances at the Colonial Theatre in Boston, Massachusetts. During the closing number of one of the performances, Madame Marian, played by faded film star diva Jessica Cranshaw, looks on as Rob Hood, played by Bobby Pepper, wins a sharp-shooting contest and proposes to Miss Nancy, a schoolmarm, played by Niki Harris. The cast then sings the finale of the show, during which it is clear that Jessica can neither sing, dance, nor act (\"Wide Open Spaces\"). She takes her bow and, after receiving two bouquets, collapses behind the curtain.\nLater that night, Carmen Bernstein, the show's hard-bitten co-producer, divorced songwriting team Aaron Fox and Georgia Hendricks, and the show's financial backer, Oscar Shapiro, read the reviews, most of which are terrible, especially the Boston Globe's, which is the review they needed to make it to Broadway. The group wonders how anyone could be so heartless to become a critic (\"What Kind of Man?\"). The show's flamboyant English director, Christopher Belling, arrives, and says that he had an epiphany about how to fix the show after walking into a church. Just then, stage manager Johnny Harmon tells Carmen that there is a phone call for her. Carmen suspects that it's her philandering husband, Sidney Bernstein, the show's theatrical promoter. Meanwhile, Aaron argues with Georgia about the reason she joined the show, as he believes that she only wanted to rekindle a romance with the show's leading man, Bobby. Belling asks Georgia to sing Madame Marian's opening number. Everyone is pessimistic, but she does so spectacularly, and it is clear that she is thinking about her failed marriage with Aaron. Aaron begins to sing with her, but Bobby cuts him off and they finish the number together (\"Thinking of Him\").\nBelling then announces his plan: they are going to replace Jessica. Niki, the actress who plays Miss Nancy, steps forward and says she would feel terrible taking over, but Belling goes on to say that he is actually casting Georgia as Madame Marian. Bambi Bernét, the show's featured dancer, steps forward and says that Niki should get the role, but Belling sees right through her: Bambi is Niki's understudy, meaning if Niki got the lead, she'd get to play Miss Nancy. Georgia is cast, in spite of Aaron's disapproval. Carmen then enters and tells everyone that it was the hospital that had called and confirms that Jessica has died. The cast performs a brief ceremony, and it is clear that no one is sorry to see their leading lady die (\"The Woman's Dead\").\nLieutenant Frank Cioffi of the Boston Police Department then arrives to announce that he is there to investigate foul play in Jessica's death, as he reveals her death was caused by cyanide poisoning. Cioffi tells Belling to finish up his cast meeting before Cioffi begins questioning. The ensemble tries to leave, saying that they want to quit the show, but Carmen tries to convince them that the show must go on, though various members of the cast stand up to her, including Bambi, who is actually named Elaine and is in fact Carmen's daughter. Cioffi, an amateur performer himself, enthusiastically convinces them to do the show, and helps them realize how lucky they are to be actors and actresses (\"Show People\"). Thanks to the newfound energy and commitment, Carmen decides to treat everyone to a drink at the local bar. However, since Jessica was poisoned in the last ten minutes of the show and never left the stage thereafter, Cioffi believes that she must have been murdered by a member of the company, and he enforces a lockdown on the building and will not let anyone leave. Sidney, Carmen's husband, then arrives after flying in from New York, and Cioffi begins to suspect him, although Sidney claims to have been with a certain woman whose name he refuses to give.\nCioffi is left alone with the winsome Niki, who is now the understudy for Georgia. …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Curtains
 
 *Original musical · opened 22 March 2007 at the Al Hirschfeld Theatre, New York*
+
+## Summary
+
+Curtains is a musical mystery comedy with a book by Rupert Holmes, lyrics by Fred Ebb, and music by John Kander, with additional lyrics by Kander and Holmes.
+Based on the original book and concept of the same name by Peter Stone, the musical is a send-up of backstage murder mystery plots. Set in 1959 Boston, Massachusetts, it follows the fallout when Jessica Cranshaw, the supremely untalented star of Robbin' Hood of the Old West is murdered during her opening night curtain call.  It is up to Lt. Frank Cioffi, a police detective who moonlights as a musical theatre fan, to save the show, solve the case, and maybe even find love before the show reopens, without getting killed himself. Cioffi also dreams of being in musical theatre. The show opened on Broadway to mixed reviews, though several critics praised the libretto and the character of Lieutenant Cioffi, who critic Ben Brantley called "the best damn musical theatre character since Mama Rose in Gypsy, and the best role of David Hyde Pierce's career."
 
 ## Run
 
@@ -34,8 +855,14 @@ sources:
 | Previewed from | — |
 | Closed | 2008-06-29 |
 | Performances | 511 |
-| Theatre | Al Hirschfeld Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Al Hirschfeld Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +871,8 @@ sources:
 | Aaron Fox | Jason Danieley |
 | Arlene Barucca | Nili Bassman |
 | Bambi Bernét | Megan Sikora |
-| Bobby Pepper | Noah Racey, Sean Martin Hingston |
+| Bobby Pepper | Noah Racey |
+| Bobby Pepper | Sean Martin Hingston |
 | Brick Hawvermale | Ward Billeisen |
 | Carmen Bernstein | Debra Monk |
 | Christopher Belling | Edward Hibbert |
@@ -60,7 +888,11 @@ sources:
 | Niki Harris | Jill Paice |
 | Oscar Shapiro | Michael McCormick |
 | Peg Prentice | Brittany Marcin |
-| Performer | Allison Spratt, Ashley Amber, David Eggers, J Austin Eyer, Jerome Vivona |
+| Performer | David Eggers |
+| Performer | Allison Spratt |
+| Performer | J Austin Eyer |
+| Performer | Jerome Vivona |
+| Performer | Ashley Amber |
 | Randy Dexter | Jim Newman |
 | Roberta Wooster | Darcie Roberts |
 | Ronnie Driscoll | Joe Aaron Reid |
@@ -69,7 +901,11 @@ sources:
 | Sasha Iljinsky | David Loud |
 | Sidney Bernstein | Ernie Sabella |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -172,16 +1008,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Peter Fulbright |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 70 |
+| First report | 2007-03-04 |
+| Last report | 2008-06-29 |
+| Total gross | $43,628,368 |
+| Paid attendance | 582,455 |
+| Reported performances | 511 |
+| Average ticket | $74.90 |
+| Average capacity | 76.2% |
+| Best week | 2007-04-15 · $843,064 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In 1959, a new musical called "Robbin' Hood!", a western version of Robin Hood, is in the midst of its preview performances at the Colonial Theatre in Boston, Massachusetts. During the closing number of one of the performances, Madame Marian, played by faded film star diva Jessica Cranshaw, looks on as Rob Hood, played by Bobby Pepper, wins a sharp-shooting contest and proposes to Miss Nancy, a schoolmarm, played by Niki Harris. The cast then sings the finale of the show, during which it is clear that Jessica can neither sing, dance, nor act ("Wide Open Spaces"). She takes her bow and, after receiving two bouquets, collapses behind the curtain.
+Later that night, Carmen Bernstein, the show's hard-bitten co-producer, divorced songwriting team Aaron Fox and Georgia Hendricks, and the show's financial backer, Oscar Shapiro, read the reviews, most of which are terrible, especially the Boston Globe's, which is the review they needed to make it to Broadway. The group wonders how anyone could be so heartless to become a critic ("What Kind of Man?"). The show's flamboyant English director, Christopher Belling, arrives, and says that he had an epiphany about how to fix the show after walking into a church. Just then, stage manager Johnny Harmon tells Carmen that there is a phone call for her. Carmen suspects that it's her philandering husband, Sidney Bernstein, the show's theatrical promoter. Meanwhile, Aaron argues with Georgia about the reason she joined the show, as he believes that she only wanted to rekindle a romance with the show's leading man, Bobby. Belling asks Georgia to sing Madame Marian's opening number. Everyone is pessimistic, but she does so spectacularly, and it is clear that she is thinking about her failed marriage with Aaron. Aaron begins to sing with her, but Bobby cuts him off and they finish the number together ("Thinking of Him").
+Belling then announces his plan: they are going to replace Jessica. Niki, the actress who plays Miss Nancy, steps forward and says she would feel terrible taking over, but Belling goes on to say that he is actually casting Georgia as Madame Marian. Bambi Bernét, the show's featured dancer, steps forward and says that Niki should get the role, but Belling sees right through her: Bambi is Niki's understudy, meaning if Niki got the lead, she'd get to play Miss Nancy. Georgia is cast, in spite of Aaron's disapproval. Carmen then enters and tells everyone that it was the hospital that had called and confirms that Jessica has died. The cast performs a brief ceremony, and it is clear that no one is sorry to see their leading lady die ("The Woman's Dead").
+Lieutenant Frank Cioffi of the Boston Police Department then arrives to announce that he is there to investigate foul play in Jessica's death, as he reveals her death was caused by cyanide poisoning. Cioffi tells Belling to finish up his cast meeting before Cioffi begins questioning. The ensemble tries to leave, saying that they want to quit the show, but Carmen tries to convince them that the show must go on, though various members of the cast stand up to her, including Bambi, who is actually named Elaine and is in fact Carmen's daughter. Cioffi, an amateur performer himself, enthusiastically convinces them to do the show, and helps them realize how lucky they are to be actors and actresses ("Show People"). Thanks to the newfound energy and commitment, Carmen decides to treat everyone to a drink at the local bar. However, since Jessica was poisoned in the last ten minutes of the show and never left the stage thereafter, Cioffi believes that she must have been murdered by a member of the company, and he enforces a lockdown on the building and will not let anyone leave. Sidney, Carmen's husband, then arrives after flying in from New York, and Cioffi begins to suspect him, although Sidney claims to have been with a certain woman whose name he refuses to give.
+Cioffi is left alone with the winsome Niki, who is now the understudy for Georgia. …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Curtains (musical)](https://en.wikipedia.org/wiki/Curtains_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,25 +1,351 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320539"
 title: "Pinocchio"
 slug: "pinocchio-1938"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1938-12-23"
-closing_date: "1939-06-30"
-preview_date: null
-performances: 197
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ritz Theatre"
-  city: "New York"
-  id: "7057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1938-12-23"
+  closing: "1939-06-30"
+counts:
+  previews: null
+  performances: 197
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ritz Theatre"
+      city: "New York"
+      start: "1938-12-23"
+      end: "1939-06-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ship Figurehead"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gepetto"
+      performer: "Allan Frank"
+      person_id: "3668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hansel"
+      performer: "Anny Wheeler"
+      person_id: "6105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tumbler"
+      performer: "Anthony J Salo"
+      person_id: "6189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blind Woman"
+      performer: "Anya Kubert"
+      person_id: "6403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juggler"
+      performer: "Archie Onri"
+      person_id: "6478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandpa"
+      performer: "Bill Swan"
+      person_id: "11300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ringmaster"
+      performer: "David Manning"
+      person_id: "22034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Fox"
+      performer: "Edward Lalor"
+      person_id: "28063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pinocchio"
+      performer: "Edwin Michaels"
+      person_id: "28547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Goldfish"
+      performer: "Elizabeth Reydova"
+      person_id: "29727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Puppeteer"
+      performer: "Elizabeth Roberts"
+      person_id: "29732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Town Crier"
+      performer: "Emil Hirsch"
+      person_id: "30588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Puppeteer"
+      performer: "Ernest Moore"
+      person_id: "31550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gepetto's Cat"
+      performer: "Ettore Maggioni"
+      person_id: "32295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blind Woman"
+      performer: "Francena Scott"
+      person_id: "34522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marionette"
+      performer: "Gabrielle Duval"
+      person_id: "37462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Warrior Puppet"
+      performer: "George Cohan"
+      person_id: "38528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blue Haired Fairy Queen"
+      performer: "Georgiana Brand"
+      person_id: "39764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mouse"
+      performer: "Gretchen Karnot"
+      person_id: "42074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The General"
+      performer: "Hans Schweng"
+      person_id: "43123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capt. Fried Meatty"
+      performer: "Harry Duncan"
+      person_id: "43922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rag Doll"
+      performer: "Helen Galuback"
+      person_id: "45200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mouse"
+      performer: "Jean Harper"
+      person_id: "53583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gretel"
+      performer: "Mary Shannon"
+      person_id: "76249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pinocchio, the Mule"
+      performer: "Mickey Kane"
+      person_id: "79488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lion"
+      performer: "Phil Dwyer"
+      person_id: "89564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jolly Coachman"
+      performer: "Robert Williamson"
+      person_id: "95004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Maestro"
+      performer: "Sam Lewis"
+      person_id: "98141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Fireman"
+      performer: "Sherman Dirkson"
+      person_id: "99784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blind Woman"
+      performer: "Sonia Raskov"
+      person_id: "100537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Father"
+      performer: "Vito Scotti"
+      person_id: "108102"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Eddison Von Ottenfeld"
+      person_id: "26841"
+    - department: "music"
+      role: "lyricist"
+      name: "Yasha Frank"
+      person_id: "112239"
+    - department: "direction"
+      role: "choreographer"
+      name: "Alexander Mamlet"
+      person_id: "2662"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Yasha Frank"
+      person_id: "112239"
+    - department: "design"
+      role: "costume designer"
+      name: "James Cochran"
+      person_id: "51340"
+    - department: "design"
+      role: "lighting designer"
+      name: "Moe Hack"
+      person_id: "81456"
+    - department: "design"
+      role: "scenic designer"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - department: "design"
+      role: "special effects designer"
+      name: "Stephen Tichacek"
+      person_id: "101417"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Pinocchio
@@ -34,14 +360,22 @@ sources:
 | Previewed from | — |
 | Closed | 1939-06-30 |
 | Performances | 197 |
-| Theatre | Ritz Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ritz Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Blind Woman | Anya Kubert, Francena Scott, Sonia Raskov |
+| Blind Woman | Sonia Raskov |
+| Blind Woman | Francena Scott |
+| Blind Woman | Anya Kubert |
 | Blue Haired Fairy Queen | Georgiana Brand |
 | Capt. Fried Meatty | Harry Duncan |
 | Female Goldfish | Elizabeth Reydova |
@@ -54,10 +388,12 @@ sources:
 | Juggler | Archie Onri |
 | Lion | Phil Dwyer |
 | Marionette | Gabrielle Duval |
-| Mouse | Gretchen Karnot, Jean Harper |
+| Mouse | Gretchen Karnot |
+| Mouse | Jean Harper |
 | Pinocchio | Edwin Michaels |
 | Pinocchio, the Mule | Mickey Kane |
-| Puppeteer | Elizabeth Roberts, Ernest Moore |
+| Puppeteer | Elizabeth Roberts |
+| Puppeteer | Ernest Moore |
 | Rag Doll | Helen Galuback |
 | Ringmaster | David Manning |
 | Ship Figurehead | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -70,7 +406,11 @@ sources:
 | Warrior Puppet | George Cohan |
 | Young Father | Vito Scotti |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -101,18 +441,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

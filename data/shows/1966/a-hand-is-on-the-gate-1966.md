@@ -1,30 +1,193 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2696"
 title: "A Hand is on the Gate"
 slug: "a-hand-is-on-the-gate-1966"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1966-09-21"
-closing_date: null
-preview_date: null
-performances: 20
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Longacre Theatre"
-  city: "New York"
-  id: "5211"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1966-09-21"
+  closing: null
+counts:
+  previews: null
+  performances: 20
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Longacre Theatre"
+      city: "New York"
+      start: "1966-09-21"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Cicely Tyson"
+      person_id: "18256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ellen Holly"
+      person_id: "29946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gloria Foster"
+      person_id: "41058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "James Earl Jones"
+      person_id: "51464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Josephine Premice"
+      person_id: "60247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leon Bibb"
+      person_id: "66177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Moses Gunn"
+      person_id: "81973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Roscoe Lee Browne"
+      person_id: "96034"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Roscoe Lee Browne"
+      person_id: "96034"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+  producers:
+    - role: "producer"
+      name: "Ivor David Balding"
+      person_id: "49159"
+    - role: "associate producer"
+      name: "Stephen Aaron"
+      person_id: "101185"
+  crew:
+    - role: "production manager"
+      name: "Charles Maryan"
+      person_id: "16701"
+    - role: "stage manager"
+      name: "Ed Cambridge"
+      person_id: "26539"
+  orchestra:
+    - instrument: "bass"
+      performer: "Bill Lee"
+      person_id: "11186"
+      chair: null
+    - instrument: "percussion"
+      performer: "Floyd Williams"
+      person_id: "34394"
+      chair: null
+    - instrument: "guitar"
+      performer: "Stuart Scharf"
+      person_id: "101869"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "A Hand Is on the Gate"
+  url: "https://en.wikipedia.org/wiki/A_Hand_Is_on_the_Gate"
+  pageid: 30710810
+  match_score: 7
+  summary: "A Hand Is on the Gate is a collection of Black poetry and song that had a limited run on Broadway in 1966. The production marked the directorial debut of actor Roscoe Lee Browne, who also arranged the material and served as the show's emcee. It was produced by Ivor David Balding and Stephen Aaron; its music was arranged by Bill Lee and Stuart Scharf, and its lighting design was by Jules Fisher.\nThe cast of eight also included Josephine Premice—who received a Tony Award nomination as Best Featured or Supporting Actress in a Musical for her performance—as well as Leon Bibb, Gloria Foster, Moses Gunn, Ellen Holly, James Earl Jones and Cicely Tyson."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # A Hand is on the Gate
 
 *Original play · opened 21 September 1966 at the Longacre Theatre, New York*
+
+## Summary
+
+A Hand Is on the Gate is a collection of Black poetry and song that had a limited run on Broadway in 1966. The production marked the directorial debut of actor Roscoe Lee Browne, who also arranged the material and served as the show's emcee. It was produced by Ivor David Balding and Stephen Aaron; its music was arranged by Bill Lee and Stuart Scharf, and its lighting design was by Jules Fisher.
+The cast of eight also included Josephine Premice—who received a Tony Award nomination as Best Featured or Supporting Actress in a Musical for her performance—as well as Leon Bibb, Gloria Foster, Moses Gunn, Ellen Holly, James Earl Jones and Cicely Tyson.
 
 ## Run
 
@@ -34,16 +197,37 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 20 |
-| Theatre | Longacre Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Longacre Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Cicely Tyson, Ellen Holly, Gloria Foster, James Earl Jones, Josephine Premice, Leon Bibb, Moses Gunn, Roscoe Lee Browne |
+| Performer | Cicely Tyson |
+| Performer | Ellen Holly |
+| Performer | Gloria Foster |
+| Performer | James Earl Jones |
+| Performer | Josephine Premice |
+| Performer | Leon Bibb |
+| Performer | Moses Gunn |
+| Performer | Roscoe Lee Browne |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,17 +271,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | flutist | Sheldon Powell |
 | playwright | American Negroes |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Hand Is on the Gate](https://en.wikipedia.org/wiki/A_Hand_Is_on_the_Gate) (CC BY-SA).

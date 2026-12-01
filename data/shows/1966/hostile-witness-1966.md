@@ -1,30 +1,287 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323151"
 title: "Hostile Witness"
 slug: "hostile-witness-1966"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1966-02-17"
-closing_date: "1966-07-02"
-preview_date: null
-performances: 157
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1966-02-17"
+  closing: "1966-07-02"
+counts:
+  previews: null
+  performances: 157
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1966-02-17"
+      end: "1966-07-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Spectator and Court Personnel"
+      performer: "Alex Reed"
+      person_id: "2535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheila Larkin"
+      performer: "Angela Thornton"
+      person_id: "4992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Naylor"
+      performer: "Anthony Kemble Cooper"
+      person_id: "6194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Arthur Marlowe"
+      person_id: "7171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spectator and Court Personnel"
+      performer: "Dorothy James"
+      person_id: "25163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hamish Gillespie"
+      performer: "Edgar Daniels"
+      person_id: "26890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Hugh Maitland"
+      performer: "Geoffrey Lumsden"
+      person_id: "38210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Superintendent Eley"
+      performer: "Gerald Peters"
+      person_id: "39927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Percy"
+      performer: "Harvey Jason"
+      person_id: "44576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spectator and Court Personnel"
+      performer: "Jim Oyster"
+      person_id: "55533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prison Officer"
+      performer: "John Clark"
+      person_id: "57127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spectator and Court Personnel"
+      performer: "Katherine Hynes"
+      person_id: "62296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Gregory"
+      performer: "Margot Stevenson"
+      person_id: "72895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Justice Osborne"
+      performer: "Melville Cooper"
+      person_id: "78150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Peter Crossman"
+      performer: "Michael Allinson"
+      person_id: "78410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Milburn"
+      performer: "Norman Barrs"
+      person_id: "85358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Wimborne"
+      performer: "Peter Pagan"
+      person_id: "89370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon Crawford"
+      performer: "Ray Milland"
+      person_id: "91583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spectator and Court Personnel"
+      performer: "Robert Murch"
+      person_id: "94577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Usher"
+      performer: "Stafford Dickens"
+      person_id: "100770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spectator and Court Personnel"
+      performer: "Tom McDermott"
+      person_id: "105505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk of the Court"
+      performer: "Walter Thomson"
+      person_id: "109332"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Reginald Denham"
+      person_id: "92035"
+    - department: "design"
+      role: "assistant to the designer"
+      name: "Robert Rowe Paddock"
+      person_id: "89534"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+  producers:
+    - role: "associate producer"
+      name: "Anthony Parella"
+      person_id: "6230"
+    - role: "producer"
+      name: "Jay Julien"
+      person_id: "53297"
+    - role: "producer (by arrangement with)"
+      name: "Peter Saunders"
+      person_id: "89416"
+  crew:
+    - role: "stage manager"
+      name: "Arthur Marlowe"
+      person_id: "7171"
+    - role: "assistant stage manager"
+      name: "Jim Oyster"
+      person_id: "55533"
+    - role: "production stage manager"
+      name: "Paul A Foley"
+      person_id: "87405"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Hostile Witness"
+  url: "https://en.wikipedia.org/wiki/Hostile_Witness"
+  pageid: 19174632
+  match_score: 7
+  summary: "Hostile Witness is a 1968 British courtroom drama film based on a play by Jack Roffey, directed by Ray Milland (who had appeared in the play on Broadway) and starring Milland, Sylvia Syms, Raymond Huntley and Julian Holloway."
+  plot: "A distinguished barrister finds himself on the wrong side of the law when accused of the murder of the motorist who killed his daughter."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Hostile Witness
 
 *Original play · opened 17 February 1966 at the Music Box Theatre, New York*
+
+## Summary
+
+Hostile Witness is a 1968 British courtroom drama film based on a play by Jack Roffey, directed by Ray Milland (who had appeared in the play on Broadway) and starring Milland, Sylvia Syms, Raymond Huntley and Julian Holloway.
 
 ## Run
 
@@ -34,8 +291,14 @@ sources:
 | Previewed from | — |
 | Closed | 1966-07-02 |
 | Performances | 157 |
-| Theatre | Music Box Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,10 +319,23 @@ sources:
 | Sheila Larkin | Angela Thornton |
 | Simon Crawford | Ray Milland |
 | Sir Peter Crossman | Michael Allinson |
-| Spectator and Court Personnel | Alex Reed, Dorothy James, Jim Oyster, Katherine Hynes, Robert Murch, Tom McDermott |
+| Spectator and Court Personnel | Tom McDermott |
+| Spectator and Court Personnel | Dorothy James |
+| Spectator and Court Personnel | Alex Reed |
+| Spectator and Court Personnel | Jim Oyster |
+| Spectator and Court Personnel | Katherine Hynes |
+| Spectator and Court Personnel | Robert Murch |
 | Superintendent Eley | Gerald Peters |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -94,23 +370,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Paul A Foley |
 | stage manager | Arthur Marlowe |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Jack Roffey |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A distinguished barrister finds himself on the wrong side of the law when accused of the murder of the motorist who killed his daughter.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Hostile Witness](https://en.wikipedia.org/wiki/Hostile_Witness) (CC BY-SA).

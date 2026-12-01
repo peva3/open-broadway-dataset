@@ -1,30 +1,746 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3670"
 title: "The Boy From Oz"
 slug: "the-boy-from-oz-2003"
+aliases:
+  - "The Boy from Oz The Arena Musical (Australian revival title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "2003-10-16"
-closing_date: "2004-09-12"
-preview_date: null
-performances: 364
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Imperial Theatre"
-  city: "New York"
-  id: "5042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2003-10-16"
+  closing: "2004-09-12"
+counts:
+  previews: null
+  performances: 364
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Imperial Theatre (Broadway)"
+      city: "New York"
+      start: "2003-10-16"
+      end: "2004-09-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Marion Woolnough"
+      performer: "Beth Fowler"
+      person_id: "10295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Brad Anderson"
+      person_id: "12556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Brian J Marcum"
+      person_id: "12879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Christopher Freeman"
+      person_id: "18072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Colleen Hawks"
+      person_id: "19357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Heather Laws"
+      person_id: "44869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Allen"
+      performer: "Hugh Jackman"
+      person_id: "47684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judy Garland"
+      performer: "Isabel Keating"
+      person_id: "48910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greg Connell"
+      performer: "Jarrod Emick"
+      person_id: "53089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice the Rockette"
+      performer: "Jennifer Savelli"
+      person_id: "54601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Jessica Hartman"
+      person_id: "55165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mark Herron"
+      performer: "John Hill"
+      person_id: "57723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "John Hill"
+      person_id: "57724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Kelly Crandall"
+      person_id: "63079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Allen"
+      performer: "Kevin Spirtas"
+      person_id: "63722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Leslie Alexander"
+      person_id: "66639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Matthew Stocke"
+      person_id: "76780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Allen"
+      performer: "Michael Evan Halling"
+      person_id: "78640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick Woolnough/Dee Anthony"
+      performer: "Michael Mulheren"
+      person_id: "79006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "Mitchel David Federan"
+      person_id: "81179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Peter Allen"
+      performer: "\"ii\" Mitchel Federan"
+      person_id: "81180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Naleah Dey"
+      person_id: "83336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Nicholas Dromard"
+      person_id: "84560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nicolas Dromard"
+      person_id: "84759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy"
+      performer: "P J Verhoest"
+      person_id: "86468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pamela Jordan"
+      person_id: "86649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Liza Minnelli"
+      performer: "Stephanie J Block"
+      person_id: "101142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of Trio"
+      performer: "Stephanie Kurtzuba"
+      person_id: "101149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Stephanie Kurutzuba"
+      person_id: "101150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of Trio"
+      performer: "Tari Kelly"
+      person_id: "103097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chris Bell"
+      performer: "Timothy A Fitz gerald"
+      person_id: "105028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Timothy A Fitzgerald"
+      person_id: "105029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Todd Anderson"
+      person_id: "105214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tyler Hanes"
+      person_id: "106344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Victoria Lecta Cave"
+      person_id: "107293"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist (additional)"
+      name: "Carole Bayer Sager"
+      person_id: "14857"
+    - department: "music"
+      role: "associate conductor"
+      name: "Jim Laev"
+      person_id: "55503"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Mark Hummel"
+      person_id: "74669"
+    - department: "music"
+      role: "composer (additional music)"
+      name: "Marsha Malamet"
+      person_id: "74951"
+    - department: "music"
+      role: "orchestrator"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "musical director"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "lyricist"
+      name: "Peter Allen"
+      person_id: "88997"
+    - department: "music"
+      role: "composer (additional)"
+      name: "Tom Keane"
+      person_id: "105463"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Jessica Hartman"
+      person_id: "55165"
+    - department: "direction"
+      role: "choreographer"
+      name: "Joey McKneely"
+      person_id: "56662"
+    - department: "direction"
+      role: "director"
+      name: "Philip William McKinley"
+      person_id: "89874"
+    - department: "design"
+      role: "sound designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "David Peterson"
+      person_id: "22136"
+    - department: "design"
+      role: "lighting designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Michael Patterson"
+      person_id: "79053"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Michelle Habeck"
+      person_id: "79423"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
+    - department: "design"
+      role: "costume designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+  producers:
+    - role: "producer"
+      name: "Ben Gannon"
+      person_id: "9185"
+  crew:
+    - role: "production stage manager"
+      name: "Eileen F Haggerty"
+      person_id: "28749"
+    - role: "stage manager"
+      name: "Richard Rauscher"
+      person_id: "93074"
+    - role: "assistant stage manager"
+      name: "Tina M Newhauser"
+      person_id: "105135"
+  orchestra:
+    - instrument: "drums"
+      performer: "Brian Brake"
+      person_id: "12807"
+      chair: null
+    - instrument: "bass"
+      performer: "Cary Potts"
+      person_id: "15209"
+      chair: null
+    - instrument: "trombone"
+      performer: "Clint Sharman"
+      person_id: "19147"
+      chair: null
+    - instrument: "percussion"
+      performer: "Dan McMillan"
+      person_id: "20702"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Earl Gardner"
+      person_id: "26380"
+      chair: null
+    - instrument: "guitars"
+      performer: "J McGeehan"
+      person_id: "49634"
+      chair: null
+    - instrument: "lead trumpet"
+      performer: "Jeffrey Kievit"
+      person_id: "54311"
+      chair: null
+    - instrument: "reeds"
+      performer: "Ted Nash"
+      person_id: "103255"
+      chair: null
+    - instrument: "cello"
+      performer: "Vivian Israel"
+      person_id: "108165"
+      chair: null
+    - instrument: "violin"
+      performer: "Wende Namkung"
+      person_id: "109667"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2003-09-21"
+  last_week: "2004-09-12"
+  weeks: 51
+  total_gross: 42738338
+  total_attendance: 524857
+  total_performances: 364
+  average_ticket: 81.43
+  average_capacity_pct: 92.3
+  best_week: "2004-09-12"
+  best_week_gross: 1405141
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2003-09-21"
+      gross: 634326
+      attendance: 8239
+      capacity_pct: 82.02
+      performances: 0
+    - week: "2003-09-28"
+      gross: 630401
+      attendance: 8548
+      capacity_pct: 85.1
+      performances: 0
+    - week: "2003-10-05"
+      gross: 680310
+      attendance: 9094
+      capacity_pct: 90.53
+      performances: 0
+    - week: "2003-10-12"
+      gross: 703214
+      attendance: 9180
+      capacity_pct: 91.39
+      performances: 0
+    - week: "2003-10-19"
+      gross: 723126
+      attendance: 9348
+      capacity_pct: 81.43
+      performances: 4
+    - week: "2003-10-26"
+      gross: 829723
+      attendance: 10475
+      capacity_pct: 91.25
+      performances: 8
+    - week: "2003-11-02"
+      gross: 814761
+      attendance: 10044
+      capacity_pct: 87.49
+      performances: 8
+    - week: "2003-11-09"
+      gross: 869515
+      attendance: 10410
+      capacity_pct: 90.68
+      performances: 8
+    - week: "2003-11-16"
+      gross: 865233
+      attendance: 10451
+      capacity_pct: 91.04
+      performances: 8
+    - week: "2003-11-23"
+      gross: 839829
+      attendance: 10106
+      capacity_pct: 88.03
+      performances: 8
+    - week: "2003-11-30"
+      gross: 888023
+      attendance: 10459
+      capacity_pct: 91.11
+      performances: 8
+    - week: "2003-12-07"
+      gross: 894329
+      attendance: 10674
+      capacity_pct: 92.98
+      performances: 8
+    - week: "2003-12-14"
+      gross: 903804
+      attendance: 10792
+      capacity_pct: 94.01
+      performances: 8
+    - week: "2003-12-21"
+      gross: 772351
+      attendance: 9752
+      capacity_pct: 84.95
+      performances: 8
+    - week: "2003-12-28"
+      gross: 860929
+      attendance: 9705
+      capacity_pct: 84.54
+      performances: 8
+    - week: "2004-01-04"
+      gross: 920846
+      attendance: 10458
+      capacity_pct: 91.1
+      performances: 8
+    - week: "2004-01-11"
+      gross: 701543
+      attendance: 9173
+      capacity_pct: 79.9
+      performances: 8
+    - week: "2004-01-18"
+      gross: 701109
+      attendance: 9128
+      capacity_pct: 79.51
+      performances: 8
+    - week: "2004-01-25"
+      gross: 654699
+      attendance: 8781
+      capacity_pct: 76.49
+      performances: 8
+    - week: "2004-02-01"
+      gross: 592751
+      attendance: 7974
+      capacity_pct: 69.46
+      performances: 8
+    - week: "2004-02-08"
+      gross: 373000
+      attendance: 4978
+      capacity_pct: 86.72
+      performances: 4
+    - week: "2004-02-15"
+      gross: 749626
+      attendance: 9768
+      capacity_pct: 85.09
+      performances: 8
+    - week: "2004-02-22"
+      gross: 734640
+      attendance: 10632
+      capacity_pct: 92.61
+      performances: 8
+    - week: "2004-02-29"
+      gross: 678520
+      attendance: 9501
+      capacity_pct: 82.76
+      performances: 8
+    - week: "2004-03-07"
+      gross: 721546
+      attendance: 10179
+      capacity_pct: 88.67
+      performances: 8
+    - week: "2004-03-14"
+      gross: 787206
+      attendance: 11121
+      capacity_pct: 96.87
+      performances: 8
+    - week: "2004-03-21"
+      gross: 793894
+      attendance: 11128
+      capacity_pct: 96.93
+      performances: 8
+    - week: "2004-03-28"
+      gross: 797297
+      attendance: 11027
+      capacity_pct: 96.05
+      performances: 8
+    - week: "2004-04-11"
+      gross: 778276
+      attendance: 11052
+      capacity_pct: 96.27
+      performances: 8
+    - week: "2004-04-18"
+      gross: 813843
+      attendance: 10768
+      capacity_pct: 93.8
+      performances: 8
+    - week: "2004-04-25"
+      gross: 812849
+      attendance: 10888
+      capacity_pct: 94.84
+      performances: 8
+    - week: "2004-05-02"
+      gross: 773256
+      attendance: 10538
+      capacity_pct: 91.79
+      performances: 8
+    - week: "2004-05-09"
+      gross: 812001
+      attendance: 10862
+      capacity_pct: 94.62
+      performances: 8
+    - week: "2004-05-16"
+      gross: 864487
+      attendance: 11256
+      capacity_pct: 98.05
+      performances: 8
+    - week: "2004-05-23"
+      gross: 882129
+      attendance: 11292
+      capacity_pct: 98.36
+      performances: 8
+    - week: "2004-05-30"
+      gross: 860414
+      attendance: 11141
+      capacity_pct: 97.05
+      performances: 8
+    - week: "2004-06-06"
+      gross: 772662
+      attendance: 9876
+      capacity_pct: 98.32
+      performances: 7
+    - week: "2004-06-13"
+      gross: 905076
+      attendance: 11441
+      capacity_pct: 99.66
+      performances: 8
+    - week: "2004-06-20"
+      gross: 982845
+      attendance: 11466
+      capacity_pct: 99.88
+      performances: 8
+    - week: "2004-06-27"
+      gross: 989605
+      attendance: 11463
+      capacity_pct: 99.85
+      performances: 8
+    - week: "2004-07-04"
+      gross: 974850
+      attendance: 11388
+      capacity_pct: 99.2
+      performances: 8
+    - week: "2004-07-11"
+      gross: 876767
+      attendance: 10001
+      capacity_pct: 99.56
+      performances: 7
+    - week: "2004-07-18"
+      gross: 1021931
+      attendance: 11461
+      capacity_pct: 99.83
+      performances: 8
+    - week: "2004-07-25"
+      gross: 893974
+      attendance: 10027
+      capacity_pct: 99.82
+      performances: 7
+    - week: "2004-08-01"
+      gross: 1021728
+      attendance: 11462
+      capacity_pct: 99.84
+      performances: 8
+    - week: "2004-08-08"
+      gross: 912240
+      attendance: 10032
+      capacity_pct: 99.87
+      performances: 7
+    - week: "2004-08-15"
+      gross: 1060942
+      attendance: 11465
+      capacity_pct: 99.87
+      performances: 8
+    - week: "2004-08-22"
+      gross: 1057937
+      attendance: 11466
+      capacity_pct: 99.88
+      performances: 8
+    - week: "2004-08-29"
+      gross: 1062911
+      attendance: 11469
+      capacity_pct: 99.9
+      performances: 8
+    - week: "2004-09-05"
+      gross: 1085923
+      attendance: 11463
+      capacity_pct: 99.85
+      performances: 8
+    - week: "2004-09-12"
+      gross: 1405141
+      attendance: 11455
+      capacity_pct: 99.78
+      performances: 8
+wikipedia:
+  title: "The Boy from Oz"
+  url: "https://en.wikipedia.org/wiki/The_Boy_from_Oz"
+  pageid: 961978
+  match_score: 9
+  summary: "The Boy from Oz is an Australian jukebox musical based on the life of singer and songwriter Peter Allen, featuring songs written by him. The book commissioned for the musical is by Nick Enright, based on Stephen MacLean's 1996 biography of Allen.\nPremiering in Australia in 1998 starring Todd McKenney, a revised version of the musical, written by Martin Sherman, opened on Broadway in 2003, with Hugh Jackman in the title role.\nAt the ARIA Music Awards of 1998 the cast recording won the ARIA Award for Best Original Soundtrack, Cast or Show Album."
+  plot: "This synopsis applies to the North American production.\n\nAct I\nThe musical begins with Australian performer Peter Allen recalling his life story, coming to terms with who he was (\"The Lives of Me\"). Afterwards, we go back to Allen's childhood in Tenterfield, Australia, where a young boy named Peter Woolnough is performing in local bars for money (\"When I Get My Name in Lights\"). Peter grows up and joins with Chris Bell to become the Allen Brothers, and they perform in Australian Bandstand (\"Love Crazy\"). After great success in Australia, the Allen Brothers perform in a Hong Kong Hilton hotel to Chinese businessmen. One evening, another person is watching them from the bar: the legendary The Wizard of Oz star Judy Garland. Peter convinces Judy to perform with them (\"All I Wanted Was the Dream\"), and Judy takes Peter to be the opening act in her concert in New York (\"Only an Older Woman\").\nWhile in New York, Peter is introduced to Judy's daughter, Liza Minnelli, and they fall in love (\"Best That You Can Do\"). There are rumors of Peter's homosexuality, and Judy warns Liza (\"Don't Wish Too Hard\"). Liza gives no attention to her warning and marries Peter (\"Come Save Me\").\nPeter makes some mistakes, and at one of his all night parties, Liza walks in on him (\"Continental American\"), further fueling her suspicions that he is gay. Liza is working hard to get her career going (\"She Loves to Hear the Music\"), in contrast to Peter's excessive lifestyle. Judy dies, and Peter honors her (\"Quiet Please, There's a Lady on Stage\"). Liza's world comes crashing down as a result of her mother's death.\nLiza confronts Peter on his alleged homosexuality, and their marriage ends (\"I'd Rather Leave While I'm in Love\"). Peter returns to Australia but realizes that he is not who people thought he was (\"Not the Boy Next Door\").\n\nAct II\nBack in the US, Peter has gone solo and comes to terms with his bisexuality (\"Bi-Coastal\"). He meets the hardworking fashion model Gregory Connell. Greg does not want to be a part of Peter's life in show business, but he falls in love with Peter (\"If You Were Wondering\"). They soon get discovered by music producer Dee Anthony, and he gets them a gig at the Copacabana in New York (\"Sure Thing Baby\"). Peter's career takes off, and he wins an Oscar for \"Best That You Can Do\", in addition to writing songs that were covered by artists Olivia Newton-John and Frank Sinatra. Peter gives his best performance in the Radio City Music Hall with The Rockettes (\"Everything Old is New Again\"), and is surprised to know his mother is also in love.\nGreg becomes stricken with advanced HIV, (then known as AIDS defining illness), and even though Peter tries to help him carry on, he succumbs to his illness (\"Love Don't Need a Reason\"). Peter also becomes sick with advanced HIV, but Greg's spirit urges him to carry on (\"I Honestly Love You\"). Liza offers her support to Peter, and they both realize they had successful lives and careers without each other (\"You and Me\").\nPeter returns to Australia and tries to tell his mother about his illness, but ultimately can't find a way to tell her. He then performs one last magnificent concert for Australia (\"I Still Call Australia Home\"), and witnesses a last flashback of his mother's love for him (\"Don't Cry Out Loud\"). Peter reflects on his life, realizing he has no regrets, before he ultimately succumbs to his disease (\"Once Before I Go\"), but not before going out in style with a farewell performance (\"I Go to Rio\"), joined by the entire cast."
+  awards_text: "The original Australian production was also received six Melbourne Green Room Awards for 1999, including Outstanding Contribution by a Music Theatre Management.  It was also nominated for the Green Room Award for Best New Australian Play."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Boy From Oz
 
 *Original musical · opened 16 October 2003 at the Imperial Theatre (Broadway), New York*
+
+## Summary
+
+The Boy from Oz is an Australian jukebox musical based on the life of singer and songwriter Peter Allen, featuring songs written by him. The book commissioned for the musical is by Nick Enright, based on Stephen MacLean's 1996 biography of Allen.
+Premiering in Australia in 1998 starring Todd McKenney, a revised version of the musical, written by Martin Sherman, opened on Broadway in 2003, with Hugh Jackman in the title role.
+At the ARIA Music Awards of 1998 the cast recording won the ARIA Award for Best Original Soundtrack, Cast or Show Album.
 
 ## Run
 
@@ -34,29 +750,60 @@ sources:
 | Previewed from | — |
 | Closed | 2004-09-12 |
 | Performances | 364 |
-| Theatre | Imperial Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Imperial Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Alice the Rockette | Jennifer Savelli |
-| Boy | Mitchel David Federan, P J Verhoest |
+| Boy | Mitchel David Federan |
+| Boy | P J Verhoest |
 | Chris Bell | Timothy A Fitz gerald |
 | Dick Woolnough/Dee Anthony | Michael Mulheren |
-| Ensemble | Colleen Hawks, Heather Laws, Naleah Dey, Nicolas Dromard, Pamela Jordan, Tyler Hanes, Victoria Lecta Cave |
-| Ensemble/Other Roles | Brad Anderson, Brian J Marcum, Christopher Freeman, Jessica Hartman, John Hill, Kelly Crandall, Leslie Alexander, Matthew Stocke, Nicholas Dromard, Stephanie Kurutzuba, Timothy A Fitzgerald, Todd Anderson |
+| Ensemble | Tyler Hanes |
+| Ensemble | Victoria Lecta Cave |
+| Ensemble | Colleen Hawks |
+| Ensemble | Heather Laws |
+| Ensemble | Naleah Dey |
+| Ensemble | Nicolas Dromard |
+| Ensemble | Pamela Jordan |
+| Ensemble/Other Roles | Stephanie Kurutzuba |
+| Ensemble/Other Roles | Timothy A Fitzgerald |
+| Ensemble/Other Roles | Todd Anderson |
+| Ensemble/Other Roles | Brad Anderson |
+| Ensemble/Other Roles | Brian J Marcum |
+| Ensemble/Other Roles | Christopher Freeman |
+| Ensemble/Other Roles | Jessica Hartman |
+| Ensemble/Other Roles | John Hill |
+| Ensemble/Other Roles | Kelly Crandall |
+| Ensemble/Other Roles | Leslie Alexander |
+| Ensemble/Other Roles | Matthew Stocke |
+| Ensemble/Other Roles | Nicholas Dromard |
 | Greg Connell | Jarrod Emick |
 | Judy Garland | Isabel Keating |
 | Liza Minnelli | Stephanie J Block |
 | Marion Woolnough | Beth Fowler |
 | Mark Herron | John Hill |
-| Member of Trio | Stephanie Kurtzuba, Tari Kelly |
-| Peter Allen | Hugh Jackman, Kevin Spirtas, Michael Evan Halling |
+| Member of Trio | Stephanie Kurtzuba |
+| Member of Trio | Tari Kelly |
+| Peter Allen | Hugh Jackman |
+| Peter Allen | Kevin Spirtas |
+| Peter Allen | Michael Evan Halling |
 | Young Peter Allen | "ii" Mitchel Federan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -149,16 +896,57 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 51 |
+| First report | 2003-09-21 |
+| Last report | 2004-09-12 |
+| Total gross | $42,738,338 |
+| Paid attendance | 524,857 |
+| Reported performances | 364 |
+| Average ticket | $81.43 |
+| Average capacity | 92.3% |
+| Best week | 2004-09-12 · $1,405,141 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+This synopsis applies to the North American production.
+
+Act I
+The musical begins with Australian performer Peter Allen recalling his life story, coming to terms with who he was ("The Lives of Me"). Afterwards, we go back to Allen's childhood in Tenterfield, Australia, where a young boy named Peter Woolnough is performing in local bars for money ("When I Get My Name in Lights"). Peter grows up and joins with Chris Bell to become the Allen Brothers, and they perform in Australian Bandstand ("Love Crazy"). After great success in Australia, the Allen Brothers perform in a Hong Kong Hilton hotel to Chinese businessmen. One evening, another person is watching them from the bar: the legendary The Wizard of Oz star Judy Garland. Peter convinces Judy to perform with them ("All I Wanted Was the Dream"), and Judy takes Peter to be the opening act in her concert in New York ("Only an Older Woman").
+While in New York, Peter is introduced to Judy's daughter, Liza Minnelli, and they fall in love ("Best That You Can Do"). There are rumors of Peter's homosexuality, and Judy warns Liza ("Don't Wish Too Hard"). Liza gives no attention to her warning and marries Peter ("Come Save Me").
+Peter makes some mistakes, and at one of his all night parties, Liza walks in on him ("Continental American"), further fueling her suspicions that he is gay. Liza is working hard to get her career going ("She Loves to Hear the Music"), in contrast to Peter's excessive lifestyle. Judy dies, and Peter honors her ("Quiet Please, There's a Lady on Stage"). Liza's world comes crashing down as a result of her mother's death.
+Liza confronts Peter on his alleged homosexuality, and their marriage ends ("I'd Rather Leave While I'm in Love"). Peter returns to Australia but realizes that he is not who people thought he was ("Not the Boy Next Door").
+
+Act II
+Back in the US, Peter has gone solo and comes to terms with his bisexuality ("Bi-Coastal"). He meets the hardworking fashion model Gregory Connell. Greg does not want to be a part of Peter's life in show business, but he falls in love with Peter ("If You Were Wondering"). They soon get discovered by music producer Dee Anthony, and he gets them a gig at the Copacabana in New York ("Sure Thing Baby"). Peter's career takes off, and he wins an Oscar for "Best That You Can Do", in addition to writing songs that were covered by artists Olivia Newton-John and Frank Sinatra. Peter gives his best performance in the Radio City Music Hall with The Rockettes ("Everything Old is New Again"), and is surprised to know his mother is also in love.
+Greg becomes stricken with advanced HIV, (then known as AIDS defining illness), and even though Peter tries to help him carry on, he succumbs to his illness ("Love Don't Need a Reason"). Peter also becomes sick with advanced HIV, but Greg's spirit urges him to carry on ("I Honestly Love You"). Liza offers her support to Peter, and they both realize they had successful lives and careers without each other ("You and Me").
+Peter returns to Australia and tries to tell his mother about his illness, but ultimately can't find a way to tell her. He then performs one last magnificent concert for Australia ("I Still Call Australia Home"), and witnesses a last flashback of his mother's love for him ("Don't Cry Out Loud"). Peter reflects on his life, realizing he has no regrets, before he ultimately succumbs to his disease ("Once Before I Go"), but not before going out in style with a farewell performance ("I Go to Rio"), joined by the entire cast.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Boy from Oz](https://en.wikipedia.org/wiki/The_Boy_from_Oz) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

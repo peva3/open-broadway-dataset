@@ -1,31 +1,441 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2712"
 title: "Golden Rainbow"
 slug: "golden-rainbow-1968"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1968-02-04"
-closing_date: "1969-01-11"
-preview_date: null
-performances: 383
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Forrest Theatre"
-  city: "Philadelphia"
-  id: "5124"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1968-02-04"
+  closing: "1969-01-11"
+counts:
+  previews: null
+  performances: 383
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Forrest Theatre"
+        city: "Philadelphia"
+        start: "1968-02-04"
+        end: "1969-01-11"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Mr. Novotny"
+      performer: "Alan Kass"
+      person_id: "1855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Alice Glenn"
+      person_id: "3282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hero"
+      performer: "Antony De Vecci"
+      person_id: "6387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Bernadette Brookes"
+      person_id: "9559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Betty Jo Alvies"
+      person_id: "10665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Blair Hammond"
+      person_id: "11697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Carol Conte"
+      person_id: "14696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Carole Bishop"
+      person_id: "14858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Reporter"
+      performer: "Charles Karel"
+      person_id: "16551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ally"
+      performer: "Dewey Golkin"
+      person_id: "23216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lead Dancer"
+      performer: "Diana Saunders"
+      person_id: "23317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judy Harris"
+      performer: "Eydie Gorme"
+      person_id: "33112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Magruder"
+      performer: "Fay Sappington"
+      person_id: "33529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Frank Pietri"
+      person_id: "35858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerome Stone"
+      performer: "Gene Foote"
+      person_id: "37935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Hausknecht"
+      performer: "Howard Mann"
+      person_id: "47479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jean Preece"
+      person_id: "53711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nebuchandnezzar"
+      performer: "John Anania"
+      person_id: "56773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joseph Sirola"
+      person_id: "60023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Reporter"
+      performer: "Lanier Davis"
+      person_id: "64599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Umbawa"
+      performer: "Larry Merritt"
+      person_id: "64753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Linda Jorgens"
+      person_id: "67771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chancellor"
+      performer: "Mace Barrett"
+      person_id: "71176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Maralyn Miles"
+      person_id: "71968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosemary Garrity"
+      performer: "Marilyn Cooper"
+      person_id: "73822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Michael Shawn"
+      person_id: "79168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Michael Vita"
+      person_id: "79264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Rae Samuels"
+      person_id: "90929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Korngold"
+      performer: "Sam Kressen"
+      person_id: "98127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ally"
+      performer: "Scott Jacoby"
+      person_id: "98999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Diamond"
+      performer: "Sid Raymond"
+      person_id: "100039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry Davis"
+      performer: "Steve Lawrence"
+      person_id: "101539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Susan Donovan"
+      person_id: "102068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stripper"
+      performer: "Thelma Sherr"
+      person_id: "104067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Tina Faye"
+      person_id: "105126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Tom Rolla"
+      person_id: "105588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Wayne Boyd"
+      person_id: "109588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prospector"
+      performer: "Will Hussung"
+      person_id: "109982"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Elliot Lawrence"
+      person_id: "30056"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Joseph Mele"
+      person_id: "59848"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "orchestrator"
+      name: "Pat Williams"
+      person_id: "86887"
+    - department: "music"
+      role: "lyricist"
+      name: "Walter Marks"
+      person_id: "109190"
+    - department: "direction"
+      role: "director"
+      name: "Arthur Storch"
+      person_id: "7327"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Iris Merlis"
+      person_id: "48625"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Martin Allen"
+      person_id: "75207"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Nancy Van+Rijn"
+      person_id: "83608"
+    - department: "direction"
+      role: "choreographer"
+      name: "Tom Panko"
+      person_id: "105550"
+    - department: "design"
+      role: "costume designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Frank Spencer"
+      person_id: "35974"
+    - department: "design"
+      role: "assistant to the scenic designer"
+      name: "John Jay Moore"
+      person_id: "57835"
+  producers:
+    - role: "producer"
+      name: "Joseph P Harris"
+      person_id: "59899"
+    - role: "assistant to the producers"
+      name: "Nancy Simmons"
+      person_id: "83590"
+  crew:
+    - role: "stage manager"
+      name: "George Thorn"
+      person_id: "39476"
+    - role: "assistant stage manager"
+      name: "Peter Stern"
+      person_id: "89438"
+    - role: "production stage manager"
+      name: "Terence Little"
+      person_id: "103420"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Golden Rainbow (musical)"
+  url: "https://en.wikipedia.org/wiki/Golden_Rainbow_%28musical%29"
+  pageid: 18482538
+  match_score: 13
+  summary: "Golden Rainbow is a musical in two acts with music and lyrics by Walter Marks and a book by Ernest Kinoy. The musical was based on the film adaptation (by screenwriter Arnold Schulman) of the play A Hole in the Head. It opened on Broadway in 1968. It starred Steve Lawrence and Eydie Gormé until it closed in early 1969.\nThe stars of Golden Rainbow, Steve Lawrence and Eydie Gormé, were well-known from their extensive work in music, film, and television during the 1950s and 1960s. The musical featured the song \"I've Gotta Be Me\", released as a single in the late 1960s by both Lawrence and Sammy Davis Jr. The Osmond Brothers sang the title song \"Golden Rainbow\" on an episode of The Magical World of Disney.\nAuthor William Goldman had a chapter about Golden Rainbow in his book The Season: A Candid Look at Broadway, which was written while the show was preparing for Broadway. The chapter, titled \"Washing Garbage,\" stated that the material suffered from attempts to bring it to expected levels."
+  plot: "The show concerns Larry Davis, a man living in Las Vegas and raising his young son alone. His late wife's sister arrives and tries to bring stability to the boy's life, but unintentionally falls in love with her brother-in-law."
+  awards_text: "Although the musical did not win any Tony Awards, child actor Scott Jacoby was nominated for Best Featured Actor in a Musical, and Robert Randolph was nominated for Best Scenic Design.\nOn September 23 to October 1, 2023, the York Theater produced a limited run Off-Broadway revival of the musical. It starred Max Von Essen as Larry, Benjamin Pajak as Ally and Mara Davi as Judy. The composer and lyricist, Walter Marks, was directly involved in this production."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Golden Rainbow
 
 *Original musical · opened 04 February 1968 at the Forrest Theatre, Philadelphia*
+
+## Summary
+
+Golden Rainbow is a musical in two acts with music and lyrics by Walter Marks and a book by Ernest Kinoy. The musical was based on the film adaptation (by screenwriter Arnold Schulman) of the play A Hole in the Head. It opened on Broadway in 1968. It starred Steve Lawrence and Eydie Gormé until it closed in early 1969.
+The stars of Golden Rainbow, Steve Lawrence and Eydie Gormé, were well-known from their extensive work in music, film, and television during the 1950s and 1960s. The musical featured the song "I've Gotta Be Me", released as a single in the late 1960s by both Lawrence and Sammy Davis Jr. The Osmond Brothers sang the title song "Golden Rainbow" on an episode of The Magical World of Disney.
+Author William Goldman had a chapter about Golden Rainbow in his book The Season: A Candid Look at Broadway, which was written while the show was preparing for Broadway. The chapter, titled "Washing Garbage," stated that the material suffered from attempts to bring it to expected levels.
 
 ## Run
 
@@ -35,16 +445,39 @@ sources:
 | Previewed from | — |
 | Closed | 1969-01-11 |
 | Performances | 383 |
-| Theatre | Forrest Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Forrest Theatre | Philadelphia | 1968-02-04 | 1969-01-11 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Ally | Dewey Golkin, Scott Jacoby |
+| Ally | Dewey Golkin |
+| Ally | Scott Jacoby |
 | Chancellor | Mace Barrett |
-| Dancer | Alice Glenn, Blair Hammond, Carol Conte, Carole Bishop, Jean Preece, Linda Jorgens, Maralyn Miles, Michael Shawn, Michael Vita, Susan Donovan, Tina Faye, Tom Rolla, Wayne Boyd |
+| Dancer | Susan Donovan |
+| Dancer | Tina Faye |
+| Dancer | Tom Rolla |
+| Dancer | Wayne Boyd |
+| Dancer | Blair Hammond |
+| Dancer | Carol Conte |
+| Dancer | Carole Bishop |
+| Dancer | Alice Glenn |
+| Dancer | Jean Preece |
+| Dancer | Linda Jorgens |
+| Dancer | Maralyn Miles |
+| Dancer | Michael Shawn |
+| Dancer | Michael Vita |
 | First Reporter | Charles Karel |
 | Hero | Antony De Vecci |
 | Jerome Stone | Gene Foote |
@@ -62,11 +495,17 @@ sources:
 | Rosemary Garrity | Marilyn Cooper |
 | Sam | Frank Pietri |
 | Second Reporter | Lanier Davis |
-| Show Girl | Bernadette Brookes, Betty Jo Alvies, Rae Samuels |
+| Show Girl | Betty Jo Alvies |
+| Show Girl | Rae Samuels |
+| Show Girl | Bernadette Brookes |
 | Stripper | Thelma Sherr |
 | Umbawa | Larry Merritt |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -115,6 +554,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Terence Little |
 | stage manager | George Thorn |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -122,18 +565,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Ernest Kinoy |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The show concerns Larry Davis, a man living in Las Vegas and raising his young son alone. His late wife's sister arrives and tries to bring stability to the boy's life, but unintentionally falls in love with her brother-in-law.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Listed theatre is in Philadelphia, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Golden Rainbow (musical)](https://en.wikipedia.org/wiki/Golden_Rainbow_%28musical%29) (CC BY-SA).

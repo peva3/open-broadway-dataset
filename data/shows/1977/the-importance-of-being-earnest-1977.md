@@ -1,30 +1,218 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323589"
 title: "The Importance of Being Earnest"
 slug: "the-importance-of-being-earnest-1977"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1977-06-16"
-closing_date: "1977-08-28"
-preview_date: null
-performances: 85
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Circle in the Square"
-  city: "New York"
-  id: "5230"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1977-06-16"
+  closing: "1977-08-28"
+counts:
+  previews: null
+  performances: 85
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Circle in the Square (Broadway)"
+      city: "New York"
+      start: "1977-06-16"
+      end: "1977-08-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Cecily Cardew"
+      performer: "Barbara Berge"
+      person_id: "8138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Prism"
+      performer: "Dorothy Blackburn"
+      person_id: "24882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Bracknell"
+      performer: "Elizabeth Wilson"
+      person_id: "29809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Canon Chasuble, D.D."
+      performer: "G Wood"
+      person_id: "37394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Worthing, J.P."
+      performer: "James Valentine"
+      person_id: "52240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Algernon Moncrieff"
+      performer: "John Glover"
+      person_id: "57566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lane"
+      performer: "\"i\" John Rose"
+      person_id: "58458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecily Cardew"
+      performer: "Kathleen Widdoes"
+      person_id: "62566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Prism"
+      performer: "Mary Louise Wilson"
+      person_id: "76021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lane"
+      performer: "Munson Hicks"
+      person_id: "82882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Honorable Gwendolyn Fairfax"
+      performer: "Patricia Conolly"
+      person_id: "86953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merriman"
+      performer: "Thomas Ruisinger"
+      person_id: "104733"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "design"
+      role: "costume designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "lighting designer"
+      name: "John McLain"
+      person_id: "58126"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "scenic designer"
+      name: "Zack Brown"
+      person_id: "112489"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "James Bernardi"
+      person_id: "51218"
+    - role: "production stage manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Importance of Being Earnest"
+  url: "https://en.wikipedia.org/wiki/The_Importance_of_Being_Earnest"
+  pageid: 31067
+  match_score: 4
+  summary: "The Importance of Being Earnest, a Trivial Comedy for Serious People is a play by Oscar Wilde, the last of his four drawing-room plays, following Lady Windermere's Fan (1892), A Woman of No Importance (1893)  and An Ideal Husband (1895). First performed on 14 February 1895 at the St James's Theatre in London, it is a farcical comedy depicting the tangled affairs of two young men about town who lead double lives to evade unwanted social obligations, both assuming the name Ernest while wooing the two young women of their affections.\nThe play, celebrated for its wit and repartee, parodies contemporary dramatic norms, gently satirises late Victorian manners, and introduces – in addition to the two pairs of young lovers – the formidable Lady Bracknell, the fussy governess Miss Prism and the benign and scholarly Canon Chasuble. Contemporary reviews in Britain and overseas praised the play's humour, although some critics had reservations about its lack of social messages.\nThe successful opening night marked the climax of Wilde's career but was followed within weeks by his downfall. The Marquess of Queensberry, whose son Lord Alfred Douglas was Wilde's lover, unsuccessfully schemed to …"
+  plot: "The play is set in \"The Present\" (1895 at the time of the premiere)."
+  awards_text: "In 2016, Suchet was nominated for Best Actor in a Supporting Role as Lady Bracknell. In 2025, The National Theatre production was nominated for Best Revival, and Clarke was nominated for Best Actress in a Supporting Role."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Importance of Being Earnest
 
 *Revival play · opened 16 June 1977 at the Circle in the Square (Broadway), New York*
+
+## Summary
+
+The Importance of Being Earnest, a Trivial Comedy for Serious People is a play by Oscar Wilde, the last of his four drawing-room plays, following Lady Windermere's Fan (1892), A Woman of No Importance (1893)  and An Ideal Husband (1895). First performed on 14 February 1895 at the St James's Theatre in London, it is a farcical comedy depicting the tangled affairs of two young men about town who lead double lives to evade unwanted social obligations, both assuming the name Ernest while wooing the two young women of their affections.
+The play, celebrated for its wit and repartee, parodies contemporary dramatic norms, gently satirises late Victorian manners, and introduces – in addition to the two pairs of young lovers – the formidable Lady Bracknell, the fussy governess Miss Prism and the benign and scholarly Canon Chasuble. Contemporary reviews in Britain and overseas praised the play's humour, although some critics had reservations about its lack of social messages.
+The successful opening night marked the climax of Wilde's career but was followed within weeks by his downfall. The Marquess of Queensberry, whose son Lord Alfred Douglas was Wilde's lover, unsuccessfully schemed to …
 
 ## Run
 
@@ -34,24 +222,41 @@ sources:
 | Previewed from | — |
 | Closed | 1977-08-28 |
 | Performances | 85 |
-| Theatre | Circle in the Square (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Circle in the Square (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Algernon Moncrieff | John Glover |
-| Cecily Cardew | Barbara Berge, Kathleen Widdoes |
+| Cecily Cardew | Kathleen Widdoes |
+| Cecily Cardew | Barbara Berge |
 | Honorable Gwendolyn Fairfax | Patricia Conolly |
 | John Worthing, J.P. | James Valentine |
 | Lady Bracknell | Elizabeth Wilson |
-| Lane | "i" John Rose, Munson Hicks |
+| Lane | "i" John Rose |
+| Lane | Munson Hicks |
 | Merriman | Thomas Ruisinger |
-| Miss Prism | Dorothy Blackburn, Mary Louise Wilson |
+| Miss Prism | Dorothy Blackburn |
+| Miss Prism | Mary Louise Wilson |
 | Reverend Canon Chasuble, D.D. | G Wood |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,6 +292,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Randall Brooks |
 | stage manager | James Bernardi |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -96,17 +305,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Martha Swope |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is set in "The Present" (1895 at the time of the premiere).
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Importance of Being Earnest](https://en.wikipedia.org/wiki/The_Importance_of_Being_Earnest) (CC BY-SA).

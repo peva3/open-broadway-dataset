@@ -1,30 +1,273 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321940"
 title: "The Front Page"
 slug: "the-front-page-1946"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1946-09-04"
-closing_date: "1946-11-09"
-preview_date: null
-performances: 79
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1946-09-04"
+  closing: "1946-11-09"
+counts:
+  previews: null
+  performances: 79
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1946-09-04"
+      end: "1946-11-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Walter Burns"
+      performer: "Arnold Moss"
+      person_id: "6727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McCue"
+      performer: "Benny Baker"
+      person_id: "9492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jennie"
+      performer: "Blanche Lytell"
+      person_id: "11815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Murphy"
+      performer: "Bruce MacFarlane"
+      person_id: "13212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Grant"
+      performer: "Cora Witherspoon"
+      person_id: "19708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woodenshoes Eichorn"
+      performer: "Curtis Karpe"
+      person_id: "20138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mayor"
+      performer: "Edward H Robins"
+      person_id: "27943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl"
+      performer: "Fred Bemis"
+      person_id: "36308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl Williams"
+      performer: "George Lyons"
+      person_id: "39061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Pincus"
+      performer: "Harold Grau"
+      person_id: "43292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Schlosser"
+      performer: "Isabel Bonner"
+      person_id: "48878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Endicott"
+      performer: "Jack Arnold"
+      person_id: "50052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diamond Louis"
+      performer: "Joe De Santis"
+      person_id: "56289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony"
+      performer: "Leonard Yorr"
+      person_id: "66473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hildy Johnson"
+      performer: "Lew Parker"
+      person_id: "66967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mollie Malloy"
+      performer: "Olive Deering"
+      person_id: "85847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kruger"
+      performer: "Pat Harrington"
+      person_id: "86803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schwartz"
+      performer: "Ray Walston"
+      person_id: "91647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilson"
+      performer: "\"ii\" Roger Clark"
+      person_id: "95366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bensinger"
+      performer: "Rolly Beck"
+      person_id: "95555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank"
+      performer: "Vic Whitlock"
+      person_id: "107080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff Hartman"
+      performer: "William Lynn"
+      person_id: "111102"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Charles MacArthur"
+      person_id: "16673"
+    - department: "design"
+      role: "costume designer"
+      name: "Irene Aronson"
+      person_id: "48385"
+    - department: "design"
+      role: "scenic designer"
+      name: "Nat Karson"
+      person_id: "83728"
+  producers:
+    - role: "producer"
+      name: "Thomas Spengler"
+      person_id: "104762"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Front Page"
+  url: "https://en.wikipedia.org/wiki/The_Front_Page"
+  pageid: 61051
+  match_score: 5
+  summary: "The Front Page is a Broadway comedy about newspaper reporters on the police beat. Written by former Chicago reporters Ben Hecht and Charles MacArthur, it was first produced in 1928 and has been adapted for the cinema several times."
+  plot: "The play's single set is the dingy press room of Chicago's Criminal Courts Building, overlooking the gallows behind the Cook County Jail. Reporters from most of the city's newspapers are passing the time with poker and pungent wisecracks about the news of the day. Soon they will witness the hanging of Earl Williams, a white man and supposed Communist revolutionary convicted of killing a black policeman. Hildy Johnson, cocky star reporter for the Examiner, is late. He appears only to say goodbye; he is quitting to get a respectable job and be married. Suddenly the reporters hear that Earl Williams has escaped from the jail. All but Hildy stampede out for more information. As Hildy tries to decide how to react, Williams comes in through the window. He tells Hildy he is no revolutionary, and that he shot the police officer by accident. The reporter realizes this bewildered, harmless little man was railroaded—just to help the crooked mayor and sheriff pick up enough black votes to win re-election. It is the story of a lifetime. Hildy helps Williams hide inside a roll-top desk. His daunting challenge now is to get Williams out of the building to a safe place for an interview before rival reporters or trigger-happy policemen discover him. Hildy has no choice but to ask for help from Walter Burns, managing editor of the Examiner—a devious tyrant who would do just about anything to keep Hildy with the newspaper."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Front Page
 
 *Revival play · opened 04 September 1946 at the Royale Theatre, New York*
+
+## Summary
+
+The Front Page is a Broadway comedy about newspaper reporters on the police beat. Written by former Chicago reporters Ben Hecht and Charles MacArthur, it was first produced in 1928 and has been adapted for the cinema several times.
 
 ## Run
 
@@ -34,8 +277,14 @@ sources:
 | Previewed from | — |
 | Closed | 1946-11-09 |
 | Performances | 79 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -64,7 +313,15 @@ sources:
 | Wilson | "ii" Roger Clark |
 | Woodenshoes Eichorn | Curtis Karpe |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,24 +342,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Thomas Spengler |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Charles MacArthur |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play's single set is the dingy press room of Chicago's Criminal Courts Building, overlooking the gallows behind the Cook County Jail. Reporters from most of the city's newspapers are passing the time with poker and pungent wisecracks about the news of the day. Soon they will witness the hanging of Earl Williams, a white man and supposed Communist revolutionary convicted of killing a black policeman. Hildy Johnson, cocky star reporter for the Examiner, is late. He appears only to say goodbye; he is quitting to get a respectable job and be married. Suddenly the reporters hear that Earl Williams has escaped from the jail. All but Hildy stampede out for more information. As Hildy tries to decide how to react, Williams comes in through the window. He tells Hildy he is no revolutionary, and that he shot the police officer by accident. The reporter realizes this bewildered, harmless little man was railroaded—just to help the crooked mayor and sheriff pick up enough black votes to win re-election. It is the story of a lifetime. Hildy helps Williams hide inside a roll-top desk. His daunting challenge now is to get Williams out of the building to a safe place for an interview before rival reporters or trigger-happy policemen discover him. Hildy has no choice but to ask for help from Walter Burns, managing editor of the Examiner—a devious tyrant who would do just about anything to keep Hildy with the newspaper.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Front Page](https://en.wikipedia.org/wiki/The_Front_Page) (CC BY-SA).

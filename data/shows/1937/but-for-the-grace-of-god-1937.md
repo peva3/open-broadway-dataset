@@ -1,30 +1,344 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317851"
 title: "But For the Grace of God"
 slug: "but-for-the-grace-of-god-1937"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1937-01-12"
-closing_date: null
-preview_date: null
-performances: 42
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Guild Theatre"
-  city: "New York"
-  id: "7024"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1937-01-12"
+  closing: null
+counts:
+  previews: null
+  performances: 42
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Guild Theatre"
+      city: "New York"
+      start: "1937-01-12"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Wilson"
+      performer: "Anthony Ross"
+      person_id: "6256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mooch"
+      performer: "Arthur Bruce"
+      person_id: "6878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Sullivan"
+      performer: "Beatrice Moreland"
+      person_id: "8846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Woman"
+      performer: "Blossom MacDonald"
+      person_id: "11900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rusek"
+      performer: "Clem Willenchik"
+      person_id: "18956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Woman"
+      performer: "Dorothy Scott"
+      person_id: "25385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sharkey"
+      performer: "Edgerton Paul"
+      person_id: "26970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Shay"
+      performer: "Frank Gabrielson"
+      person_id: "35470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie"
+      performer: "Gene Lowe"
+      person_id: "37982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosey"
+      performer: "Gilda Oakleaf"
+      person_id: "40532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertha"
+      performer: "Harriet Caron"
+      person_id: "43517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle Louis"
+      performer: "Harry Levian"
+      person_id: "44177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bugsey"
+      performer: "Jack Arnold"
+      person_id: "50052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Adamec"
+      performer: "James Bell"
+      person_id: "51211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josey"
+      performer: "James McCallion"
+      person_id: "51883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Petey"
+      performer: "Joey Brown"
+      person_id: "56645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zhlub"
+      performer: "John Call"
+      person_id: "57060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kababian"
+      performer: "Joseph Greenwald"
+      person_id: "59632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hannah Adamec"
+      performer: "Kathryn Grill"
+      person_id: "62624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mickey"
+      performer: "Leslie Klein"
+      person_id: "66714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Whitey"
+      performer: "Lester Lonergan III"
+      person_id: "66845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanley"
+      performer: "Maurice Burke"
+      person_id: "77110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralphey"
+      performer: "Melbourne Ford"
+      person_id: "78065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bosco"
+      performer: "PA Xantho"
+      person_id: "86501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bert"
+      performer: "Phil Sheridan"
+      person_id: "89627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "York"
+      performer: "\"i\" Robert Gordon"
+      person_id: "94162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charley"
+      performer: "Robert J Mulligan"
+      person_id: "94292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fotzo"
+      performer: "Robert Mayors"
+      person_id: "94511"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marty"
+      performer: "Robert Reeves"
+      person_id: "94719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Interne"
+      performer: "Sidney Packer"
+      person_id: "100141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julius"
+      performer: "Stanley Povitch"
+      person_id: "100932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snowball"
+      performer: "Theodore McKnight"
+      person_id: "104170"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Benno Schneider"
+      person_id: "9491"
+    - department: "design"
+      role: "scenic designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Sidney Harmon"
+      person_id: "100106"
+    - role: "producer"
+      name: "Guild"
+      person_id: "103933"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "But for the Grace of God (play)"
+  url: "https://en.wikipedia.org/wiki/But_for_the_Grace_of_God_%28play%29"
+  pageid: 59000884
+  match_score: 8
+  summary: "But for the Grace of God is a play by the British writer Frederick Lonsdale. A murder melodrama, different from his standard light comedies, it ran for 203 performances at St James's Theatre in the West End between 3 September 1946 and 1 March 1947. The original cast included Michael Gough, A. E. Matthews, Mary Jerrold and Yvonne Owen."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # But For the Grace of God
 
 *Original play · opened 12 January 1937 at the Guild Theatre, New York*
+
+## Summary
+
+But for the Grace of God is a play by the British writer Frederick Lonsdale. A murder melodrama, different from his standard light comedies, it ran for 203 performances at St James's Theatre in the West End between 3 September 1946 and 1 March 1947. The original cast included Michael Gough, A. E. Matthews, Mary Jerrold and Yvonne Owen.
 
 ## Run
 
@@ -34,8 +348,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 42 |
-| Theatre | Guild Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Guild Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -74,7 +394,15 @@ sources:
 | York | "i" Robert Gordon |
 | Zhlub | John Call |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -95,25 +423,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Guild |
 | producer (by arrangement with) | Sidney Harmon |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Leopold L Atlas |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [But for the Grace of God (play)](https://en.wikipedia.org/wiki/But_for_the_Grace_of_God_%28play%29) (CC BY-SA).

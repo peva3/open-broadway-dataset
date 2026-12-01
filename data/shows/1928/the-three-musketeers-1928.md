@@ -1,31 +1,817 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7537"
 title: "The Three Musketeers"
 slug: "the-three-musketeers-1928"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1928-03-13"
-closing_date: null
-preview_date: null
-performances: 318
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Lyric Theatre"
-  city: "London"
-  id: "5049"
-  verified: false
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-03-13"
+  closing: null
+counts:
+  previews: null
+  performances: 318
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Lyric Theatre"
+        city: "London"
+        start: "1928-03-13"
+        end: null
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "A Van Mueller"
+      person_id: "359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cardinal's Guard"
+      performer: "Andy Jochim"
+      person_id: "4875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ann Moss"
+      person_id: "5370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Armundi Muzzi"
+      person_id: "6672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Audrey Davis"
+      person_id: "7609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Byrdeatta Evans"
+      person_id: "13621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aubergiste"
+      performer: "Catherine Hayes"
+      person_id: "15382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles Kirby"
+      person_id: "16572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis XIII"
+      performer: "Clarence Derwent"
+      person_id: "18605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "D'Artagnan"
+      performer: "Dennis King"
+      person_id: "23046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porthos"
+      performer: "Detmar Poppen"
+      person_id: "23193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dona Desne Curry"
+      person_id: "24147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Greenley"
+      person_id: "25114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Sutton"
+      person_id: "25423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Athos"
+      performer: "Douglass R Dumbrille"
+      person_id: "25772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edna Bunte"
+      person_id: "27392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elaine Lank"
+      person_id: "28898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eleanor Buffington"
+      person_id: "28995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eleanor Little"
+      person_id: "29101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ellen Moray"
+      person_id: "29980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elsie Reign"
+      person_id: "30415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Emily Hadley"
+      person_id: "30714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ernest Ehler"
+      person_id: "31485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Esther Peters"
+      person_id: "31877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eve Hellesness"
+      person_id: "32766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Evelyn Groves"
+      person_id: "32897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frances Kelly"
+      person_id: "34698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King's Attendant"
+      performer: "G Moore"
+      person_id: "37351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gertrude Williams"
+      person_id: "40394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Glenn Macauley"
+      person_id: "40977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Premiere Danseuse of the Court"
+      performer: "Harriet Hoctor"
+      person_id: "43549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Innkeeper"
+      performer: "Harrison Brockbank"
+      person_id: "43670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Harry James"
+      person_id: "44093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helen Derby"
+      person_id: "45125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helen Withers"
+      person_id: "45706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Hilda Steiner"
+      person_id: "47030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ivan Ismailov"
+      person_id: "49112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ivy Palmer"
+      person_id: "49186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jeanette Bradley"
+      person_id: "53861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joan Marren"
+      person_id: "55975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Duke of Buckingham"
+      performer: "John Clarke"
+      person_id: "57128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "\"i\" John Clarke"
+      person_id: "57129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Kline"
+      person_id: "57895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Zak"
+      person_id: "58880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joseph Macaulay"
+      person_id: "59801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Julia Lane"
+      person_id: "60982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Katherine Cavelli"
+      person_id: "62222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "L Dumbadse"
+      person_id: "64328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lee Russell"
+      person_id: "65719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lester Allen"
+      person_id: "66804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Libby Hanley"
+      person_id: "67145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lillian White"
+      person_id: "67587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lottie Marcy"
+      person_id: "68840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Comte De La Rochefort"
+      performer: "Louis Hector"
+      person_id: "69118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Louise Raymond"
+      person_id: "69590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lucille O'Connor"
+      person_id: "69930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lydia Krushinsky"
+      person_id: "70300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Margaret Clark"
+      person_id: "72339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Margaret Valient"
+      person_id: "72694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marguerite Eisele"
+      person_id: "72947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marie Merrifield"
+      person_id: "73608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marion Dodge"
+      person_id: "74021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Martin Sheppard"
+      person_id: "75361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary MacDonald"
+      person_id: "76033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marye Bern"
+      person_id: "76388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mildred Turner"
+      person_id: "79913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Miriam Stockton"
+      person_id: "80444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nancy Corrigan"
+      person_id: "83447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Naomi Johnson"
+      person_id: "83672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nona Otero"
+      person_id: "85152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nora Puntin"
+      person_id: "85212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Norman Ives"
+      person_id: "85420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pauline Hall"
+      person_id: "88262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pirkko Ahlquist"
+      person_id: "90236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cardinal's Guard"
+      performer: "Randolph Leyman"
+      person_id: "91330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrick"
+      performer: "Raymond O'Brien"
+      person_id: "91772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Regina Tushinska"
+      person_id: "92011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cardinal Richelieu"
+      performer: "Reginald Owen"
+      person_id: "92053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Bo'sun"
+      performer: "Richard Thornton"
+      person_id: "93197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert D Burns"
+      person_id: "93949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Shields"
+      person_id: "94812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rose Gale"
+      person_id: "96109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sally Hadley"
+      person_id: "97928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Serge Vino"
+      person_id: "99293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stanley Howard"
+      person_id: "100896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sylvia Derby"
+      person_id: "102636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vida Hanna"
+      person_id: "107336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Virginia Beardsley"
+      person_id: "107789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady De Winter"
+      performer: "Vivienne Osborne"
+      person_id: "108248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constance Bonacieux"
+      performer: "Vivienne Segal"
+      person_id: "108251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Dillon"
+      person_id: "110500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Hagen"
+      person_id: "110785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Joseph"
+      performer: "William Kershaw"
+      person_id: "110993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wilma Kaye"
+      person_id: "111849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Yvonne Beaupre"
+      person_id: "112393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anne, Queen of France"
+      performer: "Yvonne D'Arle"
+      person_id: "112402"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Gus Salzer"
+      person_id: "42211"
+    - department: "music"
+      role: "lyricist"
+      name: "P G Wodehouse"
+      person_id: "86454"
+    - department: "music"
+      role: "composer"
+      name: "Rudolf Friml"
+      person_id: "96776"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Albertina Rasch"
+      person_id: "2325"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Richard Boleslavsky"
+      person_id: "92538"
+    - department: "direction"
+      role: "director"
+      name: "William Anthony McGuire"
+      person_id: "110182"
+    - department: "design"
+      role: "costume designer"
+      name: "John Harkrider"
+      person_id: "57660"
+    - department: "design"
+      role: "scenic designer"
+      name: "Joseph Urban"
+      person_id: "60074"
+  producers:
+    - role: "producer"
+      name: "Florenz Ziegfeld Jr."
+      person_id: "34331"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Three Musketeers (musical)"
+  url: "https://en.wikipedia.org/wiki/The_Three_Musketeers_%28musical%29"
+  pageid: 13312588
+  match_score: 13
+  summary: "The Three Musketeers is a musical with a book by William Anthony McGuire, lyrics by Clifford Grey and P. G. Wodehouse, and music by Rudolf Friml. It is based on the classic 1844 novel by Alexandre Dumas, père.  Set in France and England in 1626, it recounts the adventures of a young man named d'Artagnan after he leaves home to become a Musketeer of the Guard. The three men of the title are his friends Athos, Porthos, and Aramis.\nThe original 1928 production on Broadway, and a 1930 West End run, both starring Dennis King as d'Artagnan, were successful, but a 1984 attempt at a much-revised Broadway revival flopped."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Three Musketeers
 
 *Original musical · opened 13 March 1928 at the Lyric Theatre, London*
+
+## Summary
+
+The Three Musketeers is a musical with a book by William Anthony McGuire, lyrics by Clifford Grey and P. G. Wodehouse, and music by Rudolf Friml. It is based on the classic 1844 novel by Alexandre Dumas, père.  Set in France and England in 1626, it recounts the adventures of a young man named d'Artagnan after he leaves home to become a Musketeer of the Guard. The three men of the title are his friends Athos, Porthos, and Aramis.
+The original 1928 production on Broadway, and a 1930 West End run, both starring Dennis King as d'Artagnan, were successful, but a 1984 attempt at a much-revised Broadway revival flopped.
 
 ## Run
 
@@ -35,8 +821,18 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 318 |
-| Theatre | Lyric Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | open-ended |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Lyric Theatre | London | 1928-03-13 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -47,23 +843,103 @@ sources:
 | Aubergiste | Catherine Hayes |
 | Brother Joseph | William Kershaw |
 | Cardinal Richelieu | Reginald Owen |
-| Cardinal's Guard | Andy Jochim, Randolph Leyman |
+| Cardinal's Guard | Andy Jochim |
+| Cardinal's Guard | Randolph Leyman |
 | Comte De La Rochefort | Louis Hector |
 | Constance Bonacieux | Vivienne Segal |
 | D'Artagnan | Dennis King |
-| Ensemble | A Van Mueller, Ann Moss, Armundi Muzzi, Audrey Davis, Byrdeatta Evans, Charles Kirby, Dona Desne Curry, Dorothy Greenley, Dorothy Sutton, Edna Bunte, Elaine Lank, Eleanor Buffington, Eleanor Little, Ellen Moray, Elsie Reign, Emily Hadley, Ernest Ehler, Esther Peters, Eve Hellesness, Evelyn Groves, Frances Kelly, Gertrude Williams, Glenn Macauley, Harry James, Helen Derby, Helen Withers, Hilda Steiner, Ivan Ismailov, Ivy Palmer, Jeanette Bradley, Joan Marren, John Zak, Julia Lane, Katherine Cavelli, L Dumbadse, Lee Russell, Libby Hanley, Lillian White, Lottie Marcy, Louise Raymond, Lucille O'Connor, Lydia Krushinsky, Margaret Clark, Margaret Valient, Marguerite Eisele, Marie Merrifield, Marion Dodge, Martin Sheppard, Mary MacDonald, Marye Bern, Mildred Turner, Miriam Stockton, Nancy Corrigan, Nona Otero, Nora Puntin, Norman Ives, Pauline Hall, Pirkko Ahlquist, Regina Tushinska, Robert Shields, Rose Gale, Sally Hadley, Serge Vino, Stanley Howard, Sylvia Derby, Vida Hanna, Virginia Beardsley, William Dillon, William Hagen, Wilma Kaye, Yvonne Beaupre |
+| Ensemble | Stanley Howard |
+| Ensemble | Sylvia Derby |
+| Ensemble | Vida Hanna |
+| Ensemble | Virginia Beardsley |
+| Ensemble | William Dillon |
+| Ensemble | William Hagen |
+| Ensemble | Wilma Kaye |
+| Ensemble | Yvonne Beaupre |
+| Ensemble | Byrdeatta Evans |
+| Ensemble | Charles Kirby |
+| Ensemble | Dona Desne Curry |
+| Ensemble | Dorothy Greenley |
+| Ensemble | Dorothy Sutton |
+| Ensemble | Edna Bunte |
+| Ensemble | Elaine Lank |
+| Ensemble | Eleanor Buffington |
+| Ensemble | Eleanor Little |
+| Ensemble | Ellen Moray |
+| Ensemble | Elsie Reign |
+| Ensemble | Emily Hadley |
+| Ensemble | Ernest Ehler |
+| Ensemble | Esther Peters |
+| Ensemble | Eve Hellesness |
+| Ensemble | Evelyn Groves |
+| Ensemble | Frances Kelly |
+| Ensemble | A Van Mueller |
+| Ensemble | Gertrude Williams |
+| Ensemble | Glenn Macauley |
+| Ensemble | Harry James |
+| Ensemble | Helen Derby |
+| Ensemble | Helen Withers |
+| Ensemble | Hilda Steiner |
+| Ensemble | Ivan Ismailov |
+| Ensemble | Ivy Palmer |
+| Ensemble | Ann Moss |
+| Ensemble | Jeanette Bradley |
+| Ensemble | Joan Marren |
+| Ensemble | John Zak |
+| Ensemble | Julia Lane |
+| Ensemble | Katherine Cavelli |
+| Ensemble | L Dumbadse |
+| Ensemble | Lee Russell |
+| Ensemble | Armundi Muzzi |
+| Ensemble | Libby Hanley |
+| Ensemble | Lillian White |
+| Ensemble | Lottie Marcy |
+| Ensemble | Louise Raymond |
+| Ensemble | Lucille O'Connor |
+| Ensemble | Lydia Krushinsky |
+| Ensemble | Margaret Clark |
+| Ensemble | Margaret Valient |
+| Ensemble | Marguerite Eisele |
+| Ensemble | Marie Merrifield |
+| Ensemble | Marion Dodge |
+| Ensemble | Martin Sheppard |
+| Ensemble | Mary MacDonald |
+| Ensemble | Audrey Davis |
+| Ensemble | Marye Bern |
+| Ensemble | Mildred Turner |
+| Ensemble | Miriam Stockton |
+| Ensemble | Nancy Corrigan |
+| Ensemble | Nona Otero |
+| Ensemble | Nora Puntin |
+| Ensemble | Norman Ives |
+| Ensemble | Pauline Hall |
+| Ensemble | Pirkko Ahlquist |
+| Ensemble | Regina Tushinska |
+| Ensemble | Robert Shields |
+| Ensemble | Rose Gale |
+| Ensemble | Sally Hadley |
+| Ensemble | Serge Vino |
 | Innkeeper | Harrison Brockbank |
 | King's Attendant | G Moore |
 | Lady De Winter | Vivienne Osborne |
 | Louis XIII | Clarence Derwent |
 | Patrick | Raymond O'Brien |
-| Performer | "i" John Clarke, John Kline, Joseph Macaulay, Lester Allen, Naomi Johnson, Robert D Burns |
+| Performer | "i" John Clarke |
+| Performer | John Kline |
+| Performer | Joseph Macaulay |
+| Performer | Lester Allen |
+| Performer | Naomi Johnson |
+| Performer | Robert D Burns |
 | Porthos | Detmar Poppen |
 | Premiere Danseuse of the Court | Harriet Hoctor |
 | The Bo'sun | Richard Thornton |
 | The Duke of Buckingham | John Clarke |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -94,6 +970,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Florenz Ziegfeld Jr. |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,20 +985,39 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | William Anthony McGuire |
 | source material (based on novel) | Père Alexandre Dumas |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Listed theatre is in London, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Three Musketeers (musical)](https://en.wikipedia.org/wiki/The_Three_Musketeers_%28musical%29) (CC BY-SA).

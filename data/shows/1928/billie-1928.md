@@ -1,31 +1,324 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2092"
 title: "Billie"
 slug: "billie-1928"
+aliases: []
 show_type: "musical"
 production_type: null
-opening_date: "1928-10-01"
-closing_date: null
-preview_date: null
-performances: 112
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Erlanger Theatre"
-  city: "Philadelphia"
-  id: "5187"
-  verified: false
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-10-01"
+  closing: null
+counts:
+  previews: null
+  performances: 112
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Erlanger Theatre"
+        city: "Philadelphia"
+        start: "1928-10-01"
+        end: null
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Grover Sheldon"
+      performer: "Albert Froom"
+      person_id: "2081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Specialty Dancer"
+      performer: "Anita Avila"
+      person_id: "5080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Will"
+      performer: "Billy Bradford"
+      person_id: "11466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Pembroke"
+      performer: "Carl Francis"
+      person_id: "14272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles"
+      performer: "Charles Sabin"
+      person_id: "16940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry Thompson"
+      performer: "David London"
+      person_id: "22002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Specialty Dancer"
+      performer: "Eddee Belmont"
+      person_id: "26680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Specialty Dancer"
+      performer: "Elvira Gomez"
+      person_id: "30485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilbur Cheatington"
+      performer: "Ernie Stanton"
+      person_id: "31654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page"
+      performer: "Ethel Allen"
+      person_id: "31925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Specialty Dancer"
+      performer: "Gertrude Stanton"
+      person_id: "40370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ambrose Gerard"
+      performer: "Ina Hayward"
+      person_id: "48208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rankin"
+      performer: "Joe Ross"
+      person_id: "56496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Spotswood"
+      performer: "Joseph Kennedy"
+      person_id: "59723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jackson Jones"
+      performer: "Joseph Wagstaff"
+      person_id: "60085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "June O'Dea"
+      person_id: "61484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff"
+      performer: "Larry L Wood"
+      person_id: "64736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Specialty Dancer"
+      performer: "Marie Grimaldi"
+      person_id: "73495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marion"
+      performer: "Marion Hamilton"
+      person_id: "74077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Winnie Sheldon"
+      performer: "Marjorie Lane"
+      person_id: "74429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Specialty Dancer"
+      performer: "Martha Galston"
+      person_id: "75085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Specialty Dancer"
+      performer: "Mildred Glasson"
+      person_id: "79763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billie"
+      performer: "Polly Walker"
+      person_id: "90319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Higgins"
+      performer: "Richard Barry"
+      person_id: "92500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Wallace"
+      performer: "Robinson Newbold"
+      person_id: "95205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Specialty Dancer"
+      performer: "Ruth Love"
+      person_id: "97280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Alfred Huntington"
+      performer: "Val Stanton"
+      person_id: "106539"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Charles J Gebest"
+      person_id: "16518"
+    - department: "music"
+      role: "lyricist"
+      name: "George M Cohan"
+      person_id: "39064"
+    - department: "music"
+      role: "music arranger"
+      name: "Mike Lake"
+      person_id: "79608"
+    - department: "direction"
+      role: "director"
+      name: "Edward Royce"
+      person_id: "28261"
+    - department: "design"
+      role: "costume designer"
+      name: "Don Frist"
+      person_id: "23966"
+    - department: "design"
+      role: "scenic designer"
+      name: "Joseph Wickes"
+      person_id: "60102"
+  producers:
+    - role: "producer"
+      name: "George M Cohan"
+      person_id: "39064"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Billie (musical)"
+  url: "https://en.wikipedia.org/wiki/Billie_%28musical%29"
+  pageid: 79994859
+  match_score: 11
+  summary: "Billie is a musical in two acts with music and lyrics by George M. Cohan. Cohan also wrote the book to the musical which he adapted from his earlier 1912 play Broadway Jones. It was the last musical comedy Cohan created.  The musical starred Polly Walker in the title role and Joseph Wagstaff as her character's love interest."
+  plot: "Set in New York and in Connecticut in the late 1920s, the musical is about a New York City socialite, Jackson Jones, who has squandered his fortune through his lifestyle as a playboy. Hounded by creditors, he resolves to pay his debts by marrying a wealthy widow who he does not love. Jones's path is altered after the unexpected death of his uncle who leaves Jones a chewing gum factory in his will. The factory is located in a small town in Connecticut, and Jones initially intends to sell the factory to a syndicate to pay off his debts. He is persuaded not to sell, however, after meeting the factory's secretary, a young woman named Billie. Billie passionately argues for Jones to keep the factory as the syndicate intends to purchase it with the intent of shutting it down. The pair ends up falling in love and decide to get married and run the factory together as a couple."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Billie
 
 *Musical · opened 01 October 1928 at the Erlanger Theatre, Philadelphia*
+
+## Summary
+
+Billie is a musical in two acts with music and lyrics by George M. Cohan. Cohan also wrote the book to the musical which he adapted from his earlier 1912 play Broadway Jones. It was the last musical comedy Cohan created.  The musical starred Polly Walker in the title role and Joseph Wagstaff as her character's love interest.
 
 ## Run
 
@@ -35,14 +328,31 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 112 |
-| Theatre | Erlanger Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | open-ended |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Erlanger Theatre | Philadelphia | 1928-10-01 | — | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Ballet Specialty Dancer | Anita Avila, Eddee Belmont, Elvira Gomez, Gertrude Stanton, Marie Grimaldi, Martha Galston, Mildred Glasson, Ruth Love |
+| Ballet Specialty Dancer | Eddee Belmont |
+| Ballet Specialty Dancer | Elvira Gomez |
+| Ballet Specialty Dancer | Gertrude Stanton |
+| Ballet Specialty Dancer | Anita Avila |
+| Ballet Specialty Dancer | Marie Grimaldi |
+| Ballet Specialty Dancer | Martha Galston |
+| Ballet Specialty Dancer | Mildred Glasson |
+| Ballet Specialty Dancer | Ruth Love |
 | Billie | Polly Walker |
 | Bob Wallace | Robinson Newbold |
 | Charles | Charles Sabin |
@@ -63,7 +373,11 @@ sources:
 | Will | Billy Bradford |
 | Winnie Sheldon | Marjorie Lane |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -92,20 +406,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | George M Cohan |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Set in New York and in Connecticut in the late 1920s, the musical is about a New York City socialite, Jackson Jones, who has squandered his fortune through his lifestyle as a playboy. Hounded by creditors, he resolves to pay his debts by marrying a wealthy widow who he does not love. Jones's path is altered after the unexpected death of his uncle who leaves Jones a chewing gum factory in his will. The factory is located in a small town in Connecticut, and Jones initially intends to sell the factory to a syndicate to pay off his debts. He is persuaded not to sell, however, after meeting the factory's secretary, a young woman named Billie. Billie passionately argues for Jones to keep the factory as the syndicate intends to purchase it with the intent of shutting it down. The pair ends up falling in love and decide to get married and run the factory together as a couple.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Listed theatre is in Philadelphia, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Billie (musical)](https://en.wikipedia.org/wiki/Billie_%28musical%29) (CC BY-SA).

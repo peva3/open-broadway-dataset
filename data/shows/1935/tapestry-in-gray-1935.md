@@ -1,25 +1,384 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318289"
 title: "Tapestry in Gray"
 slug: "tapestry-in-gray-1935"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1935-12-27"
-closing_date: null
-preview_date: null
-performances: 24
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Shubert Theatre"
-  city: "New York"
-  id: "5075"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1935-12-27"
+  closing: null
+counts:
+  previews: null
+  performances: 24
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Shubert Theatre (Broadway)"
+      city: "New York"
+      start: "1935-12-27"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "A Hotel Porter"
+      performer: "Alan Morrill"
+      person_id: "1888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Ballet Dancer"
+      performer: "Alice Sherbon"
+      person_id: "3462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coroner's Office Man"
+      performer: "Arling Alcine"
+      person_id: "6621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Marius"
+      performer: "Arnold Korff"
+      person_id: "6715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iris' Maid"
+      performer: "Audrey Barlow"
+      person_id: "7592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Waiter"
+      performer: "Auguste Aramini"
+      person_id: "7708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Medical Corps Officer"
+      performer: "Byron Russell"
+      person_id: "13654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Patient"
+      performer: "C Russell Sage"
+      person_id: "13831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gunman"
+      performer: "Claude Carey"
+      person_id: "18761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governess"
+      performer: "Cornelia Bell"
+      person_id: "19799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stretcher Bearer"
+      performer: "Edgar Murdock"
+      person_id: "26934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Iris Nordgren"
+      performer: "Elissa Landi"
+      person_id: "29456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Medical Corps Major"
+      performer: "Franklyn Fox"
+      person_id: "36218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Editor"
+      performer: "Frederick Forrester"
+      person_id: "36918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Ship's Steward"
+      performer: "George Bleasdale"
+      person_id: "38391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Medical Corps Officer"
+      performer: "George Lamar"
+      person_id: "39000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Surgical Nurse"
+      performer: "Helene Bush"
+      person_id: "45764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Servant"
+      performer: "Henry Vincent"
+      person_id: "46428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Herschel Cropper"
+      person_id: "46891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Policeman"
+      performer: "Jack Harwood"
+      person_id: "50314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "MacManus"
+      performer: "Jack Lescoulie"
+      person_id: "50419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Waiter"
+      performer: "Joseph Olney"
+      person_id: "59894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Woman"
+      performer: "June Leslie"
+      person_id: "61454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Larney Goodkind"
+      person_id: "64626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Erik Nordgren"
+      performer: "Melvyn Douglas"
+      person_id: "78186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Ballet Master"
+      performer: "Michael Visaroff"
+      person_id: "79262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anaesthetist"
+      performer: "Mildred Van Dorn"
+      person_id: "79915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Milo Boulton"
+      person_id: "80032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Stephen Macklin"
+      performer: "Minor Watson"
+      person_id: "80345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Street Walker"
+      performer: "Miriam Battista"
+      person_id: "80372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Nurse"
+      performer: "Muriel Brassler"
+      person_id: "82902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Hospital Nurse"
+      performer: "Norma Downey"
+      person_id: "85287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "\"i\" Owen Russell"
+      person_id: "86430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Patient"
+      performer: "\"iii\" Paul Gallo"
+      person_id: "87620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Gray"
+      person_id: "94172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Beggar"
+      performer: "Samuel Roland"
+      person_id: "98409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Starr West Jones"
+      person_id: "101004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Theodore Paul"
+      person_id: "104178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Hunter"
+      person_id: "110887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Robertson"
+      person_id: "111400"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Marion Gering"
+      person_id: "74063"
+    - department: "design"
+      role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers:
+    - role: "producer"
+      name: "BP Schulberg"
+      person_id: "8010"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Tapestry in Gray
@@ -34,8 +393,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 24 |
-| Theatre | Shubert Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Shubert Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -61,7 +426,15 @@ sources:
 | Coroner's Office Man | Arling Alcine |
 | Doctor Marius | Arnold Korff |
 | Dr. Stephen Macklin | Minor Watson |
-| Ensemble | "i" Owen Russell, Herschel Cropper, Larney Goodkind, Milo Boulton, Robert Gray, Starr West Jones, Theodore Paul, William Hunter, William Robertson |
+| Ensemble | Starr West Jones |
+| Ensemble | Theodore Paul |
+| Ensemble | William Hunter |
+| Ensemble | William Robertson |
+| Ensemble | Herschel Cropper |
+| Ensemble | Larney Goodkind |
+| Ensemble | Milo Boulton |
+| Ensemble | "i" Owen Russell |
+| Ensemble | Robert Gray |
 | Erik Nordgren | Melvyn Douglas |
 | Governess | Cornelia Bell |
 | Gunman | Claude Carey |
@@ -74,7 +447,15 @@ sources:
 | The Ballet Master | Michael Visaroff |
 | Young Medical Corps Officer | George Lamar |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -94,25 +475,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | BP Schulberg |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Martin Flavin |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

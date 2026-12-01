@@ -1,25 +1,258 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323868"
 title: "Corpse!"
 slug: "corpse-1986"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1986-01-05"
-closing_date: "1986-04-20"
-preview_date: null
-performances: 121
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Hayes Theatre"
-  city: "New York"
-  id: "5236"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1986-01-05"
+  closing: "1986-04-20"
+counts:
+  previews: null
+  performances: 121
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Hayes Theatre"
+      city: "New York"
+      start: "1986-01-05"
+      end: "1986-04-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Major Walter Powell"
+      performer: "Bernard Frawley"
+      person_id: "9597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Evelyn Farrant"
+      performer: "Keith Baxter"
+      person_id: "62962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Walter Powell"
+      performer: "Milo O'Shea"
+      person_id: "80035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. McGee"
+      performer: "Paddy Croft"
+      person_id: "86545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rupert Farrant"
+      performer: "Paul Vincent"
+      person_id: "88065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. McGee"
+      performer: "Pauline Flanagan"
+      person_id: "88248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hawkins"
+      performer: "Scott Lafeber"
+      person_id: "99010"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "John Tillinger"
+      person_id: "58682"
+    - department: "design"
+      role: "scenic designer"
+      name: "Alan Tagg"
+      person_id: "1944"
+    - department: "design"
+      role: "costume designer"
+      name: "Lowell Detweiler"
+      person_id: "69691"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Winkler"
+      person_id: "93268"
+  producers: []
+  crew:
+    - role: "production stage manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+    - role: "stage manager"
+      name: "R Nelson Barbee"
+      person_id: "90726"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1985-12-15"
+  last_week: "1986-04-20"
+  weeks: 19
+  total_gross: 686380
+  total_attendance: 14493
+  total_performances: 121
+  average_ticket: 47.36
+  average_capacity_pct: 19.5
+  best_week: "1986-03-30"
+  best_week_gross: 48355
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1985-12-15"
+      gross: 21300
+      attendance: 500
+      capacity_pct: 20.04
+      performances: 0
+    - week: "1985-12-22"
+      gross: 16500
+      attendance: 400
+      capacity_pct: 10.02
+      performances: 0
+    - week: "1985-12-29"
+      gross: 30400
+      attendance: 600
+      capacity_pct: 15.03
+      performances: 0
+    - week: "1986-01-05"
+      gross: 25000
+      attendance: 500
+      capacity_pct: 12.53
+      performances: 1
+    - week: "1986-01-12"
+      gross: 36250
+      attendance: 500
+      capacity_pct: 12.53
+      performances: 8
+    - week: "1986-01-19"
+      gross: 47925
+      attendance: 950
+      capacity_pct: 23.8
+      performances: 8
+    - week: "1986-01-26"
+      gross: 42300
+      attendance: 900
+      capacity_pct: 22.55
+      performances: 8
+    - week: "1986-02-02"
+      gross: 39900
+      attendance: 800
+      capacity_pct: 20.04
+      performances: 8
+    - week: "1986-02-09"
+      gross: 36000
+      attendance: 700
+      capacity_pct: 17.54
+      performances: 8
+    - week: "1986-02-16"
+      gross: 39000
+      attendance: 800
+      capacity_pct: 20.04
+      performances: 8
+    - week: "1986-02-23"
+      gross: 32000
+      attendance: 600
+      capacity_pct: 15.03
+      performances: 8
+    - week: "1986-03-02"
+      gross: 31000
+      attendance: 500
+      capacity_pct: 12.53
+      performances: 8
+    - week: "1986-03-09"
+      gross: 41200
+      attendance: 700
+      capacity_pct: 17.54
+      performances: 8
+    - week: "1986-03-16"
+      gross: 42000
+      attendance: 800
+      capacity_pct: 20.04
+      performances: 8
+    - week: "1986-03-23"
+      gross: 42500
+      attendance: 850
+      capacity_pct: 21.29
+      performances: 8
+    - week: "1986-03-30"
+      gross: 48355
+      attendance: 1203
+      capacity_pct: 30.14
+      performances: 8
+    - week: "1986-04-06"
+      gross: 45900
+      attendance: 1320
+      capacity_pct: 33.07
+      performances: 8
+    - week: "1986-04-13"
+      gross: 37250
+      attendance: 1020
+      capacity_pct: 25.55
+      performances: 8
+    - week: "1986-04-20"
+      gross: 31600
+      attendance: 850
+      capacity_pct: 21.29
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Corpse!
@@ -34,8 +267,14 @@ sources:
 | Previewed from | — |
 | Closed | 1986-04-20 |
 | Performances | 121 |
-| Theatre | Hayes Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Hayes Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,11 +282,21 @@ sources:
 | --- | --- |
 | Evelyn Farrant | Keith Baxter |
 | Hawkins | Scott Lafeber |
-| Major Walter Powell | Bernard Frawley, Milo O'Shea |
-| Mrs. McGee | Paddy Croft, Pauline Flanagan |
+| Major Walter Powell | Milo O'Shea |
+| Major Walter Powell | Bernard Frawley |
+| Mrs. McGee | Paddy Croft |
+| Mrs. McGee | Pauline Flanagan |
 | Rupert Farrant | Paul Vincent |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,6 +329,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Franklin Keysar |
 | stage manager | R Nelson Barbee |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -87,17 +340,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Gerald Moon |
 | theatre owner / operator | Donald Tick |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 19 |
+| First report | 1985-12-15 |
+| Last report | 1986-04-20 |
+| Total gross | $686,380 |
+| Paid attendance | 14,493 |
+| Reported performances | 121 |
+| Average ticket | $47.36 |
+| Average capacity | 19.5% |
+| Best week | 1986-03-30 · $48,355 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,25 +1,361 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-312511"
 title: "Indiscretions"
 slug: "indiscretions-1995"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1995-04-27"
-closing_date: "1995-11-04"
-preview_date: null
-performances: 220
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ethel Barrymore Theatre"
-  city: "New York"
-  id: "5031"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1995-04-27"
+  closing: "1995-11-04"
+counts:
+  previews: null
+  performances: 220
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ethel Barrymore Theatre"
+      city: "New York"
+      start: "1995-04-27"
+      end: "1995-11-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Madeleine"
+      performer: "Carrie Preston"
+      person_id: "15135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madeleine"
+      performer: "Cynthia Nixon"
+      person_id: "20224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonie"
+      performer: "Eileen Atkins"
+      person_id: "28717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael"
+      performer: "Jim Stanek"
+      person_id: "55562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael"
+      performer: "Jude Law"
+      person_id: "60649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yvonne"
+      performer: "Kathleen Turner"
+      person_id: "62558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yvonne"
+      performer: "Leslie Hendrix"
+      person_id: "66697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "Lewis Arlt"
+      person_id: "66989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "Roger Rees"
+      person_id: "95455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonie"
+      performer: "Sandra Shipley"
+      person_id: "98513"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Jason Carr"
+      person_id: "53111"
+    - department: "direction"
+      role: "director"
+      name: "Sean Mathias"
+      person_id: "99150"
+    - department: "design"
+      role: "sound designer"
+      name: "Jonathan F Suffolk"
+      person_id: "59124"
+    - department: "design"
+      role: "lighting designer"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Mark Nayden"
+      person_id: "74747"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Mike Baldassari"
+      person_id: "79566"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "scenic designer"
+      name: "Stephen Brimson Lewis"
+      person_id: "101212"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+  crew:
+    - role: "production stage manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "stage manager"
+      name: "David J O'Brien"
+      person_id: "21879"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1995-04-09"
+  last_week: "1995-11-05"
+  weeks: 31
+  total_gross: 6989870
+  total_attendance: 182878
+  total_performances: 220
+  average_ticket: 38.22
+  average_capacity_pct: 68.0
+  best_week: "1995-05-21"
+  best_week_gross: 319604
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1995-04-09"
+      gross: 211170
+      attendance: 6117
+      capacity_pct: 70.47
+      performances: 0
+    - week: "1995-04-16"
+      gross: 223331
+      attendance: 6454
+      capacity_pct: 74.35
+      performances: 0
+    - week: "1995-04-23"
+      gross: 268472
+      attendance: 7343
+      capacity_pct: 84.6
+      performances: 0
+    - week: "1995-04-30"
+      gross: 213688
+      attendance: 5451
+      capacity_pct: 62.8
+      performances: 4
+    - week: "1995-05-07"
+      gross: 258905
+      attendance: 6510
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1995-05-14"
+      gross: 279327
+      attendance: 6605
+      capacity_pct: 76.09
+      performances: 8
+    - week: "1995-05-21"
+      gross: 319604
+      attendance: 7410
+      capacity_pct: 85.37
+      performances: 8
+    - week: "1995-05-28"
+      gross: 308914
+      attendance: 7279
+      capacity_pct: 83.86
+      performances: 8
+    - week: "1995-06-04"
+      gross: 280896
+      attendance: 6549
+      capacity_pct: 75.45
+      performances: 8
+    - week: "1995-06-11"
+      gross: 310015
+      attendance: 7204
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1995-06-18"
+      gross: 292737
+      attendance: 6816
+      capacity_pct: 78.53
+      performances: 8
+    - week: "1995-06-25"
+      gross: 302108
+      attendance: 7341
+      capacity_pct: 84.57
+      performances: 8
+    - week: "1995-07-02"
+      gross: 263043
+      attendance: 6649
+      capacity_pct: 76.6
+      performances: 8
+    - week: "1995-07-09"
+      gross: 232771
+      attendance: 6250
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1995-07-16"
+      gross: 245155
+      attendance: 6376
+      capacity_pct: 73.46
+      performances: 8
+    - week: "1995-07-23"
+      gross: 230926
+      attendance: 6133
+      capacity_pct: 70.66
+      performances: 8
+    - week: "1995-07-30"
+      gross: 124586
+      attendance: 3548
+      capacity_pct: 40.88
+      performances: 8
+    - week: "1995-08-06"
+      gross: 203959
+      attendance: 5432
+      capacity_pct: 62.58
+      performances: 8
+    - week: "1995-08-13"
+      gross: 247474
+      attendance: 7006
+      capacity_pct: 80.71
+      performances: 8
+    - week: "1995-08-20"
+      gross: 234737
+      attendance: 6627
+      capacity_pct: 76.35
+      performances: 8
+    - week: "1995-08-27"
+      gross: 197659
+      attendance: 5597
+      capacity_pct: 64.48
+      performances: 8
+    - week: "1995-09-03"
+      gross: 218178
+      attendance: 5930
+      capacity_pct: 68.32
+      performances: 8
+    - week: "1995-09-10"
+      gross: 176560
+      attendance: 5268
+      capacity_pct: 60.69
+      performances: 8
+    - week: "1995-09-17"
+      gross: 196526
+      attendance: 5908
+      capacity_pct: 68.06
+      performances: 8
+    - week: "1995-09-24"
+      gross: 202653
+      attendance: 5613
+      capacity_pct: 64.67
+      performances: 8
+    - week: "1995-10-01"
+      gross: 178444
+      attendance: 4843
+      capacity_pct: 55.79
+      performances: 8
+    - week: "1995-10-08"
+      gross: 136580
+      attendance: 3665
+      capacity_pct: 42.22
+      performances: 8
+    - week: "1995-10-15"
+      gross: 174551
+      attendance: 4532
+      capacity_pct: 52.21
+      performances: 8
+    - week: "1995-10-22"
+      gross: 152900
+      attendance: 4103
+      capacity_pct: 47.27
+      performances: 8
+    - week: "1995-10-29"
+      gross: 149160
+      attendance: 4086
+      capacity_pct: 47.07
+      performances: 8
+    - week: "1995-11-05"
+      gross: 154841
+      attendance: 4233
+      capacity_pct: 48.77
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Indiscretions
@@ -34,20 +370,35 @@ sources:
 | Previewed from | — |
 | Closed | 1995-11-04 |
 | Performances | 220 |
-| Theatre | Ethel Barrymore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| George | Lewis Arlt, Roger Rees |
-| Leonie | Eileen Atkins, Sandra Shipley |
-| Madeleine | Carrie Preston, Cynthia Nixon |
-| Michael | Jim Stanek, Jude Law |
-| Yvonne | Kathleen Turner, Leslie Hendrix |
+| George | Lewis Arlt |
+| George | Roger Rees |
+| Leonie | Eileen Atkins |
+| Leonie | Sandra Shipley |
+| Madeleine | Carrie Preston |
+| Madeleine | Cynthia Nixon |
+| Michael | Jim Stanek |
+| Michael | Jude Law |
+| Yvonne | Kathleen Turner |
+| Yvonne | Leslie Hendrix |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -90,6 +441,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Arthur Gaffin |
 | stage manager | David J O'Brien |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +452,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Jean Cocteau |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 31 |
+| First report | 1995-04-09 |
+| Last report | 1995-11-05 |
+| Total gross | $6,989,870 |
+| Paid attendance | 182,878 |
+| Reported performances | 220 |
+| Average ticket | $38.22 |
+| Average capacity | 68.0% |
+| Best week | 1995-05-21 · $319,604 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

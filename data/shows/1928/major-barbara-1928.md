@@ -1,30 +1,289 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318418"
 title: "Major Barbara"
 slug: "major-barbara-1928"
+aliases: []
 show_type: null
 production_type: "revival"
-opening_date: "1928-11-19"
-closing_date: null
-preview_date: null
-performances: 84
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Guild Theatre"
-  city: "New York"
-  id: "7024"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-11-19"
+  closing: null
+counts:
+  previews: null
+  performances: 84
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Guild Theatre"
+      city: "New York"
+      start: "1928-11-19"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Peter Shirley"
+      performer: "A P Kaye"
+      person_id: "302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rummy Mitchens"
+      performer: "Alice Cooper Cliffe"
+      person_id: "3210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Lomax"
+      performer: "Charles Courtneidge"
+      person_id: "16119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew Undershaft"
+      performer: "Dudley Digges"
+      person_id: "25879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snobby Price"
+      performer: "Edgar Kent"
+      person_id: "26918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Baines"
+      performer: "Edythe Tressider"
+      person_id: "28665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adolphus Cusins"
+      performer: "Elliot Cabot"
+      person_id: "30051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah Undershaft"
+      performer: "Gale Sondergaard"
+      person_id: "37550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Britomart Undershaft"
+      performer: "Helen Westley"
+      person_id: "45693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morrison"
+      performer: "Isidore Marcil"
+      person_id: "49032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stephen Undershaft"
+      performer: "Maurice Wells"
+      person_id: "77249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Walker"
+      performer: "Percy Waram"
+      person_id: "88897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenny Hill"
+      performer: "Phyllis Connard"
+      person_id: "90024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bilton"
+      performer: "Ralph Sumpter"
+      person_id: "91200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara Undershaft"
+      performer: "Winifred Lenihan"
+      person_id: "111966"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Philip Moeller"
+      person_id: "89798"
+  producers:
+    - role: "producer"
+      name: "Guild"
+      person_id: "103933"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2001-06-17"
+  last_week: "2001-09-16"
+  weeks: 14
+  total_gross: 3217456
+  total_attendance: 65138
+  total_performances: 74
+  average_ticket: 49.39
+  average_capacity_pct: 81.8
+  best_week: "2001-09-02"
+  best_week_gross: 286815
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2001-06-17"
+      gross: 117411
+      attendance: 2621
+      capacity_pct: 70.84
+      performances: 0
+    - week: "2001-06-24"
+      gross: 210888
+      attendance: 4709
+      capacity_pct: 79.54
+      performances: 0
+    - week: "2001-07-01"
+      gross: 221334
+      attendance: 4647
+      capacity_pct: 78.5
+      performances: 0
+    - week: "2001-07-08"
+      gross: 208810
+      attendance: 4670
+      capacity_pct: 78.89
+      performances: 0
+    - week: "2001-07-15"
+      gross: 218433
+      attendance: 4421
+      capacity_pct: 74.68
+      performances: 5
+    - week: "2001-07-22"
+      gross: 259443
+      attendance: 5052
+      capacity_pct: 85.34
+      performances: 8
+    - week: "2001-07-29"
+      gross: 267447
+      attendance: 5260
+      capacity_pct: 88.85
+      performances: 8
+    - week: "2001-08-05"
+      gross: 273249
+      attendance: 5401
+      capacity_pct: 91.23
+      performances: 8
+    - week: "2001-08-12"
+      gross: 268931
+      attendance: 5258
+      capacity_pct: 88.82
+      performances: 8
+    - week: "2001-08-19"
+      gross: 277655
+      attendance: 5414
+      capacity_pct: 91.0
+      performances: 8
+    - week: "2001-08-26"
+      gross: 270303
+      attendance: 5436
+      capacity_pct: 91.82
+      performances: 8
+    - week: "2001-09-02"
+      gross: 286815
+      attendance: 5560
+      capacity_pct: 93.92
+      performances: 8
+    - week: "2001-09-09"
+      gross: 245106
+      attendance: 4808
+      capacity_pct: 81.22
+      performances: 8
+    - week: "2001-09-16"
+      gross: 91631
+      attendance: 1881
+      capacity_pct: 50.84
+      performances: 5
+wikipedia:
+  title: "Major Barbara"
+  url: "https://en.wikipedia.org/wiki/Major_Barbara"
+  pageid: 596838
+  match_score: 4
+  summary: "Major Barbara is a three-act English play by George Bernard Shaw, written and premiered in 1905 and first published in 1907. The story concerns an idealistic young woman, Barbara Undershaft, who is engaged in helping the poor as a Major in the Salvation Army in London. For many years, Barbara and her siblings have been estranged from their father, Andrew Undershaft, who now reappears as a rich and successful munitions maker. The father gives money to the Salvation Army, which offends Barbara because she considers it \"tainted\" wealth. The father argues that poverty is a worse problem than munitions and claims that he is doing more to help society by giving his workers jobs and a steady income than she is doing by giving people free meals in a soup kitchen.\nThe play script displays typical Shavian techniques in the omission of apostrophes from contractions and other punctuation, the inclusion of a didactic introductory essay explaining the play's themes, and the phonetic spelling of dialect English, as when Bill Walker jeers, \"Wot prawce selvytion nah?\" (What price salvation now?)."
+  plot: "Lady Britomart Undershaft, the daughter of a British earl, and her son Stephen discuss a source of income for her grown daughters Sarah, who is engaged to Charles Lomax (a slightly comic figure who continually stupidly says \"Oh, I say!\"), and Barbara, who is engaged to Adolphus Cusins (a scholar of Greek literature). Lady Britomart leads Stephen to accept her decision that they must ask her estranged husband, Andrew Undershaft, for financial help. Mr. Undershaft is a successful and wealthy businessman who has made millions of pounds from his munitions factory, which manufactures the world-famous Undershaft guns, cannons, torpedoes, submarines and aerial battleships.\nWhen their children were still small, the Undershafts separated; now grown, the children have not seen their father since, and Lady Britomart has raised them by herself. During their reunion, Undershaft learns that Barbara is a major in The Salvation Army who works at their shelter in West Ham, east London. Barbara and Mr. Undershaft agree that he will visit Barbara's Army shelter, if she will then visit his munitions factory.\nA subplot involves the down-and-out and fractious visitors to the shelter, including a layabout painter and con artist (Snobby Price), a poor housewife feigning to be a fallen woman (Rummy Mitchens), an older laborer fired for his age (Peter Shirley), and a pugnacious bully (Bill Walker) who threatens the inhabitants and staff over his runaway partner, striking a frightened care worker (Jenny Hill).\nWhen he visits the shelter, Mr. Undershaft is impressed with Barbara's handling of these various troublesome people who seek social services from the Salvation Army: she treats them with patience, firmness, and sincerity. Undershaft and Cusins discuss the question of Barbara's commitment to The Salvation Army, and Undershaft decides he must overcome Barbara's moral horror of his occupation. He declares that he will therefore \"buy\" (off) the Salvation Army. He makes a sizeable donation, matching another donation from a whisky distiller. Barbara wants the Salvation Army to refuse the money because it comes from the armaments and alcohol industries, but her supervising officer eagerly accepts it. Barbara sadly leaves the shelter in disillusionment, while Cusins views Undershaft's actions both with disgust and sarcastic pleasure.\nAccording to tradition, the heir to the Undershaft fortune must be an orphan who can be groomed to run the factory. Lady Britomart tries to convince Undershaft to bequeath the business to his son Stephen, but neither man consents. Undershaft says that the best way to keep the factory in the family is to find a foundling and marry him to Barbara. Later, Barbara and the rest of her family accompany her father to his munitions factory. They are all impressed by its size and organisation. Cusins declares that he is a foundling, and is thus eligible to inherit the business. Undershaft eventually overcomes Cusins' moral scruples about the nature of the business, arguing that paying his employees provides a much higher service to them than Barbara's Army service, which only prolongs their poverty; as an example, the firm has hired Peter. Cusins' gradual acceptance of Undershaft's logic makes Barbara more content to marry him, not less, because bringing a message of salvation to the factory workers, rather than to London slum-dwellers, will bring her more fulfilment."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Major Barbara
 
 *Revival production · opened 19 November 1928 at the Guild Theatre, New York*
+
+## Summary
+
+Major Barbara is a three-act English play by George Bernard Shaw, written and premiered in 1905 and first published in 1907. The story concerns an idealistic young woman, Barbara Undershaft, who is engaged in helping the poor as a Major in the Salvation Army in London. For many years, Barbara and her siblings have been estranged from their father, Andrew Undershaft, who now reappears as a rich and successful munitions maker. The father gives money to the Salvation Army, which offends Barbara because she considers it "tainted" wealth. The father argues that poverty is a worse problem than munitions and claims that he is doing more to help society by giving his workers jobs and a steady income than she is doing by giving people free meals in a soup kitchen.
+The play script displays typical Shavian techniques in the omission of apostrophes from contractions and other punctuation, the inclusion of a didactic introductory essay explaining the play's themes, and the phonetic spelling of dialect English, as when Bill Walker jeers, "Wot prawce selvytion nah?" (What price salvation now?).
 
 ## Run
 
@@ -34,8 +293,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 84 |
-| Theatre | Guild Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Guild Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -57,7 +322,15 @@ sources:
 | Snobby Price | Edgar Kent |
 | Stephen Undershaft | Maurice Wells |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -65,11 +338,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Philip Moeller |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Guild |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -77,19 +362,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | George Bernard Shaw |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 14 |
+| First report | 2001-06-17 |
+| Last report | 2001-09-16 |
+| Total gross | $3,217,456 |
+| Paid attendance | 65,138 |
+| Reported performances | 74 |
+| Average ticket | $49.39 |
+| Average capacity | 81.8% |
+| Best week | 2001-09-02 · $286,815 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Lady Britomart Undershaft, the daughter of a British earl, and her son Stephen discuss a source of income for her grown daughters Sarah, who is engaged to Charles Lomax (a slightly comic figure who continually stupidly says "Oh, I say!"), and Barbara, who is engaged to Adolphus Cusins (a scholar of Greek literature). Lady Britomart leads Stephen to accept her decision that they must ask her estranged husband, Andrew Undershaft, for financial help. Mr. Undershaft is a successful and wealthy businessman who has made millions of pounds from his munitions factory, which manufactures the world-famous Undershaft guns, cannons, torpedoes, submarines and aerial battleships.
+When their children were still small, the Undershafts separated; now grown, the children have not seen their father since, and Lady Britomart has raised them by herself. During their reunion, Undershaft learns that Barbara is a major in The Salvation Army who works at their shelter in West Ham, east London. Barbara and Mr. Undershaft agree that he will visit Barbara's Army shelter, if she will then visit his munitions factory.
+A subplot involves the down-and-out and fractious visitors to the shelter, including a layabout painter and con artist (Snobby Price), a poor housewife feigning to be a fallen woman (Rummy Mitchens), an older laborer fired for his age (Peter Shirley), and a pugnacious bully (Bill Walker) who threatens the inhabitants and staff over his runaway partner, striking a frightened care worker (Jenny Hill).
+When he visits the shelter, Mr. Undershaft is impressed with Barbara's handling of these various troublesome people who seek social services from the Salvation Army: she treats them with patience, firmness, and sincerity. Undershaft and Cusins discuss the question of Barbara's commitment to The Salvation Army, and Undershaft decides he must overcome Barbara's moral horror of his occupation. He declares that he will therefore "buy" (off) the Salvation Army. He makes a sizeable donation, matching another donation from a whisky distiller. Barbara wants the Salvation Army to refuse the money because it comes from the armaments and alcohol industries, but her supervising officer eagerly accepts it. Barbara sadly leaves the shelter in disillusionment, while Cusins views Undershaft's actions both with disgust and sarcastic pleasure.
+According to tradition, the heir to the Undershaft fortune must be an orphan who can be groomed to run the factory. Lady Britomart tries to convince Undershaft to bequeath the business to his son Stephen, but neither man consents. Undershaft says that the best way to keep the factory in the family is to find a foundling and marry him to Barbara. Later, Barbara and the rest of her family accompany her father to his munitions factory. They are all impressed by its size and organisation. Cusins declares that he is a foundling, and is thus eligible to inherit the business. Undershaft eventually overcomes Cusins' moral scruples about the nature of the business, arguing that paying his employees provides a much higher service to them than Barbara's Army service, which only prolongs their poverty; as an example, the firm has hired Peter. Cusins' gradual acceptance of Undershaft's logic makes Barbara more content to marry him, not less, because bringing a message of salvation to the factory workers, rather than to London slum-dwellers, will bring her more fulfilment.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Major Barbara](https://en.wikipedia.org/wiki/Major_Barbara) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

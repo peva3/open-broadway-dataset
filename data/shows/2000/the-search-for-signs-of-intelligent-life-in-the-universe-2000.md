@@ -1,30 +1,279 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311856"
 title: "The Search for Signs of Intelligent Life in the Universe"
 slug: "the-search-for-signs-of-intelligent-life-in-the-universe-2000"
+aliases: []
 show_type: null
 production_type: "revival"
-opening_date: "2000-11-16"
-closing_date: "2001-05-20"
-preview_date: null
-performances: 184
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2000-11-16"
+  closing: "2001-05-20"
+counts:
+  previews: null
+  performances: 184
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "2000-11-16"
+      end: "2001-05-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Chrissy"
+      performer: "Lily Tomlin"
+      person_id: "67671"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Jane Wagner"
+      person_id: "52792"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "scenic designer"
+      name: "Klara Zieglerova"
+      person_id: "64068"
+    - department: "design"
+      role: "sound designer"
+      name: "Tom Clark"
+      person_id: "105334"
+  producers:
+    - role: "producer"
+      name: "Lily Tomlin"
+      person_id: "67671"
+    - role: "producer (in association with)"
+      name: "Seattle Repertory Theatre"
+      person_id: "99181"
+  crew:
+    - role: "stage manager"
+      name: "Ilyse Bosch"
+      person_id: "48170"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2000-11-12"
+  last_week: "2001-05-20"
+  weeks: 28
+  total_gross: 5562894
+  total_attendance: 114278
+  total_performances: 184
+  average_ticket: 48.68
+  average_capacity_pct: 77.1
+  best_week: "2000-12-31"
+  best_week_gross: 374853
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2000-11-12"
+      gross: 102201
+      attendance: 1896
+      capacity_pct: 81.44
+      performances: 0
+    - week: "2000-11-19"
+      gross: 139742
+      attendance: 2775
+      capacity_pct: 59.6
+      performances: 3
+    - week: "2000-11-26"
+      gross: 263763
+      attendance: 4860
+      capacity_pct: 89.47
+      performances: 7
+    - week: "2000-12-03"
+      gross: 267473
+      attendance: 4861
+      capacity_pct: 89.49
+      performances: 7
+    - week: "2000-12-10"
+      gross: 276049
+      attendance: 5007
+      capacity_pct: 92.18
+      performances: 7
+    - week: "2000-12-17"
+      gross: 269004
+      attendance: 4888
+      capacity_pct: 89.99
+      performances: 7
+    - week: "2000-12-24"
+      gross: 252028
+      attendance: 4562
+      capacity_pct: 83.98
+      performances: 7
+    - week: "2000-12-31"
+      gross: 374853
+      attendance: 6467
+      capacity_pct: 92.6
+      performances: 9
+    - week: "2001-01-07"
+      gross: 257600
+      attendance: 4606
+      capacity_pct: 84.79
+      performances: 7
+    - week: "2001-01-14"
+      gross: 269747
+      attendance: 4737
+      capacity_pct: 87.21
+      performances: 7
+    - week: "2001-01-21"
+      gross: 253920
+      attendance: 4607
+      capacity_pct: 84.81
+      performances: 7
+    - week: "2001-01-28"
+      gross: 219218
+      attendance: 4139
+      capacity_pct: 76.2
+      performances: 7
+    - week: "2001-02-04"
+      gross: 210825
+      attendance: 4591
+      capacity_pct: 84.52
+      performances: 7
+    - week: "2001-02-11"
+      gross: 202655
+      attendance: 4408
+      capacity_pct: 81.15
+      performances: 7
+    - week: "2001-02-18"
+      gross: 231022
+      attendance: 4843
+      capacity_pct: 89.16
+      performances: 7
+    - week: "2001-02-25"
+      gross: 215178
+      attendance: 4564
+      capacity_pct: 84.02
+      performances: 7
+    - week: "2001-03-04"
+      gross: 146189
+      attendance: 3530
+      capacity_pct: 64.99
+      performances: 7
+    - week: "2001-03-11"
+      gross: 186570
+      attendance: 4255
+      capacity_pct: 78.33
+      performances: 7
+    - week: "2001-03-18"
+      gross: 92322
+      attendance: 2239
+      capacity_pct: 72.13
+      performances: 4
+    - week: "2001-03-25"
+      gross: 195628
+      attendance: 5062
+      capacity_pct: 81.54
+      performances: 8
+    - week: "2001-04-01"
+      gross: 150830
+      attendance: 3541
+      capacity_pct: 76.05
+      performances: 6
+    - week: "2001-04-08"
+      gross: 98567
+      attendance: 2190
+      capacity_pct: 56.44
+      performances: 5
+    - week: "2001-04-15"
+      gross: 159900
+      attendance: 3899
+      capacity_pct: 62.81
+      performances: 8
+    - week: "2001-04-22"
+      gross: 171420
+      attendance: 4271
+      capacity_pct: 68.8
+      performances: 8
+    - week: "2001-04-29"
+      gross: 126857
+      attendance: 3179
+      capacity_pct: 58.52
+      performances: 7
+    - week: "2001-05-06"
+      gross: 123983
+      attendance: 3181
+      capacity_pct: 58.56
+      performances: 7
+    - week: "2001-05-13"
+      gross: 132812
+      attendance: 3234
+      capacity_pct: 59.54
+      performances: 7
+    - week: "2001-05-20"
+      gross: 172538
+      attendance: 3886
+      capacity_pct: 71.54
+      performances: 7
+wikipedia:
+  title: "The Search for Signs of Intelligent Life in the Universe"
+  url: "https://en.wikipedia.org/wiki/The_Search_for_Signs_of_Intelligent_Life_in_the_Universe"
+  pageid: 8940771
+  match_score: 5
+  summary: "The Search for Signs of Intelligent Life in the Universe (1991) is a one-woman stage show written by Jane Wagner. The original Broadway production starred Lily Tomlin, won the Drama Desk Award for Unique Theatrical Experience, and was turned into a film in 1991.\nThe show, Tomlin's second Broadway billing as a solo performer, follows Tomlin as she performs various characters or personae, all while wearing simple black pants and a white blouse. The show appears disparate at first, but becomes unified under the sensibility of the opening \"bag lady\" persona as the performance progresses. The show is often praised or considered controversial for its feminist material, most notably the compressed history of the feminist movement offered in Act 2. For her stage performance, Tomlin won a Tony, Drama Desk, and Outer Critics' Circle awards.\nA film version was directed by John Bailey and edited by Sally Menke, and stays true to the original stage performance. The film earned the Golden Space Needle Award at the Seattle International Film Festival. For her efforts on the film, Tomlin received a Funniest Actress in a Motion Picture American Comedy Awards, amongst other notable accolades. A …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Search for Signs of Intelligent Life in the Universe
 
 *Revival production · opened 16 November 2000 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+The Search for Signs of Intelligent Life in the Universe (1991) is a one-woman stage show written by Jane Wagner. The original Broadway production starred Lily Tomlin, won the Drama Desk Award for Unique Theatrical Experience, and was turned into a film in 1991.
+The show, Tomlin's second Broadway billing as a solo performer, follows Tomlin as she performs various characters or personae, all while wearing simple black pants and a white blouse. The show appears disparate at first, but becomes unified under the sensibility of the opening "bag lady" persona as the performance progresses. The show is often praised or considered controversial for its feminist material, most notably the compressed history of the feminist movement offered in Act 2. For her stage performance, Tomlin won a Tony, Drama Desk, and Outer Critics' Circle awards.
+A film version was directed by John Bailey and edited by Sally Menke, and stays true to the original stage performance. The film earned the Golden Space Needle Award at the Seattle International Film Festival. For her efforts on the film, Tomlin received a Funniest Actress in a Motion Picture American Comedy Awards, amongst other notable accolades. A …
 
 ## Run
 
@@ -34,8 +283,14 @@ sources:
 | Previewed from | — |
 | Closed | 2001-05-20 |
 | Performances | 184 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +298,15 @@ sources:
 | --- | --- |
 | Chrissy | Lily Tomlin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,6 +339,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Ilyse Bosch |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -84,17 +351,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Janet Beroza |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 28 |
+| First report | 2000-11-12 |
+| Last report | 2001-05-20 |
+| Total gross | $5,562,894 |
+| Paid attendance | 114,278 |
+| Reported performances | 184 |
+| Average ticket | $48.68 |
+| Average capacity | 77.1% |
+| Best week | 2000-12-31 · $374,853 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Search for Signs of Intelligent Life in the Universe](https://en.wikipedia.org/wiki/The_Search_for_Signs_of_Intelligent_Life_in_the_Universe) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

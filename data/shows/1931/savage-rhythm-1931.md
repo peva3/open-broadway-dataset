@@ -1,25 +1,212 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318358"
 title: "Savage Rhythm"
 slug: "savage-rhythm-1931"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1931-12-31"
-closing_date: null
-preview_date: null
-performances: 12
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-12-31"
+  closing: null
+counts:
+  previews: null
+  performances: 12
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1931-12-31"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Barbecue Man"
+      performer: "Al F Watts"
+      person_id: "1571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another"
+      performer: "Alvin Childress"
+      person_id: "4087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sweetback"
+      performer: "Ernest R Whitman"
+      person_id: "31565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Church Man"
+      performer: "Fred Miller"
+      person_id: "36557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another"
+      performer: "Georgette Harvey"
+      person_id: "39675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sweetback's Wife"
+      performer: "Inez Clough"
+      person_id: "48241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Parson"
+      performer: "J W Mobley"
+      person_id: "49814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fighting Boy"
+      performer: "James Daniels"
+      person_id: "51391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Great-Grandchild"
+      performer: "Joe Soberts"
+      person_id: "56515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy Neighbor"
+      performer: "John Robinson"
+      person_id: "58447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roustabout"
+      performer: "Juano Hernandez"
+      person_id: "60634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conjur-woman"
+      performer: "Mamie Cartier"
+      person_id: "71824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flirt"
+      performer: "Olive Wanamaker"
+      person_id: "85935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Great-Grandchild"
+      performer: "Raymond Bishop"
+      person_id: "91673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waitress"
+      performer: "Venezuela Jones"
+      person_id: "106802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Star"
+      performer: "Vivian Baber"
+      person_id: "108118"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Robert Burton"
+      person_id: "93826"
+  producers:
+    - role: "producer"
+      name: "John Golden"
+      person_id: "57569"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Savage Rhythm
@@ -34,20 +221,28 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 12 |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Another | Alvin Childress, Georgette Harvey |
+| Another | Georgette Harvey |
+| Another | Alvin Childress |
 | Barbecue Man | Al F Watts |
 | Boy Neighbor | John Robinson |
 | Conjur-woman | Mamie Cartier |
 | Fighting Boy | James Daniels |
 | Flirt | Olive Wanamaker |
-| Great-Grandchild | Joe Soberts, Raymond Bishop |
+| Great-Grandchild | Joe Soberts |
+| Great-Grandchild | Raymond Bishop |
 | Old Church Man | Fred Miller |
 | Parson | J W Mobley |
 | Roustabout | Juano Hernandez |
@@ -56,7 +251,15 @@ sources:
 | Sweetback's Wife | Inez Clough |
 | Waitress | Venezuela Jones |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -64,11 +267,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director | Robert Burton |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | John Golden |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -76,19 +291,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Harry Hamilton |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

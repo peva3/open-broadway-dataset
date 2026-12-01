@@ -1,25 +1,335 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-7606"
 title: "Touch and Go"
 slug: "touch-and-go-1949"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1949-10-13"
-closing_date: "1950-03-18"
-preview_date: null
-performances: 176
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1949-10-13"
+  closing: "1950-03-18"
+counts:
+  previews: null
+  performances: 176
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1949-10-13"
+      end: "1950-03-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Singer"
+      performer: "Arlyne Frank"
+      person_id: "6626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Director"
+      performer: "Art Carroll"
+      person_id: "6781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Beverly Purvin"
+      person_id: "10956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"American Primitive\" Dancer"
+      performer: "Beverly Tassoni"
+      person_id: "10967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Carl Nicholas"
+      person_id: "14348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Man"
+      performer: "Daniel Nagrin"
+      person_id: "21019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"American Primitive\" Dancer"
+      performer: "\"ii\" David Lober"
+      person_id: "22001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"This Had Better Be Love\" Performer"
+      performer: "Dick Sykes"
+      person_id: "23531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"American Primitive\" Dancer"
+      performer: "Dorothy Scott"
+      person_id: "25385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eleanor Boleyn"
+      person_id: "28985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Men of the Water-Mark\" Performer"
+      performer: "George Hall"
+      person_id: "38858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "George Reich"
+      person_id: "39303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"American Primitive\" Dancer"
+      performer: "Greb Lober"
+      person_id: "41866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theatregoer"
+      performer: "Helen Gallagher"
+      person_id: "45199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Illona Murai"
+      person_id: "48144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mr. Brown, Miss Dupree\" Dancer"
+      performer: "Ilona Murrai"
+      person_id: "48150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theatregoer"
+      performer: "Jonathan Lucas"
+      person_id: "59162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ophelia"
+      performer: "Kyle MacDonnell"
+      person_id: "64271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Larry Robbins"
+      person_id: "64783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Papa"
+      performer: "Lewis Nye"
+      person_id: "67048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lydia Fredericks"
+      person_id: "70294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Mr. Brown, Miss Dupree\" Dancer"
+      performer: "Mary Anthony"
+      person_id: "75560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "Merritt Thompson"
+      person_id: "78300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mama"
+      performer: "Muriel O'Malley"
+      person_id: "82974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Sister"
+      performer: "Nancy Andrews"
+      person_id: "83413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nat Frey"
+      person_id: "83721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"American Primitive\" Dancer"
+      performer: "Parker Wilson"
+      person_id: "86745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pearl Hacker"
+      person_id: "88375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carita"
+      performer: "Pearl Lang"
+      person_id: "88388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olivia"
+      performer: "Peggy Cass"
+      person_id: "88506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King"
+      performer: "Ray Page"
+      person_id: "91593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Richard Reed"
+      person_id: "93077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "William Sumner"
+      person_id: "111558"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Genevieve Pitot"
+      person_id: "38123"
+    - department: "music"
+      role: "dance music (ballet)"
+      name: "Genevieve Pitot"
+      person_id: "38123"
+    - department: "design"
+      role: "production designer"
+      name: "John Robert Lloyd"
+      person_id: "58444"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Touch and Go
@@ -34,16 +344,27 @@ sources:
 | Previewed from | — |
 | Closed | 1950-03-18 |
 | Performances | 176 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| "American Primitive" Dancer | "ii" David Lober, Beverly Tassoni, Dorothy Scott, Greb Lober, Parker Wilson |
+| "American Primitive" Dancer | Beverly Tassoni |
+| "American Primitive" Dancer | "ii" David Lober |
+| "American Primitive" Dancer | Dorothy Scott |
+| "American Primitive" Dancer | Greb Lober |
+| "American Primitive" Dancer | Parker Wilson |
 | "Men of the Water-Mark" Performer | George Hall |
-| "Mr. Brown, Miss Dupree" Dancer | Ilona Murrai, Mary Anthony |
+| "Mr. Brown, Miss Dupree" Dancer | Ilona Murrai |
+| "Mr. Brown, Miss Dupree" Dancer | Mary Anthony |
 | "This Had Better Be Love" Performer | Dick Sykes |
 | Assistant Director | Art Carroll |
 | Carita | Pearl Lang |
@@ -53,13 +374,28 @@ sources:
 | Olivia | Peggy Cass |
 | Ophelia | Kyle MacDonnell |
 | Papa | Lewis Nye |
-| Performer | Carl Nicholas, Eleanor Boleyn, Illona Murai, Larry Robbins, Nat Frey, Pearl Hacker, Richard Reed |
-| Singer | Arlyne Frank, Beverly Purvin, Lydia Fredericks |
+| Performer | Carl Nicholas |
+| Performer | Eleanor Boleyn |
+| Performer | Illona Murai |
+| Performer | Larry Robbins |
+| Performer | Nat Frey |
+| Performer | Pearl Hacker |
+| Performer | Richard Reed |
+| Singer | Beverly Purvin |
+| Singer | Arlyne Frank |
+| Singer | Lydia Fredericks |
 | The Man | Daniel Nagrin |
-| Theatregoer | Helen Gallagher, Jonathan Lucas |
-| Villager | George Reich, Merritt Thompson, William Sumner |
+| Theatregoer | Helen Gallagher |
+| Theatregoer | Jonathan Lucas |
+| Villager | William Sumner |
+| Villager | George Reich |
+| Villager | Merritt Thompson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -68,11 +404,27 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | composer | Genevieve Pitot |
 | dance music (ballet) | Genevieve Pitot |
 
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
 ## Design
 
 | Role | Person |
 | --- | --- |
 | production designer | John Robert Lloyd |
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -80,18 +432,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | bookwriter | Walter Kerr |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

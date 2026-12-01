@@ -1,25 +1,302 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2475"
 title: "Bal Negre"
 slug: "bal-negre-1946"
+aliases: []
 show_type: "other"
 production_type: "original"
-opening_date: "1946-11-07"
-closing_date: "1946-12-22"
-preview_date: null
-performances: 52
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1946-11-07"
+  closing: "1946-12-22"
+counts:
+  previews: null
+  performances: 52
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1946-11-07"
+      end: "1946-12-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Byron Cuttler"
+      person_id: "13629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Candido Vicenty"
+      person_id: "14138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dolores Harper"
+      person_id: "23810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eartha Kitt"
+      person_id: "26495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eddy Clay"
+      person_id: "26843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eugene Lee Robinson"
+      person_id: "32383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gloria Mitchell"
+      person_id: "41112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gordon Simpson"
+      person_id: "41350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "James Alexander"
+      person_id: "51153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jean Leon Destine"
+      person_id: "53628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jesse Hawkins"
+      person_id: "55106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Julio Mendez"
+      person_id: "61320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Katherine Dunham"
+      person_id: "62242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "La Rosa Estrada"
+      person_id: "64451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lawaune Ingram"
+      person_id: "65239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lenwood Morris"
+      person_id: "66029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lucille Ellis"
+      person_id: "69878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mary Lewis"
+      person_id: "75995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Miriam Burton"
+      person_id: "80376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Othello Strozier"
+      person_id: "86308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ricardo Morrison"
+      person_id: "92421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Richardena Jackson"
+      person_id: "93287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ronnie Aul"
+      person_id: "95848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rosalie King"
+      person_id: "95949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Roxie Foster"
+      person_id: "96469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "San Souci Singers"
+      person_id: "98436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sylvilla Fort"
+      person_id: "102743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Vanoye Aikens"
+      person_id: "106727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Wilbert Bradley"
+      person_id: "109823"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Gilberto Valdes"
+      person_id: "40523"
+  producers:
+    - role: "producer"
+      name: "Daniel Melnick"
+      person_id: "21007"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Bal Negre
@@ -34,16 +311,54 @@ sources:
 | Previewed from | — |
 | Closed | 1946-12-22 |
 | Performances | 52 |
-| Theatre | Belasco Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Performer | Byron Cuttler, Candido Vicenty, Dolores Harper, Eartha Kitt, Eddy Clay, Eugene Lee Robinson, Gloria Mitchell, Gordon Simpson, James Alexander, Jean Leon Destine, Jesse Hawkins, Julio Mendez, Katherine Dunham, La Rosa Estrada, Lawaune Ingram, Lenwood Morris, Lucille Ellis, Mary Lewis, Miriam Burton, Othello Strozier, Ricardo Morrison, Richardena Jackson, Ronnie Aul, Rosalie King, Roxie Foster, San Souci Singers, Sylvilla Fort, Vanoye Aikens, Wilbert Bradley |
+| Performer | Sylvilla Fort |
+| Performer | Vanoye Aikens |
+| Performer | Wilbert Bradley |
+| Performer | Byron Cuttler |
+| Performer | Candido Vicenty |
+| Performer | Dolores Harper |
+| Performer | Eartha Kitt |
+| Performer | Eddy Clay |
+| Performer | Eugene Lee Robinson |
+| Performer | Gloria Mitchell |
+| Performer | Gordon Simpson |
+| Performer | James Alexander |
+| Performer | Jean Leon Destine |
+| Performer | Jesse Hawkins |
+| Performer | Julio Mendez |
+| Performer | Katherine Dunham |
+| Performer | La Rosa Estrada |
+| Performer | Lawaune Ingram |
+| Performer | Lenwood Morris |
+| Performer | Lucille Ellis |
+| Performer | Mary Lewis |
+| Performer | Miriam Burton |
+| Performer | Othello Strozier |
+| Performer | Ricardo Morrison |
+| Performer | Richardena Jackson |
+| Performer | Ronnie Aul |
+| Performer | Rosalie King |
+| Performer | Roxie Foster |
+| Performer | San Souci Singers |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -51,11 +366,27 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | musical director | Gilberto Valdes |
 
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Daniel Melnick |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -63,18 +394,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | costumes/lighting | John Pratt |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,30 +1,278 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311851"
 title: "King Hedley II"
 slug: "king-hedley-ii-2001"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "2001-05-01"
-closing_date: "2001-07-01"
-preview_date: null
-performances: 72
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Virginia Theatre"
-  city: "New York"
-  id: "7020"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2001-05-01"
+  closing: "2001-07-01"
+counts:
+  previews: null
+  performances: 72
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Virginia Theatre"
+      city: "New York"
+      start: "2001-05-01"
+      end: "2001-07-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "King"
+      performer: "Brian Stokes Mitchell"
+      person_id: "12956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elmore"
+      performer: "Charles Brown"
+      person_id: "16013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mister"
+      performer: "Keith Randolph Smith"
+      person_id: "63014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruby"
+      performer: "Leslie Uggams"
+      person_id: "66785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruby"
+      performer: "Lynda Gravátt"
+      person_id: "70373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mister"
+      performer: "Monté Russell"
+      person_id: "81762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stool Pigeon"
+      performer: "Ron Dortch"
+      person_id: "95615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stool Pigeon"
+      performer: "Stephen McKinley+Henderson"
+      person_id: "101343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tonya"
+      performer: "Viola Davis"
+      person_id: "107543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tonya"
+      performer: "Yvette Ganier"
+      person_id: "112374"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director of marketing"
+      name: "Carla J Simpson"
+      person_id: "14429"
+    - department: "direction"
+      role: "fight director"
+      name: "David S Leong"
+      person_id: "22237"
+    - department: "direction"
+      role: "director"
+      name: "Marion McClinton"
+      person_id: "74142"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "lighting designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "sound designer"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "costume designer"
+      name: "Toni Leslie James"
+      person_id: "105802"
+  producers:
+    - role: "associate producer"
+      name: "Alice Chebba Walsh"
+      person_id: "3197"
+    - role: "producer (in association with)"
+      name: "Kardana Swinsky Productions"
+      person_id: "61745"
+    - role: "producer"
+      name: "Spring Sirkin"
+      person_id: "100712"
+  crew:
+    - role: "stage manager"
+      name: "Cynthia Kocher"
+      person_id: "20211"
+    - role: "production stage manager"
+      name: "Diane DiVita"
+      person_id: "23367"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2001-04-15"
+  last_week: "2001-07-01"
+  weeks: 12
+  total_gross: 2479599
+  total_attendance: 68803
+  total_performances: 72
+  average_ticket: 36.04
+  average_capacity_pct: 56.9
+  best_week: "2001-05-27"
+  best_week_gross: 245012
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2001-04-15"
+      gross: 205714
+      attendance: 6558
+      capacity_pct: 65.11
+      performances: 0
+    - week: "2001-04-22"
+      gross: 230003
+      attendance: 7117
+      capacity_pct: 70.66
+      performances: 0
+    - week: "2001-04-29"
+      gross: 188033
+      attendance: 5926
+      capacity_pct: 58.84
+      performances: 0
+    - week: "2001-05-06"
+      gross: 202073
+      attendance: 5600
+      capacity_pct: 55.6
+      performances: 8
+    - week: "2001-05-13"
+      gross: 217280
+      attendance: 5576
+      capacity_pct: 55.36
+      performances: 8
+    - week: "2001-05-20"
+      gross: 240060
+      attendance: 6314
+      capacity_pct: 62.69
+      performances: 8
+    - week: "2001-05-27"
+      gross: 245012
+      attendance: 6562
+      capacity_pct: 65.15
+      performances: 8
+    - week: "2001-06-03"
+      gross: 194018
+      attendance: 5450
+      capacity_pct: 54.11
+      performances: 8
+    - week: "2001-06-10"
+      gross: 177481
+      attendance: 4740
+      capacity_pct: 47.06
+      performances: 8
+    - week: "2001-06-17"
+      gross: 183834
+      attendance: 4626
+      capacity_pct: 45.93
+      performances: 8
+    - week: "2001-06-24"
+      gross: 154613
+      attendance: 3941
+      capacity_pct: 39.13
+      performances: 8
+    - week: "2001-07-01"
+      gross: 241478
+      attendance: 6393
+      capacity_pct: 63.47
+      performances: 8
+wikipedia:
+  title: "King Hedley II"
+  url: "https://en.wikipedia.org/wiki/King_Hedley_II"
+  pageid: 4239088
+  match_score: 9
+  summary: "King Hedley II is a play by American playwright August Wilson, the ninth in his ten-part series, The Pittsburgh Cycle. The play ran on Broadway in 2001 and was revived Off-Broadway in 2007."
+  plot: null
+  awards_text: "2001 Broadway\nPulitzer Prize for Drama (2000 finalist)\nTony Award for Best Play (nomination)\nTony Award, Best Actor in a Play (Brian Stokes Mitchell) (nomination)\nTony Award, Best Actress in a Play (Leslie Uggams) (nomination)\nTony Award, Best Featured Actor in a Play (Charles Brown)(nomination)\nTony Award, Best Featured Actress in a Play, (Viola Davis) (WINNER)\nTony Award, Best Direction of a Play (Marion McClinton) (nomination)\nDrama Desk Award for Best Play (nomination)\nDrama Desk Award Outstanding Actor in a Play (Mitchell) (nomination)\nDrama Desk Award Outstanding Featured Actor in a Play (Brown) (nomination)\nDrama Desk Award Outstanding Featured Actress in a Play (Davis) (WINNER)\nDrama Desk Award Outstanding Set Design of a Play (David Gallo) (nomination)\n2007 Off-Broadway\nAudelco Award Dramatic Production of the Year (nomination)\nLucille Lortel Award for Outstanding Revival (nomination)"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # King Hedley II
 
 *Original production · opened 01 May 2001 at the Virginia Theatre, New York*
+
+## Summary
+
+King Hedley II is a play by American playwright August Wilson, the ninth in his ten-part series, The Pittsburgh Cycle. The play ran on Broadway in 2001 and was revived Off-Broadway in 2007.
 
 ## Run
 
@@ -34,8 +282,14 @@ sources:
 | Previewed from | — |
 | Closed | 2001-07-01 |
 | Performances | 72 |
-| Theatre | Virginia Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Virginia Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,12 +297,24 @@ sources:
 | --- | --- |
 | Elmore | Charles Brown |
 | King | Brian Stokes Mitchell |
-| Mister | Keith Randolph Smith, Monté Russell |
-| Ruby | Leslie Uggams, Lynda Gravátt |
-| Stool Pigeon | Ron Dortch, Stephen McKinley+Henderson |
-| Tonya | Viola Davis, Yvette Ganier |
+| Mister | Keith Randolph Smith |
+| Mister | Monté Russell |
+| Ruby | Leslie Uggams |
+| Ruby | Lynda Gravátt |
+| Stool Pigeon | Stephen McKinley+Henderson |
+| Stool Pigeon | Ron Dortch |
+| Tonya | Viola Davis |
+| Tonya | Yvette Ganier |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,6 +353,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Diane DiVita |
 | stage manager | Cynthia Kocher |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +367,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Unitech |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 2001-04-15 |
+| Last report | 2001-07-01 |
+| Total gross | $2,479,599 |
+| Paid attendance | 68,803 |
+| Reported performances | 72 |
+| Average ticket | $36.04 |
+| Average capacity | 56.9% |
+| Best week | 2001-05-27 · $245,012 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [King Hedley II](https://en.wikipedia.org/wiki/King_Hedley_II) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

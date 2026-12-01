@@ -1,25 +1,177 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321482"
 title: "Children of the Shadows"
 slug: "children-of-the-shadows-1964"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1964-02-26"
-closing_date: "1964-03-22"
-preview_date: null
-performances: 17
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Little Theatre"
-  city: "New York"
-  id: "7027"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1964-02-26"
+  closing: "1964-03-22"
+counts:
+  previews: null
+  performances: 17
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Little Theatre"
+      city: "New York"
+      start: "1964-02-26"
+      end: "1964-03-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dr. Rabinowitz"
+      performer: "Aharon Meskin"
+      person_id: "1407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yoram"
+      performer: "Amnon Meskin"
+      person_id: "4316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle Janek"
+      performer: "Ari Kutai"
+      person_id: "6514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duby"
+      performer: "Jehuda Efroni"
+      person_id: "54378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurit"
+      performer: "Nachum Buchman"
+      person_id: "83283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helenka"
+      performer: "Pnina Perah"
+      person_id: "90260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Balloon Seller"
+      performer: "Raphael Klachkin"
+      person_id: "91416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Shlomo Brook"
+      person_id: "99977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Berele"
+      performer: "Shmuel Segal"
+      person_id: "99982"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Zvi Rosen"
+      person_id: "112655"
+    - department: "direction"
+      role: "director"
+      name: "Israel Becker"
+      person_id: "49058"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Sharir"
+      person_id: "22270"
+    - department: "design"
+      role: "lighting designer"
+      name: "Michael Lieberman"
+      person_id: "78901"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "Little Theater Inc"
+      person_id: "68111"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Children of the Shadows
@@ -34,8 +186,14 @@ sources:
 | Previewed from | — |
 | Closed | 1964-03-22 |
 | Performances | 17 |
-| Theatre | Little Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Little Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +209,11 @@ sources:
 | Waiter | Shlomo Brook |
 | Yoram | Amnon Meskin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -79,24 +241,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Little Theater Inc |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Ben Zio Tomer |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

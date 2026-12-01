@@ -1,30 +1,413 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-318400"
 title: "Gambling"
 slug: "gambling-1929"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1929-08-26"
-closing_date: null
-preview_date: null
-performances: 152
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Fulton Theatre"
-  city: "New York"
-  id: "7238"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-08-26"
+  closing: null
+counts:
+  previews: null
+  performances: 152
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Fulton Theatre"
+      city: "New York"
+      start: "1929-08-26"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Policeman"
+      performer: "Allan Jones"
+      person_id: "3680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "\"i\" Anna Bell"
+      person_id: "5495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Carl Reed"
+      person_id: "14362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brennan"
+      performer: "Charles Johnson"
+      person_id: "16534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lewis"
+      performer: "Dan Carey"
+      person_id: "20612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Braddock"
+      performer: "Douglas MacPherson"
+      person_id: "25708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wayne"
+      performer: "Keeley"
+      person_id: "25905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Earl White"
+      person_id: "26454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Edmund Reese"
+      person_id: "27341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief"
+      performer: "Edward F Nannary"
+      person_id: "27862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Elsie Brown"
+      person_id: "30303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin"
+      performer: "Ernest Fox"
+      person_id: "31491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Frank Allen"
+      person_id: "35169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Franklin Wills"
+      person_id: "36208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Fred Britton"
+      person_id: "36322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Gene White"
+      person_id: "38054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "George Lamb"
+      person_id: "39001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Draper"
+      performer: "George M Cohan"
+      person_id: "39064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Connelly"
+      performer: "Harold Healy"
+      person_id: "43307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Harriet Keehn"
+      person_id: "43562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheridan"
+      performer: "Harry Lillford"
+      person_id: "44181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Harry Waterman"
+      person_id: "44501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Helen Lambert"
+      person_id: "45346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messenger"
+      performer: "Irving Jackson"
+      person_id: "48762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorothy"
+      performer: "Isabel Baring"
+      person_id: "48871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Knowles"
+      performer: "Jack Leslie"
+      person_id: "50420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain"
+      performer: "Jack Williams"
+      person_id: "50756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Daly"
+      performer: "Jane Thomas"
+      person_id: "52775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant"
+      performer: "Joseph Halsey"
+      person_id: "59648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie"
+      performer: "Kathleen Niday"
+      person_id: "62539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Lorena Lynott"
+      person_id: "68548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Cromley"
+      performer: "Lydia MacMillan"
+      person_id: "70308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Manuel Duarte"
+      person_id: "71911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mason"
+      performer: "Mark Sullivan"
+      person_id: "74814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Mary Fox"
+      person_id: "75777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Mary Graham"
+      person_id: "75816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mazie"
+      performer: "Mary Philips"
+      person_id: "76179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carlysle"
+      performer: "Neil Stone"
+      person_id: "84169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freelock"
+      performer: "Robert Middlemass"
+      person_id: "94541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gaylor"
+      performer: "Theodore Newton"
+      person_id: "104174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Walter Winn"
+      person_id: "109372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buddy"
+      performer: "William Gillard"
+      person_id: "110681"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Sam Forrest"
+      person_id: "98082"
+  producers:
+    - role: "producer"
+      name: "George M Cohan"
+      person_id: "39064"
+  crew:
+    - role: "assistant stage manager"
+      name: "Jack Williams"
+      person_id: "50756"
+    - role: "stage manager"
+      name: "Theodore Newton"
+      person_id: "104174"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Gambling (play)"
+  url: "https://en.wikipedia.org/wiki/Gambling_%28play%29"
+  pageid: 47394119
+  match_score: 13
+  summary: "Gambling is a 1929 play by George M. Cohan.\nAfter initial performances in Philadelphia, Atlantic City, New Jersey and Brooklyn, the play opened at the Fulton Theatre on Broadway from August 26, 1929 until January 1930, for 152 performances.   It was made into a movie in 1934."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Gambling
 
 *Original play · opened 26 August 1929 at the Fulton Theatre, New York*
+
+## Summary
+
+Gambling is a 1929 play by George M. Cohan.
+After initial performances in Philadelphia, Atlantic City, New Jersey and Brooklyn, the play opened at the Fulton Theatre on Broadway from August 26, 1929 until January 1930, for 152 performances.   It was made into a movie in 1934.
 
 ## Run
 
@@ -34,8 +417,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 152 |
-| Theatre | Fulton Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Fulton Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +442,18 @@ sources:
 | Draper | George M Cohan |
 | Freelock | Robert Middlemass |
 | Gaylor | Theodore Newton |
-| Guest | "i" Anna Bell, Edmund Reese, Elsie Brown, Frank Allen, Franklin Wills, Gene White, Harriet Keehn, Harry Waterman, Helen Lambert, Lorena Lynott, Manuel Duarte, Mary Graham |
+| Guest | Edmund Reese |
+| Guest | Elsie Brown |
+| Guest | Frank Allen |
+| Guest | Franklin Wills |
+| Guest | Gene White |
+| Guest | Harriet Keehn |
+| Guest | Harry Waterman |
+| Guest | Helen Lambert |
+| Guest | "i" Anna Bell |
+| Guest | Lorena Lynott |
+| Guest | Manuel Duarte |
+| Guest | Mary Graham |
 | Knowles | Jack Leslie |
 | Lewis | Dan Carey |
 | Maid | Mary Fox |
@@ -64,17 +464,34 @@ sources:
 | Messenger | Irving Jackson |
 | Miss Daly | Jane Thomas |
 | Mrs. Cromley | Lydia MacMillan |
-| Policeman | Allan Jones, Carl Reed, Earl White, Fred Britton, George Lamb, Walter Winn |
+| Policeman | Walter Winn |
+| Policeman | Carl Reed |
+| Policeman | Earl White |
+| Policeman | Fred Britton |
+| Policeman | Allan Jones |
+| Policeman | George Lamb |
 | Sheridan | Harry Lillford |
 | Wayne | Keeley |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
 | director (staging) | Sam Forrest |
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -92,24 +509,46 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Jack Williams |
 | stage manager | Theodore Newton |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | George M Cohan |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Gambling (play)](https://en.wikipedia.org/wiki/Gambling_%28play%29) (CC BY-SA).

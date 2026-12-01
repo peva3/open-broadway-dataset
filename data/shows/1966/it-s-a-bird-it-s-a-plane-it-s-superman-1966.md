@@ -1,30 +1,409 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5264"
 title: "It's a Bird...It's a Plane...It's Superman"
 slug: "it-s-a-bird-it-s-a-plane-it-s-superman-1966"
+aliases:
+  - "Superman (alternate title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1966-03-29"
-closing_date: "1966-07-16"
-preview_date: null
-performances: 129
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Alvin Theatre"
-  city: "New York"
-  id: "6905"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1966-03-29"
+  closing: "1966-07-16"
+counts:
+  previews: null
+  performances: 129
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1966-03-29"
+      end: "1966-07-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Bonnie, the Moll"
+      performer: "April Nevins"
+      person_id: "6419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gordon, the Student (Citizen of Metropolis)"
+      performer: "Bick Goss"
+      person_id: "11003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dong Ling"
+      performer: "Bill Starr"
+      person_id: "11289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Superman/Clark Kent"
+      performer: "Bob Holiday"
+      person_id: "12030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harvey, the Tour Guide"
+      performer: "Bob Scherkenbach"
+      person_id: "12142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Suspect 3"
+      performer: "Dal Richards"
+      person_id: "20507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milton, the Hood (Citizen of Metropolis)"
+      performer: "Dallas Edmunds"
+      person_id: "20557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swing Girl"
+      performer: "Diane McAfee"
+      person_id: "23396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Suspect 2"
+      performer: "Dick Miller"
+      person_id: "23501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Morgan"
+      performer: "Don Chastain"
+      person_id: "23925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Perry White"
+      performer: "Eric Mason"
+      person_id: "31201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Byron, the Bank Guard"
+      performer: "Eugene Edwards"
+      person_id: "32344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wanda, the Waitress"
+      performer: "Gay Edmond"
+      person_id: "37827"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al, the Bank Robber"
+      performer: "George Bunt"
+      person_id: "38434"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William, the Exchange Student"
+      performer: "Haruki Fujimoto"
+      person_id: "44545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max Mencken"
+      performer: "Jack Cassidy"
+      person_id: "50132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leslie, the Shopper (Citizen of Metropolis)"
+      performer: "Jayme Mylroie"
+      person_id: "53378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Ling"
+      performer: "Jerry Fujikawa"
+      person_id: "54927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Suspect 4"
+      performer: "John Grigas"
+      person_id: "57594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Suspect 5"
+      performer: "John Smolko"
+      person_id: "58572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Ling"
+      performer: "Joseph Gentry"
+      person_id: "59613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marnie, the Model (Citizen of Metropolis)"
+      performer: "Judy Newman"
+      person_id: "60806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fan Po Ling"
+      performer: "Juleste Salve"
+      person_id: "60897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Suspect 1"
+      performer: "Les Freed"
+      person_id: "66601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sydney"
+      performer: "Linda Lavin"
+      person_id: "67778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cathy, the Child (Citizen of Metropolis)"
+      performer: "Lori Browne"
+      person_id: "68637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbie, the Receptionist (Citizen of Metropolis)"
+      performer: "Mara Landi"
+      person_id: "71956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosalie, the High School Girl"
+      performer: "Marilyne Mason"
+      person_id: "73886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ming Foo Ling"
+      performer: "Michael Gentry"
+      person_id: "78691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Abner Sedgwick"
+      performer: "Michael O'Sullivan"
+      person_id: "79029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annette, the Secretary"
+      performer: "Michelle Barry"
+      person_id: "79409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tai Ling"
+      performer: "Murphy James"
+      person_id: "83014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lois Lane"
+      performer: "Patricia Marand"
+      person_id: "87041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Suspect 3"
+      performer: "Paul David Richards"
+      person_id: "88109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kevin, the College Boy (Citizen of Metropolis)"
+      performer: "Roy Smith"
+      person_id: "96633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sue-Ellen, the Teenager (Citizen of Metropolis)"
+      performer: "Tina Faye"
+      person_id: "105126"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "dance music arranger"
+      name: "Betty Walberg"
+      person_id: "10844"
+    - department: "music"
+      role: "composer"
+      name: "Charles Strouse"
+      person_id: "17016"
+    - department: "music"
+      role: "orchestrator"
+      name: "Eddie Sauter"
+      person_id: "26814"
+    - department: "music"
+      role: "musical director"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "lyricist"
+      name: "Lee Adams"
+      person_id: "65547"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Carl Jablonski"
+      person_id: "14304"
+    - department: "direction"
+      role: "choreographer"
+      name: "Ernest Flatt"
+      person_id: "31490"
+    - department: "design"
+      role: "hair designer"
+      name: "D Rusty Bonaccorso"
+      person_id: "20367"
+    - department: "design"
+      role: "costume designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+  producers:
+    - role: "producer"
+      name: "Harold Prince"
+      person_id: "43400"
+    - role: "producer (in association with)"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+  crew:
+    - role: "stage manager"
+      name: "Ben Strobach"
+      person_id: "9311"
+    - role: "assistant stage manager"
+      name: "Nicholas Rinaldi"
+      person_id: "84606"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "It's a Bird... It's a Plane... It's Superman"
+  url: "https://en.wikipedia.org/wiki/It%27s_a_Bird..._It%27s_a_Plane..._It%27s_Superman"
+  pageid: 5811749
+  match_score: 9
+  summary: "It's a Bird... It's a Plane... It's Superman is a 1966 musical composed by Charles Strouse, with lyrics by Lee Adams and book by David Newman and Robert Benton. It is based on the comic book character Superman created by Jerry Siegel and Joe Shuster and published by DC Comics.\nWhile the show's original Broadway run was well-reviewed, it did not catch on with audiences. Closing after three and a half months and costing an unprecedented $600,000, the show was Broadway's biggest flop at the time. These numbers have been disputed, with Hal Prince reporting that the show was capitalized at $400,000; other shows had proven to be bigger flops."
+  plot: "The plot revolves around Superman's efforts to defeat Dr. Abner Sedgwick, a ten-time Nobel Prize-losing scientist who seeks to avenge the scientific world's dismissal of his brilliance by attempting to destroy the world's symbol of good. Additionally, Superman comes into romantic conflict with Max Mencken, a columnist for the Daily Planet newspaper, who resents Lois Lane's attraction to Superman, and later teams up with Sedgwick to destroy Superman."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # It's a Bird...It's a Plane...It's Superman
 
 *Original musical · opened 29 March 1966 at the Alvin Theatre, New York*
+
+## Summary
+
+It's a Bird... It's a Plane... It's Superman is a 1966 musical composed by Charles Strouse, with lyrics by Lee Adams and book by David Newman and Robert Benton. It is based on the comic book character Superman created by Jerry Siegel and Joe Shuster and published by DC Comics.
+While the show's original Broadway run was well-reviewed, it did not catch on with audiences. Closing after three and a half months and costing an unprecedented $600,000, the show was Broadway's biggest flop at the time. These numbers have been disputed, with Hal Prince reporting that the show was capitalized at $400,000; other shows had proven to be bigger flops.
 
 ## Run
 
@@ -34,8 +413,14 @@ sources:
 | Previewed from | — |
 | Closed | 1966-07-16 |
 | Performances | 129 |
-| Theatre | Alvin Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -68,7 +453,8 @@ sources:
 | Superman/Clark Kent | Bob Holiday |
 | Suspect 1 | Les Freed |
 | Suspect 2 | Dick Miller |
-| Suspect 3 | Dal Richards, Paul David Richards |
+| Suspect 3 | Dal Richards |
+| Suspect 3 | Paul David Richards |
 | Suspect 4 | John Grigas |
 | Suspect 5 | John Smolko |
 | Swing Girl | Diane McAfee |
@@ -77,7 +463,11 @@ sources:
 | Wanda, the Waitress | Gay Edmond |
 | William, the Exchange Student | Haruki Fujimoto |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -122,6 +512,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Nicholas Rinaldi |
 | stage manager | Ben Strobach |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -134,17 +528,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on the comic strip) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Herman Bernstein |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The plot revolves around Superman's efforts to defeat Dr. Abner Sedgwick, a ten-time Nobel Prize-losing scientist who seeks to avenge the scientific world's dismissal of his brilliance by attempting to destroy the world's symbol of good. Additionally, Superman comes into romantic conflict with Max Mencken, a columnist for the Daily Planet newspaper, who resents Lois Lane's attraction to Superman, and later teams up with Sedgwick to destroy Superman.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [It's a Bird... It's a Plane... It's Superman](https://en.wikipedia.org/wiki/It%27s_a_Bird..._It%27s_a_Plane..._It%27s_Superman) (CC BY-SA).

@@ -1,25 +1,445 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2941"
 title: "Oba Oba"
 slug: "oba-oba-1988"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1988-03-29"
-closing_date: null
-preview_date: null
-performances: 46
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Ambassador Theatre"
-  city: "New York"
-  id: "6987"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1988-03-29"
+  closing: null
+counts:
+  previews: null
+  performances: 46
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "1988-03-29"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Claudia Jacomo"
+      person_id: "18846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Claudinho Nascimento"
+      person_id: "18874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Claudio Sargentelli"
+      person_id: "18879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Cobrinha Mansa"
+      person_id: "19240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cristino Ricardo"
+      person_id: "20055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dalto Macedo"
+      person_id: "20564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eliana Estevão"
+      person_id: "29307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Garcia de Aragão"
+      person_id: "37579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gerson do Pandeiro"
+      person_id: "40134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Iole Fernandes"
+      person_id: "48321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jaime Santos"
+      person_id: "51079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "José Roberto Ferreira"
+      person_id: "60422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ledinha da Mangueira"
+      person_id: "65543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lindete Souza"
+      person_id: "67844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lucelita Barros"
+      person_id: "69750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lucia Helena Máximo"
+      person_id: "69759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Luis Bernardo"
+      person_id: "70119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Luis Bocanha"
+      person_id: "70120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marcia Souza"
+      person_id: "72187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marcos Negão"
+      person_id: "72214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marquinho Da Dona Geralda"
+      person_id: "74922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marta Sargentelli"
+      person_id: "75033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Miguel do Repinique"
+      person_id: "79561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Milani Nicolau"
+      person_id: "79686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Monica Gonçalves"
+      person_id: "81651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nilze Carvalho"
+      person_id: "84893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Olga Maria"
+      person_id: "85767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ondina Lopes"
+      person_id: "86076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Paulo Xavier"
+      person_id: "88327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pedro Pottier"
+      person_id: "88438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Roberto Silva"
+      person_id: "95104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rosemary Silva"
+      person_id: "96310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Soninha Toda Pura"
+      person_id: "100548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Soraya Bastos"
+      person_id: "100640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Toco Preto"
+      person_id: "105205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tomé de Bebedouro"
+      person_id: "105781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vera Lima"
+      person_id: "106884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Vivian Machado Soares"
+      person_id: "108178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Waldir Cavalcanti"
+      person_id: "108779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Wilmar Vieira"
+      person_id: "111861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Wilson Mauro"
+      person_id: "111887"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Wilson Mauro"
+      person_id: "111887"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Luis Bocanha"
+      person_id: "70120"
+    - department: "direction"
+      role: "choreographer"
+      name: "Roberto Abrahão"
+      person_id: "95090"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+  producers:
+    - role: "producer (co-producer)"
+      name: "Dino Cuzzoni"
+      person_id: "23608"
+    - role: "producer"
+      name: "Franco Fontana"
+      person_id: "35132"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1988-03-27"
+  last_week: "1988-05-08"
+  weeks: 7
+  total_gross: 567253
+  total_attendance: 26576
+  total_performances: 46
+  average_ticket: 21.34
+  average_capacity_pct: 43.1
+  best_week: "1988-05-08"
+  best_week_gross: 104116
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1988-03-27"
+      gross: 69804
+      attendance: 4676
+      capacity_pct: 53.04
+      performances: 0
+    - week: "1988-04-03"
+      gross: 84741
+      attendance: 3593
+      capacity_pct: 40.76
+      performances: 6
+    - week: "1988-04-10"
+      gross: 76120
+      attendance: 3771
+      capacity_pct: 42.77
+      performances: 8
+    - week: "1988-04-17"
+      gross: 74982
+      attendance: 3880
+      capacity_pct: 44.01
+      performances: 8
+    - week: "1988-04-24"
+      gross: 77204
+      attendance: 3712
+      capacity_pct: 42.11
+      performances: 8
+    - week: "1988-05-01"
+      gross: 80286
+      attendance: 3013
+      capacity_pct: 34.18
+      performances: 8
+    - week: "1988-05-08"
+      gross: 104116
+      attendance: 3931
+      capacity_pct: 44.59
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Oba Oba
@@ -34,17 +454,67 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 46 |
-| Theatre | Ambassador Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Ensemble | Claudio Sargentelli, Cristino Ricardo, Dalto Macedo, Garcia de Aragão, Iole Fernandes, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Lucelita Barros, Monica Gonçalves, Ondina Lopes, Vera Lima |
-| Performer | Claudia Jacomo, Claudinho Nascimento, Cobrinha Mansa, Eliana Estevão, Gerson do Pandeiro, Jaime Santos, José Roberto Ferreira, Ledinha da Mangueira, Lindete Souza, Lucia Helena Máximo, Luis Bernardo, Luis Bocanha, Marcia Souza, Marcos Negão, Marquinho Da Dona Geralda, Marta Sargentelli, Miguel do Repinique, Milani Nicolau, Nilze Carvalho, Olga Maria, Paulo Xavier, Pedro Pottier, Roberto Silva, Rosemary Silva, Soninha Toda Pura, Soraya Bastos, Toco Preto, Tomé de Bebedouro, Vivian Machado Soares, Waldir Cavalcanti, Wilmar Vieira, Wilson Mauro |
+| Ensemble | Vera Lima |
+| Ensemble | Claudio Sargentelli |
+| Ensemble | Cristino Ricardo |
+| Ensemble | Dalto Macedo |
+| Ensemble | Garcia de Aragão |
+| Ensemble | Iole Fernandes |
+| Ensemble | Lucelita Barros |
+| Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Ensemble | Monica Gonçalves |
+| Ensemble | Ondina Lopes |
+| Performer | Soninha Toda Pura |
+| Performer | Soraya Bastos |
+| Performer | Toco Preto |
+| Performer | Tomé de Bebedouro |
+| Performer | Vivian Machado Soares |
+| Performer | Waldir Cavalcanti |
+| Performer | Wilmar Vieira |
+| Performer | Wilson Mauro |
+| Performer | Claudia Jacomo |
+| Performer | Claudinho Nascimento |
+| Performer | Cobrinha Mansa |
+| Performer | Eliana Estevão |
+| Performer | Gerson do Pandeiro |
+| Performer | Jaime Santos |
+| Performer | José Roberto Ferreira |
+| Performer | Ledinha da Mangueira |
+| Performer | Lindete Souza |
+| Performer | Lucia Helena Máximo |
+| Performer | Luis Bernardo |
+| Performer | Luis Bocanha |
+| Performer | Marcia Souza |
+| Performer | Marcos Negão |
+| Performer | Marquinho Da Dona Geralda |
+| Performer | Marta Sargentelli |
+| Performer | Miguel do Repinique |
+| Performer | Milani Nicolau |
+| Performer | Nilze Carvalho |
+| Performer | Olga Maria |
+| Performer | Paulo Xavier |
+| Performer | Pedro Pottier |
+| Performer | Roberto Silva |
+| Performer | Rosemary Silva |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -76,6 +546,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Franco Fontana |
 | producer (co-producer) | Dino Cuzzoni |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -84,19 +562,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical consultant | Mario Ruffa |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 1988-03-27 |
+| Last report | 1988-05-08 |
+| Total gross | $567,253 |
+| Paid attendance | 26,576 |
+| Reported performances | 46 |
+| Average ticket | $21.34 |
+| Average capacity | 43.1% |
+| Best week | 1988-05-08 · $104,116 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

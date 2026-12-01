@@ -1,25 +1,246 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320546"
 title: "Stop Press"
 slug: "stop-press-1939"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1939-03-19"
-closing_date: "1939-03-19"
-preview_date: null
-performances: 1
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vanderbilt Theatre"
-  city: "New York"
-  id: "5086"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1939-03-19"
+  closing: "1939-03-19"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vanderbilt Theatre"
+      city: "New York"
+      start: "1939-03-19"
+      end: "1939-03-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Kendall"
+      performer: "Al Jenkins"
+      person_id: "1608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry"
+      performer: "Archie King"
+      person_id: "6475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "White"
+      performer: "Bernard Kaydison"
+      person_id: "9628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry"
+      performer: "Carl Johnson"
+      person_id: "14312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnson"
+      performer: "Charles Mendick"
+      person_id: "16742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Webber"
+      performer: "Clancy Cooper"
+      person_id: "18442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Kendall"
+      performer: "Edith Tachna"
+      person_id: "27212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hereford"
+      performer: "Frank Maxwell"
+      person_id: "35740"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Smyth"
+      performer: "Frederick Olmstead"
+      person_id: "37008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilson"
+      performer: "Gilbert Fates"
+      person_id: "40472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfred Snell"
+      performer: "Houseley Stevens"
+      person_id: "47339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matty"
+      performer: "John Marlieb"
+      person_id: "58063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harkinski"
+      performer: "Juan Root"
+      person_id: "60598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Gent"
+      performer: "Lewis Gilbert"
+      person_id: "67020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Man"
+      performer: "Lou Turkil"
+      person_id: "68941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kitty Blake"
+      performer: "Marguerite Walker"
+      person_id: "73024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William Gore"
+      performer: "Norman Porter"
+      person_id: "85475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Thomas"
+      performer: "Philippa Bevans"
+      person_id: "89881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Snell"
+      performer: "Ralph Bell"
+      person_id: "91000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy"
+      performer: "Russ Conway"
+      person_id: "96902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mulrooney"
+      performer: "Tony Kraber"
+      person_id: "105912"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Charles De Sheim"
+      person_id: "16161"
+  producers:
+    - role: "producer"
+      name: "The Acting Company"
+      person_id: "103661"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Stop Press
@@ -34,8 +255,14 @@ sources:
 | Previewed from | — |
 | Closed | 1939-03-19 |
 | Performances | 1 |
-| Theatre | Vanderbilt Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vanderbilt Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -63,7 +290,15 @@ sources:
 | William Gore | Norman Porter |
 | Wilson | Gilbert Fates |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -71,11 +306,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Charles De Sheim |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | The Acting Company |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -83,18 +330,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | John Stradley |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

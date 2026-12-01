@@ -1,30 +1,358 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330818"
 title: "Violet"
 slug: "violet-2014"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2014-04-20"
-closing_date: "2014-08-10"
-preview_date: "2014-03-28"
-performances: 0
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "American Airlines Theatre"
-  city: "New York"
-  id: "5013"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: "2014-03-28"
+  opening: "2014-04-20"
+  closing: "2014-08-10"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "American Airlines Theatre"
+      city: "New York"
+      start: "2014-04-20"
+      end: "2014-08-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Father"
+      performer: "Alexander Gemignani"
+      person_id: "2622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Anastacia McCleskey"
+      person_id: "4481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Annie Golden"
+      person_id: "6040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Austin Lesch"
+      person_id: "7787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Preacher"
+      performer: "Ben Davis"
+      person_id: "9164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charlie Pollock"
+      person_id: "17229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monty"
+      performer: "Colin Donnell"
+      person_id: "19310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Violet"
+      performer: "Emerson Steele"
+      person_id: "30561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jacob Keith Watson"
+      person_id: "50882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flick"
+      performer: "Joshua Henry"
+      person_id: "60359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rema Webb"
+      person_id: "92100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Violet"
+      performer: "Sutton Foster"
+      person_id: "102288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Virginia Ann Woodruff"
+      person_id: "107782"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator (original)"
+      name: "Buryl Red"
+      person_id: "13588"
+    - department: "music"
+      role: "composer"
+      name: "Jeanine Tesori"
+      person_id: "53921"
+    - department: "music"
+      role: "musical director"
+      name: "Michael Rafter"
+      person_id: "79089"
+    - department: "direction"
+      role: "producer (managing director, roundabout theatre company)"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "choreographer"
+      name: "Jeffrey Lamont Page"
+      person_id: "54316"
+    - department: "direction"
+      role: "producer (executive director, roundabout theatre company)"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "director"
+      name: "Leigh Silverman"
+      person_id: "65812"
+    - department: "direction"
+      role: "producer (artistic director, roundabout theatre company)"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "costume designer"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "sound designer"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "lighting designer"
+      name: "Mark Barton"
+      person_id: "74573"
+  producers:
+    - role: "producer (in association with)"
+      name: "Barry Weissler"
+      person_id: "8608"
+    - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "producer (general manager, roundabout theatre company)"
+      name: "Sydney Beers"
+      person_id: "102516"
+  crew:
+    - role: "production stage manager"
+      name: "Kristen Harris"
+      person_id: "64135"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2014-03-30"
+  last_week: "2014-08-10"
+  weeks: 20
+  total_gross: 6616618
+  total_attendance: 94762
+  total_performances: 128
+  average_ticket: 69.82
+  average_capacity_pct: 83.6
+  best_week: "2014-08-10"
+  best_week_gross: 416276
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2014-03-30"
+      gross: 169792
+      attendance: 2805
+      capacity_pct: 96.46
+      performances: 0
+    - week: "2014-04-06"
+      gross: 278904
+      attendance: 4963
+      capacity_pct: 84.52
+      performances: 0
+    - week: "2014-04-13"
+      gross: 258167
+      attendance: 5080
+      capacity_pct: 86.51
+      performances: 0
+    - week: "2014-04-20"
+      gross: 283182
+      attendance: 5879
+      capacity_pct: 100.12
+      performances: 1
+    - week: "2014-04-27"
+      gross: 360849
+      attendance: 5022
+      capacity_pct: 85.52
+      performances: 8
+    - week: "2014-05-04"
+      gross: 303237
+      attendance: 4020
+      capacity_pct: 68.46
+      performances: 8
+    - week: "2014-05-11"
+      gross: 360843
+      attendance: 5014
+      capacity_pct: 85.39
+      performances: 8
+    - week: "2014-05-18"
+      gross: 403042
+      attendance: 5226
+      capacity_pct: 89.0
+      performances: 8
+    - week: "2014-05-25"
+      gross: 408945
+      attendance: 5220
+      capacity_pct: 88.9
+      performances: 8
+    - week: "2014-06-01"
+      gross: 365403
+      attendance: 4770
+      capacity_pct: 81.23
+      performances: 8
+    - week: "2014-06-08"
+      gross: 376607
+      attendance: 4763
+      capacity_pct: 81.11
+      performances: 8
+    - week: "2014-06-15"
+      gross: 342638
+      attendance: 4248
+      capacity_pct: 72.34
+      performances: 8
+    - week: "2014-06-22"
+      gross: 342877
+      attendance: 4295
+      capacity_pct: 73.14
+      performances: 8
+    - week: "2014-06-29"
+      gross: 340375
+      attendance: 4340
+      capacity_pct: 73.91
+      performances: 8
+    - week: "2014-07-06"
+      gross: 247921
+      attendance: 3971
+      capacity_pct: 77.29
+      performances: 7
+    - week: "2014-07-13"
+      gross: 306668
+      attendance: 4426
+      capacity_pct: 75.37
+      performances: 8
+    - week: "2014-07-20"
+      gross: 327327
+      attendance: 4696
+      capacity_pct: 79.97
+      performances: 8
+    - week: "2014-07-27"
+      gross: 357776
+      attendance: 4852
+      capacity_pct: 82.63
+      performances: 8
+    - week: "2014-08-03"
+      gross: 365789
+      attendance: 5309
+      capacity_pct: 90.41
+      performances: 8
+    - week: "2014-08-10"
+      gross: 416276
+      attendance: 5863
+      capacity_pct: 99.85
+      performances: 8
+wikipedia:
+  title: "Violet (musical)"
+  url: "https://en.wikipedia.org/wiki/Violet_%28musical%29"
+  pageid: 3638259
+  match_score: 11
+  summary: "Violet is a musical with music by Jeanine Tesori and libretto by Brian Crawley based on the short story \"The Ugliest Pilgrim\" by Doris Betts. It tells the story of a young disfigured woman who embarks on a journey by bus from her farm in Spruce Pine, North Carolina, all the way to Tulsa, Oklahoma in order to be healed.  The musical premiered Off-Broadway in 1997 and won the Drama Critics' Circle Award and Lucille Lortel Award as Best Musical."
+  plot: "With a ticket, a suitcase, and a heart full of expectation, Violet Karl waits for a Greyhound bus in Spruce Pine, North Carolina. It is September 4, 1964. For a moment she sees herself as a young girl (Young Vi), carefree and singing a folk song (\"Water in the Well\"), before her face was horribly disfigured in an accident. A local's nosy question breaks Violet's reverie, prompting her to look forward to the healing she expects to receive from a televangelist in Tulsa that will help her transcend her provincial little town (\"Surprised\"). As the bus departs the station, the passengers muse as to where this journey might lead them (\"On My Way\").\nThe passengers pile off the bus to get some food at a rest stop in Kingsport, Tennessee (\"M&M's\"). In the grill Violet meets two poker-playing soldiers, Flick and Monty. Flick is a black sergeant in his early thirties, Monty a younger white corporal, a paratrooper. Both are bound for Fort Smith, Arkansas. Violet asks to join their game, and as they deal her in, she privately recalls how her father taught her to play (\"Luck of the Draw\").\nBack on the bus, Monty teases Violet about a preacher he obviously has no faith in (\"Question 'n' Answer\"). He takes a book she carries and plays keep-away with it, which triggers Violet's memory of the day she found the catechism in her father's bedside table. Later, in the Nashville station, Flick wants to know exactly what it is that Violet wants to change. With the help of movie magazines she shows the soldiers the physical features she'd like best (\"All to Pieces\"), but they offend her when their attention wanders. She sits apart from them as the journey continues, recalling once again her younger self singing the folk song, which turns out to have been the moment just before the accident (\"Water in the Well [Reprise]\"). Violet daydreams an encounter between herself as Young Vi and the Preacher (\"A Healing Touch\"). As they are approaching Memphis, Flick seeks Violet out to apologize for offending her earlier. He suggests she can take care of herself without the help of the Preacher (\"Let It Sing\"). Stopping in Memphis overnight, the trio pass a hooker on the way to a boarding house, where Almeta the landlady resists housing a white woman until Flick slips her some money (\"Anyone Would Do\"). While a song plays on the radio (\"Who'll Be the One [If Not Me]\"), Violet dozes, seeing herself as Young Vi trying to dance with her father, then practicing dancing with the old lady from the bus. Monty appears and dances with both women in turn. In reality, Monty has entered Violet's room. He finds her book and starts to read things Violet has written in it. She awakes and confronts him, prompting Monty to explain himself (\"You're Different\" or \"Last Time I Came to Memphis\" in the 2014 revival).\nFlick enters the room with some drinks to start the night off (\"Go to It\"). The threesome venture out to a Beale Street music hall, where the sight of Flick dancing with Violet attracts some unfriendly attention (\"Lonely Stranger\"). When Monty moves in and makes a pass at Violet, Flick leaves the hall. Violet follows him back to the boarding house; the landlady interrupts a tender moment between them.\nIn the middle of the night, Monty stumbles in through Violet's unlocked door. He wakes her, has sex with her, then falls asleep in her lap (\"Lay Down Your Head\").\nThe music hall singer, the landlady and the hooker cap the evening with a trio about unfulfilled desire (\"Anyone Would Do [Reprise]\"). Violet travels with the men to Fort Smith the next morning, on her way to Tulsa. Flick and Violet pledge to write each other, but Flick gets upset about the events of the night before (\"Hard to Say Goodbye\"). Violet escapes to the bus bathroom, where she rehearses what she will say to spurn Monty, afraid he'll otherwise reject her first. In the front of the bus Monty rehearses his own spiel, at Flick's direction. But when it comes time to part, Monty instead asks Violet to meet him …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Violet
 
 *Original musical · opened 20 April 2014 at the American Airlines Theatre, New York*
+
+## Summary
+
+Violet is a musical with music by Jeanine Tesori and libretto by Brian Crawley based on the short story "The Ugliest Pilgrim" by Doris Betts. It tells the story of a young disfigured woman who embarks on a journey by bus from her farm in Spruce Pine, North Carolina, all the way to Tulsa, Oklahoma in order to be healed.  The musical premiered Off-Broadway in 1997 and won the Drama Critics' Circle Award and Lucille Lortel Award as Best Musical.
 
 ## Run
 
@@ -34,23 +362,38 @@ sources:
 | Previewed from | 2014-03-28 |
 | Closed | 2014-08-10 |
 | Performances | unknown |
-| Theatre | American Airlines Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | American Airlines Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Ensemble | Anastacia McCleskey, Annie Golden, Austin Lesch, Charlie Pollock, Rema Webb |
+| Ensemble | Charlie Pollock |
+| Ensemble | Anastacia McCleskey |
+| Ensemble | Annie Golden |
+| Ensemble | Austin Lesch |
+| Ensemble | Rema Webb |
 | Father | Alexander Gemignani |
 | Flick | Joshua Henry |
 | Monty | Colin Donnell |
-| Performer | Jacob Keith Watson, Virginia Ann Woodruff |
+| Performer | Virginia Ann Woodruff |
+| Performer | Jacob Keith Watson |
 | Preacher | Ben Davis |
 | Violet | Sutton Foster |
 | Young Violet | Emerson Steele |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -94,6 +437,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Kristen Harris |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -104,17 +451,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on short story) | Doris Betts |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No performance count recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 20 |
+| First report | 2014-03-30 |
+| Last report | 2014-08-10 |
+| Total gross | $6,616,618 |
+| Paid attendance | 94,762 |
+| Reported performances | 128 |
+| Average ticket | $69.82 |
+| Average capacity | 83.6% |
+| Best week | 2014-08-10 · $416,276 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+With a ticket, a suitcase, and a heart full of expectation, Violet Karl waits for a Greyhound bus in Spruce Pine, North Carolina. It is September 4, 1964. For a moment she sees herself as a young girl (Young Vi), carefree and singing a folk song ("Water in the Well"), before her face was horribly disfigured in an accident. A local's nosy question breaks Violet's reverie, prompting her to look forward to the healing she expects to receive from a televangelist in Tulsa that will help her transcend her provincial little town ("Surprised"). As the bus departs the station, the passengers muse as to where this journey might lead them ("On My Way").
+The passengers pile off the bus to get some food at a rest stop in Kingsport, Tennessee ("M&M's"). In the grill Violet meets two poker-playing soldiers, Flick and Monty. Flick is a black sergeant in his early thirties, Monty a younger white corporal, a paratrooper. Both are bound for Fort Smith, Arkansas. Violet asks to join their game, and as they deal her in, she privately recalls how her father taught her to play ("Luck of the Draw").
+Back on the bus, Monty teases Violet about a preacher he obviously has no faith in ("Question 'n' Answer"). He takes a book she carries and plays keep-away with it, which triggers Violet's memory of the day she found the catechism in her father's bedside table. Later, in the Nashville station, Flick wants to know exactly what it is that Violet wants to change. With the help of movie magazines she shows the soldiers the physical features she'd like best ("All to Pieces"), but they offend her when their attention wanders. She sits apart from them as the journey continues, recalling once again her younger self singing the folk song, which turns out to have been the moment just before the accident ("Water in the Well [Reprise]"). Violet daydreams an encounter between herself as Young Vi and the Preacher ("A Healing Touch"). As they are approaching Memphis, Flick seeks Violet out to apologize for offending her earlier. He suggests she can take care of herself without the help of the Preacher ("Let It Sing"). Stopping in Memphis overnight, the trio pass a hooker on the way to a boarding house, where Almeta the landlady resists housing a white woman until Flick slips her some money ("Anyone Would Do"). While a song plays on the radio ("Who'll Be the One [If Not Me]"), Violet dozes, seeing herself as Young Vi trying to dance with her father, then practicing dancing with the old lady from the bus. Monty appears and dances with both women in turn. In reality, Monty has entered Violet's room. He finds her book and starts to read things Violet has written in it. She awakes and confronts him, prompting Monty to explain himself ("You're Different" or "Last Time I Came to Memphis" in the 2014 revival).
+Flick enters the room with some drinks to start the night off ("Go to It"). The threesome venture out to a Beale Street music hall, where the sight of Flick dancing with Violet attracts some unfriendly attention ("Lonely Stranger"). When Monty moves in and makes a pass at Violet, Flick leaves the hall. Violet follows him back to the boarding house; the landlady interrupts a tender moment between them.
+In the middle of the night, Monty stumbles in through Violet's unlocked door. He wakes her, has sex with her, then falls asleep in her lap ("Lay Down Your Head").
+The music hall singer, the landlady and the hooker cap the evening with a trio about unfulfilled desire ("Anyone Would Do [Reprise]"). Violet travels with the men to Fort Smith the next morning, on her way to Tulsa. Flick and Violet pledge to write each other, but Flick gets upset about the events of the night before ("Hard to Say Goodbye"). Violet escapes to the bus bathroom, where she rehearses what she will say to spurn Monty, afraid he'll otherwise reject her first. In the front of the bus Monty rehearses his own spiel, at Flick's direction. But when it comes time to part, Monty instead asks Violet to meet him …
+
+## Data Gaps
+
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Violet (musical)](https://en.wikipedia.org/wiki/Violet_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

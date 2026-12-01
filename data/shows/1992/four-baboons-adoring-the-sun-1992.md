@@ -1,25 +1,273 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323986"
 title: "Four Baboons Adoring the Sun"
 slug: "four-baboons-adoring-the-sun-1992"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1992-03-18"
-closing_date: "1992-04-19"
-preview_date: null
-performances: 38
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1992-03-18"
+  closing: "1992-04-19"
+counts:
+  previews: null
+  performances: 38
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "1992-03-18"
+      end: "1992-04-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Teddy"
+      performer: "Alex Sobol"
+      person_id: "2549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eros"
+      performer: "André Solomon Glover"
+      person_id: "4851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Halcy"
+      performer: "Angela Goethals"
+      person_id: "4954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wayne"
+      performer: "Eddie K Thomas"
+      person_id: "26763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah"
+      performer: "Ellen Hamilton Latzen"
+      person_id: "29939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eros"
+      performer: "Eugene Perry"
+      person_id: "32414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Penny McKenzie"
+      performer: "Harriet Harris"
+      person_id: "43544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philip McKenzie"
+      performer: "James Naughton"
+      person_id: "51959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "John Ross"
+      person_id: "58460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah"
+      performer: "Kate Bernsohn"
+      person_id: "61988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robin"
+      performer: "Kimberly Jean Brown"
+      person_id: "63854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lyle"
+      performer: "Mathew McCurley"
+      person_id: "76518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lyle"
+      performer: "Michael Shulman"
+      person_id: "79176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roger"
+      performer: "Noah Fleiss"
+      person_id: "85054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Penny McKenzie"
+      performer: "Stockard Channing"
+      person_id: "101777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wayne"
+      performer: "Wil Horneff"
+      person_id: "109820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roger"
+      performer: "Zachary Phillip Solomon"
+      person_id: "112479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane"
+      performer: "Zoë Taleporos"
+      person_id: "112644"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Michael Barrett"
+      person_id: "78447"
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Stephen Edwards"
+      person_id: "101252"
+    - department: "direction"
+      role: "lct director of development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "director"
+      name: "Peter Hall"
+      person_id: "89204"
+    - department: "direction"
+      role: "lct director of marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "design"
+      role: "hair designer"
+      name: "Angela Gari"
+      person_id: "4952"
+    - department: "design"
+      role: "sound designer"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Pilbrow"
+      person_id: "93041"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "projection designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "costume designer"
+      name: "Willa Kim"
+      person_id: "110069"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Charles Kindl"
+      person_id: "16567"
+    - role: "lct production manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "production stage manager"
+      name: "Thomas A Kelly"
+      person_id: "104325"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Four Baboons Adoring the Sun
@@ -34,27 +282,43 @@ sources:
 | Previewed from | — |
 | Closed | 1992-04-19 |
 | Performances | 38 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Eros | André Solomon Glover, Eugene Perry |
+| Eros | Eugene Perry |
+| Eros | André Solomon Glover |
 | Halcy | Angela Goethals |
 | Jane | Zoë Taleporos |
-| Lyle | Mathew McCurley, Michael Shulman |
-| Penny McKenzie | Harriet Harris, Stockard Channing |
+| Lyle | Mathew McCurley |
+| Lyle | Michael Shulman |
+| Penny McKenzie | Stockard Channing |
+| Penny McKenzie | Harriet Harris |
 | Peter | John Ross |
 | Philip McKenzie | James Naughton |
 | Robin | Kimberly Jean Brown |
-| Roger | Noah Fleiss, Zachary Phillip Solomon |
-| Sarah | Ellen Hamilton Latzen, Kate Bernsohn |
+| Roger | Zachary Phillip Solomon |
+| Roger | Noah Fleiss |
+| Sarah | Ellen Hamilton Latzen |
+| Sarah | Kate Bernsohn |
 | Teddy | Alex Sobol |
-| Wayne | Eddie K Thomas, Wil Horneff |
+| Wayne | Wil Horneff |
+| Wayne | Eddie K Thomas |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -102,6 +366,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Thomas A Kelly |
 | stage manager | Charles Kindl |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -109,17 +377,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | lct dramaturg | Anne Cattaneo |
 | playwright | John Guare |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

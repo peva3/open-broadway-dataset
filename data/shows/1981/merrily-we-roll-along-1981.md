@@ -1,30 +1,365 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5979"
 title: "Merrily We Roll Along"
 slug: "merrily-we-roll-along-1981"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1981-11-16"
-closing_date: "1981-11-28"
-preview_date: null
-performances: 16
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Alvin Theatre"
-  city: "New York"
-  id: "6905"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1981-11-16"
+  closing: "1981-11-28"
+counts:
+  previews: null
+  performances: 16
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1981-11-16"
+      end: "1981-11-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Evelyn"
+      performer: "Abby Pogrebin"
+      person_id: "541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Flynn"
+      performer: "Ann Morrison"
+      person_id: "5369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soundman"
+      performer: "Clark Sayre"
+      person_id: "18729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meg"
+      performer: "Daisy Prince"
+      person_id: "20484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerome"
+      performer: "David Cady"
+      person_id: "21588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ted"
+      performer: "David Loud"
+      person_id: "22008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Les"
+      performer: "David Shine"
+      person_id: "22280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Terry"
+      performer: "Donna Marie Elio"
+      person_id: "24462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ru"
+      performer: "Forest D Ray"
+      person_id: "34424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "Gary Stevens"
+      person_id: "37773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franklin Shepard (at age 43)"
+      performer: "Geoffrey Horne"
+      person_id: "38200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valedictorian"
+      performer: "Giancarlo Esposito"
+      person_id: "40413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George"
+      performer: "James Bonkovsky"
+      person_id: "51231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Janie Gleason"
+      person_id: "53013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Jason Alexander"
+      person_id: "53102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franklin Shepard"
+      performer: "Jim Walton"
+      person_id: "55585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nightclub Waitress"
+      performer: "Liz Callaway"
+      person_id: "68128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charley Kringas"
+      performer: "Lonny Price"
+      person_id: "68495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alex"
+      performer: "Marc Moritz"
+      person_id: "72034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl Auditioning"
+      performer: "Marianna Allen"
+      person_id: "73267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Spencer"
+      performer: "Mary Johansen"
+      person_id: "75929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ms. Gordon"
+      performer: "Maryrose Wood"
+      person_id: "76411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Spencer"
+      performer: "Paul Hyams"
+      person_id: "87709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beth"
+      performer: "Sally Klein"
+      person_id: "97948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Steven Jacob"
+      person_id: "101663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gussie"
+      performer: "Terry Finn"
+      person_id: "103538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender"
+      performer: "Tom Shea"
+      person_id: "105614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gwen Wilson"
+      performer: "Tonya Pinkins"
+      person_id: "105998"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Les Scott"
+      person_id: "66611"
+    - department: "music"
+      role: "musical director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "direction"
+      role: "director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "choreographer"
+      name: "Larry Fuller"
+      person_id: "64698"
+    - department: "design"
+      role: "projection consultant"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "lighting designer"
+      name: "David Hersey"
+      person_id: "21841"
+    - department: "design"
+      role: "scenic designer"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "sound designer"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "costume designer"
+      name: "Judith Dolan"
+      person_id: "60683"
+    - department: "design"
+      role: "make-up designer"
+      name: "Richard Allen"
+      person_id: "92466"
+  producers:
+    - role: "producer"
+      name: "Martin Starger"
+      person_id: "75371"
+    - role: "associate producer"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+  crew:
+    - role: "production stage manager"
+      name: "Beverley Randolph"
+      person_id: "10917"
+    - role: "assistant stage manager"
+      name: "Brenna Krupa"
+      person_id: "12747"
+    - role: "stage manager"
+      name: "Richard Evans"
+      person_id: "92697"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Merrily We Roll Along (musical)"
+  url: "https://en.wikipedia.org/wiki/Merrily_We_Roll_Along_%28musical%29"
+  pageid: 8258425
+  match_score: 13
+  summary: "Merrily We Roll Along is a musical with music and lyrics by Stephen Sondheim and a book by George Furth. It is based on the 1934 play of the same name by George S. Kaufman and Moss Hart.\nThe show tells the story of how three friends' lives and friendship devolve over the course of 20 years; it focuses particularly on Franklin Shepard, a talented composer of musicals who, over those 20 years, abandons his friends and songwriting career to become a producer of Hollywood movies. Like the play on which it is based, the show's story moves in reverse chronology, beginning in 1976 at the friends' lowest moment and ending in 1957, at their youthful best.\nMerrily premiered on Broadway on November 16, 1981, in a production directed by frequent Sondheim collaborator Hal Prince, with a cast almost exclusively of teenagers and young adults. However, the show was not the success the previous Sondheim–Prince collaborations had been: after a chaotic series of preview performances, it opened to widely negative reviews, and closed after 16 performances and 44 previews.\nIn subsequent years, the show has been extensively rewritten and enjoyed several notable productions, including an Off-Broadway …"
+  plot: "This is a synopsis of the current, revised version of the show since the 1994 York Theatre production, not the original one performed on Broadway in 1981. The plot revolves around Frank Shepard, a famous songwriter and eventual film producer (\"Overture/Merrily We Roll Along\"). Moving backwards across 20 years, the show details Frank's rise from a penniless dreamy-eyed composer to a wealthy film-producing sell-out, and what he lost to get there."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Merrily We Roll Along
 
 *Original musical · opened 16 November 1981 at the Alvin Theatre, New York*
+
+## Summary
+
+Merrily We Roll Along is a musical with music and lyrics by Stephen Sondheim and a book by George Furth. It is based on the 1934 play of the same name by George S. Kaufman and Moss Hart.
+The show tells the story of how three friends' lives and friendship devolve over the course of 20 years; it focuses particularly on Franklin Shepard, a talented composer of musicals who, over those 20 years, abandons his friends and songwriting career to become a producer of Hollywood movies. Like the play on which it is based, the show's story moves in reverse chronology, beginning in 1976 at the friends' lowest moment and ending in 1957, at their youthful best.
+Merrily premiered on Broadway on November 16, 1981, in a production directed by frequent Sondheim collaborator Hal Prince, with a cast almost exclusively of teenagers and young adults. However, the show was not the success the previous Sondheim–Prince collaborations had been: after a chaotic series of preview performances, it opened to widely negative reviews, and closed after 16 performances and 44 previews.
+In subsequent years, the show has been extensively rewritten and enjoyed several notable productions, including an Off-Broadway …
 
 ## Run
 
@@ -34,8 +369,14 @@ sources:
 | Previewed from | — |
 | Closed | 1981-11-28 |
 | Performances | 16 |
-| Theatre | Alvin Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -70,7 +411,11 @@ sources:
 | Valedictorian | Giancarlo Esposito |
 | Waiter | Gary Stevens |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -119,6 +464,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Beverley Randolph |
 | stage manager | Richard Evans |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -130,17 +479,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on play) | George S Kaufman |
 | theatre owner / operator | The Messrs Nederlander |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+This is a synopsis of the current, revised version of the show since the 1994 York Theatre production, not the original one performed on Broadway in 1981. The plot revolves around Frank Shepard, a famous songwriter and eventual film producer ("Overture/Merrily We Roll Along"). Moving backwards across 20 years, the show details Frank's rise from a penniless dreamy-eyed composer to a wealthy film-producing sell-out, and what he lost to get there.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Merrily We Roll Along (musical)](https://en.wikipedia.org/wiki/Merrily_We_Roll_Along_%28musical%29) (CC BY-SA).

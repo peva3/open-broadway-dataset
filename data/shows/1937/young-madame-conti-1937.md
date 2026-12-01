@@ -1,25 +1,314 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316913"
 title: "Young Madame Conti"
 slug: "young-madame-conti-1937"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1937-03-31"
-closing_date: null
-preview_date: null
-performances: 22
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1937-03-31"
+  closing: null
+counts:
+  previews: null
+  performances: 22
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1937-03-31"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Betty Wanninger"
+      performer: "Betty Norton"
+      person_id: "10756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Schonberg"
+      performer: "Cameron Hall"
+      person_id: "14043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Governor"
+      performer: "Charles Wellesley"
+      person_id: "17138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nella Conti"
+      performer: "Constance Cummings"
+      person_id: "19543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Judge"
+      performer: "Courtlandt Davis"
+      person_id: "19897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wardress"
+      performer: "Dorothy Dewhurst"
+      person_id: "25016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edward Power"
+      person_id: "28219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Becker"
+      performer: "G Swayne Gordon"
+      person_id: "37377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Miller"
+      person_id: "39133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gertrude Magill"
+      person_id: "40297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Herbert Kreitel"
+      person_id: "46649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Hitous Gray"
+      person_id: "47094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ira Lee"
+      person_id: "48362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "J H Emerson"
+      person_id: "49463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joseph Burton"
+      person_id: "59449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Martin"
+      person_id: "76066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nell Converse"
+      person_id: "84206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nellie Ranson"
+      person_id: "84342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stephen Horka"
+      performer: "Patrick Barr"
+      person_id: "87145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Paul Pascoe"
+      person_id: "87898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Otto Farenthold"
+      performer: "Phillip Leaver"
+      person_id: "89918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Reuchlin"
+      performer: "Raymond Huntley"
+      person_id: "91727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Joseph"
+      person_id: "94316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk of the Court"
+      performer: "Robert Woods"
+      person_id: "95014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Ebersbacher"
+      performer: "Ruth Vivian"
+      person_id: "97464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Lechner"
+      performer: "Tom Dillon"
+      person_id: "105357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Varley Vezey"
+      person_id: "106733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The President of the Court"
+      performer: "William Dewhurst"
+      person_id: "110496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arnold Zimmerman"
+      performer: "William Fox"
+      person_id: "110626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Janitor"
+      performer: "William Rolston"
+      person_id: "111410"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Benn W Levy"
+      person_id: "9463"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ernst Stern"
+      person_id: "31668"
+  producers:
+    - role: "producer"
+      name: "Bernard Klawans"
+      person_id: "9630"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Young Madame Conti
@@ -34,8 +323,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 22 |
-| Theatre | Music Box Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -46,7 +341,20 @@ sources:
 | Clerk of the Court | Robert Woods |
 | Dr. Reuchlin | Raymond Huntley |
 | Dr. Schonberg | Cameron Hall |
-| Ensemble | Edward Power, George Miller, Gertrude Magill, Herbert Kreitel, Hitous Gray, Ira Lee, J H Emerson, Joseph Burton, Mary Martin, Nell Converse, Nellie Ranson, Paul Pascoe, Robert Joseph, Varley Vezey |
+| Ensemble | Varley Vezey |
+| Ensemble | Edward Power |
+| Ensemble | George Miller |
+| Ensemble | Gertrude Magill |
+| Ensemble | Herbert Kreitel |
+| Ensemble | Hitous Gray |
+| Ensemble | Ira Lee |
+| Ensemble | J H Emerson |
+| Ensemble | Joseph Burton |
+| Ensemble | Mary Martin |
+| Ensemble | Nell Converse |
+| Ensemble | Nellie Ranson |
+| Ensemble | Paul Pascoe |
+| Ensemble | Robert Joseph |
 | Judge Becker | G Swayne Gordon |
 | Mr. Lechner | Tom Dillon |
 | Mrs. Ebersbacher | Ruth Vivian |
@@ -59,7 +367,15 @@ sources:
 | Third Judge | Courtlandt Davis |
 | Wardress | Dorothy Dewhurst |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,19 +395,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Bernard Klawans |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

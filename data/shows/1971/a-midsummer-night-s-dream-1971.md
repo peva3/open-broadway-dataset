@@ -1,30 +1,275 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323525"
 title: "A Midsummer Night's Dream"
 slug: "a-midsummer-night-s-dream-1971"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1971-01-20"
-closing_date: "1971-03-13"
-preview_date: null
-performances: 62
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Billy Rose Theatre"
-  city: "New York"
-  id: "7049"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1971-01-20"
+  closing: "1971-03-13"
+counts:
+  previews: null
+  performances: 62
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Billy Rose Theatre"
+      city: "New York"
+      start: "1971-01-20"
+      end: "1971-03-13"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Helena"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oberon"
+      performer: "Alan Howard"
+      person_id: "1843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Snug"
+      performer: "Barry Stanton"
+      person_id: "8595"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Demetrius"
+      performer: "Ben Kingsley"
+      person_id: "9232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peaseblossom"
+      performer: "Celia Quicke"
+      person_id: "15731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick Bottom"
+      performer: "David Waller"
+      person_id: "22398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francis Flute"
+      performer: "Glynne Lewis"
+      person_id: "41184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cobweb"
+      performer: "Hugh Keays Byrne"
+      person_id: "47687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Puck"
+      performer: "John Kane"
+      person_id: "57858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mustardseed"
+      performer: "John York"
+      person_id: "58875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Martin Best"
+      person_id: "75217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hermia"
+      performer: "Mary Rutherford"
+      person_id: "76234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Egeus"
+      performer: "Philip Locke"
+      person_id: "89776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robin Starveling"
+      performer: "Phillip Manikum"
+      person_id: "89921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moth"
+      performer: "Ralph Cotterill"
+      person_id: "91035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robin Weatherall"
+      person_id: "95191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Titania"
+      performer: "Sara Kestelman"
+      person_id: "98637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Snout"
+      performer: "Patrick Stewart"
+      person_id: "100354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lysander"
+      performer: "Terence Taplin"
+      person_id: "103430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tony McVey"
+      person_id: "105933"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Richard Peaslee"
+      person_id: "93038"
+    - department: "music"
+      role: "composer"
+      name: "William Penn"
+      person_id: "111303"
+    - department: "direction"
+      role: "director"
+      name: "Peter Brook"
+      person_id: "89048"
+    - department: "design"
+      role: "lighting designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "costume designer"
+      name: "Sally Jacobs"
+      person_id: "97939"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "assistant stage manager"
+      name: "John Watts"
+      person_id: "58798"
+    - role: "stage manager"
+      name: "Roger Gregory"
+      person_id: "95389"
+    - role: "general stage manager"
+      name: "Roger Howells"
+      person_id: "95397"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "A Midsummer Night's Dream"
+  url: "https://en.wikipedia.org/wiki/A_Midsummer_Night%27s_Dream"
+  pageid: 43206
+  match_score: 4
+  summary: "A Midsummer Night's Dream is a comedy play written by William Shakespeare between the years 1594 to 1596. The play is set in Athens, and consists of several subplots that revolve around the marriage of Theseus and Hippolyta. One subplot involves a conflict among four Athenian lovers. Another follows a group of six amateur actors rehearsing the play which they are to perform before the wedding. Both groups find themselves in a forest inhabited by fairies who manipulate the humans. The fairies themselves are also in conflict, as the King and Queen of Fairies argue over an Indian changeling boy. A Midsummer Night's Dream is one of Shakespeare's most popular and widely performed plays."
+  plot: "A Midsummer Night's Dream consists of several interconnecting plots, connected by a celebration of the wedding of Duke Theseus of Athens and the Amazon queen Hippolyta.\nMost of the action occurs in the woodland realm of Fairyland, under the light of the moon."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # A Midsummer Night's Dream
 
 *Revival play · opened 20 January 1971 at the Billy Rose Theatre, New York*
+
+## Summary
+
+A Midsummer Night's Dream is a comedy play written by William Shakespeare between the years 1594 to 1596. The play is set in Athens, and consists of several subplots that revolve around the marriage of Theseus and Hippolyta. One subplot involves a conflict among four Athenian lovers. Another follows a group of six amateur actors rehearsing the play which they are to perform before the wedding. Both groups find themselves in a forest inhabited by fairies who manipulate the humans. The fairies themselves are also in conflict, as the King and Queen of Fairies argue over an Indian changeling boy. A Midsummer Night's Dream is one of Shakespeare's most popular and widely performed plays.
 
 ## Run
 
@@ -34,8 +279,14 @@ sources:
 | Previewed from | — |
 | Closed | 1971-03-13 |
 | Performances | 62 |
-| Theatre | Billy Rose Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Billy Rose Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +295,9 @@ sources:
 | Cobweb | Hugh Keays Byrne |
 | Demetrius | Ben Kingsley |
 | Egeus | Philip Locke |
-| Ensemble | Martin Best, Robin Weatherall, Tony McVey |
+| Ensemble | Tony McVey |
+| Ensemble | Martin Best |
+| Ensemble | Robin Weatherall |
 | Francis Flute | Glynne Lewis |
 | Helena | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Hermia | Mary Rutherford |
@@ -60,7 +313,11 @@ sources:
 | Titania | Sara Kestelman |
 | Tom Snout | Patrick Stewart |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -99,6 +356,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general stage manager | Roger Howells |
 | stage manager | Roger Gregory |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -108,17 +369,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | William Shakespeare |
 | production supervisor | Samuel Liff |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A Midsummer Night's Dream consists of several interconnecting plots, connected by a celebration of the wedding of Duke Theseus of Athens and the Amazon queen Hippolyta.
+Most of the action occurs in the woodland realm of Fairyland, under the light of the moon.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Midsummer Night's Dream](https://en.wikipedia.org/wiki/A_Midsummer_Night%27s_Dream) (CC BY-SA).

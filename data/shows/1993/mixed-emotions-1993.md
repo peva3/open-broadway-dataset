@@ -1,25 +1,207 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311823"
 title: "Mixed Emotions"
 slug: "mixed-emotions-1993"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1993-10-12"
-closing_date: "1993-11-28"
-preview_date: null
-performances: 56
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1993-10-12"
+  closing: "1993-11-28"
+counts:
+  previews: null
+  performances: 56
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1993-10-12"
+      end: "1993-11-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ralph"
+      performer: "Brian Smiar"
+      person_id: "12954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph"
+      performer: "Frank Savino"
+      person_id: "35936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herman Lewis"
+      performer: "Harold Gould"
+      person_id: "43290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christine Millman"
+      performer: "Katherine Helmond"
+      person_id: "62280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christine Millman"
+      performer: "Maeve McGuire"
+      person_id: "71603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chuck"
+      performer: "Vinny Capone"
+      person_id: "107516"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Tony Giordano"
+      person_id: "105897"
+    - department: "design"
+      role: "sound designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "costume designer"
+      name: "David Murin"
+      person_id: "22088"
+    - department: "design"
+      role: "scenic designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+  producers:
+    - role: "producer"
+      name: "Michael Maurer"
+      person_id: "78948"
+    - role: "producer (in association with)"
+      name: "The Broadway Alliance"
+      person_id: "103700"
+  crew:
+    - role: "stage manager"
+      name: "John F Weeks"
+      person_id: "57427"
+    - role: "production stage manager"
+      name: "Tom Aberger"
+      person_id: "105271"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1993-10-03"
+  last_week: "1993-11-28"
+  weeks: 9
+  total_gross: 529998
+  total_attendance: 30482
+  total_performances: 56
+  average_ticket: 17.39
+  average_capacity_pct: 52.6
+  best_week: "1993-10-10"
+  best_week_gross: 87998
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1993-10-03"
+      gross: 74065
+      attendance: 5136
+      capacity_pct: 79.75
+      performances: 0
+    - week: "1993-10-10"
+      gross: 87998
+      attendance: 5395
+      capacity_pct: 83.77
+      performances: 0
+    - week: "1993-10-17"
+      gross: 79921
+      attendance: 4105
+      capacity_pct: 63.74
+      performances: 8
+    - week: "1993-10-24"
+      gross: 70613
+      attendance: 3687
+      capacity_pct: 57.25
+      performances: 8
+    - week: "1993-10-31"
+      gross: 47256
+      attendance: 2545
+      capacity_pct: 39.52
+      performances: 8
+    - week: "1993-11-07"
+      gross: 38214
+      attendance: 2024
+      capacity_pct: 31.43
+      performances: 8
+    - week: "1993-11-14"
+      gross: 50560
+      attendance: 2998
+      capacity_pct: 46.55
+      performances: 8
+    - week: "1993-11-21"
+      gross: 33919
+      attendance: 1954
+      capacity_pct: 30.34
+      performances: 8
+    - week: "1993-11-28"
+      gross: 47452
+      attendance: 2638
+      capacity_pct: 40.96
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Mixed Emotions
@@ -34,19 +216,35 @@ sources:
 | Previewed from | — |
 | Closed | 1993-11-28 |
 | Performances | 56 |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Christine Millman | Katherine Helmond, Maeve McGuire |
+| Christine Millman | Katherine Helmond |
+| Christine Millman | Maeve McGuire |
 | Chuck | Vinny Capone |
 | Herman Lewis | Harold Gould |
-| Ralph | Brian Smiar, Frank Savino |
+| Ralph | Brian Smiar |
+| Ralph | Frank Savino |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,6 +278,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Tom Aberger |
 | stage manager | John F Weeks |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -87,17 +289,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Richard Baer |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 9 |
+| First report | 1993-10-03 |
+| Last report | 1993-11-28 |
+| Total gross | $529,998 |
+| Paid attendance | 30,482 |
+| Reported performances | 56 |
+| Average ticket | $17.39 |
+| Average capacity | 52.6% |
+| Best week | 1993-10-10 · $87,998 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

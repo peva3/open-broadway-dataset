@@ -1,30 +1,3154 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6043"
 title: "Miss Saigon"
 slug: "miss-saigon-1991"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1991-04-11"
-closing_date: "2001-01-28"
-preview_date: null
-performances: 4092
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1991-04-11"
+  closing: "2001-01-28"
+counts:
+  previews: null
+  performances: 4092
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "1991-04-11"
+      end: "2001-01-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Alan Ariano"
+      person_id: "1750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine"
+      performer: "Alton F White"
+      person_id: "4056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bar Girl"
+      performer: "Annette Calud"
+      person_id: "5967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thuy"
+      performer: "Barry K Bernal"
+      person_id: "8548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tam"
+      performer: "Brian R Baldomero"
+      person_id: "12933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Bruce Winant"
+      person_id: "13268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Christopher Pecaro"
+      person_id: "18132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dragon Acrobat"
+      performer: "Darren Lee"
+      person_id: "21328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Eric Chan"
+      person_id: "31127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vietnamese Customer"
+      performer: "Francis J Cruz"
+      person_id: "35024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nolen"
+      performer: "Gordon Owens"
+      person_id: "41334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Henry Menendez"
+      person_id: "46275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John"
+      performer: "Hinton Battle"
+      person_id: "47080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yvette"
+      performer: "Imelda de+los+Reyes"
+      person_id: "48177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bar Girl"
+      performer: "Jade Kaiwalani Stice"
+      person_id: "51058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jane Bodle"
+      person_id: "52485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "\"i\" Jason Ma"
+      person_id: "53156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "JoAnn M Hunter"
+      person_id: "55798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Engineer"
+      performer: "Jonathan Pryce"
+      person_id: "59178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kim"
+      performer: "Kam Cheng"
+      person_id: "61723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine"
+      performer: "Kris Phillips"
+      person_id: "64118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kim"
+      performer: "Lea Salonga"
+      person_id: "65479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Leonard Joseph"
+      person_id: "66399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellen"
+      performer: "Liz Callaway"
+      person_id: "68128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marc Oka"
+      person_id: "72035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Marina Chapa"
+      person_id: "73899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Huston"
+      performer: "Matthew Pedersen"
+      person_id: "76751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Melanie Mariko Tojio"
+      person_id: "78044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Gruber"
+      person_id: "78736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mirla Criste"
+      person_id: "80457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Nephi Jay Wimmer"
+      person_id: "84418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gibbons"
+      performer: "Paul Dobie"
+      person_id: "87560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Paul Matsumoto"
+      person_id: "87821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tam"
+      performer: "Phil Kong"
+      person_id: "89589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Raquel C Brown"
+      person_id: "91424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ray Santos"
+      person_id: "91616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Sala Iwamatsu"
+      person_id: "97839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sean McDermott"
+      person_id: "99154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sylvia Dohi"
+      person_id: "102640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "Thomas J O'Leary"
+      person_id: "104547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Todd Zamarippa"
+      person_id: "105260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "Tony C Avanti"
+      person_id: "105848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble/Other Roles"
+      performer: "W Ellis Porter"
+      person_id: "108398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chris"
+      performer: "Willy Falk"
+      person_id: "111826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barman"
+      performer: "Zar Acayan"
+      person_id: "112522"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "assistant conductor"
+      name: "Braden Toan"
+      person_id: "12593"
+    - department: "music"
+      role: "composer"
+      name: "Claude Michel Schönberg"
+      person_id: "18817"
+    - department: "music"
+      role: "musical supervisor"
+      name: "David Caddick"
+      person_id: "21587"
+    - department: "music"
+      role: "conductor"
+      name: "Edward G Robinson"
+      person_id: "27900"
+    - department: "music"
+      role: "orchestrator"
+      name: "William D Brohn"
+      person_id: "110457"
+    - department: "direction"
+      role: "choreographer (musical staging)"
+      name: "Bob Avian"
+      person_id: "11920"
+    - department: "direction"
+      role: "technical director"
+      name: "Jake Bell"
+      person_id: "51083"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Jodi Moccia"
+      person_id: "56192"
+    - department: "direction"
+      role: "associate director"
+      name: "Mitchell Lemsky"
+      person_id: "81201"
+    - department: "direction"
+      role: "director"
+      name: "Nicholas Hytner"
+      person_id: "84579"
+    - department: "design"
+      role: "costume designer"
+      name: "Andreane Neofitou"
+      person_id: "4607"
+    - department: "design"
+      role: "sound designer"
+      name: "Andrew Bruce"
+      person_id: "4658"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Benedict Hilliard"
+      person_id: "9359"
+    - department: "design"
+      role: "lighting designer"
+      name: "David Hersey"
+      person_id: "21841"
+    - department: "design"
+      role: "logo designer"
+      name: "Limited Dewynters"
+      person_id: "23220"
+    - department: "design"
+      role: "associate costume designer"
+      name: "John Glaser"
+      person_id: "57560"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Mark Menard"
+      person_id: "74729"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Raymond Huessy"
+      person_id: "91724"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Ted Mather"
+      person_id: "103246"
+  producers:
+    - role: "producer"
+      name: "Cameron Mackintosh"
+      person_id: "14047"
+    - role: "associate producer"
+      name: "Martin McCallum"
+      person_id: "75315"
+  crew:
+    - role: "production stage manager"
+      name: "Fred Hanson"
+      person_id: "36433"
+    - role: "stage manager"
+      name: "Peter Wolf"
+      person_id: "89484"
+  orchestra:
+    - instrument: "oboe/english horn"
+      performer: "Blair Tindall"
+      person_id: "11699"
+      chair: null
+    - instrument: "french horns"
+      performer: "Daniel Culpepper"
+      person_id: "20887"
+      chair: null
+    - instrument: "bass trombone/tuba"
+      performer: "Dean Plank"
+      person_id: "22588"
+      chair: null
+    - instrument: "guitar"
+      performer: "Doug Quinn"
+      person_id: "25604"
+      chair: null
+    - instrument: "bass"
+      performer: "Douglas Romoff"
+      person_id: "25739"
+      chair: null
+    - instrument: "guitars"
+      performer: "Greg Utzig"
+      person_id: "41919"
+      chair: null
+    - instrument: "percussion"
+      performer: "Howard Joines"
+      person_id: "47447"
+      chair: null
+    - instrument: "trombone"
+      performer: "Jack Gale"
+      person_id: "50255"
+      chair: null
+    - instrument: "cello"
+      performer: "Julie Green"
+      person_id: "61178"
+      chair: null
+    - instrument: "clarinet"
+      performer: "Lino Gomez"
+      person_id: "67887"
+      chair: null
+    - instrument: "concertmaster"
+      performer: "Mineko Yajima"
+      person_id: "80233"
+      chair: null
+    - instrument: "violin"
+      performer: "Ming Yeh"
+      person_id: "80253"
+      chair: null
+    - instrument: "viola"
+      performer: "Mitsue Takayama"
+      person_id: "81217"
+      chair: null
+    - instrument: "bamboo flutes/flute/piccolo"
+      performer: "Paula Bing"
+      person_id: "88117"
+      chair: null
+    - instrument: "keyboard"
+      performer: "Peter Calandra"
+      person_id: "89054"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Richard Henly"
+      person_id: "92811"
+      chair: null
+    - instrument: "french horn"
+      performer: "Russell Rizner"
+      person_id: "96994"
+      chair: null
+    - instrument: "clarinet/saxophone"
+      performer: "Salvatore Spicola"
+      person_id: "98020"
+      chair: null
+    - instrument: "flute/piccolo"
+      performer: "Timothy Malosh"
+      person_id: "105081"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1991-03-24"
+  last_week: "2001-01-28"
+  weeks: 514
+  total_gross: 285298537
+  total_attendance: 6148817
+  total_performances: 4084
+  average_ticket: 46.4
+  average_capacity_pct: 85.6
+  best_week: "2000-12-31"
+  best_week_gross: 949723
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1991-03-24"
+      gross: 100647
+      attendance: 1737
+      capacity_pct: 98.64
+      performances: 0
+    - week: "1991-03-31"
+      gross: 634424
+      attendance: 12160
+      capacity_pct: 98.65
+      performances: 0
+    - week: "1991-04-07"
+      gross: 713353
+      attendance: 13921
+      capacity_pct: 98.81
+      performances: 0
+    - week: "1991-04-14"
+      gross: 573981
+      attendance: 10973
+      capacity_pct: 89.02
+      performances: 4
+    - week: "1991-04-21"
+      gross: 706793
+      attendance: 14076
+      capacity_pct: 99.91
+      performances: 8
+    - week: "1991-04-28"
+      gross: 714968
+      attendance: 14065
+      capacity_pct: 99.84
+      performances: 8
+    - week: "1991-05-05"
+      gross: 730765
+      attendance: 14064
+      capacity_pct: 99.83
+      performances: 8
+    - week: "1991-05-12"
+      gross: 766713
+      attendance: 13896
+      capacity_pct: 98.64
+      performances: 8
+    - week: "1991-05-19"
+      gross: 763332
+      attendance: 13738
+      capacity_pct: 97.52
+      performances: 8
+    - week: "1991-05-26"
+      gross: 769137
+      attendance: 13897
+      capacity_pct: 98.64
+      performances: 8
+    - week: "1991-06-02"
+      gross: 774412
+      attendance: 14016
+      capacity_pct: 99.49
+      performances: 8
+    - week: "1991-06-09"
+      gross: 771767
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-06-16"
+      gross: 770819
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-06-23"
+      gross: 771192
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-06-30"
+      gross: 777088
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-07-07"
+      gross: 779802
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-07-14"
+      gross: 782314
+      attendance: 14084
+      capacity_pct: 99.97
+      performances: 8
+    - week: "1991-07-21"
+      gross: 781413
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-07-28"
+      gross: 786612
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-08-04"
+      gross: 782060
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-08-11"
+      gross: 781332
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-08-18"
+      gross: 784392
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-08-25"
+      gross: 786452
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-09-01"
+      gross: 786995
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-09-08"
+      gross: 783503
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-09-15"
+      gross: 781614
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-09-22"
+      gross: 780148
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-09-29"
+      gross: 776172
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-10-06"
+      gross: 775124
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-10-13"
+      gross: 776901
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-10-20"
+      gross: 771361
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-10-27"
+      gross: 777898
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-11-03"
+      gross: 784499
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-11-10"
+      gross: 780494
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-11-17"
+      gross: 781617
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-11-24"
+      gross: 779435
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-12-01"
+      gross: 784733
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-12-08"
+      gross: 782279
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-12-15"
+      gross: 780343
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-12-22"
+      gross: 778474
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1991-12-29"
+      gross: 800315
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1992-01-05"
+      gross: 837851
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1992-01-12"
+      gross: 773439
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1992-01-19"
+      gross: 735927
+      attendance: 14082
+      capacity_pct: 99.96
+      performances: 8
+    - week: "1992-01-26"
+      gross: 759192
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1992-02-02"
+      gross: 741472
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1992-02-09"
+      gross: 741091
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1992-02-16"
+      gross: 750398
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1992-02-23"
+      gross: 756909
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1992-03-01"
+      gross: 746225
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1992-03-08"
+      gross: 708433
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1992-03-15"
+      gross: 708315
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1992-03-22"
+      gross: 710345
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1992-03-29"
+      gross: 712946
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1992-04-05"
+      gross: 710415
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1992-04-12"
+      gross: 699688
+      attendance: 13773
+      capacity_pct: 97.76
+      performances: 8
+    - week: "1992-04-19"
+      gross: 700167
+      attendance: 14019
+      capacity_pct: 99.51
+      performances: 8
+    - week: "1992-04-26"
+      gross: 705154
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1992-05-03"
+      gross: 699304
+      attendance: 13953
+      capacity_pct: 99.04
+      performances: 8
+    - week: "1992-05-10"
+      gross: 697606
+      attendance: 13938
+      capacity_pct: 98.94
+      performances: 8
+    - week: "1992-05-17"
+      gross: 704589
+      attendance: 14025
+      capacity_pct: 99.55
+      performances: 8
+    - week: "1992-05-24"
+      gross: 706406
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1992-05-31"
+      gross: 706526
+      attendance: 13912
+      capacity_pct: 98.75
+      performances: 8
+    - week: "1992-06-07"
+      gross: 691925
+      attendance: 13596
+      capacity_pct: 96.51
+      performances: 8
+    - week: "1992-06-14"
+      gross: 703465
+      attendance: 13956
+      capacity_pct: 99.06
+      performances: 8
+    - week: "1992-06-21"
+      gross: 701832
+      attendance: 13916
+      capacity_pct: 98.78
+      performances: 8
+    - week: "1992-06-28"
+      gross: 709530
+      attendance: 13930
+      capacity_pct: 98.88
+      performances: 8
+    - week: "1992-07-05"
+      gross: 681135
+      attendance: 13409
+      capacity_pct: 95.18
+      performances: 8
+    - week: "1992-07-12"
+      gross: 681649
+      attendance: 13337
+      capacity_pct: 94.67
+      performances: 8
+    - week: "1992-07-19"
+      gross: 676548
+      attendance: 13303
+      capacity_pct: 94.43
+      performances: 8
+    - week: "1992-07-26"
+      gross: 689763
+      attendance: 13546
+      capacity_pct: 96.15
+      performances: 8
+    - week: "1992-08-02"
+      gross: 685791
+      attendance: 13447
+      capacity_pct: 95.45
+      performances: 8
+    - week: "1992-08-09"
+      gross: 699232
+      attendance: 13665
+      capacity_pct: 97.0
+      performances: 8
+    - week: "1992-08-16"
+      gross: 712610
+      attendance: 13963
+      capacity_pct: 99.11
+      performances: 8
+    - week: "1992-08-23"
+      gross: 705498
+      attendance: 13797
+      capacity_pct: 97.93
+      performances: 8
+    - week: "1992-08-30"
+      gross: 691377
+      attendance: 13465
+      capacity_pct: 95.58
+      performances: 8
+    - week: "1992-09-06"
+      gross: 666784
+      attendance: 13158
+      capacity_pct: 93.4
+      performances: 8
+    - week: "1992-09-13"
+      gross: 670350
+      attendance: 13105
+      capacity_pct: 93.02
+      performances: 8
+    - week: "1992-09-20"
+      gross: 667858
+      attendance: 13100
+      capacity_pct: 92.99
+      performances: 8
+    - week: "1992-09-27"
+      gross: 652488
+      attendance: 12919
+      capacity_pct: 91.7
+      performances: 8
+    - week: "1992-10-04"
+      gross: 646625
+      attendance: 12700
+      capacity_pct: 90.15
+      performances: 8
+    - week: "1992-10-11"
+      gross: 661180
+      attendance: 13194
+      capacity_pct: 93.65
+      performances: 8
+    - week: "1992-10-18"
+      gross: 683698
+      attendance: 13529
+      capacity_pct: 96.03
+      performances: 8
+    - week: "1992-10-25"
+      gross: 654515
+      attendance: 13313
+      capacity_pct: 94.5
+      performances: 8
+    - week: "1992-11-01"
+      gross: 651594
+      attendance: 13120
+      capacity_pct: 93.13
+      performances: 8
+    - week: "1992-11-08"
+      gross: 639435
+      attendance: 12968
+      capacity_pct: 92.05
+      performances: 8
+    - week: "1992-11-15"
+      gross: 681526
+      attendance: 13642
+      capacity_pct: 96.83
+      performances: 8
+    - week: "1992-11-22"
+      gross: 633370
+      attendance: 12888
+      capacity_pct: 91.48
+      performances: 8
+    - week: "1992-11-29"
+      gross: 685666
+      attendance: 13539
+      capacity_pct: 96.1
+      performances: 8
+    - week: "1992-12-06"
+      gross: 657157
+      attendance: 12958
+      capacity_pct: 91.98
+      performances: 8
+    - week: "1992-12-13"
+      gross: 674234
+      attendance: 13478
+      capacity_pct: 95.67
+      performances: 8
+    - week: "1992-12-20"
+      gross: 642710
+      attendance: 12555
+      capacity_pct: 89.12
+      performances: 8
+    - week: "1992-12-27"
+      gross: 703292
+      attendance: 13723
+      capacity_pct: 97.41
+      performances: 8
+    - week: "1993-01-03"
+      gross: 761443
+      attendance: 14086
+      capacity_pct: 99.99
+      performances: 8
+    - week: "1993-01-10"
+      gross: 671574
+      attendance: 13378
+      capacity_pct: 94.96
+      performances: 8
+    - week: "1993-01-17"
+      gross: 589070
+      attendance: 12016
+      capacity_pct: 85.29
+      performances: 8
+    - week: "1993-01-24"
+      gross: 536214
+      attendance: 10874
+      capacity_pct: 77.19
+      performances: 8
+    - week: "1993-01-31"
+      gross: 512563
+      attendance: 10546
+      capacity_pct: 74.86
+      performances: 8
+    - week: "1993-02-07"
+      gross: 509955
+      attendance: 10833
+      capacity_pct: 76.9
+      performances: 8
+    - week: "1993-02-14"
+      gross: 568632
+      attendance: 12068
+      capacity_pct: 85.66
+      performances: 8
+    - week: "1993-02-21"
+      gross: 621309
+      attendance: 13206
+      capacity_pct: 93.74
+      performances: 8
+    - week: "1993-02-28"
+      gross: 588610
+      attendance: 12962
+      capacity_pct: 92.01
+      performances: 8
+    - week: "1993-03-07"
+      gross: 553998
+      attendance: 12206
+      capacity_pct: 86.64
+      performances: 8
+    - week: "1993-03-14"
+      gross: 570125
+      attendance: 12552
+      capacity_pct: 89.1
+      performances: 8
+    - week: "1993-03-21"
+      gross: 565549
+      attendance: 12312
+      capacity_pct: 87.39
+      performances: 8
+    - week: "1993-03-28"
+      gross: 619592
+      attendance: 13531
+      capacity_pct: 96.05
+      performances: 8
+    - week: "1993-04-04"
+      gross: 603463
+      attendance: 13353
+      capacity_pct: 94.78
+      performances: 8
+    - week: "1993-04-11"
+      gross: 676307
+      attendance: 13908
+      capacity_pct: 98.72
+      performances: 8
+    - week: "1993-04-18"
+      gross: 644975
+      attendance: 13924
+      capacity_pct: 98.84
+      performances: 8
+    - week: "1993-04-25"
+      gross: 633524
+      attendance: 13757
+      capacity_pct: 97.65
+      performances: 8
+    - week: "1993-05-02"
+      gross: 628406
+      attendance: 13438
+      capacity_pct: 95.39
+      performances: 8
+    - week: "1993-05-09"
+      gross: 630932
+      attendance: 13492
+      capacity_pct: 95.77
+      performances: 8
+    - week: "1993-05-16"
+      gross: 628993
+      attendance: 13159
+      capacity_pct: 93.41
+      performances: 8
+    - week: "1993-05-23"
+      gross: 688323
+      attendance: 14021
+      capacity_pct: 99.52
+      performances: 8
+    - week: "1993-05-30"
+      gross: 647086
+      attendance: 13716
+      capacity_pct: 97.36
+      performances: 8
+    - week: "1993-06-06"
+      gross: 625804
+      attendance: 13386
+      capacity_pct: 95.02
+      performances: 8
+    - week: "1993-06-13"
+      gross: 651025
+      attendance: 13870
+      capacity_pct: 98.45
+      performances: 8
+    - week: "1993-06-20"
+      gross: 648784
+      attendance: 13853
+      capacity_pct: 98.33
+      performances: 8
+    - week: "1993-06-27"
+      gross: 633514
+      attendance: 13713
+      capacity_pct: 97.34
+      performances: 8
+    - week: "1993-07-04"
+      gross: 596972
+      attendance: 13595
+      capacity_pct: 96.5
+      performances: 8
+    - week: "1993-07-11"
+      gross: 590545
+      attendance: 13196
+      capacity_pct: 93.67
+      performances: 8
+    - week: "1993-07-18"
+      gross: 612295
+      attendance: 13658
+      capacity_pct: 96.95
+      performances: 8
+    - week: "1993-07-25"
+      gross: 608814
+      attendance: 13742
+      capacity_pct: 97.54
+      performances: 8
+    - week: "1993-08-01"
+      gross: 619202
+      attendance: 13925
+      capacity_pct: 98.84
+      performances: 8
+    - week: "1993-08-08"
+      gross: 641020
+      attendance: 13969
+      capacity_pct: 99.16
+      performances: 8
+    - week: "1993-08-15"
+      gross: 660301
+      attendance: 14026
+      capacity_pct: 99.56
+      performances: 8
+    - week: "1993-08-22"
+      gross: 659943
+      attendance: 14029
+      capacity_pct: 99.58
+      performances: 8
+    - week: "1993-08-29"
+      gross: 632019
+      attendance: 14029
+      capacity_pct: 99.58
+      performances: 8
+    - week: "1993-09-05"
+      gross: 606371
+      attendance: 13655
+      capacity_pct: 96.93
+      performances: 8
+    - week: "1993-09-12"
+      gross: 624574
+      attendance: 13276
+      capacity_pct: 94.24
+      performances: 8
+    - week: "1993-09-19"
+      gross: 605308
+      attendance: 12729
+      capacity_pct: 90.35
+      performances: 8
+    - week: "1993-09-26"
+      gross: 626809
+      attendance: 13365
+      capacity_pct: 94.87
+      performances: 8
+    - week: "1993-10-03"
+      gross: 634943
+      attendance: 13629
+      capacity_pct: 96.74
+      performances: 8
+    - week: "1993-10-10"
+      gross: 650645
+      attendance: 13815
+      capacity_pct: 98.06
+      performances: 8
+    - week: "1993-10-17"
+      gross: 667721
+      attendance: 14025
+      capacity_pct: 99.55
+      performances: 8
+    - week: "1993-10-24"
+      gross: 655615
+      attendance: 13751
+      capacity_pct: 97.61
+      performances: 8
+    - week: "1993-10-31"
+      gross: 615399
+      attendance: 13098
+      capacity_pct: 92.97
+      performances: 8
+    - week: "1993-11-07"
+      gross: 595922
+      attendance: 12711
+      capacity_pct: 90.23
+      performances: 8
+    - week: "1993-11-14"
+      gross: 604762
+      attendance: 13025
+      capacity_pct: 92.45
+      performances: 8
+    - week: "1993-11-21"
+      gross: 620387
+      attendance: 13034
+      capacity_pct: 92.52
+      performances: 8
+    - week: "1993-11-28"
+      gross: 682887
+      attendance: 13970
+      capacity_pct: 99.16
+      performances: 8
+    - week: "1993-12-05"
+      gross: 615524
+      attendance: 12925
+      capacity_pct: 91.74
+      performances: 8
+    - week: "1993-12-12"
+      gross: 644538
+      attendance: 13319
+      capacity_pct: 94.54
+      performances: 8
+    - week: "1993-12-19"
+      gross: 575625
+      attendance: 12015
+      capacity_pct: 85.29
+      performances: 8
+    - week: "1993-12-26"
+      gross: 631806
+      attendance: 13487
+      capacity_pct: 95.73
+      performances: 8
+    - week: "1994-01-02"
+      gross: 763535
+      attendance: 14088
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1994-01-09"
+      gross: 650811
+      attendance: 13583
+      capacity_pct: 96.42
+      performances: 8
+    - week: "1994-01-16"
+      gross: 562189
+      attendance: 12263
+      capacity_pct: 87.05
+      performances: 8
+    - week: "1994-01-23"
+      gross: 494369
+      attendance: 10466
+      capacity_pct: 74.29
+      performances: 8
+    - week: "1994-01-30"
+      gross: 469106
+      attendance: 10374
+      capacity_pct: 73.64
+      performances: 8
+    - week: "1994-02-06"
+      gross: 439099
+      attendance: 10366
+      capacity_pct: 73.58
+      performances: 8
+    - week: "1994-02-13"
+      gross: 476201
+      attendance: 11256
+      capacity_pct: 79.9
+      performances: 8
+    - week: "1994-02-20"
+      gross: 559483
+      attendance: 12534
+      capacity_pct: 88.97
+      performances: 8
+    - week: "1994-02-27"
+      gross: 530019
+      attendance: 13347
+      capacity_pct: 94.74
+      performances: 8
+    - week: "1994-03-06"
+      gross: 421757
+      attendance: 10022
+      capacity_pct: 71.14
+      performances: 8
+    - week: "1994-03-13"
+      gross: 478881
+      attendance: 12114
+      capacity_pct: 85.99
+      performances: 8
+    - week: "1994-03-20"
+      gross: 535016
+      attendance: 13286
+      capacity_pct: 94.31
+      performances: 8
+    - week: "1994-03-27"
+      gross: 557699
+      attendance: 13560
+      capacity_pct: 96.25
+      performances: 8
+    - week: "1994-04-03"
+      gross: 608806
+      attendance: 13792
+      capacity_pct: 97.9
+      performances: 8
+    - week: "1994-04-10"
+      gross: 601215
+      attendance: 13431
+      capacity_pct: 95.34
+      performances: 8
+    - week: "1994-04-17"
+      gross: 529194
+      attendance: 11837
+      capacity_pct: 84.02
+      performances: 8
+    - week: "1994-04-24"
+      gross: 621247
+      attendance: 13724
+      capacity_pct: 97.42
+      performances: 8
+    - week: "1994-05-01"
+      gross: 565687
+      attendance: 12643
+      capacity_pct: 89.74
+      performances: 8
+    - week: "1994-05-08"
+      gross: 597026
+      attendance: 13106
+      capacity_pct: 93.03
+      performances: 8
+    - week: "1994-05-15"
+      gross: 581270
+      attendance: 12762
+      capacity_pct: 90.59
+      performances: 8
+    - week: "1994-05-22"
+      gross: 608810
+      attendance: 13129
+      capacity_pct: 93.19
+      performances: 8
+    - week: "1994-05-29"
+      gross: 603264
+      attendance: 13237
+      capacity_pct: 93.96
+      performances: 8
+    - week: "1994-06-05"
+      gross: 550033
+      attendance: 12410
+      capacity_pct: 88.09
+      performances: 8
+    - week: "1994-06-12"
+      gross: 573191
+      attendance: 12748
+      capacity_pct: 90.49
+      performances: 8
+    - week: "1994-06-19"
+      gross: 554559
+      attendance: 12287
+      capacity_pct: 87.22
+      performances: 8
+    - week: "1994-06-26"
+      gross: 614889
+      attendance: 13507
+      capacity_pct: 95.88
+      performances: 8
+    - week: "1994-07-03"
+      gross: 552597
+      attendance: 12978
+      capacity_pct: 92.12
+      performances: 8
+    - week: "1994-07-10"
+      gross: 489894
+      attendance: 11405
+      capacity_pct: 80.96
+      performances: 8
+    - week: "1994-07-17"
+      gross: 574035
+      attendance: 13088
+      capacity_pct: 92.9
+      performances: 8
+    - week: "1994-07-24"
+      gross: 587439
+      attendance: 13364
+      capacity_pct: 94.86
+      performances: 8
+    - week: "1994-07-31"
+      gross: 572411
+      attendance: 13079
+      capacity_pct: 92.84
+      performances: 8
+    - week: "1994-08-07"
+      gross: 569929
+      attendance: 13038
+      capacity_pct: 92.55
+      performances: 8
+    - week: "1994-08-14"
+      gross: 608772
+      attendance: 13815
+      capacity_pct: 98.06
+      performances: 8
+    - week: "1994-08-21"
+      gross: 626867
+      attendance: 13846
+      capacity_pct: 98.28
+      performances: 8
+    - week: "1994-08-28"
+      gross: 568870
+      attendance: 13014
+      capacity_pct: 92.38
+      performances: 8
+    - week: "1994-09-04"
+      gross: 547750
+      attendance: 12946
+      capacity_pct: 91.89
+      performances: 8
+    - week: "1994-09-11"
+      gross: 541079
+      attendance: 12870
+      capacity_pct: 91.35
+      performances: 8
+    - week: "1994-09-18"
+      gross: 541776
+      attendance: 12193
+      capacity_pct: 86.55
+      performances: 8
+    - week: "1994-09-25"
+      gross: 575295
+      attendance: 13062
+      capacity_pct: 92.72
+      performances: 8
+    - week: "1994-10-02"
+      gross: 585716
+      attendance: 13205
+      capacity_pct: 93.73
+      performances: 8
+    - week: "1994-10-09"
+      gross: 616562
+      attendance: 13516
+      capacity_pct: 95.94
+      performances: 8
+    - week: "1994-10-16"
+      gross: 617530
+      attendance: 12904
+      capacity_pct: 91.6
+      performances: 8
+    - week: "1994-10-23"
+      gross: 625615
+      attendance: 13345
+      capacity_pct: 94.73
+      performances: 8
+    - week: "1994-10-30"
+      gross: 572688
+      attendance: 12505
+      capacity_pct: 88.76
+      performances: 8
+    - week: "1994-11-06"
+      gross: 557494
+      attendance: 12012
+      capacity_pct: 85.26
+      performances: 8
+    - week: "1994-11-13"
+      gross: 562780
+      attendance: 12182
+      capacity_pct: 86.47
+      performances: 8
+    - week: "1994-11-20"
+      gross: 537849
+      attendance: 11999
+      capacity_pct: 85.17
+      performances: 8
+    - week: "1994-11-27"
+      gross: 625612
+      attendance: 13333
+      capacity_pct: 94.64
+      performances: 8
+    - week: "1994-12-04"
+      gross: 548468
+      attendance: 11702
+      capacity_pct: 83.06
+      performances: 8
+    - week: "1994-12-11"
+      gross: 614740
+      attendance: 12754
+      capacity_pct: 90.53
+      performances: 8
+    - week: "1994-12-18"
+      gross: 534433
+      attendance: 11559
+      capacity_pct: 82.05
+      performances: 8
+    - week: "1994-12-25"
+      gross: 481346
+      attendance: 11473
+      capacity_pct: 81.44
+      performances: 8
+    - week: "1995-01-01"
+      gross: 758960
+      attendance: 13943
+      capacity_pct: 87.97
+      performances: 9
+    - week: "1995-01-08"
+      gross: 624288
+      attendance: 13382
+      capacity_pct: 94.99
+      performances: 8
+    - week: "1995-01-15"
+      gross: 519030
+      attendance: 13587
+      capacity_pct: 96.44
+      performances: 8
+    - week: "1995-01-22"
+      gross: 498017
+      attendance: 13015
+      capacity_pct: 92.38
+      performances: 8
+    - week: "1995-01-29"
+      gross: 505514
+      attendance: 13358
+      capacity_pct: 94.82
+      performances: 8
+    - week: "1995-02-05"
+      gross: 453838
+      attendance: 12120
+      capacity_pct: 86.03
+      performances: 8
+    - week: "1995-02-12"
+      gross: 448814
+      attendance: 11835
+      capacity_pct: 84.01
+      performances: 8
+    - week: "1995-02-19"
+      gross: 519955
+      attendance: 12920
+      capacity_pct: 91.71
+      performances: 8
+    - week: "1995-02-26"
+      gross: 541097
+      attendance: 13809
+      capacity_pct: 98.02
+      performances: 8
+    - week: "1995-03-05"
+      gross: 495556
+      attendance: 12655
+      capacity_pct: 89.83
+      performances: 8
+    - week: "1995-03-12"
+      gross: 513554
+      attendance: 12335
+      capacity_pct: 88.46
+      performances: 8
+    - week: "1995-03-19"
+      gross: 541098
+      attendance: 13285
+      capacity_pct: 95.27
+      performances: 8
+    - week: "1995-03-26"
+      gross: 548346
+      attendance: 13199
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1995-04-02"
+      gross: 524958
+      attendance: 12990
+      capacity_pct: 93.16
+      performances: 8
+    - week: "1995-04-09"
+      gross: 526333
+      attendance: 12781
+      capacity_pct: 91.66
+      performances: 8
+    - week: "1995-04-16"
+      gross: 599230
+      attendance: 13532
+      capacity_pct: 97.05
+      performances: 8
+    - week: "1995-04-23"
+      gross: 639911
+      attendance: 13651
+      capacity_pct: 97.9
+      performances: 8
+    - week: "1995-04-30"
+      gross: 556451
+      attendance: 13220
+      capacity_pct: 94.81
+      performances: 8
+    - week: "1995-05-07"
+      gross: 558840
+      attendance: 12744
+      capacity_pct: 91.39
+      performances: 8
+    - week: "1995-05-14"
+      gross: 522820
+      attendance: 11941
+      capacity_pct: 85.64
+      performances: 8
+    - week: "1995-05-21"
+      gross: 564672
+      attendance: 12628
+      capacity_pct: 90.56
+      performances: 8
+    - week: "1995-05-28"
+      gross: 591314
+      attendance: 13308
+      capacity_pct: 95.44
+      performances: 8
+    - week: "1995-06-04"
+      gross: 532785
+      attendance: 12408
+      capacity_pct: 88.98
+      performances: 8
+    - week: "1995-06-11"
+      gross: 549940
+      attendance: 12611
+      capacity_pct: 90.44
+      performances: 8
+    - week: "1995-06-18"
+      gross: 555539
+      attendance: 12816
+      capacity_pct: 91.91
+      performances: 8
+    - week: "1995-06-25"
+      gross: 563149
+      attendance: 12990
+      capacity_pct: 93.16
+      performances: 8
+    - week: "1995-07-02"
+      gross: 527770
+      attendance: 12650
+      capacity_pct: 90.72
+      performances: 8
+    - week: "1995-07-09"
+      gross: 529161
+      attendance: 12799
+      capacity_pct: 91.79
+      performances: 8
+    - week: "1995-07-16"
+      gross: 533135
+      attendance: 12462
+      capacity_pct: 89.37
+      performances: 8
+    - week: "1995-07-23"
+      gross: 547300
+      attendance: 13044
+      capacity_pct: 93.55
+      performances: 8
+    - week: "1995-07-30"
+      gross: 557607
+      attendance: 13272
+      capacity_pct: 95.18
+      performances: 8
+    - week: "1995-08-06"
+      gross: 517937
+      attendance: 12383
+      capacity_pct: 88.81
+      performances: 8
+    - week: "1995-08-13"
+      gross: 587475
+      attendance: 13662
+      capacity_pct: 97.98
+      performances: 8
+    - week: "1995-08-20"
+      gross: 587909
+      attendance: 13742
+      capacity_pct: 98.55
+      performances: 8
+    - week: "1995-08-27"
+      gross: 549987
+      attendance: 13164
+      capacity_pct: 94.41
+      performances: 8
+    - week: "1995-09-03"
+      gross: 536886
+      attendance: 12822
+      capacity_pct: 91.95
+      performances: 8
+    - week: "1995-09-10"
+      gross: 501022
+      attendance: 11395
+      capacity_pct: 81.72
+      performances: 8
+    - week: "1995-09-17"
+      gross: 518014
+      attendance: 11915
+      capacity_pct: 85.45
+      performances: 8
+    - week: "1995-09-24"
+      gross: 559919
+      attendance: 12569
+      capacity_pct: 90.14
+      performances: 8
+    - week: "1995-10-01"
+      gross: 543587
+      attendance: 12331
+      capacity_pct: 88.43
+      performances: 8
+    - week: "1995-10-08"
+      gross: 564664
+      attendance: 12965
+      capacity_pct: 92.98
+      performances: 8
+    - week: "1995-10-15"
+      gross: 607607
+      attendance: 13249
+      capacity_pct: 95.02
+      performances: 8
+    - week: "1995-10-22"
+      gross: 593347
+      attendance: 12977
+      capacity_pct: 93.07
+      performances: 8
+    - week: "1995-10-29"
+      gross: 567215
+      attendance: 12647
+      capacity_pct: 90.7
+      performances: 8
+    - week: "1995-11-05"
+      gross: 536493
+      attendance: 11671
+      capacity_pct: 83.7
+      performances: 8
+    - week: "1995-11-12"
+      gross: 515617
+      attendance: 11400
+      capacity_pct: 81.76
+      performances: 8
+    - week: "1995-11-19"
+      gross: 532205
+      attendance: 11813
+      capacity_pct: 84.72
+      performances: 8
+    - week: "1995-11-26"
+      gross: 662062
+      attendance: 13510
+      capacity_pct: 96.89
+      performances: 8
+    - week: "1995-12-03"
+      gross: 504365
+      attendance: 10797
+      capacity_pct: 77.43
+      performances: 8
+    - week: "1995-12-10"
+      gross: 591995
+      attendance: 12030
+      capacity_pct: 86.27
+      performances: 8
+    - week: "1995-12-17"
+      gross: 514872
+      attendance: 10937
+      capacity_pct: 78.44
+      performances: 8
+    - week: "1995-12-24"
+      gross: 476642
+      attendance: 10587
+      capacity_pct: 75.93
+      performances: 8
+    - week: "1995-12-31"
+      gross: 806269
+      attendance: 13891
+      capacity_pct: 99.62
+      performances: 8
+    - week: "1996-01-07"
+      gross: 555289
+      attendance: 11889
+      capacity_pct: 85.26
+      performances: 8
+    - week: "1996-01-14"
+      gross: 400242
+      attendance: 10969
+      capacity_pct: 89.9
+      performances: 7
+    - week: "1996-01-21"
+      gross: 480307
+      attendance: 13047
+      capacity_pct: 93.57
+      performances: 8
+    - week: "1996-01-28"
+      gross: 465980
+      attendance: 12518
+      capacity_pct: 89.77
+      performances: 8
+    - week: "1996-02-04"
+      gross: 384376
+      attendance: 10261
+      capacity_pct: 73.59
+      performances: 8
+    - week: "1996-02-11"
+      gross: 416196
+      attendance: 10688
+      capacity_pct: 76.65
+      performances: 8
+    - week: "1996-02-18"
+      gross: 521523
+      attendance: 12873
+      capacity_pct: 92.32
+      performances: 8
+    - week: "1996-02-25"
+      gross: 557961
+      attendance: 13764
+      capacity_pct: 98.71
+      performances: 8
+    - week: "1996-03-03"
+      gross: 452880
+      attendance: 12008
+      capacity_pct: 86.12
+      performances: 8
+    - week: "1996-03-10"
+      gross: 466482
+      attendance: 11591
+      capacity_pct: 83.13
+      performances: 8
+    - week: "1996-03-17"
+      gross: 547341
+      attendance: 13307
+      capacity_pct: 95.43
+      performances: 8
+    - week: "1996-03-24"
+      gross: 544107
+      attendance: 13420
+      capacity_pct: 96.24
+      performances: 8
+    - week: "1996-03-31"
+      gross: 527145
+      attendance: 12624
+      capacity_pct: 90.53
+      performances: 8
+    - week: "1996-04-07"
+      gross: 581858
+      attendance: 12990
+      capacity_pct: 93.16
+      performances: 8
+    - week: "1996-04-14"
+      gross: 612433
+      attendance: 13695
+      capacity_pct: 98.21
+      performances: 8
+    - week: "1996-04-21"
+      gross: 538128
+      attendance: 12251
+      capacity_pct: 87.86
+      performances: 8
+    - week: "1996-04-28"
+      gross: 539721
+      attendance: 12294
+      capacity_pct: 88.17
+      performances: 8
+    - week: "1996-05-12"
+      gross: 507709
+      attendance: 11626
+      capacity_pct: 83.38
+      performances: 8
+    - week: "1996-05-19"
+      gross: 562446
+      attendance: 12443
+      capacity_pct: 89.24
+      performances: 8
+    - week: "1996-05-26"
+      gross: 550411
+      attendance: 12345
+      capacity_pct: 88.53
+      performances: 8
+    - week: "1996-06-02"
+      gross: 499896
+      attendance: 11645
+      capacity_pct: 83.51
+      performances: 8
+    - week: "1996-06-09"
+      gross: 491863
+      attendance: 11009
+      capacity_pct: 78.95
+      performances: 8
+    - week: "1996-06-16"
+      gross: 467061
+      attendance: 10603
+      capacity_pct: 76.04
+      performances: 8
+    - week: "1996-06-23"
+      gross: 472380
+      attendance: 10747
+      capacity_pct: 77.07
+      performances: 8
+    - week: "1996-06-30"
+      gross: 506975
+      attendance: 12275
+      capacity_pct: 88.03
+      performances: 8
+    - week: "1996-07-07"
+      gross: 450958
+      attendance: 11697
+      capacity_pct: 83.89
+      performances: 8
+    - week: "1996-07-14"
+      gross: 477845
+      attendance: 11712
+      capacity_pct: 83.99
+      performances: 8
+    - week: "1996-07-21"
+      gross: 530911
+      attendance: 12782
+      capacity_pct: 91.67
+      performances: 8
+    - week: "1996-07-28"
+      gross: 527047
+      attendance: 12960
+      capacity_pct: 92.94
+      performances: 8
+    - week: "1996-08-04"
+      gross: 514421
+      attendance: 12690
+      capacity_pct: 91.01
+      performances: 8
+    - week: "1996-08-11"
+      gross: 537147
+      attendance: 13114
+      capacity_pct: 94.05
+      performances: 8
+    - week: "1996-08-18"
+      gross: 574271
+      attendance: 13625
+      capacity_pct: 97.71
+      performances: 8
+    - week: "1996-08-25"
+      gross: 525998
+      attendance: 13059
+      capacity_pct: 93.65
+      performances: 8
+    - week: "1996-09-01"
+      gross: 515666
+      attendance: 12782
+      capacity_pct: 91.67
+      performances: 8
+    - week: "1996-09-08"
+      gross: 428888
+      attendance: 10617
+      capacity_pct: 76.14
+      performances: 8
+    - week: "1996-09-15"
+      gross: 475539
+      attendance: 11381
+      capacity_pct: 81.62
+      performances: 8
+    - week: "1996-09-22"
+      gross: 481593
+      attendance: 11105
+      capacity_pct: 79.64
+      performances: 8
+    - week: "1996-09-29"
+      gross: 510331
+      attendance: 11660
+      capacity_pct: 83.62
+      performances: 8
+    - week: "1996-10-06"
+      gross: 525148
+      attendance: 12243
+      capacity_pct: 87.8
+      performances: 8
+    - week: "1996-10-13"
+      gross: 549701
+      attendance: 12728
+      capacity_pct: 91.28
+      performances: 8
+    - week: "1996-10-20"
+      gross: 571147
+      attendance: 13040
+      capacity_pct: 93.52
+      performances: 8
+    - week: "1996-10-27"
+      gross: 539592
+      attendance: 12918
+      capacity_pct: 92.64
+      performances: 8
+    - week: "1996-11-03"
+      gross: 453817
+      attendance: 10869
+      capacity_pct: 77.95
+      performances: 8
+    - week: "1996-11-10"
+      gross: 498841
+      attendance: 11737
+      capacity_pct: 84.17
+      performances: 8
+    - week: "1996-11-17"
+      gross: 509224
+      attendance: 11927
+      capacity_pct: 85.53
+      performances: 8
+    - week: "1996-11-24"
+      gross: 472739
+      attendance: 11468
+      capacity_pct: 82.24
+      performances: 8
+    - week: "1996-12-01"
+      gross: 631522
+      attendance: 12568
+      capacity_pct: 90.13
+      performances: 8
+    - week: "1996-12-08"
+      gross: 527981
+      attendance: 11579
+      capacity_pct: 83.04
+      performances: 8
+    - week: "1996-12-15"
+      gross: 526481
+      attendance: 11693
+      capacity_pct: 83.86
+      performances: 8
+    - week: "1996-12-22"
+      gross: 419752
+      attendance: 10093
+      capacity_pct: 72.38
+      performances: 8
+    - week: "1996-12-29"
+      gross: 784679
+      attendance: 13350
+      capacity_pct: 95.74
+      performances: 8
+    - week: "1997-01-05"
+      gross: 683570
+      attendance: 12954
+      capacity_pct: 92.9
+      performances: 8
+    - week: "1997-01-12"
+      gross: 415501
+      attendance: 9416
+      capacity_pct: 67.53
+      performances: 8
+    - week: "1997-01-19"
+      gross: 476905
+      attendance: 12719
+      capacity_pct: 91.21
+      performances: 8
+    - week: "1997-01-26"
+      gross: 447299
+      attendance: 11941
+      capacity_pct: 85.64
+      performances: 8
+    - week: "1997-02-02"
+      gross: 437927
+      attendance: 11613
+      capacity_pct: 83.28
+      performances: 8
+    - week: "1997-02-09"
+      gross: 421283
+      attendance: 10620
+      capacity_pct: 76.16
+      performances: 8
+    - week: "1997-02-16"
+      gross: 515618
+      attendance: 11574
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1997-02-23"
+      gross: 489478
+      attendance: 12395
+      capacity_pct: 88.89
+      performances: 8
+    - week: "1997-03-02"
+      gross: 433043
+      attendance: 10677
+      capacity_pct: 76.57
+      performances: 8
+    - week: "1997-03-09"
+      gross: 467399
+      attendance: 11700
+      capacity_pct: 83.91
+      performances: 8
+    - week: "1997-03-16"
+      gross: 470951
+      attendance: 10835
+      capacity_pct: 77.7
+      performances: 8
+    - week: "1997-03-23"
+      gross: 490162
+      attendance: 11122
+      capacity_pct: 79.76
+      performances: 8
+    - week: "1997-03-30"
+      gross: 603151
+      attendance: 12661
+      capacity_pct: 90.8
+      performances: 8
+    - week: "1997-04-06"
+      gross: 545597
+      attendance: 12561
+      capacity_pct: 90.08
+      performances: 8
+    - week: "1997-04-13"
+      gross: 451078
+      attendance: 10806
+      capacity_pct: 77.5
+      performances: 8
+    - week: "1997-04-20"
+      gross: 466186
+      attendance: 10983
+      capacity_pct: 78.77
+      performances: 8
+    - week: "1997-04-27"
+      gross: 511971
+      attendance: 11785
+      capacity_pct: 84.52
+      performances: 8
+    - week: "1997-05-04"
+      gross: 495418
+      attendance: 11548
+      capacity_pct: 82.82
+      performances: 8
+    - week: "1997-05-11"
+      gross: 467437
+      attendance: 10913
+      capacity_pct: 78.26
+      performances: 8
+    - week: "1997-05-18"
+      gross: 470228
+      attendance: 10310
+      capacity_pct: 73.94
+      performances: 8
+    - week: "1997-05-25"
+      gross: 503466
+      attendance: 11129
+      capacity_pct: 79.81
+      performances: 8
+    - week: "1997-06-01"
+      gross: 444172
+      attendance: 9870
+      capacity_pct: 70.78
+      performances: 8
+    - week: "1997-06-08"
+      gross: 440009
+      attendance: 9737
+      capacity_pct: 69.83
+      performances: 8
+    - week: "1997-06-15"
+      gross: 440008
+      attendance: 9542
+      capacity_pct: 68.43
+      performances: 8
+    - week: "1997-06-22"
+      gross: 440432
+      attendance: 9779
+      capacity_pct: 70.13
+      performances: 8
+    - week: "1997-06-29"
+      gross: 472335
+      attendance: 10340
+      capacity_pct: 74.15
+      performances: 8
+    - week: "1997-07-06"
+      gross: 446936
+      attendance: 10534
+      capacity_pct: 75.55
+      performances: 8
+    - week: "1997-07-13"
+      gross: 459585
+      attendance: 10704
+      capacity_pct: 76.76
+      performances: 8
+    - week: "1997-07-20"
+      gross: 479731
+      attendance: 11365
+      capacity_pct: 81.5
+      performances: 8
+    - week: "1997-07-27"
+      gross: 513900
+      attendance: 11741
+      capacity_pct: 84.2
+      performances: 8
+    - week: "1997-08-03"
+      gross: 512522
+      attendance: 11759
+      capacity_pct: 84.33
+      performances: 8
+    - week: "1997-08-10"
+      gross: 547209
+      attendance: 13043
+      capacity_pct: 93.54
+      performances: 8
+    - week: "1997-08-17"
+      gross: 565980
+      attendance: 13622
+      capacity_pct: 97.69
+      performances: 8
+    - week: "1997-08-24"
+      gross: 537754
+      attendance: 13073
+      capacity_pct: 93.75
+      performances: 8
+    - week: "1997-08-31"
+      gross: 531153
+      attendance: 12749
+      capacity_pct: 91.43
+      performances: 8
+    - week: "1997-09-07"
+      gross: 410196
+      attendance: 9459
+      capacity_pct: 67.84
+      performances: 8
+    - week: "1997-09-14"
+      gross: 450265
+      attendance: 10438
+      capacity_pct: 74.86
+      performances: 8
+    - week: "1997-09-21"
+      gross: 477527
+      attendance: 10488
+      capacity_pct: 75.22
+      performances: 8
+    - week: "1997-09-28"
+      gross: 474693
+      attendance: 10861
+      capacity_pct: 77.89
+      performances: 8
+    - week: "1997-10-05"
+      gross: 496264
+      attendance: 11058
+      capacity_pct: 79.3
+      performances: 8
+    - week: "1997-10-12"
+      gross: 528017
+      attendance: 11776
+      capacity_pct: 84.45
+      performances: 8
+    - week: "1997-10-19"
+      gross: 561034
+      attendance: 12089
+      capacity_pct: 86.7
+      performances: 8
+    - week: "1997-10-26"
+      gross: 537219
+      attendance: 11710
+      capacity_pct: 83.98
+      performances: 8
+    - week: "1997-11-02"
+      gross: 431358
+      attendance: 9927
+      capacity_pct: 71.19
+      performances: 8
+    - week: "1997-11-09"
+      gross: 465125
+      attendance: 10166
+      capacity_pct: 72.91
+      performances: 8
+    - week: "1997-11-16"
+      gross: 488227
+      attendance: 11066
+      capacity_pct: 79.36
+      performances: 8
+    - week: "1997-11-23"
+      gross: 462802
+      attendance: 9937
+      capacity_pct: 71.26
+      performances: 8
+    - week: "1997-11-30"
+      gross: 648420
+      attendance: 12893
+      capacity_pct: 92.46
+      performances: 8
+    - week: "1997-12-07"
+      gross: 474088
+      attendance: 9621
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1997-12-14"
+      gross: 503330
+      attendance: 10466
+      capacity_pct: 75.06
+      performances: 8
+    - week: "1997-12-21"
+      gross: 413216
+      attendance: 8859
+      capacity_pct: 63.53
+      performances: 8
+    - week: "1997-12-28"
+      gross: 655833
+      attendance: 12198
+      capacity_pct: 87.48
+      performances: 8
+    - week: "1998-01-04"
+      gross: 698977
+      attendance: 12726
+      capacity_pct: 91.27
+      performances: 8
+    - week: "1998-01-11"
+      gross: 470903
+      attendance: 12502
+      capacity_pct: 89.66
+      performances: 8
+    - week: "1998-01-18"
+      gross: 448579
+      attendance: 11678
+      capacity_pct: 83.75
+      performances: 8
+    - week: "1998-01-25"
+      gross: 400745
+      attendance: 9768
+      capacity_pct: 70.05
+      performances: 8
+    - week: "1998-02-01"
+      gross: 402259
+      attendance: 9862
+      capacity_pct: 70.73
+      performances: 8
+    - week: "1998-02-08"
+      gross: 400373
+      attendance: 9774
+      capacity_pct: 70.09
+      performances: 8
+    - week: "1998-02-15"
+      gross: 460318
+      attendance: 10634
+      capacity_pct: 76.26
+      performances: 8
+    - week: "1998-02-22"
+      gross: 517451
+      attendance: 12954
+      capacity_pct: 92.9
+      performances: 8
+    - week: "1998-03-01"
+      gross: 449323
+      attendance: 11600
+      capacity_pct: 83.19
+      performances: 8
+    - week: "1998-03-08"
+      gross: 485967
+      attendance: 12774
+      capacity_pct: 91.61
+      performances: 8
+    - week: "1998-03-15"
+      gross: 475684
+      attendance: 11243
+      capacity_pct: 80.63
+      performances: 8
+    - week: "1998-03-22"
+      gross: 534029
+      attendance: 11975
+      capacity_pct: 85.88
+      performances: 8
+    - week: "1998-03-29"
+      gross: 509141
+      attendance: 11999
+      capacity_pct: 86.05
+      performances: 8
+    - week: "1998-04-05"
+      gross: 420989
+      attendance: 9917
+      capacity_pct: 71.12
+      performances: 8
+    - week: "1998-04-12"
+      gross: 519067
+      attendance: 11558
+      capacity_pct: 82.89
+      performances: 8
+    - week: "1998-04-19"
+      gross: 562053
+      attendance: 12570
+      capacity_pct: 90.15
+      performances: 8
+    - week: "1998-04-26"
+      gross: 480698
+      attendance: 10926
+      capacity_pct: 78.36
+      performances: 8
+    - week: "1998-05-03"
+      gross: 466996
+      attendance: 10791
+      capacity_pct: 77.39
+      performances: 8
+    - week: "1998-05-10"
+      gross: 416835
+      attendance: 9653
+      capacity_pct: 69.23
+      performances: 8
+    - week: "1998-05-17"
+      gross: 438368
+      attendance: 9895
+      capacity_pct: 70.96
+      performances: 8
+    - week: "1998-05-24"
+      gross: 500777
+      attendance: 11090
+      capacity_pct: 79.53
+      performances: 8
+    - week: "1998-05-31"
+      gross: 404816
+      attendance: 9456
+      capacity_pct: 67.81
+      performances: 8
+    - week: "1998-06-07"
+      gross: 404389
+      attendance: 8974
+      capacity_pct: 64.36
+      performances: 8
+    - week: "1998-06-14"
+      gross: 452079
+      attendance: 10016
+      capacity_pct: 71.83
+      performances: 8
+    - week: "1998-06-21"
+      gross: 436959
+      attendance: 9936
+      capacity_pct: 71.26
+      performances: 8
+    - week: "1998-06-28"
+      gross: 451145
+      attendance: 10243
+      capacity_pct: 73.46
+      performances: 8
+    - week: "1998-07-05"
+      gross: 400993
+      attendance: 9423
+      capacity_pct: 67.58
+      performances: 8
+    - week: "1998-07-12"
+      gross: 415409
+      attendance: 9743
+      capacity_pct: 69.87
+      performances: 8
+    - week: "1998-07-19"
+      gross: 446292
+      attendance: 10092
+      capacity_pct: 72.38
+      performances: 8
+    - week: "1998-07-26"
+      gross: 485875
+      attendance: 11070
+      capacity_pct: 79.39
+      performances: 8
+    - week: "1998-08-02"
+      gross: 468418
+      attendance: 10799
+      capacity_pct: 77.45
+      performances: 8
+    - week: "1998-08-09"
+      gross: 494930
+      attendance: 11539
+      capacity_pct: 82.75
+      performances: 8
+    - week: "1998-08-16"
+      gross: 502102
+      attendance: 11853
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1998-08-23"
+      gross: 449723
+      attendance: 10835
+      capacity_pct: 77.7
+      performances: 8
+    - week: "1998-08-30"
+      gross: 410039
+      attendance: 9704
+      capacity_pct: 69.59
+      performances: 8
+    - week: "1998-09-06"
+      gross: 384477
+      attendance: 8666
+      capacity_pct: 62.15
+      performances: 8
+    - week: "1998-09-13"
+      gross: 405299
+      attendance: 9143
+      capacity_pct: 65.57
+      performances: 8
+    - week: "1998-09-20"
+      gross: 456256
+      attendance: 10264
+      capacity_pct: 73.61
+      performances: 8
+    - week: "1998-09-27"
+      gross: 448655
+      attendance: 10152
+      capacity_pct: 72.81
+      performances: 8
+    - week: "1998-10-04"
+      gross: 422094
+      attendance: 9710
+      capacity_pct: 69.64
+      performances: 8
+    - week: "1998-10-11"
+      gross: 525107
+      attendance: 11991
+      capacity_pct: 85.99
+      performances: 8
+    - week: "1998-10-18"
+      gross: 524912
+      attendance: 11876
+      capacity_pct: 85.17
+      performances: 8
+    - week: "1998-10-25"
+      gross: 492658
+      attendance: 11453
+      capacity_pct: 82.14
+      performances: 8
+    - week: "1998-11-01"
+      gross: 392736
+      attendance: 9407
+      capacity_pct: 67.46
+      performances: 8
+    - week: "1998-11-08"
+      gross: 447156
+      attendance: 10262
+      capacity_pct: 73.59
+      performances: 8
+    - week: "1998-11-15"
+      gross: 484435
+      attendance: 11568
+      capacity_pct: 82.96
+      performances: 8
+    - week: "1998-11-22"
+      gross: 429706
+      attendance: 10617
+      capacity_pct: 76.14
+      performances: 8
+    - week: "1998-11-29"
+      gross: 610606
+      attendance: 12165
+      capacity_pct: 87.24
+      performances: 8
+    - week: "1998-12-06"
+      gross: 460006
+      attendance: 9508
+      capacity_pct: 68.19
+      performances: 8
+    - week: "1998-12-13"
+      gross: 461498
+      attendance: 9397
+      capacity_pct: 67.39
+      performances: 8
+    - week: "1998-12-20"
+      gross: 372308
+      attendance: 7946
+      capacity_pct: 56.99
+      performances: 8
+    - week: "1998-12-27"
+      gross: 512559
+      attendance: 9878
+      capacity_pct: 70.84
+      performances: 8
+    - week: "1999-01-03"
+      gross: 735494
+      attendance: 12313
+      capacity_pct: 88.3
+      performances: 8
+    - week: "1999-01-10"
+      gross: 438390
+      attendance: 11664
+      capacity_pct: 83.65
+      performances: 8
+    - week: "1999-01-17"
+      gross: 403925
+      attendance: 10369
+      capacity_pct: 74.36
+      performances: 8
+    - week: "1999-01-24"
+      gross: 471265
+      attendance: 11100
+      capacity_pct: 79.6
+      performances: 8
+    - week: "1999-01-31"
+      gross: 414605
+      attendance: 10047
+      capacity_pct: 72.05
+      performances: 8
+    - week: "1999-02-07"
+      gross: 387873
+      attendance: 9522
+      capacity_pct: 68.29
+      performances: 8
+    - week: "1999-02-14"
+      gross: 484285
+      attendance: 10813
+      capacity_pct: 77.55
+      performances: 8
+    - week: "1999-02-21"
+      gross: 555139
+      attendance: 13263
+      capacity_pct: 95.12
+      performances: 8
+    - week: "1999-02-28"
+      gross: 431814
+      attendance: 10726
+      capacity_pct: 76.92
+      performances: 8
+    - week: "1999-03-07"
+      gross: 447817
+      attendance: 11081
+      capacity_pct: 79.47
+      performances: 8
+    - week: "1999-03-14"
+      gross: 527709
+      attendance: 13126
+      capacity_pct: 94.13
+      performances: 8
+    - week: "1999-03-21"
+      gross: 552957
+      attendance: 12156
+      capacity_pct: 87.18
+      performances: 8
+    - week: "1999-03-28"
+      gross: 508233
+      attendance: 11690
+      capacity_pct: 83.84
+      performances: 8
+    - week: "1999-04-04"
+      gross: 580314
+      attendance: 12608
+      capacity_pct: 90.42
+      performances: 8
+    - week: "1999-04-11"
+      gross: 611617
+      attendance: 13563
+      capacity_pct: 97.27
+      performances: 8
+    - week: "1999-04-18"
+      gross: 460179
+      attendance: 10181
+      capacity_pct: 73.01
+      performances: 8
+    - week: "1999-04-25"
+      gross: 513444
+      attendance: 11754
+      capacity_pct: 84.29
+      performances: 8
+    - week: "1999-05-02"
+      gross: 477645
+      attendance: 11130
+      capacity_pct: 79.82
+      performances: 8
+    - week: "1999-05-09"
+      gross: 473330
+      attendance: 11043
+      capacity_pct: 79.2
+      performances: 8
+    - week: "1999-05-16"
+      gross: 498355
+      attendance: 10987
+      capacity_pct: 78.79
+      performances: 8
+    - week: "1999-05-23"
+      gross: 506360
+      attendance: 11536
+      capacity_pct: 82.73
+      performances: 8
+    - week: "1999-05-30"
+      gross: 481050
+      attendance: 10944
+      capacity_pct: 78.49
+      performances: 8
+    - week: "1999-06-06"
+      gross: 426168
+      attendance: 9706
+      capacity_pct: 69.61
+      performances: 8
+    - week: "1999-06-13"
+      gross: 460506
+      attendance: 10279
+      capacity_pct: 73.72
+      performances: 8
+    - week: "1999-06-20"
+      gross: 383958
+      attendance: 8836
+      capacity_pct: 63.37
+      performances: 8
+    - week: "1999-06-27"
+      gross: 461711
+      attendance: 10650
+      capacity_pct: 76.38
+      performances: 8
+    - week: "1999-07-04"
+      gross: 407079
+      attendance: 9893
+      capacity_pct: 70.95
+      performances: 8
+    - week: "1999-07-11"
+      gross: 385981
+      attendance: 8772
+      capacity_pct: 62.91
+      performances: 8
+    - week: "1999-07-18"
+      gross: 436466
+      attendance: 10111
+      capacity_pct: 72.51
+      performances: 8
+    - week: "1999-07-25"
+      gross: 452306
+      attendance: 10698
+      capacity_pct: 76.72
+      performances: 8
+    - week: "1999-08-01"
+      gross: 452804
+      attendance: 10686
+      capacity_pct: 76.64
+      performances: 8
+    - week: "1999-08-08"
+      gross: 467146
+      attendance: 11061
+      capacity_pct: 79.32
+      performances: 8
+    - week: "1999-08-15"
+      gross: 522758
+      attendance: 12351
+      capacity_pct: 88.58
+      performances: 8
+    - week: "1999-08-22"
+      gross: 499090
+      attendance: 11949
+      capacity_pct: 85.69
+      performances: 8
+    - week: "1999-08-29"
+      gross: 479405
+      attendance: 11335
+      capacity_pct: 81.29
+      performances: 8
+    - week: "1999-09-05"
+      gross: 434641
+      attendance: 9657
+      capacity_pct: 69.26
+      performances: 8
+    - week: "1999-09-12"
+      gross: 395522
+      attendance: 8558
+      capacity_pct: 61.37
+      performances: 8
+    - week: "1999-09-19"
+      gross: 387457
+      attendance: 8360
+      capacity_pct: 59.95
+      performances: 8
+    - week: "1999-09-26"
+      gross: 419616
+      attendance: 9154
+      capacity_pct: 65.65
+      performances: 8
+    - week: "1999-10-03"
+      gross: 411979
+      attendance: 9135
+      capacity_pct: 65.51
+      performances: 8
+    - week: "1999-10-10"
+      gross: 469231
+      attendance: 10038
+      capacity_pct: 71.99
+      performances: 8
+    - week: "1999-10-17"
+      gross: 501045
+      attendance: 10960
+      capacity_pct: 78.6
+      performances: 8
+    - week: "1999-10-24"
+      gross: 473390
+      attendance: 10408
+      capacity_pct: 74.64
+      performances: 8
+    - week: "1999-10-31"
+      gross: 404950
+      attendance: 8892
+      capacity_pct: 63.77
+      performances: 8
+    - week: "1999-11-07"
+      gross: 403665
+      attendance: 8671
+      capacity_pct: 62.18
+      performances: 8
+    - week: "1999-11-14"
+      gross: 474765
+      attendance: 10246
+      capacity_pct: 73.48
+      performances: 8
+    - week: "1999-11-21"
+      gross: 415868
+      attendance: 9136
+      capacity_pct: 65.52
+      performances: 8
+    - week: "1999-11-28"
+      gross: 575567
+      attendance: 11551
+      capacity_pct: 82.84
+      performances: 8
+    - week: "1999-12-05"
+      gross: 442934
+      attendance: 9309
+      capacity_pct: 66.76
+      performances: 8
+    - week: "1999-12-12"
+      gross: 476878
+      attendance: 9717
+      capacity_pct: 69.69
+      performances: 8
+    - week: "1999-12-19"
+      gross: 384210
+      attendance: 7949
+      capacity_pct: 57.01
+      performances: 8
+    - week: "1999-12-26"
+      gross: 310000
+      attendance: 6351
+      capacity_pct: 45.55
+      performances: 8
+    - week: "2000-01-02"
+      gross: 492770
+      attendance: 9112
+      capacity_pct: 65.35
+      performances: 8
+    - week: "2000-01-09"
+      gross: 387784
+      attendance: 9335
+      capacity_pct: 66.95
+      performances: 8
+    - week: "2000-01-16"
+      gross: 379091
+      attendance: 8686
+      capacity_pct: 62.29
+      performances: 8
+    - week: "2000-01-23"
+      gross: 309633
+      attendance: 7142
+      capacity_pct: 51.22
+      performances: 8
+    - week: "2000-01-30"
+      gross: 302842
+      attendance: 6664
+      capacity_pct: 47.79
+      performances: 8
+    - week: "2000-02-06"
+      gross: 265584
+      attendance: 6203
+      capacity_pct: 44.49
+      performances: 8
+    - week: "2000-02-13"
+      gross: 367487
+      attendance: 7905
+      capacity_pct: 56.69
+      performances: 8
+    - week: "2000-02-20"
+      gross: 431899
+      attendance: 9707
+      capacity_pct: 69.61
+      performances: 8
+    - week: "2000-02-27"
+      gross: 445047
+      attendance: 10668
+      capacity_pct: 76.51
+      performances: 8
+    - week: "2000-03-05"
+      gross: 314551
+      attendance: 7393
+      capacity_pct: 53.02
+      performances: 8
+    - week: "2000-03-12"
+      gross: 415271
+      attendance: 9662
+      capacity_pct: 69.29
+      performances: 8
+    - week: "2000-03-19"
+      gross: 499734
+      attendance: 11571
+      capacity_pct: 82.98
+      performances: 8
+    - week: "2000-03-26"
+      gross: 450514
+      attendance: 10609
+      capacity_pct: 76.08
+      performances: 8
+    - week: "2000-04-02"
+      gross: 428125
+      attendance: 9962
+      capacity_pct: 71.44
+      performances: 8
+    - week: "2000-04-09"
+      gross: 414637
+      attendance: 9843
+      capacity_pct: 70.59
+      performances: 8
+    - week: "2000-04-16"
+      gross: 408415
+      attendance: 9751
+      capacity_pct: 69.93
+      performances: 8
+    - week: "2000-04-23"
+      gross: 581419
+      attendance: 12373
+      capacity_pct: 88.73
+      performances: 8
+    - week: "2000-04-30"
+      gross: 532858
+      attendance: 12516
+      capacity_pct: 89.76
+      performances: 8
+    - week: "2000-05-07"
+      gross: 414529
+      attendance: 9582
+      capacity_pct: 68.72
+      performances: 8
+    - week: "2000-05-14"
+      gross: 351368
+      attendance: 7913
+      capacity_pct: 56.75
+      performances: 8
+    - week: "2000-05-21"
+      gross: 445200
+      attendance: 10163
+      capacity_pct: 72.88
+      performances: 8
+    - week: "2000-05-28"
+      gross: 453675
+      attendance: 9968
+      capacity_pct: 71.49
+      performances: 8
+    - week: "2000-06-04"
+      gross: 389214
+      attendance: 8533
+      capacity_pct: 61.19
+      performances: 8
+    - week: "2000-06-11"
+      gross: 393685
+      attendance: 8833
+      capacity_pct: 63.35
+      performances: 8
+    - week: "2000-06-18"
+      gross: 387175
+      attendance: 8252
+      capacity_pct: 59.18
+      performances: 8
+    - week: "2000-06-25"
+      gross: 415184
+      attendance: 8980
+      capacity_pct: 64.4
+      performances: 8
+    - week: "2000-07-02"
+      gross: 378121
+      attendance: 8617
+      capacity_pct: 61.8
+      performances: 8
+    - week: "2000-07-09"
+      gross: 382369
+      attendance: 8055
+      capacity_pct: 57.77
+      performances: 8
+    - week: "2000-07-16"
+      gross: 421093
+      attendance: 9328
+      capacity_pct: 66.9
+      performances: 8
+    - week: "2000-07-23"
+      gross: 446519
+      attendance: 10009
+      capacity_pct: 71.78
+      performances: 8
+    - week: "2000-07-30"
+      gross: 460648
+      attendance: 10176
+      capacity_pct: 72.98
+      performances: 8
+    - week: "2000-08-06"
+      gross: 445928
+      attendance: 9679
+      capacity_pct: 69.41
+      performances: 8
+    - week: "2000-08-13"
+      gross: 493595
+      attendance: 10666
+      capacity_pct: 76.49
+      performances: 8
+    - week: "2000-08-20"
+      gross: 462498
+      attendance: 9855
+      capacity_pct: 70.68
+      performances: 8
+    - week: "2000-08-27"
+      gross: 460731
+      attendance: 9833
+      capacity_pct: 70.52
+      performances: 8
+    - week: "2000-09-03"
+      gross: 421336
+      attendance: 8732
+      capacity_pct: 62.62
+      performances: 8
+    - week: "2000-09-10"
+      gross: 380776
+      attendance: 7706
+      capacity_pct: 55.26
+      performances: 8
+    - week: "2000-09-17"
+      gross: 434313
+      attendance: 8799
+      capacity_pct: 63.1
+      performances: 8
+    - week: "2000-09-24"
+      gross: 435298
+      attendance: 9029
+      capacity_pct: 64.75
+      performances: 8
+    - week: "2000-10-01"
+      gross: 430809
+      attendance: 8728
+      capacity_pct: 62.59
+      performances: 8
+    - week: "2000-10-08"
+      gross: 476127
+      attendance: 9611
+      capacity_pct: 68.93
+      performances: 8
+    - week: "2000-10-15"
+      gross: 523851
+      attendance: 10703
+      capacity_pct: 76.76
+      performances: 8
+    - week: "2000-10-22"
+      gross: 540364
+      attendance: 11415
+      capacity_pct: 81.86
+      performances: 8
+    - week: "2000-10-29"
+      gross: 511933
+      attendance: 10885
+      capacity_pct: 78.06
+      performances: 8
+    - week: "2000-11-05"
+      gross: 473228
+      attendance: 9279
+      capacity_pct: 66.54
+      performances: 8
+    - week: "2000-11-12"
+      gross: 547467
+      attendance: 11426
+      capacity_pct: 81.94
+      performances: 8
+    - week: "2000-11-19"
+      gross: 554365
+      attendance: 10928
+      capacity_pct: 78.37
+      performances: 8
+    - week: "2000-11-26"
+      gross: 708906
+      attendance: 12433
+      capacity_pct: 89.16
+      performances: 8
+    - week: "2000-12-03"
+      gross: 514332
+      attendance: 9505
+      capacity_pct: 68.17
+      performances: 8
+    - week: "2000-12-10"
+      gross: 571367
+      attendance: 10561
+      capacity_pct: 75.74
+      performances: 8
+    - week: "2000-12-17"
+      gross: 536730
+      attendance: 9868
+      capacity_pct: 70.77
+      performances: 8
+    - week: "2000-12-24"
+      gross: 535344
+      attendance: 10241
+      capacity_pct: 73.44
+      performances: 8
+    - week: "2000-12-31"
+      gross: 949723
+      attendance: 13429
+      capacity_pct: 96.31
+      performances: 8
+    - week: "2001-01-07"
+      gross: 718774
+      attendance: 12338
+      capacity_pct: 88.48
+      performances: 8
+    - week: "2001-01-14"
+      gross: 710686
+      attendance: 12148
+      capacity_pct: 87.12
+      performances: 8
+    - week: "2001-01-21"
+      gross: 740119
+      attendance: 12470
+      capacity_pct: 89.43
+      performances: 8
+    - week: "2001-01-28"
+      gross: 895875
+      attendance: 13634
+      capacity_pct: 97.78
+      performances: 8
+wikipedia:
+  title: "Miss Saigon"
+  url: "https://en.wikipedia.org/wiki/Miss_Saigon"
+  pageid: 239249
+  match_score: 9
+  summary: "Miss Saigon is a sung-through stage musical by Claude-Michel Schönberg and Alain Boublil, with lyrics by Boublil and Richard Maltby Jr. It is based on Giacomo Puccini's 1904 opera Madama Butterfly, and similarly tells the tragic tale of a doomed romance involving an Asian woman abandoned by her American lover. The setting of the plot is relocated to 1970s Saigon during the Vietnam War, and Madama Butterfly's story of marriage between an American lieutenant and a geisha is replaced by a romance between a United States Marine and a seventeen-year-old South Vietnamese bargirl.\nThe musical premiered at the Theatre Royal, Drury Lane, London, on 20 September 1989, closing after 4,092 performances on 30 October 1999. It opened on Broadway at the Broadway Theatre on April 11, 1991, with a record advance of over $39 million, and was later staged in many other cities and embarked on tours. Opening day ticket-sales for the 2014 London revival of more than £4m were said to set a world record.\nThe musical was Schönberg and Boublil's second major success, following Les Misérables in 1985. As of January 2026, Miss Saigon remains Broadway's fifteenth longest-running show."
+  plot: "In April 1975 at \"Dreamland\", a Saigon bar and brothel, shortly before the end of the Vietnam War, it is Kim's first day as a bargirl. The seventeen-year-old peasant girl is hauled in by the Engineer, a French-Vietnamese hustler who owns the joint. Backstage, the girls ready themselves for the night's show, jeering at Kim's inexperience (\"Overture / Backstage Dreamland\"). The U.S. Marines, aware that they will soon be leaving Vietnam, party with the Vietnamese sex workers (\"The Heat Is on in Saigon\"). Chris Scott, a sergeant disenchanted by the club scene, is encouraged by his friend John Thomas to go with a girl.\nThe girls compete for the title of \"Miss Saigon\", and the winner is raffled to a Marine. Kim's guilelessness strikes Chris. Gigi Van Tranh wins the crown for the evening and begs the marine who won the raffle to take her back to America, annoying him. The showgirls reflect on their dreams of a better life (\"The Movie in My Mind\"). John buys a room for Chris and the virgin Kim (\"The Transaction\"). Kim is reluctant and shy, but dances with Chris, who tries to pay her to leave the nightclub. When the Engineer interferes, thinking that Chris does not like Kim, Chris allows himself to be led to her room (\"The Dance\").\nChris, watching Kim sleep, asks God why he met her just as he was about to leave Vietnam (\"Why, God, Why?\"). When Kim wakes up, Chris tries to give her money, but she refuses, saying that it is her first time sleeping with a man (\"This Money's Yours\"). Touched to learn that Kim is an orphan, Chris offers to take her to America with him, and the two fall in love (\"Sun and Moon\"). Chris tells John that he is taking leave to spend time with Kim. John warns him that the Viet Cong will soon take Saigon, but then reluctantly agrees to cover for Chris (\"The Telephone Song\"). Chris meets with the Engineer to trade for Kim, but the Engineer tries to include an American visa in the deal. Threatening the Engineer at gunpoint, Chris forces him to honor the original arrangement for Kim (\"The Deal\").\nThe bargirls hold a \"wedding ceremony\" for Chris and Kim (\"Dju Vui Vai\"), with Gigi toasting Kim as the \"real\" Miss Saigon. Thuy, Kim's cousin, to whom she was betrothed at thirteen, arrives to take her home. He has since become an officer in the North Vietnamese Army and is disgusted to find her with a white man (\"Thuy's Arrival\"). The two men confront each other, drawing their firearms. Kim tells Thuy that their arranged marriage is now nullified because her parents are dead, and she no longer harbors any feelings for him because of his betrayal. Thuy curses them all and storms out (\"What's This I Find?\"). Chris promises to take Kim with him when he leaves Vietnam. Chris and Kim dance to the same song as on their first night (\"Last Night of The World\").\nThree years later, in 1978, a street parade is taking place in Saigon (since renamed Ho Chi Minh City) to celebrate the third anniversary of the reunification of Vietnam and the defeat of the Americans (\"The Morning of The Dragon\"). Thuy, now a commissar in the new Communist government, has ordered his soldiers to look for the still-corrupt Engineer. For the Communist Party, he goes by the name \"Tran Van Dinh\" and has spent the past three years working in the rice fields as part of a re-education program. Thuy orders the Engineer to find Kim and bring her to him. Although the intervening period is not shown, it is apparent that Kim and Chris have become separated in the three year time jump. Kim has been hiding in an impoverished area, still in love with Chris and steadfastly believing that Chris will return to Vietnam and rescue her. Meanwhile, Chris is in bed with his new American wife, Ellen, when he wakes from a dream shouting Kim's name. Ellen and Kim both swear their devotion to Chris from opposite ends of the world (\"I Still Believe\").\nThe Engineer takes Thuy to where Kim has been hiding. Kim refuses Thuy's renewed offer of marriage, unaware that his men are waiting …"
+  awards_text: "Though the show has received awards and acclaim, it lost the Best Musical Award at the 1989/1990 Laurence Olivier Awards to Return to the Forbidden Planet in London.\nUpon its Broadway opening in 1991 the musical was massively hyped as the best musical of the year, both critically and commercially. It broke several Broadway records, including a record advance-ticket sales at $24 million, highest priced ticket at $100, and repaying investors in fewer than 39 weeks.\nMiss Saigon and The Will Rogers Follies led the 1991 Tony Award nominations with eleven nominations. According to The New York Times, \"Will Rogers and Miss Saigon had both earned 11 nominations and were considered the front-runners for the Tony as best musical. But many theatre people predicted that Miss Saigon, an import from London, would be the victim of a backlash. There is lingering bitterness against both the huge amount of publicity Miss Saigon has received and the battle by its producer, Cameron Mackintosh, to permit its two foreign stars, Mr. Pryce and the Filipina actress Lea Salonga, to re-create on Broadway their number one award-winning roles.\"\nThe show lost to The Will Rogers Follies for several major awards, though Lea Salonga, Jonathan Pryce and Hinton Battle all won awards for their respective performances."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Miss Saigon
 
 *Original musical · opened 11 April 1991 at the Broadway Theatre (Broadway), New York*
+
+## Summary
+
+Miss Saigon is a sung-through stage musical by Claude-Michel Schönberg and Alain Boublil, with lyrics by Boublil and Richard Maltby Jr. It is based on Giacomo Puccini's 1904 opera Madama Butterfly, and similarly tells the tragic tale of a doomed romance involving an Asian woman abandoned by her American lover. The setting of the plot is relocated to 1970s Saigon during the Vietnam War, and Madama Butterfly's story of marriage between an American lieutenant and a geisha is replaced by a romance between a United States Marine and a seventeen-year-old South Vietnamese bargirl.
+The musical premiered at the Theatre Royal, Drury Lane, London, on 20 September 1989, closing after 4,092 performances on 30 October 1999. It opened on Broadway at the Broadway Theatre on April 11, 1991, with a record advance of over $39 million, and was later staged in many other cities and embarked on tours. Opening day ticket-sales for the 2014 London revival of more than £4m were said to set a world record.
+The musical was Schönberg and Boublil's second major success, following Les Misérables in 1985. As of January 2026, Miss Saigon remains Broadway's fifteenth longest-running show.
 
 ## Run
 
@@ -34,36 +3158,70 @@ sources:
 | Previewed from | — |
 | Closed | 2001-01-28 |
 | Performances | 4,092 |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Bar Girl | Annette Calud, Jade Kaiwalani Stice |
+| Bar Girl | Jade Kaiwalani Stice |
+| Bar Girl | Annette Calud |
 | Barman | Zar Acayan |
 | Chris | Willy Falk |
 | Dragon Acrobat | Darren Lee |
 | Ellen | Liz Callaway |
-| Ensemble | "i" Jason Ma, Alan Ariano, Jane Bodle, Melanie Mariko Tojio, Michael Gruber, Mirla Criste, Ray Santos, Sean McDermott |
-| Ensemble/Other Roles | Bruce Winant, Christopher Pecaro, Eric Chan, JoAnn M Hunter, Leonard Joseph, Marina Chapa, Raquel C Brown, Sala Iwamatsu, Thomas J O'Leary, W Ellis Porter |
+| Ensemble | Alan Ariano |
+| Ensemble | Jane Bodle |
+| Ensemble | "i" Jason Ma |
+| Ensemble | Melanie Mariko Tojio |
+| Ensemble | Michael Gruber |
+| Ensemble | Mirla Criste |
+| Ensemble | Ray Santos |
+| Ensemble | Sean McDermott |
+| Ensemble/Other Roles | Thomas J O'Leary |
+| Ensemble/Other Roles | W Ellis Porter |
+| Ensemble/Other Roles | Bruce Winant |
+| Ensemble/Other Roles | Christopher Pecaro |
+| Ensemble/Other Roles | Eric Chan |
+| Ensemble/Other Roles | JoAnn M Hunter |
+| Ensemble/Other Roles | Leonard Joseph |
+| Ensemble/Other Roles | Marina Chapa |
+| Ensemble/Other Roles | Raquel C Brown |
+| Ensemble/Other Roles | Sala Iwamatsu |
 | Gibbons | Paul Dobie |
 | Guard | Tony C Avanti |
 | Huston | Matthew Pedersen |
 | John | Hinton Battle |
-| Kim | Kam Cheng, Lea Salonga |
-| Marine | Alton F White, Kris Phillips |
+| Kim | Kam Cheng |
+| Kim | Lea Salonga |
+| Marine | Alton F White |
+| Marine | Kris Phillips |
 | Nolen | Gordon Owens |
-| Performer | Henry Menendez, Marc Oka, Sylvia Dohi, Todd Zamarippa |
-| Soldier | Nephi Jay Wimmer, Paul Matsumoto |
-| Tam | Brian R Baldomero, Phil Kong |
+| Performer | Sylvia Dohi |
+| Performer | Todd Zamarippa |
+| Performer | Henry Menendez |
+| Performer | Marc Oka |
+| Soldier | Nephi Jay Wimmer |
+| Soldier | Paul Matsumoto |
+| Tam | Brian R Baldomero |
+| Tam | Phil Kong |
 | The Engineer | Jonathan Pryce |
 | Thuy | Barry K Bernal |
 | Vietnamese Customer | Francis J Cruz |
 | Yvette | Imelda de+los+Reyes |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -154,16 +3312,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | rehearsal pianist | Beth Fremgen |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 514 |
+| First report | 1991-03-24 |
+| Last report | 2001-01-28 |
+| Total gross | $285,298,537 |
+| Paid attendance | 6,148,817 |
+| Reported performances | 4,084 |
+| Average ticket | $46.40 |
+| Average capacity | 85.6% |
+| Best week | 2000-12-31 · $949,723 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In April 1975 at "Dreamland", a Saigon bar and brothel, shortly before the end of the Vietnam War, it is Kim's first day as a bargirl. The seventeen-year-old peasant girl is hauled in by the Engineer, a French-Vietnamese hustler who owns the joint. Backstage, the girls ready themselves for the night's show, jeering at Kim's inexperience ("Overture / Backstage Dreamland"). The U.S. Marines, aware that they will soon be leaving Vietnam, party with the Vietnamese sex workers ("The Heat Is on in Saigon"). Chris Scott, a sergeant disenchanted by the club scene, is encouraged by his friend John Thomas to go with a girl.
+The girls compete for the title of "Miss Saigon", and the winner is raffled to a Marine. Kim's guilelessness strikes Chris. Gigi Van Tranh wins the crown for the evening and begs the marine who won the raffle to take her back to America, annoying him. The showgirls reflect on their dreams of a better life ("The Movie in My Mind"). John buys a room for Chris and the virgin Kim ("The Transaction"). Kim is reluctant and shy, but dances with Chris, who tries to pay her to leave the nightclub. When the Engineer interferes, thinking that Chris does not like Kim, Chris allows himself to be led to her room ("The Dance").
+Chris, watching Kim sleep, asks God why he met her just as he was about to leave Vietnam ("Why, God, Why?"). When Kim wakes up, Chris tries to give her money, but she refuses, saying that it is her first time sleeping with a man ("This Money's Yours"). Touched to learn that Kim is an orphan, Chris offers to take her to America with him, and the two fall in love ("Sun and Moon"). Chris tells John that he is taking leave to spend time with Kim. John warns him that the Viet Cong will soon take Saigon, but then reluctantly agrees to cover for Chris ("The Telephone Song"). Chris meets with the Engineer to trade for Kim, but the Engineer tries to include an American visa in the deal. Threatening the Engineer at gunpoint, Chris forces him to honor the original arrangement for Kim ("The Deal").
+The bargirls hold a "wedding ceremony" for Chris and Kim ("Dju Vui Vai"), with Gigi toasting Kim as the "real" Miss Saigon. Thuy, Kim's cousin, to whom she was betrothed at thirteen, arrives to take her home. He has since become an officer in the North Vietnamese Army and is disgusted to find her with a white man ("Thuy's Arrival"). The two men confront each other, drawing their firearms. Kim tells Thuy that their arranged marriage is now nullified because her parents are dead, and she no longer harbors any feelings for him because of his betrayal. Thuy curses them all and storms out ("What's This I Find?"). Chris promises to take Kim with him when he leaves Vietnam. Chris and Kim dance to the same song as on their first night ("Last Night of The World").
+Three years later, in 1978, a street parade is taking place in Saigon (since renamed Ho Chi Minh City) to celebrate the third anniversary of the reunification of Vietnam and the defeat of the Americans ("The Morning of The Dragon"). Thuy, now a commissar in the new Communist government, has ordered his soldiers to look for the still-corrupt Engineer. For the Communist Party, he goes by the name "Tran Van Dinh" and has spent the past three years working in the rice fields as part of a re-education program. Thuy orders the Engineer to find Kim and bring her to him. Although the intervening period is not shown, it is apparent that Kim and Chris have become separated in the three year time jump. Kim has been hiding in an impoverished area, still in love with Chris and steadfastly believing that Chris will return to Vietnam and rescue her. Meanwhile, Chris is in bed with his new American wife, Ellen, when he wakes from a dream shouting Kim's name. Ellen and Kim both swear their devotion to Chris from opposite ends of the world ("I Still Believe").
+The Engineer takes Thuy to where Kim has been hiding. Kim refuses Thuy's renewed offer of marriage, unaware that his men are waiting …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Miss Saigon](https://en.wikipedia.org/wiki/Miss_Saigon) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

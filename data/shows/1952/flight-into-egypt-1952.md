@@ -1,25 +1,228 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321158"
 title: "Flight Into Egypt"
 slug: "flight-into-egypt-1952"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1952-03-18"
-closing_date: "1952-04-19"
-preview_date: null
-performances: 46
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1952-03-18"
+  closing: "1952-04-19"
+counts:
+  previews: null
+  performances: 46
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1952-03-18"
+      end: "1952-04-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Bartender"
+      performer: "Chris Gampel"
+      person_id: "17705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tewfik Bey"
+      performer: "David Opatoshu"
+      person_id: "22113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bronson"
+      performer: "Don Keefer"
+      person_id: "24005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Kuglhof"
+      performer: "Edgar Franken"
+      person_id: "26898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Kuglhof"
+      performer: "Ellen Mahar"
+      person_id: "29966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lipton"
+      performer: "Fred Stewart"
+      person_id: "36652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hassan"
+      performer: "Fred Williams"
+      person_id: "36712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lili Engel"
+      performer: "Gusti Huber"
+      person_id: "42298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Foster"
+      performer: "Jo Van Fleet"
+      person_id: "55787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cpt. Fleure"
+      performer: "John Rodney"
+      person_id: "58451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghoulos"
+      performer: "Joseph Anthony"
+      person_id: "59389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Leon Bibb"
+      person_id: "66177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franz Engel"
+      performer: "Paul Lukas"
+      person_id: "87793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freund"
+      performer: "Paul Mann"
+      person_id: "87809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "Randolph Echols"
+      person_id: "91323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bubi Engel"
+      performer: "Voytek Dolinski"
+      person_id: "108301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Glubb"
+      performer: "Zero Mostel"
+      person_id: "112582"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - department: "design"
+      role: "costume designer"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "producer"
+      name: "Irene Mayer Selznick"
+      person_id: "48505"
+  crew:
+    - role: "stage manager"
+      name: "Jose Véga"
+      person_id: "59334"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Flight Into Egypt
@@ -34,8 +237,14 @@ sources:
 | Previewed from | — |
 | Closed | 1952-04-19 |
 | Performances | 46 |
-| Theatre | Music Box Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -55,10 +264,19 @@ sources:
 | Miss Foster | Jo Van Fleet |
 | Mr. Kuglhof | Edgar Franken |
 | Mrs. Kuglhof | Ellen Mahar |
-| Policeman | Leon Bibb, Randolph Echols |
+| Policeman | Leon Bibb |
+| Policeman | Randolph Echols |
 | Tewfik Bey | David Opatoshu |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,23 +303,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Jose Véga |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | George Tabori |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

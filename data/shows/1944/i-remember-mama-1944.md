@@ -1,30 +1,274 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322673"
 title: "I Remember Mama"
 slug: "i-remember-mama-1944"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1944-10-19"
-closing_date: "1946-06-29"
-preview_date: null
-performances: 713
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1944-10-19"
+  closing: "1946-06-29"
+counts:
+  previews: null
+  performances: 713
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1944-10-19"
+      end: "1946-06-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Aunt Trina"
+      performer: "Adrienne Gessner"
+      person_id: "1220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Thorkelson"
+      performer: "Bruno Wick"
+      person_id: "13285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dagmar"
+      performer: "Carolyn Hummel"
+      person_id: "15021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madeline"
+      performer: "Cora Smith"
+      person_id: "19699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Nurse"
+      performer: "Dorothy Elder"
+      person_id: "25056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Sigrid"
+      performer: "Ellen Mahar"
+      person_id: "29966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christine"
+      performer: "Frances Heflin"
+      person_id: "34661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soda Clerk"
+      performer: "Frank Babcock"
+      person_id: "35194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellboy"
+      performer: "Herbert Kenwith"
+      person_id: "46645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katrin"
+      performer: "Joan Tetzel"
+      person_id: "56037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florence Dana Moorhead"
+      performer: "Josephine Brown"
+      person_id: "60149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Woman"
+      performer: "Louise Lorimer"
+      person_id: "69528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mama"
+      performer: "Mady Christians"
+      person_id: "71499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Nurse"
+      performer: "Marie Gale"
+      person_id: "73472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nels"
+      performer: "Marlon Brando"
+      person_id: "74890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Uncle Chris"
+      performer: "Oscar Homolka"
+      person_id: "86230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Hyde"
+      performer: "Oswald Marshall"
+      person_id: "86302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorothy Schiller"
+      performer: "Ottilie Kruger"
+      person_id: "86335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Papa"
+      performer: "Richard Bishop"
+      person_id: "92527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arne"
+      performer: "Robert Antoine"
+      person_id: "93698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aunt Jenny"
+      performer: "Ruth Gates"
+      person_id: "97164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Johnson"
+      performer: "William Pringle"
+      person_id: "111337"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "lighting designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "costume designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+  producers:
+    - role: "producer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+  crew:
+    - role: "stage manager"
+      name: "Edward Mendelsohn"
+      person_id: "28137"
+    - role: "assistant stage manager"
+      name: "Herbert Kenwith"
+      person_id: "46645"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "I Remember Mama (play)"
+  url: "https://en.wikipedia.org/wiki/I_Remember_Mama_%28play%29"
+  pageid: 43665203
+  match_score: 13
+  summary: "I Remember Mama is a play by John Van Druten based on Kathryn Forbes' novel Mama's Bank Account, loosely based on her childhood. It is a study of family life centered on a Norwegian immigrant family in San Francisco early in the 20th century. The play premiered on Broadway on October 19, 1944, at the Music Box Theatre in New York City, where it ran for 713 performances; it was produced by Richard Rodgers and Oscar Hammerstein II. The cast included Mady Christians, Oscar Homolka, and Joan Tetzel. Marlon Brando played a minor role, making his Broadway debut as Nels."
+  plot: "The play revolves around the life of the Hansons, a loving Norwegian immigrant family, living on Steiner Street in San Francisco at the turn of the 20th century. Told through the nostalgic eye of Katrin, one of three daughters, it is the story of a working-class family trying to live the American dream. Papa Hanson is a blue-collar worker; he and Mama attempt to raise their four children so that they understand the difference between right and wrong, between selfishness and selflessness. They are assisted by Mama's uncle, Uncle Chris, whose gruff exterior hides his inner charm and generosity.\nMama and Papa (Marta and Lars) believe in hard work and a good education. They struggle to put their son Nels through high school as each member of the family makes sacrifices in order to accomplish this goal. They are warm and affectionate to each other, but very frugal in their use of funds. The three aunts, Jenny, Sigrid and Trina, offer a counterpoint as the first two are usually selfish and petty, and Aunt Trina is mostly kind.\nThrough their hard work, wise financial decisions, and creative common sense, Mama and Papa manage to raise and educate their children."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # I Remember Mama
 
 *Original play · opened 19 October 1944 at the Music Box Theatre, New York*
+
+## Summary
+
+I Remember Mama is a play by John Van Druten based on Kathryn Forbes' novel Mama's Bank Account, loosely based on her childhood. It is a study of family life centered on a Norwegian immigrant family in San Francisco early in the 20th century. The play premiered on Broadway on October 19, 1944, at the Music Box Theatre in New York City, where it ran for 713 performances; it was produced by Richard Rodgers and Oscar Hammerstein II. The cast included Mady Christians, Oscar Homolka, and Joan Tetzel. Marlon Brando played a minor role, making his Broadway debut as Nels.
 
 ## Run
 
@@ -34,8 +278,14 @@ sources:
 | Previewed from | — |
 | Closed | 1946-06-29 |
 | Performances | 713 |
-| Theatre | Music Box Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -64,7 +314,19 @@ sources:
 | Soda Clerk | Frank Babcock |
 | Uncle Chris | Oscar Homolka |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -91,6 +353,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Herbert Kenwith |
 | stage manager | Edward Mendelsohn |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -100,17 +366,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | John Van+Druten |
 | theatre owner / operator | Irving Berlin |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play revolves around the life of the Hansons, a loving Norwegian immigrant family, living on Steiner Street in San Francisco at the turn of the 20th century. Told through the nostalgic eye of Katrin, one of three daughters, it is the story of a working-class family trying to live the American dream. Papa Hanson is a blue-collar worker; he and Mama attempt to raise their four children so that they understand the difference between right and wrong, between selfishness and selflessness. They are assisted by Mama's uncle, Uncle Chris, whose gruff exterior hides his inner charm and generosity.
+Mama and Papa (Marta and Lars) believe in hard work and a good education. They struggle to put their son Nels through high school as each member of the family makes sacrifices in order to accomplish this goal. They are warm and affectionate to each other, but very frugal in their use of funds. The three aunts, Jenny, Sigrid and Trina, offer a counterpoint as the first two are usually selfish and petty, and Aunt Trina is mostly kind.
+Through their hard work, wise financial decisions, and creative common sense, Mama and Papa manage to raise and educate their children.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [I Remember Mama (play)](https://en.wikipedia.org/wiki/I_Remember_Mama_%28play%29) (CC BY-SA).

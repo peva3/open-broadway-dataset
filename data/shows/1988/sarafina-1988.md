@@ -1,30 +1,739 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2943"
 title: "Sarafina!"
 slug: "sarafina-1988"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1988-01-28"
-closing_date: "1989-07-02"
-preview_date: null
-performances: 597
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1988-01-28"
+  closing: "1989-07-02"
+counts:
+  previews: null
+  performances: 597
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1988-01-28"
+      end: "1989-07-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Baby Cele"
+      person_id: "8056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Congo Hadebe"
+      person_id: "19426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timba"
+      performer: "Cosmas Sithole"
+      person_id: "19863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dumisani Dlamini"
+      person_id: "25922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Harrison White"
+      person_id: "43692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Khumbuzile Dlamini"
+      person_id: "63751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kipizane"
+      performer: "Kipizane Skweyiya"
+      person_id: "63904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Leleti Khumalo"
+      person_id: "65899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Linda Mchunu"
+      person_id: "67796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teaspoon"
+      performer: "Lindiwe Dlamini"
+      person_id: "67845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lindiwe Hlengwa"
+      person_id: "67846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "S'Ginci"
+      performer: "Mhlathi Khuzwayo"
+      person_id: "78371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Sergeant"
+      performer: "Mubi Mofokeng"
+      person_id: "82864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nandi Ndlovu"
+      person_id: "83631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nhlanhla Ngema"
+      person_id: "84513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dumadu"
+      performer: "Nonhlanhla Mbambo"
+      person_id: "85158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magundane"
+      performer: "Ntomb'khona Dlamini"
+      person_id: "85565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Pat Mlaba"
+      person_id: "86836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Siboniso"
+      performer: "Siboniso Khumalo"
+      person_id: "100015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bhoboza"
+      performer: "Thamsanqa Hlatywayo"
+      person_id: "103649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Thandani Mavimbela"
+      person_id: "103650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thankdekile"
+      performer: "Thandekile Nhlanhla"
+      person_id: "103651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Thandi Zulu"
+      person_id: "103652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vanessa"
+      performer: "Vanessa Williams"
+      person_id: "106717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Vanessa Williams"
+      person_id: "106718"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Mbongeni Ngema"
+      person_id: "77900"
+    - department: "music"
+      role: "music arranger"
+      name: "Mbongeni Ngema"
+      person_id: "77900"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Ndaba Mhlongo"
+      person_id: "83998"
+    - department: "direction"
+      role: "lct director of development"
+      name: "Sidney Baker Leemoui"
+      person_id: "100061"
+    - department: "direction"
+      role: "lct director of marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "design"
+      role: "lighting designer"
+      name: "Mannie Manim"
+      person_id: "71875"
+    - department: "design"
+      role: "scenic designer"
+      name: "Sarah Roberts"
+      person_id: "98792"
+    - department: "design"
+      role: "sound designer"
+      name: "Tom Sorce"
+      person_id: "105622"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (in association with)"
+      name: "Lucille Lortel"
+      person_id: "69913"
+    - role: "producer (original producer)"
+      name: "The Committed Artists"
+      person_id: "103722"
+  crew:
+    - role: "production stage manager"
+      name: "Bruce A Hoover"
+      person_id: "13111"
+    - role: "lct production manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "stage manager"
+      name: "Jerry Cleveland"
+      person_id: "54904"
+    - role: "assistant stage manager"
+      name: "Monique Martin"
+      person_id: "81677"
+  orchestra:
+    - instrument: "drums"
+      performer: "Bruce Mwandla"
+      person_id: "13224"
+      chair: null
+    - instrument: "lead guitar"
+      performer: "Douglas Mnisi"
+      person_id: "25716"
+      chair: null
+    - instrument: "saxophone"
+      performer: "\"Special\" Lemmy Mabaso"
+      person_id: "65912"
+      chair: null
+    - instrument: "keyboards"
+      performer: "Livy Phahle"
+      person_id: "68126"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Ray Molefe"
+      person_id: "91585"
+      chair: null
+    - instrument: "bass"
+      performer: "S'Manga Nhlebela"
+      person_id: "97579"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1988-01-24"
+  last_week: "1989-07-02"
+  weeks: 76
+  total_gross: 13504133
+  total_attendance: 548087
+  total_performances: 597
+  average_ticket: 24.64
+  average_capacity_pct: 87.8
+  best_week: "1989-01-01"
+  best_week_gross: 269757
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1988-01-24"
+      gross: 127075
+      attendance: 6172
+      capacity_pct: 75.56
+      performances: 0
+    - week: "1988-01-31"
+      gross: 126050
+      attendance: 6387
+      capacity_pct: 78.2
+      performances: 5
+    - week: "1988-02-07"
+      gross: 147302
+      attendance: 7623
+      capacity_pct: 93.33
+      performances: 8
+    - week: "1988-02-14"
+      gross: 155133
+      attendance: 8042
+      capacity_pct: 98.46
+      performances: 8
+    - week: "1988-02-21"
+      gross: 183717
+      attendance: 8192
+      capacity_pct: 100.29
+      performances: 8
+    - week: "1988-02-28"
+      gross: 174272
+      attendance: 8119
+      capacity_pct: 99.4
+      performances: 8
+    - week: "1988-03-06"
+      gross: 185144
+      attendance: 7909
+      capacity_pct: 96.83
+      performances: 8
+    - week: "1988-03-13"
+      gross: 189773
+      attendance: 7926
+      capacity_pct: 97.04
+      performances: 8
+    - week: "1988-03-20"
+      gross: 186552
+      attendance: 8019
+      capacity_pct: 98.18
+      performances: 8
+    - week: "1988-03-27"
+      gross: 195325
+      attendance: 8220
+      capacity_pct: 100.64
+      performances: 8
+    - week: "1988-04-03"
+      gross: 193626
+      attendance: 8225
+      capacity_pct: 100.7
+      performances: 8
+    - week: "1988-04-10"
+      gross: 201310
+      attendance: 8220
+      capacity_pct: 100.64
+      performances: 8
+    - week: "1988-04-17"
+      gross: 192355
+      attendance: 8103
+      capacity_pct: 99.2
+      performances: 8
+    - week: "1988-04-24"
+      gross: 194291
+      attendance: 8121
+      capacity_pct: 62.62
+      performances: 8
+    - week: "1988-05-01"
+      gross: 188345
+      attendance: 8048
+      capacity_pct: 98.53
+      performances: 8
+    - week: "1988-05-08"
+      gross: 193024
+      attendance: 8127
+      capacity_pct: 99.5
+      performances: 8
+    - week: "1988-05-15"
+      gross: 189931
+      attendance: 8160
+      capacity_pct: 99.9
+      performances: 8
+    - week: "1988-05-22"
+      gross: 189358
+      attendance: 8146
+      capacity_pct: 99.73
+      performances: 8
+    - week: "1988-05-29"
+      gross: 195648
+      attendance: 8186
+      capacity_pct: 100.22
+      performances: 8
+    - week: "1988-06-05"
+      gross: 192903
+      attendance: 8140
+      capacity_pct: 99.66
+      performances: 8
+    - week: "1988-06-12"
+      gross: 195289
+      attendance: 8224
+      capacity_pct: 100.69
+      performances: 8
+    - week: "1988-06-19"
+      gross: 196176
+      attendance: 8240
+      capacity_pct: 100.88
+      performances: 8
+    - week: "1988-06-26"
+      gross: 203806
+      attendance: 8253
+      capacity_pct: 101.04
+      performances: 8
+    - week: "1988-07-03"
+      gross: 231236
+      attendance: 8238
+      capacity_pct: 100.86
+      performances: 8
+    - week: "1988-07-10"
+      gross: 211684
+      attendance: 7775
+      capacity_pct: 95.19
+      performances: 8
+    - week: "1988-07-17"
+      gross: 209260
+      attendance: 7960
+      capacity_pct: 97.45
+      performances: 8
+    - week: "1988-07-24"
+      gross: 207516
+      attendance: 7960
+      capacity_pct: 97.45
+      performances: 8
+    - week: "1988-07-31"
+      gross: 212419
+      attendance: 8214
+      capacity_pct: 100.56
+      performances: 8
+    - week: "1988-08-07"
+      gross: 211104
+      attendance: 8222
+      capacity_pct: 100.66
+      performances: 8
+    - week: "1988-08-14"
+      gross: 206925
+      attendance: 8246
+      capacity_pct: 100.95
+      performances: 8
+    - week: "1988-08-21"
+      gross: 219436
+      attendance: 8200
+      capacity_pct: 100.39
+      performances: 8
+    - week: "1988-08-28"
+      gross: 214159
+      attendance: 8018
+      capacity_pct: 98.16
+      performances: 8
+    - week: "1988-09-04"
+      gross: 193521
+      attendance: 7425
+      capacity_pct: 90.9
+      performances: 8
+    - week: "1988-09-11"
+      gross: 157501
+      attendance: 6021
+      capacity_pct: 73.71
+      performances: 8
+    - week: "1988-09-18"
+      gross: 160964
+      attendance: 6287
+      capacity_pct: 76.97
+      performances: 8
+    - week: "1988-09-25"
+      gross: 187385
+      attendance: 7206
+      capacity_pct: 88.22
+      performances: 8
+    - week: "1988-10-02"
+      gross: 169048
+      attendance: 6234
+      capacity_pct: 76.32
+      performances: 8
+    - week: "1988-10-09"
+      gross: 174259
+      attendance: 6642
+      capacity_pct: 81.32
+      performances: 8
+    - week: "1988-10-16"
+      gross: 170833
+      attendance: 6348
+      capacity_pct: 77.72
+      performances: 8
+    - week: "1988-10-23"
+      gross: 178777
+      attendance: 6898
+      capacity_pct: 84.45
+      performances: 8
+    - week: "1988-10-30"
+      gross: 161866
+      attendance: 6320
+      capacity_pct: 77.38
+      performances: 8
+    - week: "1988-11-06"
+      gross: 156268
+      attendance: 6304
+      capacity_pct: 77.18
+      performances: 8
+    - week: "1988-11-13"
+      gross: 172856
+      attendance: 6611
+      capacity_pct: 80.94
+      performances: 8
+    - week: "1988-11-20"
+      gross: 162081
+      attendance: 6508
+      capacity_pct: 79.68
+      performances: 8
+    - week: "1988-11-27"
+      gross: 186647
+      attendance: 6547
+      capacity_pct: 80.15
+      performances: 8
+    - week: "1988-12-04"
+      gross: 163192
+      attendance: 6960
+      capacity_pct: 85.21
+      performances: 8
+    - week: "1988-12-11"
+      gross: 164887
+      attendance: 7001
+      capacity_pct: 85.71
+      performances: 8
+    - week: "1988-12-18"
+      gross: 157989
+      attendance: 6620
+      capacity_pct: 81.05
+      performances: 8
+    - week: "1988-12-25"
+      gross: 122618
+      attendance: 5832
+      capacity_pct: 71.4
+      performances: 8
+    - week: "1989-01-01"
+      gross: 269757
+      attendance: 8185
+      capacity_pct: 100.21
+      performances: 8
+    - week: "1989-01-08"
+      gross: 181301
+      attendance: 7339
+      capacity_pct: 89.85
+      performances: 8
+    - week: "1989-01-15"
+      gross: 191364
+      attendance: 7428
+      capacity_pct: 90.94
+      performances: 8
+    - week: "1989-01-22"
+      gross: 190347
+      attendance: 7546
+      capacity_pct: 92.38
+      performances: 8
+    - week: "1989-01-29"
+      gross: 186965
+      attendance: 7179
+      capacity_pct: 87.89
+      performances: 8
+    - week: "1989-02-05"
+      gross: 167265
+      attendance: 6630
+      capacity_pct: 81.17
+      performances: 8
+    - week: "1989-02-12"
+      gross: 172062
+      attendance: 6560
+      capacity_pct: 80.31
+      performances: 8
+    - week: "1989-02-19"
+      gross: 199981
+      attendance: 7628
+      capacity_pct: 93.39
+      performances: 8
+    - week: "1989-02-26"
+      gross: 187338
+      attendance: 7498
+      capacity_pct: 91.8
+      performances: 8
+    - week: "1989-03-05"
+      gross: 162941
+      attendance: 6501
+      capacity_pct: 79.59
+      performances: 8
+    - week: "1989-03-12"
+      gross: 164095
+      attendance: 6544
+      capacity_pct: 80.12
+      performances: 8
+    - week: "1989-03-19"
+      gross: 159343
+      attendance: 6478
+      capacity_pct: 79.31
+      performances: 8
+    - week: "1989-03-26"
+      gross: 200570
+      attendance: 7442
+      capacity_pct: 91.11
+      performances: 8
+    - week: "1989-04-02"
+      gross: 186801
+      attendance: 7430
+      capacity_pct: 90.96
+      performances: 8
+    - week: "1989-04-09"
+      gross: 186801
+      attendance: 7430
+      capacity_pct: 90.96
+      performances: 8
+    - week: "1989-04-16"
+      gross: 143378
+      attendance: 5949
+      capacity_pct: 72.83
+      performances: 8
+    - week: "1989-04-23"
+      gross: 157261
+      attendance: 6304
+      capacity_pct: 77.18
+      performances: 8
+    - week: "1989-04-30"
+      gross: 138976
+      attendance: 5851
+      capacity_pct: 71.63
+      performances: 8
+    - week: "1989-05-07"
+      gross: 135311
+      attendance: 5906
+      capacity_pct: 72.31
+      performances: 8
+    - week: "1989-05-14"
+      gross: 158007
+      attendance: 6427
+      capacity_pct: 78.69
+      performances: 8
+    - week: "1989-05-21"
+      gross: 143215
+      attendance: 6124
+      capacity_pct: 74.98
+      performances: 8
+    - week: "1989-05-28"
+      gross: 136882
+      attendance: 5934
+      capacity_pct: 72.65
+      performances: 8
+    - week: "1989-06-04"
+      gross: 109272
+      attendance: 4799
+      capacity_pct: 58.75
+      performances: 8
+    - week: "1989-06-11"
+      gross: 122325
+      attendance: 5344
+      capacity_pct: 65.43
+      performances: 8
+    - week: "1989-06-18"
+      gross: 147764
+      attendance: 6082
+      capacity_pct: 74.46
+      performances: 8
+    - week: "1989-06-25"
+      gross: 150125
+      attendance: 6407
+      capacity_pct: 78.44
+      performances: 8
+    - week: "1989-07-02"
+      gross: 193850
+      attendance: 7743
+      capacity_pct: 94.8
+      performances: 8
+wikipedia:
+  title: "Sarafina! (musical)"
+  url: "https://en.wikipedia.org/wiki/Sarafina%21_%28musical%29"
+  pageid: 1608927
+  match_score: 13
+  summary: "Sarafina! is a South African musical written and directed by Mbongeni Ngema with music by Hugh Masekela depicting students involved in the Soweto Riots in opposition to apartheid. It was also adapted into a 1992 film starring Whoopi Goldberg and Leleti Khumalo.\nSarafina! The play was first presented at The Market Theatre, Johannesburg, South Africa, in June 1987. Following that success, it premiered on Broadway on 28 January 1988, at the Cort Theatre, and closed on 2 July 1989, after 597 performances and 11 previews. The musical was conceived and directed by Mbongeni Ngema, who also wrote the book. He wrote the music and lyrics alongside Hugh Masekela. The cast included Leleti Khumalo as Sarafina.\nTwo separate casts toured Sarafina! in the US and Europe. The majority of the performers were South African teenagers that Ngema cast in Johannesburg, and for many, performing on Broadway was their first experience overseas. While not performing, the cast attended high school and college classes in New York.\nLeleti Khumalo received a Tony Award nomination for Best Featured Actress in a Musical, as well as an NAACP Image Award for her Broadway theatre portrayal of the title character. The …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Sarafina!
 
 *Original musical · opened 28 January 1988 at the Cort Theatre (Broadway), New York*
+
+## Summary
+
+Sarafina! is a South African musical written and directed by Mbongeni Ngema with music by Hugh Masekela depicting students involved in the Soweto Riots in opposition to apartheid. It was also adapted into a 1992 film starring Whoopi Goldberg and Leleti Khumalo.
+Sarafina! The play was first presented at The Market Theatre, Johannesburg, South Africa, in June 1987. Following that success, it premiered on Broadway on 28 January 1988, at the Cort Theatre, and closed on 2 July 1989, after 597 performances and 11 previews. The musical was conceived and directed by Mbongeni Ngema, who also wrote the book. He wrote the music and lyrics alongside Hugh Masekela. The cast included Leleti Khumalo as Sarafina.
+Two separate casts toured Sarafina! in the US and Europe. The majority of the performers were South African teenagers that Ngema cast in Johannesburg, and for many, performing on Broadway was their first experience overseas. While not performing, the cast attended high school and college classes in New York.
+Leleti Khumalo received a Tony Award nomination for Best Featured Actress in a Musical, as well as an NAACP Image Award for her Broadway theatre portrayal of the title character. The …
 
 ## Run
 
@@ -34,8 +743,14 @@ sources:
 | Previewed from | — |
 | Closed | 1989-07-02 |
 | Performances | 597 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,7 +760,20 @@ sources:
 | Dumadu | Nonhlanhla Mbambo |
 | Kipizane | Kipizane Skweyiya |
 | Magundane | Ntomb'khona Dlamini |
-| Performer | Baby Cele, Congo Hadebe, Dumisani Dlamini, Harrison White, Khumbuzile Dlamini, Leleti Khumalo, Linda Mchunu, Lindiwe Hlengwa, Nandi Ndlovu, Nhlanhla Ngema, Pat Mlaba, Thandani Mavimbela, Thandi Zulu, Vanessa Williams |
+| Performer | Thandani Mavimbela |
+| Performer | Thandi Zulu |
+| Performer | Vanessa Williams |
+| Performer | Congo Hadebe |
+| Performer | Dumisani Dlamini |
+| Performer | Harrison White |
+| Performer | Khumbuzile Dlamini |
+| Performer | Leleti Khumalo |
+| Performer | Linda Mchunu |
+| Performer | Lindiwe Hlengwa |
+| Performer | Baby Cele |
+| Performer | Nandi Ndlovu |
+| Performer | Nhlanhla Ngema |
+| Performer | Pat Mlaba |
 | Police Sergeant | Mubi Mofokeng |
 | S'Ginci | Mhlathi Khuzwayo |
 | Siboniso | Siboniso Khumalo |
@@ -54,7 +782,11 @@ sources:
 | Timba | Cosmas Sithole |
 | Vanessa | Vanessa Williams |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -122,16 +854,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Brigitte Lacombe |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 76 |
+| First report | 1988-01-24 |
+| Last report | 1989-07-02 |
+| Total gross | $13,504,133 |
+| Paid attendance | 548,087 |
+| Reported performances | 597 |
+| Average ticket | $24.64 |
+| Average capacity | 87.8% |
+| Best week | 1989-01-01 · $269,757 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Sarafina! (musical)](https://en.wikipedia.org/wiki/Sarafina%21_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

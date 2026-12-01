@@ -1,25 +1,216 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316068"
 title: "Mendel, Inc."
 slug: "mendel-inc-1929"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1929-11-25"
-closing_date: null
-preview_date: null
-performances: 216
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Ritz Theatre"
-  city: "New York"
-  id: "7057"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-11-25"
+  closing: null
+counts:
+  previews: null
+  performances: 216
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ritz Theatre"
+      city: "New York"
+      start: "1929-11-25"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mendel Marantz"
+      performer: "Alexander Carr"
+      person_id: "2594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie Bloom"
+      performer: "Anna Chandler"
+      person_id: "5518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Woman"
+      performer: "Bertha Byrt"
+      person_id: "9969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam Shtrudel"
+      performer: "Charles Dale"
+      person_id: "16146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar Gassenheim"
+      performer: "Elliott Roth"
+      person_id: "30084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mimi"
+      performer: "Evelyn Gaile"
+      person_id: "32880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lillian"
+      performer: "Helen Dumas"
+      person_id: "45149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernard Shnaps"
+      performer: "Joseph Smith"
+      person_id: "60030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milton Kahn"
+      performer: "Joseph Striker"
+      person_id: "60046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zelde"
+      performer: "Lisa Silbert"
+      person_id: "68055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jakie"
+      performer: "Lester Salkow"
+      person_id: "76472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zigmund Gassenheim"
+      performer: "Morris Freeman"
+      person_id: "81853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Marshal"
+      performer: "Ralph Sanford"
+      person_id: "91172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nathan Krauss"
+      performer: "Richard Clark"
+      person_id: "92599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Engineer"
+      performer: "Ted Athey"
+      person_id: "103169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Butler"
+      performer: "William B Calhoun"
+      person_id: "110200"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "technical director"
+      name: "George Holtrey"
+      person_id: "38902"
+    - department: "direction"
+      role: "director (stage director)"
+      name: "Ralph Sanford"
+      person_id: "91172"
+  producers:
+    - role: "producer"
+      name: "Lew Cantor"
+      person_id: "66924"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Mendel, Inc.
@@ -34,8 +225,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 216 |
-| Theatre | Ritz Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Ritz Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -58,7 +255,15 @@ sources:
 | Zelde | Lisa Silbert |
 | Zigmund Gassenheim | Morris Freeman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -67,6 +272,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | director (stage director) | Ralph Sanford |
 | technical director | George Holtrey |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
@@ -74,25 +283,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | business manager | Murray Ross |
 | producer | Lew Cantor |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | David Freedman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

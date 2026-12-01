@@ -1,25 +1,482 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-330148"
 title: "Newsies The Musical"
 slug: "newsies-the-musical-2012"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2012-03-29"
-closing_date: "2014-08-24"
-preview_date: null
-performances: 0
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Nederlander Theatre"
-  city: "New York"
-  id: "7047"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2012-03-29"
+  closing: "2014-08-24"
+counts:
+  previews: null
+  performances: 0
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Nederlander Theatre"
+      city: "New York"
+      start: "2012-03-29"
+      end: "2014-08-24"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Finch"
+      performer: "Aaron J Albano"
+      person_id: "481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Scab"
+      performer: "Alex Wong"
+      person_id: "2559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crutchie"
+      performer: "Andrew Keenan Bolger"
+      person_id: "4732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Citizen of New York"
+      performer: "Andy Richardson"
+      person_id: "4897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Davey"
+      performer: "Ben Fankhauser"
+      person_id: "9174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Brendon Stimson"
+      person_id: "12746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Caitlyn Caughell"
+      person_id: "13983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Medda Larkin"
+      performer: "Capathia Jenkins"
+      person_id: "14157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Citizen of New York"
+      performer: "Ephraim M Sykes"
+      person_id: "31083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elmer"
+      performer: "Evan Kasprzak"
+      person_id: "32714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albert"
+      performer: "Garett Hawe"
+      person_id: "37601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jack Scott"
+      person_id: "50641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Kelly"
+      performer: "Jeremy Jordan"
+      person_id: "54737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Scab"
+      performer: "Jess LeProtto"
+      person_id: "55081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph Pulitzer"
+      performer: "John Dossett"
+      person_id: "57296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stage Manager"
+      performer: "John E Brady"
+      person_id: "57339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Citizen of New York"
+      performer: "Julie Foldesi"
+      person_id: "61171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Plumber"
+      performer: "Kara Lindsay"
+      person_id: "61742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Governor Roosevelt"
+      performer: "Kevin Carolan"
+      person_id: "63607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry"
+      performer: "Kyle Coffman"
+      person_id: "64256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Citizen of New York"
+      performer: "Laurie Veldheer"
+      person_id: "65205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Les"
+      performer: "Lewis Grosso"
+      person_id: "67022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mark Aldrich"
+      person_id: "74559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Les"
+      performer: "Matthew Schechter"
+      person_id: "76766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael Fatica"
+      person_id: "78651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morris Delancey"
+      performer: "Mike Faist"
+      person_id: "79591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nick Sullivan"
+      person_id: "84720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Citizen of New York"
+      performer: "Ryan Breslin"
+      person_id: "97524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specs"
+      performer: "Ryan Steele"
+      person_id: "97565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stuart Marland"
+      person_id: "101852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Stuart Zagnit"
+      person_id: "101884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Darcy"
+      performer: "Thayne Jasperson"
+      person_id: "103657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Citizen of New York"
+      performer: "Tommy Bracco"
+      person_id: "105716"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Alan Menken"
+      person_id: "1880"
+    - department: "music"
+      role: "orchestrator"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "orchestrator (additional orchestrations)"
+      name: "Dave Siegel"
+      person_id: "21448"
+    - department: "music"
+      role: "lyricist"
+      name: "Jack Feldman"
+      person_id: "50237"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Mark Hummel"
+      person_id: "74669"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Matt Gallagher"
+      person_id: "76580"
+    - department: "music"
+      role: "incidental music arranger"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "associate conductor"
+      name: "Steven Malone"
+      person_id: "101684"
+    - department: "direction"
+      role: "choreographer"
+      name: "Christopher Gattelli"
+      person_id: "18077"
+    - department: "direction"
+      role: "fight director"
+      name: "J Allen Suddeth"
+      person_id: "49245"
+    - department: "direction"
+      role: "director"
+      name: "Jeff Calhoun"
+      person_id: "54150"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Lou Castro"
+      person_id: "68872"
+    - department: "direction"
+      role: "associate director"
+      name: "Richard J Hinds"
+      person_id: "92844"
+    - department: "design"
+      role: "associate sound designer"
+      name: "Alex Hawthorn"
+      person_id: "2495"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "associate costume designer"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Cory Pattak"
+      person_id: "19858"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "costume designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "John Raley"
+      person_id: "58394"
+    - department: "design"
+      role: "sound designer"
+      name: "Ken Travis"
+      person_id: "63239"
+    - department: "design"
+      role: "assistant projection designer"
+      name: "Lucy Mackinnon"
+      person_id: "70034"
+    - department: "design"
+      role: "projection designer"
+      name: "Sven Ortel"
+      person_id: "102425"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Wilburn Bonnell"
+      person_id: "109849"
+  producers:
+    - role: "associate producer"
+      name: "Anne Quart"
+      person_id: "5897"
+    - role: "producer"
+      name: "Disney Theatrical Productions"
+      person_id: "23644"
+    - role: "producer (world premiere)"
+      name: "Producing Artistic Director; Todd Sch Paper Mill Playhouse (mark S. Hoebee"
+      person_id: "86720"
+    - role: "producer (disney theatrical productions)"
+      name: "Thomas Schumacher"
+      person_id: "104746"
+  crew:
+    - role: "assistant stage manager"
+      name: "Becky Fleming"
+      person_id: "8976"
+    - role: "production stage manager"
+      name: "Thomas J Gates"
+      person_id: "104552"
+    - role: "stage manager"
+      name: "Timothy Eaker"
+      person_id: "105049"
+  orchestra:
+    - instrument: "guitar"
+      performer: "Brian Koonin"
+      person_id: "12891"
+      chair: null
+    - instrument: "trombone"
+      performer: "Dan Levine"
+      person_id: "20684"
+      chair: null
+    - instrument: "cello"
+      performer: "Deborah Assael Migliore"
+      person_id: "22663"
+      chair: null
+    - instrument: "percussion"
+      performer: "Ed Shea"
+      person_id: "26631"
+      chair: null
+    - instrument: "woodwinds"
+      performer: "Mark Thrasher"
+      person_id: "74822"
+      chair: null
+    - instrument: "violin"
+      performer: "Mary Rowell"
+      person_id: "76233"
+      chair: null
+    - instrument: "drums"
+      performer: "Paul Davis"
+      person_id: "87543"
+      chair: null
+    - instrument: "bass"
+      performer: "Ray Kilday"
+      person_id: "91552"
+      chair: null
+    - instrument: "trumpet/flugel"
+      performer: "Trevor Neumann"
+      person_id: "106146"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Newsies The Musical
@@ -34,35 +491,58 @@ sources:
 | Previewed from | — |
 | Closed | 2014-08-24 |
 | Performances | unknown |
-| Theatre | Nederlander Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Nederlander Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| A Citizen of New York | Andy Richardson, Ephraim M Sykes, Julie Foldesi, Laurie Veldheer, Ryan Breslin, Tommy Bracco |
-| A Scab | Alex Wong, Jess LeProtto |
+| A Citizen of New York | Tommy Bracco |
+| A Citizen of New York | Ephraim M Sykes |
+| A Citizen of New York | Andy Richardson |
+| A Citizen of New York | Julie Foldesi |
+| A Citizen of New York | Laurie Veldheer |
+| A Citizen of New York | Ryan Breslin |
+| A Scab | Alex Wong |
+| A Scab | Jess LeProtto |
 | Albert | Garett Hawe |
 | Crutchie | Andrew Keenan Bolger |
 | Darcy | Thayne Jasperson |
 | Davey | Ben Fankhauser |
 | Elmer | Evan Kasprzak |
-| Ensemble | Brendon Stimson, Mark Aldrich, Nick Sullivan, Stuart Marland |
+| Ensemble | Stuart Marland |
+| Ensemble | Brendon Stimson |
+| Ensemble | Mark Aldrich |
+| Ensemble | Nick Sullivan |
 | Finch | Aaron J Albano |
 | Governor Roosevelt | Kevin Carolan |
 | Henry | Kyle Coffman |
 | Jack Kelly | Jeremy Jordan |
 | Joseph Pulitzer | John Dossett |
 | Katherine Plumber | Kara Lindsay |
-| Les | Lewis Grosso, Matthew Schechter |
+| Les | Lewis Grosso |
+| Les | Matthew Schechter |
 | Medda Larkin | Capathia Jenkins |
 | Morris Delancey | Mike Faist |
-| Performer | Caitlyn Caughell, Jack Scott, Michael Fatica, Stuart Zagnit |
+| Performer | Stuart Zagnit |
+| Performer | Caitlyn Caughell |
+| Performer | Jack Scott |
+| Performer | Michael Fatica |
 | Specs | Ryan Steele |
 | Stage Manager | John E Brady |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -159,17 +639,33 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Geoffrey Quart |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
-- No performance count recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

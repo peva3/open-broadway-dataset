@@ -1,30 +1,208 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322844"
 title: "Picnic"
 slug: "picnic-1953"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1953-02-19"
-closing_date: "1954-04-10"
-preview_date: null
-performances: 477
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1953-02-19"
+  closing: "1954-04-10"
+counts:
+  previews: null
+  performances: 477
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1953-02-19"
+      end: "1954-04-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Howard Bevans"
+      performer: "Arthur O'Connell"
+      person_id: "7210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosemary Sydney"
+      performer: "Eileen Heckart"
+      person_id: "28759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christine Schoenwalder"
+      performer: "Elizabeth Wilson"
+      person_id: "29809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madge Owens"
+      performer: "Janice Rule"
+      person_id: "53002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Millie Owens"
+      performer: "Kim Stanley"
+      person_id: "63824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bomber"
+      performer: "Morris Miller"
+      person_id: "81875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alan Seymour"
+      performer: "Paul Newman"
+      person_id: "87872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flo Owens"
+      performer: "Peggy Conklin"
+      person_id: "88512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hal Carter"
+      performer: "Ralph Meeker"
+      person_id: "91123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irma Kronkite"
+      performer: "Reta Shaw"
+      person_id: "92282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Potts"
+      performer: "Ruth McDevitt"
+      person_id: "97314"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "direction"
+      role: "assistant director"
+      name: "Marshall Jamison"
+      person_id: "74989"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "costume designer"
+      name: "Mildred Trebor"
+      person_id: "79910"
+  producers: []
+  crew:
+    - role: "production stage manager"
+      name: "Alan Anderson"
+      person_id: "1747"
+    - role: "master electrician"
+      name: "John Davis"
+      person_id: "57236"
+    - role: "stage manager"
+      name: "Scott Jackson"
+      person_id: "98998"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Picnic (play)"
+  url: "https://en.wikipedia.org/wiki/Picnic_%28play%29"
+  pageid: 5647406
+  match_score: 13
+  summary: "Picnic is a 1953 play by William Inge. The play premiered at the Music Box Theatre, Broadway, on 19 February 1953 in a Theatre Guild production, directed by Joshua Logan, which ran for 477 performances.\nThe original cast featured Ralph Meeker, Eileen Heckart, Arthur O'Connell, Janice Rule, Reta Shaw, Kim Stanley and Paul Newman. Inge won the 1953 Pulitzer Prize for Drama for the work, and Logan received a Tony Award for Best Director. The play also won the New York Drama Critics' Circle Award for Best Play of the season.\nPicnic was Paul Newman's Broadway debut. An unknown at the time, Newman campaigned heavily for the leading role of Hal, but director Joshua Logan did not think Newman was physically large enough to convey the lead character's athletic attributes. As a result, Ralph Meeker was given the role of Hal opposite Janice Rule as Madge. Newman played Hal's former college roommate Alan Seymour while understudying the role of Hal. Newman eventually took over the lead role."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Picnic
 
 *Original play · opened 19 February 1953 at the Music Box Theatre, New York*
+
+## Summary
+
+Picnic is a 1953 play by William Inge. The play premiered at the Music Box Theatre, Broadway, on 19 February 1953 in a Theatre Guild production, directed by Joshua Logan, which ran for 477 performances.
+The original cast featured Ralph Meeker, Eileen Heckart, Arthur O'Connell, Janice Rule, Reta Shaw, Kim Stanley and Paul Newman. Inge won the 1953 Pulitzer Prize for Drama for the work, and Logan received a Tony Award for Best Director. The play also won the New York Drama Critics' Circle Award for Best Play of the season.
+Picnic was Paul Newman's Broadway debut. An unknown at the time, Newman campaigned heavily for the leading role of Hal, but director Joshua Logan did not think Newman was physically large enough to convey the lead character's athletic attributes. As a result, Ralph Meeker was given the role of Hal opposite Janice Rule as Madge. Newman played Hal's former college roommate Alan Seymour while understudying the role of Hal. Newman eventually took over the lead role.
 
 ## Run
 
@@ -34,8 +212,14 @@ sources:
 | Previewed from | — |
 | Closed | 1954-04-10 |
 | Performances | 477 |
-| Theatre | Music Box Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +237,15 @@ sources:
 | Millie Owens | Kim Stanley |
 | Rosemary Sydney | Eileen Heckart |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,6 +277,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Alan Anderson |
 | stage manager | Scott Jackson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +291,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Zinn Arthur |
 | theatre owner / operator | Lee Shubert |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Picnic (play)](https://en.wikipedia.org/wiki/Picnic_%28play%29) (CC BY-SA).

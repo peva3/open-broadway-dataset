@@ -1,30 +1,667 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-329976"
 title: "Nice Work If You Can Get It"
 slug: "nice-work-if-you-can-get-it-2012"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "2012-04-24"
-closing_date: "2013-06-15"
-preview_date: null
-performances: 478
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Imperial Theatre"
-  city: "New York"
-  id: "5042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2012-04-24"
+  closing: "2013-06-15"
+counts:
+  previews: null
+  performances: 478
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Imperial Theatre (Broadway)"
+      city: "New York"
+      start: "2012-04-24"
+      end: "2013-06-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Adam Perry"
+      person_id: "814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Codunctor"
+      performer: "Aron Accurso"
+      person_id: "6766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Barrett Martin"
+      person_id: "8494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Cameron Adams"
+      person_id: "14034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flo"
+      performer: "Candice Marie Woods"
+      person_id: "14131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke Mahoney"
+      performer: "Chris Sullivan"
+      person_id: "17776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Clyde Alves"
+      person_id: "19197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Millicent Winter"
+      performer: "Estelle Parsons"
+      person_id: "31796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jason DePinto"
+      person_id: "53115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jeffrey Schecter"
+      person_id: "54345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eileen Evergreen"
+      performer: "Jennifer Laura Thompson"
+      person_id: "54559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jennifer Smith"
+      person_id: "54606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joey Sorge"
+      person_id: "56672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Estonia Dulworth"
+      performer: "Judy Kaye"
+      person_id: "60795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kaitlyn Davidson"
+      person_id: "61703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billie Bendix"
+      performer: "Kelli O'Hara"
+      person_id: "63060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kimberly FaurÃ©"
+      person_id: "63847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kristen Beth Williams"
+      person_id: "64129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy Winter"
+      performer: "Matthew Broderick"
+      person_id: "76668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cookie McGee"
+      performer: "Michael McGrath"
+      person_id: "78970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael X Martin"
+      person_id: "79304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Robert Hartwell"
+      person_id: "94223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeannie Muldoon"
+      performer: "Robyn Hurder"
+      person_id: "95215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Samantha Sturm"
+      person_id: "98257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Barry"
+      performer: "Stanley Wayne Mathis"
+      person_id: "100973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Stephanie Martignetti"
+      person_id: "101155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senator Max Evergreen"
+      performer: "Terry Beaver"
+      person_id: "103517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Vivian Nixon"
+      person_id: "108195"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Bill Elliott"
+      person_id: "11116"
+    - department: "music"
+      role: "music supervisor"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "composer"
+      name: "George Gershwin"
+      person_id: "38779"
+    - department: "music"
+      role: "lyricist"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - department: "direction"
+      role: "director"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "design"
+      role: "sound designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "scenic designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "costume designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+  producers:
+    - role: "producer"
+      name: "Under the Wire"
+      person_id: "106425"
+  crew: []
+  orchestra:
+    - instrument: "producer (chairman, the shubert organization)"
+      performer: "Philip J Smith"
+      person_id: "89752"
+      chair: null
+    - instrument: "producer (president, the shubert organization)"
+      performer: "Robert E Wankel"
+      person_id: "94036"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2012-04-01"
+  last_week: "2013-06-16"
+  weeks: 64
+  total_gross: 51461746
+  total_attendance: 543472
+  total_performances: 478
+  average_ticket: 94.69
+  average_capacity_pct: 74.9
+  best_week: "2012-12-30"
+  best_week_gross: 1265146
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2012-04-01"
+      gross: 504314
+      attendance: 5160
+      capacity_pct: 89.65
+      performances: 0
+    - week: "2012-04-08"
+      gross: 736292
+      attendance: 8066
+      capacity_pct: 80.08
+      performances: 0
+    - week: "2012-04-15"
+      gross: 891064
+      attendance: 9332
+      capacity_pct: 92.64
+      performances: 0
+    - week: "2012-04-22"
+      gross: 929949
+      attendance: 10467
+      capacity_pct: 90.92
+      performances: 0
+    - week: "2012-04-29"
+      gross: 829755
+      attendance: 9557
+      capacity_pct: 94.88
+      performances: 6
+    - week: "2012-05-06"
+      gross: 1022115
+      attendance: 10719
+      capacity_pct: 93.11
+      performances: 8
+    - week: "2012-05-13"
+      gross: 1092937
+      attendance: 10967
+      capacity_pct: 95.27
+      performances: 8
+    - week: "2012-05-20"
+      gross: 1057956
+      attendance: 10304
+      capacity_pct: 89.51
+      performances: 8
+    - week: "2012-05-27"
+      gross: 1005804
+      attendance: 9867
+      capacity_pct: 85.71
+      performances: 8
+    - week: "2012-06-03"
+      gross: 846027
+      attendance: 8244
+      capacity_pct: 71.61
+      performances: 8
+    - week: "2012-06-10"
+      gross: 907652
+      attendance: 9250
+      capacity_pct: 80.35
+      performances: 8
+    - week: "2012-06-17"
+      gross: 930679
+      attendance: 9099
+      capacity_pct: 79.04
+      performances: 8
+    - week: "2012-06-24"
+      gross: 998578
+      attendance: 9515
+      capacity_pct: 82.65
+      performances: 8
+    - week: "2012-07-01"
+      gross: 804816
+      attendance: 7848
+      capacity_pct: 68.17
+      performances: 8
+    - week: "2012-07-08"
+      gross: 732755
+      attendance: 7649
+      capacity_pct: 66.44
+      performances: 8
+    - week: "2012-07-15"
+      gross: 814142
+      attendance: 7982
+      capacity_pct: 69.34
+      performances: 8
+    - week: "2012-07-22"
+      gross: 767559
+      attendance: 7567
+      capacity_pct: 65.73
+      performances: 8
+    - week: "2012-07-29"
+      gross: 799077
+      attendance: 7959
+      capacity_pct: 69.14
+      performances: 8
+    - week: "2012-08-05"
+      gross: 767075
+      attendance: 7860
+      capacity_pct: 68.28
+      performances: 8
+    - week: "2012-08-12"
+      gross: 809320
+      attendance: 8122
+      capacity_pct: 70.55
+      performances: 8
+    - week: "2012-08-19"
+      gross: 744376
+      attendance: 7483
+      capacity_pct: 65.0
+      performances: 8
+    - week: "2012-08-26"
+      gross: 502446
+      attendance: 5837
+      capacity_pct: 50.7
+      performances: 8
+    - week: "2012-09-02"
+      gross: 896413
+      attendance: 8836
+      capacity_pct: 76.75
+      performances: 8
+    - week: "2012-09-09"
+      gross: 878834
+      attendance: 9307
+      capacity_pct: 80.85
+      performances: 8
+    - week: "2012-09-16"
+      gross: 930380
+      attendance: 10087
+      capacity_pct: 87.62
+      performances: 8
+    - week: "2012-09-23"
+      gross: 902213
+      attendance: 9252
+      capacity_pct: 80.37
+      performances: 8
+    - week: "2012-09-30"
+      gross: 969674
+      attendance: 9804
+      capacity_pct: 85.16
+      performances: 8
+    - week: "2012-10-07"
+      gross: 1093515
+      attendance: 10851
+      capacity_pct: 94.26
+      performances: 8
+    - week: "2012-10-14"
+      gross: 1076731
+      attendance: 10435
+      capacity_pct: 90.64
+      performances: 8
+    - week: "2012-10-21"
+      gross: 1105092
+      attendance: 10762
+      capacity_pct: 93.49
+      performances: 8
+    - week: "2012-10-28"
+      gross: 984485
+      attendance: 9919
+      capacity_pct: 86.16
+      performances: 8
+    - week: "2012-11-04"
+      gross: 445632
+      attendance: 4945
+      capacity_pct: 49.09
+      performances: 7
+    - week: "2012-11-11"
+      gross: 736134
+      attendance: 7611
+      capacity_pct: 66.11
+      performances: 8
+    - week: "2012-11-18"
+      gross: 821857
+      attendance: 8507
+      capacity_pct: 73.9
+      performances: 8
+    - week: "2012-11-25"
+      gross: 877412
+      attendance: 8733
+      capacity_pct: 75.86
+      performances: 8
+    - week: "2012-12-02"
+      gross: 897600
+      attendance: 8408
+      capacity_pct: 73.04
+      performances: 8
+    - week: "2012-12-09"
+      gross: 1064228
+      attendance: 9735
+      capacity_pct: 84.56
+      performances: 8
+    - week: "2012-12-16"
+      gross: 910619
+      attendance: 8747
+      capacity_pct: 75.98
+      performances: 8
+    - week: "2012-12-23"
+      gross: 720127
+      attendance: 7216
+      capacity_pct: 62.68
+      performances: 8
+    - week: "2012-12-30"
+      gross: 1265146
+      attendance: 11231
+      capacity_pct: 86.72
+      performances: 9
+    - week: "2013-01-06"
+      gross: 796705
+      attendance: 8779
+      capacity_pct: 76.26
+      performances: 8
+    - week: "2013-01-13"
+      gross: 679850
+      attendance: 7640
+      capacity_pct: 66.37
+      performances: 8
+    - week: "2013-01-20"
+      gross: 757128
+      attendance: 7764
+      capacity_pct: 67.44
+      performances: 8
+    - week: "2013-01-27"
+      gross: 725287
+      attendance: 8280
+      capacity_pct: 71.92
+      performances: 8
+    - week: "2013-02-03"
+      gross: 656108
+      attendance: 7914
+      capacity_pct: 68.75
+      performances: 8
+    - week: "2013-02-10"
+      gross: 518472
+      attendance: 6225
+      capacity_pct: 54.07
+      performances: 8
+    - week: "2013-02-17"
+      gross: 804242
+      attendance: 8248
+      capacity_pct: 71.65
+      performances: 8
+    - week: "2013-02-24"
+      gross: 699893
+      attendance: 7800
+      capacity_pct: 67.76
+      performances: 8
+    - week: "2013-03-03"
+      gross: 634182
+      attendance: 7555
+      capacity_pct: 65.63
+      performances: 8
+    - week: "2013-03-10"
+      gross: 636493
+      attendance: 7321
+      capacity_pct: 63.59
+      performances: 8
+    - week: "2013-03-17"
+      gross: 650966
+      attendance: 8287
+      capacity_pct: 71.99
+      performances: 8
+    - week: "2013-03-24"
+      gross: 658957
+      attendance: 7659
+      capacity_pct: 66.53
+      performances: 8
+    - week: "2013-03-31"
+      gross: 905621
+      attendance: 10424
+      capacity_pct: 90.55
+      performances: 8
+    - week: "2013-04-07"
+      gross: 771078
+      attendance: 9128
+      capacity_pct: 79.29
+      performances: 8
+    - week: "2013-04-14"
+      gross: 622192
+      attendance: 6939
+      capacity_pct: 60.28
+      performances: 8
+    - week: "2013-04-21"
+      gross: 597888
+      attendance: 7037
+      capacity_pct: 61.13
+      performances: 8
+    - week: "2013-04-28"
+      gross: 583867
+      attendance: 6627
+      capacity_pct: 57.57
+      performances: 8
+    - week: "2013-05-05"
+      gross: 568037
+      attendance: 6957
+      capacity_pct: 60.43
+      performances: 8
+    - week: "2013-05-12"
+      gross: 644906
+      attendance: 7828
+      capacity_pct: 68.0
+      performances: 8
+    - week: "2013-05-19"
+      gross: 760202
+      attendance: 8975
+      capacity_pct: 77.96
+      performances: 8
+    - week: "2013-05-26"
+      gross: 775554
+      attendance: 9141
+      capacity_pct: 79.4
+      performances: 8
+    - week: "2013-06-02"
+      gross: 612008
+      attendance: 7497
+      capacity_pct: 65.12
+      performances: 8
+    - week: "2013-06-09"
+      gross: 591160
+      attendance: 7291
+      capacity_pct: 63.33
+      performances: 8
+    - week: "2013-06-16"
+      gross: 740170
+      attendance: 8916
+      capacity_pct: 77.45
+      performances: 8
+wikipedia:
+  title: "Nice Work If You Can Get It (musical)"
+  url: "https://en.wikipedia.org/wiki/Nice_Work_If_You_Can_Get_It_%28musical%29"
+  pageid: 17297121
+  match_score: 13
+  summary: "Nice Work If You Can Get It is a musical featuring songs by George and Ira Gershwin, with a book written by Joe DiPietro, and based on material by Guy Bolton and P. G. Wodehouse. Nice Work premiered on Broadway in April 2012."
+  plot: "Act I\nIt's 1927, in the midst of a riotous bachelor party for the oft-married Jimmy Winter (\"Sweet and Lowdown\"). Outside, a trio of bootleggers – Cookie, Billie and Duke – are trying to figure out where to hide the 400 cases of gin they have stashed on their boat. As a stranger approaches, Duke and Cookie rush off. A drunken Jimmy staggers and comes across the pants-wearing Billie and is immediately smitten. He explains his plight – he must marry someone respectable or his mother will disinherit him, so he's marrying someone he doesn't truly love. Billie isn't all that interested in his tale of woe, until he reveals that he has a huge Long Island beach house that he never uses, so she swipes his wallet to discover the address. Jimmy assumes Billie is falling for him, but Billie insists that love is for suckers. Jimmy vehemently disagrees (\"Nice Work If You Can Get It\"). Jimmy passes out, and Billie focuses on this interesting man unconscious on the ground before her (\"Nice Work If You Can Get It - Reprise\"). Cookie and Duke rush back on, and Billie tells them that she found a place to store their bootleg – a Long Island beach house. A police whistle pierces the air, and the bootleggers scatter. Senator Max Evergreen and Chief Berry enter, along with Duchess Estonia Dulworth, who has brought along her Vice Squad and vows to rid society of its greatest evil (\"Demon Rum\").\nThe next morning, Billie, Cookie and Duke have stored their 400 cases of gin in the cellar of Jimmy's ritzy beach house. Eileen Evergreen, the finest interpreter of modern dance in the world, enters with Jimmy. They were married that morning, and they are on their honeymoon, though Eileen has yet to allow Jimmy to touch her. Cookie, disguised as a butler, enters and they naturally assume he's their servant. They send him off, and Eileen tells Jimmy that she's ready for the honeymoon shenanigans to begin – as soon as she takes a bath. She exits into the house as Billie enters, stunned to see Jimmy. Jimmy has no memory of meeting her last night, and as Jimmy flirts with her, Billie confesses that she's never been kissed. Strictly for educational purposes, Jimmy kisses Billie, and she realizes what she's been missing (\"Someone to Watch Over Me\").\nFour and a half hours later, Eileen is still bathing (\"Delishious\"). In the ritzy living room, Cookie and Billie devise a plan for Billie to distract Jimmy from the 400 cases of gin in his cellar. Billie runs off as Jimmy enters, followed by a gaggle of chorus girls who invite him for a group swim, which Jimmy almost accepts (\"I've Got to be There\"). Eileen enters with a flourish, and just as she is about to let Jimmy touch her, he receives a telegram revealing that his last wife has refused to sign the annulment, and an irate Eileen storms off to get her father. That night in Jimmy's ritzy bedroom, Billie breaks in and tries to seduce him, badly (\"Treat Me Rough\"). Chief Berry, who has been pursuing Billie, barges in to arrest her. But Jimmy convinces him that Billie is actually his newest wife (\"Let's Call the Whole Thing Off\") and Billie and Jimmy are forced to spend the whole night together in his bedroom.\nThe next morning, Jeannie, a happy-go-lucky chorus girl, comes upon Duke, a lug from New Jersey, and mistakes him for an actual English Duke. Duke, who is perpetually nervous around women, tries to escape, but Jeannie does everything in her power to  get him to notice her (\"Do it Again\").\nIn the ritzy living room, Jimmy and Billie realize that they are hopelessly in love (\"'S Wonderful\") But Eileen returns with her father – the ultra-conservative Senator Evergreen – and her aunt – the Duchess  Estonia Dulworth – to demand that Jimmy and Eileen have a legal wedding. Jimmy has no choice but to marry Eileen, and Billie pretends to be a cockney maid so she can stick around and guard the bootleg. As Eileen beelines towards the cellar to get the wedding china, Jimmy and Cookie frantically distract the wedding party away …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No stage crew recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Nice Work If You Can Get It
 
 *Original musical · opened 24 April 2012 at the Imperial Theatre (Broadway), New York*
+
+## Summary
+
+Nice Work If You Can Get It is a musical featuring songs by George and Ira Gershwin, with a book written by Joe DiPietro, and based on material by Guy Bolton and P. G. Wodehouse. Nice Work premiered on Broadway in April 2012.
 
 ## Run
 
@@ -34,8 +671,14 @@ sources:
 | Previewed from | — |
 | Closed | 2013-06-15 |
 | Performances | 478 |
-| Theatre | Imperial Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Imperial Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,10 +695,29 @@ sources:
 | Jeannie Muldoon | Robyn Hurder |
 | Jimmy Winter | Matthew Broderick |
 | Millicent Winter | Estelle Parsons |
-| Performer | Adam Perry, Barrett Martin, Cameron Adams, Clyde Alves, Jason DePinto, Jeffrey Schecter, Jennifer Smith, Joey Sorge, Kaitlyn Davidson, Kimberly FaurÃ©, Kristen Beth Williams, Michael X Martin, Robert Hartwell, Samantha Sturm, Stephanie Martignetti, Vivian Nixon |
+| Performer | Stephanie Martignetti |
+| Performer | Vivian Nixon |
+| Performer | Cameron Adams |
+| Performer | Clyde Alves |
+| Performer | Jason DePinto |
+| Performer | Jeffrey Schecter |
+| Performer | Jennifer Smith |
+| Performer | Joey Sorge |
+| Performer | Kaitlyn Davidson |
+| Performer | Kimberly FaurÃ© |
+| Performer | Kristen Beth Williams |
+| Performer | Michael X Martin |
+| Performer | Adam Perry |
+| Performer | Barrett Martin |
+| Performer | Robert Hartwell |
+| Performer | Samantha Sturm |
 | Senator Max Evergreen | Terry Beaver |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -88,6 +750,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general manager | Ltd. 101 Productions |
 | producer | Under the Wire |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
 ## Orchestra
 
 | Role | Person |
@@ -101,17 +767,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | bookwriter | Joe DiPietro |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 64 |
+| First report | 2012-04-01 |
+| Last report | 2013-06-16 |
+| Total gross | $51,461,746 |
+| Paid attendance | 543,472 |
+| Reported performances | 478 |
+| Average ticket | $94.69 |
+| Average capacity | 74.9% |
+| Best week | 2012-12-30 · $1,265,146 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act I
+It's 1927, in the midst of a riotous bachelor party for the oft-married Jimmy Winter ("Sweet and Lowdown"). Outside, a trio of bootleggers – Cookie, Billie and Duke – are trying to figure out where to hide the 400 cases of gin they have stashed on their boat. As a stranger approaches, Duke and Cookie rush off. A drunken Jimmy staggers and comes across the pants-wearing Billie and is immediately smitten. He explains his plight – he must marry someone respectable or his mother will disinherit him, so he's marrying someone he doesn't truly love. Billie isn't all that interested in his tale of woe, until he reveals that he has a huge Long Island beach house that he never uses, so she swipes his wallet to discover the address. Jimmy assumes Billie is falling for him, but Billie insists that love is for suckers. Jimmy vehemently disagrees ("Nice Work If You Can Get It"). Jimmy passes out, and Billie focuses on this interesting man unconscious on the ground before her ("Nice Work If You Can Get It - Reprise"). Cookie and Duke rush back on, and Billie tells them that she found a place to store their bootleg – a Long Island beach house. A police whistle pierces the air, and the bootleggers scatter. Senator Max Evergreen and Chief Berry enter, along with Duchess Estonia Dulworth, who has brought along her Vice Squad and vows to rid society of its greatest evil ("Demon Rum").
+The next morning, Billie, Cookie and Duke have stored their 400 cases of gin in the cellar of Jimmy's ritzy beach house. Eileen Evergreen, the finest interpreter of modern dance in the world, enters with Jimmy. They were married that morning, and they are on their honeymoon, though Eileen has yet to allow Jimmy to touch her. Cookie, disguised as a butler, enters and they naturally assume he's their servant. They send him off, and Eileen tells Jimmy that she's ready for the honeymoon shenanigans to begin – as soon as she takes a bath. She exits into the house as Billie enters, stunned to see Jimmy. Jimmy has no memory of meeting her last night, and as Jimmy flirts with her, Billie confesses that she's never been kissed. Strictly for educational purposes, Jimmy kisses Billie, and she realizes what she's been missing ("Someone to Watch Over Me").
+Four and a half hours later, Eileen is still bathing ("Delishious"). In the ritzy living room, Cookie and Billie devise a plan for Billie to distract Jimmy from the 400 cases of gin in his cellar. Billie runs off as Jimmy enters, followed by a gaggle of chorus girls who invite him for a group swim, which Jimmy almost accepts ("I've Got to be There"). Eileen enters with a flourish, and just as she is about to let Jimmy touch her, he receives a telegram revealing that his last wife has refused to sign the annulment, and an irate Eileen storms off to get her father. That night in Jimmy's ritzy bedroom, Billie breaks in and tries to seduce him, badly ("Treat Me Rough"). Chief Berry, who has been pursuing Billie, barges in to arrest her. But Jimmy convinces him that Billie is actually his newest wife ("Let's Call the Whole Thing Off") and Billie and Jimmy are forced to spend the whole night together in his bedroom.
+The next morning, Jeannie, a happy-go-lucky chorus girl, comes upon Duke, a lug from New Jersey, and mistakes him for an actual English Duke. Duke, who is perpetually nervous around women, tries to escape, but Jeannie does everything in her power to  get him to notice her ("Do it Again").
+In the ritzy living room, Jimmy and Billie realize that they are hopelessly in love ("'S Wonderful") But Eileen returns with her father – the ultra-conservative Senator Evergreen – and her aunt – the Duchess  Estonia Dulworth – to demand that Jimmy and Eileen have a legal wedding. Jimmy has no choice but to marry Eileen, and Billie pretends to be a cockney maid so she can stick around and guard the bootleg. As Eileen beelines towards the cellar to get the wedding china, Jimmy and Cookie frantically distract the wedding party away …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Nice Work If You Can Get It (musical)](https://en.wikipedia.org/wiki/Nice_Work_If_You_Can_Get_It_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,621 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2419"
 title: "Star and Garter"
 slug: "star-and-garter-1942"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1942-06-24"
-closing_date: "1943-12-04"
-preview_date: null
-performances: 609
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1942-06-24"
+  closing: "1943-12-04"
+counts:
+  previews: null
+  performances: 609
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1942-06-24"
+      end: "1943-12-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Third Premier Dancer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Night"
+      performer: "Adele Jergens"
+      person_id: "1004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Adele Jurgens"
+      person_id: "1007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Andrea Mann"
+      person_id: "4591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Barber"
+      performer: "Arty Conroy"
+      person_id: "7439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Audrey Westphal"
+      person_id: "7657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Betty Lee"
+      person_id: "10690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Billy Skipper Jr."
+      person_id: "11617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew"
+      performer: "Bobby Clark"
+      person_id: "12259"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Carol Deis"
+      person_id: "14703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Turkish Oomph\" Singer"
+      performer: "Carrie Finnell"
+      person_id: "15103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Charlotte Lorraine"
+      person_id: "17343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Night"
+      performer: "Cynthia Cavanaugh"
+      person_id: "20189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gangster"
+      performer: "Dave Jones"
+      person_id: "21411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy Bigby"
+      person_id: "24880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Night"
+      performer: "Elnora Hayes"
+      person_id: "30187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Council for the Defense"
+      performer: "Eppy Pearson"
+      person_id: "31086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"I Don't Get It\" Dancer"
+      performer: "Estelle Sloan"
+      person_id: "31811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Frances Hammond"
+      person_id: "34652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Frank Hubert"
+      person_id: "35584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"The Girl on the Police Gazette\" Singer"
+      performer: "Frank Price"
+      person_id: "35864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Clap Your Hands\" Singer"
+      performer: "Georgia Sothern"
+      person_id: "39756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Georgia Southern"
+      person_id: "39757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Girl"
+      performer: "Geraldine Hudson"
+      person_id: "39988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Biff"
+      performer: "Gil Maison"
+      person_id: "40442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Sultan"
+      performer: "Glenn Marlin"
+      person_id: "40978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Gloria Anderson"
+      person_id: "41018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Girl on the Police Gazette"
+      performer: "Gypsy Rose Lee"
+      person_id: "42489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Helen McCartney"
+      person_id: "45431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Helen Price"
+      person_id: "45528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Night"
+      performer: "Helene Hudson"
+      person_id: "45801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Iris Marshall"
+      person_id: "48623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Janice Wallace"
+      person_id: "53008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jean Hubert"
+      person_id: "53599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Jo Ann Flanagan"
+      person_id: "55739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dangerous Dan McGraw"
+      performer: "Joe Lyons"
+      person_id: "56391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Girl"
+      performer: "Juanita Rios"
+      person_id: "60627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "June MacLaren"
+      person_id: "61460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "June Powers"
+      person_id: "61488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "June Sitarr"
+      person_id: "61505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kate Frederick"
+      person_id: "62035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Premiere Danseuse"
+      performer: "Kate Friedlich"
+      person_id: "62036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Bumpe"
+      performer: "La Verne Lupton"
+      person_id: "64458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lipman Dukat"
+      person_id: "67946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Lorraine Latham"
+      person_id: "68742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Night"
+      performer: "Lynn Powers"
+      person_id: "70463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Margaret Kayes"
+      person_id: "72489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"I Don't Get It\" Singer"
+      performer: "Marjorie Knapp"
+      person_id: "74426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Mary Lawrence"
+      person_id: "75977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael Lamberti"
+      person_id: "78872"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Mimi Berry"
+      person_id: "80167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Nina Dean"
+      person_id: "84912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Norma Richter"
+      person_id: "85330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The \"Ragtime\" Kid"
+      performer: "Pat Harrington"
+      person_id: "86803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Puddy Smith"
+      person_id: "90473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ray Hudson"
+      person_id: "91541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Richard Finney"
+      person_id: "92717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "District Attorney"
+      performer: "Richard Rober"
+      person_id: "93091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Premier Dancer"
+      performer: "Ricky Riccardi"
+      person_id: "93383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Lenn"
+      person_id: "94407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Ruth Josephs"
+      person_id: "97244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Ruthe Reid"
+      person_id: "97507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Sunny Wright"
+      person_id: "102004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Terry Lasky"
+      person_id: "103563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Victoria Schools"
+      person_id: "107313"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Virginia Howe"
+      person_id: "107904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "William Marel"
+      person_id: "111123"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Doris Tauber"
+      person_id: "24760"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Ray Sinatra"
+      person_id: "91624"
+    - department: "music"
+      role: "lyricist"
+      name: "Sis Willner"
+      person_id: "100359"
+    - department: "direction"
+      role: "choreographer"
+      name: "Al White Jr."
+      person_id: "1709"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "scenic designer"
+      name: "Harry Horner"
+      person_id: "44060"
+    - department: "design"
+      role: "costume designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+  producers:
+    - role: "producer"
+      name: "Michael Todd"
+      person_id: "79229"
+  crew:
+    - role: "assistant stage manager"
+      name: "David Jones"
+      person_id: "21893"
+    - role: "general stage manager"
+      name: "Frank Hall"
+      person_id: "35527"
+  orchestra:
+    - instrument: "assistant to mr. horner"
+      performer: "Karl Kent"
+      person_id: "61901"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Star and Garter"
+  url: "https://en.wikipedia.org/wiki/Star_and_Garter"
+  pageid: 82964663
+  match_score: 6
+  summary: "Star and Garter may refer to:\n\nRoyal Star & Garter, a charitable trust in Richmond, London\nRoyal Star and Garter Home, Richmond, a former home for ex-servicemen run by the charity\nStar and Garter Hotel, Richmond, a former hotel on the same site\nStar and Garter (musical), a 1942 American musical revue\nStar and Garter, Manchester, a listed pub in Greater Manchester, England\nStar and Garter, Stockport, a listed pub in Greater Manchester, England\nStar and Garter, a burlesque theatre opened in 1908 in Chicago by the Columbia Amusement Company"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Star and Garter
 
 *Original revue · opened 24 June 1942 at the Music Box Theatre, New York*
+
+## Summary
+
+Star and Garter may refer to:
+
+Royal Star & Garter, a charitable trust in Richmond, London
+Royal Star and Garter Home, Richmond, a former home for ex-servicemen run by the charity
+Star and Garter Hotel, Richmond, a former hotel on the same site
+Star and Garter (musical), a 1942 American musical revue
+Star and Garter, Manchester, a listed pub in Greater Manchester, England
+Star and Garter, Stockport, a listed pub in Greater Manchester, England
+Star and Garter, a burlesque theatre opened in 1908 in Chicago by the Columbia Amusement Company
 
 ## Run
 
@@ -34,8 +625,14 @@ sources:
 | Previewed from | — |
 | Closed | 1943-12-04 |
 | Performances | 609 |
-| Theatre | Music Box Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,23 +649,68 @@ sources:
 | Andrew | Bobby Clark |
 | Biff | Gil Maison |
 | Council for the Defense | Eppy Pearson |
-| Dancing Girl | Betty Lee, Charlotte Lorraine, Frances Hammond, Gloria Anderson, Janice Wallace, Jo Ann Flanagan, June MacLaren, June Powers, Lorraine Latham, Margaret Kayes, Mimi Berry, Norma Richter, Puddy Smith, Ruthe Reid, Sunny Wright, Terry Lasky, Virginia Howe |
+| Dancing Girl | Sunny Wright |
+| Dancing Girl | Terry Lasky |
+| Dancing Girl | Betty Lee |
+| Dancing Girl | Virginia Howe |
+| Dancing Girl | Charlotte Lorraine |
+| Dancing Girl | Frances Hammond |
+| Dancing Girl | Gloria Anderson |
+| Dancing Girl | Janice Wallace |
+| Dancing Girl | Jo Ann Flanagan |
+| Dancing Girl | June MacLaren |
+| Dancing Girl | June Powers |
+| Dancing Girl | Lorraine Latham |
+| Dancing Girl | Margaret Kayes |
+| Dancing Girl | Mimi Berry |
+| Dancing Girl | Norma Richter |
+| Dancing Girl | Puddy Smith |
+| Dancing Girl | Ruthe Reid |
 | Dangerous Dan McGraw | Joe Lyons |
 | District Attorney | Richard Rober |
 | Gangster | Dave Jones |
 | La Bumpe | La Verne Lupton |
-| Lady of the Night | Adele Jergens, Cynthia Cavanaugh, Elnora Hayes, Helene Hudson, Lynn Powers |
-| Performer | Billy Skipper Jr., Dorothy Bigby, Frank Hubert, Georgia Southern, Jean Hubert, Kate Frederick, Michael Lamberti, Ray Hudson, Victoria Schools |
+| Lady of the Night | Adele Jergens |
+| Lady of the Night | Cynthia Cavanaugh |
+| Lady of the Night | Elnora Hayes |
+| Lady of the Night | Helene Hudson |
+| Lady of the Night | Lynn Powers |
+| Performer | Victoria Schools |
+| Performer | Billy Skipper Jr. |
+| Performer | Dorothy Bigby |
+| Performer | Frank Hubert |
+| Performer | Georgia Southern |
+| Performer | Jean Hubert |
+| Performer | Kate Frederick |
+| Performer | Michael Lamberti |
+| Performer | Ray Hudson |
 | Premier Dancer | Ricky Riccardi |
 | Premiere Danseuse | Kate Friedlich |
-| Show Girl | Adele Jurgens, Andrea Mann, Audrey Westphal, Iris Marshall, June Sitarr, Mary Lawrence, Ruth Josephs |
-| Singer | Carol Deis, Helen McCartney, Helen Price, Lipman Dukat, Nina Dean, Richard Finney, Robert Lenn, William Marel |
+| Show Girl | Adele Jurgens |
+| Show Girl | Andrea Mann |
+| Show Girl | Iris Marshall |
+| Show Girl | June Sitarr |
+| Show Girl | Mary Lawrence |
+| Show Girl | Audrey Westphal |
+| Show Girl | Ruth Josephs |
+| Singer | William Marel |
+| Singer | Carol Deis |
+| Singer | Helen McCartney |
+| Singer | Helen Price |
+| Singer | Lipman Dukat |
+| Singer | Nina Dean |
+| Singer | Richard Finney |
+| Singer | Robert Lenn |
 | The "Ragtime" Kid | Pat Harrington |
 | The Girl on the Police Gazette | Gypsy Rose Lee |
 | The Sultan | Glenn Marlin |
 | Third Premier Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -121,16 +763,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to miss sharaff | Brion Gysin |
 | assistant to mr. todd | Sammy Lambert |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Star and Garter](https://en.wikipedia.org/wiki/Star_and_Garter) (CC BY-SA).

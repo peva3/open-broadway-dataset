@@ -1,30 +1,402 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323529"
 title: "Much Ado About Nothing"
 slug: "much-ado-about-nothing-1972"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1972-11-11"
-closing_date: "1973-02-11"
-preview_date: null
-performances: 136
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Winter Garden Theatre"
-  city: "New York"
-  id: "7070"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1972-11-11"
+  closing: "1973-02-11"
+counts:
+  previews: null
+  performances: 136
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Winter Garden Theatre (Broadway)"
+      city: "New York"
+      start: "1972-11-11"
+      end: "1973-02-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dogberry"
+      performer: "Albert Quinton"
+      person_id: "2201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hero"
+      performer: "April Shawhan"
+      person_id: "6422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antonio"
+      performer: "Arny Freeman"
+      person_id: "6764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Barbara Rubenstein"
+      person_id: "8371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dogberry"
+      performer: "Barnard Hughes"
+      person_id: "8451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ursula"
+      performer: "Bette Henritze"
+      person_id: "10418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Cathy Greene"
+      person_id: "15520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messenger"
+      performer: "Charles Bartlett"
+      person_id: "15956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Watch"
+      performer: "David Lenthall"
+      person_id: "21980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Pedro"
+      performer: "Douglass Watson"
+      person_id: "25774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Borachio"
+      performer: "Frederick Coffin"
+      person_id: "36893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Watch"
+      performer: "George Gugleotti"
+      person_id: "38824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Claudio of Florence"
+      performer: "Glenn Walken"
+      person_id: "41005"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conrade"
+      performer: "Jack Gianino"
+      person_id: "50267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Watch"
+      performer: "James McGill"
+      person_id: "51894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret"
+      performer: "Jeanne Hepple"
+      person_id: "53984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don John"
+      performer: "Jerry Mayer"
+      person_id: "54985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Joan Jaffe"
+      person_id: "55937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beatrice"
+      performer: "Kathleen Widdoes"
+      person_id: "62566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Leland Schwantes"
+      person_id: "65894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Lindsay Crouse"
+      person_id: "67849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leonato"
+      performer: "Mark Hammer"
+      person_id: "74649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Balthasar"
+      performer: "Marshall Efron"
+      person_id: "74980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Pedro"
+      performer: "Maury Cooper"
+      person_id: "77272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Watch"
+      performer: "Richard Casper"
+      person_id: "92585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Richard Schneider"
+      person_id: "93126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Rosamond Lynn"
+      person_id: "96007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Signior Benedick of Padua"
+      performer: "Sam Waterston"
+      person_id: "98226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friar Francis"
+      performer: "Tom McDermott"
+      person_id: "105505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Verges"
+      performer: "Will Mackenzie"
+      person_id: "110003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "William Robertson"
+      person_id: "111400"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical supervisor"
+      name: "John Morris"
+      person_id: "58197"
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Peter Link"
+      person_id: "89299"
+    - department: "music"
+      role: "conductor"
+      name: "Peter Phillips"
+      person_id: "89381"
+    - department: "direction"
+      role: "director"
+      name: "A J Antoon"
+      person_id: "229"
+    - department: "direction"
+      role: "choreographer"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "technical director"
+      name: "Mervyn Haines Jr."
+      person_id: "78318"
+    - department: "design"
+      role: "sound designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "costume designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "assistant to the producer"
+      name: "Gail Merrifield"
+      person_id: "37529"
+    - role: "assistant to the associate producer"
+      name: "Mary Goldberg"
+      person_id: "75810"
+  crew:
+    - role: "production manager"
+      name: "Andrew Mihok"
+      person_id: "4766"
+    - role: "assistant stage manager"
+      name: "Dan Sedgwick"
+      person_id: "20744"
+    - role: "production stage manager"
+      name: "David Eidenberg"
+      person_id: "21696"
+    - role: "stage manager"
+      name: "Tom Gardner"
+      person_id: "105398"
+  orchestra:
+    - instrument: "clarinet"
+      performer: "Aaron Sachs"
+      person_id: "500"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Charles Lewis"
+      person_id: "16645"
+      chair: null
+    - instrument: "drums"
+      performer: "Jimmie Young"
+      person_id: "55632"
+      chair: null
+    - instrument: "banjo"
+      performer: "Lenny Pogen"
+      person_id: "65980"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Much Ado About Nothing"
+  url: "https://en.wikipedia.org/wiki/Much_Ado_About_Nothing"
+  pageid: 8781048
+  match_score: 4
+  summary: "Much Ado About Nothing is a comedy by William Shakespeare thought to have been written in 1598 and 1599. The play was included in the First Folio, published in 1623.\nThe play is set in Messina and revolves around two romantic pairings that emerge when a group of soldiers arrive in the town. The first, between Claudio and Hero, is nearly scuppered by the accusations of the villain, Don John. The second, between Claudio's friend Benedick and Hero's cousin Beatrice, takes centre stage as the play continues, with both characters' wit and banter providing much of the humour.\nThrough \"noting\" (sounding like \"nothing\" and meaning gossip, rumour, overhearing), Benedick and Beatrice are tricked into confessing their love for each other, and Claudio is tricked into believing that Hero is not a maiden (virgin). The title's play on words references the secrets and trickery that form the backbone of the play's comedy, intrigue, and action."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Much Ado About Nothing
 
 *Revival play · opened 11 November 1972 at the Winter Garden Theatre (Broadway), New York*
+
+## Summary
+
+Much Ado About Nothing is a comedy by William Shakespeare thought to have been written in 1598 and 1599. The play was included in the First Folio, published in 1623.
+The play is set in Messina and revolves around two romantic pairings that emerge when a group of soldiers arrive in the town. The first, between Claudio and Hero, is nearly scuppered by the accusations of the villain, Don John. The second, between Claudio's friend Benedick and Hero's cousin Beatrice, takes centre stage as the play continues, with both characters' wit and banter providing much of the humour.
+Through "noting" (sounding like "nothing" and meaning gossip, rumour, overhearing), Benedick and Beatrice are tricked into confessing their love for each other, and Claudio is tricked into believing that Hero is not a maiden (virgin). The title's play on words references the secrets and trickery that form the backbone of the play's comedy, intrigue, and action.
 
 ## Run
 
@@ -34,8 +406,14 @@ sources:
 | Previewed from | — |
 | Closed | 1973-02-11 |
 | Performances | 136 |
-| Theatre | Winter Garden Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Winter Garden Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,24 +425,37 @@ sources:
 | Borachio | Frederick Coffin |
 | Conrade | Jack Gianino |
 | Count Claudio of Florence | Glenn Walken |
-| Dogberry | Albert Quinton, Barnard Hughes |
+| Dogberry | Albert Quinton |
+| Dogberry | Barnard Hughes |
 | Don John | Jerry Mayer |
-| Don Pedro | Douglass Watson, Maury Cooper |
+| Don Pedro | Douglass Watson |
+| Don Pedro | Maury Cooper |
 | First Watch | George Gugleotti |
 | Friar Francis | Tom McDermott |
 | Hero | April Shawhan |
 | Leonato | Mark Hammer |
 | Margaret | Jeanne Hepple |
 | Messenger | Charles Bartlett |
-| Other Watch | James McGill, Richard Casper |
+| Other Watch | James McGill |
+| Other Watch | Richard Casper |
 | Second Watch | David Lenthall |
 | Servant | William Robertson |
 | Signior Benedick of Padua | Sam Waterston |
-| Townsperson | Barbara Rubenstein, Cathy Greene, Joan Jaffe, Leland Schwantes, Lindsay Crouse, Richard Schneider, Rosamond Lynn |
+| Townsperson | Cathy Greene |
+| Townsperson | Joan Jaffe |
+| Townsperson | Leland Schwantes |
+| Townsperson | Lindsay Crouse |
+| Townsperson | Barbara Rubenstein |
+| Townsperson | Richard Schneider |
+| Townsperson | Rosamond Lynn |
 | Ursula | Bette Henritze |
 | Verges | Will Mackenzie |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -136,16 +527,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production associate | Meir Zvi Ribalow |
 | production photographer | George E Joseph |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Much Ado About Nothing](https://en.wikipedia.org/wiki/Much_Ado_About_Nothing) (CC BY-SA).

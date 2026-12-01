@@ -1,30 +1,446 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323670"
 title: "The Life and Adventures of Nicholas Nickleby"
 slug: "the-life-and-adventures-of-nicholas-nickleby-1986"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1986-08-24"
-closing_date: "1986-10-12"
-preview_date: null
-performances: 29
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1986-08-24"
+  closing: "1986-10-12"
+counts:
+  previews: null
+  performances: 29
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1986-08-24"
+      end: "1986-10-12"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Arthur Gride"
+      performer: "Alan David"
+      person_id: "1797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stable Boy"
+      performer: "Alan Gill"
+      person_id: "1825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tilda Price"
+      performer: "Alison Rose"
+      person_id: "3606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Bane"
+      performer: "Allan Hendrick"
+      person_id: "3677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bolder"
+      performer: "Bryan Torfeh"
+      person_id: "13317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Caroline Ryder"
+      person_id: "14960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Browdie"
+      performer: "Clive Wood"
+      person_id: "19192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Colin Campbell"
+      person_id: "19301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newman Noggs"
+      performer: "David Collings"
+      person_id: "21628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Wagstaff"
+      performer: "David Delve"
+      person_id: "21667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate Nickleby"
+      performer: "DeNica Fairman"
+      person_id: "22534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milliner"
+      performer: "Eve Pearce"
+      person_id: "32777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Nickleby"
+      performer: "Frances Cuka"
+      person_id: "34583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brooker"
+      performer: "George Raistrick"
+      person_id: "39287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Matthew Pupker"
+      performer: "Hubert Rees"
+      person_id: "47618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Married Woman"
+      performer: "Ian East"
+      person_id: "47910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milliner"
+      performer: "Jane Carr"
+      person_id: "52504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Woman"
+      performer: "Jane Whittenshaw"
+      person_id: "52804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coates"
+      performer: "Jimmy Gardner"
+      person_id: "55659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "William"
+      performer: "Jimmy Yuill"
+      person_id: "55723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph Nickleby"
+      performer: "John Carlisle"
+      person_id: "57079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Smike"
+      performer: "John Lynch"
+      person_id: "58011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Bravassa"
+      performer: "Karen Archer"
+      person_id: "61755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waitress"
+      performer: "Karen Lancaster"
+      person_id: "61802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicholas Nickleby"
+      performer: "Michael Siberry"
+      person_id: "79178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Squeers"
+      performer: "Pat Keen"
+      person_id: "86814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tix"
+      performer: "Raymond Platt"
+      person_id: "91782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phib"
+      performer: "Rebecca Saire"
+      person_id: "91894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Snawley"
+      performer: "Richard Simpson"
+      person_id: "93152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Lumbey"
+      performer: "Roderick Horn"
+      person_id: "95286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ruth Trouncer"
+      person_id: "97454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Snevellicci"
+      performer: "Shirley King"
+      person_id: "99924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Hetherington"
+      performer: "Simon Templeman"
+      person_id: "100307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Stephen Finlay"
+      person_id: "101261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Chowser"
+      performer: "Timothy Kightley"
+      person_id: "105074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Bray"
+      performer: "Tony Jay"
+      person_id: "105908"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Donald Johnston"
+      person_id: "24285"
+    - department: "direction"
+      role: "assistant director"
+      name: "Cordelia Monsey"
+      person_id: "19730"
+    - department: "direction"
+      role: "technical director"
+      name: "Elbert Kuhn"
+      person_id: "28952"
+    - department: "direction"
+      role: "director"
+      name: "Trevor Nunn"
+      person_id: "106147"
+    - department: "design"
+      role: "costume designer"
+      name: "Andreane Neofitou"
+      person_id: "4607"
+    - department: "design"
+      role: "lighting designer"
+      name: "David Hersey"
+      person_id: "21841"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Napier"
+      person_id: "58223"
+    - department: "design"
+      role: "sound designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+  producers:
+    - role: "producer (by arrangement with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "executive producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "producer"
+      name: "Robert Fox Ltd"
+      person_id: "94120"
+  crew:
+    - role: "assistant stage manager"
+      name: "Ian Barber"
+      person_id: "47896"
+    - role: "stage manager"
+      name: "Michael Townsend+ Wright"
+      person_id: "79239"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1986-08-24"
+  last_week: "1986-10-12"
+  weeks: 8
+  total_gross: 2136298
+  total_attendance: 23933
+  total_performances: 29
+  average_ticket: 89.26
+  average_capacity_pct: 67.6
+  best_week: "1986-10-12"
+  best_week_gross: 381769
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1986-08-24"
+      gross: 202574
+      attendance: 2997
+      capacity_pct: 67.68
+      performances: 1
+    - week: "1986-08-31"
+      gross: 181780
+      attendance: 2028
+      capacity_pct: 45.8
+      performances: 4
+    - week: "1986-09-07"
+      gross: 165295
+      attendance: 1869
+      capacity_pct: 42.21
+      performances: 4
+    - week: "1986-09-14"
+      gross: 231047
+      attendance: 2522
+      capacity_pct: 56.96
+      performances: 4
+    - week: "1986-09-21"
+      gross: 305370
+      attendance: 3312
+      capacity_pct: 74.8
+      performances: 4
+    - week: "1986-09-28"
+      gross: 332052
+      attendance: 3532
+      capacity_pct: 79.77
+      performances: 4
+    - week: "1986-10-05"
+      gross: 336411
+      attendance: 3597
+      capacity_pct: 81.23
+      performances: 4
+    - week: "1986-10-12"
+      gross: 381769
+      attendance: 4076
+      capacity_pct: 92.05
+      performances: 4
+wikipedia:
+  title: "The Life and Adventures of Nicholas Nickleby (play)"
+  url: "https://en.wikipedia.org/wiki/The_Life_and_Adventures_of_Nicholas_Nickleby_%28play%29"
+  pageid: 10689461
+  match_score: 11
+  summary: "The Life and Adventures of Nicholas Nickleby is an 8+1⁄2-hour-long adaptation of Charles Dickens' 1839 novel, performed in two parts. Part 1 was 4 hours in length with one interval of 15 minutes. Part 2 was 4+1⁄2 hours in length with two intervals of 12 minutes. It was originally presented onstage over two evenings, or in its entirety from early afternoon with a dinner break. Later it was presented on television over four evenings.\nThe opening night was on 5 June 1980. The show ran for an 8-week season at the Aldwych Theatre, playing Part 1 on some nights and Part 2 on others with both parts playing together on matinée and evening performances. It was revived for two further 8-week runs at the Aldwych in the autumn season of 1980 and the spring season of 1981 before being filmed for Primetime TV at the Old Vic Theatre and transferring to Broadway for the autumn season of 1981. A further revival with a substantially different cast played at the Royal Shakespeare Theatre in Stratford and toured to Los Angeles and Broadway in 1985.\nThe play was adapted by David Edgar from the Charles Dickens novel The Life and Adventures of Nicholas Nickleby. Directed by John Caird and Trevor Nunn, …"
+  plot: null
+  awards_text: "Awards\n1980 Laurence Olivier Awards: Play of the year; Director of the year; Designer of the year; Actor of the year in a new play: Roger Rees; Actor of the Year in a Supporting Role: David Threlfall; Actress of the Year in a Supporting Role: Suzanne Bertish.\n1982 Tony Awards: Best Play; Best Performance by a Leading Actor in a Play: Roger Rees\n1982 New York Drama Critics' Circle Award for Best Play\nNominations\n1987 Tony Award for Best Revival of a Play"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Life and Adventures of Nicholas Nickleby
 
 *Revival play · opened 24 August 1986 at the Broadhurst Theatre, New York*
+
+## Summary
+
+The Life and Adventures of Nicholas Nickleby is an 8+1⁄2-hour-long adaptation of Charles Dickens' 1839 novel, performed in two parts. Part 1 was 4 hours in length with one interval of 15 minutes. Part 2 was 4+1⁄2 hours in length with two intervals of 12 minutes. It was originally presented onstage over two evenings, or in its entirety from early afternoon with a dinner break. Later it was presented on television over four evenings.
+The opening night was on 5 June 1980. The show ran for an 8-week season at the Aldwych Theatre, playing Part 1 on some nights and Part 2 on others with both parts playing together on matinée and evening performances. It was revived for two further 8-week runs at the Aldwych in the autumn season of 1980 and the spring season of 1981 before being filmed for Primetime TV at the Old Vic Theatre and transferring to Broadway for the autumn season of 1981. A further revival with a substantially different cast played at the Royal Shakespeare Theatre in Stratford and toured to Los Angeles and Broadway in 1985.
+The play was adapted by David Edgar from the Charles Dickens novel The Life and Adventures of Nicholas Nickleby. Directed by John Caird and Trevor Nunn, …
 
 ## Run
 
@@ -34,8 +450,14 @@ sources:
 | Previewed from | — |
 | Closed | 1986-10-12 |
 | Performances | 29 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -50,7 +472,8 @@ sources:
 | John Browdie | Clive Wood |
 | Kate Nickleby | DeNica Fairman |
 | Married Woman | Ian East |
-| Milliner | Eve Pearce, Jane Carr |
+| Milliner | Eve Pearce |
+| Milliner | Jane Carr |
 | Miss Bravassa | Karen Archer |
 | Mr. Bane | Allan Hendrick |
 | Mr. Hetherington | Simon Templeman |
@@ -61,7 +484,10 @@ sources:
 | Mrs. Squeers | Pat Keen |
 | Newman Noggs | David Collings |
 | Nicholas Nickleby | Michael Siberry |
-| Performer | Caroline Ryder, Colin Campbell, Ruth Trouncer, Stephen Finlay |
+| Performer | Stephen Finlay |
+| Performer | Caroline Ryder |
+| Performer | Colin Campbell |
+| Performer | Ruth Trouncer |
 | Phib | Rebecca Saire |
 | Ralph Nickleby | John Carlisle |
 | Sir Matthew Pupker | Hubert Rees |
@@ -74,7 +500,11 @@ sources:
 | William | Jimmy Yuill |
 | Young Woman | Jane Whittenshaw |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -118,6 +548,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Ian Barber |
 | stage manager | Michael Townsend+ Wright |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -126,17 +560,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Chris Davies |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 8 |
+| First report | 1986-08-24 |
+| Last report | 1986-10-12 |
+| Total gross | $2,136,298 |
+| Paid attendance | 23,933 |
+| Reported performances | 29 |
+| Average ticket | $89.26 |
+| Average capacity | 67.6% |
+| Best week | 1986-10-12 · $381,769 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Life and Adventures of Nicholas Nickleby (play)](https://en.wikipedia.org/wiki/The_Life_and_Adventures_of_Nicholas_Nickleby_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

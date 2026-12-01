@@ -1,25 +1,142 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324054"
 title: "Jack: A Night on the Town with John Barrymore"
 slug: "jack-a-night-on-the-town-with-john-barrymore-1996"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1996-04-24"
-closing_date: "1996-05-05"
-preview_date: null
-performances: 12
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1996-04-24"
+  closing: "1996-05-05"
+counts:
+  previews: null
+  performances: 12
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1996-04-24"
+      end: "1996-05-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "John Barrymore"
+      performer: "Nicol Williamson"
+      person_id: "84746"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Leslie Megahey"
+      person_id: "66734"
+    - department: "design"
+      role: "scenic designer"
+      name: "Bethia Jane Green"
+      person_id: "10368"
+    - department: "design"
+      role: "sound designer"
+      name: "Christopher Bond"
+      person_id: "18019"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Winkler"
+      person_id: "93268"
+  producers:
+    - role: "producer (in association with)"
+      name: "Geffen Playhouse"
+      person_id: "37872"
+    - role: "producer"
+      name: "John Heyman"
+      person_id: "57716"
+  crew:
+    - role: "stage manager"
+      name: "Newton Cole"
+      person_id: "84499"
+    - role: "production stage manager"
+      name: "Thomas P Carr"
+      person_id: "104687"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1996-04-21"
+  last_week: "1996-05-05"
+  weeks: 3
+  total_gross: 73498
+  total_attendance: 3513
+  total_performances: 12
+  average_ticket: 20.92
+  average_capacity_pct: 21.4
+  best_week: "1996-05-05"
+  best_week_gross: 35981
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1996-04-21"
+      gross: 9784
+      attendance: 426
+      capacity_pct: 20.92
+      performances: 0
+    - week: "1996-04-28"
+      gross: 27733
+      attendance: 1420
+      capacity_pct: 19.93
+      performances: 5
+    - week: "1996-05-05"
+      gross: 35981
+      attendance: 1667
+      capacity_pct: 23.39
+      performances: 7
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Jack: A Night on the Town with John Barrymore
@@ -34,8 +151,14 @@ sources:
 | Previewed from | — |
 | Closed | 1996-05-05 |
 | Performances | 12 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +166,15 @@ sources:
 | --- | --- |
 | John Barrymore | Nicol Williamson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -77,6 +208,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Thomas P Carr |
 | stage manager | Newton Cole |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -84,17 +219,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Christopher C Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1996-04-21 |
+| Last report | 1996-05-05 |
+| Total gross | $73,498 |
+| Paid attendance | 3,513 |
+| Reported performances | 12 |
+| Average ticket | $20.92 |
+| Average capacity | 21.4% |
+| Best week | 1996-05-05 · $35,981 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

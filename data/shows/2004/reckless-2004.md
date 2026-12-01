@@ -1,30 +1,315 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11466"
 title: "Reckless"
 slug: "reckless-2004"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2004-10-14"
-closing_date: "2004-12-19"
-preview_date: null
-performances: 77
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Biltmore Theatre"
-  city: "New York"
-  id: "5199"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2004-10-14"
+  closing: "2004-12-19"
+counts:
+  previews: null
+  performances: 77
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Biltmore Theatre"
+      city: "New York"
+      start: "2004-10-14"
+      end: "2004-12-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Tom Jr."
+      performer: "Curtis Mark Williams"
+      person_id: "20139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "Debra Monk"
+      person_id: "22741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pooty"
+      performer: "Jennifer L Mudge"
+      person_id: "54554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rachel"
+      performer: "Jennifer Mudge"
+      person_id: "54573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tim Timko"
+      performer: "Jeremy Shamos"
+      person_id: "54754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rachel"
+      performer: "Mary Louise Parker"
+      person_id: "76018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lloyd"
+      performer: "Michael O'Keefe"
+      person_id: "79024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman Patient"
+      performer: "Olga Merediz"
+      person_id: "85775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sue"
+      performer: "Rosie Perez"
+      person_id: "96336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom"
+      performer: "Thomas Sadoski"
+      person_id: "104737"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "mtc director of marketing"
+      name: "Debra A Waxman"
+      person_id: "22722"
+    - department: "direction"
+      role: "assistant director"
+      name: "Hilary Adams"
+      person_id: "46948"
+    - department: "direction"
+      role: "mtc director of development"
+      name: "Jennifer Zaslow"
+      person_id: "54634"
+    - department: "direction"
+      role: "mtc director of artistic operations"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - department: "direction"
+      role: "director"
+      name: "Mark Brokaw"
+      person_id: "74594"
+    - department: "direction"
+      role: "mtc director of artistic production"
+      name: "Michael Bush"
+      person_id: "78508"
+    - department: "direction"
+      role: "mtc director of artistic development"
+      name: "Paige Evans"
+      person_id: "86564"
+    - department: "direction"
+      role: "fight director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "design"
+      role: "scenic designer"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "lighting designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "sound designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "costume designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Warren Karp"
+      person_id: "109519"
+  producers:
+    - role: "producer"
+      name: "Second Stage Theatre"
+      person_id: "99202"
+  crew:
+    - role: "production stage manager"
+      name: "James FitzSimmons"
+      person_id: "51515"
+    - role: "stage manager"
+      name: "Jill Cordle"
+      person_id: "55376"
+    - role: "mtc production manager"
+      name: "Ryan McMahon"
+      person_id: "97548"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2004-09-26"
+  last_week: "2004-12-19"
+  weeks: 13
+  total_gross: 3004690
+  total_attendance: 59677
+  total_performances: 77
+  average_ticket: 50.35
+  average_capacity_pct: 90.9
+  best_week: "2004-12-12"
+  best_week_gross: 272630
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2004-09-26"
+      gross: 149256
+      attendance: 2997
+      capacity_pct: 92.22
+      performances: 0
+    - week: "2004-10-03"
+      gross: 237346
+      attendance: 4889
+      capacity_pct: 94.02
+      performances: 0
+    - week: "2004-10-10"
+      gross: 227372
+      attendance: 4622
+      capacity_pct: 88.88
+      performances: 0
+    - week: "2004-10-17"
+      gross: 200303
+      attendance: 4105
+      capacity_pct: 78.94
+      performances: 5
+    - week: "2004-10-24"
+      gross: 237584
+      attendance: 4869
+      capacity_pct: 93.63
+      performances: 8
+    - week: "2004-10-31"
+      gross: 237163
+      attendance: 4918
+      capacity_pct: 94.58
+      performances: 8
+    - week: "2004-11-07"
+      gross: 228346
+      attendance: 4859
+      capacity_pct: 93.44
+      performances: 8
+    - week: "2004-11-14"
+      gross: 207133
+      attendance: 4280
+      capacity_pct: 82.31
+      performances: 8
+    - week: "2004-11-21"
+      gross: 227238
+      attendance: 4810
+      capacity_pct: 92.5
+      performances: 8
+    - week: "2004-11-28"
+      gross: 259477
+      attendance: 5067
+      capacity_pct: 97.44
+      performances: 8
+    - week: "2004-12-05"
+      gross: 270168
+      attendance: 4958
+      capacity_pct: 95.35
+      performances: 8
+    - week: "2004-12-12"
+      gross: 272630
+      attendance: 4703
+      capacity_pct: 90.44
+      performances: 8
+    - week: "2004-12-19"
+      gross: 250674
+      attendance: 4600
+      capacity_pct: 88.46
+      performances: 8
+wikipedia:
+  title: "Reckless (1995 film)"
+  url: "https://en.wikipedia.org/wiki/Reckless_%281995_film%29"
+  pageid: 16639443
+  match_score: 5
+  summary: "Reckless is a 1995 American black comedy Christmas film directed by Norman René, and starring Mia Farrow, Scott Glenn, Mary-Louise Parker, Tony Goldwyn, Eileen Brennan, Giancarlo Esposito, and Stephen Dorff. Adapted by Craig Lucas his 1983 play of the same name, the film follows an optimistic housewife who flees her home on Christmas Eve when her husband admits he has hired a hitman to murder her."
+  plot: "Relentlessly cheerful and hopelessly optimistic Rachel's seemingly perfect life is upended on Christmas Eve when her husband Tom announces he took a contract out on her life, but is having second thoughts about his decision to do so. Wearing only a nightgown and slippers, she hastily leaves Connecticut in a blizzard to escape the fate he planned for her, abandoning Tom and their two sons.\nRachel is rescued by Springfield, Massachusetts social worker Lloyd, who brings her home to his deaf, mute, paraplegic wife Pooty. Rachel moves in with the couple and begins working with Lloyd at Hands Across the Sea, a charitable organization dedicated to helping the disabled.\nEventually, Rachel discovers both Lloyd and Pooty harbor secrets. Pooty confesses to Rachel that she has feigned her deaf-muteness since the beginning of the marriage to guarantee her a life of ease and comfort. Later, Lloyd confesses that his real name is Boyd, and that he abandoned his family after his son was left brain-damaged following an accident sustained while Lloyd was drunk. In an attempt to redeem himself, Lloyd has dedicated his life to caring for the disabled, but was left with tens of thousands of dollars in debts. Rachel devises a plan in which Lloyd participates in Your Mother or Your Wife?, a television game show hosted by the charismatic Tim Timko in an attempt to repay his debts, with Rachel posing as his wife and Pooty as his mother. The three ultimately win the show's $100,000 cash prize.  \nThe trio's tranquil existence dissolves the following Christmas when Tom arrives at their home, having discovered Rachel's location after seeing the game show episode. Lloyd offers Tom, Rachel, and Pooty champagne, unaware that the gifted bottle has been laced with poison by Trish, a vindictive co-worker of Lloyd's. Rachel breaks her glass during the toast and fails to drink the champagne, but both Pooty and Tom immediately die. Pooty screams out Lloyd's name just before she expires, revealing her feigned muteness.\nRachel and Lloyd flee, worried authorities will pin the poisoning on them. The two find themselves on a cross-country odyssey that strangely takes them through numerous towns named Springfield, dogged by disaster. Lloyd's kindly facade shatters and he descends into alcoholism before eventually dying. A traumatized Rachel, now mute, finds herself in a Catholic homeless shelter run by Sister Margaret, a nun who eventually helps Rachel regain her speech through aggressive psychotherapeutic methods over a six-year period.\nSeveral years later, Rachel has started a new life and become a therapist. The week before Christmas, she meets with a new patient seeking a prescription for sleeping pills, who is revealed to be her son, Tom. Tom mentions that she resembles his mother, but she denies it. Instead of prescribing the sleeping pills, Rachel provides him with talk therapy instead."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Reckless
 
 *Original play · opened 14 October 2004 at the Biltmore Theatre, New York*
+
+## Summary
+
+Reckless is a 1995 American black comedy Christmas film directed by Norman René, and starring Mia Farrow, Scott Glenn, Mary-Louise Parker, Tony Goldwyn, Eileen Brennan, Giancarlo Esposito, and Stephen Dorff. Adapted by Craig Lucas his 1983 play of the same name, the film follows an optimistic housewife who flees her home on Christmas Eve when her husband admits he has hired a hitman to murder her.
 
 ## Run
 
@@ -34,8 +319,14 @@ sources:
 | Previewed from | — |
 | Closed | 2004-12-19 |
 | Performances | 77 |
-| Theatre | Biltmore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Biltmore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,14 +335,23 @@ sources:
 | Doctor | Debra Monk |
 | Lloyd | Michael O'Keefe |
 | Pooty | Jennifer L Mudge |
-| Rachel | Jennifer Mudge, Mary Louise Parker |
+| Rachel | Jennifer Mudge |
+| Rachel | Mary Louise Parker |
 | Sue | Rosie Perez |
 | Tim Timko | Jeremy Shamos |
 | Tom | Thomas Sadoski |
 | Tom Jr. | Curtis Mark Williams |
 | Woman Patient | Olga Merediz |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -98,6 +398,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | James FitzSimmons |
 | stage manager | Jill Cordle |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -106,17 +410,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright assistant | Marc Parees |
 | production assistant | Christine Zinno |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 13 |
+| First report | 2004-09-26 |
+| Last report | 2004-12-19 |
+| Total gross | $3,004,690 |
+| Paid attendance | 59,677 |
+| Reported performances | 77 |
+| Average ticket | $50.35 |
+| Average capacity | 90.9% |
+| Best week | 2004-12-12 · $272,630 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Relentlessly cheerful and hopelessly optimistic Rachel's seemingly perfect life is upended on Christmas Eve when her husband Tom announces he took a contract out on her life, but is having second thoughts about his decision to do so. Wearing only a nightgown and slippers, she hastily leaves Connecticut in a blizzard to escape the fate he planned for her, abandoning Tom and their two sons.
+Rachel is rescued by Springfield, Massachusetts social worker Lloyd, who brings her home to his deaf, mute, paraplegic wife Pooty. Rachel moves in with the couple and begins working with Lloyd at Hands Across the Sea, a charitable organization dedicated to helping the disabled.
+Eventually, Rachel discovers both Lloyd and Pooty harbor secrets. Pooty confesses to Rachel that she has feigned her deaf-muteness since the beginning of the marriage to guarantee her a life of ease and comfort. Later, Lloyd confesses that his real name is Boyd, and that he abandoned his family after his son was left brain-damaged following an accident sustained while Lloyd was drunk. In an attempt to redeem himself, Lloyd has dedicated his life to caring for the disabled, but was left with tens of thousands of dollars in debts. Rachel devises a plan in which Lloyd participates in Your Mother or Your Wife?, a television game show hosted by the charismatic Tim Timko in an attempt to repay his debts, with Rachel posing as his wife and Pooty as his mother. The three ultimately win the show's $100,000 cash prize.  
+The trio's tranquil existence dissolves the following Christmas when Tom arrives at their home, having discovered Rachel's location after seeing the game show episode. Lloyd offers Tom, Rachel, and Pooty champagne, unaware that the gifted bottle has been laced with poison by Trish, a vindictive co-worker of Lloyd's. Rachel breaks her glass during the toast and fails to drink the champagne, but both Pooty and Tom immediately die. Pooty screams out Lloyd's name just before she expires, revealing her feigned muteness.
+Rachel and Lloyd flee, worried authorities will pin the poisoning on them. The two find themselves on a cross-country odyssey that strangely takes them through numerous towns named Springfield, dogged by disaster. Lloyd's kindly facade shatters and he descends into alcoholism before eventually dying. A traumatized Rachel, now mute, finds herself in a Catholic homeless shelter run by Sister Margaret, a nun who eventually helps Rachel regain her speech through aggressive psychotherapeutic methods over a six-year period.
+Several years later, Rachel has started a new life and become a therapist. The week before Christmas, she meets with a new patient seeking a prescription for sleeping pills, who is revealed to be her son, Tom. Tom mentions that she resembles his mother, but she denies it. Instead of prescribing the sleeping pills, Rachel provides him with talk therapy instead.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Reckless (1995 film)](https://en.wikipedia.org/wiki/Reckless_%281995_film%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

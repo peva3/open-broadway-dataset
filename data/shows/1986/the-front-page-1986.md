@@ -1,30 +1,379 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324354"
 title: "The Front Page"
 slug: "the-front-page-1986"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1986-11-23"
-closing_date: "1987-01-11"
-preview_date: null
-performances: 57
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1986-11-23"
+  closing: "1987-01-11"
+counts:
+  previews: null
+  performances: 57
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "1986-11-23"
+      end: "1987-01-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "A Woman"
+      performer: "Amanda Carlin"
+      person_id: "4170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Grant"
+      performer: "Anita Dangler"
+      person_id: "5098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Endicott"
+      performer: "Bernie McInerney"
+      person_id: "9789"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Grant"
+      performer: "Beverly May"
+      person_id: "10947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Pincus"
+      performer: "Bill McCutcheon"
+      person_id: "11204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wilson"
+      performer: "Charles Stransky"
+      person_id: "17014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mollie Malloy"
+      performer: "Deirdre O'Connell"
+      person_id: "22805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Murphy"
+      performer: "Ed Lauter"
+      person_id: "26589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woodenshoes Eichorn"
+      performer: "Jack Wallace"
+      person_id: "50725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bensinger"
+      performer: "Jeff Weiss"
+      person_id: "54240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mayor"
+      performer: "Jerome Dempsey"
+      person_id: "54795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Burns"
+      performer: "John Lithgow"
+      person_id: "57989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peggy Grant"
+      performer: "Julie Hagerty"
+      person_id: "61181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Schwartz"
+      performer: "Lee Wilkof"
+      person_id: "65767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jennie"
+      performer: "Mary Catherine Wright"
+      person_id: "75660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carl"
+      performer: "Michael Rothhaar"
+      person_id: "79130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony"
+      performer: "Patrick Garner"
+      person_id: "87180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl Williams"
+      performer: "Paul Stolarsky"
+      person_id: "88030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank"
+      performer: "Philip LeStrange"
+      person_id: "89768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diamond Louis"
+      performer: "Raymond Serra"
+      person_id: "91795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff Hartman"
+      performer: "Richard B Shull"
+      person_id: "92483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Policeman"
+      performer: "Richard Peterson"
+      person_id: "93040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hildy Johnson"
+      performer: "Richard Thomas"
+      person_id: "93194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kruger"
+      performer: "Ronn Carroll"
+      person_id: "95839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McCue"
+      performer: "Trey Wilson"
+      person_id: "106158"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "lct director of development"
+      name: "Barbara M Groves"
+      person_id: "8301"
+    - department: "direction"
+      role: "director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "lct director of marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "design"
+      role: "poster designer"
+      name: "James McMullan"
+      person_id: "51906"
+    - department: "design"
+      role: "sound designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "lighting designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "costume designer"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "special effects designer"
+      name: "Ltd. Zeller International"
+      person_id: "112558"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "George Darveris"
+      person_id: "38575"
+    - role: "lct production manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1986-11-02"
+  last_week: "1987-01-11"
+  weeks: 11
+  total_gross: 1124844
+  total_attendance: 64795
+  total_performances: 57
+  average_ticket: 17.36
+  average_capacity_pct: 67.7
+  best_week: "1987-01-04"
+  best_week_gross: 163551
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1986-11-02"
+      gross: 31630
+      attendance: 2011
+      capacity_pct: 36.3
+      performances: 0
+    - week: "1986-11-09"
+      gross: 79813
+      attendance: 5465
+      capacity_pct: 61.65
+      performances: 0
+    - week: "1986-11-16"
+      gross: 85535
+      attendance: 5520
+      capacity_pct: 62.27
+      performances: 0
+    - week: "1986-11-23"
+      gross: 88232
+      attendance: 5678
+      capacity_pct: 64.06
+      performances: 1
+    - week: "1986-11-30"
+      gross: 116973
+      attendance: 5952
+      capacity_pct: 67.15
+      performances: 8
+    - week: "1986-12-07"
+      gross: 121234
+      attendance: 6952
+      capacity_pct: 78.43
+      performances: 8
+    - week: "1986-12-14"
+      gross: 125853
+      attendance: 6670
+      capacity_pct: 75.25
+      performances: 8
+    - week: "1986-12-21"
+      gross: 115794
+      attendance: 6548
+      capacity_pct: 73.87
+      performances: 8
+    - week: "1986-12-28"
+      gross: 140872
+      attendance: 6546
+      capacity_pct: 73.85
+      performances: 8
+    - week: "1987-01-04"
+      gross: 163551
+      attendance: 7453
+      capacity_pct: 84.08
+      performances: 8
+    - week: "1987-01-11"
+      gross: 55357
+      attendance: 6000
+      capacity_pct: 67.69
+      performances: 8
+wikipedia:
+  title: "The Front Page"
+  url: "https://en.wikipedia.org/wiki/The_Front_Page"
+  pageid: 61051
+  match_score: 5
+  summary: "The Front Page is a Broadway comedy about newspaper reporters on the police beat. Written by former Chicago reporters Ben Hecht and Charles MacArthur, it was first produced in 1928 and has been adapted for the cinema several times."
+  plot: "The play's single set is the dingy press room of Chicago's Criminal Courts Building, overlooking the gallows behind the Cook County Jail. Reporters from most of the city's newspapers are passing the time with poker and pungent wisecracks about the news of the day. Soon they will witness the hanging of Earl Williams, a white man and supposed Communist revolutionary convicted of killing a black policeman. Hildy Johnson, cocky star reporter for the Examiner, is late. He appears only to say goodbye; he is quitting to get a respectable job and be married. Suddenly the reporters hear that Earl Williams has escaped from the jail. All but Hildy stampede out for more information. As Hildy tries to decide how to react, Williams comes in through the window. He tells Hildy he is no revolutionary, and that he shot the police officer by accident. The reporter realizes this bewildered, harmless little man was railroaded—just to help the crooked mayor and sheriff pick up enough black votes to win re-election. It is the story of a lifetime. Hildy helps Williams hide inside a roll-top desk. His daunting challenge now is to get Williams out of the building to a safe place for an interview before rival reporters or trigger-happy policemen discover him. Hildy has no choice but to ask for help from Walter Burns, managing editor of the Examiner—a devious tyrant who would do just about anything to keep Hildy with the newspaper."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Front Page
 
 *Revival play · opened 23 November 1986 at the Vivian Beaumont Theatre, New York*
+
+## Summary
+
+The Front Page is a Broadway comedy about newspaper reporters on the police beat. Written by former Chicago reporters Ben Hecht and Charles MacArthur, it was first produced in 1928 and has been adapted for the cinema several times.
 
 ## Run
 
@@ -34,8 +383,14 @@ sources:
 | Previewed from | — |
 | Closed | 1987-01-11 |
 | Performances | 57 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -55,7 +410,8 @@ sources:
 | McCue | Trey Wilson |
 | Mollie Malloy | Deirdre O'Connell |
 | Mr. Pincus | Bill McCutcheon |
-| Mrs. Grant | Anita Dangler, Beverly May |
+| Mrs. Grant | Beverly May |
+| Mrs. Grant | Anita Dangler |
 | Murphy | Ed Lauter |
 | Peggy Grant | Julie Hagerty |
 | Schwartz | Lee Wilkof |
@@ -66,7 +422,15 @@ sources:
 | Wilson | Charles Stransky |
 | Woodenshoes Eichorn | Jack Wallace |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -106,6 +470,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | lct production manager | Jeff Hamlin |
 | production stage manager | George Darveris |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -114,17 +482,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Charles MacArthur |
 | production supervisor | Joseph Busheme |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 1986-11-02 |
+| Last report | 1987-01-11 |
+| Total gross | $1,124,844 |
+| Paid attendance | 64,795 |
+| Reported performances | 57 |
+| Average ticket | $17.36 |
+| Average capacity | 67.7% |
+| Best week | 1987-01-04 · $163,551 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play's single set is the dingy press room of Chicago's Criminal Courts Building, overlooking the gallows behind the Cook County Jail. Reporters from most of the city's newspapers are passing the time with poker and pungent wisecracks about the news of the day. Soon they will witness the hanging of Earl Williams, a white man and supposed Communist revolutionary convicted of killing a black policeman. Hildy Johnson, cocky star reporter for the Examiner, is late. He appears only to say goodbye; he is quitting to get a respectable job and be married. Suddenly the reporters hear that Earl Williams has escaped from the jail. All but Hildy stampede out for more information. As Hildy tries to decide how to react, Williams comes in through the window. He tells Hildy he is no revolutionary, and that he shot the police officer by accident. The reporter realizes this bewildered, harmless little man was railroaded—just to help the crooked mayor and sheriff pick up enough black votes to win re-election. It is the story of a lifetime. Hildy helps Williams hide inside a roll-top desk. His daunting challenge now is to get Williams out of the building to a safe place for an interview before rival reporters or trigger-happy policemen discover him. Hildy has no choice but to ask for help from Walter Burns, managing editor of the Examiner—a devious tyrant who would do just about anything to keep Hildy with the newspaper.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Front Page](https://en.wikipedia.org/wiki/The_Front_Page) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

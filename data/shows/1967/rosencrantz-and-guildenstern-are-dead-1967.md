@@ -1,30 +1,365 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-9317"
 title: "Rosencrantz and Guildenstern Are Dead"
 slug: "rosencrantz-and-guildenstern-are-dead-1967"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1967-10-16"
-closing_date: "1968-10-19"
-preview_date: null
-performances: 420
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Alvin Theatre"
-  city: "New York"
-  id: "6905"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1967-10-16"
+  closing: "1968-10-19"
+counts:
+  previews: null
+  performances: 420
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1967-10-16"
+      end: "1968-10-19"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Soldier"
+      performer: "Alexander Courtney"
+      person_id: "2601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gertrude"
+      performer: "Anne Meacham"
+      person_id: "5875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Spy"
+      performer: "BJ DeSimone"
+      person_id: "7999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosencrantz"
+      performer: "Brian Murray"
+      person_id: "12918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ambassador"
+      performer: "Carl Jacobs"
+      person_id: "14306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Poisoner"
+      performer: "Dino Laudicina"
+      person_id: "23614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfred"
+      performer: "Douglas Norwick"
+      person_id: "25722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier, Ambassador, Soldier, Attendant"
+      performer: "Edward Marshall"
+      person_id: "28115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier, Ambassador, Soldier, Attendant"
+      performer: "Elizabeth Eis"
+      person_id: "29556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier, Ambassador, Soldier, Attendant"
+      performer: "Elizabeth Franz"
+      person_id: "29570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier, Ambassador, Soldier, Attendant"
+      performer: "Esther Buffler"
+      person_id: "31837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier, Ambassador, Soldier, Attendant"
+      performer: "Gaetano Bongiovanni"
+      person_id: "37492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guildenstern"
+      performer: "Garnett Smith"
+      person_id: "37620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier, Ambassador, Soldier, Attendant"
+      performer: "John Handy"
+      person_id: "57653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guildenstern"
+      performer: "John Wood"
+      person_id: "58856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosencrantz"
+      performer: "Jonathan Reynolds"
+      person_id: "59182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier, Ambassador, Soldier, Attendant"
+      performer: "Margaret Braidwood"
+      person_id: "72310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier, Ambassador, Soldier, Attendant"
+      performer: "Mary Hara"
+      person_id: "75837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horatio"
+      performer: "Michael Holmes"
+      person_id: "78774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hamlet"
+      performer: "Noel Craig"
+      person_id: "85088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ophelia"
+      performer: "Patricia McAneny"
+      person_id: "87047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Player"
+      performer: "Paul Hecht"
+      person_id: "87682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polonius"
+      performer: "Ralph Drischell"
+      person_id: "91046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claudius"
+      performer: "Roger Hamilton"
+      person_id: "95392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The King"
+      performer: "Roger Kemp"
+      person_id: "95405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Spy"
+      performer: "Roy Lozano"
+      person_id: "96573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier, Ambassador, Soldier, Attendant"
+      performer: "Stephen Bernstein"
+      person_id: "101201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier, Ambassador, Soldier, Attendant"
+      performer: "Ted Pezzulo"
+      person_id: "103263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier, Ambassador, Soldier, Attendant"
+      performer: "Walter Beery"
+      person_id: "108931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Player"
+      performer: "William Countryman"
+      person_id: "110432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtier, Ambassador, Soldier, Attendant"
+      performer: "William Grannell"
+      person_id: "110702"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Marc Wilkinson"
+      person_id: "72069"
+    - department: "music"
+      role: "musical supervisor"
+      name: "Robert Mandell"
+      person_id: "94487"
+    - department: "direction"
+      role: "associate director"
+      name: "Claude Chagrin"
+      person_id: "18762"
+    - department: "direction"
+      role: "director"
+      name: "Derek Goldby"
+      person_id: "23118"
+    - department: "design"
+      role: "scenic designer"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
+      role: "lighting designer"
+      name: "Richard Pilbrow"
+      person_id: "93041"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (by arrangement with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "associate producer"
+      name: "Samuel Liff"
+      person_id: "98381"
+  crew:
+    - role: "stage manager"
+      name: "Andre St John"
+      person_id: "4556"
+    - role: "assistant stage manager"
+      name: "John Handy"
+      person_id: "57653"
+    - role: "production stage manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Rosencrantz and Guildenstern Are Dead"
+  url: "https://en.wikipedia.org/wiki/Rosencrantz_and_Guildenstern_Are_Dead"
+  pageid: 25830
+  match_score: 4
+  summary: "Rosencrantz and Guildenstern Are Dead is an absurdist, existential tragicomedy by Tom Stoppard, first staged at the Edinburgh Festival Fringe in 1966. The play expands upon the exploits of two minor characters from Shakespeare's Hamlet, the courtiers Rosencrantz and Guildenstern, and the main setting is Denmark.\nThe action of Stoppard's play takes place mainly \"in the wings\" of Shakespeare's Hamlet, with brief appearances of major characters from Hamlet who enact fragments of the original's scenes. Between these episodes, the two protagonists voice their confusion at the progress of events occurring onstage without them in Hamlet, of which they have no direct knowledge.\nComparisons have been drawn with Samuel Beckett's Waiting for Godot,\nfor the presence of two central characters who almost appear to be two halves of a single character. Many plot features are similar as well: the characters pass time by playing Questions, impersonating other characters, and interrupting each other or remaining silent for long periods of time."
+  plot: "Rosencrantz and Guildenstern are betting on coin flips. Rosencrantz, who bets heads each time, wins 92 flips in a row. The extreme unlikeliness of this event according to the laws of probability leads Guildenstern to suggest that they may be \"within un-, sub- or supernatural forces\". It is revealed that the duo are journeying to court on the orders of the King. Guildenstern theorizes on the nature of reality, focusing on how an event becomes increasingly real as more people witness it.\nA troupe of Tragedians arrives and offers the two men a show. They seem capable only of performances involving bloodbaths. The next two scenes at court are from the plot of Hamlet. The first, involving Hamlet and Ophelia, takes place offstage in Hamlet—the stage directions repeat exactly the words with which Ophelia describes the event to Polonius in Hamlet. The second is taken directly from Hamlet: Rosencrantz and Guildenstern's first appearance in that play. The Danish king and queen, Claudius and Gertrude, ask the two to discover the nature of Hamlet's recent madness. The royal couple demonstrate an inability to distinguish the two courtiers from one another, as do the characters themselves (to their irritation).\nRosencrantz and Guildenstern attempt to practise for their meeting with the Prince by one pretending to be Hamlet and the other asking him questions, but they glean no new information from it. The act closes with another scene from Hamlet in which they finally meet the Prince face to face.\n\nThe conversation ends between Rosencrantz, Guildenstern, and Hamlet. Guildenstern tries to be optimistic, while Rosencrantz admits that the pair made no progress and Hamlet entirely outwitted them.\nThe Player returns to the stage. He is angry that the pair did not stay to watch their play earlier because, without an audience, his Tragedians are nothing. He tells them to stop questioning their existence because life appears too chaotic to comprehend upon examination. The Player, Rosencrantz, and Guildenstern lose themselves in another illogical conversation that demonstrates the limits of language. The Player leaves to prepare for his production of The Murder of Gonzago, set to be put on in front of Hamlet and the King and Queen.\nClaudius and Gertrude enter and begin another short scene taken directly from Hamlet: they ask about the duo's encounter with the Prince, and Rosencrantz and Guildenstern inform them about his interest in the Tragedians' production. After Claudius and Gertrude leave, Rosencrantz and Guildenstern contemplate their job. They see Hamlet walk by but fail to seize the opportunity to interrogate him.\nThe Tragedians return and perform their dress rehearsal of The Murder of Gonzago. Their play moves beyond the scope of what the reader sees in Hamlet; characters resembling Rosencrantz and Guildenstern are seen taking a sea voyage and meeting their deaths at the hands of English courtiers, foreshadowing the duo's true fate. Rosencrantz does not quite make the connection, but Guildenstern is frightened into a verbal attack on the Tragedians' inability to capture the real essence of death. The stage becomes dark.\nWhen the stage is once again visible, Rosencrantz and Guildenstern lie in the same position as had the actors portraying their deaths. The duo are upset that they have become the pawns of the royal couple. Claudius enters again and tells them to find where Hamlet has hidden Polonius's corpse. After many false starts, they eventually find Hamlet, who leaves with Claudius.\nRosencrantz is delighted to find that his mission is complete, but Guildenstern knows it has not ended. Hamlet enters, speaking with a Norwegian soldier. Rosencrantz decides that he is happy to accompany Hamlet to England because it means freedom from the orders of the Danish court. Guildenstern understands that wherever they go, they are still trapped in this world.\n\nRosencrantz and Guildenstern find themselves on a ship that has already set sail. The pair …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Rosencrantz and Guildenstern Are Dead
 
 *Original play · opened 16 October 1967 at the Alvin Theatre, New York*
+
+## Summary
+
+Rosencrantz and Guildenstern Are Dead is an absurdist, existential tragicomedy by Tom Stoppard, first staged at the Edinburgh Festival Fringe in 1966. The play expands upon the exploits of two minor characters from Shakespeare's Hamlet, the courtiers Rosencrantz and Guildenstern, and the main setting is Denmark.
+The action of Stoppard's play takes place mainly "in the wings" of Shakespeare's Hamlet, with brief appearances of major characters from Hamlet who enact fragments of the original's scenes. Between these episodes, the two protagonists voice their confusion at the progress of events occurring onstage without them in Hamlet, of which they have no direct knowledge.
+Comparisons have been drawn with Samuel Beckett's Waiting for Godot,
+for the presence of two central characters who almost appear to be two halves of a single character. Many plot features are similar as well: the characters pass time by playing Questions, impersonating other characters, and interrupting each other or remaining silent for long periods of time.
 
 ## Run
 
@@ -34,31 +369,56 @@ sources:
 | Previewed from | — |
 | Closed | 1968-10-19 |
 | Performances | 420 |
-| Theatre | Alvin Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| A Spy | BJ DeSimone, Roy Lozano |
+| A Spy | BJ DeSimone |
+| A Spy | Roy Lozano |
 | Alfred | Douglas Norwick |
 | Ambassador | Carl Jacobs |
 | Claudius | Roger Hamilton |
-| Courtier, Ambassador, Soldier, Attendant | Edward Marshall, Elizabeth Eis, Elizabeth Franz, Esther Buffler, Gaetano Bongiovanni, John Handy, Margaret Braidwood, Mary Hara, Stephen Bernstein, Ted Pezzulo, Walter Beery, William Grannell |
+| Courtier, Ambassador, Soldier, Attendant | Stephen Bernstein |
+| Courtier, Ambassador, Soldier, Attendant | Ted Pezzulo |
+| Courtier, Ambassador, Soldier, Attendant | Walter Beery |
+| Courtier, Ambassador, Soldier, Attendant | William Grannell |
+| Courtier, Ambassador, Soldier, Attendant | Edward Marshall |
+| Courtier, Ambassador, Soldier, Attendant | Elizabeth Eis |
+| Courtier, Ambassador, Soldier, Attendant | Elizabeth Franz |
+| Courtier, Ambassador, Soldier, Attendant | Esther Buffler |
+| Courtier, Ambassador, Soldier, Attendant | Gaetano Bongiovanni |
+| Courtier, Ambassador, Soldier, Attendant | John Handy |
+| Courtier, Ambassador, Soldier, Attendant | Margaret Braidwood |
+| Courtier, Ambassador, Soldier, Attendant | Mary Hara |
 | Gertrude | Anne Meacham |
-| Guildenstern | Garnett Smith, John Wood |
+| Guildenstern | Garnett Smith |
+| Guildenstern | John Wood |
 | Hamlet | Noel Craig |
 | Horatio | Michael Holmes |
 | Ophelia | Patricia McAneny |
 | Polonius | Ralph Drischell |
-| Rosencrantz | Brian Murray, Jonathan Reynolds |
+| Rosencrantz | Brian Murray |
+| Rosencrantz | Jonathan Reynolds |
 | Soldier | Alexander Courtney |
 | The King | Roger Kemp |
-| The Player | Paul Hecht, William Countryman |
+| The Player | William Countryman |
+| The Player | Paul Hecht |
 | The Poisoner | Dino Laudicina |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -102,6 +462,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Mitchell Erickson |
 | stage manager | Andre St John |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -111,17 +475,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Tom Stoppard |
 | production associate | Juliet Taylor |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Rosencrantz and Guildenstern are betting on coin flips. Rosencrantz, who bets heads each time, wins 92 flips in a row. The extreme unlikeliness of this event according to the laws of probability leads Guildenstern to suggest that they may be "within un-, sub- or supernatural forces". It is revealed that the duo are journeying to court on the orders of the King. Guildenstern theorizes on the nature of reality, focusing on how an event becomes increasingly real as more people witness it.
+A troupe of Tragedians arrives and offers the two men a show. They seem capable only of performances involving bloodbaths. The next two scenes at court are from the plot of Hamlet. The first, involving Hamlet and Ophelia, takes place offstage in Hamlet—the stage directions repeat exactly the words with which Ophelia describes the event to Polonius in Hamlet. The second is taken directly from Hamlet: Rosencrantz and Guildenstern's first appearance in that play. The Danish king and queen, Claudius and Gertrude, ask the two to discover the nature of Hamlet's recent madness. The royal couple demonstrate an inability to distinguish the two courtiers from one another, as do the characters themselves (to their irritation).
+Rosencrantz and Guildenstern attempt to practise for their meeting with the Prince by one pretending to be Hamlet and the other asking him questions, but they glean no new information from it. The act closes with another scene from Hamlet in which they finally meet the Prince face to face.
+
+The conversation ends between Rosencrantz, Guildenstern, and Hamlet. Guildenstern tries to be optimistic, while Rosencrantz admits that the pair made no progress and Hamlet entirely outwitted them.
+The Player returns to the stage. He is angry that the pair did not stay to watch their play earlier because, without an audience, his Tragedians are nothing. He tells them to stop questioning their existence because life appears too chaotic to comprehend upon examination. The Player, Rosencrantz, and Guildenstern lose themselves in another illogical conversation that demonstrates the limits of language. The Player leaves to prepare for his production of The Murder of Gonzago, set to be put on in front of Hamlet and the King and Queen.
+Claudius and Gertrude enter and begin another short scene taken directly from Hamlet: they ask about the duo's encounter with the Prince, and Rosencrantz and Guildenstern inform them about his interest in the Tragedians' production. After Claudius and Gertrude leave, Rosencrantz and Guildenstern contemplate their job. They see Hamlet walk by but fail to seize the opportunity to interrogate him.
+The Tragedians return and perform their dress rehearsal of The Murder of Gonzago. Their play moves beyond the scope of what the reader sees in Hamlet; characters resembling Rosencrantz and Guildenstern are seen taking a sea voyage and meeting their deaths at the hands of English courtiers, foreshadowing the duo's true fate. Rosencrantz does not quite make the connection, but Guildenstern is frightened into a verbal attack on the Tragedians' inability to capture the real essence of death. The stage becomes dark.
+When the stage is once again visible, Rosencrantz and Guildenstern lie in the same position as had the actors portraying their deaths. The duo are upset that they have become the pawns of the royal couple. Claudius enters again and tells them to find where Hamlet has hidden Polonius's corpse. After many false starts, they eventually find Hamlet, who leaves with Claudius.
+Rosencrantz is delighted to find that his mission is complete, but Guildenstern knows it has not ended. Hamlet enters, speaking with a Norwegian soldier. Rosencrantz decides that he is happy to accompany Hamlet to England because it means freedom from the orders of the Danish court. Guildenstern understands that wherever they go, they are still trapped in this world.
+
+Rosencrantz and Guildenstern find themselves on a ship that has already set sail. The pair …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Rosencrantz and Guildenstern Are Dead](https://en.wikipedia.org/wiki/Rosencrantz_and_Guildenstern_Are_Dead) (CC BY-SA).

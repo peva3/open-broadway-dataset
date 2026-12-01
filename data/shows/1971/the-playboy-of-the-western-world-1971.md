@@ -1,30 +1,244 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322116"
 title: "The Playboy of the Western World"
 slug: "the-playboy-of-the-western-world-1971"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1971-01-07"
-closing_date: "1971-02-20"
-preview_date: null
-performances: 52
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Vivian Beaumont Theatre"
-  city: "New York"
-  id: "7482"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1971-01-07"
+  closing: "1971-02-20"
+counts:
+  previews: null
+  performances: 52
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Vivian Beaumont Theatre"
+      city: "New York"
+      start: "1971-01-07"
+      end: "1971-02-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Townsperson"
+      performer: "Dan Sullivan"
+      person_id: "20754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christy Mahon"
+      performer: "David Birney"
+      person_id: "21549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sara Tansey"
+      performer: "Elizabeth Huddle"
+      person_id: "29616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Widow Quin"
+      performer: "Frances Sternhagen"
+      person_id: "34832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellman"
+      performer: "Herbert Foster"
+      person_id: "46599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shawn Keogh"
+      performer: "James Blendick"
+      person_id: "51227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "James Cook"
+      person_id: "51354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Macon McCalman"
+      person_id: "71213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pegeen Mike"
+      performer: "Martha Henry"
+      person_id: "75097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Maury Cooper"
+      person_id: "77272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Peter Nyberg"
+      person_id: "89362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy Farrell"
+      performer: "Philip Bosco"
+      person_id: "89670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philly Cullen"
+      performer: "Ray Fry"
+      person_id: "91512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Mahon"
+      performer: "Stephen Elliott"
+      person_id: "101254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Brady"
+      performer: "Susan Sharkey"
+      person_id: "102187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael James Flaherty"
+      performer: "Sydney Walker"
+      person_id: "102585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Honor Blake"
+      performer: "Tandy Cronyn"
+      person_id: "103034"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "John Hirsch"
+      person_id: "57730"
+    - department: "design"
+      role: "scenic designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "lighting designer"
+      name: "John Gleason"
+      person_id: "57561"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "Frank Bayer"
+      person_id: "35210"
+    - role: "stage manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Playboy of the Western World"
+  url: "https://en.wikipedia.org/wiki/The_Playboy_of_the_Western_World"
+  pageid: 2394130
+  match_score: 4
+  summary: "The Playboy of the Western World is a three-act play written by Irish playwright John Millington Synge, first performed at the Abbey Theatre, Dublin, on 26 January 1907. The work is considered a centerpiece of the Irish Literary Revival movement and influenced numerous other writers of the period, but was initially met with riots and protests in Dublin when it first premiered. It is set in Michael James Flaherty's public house in County Mayo during the early 1900s, and tells the story of Christy Mahon, a young man running away from his farm, claiming he killed his father.\nThe play is known for its use of the poetic, evocative language of Hiberno-English, heavily influenced by the Irish language, as Synge celebrates the lyrical speech of the Irish. It remains a popular piece of literature in Ireland, and has been adapted for theatre musicals, plays, and films."
+  plot: "On the west coast of County Mayo Christy Mahon comes into Flaherty's tavern. He claims that he is on the run because he killed his father by driving a loy into his head. Everyone is impressed by Christy's boldness, and Flaherty's daughter (and barmaid), Pegeen, falls in love with Christy, to the dismay of her suitor, Shawn Keogh. Because of the novelty of Christy's exploits and the skill with which he tells his story, he becomes something of a town hero. Other women also become attracted to him, including the Widow Quin, who tries unsuccessfully to seduce Christy at Shawn's behest. Christy also impresses the village with his victory in a donkey race, using the slowest beast.\nEventually Christy's father, Mahon, who had actually only been  wounded, tracks him to the tavern. When the townsfolk realize that Christy's father is alive, everyone, including Pegeen, shuns him as a liar and a coward. To regain Pegeen's love and the respect of the town, Christy attacks his father a second time. This time it seems that Old Mahon really is dead, but instead of praising Christy, the townspeople, led by Pegeen, bind and prepare to hang him to avoid being implicated as accessories to murder. Christy's life is saved when his father, beaten and bloodied, crawls back onto the scene, having improbably survived his son's second attack. The two condemn the villagers' hypocrisy and leave to wander the world, their roles now reversed; Christy as \"master\" and his father subordinate. Shawn eagerly states that he and Pegeen can now be married, but she spurns him. Pegeen laments betraying and losing Christy: \"I've lost the only playboy of the western world.\""
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Playboy of the Western World
 
 *Revival play · opened 07 January 1971 at the Vivian Beaumont Theatre, New York*
+
+## Summary
+
+The Playboy of the Western World is a three-act play written by Irish playwright John Millington Synge, first performed at the Abbey Theatre, Dublin, on 26 January 1907. The work is considered a centerpiece of the Irish Literary Revival movement and influenced numerous other writers of the period, but was initially met with riots and protests in Dublin when it first premiered. It is set in Michael James Flaherty's public house in County Mayo during the early 1900s, and tells the story of Christy Mahon, a young man running away from his farm, claiming he killed his father.
+The play is known for its use of the poetic, evocative language of Hiberno-English, heavily influenced by the Irish language, as Synge celebrates the lyrical speech of the Irish. It remains a popular piece of literature in Ireland, and has been adapted for theatre musicals, plays, and films.
 
 ## Run
 
@@ -34,8 +248,14 @@ sources:
 | Previewed from | — |
 | Closed | 1971-02-20 |
 | Performances | 52 |
-| Theatre | Vivian Beaumont Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Vivian Beaumont Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,10 +272,22 @@ sources:
 | Sara Tansey | Elizabeth Huddle |
 | Shawn Keogh | James Blendick |
 | Susan Brady | Susan Sharkey |
-| Townsperson | Dan Sullivan, James Cook, Macon McCalman, Maury Cooper, Peter Nyberg |
+| Townsperson | Dan Sullivan |
+| Townsperson | James Cook |
+| Townsperson | Macon McCalman |
+| Townsperson | Maury Cooper |
+| Townsperson | Peter Nyberg |
 | Widow Quin | Frances Sternhagen |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,23 +315,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Frank Bayer |
 | stage manager | Patrick Horrigan |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | John Millington Synge |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+On the west coast of County Mayo Christy Mahon comes into Flaherty's tavern. He claims that he is on the run because he killed his father by driving a loy into his head. Everyone is impressed by Christy's boldness, and Flaherty's daughter (and barmaid), Pegeen, falls in love with Christy, to the dismay of her suitor, Shawn Keogh. Because of the novelty of Christy's exploits and the skill with which he tells his story, he becomes something of a town hero. Other women also become attracted to him, including the Widow Quin, who tries unsuccessfully to seduce Christy at Shawn's behest. Christy also impresses the village with his victory in a donkey race, using the slowest beast.
+Eventually Christy's father, Mahon, who had actually only been  wounded, tracks him to the tavern. When the townsfolk realize that Christy's father is alive, everyone, including Pegeen, shuns him as a liar and a coward. To regain Pegeen's love and the respect of the town, Christy attacks his father a second time. This time it seems that Old Mahon really is dead, but instead of praising Christy, the townspeople, led by Pegeen, bind and prepare to hang him to avoid being implicated as accessories to murder. Christy's life is saved when his father, beaten and bloodied, crawls back onto the scene, having improbably survived his son's second attack. The two condemn the villagers' hypocrisy and leave to wander the world, their roles now reversed; Christy as "master" and his father subordinate. Shawn eagerly states that he and Pegeen can now be married, but she spurns him. Pegeen laments betraying and losing Christy: "I've lost the only playboy of the western world."
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Playboy of the Western World](https://en.wikipedia.org/wiki/The_Playboy_of_the_Western_World) (CC BY-SA).

@@ -1,30 +1,353 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5633"
 title: "Little Johnny Jones"
 slug: "little-johnny-jones-1982"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1982-03-21"
-closing_date: "1982-03-21"
-preview_date: null
-performances: 1
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Alvin Theatre"
-  city: "New York"
-  id: "6905"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1982-03-21"
+  closing: "1982-03-21"
+counts:
+  previews: null
+  performances: 1
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1982-03-21"
+      end: "1982-03-21"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Bellboy"
+      performer: "Al Micacchion"
+      person_id: "1639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Kenworth"
+      performer: "Anna McNeely"
+      person_id: "5645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Girl"
+      performer: "Annette Michelle"
+      person_id: "5989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Boy, Porter and Sailor"
+      performer: "Bobby Longbottom"
+      person_id: "12304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sing-Song"
+      performer: "Bruce Chew"
+      person_id: "13142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Girl"
+      performer: "Coleen Ashton"
+      person_id: "19274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Girl"
+      performer: "Colleen Ashton"
+      person_id: "19345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newsboy"
+      performer: "David Fredericks"
+      person_id: "21741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Boy"
+      performer: "David Monzione"
+      person_id: "22075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Girl"
+      performer: "Debra Grimm"
+      person_id: "22732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny Jones"
+      performer: "Donny Osmond"
+      person_id: "24504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Whitney Wilson"
+      performer: "Ernie Sabella"
+      person_id: "31652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Boy, Porter and Sailor"
+      performer: "Gary Kirsch"
+      person_id: "37724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Starter/Announcer/Captain Squirvy"
+      performer: "Jack Bittner"
+      person_id: "50085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Boy, Porter and Sailor"
+      performer: "James Homan"
+      person_id: "51659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johnny Jones"
+      performer: "Jamie Torcellini"
+      person_id: "52365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florabelle Fly"
+      performer: "Jane Galloway"
+      person_id: "52580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Boy, Porter and Sailor"
+      performer: "Keith Savage"
+      person_id: "63020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Girl"
+      performer: "Linda Gradi"
+      person_id: "67750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Girl"
+      performer: "Linda Gradl"
+      person_id: "67751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Girl"
+      performer: "Lori Lynott"
+      person_id: "68647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goldie Gates"
+      performer: "Maureen Brennan"
+      person_id: "77059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Girl"
+      performer: "Mayme Paul"
+      person_id: "77858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anthony Anstey"
+      performer: "Peter Van Norden"
+      person_id: "89456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Boy, Porter and Sailor"
+      performer: "Richard Dodd"
+      person_id: "92666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Girl"
+      performer: "Susan Fenner"
+      person_id: "102085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Girl"
+      performer: "Susie Fenner"
+      person_id: "102266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Girl"
+      performer: "Teri Corcoran"
+      person_id: "103467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timothy D. McGee"
+      performer: "Tom Rolfing"
+      person_id: "105587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timothy D. McGee"
+      performer: "Tom Rolling"
+      person_id: "105589"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "George M Cohan"
+      person_id: "39064"
+    - department: "music"
+      role: "musical director"
+      name: "Lynn Crigler"
+      person_id: "70421"
+    - department: "music"
+      role: "orchestrator"
+      name: "Mack Schlefer"
+      person_id: "71197"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Russell Warner"
+      person_id: "97010"
+    - department: "direction"
+      role: "choreographer"
+      name: "Dan Siretta"
+      person_id: "20749"
+    - department: "direction"
+      role: "director"
+      name: "Gerald Gutierrez"
+      person_id: "39886"
+    - department: "design"
+      role: "sound designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "costume designer"
+      name: "David Toser"
+      person_id: "22355"
+    - department: "design"
+      role: "lighting designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+  producers:
+    - role: "producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Little Johnny Jones"
+  url: "https://en.wikipedia.org/wiki/Little_Johnny_Jones"
+  pageid: 3868940
+  match_score: 7
+  summary: "Little Johnny Jones is a musical by George M. Cohan.  The show introduced Cohan's tunes \"Give My Regards to Broadway\" and \"The Yankee Doodle Boy.\" The Johnny Jones character was inspired by real-life  Hall of Fame jockey Tod Sloan."
+  plot: "Settings: Act I - Courtyard of Cecil Hotel, London; Act II - American Line dock at Southampton; Act III - Chinatown, San Francisco\nA brash, patriotic American jockey, Johnny Jones, goes to England to ride his horse, Yankee Doodle, in the English Derby. Jones falls in love with Goldie Gates, a San Francisco copper heiress, who follows him to Britain, disguising herself as a man to discover if Jones really loves her. Anthony Anstey, an American who runs a Chinese gambling establishment in San Francisco, offers Jones a bribe to lose the race deliberately, but he refuses. After Jones loses, Anstey spreads rumors that he threw the race intentionally. Jones' detective, pretending to be a drunkard, searches for evidence to clear Johnny's name and finds out that it was Anstey that framed Jones. Jones tells his friends who are returning to America, \"Give My Regards to Broadway,\" but he stays in London to try to regain his reputation. Jones returns to America with his name cleared, eager to propose marriage to Goldie, but he finds that Anstey has kidnapped her. He and his detective search for her in San Francisco's Chinatown, eventually finding her."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Little Johnny Jones
 
 *Revival musical · opened 21 March 1982 at the Alvin Theatre, New York*
+
+## Summary
+
+Little Johnny Jones is a musical by George M. Cohan.  The show introduced Cohan's tunes "Give My Regards to Broadway" and "The Yankee Doodle Boy." The Johnny Jones character was inspired by real-life  Hall of Fame jockey Tod Sloan.
 
 ## Run
 
@@ -34,29 +357,55 @@ sources:
 | Previewed from | — |
 | Closed | 1982-03-21 |
 | Performances | 1 |
-| Theatre | Alvin Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | American Boy | David Monzione |
-| American Boy, Porter and Sailor | Bobby Longbottom, Gary Kirsch, James Homan, Keith Savage, Richard Dodd |
-| American Girl | Annette Michelle, Coleen Ashton, Colleen Ashton, Debra Grimm, Linda Gradi, Linda Gradl, Lori Lynott, Mayme Paul, Susan Fenner, Susie Fenner, Teri Corcoran |
+| American Boy, Porter and Sailor | Bobby Longbottom |
+| American Boy, Porter and Sailor | Gary Kirsch |
+| American Boy, Porter and Sailor | James Homan |
+| American Boy, Porter and Sailor | Keith Savage |
+| American Boy, Porter and Sailor | Richard Dodd |
+| American Girl | Susan Fenner |
+| American Girl | Susie Fenner |
+| American Girl | Teri Corcoran |
+| American Girl | Coleen Ashton |
+| American Girl | Colleen Ashton |
+| American Girl | Debra Grimm |
+| American Girl | Annette Michelle |
+| American Girl | Linda Gradi |
+| American Girl | Linda Gradl |
+| American Girl | Lori Lynott |
+| American Girl | Mayme Paul |
 | Anthony Anstey | Peter Van Norden |
 | Bellboy | Al Micacchion |
 | Florabelle Fly | Jane Galloway |
 | Goldie Gates | Maureen Brennan |
-| Johnny Jones | Donny Osmond, Jamie Torcellini |
+| Johnny Jones | Donny Osmond |
+| Johnny Jones | Jamie Torcellini |
 | Mrs. Kenworth | Anna McNeely |
 | Newsboy | David Fredericks |
 | Sing-Song | Bruce Chew |
 | Starter/Announcer/Captain Squirvy | Jack Bittner |
-| Timothy D. McGee | Tom Rolfing, Tom Rolling |
+| Timothy D. McGee | Tom Rolfing |
+| Timothy D. McGee | Tom Rolling |
 | Whitney Wilson | Ernie Sabella |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -89,6 +438,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | general manager | Marvin A Krauss |
 | producer | James M Nederlander |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,18 +455,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production associate | Warren Pincus |
 | production supervisor | Robert V Straus |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Settings: Act I - Courtyard of Cecil Hotel, London; Act II - American Line dock at Southampton; Act III - Chinatown, San Francisco
+A brash, patriotic American jockey, Johnny Jones, goes to England to ride his horse, Yankee Doodle, in the English Derby. Jones falls in love with Goldie Gates, a San Francisco copper heiress, who follows him to Britain, disguising herself as a man to discover if Jones really loves her. Anthony Anstey, an American who runs a Chinese gambling establishment in San Francisco, offers Jones a bribe to lose the race deliberately, but he refuses. After Jones loses, Anstey spreads rumors that he threw the race intentionally. Jones' detective, pretending to be a drunkard, searches for evidence to clear Johnny's name and finds out that it was Anstey that framed Jones. Jones tells his friends who are returning to America, "Give My Regards to Broadway," but he stays in London to try to regain his reputation. Jones returns to America with his name cleared, eager to propose marriage to Goldie, but he finds that Anstey has kidnapped her. He and his detective search for her in San Francisco's Chinatown, eventually finding her.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Little Johnny Jones](https://en.wikipedia.org/wiki/Little_Johnny_Jones) (CC BY-SA).

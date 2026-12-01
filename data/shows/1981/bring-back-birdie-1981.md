@@ -1,30 +1,396 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3711"
 title: "Bring Back Birdie"
 slug: "bring-back-birdie-1981"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1981-03-05"
-closing_date: "1981-03-07"
-preview_date: null
-performances: 4
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1981-03-05"
+  closing: "1981-03-07"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1981-03-05"
+      end: "1981-03-07"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Girl Friend"
+      performer: "Barbara Dare Thomas"
+      person_id: "8194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sunnie"
+      performer: "Betsy Friday"
+      person_id: "10387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stage Door Johnnie"
+      performer: "Bill Bateman"
+      person_id: "11036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose"
+      performer: "Chita Rivera"
+      person_id: "17643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl Friend"
+      performer: "Christine Langner"
+      person_id: "17937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stage Door Johnnie"
+      performer: "Cleve Asbury"
+      person_id: "19007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albert"
+      performer: "Donald O'Connor"
+      person_id: "24341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter #2"
+      performer: "Donna Monroe"
+      person_id: "24470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Donna Ritchie"
+      person_id: "24476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Filth\" Group"
+      performer: "Evan Seplow"
+      person_id: "32725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter"
+      performer: "Frank DeSal"
+      person_id: "35375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "Howard Parker"
+      person_id: "47503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian Squaw"
+      performer: "Janet Wong"
+      person_id: "52966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Filth\" Group"
+      performer: "Jeb Brown"
+      person_id: "54116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl Friend"
+      performer: "Julie Cohen Theobald"
+      person_id: "61153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter"
+      performer: "Kevin Petitt"
+      person_id: "63700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian Brave"
+      performer: "Larry Hyman"
+      person_id: "64726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Filth\" Group"
+      performer: "Leon Evans"
+      person_id: "66202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose II"
+      performer: "Lynnda Ferguson"
+      person_id: "70486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mayor C.B. Townsend"
+      performer: "Marcel Forestieri"
+      person_id: "72079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mae Peterson"
+      performer: "Maria Karnilova"
+      person_id: "73099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Filth\" Group"
+      performer: "Mark Frawley"
+      person_id: "74633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mtobe"
+      performer: "Maurice Hines"
+      person_id: "77164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cameraman"
+      performer: "Michael Blevins"
+      person_id: "78474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose"
+      performer: "Michon Peacock"
+      person_id: "79466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stage Door Johnnie"
+      performer: "Peter Oliver Norman"
+      person_id: "89365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Porter Hudson"
+      person_id: "90349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus Girl"
+      performer: "Rebecca Renfroe"
+      person_id: "91888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenny"
+      performer: "Robin Morse"
+      person_id: "95162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus Girl"
+      performer: "Vanessa Bell"
+      person_id: "106709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Effie"
+      performer: "Zoya Leporska"
+      person_id: "112640"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Andrew Long"
+      person_id: "4751"
+    - department: "music"
+      role: "composer"
+      name: "Charles Strouse"
+      person_id: "17016"
+    - department: "music"
+      role: "dance music arranger"
+      name: "Daniel Troob"
+      person_id: "21081"
+    - department: "music"
+      role: "music arranger"
+      name: "Jim Tyler"
+      person_id: "55579"
+    - department: "music"
+      role: "lyricist"
+      name: "Lee Adams"
+      person_id: "65547"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Linda Twine"
+      person_id: "67833"
+    - department: "music"
+      role: "vocal music arranger"
+      name: "Mark Hummel"
+      person_id: "74669"
+    - department: "music"
+      role: "musical director (assistance)"
+      name: "Steven Bednasz"
+      person_id: "101620"
+    - department: "direction"
+      role: "choreographer"
+      name: "Christine Schwalenberg"
+      person_id: "17973"
+    - department: "direction"
+      role: "director"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "design"
+      role: "lighting designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "costume designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "sound designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "hair designer"
+      name: "Werner Sherer"
+      person_id: "109731"
+  producers:
+    - role: "associate producer"
+      name: "Jim Milford"
+      person_id: "55518"
+    - role: "producer"
+      name: "Lee Guber"
+      person_id: "65622"
+  crew:
+    - role: "production stage manager"
+      name: "Nicholas Russiyan"
+      person_id: "84610"
+    - role: "assistant stage manager"
+      name: "Robert O'Rourke"
+      person_id: "94616"
+    - role: "stage manager"
+      name: "Tony Manzi"
+      person_id: "105924"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Bring Back Birdie"
+  url: "https://en.wikipedia.org/wiki/Bring_Back_Birdie"
+  pageid: 8754563
+  match_score: 6
+  summary: "Bring Back Birdie is a 1981 musical with music by Charles Strouse, lyrics by Lee Adams, and a book by Michael Stewart. It is a sequel to the 1960 musical Bye Bye Birdie, which was written by the same team.\nTaking place twenty years after Bye Bye Birdie, it focuses on a scheme for rock 'n' roller Conrad Birdie, who had disappeared after being discharged from the U. S. Army, to make a comeback on a Grammy Awards broadcast."
+  plot: "A story teller begins: \"Once upon a time, so long ago that New York City hadn't even been bankrupt once, there lived a young man in the music business named Albert Peterson, who loved his secretary, Rose. His only client, a rock-n-roll idol known as Conrad Birdie, was being drafted into the army, and Rose wanted Albert to give up the music business, marry her, and become...an English teacher! Alas, Albert's mother--a frail and gentle old lady with many of the same endearing qualities as Snow White's stepmother--opposed the match. But love triumphed, Conrad vanished, the mother was banished, Albert married his Rose and became an English teacher and they all lived happily ever after. (Ominous chord.) Till now.\"\nAlbert and Rose are burglarizing their old office, looking for the contract that will put them on the trail of Conrad Birdie. Birdie disappeared 18 years ago, and Albert has been offered $20,000 if he can get him to perform on a TV Grammy Award special, along with other giant recording stars of yesterday. Albert is eager to return to the music business, but Rose is unhappy about it (\"Twenty Happy Years\"). Albert is almost convinced to give up. Then Mtobe, the fly-by-night detective appears, and to Rose's disgust finds the old contract. Albert notes that Birdie is at the El Coyote Club, Bent River Junction, Arizona, and tells Rosie that they will head for Arizona immediately.\nIn Forest Hills, Jenny, the Petersons' 16-year-old daughter, has her own plan for leaving home (\"Movin' Out\" and \"Half of a Couple\".) Albert Jr., 14, is a budding guitarist. Rose is in the kitchen, contentedly doing her housewifely chores laden with boxes of \"Cheer,\" \"Joy,\" and \"Yes\" (\"I Like What I Do\").\nRose reluctantly agrees to help Albert find Conrad, but for ten days, and tells the children that they will stay in New Jersey while they are away.\nIn the bus terminal Albert has arranged \"a spontaneous demonstration by the youth of America demanding the return of Conrad Birdie.\" Mtobe, who will do anything for a fee, appears to sing \"Bring Back Birdie\", the song Albert has written for the occasion. Rose and Albert board their bus to Tucson, believing that Jenny and Albert Jr. are on their bus to Cousin Alice's. Instead, Jenny, angry that her mother has vetoed her plan to live with her boyfriend, is intrigued by a saffron-robed lady, who says, \"Come march with the Reverend Sun, sister, and find fulfillment.\" Jenny does. And her brother joins a punk rock band and takes off to fulfill his destiny.\nIn the black desert rear Bent River Junction, Arizona, while Rose struggles with their luggage, Albert assures her (\"Baby, You Can Count on Me\").\nThey find the El Coyote Club, a noisy Western saloon, site of Conrad's last gig, and the bartender turns out to be Mae Peterson, Albert's long-lost mother, who, true to form, insults Rose at every opportunity. Mae seems to know something about Conrad's whereabouts, so Albert leaves with her to consult \"her files.\" Rose has a drink with the resident cowboys and explains why she puts up with Albert in \"A Man Worth Fightin' For\". After Rose does a rousing dance with the boys, Albert returns to report that Mayor C. B. Townsend might be able to help in the search.\nThe Mayor, a dignified, paunchy Western politician can't recall Mr. Birdie. He is sorry to cut the interview short, but he must meet with the Citizen's Committee to draft him for the Senate. As Albert and Rose turn to leave, the Mayor burps. Albert rushes back into the office. It is revealed that Conrad is the Mayor as he sings \"You Can Never Go Back\".\nAlbert manages to convince Conrad to try a comeback. They book him to appear at a rock concert the following night at University Stadium, and manage to cram the corpulent Conrad into the old gold suit and shove him on-stage, where he begins one of his old numbers. But the 1981 kids boo him off the stage - they've come to hear the new punk rock group Filth and don't want a 1962 retread like Birdie. Conrad, hurt, …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Bring Back Birdie
 
 *Original musical · opened 05 March 1981 at the Martin Beck Theatre, New York*
+
+## Summary
+
+Bring Back Birdie is a 1981 musical with music by Charles Strouse, lyrics by Lee Adams, and a book by Michael Stewart. It is a sequel to the 1960 musical Bye Bye Birdie, which was written by the same team.
+Taking place twenty years after Bye Bye Birdie, it focuses on a scheme for rock 'n' roller Conrad Birdie, who had disappeared after being discharged from the U. S. Army, to make a comeback on a Grammy Awards broadcast.
 
 ## Run
 
@@ -34,19 +400,31 @@ sources:
 | Previewed from | — |
 | Closed | 1981-03-07 |
 | Performances | 4 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| "Filth" Group | Evan Seplow, Jeb Brown, Leon Evans, Mark Frawley |
+| "Filth" Group | Evan Seplow |
+| "Filth" Group | Jeb Brown |
+| "Filth" Group | Leon Evans |
+| "Filth" Group | Mark Frawley |
 | Albert | Donald O'Connor |
 | Cameraman | Michael Blevins |
-| Chorus Girl | Rebecca Renfroe, Vanessa Bell |
+| Chorus Girl | Vanessa Bell |
+| Chorus Girl | Rebecca Renfroe |
 | Effie | Zoya Leporska |
-| Girl Friend | Barbara Dare Thomas, Christine Langner, Julie Cohen Theobald |
+| Girl Friend | Christine Langner |
+| Girl Friend | Julie Cohen Theobald |
+| Girl Friend | Barbara Dare Thomas |
 | Guard | Howard Parker |
 | Indian Brave | Larry Hyman |
 | Indian Squaw | Janet Wong |
@@ -54,16 +432,24 @@ sources:
 | Mae Peterson | Maria Karnilova |
 | Mayor C.B. Townsend | Marcel Forestieri |
 | Mtobe | Maurice Hines |
-| Performer | Donna Ritchie, Porter Hudson |
+| Performer | Donna Ritchie |
+| Performer | Porter Hudson |
 | Porter | Frank DeSal |
 | Reporter #2 | Donna Monroe |
-| Rose | Chita Rivera, Michon Peacock |
+| Rose | Chita Rivera |
+| Rose | Michon Peacock |
 | Rose II | Lynnda Ferguson |
-| Stage Door Johnnie | Bill Bateman, Cleve Asbury, Peter Oliver Norman |
+| Stage Door Johnnie | Bill Bateman |
+| Stage Door Johnnie | Cleve Asbury |
+| Stage Door Johnnie | Peter Oliver Norman |
 | Sunnie | Betsy Friday |
 | Walter | Kevin Petitt |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -115,6 +501,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Nicholas Russiyan |
 | stage manager | Tony Manzi |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -127,17 +517,42 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | video | Wakefield Poole |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A story teller begins: "Once upon a time, so long ago that New York City hadn't even been bankrupt once, there lived a young man in the music business named Albert Peterson, who loved his secretary, Rose. His only client, a rock-n-roll idol known as Conrad Birdie, was being drafted into the army, and Rose wanted Albert to give up the music business, marry her, and become...an English teacher! Alas, Albert's mother--a frail and gentle old lady with many of the same endearing qualities as Snow White's stepmother--opposed the match. But love triumphed, Conrad vanished, the mother was banished, Albert married his Rose and became an English teacher and they all lived happily ever after. (Ominous chord.) Till now."
+Albert and Rose are burglarizing their old office, looking for the contract that will put them on the trail of Conrad Birdie. Birdie disappeared 18 years ago, and Albert has been offered $20,000 if he can get him to perform on a TV Grammy Award special, along with other giant recording stars of yesterday. Albert is eager to return to the music business, but Rose is unhappy about it ("Twenty Happy Years"). Albert is almost convinced to give up. Then Mtobe, the fly-by-night detective appears, and to Rose's disgust finds the old contract. Albert notes that Birdie is at the El Coyote Club, Bent River Junction, Arizona, and tells Rosie that they will head for Arizona immediately.
+In Forest Hills, Jenny, the Petersons' 16-year-old daughter, has her own plan for leaving home ("Movin' Out" and "Half of a Couple".) Albert Jr., 14, is a budding guitarist. Rose is in the kitchen, contentedly doing her housewifely chores laden with boxes of "Cheer," "Joy," and "Yes" ("I Like What I Do").
+Rose reluctantly agrees to help Albert find Conrad, but for ten days, and tells the children that they will stay in New Jersey while they are away.
+In the bus terminal Albert has arranged "a spontaneous demonstration by the youth of America demanding the return of Conrad Birdie." Mtobe, who will do anything for a fee, appears to sing "Bring Back Birdie", the song Albert has written for the occasion. Rose and Albert board their bus to Tucson, believing that Jenny and Albert Jr. are on their bus to Cousin Alice's. Instead, Jenny, angry that her mother has vetoed her plan to live with her boyfriend, is intrigued by a saffron-robed lady, who says, "Come march with the Reverend Sun, sister, and find fulfillment." Jenny does. And her brother joins a punk rock band and takes off to fulfill his destiny.
+In the black desert rear Bent River Junction, Arizona, while Rose struggles with their luggage, Albert assures her ("Baby, You Can Count on Me").
+They find the El Coyote Club, a noisy Western saloon, site of Conrad's last gig, and the bartender turns out to be Mae Peterson, Albert's long-lost mother, who, true to form, insults Rose at every opportunity. Mae seems to know something about Conrad's whereabouts, so Albert leaves with her to consult "her files." Rose has a drink with the resident cowboys and explains why she puts up with Albert in "A Man Worth Fightin' For". After Rose does a rousing dance with the boys, Albert returns to report that Mayor C. B. Townsend might be able to help in the search.
+The Mayor, a dignified, paunchy Western politician can't recall Mr. Birdie. He is sorry to cut the interview short, but he must meet with the Citizen's Committee to draft him for the Senate. As Albert and Rose turn to leave, the Mayor burps. Albert rushes back into the office. It is revealed that Conrad is the Mayor as he sings "You Can Never Go Back".
+Albert manages to convince Conrad to try a comeback. They book him to appear at a rock concert the following night at University Stadium, and manage to cram the corpulent Conrad into the old gold suit and shove him on-stage, where he begins one of his old numbers. But the 1981 kids boo him off the stage - they've come to hear the new punk rock group Filth and don't want a 1962 retread like Birdie. Conrad, hurt, …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Bring Back Birdie](https://en.wikipedia.org/wiki/Bring_Back_Birdie) (CC BY-SA).

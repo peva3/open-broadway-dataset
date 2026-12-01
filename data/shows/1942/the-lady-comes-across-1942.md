@@ -1,25 +1,450 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2406"
 title: "The Lady Comes Across"
 slug: "the-lady-comes-across-1942"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1942-01-09"
-closing_date: "1942-01-10"
-preview_date: null
-performances: 3
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "44th Street Theatre"
-  city: "New York"
-  id: "5000"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1942-01-09"
+  closing: "1942-01-10"
+counts:
+  previews: null
+  performances: 3
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "44th Street Theatre"
+      city: "New York"
+      start: "1942-01-09"
+      end: "1942-01-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dancing Ensemble"
+      performer: "Alcen Stuart"
+      person_id: "2345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Model"
+      performer: "Arline Harvey"
+      person_id: "6606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Barbara Heath"
+      person_id: "8249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Bettilu Ismailoff"
+      person_id: "10437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Betty Apple"
+      person_id: "10463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Betty De+Elmo"
+      person_id: "10556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Model"
+      performer: "Betty Douglas"
+      person_id: "10570"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Bob Norris"
+      person_id: "12107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Claire Loring"
+      person_id: "18376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Clarence Jaeger"
+      person_id: "18625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Model"
+      performer: "Dorothy Partington"
+      person_id: "25318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Dorothy Thomas"
+      person_id: "25433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Model"
+      performer: "Drucilla Strain"
+      person_id: "25850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Edith Laumer"
+      person_id: "27118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Elise Reiman"
+      person_id: "29438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballerina Comique"
+      performer: "Eugenia Delarova"
+      person_id: "32482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Model"
+      performer: "Evelyn Carmel"
+      person_id: "32824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jill Charters"
+      performer: "Evelyn Wyckoff"
+      person_id: "33045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Campbell"
+      performer: "Gower Champion"
+      person_id: "41384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Harry Pedersen"
+      person_id: "44295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baroness Helstrom"
+      performer: "Helen Windsor"
+      person_id: "45704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Hortense Kharklin"
+      person_id: "47325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kay"
+      performer: "Jeanne Tyler"
+      person_id: "54048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Model"
+      performer: "Joan Smith"
+      person_id: "56022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Otis Kibber"
+      performer: "Joe E Lewis"
+      person_id: "56308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Joseph Johnson"
+      person_id: "59703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Model"
+      performer: "Judith Ford"
+      person_id: "60694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "June Graham"
+      person_id: "61429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Ken Whelan"
+      person_id: "63248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Lorraine Latham"
+      person_id: "68742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballerina"
+      performer: "Lubov Rostova"
+      person_id: "69727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Phantom Lover"
+      performer: "\"ii\" Marc Platt"
+      person_id: "72041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Margery Moore"
+      person_id: "72786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Marion Lulling"
+      person_id: "74129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Mary Ann Crawford"
+      person_id: "75534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernie Bustard"
+      performer: "Mischa Auer"
+      person_id: "80463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elmer James"
+      performer: "Morton L Stevens"
+      person_id: "81939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Olga Suarez"
+      person_id: "85802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Model"
+      performer: "Patricia Donnelly"
+      person_id: "86968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Peter Kite Smith"
+      person_id: "89274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Phyllis Hill"
+      person_id: "90053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony Patterson"
+      performer: "Ronald Graham"
+      person_id: "95760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Roy Marshall"
+      person_id: "96577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Riverdale"
+      performer: "Ruth Weston"
+      person_id: "97481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alberto Zorel"
+      performer: "Stiano Braggiotti"
+      person_id: "101771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "4 Shoppers"
+      performer: "The Martins"
+      person_id: "103835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Babs Appleway"
+      performer: "Wynn Murray"
+      person_id: "112162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Zachary Solov"
+      person_id: "112484"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "John La Touche"
+      person_id: "57937"
+    - department: "direction"
+      role: "choreographer"
+      name: "George Balanchine"
+      person_id: "38332"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Romney Brent"
+      person_id: "95589"
+    - department: "design"
+      role: "costume designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+  producers:
+    - role: "producer"
+      name: "George Hale"
+      person_id: "38857"
+    - role: "producer (in association with)"
+      name: "Nelson Seabra"
+      person_id: "84404"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Lady Comes Across
@@ -34,8 +459,14 @@ sources:
 | Previewed from | — |
 | Closed | 1942-01-10 |
 | Performances | 3 |
-| Theatre | 44th Street Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | 44th Street Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,18 +479,53 @@ sources:
 | Ballerina Comique | Eugenia Delarova |
 | Baroness Helstrom | Helen Windsor |
 | Campbell | Gower Champion |
-| Dancing Ensemble | Alcen Stuart, Barbara Heath, Bettilu Ismailoff, Betty Apple, Betty De+Elmo, Bob Norris, Claire Loring, Clarence Jaeger, Dorothy Thomas, Edith Laumer, Elise Reiman, Harry Pedersen, Hortense Kharklin, Joseph Johnson, June Graham, Ken Whelan, Lorraine Latham, Margery Moore, Marion Lulling, Mary Ann Crawford, Olga Suarez, Peter Kite Smith, Phyllis Hill, Roy Marshall, Zachary Solov |
+| Dancing Ensemble | Bettilu Ismailoff |
+| Dancing Ensemble | Betty Apple |
+| Dancing Ensemble | Betty De+Elmo |
+| Dancing Ensemble | Zachary Solov |
+| Dancing Ensemble | Bob Norris |
+| Dancing Ensemble | Claire Loring |
+| Dancing Ensemble | Clarence Jaeger |
+| Dancing Ensemble | Alcen Stuart |
+| Dancing Ensemble | Dorothy Thomas |
+| Dancing Ensemble | Edith Laumer |
+| Dancing Ensemble | Elise Reiman |
+| Dancing Ensemble | Harry Pedersen |
+| Dancing Ensemble | Hortense Kharklin |
+| Dancing Ensemble | Joseph Johnson |
+| Dancing Ensemble | June Graham |
+| Dancing Ensemble | Ken Whelan |
+| Dancing Ensemble | Lorraine Latham |
+| Dancing Ensemble | Margery Moore |
+| Dancing Ensemble | Marion Lulling |
+| Dancing Ensemble | Mary Ann Crawford |
+| Dancing Ensemble | Barbara Heath |
+| Dancing Ensemble | Olga Suarez |
+| Dancing Ensemble | Peter Kite Smith |
+| Dancing Ensemble | Phyllis Hill |
+| Dancing Ensemble | Roy Marshall |
 | Elmer James | Morton L Stevens |
 | Ernie Bustard | Mischa Auer |
 | Jill Charters | Evelyn Wyckoff |
 | Kay | Jeanne Tyler |
-| Model | Arline Harvey, Betty Douglas, Dorothy Partington, Drucilla Strain, Evelyn Carmel, Joan Smith, Judith Ford, Patricia Donnelly |
+| Model | Betty Douglas |
+| Model | Dorothy Partington |
+| Model | Drucilla Strain |
+| Model | Evelyn Carmel |
+| Model | Joan Smith |
+| Model | Judith Ford |
+| Model | Arline Harvey |
+| Model | Patricia Donnelly |
 | Mrs. Riverdale | Ruth Weston |
 | Otis Kibber | Joe E Lewis |
 | The Phantom Lover | "ii" Marc Platt |
 | Tony Patterson | Ronald Graham |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -87,6 +553,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | George Hale |
 | producer (in association with) | Nelson Seabra |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -94,18 +568,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Fred Thompson |
 | production supervisor | Morrie Ryskind |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

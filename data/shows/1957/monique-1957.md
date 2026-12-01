@@ -1,30 +1,191 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321306"
 title: "Monique"
 slug: "monique-1957"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1957-10-22"
-closing_date: "1957-12-14"
-preview_date: null
-performances: 63
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "John Golden Theatre"
-  city: "New York"
-  id: "5043"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1957-10-22"
+  closing: "1957-12-14"
+counts:
+  previews: null
+  performances: 63
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "John Golden Theatre"
+      city: "New York"
+      start: "1957-10-22"
+      end: "1957-12-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lisette"
+      performer: "Deirdre Owen"
+      person_id: "22806"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fernand Ravinel"
+      performer: "Denholm Elliott"
+      person_id: "22928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andre"
+      performer: "Guy Sorel"
+      person_id: "42377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henriette"
+      performer: "Julie Bovasso"
+      person_id: "61144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucienne Ravinel"
+      performer: "Maureen Hurley"
+      person_id: "77071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gouttez"
+      performer: "Neil Fitzgerald"
+      person_id: "84121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Monique Rigaud"
+      performer: "Patricia Jessel"
+      person_id: "87015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Desire Merlin"
+      performer: "Percy Waram"
+      person_id: "88897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messenger"
+      performer: "William Myers"
+      person_id: "111219"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "costume designer"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Robert Lloyd"
+      person_id: "58444"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+  producers:
+    - role: "producer"
+      name: "Shepard Traube"
+      person_id: "99749"
+    - role: "producer (in association with)"
+      name: "Stephen W Sharmat"
+      person_id: "101428"
+  crew:
+    - role: "production stage manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "stage manager"
+      name: "Perry Bruskin"
+      person_id: "88929"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Monique (play)"
+  url: "https://en.wikipedia.org/wiki/Monique_%28play%29"
+  pageid: 82679262
+  match_score: 13
+  summary: "Monique is a drama in two acts and six scenes by Dorothy and Michael Blankfort that is based on the novel She Who Was No More by Boileau-Narcejac. It premiered on October 10, 1957, at The Playhouse on Rodney Square in Wilmington, Delaware. It transferred to Broadway's John Golden Theatre where it opened on October 22, 1957. A murder mystery thriller, the play was produced and directed by Shepard Traube and starred Denholm Elliott as Fernand Ravinel and Patricia Jessel as Dr. Monique Rigaud. The costumes were designed by Helene Pons."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Monique
 
 *Original play · opened 22 October 1957 at the John Golden Theatre, New York*
+
+## Summary
+
+Monique is a drama in two acts and six scenes by Dorothy and Michael Blankfort that is based on the novel She Who Was No More by Boileau-Narcejac. It premiered on October 10, 1957, at The Playhouse on Rodney Square in Wilmington, Delaware. It transferred to Broadway's John Golden Theatre where it opened on October 22, 1957. A murder mystery thriller, the play was produced and directed by Shepard Traube and starred Denholm Elliott as Fernand Ravinel and Patricia Jessel as Dr. Monique Rigaud. The costumes were designed by Helene Pons.
 
 ## Run
 
@@ -34,8 +195,14 @@ sources:
 | Previewed from | — |
 | Closed | 1957-12-14 |
 | Performances | 63 |
-| Theatre | John Golden Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | John Golden Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,7 +218,19 @@ sources:
 | Lucienne Ravinel | Maureen Hurley |
 | Messenger | William Myers |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -76,23 +255,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Bill Ross |
 | stage manager | Perry Bruskin |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Michael Blankfort |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Monique (play)](https://en.wikipedia.org/wiki/Monique_%28play%29) (CC BY-SA).

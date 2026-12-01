@@ -1,30 +1,309 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11405"
 title: "Translations"
 slug: "translations-2007"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2007-01-25"
-closing_date: "2007-03-11"
-preview_date: null
-performances: 53
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Biltmore Theatre"
-  city: "New York"
-  id: "5199"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2007-01-25"
+  closing: "2007-03-11"
+counts:
+  previews: null
+  performances: 53
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Biltmore Theatre"
+      city: "New York"
+      start: "2007-01-25"
+      end: "2007-03-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Owen"
+      performer: "Alan Cox"
+      person_id: "1790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant Yolland"
+      performer: "Chandler Williams"
+      person_id: "15801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manus"
+      performer: "David Costabile"
+      person_id: "21640"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy Jack"
+      performer: "Dermot Crowley"
+      person_id: "23145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridget"
+      performer: "Diane Landers"
+      person_id: "23391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridget"
+      performer: "Geraldine Hughes"
+      person_id: "39989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Lancey"
+      performer: "Graeme Malcolm"
+      person_id: "41758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doalty"
+      performer: "Jeremy Bobb"
+      person_id: "54713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy Jack"
+      performer: "Kenneth Tigar"
+      person_id: "63460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doalty"
+      performer: "Michael Fitzgerald"
+      person_id: "78663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sarah"
+      performer: "Morgan Hallett"
+      person_id: "81795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hugh"
+      performer: "Niall Buggy"
+      person_id: "84516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maire"
+      performer: "Susan Lynch"
+      person_id: "102135"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (original music)"
+      name: "Sam Jackson"
+      person_id: "98115"
+    - department: "direction"
+      role: "director of production (the mccarter theatre center)"
+      name: "David York"
+      person_id: "22446"
+    - department: "direction"
+      role: "mtc director of marketing"
+      name: "Debra A Waxman"
+      person_id: "22722"
+    - department: "direction"
+      role: "director"
+      name: "Garry Hynes"
+      person_id: "37653"
+    - department: "direction"
+      role: "mtc director of development"
+      name: "Jill Turner Lloyd"
+      person_id: "55412"
+    - department: "direction"
+      role: "mtc director of artistic operations"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - department: "direction"
+      role: "producing director (the mccarter theatre center)"
+      name: "Mara Isaacs"
+      person_id: "71952"
+    - department: "direction"
+      role: "mtc director of artistic development"
+      name: "Paige Evans"
+      person_id: "86564"
+    - department: "design"
+      role: "lighting designer"
+      name: "Davy Cunningham"
+      person_id: "22472"
+    - department: "design"
+      role: "scenic designer"
+      name: "Francis O'Connor"
+      person_id: "35061"
+    - department: "design"
+      role: "sound designer"
+      name: "John Leonard"
+      person_id: "57972"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Miriam Crowe"
+      person_id: "80386"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Peter R Feuchtwanger"
+      person_id: "89389"
+  producers:
+    - role: "producer"
+      name: "McCarter Theatre Company"
+      person_id: "77906"
+  crew:
+    - role: "stage manager"
+      name: "Kasey Ostopchuck"
+      person_id: "61965"
+    - role: "production stage manager"
+      name: "Richard Costabile"
+      person_id: "92620"
+    - role: "production manager"
+      name: "Ryan McMahon"
+      person_id: "97548"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2007-01-07"
+  last_week: "2007-03-11"
+  weeks: 10
+  total_gross: 2141231
+  total_attendance: 43049
+  total_performances: 53
+  average_ticket: 49.74
+  average_capacity_pct: 85.7
+  best_week: "2007-03-04"
+  best_week_gross: 272648
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2007-01-07"
+      gross: 119161
+      attendance: 2555
+      capacity_pct: 78.62
+      performances: 0
+    - week: "2007-01-14"
+      gross: 180854
+      attendance: 4468
+      capacity_pct: 85.92
+      performances: 0
+    - week: "2007-01-21"
+      gross: 182632
+      attendance: 4549
+      capacity_pct: 87.48
+      performances: 0
+    - week: "2007-01-28"
+      gross: 162707
+      attendance: 3864
+      capacity_pct: 74.31
+      performances: 5
+    - week: "2007-02-04"
+      gross: 234642
+      attendance: 4395
+      capacity_pct: 84.52
+      performances: 8
+    - week: "2007-02-11"
+      gross: 237997
+      attendance: 4319
+      capacity_pct: 83.06
+      performances: 8
+    - week: "2007-02-18"
+      gross: 251799
+      attendance: 4443
+      capacity_pct: 85.44
+      performances: 8
+    - week: "2007-02-25"
+      gross: 271233
+      attendance: 4812
+      capacity_pct: 92.54
+      performances: 8
+    - week: "2007-03-04"
+      gross: 272648
+      attendance: 4928
+      capacity_pct: 94.77
+      performances: 8
+    - week: "2007-03-11"
+      gross: 227558
+      attendance: 4716
+      capacity_pct: 90.69
+      performances: 8
+wikipedia:
+  title: "Translations (play)"
+  url: "https://en.wikipedia.org/wiki/Translations_%28play%29"
+  pageid: 740705
+  match_score: 8
+  summary: "Translations is a three-act play by Irish playwright Brian Friel, written in 1980. It is set in Baile Beag (Ballybeg), a County Donegal village in 19th-century Ireland. Friel has said that Translations is \"a play about language and only about language\", but it deals with a wide range of issues, stretching from language and communication to Irish history and cultural imperialism. Friel said that his play \"should have been written in Irish\" but, despite this fact, he carefully crafted  the verbal action in English, bringing the political questions of the play into focus. Baile Beag (\"Small Town\") is a fictional village, created by Friel as a setting for several of his plays, although there are many real places called Ballybeg throughout Ireland."
+  plot: "The play is set in the quiet community of Baile Beag (later anglicised to Ballybeg), in County Donegal, in 1833. Many of the inhabitants have little experience of the world outside the village. In spite of this, tales about Greek goddesses are as commonplace as those about the potato crops, and, in addition to Irish, Latin and Greek are spoken in the local hedge school. Friel uses language as a tool to highlight the problems of communication — lingual, cultural, and generational. Both Irish and English characters in the play \"speak\" their respective languages, but in actuality it is English that is mostly spoken by the actors. This allows the audience to understand all the languages, as if a translator was provided. However, onstage, the characters cannot comprehend each other. This is due to lack of compromise from both parties, the English and Irish, to learn the others' language, a metaphor for the wider barrier that is between the two parties."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Translations
 
 *Revival play · opened 25 January 2007 at the Biltmore Theatre, New York*
+
+## Summary
+
+Translations is a three-act play by Irish playwright Brian Friel, written in 1980. It is set in Baile Beag (Ballybeg), a County Donegal village in 19th-century Ireland. Friel has said that Translations is "a play about language and only about language", but it deals with a wide range of issues, stretching from language and communication to Irish history and cultural imperialism. Friel said that his play "should have been written in Irish" but, despite this fact, he carefully crafted  the verbal action in English, bringing the political questions of the play into focus. Baile Beag ("Small Town") is a fictional village, created by Friel as a setting for several of his plays, although there are many real places called Ballybeg throughout Ireland.
 
 ## Run
 
@@ -34,25 +313,38 @@ sources:
 | Previewed from | — |
 | Closed | 2007-03-11 |
 | Performances | 53 |
-| Theatre | Biltmore Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Biltmore Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Bridget | Diane Landers, Geraldine Hughes |
+| Bridget | Diane Landers |
+| Bridget | Geraldine Hughes |
 | Captain Lancey | Graeme Malcolm |
-| Doalty | Jeremy Bobb, Michael Fitzgerald |
+| Doalty | Jeremy Bobb |
+| Doalty | Michael Fitzgerald |
 | Hugh | Niall Buggy |
-| Jimmy Jack | Dermot Crowley, Kenneth Tigar |
+| Jimmy Jack | Dermot Crowley |
+| Jimmy Jack | Kenneth Tigar |
 | Lieutenant Yolland | Chandler Williams |
 | Maire | Susan Lynch |
 | Manus | David Costabile |
 | Owen | Alan Cox |
 | Sarah | Morgan Hallett |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -102,6 +394,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Richard Costabile |
 | stage manager | Kasey Ostopchuck |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -112,17 +408,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 10 |
+| First report | 2007-01-07 |
+| Last report | 2007-03-11 |
+| Total gross | $2,141,231 |
+| Paid attendance | 43,049 |
+| Reported performances | 53 |
+| Average ticket | $49.74 |
+| Average capacity | 85.7% |
+| Best week | 2007-03-04 · $272,648 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The play is set in the quiet community of Baile Beag (later anglicised to Ballybeg), in County Donegal, in 1833. Many of the inhabitants have little experience of the world outside the village. In spite of this, tales about Greek goddesses are as commonplace as those about the potato crops, and, in addition to Irish, Latin and Greek are spoken in the local hedge school. Friel uses language as a tool to highlight the problems of communication — lingual, cultural, and generational. Both Irish and English characters in the play "speak" their respective languages, but in actuality it is English that is mostly spoken by the actors. This allows the audience to understand all the languages, as if a translator was provided. However, onstage, the characters cannot comprehend each other. This is due to lack of compromise from both parties, the English and Irish, to learn the others' language, a metaphor for the wider barrier that is between the two parties.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Translations (play)](https://en.wikipedia.org/wiki/Translations_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

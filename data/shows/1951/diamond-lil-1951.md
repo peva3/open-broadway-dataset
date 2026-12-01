@@ -1,30 +1,444 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323471"
 title: "Diamond Lil"
 slug: "diamond-lil-1951"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1951-09-14"
-closing_date: "1951-11-10"
-preview_date: null
-performances: 67
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1951-09-14"
+  closing: "1951-11-10"
+counts:
+  previews: null
+  performances: 67
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "1951-09-14"
+      end: "1951-11-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Bowery Musician"
+      performer: "Adrian Tei"
+      person_id: "1178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Al Durand"
+      person_id: "1563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally"
+      performer: "Alice Martin"
+      person_id: "3379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ann Greeley"
+      person_id: "5280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Anne Sorenson"
+      person_id: "5917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ragtime"
+      performer: "Arnold New"
+      person_id: "6730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bowery Musician"
+      performer: "Bernie Friedland"
+      person_id: "9784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor"
+      performer: "Bert Remsen"
+      person_id: "9905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bill McElheny"
+      person_id: "11206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie"
+      performer: "Charles Brown"
+      person_id: "16013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flynn"
+      performer: "Charles G Martin"
+      person_id: "16326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Clara Cubitt"
+      person_id: "18471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Cummings"
+      performer: "Dan Matthews"
+      person_id: "20697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss West's Accompanist"
+      performer: "David Lapin"
+      person_id: "21960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edward Marsh"
+      person_id: "28114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lefty"
+      performer: "Fred Ardath"
+      person_id: "36289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gabrielle Gray"
+      person_id: "37463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spike"
+      performer: "George Warren"
+      person_id: "39588"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Guy Costa"
+      person_id: "42321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doheny"
+      performer: "Harry Kadison"
+      person_id: "44106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry"
+      performer: "Harry Warren"
+      person_id: "44499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flo"
+      performer: "Helen Waters"
+      person_id: "45685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill"
+      performer: "Jack Howard"
+      person_id: "50344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juarez"
+      performer: "James Courtney"
+      person_id: "51367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike"
+      performer: "James Fallon"
+      person_id: "51500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Card Player"
+      performer: "Jerry Ford"
+      person_id: "54924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Card Player"
+      performer: "Les Colodny"
+      person_id: "66599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pete the Duke"
+      performer: "Lester Laurence"
+      person_id: "66841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lillian Martin"
+      person_id: "67470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kitty"
+      performer: "Linda King"
+      person_id: "67776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie"
+      performer: "Lois Harmon"
+      person_id: "68331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacobson"
+      performer: "Louis Nussbaum"
+      person_id: "69211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie"
+      performer: "Louise Jenkins"
+      person_id: "69500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lucile Peroni"
+      person_id: "69829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diamond Lil"
+      performer: "Mae West"
+      person_id: "71596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara"
+      performer: "Marion Gates"
+      person_id: "74060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marjery Ardath"
+      person_id: "74302"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kane"
+      performer: "Patsy Perroni"
+      person_id: "87315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim"
+      performer: "Richard King"
+      person_id: "92879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bowery Musician"
+      performer: "Roy Johnson"
+      person_id: "96556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frances"
+      performer: "Sally Lewis"
+      person_id: "97951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dan Darcy"
+      performer: "Sid Lawson"
+      person_id: "100032"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chick Clark"
+      performer: "Val Gould"
+      person_id: "106528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gus Jordan"
+      performer: "Walter Petrie"
+      person_id: "109254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bowery Musician"
+      performer: "Willie Creager"
+      person_id: "111755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rita"
+      performer: "Zolya Talma"
+      person_id: "112632"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "David Lapin"
+      person_id: "21960"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Charles K Freeman"
+      person_id: "16543"
+  producers:
+    - role: "producer"
+      name: "George Brandt"
+      person_id: "38414"
+  crew:
+    - role: "stage manager"
+      name: "Michael Ellis"
+      person_id: "78632"
+    - role: "assistant stage manager"
+      name: "Patsy Perroni"
+      person_id: "87315"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Diamond Lil (play)"
+  url: "https://en.wikipedia.org/wiki/Diamond_Lil_%28play%29"
+  pageid: 5923877
+  match_score: 11
+  summary: "Diamond Lil is a 1928 play by American actress and playwright Mae West. Prior to Diamond Lil, she had written a number of plays that were closed down due to either poor ticket sales or censorship issues with the establishments of the time, despite the fact that many high-ranking officials attended these plays.  Diamond Lil, about a racy woman in the 1890s, was her first major Broadway success, and was the basis for her character Lady Lou in her 1933 film She Done Him Wrong.\nBoth West and the play were the final performers at the Nixon Theater in Pittsburgh, Pennsylvania before the theater was closed for a skyscraper development on April 29, 1950."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Diamond Lil
 
 *Revival play · opened 14 September 1951 at the Broadway Theatre (Broadway), New York*
+
+## Summary
+
+Diamond Lil is a 1928 play by American actress and playwright Mae West. Prior to Diamond Lil, she had written a number of plays that were closed down due to either poor ticket sales or censorship issues with the establishments of the time, despite the fact that many high-ranking officials attended these plays.  Diamond Lil, about a racy woman in the 1890s, was her first major Broadway success, and was the basis for her character Lady Lou in her 1933 film She Done Him Wrong.
+Both West and the play were the final performers at the Nixon Theater in Pittsburgh, Pennsylvania before the theater was closed for a skyscraper development on April 29, 1950.
 
 ## Run
 
@@ -34,8 +448,14 @@ sources:
 | Previewed from | — |
 | Closed | 1951-11-10 |
 | Performances | 67 |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,15 +464,29 @@ sources:
 | Barbara | Marion Gates |
 | Bessie | Lois Harmon |
 | Bill | Jack Howard |
-| Bowery Musician | Adrian Tei, Bernie Friedland, Roy Johnson, Willie Creager |
+| Bowery Musician | Willie Creager |
+| Bowery Musician | Adrian Tei |
+| Bowery Musician | Roy Johnson |
+| Bowery Musician | Bernie Friedland |
 | Captain Cummings | Dan Matthews |
-| Card Player | Jerry Ford, Les Colodny |
+| Card Player | Jerry Ford |
+| Card Player | Les Colodny |
 | Charlie | Charles Brown |
 | Chick Clark | Val Gould |
 | Dan Darcy | Sid Lawson |
 | Diamond Lil | Mae West |
 | Doheny | Harry Kadison |
-| Ensemble | Al Durand, Ann Greeley, Anne Sorenson, Bill McElheny, Clara Cubitt, Edward Marsh, Gabrielle Gray, Guy Costa, Lillian Martin, Lucile Peroni, Marjery Ardath |
+| Ensemble | Bill McElheny |
+| Ensemble | Al Durand |
+| Ensemble | Clara Cubitt |
+| Ensemble | Edward Marsh |
+| Ensemble | Gabrielle Gray |
+| Ensemble | Guy Costa |
+| Ensemble | Ann Greeley |
+| Ensemble | Anne Sorenson |
+| Ensemble | Lillian Martin |
+| Ensemble | Lucile Peroni |
+| Ensemble | Marjery Ardath |
 | Flo | Helen Waters |
 | Flynn | Charles G Martin |
 | Frances | Sally Lewis |
@@ -74,7 +508,11 @@ sources:
 | Sally | Alice Martin |
 | Spike | George Warren |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -87,6 +525,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | Role | Person |
 | --- | --- |
 | director (staging) | Charles K Freeman |
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -103,6 +545,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Patsy Perroni |
 | stage manager | Michael Ellis |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -110,17 +556,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | music contractor | Jack Baker |
 | playwright | Mae West |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Diamond Lil (play)](https://en.wikipedia.org/wiki/Diamond_Lil_%28play%29) (CC BY-SA).

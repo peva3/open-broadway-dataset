@@ -1,25 +1,187 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321062"
 title: "Leaf and Bough"
 slug: "leaf-and-bough-1949"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1949-01-21"
-closing_date: "1949-01-22"
-preview_date: null
-performances: 3
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1949-01-21"
+  closing: "1949-01-22"
+counts:
+  previews: null
+  performances: 3
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1949-01-21"
+      end: "1949-01-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Laura Campbell"
+      performer: "Alice Reinheart"
+      person_id: "3439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bert Warren"
+      performer: "Anthony Ross"
+      person_id: "6256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Glenn Campbell"
+      performer: "Charlton Heston"
+      person_id: "17408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nan Warren"
+      performer: "Coleen Gray"
+      person_id: "19275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederick Campbell"
+      performer: "David White"
+      person_id: "22418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Myra Warren"
+      performer: "Dorothy Elder"
+      person_id: "25056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harlan Adams"
+      performer: "Jared Reed"
+      person_id: "53070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attie Warren"
+      performer: "Louise Buckley"
+      person_id: "69373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Warren"
+      performer: "Mary Linn Beller"
+      person_id: "75998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mark Campbell"
+      performer: "Richard Hart"
+      person_id: "92799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Vincent Cullen"
+      performer: "Tom McElhany"
+      person_id: "105507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandpa Nelson"
+      performer: "William Jeffrey"
+      person_id: "110954"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
+    - department: "design"
+      role: "scenic designer"
+      name: "Carl Kent"
+      person_id: "14318"
+  producers:
+    - role: "producer"
+      name: "Charles P Heidt"
+      person_id: "16814"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Leaf and Bough
@@ -34,8 +196,14 @@ sources:
 | Previewed from | — |
 | Closed | 1949-01-22 |
 | Performances | 3 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -54,7 +222,15 @@ sources:
 | Myra Warren | Dorothy Elder |
 | Nan Warren | Coleen Gray |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -74,24 +250,49 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Charles P Heidt |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Joseph Hayes |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

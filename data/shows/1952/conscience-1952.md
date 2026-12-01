@@ -1,30 +1,128 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-321165"
 title: "Conscience"
 slug: "conscience-1952"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1952-05-15"
-closing_date: "1952-05-17"
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1952-05-15"
+  closing: "1952-05-17"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1952-05-15"
+      end: "1952-05-17"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Robert Burgos"
+      performer: "Maurice Schwartz"
+      person_id: "77224"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Maurice Schwartz"
+      person_id: "77224"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer (by arrangement with)"
+      name: "Jack Small"
+      person_id: "50659"
+  crew:
+    - role: "stage manager"
+      name: "Edward Scanlon"
+      person_id: "28274"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Conscience (play)"
+  url: "https://en.wikipedia.org/wiki/Conscience_%28play%29"
+  pageid: 73395267
+  match_score: 6
+  summary: "Conscience; or, The Bridal Night is an 1821 tragedy by the Irish writer James Haynes. It premiered at the Theatre Royal, Drury Lane in London on 21 February 1821. The original cast included Sarah West as Elmira, John Powell as Duke of Venice, John Cooper as Arsenio, James William Wallack as Lorenzo. It was acted five times on its original run. It then appeared at the Anthony Street Theatre in New York in May 1821. Haynes dedicated the play to James Perry. John Genest considered the play's language better than its plot."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Conscience
 
 *Original play · opened 15 May 1952 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+Conscience; or, The Bridal Night is an 1821 tragedy by the Irish writer James Haynes. It premiered at the Theatre Royal, Drury Lane in London on 21 February 1821. The original cast included Sarah West as Elmira, John Powell as Duke of Venice, John Cooper as Arsenio, James William Wallack as Lorenzo. It was acted five times on its original run. It then appeared at the Anthony Street Theatre in New York in May 1821. Haynes dedicated the play to James Perry. John Genest considered the play's language better than its plot.
 
 ## Run
 
@@ -34,8 +132,14 @@ sources:
 | Previewed from | — |
 | Closed | 1952-05-17 |
 | Performances | 4 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +147,15 @@ sources:
 | --- | --- |
 | Robert Burgos | Maurice Schwartz |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -70,23 +182,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Edward Scanlon |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Pedro Bloch |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Conscience (play)](https://en.wikipedia.org/wiki/Conscience_%28play%29) (CC BY-SA).

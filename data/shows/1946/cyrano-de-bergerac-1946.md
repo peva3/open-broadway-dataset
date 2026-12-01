@@ -1,30 +1,375 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311716"
 title: "Cyrano de Bergerac"
 slug: "cyrano-de-bergerac-1946"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1946-10-08"
-closing_date: "1947-03-22"
-preview_date: null
-performances: 193
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Alvin Theatre"
-  city: "New York"
-  id: "6905"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1946-10-08"
+  closing: "1947-03-22"
+counts:
+  previews: null
+  performances: 193
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1946-10-08"
+      end: "1947-03-22"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Le Vicomte de Valvert"
+      performer: "Anthony Jordan"
+      person_id: "6192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Porter"
+      performer: "Benedict McQuarrie"
+      person_id: "9363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brisaille"
+      performer: "Bert Whitley"
+      person_id: "9935"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles Summers"
+      person_id: "17024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christian De Neuvillette"
+      performer: "Ernest Graves"
+      person_id: "31504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roxane"
+      performer: "Frances Reid"
+      person_id: "34794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carbon de Castel Jaloux"
+      performer: "Francis Compton"
+      person_id: "34979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Meddler"
+      performer: "Francis Letton"
+      person_id: "35043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George B Oliver"
+      person_id: "38324"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ragueneau"
+      performer: "Hiram Sherman"
+      person_id: "47087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellerose"
+      performer: "Howard Wierum"
+      person_id: "47569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Comedienne"
+      performer: "Jacqueline Soans"
+      person_id: "50986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Marquis"
+      performer: "John O'Connor"
+      person_id: "58250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cyrano de Bergerac"
+      performer: "José Ferrer"
+      person_id: "60417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lee Baxter"
+      person_id: "65560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Leonardo Cimino"
+      person_id: "66476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Montfleury"
+      performer: "Leopold Badia"
+      person_id: "66562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marion Clements"
+      person_id: "73999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Soubrette"
+      performer: "Mary Jane Kersey"
+      person_id: "75905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother Marguerite"
+      performer: "Nan McFarland"
+      person_id: "83369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Cut Purse"
+      performer: "Nick Dennis"
+      person_id: "84660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Orange Girl"
+      performer: "Patricia Wheel"
+      person_id: "87124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Cadet"
+      performer: "Paul Wilson"
+      person_id: "88093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roxane's Duenna"
+      performer: "Paula Laurence"
+      person_id: "88147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Claire"
+      performer: "Phyllis Hill"
+      person_id: "90053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Le Comte de Guiche"
+      performer: "Ralph Clanton"
+      person_id: "91031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Lackey"
+      performer: "Ralph Meeker"
+      person_id: "91123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Carroll"
+      person_id: "93858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jodelet"
+      performer: "Robinson Stone"
+      person_id: "95208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Samuel N Kirkham"
+      person_id: "98394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lackey"
+      performer: "Stewart Long"
+      person_id: "101757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Toni Brown"
+      person_id: "105787"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vincent Donahue"
+      person_id: "107412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wallace Widdecombe"
+      person_id: "108855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Walter Kelly"
+      person_id: "109147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Le Bret"
+      performer: "William Woodson"
+      person_id: "111726"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Paul Bowles"
+      person_id: "87470"
+    - department: "direction"
+      role: "director"
+      name: "Melchor G Ferrer"
+      person_id: "78070"
+    - department: "design"
+      role: "costume designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+  producers:
+    - role: "producer"
+      name: "José Ferrer"
+      person_id: "60417"
+  crew:
+    - role: "assistant stage manager"
+      name: "Robinson Stone"
+      person_id: "95208"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Cyrano de Bergerac (play)"
+  url: "https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29"
+  pageid: 1506060
+  match_score: 8
+  summary: "Cyrano de Bergerac ( SIRR-ə-noh də BUR-zhə-rak, – BAIR-, French: [siʁano d(ə) bɛʁʒəʁak]) is a French play written in 1897 by Edmond Rostand. The play  includes elements of the life of the 17th-century novelist and playwright Cyrano de Bergerac, along with elements of invention and myth. Cyrano's large nose is based on reality (see the accompanying portrait)  but in performance of the play is usually exaggerated.\nThe entire play is written in verse, in rhyming couplets of twelve syllables per line, very close to the classical alexandrine form, but the verses sometimes lack a caesura. It is also meticulously researched, down to the names of the members of the Académie française and the dames précieuses glimpsed before the performance in the first scene.\nThe play has been translated and performed many times, and it is responsible for introducing the word panache into the English language. The character of Cyrano himself makes reference to \"my panache\" in the play. The most famous English translations are those by Brian Hooker, Anthony Burgess, and Louis Untermeyer."
+  plot: "Hercule Savinien de Cyrano de Bergerac, a cadet (nobleman serving as a soldier) in the French Army, is a brash, strong-willed man of many talents. In addition to being a remarkable duelist, he is a gifted, joyful poet who also plays music. However, he has an obnoxiously large nose, which causes him to doubt himself. This doubt prevents him from expressing his love for his distant cousin, the beautiful and intellectual Roxane, as he believes that his ugliness would bar him from the \"dream of being loved by even an ugly woman.\"  Roxane loves the fair Christian de Neuvillette, who is too tongue-tied to romance her.  Cyrano famously writes love letters to Roxane, pretending to be Christian."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Cyrano de Bergerac
 
 *Revival play · opened 08 October 1946 at the Alvin Theatre, New York*
+
+## Summary
+
+Cyrano de Bergerac ( SIRR-ə-noh də BUR-zhə-rak, – BAIR-, French: [siʁano d(ə) bɛʁʒəʁak]) is a French play written in 1897 by Edmond Rostand. The play  includes elements of the life of the 17th-century novelist and playwright Cyrano de Bergerac, along with elements of invention and myth. Cyrano's large nose is based on reality (see the accompanying portrait)  but in performance of the play is usually exaggerated.
+The entire play is written in verse, in rhyming couplets of twelve syllables per line, very close to the classical alexandrine form, but the verses sometimes lack a caesura. It is also meticulously researched, down to the names of the members of the Académie française and the dames précieuses glimpsed before the performance in the first scene.
+The play has been translated and performed many times, and it is responsible for introducing the word panache into the English language. The character of Cyrano himself makes reference to "my panache" in the play. The most famous English translations are those by Brian Hooker, Anthony Burgess, and Louis Untermeyer.
 
 ## Run
 
@@ -34,8 +379,14 @@ sources:
 | Previewed from | — |
 | Closed | 1947-03-22 |
 | Performances | 193 |
-| Theatre | Alvin Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +407,17 @@ sources:
 | Carbon de Castel Jaloux | Francis Compton |
 | Christian De Neuvillette | Ernest Graves |
 | Cyrano de Bergerac | José Ferrer |
-| Ensemble | Charles Summers, George B Oliver, Lee Baxter, Leonardo Cimino, Marion Clements, Robert Carroll, Samuel N Kirkham, Toni Brown, Vincent Donahue, Wallace Widdecombe, Walter Kelly |
+| Ensemble | Toni Brown |
+| Ensemble | Vincent Donahue |
+| Ensemble | Wallace Widdecombe |
+| Ensemble | Walter Kelly |
+| Ensemble | Charles Summers |
+| Ensemble | George B Oliver |
+| Ensemble | Lee Baxter |
+| Ensemble | Leonardo Cimino |
+| Ensemble | Marion Clements |
+| Ensemble | Robert Carroll |
+| Ensemble | Samuel N Kirkham |
 | Jodelet | Robinson Stone |
 | Le Bret | William Woodson |
 | Le Comte de Guiche | Ralph Clanton |
@@ -68,7 +429,11 @@ sources:
 | Roxane's Duenna | Paula Laurence |
 | Sister Claire | Phyllis Hill |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -103,6 +468,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | assistant stage manager | Robinson Stone |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -110,17 +479,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Edmond Rostand |
 | production supervisor | Arthur S Friend |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Hercule Savinien de Cyrano de Bergerac, a cadet (nobleman serving as a soldier) in the French Army, is a brash, strong-willed man of many talents. In addition to being a remarkable duelist, he is a gifted, joyful poet who also plays music. However, he has an obnoxiously large nose, which causes him to doubt himself. This doubt prevents him from expressing his love for his distant cousin, the beautiful and intellectual Roxane, as he believes that his ugliness would bar him from the "dream of being loved by even an ugly woman."  Roxane loves the fair Christian de Neuvillette, who is too tongue-tied to romance her.  Cyrano famously writes love letters to Roxane, pretending to be Christian.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Cyrano de Bergerac (play)](https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29) (CC BY-SA).

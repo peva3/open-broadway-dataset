@@ -1,30 +1,619 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5806"
 title: "Magdalena"
 slug: "magdalena-1948"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1948-09-20"
-closing_date: "1948-12-04"
-preview_date: null
-performances: 88
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Ziegfeld Theatre"
-  city: "New York"
-  id: "7493"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1948-09-20"
+  closing: "1948-12-04"
+counts:
+  previews: null
+  performances: 88
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Ziegfeld Theatre"
+      city: "New York"
+      start: "1948-09-20"
+      end: "1948-12-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Singer"
+      performer: "Arthur Brey"
+      person_id: "6875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Arthur Veiga"
+      person_id: "7360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Audrey Guard"
+      person_id: "7615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Betty Brusher"
+      person_id: "10512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Betty Flannagan"
+      person_id: "10586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chanteuse"
+      performer: "Betty Huff"
+      person_id: "10646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Bill Miller"
+      person_id: "11213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Lopez"
+      performer: "Carl Milletaire"
+      person_id: "14343"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Christine Matsios"
+      person_id: "17948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dale Lefler"
+      person_id: "20531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria"
+      performer: "Dorothy Sarnoff"
+      person_id: "25376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Blanco"
+      performer: "Ferdinand Hilt"
+      person_id: "33667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Fred Cuelar"
+      person_id: "36362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Old One"
+      performer: "Gene Curtsinger"
+      person_id: "37920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Padre Josef"
+      performer: "Gerhard Pechner"
+      person_id: "40057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Gwenn LaKind"
+      person_id: "42456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ramon"
+      performer: "Henry Reese"
+      person_id: "46340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Carabana"
+      performer: "Hugo Haas"
+      person_id: "47771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teresa"
+      performer: "Irra Petina"
+      person_id: "48700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jean Bishop"
+      person_id: "53443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jeanne Eisen"
+      person_id: "53965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joan Morton"
+      person_id: "55989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Joe Mazzolini"
+      person_id: "56415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Huck"
+      person_id: "57762"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "\"iv\" John King"
+      person_id: "57887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pedro"
+      performer: "John Raitt"
+      person_id: "58393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zoggie"
+      performer: "John Schickling"
+      person_id: "58514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Judy Landon"
+      person_id: "60798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Kahler Flock"
+      person_id: "61689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juan"
+      performer: "Leonard Morganthaler"
+      person_id: "66422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Leonard Taylor"
+      person_id: "66464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Libby Burke"
+      person_id: "67141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danseuse"
+      performer: "Lorraine Miller"
+      person_id: "68749"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lucy Andonian"
+      person_id: "69995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailadora"
+      performer: "Marie Groscup"
+      person_id: "73496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Marion Begin"
+      person_id: "73964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Martha Flynn"
+      person_id: "75080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Mary Menzies"
+      person_id: "76107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Mary Wood"
+      person_id: "76348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Matt Mattox"
+      person_id: "76606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Maurice Monte"
+      person_id: "77200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solis"
+      performer: "Melva Niles"
+      person_id: "78139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Michael Sandin"
+      person_id: "79145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Michael Scrittorale"
+      person_id: "79156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Norma Doggett"
+      person_id: "85284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chico"
+      performer: "Patricia Kirkland"
+      person_id: "87028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Patrick Kirk"
+      person_id: "87214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Paul Steffen"
+      person_id: "88018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Peter De Bear"
+      person_id: "89098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manuel"
+      performer: "Peter Fields"
+      person_id: "89142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Phyllis Kramer"
+      person_id: "90064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ralph Angell"
+      person_id: "90995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Ralph Graves"
+      person_id: "91070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ralph Smith"
+      person_id: "91184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Rita Charise"
+      person_id: "93456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Hudson"
+      person_id: "94269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Robert Meser"
+      person_id: "94537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Robert Thompson"
+      person_id: "94894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Rosarita Varela"
+      person_id: "96026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ross Lynch"
+      person_id: "96404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Domo"
+      performer: "Roy Raymond"
+      person_id: "96611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Sofia Derue"
+      person_id: "100447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Stanley Roseman"
+      person_id: "100945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Stephen Esail"
+      person_id: "101258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sue Remos"
+      person_id: "101943"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Theresa Piper"
+      person_id: "104257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Tommy Gleason"
+      person_id: "105726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Trudy DeLuz"
+      person_id: "106252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Vera Ford"
+      person_id: "106858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Verne Miller"
+      person_id: "106983"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Arthur Kay"
+      person_id: "7105"
+    - department: "music"
+      role: "orchestrator"
+      name: "Heitor Villa Lobos"
+      person_id: "44955"
+    - department: "music"
+      role: "lyricist"
+      name: "Robert Wright"
+      person_id: "95018"
+    - department: "music"
+      role: "choral director"
+      name: "Robert Zeller"
+      person_id: "95029"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Gwen Verdon"
+      person_id: "42421"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Jules Dassin"
+      person_id: "60849"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Magdalena: a Musical Adventure"
+  url: "https://en.wikipedia.org/wiki/Magdalena%3A_a_Musical_Adventure"
+  pageid: 10893245
+  match_score: 5
+  summary: "Magdalena: a Musical Adventure is a folk operetta in two acts with music by Heitor Villa-Lobos, original book by Frederick Hazlitt Brennan and Homer Curran, and lyrics and musical adaptations by Robert Wright and George Forrest."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Magdalena
 
 *Original musical · opened 20 September 1948 at the Ziegfeld Theatre, New York*
+
+## Summary
+
+Magdalena: a Musical Adventure is a folk operetta in two acts with music by Heitor Villa-Lobos, original book by Frederick Hazlitt Brennan and Homer Curran, and lyrics and musical adaptations by Robert Wright and George Forrest.
 
 ## Run
 
@@ -34,8 +623,14 @@ sources:
 | Previewed from | — |
 | Closed | 1948-12-04 |
 | Performances | 88 |
-| Theatre | Ziegfeld Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Ziegfeld Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,8 +639,26 @@ sources:
 | Bailadora | Marie Groscup |
 | Chanteuse | Betty Huff |
 | Chico | Patricia Kirkland |
-| Child | Fred Cuelar, Patrick Kirk, Peter De Bear, Rosarita Varela |
-| Dancer | Bill Miller, Dale Lefler, Joan Morton, Judy Landon, Libby Burke, Mary Menzies, Matt Mattox, Michael Sandin, Michael Scrittorale, Norma Doggett, Paul Steffen, Ralph Smith, Rita Charise, Robert Thompson, Sue Remos, Verne Miller |
+| Child | Fred Cuelar |
+| Child | Patrick Kirk |
+| Child | Peter De Bear |
+| Child | Rosarita Varela |
+| Dancer | Sue Remos |
+| Dancer | Verne Miller |
+| Dancer | Bill Miller |
+| Dancer | Dale Lefler |
+| Dancer | Joan Morton |
+| Dancer | Judy Landon |
+| Dancer | Libby Burke |
+| Dancer | Mary Menzies |
+| Dancer | Matt Mattox |
+| Dancer | Michael Sandin |
+| Dancer | Michael Scrittorale |
+| Dancer | Norma Doggett |
+| Dancer | Paul Steffen |
+| Dancer | Ralph Smith |
+| Dancer | Rita Charise |
+| Dancer | Robert Thompson |
 | Danseuse | Lorraine Miller |
 | Doctor Lopez | Carl Milletaire |
 | General Carabana | Hugo Haas |
@@ -57,15 +670,48 @@ sources:
 | Padre Josef | Gerhard Pechner |
 | Pedro | John Raitt |
 | Ramon | Henry Reese |
-| Servant | Arthur Veiga, Ralph Graves, Robert Meser |
-| Singer | "iv" John King, Arthur Brey, Audrey Guard, Betty Brusher, Betty Flannagan, Christine Matsios, Gwenn LaKind, Jean Bishop, Jeanne Eisen, Joe Mazzolini, John Huck, Kahler Flock, Leonard Taylor, Lucy Andonian, Marion Begin, Martha Flynn, Mary Wood, Phyllis Kramer, Ralph Angell, Robert Hudson, Ross Lynch, Sofia Derue, Stanley Roseman, Stephen Esail, Theresa Piper, Tommy Gleason, Trudy DeLuz, Vera Ford |
+| Servant | Arthur Veiga |
+| Servant | Ralph Graves |
+| Servant | Robert Meser |
+| Singer | Sofia Derue |
+| Singer | Stanley Roseman |
+| Singer | Stephen Esail |
+| Singer | Theresa Piper |
+| Singer | Betty Brusher |
+| Singer | Tommy Gleason |
+| Singer | Betty Flannagan |
+| Singer | Trudy DeLuz |
+| Singer | Vera Ford |
+| Singer | Christine Matsios |
+| Singer | Gwenn LaKind |
+| Singer | Jean Bishop |
+| Singer | Jeanne Eisen |
+| Singer | Joe Mazzolini |
+| Singer | John Huck |
+| Singer | "iv" John King |
+| Singer | Kahler Flock |
+| Singer | Leonard Taylor |
+| Singer | Arthur Brey |
+| Singer | Lucy Andonian |
+| Singer | Marion Begin |
+| Singer | Martha Flynn |
+| Singer | Audrey Guard |
+| Singer | Mary Wood |
+| Singer | Phyllis Kramer |
+| Singer | Ralph Angell |
+| Singer | Robert Hudson |
+| Singer | Ross Lynch |
 | Soldier | Maurice Monte |
 | Solis | Melva Niles |
 | Teresa | Irra Petina |
 | The Old One | Gene Curtsinger |
 | Zoggie | John Schickling |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -83,6 +729,22 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant choreographer | Gwen Verdon |
 | director (staging) | Jules Dassin |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -90,18 +752,36 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | costumes | Irene Sharaff |
 | dance captain | Matt Mattox |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Magdalena: a Musical Adventure](https://en.wikipedia.org/wiki/Magdalena%3A_a_Musical_Adventure) (CC BY-SA).

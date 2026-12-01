@@ -1,30 +1,302 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11381"
 title: "The Vertical Hour"
 slug: "the-vertical-hour-2006"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "2006-11-30"
-closing_date: "2007-03-11"
-preview_date: null
-performances: 117
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2006-11-30"
+  closing: "2007-03-11"
+counts:
+  previews: null
+  performances: 117
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "2006-11-30"
+      end: "2007-03-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Philip Lucas"
+      performer: "Andrew Scott"
+      person_id: "4795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oliver Lucas"
+      performer: "Bill Nighy"
+      person_id: "11224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Terri Scholes"
+      performer: "Crystal Noelle"
+      person_id: "20081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dennis Dutton"
+      performer: "Dan Bittner"
+      person_id: "20600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nadia Blye"
+      performer: "Jennifer Roszell"
+      person_id: "54597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nadia Blye"
+      performer: "Julianne Moore"
+      person_id: "61128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philip Lucas"
+      performer: "Matthew Humphreys"
+      person_id: "76710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Terri Scholes"
+      performer: "Rutina Wesley"
+      person_id: "97518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oliver Lucas"
+      performer: "Steven Crossley"
+      person_id: "101639"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "associate director"
+      name: "BT McNicholl"
+      person_id: "8013"
+    - department: "direction"
+      role: "director"
+      name: "Sam Mendes"
+      person_id: "98157"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "sound designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Jennifer Schriever"
+      person_id: "54603"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Michelle Matland"
+      person_id: "79433"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "scenic designer"
+      name: "Scott Pask"
+      person_id: "99036"
+  producers:
+    - role: "producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+  crew:
+    - role: "production manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "stage manager"
+      name: "Thea Bradshaw Gillies"
+      person_id: "103964"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2006-11-12"
+  last_week: "2007-03-11"
+  weeks: 18
+  total_gross: 7308875
+  total_attendance: 104375
+  total_performances: 117
+  average_ticket: 70.03
+  average_capacity_pct: 75.8
+  best_week: "2006-11-26"
+  best_week_gross: 589239
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2006-11-12"
+      gross: 309000
+      attendance: 3851
+      capacity_pct: 97.25
+      performances: 0
+    - week: "2006-11-19"
+      gross: 581687
+      attendance: 7812
+      capacity_pct: 98.34
+      performances: 0
+    - week: "2006-11-26"
+      gross: 589239
+      attendance: 7887
+      capacity_pct: 99.28
+      performances: 0
+    - week: "2006-12-03"
+      gross: 482474
+      attendance: 6782
+      capacity_pct: 85.37
+      performances: 5
+    - week: "2006-12-10"
+      gross: 531971
+      attendance: 7574
+      capacity_pct: 95.34
+      performances: 8
+    - week: "2006-12-17"
+      gross: 545126
+      attendance: 7922
+      capacity_pct: 99.72
+      performances: 8
+    - week: "2006-12-24"
+      gross: 463338
+      attendance: 6828
+      capacity_pct: 98.23
+      performances: 7
+    - week: "2006-12-31"
+      gross: 570266
+      attendance: 7359
+      capacity_pct: 82.34
+      performances: 9
+    - week: "2007-01-07"
+      gross: 397993
+      attendance: 5451
+      capacity_pct: 68.62
+      performances: 8
+    - week: "2007-01-14"
+      gross: 436383
+      attendance: 5808
+      capacity_pct: 73.11
+      performances: 8
+    - week: "2007-01-21"
+      gross: 382042
+      attendance: 5041
+      capacity_pct: 63.46
+      performances: 8
+    - week: "2007-01-28"
+      gross: 339127
+      attendance: 4642
+      capacity_pct: 58.43
+      performances: 8
+    - week: "2007-02-04"
+      gross: 292010
+      attendance: 4343
+      capacity_pct: 54.67
+      performances: 8
+    - week: "2007-02-11"
+      gross: 299374
+      attendance: 4820
+      capacity_pct: 60.67
+      performances: 8
+    - week: "2007-02-18"
+      gross: 287972
+      attendance: 4490
+      capacity_pct: 56.52
+      performances: 8
+    - week: "2007-02-25"
+      gross: 279624
+      attendance: 4769
+      capacity_pct: 60.03
+      performances: 8
+    - week: "2007-03-04"
+      gross: 235165
+      attendance: 4129
+      capacity_pct: 51.98
+      performances: 8
+    - week: "2007-03-11"
+      gross: 286084
+      attendance: 4867
+      capacity_pct: 61.27
+      performances: 8
+wikipedia:
+  title: "The Vertical Hour"
+  url: "https://en.wikipedia.org/wiki/The_Vertical_Hour"
+  pageid: 6087145
+  match_score: 4
+  summary: "The Vertical Hour is a play by David Hare. The play addresses the relationship of characters with opposing views on the 2003 invasion of Iraq, and also explores psychological tension between public lives and private lives."
+  plot: "Nadia Blye is a professor at Yale University, a former war correspondent during the 1990s Balkan conflicts, and a supporter of the 2003 invasion of Iraq.  As the play begins, she is in conference with one of her students, Dennis Dutton, over the merits of one of his writing assignments.  During the course of the conversation, Dennis reveals that he is infatuated with Nadia, even though he has a fiancée.  Distressed, Nadia dismisses Dennis from her office.\nNadia and her English boyfriend, Philip Lucas, travel to Shropshire to visit Philip's father, Oliver, a physician, so that Nadia can meet Oliver for the first time.  Philip tells Nadia that his father is a habitual womanizer and is opposed to the Iraq war.  Oliver and Nadia debate the merits of the invasion of Iraq and of intervention by one country into the affairs of another country in general.  Nadia justifies the invasion based on the earlier oppression of the Iraqi people, and her observations that the Western powers did nothing to alleviate the suffering of the Balkan peoples in the 1990s.  In the play, her character is described as having visited US President George W. Bush to offer advice on foreign policy related to the Middle East and Iraq.  She acknowledges that the aftermath of the invasion was undesirable, but that this did not negate the original rationale.  Oliver counters that the US and UK invading forces had no plans for the reconstruction of Iraq and that the rationale for the invasion, purported weapons of mass destruction, was false and unjustified.\nDuring the course of the discussion, the strained relationship between Oliver and Philip is revealed to Nadia.  An unspoken attraction develops between Oliver and Nadia, of which Philip is suspicious.  Philip clearly tells Nadia that his father is trying to seduce her, which leads to strain between Nadia and Philip.  Nadia also learns of Oliver's \"open marriage\" and extramarital affairs, one of which led to the accidental death of one of Oliver's mistresses.  This caused Oliver to give up his London practice and home, and to move to the country in isolation.\nThe play ends as Nadia is in conference with another student, Terri Scholes, criticising Terri's latest writing assignment for a class.  Terri tells Nadia that she plans to leave Yale because her boyfriend has broken up with her.  Nadia commiserates that she, too, has recently broken up with a boyfriend.  She convinces Terri to wait a day before finalizing her decision to leave Yale, but reveals that she herself will be leaving Yale to return to being a war correspondent."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Vertical Hour
 
 *Original play · opened 30 November 2006 at the Music Box Theatre, New York*
+
+## Summary
+
+The Vertical Hour is a play by David Hare. The play addresses the relationship of characters with opposing views on the 2003 invasion of Iraq, and also explores psychological tension between public lives and private lives.
 
 ## Run
 
@@ -34,20 +306,38 @@ sources:
 | Previewed from | — |
 | Closed | 2007-03-11 |
 | Performances | 117 |
-| Theatre | Music Box Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Dennis Dutton | Dan Bittner |
-| Nadia Blye | Jennifer Roszell, Julianne Moore |
-| Oliver Lucas | Bill Nighy, Steven Crossley |
-| Philip Lucas | Andrew Scott, Matthew Humphreys |
-| Terri Scholes | Crystal Noelle, Rutina Wesley |
+| Nadia Blye | Jennifer Roszell |
+| Nadia Blye | Julianne Moore |
+| Oliver Lucas | Steven Crossley |
+| Oliver Lucas | Bill Nighy |
+| Philip Lucas | Andrew Scott |
+| Philip Lucas | Matthew Humphreys |
+| Terri Scholes | Crystal Noelle |
+| Terri Scholes | Rutina Wesley |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -87,6 +377,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production manager | Aurora Productions |
 | stage manager | Thea Bradshaw Gillies |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +389,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Michal Daniel |
 | theatre owner / operator | Irving Berlin |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 18 |
+| First report | 2006-11-12 |
+| Last report | 2007-03-11 |
+| Total gross | $7,308,875 |
+| Paid attendance | 104,375 |
+| Reported performances | 117 |
+| Average ticket | $70.03 |
+| Average capacity | 75.8% |
+| Best week | 2006-11-26 · $589,239 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Nadia Blye is a professor at Yale University, a former war correspondent during the 1990s Balkan conflicts, and a supporter of the 2003 invasion of Iraq.  As the play begins, she is in conference with one of her students, Dennis Dutton, over the merits of one of his writing assignments.  During the course of the conversation, Dennis reveals that he is infatuated with Nadia, even though he has a fiancée.  Distressed, Nadia dismisses Dennis from her office.
+Nadia and her English boyfriend, Philip Lucas, travel to Shropshire to visit Philip's father, Oliver, a physician, so that Nadia can meet Oliver for the first time.  Philip tells Nadia that his father is a habitual womanizer and is opposed to the Iraq war.  Oliver and Nadia debate the merits of the invasion of Iraq and of intervention by one country into the affairs of another country in general.  Nadia justifies the invasion based on the earlier oppression of the Iraqi people, and her observations that the Western powers did nothing to alleviate the suffering of the Balkan peoples in the 1990s.  In the play, her character is described as having visited US President George W. Bush to offer advice on foreign policy related to the Middle East and Iraq.  She acknowledges that the aftermath of the invasion was undesirable, but that this did not negate the original rationale.  Oliver counters that the US and UK invading forces had no plans for the reconstruction of Iraq and that the rationale for the invasion, purported weapons of mass destruction, was false and unjustified.
+During the course of the discussion, the strained relationship between Oliver and Philip is revealed to Nadia.  An unspoken attraction develops between Oliver and Nadia, of which Philip is suspicious.  Philip clearly tells Nadia that his father is trying to seduce her, which leads to strain between Nadia and Philip.  Nadia also learns of Oliver's "open marriage" and extramarital affairs, one of which led to the accidental death of one of Oliver's mistresses.  This caused Oliver to give up his London practice and home, and to move to the country in isolation.
+The play ends as Nadia is in conference with another student, Terri Scholes, criticising Terri's latest writing assignment for a class.  Terri tells Nadia that she plans to leave Yale because her boyfriend has broken up with her.  Nadia commiserates that she, too, has recently broken up with a boyfriend.  She convinces Terri to wait a day before finalizing her decision to leave Yale, but reveals that she herself will be leaving Yale to return to being a war correspondent.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Vertical Hour](https://en.wikipedia.org/wiki/The_Vertical_Hour) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

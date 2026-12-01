@@ -1,30 +1,280 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3167"
 title: "America's Sweetheart"
 slug: "america-s-sweetheart-1931"
+aliases:
+  - "Came The Dawn (working title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1931-02-10"
-closing_date: null
-preview_date: null
-performances: 135
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-02-10"
+  closing: null
+counts:
+  previews: null
+  performances: 135
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1931-02-10"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "A Booking Agent"
+      performer: "Al Downing"
+      person_id: "1561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Telephone Operator"
+      performer: "Alice Burrage"
+      person_id: "3180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Butler"
+      performer: "Bud Clark"
+      person_id: "13370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. McClarey"
+      performer: "Charles Fowler"
+      person_id: "16299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorith"
+      performer: "Dorothy Dare"
+      person_id: "24988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolores"
+      performer: "Francetta Malloy"
+      person_id: "34932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Clark"
+      performer: "Fred Shawhan"
+      person_id: "36634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Larry Pitkin"
+      performer: "Gus Shy"
+      person_id: "42216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geraldine March"
+      performer: "Harriette Lake"
+      person_id: "43632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Goulding"
+      performer: "Herbert Hall"
+      person_id: "46620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madge Farrell"
+      performer: "Inez Courtney"
+      person_id: "48243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael Perry"
+      performer: "Jack Whiting"
+      person_id: "50748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Corrigan"
+      performer: "Jay Ford"
+      person_id: "53272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Denise Torel"
+      performer: "Jeanne Aubert"
+      person_id: "53928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "S. A. Dolan"
+      performer: "John Sheehan"
+      person_id: "58544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Policeman"
+      performer: "O J Vanasse"
+      person_id: "85608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Radio announcer"
+      performer: "Raoul De Tisne"
+      person_id: "91405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lottie"
+      performer: "Sue Moore"
+      person_id: "101938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Stenographer"
+      performer: "Terry Carroll"
+      person_id: "103523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paula"
+      performer: "Vera Marsh"
+      person_id: "106893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Mulligan"
+      performer: "Virginia Bruce"
+      person_id: "107810"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Alfred Goodman"
+      person_id: "2946"
+    - department: "music"
+      role: "orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "direction"
+      role: "choreographer"
+      name: "Bobby Connolly"
+      person_id: "12262"
+    - department: "direction"
+      role: "director"
+      name: "Monty Woolley"
+      person_id: "81761"
+    - department: "design"
+      role: "costume designer"
+      name: "Charles Le Maire"
+      person_id: "16630"
+    - department: "design"
+      role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+  producers:
+    - role: "producer"
+      name: "Laurence Schwab"
+      person_id: "65142"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "America's Sweetheart (musical)"
+  url: "https://en.wikipedia.org/wiki/America%27s_Sweetheart_%28musical%29"
+  pageid: 9799573
+  match_score: 8
+  summary: "America's Sweetheart is a musical comedy with music by Richard Rodgers, lyrics by Lorenz Hart and book by Herbert Fields."
+  plot: "The show is a Hollywood satire, and is mainly set in Los Angeles but with some scenes in Agua Caliente, Tijuana in Mexico and in the state of Tennessee. Two young lovers hitchhike to Hollywood to make their fortune. The girl hits it big and loses interest in her boyfriend, who hasn't fared as well. Later, the introduction of talking pictures reverses their fortunes, and the boyfriend's career eclipses the girlfriend's, but they make up."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # America's Sweetheart
 
 *Original musical · opened 10 February 1931 at the Broadhurst Theatre, New York*
+
+## Summary
+
+America's Sweetheart is a musical comedy with music by Richard Rodgers, lyrics by Lorenz Hart and book by Herbert Fields.
 
 ## Run
 
@@ -34,8 +284,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 135 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -63,7 +319,11 @@ sources:
 | S. A. Dolan | John Sheehan |
 | Telephone Operator | Alice Burrage |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -92,25 +352,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Laurence Schwab |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | bookwriter | Herbert Fields |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The show is a Hollywood satire, and is mainly set in Los Angeles but with some scenes in Agua Caliente, Tijuana in Mexico and in the state of Tennessee. Two young lovers hitchhike to Hollywood to make their fortune. The girl hits it big and loses interest in her boyfriend, who hasn't fared as well. Later, the introduction of talking pictures reverses their fortunes, and the boyfriend's career eclipses the girlfriend's, but they make up.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [America's Sweetheart (musical)](https://en.wikipedia.org/wiki/America%27s_Sweetheart_%28musical%29) (CC BY-SA).

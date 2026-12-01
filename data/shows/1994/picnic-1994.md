@@ -1,30 +1,307 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-324412"
 title: "Picnic"
 slug: "picnic-1994"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1994-04-21"
-closing_date: "1994-05-29"
-preview_date: null
-performances: 45
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Criterion Center Stage Right"
-  city: "New York"
-  id: "5271"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1994-04-21"
+  closing: "1994-05-29"
+counts:
+  previews: null
+  performances: 45
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Criterion Center Stage Right"
+      city: "New York"
+      start: "1994-04-21"
+      end: "1994-05-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Millie Owens"
+      performer: "Angela Goethals"
+      person_id: "4954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helen Potts"
+      performer: "Anne Pitoniak"
+      person_id: "5895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madge Owens"
+      performer: "Ashley Judd"
+      person_id: "7481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irma Kronkite"
+      performer: "Audrie Neenan"
+      person_id: "7659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christine Schoenwalder"
+      performer: "Charlotte Maier"
+      person_id: "17345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosemary Sydney"
+      performer: "Debra Monk"
+      person_id: "22741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hal Carter"
+      performer: "Josh Hopkins"
+      person_id: "60309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Millie Owens"
+      performer: "Kathryn Fiore"
+      person_id: "62615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hal Carter"
+      performer: "Kyle Chandler"
+      person_id: "64254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howard Bevans"
+      performer: "Larry Bryggman"
+      person_id: "64657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Christine Schoenwalder"
+      performer: "Mary Fisher"
+      person_id: "75767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Howard Bevans"
+      performer: "Michael Ouimet"
+      person_id: "79034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flo Owens"
+      performer: "Polly Holliday"
+      person_id: "90288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alan Seymour"
+      performer: "Tate Donovan"
+      person_id: "103108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beano"
+      performer: "W Aaron Harpold"
+      person_id: "108321"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Louis Rosen"
+      person_id: "69241"
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "fight director"
+      name: "David S Leong"
+      person_id: "22237"
+    - department: "direction"
+      role: "roundabout director of planning and development"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "design"
+      role: "hair designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "make-up designer"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
+    - department: "design"
+      role: "sound designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "scenic designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "costume designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "Lori M Doyle"
+      person_id: "68648"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1994-04-03"
+  last_week: "1994-05-29"
+  weeks: 9
+  total_gross: 939918
+  total_attendance: 33728
+  total_performances: 45
+  average_ticket: 27.87
+  average_capacity_pct: 95.1
+  best_week: "1994-05-22"
+  best_week_gross: 120770
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1994-04-03"
+      gross: 73853
+      attendance: 3200
+      capacity_pct: 91.61
+      performances: 0
+    - week: "1994-04-10"
+      gross: 102918
+      attendance: 3645
+      capacity_pct: 91.31
+      performances: 0
+    - week: "1994-04-17"
+      gross: 103178
+      attendance: 3867
+      capacity_pct: 96.87
+      performances: 0
+    - week: "1994-04-24"
+      gross: 98989
+      attendance: 3690
+      capacity_pct: 92.43
+      performances: 5
+    - week: "1994-05-01"
+      gross: 104093
+      attendance: 3822
+      capacity_pct: 95.74
+      performances: 8
+    - week: "1994-05-08"
+      gross: 105169
+      attendance: 3720
+      capacity_pct: 93.19
+      performances: 8
+    - week: "1994-05-15"
+      gross: 111144
+      attendance: 3897
+      capacity_pct: 97.62
+      performances: 8
+    - week: "1994-05-22"
+      gross: 120770
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1994-05-29"
+      gross: 119804
+      attendance: 3895
+      capacity_pct: 97.57
+      performances: 8
+wikipedia:
+  title: "Picnic (play)"
+  url: "https://en.wikipedia.org/wiki/Picnic_%28play%29"
+  pageid: 5647406
+  match_score: 11
+  summary: "Picnic is a 1953 play by William Inge. The play premiered at the Music Box Theatre, Broadway, on 19 February 1953 in a Theatre Guild production, directed by Joshua Logan, which ran for 477 performances.\nThe original cast featured Ralph Meeker, Eileen Heckart, Arthur O'Connell, Janice Rule, Reta Shaw, Kim Stanley and Paul Newman. Inge won the 1953 Pulitzer Prize for Drama for the work, and Logan received a Tony Award for Best Director. The play also won the New York Drama Critics' Circle Award for Best Play of the season.\nPicnic was Paul Newman's Broadway debut. An unknown at the time, Newman campaigned heavily for the leading role of Hal, but director Joshua Logan did not think Newman was physically large enough to convey the lead character's athletic attributes. As a result, Ralph Meeker was given the role of Hal opposite Janice Rule as Madge. Newman played Hal's former college roommate Alan Seymour while understudying the role of Hal. Newman eventually took over the lead role."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Picnic
 
 *Revival play · opened 21 April 1994 at the Criterion Center Stage Right, New York*
+
+## Summary
+
+Picnic is a 1953 play by William Inge. The play premiered at the Music Box Theatre, Broadway, on 19 February 1953 in a Theatre Guild production, directed by Joshua Logan, which ran for 477 performances.
+The original cast featured Ralph Meeker, Eileen Heckart, Arthur O'Connell, Janice Rule, Reta Shaw, Kim Stanley and Paul Newman. Inge won the 1953 Pulitzer Prize for Drama for the work, and Logan received a Tony Award for Best Director. The play also won the New York Drama Critics' Circle Award for Best Play of the season.
+Picnic was Paul Newman's Broadway debut. An unknown at the time, Newman campaigned heavily for the leading role of Hal, but director Joshua Logan did not think Newman was physically large enough to convey the lead character's athletic attributes. As a result, Ralph Meeker was given the role of Hal opposite Janice Rule as Madge. Newman played Hal's former college roommate Alan Seymour while understudying the role of Hal. Newman eventually took over the lead role.
 
 ## Run
 
@@ -34,8 +311,14 @@ sources:
 | Previewed from | — |
 | Closed | 1994-05-29 |
 | Performances | 45 |
-| Theatre | Criterion Center Stage Right |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Criterion Center Stage Right, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,17 +326,25 @@ sources:
 | --- | --- |
 | Alan Seymour | Tate Donovan |
 | Beano | W Aaron Harpold |
-| Christine Schoenwalder | Charlotte Maier, Mary Fisher |
+| Christine Schoenwalder | Charlotte Maier |
+| Christine Schoenwalder | Mary Fisher |
 | Flo Owens | Polly Holliday |
-| Hal Carter | Josh Hopkins, Kyle Chandler |
+| Hal Carter | Josh Hopkins |
+| Hal Carter | Kyle Chandler |
 | Helen Potts | Anne Pitoniak |
-| Howard Bevans | Larry Bryggman, Michael Ouimet |
+| Howard Bevans | Larry Bryggman |
+| Howard Bevans | Michael Ouimet |
 | Irma Kronkite | Audrie Neenan |
 | Madge Owens | Ashley Judd |
-| Millie Owens | Angela Goethals, Kathryn Fiore |
+| Millie Owens | Angela Goethals |
+| Millie Owens | Kathryn Fiore |
 | Rosemary Sydney | Debra Monk |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -98,6 +389,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | Lori M Doyle |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -109,17 +404,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Larry Morley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 9 |
+| First report | 1994-04-03 |
+| Last report | 1994-05-29 |
+| Total gross | $939,918 |
+| Paid attendance | 33,728 |
+| Reported performances | 45 |
+| Average ticket | $27.87 |
+| Average capacity | 95.1% |
+| Best week | 1994-05-22 · $120,770 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Picnic (play)](https://en.wikipedia.org/wiki/Picnic_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

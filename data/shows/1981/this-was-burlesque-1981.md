@@ -1,25 +1,277 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-10429"
 title: "This Was Burlesque"
 slug: "this-was-burlesque-1981"
+aliases: []
 show_type: "revue"
 production_type: "revival"
-opening_date: "1981-06-23"
-closing_date: "1981-07-20"
-preview_date: null
-performances: 28
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Princess Theatre"
-  city: "New York"
-  id: "7429"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1981-06-23"
+  closing: "1981-07-20"
+counts:
+  previews: null
+  performances: 28
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Princess Theatre"
+      city: "New York"
+      start: "1981-06-23"
+      end: "1981-07-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ann Corio"
+      person_id: "5227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burley Cutie"
+      performer: "Bonnie Wintz"
+      person_id: "12455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Charles Naples"
+      person_id: "16777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Charlie Naples"
+      person_id: "17224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burley Cutie"
+      performer: "Christine Chulick"
+      person_id: "17901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Claude Mathis"
+      person_id: "18797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dexter Maitland"
+      person_id: "23223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burley Cutie"
+      performer: "Diane Gallagher"
+      person_id: "23378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burley Cutie"
+      performer: "Erin Lareau"
+      person_id: "31380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Frank Vohs"
+      person_id: "36050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jerry Kurland"
+      person_id: "54959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burley Cutie"
+      performer: "Kathleen De Freest"
+      person_id: "62463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lili Chanel"
+      person_id: "67217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marilyn Simon"
+      person_id: "73879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Phil Ford"
+      person_id: "89571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burley Cutie"
+      performer: "Rusty Reigelman"
+      person_id: "97019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burley Cutie"
+      performer: "Sharon Longo"
+      person_id: "99536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tami Roché"
+      person_id: "103007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "The Burley Cuties"
+      person_id: "103708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burley Cutie"
+      performer: "Treva Hill"
+      person_id: "106130"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Richard De Mone"
+      person_id: "92648"
+    - department: "music"
+      role: "composer/lyricist"
+      name: "Sonny Lester"
+      person_id: "100563"
+    - department: "direction"
+      role: "director"
+      name: "Ann Corio"
+      person_id: "5227"
+    - department: "direction"
+      role: "technical director"
+      name: "Frank Chorman"
+      person_id: "35301"
+    - department: "direction"
+      role: "choreographer"
+      name: "Fred Albee"
+      person_id: "36284"
+    - department: "design"
+      role: "costume designer"
+      name: "Rex Huntington"
+      person_id: "92324"
+  producers:
+    - role: "associate producer"
+      name: "Glenn Myles"
+      person_id: "40984"
+    - role: "co-producer"
+      name: "Inc. Jeff Satkin"
+      person_id: "54221"
+    - role: "producer"
+      name: "Ltd. Mpi Productions"
+      person_id: "70897"
+  crew:
+    - role: "assistant stage manager"
+      name: "Cathy Lynn Sonneborn"
+      person_id: "15522"
+    - role: "production stage manager"
+      name: "Peter H Russell"
+      person_id: "89199"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # This Was Burlesque
@@ -34,17 +286,46 @@ sources:
 | Previewed from | — |
 | Closed | 1981-07-20 |
 | Performances | 28 |
-| Theatre | Princess Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Princess Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Burley Cutie | Bonnie Wintz, Christine Chulick, Diane Gallagher, Erin Lareau, Kathleen De Freest, Rusty Reigelman, Sharon Longo, Treva Hill |
-| Performer | Ann Corio, Charles Naples, Charlie Naples, Claude Mathis, Dexter Maitland, Frank Vohs, Jerry Kurland, Lili Chanel, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Marilyn Simon, Phil Ford, Tami Roché, The Burley Cuties |
+| Burley Cutie | Treva Hill |
+| Burley Cutie | Bonnie Wintz |
+| Burley Cutie | Christine Chulick |
+| Burley Cutie | Diane Gallagher |
+| Burley Cutie | Erin Lareau |
+| Burley Cutie | Kathleen De Freest |
+| Burley Cutie | Rusty Reigelman |
+| Burley Cutie | Sharon Longo |
+| Performer | Tami Roché |
+| Performer | The Burley Cuties |
+| Performer | Charles Naples |
+| Performer | Charlie Naples |
+| Performer | Claude Mathis |
+| Performer | Dexter Maitland |
+| Performer | Frank Vohs |
+| Performer | Ann Corio |
+| Performer | Jerry Kurland |
+| Performer | Lili Chanel |
+| Performer | Marilyn Simon |
+| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | Phil Ford |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -85,6 +366,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Cathy Lynn Sonneborn |
 | production stage manager | Peter H Russell |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -93,17 +378,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on material) | Ann Corio |
 | theatre owner / operator | Orator Theatre Productions |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

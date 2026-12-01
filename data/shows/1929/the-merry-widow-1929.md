@@ -1,30 +1,272 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-5995"
 title: "The Merry Widow"
 slug: "the-merry-widow-1929"
+aliases:
+  - "Die Lustige Witwe (German title)"
 show_type: "musical"
 production_type: null
-opening_date: "1929-12-02"
-closing_date: "1929-12-14"
-preview_date: null
-performances: 16
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Jolson's 59th Street Theatre"
-  city: "New York"
-  id: "7316"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1929-12-02"
+  closing: "1929-12-14"
+counts:
+  previews: null
+  performances: 16
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Jolson's 59th Street Theatre"
+      city: "New York"
+      start: "1929-12-02"
+      end: "1929-12-14"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Amy Alexander"
+      person_id: "4330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sonia"
+      performer: "Beppe De+Vries"
+      person_id: "9522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Willie"
+      performer: "Bernie Sager"
+      person_id: "9795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Khadja"
+      performer: "Clarence Harvey"
+      person_id: "18620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Natalie"
+      performer: "Dene Dickens"
+      person_id: "22922"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frou-Frou"
+      performer: "Eleanor Gilmore"
+      person_id: "29053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ethel Lynn"
+      person_id: "32108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Danilo"
+      performer: "Evan Thomas"
+      person_id: "32732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Frances Bariello"
+      person_id: "34542"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Francesco Yannelli"
+      person_id: "34928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clo-Clo"
+      performer: "Helen Etheridge"
+      person_id: "45170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Head Waiter"
+      performer: "Leslie McLeod"
+      person_id: "66733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lizette Braddock"
+      person_id: "68168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olga"
+      performer: "Mary Patterson"
+      person_id: "76166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margot"
+      performer: "Mary Thurman"
+      person_id: "76300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Paul Catlin"
+      person_id: "87506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Popoff"
+      performer: "Richard Powell"
+      person_id: "93052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Camille de Jolidon"
+      performer: "Roy Cropper"
+      person_id: "96504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "W J McCarthy"
+      person_id: "108501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nish"
+      performer: "WJ McCarthy"
+      person_id: "108715"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Wee Griffin"
+      person_id: "109639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "William Phite"
+      person_id: "111314"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Adrian Ross"
+      person_id: "1173"
+    - department: "music"
+      role: "composer"
+      name: "Franz Lehár"
+      person_id: "36252"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Milton Aborn"
+      person_id: "80047"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Merry Widow"
+  url: "https://en.wikipedia.org/wiki/The_Merry_Widow"
+  pageid: 560587
+  match_score: 4
+  summary: "The Merry Widow (German: Die lustige Witwe [diː ˈlʊstɪɡə ˈvɪtvə]) is an operetta by the Austro-Hungarian composer Franz Lehár. The librettists, Viktor Léon and Leo Stein, based the story – concerning a rich widow, and her countrymen's attempt to keep her money in the principality by finding her the right husband – on an 1861 comedy play, L'attaché d'ambassade (The Embassy Attaché) by Henri Meilhac.\nThe operetta has enjoyed extraordinary international success since its 1905 premiere in Vienna and continues to be frequently revived and recorded. Film and other adaptations have also been made. Famous standards from the score include the \"Vilja Song\", \"Da geh' ich zu Maxim\" (\"You'll Find Me at Maxim's\"), and the \"Merry Widow Waltz\" (lyricized as \"Lippen schweigen\", or \"Lips are silent\")."
+  plot: "The operetta originally had no overture. Lehár wrote one for the 400th performance, and though the Vienna Philharmonic performed it at his 70th birthday concert in April 1940, it is rarely used in productions of the operetta, as the original short introduction is preferred by most musical directors. Lehár made changes for a Berlin production in the 1920s, but the definitive version of the score is generally that of the original production."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Merry Widow
 
 *Musical · opened 02 December 1929 at the Jolson's 59th Street Theatre, New York*
+
+## Summary
+
+The Merry Widow (German: Die lustige Witwe [diː ˈlʊstɪɡə ˈvɪtvə]) is an operetta by the Austro-Hungarian composer Franz Lehár. The librettists, Viktor Léon and Leo Stein, based the story – concerning a rich widow, and her countrymen's attempt to keep her money in the principality by finding her the right husband – on an 1861 comedy play, L'attaché d'ambassade (The Embassy Attaché) by Henri Meilhac.
+The operetta has enjoyed extraordinary international success since its 1905 premiere in Vienna and continues to be frequently revived and recorded. Film and other adaptations have also been made. Famous standards from the score include the "Vilja Song", "Da geh' ich zu Maxim" ("You'll Find Me at Maxim's"), and the "Merry Widow Waltz" (lyricized as "Lippen schweigen", or "Lips are silent").
 
 ## Run
 
@@ -34,8 +276,14 @@ sources:
 | Previewed from | — |
 | Closed | 1929-12-14 |
 | Performances | 16 |
-| Theatre | Jolson's 59th Street Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Jolson's 59th Street Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,12 +299,24 @@ sources:
 | Natalie | Dene Dickens |
 | Nish | WJ McCarthy |
 | Olga | Mary Patterson |
-| Performer | Amy Alexander, Ethel Lynn, Frances Bariello, Francesco Yannelli, Lizette Braddock, Paul Catlin, W J McCarthy, Wee Griffin, William Phite |
+| Performer | W J McCarthy |
+| Performer | Wee Griffin |
+| Performer | William Phite |
+| Performer | Ethel Lynn |
+| Performer | Frances Bariello |
+| Performer | Francesco Yannelli |
+| Performer | Amy Alexander |
+| Performer | Lizette Braddock |
+| Performer | Paul Catlin |
 | Popoff | Richard Powell |
 | Prince Danilo | Evan Thomas |
 | Sonia | Beppe De+Vries |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -71,6 +331,22 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Milton Aborn |
 
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -78,18 +354,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter | Leo Stein |
 | lyrics (english) | Adrian Ross |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The operetta originally had no overture. Lehár wrote one for the 400th performance, and though the Vienna Philharmonic performed it at his 70th birthday concert in April 1940, it is rarely used in productions of the operetta, as the original short introduction is preferred by most musical directors. Lehár made changes for a Berlin production in the 1920s, but the definitive version of the score is generally that of the original production.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Merry Widow](https://en.wikipedia.org/wiki/The_Merry_Widow) (CC BY-SA).

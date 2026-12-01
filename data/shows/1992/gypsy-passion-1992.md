@@ -1,25 +1,260 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2975"
 title: "Gypsy Passion"
 slug: "gypsy-passion-1992"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1992-11-17"
-closing_date: null
-preview_date: "1992-11-17"
-performances: 55
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Plymouth Theatre"
-  city: "New York"
-  id: "7054"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: "1992-11-17"
+  opening: "1992-11-17"
+  closing: null
+counts:
+  previews: null
+  performances: 55
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Plymouth Theatre"
+      city: "New York"
+      start: "1992-11-17"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Second Generation - Singer"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Generation - Guitarist"
+      performer: "Antonio Moreno"
+      person_id: "6371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Generation - Dancer"
+      performer: "Antonio el Pipa"
+      person_id: "6384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Generation - Dancer"
+      performer: "Concha Vargas"
+      person_id: "19422"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Generation - Dancer"
+      performer: "Estefania Aranda"
+      person_id: "31734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Generation - Dancer"
+      performer: "Juan Antonio Ogalla"
+      person_id: "60577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Generation - Singer"
+      performer: "Lorenzo Galvez"
+      person_id: "68564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Generation - Guitarist"
+      performer: "Luis Moneo"
+      person_id: "70134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Generation - Singer"
+      performer: "Manuel Moneo"
+      person_id: "71923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Generation - Guitarist"
+      performer: "Manuel Morao"
+      person_id: "71924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Generation - Dancer"
+      performer: "Manuela Nuñez"
+      person_id: "71940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Generation - Dancer"
+      performer: "Mercedes Ruiz"
+      person_id: "78216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Generation - Dancer"
+      performer: "Patricia Valdés"
+      person_id: "87118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Generation - Dancer"
+      performer: "Sara Baras"
+      person_id: "98602"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "choreographer"
+      name: "Gitanos de Jerez"
+      person_id: "40683"
+    - department: "direction"
+      role: "artistic director"
+      name: "Manuel Morao"
+      person_id: "71924"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Tomas Rodriquez Pantoja"
+      person_id: "105691"
+    - department: "design"
+      role: "scenic designer"
+      name: "David Sumner"
+      person_id: "22329"
+    - department: "design"
+      role: "costume designer"
+      name: "Mercedes Muñiz"
+      person_id: "78213"
+    - department: "design"
+      role: "sound designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tom Sturge"
+      person_id: "105630"
+  producers:
+    - role: "producer (for the government of andalucia, spain)"
+      name: "Andalucia Productions"
+      person_id: "4499"
+    - role: "producer"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1992-11-22"
+  last_week: "1993-01-03"
+  weeks: 7
+  total_gross: 614574
+  total_attendance: 23042
+  total_performances: 55
+  average_ticket: 26.67
+  average_capacity_pct: 38.7
+  best_week: "1993-01-03"
+  best_week_gross: 119495
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1992-11-22"
+      gross: 61271
+      attendance: 2518
+      capacity_pct: 33.34
+      performances: 7
+    - week: "1992-11-29"
+      gross: 98961
+      attendance: 3735
+      capacity_pct: 43.27
+      performances: 8
+    - week: "1992-12-06"
+      gross: 113870
+      attendance: 4595
+      capacity_pct: 53.23
+      performances: 8
+    - week: "1992-12-13"
+      gross: 79419
+      attendance: 2922
+      capacity_pct: 33.85
+      performances: 8
+    - week: "1992-12-20"
+      gross: 69606
+      attendance: 2618
+      capacity_pct: 30.33
+      performances: 8
+    - week: "1992-12-27"
+      gross: 71952
+      attendance: 2462
+      capacity_pct: 28.52
+      performances: 8
+    - week: "1993-01-03"
+      gross: 119495
+      attendance: 4192
+      capacity_pct: 48.56
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Gypsy Passion
@@ -34,21 +269,43 @@ sources:
 | Previewed from | 1992-11-17 |
 | Closed | open-ended |
 | Performances | 55 |
-| Theatre | Plymouth Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Plymouth Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | First Generation - Guitarist | Manuel Morao |
-| First Generation - Singer | Lorenzo Galvez, Manuel Moneo |
-| Second Generation - Dancer | Antonio el Pipa, Concha Vargas, Juan Antonio Ogalla, Sara Baras |
-| Second Generation - Guitarist | Antonio Moreno, Luis Moneo |
+| First Generation - Singer | Lorenzo Galvez |
+| First Generation - Singer | Manuel Moneo |
+| Second Generation - Dancer | Concha Vargas |
+| Second Generation - Dancer | Juan Antonio Ogalla |
+| Second Generation - Dancer | Antonio el Pipa |
+| Second Generation - Dancer | Sara Baras |
+| Second Generation - Guitarist | Antonio Moreno |
+| Second Generation - Guitarist | Luis Moneo |
 | Second Generation - Singer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| Third Generation - Dancer | Estefania Aranda, Manuela Nuñez, Mercedes Ruiz, Patricia Valdés |
+| Third Generation - Dancer | Estefania Aranda |
+| Third Generation - Dancer | Manuela Nuñez |
+| Third Generation - Dancer | Mercedes Ruiz |
+| Third Generation - Dancer | Patricia Valdés |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -78,6 +335,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Roy A Somlyo |
 | producer (for the government of andalucia, spain) | Andalucia Productions |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -86,18 +351,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Carlos Gorbea |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
+
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 1992-11-22 |
+| Last report | 1993-01-03 |
+| Total gross | $614,574 |
+| Paid attendance | 23,042 |
+| Reported performances | 55 |
+| Average ticket | $26.67 |
+| Average capacity | 38.7% |
+| Best week | 1993-01-03 · $119,495 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
 
 - No closing date recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,274 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322710"
 title: "Joan of Lorraine"
 slug: "joan-of-lorraine-1946"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1946-11-18"
-closing_date: "1947-05-10"
-preview_date: null
-performances: 199
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Alvin Theatre"
-  city: "New York"
-  id: "6905"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1946-11-18"
+  closing: "1947-05-10"
+counts:
+  previews: null
+  performances: 199
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1946-11-18"
+      end: "1947-05-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Miss Reeves"
+      performer: "Ann Coray"
+      person_id: "5226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farwell"
+      performer: "Arthur L Sachs"
+      person_id: "7124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheppard"
+      performer: "Berry Kroeger"
+      person_id: "9810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quirke"
+      performer: "Brooks West"
+      person_id: "13100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jo Cordwell"
+      performer: "Bruce Hall"
+      person_id: "13178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Elling"
+      performer: "Charles Ellis"
+      person_id: "16250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al, the Stage Manager"
+      performer: "Gilmore Bush"
+      person_id: "40572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kipner"
+      performer: "Harry Irvine"
+      person_id: "44079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Grey"
+      performer: "Ingrid Bergman"
+      person_id: "48296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Sadler"
+      performer: "Joanna Albus"
+      person_id: "56075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Champlain"
+      performer: "Joseph Wiseman"
+      person_id: "60114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dollner"
+      performer: "Kenneth Tobey"
+      person_id: "63461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Long"
+      performer: "Kevin McCarthy"
+      person_id: "63676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abbey"
+      performer: "Lewis Martin"
+      person_id: "67040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie"
+      performer: "Lotte Stavisky"
+      person_id: "68808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noble"
+      performer: "Martin Rudy"
+      person_id: "75348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Electrician"
+      performer: "Peter Hobbs"
+      person_id: "89222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeffson"
+      performer: "Roger De+Koven"
+      person_id: "95373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Les Ward"
+      performer: "Romney Brent"
+      person_id: "95589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy Masters, the Director"
+      performer: "Sam Wanamaker"
+      person_id: "98223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Smith"
+      performer: "Stephen Roberts"
+      person_id: "101387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Timothy Lynn Kearse"
+      person_id: "105080"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Margo Jones"
+      person_id: "72855"
+    - department: "design"
+      role: "lighting designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Alan Anderson"
+      person_id: "1747"
+    - role: "assistant stage manager"
+      name: "Gilmore Bush"
+      person_id: "40572"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Joan of Lorraine"
+  url: "https://en.wikipedia.org/wiki/Joan_of_Lorraine"
+  pageid: 4873043
+  match_score: 6
+  summary: "Joan of Lorraine is a 1946 play-within-a-play by Maxwell Anderson."
+  plot: "It is about a company of actors who stage a dramatization of the story of Joan of Arc, and the effect that the story has on them. As in the musical Man of La Mancha, most of the actors in the drama play two or more roles.\nThe main character is Mary Grey, the fictional star actress who portrays Joan. As the play begins, Mary Grey and the fictional director of the play-within-a-play, Jimmy Masters, are in conflict over how Joan is to be played. The conflict is resolved during the course of the play."
+  awards_text: "Ingrid Bergman won a Tony Award for Best Actress in a Play for this performance — one of the first such awards ever given."
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Joan of Lorraine
 
 *Original play · opened 18 November 1946 at the Alvin Theatre, New York*
+
+## Summary
+
+Joan of Lorraine is a 1946 play-within-a-play by Maxwell Anderson.
 
 ## Run
 
@@ -34,8 +278,14 @@ sources:
 | Previewed from | — |
 | Closed | 1947-05-10 |
 | Performances | 199 |
-| Theatre | Alvin Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -64,7 +314,15 @@ sources:
 | The Electrician | Peter Hobbs |
 | Unnamed role | Timothy Lynn Kearse |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -94,6 +352,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Gilmore Bush |
 | stage manager | Alan Anderson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,17 +363,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Maxwell Anderson |
 | theatre owner / operator | Herman Bernstein |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+It is about a company of actors who stage a dramatization of the story of Joan of Arc, and the effect that the story has on them. As in the musical Man of La Mancha, most of the actors in the drama play two or more roles.
+The main character is Mary Grey, the fictional star actress who portrays Joan. As the play begins, Mary Grey and the fictional director of the play-within-a-play, Jimmy Masters, are in conflict over how Joan is to be played. The conflict is resolved during the course of the play.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Joan of Lorraine](https://en.wikipedia.org/wiki/Joan_of_Lorraine) (CC BY-SA).

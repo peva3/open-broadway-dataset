@@ -1,25 +1,402 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323098"
 title: "Arturo Ui"
 slug: "arturo-ui-1963"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1963-11-11"
-closing_date: "1963-11-16"
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lunt-Fontanne Theatre"
-  city: "New York"
-  id: "5047"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1963-11-11"
+  closing: "1963-11-16"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lunt-Fontanne Theatre"
+      city: "New York"
+      start: "1963-11-11"
+      end: "1963-11-16"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Antony Ponzini"
+      person_id: "6393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Woman"
+      performer: "Beah Richards"
+      person_id: "8720"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bobby Dean Hooks"
+      person_id: "12269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arturo Ui"
+      performer: "Christopher Plummer"
+      person_id: "18134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inna"
+      performer: "Chuck Haren"
+      person_id: "18217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David O'Brien"
+      person_id: "22110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Diane Higgins"
+      person_id: "23381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dockdaisy"
+      performer: "Dossie Hollingsworth"
+      person_id: "25527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giuseppe Givola"
+      performer: "Elisha Cook"
+      person_id: "29451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frank Loren"
+      person_id: "35690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mulberry"
+      performer: "George Cotton"
+      person_id: "38545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "Glenn Stensel"
+      person_id: "41001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gubi Mann"
+      person_id: "42133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arturo Ui's Bodyguard"
+      performer: "Harold Gary"
+      person_id: "43284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butcher"
+      performer: "Henry Lascoe"
+      person_id: "46228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clark"
+      performer: "Hugh Franklin"
+      person_id: "47666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Coco"
+      person_id: "51342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Frawley"
+      person_id: "51530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bowl"
+      performer: "James Stark"
+      person_id: "52175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jim Stark"
+      person_id: "55563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Karlen"
+      person_id: "57860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Crocket"
+      performer: "John Marriott"
+      person_id: "58068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fish"
+      performer: "Leonardo Cimino"
+      person_id: "66476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Manuele Giri"
+      performer: "Lionel Stander"
+      person_id: "67936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ragg"
+      performer: "Louis Guss"
+      person_id: "69103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty Dullfeet"
+      performer: "Madeleine Sherwood"
+      person_id: "71277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dogsborough"
+      performer: "Michael Constantine"
+      person_id: "78548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernesto Roma"
+      performer: "Murvyn Vye"
+      person_id: "83085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Dogsborough"
+      performer: "Oliver Clark"
+      person_id: "85953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Barker"
+      performer: "Paul Michael"
+      person_id: "87844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ignatius Dullfeet"
+      performer: "Robert Weil"
+      person_id: "94978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Actor"
+      performer: "Roger De+Koven"
+      person_id: "95373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priest"
+      performer: "Sandy Baron"
+      person_id: "98528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arturo Ui's Bodyguard"
+      performer: "Tom Pedi"
+      person_id: "105556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge"
+      performer: "Warren Wade"
+      person_id: "109557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheet"
+      performer: "William Shust"
+      person_id: "111498"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "James Leon"
+      person_id: "51803"
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "orchestrator"
+      name: "Ray Ellis"
+      person_id: "91509"
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Elizabeth Roberts"
+      person_id: "29732"
+    - department: "direction"
+      role: "director"
+      name: "Tony Richardson"
+      person_id: "105953"
+    - department: "design"
+      role: "production designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+  producers:
+    - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "associate producer"
+      name: "Neil Hartley"
+      person_id: "84128"
+  crew:
+    - role: "stage manager"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "assistant stage manager"
+      name: "Jim Stark"
+      person_id: "55563"
+  orchestra:
+    - instrument: "cello"
+      performer: "Abe Borodkin"
+      person_id: "553"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Dom Speara"
+      person_id: "23858"
+      chair: null
+    - instrument: "violin"
+      performer: "Irving Raymond"
+      person_id: "48793"
+      chair: null
+    - instrument: "drums"
+      performer: "Joe Marshall Jr."
+      person_id: "56409"
+      chair: null
+    - instrument: "trombone"
+      performer: "Marshal Hawk"
+      person_id: "74966"
+      chair: null
+    - instrument: "clarinet and saxophone"
+      performer: "Phil Olivella"
+      person_id: "89608"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Arturo Ui
@@ -34,15 +411,22 @@ sources:
 | Previewed from | — |
 | Closed | 1963-11-16 |
 | Performances | 8 |
-| Theatre | Lunt-Fontanne Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lunt-Fontanne Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Arturo Ui | Christopher Plummer |
-| Arturo Ui's Bodyguard | Harold Gary, Tom Pedi |
+| Arturo Ui's Bodyguard | Tom Pedi |
+| Arturo Ui's Bodyguard | Harold Gary |
 | Betty Dullfeet | Madeleine Sherwood |
 | Bowl | James Stark |
 | Butcher | Henry Lascoe |
@@ -50,7 +434,16 @@ sources:
 | Dockdaisy | Dossie Hollingsworth |
 | Doctor | Glenn Stensel |
 | Dogsborough | Michael Constantine |
-| Ensemble | Antony Ponzini, Bobby Dean Hooks, David O'Brien, Diane Higgins, Frank Loren, Gubi Mann, James Coco, James Frawley, Jim Stark, John Karlen |
+| Ensemble | Bobby Dean Hooks |
+| Ensemble | David O'Brien |
+| Ensemble | Diane Higgins |
+| Ensemble | Frank Loren |
+| Ensemble | Gubi Mann |
+| Ensemble | James Coco |
+| Ensemble | James Frawley |
+| Ensemble | Jim Stark |
+| Ensemble | John Karlen |
+| Ensemble | Antony Ponzini |
 | Ernesto Roma | Murvyn Vye |
 | Fish | Leonardo Cimino |
 | Giuseppe Givola | Elisha Cook |
@@ -68,7 +461,11 @@ sources:
 | The Woman | Beah Richards |
 | Young Dogsborough | Oliver Clark |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -130,16 +527,33 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | staff associate | Sylvia Schwartz |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

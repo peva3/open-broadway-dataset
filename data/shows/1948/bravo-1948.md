@@ -1,25 +1,224 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322743"
 title: "Bravo!"
 slug: "bravo-1948"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1948-11-11"
-closing_date: "1948-12-18"
-preview_date: null
-performances: 44
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1948-11-11"
+  closing: "1948-12-18"
+counts:
+  previews: null
+  performances: 44
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1948-11-11"
+      end: "1948-12-18"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Jimmy Flint"
+      performer: "Arthur Havel"
+      person_id: "7056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lisa Kemper"
+      performer: "Christiane Grautoff"
+      person_id: "17842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin Link"
+      performer: "Edgar Stehli"
+      person_id: "26954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna Zinsser"
+      performer: "Elena Karam"
+      person_id: "29243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeffrey Crandall"
+      performer: "Frank Conroy"
+      person_id: "35321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sophie Marelle"
+      performer: "Fritzi Scheff"
+      person_id: "37225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Black"
+      performer: "George Cotton"
+      person_id: "38545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vilna Prager"
+      performer: "Janet Fox"
+      person_id: "52859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane Velvet"
+      performer: "Jean Carson"
+      person_id: "53469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kurt Heger"
+      performer: "Kevin McCarthy"
+      person_id: "63676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wallace"
+      performer: "Calder"
+      person_id: "63878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosa Rucker"
+      performer: "Lili Darvas"
+      person_id: "67220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lew Gilbert"
+      performer: "Morton Havel"
+      person_id: "81936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rudy"
+      performer: "Oliver Cliff"
+      person_id: "85954"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zoltan Lazko"
+      performer: "Oscar Homolka"
+      person_id: "86230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stephanie"
+      performer: "Zolya Talma"
+      person_id: "112632"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "design"
+      role: "scenic designer"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "costume designer"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+  producers:
+    - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+  crew:
+    - role: "stage manager"
+      name: "Barbara Adams"
+      person_id: "8104"
+    - role: "assistant stage manager"
+      name: "Lee Parry"
+      person_id: "65698"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Bravo!
@@ -34,8 +233,14 @@ sources:
 | Previewed from | — |
 | Closed | 1948-12-18 |
 | Performances | 44 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -58,7 +263,15 @@ sources:
 | Wallace | Calder |
 | Zoltan Lazko | Oscar Homolka |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -90,23 +303,44 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Lee Parry |
 | stage manager | Barbara Adams |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | George S Kaufman |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

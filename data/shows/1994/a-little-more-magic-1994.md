@@ -1,25 +1,290 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311786"
 title: "A Little More Magic"
 slug: "a-little-more-magic-1994"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1994-03-17"
-closing_date: "1994-04-10"
-preview_date: null
-performances: 19
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Belasco Theatre"
-  city: "New York"
-  id: "5205"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1994-03-17"
+  closing: "1994-04-10"
+counts:
+  previews: null
+  performances: 19
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Belasco Theatre"
+      city: "New York"
+      start: "1994-03-17"
+      end: "1994-04-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Narrator"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Benny D'Onofrio"
+      person_id: "9494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Charleen Clarke"
+      person_id: "15835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Darlene Arsenault"
+      person_id: "21289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Debbie Lim"
+      person_id: "22635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Debbie Rossen"
+      person_id: "22641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Else Buck"
+      person_id: "30287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ginny Young"
+      person_id: "40638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gord Billinger"
+      person_id: "41228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Greg Kozak"
+      person_id: "41891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Helen Lee"
+      person_id: "45360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jeannine Dupuy"
+      person_id: "54111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jim Stoneburgh"
+      person_id: "55569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joanne Dupuy"
+      person_id: "56124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Keith Albertson"
+      person_id: "62957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lesley Brown"
+      person_id: "66620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lisa Tuckwell"
+      person_id: "68061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michelle Busby"
+      person_id: "79414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Paul Edwards"
+      person_id: "87580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ronnie Brown"
+      person_id: "95852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sandra Ciccone"
+      person_id: "98471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sue Ellis"
+      person_id: "101920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Thomas O'Donnell"
+      person_id: "104681"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "John McKernon"
+      person_id: "58124"
+    - department: "design"
+      role: "lighting designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "sound designer"
+      name: "Tony Meola"
+      person_id: "105935"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Phil Chart"
+      person_id: "89555"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1994-03-20"
+  last_week: "1994-04-03"
+  weeks: 3
+  total_gross: 160000
+  total_attendance: 7896
+  total_performances: 19
+  average_ticket: 20.26
+  average_capacity_pct: 35.3
+  best_week: "1994-04-03"
+  best_week_gross: 60000
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1994-03-20"
+      gross: 42000
+      attendance: 1999
+      capacity_pct: 32.99
+      performances: 3
+    - week: "1994-03-27"
+      gross: 58000
+      attendance: 2665
+      capacity_pct: 32.98
+      performances: 8
+    - week: "1994-04-03"
+      gross: 60000
+      attendance: 3232
+      capacity_pct: 40.0
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # A Little More Magic
@@ -34,17 +299,52 @@ sources:
 | Previewed from | — |
 | Closed | 1994-04-10 |
 | Performances | 19 |
-| Theatre | Belasco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Belasco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Narrator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| Performer | Benny D'Onofrio, Charleen Clarke, Darlene Arsenault, Debbie Lim, Debbie Rossen, Else Buck, Ginny Young, Gord Billinger, Greg Kozak, Helen Lee, Jeannine Dupuy, Jim Stoneburgh, Joanne Dupuy, Keith Albertson, Lesley Brown, Lisa Tuckwell, Michelle Busby, Paul Edwards, Ronnie Brown, Sandra Ciccone, Sue Ellis, Thomas O'Donnell |
+| Performer | Sue Ellis |
+| Performer | Thomas O'Donnell |
+| Performer | Charleen Clarke |
+| Performer | Darlene Arsenault |
+| Performer | Debbie Lim |
+| Performer | Debbie Rossen |
+| Performer | Else Buck |
+| Performer | Ginny Young |
+| Performer | Gord Billinger |
+| Performer | Greg Kozak |
+| Performer | Helen Lee |
+| Performer | Jeannine Dupuy |
+| Performer | Jim Stoneburgh |
+| Performer | Joanne Dupuy |
+| Performer | Keith Albertson |
+| Performer | Lesley Brown |
+| Performer | Lisa Tuckwell |
+| Performer | Michelle Busby |
+| Performer | Paul Edwards |
+| Performer | Benny D'Onofrio |
+| Performer | Ronnie Brown |
+| Performer | Sandra Ciccone |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -76,6 +376,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | stage manager | Phil Chart |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -84,17 +388,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production supervisor | Ellis Island Entertainment |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1994-03-20 |
+| Last report | 1994-04-03 |
+| Total gross | $160,000 |
+| Paid attendance | 7,896 |
+| Reported performances | 19 |
+| Average ticket | $20.26 |
+| Average capacity | 35.3% |
+| Best week | 1994-04-03 · $60,000 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,31 +1,345 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3707"
 title: "Bright Lights of 1944"
 slug: "bright-lights-of-1944-1943"
+aliases: []
 show_type: "revue"
 production_type: "original"
-opening_date: "1943-09-16"
-closing_date: "1943-09-18"
-preview_date: null
-performances: 4
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Forrest Theatre"
-  city: "Philadelphia"
-  id: "5124"
-  verified: false
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1943-09-16"
+  closing: "1943-09-18"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway: []
+  pre_broadway:
+    flagged: true
+    engagements:
+      - name: "Forrest Theatre"
+        city: "Philadelphia"
+        start: "1943-09-16"
+        end: "1943-09-18"
+        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Arthur Barry"
+      person_id: "6846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Betty De+Elmo"
+      person_id: "10556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Billie Worth"
+      person_id: "11441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Buddy Clark"
+      person_id: "13412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Guard"
+      performer: "Carleton Male"
+      person_id: "14459"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Cece Eames"
+      person_id: "15544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Charles Dale"
+      person_id: "16146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Darlene Francys"
+      person_id: "21296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dave Leonard"
+      person_id: "21416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Don Roberts"
+      person_id: "24088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Elaine Miller"
+      person_id: "28913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Frances Williams"
+      person_id: "34878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "James Barton"
+      person_id: "51206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Janet Joy"
+      person_id: "52884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jayne Manners"
+      person_id: "53389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jere McMahon"
+      person_id: "54695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John A Lorenz"
+      person_id: "56724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Hamill"
+      person_id: "57645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Kirby's Orchestra"
+      person_id: "57889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joseph Smith"
+      person_id: "60030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kathryn Barton"
+      person_id: "62582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mimi Lynne"
+      person_id: "80184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Murnai Pins"
+      person_id: "83009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Renee Carroll"
+      person_id: "92179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rose Marie Magrill"
+      person_id: "96176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Russell Morrison"
+      person_id: "96982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sollen Burry"
+      person_id: "100490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Royal Guard"
+      performer: "Thomas Gleason"
+      person_id: "104485"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Jerry Livingston"
+      person_id: "54968"
+    - department: "music"
+      role: "lyricist"
+      name: "Mack David"
+      person_id: "71183"
+    - department: "music"
+      role: "conductor"
+      name: "Max Meth"
+      person_id: "77372"
+    - department: "direction"
+      role: "director"
+      name: "Dan Eckley"
+      person_id: "20638"
+    - department: "direction"
+      role: "choreographer"
+      name: "Truly McGee"
+      person_id: "106269"
+    - department: "design"
+      role: "lighting designer"
+      name: "Al Alloy"
+      person_id: "1532"
+    - department: "design"
+      role: "scenic designer"
+      name: "Perry Watkins"
+      person_id: "88952"
+  producers:
+    - role: "producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "producer (in association with)"
+      name: "Martin H Poll"
+      person_id: "75267"
+    - role: "producer (in association with)"
+      name: "Martin Poll"
+      person_id: "75335"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Bright Lights of 1944"
+  url: "https://en.wikipedia.org/wiki/Bright_Lights_of_1944"
+  pageid: 15970082
+  match_score: 9
+  summary: "Bright Lights of 1944 was a 1943 Broadway musical revue with music composed by Jerry Livingston and lyrics by Mack David. \nIt opened at the Forrest Theatre where it played for a total of four performances. The cast featured James Barton, Buddy Clark, and the vaudeville team Smith and Dale.\nAct one is set in Sardi's, a New York City Theater District restaurant, where two producers are planning a show. Renee Carroll, an actual hat check girl at Sardi's, played herself in the musical. Smith and Dale played waiters. The second half of the revue is the show the producers were planning in act one, and included the Smith and Dale sketch \"Doctor Kronkite\". \nMusic was provided by John Kirby and his orchestra.\nBright Lights of 1944, which cost $72,000 to produce, brought $5,200 in receipts. Writing for The New York Times,  Lewis Nichols called the first half of the show \"quite bad, being both dull and tedious.\""
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
-  - "theatre-outside-new-york"
+  - "non-new-york-venue"
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No verified New York theatre recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Bright Lights of 1944
 
 *Original revue · opened 16 September 1943 at the Forrest Theatre, Philadelphia*
+
+## Summary
+
+Bright Lights of 1944 was a 1943 Broadway musical revue with music composed by Jerry Livingston and lyrics by Mack David. 
+It opened at the Forrest Theatre where it played for a total of four performances. The cast featured James Barton, Buddy Clark, and the vaudeville team Smith and Dale.
+Act one is set in Sardi's, a New York City Theater District restaurant, where two producers are planning a show. Renee Carroll, an actual hat check girl at Sardi's, played herself in the musical. Smith and Dale played waiters. The second half of the revue is the show the producers were planning in act one, and included the Smith and Dale sketch "Doctor Kronkite". 
+Music was provided by John Kirby and his orchestra.
+Bright Lights of 1944, which cost $72,000 to produce, brought $5,200 in receipts. Writing for The New York Times,  Lewis Nichols called the first half of the show "quite bad, being both dull and tedious."
 
 ## Run
 
@@ -35,18 +349,57 @@ sources:
 | Previewed from | — |
 | Closed | 1943-09-18 |
 | Performances | 4 |
-| Theatre | Forrest Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | pre-Broadway venue only |
 | Status | closed |
+
+The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
+
+## Pre-Broadway
+
+| Venue | City | Start | End | Note |
+| --- | --- | --- | --- | --- |
+| Forrest Theatre | Philadelphia | 1943-09-16 | 1943-09-18 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Dancing Girl | Darlene Francys, Janet Joy |
-| Performer | Arthur Barry, Betty De+Elmo, Billie Worth, Buddy Clark, Cece Eames, Charles Dale, Dave Leonard, Don Roberts, Elaine Miller, Frances Williams, James Barton, Jayne Manners, Jere McMahon, John A Lorenz, John Hamill, John Kirby's Orchestra, Joseph Smith, Kathryn Barton, Mimi Lynne, Murnai Pins, Renee Carroll, Rose Marie Magrill, Russell Morrison, Sollen Burry |
-| Royal Guard | Carleton Male, Thomas Gleason |
+| Dancing Girl | Darlene Francys |
+| Dancing Girl | Janet Joy |
+| Performer | Sollen Burry |
+| Performer | Betty De+Elmo |
+| Performer | Billie Worth |
+| Performer | Buddy Clark |
+| Performer | Cece Eames |
+| Performer | Charles Dale |
+| Performer | Dave Leonard |
+| Performer | Don Roberts |
+| Performer | Elaine Miller |
+| Performer | Frances Williams |
+| Performer | James Barton |
+| Performer | Jayne Manners |
+| Performer | Jere McMahon |
+| Performer | John A Lorenz |
+| Performer | John Hamill |
+| Performer | John Kirby's Orchestra |
+| Performer | Joseph Smith |
+| Performer | Kathryn Barton |
+| Performer | Arthur Barry |
+| Performer | Mimi Lynne |
+| Performer | Murnai Pins |
+| Performer | Renee Carroll |
+| Performer | Rose Marie Magrill |
+| Performer | Russell Morrison |
+| Royal Guard | Thomas Gleason |
+| Royal Guard | Carleton Male |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -77,6 +430,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | Alexander H Cohen |
 | producer (in association with) | Martin H Poll, Martin Poll |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -85,19 +446,38 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | bookwriter (additional dialogue) | Joseph Erens |
 | music arrangements | Hans Spiaiek |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
+- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Listed theatre is in Philadelphia, not New York; this is likely a pre-Broadway tryout venue and the Broadway house still needs verification.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
+- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `theatre-outside-new-york`, `no-understudies`
+Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Bright Lights of 1944](https://en.wikipedia.org/wiki/Bright_Lights_of_1944) (CC BY-SA).
